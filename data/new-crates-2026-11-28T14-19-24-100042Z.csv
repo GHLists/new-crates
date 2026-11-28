@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T13:20:08.656121Z,crawlora-x,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-x,Typed Rust client for Crawlora's hosted X API. Requires a Crawlora API key.
+2026-11-28T13:21:25.379148Z,hammerwright-auth,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (auth). Placeholder; the first release is in development."
+2026-11-28T13:21:53.114999Z,jmteb-rust,0.1.0,0,0,https://github.com/hachiware-labs/jmteb-rust,"Evaluate any search system on the JMTEB retrieval tasks in Rust: implement one trait, and get the scoring of MTEB and the result files of JMTEB"
+2026-11-28T13:22:56.420091Z,bundu-age-hybrid,0.2.4,0,0,https://github.com/bundu-labs/age-hybrid,Minimal age file-format implementation with the hybrid ML-KEM-768 + X25519 (X-Wing) post-quantum recipient
+2026-11-28T13:25:44.908259Z,egraph-layout-stress,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Kamada-Kawai, stress majorization, and maxent-stress graph layout solvers for egraph-rs"
+2026-11-28T13:28:25.594978Z,sail-kani,0.3.1,0,0,https://github.com/Chelis-Lang/sail,Experimental bounded Kani observations for hand-written harnesses
+2026-11-28T13:30:29.864286Z,vitral-core,0.0.1,0,0,https://github.com/BadTonho/vitral,"Geometry, colors and shared types for the Vitral UI framework."
+2026-11-28T13:30:32.417185Z,vitral,0.0.1,0,0,https://github.com/BadTonho/vitral,"General-purpose, GPU-accelerated UI framework for Rust desktop apps of any kind."
+2026-11-28T13:30:48.96464Z,crawlora-instagram,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-instagram,Typed Rust client for Crawlora's hosted Instagram API. Requires a Crawlora API key.
+2026-11-28T13:31:39.428854Z,hammerwright-admin,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (admin). Placeholder; the first release is in development."
+2026-11-28T13:32:55.897597Z,foxfire-artifacts,0.1.0,0,0,https://github.com/jcarver989/foxfire,"Serves, fetches and keeps what an agent shows inline in a Foxfire conversation"
+2026-11-28T13:35:45.990903Z,egraph-metrics-cluster,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Single-threaded cluster-area faithfulness, community, and clustering baseline metrics for egraph-rs"
+2026-11-28T13:41:57.074916Z,hammerwright-api,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (api). Placeholder; the first release is in development."
+2026-11-28T13:45:41.276071Z,bundu-erebor,0.2.0,0,0,https://github.com/bundu-labs/erebor,Small age-encrypted credential vault with manual 1Password sync
+2026-11-28T13:45:44.42643Z,egraph-neighborhood,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Single-threaded neighborhood graph, adaptive perplexity, fuzzy simplicial set, and Varadhan landmark primitives for egraph-rs"
+2026-11-28T13:46:13.170572Z,bitrouter-build,1.0.0-beta.1,0,0,https://github.com/bitrouter/bitrouter,Build-time source provenance for BitRouter executables
+2026-11-28T13:46:44.054829Z,bitrouter-update,1.0.0-beta.1,0,0,https://github.com/bitrouter/bitrouter,Product-owned release updates for the BitRouter executables
+2026-11-28T13:47:06.655522Z,aidaemon-bridge-proto,0.26.0,0,0,https://github.com/davo20019/aidaemon,"The aidaemon bridge protocol: end-to-end encrypted frames between a browser without iroh (an e-ink reader) and the owner's daemon, through an untrusted relay; implementation crate of the aidaemon SDK…"
+2026-11-28T13:47:07.220432Z,logf,0.1.0,0,0,https://github.com/coffeeinit/logf,"Fast, minimal, zero-alloc logfmt logger for Rust (port of zerodha/logf)"
+2026-11-28T13:47:08.869247Z,aidaemon-bridge,0.26.0,0,0,https://github.com/davo20019/aidaemon,A public relay for aidaemon's e-ink access: joins a browser to its owner's daemon and forwards end-to-end encrypted frames it cannot read
+2026-11-28T13:47:36.384577Z,aidaemon-bridge-connector,0.26.0,0,0,https://github.com/davo20019/aidaemon,"The daemon's side of e-ink access: dials out to an aidaemon bridge, completes the encrypted handshakes and serves each device's requests through the gateway's bridge router; implementation crate of t…"
+2026-11-28T13:48:47.359972Z,tfg-core,0.1.0,0,0,https://github.com/turtle170/Transfigure,"Transfigure core: format registry, conversion graph and job runner"
+2026-11-28T13:48:49.60591Z,tfg-formats,0.1.0,0,0,https://github.com/turtle170/Transfigure,Transfigure conversion backends
+2026-11-28T13:48:51.397614Z,tfg-tui,0.1.0,0,0,https://github.com/turtle170/Transfigure,Transfigure terminal UI
+2026-11-28T13:48:53.178492Z,tfg-cli,0.1.0,0,0,https://github.com/turtle170/Transfigure,Transfigure command-line interface
+2026-11-28T13:48:54.924801Z,transfigure,0.1.0,0,0,https://github.com/turtle170/Transfigure,"Anything-to-anything converter, compressor and decompressor"
+2026-11-28T13:49:02.6634Z,bitrouter-bro,1.0.0-beta.1,0,0,https://github.com/bitrouter/bitrouter,Local headless agent harness for the BitRouter gateway
+2026-11-28T13:52:18.343897Z,hammerwright-forms,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (forms). Placeholder; the first release is in development."
+2026-11-28T13:54:42.489085Z,kxed-i18n,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Fluent message catalogs, ICU formatting, and BCP 47 locale negotiation without runtime coupling"
+2026-11-28T13:54:49.535935Z,kxed-plugin-draw,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Unbiased OS-seeded shuffles, weighted draws, and BLAKE3 commit-reveal witnesses for kxed"
+2026-11-28T13:54:56.549382Z,kxed-plugin-seaorm-macros,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Procedural macros for audit columns and entity metadata in kxed-plugin-seaorm
+2026-11-28T13:54:58.947564Z,kxed-plugin-settings-macros,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Procedural derive macro for typed runtime setting groups in kxed-plugin-settings
+2026-11-28T13:55:10.07201Z,kxed-macros,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Procedural macros for kxed procedures, tasks, events, residents, commands, and configuration sections"
+2026-11-28T13:55:44.14687Z,egraph-layout-embedding,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Single-threaded sampling-based neighborhood graph embedding layouts for egraph-rs
+2026-11-28T13:59:40.819717Z,feuer-utils,0.1.0,0,0,https://github.com/PSeitz/feuer,Shared types and configuration helpers for Feuer
+2026-11-28T13:59:43.530741Z,feuer-historian,0.1.0,0,0,https://github.com/PSeitz/feuer,Request history and decayed access counts for immutable objects
+2026-11-28T13:59:46.621216Z,feuer-memory,0.1.0,0,0,https://github.com/PSeitz/feuer,Internal object memory tier with a soft allocation-byte target for Feuer
+2026-11-28T13:59:48.438506Z,feuer-storage,0.1.0,0,0,https://github.com/PSeitz/feuer,Internal object-storage primitives for Feuer
+2026-11-28T13:59:50.967917Z,feuer,0.1.0,0,0,https://github.com/PSeitz/feuer,A restart-recoverable tiered cache for immutable objects
+2026-11-28T14:02:24.217605Z,combine-fit,0.3.1,0,0,https://gitlab.cern.ch/dgrove/combine-fit,"Read a CMS Combine datacard and fit it: the same likelihood as Combine (asymmetric log-normals, rateParams, autoMCStats), with every step visible"
+2026-11-28T14:02:36.089559Z,hammerwright-jobs,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (jobs). Placeholder; the first release is in development."
+2026-11-28T14:05:11.02776Z,kxed-core,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Core runtime contracts for kxed configuration, lifecycle, health, capabilities, handler context, and WebSocket transport"
+2026-11-28T14:05:48.996792Z,unmbt-test-moonset-core,0.1.1,0,0,,Core Rust crate for moonset testing
+2026-11-28T14:05:51.218082Z,unmbt-test-moonset-app,0.1.1,0,0,,Rust app crate for moonset testing
+2026-11-28T14:05:59.717702Z,egraph-layout-multilevel,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Single-threaded multilevel coarse backbone, GRIP, and space-filling curve graph layouts for egraph-rs"
+2026-11-28T14:06:48.07976Z,harmos-protocol,0.1.15,0,0,https://github.com/stokker-technologies/harmos,Harmos v1 plugin protobuf messages and gRPC client and server.
+2026-11-28T14:06:53.508736Z,harmos-sdk-derive,0.1.15,0,0,https://github.com/stokker-technologies/harmos,"Field-reading protobuf, stored-schema, request and row derives for Harmos."
+2026-11-28T14:07:28.006976Z,harmos-query,0.1.15,0,0,https://github.com/stokker-technologies/harmos,"Bounded Arrow query transforms, reductions and ordered time merges."
+2026-11-28T14:12:52.764451Z,hammerwright-mail,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (mail). Placeholder; the first release is in development."
+2026-11-28T14:15:14.240919Z,kxed-fabric,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Bounded local and multi-node encrypted cluster transport, membership, and HRW placement runtime for kxed"
+2026-11-28T14:15:43.363778Z,sqlite-doctor,0.2.0,0,0,https://github.com/kholdrex/sqlite-doctor,"Checks SQLite migration SQL for table rebuilds that can delete or change dependent rows, or drop indexes and triggers"
+2026-11-28T14:16:20.869934Z,egraph-layout-neighbor,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Neighborhood-preserving tsNET, GuMap, t-FDP, and ibUMAP graph layout solvers for egraph-rs"
+2026-11-28T14:18:18.254394Z,octara-render-metal,0.0.11,0,0,https://github.com/octoii-works/octara,Native Metal encoding for Octara's device-free render plans.
