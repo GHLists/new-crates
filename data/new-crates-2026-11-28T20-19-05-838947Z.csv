@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T19:21:11.525416Z,conao3-gitcat,0.1.0,0,0,https://github.com/conao3/rust-gitcat,"Preview your repository as GitHub would see it, before publishing"
+2026-11-28T19:21:34.4084Z,xorevia-split-clients,0.0.1-alpha.2,0,0,,Xorevia 组件：确定性客户端分流（Nginx ngx_http_split_clients_module 的等价物，MurmurHash2 口径）
+2026-11-28T19:22:10.064126Z,embedded-maths-fixed,0.1.0,0,0,,Q16.16 fixed-point math functions for embedded no_std Rust
+2026-11-28T19:23:53.072271Z,amita,0.0.1,0,0,,Reserved name — Industrial Algebra research project in private development
+2026-11-28T19:23:55.208483Z,adroc,0.0.1,0,0,,Reserved name — Industrial Algebra research project in private development
+2026-11-28T19:23:56.883968Z,kagome,0.0.1,0,0,,Reserved name — Industrial Algebra research project in private development
+2026-11-28T19:23:59.039804Z,gonzy,0.0.1,0,0,,Reserved name — Industrial Algebra research project in private development
+2026-11-28T19:24:00.880312Z,formic,0.0.1,0,0,,Reserved name — Industrial Algebra research project in private development
+2026-11-28T19:25:40.566247Z,prayog-wasm,0.2.1,0,0,,wasm-bindgen wrapper over prayog-core
+2026-11-28T19:26:14.483271Z,xorevia-ssi,0.0.1-alpha.2,0,0,,Xorevia 组件：SSI 安全子集（include virtual / echo var）
+2026-11-28T19:28:33.251063Z,diff-table,0.1.1,0,0,https://github.com/parkkeo1/diff-table,"Live, ticking tables as incremental views, built on timely and differential dataflow in Rust."
+2026-11-28T19:29:09.579218Z,tokendealer,0.2.0,0,0,https://github.com/sapn95/tokendealer,"Knows what each coding-assistant subscription has left, keeps work and private apart, and hands tasks to the official CLIs"
+2026-11-28T19:29:24.535976Z,preset-modifiers,0.1.1,0,0,https://github.com/preset-nz/packages,"Shared modifiers for the preset.nz desktop apps: hatch, with marks you can tell apart, hatching the same bytes natively and as wasm32."
+2026-11-28T19:29:40.920068Z,oxidot,0.1.0,0,0,https://github.com/balx/oxidot,"A fast, dependency-free Graphviz dot layout engine and SVG renderer"
+2026-11-28T19:30:20.248183Z,svgtrim,0.1.1,0,0,https://github.com/balx/svgtrim,"A Rust port of svgo: same output, much faster"
+2026-11-28T19:30:25.400822Z,javafmt,0.1.0,0,0,https://github.com/balx/javafmt,"A fast, byte-identical Rust port of google-java-format"
+2026-11-28T19:31:01.250081Z,es-spdx-check,0.1.0,0,0,https://github.com/jdknight/es-spdx-check,Utility to scan source files for valid SPDX license expressions.
+2026-11-28T19:33:00.114107Z,pumlsvg,0.1.0,0,0,https://github.com/balx/pumlsvg,"Fast native PlantUML renderer: sequence, class and state diagrams to SVG/PNG in milliseconds, no Java, no Graphviz"
+2026-11-28T19:33:24.357533Z,klx-backend,0.1.0,0,0,https://github.com/kollyx/kollyx,"Multi-target codegen backend (LaTeX, PDF, interactive web-paper HTML, extract, anthology, and deterministic exam generator)"
+2026-11-28T19:34:54.469114Z,xorevia-sub-filter,0.0.1-alpha.2,0,0,,Xorevia 组件：响应报体字符串替换（Nginx ngx_http_sub_filter_module 的等价物）
+2026-11-28T19:35:48.790806Z,prayog-mcp,0.2.1,0,0,https://github.com/OneWeekendAI/prayog,"Local stdio MCP server to author, check and render Prayog scenes"
+2026-11-28T19:38:00.921512Z,klx-cli,0.1.0,0,0,https://github.com/kollyx/kollyx,Kollyx CLI and build system for mathematicians and academic researchers
+2026-11-28T19:38:07.421761Z,mediavert-archive,0.0.11,0,0,https://github.com/udoprog/mediavert,"In-memory reading of zip, rar and 7z archives for mediavert"
+2026-11-28T19:40:06.116253Z,iron-stack,0.4.2,0,0,https://github.com/arielonoriaga/iron-stack,"Zero-cloud SQLite FTS5 + stdio MCP memory hub and multi-agent engineering stack (Claude Code, Codex, Antigravity)"
+2026-11-28T19:45:15.984409Z,corsica,0.9.0,0,0,,Corsica
+2026-11-28T19:49:43.058676Z,perfeye,0.1.1,0,0,https://github.com/akolishchak/perfeye,Analyze CPU usage and trace latency across threads and processes using scheduler events
+2026-11-28T19:52:29.624686Z,newinternet,0.1.0,0,0,https://github.com/Remade-With-Rust/building-the-new-internet,"The front door for building on the MATA network: the house playbook as an Agent Skill, a catalogue of pure-Rust crates, tutorials, and `newinternet check`, which runs the playbook's gates on your pro…"
+2026-11-28T19:53:06.926404Z,cargo-qualify,0.0.0,0,0,,"Empty initial release of cargo-qualify, a configuration-matrix test runner for Cargo."
+2026-11-28T19:53:14.68744Z,keyed-hwid,0.1.2,0,0,https://github.com/Sparx-Foundation/KEYED-HWID,Privacy-preserving hardware ids from keyed per-property digests
+2026-11-28T19:53:50.806155Z,rigsem,0.1.0,0,0,https://github.com/AAyberkU/rigsem,"A local resource semaphore for AI coding agents: heavy jobs reserve CPU, RAM and VRAM, wait in a queue when the PC is full, and learn their real usage."
+2026-11-28T20:02:09.267099Z,gpui-theme,0.1.0,0,0,https://github.com/ferrole/gpui-theme,GPUI 应用的运行时多主题库（框架无关核心）— anyemu 与 autokey 共享
+2026-11-28T20:02:17.082174Z,tempering-core,0.1.0,0,0,https://github.com/sunsided/tempering,"Allocation-free budget, progress, error and scratch-memory contracts shared by the tempering and femto solvers."
+2026-11-28T20:02:22.697868Z,padnav,0.1.0,0,0,https://github.com/ferrole/padnav,手柄（主机式）UI 导航与输入映射服务，宿主无关：gilrs 手柄服务、绑定表、光标导航原语、手柄虚拟键盘
+2026-11-28T20:02:26.294136Z,tempering,0.1.0,0,0,https://github.com/sunsided/tempering,"Resumable, budgeted simulated annealing over reversible in-place moves, without allocation."
+2026-11-28T20:02:37.359106Z,femto,0.1.0,0,0,https://github.com/sunsided/tempering,"Small finite elements for games, browsers and microcontrollers: allocation-free kernels, operators and budgeted solvers."
+2026-11-28T20:03:46.154562Z,padnav-gpui,0.1.0,0,0,https://github.com/ferrole/padnav,padnav 的 GPUI 组件层：手柄测试台（mockup / 状态行 / 面板）
+2026-11-28T20:04:41.917446Z,lilytub-lalr,0.1.0,0,0,https://github.com/ad-si/LilyTub,A bison-compatible LALR(1) parser table generator
+2026-11-28T20:04:45.077625Z,lilytub-scheme,0.1.0,0,0,https://github.com/ad-si/LilyTub,Guile-compatible Scheme interpreter used as LilyTub's extension language
+2026-11-28T20:04:51.869899Z,lilytub,0.1.0,0,0,https://github.com/ad-si/LilyTub,A Rust implementation of the LilyPond music engraver
+2026-11-28T20:05:31.882134Z,hexga_ai,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:05:34.547703Z,hexga_behavior,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:05:37.258766Z,hexga_scripting,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:05:39.53245Z,hexga_graphic,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:05:41.952609Z,hexga_render,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:08:19.125043Z,qualify-protocol,0.0.0,0,0,,Empty initial release of the protocol for communication between Qualify and its plugins.
+2026-11-28T20:08:20.750183Z,qualify-plugin,0.0.0,0,0,,Empty initial release of the Rust SDK for writing Qualify plugins.
+2026-11-28T20:13:32.644852Z,vigeo-format-png,0.0.2,0,0,https://github.com/AlexJVig/viGeo,viGeo: a small PNG writer.
+2026-11-28T20:13:34.575294Z,vigeo-warp,0.0.2,0,0,https://github.com/AlexJVig/viGeo,viGeo: reprojection and resampling.
