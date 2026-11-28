@@ -8,73 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 17:18 UTC
+## Latest list — 2026-11-28 18:20 UTC
 
-New crates published between 2026-11-28 16:20 UTC and 2026-11-28 17:18 UTC.
+New crates published between 2026-11-28 17:18 UTC and 2026-11-28 18:20 UTC.
 
-[Full CSV](data/new-crates-2026-11-28T17-18-59-888552Z.csv)
+[Full CSV](data/new-crates-2026-11-28T18-20-03-592687Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-28 16:21:18 | [xorevia-dav](https://crates.io/crates/xorevia-dav) | 0.0.1-alpha.2 | 0 | Xorevia 组件：受限文件系统 DAV（PUT/DELETE/MKCOL/COPY/MOVE/PROPFIND） |
-| 2026-11-28 16:23:40 | [subplease](https://crates.io/crates/subplease) | 0.3.0 | 0 | Find, verify, and synchronize subtitles from SubSource for local videos |
-| 2026-11-28 16:25:31 | [lazuli-cli](https://crates.io/crates/lazuli-cli) | 0.0.0 | 0 | Placeholder: the `lazuli` command, which builds, serves and runs Lazuli apps (L… |
-| 2026-11-28 16:25:57 | [xorevia-geoip](https://crates.io/crates/xorevia-geoip) | 0.0.1-alpha.2 | 0 | Xorevia 组件：CIDR 国家表与 geoip_* 变量 |
-| 2026-11-28 16:26:33 | [limonite-cli](https://crates.io/crates/limonite-cli) | 0.0.0 | 0 | Placeholder: the `limonite` command, which compiles Rust to JavaScript with Lim… |
-| 2026-11-28 16:27:07 | [crisol-plot-render](https://crates.io/crates/crisol-plot-render) | 1.8.1 | 0 | Headless SVG/PNG renderer for Crisol PlotSpec charts, with no window or GPU. |
-| 2026-11-28 16:27:13 | [crisol-geo](https://crates.io/crates/crisol-geo) | 1.8.1 | 0 | Geographic projections, GeoJSON layers, and XYZ tile math for Crisol plots. |
-| 2026-11-28 16:27:35 | [lazuli-signals](https://crates.io/crates/lazuli-signals) | 0.0.0 | 0 | Placeholder: Lazuli's reactive core: Solid 2.0's signals, memos, effects and st… |
-| 2026-11-28 16:27:55 | [pges-core](https://crates.io/crates/pges-core) | 0.1.0 | 0 | Core types for pges: stream ids, versions, positions, events, aggregates and th… |
-| 2026-11-28 16:27:56 | [pges-derive](https://crates.io/crates/pges-derive) | 0.1.0 | 0 | #[derive(Event)] for pges: stable event type names, schema versions and upcasti… |
-| 2026-11-28 16:27:58 | [pges-postgres](https://crates.io/crates/pges-postgres) | 0.1.0 | 0 | PostgreSQL storage for pges: stores, appends, stream reads, migrations and part… |
-| 2026-11-28 16:27:58 | [pges-replication](https://crates.io/crates/pges-replication) | 0.1.0 | 0 | Minimal PostgreSQL logical replication client: replication connection, pgoutput… |
-| 2026-11-28 16:27:58 | [pges-watch-proto](https://crates.io/crates/pges-watch-proto) | 0.1.0 | 0 | The pges sequencer's gRPC watch service (pges.watch.v1): protobuf messages, ton… |
-| 2026-11-28 16:28:21 | [cortexkit-worktree-include](https://crates.io/crates/cortexkit-worktree-include) | 0.1.0 | 0 | Select git-ignored files listed by a repository's .worktreeinclude. |
-| 2026-11-28 16:28:37 | [lazuli-router](https://crates.io/crates/lazuli-router) | 0.0.0 | 0 | Placeholder: Lazuli's router: routes, parameters, lazy routes and not-found pag… |
-| 2026-11-28 16:29:39 | [limonite-port](https://crates.io/crates/limonite-port) | 0.0.0 | 0 | Placeholder: Limonite's portable types: the real JS built-ins on the web, Rust… |
-| 2026-11-28 16:30:40 | [kxed-plugin-openapi](https://crates.io/crates/kxed-plugin-openapi) | 0.0.1-alpha | 0 | OpenAPI 3.1 specification and self-hosted interactive API reference plugin for… |
-| 2026-11-28 16:30:41 | [limonite-wasm](https://crates.io/crates/limonite-wasm) | 0.0.0 | 0 | Placeholder: #[wasm] functions: code of an ordinary crate that runs as WebAssem… |
-| 2026-11-28 16:32:25 | [codemirror-rs](https://crates.io/crates/codemirror-rs) | 0.0.1 | 0 | A partial Rust port of CodeMirror 6 |
-| 2026-11-28 16:33:05 | [matchmaker-markdown](https://crates.io/crates/matchmaker-markdown) | 0.2.0 | 0 | CommonMark terminal markdown renderer with first-class image metadata and table… |
-| 2026-11-28 16:33:57 | [matchmaker-pager](https://crates.io/crates/matchmaker-pager) | 0.2.0 | 0 | Fullscreen pager, markdown renderer, and image viewer shared by matchmaker |
-| 2026-11-28 16:34:37 | [xorevia-guard](https://crates.io/crates/xorevia-guard) | 0.0.1-alpha.2 | 0 | Xorevia 组件：并发闸门、单请求超时与请求体上限 |
-| 2026-11-28 16:35:07 | [standardizer-prepare-test-repository](https://crates.io/crates/standardizer-prepare-test-repository) | 1.0.0 | 0 | Prepare Git repository states used by Standardizer tests |
-| 2026-11-28 16:35:20 | [jj-mesh](https://crates.io/crates/jj-mesh) | 0.3.1 | 0 | Peer-to-peer synchronization daemon for jj repositories |
-| 2026-11-28 16:36:18 | [hazard3-futures](https://crates.io/crates/hazard3-futures) | 0.1.0 | 0 | no-std, no-alloc utilities for working with futures |
-| 2026-11-28 16:38:05 | [engawa-chat](https://crates.io/crates/engawa-chat) | 0.1.2 | 0 | A peer-to-peer chat lobby for editors and browsers |
-| 2026-11-28 16:38:27 | [pges-sequencer](https://crates.io/crates/pges-sequencer) | 0.1.0 | 0 | The pges sequencer: orders committed appends into each store's gap-free log |
-| 2026-11-28 16:40:07 | [hafas-sim](https://crates.io/crates/hafas-sim) | 0.0.0 | 0 | Placeholder, the first release follows soon. See https://github.com/udondan/rmv |
-| 2026-11-28 16:40:39 | [kxed-plugin-reliable-push](https://crates.io/crates/kxed-plugin-reliable-push) | 0.0.1-alpha | 0 | Per-topic sequence numbering and bounded replay log for resumable kxed procedur… |
-| 2026-11-28 16:40:55 | [arrow-odbc-abap](https://crates.io/crates/arrow-odbc-abap) | 27.1.0 | 0 | Read/Write Apache Arrow arrays from/to ODBC data sources. |
-| 2026-11-28 16:44:40 | [rust-web-utils](https://crates.io/crates/rust-web-utils) | 0.1.0 | 0 | Lightweight web utilities: client IP & trusted proxies, bot/browser detection,… |
-| 2026-11-28 16:48:39 | [pges-subscribe](https://crates.io/crates/pges-subscribe) | 0.1.0 | 0 | Subscriptions for pges: ordered category reads, exactly-once Postgres projectio… |
-| 2026-11-28 16:49:52 | [tux-pdf-low](https://crates.io/crates/tux-pdf-low) | 0.1.0 | 0 | Low-level PDF object model and writer used by tux-pdf |
-| 2026-11-28 16:50:17 | [tux-pdf](https://crates.io/crates/tux-pdf) | 0.1.0 | 0 | A PDF generator for reports, invoices, and other documents built from tables an… |
-| 2026-11-28 16:50:34 | [ThreeDrraft](https://crates.io/crates/ThreeDrraft) | 26.11.28001 | 0 | 3Draft rust version by hexawer |
-| 2026-11-28 16:51:18 | [xorevia-gunzip](https://crates.io/crates/xorevia-gunzip) | 0.0.1-alpha.2 | 0 | Xorevia 组件：响应解压（Nginx ngx_http_gunzip_module 的等价物：客户端不接受 gzip 时解压上游表示） |
-| 2026-11-28 16:51:30 | [ic-blob-storage-wire](https://crates.io/crates/ic-blob-storage-wire) | 0.116.0 | 0 | Bounded Wire transport and inspection for IC Blob Storage |
-| 2026-11-28 16:55:58 | [xorevia-headers](https://crates.io/crates/xorevia-headers) | 0.0.1-alpha.2 | 0 | Xorevia 组件：响应头模块（add_header / add_header always / expires） |
-| 2026-11-28 16:58:53 | [pges-testing](https://crates.io/crates/pges-testing) | 0.1.0 | 0 | Test support for pges: PostgreSQL 18 with logical replication, template databas… |
-| 2026-11-28 17:00:14 | [rentnerproxy-app-runtime](https://crates.io/crates/rentnerproxy-app-runtime) | 1.2.0 | 0 | Runtime for RentnerProxy app backends in Rust: bootstrap, platform API client a… |
-| 2026-11-28 17:04:01 | [quon-buf](https://crates.io/crates/quon-buf) | 0.1.0 | 0 | Completion-first zero-copy generational slab buffer pool and pacing timestamps… |
-| 2026-11-28 17:04:08 | [quon-crypto](https://crates.io/crates/quon-crypto) | 0.1.0 | 0 | Pure-Rust no_std QUIC v1/v2 cryptography (RFC 9001 & RFC 9369) with zero C depe… |
-| 2026-11-28 17:04:15 | [quon-lb](https://crates.io/crates/quon-lb) | 0.1.0 | 0 | Pure-Rust no_std draft-ietf-quic-load-balancers (QUIC-LB) Connection ID encodin… |
-| 2026-11-28 17:04:24 | [quon-core](https://crates.io/crates/quon-core) | 0.1.0 | 0 | Strict no_std Sans-I/O QUIC protocol core with explicit state machines, first-c… |
-| 2026-11-28 17:04:33 | [quon-tls-rustls](https://crates.io/crates/quon-tls-rustls) | 0.1.0 | 0 | Pure-Rust TLS 1.3 QUIC handshake integration for quon-core using rustls + rustl… |
-| 2026-11-28 17:04:45 | [xorevia-image-filter](https://crates.io/crates/xorevia-image-filter) | 0.0.1-alpha.2 | 0 | Xorevia 组件：响应图片变换（Nginx image_filter 的等价物） |
-| 2026-11-28 17:05:21 | [calimero-bundle](https://crates.io/crates/calimero-bundle) | 1.0.0-rc.39 | 0 | Signed Calimero app packages (.mpk): manifest, canonical JSON, Ed25519 signatur… |
-| 2026-11-28 17:06:07 | [calimero-tee-release](https://crates.io/crates/calimero-tee-release) | 1.0.0-rc.39 | 0 | Fetch and Sigstore-verify signed mero-tee release assets |
-| 2026-11-28 17:06:33 | [calimero-outbound](https://crates.io/crates/calimero-outbound) | 1.0.0-rc.39 | 0 | Core Calimero infrastructure and tools |
-| 2026-11-28 17:06:38 | [calimero-pipeline](https://crates.io/crates/calimero-pipeline) | 1.0.0-rc.39 | 0 | The Calimero pipeline YAML language: compiled to canonical JSON, checked agains… |
-| 2026-11-28 17:06:43 | [calimero-utils-fs](https://crates.io/crates/calimero-utils-fs) | 1.0.0-rc.39 | 0 | Core Calimero infrastructure and tools |
-| 2026-11-28 17:07:03 | [nashed](https://crates.io/crates/nashed) | 1.0.1 | 0 | Package and version manager for the nash shell |
-| 2026-11-28 17:09:05 | [pges](https://crates.io/crates/pges) | 0.1.0 | 0 | An event store on PostgreSQL 18+: streams, a gap-free log per store, and exactl… |
-| 2026-11-28 17:10:11 | [terminal-kit](https://crates.io/crates/terminal-kit) | 0.1.0 | 0 | Drawing helpers for ratatui terminal clients: text laid out in cells by graphem… |
-| 2026-11-28 17:10:30 | [mastodon-terminal-client](https://crates.io/crates/mastodon-terminal-client) | 0.1.0 | 0 | Unofficial Mastodon client for the terminal: a full-screen client for the timel… |
-| 2026-11-28 17:13:25 | [hop-top-fit](https://crates.io/crates/hop-top-fit) | 0.1.0-alpha.1 | 0 | Train small advisor models to steer black-box LLMs |
-| 2026-11-28 17:14:59 | [quon-h3](https://crates.io/crates/quon-h3) | 0.1.0 | 0 | Sans-I/O HTTP/3 (RFC 9114), QPACK (RFC 9204), and HTTP Datagrams (RFC 9297) dir… |
-| 2026-11-28 17:15:55 | [fedimintcard](https://crates.io/crates/fedimintcard) | 0.1.0 | 0 | Read Fedimint Card 4.x applet state over an ISO 7816 transport |
-| 2026-11-28 17:17:20 | [ebm](https://crates.io/crates/ebm) | 0.1.0 | 0 | Fast inference for Explainable Boosting Machines trained with InterpretML |
+| 2026-11-28 17:21:25 | [xorevia-location](https://crates.io/crates/xorevia-location) | 0.0.1-alpha.2 | 0 | nginx location 匹配算法：精确 / 最长前缀 / ^~ / 正则 |
+| 2026-11-28 17:21:47 | [nostr-terminal-client](https://crates.io/crates/nostr-terminal-client) | 0.1.0 | 0 | Nostr full-screen client and commands for profiles, timelines, notifications an… |
+| 2026-11-28 17:23:28 | [brine-test](https://crates.io/crates/brine-test) | 0.1.1 | 0 | Given/When/Then for cargo test, driven by modules that `brine gen rust` generat… |
+| 2026-11-28 17:23:39 | [brine-core](https://crates.io/crates/brine-core) | 0.1.1 | 0 | Parser, linter, generator and gate for Brine behavior specs |
+| 2026-11-28 17:23:48 | [brine-cli](https://crates.io/crates/brine-cli) | 0.1.1 | 0 | The brine command: lint, fmt, checklist, gen, scaffold, seal and gate for behav… |
+| 2026-11-28 17:23:53 | [reserve-namespace](https://crates.io/crates/reserve-namespace) | 0.2.0 | 0 | Reserve crate names on crates.io, only behind a mandatory personal namespace (n… |
+| 2026-11-28 17:24:17 | [caroli-dense](https://crates.io/crates/caroli-dense) | 0.1.0 | 0 | Dense complex kernels for caroli: Schur decomposition and reordering, LU, QR, S… |
+| 2026-11-28 17:24:17 | [caroli-lattice](https://crates.io/crates/caroli-lattice) | 0.1.0 | 0 | Lattices, finite regions and transport slices for caroli. |
+| 2026-11-28 17:24:19 | [caroli-model](https://crates.io/crates/caroli-model) | 0.1.0 | 0 | Tight-binding models for caroli: on-site and hopping matrices, dense, sparse an… |
+| 2026-11-28 17:24:22 | [caroli-disorder](https://crates.io/crates/caroli-disorder) | 0.1.0 | 0 | Disorder for caroli: reproducible random streams, Anderson disorder and classic… |
+| 2026-11-28 17:24:22 | [caroli-gpu](https://crates.io/crates/caroli-gpu) | 0.1.0 | 0 | GPU backends for caroli: Chebyshev kernels (KPM moments, time propagation) on M… |
+| 2026-11-28 17:25:27 | [quon-uring](https://crates.io/crates/quon-uring) | 0.1.0 | 0 | Completion-first, thread-per-core zero-copy I/O data plane (Linux io_uring regi… |
+| 2026-11-28 17:26:06 | [xorevia-mail](https://crates.io/crates/xorevia-mail) | 0.0.1-alpha.2 | 0 | Xorevia 组件：POP3 / IMAP / SMTP 邮件代理（auth_http 认证回调 / STARTTLS / 上游转发） |
+| 2026-11-28 17:29:04 | [crcbl-error](https://crates.io/crates/crcbl-error) | 0.22.0 | 0 | Crucible's `#[derive(Error)]`: `Display`, `Error` and `From` for an error type,… |
+| 2026-11-28 17:30:02 | [airsdk-openrouter](https://crates.io/crates/airsdk-openrouter) | 0.1.0 | 0 | Unofficial Rust SDK for the OpenRouter API. |
+| 2026-11-28 17:30:25 | [askama_gettext](https://crates.io/crates/askama_gettext) | 0.1.0 | 0 | gettext for Askama templates: __/__p/__n in the template, extraction via Askama… |
+| 2026-11-28 17:31:14 | [oxicrypt-platform](https://crates.io/crates/oxicrypt-platform) | 0.27.0 | 0 | The module's own platform calls: the operating-system random generator, the pro… |
+| 2026-11-28 17:34:18 | [reserve_namespace_foo](https://crates.io/crates/reserve_namespace_foo) | 0.0.0 | 0 | Reserved name in the `reserve_namespace_` namespace. No functionality yet. Cont… |
+| 2026-11-28 17:34:20 | [reserve_namespace_bar](https://crates.io/crates/reserve_namespace_bar) | 0.0.0 | 0 | Reserved name in the `reserve_namespace_` namespace. No functionality yet. Cont… |
+| 2026-11-28 17:34:47 | [xorevia-mcp](https://crates.io/crates/xorevia-mcp) | 0.0.1-alpha.2 | 0 | Xorevia 组件:AI MCP 服务端(Model Context Protocol,Streamable HTTP,零第三方 SDK) |
+| 2026-11-28 17:35:55 | [quon-wt](https://crates.io/crates/quon-wt) | 0.1.0 | 0 | Sans-I/O WebTransport over HTTP/3 (RFC 9220, RFC 9297, draft-ietf-webtrans-http… |
+| 2026-11-28 17:36:59 | [caroli-green](https://crates.io/crates/caroli-green) | 0.1.0 | 0 | Steady-state transport with Green's functions: lead modes and self-energies, re… |
+| 2026-11-28 17:45:26 | [sequoia-render-ash](https://crates.io/crates/sequoia-render-ash) | 0.1.7 | 0 | Sequoia GUI framework — experimental pure-ash Vulkan renderer |
+| 2026-11-28 17:45:38 | [fraypad_server_core](https://crates.io/crates/fraypad_server_core) | 0.4.1 | 0 | Backend-agnostic session, routing, and rumble logic for Fraypad servers. |
+| 2026-11-28 17:46:24 | [quon-masque](https://crates.io/crates/quon-masque) | 0.1.0 | 0 | Sans-I/O MASQUE (CONNECT-UDP RFC 9298 and CONNECT-IP RFC 9484) directly over qu… |
+| 2026-11-28 17:47:09 | [caroli-torus](https://crates.io/crates/caroli-torus) | 0.1.0 | 0 | Tight-binding Hamiltonians on periodic 2D supercells (tori) for caroli: kinetic… |
+| 2026-11-28 17:49:03 | [wg-session](https://crates.io/crates/wg-session) | 0.1.0 | 0 | Sessions on demand for plain WireGuard on top of wirefeather: handshakes only w… |
+| 2026-11-28 17:50:21 | [crawlora-linkedin](https://crates.io/crates/crawlora-linkedin) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted LinkedIn API. Requires a Crawlora API k… |
+| 2026-11-28 17:51:28 | [xorevia-mirror](https://crates.io/crates/xorevia-mirror) | 0.0.1-alpha.2 | 0 | Xorevia 组件：请求镜像（Nginx ngx_http_mirror_module 的等价物） |
+| 2026-11-28 17:53:05 | [behin-dwg](https://crates.io/crates/behin-dwg) | 0.1.0 | 0 | Read and write AutoCAD .dwg files (R13–R2018), based on the Open Design Specifi… |
+| 2026-11-28 17:53:27 | [oel-ocr-eval](https://crates.io/crates/oel-ocr-eval) | 0.1.0 | 0 | Deterministic OCR evaluation metrics (CER, WER, edit operations) and CTC decodi… |
+| 2026-11-28 17:56:10 | [xorevia-multipart](https://crates.io/crates/xorevia-multipart) | 0.0.1-alpha.2 | 0 | Xorevia 组件：multipart/form-data 提取器（文本与文件字段） |
+| 2026-11-28 17:56:54 | [quon-tokio](https://crates.io/crates/quon-tokio) | 0.1.0 | 0 | Ergonomic Send + Sync Tokio async adapter over quon-uring's thread-per-core End… |
+| 2026-11-28 17:57:20 | [caroli-born](https://crates.io/crates/caroli-born) | 0.1.0 | 0 | Disorder-averaged Green's functions in the self-consistent Born approximation f… |
+| 2026-11-28 17:59:10 | [hwctl-core](https://crates.io/crates/hwctl-core) | 0.1.0 | 0 | Shared models, safety rails, sensor parsers, registries, and backend traits for… |
+| 2026-11-28 17:59:13 | [appsnap-core](https://crates.io/crates/appsnap-core) | 0.1.0 | 0 | Core IR, collector trait, ADR-006 denylist, secret redactor, budgeted text rend… |
+| 2026-11-28 17:59:45 | [appsnap-cdp](https://crates.io/crates/appsnap-cdp) | 0.1.0 | 0 | Pure-Rust loopback Chrome DevTools Protocol (CDP) collectors for appsnap. |
+| 2026-11-28 17:59:45 | [hwctl-serial](https://crates.io/crates/hwctl-serial) | 0.1.0 | 0 | Serial port discovery, sensor reading, and board flashing backend for hwctl |
+| 2026-11-28 17:59:54 | [hwctl-usb](https://crates.io/crates/hwctl-usb) | 0.1.0 | 0 | Pure-Rust USB enumeration and safe transfer backend for hwctl |
+| 2026-11-28 18:00:56 | [rlease](https://crates.io/crates/rlease) | 0.2.0 | 0 | Interactive release and install runner for registered projects |
+| 2026-11-28 18:04:26 | [fencelog-core](https://crates.io/crates/fencelog-core) | 0.1.0 | 0 | Sans-IO protocol core for Fencelog. |
+| 2026-11-28 18:04:30 | [fencelog](https://crates.io/crates/fencelog) | 0.1.0 | 0 | Durable, append-only logs on object storage such as S3. |
+| 2026-11-28 18:04:51 | [xorevia-proxy-cache](https://crates.io/crates/xorevia-proxy-cache) | 0.0.1-alpha.2 | 0 | Xorevia 组件：进程内 HTTP 响应缓存（proxy_cache 安全子集） |
+| 2026-11-28 18:05:56 | [dokime-derive](https://crates.io/crates/dokime-derive) | 0.1.6 | 0 | Data-only protobuf derives for the Dokime Rust SDK. |
+| 2026-11-28 18:06:28 | [dokime-protocol](https://crates.io/crates/dokime-protocol) | 0.1.6 | 0 | Dokime v1 protobuf contracts and the vendored Harmos transport. |
+| 2026-11-28 18:06:56 | [appsnap-native](https://crates.io/crates/appsnap-native) | 0.1.0 | 0 | Background-only, read-only native desktop collectors (UIA, sockets, logs, stora… |
+| 2026-11-28 18:07:21 | [quon](https://crates.io/crates/quon) | 0.1.0 | 0 | Quon: pure-Rust layered QUIC stack (no_std core, BBRv3/CUBIC, TLS 1.3, io_uring… |
+| 2026-11-28 18:07:33 | [caroli-keldysh](https://crates.io/crates/caroli-keldysh) | 0.1.0 | 0 | Non-equilibrium steady state of two-terminal devices for caroli: lesser Green's… |
+| 2026-11-28 18:08:05 | [behin-dwg-render](https://crates.io/crates/behin-dwg-render) | 0.1.0 | 0 | Scene building, shading and vector export (SVG, PDF, GeoJSON, KML) for .dwg and… |
+| 2026-11-28 18:08:23 | [dokime-storage](https://crates.io/crates/dokime-storage) | 0.1.6 | 0 | Durable execution evidence in SQLite and Arrow IPC. |
+| 2026-11-28 18:09:52 | [behin-dwg-gl](https://crates.io/crates/behin-dwg-gl) | 0.1.0 | 0 | Retained OpenGL 3.3 / ES 3.0 drawing of .dwg and .dxf scenes, with no window sy… |
+| 2026-11-28 18:10:51 | [behin-dwg-cli](https://crates.io/crates/behin-dwg-cli) | 0.1.0 | 0 | Inspect .dwg files |
+| 2026-11-28 18:11:25 | [behin-dwg-viewer](https://crates.io/crates/behin-dwg-viewer) | 0.1.0 | 0 | Desktop viewer for .dwg and .dxf files |
+| 2026-11-28 18:11:56 | [pekv-web](https://crates.io/crates/pekv-web) | 0.1.0 | 0 | Axum HTTP/SSE multi-tenant state, typed KV, ACL workflow, topic pub/sub, and br… |
+| 2026-11-28 18:13:15 | [lifeboat-core](https://crates.io/crates/lifeboat-core) | 0.1.1 | 0 | Lifeboat domain model, policies and ports. Performs no I/O. |
+| 2026-11-28 18:13:37 | [lifeboat-config](https://crates.io/crates/lifeboat-config) | 0.1.1 | 0 | Versioned lifeboat.toml schema and validation |
+| 2026-11-28 18:13:47 | [lifeboat-adapters](https://crates.io/crates/lifeboat-adapters) | 0.1.1 | 0 | Declarative application adapters |
+| 2026-11-28 18:14:09 | [lifeboat-discovery](https://crates.io/crates/lifeboat-discovery) | 0.1.1 | 0 | Resolves a Compose project into the Lifeboat deployment model |
+| 2026-11-28 18:15:35 | [lifeboat-docker](https://crates.io/crates/lifeboat-docker) | 0.1.1 | 0 | Docker Engine adapter implementing the Lifeboat container-runtime port |
+| 2026-11-28 18:17:11 | [appsnap-mcp](https://crates.io/crates/appsnap-mcp) | 0.1.0 | 0 | Stdio JSON-RPC 2.0 MCP server for appsnap. |
+| 2026-11-28 18:17:53 | [caroli-kpm](https://crates.io/crates/caroli-kpm) | 0.1.0 | 0 | Kernel polynomial method for caroli: Chebyshev moments, Jackson kernel, densiti… |
 
 ## Data source
 

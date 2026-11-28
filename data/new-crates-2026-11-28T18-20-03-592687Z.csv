@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T17:21:25.795734Z,xorevia-location,0.0.1-alpha.2,0,0,,nginx location 匹配算法：精确 / 最长前缀 / ^~ / 正则
+2026-11-28T17:21:47.371541Z,nostr-terminal-client,0.1.0,0,0,https://github.com/nao1215/social-terminal-clients,"Nostr full-screen client and commands for profiles, timelines, notifications and signed public notes."
+2026-11-28T17:23:28.420491Z,brine-test,0.1.1,0,0,https://github.com/devenjarvis/brine,"Given/When/Then for cargo test, driven by modules that `brine gen rust` generates from a spec"
+2026-11-28T17:23:39.366873Z,brine-core,0.1.1,0,0,https://github.com/devenjarvis/brine,"Parser, linter, generator and gate for Brine behavior specs"
+2026-11-28T17:23:48.860371Z,brine-cli,0.1.1,0,0,https://github.com/devenjarvis/brine,"The brine command: lint, fmt, checklist, gen, scaffold, seal and gate for behavior specs"
+2026-11-28T17:23:53.476101Z,reserve-namespace,0.2.0,0,0,https://github.com/Thomas-Mewily/reserve-namespace,"Reserve crate names on crates.io, only behind a mandatory personal namespace (no name squatting)."
+2026-11-28T17:24:17.076428Z,caroli-dense,0.1.0,0,0,https://github.com/Arnwald/caroli,"Dense complex kernels for caroli: Schur decomposition and reordering, LU, QR, SVD and matrix products (Apple Accelerate on macOS, faer elsewhere)."
+2026-11-28T17:24:17.704452Z,caroli-lattice,0.1.0,0,0,https://github.com/Arnwald/caroli,"Lattices, finite regions and transport slices for caroli."
+2026-11-28T17:24:19.416954Z,caroli-model,0.1.0,0,0,https://github.com/Arnwald/caroli,"Tight-binding models for caroli: on-site and hopping matrices, dense, sparse and Bloch Hamiltonians, magnetic fields, BHZ presets, continuum k·p models."
+2026-11-28T17:24:22.05272Z,caroli-disorder,0.1.0,0,0,https://github.com/Arnwald/caroli,"Disorder for caroli: reproducible random streams, Anderson disorder and classical magnetic impurities."
+2026-11-28T17:24:22.537077Z,caroli-gpu,0.1.0,0,0,https://github.com/Arnwald/caroli,"GPU backends for caroli: Chebyshev kernels (KPM moments, time propagation) on Metal and CUDA, quantum-walk sweeps on Metal."
+2026-11-28T17:25:27.817788Z,quon-uring,0.1.0,0,0,https://github.com/quic-rs/quic,"Completion-first, thread-per-core zero-copy I/O data plane (Linux io_uring registered SlabPool buffers, UDP GSO/GRO, SO_TXTIME pacing, eBPF/cBPF SO_REUSEPORT QUIC-LB routing, cross-platform fallback)"
+2026-11-28T17:26:06.637242Z,xorevia-mail,0.0.1-alpha.2,0,0,,Xorevia 组件：POP3 / IMAP / SMTP 邮件代理（auth_http 认证回调 / STARTTLS / 上游转发）
+2026-11-28T17:29:04.225573Z,crcbl-error,0.22.0,0,0,https://github.com/kryptic-sh/crcbl,"Crucible's `#[derive(Error)]`: `Display`, `Error` and `From` for an error type, from its `#[error]` messages"
+2026-11-28T17:30:02.345531Z,airsdk-openrouter,0.1.0,0,0,https://github.com/airsstack/airsdk,Unofficial Rust SDK for the OpenRouter API.
+2026-11-28T17:30:25.226223Z,askama_gettext,0.1.0,0,0,https://github.com/radiosilence/askama-gettext,"gettext for Askama templates: __/__p/__n in the template, extraction via Askama's own parser, CLDR plural selection"
+2026-11-28T17:31:14.387155Z,oxicrypt-platform,0.27.0,0,0,https://github.com/oxiforge/oxicrypt,"The module's own platform calls: the operating-system random generator, the process id, and a process-aware spin cell."
+2026-11-28T17:34:18.189284Z,reserve_namespace_foo,0.0.0,0,0,,Reserved name in the `reserve_namespace_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T17:34:20.672931Z,reserve_namespace_bar,0.0.0,0,0,,Reserved name in the `reserve_namespace_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T17:34:47.516335Z,xorevia-mcp,0.0.1-alpha.2,0,0,,"Xorevia 组件:AI MCP 服务端(Model Context Protocol,Streamable HTTP,零第三方 SDK)"
+2026-11-28T17:35:55.720699Z,quon-wt,0.1.0,0,0,https://github.com/quic-rs/quic,"Sans-I/O WebTransport over HTTP/3 (RFC 9220, RFC 9297, draft-ietf-webtrans-http3) directly over quon-h3 and quon-core"
+2026-11-28T17:36:59.485284Z,caroli-green,0.1.0,0,0,https://github.com/Arnwald/caroli,"Steady-state transport with Green's functions: lead modes and self-energies, recursive Green's function, nested dissection, Caroli transmissions, scattering matrix and states."
+2026-11-28T17:45:26.867085Z,sequoia-render-ash,0.1.7,0,0,,Sequoia GUI framework — experimental pure-ash Vulkan renderer
+2026-11-28T17:45:38.538065Z,fraypad_server_core,0.4.1,0,0,https://github.com/fraypad-hq/fraypad,"Backend-agnostic session, routing, and rumble logic for Fraypad servers."
+2026-11-28T17:46:24.843647Z,quon-masque,0.1.0,0,0,https://github.com/quic-rs/quic,Sans-I/O MASQUE (CONNECT-UDP RFC 9298 and CONNECT-IP RFC 9484) directly over quon-h3 and quon-core
+2026-11-28T17:47:09.248386Z,caroli-torus,0.1.0,0,0,https://github.com/Arnwald/caroli,"Tight-binding Hamiltonians on periodic 2D supercells (tori) for caroli: kinetic part in k space through FFTs, local potentials in real space."
+2026-11-28T17:49:03.153618Z,wg-session,0.1.0,0,0,https://github.com/anmshkmr/wg-session,"Sessions on demand for plain WireGuard on top of wirefeather: handshakes only with peers that have traffic, allowed-IP checks, stall reports. no_std, allocation-free, sans-I/O."
+2026-11-28T17:50:21.275602Z,crawlora-linkedin,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-linkedin,Typed Rust client for Crawlora's hosted LinkedIn API. Requires a Crawlora API key.
+2026-11-28T17:51:28.114518Z,xorevia-mirror,0.0.1-alpha.2,0,0,,Xorevia 组件：请求镜像（Nginx ngx_http_mirror_module 的等价物）
+2026-11-28T17:53:05.533111Z,behin-dwg,0.1.0,0,0,https://github.com/BehinLabs/behin-dwg,"Read and write AutoCAD .dwg files (R13–R2018), based on the Open Design Specification"
+2026-11-28T17:53:27.020919Z,oel-ocr-eval,0.1.0,0,0,https://github.com/HZLMaminirinaRH/oel-ocr1,"Deterministic OCR evaluation metrics (CER, WER, edit operations) and CTC decoding primitives."
+2026-11-28T17:56:10.494502Z,xorevia-multipart,0.0.1-alpha.2,0,0,,Xorevia 组件：multipart/form-data 提取器（文本与文件字段）
+2026-11-28T17:56:54.097581Z,quon-tokio,0.1.0,0,0,https://github.com/quic-rs/quic,Ergonomic Send + Sync Tokio async adapter over quon-uring's thread-per-core Endpoint runtime
+2026-11-28T17:57:20.452118Z,caroli-born,0.1.0,0,0,https://github.com/Arnwald/caroli,Disorder-averaged Green's functions in the self-consistent Born approximation for caroli.
+2026-11-28T17:59:10.198882Z,hwctl-core,0.1.0,0,0,https://github.com/acus9345/hwctl,"Shared models, safety rails, sensor parsers, registries, and backend traits for hwctl"
+2026-11-28T17:59:13.117765Z,appsnap-core,0.1.0,0,0,https://github.com/acus9345/appsnap,"Core IR, collector trait, ADR-006 denylist, secret redactor, budgeted text renderer, diff engine, and snapshot store for appsnap."
+2026-11-28T17:59:45.097572Z,appsnap-cdp,0.1.0,0,0,https://github.com/acus9345/appsnap,Pure-Rust loopback Chrome DevTools Protocol (CDP) collectors for appsnap.
+2026-11-28T17:59:45.352281Z,hwctl-serial,0.1.0,0,0,https://github.com/acus9345/hwctl,"Serial port discovery, sensor reading, and board flashing backend for hwctl"
+2026-11-28T17:59:54.533815Z,hwctl-usb,0.1.0,0,0,https://github.com/acus9345/hwctl,Pure-Rust USB enumeration and safe transfer backend for hwctl
+2026-11-28T18:00:56.334674Z,rlease,0.2.0,0,0,https://github.com/cesarferreira/rlease,Interactive release and install runner for registered projects
+2026-11-28T18:04:26.696499Z,fencelog-core,0.1.0,0,0,https://github.com/salman-frs/fencelog,Sans-IO protocol core for Fencelog.
+2026-11-28T18:04:30.05991Z,fencelog,0.1.0,0,0,https://github.com/salman-frs/fencelog,"Durable, append-only logs on object storage such as S3."
+2026-11-28T18:04:51.925314Z,xorevia-proxy-cache,0.0.1-alpha.2,0,0,,Xorevia 组件：进程内 HTTP 响应缓存（proxy_cache 安全子集）
+2026-11-28T18:05:56.736148Z,dokime-derive,0.1.6,0,0,https://github.com/stokker-technologies/dokime,Data-only protobuf derives for the Dokime Rust SDK.
+2026-11-28T18:06:28.894067Z,dokime-protocol,0.1.6,0,0,https://github.com/stokker-technologies/dokime,Dokime v1 protobuf contracts and the vendored Harmos transport.
+2026-11-28T18:06:56.62623Z,appsnap-native,0.1.0,0,0,https://github.com/acus9345/appsnap,"Background-only, read-only native desktop collectors (UIA, sockets, logs, storage) for appsnap."
+2026-11-28T18:07:21.534204Z,quon,0.1.0,0,0,https://github.com/quic-rs/quic,"Quon: pure-Rust layered QUIC stack (no_std core, BBRv3/CUBIC, TLS 1.3, io_uring/IOCP, Tokio, HTTP/3, WebTransport, MASQUE)"
+2026-11-28T18:07:33.922945Z,caroli-keldysh,0.1.0,0,0,https://github.com/Arnwald/caroli,"Non-equilibrium steady state of two-terminal devices for caroli: lesser Green's function, bond currents, occupations."
+2026-11-28T18:08:05.691589Z,behin-dwg-render,0.1.0,0,0,https://github.com/BehinLabs/behin-dwg,"Scene building, shading and vector export (SVG, PDF, GeoJSON, KML) for .dwg and .dxf drawings"
+2026-11-28T18:08:23.637241Z,dokime-storage,0.1.6,0,0,https://github.com/stokker-technologies/dokime,Durable execution evidence in SQLite and Arrow IPC.
+2026-11-28T18:09:52.755193Z,behin-dwg-gl,0.1.0,0,0,https://github.com/BehinLabs/behin-dwg,"Retained OpenGL 3.3 / ES 3.0 drawing of .dwg and .dxf scenes, with no window system"
+2026-11-28T18:10:51.709377Z,behin-dwg-cli,0.1.0,0,0,https://github.com/BehinLabs/behin-dwg,Inspect .dwg files
+2026-11-28T18:11:25.674681Z,behin-dwg-viewer,0.1.0,0,0,https://github.com/BehinLabs/behin-dwg,Desktop viewer for .dwg and .dxf files
+2026-11-28T18:11:56.186401Z,pekv-web,0.1.0,0,0,https://github.com/shavac/pekv-web,"Axum HTTP/SSE multi-tenant state, typed KV, ACL workflow, topic pub/sub, and browser SDK layer for pekv"
+2026-11-28T18:13:15.809659Z,lifeboat-core,0.1.1,0,0,https://github.com/nky001/lifeboat,"Lifeboat domain model, policies and ports. Performs no I/O."
+2026-11-28T18:13:37.058451Z,lifeboat-config,0.1.1,0,0,https://github.com/nky001/lifeboat,Versioned lifeboat.toml schema and validation
+2026-11-28T18:13:47.292265Z,lifeboat-adapters,0.1.1,0,0,https://github.com/nky001/lifeboat,Declarative application adapters
+2026-11-28T18:14:09.787749Z,lifeboat-discovery,0.1.1,0,0,https://github.com/nky001/lifeboat,Resolves a Compose project into the Lifeboat deployment model
+2026-11-28T18:15:35.1215Z,lifeboat-docker,0.1.1,0,0,https://github.com/nky001/lifeboat,Docker Engine adapter implementing the Lifeboat container-runtime port
+2026-11-28T18:17:11.947398Z,appsnap-mcp,0.1.0,0,0,https://github.com/acus9345/appsnap,Stdio JSON-RPC 2.0 MCP server for appsnap.
+2026-11-28T18:17:53.316511Z,caroli-kpm,0.1.0,0,0,https://github.com/Arnwald/caroli,"Kernel polynomial method for caroli: Chebyshev moments, Jackson kernel, densities of states and Kubo–Bastin conductivities."
