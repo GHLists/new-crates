@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T22:25:29.73102Z,rsutil-retry,0.1.0,0,0,https://github.com/Vider06/rust-utils,"Retry policies with bounded attempts, exponential backoff, jitter, and deadlines"
+2026-11-28T22:26:43.79506Z,hexga_update,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:27:58.767772Z,nakkash-machine,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:28:05.32515Z,mdkg-lock,0.0.1,0,0,https://github.com/mdkg-dev/mdkg,Placeholder; the real crate ships with mdkg 0.7.5
+2026-11-28T22:28:07.442513Z,mdkg-api,0.0.1,0,0,https://github.com/mdkg-dev/mdkg,Placeholder; the real crate ships with mdkg 0.7.5
+2026-11-28T22:28:17.727974Z,pactum-syntax,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,Shared syn/quote expansion engine for pactum procedural macros
+2026-11-28T22:28:42.818526Z,pactum-annotations-macros,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,"Proc-macros for pactum-annotations (Model, PactumModel, pactum_rule, define_rule)"
+2026-11-28T22:29:08.198261Z,pactum-annotations,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,Declarative field normalization and validation for pactum contracts
+2026-11-28T22:29:14.190604Z,breadbox,0.0.1-alpha.1,0,0,https://github.com/iamdevstand/breadbox,Rust build system for desktop applications
+2026-11-28T22:29:32.457852Z,icedwright-probe-macros,0.1.0,0,0,https://github.com/sam-ruff/icedwright,Derives for icedwright-probe: typed test ids and the Messages variant table
+2026-11-28T22:29:33.221245Z,icedwright-types,0.1.0,0,0,https://github.com/sam-ruff/icedwright,"Shared types for icedwright: roles and capabilities, pixel units, virtual time, frames, key chords and the Messages trait"
+2026-11-28T22:29:33.988685Z,pactum-core,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,"Pactum codecs, errors, envelopes, routes, and contract catalog primitives"
+2026-11-28T22:29:34.614529Z,icedwright-protocol,0.1.0,0,0,https://github.com/sam-ruff/icedwright,Wire types for icedwright: the raw semantic tree a live app records and the typed remote protocol
+2026-11-28T22:29:35.510086Z,icedwright-trace,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"The icedwright trace format: a deterministic .iwtrace archive of every step a test took, with its writer, reader and comparison"
+2026-11-28T22:29:37.639628Z,icedwright-probe,0.1.0,0,0,https://github.com/sam-ruff/icedwright,"What an iced app links for icedwright: semantic annotations, typed test ids and named tasks, all pass-through unless a feature turns them on"
+2026-11-28T22:29:56.898658Z,pactum-macros,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,"Proc-macros for pactum contract exports, rules, and command catalogs"
+2026-11-28T22:30:23.756081Z,pactum,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,"Transport-free Rust wire contracts & shared pure business logic: annotate, validate, encode, decode"
+2026-11-28T22:33:55.702528Z,icedwright-semantics,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"The icedwright semantic tree: inference from recorded widget operations, stable node paths, hit testing, diffs and YAML"
+2026-11-28T22:35:28.121182Z,rsutil-shutdown,0.1.0,0,0,https://github.com/Vider06/rust-utils,Cooperative graceful-shutdown signalling for Rust applications
+2026-11-28T22:36:57.051157Z,hexga_draw,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:37:37.854712Z,atomic-circuit-breaker,10.11.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency, lock-free atomic sliding-window circuit breaker with CAS probe gating, monotonic clock support, and RAII guards."
+2026-11-28T22:37:39.783442Z,cidr-radix,10.11.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency, zero-allocation IPv4/IPv6 CIDR parsing, bitmask matching, canonicalization, and radix-indexed IpCidrSet lookup."
+2026-11-28T22:37:42.010917Z,token-bucket,10.11.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency, lock-free atomic GCRA, Fixed-Window, Token-Bucket, and 64-way sharded bounded keyed rate-limiting engine."
+2026-11-28T22:38:04.281363Z,nakkash-hash,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:40:44.763659Z,cargo-pactum,0.1.0,0,0,https://github.com/kevinrodriguez-io/pactum,"CLI for pactum contracts: init, add, bindgen, skill, check, diff, schema, and openapi"
+2026-11-28T22:42:59.853364Z,hyperlane-plugin-circuit-breaker,22.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A lock-free atomic sliding-window HTTP circuit breaker plugin for the Hyperlane framework with route-prefix scoping, configurable failure-status predicates, Closed/Open/HalfOpen atomic probe gating,…"
+2026-11-28T22:43:01.934184Z,hyperlane-plugin-concurrency,22.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A lock-free atomic global and per-route-prefix in-flight concurrency limiter and adaptive load-shedding plugin for the Hyperlane framework with optional bounded Tokio Semaphore queuing, leak-proof RA…"
+2026-11-28T22:43:48.870152Z,tempering-bevy,0.1.0,0,0,https://github.com/sunsided/tempering,Bevy plugin that advances tempering and femto solvers by a work budget per frame.
+2026-11-28T22:44:23.2914Z,icedwright-locator,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"icedwright locators: queries by role, name, text and test id over a semantic tree, with strict resolution, suggestions and the selector syntax"
+2026-11-28T22:45:04.298863Z,prodrome-derive,0.10.1,0,0,https://github.com/fulfilium/prodrome,The derive macro of the literal codec of prodrome-data and prodrome-core
+2026-11-28T22:45:06.170147Z,prodrome-data,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The data of a prodrome store: values, events, objects and their names"
+2026-11-28T22:45:07.807955Z,prodrome-declared,0.10.1,0,0,https://github.com/fulfilium/prodrome,"Schemas of a prodrome store declared as text at run time, admitted only when their laws hold"
+2026-11-28T22:45:08.154691Z,prodrome-memo,0.10.1,0,0,https://github.com/fulfilium/prodrome,"Caches of a prodrome store, as tabulations of pure functions"
+2026-11-28T22:45:08.679658Z,prodrome-term,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The terms of FPL as data: their smart constructors, their canonical print and their parse"
+2026-11-28T22:46:28.23226Z,hyperlane-plugin-idempotency,22.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A production HTTP Idempotency-Key middleware plugin for the Hyperlane framework featuring XxHash3_64 request fingerprinting (422 mismatch), 64-way sharded bounded InMemoryIdempotencyStore + async Ide…"
+2026-11-28T22:46:46.73628Z,doppler-md,0.1.0,0,0,https://github.com/DocSlurp/doppler,"PDF to Markdown: converts the XHTML that Doppler's pdftotext writes (words, boxes, rules) into Markdown with tables, headings, lists and math. Library, the doppler-md filter and the pdftomarkdown dri…"
+2026-11-28T22:47:10.318884Z,hexga_plugin,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:48:10.992351Z,nakkash-videotoolbox,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:51:22.883039Z,evalcraft,1.0.0,0,0,https://cursor.com/codebase/walder-pinheiro/evals-framework,"Núcleo do evalcraft: evals declarativos e programáticos sobre prompts, para qualquer modelo."
+2026-11-28T22:51:35.957424Z,evalcraft-providers,1.0.0,0,0,https://cursor.com/codebase/walder-pinheiro/evals-framework,"Providers do evalcraft: OpenAI-compatible, Anthropic e comando externo."
+2026-11-28T22:51:48.403713Z,evalcraft-cli,1.0.0,0,0,https://cursor.com/codebase/walder-pinheiro/evals-framework,CLI do evalcraft: crie e rode evals de prompts sem escrever código.
+2026-11-28T22:54:20.695322Z,icedwright-check,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"Pure actionability, click placement, input events, assertion evaluation and the retry policy shared by the icedwright harness and remote client"
+2026-11-28T22:56:12.23249Z,rsutil-fs,0.1.0,0,0,https://github.com/Vider06/rust-utils,"Atomic file replacement, bounded reads, and safe relative-path validation"
+2026-11-28T22:56:28.55636Z,hyperlane-plugin-ip-filter,22.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-allocation IP allowlist/denylist and anti-spoofing client IP extraction plugin for the Hyperlane framework with /8 radix-indexed CIDR lookup, IPv4-mapped IPv6 canonicalization, RFC 7239 Forwar…"
+2026-11-28T22:57:25.444623Z,hexga_extension,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:58:16.725987Z,nakkash-engine,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T23:00:05.191614Z,esp32-s3-cam-rs,0.1.1,0,0,https://github.com/jorgeandrecastro/esp32-s3-cam-rs,no_std camera driver for ESP32-S3 + OV3660 (DVP/DMA) with a one-call Wi-Fi web viewer built on esp-hal and Embassy.
+2026-11-28T23:04:17.159465Z,prodrome-dag,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The readings of a prodrome store: its DAG, the fold of its objects, policies and the proof of signatures"
+2026-11-28T23:04:42.880578Z,icedwright-macros,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"Procedural macros behind icedwright's sel!, chord! and keystroke!, which check selectors and key chords at compile time"
+2026-11-28T23:05:45.847248Z,rsutil-redact,0.1.0,0,0,https://github.com/Vider06/rust-utils,Redaction of registered secrets and debug-safe secret wrappers
+2026-11-28T23:06:27.735451Z,hyperlane-plugin-rewrite,22.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A high-performance HTTP URL rewrite and redirect plugin for the Hyperlane framework featuring canonical host/HTTPS enforcement (X-Forwarded-Proto aware), trailing-slash and duplicate-slash normalizat…"
+2026-11-28T23:07:38.79616Z,hexga_lang,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T23:08:23.012049Z,nakkash-edit,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T23:10:02.384095Z,wavl,0.1.0,0,0,https://github.com/llp42/wavl,"no_std intrusive WAVL tree, a sorted balanced binary tree after Haeupler, Sen and Tarjan's rank-balanced trees"
+2026-11-28T23:14:34.968173Z,icedwright,0.0.1,0,0,https://github.com/sam-ruff/icedwright,The icedwright test harness: run an iced 0.14 program headlessly on virtual time
+2026-11-28T23:14:52.183617Z,prodrome-digest,0.10.1,0,0,https://github.com/fulfilium/prodrome,"A summary tree over an append-only log, read through a view that fits a budget"
+2026-11-28T23:14:55.066551Z,rsutil-system,0.1.0,0,0,https://github.com/Vider06/rust-utils,"Portable operating-system, host, CPU, and memory information"
+2026-11-28T23:16:28.87512Z,hyperlane-plugin-webhook,22.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A production inbound HTTP webhook verification plugin for the Hyperlane framework featuring zero-allocation precomputed-midstate pure-Rust HMAC-SHA256 (Hex, Base64, and Stripe-style timestamped schem…"
+2026-11-28T23:17:52.144782Z,hexga_mod,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T23:17:52.432831Z,pp-doclayoutv4,0.1.0,0,0,https://github.com/omnidocai/PP-DocLayoutV4,"PP-DocLayoutV4 document layout analysis on ONNX Runtime: 25 layout classes, four-point boxes, reading order"
+2026-11-28T23:18:28.994288Z,nakkash-fonts,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."

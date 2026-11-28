@@ -8,62 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 22:21 UTC
+## Latest list — 2026-11-28 23:18 UTC
 
-New crates published between 2026-11-28 21:21 UTC and 2026-11-28 22:21 UTC.
+New crates published between 2026-11-28 22:21 UTC and 2026-11-28 23:18 UTC.
 
-[Full CSV](data/new-crates-2026-11-28T22-21-49-046319Z.csv)
+[Full CSV](data/new-crates-2026-11-28T23-18-58-706609Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-28 21:21:25 | [xash3d-observer](https://crates.io/crates/xash3d-observer) | 0.1.0 | 0 | Library to monitor Xash3D game servers |
-| 2026-11-28 21:25:16 | [machines](https://crates.io/crates/machines) | 0.0.0 | 0 | Picture Edward Kmett's Haskell machines, but for Rust. Built on affine-cat. |
-| 2026-11-28 21:25:24 | [hexga_graph](https://crates.io/crates/hexga_graph) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 21:25:53 | [limonite-wasm-macro](https://crates.io/crates/limonite-wasm-macro) | 0.1.0 | 0 | The #[wasm] attribute of limonite-wasm |
-| 2026-11-28 21:26:42 | [xdns-wire](https://crates.io/crates/xdns-wire) | 0.1.0 | 0 | DNS messages as bytes and as values, without any network: names, records, EDNS… |
-| 2026-11-28 21:26:44 | [xdns](https://crates.io/crates/xdns) | 0.1.0 | 0 | A DNS resolver that follows the resolvers of the host as they change: every rec… |
-| 2026-11-28 21:27:18 | [oikot](https://crates.io/crates/oikot) | 0.0.0 | 0 | tokio, only inside-out. |
-| 2026-11-28 21:27:26 | [viewport-lib-liquid](https://crates.io/crates/viewport-lib-liquid) | 0.1.0 | 0 | Bodies of liquid for viewport-lib: surfaces, their look, ripples, and depth and… |
-| 2026-11-28 21:29:02 | [fnirsi-protocol](https://crates.io/crates/fnirsi-protocol) | 0.1.0 | 0 | no_std wire format of the FNIRSI IPS3608 / DPS-150 power supply serial protocol |
-| 2026-11-28 21:29:08 | [fnirsi-psu](https://crates.io/crates/fnirsi-psu) | 0.1.0 | 0 | Device API for FNIRSI IPS3608 / DPS-150 programmable power supplies |
-| 2026-11-28 21:29:16 | [fnirsi](https://crates.io/crates/fnirsi) | 0.1.0 | 0 | Command line, terminal UI and MCP server for FNIRSI IPS3608 / DPS-150 power sup… |
-| 2026-11-28 21:29:31 | [fiducial-declare](https://crates.io/crates/fiducial-declare) | 0.43.0 | 0 | The one-way gate between a private document workbench and production: session w… |
-| 2026-11-28 21:29:31 | [site-paths](https://crates.io/crates/site-paths) | 0.1.0 | 0 | Stop your site from telling strangers which private routes exist: a wall for ax… |
-| 2026-11-28 21:31:48 | [embedded-pet](https://crates.io/crates/embedded-pet) | 0.1.0 | 0 | no_std decoder/encoder for ISO 11784/11785 animal-identification RFID transpond… |
-| 2026-11-28 21:32:55 | [codama-visitors-core](https://crates.io/crates/codama-visitors-core) | 2.0.0-rc.0 | 0 | Visit and transform Codama nodes |
-| 2026-11-28 21:32:56 | [codama-validators](https://crates.io/crates/codama-validators) | 2.0.0-rc.0 | 0 | Validate Codama nodes |
-| 2026-11-28 21:35:37 | [hexga_game](https://crates.io/crates/hexga_game) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 21:35:57 | [baqueano-lineage](https://crates.io/crates/baqueano-lineage) | 0.1.0 | 0 | Read, query, check and diff Nextflow data lineage stores (local, S3, GCS, Azure… |
-| 2026-11-28 21:35:57 | [baqueano-replay](https://crates.io/crates/baqueano-replay) | 0.1.0 | 0 | Record/replay proxy for LLM HTTP APIs, for offline Nextflow agent tests (pre-al… |
-| 2026-11-28 21:35:58 | [baqueano-mcp](https://crates.io/crates/baqueano-mcp) | 0.1.0 | 0 | Read-only MCP server that lets AI agents query Nextflow data lineage stores. |
-| 2026-11-28 21:38:55 | [withone-github](https://crates.io/crates/withone-github) | 0.1.0 | 0 | Typed github actions for the One SDK. |
-| 2026-11-28 21:42:57 | [crisol-chem-model](https://crates.io/crates/crisol-chem-model) | 1.12.0 | 0 | Egui-free chemistry model for Crisol: molecules, reactions, spectra, selection,… |
-| 2026-11-28 21:45:51 | [hexga_tree](https://crates.io/crates/hexga_tree) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 21:45:52 | [ohi-sdk](https://crates.io/crates/ohi-sdk) | 0.18.8-alpha.1 | 0 | Search ontologies on ohi.dev, inspect their metadata and download their files. |
-| 2026-11-28 21:50:23 | [hydrav](https://crates.io/crates/hydrav) | 0.2.0 | 0 | Hydrav - simple English programming with Rust, Python and JS ecosystems |
-| 2026-11-28 21:51:15 | [beaconcrypt-crypto](https://crates.io/crates/beaconcrypt-crypto) | 0.7.0 | 0 | Portable RustCrypto and Dalek primitives for beaconcrypt |
-| 2026-11-28 21:53:58 | [rotary-sha256](https://crates.io/crates/rotary-sha256) | 0.1.0 | 0 | Multi-buffer SHA-256 that keeps every SIMD lane busy across messages of any len… |
-| 2026-11-28 21:54:20 | [hazard3-hcsr04](https://crates.io/crates/hazard3-hcsr04) | 0.2.0 | 0 | Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hazar… |
-| 2026-11-28 21:56:03 | [hexga_physic](https://crates.io/crates/hexga_physic) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 22:04:19 | [rsutil-artifact](https://crates.io/crates/rsutil-artifact) | 0.1.0 | 0 | SHA-256 checksums, Ed25519 signature verification, and semantic-version checks |
-| 2026-11-28 22:04:52 | [pipsy](https://crates.io/crates/pipsy) | 0.1.0 | 0 | Big, friendly SVG illustrations for web apps: compile-time embedding, typed acc… |
-| 2026-11-28 22:05:02 | [rsutil-bytes](https://crates.io/crates/rsutil-bytes) | 0.1.0 | 0 | Bounded binary readers, endian conversions, and human-readable byte formatting |
-| 2026-11-28 22:05:08 | [mcpspy](https://crates.io/crates/mcpspy) | 0.2.0 | 0 | Zero-config stdio MCP proxy, latency profiler, and token usage auditor in Rust |
-| 2026-11-28 22:05:39 | [rsutil-runner](https://crates.io/crates/rsutil-runner) | 0.1.0 | 0 | Controlled child-process execution with timeouts and bounded output |
-| 2026-11-28 22:06:17 | [hexga_server](https://crates.io/crates/hexga_server) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 22:06:21 | [rsutil-config](https://crates.io/crates/rsutil-config) | 0.1.0 | 0 | Environment-variable parsing and configuration validation helpers |
-| 2026-11-28 22:07:12 | [rsutil-clip](https://crates.io/crates/rsutil-clip) | 0.1.0 | 0 | Cross-platform text clipboard access for desktop applications |
-| 2026-11-28 22:07:28 | [nakkash](https://crates.io/crates/nakkash) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-28 22:07:33 | [nakkash-audio](https://crates.io/crates/nakkash-audio) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-28 22:07:38 | [nakkash-format](https://crates.io/crates/nakkash-format) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-28 22:07:42 | [nakkash-baked](https://crates.io/crates/nakkash-baked) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-28 22:07:47 | [nakkash-cli](https://crates.io/crates/nakkash-cli) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-28 22:09:34 | [dimedb-consensus](https://crates.io/crates/dimedb-consensus) | 0.3.0 | 0 | Consensus-based RPO=0 replication and active failover for dimeDB |
-| 2026-11-28 22:09:34 | [dimedb-replication](https://crates.io/crates/dimedb-replication) | 0.3.0 | 0 | Asynchronous TCP log shipping and warm standby replication for dimeDB |
-| 2026-11-28 22:12:31 | [zvidlib-h264-encoder](https://crates.io/crates/zvidlib-h264-encoder) | 0.5.3 | 0 | Pure-Rust H.264/AVC software encoder for zvidlib |
-| 2026-11-28 22:15:41 | [rsutil-lock](https://crates.io/crates/rsutil-lock) | 0.1.0 | 0 | Cross-process advisory file locks with bounded acquisition waits |
-| 2026-11-28 22:16:30 | [hexga_message](https://crates.io/crates/hexga_message) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 22:17:52 | [nakkash-encode](https://crates.io/crates/nakkash-encode) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:25:29 | [rsutil-retry](https://crates.io/crates/rsutil-retry) | 0.1.0 | 0 | Retry policies with bounded attempts, exponential backoff, jitter, and deadlines |
+| 2026-11-28 22:26:43 | [hexga_update](https://crates.io/crates/hexga_update) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:27:58 | [nakkash-machine](https://crates.io/crates/nakkash-machine) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:28:05 | [mdkg-lock](https://crates.io/crates/mdkg-lock) | 0.0.1 | 0 | Placeholder; the real crate ships with mdkg 0.7.5 |
+| 2026-11-28 22:28:07 | [mdkg-api](https://crates.io/crates/mdkg-api) | 0.0.1 | 0 | Placeholder; the real crate ships with mdkg 0.7.5 |
+| 2026-11-28 22:28:17 | [pactum-syntax](https://crates.io/crates/pactum-syntax) | 0.1.0 | 0 | Shared syn/quote expansion engine for pactum procedural macros |
+| 2026-11-28 22:28:42 | [pactum-annotations-macros](https://crates.io/crates/pactum-annotations-macros) | 0.1.0 | 0 | Proc-macros for pactum-annotations (Model, PactumModel, pactum_rule, define_rul… |
+| 2026-11-28 22:29:08 | [pactum-annotations](https://crates.io/crates/pactum-annotations) | 0.1.0 | 0 | Declarative field normalization and validation for pactum contracts |
+| 2026-11-28 22:29:14 | [breadbox](https://crates.io/crates/breadbox) | 0.0.1-alpha.1 | 0 | Rust build system for desktop applications |
+| 2026-11-28 22:29:32 | [icedwright-probe-macros](https://crates.io/crates/icedwright-probe-macros) | 0.1.0 | 0 | Derives for icedwright-probe: typed test ids and the Messages variant table |
+| 2026-11-28 22:29:33 | [icedwright-types](https://crates.io/crates/icedwright-types) | 0.1.0 | 0 | Shared types for icedwright: roles and capabilities, pixel units, virtual time,… |
+| 2026-11-28 22:29:33 | [pactum-core](https://crates.io/crates/pactum-core) | 0.1.0 | 0 | Pactum codecs, errors, envelopes, routes, and contract catalog primitives |
+| 2026-11-28 22:29:34 | [icedwright-protocol](https://crates.io/crates/icedwright-protocol) | 0.1.0 | 0 | Wire types for icedwright: the raw semantic tree a live app records and the typ… |
+| 2026-11-28 22:29:35 | [icedwright-trace](https://crates.io/crates/icedwright-trace) | 0.0.1 | 0 | The icedwright trace format: a deterministic .iwtrace archive of every step a t… |
+| 2026-11-28 22:29:37 | [icedwright-probe](https://crates.io/crates/icedwright-probe) | 0.1.0 | 0 | What an iced app links for icedwright: semantic annotations, typed test ids and… |
+| 2026-11-28 22:29:56 | [pactum-macros](https://crates.io/crates/pactum-macros) | 0.1.0 | 0 | Proc-macros for pactum contract exports, rules, and command catalogs |
+| 2026-11-28 22:30:23 | [pactum](https://crates.io/crates/pactum) | 0.1.0 | 0 | Transport-free Rust wire contracts & shared pure business logic: annotate, vali… |
+| 2026-11-28 22:33:55 | [icedwright-semantics](https://crates.io/crates/icedwright-semantics) | 0.0.1 | 0 | The icedwright semantic tree: inference from recorded widget operations, stable… |
+| 2026-11-28 22:35:28 | [rsutil-shutdown](https://crates.io/crates/rsutil-shutdown) | 0.1.0 | 0 | Cooperative graceful-shutdown signalling for Rust applications |
+| 2026-11-28 22:36:57 | [hexga_draw](https://crates.io/crates/hexga_draw) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:37:37 | [atomic-circuit-breaker](https://crates.io/crates/atomic-circuit-breaker) | 10.11.0 | 0 | Zero-dependency, lock-free atomic sliding-window circuit breaker with CAS probe… |
+| 2026-11-28 22:37:39 | [cidr-radix](https://crates.io/crates/cidr-radix) | 10.11.0 | 0 | Zero-dependency, zero-allocation IPv4/IPv6 CIDR parsing, bitmask matching, cano… |
+| 2026-11-28 22:37:42 | [token-bucket](https://crates.io/crates/token-bucket) | 10.11.0 | 0 | Zero-dependency, lock-free atomic GCRA, Fixed-Window, Token-Bucket, and 64-way… |
+| 2026-11-28 22:38:04 | [nakkash-hash](https://crates.io/crates/nakkash-hash) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:40:44 | [cargo-pactum](https://crates.io/crates/cargo-pactum) | 0.1.0 | 0 | CLI for pactum contracts: init, add, bindgen, skill, check, diff, schema, and o… |
+| 2026-11-28 22:42:59 | [hyperlane-plugin-circuit-breaker](https://crates.io/crates/hyperlane-plugin-circuit-breaker) | 22.14.0 | 0 | A lock-free atomic sliding-window HTTP circuit breaker plugin for the Hyperlane… |
+| 2026-11-28 22:43:01 | [hyperlane-plugin-concurrency](https://crates.io/crates/hyperlane-plugin-concurrency) | 22.14.0 | 0 | A lock-free atomic global and per-route-prefix in-flight concurrency limiter an… |
+| 2026-11-28 22:43:48 | [tempering-bevy](https://crates.io/crates/tempering-bevy) | 0.1.0 | 0 | Bevy plugin that advances tempering and femto solvers by a work budget per fram… |
+| 2026-11-28 22:44:23 | [icedwright-locator](https://crates.io/crates/icedwright-locator) | 0.0.1 | 0 | icedwright locators: queries by role, name, text and test id over a semantic tr… |
+| 2026-11-28 22:45:04 | [prodrome-derive](https://crates.io/crates/prodrome-derive) | 0.10.1 | 0 | The derive macro of the literal codec of prodrome-data and prodrome-core |
+| 2026-11-28 22:45:06 | [prodrome-data](https://crates.io/crates/prodrome-data) | 0.10.1 | 0 | The data of a prodrome store: values, events, objects and their names |
+| 2026-11-28 22:45:07 | [prodrome-declared](https://crates.io/crates/prodrome-declared) | 0.10.1 | 0 | Schemas of a prodrome store declared as text at run time, admitted only when th… |
+| 2026-11-28 22:45:08 | [prodrome-memo](https://crates.io/crates/prodrome-memo) | 0.10.1 | 0 | Caches of a prodrome store, as tabulations of pure functions |
+| 2026-11-28 22:45:08 | [prodrome-term](https://crates.io/crates/prodrome-term) | 0.10.1 | 0 | The terms of FPL as data: their smart constructors, their canonical print and t… |
+| 2026-11-28 22:46:28 | [hyperlane-plugin-idempotency](https://crates.io/crates/hyperlane-plugin-idempotency) | 22.14.0 | 0 | A production HTTP Idempotency-Key middleware plugin for the Hyperlane framework… |
+| 2026-11-28 22:46:46 | [doppler-md](https://crates.io/crates/doppler-md) | 0.1.0 | 0 | PDF to Markdown: converts the XHTML that Doppler's pdftotext writes (words, box… |
+| 2026-11-28 22:47:10 | [hexga_plugin](https://crates.io/crates/hexga_plugin) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:48:10 | [nakkash-videotoolbox](https://crates.io/crates/nakkash-videotoolbox) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:51:22 | [evalcraft](https://crates.io/crates/evalcraft) | 1.0.0 | 0 | Núcleo do evalcraft: evals declarativos e programáticos sobre prompts, para qua… |
+| 2026-11-28 22:51:35 | [evalcraft-providers](https://crates.io/crates/evalcraft-providers) | 1.0.0 | 0 | Providers do evalcraft: OpenAI-compatible, Anthropic e comando externo. |
+| 2026-11-28 22:51:48 | [evalcraft-cli](https://crates.io/crates/evalcraft-cli) | 1.0.0 | 0 | CLI do evalcraft: crie e rode evals de prompts sem escrever código. |
+| 2026-11-28 22:54:20 | [icedwright-check](https://crates.io/crates/icedwright-check) | 0.0.1 | 0 | Pure actionability, click placement, input events, assertion evaluation and the… |
+| 2026-11-28 22:56:12 | [rsutil-fs](https://crates.io/crates/rsutil-fs) | 0.1.0 | 0 | Atomic file replacement, bounded reads, and safe relative-path validation |
+| 2026-11-28 22:56:28 | [hyperlane-plugin-ip-filter](https://crates.io/crates/hyperlane-plugin-ip-filter) | 22.14.0 | 0 | A zero-allocation IP allowlist/denylist and anti-spoofing client IP extraction… |
+| 2026-11-28 22:57:25 | [hexga_extension](https://crates.io/crates/hexga_extension) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:58:16 | [nakkash-engine](https://crates.io/crates/nakkash-engine) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 23:00:05 | [esp32-s3-cam-rs](https://crates.io/crates/esp32-s3-cam-rs) | 0.1.1 | 0 | no_std camera driver for ESP32-S3 + OV3660 (DVP/DMA) with a one-call Wi-Fi web… |
+| 2026-11-28 23:04:17 | [prodrome-dag](https://crates.io/crates/prodrome-dag) | 0.10.1 | 0 | The readings of a prodrome store: its DAG, the fold of its objects, policies an… |
+| 2026-11-28 23:04:42 | [icedwright-macros](https://crates.io/crates/icedwright-macros) | 0.0.1 | 0 | Procedural macros behind icedwright's sel!, chord! and keystroke!, which check… |
+| 2026-11-28 23:05:45 | [rsutil-redact](https://crates.io/crates/rsutil-redact) | 0.1.0 | 0 | Redaction of registered secrets and debug-safe secret wrappers |
+| 2026-11-28 23:06:27 | [hyperlane-plugin-rewrite](https://crates.io/crates/hyperlane-plugin-rewrite) | 22.14.0 | 0 | A high-performance HTTP URL rewrite and redirect plugin for the Hyperlane frame… |
+| 2026-11-28 23:07:38 | [hexga_lang](https://crates.io/crates/hexga_lang) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 23:08:23 | [nakkash-edit](https://crates.io/crates/nakkash-edit) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 23:10:02 | [wavl](https://crates.io/crates/wavl) | 0.1.0 | 0 | no_std intrusive WAVL tree, a sorted balanced binary tree after Haeupler, Sen a… |
+| 2026-11-28 23:14:34 | [icedwright](https://crates.io/crates/icedwright) | 0.0.1 | 0 | The icedwright test harness: run an iced 0.14 program headlessly on virtual time |
+| 2026-11-28 23:14:52 | [prodrome-digest](https://crates.io/crates/prodrome-digest) | 0.10.1 | 0 | A summary tree over an append-only log, read through a view that fits a budget |
+| 2026-11-28 23:14:55 | [rsutil-system](https://crates.io/crates/rsutil-system) | 0.1.0 | 0 | Portable operating-system, host, CPU, and memory information |
+| 2026-11-28 23:16:28 | [hyperlane-plugin-webhook](https://crates.io/crates/hyperlane-plugin-webhook) | 22.14.0 | 0 | A production inbound HTTP webhook verification plugin for the Hyperlane framewo… |
+| 2026-11-28 23:17:52 | [hexga_mod](https://crates.io/crates/hexga_mod) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 23:17:52 | [pp-doclayoutv4](https://crates.io/crates/pp-doclayoutv4) | 0.1.0 | 0 | PP-DocLayoutV4 document layout analysis on ONNX Runtime: 25 layout classes, fou… |
+| 2026-11-28 23:18:28 | [nakkash-fonts](https://crates.io/crates/nakkash-fonts) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
 
 ## Data source
 
