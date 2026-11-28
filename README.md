@@ -8,67 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 14:19 UTC
+## Latest list — 2026-11-28 15:19 UTC
 
-New crates published between 2026-11-28 13:19 UTC and 2026-11-28 14:19 UTC.
+New crates published between 2026-11-28 14:19 UTC and 2026-11-28 15:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-28T14-19-24-100042Z.csv)
+[Full CSV](data/new-crates-2026-11-28T15-19-22-025325Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-28 13:20:08 | [crawlora-x](https://crates.io/crates/crawlora-x) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted X API. Requires a Crawlora API key. |
-| 2026-11-28 13:21:25 | [hammerwright-auth](https://crates.io/crates/hammerwright-auth) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (auth). Placeholder; the first release… |
-| 2026-11-28 13:21:53 | [jmteb-rust](https://crates.io/crates/jmteb-rust) | 0.1.0 | 0 | Evaluate any search system on the JMTEB retrieval tasks in Rust: implement one… |
-| 2026-11-28 13:22:56 | [bundu-age-hybrid](https://crates.io/crates/bundu-age-hybrid) | 0.2.4 | 0 | Minimal age file-format implementation with the hybrid ML-KEM-768 + X25519 (X-W… |
-| 2026-11-28 13:25:44 | [egraph-layout-stress](https://crates.io/crates/egraph-layout-stress) | 6.0.0-beta.2 | 0 | Kamada-Kawai, stress majorization, and maxent-stress graph layout solvers for e… |
-| 2026-11-28 13:28:25 | [sail-kani](https://crates.io/crates/sail-kani) | 0.3.1 | 0 | Experimental bounded Kani observations for hand-written harnesses |
-| 2026-11-28 13:30:29 | [vitral-core](https://crates.io/crates/vitral-core) | 0.0.1 | 0 | Geometry, colors and shared types for the Vitral UI framework. |
-| 2026-11-28 13:30:32 | [vitral](https://crates.io/crates/vitral) | 0.0.1 | 0 | General-purpose, GPU-accelerated UI framework for Rust desktop apps of any kind. |
-| 2026-11-28 13:30:48 | [crawlora-instagram](https://crates.io/crates/crawlora-instagram) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted Instagram API. Requires a Crawlora API… |
-| 2026-11-28 13:31:39 | [hammerwright-admin](https://crates.io/crates/hammerwright-admin) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (admin). Placeholder; the first release… |
-| 2026-11-28 13:32:55 | [foxfire-artifacts](https://crates.io/crates/foxfire-artifacts) | 0.1.0 | 0 | Serves, fetches and keeps what an agent shows inline in a Foxfire conversation |
-| 2026-11-28 13:35:45 | [egraph-metrics-cluster](https://crates.io/crates/egraph-metrics-cluster) | 6.0.0-beta.2 | 0 | Single-threaded cluster-area faithfulness, community, and clustering baseline m… |
-| 2026-11-28 13:41:57 | [hammerwright-api](https://crates.io/crates/hammerwright-api) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (api). Placeholder; the first release i… |
-| 2026-11-28 13:45:41 | [bundu-erebor](https://crates.io/crates/bundu-erebor) | 0.2.0 | 0 | Small age-encrypted credential vault with manual 1Password sync |
-| 2026-11-28 13:45:44 | [egraph-neighborhood](https://crates.io/crates/egraph-neighborhood) | 6.0.0-beta.2 | 0 | Single-threaded neighborhood graph, adaptive perplexity, fuzzy simplicial set,… |
-| 2026-11-28 13:46:13 | [bitrouter-build](https://crates.io/crates/bitrouter-build) | 1.0.0-beta.1 | 0 | Build-time source provenance for BitRouter executables |
-| 2026-11-28 13:46:44 | [bitrouter-update](https://crates.io/crates/bitrouter-update) | 1.0.0-beta.1 | 0 | Product-owned release updates for the BitRouter executables |
-| 2026-11-28 13:47:06 | [aidaemon-bridge-proto](https://crates.io/crates/aidaemon-bridge-proto) | 0.26.0 | 0 | The aidaemon bridge protocol: end-to-end encrypted frames between a browser wit… |
-| 2026-11-28 13:47:07 | [logf](https://crates.io/crates/logf) | 0.1.0 | 0 | Fast, minimal, zero-alloc logfmt logger for Rust (port of zerodha/logf) |
-| 2026-11-28 13:47:08 | [aidaemon-bridge](https://crates.io/crates/aidaemon-bridge) | 0.26.0 | 0 | A public relay for aidaemon's e-ink access: joins a browser to its owner's daem… |
-| 2026-11-28 13:47:36 | [aidaemon-bridge-connector](https://crates.io/crates/aidaemon-bridge-connector) | 0.26.0 | 0 | The daemon's side of e-ink access: dials out to an aidaemon bridge, completes t… |
-| 2026-11-28 13:48:47 | [tfg-core](https://crates.io/crates/tfg-core) | 0.1.0 | 0 | Transfigure core: format registry, conversion graph and job runner |
-| 2026-11-28 13:48:49 | [tfg-formats](https://crates.io/crates/tfg-formats) | 0.1.0 | 0 | Transfigure conversion backends |
-| 2026-11-28 13:48:51 | [tfg-tui](https://crates.io/crates/tfg-tui) | 0.1.0 | 0 | Transfigure terminal UI |
-| 2026-11-28 13:48:53 | [tfg-cli](https://crates.io/crates/tfg-cli) | 0.1.0 | 0 | Transfigure command-line interface |
-| 2026-11-28 13:48:54 | [transfigure](https://crates.io/crates/transfigure) | 0.1.0 | 0 | Anything-to-anything converter, compressor and decompressor |
-| 2026-11-28 13:49:02 | [bitrouter-bro](https://crates.io/crates/bitrouter-bro) | 1.0.0-beta.1 | 0 | Local headless agent harness for the BitRouter gateway |
-| 2026-11-28 13:52:18 | [hammerwright-forms](https://crates.io/crates/hammerwright-forms) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (forms). Placeholder; the first release… |
-| 2026-11-28 13:54:42 | [kxed-i18n](https://crates.io/crates/kxed-i18n) | 0.0.1-alpha | 0 | Fluent message catalogs, ICU formatting, and BCP 47 locale negotiation without… |
-| 2026-11-28 13:54:49 | [kxed-plugin-draw](https://crates.io/crates/kxed-plugin-draw) | 0.0.1-alpha | 0 | Unbiased OS-seeded shuffles, weighted draws, and BLAKE3 commit-reveal witnesses… |
-| 2026-11-28 13:54:56 | [kxed-plugin-seaorm-macros](https://crates.io/crates/kxed-plugin-seaorm-macros) | 0.0.1-alpha | 0 | Procedural macros for audit columns and entity metadata in kxed-plugin-seaorm |
-| 2026-11-28 13:54:58 | [kxed-plugin-settings-macros](https://crates.io/crates/kxed-plugin-settings-macros) | 0.0.1-alpha | 0 | Procedural derive macro for typed runtime setting groups in kxed-plugin-settings |
-| 2026-11-28 13:55:10 | [kxed-macros](https://crates.io/crates/kxed-macros) | 0.0.1-alpha | 0 | Procedural macros for kxed procedures, tasks, events, residents, commands, and… |
-| 2026-11-28 13:55:44 | [egraph-layout-embedding](https://crates.io/crates/egraph-layout-embedding) | 6.0.0-beta.2 | 0 | Single-threaded sampling-based neighborhood graph embedding layouts for egraph-… |
-| 2026-11-28 13:59:40 | [feuer-utils](https://crates.io/crates/feuer-utils) | 0.1.0 | 0 | Shared types and configuration helpers for Feuer |
-| 2026-11-28 13:59:43 | [feuer-historian](https://crates.io/crates/feuer-historian) | 0.1.0 | 0 | Request history and decayed access counts for immutable objects |
-| 2026-11-28 13:59:46 | [feuer-memory](https://crates.io/crates/feuer-memory) | 0.1.0 | 0 | Internal object memory tier with a soft allocation-byte target for Feuer |
-| 2026-11-28 13:59:48 | [feuer-storage](https://crates.io/crates/feuer-storage) | 0.1.0 | 0 | Internal object-storage primitives for Feuer |
-| 2026-11-28 13:59:50 | [feuer](https://crates.io/crates/feuer) | 0.1.0 | 0 | A restart-recoverable tiered cache for immutable objects |
-| 2026-11-28 14:02:24 | [combine-fit](https://crates.io/crates/combine-fit) | 0.3.1 | 0 | Read a CMS Combine datacard and fit it: the same likelihood as Combine (asymmet… |
-| 2026-11-28 14:02:36 | [hammerwright-jobs](https://crates.io/crates/hammerwright-jobs) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (jobs). Placeholder; the first release… |
-| 2026-11-28 14:05:11 | [kxed-core](https://crates.io/crates/kxed-core) | 0.0.1-alpha | 0 | Core runtime contracts for kxed configuration, lifecycle, health, capabilities,… |
-| 2026-11-28 14:05:48 | [unmbt-test-moonset-core](https://crates.io/crates/unmbt-test-moonset-core) | 0.1.1 | 0 | Core Rust crate for moonset testing |
-| 2026-11-28 14:05:51 | [unmbt-test-moonset-app](https://crates.io/crates/unmbt-test-moonset-app) | 0.1.1 | 0 | Rust app crate for moonset testing |
-| 2026-11-28 14:05:59 | [egraph-layout-multilevel](https://crates.io/crates/egraph-layout-multilevel) | 6.0.0-beta.2 | 0 | Single-threaded multilevel coarse backbone, GRIP, and space-filling curve graph… |
-| 2026-11-28 14:06:48 | [harmos-protocol](https://crates.io/crates/harmos-protocol) | 0.1.15 | 0 | Harmos v1 plugin protobuf messages and gRPC client and server. |
-| 2026-11-28 14:06:53 | [harmos-sdk-derive](https://crates.io/crates/harmos-sdk-derive) | 0.1.15 | 0 | Field-reading protobuf, stored-schema, request and row derives for Harmos. |
-| 2026-11-28 14:07:28 | [harmos-query](https://crates.io/crates/harmos-query) | 0.1.15 | 0 | Bounded Arrow query transforms, reductions and ordered time merges. |
-| 2026-11-28 14:12:52 | [hammerwright-mail](https://crates.io/crates/hammerwright-mail) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (mail). Placeholder; the first release… |
-| 2026-11-28 14:15:14 | [kxed-fabric](https://crates.io/crates/kxed-fabric) | 0.0.1-alpha | 0 | Bounded local and multi-node encrypted cluster transport, membership, and HRW p… |
-| 2026-11-28 14:15:43 | [sqlite-doctor](https://crates.io/crates/sqlite-doctor) | 0.2.0 | 0 | Checks SQLite migration SQL for table rebuilds that can delete or change depend… |
-| 2026-11-28 14:16:20 | [egraph-layout-neighbor](https://crates.io/crates/egraph-layout-neighbor) | 6.0.0-beta.2 | 0 | Neighborhood-preserving tsNET, GuMap, t-FDP, and ibUMAP graph layout solvers fo… |
-| 2026-11-28 14:18:18 | [octara-render-metal](https://crates.io/crates/octara-render-metal) | 0.0.11 | 0 | Native Metal encoding for Octara's device-free render plans. |
+| 2026-11-28 14:22:48 | [airsdk-claude](https://crates.io/crates/airsdk-claude) | 0.1.0 | 0 | Unofficial Rust SDK for Anthropic's Claude: the Messages API and the Agent SDK. |
+| 2026-11-28 14:23:13 | [hammerwright-media](https://crates.io/crates/hammerwright-media) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (media). Placeholder; the first release… |
+| 2026-11-28 14:23:16 | [balb](https://crates.io/crates/balb) | 0.0.0 | 0 | Hold to speak. Release to copy. A small Groq dictation tool for KDE Wayland. |
+| 2026-11-28 14:24:28 | [repro-anything](https://crates.io/crates/repro-anything) | 0.1.0 | 0 | Local-first causal briefs, minimal reproductions, and red-to-green proofs for f… |
+| 2026-11-28 14:24:30 | [kxed-livecell](https://crates.io/crates/kxed-livecell) | 0.0.1-alpha | 0 | Server-driven reactive HTML component engine and DOM diff runtime for kxed |
+| 2026-11-28 14:26:03 | [hogtop](https://crates.io/crates/hogtop) | 0.1.1 | 0 | Shows which coding agent is using your machine, and makes their heavy commands… |
+| 2026-11-28 14:26:36 | [egraph-layout-sgd](https://crates.io/crates/egraph-layout-sgd) | 6.0.0-beta.2 | 0 | Single-threaded stochastic gradient descent stress and sparse barrier layout so… |
+| 2026-11-28 14:28:04 | [stratabox-sdk](https://crates.io/crates/stratabox-sdk) | 0.1.0 | 0 | Official async Rust SDK for StrataBox — high-density composable elastic sandbox… |
+| 2026-11-28 14:28:37 | [vellumdb-rel](https://crates.io/crates/vellumdb-rel) | 0.3.0 | 0 | VellumDB relational engine (VRX): COW PAX B-trees, epoch MVCC, group-commit WAL… |
+| 2026-11-28 14:30:33 | [pyoko](https://crates.io/crates/pyoko) | 0.1.0 | 0 | Pure-Rust, CPU-only PCM-driven lip-sync and character performance engine for Ma… |
+| 2026-11-28 14:30:36 | [bevy_pyoko](https://crates.io/crates/bevy_pyoko) | 0.1.0 | 0 | Bevy plugin for pyoko — CPU-only PCM-driven lip-sync and character performance… |
+| 2026-11-28 14:31:13 | [kardia-fs-memory](https://crates.io/crates/kardia-fs-memory) | 0.4.0 | 0 | In-memory file system provider for kardia |
+| 2026-11-28 14:31:16 | [kardia-fs-conformance](https://crates.io/crates/kardia-fs-conformance) | 0.4.0 | 0 | Behavioral conformance suite for kardia file-system providers |
+| 2026-11-28 14:33:35 | [hammerwright-payments](https://crates.io/crates/hammerwright-payments) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (payments). Placeholder; the first rele… |
+| 2026-11-28 14:33:45 | [bleep-hook](https://crates.io/crates/bleep-hook) | 0.2.1 | 0 | PreToolUse hook adapter and command lexer for bleep, a gate that stops AI codin… |
+| 2026-11-28 14:33:50 | [kxed-plugin-consensus](https://crates.io/crates/kxed-plugin-consensus) | 0.0.1-alpha | 0 | Pluggable Raft consensus engine, WAL log store, and replicated state machine pl… |
+| 2026-11-28 14:35:39 | [light-fw-ui](https://crates.io/crates/light-fw-ui) | 0.21.0-alpha.1 | 0 | Light FW UI: готовые виджеты (Tooltip, Toast, Dialog, Progress) поверх light-fw… |
+| 2026-11-28 14:36:54 | [egraph-metrics](https://crates.io/crates/egraph-metrics) | 6.0.0-beta.2 | 0 | Unified single-threaded graph layout evaluation metrics dispatcher for egraph-rs |
+| 2026-11-28 14:37:20 | [arrowbricks](https://crates.io/crates/arrowbricks) | 6.4.0 | 0 | Async Databricks SQL client for Arrow record batches and streaming NDJSON |
+| 2026-11-28 14:38:19 | [blab](https://crates.io/crates/blab) | 0.1.0 | 0 | Hold to speak. Release to copy. A small Groq dictation tool for KDE Wayland. |
+| 2026-11-28 14:43:36 | [kxed-plugin-http-client](https://crates.io/crates/kxed-plugin-http-client) | 0.0.1-alpha | 0 | Outbound HTTP client plugin for kxed with failure classification, bounded retri… |
+| 2026-11-28 14:43:53 | [hammerwright-s3](https://crates.io/crates/hammerwright-s3) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (s3). Placeholder; the first release is… |
+| 2026-11-28 14:46:11 | [verified-garbage-cpu](https://crates.io/crates/verified-garbage-cpu) | 0.1.0 | 0 | The CPU features verified-garbage chooses among implementations by |
+| 2026-11-28 14:46:22 | [verified-garbage-asm-aarch64](https://crates.io/crates/verified-garbage-asm-aarch64) | 0.1.0 | 0 | The formally verified assembly of verified-garbage for aarch64 |
+| 2026-11-28 14:46:32 | [verified-garbage-asm-arm](https://crates.io/crates/verified-garbage-asm-arm) | 0.1.0 | 0 | The formally verified assembly of verified-garbage for arm |
+| 2026-11-28 14:46:33 | [hexawer](https://crates.io/crates/hexawer) | 26.11.28001 | 0 | hexawer a hexaw to rust programming language |
+| 2026-11-28 14:46:41 | [verified-garbage-asm-powerpc64le](https://crates.io/crates/verified-garbage-asm-powerpc64le) | 0.1.0 | 0 | The formally verified assembly of verified-garbage for powerpc64le |
+| 2026-11-28 14:46:50 | [verified-garbage-asm-riscv64](https://crates.io/crates/verified-garbage-asm-riscv64) | 0.1.0 | 0 | The formally verified assembly of verified-garbage for riscv64 |
+| 2026-11-28 14:47:12 | [egraph-layout-composite](https://crates.io/crates/egraph-layout-composite) | 6.0.0-beta.2 | 0 | Single-threaded composite multi-solver graph layout algorithms for egraph-rs |
+| 2026-11-28 14:47:33 | [crisol-plot-core](https://crates.io/crates/crisol-plot-core) | 1.3.0 | 0 | Crisol plot core: the egui-free math behind the plot, axis ticks, analysis, fil… |
+| 2026-11-28 14:47:41 | [decision-dag](https://crates.io/crates/decision-dag) | 0.2.0 | 0 | Two-stage hard and soft dependency DAG analyzer and option-space pruner for RFC… |
+| 2026-11-28 14:48:07 | [crisol-ui-kit](https://crates.io/crates/crisol-ui-kit) | 1.4.0 | 0 | Crisol UI kit: themes, style tokens, icon caches, fonts, localization, base com… |
+| 2026-11-28 14:48:45 | [crisol-plot](https://crates.io/crates/crisol-plot) | 1.5.0 | 0 | Crisol plot: interactive 2D charts and a 3D sibling with SVG, PNG, and PDF expo… |
+| 2026-11-28 14:52:09 | [rectopdf](https://crates.io/crates/rectopdf) | 0.3.0 | 0 | Recto is a PDF SDK written in Rust and compiled to WebAssembly that lets apps v… |
+| 2026-11-28 14:52:10 | [xorevia-telemetry](https://crates.io/crates/xorevia-telemetry) | 0.0.1-alpha.2 | 0 | Xorevia 遥测组件：结构化日志与进程内指标（原子直方图 + Prometheus 文本渲染） |
+| 2026-11-28 14:53:14 | [kxed-plugin-i18n](https://crates.io/crates/kxed-plugin-i18n) | 0.0.1-alpha | 0 | Fluent message catalog integration and Accept-Language locale negotiation for k… |
+| 2026-11-28 14:53:23 | [xorevia-tls](https://crates.io/crates/xorevia-tls) | 0.0.1-alpha.2 | 0 | Xorevia 组件：rustls 封装（证书链 / ALPN / SNI / mTLS） |
+| 2026-11-28 14:54:09 | [hammerwright-search](https://crates.io/crates/hammerwright-search) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (search). Placeholder; the first releas… |
+| 2026-11-28 14:54:17 | [layouttk](https://crates.io/crates/layouttk) | 0.1.0 | 0 | Integer-grid GDSII and OASIS layout processing with hierarchy-aware extraction |
+| 2026-11-28 14:54:31 | [xorevia-vars](https://crates.io/crates/xorevia-vars) | 0.0.1-alpha.2 | 0 | Xorevia 组件：Nginx 风格的请求变量求值（$uri/$status/$http_* 等），geo 与 map 的数据源 |
+| 2026-11-28 14:54:47 | [katar](https://crates.io/crates/katar) | 0.1.0 | 0 | Portable SIMD abstraction for Rust |
+| 2026-11-28 14:55:10 | [agent-sessions-core](https://crates.io/crates/agent-sessions-core) | 0.1.1 | 0 | Cross-agent AI session scanner/cleaner core library |
+| 2026-11-28 14:55:27 | [agent-sessions-cli](https://crates.io/crates/agent-sessions-cli) | 0.1.1 | 0 | Manage AI agent sessions across Claude Code / Codex / ZCode / opencode / grok /… |
+| 2026-11-28 14:55:38 | [xorevia-accesslog](https://crates.io/crates/xorevia-accesslog) | 0.0.1-alpha.2 | 0 | Xorevia 组件：可配置访问日志（Nginx log_format / access_log 的等价物） |
+| 2026-11-28 14:56:45 | [xorevia-acl](https://crates.io/crates/xorevia-acl) | 0.0.1-alpha.2 | 0 | Xorevia 组件：白名单/黑名单访问控制（IP/CIDR、路径与头部规则、带 TTL 的动态名单） |
+| 2026-11-28 14:57:29 | [egraph-layout-refine](https://crates.io/crates/egraph-layout-refine) | 6.0.0-beta.2 | 0 | Single-threaded post-layout spatial and density-field refinement algorithms for… |
+| 2026-11-28 14:57:52 | [xorevia-addition](https://crates.io/crates/xorevia-addition) | 0.0.1-alpha.2 | 0 | Xorevia 组件：响应报体前后追加（Nginx ngx_http_addition_module 的等价物） |
+| 2026-11-28 15:02:26 | [kxed-plugin-inspect](https://crates.io/crates/kxed-plugin-inspect) | 0.0.1-alpha | 0 | Bounded in-process request, SQL statement, and warning ring-buffer inspection o… |
+| 2026-11-28 15:06:32 | [xorevia-auth-request](https://crates.io/crates/xorevia-auth-request) | 0.0.1-alpha.2 | 0 | Xorevia 组件：子请求鉴权（Nginx ngx_http_auth_request_module 的等价物） |
+| 2026-11-28 15:07:17 | [openbilling-sdk](https://crates.io/crates/openbilling-sdk) | 0.7.0 | 0 | A Rust client for the openbilling-rs usage billing API: typed calls over a clie… |
+| 2026-11-28 15:07:46 | [egraph-rs](https://crates.io/crates/egraph-rs) | 6.0.0-beta.2 | 0 | Unified single-threaded pure-Rust graph drawing and layout facade crate. |
+| 2026-11-28 15:07:50 | [castra-tui-render](https://crates.io/crates/castra-tui-render) | 0.1.0-alpha.8 | 0 | The rendering core of Castra TUI: terminal cells, styles, clipped surfaces, and… |
+| 2026-11-28 15:07:54 | [castra-tui-terminal](https://crates.io/crates/castra-tui-terminal) | 0.1.0-alpha.8 | 0 | Castra TUI on a real terminal: entering and restoring it, writing frames, and r… |
+| 2026-11-28 15:08:05 | [castra-tui](https://crates.io/crates/castra-tui) | 0.1.0-alpha.8 | 0 | Castra TUI: a framework for terminal applications, with components, reactive st… |
+| 2026-11-28 15:08:06 | [castra-web](https://crates.io/crates/castra-web) | 0.1.0-alpha.8 | 0 | Castra Web: a full-stack Rust web framework. |
+| 2026-11-28 15:10:21 | [crisol-viewer](https://crates.io/crates/crisol-viewer) | 1.6.0 | 0 | Crisol viewer: a read-only viewer for workbooks, delimited files, JSON/YAML/TOM… |
+| 2026-11-28 15:12:09 | [kxed-plugin-object-store](https://crates.io/crates/kxed-plugin-object-store) | 0.0.1-alpha | 0 | Bounded S3-compatible and local-directory object storage plugin with streaming… |
+| 2026-11-28 15:12:59 | [rustbiomes](https://crates.io/crates/rustbiomes) | 0.1.0 | 0 | A Rust library for simulating Minecraft world generation. |
+| 2026-11-28 15:13:38 | [fein](https://crates.io/crates/fein) | 0.1.0 | 0 | A cross-platform terminal music player with album art and live spectrogram |
+| 2026-11-28 15:14:43 | [rlg-core](https://crates.io/crates/rlg-core) | 0.0.23 | 0 | The no_std core of rlg: log levels, a borrowed record view, and the 14 output f… |
+| 2026-11-28 15:15:12 | [xorevia-basic-auth](https://crates.io/crates/xorevia-basic-auth) | 0.0.1-alpha.2 | 0 | Xorevia 组件：HTTP Basic 认证（auth_basic） |
 
 ## Data source
 

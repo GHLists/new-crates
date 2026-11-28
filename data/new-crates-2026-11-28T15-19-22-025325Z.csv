@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T14:22:48.112876Z,airsdk-claude,0.1.0,0,0,https://github.com/airsstack/airsdk,Unofficial Rust SDK for Anthropic's Claude: the Messages API and the Agent SDK.
+2026-11-28T14:23:13.362475Z,hammerwright-media,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (media). Placeholder; the first release is in development."
+2026-11-28T14:23:16.421862Z,balb,0.0.0,0,0,https://github.com/akshay-abraham/balb,Hold to speak. Release to copy. A small Groq dictation tool for KDE Wayland.
+2026-11-28T14:24:28.497738Z,repro-anything,0.1.0,0,0,,"Local-first causal briefs, minimal reproductions, and red-to-green proofs for failure artifacts"
+2026-11-28T14:24:30.766119Z,kxed-livecell,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Server-driven reactive HTML component engine and DOM diff runtime for kxed
+2026-11-28T14:26:03.637418Z,hogtop,0.1.1,0,0,https://github.com/hahunavth/hogtop,"Shows which coding agent is using your machine, and makes their heavy commands take turns."
+2026-11-28T14:26:36.850895Z,egraph-layout-sgd,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Single-threaded stochastic gradient descent stress and sparse barrier layout solvers for egraph-rs
+2026-11-28T14:28:04.443836Z,stratabox-sdk,0.1.0,0,0,https://github.com/stratabox/stratabox-sdk-rust,"Official async Rust SDK for StrataBox — high-density composable elastic sandboxes (Container, MicroVM, FullVM, FnCall)"
+2026-11-28T14:28:37.701618Z,vellumdb-rel,0.3.0,0,0,https://github.com/vellumdb/vellumdb,"VellumDB relational engine (VRX): COW PAX B-trees, epoch MVCC, group-commit WAL, query cache, online backup"
+2026-11-28T14:30:33.662891Z,pyoko,0.1.0,0,0,https://github.com/tsubaki39/pyoko,"Pure-Rust, CPU-only PCM-driven lip-sync and character performance engine for Mandarin, Japanese, and English"
+2026-11-28T14:30:36.38681Z,bevy_pyoko,0.1.0,0,0,https://github.com/tsubaki39/pyoko,"Bevy plugin for pyoko — CPU-only PCM-driven lip-sync and character performance for Mandarin, Japanese, and English"
+2026-11-28T14:31:13.741889Z,kardia-fs-memory,0.4.0,0,0,https://github.com/licyk/kardia,In-memory file system provider for kardia
+2026-11-28T14:31:16.173721Z,kardia-fs-conformance,0.4.0,0,0,https://github.com/licyk/kardia,Behavioral conformance suite for kardia file-system providers
+2026-11-28T14:33:35.141187Z,hammerwright-payments,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (payments). Placeholder; the first release is in development."
+2026-11-28T14:33:45.434598Z,bleep-hook,0.2.1,0,0,https://github.com/tarotene/bleep,"PreToolUse hook adapter and command lexer for bleep, a gate that stops AI coding agents from leaking private repository names onto public GitHub"
+2026-11-28T14:33:50.833714Z,kxed-plugin-consensus,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Pluggable Raft consensus engine, WAL log store, and replicated state machine plugin for kxed"
+2026-11-28T14:35:39.201254Z,light-fw-ui,0.21.0-alpha.1,0,0,https://github.com/gifoff/light,"Light FW UI: готовые виджеты (Tooltip, Toast, Dialog, Progress) поверх light-fw-core + light-gui (0.21.0)"
+2026-11-28T14:36:54.206813Z,egraph-metrics,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Unified single-threaded graph layout evaluation metrics dispatcher for egraph-rs
+2026-11-28T14:37:20.69053Z,arrowbricks,6.4.0,0,0,https://github.com/bmsuisse/arrowbricks,Async Databricks SQL client for Arrow record batches and streaming NDJSON
+2026-11-28T14:38:19.911666Z,blab,0.1.0,0,0,https://github.com/akshay-abraham/blab,Hold to speak. Release to copy. A small Groq dictation tool for KDE Wayland.
+2026-11-28T14:43:36.856627Z,kxed-plugin-http-client,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Outbound HTTP client plugin for kxed with failure classification, bounded retries, and deterministic test fakes"
+2026-11-28T14:43:53.704217Z,hammerwright-s3,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (s3). Placeholder; the first release is in development."
+2026-11-28T14:46:11.810389Z,verified-garbage-cpu,0.1.0,0,0,https://github.com/pyca/verified-garbage,The CPU features verified-garbage chooses among implementations by
+2026-11-28T14:46:22.835674Z,verified-garbage-asm-aarch64,0.1.0,0,0,https://github.com/pyca/verified-garbage,The formally verified assembly of verified-garbage for aarch64
+2026-11-28T14:46:32.258139Z,verified-garbage-asm-arm,0.1.0,0,0,https://github.com/pyca/verified-garbage,The formally verified assembly of verified-garbage for arm
+2026-11-28T14:46:33.476846Z,hexawer,26.11.28001,0,0,https://github.com/Pengeszikra/hexawer,hexawer a hexaw to rust programming language
+2026-11-28T14:46:41.06647Z,verified-garbage-asm-powerpc64le,0.1.0,0,0,https://github.com/pyca/verified-garbage,The formally verified assembly of verified-garbage for powerpc64le
+2026-11-28T14:46:50.009036Z,verified-garbage-asm-riscv64,0.1.0,0,0,https://github.com/pyca/verified-garbage,The formally verified assembly of verified-garbage for riscv64
+2026-11-28T14:47:12.932502Z,egraph-layout-composite,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Single-threaded composite multi-solver graph layout algorithms for egraph-rs
+2026-11-28T14:47:33.526889Z,crisol-plot-core,1.3.0,0,0,https://github.com/jigonzalez930209/crisol,"Crisol plot core: the egui-free math behind the plot, axis ticks, analysis, filters, and decimation."
+2026-11-28T14:47:41.612223Z,decision-dag,0.2.0,0,0,https://github.com/jancespivo/decision-dag,"Two-stage hard and soft dependency DAG analyzer and option-space pruner for RFCs and architectural decisions, with CLI and MCP server."
+2026-11-28T14:48:07.06109Z,crisol-ui-kit,1.4.0,0,0,https://github.com/jigonzalez930209/crisol,"Crisol UI kit: themes, style tokens, icon caches, fonts, localization, base components, and widgets."
+2026-11-28T14:48:45.722533Z,crisol-plot,1.5.0,0,0,https://github.com/jigonzalez930209/crisol,"Crisol plot: interactive 2D charts and a 3D sibling with SVG, PNG, and PDF export."
+2026-11-28T14:52:09.856102Z,rectopdf,0.3.0,0,0,https://github.com/D144679076-cmd/RustPDF-core,"Recto is a PDF SDK written in Rust and compiled to WebAssembly that lets apps view, search, edit, sign and redact PDFs — in the browser or natively."
+2026-11-28T14:52:10.284717Z,xorevia-telemetry,0.0.1-alpha.2,0,0,,Xorevia 遥测组件：结构化日志与进程内指标（原子直方图 + Prometheus 文本渲染）
+2026-11-28T14:53:14.583434Z,kxed-plugin-i18n,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Fluent message catalog integration and Accept-Language locale negotiation for kxed HTTP handlers
+2026-11-28T14:53:23.268893Z,xorevia-tls,0.0.1-alpha.2,0,0,,Xorevia 组件：rustls 封装（证书链 / ALPN / SNI / mTLS）
+2026-11-28T14:54:09.25744Z,hammerwright-search,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (search). Placeholder; the first release is in development."
+2026-11-28T14:54:17.818512Z,layouttk,0.1.0,0,0,https://github.com/zwh42/layouttk,Integer-grid GDSII and OASIS layout processing with hierarchy-aware extraction
+2026-11-28T14:54:31.004944Z,xorevia-vars,0.0.1-alpha.2,0,0,,Xorevia 组件：Nginx 风格的请求变量求值（$uri/$status/$http_* 等），geo 与 map 的数据源
+2026-11-28T14:54:47.032515Z,katar,0.1.0,0,0,https://github.com/maslenn1koff/katar,Portable SIMD abstraction for Rust
+2026-11-28T14:55:10.467229Z,agent-sessions-core,0.1.1,0,0,https://github.com/wusende/agent-sessions,Cross-agent AI session scanner/cleaner core library
+2026-11-28T14:55:27.199867Z,agent-sessions-cli,0.1.1,0,0,https://github.com/wusende/agent-sessions,Manage AI agent sessions across Claude Code / Codex / ZCode / opencode / grok / commandcode / omp / pi
+2026-11-28T14:55:38.529801Z,xorevia-accesslog,0.0.1-alpha.2,0,0,,Xorevia 组件：可配置访问日志（Nginx log_format / access_log 的等价物）
+2026-11-28T14:56:45.591661Z,xorevia-acl,0.0.1-alpha.2,0,0,,Xorevia 组件：白名单/黑名单访问控制（IP/CIDR、路径与头部规则、带 TTL 的动态名单）
+2026-11-28T14:57:29.195148Z,egraph-layout-refine,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Single-threaded post-layout spatial and density-field refinement algorithms for egraph-rs
+2026-11-28T14:57:52.845095Z,xorevia-addition,0.0.1-alpha.2,0,0,,Xorevia 组件：响应报体前后追加（Nginx ngx_http_addition_module 的等价物）
+2026-11-28T15:02:26.166545Z,kxed-plugin-inspect,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Bounded in-process request, SQL statement, and warning ring-buffer inspection on the kxed management port"
+2026-11-28T15:06:32.205388Z,xorevia-auth-request,0.0.1-alpha.2,0,0,,Xorevia 组件：子请求鉴权（Nginx ngx_http_auth_request_module 的等价物）
+2026-11-28T15:07:17.311695Z,openbilling-sdk,0.7.0,0,0,https://github.com/vaam-apps/openbilling-rs,A Rust client for the openbilling-rs usage billing API: typed calls over a client CrateStack generates from the API's schema.
+2026-11-28T15:07:46.087626Z,egraph-rs,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Unified single-threaded pure-Rust graph drawing and layout facade crate.
+2026-11-28T15:07:50.740115Z,castra-tui-render,0.1.0-alpha.8,0,0,https://github.com/castra-build/castra,"The rendering core of Castra TUI: terminal cells, styles, clipped surfaces, and frame diffing, with no I/O."
+2026-11-28T15:07:54.793857Z,castra-tui-terminal,0.1.0-alpha.8,0,0,https://github.com/castra-build/castra,"Castra TUI on a real terminal: entering and restoring it, writing frames, and reading keys, the mouse, and resizes."
+2026-11-28T15:08:05.382296Z,castra-tui,0.1.0-alpha.8,0,0,https://github.com/castra-build/castra,"Castra TUI: a framework for terminal applications, with components, reactive state, and layout."
+2026-11-28T15:08:06.072725Z,castra-web,0.1.0-alpha.8,0,0,https://github.com/castra-build/castra,Castra Web: a full-stack Rust web framework.
+2026-11-28T15:10:21.488844Z,crisol-viewer,1.6.0,0,0,https://github.com/jigonzalez930209/crisol,"Crisol viewer: a read-only viewer for workbooks, delimited files, JSON/YAML/TOML, Markdown, and images."
+2026-11-28T15:12:09.47179Z,kxed-plugin-object-store,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Bounded S3-compatible and local-directory object storage plugin with streaming transfers and image variants for kxed
+2026-11-28T15:12:59.1091Z,rustbiomes,0.1.0,0,0,https://github.com/ALaggyDev/rustbiomes,A Rust library for simulating Minecraft world generation.
+2026-11-28T15:13:38.884808Z,fein,0.1.0,0,0,https://github.com/oxyraptor/fein,A cross-platform terminal music player with album art and live spectrogram
+2026-11-28T15:14:43.880052Z,rlg-core,0.0.23,0,0,https://github.com/sebastienrousseau/rlg,"The no_std core of rlg: log levels, a borrowed record view, and the 14 output formats (JSON, ECS, GELF, OTLP, CEF, MCP, logfmt and more) written through `core::fmt::Write`. Needs only `alloc`: no eng…"
+2026-11-28T15:15:12.432503Z,xorevia-basic-auth,0.0.1-alpha.2,0,0,,Xorevia 组件：HTTP Basic 认证（auth_basic）
