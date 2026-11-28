@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T15:20:32.228037Z,docker-sandbox-blueprint,0.4.0,0,0,https://github.com/aartintelligent/docker-sandbox,"A whole sandbox of Docker Sandboxes (sbx) described as data, checked and applied through the sandboxd socket"
+2026-11-28T15:21:33.811252Z,kxed-plugin-redis,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Managed Redis and Valkey connection lifecycle, health probes, and cluster/sentinel support for kxed"
+2026-11-28T15:28:43.714933Z,verified-garbage-asm-x86,0.1.0,0,0,https://github.com/pyca/verified-garbage,The formally verified assembly of verified-garbage for x86
+2026-11-28T15:28:59.242318Z,verified-garbage-asm-x86_64,0.1.0,0,0,https://github.com/pyca/verified-garbage,The formally verified assembly of verified-garbage for x86_64
+2026-11-28T15:29:01.419445Z,verified-garbage,0.1.0,0,0,https://github.com/pyca/verified-garbage,"An experimental, formally verified cryptography library, implemented entirely by LLMs"
+2026-11-28T15:29:03.352696Z,rustls-verified-garbage,0.1.0,0,0,https://github.com/pyca/verified-garbage,A rustls CryptoProvider backed by verified-garbage
+2026-11-28T15:30:39.694123Z,kxed-procedure,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Typed query, mutation, and subscription procedures with REST projection, HTTP/SSE, and WebSocket transports for kxed"
+2026-11-28T15:31:26.085893Z,duit-model,0.1.0,0,0,https://github.com/Kosaaaaa/duit,This is an internal component crate of duit
+2026-11-28T15:31:28.804183Z,duit-format,0.1.0,0,0,https://github.com/Kosaaaaa/duit,This is an internal component crate of duit
+2026-11-28T15:31:31.285208Z,duit-scan,0.1.0,0,0,https://github.com/Kosaaaaa/duit,This is an internal component crate of duit
+2026-11-28T15:31:31.813511Z,duit-tui,0.1.0,0,0,https://github.com/Kosaaaaa/duit,This is an internal component crate of duit
+2026-11-28T15:31:34.138723Z,duit,0.1.0,0,0,https://github.com/Kosaaaaa/duit,"A disk usage analyzer with a terminal interface, compatible with ncdu"
+2026-11-28T15:31:54.455318Z,xorevia-breaker,0.0.1-alpha.2,0,0,,Xorevia 组件：按路径分组的熔断器（Closed / Open / HalfOpen）
+2026-11-28T15:34:33.249719Z,xorevia-browser,0.0.1-alpha.2,0,0,,Xorevia 组件：User-Agent 浏览器分类变量（ngx_http_browser_module 的窄等价物）
+2026-11-28T15:36:22.031528Z,lilyco-permission,0.1.0,0,0,https://github.com/lilyco-42/lilyco,Capability/resource/field permission policy for Lilyco tools and AI agents
+2026-11-28T15:40:48.458738Z,kxed-task,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Bounded background tasks, cron schedules, DAG workflows, and SQL or Redis durable queues for kxed"
+2026-11-28T15:44:50.727099Z,delivrie,0.1.0,0,0,https://github.com/bysurce/delivrie,"Rust client for the Delivrie email API: transactional email, broadcasts, templates, contacts, automations, the Inbox and webhooks."
+2026-11-28T15:49:00.740243Z,vox-d4c,0.1.2,0,0,https://github.com/Blig-Vox/D4C,"D4C desktop client for Codex, OpenClaw, and remote workspaces"
+2026-11-28T15:50:33.301971Z,lindera-jumandic,7.1.0,0,0,https://github.com/lindera/lindera,A Japanese morphological dictionary for JUMAN (mecab-jumandic).
+2026-11-28T15:50:39.73191Z,kxed-event,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Typed bounded in-process and cluster-wide event bus capability for kxed
+2026-11-28T15:50:53.838013Z,lindera-dependency,7.1.0,0,0,https://github.com/lindera/lindera,Japanese bunsetsu dependency analysis for Lindera.
+2026-11-28T15:51:14.731858Z,xorevia-charset,0.0.1-alpha.2,0,0,,Xorevia 组件：响应字符集声明与重编码（Nginx charset 模块的等价物）
+2026-11-28T15:55:57.335387Z,xorevia-compress,0.0.1-alpha.2,0,0,,Xorevia 组件：gzip / brotli 响应压缩与算法协商
+2026-11-28T15:57:40.467402Z,girder-auth,0.1.0,0,0,https://github.com/yagohdezg/girder,"Sign-in for axum + sea-orm (Postgres) APIs: passwords, email codes, Google, allowlists and cookie sessions"
+2026-11-28T15:57:44.155827Z,ruwrite-macros,0.4.0,0,0,https://github.com/yo-le-zz/ruwrite,"Implementation detail of ruwrite: do not depend on this crate directly, use `ruwrite::protect`."
+2026-11-28T15:58:13.22148Z,torajs-crypto,0.1.0,0,0,https://github.com/goliajp/torajs,"Dependency-free no_std cryptographic primitives: SHA-256 / SHA-384 / SHA-512, HMAC, HKDF, the AES block cipher, AES-GCM, ChaCha20-Poly1305, X25519, P-256 and P-384 ECDH and ECDSA signing and verifica…"
+2026-11-28T15:58:17.776289Z,torajs-x509,0.1.0,0,0,https://github.com/goliajp/torajs,"no_std X.509 path validation for TLS server certificates: a strict zero-copy DER reader, in-place X.509 v3 certificate parsing, ECDSA / RSA signature verification, host-name matching, name constraint…"
+2026-11-28T15:58:22.438108Z,torajs-tls,0.1.0,0,0,https://github.com/goliajp/torajs,"Sans-I/O TLS 1.3 (RFC 8446), and a TLS 1.2 client behind the tls12 feature, for no_std: wire-format codecs, the record layer with in-place AES-GCM and ChaCha20-Poly1305 protection, the key schedule,…"
+2026-11-28T15:58:25.889484Z,torajs-url,0.1.0,0,0,https://github.com/goliajp/torajs,"A no_std WHATWG URL parser: the URL Standard's basic URL parser, host parser (IPv4, IPv6, opaque and ASCII domains), percent-encode sets, serializer, origin and application/x-www-form-urlencoded, che…"
+2026-11-28T15:58:28.827054Z,torajs-trust-roots,0.1.0,0,0,https://github.com/goliajp/torajs,"no_std loading of the platform's trusted root certificates as DER: PEM bundles and certificate directories on Linux through a caller-supplied file system, the Security framework's trust settings on m…"
+2026-11-28T16:00:48.935728Z,kxed-livecell-sdui,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"Declarative forms, tables, infolists, actions, and widgets schema layer for kxed-livecell"
+2026-11-28T16:02:03.921552Z,kessel-crdt,0.0.1,0,0,https://github.com/AlakazamLabs/kessel,A Rust text CRDT built for untrusted input. Text documents with one replica per document in this release; you bring storage and transport.
+2026-11-28T16:03:00.864461Z,blaeddla,0.1.0,0,0,https://github.com/mpe85/blaeddla,CLI tool to generate mosaics and export LDraw (.ldr) building instructions
+2026-11-28T16:03:22.83922Z,hermitbox,0.0.1,0,0,https://github.com/hermitbox/hermitbox,"Hermitbox: isolated sandboxes for AI agents, on hosts you own"
+2026-11-28T16:03:26.295553Z,hermitboxd,0.0.1,0,0,https://github.com/hermitbox/hermitbox,"Hermitbox: isolated sandboxes for AI agents, on hosts you own"
+2026-11-28T16:03:28.355331Z,hermitbox-agent,0.0.1,0,0,https://github.com/hermitbox/hermitbox,"Hermitbox: isolated sandboxes for AI agents, on hosts you own"
+2026-11-28T16:04:37.697457Z,xorevia-cors,0.0.1-alpha.2,0,0,,Xorevia 组件：跨域放行、预检短路（通配与凭证互斥）与 Vary 处理
+2026-11-28T16:06:14.999305Z,gmaps-geocoder,0.3.0,0,0,https://github.com/uiuifree/rust-gmaps-geocoder,"Async Rust client for the Google Maps Geocoding API: forward geocoding (address to coordinates), reverse geocoding (coordinates to address) and Place ID lookup, with typed responses; Geocoding API v4…"
+2026-11-28T16:06:31.505337Z,dreamer-app-package,0.15.0,0,0,https://github.com/probablyrobot/dreamer,"Dreamer app packages: one app folder as a deterministic archive, identified by its SHA-256"
+2026-11-28T16:06:55.573448Z,calendar-sync-model,0.1.0,0,0,https://github.com/justin13888/calendar-sync,"Provider-neutral calendar event model: series, overrides, stable instance ids and time variants"
+2026-11-28T16:06:56.612597Z,dreamer-environment,0.15.0,0,0,https://github.com/probablyrobot/dreamer,"Dreamer's environment: the configuration directory, versioned with git"
+2026-11-28T16:07:03.057019Z,calendar-sync-recurrence,0.1.0,0,0,https://github.com/justin13888/calendar-sync,Recurrence window expansion over the calendar-sync event model
+2026-11-28T16:07:09.117022Z,calendar-sync,0.1.0,0,0,https://github.com/justin13888/calendar-sync,"Two-way calendar sync for Rust: event model, recurrence and a deterministic sync engine, with optional provider integrations"
+2026-11-28T16:08:08.659554Z,voe-model,0.0.2,0,0,,"Core types, contracts, and validation for Voe"
+2026-11-28T16:08:50.027049Z,vta-hcp,0.1.0,0,0,https://github.com/OpenVTC/verifiable-trust-infrastructure,"The VTA's Human Context Protocol provider: grants, tokens, holds, entries and notices, behind vta-service's hcp feature"
+2026-11-28T16:08:59.778204Z,voe-config,0.0.2,0,0,,Configuration types for Voe version control system
+2026-11-28T16:09:18.616825Z,voe-crypto,0.0.2,0,0,,"Revision hashing, signatures, and identifier generation for Voe"
+2026-11-28T16:09:40.668324Z,vti-specs-hcp,0.1.0,0,0,https://github.com/OpenVTC/verifiable-trust-infrastructure,"VTI's generated Trust Task wire types: the hcp/* family (Human Context Protocol), at the versions trust-tasks.lock pins"
+2026-11-28T16:09:51.319589Z,voe-store,0.0.2,0,0,,Filesystem storage engine for Voe
+2026-11-28T16:10:22.247284Z,voe-engine,0.0.2,0,0,,Domain algorithms and application operations for Voe
+2026-11-28T16:10:40.610184Z,kxed-plugin-cache,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,Process-local Moka and cluster-wide Redis or Valkey cache plugin for kxed
+2026-11-28T16:10:45.574046Z,hass-tenants,0.1.0,0,0,https://github.com/DreamLab-AI/hass-tenants,"Directory tenants for a Home Assistant container: a boot step that projects per-system folders (packages, web files, custom components) into /config, and a checker for tenant authors."
+2026-11-28T16:13:30.483839Z,torajs-http1,0.1.0,0,0,https://github.com/goliajp/torajs,"A no_std HTTP/1.1 message parser and encoder after RFC 9112: request and status lines, header fields, Content-Length and chunked framing, keep-alive, incremental parsing. 0 dependencies, no unsafe co…"
+2026-11-28T16:20:39.312032Z,kxed-plugin-ip,0.0.1-alpha,0,0,https://github.com/StringKe/kxed,"GeoIP country, region, and ASN lookup from local MMDB files with optional atomic background refresh for kxed"
