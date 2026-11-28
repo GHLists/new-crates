@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T18:21:33.210928Z,xorevia-ratelimit,0.0.1-alpha.2,0,0,,Xorevia 组件：分片令牌桶限流（per_ip / per_key / per_path_prefix）
+2026-11-28T18:22:03.285801Z,diffie-hellman-encryption,0.1.0,0,0,https://github.com/RieshBissessur/diffie_hellman,X25519 Diffie-Hellman key agreement with shared-key string encryption
+2026-11-28T18:23:44.176486Z,zonectl,0.1.0,0,0,https://github.com/notrab/zonectl,One CLI for DNS across every registrar your domains and your clients' domains are at
+2026-11-28T18:26:12.820955Z,xorevia-referer,0.0.1-alpha.2,0,0,,Xorevia 组件：Referer 防盗链（nginx valid_referers 子集，含 $invalid_referer）
+2026-11-28T18:26:50.798491Z,appsnap,0.1.0,0,0,https://github.com/acus9345/appsnap,CLI and MCP entrypoint for appsnap.
+2026-11-28T18:27:15.268155Z,uffd,0.1.0,0,0,https://github.com/Aijazbir2010/uffd,"Ergonomic Rust interface to the Linux userfaultfd API, including write-protect and minor fault support."
+2026-11-28T18:27:41.017518Z,muninn-core,1.0.1,0,0,https://github.com/KRuskowski/muninn,"Shared types for muninn: ids, hits, top-k, filters, errors."
+2026-11-28T18:27:42.846107Z,muninn-filter,1.0.1,0,0,https://github.com/KRuskowski/muninn,Payload filters for muninn: filter language and payload indexes.
+2026-11-28T18:27:43.502591Z,muninn-simd,1.0.1,0,0,https://github.com/KRuskowski/muninn,Distance kernels for muninn with runtime CPU dispatch.
+2026-11-28T18:27:43.81177Z,muninn-store,1.0.1,0,0,https://github.com/KRuskowski/muninn,"Durable storage for muninn: WAL, memory-mapped segments, payloads."
+2026-11-28T18:27:44.19356Z,muninn-text,1.0.1,0,0,https://github.com/KRuskowski/muninn,"Full-text search for muninn: analysis, inverted index, BM25."
+2026-11-28T18:28:06.618426Z,caroli-walk,0.1.0,0,0,https://github.com/Arnwald/caroli,"Discrete-time quantum walks for caroli: a walker on a graph coupled to spins on its edges, on the CPU and the GPU."
+2026-11-28T18:31:54.813104Z,muninn-vector,1.0.1,0,0,https://github.com/KRuskowski/muninn,Approximate and exact nearest-neighbour indexes for muninn.
+2026-11-28T18:32:07.035871Z,rs-matter-espidf,0.2.0,0,0,https://github.com/sysgrok/rs-matter-espidf,Run rs-matter on Espressif chips with ESP IDF
+2026-11-28T18:34:33.404489Z,lifeboat-journal,0.1.1,0,0,https://github.com/nky001/lifeboat,Durable SQLite execution journal and process locks
+2026-11-28T18:34:53.139882Z,xorevia-rewrite,0.0.1-alpha.2,0,0,,Xorevia 组件：rewrite 指令族（return / set / break，非正则子集）
+2026-11-28T18:35:16.435914Z,lifeboat-verify,0.1.1,0,0,https://github.com/nky001/lifeboat,Evidence collection and differential analysis
+2026-11-28T18:36:51.354954Z,hazard3-mcycle,0.1.0,0,0,https://github.com/jorgeandrecastro/hazard3-mcycle,Minimal no_std clock cycle counter (mcycle CSR) for the Hazard3 RISC-V cores of the RP2350
+2026-11-28T18:37:14.676008Z,hwctl-ble,0.1.0,0,0,https://github.com/acus9345/hwctl,"Bluetooth LE discovery, GATT sensor reading, and gated writes backend for hwctl"
+2026-11-28T18:38:23.27681Z,caroli-dynamics,0.1.0,0,0,https://github.com/Arnwald/caroli,"Time evolution for caroli: split-operator propagation on periodic supercells, Chebyshev propagation and a fourth-order Magnus integrator on any region."
+2026-11-28T18:39:45.584559Z,sando,0.1.1,0,0,https://github.com/radiosilence/sando,"The library half of sando: typed configuration from Sando.toml, and the socket sdo hands an app"
+2026-11-28T18:39:57.111094Z,sando-cli,0.1.1,0,0,https://github.com/radiosilence/sando,"sdo: build, run and prerender a server-rendered site"
+2026-11-28T18:40:52.749481Z,svg-flat,0.1.0,0,0,https://github.com/torocruzand/svg-flat,"Zero-dependency, 100% safe Rust SVG parser, vector scene emitter and anti-aliased software rasterizer."
+2026-11-28T18:41:50.573083Z,muninn-db,1.0.1,0,0,https://github.com/KRuskowski/muninn,Embedded vector database and full-text search engine.
+2026-11-28T18:44:22.386336Z,arc-flow-core,0.1.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Framework-free graph model for arc-flow: nodes, typed ports, edges, reversible ops, history, validation, edge geometry and spatial index."
+2026-11-28T18:44:23.468767Z,arc-tokens,0.1.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Perceptual OKLCH/OKLab design tokens, themes, 8 semantic accents, radii, shadows, typography, i18n, and spring motion tokens for Arc-rs on GPUI."
+2026-11-28T18:44:25.867012Z,arc-motion,0.1.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Physics-first animation & motion engine for GPUI: analytical ODE springs, cubic bezier, FLIP shared layout, presence, drag/rubber-band, inertia, and SVG path morphing."
+2026-11-28T18:44:28.829684Z,arc-ui,0.1.0,0,0,https://github.com/eighteendreamer/Arc-rs,Physics-first native Rust desktop UI component library & charts for GPUI (120+ interactive components ported from Arc).
+2026-11-28T18:44:31.27445Z,arc-flow,0.1.0,0,0,https://github.com/eighteendreamer/Arc-rs,"GPUI node & workflow editor canvas built on arc-flow-core, arc-tokens, arc-motion, and arc-ui."
+2026-11-28T18:46:08.472641Z,lifeboat-report,0.1.1,0,0,https://github.com/nky001/lifeboat,"Terminal, HTML and JUnit renderers for Lifeboat reports"
+2026-11-28T18:48:38.525147Z,caroli,0.1.0,0,0,https://github.com/Arnwald/caroli,"Toolbox for electronic transport in materials: tight-binding systems, disorder, Green's function and Keldysh solvers, the Born approximation, the kernel polynomial method, time evolution and quantum…"
+2026-11-28T18:49:23.713064Z,vigeo-core,0.0.1,0,0,https://github.com/AlexJVig/viGeo,viGeo: shared types and interfaces.
+2026-11-28T18:49:25.518237Z,vigeo-format-geotiff,0.0.1,0,0,https://github.com/AlexJVig/viGeo,viGeo: reads charts from GeoTIFF files.
+2026-11-28T18:49:25.916618Z,vigeo-proj,0.0.1,0,0,https://github.com/AlexJVig/viGeo,viGeo: projection math.
+2026-11-28T18:49:26.262639Z,vigeo-tiles,0.0.1,0,0,https://github.com/AlexJVig/viGeo,viGeo: tile grid and zoom levels.
+2026-11-28T18:49:27.658453Z,vigeo,0.0.1,0,0,https://github.com/AlexJVig/viGeo,viGeo: the tiler program.
+2026-11-28T18:50:29.853023Z,klx-syntax,0.1.0,0,0,https://github.com/kollyx/kollyx,"Lexer, AST, diagnostics, and recursive-descent parser for the Kollyx (.klx) DSL"
+2026-11-28T18:50:35.333429Z,klx-eval,0.1.0,0,0,https://github.com/kollyx/kollyx,Semantic evaluator and High-Level IR (BuildPlan) lowering for Kollyx
+2026-11-28T18:50:40.305523Z,klx-resolve,0.1.0,0,0,https://github.com/kollyx/kollyx,"Scientific provider resolver (ArXiv, DOI, ISBN, HAL, OEIS), SHA-256 verifier, BibTeX generator, and kollyx.lock manager"
+2026-11-28T18:50:45.072816Z,klx-analyze,0.1.0,0,0,https://github.com/kollyx/kollyx,"Static analyzer for LaTeX/Markdown manuscripts, theorem dependency DAG extractor (kollyx graph), and Lean 4 proof linker"
+2026-11-28T18:50:50.570578Z,klx-pdf,0.1.0,0,0,https://github.com/kollyx/kollyx,Pure-Rust LaTeX and 2D mathematical formula typesetting engine to PDF-1.4
+2026-11-28T18:51:33.557577Z,xorevia-router,0.0.1-alpha.2,0,0,,Xorevia 路由：段前缀树、方法表、405/Allow 与路由自省
+2026-11-28T18:51:41.577444Z,muninn-server,1.0.1,0,0,https://github.com/KRuskowski/muninn,HTTP/JSON server and command-line tool for the muninn database.
+2026-11-28T18:53:19.622497Z,sqlite-btree,0.1.0,0,0,,Bounds-checked SQLite record/varint decoding and a pure-Rust read-only B-tree/WAL reader over mmap
+2026-11-28T18:53:34.786204Z,uring-http,0.1.0,0,0,,Single-thread io_uring event loop with hand-written HTTP/1.1 and fixed-shape JSON response templating
+2026-11-28T18:56:13.146434Z,xorevia-secure,0.0.1-alpha.2,0,0,,Xorevia 组件：安全响应头、HTTPS 跳转与请求级 panic 隔离
+2026-11-28T18:56:22.130906Z,yip-proto,0.2.0,0,0,https://github.com/femboyisp/yip,"OS-agnostic wire, IPC, ticket, and overlay address protocol definitions for yip"
+2026-11-28T18:56:30.450331Z,yip-rendezvous-bin,0.2.0,0,0,https://github.com/femboyisp/yip,"Blind rendezvous server, STUN traversal, and anti-DPI REALITY relay daemon for yip"
+2026-11-28T18:57:53.650669Z,arc-gpui,0.1.0,0,0,https://github.com/eighteendreamer/Arc-rs,"All-in-one facade crate for Arc-rs: physics-first native Rust desktop UI components, OKLCH design tokens, ODE spring motion engine, and node workflow canvas for GPUI."
+2026-11-28T18:58:18.761848Z,lifeboat-engine,0.1.1,0,0,https://github.com/nky001/lifeboat,"Rehearsal orchestration: planning, capture, isolation, execution, recovery"
+2026-11-28T18:58:55.764522Z,caroli-cli,0.1.0,0,0,https://github.com/Arnwald/caroli,The caroli command: tight-binding systems and simulations described in TOML files.
+2026-11-28T19:00:20.037552Z,channelpass-contracts,0.1.1,0,0,https://github.com/Channel-Pass/contracts,Shared Protocol Buffers and gRPC contracts for ChannelPass
+2026-11-28T19:04:53.612722Z,xorevia-secure-link,0.0.1-alpha.2,0,0,,Xorevia 组件：带过期时间的安全链接（默认 HMAC-SHA256，显式兼容 nginx MD5）
+2026-11-28T19:05:06.93334Z,wasm86-sdk,0.1.0,0,0,https://github.com/nside/ps2-adventures,#![no_std] runtime for Rust programs compiled to Intel 8086 (DOS .COM/.EXE and ELKS Linux-8086) by wasm86
+2026-11-28T19:05:40.875238Z,tls86,0.1.0,0,0,https://github.com/nside/ps2-adventures,"Zero-dependency, zero-alloc #![no_std] TLS 1.3 client (X25519 + ChaCha20-Poly1305 + SHA-256), RFC 8032 Ed25519/SHA-512, and streaming gzip/DEFLATE decoder for 8086 and embedded Rust"
+2026-11-28T19:06:03.757109Z,serial-nat,0.1.0,0,0,https://github.com/nside/ps2-adventures,Zero-sudo userspace SLIP (RFC 1055) and PPP (RFC 1661/1662/1332) IPv4/ICMP/UDP/TCP NAT and port-forwarding router over serial or PTY
+2026-11-28T19:06:23.59083Z,wasm86,0.1.0,0,0,https://github.com/nside/ps2-adventures,"Compile #![no_std] Rust to Intel 8086 DOS .COM, multi-segment MZ .EXE (up to 512 KB), and ELKS Linux-8086 (a.out / OS/2 NE) executables via WebAssembly"
+2026-11-28T19:06:31.23713Z,compmd-macros,0.0.0,0,0,https://github.com/comp-markdown/compmd,"A placeholder with no code, which created compmd-macros on crates.io: use a later version."
+2026-11-28T19:06:33.27147Z,compmd-project,0.0.0,0,0,https://github.com/comp-markdown/compmd,"A placeholder with no code, which created compmd-project on crates.io: use a later version."
+2026-11-28T19:06:35.079569Z,compmd-components,0.0.0,0,0,https://github.com/comp-markdown/compmd,"A placeholder with no code, which created compmd-components on crates.io: use a later version."
+2026-11-28T19:06:36.715975Z,compmd-lsp,0.0.0,0,0,https://github.com/comp-markdown/compmd,"A placeholder with no code, which created compmd-lsp on crates.io: use a later version."
+2026-11-28T19:09:34.516431Z,feed-server,0.1.0,0,0,,The $12 Server Challenge submission: five endpoints on sqlite-btree + uring-http
+2026-11-28T19:09:55.026929Z,rusty_xml-core,0.11.0,0,0,https://github.com/Remade-With-Rust/rusty_xml,"Code the rusty_xml XML and HTML parsers share: errors, decoding, option bits"
+2026-11-28T19:10:00.002069Z,rusty_xml-html,0.11.0,0,0,https://github.com/Remade-With-Rust/rusty_xml,"HTML parser (libxml2 2.15 HTMLparser.h semantics), no C"
+2026-11-28T19:10:20.893797Z,memento-filter,0.1.0,0,0,https://github.com/MnO2/memento-filter,"Memento filter: a dynamic, expandable range filter (SIGMOD 2025), with a Lean 4 verified reference model"
+2026-11-28T19:12:19.057136Z,lifeboat,0.1.1,0,0,https://github.com/nky001/lifeboat,Try an upgrade of a Docker Compose app on an isolated copy of your own data before running it for real
+2026-11-28T19:12:35.006939Z,leary,0.0.0,0,0,,"Placeholder for leary: an MCP server running TypeScript tools in the psychoscript VM, with pause/resume across elicitations."
+2026-11-28T19:13:10.561242Z,hashseal-core,0.7.1,0,0,https://github.com/monkeyking-hq/hashseal,"HashSeal core: instruct seals, tree ledgers, verify (minimal deps)"
+2026-11-28T19:13:25.383581Z,hashseal,0.7.1,0,0,https://github.com/monkeyking-hq/hashseal,HashSeal CLI — seal and verify agent instructions and build trees
+2026-11-28T19:13:28.296418Z,hashseal-check,0.7.1,0,0,https://github.com/monkeyking-hq/hashseal,Tiny HashSeal verify binary (blake3 + std only)
+2026-11-28T19:13:35.028628Z,hashseal-wasm,0.7.1,0,0,https://github.com/monkeyking-hq/hashseal,HashSeal WASM verify surface
+2026-11-28T19:14:45.943785Z,prayog-typeset,0.2.1,0,0,,"TeX-math subset typesetter: MathAst to positioned glyph outlines, driven by the OpenType MATH table (STIX Two Math, OFL)"
+2026-11-28T19:15:02.890248Z,prayog-icons,0.2.1,0,0,,"SVG to normalised icon path data (usvg); wasm-safe, no fs or network"
+2026-11-28T19:15:17.600226Z,prayog-core,0.2.1,0,0,,"Prayog core: scene IR, tiny CAS, motion engine and display list"
+2026-11-28T19:15:37.448261Z,prayog-raster,0.2.1,0,0,,Native DisplayList to RGBA PNG rasteriser (tiny-skia + fontdue)
+2026-11-28T19:15:53.589075Z,feature-btree,0.1.0,0,0,https://github.com/MnO2/fbtree,"Feature B+ tree: a cache-friendly, order-statistic ordered map/set keyed by byte strings"
+2026-11-28T19:16:16.467427Z,prayog-tools,0.2.1,0,0,,"Engine-agnostic tool layer for Prayog: session, undo, registry, shared argument types"
+2026-11-28T19:19:18.031053Z,slk_bitmap,0.1.0,0,0,https://github.com/Slacker201/slk_bitmap,A small bitmap crate for slackers_units
