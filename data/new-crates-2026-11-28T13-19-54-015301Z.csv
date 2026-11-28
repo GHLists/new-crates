@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T12:20:58.442086Z,lisp-vm,0.0.1,0,0,https://github.com/liuchong/femacs,Standalone general-purpose Lisp virtual machine and bytecode runtime
+2026-11-28T12:21:13.762239Z,designated-initializer,1.0.1,0,0,https://github.com/wojciech-graj/designated-initializer-rs,"C99-style array initialization, with elements in any order and optional explicit indices"
+2026-11-28T12:21:18.273713Z,lisp-std,0.0.1,0,0,https://github.com/liuchong/femacs,100% pure-Rust standard library batteries for the standalone lisp runtime
+2026-11-28T12:21:54.643633Z,lisp,0.0.1,0,0,https://github.com/liuchong/femacs,"Standalone pure-Rust, No-GIL, Elisp-compatible embeddable Lisp runtime and standard library"
+2026-11-28T12:22:22.536417Z,elisp,0.0.1,0,0,https://github.com/liuchong/femacs,Standalone general-purpose Elisp-compatible CLI and interactive REPL
+2026-11-28T12:27:36.415686Z,lilyco-no_std,0.1.1,0,0,https://github.com/lilyco-42/lilyco,no_std allocation-free agent core for the Lilyco framework
+2026-11-28T12:27:42.857749Z,egraph-clustering,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Single-threaded graph community detection, K-Means++ clustering, and multilevel coarsening for egraph-rs"
+2026-11-28T12:29:34.688453Z,rapid-core,0.1.0,0,0,https://github.com/Lyco-team/lilyco,Typed API core for Lilyco Rapid applications
+2026-11-28T12:30:02.910194Z,rapid-server,0.1.5,0,0,https://github.com/Lyco-team/lilyco,"Axum runtime, OpenAPI and storage drivers for Lilyco Rapid applications"
+2026-11-28T12:30:32.543485Z,astscan-core,0.1.0,0,0,https://github.com/mizchi/astscan,Fast multi-rule structural code search with ast-grep rules
+2026-11-28T12:30:41.891478Z,astscan,0.1.0,0,0,https://github.com/mizchi/astscan,"Fast multi-rule structural code search, compatible with ast-grep rule files (extraction only)"
+2026-11-28T12:31:07.642128Z,typed-tls,1.0.0,0,0,https://github.com/rclongloaf/typed-tls,Typed thread-local context with scoped shared references
+2026-11-28T12:33:04.931522Z,lilyco-rapid,0.1.6,0,0,https://github.com/Lyco-team/lilyco,Generate and run typed Lilyco web applications
+2026-11-28T12:33:39.325373Z,uilayout,0.1.0,0,0,https://github.com/UniquePython/uilayout,"A small, dependency-free layout engine that turns a container tree into draw commands"
+2026-11-28T12:34:50.958029Z,applie,0.1.1,0,0,https://github.com/gssonic/applie,"Application Interface Engine - Modern GPU UI library for WGPU with CALM, AERO and ROUND styling"
+2026-11-28T12:37:58.208566Z,egraph-layout-constraints,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Separation constraints, hierarchical layering, and 2D node overlap removal solvers for egraph-rs"
+2026-11-28T12:40:34.84928Z,pakr_repl,1.0.1,0,0,https://github.com/p-kraszewski/pakr_repl.git,Tree-driven command parsing and interactive line editing for REPLs
+2026-11-28T12:43:37.842673Z,ponko_aseprite,0.2.0-rc.1,0,0,https://github.com/ponkoengine/ponko,Shared Aseprite source decoder for Ponko development loading and cooking
+2026-11-28T12:43:38.595055Z,ponko_image_diff,0.2.0-rc.1,0,0,https://github.com/ponkoengine/ponko,CPU-only image comparison shared by Ponko tools and GPU regression tests
+2026-11-28T12:43:44.665647Z,ponko_cli,0.2.0-rc.1,0,0,https://github.com/ponkoengine/ponko,"The `ponko` command: new Ponko game projects from templates (2D, 3D, headless), distributable packages of a game, cooked assets and GPU-compressed textures"
+2026-11-28T12:43:57.986957Z,ponko_lobby,0.2.0-rc.1,0,0,https://github.com/ponkoengine/ponko,"A reference lobby, matchmaking and relay server for Ponko games: rooms with codes, host migration, rate limits."
+2026-11-28T12:48:14.163507Z,egraph-layout-force,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Single-threaded force-directed graph layout solvers (ForceAtlas2, Yifan Hu, Fruchterman-Reingold, LinLog, GEM) for egraph-rs"
+2026-11-28T12:49:05.350058Z,fico-sdk,0.0.1,0,0,https://github.com/fico-dev/rust-sdk,Official Rust SDK for the FICO® platform.
+2026-11-28T12:49:16.666153Z,ursa-server,0.13.0,0,0,https://github.com/cldixon/ursa,"ursa serve: Ursa's shell in a browser tab, over a local WebSocket to a native engine session (the session protocol's native end)."
+2026-11-28T12:49:38.172928Z,strig-cli,0.9.0,0,0,https://github.com/The-Hades-Organization/Strig,The `strig` command: runs the tests of a Strig policy (`strig test`) and reports them for people and for CI.
+2026-11-28T12:52:15.279546Z,com-xaymar-datapath-sys,1.0.1,0,0,https://github.com/Xaymar/datapath,Raw FFI bindings to the DataPath C API (low latency local IPC)
+2026-11-28T12:52:16.980038Z,com-xaymar-datapath,1.0.1,0,0,https://github.com/Xaymar/datapath,Low latency local IPC over named pipes and Unix domain sockets
+2026-11-28T12:58:29.886461Z,egraph-linalg-amg,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,Single-threaded algebraic multigrid PCG solvers and effective resistance curvature for egraph-rs
+2026-11-28T12:59:05.7494Z,hammerwright,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,Hammerwright: a Rust web engine with render dials and feature toggles. Placeholder; the first release is in development.
+2026-11-28T12:59:21.741279Z,submilli-gix-transport,0.1.0,0,0,https://github.com/submilli/gitoxide,Submilli fork of gix-transport (based on gitoxide 0.63.0)
+2026-11-28T12:59:23.326176Z,submilli-gix-protocol,0.1.0,0,0,https://github.com/submilli/gitoxide,Submilli fork of gix-protocol (based on gitoxide 0.69.0)
+2026-11-28T12:59:25.03293Z,submilli-gix,0.1.0,0,0,https://github.com/submilli/gitoxide,Submilli fork of gix (based on gitoxide 0.91.0)
+2026-11-28T13:00:54.495179Z,hammerwright-core,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (core). Placeholder; the first release is in development."
+2026-11-28T13:00:56.713028Z,hammerwright-cli,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (cli). Placeholder; the first release is in development."
+2026-11-28T13:00:57.680615Z,hammerwright-db,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (db). Placeholder; the first release is in development."
+2026-11-28T13:00:59.594896Z,hammerwright-content,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (content). Placeholder; the first release is in development."
+2026-11-28T13:01:15.570555Z,zmux-http-head,1.4.0,0,0,https://github.com/zmuxio/zmux-rs,Request-head handling shared by the zmux HTTP and WebSocket adapters
+2026-11-28T13:03:17.964572Z,sharp-rs-sys,0.1.0,0,0,https://github.com/alenpaulvarghese/sharp-rs,"Raw FFI bindings for libvips, with a pinned prebuilt binary, for sharp-rs"
+2026-11-28T13:03:20.871761Z,sharp-rs,0.1.0,0,0,https://github.com/alenpaulvarghese/sharp-rs,"High-performance image processing powered by libvips, with an API modelled on Node's sharp"
+2026-11-28T13:06:02.491465Z,repeel,0.1.0,0,0,https://github.com/0xA672/repeel,"Count and strip repeated suffixes and prefixes: strip_suffix_n, trailing_repeats and friends."
+2026-11-28T13:08:45.50855Z,egraph-linalg-mds,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Classical, Pivot, Landmark, Harel-Koren HDE, and Koren spectral multidimensional scaling for egraph-rs"
+2026-11-28T13:09:03.3334Z,xtarget,0.1.0,0,0,https://github.com/cross-toolchains/xtarget,"Cross-toolchain target triple normalization and metadata mapping across Rust, LLVM/Clang, GNU/GCC, and distro/SDK conventions."
+2026-11-28T13:11:12.789757Z,hammerwright-publish,0.0.0,0,0,https://github.com/kovirlabs/hammerwright,"Part of Hammerwright, a Rust web engine (publish). Placeholder; the first release is in development."
+2026-11-28T13:13:29.33268Z,simplehealth,0.2.0,0,0,https://github.com/coffeeinit/simplehealth,"Expose health check endpoints as Prometheus/JSON in seconds. Zero-config, framework-agnostic, OTel-ready."
+2026-11-28T13:16:42.628252Z,crawlora-mlb,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-mlb,Typed Rust client for Crawlora's hosted MLB API. Requires a Crawlora API key.
+2026-11-28T13:17:45.088732Z,bugdone,0.1.0,0,0,,"Crash reporting for Rust and Tauri desktop apps via bugd.one: panic hook, offline queue, client-side redaction."
+2026-11-28T13:18:20.218073Z,crawlora-yahoo-sports,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-yahoo-sports,Typed Rust client for Crawlora's hosted Yahoo Sports API. Requires a Crawlora API key.
+2026-11-28T13:18:36.510735Z,crawlora-yahoo-finance,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-yahoo-finance,Typed Rust client for Crawlora's hosted Yahoo Finance API. Requires a Crawlora API key.
+2026-11-28T13:18:37.326393Z,egraph-metrics-geometry,6.0.0-beta.2,0,0,https://github.com/likr/egraph-rs,"Single-threaded geometric, stress, neighborhood, proximity, and crossing graph layout metrics for egraph-rs"
+2026-11-28T13:18:52.847104Z,crawlora-draftkings,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-draftkings,Typed Rust client for Crawlora's hosted DraftKings API. Requires a Crawlora API key.
+2026-11-28T13:19:08.949242Z,crawlora-rottentomatoes,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-rottentomatoes,Typed Rust client for Crawlora's hosted Rotten Tomatoes API. Requires a Crawlora API key.

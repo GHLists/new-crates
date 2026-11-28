@@ -8,50 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 12:20 UTC
+## Latest list — 2026-11-28 13:19 UTC
 
-New crates published between 2026-11-28 11:19 UTC and 2026-11-28 12:20 UTC.
+New crates published between 2026-11-28 12:20 UTC and 2026-11-28 13:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-28T12-20-14-175596Z.csv)
+[Full CSV](data/new-crates-2026-11-28T13-19-54-015301Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-28 11:21:13 | [webauthn-mcp](https://crates.io/crates/webauthn-mcp) | 0.1.0 | 0 | Security-first WebAuthn / passkeys relying party exposed as a Model Context Pro… |
-| 2026-11-28 11:23:52 | [khive-pack-operation](https://crates.io/crates/khive-pack-operation) | 0.24.0 | 0 | Operation pack: published operation types, operations recorded against them, an… |
-| 2026-11-28 11:26:03 | [leptoskit_plugin_ble](https://crates.io/crates/leptoskit_plugin_ble) | 0.0.0 | 0 | Placeholder crate published by monochange |
-| 2026-11-28 11:30:30 | [uftp](https://crates.io/crates/uftp) | 0.0.0 | 0 | USEF Flex Trading Protocol (UFTP, LF Energy Shapeshifter) in Rust: messages, si… |
-| 2026-11-28 11:33:54 | [encryptest](https://crates.io/crates/encryptest) | 0.1.0 | 0 | Encrypt the tests of a software project to obstruct code laundering |
-| 2026-11-28 11:36:13 | [leptoskit_plugin_health](https://crates.io/crates/leptoskit_plugin_health) | 0.0.0 | 0 | Placeholder crate published by monochange |
-| 2026-11-28 11:46:01 | [rulibre-core](https://crates.io/crates/rulibre-core) | 1.0.0 | 0 | Shared library for Rulibre — Calibre library scanning, metadata parsing, format… |
-| 2026-11-28 11:46:03 | [rulibre-gui](https://crates.io/crates/rulibre-gui) | 1.0.0 | 0 | Desktop app for your Calibre library: browse a cover grid, search, convert and… |
-| 2026-11-28 11:46:10 | [hafas](https://crates.io/crates/hafas) | 0.0.0 | 0 | Placeholder, the first release follows soon. See https://github.com/udondan/rmv |
-| 2026-11-28 11:46:13 | [rmv-core](https://crates.io/crates/rmv-core) | 0.0.0 | 0 | Placeholder, the first release follows soon. See https://github.com/udondan/rmv |
-| 2026-11-28 11:46:16 | [rmv](https://crates.io/crates/rmv) | 0.0.0 | 0 | Placeholder, the first release follows soon. See https://github.com/udondan/rmv |
-| 2026-11-28 11:46:23 | [leptoskit_plugin_thermal](https://crates.io/crates/leptoskit_plugin_thermal) | 0.0.0 | 0 | Placeholder crate published by monochange |
-| 2026-11-28 11:50:37 | [dolang-private-ide](https://crates.io/crates/dolang-private-ide) | 0.1.0 | 0 | Editor queries shared by the Do language server and playground. |
-| 2026-11-28 11:55:39 | [egraph-core](https://crates.io/crates/egraph-core) | 6.0.0-beta.2 | 0 | Core zero-copy CSR graph, layout, and Riemannian geometry primitives for egraph… |
-| 2026-11-28 11:55:44 | [egraph-dataset](https://crates.io/crates/egraph-dataset) | 6.0.0-beta.2 | 0 | Embedded benchmark datasets and synthetic graph generators for egraph-rs |
-| 2026-11-28 11:55:47 | [egraph-edge-routing](https://crates.io/crates/egraph-edge-routing) | 6.0.0-beta.2 | 0 | Single-threaded edge routing and edge bundling algorithms for egraph-rs |
-| 2026-11-28 11:55:51 | [egraph-linalg](https://crates.io/crates/egraph-linalg) | 6.0.0-beta.2 | 0 | Single-threaded sparse linear algebra, spectral diffusion, and shortest-path pr… |
-| 2026-11-28 11:55:55 | [egraph-spatial-crossings](https://crates.io/crates/egraph-spatial-crossings) | 6.0.0-beta.2 | 0 | Sweep-line edge-crossing detection and non-Euclidean geodesic crossing geometry… |
-| 2026-11-28 11:56:33 | [leptoskit_plugin_watch_sync](https://crates.io/crates/leptoskit_plugin_watch_sync) | 0.0.0 | 0 | Placeholder crate published by monochange |
-| 2026-11-28 11:56:58 | [rulean](https://crates.io/crates/rulean) | 0.5.0 | 0 | A tiny, fast Lean-like dependently typed proof engine with a real kernel |
-| 2026-11-28 11:58:41 | [frust-charts](https://crates.io/crates/frust-charts) | 0.6.7 | 0 | Live charts for Frust apps: shared Series and Samples data handles that repaint… |
-| 2026-11-28 11:58:53 | [frust-models](https://crates.io/crates/frust-models) | 0.6.7 | 0 | Model store and downloader for on-device AI models in Frust apps |
-| 2026-11-28 11:59:09 | [frust-onnx](https://crates.io/crates/frust-onnx) | 0.6.7 | 0 | ONNX model inference for Frust apps over ONNX Runtime: sessions from a model fi… |
-| 2026-11-28 11:59:17 | [glyphatar](https://crates.io/crates/glyphatar) | 0.1.1 | 0 | Deterministic, mirror-symmetric SVG identicons built from simple shapes |
-| 2026-11-28 12:01:50 | [nagara_ecs](https://crates.io/crates/nagara_ecs) | 0.1.0 | 0 | Zero-dependency inverted-hierarchical-bitmap (IBH) ECS with fixed-slot pages, b… |
-| 2026-11-28 12:03:18 | [metro-vcs](https://crates.io/crates/metro-vcs) | 0.1.0 | 0 | Name reservation for the metro version control system (CLI binary: metro) |
-| 2026-11-28 12:04:31 | [oxivorbis](https://crates.io/crates/oxivorbis) | 0.1.0 | 0 | Pure-Rust Ogg Vorbis encoder, byte-identical to libvorbis 1.3.7 (VBR q-1..q10,… |
-| 2026-11-28 12:04:34 | [oxivorbis-cli](https://crates.io/crates/oxivorbis-cli) | 0.1.0 | 0 | Command-line Ogg Vorbis encoder (WAV/raw PCM in), byte-identical to libvorbis 1… |
-| 2026-11-28 12:06:43 | [leptoskit_plugin_wearable](https://crates.io/crates/leptoskit_plugin_wearable) | 0.0.0 | 0 | Placeholder crate published by monochange |
-| 2026-11-28 12:07:09 | [egraph-spatial-fft](https://crates.io/crates/egraph-spatial-fft) | 6.0.0-beta.2 | 0 | Single-threaded 2D FFT, interpolation-based FFT, and screened Poisson density-f… |
-| 2026-11-28 12:10:55 | [hs-time](https://crates.io/crates/hs-time) | 0.1.3 | 0 | Local time tracking, tasks, and focus sessions. Inspired by Project Hamster. |
-| 2026-11-28 12:13:31 | [sedmetrics](https://crates.io/crates/sedmetrics) | 0.1.2 | 0 | Rust computational core for SEDMetrics (Sound Event Detection evaluation) |
-| 2026-11-28 12:14:55 | [tokio-slcan](https://crates.io/crates/tokio-slcan) | 0.2.0 | 0 | Serial line CAN (slcan) interface implementation in Rust |
-| 2026-11-28 12:17:00 | [leptoskit_skribble](https://crates.io/crates/leptoskit_skribble) | 0.0.0 | 0 | Placeholder crate published by monochange |
-| 2026-11-28 12:17:25 | [egraph-spatial-trees](https://crates.io/crates/egraph-spatial-trees) | 6.0.0-beta.2 | 0 | Single-threaded spatial indexing trees, rectangle overlap sweep, and 2D Delauna… |
-| 2026-11-28 12:19:20 | [cretula](https://crates.io/crates/cretula) | 0.0.1 | 0 | Cretula: an embedded, content-addressed database engine with verifiable history… |
+| 2026-11-28 12:20:58 | [lisp-vm](https://crates.io/crates/lisp-vm) | 0.0.1 | 0 | Standalone general-purpose Lisp virtual machine and bytecode runtime |
+| 2026-11-28 12:21:13 | [designated-initializer](https://crates.io/crates/designated-initializer) | 1.0.1 | 0 | C99-style array initialization, with elements in any order and optional explici… |
+| 2026-11-28 12:21:18 | [lisp-std](https://crates.io/crates/lisp-std) | 0.0.1 | 0 | 100% pure-Rust standard library batteries for the standalone lisp runtime |
+| 2026-11-28 12:21:54 | [lisp](https://crates.io/crates/lisp) | 0.0.1 | 0 | Standalone pure-Rust, No-GIL, Elisp-compatible embeddable Lisp runtime and stan… |
+| 2026-11-28 12:22:22 | [elisp](https://crates.io/crates/elisp) | 0.0.1 | 0 | Standalone general-purpose Elisp-compatible CLI and interactive REPL |
+| 2026-11-28 12:27:36 | [lilyco-no_std](https://crates.io/crates/lilyco-no_std) | 0.1.1 | 0 | no_std allocation-free agent core for the Lilyco framework |
+| 2026-11-28 12:27:42 | [egraph-clustering](https://crates.io/crates/egraph-clustering) | 6.0.0-beta.2 | 0 | Single-threaded graph community detection, K-Means++ clustering, and multilevel… |
+| 2026-11-28 12:29:34 | [rapid-core](https://crates.io/crates/rapid-core) | 0.1.0 | 0 | Typed API core for Lilyco Rapid applications |
+| 2026-11-28 12:30:02 | [rapid-server](https://crates.io/crates/rapid-server) | 0.1.5 | 0 | Axum runtime, OpenAPI and storage drivers for Lilyco Rapid applications |
+| 2026-11-28 12:30:32 | [astscan-core](https://crates.io/crates/astscan-core) | 0.1.0 | 0 | Fast multi-rule structural code search with ast-grep rules |
+| 2026-11-28 12:30:41 | [astscan](https://crates.io/crates/astscan) | 0.1.0 | 0 | Fast multi-rule structural code search, compatible with ast-grep rule files (ex… |
+| 2026-11-28 12:31:07 | [typed-tls](https://crates.io/crates/typed-tls) | 1.0.0 | 0 | Typed thread-local context with scoped shared references |
+| 2026-11-28 12:33:04 | [lilyco-rapid](https://crates.io/crates/lilyco-rapid) | 0.1.6 | 0 | Generate and run typed Lilyco web applications |
+| 2026-11-28 12:33:39 | [uilayout](https://crates.io/crates/uilayout) | 0.1.0 | 0 | A small, dependency-free layout engine that turns a container tree into draw co… |
+| 2026-11-28 12:34:50 | [applie](https://crates.io/crates/applie) | 0.1.1 | 0 | Application Interface Engine - Modern GPU UI library for WGPU with CALM, AERO a… |
+| 2026-11-28 12:37:58 | [egraph-layout-constraints](https://crates.io/crates/egraph-layout-constraints) | 6.0.0-beta.2 | 0 | Separation constraints, hierarchical layering, and 2D node overlap removal solv… |
+| 2026-11-28 12:40:34 | [pakr_repl](https://crates.io/crates/pakr_repl) | 1.0.1 | 0 | Tree-driven command parsing and interactive line editing for REPLs |
+| 2026-11-28 12:43:37 | [ponko_aseprite](https://crates.io/crates/ponko_aseprite) | 0.2.0-rc.1 | 0 | Shared Aseprite source decoder for Ponko development loading and cooking |
+| 2026-11-28 12:43:38 | [ponko_image_diff](https://crates.io/crates/ponko_image_diff) | 0.2.0-rc.1 | 0 | CPU-only image comparison shared by Ponko tools and GPU regression tests |
+| 2026-11-28 12:43:44 | [ponko_cli](https://crates.io/crates/ponko_cli) | 0.2.0-rc.1 | 0 | The `ponko` command: new Ponko game projects from templates (2D, 3D, headless),… |
+| 2026-11-28 12:43:57 | [ponko_lobby](https://crates.io/crates/ponko_lobby) | 0.2.0-rc.1 | 0 | A reference lobby, matchmaking and relay server for Ponko games: rooms with cod… |
+| 2026-11-28 12:48:14 | [egraph-layout-force](https://crates.io/crates/egraph-layout-force) | 6.0.0-beta.2 | 0 | Single-threaded force-directed graph layout solvers (ForceAtlas2, Yifan Hu, Fru… |
+| 2026-11-28 12:49:05 | [fico-sdk](https://crates.io/crates/fico-sdk) | 0.0.1 | 0 | Official Rust SDK for the FICO® platform. |
+| 2026-11-28 12:49:16 | [ursa-server](https://crates.io/crates/ursa-server) | 0.13.0 | 0 | ursa serve: Ursa's shell in a browser tab, over a local WebSocket to a native e… |
+| 2026-11-28 12:49:38 | [strig-cli](https://crates.io/crates/strig-cli) | 0.9.0 | 0 | The `strig` command: runs the tests of a Strig policy (`strig test`) and report… |
+| 2026-11-28 12:52:15 | [com-xaymar-datapath-sys](https://crates.io/crates/com-xaymar-datapath-sys) | 1.0.1 | 0 | Raw FFI bindings to the DataPath C API (low latency local IPC) |
+| 2026-11-28 12:52:16 | [com-xaymar-datapath](https://crates.io/crates/com-xaymar-datapath) | 1.0.1 | 0 | Low latency local IPC over named pipes and Unix domain sockets |
+| 2026-11-28 12:58:29 | [egraph-linalg-amg](https://crates.io/crates/egraph-linalg-amg) | 6.0.0-beta.2 | 0 | Single-threaded algebraic multigrid PCG solvers and effective resistance curvat… |
+| 2026-11-28 12:59:05 | [hammerwright](https://crates.io/crates/hammerwright) | 0.0.0 | 0 | Hammerwright: a Rust web engine with render dials and feature toggles. Placehol… |
+| 2026-11-28 12:59:21 | [submilli-gix-transport](https://crates.io/crates/submilli-gix-transport) | 0.1.0 | 0 | Submilli fork of gix-transport (based on gitoxide 0.63.0) |
+| 2026-11-28 12:59:23 | [submilli-gix-protocol](https://crates.io/crates/submilli-gix-protocol) | 0.1.0 | 0 | Submilli fork of gix-protocol (based on gitoxide 0.69.0) |
+| 2026-11-28 12:59:25 | [submilli-gix](https://crates.io/crates/submilli-gix) | 0.1.0 | 0 | Submilli fork of gix (based on gitoxide 0.91.0) |
+| 2026-11-28 13:00:54 | [hammerwright-core](https://crates.io/crates/hammerwright-core) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (core). Placeholder; the first release… |
+| 2026-11-28 13:00:56 | [hammerwright-cli](https://crates.io/crates/hammerwright-cli) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (cli). Placeholder; the first release i… |
+| 2026-11-28 13:00:57 | [hammerwright-db](https://crates.io/crates/hammerwright-db) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (db). Placeholder; the first release is… |
+| 2026-11-28 13:00:59 | [hammerwright-content](https://crates.io/crates/hammerwright-content) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (content). Placeholder; the first relea… |
+| 2026-11-28 13:01:15 | [zmux-http-head](https://crates.io/crates/zmux-http-head) | 1.4.0 | 0 | Request-head handling shared by the zmux HTTP and WebSocket adapters |
+| 2026-11-28 13:03:17 | [sharp-rs-sys](https://crates.io/crates/sharp-rs-sys) | 0.1.0 | 0 | Raw FFI bindings for libvips, with a pinned prebuilt binary, for sharp-rs |
+| 2026-11-28 13:03:20 | [sharp-rs](https://crates.io/crates/sharp-rs) | 0.1.0 | 0 | High-performance image processing powered by libvips, with an API modelled on N… |
+| 2026-11-28 13:06:02 | [repeel](https://crates.io/crates/repeel) | 0.1.0 | 0 | Count and strip repeated suffixes and prefixes: strip_suffix_n, trailing_repeat… |
+| 2026-11-28 13:08:45 | [egraph-linalg-mds](https://crates.io/crates/egraph-linalg-mds) | 6.0.0-beta.2 | 0 | Classical, Pivot, Landmark, Harel-Koren HDE, and Koren spectral multidimensiona… |
+| 2026-11-28 13:09:03 | [xtarget](https://crates.io/crates/xtarget) | 0.1.0 | 0 | Cross-toolchain target triple normalization and metadata mapping across Rust, L… |
+| 2026-11-28 13:11:12 | [hammerwright-publish](https://crates.io/crates/hammerwright-publish) | 0.0.0 | 0 | Part of Hammerwright, a Rust web engine (publish). Placeholder; the first relea… |
+| 2026-11-28 13:13:29 | [simplehealth](https://crates.io/crates/simplehealth) | 0.2.0 | 0 | Expose health check endpoints as Prometheus/JSON in seconds. Zero-config, frame… |
+| 2026-11-28 13:16:42 | [crawlora-mlb](https://crates.io/crates/crawlora-mlb) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted MLB API. Requires a Crawlora API key. |
+| 2026-11-28 13:17:45 | [bugdone](https://crates.io/crates/bugdone) | 0.1.0 | 0 | Crash reporting for Rust and Tauri desktop apps via bugd.one: panic hook, offli… |
+| 2026-11-28 13:18:20 | [crawlora-yahoo-sports](https://crates.io/crates/crawlora-yahoo-sports) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted Yahoo Sports API. Requires a Crawlora A… |
+| 2026-11-28 13:18:36 | [crawlora-yahoo-finance](https://crates.io/crates/crawlora-yahoo-finance) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted Yahoo Finance API. Requires a Crawlora… |
+| 2026-11-28 13:18:37 | [egraph-metrics-geometry](https://crates.io/crates/egraph-metrics-geometry) | 6.0.0-beta.2 | 0 | Single-threaded geometric, stress, neighborhood, proximity, and crossing graph… |
+| 2026-11-28 13:18:52 | [crawlora-draftkings](https://crates.io/crates/crawlora-draftkings) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted DraftKings API. Requires a Crawlora API… |
+| 2026-11-28 13:19:08 | [crawlora-rottentomatoes](https://crates.io/crates/crawlora-rottentomatoes) | 0.1.0 | 0 | Typed Rust client for Crawlora's hosted Rotten Tomatoes API. Requires a Crawlor… |
 
 ## Data source
 
