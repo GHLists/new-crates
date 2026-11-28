@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T20:24:06.970905Z,hexga_audio,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:25:33.744034Z,tca9555-registers,0.1.0,0,0,https://github.com/sunsided/butterbot,A typed map of the TI TCA9555 16-bit I²C I/O expander registers
+2026-11-28T20:25:39.892723Z,bm8563-registers,0.1.0,0,0,https://github.com/sunsided/butterbot,A typed map of the BM8563 real-time clock registers
+2026-11-28T20:25:46.134828Z,sc7a20-registers,0.1.0,0,0,https://github.com/sunsided/butterbot,A typed map of the Silan SC7A20 accelerometer registers
+2026-11-28T20:25:51.531128Z,tca9555-ng,0.1.0,0,0,https://github.com/sunsided/butterbot,A platform-agnostic embedded-hal driver for the TI TCA9555 16-bit I²C I/O expander
+2026-11-28T20:25:59.453337Z,bm8563,0.1.0,0,0,https://github.com/sunsided/butterbot,A platform-agnostic embedded-hal driver for the BM8563 real-time clock
+2026-11-28T20:30:19.026786Z,jafari-sdk,0.1.0,0,0,https://github.com/startupjafari/jafari-storage,"Jafari Storage SDK for Rust: JTP delta transfer, resumable uploads, media manifests, adaptive delivery"
+2026-11-28T20:32:07.840527Z,hereticus-highlight,0.9.0,0,0,https://github.com/wc0x2b/hereticus,Split a line of a hereticus diff into tokens to color
+2026-11-28T20:34:19.831585Z,hexga_input,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:38:22.991113Z,sc7a20,0.1.0,0,0,https://github.com/sunsided/butterbot,A platform-agnostic embedded-hal driver for the Silan SC7A20 accelerometer
+2026-11-28T20:44:32.204852Z,hexga_simulation,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:49:05.898136Z,axa-mssql,0.1.0,0,0,https://github.com/publicprojects-io/axa/,"SQL Server pooling, migrations, and test resets for Axum services, over the pure-Rust mssql driver."
+2026-11-28T20:54:44.742061Z,hexga_online,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T20:54:48.59725Z,rhai-httpx,0.1.0,0,0,https://github.com/ferrole/rhai-httpx,Policy-controlled HTTP package for the rhai scripting language: host allowlist / method whitelist / timeout / redirect & response-size caps
+2026-11-28T20:55:09.663107Z,rhai-scraper,0.1.0,0,0,https://github.com/ferrole/rhai-scraper,"CSS-selector HTML parsing package for the rhai scripting language: jsoup-style select over html5ever, plus a rhai-free Rust core"
+2026-11-28T20:55:42.607215Z,pluginkit,0.1.0,0,0,https://github.com/ferrole/pluginkit,"Plugin system for applications built on the rhai scripting language: engine wrapper, extension-point registry, capability sandbox, storage backends and signed bytecode distribution"
+2026-11-28T20:55:47.253663Z,seiza-compose,0.2.0,0,0,https://github.com/theatrus/seiza,"Color composition of stacked mono channels: palettes, LRGB, color calibration, and star layers"
+2026-11-28T20:57:11.95996Z,pluginkit-gpui,0.1.0,0,0,https://github.com/ferrole/pluginkit,"GPUI binding layer for pluginkit: renders plugin UI description trees and bridges events, panels, modals, menus and an optional system tray"
+2026-11-28T20:58:16.385409Z,crisol-extension-sdk,1.11.0,0,0,https://github.com/jigonzalez930209/crisol,Typed guest SDK for Crisol WebAssembly extensions.
+2026-11-28T21:00:03.58486Z,scientific-workflow-protocol,0.1.0,0,0,https://github.com/dingyisun0101/Scientific-Workflow,"Independent socket contracts: UTC identities, bounded length-prefixed JSON, requests, responses, events and status."
+2026-11-28T21:00:04.26548Z,scientific-workflow-client,0.1.0,0,0,https://github.com/dingyisun0101/Scientific-Workflow,"Reconnectable socket-only RunClient with status, event replay, wait, pause, resume and cancel."
+2026-11-28T21:00:06.704452Z,scientific-workflow-dashboard,0.1.0,0,0,https://github.com/dingyisun0101/Scientific-Workflow,Independent terminal socket visualizer.
+2026-11-28T21:00:08.170556Z,scientific-workflow-cli,0.1.0,0,0,https://github.com/dingyisun0101/Scientific-Workflow,"The workflow controller starts/checks model-linked runners, controls engines over sockets, inspects artifacts/registry and runs standard reproduction/sealing."
+2026-11-28T21:01:14.802647Z,usr,0.1.0,0,0,https://github.com/aschreyer/usr-rust,Ultrafast Shape Recognition (USR and USRCAT): molecular shape moments and similarity search
+2026-11-28T21:04:58.119189Z,hexga_multi_media,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T21:05:09.696889Z,annotated-axum,0.1.0,0,0,https://github.com/pablocom/annotated,"An axum extractor that reads a JSON body with annotated, and answers its issues at once, up to 1,000, as RFC 9457 problem details"
+2026-11-28T21:05:10.629339Z,annotated-utoipa,0.1.0,0,0,https://github.com/pablocom/annotated,Writes annotated's validation rules into the OpenAPI document that utoipa generates
+2026-11-28T21:06:33.764683Z,deeptools,4.1.0,0,0,https://github.com/deeptools/deepTools,Pure-Rust core of deepTools: coverage normalization scale factors
+2026-11-28T21:08:20.940837Z,skogai,0.1.0,0,0,https://github.com/skogai/cli,The SkogAI command-line entrypoint
+2026-11-28T21:10:13.741864Z,utl,0.0.1,0,0,https://github.com/nomissbowling/utl-rs,utl
+2026-11-28T21:15:11.202195Z,hexga_editor,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T21:17:31.01256Z,zvidlib-h264-decoder,0.5.2,0,0,https://github.com/lsegal/zvidlib,H.264/AVC decoding through the platform hardware decoders for zvidlib
