@@ -8,46 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 21:21 UTC
+## Latest list — 2026-11-28 22:21 UTC
 
-New crates published between 2026-11-28 20:19 UTC and 2026-11-28 21:21 UTC.
+New crates published between 2026-11-28 21:21 UTC and 2026-11-28 22:21 UTC.
 
-[Full CSV](data/new-crates-2026-11-28T21-21-13-576634Z.csv)
+[Full CSV](data/new-crates-2026-11-28T22-21-49-046319Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-28 20:24:06 | [hexga_audio](https://crates.io/crates/hexga_audio) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 20:25:33 | [tca9555-registers](https://crates.io/crates/tca9555-registers) | 0.1.0 | 0 | A typed map of the TI TCA9555 16-bit I²C I/O expander registers |
-| 2026-11-28 20:25:39 | [bm8563-registers](https://crates.io/crates/bm8563-registers) | 0.1.0 | 0 | A typed map of the BM8563 real-time clock registers |
-| 2026-11-28 20:25:46 | [sc7a20-registers](https://crates.io/crates/sc7a20-registers) | 0.1.0 | 0 | A typed map of the Silan SC7A20 accelerometer registers |
-| 2026-11-28 20:25:51 | [tca9555-ng](https://crates.io/crates/tca9555-ng) | 0.1.0 | 0 | A platform-agnostic embedded-hal driver for the TI TCA9555 16-bit I²C I/O expan… |
-| 2026-11-28 20:25:59 | [bm8563](https://crates.io/crates/bm8563) | 0.1.0 | 0 | A platform-agnostic embedded-hal driver for the BM8563 real-time clock |
-| 2026-11-28 20:30:19 | [jafari-sdk](https://crates.io/crates/jafari-sdk) | 0.1.0 | 0 | Jafari Storage SDK for Rust: JTP delta transfer, resumable uploads, media manif… |
-| 2026-11-28 20:32:07 | [hereticus-highlight](https://crates.io/crates/hereticus-highlight) | 0.9.0 | 0 | Split a line of a hereticus diff into tokens to color |
-| 2026-11-28 20:34:19 | [hexga_input](https://crates.io/crates/hexga_input) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 20:38:22 | [sc7a20](https://crates.io/crates/sc7a20) | 0.1.0 | 0 | A platform-agnostic embedded-hal driver for the Silan SC7A20 accelerometer |
-| 2026-11-28 20:44:32 | [hexga_simulation](https://crates.io/crates/hexga_simulation) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 20:49:05 | [axa-mssql](https://crates.io/crates/axa-mssql) | 0.1.0 | 0 | SQL Server pooling, migrations, and test resets for Axum services, over the pur… |
-| 2026-11-28 20:54:44 | [hexga_online](https://crates.io/crates/hexga_online) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 20:54:48 | [rhai-httpx](https://crates.io/crates/rhai-httpx) | 0.1.0 | 0 | Policy-controlled HTTP package for the rhai scripting language: host allowlist… |
-| 2026-11-28 20:55:09 | [rhai-scraper](https://crates.io/crates/rhai-scraper) | 0.1.0 | 0 | CSS-selector HTML parsing package for the rhai scripting language: jsoup-style… |
-| 2026-11-28 20:55:42 | [pluginkit](https://crates.io/crates/pluginkit) | 0.1.0 | 0 | Plugin system for applications built on the rhai scripting language: engine wra… |
-| 2026-11-28 20:55:47 | [seiza-compose](https://crates.io/crates/seiza-compose) | 0.2.0 | 0 | Color composition of stacked mono channels: palettes, LRGB, color calibration,… |
-| 2026-11-28 20:57:11 | [pluginkit-gpui](https://crates.io/crates/pluginkit-gpui) | 0.1.0 | 0 | GPUI binding layer for pluginkit: renders plugin UI description trees and bridg… |
-| 2026-11-28 20:58:16 | [crisol-extension-sdk](https://crates.io/crates/crisol-extension-sdk) | 1.11.0 | 0 | Typed guest SDK for Crisol WebAssembly extensions. |
-| 2026-11-28 21:00:03 | [scientific-workflow-protocol](https://crates.io/crates/scientific-workflow-protocol) | 0.1.0 | 0 | Independent socket contracts: UTC identities, bounded length-prefixed JSON, req… |
-| 2026-11-28 21:00:04 | [scientific-workflow-client](https://crates.io/crates/scientific-workflow-client) | 0.1.0 | 0 | Reconnectable socket-only RunClient with status, event replay, wait, pause, res… |
-| 2026-11-28 21:00:06 | [scientific-workflow-dashboard](https://crates.io/crates/scientific-workflow-dashboard) | 0.1.0 | 0 | Independent terminal socket visualizer. |
-| 2026-11-28 21:00:08 | [scientific-workflow-cli](https://crates.io/crates/scientific-workflow-cli) | 0.1.0 | 0 | The workflow controller starts/checks model-linked runners, controls engines ov… |
-| 2026-11-28 21:01:14 | [usr](https://crates.io/crates/usr) | 0.1.0 | 0 | Ultrafast Shape Recognition (USR and USRCAT): molecular shape moments and simil… |
-| 2026-11-28 21:04:58 | [hexga_multi_media](https://crates.io/crates/hexga_multi_media) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 21:05:09 | [annotated-axum](https://crates.io/crates/annotated-axum) | 0.1.0 | 0 | An axum extractor that reads a JSON body with annotated, and answers its issues… |
-| 2026-11-28 21:05:10 | [annotated-utoipa](https://crates.io/crates/annotated-utoipa) | 0.1.0 | 0 | Writes annotated's validation rules into the OpenAPI document that utoipa gener… |
-| 2026-11-28 21:06:33 | [deeptools](https://crates.io/crates/deeptools) | 4.1.0 | 0 | Pure-Rust core of deepTools: coverage normalization scale factors |
-| 2026-11-28 21:08:20 | [skogai](https://crates.io/crates/skogai) | 0.1.0 | 0 | The SkogAI command-line entrypoint |
-| 2026-11-28 21:10:13 | [utl](https://crates.io/crates/utl) | 0.0.1 | 0 | utl |
-| 2026-11-28 21:15:11 | [hexga_editor](https://crates.io/crates/hexga_editor) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-28 21:17:31 | [zvidlib-h264-decoder](https://crates.io/crates/zvidlib-h264-decoder) | 0.5.2 | 0 | H.264/AVC decoding through the platform hardware decoders for zvidlib |
+| 2026-11-28 21:21:25 | [xash3d-observer](https://crates.io/crates/xash3d-observer) | 0.1.0 | 0 | Library to monitor Xash3D game servers |
+| 2026-11-28 21:25:16 | [machines](https://crates.io/crates/machines) | 0.0.0 | 0 | Picture Edward Kmett's Haskell machines, but for Rust. Built on affine-cat. |
+| 2026-11-28 21:25:24 | [hexga_graph](https://crates.io/crates/hexga_graph) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 21:25:53 | [limonite-wasm-macro](https://crates.io/crates/limonite-wasm-macro) | 0.1.0 | 0 | The #[wasm] attribute of limonite-wasm |
+| 2026-11-28 21:26:42 | [xdns-wire](https://crates.io/crates/xdns-wire) | 0.1.0 | 0 | DNS messages as bytes and as values, without any network: names, records, EDNS… |
+| 2026-11-28 21:26:44 | [xdns](https://crates.io/crates/xdns) | 0.1.0 | 0 | A DNS resolver that follows the resolvers of the host as they change: every rec… |
+| 2026-11-28 21:27:18 | [oikot](https://crates.io/crates/oikot) | 0.0.0 | 0 | tokio, only inside-out. |
+| 2026-11-28 21:27:26 | [viewport-lib-liquid](https://crates.io/crates/viewport-lib-liquid) | 0.1.0 | 0 | Bodies of liquid for viewport-lib: surfaces, their look, ripples, and depth and… |
+| 2026-11-28 21:29:02 | [fnirsi-protocol](https://crates.io/crates/fnirsi-protocol) | 0.1.0 | 0 | no_std wire format of the FNIRSI IPS3608 / DPS-150 power supply serial protocol |
+| 2026-11-28 21:29:08 | [fnirsi-psu](https://crates.io/crates/fnirsi-psu) | 0.1.0 | 0 | Device API for FNIRSI IPS3608 / DPS-150 programmable power supplies |
+| 2026-11-28 21:29:16 | [fnirsi](https://crates.io/crates/fnirsi) | 0.1.0 | 0 | Command line, terminal UI and MCP server for FNIRSI IPS3608 / DPS-150 power sup… |
+| 2026-11-28 21:29:31 | [fiducial-declare](https://crates.io/crates/fiducial-declare) | 0.43.0 | 0 | The one-way gate between a private document workbench and production: session w… |
+| 2026-11-28 21:29:31 | [site-paths](https://crates.io/crates/site-paths) | 0.1.0 | 0 | Stop your site from telling strangers which private routes exist: a wall for ax… |
+| 2026-11-28 21:31:48 | [embedded-pet](https://crates.io/crates/embedded-pet) | 0.1.0 | 0 | no_std decoder/encoder for ISO 11784/11785 animal-identification RFID transpond… |
+| 2026-11-28 21:32:55 | [codama-visitors-core](https://crates.io/crates/codama-visitors-core) | 2.0.0-rc.0 | 0 | Visit and transform Codama nodes |
+| 2026-11-28 21:32:56 | [codama-validators](https://crates.io/crates/codama-validators) | 2.0.0-rc.0 | 0 | Validate Codama nodes |
+| 2026-11-28 21:35:37 | [hexga_game](https://crates.io/crates/hexga_game) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 21:35:57 | [baqueano-lineage](https://crates.io/crates/baqueano-lineage) | 0.1.0 | 0 | Read, query, check and diff Nextflow data lineage stores (local, S3, GCS, Azure… |
+| 2026-11-28 21:35:57 | [baqueano-replay](https://crates.io/crates/baqueano-replay) | 0.1.0 | 0 | Record/replay proxy for LLM HTTP APIs, for offline Nextflow agent tests (pre-al… |
+| 2026-11-28 21:35:58 | [baqueano-mcp](https://crates.io/crates/baqueano-mcp) | 0.1.0 | 0 | Read-only MCP server that lets AI agents query Nextflow data lineage stores. |
+| 2026-11-28 21:38:55 | [withone-github](https://crates.io/crates/withone-github) | 0.1.0 | 0 | Typed github actions for the One SDK. |
+| 2026-11-28 21:42:57 | [crisol-chem-model](https://crates.io/crates/crisol-chem-model) | 1.12.0 | 0 | Egui-free chemistry model for Crisol: molecules, reactions, spectra, selection,… |
+| 2026-11-28 21:45:51 | [hexga_tree](https://crates.io/crates/hexga_tree) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 21:45:52 | [ohi-sdk](https://crates.io/crates/ohi-sdk) | 0.18.8-alpha.1 | 0 | Search ontologies on ohi.dev, inspect their metadata and download their files. |
+| 2026-11-28 21:50:23 | [hydrav](https://crates.io/crates/hydrav) | 0.2.0 | 0 | Hydrav - simple English programming with Rust, Python and JS ecosystems |
+| 2026-11-28 21:51:15 | [beaconcrypt-crypto](https://crates.io/crates/beaconcrypt-crypto) | 0.7.0 | 0 | Portable RustCrypto and Dalek primitives for beaconcrypt |
+| 2026-11-28 21:53:58 | [rotary-sha256](https://crates.io/crates/rotary-sha256) | 0.1.0 | 0 | Multi-buffer SHA-256 that keeps every SIMD lane busy across messages of any len… |
+| 2026-11-28 21:54:20 | [hazard3-hcsr04](https://crates.io/crates/hazard3-hcsr04) | 0.2.0 | 0 | Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hazar… |
+| 2026-11-28 21:56:03 | [hexga_physic](https://crates.io/crates/hexga_physic) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:04:19 | [rsutil-artifact](https://crates.io/crates/rsutil-artifact) | 0.1.0 | 0 | SHA-256 checksums, Ed25519 signature verification, and semantic-version checks |
+| 2026-11-28 22:04:52 | [pipsy](https://crates.io/crates/pipsy) | 0.1.0 | 0 | Big, friendly SVG illustrations for web apps: compile-time embedding, typed acc… |
+| 2026-11-28 22:05:02 | [rsutil-bytes](https://crates.io/crates/rsutil-bytes) | 0.1.0 | 0 | Bounded binary readers, endian conversions, and human-readable byte formatting |
+| 2026-11-28 22:05:08 | [mcpspy](https://crates.io/crates/mcpspy) | 0.2.0 | 0 | Zero-config stdio MCP proxy, latency profiler, and token usage auditor in Rust |
+| 2026-11-28 22:05:39 | [rsutil-runner](https://crates.io/crates/rsutil-runner) | 0.1.0 | 0 | Controlled child-process execution with timeouts and bounded output |
+| 2026-11-28 22:06:17 | [hexga_server](https://crates.io/crates/hexga_server) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:06:21 | [rsutil-config](https://crates.io/crates/rsutil-config) | 0.1.0 | 0 | Environment-variable parsing and configuration validation helpers |
+| 2026-11-28 22:07:12 | [rsutil-clip](https://crates.io/crates/rsutil-clip) | 0.1.0 | 0 | Cross-platform text clipboard access for desktop applications |
+| 2026-11-28 22:07:28 | [nakkash](https://crates.io/crates/nakkash) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:07:33 | [nakkash-audio](https://crates.io/crates/nakkash-audio) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:07:38 | [nakkash-format](https://crates.io/crates/nakkash-format) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:07:42 | [nakkash-baked](https://crates.io/crates/nakkash-baked) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:07:47 | [nakkash-cli](https://crates.io/crates/nakkash-cli) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
+| 2026-11-28 22:09:34 | [dimedb-consensus](https://crates.io/crates/dimedb-consensus) | 0.3.0 | 0 | Consensus-based RPO=0 replication and active failover for dimeDB |
+| 2026-11-28 22:09:34 | [dimedb-replication](https://crates.io/crates/dimedb-replication) | 0.3.0 | 0 | Asynchronous TCP log shipping and warm standby replication for dimeDB |
+| 2026-11-28 22:12:31 | [zvidlib-h264-encoder](https://crates.io/crates/zvidlib-h264-encoder) | 0.5.3 | 0 | Pure-Rust H.264/AVC software encoder for zvidlib |
+| 2026-11-28 22:15:41 | [rsutil-lock](https://crates.io/crates/rsutil-lock) | 0.1.0 | 0 | Cross-process advisory file locks with bounded acquisition waits |
+| 2026-11-28 22:16:30 | [hexga_message](https://crates.io/crates/hexga_message) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-28 22:17:52 | [nakkash-encode](https://crates.io/crates/nakkash-encode) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
 
 ## Data source
 

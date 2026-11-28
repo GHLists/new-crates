@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T21:21:25.395771Z,xash3d-observer,0.1.0,0,0,https://github.com/FWGS/xash3d-master,Library to monitor Xash3D game servers
+2026-11-28T21:25:16.642741Z,machines,0.0.0,0,0,https://github.com/Lambda-Logan/machines,"Picture Edward Kmett's Haskell machines, but for Rust. Built on affine-cat."
+2026-11-28T21:25:24.249407Z,hexga_graph,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T21:25:53.356896Z,limonite-wasm-macro,0.1.0,0,0,https://github.com/lazuli-rs/limonite,The #[wasm] attribute of limonite-wasm
+2026-11-28T21:26:42.659533Z,xdns-wire,0.1.0,0,0,https://github.com/kirklin/xdns,"DNS messages as bytes and as values, without any network: names, records, EDNS options and service bindings, read strictly and written with compression"
+2026-11-28T21:26:44.806141Z,xdns,0.1.0,0,0,https://github.com/kirklin/xdns,"A DNS resolver that follows the resolvers of the host as they change: every record type, a cache that serves stale answers, UDP, TCP, TLS, HTTPS and QUIC to the resolvers, and a small server, on any…"
+2026-11-28T21:27:18.939604Z,oikot,0.0.0,0,0,https://github.com/Lambda-Logan/oikot,"tokio, only inside-out."
+2026-11-28T21:27:26.210849Z,viewport-lib-liquid,0.1.0,0,0,https://github.com/grimandgreedy/viewport-lib-liquid,"Bodies of liquid for viewport-lib: surfaces, their look, ripples, and depth and buoyancy queries"
+2026-11-28T21:29:02.717194Z,fnirsi-protocol,0.1.0,0,0,https://github.com/sunsided/fnirsi,no_std wire format of the FNIRSI IPS3608 / DPS-150 power supply serial protocol
+2026-11-28T21:29:08.155755Z,fnirsi-psu,0.1.0,0,0,https://github.com/sunsided/fnirsi,Device API for FNIRSI IPS3608 / DPS-150 programmable power supplies
+2026-11-28T21:29:16.471742Z,fnirsi,0.1.0,0,0,https://github.com/sunsided/fnirsi,"Command line, terminal UI and MCP server for FNIRSI IPS3608 / DPS-150 power supplies"
+2026-11-28T21:29:31.093812Z,fiducial-declare,0.43.0,0,0,https://github.com/AleksaZCodes/fiducial,"The one-way gate between a private document workbench and production: session workspace, signed declarations, guards."
+2026-11-28T21:29:31.342253Z,site-paths,0.1.0,0,0,https://github.com/webodik/toller-web,Stop your site from telling strangers which private routes exist: a wall for axum and actix-web
+2026-11-28T21:31:48.081043Z,embedded-pet,0.1.0,0,0,https://github.com/SimonIT/embedded-pet,"no_std decoder/encoder for ISO 11784/11785 animal-identification RFID transponders (FDX a.k.a. FDX-B, HDX, Destron/FECAVA a.k.a. FDX-A)"
+2026-11-28T21:32:55.707337Z,codama-visitors-core,2.0.0-rc.0,0,0,https://github.com/codama-idl/codama-rs,Visit and transform Codama nodes
+2026-11-28T21:32:56.784839Z,codama-validators,2.0.0-rc.0,0,0,https://github.com/codama-idl/codama-rs,Validate Codama nodes
+2026-11-28T21:35:37.633351Z,hexga_game,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T21:35:57.572705Z,baqueano-lineage,0.1.0,0,0,https://github.com/pingedbrain/baqueano,"Read, query, check and diff Nextflow data lineage stores (local, S3, GCS, Azure)."
+2026-11-28T21:35:57.877807Z,baqueano-replay,0.1.0,0,0,https://github.com/pingedbrain/baqueano,"Record/replay proxy for LLM HTTP APIs, for offline Nextflow agent tests (pre-alpha)."
+2026-11-28T21:35:58.853828Z,baqueano-mcp,0.1.0,0,0,https://github.com/pingedbrain/baqueano,Read-only MCP server that lets AI agents query Nextflow data lineage stores.
+2026-11-28T21:38:55.581721Z,withone-github,0.1.0,0,0,,Typed github actions for the One SDK.
+2026-11-28T21:42:57.058889Z,crisol-chem-model,1.12.0,0,0,https://github.com/jigonzalez930209/crisol,"Egui-free chemistry model for Crisol: molecules, reactions, spectra, selection, events, and jobs."
+2026-11-28T21:45:51.000911Z,hexga_tree,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T21:45:52.634746Z,ohi-sdk,0.18.8-alpha.1,0,0,https://github.com/NeverBlink-OSS/ohi,"Search ontologies on ohi.dev, inspect their metadata and download their files."
+2026-11-28T21:50:23.603905Z,hydrav,0.2.0,0,0,,"Hydrav - simple English programming with Rust, Python and JS ecosystems"
+2026-11-28T21:51:15.379854Z,beaconcrypt-crypto,0.7.0,0,0,,Portable RustCrypto and Dalek primitives for beaconcrypt
+2026-11-28T21:53:58.833242Z,rotary-sha256,0.1.0,0,0,https://github.com/motivic-ai/rotary-sha256,Multi-buffer SHA-256 that keeps every SIMD lane busy across messages of any length
+2026-11-28T21:54:20.575085Z,hazard3-hcsr04,0.2.0,0,0,https://github.com/jorgeandrecastro/hazard3-hcsr04,"Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hazard3."
+2026-11-28T21:56:03.940564Z,hexga_physic,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:04:19.337834Z,rsutil-artifact,0.1.0,0,0,https://github.com/Vider06/rust-utils,"SHA-256 checksums, Ed25519 signature verification, and semantic-version checks"
+2026-11-28T22:04:52.450585Z,pipsy,0.1.0,0,0,https://github.com/Nour-yahyaoui/pipsy,"Big, friendly SVG illustrations for web apps: compile-time embedding, typed accessors and zero dependencies"
+2026-11-28T22:05:02.435599Z,rsutil-bytes,0.1.0,0,0,https://github.com/Vider06/rust-utils,"Bounded binary readers, endian conversions, and human-readable byte formatting"
+2026-11-28T22:05:08.853976Z,mcpspy,0.2.0,0,0,https://github.com/bigwalkdoe/mcpspy,"Zero-config stdio MCP proxy, latency profiler, and token usage auditor in Rust"
+2026-11-28T22:05:39.428329Z,rsutil-runner,0.1.0,0,0,https://github.com/Vider06/rust-utils,Controlled child-process execution with timeouts and bounded output
+2026-11-28T22:06:17.567407Z,hexga_server,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:06:21.353151Z,rsutil-config,0.1.0,0,0,https://github.com/Vider06/rust-utils,Environment-variable parsing and configuration validation helpers
+2026-11-28T22:07:12.691638Z,rsutil-clip,0.1.0,0,0,https://github.com/Vider06/rust-utils,Cross-platform text clipboard access for desktop applications
+2026-11-28T22:07:28.940164Z,nakkash,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:07:33.634635Z,nakkash-audio,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:07:38.198131Z,nakkash-format,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:07:42.935713Z,nakkash-baked,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:07:47.000108Z,nakkash-cli,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T22:09:34.278901Z,dimedb-consensus,0.3.0,0,0,https://github.com/j4crev/dimedb,Consensus-based RPO=0 replication and active failover for dimeDB
+2026-11-28T22:09:34.532386Z,dimedb-replication,0.3.0,0,0,https://github.com/j4crev/dimedb,Asynchronous TCP log shipping and warm standby replication for dimeDB
+2026-11-28T22:12:31.217667Z,zvidlib-h264-encoder,0.5.3,0,0,https://github.com/lsegal/zvidlib,Pure-Rust H.264/AVC software encoder for zvidlib
+2026-11-28T22:15:41.725455Z,rsutil-lock,0.1.0,0,0,https://github.com/Vider06/rust-utils,Cross-process advisory file locks with bounded acquisition waits
+2026-11-28T22:16:30.549026Z,hexga_message,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T22:17:52.991034Z,nakkash-encode,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
