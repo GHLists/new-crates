@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T20:19:36.676019Z,texspace-spatial,0.1.0,0,0,https://github.com/nside/texspace,"S2 hierarchical cell-union footprints, galloping intersection, and WKB/WKT codecs for texspace"
+2026-11-29T20:20:09.19717Z,texspace-text,0.1.0,0,0,https://github.com/nside/texspace,"Multilingual address normalization, sub-premise/PO Box extraction, Plus Codes, and Roaring trigram indexing for texspace"
+2026-11-29T20:20:36.515916Z,laravel-rust-events,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: events and broadcasting. Depend on `laravel-rust` instead
+2026-11-29T20:21:14.53101Z,pqkeep-region,4.0.1,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `region` 4.0.1 (darfink/region-rs) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T20:21:18.588403Z,texspace-ingest,0.1.0,0,0,https://github.com/nside/texspace,"Streaming geospatial importers (Overture Maps, OSM PBF, WOF, OpenAddresses, GeoNames, parcels, overlays) for texspace"
+2026-11-29T20:21:41.25521Z,f-office-warnings,0.1.0,0,0,https://github.com/osolmaz/f-office,The warnings that F-Office's readers and writers return beside their results.
+2026-11-29T20:21:48.898628Z,texspace-index,0.1.0,0,0,https://github.com/nside/texspace,"Partitioned mmap SQLite index builder, reader, and Planet Router v3 for texspace"
+2026-11-29T20:22:21.191184Z,texspace-engine,0.1.0,0,0,https://github.com/nside/texspace,"Embeddable pure-Rust sub-2ms planet-scale TEXSPACE geocoding, reverse, autocomplete, and nearby search engine"
+2026-11-29T20:22:52.279945Z,texspace-ffi,0.1.0,0,0,https://github.com/nside/texspace,Pure-Rust C ABI shared library and Python FFI bindings for texspace
+2026-11-29T20:23:26.478585Z,asahi-adt,0.1.0,0,0,,Common parsing functions for Apple Device Trees
+2026-11-29T20:23:33.215724Z,warboard,0.0.0,0,0,,Name reserved by its author for an upcoming tool. This placeholder does nothing.
+2026-11-29T20:29:17.646265Z,pojoc-compiler,0.9.0,0,0,https://github.com/thorminate/pojoc,Shared schema analysis and code generation for Pojoc tooling
+2026-11-29T20:29:24.553765Z,pojoc-build-macros,0.9.0,0,0,https://github.com/thorminate/pojoc,Implementation of the pojoc_build::schema! macro
+2026-11-29T20:29:50.018965Z,pojoc-prpc,0.9.0,0,0,https://github.com/thorminate/pojoc,pRPC v1 WebSocket client and server for Rust
+2026-11-29T20:30:36.795518Z,laravel-rust-feature,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: feature flags. Depend on `laravel-rust` instead
+2026-11-29T20:30:53.541686Z,nu_plugin_gui,0.1.0,0,0,https://github.com/fdncred/nu_plugin_gui,"A Nushell plugin that builds desktop GUIs from composable `gui` commands, drawn with GPUI"
+2026-11-29T20:31:20.142159Z,lastpng,0.1.0,0,0,https://github.com/homm/lastpng,"A vibe-coded, blazingly fast PNG compressor"
+2026-11-29T20:31:24.568933Z,pqkeep-serde_json,1.0.154,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `serde_json` 1.0.154 (serde-rs/json) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T20:31:42.934327Z,f-office-xml,0.1.0,0,0,https://github.com/osolmaz/f-office,Minimal read-only XML tree for Office Open XML and SVG parts.
+2026-11-29T20:33:42.479955Z,genie-cli,0.0.0,0,0,,Name reserved by its author for an upcoming tool (command: genie). This placeholder does nothing.
+2026-11-29T20:33:48.726555Z,texspace,0.1.0,0,0,https://github.com/nside/texspace,"Pure-Rust planet-scale rooftop geocoding CLI, HTTP server, and native MCP server"
+2026-11-29T20:37:42.026287Z,skippy-ane,0.80.6,0,0,https://github.com/Mesh-LLM/skippy,Apple Neural Engine integration for Skippy workloads
+2026-11-29T20:37:59.352708Z,skippy-analytics,0.80.6,0,0,https://github.com/Mesh-LLM/skippy,"Anonymous, opt-out product analytics for Skippy"
+2026-11-29T20:38:21.237639Z,ferrite_db,0.1.0,0,0,,"Work in progress: a Mongo-style embedded document database, built while learning Rust"
+2026-11-29T20:39:09.036124Z,dot-switch,0.2.0,0,0,https://github.com/lushprey/dot-switch,"Swap ~/.config files between named profiles via symlinks. Built for Hyprland/Quickshell, generic for everything."
+2026-11-29T20:40:07.858634Z,pqkeep-axum,0.8.9,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `axum` 0.8.9 (tokio-rs/axum) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T20:40:36.667611Z,laravel-rust-notifications,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: mail, notifications, SMS, and Slack. Depend on `laravel-rust` instead"
+2026-11-29T20:40:57.34579Z,pcapmbo,0.0.0,0,0,https://github.com/FIN-556-Market-Microstructures/pcapmbo,Decode raw exchange packet captures (pcap / pcap.zst) into standard market-by-order (MBO) events
+2026-11-29T20:41:41.417617Z,f-office-opc,0.1.0,0,0,https://github.com/osolmaz/f-office,"Open Packaging Conventions container: ZIP package and relationships, with input limits."
+2026-11-29T20:42:01.941096Z,talaan-web,0.4.0,0,0,https://github.com/talaan-dev/talaan-web,"Web UI for Talaan: browse, edit and time-travel the directory"
+2026-11-29T20:42:02.647256Z,talaan-mcp,0.4.0,0,0,https://github.com/talaan-dev/talaan-mcp,"MCP server for Talaan: let AI assistants search, read and (optionally) change the directory"
+2026-11-29T20:42:03.491837Z,talaan-proxy,0.4.0,0,0,https://github.com/talaan-dev/talaan-proxy,"PROXY protocol (v1/v2) for Talaan behind load balancers: the real client address, from trusted proxies only"
+2026-11-29T20:43:30.714392Z,yummarize,0.2.0,0,0,,CLI to summarize YouTube videos and shorts using Google's Gemini multimodal AI.
+2026-11-29T20:43:45.358116Z,hexe-cli,0.0.0,0,0,,Name reserved by its author for an upcoming tool (command: hexe). This placeholder does nothing.
+2026-11-29T20:44:30.958741Z,racing,0.0.1,0,0,https://codeberg.org/bal-e/racing,A fast and powerful logging library.
+2026-11-29T20:48:28.073222Z,withone-airtable,0.1.0,0,0,,Typed airtable actions for the One SDK.
+2026-11-29T20:48:30.687998Z,withone-anthropic,0.1.0,0,0,,Typed anthropic actions for the One SDK.
+2026-11-29T20:48:33.380938Z,withone-apify,0.1.0,0,0,,Typed apify actions for the One SDK.
+2026-11-29T20:48:36.117678Z,withone-canva,0.1.0,0,0,,Typed canva actions for the One SDK.
+2026-11-29T20:48:38.366875Z,withone-deep-seek,0.1.0,0,0,,Typed deep-seek actions for the One SDK.
+2026-11-29T20:48:56.684176Z,ccvs,0.1.7,0,0,https://git.corbet.ch/careervector/ccvs,"CareerVector style library: style catalogue, contracts, Typst templates and style assets"
+2026-11-29T20:50:11.905774Z,pqkeep-sponge-cursor,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `sponge-cursor` 0.1.0 (RustCrypto/utils) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T20:50:37.5628Z,laravel-rust-workflow,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: durable workflows. Depend on `laravel-rust` instead
+2026-11-29T20:51:44.230567Z,f-office-fonts,0.1.0,0,0,https://github.com/osolmaz/f-office,"Font database, metrics and outlines."
+2026-11-29T20:53:40.331495Z,kitchen-contract,0.0.10,0,0,https://github.com/neuro-kitchen/kitchen,"The neuro-kitchen pipeline contract as Rust types: types, ops, results and run records, pipelines and their check; no I/O, nothing drawn"
+2026-11-29T20:53:43.649943Z,kitchen-downloads,0.0.10,0,0,https://github.com/neuro-kitchen/kitchen,"Verified downloads of published artifacts (model weights, data) and their local cache, for the neuro-kitchen apps and their plugins"
+2026-11-29T20:53:46.08964Z,kitchen-services,0.0.10,0,0,https://github.com/neuro-kitchen/kitchen,"The services a neuro-kitchen app's frame shows, without the frame: background jobs, the activity log, people, script environments, and what the Changes panel compares"
+2026-11-29T20:53:52.861805Z,kitchen-tools,0.0.10,0,0,https://github.com/neuro-kitchen/kitchen,"Tools and plugins for the neuro-kitchen apps: separate programs over JSON lines (handshake, capabilities, progress), discovery, a manager, and the tool requests describe, validate and run, with ports…"
+2026-11-29T20:56:52.794919Z,foundation_api_common,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,"The common request, error and streamed-body types of the generated API clients"
+2026-11-29T20:57:39.684136Z,foundation_ci,0.1.1,0,0,https://github.com/ewe-studios/ewe_platform,Plan and run workspace continuous integration tasks
+2026-11-29T20:58:09.956049Z,foundation_ui_http,0.1.1,0,0,https://github.com/ewe-studios/ewe_platform,Serve Foundation view trees through native HTTP routes.
+2026-11-29T20:58:52.181428Z,withone-discord,0.1.0,0,0,,Typed discord actions for the One SDK.
+2026-11-29T20:58:54.389502Z,foundation_event_stream,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,"Durable Streams subscriptions, webhook delivery and pull-wake for the ewe platform"
+2026-11-29T20:59:31.038034Z,foundation_connectrpc_auth,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,"Authentication and authorization for foundation_connectrpc — interceptors, authenticators and client-auth providers"
+2026-11-29T20:59:53.926906Z,foundation_gcp_kms,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Google Cloud KMS over gRPC — the generated Cloud KMS messages and an envelope-encryption backend
+2026-11-29T21:00:20.892725Z,pqkeep-sha3,0.12.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `sha3` 0.12.0 (RustCrypto/hashes) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T21:00:37.029339Z,laravel-rust-schedule,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: the scheduler and processes. Depend on `laravel-rust` instead
+2026-11-29T21:01:49.331213Z,f-office-paint,0.1.0,0,0,https://github.com/osolmaz/f-office,Display list: the contract between layout and output.
+2026-11-29T21:08:07.579553Z,palexus-brain-schema,0.1.0,0,0,,"Configuration schema, layered loading and git-backed sync for palexus-brain"
+2026-11-29T21:08:58.479399Z,bevy_physx5_sys,0.10.0-alpha.1,0,0,https://github.com/vhelmer/bevy_physx,Vendored NVIDIA PhysX 5 SDK and the C ABI bridge used by bevy_physx5
+2026-11-29T21:09:07.500905Z,withone-elevenlabs,0.1.0,0,0,,Typed elevenlabs actions for the One SDK.
+2026-11-29T21:10:04.549753Z,bevy_physx5,0.10.0-alpha.1,0,0,https://github.com/vhelmer/bevy_physx,NVIDIA PhysX 5 physics for the Bevy game engine
+2026-11-29T21:10:31.902814Z,pqkeep-shake,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `shake` 0.1.0 (RustCrypto/XOFs) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T21:10:36.674029Z,laravel-rust-search,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: full-text search over models. Depend on `laravel-rust` instead
+2026-11-29T21:11:16.575212Z,sword-extra,0.7.0,0,0,https://github.com/sword-web/sword,Shared tower utilities for the Sword framework
+2026-11-29T21:11:19.470561Z,tomlfuse-core,0.0.5-rc.1,0,0,https://github.com/orgrinrt/tomlfuse,"The plain library behind the tomlfuse macros, walking a toml file into a tree of typed constants."
+2026-11-29T21:11:26.101383Z,tomlfuse-parse,0.0.1-rc.1,0,0,https://github.com/orgrinrt/tomlfuse,"A TOML 1.0 and 1.1 reader with no std and no allocator, giving events and a document over the caller's own text."
+2026-11-29T21:11:42.460461Z,f-office-drawingml,0.1.0,0,0,https://github.com/osolmaz/f-office,"DrawingML shapes, pictures, fills, lines, themes and colors."
+2026-11-29T21:14:32.830585Z,nova-tagwriter,0.1.1,0,0,https://github.com/blacdev/nova-tagwriter,"Write ID3v2.3/2.4, Vorbis comments, MP4, WAV/AIFF and APEv2 tags in place, safely and byte-for-byte predictably."
+2026-11-29T21:19:20.972336Z,withone-figma,0.1.0,0,0,,Typed figma actions for the One SDK.
+2026-11-29T21:20:01.068045Z,cu-rerun,1.4.0-rc.1,0,0,,Optional Rerun representations for Copper debug and replay
+2026-11-29T21:20:34.772935Z,neverblink-linkml,0.18.8-alpha.1,0,0,https://github.com/NeverBlink-OSS/ohi,"LinkML schema validation and code generation, through the ohi LinkML shared library."
+2026-11-29T21:20:36.835334Z,laravel-rust,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust: a full-stack Rust web framework, inspired by PHP Laravel"
+2026-11-29T21:20:52.822563Z,pqkeep-ml-dsa,0.1.2,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `ml-dsa` 0.1.2 (RustCrypto/signatures) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T21:21:44.418242Z,f-office-emf,0.1.0,0,0,https://github.com/osolmaz/f-office,EMF and WMF images; EMF+ records are skipped.
