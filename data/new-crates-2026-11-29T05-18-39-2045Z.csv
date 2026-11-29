@@ -1,0 +1,19 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T04:19:27.133252Z,pprofiler,0.1.0,0,0,https://github.com/coffeeinit/profiler,Zero-dep hierarchical span profiler for Rust with pprof-compatible JSON output.
+2026-11-29T04:24:47.658263Z,spellbook-engine,0.1.0,0,0,https://git.stormdevelopments.ca/official-public/spellbook-engine,"The SpellBlock syntax engine: splits a markdown document into markdown and {~ block ~} segments, and refuses what the syntax forbids."
+2026-11-29T04:30:54.823015Z,canonic-tui-kit,0.6.0,0,0,https://github.com/canonic2/canonic,Reusable Canonic terminal components and local component gallery
+2026-11-29T04:33:40.791497Z,indus-cli,0.1.1,0,0,https://github.com/sudhi001/indus,"Fast, scriptable CLI for the Indus Appstore (PhonePe) developer API"
+2026-11-29T04:34:08.124726Z,rmexten,0.1.0,0,0,https://github.com/userahmedosman/rmexten,A command-line tool to erase files by extension
+2026-11-29T04:38:39.929422Z,strata-terminal,0.1.0,0,0,https://github.com/strataui/terminal,"Reusable VT100/xterm-256color terminal emulator, POSIX PTY backend, and interactive Strata UI terminal widget"
+2026-11-29T04:39:45.133311Z,flexibility,0.0.0,0,0,https://github.com/hupe1980/flexibility,"Grid flexibility as exact, replayable arithmetic: limits, schedules, baselines and the settlement of delivered flexibility."
+2026-11-29T04:40:39.862583Z,onyx-browser,0.1.0,0,0,https://github.com/strataui/onyx,Native Zero-Chromium Web Browser built directly on Strata and Mica
+2026-11-29T04:40:40.483295Z,onyx-reader,0.1.0,0,0,https://github.com/strataui/onyx,High-performance semantic web transpiler and offline article reader for Onyx (powered by strata-web-reader)
+2026-11-29T04:42:32.858994Z,strata-ui-cli,0.1.0,0,0,https://github.com/strataui/cli,"Universal Developer CLI, State-Preserving HMR Dev Server, Scaffolding Engine, and Cross-Platform Packaging Toolchain for Strata"
+2026-11-29T04:43:11.485281Z,cheerlights,0.1.0,0,0,https://github.com/cheerlights/cheerlights-rust-crate,"The CheerLights color: the palette, colors named in a sentence, the live feed, and MQTT, with a no_std core for microcontrollers"
+2026-11-29T04:43:21.810799Z,strata-lsp,0.1.0,0,0,https://github.com/strataui/vscode,Strata Language Server Protocol (LSP 3.17) implementation in pure Rust
+2026-11-29T04:46:29.38904Z,zthaw-preflate,0.7.6,0,0,https://github.com/xarxsos/zthaw,"preflate-rs 0.7.6 without the LGPL cabac crate, for zthaw"
+2026-11-29T04:50:59.158807Z,drashyam,0.1.30,0,0,https://github.com/kartikkparik/drashyam,"Terminal interface to find, download, and stream movies, TV shows, and live TV using local media players."
+2026-11-29T04:53:38.834862Z,rustle-reader,0.1.0,0,0,https://github.com/akshay-abraham/rustle,"A personal Economist audio library, built in Rust"
+2026-11-29T05:14:38.818173Z,octara-shader-macros,0.0.13,0,0,https://github.com/octoii-works/octara,Compile-time portable shader authoring for Octara.
+2026-11-29T05:16:28.072263Z,schooldistrictrfp,1.0.0,0,0,https://github.com/explainableaixai/schooldistrictrfp-rust,"Blocking Rust client for the SchoolDistrictRFP.com API: school district contract items, renewal dates, Form 1295 certificates, suppliers and board meetings."
+2026-11-29T05:18:03.640929Z,pikr,0.10.3,0,0,https://github.com/kryptic-sh/pikr,Vim-modal picker / launcher. Rofi replacement with hjkl keys.
