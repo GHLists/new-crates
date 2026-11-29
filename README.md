@@ -8,62 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 15:20 UTC
+## Latest list — 2026-11-29 16:20 UTC
 
-New crates published between 2026-11-29 14:18 UTC and 2026-11-29 15:20 UTC.
+New crates published between 2026-11-29 15:20 UTC and 2026-11-29 16:20 UTC.
 
-[Full CSV](data/new-crates-2026-11-29T15-20-49-069589Z.csv)
+[Full CSV](data/new-crates-2026-11-29T16-20-57-851219Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 14:19:00 | [litz-asm](https://crates.io/crates/litz-asm) | 0.13.0 | 0 | Assemble hand-written machine code into the flat image a Litz board runs. |
-| 2026-11-29 14:25:02 | [workforce-planning-management-domain](https://crates.io/crates/workforce-planning-management-domain) | 0.1.0 | 0 | Workforce Planning Management (WPM): the domain logic and business rules, DB-fr… |
-| 2026-11-29 14:25:27 | [konomanoasa-tree-sitter-rust](https://crates.io/crates/konomanoasa-tree-sitter-rust) | 0.2.0 | 0 | Tree-sitter grammar for Rust. |
-| 2026-11-29 14:27:12 | [hazard3-hcsr505](https://crates.io/crates/hazard3-hcsr505) | 0.3.0 | 0 | Minimal async no_std driver for the HC-SR505 PIR sensor via Embassy. |
-| 2026-11-29 14:29:08 | [pnwkit-core-rs](https://crates.io/crates/pnwkit-core-rs) | 1.0.0 | 0 | Core query builder and runtime for pnwkit-rs, a Politics and War API wrapper. |
-| 2026-11-29 14:31:13 | [pnwkit-rs](https://crates.io/crates/pnwkit-rs) | 3.0.0 | 0 | A Rust wrapper for the Politics and War API. |
-| 2026-11-29 14:32:18 | [mc-bridge](https://crates.io/crates/mc-bridge) | 0.1.0 | 0 | Minecraft facade for native code running inside a Java 21 JVM on Windows x64 |
-| 2026-11-29 14:34:24 | [konectl-gui](https://crates.io/crates/konectl-gui) | 0.4.0 | 0 | Desktop app to configure the ROCCAT Kone Pro Air mouse on Linux (unofficial) |
-| 2026-11-29 14:34:51 | [downkit-cli](https://crates.io/crates/downkit-cli) | 0.1.0 | 0 | `dk` command line downloader built on downkit: resumable batch downloads with a… |
-| 2026-11-29 14:35:19 | [grepvine](https://crates.io/crates/grepvine) | 0.1.0 | 0 | Terminal UI for searching text, PDFs and office documents, built on ripgrep-all |
-| 2026-11-29 14:37:26 | [memory-module](https://crates.io/crates/memory-module) | 0.4.0 | 0 | Rust PE memory loader with optional Windows module registration |
-| 2026-11-29 14:37:50 | [themis-icp](https://crates.io/crates/themis-icp) | 0.5.0 | 0 | Themis: assinatura digital ICP-Brasil (PAdES) de PDFs via VIDaaS, SafeWeb e Bir… |
-| 2026-11-29 14:41:41 | [stoic-lang](https://crates.io/crates/stoic-lang) | 0.1.0 | 0 | A spec language for AI coding agents: compiles specs to English, locks the test… |
-| 2026-11-29 14:46:36 | [lune-pty](https://crates.io/crates/lune-pty) | 0.1.0 | 0 | PTY process lifecycle and byte transport |
-| 2026-11-29 14:46:37 | [lune-text](https://crates.io/crates/lune-text) | 0.1.0 | 0 | Bounded incremental grapheme updates and Unicode column widths |
-| 2026-11-29 14:46:38 | [lune-vt](https://crates.io/crates/lune-vt) | 0.1.0 | 0 | Incremental VT protocol parsing |
-| 2026-11-29 14:46:40 | [lune-kitty-graphics](https://crates.io/crates/lune-kitty-graphics) | 0.1.0 | 0 | Kitty terminal graphics protocol |
-| 2026-11-29 14:46:43 | [lune-terminal](https://crates.io/crates/lune-terminal) | 0.1.0 | 0 | Terminal state and screen storage |
-| 2026-11-29 14:52:23 | [portunus](https://crates.io/crates/portunus) | 0.0.1 | 0 | Self-hosted game server manager. Early placeholder, nothing usable yet. |
-| 2026-11-29 14:52:30 | [authr_common](https://crates.io/crates/authr_common) | 0.1.0 | 0 | Shared domain types for the authr crates. |
-| 2026-11-29 14:55:27 | [authr_oauth](https://crates.io/crates/authr_oauth) | 0.1.0 | 0 | OAuth 2.0 and OpenID Connect integrations for authr. |
-| 2026-11-29 14:56:21 | [type-level-enum](https://crates.io/crates/type-level-enum) | 0.1.0 | 0 | DIY `const`-generic `enum`s, sort to speak: define `enum`s which the macro lift… |
-| 2026-11-29 14:57:57 | [inctype](https://crates.io/crates/inctype) | 0.0.1 | 0 | The package provides incremental font transfer. |
-| 2026-11-29 14:58:59 | [authr_core](https://crates.io/crates/authr_core) | 0.1.0 | 0 | Core authentication primitives and abstractions for authr. |
-| 2026-11-29 14:59:17 | [authr_database](https://crates.io/crates/authr_database) | 0.1.0 | 0 | Database implementations for authr. |
-| 2026-11-29 14:59:49 | [authr_operations](https://crates.io/crates/authr_operations) | 0.1.0 | 0 | Framework-independent authentication use cases for authr. |
-| 2026-11-29 15:02:19 | [lune-tty](https://crates.io/crates/lune-tty) | 0.1.0 | 0 | A GPU-accelerated Wayland terminal emulator for Linux |
-| 2026-11-29 15:04:08 | [authr_http](https://crates.io/crates/authr_http) | 0.1.0 | 0 | Actix Web integration for authr. |
-| 2026-11-29 15:08:27 | [par1-format](https://crates.io/crates/par1-format) | 0.0.1 | 0 | Apache Parquet wire format, Thrift serialization, and file framing for par1 |
-| 2026-11-29 15:08:31 | [par1-compress](https://crates.io/crates/par1-compress) | 0.0.1 | 0 | Page compression codecs and reusable segment buffers for par1 |
-| 2026-11-29 15:08:32 | [par1-kernel](https://crates.io/crates/par1-kernel) | 0.0.1 | 0 | Low-level Apache Parquet encoding, compaction, dictionary, and statistics kerne… |
-| 2026-11-29 15:08:35 | [par1-arrow](https://crates.io/crates/par1-arrow) | 0.0.1 | 0 | Shared Arrow <-> Parquet schema mapping, nested level computation, and leaf nor… |
-| 2026-11-29 15:08:37 | [par1-writer](https://crates.io/crates/par1-writer) | 0.0.1 | 0 | Apache Parquet writer for Apache Arrow record batches |
-| 2026-11-29 15:09:51 | [urdr-model](https://crates.io/crates/urdr-model) | 0.1.0 | 0 | urdr data model: normalized text, messages, trees, reports. Part of urdr, not m… |
-| 2026-11-29 15:09:53 | [urdr-config](https://crates.io/crates/urdr-config) | 0.1.0 | 0 | urdr configuration: sources, profiles, categories. Part of urdr, not meant for… |
-| 2026-11-29 15:09:55 | [urdr-decode](https://crates.io/crates/urdr-decode) | 0.1.0 | 0 | urdr parsing: nested decoding of JSON, escapes, URL encoding, base64, JWT. Part… |
-| 2026-11-29 15:09:55 | [urdr-source](https://crates.io/crates/urdr-source) | 0.1.0 | 0 | urdr log sources: files of JSONL or lines. Part of urdr, not meant for use on i… |
-| 2026-11-29 15:09:57 | [urdr-engine](https://crates.io/crates/urdr-engine) | 0.1.0 | 0 | urdr profile engine: rules, rows, trace, checks. Part of urdr, not meant for us… |
-| 2026-11-29 15:10:04 | [headmatter](https://crates.io/crates/headmatter) | 0.1.0 | 0 | Zero-copy frontmatter splitting: separate a document's metadata block from its… |
-| 2026-11-29 15:11:07 | [gada](https://crates.io/crates/gada) | 0.1.0 | 0 | A unified JavaScript runtime abstraction for Rust — one API, pluggable V8 / Qui… |
-| 2026-11-29 15:11:09 | [gada-macros](https://crates.io/crates/gada-macros) | 0.1.0 | 0 | Macros for the gada |
-| 2026-11-29 15:13:25 | [urdr-sanitize](https://crates.io/crates/urdr-sanitize) | 0.1.0 | 0 | urdr sanitizer: allowlists, detectors, pseudonymization tokens. Part of urdr, n… |
-| 2026-11-29 15:15:41 | [gh-runner-core](https://crates.io/crates/gh-runner-core) | 0.1.0 | 0 | Configuration, budgets, scheduling and the provider abstraction of gh-runner. |
-| 2026-11-29 15:16:54 | [gh-runner-tart](https://crates.io/crates/gh-runner-tart) | 0.1.0 | 0 | The tart provider of gh-runner, which runs each job in a fresh macOS VM on a Ma… |
-| 2026-11-29 15:16:54 | [gh-runner-incus](https://crates.io/crates/gh-runner-incus) | 0.1.0 | 0 | The incus provider of gh-runner, which runs each job in a fresh incus VM. |
-| 2026-11-29 15:17:01 | [conundrum_lsp](https://crates.io/crates/conundrum_lsp) | 0.0.3 | 0 | Be less dum. |
-| 2026-11-29 15:18:03 | [gh-runner](https://crates.io/crates/gh-runner) | 0.1.0 | 0 | Runs ephemeral self-hosted GitHub Actions runners on one machine. |
-| 2026-11-29 15:20:33 | [fraypad-tray](https://crates.io/crates/fraypad-tray) | 0.6.4 | 0 | Minimal system tray companion for Fraypad. |
+| 2026-11-29 15:24:49 | [conundrum_docgen](https://crates.io/crates/conundrum_docgen) | 0.0.3 | 0 | Be less dum. |
+| 2026-11-29 15:27:20 | [rusting_strata](https://crates.io/crates/rusting_strata) | 1.4.3 | 0 | Pure-Rust GGUF inference engine for MoE models that do not fit in VRAM (CUDA vi… |
+| 2026-11-29 15:27:28 | [par1-compat](https://crates.io/crates/par1-compat) | 0.0.1 | 0 | Conversions between par1 and the arrow-rs parquet crate, and writers with its s… |
+| 2026-11-29 15:27:42 | [urdr-render](https://crates.io/crates/urdr-render) | 0.1.0 | 0 | urdr output: sections, budget, truncation, data blocks. Part of urdr, not meant… |
+| 2026-11-29 15:42:12 | [urdr-app](https://crates.io/crates/urdr-app) | 0.1.0 | 0 | urdr use cases: session, handles, cache, timeline, messages. Part of urdr, not… |
+| 2026-11-29 15:43:20 | [urdr](https://crates.io/crates/urdr) | 0.1.0 | 0 | A CLI that prepares log data for an LLM: correlation by business key, checks, p… |
+| 2026-11-29 15:47:07 | [esma-core](https://crates.io/crates/esma-core) | 0.0.1 | 0 | Unofficial building blocks for EU market reference data: ISIN, LEI, MIC, SIREN… |
+| 2026-11-29 15:47:25 | [gossamer-web](https://crates.io/crates/gossamer-web) | 0.12.0 | 0 | Pure Rust web research and extraction library and CLI for gossamer |
+| 2026-11-29 15:48:11 | [firds](https://crates.io/crates/firds) | 0.0.1 | 0 | Unofficial reader for FIRDS, the instrument reference data published under MiFI… |
+| 2026-11-29 15:48:44 | [esma-lineage](https://crates.io/crates/esma-lineage) | 0.0.1 | 0 | Unofficial ISIN lineage (old ISIN to new ISIN after reverse splits, splits and… |
+| 2026-11-29 15:49:17 | [esma-fitrs](https://crates.io/crates/esma-fitrs) | 0.0.1 | 0 | Unofficial reader for ESMA FITRS transparency data (MiFIR liquidity and volume… |
+| 2026-11-29 15:49:50 | [esma-esap](https://crates.io/crates/esma-esap) | 0.0.1 | 0 | Unofficial helpers for ESAP, the EU's European Single Access Point for company… |
+| 2026-11-29 15:51:10 | [tibed](https://crates.io/crates/tibed) | 0.1.0 | 0 | a command line tool for day-to-day business tasks like writing invoices and boo… |
+| 2026-11-29 15:53:36 | [gdcompile](https://crates.io/crates/gdcompile) | 0.2.8 | 0 | Report GDScript and shader compile errors and broken references in a Godot proj… |
+| 2026-11-29 15:53:55 | [rustiment](https://crates.io/crates/rustiment) | 0.2.0 | 0 | Sentiment of developer chat messages (profanity, frustration, approval, tone) i… |
+| 2026-11-29 15:54:04 | [esma-cli](https://crates.io/crates/esma-cli) | 0.0.1 | 0 | Unofficial command-line tool for ESMA data (binary: esma). Early version: check… |
+| 2026-11-29 15:55:40 | [veloxpdf-blitz-dom](https://crates.io/crates/veloxpdf-blitz-dom) | 0.1.0 | 0 | Blitz DOM and table layout used by VeloxPDF |
+| 2026-11-29 15:55:45 | [veloxpdf-blitz-html](https://crates.io/crates/veloxpdf-blitz-html) | 0.1.0 | 0 | Blitz HTML parser used by VeloxPDF |
+| 2026-11-29 15:55:48 | [veloxpdf-blitz-paint](https://crates.io/crates/veloxpdf-blitz-paint) | 0.1.0 | 0 | Blitz document painter used by VeloxPDF |
+| 2026-11-29 15:55:49 | [correcto-core](https://crates.io/crates/correcto-core) | 0.1.0 | 0 | Model-first correctness: a pure state machine contract, a runtime, and an exhau… |
+| 2026-11-29 15:55:55 | [veloxpdf](https://crates.io/crates/veloxpdf) | 0.1.0 | 0 | Headless native HTML and CSS to vector PDF |
+| 2026-11-29 15:58:18 | [byob-when](https://crates.io/crates/byob-when) | 0.3.12 | 0 | Times, zones, recurrence rules and schedules: next occurrence and plain-words d… |
+| 2026-11-29 15:58:28 | [byob-ntfy](https://crates.io/crates/byob-ntfy) | 0.3.12 | 0 | ntfy push notifications as a native plugin backend: the bundled ntfy plugin's o… |
+| 2026-11-29 15:58:28 | [byob-telegram](https://crates.io/crates/byob-telegram) | 0.3.12 | 0 | Telegram as a native plugin backend: a bot reached by long polling, the bundled… |
+| 2026-11-29 16:01:37 | [gseaflow](https://crates.io/crates/gseaflow) | 0.0.1 | 0 | A Rust library for gene set enrichment analysis (GSEA) |
+| 2026-11-29 16:01:47 | [ferrigura-tala](https://crates.io/crates/ferrigura-tala) | 0.11.0 | 0 | Native Rust port of the D2 TALA layout engine |
+| 2026-11-29 16:05:31 | [agent-gate](https://crates.io/crates/agent-gate) | 0.1.0 | 0 | Pre-session supply-chain gate for AI coding agent configs (CLAUDE.md, .mcp.json… |
+| 2026-11-29 16:05:50 | [hep-fig](https://crates.io/crates/hep-fig) | 0.4.2 | 0 | Publication figures for HEP fits without ROOT: CascadesCombine-style stack, sig… |
+| 2026-11-29 16:07:17 | [esma](https://crates.io/crates/esma) | 0.0.1 | 0 | Unofficial Rust tools for EU market reference data: FIRDS and FITRS registers,… |
+| 2026-11-29 16:08:09 | [par1-reader](https://crates.io/crates/par1-reader) | 0.0.1 | 0 | Apache Parquet reader producing Apache Arrow record batches |
+| 2026-11-29 16:08:51 | [par1](https://crates.io/crates/par1) | 0.0.1 | 0 | An alternative Apache Parquet implementation in Rust, compatible with arrow-rs |
+| 2026-11-29 16:09:56 | [apif-http-transport](https://crates.io/crates/apif-http-transport) | 0.2.4 | 0 | HTTP transport for .httf test files |
+| 2026-11-29 16:09:58 | [apif-request-file](https://crates.io/crates/apif-request-file) | 0.1.0 | 0 | Parser for HTTP Client .http and .rest request files |
+| 2026-11-29 16:12:22 | [gawp](https://crates.io/crates/gawp) | 0.6.0 | 0 | A fast, read-only, vim-flavoured git browser for the terminal |
+| 2026-11-29 16:13:21 | [tree-sitter-compmd](https://crates.io/crates/tree-sitter-compmd) | 0.0.0 | 0 | A placeholder with no code, which created tree-sitter-compmd on crates.io: use… |
 
 ## Data source
 

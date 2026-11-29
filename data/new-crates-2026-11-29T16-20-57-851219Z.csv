@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T15:24:49.887185Z,conundrum_docgen,0.0.3,0,0,,Be less dum.
+2026-11-29T15:27:20.244671Z,rusting_strata,1.4.3,0,0,https://github.com/RustingStudio/RustingStrata,"Pure-Rust GGUF inference engine for MoE models that do not fit in VRAM (CUDA via NVRTC, Vulkan, HIP)"
+2026-11-29T15:27:28.67848Z,par1-compat,0.0.1,0,0,https://github.com/yshcz/par1,"Conversions between par1 and the arrow-rs parquet crate, and writers with its signatures"
+2026-11-29T15:27:42.346145Z,urdr-render,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr output: sections, budget, truncation, data blocks. Part of urdr, not meant for use on its own"
+2026-11-29T15:42:12.224766Z,urdr-app,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr use cases: session, handles, cache, timeline, messages. Part of urdr, not meant for use on its own"
+2026-11-29T15:43:20.110696Z,urdr,0.1.0,0,0,https://github.com/alnovis/urdr,"A CLI that prepares log data for an LLM: correlation by business key, checks, pseudonymization"
+2026-11-29T15:47:07.443714Z,esma-core,0.0.1,0,0,https://github.com/ynss/esma,"Unofficial building blocks for EU market reference data: ISIN, LEI, MIC, SIREN and FIGI identifiers with check-digit validation, and a small calendar date type. Not affiliated with ESMA."
+2026-11-29T15:47:25.128737Z,gossamer-web,0.12.0,0,0,https://github.com/opticsWolf/gossamer,Pure Rust web research and extraction library and CLI for gossamer
+2026-11-29T15:48:11.475899Z,firds,0.0.1,0,0,https://github.com/ynss/esma,"Unofficial reader for FIRDS, the instrument reference data published under MiFIR by ESMA (EU) and the FCA (UK). Early version: parsing of FIRDS file names. Not affiliated with ESMA or the FCA."
+2026-11-29T15:48:44.464456Z,esma-lineage,0.0.1,0,0,https://github.com/ynss/esma,"Unofficial ISIN lineage (old ISIN to new ISIN after reverse splits, splits and mergers) built from ESMA FIRDS data. Early version: classification of the gap between two listing lines. Not affiliated…"
+2026-11-29T15:49:17.628191Z,esma-fitrs,0.0.1,0,0,https://github.com/ynss/esma,Unofficial reader for ESMA FITRS transparency data (MiFIR liquidity and volume calculations). Early version: parsing of FITRS file names. Not affiliated with ESMA.
+2026-11-29T15:49:50.437875Z,esma-esap,0.0.1,0,0,https://github.com/ynss/esma,"Unofficial helpers for ESAP, the EU's European Single Access Point for company information. Early version: information categories useful for listed issuers and key dates. Not affiliated with ESMA."
+2026-11-29T15:51:10.057695Z,tibed,0.1.0,0,0,https://gitlab.com/islabtech/orga/tibed/tibed-core.git,a command line tool for day-to-day business tasks like writing invoices and book-keeping
+2026-11-29T15:53:36.390251Z,gdcompile,0.2.8,0,0,https://github.com/q-rault/gdcompile,"Report GDScript and shader compile errors and broken references in a Godot project, without running it"
+2026-11-29T15:53:55.640589Z,rustiment,0.2.0,0,0,https://github.com/frr149/rustiment,"Sentiment of developer chat messages (profanity, frustration, approval, tone) in Spanish, English, Portuguese, German, French and Chinese: a Rust port of SentimentKit"
+2026-11-29T15:54:04.542186Z,esma-cli,0.0.1,0,0,https://github.com/ynss/esma,"Unofficial command-line tool for ESMA data (binary: esma). Early version: checks ISINs and LEIs, reads FIRDS file names, classifies ISIN succession gaps. Not affiliated with ESMA."
+2026-11-29T15:55:40.88838Z,veloxpdf-blitz-dom,0.1.0,0,0,https://github.com/saadzimat430/veloxpdf,Blitz DOM and table layout used by VeloxPDF
+2026-11-29T15:55:45.38486Z,veloxpdf-blitz-html,0.1.0,0,0,https://github.com/saadzimat430/veloxpdf,Blitz HTML parser used by VeloxPDF
+2026-11-29T15:55:48.883927Z,veloxpdf-blitz-paint,0.1.0,0,0,https://github.com/saadzimat430/veloxpdf,Blitz document painter used by VeloxPDF
+2026-11-29T15:55:49.68611Z,correcto-core,0.1.0,0,0,https://github.com/security-union/correcto,"Model-first correctness: a pure state machine contract, a runtime, and an exhaustive checker."
+2026-11-29T15:55:55.058676Z,veloxpdf,0.1.0,0,0,https://github.com/saadzimat430/veloxpdf,Headless native HTML and CSS to vector PDF
+2026-11-29T15:58:18.919135Z,byob-when,0.3.12,0,0,https://github.com/Scronkfinkle/byob,"Times, zones, recurrence rules and schedules: next occurrence and plain-words descriptions (L1, no I/O)"
+2026-11-29T15:58:28.118058Z,byob-ntfy,0.3.12,0,0,https://github.com/Scronkfinkle/byob,ntfy push notifications as a native plugin backend: the bundled ntfy plugin's one-way channel (L4)
+2026-11-29T15:58:28.616953Z,byob-telegram,0.3.12,0,0,https://github.com/Scronkfinkle/byob,"Telegram as a native plugin backend: a bot reached by long polling, the bundled telegram plugin's channel (L4)"
+2026-11-29T16:01:37.99746Z,gseaflow,0.0.1,0,0,https://github.com/WangLabCSU/gseaflow,A Rust library for gene set enrichment analysis (GSEA)
+2026-11-29T16:01:47.03241Z,ferrigura-tala,0.11.0,0,0,https://github.com/sebastian-software/ferrigura,Native Rust port of the D2 TALA layout engine
+2026-11-29T16:05:31.152332Z,agent-gate,0.1.0,0,0,https://github.com/darkobas2/agent-gate,"Pre-session supply-chain gate for AI coding agent configs (CLAUDE.md, .mcp.json, hooks, skills)"
+2026-11-29T16:05:50.377304Z,hep-fig,0.4.2,0,0,https://gitlab.cern.ch/dgrove/hep-fig,"Publication figures for HEP fits without ROOT: CascadesCombine-style stack, significance, 2D yield, impacts, limit and z-score figures, from CascadesCombine runs, Combine files, combine-fit or cascad…"
+2026-11-29T16:07:17.553438Z,esma,0.0.1,0,0,https://github.com/ynss/esma,"Unofficial Rust tools for EU market reference data: FIRDS and FITRS registers, ISIN lineage, ESAP, and ISIN, LEI, SIREN and FIGI identifiers. One crate that gathers the workspace crates behind featur…"
+2026-11-29T16:08:09.636074Z,par1-reader,0.0.1,0,0,https://github.com/yshcz/par1,Apache Parquet reader producing Apache Arrow record batches
+2026-11-29T16:08:51.80411Z,par1,0.0.1,0,0,https://github.com/yshcz/par1,"An alternative Apache Parquet implementation in Rust, compatible with arrow-rs"
+2026-11-29T16:09:56.495158Z,apif-http-transport,0.2.4,0,0,https://github.com/gripmock/grpctestify-rust,HTTP transport for .httf test files
+2026-11-29T16:09:58.787747Z,apif-request-file,0.1.0,0,0,https://github.com/gripmock/grpctestify-rust,Parser for HTTP Client .http and .rest request files
+2026-11-29T16:12:22.418459Z,gawp,0.6.0,0,0,https://github.com/jjungo/gawp,"A fast, read-only, vim-flavoured git browser for the terminal"
+2026-11-29T16:13:21.138363Z,tree-sitter-compmd,0.0.0,0,0,https://github.com/comp-markdown/compmd-grammars,"A placeholder with no code, which created tree-sitter-compmd on crates.io: use a later version."
