@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T11:19:57.631515Z,gopxl,0.1.0,0,0,https://github.com/JSB-Unscarred/gopxl-rs,"Unofficial Rust client for LMI GoPxL (Gocator) sensors, implementing the wire protocol directly."
+2026-11-29T11:20:14.963807Z,telescope,0.0.1,0,0,,"A retained-mode, reactive Rust UI toolkit for building editors and tools. This first version only reserves the name; the toolkit's first release is in progress."
+2026-11-29T11:21:40.250686Z,konomanoasa-tree-sitter-css,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-css,Tree-sitter grammar for CSS.
+2026-11-29T11:22:56.874918Z,wgame-window,0.2.0,0,0,https://github.com/agerasev/wgame,Drawable windows and frame hosts for wgame graphics
+2026-11-29T11:23:38.184144Z,fresco-audio-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Deterministic audio synthesis for the fresco stack: oscillator + envelope + clip generation, headless-testable; output backends live behind default-off features"
+2026-11-29T11:23:57.282983Z,craftui-cli,0.1.0,0,0,https://github.com/krinry/Craftui,"CraftUI CLI (new, add, check, render, dev, build, permissions, and built-in MCP server)"
+2026-11-29T11:25:03.85899Z,bald-error,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-11-29T11:25:50.44011Z,bald-rayon-core,1.13.0,0,0,https://github.com/rayon-rs/rayon,External use not supported. This will break.
+2026-11-29T11:27:24.219314Z,fresco-window-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Windowing facade for the fresco UI engine: estate-owned traits, winit backend, software present path"
+2026-11-29T11:27:51.674188Z,fresco-widget-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Retained widget layer for the fresco UI engine: model, focus chain, input, a11y emission, renderer contract (Gate D spike)"
+2026-11-29T11:28:31.937673Z,bald-rayon,1.12.0,0,0,https://github.com/rayon-rs/rayon,External use not supported. This will break.
+2026-11-29T11:28:52.44164Z,fresco-video-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,Deterministic video export for the fresco stack: a timed frame loop over paint-kit surfaces with a BMP-sequence oracle sink; real output backends live behind default-off features
+2026-11-29T11:29:04.107211Z,fresco-wave-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Numerical waveform import and visualization for the fresco stack: ngspice raw and CSV parsing, deterministic chart rendering, and sweep video export"
+2026-11-29T11:29:49.493514Z,craftui-lsp,0.1.0,0,0,https://github.com/krinry/Craftui,Language Server Protocol (tower-lsp) implementation for CraftUI .cui files
+2026-11-29T11:32:59.568289Z,vocaret-sys,1.0.0,0,0,https://github.com/sayantanroy47/vocaret,Raw FFI bindings to the Vocaret native streaming speech-to-text core
+2026-11-29T11:34:19.790496Z,urlnote-shared,0.1.0,0,0,https://github.com/java131313/urlnote,"Shared API types and validation between the urlnote worker, server, frontend and desktop apps"
+2026-11-29T11:34:49.942339Z,vocaret,1.0.0,0,0,https://github.com/sayantanroy47/vocaret,Safe Rust API for the Vocaret native streaming speech-to-text core
+2026-11-29T11:35:13.035401Z,urlnote-worker,0.1.0,0,0,https://github.com/java131313/urlnote,urlnote Cloudflare Worker — Rust port of the original Go backend (main.go)
+2026-11-29T11:35:55.308665Z,urlnote-frontend,0.1.0,0,0,https://github.com/java131313/urlnote,"urlnote frontend — Rust/Leptos port of the original Vue app, embedding the Vditor editor"
+2026-11-29T11:36:57.842316Z,ac-services,0.2.0,0,0,https://github.com/rebuildup/ac,"Shared local services for ac: SQLite storage, directories, and process metrics"
+2026-11-29T11:37:01.307024Z,ac-analysis,0.2.0,0,0,https://github.com/rebuildup/ac,Evidence-backed bound contracts for static resource analysis
+2026-11-29T11:37:09.509628Z,ac-heuristic,0.2.0,0,0,https://github.com/rebuildup/ac,"Heuristic competition domain logic for ac: toolsets, seeds, and experiments"
+2026-11-29T11:37:17.746445Z,ac-spec,0.2.0,0,0,https://github.com/rebuildup/ac,Problem Spec DSL and deterministic extractor for AtCoder statements
+2026-11-29T11:37:22.96541Z,ac-session,0.2.0,0,0,https://github.com/rebuildup/ac,"Competition session state, resolution, and persistence for ac"
+2026-11-29T11:39:49.969116Z,fresco-image-fx,0.8.7,0,0,https://github.com/WyattAu/fresco,"ImageMagick-class image operations on paint-kit surfaces: grayscale, invert, threshold, convolve, flip, rotate, resize, composite - deterministic and corpus-pinned"
+2026-11-29T11:39:54.748087Z,fresco-mesh-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Triangle mesh import and visualization for the fresco stack: STL (ascii + binary) and OFF parsing, orthographic projected rendering with painter's-algorithm depth sort"
+2026-11-29T11:40:03.726867Z,dbmcp-telemetry,0.0.0,0,0,https://github.com/haymon-ai/dbmcp,OTLP usage metrics for dbmcp
+2026-11-29T11:41:15.399957Z,urlnote-server,0.1.0,0,0,https://github.com/java131313/urlnote,"urlnote standalone backend (axum + MongoDB) — note content in GridFS, structured data in collections"
+2026-11-29T11:44:44.374635Z,urlnote-desktop,0.1.0,0,0,https://github.com/java131313/urlnote,urlnote macOS 原生桌面版(eframe/egui + reqwest 直连后端;markdown 正文经 loopback 桥走独立 wry 窗口的 Vditor)
+2026-11-29T11:44:51.384137Z,ac-max,0.2.0,0,0,https://github.com/rebuildup/ac,Handwritten cost-expression maximization engine for ac
+2026-11-29T11:48:48.49152Z,limn-hl,0.0.0,0,0,https://github.com/ekesti/limn,"Tiny, fast, zero-dependency, synchronous syntax highlighter"
+2026-11-29T11:50:29.967579Z,fresco-phys-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Verlet particle physics for the fresco UI engine: ropes, cloth, and soft-body constraints, deterministic and headless-testable"
+2026-11-29T11:51:18.977986Z,midi_oxide,0.1.0,0,0,https://github.com/Discordanian/midi_oxide,"Zero-dependency Rust library for reading, writing, and composing Standard MIDI Files (SMF 0/1/2)"
+2026-11-29T11:51:53.092675Z,konomanoasa-tree-sitter-lua,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-lua,Tree-sitter grammar for Lua.
+2026-11-29T11:54:27.835801Z,ac-network,0.2.0,0,0,https://github.com/rebuildup/ac,AtCoder network access for ac: authenticated fetching and community resources
+2026-11-29T11:57:26.099918Z,mcp-vol,0.1.0,0,0,https://github.com/utkuvolkanuzunhan/MCP-vol,"Zero-LLM, deterministic MCP tool linter (24 rules), static Rust/TS/Python scanner, multi-server composer, RFC 6902 patcher, and pre-indexed BM25 eval harness for rmcp and AI agents."
+2026-11-29T11:58:00.590746Z,mcp-vol-cli,0.1.0,0,0,https://github.com/utkuvolkanuzunhan/MCP-vol,"CLI and 7-tool stdio MCP server for mcp-vol: 24-rule MCP auditing, Rust/TS/Python static scanning, multi-server composition, RFC 6902 auto-fix, and BM25 selection eval."
+2026-11-29T11:58:48.231278Z,jargonlint,0.1.1,0,0,https://github.com/MitchellRhysHall/jargonlint,"Lint code and docs against an allowed list of words and symbols, and a target reading grade"
+2026-11-29T11:59:20.740263Z,roracle,0.0.1,0,0,https://github.com/mizchi/idealis,Differential testing and recorded oracle replay for Rust
+2026-11-29T11:59:24.175704Z,rtla,0.0.1,0,0,https://github.com/mizchi/idealis,Portable syntax parsing for a finite TLA+ fragment and TLC configuration
+2026-11-29T11:59:28.121091Z,rtlc,0.0.1,0,0,https://github.com/mizchi/idealis,Portable model checking for a finite TLA+ fragment with TLC-compatible semantics
+2026-11-29T11:59:36.661815Z,rtla-compiler,0.0.1,0,0,https://github.com/mizchi/idealis,Lower rtla syntax into rtlc finite model checking IR
+2026-11-29T11:59:40.200932Z,rusmt,0.0.1,0,0,https://github.com/mizchi/idealis,Portable SMT-LIB subset solver for Boolean and integer difference constraints
+2026-11-29T12:01:05.119022Z,fresco-ecs-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Entity-component-system for the fresco game-engine stack: generational entities, typed component storages, deterministic queries"
+2026-11-29T12:05:17.831072Z,ac-algorithm,0.2.0,0,0,https://github.com/rebuildup/ac,Algorithm competition domain logic for ac
+2026-11-29T12:06:45.218848Z,ralloy,0.0.1,0,0,https://github.com/mizchi/idealis,Portable bounded analysis for a static Alloy relational subset
+2026-11-29T12:11:44.22624Z,fresco-three-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"3D foundation for the fresco game-engine stack: vector/matrix math, perspective projection, and a depth-buffered software triangle rasterizer over paint-kit surfaces"
+2026-11-29T12:15:06.94307Z,sk-windows,0.10.0,0,0,https://github.com/argon-chat/skathi,Windows API bindings used by Skathi
+2026-11-29T12:15:43.7694Z,ac-iogen,0.2.0,0,0,https://github.com/rebuildup/ac,Standard-library-only I/O skeleton generation for ac
+2026-11-29T12:16:00.332371Z,sk-gamepad,0.10.0,0,0,https://github.com/argon-chat/skathi,Native gamepad input and rumble for Skathi
