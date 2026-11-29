@@ -1,0 +1,27 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T10:20:27.939178Z,craftui-macros,0.1.0,0,0,https://github.com/krinry/Craftui,cui! inline declarative proc-macro and #[component] attribute macro for CraftUI
+2026-11-29T10:23:27.876195Z,foundation_resources,0.1.4,0,0,https://github.com/ewe-studios/ewe_platform,Stage application resources and read them through the host context
+2026-11-29T10:24:06.492277Z,hexga_video,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T10:25:53.954944Z,foundation_ui_connectrpc,0.1.0,0,0,https://github.com/ewe-studios/ewe_platform,Foundation UI frames over a generated Connect service.
+2026-11-29T10:28:13.489992Z,spectar,0.0.1,0,0,,spectar
+2026-11-29T10:28:16.82254Z,basescale,0.0.1,0,0,,basescale
+2026-11-29T10:31:53.373496Z,foundation_ui_native,0.1.5,0,0,https://github.com/ewe-studios/ewe_platform,"Native UI actions, local frames, and mobile commands."
+2026-11-29T10:34:20.017819Z,hexga_widget,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T10:34:43.002339Z,craftui-platform-desktop,0.1.0,0,0,https://github.com/krinry/Craftui,"Desktop winit, wgpu, accesskit, multi-window, and native dialog backend for CraftUI"
+2026-11-29T10:36:28.50871Z,symworx-npu,0.7.1,0,0,https://github.com/symworx/symworx,"Scalar recurrence, RQA, DFA, smoothing, peaks, and event-window repair for host and no_std targets"
+2026-11-29T10:39:54.802998Z,craftui-platform-android,0.1.0,0,0,https://github.com/krinry/Craftui,"Android GameActivity, JNI, GPU/CPU rendering, permissions, and MethodChannel backend for CraftUI"
+2026-11-29T10:41:22.094188Z,charton-cli,0.9.2,0,0,https://github.com/wangjiawen2013/charton,Command-line interface for charton: turn a table into a chart in one command
+2026-11-29T10:47:08.423793Z,teamssocket,0.1.0,0,0,https://github.com/Danil0ws/TeamsFast,"SDK async e orientado a eventos para o chat do Microsoft Teams (IC3/chatsvc/trouter) — sem navegador, sem Electron"
+2026-11-29T10:50:06.555718Z,craftui-platform-ios,0.1.0,0,0,https://github.com/krinry/Craftui,"iOS C-ABI host, Metal surface hook, permissions, and MethodChannel backend for CraftUI"
+2026-11-29T10:51:52.054386Z,ic-relay,0.1.1,0,0,https://github.com/dragginzgame/ic-relay,A bounded durable channel for a fixed pair of Internet Computer canisters
+2026-11-29T10:57:59.522928Z,behave-fire,0.1.0,0,0,https://github.com/gagreene/behave_fire,Standalone wildfire fire-behavior calculations
+2026-11-29T10:59:44.884926Z,craftui-platform-web,0.1.0,0,0,https://github.com/krinry/Craftui,WebAssembly (wasm-bindgen) Canvas/WebGPU/Canvas2D runner and DOM event bridge for CraftUI
+2026-11-29T10:59:56.21963Z,dreamer-app-registry,0.15.1,0,0,https://github.com/probablyrobot/dreamer,"Dreamer's local app registry: every version of every app, stored by its package hash"
+2026-11-29T11:01:35.8698Z,konomanoasa-tree-sitter-npmrc,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-npmrc,Tree-sitter grammar for npm CLI configuration files.
+2026-11-29T11:02:52.666937Z,trug-module,0.1.1,0,0,https://github.com/udoprog/trug,Write trug build modules: the guest side of trug's wasm module ABI.
+2026-11-29T11:04:05.559609Z,equimatch,0.1.0,0,0,,Compare the presence of corresponding literal string patterns across columns
+2026-11-29T11:04:16.158647Z,gravity-icons,0.1.0,0,0,https://github.com/zim-jam/gravity-icons,A Gravity Icons based library for rust!
+2026-11-29T11:09:56.979789Z,craftui,0.1.0,0,0,https://github.com/krinry/Craftui,"Cross-platform declarative UI framework in Rust with fine-grained signals, .cui DSL, and GPU/CPU rendering"
+2026-11-29T11:12:16.86754Z,packet-lens,0.1.0,0,0,https://github.com/varunswaika/packet-lens,Reads pcap and pcapng captures and sums up what is in them
+2026-11-29T11:12:22.38871Z,packet-lens-cli,0.1.0,0,0,https://github.com/varunswaika/packet-lens,Prints a summary of a pcap or pcapng capture
+2026-11-29T11:15:59.647908Z,bald-error-core,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
