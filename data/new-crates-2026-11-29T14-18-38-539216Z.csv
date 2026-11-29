@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T13:22:06.77425Z,konomanoasa-tree-sitter-c,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-c,Tree-sitter grammar for C.
+2026-11-29T13:24:30.627562Z,token-autopsy-air,0.1.0,0,0,https://github.com/Ian684/token-autopsy,Agent Intermediate Representation (AIR v1): canonical observed events and token usage.
+2026-11-29T13:24:32.83105Z,token-autopsy-adapters,0.1.0,0,0,https://github.com/Ian684/token-autopsy,"Log adapters (Codex CLI, Claude Code) producing AIR v1 events and usage."
+2026-11-29T13:24:34.205966Z,token-autopsy-analysis,0.1.0,0,0,https://github.com/Ian684/token-autopsy,"Token attribution tree, conservation checks and flame graph rendering."
+2026-11-29T13:24:35.927721Z,token-autopsy-report,0.1.0,0,0,https://github.com/Ian684/token-autopsy,"Offline, redacted-by-default reports (HTML/JSON)."
+2026-11-29T13:24:36.985245Z,token-autopsy-store,0.1.0,0,0,https://github.com/Ian684/token-autopsy,"SQLite store with incremental, idempotent import."
+2026-11-29T13:27:44.102696Z,byleave,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,The command line of By Your Leave: runs the kernel and talks to it.
+2026-11-29T13:28:36.525511Z,hermiferro,0.1.0,0,0,https://github.com/GiggleLiu/hermiferro-rs,"Native real, complex Hermitian, and second-order cone semidefinite solver in pure Rust"
+2026-11-29T13:30:40.358181Z,dtshim-core,0.8.0,0,0,https://github.com/korableg/dtshim,Shared wire protocol for the dtshim client and host daemon
+2026-11-29T13:30:41.748278Z,dtshim,0.8.0,0,0,https://github.com/korableg/dtshim,Forward commands from a container to the dtshimd host daemon
+2026-11-29T13:30:42.271969Z,dtshimd,0.8.0,0,0,https://github.com/korableg/dtshim,Host daemon that executes commands forwarded by the dtshim client
+2026-11-29T13:31:37.621142Z,quantcore,0.2.2,0,0,https://github.com/xylium117/quanteon,"QuantCore - Probability distributions, Monte Carlo simulation, and statistical computation"
+2026-11-29T13:32:14.880931Z,open_table_route_race,1.2.0,0,0,https://github.com/joduranvillan/games_tables_sdk,Motor determinista de juego de cartas de carrera y distancia en ruta para OpenTable SDK.
+2026-11-29T13:32:17.050811Z,open_table_property_trade,1.2.0,0,0,https://github.com/joduranvillan/games_tables_sdk,Motor determinista de juego de tablero de comercio inmobiliario para OpenTable SDK.
+2026-11-29T13:32:19.353484Z,open_table_color_cards,1.2.0,0,0,https://github.com/joduranvillan/games_tables_sdk,Motor determinista de juego de cartas de descarte por color y número para OpenTable SDK.
+2026-11-29T13:32:21.775978Z,open_table_global_conquest,1.2.0,0,0,https://github.com/joduranvillan/games_tables_sdk,"Motor determinista de juego de tablero de estrategia por turnos, conquista de territorios, objetivos secretos, canje de cartas y combate con dados sobre OpenTable Engine."
+2026-11-29T13:32:41.481889Z,open_table_relay,1.2.0,0,0,https://github.com/joduranvillan/games_tables_sdk,Servidor de salas y retransmisión WebSocket standalone para OpenTable SDK.
+2026-11-29T13:33:05.928687Z,rotoline,0.1.0-alpha.1,0,0,https://codeberg.org/NLnetLabs/rotoline,a fancy readline implementation
+2026-11-29T13:33:50.417019Z,m6502,0.1.1,0,0,https://github.com/harrowm/m6502,"A cycle-accurate 6502 core: every bus access in order, dummy cycles included. NMOS 6502, 6510, NES 2A03, WDC/Rockwell/Synertek 65C02; no_std"
+2026-11-29T13:35:02.870782Z,token-autopsy-experiment,0.1.0,0,0,https://github.com/Ian684/token-autopsy,"Agent Arena: experiment manifests, replay runner and comparisons (AGENTS.md §6.5)."
+2026-11-29T13:38:51.057391Z,larder-core,0.1.0,0,0,https://github.com/hushink/larder,"Core domain model, engine, and extension traits for larder"
+2026-11-29T13:39:11.360291Z,larder-installers,0.1.0,0,0,https://github.com/hushink/larder,Built-in installer implementations for larder
+2026-11-29T13:39:14.158103Z,uno-solver,0.1.0,0,0,https://github.com/cvanaret/Uno,"Rust interface to Uno, a solver for nonlinearly constrained optimization"
+2026-11-29T13:39:17.802761Z,larder-platform,0.1.0,0,0,https://github.com/hushink/larder,Operating-system adapters for larder
+2026-11-29T13:39:23.565236Z,larder,0.1.0,0,0,https://github.com/hushink/larder,"Cross-platform, UI-free installer library"
+2026-11-29T13:39:28.693019Z,larder-blocking,0.1.0,0,0,https://github.com/hushink/larder,Blocking facade for larder
+2026-11-29T13:42:40.514304Z,larder-shaul,0.1.0,0,0,https://github.com/hushink/larder,shaul-backed download fetcher for larder
+2026-11-29T13:43:08.549941Z,yaglog,0.1.0,0,0,https://github.com/YagirProtect/Rust-Yaglog-Lib,A simple file logger with explicit initialization and a private thread-safe instance.
+2026-11-29T13:45:03.817961Z,csz,0.1.0,0,0,https://github.com/numas13/csz,Safe wrappers for nul-terminated C strings
+2026-11-29T13:45:18.566759Z,token-autopsy-server,0.1.0,0,0,https://github.com/Ian684/token-autopsy,Loopback-only HTTP API and embedded Web Studio.
+2026-11-29T13:46:06.204274Z,tailhop,0.1.0,0,0,https://github.com/reka18/tailhop,"Pick a machine on your tailnets and ssh into it, with preflight checks"
+2026-11-29T13:48:26.673273Z,dockspace,0.1.0,0,0,https://github.com/Latias94/dockspace,"Renderer-neutral docking workspace, layout, interaction, and viewport state engine"
+2026-11-29T13:48:31.493271Z,dockspace_winit,0.1.0,0,0,https://github.com/Latias94/dockspace,"Input, repaint and optional native-window integration for winit-based dockspace hosts"
+2026-11-29T13:48:35.408491Z,egui_dockspace,0.1.0,0,0,https://github.com/Latias94/dockspace,Deterministic single-surface docking adapter for egui
+2026-11-29T13:50:51.26134Z,admit,0.5.0,0,0,https://github.com/goddtriffin/admit,"admit: a machine-wide admission queue for heavy jobs (builds, tests, GPU work). Reserves cores, RAM, VRAM and disk, runs jobs when they fit, and prints what each one used."
+2026-11-29T13:51:35.972978Z,larder-testkit,0.1.0,0,0,https://github.com/hushink/larder,Test fakes for larder
+2026-11-29T13:52:18.83878Z,xash3d-api-client,0.1.0,0,0,https://github.com/numas13/xash3d-api,Client FFI definitions for Xash3D FWGS engine
+2026-11-29T13:52:19.607794Z,xash3d-api-menu,0.1.0,0,0,https://github.com/numas13/xash3d-api,Menu FFI definitions for Xash3D FWGS engine
+2026-11-29T13:52:20.03933Z,xash3d-api-ref,0.1.0,0,0,https://github.com/numas13/xash3d-api,Render FFI definitions for Xash3D FWGS engine
+2026-11-29T13:52:20.408051Z,xash3d-api-server,0.1.0,0,0,https://github.com/numas13/xash3d-api,Server FFI definitions for Xash3D FWGS engine
+2026-11-29T13:52:23.915272Z,xash3d-api-phys,0.1.0,0,0,https://github.com/numas13/xash3d-api,Phys extension FFI definitions for Xash3D FWGS engine
+2026-11-29T13:54:55.327779Z,token-autopsy-sdk,0.1.0,0,0,https://github.com/Ian684/token-autopsy,"Write canonical AIR v1 JSONL that Token Autopsy imports: schemas, a converter trait, a writer and a checker."
+2026-11-29T13:56:47.631087Z,akio,0.0.1,0,0,https://github.com/diurned/akio,"An AI harness with in-binary inference, written in Rust."
+2026-11-29T14:07:14.271606Z,token-autopsy,0.1.0,0,0,https://github.com/Ian684/token-autopsy,Local-first performance engineering for AI coding agents.
+2026-11-29T14:07:42.744636Z,by-your-leave-probe,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,"The probes By Your Leave's agent runs inside its sandbox, to show that every route out is closed."
+2026-11-29T14:08:03.086739Z,comp-rs,0.1.0-beta.1,0,0,https://github.com/whyfren/comp.rs,Fast image directory scanner and compressor with CLI and GUI
+2026-11-29T14:08:03.452091Z,by-your-leave-agent,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,"The agent process of By Your Leave: each role's runtime, run inside the agent sandbox."
+2026-11-29T14:08:34.606755Z,by-your-leave-model-scripted,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,"A model adapter for By Your Leave that answers from rules instead of calling a model, for tests and dry runs."
+2026-11-29T14:08:53.287712Z,by-your-leave-model-claude-code,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,By Your Leave's model adapter that runs headless Claude Code on the user's subscription.
+2026-11-29T14:09:05.513739Z,by-your-leave-tool-workspace,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,By Your Leave's workspace tool: files in a git working tree.
