@@ -8,49 +8,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 16:20 UTC
+## Latest list — 2026-11-29 17:19 UTC
 
-New crates published between 2026-11-29 15:20 UTC and 2026-11-29 16:20 UTC.
+New crates published between 2026-11-29 16:20 UTC and 2026-11-29 17:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-29T16-20-57-851219Z.csv)
+[Full CSV](data/new-crates-2026-11-29T17-19-40-147185Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 15:24:49 | [conundrum_docgen](https://crates.io/crates/conundrum_docgen) | 0.0.3 | 0 | Be less dum. |
-| 2026-11-29 15:27:20 | [rusting_strata](https://crates.io/crates/rusting_strata) | 1.4.3 | 0 | Pure-Rust GGUF inference engine for MoE models that do not fit in VRAM (CUDA vi… |
-| 2026-11-29 15:27:28 | [par1-compat](https://crates.io/crates/par1-compat) | 0.0.1 | 0 | Conversions between par1 and the arrow-rs parquet crate, and writers with its s… |
-| 2026-11-29 15:27:42 | [urdr-render](https://crates.io/crates/urdr-render) | 0.1.0 | 0 | urdr output: sections, budget, truncation, data blocks. Part of urdr, not meant… |
-| 2026-11-29 15:42:12 | [urdr-app](https://crates.io/crates/urdr-app) | 0.1.0 | 0 | urdr use cases: session, handles, cache, timeline, messages. Part of urdr, not… |
-| 2026-11-29 15:43:20 | [urdr](https://crates.io/crates/urdr) | 0.1.0 | 0 | A CLI that prepares log data for an LLM: correlation by business key, checks, p… |
-| 2026-11-29 15:47:07 | [esma-core](https://crates.io/crates/esma-core) | 0.0.1 | 0 | Unofficial building blocks for EU market reference data: ISIN, LEI, MIC, SIREN… |
-| 2026-11-29 15:47:25 | [gossamer-web](https://crates.io/crates/gossamer-web) | 0.12.0 | 0 | Pure Rust web research and extraction library and CLI for gossamer |
-| 2026-11-29 15:48:11 | [firds](https://crates.io/crates/firds) | 0.0.1 | 0 | Unofficial reader for FIRDS, the instrument reference data published under MiFI… |
-| 2026-11-29 15:48:44 | [esma-lineage](https://crates.io/crates/esma-lineage) | 0.0.1 | 0 | Unofficial ISIN lineage (old ISIN to new ISIN after reverse splits, splits and… |
-| 2026-11-29 15:49:17 | [esma-fitrs](https://crates.io/crates/esma-fitrs) | 0.0.1 | 0 | Unofficial reader for ESMA FITRS transparency data (MiFIR liquidity and volume… |
-| 2026-11-29 15:49:50 | [esma-esap](https://crates.io/crates/esma-esap) | 0.0.1 | 0 | Unofficial helpers for ESAP, the EU's European Single Access Point for company… |
-| 2026-11-29 15:51:10 | [tibed](https://crates.io/crates/tibed) | 0.1.0 | 0 | a command line tool for day-to-day business tasks like writing invoices and boo… |
-| 2026-11-29 15:53:36 | [gdcompile](https://crates.io/crates/gdcompile) | 0.2.8 | 0 | Report GDScript and shader compile errors and broken references in a Godot proj… |
-| 2026-11-29 15:53:55 | [rustiment](https://crates.io/crates/rustiment) | 0.2.0 | 0 | Sentiment of developer chat messages (profanity, frustration, approval, tone) i… |
-| 2026-11-29 15:54:04 | [esma-cli](https://crates.io/crates/esma-cli) | 0.0.1 | 0 | Unofficial command-line tool for ESMA data (binary: esma). Early version: check… |
-| 2026-11-29 15:55:40 | [veloxpdf-blitz-dom](https://crates.io/crates/veloxpdf-blitz-dom) | 0.1.0 | 0 | Blitz DOM and table layout used by VeloxPDF |
-| 2026-11-29 15:55:45 | [veloxpdf-blitz-html](https://crates.io/crates/veloxpdf-blitz-html) | 0.1.0 | 0 | Blitz HTML parser used by VeloxPDF |
-| 2026-11-29 15:55:48 | [veloxpdf-blitz-paint](https://crates.io/crates/veloxpdf-blitz-paint) | 0.1.0 | 0 | Blitz document painter used by VeloxPDF |
-| 2026-11-29 15:55:49 | [correcto-core](https://crates.io/crates/correcto-core) | 0.1.0 | 0 | Model-first correctness: a pure state machine contract, a runtime, and an exhau… |
-| 2026-11-29 15:55:55 | [veloxpdf](https://crates.io/crates/veloxpdf) | 0.1.0 | 0 | Headless native HTML and CSS to vector PDF |
-| 2026-11-29 15:58:18 | [byob-when](https://crates.io/crates/byob-when) | 0.3.12 | 0 | Times, zones, recurrence rules and schedules: next occurrence and plain-words d… |
-| 2026-11-29 15:58:28 | [byob-ntfy](https://crates.io/crates/byob-ntfy) | 0.3.12 | 0 | ntfy push notifications as a native plugin backend: the bundled ntfy plugin's o… |
-| 2026-11-29 15:58:28 | [byob-telegram](https://crates.io/crates/byob-telegram) | 0.3.12 | 0 | Telegram as a native plugin backend: a bot reached by long polling, the bundled… |
-| 2026-11-29 16:01:37 | [gseaflow](https://crates.io/crates/gseaflow) | 0.0.1 | 0 | A Rust library for gene set enrichment analysis (GSEA) |
-| 2026-11-29 16:01:47 | [ferrigura-tala](https://crates.io/crates/ferrigura-tala) | 0.11.0 | 0 | Native Rust port of the D2 TALA layout engine |
-| 2026-11-29 16:05:31 | [agent-gate](https://crates.io/crates/agent-gate) | 0.1.0 | 0 | Pre-session supply-chain gate for AI coding agent configs (CLAUDE.md, .mcp.json… |
-| 2026-11-29 16:05:50 | [hep-fig](https://crates.io/crates/hep-fig) | 0.4.2 | 0 | Publication figures for HEP fits without ROOT: CascadesCombine-style stack, sig… |
-| 2026-11-29 16:07:17 | [esma](https://crates.io/crates/esma) | 0.0.1 | 0 | Unofficial Rust tools for EU market reference data: FIRDS and FITRS registers,… |
-| 2026-11-29 16:08:09 | [par1-reader](https://crates.io/crates/par1-reader) | 0.0.1 | 0 | Apache Parquet reader producing Apache Arrow record batches |
-| 2026-11-29 16:08:51 | [par1](https://crates.io/crates/par1) | 0.0.1 | 0 | An alternative Apache Parquet implementation in Rust, compatible with arrow-rs |
-| 2026-11-29 16:09:56 | [apif-http-transport](https://crates.io/crates/apif-http-transport) | 0.2.4 | 0 | HTTP transport for .httf test files |
-| 2026-11-29 16:09:58 | [apif-request-file](https://crates.io/crates/apif-request-file) | 0.1.0 | 0 | Parser for HTTP Client .http and .rest request files |
-| 2026-11-29 16:12:22 | [gawp](https://crates.io/crates/gawp) | 0.6.0 | 0 | A fast, read-only, vim-flavoured git browser for the terminal |
-| 2026-11-29 16:13:21 | [tree-sitter-compmd](https://crates.io/crates/tree-sitter-compmd) | 0.0.0 | 0 | A placeholder with no code, which created tree-sitter-compmd on crates.io: use… |
+| 2026-11-29 16:22:44 | [hope-encoder](https://crates.io/crates/hope-encoder) | 0.1.0 | 0 | HOPE: High-speed Order-Preserving Encoder — dictionary compression for string k… |
+| 2026-11-29 16:23:54 | [windowed-cuckoo-filter](https://crates.io/crates/windowed-cuckoo-filter) | 0.1.1 | 0 | Windowed cuckoo filter: a compact approximate-membership filter with deletions,… |
+| 2026-11-29 16:24:57 | [blown-queue](https://crates.io/crates/blown-queue) | 1.0.0 | 0 | A mostly non-blocking MPMC queue |
+| 2026-11-29 16:31:47 | [kat0-pipeline-store](https://crates.io/crates/kat0-pipeline-store) | 0.5.0 | 0 | Local content-addressed artifact store (CAS) with SHA-256 verification, atomic… |
+| 2026-11-29 16:32:46 | [korea-egroup-mcp](https://crates.io/crates/korea-egroup-mcp) | 0.1.0 | 0 | Independent Rust CLI and read-only stdio MCP server for the Korea Fair Trade Co… |
+| 2026-11-29 16:33:57 | [rtci-host](https://crates.io/crates/rtci-host) | 0.1.0 | 0 | The host I/O around the sans-I/O rtci WebRTC engine: sockets, timers, STUN/TURN… |
+| 2026-11-29 16:38:53 | [agent-taint](https://crates.io/crates/agent-taint) | 0.1.0 | 0 | Session taint-tracking runtime guard for AI coding agents — blocks credential r… |
+| 2026-11-29 16:43:27 | [gossamer-browser](https://crates.io/crates/gossamer-browser) | 0.2.1 | 0 | One-shot browser_oxide sidecar for gossamer browser rendering |
+| 2026-11-29 16:45:48 | [apex-ballistics-units](https://crates.io/crates/apex-ballistics-units) | 0.1.0 | 0 | Strict SI unit conversions, 3D vectors, quaternions, forward-mode DualVec AD, P… |
+| 2026-11-29 16:45:50 | [apex-ballistics-aero](https://crates.io/crates/apex-ballistics-aero) | 0.1.0 | 0 | BRL G1/G7 drag tables, ARBRL-TR-02293 McDrag, Reynolds skin-friction scaling, L… |
+| 2026-11-29 16:45:51 | [apex-ballistics-env](https://crates.io/crates/apex-ballistics-env) | 0.1.0 | 0 | CIPM-2007 moist air thermodynamics, Cramer humid speed of sound, optical mirage… |
+| 2026-11-29 16:45:51 | [apex-ballistics-internal](https://crates.io/crates/apex-ballistics-internal) | 0.1.0 | 0 | Lumped-parameter thermodynamic internal ballistics, 12-element tapered Euler-Be… |
+| 2026-11-29 16:45:52 | [apex-ballistics-terminal](https://crates.io/crates/apex-ballistics-terminal) | 0.1.0 | 0 | Poncelet/Kneubuehl 10% ballistic gelatin penetration/cavitation and civilian AR… |
+| 2026-11-29 16:46:43 | [rgpot-pair](https://crates.io/crates/rgpot-pair) | 3.8.0 | 0 | Inlinable unshifted cluster pair kernels for rgpot |
+| 2026-11-29 16:46:53 | [motabhai-core](https://crates.io/crates/motabhai-core) | 0.1.0 | 0 | Config, models, content database and query API of the motabhai static CMS |
+| 2026-11-29 16:46:55 | [motabhai-deploy](https://crates.io/crates/motabhai-deploy) | 0.1.0 | 0 | Deploy targets (GitHub Pages, rsync, S3) of the motabhai static CMS |
+| 2026-11-29 16:46:55 | [motabhai-render](https://crates.io/crates/motabhai-render) | 0.1.0 | 0 | Templates, Markdown and template objects of the motabhai static CMS |
+| 2026-11-29 16:46:56 | [motabhai-build](https://crates.io/crates/motabhai-build) | 0.1.0 | 0 | Incremental builds and the asset pipeline of the motabhai static CMS |
+| 2026-11-29 16:46:57 | [motabhai-server](https://crates.io/crates/motabhai-server) | 0.1.0 | 0 | Dev server, live reload and admin UI of the motabhai static CMS |
+| 2026-11-29 16:48:25 | [imf-parser](https://crates.io/crates/imf-parser) | 0.1.0 | 0 | An Internet Message Format parser, as per RFC 5322. |
+| 2026-11-29 16:48:38 | [microclaw](https://crates.io/crates/microclaw) | 0.0.1 | 0 | Embeddable Rust agent engine (name reserved; use microclaw-sdk until MicroClaw… |
+| 2026-11-29 16:52:40 | [apex-ballistics-cfd](https://crates.io/crates/apex-ballistics-cfd) | 0.1.0 | 0 | 80-station compressible axisymmetric reduced-order flow solver and pure-Rust mu… |
+| 2026-11-29 16:52:59 | [cli4rs](https://crates.io/crates/cli4rs) | 0.1.0 | 0 | Rust CLI commands with a simple macro, on top of clap |
+| 2026-11-29 16:58:26 | [motabhai](https://crates.io/crates/motabhai) | 0.1.0 | 0 | A static CMS in the spirit of Lektor: build engine, dev server and admin UI in… |
+| 2026-11-29 16:59:08 | [xpeek](https://crates.io/crates/xpeek) | 0.1.0 | 0 | Inspect, check, slice and diff ML checkpoints and datasets without Python |
+| 2026-11-29 17:00:43 | [regen-core](https://crates.io/crates/regen-core) | 2.0.0 | 0 | Exact byte identities and borrowed artifact contracts for ReGen |
+| 2026-11-29 17:00:46 | [regen-vendor-granit-parser](https://crates.io/crates/regen-vendor-granit-parser) | 2.0.0-regen.2 | 0 | ReGen EOF-corrected fork of the granit-parser YAML parser |
+| 2026-11-29 17:00:48 | [regen-vendor-markup5ever](https://crates.io/crates/regen-vendor-markup5ever) | 0.40.0-regen.1 | 0 | ReGen source-observed fork of markup5ever shared HTML parser interfaces |
+| 2026-11-29 17:00:51 | [regen-vendor-html5ever](https://crates.io/crates/regen-vendor-html5ever) | 0.40.1-regen.1 | 0 | ReGen source-observed fork of the html5ever HTML5 parser |
+| 2026-11-29 17:00:53 | [regen-vendor-pest](https://crates.io/crates/regen-vendor-pest) | 2.9.4-regen.1 | 0 | ReGen bounded source-observed fork of the pest parser |
+| 2026-11-29 17:06:02 | [kxed-utils](https://crates.io/crates/kxed-utils) | 0.0.3-alpha | 0 | Zero-runtime-dependency pure algorithms, codecs, cryptography, time bucketing,… |
+| 2026-11-29 17:06:23 | [ironflowx-codegen](https://crates.io/crates/ironflowx-codegen) | 0.4.0 | 0 | Generates a command line from the Ironflow X proto, at build time. |
+| 2026-11-29 17:06:27 | [ironflowx-doors](https://crates.io/crates/ironflowx-doors) | 0.4.0 | 0 | The doors an Ironflow X engine is called through, HTTP first. |
+| 2026-11-29 17:06:27 | [ironflowx-execution](https://crates.io/crates/ironflowx-execution) | 0.4.0 | 0 | Ironflow X execution rules: functions, runs, claims and steps. |
+| 2026-11-29 17:07:07 | [canonic-mcp-kit](https://crates.io/crates/canonic-mcp-kit) | 0.29.0 | 0 | Model Context Protocol server sessions, tool catalogs and a bounded stdio driver |
+| 2026-11-29 17:07:14 | [rustiphy-core](https://crates.io/crates/rustiphy-core) | 0.1.0 | 0 | AST extraction, deterministic code graph and community detection |
+| 2026-11-29 17:07:17 | [rustiphy-compact](https://crates.io/crates/rustiphy-compact) | 0.1.0 | 0 | Token-budgeted context for LLMs: compact DSL, graph slicer, AST skeletons |
+| 2026-11-29 17:07:19 | [rustiphy-llm](https://crates.io/crates/rustiphy-llm) | 0.1.0 | 0 | Local LLM summaries for rustiphy graphs, cached by content hash |
+| 2026-11-29 17:07:21 | [rustiphy](https://crates.io/crates/rustiphy) | 0.1.0 | 0 | Token-efficient code graph for AI agents: index, watch and serve a repository o… |
+| 2026-11-29 17:09:31 | [regen-vendor-pest-meta](https://crates.io/crates/regen-vendor-pest-meta) | 2.9.4-regen.1 | 0 | ReGen dependency-bound fork of the pest meta language parser |
+| 2026-11-29 17:10:58 | [apex-ballistics-exterior](https://crates.io/crates/apex-ballistics-exterior) | 0.1.0 | 0 | 3DOF, 4DOF Modified Point Mass, Non-Rolling 6DOF, and Full Rolling Asymmetric Q… |
+| 2026-11-29 17:11:09 | [apex-ballistics-infer](https://crates.io/crates/apex-ballistics-infer) | 0.1.0 | 0 | Single-pass DualVec AD trajectory sensitivities, 5-parameter multi-session Baye… |
+| 2026-11-29 17:17:34 | [crawlora-boardgamegeek](https://crates.io/crates/crawlora-boardgamegeek) | 0.2.0 | 0 | Typed Rust client for Crawlora's hosted BoardGameGeek API. Requires a Crawlora… |
+| 2026-11-29 17:18:18 | [hexga_animation](https://crates.io/crates/hexga_animation) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 17:18:20 | [hexga_vm](https://crates.io/crates/hexga_vm) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 17:19:32 | [regen-vendor-pest-generator](https://crates.io/crates/regen-vendor-pest-generator) | 2.9.4-regen.1 | 0 | ReGen bounded parser code generator for the matching pest fork |
+| 2026-11-29 17:19:38 | [pxray](https://crates.io/crates/pxray) | 0.3.1 | 0 | A lightweight CLI tool to scan your Python projects! |
 
 ## Data source
 

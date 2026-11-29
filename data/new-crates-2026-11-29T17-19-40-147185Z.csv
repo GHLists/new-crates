@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T16:22:44.31781Z,hope-encoder,0.1.0,0,0,https://github.com/MnO2/hope,HOPE: High-speed Order-Preserving Encoder — dictionary compression for string keys that keeps their sort order
+2026-11-29T16:23:54.04156Z,windowed-cuckoo-filter,0.1.1,0,0,https://github.com/MnO2/windowed-cuckoo-filters,"Windowed cuckoo filter: a compact approximate-membership filter with deletions, arbitrary table sizes and about 1.06*(k+2) bits per key (Schmitz, Zentgraf, Rahmann; ALENEX 2026)"
+2026-11-29T16:24:57.206507Z,blown-queue,1.0.0,0,0,https://github.com/gbrdead/blown_queue/tree/master/rust,A mostly non-blocking MPMC queue
+2026-11-29T16:31:47.257566Z,kat0-pipeline-store,0.5.0,0,0,https://github.com/luapenguin/kat0-pipeline,"Local content-addressed artifact store (CAS) with SHA-256 verification, atomic staging, quotas, and TTL pruning for kat0-pipeline"
+2026-11-29T16:32:46.808201Z,korea-egroup-mcp,0.1.0,0,0,https://github.com/kyu7002/korea-egroup-mcp,"Independent Rust CLI and read-only stdio MCP server for the Korea Fair Trade Commission (KFTC) Enterprise Group Portal OpenAPI (15 services, 16 operations) and DART corporate registration joins"
+2026-11-29T16:33:57.279745Z,rtci-host,0.1.0,0,0,https://github.com/Brainwires/rtci-host,"The host I/O around the sans-I/O rtci WebRTC engine: sockets, timers, STUN/TURN clients, ICE-TCP, mDNS and media, behind a permission gate and a socket factory"
+2026-11-29T16:38:53.587756Z,agent-taint,0.1.0,0,0,https://github.com/darkobas2/agent-taint,Session taint-tracking runtime guard for AI coding agents — blocks credential reads and network egress after untrusted content enters context
+2026-11-29T16:43:27.484874Z,gossamer-browser,0.2.1,0,0,https://github.com/opticsWolf/gossamer,One-shot browser_oxide sidecar for gossamer browser rendering
+2026-11-29T16:45:48.803074Z,apex-ballistics-units,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"Strict SI unit conversions, 3D vectors, quaternions, forward-mode DualVec AD, PCHIP splines, and Tsit5/DOPRI5 ODE integrators for APEX Ballistics."
+2026-11-29T16:45:50.814604Z,apex-ballistics-aero,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"BRL G1/G7 drag tables, ARBRL-TR-02293 McDrag, Reynolds skin-friction scaling, L1-cached FastAeroTable, and embedded multi-fidelity Gray-Box PINN aerodynamics."
+2026-11-29T16:45:51.388946Z,apex-ballistics-env,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"CIPM-2007 moist air thermodynamics, Cramer humid speed of sound, optical mirage, 3D/terrain ABL wind fields, and WGS-84 Coriolis/curved-Earth geodesy."
+2026-11-29T16:45:51.787551Z,apex-ballistics-internal,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"Lumped-parameter thermodynamic internal ballistics, 12-element tapered Euler-Bernoulli barrel FEM, transitional muzzle plume, and powder-lot calibration."
+2026-11-29T16:45:52.070803Z,apex-ballistics-terminal,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,Poncelet/Kneubuehl 10% ballistic gelatin penetration/cavitation and civilian AR500 steel target impact evaluation.
+2026-11-29T16:46:43.655186Z,rgpot-pair,3.8.0,0,0,https://github.com/OmniPotentRPC/rgpot,Inlinable unshifted cluster pair kernels for rgpot
+2026-11-29T16:46:53.353608Z,motabhai-core,0.1.0,0,0,https://github.com/gamesbrainiac/motabhai,"Config, models, content database and query API of the motabhai static CMS"
+2026-11-29T16:46:55.064513Z,motabhai-deploy,0.1.0,0,0,https://github.com/gamesbrainiac/motabhai,"Deploy targets (GitHub Pages, rsync, S3) of the motabhai static CMS"
+2026-11-29T16:46:55.40373Z,motabhai-render,0.1.0,0,0,https://github.com/gamesbrainiac/motabhai,"Templates, Markdown and template objects of the motabhai static CMS"
+2026-11-29T16:46:56.173732Z,motabhai-build,0.1.0,0,0,https://github.com/gamesbrainiac/motabhai,Incremental builds and the asset pipeline of the motabhai static CMS
+2026-11-29T16:46:57.703252Z,motabhai-server,0.1.0,0,0,https://github.com/gamesbrainiac/motabhai,"Dev server, live reload and admin UI of the motabhai static CMS"
+2026-11-29T16:48:25.844192Z,imf-parser,0.1.0,0,0,https://github.com/Viicos/imf-parser,"An Internet Message Format parser, as per RFC 5322."
+2026-11-29T16:48:38.618727Z,microclaw,0.0.1,0,0,https://github.com/microclaw/microclaw,Embeddable Rust agent engine (name reserved; use microclaw-sdk until MicroClaw 1.0)
+2026-11-29T16:52:40.028183Z,apex-ballistics-cfd,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,80-station compressible axisymmetric reduced-order flow solver and pure-Rust multi-threaded AdamW multi-fidelity PINN trainer.
+2026-11-29T16:52:59.773737Z,cli4rs,0.1.0,0,0,https://github.com/ecanuto/cli4rs,"Rust CLI commands with a simple macro, on top of clap"
+2026-11-29T16:58:26.090739Z,motabhai,0.1.0,0,0,https://github.com/gamesbrainiac/motabhai,"A static CMS in the spirit of Lektor: build engine, dev server and admin UI in one binary"
+2026-11-29T16:59:08.890083Z,xpeek,0.1.0,0,0,https://github.com/samehaisaa/xpeek,"Inspect, check, slice and diff ML checkpoints and datasets without Python"
+2026-11-29T17:00:43.549562Z,regen-core,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Exact byte identities and borrowed artifact contracts for ReGen
+2026-11-29T17:00:46.351181Z,regen-vendor-granit-parser,2.0.0-regen.2,0,0,https://github.com/CritX-AI/ReGen,ReGen EOF-corrected fork of the granit-parser YAML parser
+2026-11-29T17:00:48.566817Z,regen-vendor-markup5ever,0.40.0-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen source-observed fork of markup5ever shared HTML parser interfaces
+2026-11-29T17:00:51.297312Z,regen-vendor-html5ever,0.40.1-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen source-observed fork of the html5ever HTML5 parser
+2026-11-29T17:00:53.986143Z,regen-vendor-pest,2.9.4-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen bounded source-observed fork of the pest parser
+2026-11-29T17:06:02.31268Z,kxed-utils,0.0.3-alpha,0,0,https://github.com/StringKe/kxed,"Zero-runtime-dependency pure algorithms, codecs, cryptography, time bucketing, and text utilities for kxed"
+2026-11-29T17:06:23.655726Z,ironflowx-codegen,0.4.0,0,0,https://github.com/ironflowx/foundation,"Generates a command line from the Ironflow X proto, at build time."
+2026-11-29T17:06:27.03378Z,ironflowx-doors,0.4.0,0,0,https://github.com/ironflowx/foundation,"The doors an Ironflow X engine is called through, HTTP first."
+2026-11-29T17:06:27.451981Z,ironflowx-execution,0.4.0,0,0,https://github.com/ironflowx/foundation,"Ironflow X execution rules: functions, runs, claims and steps."
+2026-11-29T17:07:07.287488Z,canonic-mcp-kit,0.29.0,0,0,https://github.com/canonic2/canonic,"Model Context Protocol server sessions, tool catalogs and a bounded stdio driver"
+2026-11-29T17:07:14.724183Z,rustiphy-core,0.1.0,0,0,https://github.com/truekiwwy/rustify,"AST extraction, deterministic code graph and community detection"
+2026-11-29T17:07:17.062086Z,rustiphy-compact,0.1.0,0,0,https://github.com/truekiwwy/rustify,"Token-budgeted context for LLMs: compact DSL, graph slicer, AST skeletons"
+2026-11-29T17:07:19.2517Z,rustiphy-llm,0.1.0,0,0,https://github.com/truekiwwy/rustify,"Local LLM summaries for rustiphy graphs, cached by content hash"
+2026-11-29T17:07:21.554884Z,rustiphy,0.1.0,0,0,https://github.com/truekiwwy/rustify,"Token-efficient code graph for AI agents: index, watch and serve a repository over MCP"
+2026-11-29T17:09:31.533992Z,regen-vendor-pest-meta,2.9.4-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen dependency-bound fork of the pest meta language parser
+2026-11-29T17:10:58.633291Z,apex-ballistics-exterior,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"3DOF, 4DOF Modified Point Mass, Non-Rolling 6DOF, and Full Rolling Asymmetric Quaternion 6DOF exterior ballistics solvers with 2D zeroing and field tools."
+2026-11-29T17:11:09.522147Z,apex-ballistics-infer,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"Single-pass DualVec AD trajectory sensitivities, 5-parameter multi-session Bayesian MAP truing, Doppler Cd(M) extraction, online RBF GP learner, and 12D Halton QMC WEZ."
+2026-11-29T17:17:34.692152Z,crawlora-boardgamegeek,0.2.0,0,0,https://github.com/Crawlora-org/crawlora-boardgamegeek,Typed Rust client for Crawlora's hosted BoardGameGeek API. Requires a Crawlora API key.
+2026-11-29T17:18:18.129699Z,hexga_animation,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T17:18:20.850895Z,hexga_vm,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T17:19:32.050599Z,regen-vendor-pest-generator,2.9.4-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen bounded parser code generator for the matching pest fork
+2026-11-29T17:19:38.416002Z,pxray,0.3.1,0,0,https://github.com/alessioparolini2011/pxray,A lightweight CLI tool to scan your Python projects!
