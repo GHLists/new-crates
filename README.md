@@ -8,90 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 19:20 UTC
+## Latest list — 2026-11-29 20:19 UTC
 
-New crates published between 2026-11-29 18:21 UTC and 2026-11-29 19:20 UTC.
+New crates published between 2026-11-29 19:20 UTC and 2026-11-29 20:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-29T19-20-46-162148Z.csv)
+[Full CSV](data/new-crates-2026-11-29T20-19-14-16137Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 18:21:43 | [compatifont-intos-cf](https://crates.io/crates/compatifont-intos-cf) | 0.1.0 | 0 | Intos CF, the open font that tracks the layout of Aptos, compiled into the prog… |
-| 2026-11-29 18:23:09 | [gitedit](https://crates.io/crates/gitedit) | 0.1.1 | 0 | Lightweight TUI Git commit editor |
-| 2026-11-29 18:25:09 | [laravel-rust-macro-support](https://crates.io/crates/laravel-rust-macro-support) | 0.1.0 | 0 | Internal crate of Laravel for Rust: the syntax checks its procedural macro crat… |
-| 2026-11-29 18:25:12 | [laravel-rust-database-macros](https://crates.io/crates/laravel-rust-database-macros) | 0.1.0 | 0 | Laravel for Rust's procedural macros for queries, migrations and seeders, re-ex… |
-| 2026-11-29 18:25:14 | [laravel-rust-http-macros](https://crates.io/crates/laravel-rust-http-macros) | 0.1.0 | 0 | Laravel for Rust's procedural macros for requests, authentication and routing,… |
-| 2026-11-29 18:25:17 | [laravel-rust-macros](https://crates.io/crates/laravel-rust-macros) | 0.1.0 | 0 | Laravel for Rust's procedural macros for the container, configuration, the cons… |
-| 2026-11-29 18:25:19 | [laravel-rust-model-macros](https://crates.io/crates/laravel-rust-model-macros) | 0.1.0 | 0 | Laravel for Rust's procedural macros for models, re-exported by `laravel-rust` |
-| 2026-11-29 18:25:28 | [celestial-solver](https://crates.io/crates/celestial-solver) | 0.2.0 | 0 | Astronomical Plate Solving |
-| 2026-11-29 18:25:59 | [xtask2](https://crates.io/crates/xtask2) | 1.0.0 | 0 | A lightweight helper library for building xtask scripts. |
-| 2026-11-29 18:29:31 | [regen-dev](https://crates.io/crates/regen-dev) | 2.0.0 | 0 | Explicit-inventory read-only view and native watch for ReGen |
-| 2026-11-29 18:29:46 | [saddle-standard](https://crates.io/crates/saddle-standard) | 0.0.1 | 0 | Builds, componentizes and precompiles the shipped standard WASI tools and embed… |
-| 2026-11-29 18:30:35 | [laravel-rust-queue-macros](https://crates.io/crates/laravel-rust-queue-macros) | 0.1.0 | 0 | Laravel for Rust's procedural macros for jobs, events, notifications and workfl… |
-| 2026-11-29 18:30:45 | [musical-key](https://crates.io/crates/musical-key) | 0.1.0 | 0 | The 24 musical keys in standard, Camelot and Open Key notation, and key detecti… |
-| 2026-11-29 18:30:58 | [talaan-ldap](https://crates.io/crates/talaan-ldap) | 0.3.0 | 0 | LDAPv3 protocol adapter for Talaan |
-| 2026-11-29 18:31:52 | [compatifont-intos-display-cf](https://crates.io/crates/compatifont-intos-display-cf) | 0.1.0 | 0 | Intos Display CF, the open font that tracks the layout of Aptos Display, compil… |
-| 2026-11-29 18:35:49 | [dsd-dst](https://crates.io/crates/dsd-dst) | 0.1.0 | 0 | Decoder for DST (Direct Stream Transfer), the lossless compression of 1-bit DSD… |
-| 2026-11-29 18:37:43 | [dsd-file](https://crates.io/crates/dsd-file) | 0.1.0 | 0 | Streaming reader for DSD audio files (DSF and DSDIFF, plain or DST-compressed)… |
-| 2026-11-29 18:37:52 | [rustytop](https://crates.io/crates/rustytop) | 0.2.1 | 0 | A tiny terminal resource monitor for Linux servers: one static binary, graphs,… |
-| 2026-11-29 18:39:32 | [regen-vendor-tera](https://crates.io/crates/regen-vendor-tera) | 1.20.1-regen.2 | 0 | ReGen bounded source-observed fork of the Tera template engine |
-| 2026-11-29 18:39:37 | [pqkeep-aes](https://crates.io/crates/pqkeep-aes) | 0.9.2 | 0 | Fork of `aes` 0.9.2 (RustCrypto/block-ciphers) with PQKeep memory-hardening pat… |
-| 2026-11-29 18:39:40 | [pqkeep-base64ct](https://crates.io/crates/pqkeep-base64ct) | 1.8.3 | 0 | Fork of `base64ct` 1.8.3 (RustCrypto/formats) with PQKeep memory-hardening patc… |
-| 2026-11-29 18:39:47 | [saddle-loader](https://crates.io/crates/saddle-loader) | 0.0.1 | 0 | Loads a WASI component under a declared scope set: bounded delegation, a checke… |
-| 2026-11-29 18:39:49 | [pqkeep-blake2](https://crates.io/crates/pqkeep-blake2) | 0.11.0 | 0 | Fork of `blake2` 0.11.0 (RustCrypto/hashes) with PQKeep memory-hardening patche… |
-| 2026-11-29 18:39:55 | [pqkeep-argon2](https://crates.io/crates/pqkeep-argon2) | 0.6.0 | 0 | Fork of `argon2` 0.6.0 (RustCrypto/password-hashes) with PQKeep memory-hardenin… |
-| 2026-11-29 18:39:59 | [pqkeep-hmac](https://crates.io/crates/pqkeep-hmac) | 0.13.0 | 0 | Fork of `hmac` 0.13.0 (RustCrypto/MACs) with PQKeep memory-hardening patches; a… |
-| 2026-11-29 18:40:36 | [laravel-rust-validation-macros](https://crates.io/crates/laravel-rust-validation-macros) | 0.1.0 | 0 | Laravel for Rust's `Validate` derive, re-exported by `laravel-rust` |
-| 2026-11-29 18:40:49 | [konto-core](https://crates.io/crates/konto-core) | 0.1.0 | 0 | The vocabulary every konto crate shares: identifiers, periods, German money, re… |
-| 2026-11-29 18:40:52 | [konto-bill](https://crates.io/crates/konto-bill) | 0.1.0 | 0 | konto's bill that proves itself: composition from rated charges, sealing, recom… |
-| 2026-11-29 18:40:54 | [konto-render](https://crates.io/crates/konto-render) | 0.1.0 | 0 | konto's sealed bill as XRechnung (CII, UBL), as an accessible PDF/A-3 with the… |
-| 2026-11-29 18:40:56 | [konto](https://crates.io/crates/konto) | 0.1.0 | 0 | Check, render and compare konto bills from the command line: recompute to the c… |
-| 2026-11-29 18:41:49 | [compatifont-noto-symbols-cf](https://crates.io/crates/compatifont-noto-symbols-cf) | 0.1.0 | 0 | Noto Symbols CF, the open font for the symbols of Symbol, Wingdings, Wingdings… |
-| 2026-11-29 18:43:26 | [talaan-api](https://crates.io/crates/talaan-api) | 0.3.0 | 0 | Talaan HTTP API: entry history, change feed, time-travel search |
-| 2026-11-29 18:45:24 | [trug-include](https://crates.io/crates/trug-include) | 0.2.0 | 0 | Compile files that trug build modules include into an app, from its build scrip… |
-| 2026-11-29 18:47:02 | [svipall-journal](https://crates.io/crates/svipall-journal) | 2.7.0 | 0 | The local journal of every call svipall served: who asked, every attempt, where… |
-| 2026-11-29 18:49:32 | [regen-render](https://crates.io/crates/regen-render) | 2.0.0 | 0 | Bounded source-observed document rendering through ReGen operation providers |
-| 2026-11-29 18:49:51 | [saddle-cli](https://crates.io/crates/saddle-cli) | 0.0.1 | 0 | Coding-agent harness whose plugins run under declared scopes |
-| 2026-11-29 18:50:05 | [pqkeep-hkdf](https://crates.io/crates/pqkeep-hkdf) | 0.13.0 | 0 | Fork of `hkdf` 0.13.0 (RustCrypto/KDFs/) with PQKeep memory-hardening patches;… |
-| 2026-11-29 18:50:36 | [laravel-rust-core](https://crates.io/crates/laravel-rust-core) | 0.1.0 | 0 | Internal crate of Laravel for Rust: errors, the context, the service container,… |
-| 2026-11-29 18:51:17 | [konto-collect](https://crates.io/crates/konto-collect) | 0.1.0 | 0 | konto's collections: sector dunning law evaluated as data, a suspension only by… |
-| 2026-11-29 18:51:18 | [konto-ledger](https://crates.io/crates/konto-ledger) | 0.1.0 | 0 | konto's ledger on doubleentry: bills become open items per contract, payments a… |
-| 2026-11-29 18:51:37 | [compatifont-sindar-cf](https://crates.io/crates/compatifont-sindar-cf) | 0.1.0 | 0 | Sindar CF, the open font that tracks the layout of Segoe UI, compiled into the… |
-| 2026-11-29 18:52:05 | [memory_guard_macros](https://crates.io/crates/memory_guard_macros) | 1.5.0 | 0 | Compile-time memory safety and layout validation procedural macros for MemoryGu… |
-| 2026-11-29 18:53:43 | [memory_guard](https://crates.io/crates/memory_guard) | 1.5.0 | 0 | Defense-in-depth runtime memory obfuscation with AEAD-encrypted containers |
-| 2026-11-29 18:53:52 | [kat0-pipeline-daemon](https://crates.io/crates/kat0-pipeline-daemon) | 0.7.0 | 0 | Opt-in cron scheduler and signed webhook ingestion daemon for kat0-pipeline |
-| 2026-11-29 18:54:11 | [plugmatica-protocol](https://crates.io/crates/plugmatica-protocol) | 0.1.0 | 0 | Public Plugmatica backend plugin protocol types and contracts. |
-| 2026-11-29 18:54:11 | [plugmatica-sdk-macros](https://crates.io/crates/plugmatica-sdk-macros) | 0.1.0 | 0 | Procedural macros for the Plugmatica backend plugin SDK. |
-| 2026-11-29 18:54:12 | [plugmatica-sdk](https://crates.io/crates/plugmatica-sdk) | 0.1.0 | 0 | SDK for building Plugmatica backend plugins. |
-| 2026-11-29 18:54:13 | [plugmatica-testing](https://crates.io/crates/plugmatica-testing) | 0.1.0 | 0 | Testing helpers and fixtures for Plugmatica backend plugins. |
-| 2026-11-29 18:55:56 | [talaan-scim](https://crates.io/crates/talaan-scim) | 0.3.0 | 0 | SCIM 2.0 (RFC 7643/7644) adapter for Talaan |
-| 2026-11-29 18:56:44 | [talaan-replica](https://crates.io/crates/talaan-replica) | 0.3.0 | 0 | Read replicas for Talaan: follow a primary's change log over HTTP |
-| 2026-11-29 18:58:57 | [nap-rs](https://crates.io/crates/nap-rs) | 0.1.0 | 0 | Personal automation for macOS and Linux, driven by rules in a TOML file. |
-| 2026-11-29 18:59:31 | [regen-state](https://crates.io/crates/regen-state) | 2.0.0 | 0 | Pure byte-bound native and WebAssembly state models |
-| 2026-11-29 19:00:17 | [pqkeep-hyper](https://crates.io/crates/pqkeep-hyper) | 1.12.0 | 0 | Fork of `hyper` 1.12.0 (hyperium/hyper) with PQKeep memory-hardening patches; a… |
-| 2026-11-29 19:00:35 | [laravel-rust-client](https://crates.io/crates/laravel-rust-client) | 0.1.0 | 0 | Internal crate of Laravel for Rust: the HTTP client. Depend on `laravel-rust` i… |
-| 2026-11-29 19:00:52 | [kontod](https://crates.io/crates/kontod) | 0.1.0 | 0 | konto as an HTTP service: bills and their documents, delivery, the ledger, coll… |
-| 2026-11-29 19:01:50 | [compatifont-tinos-cf](https://crates.io/crates/compatifont-tinos-cf) | 0.1.0 | 0 | Tinos CF, the open font with the layout of Times New Roman, compiled into the p… |
-| 2026-11-29 19:04:51 | [plugmatica-describe](https://crates.io/crates/plugmatica-describe) | 0.1.0 | 0 | Public Plugmatica backend WASM descriptor generator and schema-upgrade validato… |
-| 2026-11-29 19:05:14 | [snaptty](https://crates.io/crates/snaptty) | 0.1.0 | 0 | Create styled PNG and SVG screenshots from CLI commands or piped stdin |
-| 2026-11-29 19:05:44 | [pdfsift](https://crates.io/crates/pdfsift) | 0.1.0 | 0 | PDF to structured Markdown for LLM agents. Heuristics only: no AI model, no net… |
-| 2026-11-29 19:08:03 | [talaan](https://crates.io/crates/talaan) | 0.3.2 | 0 | Talaan: a lightweight LDAPv3 directory with a full change history |
-| 2026-11-29 19:08:03 | [gearvr-controller](https://crates.io/crates/gearvr-controller) | 0.1.1 | 0 | Read the Samsung Gear VR Controller (ET-YO324) over Bluetooth LE: packet decodi… |
-| 2026-11-29 19:09:32 | [regen-host](https://crates.io/crates/regen-host) | 2.0.0 | 0 | Bounded native current-state transactions and explicit authentication observati… |
-| 2026-11-29 19:09:47 | [deslopfy](https://crates.io/crates/deslopfy) | 0.2.0 | 0 | Deterministic linter for the AI slop and bug-prone choices that rustc and clipp… |
-| 2026-11-29 19:10:27 | [pqkeep-hyper-util](https://crates.io/crates/pqkeep-hyper-util) | 0.1.21 | 0 | Fork of `hyper-util` 0.1.21 (hyperium/hyper-util) with PQKeep memory-hardening… |
-| 2026-11-29 19:10:36 | [laravel-rust-console](https://crates.io/crates/laravel-rust-console) | 0.1.0 | 0 | Internal crate of Laravel for Rust: the console: commands, output, prompts, and… |
-| 2026-11-29 19:11:48 | [compatifont-fonts](https://crates.io/crates/compatifont-fonts) | 0.1.0 | 0 | The open fonts of Compatifont, each behind its own feature, with their descript… |
-| 2026-11-29 19:17:35 | [weaveui-macros](https://crates.io/crates/weaveui-macros) | 0.0.1 | 0 | Proc-macro for weaveui: XML views bound to a ViewModel |
-| 2026-11-29 19:17:55 | [weaveui](https://crates.io/crates/weaveui) | 0.0.1 | 0 | A pure-Rust retained-widget GUI toolkit with XML views, CPU rendering, and dama… |
-| 2026-11-29 19:18:24 | [chelys-core](https://crates.io/crates/chelys-core) | 0.0.1 | 0 | What chelys's encoders share: the bit writer, the CRC-16, the PCM samples they… |
-| 2026-11-29 19:18:26 | [chelys-aac](https://crates.io/crates/chelys-aac) | 0.0.1 | 0 | An AAC-LC encoder implemented from ISO/IEC 13818-7 and 14496-3. |
-| 2026-11-29 19:18:27 | [chelys-mp3](https://crates.io/crates/chelys-mp3) | 0.0.1 | 0 | An MP3 encoder implemented from ISO/IEC 11172-3 and 13818-3. |
-| 2026-11-29 19:18:27 | [chelys-vorbis](https://crates.io/crates/chelys-vorbis) | 0.0.1 | 0 | A Vorbis I encoder implemented from the Vorbis I specification. |
-| 2026-11-29 19:18:28 | [chelys-mp4](https://crates.io/crates/chelys-mp4) | 0.0.1 | 0 | Writes MP4 files of chelys's AAC-LC streams, and of FLAC, Opus, AAC-LC and ALAC… |
-| 2026-11-29 19:19:32 | [regen-cli](https://crates.io/crates/regen-cli) | 2.0.0 | 0 | Document transformation engine with byte-bound native outputs and traces |
-| 2026-11-29 19:20:32 | [pqkeep-keccak](https://crates.io/crates/pqkeep-keccak) | 0.2.2 | 0 | Fork of `keccak` 0.2.2 (RustCrypto/sponges) with PQKeep memory-hardening patche… |
-| 2026-11-29 19:20:36 | [laravel-rust-database](https://crates.io/crates/laravel-rust-database) | 0.1.0 | 0 | Internal crate of Laravel for Rust: database connections, the query builder, mo… |
+| 2026-11-29 19:21:51 | [compatifont-cli](https://crates.io/crates/compatifont-cli) | 0.1.0 | 0 | The compatifont command: validates descriptions, verifies them against font fil… |
+| 2026-11-29 19:30:36 | [laravel-rust-redis](https://crates.io/crates/laravel-rust-redis) | 0.1.0 | 0 | Internal crate of Laravel for Rust: named Redis connections, commands, pipeline… |
+| 2026-11-29 19:30:37 | [pqkeep-module-lattice](https://crates.io/crates/pqkeep-module-lattice) | 0.2.4 | 0 | Fork of `module-lattice` 0.2.4 (RustCrypto/KEMs) with PQKeep memory-hardening p… |
+| 2026-11-29 19:32:03 | [f-office-effects](https://crates.io/crates/f-office-effects) | 0.1.0 | 0 | Effect pictures for F-Office: the parts of a page that Word draws as one pictur… |
+| 2026-11-29 19:32:22 | [quintrit-server](https://crates.io/crates/quintrit-server) | 0.3.0 | 0 | HTTP server with an OpenAI-compatible API for the Quintrit inference runtime |
+| 2026-11-29 19:38:23 | [jaconv-rs](https://crates.io/crates/jaconv-rs) | 0.1.0 | 0 | Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hanka… |
+| 2026-11-29 19:39:46 | [sea-orm-sluggable](https://crates.io/crates/sea-orm-sluggable) | 0.1.0 | 0 | Unique, transliterated slugs for SeaORM entities |
+| 2026-11-29 19:40:36 | [laravel-rust-cache](https://crates.io/crates/laravel-rust-cache) | 0.1.0 | 0 | Internal crate of Laravel for Rust: the cache, atomic locks, and rate limiting.… |
+| 2026-11-29 19:40:42 | [pqkeep-platform](https://crates.io/crates/pqkeep-platform) | 0.1.0 | 0 | Narrow synchronous platform adapters for PQKeep |
+| 2026-11-29 19:41:19 | [blindkey-core](https://crates.io/crates/blindkey-core) | 0.1.0 | 0 | Encrypted API key vault and blind HTTP proxy so AI agents can use APIs without… |
+| 2026-11-29 19:41:38 | [blindkey-mcp](https://crates.io/crates/blindkey-mcp) | 0.1.1 | 0 | Fast stdio MCP server and CLI for BlindKey Vault |
+| 2026-11-29 19:41:40 | [f-office-hyphenate](https://crates.io/crates/f-office-hyphenate) | 0.1.0 | 0 | Hyphenation points of words: Liang's patterns and lists of words with their poi… |
+| 2026-11-29 19:42:14 | [intrusive-linked-list](https://crates.io/crates/intrusive-linked-list) | 0.1.0 | 0 | An allocation-free intrusive doubly linked list for no_std Rust |
+| 2026-11-29 19:44:16 | [chelys-ogg](https://crates.io/crates/chelys-ogg) | 0.0.1 | 0 | Writes chelys's Vorbis streams in Ogg, from RFC 3533 and the Vorbis I specifica… |
+| 2026-11-29 19:44:22 | [chelys](https://crates.io/crates/chelys) | 0.0.1 | 0 | Audio encoders implemented from their specifications. |
+| 2026-11-29 19:45:54 | [bombus](https://crates.io/crates/bombus) | 1.1.0 | 0 | Bombus is an operator for the official xelis CPU miner |
+| 2026-11-29 19:47:58 | [enc-fixed](https://crates.io/crates/enc-fixed) | 0.1.0 | 0 | Checked fixed-width primitive reads/writes over raw buffers: both byte orders,… |
+| 2026-11-29 19:48:33 | [enc-sbe](https://crates.io/crates/enc-sbe) | 0.1.0 | 0 | FIX SBE frame vocabulary (header, groups, varData) over the checked primitive l… |
+| 2026-11-29 19:49:43 | [gadk-firestore](https://crates.io/crates/gadk-firestore) | 0.5.32 | 0 | Google Cloud Firestore REST client shared by gadk's Firestore backends |
+| 2026-11-29 19:49:49 | [gadk-session-firestore](https://crates.io/crates/gadk-session-firestore) | 0.5.32 | 0 | Google Cloud Firestore session service for gadk |
+| 2026-11-29 19:49:53 | [kat0-pipeline-hub](https://crates.io/crates/kat0-pipeline-hub) | 0.8.0 | 0 | Opt-in distributed control plane, artifact/secret broker, and NDJSON v3 aggrega… |
+| 2026-11-29 19:50:01 | [kat0-pipeline-agent](https://crates.io/crates/kat0-pipeline-agent) | 0.8.0 | 0 | Opt-in outbound-only distributed worker agent with TLS/mTLS and ephemeral works… |
+| 2026-11-29 19:50:37 | [laravel-rust-reverb](https://crates.io/crates/laravel-rust-reverb) | 0.1.0 | 0 | Internal crate of Laravel for Rust: the Reverb WebSocket server that `reverb:st… |
+| 2026-11-29 19:50:48 | [pqkeep-polyval](https://crates.io/crates/pqkeep-polyval) | 0.7.3 | 0 | Fork of `polyval` 0.7.3 (RustCrypto/universal-hashes) with PQKeep memory-harden… |
+| 2026-11-29 19:51:09 | [sea-orm-soft-delete](https://crates.io/crates/sea-orm-soft-delete) | 0.1.0 | 0 | Soft deletes for SeaORM: trash, restore, prune, and queries that skip trashed r… |
+| 2026-11-29 19:51:38 | [f-office-jpeg](https://crates.io/crates/f-office-jpeg) | 0.1.0 | 0 | A baseline JPEG encoder and a JPEG decoder with the integer DCT, for F-Office. |
+| 2026-11-29 19:53:45 | [flowpdf](https://crates.io/crates/flowpdf) | 1.1.7 | 0 | Dominican open-source report and PDF generation engine in Rust (made in the Dom… |
+| 2026-11-29 19:53:52 | [codezero](https://crates.io/crates/codezero) | 0.0.5 | 0 | A CLI setup wizard for running CodeZero locally |
+| 2026-11-29 19:54:25 | [scopeio](https://crates.io/crates/scopeio) | 0.1.0 | 0 | Fast, low-footprint reader for microscopy and whole-slide image formats (TIFF/O… |
+| 2026-11-29 19:56:29 | [unobtanium-language-tag](https://crates.io/crates/unobtanium-language-tag) | 1.0.0 | 0 | This crate is for working with BCP 47 / IETF Language Tags. The main focus righ… |
+| 2026-11-29 19:58:20 | [kirino-config](https://crates.io/crates/kirino-config) | 0.9.0 | 0 | Declarative service configuration for the Celestia family: one explicit file, a… |
+| 2026-11-29 20:00:18 | [withone-google-calendar](https://crates.io/crates/withone-google-calendar) | 0.1.0 | 0 | Typed google-calendar actions for the One SDK. |
+| 2026-11-29 20:00:20 | [withone-google-docs](https://crates.io/crates/withone-google-docs) | 0.1.0 | 0 | Typed google-docs actions for the One SDK. |
+| 2026-11-29 20:00:23 | [withone-google-drive](https://crates.io/crates/withone-google-drive) | 0.1.0 | 0 | Typed google-drive actions for the One SDK. |
+| 2026-11-29 20:00:25 | [withone-google-sheets](https://crates.io/crates/withone-google-sheets) | 0.1.0 | 0 | Typed google-sheets actions for the One SDK. |
+| 2026-11-29 20:00:27 | [withone-notion](https://crates.io/crates/withone-notion) | 0.1.0 | 0 | Typed notion actions for the One SDK. |
+| 2026-11-29 20:00:37 | [laravel-rust-http](https://crates.io/crates/laravel-rust-http) | 0.1.0 | 0 | Internal crate of Laravel for Rust: requests and responses, routing, validation… |
+| 2026-11-29 20:00:55 | [pqkeep-ghash](https://crates.io/crates/pqkeep-ghash) | 0.6.0 | 0 | Fork of `ghash` 0.6.0 (RustCrypto/universal-hashes) with PQKeep memory-hardenin… |
+| 2026-11-29 20:01:42 | [f-office-truetype](https://crates.io/crates/f-office-truetype) | 0.1.0 | 0 | A TrueType instruction interpreter for hinted glyph advances. |
+| 2026-11-29 20:09:22 | [kitchen-views](https://crates.io/crates/kitchen-views) | 0.0.9 | 0 | Views the neuro-kitchen apps share: the dock they live in, one clock they follo… |
+| 2026-11-29 20:10:37 | [laravel-rust-queue](https://crates.io/crates/laravel-rust-queue) | 0.1.0 | 0 | Internal crate of Laravel for Rust: jobs, the queue drivers, the worker, batche… |
+| 2026-11-29 20:11:06 | [pqkeep-aes-gcm](https://crates.io/crates/pqkeep-aes-gcm) | 0.11.1 | 0 | Fork of `aes-gcm` 0.11.1 (RustCrypto/AEADs) with PQKeep memory-hardening patche… |
+| 2026-11-29 20:11:44 | [f-office-units](https://crates.io/crates/f-office-units) | 0.1.0 | 0 | Integer lengths and unit conversions for F-Office. |
+| 2026-11-29 20:11:57 | [troll](https://crates.io/crates/troll) | 0.0.0 | 0 | Name reserved for troll, a port manager (CLI, MCP server, HTTP API and web page… |
+| 2026-11-29 20:12:03 | [qshelf](https://crates.io/crates/qshelf) | 0.0.0 | 0 | Name reserved by its author for an upcoming tool. This placeholder does nothing. |
+| 2026-11-29 20:12:07 | [task-orc](https://crates.io/crates/task-orc) | 0.0.0 | 0 | Name reserved by its author for an upcoming tool. This placeholder does nothing. |
+| 2026-11-29 20:12:10 | [headless-executioner](https://crates.io/crates/headless-executioner) | 0.0.0 | 0 | Name reserved by its author for an upcoming tool (binary: hexe). This placehold… |
+| 2026-11-29 20:13:20 | [tinytop](https://crates.io/crates/tinytop) | 0.0.0 | 0 | Name reserved by its author for an upcoming tool. This placeholder does nothing. |
+| 2026-11-29 20:14:28 | [manifatura-providers](https://crates.io/crates/manifatura-providers) | 0.4.0 | 0 | Model providers for manifatura: llama.cpp and other OpenAI-compatible servers,… |
+| 2026-11-29 20:14:33 | [manifatura-auth](https://crates.io/crates/manifatura-auth) | 0.4.0 | 0 | Signing in to model vendors for manifatura, such as OpenAI's Sign in with ChatG… |
+| 2026-11-29 20:14:34 | [manifatura-policy](https://crates.io/crates/manifatura-policy) | 0.4.0 | 0 | Approval policy for manifatura: allow, ask and deny rules for tools and shell c… |
+| 2026-11-29 20:14:34 | [manifatura-sandbox](https://crates.io/crates/manifatura-sandbox) | 0.4.0 | 0 | A sandboxed env for manifatura: commands run under macOS Seatbelt or Linux bubb… |
+| 2026-11-29 20:14:35 | [manifatura-snapshots](https://crates.io/crates/manifatura-snapshots) | 0.4.0 | 0 | Workspace snapshots for manifatura: the files as each turn found them, in a git… |
+| 2026-11-29 20:17:39 | [learnyoutla](https://crates.io/crates/learnyoutla) | 0.1.0 | 0 | Learn TLA+ one challenge at a time, in your terminal. Inspired by learnyounode. |
+| 2026-11-29 20:18:03 | [memdiver-image](https://crates.io/crates/memdiver-image) | 0.4.0 | 0 | Bounds-checked PE32 and PE32+ parsing over borrowed file or loaded-image bytes |
+| 2026-11-29 20:18:27 | [memdiver-local](https://crates.io/crates/memdiver-local) | 0.4.0 | 0 | In-process memory backends with direct, guarded and current-process reads |
+| 2026-11-29 20:19:09 | [manifatura-exec](https://crates.io/crates/manifatura-exec) | 0.4.0 | 0 | Commands that keep running for manifatura: exec_command and write_stdin, with b… |
 
 ## Data source
 

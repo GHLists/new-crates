@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T19:21:51.215521Z,compatifont-cli,0.1.0,0,0,https://github.com/osolmaz/compatifont,"The compatifont command: validates descriptions, verifies them against font files, compares two fonts item by item, and exports fontconfig aliases"
+2026-11-29T19:30:36.473011Z,laravel-rust-redis,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: named Redis connections, commands, pipelines, and pub/sub. Depend on `laravel-rust` instead"
+2026-11-29T19:30:37.797131Z,pqkeep-module-lattice,0.2.4,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `module-lattice` 0.2.4 (RustCrypto/KEMs) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T19:32:03.0664Z,f-office-effects,0.1.0,0,0,https://github.com/osolmaz/f-office,"Effect pictures for F-Office: the parts of a page that Word draws as one picture of pixels, such as the plot area of a 3-D chart."
+2026-11-29T19:32:22.6959Z,quintrit-server,0.3.0,0,0,https://github.com/velurex-labs/quintrit,HTTP server with an OpenAI-compatible API for the Quintrit inference runtime
+2026-11-29T19:38:23.443748Z,jaconv-rs,0.1.0,0,0,https://github.com/hy0x504/jaconv-rs,"Rust port of jaconv: Japanese kana / width converter (hiragana, katakana, hankaku, zenkaku, romaji)"
+2026-11-29T19:39:46.897532Z,sea-orm-sluggable,0.1.0,0,0,https://github.com/axvilab/sea-orm-sluggable,"Unique, transliterated slugs for SeaORM entities"
+2026-11-29T19:40:36.162815Z,laravel-rust-cache,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: the cache, atomic locks, and rate limiting. Depend on `laravel-rust` instead"
+2026-11-29T19:40:42.879692Z,pqkeep-platform,0.1.0,0,0,https://github.com/SpecterAoD/pqkeep,Narrow synchronous platform adapters for PQKeep
+2026-11-29T19:41:19.162307Z,blindkey-core,0.1.0,0,0,https://github.com/KotalaKishanReddy/blindkey,Encrypted API key vault and blind HTTP proxy so AI agents can use APIs without seeing keys
+2026-11-29T19:41:38.999221Z,blindkey-mcp,0.1.1,0,0,https://github.com/KotalaKishanReddy/blindkey,Fast stdio MCP server and CLI for BlindKey Vault
+2026-11-29T19:41:40.588089Z,f-office-hyphenate,0.1.0,0,0,https://github.com/osolmaz/f-office,Hyphenation points of words: Liang's patterns and lists of words with their points.
+2026-11-29T19:42:14.702962Z,intrusive-linked-list,0.1.0,0,0,https://github.com/tusmah/intrusive-linked-list,An allocation-free intrusive doubly linked list for no_std Rust
+2026-11-29T19:44:16.903403Z,chelys-ogg,0.0.1,0,0,https://github.com/StayBlue/chelys,"Writes chelys's Vorbis streams in Ogg, from RFC 3533 and the Vorbis I specification."
+2026-11-29T19:44:22.194787Z,chelys,0.0.1,0,0,https://github.com/StayBlue/chelys,Audio encoders implemented from their specifications.
+2026-11-29T19:45:54.268491Z,bombus,1.1.0,0,0,https://gitlab.com/LafCorentin/bombus,Bombus is an operator for the official xelis CPU miner
+2026-11-29T19:47:58.792571Z,enc-fixed,0.1.0,0,0,,"Checked fixed-width primitive reads/writes over raw buffers: both byte orders, hostile-buffer posture, no_std"
+2026-11-29T19:48:33.074409Z,enc-sbe,0.1.0,0,0,,"FIX SBE frame vocabulary (header, groups, varData) over the checked primitive layer; byte order explicit per call"
+2026-11-29T19:49:43.540843Z,gadk-firestore,0.5.32,0,0,https://github.com/sirhco/gadk-rust,Google Cloud Firestore REST client shared by gadk's Firestore backends
+2026-11-29T19:49:49.816658Z,gadk-session-firestore,0.5.32,0,0,https://github.com/sirhco/gadk-rust,Google Cloud Firestore session service for gadk
+2026-11-29T19:49:53.192725Z,kat0-pipeline-hub,0.8.0,0,0,https://github.com/luapenguin/kat0-pipeline,"Opt-in distributed control plane, artifact/secret broker, and NDJSON v3 aggregator for kat0-pipeline"
+2026-11-29T19:50:01.711417Z,kat0-pipeline-agent,0.8.0,0,0,https://github.com/luapenguin/kat0-pipeline,Opt-in outbound-only distributed worker agent with TLS/mTLS and ephemeral workspaces for kat0-pipeline
+2026-11-29T19:50:37.149998Z,laravel-rust-reverb,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: the Reverb WebSocket server that `reverb:start` runs. Depend on `laravel-rust` instead
+2026-11-29T19:50:48.694009Z,pqkeep-polyval,0.7.3,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `polyval` 0.7.3 (RustCrypto/universal-hashes) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T19:51:09.285791Z,sea-orm-soft-delete,0.1.0,0,0,https://github.com/axvilab/sea-orm-soft-delete,"Soft deletes for SeaORM: trash, restore, prune, and queries that skip trashed rows"
+2026-11-29T19:51:38.592549Z,f-office-jpeg,0.1.0,0,0,https://github.com/osolmaz/f-office,"A baseline JPEG encoder and a JPEG decoder with the integer DCT, for F-Office."
+2026-11-29T19:53:45.678068Z,flowpdf,1.1.7,0,0,https://github.com/CodePro47RD/FlowPDF,Dominican open-source report and PDF generation engine in Rust (made in the Dominican Republic)
+2026-11-29T19:53:52.666094Z,codezero,0.0.5,0,0,https://github.com/code0-tech/hydra,A CLI setup wizard for running CodeZero locally
+2026-11-29T19:54:25.796451Z,scopeio,0.1.0,0,0,https://github.com/evanalyzer/scopeio,"Fast, low-footprint reader for microscopy and whole-slide image formats (TIFF/OME-TIFF, OME-Zarr, CZI, ND2, LIF, VSI, SVS, NDPI, MRXS and more)"
+2026-11-29T19:56:29.046692Z,unobtanium-language-tag,1.0.0,0,0,https://codeberg.org/unobtanium/unobtanium-language-tag,This crate is for working with BCP 47 / IETF Language Tags. The main focus right now is parsing language tags and extracting the primary language as well as interoperability with libraries like `what…
+2026-11-29T19:58:20.972642Z,kirino-config,0.9.0,0,0,https://github.com/celestia-island/kirino,"Declarative service configuration for the Celestia family: one explicit file, age-encrypted values, fail-closed unknown keys, hot reload."
+2026-11-29T20:00:18.430393Z,withone-google-calendar,0.1.0,0,0,,Typed google-calendar actions for the One SDK.
+2026-11-29T20:00:20.289482Z,withone-google-docs,0.1.0,0,0,,Typed google-docs actions for the One SDK.
+2026-11-29T20:00:23.144956Z,withone-google-drive,0.1.0,0,0,,Typed google-drive actions for the One SDK.
+2026-11-29T20:00:25.615505Z,withone-google-sheets,0.1.0,0,0,,Typed google-sheets actions for the One SDK.
+2026-11-29T20:00:27.993375Z,withone-notion,0.1.0,0,0,,Typed notion actions for the One SDK.
+2026-11-29T20:00:37.264726Z,laravel-rust-http,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: requests and responses, routing, validation, sessions, views, authentication, and file storage. Depend on `laravel-rust` instead"
+2026-11-29T20:00:55.504017Z,pqkeep-ghash,0.6.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `ghash` 0.6.0 (RustCrypto/universal-hashes) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T20:01:42.193529Z,f-office-truetype,0.1.0,0,0,https://github.com/osolmaz/f-office,A TrueType instruction interpreter for hinted glyph advances.
+2026-11-29T20:09:22.560707Z,kitchen-views,0.0.9,0,0,https://github.com/neuro-kitchen/kitchen,"Views the neuro-kitchen apps share: the dock they live in, one clock they follow, clocks aligned by sync pulses, video with keypoints over it"
+2026-11-29T20:10:37.513627Z,laravel-rust-queue,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: jobs, the queue drivers, the worker, batches, and chains. Depend on `laravel-rust` instead"
+2026-11-29T20:11:06.887408Z,pqkeep-aes-gcm,0.11.1,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `aes-gcm` 0.11.1 (RustCrypto/AEADs) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T20:11:44.36188Z,f-office-units,0.1.0,0,0,https://github.com/osolmaz/f-office,Integer lengths and unit conversions for F-Office.
+2026-11-29T20:11:57.797961Z,troll,0.0.0,0,0,https://github.com/michelabboud/troll,"Name reserved for troll, a port manager (CLI, MCP server, HTTP API and web page). Not usable yet; see the repository."
+2026-11-29T20:12:03.985954Z,qshelf,0.0.0,0,0,,Name reserved by its author for an upcoming tool. This placeholder does nothing.
+2026-11-29T20:12:07.263109Z,task-orc,0.0.0,0,0,,Name reserved by its author for an upcoming tool. This placeholder does nothing.
+2026-11-29T20:12:10.643156Z,headless-executioner,0.0.0,0,0,,Name reserved by its author for an upcoming tool (binary: hexe). This placeholder does nothing.
+2026-11-29T20:13:20.883472Z,tinytop,0.0.0,0,0,https://github.com/michelabboud/tinytop,Name reserved by its author for an upcoming tool. This placeholder does nothing.
+2026-11-29T20:14:28.990406Z,manifatura-providers,0.4.0,0,0,https://github.com/onatm/manifatura,"Model providers for manifatura: llama.cpp and other OpenAI-compatible servers, and OpenAI's Responses API."
+2026-11-29T20:14:33.789445Z,manifatura-auth,0.4.0,0,0,https://github.com/onatm/manifatura,"Signing in to model vendors for manifatura, such as OpenAI's Sign in with ChatGPT."
+2026-11-29T20:14:34.164824Z,manifatura-policy,0.4.0,0,0,https://github.com/onatm/manifatura,"Approval policy for manifatura: allow, ask and deny rules for tools and shell command prefixes, with commands split by tree-sitter-bash."
+2026-11-29T20:14:34.720959Z,manifatura-sandbox,0.4.0,0,0,https://github.com/onatm/manifatura,"A sandboxed env for manifatura: commands run under macOS Seatbelt or Linux bubblewrap, writing only to the workspace, without the network."
+2026-11-29T20:14:35.948275Z,manifatura-snapshots,0.4.0,0,0,https://github.com/onatm/manifatura,"Workspace snapshots for manifatura: the files as each turn found them, in a git repository of their own, to restore later."
+2026-11-29T20:17:39.416368Z,learnyoutla,0.1.0,0,0,https://github.com/keoghpe/learnyoutla,"Learn TLA+ one challenge at a time, in your terminal. Inspired by learnyounode."
+2026-11-29T20:18:03.736778Z,memdiver-image,0.4.0,0,0,https://github.com/mztikk/memdiver,Bounds-checked PE32 and PE32+ parsing over borrowed file or loaded-image bytes
+2026-11-29T20:18:27.651006Z,memdiver-local,0.4.0,0,0,https://github.com/mztikk/memdiver,"In-process memory backends with direct, guarded and current-process reads"
+2026-11-29T20:19:09.533599Z,manifatura-exec,0.4.0,0,0,https://github.com/onatm/manifatura,"Commands that keep running for manifatura: exec_command and write_stdin, with background sessions, terminals and exit notes."
