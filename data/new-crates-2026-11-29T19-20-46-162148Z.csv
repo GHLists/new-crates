@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T18:21:43.134087Z,compatifont-intos-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Intos CF, the open font that tracks the layout of Aptos, compiled into the program."
+2026-11-29T18:23:09.48246Z,gitedit,0.1.1,0,0,https://github.com/kweonminsung/gitedit,Lightweight TUI Git commit editor
+2026-11-29T18:25:09.283771Z,laravel-rust-macro-support,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: the syntax checks its procedural macro crates share
+2026-11-29T18:25:12.137531Z,laravel-rust-database-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust's procedural macros for queries, migrations and seeders, re-exported by `laravel-rust`"
+2026-11-29T18:25:14.604587Z,laravel-rust-http-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust's procedural macros for requests, authentication and routing, re-exported by `laravel-rust`"
+2026-11-29T18:25:17.038998Z,laravel-rust-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust's procedural macros for the container, configuration, the console and tests, re-exported by `laravel-rust`"
+2026-11-29T18:25:19.715729Z,laravel-rust-model-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust's procedural macros for models, re-exported by `laravel-rust`"
+2026-11-29T18:25:28.842138Z,celestial-solver,0.2.0,0,0,https://github.com/gaker/celestial,Astronomical Plate Solving
+2026-11-29T18:25:59.36152Z,xtask2,1.0.0,0,0,https://github.com/bnjmn21/xtask2,A lightweight helper library for building xtask scripts.
+2026-11-29T18:29:31.983321Z,regen-dev,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Explicit-inventory read-only view and native watch for ReGen
+2026-11-29T18:29:46.931Z,saddle-standard,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Builds, componentizes and precompiles the shipped standard WASI tools and embeds each with its manifest and digest"
+2026-11-29T18:30:35.296967Z,laravel-rust-queue-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust's procedural macros for jobs, events, notifications and workflows, re-exported by `laravel-rust`"
+2026-11-29T18:30:45.829353Z,musical-key,0.1.0,0,0,https://github.com/otoya-studio/musical-key,"The 24 musical keys in standard, Camelot and Open Key notation, and key detection from audio"
+2026-11-29T18:30:58.195556Z,talaan-ldap,0.3.0,0,0,https://github.com/talaan-dev/talaan-ldap,LDAPv3 protocol adapter for Talaan
+2026-11-29T18:31:52.809179Z,compatifont-intos-display-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Intos Display CF, the open font that tracks the layout of Aptos Display, compiled into the program."
+2026-11-29T18:35:49.986438Z,dsd-dst,0.1.0,0,0,https://github.com/otoya-studio/dsd-dst,"Decoder for DST (Direct Stream Transfer), the lossless compression of 1-bit DSD audio on SACDs and in DSDIFF files"
+2026-11-29T18:37:43.296033Z,dsd-file,0.1.0,0,0,https://github.com/otoya-studio/dsd-file,"Streaming reader for DSD audio files (DSF and DSDIFF, plain or DST-compressed) with one output layout for both"
+2026-11-29T18:37:52.333251Z,rustytop,0.2.1,0,0,https://github.com/telotonet/rustytop,"A tiny terminal resource monitor for Linux servers: one static binary, graphs, human units, multi-host over SSH"
+2026-11-29T18:39:32.24495Z,regen-vendor-tera,1.20.1-regen.2,0,0,https://github.com/CritX-AI/ReGen,ReGen bounded source-observed fork of the Tera template engine
+2026-11-29T18:39:37.072262Z,pqkeep-aes,0.9.2,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `aes` 0.9.2 (RustCrypto/block-ciphers) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T18:39:40.679578Z,pqkeep-base64ct,1.8.3,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `base64ct` 1.8.3 (RustCrypto/formats) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T18:39:47.666594Z,saddle-loader,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Loads a WASI component under a declared scope set: bounded delegation, a checked import binding and narrow host services"
+2026-11-29T18:39:49.247361Z,pqkeep-blake2,0.11.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `blake2` 0.11.0 (RustCrypto/hashes) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T18:39:55.052741Z,pqkeep-argon2,0.6.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `argon2` 0.6.0 (RustCrypto/password-hashes) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T18:39:59.325608Z,pqkeep-hmac,0.13.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `hmac` 0.13.0 (RustCrypto/MACs) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T18:40:36.485629Z,laravel-rust-validation-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"Laravel for Rust's `Validate` derive, re-exported by `laravel-rust`"
+2026-11-29T18:40:49.365622Z,konto-core,0.1.0,0,0,https://github.com/hupe1980/konto,"The vocabulary every konto crate shares: identifiers, periods, German money, refusals, canonical digests and review-then-confirm."
+2026-11-29T18:40:52.010709Z,konto-bill,0.1.0,0,0,https://github.com/hupe1980/konto,"konto's bill that proves itself: composition from rated charges, sealing, recompute and variance."
+2026-11-29T18:40:54.394727Z,konto-render,0.1.0,0,0,https://github.com/hupe1980/konto,"konto's sealed bill as XRechnung (CII, UBL), as an accessible PDF/A-3 with the e-invoice embedded, and as German HTML."
+2026-11-29T18:40:56.649906Z,konto,0.1.0,0,0,https://github.com/hupe1980/konto,"Check, render and compare konto bills from the command line: recompute to the cent, XRechnung, accessible PDF, „Was hat sich geändert?“."
+2026-11-29T18:41:49.739599Z,compatifont-noto-symbols-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Noto Symbols CF, the open font for the symbols of Symbol, Wingdings, Wingdings 2, Wingdings 3 and Webdings, compiled into the program."
+2026-11-29T18:43:26.904679Z,talaan-api,0.3.0,0,0,https://github.com/talaan-dev/talaan-api,"Talaan HTTP API: entry history, change feed, time-travel search"
+2026-11-29T18:45:24.277499Z,trug-include,0.2.0,0,0,https://github.com/udoprog/trug,"Compile files that trug build modules include into an app, from its build script."
+2026-11-29T18:47:02.531511Z,svipall-journal,2.7.0,0,0,https://github.com/ilien-dev/svipall,"The local journal of every call svipall served: who asked, every attempt, where it stopped and what came back"
+2026-11-29T18:49:32.933338Z,regen-render,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Bounded source-observed document rendering through ReGen operation providers
+2026-11-29T18:49:51.137865Z,saddle-cli,0.0.1,0,0,https://github.com/ChosunOne/saddle,Coding-agent harness whose plugins run under declared scopes
+2026-11-29T18:50:05.627665Z,pqkeep-hkdf,0.13.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `hkdf` 0.13.0 (RustCrypto/KDFs/) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T18:50:36.721595Z,laravel-rust-core,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: errors, the context, the service container, and configuration. Depend on `laravel-rust` instead"
+2026-11-29T18:51:17.344083Z,konto-collect,0.1.0,0,0,https://github.com/hupe1980/konto,"konto's collections: sector dunning law evaluated as data, a suspension only by a person's decision, and payment plans."
+2026-11-29T18:51:18.637355Z,konto-ledger,0.1.0,0,0,https://github.com/hupe1980/konto,"konto's ledger on doubleentry: bills become open items per contract, payments are allocated in the statutory order, one timeline per account."
+2026-11-29T18:51:37.731917Z,compatifont-sindar-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Sindar CF, the open font that tracks the layout of Segoe UI, compiled into the program."
+2026-11-29T18:52:05.598079Z,memory_guard_macros,1.5.0,0,0,https://github.com/piee777/memory_guard,Compile-time memory safety and layout validation procedural macros for MemoryGuard
+2026-11-29T18:53:43.611729Z,memory_guard,1.5.0,0,0,https://github.com/piee777/memory_guard,Defense-in-depth runtime memory obfuscation with AEAD-encrypted containers
+2026-11-29T18:53:52.421657Z,kat0-pipeline-daemon,0.7.0,0,0,https://github.com/luapenguin/kat0-pipeline,Opt-in cron scheduler and signed webhook ingestion daemon for kat0-pipeline
+2026-11-29T18:54:11.082411Z,plugmatica-protocol,0.1.0,0,0,https://github.com/plugmatica/plugmatica-sdk,Public Plugmatica backend plugin protocol types and contracts.
+2026-11-29T18:54:11.39135Z,plugmatica-sdk-macros,0.1.0,0,0,https://github.com/plugmatica/plugmatica-sdk,Procedural macros for the Plugmatica backend plugin SDK.
+2026-11-29T18:54:12.278684Z,plugmatica-sdk,0.1.0,0,0,https://github.com/plugmatica/plugmatica-sdk,SDK for building Plugmatica backend plugins.
+2026-11-29T18:54:13.036012Z,plugmatica-testing,0.1.0,0,0,https://github.com/plugmatica/plugmatica-sdk,Testing helpers and fixtures for Plugmatica backend plugins.
+2026-11-29T18:55:56.70275Z,talaan-scim,0.3.0,0,0,https://github.com/talaan-dev/talaan-scim,SCIM 2.0 (RFC 7643/7644) adapter for Talaan
+2026-11-29T18:56:44.534753Z,talaan-replica,0.3.0,0,0,https://github.com/talaan-dev/talaan-replica,Read replicas for Talaan: follow a primary's change log over HTTP
+2026-11-29T18:58:57.729731Z,nap-rs,0.1.0,0,0,https://github.com/roushou/nap,"Personal automation for macOS and Linux, driven by rules in a TOML file."
+2026-11-29T18:59:31.635522Z,regen-state,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Pure byte-bound native and WebAssembly state models
+2026-11-29T19:00:17.018784Z,pqkeep-hyper,1.12.0,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `hyper` 1.12.0 (hyperium/hyper) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T19:00:35.885258Z,laravel-rust-client,0.1.0,0,0,https://github.com/laravel/rust-framework,Internal crate of Laravel for Rust: the HTTP client. Depend on `laravel-rust` instead
+2026-11-29T19:00:52.360404Z,kontod,0.1.0,0,0,https://github.com/hupe1980/konto,"konto as an HTTP service: bills and their documents, delivery, the ledger, collections and customer sign-in with passkeys, one tenant per creditor."
+2026-11-29T19:01:50.504879Z,compatifont-tinos-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Tinos CF, the open font with the layout of Times New Roman, compiled into the program."
+2026-11-29T19:04:51.488746Z,plugmatica-describe,0.1.0,0,0,https://github.com/plugmatica/plugmatica-sdk,Public Plugmatica backend WASM descriptor generator and schema-upgrade validator.
+2026-11-29T19:05:14.592305Z,snaptty,0.1.0,0,0,https://github.com/rburmorrison/snaptty,Create styled PNG and SVG screenshots from CLI commands or piped stdin
+2026-11-29T19:05:44.995544Z,pdfsift,0.1.0,0,0,https://github.com/vitorsilverio/pdfsift,"PDF to structured Markdown for LLM agents. Heuristics only: no AI model, no network."
+2026-11-29T19:08:03.104136Z,talaan,0.3.2,0,0,https://github.com/talaan-dev/talaan,Talaan: a lightweight LDAPv3 directory with a full change history
+2026-11-29T19:08:03.957192Z,gearvr-controller,0.1.1,0,0,https://github.com/bagobor/gearvr-controller,"Read the Samsung Gear VR Controller (ET-YO324) over Bluetooth LE: packet decoding, orientation tracking and a btleplug transport"
+2026-11-29T19:09:32.283051Z,regen-host,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Bounded native current-state transactions and explicit authentication observations
+2026-11-29T19:09:47.060131Z,deslopfy,0.2.0,0,0,https://github.com/Miki000000/deslopfy,Deterministic linter for the AI slop and bug-prone choices that rustc and clippy do not catch
+2026-11-29T19:10:27.519222Z,pqkeep-hyper-util,0.1.21,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `hyper-util` 0.1.21 (hyperium/hyper-util) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T19:10:36.565692Z,laravel-rust-console,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: the console: commands, output, prompts, and signals. Depend on `laravel-rust` instead"
+2026-11-29T19:11:48.33785Z,compatifont-fonts,0.1.0,0,0,https://github.com/osolmaz/compatifont,"The open fonts of Compatifont, each behind its own feature, with their descriptions."
+2026-11-29T19:17:35.090333Z,weaveui-macros,0.0.1,0,0,https://github.com/zzzdong/weaveui,Proc-macro for weaveui: XML views bound to a ViewModel
+2026-11-29T19:17:55.83773Z,weaveui,0.0.1,0,0,https://github.com/zzzdong/weaveui,"A pure-Rust retained-widget GUI toolkit with XML views, CPU rendering, and damage-driven repaint."
+2026-11-29T19:18:24.091144Z,chelys-core,0.0.1,0,0,https://github.com/StayBlue/chelys,"What chelys's encoders share: the bit writer, the CRC-16, the PCM samples they take, where they give their streams, the FFT, the scale of quality and the steering of mean rates."
+2026-11-29T19:18:26.06413Z,chelys-aac,0.0.1,0,0,https://github.com/StayBlue/chelys,An AAC-LC encoder implemented from ISO/IEC 13818-7 and 14496-3.
+2026-11-29T19:18:27.068746Z,chelys-mp3,0.0.1,0,0,https://github.com/StayBlue/chelys,An MP3 encoder implemented from ISO/IEC 11172-3 and 13818-3.
+2026-11-29T19:18:27.53989Z,chelys-vorbis,0.0.1,0,0,https://github.com/StayBlue/chelys,A Vorbis I encoder implemented from the Vorbis I specification.
+2026-11-29T19:18:28.005967Z,chelys-mp4,0.0.1,0,0,https://github.com/StayBlue/chelys,"Writes MP4 files of chelys's AAC-LC streams, and of FLAC, Opus, AAC-LC and ALAC packets from any encoder, from ISO/IEC 14496-12, 14496-14, 14496-1 and 14496-34 and the codecs' mappings."
+2026-11-29T19:19:32.937406Z,regen-cli,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Document transformation engine with byte-bound native outputs and traces
+2026-11-29T19:20:32.549229Z,pqkeep-keccak,0.2.2,0,0,https://github.com/SpecterAoD/pqkeep,Fork of `keccak` 0.2.2 (RustCrypto/sponges) with PQKeep memory-hardening patches; algorithms unchanged. Retired once the changes are upstream.
+2026-11-29T19:20:36.651651Z,laravel-rust-database,0.1.0,0,0,https://github.com/laravel/rust-framework,"Internal crate of Laravel for Rust: database connections, the query builder, models, and pagination. Depend on `laravel-rust` instead"
