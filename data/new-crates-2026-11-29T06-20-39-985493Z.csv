@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T05:19:19.168777Z,oxeon-lsp,0.0.2,0,0,https://github.com/kcuwashere/oxeon,Language server for Oxeon.
+2026-11-29T05:22:50.78914Z,beg,0.1.0,0,0,https://github.com/grantjenks/beg,Run English scripts as Unix processes
+2026-11-29T05:27:41.378463Z,kumosql-core,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Shared foundational types, identity normalization, local state, safe paths, and error utilities for KumoSQL-Rust"
+2026-11-29T05:27:43.700017Z,kumosql-bq,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Read-only BigQuery access for KumoSQL-Rust: authentication, dry runs, bounded queries, catalog browsing, opt-in schema lookup, and a per-account cost and access cache"
+2026-11-29T05:27:44.514335Z,kumosql-sql,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"BigQuery/GoogleSQL lexer, parser, AST, printer, formatter, complexity scoring, read-only validation, Dataform SQLX handling and script analysis for KumoSQL-Rust"
+2026-11-29T05:27:46.152529Z,kumosql-eval,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Pure-Rust GoogleSQL / BigQuery reference evaluator for KumoSQL-Rust: runs a parsed query over in-memory tables and returns the rows BigQuery returns, or declines (never approximates)"
+2026-11-29T05:27:47.371142Z,kumosql-prover,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Sound BigQuery SQL equivalence proving for KumoSQL-Rust: canonicalization, a 3-valued predicate solver, conditional proofs, counterexamples, difference surfaces, tie determinism, subquery lifting, co…"
+2026-11-29T05:28:49.55447Z,yimalloc,0.1.0,0,0,https://github.com/helloyigoza/yimalloc,"A pure-Rust general-purpose memory allocator: classical size-class baseline plus feature-gated experimental designs, all benchmarked against std::alloc::System."
+2026-11-29T05:35:20.15668Z,hoja,0.1.0,0,0,https://github.com/crafter-station/hoja,"Theme-aware terminal PDF, paper, and LaTeX reader for Ghostty and Rex"
+2026-11-29T05:35:51.950952Z,ayagami-render,0.2.0,0,0,https://github.com/AyagamiDev/ayagami,2D puppet model rendering engine using Ayagami and WGPU (reference implementation)
+2026-11-29T05:36:20.973553Z,stalsend-sdk,0.1.0,0,0,,Official Rust client for the StalSend email API
+2026-11-29T05:36:59.451575Z,ayagami-demo,0.2.0,0,0,https://github.com/AyagamiDev/ayagami,"Live2D model poser and screenshot tool that runs on web and native, built using Ayagami"
+2026-11-29T05:39:35.868186Z,kumosql-types,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"GoogleSQL type system, built-in function signatures, conservative type inference (pipe syntax included), operand checks, the eight BigQuery static checks, column qualification and offline schema snap…"
+2026-11-29T05:39:56.912086Z,switch-core,0.1.1,0,0,https://github.com/Lyco-team/lilyco-switch,lilyco-switch 核心类型：7 款 AI 工具枚举、强类型登录通道与账号元数据
+2026-11-29T05:40:56.444719Z,switch-qrterm,0.1.1,0,0,https://github.com/Lyco-team/lilyco-switch,终端二维码渲染与解码：qrcode ASCII/半块输出 + rqrr 解码 passport PNG
+2026-11-29T05:41:10.483153Z,switch-protocol,0.1.1,0,0,https://github.com/Lyco-team/lilyco-switch,lilyco-switch 登录协议适配层：WorkBuddy API-state、Qoder PKCE、豆包客户端 passport QR
+2026-11-29T05:42:28.999086Z,lilyco-switch,0.1.1,0,0,https://github.com/Lyco-team/lilyco-switch,统一多 AI 工具账号入口：WorkBuddy/Trae/Qoder/豆包/千问/Kimi/ZCode 终端 QR 登录 + 多账号切换 + 豆包客户端多模型网关
+2026-11-29T05:45:37.491055Z,st25r3916,0.1.0,0,0,https://github.com/melastmohican/st25r3916-rs,"Platform-agnostic Rust driver for the ST25R3916 NFC reader: NFC-A reader, NTAG/Type 2 tags, NDEF and tag emulation over I2C"
+2026-11-29T05:49:31.184009Z,kumosql-pipeline,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Whole-pipeline analysis for Dataform projects and folders of BigQuery SQL: loading (folders, compiled graphs, git objects), dependency graphs, column lineage with row filters, change impact, coverage…"
+2026-11-29T05:51:46.455144Z,fresco-path-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"2D geometry for the fresco UI engine: beziers, adaptive flattening, arc length, stroking, dashing, robust predicates"
+2026-11-29T05:52:07.231193Z,fresco-anim-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Closed-form damped-spring animation for the fresco UI engine: no per-frame integration, frame-rate independent"
+2026-11-29T05:52:17.456974Z,fresco-layout-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,Incremental layout for the fresco UI engine: memoized measure caches and a single-axis flex solver
+2026-11-29T05:52:30.038015Z,fresco-scene-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Retained scene graph for the fresco UI engine: generational arena, damage tracking, frame plans, sorted draw lists"
+2026-11-29T05:52:53.655232Z,fresco-paint-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"CPU rasterization for the fresco UI engine: exact-coverage scanline fill, premultiplied RGBA8 surfaces"
+2026-11-29T05:53:59.322899Z,skill-graph,0.5.0,0,0,https://github.com/rebuildup/skill-graph,"Agent-agnostic discovery, resolution, and recommendation for installed Agent Skills"
+2026-11-29T05:56:02.988218Z,icedwright-insight,0.0.2,0,0,https://github.com/sam-ruff/icedwright,"What an icedwright trace, test run and coverage file say, worked out once for studio and cargo icedwright"
+2026-11-29T05:58:57.802766Z,lithia-macro,1.0.0-rc.1,0,0,https://github.com/lilybw/lithia,The node! macro and the #[lithia::main] and #[lithia::test] attributes.
+2026-11-29T05:59:05.793732Z,lithia-core,1.0.0-rc.1,0,0,https://github.com/lilybw/lithia,"Thread-safe, fine-grained reactive engine for Rust on tokio, roughly after Solid 2.0's signal model."
+2026-11-29T05:59:28.549938Z,kumosql-analysis,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Table profiles, grain and roles, duplicate and near-duplicate logic, expression search, overlaps, rollups, model reuse, incremental checks, join ordering, data profiling, output fingerprints and keye…"
+2026-11-29T06:05:27.732969Z,fresco-text-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"Text engine trait for the fresco UI engine (ADR-0002): shaping, layout, glyph atlas; Parley backend behind a feature"
+2026-11-29T06:09:19.317411Z,kumosql-rewrite,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Verified SQL rewriting for KumoSQL-Rust: a deterministic rule registry (cleanup rules, CTE inlining, subquery lifting, formatting), a driver that edits only the tokens a rule changed, step-by-step eq…"
+2026-11-29T06:10:02.306087Z,fresco-fx,0.8.7,0,0,https://github.com/WyattAu/fresco,"The solid-fx and plychart capability catalog for the fresco UI engine: procedural backgrounds, animated text, charts"
+2026-11-29T06:10:54.416454Z,sdr-net,0.1.1,0,0,https://github.com/MimoCAD/sdr-net,"A network server for the sdr-* radio drivers: an RTL-SDR, a HackRF or a USRP B2xx to many clients at once, in rtl_tcp and in SDR0"
+2026-11-29T06:15:24.732875Z,canonic-agent-kit,0.7.0,0,0,https://github.com/canonic2/canonic,Owned native agent registration and configuration editing
+2026-11-29T06:17:44.050604Z,zazuko-sq,0.1.1,0,0,https://github.com/ktk/sq,"Fast SPARQL client for a QLever endpoint — auto-prefixes, readable output, built-ins. The endpoint companion to sop/rvv."
+2026-11-29T06:19:04.716359Z,kumosql-refactor,0.1.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Measured costs and the materialization advisor, change reports and CI checks, scopes, tags, catalogs and data sources, pipeline equivalence, consolidation, refactor search, shared models, table minim…"
+2026-11-29T06:20:05.455182Z,zazuko-rvv,0.1.1,0,0,https://github.com/ktk/vocab-validator,"Fast RDF vocabulary validator: checks every class and property IRI against well-known vocabularies (schema.org, OWL, SKOS, …)."
+2026-11-29T06:20:06.769849Z,algo-accum,0.1.0,0,0,https://github.com/WyattAu/algo-kit,"Compensated summation and online statistics: Kahan/Neumaier sums, Welford moments, EWMA"
