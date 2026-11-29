@@ -1,0 +1,12 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T08:24:36.642417Z,cuno-self,0.2.0,0,0,https://github.com/itsakeyfut/cuno,Updating and uninstalling cuno itself from its releases.
+2026-11-29T08:26:32.627197Z,par-term-badge,0.1.0,0,0,https://github.com/paulrobello/par-term,"Profile badge state, format interpolation and egui rendering for par-term"
+2026-11-29T08:26:34.901002Z,par-term-integrations,0.1.0,0,0,https://github.com/paulrobello/par-term,"Shell integration, agent skill and config migration installers for par-term"
+2026-11-29T08:27:31.51636Z,stdb-decision,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,"Jev and OpenAI Decisions API client for SpacetimeDB modules: call it from a procedure, or queue requests from a reducer."
+2026-11-29T08:30:46.155732Z,orion-vdb,0.3.0,0,0,https://github.com/steveSujo/orion,"Single-file embedded vector database in pure Rust with HNSW, SQ8 quantization, LWW-Element-Map CRDT sync, and optional AES-256-GCM encryption."
+2026-11-29T08:41:55.009836Z,heifer-av1-dec,0.9.1,0,0,https://github.com/HarpeLm/Heifer,"Pure-Rust AV1 decoder for AVIF still images — no C/dav1d dependency, no unsafe code"
+2026-11-29T08:49:08.495602Z,arrow2xmla,0.4.0,0,0,https://github.com/bmsuisse/arrow2xmla,"Write XMLA (MDDataset) cellsets straight from columnar (Arrow) data, and parse XMLA requests. Pure Rust, no engine or product dependencies."
+2026-11-29T08:52:21.375897Z,rhoella,0.1.0,0,0,https://github.com/rhoella/rhoella-rs,Rhoella — a minimal Fluent (FTL) engine for Metanorma (from the Greek rhoia: the flow)
+2026-11-29T08:55:50.159638Z,greader-compat-checker,0.2.0,0,0,https://github.com/kuroidoruido/greader-compat-checker,Autonomous black-box conformance test suite for the Google Reader (GReader) API
+2026-11-29T09:01:23.306081Z,oido-rs,0.1.0,0,0,https://github.com/veeso/oido-rs,"Unofficial no_std Rust port of the Oído on-device speech-to-text engine. Runs anywhere with alloc, with optional ESP32-S3 vector speed-ups."
+2026-11-29T09:08:56.539033Z,mif-spec,0.3.0,0,0,https://github.com/varun29ankuS/mif-spec,"Memory Interchange Format (MIF v2.0) — vendor-neutral memory portability types, validation, and deduplication for AI agents"
