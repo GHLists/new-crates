@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T12:20:18.923473Z,konomanoasa-tree-sitter-html,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-html,Tree-sitter grammar for HTML.
+2026-11-29T12:20:29.973354Z,netroom-server,0.1.0,0,0,https://github.com/ferrole/netroom,"Self-hosted signaling server for the netroom netplay SDK: a room table and node address book over plain HTTP, with an embedded admin UI. Game data never passes through it"
+2026-11-29T12:21:31.047284Z,netroom-core,0.1.0,0,0,https://github.com/ferrole/netroom,"Netplay SDK for Rust games: room-code matchmaking over HTTP signaling, an iroh/QUIC P2P data plane, star-topology rooms, lockstep sessions and a determinism self-test"
+2026-11-29T12:21:39.975989Z,pcap-anon,0.1.1,0,0,https://github.com/varunswaika/pcap-anon,"Rewrites the IP and MAC addresses in a pcap or pcapng capture, prefix-preserving, so it can be shared"
+2026-11-29T12:22:04.952926Z,netroom-ffi,0.1.0,0,0,https://github.com/ferrole/netroom,"C ABI for the netroom netplay SDK: a polling event API with opaque handles for Unity, Godot and other engines; the async runtime stays inside"
+2026-11-29T12:22:21.349644Z,fresco-fluid-kit,0.8.7,0,0,https://github.com/WyattAu/fresco,"3D Eulerian fluid simulation for the fresco game-engine stack: stable-fluids solver with semi-Lagrangian advection and Jacobi pressure projection, deterministic and headless-testable"
+2026-11-29T12:24:07.734547Z,nexray,0.0.1,0,0,https://github.com/shellrow/nexray,A network packet analyzer
+2026-11-29T12:26:13.150694Z,ac-daemon,0.2.0,0,0,https://github.com/rebuildup/ac,On-demand state daemon for ac (unix)
+2026-11-29T12:29:05.617327Z,reinstallme,0.1.1,0,0,https://github.com/udoprog/reinstallme,Generate install.sh scripts for prebuilt releases and reinstall a binary in place.
+2026-11-29T12:29:15.602432Z,reinstallme-trug,0.1.1,0,0,https://github.com/udoprog/reinstallme,A trug build module that renders a project's install.sh with reinstallme.
+2026-11-29T12:31:02.845216Z,taimu,0.1.0,0,0,https://github.com/mduvalhall/taimu.git,Simple datetime library
+2026-11-29T12:37:04.42142Z,ac-ipc,0.2.0,0,0,https://github.com/rebuildup/ac,CLI/daemon IPC protocol and client for ac (unix)
+2026-11-29T12:42:59.085172Z,konomanoasa-tree-sitter-python,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-python,Tree-sitter grammar for Python.
+2026-11-29T12:43:01.578558Z,vnce-assets,0.4.0,0,0,https://github.com/hanilr/VNCE,"Assets for the Variation CLI Engine: pictures, sounds and text by name, from a folder, a pack file or the binary, with hot reload."
+2026-11-29T12:44:47.395667Z,t4a-desc,0.1.0,0,0,https://github.com/tensor4all/tcontract-rs,"Device-neutral kernel descriptors for the tensor4all stack: a validated grouped-GEMM job list in NVIDIA's grouped-GEMM model (per-problem m, n, k, lda, ldb, ldc; ops N/T/C), with its groups and strid…"
+2026-11-29T12:45:52.746984Z,starpaper,0.1.0,0,0,,"Wallpaper generator that paints a beautiful night sky, using star data from NASA."
+2026-11-29T12:51:24.969878Z,type-fixed,0.1.0,0,0,https://github.com/WyattAu/type-kit,Fixed-point decimals with explicit rounding policy
+2026-11-29T12:52:22.556139Z,ds-ring,0.1.0,0,0,https://github.com/WyattAu/ds-kit,"Fixed-capacity ring buffers: sample/latency ring and SPSC, loom-tested"
+2026-11-29T12:53:14.578337Z,alloc-kit,0.1.0,0,0,https://github.com/WyattAu/alloc-kit,"Allocation budgeting: counting global allocator, budget guards, *.budget files"
+2026-11-29T12:54:20.250702Z,atcoder-cli,0.2.0,0,0,https://github.com/rebuildup/ac,CLI for an AtCoder-dedicated integrated competitive programming environment
+2026-11-29T12:56:57.91726Z,downkit,0.1.0,0,0,https://github.com/ferrole/downkit,"Policy-free resumable HTTP download queue: Range/If-Range resume, backoff retry, progress events, sha256 verification"
+2026-11-29T12:59:22.436529Z,earnest_quint,0.2.0,0,0,https://github.com/cpeaustriajc/earnest,Internal part of earnest: the reader for a Quint model compiled to JSON
+2026-11-29T12:59:28.844975Z,earnest_quint_syntax,0.2.0,0,0,https://github.com/cpeaustriajc/earnest,Internal part of earnest: a Quint file read into the modules and source map `quint parse` writes
+2026-11-29T13:00:08.252276Z,earnest_smlang,0.2.0,0,0,https://github.com/cpeaustriajc/earnest,"Check every state an smlang state machine can reach from a Rust test, with earnest's search"
+2026-11-29T13:02:07.004714Z,by-your-leave-protocol,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,"The messages By Your Leave's kernel, agents, model adapters, tools and front ends exchange, one line of JSON each."
+2026-11-29T13:02:09.700477Z,by-your-leave,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,"A runtime that runs LLM agents under a human-governed control loop: sandboxed agents, actions gated by how irreversible they are, and a tamper-evident log."
+2026-11-29T13:02:10.33822Z,by-your-leave-mcp,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,An MCP server that lets a chat app talk to a running By Your Leave kernel.
+2026-11-29T13:02:10.89835Z,by-your-leave-model-anthropic,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,By Your Leave's model adapter for the Anthropic API.
+2026-11-29T13:02:11.425968Z,by-your-leave-model-chat,0.13.1,0,0,https://github.com/mbragagnolo/by-your-leave,"By Your Leave's model adapter for servers with the OpenAI-style chat-completions API, such as a local model."
+2026-11-29T13:03:29.476739Z,rgy-launcher-x11,0.1.10,0,0,https://github.com/danalec/rgy,"The launcher's window on X11 (Linux and FreeBSD): a floating overlay and a system-tray icon, drawn in pure Rust"
+2026-11-29T13:07:26.434734Z,pq-rerand,1.0.0,0,0,https://github.com/massalabs/pq-rerand,Post-quantum publicly re-randomizable encryption based on two-limb CRT Ring-LWE with exact decryption.
+2026-11-29T13:07:30.307059Z,kytea-rs,0.1.0,0,0,https://github.com/lita-oss/kytea-rs,"Japanese word segmentation, tagging, and model training"
+2026-11-29T13:09:11.463673Z,aquifer,0.0.0,0,0,https://github.com/upwell-rs/aquifer,"Layered, format-agnostic configuration loading for Rust (placeholder; under active development)."
+2026-11-29T13:14:07.356689Z,parquet-cli,0.1.0,0,0,https://github.com/sumimi-dev/parquet-cli,"A Parquet CLI for AI agents: inspect, measure and convert Parquet files."
+2026-11-29T13:14:21.374331Z,dudb,0.1.0,0,0,https://github.com/sumimi-dev/dudb,"A DuckDB distribution for AI agents: query, lint, validate, generate, serve, and speak MCP."
+2026-11-29T13:17:50.893093Z,qcvm-defs-quake1,0.4.0,0,0,https://github.com/eira-fransham/bevy_mod_scripting_qcvm,"Quake 1 global, field and builtin definitions for qcvm"
+2026-11-29T13:17:51.432167Z,run-qc,0.4.0,0,0,https://github.com/eira-fransham/bevy_mod_scripting_qcvm,Run functions from a compiled QuakeC `progs.dat`
+2026-11-29T13:17:53.720341Z,qcvm-defs-csqc,0.4.0,0,0,https://github.com/eira-fransham/bevy_mod_scripting_qcvm,Client-side QuakeC (CSQC) definitions for qcvm
+2026-11-29T13:19:32.735335Z,holix-core-verified,1.4.0,0,0,https://github.com/steveSujo/holix,"Formally verified #![no_std] core invariants for Holix coordinate bounds, token folding, concept DAGs, and hydration gates."
+2026-11-29T13:19:36.560146Z,holix-rs,1.4.0,0,0,https://github.com/steveSujo/holix,"Local-first context-folding index runtime with SQLite WAL/FTS5 persistence, Orion HNSW semantic routing, BlobSource hydration, and AST/CSV/XLSX/EML slicers."
+2026-11-29T13:19:40.553032Z,holix-cli,1.4.0,0,0,https://github.com/steveSujo/holix,CLI and MCP 2026-07-28 stdio server for the Holix context-folding engine.
