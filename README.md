@@ -8,54 +8,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 02:22 UTC
+## Latest list — 2026-11-29 03:18 UTC
 
-New crates published between 2026-11-29 01:21 UTC and 2026-11-29 02:22 UTC.
+New crates published between 2026-11-29 02:22 UTC and 2026-11-29 03:18 UTC.
 
-[Full CSV](data/new-crates-2026-11-29T02-22-11-303064Z.csv)
+[Full CSV](data/new-crates-2026-11-29T03-18-59-657291Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 01:22:09 | [kxed](https://crates.io/crates/kxed) | 0.0.2-alpha | 0 | Rust backend framework unifying HTTP, WebSocket, TCP, UDP, Task, Cron, Event, a… |
-| 2026-11-29 01:24:44 | [revgate](https://crates.io/crates/revgate) | 0.1.0 | 0 | Compare HTTP 5xx rates between two Kubernetes Deployment revisions using OpenTe… |
-| 2026-11-29 01:25:36 | [rusuna-server](https://crates.io/crates/rusuna-server) | 0.6.0 | 0 | PostgreSQL execution, async-graphql schemas, axum routes and event workers for… |
-| 2026-11-29 01:28:45 | [nakkash-onnx](https://crates.io/crates/nakkash-onnx) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-29 01:30:44 | [hexga_unload](https://crates.io/crates/hexga_unload) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-29 01:34:28 | [xorevia-trace](https://crates.io/crates/xorevia-trace) | 0.0.1-alpha.2 | 0 | Xorevia 组件：请求 ID、访问日志与慢请求告警 |
-| 2026-11-29 01:34:52 | [xorevia-userid](https://crates.io/crates/xorevia-userid) | 0.0.1-alpha.2 | 0 | Xorevia 组件：持久化客户端 Cookie 标识（nginx userid 的安全化子集） |
-| 2026-11-29 01:35:15 | [xorevia-vhost](https://crates.io/crates/xorevia-vhost) | 0.0.1-alpha.2 | 0 | Xorevia 组件：按 Host 分发虚拟主机（Nginx server_name / server 块的等价物） |
-| 2026-11-29 01:35:37 | [xorevia-geo](https://crates.io/crates/xorevia-geo) | 0.0.1-alpha.2 | 0 | Xorevia 组件：geo 与 map（按地址段或变量值查表求值，Nginx ngx_http_geo_module / ngx_http_map_modu… |
-| 2026-11-29 01:36:00 | [xorevia-h3](https://crates.io/crates/xorevia-h3) | 0.0.1-alpha.2 | 0 | Xorevia 的 HTTP/3 协议层（自研 QUIC/QPACK/HTTP/3，TLS 1.3 复用项目既有的 rustls 边界） |
-| 2026-11-29 01:37:46 | [mp3-cover-adder](https://crates.io/crates/mp3-cover-adder) | 0.1.0 | 0 | Portable library to read/write MP3 album art and ID3 tags (title, artist, album) |
-| 2026-11-29 01:38:50 | [nakkash-eval](https://crates.io/crates/nakkash-eval) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-29 01:40:58 | [hexga_net](https://crates.io/crates/hexga_net) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-29 01:44:53 | [softfpu](https://crates.io/crates/softfpu) | 0.1.0 | 0 | Correctly rounded software floating point with x87 and SSE semantics, including… |
-| 2026-11-29 01:47:27 | [zvidlib-h264](https://crates.io/crates/zvidlib-h264) | 0.5.30 | 0 | Pure-Rust H.264/AVC software decoder for zvidlib |
-| 2026-11-29 01:47:31 | [prodrome-wire](https://crates.io/crates/prodrome-wire) | 0.10.2 | 0 | The JSON of a todo's row and of the answer that lists rows, shared by the comma… |
-| 2026-11-29 01:48:56 | [nakkash-checkout](https://crates.io/crates/nakkash-checkout) | 0.0.1 | 0 | Reserved for nakkash, a motion-graphics renderer; the real crate is published f… |
-| 2026-11-29 01:49:35 | [troupekit-agent](https://crates.io/crates/troupekit-agent) | 0.3.1 | 0 | Persona TOML agents for the Troupekit agent framework: loader, checkpointable r… |
-| 2026-11-29 01:49:40 | [troupekit-graph](https://crates.io/crates/troupekit-graph) | 0.3.1 | 0 | Durable TOML workflows for the Troupekit agent framework: agent, tool, human, r… |
-| 2026-11-29 01:49:43 | [troupekit-host](https://crates.io/crates/troupekit-host) | 0.3.1 | 0 | Hosting for Troupekit graph runs: a leased job queue, an event log and a runner… |
-| 2026-11-29 01:49:51 | [troupekit-local](https://crates.io/crates/troupekit-local) | 0.3.1 | 0 | On-device models for the Troupekit agent framework: the LocalModel trait, model… |
-| 2026-11-29 01:49:54 | [troupekit-macros](https://crates.io/crates/troupekit-macros) | 0.3.1 | 0 | Attribute macros #[tool] and #[agent] for the Troupekit agent framework, built… |
-| 2026-11-29 01:51:11 | [hexga_netcode](https://crates.io/crates/hexga_netcode) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-29 01:51:55 | [xorevia-panel](https://crates.io/crates/xorevia-panel) | 0.0.1-alpha.2 | 0 | Xorevia 组件:运维面板(/api/panel/**,system/monitor/sites/files + 回环闸门) |
-| 2026-11-29 01:53:35 | [aws_certificatemanager_discovery](https://crates.io/crates/aws_certificatemanager_discovery) | 4.0.1 | 0 | TLS port probing for certificate discovery in the AWS Workload Credentials Prov… |
-| 2026-11-29 01:55:49 | [xorevia-realip](https://crates.io/crates/xorevia-realip) | 0.0.1-alpha.2 | 0 | Xorevia 组件：可信代理场景下还原客户端真实 IP（set_real_ip_from / real_ip_header / real_ip_recurs… |
-| 2026-11-29 01:59:23 | [momors-braille](https://crates.io/crates/momors-braille) | 0.14.0 | 0 | Braille translators: Japanese kana to Japanese braille and back, and English to… |
-| 2026-11-29 01:59:32 | [momors-braille-format](https://crates.io/crates/momors-braille-format) | 0.14.0 | 0 | Braille file formats as a paged print image: read BES/BET, write BES, BASE and… |
-| 2026-11-29 02:01:25 | [hexga_util](https://crates.io/crates/hexga_util) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-29 02:08:24 | [tinyopt](https://crates.io/crates/tinyopt) | 0.8.1 | 0 | A lightweight, Rust native optimization library (dense, sparse and block-struct… |
-| 2026-11-29 02:10:20 | [diving-core](https://crates.io/crates/diving-core) | 0.13.0 | 0 | Core Docker/OCI container image layer analysis engine (wasted space, secrets, d… |
-| 2026-11-29 02:11:30 | [diving-app](https://crates.io/crates/diving-app) | 0.13.0 | 0 | Shared configuration, AI reporting, and notification layer for diving and divin… |
-| 2026-11-29 02:11:38 | [hexga_state_machine](https://crates.io/crates/hexga_state_machine) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-29 02:11:45 | [xorevia-static](https://crates.io/crates/xorevia-static) | 0.0.1-alpha.2 | 0 | Xorevia 组件：静态资源引擎（安全校验/MIME/条件请求/压缩变体/Range/SPA/内存缓存/方法策略） |
-| 2026-11-29 02:13:34 | [bsmr](https://crates.io/crates/bsmr) | 0.0.0 | 0 | Fast, hermetic, incremental builds. Install the prebuilt binary from GitHub Rel… |
-| 2026-11-29 02:13:49 | [smudge-image](https://crates.io/crates/smudge-image) | 0.0.0 | 0 | Asynchronous image loading for the Smudge GUI library |
-| 2026-11-29 02:14:38 | [basisdb](https://crates.io/crates/basisdb) | 0.0.0 | 0 | A globally distributed, provably externally consistent database. This crate res… |
-| 2026-11-29 02:15:40 | [xorevia-stream](https://crates.io/crates/xorevia-stream) | 0.0.1-alpha.2 | 0 | Xorevia 组件：nginx stream 等价物（TCP/UDP 代理、upstream 均衡、proxy_protocol、ssl_preread、限… |
-| 2026-11-29 02:20:45 | [docx_substitute](https://crates.io/crates/docx_substitute) | 0.1.0 | 0 | Token substitution and if/elif/else conditional sections for .docx templates |
-| 2026-11-29 02:21:51 | [hexga_log](https://crates.io/crates/hexga_log) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 02:25:29 | [rustorb-dds-ros2](https://crates.io/crates/rustorb-dds-ros2) | 0.4.0 | 0 | The ROS 2 conventions on DDS for rustorb-dds: names, interface types from .msg/… |
+| 2026-11-29 02:27:06 | [shrewd-rs](https://crates.io/crates/shrewd-rs) | 0.1.0 | 0 | A zero-vtable high-performance compression vector engine. |
+| 2026-11-29 02:29:02 | [skeg-config](https://crates.io/crates/skeg-config) | 0.1.0 | 0 | Configuration file checking and setting resolution for the skeg server |
+| 2026-11-29 02:31:34 | [xorevia-rt](https://crates.io/crates/xorevia-rt) | 0.0.1-alpha.2 | 0 | Xorevia 运行时：多线程 runtime、accept 与连接预算、连接循环（keep-alive/pipelining/超时/升级）、优雅关闭 |
+| 2026-11-29 02:32:05 | [hexga_logger](https://crates.io/crates/hexga_logger) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 02:35:29 | [xorevia-errors](https://crates.io/crates/xorevia-errors) | 0.0.1-alpha.2 | 0 | Xorevia 组件：错误页定制（error_page / recursive_error_pages 的等价物） |
+| 2026-11-29 02:37:57 | [ngal-gui](https://crates.io/crates/ngal-gui) | 0.3.0 | 0 | 一个用 Rust 编写的galgame引擎，ngal引擎的egui版本 |
+| 2026-11-29 02:39:48 | [gpui-rich](https://crates.io/crates/gpui-rich) | 0.1.0-pre.1 | 0 | Non-paginated rich text document model, layout engine, and GPUI editor/renderer |
+| 2026-11-29 02:42:18 | [hexga_env](https://crates.io/crates/hexga_env) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 02:44:39 | [troupekit-index](https://crates.io/crates/troupekit-index) | 0.3.1 | 0 | Vector indexes for Troupekit: exact brute force and HNSW, with f16 and i8 quant… |
+| 2026-11-29 02:44:57 | [troupekit-store-sqlite](https://crates.io/crates/troupekit-store-sqlite) | 0.3.1 | 0 | SQLite storage for Troupekit: checkpoints, memory logs, blobs, a job queue and… |
+| 2026-11-29 02:46:02 | [troupekit-kit](https://crates.io/crates/troupekit-kit) | 0.3.1 | 0 | Ergonomic Troupekit API: one builder or one macro per agent, tool and graph, on… |
+| 2026-11-29 02:46:06 | [troupekit](https://crates.io/crates/troupekit) | 0.3.1 | 0 | Troupekit entry crate: one builder that wires the stores, the runner and the en… |
+| 2026-11-29 02:46:16 | [troupekit-cli](https://crates.io/crates/troupekit-cli) | 0.3.1 | 0 | Command line for Troupekit: ingest a folder of documents into a searchable inde… |
+| 2026-11-29 02:47:35 | [snodra-messaging-macros](https://crates.io/crates/snodra-messaging-macros) | 0.9.0 | 0 | Snodra messaging: #[derive(MessageSchema)], the JSON Schema of a message type (… |
+| 2026-11-29 02:47:50 | [kailash-client](https://crates.io/crates/kailash-client) | 0.9.3 | 0 | Kailash test-resource service Rust client (generated apis + models, wrapper fac… |
+| 2026-11-29 02:51:08 | [ketai-i18n](https://crates.io/crates/ketai-i18n) | 1.0.0 | 0 | Interface translations (Fluent catalogs) of the ketai music player |
+| 2026-11-29 02:51:09 | [ketai-romanize](https://crates.io/crates/ketai-romanize) | 1.0.0 | 0 | Lyrics romanization with per-segment alignment (Korean, Cyrillic, Japanese, Chi… |
+| 2026-11-29 02:51:25 | [xorevia-proxy](https://crates.io/crates/xorevia-proxy) | 0.0.1-alpha.2 | 0 | Xorevia 的反向代理组件（全自研上游客户端：请求编码、响应解析、头改写、逐跳头清理与 Upgrade 隧道） |
+| 2026-11-29 02:52:31 | [hexga_debug](https://crates.io/crates/hexga_debug) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 02:55:18 | [xorevia-ws](https://crates.io/crates/xorevia-ws) | 0.0.1-alpha.2 | 0 | Xorevia 组件：WebSocket（RFC 6455 帧编解码、socket 接管、Hub） |
+| 2026-11-29 02:55:54 | [fixed-hashmap](https://crates.io/crates/fixed-hashmap) | 0.1.0 | 0 | A fixed-capacity, allocation-free hashmap for fixed-size byte keys and values |
+| 2026-11-29 02:57:57 | [dejado](https://crates.io/crates/dejado) | 0.1.0 | 0 | Execution caching, safe remote execution and introspection at the syscall bound… |
+| 2026-11-29 03:02:44 | [hexga_geometry](https://crates.io/crates/hexga_geometry) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 03:11:14 | [xorevia-gateway](https://crates.io/crates/xorevia-gateway) | 0.0.1-alpha.2 | 0 | Xorevia 组件：SCGI / uWSGI 协议网关 |
+| 2026-11-29 03:12:58 | [hexga_shader](https://crates.io/crates/hexga_shader) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
+| 2026-11-29 03:15:08 | [xorevia](https://crates.io/crates/xorevia) | 0.0.1-alpha.2 | 0 | 自研 HTTP 内核的高性能 Rust Web 开发框架：/ 托管前端静态资源，/api 为后端预留接口 |
 
 ## Data source
 

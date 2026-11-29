@@ -1,0 +1,28 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T02:25:29.060401Z,rustorb-dds-ros2,0.4.0,0,0,https://github.com/rustorb/rustorb-dds,"The ROS 2 conventions on DDS for rustorb-dds: names, interface types from .msg/.srv, RIHS01 type hashes, node discovery"
+2026-11-29T02:27:06.830259Z,shrewd-rs,0.1.0,0,0,https://github.com/MrTankus/shrewd-rs,A zero-vtable high-performance compression vector engine.
+2026-11-29T02:29:02.236392Z,skeg-config,0.1.0,0,0,https://github.com/skegdb/skeg,Configuration file checking and setting resolution for the skeg server
+2026-11-29T02:31:34.988491Z,xorevia-rt,0.0.1-alpha.2,0,0,,Xorevia 运行时：多线程 runtime、accept 与连接预算、连接循环（keep-alive/pipelining/超时/升级）、优雅关闭
+2026-11-29T02:32:05.303354Z,hexga_logger,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T02:35:29.175373Z,xorevia-errors,0.0.1-alpha.2,0,0,,Xorevia 组件：错误页定制（error_page / recursive_error_pages 的等价物）
+2026-11-29T02:37:57.948963Z,ngal-gui,0.3.0,0,0,https://github.com/nasyt233/ngal-gui,一个用 Rust 编写的galgame引擎，ngal引擎的egui版本
+2026-11-29T02:39:48.182541Z,gpui-rich,0.1.0-pre.1,0,0,,"Non-paginated rich text document model, layout engine, and GPUI editor/renderer"
+2026-11-29T02:42:18.557092Z,hexga_env,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T02:44:39.714775Z,troupekit-index,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Vector indexes for Troupekit: exact brute force and HNSW, with f16 and i8 quantization and persistable pages."
+2026-11-29T02:44:57.025773Z,troupekit-store-sqlite,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"SQLite storage for Troupekit: checkpoints, memory logs, blobs, a job queue and a usage ledger in one file."
+2026-11-29T02:46:02.243332Z,troupekit-kit,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Ergonomic Troupekit API: one builder or one macro per agent, tool and graph, on top of the Troupekit engine."
+2026-11-29T02:46:06.225824Z,troupekit,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Troupekit entry crate: one builder that wires the stores, the runner and the engines of the Troupekit agent framework."
+2026-11-29T02:46:16.121631Z,troupekit-cli,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,Command line for Troupekit: ingest a folder of documents into a searchable index in one SQLite file.
+2026-11-29T02:47:35.483904Z,snodra-messaging-macros,0.9.0,0,0,https://github.com/snodra/snodra-messaging-rs,"Snodra messaging: #[derive(MessageSchema)], the JSON Schema of a message type (re-exported by snodra-messaging; depend on that crate)"
+2026-11-29T02:47:50.287682Z,kailash-client,0.9.3,0,0,https://github.com/qiangyt/kailash,"Kailash test-resource service Rust client (generated apis + models, wrapper facade)"
+2026-11-29T02:51:08.397808Z,ketai-i18n,1.0.0,0,0,https://github.com/4t-ritch/ketai,Interface translations (Fluent catalogs) of the ketai music player
+2026-11-29T02:51:09.256592Z,ketai-romanize,1.0.0,0,0,https://github.com/4t-ritch/ketai,"Lyrics romanization with per-segment alignment (Korean, Cyrillic, Japanese, Chinese) for the ketai music player"
+2026-11-29T02:51:25.243806Z,xorevia-proxy,0.0.1-alpha.2,0,0,,Xorevia 的反向代理组件（全自研上游客户端：请求编码、响应解析、头改写、逐跳头清理与 Upgrade 隧道）
+2026-11-29T02:52:31.967262Z,hexga_debug,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T02:55:18.909276Z,xorevia-ws,0.0.1-alpha.2,0,0,,Xorevia 组件：WebSocket（RFC 6455 帧编解码、socket 接管、Hub）
+2026-11-29T02:55:54.655749Z,fixed-hashmap,0.1.0,0,0,https://github.com/tusmah/fixed_hashmap,"A fixed-capacity, allocation-free hashmap for fixed-size byte keys and values"
+2026-11-29T02:57:57.258911Z,dejado,0.1.0,0,0,https://github.com/espeer/dejado,"Execution caching, safe remote execution and introspection at the syscall boundary"
+2026-11-29T03:02:44.837181Z,hexga_geometry,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T03:11:14.191534Z,xorevia-gateway,0.0.1-alpha.2,0,0,,Xorevia 组件：SCGI / uWSGI 协议网关
+2026-11-29T03:12:58.281954Z,hexga_shader,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T03:15:08.840082Z,xorevia,0.0.1-alpha.2,0,0,,自研 HTTP 内核的高性能 Rust Web 开发框架：/ 托管前端静态资源，/api 为后端预留接口
