@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-28T23:24:48.884361Z,icedwright-audit,0.0.1,0,0,https://github.com/sam-ruff/icedwright,Accessibility audits for iced apps: WCAG 2.2 rules over the icedwright semantic tree and the rendered frame
+2026-11-28T23:25:18.031465Z,prodrome-fpl,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The evaluator of FPL: fulfillment, explanation, linking, the chain compiler and the next change of a view"
+2026-11-28T23:25:18.309045Z,prodrome-nest,0.10.1,0,0,https://github.com/fulfilium/prodrome,"Histories of a prodrome held in registers, and nests of them"
+2026-11-28T23:27:54.764486Z,starloom,0.3.0,0,0,https://github.com/eg013ra1n/starloom,"The astrophotography stacking kernel: geometry, resampling, FITS/XISF writing, calibration, registration, integration and drizzle"
+2026-11-28T23:28:05.529207Z,hexga_ui,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T23:28:34.261808Z,nakkash-text,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T23:31:48.031461Z,gluon-macros,0.1.0,0,0,,Procedural macros for gluon
+2026-11-28T23:34:39.322952Z,icedwright-cli,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"cargo icedwright: review visual snapshots, merge coverage, open traces in studio and list audit rules"
+2026-11-28T23:35:47.891751Z,prodrome-store,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The store of a prodrome on disk and in memory: its files, its lock, replicas, doors and frontiers"
+2026-11-28T23:38:18.935008Z,hexga_hud,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T23:38:40.743373Z,nakkash-import,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T23:39:23.89707Z,vbsd-net,0.1.0,0,0,https://github.com/fedor4445/vbsd,"A terminal UI to set up networking on a vanilla FreeBSD router: interfaces, IPv4 and IPv6, VLANs, routes"
+2026-11-28T23:39:27.137818Z,vbsd-fw,0.1.0,0,0,https://github.com/fedor4445/vbsd,"A terminal UI to set up NAT, port forwards and a basic firewall policy in pf.conf on a vanilla FreeBSD router"
+2026-11-28T23:39:30.511298Z,vbsd-vpn,0.1.0,0,0,https://github.com/fedor4445/vbsd,"A terminal UI to set up WireGuard tunnels on a vanilla FreeBSD router, locally or over ssh"
+2026-11-28T23:39:33.493694Z,vbsd-dhcp,0.1.0,0,0,https://github.com/fedor4445/vbsd,"A terminal UI for the DHCP server (Kea DHCPv4) on a vanilla FreeBSD router: subnets, pools and options, locally or over ssh"
+2026-11-28T23:39:36.334118Z,vbsd-dns,0.1.0,0,0,https://github.com/fedor4445/vbsd,"A terminal UI for the DNS resolver (Unbound) on a vanilla FreeBSD router, locally or over ssh"
+2026-11-28T23:39:39.697047Z,vbsd-devices,0.1.0,0,0,https://github.com/fedor4445/vbsd,"A terminal UI for DHCP reservations and local names on a vanilla FreeBSD router (Kea, optionally AdGuard Home)"
+2026-11-28T23:42:30.337248Z,tree-sitter-wafl,1.0.0,0,0,https://codeberg.org/otom/tree-sitter-wafl,Wafl grammar for tree-sitter
+2026-11-28T23:43:59.823564Z,pisolino,0.17.0,0,0,https://github.com/tonanywhere/pisolino,Hibernate idle terminal agents and resume their saved conversations
+2026-11-28T23:44:12.351092Z,icedwright-explore,0.0.1,0,0,https://github.com/sam-ruff/icedwright,Property-based and model-based exploration of iced apps over the icedwright semantic tree
+2026-11-28T23:46:17.37642Z,prodrome-tags,0.10.1,0,0,https://github.com/fulfilium/prodrome,Mergeable tag sets over a prodrome store
+2026-11-28T23:48:32.16893Z,hexga_interface,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T23:48:46.370877Z,nakkash-expr,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-28T23:49:21.828364Z,log-view-rs,0.1.0,0,0,https://gitlab.com/sagarsabu/log-view-rs,"A fast, local desktop viewer for massive log files, with regex classifications and exclusions"
+2026-11-28T23:50:39.052723Z,turbospark-acp,0.11.0,0,0,https://github.com/whit3rabbit/turbospark,"Agent Client Protocol adapter: JSON-RPC over stdio so an editor can drive a local TurboSpark session. No sockets, no network."
+2026-11-28T23:53:52.539486Z,icedwright-remote,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"Drive a running iced app through icedwright-probe's endpoint, with the harness's locators, actions and expect"
+2026-11-28T23:56:30.736473Z,vbsd-ids,0.1.1,0,0,https://github.com/fedor4445/vbsd,"A terminal UI for Suricata alerts and rule management on a FreeBSD router (read-only over ssh, or local with a small sudo helper)"
+2026-11-28T23:56:35.007579Z,rs-reals2zeek,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-reals2zeek,Convert f32 reals to zeek (seekable zstd) format
+2026-11-28T23:56:42.652093Z,prodrome-todo,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The todo schema as data: its events, its payload, its vocabulary and its registers"
+2026-11-28T23:58:45.56094Z,hexga_db,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-28T23:58:52.151939Z,nakkash-scene,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T00:00:03.657435Z,oxeon-diagnostics,0.0.1,0,0,https://github.com/kcuwashere/oxeon,Source spans and diagnostics for the Oxeon compiler.
+2026-11-29T00:00:04.340054Z,oxeon-runtime,0.0.1,0,0,https://github.com/kcuwashere/oxeon,"Sandboxed WebAssembly runtime for Oxeon modules, built on Wasmtime."
+2026-11-29T00:00:04.821462Z,oxeon-shim,0.0.1,0,0,https://github.com/kcuwashere/oxeon,"Native Rust implementation of the Oxeon mod API, so mods can also compile as Bevy plugins."
+2026-11-29T00:00:08.212655Z,oxeon-syntax,0.0.1,0,0,https://github.com/kcuwashere/oxeon,"Lexer, parser and AST for the Oxeon language."
+2026-11-29T00:00:10.627848Z,oxeon-types,0.0.1,0,0,https://github.com/kcuwashere/oxeon,"Name resolution, type checking and trait solving for Oxeon."
+2026-11-29T00:00:41.343716Z,vbsd-install,0.1.0,0,0,https://github.com/fedor4445/vbsd,"Choose which tools of vbsd, a FreeBSD router toolkit, to put on a FreeBSD router, see why, and look at their health"
+2026-11-29T00:01:50.001229Z,livre-font-data,0.1.0,0,0,https://github.com/bdura/livre,"The Adobe Glyph List and the Core 14 font metrics, as lookup tables for Livre"
+2026-11-29T00:02:24.574443Z,egui_mineral_model,0.0.0,0,0,https://github.com/lajosbencz/egui_mineral,"Placeholder for egui_mineral_model, part of the egui_mineral UI framework; releases follow."
+2026-11-29T00:03:56.283287Z,icedwright-mcp,0.0.1,0,0,https://github.com/sam-ruff/icedwright,An MCP server that lets an agent drive a running iced app through icedwright-remote
+2026-11-29T00:05:00.644557Z,winshim,0.1.0,0,0,https://github.com/Araxeus/vendorfiles-rs,"A 40 KB Windows launcher that exposes a program, or a .cmd, .bat or .ps1 script, as an .exe command"
+2026-11-29T00:05:07.808058Z,layton,0.1.0,0,0,https://github.com/m1guelpf/layton-rs,GDS parser for Professor Layton and the Curious Village puzzles
+2026-11-29T00:05:52.923173Z,fast-hrv,0.10.0,0,0,https://github.com/omrylcn/fast_hrv,"Heart rate variability (HRV) from ECG: cleaning, R peaks, artifact correction or exclusion, signal quality, NeuroKit2-equivalent metrics, live streaming identical to batch, per-window validity verdic…"
+2026-11-29T00:07:09.858732Z,prodrome-reading,0.10.1,0,0,https://github.com/fulfilium/prodrome,"The readings of a schema's history: its price, its history as a function of time, its binding for FPL and its row in a list"
+2026-11-29T00:07:26.045078Z,druggie-contract,0.1.0,0,0,https://github.com/forever-and-ever/druggie,"Druggie's product identity and native UI contract, independent of any tester"
+2026-11-29T00:07:33.722724Z,druggie-engine,0.1.0,0,0,https://github.com/forever-and-ever/druggie,"Druggie's pharmacokinetic model, its audited evidence ledger and the posterior sealed to it"
+2026-11-29T00:07:44.92577Z,nakkash-gpu,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T00:07:48.935953Z,druggie,0.1.0,0,0,https://github.com/forever-and-ever/druggie,Bayesian calculator of caffeine and its metabolites remaining in the body
+2026-11-29T00:08:58.761542Z,hexga_multiplayer,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T00:10:16.585351Z,oxeon-mir,0.0.1,0,0,https://github.com/kcuwashere/oxeon,Mid-level IR and borrow checking for Oxeon.
+2026-11-29T00:12:20.907002Z,xget,0.1.0,0,0,https://github.com/JustRoccat/xget,"xget: fast multi-connection download manager for the terminal: segmented Range downloads, queue, torrents, and curl-like requests."
+2026-11-29T00:13:59.748739Z,icedwright-studio,0.0.1,0,0,https://github.com/sam-ruff/icedwright,"The icedwright trace viewer, inspector, recorder and headed view, built with iced and iced-cube"
+2026-11-29T00:17:35.705036Z,prodrome-core,0.10.1,0,0,https://github.com/fulfilium/prodrome,"A temporal, content-addressed event database with fulfillment-priority semantics"
+2026-11-29T00:17:50.196328Z,nakkash-raster,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T00:18:26.37913Z,glidex-ops,0.2.1,0,0,https://github.com/CMKL-APEX/glidex-commons,"Long operations as records in a glidex-raftstore table: followed by id, cancelled through their spec, changed in one transaction, a retried start answering the running one (spec/34-operations.md)"
+2026-11-29T00:18:44.296386Z,aoc-toolkit,0.1.0-alpha.1,0,0,https://github.com/KyrboForge/aoc-toolkit,A toolkit for solving Advent of Code problems
+2026-11-29T00:19:12.206244Z,hexga_platform,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T00:20:19.892864Z,oxeon-codegen,0.0.1,0,0,https://github.com/kcuwashere/oxeon,WebAssembly code generation for Oxeon.
