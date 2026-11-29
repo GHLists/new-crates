@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T14:19:00.839929Z,litz-asm,0.13.0,0,0,https://github.com/Litz-Sim/litz,Assemble hand-written machine code into the flat image a Litz board runs.
+2026-11-29T14:25:02.16098Z,workforce-planning-management-domain,0.1.0,0,0,https://github.com/workforce-planning-management/workforce-planning-management/workforce-planning-management-service-with-rust/crates/workforce-planning-management-domain,"Workforce Planning Management (WPM): the domain logic and business rules, DB-free and clock-free, apart from the web routes and the database storage of the service."
+2026-11-29T14:25:27.812691Z,konomanoasa-tree-sitter-rust,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-rust,Tree-sitter grammar for Rust.
+2026-11-29T14:27:12.764176Z,hazard3-hcsr505,0.3.0,0,0,https://github.com/jorgeandrecastro/hazard3-hcsr505,Minimal async no_std driver for the HC-SR505 PIR sensor via Embassy.
+2026-11-29T14:29:08.872418Z,pnwkit-core-rs,1.0.0,0,0,https://github.com/LeTrollologist/pnwkit,"Core query builder and runtime for pnwkit-rs, a Politics and War API wrapper."
+2026-11-29T14:31:13.868673Z,pnwkit-rs,3.0.0,0,0,https://github.com/LeTrollologist/pnwkit,A Rust wrapper for the Politics and War API.
+2026-11-29T14:32:18.6832Z,mc-bridge,0.1.0,0,0,https://github.com/Sol1de/mc-bridge,Minecraft facade for native code running inside a Java 21 JVM on Windows x64
+2026-11-29T14:34:24.573725Z,konectl-gui,0.4.0,0,0,https://github.com/Bl4ckspell7/konectl,Desktop app to configure the ROCCAT Kone Pro Air mouse on Linux (unofficial)
+2026-11-29T14:34:51.495034Z,downkit-cli,0.1.0,0,0,https://github.com/ferrole/downkit,`dk` command line downloader built on downkit: resumable batch downloads with an aria2-style console readout
+2026-11-29T14:35:19.856885Z,grepvine,0.1.0,0,0,https://github.com/lhdjung/grepvine,"Terminal UI for searching text, PDFs and office documents, built on ripgrep-all"
+2026-11-29T14:37:26.910195Z,memory-module,0.4.0,0,0,https://github.com/Itsusinn/memory-module-rs.git,Rust PE memory loader with optional Windows module registration
+2026-11-29T14:37:50.009319Z,themis-icp,0.5.0,0,0,https://github.com/lcsavb/themis,"Themis: assinatura digital ICP-Brasil (PAdES) de PDFs via VIDaaS, SafeWeb e Bird ID."
+2026-11-29T14:41:41.146383Z,stoic-lang,0.1.0,0,0,https://github.com/stoic-lang/stoic,"A spec language for AI coding agents: compiles specs to English, locks the tests they define, and verifies the results"
+2026-11-29T14:46:36.519834Z,lune-pty,0.1.0,0,0,https://github.com/cradiy/lune,PTY process lifecycle and byte transport
+2026-11-29T14:46:37.737406Z,lune-text,0.1.0,0,0,https://github.com/cradiy/lune,Bounded incremental grapheme updates and Unicode column widths
+2026-11-29T14:46:38.300609Z,lune-vt,0.1.0,0,0,https://github.com/cradiy/lune,Incremental VT protocol parsing
+2026-11-29T14:46:40.987847Z,lune-kitty-graphics,0.1.0,0,0,https://github.com/cradiy/lune,Kitty terminal graphics protocol
+2026-11-29T14:46:43.435822Z,lune-terminal,0.1.0,0,0,https://github.com/cradiy/lune,Terminal state and screen storage
+2026-11-29T14:52:23.493625Z,portunus,0.0.1,0,0,https://github.com/kestrava/portunus,"Self-hosted game server manager. Early placeholder, nothing usable yet."
+2026-11-29T14:52:30.767122Z,authr_common,0.1.0,0,0,https://github.com/joatloa/authr,Shared domain types for the authr crates.
+2026-11-29T14:55:27.448675Z,authr_oauth,0.1.0,0,0,https://github.com/joatloa/authr,OAuth 2.0 and OpenID Connect integrations for authr.
+2026-11-29T14:56:21.200472Z,type-level-enum,0.1.0,0,0,https://github.com/danielhenrymantilla/type-level-enum.rs,"DIY `const`-generic `enum`s, sort to speak: define `enum`s which the macro lifts to the type-generic realm!"
+2026-11-29T14:57:57.851454Z,inctype,0.0.1,0,0,https://github.com/bodoni/inctype,The package provides incremental font transfer.
+2026-11-29T14:58:59.862292Z,authr_core,0.1.0,0,0,https://github.com/joatloa/authr,Core authentication primitives and abstractions for authr.
+2026-11-29T14:59:17.667152Z,authr_database,0.1.0,0,0,https://github.com/joatloa/authr,Database implementations for authr.
+2026-11-29T14:59:49.39977Z,authr_operations,0.1.0,0,0,https://github.com/joatloa/authr,Framework-independent authentication use cases for authr.
+2026-11-29T15:02:19.32873Z,lune-tty,0.1.0,0,0,https://github.com/cradiy/lune,A GPU-accelerated Wayland terminal emulator for Linux
+2026-11-29T15:04:08.194159Z,authr_http,0.1.0,0,0,https://github.com/joatloa/authr,Actix Web integration for authr.
+2026-11-29T15:08:27.88132Z,par1-format,0.0.1,0,0,https://github.com/yshcz/par1,"Apache Parquet wire format, Thrift serialization, and file framing for par1"
+2026-11-29T15:08:31.125679Z,par1-compress,0.0.1,0,0,https://github.com/yshcz/par1,Page compression codecs and reusable segment buffers for par1
+2026-11-29T15:08:32.735987Z,par1-kernel,0.0.1,0,0,https://github.com/yshcz/par1,"Low-level Apache Parquet encoding, compaction, dictionary, and statistics kernels for par1"
+2026-11-29T15:08:35.34406Z,par1-arrow,0.0.1,0,0,https://github.com/yshcz/par1,"Shared Arrow <-> Parquet schema mapping, nested level computation, and leaf normalization for par1"
+2026-11-29T15:08:37.94346Z,par1-writer,0.0.1,0,0,https://github.com/yshcz/par1,Apache Parquet writer for Apache Arrow record batches
+2026-11-29T15:09:51.74582Z,urdr-model,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr data model: normalized text, messages, trees, reports. Part of urdr, not meant for use on its own"
+2026-11-29T15:09:53.616784Z,urdr-config,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr configuration: sources, profiles, categories. Part of urdr, not meant for use on its own"
+2026-11-29T15:09:55.16359Z,urdr-decode,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr parsing: nested decoding of JSON, escapes, URL encoding, base64, JWT. Part of urdr, not meant for use on its own"
+2026-11-29T15:09:55.547603Z,urdr-source,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr log sources: files of JSONL or lines. Part of urdr, not meant for use on its own"
+2026-11-29T15:09:57.453597Z,urdr-engine,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr profile engine: rules, rows, trace, checks. Part of urdr, not meant for use on its own"
+2026-11-29T15:10:04.774492Z,headmatter,0.1.0,0,0,https://github.com/ltoddy/rust-projects,"Zero-copy frontmatter splitting: separate a document's metadata block from its body without copying either, made by Aries"
+2026-11-29T15:11:07.436653Z,gada,0.1.0,0,0,https://github.com/hanuman-rs/jsrt,"A unified JavaScript runtime abstraction for Rust — one API, pluggable V8 / QuickJS / JavaScriptCore backends."
+2026-11-29T15:11:09.459801Z,gada-macros,0.1.0,0,0,https://github.com/hanuman-rs/jsrt,Macros for the gada
+2026-11-29T15:13:25.976133Z,urdr-sanitize,0.1.0,0,0,https://github.com/alnovis/urdr,"urdr sanitizer: allowlists, detectors, pseudonymization tokens. Part of urdr, not meant for use on its own"
+2026-11-29T15:15:41.360472Z,gh-runner-core,0.1.0,0,0,https://github.com/romnn/gh-runner,"Configuration, budgets, scheduling and the provider abstraction of gh-runner."
+2026-11-29T15:16:54.54711Z,gh-runner-tart,0.1.0,0,0,https://github.com/romnn/gh-runner,"The tart provider of gh-runner, which runs each job in a fresh macOS VM on a Mac."
+2026-11-29T15:16:54.612648Z,gh-runner-incus,0.1.0,0,0,https://github.com/romnn/gh-runner,"The incus provider of gh-runner, which runs each job in a fresh incus VM."
+2026-11-29T15:17:01.66321Z,conundrum_lsp,0.0.3,0,0,,Be less dum.
+2026-11-29T15:18:03.044523Z,gh-runner,0.1.0,0,0,https://github.com/romnn/gh-runner,Runs ephemeral self-hosted GitHub Actions runners on one machine.
+2026-11-29T15:20:33.123662Z,fraypad-tray,0.6.4,0,0,https://github.com/fraypad-hq/fraypad,Minimal system tray companion for Fraypad.
