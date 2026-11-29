@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T07:20:47.135045Z,authvon-core,0.7.0,0,0,https://github.com/trexolab-solution/authvon-rust-sdk,"Network-agnostic Ed25519 verification core for Authvon license tokens, domain tokens, and revocation lists. No networking, no filesystem, no clock access."
+2026-11-29T07:22:12.72352Z,sakura-surface,0.1.1,0,0,,Android overlay Surface layer in pure Rust — create ANativeWindow* via libgui C++ ABI
+2026-11-29T07:22:19.045045Z,sakura-touch,0.1.1,0,0,,Android evdev touch listener — passive /dev/input monitor with display rotation mapping
+2026-11-29T07:22:44.471804Z,authvon,0.7.0,0,0,https://github.com/trexolab-solution/authvon-rust-sdk,"Official Rust SDK for the Authvon licensing engine — activation, validation, floating leases, metered usage, and signed artifact downloads. Wraps the network-agnostic authvon-core verification core w…"
+2026-11-29T07:29:28.601706Z,sessvault,0.1.0,0,0,https://github.com/bigwalkdoe/sessvault,"Authenticated, read-safe web dashboard access for AI agents"
+2026-11-29T07:29:46.061606Z,jacobi-macros,0.1.0,0,0,https://github.com/HenryNdubuaku/jacobi,Zero-dependency #[module] and #[derive(Module)] macros for jacobi
+2026-11-29T07:30:50.579641Z,jacobi,0.1.0,0,0,https://github.com/HenryNdubuaku/jacobi,"A machine learning framework for Rust compiled via XLA and PJRT to CPUs, GPUs, and TPUs"
+2026-11-29T07:31:19.939458Z,sgp4-re-optimised-hzlmaminirinarh,0.0.2,0,0,https://github.com/HZLMaminirinaRH/sgp4-optimized,Un propagateur SGP4 optimisé et parallélisé pour le calcul orbital de satellites
+2026-11-29T07:35:12.719935Z,litz-8051,0.11.0,0,0,https://github.com/Litz-Sim/litz,"A pure-Rust MCS-51 (8051) interpreter for Litz: the 8051 core, its SFRs, timers, UART and interrupts, and an STC89C52RC board backend."
+2026-11-29T07:36:01.80024Z,litz-ch32v003,0.11.0,0,0,https://github.com/Litz-Sim/litz,"A pure-Rust CH32V003 interpreter for Litz: the QingKe V2A RISC-V core, its PFIC, timers, USART, I2C, SPI and ADC, and a board backend."
+2026-11-29T07:36:33.0592Z,litz-rp2350,0.11.0,0,0,https://github.com/Litz-Sim/litz,"RP2350 (Raspberry Pi Pico 2) chip backend: ARMv8-M Cortex-M33 and Hazard3 RV32IMAC cores, chosen by OTP ARCHSEL, and the peripherals a Pico 2 firmware drives."
+2026-11-29T07:36:42.755925Z,octara-kernel,0.0.15,0,0,https://github.com/octoii-works/octara,Hardware-oriented data structures for the Octara engine.
+2026-11-29T07:37:15.433126Z,octara-render-vulkan,0.0.15,0,0,https://github.com/octoii-works/octara,Direct Vulkan 1.3 rendering for Octara on Linux.
+2026-11-29T07:46:43.651069Z,tempo-ui,0.5.1,0,0,https://github.com/AxlumLab/TempoUI,"Tempo UI — a crisp, cross-platform Slint component library and Rust host helpers"
+2026-11-29T07:51:22.606209Z,logklerk,0.0.3,0,0,https://github.com/regawaras/lk,Lightning-fast terminal journaling and timestamp logger into a plain Markdown vault.
+2026-11-29T07:51:30.350629Z,remedy-lua-derive,0.4.0,0,0,https://github.com/AhmiDarrow/RemedyLua,#[derive(UserData)] and #[lua_methods] for remedy-lua (use them through remedy-lua's `derive` feature).
+2026-11-29T07:51:34.274723Z,remedy-lua-cli,0.4.0,0,0,https://github.com/AhmiDarrow/RemedyLua,"The `rlua` command for RemedyLua: type-check .rlua/.lua files with rustc-style diagnostics, run scripts under sandbox limits, and format source."
+2026-11-29T07:51:34.547169Z,remedy-lua-lsp,0.4.0,0,0,https://github.com/AhmiDarrow/RemedyLua,"A minimal language server for RemedyLua (.rlua/.lua): diagnostics from the gradual type checker and hover types, over stdio."
+2026-11-29T07:53:00.983846Z,foundation_ui_wire,0.0.7,0,0,https://github.com/ewe-studios/ewe_platform,Verified FlatBuffers readers and writers for the user interface wire format.
+2026-11-29T07:57:39.166893Z,stdb-error,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,Shared error type (DbError / DbResult) for SpacetimeDB modules.
+2026-11-29T07:57:53.453865Z,stdb-validate,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,Input validation helpers for SpacetimeDB reducers.
+2026-11-29T07:57:55.813068Z,stdb-uuid,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,Uuid v4/v7 generation for SpacetimeDB reducers.
+2026-11-29T07:57:58.118996Z,stdb-dice,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,Dice rolls on top of the SpacetimeDB reducer RNG.
+2026-11-29T07:58:00.307269Z,stdb-duration,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,Duration and Timestamp helpers for SpacetimeDB modules.
+2026-11-29T08:00:23.061798Z,tui-clock,0.1.0,0,0,https://github.com/HideshBalaji/tui-clock,A customizable terminal clock that can sit in the corner of every terminal
+2026-11-29T08:07:30.990195Z,stdb-services,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,The impl_services! macro: per-domain service structs over a SpacetimeDB ReducerContext.
+2026-11-29T08:17:31.377263Z,stdb-signal,0.3.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,"In-module signal bus for SpacetimeDB: sync handlers in the same transaction, deferred handlers in their own."
+2026-11-29T08:18:14.137738Z,octara-desktop-shell,0.0.15,0,0,https://github.com/octoii-works/octara,"Desktop trays, global shortcuts, and startup registration for Octara."
+2026-11-29T08:18:16.294186Z,octara-network,0.0.15,0,0,https://github.com/octoii-works/octara,Reactive network connectivity for Octara.
+2026-11-29T08:18:17.168393Z,octara-notifications,0.0.15,0,0,https://github.com/octoii-works/octara,Local notifications and push registration for Octara.
+2026-11-29T08:18:21.346181Z,octara-secure-store,0.0.15,0,0,https://github.com/octoii-works/octara,Platform credential storage for Octara.
+2026-11-29T08:18:22.229032Z,octara-share,0.0.15,0,0,https://github.com/octoii-works/octara,Native sharing for Octara.
+2026-11-29T08:20:46.294531Z,octara-storage,0.0.15,0,0,https://github.com/octoii-works/octara,App directories and atomic persistence for Octara.

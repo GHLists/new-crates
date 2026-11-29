@@ -8,31 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 07:19 UTC
+## Latest list — 2026-11-29 08:21 UTC
 
-New crates published between 2026-11-29 06:20 UTC and 2026-11-29 07:19 UTC.
+New crates published between 2026-11-29 07:19 UTC and 2026-11-29 08:21 UTC.
 
-[Full CSV](data/new-crates-2026-11-29T07-19-22-529883Z.csv)
+[Full CSV](data/new-crates-2026-11-29T08-21-33-813018Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 06:25:52 | [personalized-song-gift](https://crates.io/crates/personalized-song-gift) | 0.1.0 | 0 | A personalized song gift with their name in the chorus, written from your story… |
-| 2026-11-29 06:29:05 | [kumosql-assets](https://crates.io/crates/kumosql-assets) | 0.1.0 | 0 | Tableau workbooks (.twb/.twbx) as compact views with verified in-place patches,… |
-| 2026-11-29 06:31:59 | [algo-search](https://crates.io/crates/algo-search) | 0.1.0 | 0 | Branchless search primitives for sorted slices |
-| 2026-11-29 06:39:04 | [kumosql-mcp](https://crates.io/crates/kumosql-mcp) | 0.1.0 | 0 | Agent-facing stdio MCP server for KumoSQL: 24 bounded analyst tools over one lo… |
-| 2026-11-29 06:39:52 | [algo-rng](https://crates.io/crates/algo-rng) | 0.1.0 | 0 | Deterministic PRNGs: SplitMix64, Xorshift128+, PCG32 |
-| 2026-11-29 06:41:42 | [device-resource-utility](https://crates.io/crates/device-resource-utility) | 0.1.1 | 0 | Device Resource Utility - local-first device resource measurement and efficienc… |
-| 2026-11-29 06:44:15 | [solana-amm-quote](https://crates.io/crates/solana-amm-quote) | 0.1.0 | 0 | Offline pool decoding, exact-rounding quotes and swap instructions for PumpSwap… |
-| 2026-11-29 06:44:16 | [solana-token-risk](https://crates.io/crates/solana-token-risk) | 0.1.0 | 0 | Offline red-flag checks for Solana tokens: mint/freeze authority, risky Token-2… |
-| 2026-11-29 06:47:29 | [bunny-ui-formats](https://crates.io/crates/bunny-ui-formats) | 0.6.0 | 0 | The file formats, digests and signatures of bunny-ui on the standard library al… |
-| 2026-11-29 06:47:31 | [bunny-ui-release](https://crates.io/crates/bunny-ui-release) | 0.6.0 | 0 | The release contract of bunny-ui: manifests, channels, versions and targets tha… |
-| 2026-11-29 06:47:41 | [bunny-ui-updater](https://crates.io/crates/bunny-ui-updater) | 0.6.0 | 0 | The self-updater of bunny-ui apps: check a feed, download, verify the Ed25519 s… |
-| 2026-11-29 06:48:05 | [bunny-ui-shell](https://crates.io/crates/bunny-ui-shell) | 0.6.0 | 0 | The Trinity shell target of bunny-ui — the engine as a zero-import Wasm guest t… |
-| 2026-11-29 06:48:41 | [kumosql-ui](https://crates.io/crates/kumosql-ui) | 0.1.0 | 0 | Local browser UI for KumoSQL: an Axum server bound to 127.0.0.1 with a strict r… |
-| 2026-11-29 06:49:36 | [fresco-charts](https://crates.io/crates/fresco-charts) | 0.8.7 | 0 | The plychart chart catalog for the fresco UI engine: 21 chart types on the exac… |
-| 2026-11-29 06:52:26 | [canonic-process-kit](https://crates.io/crates/canonic-process-kit) | 0.9.0 | 0 | Per-user background process lifetime, local IPC and detached startup |
-| 2026-11-29 06:58:26 | [kumosql](https://crates.io/crates/kumosql) | 0.1.0 | 0 | The unified `kumosql` command line: every KumoSQL-Rust tool (proving, rewriting… |
-| 2026-11-29 07:07:05 | [monaa-guard](https://crates.io/crates/monaa-guard) | 0.1.0 | 0 | Open-source Apache-2.0 Pure-Rust MCP 2026-07-28 wire firewall, local token comp… |
+| 2026-11-29 07:20:47 | [authvon-core](https://crates.io/crates/authvon-core) | 0.7.0 | 0 | Network-agnostic Ed25519 verification core for Authvon license tokens, domain t… |
+| 2026-11-29 07:22:12 | [sakura-surface](https://crates.io/crates/sakura-surface) | 0.1.1 | 0 | Android overlay Surface layer in pure Rust — create ANativeWindow* via libgui C… |
+| 2026-11-29 07:22:19 | [sakura-touch](https://crates.io/crates/sakura-touch) | 0.1.1 | 0 | Android evdev touch listener — passive /dev/input monitor with display rotation… |
+| 2026-11-29 07:22:44 | [authvon](https://crates.io/crates/authvon) | 0.7.0 | 0 | Official Rust SDK for the Authvon licensing engine — activation, validation, fl… |
+| 2026-11-29 07:29:28 | [sessvault](https://crates.io/crates/sessvault) | 0.1.0 | 0 | Authenticated, read-safe web dashboard access for AI agents |
+| 2026-11-29 07:29:46 | [jacobi-macros](https://crates.io/crates/jacobi-macros) | 0.1.0 | 0 | Zero-dependency #[module] and #[derive(Module)] macros for jacobi |
+| 2026-11-29 07:30:50 | [jacobi](https://crates.io/crates/jacobi) | 0.1.0 | 0 | A machine learning framework for Rust compiled via XLA and PJRT to CPUs, GPUs,… |
+| 2026-11-29 07:31:19 | [sgp4-re-optimised-hzlmaminirinarh](https://crates.io/crates/sgp4-re-optimised-hzlmaminirinarh) | 0.0.2 | 0 | Un propagateur SGP4 optimisé et parallélisé pour le calcul orbital de satellites |
+| 2026-11-29 07:35:12 | [litz-8051](https://crates.io/crates/litz-8051) | 0.11.0 | 0 | A pure-Rust MCS-51 (8051) interpreter for Litz: the 8051 core, its SFRs, timers… |
+| 2026-11-29 07:36:01 | [litz-ch32v003](https://crates.io/crates/litz-ch32v003) | 0.11.0 | 0 | A pure-Rust CH32V003 interpreter for Litz: the QingKe V2A RISC-V core, its PFIC… |
+| 2026-11-29 07:36:33 | [litz-rp2350](https://crates.io/crates/litz-rp2350) | 0.11.0 | 0 | RP2350 (Raspberry Pi Pico 2) chip backend: ARMv8-M Cortex-M33 and Hazard3 RV32I… |
+| 2026-11-29 07:36:42 | [octara-kernel](https://crates.io/crates/octara-kernel) | 0.0.15 | 0 | Hardware-oriented data structures for the Octara engine. |
+| 2026-11-29 07:37:15 | [octara-render-vulkan](https://crates.io/crates/octara-render-vulkan) | 0.0.15 | 0 | Direct Vulkan 1.3 rendering for Octara on Linux. |
+| 2026-11-29 07:46:43 | [tempo-ui](https://crates.io/crates/tempo-ui) | 0.5.1 | 0 | Tempo UI — a crisp, cross-platform Slint component library and Rust host helpers |
+| 2026-11-29 07:51:22 | [logklerk](https://crates.io/crates/logklerk) | 0.0.3 | 0 | Lightning-fast terminal journaling and timestamp logger into a plain Markdown v… |
+| 2026-11-29 07:51:30 | [remedy-lua-derive](https://crates.io/crates/remedy-lua-derive) | 0.4.0 | 0 | #[derive(UserData)] and #[lua_methods] for remedy-lua (use them through remedy-… |
+| 2026-11-29 07:51:34 | [remedy-lua-cli](https://crates.io/crates/remedy-lua-cli) | 0.4.0 | 0 | The `rlua` command for RemedyLua: type-check .rlua/.lua files with rustc-style… |
+| 2026-11-29 07:51:34 | [remedy-lua-lsp](https://crates.io/crates/remedy-lua-lsp) | 0.4.0 | 0 | A minimal language server for RemedyLua (.rlua/.lua): diagnostics from the grad… |
+| 2026-11-29 07:53:00 | [foundation_ui_wire](https://crates.io/crates/foundation_ui_wire) | 0.0.7 | 0 | Verified FlatBuffers readers and writers for the user interface wire format. |
+| 2026-11-29 07:57:39 | [stdb-error](https://crates.io/crates/stdb-error) | 0.3.0 | 0 | Shared error type (DbError / DbResult) for SpacetimeDB modules. |
+| 2026-11-29 07:57:53 | [stdb-validate](https://crates.io/crates/stdb-validate) | 0.3.0 | 0 | Input validation helpers for SpacetimeDB reducers. |
+| 2026-11-29 07:57:55 | [stdb-uuid](https://crates.io/crates/stdb-uuid) | 0.3.0 | 0 | Uuid v4/v7 generation for SpacetimeDB reducers. |
+| 2026-11-29 07:57:58 | [stdb-dice](https://crates.io/crates/stdb-dice) | 0.3.0 | 0 | Dice rolls on top of the SpacetimeDB reducer RNG. |
+| 2026-11-29 07:58:00 | [stdb-duration](https://crates.io/crates/stdb-duration) | 0.3.0 | 0 | Duration and Timestamp helpers for SpacetimeDB modules. |
+| 2026-11-29 08:00:23 | [tui-clock](https://crates.io/crates/tui-clock) | 0.1.0 | 0 | A customizable terminal clock that can sit in the corner of every terminal |
+| 2026-11-29 08:07:30 | [stdb-services](https://crates.io/crates/stdb-services) | 0.3.0 | 0 | The impl_services! macro: per-domain service structs over a SpacetimeDB Reducer… |
+| 2026-11-29 08:17:31 | [stdb-signal](https://crates.io/crates/stdb-signal) | 0.3.0 | 0 | In-module signal bus for SpacetimeDB: sync handlers in the same transaction, de… |
+| 2026-11-29 08:18:14 | [octara-desktop-shell](https://crates.io/crates/octara-desktop-shell) | 0.0.15 | 0 | Desktop trays, global shortcuts, and startup registration for Octara. |
+| 2026-11-29 08:18:16 | [octara-network](https://crates.io/crates/octara-network) | 0.0.15 | 0 | Reactive network connectivity for Octara. |
+| 2026-11-29 08:18:17 | [octara-notifications](https://crates.io/crates/octara-notifications) | 0.0.15 | 0 | Local notifications and push registration for Octara. |
+| 2026-11-29 08:18:21 | [octara-secure-store](https://crates.io/crates/octara-secure-store) | 0.0.15 | 0 | Platform credential storage for Octara. |
+| 2026-11-29 08:18:22 | [octara-share](https://crates.io/crates/octara-share) | 0.0.15 | 0 | Native sharing for Octara. |
+| 2026-11-29 08:20:46 | [octara-storage](https://crates.io/crates/octara-storage) | 0.0.15 | 0 | App directories and atomic persistence for Octara. |
 
 ## Data source
 
