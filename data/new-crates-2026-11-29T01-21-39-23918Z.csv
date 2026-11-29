@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T00:23:14.061982Z,mowa-anchor,0.7.0,0,0,https://github.com/mowaos/mowa-kernel,"Anchors for MO·WA verification bundles: RFC 9162 Merkle leaves, trees, inclusion proofs and signed checkpoints"
+2026-11-29T00:27:55.517732Z,nakkash-fill,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T00:28:00.960332Z,prodrome-cli,0.10.1,0,0,https://github.com/fulfilium/prodrome,"A command line over a Prodrome store: append todos, price them, and fold the store at any instant"
+2026-11-29T00:28:56.249745Z,emeans-gpu,0.1.0,0,0,https://github.com/4thel00z/emeans,"Mini-batch k-means with revival (e-means) on Burn (CPU, wgpu, CUDA) and hand-written PTX tensor-core kernels"
+2026-11-29T00:29:25.555672Z,hexga_gizmo,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T00:30:15.156704Z,oxeon-compiler,0.0.1,0,0,https://github.com/kcuwashere/oxeon,Compiler driver tying together the Oxeon compilation pipeline.
+2026-11-29T00:35:12.020911Z,vsql-sqlx,1.6.0,0,0,https://github.com/elliotchance/vsql-rust,"An sqlx driver for vsql, an embedded SQL database"
+2026-11-29T00:38:01.574554Z,nakkash-query,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T00:38:24.633247Z,prodrome-github,0.10.1,0,0,https://github.com/fulfilium/prodrome,"Mirror a repository's GitHub issues into a Prodrome store, and record priced proposals as claims"
+2026-11-29T00:39:38.92454Z,hexga_gpu,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T00:39:53.213256Z,cargo-qualify-cargo,0.0.0,0,0,,Empty initial release of the Cargo workspace plugin for Qualify.
+2026-11-29T00:40:09.528009Z,troupekit-trace,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Zero-dependency trace spans, sinks and viewers for the Troupekit agent framework."
+2026-11-29T00:40:18.421296Z,troupekit-core,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,Core types and storage traits for the Troupekit agent framework.
+2026-11-29T00:40:20.306513Z,oxeon,0.0.1,0,0,https://github.com/kcuwashere/oxeon,"Rust-like scripting language for modding Bevy games, compiled to sandboxed WebAssembly."
+2026-11-29T00:40:30.173671Z,kat0-pipeline-engine,0.3.1,0,0,https://github.com/luapenguin/kat0-pipeline,"I/O-free DAG scheduler, conditional expression evaluator, retry policy, and declarative workflow planner for kat0-pipeline"
+2026-11-29T00:41:10.218317Z,troupekit-tools,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Tools for the Troupekit agent framework: tool trait, registry, guarded web fetch, web search and declarative HTTP tools."
+2026-11-29T00:41:22.648193Z,troupekit-context,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Memory scopes, chunking, embeddings and hybrid retrieval for the Troupekit agent framework."
+2026-11-29T00:41:32.296177Z,troupekit-providers,0.3.1,0,0,https://github.com/ChaoticQubit/troupekit,"Model providers for the Troupekit agent framework: wire protocols, catalog, transports and middleware."
+2026-11-29T00:44:13.566912Z,sovgate,0.0.1,0,0,,Official Sovgate Rust SDK. Coming soon.
+2026-11-29T00:45:58.510214Z,juice-remote-core,0.1.0,0,0,https://github.com/kikigogo9/juice-remote-rust,"Pure protocol data, multipart codec, task traits, and registry for the Juice Remote Channel protocol."
+2026-11-29T00:46:05.022374Z,juice-remote,0.1.0,0,0,https://github.com/kikigogo9/juice-remote-rust,"Tokio runtime + public API for the Juice Remote Channel client: RemoteService, transport, reconnect, dispatch, events."
+2026-11-29T00:46:21.678594Z,juice-remote-cli,0.1.0,0,0,https://github.com/kikigogo9/juice-remote-rust,"CLI adapter for application-owned juice-remote executables: argument parsing, config resolution, tracing, and Ctrl-C wiring."
+2026-11-29T00:48:08.283259Z,nakkash-vector,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T00:49:52.352133Z,hexga_cpu,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T00:51:32.141921Z,memcall,0.0.0,0,0,,Placeholder for the memcall project
+2026-11-29T00:55:44.709496Z,hellnah-engine,0.1.0,0,0,https://github.com/romnn/hellnah,Decides coding-agent shell commands and file-tool calls against a policy
+2026-11-29T00:56:26.148971Z,hellnah,0.1.0,0,0,https://github.com/romnn/hellnah,Permission engine for coding-agent shell commands and file-tool calls
+2026-11-29T00:58:15.987105Z,nakkash-postscript,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T01:00:05.628558Z,hexga_hot_reload,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T01:01:33.996951Z,oxeon-cli,0.0.1,0,0,https://github.com/kcuwashere/oxeon,Command-line interface for the Oxeon compiler.
+2026-11-29T01:02:08.875779Z,rind-openmls,0.6.0,0,0,https://github.com/kixel-ai/rind,OpenMLS crypto provider backed by rind
+2026-11-29T01:04:20.206742Z,blackhole-check,0.0.0,0,0,https://github.com/gaspardip/blackhole,Rules that coding agents cannot talk their way around.
+2026-11-29T01:05:46.580549Z,amused-sdk,0.1.0,0,0,https://github.com/olafgrette/amused-sdk-rs,Rust SDK for AMuseD clients and command providers on Linux
+2026-11-29T01:07:56.840627Z,exi,0.0.0,0,0,,W3C EXI 1.0 (libexi)
+2026-11-29T01:08:21.723565Z,nakkash-video,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T01:10:18.424919Z,hexga_scope,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T01:18:37.564859Z,nakkash-ml,0.0.1,0,0,https://github.com/lefinehq/nakkash,"Reserved for nakkash, a motion-graphics renderer; the real crate is published from its repository."
+2026-11-29T01:20:31.668904Z,hexga_load,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T01:20:33.808Z,kxed-runtime,0.0.2-alpha,0,0,https://github.com/StringKe/kxed,"Unified runtime capabilities for kxed: cluster fabric, typed procedures, tasks, events, presence, and stateful residents"
+2026-11-29T01:20:37.453991Z,kxed-plugins,0.0.2-alpha,0,0,https://github.com/StringKe/kxed,Official plugin collection for the kxed Rust backend framework
+2026-11-29T01:21:36.596429Z,netlink_arena,0.1.0,0,0,https://github.com/nocduro/netlink_arena,"Arena-allocated netlink client for Linux: rtnetlink, ethtool, devlink and generic netlink"
