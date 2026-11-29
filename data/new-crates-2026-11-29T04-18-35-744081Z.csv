@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T03:20:13.749096Z,benodb-iceberg,0.17.3,0,0,https://github.com/benolabsai/benodb,"Apache Iceberg format layer for BenoDB: table metadata, Avro manifests, schemas, transforms, values, delete files, and Puffin deletion vectors"
+2026-11-29T03:21:40.838821Z,mln-rs-builtins,0.0.20,0,0,https://github.com/maplibre/mln-rs,"Part of mln-rs, a Rust port of the MapLibre Native map rendering core. Depend on mln-rs instead."
+2026-11-29T03:22:01.520845Z,mln-rs-image-process,0.0.20,0,0,https://github.com/maplibre/mln-rs,"A layer type for mln-rs that blurs, thresholds, colors and combines what other layers draw"
+2026-11-29T03:22:03.934572Z,mln-rs-location-puck,0.0.20,0,0,https://github.com/maplibre/mln-rs,"A layer type for mln-rs that draws a device's location: a puck, its heading and its accuracy"
+2026-11-29T03:22:06.337412Z,mln-rs-ngon,0.0.20,0,0,https://github.com/maplibre/mln-rs,A layer type for mln-rs that draws a regular polygon at each point of a geometry source
+2026-11-29T03:23:11.632603Z,hexga_test,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T03:27:01.334948Z,maybe_send_sync_macros,0.1.2,0,0,https://github.com/LDeakin/maybe_send_sync,Procedural macros for maybe_send_sync
+2026-11-29T03:29:13.860287Z,ftern-types,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"Exact decimal money, units, rounding, calendars and day counts for the ftern finance engine."
+2026-11-29T03:29:15.595604Z,ftern-lang,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"The Tern language for ftern: lexer, parser and checker for typed, dimensional driver models."
+2026-11-29T03:29:16.523511Z,ftern-engine,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"The ftern model engine: evaluation, versions and scenarios, writeback, queries and explain."
+2026-11-29T03:29:18.309143Z,ftern-ops,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"ftern finance operators: ledger, three statements, cash, FX, consolidation and planning."
+2026-11-29T03:29:18.790324Z,ftern-store,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"The ftern workspace store on DuckDB: canonical schema, append-only writers and a hash-chained audit log."
+2026-11-29T03:29:18.981046Z,cranpose-basisu,0.1.0,0,0,https://github.com/samoylenkodmitry/Cranpose,Cranpose's patched fork of basisu 0.1.0 (forks/README.md in the Cranpose repository). A bit-exact pure-Rust Basis Universal texture transcoder (.ktx2 and .basis).
+2026-11-29T03:29:26.356216Z,cranpose-tiny-skia,0.12.0,0,0,https://github.com/samoylenkodmitry/Cranpose,Cranpose's fork of tiny-skia: a tiny Skia subset ported to Rust.
+2026-11-29T03:31:04.434355Z,xorevia-lite,0.0.1-alpha.2,0,0,,Xorevia 整合包 · Lite：只含协议内核 + 运行时 + 路由 + 处理器 + 中间件链，其余能力按需 opt-in
+2026-11-29T03:33:25.019664Z,hexga_thread,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T03:34:58.812857Z,xorevia-app-shared,0.0.1-alpha.2,0,0,https://github.com/xorevia-dev/xorevia-core,三个发行版（独立版 / 内嵌版 / web 管理版）共享的装配与路由：改一处，三个发行版同时生效
+2026-11-29T03:35:19.416722Z,artifactize-foundation,0.0.0,0,0,https://github.com/lhj6102/artifactize,Name reservation for the artifactize workspace crate; real releases are published from https://github.com/lhj6102/artifactize.
+2026-11-29T03:35:22.156727Z,artifactize-provider,0.0.0,0,0,https://github.com/lhj6102/artifactize,Name reservation for the artifactize workspace crate; real releases are published from https://github.com/lhj6102/artifactize.
+2026-11-29T03:35:24.879982Z,artifactize-harness,0.0.0,0,0,https://github.com/lhj6102/artifactize,Name reservation for the artifactize workspace crate; real releases are published from https://github.com/lhj6102/artifactize.
+2026-11-29T03:39:27.431818Z,axum-unified-listener,0.1.0,0,0,https://github.com/ecanuto/axum-unified-listener,A unified TCP and Unix domain socket listener for axum
+2026-11-29T03:40:05.590186Z,ftern,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"An exact finance engine for FP&A: dimensional driver models, versions, ledger, three statements, FX and consolidation."
+2026-11-29T03:40:31.271327Z,bessemer,0.1.0,0,0,https://github.com/kerryhatcher/rusty-dev,Check a Rust project against the rusty-dev best practices and report its maturity level
+2026-11-29T03:42:21.398761Z,mandart-core,0.2.0,0,0,https://github.com/denisecase/mandart-engine-rust,Core computational library for the MandArt fractal art engine
+2026-11-29T03:43:38.411061Z,hexga_tile,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-29T03:48:35.964673Z,mandart-cli,0.2.0,0,0,https://github.com/denisecase/mandart-engine-rust,Command-line interface for the MandArt fractal art engine
+2026-11-29T03:50:55.162109Z,xorevia-full,0.0.1-alpha.2,0,0,,Xorevia 整合包 · Full：Standard 之外再打开熔断、multipart、ACL、反代（含 grpc_pass）、响应头、realip、limit_conn、geo/map、error_page、access_log、vhost、basic_auth、gunzip、charset、split_clients、browser、secure_link、empty_gif、addit…
+2026-11-29T03:51:10.97177Z,ftern-agent,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"ftern for AI agents: audited verbs, JSON envelopes, guarded read-only SQL, MCP and HTTP serving."
+2026-11-29T03:54:49.427995Z,xorevia-standard,0.0.1-alpha.2,0,0,,Xorevia 整合包 · Standard：静态引擎 + 治理 + 实时 + TLS（对应原 default）
+2026-11-29T03:59:37.714887Z,zyvor,0.1.0,0,0,https://github.com/FakhirIsrar/zyvor,Schema-driven ORM for Rust with zero boilerplate
+2026-11-29T04:00:12.813739Z,zyvor-cli,0.1.0,0,0,https://github.com/FakhirIsrar/zyvor-cli,CLI for Zyvor — schema-driven ORM code generator
+2026-11-29T04:02:15.671466Z,ftern-xlsx,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,Excel and CSV import and export for ftern workspaces.
+2026-11-29T04:02:34.515824Z,cowdelta,0.2.0,0,0,https://github.com/nrelab/cowdelta,Block-level file diff tool for copy-on-write filesystems
+2026-11-29T04:10:45.405037Z,xorevia-app-lyra,0.0.1-alpha.2,0,0,https://github.com/xorevia-dev/xorevia-lyra,内嵌版：被宿主程序（CLI / 桌面应用 / 测试夹具 / 单测）链接进来的 API 库，无进程控制权
+2026-11-29T04:12:10.143926Z,par2rs,0.4.1,0,0,https://github.com/zephleggett/par2-rs,Pure Rust PAR2 file verification and repair library with parallel processing
+2026-11-29T04:13:22.588013Z,ftern-cli,0.1.0,0,0,https://github.com/arsalanpardesi/ftern,"The ftern command-line tool: models, plans, statements, conformance, MCP and HTTP serving."
+2026-11-29T04:18:12.29371Z,speedyspec-wp-query-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's query classes contracts: the meta query and date query states, their ports and errors."
