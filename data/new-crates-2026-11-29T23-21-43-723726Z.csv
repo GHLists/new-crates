@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T22:19:20.164447Z,aws-sdk-appconfigcloudextension,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS AppConfig Cloud Extension
+2026-11-29T22:19:28.069932Z,aws-sdk-appmonetization,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS App Monetization
+2026-11-29T22:19:41.278155Z,aws-sdk-backupexternal,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS Backup External
+2026-11-29T22:19:53.008532Z,aws-sdk-cloudextensions,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS Cloud Extensions
+2026-11-29T22:20:11.473571Z,sigillr-private,0.2.0,0,0,https://github.com/startr-trade/sigillr,"Internal crate of Sigillr: the private store of grants, consents and refresh tokens, never in git. No stability promise."
+2026-11-29T22:20:14.261521Z,aws-sdk-credentialbroker,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS IAM CredentialBroker
+2026-11-29T22:20:18.563827Z,aws-sdk-credentialbrokercontrol,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS IAM CredentialBroker Control
+2026-11-29T22:20:45.106421Z,withone-linear,0.1.0,0,0,,Typed linear actions for the One SDK.
+2026-11-29T22:20:55.604802Z,rge-sunxi,0.10.0,0,0,https://github.com/jefersondaniel/retro-game-engine,"Host of rge-engine for Allwinner sticks with no GPU (display engine, ION, HDMI audio). Tested on one device."
+2026-11-29T22:21:39.762461Z,f-office-cli,0.1.0,0,0,https://github.com/osolmaz/f-office,"The foffice command: converts, reads, edits, and diffs DOCX files with Microsoft Word layout, and generates its agent skill."
+2026-11-29T22:22:46.396978Z,risor-derive,3.0.0-rc.1,0,0,https://github.com/deepnoodle-ai/risor,"Derive macro for Risor v3 host types (#[derive(risor::Host)]), with no dependencies"
+2026-11-29T22:22:58.163162Z,risor,3.0.0-rc.1,0,0,https://github.com/deepnoodle-ai/risor,"Risor v3: a small, statically checked, bounded expression language for embedding"
+2026-11-29T22:30:38.372453Z,sigillr-audit,0.2.0,0,0,https://github.com/startr-trade/sigillr,Internal crate of Sigillr: the audit sink to S3-compatible object storage with object lock. No stability promise.
+2026-11-29T22:30:59.619781Z,withone-linked-in,0.1.0,0,0,,Typed linked-in actions for the One SDK.
+2026-11-29T22:31:30.542407Z,rge-wasm,0.10.0,0,0,https://github.com/jefersondaniel/retro-game-engine,"Web host of rge-engine: WebGL, Web Audio and browser input. Use rge-engine."
+2026-11-29T22:31:47.886081Z,f-office-wasm,0.1.0,0,0,https://github.com/osolmaz/f-office,Renders DOCX files in a browser through WebAssembly.
+2026-11-29T22:34:14.501437Z,fms-adapters,0.3.3,0,0,https://github.com/hupe1980/fms,"Protocol adapters for the FMS decision core: CGMES feeder import, IEC 104 with IEC 62351-3, Control Measures and OpenADR"
+2026-11-29T22:37:34.433685Z,short-uid,0.1.2,0,0,https://github.com/Anist2k14/short-uid,Compact 64-bit identifiers with human-readable encoding.
+2026-11-29T22:40:49.298213Z,pcre2-oxide,0.1.1,0,0,https://github.com/BrineStorm/pcre2-oxide,A port of the PCRE2 regular expression library to pure Rust
+2026-11-29T22:41:03.853127Z,pcre2-oxide-compat,0.1.1,0,0,https://github.com/BrineStorm/pcre2-oxide,The interface of the pcre2 crate 0.2.11 over the pure Rust port of PCRE2
+2026-11-29T22:41:10.29308Z,pcre2-oxide-sys,0.1.1,0,0,https://github.com/BrineStorm/pcre2-oxide,"The C interface of PCRE2 over the pure Rust port, a drop-in replacement for libpcre2"
+2026-11-29T22:41:16.541268Z,withone-one-drive,0.1.0,0,0,,Typed one-drive actions for the One SDK.
+2026-11-29T22:41:17.021121Z,pcre2-oxide-sys-cdylib,0.1.1,0,0,https://github.com/BrineStorm/pcre2-oxide,"The PCRE2 port as a library for C programs, with the C interface of libpcre2"
+2026-11-29T22:42:04.024683Z,sigillr-index,0.2.0,0,0,https://github.com/startr-trade/sigillr,"Internal crate of Sigillr: the disposable relational index, rebuilt from the registry. No stability promise."
+2026-11-29T22:42:06.127796Z,rge-engine,0.10.0,0,0,https://github.com/jefersondaniel/retro-game-engine,"The game-facing API of a portable 2D game engine: one Game for desktop, Android, iOS, web and libretro."
+2026-11-29T22:42:15.599548Z,sigillr-account,0.2.0,0,0,https://github.com/startr-trade/sigillr,"Internal crate of Sigillr: the identity rules behind the screens (login check, registration, key tickets). No stability promise."
+2026-11-29T22:46:58.017913Z,pentair,0.1.0,0,0,https://github.com/MaxGubin/pool-rust-mqtt,"Unofficial Pentair RS-485 protocol (EasyTouch/IntelliTouch): framing, decoding, commands and link layer, no_std"
+2026-11-29T22:47:05.236449Z,rotameter-arrow,0.3.0,0,0,https://github.com/rotameter/rotameter,"Feature-gated Arrow Schema v1, Parquet Zstd codecs, SHA-256 manifest, and tar.zst archive exchange for Rotameter"
+2026-11-29T22:47:08.156012Z,rotameter-store-duckdb,0.3.0,0,0,https://github.com/rotameter/rotameter,Opt-in DuckDB OLAP AnalyticsDataPlane storage backend for Rotameter
+2026-11-29T22:47:36.346256Z,rtci-ring,0.17.14,0,0,https://github.com/Brainwires/rtci-ring,rtci's fork of ring 0.17.14: RSA private values are erased before their memory is freed (see RTCI-FORK.md). Not the ring crate; use ring unless you need this change.
+2026-11-29T22:51:11.918048Z,openvireo-error,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"OvError: the one error type of openvireo-core, with the SDK's stable wire codes"
+2026-11-29T22:51:12.219359Z,openvireo-http,1.2.2,0,0,https://github.com/openvireo/openvireo-core,Plain HTTP request/response types shared by ov-protocol and the ov-core Host
+2026-11-29T22:51:14.254404Z,openvireo-crypto,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"OpenVireo account cryptography: HKDF, XChaCha20-Poly1305, Argon2, keysets, envelopes"
+2026-11-29T22:51:14.543951Z,openvireo-host,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"The Host traits the core runs on (HTTP, secure store, blob cache, clock, log), re-exported as ov_core::host"
+2026-11-29T22:51:14.88395Z,openvireo-opaque,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"OPAQUE (RFC 9807, SPEC §8) for openvireo-core over opaque-ke, plus the legacy dependency-free WASM C ABI"
+2026-11-29T22:51:30.292318Z,withone-open-router,0.1.0,0,0,,Typed open-router actions for the One SDK.
+2026-11-29T22:52:22.461499Z,sigillr-api,0.2.0,0,0,https://github.com/startr-trade/sigillr,Internal crate of Sigillr: the public lookup and verification API. No stability promise.
+2026-11-29T22:56:47.685191Z,south-african-id-validator,0.1.0,0,0,https://github.com/MarjovanLier/SouthAfricanIDValidator-rs,"Validates and decodes 13-digit South African identity numbers (YYMMDDSSSSCAZ), with the same results as the PHP SouthAfricanIDValidator library."
+2026-11-29T23:01:45.435202Z,withone-outlook-mail,0.1.0,0,0,,Typed outlook-mail actions for the One SDK.
+2026-11-29T23:01:55.430991Z,openvireo-protocol,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"Wire types, request builders and response parsers for the OpenVireo auth and sync APIs"
+2026-11-29T23:03:22.806252Z,sigillr-web,0.2.0,0,0,https://github.com/startr-trade/sigillr,Internal crate of Sigillr: the registration site behind mTLS. No stability promise.
+2026-11-29T23:08:02.432354Z,rs-keybinds,0.1.0,0,0,https://github.com/annmaro/rs-keybinds,A lightweight GTK4 layer-shell keybindings cheatsheet modal
+2026-11-29T23:10:03.20412Z,rs-arrow-ints2for,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-arrow-ints2for,Converts the ints to a FoR encoded record batch.
+2026-11-29T23:11:24.835956Z,rtci-ffi,0.1.0,0,0,https://github.com/Brainwires/rtci-ffi,rtci-host as a dynamic library for JavaScript runtimes that load WebRTC through FFI (dodo-bindgen)
+2026-11-29T23:12:00.580596Z,withone-slack,0.1.0,0,0,,Typed slack actions for the One SDK.
+2026-11-29T23:12:18.237351Z,openvireo-kdbx,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"KDBX 4.x model, reader and writer for OpenVireo vaults"
+2026-11-29T23:14:02.647683Z,sigillr-oidc,0.2.0,0,0,https://github.com/startr-trade/sigillr,"Internal crate of Sigillr: the OpenID Connect provider (discovery, JWKS, signing keys, client registry). No stability promise."
+2026-11-29T23:16:43.178873Z,prq,0.3.0,0,0,https://git.marcel.cool/prq,pull request queue
+2026-11-29T23:18:52.76757Z,dataclass_native,1.2.0,0,0,https://github.com/nickyoung-github/dataclass-native,Types used by the Rust generated by dataclass-native
