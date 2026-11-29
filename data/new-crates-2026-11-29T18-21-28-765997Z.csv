@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T17:21:39.994353Z,videocall-core,0.1.0,0,0,https://github.com/security-union/videocall-rs,"The video-call client's control logic as one pure Correcto state machine, with its rules and the checker configurations that prove them."
+2026-11-29T17:21:47.704479Z,sabbath,0.1.0,0,0,,library that prevents you from doing work on sundays
+2026-11-29T17:21:48.290988Z,toutes,0.1.0,0,0,,all of your ram
+2026-11-29T17:22:17.340102Z,apex-ballistics-cli,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"Command-line workbench and verification suite for APEX Ballistics (6DOF DOPE, solver comparisons, QMC WEZ, Bayesian truing, PINN training, and paper benchmarks)."
+2026-11-29T17:23:28.24196Z,kopis,0.1.0,0,0,https://github.com/rozbb/kopis-rs,"Pure-Rust, no-std implementation of the Kopis post-quantum key encapsulation mechanism"
+2026-11-29T17:26:16.270473Z,screenful,0.19.0,0,0,https://github.com/discoveryos/screenful,a screenful of UI
+2026-11-29T17:28:40.966664Z,speedyspec-wp-taxonomy-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's taxonomy contracts: the taxonomy registry's state and source, its ports and errors."
+2026-11-29T17:29:31.896994Z,regen-vendor-pest-derive,2.9.4-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen bounded parser derive macros for the matching pest fork
+2026-11-29T17:31:15.535452Z,apex-ballistics-wasm,0.1.0,0,0,https://github.com/mcroydon/apex-ballistics,"Zero-dependency WebAssembly (wasm32) linear-memory JSON bridge exposing the APEX Ballistics 6DOF, WEZ, truing, internal, and PINN engines to web browsers."
+2026-11-29T17:34:05.852742Z,compatifont,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Reads Compatifont descriptions and checks: which fonts can replace which, and in which ways"
+2026-11-29T17:34:11.330297Z,compatifont-arimo-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Arimo CF, the open font with the layout of Arial, compiled into the program."
+2026-11-29T17:34:16.316785Z,compatifont-arimo-narrow-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Arimo Narrow CF, the open font with the layout of Arial Narrow, compiled into the program."
+2026-11-29T17:34:21.525041Z,compatifont-caladea-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Caladea CF, the open font that tracks the layout of Cambria, compiled into the program."
+2026-11-29T17:34:26.178658Z,compatifont-caladea-math-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Caladea Math CF, the open font that tracks the layout of Cambria Math, compiled into the program."
+2026-11-29T17:35:07.210795Z,trug-manual,0.1.1,0,0,https://github.com/udoprog/trug,"A trug module that renders a markdown manual into one JSON file, and the types and fetch helper an app reads it with."
+2026-11-29T17:36:23.867852Z,const-time,0.1.0,0,0,https://github.com/liuyuan77/a11,零依赖、全 const 的日期时间库：编译期时区泛型、毫秒 i64 存储、const 算术与 ISO 格式化
+2026-11-29T17:39:32.47191Z,regen-vendor-serde-saphyr,2.0.0-regen.1,0,0,https://github.com/CritX-AI/ReGen,ReGen dependency-bound fork of serde-saphyr using the matching EOF-corrected YAML parser
+2026-11-29T17:40:30.123805Z,inertia-laravel-rust-macros,0.1.0,0,0,https://github.com/inertiajs/inertia-laravel-rust,"The procedural macros of `inertia-laravel-rust`, re-exported by it"
+2026-11-29T17:40:42.910569Z,inertia-laravel-rust,0.1.0,0,0,https://github.com/inertiajs/inertia-laravel-rust,"The Inertia.js server-side protocol for Rust, with a framework-agnostic core and an Axum adapter"
+2026-11-29T17:40:59.356988Z,laravel-vite-rust,0.1.0,0,0,https://github.com/laravel/vite-rust,"Vite asset tags for server-rendered HTML, from the dev server or the build manifest"
+2026-11-29T17:41:45.946944Z,compatifont-celeborn-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Celeborn CF, the open font that tracks the layout of Calibri, compiled into the program."
+2026-11-29T17:43:25.589668Z,canonic-registry-kit,0.7.0,0,0,https://github.com/canonic2/canonic,"Signed pack catalogs, verified acquisition and dependency resolution"
+2026-11-29T17:44:06.146465Z,xoxo,0.0.0,0,0,https://github.com/uoxone/xoxo,"A small, fast Django-style web framework for the backend and the frontend. Routes, views, templates, static files, and one HTTP server."
+2026-11-29T17:46:56.867658Z,rime-plum,0.1.1,0,0,https://github.com/lotem/rime-cli,"Rime input method recipe manager, catalog resolver, offline builder, and deployer library (/plum/ 2.0)"
+2026-11-29T17:46:58.854912Z,rime-cli,0.1.1,0,0,https://github.com/lotem/rime-cli,Rime input method recipe manager CLI
+2026-11-29T17:49:32.103911Z,regen-formats,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Source-bound structured data and CommonMark providers for ReGen
+2026-11-29T17:50:21.553696Z,rone,0.0.0,0,0,https://github.com/uoxone/rone,"A small, fast Django-style web framework for the backend and the frontend. Routes, views, templates, static files, and one HTTP server."
+2026-11-29T17:50:24.809884Z,ballista-result-service,56.0.0,0,0,https://github.com/apache/datafusion-ballista,Ballista Distributed Compute - Result Service
+2026-11-29T17:50:53.425728Z,zero-rs,0.1.1,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: a Rust library (early placeholder release).
+2026-11-29T17:51:41.531959Z,compatifont-comic-relief-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Comic Relief CF, the open font that tracks the layout of Comic Sans MS, compiled into the program."
+2026-11-29T17:52:09.779171Z,saddle-ignore,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Authority-free parsing of ignore files (.gitignore, .ignore, .fdignore), shared by skill discovery, file completion and the search guests"
+2026-11-29T17:52:15.81967Z,saddle-limits,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Typed runtime resource and presentation budgets shared by the host, the loader and its guests"
+2026-11-29T17:52:22.767419Z,saddle-wit,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Canonical tool WIT for saddle's components, the host bindings generated from it, and the engine configuration those components are precompiled for"
+2026-11-29T17:52:29.598827Z,saddle-cap,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Capability representation: scopes, roots, grants, policy parsing, the import check, and the exec lowering"
+2026-11-29T17:52:35.760469Z,saddle-policy,0.0.1,0,0,https://github.com/ChosunOne/saddle,Per-call policy decisions and the hash-chained audit log
+2026-11-29T17:55:29.116044Z,intent-lang-accept,0.3.0,0,0,https://github.com/popsicle-lab/intent-lang,"Executable acceptance pipeline for intent-lang: binding, codegen, report"
+2026-11-29T17:55:42.634041Z,talaan-core,0.3.0,0,0,https://github.com/talaan-dev/talaan-core,"Talaan's directory model and use cases: no I/O, no protocols"
+2026-11-29T17:56:24.371742Z,talaan-store-redb,0.3.0,0,0,https://github.com/talaan-dev/talaan-store-redb,Event-sourced Talaan store on redb
+2026-11-29T17:56:59.002266Z,talaan-gateway,0.3.0,0,0,https://github.com/talaan-dev/talaan-gateway,Talaan as the login backend for any API gateway (forward auth)
+2026-11-29T17:57:45.31278Z,talaan-raft,0.3.0,0,0,https://github.com/talaan-dev/talaan-raft,Automatic failover for Talaan: a Raft cluster of directory servers
+2026-11-29T17:59:05.998997Z,talaan-otel,0.3.0,0,0,https://github.com/talaan-dev/talaan-otel,OpenTelemetry (OTLP/HTTP) trace export for Talaan
+2026-11-29T17:59:32.411412Z,regen-build,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Bounded pure artifact DAG and staged installation for ReGen
+2026-11-29T17:59:58.656116Z,saddle-sdk,0.0.1,0,0,https://github.com/ChosunOne/saddle,"Guest bindings generated from saddle's WIT, so a component can call only the host services it imports"
+2026-11-29T18:00:02.207719Z,npk-student-contracts,0.1.0,0,0,https://github.com/npk-student-app/contracts,Shared Protocol Buffers and gRPC contracts for NPK Student App
+2026-11-29T18:01:59.022169Z,compatifont-curunir-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Curunír CF, the open font that tracks the layout of Courier New, compiled into the program."
+2026-11-29T18:02:56.171825Z,stringmanipulation,0.1.0,0,0,https://github.com/MarjovanLier/stringmanipulation-rs,"Search normalisation, accent removal, surname formatting and date validation, byte for byte the same as the PHP StringManipulation library."
+2026-11-29T18:03:18.392406Z,llm-config-files,0.1.0,0,0,,"Read the LLM models opencode, Codex and Claude Code are configured with, and merge them into an opencode.json"
+2026-11-29T18:09:20.908104Z,ureq-eyeballs,0.0.0,0,0,https://github.com/haymon-ai/dbmcp,Happy Eyeballs (RFC 8305) TCP connector for ureq
+2026-11-29T18:09:32.209666Z,regen-assets,2.0.0,0,0,https://github.com/CritX-AI/ReGen,Explicit pure asset inventory and pinned native grammar providers
+2026-11-29T18:09:49.477358Z,saddle-sandbox,0.0.1,0,0,https://github.com/ChosunOne/saddle,Applies a sandbox spec (landlock + seccomp) to the current process and execs the target
+2026-11-29T18:10:24.316301Z,generation-cache,0.1.0,0,0,https://github.com/DreamLab-AI/agentbox,Content-addressed cache and receipt ledger for paid or non-deterministic generative model outputs
+2026-11-29T18:10:27.785529Z,cdp-journey,0.1.0,0,0,https://github.com/DreamLab-AI/agentbox,"Record a scripted browser walkthrough (journey/1) from Chrome over the DevTools Protocol into an MP4 plus timed event marks, confined to local origins"
+2026-11-29T18:10:32.361515Z,programme-mix,0.1.0,0,0,https://github.com/DreamLab-AI/agentbox,"Programme audio mix (voice over a constant music bed, fixed measured gains, true-peak limiter via ffmpeg) and WebVTT/SRT captions from measured sentence times"
+2026-11-29T18:11:37.902665Z,compatifont-gelasio-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Gelasio CF, the open font that tracks the layout of Georgia, compiled into the program."
+2026-11-29T18:17:12.116754Z,xtask2-macros,1.0.0,0,0,https://github.com/bnjmn21/xtask2,Procedural macros for the xtask2 project.
+2026-11-29T18:17:12.449032Z,talaan-webhook,0.3.0,0,0,https://github.com/talaan-dev/talaan-webhook,"CloudEvents 1.0 webhooks for Talaan, HMAC-SHA256 signed"
+2026-11-29T18:17:45.473638Z,talaan-metrics,0.3.0,0,0,https://github.com/talaan-dev/talaan-metrics,Prometheus / OpenMetrics exposition for Talaan
+2026-11-29T18:19:32.076195Z,regen-db,2.0.0,0,0,https://github.com/CritX-AI/ReGen,"Bounded typed relational codecs, isolated format validation and independent comparison"
+2026-11-29T18:19:47.932782Z,saddle-tools,0.0.1,0,0,https://github.com/ChosunOne/saddle,"The shipped standard guest tools: file reads and mutations, listing, traversal and search, shells and tasks, HTTP, search, transcript queries and the compiled references"
+2026-11-29T18:20:10.834127Z,prospicio-esg,0.4.0,0,0,https://github.com/EKtheSage/prospicio,"Economic scenario generator: short-rate models (Vasicek, CIR, Hull-White) and the Nelson-Siegel-Svensson curve."
