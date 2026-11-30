@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T12:22:01.302699Z,nanoflash,0.1.0,0,0,https://github.com/AlixANNERAUD/nanoflash,"Lay out the flash of ESP32 and Arduino boards and write firmware to them through their bootloaders, natively or in the browser over Web Serial."
+2026-11-30T12:22:03.444366Z,nanoflash-cli,0.1.0,0,0,https://github.com/AlixANNERAUD/nanoflash,"Flash ESP32 and Arduino boards from the command line or cargo run, with a serial monitor that decodes defmt: an alternative to esptool, bossac and avrdude."
+2026-11-30T12:22:30.802908Z,wasmer-asyncify,7.6.0-rc.1,0,0,https://github.com/wasmerio/wasmer,Drive asyncify-instrumented WebAssembly modules with Wasmer
+2026-11-30T12:24:03.290044Z,wesley-json-schema,0.1.0-alpha.1,0,0,https://github.com/flyingrobots/wesley-json-schema,"JSON Schema 2020-12 target for Wesley IR: canonical documents, and plain-GraphQL schemas"
+2026-11-30T12:24:08.252853Z,wesley-rust-syntax,0.1.0-alpha.1,0,0,https://github.com/flyingrobots/wesley-rust,"Generic helpers for generating Rust with syn, quote and prettyplease: naming, identifiers, doc attributes and printing"
+2026-11-30T12:29:00.742862Z,plugframe,0.1.0,0,0,https://github.com/emulette/plugframe,"Build VST3, CLAP, Audio Unit and AAX plugins in Rust"
+2026-11-30T12:29:04.261547Z,plugframe-vst3,0.1.0,0,0,https://github.com/emulette/plugframe,VST3 adapter for plugframe plugins
+2026-11-30T12:29:07.988046Z,plugframe-clap,0.1.0,0,0,https://github.com/emulette/plugframe,CLAP adapter for plugframe plugins
+2026-11-30T12:29:15.730494Z,plugframe-glue,0.1.0,0,0,https://github.com/emulette/plugframe,C ABI and C++ glue that builds plugframe plugins as Audio Unit and AAX bundles
+2026-11-30T12:29:44.952918Z,plugframe-ui,0.1.0,0,0,https://github.com/emulette/plugframe,"Editor windows for plugframe plugins: egui drawn by Metal and Direct3D 11, with system menus and dialogs"
+2026-11-30T12:30:52.864317Z,fairing-widgets,0.1.0-beta.2,0,0,https://github.com/shim9610/fairing,"The element layer behind the fairing shell — units, theme tokens, icons and touch widgets for egui"
+2026-11-30T12:30:55.768477Z,fairing,0.1.0-beta.2,0,0,https://github.com/shim9610/fairing,"Touchscreen shell for embedded devices, built on egui."
+2026-11-30T12:31:07.531694Z,gamepad-glyphs,0.2.0,0,0,https://github.com/rebquaker/gamepad-glyphs,"Button prompt icons that follow the connected controller: detects Xbox, PlayStation, Nintendo, Steam Deck and generic pads, and draws their buttons as self-contained SVG"
+2026-11-30T12:36:07.95868Z,nada-protocol,0.1.2,0,0,https://github.com/arslanovngc/nada,"Wire protocol (framing, CRC, commands) for the Nothing / CMF earbud RFCOMM control channel"
+2026-11-30T12:36:16.159317Z,nada-client,0.1.2,0,0,https://github.com/arslanovngc/nada,Bluetooth client for Nothing / CMF buds: one-shot requests and a long-lived session with notifications
+2026-11-30T12:36:22.990326Z,nada-buds,0.1.2,0,0,https://github.com/arslanovngc/nada,"Control Nothing / CMF buds (noise control, EQ, battery, gestures) from the Linux command line"
+2026-11-30T12:36:30.740929Z,nada-gtk,0.1.2,0,0,https://github.com/arslanovngc/nada,"GTK4 / libadwaita app to control Nothing / CMF buds from Linux: noise control, EQ, battery, gestures"
+2026-11-30T12:40:42.235357Z,akivili-contract,0.6.0,0,0,https://github.com/celestia-island/akivili,"Shared contract-syntax primitives — plugin id, SemVer, kebab, dotted kind, and locale tag — the single home for rules every manifest, scene document, and agent doc lean on"
+2026-11-30T12:41:09.29534Z,proj-rs-georust,1.2.7,0,0,https://github.com/RandazzoMaxime/proj-rs,"Drop-in replacement for the georust `proj` 0.31 crate, on the proj-rs engine."
+2026-11-30T12:43:34.700192Z,openocd,0.1.0,0,0,https://github.com/sunsided/openocd-rs,Control plane for OpenOCD: runtime-agnostic Tcl-RPC client
+2026-11-30T12:44:12.191278Z,cargo-plugframe,0.1.0,0,0,https://github.com/emulette/plugframe,Builds plugframe plugin bundles and runs the format validators
+2026-11-30T12:50:02.105771Z,pipe-handoff,0.1.0,0,0,,"Bounded producer/consumer handoff pairs over ds-ring's SpscRing: stage-composition contracts, drop-oldest and block semantics, no per-message allocation"
+2026-11-30T12:55:24.803051Z,wirelint,1.0.0,0,0,https://github.com/PRAVIN-952006/wirelint,"Zero-dependency Rust structural auditor for cryptographic wire formats (ASN.1 DER, RFC 7515 JWS/JWT, RFC 8949/8152 COSE CBOR)"
+2026-11-30T12:56:01.389931Z,byond-scan,0.1.0,0,0,https://github.com/Absolucy/byond-scan,Runtime signature + disassembly scanner for locating BYOND functions and globals without hardcoded offsets
+2026-11-30T12:59:15.998107Z,nast_sim,0.1.0,0,0,,Deterministic tick-based simulation schedule for nast
+2026-11-30T12:59:16.994877Z,nast_world_macros,0.1.0,0,0,,Derive macros for nast_world
+2026-11-30T12:59:18.395987Z,nast_world,0.1.0,0,0,,Chunked pixel-layer world data for nast
+2026-11-30T12:59:21.035466Z,nast_render,0.1.0,0,0,,Simple chunk sprite renderer for nast
+2026-11-30T12:59:22.846338Z,nast,0.1.0,0,0,,Deterministic pixel-world simulation on Bevy (umbrella crate)
+2026-11-30T13:11:28.358003Z,spock_cache,0.1.0,0,0,https://github.com/leostera/spock,"Remember what a run read and found, so a later run only redoes what changed"
+2026-11-30T13:11:29.29954Z,spock_ir,0.1.0,0,0,https://github.com/leostera/spock,"The checked form of a spock model, which spock's front end makes and its engine checks"
+2026-11-30T13:11:30.067834Z,spock_syntax,0.1.0,0,0,https://github.com/leostera/spock,"The lexer, parser and syntax tree of spock's .spock language"
+2026-11-30T13:11:32.978662Z,spock_types,0.1.0,0,0,https://github.com/leostera/spock,"Names, types and lowering of .spock files to spock_ir"
+2026-11-30T13:11:34.925173Z,spock_engine,0.1.0,0,0,https://github.com/leostera/spock,"spock's model-checking engine: a multicore search of every state, in machine code made with Cranelift"
+2026-11-30T13:17:12.537704Z,oscall,0.0.0,0,0,https://github.com/KarpelesLab/oscall,"Low-level cross-platform interface to operating system services: files, memory mapping, networking and more, with no libc on Linux"
