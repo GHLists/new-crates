@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T18:20:49.023956Z,ai-image-marker-stripper,0.1.0,0,0,https://github.com/nickpack/ai-image-marker-stripper,Remove image metadata and optionally process pixel watermarks through a local backend
+2026-11-30T18:21:15.100499Z,zero-rs-testkit,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: reference implementations and conformance suites for every plug point.
+2026-11-30T18:21:55.871145Z,hyuskui,0.0.1,0,0,https://github.com/hyuskui/ui,Add hyuskui components to a GPUI project: cargo hyuskui add button
+2026-11-30T18:21:58.150287Z,cargo-hyuskui,0.0.0,0,0,,Reserved. The hyuskui CLI is published as the hyuskui crate.
+2026-11-30T18:29:32.508988Z,uast-semantic,0.1.0,0,0,https://github.com/rexlunae/uast,"A typed, target-independent semantic IR above uast syntax trees: name and type checking, dynamic and machine layers, machine-code lifting"
+2026-11-30T18:29:47.47197Z,troupekit-ffi-core,0.4.0,0,0,https://github.com/ChaoticQubit/troupekit,"Binding-neutral Troupekit API: plain Rust handles, records and host traits that the UniFFI and PyO3 adapters translate."
+2026-11-30T18:30:10.664482Z,troupekit-ffi,0.4.0,0,0,https://github.com/ChaoticQubit/troupekit,UniFFI adapter over troupekit-ffi-core: the Swift and Kotlin bindings of Troupekit.
+2026-11-30T18:31:16.114068Z,zero-rs-blob,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: content-addressed blob store for bodies too large for the log.
+2026-11-30T18:32:49.554515Z,plastron,0.1.0,0,0,https://gitlab.com/alteronauta/plastron,"The ActivityPub server-to-server layer, independent of storage: vocabulary, actors, WebFinger, HTTP Signatures, delivery and inbox side effects"
+2026-11-30T18:33:03.247151Z,cargo-swole,0.1.0,0,0,https://github.com/kixel-ai/swole,"Count each benchmark's instructions under stock Valgrind or with perf counters, in parallel, and time them with every counter, paired with a base commit's"
+2026-11-30T18:33:04.145023Z,swole-macros,0.1.0,0,0,https://github.com/kixel-ai/swole,The #[bench] attribute of swole
+2026-11-30T18:33:05.672981Z,swole,0.1.0,0,0,https://github.com/kixel-ai/swole,"Benchmarks as plain functions marked #[bench], counted under Valgrind and timed by swole"
+2026-11-30T18:35:02.149697Z,rsmarkup_macros,0.1.0,0,0,https://github.com/cultoftheai/rsmarkup,Proc macro behind rsmarkup: expands JSX-like markup into GPUI builder chains. Use rsmarkup instead.
+2026-11-30T18:35:02.84072Z,rustcn,0.1.0,0,0,https://github.com/cultoftheai/rsmarkup,"shadcn/ui components ported to GPUI, with a light/dark theme. Works well with rsmarkup."
+2026-11-30T18:35:05.055442Z,rsmarkup,0.1.0,0,0,https://github.com/cultoftheai/rsmarkup,"JSX-like markup macro for GPUI that expands into plain builder chains, with no runtime."
+2026-11-30T18:39:31.609281Z,uast-eval,0.1.0,0,0,https://github.com/rexlunae/uast,"A generic evaluator for uast-semantic programs, with a host for what the language and the outside world supply"
+2026-11-30T18:41:15.957876Z,zero-rs-store,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: file-backed snapshot store and view store with checkpoints written in the same write.
+2026-11-30T18:49:31.202414Z,uast-rust,0.1.0,0,0,https://github.com/rexlunae/uast,"Rust as a uast language: read into a tree, lowered into uast-semantic's dynamic layer, and run by uast-eval with a native std."
+2026-11-30T18:51:14.702102Z,zero-rs-transport,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: TLS over TCP and QUIC as state machines with no I/O inside, behind the gateway connection interface."
+2026-11-30T18:55:04.036539Z,hw-signer,0.1.0-pre.1,0,0,https://github.com/postcryptum-research/agent-keys,"Hardware-backed P-256 signer abstraction (TPM 2.0, Secure Enclave, ...) for ERC-4337 agent accounts"
+2026-11-30T18:55:06.201649Z,agent-keys,0.1.0-pre.1,0,0,https://github.com/postcryptum-research/agent-keys,"The core of agent-keys (an AI agent's key held in hardware, its limits enforced on chain): Kernel v3.3 encodings, ERC-4337 hashing and the owner's mandate review, shared by agent-signer and the owner…"
+2026-11-30T18:55:08.032899Z,agent-signer,0.1.0-pre.1,0,0,https://github.com/postcryptum-research/agent-keys,CLI for signing ERC-4337 agent operations with a hardware-held P-256 key
+2026-11-30T18:59:28.885787Z,hio_macro,0.1.1,0,0,https://atomgit.com/net3/hio.git,Procedural macros for hio: static assembly of feature-gated runtime layers without runtime registration
+2026-11-30T18:59:31.730769Z,uast-rustgen,0.1.0,0,0,https://github.com/rexlunae/uast,"Compile a UAST, C source or a uast-semantic program into Rust source, or fail with the reason it cannot be done"
+2026-11-30T18:59:35.68788Z,hio_trait,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Pure contract layer for hio: buffers, topology, drivers and ownership-lending streams"
+2026-11-30T18:59:46.874236Z,hio_queue,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Cross-process lock-free shared-memory queues, seqlock slabs and SharedPark for hio"
+2026-11-30T18:59:55.269412Z,rusted-tlaplus-parser,0.1.0,0,0,https://github.com/daedalus/tlaplus-parser,"A dependency-free TLA+ parser (Lamport's Specifying Systems grammar, ch. 15)"
+2026-11-30T18:59:56.893413Z,hio_buf,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Zero-copy buffer base for hio: aligned storage, compact slice, local owners and a page-aligned arena pool"
+2026-11-30T19:00:04.202706Z,hio_slab,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Low-memory slot, intrusive node and readiness key base for hio"
+2026-11-30T19:00:09.793804Z,sys-geo,0.1.0,0,0,https://github.com/codixor/sys-geo,Pure-Rust cross-platform system geolocation
+2026-11-30T19:01:16.138444Z,zero-rs-wal,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: segmented, checksummed, append-only log with group commit."
+2026-11-30T19:06:10.298061Z,hio_bare,0.1.1,0,0,https://atomgit.com/net3/hio.git,no_std bare-metal and unikernel driver for hio with pluggable DMA completion rings
+2026-11-30T19:08:06.921705Z,typefloat,0.1.0,0,0,https://github.com/inaku-Gyan/typefloat,Type-level binary floating-point arithmetic for no_std Rust
+2026-11-30T19:08:37.285741Z,aspic,0.1.0,0,0,https://github.com/Huckcity/aspic,"Convert any PDF to valid PDF/A-1b, 2b, 2u or 3b, judged by veraPDF"
+2026-11-30T19:08:41.701013Z,laravel-log-viewer,0.1.0,0,0,https://github.com/RanaMoizHaider/laravel-log-viewer,A log viewer for Laravel for Rust applications
+2026-11-30T19:09:31.640516Z,uast-cxx,0.1.0,0,0,https://github.com/rexlunae/uast,"C++ read with its meaning, as a compiler front end reads it: declarations with name lookup, semantics, lowering to uast-semantic, and a libclang-style view"
+2026-11-30T19:11:16.259081Z,zero-rs-engine,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: one partition as a deterministic state machine: inbox, idempotency, decide, group commit, apply, reply."
+2026-11-30T19:12:55.758923Z,cryptz-aead,0.1.0,0,0,https://github.com/facebookincubator/optimism,AEAD algorithm interface for cryptz
+2026-11-30T19:12:56.06375Z,cryptz-aeadconstants,0.1.0,0,0,https://github.com/facebookincubator/optimism,Constants for cryptz AEAD algorithms
+2026-11-30T19:12:56.286518Z,cryptz-common,0.1.0,0,0,https://github.com/facebookincubator/optimism,Shared utilities for cryptz crates
+2026-11-30T19:12:56.469038Z,cryptz-kem,0.1.0,0,0,https://github.com/facebookincubator/optimism,Key encapsulation mechanism interface for cryptz
+2026-11-30T19:12:56.680056Z,cryptz-mac,0.1.0,0,0,https://github.com/facebookincubator/optimism,MAC algorithm interface for cryptz
+2026-11-30T19:17:38.849608Z,liquid-book,1.0.0,0,0,https://github.com/loud-thunder/liquid-book,Movie comic book builder with optimal-transport ink morphing transitions
+2026-11-30T19:19:32.691647Z,uast-python,0.1.0,0,0,https://github.com/rexlunae/uast,"Python as a uast language: read into a tree, lowered into uast-semantic, and run by uast-eval with a native library"
