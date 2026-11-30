@@ -1,0 +1,28 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T04:23:26.406916Z,cargo-ssh-deploy,0.1.1,0,0,https://github.com/michael-grunder/cargo-deploy,Build and atomically deploy Rust binaries over SSH
+2026-11-30T04:27:04.829031Z,regenerator2000-unpacker,1.0.0-beta1,0,0,https://github.com/ricardoquesada/regenerator2000,6502 emulation binary unpacker and 26-family packer detector for Commodore 8-bit binaries.
+2026-11-30T04:36:33.716999Z,wktcl,0.0.1,0,0,https://github.com/nomissbowling/wktcl-rs,Rust worker package for tcl/tk
+2026-11-30T04:37:58.334591Z,exploidus-nano,0.1.0,0,0,https://github.com/Exploidus/exploidus-nano,Sub-24KB zero-heap capability-gated micro-unikernel for deterministic x86_64 real-time control
+2026-11-30T04:38:55.37384Z,dockmem,0.1.0,0,0,https://github.com/PrinceAdvant/dockmem,"Summarise docker stats memory output: total use against host RAM, the biggest containers, and containers running without a memory limit."
+2026-11-30T04:41:52.435047Z,is31fl3729-driver,0.1.0,0,0,https://github.com/simonschoelly/is31fl3729-driver,Sync and async no_std embedded-hal driver for the Lumissil IS31FL3729 I2C LED matrix IC
+2026-11-30T04:45:02.429728Z,email-forward-parser,0.1.0,0,0,https://github.com/felipehertzer/email-forward-parser-rs,"Find the original message in a forwarded email: its sender, recipients, subject, date and body"
+2026-11-30T04:45:36.896457Z,vie-runtime,0.1.0,0,0,https://github.com/dhhieu113pro/vie,Shared ONNX Runtime configuration for Vie speech engines
+2026-11-30T04:45:38.504191Z,vieneu-g2p,0.1.0,0,0,https://github.com/dhhieu113pro/vie,Vietnamese grapheme-to-phoneme bindings for Vie speech synthesis
+2026-11-30T04:45:41.660961Z,vie-kokoro,0.1.0,0,0,https://github.com/dhhieu113pro/vie,Local speech synthesis with the Kokoro ONNX model
+2026-11-30T04:45:42.580375Z,vie-supertonic,0.1.0,0,0,https://github.com/dhhieu113pro/vie,Local multilingual speech synthesis with Supertonic 3
+2026-11-30T04:45:46.339614Z,vie-vieneu-turbo,0.1.0,0,0,https://github.com/dhhieu113pro/vie,Local Vietnamese speech synthesis with VieNeu Turbo and Nano
+2026-11-30T04:46:01.337066Z,shiguredo_s3_crc,2026.1.0-canary.8,0,0,https://github.com/shiguredo/s3-rs,"CRC-32, CRC-32C, and CRC-64/NVME checksums for Amazon S3"
+2026-11-30T04:48:21.038748Z,shiguredo_tokio_s3,2026.1.0-canary.8,0,0,https://github.com/shiguredo/s3-rs,Tokio-based Amazon S3 client
+2026-11-30T04:49:17.532701Z,ferrocad_shell_api,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's shell/engine contract: the AppBackend seam and the view models it returns
+2026-11-30T04:49:23.042541Z,ferrocad_doc_api,0.1.5,0,0,https://github.com/ferrocad/ferrocad,The document as JSON calls: the doorway every non-Rust script runtime shares
+2026-11-30T04:49:25.796203Z,ferrocad_python_host,0.1.5,0,0,https://github.com/ferrocad/ferrocad,"The Python script half of the FerroCAD shell, written once over whichever interpreter the host linked"
+2026-11-30T04:51:24.3917Z,ferrocad_shell_core,0.1.5,0,0,https://github.com/ferrocad/ferrocad,"FerroCAD's platform-neutral bite-gpui shell: window, chrome, panels and the AppBackend seam"
+2026-11-30T04:51:28.304621Z,ferrocad_shell_doc,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's kernel-free document half: a real ferrocad_core::Document behind the shell's AppBackend
+2026-11-30T04:54:17.24557Z,vie-core,0.1.0,0,0,https://github.com/dhhieu113pro/vie,"Selectable VieNeu, Kokoro, and Supertonic speech synthesis engines"
+2026-11-30T04:59:05.137755Z,ferrocad_shell_js,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's JS scripting surface: ScriptHost over a page's ES module
+2026-11-30T05:00:07.418343Z,wherex,0.1.2,0,0,https://github.com/cumulus13/wherex,"Supercharged where/whereis/which: find commands in PATH with colors, emoji, syntax-highlighted preview, pipes, JSON and PATH diagnostics. Windows, Linux, macOS, Termux."
+2026-11-30T05:02:43.0373Z,BREP_stream_client,0.1.0,0,0,https://github.com/mmiscool/next.BREP.io_RUST_BREP_KERNEL,"Embed the next.BREP.io CAD application in a Rust program: launch `brep-app --stream` headless (or connect to one), receive its whole window as RGBA frames and drive it with pointer, keyboard and touc…"
+2026-11-30T05:15:41.471114Z,ferrocad_shell_wasm,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's wasm-addon scripting surface: a workbench bundle over the doorway
+2026-11-30T05:18:03.694414Z,edrv-bh1750,0.1.0,0,0,https://github.com/embedded-drivers/embedded-drivers,"BH1750 ambient light sensor driver for embedded Rust (no_std, I2C)"
+2026-11-30T05:18:12.911202Z,edrv-apds9930,0.1.0,0,0,https://github.com/embedded-drivers/embedded-drivers,"APDS9930 ambient light and proximity sensor driver for embedded Rust (no_std, I2C)"
+2026-11-30T05:18:23.239623Z,edrv-pmw3610,0.1.0,0,0,https://github.com/embedded-drivers/embedded-drivers,"PMW3610 low-power laser mouse sensor driver for embedded Rust (no_std, SPI)"

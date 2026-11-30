@@ -8,52 +8,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 04:19 UTC
+## Latest list — 2026-11-30 05:19 UTC
 
-New crates published between 2026-11-30 03:19 UTC and 2026-11-30 04:19 UTC.
+New crates published between 2026-11-30 04:19 UTC and 2026-11-30 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T04-19-11-794625Z.csv)
+[Full CSV](data/new-crates-2026-11-30T05-19-41-432287Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 03:20:00 | [erlang-dist](https://crates.io/crates/erlang-dist) | 0.1.0 | 0 | Standalone pure-Rust Erlang/OTP Distribution v6, bounded ETF, and serde_etf pro… |
-| 2026-11-30 03:23:28 | [taozi](https://crates.io/crates/taozi) | 0.1.0 | 0 | Dual-mode (shared & thread-per-core) fault-tolerant actor runtime for Rust |
-| 2026-11-30 03:23:50 | [taozi-cluster](https://crates.io/crates/taozi-cluster) | 0.1.0 | 0 | Pure-Rust QUIC + mTLS 1.3 + postcard distributed cluster layer for taozi |
-| 2026-11-30 03:24:32 | [taozi-etcd](https://crates.io/crates/taozi-etcd) | 0.1.0 | 0 | Strong-consistency anti-split-brain etcd v3 cluster directory for taozi |
-| 2026-11-30 03:24:50 | [taozi-erlang](https://crates.io/crates/taozi-erlang) | 0.1.0 | 0 | Zero-boilerplate bidirectional gen_server bridge between taozi dual-mode actors… |
-| 2026-11-30 03:27:31 | [mdpeek](https://crates.io/crates/mdpeek) | 0.1.1 | 0 | A fast, text-first Markdown viewer for every terminal |
-| 2026-11-30 03:27:49 | [webprotocolr-server](https://crates.io/crates/webprotocolr-server) | 0.1.2 | 0 | Hardened HTTPS/HTTP server (axum, HTTP/2, mTLS, rate and body guards) behind We… |
-| 2026-11-30 03:29:49 | [soundkit-encodec](https://crates.io/crates/soundkit-encodec) | 0.14.0 | 0 | SoundKit handler for the existing encodec-rs decoder and model backends |
-| 2026-11-30 03:29:54 | [soundkit-visuals](https://crates.io/crates/soundkit-visuals) | 0.14.0 | 0 | Stereo, frequency-banded waveform summaries for SoundKit streams, computed at e… |
-| 2026-11-30 03:31:04 | [soundkit-stream-wasm](https://crates.io/crates/soundkit-stream-wasm) | 0.14.0 | 0 | wasm-bindgen bindings for SoundKit v2 frame-stream encoding. |
-| 2026-11-30 03:31:19 | [soundkit-develop](https://crates.io/crates/soundkit-develop) | 0.14.0 | 0 | Photographic development for SoundKit: white balance, tone, colour in OKLab, de… |
-| 2026-11-30 03:31:30 | [soundkit-fmp4](https://crates.io/crates/soundkit-fmp4) | 0.14.0 | 0 | Zero-transcode Soundkit v2 audio to fragmented MP4 reboxing |
-| 2026-11-30 03:33:41 | [taozi-observer](https://crates.io/crates/taozi-observer) | 0.1.0 | 0 | Optional Root-Span tracing, embedded Web Observer, and Ratatui terminal TUI for… |
-| 2026-11-30 03:33:47 | [soundkit-wasm](https://crates.io/crates/soundkit-wasm) | 0.14.0 | 0 | Browser WASM streaming music decoder facade for SoundKit codecs. |
-| 2026-11-30 03:34:39 | [webprotocolr-channel](https://crates.io/crates/webprotocolr-channel) | 0.1.2 | 0 | Real-time topic channels over HTTPS and HTTP/2: resumable, authenticated pub/su… |
-| 2026-11-30 03:35:48 | [webprotocolr-client](https://crates.io/crates/webprotocolr-client) | 0.1.2 | 0 | HTTPS client and resumable real-time channel client for WebProtocolR servers |
-| 2026-11-30 03:36:55 | [webprotocolr-mqtt](https://crates.io/crates/webprotocolr-mqtt) | 0.1.2 | 0 | MQTT 3.1.1 / 5 broker that bridges devices onto WebProtocolR channels |
-| 2026-11-30 03:38:12 | [webprotocolr-https](https://crates.io/crates/webprotocolr-https) | 0.1.2 | 0 | The https and http services of WebProtocolR: server, PKI setup, tokens and prob… |
-| 2026-11-30 03:39:30 | [webprotocolr](https://crates.io/crates/webprotocolr) | 0.1.2 | 0 | WebProtocolR: one binary for HTTPS (mTLS, JWT, API keys) with real-time channel… |
-| 2026-11-30 03:39:44 | [keyroost-vault](https://crates.io/crates/keyroost-vault) | 0.16.0 | 0 | FIDO2 password vault (FidoParole-compatible formats) for keyroost. |
-| 2026-11-30 03:39:46 | [keyroost-feitianotp](https://crates.io/crates/keyroost-feitianotp) | 0.16.0 | 0 | Pure-Rust byte layer for the Feitian OTP (TOTP/HOTP) applet on Feitian security… |
-| 2026-11-30 03:39:49 | [keyroost-canokey](https://crates.io/crates/keyroost-canokey) | 0.16.0 | 0 | Pure-Rust byte layer for CanoKey's vendor commands: the Admin applet (firmware… |
-| 2026-11-30 03:46:23 | [libbeam-sys](https://crates.io/crates/libbeam-sys) | 0.5.0 | 0 | libbeam, an embeddable BEAM engine, and raw bindings to its C API (include/libb… |
-| 2026-11-30 03:46:43 | [libbeam](https://crates.io/crates/libbeam) | 0.5.0 | 0 | Safe Rust over libbeam's C API: Engines, Isolates and calls |
-| 2026-11-30 03:53:53 | [soundkit-decoder](https://crates.io/crates/soundkit-decoder) | 0.14.0 | 0 | Streaming audio decoder pipeline with automatic format detection |
-| 2026-11-30 03:58:32 | [ferrocad_sketch_solver](https://crates.io/crates/ferrocad_sketch_solver) | 0.1.5 | 0 | FerroCAD's 2D sketch constraint solver: Levenberg-Marquardt and a rank-revealin… |
-| 2026-11-30 03:58:35 | [ferrocad_text](https://crates.io/crates/ferrocad_text) | 0.1.5 | 0 | FerroCAD text outlines: a font's glyphs as 2-D contours in millimetres (no kern… |
-| 2026-11-30 03:59:01 | [math-cat](https://crates.io/crates/math-cat) | 0.1.0 | 0 | Law-checked category theory and algebra: categories, morphisms, injective witne… |
-| 2026-11-30 04:01:13 | [ferrocad_mesh](https://crates.io/crates/ferrocad_mesh) | 0.1.5 | 0 | FerroCAD Mesh workbench: the triangle-mesh payload, STL I/O, Mesh::PropertyMesh… |
-| 2026-11-30 04:01:21 | [libtmux-core](https://crates.io/crates/libtmux-core) | 0.2.0-alpha.1 | 0 | Pure tmux operations and reply decoding |
-| 2026-11-30 04:01:35 | [libtmux-blocking](https://crates.io/crates/libtmux-blocking) | 0.2.0-alpha.1 | 0 | Native blocking tmux client for an explicit socket |
-| 2026-11-30 04:01:52 | [libtmux-tokio](https://crates.io/crates/libtmux-tokio) | 0.2.0-alpha.1 | 0 | Async typed tmux client and object model |
-| 2026-11-30 04:04:39 | [swc_next_formatter_prettier_plugin_bridge](https://crates.io/crates/swc_next_formatter_prettier_plugin_bridge) | 0.0.0 | 0 | Reserved crate name for the SWC Next Prettier plugin bridge |
-| 2026-11-30 04:08:37 | [email-denylist](https://crates.io/crates/email-denylist) | 0.1.0 | 0 | Disposable email domain denylist (suffix match against a vendored public list) |
-| 2026-11-30 04:10:40 | [structfs-net](https://crates.io/crates/structfs-net) | 0.5.0 | 0 | The structfs.network profile: TCP/UDP as StructFS stores, with an in-memory ref… |
-| 2026-11-30 04:12:01 | [rouge-editor](https://crates.io/crates/rouge-editor) | 0.7.0 | 0 | Headless multiplayer SumTree CRDT documents, schemas, transactions, selections,… |
-| 2026-11-30 04:12:02 | [ooo](https://crates.io/crates/ooo) | 0.0.0 | 0 | A small, fast Django-style web framework for the backend and the frontend. Rout… |
-| 2026-11-30 04:18:04 | [kirino-envelope](https://crates.io/crates/kirino-envelope) | 0.9.0 | 0 | Sealed-value envelope for the kirino family: X25519 + ChaCha20-Poly1305 |
+| 2026-11-30 04:23:26 | [cargo-ssh-deploy](https://crates.io/crates/cargo-ssh-deploy) | 0.1.1 | 0 | Build and atomically deploy Rust binaries over SSH |
+| 2026-11-30 04:27:04 | [regenerator2000-unpacker](https://crates.io/crates/regenerator2000-unpacker) | 1.0.0-beta1 | 0 | 6502 emulation binary unpacker and 26-family packer detector for Commodore 8-bi… |
+| 2026-11-30 04:36:33 | [wktcl](https://crates.io/crates/wktcl) | 0.0.1 | 0 | Rust worker package for tcl/tk |
+| 2026-11-30 04:37:58 | [exploidus-nano](https://crates.io/crates/exploidus-nano) | 0.1.0 | 0 | Sub-24KB zero-heap capability-gated micro-unikernel for deterministic x86_64 re… |
+| 2026-11-30 04:38:55 | [dockmem](https://crates.io/crates/dockmem) | 0.1.0 | 0 | Summarise docker stats memory output: total use against host RAM, the biggest c… |
+| 2026-11-30 04:41:52 | [is31fl3729-driver](https://crates.io/crates/is31fl3729-driver) | 0.1.0 | 0 | Sync and async no_std embedded-hal driver for the Lumissil IS31FL3729 I2C LED m… |
+| 2026-11-30 04:45:02 | [email-forward-parser](https://crates.io/crates/email-forward-parser) | 0.1.0 | 0 | Find the original message in a forwarded email: its sender, recipients, subject… |
+| 2026-11-30 04:45:36 | [vie-runtime](https://crates.io/crates/vie-runtime) | 0.1.0 | 0 | Shared ONNX Runtime configuration for Vie speech engines |
+| 2026-11-30 04:45:38 | [vieneu-g2p](https://crates.io/crates/vieneu-g2p) | 0.1.0 | 0 | Vietnamese grapheme-to-phoneme bindings for Vie speech synthesis |
+| 2026-11-30 04:45:41 | [vie-kokoro](https://crates.io/crates/vie-kokoro) | 0.1.0 | 0 | Local speech synthesis with the Kokoro ONNX model |
+| 2026-11-30 04:45:42 | [vie-supertonic](https://crates.io/crates/vie-supertonic) | 0.1.0 | 0 | Local multilingual speech synthesis with Supertonic 3 |
+| 2026-11-30 04:45:46 | [vie-vieneu-turbo](https://crates.io/crates/vie-vieneu-turbo) | 0.1.0 | 0 | Local Vietnamese speech synthesis with VieNeu Turbo and Nano |
+| 2026-11-30 04:46:01 | [shiguredo_s3_crc](https://crates.io/crates/shiguredo_s3_crc) | 2026.1.0-canary.8 | 0 | CRC-32, CRC-32C, and CRC-64/NVME checksums for Amazon S3 |
+| 2026-11-30 04:48:21 | [shiguredo_tokio_s3](https://crates.io/crates/shiguredo_tokio_s3) | 2026.1.0-canary.8 | 0 | Tokio-based Amazon S3 client |
+| 2026-11-30 04:49:17 | [ferrocad_shell_api](https://crates.io/crates/ferrocad_shell_api) | 0.1.5 | 0 | FerroCAD's shell/engine contract: the AppBackend seam and the view models it re… |
+| 2026-11-30 04:49:23 | [ferrocad_doc_api](https://crates.io/crates/ferrocad_doc_api) | 0.1.5 | 0 | The document as JSON calls: the doorway every non-Rust script runtime shares |
+| 2026-11-30 04:49:25 | [ferrocad_python_host](https://crates.io/crates/ferrocad_python_host) | 0.1.5 | 0 | The Python script half of the FerroCAD shell, written once over whichever inter… |
+| 2026-11-30 04:51:24 | [ferrocad_shell_core](https://crates.io/crates/ferrocad_shell_core) | 0.1.5 | 0 | FerroCAD's platform-neutral bite-gpui shell: window, chrome, panels and the App… |
+| 2026-11-30 04:51:28 | [ferrocad_shell_doc](https://crates.io/crates/ferrocad_shell_doc) | 0.1.5 | 0 | FerroCAD's kernel-free document half: a real ferrocad_core::Document behind the… |
+| 2026-11-30 04:54:17 | [vie-core](https://crates.io/crates/vie-core) | 0.1.0 | 0 | Selectable VieNeu, Kokoro, and Supertonic speech synthesis engines |
+| 2026-11-30 04:59:05 | [ferrocad_shell_js](https://crates.io/crates/ferrocad_shell_js) | 0.1.5 | 0 | FerroCAD's JS scripting surface: ScriptHost over a page's ES module |
+| 2026-11-30 05:00:07 | [wherex](https://crates.io/crates/wherex) | 0.1.2 | 0 | Supercharged where/whereis/which: find commands in PATH with colors, emoji, syn… |
+| 2026-11-30 05:02:43 | [BREP_stream_client](https://crates.io/crates/BREP_stream_client) | 0.1.0 | 0 | Embed the next.BREP.io CAD application in a Rust program: launch `brep-app --st… |
+| 2026-11-30 05:15:41 | [ferrocad_shell_wasm](https://crates.io/crates/ferrocad_shell_wasm) | 0.1.5 | 0 | FerroCAD's wasm-addon scripting surface: a workbench bundle over the doorway |
+| 2026-11-30 05:18:03 | [edrv-bh1750](https://crates.io/crates/edrv-bh1750) | 0.1.0 | 0 | BH1750 ambient light sensor driver for embedded Rust (no_std, I2C) |
+| 2026-11-30 05:18:12 | [edrv-apds9930](https://crates.io/crates/edrv-apds9930) | 0.1.0 | 0 | APDS9930 ambient light and proximity sensor driver for embedded Rust (no_std, I… |
+| 2026-11-30 05:18:23 | [edrv-pmw3610](https://crates.io/crates/edrv-pmw3610) | 0.1.0 | 0 | PMW3610 low-power laser mouse sensor driver for embedded Rust (no_std, SPI) |
 
 ## Data source
 
