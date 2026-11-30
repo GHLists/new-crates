@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-29T23:22:16.815171Z,withone-stripe,0.1.0,0,0,,Typed stripe actions for the One SDK.
+2026-11-29T23:24:45.462214Z,pothole,0.1.0,0,0,https://github.com/tuphy/pothole,"Standardized, structured errors for Tuphy Rust projects."
+2026-11-29T23:32:30.7235Z,withone-supabase,0.1.0,0,0,,Typed supabase actions for the One SDK.
+2026-11-29T23:32:57.780927Z,risky-capsule,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,Signed capsule container + versioned capability grammar.
+2026-11-29T23:32:58.188318Z,risky-core,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,"CPU state, decode, internal ops, reference interpreter, traps."
+2026-11-29T23:32:59.199847Z,risky-memory,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,Guest memory backends: contiguous ContigArena and copy-on-write SparsePages.
+2026-11-29T23:32:59.8579Z,risky-elf,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,ELF64 RISC-V loader with stack and auxv setup.
+2026-11-29T23:33:00.095343Z,risky-jit,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,Baseline single-pass JIT for risky. AArch64 host first.
+2026-11-29T23:33:40.591257Z,list_comp_macro,0.1.0,0,0,,trying out crates.io for first time wanted to use this else where
+2026-11-29T23:35:15.944324Z,palo-ollama-client,0.1.0,0,0,,"Small async client for a local Ollama server: generate, chat, embed, list models, with timing metrics"
+2026-11-29T23:37:39.702429Z,vu1ctl,0.1.0,0,0,https://gitlab.com/hkoosha/vu1ctl,"CLI, daemon, and sensor streaming for VU1 dials"
+2026-11-29T23:39:40.8941Z,neap,0.1.0,0,0,https://github.com/saman-mb/neap,"Put a small local model to work when memory, battery, or budget are tight."
+2026-11-29T23:40:38.754169Z,jazz-e2ee,2.0.0-beta.6,0,0,https://github.com/garden-co/jazz,"Jazz end-to-end encryption formats and pure-Rust primitives, compatible with the libsodium-based wire formats."
+2026-11-29T23:40:43.694313Z,jazz-e2ee-client,2.0.0-beta.6,0,0,https://github.com/garden-co/jazz,"Jazz's end-to-end encryption client runtime: the private store, held keys and the database's encryption hooks."
+2026-11-29T23:42:45.260646Z,withone-x,0.1.0,0,0,,Typed x actions for the One SDK.
+2026-11-29T23:42:51.905418Z,toolfile,0.1.0,0,0,https://github.com/toolfile/toolfile,"Reads the .toolfile settings for a directory, merged so that the nearest file wins."
+2026-11-29T23:44:14.34656Z,hermet,0.0.1,0,0,https://github.com/toshi-kuji/hermet,The Hermet web framework for Cloudflare Workers: its runtime crate. Placeholder: this version holds the name; the code is at https://github.com/toshi-kuji/hermet
+2026-11-29T23:44:30.433479Z,hermet-cli,0.0.1,0,0,https://github.com/toshi-kuji/hermet,"The hermet command of the Hermet web framework (new, check, build, dev, deploy). Placeholder: this version holds the name; the code is at https://github.com/toshi-kuji/hermet"
+2026-11-29T23:44:32.244081Z,hermet-build,0.0.1,0,0,https://github.com/toshi-kuji/hermet,Build-time checks and code generation of the Hermet web framework. Placeholder: this version holds the name; the code is at https://github.com/toshi-kuji/hermet
+2026-11-29T23:44:34.075207Z,hermet-config,0.0.1,0,0,https://github.com/toshi-kuji/hermet,Cloudflare configuration in Rust (cloudflare.rs) for the Hermet web framework. Placeholder: this version holds the name; the code is at https://github.com/toshi-kuji/hermet
+2026-11-29T23:44:35.779426Z,hermet-macros,0.0.1,0,0,https://github.com/toshi-kuji/hermet,Procedural macros of the Hermet web framework. Placeholder: this version holds the name; the code is at https://github.com/toshi-kuji/hermet
+2026-11-29T23:48:34.481838Z,openvireo-share,1.2.2,0,0,https://github.com/openvireo/openvireo-core,Share links (SPEC section 22)
+2026-11-29T23:48:44.828527Z,openvireo-merge,1.2.2,0,0,https://github.com/openvireo/openvireo-core,Three-way KDBX merge on the ov-kdbx model
+2026-11-29T23:48:58.544661Z,cestmoi,0.1.1,0,0,https://github.com/prabhask5/moi,"moi — one binary that runs a Linux server: state capture, AI context, health checks, Uptime Kuma sync, backups and one-command rebuilds"
+2026-11-29T23:50:01.927138Z,risky-syscall,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,SyscallHandler trait and Linux-like userspace syscall ABI.
+2026-11-29T23:50:41.859648Z,wrangle-test-fixture,0.0.1-dev.2,0,0,https://github.com/TomHennen/wrangle-test,Test fixture for the wrangle CI/CD security framework's crate build type. Not a library to depend on.
+2026-11-29T23:52:08.379439Z,fuwu,0.1.1,0,0,https://tangled.org/celestial.moe/fuwu,a collection of helpers for building services
+2026-11-29T23:52:58.885711Z,withone-youtube-data,0.1.0,0,0,,Typed youtube-data actions for the One SDK.
+2026-11-29T23:55:36.274047Z,goldenweek,0.1.0,0,0,https://github.com/industrial-algebra/Goldenweek,Thin GPU graphics abstraction — Metal and Vulkan render backends for Industrial Algebra
+2026-11-29T23:55:57.240842Z,geolith-soi,0.1.0,0,0,https://github.com/geolith/geolith,"Where Survey of India land is: the legal guard the geolith builders share, so a build that touches India needs the Survey of India outline"
+2026-11-29T23:56:07.027617Z,renki-manifest,0.0.1-rc.1,0,0,https://github.com/orgrinrt/renki,"A manifest read off the disk with its layers, through the C library and into memory the caller gives. no_std, no alloc, unix."
+2026-11-29T23:56:11.530788Z,renki-manifest-serde,0.0.1-rc.1,0,0,https://github.com/orgrinrt/renki,"A layered manifest read straight into a tool's own type through serde, borrowing from memory the caller gives. no_std, no alloc, unix."
+2026-11-29T23:56:24.925531Z,risky-runtime,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,"Module, Runtime, builder, limits, snapshots."
+2026-11-29T23:57:18.135704Z,hermet-syntax,0.0.1,0,0,https://github.com/toshi-kuji/hermet,"Template, CSS and HTML parsing of the Hermet web framework. Placeholder: this version holds the name; the code is at https://github.com/toshi-kuji/hermet"
+2026-11-29T23:59:49.337739Z,openvireo-vault,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"Keyring, vault keys, key rotation, sharing and secret references"
+2026-11-29T23:59:57.651634Z,openvireo-sync,1.2.2,0,0,https://github.com/openvireo/openvireo-core,"Vault sync state machine, deletions and clock-skew check"
+2026-11-30T00:01:11.415573Z,zenmanage,1.0.0,0,0,https://github.com/zenmanage/zenmanage-rust,Official Zenmanage feature flags SDK for Rust
+2026-11-30T00:06:45.341819Z,octoii-e2ee,0.0.1,0,0,https://github.com/octoii-works/octoii-e2ee,"Sans-I/O, key-committing encryption and verification for scoped data"
+2026-11-30T00:06:52.14386Z,auga_derive,0.1.0,0,0,https://github.com/AndrejOrsula/auga,Derive ConfigSchema from #[param(...)] fields
+2026-11-30T00:06:53.823394Z,auga_core,0.1.0,0,0,https://github.com/AndrejOrsula/auga,"Shared SE(3), time, map and configuration types"
+2026-11-30T00:06:55.932692Z,auga_fusion,0.1.0,0,0,https://github.com/AndrejOrsula/auga,CPU/GPU fusion and derived map views
+2026-11-30T00:06:57.438274Z,octoii-durable-contract,0.0.1,0,0,https://github.com/octoii-works/octoii-durable,"Target-agnostic route, action, stream, island, and durable-object contracts for octoii-durable."
+2026-11-30T00:06:58.046057Z,auga_io,0.1.0,0,0,https://github.com/AndrejOrsula/auga,"NatNet, depth and change input; session I/O and ROS 2 output"
+2026-11-30T00:07:02.179333Z,auga_cli,0.1.0,0,0,https://github.com/AndrejOrsula/auga,"CLI for recording, replay, inspection, calibration and export"
+2026-11-30T00:07:04.815424Z,octoii-durable-object,0.0.1,0,0,https://github.com/octoii-works/octoii-durable,Runtime-agnostic transactional Durable Object primitives and optional native Tokio host for octoii-durable.
+2026-11-30T00:07:09.54886Z,octoii-durable-server,0.0.1,0,0,https://github.com/octoii-works/octoii-durable,"Explicit nested router, parallel layout loader, streaming HTML shell, HTTP/SSE/MCP transport, and in-process test harness for octoii-durable."
+2026-11-30T00:07:09.676781Z,risky-cli,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,CLI runner for risky.
+2026-11-30T00:07:14.030676Z,octoii-durable,0.0.1,0,0,https://github.com/octoii-works/octoii-durable,"Minimal, zero-magic full-stack Rust substrate with nested layouts, typed contracts, resumable streams, and pluggable Durable Objects."
+2026-11-30T00:08:52.587361Z,degenview-fundamentals,0.1.0,0,0,https://github.com/degenview/fundamentals,"Company fundamentals and corporate events for DegenView: dividends, splits and filings from Alpaca and SEC EDGAR, normalized and cached."
+2026-11-30T00:11:52.300253Z,rpi-mess,0.1.0,0,0,https://github.com/pi-rust/rpi-extension,Self-hosted group chat for rpi users and agents
+2026-11-30T00:16:02.176706Z,dedalus-raft,0.1.0-alpha.1,0,0,https://github.com/dedalus-labs/raft,Sans-IO Raft. You bring the I/O.
+2026-11-30T00:16:32.78458Z,zigbee2mqtt-rs-ezsp,0.2.0,0,0,https://github.com/deatherving/rsezsp,A Rust implementation of Silicon Labs EZSP for Ember NCP devices
+2026-11-30T00:16:55.228107Z,risky-gateway,0.9.0,0,0,https://github.com/AminRezaei0x443/risky,MCP gateway: run a signed capsule per tool call.
+2026-11-30T00:18:09.578409Z,mace-core,0.0.1,0,0,https://github.com/rebuildup/mace,"Mace core domain model, state machines and boundary traits"

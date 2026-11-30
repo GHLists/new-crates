@@ -8,63 +8,68 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 23:21 UTC
+## Latest list — 2026-11-30 00:18 UTC
 
-New crates published between 2026-11-29 22:18 UTC and 2026-11-29 23:21 UTC.
+New crates published between 2026-11-29 23:21 UTC and 2026-11-30 00:18 UTC.
 
-[Full CSV](data/new-crates-2026-11-29T23-21-43-723726Z.csv)
+[Full CSV](data/new-crates-2026-11-30T00-18-34-911775Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 22:19:20 | [aws-sdk-appconfigcloudextension](https://crates.io/crates/aws-sdk-appconfigcloudextension) | 1.0.0 | 0 | AWS SDK for AWS AppConfig Cloud Extension |
-| 2026-11-29 22:19:28 | [aws-sdk-appmonetization](https://crates.io/crates/aws-sdk-appmonetization) | 1.0.0 | 0 | AWS SDK for AWS App Monetization |
-| 2026-11-29 22:19:41 | [aws-sdk-backupexternal](https://crates.io/crates/aws-sdk-backupexternal) | 1.0.0 | 0 | AWS SDK for AWS Backup External |
-| 2026-11-29 22:19:53 | [aws-sdk-cloudextensions](https://crates.io/crates/aws-sdk-cloudextensions) | 1.0.0 | 0 | AWS SDK for AWS Cloud Extensions |
-| 2026-11-29 22:20:11 | [sigillr-private](https://crates.io/crates/sigillr-private) | 0.2.0 | 0 | Internal crate of Sigillr: the private store of grants, consents and refresh to… |
-| 2026-11-29 22:20:14 | [aws-sdk-credentialbroker](https://crates.io/crates/aws-sdk-credentialbroker) | 1.0.0 | 0 | AWS SDK for AWS IAM CredentialBroker |
-| 2026-11-29 22:20:18 | [aws-sdk-credentialbrokercontrol](https://crates.io/crates/aws-sdk-credentialbrokercontrol) | 1.0.0 | 0 | AWS SDK for AWS IAM CredentialBroker Control |
-| 2026-11-29 22:20:45 | [withone-linear](https://crates.io/crates/withone-linear) | 0.1.0 | 0 | Typed linear actions for the One SDK. |
-| 2026-11-29 22:20:55 | [rge-sunxi](https://crates.io/crates/rge-sunxi) | 0.10.0 | 0 | Host of rge-engine for Allwinner sticks with no GPU (display engine, ION, HDMI… |
-| 2026-11-29 22:21:39 | [f-office-cli](https://crates.io/crates/f-office-cli) | 0.1.0 | 0 | The foffice command: converts, reads, edits, and diffs DOCX files with Microsof… |
-| 2026-11-29 22:22:46 | [risor-derive](https://crates.io/crates/risor-derive) | 3.0.0-rc.1 | 0 | Derive macro for Risor v3 host types (#[derive(risor::Host)]), with no dependen… |
-| 2026-11-29 22:22:58 | [risor](https://crates.io/crates/risor) | 3.0.0-rc.1 | 0 | Risor v3: a small, statically checked, bounded expression language for embedding |
-| 2026-11-29 22:30:38 | [sigillr-audit](https://crates.io/crates/sigillr-audit) | 0.2.0 | 0 | Internal crate of Sigillr: the audit sink to S3-compatible object storage with… |
-| 2026-11-29 22:30:59 | [withone-linked-in](https://crates.io/crates/withone-linked-in) | 0.1.0 | 0 | Typed linked-in actions for the One SDK. |
-| 2026-11-29 22:31:30 | [rge-wasm](https://crates.io/crates/rge-wasm) | 0.10.0 | 0 | Web host of rge-engine: WebGL, Web Audio and browser input. Use rge-engine. |
-| 2026-11-29 22:31:47 | [f-office-wasm](https://crates.io/crates/f-office-wasm) | 0.1.0 | 0 | Renders DOCX files in a browser through WebAssembly. |
-| 2026-11-29 22:34:14 | [fms-adapters](https://crates.io/crates/fms-adapters) | 0.3.3 | 0 | Protocol adapters for the FMS decision core: CGMES feeder import, IEC 104 with… |
-| 2026-11-29 22:37:34 | [short-uid](https://crates.io/crates/short-uid) | 0.1.2 | 0 | Compact 64-bit identifiers with human-readable encoding. |
-| 2026-11-29 22:40:49 | [pcre2-oxide](https://crates.io/crates/pcre2-oxide) | 0.1.1 | 0 | A port of the PCRE2 regular expression library to pure Rust |
-| 2026-11-29 22:41:03 | [pcre2-oxide-compat](https://crates.io/crates/pcre2-oxide-compat) | 0.1.1 | 0 | The interface of the pcre2 crate 0.2.11 over the pure Rust port of PCRE2 |
-| 2026-11-29 22:41:10 | [pcre2-oxide-sys](https://crates.io/crates/pcre2-oxide-sys) | 0.1.1 | 0 | The C interface of PCRE2 over the pure Rust port, a drop-in replacement for lib… |
-| 2026-11-29 22:41:16 | [withone-one-drive](https://crates.io/crates/withone-one-drive) | 0.1.0 | 0 | Typed one-drive actions for the One SDK. |
-| 2026-11-29 22:41:17 | [pcre2-oxide-sys-cdylib](https://crates.io/crates/pcre2-oxide-sys-cdylib) | 0.1.1 | 0 | The PCRE2 port as a library for C programs, with the C interface of libpcre2 |
-| 2026-11-29 22:42:04 | [sigillr-index](https://crates.io/crates/sigillr-index) | 0.2.0 | 0 | Internal crate of Sigillr: the disposable relational index, rebuilt from the re… |
-| 2026-11-29 22:42:06 | [rge-engine](https://crates.io/crates/rge-engine) | 0.10.0 | 0 | The game-facing API of a portable 2D game engine: one Game for desktop, Android… |
-| 2026-11-29 22:42:15 | [sigillr-account](https://crates.io/crates/sigillr-account) | 0.2.0 | 0 | Internal crate of Sigillr: the identity rules behind the screens (login check,… |
-| 2026-11-29 22:46:58 | [pentair](https://crates.io/crates/pentair) | 0.1.0 | 0 | Unofficial Pentair RS-485 protocol (EasyTouch/IntelliTouch): framing, decoding,… |
-| 2026-11-29 22:47:05 | [rotameter-arrow](https://crates.io/crates/rotameter-arrow) | 0.3.0 | 0 | Feature-gated Arrow Schema v1, Parquet Zstd codecs, SHA-256 manifest, and tar.z… |
-| 2026-11-29 22:47:08 | [rotameter-store-duckdb](https://crates.io/crates/rotameter-store-duckdb) | 0.3.0 | 0 | Opt-in DuckDB OLAP AnalyticsDataPlane storage backend for Rotameter |
-| 2026-11-29 22:47:36 | [rtci-ring](https://crates.io/crates/rtci-ring) | 0.17.14 | 0 | rtci's fork of ring 0.17.14: RSA private values are erased before their memory… |
-| 2026-11-29 22:51:11 | [openvireo-error](https://crates.io/crates/openvireo-error) | 1.2.2 | 0 | OvError: the one error type of openvireo-core, with the SDK's stable wire codes |
-| 2026-11-29 22:51:12 | [openvireo-http](https://crates.io/crates/openvireo-http) | 1.2.2 | 0 | Plain HTTP request/response types shared by ov-protocol and the ov-core Host |
-| 2026-11-29 22:51:14 | [openvireo-crypto](https://crates.io/crates/openvireo-crypto) | 1.2.2 | 0 | OpenVireo account cryptography: HKDF, XChaCha20-Poly1305, Argon2, keysets, enve… |
-| 2026-11-29 22:51:14 | [openvireo-host](https://crates.io/crates/openvireo-host) | 1.2.2 | 0 | The Host traits the core runs on (HTTP, secure store, blob cache, clock, log),… |
-| 2026-11-29 22:51:14 | [openvireo-opaque](https://crates.io/crates/openvireo-opaque) | 1.2.2 | 0 | OPAQUE (RFC 9807, SPEC §8) for openvireo-core over opaque-ke, plus the legacy d… |
-| 2026-11-29 22:51:30 | [withone-open-router](https://crates.io/crates/withone-open-router) | 0.1.0 | 0 | Typed open-router actions for the One SDK. |
-| 2026-11-29 22:52:22 | [sigillr-api](https://crates.io/crates/sigillr-api) | 0.2.0 | 0 | Internal crate of Sigillr: the public lookup and verification API. No stability… |
-| 2026-11-29 22:56:47 | [south-african-id-validator](https://crates.io/crates/south-african-id-validator) | 0.1.0 | 0 | Validates and decodes 13-digit South African identity numbers (YYMMDDSSSSCAZ),… |
-| 2026-11-29 23:01:45 | [withone-outlook-mail](https://crates.io/crates/withone-outlook-mail) | 0.1.0 | 0 | Typed outlook-mail actions for the One SDK. |
-| 2026-11-29 23:01:55 | [openvireo-protocol](https://crates.io/crates/openvireo-protocol) | 1.2.2 | 0 | Wire types, request builders and response parsers for the OpenVireo auth and sy… |
-| 2026-11-29 23:03:22 | [sigillr-web](https://crates.io/crates/sigillr-web) | 0.2.0 | 0 | Internal crate of Sigillr: the registration site behind mTLS. No stability prom… |
-| 2026-11-29 23:08:02 | [rs-keybinds](https://crates.io/crates/rs-keybinds) | 0.1.0 | 0 | A lightweight GTK4 layer-shell keybindings cheatsheet modal |
-| 2026-11-29 23:10:03 | [rs-arrow-ints2for](https://crates.io/crates/rs-arrow-ints2for) | 0.1.0 | 0 | Converts the ints to a FoR encoded record batch. |
-| 2026-11-29 23:11:24 | [rtci-ffi](https://crates.io/crates/rtci-ffi) | 0.1.0 | 0 | rtci-host as a dynamic library for JavaScript runtimes that load WebRTC through… |
-| 2026-11-29 23:12:00 | [withone-slack](https://crates.io/crates/withone-slack) | 0.1.0 | 0 | Typed slack actions for the One SDK. |
-| 2026-11-29 23:12:18 | [openvireo-kdbx](https://crates.io/crates/openvireo-kdbx) | 1.2.2 | 0 | KDBX 4.x model, reader and writer for OpenVireo vaults |
-| 2026-11-29 23:14:02 | [sigillr-oidc](https://crates.io/crates/sigillr-oidc) | 0.2.0 | 0 | Internal crate of Sigillr: the OpenID Connect provider (discovery, JWKS, signin… |
-| 2026-11-29 23:16:43 | [prq](https://crates.io/crates/prq) | 0.3.0 | 0 | pull request queue |
-| 2026-11-29 23:18:52 | [dataclass_native](https://crates.io/crates/dataclass_native) | 1.2.0 | 0 | Types used by the Rust generated by dataclass-native |
+| 2026-11-29 23:22:16 | [withone-stripe](https://crates.io/crates/withone-stripe) | 0.1.0 | 0 | Typed stripe actions for the One SDK. |
+| 2026-11-29 23:24:45 | [pothole](https://crates.io/crates/pothole) | 0.1.0 | 0 | Standardized, structured errors for Tuphy Rust projects. |
+| 2026-11-29 23:32:30 | [withone-supabase](https://crates.io/crates/withone-supabase) | 0.1.0 | 0 | Typed supabase actions for the One SDK. |
+| 2026-11-29 23:32:57 | [risky-capsule](https://crates.io/crates/risky-capsule) | 0.9.0 | 0 | Signed capsule container + versioned capability grammar. |
+| 2026-11-29 23:32:58 | [risky-core](https://crates.io/crates/risky-core) | 0.9.0 | 0 | CPU state, decode, internal ops, reference interpreter, traps. |
+| 2026-11-29 23:32:59 | [risky-memory](https://crates.io/crates/risky-memory) | 0.9.0 | 0 | Guest memory backends: contiguous ContigArena and copy-on-write SparsePages. |
+| 2026-11-29 23:32:59 | [risky-elf](https://crates.io/crates/risky-elf) | 0.9.0 | 0 | ELF64 RISC-V loader with stack and auxv setup. |
+| 2026-11-29 23:33:00 | [risky-jit](https://crates.io/crates/risky-jit) | 0.9.0 | 0 | Baseline single-pass JIT for risky. AArch64 host first. |
+| 2026-11-29 23:33:40 | [list_comp_macro](https://crates.io/crates/list_comp_macro) | 0.1.0 | 0 | trying out crates.io for first time wanted to use this else where |
+| 2026-11-29 23:35:15 | [palo-ollama-client](https://crates.io/crates/palo-ollama-client) | 0.1.0 | 0 | Small async client for a local Ollama server: generate, chat, embed, list model… |
+| 2026-11-29 23:37:39 | [vu1ctl](https://crates.io/crates/vu1ctl) | 0.1.0 | 0 | CLI, daemon, and sensor streaming for VU1 dials |
+| 2026-11-29 23:39:40 | [neap](https://crates.io/crates/neap) | 0.1.0 | 0 | Put a small local model to work when memory, battery, or budget are tight. |
+| 2026-11-29 23:40:38 | [jazz-e2ee](https://crates.io/crates/jazz-e2ee) | 2.0.0-beta.6 | 0 | Jazz end-to-end encryption formats and pure-Rust primitives, compatible with th… |
+| 2026-11-29 23:40:43 | [jazz-e2ee-client](https://crates.io/crates/jazz-e2ee-client) | 2.0.0-beta.6 | 0 | Jazz's end-to-end encryption client runtime: the private store, held keys and t… |
+| 2026-11-29 23:42:45 | [withone-x](https://crates.io/crates/withone-x) | 0.1.0 | 0 | Typed x actions for the One SDK. |
+| 2026-11-29 23:42:51 | [toolfile](https://crates.io/crates/toolfile) | 0.1.0 | 0 | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
+| 2026-11-29 23:44:14 | [hermet](https://crates.io/crates/hermet) | 0.0.1 | 0 | The Hermet web framework for Cloudflare Workers: its runtime crate. Placeholder… |
+| 2026-11-29 23:44:30 | [hermet-cli](https://crates.io/crates/hermet-cli) | 0.0.1 | 0 | The hermet command of the Hermet web framework (new, check, build, dev, deploy)… |
+| 2026-11-29 23:44:32 | [hermet-build](https://crates.io/crates/hermet-build) | 0.0.1 | 0 | Build-time checks and code generation of the Hermet web framework. Placeholder:… |
+| 2026-11-29 23:44:34 | [hermet-config](https://crates.io/crates/hermet-config) | 0.0.1 | 0 | Cloudflare configuration in Rust (cloudflare.rs) for the Hermet web framework.… |
+| 2026-11-29 23:44:35 | [hermet-macros](https://crates.io/crates/hermet-macros) | 0.0.1 | 0 | Procedural macros of the Hermet web framework. Placeholder: this version holds… |
+| 2026-11-29 23:48:34 | [openvireo-share](https://crates.io/crates/openvireo-share) | 1.2.2 | 0 | Share links (SPEC section 22) |
+| 2026-11-29 23:48:44 | [openvireo-merge](https://crates.io/crates/openvireo-merge) | 1.2.2 | 0 | Three-way KDBX merge on the ov-kdbx model |
+| 2026-11-29 23:48:58 | [cestmoi](https://crates.io/crates/cestmoi) | 0.1.1 | 0 | moi — one binary that runs a Linux server: state capture, AI context, health ch… |
+| 2026-11-29 23:50:01 | [risky-syscall](https://crates.io/crates/risky-syscall) | 0.9.0 | 0 | SyscallHandler trait and Linux-like userspace syscall ABI. |
+| 2026-11-29 23:50:41 | [wrangle-test-fixture](https://crates.io/crates/wrangle-test-fixture) | 0.0.1-dev.2 | 0 | Test fixture for the wrangle CI/CD security framework's crate build type. Not a… |
+| 2026-11-29 23:52:08 | [fuwu](https://crates.io/crates/fuwu) | 0.1.1 | 0 | a collection of helpers for building services |
+| 2026-11-29 23:52:58 | [withone-youtube-data](https://crates.io/crates/withone-youtube-data) | 0.1.0 | 0 | Typed youtube-data actions for the One SDK. |
+| 2026-11-29 23:55:36 | [goldenweek](https://crates.io/crates/goldenweek) | 0.1.0 | 0 | Thin GPU graphics abstraction — Metal and Vulkan render backends for Industrial… |
+| 2026-11-29 23:55:57 | [geolith-soi](https://crates.io/crates/geolith-soi) | 0.1.0 | 0 | Where Survey of India land is: the legal guard the geolith builders share, so a… |
+| 2026-11-29 23:56:07 | [renki-manifest](https://crates.io/crates/renki-manifest) | 0.0.1-rc.1 | 0 | A manifest read off the disk with its layers, through the C library and into me… |
+| 2026-11-29 23:56:11 | [renki-manifest-serde](https://crates.io/crates/renki-manifest-serde) | 0.0.1-rc.1 | 0 | A layered manifest read straight into a tool's own type through serde, borrowin… |
+| 2026-11-29 23:56:24 | [risky-runtime](https://crates.io/crates/risky-runtime) | 0.9.0 | 0 | Module, Runtime, builder, limits, snapshots. |
+| 2026-11-29 23:57:18 | [hermet-syntax](https://crates.io/crates/hermet-syntax) | 0.0.1 | 0 | Template, CSS and HTML parsing of the Hermet web framework. Placeholder: this v… |
+| 2026-11-29 23:59:49 | [openvireo-vault](https://crates.io/crates/openvireo-vault) | 1.2.2 | 0 | Keyring, vault keys, key rotation, sharing and secret references |
+| 2026-11-29 23:59:57 | [openvireo-sync](https://crates.io/crates/openvireo-sync) | 1.2.2 | 0 | Vault sync state machine, deletions and clock-skew check |
+| 2026-11-30 00:01:11 | [zenmanage](https://crates.io/crates/zenmanage) | 1.0.0 | 0 | Official Zenmanage feature flags SDK for Rust |
+| 2026-11-30 00:06:45 | [octoii-e2ee](https://crates.io/crates/octoii-e2ee) | 0.0.1 | 0 | Sans-I/O, key-committing encryption and verification for scoped data |
+| 2026-11-30 00:06:52 | [auga_derive](https://crates.io/crates/auga_derive) | 0.1.0 | 0 | Derive ConfigSchema from #[param(...)] fields |
+| 2026-11-30 00:06:53 | [auga_core](https://crates.io/crates/auga_core) | 0.1.0 | 0 | Shared SE(3), time, map and configuration types |
+| 2026-11-30 00:06:55 | [auga_fusion](https://crates.io/crates/auga_fusion) | 0.1.0 | 0 | CPU/GPU fusion and derived map views |
+| 2026-11-30 00:06:57 | [octoii-durable-contract](https://crates.io/crates/octoii-durable-contract) | 0.0.1 | 0 | Target-agnostic route, action, stream, island, and durable-object contracts for… |
+| 2026-11-30 00:06:58 | [auga_io](https://crates.io/crates/auga_io) | 0.1.0 | 0 | NatNet, depth and change input; session I/O and ROS 2 output |
+| 2026-11-30 00:07:02 | [auga_cli](https://crates.io/crates/auga_cli) | 0.1.0 | 0 | CLI for recording, replay, inspection, calibration and export |
+| 2026-11-30 00:07:04 | [octoii-durable-object](https://crates.io/crates/octoii-durable-object) | 0.0.1 | 0 | Runtime-agnostic transactional Durable Object primitives and optional native To… |
+| 2026-11-30 00:07:09 | [octoii-durable-server](https://crates.io/crates/octoii-durable-server) | 0.0.1 | 0 | Explicit nested router, parallel layout loader, streaming HTML shell, HTTP/SSE/… |
+| 2026-11-30 00:07:09 | [risky-cli](https://crates.io/crates/risky-cli) | 0.9.0 | 0 | CLI runner for risky. |
+| 2026-11-30 00:07:14 | [octoii-durable](https://crates.io/crates/octoii-durable) | 0.0.1 | 0 | Minimal, zero-magic full-stack Rust substrate with nested layouts, typed contra… |
+| 2026-11-30 00:08:52 | [degenview-fundamentals](https://crates.io/crates/degenview-fundamentals) | 0.1.0 | 0 | Company fundamentals and corporate events for DegenView: dividends, splits and… |
+| 2026-11-30 00:11:52 | [rpi-mess](https://crates.io/crates/rpi-mess) | 0.1.0 | 0 | Self-hosted group chat for rpi users and agents |
+| 2026-11-30 00:16:02 | [dedalus-raft](https://crates.io/crates/dedalus-raft) | 0.1.0-alpha.1 | 0 | Sans-IO Raft. You bring the I/O. |
+| 2026-11-30 00:16:32 | [zigbee2mqtt-rs-ezsp](https://crates.io/crates/zigbee2mqtt-rs-ezsp) | 0.2.0 | 0 | A Rust implementation of Silicon Labs EZSP for Ember NCP devices |
+| 2026-11-30 00:16:55 | [risky-gateway](https://crates.io/crates/risky-gateway) | 0.9.0 | 0 | MCP gateway: run a signed capsule per tool call. |
+| 2026-11-30 00:18:09 | [mace-core](https://crates.io/crates/mace-core) | 0.0.1 | 0 | Mace core domain model, state machines and boundary traits |
 
 ## Data source
 
