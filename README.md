@@ -8,55 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 11:20 UTC
+## Latest list — 2026-11-30 12:21 UTC
 
-New crates published between 2026-11-30 10:18 UTC and 2026-11-30 11:20 UTC.
+New crates published between 2026-11-30 11:20 UTC and 2026-11-30 12:21 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T11-20-30-333662Z.csv)
+[Full CSV](data/new-crates-2026-11-30T12-21-44-321022Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 10:19:30 | [uast-json](https://crates.io/crates/uast-json) | 0.1.0 | 0 | JSON read into a lossless UAST tree of the core data node types, with byte span… |
-| 2026-11-30 10:21:16 | [silcrow](https://crates.io/crates/silcrow) | 0.1.0 | 0 | Deterministic CLI for a citable, checkable graph of laws in a git tree. |
-| 2026-11-30 10:21:44 | [codeint-lang-php](https://crates.io/crates/codeint-lang-php) | 0.10.2 | 0 | Built-in PHP Language plugin for codeint |
-| 2026-11-30 10:24:07 | [machine198x](https://crates.io/crates/machine198x) | 0.1.0 | 0 | Machine facts more than one 198x tool reads, authored from primary sources: per… |
-| 2026-11-30 10:24:36 | [p2000](https://crates.io/crates/p2000) | 0.1.0 | 0 | Read recent Dutch P2000 pager alerts from Alarmeringen.nl |
-| 2026-11-30 10:25:56 | [rumenx-solitaire](https://crates.io/crates/rumenx-solitaire) | 0.1.0 | 0 | Klondike solitaire rules as a Rust library. |
-| 2026-11-30 10:28:14 | [alien_time](https://crates.io/crates/alien_time) | 0.1.0 | 0 | Parse time intervals out of plain language |
-| 2026-11-30 10:29:32 | [uast-net](https://crates.io/crates/uast-net) | 0.1.0 | 0 | Network protocols as UAST trees: pcap, pcapng and snoop captures, layered packe… |
-| 2026-11-30 10:31:15 | [codeint-lang-python](https://crates.io/crates/codeint-lang-python) | 0.10.2 | 0 | Built-in Python Language plugin for codeint |
-| 2026-11-30 10:35:46 | [kaeru](https://crates.io/crates/kaeru) | 0.1.1 | 0 | Reopens your terminal tabs, and the coding agent sessions in them, after the te… |
-| 2026-11-30 10:39:30 | [uast-pickle](https://crates.io/crates/uast-pickle) | 0.1.0 | 0 | Python pickles (protocols 0 to 5) read into a uast tree of the object graph wit… |
-| 2026-11-30 10:41:49 | [codeint-lang-rust](https://crates.io/crates/codeint-lang-rust) | 0.10.2 | 0 | Built-in Rust Language plugin for codeint |
-| 2026-11-30 10:42:03 | [len-syntax](https://crates.io/crates/len-syntax) | 0.1.0 | 0 | Lexer, parser and syntax tree of the LEN language |
-| 2026-11-30 10:42:05 | [len-core](https://crates.io/crates/len-core) | 0.1.0 | 0 | Elaborated program of the LEN language: declarations, atoms, contexts and goals |
-| 2026-11-30 10:42:07 | [len-elaborator](https://crates.io/crates/len-elaborator) | 0.1.0 | 0 | Modules, name resolution and type checks of the LEN language |
-| 2026-11-30 10:42:08 | [len-horn](https://crates.io/crates/len-horn) | 0.1.0 | 0 | Horn-clause evaluator with least-fixed-point semantics for the LEN language |
-| 2026-11-30 10:42:09 | [len-state](https://crates.io/crates/len-state) | 0.1.0 | 0 | Artifact store and project state of the LEN language |
-| 2026-11-30 10:43:21 | [len-sync](https://crates.io/crates/len-sync) | 0.1.0 | 0 | Records, stamps and manifests that LEN writes into a knowledge base |
-| 2026-11-30 10:44:53 | [redup-abstractions](https://crates.io/crates/redup-abstractions) | 0.1.0 | 0 | Контракты состояния службы: здоровье модуля, зависимость и зонд. |
-| 2026-11-30 10:44:53 | [redup-config-derive](https://crates.io/crates/redup-config-derive) | 0.1.0 | 0 | Макрос `Config`: структура становится разделом конфигурации, перечисление — её… |
-| 2026-11-30 10:44:54 | [redup-primitives](https://crates.io/crates/redup-primitives) | 0.1.0 | 0 | Типы-значения платформы: адрес службы, размер, длительность, отпечаток в 128 би… |
-| 2026-11-30 10:44:54 | [redup-stubgen](https://crates.io/crates/redup-stubgen) | 0.1.0 | 0 | Помощник сборки: кодогенерация контрактов gRPC из proto-файлов с учётом маркеро… |
-| 2026-11-30 10:44:56 | [redup-config](https://crates.io/crates/redup-config) | 0.1.0 | 0 | Типизированная конфигурация: чтение из YAML и окружения, строгость, проверка и… |
-| 2026-11-30 10:45:04 | [copilot-api-rust](https://crates.io/crates/copilot-api-rust) | 0.1.0 | 0 | A Rust Copilot-compatible API proxy for a limited subset of copilot-api |
-| 2026-11-30 10:47:02 | [rrmodem](https://crates.io/crates/rrmodem) | 0.1.1 | 0 | An amateur radio modem |
-| 2026-11-30 10:49:31 | [uast-safetensors](https://crates.io/crates/uast-safetensors) | 0.1.0 | 0 | Safetensors checkpoints and sharded releases read into a uast tree of metadata… |
-| 2026-11-30 10:51:19 | [codeint-lang-shell](https://crates.io/crates/codeint-lang-shell) | 0.10.2 | 0 | Built-in Shell Language plugin for codeint |
-| 2026-11-30 10:52:30 | [len-lang](https://crates.io/crates/len-lang) | 0.1.0 | 0 | The len command: check, plan and apply LEN programs |
-| 2026-11-30 10:52:48 | [floexsoldev](https://crates.io/crates/floexsoldev) | 0.0.0 | 0 | floexsoldev test |
-| 2026-11-30 10:56:20 | [diffloom-core](https://crates.io/crates/diffloom-core) | 0.2.0 | 0 | Core diff, match, and patch engine for Diffloom. |
-| 2026-11-30 10:57:05 | [diffloom](https://crates.io/crates/diffloom) | 0.2.0 | 0 | Modern, compatibility-first diff, approximate match, and fuzzy patch engine (li… |
-| 2026-11-30 10:59:28 | [tauri-plugin-nocentraldb](https://crates.io/crates/tauri-plugin-nocentraldb) | 0.0.0 | 0 | Placeholder for NoCentralDB's tauri-plugin-nocentraldb crate. See https://githu… |
-| 2026-11-30 10:59:30 | [uast-text](https://crates.io/crates/uast-text) | 0.1.0 | 0 | Plain text read into the uast envelope as lines of word, number, whitespace and… |
-| 2026-11-30 11:02:05 | [codeint-lang-sql](https://crates.io/crates/codeint-lang-sql) | 0.10.2 | 0 | Built-in SQL Language plugin for codeint |
-| 2026-11-30 11:05:40 | [wk_tcl](https://crates.io/crates/wk_tcl) | 0.0.3 | 0 | cdylib Rust worker package for tcl/tk |
-| 2026-11-30 11:09:31 | [uast-treesitter](https://crates.io/crates/uast-treesitter) | 0.1.0 | 0 | Tree-sitter syntax trees into the lossless uast spine, with Rust, TypeScript, J… |
-| 2026-11-30 11:11:03 | [commons-scholar](https://crates.io/crates/commons-scholar) | 0.55.0 | 0 | Native Rust SDK for Commons Scholar (7-Axis Ask, L0 Competence, OpenAI /v1, MCP… |
-| 2026-11-30 11:11:45 | [alltradingapi](https://crates.io/crates/alltradingapi) | 1.0.0 | 0 | Quotex candles, assets, saved candles, candle history, chart images and trade r… |
-| 2026-11-30 11:11:55 | [codeint-lang-ts](https://crates.io/crates/codeint-lang-ts) | 0.10.2 | 0 | Built-in TypeScript, JavaScript, Vue, and Svelte Language plugin for codeint |
-| 2026-11-30 11:19:06 | [swarmy](https://crates.io/crates/swarmy) | 0.2.10 | 0 | Real-time analytics dashboard for coding agents (Claude Code, Antigravity, Code… |
-| 2026-11-30 11:19:30 | [uast-xml](https://crates.io/crates/uast-xml) | 0.1.0 | 0 | XML 1.0 with namespaces as a lossless UAST tree: every byte in a token, every c… |
+| 2026-11-30 11:21:31 | [codeint-metrics](https://crates.io/crates/codeint-metrics) | 0.10.2 | 0 | Built-in Software entropy and structural Metric implementations for codeint |
+| 2026-11-30 11:22:54 | [sqlx-schema-cli](https://crates.io/crates/sqlx-schema-cli) | 0.2.0 | 0 | The sqlx-schema command: create migration sets and migrations, and run a projec… |
+| 2026-11-30 11:23:02 | [nxllm](https://crates.io/crates/nxllm) | 0.0.1 | 0 | Local LLM and image inference engine in Rust (placeholder: the first release co… |
+| 2026-11-30 11:23:04 | [esp-hal-air](https://crates.io/crates/esp-hal-air) | 0.1.1 | 0 | Batteries-included, Arduino-simple async Wi-Fi, networking, and BLE library for… |
+| 2026-11-30 11:25:37 | [redup-stubgen-runtime](https://crates.io/crates/redup-stubgen-runtime) | 0.1.0 | 0 | Исполнительная часть сгенерированного кода контрактов. |
+| 2026-11-30 11:26:27 | [redup-bootstrap-grpc](https://crates.io/crates/redup-bootstrap-grpc) | 0.1.0 | 0 | Сервер gRPC: путь запроса, контракт ошибки, сжатие и инфраструктурные службы. |
+| 2026-11-30 11:26:51 | [redup-bootstrap-client](https://crates.io/crates/redup-bootstrap-client) | 0.1.0 | 0 | Фабрика клиентов gRPC и клиенты инфраструктурных контрактов. |
+| 2026-11-30 11:27:20 | [redup-bootstrap](https://crates.io/crates/redup-bootstrap) | 0.1.0 | 0 | Ядро платформы: инстанс службы, модули, жизненный цикл, здоровье и телеметрия. |
+| 2026-11-30 11:27:47 | [releaseConfig](https://crates.io/crates/releaseConfig) | 0.1.0 | 0 | A Rust tutorials |
+| 2026-11-30 11:29:31 | [uast-tokenizer](https://crates.io/crates/uast-tokenizer) | 0.1.0 | 0 | Reads a tokenizer.json as a grammar (model, vocabulary, merges, added tokens, p… |
+| 2026-11-30 11:31:15 | [rhoella-cldr](https://crates.io/crates/rhoella-cldr) | 0.1.1 | 0 | rhoella-cldr — the sealed CLDR locale data for the rhoella Fluent engine: check… |
+| 2026-11-30 11:31:42 | [codeint-plugin-host](https://crates.io/crates/codeint-plugin-host) | 0.10.2 | 0 | Built-in Language plugin registry and sandboxed WebAssembly Plugin host for cod… |
+| 2026-11-30 11:39:31 | [uast-natural-language](https://crates.io/crates/uast-natural-language) | 0.1.0 | 0 | Lossless paragraph, sentence and word trees for text in any human language, and… |
+| 2026-11-30 11:41:38 | [codeint-report](https://crates.io/crates/codeint-report) | 0.10.2 | 0 | Report assembly, diffing, JSON Schemas, and output formatters for codeint |
+| 2026-11-30 11:45:36 | [recognitor](https://crates.io/crates/recognitor) | 0.3.1 | 0 | Local-first Markdown memory engine for LLMs, with SQLite as a disposable projec… |
+| 2026-11-30 11:46:50 | [container-net-socks-bridge](https://crates.io/crates/container-net-socks-bridge) | 0.1.0-alpha.1 | 0 | Container userspace networking over socks5 for agent isolation. |
+| 2026-11-30 11:49:53 | [mycelium-geoip](https://crates.io/crates/mycelium-geoip) | 0.0.0 | 0 | Provide the GeoIP login location adapter to the mycelium project. |
+| 2026-11-30 11:52:01 | [codeint](https://crates.io/crates/codeint) | 0.10.2 | 0 | Measure Software entropy and Hazards across multi-language codebases |
+| 2026-11-30 11:58:29 | [osk-core](https://crates.io/crates/osk-core) | 0.1.1 | 0 | Algorithmic core of ki-osk: layouts, IMEs, gestures, prediction, emoji. Wayland… |
+| 2026-11-30 11:58:31 | [osk-engine](https://crates.io/crates/osk-engine) | 0.1.1 | 0 | The keyboard session of ki-osk: touches, keys and the field's text in, text act… |
+| 2026-11-30 11:59:52 | [openbutler-protocol](https://crates.io/crates/openbutler-protocol) | 0.0.1 | 0 | The wire contract between the OpenButler daemon and its clients: frame encoding… |
+| 2026-11-30 12:04:04 | [tachyon-tor](https://crates.io/crates/tachyon-tor) | 0.1.0 | 0 | Embeddable Tor onion service host in Rust |
+| 2026-11-30 12:05:11 | [zodiac-rs](https://crates.io/crates/zodiac-rs) | 0.1.0 | 0 | Zod 3 validation semantics in Rust: same output, error paths and default messag… |
+| 2026-11-30 12:05:16 | [zodiac-rs-codegen](https://crates.io/crates/zodiac-rs-codegen) | 0.1.0 | 0 | Generates Rust structs and zodiac-rs validation code from the JSON IR exported… |
+| 2026-11-30 12:20:01 | [aoe2-replay-compressor](https://crates.io/crates/aoe2-replay-compressor) | 0.1.0 | 0 | Lossless re-encoding of Age of Empires II: DE replays for better compression |
 
 ## Data source
 

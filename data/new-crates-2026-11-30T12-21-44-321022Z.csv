@@ -1,0 +1,26 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T11:21:31.583958Z,codeint-metrics,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Software entropy and structural Metric implementations for codeint
+2026-11-30T11:22:54.461041Z,sqlx-schema-cli,0.2.0,0,0,https://github.com/tlan/sqlx-schema,"The sqlx-schema command: create migration sets and migrations, and run a project's migration commands."
+2026-11-30T11:23:02.510162Z,nxllm,0.0.1,0,0,,Local LLM and image inference engine in Rust (placeholder: the first release comes with 1.0)
+2026-11-30T11:23:04.686698Z,esp-hal-air,0.1.1,0,0,https://github.com/tutu0010/esp-hal-air,"Batteries-included, Arduino-simple async Wi-Fi, networking, and BLE library for ESP32 in no_std Rust (built on esp-hal)"
+2026-11-30T11:25:37.96545Z,redup-stubgen-runtime,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Исполнительная часть сгенерированного кода контрактов.
+2026-11-30T11:26:27.562515Z,redup-bootstrap-grpc,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Сервер gRPC: путь запроса, контракт ошибки, сжатие и инфраструктурные службы."
+2026-11-30T11:26:51.961461Z,redup-bootstrap-client,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Фабрика клиентов gRPC и клиенты инфраструктурных контрактов.
+2026-11-30T11:27:20.795979Z,redup-bootstrap,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Ядро платформы: инстанс службы, модули, жизненный цикл, здоровье и телеметрия."
+2026-11-30T11:27:47.113381Z,releaseConfig,0.1.0,0,0,,A Rust tutorials
+2026-11-30T11:29:31.25629Z,uast-tokenizer,0.1.0,0,0,https://github.com/rexlunae/uast,"Reads a tokenizer.json as a grammar (model, vocabulary, merges, added tokens, pipeline) and checks it against a GGUF's tokenizer"
+2026-11-30T11:31:15.571251Z,rhoella-cldr,0.1.1,0,0,https://github.com/rhoella/rhoella-cldr,"rhoella-cldr — the sealed CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list pattern…"
+2026-11-30T11:31:42.595687Z,codeint-plugin-host,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Language plugin registry and sandboxed WebAssembly Plugin host for codeint
+2026-11-30T11:39:31.050692Z,uast-natural-language,0.1.0,0,0,https://github.com/rexlunae/uast,"Lossless paragraph, sentence and word trees for text in any human language, and lexicon- and script-based language identification"
+2026-11-30T11:41:38.234152Z,codeint-report,0.10.2,0,0,https://github.com/avidianity/codeint,"Report assembly, diffing, JSON Schemas, and output formatters for codeint"
+2026-11-30T11:45:36.578156Z,recognitor,0.3.1,0,0,https://gitlab.com/selcux/recognitor,"Local-first Markdown memory engine for LLMs, with SQLite as a disposable projection"
+2026-11-30T11:46:50.45765Z,container-net-socks-bridge,0.1.0-alpha.1,0,0,https://github.com/gszj2018/container-net-socks-bridge,Container userspace networking over socks5 for agent isolation.
+2026-11-30T11:49:53.915591Z,mycelium-geoip,0.0.0,0,0,https://github.com/LepistaBioinformatics/mycelium,Provide the GeoIP login location adapter to the mycelium project.
+2026-11-30T11:52:01.901401Z,codeint,0.10.2,0,0,https://github.com/avidianity/codeint,Measure Software entropy and Hazards across multi-language codebases
+2026-11-30T11:58:29.017955Z,osk-core,0.1.1,0,0,https://github.com/jjtc/ki-osk,"Algorithmic core of ki-osk: layouts, IMEs, gestures, prediction, emoji. Wayland-free; unit-testable on any platform. Its language data is ki-osk-lang-content's packs, read at runtime."
+2026-11-30T11:58:31.99689Z,osk-engine,0.1.1,0,0,https://github.com/jjtc/ki-osk,"The keyboard session of ki-osk: touches, keys and the field's text in, text actions out. No Wayland, files, threads or clock; builds for wasm32."
+2026-11-30T11:59:52.910356Z,openbutler-protocol,0.0.1,0,0,https://github.com/m4rs1l/openbutler-protocol,"The wire contract between the OpenButler daemon and its clients: frame encoding, action envelopes, and the shared state types."
+2026-11-30T12:04:04.112393Z,tachyon-tor,0.1.0,0,0,https://tee-git.com/hacer-bark/tachyon-tor,Embeddable Tor onion service host in Rust
+2026-11-30T12:05:11.94649Z,zodiac-rs,0.1.0,0,0,https://github.com/DigitalTax/zodiac-rs,"Zod 3 validation semantics in Rust: same output, error paths and default messages as Zod."
+2026-11-30T12:05:16.809409Z,zodiac-rs-codegen,0.1.0,0,0,https://github.com/DigitalTax/zodiac-rs,Generates Rust structs and zodiac-rs validation code from the JSON IR exported from Zod schemas.
+2026-11-30T12:20:01.210149Z,aoe2-replay-compressor,0.1.0,0,0,https://github.com/ZetaTwo/aoe2-replay-compressor,Lossless re-encoding of Age of Empires II: DE replays for better compression
