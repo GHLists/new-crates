@@ -1,0 +1,37 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T07:22:29.323326Z,spike-sh,0.1.0,0,0,https://github.com/a3mc/spike-sh,"Async client for the Spike.sh incident API: trigger, acknowledge, resolve, and query incidents."
+2026-11-30T07:23:06.869222Z,plughost-cli,0.2.7,0,0,https://github.com/emulette/plughost,"Command-line tool that checks and plays VST3, CLAP, and Audio Unit plugins in isolated helper processes"
+2026-11-30T07:25:53.387327Z,side-channel-toolkit,0.1.0,0,0,https://github.com/votura-io/side-channel-toolkit,"Defences and checks against timing side channels in cryptographic code: Arm's data-independent timing for the length of a computation, and the hooks of a constant-time check under Valgrind"
+2026-11-30T07:28:27.368306Z,effortless-lsp,0.0.1,0,0,https://github.com/EffortlessMetrics/effortless-lsp,Language-neutral JSON-RPC primitives for language-server tooling
+2026-11-30T07:32:15.632971Z,gitmonger_lang,0.3.0,0,0,https://github.com/AndrejOrsula/gitmonger,Source language analysis used by Gitmonger
+2026-11-30T07:32:15.890091Z,gitmonger_vcs,0.3.0,0,0,https://github.com/AndrejOrsula/gitmonger,Git object and history operations used by Gitmonger
+2026-11-30T07:32:16.947526Z,gitmonger_core,0.3.0,0,0,https://github.com/AndrejOrsula/gitmonger,"Core operations for planning, applying, and verifying Git splits"
+2026-11-30T07:32:18.717927Z,gitmonger_plan,0.3.0,0,0,https://github.com/AndrejOrsula/gitmonger,Planning and validation for Git history splits
+2026-11-30T07:32:21.998503Z,gitmonger_cli,0.3.0,0,0,https://github.com/AndrejOrsula/gitmonger,Command line interface for verified Git history splitting
+2026-11-30T07:33:32.746007Z,oxa-gemini,3.4.0,0,0,https://github.com/elkpi/oxa-protocol,Google Gemini face of the oxa conversion library (spec/18)
+2026-11-30T07:33:37.389442Z,hexga_async,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-30T07:33:39.905332Z,hexga_spatial,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-30T07:33:42.394534Z,hexga_compress,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-30T07:33:44.90799Z,hexga_compression,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-30T07:33:47.405855Z,hexga_engine_macro,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-11-30T07:34:06.525984Z,shdir,0.1.0,0,0,https://github.com/akldrix/shdir-rs,Local network file sharing and messaging server
+2026-11-30T07:37:13.12227Z,fast-tdms,2.1.0,0,0,https://github.com/szst11/tdms-rs,Pure Rust library for reading and writing National Instruments TDMS files with full format support and ergonomic APIs
+2026-11-30T07:44:16.132754Z,sheetsense-core,0.1.0,0,0,https://github.com/oslo254804746/sheetsense,Zero-IO pure Rust tabular diff and alignment core engine for SheetSense
+2026-11-30T07:44:26.121724Z,sheetsense-io,0.1.0,0,0,https://github.com/oslo254804746/sheetsense,CSV/TSV (UTF-8/BOM/UTF-16/GB18030) and multi-format Excel IO parser for SheetSense
+2026-11-30T07:44:32.126372Z,sheetsense-render,0.1.0,0,0,https://github.com/oslo254804746/sheetsense,"Highlighter, HTML, CJK-aligned ANSI, Markdown, and JSON renderers for SheetSense"
+2026-11-30T07:44:36.42657Z,sheetsense,0.1.0,0,0,https://github.com/oslo254804746/sheetsense,Intelligent CSV/TSV/Excel structural diff SDK for Rust
+2026-11-30T07:44:43.695902Z,sheetsense-cli,0.1.0,0,0,https://github.com/oslo254804746/sheetsense,Command-line tabular diff tool and Git diff driver powered by SheetSense
+2026-11-30T07:45:35.501483Z,my_crate_mrinmoy,0.1.0,0,0,,A simple program just to check how it works
+2026-11-30T07:50:46.780675Z,swc_next_ecma_transformer_v1,0.9.0,0,0,https://github.com/swc-project/swc-next,SWC JavaScript transform passes ported to the SWC Next AST
+2026-11-30T07:53:58.775772Z,pumice-agent,0.4.0,0,0,https://github.com/dyxushuai/pumice,Minimal static PID 1 guest agent for Pumice microVMs.
+2026-11-30T07:58:13.4691Z,timeshare-domain,0.1.1,0,0,https://github.com/ilhaniskurt/timeshare,Domain types and rules of timeshare. Internal crate of timeshare-cli.
+2026-11-30T07:58:16.865752Z,timeshare-app,0.1.1,0,0,https://github.com/ilhaniskurt/timeshare,Use cases and ports of timeshare. Internal crate of timeshare-cli.
+2026-11-30T07:58:18.500492Z,timeshare-platform-linux,0.1.1,0,0,https://github.com/ilhaniskurt/timeshare,"Linux processes, signals and locks for timeshare. Internal crate of timeshare-cli."
+2026-11-30T07:58:19.120349Z,timeshare-runtimes,0.1.1,0,0,https://github.com/ilhaniskurt/timeshare,Runtime adapters of timeshare. Internal crate of timeshare-cli.
+2026-11-30T07:58:21.883087Z,timeshare-infra,0.1.1,0,0,https://github.com/ilhaniskurt/timeshare,"State store, config and fingerprinters of timeshare. Internal crate of timeshare-cli."
+2026-11-30T07:59:27.5626Z,cargo-xtend,0.1.0,0,0,https://github.com/Cobalt-Labs/cargo-xtend,A flutter-doctor style diagnostic CLI and library for Cargo workspaces
+2026-11-30T07:59:36.665023Z,redb-simple-cache,0.1.0,0,0,https://github.com/shavac/redb-simple-cache,A pure no_std + alloc drop-in point-lookup cache and write-back engine for redb 5.x
+2026-11-30T08:05:32.784655Z,purr-kit,0.1.0-rc.1,0,0,https://github.com/purrworks/purr-kit,A little kit for agents with claws
+2026-11-30T08:09:21.367901Z,timeshare-cli,0.1.1,0,0,https://github.com/ilhaniskurt/timeshare,"Share dev servers and watchers between Claude Code sessions (CLI, MCP server and plugin support)."
+2026-11-30T08:11:08.023358Z,coalescer,0.1.0,0,0,https://github.com/seemueller-io/coalescer,Generate and maintain feature-gated bundle crates from [package.metadata.coalescer] declarations across a Cargo workspace
+2026-11-30T08:18:01.579013Z,format198x-commodore-amiga-hunk,0.1.0,0,0,https://github.com/format198x/format198x,AmigaDOS Hunk executable parser and fixed-address relocation model
