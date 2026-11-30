@@ -1,0 +1,16 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T02:21:57.087293Z,portolan-rust,1.0.0-rc.1,0,0,https://github.com/geoverse-dev/portolan-rust,Native Portolan metadata SDK and storage-independent authoring
+2026-11-30T02:29:16.906885Z,algo-stream,0.2.1,0,0,,"Nearest-rank percentile selection over sorted slices: integer-exact and float-q contracts, hostile-buffer posture, no_std"
+2026-11-30T02:29:40.639485Z,soundkit-ogg-opus,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Streaming Ogg Opus decoder built on soundkit and ogg
+2026-11-30T02:30:42.261352Z,webprotocolr-jwt,0.1.2,0,0,,"JWT signing and verification (HS256, RS256, ES256, EdDSA) on ring, for WebProtocolR"
+2026-11-30T02:30:43.384343Z,webprotocolr-ssh,0.1.2,0,0,,"The ssh service of WebProtocolR: SSH server (shell, exec, SFTP, port forwarding) and client commands"
+2026-11-30T02:30:44.014699Z,webprotocolr-tls,0.1.2,0,0,,"rustls configuration, peer certificate identity, RFC 9525 name matching and SPKI pinning for WebProtocolR"
+2026-11-30T02:30:47.102472Z,webprotocolr-auth,0.1.2,0,0,,"Authentication for WebProtocolR: mTLS, JWT (RFC 8705, DPoP) and API keys"
+2026-11-30T02:30:47.53672Z,webprotocolr-pki,0.1.2,0,0,,"Development PKI, PKCS#12, CSR, ACME and certificate diagnostics for WebProtocolR"
+2026-11-30T02:32:45.194605Z,audio-file-pitch-detector,0.1.0,0,0,https://github.com/sherotree/audio-file-pitch-detector-rs,"Detect monophonic pitch contours, note names, Hz, and cents from audio files (MP3, WAV, M4A, AAC)"
+2026-11-30T02:37:21.107176Z,tc_ec_signer,0.1.0,0,0,https://github.com/TomiCheng/tc_signer,"ECDSA, GOST R 34.10 and ECNR signatures over elliptic curves, after Bouncy Castle."
+2026-11-30T02:39:07.397313Z,embedded-graphics-preview,1.0.1,0,0,https://github.com/PortalG/embedded-graphics-preview,"An add-on for `embedded-graphics` that bridges the environment one-to-one into a native, system window for accurate previewing."
+2026-11-30T02:43:32.032417Z,baikor,0.0.0,0,0,https://github.com/Internal-Compiler-Error/midwest_mainline,"Baikor, a BitTorrent client. This version only holds the name; the first release is not out yet"
+2026-11-30T03:05:52.723153Z,woocraft-colors,0.9.1,0,0,https://github.com/Reverier-Xu/woocraft,HCT color space and perceptual color utilities for the Woocraft design system.
+2026-11-30T03:11:46.897513Z,grayling,0.1.0,0,0,https://github.com/algoprog/grayling,"Word suggestions as you type, in about 200 languages, on your own computer: the rest of the word, the next one, and the right word for one typed wrong."
+2026-11-30T03:19:34.294646Z,taozi-macros,0.1.0,0,0,https://github.com/sllt/taozi,"Procedural macros for the taozi actor runtime (#[derive(Actor)], #[derive(Reply)], #[derive(WireSchema)], #[messages])"
