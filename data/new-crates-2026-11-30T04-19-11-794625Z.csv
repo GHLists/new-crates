@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T03:20:00.222181Z,erlang-dist,0.1.0,0,0,https://github.com/sllt/taozi,"Standalone pure-Rust Erlang/OTP Distribution v6, bounded ETF, and serde_etf protocol stack (zero taozi coupling)"
+2026-11-30T03:23:28.108912Z,taozi,0.1.0,0,0,https://github.com/sllt/taozi,Dual-mode (shared & thread-per-core) fault-tolerant actor runtime for Rust
+2026-11-30T03:23:50.709998Z,taozi-cluster,0.1.0,0,0,https://github.com/sllt/taozi,Pure-Rust QUIC + mTLS 1.3 + postcard distributed cluster layer for taozi
+2026-11-30T03:24:32.842205Z,taozi-etcd,0.1.0,0,0,https://github.com/sllt/taozi,Strong-consistency anti-split-brain etcd v3 cluster directory for taozi
+2026-11-30T03:24:50.073688Z,taozi-erlang,0.1.0,0,0,https://github.com/sllt/taozi,Zero-boilerplate bidirectional gen_server bridge between taozi dual-mode actors and Erlang/OTP BEAM nodes
+2026-11-30T03:27:31.958644Z,mdpeek,0.1.1,0,0,https://github.com/2790karthikbhat/mdpeek,"A fast, text-first Markdown viewer for every terminal"
+2026-11-30T03:27:49.018561Z,webprotocolr-server,0.1.2,0,0,,"Hardened HTTPS/HTTP server (axum, HTTP/2, mTLS, rate and body guards) behind WebProtocolR"
+2026-11-30T03:29:49.517397Z,soundkit-encodec,0.14.0,0,0,https://github.com/wavey-ai/soundkit,SoundKit handler for the existing encodec-rs decoder and model backends
+2026-11-30T03:29:54.024654Z,soundkit-visuals,0.14.0,0,0,https://github.com/wavey-ai/soundkit,"Stereo, frequency-banded waveform summaries for SoundKit streams, computed at encode time."
+2026-11-30T03:31:04.368493Z,soundkit-stream-wasm,0.14.0,0,0,https://github.com/wavey-ai/soundkit,wasm-bindgen bindings for SoundKit v2 frame-stream encoding.
+2026-11-30T03:31:19.766705Z,soundkit-develop,0.14.0,0,0,https://github.com/wavey-ai/soundkit,"Photographic development for SoundKit: white balance, tone, colour in OKLab, detail and effects, for WebAssembly and native."
+2026-11-30T03:31:30.327601Z,soundkit-fmp4,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Zero-transcode Soundkit v2 audio to fragmented MP4 reboxing
+2026-11-30T03:33:41.797953Z,taozi-observer,0.1.0,0,0,https://github.com/sllt/taozi,"Optional Root-Span tracing, embedded Web Observer, and Ratatui terminal TUI for taozi"
+2026-11-30T03:33:47.26469Z,soundkit-wasm,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Browser WASM streaming music decoder facade for SoundKit codecs.
+2026-11-30T03:34:39.607609Z,webprotocolr-channel,0.1.2,0,0,,"Real-time topic channels over HTTPS and HTTP/2: resumable, authenticated pub/sub, the WebSocket alternative in WebProtocolR"
+2026-11-30T03:35:48.116937Z,webprotocolr-client,0.1.2,0,0,,HTTPS client and resumable real-time channel client for WebProtocolR servers
+2026-11-30T03:36:55.670572Z,webprotocolr-mqtt,0.1.2,0,0,,MQTT 3.1.1 / 5 broker that bridges devices onto WebProtocolR channels
+2026-11-30T03:38:12.771052Z,webprotocolr-https,0.1.2,0,0,,"The https and http services of WebProtocolR: server, PKI setup, tokens and probes"
+2026-11-30T03:39:30.126668Z,webprotocolr,0.1.2,0,0,,"WebProtocolR: one binary for HTTPS (mTLS, JWT, API keys) with real-time channels, MQTT, plain HTTP and SSH"
+2026-11-30T03:39:44.223079Z,keyroost-vault,0.16.0,0,0,https://github.com/framefilter/keyroost,FIDO2 password vault (FidoParole-compatible formats) for keyroost.
+2026-11-30T03:39:46.83173Z,keyroost-feitianotp,0.16.0,0,0,https://github.com/framefilter/keyroost,Pure-Rust byte layer for the Feitian OTP (TOTP/HOTP) applet on Feitian security keys: APDU builders and response parsers.
+2026-11-30T03:39:49.46838Z,keyroost-canokey,0.16.0,0,0,https://github.com/framefilter/keyroost,"Pure-Rust byte layer for CanoKey's vendor commands: the Admin applet (firmware version, serial, configuration, resets), the PIV algorithm configuration and the USB FIDO selector."
+2026-11-30T03:46:23.776941Z,libbeam-sys,0.5.0,0,0,https://github.com/leostera/midgard,"libbeam, an embeddable BEAM engine, and raw bindings to its C API (include/libbeam/libbeam.h)"
+2026-11-30T03:46:43.388306Z,libbeam,0.5.0,0,0,https://github.com/leostera/midgard,"Safe Rust over libbeam's C API: Engines, Isolates and calls"
+2026-11-30T03:53:53.703943Z,soundkit-decoder,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Streaming audio decoder pipeline with automatic format detection
+2026-11-30T03:58:32.889254Z,ferrocad_sketch_solver,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's 2D sketch constraint solver: Levenberg-Marquardt and a rank-revealing DOF analysis (no kernel)
+2026-11-30T03:58:35.283394Z,ferrocad_text,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD text outlines: a font's glyphs as 2-D contours in millimetres (no kernel)
+2026-11-30T03:59:01.255553Z,math-cat,0.1.0,0,0,,"Law-checked category theory and algebra: categories, morphisms, injective witnesses (by construction), the algebraic hierarchy"
+2026-11-30T04:01:13.353691Z,ferrocad_mesh,0.1.5,0,0,https://github.com/ferrocad/ferrocad,"FerroCAD Mesh workbench: the triangle-mesh payload, STL I/O, Mesh::PropertyMesh and Mesh::Feature"
+2026-11-30T04:01:21.530334Z,libtmux-core,0.2.0-alpha.1,0,0,https://github.com/libtmux/libtmux-rs,Pure tmux operations and reply decoding
+2026-11-30T04:01:35.986047Z,libtmux-blocking,0.2.0-alpha.1,0,0,https://github.com/libtmux/libtmux-rs,Native blocking tmux client for an explicit socket
+2026-11-30T04:01:52.032627Z,libtmux-tokio,0.2.0-alpha.1,0,0,https://github.com/libtmux/libtmux-rs,Async typed tmux client and object model
+2026-11-30T04:04:39.000936Z,swc_next_formatter_prettier_plugin_bridge,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for the SWC Next Prettier plugin bridge
+2026-11-30T04:08:37.953873Z,email-denylist,0.1.0,0,0,https://tangled.org/straiforos.tngl.sh/substratum.cloud,Disposable email domain denylist (suffix match against a vendored public list)
+2026-11-30T04:10:40.650934Z,structfs-net,0.5.0,0,0,https://github.com/StructFS/structfs,"The structfs.network profile: TCP/UDP as StructFS stores, with an in-memory reference network, a block switch, policy and union combinators, and a host edge"
+2026-11-30T04:12:01.939424Z,rouge-editor,0.7.0,0,0,https://github.com/jcarver989/rouge,"Headless multiplayer SumTree CRDT documents, schemas, transactions, selections, ranged data, display maps and history for Rouge"
+2026-11-30T04:12:02.392254Z,ooo,0.0.0,0,0,https://github.com/uoxone/ooo,"A small, fast Django-style web framework for the backend and the frontend. Routes, views, templates, static files, and one HTTP server."
+2026-11-30T04:18:04.591878Z,kirino-envelope,0.9.0,0,0,https://github.com/celestia-island/kirino,Sealed-value envelope for the kirino family: X25519 + ChaCha20-Poly1305
