@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T10:19:30.645251Z,uast-json,0.1.0,0,0,https://github.com/rexlunae/uast,"JSON read into a lossless UAST tree of the core data node types, with byte spans and grammar-checked literals"
+2026-11-30T10:21:16.768419Z,silcrow,0.1.0,0,0,https://github.com/zifeo/silcrow,"Deterministic CLI for a citable, checkable graph of laws in a git tree."
+2026-11-30T10:21:44.474399Z,codeint-lang-php,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in PHP Language plugin for codeint
+2026-11-30T10:24:07.048781Z,machine198x,0.1.0,0,0,https://github.com/machine198x/machine198x,"Machine facts more than one 198x tool reads, authored from primary sources: per-region memory wait states, to start with."
+2026-11-30T10:24:36.517191Z,p2000,0.1.0,0,0,https://github.com/rvben/p2000-cli,Read recent Dutch P2000 pager alerts from Alarmeringen.nl
+2026-11-30T10:25:56.771263Z,rumenx-solitaire,0.1.0,0,0,https://github.com/RumenDamyanov/rust-solitaire,Klondike solitaire rules as a Rust library.
+2026-11-30T10:28:14.349899Z,alien_time,0.1.0,0,0,,Parse time intervals out of plain language
+2026-11-30T10:29:32.4444Z,uast-net,0.1.0,0,0,https://github.com/rexlunae/uast,"Network protocols as UAST trees: pcap, pcapng and snoop captures, layered packet dissection from link to application, TCP reassembly and ABNF"
+2026-11-30T10:31:15.047475Z,codeint-lang-python,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Python Language plugin for codeint
+2026-11-30T10:35:46.610626Z,kaeru,0.1.1,0,0,https://github.com/gloomydumber/kaeru,"Reopens your terminal tabs, and the coding agent sessions in them, after the terminal closes or the computer restarts."
+2026-11-30T10:39:30.875352Z,uast-pickle,0.1.0,0,0,https://github.com/rexlunae/uast,"Python pickles (protocols 0 to 5) read into a uast tree of the object graph without running them, and written back byte for byte"
+2026-11-30T10:41:49.973795Z,codeint-lang-rust,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Rust Language plugin for codeint
+2026-11-30T10:42:03.120549Z,len-syntax,0.1.0,0,0,https://github.com/ewiger/len,"Lexer, parser and syntax tree of the LEN language"
+2026-11-30T10:42:05.614771Z,len-core,0.1.0,0,0,https://github.com/ewiger/len,"Elaborated program of the LEN language: declarations, atoms, contexts and goals"
+2026-11-30T10:42:07.99014Z,len-elaborator,0.1.0,0,0,https://github.com/ewiger/len,"Modules, name resolution and type checks of the LEN language"
+2026-11-30T10:42:08.70415Z,len-horn,0.1.0,0,0,https://github.com/ewiger/len,Horn-clause evaluator with least-fixed-point semantics for the LEN language
+2026-11-30T10:42:09.40471Z,len-state,0.1.0,0,0,https://github.com/ewiger/len,Artifact store and project state of the LEN language
+2026-11-30T10:43:21.829247Z,len-sync,0.1.0,0,0,https://github.com/ewiger/len,"Records, stamps and manifests that LEN writes into a knowledge base"
+2026-11-30T10:44:53.706361Z,redup-abstractions,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Контракты состояния службы: здоровье модуля, зависимость и зонд."
+2026-11-30T10:44:53.94204Z,redup-config-derive,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Макрос `Config`: структура становится разделом конфигурации, перечисление — её значением."
+2026-11-30T10:44:54.168014Z,redup-primitives,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Типы-значения платформы: адрес службы, размер, длительность, отпечаток в 128 бит, момент времени и форматирование для человека."
+2026-11-30T10:44:54.706874Z,redup-stubgen,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Помощник сборки: кодогенерация контрактов gRPC из proto-файлов с учётом маркеров.
+2026-11-30T10:44:56.196796Z,redup-config,0.1.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"Типизированная конфигурация: чтение из YAML и окружения, строгость, проверка и выгрузка с комментариями."
+2026-11-30T10:45:04.517825Z,copilot-api-rust,0.1.0,0,0,https://github.com/tsoernes/copilot-api-rust,A Rust Copilot-compatible API proxy for a limited subset of copilot-api
+2026-11-30T10:47:02.157672Z,rrmodem,0.1.1,0,0,https://github.com/ThomasHabets/rrmodem,An amateur radio modem
+2026-11-30T10:49:31.393443Z,uast-safetensors,0.1.0,0,0,https://github.com/rexlunae/uast,"Safetensors checkpoints and sharded releases read into a uast tree of metadata and tensor descriptors, with every byte range checked"
+2026-11-30T10:51:19.541513Z,codeint-lang-shell,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Shell Language plugin for codeint
+2026-11-30T10:52:30.454284Z,len-lang,0.1.0,0,0,https://github.com/ewiger/len,"The len command: check, plan and apply LEN programs"
+2026-11-30T10:52:48.708081Z,floexsoldev,0.0.0,0,0,,floexsoldev test
+2026-11-30T10:56:20.213646Z,diffloom-core,0.2.0,0,0,https://github.com/Crynspier/diffloom,"Core diff, match, and patch engine for Diffloom."
+2026-11-30T10:57:05.565909Z,diffloom,0.2.0,0,0,https://github.com/Crynspier/diffloom,"Modern, compatibility-first diff, approximate match, and fuzzy patch engine (library + CLI)."
+2026-11-30T10:59:28.074473Z,tauri-plugin-nocentraldb,0.0.0,0,0,https://github.com/nocentraldb/nocentraldb,Placeholder for NoCentralDB's tauri-plugin-nocentraldb crate. See https://github.com/nocentraldb/nocentraldb
+2026-11-30T10:59:30.974941Z,uast-text,0.1.0,0,0,https://github.com/rexlunae/uast,"Plain text read into the uast envelope as lines of word, number, whitespace and symbol fragments"
+2026-11-30T11:02:05.309443Z,codeint-lang-sql,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in SQL Language plugin for codeint
+2026-11-30T11:05:40.754539Z,wk_tcl,0.0.3,0,0,https://github.com/nomissbowling/wktcl-rs,cdylib Rust worker package for tcl/tk
+2026-11-30T11:09:31.094933Z,uast-treesitter,0.1.0,0,0,https://github.com/rexlunae/uast,"Tree-sitter syntax trees into the lossless uast spine, with Rust, TypeScript, JavaScript and YAML dialects and C/C++ inference"
+2026-11-30T11:11:03.259725Z,commons-scholar,0.55.0,0,0,https://github.com/openIE-dev/commons-scholar,"Native Rust SDK for Commons Scholar (7-Axis Ask, L0 Competence, OpenAI /v1, MCP, A2A 1.0, ACP, ScholarBench-2026, OpenAlex Walden Lineage, Tufazip & Croissant 1.1)"
+2026-11-30T11:11:45.183733Z,alltradingapi,1.0.0,0,0,https://github.com/alltradingapi/alltradingapi-rust,"Quotex candles, assets, saved candles, candle history, chart images and trade result checks for the All Trading API."
+2026-11-30T11:11:55.526109Z,codeint-lang-ts,0.10.2,0,0,https://github.com/avidianity/codeint,"Built-in TypeScript, JavaScript, Vue, and Svelte Language plugin for codeint"
+2026-11-30T11:19:06.093359Z,swarmy,0.2.10,0,0,https://github.com/koorchik/swarmy,"Real-time analytics dashboard for coding agents (Claude Code, Antigravity, Codex): live swarm, history, API-equivalent spend, weekly limits, and a vault for OAuth logins"
+2026-11-30T11:19:30.880994Z,uast-xml,0.1.0,0,0,https://github.com/rexlunae/uast,"XML 1.0 with namespaces as a lossless UAST tree: every byte in a token, every construct a node with its span, references decoded"
