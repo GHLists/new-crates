@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T20:21:16.566367Z,zero-rs-server,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: server mode: edge threads, listeners and protocol wiring over the embedded runtime."
+2026-11-30T20:21:25.824852Z,atm-external-channels,0.7.0,0,0,https://github.com/damelLP/agent-tmux-manager,Offline external note admission and reply policy for ATM
+2026-11-30T20:23:25.962519Z,cryptz-xwing,0.1.0,0,0,https://github.com/facebookincubator/optimism,X-Wing hybrid KEM for cryptz
+2026-11-30T20:25:38.39208Z,h4_alloc,0.1.0,0,0,https://codeberg.org/h4kor/h4_alloc,Simple Bump Alloactor implementation
+2026-11-30T20:28:01.376541Z,designopt-bridge,0.1.0,0,0,https://github.com/EduardoDellaNoce/designopt,Safe typed operation bridge for the DesignOptRs bindings
+2026-11-30T20:28:38.481438Z,hallpass,0.2.0,0,0,https://github.com/bobisme/hallpass,"Keeps authorized network tests inside what the owner approved: a written pass, one shared budget, and a hash-chained ledger"
+2026-11-30T20:29:24.238909Z,veks-cluster,5.0.0,0,0,https://github.com/nosqlbench/vectordata-rs,"K-means codebook trainers for vectordata and veks: e-means (mini-batch EMA with fitted batch and step laws) and a Lloyd baseline, over the veks-simd kernels"
+2026-11-30T20:31:14.407483Z,hio_exec,0.1.1,0,0,https://atomgit.com/net3/hio.git,Single-core thread-per-core async scheduler kernel for hio
+2026-11-30T20:31:20.807299Z,hio_chan,0.1.2,0,0,https://atomgit.com/net3/hio.git,Hybrid blocking and async lock-free channels with zero-heap wait queues and hio_exec fast wake
+2026-11-30T20:33:25.827863Z,framecrypt,0.1.0,0,0,https://github.com/facebookincubator/optimism,Framed streaming encryption with AES-256-GCM
+2026-11-30T20:35:23.120903Z,hio_fs,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Asynchronous file-system layer for hio: driver-bound open options, positional transfers, three durability levels, a sector-aligned direct writer, pooled buffered streams and zero-copy send-file"
+2026-11-30T20:35:49.051854Z,hio_mesh,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Cross-core mesh for hio: lazily allocated SPSC matrix, segmented MPSC inbox, three-state sleep-edge wake, !Send spawn_on and power-of-two socket dispatch"
+2026-11-30T20:35:56.727351Z,spatie-image,1.0.0,0,0,https://github.com/spatie/image-rust,Manipulate images with an expressive API
+2026-11-30T20:42:36.127274Z,h4_json,0.1.0,0,0,https://codeberg.org/h4kor/h4_json,Simple JSON parsing library
+2026-11-30T20:43:25.945796Z,cryptz-sivmac,0.1.0,0,0,https://github.com/facebookincubator/optimism,SIV-based MAC implementation for cryptz
+2026-11-30T20:45:50.465976Z,hio_mock,0.1.1,0,0,https://atomgit.com/net3/hio.git,Deterministic in-memory chaos mock backend for hio
+2026-11-30T20:48:52.322683Z,repoza-cli,1.0.0,0,0,https://code.thomasboom.com/repoza/repoza,CLI tool for Repoza
+2026-11-30T20:49:44.500925Z,telco-core,0.1.0,0,0,https://github.com/hupe1980/telco,"Pure, deterministic telecom rating and contract dates for Germany: tested TOML price books, exact decimal money and a German explanation on every charge."
+2026-11-30T20:49:51.937229Z,telco-events,0.1.0,0,0,https://github.com/hupe1980/telco,"The CloudEvents contract of telco: one typed payload per de.telco.* event type, the envelope a subscriber reads and the subscription-pattern matcher. No I/O."
+2026-11-30T20:50:06.541874Z,telco-render,0.1.0,0,0,https://github.com/hupe1980/telco,"Renders telco bills and letters as accessible HTML, PDF/UA-1 and PDF/A-3b via Typst, and EN 16931 e-invoices (XRechnung, ZUGFeRD)."
+2026-11-30T20:53:26.045876Z,cryptz-mackeystates,0.1.0,0,0,https://github.com/facebookincubator/optimism,Key state management for cryptz MAC
+2026-11-30T20:55:49.459808Z,hio_net,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Network socket base for hio: zero-allocation socket address parsing, core-local buffer pools created on first use with a 1 Hz reclaim hook, socket option builders and a linear unbound socket handle"
+2026-11-30T21:01:08.187495Z,spd-lib,0.1.0,0,0,https://github.com/ALSOPSS/spd-lib-rs,"SPD (Secure Packaged Data): post-quantum-hardened encrypted data format, wire-compatible with the spd-lib npm package"
+2026-11-30T21:01:46.628236Z,samael-mdext,0.1.0,0,0,https://github.com/ap-1/samael,samael with unreleased fixes for SAML metadata extensions and XML escaping
+2026-11-30T21:03:26.568227Z,cryptz-aeadkeystates,0.1.0,0,0,https://github.com/facebookincubator/optimism,Key state management for cryptz AEAD
+2026-11-30T21:04:25.591707Z,utility-pki,0.1.0,0,0,https://github.com/hupe1980/utility-pki,"TLS and certificate profiles of the German energy sector (BDEW AS4, BSI TR-03116-3, BSI TR-02102-2) as Rust data: check sessions, SM-PKI certificates and OpenSSL configurations"
+2026-11-30T21:05:48.213859Z,hio_posix,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Shared POSIX base for the hio Linux and macOS backends: error helpers, auxiliary drains, sockets, Unix sockets, file-system calls, signals and terminal control"
+2026-11-30T21:07:26.664541Z,emob-verify,0.9.1,0,0,https://github.com/hupe1980/emob,"The check a driver runs on a signed meter value: one OCMF record, one key, one verdict, natively and as a C-ABI WebAssembly module for a receipt page"
+2026-11-30T21:07:38.815362Z,emob,0.9.1,0,0,https://github.com/hupe1980/emob,"Check a charging session's signed meter values offline: the S.A.F.E. transparency file a receipt hands out, and the same check as an MCP tool."
+2026-11-30T21:08:12.630413Z,ds5-native,0.1.0,0,0,https://github.com/iamkaf/ds5-native,"Native Sony DualSense support: HD haptics, adaptive triggers, motion, touch, lights and audio over USB and Bluetooth"
+2026-11-30T21:12:56.704647Z,fireweed-dsl,0.33.0,0,0,https://github.com/7thsense/fireweed,"Fireweed's data-plane DSL (API-008): schema and program documents, and the checker that resolves a program against a schema."
+2026-11-30T21:12:58.596741Z,fireweed-dsl-postgres,0.33.0,0,0,https://github.com/7thsense/fireweed,PostgreSQL executor for Fireweed's data-plane DSL (API-008): DDL from schemas and plain SQL for each statement.
+2026-11-30T21:13:00.246505Z,fireweed-umf,0.33.0,0,0,https://github.com/7thsense/fireweed,"Fireweed space schemas as UMF core 0.10 documents: the fireweed.space extension, its loader and exporter (API-009)."
+2026-11-30T21:13:26.81736Z,cryptz-maccrypto,0.1.0,0,0,https://github.com/facebookincubator/optimism,MAC API for cryptz
+2026-11-30T21:15:48.452137Z,hio_fsblock,0.1.1,0,0,https://atomgit.com/net3/hio.git,Shared Unix blocking file worker pool and FsDriver/FsExtDriver engine for readiness backends
+2026-11-30T21:17:55.934956Z,nextgenrs,0.1.0,0,0,https://github.com/burakbehlull/nextgenrs,A simple and powerful Discord bot framework for Rust
+2026-11-30T21:18:24.152389Z,gwa-events,0.6.0,0,0,https://github.com/hupe1980/imsys,"CloudEvents catalogue of the imsys GWA desk: type names, closed schema URIs and data classification"

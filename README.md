@@ -8,57 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 20:21 UTC
+## Latest list — 2026-11-30 21:19 UTC
 
-New crates published between 2026-11-30 19:19 UTC and 2026-11-30 20:21 UTC.
+New crates published between 2026-11-30 20:21 UTC and 2026-11-30 21:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T20-21-04-522259Z.csv)
+[Full CSV](data/new-crates-2026-11-30T21-19-06-7513Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 19:21:18 | [zero-rs-runtime](https://crates.io/crates/zero-rs-runtime) | 0.2.0 | 0 | zero-rs: core-per-thread runtime: partition cores, rings, routing, workers and… |
-| 2026-11-30 19:22:28 | [kokten](https://crates.io/crates/kokten) | 0.1.0 | 0 | Kökten: Türkçe için kök ve ek farkındalıklı, kayıpsız, GPU destekli tokenizer |
-| 2026-11-30 19:22:50 | [kokten-cli](https://crates.io/crates/kokten-cli) | 0.1.0 | 0 | Kökten Türkçe tokenizer komut satırı aracı |
-| 2026-11-30 19:23:57 | [kosmeo](https://crates.io/crates/kosmeo) | 0.0.1 | 0 | Graph layout engine: few crossings, clear spacing, 2D and 3D (early placeholder… |
-| 2026-11-30 19:24:49 | [ratresume](https://crates.io/crates/ratresume) | 0.1.0 | 0 | A Rust library for reporting program-resume commands with OSC 7577 |
-| 2026-11-30 19:25:52 | [picogent](https://crates.io/crates/picogent) | 1.0.0 | 0 | Picogent: a tiny, fast, agentic coding harness |
-| 2026-11-30 19:26:40 | [cryptz-macconstants](https://crates.io/crates/cryptz-macconstants) | 0.1.0 | 0 | Constants for cryptz MAC algorithms |
-| 2026-11-30 19:27:27 | [pmetal-speech](https://crates.io/crates/pmetal-speech) | 0.8.0 | 0 | Text to speech and speech to text on Apple Silicon: Qwen3-TTS streamed, Qwen3-A… |
-| 2026-11-30 19:29:24 | [oxeon-package](https://crates.io/crates/oxeon-package) | 0.0.8 | 0 | Oxeon packages and workspaces: the oxeon.toml format, and finding a project's c… |
-| 2026-11-30 19:29:31 | [uast-gn](https://crates.io/crates/uast-gn) | 0.1.0 | 0 | GN, the build language of Chromium and its relatives, as a language: its files… |
-| 2026-11-30 19:31:14 | [zero-rs-sim](https://crates.io/crates/zero-rs-sim) | 0.2.0 | 0 | zero-rs: deterministic simulator: the same engine and log code on a simulated d… |
-| 2026-11-30 19:33:26 | [cryptz-aes128gcm](https://crates.io/crates/cryptz-aes128gcm) | 0.1.0 | 0 | AES-128-GCM AEAD implementation for cryptz |
-| 2026-11-30 19:35:21 | [designopt-core](https://crates.io/crates/designopt-core) | 0.1.0 | 0 | DesignOptRs shared numerical contracts and algorithms |
-| 2026-11-30 19:35:46 | [designopt-point](https://crates.io/crates/designopt-point) | 0.1.0 | 0 | DesignOptRs point optimization algorithms |
-| 2026-11-30 19:37:31 | [wesley-typescript-syntax](https://crates.io/crates/wesley-typescript-syntax) | 0.1.0-alpha.1 | 0 | TypeScript declarations built as an swc syntax tree and printed by swc's code g… |
-| 2026-11-30 19:39:02 | [lamina-design](https://crates.io/crates/lamina-design) | 0.1.0 | 0 | Solver-independent differentiable engineering design foundations |
-| 2026-11-30 19:39:31 | [uast-grammar](https://crates.io/crates/uast-grammar) | 0.1.0 | 0 | One lossless syntax tree for every language: source code, data formats, binarie… |
-| 2026-11-30 19:39:36 | [antigravity-multi-account](https://crates.io/crates/antigravity-multi-account) | 0.1.1 | 0 | Multi-account switcher for Google Antigravity CLI (agy): save several Google ac… |
-| 2026-11-30 19:41:15 | [zero-rs-sinks](https://crates.io/crates/zero-rs-sinks) | 0.2.0 | 0 | zero-rs: sinks for committed facts: one that keeps them in memory for tests, an… |
-| 2026-11-30 19:43:25 | [cryptz-aes256gcm](https://crates.io/crates/cryptz-aes256gcm) | 0.1.0 | 0 | AES-256-GCM AEAD implementation for cryptz |
-| 2026-11-30 19:50:07 | [designopt-io](https://crates.io/crates/designopt-io) | 0.1.0 | 0 | Bounded native run archives, workbooks, and delimited numerical data |
-| 2026-11-30 19:50:33 | [designopt-plotting](https://crates.io/crates/designopt-plotting) | 0.1.0 | 0 | Native SVG exports for numerical optimization and engineering data |
-| 2026-11-30 19:50:45 | [merry-tui](https://crates.io/crates/merry-tui) | 0.0.1 | 0 | Interactive ratatui terminal UI library and virtual terminal driver for Merry. |
-| 2026-11-30 19:50:50 | [designopt-surrogate](https://crates.io/crates/designopt-surrogate) | 0.1.0 | 0 | Native response models, validation, and sequential learning for DesignOptRs |
-| 2026-11-30 19:51:15 | [zero-rs-web](https://crates.io/crates/zero-rs-web) | 0.2.0 | 0 | zero-rs: HTTP on the gateway: the request handler, WebSocket, server-sent event… |
-| 2026-11-30 19:51:47 | [designopt-truss](https://crates.io/crates/designopt-truss) | 0.1.0 | 0 | Native sparse linear truss analysis and parametric engineering models |
-| 2026-11-30 19:53:25 | [cryptz-aes256gcmsiv](https://crates.io/crates/cryptz-aes256gcmsiv) | 0.1.0 | 0 | AES-256-GCM-SIV AEAD implementation for cryptz |
-| 2026-11-30 19:53:47 | [hanuman](https://crates.io/crates/hanuman) | 0.1.0 | 0 | A wgpu-based rendering engine |
-| 2026-11-30 19:54:15 | [qallocation](https://crates.io/crates/qallocation) | 0.1.0 | 0 | Quanteon Portfolio Optimization - Mean-variance, risk parity, Black-Litterman,… |
-| 2026-11-30 19:57:34 | [cargo-publish-surface-audit](https://crates.io/crates/cargo-publish-surface-audit) | 0.1.0 | 0 | Policy audit of the exact files Cargo will package for crates.io: denied paths,… |
-| 2026-11-30 19:59:48 | [ridl-rt-timed](https://crates.io/crates/ridl-rt-timed) | 0.24.0 | 0 | The timing contract of an interface's signals and events: a wrapper for the pro… |
-| 2026-11-30 20:00:25 | [ps3-sys](https://crates.io/crates/ps3-sys) | 0.1.0 | 0 | Low-level Sony PlayStation 3 (CellOS LV2) syscall bindings. Part of the `rust-p… |
-| 2026-11-30 20:01:16 | [zero-rs-wire](https://crates.io/crates/zero-rs-wire) | 0.2.0 | 0 | zero-rs: the native binary protocol: length-prefixed frames that carry gateway… |
-| 2026-11-30 20:02:47 | [holmr](https://crates.io/crates/holmr) | 0.0.0 | 0 | Rust web full-stack framework: server-rendered HTML with opt-in islands. In dev… |
-| 2026-11-30 20:03:08 | [ps3-macros](https://crates.io/crates/ps3-macros) | 0.1.0 | 0 | Procedural macros for the PlayStation 3 Rust SDK. Part of the `rust-ps3` projec… |
-| 2026-11-30 20:03:14 | [ps3](https://crates.io/crates/ps3) | 0.1.0 | 0 | High-level SDK & hardware abstractions for the Sony PlayStation 3 (Cell Broadba… |
-| 2026-11-30 20:03:26 | [cryptz-hmacsha256](https://crates.io/crates/cryptz-hmacsha256) | 0.1.0 | 0 | HMAC-SHA256 MAC implementation for cryptz |
-| 2026-11-30 20:03:29 | [designopt-regions](https://crates.io/crates/designopt-regions) | 0.1.0 | 0 | Native candidate-region geometry and sampling for DesignOptRs |
-| 2026-11-30 20:10:58 | [pakem-orm](https://crates.io/crates/pakem-orm) | 0.1.0 | 0 | Standalone Eloquent-style async ORM for Rust with compile-time SQL, typed colum… |
-| 2026-11-30 20:11:14 | [zero-rs-client](https://crates.io/crates/zero-rs-client) | 0.2.0 | 0 | zero-rs: a Rust client for the native protocol. |
-| 2026-11-30 20:13:25 | [cryptz-structs](https://crates.io/crates/cryptz-structs) | 0.1.0 | 0 | Data structures for cryptz |
-| 2026-11-30 20:15:10 | [designopt-sso](https://crates.io/crates/designopt-sso) | 0.1.0 | 0 | DesignOptRs solution space optimization algorithms |
-| 2026-11-30 20:15:45 | [designopt-xray](https://crates.io/crates/designopt-xray) | 0.1.0 | 0 | Standalone Box X-Ray engine and optional native desktop application |
+| 2026-11-30 20:21:16 | [zero-rs-server](https://crates.io/crates/zero-rs-server) | 0.2.0 | 0 | zero-rs: server mode: edge threads, listeners and protocol wiring over the embe… |
+| 2026-11-30 20:21:25 | [atm-external-channels](https://crates.io/crates/atm-external-channels) | 0.7.0 | 0 | Offline external note admission and reply policy for ATM |
+| 2026-11-30 20:23:25 | [cryptz-xwing](https://crates.io/crates/cryptz-xwing) | 0.1.0 | 0 | X-Wing hybrid KEM for cryptz |
+| 2026-11-30 20:25:38 | [h4_alloc](https://crates.io/crates/h4_alloc) | 0.1.0 | 0 | Simple Bump Alloactor implementation |
+| 2026-11-30 20:28:01 | [designopt-bridge](https://crates.io/crates/designopt-bridge) | 0.1.0 | 0 | Safe typed operation bridge for the DesignOptRs bindings |
+| 2026-11-30 20:28:38 | [hallpass](https://crates.io/crates/hallpass) | 0.2.0 | 0 | Keeps authorized network tests inside what the owner approved: a written pass,… |
+| 2026-11-30 20:29:24 | [veks-cluster](https://crates.io/crates/veks-cluster) | 5.0.0 | 0 | K-means codebook trainers for vectordata and veks: e-means (mini-batch EMA with… |
+| 2026-11-30 20:31:14 | [hio_exec](https://crates.io/crates/hio_exec) | 0.1.1 | 0 | Single-core thread-per-core async scheduler kernel for hio |
+| 2026-11-30 20:31:20 | [hio_chan](https://crates.io/crates/hio_chan) | 0.1.2 | 0 | Hybrid blocking and async lock-free channels with zero-heap wait queues and hio… |
+| 2026-11-30 20:33:25 | [framecrypt](https://crates.io/crates/framecrypt) | 0.1.0 | 0 | Framed streaming encryption with AES-256-GCM |
+| 2026-11-30 20:35:23 | [hio_fs](https://crates.io/crates/hio_fs) | 0.1.1 | 0 | Asynchronous file-system layer for hio: driver-bound open options, positional t… |
+| 2026-11-30 20:35:49 | [hio_mesh](https://crates.io/crates/hio_mesh) | 0.1.1 | 0 | Cross-core mesh for hio: lazily allocated SPSC matrix, segmented MPSC inbox, th… |
+| 2026-11-30 20:35:56 | [spatie-image](https://crates.io/crates/spatie-image) | 1.0.0 | 0 | Manipulate images with an expressive API |
+| 2026-11-30 20:42:36 | [h4_json](https://crates.io/crates/h4_json) | 0.1.0 | 0 | Simple JSON parsing library |
+| 2026-11-30 20:43:25 | [cryptz-sivmac](https://crates.io/crates/cryptz-sivmac) | 0.1.0 | 0 | SIV-based MAC implementation for cryptz |
+| 2026-11-30 20:45:50 | [hio_mock](https://crates.io/crates/hio_mock) | 0.1.1 | 0 | Deterministic in-memory chaos mock backend for hio |
+| 2026-11-30 20:48:52 | [repoza-cli](https://crates.io/crates/repoza-cli) | 1.0.0 | 0 | CLI tool for Repoza |
+| 2026-11-30 20:49:44 | [telco-core](https://crates.io/crates/telco-core) | 0.1.0 | 0 | Pure, deterministic telecom rating and contract dates for Germany: tested TOML… |
+| 2026-11-30 20:49:51 | [telco-events](https://crates.io/crates/telco-events) | 0.1.0 | 0 | The CloudEvents contract of telco: one typed payload per de.telco.* event type,… |
+| 2026-11-30 20:50:06 | [telco-render](https://crates.io/crates/telco-render) | 0.1.0 | 0 | Renders telco bills and letters as accessible HTML, PDF/UA-1 and PDF/A-3b via T… |
+| 2026-11-30 20:53:26 | [cryptz-mackeystates](https://crates.io/crates/cryptz-mackeystates) | 0.1.0 | 0 | Key state management for cryptz MAC |
+| 2026-11-30 20:55:49 | [hio_net](https://crates.io/crates/hio_net) | 0.1.1 | 0 | Network socket base for hio: zero-allocation socket address parsing, core-local… |
+| 2026-11-30 21:01:08 | [spd-lib](https://crates.io/crates/spd-lib) | 0.1.0 | 0 | SPD (Secure Packaged Data): post-quantum-hardened encrypted data format, wire-c… |
+| 2026-11-30 21:01:46 | [samael-mdext](https://crates.io/crates/samael-mdext) | 0.1.0 | 0 | samael with unreleased fixes for SAML metadata extensions and XML escaping |
+| 2026-11-30 21:03:26 | [cryptz-aeadkeystates](https://crates.io/crates/cryptz-aeadkeystates) | 0.1.0 | 0 | Key state management for cryptz AEAD |
+| 2026-11-30 21:04:25 | [utility-pki](https://crates.io/crates/utility-pki) | 0.1.0 | 0 | TLS and certificate profiles of the German energy sector (BDEW AS4, BSI TR-0311… |
+| 2026-11-30 21:05:48 | [hio_posix](https://crates.io/crates/hio_posix) | 0.1.1 | 0 | Shared POSIX base for the hio Linux and macOS backends: error helpers, auxiliar… |
+| 2026-11-30 21:07:26 | [emob-verify](https://crates.io/crates/emob-verify) | 0.9.1 | 0 | The check a driver runs on a signed meter value: one OCMF record, one key, one… |
+| 2026-11-30 21:07:38 | [emob](https://crates.io/crates/emob) | 0.9.1 | 0 | Check a charging session's signed meter values offline: the S.A.F.E. transparen… |
+| 2026-11-30 21:08:12 | [ds5-native](https://crates.io/crates/ds5-native) | 0.1.0 | 0 | Native Sony DualSense support: HD haptics, adaptive triggers, motion, touch, li… |
+| 2026-11-30 21:12:56 | [fireweed-dsl](https://crates.io/crates/fireweed-dsl) | 0.33.0 | 0 | Fireweed's data-plane DSL (API-008): schema and program documents, and the chec… |
+| 2026-11-30 21:12:58 | [fireweed-dsl-postgres](https://crates.io/crates/fireweed-dsl-postgres) | 0.33.0 | 0 | PostgreSQL executor for Fireweed's data-plane DSL (API-008): DDL from schemas a… |
+| 2026-11-30 21:13:00 | [fireweed-umf](https://crates.io/crates/fireweed-umf) | 0.33.0 | 0 | Fireweed space schemas as UMF core 0.10 documents: the fireweed.space extension… |
+| 2026-11-30 21:13:26 | [cryptz-maccrypto](https://crates.io/crates/cryptz-maccrypto) | 0.1.0 | 0 | MAC API for cryptz |
+| 2026-11-30 21:15:48 | [hio_fsblock](https://crates.io/crates/hio_fsblock) | 0.1.1 | 0 | Shared Unix blocking file worker pool and FsDriver/FsExtDriver engine for readi… |
+| 2026-11-30 21:17:55 | [nextgenrs](https://crates.io/crates/nextgenrs) | 0.1.0 | 0 | A simple and powerful Discord bot framework for Rust |
+| 2026-11-30 21:18:24 | [gwa-events](https://crates.io/crates/gwa-events) | 0.6.0 | 0 | CloudEvents catalogue of the imsys GWA desk: type names, closed schema URIs and… |
 
 ## Data source
 
