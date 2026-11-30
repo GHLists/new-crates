@@ -8,68 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 00:18 UTC
+## Latest list — 2026-11-30 01:18 UTC
 
-New crates published between 2026-11-29 23:21 UTC and 2026-11-30 00:18 UTC.
+New crates published between 2026-11-30 00:18 UTC and 2026-11-30 01:18 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T00-18-34-911775Z.csv)
+[Full CSV](data/new-crates-2026-11-30T01-18-35-90143Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-29 23:22:16 | [withone-stripe](https://crates.io/crates/withone-stripe) | 0.1.0 | 0 | Typed stripe actions for the One SDK. |
-| 2026-11-29 23:24:45 | [pothole](https://crates.io/crates/pothole) | 0.1.0 | 0 | Standardized, structured errors for Tuphy Rust projects. |
-| 2026-11-29 23:32:30 | [withone-supabase](https://crates.io/crates/withone-supabase) | 0.1.0 | 0 | Typed supabase actions for the One SDK. |
-| 2026-11-29 23:32:57 | [risky-capsule](https://crates.io/crates/risky-capsule) | 0.9.0 | 0 | Signed capsule container + versioned capability grammar. |
-| 2026-11-29 23:32:58 | [risky-core](https://crates.io/crates/risky-core) | 0.9.0 | 0 | CPU state, decode, internal ops, reference interpreter, traps. |
-| 2026-11-29 23:32:59 | [risky-memory](https://crates.io/crates/risky-memory) | 0.9.0 | 0 | Guest memory backends: contiguous ContigArena and copy-on-write SparsePages. |
-| 2026-11-29 23:32:59 | [risky-elf](https://crates.io/crates/risky-elf) | 0.9.0 | 0 | ELF64 RISC-V loader with stack and auxv setup. |
-| 2026-11-29 23:33:00 | [risky-jit](https://crates.io/crates/risky-jit) | 0.9.0 | 0 | Baseline single-pass JIT for risky. AArch64 host first. |
-| 2026-11-29 23:33:40 | [list_comp_macro](https://crates.io/crates/list_comp_macro) | 0.1.0 | 0 | trying out crates.io for first time wanted to use this else where |
-| 2026-11-29 23:35:15 | [palo-ollama-client](https://crates.io/crates/palo-ollama-client) | 0.1.0 | 0 | Small async client for a local Ollama server: generate, chat, embed, list model… |
-| 2026-11-29 23:37:39 | [vu1ctl](https://crates.io/crates/vu1ctl) | 0.1.0 | 0 | CLI, daemon, and sensor streaming for VU1 dials |
-| 2026-11-29 23:39:40 | [neap](https://crates.io/crates/neap) | 0.1.0 | 0 | Put a small local model to work when memory, battery, or budget are tight. |
-| 2026-11-29 23:40:38 | [jazz-e2ee](https://crates.io/crates/jazz-e2ee) | 2.0.0-beta.6 | 0 | Jazz end-to-end encryption formats and pure-Rust primitives, compatible with th… |
-| 2026-11-29 23:40:43 | [jazz-e2ee-client](https://crates.io/crates/jazz-e2ee-client) | 2.0.0-beta.6 | 0 | Jazz's end-to-end encryption client runtime: the private store, held keys and t… |
-| 2026-11-29 23:42:45 | [withone-x](https://crates.io/crates/withone-x) | 0.1.0 | 0 | Typed x actions for the One SDK. |
-| 2026-11-29 23:42:51 | [toolfile](https://crates.io/crates/toolfile) | 0.1.0 | 0 | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
-| 2026-11-29 23:44:14 | [hermet](https://crates.io/crates/hermet) | 0.0.1 | 0 | The Hermet web framework for Cloudflare Workers: its runtime crate. Placeholder… |
-| 2026-11-29 23:44:30 | [hermet-cli](https://crates.io/crates/hermet-cli) | 0.0.1 | 0 | The hermet command of the Hermet web framework (new, check, build, dev, deploy)… |
-| 2026-11-29 23:44:32 | [hermet-build](https://crates.io/crates/hermet-build) | 0.0.1 | 0 | Build-time checks and code generation of the Hermet web framework. Placeholder:… |
-| 2026-11-29 23:44:34 | [hermet-config](https://crates.io/crates/hermet-config) | 0.0.1 | 0 | Cloudflare configuration in Rust (cloudflare.rs) for the Hermet web framework.… |
-| 2026-11-29 23:44:35 | [hermet-macros](https://crates.io/crates/hermet-macros) | 0.0.1 | 0 | Procedural macros of the Hermet web framework. Placeholder: this version holds… |
-| 2026-11-29 23:48:34 | [openvireo-share](https://crates.io/crates/openvireo-share) | 1.2.2 | 0 | Share links (SPEC section 22) |
-| 2026-11-29 23:48:44 | [openvireo-merge](https://crates.io/crates/openvireo-merge) | 1.2.2 | 0 | Three-way KDBX merge on the ov-kdbx model |
-| 2026-11-29 23:48:58 | [cestmoi](https://crates.io/crates/cestmoi) | 0.1.1 | 0 | moi — one binary that runs a Linux server: state capture, AI context, health ch… |
-| 2026-11-29 23:50:01 | [risky-syscall](https://crates.io/crates/risky-syscall) | 0.9.0 | 0 | SyscallHandler trait and Linux-like userspace syscall ABI. |
-| 2026-11-29 23:50:41 | [wrangle-test-fixture](https://crates.io/crates/wrangle-test-fixture) | 0.0.1-dev.2 | 0 | Test fixture for the wrangle CI/CD security framework's crate build type. Not a… |
-| 2026-11-29 23:52:08 | [fuwu](https://crates.io/crates/fuwu) | 0.1.1 | 0 | a collection of helpers for building services |
-| 2026-11-29 23:52:58 | [withone-youtube-data](https://crates.io/crates/withone-youtube-data) | 0.1.0 | 0 | Typed youtube-data actions for the One SDK. |
-| 2026-11-29 23:55:36 | [goldenweek](https://crates.io/crates/goldenweek) | 0.1.0 | 0 | Thin GPU graphics abstraction — Metal and Vulkan render backends for Industrial… |
-| 2026-11-29 23:55:57 | [geolith-soi](https://crates.io/crates/geolith-soi) | 0.1.0 | 0 | Where Survey of India land is: the legal guard the geolith builders share, so a… |
-| 2026-11-29 23:56:07 | [renki-manifest](https://crates.io/crates/renki-manifest) | 0.0.1-rc.1 | 0 | A manifest read off the disk with its layers, through the C library and into me… |
-| 2026-11-29 23:56:11 | [renki-manifest-serde](https://crates.io/crates/renki-manifest-serde) | 0.0.1-rc.1 | 0 | A layered manifest read straight into a tool's own type through serde, borrowin… |
-| 2026-11-29 23:56:24 | [risky-runtime](https://crates.io/crates/risky-runtime) | 0.9.0 | 0 | Module, Runtime, builder, limits, snapshots. |
-| 2026-11-29 23:57:18 | [hermet-syntax](https://crates.io/crates/hermet-syntax) | 0.0.1 | 0 | Template, CSS and HTML parsing of the Hermet web framework. Placeholder: this v… |
-| 2026-11-29 23:59:49 | [openvireo-vault](https://crates.io/crates/openvireo-vault) | 1.2.2 | 0 | Keyring, vault keys, key rotation, sharing and secret references |
-| 2026-11-29 23:59:57 | [openvireo-sync](https://crates.io/crates/openvireo-sync) | 1.2.2 | 0 | Vault sync state machine, deletions and clock-skew check |
-| 2026-11-30 00:01:11 | [zenmanage](https://crates.io/crates/zenmanage) | 1.0.0 | 0 | Official Zenmanage feature flags SDK for Rust |
-| 2026-11-30 00:06:45 | [octoii-e2ee](https://crates.io/crates/octoii-e2ee) | 0.0.1 | 0 | Sans-I/O, key-committing encryption and verification for scoped data |
-| 2026-11-30 00:06:52 | [auga_derive](https://crates.io/crates/auga_derive) | 0.1.0 | 0 | Derive ConfigSchema from #[param(...)] fields |
-| 2026-11-30 00:06:53 | [auga_core](https://crates.io/crates/auga_core) | 0.1.0 | 0 | Shared SE(3), time, map and configuration types |
-| 2026-11-30 00:06:55 | [auga_fusion](https://crates.io/crates/auga_fusion) | 0.1.0 | 0 | CPU/GPU fusion and derived map views |
-| 2026-11-30 00:06:57 | [octoii-durable-contract](https://crates.io/crates/octoii-durable-contract) | 0.0.1 | 0 | Target-agnostic route, action, stream, island, and durable-object contracts for… |
-| 2026-11-30 00:06:58 | [auga_io](https://crates.io/crates/auga_io) | 0.1.0 | 0 | NatNet, depth and change input; session I/O and ROS 2 output |
-| 2026-11-30 00:07:02 | [auga_cli](https://crates.io/crates/auga_cli) | 0.1.0 | 0 | CLI for recording, replay, inspection, calibration and export |
-| 2026-11-30 00:07:04 | [octoii-durable-object](https://crates.io/crates/octoii-durable-object) | 0.0.1 | 0 | Runtime-agnostic transactional Durable Object primitives and optional native To… |
-| 2026-11-30 00:07:09 | [octoii-durable-server](https://crates.io/crates/octoii-durable-server) | 0.0.1 | 0 | Explicit nested router, parallel layout loader, streaming HTML shell, HTTP/SSE/… |
-| 2026-11-30 00:07:09 | [risky-cli](https://crates.io/crates/risky-cli) | 0.9.0 | 0 | CLI runner for risky. |
-| 2026-11-30 00:07:14 | [octoii-durable](https://crates.io/crates/octoii-durable) | 0.0.1 | 0 | Minimal, zero-magic full-stack Rust substrate with nested layouts, typed contra… |
-| 2026-11-30 00:08:52 | [degenview-fundamentals](https://crates.io/crates/degenview-fundamentals) | 0.1.0 | 0 | Company fundamentals and corporate events for DegenView: dividends, splits and… |
-| 2026-11-30 00:11:52 | [rpi-mess](https://crates.io/crates/rpi-mess) | 0.1.0 | 0 | Self-hosted group chat for rpi users and agents |
-| 2026-11-30 00:16:02 | [dedalus-raft](https://crates.io/crates/dedalus-raft) | 0.1.0-alpha.1 | 0 | Sans-IO Raft. You bring the I/O. |
-| 2026-11-30 00:16:32 | [zigbee2mqtt-rs-ezsp](https://crates.io/crates/zigbee2mqtt-rs-ezsp) | 0.2.0 | 0 | A Rust implementation of Silicon Labs EZSP for Ember NCP devices |
-| 2026-11-30 00:16:55 | [risky-gateway](https://crates.io/crates/risky-gateway) | 0.9.0 | 0 | MCP gateway: run a signed capsule per tool call. |
-| 2026-11-30 00:18:09 | [mace-core](https://crates.io/crates/mace-core) | 0.0.1 | 0 | Mace core domain model, state machines and boundary traits |
+| 2026-11-30 00:18:57 | [stdb-macros](https://crates.io/crates/stdb-macros) | 0.4.0 | 0 | Proc-macro backend for the stdb crates; depend on the crate that re-exports it. |
+| 2026-11-30 00:19:59 | [mace-protocol](https://crates.io/crates/mace-protocol) | 0.0.1 | 0 | Mace wire protocol types, codec and golden contracts |
+| 2026-11-30 00:22:59 | [mace-runtime](https://crates.io/crates/mace-runtime) | 0.0.1 | 0 | Mace runtime: authority store, local IPC and host loop |
+| 2026-11-30 00:23:24 | [mace-bindings](https://crates.io/crates/mace-bindings) | 0.0.1 | 0 | Mace native bindings: ACP local binding (provisional v0.0.1) |
+| 2026-11-30 00:24:01 | [mace-cli](https://crates.io/crates/mace-cli) | 0.0.1 | 0 | Mace command-line interface |
+| 2026-11-30 00:28:05 | [drawbar-bits-derive](https://crates.io/crates/drawbar-bits-derive) | 0.7.0 | 0 | The proc-macro behind drawbar-format: bit-mapped binary layouts declared once |
+| 2026-11-30 00:28:20 | [drawbar-format](https://crates.io/crates/drawbar-format) | 0.12.0 | 0 | Read and write keyboard sound files from Rust, byte for byte |
+| 2026-11-30 00:28:35 | [drawbar-usb](https://crates.io/crates/drawbar-usb) | 0.11.0 | 0 | Talk to a keyboard instrument over USB from Rust, on the desktop and in the bro… |
+| 2026-11-30 00:28:54 | [drawbar-cli](https://crates.io/crates/drawbar-cli) | 0.12.0 | 0 | Your keyboard from the terminal: inspect, edit and move the sounds in its files… |
+| 2026-11-30 00:33:41 | [clione_render](https://crates.io/crates/clione_render) | 0.1.7 | 0 | Rendering helper module for the Clione game engine |
+| 2026-11-30 00:40:04 | [reef-runtime](https://crates.io/crates/reef-runtime) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 00:40:15 | [reef-protocol](https://crates.io/crates/reef-protocol) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 00:40:17 | [reef-mesh](https://crates.io/crates/reef-mesh) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 00:40:19 | [reef-http](https://crates.io/crates/reef-http) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 00:40:20 | [reef-orm](https://crates.io/crates/reef-orm) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 00:48:17 | [noema-app](https://crates.io/crates/noema-app) | 0.1.0 | 0 | Application runtime and Actix adapter for Noema |
+| 2026-11-30 00:50:36 | [reef-client](https://crates.io/crates/reef-client) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 00:50:45 | [qio](https://crates.io/crates/qio) | 0.0.1 | 0 | Quantum IO. Coming soon. |
+| 2026-11-30 00:51:08 | [soundkit-video](https://crates.io/crates/soundkit-video) | 0.14.0 | 0 | Pure-Rust video decoders and canonical frame surfaces for SoundKit. |
+| 2026-11-30 00:51:12 | [soundkit-vorbis](https://crates.io/crates/soundkit-vorbis) | 0.14.0 | 0 | Streaming Ogg Vorbis decoder with an in-tree Rust codec core. |
+| 2026-11-30 00:51:23 | [soundkit-webm](https://crates.io/crates/soundkit-webm) | 0.14.0 | 0 | Streaming WebM audio decoder built on soundkit |
+| 2026-11-30 00:51:34 | [soundkit-audio-demux](https://crates.io/crates/soundkit-audio-demux) | 0.14.0 | 0 | Streaming audio track demuxer for browser-safe SoundKit container extraction. |
+| 2026-11-30 00:51:44 | [lexn-i18n](https://crates.io/crates/lexn-i18n) | 0.1.0 | 0 | Multilingual UI catalogs for lexn |
+| 2026-11-30 00:58:37 | [lexicon-neo-i18n](https://crates.io/crates/lexicon-neo-i18n) | 0.1.0 | 0 | Multilingual UI catalogs for Lexicon Neo (lexn) |
+| 2026-11-30 00:58:50 | [lexicon-neo-core](https://crates.io/crates/lexicon-neo-core) | 0.1.0 | 0 | Document model, selections, pocket, and undo for Lexicon Neo (lexn) |
+| 2026-11-30 00:59:03 | [lexicon-neo-highlight](https://crates.io/crates/lexicon-neo-highlight) | 0.1.0 | 0 | Syntax highlighting backends and themes for Lexicon Neo (lexn) |
+| 2026-11-30 00:59:16 | [lexicon-neo-io](https://crates.io/crates/lexicon-neo-io) | 0.1.0 | 0 | UTF-8 and legacy .lex codecs for Lexicon Neo (lexn) |
+| 2026-11-30 00:59:31 | [neurust](https://crates.io/crates/neurust) | 1.0.0 | 0 | The neurust engine: sessions, agents, permissions, providers, and the tool prot… |
+| 2026-11-30 00:59:33 | [neurust-store](https://crates.io/crates/neurust-store) | 1.0.0 | 0 | SQLite persistence for neurust sessions, messages and permissions |
+| 2026-11-30 00:59:35 | [neurust-tools](https://crates.io/crates/neurust-tools) | 1.0.0 | 0 | neurust's built-in tools: read, write, edit, patch, glob, grep, shell, and the… |
+| 2026-11-30 01:00:26 | [lexicon-neo-tui](https://crates.io/crates/lexicon-neo-tui) | 0.1.0 | 0 | Lexicon-style TUI: menus, editor pane, gutter |
+| 2026-11-30 01:00:40 | [reef-coord](https://crates.io/crates/reef-coord) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 01:02:53 | [stdkit-json](https://crates.io/crates/stdkit-json) | 0.1.0 | 0 | JSON parse/serialize using only the Rust standard library (Go encoding/json, Py… |
+| 2026-11-30 01:02:57 | [stdkit-tokenizer](https://crates.io/crates/stdkit-tokenizer) | 0.1.0 | 0 | Token counting for several model families (OpenAI tiktoken encodings, Hugging F… |
+| 2026-11-30 01:03:00 | [stdkit-yaml](https://crates.io/crates/stdkit-yaml) | 0.1.0 | 0 | YAML 1.2 parser and emitter using only the Rust standard library. |
+| 2026-11-30 01:03:05 | [stdkit-json-repair](https://crates.io/crates/stdkit-json-repair) | 0.1.0 | 0 | Repair broken JSON from LLM output, and parse partial JSON while it streams. st… |
+| 2026-11-30 01:03:08 | [stdkit-html](https://crates.io/crates/stdkit-html) | 0.1.0 | 0 | HTML parsing, HTML to Markdown, and main-content extraction. std only. |
+| 2026-11-30 01:05:21 | [mqlite](https://crates.io/crates/mqlite) | 0.1.0 | 0 | An embedded SQL database with PostgreSQL-style syntax |
+| 2026-11-30 01:06:49 | [soundkit-aac](https://crates.io/crates/soundkit-aac) | 0.14.0 | 0 | Pure-Rust AAC-LC encoder and decoder facade for SoundKit (ADTS, raw access unit… |
+| 2026-11-30 01:06:56 | [soundkit-heif](https://crates.io/crates/soundkit-heif) | 0.14.0 | 0 | Pure-Rust HEIC/HEIF still-image decoder (ISOBMFF/MIAF + rust_h265) for native a… |
+| 2026-11-30 01:07:40 | [stdkit-diff](https://crates.io/crates/stdkit-diff) | 0.1.0 | 0 | Line diff (Myers), unified diff output and parsing, and patch apply that tolera… |
+| 2026-11-30 01:10:29 | [lexicon-neo](https://crates.io/crates/lexicon-neo) | 0.1.0 | 0 | Lexicon Neo — modern editor with classic Lexicon UX |
+| 2026-11-30 01:10:44 | [reef-pack](https://crates.io/crates/reef-pack) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 01:14:47 | [web-auth-session](https://crates.io/crates/web-auth-session) | 0.1.1 | 0 | Open a URL in the system browser and capture its redirect to a custom URL schem… |
+| 2026-11-30 01:15:25 | [fiscal-tributario-brasil](https://crates.io/crates/fiscal-tributario-brasil) | 0.3.1 | 0 | SDK fiscal brasileiro gerado de fontes oficiais auditadas |
+| 2026-11-30 01:17:39 | [stdkit-fuzzy](https://crates.io/crates/stdkit-fuzzy) | 0.1.0 | 0 | Fuzzy string matching: edit distances, rapidfuzz-compatible ratios and extract,… |
 
 ## Data source
 

@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T00:18:57.053417Z,stdb-macros,0.4.0,0,0,https://github.com/rafaelGuerreiro/spacetimedb-libs,Proc-macro backend for the stdb crates; depend on the crate that re-exports it.
+2026-11-30T00:19:59.375899Z,mace-protocol,0.0.1,0,0,https://github.com/rebuildup/mace,"Mace wire protocol types, codec and golden contracts"
+2026-11-30T00:22:59.706493Z,mace-runtime,0.0.1,0,0,https://github.com/rebuildup/mace,"Mace runtime: authority store, local IPC and host loop"
+2026-11-30T00:23:24.35492Z,mace-bindings,0.0.1,0,0,https://github.com/rebuildup/mace,Mace native bindings: ACP local binding (provisional v0.0.1)
+2026-11-30T00:24:01.690841Z,mace-cli,0.0.1,0,0,https://github.com/rebuildup/mace,Mace command-line interface
+2026-11-30T00:28:05.293721Z,drawbar-bits-derive,0.7.0,0,0,https://github.com/jmoo/drawbar,The proc-macro behind drawbar-format: bit-mapped binary layouts declared once
+2026-11-30T00:28:20.846358Z,drawbar-format,0.12.0,0,0,https://github.com/jmoo/drawbar,"Read and write keyboard sound files from Rust, byte for byte"
+2026-11-30T00:28:35.784696Z,drawbar-usb,0.11.0,0,0,https://github.com/jmoo/drawbar,"Talk to a keyboard instrument over USB from Rust, on the desktop and in the browser"
+2026-11-30T00:28:54.736716Z,drawbar-cli,0.12.0,0,0,https://github.com/jmoo/drawbar,"Your keyboard from the terminal: inspect, edit and move the sounds in its files and on a connected instrument"
+2026-11-30T00:33:41.097014Z,clione_render,0.1.7,0,0,https://github.com/kazanefu/clione,Rendering helper module for the Clione game engine
+2026-11-30T00:40:04.789553Z,reef-runtime,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T00:40:15.189018Z,reef-protocol,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T00:40:17.210378Z,reef-mesh,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T00:40:19.034784Z,reef-http,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T00:40:20.821792Z,reef-orm,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T00:48:17.840459Z,noema-app,0.1.0,0,0,,Application runtime and Actix adapter for Noema
+2026-11-30T00:50:36.363154Z,reef-client,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T00:50:45.206436Z,qio,0.0.1,0,0,https://github.com/qio-rs/qio,Quantum IO. Coming soon.
+2026-11-30T00:51:08.09039Z,soundkit-video,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Pure-Rust video decoders and canonical frame surfaces for SoundKit.
+2026-11-30T00:51:12.690585Z,soundkit-vorbis,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Streaming Ogg Vorbis decoder with an in-tree Rust codec core.
+2026-11-30T00:51:23.011583Z,soundkit-webm,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Streaming WebM audio decoder built on soundkit
+2026-11-30T00:51:34.723327Z,soundkit-audio-demux,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Streaming audio track demuxer for browser-safe SoundKit container extraction.
+2026-11-30T00:51:44.404124Z,lexn-i18n,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,Multilingual UI catalogs for lexn
+2026-11-30T00:58:37.364741Z,lexicon-neo-i18n,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,Multilingual UI catalogs for Lexicon Neo (lexn)
+2026-11-30T00:58:50.333938Z,lexicon-neo-core,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,"Document model, selections, pocket, and undo for Lexicon Neo (lexn)"
+2026-11-30T00:59:03.515625Z,lexicon-neo-highlight,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,Syntax highlighting backends and themes for Lexicon Neo (lexn)
+2026-11-30T00:59:16.557292Z,lexicon-neo-io,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,UTF-8 and legacy .lex codecs for Lexicon Neo (lexn)
+2026-11-30T00:59:31.826398Z,neurust,1.0.0,0,0,https://github.com/Immortal-Horizon/neurust.git,"The neurust engine: sessions, agents, permissions, providers, and the tool protocol"
+2026-11-30T00:59:33.995862Z,neurust-store,1.0.0,0,0,https://github.com/Immortal-Horizon/neurust.git,"SQLite persistence for neurust sessions, messages and permissions"
+2026-11-30T00:59:35.351495Z,neurust-tools,1.0.0,0,0,https://github.com/Immortal-Horizon/neurust.git,"neurust's built-in tools: read, write, edit, patch, glob, grep, shell, and the rest"
+2026-11-30T01:00:26.354264Z,lexicon-neo-tui,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,"Lexicon-style TUI: menus, editor pane, gutter"
+2026-11-30T01:00:40.742901Z,reef-coord,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T01:02:53.059621Z,stdkit-json,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"JSON parse/serialize using only the Rust standard library (Go encoding/json, Python json)."
+2026-11-30T01:02:57.095376Z,stdkit-tokenizer,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"Token counting for several model families (OpenAI tiktoken encodings, Hugging Face tokenizer.json). std only."
+2026-11-30T01:03:00.92233Z,stdkit-yaml,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,YAML 1.2 parser and emitter using only the Rust standard library.
+2026-11-30T01:03:05.249547Z,stdkit-json-repair,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"Repair broken JSON from LLM output, and parse partial JSON while it streams. std only."
+2026-11-30T01:03:08.87698Z,stdkit-html,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"HTML parsing, HTML to Markdown, and main-content extraction. std only."
+2026-11-30T01:05:21.382376Z,mqlite,0.1.0,0,0,https://github.com/rust-util-collections/mqlite,An embedded SQL database with PostgreSQL-style syntax
+2026-11-30T01:06:49.823532Z,soundkit-aac,0.14.0,0,0,https://github.com/wavey-ai/soundkit,"Pure-Rust AAC-LC encoder and decoder facade for SoundKit (ADTS, raw access units, and M4A/MP4)."
+2026-11-30T01:06:56.566749Z,soundkit-heif,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Pure-Rust HEIC/HEIF still-image decoder (ISOBMFF/MIAF + rust_h265) for native and WebAssembly.
+2026-11-30T01:07:40.059505Z,stdkit-diff,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"Line diff (Myers), unified diff output and parsing, and patch apply that tolerates wrong line numbers, counts, whitespace and missing context. std only."
+2026-11-30T01:10:29.470154Z,lexicon-neo,0.1.0,0,0,https://github.com/max-ramas/lexicon-neo,Lexicon Neo — modern editor with classic Lexicon UX
+2026-11-30T01:10:44.979384Z,reef-pack,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T01:14:47.73471Z,web-auth-session,0.1.1,0,0,https://github.com/wxh06/web-auth-session,"Open a URL in the system browser and capture its redirect to a custom URL scheme, like Apple's ASWebAuthenticationSession"
+2026-11-30T01:15:25.699913Z,fiscal-tributario-brasil,0.3.1,0,0,,SDK fiscal brasileiro gerado de fontes oficiais auditadas
+2026-11-30T01:17:39.484653Z,stdkit-fuzzy,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"Fuzzy string matching: edit distances, rapidfuzz-compatible ratios and extract, fuse.js-compatible search. std only."
