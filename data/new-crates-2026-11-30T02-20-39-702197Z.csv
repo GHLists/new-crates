@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T01:20:49.429973Z,reef-test,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T01:21:12.064577Z,diffctx-base,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The types, language tables, tokenizer and text helpers diffctx builds on: no grammar, no Python bindings, nothing above it"
+2026-11-30T01:21:17.122957Z,diffctx-config,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The tunable parameters of diffctx as data: weights, limits, budgets, run modes, signature tables and stop words"
+2026-11-30T01:21:29.154718Z,diffctx-snapshot,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The reader of a repository state for diffctx: git, the working tree, admission, the run's deadline and what it could not read"
+2026-11-30T01:21:45.719504Z,diffctx-facts,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The facts layer of diffctx: a file's text into definitions, imports and references per language with tree-sitter, and the facts cache"
+2026-11-30T01:21:57.54182Z,diffctx-graph,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The fragment graph of diffctx and what ranks it: files cut into fragments, the edge builders of every language and file format, personalised PageRank, candidate discovery and the token corpus"
+2026-11-30T01:22:54.468194Z,rexview-core,0.1.0-beta.1,0,0,https://github.com/jong-kyung/rexview,"Git diffs, hunk ids, and walkthroughs for rexview, without any UI"
+2026-11-30T01:23:03.926015Z,rexview,0.1.0-beta.1,0,0,https://github.com/jong-kyung/rexview,A Codiff-style walkthrough diff viewer for Rex
+2026-11-30T01:26:20.380497Z,diffctx-resolve,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The resolvers of diffctx: a name to its definition per language, with the bindings the imports and scopes of a file give it, and no verdict on what a use may claim"
+2026-11-30T01:27:42.302442Z,stdkit-jsonquery,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"JSON queries: JSONPath (RFC 9535) and JMESPath, on stdkit-json values. std only."
+2026-11-30T01:30:31.051572Z,soundkit-avif,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Pure-Rust AVIF still-image encoder and decoder (rav1e + rusty_av1d + ISOBMFF/MIAF) for native and WebAssembly.
+2026-11-30T01:30:53.123312Z,soundkit-raw,0.14.0,0,0,https://github.com/wavey-ai/soundkit,"Pure-Rust camera RAW decoder (DNG, CR2, CR3, NEF, ARW, RAF, ORF, RW2, PEF, SRW, IIQ) for native and WebAssembly."
+2026-11-30T01:32:03.720461Z,fair-split,0.1.1,0,0,https://github.com/yasuomaidana/fair-split,"Dependency-light scaled-integer arithmetic, half-even rounding, largest-remainder allocation, and balance netting"
+2026-11-30T01:32:12.343976Z,arbor-tree,0.1.0,0,0,https://github.com/yasuomaidana/arbor,"Database-free acyclic trees: in-memory forests, cycle guards, generic rollups, and attribute inheritance."
+2026-11-30T01:36:18.359784Z,diffctx-occurrence,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The occurrence accounting of diffctx: every spelling of a definition's names in a repository's files with its one outcome, and the token index it reads"
+2026-11-30T01:37:41.43765Z,stdkit-date,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"English natural-language dates and times (""tomorrow at 5pm"", ""3 days ago"", ""Jan 5 2026"") relative to a reference time, and finding them in text. std only."
+2026-11-30T01:37:43.73677Z,gainsay-graph,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,Property graph model and CREATE-script printer/parser for Gainsay
+2026-11-30T01:37:51.860138Z,gainsay-parse,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,"Lexer, parser, AST and pretty-printer for the Gainsay Cypher subset"
+2026-11-30T01:38:00.560314Z,gainsay-exec,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,In-memory executor for the Gainsay Cypher subset
+2026-11-30T01:38:07.138916Z,gainsay-gen,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,Schema inference and random/exhaustive graph generation for Gainsay
+2026-11-30T01:38:10.319443Z,gainsay-diff,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,Result comparison and mismatch classification for Gainsay
+2026-11-30T01:40:53.15737Z,hinny-names,0.1.0,0,0,https://github.com/janekwunderlich/hinny,"Hinny names: names of everything under a folder in a memory-mapped column store, searched in milliseconds"
+2026-11-30T01:41:05.647705Z,soundkit-mp3,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Pure-Rust MPEG Layer III (MP3) decoder for SoundKit with optional LAME encoding.
+2026-11-30T01:41:18.076638Z,gadk-memory-bigquery,0.5.33,0,0,https://github.com/sirhco/gadk-rust,"Long-term memory for gadk agents in BigQuery, searched with embeddings and VECTOR_SEARCH"
+2026-11-30T01:41:23.346263Z,hinny-json,0.4.0,0,0,https://github.com/janekwunderlich/hinny,"hinny's JSON forms of schemas, documents, changes, queries, filters and results, shared by the C interface and the server"
+2026-11-30T01:41:36.768637Z,hinny-replica,0.4.0,0,0,https://github.com/janekwunderlich/hinny,"A read-only copy of a hinny-server's namespaces, kept current over HTTP, queried locally"
+2026-11-30T01:42:11.944431Z,hinny-server,0.4.0,0,0,https://github.com/janekwunderlich/hinny,"Serves a hinny database directory over HTTP, in the JSON of the C interface"
+2026-11-30T01:42:44.387821Z,gainsay-shrink,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,Counterexample graph minimizer for Gainsay
+2026-11-30T01:45:46.193786Z,gif-to-livephoto,0.1.0,0,0,https://github.com/sherotree/gif-to-livephoto-rs,Convert animated GIFs into iPhone-compatible Live Photo packages (.livp)
+2026-11-30T01:46:19.159401Z,diffctx-select,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"The budgeted selection of diffctx: the utility of a fragment, the greedy that fills a token budget and the repairs that follow it"
+2026-11-30T01:46:53.986486Z,livephoto-to-photo,0.1.0,0,0,https://github.com/sherotree/livephoto-to-photo-rs,"Extract a still JPEG from Apple Live Photos (HEIC, MOV/MP4, LIVP)"
+2026-11-30T01:47:40.183701Z,stdkit-split,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,Text splitting for RAG: langchain-compatible character / recursive / language / token splitters and semchunk-compatible chunking. std only.
+2026-11-30T01:47:56.581816Z,livephoto-to-gif,0.1.0,0,0,https://github.com/sherotree/livephoto-to-gif-rs,"Convert Live Photo videos (.mov, .mp4) and .livp containers into animated GIFs using FFmpeg"
+2026-11-30T01:50:13.093632Z,rgflux,0.3.0,0,0,https://github.com/OmniPotentRPC/rgflux,"Rare-event kinetics over rgsaddle and rgmin: PAFI, OH-TST, hyperplane sampling, Bennett-Chandler recrossing, FFS and rate networks."
+2026-11-30T01:53:46.771457Z,gainsay-core,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,"Search loop, config and public API for Gainsay"
+2026-11-30T01:56:12.712228Z,soundkit-alac,0.14.0,0,0,https://github.com/wavey-ai/soundkit,In-tree pure Rust ALAC decoder for SoundKit.
+2026-11-30T01:56:18.204545Z,diffctx-answer,2.0.0-rc.0,0,0,https://github.com/nikolay-e/diffctx,"What a diffctx run says: the Answer document and its renderings, the impact and locate answers, what an answer may claim about uses and coverage, and what reproduces a run"
+2026-11-30T01:57:39.38865Z,stdkit-charset,0.1.0,0,0,https://github.com/AidanKR/rust-std-kit,"Character encoding detection (BOM, UTF-8/16/32, single-byte and CJK legacy encodings) with chardet's bigram models, and decoding of UTF and single-byte encodings. std only."
+2026-11-30T02:00:15.397526Z,agent-hub-runtime,0.6.0,0,0,https://github.com/JTBlink/agent-hub,AgentHub desktop and companion CLI runtime for Tauri applications
+2026-11-30T02:00:23.464854Z,agent-hub-workbench,0.6.0,0,0,https://github.com/JTBlink/agent-hub,Precompiled AgentHub workbench assets for GitLab and Herdr products
+2026-11-30T02:02:36.569731Z,gainsay-cli,0.1.0,0,0,https://github.com/Biggest-Bee/Gainsay,gainsay command line interface
+2026-11-30T02:04:56.704538Z,dc-connect,0.50.0,0,0,,"Connect protocol over WebRTC DataChannels: envelope codec, stream multiplexer, and status mapping (shared Rust core for generated language shims)"
+2026-11-30T02:05:00.210761Z,prezet,0.1.0,0,0,,Typed collections of MDX pages for Laravel Rust applications
+2026-11-30T02:05:19.49955Z,dc-connect-ffi,0.50.0,0,0,,C ABI over the dc-connect core (Connect envelope codec + stream mux): the shared Rust component for generated Connect shims in other languages
+2026-11-30T02:05:19.666367Z,plugmatica-manifest,0.1.0,0,0,https://github.com/plugmatica/plugmatica-sdk,"Canonical Plugmatica plugin package manifest types, validation and metadata."
+2026-11-30T02:05:25.230623Z,dc-connect-wasm,0.50.0,0,0,,"The dc-connect core compiled to wasm32 for browser shims: Connect envelope codec + stream mux, Rust core inside"
+2026-11-30T02:09:56.73194Z,soundkit-speex,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Pure Rust Ogg Speex decoder wrapper for soundkit.
+2026-11-30T02:11:45.948424Z,ferrocad_occt_cxx,0.3.0,0,0,https://github.com/ferrocad/ferrocad_occt_cxx,"FerroCAD fork of the opencascade-sys bindings to the OpenCASCADE CAD kernel (OCCT 7.8.x, MSVC build fix)"
+2026-11-30T02:16:39.807152Z,rolldown_plugin_inject,0.0.0,0,0,https://github.com/rolldown/rolldown,Rolldown plugin for injecting imports of global variables

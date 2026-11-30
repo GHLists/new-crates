@@ -8,60 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 01:18 UTC
+## Latest list — 2026-11-30 02:20 UTC
 
-New crates published between 2026-11-30 00:18 UTC and 2026-11-30 01:18 UTC.
+New crates published between 2026-11-30 01:18 UTC and 2026-11-30 02:20 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T01-18-35-90143Z.csv)
+[Full CSV](data/new-crates-2026-11-30T02-20-39-702197Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 00:18:57 | [stdb-macros](https://crates.io/crates/stdb-macros) | 0.4.0 | 0 | Proc-macro backend for the stdb crates; depend on the crate that re-exports it. |
-| 2026-11-30 00:19:59 | [mace-protocol](https://crates.io/crates/mace-protocol) | 0.0.1 | 0 | Mace wire protocol types, codec and golden contracts |
-| 2026-11-30 00:22:59 | [mace-runtime](https://crates.io/crates/mace-runtime) | 0.0.1 | 0 | Mace runtime: authority store, local IPC and host loop |
-| 2026-11-30 00:23:24 | [mace-bindings](https://crates.io/crates/mace-bindings) | 0.0.1 | 0 | Mace native bindings: ACP local binding (provisional v0.0.1) |
-| 2026-11-30 00:24:01 | [mace-cli](https://crates.io/crates/mace-cli) | 0.0.1 | 0 | Mace command-line interface |
-| 2026-11-30 00:28:05 | [drawbar-bits-derive](https://crates.io/crates/drawbar-bits-derive) | 0.7.0 | 0 | The proc-macro behind drawbar-format: bit-mapped binary layouts declared once |
-| 2026-11-30 00:28:20 | [drawbar-format](https://crates.io/crates/drawbar-format) | 0.12.0 | 0 | Read and write keyboard sound files from Rust, byte for byte |
-| 2026-11-30 00:28:35 | [drawbar-usb](https://crates.io/crates/drawbar-usb) | 0.11.0 | 0 | Talk to a keyboard instrument over USB from Rust, on the desktop and in the bro… |
-| 2026-11-30 00:28:54 | [drawbar-cli](https://crates.io/crates/drawbar-cli) | 0.12.0 | 0 | Your keyboard from the terminal: inspect, edit and move the sounds in its files… |
-| 2026-11-30 00:33:41 | [clione_render](https://crates.io/crates/clione_render) | 0.1.7 | 0 | Rendering helper module for the Clione game engine |
-| 2026-11-30 00:40:04 | [reef-runtime](https://crates.io/crates/reef-runtime) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 00:40:15 | [reef-protocol](https://crates.io/crates/reef-protocol) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 00:40:17 | [reef-mesh](https://crates.io/crates/reef-mesh) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 00:40:19 | [reef-http](https://crates.io/crates/reef-http) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 00:40:20 | [reef-orm](https://crates.io/crates/reef-orm) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 00:48:17 | [noema-app](https://crates.io/crates/noema-app) | 0.1.0 | 0 | Application runtime and Actix adapter for Noema |
-| 2026-11-30 00:50:36 | [reef-client](https://crates.io/crates/reef-client) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 00:50:45 | [qio](https://crates.io/crates/qio) | 0.0.1 | 0 | Quantum IO. Coming soon. |
-| 2026-11-30 00:51:08 | [soundkit-video](https://crates.io/crates/soundkit-video) | 0.14.0 | 0 | Pure-Rust video decoders and canonical frame surfaces for SoundKit. |
-| 2026-11-30 00:51:12 | [soundkit-vorbis](https://crates.io/crates/soundkit-vorbis) | 0.14.0 | 0 | Streaming Ogg Vorbis decoder with an in-tree Rust codec core. |
-| 2026-11-30 00:51:23 | [soundkit-webm](https://crates.io/crates/soundkit-webm) | 0.14.0 | 0 | Streaming WebM audio decoder built on soundkit |
-| 2026-11-30 00:51:34 | [soundkit-audio-demux](https://crates.io/crates/soundkit-audio-demux) | 0.14.0 | 0 | Streaming audio track demuxer for browser-safe SoundKit container extraction. |
-| 2026-11-30 00:51:44 | [lexn-i18n](https://crates.io/crates/lexn-i18n) | 0.1.0 | 0 | Multilingual UI catalogs for lexn |
-| 2026-11-30 00:58:37 | [lexicon-neo-i18n](https://crates.io/crates/lexicon-neo-i18n) | 0.1.0 | 0 | Multilingual UI catalogs for Lexicon Neo (lexn) |
-| 2026-11-30 00:58:50 | [lexicon-neo-core](https://crates.io/crates/lexicon-neo-core) | 0.1.0 | 0 | Document model, selections, pocket, and undo for Lexicon Neo (lexn) |
-| 2026-11-30 00:59:03 | [lexicon-neo-highlight](https://crates.io/crates/lexicon-neo-highlight) | 0.1.0 | 0 | Syntax highlighting backends and themes for Lexicon Neo (lexn) |
-| 2026-11-30 00:59:16 | [lexicon-neo-io](https://crates.io/crates/lexicon-neo-io) | 0.1.0 | 0 | UTF-8 and legacy .lex codecs for Lexicon Neo (lexn) |
-| 2026-11-30 00:59:31 | [neurust](https://crates.io/crates/neurust) | 1.0.0 | 0 | The neurust engine: sessions, agents, permissions, providers, and the tool prot… |
-| 2026-11-30 00:59:33 | [neurust-store](https://crates.io/crates/neurust-store) | 1.0.0 | 0 | SQLite persistence for neurust sessions, messages and permissions |
-| 2026-11-30 00:59:35 | [neurust-tools](https://crates.io/crates/neurust-tools) | 1.0.0 | 0 | neurust's built-in tools: read, write, edit, patch, glob, grep, shell, and the… |
-| 2026-11-30 01:00:26 | [lexicon-neo-tui](https://crates.io/crates/lexicon-neo-tui) | 0.1.0 | 0 | Lexicon-style TUI: menus, editor pane, gutter |
-| 2026-11-30 01:00:40 | [reef-coord](https://crates.io/crates/reef-coord) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 01:02:53 | [stdkit-json](https://crates.io/crates/stdkit-json) | 0.1.0 | 0 | JSON parse/serialize using only the Rust standard library (Go encoding/json, Py… |
-| 2026-11-30 01:02:57 | [stdkit-tokenizer](https://crates.io/crates/stdkit-tokenizer) | 0.1.0 | 0 | Token counting for several model families (OpenAI tiktoken encodings, Hugging F… |
-| 2026-11-30 01:03:00 | [stdkit-yaml](https://crates.io/crates/stdkit-yaml) | 0.1.0 | 0 | YAML 1.2 parser and emitter using only the Rust standard library. |
-| 2026-11-30 01:03:05 | [stdkit-json-repair](https://crates.io/crates/stdkit-json-repair) | 0.1.0 | 0 | Repair broken JSON from LLM output, and parse partial JSON while it streams. st… |
-| 2026-11-30 01:03:08 | [stdkit-html](https://crates.io/crates/stdkit-html) | 0.1.0 | 0 | HTML parsing, HTML to Markdown, and main-content extraction. std only. |
-| 2026-11-30 01:05:21 | [mqlite](https://crates.io/crates/mqlite) | 0.1.0 | 0 | An embedded SQL database with PostgreSQL-style syntax |
-| 2026-11-30 01:06:49 | [soundkit-aac](https://crates.io/crates/soundkit-aac) | 0.14.0 | 0 | Pure-Rust AAC-LC encoder and decoder facade for SoundKit (ADTS, raw access unit… |
-| 2026-11-30 01:06:56 | [soundkit-heif](https://crates.io/crates/soundkit-heif) | 0.14.0 | 0 | Pure-Rust HEIC/HEIF still-image decoder (ISOBMFF/MIAF + rust_h265) for native a… |
-| 2026-11-30 01:07:40 | [stdkit-diff](https://crates.io/crates/stdkit-diff) | 0.1.0 | 0 | Line diff (Myers), unified diff output and parsing, and patch apply that tolera… |
-| 2026-11-30 01:10:29 | [lexicon-neo](https://crates.io/crates/lexicon-neo) | 0.1.0 | 0 | Lexicon Neo — modern editor with classic Lexicon UX |
-| 2026-11-30 01:10:44 | [reef-pack](https://crates.io/crates/reef-pack) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 01:14:47 | [web-auth-session](https://crates.io/crates/web-auth-session) | 0.1.1 | 0 | Open a URL in the system browser and capture its redirect to a custom URL schem… |
-| 2026-11-30 01:15:25 | [fiscal-tributario-brasil](https://crates.io/crates/fiscal-tributario-brasil) | 0.3.1 | 0 | SDK fiscal brasileiro gerado de fontes oficiais auditadas |
-| 2026-11-30 01:17:39 | [stdkit-fuzzy](https://crates.io/crates/stdkit-fuzzy) | 0.1.0 | 0 | Fuzzy string matching: edit distances, rapidfuzz-compatible ratios and extract,… |
+| 2026-11-30 01:20:49 | [reef-test](https://crates.io/crates/reef-test) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 01:21:12 | [diffctx-base](https://crates.io/crates/diffctx-base) | 2.0.0-rc.0 | 0 | The types, language tables, tokenizer and text helpers diffctx builds on: no gr… |
+| 2026-11-30 01:21:17 | [diffctx-config](https://crates.io/crates/diffctx-config) | 2.0.0-rc.0 | 0 | The tunable parameters of diffctx as data: weights, limits, budgets, run modes,… |
+| 2026-11-30 01:21:29 | [diffctx-snapshot](https://crates.io/crates/diffctx-snapshot) | 2.0.0-rc.0 | 0 | The reader of a repository state for diffctx: git, the working tree, admission,… |
+| 2026-11-30 01:21:45 | [diffctx-facts](https://crates.io/crates/diffctx-facts) | 2.0.0-rc.0 | 0 | The facts layer of diffctx: a file's text into definitions, imports and referen… |
+| 2026-11-30 01:21:57 | [diffctx-graph](https://crates.io/crates/diffctx-graph) | 2.0.0-rc.0 | 0 | The fragment graph of diffctx and what ranks it: files cut into fragments, the… |
+| 2026-11-30 01:22:54 | [rexview-core](https://crates.io/crates/rexview-core) | 0.1.0-beta.1 | 0 | Git diffs, hunk ids, and walkthroughs for rexview, without any UI |
+| 2026-11-30 01:23:03 | [rexview](https://crates.io/crates/rexview) | 0.1.0-beta.1 | 0 | A Codiff-style walkthrough diff viewer for Rex |
+| 2026-11-30 01:26:20 | [diffctx-resolve](https://crates.io/crates/diffctx-resolve) | 2.0.0-rc.0 | 0 | The resolvers of diffctx: a name to its definition per language, with the bindi… |
+| 2026-11-30 01:27:42 | [stdkit-jsonquery](https://crates.io/crates/stdkit-jsonquery) | 0.1.0 | 0 | JSON queries: JSONPath (RFC 9535) and JMESPath, on stdkit-json values. std only. |
+| 2026-11-30 01:30:31 | [soundkit-avif](https://crates.io/crates/soundkit-avif) | 0.14.0 | 0 | Pure-Rust AVIF still-image encoder and decoder (rav1e + rusty_av1d + ISOBMFF/MI… |
+| 2026-11-30 01:30:53 | [soundkit-raw](https://crates.io/crates/soundkit-raw) | 0.14.0 | 0 | Pure-Rust camera RAW decoder (DNG, CR2, CR3, NEF, ARW, RAF, ORF, RW2, PEF, SRW,… |
+| 2026-11-30 01:32:03 | [fair-split](https://crates.io/crates/fair-split) | 0.1.1 | 0 | Dependency-light scaled-integer arithmetic, half-even rounding, largest-remaind… |
+| 2026-11-30 01:32:12 | [arbor-tree](https://crates.io/crates/arbor-tree) | 0.1.0 | 0 | Database-free acyclic trees: in-memory forests, cycle guards, generic rollups,… |
+| 2026-11-30 01:36:18 | [diffctx-occurrence](https://crates.io/crates/diffctx-occurrence) | 2.0.0-rc.0 | 0 | The occurrence accounting of diffctx: every spelling of a definition's names in… |
+| 2026-11-30 01:37:41 | [stdkit-date](https://crates.io/crates/stdkit-date) | 0.1.0 | 0 | English natural-language dates and times ("tomorrow at 5pm", "3 days ago", "Jan… |
+| 2026-11-30 01:37:43 | [gainsay-graph](https://crates.io/crates/gainsay-graph) | 0.1.0 | 0 | Property graph model and CREATE-script printer/parser for Gainsay |
+| 2026-11-30 01:37:51 | [gainsay-parse](https://crates.io/crates/gainsay-parse) | 0.1.0 | 0 | Lexer, parser, AST and pretty-printer for the Gainsay Cypher subset |
+| 2026-11-30 01:38:00 | [gainsay-exec](https://crates.io/crates/gainsay-exec) | 0.1.0 | 0 | In-memory executor for the Gainsay Cypher subset |
+| 2026-11-30 01:38:07 | [gainsay-gen](https://crates.io/crates/gainsay-gen) | 0.1.0 | 0 | Schema inference and random/exhaustive graph generation for Gainsay |
+| 2026-11-30 01:38:10 | [gainsay-diff](https://crates.io/crates/gainsay-diff) | 0.1.0 | 0 | Result comparison and mismatch classification for Gainsay |
+| 2026-11-30 01:40:53 | [hinny-names](https://crates.io/crates/hinny-names) | 0.1.0 | 0 | Hinny names: names of everything under a folder in a memory-mapped column store… |
+| 2026-11-30 01:41:05 | [soundkit-mp3](https://crates.io/crates/soundkit-mp3) | 0.14.0 | 0 | Pure-Rust MPEG Layer III (MP3) decoder for SoundKit with optional LAME encoding. |
+| 2026-11-30 01:41:18 | [gadk-memory-bigquery](https://crates.io/crates/gadk-memory-bigquery) | 0.5.33 | 0 | Long-term memory for gadk agents in BigQuery, searched with embeddings and VECT… |
+| 2026-11-30 01:41:23 | [hinny-json](https://crates.io/crates/hinny-json) | 0.4.0 | 0 | hinny's JSON forms of schemas, documents, changes, queries, filters and results… |
+| 2026-11-30 01:41:36 | [hinny-replica](https://crates.io/crates/hinny-replica) | 0.4.0 | 0 | A read-only copy of a hinny-server's namespaces, kept current over HTTP, querie… |
+| 2026-11-30 01:42:11 | [hinny-server](https://crates.io/crates/hinny-server) | 0.4.0 | 0 | Serves a hinny database directory over HTTP, in the JSON of the C interface |
+| 2026-11-30 01:42:44 | [gainsay-shrink](https://crates.io/crates/gainsay-shrink) | 0.1.0 | 0 | Counterexample graph minimizer for Gainsay |
+| 2026-11-30 01:45:46 | [gif-to-livephoto](https://crates.io/crates/gif-to-livephoto) | 0.1.0 | 0 | Convert animated GIFs into iPhone-compatible Live Photo packages (.livp) |
+| 2026-11-30 01:46:19 | [diffctx-select](https://crates.io/crates/diffctx-select) | 2.0.0-rc.0 | 0 | The budgeted selection of diffctx: the utility of a fragment, the greedy that f… |
+| 2026-11-30 01:46:53 | [livephoto-to-photo](https://crates.io/crates/livephoto-to-photo) | 0.1.0 | 0 | Extract a still JPEG from Apple Live Photos (HEIC, MOV/MP4, LIVP) |
+| 2026-11-30 01:47:40 | [stdkit-split](https://crates.io/crates/stdkit-split) | 0.1.0 | 0 | Text splitting for RAG: langchain-compatible character / recursive / language /… |
+| 2026-11-30 01:47:56 | [livephoto-to-gif](https://crates.io/crates/livephoto-to-gif) | 0.1.0 | 0 | Convert Live Photo videos (.mov, .mp4) and .livp containers into animated GIFs… |
+| 2026-11-30 01:50:13 | [rgflux](https://crates.io/crates/rgflux) | 0.3.0 | 0 | Rare-event kinetics over rgsaddle and rgmin: PAFI, OH-TST, hyperplane sampling,… |
+| 2026-11-30 01:53:46 | [gainsay-core](https://crates.io/crates/gainsay-core) | 0.1.0 | 0 | Search loop, config and public API for Gainsay |
+| 2026-11-30 01:56:12 | [soundkit-alac](https://crates.io/crates/soundkit-alac) | 0.14.0 | 0 | In-tree pure Rust ALAC decoder for SoundKit. |
+| 2026-11-30 01:56:18 | [diffctx-answer](https://crates.io/crates/diffctx-answer) | 2.0.0-rc.0 | 0 | What a diffctx run says: the Answer document and its renderings, the impact and… |
+| 2026-11-30 01:57:39 | [stdkit-charset](https://crates.io/crates/stdkit-charset) | 0.1.0 | 0 | Character encoding detection (BOM, UTF-8/16/32, single-byte and CJK legacy enco… |
+| 2026-11-30 02:00:15 | [agent-hub-runtime](https://crates.io/crates/agent-hub-runtime) | 0.6.0 | 0 | AgentHub desktop and companion CLI runtime for Tauri applications |
+| 2026-11-30 02:00:23 | [agent-hub-workbench](https://crates.io/crates/agent-hub-workbench) | 0.6.0 | 0 | Precompiled AgentHub workbench assets for GitLab and Herdr products |
+| 2026-11-30 02:02:36 | [gainsay-cli](https://crates.io/crates/gainsay-cli) | 0.1.0 | 0 | gainsay command line interface |
+| 2026-11-30 02:04:56 | [dc-connect](https://crates.io/crates/dc-connect) | 0.50.0 | 0 | Connect protocol over WebRTC DataChannels: envelope codec, stream multiplexer,… |
+| 2026-11-30 02:05:00 | [prezet](https://crates.io/crates/prezet) | 0.1.0 | 0 | Typed collections of MDX pages for Laravel Rust applications |
+| 2026-11-30 02:05:19 | [dc-connect-ffi](https://crates.io/crates/dc-connect-ffi) | 0.50.0 | 0 | C ABI over the dc-connect core (Connect envelope codec + stream mux): the share… |
+| 2026-11-30 02:05:19 | [plugmatica-manifest](https://crates.io/crates/plugmatica-manifest) | 0.1.0 | 0 | Canonical Plugmatica plugin package manifest types, validation and metadata. |
+| 2026-11-30 02:05:25 | [dc-connect-wasm](https://crates.io/crates/dc-connect-wasm) | 0.50.0 | 0 | The dc-connect core compiled to wasm32 for browser shims: Connect envelope code… |
+| 2026-11-30 02:09:56 | [soundkit-speex](https://crates.io/crates/soundkit-speex) | 0.14.0 | 0 | Pure Rust Ogg Speex decoder wrapper for soundkit. |
+| 2026-11-30 02:11:45 | [ferrocad_occt_cxx](https://crates.io/crates/ferrocad_occt_cxx) | 0.3.0 | 0 | FerroCAD fork of the opencascade-sys bindings to the OpenCASCADE CAD kernel (OC… |
+| 2026-11-30 02:16:39 | [rolldown_plugin_inject](https://crates.io/crates/rolldown_plugin_inject) | 0.0.0 | 0 | Rolldown plugin for injecting imports of global variables |
 
 ## Data source
 
