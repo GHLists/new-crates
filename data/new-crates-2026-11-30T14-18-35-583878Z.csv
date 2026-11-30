@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T13:24:49.063023Z,ohmforge-core,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"Core data model for ohmforge: circuit graph, units, values, time. No I/O, no UI; deterministic and WASM-clean."
+2026-11-30T13:24:49.949947Z,ohmforge-digital,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"Event-driven digital logic simulation (gates, flip-flops, buses) with X/Z states and delays."
+2026-11-30T13:24:50.681336Z,ohmforge-instruments,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"Virtual instruments (scope, DMM, function generator, logic analyzer, PSU) — the LabVIEW-style front panels."
+2026-11-30T13:24:51.489718Z,ohmforge-sim,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"Analog / mixed-signal engine: MNA, Newton-Raphson, transient/DC/AC/noise analyses."
+2026-11-30T13:24:52.141645Z,ohmforge-devices,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"Device models (R/L/C, diode, BJT, MOSFET, op-amp, ICs), board definitions, and the parts library."
+2026-11-30T13:26:39.221168Z,glm-guru,0.1.0,0,0,https://github.com/StarcevAlexander/glm-guru,"OpenGL Mathematics (GLM) style linear algebra for Rust - vec2/3/4, mat2/3/4, quaternions, transforms, projections and rotations, column-major like GLM"
+2026-11-30T13:27:45.701265Z,cargo-deep-clean,0.1.0,0,0,https://github.com/zie1ony/cargo-deep-clean,Find bloated cargo target directories and `cargo clean` the ones you pick
+2026-11-30T13:28:11.314954Z,docx-templating,1.0.0-rc.1,0,0,https://github.com/sabryio/docx-templating,"Rust library for DOCX templating with variable replacement, conditionals, and loops"
+2026-11-30T13:30:03.063266Z,spock_check,0.1.0,0,0,https://github.com/leostera/spock,"Checks a spock model, answering from a cache when nothing the answer depends on changed"
+2026-11-30T13:30:21.521674Z,spock-cli,0.1.0,0,0,https://github.com/leostera/spock,"A model checker for specs that read like Rust: TLA's logic of actions, checked on every core in machine code"
+2026-11-30T13:30:56.640587Z,jest-guru,0.1.0,0,0,https://github.com/StarcevAlexander/jest-guru,"Jest-style assertions and test harness for Rust - expect() with Jest matchers and negation, describe/it blocks, mock functions with call recording and a summary-reporting runner"
+2026-11-30T13:32:49.826511Z,aevia,0.0.0,0,0,https://github.com/Apich-Organization/aevia,Aevia: Empowering everyone to build reliable and efficient computing software.
+2026-11-30T13:33:26.810322Z,uno-solver-sys,0.1.1,0,0,https://github.com/cvanaret/Uno,"Raw FFI bindings to the C API of Uno, a solver for nonlinearly constrained optimization"
+2026-11-30T13:34:57.652902Z,ohmforge-fmt,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"File formats & interop: native project I/O, SPICE/KiCad import/export, CSV/VCD waveform export."
+2026-11-30T13:35:42.764487Z,actadb,0.1.0,0,0,https://github.com/ricofritzsche/actadb,"An embedded, append-only event store in one file, with query and conditional append."
+2026-11-30T13:35:47.732047Z,envsync-action,0.1.1,0,0,https://github.com/vaibhavdond/envsync,GitHub Actions adapter for EnvSync drift checks and SARIF reports
+2026-11-30T13:35:48.064335Z,envsync-config,0.1.1,0,0,https://github.com/vaibhavdond/envsync,Typed TOML configuration and JSON Schema for EnvSync
+2026-11-30T13:35:48.809167Z,envsync-core,0.1.1,0,0,https://github.com/vaibhavdond/envsync,Development environment detection and drift comparison for EnvSync
+2026-11-30T13:35:50.517115Z,vaibhavdond-envsync,0.1.1,0,0,https://github.com/vaibhavdond/envsync,Check and repair development environment drift from a TOML specification
+2026-11-30T13:37:23.305383Z,avouch,0.1.0,0,0,https://github.com/HCHogan/avouch,"LLM provider protocols that give back exactly what they were given: Responses, Chat Completions and Anthropic's Messages"
+2026-11-30T13:38:08.926017Z,serilog-guru,0.1.0,0,0,https://github.com/StarcevAlexander/serilog-guru,"Serilog-style structured logging for Rust - log events with message templates and named properties, levels, minimum-level overrides, enrichment and console/file/memory sinks"
+2026-11-30T13:41:11.763381Z,actadb-inspect,0.1.0,0,0,https://github.com/ricofritzsche/actadb,"Lists the records of an ActaDB storage file, one line per record."
+2026-11-30T13:43:21.473169Z,worker-guru,0.1.0,0,0,https://github.com/StarcevAlexander/worker-guru,"Go errgroup-style bounded worker pool for Rust - fixed worker threads with task queue, panic isolation, graceful shutdown, ordered results and scoped borrowing"
+2026-11-30T13:45:40.76456Z,ohmforge-mcu,0.9.0,0,0,https://github.com/ohmforge/ohmforge,Microcontroller cores + peripherals and the co-simulation bridge to the circuit engines.
+2026-11-30T13:49:46.686228Z,baize-gym-core,0.1.0,0,0,https://github.com/0xferdv/baize-gym,Core Gymnasium-style types for baize-gym
+2026-11-30T13:50:33.587166Z,baize-gym-env,0.1.0,0,0,https://github.com/0xferdv/baize-gym,"Gymnasium-style environment traits, wrappers, vector envs and registry for baize-gym"
+2026-11-30T13:51:21.253629Z,klisp,0.1.0,0,0,https://github.com/hamidr/klisp,"An embeddable, statically typed, pure Clojure-flavored Lisp for Rust hosts."
+2026-11-30T13:52:40.990568Z,oxent-macros,0.4.1,0,0,https://github.com/Project-Xent/oxent,Derive macros for the oxent Xent bindings
+2026-11-30T13:53:20.571372Z,mucad-viewer-utils,0.7.0,0,0,https://codeberg.org/mucad/mucad,µcad viewer utilities: camera controller and zoom model shared by the viewers
+2026-11-30T13:54:13.766411Z,xades-epes,0.1.0,0,0,https://github.com/davefx/xades-epes,"Firma y verificación XAdES-EPES enveloped de documentos XML, con firma en dos fases para claves remotas, sobre RustCrypto (XAdES-EPES enveloped XML signatures)"
+2026-11-30T13:54:51.782316Z,ohmforge-tui,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"Terminal UI: schematic renderer, braille waveform plots, dockable panels."
+2026-11-30T13:56:21.870248Z,kiln-fhir,0.1.4,0,0,https://github.com/Huckcity/kiln,"Fast, standalone FHIR validator and FHIRPath engine"
+2026-11-30T13:56:56.567271Z,kiln-fhir-cli,0.1.4,0,0,https://github.com/Huckcity/kiln,"Kiln command line: validate FHIR resources, evaluate FHIRPath, serve $validate"
+2026-11-30T13:57:26.826899Z,bmsrs-source,0.0.4,0,0,https://github.com/brightmeows/bmsrs,"BMS source-text layer: raw bytes, encoding, and line index"
+2026-11-30T13:58:54.2949Z,grippo,0.1.0,0,0,https://github.com/hyperi-io/grippo-rs,"Parse, match and scrub data at scale."
+2026-11-30T13:58:56.397598Z,grippo-macros,0.1.0,0,0,https://github.com/hyperi-io/grippo-rs,Compile-time pattern checks for grippo.
+2026-11-30T14:00:57.606509Z,libjump,0.0.1,0,0,https://codeberg.org/tsukinoko-kun/jump,Core library and RPC client for the Jump version control system
+2026-11-30T14:02:22.560104Z,oodle-lzh,0.1.0,0,0,https://github.com/Magnetesim/oodle-lzh,Independent decoder for Oodle's LZH compressed format
+2026-11-30T14:05:34.062331Z,ohmforge-web,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"WASM browser front end: wasm-bindgen glue that parses a netlist, runs ohmforge-sim, and returns JSON + a braille scope string (CP-WEB.1)."
+2026-11-30T14:08:40.14231Z,axios-guru,0.1.0,0,0,https://github.com/StarcevAlexander/axios-guru,"Axios-style HTTP client for Rust - instance defaults, method helpers, query params serialization, JSON bodies, interceptors, response/error shapes and a zero-dependency HTTP/1.1 transport on std::net"
+2026-11-30T14:09:29.588758Z,array-successors,0.1.0,0,0,https://github.com/0xA672/array-successors,"`std::iter::successors` but for fixed-size arrays `[T; N]`: zero-alloc, no_std, no redundant calls, no clone."
+2026-11-30T14:11:02.084018Z,memdiver-inject-sys,0.4.0,0,0,,Unsafe platform mechanism for memdiver-inject
+2026-11-30T14:11:16.4113Z,memdiver-inject,0.4.0,0,0,,PE manual mapping and DLL injection into another local process on Windows
+2026-11-30T14:13:03.948249Z,tissue-inbox,0.19.2,0,0,https://github.com/Virgil-Bulens/tissue,"Terminal issue inbox for Forgejo, Gitea, Codeberg, and GitHub, with agent handoff"
+2026-11-30T14:16:16.198706Z,ohmforge-shell,0.9.0,0,0,https://github.com/ohmforge/ohmforge,"eesh: the command language, parser, completion, history, and embedded scripting for automation."
