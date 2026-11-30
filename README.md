@@ -8,43 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 06:19 UTC
+## Latest list — 2026-11-30 07:18 UTC
 
-New crates published between 2026-11-30 05:19 UTC and 2026-11-30 06:19 UTC.
+New crates published between 2026-11-30 06:19 UTC and 2026-11-30 07:18 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T06-19-45-257719Z.csv)
+[Full CSV](data/new-crates-2026-11-30T07-18-36-373707Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 05:19:53 | [rge-cli](https://crates.io/crates/rge-cli) | 0.11.0 | 0 | Builds and packages rge-engine games: `cargo rge web` exports a browser build,… |
-| 2026-11-30 05:21:43 | [vrchat-output-log](https://crates.io/crates/vrchat-output-log) | 0.1.0 | 0 | Recognizes events in VRChat output_log files: instances, players, avatars, vide… |
-| 2026-11-30 05:27:58 | [tr-sayi](https://crates.io/crates/tr-sayi) | 0.1.0 | 0 | Türkçe para ve sayı biçimlerini sessiz hata vermeden çözen kütüphane / Safe par… |
-| 2026-11-30 05:30:13 | [talaan-migrate](https://crates.io/crates/talaan-migrate) | 0.4.0 | 0 | Move a directory into Talaan (or out of it): LDIF or LDAP, with presets for Ope… |
-| 2026-11-30 05:30:14 | [reef-server](https://crates.io/crates/reef-server) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
-| 2026-11-30 05:34:34 | [ferrocad_python_payload](https://crates.io/crates/ferrocad_python_payload) | 0.1.5 | 0 | The Python facade and startup document the wasm-Python shell embeds |
-| 2026-11-30 05:37:02 | [ferrocad_shell_pywasm](https://crates.io/crates/ferrocad_shell_pywasm) | 0.1.5 | 0 | FerroCAD's wasm-Python scripting surface: ScriptHost over RustPython |
-| 2026-11-30 05:38:12 | [ferrocad_shell_rust](https://crates.io/crates/ferrocad_shell_rust) | 0.1.5 | 0 | FerroCAD's Part-backed document half: the kernel-free document backend with the… |
-| 2026-11-30 05:49:01 | [tc_gost3410](https://crates.io/crates/tc_gost3410) | 0.1.0 | 0 | GOST R 34.10-94: parameters, keys, group and key pair generation and the signer… |
-| 2026-11-30 05:49:08 | [tc_dstu4145](https://crates.io/crates/tc_dstu4145) | 0.1.0 | 0 | DSTU 4145-2002 signatures over elliptic curves on binary fields, after Bouncy C… |
-| 2026-11-30 05:51:10 | [ferrocad_shell_python](https://crates.io/crates/ferrocad_shell_python) | 0.1.5 | 0 | FerroCAD's native shell assembly: embeds CPython, implements the shell's AppBac… |
-| 2026-11-30 05:51:56 | [akaa](https://crates.io/crates/akaa) | 0.0.1 | 0 | akaa — Application Keeper And Allocator: native app orchestration & isolation e… |
-| 2026-11-30 05:52:01 | [akaa-cli](https://crates.io/crates/akaa-cli) | 0.0.1 | 0 | akaa command-line interface and daemon (binary: akaa). Name reserved; under act… |
-| 2026-11-30 05:52:06 | [akaa-sdk](https://crates.io/crates/akaa-sdk) | 0.0.1 | 0 | Rust SDK for the akaa /v1 API. Name reserved; under active design. |
-| 2026-11-30 05:52:12 | [akaa-core](https://crates.io/crates/akaa-core) | 0.0.1 | 0 | Core domain types for akaa. Name reserved; under active design. |
-| 2026-11-30 05:52:30 | [axe-core](https://crates.io/crates/axe-core) | 0.6.0 | 0 | axe's core: task, bot, service, routine, doc, blob and form primitives, their s… |
-| 2026-11-30 05:52:32 | [axe-node](https://crates.io/crates/axe-node) | 0.6.0 | 0 | axe's node: claims tasks and bot wakes from the server, builds run workspaces a… |
-| 2026-11-30 05:52:34 | [axe-telegram](https://crates.io/crates/axe-telegram) | 0.6.0 | 0 | axe's Telegram gateway for bots: an adapter over axe-core's actions (core::Axe) |
-| 2026-11-30 05:52:36 | [axe-server](https://crates.io/crates/axe-server) | 0.6.0 | 0 | axe's HTTP server: the API, the dashboard and the node protocol over axe-core,… |
-| 2026-11-30 05:53:23 | [atune_core](https://crates.io/crates/atune_core) | 0.2.0 | 0 | Core model, traits and reference implementations for the atune hyperparameter o… |
-| 2026-11-30 05:54:02 | [epistat-core](https://crates.io/crates/epistat-core) | 0.1.0 | 0 | The types every epistat crate shares: confidence levels, intervals, estimates,… |
-| 2026-11-30 05:54:27 | [epistat-epi](https://crates.io/crates/epistat-epi) | 0.1.0 | 0 | Rates, standardised and Mantel-Haenszel estimates, standardised incidence ratio… |
-| 2026-11-30 05:55:24 | [epistat-honestdid](https://crates.io/crates/epistat-honestdid) | 0.1.0 | 0 | HonestDiD sensitivity analysis of event studies (Rambachan and Roth) and the po… |
-| 2026-11-30 05:55:33 | [epistat-did](https://crates.io/crates/epistat-did) | 0.1.0 | 0 | Difference-in-differences: staggered ATT(g,t) with its aggregations, doubly rob… |
-| 2026-11-30 05:55:39 | [epistat-causal](https://crates.io/crates/epistat-causal) | 0.1.0 | 0 | Causal effect estimators for cohort data: augmented inverse probability weighti… |
-| 2026-11-30 06:03:03 | [epistat-mixed](https://crates.io/crates/epistat-mixed) | 0.1.0 | 0 | Linear and generalised linear mixed models with one grouping factor, fitted as… |
-| 2026-11-30 06:05:25 | [jiff-sleep](https://crates.io/crates/jiff-sleep) | 0.1.0 | 0 | Sleep to specified `jiff::Timestamp` in tokio |
-| 2026-11-30 06:10:49 | [solana-rpc-fallback](https://crates.io/crates/solana-rpc-fallback) | 0.1.0 | 0 | Lightweight async Solana RPC failover router with per-attempt timeouts, total d… |
-| 2026-11-30 06:12:29 | [epistat-semicontinuous](https://crates.io/crates/epistat-semicontinuous) | 0.1.0 | 0 | Two-part, Tweedie, log-normal and marginalised two-part models for semicontinuo… |
+| 2026-11-30 06:23:28 | [epistat-impute](https://crates.io/crates/epistat-impute) | 0.1.0 | 0 | Multiple imputation by chained equations with mice's normal, predictive mean ma… |
+| 2026-11-30 06:30:30 | [scopediff](https://crates.io/crates/scopediff) | 1.0.0 | 0 | Local-first verification of in-scope project file changes |
+| 2026-11-30 06:31:09 | [noiseextractor-core](https://crates.io/crates/noiseextractor-core) | 0.2.0 | 0 | Signal processing, filter model and background engine of noiseextractor |
+| 2026-11-30 06:34:06 | [tc_cfrg_curves](https://crates.io/crates/tc_cfrg_curves) | 0.1.0 | 0 | The CFRG curves after Bouncy Castle: X25519 and X448 key agreement and Ed25519… |
+| 2026-11-30 06:37:48 | [pumice-proto](https://crates.io/crates/pumice-proto) | 0.4.0 | 0 | Shared wire protocol and gRPC schema for the Pumice sandbox engine. |
+| 2026-11-30 06:37:51 | [pumice-cas](https://crates.io/crates/pumice-cas) | 0.4.0 | 0 | Host-side content-addressed workspace storage, zero-copy branching, incremental… |
+| 2026-11-30 06:37:54 | [pumice-disk](https://crates.io/crates/pumice-disk) | 0.4.0 | 0 | Host-side CoW persistent workspace disk tier for Pumice. |
+| 2026-11-30 06:37:59 | [pumice-proxy](https://crates.io/crates/pumice-proxy) | 0.4.0 | 0 | Host-side default-deny egress proxy and zero-trust secret placeholder injection… |
+| 2026-11-30 06:38:14 | [kernite-graph](https://crates.io/crates/kernite-graph) | 0.8.1 | 0 | Calls of kernels as a graph: each at a place, a CPU's threads or a GPU's queue,… |
+| 2026-11-30 06:38:34 | [kernite-graph-engine](https://crates.io/crates/kernite-graph-engine) | 0.8.1 | 0 | An engine of kernels: a graph of calls at places on a machine's NUMA nodes, a t… |
+| 2026-11-30 06:38:52 | [pumice-daemon](https://crates.io/crates/pumice-daemon) | 0.4.0 | 0 | Local microVM sandbox daemon (`pumiced`) for the Pumice engine. |
+| 2026-11-30 06:39:24 | [pumice-cli](https://crates.io/crates/pumice-cli) | 0.4.0 | 0 | Unified CLI and stdio MCP server for the Pumice sandbox engine. |
+| 2026-11-30 06:40:25 | [webmcp-protocol](https://crates.io/crates/webmcp-protocol) | 0.2.0 | 0 | Pure zero-I/O W3C WebMCP domain types, bridge wire messages, validation, and hu… |
+| 2026-11-30 06:40:44 | [webmcp-server](https://crates.io/crates/webmcp-server) | 0.2.0 | 0 | Localhost WebSocket <-> MCP (stdio + Streamable HTTP) server library and `webmc… |
+| 2026-11-30 06:45:33 | [krab-store](https://crates.io/crates/krab-store) | 0.1.0 | 0 | In-memory Kubernetes-style object store with revisions, watch log and redb pers… |
+| 2026-11-30 06:45:48 | [krab-runtime](https://crates.io/crates/krab-runtime) | 0.1.0 | 0 | Container runtime abstraction and Docker backend for krabkube |
+| 2026-11-30 06:45:52 | [reef-keys](https://crates.io/crates/reef-keys) | 0.0.0 | 0 | Reserved for the reef framework (reef-rs). Not yet published. |
+| 2026-11-30 06:45:59 | [krab-tls](https://crates.io/crates/krab-tls) | 0.1.0 | 0 | PKI, TLS, token and service account JWT helpers for krabkube |
+| 2026-11-30 06:46:11 | [krab-controllers](https://crates.io/crates/krab-controllers) | 0.1.0 | 0 | Scheduler, kubelet and controllers for krabkube |
+| 2026-11-30 06:46:35 | [krab-api](https://crates.io/crates/krab-api) | 0.1.0 | 0 | Kubernetes-compatible API server for krabkube |
+| 2026-11-30 06:48:31 | [eqty-faucet-protocol](https://crates.io/crates/eqty-faucet-protocol) | 0.1.0 | 0 | Versioned protocol for the headless EQTY faucet |
+| 2026-11-30 06:49:17 | [krabkube](https://crates.io/crates/krabkube) | 0.1.0 | 0 | Lightweight Kubernetes-compatible runtime for 1 GB machines (krab binary) |
+| 2026-11-30 06:50:38 | [eqty-faucet-pow](https://crates.io/crates/eqty-faucet-pow) | 0.1.0 | 0 | CPU-oriented HashWX proof-of-work for the EQTY faucet |
+| 2026-11-30 06:51:42 | [eqty-faucet-client](https://crates.io/crates/eqty-faucet-client) | 0.1.0 | 0 | Headless EQTY faucet client library |
+| 2026-11-30 06:52:47 | [eqty-faucet](https://crates.io/crates/eqty-faucet) | 0.1.0 | 0 | Headless CPU proof-of-work faucet client |
+| 2026-11-30 06:53:13 | [iranian-payment](https://crates.io/crates/iranian-payment) | 0.1.0 | 0 | Iranian payment gateways (Zarinpal, Zibal, Mellat, Saman, and experimental ones… |
+| 2026-11-30 06:54:00 | [geg-gastro-core](https://crates.io/crates/geg-gastro-core) | 0.0.0 | 0 | Client and domain model for the GEG Gastro school meal ordering portal (name re… |
+| 2026-11-30 06:54:02 | [geg-gastro-sim](https://crates.io/crates/geg-gastro-sim) | 0.0.0 | 0 | Fake GEG Gastro portal for tests (name reserved, first release follows) |
+| 2026-11-30 06:54:04 | [geg-gastro](https://crates.io/crates/geg-gastro) | 0.0.0 | 0 | CLI and MCP server for the GEG Gastro school meal ordering portal (name reserve… |
+| 2026-11-30 07:00:17 | [axum-autodoc-macros](https://crates.io/crates/axum-autodoc-macros) | 0.1.0 | 0 | Procedural macros for axum-autodoc |
+| 2026-11-30 07:00:19 | [axum-autodoc](https://crates.io/crates/axum-autodoc) | 0.1.0 | 0 | Elysia-style automatic OpenAPI for axum, inferred from handler signatures |
+| 2026-11-30 07:09:03 | [nsh-ghostty](https://crates.io/crates/nsh-ghostty) | 0.1.0 | 0 | Ghostty (libghostty-vt) native terminal engine and component for Native Shell (… |
+| 2026-11-30 07:12:13 | [hiteles](https://crates.io/crates/hiteles) | 0.1.0 | 0 | Authentication utilities for Rust |
+| 2026-11-30 07:14:32 | [papel](https://crates.io/crates/papel) | 0.1.0 | 0 | Papier En Ligne : sources LaTeX et Qmd en correspondance directe |
+| 2026-11-30 07:15:44 | [nlopt4r](https://crates.io/crates/nlopt4r) | 1.0.0 | 0 | Pure-Rust nonlinear optimization with local, global and constrained solvers |
+| 2026-11-30 07:15:45 | [hiteles-axum](https://crates.io/crates/hiteles-axum) | 0.1.0 | 0 | Axum bindings for Hiteles |
+| 2026-11-30 07:16:21 | [corgi-http-macros](https://crates.io/crates/corgi-http-macros) | 0.1.0 | 0 | Procedural derive macro for corgi-http endpoints. |
+| 2026-11-30 07:16:35 | [passkey-auth-mds](https://crates.io/crates/passkey-auth-mds) | 0.1.0 | 0 | FIDO Metadata Service (MDS3) BLOB verification and authenticator metadata looku… |
+| 2026-11-30 07:16:36 | [corgi-http](https://crates.io/crates/corgi-http) | 0.1.0 | 0 | Transport-agnostic HTTP contracts, body primitives, middleware, and endpoint de… |
+| 2026-11-30 07:17:14 | [kilo-tracker](https://crates.io/crates/kilo-tracker) | 0.2.1 | 0 | a native, lightweigh powerlifting progress tracking app built with Rust |
 
 ## Data source
 

@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T06:23:28.320205Z,epistat-impute,0.1.0,0,0,https://github.com/tkragholm/epistat,"Multiple imputation by chained equations with mice's normal, predictive mean matching, logistic and multinomial methods, passive variables and survival outcomes, with results that do not depend on th…"
+2026-11-30T06:30:30.50926Z,scopediff,1.0.0,0,0,https://github.com/Amaljithkaliyodath/scopediff,Local-first verification of in-scope project file changes
+2026-11-30T06:31:09.796234Z,noiseextractor-core,0.2.0,0,0,https://github.com/gunterkoenigsmann/noiseextractor,"Signal processing, filter model and background engine of noiseextractor"
+2026-11-30T06:34:06.614914Z,tc_cfrg_curves,0.1.0,0,0,https://github.com/TomiCheng/tc_ec,The CFRG curves after Bouncy Castle: X25519 and X448 key agreement and Ed25519 and Ed448 signatures.
+2026-11-30T06:37:48.124337Z,pumice-proto,0.4.0,0,0,https://github.com/dyxushuai/pumice,Shared wire protocol and gRPC schema for the Pumice sandbox engine.
+2026-11-30T06:37:51.569846Z,pumice-cas,0.4.0,0,0,https://github.com/dyxushuai/pumice,"Host-side content-addressed workspace storage, zero-copy branching, incremental delta sync, and safe merge-back for Pumice."
+2026-11-30T06:37:54.715674Z,pumice-disk,0.4.0,0,0,https://github.com/dyxushuai/pumice,Host-side CoW persistent workspace disk tier for Pumice.
+2026-11-30T06:37:59.624882Z,pumice-proxy,0.4.0,0,0,https://github.com/dyxushuai/pumice,Host-side default-deny egress proxy and zero-trust secret placeholder injection engine for Pumice.
+2026-11-30T06:38:14.80363Z,kernite-graph,0.8.1,0,0,https://github.com/fxeqxmulfx/kernite,"Calls of kernels as a graph: each at a place, a CPU's threads or a GPU's queue, waiting for the calls before it that it shares memory with, and for no other"
+2026-11-30T06:38:34.924609Z,kernite-graph-engine,0.8.1,0,0,https://github.com/fxeqxmulfx/kernite,"An engine of kernels: a graph of calls at places on a machine's NUMA nodes, a thread on each core, each with memory near it, and what its runs take"
+2026-11-30T06:38:52.850149Z,pumice-daemon,0.4.0,0,0,https://github.com/dyxushuai/pumice,Local microVM sandbox daemon (`pumiced`) for the Pumice engine.
+2026-11-30T06:39:24.548077Z,pumice-cli,0.4.0,0,0,https://github.com/dyxushuai/pumice,Unified CLI and stdio MCP server for the Pumice sandbox engine.
+2026-11-30T06:40:25.051557Z,webmcp-protocol,0.2.0,0,0,https://github.com/TheGreatAxios/webmcp,"Pure zero-I/O W3C WebMCP domain types, bridge wire messages, validation, and hub port traits (L1)"
+2026-11-30T06:40:44.342929Z,webmcp-server,0.2.0,0,0,https://github.com/TheGreatAxios/webmcp,Localhost WebSocket <-> MCP (stdio + Streamable HTTP) server library and `webmcp-bridge` CLI binary for W3C WebMCP
+2026-11-30T06:45:33.165289Z,krab-store,0.1.0,0,0,https://github.com/telotonet/krabkube,"In-memory Kubernetes-style object store with revisions, watch log and redb persistence"
+2026-11-30T06:45:48.360221Z,krab-runtime,0.1.0,0,0,https://github.com/telotonet/krabkube,Container runtime abstraction and Docker backend for krabkube
+2026-11-30T06:45:52.127044Z,reef-keys,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T06:45:59.718746Z,krab-tls,0.1.0,0,0,https://github.com/telotonet/krabkube,"PKI, TLS, token and service account JWT helpers for krabkube"
+2026-11-30T06:46:11.808087Z,krab-controllers,0.1.0,0,0,https://github.com/telotonet/krabkube,"Scheduler, kubelet and controllers for krabkube"
+2026-11-30T06:46:35.453193Z,krab-api,0.1.0,0,0,https://github.com/telotonet/krabkube,Kubernetes-compatible API server for krabkube
+2026-11-30T06:48:31.334794Z,eqty-faucet-protocol,0.1.0,0,0,https://github.com/eqty-dao/faucet,Versioned protocol for the headless EQTY faucet
+2026-11-30T06:49:17.553228Z,krabkube,0.1.0,0,0,https://github.com/telotonet/krabkube,Lightweight Kubernetes-compatible runtime for 1 GB machines (krab binary)
+2026-11-30T06:50:38.350083Z,eqty-faucet-pow,0.1.0,0,0,https://github.com/eqty-dao/faucet,CPU-oriented HashWX proof-of-work for the EQTY faucet
+2026-11-30T06:51:42.441066Z,eqty-faucet-client,0.1.0,0,0,https://github.com/eqty-dao/faucet,Headless EQTY faucet client library
+2026-11-30T06:52:47.946885Z,eqty-faucet,0.1.0,0,0,https://github.com/eqty-dao/faucet,Headless CPU proof-of-work faucet client
+2026-11-30T06:53:13.05859Z,iranian-payment,0.1.0,0,0,https://github.com/mortexafarhadi/iranian-payment,"Iranian payment gateways (Zarinpal, Zibal, Mellat, Saman, and experimental ones) — a stateless async core and an optional payment-record layer; the Rust twin of django-iranian-payment"
+2026-11-30T06:54:00.172967Z,geg-gastro-core,0.0.0,0,0,https://github.com/udondan/geg-gastro,"Client and domain model for the GEG Gastro school meal ordering portal (name reserved, first release follows)"
+2026-11-30T06:54:02.282007Z,geg-gastro-sim,0.0.0,0,0,https://github.com/udondan/geg-gastro,"Fake GEG Gastro portal for tests (name reserved, first release follows)"
+2026-11-30T06:54:04.669646Z,geg-gastro,0.0.0,0,0,https://github.com/udondan/geg-gastro,"CLI and MCP server for the GEG Gastro school meal ordering portal (name reserved, first release follows)"
+2026-11-30T07:00:17.356098Z,axum-autodoc-macros,0.1.0,0,0,https://github.com/HamCache/axum-autodoc,Procedural macros for axum-autodoc
+2026-11-30T07:00:19.161753Z,axum-autodoc,0.1.0,0,0,https://github.com/HamCache/axum-autodoc,"Elysia-style automatic OpenAPI for axum, inferred from handler signatures"
+2026-11-30T07:09:03.972918Z,nsh-ghostty,0.1.0,0,0,https://github.com/richerfu/nsh-ghostty,Ghostty (libghostty-vt) native terminal engine and component for Native Shell (NSH)
+2026-11-30T07:12:13.448441Z,hiteles,0.1.0,0,0,https://github.com/whizzes/hiteles,Authentication utilities for Rust
+2026-11-30T07:14:32.976124Z,papel,0.1.0,0,0,https://github.com/gasilber/papel,Papier En Ligne : sources LaTeX et Qmd en correspondance directe
+2026-11-30T07:15:44.390007Z,nlopt4r,1.0.0,0,0,https://github.com/qchen-fdii-cardc/nlopt4r,"Pure-Rust nonlinear optimization with local, global and constrained solvers"
+2026-11-30T07:15:45.195359Z,hiteles-axum,0.1.0,0,0,https://github.com/whizzes/hiteles,Axum bindings for Hiteles
+2026-11-30T07:16:21.460147Z,corgi-http-macros,0.1.0,0,0,https://github.com/corgi-media/corgi-http,Procedural derive macro for corgi-http endpoints.
+2026-11-30T07:16:35.208801Z,passkey-auth-mds,0.1.0,0,0,https://github.com/marirs/passkey-auth-rs,FIDO Metadata Service (MDS3) BLOB verification and authenticator metadata lookup in pure Rust (no openssl).
+2026-11-30T07:16:36.593738Z,corgi-http,0.1.0,0,0,https://github.com/corgi-media/corgi-http,"Transport-agnostic HTTP contracts, body primitives, middleware, and endpoint derive."
+2026-11-30T07:17:14.722626Z,kilo-tracker,0.2.1,0,0,https://github.com/alidgrmc/kilo-tracker,"a native, lightweigh powerlifting progress tracking app built with Rust"
