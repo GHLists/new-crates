@@ -1,0 +1,30 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T05:19:53.48937Z,rge-cli,0.11.0,0,0,https://github.com/jefersondaniel/retro-game-engine,"Builds and packages rge-engine games: `cargo rge web` exports a browser build, `cargo rge apk` an Android APK, `cargo rge ios` an iOS app, `cargo rge asset-index` lists content."
+2026-11-30T05:21:43.529339Z,vrchat-output-log,0.1.0,0,0,https://github.com/Map1en/VRCX-0,"Recognizes events in VRChat output_log files: instances, players, avatars, video players, moderation and more"
+2026-11-30T05:27:58.303542Z,tr-sayi,0.1.0,0,0,,Türkçe para ve sayı biçimlerini sessiz hata vermeden çözen kütüphane / Safe parser for Turkish number and currency formats without silent errors
+2026-11-30T05:30:13.465953Z,talaan-migrate,0.4.0,0,0,https://github.com/talaan-dev/talaan-migrate,"Move a directory into Talaan (or out of it): LDIF or LDAP, with presets for OpenLDAP, 389-DS, FreeIPA and Active Directory"
+2026-11-30T05:30:14.053926Z,reef-server,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-11-30T05:34:34.905851Z,ferrocad_python_payload,0.1.5,0,0,https://github.com/ferrocad/ferrocad,The Python facade and startup document the wasm-Python shell embeds
+2026-11-30T05:37:02.073962Z,ferrocad_shell_pywasm,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's wasm-Python scripting surface: ScriptHost over RustPython
+2026-11-30T05:38:12.237085Z,ferrocad_shell_rust,0.1.5,0,0,https://github.com/ferrocad/ferrocad,FerroCAD's Part-backed document half: the kernel-free document backend with the OCCT engine plugged in
+2026-11-30T05:49:01.209932Z,tc_gost3410,0.1.0,0,0,https://github.com/TomiCheng/tc_signer,"GOST R 34.10-94: parameters, keys, group and key pair generation and the signer, after Bouncy Castle."
+2026-11-30T05:49:08.324467Z,tc_dstu4145,0.1.0,0,0,https://github.com/TomiCheng/tc_signer,"DSTU 4145-2002 signatures over elliptic curves on binary fields, after Bouncy Castle."
+2026-11-30T05:51:10.468382Z,ferrocad_shell_python,0.1.5,0,0,https://github.com/ferrocad/ferrocad,"FerroCAD's native shell assembly: embeds CPython, implements the shell's AppBackend and exports the native entry points"
+2026-11-30T05:51:56.198742Z,akaa,0.0.1,0,0,https://github.com/Procaseycash/akaa,"akaa — Application Keeper And Allocator: native app orchestration & isolation engine (Linux, macOS, Windows). Name reserved; under active design."
+2026-11-30T05:52:01.638994Z,akaa-cli,0.0.1,0,0,https://github.com/Procaseycash/akaa,akaa command-line interface and daemon (binary: akaa). Name reserved; under active design.
+2026-11-30T05:52:06.825694Z,akaa-sdk,0.0.1,0,0,https://github.com/Procaseycash/akaa,Rust SDK for the akaa /v1 API. Name reserved; under active design.
+2026-11-30T05:52:12.081418Z,akaa-core,0.0.1,0,0,https://github.com/Procaseycash/akaa,Core domain types for akaa. Name reserved; under active design.
+2026-11-30T05:52:30.201883Z,axe-core,0.6.0,0,0,https://github.com/popodidi/axe,"axe's core: task, bot, service, routine, doc, blob and form primitives, their storage and actions, and the runtime resolver"
+2026-11-30T05:52:32.903533Z,axe-node,0.6.0,0,0,https://github.com/popodidi/axe,"axe's node: claims tasks and bot wakes from the server, builds run workspaces and drives the agent harnesses"
+2026-11-30T05:52:34.147827Z,axe-telegram,0.6.0,0,0,https://github.com/popodidi/axe,axe's Telegram gateway for bots: an adapter over axe-core's actions (core::Axe)
+2026-11-30T05:52:36.342835Z,axe-server,0.6.0,0,0,https://github.com/popodidi/axe,"axe's HTTP server: the API, the dashboard and the node protocol over axe-core, and the host of the Telegram gateway"
+2026-11-30T05:53:23.281594Z,atune_core,0.2.0,0,0,https://github.com/AndrejOrsula/atune,"Core model, traits and reference implementations for the atune hyperparameter optimization framework"
+2026-11-30T05:54:02.034627Z,epistat-core,0.1.0,0,0,https://github.com/tkragholm/epistat,"The types every epistat crate shares: confidence levels, intervals, estimates, covariances, codes for labels, the person-period key, civil dates, input checks and error kinds"
+2026-11-30T05:54:27.889399Z,epistat-epi,0.1.0,0,0,https://github.com/tkragholm/epistat,"Rates, standardised and Mantel-Haenszel estimates, standardised incidence ratios, the Kitagawa decomposition, E-values, quantitative bias analysis, Rosenbaum bounds and balance statistics, checked ag…"
+2026-11-30T05:55:24.210588Z,epistat-honestdid,0.1.0,0,0,https://github.com/tkragholm/epistat,HonestDiD sensitivity analysis of event studies (Rambachan and Roth) and the power of the pre-trends test with the bias after passing it (Roth)
+2026-11-30T05:55:33.349913Z,epistat-did,0.1.0,0,0,https://github.com/tkragholm/epistat,"Difference-in-differences: staggered ATT(g,t) with its aggregations, doubly robust two-period estimators, triple differences and continuous treatments, with influence-function inference"
+2026-11-30T05:55:39.154096Z,epistat-causal,0.1.0,0,0,https://github.com/tkragholm/epistat,"Causal effect estimators for cohort data: augmented inverse probability weighting, targeted maximum likelihood estimation, entropy balancing and CBPS, and the parametric g-formula, with variances tha…"
+2026-11-30T06:03:03.714797Z,epistat-mixed,0.1.0,0,0,https://github.com/tkragholm/epistat,"Linear and generalised linear mixed models with one grouping factor, fitted as lme4 fits them, in time linear in rows and groups and with results that do not depend on the number of threads"
+2026-11-30T06:05:25.214314Z,jiff-sleep,0.1.0,0,0,https://github.com/loiiusi/jiff-sleep,Sleep to specified `jiff::Timestamp` in tokio
+2026-11-30T06:10:49.349419Z,solana-rpc-fallback,0.1.0,0,0,https://github.com/0mar622/solana-rpc-fallback,"Lightweight async Solana RPC failover router with per-attempt timeouts, total deadlines, and node cooldowns."
+2026-11-30T06:12:29.926729Z,epistat-semicontinuous,0.1.0,0,0,https://github.com/tkragholm/epistat,"Two-part, Tweedie, log-normal and marginalised two-part models for semicontinuous outcomes such as costs, with results that do not depend on the number of threads"
