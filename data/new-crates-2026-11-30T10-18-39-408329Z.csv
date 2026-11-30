@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T09:23:05.984268Z,alz-adapter,0.1.0,0,0,https://github.com/gautamr/agent-layerz,"The adapter contract of agent-layerz: the model, the descriptor and the output an adapter returns. Internal to alz: not a stable API"
+2026-11-30T09:23:09.799515Z,alz-target-claude,0.1.0,0,0,https://github.com/gautamr/agent-layerz,"The Claude adapter of agent-layerz: the neutral model in, Claude Code's files out. Internal to alz: not a stable API"
+2026-11-30T09:23:15.342911Z,alz-core,0.1.0,0,0,https://github.com/gautamr/agent-layerz,"The pure domain of agent-layerz: no file system, process or environment access. Internal to alz: not a stable API"
+2026-11-30T09:23:19.105655Z,alz-io,0.1.0,0,0,https://github.com/gautamr/agent-layerz,"Every effect of agent-layerz, behind capability types. Internal to alz: not a stable API"
+2026-11-30T09:23:23.301936Z,alz,0.2.0,0,0,https://github.com/gautamr/agent-layerz,Compose layered coding-agent configuration into repositories
+2026-11-30T09:24:55.382113Z,rupa-migrate,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,"Explicit migration catalogs, history and execution for RUPA"
+2026-11-30T09:25:13.305836Z,rupa-driver-mysql,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,Synchronous RUPA executor on the mysql crate (MySQL 8.0+)
+2026-11-30T09:25:23.806084Z,rupa-driver-tokio-postgres,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,Async RUPA executor on tokio-postgres
+2026-11-30T09:25:30.54505Z,rupa-driver-postgres,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,Synchronous RUPA executor on the postgres crate
+2026-11-30T09:25:39.553717Z,rupa-driver-rusqlite,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,Synchronous RUPA executor on rusqlite (SQLite 3.38+)
+2026-11-30T09:36:39.718366Z,rupa-driver-sqlx,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,"Async RUPA executors on sqlx: Postgres, MySQL and SQLite"
+2026-11-30T09:37:39.012591Z,blocks,0.0.0,0,0,https://github.com/jirathip-dev/blocks,placeholder
+2026-11-30T09:37:42.321927Z,blocks-cli,0.0.0,0,0,https://github.com/jirathip-dev/blocks,placeholder
+2026-11-30T09:40:47.811451Z,mergeseal,0.1.0,0,0,https://github.com/mergeseal/mergeseal,Offline verifier for MergeSeal v1.1 tokens and the compact Ed25519 seal.
+2026-11-30T09:41:29.542059Z,mergeseal-wasm,0.1.0,0,0,https://github.com/mergeseal/mergeseal,WASM compact Ed25519 verifier with the same status word as mergeseal.
+2026-11-30T09:42:25.933566Z,ddf,1.0.5,0,0,https://github.com/cumulus13/ddf,"DDF - Enhanced Docker Compose tools: inspect, lint, edit and manage compose files from the terminal."
+2026-11-30T09:46:39.428577Z,rupa-macros,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,Derive and attribute macros for RUPA
+2026-11-30T09:47:47.611551Z,ic-db-explorer,0.1.1,0,0,https://github.com/dragginzgame/ic-db,Read-only browser explorer for local IC DB fixtures
+2026-11-30T09:56:39.637512Z,rupa-dsl-std,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,"Built-in dialect-aware DSL functions for RUPA (ilike, JSON operators, ..)"
+2026-11-30T09:57:33.607567Z,osk-data,0.1.1,0,0,https://github.com/jjtc/ki-osk-lang-content,"The ki-osk language-data format: the KIOS asset codec, the serialized dictionary and n-gram types, and the language-pack manifest."
+2026-11-30T09:57:58.896213Z,elevenlabs-rust-sdk,1.0.0,0,0,https://github.com/elevenlabs/elevenlabs-rust,The official Rust SDK for ElevenLabs.
+2026-11-30T09:58:59.844615Z,hookrys-plan,0.1.0,0,0,https://github.com/mztikk/hookrys,Platform-independent inline-hook planning and x86/x64 relocation
+2026-11-30T09:59:15.767474Z,hookrys,0.1.0,0,0,https://github.com/mztikk/hookrys,Inline detours and code patches for Windows and Linux
+2026-11-30T09:59:18.054517Z,blazy,0.2.1,0,0,https://github.com/Yash-K-Jagani/blazy,"Unified, AI-safe meta-package manager for 22 OS and language package managers"
+2026-11-30T10:01:04.068772Z,codeint-model,0.10.2,0,0,https://github.com/avidianity/codeint,Language-neutral Code model and Plugin traits for codeint
+2026-11-30T10:01:10.096603Z,codeint-plugin-sdk,0.10.2,0,0,https://github.com/avidianity/codeint,Safe Rust SDK for authoring sandboxed WebAssembly Language and Metric plugins for codeint
+2026-11-30T10:01:23.388451Z,codeint-config,0.10.2,0,0,https://github.com/avidianity/codeint,Configuration and CLI argument parsing for codeint
+2026-11-30T10:01:33.326503Z,codeint-git,0.10.2,0,0,https://github.com/avidianity/codeint,"Git repository inspection, history, and caching for codeint"
+2026-11-30T10:01:39.242807Z,codeint-lang-dart,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Dart Language plugin for codeint
+2026-11-30T10:02:59.115157Z,deepl-rust,1.0.0,0,0,https://github.com/DeepL/deepl-rust,"Idiomatic, async-first Rust client for the DeepL API"
+2026-11-30T10:04:49.290159Z,uast-core,0.1.0,0,0,https://github.com/rexlunae/uast,"Shared types of the uast workspace: the lossless spine tree, node types and dialects, language identity, encodings, units and geometry"
+2026-11-30T10:05:40.918439Z,uast-build,0.1.0,0,0,https://github.com/rexlunae/uast,"What a build builds, whatever build system describes it: targets, their sources, defines, include directories, dependencies and the actions that generate files"
+2026-11-30T10:06:12.77962Z,uast-javascript,0.1.0,0,0,https://github.com/rexlunae/uast,"JavaScript and JSX parsed with swc into swc's module AST, for the uast workspace"
+2026-11-30T10:06:42.290576Z,rupa,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,"Rust Unified Persistence API: explicit, attribute-driven repositories over any SQL database"
+2026-11-30T10:06:44.567418Z,uast-typescript,0.1.0,0,0,https://github.com/rexlunae/uast,"TypeScript and TSX parsed with swc into swc's module AST, for the uast workspace"
+2026-11-30T10:07:20.816772Z,uast-disk,0.1.0,0,0,https://github.com/rexlunae/uast,"Partition tables (GPT, MBR), filesystems (ISO 9660, squashfs, ext2/3/4, FAT) and virtual disk images (qcow2, VHD, VHDX, VDI, VMDK) as UAST trees"
+2026-11-30T10:09:37.903817Z,uast-gguf,0.1.0,0,0,https://github.com/rexlunae/uast,"GGUF model checkpoints read from a stream into a uast tree of a header, typed metadata and tensor descriptors, without the payload"
+2026-11-30T10:11:16.400857Z,codeint-lang-go,0.10.2,0,0,https://github.com/avidianity/codeint,Built-in Go Language plugin for codeint
+2026-11-30T10:13:45.612569Z,cc-remote-clip,0.2.2,0,0,https://github.com/Reid00/cc-remote-clip,Paste Mac clipboard images into Claude Code over ordinary interactive SSH
+2026-11-30T10:14:29.825671Z,vix-ai-agents,3.1.0,0,0,https://github.com/vixide/vix,Native coding agent conversations for Vix
+2026-11-30T10:16:40.598888Z,rupa-build,0.1.0-pre.1,0,0,https://github.com/upwell-rs/rupa,Build-script helpers that generate RUPA code from project layouts
