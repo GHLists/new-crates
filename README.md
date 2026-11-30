@@ -8,51 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 21:19 UTC
+## Latest list — 2026-11-30 22:19 UTC
 
-New crates published between 2026-11-30 20:21 UTC and 2026-11-30 21:19 UTC.
+New crates published between 2026-11-30 21:19 UTC and 2026-11-30 22:19 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T21-19-06-7513Z.csv)
+[Full CSV](data/new-crates-2026-11-30T22-19-02-554246Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 20:21:16 | [zero-rs-server](https://crates.io/crates/zero-rs-server) | 0.2.0 | 0 | zero-rs: server mode: edge threads, listeners and protocol wiring over the embe… |
-| 2026-11-30 20:21:25 | [atm-external-channels](https://crates.io/crates/atm-external-channels) | 0.7.0 | 0 | Offline external note admission and reply policy for ATM |
-| 2026-11-30 20:23:25 | [cryptz-xwing](https://crates.io/crates/cryptz-xwing) | 0.1.0 | 0 | X-Wing hybrid KEM for cryptz |
-| 2026-11-30 20:25:38 | [h4_alloc](https://crates.io/crates/h4_alloc) | 0.1.0 | 0 | Simple Bump Alloactor implementation |
-| 2026-11-30 20:28:01 | [designopt-bridge](https://crates.io/crates/designopt-bridge) | 0.1.0 | 0 | Safe typed operation bridge for the DesignOptRs bindings |
-| 2026-11-30 20:28:38 | [hallpass](https://crates.io/crates/hallpass) | 0.2.0 | 0 | Keeps authorized network tests inside what the owner approved: a written pass,… |
-| 2026-11-30 20:29:24 | [veks-cluster](https://crates.io/crates/veks-cluster) | 5.0.0 | 0 | K-means codebook trainers for vectordata and veks: e-means (mini-batch EMA with… |
-| 2026-11-30 20:31:14 | [hio_exec](https://crates.io/crates/hio_exec) | 0.1.1 | 0 | Single-core thread-per-core async scheduler kernel for hio |
-| 2026-11-30 20:31:20 | [hio_chan](https://crates.io/crates/hio_chan) | 0.1.2 | 0 | Hybrid blocking and async lock-free channels with zero-heap wait queues and hio… |
-| 2026-11-30 20:33:25 | [framecrypt](https://crates.io/crates/framecrypt) | 0.1.0 | 0 | Framed streaming encryption with AES-256-GCM |
-| 2026-11-30 20:35:23 | [hio_fs](https://crates.io/crates/hio_fs) | 0.1.1 | 0 | Asynchronous file-system layer for hio: driver-bound open options, positional t… |
-| 2026-11-30 20:35:49 | [hio_mesh](https://crates.io/crates/hio_mesh) | 0.1.1 | 0 | Cross-core mesh for hio: lazily allocated SPSC matrix, segmented MPSC inbox, th… |
-| 2026-11-30 20:35:56 | [spatie-image](https://crates.io/crates/spatie-image) | 1.0.0 | 0 | Manipulate images with an expressive API |
-| 2026-11-30 20:42:36 | [h4_json](https://crates.io/crates/h4_json) | 0.1.0 | 0 | Simple JSON parsing library |
-| 2026-11-30 20:43:25 | [cryptz-sivmac](https://crates.io/crates/cryptz-sivmac) | 0.1.0 | 0 | SIV-based MAC implementation for cryptz |
-| 2026-11-30 20:45:50 | [hio_mock](https://crates.io/crates/hio_mock) | 0.1.1 | 0 | Deterministic in-memory chaos mock backend for hio |
-| 2026-11-30 20:48:52 | [repoza-cli](https://crates.io/crates/repoza-cli) | 1.0.0 | 0 | CLI tool for Repoza |
-| 2026-11-30 20:49:44 | [telco-core](https://crates.io/crates/telco-core) | 0.1.0 | 0 | Pure, deterministic telecom rating and contract dates for Germany: tested TOML… |
-| 2026-11-30 20:49:51 | [telco-events](https://crates.io/crates/telco-events) | 0.1.0 | 0 | The CloudEvents contract of telco: one typed payload per de.telco.* event type,… |
-| 2026-11-30 20:50:06 | [telco-render](https://crates.io/crates/telco-render) | 0.1.0 | 0 | Renders telco bills and letters as accessible HTML, PDF/UA-1 and PDF/A-3b via T… |
-| 2026-11-30 20:53:26 | [cryptz-mackeystates](https://crates.io/crates/cryptz-mackeystates) | 0.1.0 | 0 | Key state management for cryptz MAC |
-| 2026-11-30 20:55:49 | [hio_net](https://crates.io/crates/hio_net) | 0.1.1 | 0 | Network socket base for hio: zero-allocation socket address parsing, core-local… |
-| 2026-11-30 21:01:08 | [spd-lib](https://crates.io/crates/spd-lib) | 0.1.0 | 0 | SPD (Secure Packaged Data): post-quantum-hardened encrypted data format, wire-c… |
-| 2026-11-30 21:01:46 | [samael-mdext](https://crates.io/crates/samael-mdext) | 0.1.0 | 0 | samael with unreleased fixes for SAML metadata extensions and XML escaping |
-| 2026-11-30 21:03:26 | [cryptz-aeadkeystates](https://crates.io/crates/cryptz-aeadkeystates) | 0.1.0 | 0 | Key state management for cryptz AEAD |
-| 2026-11-30 21:04:25 | [utility-pki](https://crates.io/crates/utility-pki) | 0.1.0 | 0 | TLS and certificate profiles of the German energy sector (BDEW AS4, BSI TR-0311… |
-| 2026-11-30 21:05:48 | [hio_posix](https://crates.io/crates/hio_posix) | 0.1.1 | 0 | Shared POSIX base for the hio Linux and macOS backends: error helpers, auxiliar… |
-| 2026-11-30 21:07:26 | [emob-verify](https://crates.io/crates/emob-verify) | 0.9.1 | 0 | The check a driver runs on a signed meter value: one OCMF record, one key, one… |
-| 2026-11-30 21:07:38 | [emob](https://crates.io/crates/emob) | 0.9.1 | 0 | Check a charging session's signed meter values offline: the S.A.F.E. transparen… |
-| 2026-11-30 21:08:12 | [ds5-native](https://crates.io/crates/ds5-native) | 0.1.0 | 0 | Native Sony DualSense support: HD haptics, adaptive triggers, motion, touch, li… |
-| 2026-11-30 21:12:56 | [fireweed-dsl](https://crates.io/crates/fireweed-dsl) | 0.33.0 | 0 | Fireweed's data-plane DSL (API-008): schema and program documents, and the chec… |
-| 2026-11-30 21:12:58 | [fireweed-dsl-postgres](https://crates.io/crates/fireweed-dsl-postgres) | 0.33.0 | 0 | PostgreSQL executor for Fireweed's data-plane DSL (API-008): DDL from schemas a… |
-| 2026-11-30 21:13:00 | [fireweed-umf](https://crates.io/crates/fireweed-umf) | 0.33.0 | 0 | Fireweed space schemas as UMF core 0.10 documents: the fireweed.space extension… |
-| 2026-11-30 21:13:26 | [cryptz-maccrypto](https://crates.io/crates/cryptz-maccrypto) | 0.1.0 | 0 | MAC API for cryptz |
-| 2026-11-30 21:15:48 | [hio_fsblock](https://crates.io/crates/hio_fsblock) | 0.1.1 | 0 | Shared Unix blocking file worker pool and FsDriver/FsExtDriver engine for readi… |
-| 2026-11-30 21:17:55 | [nextgenrs](https://crates.io/crates/nextgenrs) | 0.1.0 | 0 | A simple and powerful Discord bot framework for Rust |
-| 2026-11-30 21:18:24 | [gwa-events](https://crates.io/crates/gwa-events) | 0.6.0 | 0 | CloudEvents catalogue of the imsys GWA desk: type names, closed schema URIs and… |
+| 2026-11-30 21:19:42 | [smgw-sec](https://crates.io/crates/smgw-sec) | 0.6.0 | 0 | Cryptographic provider interfaces and OpenSSL identities for smart meter gatewa… |
+| 2026-11-30 21:19:48 | [rydshift](https://crates.io/crates/rydshift) | 0.2.0 | 0 | The platforms, for Rust that rydshift translates: the web's API, generated from… |
+| 2026-11-30 21:19:49 | [rydshift_island](https://crates.io/crates/rydshift_island) | 0.2.0 | 0 | What a crate with islands stands on; its source is injected into that crate |
+| 2026-11-30 21:19:50 | [rydshift_ir](https://crates.io/crates/rydshift_ir) | 0.2.0 | 0 | The Rydshift IR, the contract a back end implements, and island selection |
+| 2026-11-30 21:19:52 | [cargo_rydshift](https://crates.io/crates/cargo_rydshift) | 0.2.0 | 0 | `cargo rydshift`: installs and runs the Rydshift driver from a stable toolchain |
+| 2026-11-30 21:19:54 | [rydshift_csharp](https://crates.io/crates/rydshift_csharp) | 0.2.0 | 0 | The C# back end of Rydshift, a stub that generates nothing yet |
+| 2026-11-30 21:20:34 | [ninja-shader](https://crates.io/crates/ninja-shader) | 1.1.1 | 0 | GPU-accelerated video shader processing pipeline and live creative studio |
+| 2026-11-30 21:20:40 | [jotjam](https://crates.io/crates/jotjam) | 0.0.1 | 0 | A knowledge library your AI agents can read, cite and grow: plain markdown in g… |
+| 2026-11-30 21:23:26 | [cryptz-aeadcrypto](https://crates.io/crates/cryptz-aeadcrypto) | 0.1.0 | 0 | AEAD encryption API for cryptz |
+| 2026-11-30 21:25:19 | [embedded-fourier-fixed](https://crates.io/crates/embedded-fourier-fixed) | 0.1.0 | 0 | FFT, IFFT, windows, Goertzel and spectrum tools in Q16.16 fixed-point for no_st… |
+| 2026-11-30 21:25:48 | [hio_linux_sys](https://crates.io/crates/hio_linux_sys) | 0.1.1 | 0 | Linux-only OS primitives shared by hio_uring and hio_epoll: topology, kTLS, sig… |
+| 2026-11-30 21:27:25 | [mesh-chat-p2p](https://crates.io/crates/mesh-chat-p2p) | 0.1.0 | 0 | Serverless peer-to-peer transport abstraction (Stage 1 LAN/mDNS and BLE framing… |
+| 2026-11-30 21:27:49 | [rydshift_driver](https://crates.io/crates/rydshift_driver) | 0.2.0 | 0 | The Rydshift driver: rustc, resolving each crate to the Rydshift IR |
+| 2026-11-30 21:29:42 | [smgw-core](https://crates.io/crates/smgw-core) | 0.6.0 | 0 | Allocation-free smart meter gateway metering engines and wake-up datagram parser |
+| 2026-11-30 21:31:29 | [video-solver](https://crates.io/crates/video-solver) | 1.0.2 | 0 | Generative algorithmic puzzle and video synthesis engine in Rust |
+| 2026-11-30 21:33:26 | [cryptz-hpke](https://crates.io/crates/cryptz-hpke) | 0.1.0 | 0 | Hybrid Public Key Encryption (HPKE) for cryptz |
+| 2026-11-30 21:35:39 | [mm-lib](https://crates.io/crates/mm-lib) | 0.1.0 | 0 | lib for my PM tools |
+| 2026-11-30 21:35:49 | [hio_reactor](https://crates.io/crates/hio_reactor) | 0.1.1 | 0 | Shared Unix readiness engine for hio: socket handles, generation-checked readin… |
+| 2026-11-30 21:38:01 | [redup-bootstrap-mq](https://crates.io/crates/redup-bootstrap-mq) | 0.3.0 | 0 | RabbitMQ как зависимость службы: топология, публикация и потребление. |
+| 2026-11-30 21:39:42 | [mme](https://crates.io/crates/mme) | 0.6.0 | 0 | Fixed-capacity electricity meter model for deterministic mME simulations |
+| 2026-11-30 21:41:53 | [rydshift_kotlin](https://crates.io/crates/rydshift_kotlin) | 0.2.0 | 0 | The Kotlin back end of Rydshift, a stub that generates nothing yet |
+| 2026-11-30 21:43:26 | [cryptz-maccryptofactory](https://crates.io/crates/cryptz-maccryptofactory) | 0.1.0 | 0 | Factory for creating cryptz MAC instances |
+| 2026-11-30 21:44:26 | [rydshift_swift](https://crates.io/crates/rydshift_swift) | 0.2.0 | 0 | The Swift back end of Rydshift |
+| 2026-11-30 21:45:49 | [hio_epoll](https://crates.io/crates/hio_epoll) | 0.1.1 | 0 | Linux epoll backend for hio: readiness-driven TCP/UDP/UDS, async file pool, sig… |
+| 2026-11-30 21:47:15 | [whp-pdo](https://crates.io/crates/whp-pdo) | 0.0.2 | 0 | PHP's PDO for whp, on sqlx: a plugin compiled into a host, so a page written fo… |
+| 2026-11-30 21:48:31 | [microyolo](https://crates.io/crates/microyolo) | 0.1.0 | 0 | YOLO-style bounding box decoding, scoring and NMS for microcontrollers: no_std,… |
+| 2026-11-30 21:49:43 | [smgw-lmn](https://crates.io/crates/smgw-lmn) | 0.6.0 | 0 | Allocation-free DLMS/COSEM, SML and OMS meter acquisition for smart meter gatew… |
+| 2026-11-30 21:51:39 | [composable-http-server](https://crates.io/crates/composable-http-server) | 0.5.0 | 0 | HTTP Server for Composable Runtime |
+| 2026-11-30 21:52:02 | [composable-opentelemetry](https://crates.io/crates/composable-opentelemetry) | 0.5.0 | 0 | OpenTelemetry for Composable Runtime |
+| 2026-11-30 21:53:25 | [cryptz-aeadcryptofactory](https://crates.io/crates/cryptz-aeadcryptofactory) | 0.1.0 | 0 | Factory for creating cryptz AEAD instances |
+| 2026-11-30 21:54:05 | [dbos-enterprise](https://crates.io/crates/dbos-enterprise) | 0.0.0 | 0 | Reserved for DBOS Transact Enterprise for Rust. Not yet released. |
+| 2026-11-30 21:54:31 | [rydshift_typescript](https://crates.io/crates/rydshift_typescript) | 0.2.0 | 0 | The TypeScript back end of Rydshift |
+| 2026-11-30 21:55:48 | [hio_mac](https://crates.io/crates/hio_mac) | 0.1.1 | 0 | macOS kqueue backend for hio: core-pinned QoS driver, EVFILT_USER wake, TCP con… |
+| 2026-11-30 21:58:37 | [smash-shell](https://crates.io/crates/smash-shell) | 0.1.0 | 0 | An opinionated shell with a focus on simplicity and performance |
+| 2026-11-30 21:59:43 | [gwa-core](https://crates.io/crates/gwa-core) | 0.6.0 | 0 | Commissioned gateway read operations for smart meter gateway administration |
+| 2026-11-30 22:02:51 | [tabslib](https://crates.io/crates/tabslib) | 0.3.0 | 0 | A general-purpose tablature and music-generation library with an immutable docu… |
+| 2026-11-30 22:03:26 | [framecrypt-resolver-hpke](https://crates.io/crates/framecrypt-resolver-hpke) | 0.1.0 | 0 | X-Wing HPKE key wrapping for framecrypt |
+| 2026-11-30 22:05:49 | [hio_signal](https://crates.io/crates/hio_signal) | 0.1.1 | 0 | Platform-neutral signal streams, one-shot waits, reload and shutdown control fl… |
+| 2026-11-30 22:07:39 | [lavitate](https://crates.io/crates/lavitate) | 0.1.0 | 0 | Linux side of Lavitate: use an Android phone's microphone as a low-latency, end… |
+| 2026-11-30 22:07:43 | [mythn](https://crates.io/crates/mythn) | 0.1.0 | 0 | A CLI utility for exploring mythological names |
+| 2026-11-30 22:11:08 | [calha](https://crates.io/crates/calha) | 0.1.4 | 0 | Calha (gutter/channel) -- drives the restart-required half of a config hot-swap… |
+| 2026-11-30 22:11:55 | [fieldlink-core](https://crates.io/crates/fieldlink-core) | 0.1.0 | 0 | Field service core: a tested TOML catalogue of job types and pure, deterministi… |
+| 2026-11-30 22:13:27 | [spindlecrypt](https://crates.io/crates/spindlecrypt) | 0.1.0 | 0 | File encryption CLI with pluggable key wrapping and framecrypt streaming encryp… |
+| 2026-11-30 22:15:46 | [masume](https://crates.io/crates/masume) | 0.1.3 | 0 | Masume (升目) — the ruled squares of a page; a terminal substrate emitted from a… |
+| 2026-11-30 22:15:49 | [hio_sync](https://crates.io/crates/hio_sync) | 0.1.1 | 0 | Single-core zero-allocation async synchronization primitives for hio |
+| 2026-11-30 22:16:40 | [timid](https://crates.io/crates/timid) | 0.1.0 | 0 | A super-simple markdown editor for longform writing |
+| 2026-11-30 22:18:36 | [wgpu-pwsh](https://crates.io/crates/wgpu-pwsh) | 0.1.0 | 0 | GPU compute, offscreen rendering and shader tools for PowerShell, with wgpu com… |
+| 2026-11-30 22:18:40 | [zukai-model](https://crates.io/crates/zukai-model) | 0.0.2 | 0 | zukai — typed diagram domain (pure primitives). |
+| 2026-11-30 22:18:42 | [zukai-render](https://crates.io/crates/zukai-render) | 0.0.2 | 0 | zukai — render morphisms (diagram → leaf artifact). |
+| 2026-11-30 22:18:44 | [zukai-cli](https://crates.io/crates/zukai-cli) | 0.0.2 | 0 | zukai — clap CLI (`zukai render --target …`). |
+| 2026-11-30 22:18:46 | [zukai-lower](https://crates.io/crates/zukai-lower) | 0.0.2 | 0 | zukai — lower DiagramSpec to the canonical SExpr IR (iac-forge). |
 
 ## Data source
 

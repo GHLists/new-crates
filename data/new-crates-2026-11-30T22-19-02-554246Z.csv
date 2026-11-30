@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T21:19:42.040632Z,smgw-sec,0.6.0,0,0,https://github.com/hupe1980/imsys,Cryptographic provider interfaces and OpenSSL identities for smart meter gateways
+2026-11-30T21:19:48.040358Z,rydshift,0.2.0,0,0,https://github.com/rydshift/rydshift,"The platforms, for Rust that rydshift translates: the web's API, generated from its WebIDL, and Apple's."
+2026-11-30T21:19:49.217006Z,rydshift_island,0.2.0,0,0,https://github.com/rydshift/rydshift,What a crate with islands stands on; its source is injected into that crate
+2026-11-30T21:19:50.529461Z,rydshift_ir,0.2.0,0,0,https://github.com/rydshift/rydshift,"The Rydshift IR, the contract a back end implements, and island selection"
+2026-11-30T21:19:52.486657Z,cargo_rydshift,0.2.0,0,0,https://github.com/rydshift/rydshift,`cargo rydshift`: installs and runs the Rydshift driver from a stable toolchain
+2026-11-30T21:19:54.815092Z,rydshift_csharp,0.2.0,0,0,https://github.com/rydshift/rydshift,"The C# back end of Rydshift, a stub that generates nothing yet"
+2026-11-30T21:20:34.493079Z,ninja-shader,1.1.1,0,0,https://github.com/loud-thunder/ninja-shader,GPU-accelerated video shader processing pipeline and live creative studio
+2026-11-30T21:20:40.305593Z,jotjam,0.0.1,0,0,https://github.com/khumbal/jotjam,"A knowledge library your AI agents can read, cite and grow: plain markdown in git, cited passages, an MCP server."
+2026-11-30T21:23:26.263892Z,cryptz-aeadcrypto,0.1.0,0,0,https://github.com/facebookincubator/optimism,AEAD encryption API for cryptz
+2026-11-30T21:25:19.497985Z,embedded-fourier-fixed,0.1.0,0,0,https://github.com/jorgeandrecastro/embedded-fourier-fixed,"FFT, IFFT, windows, Goertzel and spectrum tools in Q16.16 fixed-point for no_std embedded, no FPU needed"
+2026-11-30T21:25:48.25319Z,hio_linux_sys,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Linux-only OS primitives shared by hio_uring and hio_epoll: topology, kTLS, signalfd, bulk directory scan, proc spawn, memfd shm and inotify/pidfd watch"
+2026-11-30T21:27:25.282841Z,mesh-chat-p2p,0.1.0,0,0,https://github.com/afstanton/mesh-chat-p2p,Serverless peer-to-peer transport abstraction (Stage 1 LAN/mDNS and BLE framing) for encrypted chat.
+2026-11-30T21:27:49.098759Z,rydshift_driver,0.2.0,0,0,https://github.com/rydshift/rydshift,"The Rydshift driver: rustc, resolving each crate to the Rydshift IR"
+2026-11-30T21:29:42.442402Z,smgw-core,0.6.0,0,0,https://github.com/hupe1980/imsys,Allocation-free smart meter gateway metering engines and wake-up datagram parser
+2026-11-30T21:31:29.164775Z,video-solver,1.0.2,0,0,https://github.com/loud-thunder/video-solver,Generative algorithmic puzzle and video synthesis engine in Rust
+2026-11-30T21:33:26.307446Z,cryptz-hpke,0.1.0,0,0,https://github.com/facebookincubator/optimism,Hybrid Public Key Encryption (HPKE) for cryptz
+2026-11-30T21:35:39.843214Z,mm-lib,0.1.0,0,0,https://codeberg.org/AxelWasIrradiated/mm-lib,lib for my PM tools
+2026-11-30T21:35:49.066649Z,hio_reactor,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Shared Unix readiness engine for hio: socket handles, generation-checked readiness, managed buffers, stream, datagram and Unix-domain operations over an epoll or kqueue loop"
+2026-11-30T21:38:01.709204Z,redup-bootstrap-mq,0.3.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,"RabbitMQ как зависимость службы: топология, публикация и потребление."
+2026-11-30T21:39:42.378289Z,mme,0.6.0,0,0,https://github.com/hupe1980/imsys,Fixed-capacity electricity meter model for deterministic mME simulations
+2026-11-30T21:41:53.075921Z,rydshift_kotlin,0.2.0,0,0,https://github.com/rydshift/rydshift,"The Kotlin back end of Rydshift, a stub that generates nothing yet"
+2026-11-30T21:43:26.479651Z,cryptz-maccryptofactory,0.1.0,0,0,https://github.com/facebookincubator/optimism,Factory for creating cryptz MAC instances
+2026-11-30T21:44:26.040934Z,rydshift_swift,0.2.0,0,0,https://github.com/rydshift/rydshift,The Swift back end of Rydshift
+2026-11-30T21:45:49.580074Z,hio_epoll,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Linux epoll backend for hio: readiness-driven TCP/UDP/UDS, async file pool, signal and sendfile with eventfd wake"
+2026-11-30T21:47:15.404834Z,whp-pdo,0.0.2,0,0,https://github.com/soulstompp/whp,"PHP's PDO for whp, on sqlx: a plugin compiled into a host, so a page written for PHP's PDO runs on whp unchanged. One Cargo feature a driver."
+2026-11-30T21:48:31.187384Z,microyolo,0.1.0,0,0,https://github.com/jorgeandrecastro/microyolo,"YOLO-style bounding box decoding, scoring and NMS for microcontrollers: no_std, no alloc, no FPU (pure integer / fixed-point)."
+2026-11-30T21:49:43.433716Z,smgw-lmn,0.6.0,0,0,https://github.com/hupe1980/imsys,"Allocation-free DLMS/COSEM, SML and OMS meter acquisition for smart meter gateways"
+2026-11-30T21:51:39.320998Z,composable-http-server,0.5.0,0,0,https://github.com/modulewise/composable-runtime,HTTP Server for Composable Runtime
+2026-11-30T21:52:02.676336Z,composable-opentelemetry,0.5.0,0,0,https://github.com/modulewise/composable-runtime,OpenTelemetry for Composable Runtime
+2026-11-30T21:53:25.91037Z,cryptz-aeadcryptofactory,0.1.0,0,0,https://github.com/facebookincubator/optimism,Factory for creating cryptz AEAD instances
+2026-11-30T21:54:05.906058Z,dbos-enterprise,0.0.0,0,0,,Reserved for DBOS Transact Enterprise for Rust. Not yet released.
+2026-11-30T21:54:31.565631Z,rydshift_typescript,0.2.0,0,0,https://github.com/rydshift/rydshift,The TypeScript back end of Rydshift
+2026-11-30T21:55:48.863368Z,hio_mac,0.1.1,0,0,https://atomgit.com/net3/hio.git,"macOS kqueue backend for hio: core-pinned QoS driver, EVFILT_USER wake, TCP connectx/sendfile, UDP recvmsg_x/sendmsg_x batching, UDS, and a lazy file pool"
+2026-11-30T21:58:37.187728Z,smash-shell,0.1.0,0,0,,An opinionated shell with a focus on simplicity and performance
+2026-11-30T21:59:43.551851Z,gwa-core,0.6.0,0,0,https://github.com/hupe1980/imsys,Commissioned gateway read operations for smart meter gateway administration
+2026-11-30T22:02:51.748071Z,tabslib,0.3.0,0,0,https://github.com/ansromanov/tabslib-rs,"A general-purpose tablature and music-generation library with an immutable document model, codecs, analysis, and deterministic edits."
+2026-11-30T22:03:26.870405Z,framecrypt-resolver-hpke,0.1.0,0,0,https://github.com/facebookincubator/optimism,X-Wing HPKE key wrapping for framecrypt
+2026-11-30T22:05:49.558295Z,hio_signal,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Platform-neutral signal streams, one-shot waits, reload and shutdown control flow for hio"
+2026-11-30T22:07:39.050444Z,lavitate,0.1.0,0,0,https://code.thomasboom.com/thomasboom/lavitate,"Linux side of Lavitate: use an Android phone's microphone as a low-latency, end-to-end encrypted virtual microphone (PulseAudio/PipeWire source) on Linux over UDP"
+2026-11-30T22:07:43.375275Z,mythn,0.1.0,0,0,https://github.com/iamkotovsky/mythn,A CLI utility for exploring mythological names
+2026-11-30T22:11:08.637256Z,calha,0.1.4,0,0,https://github.com/pleme-io/calha,"Calha (gutter/channel) -- drives the restart-required half of a config hot-swap change through a normal rolling update, gated by outorga's shadow-first promotion policy, walled to the DISCOVERED conf…"
+2026-11-30T22:11:55.755224Z,fieldlink-core,0.1.0,0,0,https://github.com/hupe1980/fieldlink,"Field service core: a tested TOML catalogue of job types and pure, deterministic decisions that say why — may this firm do the job on this day, is the visit complete, what is owed — and the signed Ak…"
+2026-11-30T22:13:27.397317Z,spindlecrypt,0.1.0,0,0,https://github.com/facebookincubator/optimism,File encryption CLI with pluggable key wrapping and framecrypt streaming encryption
+2026-11-30T22:15:46.379641Z,masume,0.1.3,0,0,https://github.com/pleme-io/masume,Masume (升目) — the ruled squares of a page; a terminal substrate emitted from a typed sequence catalog
+2026-11-30T22:15:49.956405Z,hio_sync,0.1.1,0,0,https://atomgit.com/net3/hio.git,Single-core zero-allocation async synchronization primitives for hio
+2026-11-30T22:16:40.576871Z,timid,0.1.0,0,0,https://codeberg.org/joele/timid,A super-simple markdown editor for longform writing
+2026-11-30T22:18:36.833757Z,wgpu-pwsh,0.1.0,0,0,https://github.com/Variably-Constant/Wgpu,"GPU compute, offscreen rendering and shader tools for PowerShell, with wgpu compiled in."
+2026-11-30T22:18:40.734451Z,zukai-model,0.0.2,0,0,https://github.com/pleme-io/zukai,zukai — typed diagram domain (pure primitives).
+2026-11-30T22:18:42.497257Z,zukai-render,0.0.2,0,0,https://github.com/pleme-io/zukai,zukai — render morphisms (diagram → leaf artifact).
+2026-11-30T22:18:44.411007Z,zukai-cli,0.0.2,0,0,https://github.com/pleme-io/zukai,zukai — clap CLI (`zukai render --target …`).
+2026-11-30T22:18:46.138792Z,zukai-lower,0.0.2,0,0,https://github.com/pleme-io/zukai,zukai — lower DiagramSpec to the canonical SExpr IR (iac-forge).
