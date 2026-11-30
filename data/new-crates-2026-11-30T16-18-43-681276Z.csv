@@ -1,0 +1,22 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T15:21:44.04184Z,pgage-derive,0.1.0,0,0,https://github.com/corestory-oss/pgage,Derive macro support for pgage
+2026-11-30T15:22:05.145153Z,pgage,0.1.0-alpha.1,0,0,https://github.com/corestory-oss/pgage,Apache AGE support for Rust
+2026-11-30T15:28:29.871901Z,model-lang-rust,0.9.0,0,0,https://github.com/badetitou/Model,"Rust SCIP frontend: trait/inherent impls, overrides and Rust kinds from rust-analyzer indexes"
+2026-11-30T15:29:59.500495Z,helix-ast-arena-derive,0.1.0,0,0,https://github.com/helixdb/helix-db/tree/main/crates/ast-arena-derive,Generates helix-ast's arena-backed mirrors of its owned request types
+2026-11-30T15:45:48.780782Z,toko,0.0.0,0,0,,A web framework.
+2026-11-30T15:47:06.999667Z,redup-bootstrap-rest,0.2.0,0,0,https://github.com/redup-ai/redup.rust.bootstrap,Вызов методов gRPC по HTTP и спецификация OpenAPI.
+2026-11-30T15:47:28.274226Z,zealakit-media-common,1.0.0-beta.1,0,0,https://github.com/zealakit/media,"Shared media container sniffing, EXIF guards, limits, structured errors, and optional Wasm linear-memory ABI for zealakit-media."
+2026-11-30T15:47:52.730704Z,zealakit-media-image,1.0.0-beta.1,0,0,https://github.com/zealakit/media,"Pure-Rust image probing, EXIF auto-orient, Lanczos3 resize, crop, adjustments, PII redaction, grid compositing, and JPEG/PNG/WebP encoding."
+2026-11-30T15:48:01.750654Z,zealakit-media-image-avif,1.0.0-beta.1,0,0,https://github.com/zealakit/media,Pure-Rust AVIF RGBA encoder sidecar crate for zealakit-media-image.
+2026-11-30T15:48:06.306626Z,zealakit-media-image-svg,1.0.0-beta.1,0,0,https://github.com/zealakit/media,Sandboxed pure-Rust SVG 1.1 static XML validator and RGBA/WebP/PNG/JPEG rasterizer.
+2026-11-30T15:48:11.950101Z,zealakit-media-video,1.0.0-beta.1,0,0,https://github.com/zealakit/media,"Pure-Rust ISO-BMFF/MP4 and WebM probing, keyframe trimming, multi-cut splicing, audio demux/mux assignment, subtitles, and GIF/WebP animation export."
+2026-11-30T15:49:21.203446Z,f-office-docs,0.2.2,0,0,https://github.com/osolmaz/f-office,"The F-Office Docs session engine: layout viewport, text selection, search, highlights, and outline without drawing any UI."
+2026-11-30T15:55:04.156032Z,kalypso,0.0.0,0,0,https://github.com/you/kalypso,Fast k-anonymity engine (work in progress; placeholder pending 0.0.1)
+2026-11-30T15:57:32.224826Z,zealakit-media-audio,1.0.0-beta.1,0,0,https://github.com/zealakit/media,"Pure-Rust audio probing, WAV/OGG/MP3 decoding, resampling, EBU R128 loudness normalization, silence trim, speaker hints, and STT chunk splitting."
+2026-11-30T16:00:24.01183Z,pyapi,0.1.1,0,0,,launch custom program
+2026-11-30T16:04:09.511183Z,keep-rs,0.2.0,0,0,https://github.com/TulipFarm/keep,Rust HTTP client SDK for Keep Memory and Knowledge
+2026-11-30T16:04:24.005725Z,spawnbox,0.1.0,0,0,https://github.com/TulipFarm/spawnbox,Async Rust HTTP client SDK for the self-hosted Spawnbox sandbox runtime
+2026-11-30T16:07:37.145264Z,zealakit-media,1.0.0-beta.1,0,0,https://github.com/zealakit/media,"Unified pure-Rust image, video, and audio processing suite (native Rust facade for @zealakit/media)."
+2026-11-30T16:11:36.462017Z,clonefile,0.0.1-alpha.1,0,0,https://github.com/sprisa/clonetree,Copy-on-write file and directory clones on macOS and Linux (early test release)
+2026-11-30T16:11:38.360118Z,libclonetree,0.0.1-alpha.1,0,0,https://github.com/sprisa/clonetree,Create and manage copy-on-write clones of a project directory (early test release)
+2026-11-30T16:16:54.533311Z,flint-mpoly,0.1.0,0,0,https://github.com/code1-de/flint-mpoly,A very small safe wrapper of FLINT's fmpq_mpoly and nmod_mpoly

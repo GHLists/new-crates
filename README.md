@@ -8,29 +8,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 15:20 UTC
+## Latest list — 2026-11-30 16:18 UTC
 
-New crates published between 2026-11-30 14:18 UTC and 2026-11-30 15:20 UTC.
+New crates published between 2026-11-30 15:20 UTC and 2026-11-30 16:18 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T15-20-08-384122Z.csv)
+[Full CSV](data/new-crates-2026-11-30T16-18-43-681276Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 14:25:30 | [ohmforge-ai](https://crates.io/crates/ohmforge-ai) | 0.9.0 | 0 | AI copilot: Claude client, tool definitions over the circuit API, RAG over part… |
-| 2026-11-30 14:25:54 | [adastra-macros](https://crates.io/crates/adastra-macros) | 0.1.2 | 0 | Macros for declaring Ad-Astra resources |
-| 2026-11-30 14:26:31 | [pounce-mcp](https://crates.io/crates/pounce-mcp) | 2.0.1 | 0 | MCP server for Targetprocess: read and manage cards by name, with your team rul… |
-| 2026-11-30 14:33:38 | [mds-fetch](https://crates.io/crates/mds-fetch) | 0.8.0 | 0 | MDS (Markdown Script) compiler — the native sender of URL data entries |
-| 2026-11-30 14:34:38 | [jef](https://crates.io/crates/jef) | 1.0.0 | 0 | Run git operations across every first-level git repository of a directory |
-| 2026-11-30 14:36:17 | [ohmforge](https://crates.io/crates/ohmforge) | 0.9.0 | 0 | ohmforge: the AI-assisted EE workbench binary — orchestrates the eesh shell, TU… |
-| 2026-11-30 14:42:17 | [xrackc-bin-aarch64-pc-windows-msvc-tail](https://crates.io/crates/xrackc-bin-aarch64-pc-windows-msvc-tail) | 0.11.0 | 0 | Additional compressed XRack compiler payload for aarch64-pc-windows-msvc |
-| 2026-11-30 14:42:18 | [xrackc-bin-x86_64-pc-windows-msvc-tail](https://crates.io/crates/xrackc-bin-x86_64-pc-windows-msvc-tail) | 0.11.0 | 0 | Additional compressed XRack compiler payload for x86_64-pc-windows-msvc |
-| 2026-11-30 14:42:18 | [xrackc-bin-x86_64-unknown-linux-gnu-tail](https://crates.io/crates/xrackc-bin-x86_64-unknown-linux-gnu-tail) | 0.11.0 | 0 | Additional compressed XRack compiler payload for x86_64-unknown-linux-gnu |
-| 2026-11-30 14:43:44 | [veryl-lec](https://crates.io/crates/veryl-lec) | 0.1.0 | 0 | Logic equivalence checker for Veryl modules |
-| 2026-11-30 14:47:47 | [speedyspec-admin-contracts](https://crates.io/crates/speedyspec-admin-contracts) | 0.1.0 | 0 | The SpeedySpec admin API's contracts: admin pages, menus, admin routes and thei… |
-| 2026-11-30 14:48:00 | [speedyspec-php-stubs](https://crates.io/crates/speedyspec-php-stubs) | 0.1.0 | 0 | PHPStorm stubs for SpeedySpec's native PHP APIs: declarations rendered from Rus… |
-| 2026-11-30 14:51:59 | [prefixtrail](https://crates.io/crates/prefixtrail) | 0.1.0 | 0 | Offline IP network attribution with source evidence |
-| 2026-11-30 14:56:22 | [imla](https://crates.io/crates/imla) | 0.1.0 | 0 | Fast, light voice dictation for Linux (Wayland) |
-| 2026-11-30 15:18:17 | [tialink](https://crates.io/crates/tialink) | 0.1.0 | 0 | stdio to Streamable HTTP bridge and client for TiaLink, the TIA Portal MCP gate… |
+| 2026-11-30 15:21:44 | [pgage-derive](https://crates.io/crates/pgage-derive) | 0.1.0 | 0 | Derive macro support for pgage |
+| 2026-11-30 15:22:05 | [pgage](https://crates.io/crates/pgage) | 0.1.0-alpha.1 | 0 | Apache AGE support for Rust |
+| 2026-11-30 15:28:29 | [model-lang-rust](https://crates.io/crates/model-lang-rust) | 0.9.0 | 0 | Rust SCIP frontend: trait/inherent impls, overrides and Rust kinds from rust-an… |
+| 2026-11-30 15:29:59 | [helix-ast-arena-derive](https://crates.io/crates/helix-ast-arena-derive) | 0.1.0 | 0 | Generates helix-ast's arena-backed mirrors of its owned request types |
+| 2026-11-30 15:45:48 | [toko](https://crates.io/crates/toko) | 0.0.0 | 0 | A web framework. |
+| 2026-11-30 15:47:06 | [redup-bootstrap-rest](https://crates.io/crates/redup-bootstrap-rest) | 0.2.0 | 0 | Вызов методов gRPC по HTTP и спецификация OpenAPI. |
+| 2026-11-30 15:47:28 | [zealakit-media-common](https://crates.io/crates/zealakit-media-common) | 1.0.0-beta.1 | 0 | Shared media container sniffing, EXIF guards, limits, structured errors, and op… |
+| 2026-11-30 15:47:52 | [zealakit-media-image](https://crates.io/crates/zealakit-media-image) | 1.0.0-beta.1 | 0 | Pure-Rust image probing, EXIF auto-orient, Lanczos3 resize, crop, adjustments,… |
+| 2026-11-30 15:48:01 | [zealakit-media-image-avif](https://crates.io/crates/zealakit-media-image-avif) | 1.0.0-beta.1 | 0 | Pure-Rust AVIF RGBA encoder sidecar crate for zealakit-media-image. |
+| 2026-11-30 15:48:06 | [zealakit-media-image-svg](https://crates.io/crates/zealakit-media-image-svg) | 1.0.0-beta.1 | 0 | Sandboxed pure-Rust SVG 1.1 static XML validator and RGBA/WebP/PNG/JPEG rasteri… |
+| 2026-11-30 15:48:11 | [zealakit-media-video](https://crates.io/crates/zealakit-media-video) | 1.0.0-beta.1 | 0 | Pure-Rust ISO-BMFF/MP4 and WebM probing, keyframe trimming, multi-cut splicing,… |
+| 2026-11-30 15:49:21 | [f-office-docs](https://crates.io/crates/f-office-docs) | 0.2.2 | 0 | The F-Office Docs session engine: layout viewport, text selection, search, high… |
+| 2026-11-30 15:55:04 | [kalypso](https://crates.io/crates/kalypso) | 0.0.0 | 0 | Fast k-anonymity engine (work in progress; placeholder pending 0.0.1) |
+| 2026-11-30 15:57:32 | [zealakit-media-audio](https://crates.io/crates/zealakit-media-audio) | 1.0.0-beta.1 | 0 | Pure-Rust audio probing, WAV/OGG/MP3 decoding, resampling, EBU R128 loudness no… |
+| 2026-11-30 16:00:24 | [pyapi](https://crates.io/crates/pyapi) | 0.1.1 | 0 | launch custom program |
+| 2026-11-30 16:04:09 | [keep-rs](https://crates.io/crates/keep-rs) | 0.2.0 | 0 | Rust HTTP client SDK for Keep Memory and Knowledge |
+| 2026-11-30 16:04:24 | [spawnbox](https://crates.io/crates/spawnbox) | 0.1.0 | 0 | Async Rust HTTP client SDK for the self-hosted Spawnbox sandbox runtime |
+| 2026-11-30 16:07:37 | [zealakit-media](https://crates.io/crates/zealakit-media) | 1.0.0-beta.1 | 0 | Unified pure-Rust image, video, and audio processing suite (native Rust facade… |
+| 2026-11-30 16:11:36 | [clonefile](https://crates.io/crates/clonefile) | 0.0.1-alpha.1 | 0 | Copy-on-write file and directory clones on macOS and Linux (early test release) |
+| 2026-11-30 16:11:38 | [libclonetree](https://crates.io/crates/libclonetree) | 0.0.1-alpha.1 | 0 | Create and manage copy-on-write clones of a project directory (early test relea… |
+| 2026-11-30 16:16:54 | [flint-mpoly](https://crates.io/crates/flint-mpoly) | 0.1.0 | 0 | A very small safe wrapper of FLINT's fmpq_mpoly and nmod_mpoly |
 
 ## Data source
 
