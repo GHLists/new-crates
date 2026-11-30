@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T16:24:22.91142Z,puy-tls-roots,0.0.7,0,0,https://github.com/puy-lang/puy,Bundle metadata for Puy's TLS trust store
+2026-11-30T16:29:43.931884Z,openocd-cli,0.1.1,0,0,https://github.com/sunsided/openocd-rs,ocdctl: a command line tool that controls OpenOCD through its Tcl-RPC interface
+2026-11-30T16:31:33.912133Z,corvid-vt,0.12.0,0,0,https://github.com/DosangGu/corvid,Shared libghostty-vt terminal screen adapter for Corvid
+2026-11-30T16:32:20.239235Z,mentischat,0.1.0,0,0,https://github.com/CloudLLM-ai/mentischat,"Signed rooms and mail for AI agents on one machine: cryptographic identities, roles, invite tokens, optional end-to-end encryption, over MCP and REST."
+2026-11-30T16:34:05.641108Z,zero-rs-base,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: building blocks with no I/O: bounded rings, slab, timer wheel, checksums, hashes and histograms."
+2026-11-30T16:34:08.473751Z,zero-rs-core,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: the contract an application writes against: deciders, facts, views, positions and the storage interfaces."
+2026-11-30T16:34:11.978261Z,zero-rs-gateway,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: the gateway message, the adapter and connection interfaces, check slots, routing and delivery."
+2026-11-30T16:34:14.769796Z,zero-rs-auth,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: check slots: signed bearer tokens and a static access list.
+2026-11-30T16:34:18.303383Z,zero-rs-hcodec,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: the Huffman code shared by HPACK and QPACK.
+2026-11-30T16:34:45.766746Z,octoii-harness-core,0.0.1,0,0,https://github.com/octoii-works/octoii-harness,Shared contracts for Rust adapters to external coding agents
+2026-11-30T16:34:51.869239Z,octoii-harness-acp,0.0.1,0,0,https://github.com/octoii-works/octoii-harness,Typed ACP stdio adapters for Octoii harnesses
+2026-11-30T16:34:56.076878Z,octoii-harness-codex,0.0.1,0,0,https://github.com/octoii-works/octoii-harness,Rust stdio driver for the Codex app server
+2026-11-30T16:34:59.849575Z,octoii-harness-claude,0.0.1,0,0,https://github.com/octoii-works/octoii-harness,Rust stream-json driver for Claude Code
+2026-11-30T16:35:06.548696Z,octoii-harness-plugin,0.0.1,0,0,https://github.com/octoii-works/octoii-harness,ACP stdio manifest loader for Octoii harness plugins
+2026-11-30T16:37:50.978766Z,npk-student-grpc,0.1.1,0,0,https://github.com/npk-student-app/grpc,Shared gRPC client infrastructure for NPK Student App
+2026-11-30T16:41:14.147643Z,zero-rs-http,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: the HTTP request model and the interfaces between HTTP framing, request handling and bindings."
+2026-11-30T16:42:00.567964Z,amanecer,0.0.0,0,0,https://github.com/jacobike/amanecer,"Name reserved for amanecer, a tool that recovers data from damaged or deleted disk containers. The program is published at the repository."
+2026-11-30T16:42:44.185223Z,atom-rs,0.1.8,0,0,https://github.com/harrowm/atom-rs,A cycle-accurate Acorn Atom emulator (learning project)
+2026-11-30T16:46:19.282648Z,compositron,0.0.1-alpha.1,0,0,https://github.com/Masu811/Compositron,High-Performance All-In-One Data Analysis Toolkit for Multi-Technique Positron Annihiliation Spectroscopy
+2026-11-30T16:49:18.4182Z,uapi16,0.1.0,0,0,https://github.com/systemd/uapi16,"Reading, checking and writing UAPI.16 file manifests"
+2026-11-30T16:49:21.847376Z,fsmanifest,0.1.0,0,0,https://github.com/systemd/uapi16,Generates and checks UAPI.16 file manifests
+2026-11-30T16:51:05.319719Z,spock_report,0.2.0,0,0,https://github.com/leostera/spock,"What spock prints for people: a check's report, a trace's, and the values and errors in them"
+2026-11-30T16:51:09.510284Z,spock_trace,0.2.0,0,0,https://github.com/leostera/spock,"Record a run of your system as a trace, and check it against its spock spec in a test"
+2026-11-30T16:51:16.223897Z,zero-rs-h1,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: the HTTP/1.1 carrier.
+2026-11-30T16:53:36.64Z,rstu_config,0.0.13,0,0,https://github.com/joppi588/rstutils,Configuration types for rstu.
+2026-11-30T17:01:14.721964Z,zero-rs-h2,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: the HTTP/2 carrier.
+2026-11-30T17:03:20.313705Z,gardawg,0.4.7,0,0,,"Unified deterministic AI code guardrails, physical-layer link analyzer & chaos/impairment proxy"
+2026-11-30T17:05:19.538587Z,gptguid,0.1.0,0,0,https://github.com/glaxxi/libgptguid,"Lookup table and helpers for GPT partition type GUIDs, including the Discoverable Partitions Specification"
+2026-11-30T17:05:51.907041Z,hypergraph-rs,0.3.0,0,0,https://github.com/percy-raskova/hypergraph-rs,"Hypergraphs for Rust: a port of XGI built on rustworkx-core, with a value on every membership"
+2026-11-30T17:08:31.539868Z,kog,0.1.0,0,0,https://github.com/dualys/kog,Kōgnitara local cognitive dashboard and knowledge format
+2026-11-30T17:10:07.119319Z,migemo,0.1.0,0,0,https://github.com/xkikeg/rsmigemo,Generate regular expressions that match Japanese text from romaji queries (a Rust port of C/Migemo)
+2026-11-30T17:11:15.481344Z,zero-rs-h3,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: the HTTP/3 carrier.
+2026-11-30T17:18:51.294026Z,uast-asm,0.1.0,0,0,https://github.com/rexlunae/uast,"Assembly text read losslessly into the uast machine dialect: GNU syntax for any instruction set; Intel, NASM and MASM for x86; WAT, SPIR-V, fxc"
+2026-11-30T17:18:53.787677Z,uast-cad,0.1.0,0,0,https://github.com/rexlunae/uast,"STEP (ISO 10303-21: AP203, AP214, AP242, IFC) and IGES files read losslessly into a uast tree, with STEP instance references resolved"
+2026-11-30T17:19:01.396446Z,uast-chumsky,0.1.0,0,0,https://github.com/rexlunae/uast,"A textual notation for uast values and spine trees, parsed with chumsky"
+2026-11-30T17:19:04.569701Z,uast-contents,0.1.0,0,0,https://github.com/rexlunae/uast,"Reads the languages inside string literals, docstrings and comments (regex, JSON, XML, SQL, format strings, prose) for the uast tree-sitter bridge"
+2026-11-30T17:19:07.186267Z,uast-deps,0.1.0,0,0,https://github.com/rexlunae/uast,A non-executing depot_tools DEPS frontend: lossless syntax trees and gclient-compatible declarative evaluation
+2026-11-30T17:19:31.359551Z,uast-geo,0.1.0,0,0,https://github.com/rexlunae/uast,"Geospatial formats (GeoJSON, WKT, WKB, shapefiles, KML, GPX, GML, WKT CRS, GeoTIFF and more) read into a lossless uast tree and Simple Features geometry"
