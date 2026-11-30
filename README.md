@@ -8,50 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 08:18 UTC
+## Latest list — 2026-11-30 09:21 UTC
 
-New crates published between 2026-11-30 07:18 UTC and 2026-11-30 08:18 UTC.
+New crates published between 2026-11-30 08:18 UTC and 2026-11-30 09:21 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T08-18-36-718883Z.csv)
+[Full CSV](data/new-crates-2026-11-30T09-21-23-651023Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 07:22:29 | [spike-sh](https://crates.io/crates/spike-sh) | 0.1.0 | 0 | Async client for the Spike.sh incident API: trigger, acknowledge, resolve, and… |
-| 2026-11-30 07:23:06 | [plughost-cli](https://crates.io/crates/plughost-cli) | 0.2.7 | 0 | Command-line tool that checks and plays VST3, CLAP, and Audio Unit plugins in i… |
-| 2026-11-30 07:25:53 | [side-channel-toolkit](https://crates.io/crates/side-channel-toolkit) | 0.1.0 | 0 | Defences and checks against timing side channels in cryptographic code: Arm's d… |
-| 2026-11-30 07:28:27 | [effortless-lsp](https://crates.io/crates/effortless-lsp) | 0.0.1 | 0 | Language-neutral JSON-RPC primitives for language-server tooling |
-| 2026-11-30 07:32:15 | [gitmonger_lang](https://crates.io/crates/gitmonger_lang) | 0.3.0 | 0 | Source language analysis used by Gitmonger |
-| 2026-11-30 07:32:15 | [gitmonger_vcs](https://crates.io/crates/gitmonger_vcs) | 0.3.0 | 0 | Git object and history operations used by Gitmonger |
-| 2026-11-30 07:32:16 | [gitmonger_core](https://crates.io/crates/gitmonger_core) | 0.3.0 | 0 | Core operations for planning, applying, and verifying Git splits |
-| 2026-11-30 07:32:18 | [gitmonger_plan](https://crates.io/crates/gitmonger_plan) | 0.3.0 | 0 | Planning and validation for Git history splits |
-| 2026-11-30 07:32:21 | [gitmonger_cli](https://crates.io/crates/gitmonger_cli) | 0.3.0 | 0 | Command line interface for verified Git history splitting |
-| 2026-11-30 07:33:32 | [oxa-gemini](https://crates.io/crates/oxa-gemini) | 3.4.0 | 0 | Google Gemini face of the oxa conversion library (spec/18) |
-| 2026-11-30 07:33:37 | [hexga_async](https://crates.io/crates/hexga_async) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-30 07:33:39 | [hexga_spatial](https://crates.io/crates/hexga_spatial) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-30 07:33:42 | [hexga_compress](https://crates.io/crates/hexga_compress) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-30 07:33:44 | [hexga_compression](https://crates.io/crates/hexga_compression) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-30 07:33:47 | [hexga_engine_macro](https://crates.io/crates/hexga_engine_macro) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-11-30 07:34:06 | [shdir](https://crates.io/crates/shdir) | 0.1.0 | 0 | Local network file sharing and messaging server |
-| 2026-11-30 07:37:13 | [fast-tdms](https://crates.io/crates/fast-tdms) | 2.1.0 | 0 | Pure Rust library for reading and writing National Instruments TDMS files with… |
-| 2026-11-30 07:44:16 | [sheetsense-core](https://crates.io/crates/sheetsense-core) | 0.1.0 | 0 | Zero-IO pure Rust tabular diff and alignment core engine for SheetSense |
-| 2026-11-30 07:44:26 | [sheetsense-io](https://crates.io/crates/sheetsense-io) | 0.1.0 | 0 | CSV/TSV (UTF-8/BOM/UTF-16/GB18030) and multi-format Excel IO parser for SheetSe… |
-| 2026-11-30 07:44:32 | [sheetsense-render](https://crates.io/crates/sheetsense-render) | 0.1.0 | 0 | Highlighter, HTML, CJK-aligned ANSI, Markdown, and JSON renderers for SheetSense |
-| 2026-11-30 07:44:36 | [sheetsense](https://crates.io/crates/sheetsense) | 0.1.0 | 0 | Intelligent CSV/TSV/Excel structural diff SDK for Rust |
-| 2026-11-30 07:44:43 | [sheetsense-cli](https://crates.io/crates/sheetsense-cli) | 0.1.0 | 0 | Command-line tabular diff tool and Git diff driver powered by SheetSense |
-| 2026-11-30 07:45:35 | [my_crate_mrinmoy](https://crates.io/crates/my_crate_mrinmoy) | 0.1.0 | 0 | A simple program just to check how it works |
-| 2026-11-30 07:50:46 | [swc_next_ecma_transformer_v1](https://crates.io/crates/swc_next_ecma_transformer_v1) | 0.9.0 | 0 | SWC JavaScript transform passes ported to the SWC Next AST |
-| 2026-11-30 07:53:58 | [pumice-agent](https://crates.io/crates/pumice-agent) | 0.4.0 | 0 | Minimal static PID 1 guest agent for Pumice microVMs. |
-| 2026-11-30 07:58:13 | [timeshare-domain](https://crates.io/crates/timeshare-domain) | 0.1.1 | 0 | Domain types and rules of timeshare. Internal crate of timeshare-cli. |
-| 2026-11-30 07:58:16 | [timeshare-app](https://crates.io/crates/timeshare-app) | 0.1.1 | 0 | Use cases and ports of timeshare. Internal crate of timeshare-cli. |
-| 2026-11-30 07:58:18 | [timeshare-platform-linux](https://crates.io/crates/timeshare-platform-linux) | 0.1.1 | 0 | Linux processes, signals and locks for timeshare. Internal crate of timeshare-c… |
-| 2026-11-30 07:58:19 | [timeshare-runtimes](https://crates.io/crates/timeshare-runtimes) | 0.1.1 | 0 | Runtime adapters of timeshare. Internal crate of timeshare-cli. |
-| 2026-11-30 07:58:21 | [timeshare-infra](https://crates.io/crates/timeshare-infra) | 0.1.1 | 0 | State store, config and fingerprinters of timeshare. Internal crate of timeshar… |
-| 2026-11-30 07:59:27 | [cargo-xtend](https://crates.io/crates/cargo-xtend) | 0.1.0 | 0 | A flutter-doctor style diagnostic CLI and library for Cargo workspaces |
-| 2026-11-30 07:59:36 | [redb-simple-cache](https://crates.io/crates/redb-simple-cache) | 0.1.0 | 0 | A pure no_std + alloc drop-in point-lookup cache and write-back engine for redb… |
-| 2026-11-30 08:05:32 | [purr-kit](https://crates.io/crates/purr-kit) | 0.1.0-rc.1 | 0 | A little kit for agents with claws |
-| 2026-11-30 08:09:21 | [timeshare-cli](https://crates.io/crates/timeshare-cli) | 0.1.1 | 0 | Share dev servers and watchers between Claude Code sessions (CLI, MCP server an… |
-| 2026-11-30 08:11:08 | [coalescer](https://crates.io/crates/coalescer) | 0.1.0 | 0 | Generate and maintain feature-gated bundle crates from [package.metadata.coales… |
-| 2026-11-30 08:18:01 | [format198x-commodore-amiga-hunk](https://crates.io/crates/format198x-commodore-amiga-hunk) | 0.1.0 | 0 | AmigaDOS Hunk executable parser and fixed-address relocation model |
+| 2026-11-30 08:22:19 | [sea-orm-relations-kit](https://crates.io/crates/sea-orm-relations-kit) | 0.1.0 | 0 | Laravel-style relations for SeaORM: polymorphic relations, many-to-many attach/… |
+| 2026-11-30 08:23:38 | [vdoc](https://crates.io/crates/vdoc) | 0.0.0 | 0 | Name reserved for an upcoming project. |
+| 2026-11-30 08:26:07 | [sea-orm-taggable](https://crates.io/crates/sea-orm-taggable) | 0.1.0 | 0 | Tags for any SeaORM entity: attach, detach, sync, tag types, ordering and tag f… |
+| 2026-11-30 08:32:09 | [genro-toolbox](https://crates.io/crates/genro-toolbox) | 0.1.0 | 0 | Shared Genro Rust utilities: ordered named arguments and a period parser |
+| 2026-11-30 08:32:27 | [genro-tytx](https://crates.io/crates/genro-tytx) | 0.1.0 | 0 | TYTX typed text protocol: typed values over JSON, XML, MessagePack and query st… |
+| 2026-11-30 08:32:50 | [genro-bag](https://crates.io/crates/genro-bag) | 0.1.0 | 0 | Ordered hierarchical Genro Bags with node attributes |
+| 2026-11-30 08:34:27 | [oci-lib](https://crates.io/crates/oci-lib) | 0.1.18 | 0 | Feature-gated bundle crate coalescing oci-builder, oci-runner, oci-cri, and oci… |
+| 2026-11-30 08:35:00 | [zmd](https://crates.io/crates/zmd) | 0.1.0 | 0 | Pure-text terminal Markdown reader for Vim, SSH and tmux |
+| 2026-11-30 08:46:01 | [lance-protos](https://crates.io/crates/lance-protos) | 15.0.0 | 0 | Protobuf definitions for the Lance columnar format |
+| 2026-11-30 08:46:15 | [lance-datafusion-exec](https://crates.io/crates/lance-datafusion-exec) | 15.0.0 | 0 | DataFusion execution utilities for Lance that do not depend on the datafusion c… |
+| 2026-11-30 08:46:20 | [lance-table-runtime](https://crates.io/crates/lance-table-runtime) | 15.0.0 | 0 | Open, read, write, and commit Lance table snapshots |
+| 2026-11-30 08:48:35 | [hio](https://crates.io/crates/hio) | 0.0.1 | 0 | Name reservation for hio, a cross-platform per-core single-thread async runtime… |
+| 2026-11-30 08:49:25 | [karbon-audio-lgpl](https://crates.io/crates/karbon-audio-lgpl) | 0.1.0 | 0 | LGPL parts of karbon-audio derived from FFmpeg: WMA decoders and DTS / AAC PS t… |
+| 2026-11-30 08:49:28 | [karbon-audio](https://crates.io/crates/karbon-audio) | 0.1.0 | 0 | Pure Rust audio engine: decoding, bit-perfect playback and transcoding, with ze… |
+| 2026-11-30 09:00:28 | [rupa-core](https://crates.io/crates/rupa-core) | 0.1.0-pre.1 | 0 | Sans-IO core of RUPA: values, query IR, typed builder, entity and dialect traits |
+| 2026-11-30 09:00:32 | [rupa-driver-memory](https://crates.io/crates/rupa-driver-memory) | 0.1.0-pre.1 | 0 | In-memory RUPA backend that evaluates the query IR directly |
+| 2026-11-30 09:00:35 | [rupa-sql](https://crates.io/crates/rupa-sql) | 0.1.0-pre.1 | 0 | Renders RUPA query IR to SQL text plus bound parameters, per dialect |
+| 2026-11-30 09:10:18 | [quorgi-core](https://crates.io/crates/quorgi-core) | 0.1.0 | 0 | Domain model, configuration and filesystem layout for quorgi |
+| 2026-11-30 09:10:21 | [secall-core](https://crates.io/crates/secall-core) | 0.1.1 | 0 | Zero-plaintext secret domain, backend traits, broker, egress policy and audit. |
+| 2026-11-30 09:10:24 | [secall-backends](https://crates.io/crates/secall-backends) | 0.1.1 | 0 | OS keyring, 1Password CLI and systemd-creds backends for secall. |
+| 2026-11-30 09:10:27 | [secall-mcp](https://crates.io/crates/secall-mcp) | 0.1.1 | 0 | MCP tool surface for secall: six tools, no read tool. |
+| 2026-11-30 09:10:28 | [qdata](https://crates.io/crates/qdata) | 0.1.0 | 0 | Market data providers, time-series storage, and validation for quantitative fin… |
+| 2026-11-30 09:10:32 | [secall-cli](https://crates.io/crates/secall-cli) | 0.1.1 | 0 | Human-side CLI and MCP launcher for secall. |
+| 2026-11-30 09:10:36 | [secall](https://crates.io/crates/secall) | 0.1.1 | 0 | Zero-plaintext secret broker for AI agents: no read tool, only call. |
+| 2026-11-30 09:10:57 | [quorgi-providers](https://crates.io/crates/quorgi-providers) | 0.1.0 | 0 | Provider adapters for quorgi |
+| 2026-11-30 09:11:20 | [quorgi](https://crates.io/crates/quorgi) | 0.1.0 | 0 | The use-case layer every quorgi surface calls |
+| 2026-11-30 09:11:36 | [quorgi-mcp](https://crates.io/crates/quorgi-mcp) | 0.1.0 | 0 | The quorgi MCP surface: three tools answered over stdio |
+| 2026-11-30 09:12:20 | [quorgi-cli](https://crates.io/crates/quorgi-cli) | 0.1.0 | 0 | The quorgi command line surface |
 
 ## Data source
 
