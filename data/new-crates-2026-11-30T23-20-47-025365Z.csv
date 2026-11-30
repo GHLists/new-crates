@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T22:20:40.78511Z,typolish,0.1.4,0,0,https://github.com/dcl-group/typolish,"Typesetting of plain text for a language: quotes, dashes, ellipses, no-break spaces and numbers."
+2026-11-30T22:23:06.793704Z,time-shift,1.0.1,0,0,https://github.com/loud-thunder/time-shift,"Procedural animation studio for generating seamless, CSS-animated vector SVGs and patterns"
+2026-11-30T22:23:35.363126Z,neo-art,1.0.2,0,0,https://github.com/loud-thunder/neo-art,7-Layer Procedural Abstract Background & Wallpaper Studio with Adjustable Aspect Ratios and Batch Export
+2026-11-30T22:25:49.025949Z,hio_dns,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Thread-free DNS resolver for hio: stack-buffer RFC 1035 codec, compact TTL cache, singleflight lookup coalescing and an RFC 8305 Happy Eyeballs v2 racer"
+2026-11-30T22:27:13.680716Z,fresh-highlight,0.5.10,0,0,https://github.com/sinelaw/fresh,"Incremental syntect highlighting of Fresh documents, shared by the editor and its web client"
+2026-11-30T22:27:15.852751Z,fresh-markers,0.5.10,0,0,https://github.com/sinelaw/fresh,Positions that follow edits: the interval tree behind Fresh's markers
+2026-11-30T22:32:07.909319Z,seki-shikumi,0.1.22,0,0,https://github.com/pleme-io/seki,seki-shikumi — TieredConfig impl + tier loader for SekiConfig
+2026-11-30T22:34:11.105728Z,hoomd-order,1.5.0,0,0,https://github.com/glotzerlab/hoomd-rs,Evaluate Spherical Harmonics at a given Cartesian point.
+2026-11-30T22:36:47.376131Z,hio_tcp,0.1.1,0,0,https://atomgit.com/net3/hio.git,"TCP socket and stream layer for hio: reuse-bound listener and hole-punching socket builder, zero-atomic split halves, managed receive windows and adaptive zero-copy writes"
+2026-11-30T22:39:08.34266Z,markdown-to-typst,0.1.0,0,0,https://github.com/alphaelements/handoff-mcp,"Convert Markdown documents to Typst markup, with optional in-process PDF compilation"
+2026-11-30T22:41:08.361044Z,lapis-graph,0.1.0,0,0,https://github.com/Hedronite/lapis-lattice,"The vault graph snapshot contract: nodes, edges, and the node cap shared by Lapis and Phantom."
+2026-11-30T22:45:49.345101Z,hio_tls,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Unbuffered TLS stream for hio: in-place rustls state machine over any rental stream, zero idle buffers, and Linux kTLS hand-off after the handshake"
+2026-11-30T22:51:40.214966Z,zukai-confluence,0.0.2,0,0,https://github.com/pleme-io/zukai,zukai — Confluence storage-XML primitives for documentation expression.
+2026-11-30T22:51:57.581034Z,zukai-kata,0.0.2,0,0,https://github.com/pleme-io/zukai,zukai-kata (型) — named diagram patterns. The re-use space where zukai-model primitives compose into idioms.
+2026-11-30T22:55:16.976872Z,period-fuck,0.1.0,0,0,https://github.com/milan-sedivy/period-fuck,"A blazingly-fast flavor of brainfuck, fully compilable as Rust code"
+2026-11-30T22:55:50.83684Z,hio_req,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Thread-local HTTP client for hio: 24-byte inline authority, lock-free per-core connection pool, HTTP/1.1 and HTTP/2 framing, TLS and DNS integration"
+2026-11-30T22:56:14.693036Z,sapling-fs-no-follow,0.1.0,0,0,https://github.com/facebook/sapling,File operations that do not follow symlinks below a root directory.
+2026-11-30T23:03:36.658627Z,smalti-json,0.1.0,0,0,https://github.com/quectosecond/smalti-json,"A JSON reader and writer with no unsafe code in its default build and no dependencies, measured against yyjson."
+2026-11-30T23:05:24.787249Z,withone-apollo,0.1.0,0,0,,Typed apollo actions for the One SDK.
+2026-11-30T23:05:27.944664Z,withone-asana,0.1.0,0,0,,Typed asana actions for the One SDK.
+2026-11-30T23:05:33.172482Z,withone-attio,0.1.0,0,0,,Typed attio actions for the One SDK.
+2026-11-30T23:05:35.69625Z,withone-calendly,0.1.0,0,0,,Typed calendly actions for the One SDK.
+2026-11-30T23:05:38.390104Z,withone-click-up,0.1.0,0,0,,Typed click-up actions for the One SDK.
+2026-11-30T23:05:49.664819Z,hio_udp,0.1.1,0,0,https://atomgit.com/net3/hio.git,"UDP socket and batch datagram layer for hio: contiguous port pools, connected sockets, 64-datagram batches, GSO/GRO/ECN tuning and a non-blocking fast path"
+2026-11-30T23:10:37.287532Z,seikika-connector-cloudflare,0.3.0,0,0,https://github.com/seikika/seikika,Seikika connector for Cloudflare Workers deployment history and Cron Triggers.
+2026-11-30T23:10:37.793946Z,seikika-connector-grafana,0.3.0,0,0,https://github.com/seikika/seikika,Seikika connector for Grafana Prometheus observations and dashboard links.
+2026-11-30T23:12:51.706928Z,rs-reals2tinylut2zeek,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-reals2tinylut2zeek,Converts the float numbers to zstd seekable.
+2026-11-30T23:15:48.892291Z,hio_uds,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Unix domain stream and listener for hio: path-addressed bind and connect, zero-atomic split halves, accept loops and optional handle passing"
+2026-11-30T23:15:51.727868Z,withone-dropbox,0.1.0,0,0,,Typed dropbox actions for the One SDK.
+2026-11-30T23:16:14.711123Z,vatly-api,0.1.0-alpha.1,0,0,https://github.com/vatly/vatly-rust,"Typed async client for the Vatly API, the European Merchant of Record for AI, software and digital products."
+2026-11-30T23:16:16.471187Z,vatly-fluent,0.1.0-alpha.1,0,0,https://github.com/vatly/vatly-rust,"Fluent billing flows on the Vatly API: checkout and subscription builders, customer bindings, and verified webhooks synced into your own storage."
+2026-11-30T23:16:18.021138Z,vatly-laravel-rust,0.1.0-alpha.1,0,0,https://github.com/vatly/vatly-rust,"Vatly billing for Laravel for Rust: a service provider, database-backed billing records, a verified webhook route, and a Billable trait."
+2026-11-30T23:18:26.79232Z,devbook-tui,1.0.1,0,0,https://github.com/octopus-harness/devbook-tui,"A fast, keyboard-driven terminal user interface for Devbook prompt engineering workbench"
+2026-11-30T23:19:47.676459Z,weavetree,0.1.0,0,0,https://github.com/rodrigopro/weavetree,"Build HTML the way the DOM does, with every value escaped for where it lands."
+2026-11-30T23:19:59.942407Z,adk-vision-sam-codec,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Decodes Meta sam-3.1 mask payloads into rasters: a Rust port of the mask codec in Meta's @meta-sam/parser, distributed under the SAM License"
