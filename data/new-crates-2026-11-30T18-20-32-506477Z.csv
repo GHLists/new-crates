@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T17:21:17.373386Z,zero-rs-io,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: the only layer that touches the disk and the clock, with a simulated backend that injects crashes and faults."
+2026-11-30T17:24:05.981205Z,quadraui-binding-core,0.13.0,0,0,https://github.com/JDonaghy/quadraui,"Language-neutral interaction wiring (hit testing, semantic event synthesis, text-input/drag controllers, the retained descriptor model, the event -> hit -> semantic -> render engine, and render->fram…"
+2026-11-30T17:25:06.881182Z,quadraui-lua,0.13.0,0,0,https://github.com/JDonaghy/quadraui,"Embeddable Lua 5.4/5.3/LuaJIT binding over the quadraui widget kind registry. A Rust host owns the event loop, the window and the placement; Lua scripts only build descriptors (validated against the…"
+2026-11-30T17:29:31.378757Z,uast-machine,0.1.0,0,0,https://github.com/rexlunae/uast,"Machine code decoded into the uast machine dialect: CPUs through Capstone and yaxpeax, WebAssembly, SPIR-V, DXBC, LLVM bitcode, SASS, AMDGPU"
+2026-11-30T17:31:14.779765Z,zero-rs-jmap,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: the JMAP core envelope as a binding over the HTTP request model.
+2026-11-30T17:31:49.885737Z,irkless,0.2.0,0,0,https://github.com/horizonware/irkless-cli,"Desktop-class GTD task manager for the terminal: a fullscreen TUI todo list, action list and project manager"
+2026-11-30T17:35:56.899802Z,anvil-ui-core,0.1.1,0,0,https://github.com/Jester1108-L/anvil-ui,Headless state machines for GPUI components
+2026-11-30T17:36:04.932658Z,anvil-ui-tokens,0.1.1,0,0,https://github.com/Jester1108-L/anvil-ui,Design tokens and theme system for GPUI components
+2026-11-30T17:36:12.194114Z,anvil-ui-cli,0.1.1,0,0,https://github.com/Jester1108-L/anvil-ui,CLI generator for Anvil GPUI components
+2026-11-30T17:36:18.071162Z,anvil-ui-mcp,0.1.0,0,0,https://github.com/Jester1108-L/anvil-ui,MCP server for Anvil GPUI component generation
+2026-11-30T17:38:10.173259Z,arcad-macros,0.2.2,0,0,https://github.com/azomura0/arcad,Procedural macros for the Arcad Rust backend framework
+2026-11-30T17:38:12.455745Z,arcad,0.2.2,0,0,https://github.com/azomura0/arcad,A NestJS-inspired modular backend framework for Rust
+2026-11-30T17:38:57.784726Z,fico-cli,0.0.1,0,0,https://github.com/fico-dev/cli,Official CLI for the FICO® platform.
+2026-11-30T17:39:31.518484Z,uast-math,0.1.0,0,0,https://github.com/rexlunae/uast,"Mathematical notation (LaTeX, AsciiMath, UnicodeMath, MathML) as lossless UAST layout trees, with OpenMath-style meaning, analysis and exact evaluation"
+2026-11-30T17:41:16.125619Z,zero-rs-mqtt,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: MQTT 3.1.1 carrier with a plain binding.
+2026-11-30T17:43:28.59684Z,paranoid-sql-lexer,0.0.1-pre.11,0,0,https://github.com/samueljcook/osh,Shared PostgreSQL lexical scanner for Paranoid templates and queries.
+2026-11-30T17:44:50.616806Z,herdr-kit,0.1.0,0,0,https://github.com/gaspb/herdr-kit,"For command-line tools that live in herdr: which repo you're in, a tool's files, its name, icon and panel in the herdr app, a local engine for the panel, and updates"
+2026-11-30T17:49:31.039774Z,uast-mesh,0.1.0,0,0,https://github.com/rexlunae/uast,"Polygon meshes and 3D scenes (STL, OBJ, PLY, OFF, glTF, 3MF, COLLADA, X3D) read losslessly into a uast tree with their geometry and references checked"
+2026-11-30T17:50:21.557308Z,catchlight-auto-rig,0.0.0,0,0,https://github.com/hyperlogue/catchlight,Reserves the name for Catchlight; the first release follows
+2026-11-30T17:51:14.217929Z,zero-rs-seal,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: encryption at rest: facts, replies and snapshots sealed with authenticated encryption, with key rotation."
+2026-11-30T17:55:32.382841Z,tessera-command,0.4.16,0,0,https://github.com/kindlingai/tessera,"The tesserax command: opens a recipe, then serves, fetches or runs tasks"
+2026-11-30T17:56:33.005846Z,furet,0.3.0,0,0,https://github.com/gaspb/furet,"Postgres and ClickHouse per repo: tunnels, read-only remotes, rows you can follow, for you and your agents"
+2026-11-30T17:56:50.235015Z,vigie,0.1.0,0,0,https://github.com/gaspb/vigie,"Your Kubernetes clusters, Argo CD apps, metrics and logs: a herdr panel for you, a CLI for your agents"
+2026-11-30T17:58:38.166383Z,entsoe-edi,0.1.0,0,0,https://github.com/hupe1980/mako,ENTSO-E ESS 2.3 schedule quantities for electricity nominations
+2026-11-30T17:59:31.298884Z,uast-model,0.1.0,0,0,https://github.com/rexlunae/uast,"Equation-based and rigid-body models (FMI, SBML, CellML, Modelica, URDF, SDFormat, MJCF) read into a lossless uast tree with units and references checked"
+2026-11-30T18:01:14.710089Z,zero-rs-smtp,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: SMTP receiving carrier with a plain binding.
+2026-11-30T18:07:33.196014Z,kit-mcp,2.0.0,0,0,https://github.com/RedFoxxo/kit,"Token-lean MCP server for Figma: read designs as compact text, render only on demand, edit through a bridge plugin"
+2026-11-30T18:07:41.533622Z,tapy,0.2.0,0,0,https://github.com/UmairBaig8/tapy,Universal zero-config sidecar agent — tap into anything and talk to it
+2026-11-30T18:09:31.360429Z,uast-object,0.1.0,0,0,https://github.com/rexlunae/uast,"ELF, PE/COFF, Mach-O, XCOFF, ar, cubin and CUDA fat binary files read into a uast tree, with code sections decoded to instructions"
+2026-11-30T18:11:15.325234Z,zero-rs-tenancy,0.2.0,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: check slots: tenant resolution and per-tenant rate limits.
+2026-11-30T18:16:46.266979Z,imaging_tiny_skia,0.0.2,0,0,https://github.com/forest-rs/imaging,tiny-skia backend for the imaging command stream.
+2026-11-30T18:19:31.202682Z,uast-preprocessor,0.1.0,0,0,https://github.com/rexlunae/uast,"The C and C++ preprocessor: expands includes, macros and conditionals into one translation unit, with every token mapped back to where it was written"
