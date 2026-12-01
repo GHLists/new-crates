@@ -8,95 +8,81 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 20:19 UTC
+## Latest list — 2026-12-01 21:19 UTC
 
-New crates published between 2026-12-01 19:21 UTC and 2026-12-01 20:19 UTC.
+New crates published between 2026-12-01 20:19 UTC and 2026-12-01 21:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T20-19-39-118378Z.csv)
+[Full CSV](data/new-crates-2026-12-01T21-19-28-51876Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 19:22:05 | [cdk-rsx-page-profile](https://crates.io/crates/cdk-rsx-page-profile) | 0.1.0 | 0 | Wasm page-access profiling scopes for CDK RSX |
-| 2026-12-01 19:22:46 | [bevy_mod_mdl](https://crates.io/crates/bevy_mod_mdl) | 0.1.1 | 0 | Load Bevy meshes from Quake 1 .mdl files |
-| 2026-12-01 19:23:19 | [ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami](https://crates.io/crates/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami) | 0.1.0 | 0 | Validate the Personal Identification Number of an Individual (PINFL) of Uzbekis… |
-| 2026-12-01 19:26:30 | [hyperlane-plugin-maintenance](https://crates.io/crates/hyperlane-plugin-maintenance) | 23.3.0 | 0 | A lock-free atomic maintenance and read-only mode plugin for the Hyperlane fram… |
-| 2026-12-01 19:31:05 | [wavegraph-monosynth](https://crates.io/crates/wavegraph-monosynth) | 0.1.0 | 0 | Four-waveform monophonic synthesizer for WaveGraph |
-| 2026-12-01 19:31:36 | [metaobjects](https://crates.io/crates/metaobjects) | 1.3.0 | 0 | MetaObjects metamodel registry, loader and canonical serializer for Rust. |
-| 2026-12-01 19:31:39 | [metaobjects-render](https://crates.io/crates/metaobjects-render) | 1.3.0 | 0 | MetaObjects prompt rendering for Rust: deterministic, format-escaped Mustache r… |
-| 2026-12-01 19:31:47 | [metaobjects-codegen](https://crates.io/crates/metaobjects-codegen) | 1.3.0 | 0 | MetaObjects code generation for Rust: the run engine and the shipped generators. |
-| 2026-12-01 19:31:53 | [metaobjects-cli](https://crates.io/crates/metaobjects-cli) | 1.3.0 | 0 | The `cargo meta` command for MetaObjects on Rust: init, gen, verify and eject. |
-| 2026-12-01 19:32:10 | [cdk-rsx-sys](https://crates.io/crates/cdk-rsx-sys) | 0.1.0 | 0 | Internet Computer system API bindings for CDK RSX |
-| 2026-12-01 19:32:47 | [parallel-task-set](https://crates.io/crates/parallel-task-set) | 0.1.0 | 0 | A set of Tokio tasks running in parallel, with a built-in concurrency limit. " |
-| 2026-12-01 19:34:06 | [multicast-observe](https://crates.io/crates/multicast-observe) | 2.0.0 | 0 | Explicitly authorized shared observations for multicast hosts |
-| 2026-12-01 19:34:09 | [multicast-observe-local](https://crates.io/crates/multicast-observe-local) | 2.0.0 | 0 | Private native observation coordinator and client for multicast |
-| 2026-12-01 19:34:17 | [multicast-observe-cloudflare](https://crates.io/crates/multicast-observe-cloudflare) | 2.0.0 | 0 | Cloudflare hosts and private binding transport for Multicast shared observations |
-| 2026-12-01 19:34:23 | [pakistan-computerized-national-identity-card](https://crates.io/crates/pakistan-computerized-national-identity-card) | 0.1.0 | 0 | Validate the Computerized National Identity Card Number (CNIC) of Pakistan: for… |
-| 2026-12-01 19:34:24 | [multicast-mcp-apps](https://crates.io/crates/multicast-mcp-apps) | 2.0.0 | 0 | Provider-neutral MCP App runtime bridge for Rust and WASM clients |
-| 2026-12-01 19:34:27 | [multicast-mcp-discovery](https://crates.io/crates/multicast-mcp-discovery) | 2.0.0 | 0 | Reads and normalizes MCP server configuration already present in installed codi… |
-| 2026-12-01 19:36:30 | [hyperlane-plugin-multipart](https://crates.io/crates/hyperlane-plugin-multipart) | 23.3.0 | 0 | A bounded, traversal-proof RFC 7578 multipart/form-data upload parser and valid… |
-| 2026-12-01 19:37:22 | [wavegraph-fm](https://crates.io/crates/wavegraph-fm) | 0.1.0 | 0 | Four-voice, two-operator FM synthesizer for WaveGraph |
-| 2026-12-01 19:37:39 | [wavegraph-hoover](https://crates.io/crates/wavegraph-hoover) | 0.1.0 | 0 | Four-voice Alpha Juno-style PWM synthesizer for WaveGraph |
-| 2026-12-01 19:38:45 | [wavegraph-organ](https://crates.io/crates/wavegraph-organ) | 0.1.0 | 0 | Four-voice, allocation-free house organ for WaveGraph |
-| 2026-12-01 19:38:59 | [multicast-telemetry](https://crates.io/crates/multicast-telemetry) | 2.0.0 | 0 | Explicit native OpenTelemetry provider setup and OTLP lifecycle for multicast h… |
-| 2026-12-01 19:39:08 | [wavegraph-supersaw](https://crates.io/crates/wavegraph-supersaw) | 0.1.0 | 0 | JP-8000-inspired seven-saw instrument for WaveGraph |
-| 2026-12-01 19:39:26 | [wavegraph-wavetable](https://crates.io/crates/wavegraph-wavetable) | 0.1.0 | 0 | Polyphonic wavetable scanning and per-note timbre sweeps for WaveGraph |
-| 2026-12-01 19:42:14 | [cdk-rsx-takt-derive](https://crates.io/crates/cdk-rsx-takt-derive) | 0.1.0 | 0 | Derives for Takt workflow progress |
-| 2026-12-01 19:43:59 | [jaccl-rs](https://crates.io/crates/jaccl-rs) | 0.1.1 | 0 | Unofficial Rust-native, wire-compatible port of MLX's JACCL collectives over RD… |
-| 2026-12-01 19:44:10 | [tokencrunch](https://crates.io/crates/tokencrunch) | 1.0.0 | 0 | Fast Rust context optimizer, Code Mode MCP, offline Ettin-17M ONNX reranker, an… |
-| 2026-12-01 19:44:35 | [wfx](https://crates.io/crates/wfx) | 0.0.3 | 0 | Rust support for writing Unicode WFX filesystem plugins for Double Commander |
-| 2026-12-01 19:45:26 | [peru-documento-nacional-de-identidad](https://crates.io/crates/peru-documento-nacional-de-identidad) | 0.1.0 | 0 | Validate the National Identity Document (DNI) of Peru: format, embedded date an… |
-| 2026-12-01 19:46:28 | [hyperlane-plugin-openapi](https://crates.io/crates/hyperlane-plugin-openapi) | 23.3.0 | 0 | An OpenAPI 3.1.0 specification builder and zero-allocation interactive API docs… |
-| 2026-12-01 19:48:08 | [wavegraph-dsp](https://crates.io/crates/wavegraph-dsp) | 0.1.0 | 0 | Pure Data-like embedded-oriented graph-based synthesis engine |
-| 2026-12-01 19:49:03 | [vai](https://crates.io/crates/vai) | 0.1.2 | 0 | Turn TOML and JSON files into command lines |
-| 2026-12-01 19:49:17 | [multicast-extras](https://crates.io/crates/multicast-extras) | 2.0.0 | 0 | Opt-in output formats and extensions for multicast |
-| 2026-12-01 19:52:18 | [cdk-rsx-compat](https://crates.io/crates/cdk-rsx-compat) | 0.1.0 | 0 | Build-host lookup of qualified CDK RSX source identities |
-| 2026-12-01 19:52:29 | [termoxide_event](https://crates.io/crates/termoxide_event) | 0.1.0 | 0 | Event system for TermOxide |
-| 2026-12-01 19:52:30 | [termoxide_hot_reload_macros](https://crates.io/crates/termoxide_hot_reload_macros) | 0.1.0 | 0 | The macros termoxide_hot_reload can't write with macro_rules! |
-| 2026-12-01 19:52:30 | [termoxide_layout](https://crates.io/crates/termoxide_layout) | 0.1.0 | 0 | Layout primitives for TermOxide |
-| 2026-12-01 19:52:30 | [termoxide_macros](https://crates.io/crates/termoxide_macros) | 0.1.0 | 0 | Procedural macros for TermOxide |
-| 2026-12-01 19:52:31 | [termoxide_reactive](https://crates.io/crates/termoxide_reactive) | 0.1.0 | 0 | Reactive primitives for TermOxide — Signal system |
-| 2026-12-01 19:54:06 | [cargo-ark](https://crates.io/crates/cargo-ark) | 0.1.0 | 0 | Cargo release utilities |
-| 2026-12-01 19:55:21 | [leadwebia](https://crates.io/crates/leadwebia) | 0.2.0 | 0 | Official LeadWebia API client: find local businesses on Google Maps by niche an… |
-| 2026-12-01 19:56:30 | [hyperlane-plugin-problem-details](https://crates.io/crates/hyperlane-plugin-problem-details) | 23.3.0 | 0 | An RFC 9457 Problem Details (application/problem+json) error normalizer and bui… |
-| 2026-12-01 19:56:30 | [pilipinas-philhealth-identification-number](https://crates.io/crates/pilipinas-philhealth-identification-number) | 0.1.0 | 0 | Validate the PhilHealth Identification Number (PIN) of Philippines: format, emb… |
-| 2026-12-01 19:56:50 | [csrsrs](https://crates.io/crates/csrsrs) | 0.1.0-rc.1 | 0 | ITRF / NAD83(CSRS) coordinate transformations with epoch and vertical datum shi… |
-| 2026-12-01 19:56:52 | [csrsrs-cli](https://crates.io/crates/csrsrs-cli) | 0.1.0-rc.1 | 0 | Command-line ITRF / NAD83(CSRS) coordinate transformations |
-| 2026-12-01 19:57:51 | [halogen](https://crates.io/crates/halogen) | 0.0.1 | 0 | Type-safe admin panel framework for Laravel for Rust. Under development; not re… |
-| 2026-12-01 19:57:52 | [halogen-macros](https://crates.io/crates/halogen-macros) | 0.0.1 | 0 | Procedural macros for the Halogen admin panel. Under development; not ready for… |
-| 2026-12-01 19:57:52 | [halogen-schema](https://crates.io/crates/halogen-schema) | 0.0.1 | 0 | Versioned UI schema types for the Halogen admin panel. Under development; not r… |
-| 2026-12-01 19:58:29 | [multicast-workflows](https://crates.io/crates/multicast-workflows) | 2.0.0 | 0 | Durable Code Mode workflows attached to multicast CLIs as first-party commands |
-| 2026-12-01 20:00:33 | [drawen-ember](https://crates.io/crates/drawen-ember) | 0.1.0 | 0 | Lean Vulkan context, swapchain, and frame lifecycle for Rust |
-| 2026-12-01 20:02:23 | [cdk-rsx-crypto-ed25519-dalek](https://crates.io/crates/cdk-rsx-crypto-ed25519-dalek) | 2.2.0 | 0 | Fast and efficient ed25519 EdDSA key generations, signing, and verification in… |
-| 2026-12-01 20:02:29 | [drawen-vulkan](https://crates.io/crates/drawen-vulkan) | 0.5.0 | 0 | Vulkan display-list renderer for Drawen, built on ember |
-| 2026-12-01 20:02:34 | [rig-ag-ui](https://crates.io/crates/rig-ag-ui) | 0.47.9 | 0 | Serve Rig agents over the AG-UI protocol, so CopilotKit and other AG-UI clients… |
-| 2026-12-01 20:02:43 | [bevy_mod_spr](https://crates.io/crates/bevy_mod_spr) | 0.1.0 | 0 | Load billboard textures from Quake 1 .spr files |
-| 2026-12-01 20:02:45 | [seismon-lq-downloader](https://crates.io/crates/seismon-lq-downloader) | 0.4.0 | 0 | Offers to download LibreQuake when no Quake data directory can be found |
-| 2026-12-01 20:02:47 | [seismon-net](https://crates.io/crates/seismon-net) | 0.4.0 | 0 | The Quake network protocol, as used by Seismon |
-| 2026-12-01 20:02:53 | [seismon](https://crates.io/crates/seismon) | 0.4.0 | 0 | A modern, extensible Quake engine |
-| 2026-12-01 20:03:10 | [wavegraph-303](https://crates.io/crates/wavegraph-303) | 0.1.0 | 0 | WaveGraph instrument inspired by the iconic Roland TB-303 |
-| 2026-12-01 20:06:29 | [hyperlane-plugin-scheduler](https://crates.io/crates/hyperlane-plugin-scheduler) | 23.3.0 | 0 | A background async interval and 5-field cron job scheduler plugin for the Hyper… |
-| 2026-12-01 20:07:34 | [polska-numer-identyfikacji-podatkowej](https://crates.io/crates/polska-numer-identyfikacji-podatkowej) | 0.1.0 | 0 | Validate the Tax Identification Number (NIP) of Poland: format, embedded date a… |
-| 2026-12-01 20:08:29 | [wavegraph-808](https://crates.io/crates/wavegraph-808) | 0.1.0 | 0 | Four synthesized TR-808-style drum voices and a playable kit |
-| 2026-12-01 20:08:48 | [multicast-mcp-client](https://crates.io/crates/multicast-mcp-client) | 2.0.0 | 0 | Lazy process-lifecycle MCP client implementing the multicast Code Mode client c… |
-| 2026-12-01 20:09:50 | [scars-fault-macros](https://crates.io/crates/scars-fault-macros) | 0.2.0 | 0 | Derive and attribute macros of scars-fault |
-| 2026-12-01 20:09:52 | [laravel-rust-pbac](https://crates.io/crates/laravel-rust-pbac) | 0.1.0 | 0 | Policy-based access control for laravel-rust: roles, permissions, organisation-… |
-| 2026-12-01 20:09:54 | [scars-fault](https://crates.io/crates/scars-fault) | 0.2.0 | 0 | Fault types with domain-numbered fault codes for no_std environments |
-| 2026-12-01 20:09:57 | [scars-khal](https://crates.io/crates/scars-khal) | 0.2.0 | 0 | Kernel hardware abstraction layer (KHAL) traits of the SCARS RTOS |
-| 2026-12-01 20:10:04 | [scars-arch-cortex-m](https://crates.io/crates/scars-arch-cortex-m) | 0.2.0 | 0 | ARMv7-M and ARMv8-M support of the SCARS RTOS kernel HALs |
-| 2026-12-01 20:10:07 | [scars-arch-cortex-m0](https://crates.io/crates/scars-arch-cortex-m0) | 0.2.0 | 0 | ARMv6-M support of the SCARS RTOS kernel HALs |
-| 2026-12-01 20:12:30 | [cdk-rsx-crypto-garbled-circuit](https://crates.io/crates/cdk-rsx-crypto-garbled-circuit) | 0.1.0 | 0 | Garbled-circuit primitives and WebAssembly SIMD kernels |
-| 2026-12-01 20:14:33 | [duenna](https://crates.io/crates/duenna) | 0.1.1 | 0 | duenna — NTRanch's media classification MCP stdio server: the fathom-video cont… |
-| 2026-12-01 20:15:01 | [greenci](https://crates.io/crates/greenci) | 0.1.0 | 0 | Run your GitHub Actions workflows on your own machine, then re-run from the ste… |
-| 2026-12-01 20:16:29 | [hyperlane-plugin-tenant](https://crates.io/crates/hyperlane-plugin-tenant) | 23.3.0 | 0 | A zero-allocation multi-tenant resolution and isolation plugin for the Hyperlan… |
-| 2026-12-01 20:17:44 | [format198x-csw](https://crates.io/crates/format198x-csw) | 0.1.0 | 0 | Lossless Compressed Square Wave (CSW) cassette recording codec |
-| 2026-12-01 20:17:48 | [ledgeline-invoicer-core](https://crates.io/crates/ledgeline-invoicer-core) | 0.4.0 | 0 | Ledgeline Invoicer core: invoice documents, the bill-table engine and the booki… |
-| 2026-12-01 20:17:50 | [ledgeline-invoicer](https://crates.io/crates/ledgeline-invoicer) | 0.4.0 | 0 | Ledgeline Invoicer: plain-text invoices linked into hledger books, as a desktop… |
-| 2026-12-01 20:17:52 | [scars-arch-riscv](https://crates.io/crates/scars-arch-riscv) | 0.2.0 | 0 | RV32 support of the SCARS RTOS kernel HALs |
-| 2026-12-01 20:18:38 | [polska-pesel](https://crates.io/crates/polska-pesel) | 0.1.0 | 0 | Validate the National Identification Number (PESEL) of Poland: format, embedded… |
-| 2026-12-01 20:18:42 | [rs_retrace](https://crates.io/crates/rs_retrace) | 0.0.1 | 0 | Retrace R8 and ProGuard mappings in Rust |
-| 2026-12-01 20:18:44 | [retrace-cli](https://crates.io/crates/retrace-cli) | 0.0.1 | 0 | Command-line retrace for R8 and ProGuard mappings, compatible with R8's retrace |
-| 2026-12-01 20:19:08 | [wavegraph-sampler](https://crates.io/crates/wavegraph-sampler) | 0.1.0 | 0 | One-shot PCM sample player for WaveGraph |
-| 2026-12-01 20:19:10 | [multicast-mcp-registry](https://crates.io/crates/multicast-mcp-registry) | 2.0.0 | 0 | Aggregates discovered MCP servers into stable multicast Code Mode connector nam… |
+| 2026-12-01 20:19:43 | [rig-agentcore-tools](https://crates.io/crates/rig-agentcore-tools) | 0.47.10 | 0 | Rig tools that run code in AWS Bedrock AgentCore Code Interpreter: Python, Java… |
+| 2026-12-01 20:19:46 | [rig-web](https://crates.io/crates/rig-web) | 0.47.10 | 0 | Web fetch and search tools for Rig agents, with an SSRF guard that blocks priva… |
+| 2026-12-01 20:21:18 | [berglens](https://crates.io/crates/berglens) | 0.0.0 | 0 | A read-only lens onto Apache Iceberg — metrics, data-contract quality, lineage… |
+| 2026-12-01 20:22:17 | [laravel-rust-admin-macros](https://crates.io/crates/laravel-rust-admin-macros) | 0.0.1 | 0 | Procedural macros for laravel-rust-admin. Depend on `laravel-rust-admin` instea… |
+| 2026-12-01 20:22:19 | [laravel-rust-admin](https://crates.io/crates/laravel-rust-admin) | 0.0.1 | 0 | Admin panel framework for Laravel for Rust: auto-generated CRUD tables, forms,… |
+| 2026-12-01 20:22:21 | [laravel-rust-studio](https://crates.io/crates/laravel-rust-studio) | 0.0.1 | 0 | Developer studio for Laravel for Rust: durable workflow visualizer, live reques… |
+| 2026-12-01 20:22:23 | [laravel-rust-typescript-bridge](https://crates.io/crates/laravel-rust-typescript-bridge) | 0.0.1 | 0 | End-to-end Rust to TypeScript bridge for Laravel for Rust: generate TypeScript… |
+| 2026-12-01 20:22:35 | [cdk-rsx-crypto-hash](https://crates.io/crates/cdk-rsx-crypto-hash) | 0.1.0 | 0 | Hash, message authentication and key derivation primitives for CDK RSX |
+| 2026-12-01 20:26:30 | [hyperlane-plugin-timeout](https://crates.io/crates/hyperlane-plugin-timeout) | 23.3.0 | 0 | A per-route and global request deadline budget plugin for the Hyperlane framewo… |
+| 2026-12-01 20:27:17 | [fireup](https://crates.io/crates/fireup) | 0.0.0 | 0 | Migration tool for Firestore to PostgreSQL with dual compatibility. Placeholder… |
+| 2026-12-01 20:27:33 | [scars-arch-xtensa](https://crates.io/crates/scars-arch-xtensa) | 0.2.0 | 0 | Xtensa LX7 support of the SCARS RTOS kernel HALs, with windowed registers |
+| 2026-12-01 20:28:11 | [multicast-remote](https://crates.io/crates/multicast-remote) | 2.0.0 | 0 | Provider-neutral remote capability protocol and runtime seam for multicast tools |
+| 2026-12-01 20:28:21 | [wavegraph-909](https://crates.io/crates/wavegraph-909) | 0.1.0 | 0 | Six-voice TR-909-style drum machine with modeled drums and PCM cymbals |
+| 2026-12-01 20:32:40 | [cdk-rsx-crypto-mlkem](https://crates.io/crates/cdk-rsx-crypto-mlkem) | 0.1.0 | 0 | ML-KEM-512 and ML-KEM-768 with optional WebAssembly SIMD |
+| 2026-12-01 20:34:16 | [laravel-rust-graphql](https://crates.io/crates/laravel-rust-graphql) | 0.0.1 | 0 | GraphQL integration for Laravel for Rust: schema builder, typed resolvers, subs… |
+| 2026-12-01 20:36:05 | [hashner](https://crates.io/crates/hashner) | 0.1.0 | 0 | Runs spaCy v3 CNN named-entity models in Rust with the same entities as spaCy |
+| 2026-12-01 20:36:17 | [spi3desker](https://crates.io/crates/spi3desker) | 26.12.1003 | 0 | spi3der's 3D workshop as a desktop window: the workshop of spi3derr drawn on th… |
+| 2026-12-01 20:37:31 | [scars-khal-e310x](https://crates.io/crates/scars-khal-e310x) | 0.2.0 | 0 | SCARS RTOS kernel HAL for the SiFive E310 |
+| 2026-12-01 20:40:42 | [laravel-cloudflare-zero-trust](https://crates.io/crates/laravel-cloudflare-zero-trust) | 0.1.1 | 0 | Security-first Cloudflare Access (Zero Trust) authentication for Laravel for Ru… |
+| 2026-12-01 20:40:44 | [portugal-passaporte](https://crates.io/crates/portugal-passaporte) | 0.1.0 | 0 | Validate the National Passport Number of Portugal: format, embedded date and ch… |
+| 2026-12-01 20:41:04 | [termoxide_rendering](https://crates.io/crates/termoxide_rendering) | 0.1.0 | 0 | Reactive rendering pipeline for TermOxide: ViewNode tree, render loop, buffer d… |
+| 2026-12-01 20:41:06 | [termoxide](https://crates.io/crates/termoxide) | 0.1.0 | 0 | Framework for TUI applications in Rust |
+| 2026-12-01 20:41:07 | [termoxide_hot_reload](https://crates.io/crates/termoxide_hot_reload) | 0.1.0 | 0 | Hot reload for TermOxide apps during development |
+| 2026-12-01 20:41:09 | [termoxide_cli](https://crates.io/crates/termoxide_cli) | 0.1.0 | 0 | The termoxide command: runs a TermOxide app from its crate, with hot reload |
+| 2026-12-01 20:42:46 | [cdk-rsx-crypto-prg](https://crates.io/crates/cdk-rsx-crypto-prg) | 0.1.0 | 0 | Session pseudorandom generators and experimental WebAssembly SIMD kernels |
+| 2026-12-01 20:43:05 | [factlog](https://crates.io/crates/factlog) | 0.0.0 | 0 | An append-only, hash-chained journal of decided facts, folded into state, with… |
+| 2026-12-01 20:46:37 | [huss-runtime](https://crates.io/crates/huss-runtime) | 0.0.1 | 0 | Runtime of huss, a hot swap for Rust programs: the registry of replaced functio… |
+| 2026-12-01 20:46:50 | [huss-transform](https://crates.io/crates/huss-transform) | 0.0.1 | 0 | Source transformation of huss, a hot swap for Rust programs: makes the function… |
+| 2026-12-01 20:47:05 | [huss-core](https://crates.io/crates/huss-core) | 0.0.1 | 0 | Core of huss, a hot swap for Rust programs: the cargo wrapper that records comp… |
+| 2026-12-01 20:47:21 | [huss](https://crates.io/crates/huss) | 0.0.1 | 0 | Hot swap for Rust programs: edit a function, the running program has it in a mo… |
+| 2026-12-01 20:47:45 | [scars-khal-esp32c6](https://crates.io/crates/scars-khal-esp32c6) | 0.2.0 | 0 | SCARS RTOS kernel HAL for the ESP32-C6 high-performance core |
+| 2026-12-01 20:48:08 | [multicast-mcp-cloudflare](https://crates.io/crates/multicast-mcp-cloudflare) | 2.0.0 | 0 | Stateless Cloudflare Streamable HTTP MCP adapter for multicast ToolCatalog |
+| 2026-12-01 20:48:46 | [multicast-codemode-cloudflare](https://crates.io/crates/multicast-codemode-cloudflare) | 2.0.0 | 0 | Cloudflare WorkerLoader and Durable Object adapters for multicast Code Mode |
+| 2026-12-01 20:51:47 | [prathet-thai-lek-prajam-tua-prachachon](https://crates.io/crates/prathet-thai-lek-prajam-tua-prachachon) | 0.1.0 | 0 | Validate the National Identification Number of Thailand: format, embedded date… |
+| 2026-12-01 20:52:52 | [cdk-rsx-crypto-secp256k1](https://crates.io/crates/cdk-rsx-crypto-secp256k1) | 0.1.0 | 0 | Strict secp256k1 ECDSA and BIP340 verification with optional arithmetic backends |
+| 2026-12-01 20:53:53 | [codicefiscale](https://crates.io/crates/codicefiscale) | 0.1.0 | 0 | Framework-agnostic Italian codice fiscale parsing, validation and omocodia hand… |
+| 2026-12-01 20:54:06 | [huntscale](https://crates.io/crates/huntscale) | 0.1.0 | 0 | The scale the hunts of the c00pr DFIR tools share: tail probabilities and their… |
+| 2026-12-01 20:54:13 | [dirtyhive](https://crates.io/crates/dirtyhive) | 0.2.0 | 0 | Windows registry hives read the forensic way: locate and apply the transaction… |
+| 2026-12-01 20:54:24 | [evidencefs](https://crates.io/crates/evidencefs) | 0.2.1 | 0 | One reader for forensic evidence: disk images (E01, raw, split raw, VHD/VHDX, V… |
+| 2026-12-01 20:55:13 | [the-beginner-car-wasm-protocol](https://crates.io/crates/the-beginner-car-wasm-protocol) | 0.0.1 | 0 | The Beginner Car WASM SDK declares the functions used to control the car. |
+| 2026-12-01 20:57:37 | [laravel-rust-event-sourcing](https://crates.io/crates/laravel-rust-event-sourcing) | 0.0.1 | 0 | Event sourcing and CQRS for Laravel for Rust: aggregate roots, event store, pro… |
+| 2026-12-01 20:58:27 | [multicast-openapi](https://crates.io/crates/multicast-openapi) | 2.0.0 | 0 | Compile OpenAPI contracts into Rust SDKs, documentation, and multicast tools |
+| 2026-12-01 20:59:58 | [omelchuk_igor_ivanovich_acoustics](https://crates.io/crates/omelchuk_igor_ivanovich_acoustics) | 0.1.0 | 0 | Инженерная акустика помещений: оценка RT60 по Сэбину, Эйрингу и Миллингтону–Сет… |
+| 2026-12-01 21:01:35 | [oi-kit-inference-gguf](https://crates.io/crates/oi-kit-inference-gguf) | 0.1.0 | 0 | Bounded framework-independent GGUF reader, writer, and tensor converter |
+| 2026-12-01 21:01:44 | [oi-kit-inference-backend-mlx-macros](https://crates.io/crates/oi-kit-inference-backend-mlx-macros) | 0.1.0 | 0 | Procedural macros for oi-kit-inference-backend-mlx |
+| 2026-12-01 21:01:52 | [oi-kit-inference-nn-macros](https://crates.io/crates/oi-kit-inference-nn-macros) | 0.1.0 | 0 | Derive macros for backend-neutral oi-kit-inference neural modules |
+| 2026-12-01 21:02:13 | [oi-kit-inference-checkpoint](https://crates.io/crates/oi-kit-inference-checkpoint) | 0.1.0 | 0 | Backend-neutral checkpoint contracts and storage encodings for oi-kit-inference |
+| 2026-12-01 21:02:23 | [oi-kit-inference-text](https://crates.io/crates/oi-kit-inference-text) | 0.1.0 | 0 | Backend-neutral tokenizer and chat-template utilities for language model runtim… |
+| 2026-12-01 21:02:32 | [simplestats-laravel-rust-client](https://crates.io/crates/simplestats-laravel-rust-client) | 1.0.0 | 0 | Server-side SimpleStats analytics for Laravel for Rust: visitors, registrations… |
+| 2026-12-01 21:02:54 | [qazaqstan-zheke-saikestendiru-nomiri](https://crates.io/crates/qazaqstan-zheke-saikestendiru-nomiri) | 0.1.0 | 0 | Validate the Individual Identification Number (IIN) of Kazakhstan: format, embe… |
+| 2026-12-01 21:02:58 | [cdk-rsx-crypto-x25519-dalek](https://crates.io/crates/cdk-rsx-crypto-x25519-dalek) | 2.0.1 | 0 | X25519 elliptic curve Diffie-Hellman key exchange in pure-Rust, using curve2551… |
+| 2026-12-01 21:03:08 | [scars-khal-esp32s3](https://crates.io/crates/scars-khal-esp32s3) | 0.2.0 | 0 | SCARS RTOS kernel HAL for the ESP32-S3, both cores |
+| 2026-12-01 21:06:27 | [capsara-sdk](https://crates.io/crates/capsara-sdk) | 2.0.1 | 0 | Capsara zero-knowledge file-sharing SDK: client-side encryption, signing and tr… |
+| 2026-12-01 21:07:43 | [oi-kit-inference-nn](https://crates.io/crates/oi-kit-inference-nn) | 0.1.0 | 0 | Backend-neutral neural computation contracts for oi-kit-inference architectures |
+| 2026-12-01 21:08:26 | [blob-beam](https://crates.io/crates/blob-beam) | 0.1.0 | 0 | High-throughput resumable blob downloads from S3, S3-compatible stores, CloudFr… |
+| 2026-12-01 21:08:46 | [multicast-openai-mcp-app](https://crates.io/crates/multicast-openai-mcp-app) | 2.0.0 | 0 | OpenAI MCP App helper surface for Rust and WASM clients |
+| 2026-12-01 21:09:48 | [scars-khal-nrf52840](https://crates.io/crates/scars-khal-nrf52840) | 0.2.0 | 0 | SCARS RTOS kernel HAL for the nRF52840 |
+| 2026-12-01 21:12:33 | [modtext-schema](https://crates.io/crates/modtext-schema) | 0.1.0 | 0 | The stored form of a %Text (ModText) document |
+| 2026-12-01 21:12:37 | [modtext](https://crates.io/crates/modtext) | 0.1.0 | 0 | %Text (ModText): a readable, extensible markup system, with a parser, HTML and… |
+| 2026-12-01 21:13:02 | [cdk-rsx-tripwire-derive](https://crates.io/crates/cdk-rsx-tripwire-derive) | 0.1.0 | 0 | Derives for Tripwire payload schemas |
+| 2026-12-01 21:13:58 | [republica-dominicana-cedula-de-identidad-y-electoral](https://crates.io/crates/republica-dominicana-cedula-de-identidad-y-electoral) | 0.1.0 | 0 | Validate the Identity and Electoral Card of Dominican Republic: format, embedde… |
+| 2026-12-01 21:14:10 | [kolay-xlsx-stream](https://crates.io/crates/kolay-xlsx-stream) | 0.1.0-alpha.1 | 0 | Constant-memory streaming XLSX writer: no temp files, no Seek, emits a byte str… |
+| 2026-12-01 21:14:41 | [kolay-xlsx-stream-laravel](https://crates.io/crates/kolay-xlsx-stream-laravel) | 0.1.0-alpha.1 | 0 | Laravel for Rust integration for kolay-xlsx-stream: stream XLSX exports as down… |
+| 2026-12-01 21:15:40 | [expression-language](https://crates.io/crates/expression-language) | 0.1.0 | 0 | Rust port of the Symfony ExpressionLanguage component: lexer, parser, evaluator… |
+| 2026-12-01 21:17:09 | [oi-kit-inference-core](https://crates.io/crates/oi-kit-inference-core) | 0.1.0 | 0 | Backend-neutral contracts and orchestration for oi-kit-inference |
+| 2026-12-01 21:17:31 | [scars-khal-rp2350](https://crates.io/crates/scars-khal-rp2350) | 0.2.0 | 0 | SCARS RTOS kernel HAL for the RP2350, both Cortex-M33 cores |
+| 2026-12-01 21:18:39 | [multicast-openai-mcp](https://crates.io/crates/multicast-openai-mcp) | 2.0.0 | 0 | Server-side OpenAI MCP extension helpers for multicast |
 
 ## Data source
 
