@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T10:19:07.780333Z,ferroui-controls-split-menu,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The SplitMenuFlyoutItem of FerroUI, a menu item with a primary action and a submenu, after the control of WinUI"
+2026-12-01T10:19:31.155524Z,raturl,0.1.0,0,0,https://github.com/MaksUnweb/raturl,A TUI for making HTTP requests
+2026-12-01T10:21:54.866045Z,podvm-dispatch,0.0.0,0,0,https://github.com/PodUtils/podvm,Tier dispatch for podvm (name reserved)
+2026-12-01T10:22:22.148949Z,zealakit-pdf-common,1.0.0-beta.1,0,0,https://github.com/zealakit/pdf,"Shared PDF limits, affine transforms, structured errors, and single-threaded Wasm linear-memory ABI for zealakit-pdf."
+2026-12-01T10:22:50.271594Z,zealakit-pdf-core,1.0.0-beta.1,0,0,https://github.com/zealakit/pdf,"Pure-Rust/Wasm PDF parser, extractor, manipulator, form filler, HTML/Markdown/LaTeX converter, diff, PAdES signer, and PDF/A-2b engine."
+2026-12-01T10:23:06.281571Z,brokk-bifrost-flow-api,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:23:16.827787Z,brokk-bifrost-flow-lib,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:23:20.130157Z,zealakit-pdf-render,1.0.0-beta.1,0,0,https://github.com/zealakit/pdf,"Pure-Rust tiny-skia PDF page rasterizer (PNG, JPEG, WebP, raw RGBA) for zealakit-pdf."
+2026-12-01T10:23:21.496944Z,brokk-bifrost-language-registry,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:23:26.132246Z,brokk-bifrost-policy-api,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:23:30.131102Z,brokk-bifrost-resolution-api,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:23:40.562927Z,zealakit-pdf,1.0.0-beta.1,0,0,https://github.com/zealakit/pdf,"Unified pure-Rust PDF parser, generator, PAdES signer, PDF/A-2b converter, and optional tiny-skia rasterizer (native Rust facade for @zealakit/pdf)."
+2026-12-01T10:24:38.719268Z,spatie-laravel-feed,0.1.0,0,0,https://github.com/spatie/laravel-feed-rust,"Generate Atom, RSS and JSON feeds"
+2026-12-01T10:25:05.58957Z,boltz-computer,0.1.1,0,0,,"Computer use: inspect and drive desktop app windows through accessibility trees, screenshots and guarded input (macOS, Windows)"
+2026-12-01T10:26:07.306444Z,masakoz-msquic,2.7.0-beta,0,0,https://github.com/masa-koz/msquic/,Masahiro Kozuka's fork of Microsoft implementation of the IETF QUIC protocol
+2026-12-01T10:26:49.373728Z,plumbset-ifc,0.2.0,0,0,https://github.com/Huckcity/plumbset-ifc,"Fast IFC (STEP Part-21) reader with the official IFC2X3/IFC4/IFC4X3 EXPRESS schemas, a schema-typed model with inverse index, and property-set/spatial/material helpers"
+2026-12-01T10:29:13.326282Z,eire-individual-health-identifier,0.1.0,0,0,https://github.com/publicprojects-io/eire-individual-health-identifier-with-rust,"Validate the Individual Health Identifier (IHI) of Eire: format, embedded date and check digit where published."
+2026-12-01T10:30:47.855202Z,erek-pkg,0.1.0-alpha.1,0,0,https://github.com/erek-rs/erek,"In-memory, unpack-only reader for OpenHarmony HAP/HSP/APP/HQF containers (restricted ZIP dialect)"
+2026-12-01T10:30:53.463451Z,erek-abc-isa,0.1.0-alpha.1,0,0,https://github.com/erek-rs/erek,"Pure Safe Rust API for ArkCompiler bytecode ISA (decode, encode, relocate, version)"
+2026-12-01T10:30:58.926944Z,erek-ir,0.1.0-alpha.1,0,0,https://github.com/erek-rs/erek,The SSA IR — format-independent program representation (design/ir.md)
+2026-12-01T10:31:02.471542Z,erek,0.1.0-alpha.1,0,0,https://github.com/erek-rs/erek,"EREK (ECMAScript Reverse Engineering Kit) — unified bytecode lifting, SSA IR, static taint analysis, and decompilation"
+2026-12-01T10:31:56.245498Z,podvm-enter,0.0.0,0,0,https://github.com/PodUtils/podvm,Container entry helper for podvm (name reserved)
+2026-12-01T10:33:48.493593Z,brokk-bifrost-rql-api,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:35:33.842699Z,tomte-core,0.0.2,0,0,https://github.com/ayagmar/tomte,"Pure Tomte domain core: zero I/O, zero wall-clock reads"
+2026-12-01T10:35:36.922779Z,tomted,0.0.2,0,0,https://github.com/ayagmar/tomte,Tomte daemon
+2026-12-01T10:35:39.667337Z,tomte,0.0.2,0,0,https://github.com/ayagmar/tomte,Tomte: an evidence-driven change authorization engine for coding agents (CLI)
+2026-12-01T10:39:41.301358Z,crossfoot,0.1.0,0,0,https://github.com/Huckcity/crossfoot,"Crossfoot XBRL engine: load, validate and convert XBRL and Inline XBRL"
+2026-12-01T10:40:20.403985Z,ellada-dematerialised-securities-system,0.1.0,0,0,https://github.com/publicprojects-io/ellada-dematerialised-securities-system-with-rust,"Validate the Dematerialised Securities System (DSS) Investor Share Code of Greece: format, embedded date and check digit where published."
+2026-12-01T10:41:22.980316Z,realnative-http,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,"RealNative module: HTTP through the native stacks (URLSession on iOS, OkHttp on Android)."
+2026-12-01T10:41:55.865429Z,podvm-extract,0.0.0,0,0,https://github.com/PodUtils/podvm,Image extraction helper for podvm (name reserved)
+2026-12-01T10:42:03.063662Z,realnative-storage,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,RealNative module: local key-value and file storage for app logic on iOS and Android.
+2026-12-01T10:42:14.395486Z,realnative-notifications,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,"RealNative module: local notifications (schedule, replace, cancel, list) on iOS and Android."
+2026-12-01T10:42:23.939796Z,realnative-clipboard,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,"RealNative module: the system clipboard (UIPasteboard on iOS, ClipboardManager on Android)."
+2026-12-01T10:42:36.376825Z,ferroui-textmate-grammars,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"Optional language packages, TextMate grammars and themes for FerroUI"
+2026-12-01T10:42:39.761591Z,ferroui-textmate,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"TextMate grammar execution, incremental tokenization and themes for FerroUI"
+2026-12-01T10:43:54.853999Z,brokk-bifrost-semantic-api,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:46:12.143045Z,nlecloud-core,0.1.0,0,0,https://github.com/lilyco-42/lilyco-nlecloud,"Zero-trust, strongly-typed async Rust SDK for Newland IoT Cloud (NLECloud)"
+2026-12-01T10:46:45.724312Z,frivane-geneva,0.1.0,0,0,https://github.com/Frivane/frivane-geneva,"Geneva-style evolvable packet-manipulation strategies: strategy DSL, packet-action engine, simulated censors, an offline genetic trainer, and an opt-in bounded Linux wire bridge."
+2026-12-01T10:47:43.380078Z,xur-wasm,0.1.6,0,0,https://github.com/pigeonhands/xur,"Xur in the browser: wasm-bindgen bindings, an in-memory filesystem, browser versions of the host-OS std modules and a `web` module for rendering HTML"
+2026-12-01T10:48:13.342548Z,lilyco-nlecloud,0.1.0,0,0,https://github.com/lilyco-42/lilyco-nlecloud,lnle — Lilyco 4-end (CLI / TUI / Web / MCP) Newland IoT Cloud (NLECloud) debugging & automation tool
+2026-12-01T10:50:07.415932Z,crossfoot-licence,0.1.0,0,0,https://github.com/Huckcity/crossfoot,"Offline verification of Crossfoot Pro/Team/Server licence keys (CFP1, Ed25519)"
+2026-12-01T10:50:53.005745Z,ounce-nce,0.1.0,0,0,https://github.com/hffgzktbcc-blip/ounce-core,Native code execution (NCE) for ounce-core on AArch64 hosts: guest code runs on the host CPU after svc and thread-register instructions are rewritten into trampolines. All unsafe code lives in the ar…
+2026-12-01T10:50:54.542208Z,ounce-recompiler,0.1.0,0,0,https://github.com/hffgzktbcc-blip/ounce-core,Tier-4 native recompiler for ounce-core. All unsafe code of the project lives in this crate's exec module.
+2026-12-01T10:51:00.456864Z,ounce-core,0.13.1,0,0,https://github.com/hffgzktbcc-blip/ounce-core,ARM64 execution and verification lab: run programs on three CPU engines and compare the output with real hardware
+2026-12-01T10:51:55.19844Z,podvm-gate,0.0.0,0,0,https://github.com/PodUtils/podvm,Gate verification harness for podvm (name reserved)
+2026-12-01T10:52:57.216354Z,realnative-speech,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,RealNative module: text to speech with the system voices on iOS and Android.
+2026-12-01T10:54:01.057264Z,brokk-bifrost-semantic-model,0.0.0,0,0,https://github.com/BrokkAi/bifrost,Reserved name for an upcoming part of brokk-bifrost; the first real release follows.
+2026-12-01T10:54:17.952934Z,tower-phalanx,0.1.0,0,0,https://github.com/ashiemugwa1997/portfolio,"Hardening for tower and axum web apps in one layer: security headers, CSRF, rate limits, CSP nonces and violation reports, sign-in required by default, forced password change, burst-safe sign-in lock…"
+2026-12-01T10:54:40.876423Z,ferroui-edit,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"FerroUI code editor control with virtualized text layout, document services and TextMate highlighting"
+2026-12-01T10:54:43.546455Z,ferroui-fonts-web,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"Web fonts for FerroUI: @font-face, the CSS Font Loading API, WOFF and WOFF2"
+2026-12-01T10:54:56.764343Z,libpfctl,0.1.0,0,0,,Safe Rust bindings to FreeBSD libpfctl
+2026-12-01T10:55:41.559519Z,realnative-speech-recognition,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,RealNative module: speech to text with the system recognizer on iOS and Android.
+2026-12-01T10:59:21.826273Z,arc-mcp,0.3.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Read-only MCP server for discovering Arc-rs native UI components, examples and SDK source"
+2026-12-01T11:00:10.452784Z,ake,2026.1.0-canary.1,0,0,https://github.com/shiguredo/ake,Sans I/O Append-only Storage Engine
+2026-12-01T11:00:41.465361Z,crossfoot-cli,0.1.0,0,0,https://github.com/Huckcity/crossfoot,Crossfoot command line
+2026-12-01T11:00:59.934394Z,schemaui-resvg,0.50.1,0,0,https://github.com/YuniqueUnic/resvg,"resvg 0.50.0 plus two upstream rendering fixes (linebender/resvg#1238, #1239), published for SchemaUI until a resvg release includes them."
+2026-12-01T11:01:23.664143Z,haryx-core,0.3.3,0,0,https://github.com/conghai20/haryx,"Core library of the haryx CLI: account store, credentials, usage, switching, sessions, auto-switch"
+2026-12-01T11:01:48.028021Z,haryx,0.3.3,0,0,https://github.com/conghai20/haryx,"HaryX: a unified control center for AI coding accounts, usage and sessions"
+2026-12-01T11:01:56.193056Z,podvm-measure,0.0.0,0,0,https://github.com/PodUtils/podvm,Measurement harness for podvm (name reserved)
+2026-12-01T11:02:29.661664Z,espana-codigo-de-identificacion-fiscal,0.1.0,0,0,https://github.com/publicprojects-io/espana-codigo-de-identificacion-fiscal-with-rust,"Validate the Tax Identification Number of Spain: format, embedded date and check digit where published."
+2026-12-01T11:09:14.489115Z,rex-client,0.1.0,0,0,https://github.com/t4t5/omarchy-spaces,Sync Rust client for the Rex control and terminal data protocols
+2026-12-01T11:10:54.290667Z,rs-mailkit,0.1.0,0,0,https://github.com/AD-RIAN-Studio/rs-mailkit,"Strictly typed, modular, and composable email composition and dispatch library for Rust."
+2026-12-01T11:11:55.311218Z,podvm-release,0.0.0,0,0,https://github.com/PodUtils/podvm,Release helper for podvm (name reserved)
+2026-12-01T11:12:45.883195Z,naphta,0.1.0,0,0,https://github.com/mosaico-labs/naphta,"Unsigned integer types stored as signed SQL integers, for sqlx and diesel"
+2026-12-01T11:13:09.267552Z,kestrel-topic,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,MQTT 5 topic name and topic filter validation and matching
+2026-12-01T11:13:11.227859Z,kestrel-codec,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,"MQTT 5 packet encoder/decoder. Pure: no I/O, no async."
+2026-12-01T11:13:13.167683Z,kestrel-core,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,"The router: subscriptions, fan-out, retained messages and wills"
+2026-12-01T11:13:15.172293Z,kestrel-session,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,MQTT 5 connection handling on tokio: framing and the per-connection state machine
+2026-12-01T11:13:17.07701Z,kestrel-broker,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,"The Kestrel MQTT 5 broker: configuration, listener and accept loop"
+2026-12-01T11:13:37.076137Z,espana-tarjeta-sanitaria-individual,0.1.0,0,0,https://github.com/publicprojects-io/espana-tarjeta-sanitaria-individual-with-rust,"Validate the Individual Health Card (TSI) of Spain: format, embedded date and check digit where published."
+2026-12-01T11:17:00.829435Z,realnative-photo-picker,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,RealNative module: pick an image with the system photo picker on iOS and Android.
+2026-12-01T11:17:09.214071Z,realnative-text-recognition,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,"RealNative module: on-device text recognition (Apple Vision on iOS, ML Kit on Android)."
+2026-12-01T11:17:33.314613Z,bib_getter,0.1.0,0,0,https://codeberg.org/caiogeraldes/bib_getter,Basic getter for ISBN and DOI records outputing biblatex entries
+2026-12-01T11:17:50.676119Z,ferroui-controls-flip-view,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The FlipView of FerroUI, a port of the control of WinUI on Carousel, with its navigation buttons and its own control theme"
+2026-12-01T11:17:53.252521Z,ferroui-controls-items-view,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The ItemsView of FerroUI, a port of WinUI's ItemsView and ItemContainer, with its own control themes"
