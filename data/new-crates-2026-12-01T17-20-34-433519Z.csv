@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T16:21:56.722534Z,hazard3-crypto-test,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,"Known-answer tests for crypto drivers in RISC-V embedded systems, including Wycheproof vectors."
+2026-12-01T16:21:57.456519Z,ikit-console,0.3.0,0,0,https://github.com/kaushik-xs/ikit,ikit: a local web console over the ikit CLI
+2026-12-01T16:22:27.544821Z,hazard3-crypto-rustcrypto,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,RustCrypto software drivers for RISC-V embedded cryptography using hazard3-crypto.
+2026-12-01T16:22:55.29178Z,hazard3-boot,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,"Power-fail-safe bootloader for RISC-V embedded firmware, with trial boots, updates, and rollback."
+2026-12-01T16:24:22.999961Z,openbao-sdk,2.3.0,0,0,https://github.com/valkyoth/openbao-sdk,"Independently maintained, typed, async Rust SDK for OpenBao"
+2026-12-01T16:27:43.228023Z,flareapp-opentelemetry,0.3.0,0,0,https://github.com/spatie/flare-client-rust,Sends the spans of the OpenTelemetry SDK to Flare.
+2026-12-01T16:27:50.156244Z,flareapp-laravel,0.3.0,0,0,https://github.com/spatie/flare-client-rust,"Connects Flare to Laravel for Rust: errors, logs and traces."
+2026-12-01T16:28:15.424026Z,emu198x-machine-spectravideo-svi-328-ntsc,0.48.8,0,0,https://github.com/emu198x/spectravideo-svi-328,Spectravideo SVI-328 NTSC board wiring
+2026-12-01T16:28:59.883358Z,neuro-io,0.0.2,0,0,https://github.com/neuro-kitchen/neuro-io,"Electrophysiology file formats without analysis: one Recording, Dataset and Sorting model; vendor readers (Blackrock, Intan, Neuralynx, Open Ephys, SpikeGLX, TDT), NWB, Zarr and Phy, a feature each"
+2026-12-01T16:31:49.497442Z,puy-po,0.0.8,0,0,https://github.com/puy-lang/puy,"Read, write and look up gettext PO translations"
+2026-12-01T16:31:51.419679Z,format198x-sinclair-zx-spectrum-pzx,0.1.0,0,0,https://github.com/format198x/format198x,Lossless Perfect ZX Tape (PZX) tape-image codec
+2026-12-01T16:33:50.991786Z,typo-json,0.12.4,0,0,https://github.com/TheFreeIntelligenceCompany/typo,Typo's fork of json 0.12.4 with lossless UTF-16 surrogate handling
+2026-12-01T16:33:52.846339Z,typo-windows-pipe,0.1.0,0,0,https://github.com/TheFreeIntelligenceCompany/typo,Windows named pipe helper used by the Typo coding agent
+2026-12-01T16:33:54.719282Z,typo-windows-shell-job,0.1.0,0,0,https://github.com/TheFreeIntelligenceCompany/typo,Windows job object helper used by the Typo coding agent
+2026-12-01T16:34:11.126622Z,hazard3-usb-dfu,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,USB DFU 1.1 updates for RISC-V embedded firmware using hazard3-boot.
+2026-12-01T16:35:42.957002Z,strion,0.0.2,0,0,https://github.com/hai-x/strion,A fast string manipulator with source map generation
+2026-12-01T16:35:52.917498Z,gflow-wire,0.2.1,0,0,https://github.com/tyrchen/gflow-rs,"Pure codec for Google Flow's batchexecute protocol: request frames, reply envelopes, generation records and RPC payloads."
+2026-12-01T16:35:55.049288Z,gflow-core,0.2.1,0,0,https://github.com/tyrchen/gflow-rs,"Session, browser, transport and generation logic behind the gf CLI for Google Flow."
+2026-12-01T16:35:56.893341Z,gflow-rs,0.2.1,0,0,https://github.com/tyrchen/gflow-rs,gf: make videos with your Google Flow credits from the terminal.
+2026-12-01T16:37:06.534989Z,c2pa-project-core,0.3.1,0,0,https://github.com/fieryglimmer/ai-project-mark-spec,"Core C2PA ES256 provenance, EU AI Act Art. 50/53(1)(c) compliance, and deterministic split-sheet primitives"
+2026-12-01T16:37:27.988405Z,c2pa-project-cli,0.3.1,0,0,https://github.com/fieryglimmer/ai-project-mark-spec,"Non-invasive C2PA Git Notes CLI (c2pa-mark, c2pa-verify) and AI coding agent MCP server (c2pa-mcp)"
+2026-12-01T16:38:50.641061Z,hazard3-usb-logger,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,Async log facade implementation over USB serial for RISC-V embedded Rust.
+2026-12-01T16:40:15.610651Z,katar,0.1.1,0,0,https://github.com/maslenn1koff/katar,portable simd abstraction with runtime dispatch
+2026-12-01T16:40:42.222834Z,format198x-sinclair-zx-spectrum-trd,0.1.0,0,0,https://github.com/format198x/format198x,Full-size TR-DOS disk images with checked geometry and sector access
+2026-12-01T16:41:21.134696Z,reviero,0.2.1,0,0,https://github.com/maslenn1koff/reviero,safe simd-abstraction with runtime dispatch :3
+2026-12-01T16:42:38.608288Z,qslib-core,0.16.0-alpha.1,0,0,https://github.com/cgevans/qslib,Core SCPI protocol and connection layer for QSlib (QuantStudio qPCR machines)
+2026-12-01T16:48:16.669654Z,magyarorszag-taj-szam,0.1.0,0,0,https://github.com/publicprojects-io/magyarorszag-taj-szam-with-rust,"Validate the Social Security Identification Sign (TAJ) of Hungary: format, embedded date and check digit where published."
+2026-12-01T16:51:44.926497Z,lancet,0.2.8,0,0,https://github.com/CREE1116/lancet,"Surgical code, AST, and multi-format document search, inspection, and refactoring CLI for AI agents and developers"
+2026-12-01T16:52:52.040263Z,welt-io-strands,0.0.0,0,0,https://github.com/iwamot/welt-io-strands-rs,The Strands Agents (Rust) adapter for Welt's wire contract
+2026-12-01T16:53:33.439847Z,sepal,0.3.0-alpha.0,0,0,https://github.com/etherCorps/sepal,Runs a Svelte app compiled for the Sepal renderer in a native window
+2026-12-01T16:53:53.775001Z,kicad-pcb,0.1.1,0,0,https://github.com/playplisp/kicad-pcb,"Read, edit and write KiCad boards (.kicad_pcb) without KiCad, checked against KiCad itself"
+2026-12-01T16:54:26.829347Z,sepal-watch,0.1.0,0,0,https://github.com/etherCorps/sepal,"File watching for Sepal apps: changes on disk, as events to JavaScript, with no polling"
+2026-12-01T16:55:06.315831Z,rpi-provider,0.1.14,0,0,https://github.com/pi-rust/rpi-extension,Provider and browser sign-in integrations for rpi
+2026-12-01T16:56:24.125324Z,tauri-plugin-ui-sdk-core,0.1.0,0,0,https://github.com/ddmr2811/tauri-plugin-ui-sdk,"Internal core of the unofficial tauri-plugin-ui-sdk: pending calls, local authenticated transport and discovery files. Not a stable API"
+2026-12-01T16:56:31.442089Z,tauri-plugin-ui-sdk,0.1.0,0,0,https://github.com/ddmr2811/tauri-plugin-ui-sdk,"Unofficial Tauri 2 plugin, not affiliated with Vercel: lets a local MCP agent drive the UI of an app built with UI SDK, without screenshots"
+2026-12-01T16:56:49.097202Z,ui-sdk-mcp,0.1.0,0,0,https://github.com/ddmr2811/tauri-plugin-ui-sdk,"Unofficial stdio MCP server for tauri-plugin-ui-sdk: lets a local agent (Claude Code, Codex...) drive a Tauri app built with UI SDK. Not affiliated with Vercel"
+2026-12-01T16:58:29.448806Z,emu198x-machine-spectravideo-svi-328-pal,0.48.8,0,0,https://github.com/emu198x/spectravideo-svi-328,Spectravideo SVI-328 PAL board wiring
+2026-12-01T16:59:21.910637Z,malaysia-kad-pengenalan,0.1.0,0,0,https://github.com/publicprojects-io/malaysia-kad-pengenalan-with-rust,"Validate the MyKad Number (NRIC) of Malaysia: format, embedded date and check digit where published."
+2026-12-01T16:59:31.606174Z,laravel-rust-lens,0.1.0,0,0,https://github.com/CodeWithDennis/laravel-rust-lens,Extensible developer inspector toolbar for laravel-rust applications
+2026-12-01T16:59:52.010199Z,nyagram-macros,0.1.0,0,0,,Compile-time handler adapters for Nyagram
+2026-12-01T16:59:54.251702Z,nyagram,0.1.0,0,0,https://github.com/Kaleert/nyagram-rust,"A declarative, async Telegram bot framework"
+2026-12-01T17:00:30.123731Z,libatrac,0.1.0,0,0,https://github.com/JidouGhost-TL/libatrac-rs,Standalone pure-Rust Sony ATRAC3 / ATRAC3+ audio decoder and ATRAC RIFF/WAVE container parser (clean-room)
+2026-12-01T17:00:49.112422Z,librdma-sys,0.1.0,0,0,https://github.com/cylewitruk/librdma-rs,"Unofficial raw bindings to Apple's RDMA over Thunderbolt verbs API (librdma.dylib), loaded at runtime"
+2026-12-01T17:00:51.600922Z,librdma-rs,0.1.0,0,0,https://github.com/cylewitruk/librdma-rs,Unofficial safe Rust wrappers for Apple's RDMA over Thunderbolt verbs API (librdma.dylib)
+2026-12-01T17:02:53.424212Z,kitchen-table,0.0.12,0,0,https://github.com/neuro-kitchen/kitchen,"One table for the neuro-kitchen apps: Arrow arrays with each column's role, unit and label; the table view (typed filters, search, sort, CSV), row order, Parquet; arrow compute kernels everywhere (wa…"
+2026-12-01T17:03:59.772546Z,halo-rules,0.1.0,0,0,https://github.com/halo-space/rules,"A bounded JSON rule engine with expression matching, policies, and actions."
+2026-12-01T17:08:56.415705Z,vidmerger,0.4.3,0,0,https://github.com/tgotwig/vidmerger,A wrapper around FFmpeg which simplifies merging multiple videos and adds chapters from the file names
+2026-12-01T17:09:52.283362Z,rip-parse,0.1.0,0,0,https://github.com/jeff-moon/rip-parse,"Zero-copy parsing, serialization, and etherparse PacketBuilder support for RIP (RIPv1, RIPv2, and RIPng)"
+2026-12-01T17:10:12.959242Z,mld-parse,0.1.0,0,0,https://github.com/jeff-moon/mld-parse,"Zero-copy MLD (Multicast Listener Discovery v1/v2) parsing, serialization, and etherparse PacketBuilder support"
+2026-12-01T17:10:25.117639Z,malta-national-identification-number,0.1.0,0,0,https://github.com/publicprojects-io/malta-national-identification-number-with-rust,"Validate the National Identification Number of Malta: format, embedded date and check digit where published."
+2026-12-01T17:14:09.511161Z,tourbillon-macros,0.1.0,0,0,https://github.com/lxl66566/tourbillon,Attribute macros registering benchmark functions for the tourbillon harness
+2026-12-01T17:14:12.098893Z,tourbillon,0.1.0,0,0,https://github.com/lxl66566/tourbillon,Statistically adaptive benchmarking harness with drift-cancelling A/B comparison and fingerprinted run history
+2026-12-01T17:14:29.946979Z,emu198x-runtime-spectravideo-svi-328,0.48.8,0,0,https://github.com/emu198x/spectravideo-svi-328,Spectravideo SVI-328 family metadata and headless runtime wrapper
+2026-12-01T17:14:35.781417Z,emu198x-common-sord-m5,0.48.8,0,0,https://github.com/emu198x/sord-m5,Shared Sord M5 wiring with compile-time board selection
+2026-12-01T17:16:07.315487Z,rils_syntax_macros,0.4.0,0,0,https://github.com/rils-lang/rils,Procedural syntax helpers for the Rils language
+2026-12-01T17:16:18.4863Z,rils_syntax,0.4.0,0,0,https://github.com/rils-lang/rils,"Shared lexer, parser, AST, and syntax types for Rils"
+2026-12-01T17:16:22.609577Z,typo-code,0.1.1,0,0,https://github.com/TheFreeIntelligenceCompany/typo,"Fast, standalone Rust coding-agent harness (originally based on Pi 1.0.0)"
+2026-12-01T17:16:29.799572Z,rils_builtins_macros,0.4.0,0,0,https://github.com/rils-lang/rils,Compile-time declarations for Rils built-ins
+2026-12-01T17:16:39.770548Z,rils_host,0.4.0,0,0,https://github.com/rils-lang/rils,Shared host contract and manifest model for the Rils toolchain
+2026-12-01T17:16:49.572658Z,rils_stdlib_macros,0.4.0,0,0,https://github.com/rils-lang/rils,Procedural macros for Rust-backed Rils standard-library declarations
+2026-12-01T17:20:10.247564Z,gargouille,0.0.0,0,0,https://github.com/axel7083/gargouille,"A desktop workbench for GitHub, GitLab and Jira notifications. Early development: this release reserves the name."
