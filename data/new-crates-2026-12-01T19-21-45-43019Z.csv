@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T18:22:37.034085Z,rils_runtime,0.4.0,0,0,https://github.com/rils-lang/rils,"Runtime values, interpreter, and host execution for the Rils scripting language"
+2026-12-01T18:27:56.665666Z,nederland-paspoort-nummer,0.1.0,0,0,https://github.com/publicprojects-io/nederland-paspoort-nummer-with-rust,"Validate the National Passport Number of Netherlands: format, embedded date and check digit where published."
+2026-12-01T18:31:42.81975Z,cdk-rsx-crypto-rsa,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Fixed-profile RSA-PSS public signature verification
+2026-12-01T18:39:00.302338Z,nigeria-national-identification-number,0.1.0,0,0,https://github.com/publicprojects-io/nigeria-national-identification-number-with-rust,"Validate the National Identification Number (NIN) of Nigeria: format, embedded date and check digit where published."
+2026-12-01T18:40:52.766456Z,kitbuf,0.2.0,0,0,https://github.com/fornwall/kitbuf,"A full-screen pixel canvas in the terminal, drawn with the kitty graphics protocol"
+2026-12-01T18:41:34.200408Z,jez,0.1.0,0,0,https://github.com/Hyphonical/Jez,Lossless LLM-powered text compression via neural arithmetic coding. Pure-Rust single binary on the Burn Flex backend.
+2026-12-01T18:41:46.744119Z,cdk-rsx-crypto-saber,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Round-3 LightSABER and SABER key encapsulation
+2026-12-01T18:42:00.372274Z,mittelblau,0.1.0,0,0,https://github.com/himmelblau-idm/mittelblau,Entra ID-compatible authentication server implementation
+2026-12-01T18:43:15.334333Z,fallible-collections2,0.1.0,0,0,,A fallible no-panic variant of standard Rust structs (forked from Rust 1.99.0 core library)
+2026-12-01T18:43:30.082758Z,toshiba-vfd,0.1.0,0,0,https://github.com/gusarctl/toshiba-vfd-rs,"Toshiba VF-nC3 inverter over Modbus RTU: its registers as types, no_std, any transport"
+2026-12-01T18:48:29.430917Z,wavegraph-adsr,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,"Sample-clocked attack, decay, sustain and release envelopes for WaveGraph"
+2026-12-01T18:49:30.722673Z,short_cache,0.1.1,0,0,https://github.com/gocfun/short-cache,Bounded in-process TTL/LRU cache with Redis Pub/Sub invalidation
+2026-12-01T18:50:07.139435Z,nihon-kojin-bango,0.1.0,0,0,https://github.com/publicprojects-io/nihon-kojin-bango-with-rust,"Validate the Individual Number (My Number) of Japan: format, embedded date and check digit where published."
+2026-12-01T18:50:31.236049Z,wavegraph-arp,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,A frame-clocked MIDI arpeggiator for WaveGraph patches
+2026-12-01T18:50:44.545705Z,wavegraph-lfo,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,A frame-clocked control-rate LFO for WaveGraph patches
+2026-12-01T18:50:55.136948Z,wavegraph-fx,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Allocation-free shared send effects for WaveGraph
+2026-12-01T18:51:51.922527Z,cdk-rsx-crypto-symmetric,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,"Symmetric encryption, authentication and AEAD primitives for CDK RSX"
+2026-12-01T18:57:27.469577Z,linemodem,0.1.0,0,0,https://gitlab.com/offhook/linemodem,"Software modem for telephone-line signalling over 8 kHz audio: tones, DTMF, FSK, and SIA alarm formats (DC-03, DC-04, Contact ID)"
+2026-12-01T19:01:10.530672Z,norge-fodselsnummer,0.1.0,0,0,https://github.com/publicprojects-io/norge-fodselsnummer-with-rust,"Validate the Birth Number / 11-digit Personal ID of Norway: format, embedded date and check digit where published."
+2026-12-01T19:01:56.609854Z,cdk-rsx-macros,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Canister entry-point and service macros for CDK RSX
+2026-12-01T19:02:20.218015Z,linescope,0.1.0,0,0,https://gitlab.com/offhook/linescope,"Analyses captured and recorded calls for in-band signalling (SIA alarm formats, Contact ID, fax over G.711 and T.38), with checks against the standards"
+2026-12-01T19:04:32.096488Z,unikit-bridge-macros,0.13.0,0,0,https://github.com/loopy-lim/unikit-bridge,Rust → TypeScript bridge framework with auto-generated type-safe clients
+2026-12-01T19:04:45.402241Z,unikit-bridge,0.13.0,0,0,https://github.com/loopy-lim/unikit-bridge,Rust → TypeScript bridge framework with auto-generated type-safe clients
+2026-12-01T19:05:27.345814Z,durable-workflow-laravel,0.1.0,0,0,https://github.com/durable-workflow/sdk-rust,Laravel for Rust integration for the Durable Workflow Rust SDK
+2026-12-01T19:05:54.434204Z,voxcpm-au-timepitch,0.1.0,0,0,https://github.com/tyrchen/voxcpm-rs,Safe Rust wrapper around macOS AudioToolbox AUNewTimePitch & AUVarispeed (iMovie-grade Preserve Pitch)
+2026-12-01T19:05:55.423427Z,voxcpm-rs-core,0.1.0,0,0,https://github.com/tyrchen/voxcpm-rs,Apple Silicon MLX inference engine for VoxCPM2 text-to-speech and voice cloning.
+2026-12-01T19:05:57.629186Z,voxcpm-cli,0.2.0,0,0,https://github.com/tyrchen/voxcpm-rs,"Unified Apple Silicon MLX CLI, Studio WebUI, and HTTP streaming TTS server (`voxcpm`) for VoxCPM2."
+2026-12-01T19:05:58.576366Z,voxcpm-rs-server,0.0.0,0,0,https://github.com/tyrchen/voxcpm-rs,Local HTTP and streaming PCM TTS daemon for VoxCPM2 on Apple Silicon MLX.
+2026-12-01T19:08:48.898024Z,bevy_mod_commands,0.1.0,0,0,https://github.com/eira-fransham/seismon,"Console-style commands, cvars, aliases and +/- actions for Bevy, with clap-based argument parsing"
+2026-12-01T19:08:51.975479Z,lined,0.1.0,0,0,https://github.com/eira-fransham/lined,A library offering readline-like functionality.
+2026-12-01T19:08:53.541987Z,seismon-bsp,0.4.0,0,0,https://github.com/eira-fransham/seismon,Seismon's fork of `bevy_trenchbroom`
+2026-12-01T19:08:54.903708Z,seismon-utils,0.4.0,0,0,https://github.com/eira-fransham/seismon,General utilities for Seismon
+2026-12-01T19:09:00.119312Z,bevy_mod_atlas_text,0.1.0,0,0,https://github.com/eira-fransham/seismon,"Bitmap-font text drawn from a texture atlas of glyphs, in the style of Quake's conchars"
+2026-12-01T19:12:01.482212Z,cdk-rsx-memory-abi-derive,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Derives for CDK RSX retained-memory contracts
+2026-12-01T19:12:15.443919Z,osterreich-sozialversicherungsnummer,0.1.0,0,0,https://github.com/publicprojects-io/osterreich-sozialversicherungsnummer-with-rust,"Validate the Social Insurance Number (SVNR) of Austria: format, embedded date and check digit where published."
+2026-12-01T19:13:04.174337Z,hyperlane-plugin-audit,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A tamper-evident SHA-256 hash-chained security audit trail plugin for the Hyperlane framework with bounded in-memory ring-buffer sink, pluggable AuditSink trait, header redaction, and chain integrity…"
+2026-12-01T19:13:08.976291Z,hyperlane-plugin-body-limit,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-allocation granular request payload size enforcement plugin for the Hyperlane framework supporting global, segment-bounded path prefix, and MIME-type limits with prebuilt 413 Payload Too Large…"
+2026-12-01T19:13:13.769839Z,hyperlane-plugin-canary,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A deterministic feature-flag, A/B testing, and progressive canary rollout plugin for the Hyperlane framework with XxHash3_64 basis-point sticky bucketing, header overrides, Context CanaryDecision inj…"
+2026-12-01T19:13:25.608848Z,hyperlane-plugin-env,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-dependency .env parser, layered typed environment configuration loader, redacting SecretValue wrapper, and HYPERLANE_* ServerConfig builder plugin for the Hyperlane framework."
+2026-12-01T19:13:27.939937Z,hyperlane-plugin-etag,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"An opt-in automatic ETag and HTTP conditional request plugin for the Hyperlane framework providing strong/weak XxHash3_64 entity tags, zero-allocation If-None-Match 304 Not Modified, and If-Match 412…"
+2026-12-01T19:16:27.788269Z,hyperlane-plugin-graphql,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-external-parser GraphQL over HTTP plugin for the Hyperlane framework featuring a recursive-descent GraphQL query parser, depth and complexity DoS limits, XxHash3_64 query/mutation resolver reg…"
+2026-12-01T19:17:40.381795Z,seiva-grpc,0.2.5,0,0,https://github.com/ngolacloud/seiva,Delonix Seiva — gRPC artefact generation (proto3 + tonic Status) from a facade descriptor. DORM-free.
+2026-12-01T19:17:41.760097Z,seiva-sql-ambient-tx,0.2.5,0,0,https://github.com/ngolacloud/seiva,"Delonix Seiva — the ambient-transaction seam (task-local transaction holder) shared by the handle-based SQL adapters (seiva-data-sqlx, seiva-data-seaorm)."
+2026-12-01T19:18:27.627967Z,seiva-data-sqlx,0.2.5,0,0,https://github.com/ngolacloud/seiva,"Delonix Seiva — the sqlx reference data-layer adapter (ADR 0030): UnitOfWork, ambient transaction and outbox over sqlx/Postgres."
+2026-12-01T19:21:19.397648Z,lgwks_larry_contracts,0.0.3,0,0,https://github.com/Logical-Works-Inc/larry,Typed command/event/effect/terminal contracts and the finite run-state model for Larry (spec C02).
+2026-12-01T19:21:24.856798Z,lgwks_larry_runtime,0.0.3,0,0,https://github.com/Logical-Works-Inc/larry,"The Larry runtime: bounded journal, deterministic tick, admission and authorization gate, effect lifecycle and replay (spec C02)."
+2026-12-01T19:21:44.926683Z,lgwks_larry,0.0.3,0,0,https://github.com/Logical-Works-Inc/larry,"Larry, the always-on harness organ of Logic OS: a terminal agent that asks before every step, its executor, model client and MCP server"
