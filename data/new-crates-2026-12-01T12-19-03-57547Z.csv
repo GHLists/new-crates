@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T11:21:55.926077Z,podvm-supervise,0.0.0,0,0,https://github.com/PodUtils/podvm,Process supervisor helper for podvm (name reserved)
+2026-12-01T11:22:35.710511Z,anabasis,0.7.2,0,0,https://github.com/IsraelAraujo70/anabasis,Derives TLA+ models from a NestJS + Prisma backend and model-checks promises about it
+2026-12-01T11:23:17.347362Z,crashview,0.1.1,0,0,https://github.com/right-ward/crashview,Crash capture plus a next-launch crash screen for Rust apps and games (Android + desktop)
+2026-12-01T11:23:23.622241Z,frivane-browser-profile,0.1.0,0,0,https://github.com/Frivane/frivane-browser-profile,"Measured browser profiles with explicit provenance, capture gaps and optional offline verification"
+2026-12-01T11:23:32.837064Z,kestrel-client,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,MQTT 5 client: a no_std sans-I/O core (for microcontrollers) plus an optional tokio adapter
+2026-12-01T11:24:43.997762Z,france-numero-d-identification-au-repertoire,0.1.0,0,0,https://github.com/publicprojects-io/france-numero-d-identification-au-repertoire-with-rust,"Validate the French Social Security Number (NIR) of France: format, embedded date and check digit where published."
+2026-12-01T11:26:07.50021Z,http-semantics,0.0.0,0,0,https://github.com/al8n/fulmar,"Version-independent HTTP semantics (RFC 9110): field grammar, media types, content negotiation, dates, validators, conditional requests, range requests, authentication fields, status codes. no_std, n…"
+2026-12-01T11:26:32.072112Z,h1-proto,0.0.0,0,0,https://github.com/al8n/fulmar,"Sans-I/O HTTP/1.1 connection state machine (RFC 9110/9112; no_std, no_alloc capable, panic-free)."
+2026-12-01T11:26:43.734838Z,h2-proto,0.0.0,0,0,https://github.com/al8n/fulmar,"Sans-I/O HTTP/2 connection state machine (RFC 9113/7541/8441; no_std, no_alloc capable, panic-free)."
+2026-12-01T11:27:00.872489Z,h3-proto,0.0.0,0,0,https://github.com/al8n/fulmar,"Sans-I/O HTTP/3 Extended-CONNECT tunnel state machine (RFC 9114/9204/9220; no_std, no_alloc capable, panic-free)."
+2026-12-01T11:27:17.387827Z,websocket-proto,0.0.0,0,0,https://github.com/al8n/fulmar,"Sans-I/O WebSocket protocol state machines (RFC 6455/7692/8441/9220; no_std, no_alloc capable, panic-free)."
+2026-12-01T11:27:44.523932Z,dis_selfbot,0.1.0,0,0,,discordselfbot (dis_selfbot) - Full async Rust SDK for Discord Selfbot / User Accounts (Gateway v10 + REST + SuperProperties + 1-to-1 discord.py-self modules)
+2026-12-01T11:28:46.535519Z,fulmar-trace,0.0.0,0,0,https://github.com/al8n/fulmar,Zero-cost tracing shim for the fulmar WebSocket family.
+2026-12-01T11:28:55.914955Z,smns,0.1.0,0,0,https://github.com/mandragorblch/smns-rs,smns rust lib
+2026-12-01T11:28:57.384776Z,ferroui-controls-teaching-tip,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The TeachingTip of FerroUI, a port of the control of WinUI on a popup, with its own control theme"
+2026-12-01T11:29:26.83402Z,realnative-purchases,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,RealNative module: in-app purchases with StoreKit 2 on iOS and Google Play Billing on Android.
+2026-12-01T11:31:05.994246Z,pushups-token,0.1.0,0,0,https://github.com/LucaCappelletti94/pushups,"The push token pushups reports and an app server sends to, shared by pushups and pushups-sender"
+2026-12-01T11:31:08.351599Z,pushups-sender,0.1.0,0,0,https://github.com/LucaCappelletti94/pushups,"Encrypt pushes for a pushups token on the app's server, the RFC 8291 aes128gcm body the transports carry"
+2026-12-01T11:31:29.66492Z,math-graph,0.1.0,0,0,,"Typed graph theory on CSR: construction-validated invariants, reachability algebra with law harnesses, Warshall oracle"
+2026-12-01T11:31:54.92538Z,podvm-windows,0.0.0,0,0,https://github.com/PodUtils/podvm,Windows guest and tools helper for podvm (name reserved)
+2026-12-01T11:32:00.668948Z,teraranger-evo,0.2.0,0,0,https://github.com/sunsided/terabee-teraranger,"no_std drivers for the Terabee TeraRanger Evo Mini, single-pixel Evo and Evo 64px time-of-flight sensors"
+2026-12-01T11:33:45.00441Z,kestrel-mqtt,0.1.0,0,0,https://github.com/mtilocca/kestrel-mqtt,"The `kestrel` command: broker, pub, sub, health, completions"
+2026-12-01T11:35:54.933858Z,bevy_billboard,0.1.0,0,0,https://github.com/eira-fransham/bevy_billboard.git,Billboard text and texture support for bevy
+2026-12-01T11:36:36.499663Z,ghana-card-personal-identification-number,0.1.0,0,0,https://github.com/publicprojects-io/ghana-card-personal-identification-number-with-rust,"Validate the Ghana Card Personal Identification Number (PIN) of Ghana: format, embedded date and check digit where published."
+2026-12-01T11:38:48.588926Z,landing-agent,0.1.0,0,0,https://github.com/asckaya/Landing,"Ultra-lightweight Rust VPS telemetry, monthly traffic-quota, and edge-probe agent for Landing"
+2026-12-01T11:40:06.27218Z,cpui-router,0.1.0,0,0,https://github.com/ohos-rs/cpui-router,"A declarative routing library for CPUI applications, inspired by gpui-router and React Router."
+2026-12-01T11:47:18.058222Z,laravel-mongodb-macros,0.1.0,0,0,https://github.com/lewislewin/laravel-mongodb,Procedural macros for laravel-mongodb. Depend on `laravel-mongodb` instead.
+2026-12-01T11:47:20.769488Z,laravel-mongodb,0.1.0,0,0,https://github.com/lewislewin/laravel-mongodb,"MongoDB for Laravel for Rust: documents, a typed query builder, and cache, session, queue, auth and validation drivers."
+2026-12-01T11:47:29.309167Z,hors-service,0.1.0,0,0,https://codeberg.org/gwenlg/hors-service,A minimalist Rust service to return 503 Service Unavailable responses during backend outages.
+2026-12-01T11:47:45.051007Z,guatemala-codigo-unico-de-identificacion,0.1.0,0,0,https://github.com/publicprojects-io/guatemala-codigo-unico-de-identificacion-with-rust,"Validate the Unique Identification Code (CUI) of Guatemala: format, embedded date and check digit where published."
+2026-12-01T11:48:41.137204Z,rmux-bootstrap,0.11.0,0,0,https://github.com/Helvesec/rmux,Internal daemon startup coordination shared by RMUX runtime clients.
+2026-12-01T11:49:07.100664Z,flashflip,0.0.0,0,0,https://github.com/aeolionics-rs/flashflip,"Placeholder for small data kept power-fail safe in two pages of NOR flash, in development"
+2026-12-01T11:49:09.558742Z,flashflip-log,0.0.0,0,0,https://github.com/aeolionics-rs/flashflip,"Placeholder for a power-fail safe change log in two pages of NOR flash, in development"
+2026-12-01T11:49:11.844089Z,flashflip-settings,0.0.0,0,0,https://github.com/aeolionics-rs/flashflip,"Placeholder for power-fail safe settings in two pages of NOR flash, in development"
+2026-12-01T11:49:22.520831Z,cpui-motion,0.1.0,0,0,https://github.com/ohos-rs/cpui-motion,"State-driven, velocity-preserving, zero-allocation animation library for CPUI."
+2026-12-01T11:51:59.798118Z,fulmar-h1,0.0.0,0,0,https://github.com/al8n/fulmar,Async HTTP/1.1 client and server driver built over h1-proto.
+2026-12-01T11:52:16.214503Z,fulmar-h2,0.0.0,0,0,https://github.com/al8n/fulmar,Async HTTP/2 and RFC 8441 Extended-CONNECT driver built over h2-proto.
+2026-12-01T11:58:01.099086Z,eg-pms-ctl,1.0.0,0,0,https://github.com/anlumo/eg-pms-ctl,Switch the outlets of EnerGenie EG-PMS / EG-PM2 USB power strips
+2026-12-01T11:58:19.251097Z,fulmar-h3,0.0.0,0,0,https://github.com/al8n/fulmar,Async HTTP/3 and RFC 9220 Extended-CONNECT driver built over h3-proto.
+2026-12-01T11:58:53.431273Z,hanguk-jumin-deungnok-beonho,0.1.0,0,0,https://github.com/publicprojects-io/hanguk-jumin-deungnok-beonho-with-rust,"Validate the Resident Registration Number (RRN) of South Korea: format, embedded date and check digit where published."
+2026-12-01T12:00:53.314438Z,jobjourney-mcp,4.1.0,0,0,https://github.com/Rorogogogo/jobjourney-claude-plugin,JobJourney MCP server: a small native binary that MCP hosts launch directly
+2026-12-01T12:02:56.281313Z,previewer,0.1.0,0,0,https://github.com/SoniruSandes/glimpse,"Ask a running Glimpse / Quick Look previewer to show a file: client library, CLI and wire protocol (no dependencies)"
+2026-12-01T12:07:16.030109Z,laravel-docs,0.1.0,0,0,https://github.com/RanaMoizHaider/laravel-docs,"A documentation site and API reference for Laravel Rust applications: Markdown guides, an OpenAPI document built from your routes, and plain-text pages for AI agents"
+2026-12-01T12:07:56.095001Z,keymule,0.21.0,0,0,https://github.com/Rorogogogo/keymule,Let AI coding agents use your API tokens and passwords without ever seeing them
+2026-12-01T12:10:19.976672Z,fulmar-reactor,0.0.0,0,0,https://github.com/al8n/fulmar,Runtime-agnostic (tokio + smol) async WebSocket driver (client + server).
+2026-12-01T12:11:16.164702Z,teraranger-evo-registers,0.1.0,0,0,https://github.com/sunsided/terabee-teraranger,"Typed I²C command map of the Terabee TeraRanger Evo sensors (Evo Mini and single-pixel Evo), built on hardware-registers"
+2026-12-01T12:12:16.755355Z,nocompiler-asm,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"Instruction encoders for x86-64 and AArch64, the inverse of the decoders in nocompiler-arch."
+2026-12-01T12:12:19.489549Z,nocompiler-db,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,nocompiler — content anchors and the git-mergeable annotation log.
+2026-12-01T12:12:21.796513Z,nocompiler-ir,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler — the intermediate representation, its lifters and its interpreter."
+2026-12-01T12:12:24.14261Z,nocompiler-decomp,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler — expression rebuilding, structuring and C emission."
+2026-12-01T12:12:26.327924Z,nocompiler-diff,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,nocompiler — matching functions across two builds.
+2026-12-01T12:16:26.677122Z,instinct-cli,0.2.0,0,0,https://github.com/koscak-labs/instinct,"Local-first RAG memory for AI agents. Give Claude Code, Codex and MCP agents the methods your last agent earned, backed by embedded Helix DB."
+2026-12-01T12:18:36.633018Z,fulmar-compio,0.0.0,0,0,https://github.com/al8n/fulmar,"compio-native async WebSocket driver (client + server), thread-per-core."

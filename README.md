@@ -8,89 +8,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 11:19 UTC
+## Latest list — 2026-12-01 12:19 UTC
 
-New crates published between 2026-12-01 10:19 UTC and 2026-12-01 11:19 UTC.
+New crates published between 2026-12-01 11:19 UTC and 2026-12-01 12:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T11-19-58-298598Z.csv)
+[Full CSV](data/new-crates-2026-12-01T12-19-03-57547Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 10:19:07 | [ferroui-controls-split-menu](https://crates.io/crates/ferroui-controls-split-menu) | 0.6.0 | 0 | The SplitMenuFlyoutItem of FerroUI, a menu item with a primary action and a sub… |
-| 2026-12-01 10:19:31 | [raturl](https://crates.io/crates/raturl) | 0.1.0 | 0 | A TUI for making HTTP requests |
-| 2026-12-01 10:21:54 | [podvm-dispatch](https://crates.io/crates/podvm-dispatch) | 0.0.0 | 0 | Tier dispatch for podvm (name reserved) |
-| 2026-12-01 10:22:22 | [zealakit-pdf-common](https://crates.io/crates/zealakit-pdf-common) | 1.0.0-beta.1 | 0 | Shared PDF limits, affine transforms, structured errors, and single-threaded Wa… |
-| 2026-12-01 10:22:50 | [zealakit-pdf-core](https://crates.io/crates/zealakit-pdf-core) | 1.0.0-beta.1 | 0 | Pure-Rust/Wasm PDF parser, extractor, manipulator, form filler, HTML/Markdown/L… |
-| 2026-12-01 10:23:06 | [brokk-bifrost-flow-api](https://crates.io/crates/brokk-bifrost-flow-api) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:23:16 | [brokk-bifrost-flow-lib](https://crates.io/crates/brokk-bifrost-flow-lib) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:23:20 | [zealakit-pdf-render](https://crates.io/crates/zealakit-pdf-render) | 1.0.0-beta.1 | 0 | Pure-Rust tiny-skia PDF page rasterizer (PNG, JPEG, WebP, raw RGBA) for zealaki… |
-| 2026-12-01 10:23:21 | [brokk-bifrost-language-registry](https://crates.io/crates/brokk-bifrost-language-registry) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:23:26 | [brokk-bifrost-policy-api](https://crates.io/crates/brokk-bifrost-policy-api) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:23:30 | [brokk-bifrost-resolution-api](https://crates.io/crates/brokk-bifrost-resolution-api) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:23:40 | [zealakit-pdf](https://crates.io/crates/zealakit-pdf) | 1.0.0-beta.1 | 0 | Unified pure-Rust PDF parser, generator, PAdES signer, PDF/A-2b converter, and… |
-| 2026-12-01 10:24:38 | [spatie-laravel-feed](https://crates.io/crates/spatie-laravel-feed) | 0.1.0 | 0 | Generate Atom, RSS and JSON feeds |
-| 2026-12-01 10:25:05 | [boltz-computer](https://crates.io/crates/boltz-computer) | 0.1.1 | 0 | Computer use: inspect and drive desktop app windows through accessibility trees… |
-| 2026-12-01 10:26:07 | [masakoz-msquic](https://crates.io/crates/masakoz-msquic) | 2.7.0-beta | 0 | Masahiro Kozuka's fork of Microsoft implementation of the IETF QUIC protocol |
-| 2026-12-01 10:26:49 | [plumbset-ifc](https://crates.io/crates/plumbset-ifc) | 0.2.0 | 0 | Fast IFC (STEP Part-21) reader with the official IFC2X3/IFC4/IFC4X3 EXPRESS sch… |
-| 2026-12-01 10:29:13 | [eire-individual-health-identifier](https://crates.io/crates/eire-individual-health-identifier) | 0.1.0 | 0 | Validate the Individual Health Identifier (IHI) of Eire: format, embedded date… |
-| 2026-12-01 10:30:47 | [erek-pkg](https://crates.io/crates/erek-pkg) | 0.1.0-alpha.1 | 0 | In-memory, unpack-only reader for OpenHarmony HAP/HSP/APP/HQF containers (restr… |
-| 2026-12-01 10:30:53 | [erek-abc-isa](https://crates.io/crates/erek-abc-isa) | 0.1.0-alpha.1 | 0 | Pure Safe Rust API for ArkCompiler bytecode ISA (decode, encode, relocate, vers… |
-| 2026-12-01 10:30:58 | [erek-ir](https://crates.io/crates/erek-ir) | 0.1.0-alpha.1 | 0 | The SSA IR — format-independent program representation (design/ir.md) |
-| 2026-12-01 10:31:02 | [erek](https://crates.io/crates/erek) | 0.1.0-alpha.1 | 0 | EREK (ECMAScript Reverse Engineering Kit) — unified bytecode lifting, SSA IR, s… |
-| 2026-12-01 10:31:56 | [podvm-enter](https://crates.io/crates/podvm-enter) | 0.0.0 | 0 | Container entry helper for podvm (name reserved) |
-| 2026-12-01 10:33:48 | [brokk-bifrost-rql-api](https://crates.io/crates/brokk-bifrost-rql-api) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:35:33 | [tomte-core](https://crates.io/crates/tomte-core) | 0.0.2 | 0 | Pure Tomte domain core: zero I/O, zero wall-clock reads |
-| 2026-12-01 10:35:36 | [tomted](https://crates.io/crates/tomted) | 0.0.2 | 0 | Tomte daemon |
-| 2026-12-01 10:35:39 | [tomte](https://crates.io/crates/tomte) | 0.0.2 | 0 | Tomte: an evidence-driven change authorization engine for coding agents (CLI) |
-| 2026-12-01 10:39:41 | [crossfoot](https://crates.io/crates/crossfoot) | 0.1.0 | 0 | Crossfoot XBRL engine: load, validate and convert XBRL and Inline XBRL |
-| 2026-12-01 10:40:20 | [ellada-dematerialised-securities-system](https://crates.io/crates/ellada-dematerialised-securities-system) | 0.1.0 | 0 | Validate the Dematerialised Securities System (DSS) Investor Share Code of Gree… |
-| 2026-12-01 10:41:22 | [realnative-http](https://crates.io/crates/realnative-http) | 0.1.0-alpha.1 | 0 | RealNative module: HTTP through the native stacks (URLSession on iOS, OkHttp on… |
-| 2026-12-01 10:41:55 | [podvm-extract](https://crates.io/crates/podvm-extract) | 0.0.0 | 0 | Image extraction helper for podvm (name reserved) |
-| 2026-12-01 10:42:03 | [realnative-storage](https://crates.io/crates/realnative-storage) | 0.1.0-alpha.1 | 0 | RealNative module: local key-value and file storage for app logic on iOS and An… |
-| 2026-12-01 10:42:14 | [realnative-notifications](https://crates.io/crates/realnative-notifications) | 0.1.0-alpha.1 | 0 | RealNative module: local notifications (schedule, replace, cancel, list) on iOS… |
-| 2026-12-01 10:42:23 | [realnative-clipboard](https://crates.io/crates/realnative-clipboard) | 0.1.0-alpha.1 | 0 | RealNative module: the system clipboard (UIPasteboard on iOS, ClipboardManager… |
-| 2026-12-01 10:42:36 | [ferroui-textmate-grammars](https://crates.io/crates/ferroui-textmate-grammars) | 0.6.0 | 0 | Optional language packages, TextMate grammars and themes for FerroUI |
-| 2026-12-01 10:42:39 | [ferroui-textmate](https://crates.io/crates/ferroui-textmate) | 0.6.0 | 0 | TextMate grammar execution, incremental tokenization and themes for FerroUI |
-| 2026-12-01 10:43:54 | [brokk-bifrost-semantic-api](https://crates.io/crates/brokk-bifrost-semantic-api) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:46:12 | [nlecloud-core](https://crates.io/crates/nlecloud-core) | 0.1.0 | 0 | Zero-trust, strongly-typed async Rust SDK for Newland IoT Cloud (NLECloud) |
-| 2026-12-01 10:46:45 | [frivane-geneva](https://crates.io/crates/frivane-geneva) | 0.1.0 | 0 | Geneva-style evolvable packet-manipulation strategies: strategy DSL, packet-act… |
-| 2026-12-01 10:47:43 | [xur-wasm](https://crates.io/crates/xur-wasm) | 0.1.6 | 0 | Xur in the browser: wasm-bindgen bindings, an in-memory filesystem, browser ver… |
-| 2026-12-01 10:48:13 | [lilyco-nlecloud](https://crates.io/crates/lilyco-nlecloud) | 0.1.0 | 0 | lnle — Lilyco 4-end (CLI / TUI / Web / MCP) Newland IoT Cloud (NLECloud) debugg… |
-| 2026-12-01 10:50:07 | [crossfoot-licence](https://crates.io/crates/crossfoot-licence) | 0.1.0 | 0 | Offline verification of Crossfoot Pro/Team/Server licence keys (CFP1, Ed25519) |
-| 2026-12-01 10:50:53 | [ounce-nce](https://crates.io/crates/ounce-nce) | 0.1.0 | 0 | Native code execution (NCE) for ounce-core on AArch64 hosts: guest code runs on… |
-| 2026-12-01 10:50:54 | [ounce-recompiler](https://crates.io/crates/ounce-recompiler) | 0.1.0 | 0 | Tier-4 native recompiler for ounce-core. All unsafe code of the project lives i… |
-| 2026-12-01 10:51:00 | [ounce-core](https://crates.io/crates/ounce-core) | 0.13.1 | 0 | ARM64 execution and verification lab: run programs on three CPU engines and com… |
-| 2026-12-01 10:51:55 | [podvm-gate](https://crates.io/crates/podvm-gate) | 0.0.0 | 0 | Gate verification harness for podvm (name reserved) |
-| 2026-12-01 10:52:57 | [realnative-speech](https://crates.io/crates/realnative-speech) | 0.1.0-alpha.1 | 0 | RealNative module: text to speech with the system voices on iOS and Android. |
-| 2026-12-01 10:54:01 | [brokk-bifrost-semantic-model](https://crates.io/crates/brokk-bifrost-semantic-model) | 0.0.0 | 0 | Reserved name for an upcoming part of brokk-bifrost; the first real release fol… |
-| 2026-12-01 10:54:17 | [tower-phalanx](https://crates.io/crates/tower-phalanx) | 0.1.0 | 0 | Hardening for tower and axum web apps in one layer: security headers, CSRF, rat… |
-| 2026-12-01 10:54:40 | [ferroui-edit](https://crates.io/crates/ferroui-edit) | 0.6.0 | 0 | FerroUI code editor control with virtualized text layout, document services and… |
-| 2026-12-01 10:54:43 | [ferroui-fonts-web](https://crates.io/crates/ferroui-fonts-web) | 0.6.0 | 0 | Web fonts for FerroUI: @font-face, the CSS Font Loading API, WOFF and WOFF2 |
-| 2026-12-01 10:54:56 | [libpfctl](https://crates.io/crates/libpfctl) | 0.1.0 | 0 | Safe Rust bindings to FreeBSD libpfctl |
-| 2026-12-01 10:55:41 | [realnative-speech-recognition](https://crates.io/crates/realnative-speech-recognition) | 0.1.0-alpha.1 | 0 | RealNative module: speech to text with the system recognizer on iOS and Android. |
-| 2026-12-01 10:59:21 | [arc-mcp](https://crates.io/crates/arc-mcp) | 0.3.0 | 0 | Read-only MCP server for discovering Arc-rs native UI components, examples and… |
-| 2026-12-01 11:00:10 | [ake](https://crates.io/crates/ake) | 2026.1.0-canary.1 | 0 | Sans I/O Append-only Storage Engine |
-| 2026-12-01 11:00:41 | [crossfoot-cli](https://crates.io/crates/crossfoot-cli) | 0.1.0 | 0 | Crossfoot command line |
-| 2026-12-01 11:00:59 | [schemaui-resvg](https://crates.io/crates/schemaui-resvg) | 0.50.1 | 0 | resvg 0.50.0 plus two upstream rendering fixes (linebender/resvg#1238, #1239),… |
-| 2026-12-01 11:01:23 | [haryx-core](https://crates.io/crates/haryx-core) | 0.3.3 | 0 | Core library of the haryx CLI: account store, credentials, usage, switching, se… |
-| 2026-12-01 11:01:48 | [haryx](https://crates.io/crates/haryx) | 0.3.3 | 0 | HaryX: a unified control center for AI coding accounts, usage and sessions |
-| 2026-12-01 11:01:56 | [podvm-measure](https://crates.io/crates/podvm-measure) | 0.0.0 | 0 | Measurement harness for podvm (name reserved) |
-| 2026-12-01 11:02:29 | [espana-codigo-de-identificacion-fiscal](https://crates.io/crates/espana-codigo-de-identificacion-fiscal) | 0.1.0 | 0 | Validate the Tax Identification Number of Spain: format, embedded date and chec… |
-| 2026-12-01 11:09:14 | [rex-client](https://crates.io/crates/rex-client) | 0.1.0 | 0 | Sync Rust client for the Rex control and terminal data protocols |
-| 2026-12-01 11:10:54 | [rs-mailkit](https://crates.io/crates/rs-mailkit) | 0.1.0 | 0 | Strictly typed, modular, and composable email composition and dispatch library… |
-| 2026-12-01 11:11:55 | [podvm-release](https://crates.io/crates/podvm-release) | 0.0.0 | 0 | Release helper for podvm (name reserved) |
-| 2026-12-01 11:12:45 | [naphta](https://crates.io/crates/naphta) | 0.1.0 | 0 | Unsigned integer types stored as signed SQL integers, for sqlx and diesel |
-| 2026-12-01 11:13:09 | [kestrel-topic](https://crates.io/crates/kestrel-topic) | 0.1.0 | 0 | MQTT 5 topic name and topic filter validation and matching |
-| 2026-12-01 11:13:11 | [kestrel-codec](https://crates.io/crates/kestrel-codec) | 0.1.0 | 0 | MQTT 5 packet encoder/decoder. Pure: no I/O, no async. |
-| 2026-12-01 11:13:13 | [kestrel-core](https://crates.io/crates/kestrel-core) | 0.1.0 | 0 | The router: subscriptions, fan-out, retained messages and wills |
-| 2026-12-01 11:13:15 | [kestrel-session](https://crates.io/crates/kestrel-session) | 0.1.0 | 0 | MQTT 5 connection handling on tokio: framing and the per-connection state machi… |
-| 2026-12-01 11:13:17 | [kestrel-broker](https://crates.io/crates/kestrel-broker) | 0.1.0 | 0 | The Kestrel MQTT 5 broker: configuration, listener and accept loop |
-| 2026-12-01 11:13:37 | [espana-tarjeta-sanitaria-individual](https://crates.io/crates/espana-tarjeta-sanitaria-individual) | 0.1.0 | 0 | Validate the Individual Health Card (TSI) of Spain: format, embedded date and c… |
-| 2026-12-01 11:17:00 | [realnative-photo-picker](https://crates.io/crates/realnative-photo-picker) | 0.1.0-alpha.1 | 0 | RealNative module: pick an image with the system photo picker on iOS and Androi… |
-| 2026-12-01 11:17:09 | [realnative-text-recognition](https://crates.io/crates/realnative-text-recognition) | 0.1.0-alpha.1 | 0 | RealNative module: on-device text recognition (Apple Vision on iOS, ML Kit on A… |
-| 2026-12-01 11:17:33 | [bib_getter](https://crates.io/crates/bib_getter) | 0.1.0 | 0 | Basic getter for ISBN and DOI records outputing biblatex entries |
-| 2026-12-01 11:17:50 | [ferroui-controls-flip-view](https://crates.io/crates/ferroui-controls-flip-view) | 0.6.0 | 0 | The FlipView of FerroUI, a port of the control of WinUI on Carousel, with its n… |
-| 2026-12-01 11:17:53 | [ferroui-controls-items-view](https://crates.io/crates/ferroui-controls-items-view) | 0.6.0 | 0 | The ItemsView of FerroUI, a port of WinUI's ItemsView and ItemContainer, with i… |
+| 2026-12-01 11:21:55 | [podvm-supervise](https://crates.io/crates/podvm-supervise) | 0.0.0 | 0 | Process supervisor helper for podvm (name reserved) |
+| 2026-12-01 11:22:35 | [anabasis](https://crates.io/crates/anabasis) | 0.7.2 | 0 | Derives TLA+ models from a NestJS + Prisma backend and model-checks promises ab… |
+| 2026-12-01 11:23:17 | [crashview](https://crates.io/crates/crashview) | 0.1.1 | 0 | Crash capture plus a next-launch crash screen for Rust apps and games (Android… |
+| 2026-12-01 11:23:23 | [frivane-browser-profile](https://crates.io/crates/frivane-browser-profile) | 0.1.0 | 0 | Measured browser profiles with explicit provenance, capture gaps and optional o… |
+| 2026-12-01 11:23:32 | [kestrel-client](https://crates.io/crates/kestrel-client) | 0.1.0 | 0 | MQTT 5 client: a no_std sans-I/O core (for microcontrollers) plus an optional t… |
+| 2026-12-01 11:24:43 | [france-numero-d-identification-au-repertoire](https://crates.io/crates/france-numero-d-identification-au-repertoire) | 0.1.0 | 0 | Validate the French Social Security Number (NIR) of France: format, embedded da… |
+| 2026-12-01 11:26:07 | [http-semantics](https://crates.io/crates/http-semantics) | 0.0.0 | 0 | Version-independent HTTP semantics (RFC 9110): field grammar, media types, cont… |
+| 2026-12-01 11:26:32 | [h1-proto](https://crates.io/crates/h1-proto) | 0.0.0 | 0 | Sans-I/O HTTP/1.1 connection state machine (RFC 9110/9112; no_std, no_alloc cap… |
+| 2026-12-01 11:26:43 | [h2-proto](https://crates.io/crates/h2-proto) | 0.0.0 | 0 | Sans-I/O HTTP/2 connection state machine (RFC 9113/7541/8441; no_std, no_alloc… |
+| 2026-12-01 11:27:00 | [h3-proto](https://crates.io/crates/h3-proto) | 0.0.0 | 0 | Sans-I/O HTTP/3 Extended-CONNECT tunnel state machine (RFC 9114/9204/9220; no_s… |
+| 2026-12-01 11:27:17 | [websocket-proto](https://crates.io/crates/websocket-proto) | 0.0.0 | 0 | Sans-I/O WebSocket protocol state machines (RFC 6455/7692/8441/9220; no_std, no… |
+| 2026-12-01 11:27:44 | [dis_selfbot](https://crates.io/crates/dis_selfbot) | 0.1.0 | 0 | discordselfbot (dis_selfbot) - Full async Rust SDK for Discord Selfbot / User A… |
+| 2026-12-01 11:28:46 | [fulmar-trace](https://crates.io/crates/fulmar-trace) | 0.0.0 | 0 | Zero-cost tracing shim for the fulmar WebSocket family. |
+| 2026-12-01 11:28:55 | [smns](https://crates.io/crates/smns) | 0.1.0 | 0 | smns rust lib |
+| 2026-12-01 11:28:57 | [ferroui-controls-teaching-tip](https://crates.io/crates/ferroui-controls-teaching-tip) | 0.6.0 | 0 | The TeachingTip of FerroUI, a port of the control of WinUI on a popup, with its… |
+| 2026-12-01 11:29:26 | [realnative-purchases](https://crates.io/crates/realnative-purchases) | 0.1.0-alpha.1 | 0 | RealNative module: in-app purchases with StoreKit 2 on iOS and Google Play Bill… |
+| 2026-12-01 11:31:05 | [pushups-token](https://crates.io/crates/pushups-token) | 0.1.0 | 0 | The push token pushups reports and an app server sends to, shared by pushups an… |
+| 2026-12-01 11:31:08 | [pushups-sender](https://crates.io/crates/pushups-sender) | 0.1.0 | 0 | Encrypt pushes for a pushups token on the app's server, the RFC 8291 aes128gcm… |
+| 2026-12-01 11:31:29 | [math-graph](https://crates.io/crates/math-graph) | 0.1.0 | 0 | Typed graph theory on CSR: construction-validated invariants, reachability alge… |
+| 2026-12-01 11:31:54 | [podvm-windows](https://crates.io/crates/podvm-windows) | 0.0.0 | 0 | Windows guest and tools helper for podvm (name reserved) |
+| 2026-12-01 11:32:00 | [teraranger-evo](https://crates.io/crates/teraranger-evo) | 0.2.0 | 0 | no_std drivers for the Terabee TeraRanger Evo Mini, single-pixel Evo and Evo 64… |
+| 2026-12-01 11:33:45 | [kestrel-mqtt](https://crates.io/crates/kestrel-mqtt) | 0.1.0 | 0 | The `kestrel` command: broker, pub, sub, health, completions |
+| 2026-12-01 11:35:54 | [bevy_billboard](https://crates.io/crates/bevy_billboard) | 0.1.0 | 0 | Billboard text and texture support for bevy |
+| 2026-12-01 11:36:36 | [ghana-card-personal-identification-number](https://crates.io/crates/ghana-card-personal-identification-number) | 0.1.0 | 0 | Validate the Ghana Card Personal Identification Number (PIN) of Ghana: format,… |
+| 2026-12-01 11:38:48 | [landing-agent](https://crates.io/crates/landing-agent) | 0.1.0 | 0 | Ultra-lightweight Rust VPS telemetry, monthly traffic-quota, and edge-probe age… |
+| 2026-12-01 11:40:06 | [cpui-router](https://crates.io/crates/cpui-router) | 0.1.0 | 0 | A declarative routing library for CPUI applications, inspired by gpui-router an… |
+| 2026-12-01 11:47:18 | [laravel-mongodb-macros](https://crates.io/crates/laravel-mongodb-macros) | 0.1.0 | 0 | Procedural macros for laravel-mongodb. Depend on `laravel-mongodb` instead. |
+| 2026-12-01 11:47:20 | [laravel-mongodb](https://crates.io/crates/laravel-mongodb) | 0.1.0 | 0 | MongoDB for Laravel for Rust: documents, a typed query builder, and cache, sess… |
+| 2026-12-01 11:47:29 | [hors-service](https://crates.io/crates/hors-service) | 0.1.0 | 0 | A minimalist Rust service to return 503 Service Unavailable responses during ba… |
+| 2026-12-01 11:47:45 | [guatemala-codigo-unico-de-identificacion](https://crates.io/crates/guatemala-codigo-unico-de-identificacion) | 0.1.0 | 0 | Validate the Unique Identification Code (CUI) of Guatemala: format, embedded da… |
+| 2026-12-01 11:48:41 | [rmux-bootstrap](https://crates.io/crates/rmux-bootstrap) | 0.11.0 | 0 | Internal daemon startup coordination shared by RMUX runtime clients. |
+| 2026-12-01 11:49:07 | [flashflip](https://crates.io/crates/flashflip) | 0.0.0 | 0 | Placeholder for small data kept power-fail safe in two pages of NOR flash, in d… |
+| 2026-12-01 11:49:09 | [flashflip-log](https://crates.io/crates/flashflip-log) | 0.0.0 | 0 | Placeholder for a power-fail safe change log in two pages of NOR flash, in deve… |
+| 2026-12-01 11:49:11 | [flashflip-settings](https://crates.io/crates/flashflip-settings) | 0.0.0 | 0 | Placeholder for power-fail safe settings in two pages of NOR flash, in developm… |
+| 2026-12-01 11:49:22 | [cpui-motion](https://crates.io/crates/cpui-motion) | 0.1.0 | 0 | State-driven, velocity-preserving, zero-allocation animation library for CPUI. |
+| 2026-12-01 11:51:59 | [fulmar-h1](https://crates.io/crates/fulmar-h1) | 0.0.0 | 0 | Async HTTP/1.1 client and server driver built over h1-proto. |
+| 2026-12-01 11:52:16 | [fulmar-h2](https://crates.io/crates/fulmar-h2) | 0.0.0 | 0 | Async HTTP/2 and RFC 8441 Extended-CONNECT driver built over h2-proto. |
+| 2026-12-01 11:58:01 | [eg-pms-ctl](https://crates.io/crates/eg-pms-ctl) | 1.0.0 | 0 | Switch the outlets of EnerGenie EG-PMS / EG-PM2 USB power strips |
+| 2026-12-01 11:58:19 | [fulmar-h3](https://crates.io/crates/fulmar-h3) | 0.0.0 | 0 | Async HTTP/3 and RFC 9220 Extended-CONNECT driver built over h3-proto. |
+| 2026-12-01 11:58:53 | [hanguk-jumin-deungnok-beonho](https://crates.io/crates/hanguk-jumin-deungnok-beonho) | 0.1.0 | 0 | Validate the Resident Registration Number (RRN) of South Korea: format, embedde… |
+| 2026-12-01 12:00:53 | [jobjourney-mcp](https://crates.io/crates/jobjourney-mcp) | 4.1.0 | 0 | JobJourney MCP server: a small native binary that MCP hosts launch directly |
+| 2026-12-01 12:02:56 | [previewer](https://crates.io/crates/previewer) | 0.1.0 | 0 | Ask a running Glimpse / Quick Look previewer to show a file: client library, CL… |
+| 2026-12-01 12:07:16 | [laravel-docs](https://crates.io/crates/laravel-docs) | 0.1.0 | 0 | A documentation site and API reference for Laravel Rust applications: Markdown… |
+| 2026-12-01 12:07:56 | [keymule](https://crates.io/crates/keymule) | 0.21.0 | 0 | Let AI coding agents use your API tokens and passwords without ever seeing them |
+| 2026-12-01 12:10:19 | [fulmar-reactor](https://crates.io/crates/fulmar-reactor) | 0.0.0 | 0 | Runtime-agnostic (tokio + smol) async WebSocket driver (client + server). |
+| 2026-12-01 12:11:16 | [teraranger-evo-registers](https://crates.io/crates/teraranger-evo-registers) | 0.1.0 | 0 | Typed I²C command map of the Terabee TeraRanger Evo sensors (Evo Mini and singl… |
+| 2026-12-01 12:12:16 | [nocompiler-asm](https://crates.io/crates/nocompiler-asm) | 0.1.0 | 0 | Instruction encoders for x86-64 and AArch64, the inverse of the decoders in noc… |
+| 2026-12-01 12:12:19 | [nocompiler-db](https://crates.io/crates/nocompiler-db) | 0.1.0 | 0 | nocompiler — content anchors and the git-mergeable annotation log. |
+| 2026-12-01 12:12:21 | [nocompiler-ir](https://crates.io/crates/nocompiler-ir) | 0.1.0 | 0 | nocompiler — the intermediate representation, its lifters and its interpreter. |
+| 2026-12-01 12:12:24 | [nocompiler-decomp](https://crates.io/crates/nocompiler-decomp) | 0.1.0 | 0 | nocompiler — expression rebuilding, structuring and C emission. |
+| 2026-12-01 12:12:26 | [nocompiler-diff](https://crates.io/crates/nocompiler-diff) | 0.1.0 | 0 | nocompiler — matching functions across two builds. |
+| 2026-12-01 12:16:26 | [instinct-cli](https://crates.io/crates/instinct-cli) | 0.2.0 | 0 | Local-first RAG memory for AI agents. Give Claude Code, Codex and MCP agents th… |
+| 2026-12-01 12:18:36 | [fulmar-compio](https://crates.io/crates/fulmar-compio) | 0.0.0 | 0 | compio-native async WebSocket driver (client + server), thread-per-core. |
 
 ## Data source
 
