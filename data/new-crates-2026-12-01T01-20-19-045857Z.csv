@@ -1,0 +1,29 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T00:22:13.405391Z,microrti-engine,0.1.1,0,0,https://github.com/microrti/microrti,"The HLA 4 RTI as a synchronous, deterministic state machine without I/O."
+2026-12-01T00:25:35.759155Z,pkm,0.1.0,0,0,https://github.com/combinatrix-ai/pkm,"A headless CLI for markdown knowledge bases, built for AI agents"
+2026-12-01T00:27:27.823121Z,atune_bench,0.0.0,0,0,,atune_bench
+2026-12-01T00:27:33.201848Z,withone-telegram-bot,0.1.0,0,0,,Typed telegram-bot actions for the One SDK.
+2026-12-01T00:28:46.889336Z,electra-board,0.9.2,0,0,https://github.com/ryancinsight/electra,"PCB geometry, layout constraints, copper routing and rule checks"
+2026-12-01T00:28:49.559217Z,electra-schematic,0.9.2,0,0,https://github.com/ryancinsight/electra,Hierarchical schematic connectivity and electrical rule checking
+2026-12-01T00:28:58.427117Z,electra-board-field,0.9.2,0,0,https://github.com/ryancinsight/electra,Coupled electrical and thermal models for routed copper
+2026-12-01T00:29:44.940775Z,fswitch,0.1.0,0,0,https://github.com/lg-epitech/fswitch,"Native NTFS tooling for Linux: inspect, audit, search and salvage without mounting, and convert to ext4 in place"
+2026-12-01T00:31:34.536044Z,microrti-client,0.1.1,0,0,https://github.com/microrti/microrti,Federate side of HLA 4 (IEEE 1516.1-2025): RtiAmbassador and FederateAmbassador over an abstract RTI link.
+2026-12-01T00:32:11.322012Z,atune_showcase,0.0.0,0,0,,atune_showcase
+2026-12-01T00:37:46.854025Z,withone-todoist,0.1.0,0,0,,Typed todoist actions for the One SDK.
+2026-12-01T00:41:17.857586Z,microrti,0.1.1,0,0,https://github.com/microrti/microrti,The microrti RTI server: hosts the HLA 4 engine behind Federate Protocol listeners (binary `microrti`).
+2026-12-01T00:43:39.910538Z,camtensor-core,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,"Core types, configuration and output contract for camtensor"
+2026-12-01T00:43:43.265179Z,camtensor-bitstream,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,H.264/H.265/JPEG bitstream parsing and compressed-domain motion gating
+2026-12-01T00:43:46.059467Z,camtensor-cuda,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,Dynamically loaded CUDA driver and NVDEC bindings plus preprocessing kernels
+2026-12-01T00:43:53.349861Z,camtensor-preprocess,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,"Fused colour conversion, resize, normalisation and affine crops (CPU and CUDA)"
+2026-12-01T00:44:12.211748Z,camtensor-ingest,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,RTSP ingest (retina) producing access units for camtensor
+2026-12-01T00:48:02.519925Z,withone-twilio,0.1.0,0,0,,Typed twilio actions for the One SDK.
+2026-12-01T00:49:21.365661Z,gonogo,0.1.1,0,0,https://github.com/tuphy/gonogo,Validation for Tuphy Rust projects.
+2026-12-01T00:55:19.855425Z,camtensor-decode,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,"Video decoders for camtensor: NVDEC and CPU (libavcodec, zune-jpeg)"
+2026-12-01T00:58:18.459079Z,withone-vercel,0.1.0,0,0,,Typed vercel actions for the One SDK.
+2026-12-01T01:06:33.577647Z,camtensor,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,"Camera streams to inference-ready tensors: RTSP ingest, GPU decode and fused preprocessing"
+2026-12-01T01:06:55.516249Z,adk-studio-core,3.0.0,0,0,https://github.com/zavora-ai/adk-studio,Infrastructure-free canonical project contract for ADK Studio
+2026-12-01T01:07:19.005195Z,proxenos,0.1.2,0,0,https://github.com/mateusz-klatt/proxenos,MCP delegation between coding-agent CLIs
+2026-12-01T01:14:01.717694Z,credvault-post-analytics,0.1.0,0,0,,First-party Post Analytics SDK for Rust
+2026-12-01T01:14:23.891086Z,texspace-wasm,0.4.0,0,0,https://github.com/nside/texspace,"Pure-Rust WebAssembly offline geocoding, autocomplete, reverse, and verification engine for browsers"
+2026-12-01T01:17:38.202589Z,camtensor-client,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,Client for the camtensor service: receive batches through shared memory
+2026-12-01T01:18:09.687571Z,praguedb,0.1.0,0,0,https://github.com/praguedb/prague.rs,A read-only Rust consumer for Prague caches: typed in-memory caches fed by compacted Kafka topics.
