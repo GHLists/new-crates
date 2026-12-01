@@ -1,0 +1,27 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T02:20:13.717526Z,tmpl-core,0.10.9,0,0,https://github.com/domenukk/md-tmpl,"Zero-dependency no_std foundation shared by md-tmpl and wgsl-tmpl (frontmatter, constraints, checked constant expressions, reachability, typo hints, hashing, and file stamps)"
+2026-12-01T02:20:21.17025Z,ayaml-edit,1.0.0,0,0,https://github.com/asamarts/ayaml,Verified source-preserving edits for YAML documents built on ayaml.
+2026-12-01T02:30:04.73758Z,eternalist-cartography,0.1.0,0,0,https://github.com/forever-and-ever/eternalist-cartography,"Web Mercator camera, Protomaps tile supply and layered rendering for native egui."
+2026-12-01T02:33:13.624053Z,graphics-core,0.1.0,0,0,https://github.com/techton7/graphics-core,"Shared low-level, host-agnostic WGPU graphics substrate for offscreen rendering, readback, 2D/camera math, and overlay/preview pipelines."
+2026-12-01T02:34:32.014445Z,hash-fast,0.1.0,0,0,,"Fast non-cryptographic hashing: the FxHash-family Hasher for maps and dedup tables, no_std, oracle-verified, avalanche-tested"
+2026-12-01T02:36:53.950044Z,willbooster-tree-sitter-vbnet,1.0.0,0,0,https://github.com/WillBooster/tree-sitter-vbnet,Visual Basic .NET grammar for tree-sitter
+2026-12-01T02:38:15.211729Z,lodos,0.0.1,0,0,,"Lodos 2, the game engine by CRT. The engine is not published yet; this crate holds the name."
+2026-12-01T02:38:36.328994Z,hash-gear,0.1.0,0,0,,"Gear rolling-window fingerprint with seeded tables, for content-defined chunk boundaries; no_std, oracle-verified, locality-tested"
+2026-12-01T02:43:08.541397Z,js2rust-predicate,0.1.0,0,0,https://github.com/jonathan197608/js2rust-predicate,Compile side-effect-free JavaScript predicates into a zero-allocation Rust evaluator
+2026-12-01T02:43:30.931329Z,cakemc-minecraft-transpiler,0.1.0,0,0,https://github.com/ICanGamezMC/cakemc-minecraft-transpiler,A transpiler for mcfunction files across multiple minecraft versions.
+2026-12-01T02:44:16.832697Z,egrix,0.1.0,0,0,https://github.com/juninmd/egrix,"Find leaked credentials and suspicious network destinations in AI agent transcripts. Local, offline, redacted by default."
+2026-12-01T02:44:42.123098Z,velvet-align,0.2.0,0,0,https://github.com/lwm-luminx/velvet-align,"Syllable timing for sung lyrics from audio you own, on your own Mac: Demucs vocal stem, wav2vec2 CTC forced alignment"
+2026-12-01T02:45:33.304946Z,num-linalg,0.1.0,0,0,,"Dense linear algebra with property-tested accuracy bounds: Gaussian elimination with partial pivoting, Cholesky for SPD, no-panic failure modes"
+2026-12-01T02:46:24.419843Z,behavior_graph_view,0.2.1,0,0,http://ser.yinengyun.com:10082/tech/pi_behavior_graph,行为图浏览器显示库：接收 ShowSnapshot/ShowUpdates 并在 DOM 中渲染
+2026-12-01T02:46:56.762134Z,behavior_graph_view_serve,0.2.1,0,0,http://ser.yinengyun.com:10082/tech/pi_behavior_graph,"行为图浏览器查看器 HTTP 服务：start_server(runtime, port)"
+2026-12-01T02:49:41.838939Z,ignit_animation,1.7.0,0,0,https://forgejo.sakul-flee.de/SakulFlee/Ignit,"Animation clips, skeletons, and CPU skinning for Ignit"
+2026-12-01T02:49:52.269814Z,ignit_ui_text,1.7.0,0,0,https://forgejo.sakul-flee.de/SakulFlee/Ignit,"Cosmic-text shaping, alpha glyph atlas, and text editing for Ignit UI"
+2026-12-01T02:54:23.421139Z,streamgres,0.1.0,0,0,https://github.com/juspay/streamgres/tree/streamlib,A query cache for PostgreSQL that keeps its results correct from the change feed.
+2026-12-01T02:59:35.344279Z,ignit_ui_render,1.7.0,0,0,https://forgejo.sakul-flee.de/SakulFlee/Ignit,"wgpu UI batching, clipping, and overlay rendering for Ignit UI"
+2026-12-01T03:14:33.78764Z,gxml-render,0.3.0,0,0,https://github.com/antipro/KitDesigner,GXML (XML) declarative UI render engine for gpui-kit 0.11.0
+2026-12-01T03:17:19.981737Z,netease-musicbox-core,0.5.3,0,0,https://github.com/ohmycloud/musicbox,"Core NetEase Cloud Music API client, WeAPI/EAPI crypto, storage, and LRC parser for netease-musicbox"
+2026-12-01T03:17:24.465473Z,netease-musicbox-player,0.5.3,0,0,https://github.com/ohmycloud/musicbox,"Audio playback engine with native Symphonia/Rodio, mpv IPC, and mpg123 backends for netease-musicbox"
+2026-12-01T03:17:27.021611Z,netease-musicbox-daemon,0.5.3,0,0,https://github.com/ohmycloud/musicbox,Resident Unix domain socket JSON-RPC playback daemon and single-instance lock for netease-musicbox
+2026-12-01T03:17:28.458918Z,netease-musicbox-tui,0.5.3,0,0,https://github.com/ohmycloud/musicbox,Interactive Ratatui terminal user interface for netease-musicbox
+2026-12-01T03:17:31.677489Z,netease-musicbox,0.5.3,0,0,https://github.com/ohmycloud/musicbox,A command line interface and TUI NetEase Cloud Music player written in Rust
+2026-12-01T03:17:40.985253Z,aws-sdk-amplifygen3,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS Amplify Gen 3
