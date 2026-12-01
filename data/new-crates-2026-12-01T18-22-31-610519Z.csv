@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T17:21:29.355311Z,malta-passport-number,0.1.0,0,0,https://github.com/publicprojects-io/malta-passport-number-with-rust,"Validate the National Passport Number of Malta: format, embedded date and check digit where published."
+2026-12-01T17:21:34.632051Z,m2v,0.10.1,0,0,,"Pure-Rust, zero-allocation runtime for Model2Vec static embeddings"
+2026-12-01T17:24:44.597353Z,emu198x-machine-sord-m5-ntsc,0.48.8,0,0,https://github.com/emu198x/sord-m5,Sord M5 NTSC board wiring
+2026-12-01T17:25:44.089786Z,fugaxml,0.1.0,0,0,https://github.com/joseEnrique/fugaxml,"Fast online machine learning for data streams: Hoeffding trees, adaptive random forests, drift detectors, AutoML"
+2026-12-01T17:26:26.287079Z,qiml,0.1.0,0,0,https://github.com/Sharkow1743/qiml,QIML is a general-purpose format that is meant to be human-readable
+2026-12-01T17:30:08.630203Z,cdk-rsx-candid-derive,0.10.38,0,0,https://github.com/3V-Interactive/cdk-rsx,Macros implementation of #[derive(CandidType)] for the Candid.
+2026-12-01T17:30:11.021234Z,cdk-rsx-collections-derive,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Derives for CDK RSX persistent collections
+2026-12-01T17:30:15.999987Z,cdk-rsx-compression-lz4,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Bounded LZ4 block compression for CDK RSX
+2026-12-01T17:30:21.070605Z,cdk-rsx-const-sha256,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,"Const SHA-256 for cdk-rsx contract identities, adapted from sha2-const-stable"
+2026-12-01T17:30:25.898246Z,cdk-rsx-crypto-aes,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Portable and WebAssembly SIMD AES-128 primitives
+2026-12-01T17:30:26.551307Z,rils_value,0.4.0,0,0,https://github.com/rils-lang/rils,Type-erased native value storage for the Rils runtime
+2026-12-01T17:32:30.525175Z,pivco,0.0.1,0,0,https://github.com/spiraldb/pivco,Rust implementation of the PIVCO-Huffman wavelet-tree compression codec
+2026-12-01T17:32:32.938122Z,mauritius-national-identity-card-number,0.1.0,0,0,https://github.com/publicprojects-io/mauritius-national-identity-card-number-with-rust,"Validate the National Identity Card Number of Mauritius: format, embedded date and check digit where published."
+2026-12-01T17:32:34.322726Z,rils_native,0.4.0,0,0,https://github.com/rils-lang/rils,Runtime-independent registration protocol for Rils native values
+2026-12-01T17:32:35.386097Z,weftmux-proto,0.1.0-alpha.1,0,0,https://github.com/prasenjit-net/weft,"Sans-IO codecs for the WEFT/1 protocol: frames, settings, HPACK heads, and zstd bodies"
+2026-12-01T17:32:37.405313Z,weftmux-core,0.1.0-alpha.1,0,0,https://github.com/prasenjit-net/weft,"The tokio driver for WEFT/1: HTTP over one multiplexed, compressed connection"
+2026-12-01T17:32:39.358468Z,weftmux-cluster,0.1.0-alpha.1,0,0,https://github.com/prasenjit-net/weft,"Cluster layer for WEFT/1: admission, placement, client pools, join tokens, gossip directory, and forwarding between nodes"
+2026-12-01T17:32:40.004034Z,weftmux-hyper,0.1.0-alpha.1,0,0,https://github.com/prasenjit-net/weft,"hyper glue for Weft: forward browser requests over a Weft connection, and proxy inbound requests to an upstream"
+2026-12-01T17:32:40.463896Z,weftmux,0.1.0-alpha.1,0,0,https://github.com/prasenjit-net/weft,"HTTP over one persistent, multiplexed, compressed connection (the WEFT/1 protocol): the umbrella crate"
+2026-12-01T17:33:20.863388Z,livecount,0.2.2,0,0,https://github.com/ThomasHabets/livecount,Count live viewers on a website
+2026-12-01T17:34:52.382705Z,emu198x-machine-sord-m5-pal,0.48.8,0,0,https://github.com/emu198x/sord-m5,Sord M5 PAL board wiring
+2026-12-01T17:36:42.009149Z,wgslift-cli,0.2.0,0,0,https://github.com/LargeModGames/wgslift,The wgslift command: translates Direct3D 9 era HLSL shaders to WGSL
+2026-12-01T17:39:04.262393Z,piecemeal,0.1.0,0,0,https://github.com/tobz/piecemeal,"Build Protocol Buffers messages incrementally, one field at a time, without first materializing them as Rust structs."
+2026-12-01T17:39:06.070369Z,piecemeal-build,0.1.0,0,0,https://github.com/tobz/piecemeal,"Code generator for piecemeal: turns .proto files into incremental Protocol Buffers message builders, for use from build.rs."
+2026-12-01T17:40:20.452476Z,hazard3-usb-synopsys-otg,0.2.0,0,0,https://github.com/jorgeandrecastro/Hazard3,Async Synopsys OTG USB driver for RISC-V embedded systems.
+2026-12-01T17:40:59.492473Z,open-pencil-scene-graph,0.1.0,0,0,https://github.com/open-pencil/open-pencil,"OpenPencil's scene graph semantics over .fig documents: variables, their modes, aliases, and formulas, and the values layers bind."
+2026-12-01T17:41:06.55535Z,cdk-rsx-crypto-blake3,1.8.7,0,0,https://github.com/3V-Interactive/cdk-rsx,the BLAKE3 hash function
+2026-12-01T17:42:37.996333Z,rils_stdlib,0.4.0,0,0,https://github.com/rils-lang/rils,Rust source definitions for the Rils standard library
+2026-12-01T17:43:37.031641Z,mexico-clave-unica-de-registro-de-poblacion,0.1.0,0,0,https://github.com/publicprojects-io/mexico-clave-unica-de-registro-de-poblacion-with-rust,"Validate the Unique Population Registry Code (CURP) of Mexico: format, embedded date and check digit where published."
+2026-12-01T17:45:10.059858Z,emu198x-runtime-sord-m5,0.48.8,0,0,https://github.com/emu198x/sord-m5,Sord M5 family metadata and headless runtime wrapper
+2026-12-01T17:47:54.175647Z,bcm2711-hal,0.1.0,0,0,https://github.com/Vidpic/bcm2711-hal,Bare-metal hardware abstraction layer for the Broadcom BCM2711 (Raspberry Pi 4 / CM4)
+2026-12-01T17:48:50.302362Z,atomic-snowflake,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency lock-free monotonic 64-bit Snowflake ID, 128-bit ULID, and RFC 9562 UUIDv7 generators with stack-buffered Crockford Base32 and hyphenated hex codecs."
+2026-12-01T17:48:52.09291Z,wildcard-glob,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency, zero-allocation compiled wildcard and path glob pattern matcher supporting *, **, ?, character classes, brace alternation, and multi-pattern GlobSet."
+2026-12-01T17:48:53.843897Z,ketama-hash-ring,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency consistent hashing suite implementing Jump Consistent Hash, weighted Ketama virtual-node rings, and Google Maglev O(1) lookup tables."
+2026-12-01T17:48:55.374215Z,bloom-bitset,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency probabilistic data structures: 512-bit cache-line-blocked Bloom filter, 4-bit saturating Counting Bloom filter, and HyperLogLog cardinality estimator."
+2026-12-01T17:48:57.017584Z,jitter-backoff,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency exponential backoff, full/equal/decorrelated jitter, deadline retry budgets, Retry-After header parsing, and synchronous retry execution."
+2026-12-01T17:51:14.926369Z,cdk-rsx-crypto-curve25519-dalek,4.1.3,0,0,https://github.com/3V-Interactive/cdk-rsx,A pure-Rust implementation of group operations on ristretto255 and Curve25519
+2026-12-01T17:51:56.347226Z,origami_fix,0.6.0,0,0,https://github.com/nimble-123/origami,"Rewrite engine of the origami ABAP formatter: rules, independent checks and fallback for origami fix"
+2026-12-01T17:52:35.256241Z,rils_driver,0.4.0,0,0,https://github.com/rils-lang/rils,Project source preparation and module loading for the Rils toolchain
+2026-12-01T17:54:04.009088Z,pascorust,0.3.0,0,0,https://github.com/Lejoni/pascorust,"Idiomatic Rust library for PASCO Scientific wireless BLE sensors, //code.Node, and //control.Node"
+2026-12-01T17:54:42.936186Z,misr-al-raqm-al-qawmi,0.1.0,0,0,https://github.com/publicprojects-io/misr-al-raqm-al-qawmi-with-rust,"Validate the National Number of Egypt: format, embedded date and check digit where published."
+2026-12-01T17:56:28.065221Z,utc-cron-expr,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency 5-field and 6-field POSIX/Quartz cron expression parser, O(1) bitmask matcher, and fast civil-calendar next-occurrence calculator."
+2026-12-01T18:00:07.629536Z,format198x-sinclair-zx-spectrum-scl,0.1.0,0,0,https://github.com/format198x/format198x,Sinclair SCL archives of TR-DOS files
+2026-12-01T18:00:51.592929Z,bad-apple-app,0.1.0,0,0,https://github.com/KOEGlike/hackxpansion-bad-apple,Bad Apple!! video player app for the hackxpansion console
+2026-12-01T18:01:19.952231Z,cdk-rsx-crypto-fourq,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Experimental FourQ key agreement for CDK RSX
+2026-12-01T18:02:39.630884Z,rils_execution,0.4.0,0,0,https://github.com/rils-lang/rils,Shared runtime values and execution primitives for Rils backends
+2026-12-01T18:04:47.795908Z,clipguard,0.1.0,0,0,https://github.com/darkobas2/clipguard,"Zero-read Linux clipboard status indicator, Ghostty/TUI unifier, and GNOME Shell D-Bus bridge"
+2026-12-01T18:05:43.061226Z,rhizome-cli,0.2.0,0,0,https://github.com/preset-nz/packages,"The generic rhizome command line: read, diff, validate and format any rhizome file without the app that wrote it."
+2026-12-01T18:05:48.033631Z,nederland-burgerservice-nummer,0.1.0,0,0,https://github.com/publicprojects-io/nederland-burgerservice-nummer-with-rust,"Validate the Citizen Service Number (BSN) of Netherlands: format, embedded date and check digit where published."
+2026-12-01T18:06:23.5561Z,simee-camera,0.3.0,0,0,https://github.com/kaeawc/simee,"Host camera sources for simulator and emulator devices: webcams, virtual cameras, files, synthetic patterns and other devices' screens."
+2026-12-01T18:06:24.258Z,simee-emu-container,0.3.0,0,0,https://github.com/kaeawc/simee,"Android's userspace in a container on the host kernel: the host probe, backend selection (KVM, container, TCG) and a Redroid-style launcher. Safe Rust; no unsafe."
+2026-12-01T18:06:26.007233Z,simee-emu-sparse,0.3.0,0,0,https://github.com/kaeawc/simee,Sparse files: deallocating a file's zero ranges (hole punching) on macOS and Linux.
+2026-12-01T18:06:26.407855Z,simee-emu-whpx,0.3.0,0,0,https://github.com/kaeawc/simee,"Safe wrappers over the Windows Hypervisor Platform (WHPX): the partition, guest memory mappings and vCPUs. FFI crate: unsafe is allowed here. Windows only, empty elsewhere."
+2026-12-01T18:06:26.78939Z,simee-hostclock,0.3.0,0,0,https://github.com/kaeawc/simee,"The host's raw monotonic clock in nanoseconds, comparable across processes: CLOCK_UPTIME_RAW on macOS, CLOCK_MONOTONIC on Linux."
+2026-12-01T18:06:27.329181Z,dotenv-typed,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency .env file parser, variable interpolation engine, typed environment configuration loader, and secret-redacting Debug wrapper."
+2026-12-01T18:07:58.904688Z,crossfoot-versioning,0.3.0,0,0,https://github.com/Huckcity/crossfoot,XBRL Versioning 1.0 reports: validation and generation from two DTSes (Crossfoot)
+2026-12-01T18:08:24.217055Z,crossfoot-taxonomy,0.3.0,0,0,https://github.com/Huckcity/crossfoot,"Taxonomy browsing, search and diff over an XBRL DTS (Crossfoot)"
+2026-12-01T18:11:28.364174Z,cdk-rsx-crypto-k256,0.13.4,0,0,https://github.com/3V-Interactive/cdk-rsx,"secp256k1 elliptic curve library written in pure Rust with support for ECDSA signing/verification/public-key recovery, Taproot Schnorr signatures (BIP340), Elliptic Curve Diffie-Hellman (ECDH), and g…"
+2026-12-01T18:12:15.400796Z,tauri-plugin-pushups,0.2.0,0,0,https://github.com/LucaCappelletti94/pushups,Ships the Android module and the iOS push entitlement and background mode of the pushups crate into a Tauri app
+2026-12-01T18:12:25.34919Z,simee-winpipe,0.3.0,0,0,https://github.com/kaeawc/simee,"The Win32 calls behind simee's named-pipe API transport: who the account and the pipe's server are, a client open that can't be impersonated, a pipe's access list. The only unsafe code on Windows."
+2026-12-01T18:12:36.517428Z,rils_bytecode,0.4.0,0,0,https://github.com/rils-lang/rils,"Bytecode compiler, verified format, and virtual machine for Rils"
+2026-12-01T18:16:27.224097Z,hmac-sha256-sign,11.1.0,0,0,https://github.com/crates-dev/ctares,"Zero-dependency pure-Rust SHA-256, precomputed-midstate HMAC-SHA256, HKDF-SHA256 (RFC 5869), constant-time comparison, Base64URL, signed tokens, and RFC 6238 TOTP."
+2026-12-01T18:16:52.744429Z,nederland-identiteitskaart-nummer,0.1.0,0,0,https://github.com/publicprojects-io/nederland-identiteitskaart-nummer-with-rust,"Validate the National Identity Card Number of Netherlands: format, embedded date and check digit where published."
+2026-12-01T18:19:30.237782Z,lettermint-laravel,0.1.0,0,0,https://github.com/lettermint/lettermint-laravel-rust,"Official Lettermint driver for Laravel for Rust: send email, use the Lettermint API and receive verified webhooks."
+2026-12-01T18:21:12.32378Z,aev-vm,0.1.0,0,0,https://github.com/Tknott95/KnottVM,Manage QEMU virtual machines in Rust and open their consoles in Aen
+2026-12-01T18:21:20.975832Z,gpui-fluent,0.1.0,0,0,https://github.com/winome-tech/gpui-fluent,fluent icons for gpui.rs
+2026-12-01T18:21:33.505702Z,cdk-rsx-crypto-mlkem-portable,0.5.0,0,0,https://github.com/3V-Interactive/cdk-rsx,FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard

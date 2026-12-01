@@ -8,75 +8,81 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 17:20 UTC
+## Latest list — 2026-12-01 18:22 UTC
 
-New crates published between 2026-12-01 16:21 UTC and 2026-12-01 17:20 UTC.
+New crates published between 2026-12-01 17:20 UTC and 2026-12-01 18:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T17-20-34-433519Z.csv)
+[Full CSV](data/new-crates-2026-12-01T18-22-31-610519Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 16:21:56 | [hazard3-crypto-test](https://crates.io/crates/hazard3-crypto-test) | 0.1.0 | 0 | Known-answer tests for crypto drivers in RISC-V embedded systems, including Wyc… |
-| 2026-12-01 16:21:57 | [ikit-console](https://crates.io/crates/ikit-console) | 0.3.0 | 0 | ikit: a local web console over the ikit CLI |
-| 2026-12-01 16:22:27 | [hazard3-crypto-rustcrypto](https://crates.io/crates/hazard3-crypto-rustcrypto) | 0.1.0 | 0 | RustCrypto software drivers for RISC-V embedded cryptography using hazard3-cryp… |
-| 2026-12-01 16:22:55 | [hazard3-boot](https://crates.io/crates/hazard3-boot) | 0.1.0 | 0 | Power-fail-safe bootloader for RISC-V embedded firmware, with trial boots, upda… |
-| 2026-12-01 16:24:22 | [openbao-sdk](https://crates.io/crates/openbao-sdk) | 2.3.0 | 0 | Independently maintained, typed, async Rust SDK for OpenBao |
-| 2026-12-01 16:27:43 | [flareapp-opentelemetry](https://crates.io/crates/flareapp-opentelemetry) | 0.3.0 | 0 | Sends the spans of the OpenTelemetry SDK to Flare. |
-| 2026-12-01 16:27:50 | [flareapp-laravel](https://crates.io/crates/flareapp-laravel) | 0.3.0 | 0 | Connects Flare to Laravel for Rust: errors, logs and traces. |
-| 2026-12-01 16:28:15 | [emu198x-machine-spectravideo-svi-328-ntsc](https://crates.io/crates/emu198x-machine-spectravideo-svi-328-ntsc) | 0.48.8 | 0 | Spectravideo SVI-328 NTSC board wiring |
-| 2026-12-01 16:28:59 | [neuro-io](https://crates.io/crates/neuro-io) | 0.0.2 | 0 | Electrophysiology file formats without analysis: one Recording, Dataset and Sor… |
-| 2026-12-01 16:31:49 | [puy-po](https://crates.io/crates/puy-po) | 0.0.8 | 0 | Read, write and look up gettext PO translations |
-| 2026-12-01 16:31:51 | [format198x-sinclair-zx-spectrum-pzx](https://crates.io/crates/format198x-sinclair-zx-spectrum-pzx) | 0.1.0 | 0 | Lossless Perfect ZX Tape (PZX) tape-image codec |
-| 2026-12-01 16:33:50 | [typo-json](https://crates.io/crates/typo-json) | 0.12.4 | 0 | Typo's fork of json 0.12.4 with lossless UTF-16 surrogate handling |
-| 2026-12-01 16:33:52 | [typo-windows-pipe](https://crates.io/crates/typo-windows-pipe) | 0.1.0 | 0 | Windows named pipe helper used by the Typo coding agent |
-| 2026-12-01 16:33:54 | [typo-windows-shell-job](https://crates.io/crates/typo-windows-shell-job) | 0.1.0 | 0 | Windows job object helper used by the Typo coding agent |
-| 2026-12-01 16:34:11 | [hazard3-usb-dfu](https://crates.io/crates/hazard3-usb-dfu) | 0.1.0 | 0 | USB DFU 1.1 updates for RISC-V embedded firmware using hazard3-boot. |
-| 2026-12-01 16:35:42 | [strion](https://crates.io/crates/strion) | 0.0.2 | 0 | A fast string manipulator with source map generation |
-| 2026-12-01 16:35:52 | [gflow-wire](https://crates.io/crates/gflow-wire) | 0.2.1 | 0 | Pure codec for Google Flow's batchexecute protocol: request frames, reply envel… |
-| 2026-12-01 16:35:55 | [gflow-core](https://crates.io/crates/gflow-core) | 0.2.1 | 0 | Session, browser, transport and generation logic behind the gf CLI for Google F… |
-| 2026-12-01 16:35:56 | [gflow-rs](https://crates.io/crates/gflow-rs) | 0.2.1 | 0 | gf: make videos with your Google Flow credits from the terminal. |
-| 2026-12-01 16:37:06 | [c2pa-project-core](https://crates.io/crates/c2pa-project-core) | 0.3.1 | 0 | Core C2PA ES256 provenance, EU AI Act Art. 50/53(1)(c) compliance, and determin… |
-| 2026-12-01 16:37:27 | [c2pa-project-cli](https://crates.io/crates/c2pa-project-cli) | 0.3.1 | 0 | Non-invasive C2PA Git Notes CLI (c2pa-mark, c2pa-verify) and AI coding agent MC… |
-| 2026-12-01 16:38:50 | [hazard3-usb-logger](https://crates.io/crates/hazard3-usb-logger) | 0.1.0 | 0 | Async log facade implementation over USB serial for RISC-V embedded Rust. |
-| 2026-12-01 16:40:15 | [katar](https://crates.io/crates/katar) | 0.1.1 | 0 | portable simd abstraction with runtime dispatch |
-| 2026-12-01 16:40:42 | [format198x-sinclair-zx-spectrum-trd](https://crates.io/crates/format198x-sinclair-zx-spectrum-trd) | 0.1.0 | 0 | Full-size TR-DOS disk images with checked geometry and sector access |
-| 2026-12-01 16:41:21 | [reviero](https://crates.io/crates/reviero) | 0.2.1 | 0 | safe simd-abstraction with runtime dispatch :3 |
-| 2026-12-01 16:42:38 | [qslib-core](https://crates.io/crates/qslib-core) | 0.16.0-alpha.1 | 0 | Core SCPI protocol and connection layer for QSlib (QuantStudio qPCR machines) |
-| 2026-12-01 16:48:16 | [magyarorszag-taj-szam](https://crates.io/crates/magyarorszag-taj-szam) | 0.1.0 | 0 | Validate the Social Security Identification Sign (TAJ) of Hungary: format, embe… |
-| 2026-12-01 16:51:44 | [lancet](https://crates.io/crates/lancet) | 0.2.8 | 0 | Surgical code, AST, and multi-format document search, inspection, and refactori… |
-| 2026-12-01 16:52:52 | [welt-io-strands](https://crates.io/crates/welt-io-strands) | 0.0.0 | 0 | The Strands Agents (Rust) adapter for Welt's wire contract |
-| 2026-12-01 16:53:33 | [sepal](https://crates.io/crates/sepal) | 0.3.0-alpha.0 | 0 | Runs a Svelte app compiled for the Sepal renderer in a native window |
-| 2026-12-01 16:53:53 | [kicad-pcb](https://crates.io/crates/kicad-pcb) | 0.1.1 | 0 | Read, edit and write KiCad boards (.kicad_pcb) without KiCad, checked against K… |
-| 2026-12-01 16:54:26 | [sepal-watch](https://crates.io/crates/sepal-watch) | 0.1.0 | 0 | File watching for Sepal apps: changes on disk, as events to JavaScript, with no… |
-| 2026-12-01 16:55:06 | [rpi-provider](https://crates.io/crates/rpi-provider) | 0.1.14 | 0 | Provider and browser sign-in integrations for rpi |
-| 2026-12-01 16:56:24 | [tauri-plugin-ui-sdk-core](https://crates.io/crates/tauri-plugin-ui-sdk-core) | 0.1.0 | 0 | Internal core of the unofficial tauri-plugin-ui-sdk: pending calls, local authe… |
-| 2026-12-01 16:56:31 | [tauri-plugin-ui-sdk](https://crates.io/crates/tauri-plugin-ui-sdk) | 0.1.0 | 0 | Unofficial Tauri 2 plugin, not affiliated with Vercel: lets a local MCP agent d… |
-| 2026-12-01 16:56:49 | [ui-sdk-mcp](https://crates.io/crates/ui-sdk-mcp) | 0.1.0 | 0 | Unofficial stdio MCP server for tauri-plugin-ui-sdk: lets a local agent (Claude… |
-| 2026-12-01 16:58:29 | [emu198x-machine-spectravideo-svi-328-pal](https://crates.io/crates/emu198x-machine-spectravideo-svi-328-pal) | 0.48.8 | 0 | Spectravideo SVI-328 PAL board wiring |
-| 2026-12-01 16:59:21 | [malaysia-kad-pengenalan](https://crates.io/crates/malaysia-kad-pengenalan) | 0.1.0 | 0 | Validate the MyKad Number (NRIC) of Malaysia: format, embedded date and check d… |
-| 2026-12-01 16:59:31 | [laravel-rust-lens](https://crates.io/crates/laravel-rust-lens) | 0.1.0 | 0 | Extensible developer inspector toolbar for laravel-rust applications |
-| 2026-12-01 16:59:52 | [nyagram-macros](https://crates.io/crates/nyagram-macros) | 0.1.0 | 0 | Compile-time handler adapters for Nyagram |
-| 2026-12-01 16:59:54 | [nyagram](https://crates.io/crates/nyagram) | 0.1.0 | 0 | A declarative, async Telegram bot framework |
-| 2026-12-01 17:00:30 | [libatrac](https://crates.io/crates/libatrac) | 0.1.0 | 0 | Standalone pure-Rust Sony ATRAC3 / ATRAC3+ audio decoder and ATRAC RIFF/WAVE co… |
-| 2026-12-01 17:00:49 | [librdma-sys](https://crates.io/crates/librdma-sys) | 0.1.0 | 0 | Unofficial raw bindings to Apple's RDMA over Thunderbolt verbs API (librdma.dyl… |
-| 2026-12-01 17:00:51 | [librdma-rs](https://crates.io/crates/librdma-rs) | 0.1.0 | 0 | Unofficial safe Rust wrappers for Apple's RDMA over Thunderbolt verbs API (libr… |
-| 2026-12-01 17:02:53 | [kitchen-table](https://crates.io/crates/kitchen-table) | 0.0.12 | 0 | One table for the neuro-kitchen apps: Arrow arrays with each column's role, uni… |
-| 2026-12-01 17:03:59 | [halo-rules](https://crates.io/crates/halo-rules) | 0.1.0 | 0 | A bounded JSON rule engine with expression matching, policies, and actions. |
-| 2026-12-01 17:08:56 | [vidmerger](https://crates.io/crates/vidmerger) | 0.4.3 | 0 | A wrapper around FFmpeg which simplifies merging multiple videos and adds chapt… |
-| 2026-12-01 17:09:52 | [rip-parse](https://crates.io/crates/rip-parse) | 0.1.0 | 0 | Zero-copy parsing, serialization, and etherparse PacketBuilder support for RIP… |
-| 2026-12-01 17:10:12 | [mld-parse](https://crates.io/crates/mld-parse) | 0.1.0 | 0 | Zero-copy MLD (Multicast Listener Discovery v1/v2) parsing, serialization, and… |
-| 2026-12-01 17:10:25 | [malta-national-identification-number](https://crates.io/crates/malta-national-identification-number) | 0.1.0 | 0 | Validate the National Identification Number of Malta: format, embedded date and… |
-| 2026-12-01 17:14:09 | [tourbillon-macros](https://crates.io/crates/tourbillon-macros) | 0.1.0 | 0 | Attribute macros registering benchmark functions for the tourbillon harness |
-| 2026-12-01 17:14:12 | [tourbillon](https://crates.io/crates/tourbillon) | 0.1.0 | 0 | Statistically adaptive benchmarking harness with drift-cancelling A/B compariso… |
-| 2026-12-01 17:14:29 | [emu198x-runtime-spectravideo-svi-328](https://crates.io/crates/emu198x-runtime-spectravideo-svi-328) | 0.48.8 | 0 | Spectravideo SVI-328 family metadata and headless runtime wrapper |
-| 2026-12-01 17:14:35 | [emu198x-common-sord-m5](https://crates.io/crates/emu198x-common-sord-m5) | 0.48.8 | 0 | Shared Sord M5 wiring with compile-time board selection |
-| 2026-12-01 17:16:07 | [rils_syntax_macros](https://crates.io/crates/rils_syntax_macros) | 0.4.0 | 0 | Procedural syntax helpers for the Rils language |
-| 2026-12-01 17:16:18 | [rils_syntax](https://crates.io/crates/rils_syntax) | 0.4.0 | 0 | Shared lexer, parser, AST, and syntax types for Rils |
-| 2026-12-01 17:16:22 | [typo-code](https://crates.io/crates/typo-code) | 0.1.1 | 0 | Fast, standalone Rust coding-agent harness (originally based on Pi 1.0.0) |
-| 2026-12-01 17:16:29 | [rils_builtins_macros](https://crates.io/crates/rils_builtins_macros) | 0.4.0 | 0 | Compile-time declarations for Rils built-ins |
-| 2026-12-01 17:16:39 | [rils_host](https://crates.io/crates/rils_host) | 0.4.0 | 0 | Shared host contract and manifest model for the Rils toolchain |
-| 2026-12-01 17:16:49 | [rils_stdlib_macros](https://crates.io/crates/rils_stdlib_macros) | 0.4.0 | 0 | Procedural macros for Rust-backed Rils standard-library declarations |
-| 2026-12-01 17:20:10 | [gargouille](https://crates.io/crates/gargouille) | 0.0.0 | 0 | A desktop workbench for GitHub, GitLab and Jira notifications. Early developmen… |
+| 2026-12-01 17:21:29 | [malta-passport-number](https://crates.io/crates/malta-passport-number) | 0.1.0 | 0 | Validate the National Passport Number of Malta: format, embedded date and check… |
+| 2026-12-01 17:21:34 | [m2v](https://crates.io/crates/m2v) | 0.10.1 | 0 | Pure-Rust, zero-allocation runtime for Model2Vec static embeddings |
+| 2026-12-01 17:24:44 | [emu198x-machine-sord-m5-ntsc](https://crates.io/crates/emu198x-machine-sord-m5-ntsc) | 0.48.8 | 0 | Sord M5 NTSC board wiring |
+| 2026-12-01 17:25:44 | [fugaxml](https://crates.io/crates/fugaxml) | 0.1.0 | 0 | Fast online machine learning for data streams: Hoeffding trees, adaptive random… |
+| 2026-12-01 17:26:26 | [qiml](https://crates.io/crates/qiml) | 0.1.0 | 0 | QIML is a general-purpose format that is meant to be human-readable |
+| 2026-12-01 17:30:08 | [cdk-rsx-candid-derive](https://crates.io/crates/cdk-rsx-candid-derive) | 0.10.38 | 0 | Macros implementation of #[derive(CandidType)] for the Candid. |
+| 2026-12-01 17:30:11 | [cdk-rsx-collections-derive](https://crates.io/crates/cdk-rsx-collections-derive) | 0.1.0 | 0 | Derives for CDK RSX persistent collections |
+| 2026-12-01 17:30:15 | [cdk-rsx-compression-lz4](https://crates.io/crates/cdk-rsx-compression-lz4) | 0.1.0 | 0 | Bounded LZ4 block compression for CDK RSX |
+| 2026-12-01 17:30:21 | [cdk-rsx-const-sha256](https://crates.io/crates/cdk-rsx-const-sha256) | 0.1.0 | 0 | Const SHA-256 for cdk-rsx contract identities, adapted from sha2-const-stable |
+| 2026-12-01 17:30:25 | [cdk-rsx-crypto-aes](https://crates.io/crates/cdk-rsx-crypto-aes) | 0.1.0 | 0 | Portable and WebAssembly SIMD AES-128 primitives |
+| 2026-12-01 17:30:26 | [rils_value](https://crates.io/crates/rils_value) | 0.4.0 | 0 | Type-erased native value storage for the Rils runtime |
+| 2026-12-01 17:32:30 | [pivco](https://crates.io/crates/pivco) | 0.0.1 | 0 | Rust implementation of the PIVCO-Huffman wavelet-tree compression codec |
+| 2026-12-01 17:32:32 | [mauritius-national-identity-card-number](https://crates.io/crates/mauritius-national-identity-card-number) | 0.1.0 | 0 | Validate the National Identity Card Number of Mauritius: format, embedded date… |
+| 2026-12-01 17:32:34 | [rils_native](https://crates.io/crates/rils_native) | 0.4.0 | 0 | Runtime-independent registration protocol for Rils native values |
+| 2026-12-01 17:32:35 | [weftmux-proto](https://crates.io/crates/weftmux-proto) | 0.1.0-alpha.1 | 0 | Sans-IO codecs for the WEFT/1 protocol: frames, settings, HPACK heads, and zstd… |
+| 2026-12-01 17:32:37 | [weftmux-core](https://crates.io/crates/weftmux-core) | 0.1.0-alpha.1 | 0 | The tokio driver for WEFT/1: HTTP over one multiplexed, compressed connection |
+| 2026-12-01 17:32:39 | [weftmux-cluster](https://crates.io/crates/weftmux-cluster) | 0.1.0-alpha.1 | 0 | Cluster layer for WEFT/1: admission, placement, client pools, join tokens, goss… |
+| 2026-12-01 17:32:40 | [weftmux-hyper](https://crates.io/crates/weftmux-hyper) | 0.1.0-alpha.1 | 0 | hyper glue for Weft: forward browser requests over a Weft connection, and proxy… |
+| 2026-12-01 17:32:40 | [weftmux](https://crates.io/crates/weftmux) | 0.1.0-alpha.1 | 0 | HTTP over one persistent, multiplexed, compressed connection (the WEFT/1 protoc… |
+| 2026-12-01 17:33:20 | [livecount](https://crates.io/crates/livecount) | 0.2.2 | 0 | Count live viewers on a website |
+| 2026-12-01 17:34:52 | [emu198x-machine-sord-m5-pal](https://crates.io/crates/emu198x-machine-sord-m5-pal) | 0.48.8 | 0 | Sord M5 PAL board wiring |
+| 2026-12-01 17:36:42 | [wgslift-cli](https://crates.io/crates/wgslift-cli) | 0.2.0 | 0 | The wgslift command: translates Direct3D 9 era HLSL shaders to WGSL |
+| 2026-12-01 17:39:04 | [piecemeal](https://crates.io/crates/piecemeal) | 0.1.0 | 0 | Build Protocol Buffers messages incrementally, one field at a time, without fir… |
+| 2026-12-01 17:39:06 | [piecemeal-build](https://crates.io/crates/piecemeal-build) | 0.1.0 | 0 | Code generator for piecemeal: turns .proto files into incremental Protocol Buff… |
+| 2026-12-01 17:40:20 | [hazard3-usb-synopsys-otg](https://crates.io/crates/hazard3-usb-synopsys-otg) | 0.2.0 | 0 | Async Synopsys OTG USB driver for RISC-V embedded systems. |
+| 2026-12-01 17:40:59 | [open-pencil-scene-graph](https://crates.io/crates/open-pencil-scene-graph) | 0.1.0 | 0 | OpenPencil's scene graph semantics over .fig documents: variables, their modes,… |
+| 2026-12-01 17:41:06 | [cdk-rsx-crypto-blake3](https://crates.io/crates/cdk-rsx-crypto-blake3) | 1.8.7 | 0 | the BLAKE3 hash function |
+| 2026-12-01 17:42:37 | [rils_stdlib](https://crates.io/crates/rils_stdlib) | 0.4.0 | 0 | Rust source definitions for the Rils standard library |
+| 2026-12-01 17:43:37 | [mexico-clave-unica-de-registro-de-poblacion](https://crates.io/crates/mexico-clave-unica-de-registro-de-poblacion) | 0.1.0 | 0 | Validate the Unique Population Registry Code (CURP) of Mexico: format, embedded… |
+| 2026-12-01 17:45:10 | [emu198x-runtime-sord-m5](https://crates.io/crates/emu198x-runtime-sord-m5) | 0.48.8 | 0 | Sord M5 family metadata and headless runtime wrapper |
+| 2026-12-01 17:47:54 | [bcm2711-hal](https://crates.io/crates/bcm2711-hal) | 0.1.0 | 0 | Bare-metal hardware abstraction layer for the Broadcom BCM2711 (Raspberry Pi 4… |
+| 2026-12-01 17:48:50 | [atomic-snowflake](https://crates.io/crates/atomic-snowflake) | 11.1.0 | 0 | Zero-dependency lock-free monotonic 64-bit Snowflake ID, 128-bit ULID, and RFC… |
+| 2026-12-01 17:48:52 | [wildcard-glob](https://crates.io/crates/wildcard-glob) | 11.1.0 | 0 | Zero-dependency, zero-allocation compiled wildcard and path glob pattern matche… |
+| 2026-12-01 17:48:53 | [ketama-hash-ring](https://crates.io/crates/ketama-hash-ring) | 11.1.0 | 0 | Zero-dependency consistent hashing suite implementing Jump Consistent Hash, wei… |
+| 2026-12-01 17:48:55 | [bloom-bitset](https://crates.io/crates/bloom-bitset) | 11.1.0 | 0 | Zero-dependency probabilistic data structures: 512-bit cache-line-blocked Bloom… |
+| 2026-12-01 17:48:57 | [jitter-backoff](https://crates.io/crates/jitter-backoff) | 11.1.0 | 0 | Zero-dependency exponential backoff, full/equal/decorrelated jitter, deadline r… |
+| 2026-12-01 17:51:14 | [cdk-rsx-crypto-curve25519-dalek](https://crates.io/crates/cdk-rsx-crypto-curve25519-dalek) | 4.1.3 | 0 | A pure-Rust implementation of group operations on ristretto255 and Curve25519 |
+| 2026-12-01 17:51:56 | [origami_fix](https://crates.io/crates/origami_fix) | 0.6.0 | 0 | Rewrite engine of the origami ABAP formatter: rules, independent checks and fal… |
+| 2026-12-01 17:52:35 | [rils_driver](https://crates.io/crates/rils_driver) | 0.4.0 | 0 | Project source preparation and module loading for the Rils toolchain |
+| 2026-12-01 17:54:04 | [pascorust](https://crates.io/crates/pascorust) | 0.3.0 | 0 | Idiomatic Rust library for PASCO Scientific wireless BLE sensors, //code.Node,… |
+| 2026-12-01 17:54:42 | [misr-al-raqm-al-qawmi](https://crates.io/crates/misr-al-raqm-al-qawmi) | 0.1.0 | 0 | Validate the National Number of Egypt: format, embedded date and check digit wh… |
+| 2026-12-01 17:56:28 | [utc-cron-expr](https://crates.io/crates/utc-cron-expr) | 11.1.0 | 0 | Zero-dependency 5-field and 6-field POSIX/Quartz cron expression parser, O(1) b… |
+| 2026-12-01 18:00:07 | [format198x-sinclair-zx-spectrum-scl](https://crates.io/crates/format198x-sinclair-zx-spectrum-scl) | 0.1.0 | 0 | Sinclair SCL archives of TR-DOS files |
+| 2026-12-01 18:00:51 | [bad-apple-app](https://crates.io/crates/bad-apple-app) | 0.1.0 | 0 | Bad Apple!! video player app for the hackxpansion console |
+| 2026-12-01 18:01:19 | [cdk-rsx-crypto-fourq](https://crates.io/crates/cdk-rsx-crypto-fourq) | 0.1.0 | 0 | Experimental FourQ key agreement for CDK RSX |
+| 2026-12-01 18:02:39 | [rils_execution](https://crates.io/crates/rils_execution) | 0.4.0 | 0 | Shared runtime values and execution primitives for Rils backends |
+| 2026-12-01 18:04:47 | [clipguard](https://crates.io/crates/clipguard) | 0.1.0 | 0 | Zero-read Linux clipboard status indicator, Ghostty/TUI unifier, and GNOME Shel… |
+| 2026-12-01 18:05:43 | [rhizome-cli](https://crates.io/crates/rhizome-cli) | 0.2.0 | 0 | The generic rhizome command line: read, diff, validate and format any rhizome f… |
+| 2026-12-01 18:05:48 | [nederland-burgerservice-nummer](https://crates.io/crates/nederland-burgerservice-nummer) | 0.1.0 | 0 | Validate the Citizen Service Number (BSN) of Netherlands: format, embedded date… |
+| 2026-12-01 18:06:23 | [simee-camera](https://crates.io/crates/simee-camera) | 0.3.0 | 0 | Host camera sources for simulator and emulator devices: webcams, virtual camera… |
+| 2026-12-01 18:06:24 | [simee-emu-container](https://crates.io/crates/simee-emu-container) | 0.3.0 | 0 | Android's userspace in a container on the host kernel: the host probe, backend… |
+| 2026-12-01 18:06:26 | [simee-emu-sparse](https://crates.io/crates/simee-emu-sparse) | 0.3.0 | 0 | Sparse files: deallocating a file's zero ranges (hole punching) on macOS and Li… |
+| 2026-12-01 18:06:26 | [simee-emu-whpx](https://crates.io/crates/simee-emu-whpx) | 0.3.0 | 0 | Safe wrappers over the Windows Hypervisor Platform (WHPX): the partition, guest… |
+| 2026-12-01 18:06:26 | [simee-hostclock](https://crates.io/crates/simee-hostclock) | 0.3.0 | 0 | The host's raw monotonic clock in nanoseconds, comparable across processes: CLO… |
+| 2026-12-01 18:06:27 | [dotenv-typed](https://crates.io/crates/dotenv-typed) | 11.1.0 | 0 | Zero-dependency .env file parser, variable interpolation engine, typed environm… |
+| 2026-12-01 18:07:58 | [crossfoot-versioning](https://crates.io/crates/crossfoot-versioning) | 0.3.0 | 0 | XBRL Versioning 1.0 reports: validation and generation from two DTSes (Crossfoo… |
+| 2026-12-01 18:08:24 | [crossfoot-taxonomy](https://crates.io/crates/crossfoot-taxonomy) | 0.3.0 | 0 | Taxonomy browsing, search and diff over an XBRL DTS (Crossfoot) |
+| 2026-12-01 18:11:28 | [cdk-rsx-crypto-k256](https://crates.io/crates/cdk-rsx-crypto-k256) | 0.13.4 | 0 | secp256k1 elliptic curve library written in pure Rust with support for ECDSA si… |
+| 2026-12-01 18:12:15 | [tauri-plugin-pushups](https://crates.io/crates/tauri-plugin-pushups) | 0.2.0 | 0 | Ships the Android module and the iOS push entitlement and background mode of th… |
+| 2026-12-01 18:12:25 | [simee-winpipe](https://crates.io/crates/simee-winpipe) | 0.3.0 | 0 | The Win32 calls behind simee's named-pipe API transport: who the account and th… |
+| 2026-12-01 18:12:36 | [rils_bytecode](https://crates.io/crates/rils_bytecode) | 0.4.0 | 0 | Bytecode compiler, verified format, and virtual machine for Rils |
+| 2026-12-01 18:16:27 | [hmac-sha256-sign](https://crates.io/crates/hmac-sha256-sign) | 11.1.0 | 0 | Zero-dependency pure-Rust SHA-256, precomputed-midstate HMAC-SHA256, HKDF-SHA25… |
+| 2026-12-01 18:16:52 | [nederland-identiteitskaart-nummer](https://crates.io/crates/nederland-identiteitskaart-nummer) | 0.1.0 | 0 | Validate the National Identity Card Number of Netherlands: format, embedded dat… |
+| 2026-12-01 18:19:30 | [lettermint-laravel](https://crates.io/crates/lettermint-laravel) | 0.1.0 | 0 | Official Lettermint driver for Laravel for Rust: send email, use the Lettermint… |
+| 2026-12-01 18:21:12 | [aev-vm](https://crates.io/crates/aev-vm) | 0.1.0 | 0 | Manage QEMU virtual machines in Rust and open their consoles in Aen |
+| 2026-12-01 18:21:20 | [gpui-fluent](https://crates.io/crates/gpui-fluent) | 0.1.0 | 0 | fluent icons for gpui.rs |
+| 2026-12-01 18:21:33 | [cdk-rsx-crypto-mlkem-portable](https://crates.io/crates/cdk-rsx-crypto-mlkem-portable) | 0.5.0 | 0 | FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard |
 
 ## Data source
 
