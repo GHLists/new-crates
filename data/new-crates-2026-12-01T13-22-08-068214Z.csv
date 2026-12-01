@@ -1,0 +1,37 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T12:19:21.922876Z,realnative-review,0.1.0-alpha.2,0,0,https://github.com/ovvyx/realnative,RealNative module: the system in-app rating prompt on iOS and Android.
+2026-12-01T12:19:29.551548Z,realnative-push,0.1.0-alpha.2,0,0,https://github.com/ovvyx/realnative,"RealNative module: remote push notifications (APNs on iOS, Firebase Cloud Messaging on Android)."
+2026-12-01T12:19:37.2046Z,realnative-firebase-push,0.1.0-alpha.2,0,0,https://github.com/ovvyx/realnative,RealNative module: remote push notifications through Firebase Cloud Messaging on iOS and Android.
+2026-12-01T12:19:44.738124Z,realnative-sentry,0.1.0-alpha.2,0,0,https://github.com/ovvyx/realnative,RealNative module: crash and error reports to Sentry with the native Sentry SDKs.
+2026-12-01T12:19:54.816679Z,fontaine-sdk,0.1.0,0,0,https://github.com/madesroches/fontaine,Embeddable Fontaine coding agent with a guardian model that judges every consequential tool call
+2026-12-01T12:21:12.054584Z,nocompiler-api,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,nocompiler — the library surface the CLI and the servers share.
+2026-12-01T12:22:08.286256Z,mclang4r,0.1.0,0,0,https://github.com/Gebardensprache/mclang4r,minecraft language parser
+2026-12-01T12:24:32.358592Z,cpui-ghostty,0.1.0,0,0,https://github.com/ohos-rs/cpui-ghostty,"Low-memory, high-performance Ghostty (libghostty-vt) terminal integration for CPUI."
+2026-12-01T12:25:48.305158Z,filament-rust,0.1.0-alpha.1,0,0,,Filament for Rust. Under development; not ready for use.
+2026-12-01T12:28:51.030414Z,hong-kong-identity-card,0.1.0,0,0,https://github.com/publicprojects-io/hong-kong-identity-card-with-rust,"Validate the Hong Kong Identity Card Number of Hong Kong: format, embedded date and check digit where published."
+2026-12-01T12:30:48.088398Z,nocompiler-rel,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"Equivalence of two RISC-V functions (docs/typed/relational.md): the fast Rust checker, certificate inference, and the driver that proves the equivalence (and memory safety) in Lean 4."
+2026-12-01T12:36:25.282853Z,dragonfire,0.2.0,0,0,https://gitlab.freedesktop.org/amyspark/dragonfire,Melt all the .objs with the power of dragons' fire
+2026-12-01T12:37:01.728327Z,i2p-vanity-generator,0.1.2,0,0,https://github.com/joshuavanderpoll/I2P-B32-Generator,Generate I2P .b32.i2p vanity addresses
+2026-12-01T12:37:54.309163Z,cleave-ctx,1.0.0,0,0,https://github.com/narensen/Cleave,"Zero-GPU polyglot code knowledge graph, AST+BM25F file localizer, and token-budgeted context manager for Rust, Python, and JavaScript/TypeScript"
+2026-12-01T12:39:06.46846Z,fulmar,0.0.0,0,0,https://github.com/al8n/fulmar,"Sans-I/O HTTP & WebSocket protocol cores plus pluggable async drivers, behind one umbrella crate."
+2026-12-01T12:39:54.717868Z,hrvatska-osobni-identifikacijski-broj,0.1.0,0,0,https://github.com/publicprojects-io/hrvatska-osobni-identifikacijski-broj-with-rust,"Validate the Personal Identification Number (OIB) of Croatia: format, embedded date and check digit where published."
+2026-12-01T12:40:29.769941Z,kitchen-compute,0.0.2,0,0,https://github.com/neuro-kitchen/kitchen-compute,"The neuro-kitchen compute layer: run-time choice of a CubeCL backend (wgpu, CUDA, HIP, CPU), device lifetime, launch geometry, autotune helpers and reproducible runs"
+2026-12-01T12:40:59.808316Z,nocompiler-cli,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler: memory safety (safe) and equivalence (equiv, verify) of RISC-V machine code, proved in Lean 4; and a binary analysis toolkit (load, recover functions, disassemble, decompile, diff)."
+2026-12-01T12:49:42.363156Z,tree-sitter-skip,0.1.0,0,0,https://github.com/SkipLabs/skip,Skip grammar for tree-sitter
+2026-12-01T12:50:58.353915Z,nocompiler-sla,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,Reader for Ghidra's compiled SLEIGH language files (.sla)
+2026-12-01T12:50:58.705396Z,indonesia-nomor-induk-kependudukan,0.1.0,0,0,https://github.com/publicprojects-io/indonesia-nomor-induk-kependudukan-with-rust,"Validate the Population Identification Number (NIK) of Indonesia: format, embedded date and check digit where published."
+2026-12-01T12:51:44.910244Z,bmp-trace,0.1.0,0,0,,A Rust port of Potrace. Supports reading BMP/PBM and writing SVG.
+2026-12-01T12:53:32.115486Z,lib-unknown-opaque,0.6.1,0,0,https://github.com/AlbusPhos/lib-unknown,Compile-time randomized opaque predicates and verification helpers for lib-unknown.
+2026-12-01T13:00:59.376357Z,cargo-nocompiler,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,Generate and verify NoCompiler contracts for Rust and C/C++ binaries
+2026-12-01T13:02:02.378171Z,iran-kod-e-melli,0.1.0,0,0,https://github.com/publicprojects-io/iran-kod-e-melli-with-rust,"Validate the National Code of Iran: format, embedded date and check digit where published."
+2026-12-01T13:03:23.72709Z,mailset,0.7.0,0,0,,"Mailset's official Rust SDK: send mail from your own domains, verify webhooks, and run every public Mailset command."
+2026-12-01T13:05:45.538369Z,priora,0.0.1,0,0,https://github.com/edgesentry/priora,Reserved name for priora. Implementation is not published yet.
+2026-12-01T13:08:54.211585Z,cloud_sync_photos,0.4.0,0,0,https://github.com/clockworkengineer/cloud_sync_lib,"Google Photos equivalence engine for Cloud Sync, supporting deduplication, EXIF extraction, chronological organization, and multi-cloud sync"
+2026-12-01T13:09:04.814291Z,jobkeep-server,0.1.0,0,0,https://github.com/hardiksavaliya/jobkeep,"JobKeep worker runtime: fetches, executes and retries jobs; runs the cron scheduler"
+2026-12-01T13:10:17.070905Z,jobkeep-postgres,0.1.0,0,0,https://github.com/hardiksavaliya/jobkeep,"PostgreSQL storage backend for JobKeep (SKIP LOCKED job fetching, LISTEN/NOTIFY)"
+2026-12-01T13:11:21.143669Z,forebay-codec,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,"forebay's chunked blob codec (FBZC): filter + independent zstd chunks, GPU- or CPU-decodable"
+2026-12-01T13:11:29.263346Z,forebay-columns,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,"Columns between Python and Arrow as plain buffers, shared by forebay's Python extensions."
+2026-12-01T13:11:37.130543Z,forebay-core,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,"Pinned arenas, refcounted buffers, stage graph executor, backpressure and stats."
+2026-12-01T13:11:43.444615Z,gpdoc-plugin-columns,0.1.0,0,0,https://github.com/hhhjin/gpdoc,Editable column layouts for the gpdoc rich-text editor
+2026-12-01T13:11:45.042992Z,forebay-encode,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,Video encoding for forebay's ingest and prime: NVENC in-process (LGPL FFmpeg) and x264 through an ffmpeg program.
+2026-12-01T13:11:52.792982Z,forebay-index,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,"Ingest-time video/audio packet index: GOPs, packet offsets, A/V timing corrections."
