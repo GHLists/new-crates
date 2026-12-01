@@ -1,0 +1,23 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T03:23:08.189962Z,laravel-money,0.1.0,0,0,https://github.com/RanaMoizHaider/laravel-money,"Exact money for Laravel Rust: a currency-safe Money type with database columns, validation, and template formatting"
+2026-12-01T03:23:21.740467Z,laravel-localization,0.1.0,0,0,https://github.com/RanaMoizHaider/laravel-localization,"Localization for Laravel Rust: translations, ICU plural rules, locale detection, localized validation messages, and translated routes"
+2026-12-01T03:25:11.304151Z,singe-nvdec-sys,0.1.0,0,0,https://github.com/tinrab/singe,"Low-level FFI bindings for NVIDIA NVDEC, the hardware video decoder."
+2026-12-01T03:25:13.723509Z,singe-nvdec,0.1.0,0,0,https://github.com/tinrab/singe,"Safe Rust wrappers for NVIDIA NVDEC, for decoding video on the GPU."
+2026-12-01T03:25:24.001651Z,vsql-diesel,1.8.0,0,0,https://github.com/elliotchance/vsql-rust,"A Diesel backend for vsql, an embedded SQL database"
+2026-12-01T03:31:23.976146Z,sv2,0.0.1,0,0,https://github.com/parasitepool/para/tree/master/crates/sv2,"Stratum V2 protocol types, Noise NX transport and codec"
+2026-12-01T03:42:44.224263Z,boltz-logger,0.1.0,0,0,https://github.com/boltz-one/rust,"Structured logger designed for AI agents to read: JSONL records with span context, error chains, breadcrumbs of recent events, redaction and panic capture"
+2026-12-01T03:43:24.154558Z,jubarte-mcp,0.21.0,0,0,https://github.com/jandira-tech/jubarte,The jubarte engine's stdio Model Context Protocol adapter
+2026-12-01T03:46:03.403639Z,vandelay,0.3.0,0,0,https://tangled.org/tedius.tngl.sh/vandelay,"The engine behind every UI for COSMO projects: opens VizieR exports, edits them, captures plots and saves them to disk"
+2026-12-01T03:50:19.552563Z,speedyspec-secrets-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"SpeedySpec's Secrets API contracts: the storage, keyring and cipher ports, the sealed record and its errors."
+2026-12-01T03:51:31.338442Z,aster-macros,0.3.2443,0,0,,"Proc-macros for the Aster RPC framework (#[derive(AsterType)], #[aster::service])."
+2026-12-01T03:51:32.97938Z,aster-sys,9.34.2444,0,0,,"Raw bindings to the Aster C ABI, linked against the prebuilt Aster shared library"
+2026-12-01T03:51:34.665148Z,aster-rpc,0.3.2444,0,0,,"Safe Rust SDK for Aster, over the prebuilt Aster shared library"
+2026-12-01T03:57:43.090502Z,yt-audio-cli,0.0.0,0,0,https://github.com/pyyupsk/yt-audio-cli,"Save audio from YouTube as Opus, AAC, MP3 or WAV. Placeholder, the real release is 1.0.0."
+2026-12-01T04:07:50.586218Z,nabedra-check,0.3.0,0,0,https://github.com/nabedra/database,"Nabedra's in-tree test harness: seeded generators, shrinking, config randomizer, evidence records (internal, no stability promise)"
+2026-12-01T04:07:58.009524Z,nabedra-rt,0.3.0,0,0,https://github.com/nabedra/database,"Nabedra's runtime seam: clock, task spawning, ids and the filesystem, with a deterministic simulation mode"
+2026-12-01T04:08:09.191107Z,nabedra-kv,0.3.0,0,0,https://github.com/nabedra/database,Nabedra's in-tree storage engine: an LSM with a group-committed journal
+2026-12-01T04:08:16.609249Z,nabedra-protocol,0.3.0,0,0,https://github.com/nabedra/database,"Nabedra wire protocol, request validation and shared query semantics"
+2026-12-01T04:08:27.804454Z,nabedra-resources,0.3.0,0,0,https://github.com/nabedra/database,Nabedra resource limits and admission scheduling
+2026-12-01T04:10:57.717665Z,nabedra-oltp-types,0.3.0,0,0,https://github.com/nabedra/database,"Shared OLTP metadata, identities and wire records"
+2026-12-01T04:17:23.874561Z,jazz-rivet,2.0.0-beta.7,0,0,https://github.com/garden-co/jazz,Run the Jazz core in a Rivet actor backed by actor SQLite.
+2026-12-01T04:18:14.640308Z,colour_utils,0.1.0,0,0,https://github.com/lukamanitta/colour_utils,"Parse, convert, and manipulate colours in RGB, RGBA, HSV, and hexadecimal formats."

@@ -8,40 +8,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 03:22 UTC
+## Latest list — 2026-12-01 04:19 UTC
 
-New crates published between 2026-12-01 02:19 UTC and 2026-12-01 03:22 UTC.
+New crates published between 2026-12-01 03:22 UTC and 2026-12-01 04:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T03-22-12-759776Z.csv)
+[Full CSV](data/new-crates-2026-12-01T04-19-06-503681Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 02:20:13 | [tmpl-core](https://crates.io/crates/tmpl-core) | 0.10.9 | 0 | Zero-dependency no_std foundation shared by md-tmpl and wgsl-tmpl (frontmatter,… |
-| 2026-12-01 02:20:21 | [ayaml-edit](https://crates.io/crates/ayaml-edit) | 1.0.0 | 0 | Verified source-preserving edits for YAML documents built on ayaml. |
-| 2026-12-01 02:30:04 | [eternalist-cartography](https://crates.io/crates/eternalist-cartography) | 0.1.0 | 0 | Web Mercator camera, Protomaps tile supply and layered rendering for native egu… |
-| 2026-12-01 02:33:13 | [graphics-core](https://crates.io/crates/graphics-core) | 0.1.0 | 0 | Shared low-level, host-agnostic WGPU graphics substrate for offscreen rendering… |
-| 2026-12-01 02:34:32 | [hash-fast](https://crates.io/crates/hash-fast) | 0.1.0 | 0 | Fast non-cryptographic hashing: the FxHash-family Hasher for maps and dedup tab… |
-| 2026-12-01 02:36:53 | [willbooster-tree-sitter-vbnet](https://crates.io/crates/willbooster-tree-sitter-vbnet) | 1.0.0 | 0 | Visual Basic .NET grammar for tree-sitter |
-| 2026-12-01 02:38:15 | [lodos](https://crates.io/crates/lodos) | 0.0.1 | 0 | Lodos 2, the game engine by CRT. The engine is not published yet; this crate ho… |
-| 2026-12-01 02:38:36 | [hash-gear](https://crates.io/crates/hash-gear) | 0.1.0 | 0 | Gear rolling-window fingerprint with seeded tables, for content-defined chunk b… |
-| 2026-12-01 02:43:08 | [js2rust-predicate](https://crates.io/crates/js2rust-predicate) | 0.1.0 | 0 | Compile side-effect-free JavaScript predicates into a zero-allocation Rust eval… |
-| 2026-12-01 02:43:30 | [cakemc-minecraft-transpiler](https://crates.io/crates/cakemc-minecraft-transpiler) | 0.1.0 | 0 | A transpiler for mcfunction files across multiple minecraft versions. |
-| 2026-12-01 02:44:16 | [egrix](https://crates.io/crates/egrix) | 0.1.0 | 0 | Find leaked credentials and suspicious network destinations in AI agent transcr… |
-| 2026-12-01 02:44:42 | [velvet-align](https://crates.io/crates/velvet-align) | 0.2.0 | 0 | Syllable timing for sung lyrics from audio you own, on your own Mac: Demucs voc… |
-| 2026-12-01 02:45:33 | [num-linalg](https://crates.io/crates/num-linalg) | 0.1.0 | 0 | Dense linear algebra with property-tested accuracy bounds: Gaussian elimination… |
-| 2026-12-01 02:46:24 | [behavior_graph_view](https://crates.io/crates/behavior_graph_view) | 0.2.1 | 0 | 行为图浏览器显示库：接收 ShowSnapshot/ShowUpdates 并在 DOM 中渲染 |
-| 2026-12-01 02:46:56 | [behavior_graph_view_serve](https://crates.io/crates/behavior_graph_view_serve) | 0.2.1 | 0 | 行为图浏览器查看器 HTTP 服务：start_server(runtime, port) |
-| 2026-12-01 02:49:41 | [ignit_animation](https://crates.io/crates/ignit_animation) | 1.7.0 | 0 | Animation clips, skeletons, and CPU skinning for Ignit |
-| 2026-12-01 02:49:52 | [ignit_ui_text](https://crates.io/crates/ignit_ui_text) | 1.7.0 | 0 | Cosmic-text shaping, alpha glyph atlas, and text editing for Ignit UI |
-| 2026-12-01 02:54:23 | [streamgres](https://crates.io/crates/streamgres) | 0.1.0 | 0 | A query cache for PostgreSQL that keeps its results correct from the change fee… |
-| 2026-12-01 02:59:35 | [ignit_ui_render](https://crates.io/crates/ignit_ui_render) | 1.7.0 | 0 | wgpu UI batching, clipping, and overlay rendering for Ignit UI |
-| 2026-12-01 03:14:33 | [gxml-render](https://crates.io/crates/gxml-render) | 0.3.0 | 0 | GXML (XML) declarative UI render engine for gpui-kit 0.11.0 |
-| 2026-12-01 03:17:19 | [netease-musicbox-core](https://crates.io/crates/netease-musicbox-core) | 0.5.3 | 0 | Core NetEase Cloud Music API client, WeAPI/EAPI crypto, storage, and LRC parser… |
-| 2026-12-01 03:17:24 | [netease-musicbox-player](https://crates.io/crates/netease-musicbox-player) | 0.5.3 | 0 | Audio playback engine with native Symphonia/Rodio, mpv IPC, and mpg123 backends… |
-| 2026-12-01 03:17:27 | [netease-musicbox-daemon](https://crates.io/crates/netease-musicbox-daemon) | 0.5.3 | 0 | Resident Unix domain socket JSON-RPC playback daemon and single-instance lock f… |
-| 2026-12-01 03:17:28 | [netease-musicbox-tui](https://crates.io/crates/netease-musicbox-tui) | 0.5.3 | 0 | Interactive Ratatui terminal user interface for netease-musicbox |
-| 2026-12-01 03:17:31 | [netease-musicbox](https://crates.io/crates/netease-musicbox) | 0.5.3 | 0 | A command line interface and TUI NetEase Cloud Music player written in Rust |
-| 2026-12-01 03:17:40 | [aws-sdk-amplifygen3](https://crates.io/crates/aws-sdk-amplifygen3) | 1.0.0 | 0 | AWS SDK for AWS Amplify Gen 3 |
+| 2026-12-01 03:23:08 | [laravel-money](https://crates.io/crates/laravel-money) | 0.1.0 | 0 | Exact money for Laravel Rust: a currency-safe Money type with database columns,… |
+| 2026-12-01 03:23:21 | [laravel-localization](https://crates.io/crates/laravel-localization) | 0.1.0 | 0 | Localization for Laravel Rust: translations, ICU plural rules, locale detection… |
+| 2026-12-01 03:25:11 | [singe-nvdec-sys](https://crates.io/crates/singe-nvdec-sys) | 0.1.0 | 0 | Low-level FFI bindings for NVIDIA NVDEC, the hardware video decoder. |
+| 2026-12-01 03:25:13 | [singe-nvdec](https://crates.io/crates/singe-nvdec) | 0.1.0 | 0 | Safe Rust wrappers for NVIDIA NVDEC, for decoding video on the GPU. |
+| 2026-12-01 03:25:24 | [vsql-diesel](https://crates.io/crates/vsql-diesel) | 1.8.0 | 0 | A Diesel backend for vsql, an embedded SQL database |
+| 2026-12-01 03:31:23 | [sv2](https://crates.io/crates/sv2) | 0.0.1 | 0 | Stratum V2 protocol types, Noise NX transport and codec |
+| 2026-12-01 03:42:44 | [boltz-logger](https://crates.io/crates/boltz-logger) | 0.1.0 | 0 | Structured logger designed for AI agents to read: JSONL records with span conte… |
+| 2026-12-01 03:43:24 | [jubarte-mcp](https://crates.io/crates/jubarte-mcp) | 0.21.0 | 0 | The jubarte engine's stdio Model Context Protocol adapter |
+| 2026-12-01 03:46:03 | [vandelay](https://crates.io/crates/vandelay) | 0.3.0 | 0 | The engine behind every UI for COSMO projects: opens VizieR exports, edits them… |
+| 2026-12-01 03:50:19 | [speedyspec-secrets-contracts](https://crates.io/crates/speedyspec-secrets-contracts) | 0.1.0 | 0 | SpeedySpec's Secrets API contracts: the storage, keyring and cipher ports, the… |
+| 2026-12-01 03:51:31 | [aster-macros](https://crates.io/crates/aster-macros) | 0.3.2443 | 0 | Proc-macros for the Aster RPC framework (#[derive(AsterType)], #[aster::service… |
+| 2026-12-01 03:51:32 | [aster-sys](https://crates.io/crates/aster-sys) | 9.34.2444 | 0 | Raw bindings to the Aster C ABI, linked against the prebuilt Aster shared libra… |
+| 2026-12-01 03:51:34 | [aster-rpc](https://crates.io/crates/aster-rpc) | 0.3.2444 | 0 | Safe Rust SDK for Aster, over the prebuilt Aster shared library |
+| 2026-12-01 03:57:43 | [yt-audio-cli](https://crates.io/crates/yt-audio-cli) | 0.0.0 | 0 | Save audio from YouTube as Opus, AAC, MP3 or WAV. Placeholder, the real release… |
+| 2026-12-01 04:07:50 | [nabedra-check](https://crates.io/crates/nabedra-check) | 0.3.0 | 0 | Nabedra's in-tree test harness: seeded generators, shrinking, config randomizer… |
+| 2026-12-01 04:07:58 | [nabedra-rt](https://crates.io/crates/nabedra-rt) | 0.3.0 | 0 | Nabedra's runtime seam: clock, task spawning, ids and the filesystem, with a de… |
+| 2026-12-01 04:08:09 | [nabedra-kv](https://crates.io/crates/nabedra-kv) | 0.3.0 | 0 | Nabedra's in-tree storage engine: an LSM with a group-committed journal |
+| 2026-12-01 04:08:16 | [nabedra-protocol](https://crates.io/crates/nabedra-protocol) | 0.3.0 | 0 | Nabedra wire protocol, request validation and shared query semantics |
+| 2026-12-01 04:08:27 | [nabedra-resources](https://crates.io/crates/nabedra-resources) | 0.3.0 | 0 | Nabedra resource limits and admission scheduling |
+| 2026-12-01 04:10:57 | [nabedra-oltp-types](https://crates.io/crates/nabedra-oltp-types) | 0.3.0 | 0 | Shared OLTP metadata, identities and wire records |
+| 2026-12-01 04:17:23 | [jazz-rivet](https://crates.io/crates/jazz-rivet) | 2.0.0-beta.7 | 0 | Run the Jazz core in a Rivet actor backed by actor SQLite. |
+| 2026-12-01 04:18:14 | [colour_utils](https://crates.io/crates/colour_utils) | 0.1.0 | 0 | Parse, convert, and manipulate colours in RGB, RGBA, HSV, and hexadecimal forma… |
 
 ## Data source
 
