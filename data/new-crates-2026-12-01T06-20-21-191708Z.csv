@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T05:22:32.574555Z,quic-udp,0.6.3,0,0,https://github.com/0x676e67/quic,UDP sockets with ECN information for the QUIC transport protocol
+2026-12-01T05:25:37.776424Z,ruxla-import,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): importing jaxprs exported from JAX into ruxla's IR
+2026-12-01T05:26:29.957332Z,apkscope,0.1.0,0,0,https://github.com/ATRAPSLLC/apkscope,"Zero-copy readers for Android packages: ZIP, DEX, Dalvik bytecode, binary XML, resources, manifests, signatures, bundles, .NET assembly stores and ART profiles"
+2026-12-01T05:28:27.266873Z,generational_table,0.1.0,0,0,https://github.com/partsfoundry/generational_table,"A fixed-capacity, allocation-free generational table (a slotmap) with Kani-proven stale-name safety"
+2026-12-01T05:28:59.080902Z,aotearoa-national-health-index,0.1.0,0,0,https://github.com/publicprojects-io/aotearoa-national-health-index-with-rust,"Validate the National Health Index (NHI) Number of New Zealand: format, embedded date and check digit where published."
+2026-12-01T05:35:38.507034Z,ruxla-env,0.1.0,0,0,https://github.com/ymgaq/ruxla,"Reinforcement learning environments with ruxla: the Environment trait, VecEnv, export to JAX, ahead-of-time compilation, and imported JAX environments"
+2026-12-01T05:35:42.66758Z,baukit-trace,0.35.1,0,0,https://github.com/PatrickKoss/baukit,Trace event emitter for TLA+ trace validation in tests.
+2026-12-01T05:40:03.08024Z,argentina-codigo-unico-de-identificacion-laboral,0.1.0,0,0,https://github.com/publicprojects-io/argentina-codigo-unico-de-identificacion-laboral-with-rust,"Validate the Unique Labour Identification Code (CUIL) of Argentina: format, embedded date and check digit where published."
+2026-12-01T05:45:15.930371Z,cargo-test-sbpf,0.0.0,0,0,,cargo-test-sbpf
+2026-12-01T05:45:38.079215Z,ruxla-nn,0.1.0,0,0,https://github.com/ymgaq/ruxla,Neural network layers and optimizers for ruxla
+2026-12-01T05:49:03.926352Z,solana-curve25519-syscall,0.0.0,0,0,https://github.com/anza-xyz/solana-sdk,reserved for future use
+2026-12-01T05:51:06.95217Z,as-saudiyah-raqm-al-huwiyah-al-wataniyah,0.1.0,0,0,https://github.com/publicprojects-io/as-saudiyah-raqm-al-huwiyah-al-wataniyah-with-rust,"Validate the National Identification Number of Saudi Arabia: format, embedded date and check digit where published."
+2026-12-01T05:53:30.978449Z,isa-core,0.1.0,0,0,https://github.com/IvanSenDN/isa-dispatch,Instruction set detection for isa-dispatch
+2026-12-01T05:53:33.225853Z,isa-codegen,0.1.0,0,0,https://github.com/IvanSenDN/isa-dispatch,Procedural macro for instruction set specialization in isa-dispatch
+2026-12-01T05:53:35.417388Z,isa-dispatch,0.1.0,0,0,https://github.com/IvanSenDN/isa-dispatch,Compile and dispatch Rust functions for different instruction sets
+2026-12-01T05:55:37.531777Z,ruxla,0.1.0,0,0,https://github.com/ymgaq/ruxla,Native-speed reinforcement learning environments between Rust and JAX
+2026-12-01T06:00:25.707436Z,git-bolt,1.0.0+944e6d5197db7b8d3f9d2f7b98ed1e5e917c0122,0,0,https://github.com/servil-software-factory/git-bolt,git-bolt: transparent BLAKE3 integrity overlay for Git
+2026-12-01T06:02:10.506633Z,australia-individual-healthcare-identifier,0.1.0,0,0,https://github.com/publicprojects-io/australia-individual-healthcare-identifier-with-rust,"Validate the Individual Healthcare Identifier (IHI) of Australia: format, embedded date and check digit where published."
+2026-12-01T06:02:29.215651Z,apcore-macros,0.34.0,0,0,https://github.com/apstack/apcore,Typed module declarations for the APCore Rust SDK
+2026-12-01T06:04:30.025737Z,quadric-uov,0.1.0,0,0,https://github.com/votura-io/quadric,"The UOV signature scheme of the NIST round-3 specification (uov-Ip, uov-III, uov-V in the classic, pkc and pkc-skc formats), byte compatible with the reference implementation"
+2026-12-01T06:05:37.755589Z,ruxla-build,0.1.0,0,0,https://github.com/ymgaq/ruxla,Build-script helper of ruxla: compiles environments exported from JAX to Rust modules of a crate
+2026-12-01T06:07:01.064401Z,chalk-guru,0.1.0,0,0,https://github.com/StarcevAlexander/chalk-guru,"Chalk-style terminal string styling for Rust - chained fg/bg colors (16 basic, bright, 256-color, truecolor), modifiers (bold, dim, italic, underline, inverse, hidden, strikethrough, overline, blink)…"
+2026-12-01T06:08:20.673769Z,sigillr-pg,0.2.1,0,0,https://github.com/startr-trade/sigillr,Internal crate of Sigillr: the one copy of the PostgreSQL connection rules (verified TLS or none). No stability promise.
+2026-12-01T06:08:52.309551Z,colourme,0.2.0,0,0,https://github.com/lukamanitta/colourme,Render colour scheme templates into config files
+2026-12-01T06:08:55.633438Z,webstep,0.0.0,0,0,https://github.com/YurMil/Webstep-viewer,"Fast STEP (ISO 10303-21) CAD file reader and tessellator in Rust, for WebAssembly and native. Early development; no usable API yet."
+2026-12-01T06:08:58.364099Z,webstep-engine,0.0.0,0,0,https://github.com/YurMil/Webstep-viewer,"Fast STEP (ISO 10303-21) CAD file reader and tessellator in Rust, for WebAssembly and native. Early development; no usable API yet."
+2026-12-01T06:13:14.885366Z,australia-tax-file-number,0.1.0,0,0,https://github.com/publicprojects-io/australia-tax-file-number-with-rust,"Validate the Tax File Number (TFN) of Australia: format, embedded date and check digit where published."
+2026-12-01T06:15:45.774235Z,llm-strings,1.11.0,0,0,https://github.com/17th-Street-Labs/llm-strings,"Parse, normalize and validate LLM connection strings (llm://host/model?params)"
+2026-12-01T06:18:03.550149Z,wayfarer-layer,0.6.0,0,0,https://github.com/Limina-Agency/wayfarer,"Terrain layer files for Wayfarer: the global arc-second lattice and a small reader and writer for model output, hazard rasters and drone features"
+2026-12-01T06:18:15.440562Z,wayfarer-terrain,0.6.0,0,0,https://github.com/Limina-Agency/wayfarer,"Off-road terrain for Wayfarer: terrain files on the global lattice, terrain layers, fusion into an incident surface, and least-cost search on it"
+2026-12-01T06:18:18.838487Z,wayfarer-terrain-compiler,0.6.0,0,0,https://github.com/Limina-Agency/wayfarer,"Off-road terrain files for Wayfarer: compiles GEM-15, GLO-30 and WorldCover COG tiles and an OSM extract into a terrain file on the global lattice, one block row at a time"
+2026-12-01T06:18:21.21108Z,wayfarer-sar,0.6.0,0,0,https://github.com/Limina-Agency/wayfarer,"Search and rescue planning over the offline routing engine: reach prediction, likely routes, team assignment and track coverage"
+2026-12-01T06:19:08.420564Z,socket-guru,0.1.0,0,0,https://github.com/StarcevAlexander/socket-guru,"Socket.IO-style realtime event engine for Rust - server with namespaces, rooms, join/leave, broadcast (excluding sender), on_any catch-all, ack callbacks with timeouts, connection/disconnection lifec…"
+2026-12-01T06:19:51.665098Z,otttter-icon,0.1.0,0,0,https://github.com/iplustsolution/otttter-icon,"Customisable 3D and 2D SVG icons for otttter apps: colors, strokes, backgrounds and depth, all optional."
