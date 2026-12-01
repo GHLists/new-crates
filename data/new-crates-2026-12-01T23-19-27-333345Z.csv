@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T22:23:35.74948Z,cdk-rsx-source-policy,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Source fingerprints for CDK RSX memory contracts
+2026-12-01T22:23:36.113421Z,no-mistakes-rules-quality,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,Code quality rules (complexity and future metric rules) for no-mistakes
+2026-12-01T22:23:49.480719Z,xynthex-agents,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The market maker, the arbitrageur, the Poisson noise traders, and the account view, order bookkeeping and options mapping of the controlled and baseline agents."
+2026-12-01T22:24:00.350977Z,laravel-xss-protection,0.1.0-beta.1,0,0,https://github.com/protonemedia/laravel-rust-xss-protection,XSS Protection for Laravel Rust: middleware that sanitizes request input against cross-site scripting
+2026-12-01T22:26:04.963329Z,ird-rs,0.1.0,0,0,https://github.com/alucryd/oxyromon,"PlayStation 3 discs: Redump ISOs rebuilt from a JB folder and its IRD, and JB folders extracted from an ISO"
+2026-12-01T22:26:19.724764Z,oxyromon-rom-enclosure,0.1.0,0,0,https://github.com/alucryd/oxyromon,"ORE, oxyROMon's ROM enclosure: GameCube, Wii, PlayStation 2 and PSP discs, CDs, GD-ROMs and cartridge ROMs deduped in content-defined chunks and compressed in groups, bit-exact"
+2026-12-01T22:27:10.532722Z,scars-macros,0.2.0,0,0,https://github.com/terohuttunen/scars/,"Attribute macros of the SCARS RTOS: init, idle thread hooks, clock configuration and tracing"
+2026-12-01T22:27:16.03871Z,oi-kit-inference-evaluation,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Backend-neutral evaluation drivers for oi-kit-inference models
+2026-12-01T22:31:22.343508Z,slovensko-pas,0.1.0,0,0,https://github.com/publicprojects-io/slovensko-pas-with-rust,"Validate the National Passport Number of Slovakia: format, embedded date and check digit where published."
+2026-12-01T22:33:40.178812Z,cdk-rsx-store-derive,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Macros for declaring CDK RSX memory owners
+2026-12-01T22:34:06.292211Z,xynthex-fix,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,The FIX 4.4 order entry edge: sessions over IronFix (edge crate).
+2026-12-01T22:37:15.479185Z,oi-kit-inference,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,"Rust runtime for local text, multimodal, and realtime language models"
+2026-12-01T22:42:24.230837Z,laravel-user-agent-rust,0.1.0,0,0,https://github.com/mischasigtermans/laravel-user-agent-rust,"Browser, platform, device and robot detection from the user agent for Laravel for Rust"
+2026-12-01T22:42:25.590437Z,slovensko-rodne-cislo,0.1.0,0,0,https://github.com/publicprojects-io/slovensko-rodne-cislo-with-rust,"Validate the Birth Number / Personal Number of Slovakia: format, embedded date and check digit where published."
+2026-12-01T22:42:51.19329Z,sagui-core,0.1.0,0,0,https://github.com/Levyks/sagui,"Core reactive, layout, input, and retained rendering primitives for sagui"
+2026-12-01T22:42:57.259664Z,tiny-gdi,0.1.0,0,0,https://github.com/Levyks/sagui,Lightweight native Win32 GDI/GDI+ 2D drawing canvas with zero heavy dependencies
+2026-12-01T22:43:13.354297Z,sagui-widgets,0.1.0,0,0,https://github.com/Levyks/sagui,Built-in desktop controls and layout panels for sagui
+2026-12-01T22:43:23.160858Z,sagui-sw,0.1.0,0,0,https://github.com/Levyks/sagui,Cross-platform CPU software renderer backend for sagui via softbuffer and tiny-skia
+2026-12-01T22:43:29.069081Z,sagui-gdi,0.1.0,0,0,https://github.com/Levyks/sagui,Native Win32 GDI/GDI+ renderer backend for sagui powered by tiny-gdi
+2026-12-01T22:43:44.846345Z,cdk-rsx-tripwire,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Experimental header-first transport for CDK RSX
+2026-12-01T22:44:22.831081Z,xynthex-sbe,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,The SBE edge: market data and order entry over the IronSBE TCP transport (edge crate).
+2026-12-01T22:47:14.27747Z,oi-kit-inference-cli,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Command-line interface for running local models with oi-kit-inference
+2026-12-01T22:50:16.733255Z,tailbus,0.2.5,0,0,https://github.com/reka18/tailbus,"Direct messages between AI agents on a tailnet, queued until they're read"
+2026-12-01T22:53:29.676584Z,south-africa-identity-number,0.1.0,0,0,https://github.com/publicprojects-io/south-africa-identity-number-with-rust,"Validate the South African Identity Number of South Africa: format, embedded date and check digit where published."
+2026-12-01T22:53:49.930314Z,cdk-rsx-wire,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Bounded IC Wire integration for CDK RSX
+2026-12-01T22:54:40.004682Z,xynthex-ws,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,The WS and REST edge of the gateway: market data and queries (edge crate).
+2026-12-01T22:55:36.045503Z,jaccl-rs-ffi,0.2.1,0,0,https://github.com/cylewitruk/jaccl-rs,"C ABI for jaccl-rs: blocking JACCL collectives with timeouts and abort, for ctypes and C callers"
+2026-12-01T22:55:37.5956Z,lingara-engine,0.0.0,0,0,,"An XR-first game engine for language learning, from Lingara (under development)."
+2026-12-01T22:55:41.100001Z,lingara-rig,0.0.0,0,0,,"Bones, poses and skinning for 2D vector characters, from Lingara (under development)."
+2026-12-01T22:57:14.852758Z,oi-kit-inference-recommendation,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,"Revision-pinned model discovery, evidence-based recommendations, and oi-kit-inference memory assessment"
+2026-12-01T22:59:18.073609Z,smtp-for-laravel,0.1.0,0,0,https://github.com/teneo-be/smtp-for-laravel,An SMTP mail transport for Laravel Rust: send email through any SMTP server.
+2026-12-01T23:03:56.170791Z,cdk-rsx-crypto-hpke,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Fixed-suite X25519 Base HPKE for CDK RSX
+2026-12-01T23:04:33.005521Z,sri-lanka-national-identity-card,0.1.0,0,0,https://github.com/publicprojects-io/sri-lanka-national-identity-card-with-rust,"Validate the National Identity Card Number (NIC) of Sri Lanka: format, embedded date and check digit where published."
+2026-12-01T23:04:56.100658Z,xynthex-metrics,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The standard metrics of a run: the adapter from the output tape to market-maker-rs evaluation, parity sampling, and the results file."
+2026-12-01T23:05:46.373342Z,octara-shader-compiler,0.1.10,0,0,https://github.com/octoii-works/octara,Shared WGSL compiler for Octara author shaders.
+2026-12-01T23:06:14.698282Z,octara-audio,0.1.10,0,0,https://github.com/octoii-works/octara,"Opt-in audio playback, microphone recording, and reactive metering for Octara."
+2026-12-01T23:06:15.851579Z,octara-biometrics,0.1.10,0,0,https://github.com/octoii-works/octara,Optional platform biometric authentication for Octara.
+2026-12-01T23:06:16.718825Z,octara-camera,0.1.10,0,0,https://github.com/octoii-works/octara,"Opt-in camera permission, device discovery, and live preview for Octara."
+2026-12-01T23:06:20.583715Z,octara-location,0.1.10,0,0,https://github.com/octoii-works/octara,Optional platform location services for Octara.
+2026-12-01T23:06:58.767596Z,apex-sensor-models,0.6.0,0,0,https://github.com/amin-abouee/apex-sensor-models,"Sensor models for robotics and SLAM: camera projection models, IMU preintegration, LiDAR point-cloud math"
+2026-12-01T23:10:12.003029Z,octara-devtools,0.1.10,0,0,https://github.com/octoii-works/octara,Octara's self-hosted native Inspector HUD and companion window.
+2026-12-01T23:10:26.454745Z,dimvexa-units,0.11.1,0,0,https://github.com/welworx/dimvexa,"Typed unit enums for dimvexa: Power, Energy, Mass, Temperature and every other unit group, generated from the audited unit tables (ADR-032). Exact factors. Loud failures. Zero guessing."
+2026-12-01T23:11:07.91631Z,hdrive,0.0.1,0,0,https://github.com/Mr-Godot/hyperdrive,Hyperdrive fast file search CLI (ships the hyp command)
+2026-12-01T23:11:11.001405Z,hdx,0.0.1,0,0,https://github.com/Mr-Godot/hyperdrive,Hyperdrive index and fast local file search CLI
+2026-12-01T23:11:40.133053Z,florn-guest-circuit,0.4.0,0,0,https://github.com/nabbisen/florn,"The guest SDK for the controller world of RFC 012 (florn:circuit@0.1.0): bindings, the Controller trait, read-input and set-output"
+2026-12-01T23:11:40.921582Z,florn-guest-cps,0.4.0,0,0,https://github.com/nabbisen/florn,The guest SDK for the composed world of RFC 012 rule 22 (florn:cps@0.1.0): a controller on a network acting on a plant
+2026-12-01T23:11:41.726547Z,florn-guest-device,0.4.0,0,0,https://github.com/nabbisen/florn,"The guest SDK for the device world of RFC 012 (florn:circuit@0.1.0): bindings, the Device trait, the Trial helper and pnjlim with the solver's literals"
+2026-12-01T23:11:53.286256Z,florn-domain-circuit,0.4.0,0,0,https://github.com/nabbisen/florn,"The circuit domain of RFC 012 and RFC 013: nets, signals and the passive plant built-ins, modified nodal analysis with a dense LU, Newton iteration with the limiter inside the diode, the initial solve"
+2026-12-01T23:12:27.41578Z,crisol-window,1.16.3,0,0,https://github.com/jigonzalez930209/crisol,Keeps an undecorated egui/winit window truly borderless on Windows (no black bands on a restored window).
+2026-12-01T23:14:00.541874Z,cdk-rsx-dcid,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Canonical canister-scoped identifiers used by the matched chat workload
+2026-12-01T23:15:08.56708Z,xynthex-scenarios,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"Golden scenarios, the reference scenarios and the gate harness (library only; the `xynthex` binary is in xynthex-cli)."
+2026-12-01T23:15:22.961553Z,rs-ints2tinylut2zeek,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-ints2tinylut2zeek,Converts the ints to zstd seekable w/ LUT.
+2026-12-01T23:15:36.754029Z,suomi-henkilotunnus,0.1.0,0,0,https://github.com/publicprojects-io/suomi-henkilotunnus-with-rust,"Validate the Personal Identity Code (HETU) of Finland: format, embedded date and check digit where published."
+2026-12-01T23:17:59.425113Z,tinfoil-admin-sdk,0.1.0,0,0,,"Manage inference API keys, read usage and invoices, and manage Tinfoil confidential containers, their configuration, and the organization resources they use. Authenticate with an admin API key sent a…"
+2026-12-01T23:17:59.910497Z,agent-vcs-core,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Shared cross-platform agentic VCS primitives: BloatGuard, hierarchical .gitignore/.jjignore matcher, Histogram diff & 3-way algebraic merge, content-addressed blob manifests, deleted-path DAG recover…"
+2026-12-01T23:18:15.53847Z,flm-cpu-kernels,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Runtime CPU feature detection, kernel tier selection, and SIMD kernel dispatch table"
+2026-12-01T23:18:32.22698Z,flm-markdown,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Typed markdown AST, syntect highlighting, streaming parser and ANSI renderer for ferrisLM assistant output"
+2026-12-01T23:18:43.677137Z,flm-simd,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,Runtime-dispatched SIMD kernels for ferrisLM: 4-bit affine quantized arithmetic and tokenizer byte scanning
+2026-12-01T23:19:24.050063Z,flm-box,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,Pure-Rust cross-platform POSIX applet engine and virtual filesystem seam (BoxVfs + BoxEnv + CommandSafetyPolicy) for ferrisLM
