@@ -1,0 +1,30 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T06:24:18.716607Z,bangladesh-national-identity-card,0.1.0,0,0,https://github.com/publicprojects-io/bangladesh-national-identity-card-with-rust,"Validate the National Identity Card Number (NID) of Bangladesh: format, embedded date and check digit where published."
+2026-12-01T06:27:48.239806Z,hio_ctrl_c,0.1.0,0,0,https://atomgit.com/net3/hio.git,"One-shot Ctrl+C interception for hio runtimes with a shareable, lock-free interrupt latch"
+2026-12-01T06:31:11.33264Z,dapper-guru,0.1.0,0,0,https://github.com/StarcevAlexander/dapper-guru,"Dapper-style micro-ORM mapping for Rust - FromRow trait, case/underscore-insensitive column lookup, typed column coercion, query_first/single family, QueryMultiple grid reader, multi-mapping with spl…"
+2026-12-01T06:35:22.368166Z,belgique-numero-de-registre-national,0.1.0,0,0,https://github.com/publicprojects-io/belgique-numero-de-registre-national-with-rust,"Validate the National Register Number (NRN) of Belgium: format, embedded date and check digit where published."
+2026-12-01T06:37:22.460627Z,voleith,0.1.0,0,0,https://github.com/votura-io/voleith,"VOLE-in-the-head zero-knowledge proofs of polynomial constraints over committed bits, on the building blocks of FAEST (v2), with constraints of any degree and gadgets for SHAKE256 and UOV"
+2026-12-01T06:44:55.083754Z,cuewave,0.2.0,0,0,,"Automatic audio-to-text forced alignment for lyrics, voiceovers, and subtitles"
+2026-12-01T06:46:11.491911Z,cuno-fetch,0.3.0,0,0,https://github.com/itsakeyfut/cuno,"Downloading with curl and computing a SHA-256, for cuno's self-update and its dependencies."
+2026-12-01T06:46:13.401896Z,cuno-deps,0.3.0,0,0,https://github.com/itsakeyfut/cuno,"Resolving, fetching and locking cuno's dependencies."
+2026-12-01T06:46:28.664274Z,bharat-aadhaar,0.1.0,0,0,https://github.com/publicprojects-io/bharat-aadhaar-with-rust,"Validate the Aadhaar of India: format, embedded date and check digit where published."
+2026-12-01T06:48:18.392568Z,farthershore-backend,0.1.1,0,0,https://github.com/farther-shore/backend-rust,"Farther Shore backend SDK: verify gateway-signed requests, read the caller, report usage."
+2026-12-01T06:49:15.820553Z,seera-h3,0.0.9-p1,0,0,https://github.com/seera-networks/h3,An async HTTP/3 implementation.
+2026-12-01T06:49:51.436852Z,hangfire-guru,0.1.0,0,0,https://github.com/StarcevAlexander/hangfire-guru,"Hangfire-style background job engine for Rust - enqueue/schedule/recurring jobs, five-field cron schedules, automatic retries with backoff, job states (enqueued/processing/succeeded/failed/scheduled/…"
+2026-12-01T06:57:32.216242Z,brasil-cartao-nacional-de-saude,0.1.0,0,0,https://github.com/publicprojects-io/brasil-cartao-nacional-de-saude-with-rust,"Validate the National Health Card (CNS) of Brazil: format, embedded date and check digit where published."
+2026-12-01T06:57:36.70143Z,nocompiler-core,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler — addresses, memory maps, provenance, and the hostile-input reader."
+2026-12-01T06:57:36.979137Z,nocompiler-rv,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler: the RV64IM + Zba + Zbb instruction set as the Lean model has it (decoder, ELF reader), with the differential tests that check the Lean model against llvm-mc, qemu and Sail."
+2026-12-01T06:57:37.44695Z,nocompiler-sleigh,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,SLEIGH processor specification front end: .slaspec source to an in-memory model
+2026-12-01T06:57:37.83935Z,nocompiler-typed,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"Checker for typed RISC-V assembly (safe/unsafe, docs/typed/): parser, typing rules, a quantifier-free Presburger procedure, ledger."
+2026-12-01T06:57:38.255945Z,nocompiler-types,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,nocompiler — the type model and the demanglers.
+2026-12-01T07:00:20.49233Z,nocompiler-arch,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,nocompiler — instruction decoders.
+2026-12-01T07:00:39.769175Z,requests-guru,0.1.0,0,0,https://github.com/StarcevAlexander/requests-guru,"Python requests-style HTTP client for Rust - session with persistent cookies, params/form/json bodies, Basic auth, redirects with history (301/302/303 to GET, 307/308 keep method), raise_for_status,…"
+2026-12-01T07:02:02.840104Z,metrixwire,1.4.2,0,0,https://github.com/metrixwire/rust,"Zero-config MetrixWire APM SDK: traces requests, SQL queries, outbound calls and panics automatically."
+2026-12-01T07:04:43.546534Z,wail,1.0.0,0,0,https://github.com/voidrender/wail,"Generate contrast-checked 16-color terminal palettes from wallpapers, with pywal-compatible output"
+2026-12-01T07:05:11.924203Z,agengo,0.3.0,0,0,https://github.com/nguyentan510/agengo,"Orchestrate AI coding agents (Claude Code) to build, verify, review and integrate tasks in isolated Git worktrees"
+2026-12-01T07:05:27.212196Z,seera-h3-datagram,0.0.3-p1,0,0,https://github.com/seera-networks/h3,rfc9297 extension for the h3 crate
+2026-12-01T07:10:59.937958Z,nocompiler-format,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler — container loaders: ELF, PE, Mach-O, raw."
+2026-12-01T07:14:47.852564Z,detwasm-types,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,"Core deterministic primitives (Seed64, ChaCha8 DetRng, SimTimeNs, TraceEntry) for detwasm-rs"
+2026-12-01T07:15:04.85903Z,detwasm-sansio,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,Zero-dependency Sans-I/O state-machine SDK for compiling protocol cores to detwasm-rs
+2026-12-01T07:15:23.062138Z,detwasm-snap,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,mprotect dirty-page CoW snapshot engine and 4 KiB BLAKE3 PageTree for detwasm-rs
+2026-12-01T07:15:42.649829Z,detwasm-sim,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,"Single-threaded discrete-event simulator, virtual network, and fault tape for detwasm-rs"
