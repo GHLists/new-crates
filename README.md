@@ -8,49 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 23:20 UTC
+## Latest list — 2026-12-01 00:22 UTC
 
-New crates published between 2026-11-30 22:19 UTC and 2026-11-30 23:20 UTC.
+New crates published between 2026-11-30 23:20 UTC and 2026-12-01 00:22 UTC.
 
-[Full CSV](data/new-crates-2026-11-30T23-20-47-025365Z.csv)
+[Full CSV](data/new-crates-2026-12-01T00-22-05-987719Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-11-30 22:20:40 | [typolish](https://crates.io/crates/typolish) | 0.1.4 | 0 | Typesetting of plain text for a language: quotes, dashes, ellipses, no-break sp… |
-| 2026-11-30 22:23:06 | [time-shift](https://crates.io/crates/time-shift) | 1.0.1 | 0 | Procedural animation studio for generating seamless, CSS-animated vector SVGs a… |
-| 2026-11-30 22:23:35 | [neo-art](https://crates.io/crates/neo-art) | 1.0.2 | 0 | 7-Layer Procedural Abstract Background & Wallpaper Studio with Adjustable Aspec… |
-| 2026-11-30 22:25:49 | [hio_dns](https://crates.io/crates/hio_dns) | 0.1.1 | 0 | Thread-free DNS resolver for hio: stack-buffer RFC 1035 codec, compact TTL cach… |
-| 2026-11-30 22:27:13 | [fresh-highlight](https://crates.io/crates/fresh-highlight) | 0.5.10 | 0 | Incremental syntect highlighting of Fresh documents, shared by the editor and i… |
-| 2026-11-30 22:27:15 | [fresh-markers](https://crates.io/crates/fresh-markers) | 0.5.10 | 0 | Positions that follow edits: the interval tree behind Fresh's markers |
-| 2026-11-30 22:32:07 | [seki-shikumi](https://crates.io/crates/seki-shikumi) | 0.1.22 | 0 | seki-shikumi — TieredConfig impl + tier loader for SekiConfig |
-| 2026-11-30 22:34:11 | [hoomd-order](https://crates.io/crates/hoomd-order) | 1.5.0 | 0 | Evaluate Spherical Harmonics at a given Cartesian point. |
-| 2026-11-30 22:36:47 | [hio_tcp](https://crates.io/crates/hio_tcp) | 0.1.1 | 0 | TCP socket and stream layer for hio: reuse-bound listener and hole-punching soc… |
-| 2026-11-30 22:39:08 | [markdown-to-typst](https://crates.io/crates/markdown-to-typst) | 0.1.0 | 0 | Convert Markdown documents to Typst markup, with optional in-process PDF compil… |
-| 2026-11-30 22:41:08 | [lapis-graph](https://crates.io/crates/lapis-graph) | 0.1.0 | 0 | The vault graph snapshot contract: nodes, edges, and the node cap shared by Lap… |
-| 2026-11-30 22:45:49 | [hio_tls](https://crates.io/crates/hio_tls) | 0.1.1 | 0 | Unbuffered TLS stream for hio: in-place rustls state machine over any rental st… |
-| 2026-11-30 22:51:40 | [zukai-confluence](https://crates.io/crates/zukai-confluence) | 0.0.2 | 0 | zukai — Confluence storage-XML primitives for documentation expression. |
-| 2026-11-30 22:51:57 | [zukai-kata](https://crates.io/crates/zukai-kata) | 0.0.2 | 0 | zukai-kata (型) — named diagram patterns. The re-use space where zukai-model pri… |
-| 2026-11-30 22:55:16 | [period-fuck](https://crates.io/crates/period-fuck) | 0.1.0 | 0 | A blazingly-fast flavor of brainfuck, fully compilable as Rust code |
-| 2026-11-30 22:55:50 | [hio_req](https://crates.io/crates/hio_req) | 0.1.1 | 0 | Thread-local HTTP client for hio: 24-byte inline authority, lock-free per-core… |
-| 2026-11-30 22:56:14 | [sapling-fs-no-follow](https://crates.io/crates/sapling-fs-no-follow) | 0.1.0 | 0 | File operations that do not follow symlinks below a root directory. |
-| 2026-11-30 23:03:36 | [smalti-json](https://crates.io/crates/smalti-json) | 0.1.0 | 0 | A JSON reader and writer with no unsafe code in its default build and no depend… |
-| 2026-11-30 23:05:24 | [withone-apollo](https://crates.io/crates/withone-apollo) | 0.1.0 | 0 | Typed apollo actions for the One SDK. |
-| 2026-11-30 23:05:27 | [withone-asana](https://crates.io/crates/withone-asana) | 0.1.0 | 0 | Typed asana actions for the One SDK. |
-| 2026-11-30 23:05:33 | [withone-attio](https://crates.io/crates/withone-attio) | 0.1.0 | 0 | Typed attio actions for the One SDK. |
-| 2026-11-30 23:05:35 | [withone-calendly](https://crates.io/crates/withone-calendly) | 0.1.0 | 0 | Typed calendly actions for the One SDK. |
-| 2026-11-30 23:05:38 | [withone-click-up](https://crates.io/crates/withone-click-up) | 0.1.0 | 0 | Typed click-up actions for the One SDK. |
-| 2026-11-30 23:05:49 | [hio_udp](https://crates.io/crates/hio_udp) | 0.1.1 | 0 | UDP socket and batch datagram layer for hio: contiguous port pools, connected s… |
-| 2026-11-30 23:10:37 | [seikika-connector-cloudflare](https://crates.io/crates/seikika-connector-cloudflare) | 0.3.0 | 0 | Seikika connector for Cloudflare Workers deployment history and Cron Triggers. |
-| 2026-11-30 23:10:37 | [seikika-connector-grafana](https://crates.io/crates/seikika-connector-grafana) | 0.3.0 | 0 | Seikika connector for Grafana Prometheus observations and dashboard links. |
-| 2026-11-30 23:12:51 | [rs-reals2tinylut2zeek](https://crates.io/crates/rs-reals2tinylut2zeek) | 0.1.0 | 0 | Converts the float numbers to zstd seekable. |
-| 2026-11-30 23:15:48 | [hio_uds](https://crates.io/crates/hio_uds) | 0.1.1 | 0 | Unix domain stream and listener for hio: path-addressed bind and connect, zero-… |
-| 2026-11-30 23:15:51 | [withone-dropbox](https://crates.io/crates/withone-dropbox) | 0.1.0 | 0 | Typed dropbox actions for the One SDK. |
-| 2026-11-30 23:16:14 | [vatly-api](https://crates.io/crates/vatly-api) | 0.1.0-alpha.1 | 0 | Typed async client for the Vatly API, the European Merchant of Record for AI, s… |
-| 2026-11-30 23:16:16 | [vatly-fluent](https://crates.io/crates/vatly-fluent) | 0.1.0-alpha.1 | 0 | Fluent billing flows on the Vatly API: checkout and subscription builders, cust… |
-| 2026-11-30 23:16:18 | [vatly-laravel-rust](https://crates.io/crates/vatly-laravel-rust) | 0.1.0-alpha.1 | 0 | Vatly billing for Laravel for Rust: a service provider, database-backed billing… |
-| 2026-11-30 23:18:26 | [devbook-tui](https://crates.io/crates/devbook-tui) | 1.0.1 | 0 | A fast, keyboard-driven terminal user interface for Devbook prompt engineering… |
-| 2026-11-30 23:19:47 | [weavetree](https://crates.io/crates/weavetree) | 0.1.0 | 0 | Build HTML the way the DOM does, with every value escaped for where it lands. |
-| 2026-11-30 23:19:59 | [adk-vision-sam-codec](https://crates.io/crates/adk-vision-sam-codec) | 3.0.0 | 0 | Decodes Meta sam-3.1 mask payloads into rasters: a Rust port of the mask codec… |
+| 2026-11-30 23:22:11 | [bathyal](https://crates.io/crates/bathyal) | 0.1.0 | 0 | Official Rust SDK for the Bathyal API |
+| 2026-11-30 23:25:49 | [hio_uring](https://crates.io/crates/hio_uring) | 0.1.1 | 0 | Linux io_uring completion backend for hio: fixed descriptor table, TCP/kTLS zer… |
+| 2026-11-30 23:26:05 | [withone-exa](https://crates.io/crates/withone-exa) | 0.1.0 | 0 | Typed exa actions for the One SDK. |
+| 2026-11-30 23:27:59 | [adk-site](https://crates.io/crates/adk-site) | 3.0.0 | 0 | Site pipeline for ADK-Rust: content model, static generator, launch gate, signe… |
+| 2026-11-30 23:30:10 | [yandex](https://crates.io/crates/yandex) | 0.1.0 | 0 | An independent, local archive and offline viewer for Yandex Images |
+| 2026-11-30 23:33:45 | [mattjack](https://crates.io/crates/mattjack) | 0.1.1 | 0 | A very basic blackjack game built in Macroquad |
+| 2026-11-30 23:33:48 | [adk-vision](https://crates.io/crates/adk-vision) | 3.0.0 | 0 | Local-first perception for ADK-Rust agents: artifact-backed images, regions in… |
+| 2026-11-30 23:35:13 | [adk-kernel](https://crates.io/crates/adk-kernel) | 3.0.0 | 0 | Agent kernel for ADK-Rust: a resident supervisor with a process model, wake sou… |
+| 2026-11-30 23:35:49 | [hio_linux](https://crates.io/crates/hio_linux) | 0.1.1 | 0 | Dual-backend Linux runtime selector for hio: io_uring and epoll auto-selection… |
+| 2026-11-30 23:36:05 | [adk-drivers](https://crates.io/crates/adk-drivers) | 3.0.0 | 0 | Service drivers for ADK-Rust agents: DNS and registrar, email, analytics and se… |
+| 2026-11-30 23:36:12 | [ringhuddle-api](https://crates.io/crates/ringhuddle-api) | 0.14.0 | 0 | The RingHuddle API's request and response types, error codes and call-flow text… |
+| 2026-11-30 23:36:18 | [withone-meta](https://crates.io/crates/withone-meta) | 0.1.0 | 0 | Typed meta actions for the One SDK. |
+| 2026-11-30 23:36:57 | [ringhuddle-cli](https://crates.io/crates/ringhuddle-cli) | 0.14.0 | 0 | rh: the RingHuddle command line. Call flows as text, snoozes, and the account,… |
+| 2026-11-30 23:37:22 | [adk-harness](https://crates.io/crates/adk-harness) | 3.0.0 | 0 | Governed, durable harness agent for ADK-Rust: modes, standing approvals, shell,… |
+| 2026-11-30 23:38:55 | [adk-website](https://crates.io/crates/adk-website) | 3.0.0 | 0 | A prebuilt AWP 2.0 website for ADK-Rust: site kinds, a team of eight agents, ag… |
+| 2026-11-30 23:40:41 | [barry](https://crates.io/crates/barry) | 1.0.0 | 0 | Grayscale barcode localization and decoding |
+| 2026-11-30 23:42:58 | [featurevisor-schemas](https://crates.io/crates/featurevisor-schemas) | 3.0.0 | 0 | Validate data against the schemas a Featurevisor datafile carries |
+| 2026-11-30 23:45:19 | [memorable-tui](https://crates.io/crates/memorable-tui) | 1.0.1 | 0 | A fast, keyboard-driven terminal user interface for Memorable AI context and me… |
+| 2026-11-30 23:45:49 | [hio_win](https://crates.io/crates/hio_win) | 0.1.1 | 0 | Windows IOCP and IoRing backend for hio: processor-group pinning, private batch… |
+| 2026-11-30 23:46:20 | [hashcards-ls](https://crates.io/crates/hashcards-ls) | 0.5.0 | 0 | A plain text-based spaced repetition system. |
+| 2026-11-30 23:46:31 | [withone-n8n](https://crates.io/crates/withone-n8n) | 0.1.0 | 0 | Typed n8n actions for the One SDK. |
+| 2026-11-30 23:49:53 | [cbcl-core](https://crates.io/crates/cbcl-core) | 0.3.0 | 0 | CBCL pure core: types, verification, and serialization |
+| 2026-11-30 23:49:56 | [cbcl-parser](https://crates.io/crates/cbcl-parser) | 0.3.0 | 0 | CBCL pure parser and pipeline |
+| 2026-11-30 23:49:59 | [cbcl-checkpoint](https://crates.io/crates/cbcl-checkpoint) | 0.3.0 | 0 | Native CBCL checkpoint certificates, incremental summaries and durable host lif… |
+| 2026-11-30 23:49:59 | [cbcl-cli](https://crates.io/crates/cbcl-cli) | 0.3.0 | 0 | CBCL command-line interface |
+| 2026-11-30 23:50:01 | [cbcl-wasm](https://crates.io/crates/cbcl-wasm) | 0.3.0 | 0 | CBCL WebAssembly bindings |
+| 2026-11-30 23:50:39 | [adk-surface](https://crates.io/crates/adk-surface) | 3.0.0 | 0 | Agent surfaces for ADK-Rust: one engine that turns a kernel's sessions, decisio… |
+| 2026-11-30 23:50:41 | [rpi-stdio](https://crates.io/crates/rpi-stdio) | 0.1.0 | 0 | Cancellable stdio output for rpi protocol adapters |
+| 2026-11-30 23:51:11 | [rpi-workflow](https://crates.io/crates/rpi-workflow) | 0.1.0 | 0 | Versioned project workflows over rpi tools |
+| 2026-11-30 23:51:25 | [parsql-scramdb](https://crates.io/crates/parsql-scramdb) | 0.6.0 | 0 | Asynchronous ScramDB (PostgreSQL-compatible UTAP with branching & ANODE vector… |
+| 2026-11-30 23:51:46 | [parsql-mcp](https://crates.io/crates/parsql-mcp) | 0.6.0 | 0 | Read-only-by-default stdio Model Context Protocol (MCP) server for parsql schem… |
+| 2026-11-30 23:56:47 | [withone-outlook-calendar](https://crates.io/crates/withone-outlook-calendar) | 0.1.0 | 0 | Typed outlook-calendar actions for the One SDK. |
+| 2026-12-01 00:00:16 | [minigrep-test549](https://crates.io/crates/minigrep-test549) | 0.1.0 | 0 | Mini version of the 'grep' command |
+| 2026-12-01 00:07:02 | [withone-perplexity](https://crates.io/crates/withone-perplexity) | 0.1.0 | 0 | Typed perplexity actions for the One SDK. |
+| 2026-12-01 00:07:05 | [withone-quickbooks](https://crates.io/crates/withone-quickbooks) | 0.1.0 | 0 | Typed quickbooks actions for the One SDK. |
+| 2026-12-01 00:07:50 | [dripgrep](https://crates.io/crates/dripgrep) | 0.1.0 | 0 | ripgrep-class search for structured columnar data (Parquet, Arrow, DuckDB, SQLi… |
+| 2026-12-01 00:08:20 | [rustsy-process](https://crates.io/crates/rustsy-process) | 0.2.0-alpha.1 | 0 | Declared process graphs with verified local artifact caching |
+| 2026-12-01 00:09:21 | [microrti-proto](https://crates.io/crates/microrti-proto) | 0.1.1 | 0 | Rust types for the IEEE 1516.1-2025 Federate Protocol messages (Annex D protobu… |
+| 2026-12-01 00:09:23 | [microrti-core](https://crates.io/crates/microrti-core) | 0.1.1 | 0 | Shared HLA 4 building blocks: RTI exceptions and the standardized logical time… |
+| 2026-12-01 00:09:26 | [microrti-fedpro](https://crates.io/crates/microrti-fedpro) | 0.1.1 | 0 | HLA 4 Federate Protocol (IEEE 1516.1-2025, 12.13): framing, session layer for b… |
+| 2026-12-01 00:09:27 | [microrti-fom](https://crates.io/crates/microrti-fom) | 0.1.1 | 0 | HLA 4 FOM modules: OMT DIF XML parser, module merging, merged FDD model and FDD… |
+| 2026-12-01 00:09:29 | [microrti-encoding](https://crates.io/crates/microrti-encoding) | 0.1.1 | 0 | HLA data encoding helpers of IEEE 1516-2025: basic types, strings, handles, arr… |
+| 2026-12-01 00:09:42 | [mmst](https://crates.io/crates/mmst) | 0.1.0 | 0 | Minimal SAM/BAM/CRAM toolkit: fast pure-Rust CRAM decoding of only the fields y… |
+| 2026-12-01 00:12:05 | [april-ui-rust](https://crates.io/crates/april-ui-rust) | 0.1.0 | 0 | April UI components for Laravel Rust and MiniJinja |
+| 2026-12-01 00:14:51 | [crossfoot-xml](https://crates.io/crates/crossfoot-xml) | 0.1.0 | 0 | Namespace-aware XML 1.0 parser with an immutable arena DOM (Crossfoot XBRL plat… |
+| 2026-12-01 00:15:14 | [crossfoot-xsd](https://crates.io/crates/crossfoot-xsd) | 0.1.0 | 0 | XML Schema 1.0 types, simple-type validation and exact decimals (Crossfoot XBRL… |
+| 2026-12-01 00:15:38 | [crossfoot-core](https://crates.io/crates/crossfoot-core) | 0.1.0 | 0 | Shared XBRL data model, diagnostics and resolver (Crossfoot XBRL platform) |
+| 2026-12-01 00:15:56 | [fswitch-ntfs-core](https://crates.io/crates/fswitch-ntfs-core) | 0.1.0 | 0 | Tolerant, streaming, read-only NTFS engine |
+| 2026-12-01 00:15:59 | [fswitch-ntfs-ops](https://crates.io/crates/fswitch-ntfs-ops) | 0.1.0 | 0 | Mount-free NTFS audit, search, disk usage, inspection and salvage |
+| 2026-12-01 00:16:01 | [fswitch-ext4-plan](https://crates.io/crates/fswitch-ext4-plan) | 0.1.0 | 0 | Pure, deterministic layout solver for converting NTFS to ext4 in place |
+| 2026-12-01 00:16:02 | [crossfoot-dts](https://crates.io/crates/crossfoot-dts) | 0.1.0 | 0 | XBRL 2.1 DTS discovery and taxonomy model (Crossfoot) |
+| 2026-12-01 00:16:03 | [fswitch-ext4-synth](https://crates.io/crates/fswitch-ext4-synth) | 0.1.0 | 0 | Write-once ext4 emitter: serializes a planned filesystem into free blocks and a… |
+| 2026-12-01 00:16:28 | [crossfoot-instance](https://crates.io/crates/crossfoot-instance) | 0.1.0 | 0 | XBRL 2.1 instance loading and validation (Crossfoot) |
+| 2026-12-01 00:16:52 | [crossfoot-dimensions](https://crates.io/crates/crossfoot-dimensions) | 0.1.0 | 0 | XBRL Dimensions 1.0 validation (Crossfoot) |
+| 2026-12-01 00:17:19 | [withone-resend](https://crates.io/crates/withone-resend) | 0.1.0 | 0 | Typed resend actions for the One SDK. |
 
 ## Data source
 

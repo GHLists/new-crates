@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-11-30T23:22:11.748409Z,bathyal,0.1.0,0,0,https://github.com/zerolith-inc/bathyal-sdk,Official Rust SDK for the Bathyal API
+2026-11-30T23:25:49.393746Z,hio_uring,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Linux io_uring completion backend for hio: fixed descriptor table, TCP/kTLS zero-copy, UDP batch/GSO/GRO, UDS handle passing and async file operations"
+2026-11-30T23:26:05.055268Z,withone-exa,0.1.0,0,0,,Typed exa actions for the One SDK.
+2026-11-30T23:27:59.449693Z,adk-site,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Site pipeline for ADK-Rust: content model, static generator, launch gate, signed releases, site log and hosts for AWP 2.0 websites"
+2026-11-30T23:30:10.339937Z,yandex,0.1.0,0,0,https://github.com/yandex-rs/yandex,"An independent, local archive and offline viewer for Yandex Images"
+2026-11-30T23:33:45.87642Z,mattjack,0.1.1,0,0,https://github.com/matth2k/mattjack,A very basic blackjack game built in Macroquad
+2026-11-30T23:33:48.008621Z,adk-vision,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Local-first perception for ADK-Rust agents: artifact-backed images, regions in source pixels with their transform chains, model manifests pinned by revision and SHA-256, perception traits with confor…"
+2026-11-30T23:35:13.136467Z,adk-kernel,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Agent kernel for ADK-Rust: a resident supervisor with a process model, wake sources, an event bus and a control plane over durable runs"
+2026-11-30T23:35:49.500312Z,hio_linux,0.1.1,0,0,https://atomgit.com/net3/hio.git,Dual-backend Linux runtime selector for hio: io_uring and epoll auto-selection with one portable handle API
+2026-11-30T23:36:05.594525Z,adk-drivers,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Service drivers for ADK-Rust agents: DNS and registrar, email, analytics and search console, social and advertising, each with a kernel driver manifest, a conformance suite and reference adapters"
+2026-11-30T23:36:12.492905Z,ringhuddle-api,0.14.0,0,0,https://github.com/Ringhuddle/rh,"The RingHuddle API's request and response types, error codes and call-flow text format, shared by the server and its clients."
+2026-11-30T23:36:18.372178Z,withone-meta,0.1.0,0,0,,Typed meta actions for the One SDK.
+2026-11-30T23:36:57.963722Z,ringhuddle-cli,0.14.0,0,0,https://github.com/Ringhuddle/rh,"rh: the RingHuddle command line. Call flows as text, snoozes, and the account, over the RingHuddle API."
+2026-11-30T23:37:22.426263Z,adk-harness,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Governed, durable harness agent for ADK-Rust: modes, standing approvals, shell, todos, instructions and skills over one governed tool path"
+2026-11-30T23:38:55.355466Z,adk-website,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"A prebuilt AWP 2.0 website for ADK-Rust: site kinds, a team of eight agents, agent-led onboarding, themes, capability packs, playbooks, jobs, alarms and the weekly review"
+2026-11-30T23:40:41.629131Z,barry,1.0.0,0,0,https://github.com/S1artie/barry,Grayscale barcode localization and decoding
+2026-11-30T23:42:58.147884Z,featurevisor-schemas,3.0.0,0,0,https://github.com/featurevisor/featurevisor-rust,Validate data against the schemas a Featurevisor datafile carries
+2026-11-30T23:45:19.882328Z,memorable-tui,1.0.1,0,0,https://github.com/octopus-harness/memorable-tui,"A fast, keyboard-driven terminal user interface for Memorable AI context and memory studio"
+2026-11-30T23:45:49.797411Z,hio_win,0.1.1,0,0,https://atomgit.com/net3/hio.git,"Windows IOCP and IoRing backend for hio: processor-group pinning, private batch completion loop, inline-overlapped slots, TCP/UDP/UDS with USO/URO, and file primitives"
+2026-11-30T23:46:20.391116Z,hashcards-ls,0.5.0,0,0,https://github.com/leson207/hashcards,A plain text-based spaced repetition system.
+2026-11-30T23:46:31.821457Z,withone-n8n,0.1.0,0,0,,Typed n8n actions for the One SDK.
+2026-11-30T23:49:53.880633Z,cbcl-core,0.3.0,0,0,https://github.com/anuna-research/cbcl-rs,"CBCL pure core: types, verification, and serialization"
+2026-11-30T23:49:56.697734Z,cbcl-parser,0.3.0,0,0,https://github.com/anuna-research/cbcl-rs,CBCL pure parser and pipeline
+2026-11-30T23:49:59.226455Z,cbcl-checkpoint,0.3.0,0,0,https://github.com/anuna-research/cbcl-rs,"Native CBCL checkpoint certificates, incremental summaries and durable host lifecycle"
+2026-11-30T23:49:59.764886Z,cbcl-cli,0.3.0,0,0,https://github.com/anuna-research/cbcl-rs,CBCL command-line interface
+2026-11-30T23:50:01.387728Z,cbcl-wasm,0.3.0,0,0,https://github.com/anuna-research/cbcl-rs,CBCL WebAssembly bindings
+2026-11-30T23:50:39.723156Z,adk-surface,3.0.0,0,0,https://github.com/zavora-ai/adk-rust,"Agent surfaces for ADK-Rust: one engine that turns a kernel's sessions, decisions and activity into plain words for every surface, and the surfaces that show them"
+2026-11-30T23:50:41.989833Z,rpi-stdio,0.1.0,0,0,https://github.com/pi-rust/rpi-extension,Cancellable stdio output for rpi protocol adapters
+2026-11-30T23:51:11.521564Z,rpi-workflow,0.1.0,0,0,https://github.com/pi-rust/rpi-extension,Versioned project workflows over rpi tools
+2026-11-30T23:51:25.065968Z,parsql-scramdb,0.6.0,0,0,https://github.com/yazdostum-tr/parsql,Asynchronous ScramDB (PostgreSQL-compatible UTAP with branching & ANODE vector search) adapter for parsql.
+2026-11-30T23:51:46.448431Z,parsql-mcp,0.6.0,0,0,https://github.com/yazdostum-tr/parsql,"Read-only-by-default stdio Model Context Protocol (MCP) server for parsql schemas, migrations, DDL linting, query plans, and Rust code generation."
+2026-11-30T23:56:47.483014Z,withone-outlook-calendar,0.1.0,0,0,,Typed outlook-calendar actions for the One SDK.
+2026-12-01T00:00:16.537843Z,minigrep-test549,0.1.0,0,0,,Mini version of the 'grep' command
+2026-12-01T00:07:02.345408Z,withone-perplexity,0.1.0,0,0,,Typed perplexity actions for the One SDK.
+2026-12-01T00:07:05.698638Z,withone-quickbooks,0.1.0,0,0,,Typed quickbooks actions for the One SDK.
+2026-12-01T00:07:50.631303Z,dripgrep,0.1.0,0,0,https://github.com/jonasfoe/dripgrep,"ripgrep-class search for structured columnar data (Parquet, Arrow, DuckDB, SQLite, Excel, CSV/TSV, JSONL)"
+2026-12-01T00:08:20.319985Z,rustsy-process,0.2.0-alpha.1,0,0,https://github.com/devnezu/RustSy,Declared process graphs with verified local artifact caching
+2026-12-01T00:09:21.329057Z,microrti-proto,0.1.1,0,0,https://github.com/microrti/microrti,Rust types for the IEEE 1516.1-2025 Federate Protocol messages (Annex D protobuf files).
+2026-12-01T00:09:23.928387Z,microrti-core,0.1.1,0,0,https://github.com/microrti/microrti,Shared HLA 4 building blocks: RTI exceptions and the standardized logical time types.
+2026-12-01T00:09:26.631504Z,microrti-fedpro,0.1.1,0,0,https://github.com/microrti/microrti,"HLA 4 Federate Protocol (IEEE 1516.1-2025, 12.13): framing, session layer for both roles, TCP/TLS/WebSocket transports."
+2026-12-01T00:09:27.602255Z,microrti-fom,0.1.1,0,0,https://github.com/microrti/microrti,"HLA 4 FOM modules: OMT DIF XML parser, module merging, merged FDD model and FDD writer."
+2026-12-01T00:09:29.483057Z,microrti-encoding,0.1.1,0,0,https://github.com/microrti/microrti,"HLA data encoding helpers of IEEE 1516-2025: basic types, strings, handles, arrays, records and variant records."
+2026-12-01T00:09:42.724963Z,mmst,0.1.0,0,0,https://github.com/ARU-life-sciences/mmst,Minimal SAM/BAM/CRAM toolkit: fast pure-Rust CRAM decoding of only the fields you need
+2026-12-01T00:12:05.238703Z,april-ui-rust,0.1.0,0,0,https://github.com/yungifez/april-ui-rust,April UI components for Laravel Rust and MiniJinja
+2026-12-01T00:14:51.294216Z,crossfoot-xml,0.1.0,0,0,https://github.com/Huckcity/crossfoot,Namespace-aware XML 1.0 parser with an immutable arena DOM (Crossfoot XBRL platform)
+2026-12-01T00:15:14.702384Z,crossfoot-xsd,0.1.0,0,0,https://github.com/Huckcity/crossfoot,"XML Schema 1.0 types, simple-type validation and exact decimals (Crossfoot XBRL platform)"
+2026-12-01T00:15:38.879676Z,crossfoot-core,0.1.0,0,0,https://github.com/Huckcity/crossfoot,"Shared XBRL data model, diagnostics and resolver (Crossfoot XBRL platform)"
+2026-12-01T00:15:56.984397Z,fswitch-ntfs-core,0.1.0,0,0,https://github.com/lg-epitech/fswitch,"Tolerant, streaming, read-only NTFS engine"
+2026-12-01T00:15:59.578002Z,fswitch-ntfs-ops,0.1.0,0,0,https://github.com/lg-epitech/fswitch,"Mount-free NTFS audit, search, disk usage, inspection and salvage"
+2026-12-01T00:16:01.873008Z,fswitch-ext4-plan,0.1.0,0,0,https://github.com/lg-epitech/fswitch,"Pure, deterministic layout solver for converting NTFS to ext4 in place"
+2026-12-01T00:16:02.97459Z,crossfoot-dts,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XBRL 2.1 DTS discovery and taxonomy model (Crossfoot)
+2026-12-01T00:16:03.866901Z,fswitch-ext4-synth,0.1.0,0,0,https://github.com/lg-epitech/fswitch,Write-once ext4 emitter: serializes a planned filesystem into free blocks and a header
+2026-12-01T00:16:28.558204Z,crossfoot-instance,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XBRL 2.1 instance loading and validation (Crossfoot)
+2026-12-01T00:16:52.263726Z,crossfoot-dimensions,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XBRL Dimensions 1.0 validation (Crossfoot)
+2026-12-01T00:17:19.143403Z,withone-resend,0.1.0,0,0,,Typed resend actions for the One SDK.
