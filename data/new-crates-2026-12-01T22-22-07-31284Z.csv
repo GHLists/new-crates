@@ -1,0 +1,95 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T21:20:17.902744Z,bystrex-core,0.0.1,0,0,https://github.com/bystrex/bystrex,"Bystrex CMS: domain types, configuration, infoblock schema, SEF URL masks and the event bus"
+2026-12-01T21:20:20.726482Z,bystrex-1c,0.0.1,0,0,https://github.com/bystrex/bystrex,Bystrex CMS: 1C exchange automaton and streaming CommerceML parser
+2026-12-01T21:20:21.845399Z,bystrex-db,0.0.1,0,0,https://github.com/bystrex/bystrex,"Bystrex CMS: the SQLite data layer — migrations, repositories and import"
+2026-12-01T21:20:22.710937Z,bystrex-js,0.0.1,0,0,https://github.com/bystrex/bystrex,Bystrex CMS: JavaScript plugins in a QuickJS sandbox
+2026-12-01T21:20:23.227931Z,bystrex-migrate,0.0.1,0,0,https://github.com/bystrex/bystrex,Bystrex CMS: converts 1C-Bitrix component templates (template.php) to Jinja and drafts plugins for `bystrex migrate`
+2026-12-01T21:20:35.021811Z,wavegraph-audio,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Audio device routing and block I/O for WaveGraph
+2026-12-01T21:22:26.474602Z,laravel-rust-disposable-email,0.1.0,0,0,https://github.com/eramitgupta/laravel-rust-disposable-email,Detect and block disposable email addresses in Laravel for Rust applications
+2026-12-01T21:22:56.570288Z,rc-player-core,0.1.0,0,0,https://github.com/yschimke/rc-players,"Pure-Rust Remote Compose (.rc) wire decoder, expression/layout runtime, and draft 3D engine"
+2026-12-01T21:22:58.560896Z,rc-player-gpui,0.1.0,0,0,https://github.com/yschimke/rc-players,GPUI-native Remote Compose (.rc) player library built on Zed's GPUI framework
+2026-12-01T21:23:00.221737Z,rc-player-gpui-cli,0.1.0,0,0,https://github.com/yschimke/rc-players,Standalone GPUI desktop viewer and structural dumper for Remote Compose (.rc) documents
+2026-12-01T21:23:07.285059Z,cdk-rsx-crypto-batch,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Weighted batch verification and public multi-scalar multiplication primitives
+2026-12-01T21:25:01.653749Z,romania-cod-numeric-personal,0.1.0,0,0,https://github.com/publicprojects-io/romania-cod-numeric-personal-with-rust,"Validate the Personal Numerical Code (CNP) of Romania: format, embedded date and check digit where published."
+2026-12-01T21:27:11.972981Z,oi-kit-inference-backend-candle,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Candle backend mechanisms for oi-kit-inference
+2026-12-01T21:27:51.858297Z,scars-khal-sim,0.2.0,0,0,https://github.com/terohuttunen/scars/,SCARS RTOS kernel HAL for the pthreads-based simulator on Linux x86-64
+2026-12-01T21:28:26.553207Z,istmo-autostart,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"Start the app at login for the istmo framework: SMAppService / LaunchAgent on macOS, StartupTask / Run key on Windows, XDG autostart and the Background portal on Linux, and whether this launch was a…"
+2026-12-01T21:28:34.335078Z,wavegraph-fm1-core,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Dual-core WaveGraph audio runtime for RTICX applications on the M-VAVE FM-1
+2026-12-01T21:30:27.582516Z,bystrex-search,0.0.1,0,0,https://github.com/bystrex/bystrex,"Bystrex CMS: full-text search with Russian morphology and a faceted filter, built on Tantivy"
+2026-12-01T21:32:07.269357Z,istmo-media,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"Message types shared by the istmo media plugins (camera, screen capture), generated once per app in Kotlin and Swift."
+2026-12-01T21:32:13.360433Z,istmo-menu,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"Menu model for tray and app menus: items, check and radio state, patches, validation and diffing. Standalone; istmo bus support behind a feature."
+2026-12-01T21:33:08.468419Z,kannadi,0.1.0,0,0,https://github.com/openkannada/kannadi,"Convert Kannada text in legacy Nudi, Baraha, Nudi B-Akshara, Kan-Eng, Akruti and Shree-Lipi fonts to Unicode and back; akshara segmentation, normalization, transliteration and numerals"
+2026-12-01T21:33:10.600252Z,hoie-database-protocol,0.1.0,0,0,https://github.com/hoiekim/database,"What the hoie-database client and server share: values, table definitions, queries, and how they travel"
+2026-12-01T21:33:10.786755Z,kannadi-search,0.1.0,0,0,https://github.com/openkannada/kannadi,"Search analysis for Kannada: spelling-variant folding, akshara-aware tokens, light case and plural stemming, and legacy font text, with Tantivy and Postgres integrations"
+2026-12-01T21:33:12.191475Z,hoie-database-client,0.1.0,0,0,https://github.com/hoiekim/database,The typed async client applications use to talk to the hoie-database server
+2026-12-01T21:33:12.312662Z,kannadi-typing,0.1.0,0,0,https://github.com/openkannada/kannadi,"Type Kannada in English letters: ranked Kannada words for loosely typed Latin input, learning from the user's picks"
+2026-12-01T21:33:12.486589Z,hoie-database-engine,0.1.0,0,0,https://github.com/hoiekim/database,"The storage engine of hoie-database: page file, write-ahead log, copy-on-write B+trees, tables and indexes"
+2026-12-01T21:33:12.51078Z,cdk-rsx-crypto-curves,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Ed25519 verification and X25519 key agreement for CDK RSX
+2026-12-01T21:33:13.755264Z,hoie-database,0.1.0,0,0,https://github.com/hoiekim/database,"A small database with a typed client and no SQL: held in the application's process, or served over TCP by its command line"
+2026-12-01T21:33:15.215323Z,kannadi-cli,0.1.0,0,0,https://github.com/openkannada/kannadi,"Convert Kannada documents (TXT, HTML, DOCX, DOC, RTF, PDF) typed in Nudi, Baraha ANSI, Nudi B-Akshara, Kan-Eng, Akruti and Shree-Lipi fonts to Unicode, and Unicode to Nudi; type Kannada in English le…"
+2026-12-01T21:36:04.90514Z,romania-pasaport,0.1.0,0,0,https://github.com/publicprojects-io/romania-pasaport-with-rust,"Validate the National Passport Number of Romania: format, embedded date and check digit where published."
+2026-12-01T21:36:21.535678Z,egui_markdown_style,0.1.0,0,0,https://github.com/membrane-io/egui_markdown,Visual style types and context-scoped defaults for egui_markdown
+2026-12-01T21:36:27.100813Z,istmo-notifications,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"Local notifications for the istmo framework on Android, iOS, macOS, Windows, Linux and the web: live progress updates, actions and inline replies, conversations, scheduling, with simulations where a…"
+2026-12-01T21:37:20.227094Z,oi-kit-inference-backend-mlx,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,MLX backend implementation for oi-kit-inference's neutral contracts
+2026-12-01T21:37:31.635884Z,apkscan,1.0.0,0,0,https://github.com/YoannDev90/android-tools,"Static APK audit — manifest, permissions, components and size without a device"
+2026-12-01T21:37:55.167731Z,devstate,1.0.0,0,0,https://github.com/YoannDev90/android-tools,"Snapshot a connected Android device — build, battery, memory, storage, screen and foreground app"
+2026-12-01T21:38:05.557008Z,by-your-leave-approval,0.16.0,0,0,https://github.com/mbragagnolo/by-your-leave,"What a By Your Leave device is about to sign, as labelled parts and plain text, from the kernel's own data, for every front end alike."
+2026-12-01T21:39:15.360611Z,asmrsh,0.4.0,0,0,https://github.com/asmrsh/asmr,"Zero-server, self-hosted assembly package manager written in pure x86_64 assembly"
+2026-12-01T21:39:42.122322Z,scars-khal-stm32f0,0.2.0,0,0,https://github.com/terohuttunen/scars/,SCARS RTOS kernel HAL for the STM32F051
+2026-12-01T21:40:11.024885Z,istmo-screen-capture,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"Cross-platform screen capture plugin for the istmo framework: screenshots and live streams of monitors, windows and regions with an honest capability report and zero-copy frame sinks."
+2026-12-01T21:40:51.165912Z,istmo-tray,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"Tray icons with typed menus for Linux (StatusNotifierItem), Windows and macOS, and the favicon on the web: animated icons, live menu updates, no GTK."
+2026-12-01T21:40:54.168623Z,bystrex-web,0.0.1,0,0,https://github.com/bystrex/bystrex,"Bystrex CMS: HTTP server, routing, server-side rendering with MiniJinja and 1C-Bitrix compatible components"
+2026-12-01T21:41:50.238994Z,manyan-sys,0.20.3,0,0,https://github.com/soasme/manyan,"Raw bindings to Manyan, a TLA+ model checker in C11, built from its source."
+2026-12-01T21:41:53.583969Z,manyan,0.20.3,0,0,https://github.com/soasme/manyan,"Check TLA+ specifications with Manyan, in process."
+2026-12-01T21:42:05.628679Z,istmo-launcher-actions,0.1.1-alpha.8,0,0,https://github.com/SergioRibera/istmo,"The app icon for the istmo framework: launcher shortcuts and quick actions, Jump List tasks, the Dock menu, badges, progress, attention and recent documents. Actions come back as deep links."
+2026-12-01T21:43:17.071242Z,cdk-rsx-crypto-ethereum,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Ethereum hashing and authorization primitives for CDK RSX
+2026-12-01T21:47:08.076355Z,rossiya-snils,0.1.0,0,0,https://github.com/publicprojects-io/rossiya-snils-with-rust,"Validate the Individual Insurance Account Number (SNILS) of Russia: format, embedded date and check digit where published."
+2026-12-01T21:47:11.177792Z,oi-kit-inference-media,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Backend-neutral host media transformations for oi-kit-inference
+2026-12-01T21:47:48.611413Z,scars-khal-stm32f1,0.2.0,0,0,https://github.com/terohuttunen/scars/,SCARS RTOS kernel HAL for the STM32F103
+2026-12-01T21:49:08.014002Z,oxidize-laravel,0.1.0,0,0,https://github.com/jakub-lipinski/oxidize-for-laravel,"Run a Laravel PHP app and a Laravel for Rust app side by side, and move routes to Rust one at a time."
+2026-12-01T21:51:45.332715Z,bystrex-admin,0.0.1,0,0,https://github.com/bystrex/bystrex,"Bystrex CMS: the admin panel — users, groups, access rights, content editing and web forms"
+2026-12-01T21:52:57.511011Z,netprof,1.0.0,0,0,https://github.com/YoannDev90/android-tools,Sample per-interface network throughput on the connected Android device
+2026-12-01T21:53:00.538997Z,android-perf,1.0.0,0,0,https://github.com/YoannDev90/android-tools,App performance over adb — perf samples live CPU/RAM/battery/FPS and benchmarks cold/warm starts
+2026-12-01T21:53:21.686153Z,cdk-rsx-crypto-private-los,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Static private line-of-sight circuit functions
+2026-12-01T21:56:25.730088Z,jetsam,0.3.0,0,0,https://github.com/xanagobe/jetsam,"Detect junk and temporary files by name, and remove directory trees that contain nothing else"
+2026-12-01T21:57:00.667598Z,wavegraph-remote,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,MIDI control and live graph discovery for WaveGraph
+2026-12-01T21:57:11.182894Z,quadric-mayo,0.1.0,0,0,https://github.com/votura-io/quadric,"The MAYO signature scheme of the NIST round-3 submission (MAYO_1, MAYO_2, MAYO_3, MAYO_5), byte compatible with the reference implementation"
+2026-12-01T21:57:13.204167Z,oi-kit-inference-runtime,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Backend-neutral model execution runtime for oi-kit-inference
+2026-12-01T21:57:15.071913Z,scars-khal-stm32f4,0.2.0,0,0,https://github.com/terohuttunen/scars/,SCARS RTOS kernel HAL for the STM32F429 and STM32F446
+2026-12-01T21:58:10.409187Z,brewless-laravel,0.2.0,0,0,https://github.com/brewless/laravel-rust,"Runs a Laravel for Rust application on Brewless: release, schedule and queue routes, trust in the edge, edge caching and mail over SMTP."
+2026-12-01T21:58:11.434835Z,schweiz-ahv-nummer,0.1.0,0,0,https://github.com/publicprojects-io/schweiz-ahv-nummer-with-rust,"Validate the Swiss Social Security Number (AHV/AVS Number) of Switzerland: format, embedded date and check digit where published."
+2026-12-01T21:58:31.062428Z,no-mistakes-lockfile,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,"Lockfile parsers, validation, and keyed diff primitives for no-mistakes"
+2026-12-01T22:00:20.972797Z,unkernel-rs,0.5.0,0,0,https://github.com/NJannasch/unkernel-rs,"Native Rust + Wasmtime host library and CLI for unkernel (Linux 7.x on WebAssembly) — zero Node, zero JSPI, zero KVM"
+2026-12-01T22:01:15.816995Z,no-mistakes-ts-analysis,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,"TypeScript/JavaScript resolution, route, resource, queue, and fetch analysis for no-mistakes"
+2026-12-01T22:01:31.394496Z,no-mistakes-metrics,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,Per-function complexity and code metrics for no-mistakes
+2026-12-01T22:01:48.550487Z,bystrex-mcp,0.0.1,0,0,https://github.com/bystrex/bystrex,Bystrex CMS: MCP server for AI agents
+2026-12-01T22:01:53.46599Z,beyrey,0.1.0,0,0,https://github.com/beyrey-hq/beyrey-rs,"Detect and mask secrets (API keys, tokens, private keys) in text before it reaches logs or AI agents. Part of the BEYREY Harness toolkit."
+2026-12-01T22:02:59.237562Z,no-mistakes-postgres-engine,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,"PostgreSQL embedded SQL extraction, schema catalog, and replay-safety analysis for no-mistakes"
+2026-12-01T22:03:01.951419Z,no-mistakes-postgres-rules,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,PostgreSQL rule evaluators over prepared SQL facts for no-mistakes
+2026-12-01T22:03:04.969154Z,xynthex-types,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"Ids, units, quanta, instrument configuration and publication rounding."
+2026-12-01T22:03:07.069431Z,no-mistakes-coverage,0.109.125,0,0,https://github.com/jongleberry/no-mistakes,"LCOV coverage parsing, merging, path normalization, and serialization for no-mistakes"
+2026-12-01T22:03:08.854021Z,xynthex-kernels,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,Float kernels on libm: the exchange Black-76 and the fundamental GBM and jump kernel.
+2026-12-01T22:03:12.411424Z,xynthex-tape,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The `xenc` input and output tapes, the manifest and the replay oracle."
+2026-12-01T22:03:21.141075Z,xynthex-core,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"Router, books, order table, admission, reference prices, lifecycle, funding, ledger and Black-76."
+2026-12-01T22:03:25.689802Z,xynthex-driver,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"Scheduler, clock modes, latency, random streams, fundamental process, agent hosting and feeds."
+2026-12-01T22:03:26.783768Z,cdk-rsx-engine-hylix-derive,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Derives for Hylix storage records
+2026-12-01T22:07:14.918943Z,oi-kit-inference-codec,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Backend-neutral neural audio codec architectures for oi-kit-inference
+2026-12-01T22:09:16.111068Z,singapore-national-registration-identity-card,0.1.0,0,0,https://github.com/publicprojects-io/singapore-national-registration-identity-card-with-rust,"Validate the National Registration Identity Card Number (NRIC) / Foreign Identification Number (FIN) of Singapore: format, embedded date and check digit where published."
+2026-12-01T22:10:19.567786Z,wavegraph-fm1,0.0.0,0,0,,"Four assignable WaveGraph channels with synths, 808 and 909 kits, and an oscilloscope for FM-1"
+2026-12-01T22:10:35.976856Z,scars-khal-stm32h7,0.2.0,0,0,https://github.com/terohuttunen/scars/,SCARS RTOS kernel HAL for the STM32H743 and STM32H753
+2026-12-01T22:10:37.948269Z,skippy-receipts,0.80.8,0,0,https://github.com/Mesh-LLM/skippy,"Verifiable inference receipts for Skippy: commitments, openings, and client-side weight-row audits"
+2026-12-01T22:10:50.537804Z,skippy-receipt-audit,0.80.8,0,0,https://github.com/Mesh-LLM/skippy,"Audits a Skippy inference receipt against a claimed GGUF: the claimed file, native layer loading, the checks of an opening, and the report"
+2026-12-01T22:11:12.428559Z,bystrex-cli,0.0.1,0,0,https://github.com/bystrex/bystrex,"Bystrex CMS: the `bystrex` command — serve, check, import, migrate from 1C-Bitrix and the MCP server"
+2026-12-01T22:12:35.268171Z,und-core,0.1.0,0,0,https://github.com/bayshores/und,"Scans a codebase and builds an exact graph of its files, functions and how they connect, read with tree-sitter."
+2026-12-01T22:12:37.667299Z,und-server,0.1.0,0,0,https://github.com/bayshores/und,A small local web server that shows the graph in a browser or in the desktop app.
+2026-12-01T22:12:38.340567Z,und-cli,0.1.0,0,0,https://github.com/bayshores/und,"An exact map of your codebase, read from the code with tree-sitter, so you can explain your own project."
+2026-12-01T22:13:30.575362Z,cdk-rsx-engine-nyxus-derive,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Derives for Nyxus retained types
+2026-12-01T22:13:36.361407Z,xynthex-gateway,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The session registry, ingress handles and the fan-out hub of the gateway (edge crate)."
+2026-12-01T22:13:44.539366Z,laravel-ffmpeg,0.1.0-beta.1,0,0,https://github.com/protonemedia/laravel-rust-ffmpeg,FFmpeg for Laravel Rust with FFprobe support
+2026-12-01T22:17:16.220926Z,oi-kit-inference-architectures,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,"Backend-neutral text, multimodal, and realtime model architectures for oi-kit-inference"
+2026-12-01T22:19:08.598068Z,laravel-cross-model-search-macros,0.1.0-beta.1,0,0,https://github.com/protonemedia/laravel-rust-cross-model-search,The `SearchResult` derive of laravel-cross-model-search. Use it through that crate.
+2026-12-01T22:19:10.952826Z,laravel-cross-model-search,0.1.0-beta.1,0,0,https://github.com/protonemedia/laravel-rust-cross-model-search,"Search through several models at once and get one ordered, paginated list of mixed models, for Laravel Rust"
+2026-12-01T22:20:19.265132Z,slovenija-emso,0.1.0,0,0,https://github.com/publicprojects-io/slovenija-emso-with-rust,"Validate the Unique Master Citizen Number (EMŠO) of Slovenia: format, embedded date and check digit where published."
+2026-12-01T22:20:43.68073Z,recordprims,0.1.2,0,0,https://github.com/3leaps/recordprims,Durable record store implementing the durable-record/v1 contract (pre-release)
+2026-12-01T22:20:49.615851Z,typst-laravel,0.1.0,0,0,https://github.com/doganarif/typst-laravel,"Typst for Laravel Rust: PDFs and images rendered in-process, without Chrome"
+2026-12-01T22:21:00.144794Z,scars-khal-test,0.2.0,0,0,https://github.com/terohuttunen/scars/,Synchronous mock kernel HAL for the SCARS RTOS unit tests
