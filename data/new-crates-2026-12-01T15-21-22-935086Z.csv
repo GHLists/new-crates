@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T14:23:13.872179Z,spatie-laravel-stripe-webhooks,0.1.0,0,0,https://github.com/spatie/laravel-stripe-webhooks-rust,Handle Stripe webhooks in a Laravel Rust application
+2026-12-01T14:24:37.15661Z,kypros-national-passport-number,0.1.0,0,0,https://github.com/publicprojects-io/kypros-national-passport-number-with-rust,"Validate the Kypros Passport Number of Kypros: format, embedded date and check digit where published."
+2026-12-01T14:26:20.231948Z,forebay-cuda,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,"NVDEC decode fed with our own packets, GPU colour conversion and resize, DLPack export."
+2026-12-01T14:26:25.725548Z,pycg-solver,2.0.0,0,0,https://github.com/vitsalis/PyCG,The points-to constraint solver of PyCG
+2026-12-01T14:26:28.353859Z,pycg-stubs,2.0.0,0,0,https://github.com/vitsalis/PyCG,"The typeshed stub data and its queries, for PyCG"
+2026-12-01T14:26:30.421966Z,pycg-syntax,2.0.0,0,0,https://github.com/vitsalis/PyCG,"Reading and parsing Python source as CPython 3.14 does, for PyCG"
+2026-12-01T14:26:34.682048Z,pycg-analysis,2.0.0,0,0,https://github.com/vitsalis/PyCG,The call graph analysis of PyCG
+2026-12-01T14:26:37.942892Z,pycg-document,2.0.0,0,0,https://github.com/vitsalis/PyCG,The JSON call graph document of PyCG
+2026-12-01T14:29:06.216347Z,machines-derive,0.4.0,0,0,https://github.com/Lambda-Logan/machines,Derive macros for machines: #[derive(Recursive)] and friends.
+2026-12-01T14:29:07.109561Z,machines-plan,0.4.0,0,0,https://github.com/Lambda-Logan/machines,"The `plan!` macro of machines's `nonblocking::experimental`: straight-line code with waits, compiled to a state machine whose state is data."
+2026-12-01T14:29:21.049359Z,spatial-core,0.1.0,0,0,https://github.com/mapseekai/spatial-core,"Low-level GIS conversion, metadata, and cancellable PostGIS ingestion"
+2026-12-01T14:32:36.366215Z,forebay-explain,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,"forebay plan explain: what a sampling configuration costs (read/decode amplification, GETs, NVDEC/IO time) and cheaper alternatives, measured with the real planner and indexes."
+2026-12-01T14:33:41.984786Z,redseat-api,0.1.0,0,0,https://github.com/neckaros/redseat-api,Rust client for Redseat media servers
+2026-12-01T14:37:18.202409Z,seera-axum-h3,0.0.7-p1,0,0,https://github.com/seera-networks/tonic-h3,Fork of axum-h3 (HTTP/3 for axum) built on seera-h3 and seera-h3-util
+2026-12-01T14:37:37.007995Z,pycg,2.0.0,0,0,https://github.com/vitsalis/PyCG,Static call graphs for Python packages
+2026-12-01T14:38:19.66132Z,batchcorder-core,0.2.0,0,0,https://github.com/mesejo/batchcorder,Replayable memory/disk cache for read-once Arrow record-batch streams
+2026-12-01T14:38:22.231897Z,batchcorder-datafusion,56.0.0,0,0,https://github.com/mesejo/batchcorder,DataFusion TableProvider that tees one read-once Arrow stream to every scan in a query
+2026-12-01T14:38:22.993424Z,batchcorder-pyo3,0.2.0,0,0,https://github.com/mesejo/batchcorder,PyO3 glue shared by batchcorder's Python extensions
+2026-12-01T14:43:36.298843Z,sptesting_macros,0.1.1,0,0,https://github.com/swappy-saas/sptesting,Procedural macros of sptesting (the #[scenario] test attribute).
+2026-12-01T14:44:25.056299Z,sptesting,0.1.1,0,0,https://github.com/swappy-saas/sptesting,"Rust tests against a real Postgres database, on data scenarios written in Jsonnet and cached as Postgres templates."
+2026-12-01T14:44:59.592575Z,forebay-engine,0.1.0-rc.1,0,0,https://github.com/patricksnape/forebay,forebay lanes: planned reads -> decode -> GPU batches (one lane per GPU)
+2026-12-01T14:45:27.939Z,taikyokushogi-tei,5.1.5,0,0,https://github.com/El-Gabo-45/taikyokushogiTei,"Taikyoku Shogi engine — the largest known shogi variant (36x36 board, 804 pieces, 301 piece types: 209 initial + 92 promoted)"
+2026-12-01T14:47:30.399308Z,mp3totext-subtitles,0.1.0,0,0,https://github.com/cykk/mp3totext-subtitles,"Check, retime, and convert SubRip subtitles from the command line"
+2026-12-01T14:47:57.218201Z,qubitz,0.0.3,0,0,https://github.com/bayramkotan/qubitz,"Learn how quantum computers work — single-qubit state-vector core (gates, Bloch sphere, measurement) from the qubitz project"
+2026-12-01T14:50:20.259764Z,clackr,0.1.0,0,0,https://github.com/Yolooo332/clackr,"A typing trainer where you hack a network or type to the beat, in your terminal"
+2026-12-01T14:54:25.006403Z,open_table_mancala,1.2.1,0,0,https://github.com/joduranvillan/games_tables_sdk,Deterministic Mancala (Kalah 6x2 pits + 2 stores) seed-sowing board game engine for OpenTable SDK.
+2026-12-01T14:54:27.020724Z,open_table_four_in_a_row,1.2.1,0,0,https://github.com/joduranvillan/games_tables_sdk,Deterministic 7x6 vertical gravity Four in a Row (Cuatro en Línea) board game engine for OpenTable SDK.
+2026-12-01T14:54:44.602374Z,open_table_relay,1.2.1,0,0,https://github.com/joduranvillan/games_tables_sdk,Servidor de salas y retransmisión WebSocket standalone para OpenTable SDK.
+2026-12-01T14:56:03.831334Z,emu198x-machine-oric-atmos,0.48.8,0,0,https://github.com/emu198x/oric-atmos,Oric-1 / Atmos machine wiring — 6502 + custom ULA + VIA-6522 + AY-3-8912
+2026-12-01T14:56:16.973087Z,emu198x-runtime-oric-atmos,0.48.8,0,0,https://github.com/emu198x/oric-atmos,Oric-1 / Atmos family metadata and headless runtime wrapper
+2026-12-01T14:56:21.547676Z,emu198x-machine-jupiter-ace,0.48.8,0,0,https://github.com/emu198x/jupiter-ace,"Jupiter Ace (Jupiter Cantab, 1982) — Z80A + 8 KB Forth ROM + character display"
+2026-12-01T14:56:33.917875Z,emu198x-runtime-jupiter-ace,0.48.8,0,0,https://github.com/emu198x/jupiter-ace,Jupiter Ace family metadata and headless runtime wrapper
+2026-12-01T14:56:38.72069Z,emu198x-machine-memotech-mtx,0.48.8,0,0,https://github.com/emu198x/memotech-mtx,Memotech MTX500/MTX512 (1983) — Z80A + TMS9918A + SN76489
+2026-12-01T15:01:52.900798Z,zonks-flow,0.1.0,0,0,https://github.com/LinkeTh/zonks,"Deterministic, measured, compound flowchart layout"
+2026-12-01T15:02:01.970209Z,zonks-katex,0.1.0,0,0,https://github.com/LinkeTh/zonks,Fork of katex-rs 0.3.0 for zonks: KaTeX's TeX parser and MathML builder with a nesting bound
+2026-12-01T15:02:02.544979Z,zonks-num,0.1.0,0,0,https://github.com/LinkeTh/zonks,"Number formatting, elementary math, total sort orders and string helpers for zonks"
+2026-12-01T15:02:04.925155Z,zonks-css,0.1.0,0,0,https://github.com/LinkeTh/zonks,CSS for zonks: khroma colors
+2026-12-01T15:02:05.605749Z,zonks-html,0.1.0,0,0,https://github.com/LinkeTh/zonks,"HTML parsing, the label subset sanitizer, link sanitization and inline style declarations for zonks"
+2026-12-01T15:03:03.352001Z,foxtive-tonic,0.1.0,0,0,https://github.com/foxtive/foxtive-tonic,Micro-Framework Based on Tonic for the Foxtive Ecosystem
+2026-12-01T15:03:18.202075Z,luciola-signaling,0.15.0,0,0,https://github.com/kexuejin/luciola,Self-hostable WAN rendezvous signaling and blind encrypted relay server for Luciola
+2026-12-01T15:06:54.597599Z,emu198x-runtime-memotech-mtx,0.48.8,0,0,https://github.com/emu198x/memotech-mtx,Memotech MTX family metadata and headless runtime wrapper
+2026-12-01T15:07:56.412798Z,zonks-svg,0.1.0,0,0,https://github.com/LinkeTh/zonks,"Shared SVG building blocks (attributes, values, path bounds and lengths, curves, Rough.js primitives) for zonks"
+2026-12-01T15:08:42.292848Z,deadhop-client,0.1.0,0,0,https://github.com/deadhop/client-rs,Rust client for deadhop: create on-chain bitcoin invoices over ContextVM (MCP over Nostr) and follow them until paid.
+2026-12-01T15:10:36.221461Z,romashka-sdk,1.0.10,0,0,https://github.com/yarlabs/romashka,"Official Rust SDK for ROMASHKA SLM & VectorRAT with Transparent Dual-Stream Routing, Document Audit, Vision Clearance, and Network Solvers"
+2026-12-01T15:13:21.417655Z,laravel-toon-rust,0.1.0,0,0,https://github.com/mischasigtermans/laravel-toon-rust,"TOON (Token-Oriented Object Notation) for Laravel for Rust: encode and decode TOON v4.1, ~50% fewer tokens than JSON"
+2026-12-01T15:14:01.793119Z,lilyco-serve,0.1.0,0,0,https://github.com/lilyco-42/lilyco,"Headless OpenAPI 3.1 + REST API backend for Lilyco — zero UI, frontend-framework agnostic"
+2026-12-01T15:14:06.448421Z,codespell-core,0.1.0,0,0,https://github.com/NavidGhoreyshi/codespell-rs,"Core engine of codespell-rs: dictionaries, tokenizer, matching, fixing"
+2026-12-01T15:15:16.949153Z,codespell-rs,0.1.0,0,0,https://github.com/NavidGhoreyshi/codespell-rs,Drop-in Rust replacement for codespell: find and fix common misspellings
+2026-12-01T15:15:26.011188Z,nlecloud-server,0.1.2,0,0,https://github.com/lilyco-42/lilyco-nlecloud,"Headless OpenAPI 3.1 REST API server for Newland IoT Cloud (NLECloud) — backend zero-UI, frontend-framework agnostic"
+2026-12-01T15:16:30.013916Z,zonks,0.1.0,0,0,https://github.com/LinkeTh/zonks,Native Rust Mermaid renderer (SVG)
+2026-12-01T15:17:02.554448Z,emu198x-machine-tatung-einstein,0.48.8,0,0,https://github.com/emu198x/tatung-einstein,Tatung Einstein TC-01 machine wiring — Z80 + TMS9918A + AY-3-8910
+2026-12-01T15:17:28.968954Z,xiu-codec,0.1.1,0,0,https://github.com/harlanc/xiu,"Stateless codec bitstream parsers, sequence header builders, and on-demand audio transcoders for xiu"
+2026-12-01T15:17:53.499212Z,xiu-core,0.1.1,0,0,https://github.com/harlanc/xiu,Zero-copy media microkernel for xiu streaming server
+2026-12-01T15:19:25.543285Z,xsrt,0.1.1,0,0,https://github.com/harlanc/xiu,Pure Safe Rust Live SRT protocol library for xiu.
+2026-12-01T15:19:42.278615Z,a121,0.1.0,0,0,https://github.com/sunsided/acconeer-a121,"no_std model of the Acconeer A121 radar SDK (configs, metadata, IQ frames) and an Exploration Server client"
+2026-12-01T15:19:50.929219Z,xm125-registers,0.1.0,0,0,https://github.com/sunsided/acconeer-a121,A typed map of the Acconeer XM125 I²C application registers (distance detector and common registers)
+2026-12-01T15:20:00.956018Z,a121-dsp,0.1.0,0,0,https://github.com/sunsided/acconeer-a121,"Signal processing for Acconeer A121 IQ frames: range-Doppler maps, CFAR, presence detection"

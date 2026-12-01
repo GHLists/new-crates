@@ -8,64 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 14:22 UTC
+## Latest list — 2026-12-01 15:21 UTC
 
-New crates published between 2026-12-01 13:22 UTC and 2026-12-01 14:22 UTC.
+New crates published between 2026-12-01 14:22 UTC and 2026-12-01 15:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T14-22-44-921148Z.csv)
+[Full CSV](data/new-crates-2026-12-01T15-21-22-935086Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 13:23:03 | [seera-h3-quinn](https://crates.io/crates/seera-h3-quinn) | 0.0.11-p1 | 0 | QUIC transport implementation based on Quinn. |
-| 2026-12-01 13:23:15 | [seera-h3-webtransport](https://crates.io/crates/seera-h3-webtransport) | 0.2.0-p1 | 0 | webtransport extension for h3 |
-| 2026-12-01 13:24:33 | [forebay-manifest](https://crates.io/crates/forebay-manifest) | 0.1.0-rc.1 | 0 | Compact, mmap-able manifest of per-sample byte ranges and planner metadata. |
-| 2026-12-01 13:31:58 | [driftanchor-core](https://crates.io/crates/driftanchor-core) | 0.1.0 | 0 | Pure Rust epistemic claim graph, source-authority ledger, and multi-turn drift… |
-| 2026-12-01 13:32:03 | [codechisel-core](https://crates.io/crates/codechisel-core) | 0.1.0 | 0 | Pure Rust single-pass AST firewall, context distiller, and output compressor fo… |
-| 2026-12-01 13:32:34 | [driftanchor-cli](https://crates.io/crates/driftanchor-cli) | 0.1.0 | 0 | Local CLI for auditing multi-turn conversation traces with driftanchor-core. |
-| 2026-12-01 13:32:51 | [codechisel-index](https://crates.io/crates/codechisel-index) | 0.1.0 | 0 | SQLite FTS5 symbol index and persistent session memory for codechisel. |
-| 2026-12-01 13:33:40 | [codechisel-mcp](https://crates.io/crates/codechisel-mcp) | 0.1.0 | 0 | MCP stdio server exposing codechisel AST firewall, distiller, symbol index, and… |
-| 2026-12-01 13:36:47 | [forebay-plan](https://crates.io/crates/forebay-plan) | 0.1.0-rc.1 | 0 | Deterministic planner: global permutation, mesh-aware sharding, clip sampling,… |
-| 2026-12-01 13:40:22 | [typelisp-rt-regex](https://crates.io/crates/typelisp-rt-regex) | 0.3.9 | 0 | The regular expressions of typelisp's runtime. Internal crate of typelisp; not… |
-| 2026-12-01 13:40:44 | [rsvp](https://crates.io/crates/rsvp) | 0.1.0 | 0 | Speed-read text, Markdown and PDF in the terminal, one word at a time |
-| 2026-12-01 13:41:25 | [codechisel-cli](https://crates.io/crates/codechisel-cli) | 0.1.0 | 0 | Unified CLI for codechisel AST firewall, distiller, symbol index, memory, and M… |
-| 2026-12-01 13:43:01 | [forebay-audio](https://crates.io/crates/forebay-audio) | 0.1.0-rc.1 | 0 | CPU audio decode, resampling and sample-accurate clip cutting. |
-| 2026-12-01 13:46:51 | [island-kennitala](https://crates.io/crates/island-kennitala) | 0.1.0 | 0 | Validate the Personal Identity Code (Kennitala) of Iceland: format, embedded da… |
-| 2026-12-01 13:46:52 | [seera-h3-util](https://crates.io/crates/seera-h3-util) | 0.0.7-p1 | 0 | Fork of h3-util (h3 utilities for tonic-h3) built on seera-h3, with an msquic-a… |
-| 2026-12-01 13:49:58 | [legit-hashes](https://crates.io/crates/legit-hashes) | 0.1.0 | 0 | Versioned similarity hashes of images and text, with Hamming distance and index… |
-| 2026-12-01 13:50:33 | [ferrijs-expect](https://crates.io/crates/ferrijs-expect) | 0.11.0 | 0 | Jest-compatible value and asymmetric matchers in Rust, shared by ferrijs-test's… |
-| 2026-12-01 13:51:09 | [continuum-supply-chain-firewall](https://crates.io/crates/continuum-supply-chain-firewall) | 0.9.0 | 0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 13:51:24 | [airboxhq](https://crates.io/crates/airboxhq) | 0.1.0 | 0 | Rust SDK for the Airbox API: WhatsApp and Instagram messages through one REST A… |
-| 2026-12-01 13:52:55 | [umbrae-core](https://crates.io/crates/umbrae-core) | 0.10.16 | 0 | Atproto spaces protocol primitives: space URIs, set-hash commits, archives, cre… |
-| 2026-12-01 13:53:23 | [umbrae-lexicons](https://crates.io/crates/umbrae-lexicons) | 0.10.16 | 0 | Umbrae's lexicons (tools.umbrae.*) for atproto spaces, with validation |
-| 2026-12-01 13:53:37 | [umbrae](https://crates.io/crates/umbrae) | 0.10.16 | 0 | Rules for Umbrae on atproto spaces: who sees what in groups, communities, priva… |
-| 2026-12-01 13:54:10 | [umbrae-sync](https://crates.io/crates/umbrae-sync) | 0.10.16 | 0 | Sync for atproto spaces apps: credentials, writer sets, repos, op logs and noti… |
-| 2026-12-01 13:55:18 | [forebay-cpu](https://crates.io/crates/forebay-cpu) | 0.1.0-rc.1 | 0 | forebay's built-in augment stages on the CPU: the GPU kernels' semantics and dr… |
-| 2026-12-01 13:55:29 | [ferrijs-napi](https://crates.io/crates/ferrijs-napi) | 0.11.0 | 0 | Node-API (N-API v1-v10) host engine over QuickJS for loading native .node and n… |
-| 2026-12-01 13:59:07 | [ferrijs-test](https://crates.io/crates/ferrijs-test) | 0.11.0 | 0 | Playwright-compatible test runner core: plan, workers, fixtures, retries and re… |
-| 2026-12-01 14:00:33 | [ferrijs-testjs](https://crates.io/crates/ferrijs-testjs) | 0.11.0 | 0 | The TypeScript and JavaScript frontend of ferrijs-test: Playwright's test API,… |
-| 2026-12-01 14:01:33 | [forebay-image](https://crates.io/crates/forebay-image) | 0.1.0-rc.1 | 0 | Crop-aware JPEG decoding (libjpeg-turbo) and lossless PNG / FBZC frames for tra… |
-| 2026-12-01 14:02:29 | [italia-codice-fiscale](https://crates.io/crates/italia-codice-fiscale) | 0.1.0 | 0 | Validate the Italian Fiscal Code (CF) of Italy: format, embedded date and check… |
-| 2026-12-01 14:03:29 | [flashflip-embedded-storage](https://crates.io/crates/flashflip-embedded-storage) | 0.0.0 | 0 | Placeholder for flashflip's pages on any embedded-storage NOR flash, in develop… |
-| 2026-12-01 14:04:00 | [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) | 0.1.0 | 0 | Send signed webhooks from Laravel Rust apps |
-| 2026-12-01 14:04:15 | [merry-app](https://crates.io/crates/merry-app) | 0.0.1 | 0 | Shared application configuration, provider management, session metadata, and ho… |
-| 2026-12-01 14:04:17 | [merry-uniffi](https://crates.io/crates/merry-uniffi) | 0.0.1 | 0 | UniFFI foreign-language bindings for Merry's headless agent facade and interact… |
-| 2026-12-01 14:04:18 | [rfn](https://crates.io/crates/rfn) | 0.1.0 | 0 | A minimal async terminal file manager |
-| 2026-12-01 14:07:56 | [lncheck](https://crates.io/crates/lncheck) | 0.0.0 | 0 | Checks links in a site. |
-| 2026-12-01 14:08:00 | [file_allocation_table](https://crates.io/crates/file_allocation_table) | 0.1.0 | 0 | FAT12/16/32 read, write and format: no I/O, no allocator, no unsafe; Kani prove… |
-| 2026-12-01 14:08:19 | [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) | 0.1.0 | 0 | Receive webhooks in Laravel Rust |
-| 2026-12-01 14:09:59 | [link-check](https://crates.io/crates/link-check) | 0.1.0 | 0 | Checks links in a site. |
-| 2026-12-01 14:11:47 | [seera-tower-jwt](https://crates.io/crates/seera-tower-jwt) | 0.3.0-p1 | 0 | Tower middleware to parse JWTs on Authorization Bearers |
-| 2026-12-01 14:13:33 | [ityopya-fayda-identification-number](https://crates.io/crates/ityopya-fayda-identification-number) | 0.1.0 | 0 | Validate the Fayda Identification Number (FIN) of Ethiopia: format, embedded da… |
-| 2026-12-01 14:13:55 | [forebay-io](https://crates.io/crates/forebay-io) | 0.1.0-rc.1 | 0 | Transport trait and read scheduler for object stores: part splitting, coalescin… |
-| 2026-12-01 14:16:36 | [open_table_naval_battle](https://crates.io/crates/open_table_naval_battle) | 1.2.1 | 0 | Motor de juego de tablero por turnos de estrategia naval en grilla 10x10 con co… |
-| 2026-12-01 14:17:28 | [stynx-core](https://crates.io/crates/stynx-core) | 0.34.0 | 0 | Shared types, errors, and settings for stynx |
-| 2026-12-01 14:18:01 | [stynx-providers](https://crates.io/crates/stynx-providers) | 0.34.0 | 0 | Model providers and credentials for stynx |
-| 2026-12-01 14:18:03 | [stynx-tools](https://crates.io/crates/stynx-tools) | 0.34.0 | 0 | The tools that the stynx agent calls |
-| 2026-12-01 14:18:36 | [stynx-agent](https://crates.io/crates/stynx-agent) | 0.34.0 | 0 | The stynx agent: engine, sessions, commands, and app assembly |
-| 2026-12-01 14:19:47 | [sealcrypt](https://crates.io/crates/sealcrypt) | 0.1.0 | 0 | Placeholder for an offline root CA TUI tool |
-| 2026-12-01 14:21:58 | [ovid-native-ext](https://crates.io/crates/ovid-native-ext) | 0.1.0 | 0 | Safe access to the shared Ovid native workspace from third-party PyO3 extensions |
-| 2026-12-01 14:21:59 | [ovid-native-process](https://crates.io/crates/ovid-native-process) | 0.1.0 | 0 | Process scopes, pseudoterminals and orphan cleanup for Ovid native extensions |
-| 2026-12-01 14:22:00 | [ovid-native-core](https://crates.io/crates/ovid-native-core) | 0.1.0 | 0 | Workspace handle, path containment and observation ledger for Ovid native exten… |
+| 2026-12-01 14:23:13 | [spatie-laravel-stripe-webhooks](https://crates.io/crates/spatie-laravel-stripe-webhooks) | 0.1.0 | 0 | Handle Stripe webhooks in a Laravel Rust application |
+| 2026-12-01 14:24:37 | [kypros-national-passport-number](https://crates.io/crates/kypros-national-passport-number) | 0.1.0 | 0 | Validate the Kypros Passport Number of Kypros: format, embedded date and check… |
+| 2026-12-01 14:26:20 | [forebay-cuda](https://crates.io/crates/forebay-cuda) | 0.1.0-rc.1 | 0 | NVDEC decode fed with our own packets, GPU colour conversion and resize, DLPack… |
+| 2026-12-01 14:26:25 | [pycg-solver](https://crates.io/crates/pycg-solver) | 2.0.0 | 0 | The points-to constraint solver of PyCG |
+| 2026-12-01 14:26:28 | [pycg-stubs](https://crates.io/crates/pycg-stubs) | 2.0.0 | 0 | The typeshed stub data and its queries, for PyCG |
+| 2026-12-01 14:26:30 | [pycg-syntax](https://crates.io/crates/pycg-syntax) | 2.0.0 | 0 | Reading and parsing Python source as CPython 3.14 does, for PyCG |
+| 2026-12-01 14:26:34 | [pycg-analysis](https://crates.io/crates/pycg-analysis) | 2.0.0 | 0 | The call graph analysis of PyCG |
+| 2026-12-01 14:26:37 | [pycg-document](https://crates.io/crates/pycg-document) | 2.0.0 | 0 | The JSON call graph document of PyCG |
+| 2026-12-01 14:29:06 | [machines-derive](https://crates.io/crates/machines-derive) | 0.4.0 | 0 | Derive macros for machines: #[derive(Recursive)] and friends. |
+| 2026-12-01 14:29:07 | [machines-plan](https://crates.io/crates/machines-plan) | 0.4.0 | 0 | The `plan!` macro of machines's `nonblocking::experimental`: straight-line code… |
+| 2026-12-01 14:29:21 | [spatial-core](https://crates.io/crates/spatial-core) | 0.1.0 | 0 | Low-level GIS conversion, metadata, and cancellable PostGIS ingestion |
+| 2026-12-01 14:32:36 | [forebay-explain](https://crates.io/crates/forebay-explain) | 0.1.0-rc.1 | 0 | forebay plan explain: what a sampling configuration costs (read/decode amplific… |
+| 2026-12-01 14:33:41 | [redseat-api](https://crates.io/crates/redseat-api) | 0.1.0 | 0 | Rust client for Redseat media servers |
+| 2026-12-01 14:37:18 | [seera-axum-h3](https://crates.io/crates/seera-axum-h3) | 0.0.7-p1 | 0 | Fork of axum-h3 (HTTP/3 for axum) built on seera-h3 and seera-h3-util |
+| 2026-12-01 14:37:37 | [pycg](https://crates.io/crates/pycg) | 2.0.0 | 0 | Static call graphs for Python packages |
+| 2026-12-01 14:38:19 | [batchcorder-core](https://crates.io/crates/batchcorder-core) | 0.2.0 | 0 | Replayable memory/disk cache for read-once Arrow record-batch streams |
+| 2026-12-01 14:38:22 | [batchcorder-datafusion](https://crates.io/crates/batchcorder-datafusion) | 56.0.0 | 0 | DataFusion TableProvider that tees one read-once Arrow stream to every scan in… |
+| 2026-12-01 14:38:22 | [batchcorder-pyo3](https://crates.io/crates/batchcorder-pyo3) | 0.2.0 | 0 | PyO3 glue shared by batchcorder's Python extensions |
+| 2026-12-01 14:43:36 | [sptesting_macros](https://crates.io/crates/sptesting_macros) | 0.1.1 | 0 | Procedural macros of sptesting (the #[scenario] test attribute). |
+| 2026-12-01 14:44:25 | [sptesting](https://crates.io/crates/sptesting) | 0.1.1 | 0 | Rust tests against a real Postgres database, on data scenarios written in Jsonn… |
+| 2026-12-01 14:44:59 | [forebay-engine](https://crates.io/crates/forebay-engine) | 0.1.0-rc.1 | 0 | forebay lanes: planned reads -> decode -> GPU batches (one lane per GPU) |
+| 2026-12-01 14:45:27 | [taikyokushogi-tei](https://crates.io/crates/taikyokushogi-tei) | 5.1.5 | 0 | Taikyoku Shogi engine — the largest known shogi variant (36x36 board, 804 piece… |
+| 2026-12-01 14:47:30 | [mp3totext-subtitles](https://crates.io/crates/mp3totext-subtitles) | 0.1.0 | 0 | Check, retime, and convert SubRip subtitles from the command line |
+| 2026-12-01 14:47:57 | [qubitz](https://crates.io/crates/qubitz) | 0.0.3 | 0 | Learn how quantum computers work — single-qubit state-vector core (gates, Bloch… |
+| 2026-12-01 14:50:20 | [clackr](https://crates.io/crates/clackr) | 0.1.0 | 0 | A typing trainer where you hack a network or type to the beat, in your terminal |
+| 2026-12-01 14:54:25 | [open_table_mancala](https://crates.io/crates/open_table_mancala) | 1.2.1 | 0 | Deterministic Mancala (Kalah 6x2 pits + 2 stores) seed-sowing board game engine… |
+| 2026-12-01 14:54:27 | [open_table_four_in_a_row](https://crates.io/crates/open_table_four_in_a_row) | 1.2.1 | 0 | Deterministic 7x6 vertical gravity Four in a Row (Cuatro en Línea) board game e… |
+| 2026-12-01 14:54:44 | [open_table_relay](https://crates.io/crates/open_table_relay) | 1.2.1 | 0 | Servidor de salas y retransmisión WebSocket standalone para OpenTable SDK. |
+| 2026-12-01 14:56:03 | [emu198x-machine-oric-atmos](https://crates.io/crates/emu198x-machine-oric-atmos) | 0.48.8 | 0 | Oric-1 / Atmos machine wiring — 6502 + custom ULA + VIA-6522 + AY-3-8912 |
+| 2026-12-01 14:56:16 | [emu198x-runtime-oric-atmos](https://crates.io/crates/emu198x-runtime-oric-atmos) | 0.48.8 | 0 | Oric-1 / Atmos family metadata and headless runtime wrapper |
+| 2026-12-01 14:56:21 | [emu198x-machine-jupiter-ace](https://crates.io/crates/emu198x-machine-jupiter-ace) | 0.48.8 | 0 | Jupiter Ace (Jupiter Cantab, 1982) — Z80A + 8 KB Forth ROM + character display |
+| 2026-12-01 14:56:33 | [emu198x-runtime-jupiter-ace](https://crates.io/crates/emu198x-runtime-jupiter-ace) | 0.48.8 | 0 | Jupiter Ace family metadata and headless runtime wrapper |
+| 2026-12-01 14:56:38 | [emu198x-machine-memotech-mtx](https://crates.io/crates/emu198x-machine-memotech-mtx) | 0.48.8 | 0 | Memotech MTX500/MTX512 (1983) — Z80A + TMS9918A + SN76489 |
+| 2026-12-01 15:01:52 | [zonks-flow](https://crates.io/crates/zonks-flow) | 0.1.0 | 0 | Deterministic, measured, compound flowchart layout |
+| 2026-12-01 15:02:01 | [zonks-katex](https://crates.io/crates/zonks-katex) | 0.1.0 | 0 | Fork of katex-rs 0.3.0 for zonks: KaTeX's TeX parser and MathML builder with a… |
+| 2026-12-01 15:02:02 | [zonks-num](https://crates.io/crates/zonks-num) | 0.1.0 | 0 | Number formatting, elementary math, total sort orders and string helpers for zo… |
+| 2026-12-01 15:02:04 | [zonks-css](https://crates.io/crates/zonks-css) | 0.1.0 | 0 | CSS for zonks: khroma colors |
+| 2026-12-01 15:02:05 | [zonks-html](https://crates.io/crates/zonks-html) | 0.1.0 | 0 | HTML parsing, the label subset sanitizer, link sanitization and inline style de… |
+| 2026-12-01 15:03:03 | [foxtive-tonic](https://crates.io/crates/foxtive-tonic) | 0.1.0 | 0 | Micro-Framework Based on Tonic for the Foxtive Ecosystem |
+| 2026-12-01 15:03:18 | [luciola-signaling](https://crates.io/crates/luciola-signaling) | 0.15.0 | 0 | Self-hostable WAN rendezvous signaling and blind encrypted relay server for Luc… |
+| 2026-12-01 15:06:54 | [emu198x-runtime-memotech-mtx](https://crates.io/crates/emu198x-runtime-memotech-mtx) | 0.48.8 | 0 | Memotech MTX family metadata and headless runtime wrapper |
+| 2026-12-01 15:07:56 | [zonks-svg](https://crates.io/crates/zonks-svg) | 0.1.0 | 0 | Shared SVG building blocks (attributes, values, path bounds and lengths, curves… |
+| 2026-12-01 15:08:42 | [deadhop-client](https://crates.io/crates/deadhop-client) | 0.1.0 | 0 | Rust client for deadhop: create on-chain bitcoin invoices over ContextVM (MCP o… |
+| 2026-12-01 15:10:36 | [romashka-sdk](https://crates.io/crates/romashka-sdk) | 1.0.10 | 0 | Official Rust SDK for ROMASHKA SLM & VectorRAT with Transparent Dual-Stream Rou… |
+| 2026-12-01 15:13:21 | [laravel-toon-rust](https://crates.io/crates/laravel-toon-rust) | 0.1.0 | 0 | TOON (Token-Oriented Object Notation) for Laravel for Rust: encode and decode T… |
+| 2026-12-01 15:14:01 | [lilyco-serve](https://crates.io/crates/lilyco-serve) | 0.1.0 | 0 | Headless OpenAPI 3.1 + REST API backend for Lilyco — zero UI, frontend-framewor… |
+| 2026-12-01 15:14:06 | [codespell-core](https://crates.io/crates/codespell-core) | 0.1.0 | 0 | Core engine of codespell-rs: dictionaries, tokenizer, matching, fixing |
+| 2026-12-01 15:15:16 | [codespell-rs](https://crates.io/crates/codespell-rs) | 0.1.0 | 0 | Drop-in Rust replacement for codespell: find and fix common misspellings |
+| 2026-12-01 15:15:26 | [nlecloud-server](https://crates.io/crates/nlecloud-server) | 0.1.2 | 0 | Headless OpenAPI 3.1 REST API server for Newland IoT Cloud (NLECloud) — backend… |
+| 2026-12-01 15:16:30 | [zonks](https://crates.io/crates/zonks) | 0.1.0 | 0 | Native Rust Mermaid renderer (SVG) |
+| 2026-12-01 15:17:02 | [emu198x-machine-tatung-einstein](https://crates.io/crates/emu198x-machine-tatung-einstein) | 0.48.8 | 0 | Tatung Einstein TC-01 machine wiring — Z80 + TMS9918A + AY-3-8910 |
+| 2026-12-01 15:17:28 | [xiu-codec](https://crates.io/crates/xiu-codec) | 0.1.1 | 0 | Stateless codec bitstream parsers, sequence header builders, and on-demand audi… |
+| 2026-12-01 15:17:53 | [xiu-core](https://crates.io/crates/xiu-core) | 0.1.1 | 0 | Zero-copy media microkernel for xiu streaming server |
+| 2026-12-01 15:19:25 | [xsrt](https://crates.io/crates/xsrt) | 0.1.1 | 0 | Pure Safe Rust Live SRT protocol library for xiu. |
+| 2026-12-01 15:19:42 | [a121](https://crates.io/crates/a121) | 0.1.0 | 0 | no_std model of the Acconeer A121 radar SDK (configs, metadata, IQ frames) and… |
+| 2026-12-01 15:19:50 | [xm125-registers](https://crates.io/crates/xm125-registers) | 0.1.0 | 0 | A typed map of the Acconeer XM125 I²C application registers (distance detector… |
+| 2026-12-01 15:20:00 | [a121-dsp](https://crates.io/crates/a121-dsp) | 0.1.0 | 0 | Signal processing for Acconeer A121 IQ frames: range-Doppler maps, CFAR, presen… |
 
 ## Data source
 
