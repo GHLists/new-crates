@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T09:20:46.807401Z,figurs,0.0.0,0,0,,"Scientific figures from a typed figure description and a CSS stylesheet (name reserved, not yet released)"
+2026-12-01T09:21:41.511147Z,be4fter,0.1.0,0,0,https://github.com/timeqx/Be4fter,"Local project memory, Git checkpoints and evidence-based release checks for coding agents"
+2026-12-01T09:22:42.965283Z,sony-camera-ptp,0.1.0,0,0,https://github.com/shingkai/sony-camera-ptp,Pure-Rust control of Sony cameras over PTP (Sony Camera Control PTP 2 and 3)
+2026-12-01T09:23:13.911321Z,sony-camera-ptp-cli,0.1.0,0,0,https://github.com/shingkai/sony-camera-ptp,"Command-line tool for Sony cameras over USB: capture, live view, settings, and validating a camera against sony-camera-ptp"
+2026-12-01T09:23:55.712778Z,spatie-laravel-site-search,0.1.0,0,0,https://github.com/spatie/laravel-site-search-rust,Search the rendered pages of your site
+2026-12-01T09:33:36.752391Z,cleverhans-http,0.3.1,0,0,https://github.com/2commits/cleverhans,HTTP + NDJSON transport binding for the CleverHans envelope (axum)
+2026-12-01T09:33:52.369003Z,cleverhans-llm-openai,0.3.1,0,0,https://github.com/2commits/cleverhans,"OpenAI-compatible Chat Completions provider (vLLM, SGLang, NIM, hosted APIs) for the CleverHans LlmProvider seam"
+2026-12-01T09:34:02.290572Z,spatie-laravel-responsecache,0.1.0,0,0,https://github.com/spatie/laravel-responsecache-rust,Cache HTTP responses with configurable profiles
+2026-12-01T09:37:32.796626Z,sly,0.1.0,0,0,https://github.com/fereidani/sly,Squeeze source trees for LLM review: drop comments and indentation without changing a single token
+2026-12-01T09:43:04.197495Z,staadium-core,0.1.0,0,0,https://github.com/chetanjangir0/staadium,"Pure-Rust core types, transport seam, and safe OpenSTAAD wrappers"
+2026-12-01T09:43:28.149093Z,staadium-com,0.1.0,0,0,https://github.com/chetanjangir0/staadium,Windows COM (IDispatch/VARIANT/SAFEARRAY) backend for Staadium
+2026-12-01T09:43:37.789795Z,staadium,0.1.0,0,0,https://github.com/chetanjangir0/staadium,Idiomatic Rust port of Bentley OpenSTAAD (openstaadpy)
+2026-12-01T09:44:08.707734Z,spatie-laravel-schedule-monitor,0.1.0,0,0,https://github.com/spatie/laravel-schedule-monitor-rust,Monitor scheduled tasks
+2026-12-01T09:44:44.674305Z,winquote,0.1.0,0,0,https://github.com/pollenjp/winquote,"Quote command lines for Windows: MSVCRT argv, cmd.exe and PowerShell"
+2026-12-01T09:44:54.973316Z,realnative-ir,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,RealNative UI subset: parser and validator shared by the attribute macros and the CLI.
+2026-12-01T09:44:55.914342Z,realnative-l10n,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,Localization for RealNative apps: wires Locon (crate `locon`) into the generated UI.
+2026-12-01T09:44:56.523628Z,realnative-logic,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,App-logic support for RealNative apps: UI change notifications and a query cache (stale-while-revalidate).
+2026-12-01T09:44:59.405966Z,realnative-macros,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,"Attribute macros for RealNative UI: validation only, they never write files."
+2026-12-01T09:45:01.862376Z,realnative,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,Write native iOS/Android UI once in Rust: the UI authoring API (type-checked stubs).
+2026-12-01T09:48:19.207879Z,frivane-quic,0.1.0,0,0,https://github.com/Frivane/frivane-quic,Data-driven Chrome-like QUIC ClientHello configuration for Quinn with AWS-LC
+2026-12-01T09:54:15.457497Z,spatie-laravel-missing-page-redirector,0.1.0,0,0,https://github.com/spatie/laravel-missing-page-redirector-rust,Redirect missing pages in your Rust application
+2026-12-01T09:54:16.376393Z,podos,0.0.0,0,0,https://github.com/PodUtils/podos,PodUtils distribution: one kernel tree and userland for every podvm rung (name reserved)
+2026-12-01T09:54:30.929835Z,pod-converge,0.0.0,0,0,https://github.com/PodUtils/podcrates,"Four-class idempotent manifest, plan and diff engine for PodUtils (name reserved)"
+2026-12-01T09:54:45.83456Z,pod-sysinfo,0.0.0,0,0,https://github.com/PodUtils/podcrates,"Pure-Rust Linux host census, blank-disk guard, cgroup and listener audit (name reserved)"
+2026-12-01T09:55:00.659902Z,pod-inference,0.0.0,0,0,https://github.com/PodUtils/podcrates,Pure-Rust dual-wire LLM inference translator for PodUtils (name reserved)
+2026-12-01T09:55:15.795895Z,pod-gotmpl,0.0.0,0,0,https://github.com/PodUtils/podcrates,Bounded Go text/template engine for PodUtils CLI formatting (name reserved)
+2026-12-01T09:55:48.432341Z,realnative-cli,0.1.0-alpha.1,0,0,https://github.com/ovvyx/realnative,"The `realnative` command: create apps, check UI, generate SwiftUI/Compose, build and run."
+2026-12-01T09:57:38.72537Z,libpfctl-sys,0.1.0,0,0,,Raw FFI bindings to FreeBSD libpfctl
+2026-12-01T09:58:18.411451Z,urdr-mcp,0.2.0,0,0,https://github.com/alnovis/urdr,"urdr MCP adapter: tools, server instructions, elicitation. Part of urdr, not meant for use on its own"
+2026-12-01T10:00:12.769797Z,crossfoot-inline,0.1.0,0,0,https://github.com/Huckcity/crossfoot,Inline XBRL 1.1 document sets and the transformation registry (Crossfoot)
+2026-12-01T10:00:37.400104Z,crossfoot-calc,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XBRL calculation 1.0 / 1.1 consistency (Crossfoot)
+2026-12-01T10:01:01.693924Z,crossfoot-xpath,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XPath 2.0 engine for XBRL formula (Crossfoot); derived from xmloom (MIT)
+2026-12-01T10:01:54.960997Z,podvm-buildstate,0.0.0,0,0,https://github.com/PodUtils/podvm,Build state tracking for podvm (name reserved)
+2026-12-01T10:03:57.627321Z,oxidepath,0.1.0-alpha.1,0,0,https://github.com/Fu021/Oxidepath,An experimental Rust proxy core targeting mihomo configuration compatibility
+2026-12-01T10:04:22.417156Z,spatie-laravel-og-image,0.1.0,0,0,https://github.com/spatie/laravel-og-image-rust,Generate Open Graph images from HTML templates
+2026-12-01T10:06:04.071256Z,rhizodb-shm,0.3.0,0,0,https://github.com/mathbook3948/rhizodb,"Shared mappings seen as atomic words, byte-range locks, and reserved file growth, for RhizoDB's multi-process sessions"
+2026-12-01T10:06:47.196952Z,ferroui-fonts-web-core,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The standards of web fonts for FerroUI: @font-face, font matching, WOFF, WOFF2 and sanitizing"
+2026-12-01T10:06:50.677047Z,ferroui-ident-macros,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,The macro that joins identifiers inside the declarative macros of FerroUI
+2026-12-01T10:06:58.274098Z,ecuador-cedula-de-identidad,0.1.0,0,0,https://github.com/publicprojects-io/ecuador-cedula-de-identidad-with-rust,"Validate the Identity Card Number of Ecuador: format, embedded date and check digit where published."
+2026-12-01T10:07:09.499547Z,tauri-plugin-play-games,0.1.0-alpha.1,0,0,https://github.com/hoangmirs/tauri-plugins,Tauri plugin that keeps one save of an Android game in the player's Play Games saved games
+2026-12-01T10:07:19.939445Z,ferroui-edit-core,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"FerroEdit's UTF-16 document, persistent snapshots, undo, editing, search, folding, completion and snippets"
+2026-12-01T10:07:44.712626Z,crossfoot-formula,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XBRL Formula 1.0 processor (Crossfoot)
+2026-12-01T10:08:01.585195Z,ferroui-controls-icons,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The bitmap icons of FerroUI: BitmapIcon and ImageIcon of WinUI, in a crate an application links only when it uses them"
+2026-12-01T10:08:04.06986Z,ferroui-controls-password-box,0.6.0,0,0,https://github.com/wieslawsoltes/FerroUI,"The PasswordBox of FerroUI, a port of the control of WinUI on TextBox"
+2026-12-01T10:08:08.562823Z,crossfoot-table,0.1.0,0,0,https://github.com/Huckcity/crossfoot,XBRL Table Linkbase 1.0 (Crossfoot)
+2026-12-01T10:08:32.44403Z,crossfoot-oim,0.1.0,0,0,https://github.com/Huckcity/crossfoot,xBRL-JSON / xBRL-CSV (Open Information Model) (Crossfoot)
+2026-12-01T10:11:55.72842Z,podvm-complete,0.0.0,0,0,https://github.com/PodUtils/podvm,Shell completion generator for podvm (name reserved)
+2026-12-01T10:12:13.785273Z,elemental-addon,0.3.0,0,0,https://github.com/ElectronicWave/Elemental,"Composable, host-aware addon system for Elemental Minecraft instances."
+2026-12-01T10:14:29.478065Z,spatie-laravel-health,0.1.0,0,0,https://github.com/spatie/laravel-health-rust,"Application health checks, history, notifications and monitoring endpoints"
+2026-12-01T10:15:57.217193Z,m65c816,0.1.0,0,0,https://github.com/harrowm/m65c816,"A cycle-accurate 65C816 / 65C802 core: every bus access in order, dummy cycles included; no_std"
+2026-12-01T10:16:48.148101Z,sec61x,0.1.0,0,0,https://github.com/phycrax/sec61x,Async no_std Modbus RTU driver for Sanhua SEC61x superheat controllers
+2026-12-01T10:16:50.202853Z,thalam-hv,0.2.0,0,0,https://github.com/shadowinfa/thalam,"Pure-Rust no_std 10,240-bit SIMD-accelerated Hyperdimensional Computing binary algebra"
+2026-12-01T10:16:50.891497Z,thalam-liquid,0.2.0,0,0,https://github.com/shadowinfa/thalam,Pure-Rust no_std event-driven Spiking Liquid Time-Constant (sLTC) core with 3-factor STDP
+2026-12-01T10:16:52.671438Z,thalam-memory,0.2.0,0,0,https://github.com/shadowinfa/thalam,"Pure-Rust no_std 4-bit bit-sliced SIMD associative memory, 5-sigma OOD detector, and 1-shot online learner"
+2026-12-01T10:16:53.691478Z,thalam-engine,0.2.0,0,0,https://github.com/shadowinfa/thalam,"Pure-Rust no_std closed-loop Thalam orchestrator wiring sLTC, Temporal Bridge, and Associative Memory"
+2026-12-01T10:18:06.268618Z,eesti-isikukood,0.1.0,0,0,https://github.com/publicprojects-io/eesti-isikukood-with-rust,"Validate the Personal Identification Code (IK) of Estonia: format, embedded date and check digit where published."
+2026-12-01T10:18:35.941948Z,agntcy-shadi-credential,0.1.0,0,0,https://github.com/agntcy/shadi,Verifiable credential vault and SD-JWT handling for SHADI.
+2026-12-01T10:19:01.408912Z,crossfoot-render,0.1.0,0,0,https://github.com/Huckcity/crossfoot,Financial statement rendering from presentation linkbases (Crossfoot)

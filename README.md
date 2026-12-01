@@ -8,64 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 09:19 UTC
+## Latest list — 2026-12-01 10:19 UTC
 
-New crates published between 2026-12-01 08:22 UTC and 2026-12-01 09:19 UTC.
+New crates published between 2026-12-01 09:19 UTC and 2026-12-01 10:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T09-19-31-216993Z.csv)
+[Full CSV](data/new-crates-2026-12-01T10-19-07-070553Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 08:23:06 | [spatie-laravel-honeypot](https://crates.io/crates/spatie-laravel-honeypot) | 0.1.0 | 0 | Preventing spam submitted through forms |
-| 2026-12-01 08:23:19 | [atoms-wire](https://crates.io/crates/atoms-wire) | 0.1.0 | 0 | Wire types and exact integer serialization for Atoms |
-| 2026-12-01 08:23:21 | [atoms-client](https://crates.io/crates/atoms-client) | 0.1.0 | 0 | Framework-independent client for calling Atoms from Rust |
-| 2026-12-01 08:23:21 | [atoms-guest](https://crates.io/crates/atoms-guest) | 0.1.0 | 0 | Wasm guest SDK for implementing Rust Atoms |
-| 2026-12-01 08:23:21 | [atoms-packager](https://crates.io/crates/atoms-packager) | 0.1.0 | 0 | Validate, package and stage precompiled Rust Atoms |
-| 2026-12-01 08:23:22 | [atoms-callbacks](https://crates.io/crates/atoms-callbacks) | 0.1.0 | 0 | Signed Atoms callbacks, nonce storage and typed jobs for Laravel for Rust |
-| 2026-12-01 08:25:50 | [itun](https://crates.io/crates/itun) | 0.1.0 | 0 | Cross-platform high-performance IPv6 virtual NIC facade over hio with per-core… |
-| 2026-12-01 08:26:03 | [cymru-rhif-y-gwasanaeth-iechyd-gwladol](https://crates.io/crates/cymru-rhif-y-gwasanaeth-iechyd-gwladol) | 0.1.0 | 0 | Validate the National Health Service (NHS) Number of Wales: format, embedded da… |
-| 2026-12-01 08:27:53 | [plug402](https://crates.io/crates/plug402) | 0.1.0 | 0 | x402 payments for the Rust SDKs you already use: alloy and Solana signers, a re… |
-| 2026-12-01 08:32:48 | [groov](https://crates.io/crates/groov) | 0.0.0 | 0 | Reserved for Groov. Install Groov components with npx @groov-tech/cli. |
-| 2026-12-01 08:33:18 | [spatie-laravel-activitylog](https://crates.io/crates/spatie-laravel-activitylog) | 0.1.0 | 0 | Record application activities and model changes |
-| 2026-12-01 08:34:17 | [acropolis-lib](https://crates.io/crates/acropolis-lib) | 0.1.0 | 0 | Discover and open models installed by the Acropolis desktop app |
-| 2026-12-01 08:37:06 | [ac-frontend](https://crates.io/crates/ac-frontend) | 0.3.0 | 0 | Program IR contract for static resource analysis |
-| 2026-12-01 08:37:06 | [danmark-personnummer](https://crates.io/crates/danmark-personnummer) | 0.1.0 | 0 | Validate the Personal Identification Number (CPR) of Denmark: format, embedded… |
-| 2026-12-01 08:37:25 | [ac-llbc](https://crates.io/crates/ac-llbc) | 0.3.0 | 0 | LLBC (Charon) JSON deserialization layer for ac |
-| 2026-12-01 08:38:10 | [ac-llbc-lowering](https://crates.io/crates/ac-llbc-lowering) | 0.3.0 | 0 | LLBC (Charon) to Program IR (ac-frontend) lowering for ac |
-| 2026-12-01 08:38:22 | [ac-llbc-extract](https://crates.io/crates/ac-llbc-extract) | 0.3.0 | 0 | Charon runner: source snapshot to LLBC to Program IR extraction for ac |
-| 2026-12-01 08:38:29 | [ac-resource](https://crates.io/crates/ac-resource) | 0.3.0 | 0 | Abstract-interpretation resource analysis over the Program IR (RA2-3) |
-| 2026-12-01 08:43:25 | [spatie-laravel-permission](https://crates.io/crates/spatie-laravel-permission) | 0.1.0 | 0 | Associate users with roles and permissions |
-| 2026-12-01 08:44:49 | [ac-binding](https://crates.io/crates/ac-binding) | 0.3.0 | 0 | Semantic binding of Program IR input/output events to Problem Spec (RA2-2) |
-| 2026-12-01 08:45:13 | [synop](https://crates.io/crates/synop) | 0.0.1 | 0 | Pure Rust-native multi-hardware (GPU/TPU/NPU) deep learning framework |
-| 2026-12-01 08:46:58 | [whatsapp-core](https://crates.io/crates/whatsapp-core) | 0.1.0 | 0 | The WhatsApp layer shared by whatsapp-mcp and Whatomato |
-| 2026-12-01 08:47:44 | [whatsapp-mcp](https://crates.io/crates/whatsapp-mcp) | 0.1.0 | 0 | Link your own WhatsApp and serve it to AI apps on this computer |
-| 2026-12-01 08:48:09 | [deutschland-krankenversichertennummer](https://crates.io/crates/deutschland-krankenversichertennummer) | 0.1.0 | 0 | Validate the Health Insurance Number (KVNR) of Germany: format, embedded date a… |
-| 2026-12-01 08:48:34 | [atoms-harness](https://crates.io/crates/atoms-harness) | 0.1.0 | 0 | Native SQLite and fake host operations for testing Rust Atoms |
-| 2026-12-01 08:48:35 | [atoms-laravel](https://crates.io/crates/atoms-laravel) | 0.1.0 | 0 | Atoms service provider and HTTP transport for Laravel for Rust |
-| 2026-12-01 08:51:16 | [xmachines-workflow](https://crates.io/crates/xmachines-workflow) | 6.0.0 | 0 | The record protocol of a statechart run, as serde types: chunks of events, time… |
-| 2026-12-01 08:51:33 | [mlx-rt-sys](https://crates.io/crates/mlx-rt-sys) | 0.0.0 | 0 | Raw bindings to the MLX core (through mlx-c) for the mlx-rt crate |
-| 2026-12-01 08:51:35 | [mlx-rt](https://crates.io/crates/mlx-rt) | 0.0.0 | 0 | MLX for people who build inference engines: arrays with deterministic lifetimes… |
-| 2026-12-01 08:51:42 | [ctxpane](https://crates.io/crates/ctxpane) | 0.1.0 | 0 | Local-first Linux daemon that captures clipboard, window-focus, and scratchpad… |
-| 2026-12-01 08:51:43 | [turso_ast](https://crates.io/crates/turso_ast) | 0.9.0-pre.7 | 0 | The Turso SQL abstract syntax tree |
-| 2026-12-01 08:53:32 | [spatie-laravel-mailcoach-sdk](https://crates.io/crates/spatie-laravel-mailcoach-sdk) | 0.1.0 | 0 | Work with the Mailcoach API from Rust |
-| 2026-12-01 08:54:06 | [sverigeid](https://crates.io/crates/sverigeid) | 0.0.2 | 0 | Unofficial SverigeID client library (under development). Not affiliated with or… |
-| 2026-12-01 08:55:35 | [rasket](https://crates.io/crates/rasket) | 0.1.0 | 0 | The official Rust client for the Rasket email API: send, receive, domains, cont… |
-| 2026-12-01 08:56:34 | [git-shield-core](https://crates.io/crates/git-shield-core) | 0.6.0 | 0 | Core types and scan engine for git-shield |
-| 2026-12-01 08:56:53 | [git-shield-git](https://crates.io/crates/git-shield-git) | 0.6.0 | 0 | Read-only, execution-free git access for git-shield (gitoxide) plus a hardened… |
-| 2026-12-01 08:57:05 | [git-shield-github](https://crates.io/crates/git-shield-github) | 0.6.0 | 0 | Optional GitHub lookups for git-shield (push history, commit verification, PR m… |
-| 2026-12-01 08:57:07 | [git-shield-report](https://crates.io/crates/git-shield-report) | 0.6.0 | 0 | Report rendering for git-shield |
-| 2026-12-01 08:57:16 | [git-shield-rules](https://crates.io/crates/git-shield-rules) | 0.6.0 | 0 | Built-in detectors for git-shield |
-| 2026-12-01 09:03:41 | [spatie-laravel-analytics](https://crates.io/crates/spatie-laravel-analytics) | 0.1.0 | 0 | Retrieve Google Analytics data in Rust |
-| 2026-12-01 09:03:50 | [empire](https://crates.io/crates/empire) | 0.0.1 | 0 | Reserved. |
-| 2026-12-01 09:07:12 | [rpi-node-discovery](https://crates.io/crates/rpi-node-discovery) | 0.1.0 | 0 | LAN discovery provider for rpi nodes, using multicast DNS |
-| 2026-12-01 09:09:37 | [mairie360_bffs_lib](https://crates.io/crates/mairie360_bffs_lib) | 4.0.0 | 0 | Shared library of the Mairie360 BFFs (actix-web): error envelope, upstream call… |
-| 2026-12-01 09:11:02 | [proxicord](https://crates.io/crates/proxicord) | 0.2.0 | 0 | Proxicord 2.0: CPU-first semantic retrieval engine (IVF-PQ + dynamic precision… |
-| 2026-12-01 09:11:46 | [storage-deletion-lib](https://crates.io/crates/storage-deletion-lib) | 0.1.0 | 0 | Async file selection and deletion across OpenDAL storage backends |
-| 2026-12-01 09:11:57 | [storage-deletion-cli](https://crates.io/crates/storage-deletion-cli) | 0.1.0 | 0 | Select and delete local or S3 files, with dry run enabled by default |
-| 2026-12-01 09:13:48 | [spatie-laravel-mailcoach-mailer](https://crates.io/crates/spatie-laravel-mailcoach-mailer) | 0.1.0 | 0 | Send transactional email using Mailcoach |
-| 2026-12-01 09:16:41 | [pges-relay](https://crates.io/crates/pges-relay) | 0.2.1 | 0 | Relay for pges: publishes log events to a message broker as an at-least-once su… |
-| 2026-12-01 09:17:32 | [komainu-adapter-reqwest](https://crates.io/crates/komainu-adapter-reqwest) | 0.1.0-alpha.4 | 0 | SSRF-safe fetchers of JWK Sets and OAuth client ID metadata documents for komai… |
-| 2026-12-01 09:17:36 | [komainu-resource-server](https://crates.io/crates/komainu-resource-server) | 0.1.0-alpha.4 | 0 | Resource server support for komainu access tokens: RFC 6750 bearer tokens, RFC… |
+| 2026-12-01 09:20:46 | [figurs](https://crates.io/crates/figurs) | 0.0.0 | 0 | Scientific figures from a typed figure description and a CSS stylesheet (name r… |
+| 2026-12-01 09:21:41 | [be4fter](https://crates.io/crates/be4fter) | 0.1.0 | 0 | Local project memory, Git checkpoints and evidence-based release checks for cod… |
+| 2026-12-01 09:22:42 | [sony-camera-ptp](https://crates.io/crates/sony-camera-ptp) | 0.1.0 | 0 | Pure-Rust control of Sony cameras over PTP (Sony Camera Control PTP 2 and 3) |
+| 2026-12-01 09:23:13 | [sony-camera-ptp-cli](https://crates.io/crates/sony-camera-ptp-cli) | 0.1.0 | 0 | Command-line tool for Sony cameras over USB: capture, live view, settings, and… |
+| 2026-12-01 09:23:55 | [spatie-laravel-site-search](https://crates.io/crates/spatie-laravel-site-search) | 0.1.0 | 0 | Search the rendered pages of your site |
+| 2026-12-01 09:33:36 | [cleverhans-http](https://crates.io/crates/cleverhans-http) | 0.3.1 | 0 | HTTP + NDJSON transport binding for the CleverHans envelope (axum) |
+| 2026-12-01 09:33:52 | [cleverhans-llm-openai](https://crates.io/crates/cleverhans-llm-openai) | 0.3.1 | 0 | OpenAI-compatible Chat Completions provider (vLLM, SGLang, NIM, hosted APIs) fo… |
+| 2026-12-01 09:34:02 | [spatie-laravel-responsecache](https://crates.io/crates/spatie-laravel-responsecache) | 0.1.0 | 0 | Cache HTTP responses with configurable profiles |
+| 2026-12-01 09:37:32 | [sly](https://crates.io/crates/sly) | 0.1.0 | 0 | Squeeze source trees for LLM review: drop comments and indentation without chan… |
+| 2026-12-01 09:43:04 | [staadium-core](https://crates.io/crates/staadium-core) | 0.1.0 | 0 | Pure-Rust core types, transport seam, and safe OpenSTAAD wrappers |
+| 2026-12-01 09:43:28 | [staadium-com](https://crates.io/crates/staadium-com) | 0.1.0 | 0 | Windows COM (IDispatch/VARIANT/SAFEARRAY) backend for Staadium |
+| 2026-12-01 09:43:37 | [staadium](https://crates.io/crates/staadium) | 0.1.0 | 0 | Idiomatic Rust port of Bentley OpenSTAAD (openstaadpy) |
+| 2026-12-01 09:44:08 | [spatie-laravel-schedule-monitor](https://crates.io/crates/spatie-laravel-schedule-monitor) | 0.1.0 | 0 | Monitor scheduled tasks |
+| 2026-12-01 09:44:44 | [winquote](https://crates.io/crates/winquote) | 0.1.0 | 0 | Quote command lines for Windows: MSVCRT argv, cmd.exe and PowerShell |
+| 2026-12-01 09:44:54 | [realnative-ir](https://crates.io/crates/realnative-ir) | 0.1.0-alpha.1 | 0 | RealNative UI subset: parser and validator shared by the attribute macros and t… |
+| 2026-12-01 09:44:55 | [realnative-l10n](https://crates.io/crates/realnative-l10n) | 0.1.0-alpha.1 | 0 | Localization for RealNative apps: wires Locon (crate `locon`) into the generate… |
+| 2026-12-01 09:44:56 | [realnative-logic](https://crates.io/crates/realnative-logic) | 0.1.0-alpha.1 | 0 | App-logic support for RealNative apps: UI change notifications and a query cach… |
+| 2026-12-01 09:44:59 | [realnative-macros](https://crates.io/crates/realnative-macros) | 0.1.0-alpha.1 | 0 | Attribute macros for RealNative UI: validation only, they never write files. |
+| 2026-12-01 09:45:01 | [realnative](https://crates.io/crates/realnative) | 0.1.0-alpha.1 | 0 | Write native iOS/Android UI once in Rust: the UI authoring API (type-checked st… |
+| 2026-12-01 09:48:19 | [frivane-quic](https://crates.io/crates/frivane-quic) | 0.1.0 | 0 | Data-driven Chrome-like QUIC ClientHello configuration for Quinn with AWS-LC |
+| 2026-12-01 09:54:15 | [spatie-laravel-missing-page-redirector](https://crates.io/crates/spatie-laravel-missing-page-redirector) | 0.1.0 | 0 | Redirect missing pages in your Rust application |
+| 2026-12-01 09:54:16 | [podos](https://crates.io/crates/podos) | 0.0.0 | 0 | PodUtils distribution: one kernel tree and userland for every podvm rung (name… |
+| 2026-12-01 09:54:30 | [pod-converge](https://crates.io/crates/pod-converge) | 0.0.0 | 0 | Four-class idempotent manifest, plan and diff engine for PodUtils (name reserve… |
+| 2026-12-01 09:54:45 | [pod-sysinfo](https://crates.io/crates/pod-sysinfo) | 0.0.0 | 0 | Pure-Rust Linux host census, blank-disk guard, cgroup and listener audit (name… |
+| 2026-12-01 09:55:00 | [pod-inference](https://crates.io/crates/pod-inference) | 0.0.0 | 0 | Pure-Rust dual-wire LLM inference translator for PodUtils (name reserved) |
+| 2026-12-01 09:55:15 | [pod-gotmpl](https://crates.io/crates/pod-gotmpl) | 0.0.0 | 0 | Bounded Go text/template engine for PodUtils CLI formatting (name reserved) |
+| 2026-12-01 09:55:48 | [realnative-cli](https://crates.io/crates/realnative-cli) | 0.1.0-alpha.1 | 0 | The `realnative` command: create apps, check UI, generate SwiftUI/Compose, buil… |
+| 2026-12-01 09:57:38 | [libpfctl-sys](https://crates.io/crates/libpfctl-sys) | 0.1.0 | 0 | Raw FFI bindings to FreeBSD libpfctl |
+| 2026-12-01 09:58:18 | [urdr-mcp](https://crates.io/crates/urdr-mcp) | 0.2.0 | 0 | urdr MCP adapter: tools, server instructions, elicitation. Part of urdr, not me… |
+| 2026-12-01 10:00:12 | [crossfoot-inline](https://crates.io/crates/crossfoot-inline) | 0.1.0 | 0 | Inline XBRL 1.1 document sets and the transformation registry (Crossfoot) |
+| 2026-12-01 10:00:37 | [crossfoot-calc](https://crates.io/crates/crossfoot-calc) | 0.1.0 | 0 | XBRL calculation 1.0 / 1.1 consistency (Crossfoot) |
+| 2026-12-01 10:01:01 | [crossfoot-xpath](https://crates.io/crates/crossfoot-xpath) | 0.1.0 | 0 | XPath 2.0 engine for XBRL formula (Crossfoot); derived from xmloom (MIT) |
+| 2026-12-01 10:01:54 | [podvm-buildstate](https://crates.io/crates/podvm-buildstate) | 0.0.0 | 0 | Build state tracking for podvm (name reserved) |
+| 2026-12-01 10:03:57 | [oxidepath](https://crates.io/crates/oxidepath) | 0.1.0-alpha.1 | 0 | An experimental Rust proxy core targeting mihomo configuration compatibility |
+| 2026-12-01 10:04:22 | [spatie-laravel-og-image](https://crates.io/crates/spatie-laravel-og-image) | 0.1.0 | 0 | Generate Open Graph images from HTML templates |
+| 2026-12-01 10:06:04 | [rhizodb-shm](https://crates.io/crates/rhizodb-shm) | 0.3.0 | 0 | Shared mappings seen as atomic words, byte-range locks, and reserved file growt… |
+| 2026-12-01 10:06:47 | [ferroui-fonts-web-core](https://crates.io/crates/ferroui-fonts-web-core) | 0.6.0 | 0 | The standards of web fonts for FerroUI: @font-face, font matching, WOFF, WOFF2… |
+| 2026-12-01 10:06:50 | [ferroui-ident-macros](https://crates.io/crates/ferroui-ident-macros) | 0.6.0 | 0 | The macro that joins identifiers inside the declarative macros of FerroUI |
+| 2026-12-01 10:06:58 | [ecuador-cedula-de-identidad](https://crates.io/crates/ecuador-cedula-de-identidad) | 0.1.0 | 0 | Validate the Identity Card Number of Ecuador: format, embedded date and check d… |
+| 2026-12-01 10:07:09 | [tauri-plugin-play-games](https://crates.io/crates/tauri-plugin-play-games) | 0.1.0-alpha.1 | 0 | Tauri plugin that keeps one save of an Android game in the player's Play Games… |
+| 2026-12-01 10:07:19 | [ferroui-edit-core](https://crates.io/crates/ferroui-edit-core) | 0.6.0 | 0 | FerroEdit's UTF-16 document, persistent snapshots, undo, editing, search, foldi… |
+| 2026-12-01 10:07:44 | [crossfoot-formula](https://crates.io/crates/crossfoot-formula) | 0.1.0 | 0 | XBRL Formula 1.0 processor (Crossfoot) |
+| 2026-12-01 10:08:01 | [ferroui-controls-icons](https://crates.io/crates/ferroui-controls-icons) | 0.6.0 | 0 | The bitmap icons of FerroUI: BitmapIcon and ImageIcon of WinUI, in a crate an a… |
+| 2026-12-01 10:08:04 | [ferroui-controls-password-box](https://crates.io/crates/ferroui-controls-password-box) | 0.6.0 | 0 | The PasswordBox of FerroUI, a port of the control of WinUI on TextBox |
+| 2026-12-01 10:08:08 | [crossfoot-table](https://crates.io/crates/crossfoot-table) | 0.1.0 | 0 | XBRL Table Linkbase 1.0 (Crossfoot) |
+| 2026-12-01 10:08:32 | [crossfoot-oim](https://crates.io/crates/crossfoot-oim) | 0.1.0 | 0 | xBRL-JSON / xBRL-CSV (Open Information Model) (Crossfoot) |
+| 2026-12-01 10:11:55 | [podvm-complete](https://crates.io/crates/podvm-complete) | 0.0.0 | 0 | Shell completion generator for podvm (name reserved) |
+| 2026-12-01 10:12:13 | [elemental-addon](https://crates.io/crates/elemental-addon) | 0.3.0 | 0 | Composable, host-aware addon system for Elemental Minecraft instances. |
+| 2026-12-01 10:14:29 | [spatie-laravel-health](https://crates.io/crates/spatie-laravel-health) | 0.1.0 | 0 | Application health checks, history, notifications and monitoring endpoints |
+| 2026-12-01 10:15:57 | [m65c816](https://crates.io/crates/m65c816) | 0.1.0 | 0 | A cycle-accurate 65C816 / 65C802 core: every bus access in order, dummy cycles… |
+| 2026-12-01 10:16:48 | [sec61x](https://crates.io/crates/sec61x) | 0.1.0 | 0 | Async no_std Modbus RTU driver for Sanhua SEC61x superheat controllers |
+| 2026-12-01 10:16:50 | [thalam-hv](https://crates.io/crates/thalam-hv) | 0.2.0 | 0 | Pure-Rust no_std 10,240-bit SIMD-accelerated Hyperdimensional Computing binary… |
+| 2026-12-01 10:16:50 | [thalam-liquid](https://crates.io/crates/thalam-liquid) | 0.2.0 | 0 | Pure-Rust no_std event-driven Spiking Liquid Time-Constant (sLTC) core with 3-f… |
+| 2026-12-01 10:16:52 | [thalam-memory](https://crates.io/crates/thalam-memory) | 0.2.0 | 0 | Pure-Rust no_std 4-bit bit-sliced SIMD associative memory, 5-sigma OOD detector… |
+| 2026-12-01 10:16:53 | [thalam-engine](https://crates.io/crates/thalam-engine) | 0.2.0 | 0 | Pure-Rust no_std closed-loop Thalam orchestrator wiring sLTC, Temporal Bridge,… |
+| 2026-12-01 10:18:06 | [eesti-isikukood](https://crates.io/crates/eesti-isikukood) | 0.1.0 | 0 | Validate the Personal Identification Code (IK) of Estonia: format, embedded dat… |
+| 2026-12-01 10:18:35 | [agntcy-shadi-credential](https://crates.io/crates/agntcy-shadi-credential) | 0.1.0 | 0 | Verifiable credential vault and SD-JWT handling for SHADI. |
+| 2026-12-01 10:19:01 | [crossfoot-render](https://crates.io/crates/crossfoot-render) | 0.1.0 | 0 | Financial statement rendering from presentation linkbases (Crossfoot) |
 
 ## Data source
 
