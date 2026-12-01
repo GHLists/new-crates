@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T04:20:34.082433Z,placecontext-sdk,0.1.0,0,0,https://github.com/bradlnz/placecontext,Define PlaceContext workflows and run connected jobs in Rust applications
+2026-12-01T04:20:58.014764Z,nabedra-sim,0.3.0,0,0,https://github.com/nabedra/database,"Nabedra's deterministic simulation core: trace hash, network plan, nemesis, Raft observer, seed sweep and shrinking (internal, no stability promise)"
+2026-12-01T04:25:22.137919Z,ruxla-kernels,0.1.0,0,0,https://github.com/ymgaq/ruxla,"Internal crate of ruxla (use the `ruxla` crate): semantics of ruxla's operations, shared by the native backend and the IR interpreter"
+2026-12-01T04:25:27.416538Z,ruxla-ir,0.1.0,0,0,https://github.com/ymgaq/ruxla,The intermediate representation of ruxla
+2026-12-01T04:28:53.261555Z,shadeform-cli-rs,0.1.1,0,0,https://github.com/pathscale/shadeform-cli-rs,"Small agent-friendly CLI for the Shadeform GPU cloud REST API: instances, volumes, SSH keys, templates, login, and SSH into instances"
+2026-12-01T04:31:01.216215Z,nabedra-oltp-storage,0.3.0,0,0,https://github.com/nabedra/database,Nabedra OLTP storage
+2026-12-01T04:32:10.556478Z,orthoscopic,0.0.1,0,0,https://github.com/physwkim/orthoscopic,Camera calibration and lens-distortion correction (a Rust port of discorpy)
+2026-12-01T04:38:25.764964Z,serial-stream,0.1.0-alpha.1,0,0,https://github.com/fisothemes/serial-stream-rs,"Serial ports that behave like std::net::TcpStream, with blocking and tokio streams, split halves, purge-to-interrupt and typestate RS-485 modes."
+2026-12-01T04:39:34.284366Z,oauth-provider,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"An OAuth 2.1 authorization server core: PKCE, dynamic registration, client ID metadata documents, resource-bound tokens and refresh rotation, over a storage trait you implement."
+2026-12-01T04:39:37.483333Z,oauth-provider-axum,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"oauth-provider's endpoints on axum: metadata, registration, the consent page's flow, token, revocation and introspection, plus a bearer-token middleware."
+2026-12-01T04:39:38.828685Z,oauth-provider-mcp,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"MCP additions for oauth-provider: the MCP clients to recognise (Claude, ChatGPT, Codex, VS Code) and an SSRF-safe fetcher for client ID metadata documents."
+2026-12-01T04:39:40.045728Z,oauth-provider-storage-tests,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"The conformance suite every oauth-provider Storage implementation must pass: atomic code and refresh-token consumption, family revocation, connections and sweeping."
+2026-12-01T04:39:42.948833Z,oauth-provider-postgres,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"PostgreSQL storage for oauth-provider, on sqlx."
+2026-12-01T04:39:44.160984Z,oauth-provider-sqlite,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"SQLite storage for oauth-provider, on sqlx."
+2026-12-01T04:41:01.640195Z,nabedra-transport,0.3.0,0,0,https://github.com/nabedra/database,Nabedra OLTP peer transport
+2026-12-01T04:42:08.683043Z,ruxla-prims,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): the primitives of ruxla
+2026-12-01T04:42:11.14689Z,ruxla-interp,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): the IR interpreter of ruxla
+2026-12-01T04:42:14.871065Z,ruxla-macros,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): procedural macros of ruxla
+2026-12-01T04:42:18.761033Z,ruxla-pjrt,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): PJRT runtime bindings for ruxla
+2026-12-01T04:45:38.202952Z,ruxla-stablehlo,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): lowering of the ruxla IR to StableHLO
+2026-12-01T04:50:48.036838Z,england-national-health-service-number,0.1.0,0,0,https://github.com/publicprojects-io/england-national-health-service-number-with-rust,"Validate the National Health Service (NHS) Number of England: format, embedded date and check digit where published."
+2026-12-01T04:51:10.916996Z,nabedra-oltp-replication,0.3.0,0,0,https://github.com/nabedra/database,Nabedra OLTP replication
+2026-12-01T04:52:29.980057Z,oauth-provider-verify,0.1.1,0,0,https://github.com/DocSpring/oauth-provider-rs,"Verify oauth-provider access tokens from a separate resource server, by token introspection (RFC 7662) with a short cache."
+2026-12-01T04:52:38.978862Z,united-states-social-security-number,0.1.0,0,0,https://github.com/publicprojects-io/united-states-social-security-number-with-rust,"Validate the Social Security Number (SSN) of United States: format, embedded date and check digit where published."
+2026-12-01T04:53:18.637723Z,united-kingdom-national-health-service-number,0.1.0,0,0,https://github.com/publicprojects-io/united-kingdom-national-health-service-number-with-rust,"Validate the National Health Service (NHS) Number of United Kingdom: format, embedded date and check digit where published."
+2026-12-01T04:54:04.950107Z,portugal-numero-de-identificacao-fiscal,0.1.0,0,0,https://github.com/publicprojects-io/portugal-numero-de-identificacao-fiscal-with-rust,"Validate the Tax Identification Number (NIF) of Portugal: format, embedded date and check digit where published."
+2026-12-01T04:54:08.114451Z,bulgaria-edinen-grazhdanski-nomer,0.1.0,0,0,https://github.com/publicprojects-io/bulgaria-edinen-grazhdanski-nomer-with-rust,"Validate the Uniform Civil Number (EGN) of Bulgaria: format, embedded date and check digit where published."
+2026-12-01T04:54:11.419296Z,luxembourg-matricule,0.1.0,0,0,https://github.com/publicprojects-io/luxembourg-matricule-with-rust,"Validate the National Identification Number (Matricule) of Luxembourg: format, embedded date and check digit where published."
+2026-12-01T04:55:37.874069Z,ruxla-transforms,0.1.0,0,0,https://github.com/ymgaq/ruxla,Internal crate of ruxla (use the `ruxla` crate): transformations of the ruxla IR
+2026-12-01T04:57:26.562728Z,ephemeral-s3,0.1.0,0,0,https://github.com/intentee/ephemeral-s3,In-process S3 server for Rust tests that cleans up after itself
+2026-12-01T04:59:00.505214Z,haest-durable,0.8.0,0,0,https://github.com/haest-werk/haest,EXPERIMENTAL: haest's opt-in durable runs: turns kept in the session file so a killed haest goes on where it stopped
+2026-12-01T05:01:16.998433Z,chuchai,0.0.0,0,0,https://github.com/argonlab-io/chuchai,Chuchai (ชูชัย) — raise to victory.
+2026-12-01T05:05:13.537298Z,shuyi-procgen,0.0.0,0,0,https://github.com/ibasho-corp/shuyi-engine,"Reserved for Shuyi Engine, an open-source 2D game engine in Rust. Nothing here yet: the first release will replace this placeholder."
+2026-12-01T05:05:46.490572Z,ruxla-core,0.1.0,0,0,https://github.com/ymgaq/ruxla,"Internal crate of ruxla (use the `ruxla` crate): the frontend of ruxla (backend-generic values, native and tracing backends)"
+2026-12-01T05:06:50.540745Z,al-imarat-raqm-al-huwiyah,0.1.0,0,0,https://github.com/publicprojects-io/al-imarat-raqm-al-huwiyah-with-rust,"Validate the Emirates ID Number of United Arab Emirates: format, embedded date and check digit where published."
+2026-12-01T05:08:35.666294Z,arc-graph-gpu,0.2.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Experimental GPU knowledge-graph renderer with instanced edges and nodes, camera uniforms and readback frames."
+2026-12-01T05:08:36.646475Z,arc-graphics3d,0.2.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Experimental standalone wgpu 3D renderer with orbit camera, OBJ geometry, multi-mesh scenes, picking and framing."
+2026-12-01T05:08:41.914051Z,arc-graph-core,0.2.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Framework-free knowledge-graph model for arc-graph: nodes, typed kinds, weighted edges, adjacency index, filter/search and JSON/CSV import."
+2026-12-01T05:08:45.104626Z,arc-graph,0.2.0,0,0,https://github.com/eighteendreamer/Arc-rs,"GPUI knowledge-graph canvas (2D) built on arc-graph-core: force layout in a background thread, LOD, label culling and viewport culling."
+2026-12-01T05:11:46.671796Z,gpui-pre-ext,0.3.12,0,0,https://github.com/icai/quiet-md-editor,Fork of gpui-pre 0.3.12 with extra rendering/text/layout extensions used by quiet-md-editor
+2026-12-01T05:13:42.909515Z,hyperion-photon-mc,0.2.0,0,0,https://github.com/ryancinsight/hyperion,Voxel photon transport for optical radiative transfer
+2026-12-01T05:15:39.637261Z,ruxla-codegen,0.1.0,0,0,https://github.com/ymgaq/ruxla,Rust code generation from the IR of ruxla (ahead-of-time compilation to native code)
+2026-12-01T05:17:03.903794Z,trevosdk,0.1.0,0,0,https://github.com/trevosdk/trevosdk,Trevo server SDK: deterministic A/B test assignment and event tracking
+2026-12-01T05:17:54.129246Z,quiet-md-editor,0.1.0,0,0,https://github.com/icai/quiet-md-editor,Quiet.md's block Markdown editor / renderer as an embeddable GPUI library — used by Reminder
+2026-12-01T05:17:54.866773Z,alba-community-health-index,0.1.0,0,0,https://github.com/publicprojects-io/alba-community-health-index-with-rust,"Validate the Community Health Index (CHI) Number of Scotland: format, embedded date and check digit where published."
