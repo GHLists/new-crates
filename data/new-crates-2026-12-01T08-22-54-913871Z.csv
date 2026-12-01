@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T07:19:37.574406Z,canada-social-insurance-number,0.1.0,0,0,https://github.com/publicprojects-io/canada-social-insurance-number-with-rust,"Validate the Social Insurance Number (SIN) of Canada: format, embedded date and check digit where published."
+2026-12-01T07:20:57.160985Z,nocompiler-analysis,0.1.0,0,0,https://github.com/h5i-dev/NoCompiler,"nocompiler — function discovery, control flow, cross references, strings."
+2026-12-01T07:21:54.447336Z,kodecs-h264,0.1.0,0,0,https://github.com/moq-dev/kodecs,"H.264 bitstream parsing and writing: NAL units, SPS with VUI and HRD, PPS, and slice headers"
+2026-12-01T07:22:00.798668Z,kodecs-nvenc,0.1.0,0,0,https://github.com/moq-dev/kodecs,"NVENC and NVDEC bindings with runtime dynamic loading (dlopen only), forked from ViliamVadocz/nvidia-video-codec-sdk"
+2026-12-01T07:22:07.4287Z,kodecs-opus,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Opus encoding and decoding through libopus 1.3.1 transpiled to Rust, forked from unsafe-libopus 0.2.0 with SILK concealment and DTX fixed"
+2026-12-01T07:22:17.920537Z,kodecs-rtmp,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Networking-agnostic RTMP: handshake, chunk codec, AMF0, and client and server session state machines"
+2026-12-01T07:22:22.543844Z,kodecs-v4l,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Safe Video4Linux 2 bindings, forked from raymanfx/libv4l-rs with the kernel bindings checked in (no bindgen, no libclang)"
+2026-12-01T07:23:52.650916Z,vm-primitives,0.2.0,0,0,https://github.com/VitalyVorobyev/vision-metrology,"Core image, geometry, edge, pyramid, and morphology primitives for vision metrology"
+2026-12-01T07:24:08.526613Z,vision-metrology,0.2.0,0,0,https://github.com/VitalyVorobyev/vision-metrology,"Industrial machine-vision metrology: calipers and metrology models, robust line/circle/ellipse fitting, shape-based object detection, contour graphs, laser stripe extraction, subpixel edges"
+2026-12-01T07:30:27.409312Z,zero-fabric-crdt,0.1.0,0,0,,"Deterministic rich-text, tree, list, and map CRDT containers for stateful pods."
+2026-12-01T07:30:30.493478Z,zero-fabric-ledger,0.1.0,0,0,,Deterministic u128 double-entry accounts and two-phase timed transfers.
+2026-12-01T07:30:33.719264Z,zero-fabric-policy,0.1.0,0,0,,In-memory relationship-graph (ReBAC) bitmaps and attribute policy (ABAC) evaluation with Zookie consistency.
+2026-12-01T07:30:36.863234Z,zero-fabric-table,0.1.0,0,0,,"Deterministic tuple tables, secondary B-tree indexes, foreign keys, and JSONB collections."
+2026-12-01T07:30:42.768614Z,cesko-cestovni-pas,0.1.0,0,0,https://github.com/publicprojects-io/cesko-cestovni-pas-with-rust,"Validate the Czech Passport Number of Czech Republic: format, embedded date and check digit where published."
+2026-12-01T07:30:42.927293Z,zero-fabric-pod,0.1.0,0,0,,"Multiplexed TenantPod and RoomPod runtime, structural facts, cold blob hibernation, outbox, and copy-on-write branching."
+2026-12-01T07:31:26.057606Z,spatie-laravel-package-tools,0.1.0,0,0,https://github.com/spatie/laravel-package-tools-rust,Tools for creating Laravel packages
+2026-12-01T07:31:35.731404Z,screenshot-stitch,0.1.0,0,0,https://github.com/moorbrook/screenshot-stitch,"Fast, deterministic stitcher for overlapping screenshots of a scrolling view"
+2026-12-01T07:33:00.058135Z,hwctl-printer,0.1.0,0,0,https://github.com/acus9345/hwctl,"Print spooler, TCP:9100/file:// transport, and label composer backend for hwctl"
+2026-12-01T07:33:20.006175Z,zero-fabric-channel,0.1.0,0,0,,"Single-socket multiplexed topic router combining durable Lsn deltas, ephemeral presence, and policy-filtered streams."
+2026-12-01T07:34:07.438404Z,hwctl,0.1.0,0,0,https://github.com/acus9345/hwctl,"Agent-first hardware & devices CLI and MCP server for serial, USB, BLE, and printers"
+2026-12-01T07:36:11.824216Z,spatie-laravel-markdown,0.1.0,0,0,https://github.com/spatie/laravel-markdown-rust,Render Markdown with heading anchors and highlighted code
+2026-12-01T07:37:06.405242Z,texspace-txg,0.5.0,0,0,https://github.com/nside/texspace,"Cloud-native HTTP-Range static geocoding archive format (TXG) — serverless planet-scale search, verify, autocomplete, and reverse in pure Rust & WASM"
+2026-12-01T07:37:20.764832Z,osc7577,0.2.0,0,0,https://github.com/t4t5/omarchy-spaces,Program Resume Protocol (OSC 7577): signed resume reports for terminals and the programs running in them
+2026-12-01T07:37:34.881915Z,spatie-laravel-sitemap,0.1.0,0,0,https://github.com/spatie/laravel-sitemap-rust,Create and generate XML sitemaps with ease
+2026-12-01T07:37:41.912068Z,spatie-laravel-translatable,0.1.0,0,0,https://github.com/spatie/laravel-translatable-rust,JSON-backed model translations
+2026-12-01T07:37:44.998172Z,spatie-laravel-pdf,0.1.0,0,0,https://github.com/spatie/laravel-pdf-rust,Create PDFs from HTML and application views
+2026-12-01T07:37:57.228252Z,spatie-laravel-suspicious-login,0.1.0,0,0,https://github.com/spatie/laravel-suspicious-login-rust,Detect unusual logins and warn your users
+2026-12-01T07:40:23.798217Z,typhoon-asr,0.1.1,0,0,https://github.com/pongib/typhoon-asr-inference,"Thai speech recognition on plain CPUs: a from-scratch inference engine for the Typhoon ASR FastConformer models, with its command line and its server"
+2026-12-01T07:41:03.768441Z,zero-fabric,0.1.0,0,0,,"Deterministic stateful pods, relational/JSONB tables, double-entry ledger, CRDTs, ReBAC/ABAC policy, and multiplexed channels built on zero-rs."
+2026-12-01T07:41:42.475695Z,pax-chassis-android,0.39.2,0,0,,Android native-window presentation for Pax cartridges
+2026-12-01T07:41:46.687514Z,cesko-rodne-cislo,0.1.0,0,0,https://github.com/publicprojects-io/cesko-rodne-cislo-with-rust,"Validate the Birth Number / National Identification Number of Czech Republic: format, embedded date and check digit where published."
+2026-12-01T07:42:18.084976Z,crossly,0.3.0,0,0,https://github.com/crossly-dev/crossly-rust,"Official Crossly seller API client (your store: listings, crossposting, orders, inventory, analytics), with webhook verification."
+2026-12-01T07:42:24.811761Z,crossly_buyer,0.3.0,0,0,https://github.com/crossly-dev/crossly-rust,"Official Crossly buyer API client (shopping: cart, orders, wishlists, offers, cashback), with webhook verification."
+2026-12-01T07:42:43.013192Z,spatie-laravel-medialibrary,0.1.0,0,0,https://github.com/spatie/laravel-medialibrary-rust,Associate files and image conversions with application models
+2026-12-01T07:44:16.256568Z,pax-chassis-linux,0.39.2,0,0,,Linux Vulkan and DMA-BUF frame delivery for native Pax applications
+2026-12-01T07:46:11.57588Z,outloud,0.1.0,0,0,https://github.com/logesh-kumar/outloud,Claude Code Stop hook that reads each reply out loud with your OS built-in voice
+2026-12-01T07:48:15.906463Z,pax-chassis-windows,0.39.2,0,0,,Windows DX12 export and native desktop cartridge integration for Pax
+2026-12-01T07:49:12.902312Z,krab-crypt,0.2.1,0,0,https://github.com/telotonet/krabkube,AES-256-GCM encryption at rest for krabkube secrets with key rotation
+2026-12-01T07:49:13.584944Z,krab-dns,0.2.1,0,0,https://github.com/telotonet/krabkube,Minimal DNS responder for krabkube cluster service names
+2026-12-01T07:49:24.817418Z,krab-agent,0.2.1,0,0,https://github.com/telotonet/krabkube,Lightweight kubelet for a real Kubernetes control plane (krab agent)
+2026-12-01T07:49:26.162271Z,hyuskui-qrcode,0.0.0,0,0,https://github.com/hyuskui/ui,"A QR code encoder with no dependencies and no unsafe code, for showing wallet addresses in hyuskui"
+2026-12-01T07:49:57.253595Z,rs-salah,0.1.0,0,0,https://github.com/codixor/rs-salah,"Prayer times, qibla and related calculations built on jiff"
+2026-12-01T07:51:35.61713Z,zero-data-sync,0.1.0,0,0,,Sub-millisecond local-first client sync engine and delta reconciler over zero-fabric channels.
+2026-12-01T07:52:45.991957Z,spatie-laravel-tags,0.1.0,0,0,https://github.com/spatie/laravel-tags-rust,Add tags to your models
+2026-12-01T07:52:50.466405Z,chile-rol-unico-nacional,0.1.0,0,0,https://github.com/publicprojects-io/chile-rol-unico-nacional-with-rust,"Validate the Unique National Role (RUN) of Chile: format, embedded date and check digit where published."
+2026-12-01T08:00:49.629178Z,itun_trait,0.1.0,0,0,https://atomgit.com/net3/tun.git,"Pure platform-agnostic contracts for IPv6 virtual NIC queues, control plane, overlays, and packet metadata"
+2026-12-01T08:00:57.226294Z,itun_pkt,0.1.0,0,0,https://atomgit.com/net3/tun.git,"Zero-copy IPv6 packet pool, header parser, noise filter, checksum, and GRO/GSO engine over hio_buf"
+2026-12-01T08:01:05.231594Z,itun_linux,0.1.0,0,0,https://atomgit.com/net3/tun.git,"High-performance Linux TUN backend with IFF_MULTI_QUEUE, IFF_VNET_HDR, hio watch integration, and AF_NETLINK control"
+2026-12-01T08:01:13.718821Z,itun_mac,0.1.0,0,0,https://atomgit.com/net3/tun.git,"High-performance macOS utun backend with XNU recvmsg_x/sendmsg_x batching, kqueue hio integration, and native IPv6 control"
+2026-12-01T08:01:20.236889Z,itun_mock,0.1.0,0,0,https://atomgit.com/net3/tun.git,"Deterministic in-memory virtual NIC pair for rootless IPv6 tests, multi-queue RSS simulation, and Miri"
+2026-12-01T08:01:56.000269Z,zero-data-search,0.1.0,0,0,,Follower projections for BM25 lexical search and SSD-friendly vector similarity intersected with policy bitmaps.
+2026-12-01T08:02:52.796192Z,spatie-laravel-backup,0.1.0,0,0,https://github.com/spatie/laravel-backup-rust,"Back up application files and databases, clean old backups and monitor their health"
+2026-12-01T08:03:54.62535Z,colombia-cedula-de-ciudadania,0.1.0,0,0,https://github.com/publicprojects-io/colombia-cedula-de-ciudadania-with-rust,"Validate the Citizenship Card Number of Colombia: format, embedded date and check digit where published."
+2026-12-01T08:05:38.465345Z,detwasm-verify,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,"Binary trace diffing, Porcupine linearizability oracle, parallel swarm, and CoW ddmin shrinker"
+2026-12-01T08:05:48.673388Z,itun_mux,0.1.0,0,0,https://atomgit.com/net3/tun.git,Thread-per-core shared IPv6 virtual NIC multiplexer with disjoint prefix claims and zero-lock packet demux
+2026-12-01T08:07:08.158855Z,detwasm-runtime,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,"Wasmtime 50 deterministic engine, crash-consistent DetVfs, DetSocketHub, and WASI 0.1/0.2/0.3 hosts"
+2026-12-01T08:07:58.879518Z,detwasm-cli,0.1.0,0,0,https://github.com/dsecurity49/detwasm-rs,"CLI for deterministic WebAssembly cluster simulation, replay, shrinking, and diffing"
+2026-12-01T08:11:43.773607Z,hashtree-peer-payments,0.1.0,0,0,https://git.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/hashtree,"Durable, bounded peer credit shared by paid services without a mint"
+2026-12-01T08:12:10.365019Z,zero-data-sql,0.1.0,0,0,,"Follower analytical read plane serving Apache Arrow, Parquet, and Iceberg over pgwire with Zookie read barriers and AST policy pushdown."
+2026-12-01T08:12:35.432348Z,hashtree-fips-credit-link,0.1.0,0,0,https://git.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/hashtree,Private invoice quotes and peer-credit settlement over authenticated FIPS sessions
+2026-12-01T08:12:59.797952Z,spatie-laravel-query-builder,0.1.0,0,0,https://github.com/spatie/laravel-query-builder-rust,"Allowlisted request filters, sorts, includes and sparse fields for relational models"
+2026-12-01T08:14:59.631655Z,costa-rica-cedula-de-identidad,0.1.0,0,0,https://github.com/publicprojects-io/costa-rica-cedula-de-identidad-with-rust,"Validate the Identity Card Number of Costa Rica: format, embedded date and check digit where published."
+2026-12-01T08:15:50.029321Z,itun_win,0.1.0,0,0,https://atomgit.com/net3/tun.git,High-performance Windows Wintun shared-ring backend with IOCP WaitCompletionPacket and IP Helper IPv6 control
+2026-12-01T08:21:16.965134Z,cargo-gc,0.2.0,0,0,https://github.com/leostera/cargo-gc,Generational garbage collection for Cargo build directories
+2026-12-01T08:22:29.103086Z,zero-data,0.1.0,0,0,,"Local-first WASM client sync, full-text and vector search, and permission-enforcing pgwire/DataFusion/Iceberg analytical SQL over zero-fabric."
+2026-12-01T08:22:43.455977Z,tlinalg-gpu,0.1.0,0,0,https://github.com/tensor4all/tlinalg-rs,GPU vendor-library (cuSOLVER/cuBLAS) tensor-free linear algebra bindings for the Tensor4all stack.
