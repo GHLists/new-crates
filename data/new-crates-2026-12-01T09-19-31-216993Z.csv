@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T08:23:06.662248Z,spatie-laravel-honeypot,0.1.0,0,0,https://github.com/spatie/laravel-honeypot-rust,Preventing spam submitted through forms
+2026-12-01T08:23:19.710793Z,atoms-wire,0.1.0,0,0,https://github.com/AtomsPHP/atoms,Wire types and exact integer serialization for Atoms
+2026-12-01T08:23:21.225696Z,atoms-client,0.1.0,0,0,https://github.com/AtomsPHP/atoms,Framework-independent client for calling Atoms from Rust
+2026-12-01T08:23:21.614804Z,atoms-guest,0.1.0,0,0,https://github.com/AtomsPHP/atoms,Wasm guest SDK for implementing Rust Atoms
+2026-12-01T08:23:21.789314Z,atoms-packager,0.1.0,0,0,https://github.com/AtomsPHP/atoms,"Validate, package and stage precompiled Rust Atoms"
+2026-12-01T08:23:22.91543Z,atoms-callbacks,0.1.0,0,0,https://github.com/AtomsPHP/atoms,"Signed Atoms callbacks, nonce storage and typed jobs for Laravel for Rust"
+2026-12-01T08:25:50.421Z,itun,0.1.0,0,0,https://atomgit.com/net3/tun.git,"Cross-platform high-performance IPv6 virtual NIC facade over hio with per-core pinning, muxing, and hot-reload"
+2026-12-01T08:26:03.21307Z,cymru-rhif-y-gwasanaeth-iechyd-gwladol,0.1.0,0,0,https://github.com/publicprojects-io/cymru-rhif-y-gwasanaeth-iechyd-gwladol-with-rust,"Validate the National Health Service (NHS) Number of Wales: format, embedded date and check digit where published."
+2026-12-01T08:27:53.742203Z,plug402,0.1.0,0,0,https://github.com/samuelsramko/plug402,"x402 payments for the Rust SDKs you already use: alloy and Solana signers, a reqwest middleware, a spend policy and receipts."
+2026-12-01T08:32:48.44389Z,groov,0.0.0,0,0,,Reserved for Groov. Install Groov components with npx @groov-tech/cli.
+2026-12-01T08:33:18.959965Z,spatie-laravel-activitylog,0.1.0,0,0,https://github.com/spatie/laravel-activitylog-rust,Record application activities and model changes
+2026-12-01T08:34:17.189006Z,acropolis-lib,0.1.0,0,0,https://github.com/Tknott95/ModelMart,Discover and open models installed by the Acropolis desktop app
+2026-12-01T08:37:06.021335Z,ac-frontend,0.3.0,0,0,https://github.com/rebuildup/ac,Program IR contract for static resource analysis
+2026-12-01T08:37:06.642513Z,danmark-personnummer,0.1.0,0,0,https://github.com/publicprojects-io/danmark-personnummer-with-rust,"Validate the Personal Identification Number (CPR) of Denmark: format, embedded date and check digit where published."
+2026-12-01T08:37:25.076453Z,ac-llbc,0.3.0,0,0,https://github.com/rebuildup/ac,LLBC (Charon) JSON deserialization layer for ac
+2026-12-01T08:38:10.537781Z,ac-llbc-lowering,0.3.0,0,0,https://github.com/rebuildup/ac,LLBC (Charon) to Program IR (ac-frontend) lowering for ac
+2026-12-01T08:38:22.489186Z,ac-llbc-extract,0.3.0,0,0,https://github.com/rebuildup/ac,Charon runner: source snapshot to LLBC to Program IR extraction for ac
+2026-12-01T08:38:29.393596Z,ac-resource,0.3.0,0,0,https://github.com/rebuildup/ac,Abstract-interpretation resource analysis over the Program IR (RA2-3)
+2026-12-01T08:43:25.76474Z,spatie-laravel-permission,0.1.0,0,0,https://github.com/spatie/laravel-permission-rust,Associate users with roles and permissions
+2026-12-01T08:44:49.151511Z,ac-binding,0.3.0,0,0,https://github.com/rebuildup/ac,Semantic binding of Program IR input/output events to Problem Spec (RA2-2)
+2026-12-01T08:45:13.250898Z,synop,0.0.1,0,0,https://github.com/synop-rs/SynOP,Pure Rust-native multi-hardware (GPU/TPU/NPU) deep learning framework
+2026-12-01T08:46:58.267295Z,whatsapp-core,0.1.0,0,0,https://github.com/habibium/whatsapp-mcp,The WhatsApp layer shared by whatsapp-mcp and Whatomato
+2026-12-01T08:47:44.223684Z,whatsapp-mcp,0.1.0,0,0,https://github.com/habibium/whatsapp-mcp,Link your own WhatsApp and serve it to AI apps on this computer
+2026-12-01T08:48:09.920213Z,deutschland-krankenversichertennummer,0.1.0,0,0,https://github.com/publicprojects-io/deutschland-krankenversichertennummer-with-rust,"Validate the Health Insurance Number (KVNR) of Germany: format, embedded date and check digit where published."
+2026-12-01T08:48:34.699451Z,atoms-harness,0.1.0,0,0,https://github.com/AtomsPHP/atoms,Native SQLite and fake host operations for testing Rust Atoms
+2026-12-01T08:48:35.036527Z,atoms-laravel,0.1.0,0,0,https://github.com/AtomsPHP/atoms,Atoms service provider and HTTP transport for Laravel for Rust
+2026-12-01T08:51:16.362382Z,xmachines-workflow,6.0.0,0,0,https://gitlab.com/xmachin-es/xmachines-rs,"The record protocol of a statechart run, as serde types: chunks of events, time and work results in, events, snapshots and rejections out, faults as data"
+2026-12-01T08:51:33.791375Z,mlx-rt-sys,0.0.0,0,0,,Raw bindings to the MLX core (through mlx-c) for the mlx-rt crate
+2026-12-01T08:51:35.873495Z,mlx-rt,0.0.0,0,0,,"MLX for people who build inference engines: arrays with deterministic lifetimes, errors as values, and a scheduling runtime for Metal and the Neural Engine"
+2026-12-01T08:51:42.10405Z,ctxpane,0.1.0,0,0,https://github.com/bigwalkdoe/ctxpane,"Local-first Linux daemon that captures clipboard, window-focus, and scratchpad context for MCP clients"
+2026-12-01T08:51:43.27741Z,turso_ast,0.9.0-pre.7,0,0,https://github.com/tursodatabase/turso,The Turso SQL abstract syntax tree
+2026-12-01T08:53:32.472407Z,spatie-laravel-mailcoach-sdk,0.1.0,0,0,https://github.com/spatie/laravel-mailcoach-sdk-rust,Work with the Mailcoach API from Rust
+2026-12-01T08:54:06.132832Z,sverigeid,0.0.2,0,0,,Unofficial SverigeID client library (under development). Not affiliated with or endorsed by Polismyndigheten (the Swedish Police Authority).
+2026-12-01T08:55:35.522614Z,rasket,0.1.0,0,0,https://github.com/Rasket-HQ/rasket-rust,"The official Rust client for the Rasket email API: send, receive, domains, contacts, broadcasts, webhooks."
+2026-12-01T08:56:34.838383Z,git-shield-core,0.6.0,0,0,https://github.com/devvspaces/git-shield,Core types and scan engine for git-shield
+2026-12-01T08:56:53.060856Z,git-shield-git,0.6.0,0,0,https://github.com/devvspaces/git-shield,"Read-only, execution-free git access for git-shield (gitoxide) plus a hardened git runner"
+2026-12-01T08:57:05.010382Z,git-shield-github,0.6.0,0,0,https://github.com/devvspaces/git-shield,"Optional GitHub lookups for git-shield (push history, commit verification, PR merges)"
+2026-12-01T08:57:07.915451Z,git-shield-report,0.6.0,0,0,https://github.com/devvspaces/git-shield,Report rendering for git-shield
+2026-12-01T08:57:16.711089Z,git-shield-rules,0.6.0,0,0,https://github.com/devvspaces/git-shield,Built-in detectors for git-shield
+2026-12-01T09:03:41.347655Z,spatie-laravel-analytics,0.1.0,0,0,https://github.com/spatie/laravel-analytics-rust,Retrieve Google Analytics data in Rust
+2026-12-01T09:03:50.955841Z,empire,0.0.1,0,0,,Reserved.
+2026-12-01T09:07:12.187024Z,rpi-node-discovery,0.1.0,0,0,https://github.com/pi-rust/rpi-extension,"LAN discovery provider for rpi nodes, using multicast DNS"
+2026-12-01T09:09:37.478963Z,mairie360_bffs_lib,4.0.0,0,0,https://github.com/mairie360/bffs_lib,"Shared library of the Mairie360 BFFs (actix-web): error envelope, upstream calls, session tokens, security headers, logs"
+2026-12-01T09:11:02.840314Z,proxicord,0.2.0,0,0,https://github.com/biforax/proxicord,"Proxicord 2.0: CPU-first semantic retrieval engine (IVF-PQ + dynamic precision quantization, predictive routing, guarded multi-stage retrieval)."
+2026-12-01T09:11:46.806177Z,storage-deletion-lib,0.1.0,0,0,https://github.com/dentiny/storage-deletion-lib,Async file selection and deletion across OpenDAL storage backends
+2026-12-01T09:11:57.624589Z,storage-deletion-cli,0.1.0,0,0,https://github.com/dentiny/storage-deletion-lib,"Select and delete local or S3 files, with dry run enabled by default"
+2026-12-01T09:13:48.638683Z,spatie-laravel-mailcoach-mailer,0.1.0,0,0,https://github.com/spatie/laravel-mailcoach-mailer-rust,Send transactional email using Mailcoach
+2026-12-01T09:16:41.199041Z,pges-relay,0.2.1,0,0,https://github.com/binkynz/pges,Relay for pges: publishes log events to a message broker as an at-least-once subscription handler
+2026-12-01T09:17:32.999955Z,komainu-adapter-reqwest,0.1.0-alpha.4,0,0,https://github.com/ryoshrimp/komainu,"SSRF-safe fetchers of JWK Sets and OAuth client ID metadata documents for komainu, built on reqwest"
+2026-12-01T09:17:36.233611Z,komainu-resource-server,0.1.0-alpha.4,0,0,https://github.com/ryoshrimp/komainu,"Resource server support for komainu access tokens: RFC 6750 bearer tokens, RFC 9728 protected resource metadata, and token verification by RFC 9068 JWT or RFC 7662 introspection"
