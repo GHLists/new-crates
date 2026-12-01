@@ -8,42 +8,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 01:20 UTC
+## Latest list — 2026-12-01 02:19 UTC
 
-New crates published between 2026-12-01 00:22 UTC and 2026-12-01 01:20 UTC.
+New crates published between 2026-12-01 01:20 UTC and 2026-12-01 02:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-01T01-20-19-045857Z.csv)
+[Full CSV](data/new-crates-2026-12-01T02-19-45-269397Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-01 00:22:13 | [microrti-engine](https://crates.io/crates/microrti-engine) | 0.1.1 | 0 | The HLA 4 RTI as a synchronous, deterministic state machine without I/O. |
-| 2026-12-01 00:25:35 | [pkm](https://crates.io/crates/pkm) | 0.1.0 | 0 | A headless CLI for markdown knowledge bases, built for AI agents |
-| 2026-12-01 00:27:27 | [atune_bench](https://crates.io/crates/atune_bench) | 0.0.0 | 0 | atune_bench |
-| 2026-12-01 00:27:33 | [withone-telegram-bot](https://crates.io/crates/withone-telegram-bot) | 0.1.0 | 0 | Typed telegram-bot actions for the One SDK. |
-| 2026-12-01 00:28:46 | [electra-board](https://crates.io/crates/electra-board) | 0.9.2 | 0 | PCB geometry, layout constraints, copper routing and rule checks |
-| 2026-12-01 00:28:49 | [electra-schematic](https://crates.io/crates/electra-schematic) | 0.9.2 | 0 | Hierarchical schematic connectivity and electrical rule checking |
-| 2026-12-01 00:28:58 | [electra-board-field](https://crates.io/crates/electra-board-field) | 0.9.2 | 0 | Coupled electrical and thermal models for routed copper |
-| 2026-12-01 00:29:44 | [fswitch](https://crates.io/crates/fswitch) | 0.1.0 | 0 | Native NTFS tooling for Linux: inspect, audit, search and salvage without mount… |
-| 2026-12-01 00:31:34 | [microrti-client](https://crates.io/crates/microrti-client) | 0.1.1 | 0 | Federate side of HLA 4 (IEEE 1516.1-2025): RtiAmbassador and FederateAmbassador… |
-| 2026-12-01 00:32:11 | [atune_showcase](https://crates.io/crates/atune_showcase) | 0.0.0 | 0 | atune_showcase |
-| 2026-12-01 00:37:46 | [withone-todoist](https://crates.io/crates/withone-todoist) | 0.1.0 | 0 | Typed todoist actions for the One SDK. |
-| 2026-12-01 00:41:17 | [microrti](https://crates.io/crates/microrti) | 0.1.1 | 0 | The microrti RTI server: hosts the HLA 4 engine behind Federate Protocol listen… |
-| 2026-12-01 00:43:39 | [camtensor-core](https://crates.io/crates/camtensor-core) | 0.1.0 | 0 | Core types, configuration and output contract for camtensor |
-| 2026-12-01 00:43:43 | [camtensor-bitstream](https://crates.io/crates/camtensor-bitstream) | 0.1.0 | 0 | H.264/H.265/JPEG bitstream parsing and compressed-domain motion gating |
-| 2026-12-01 00:43:46 | [camtensor-cuda](https://crates.io/crates/camtensor-cuda) | 0.1.0 | 0 | Dynamically loaded CUDA driver and NVDEC bindings plus preprocessing kernels |
-| 2026-12-01 00:43:53 | [camtensor-preprocess](https://crates.io/crates/camtensor-preprocess) | 0.1.0 | 0 | Fused colour conversion, resize, normalisation and affine crops (CPU and CUDA) |
-| 2026-12-01 00:44:12 | [camtensor-ingest](https://crates.io/crates/camtensor-ingest) | 0.1.0 | 0 | RTSP ingest (retina) producing access units for camtensor |
-| 2026-12-01 00:48:02 | [withone-twilio](https://crates.io/crates/withone-twilio) | 0.1.0 | 0 | Typed twilio actions for the One SDK. |
-| 2026-12-01 00:49:21 | [gonogo](https://crates.io/crates/gonogo) | 0.1.1 | 0 | Validation for Tuphy Rust projects. |
-| 2026-12-01 00:55:19 | [camtensor-decode](https://crates.io/crates/camtensor-decode) | 0.1.0 | 0 | Video decoders for camtensor: NVDEC and CPU (libavcodec, zune-jpeg) |
-| 2026-12-01 00:58:18 | [withone-vercel](https://crates.io/crates/withone-vercel) | 0.1.0 | 0 | Typed vercel actions for the One SDK. |
-| 2026-12-01 01:06:33 | [camtensor](https://crates.io/crates/camtensor) | 0.1.0 | 0 | Camera streams to inference-ready tensors: RTSP ingest, GPU decode and fused pr… |
-| 2026-12-01 01:06:55 | [adk-studio-core](https://crates.io/crates/adk-studio-core) | 3.0.0 | 0 | Infrastructure-free canonical project contract for ADK Studio |
-| 2026-12-01 01:07:19 | [proxenos](https://crates.io/crates/proxenos) | 0.1.2 | 0 | MCP delegation between coding-agent CLIs |
-| 2026-12-01 01:14:01 | [credvault-post-analytics](https://crates.io/crates/credvault-post-analytics) | 0.1.0 | 0 | First-party Post Analytics SDK for Rust |
-| 2026-12-01 01:14:23 | [texspace-wasm](https://crates.io/crates/texspace-wasm) | 0.4.0 | 0 | Pure-Rust WebAssembly offline geocoding, autocomplete, reverse, and verificatio… |
-| 2026-12-01 01:17:38 | [camtensor-client](https://crates.io/crates/camtensor-client) | 0.1.0 | 0 | Client for the camtensor service: receive batches through shared memory |
-| 2026-12-01 01:18:09 | [praguedb](https://crates.io/crates/praguedb) | 0.1.0 | 0 | A read-only Rust consumer for Prague caches: typed in-memory caches fed by comp… |
+| 2026-12-01 01:21:59 | [theligi-algorithm](https://crates.io/crates/theligi-algorithm) | 0.1.0 | 0 | Rust-native theLiGI component. |
+| 2026-12-01 01:21:59 | [theligi-artifact](https://crates.io/crates/theligi-artifact) | 0.1.0 | 0 | Rust-native theLiGI component. |
+| 2026-12-01 01:22:00 | [theligi-authorization](https://crates.io/crates/theligi-authorization) | 0.1.0 | 0 | Rust-native theLiGI component. |
+| 2026-12-01 01:22:00 | [theligi-browser](https://crates.io/crates/theligi-browser) | 0.1.0 | 0 | Rust-native theLiGI component. |
+| 2026-12-01 01:27:57 | [brilliance-rs](https://crates.io/crates/brilliance-rs) | 1.0.0 | 0 | Color finder, palette generator, and spiritual successor to color-thief |
+| 2026-12-01 01:28:52 | [camtensor-service](https://crates.io/crates/camtensor-service) | 0.1.0 | 0 | Standalone camtensor service: REST control plane and shared-memory data plane |
+| 2026-12-01 01:32:46 | [gs-waveform-store](https://crates.io/crates/gs-waveform-store) | 0.1.0 | 0 | Reads a .gsim_sim_result and serves decimated windows of its signals. One imple… |
+| 2026-12-01 01:32:51 | [moreinlaw-kernel](https://crates.io/crates/moreinlaw-kernel) | 0.3.1 | 0 | The MoreInLaw federation protocol: what every instance must agree on to stay on… |
+| 2026-12-01 01:35:26 | [figsvg](https://crates.io/crates/figsvg) | 1.0.0 | 0 | Pure-Rust SVG canvas for technical diagrams with a fixed style |
+| 2026-12-01 01:40:07 | [camtensor-cli](https://crates.io/crates/camtensor-cli) | 0.1.0 | 0 | camtensor command line tool: probe cameras, run pipelines, serve, benchmark |
+| 2026-12-01 01:42:24 | [shux](https://crates.io/crates/shux) | 0.0.1 | 0 | A terminal multiplexer in shell: panes are folders, programs write straight to… |
+| 2026-12-01 01:47:10 | [pipe-async](https://crates.io/crates/pipe-async) | 0.1.0 | 0 | Runtime-portable async bounded channel over ds-ring: raw waker plumbing, no exe… |
+| 2026-12-01 01:50:14 | [flatshade](https://crates.io/crates/flatshade) | 0.0.1 | 0 | Declarative JSON scenes to deterministic flat-shaded cutaway animation frames o… |
+| 2026-12-01 01:50:28 | [wordstamp](https://crates.io/crates/wordstamp) | 0.0.1 | 0 | Word timeline format for narrated video: strict validation, anchors, one- or tw… |
+| 2026-12-01 01:50:40 | [vidlint](https://crates.io/crates/vidlint) | 0.0.1 | 0 | Lint for rendered video files: black and frozen frames, loudness, timing and co… |
+| 2026-12-01 01:50:48 | [aevk](https://crates.io/crates/aevk) | 0.0.1 | 0 | Command of the AI Explanation Video Kit: environment checks and a bundled demo… |
+| 2026-12-01 02:10:27 | [funcspec-client](https://crates.io/crates/funcspec-client) | 0.2.56 | 0 | Rust client library for the FuncSpec API |
+| 2026-12-01 02:11:14 | [funcspec-cli](https://crates.io/crates/funcspec-cli) | 0.2.56 | 0 | Command-line interface for FuncSpec |
 
 ## Data source
 

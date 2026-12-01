@@ -1,0 +1,19 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T01:21:59.269715Z,theligi-algorithm,0.1.0,0,0,,Rust-native theLiGI component.
+2026-12-01T01:21:59.879541Z,theligi-artifact,0.1.0,0,0,,Rust-native theLiGI component.
+2026-12-01T01:22:00.490818Z,theligi-authorization,0.1.0,0,0,,Rust-native theLiGI component.
+2026-12-01T01:22:00.959021Z,theligi-browser,0.1.0,0,0,,Rust-native theLiGI component.
+2026-12-01T01:27:57.025457Z,brilliance-rs,1.0.0,0,0,https://github.com/stevenfisk/brilliance-rs,"Color finder, palette generator, and spiritual successor to color-thief"
+2026-12-01T01:28:52.180193Z,camtensor-service,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,Standalone camtensor service: REST control plane and shared-memory data plane
+2026-12-01T01:32:46.785853Z,gs-waveform-store,0.1.0,0,0,https://github.com/GLODI-Engineering/omni-schematics,"Reads a .gsim_sim_result and serves decimated windows of its signals. One implementation, compiled natively for the server and to WebAssembly for the viewer, so both decimate the same way."
+2026-12-01T01:32:51.610401Z,moreinlaw-kernel,0.3.1,0,0,https://github.com/MoreInLaw/MoreInLaw-Kernel,The MoreInLaw federation protocol: what every instance must agree on to stay on the network.
+2026-12-01T01:35:26.090545Z,figsvg,1.0.0,0,0,https://github.com/cpmech/figsvg,Pure-Rust SVG canvas for technical diagrams with a fixed style
+2026-12-01T01:40:07.456737Z,camtensor-cli,0.1.0,0,0,https://github.com/AdalbertoZambrini/camtensor,"camtensor command line tool: probe cameras, run pipelines, serve, benchmark"
+2026-12-01T01:42:24.835259Z,shux,0.0.1,0,0,https://github.com/gold-silver-copper/shux,"A terminal multiplexer in shell: panes are folders, programs write straight to your terminal (placeholder)"
+2026-12-01T01:47:10.642566Z,pipe-async,0.1.0,0,0,,"Runtime-portable async bounded channel over ds-ring: raw waker plumbing, no executor dependency, loom-modeled"
+2026-12-01T01:50:14.085548Z,flatshade,0.0.1,0,0,https://github.com/ikhanhmai/aevk-ai-explanation-video-kit,"Declarative JSON scenes to deterministic flat-shaded cutaway animation frames on the CPU, with layout checks"
+2026-12-01T01:50:28.022402Z,wordstamp,0.0.1,0,0,https://github.com/ikhanhmai/aevk-ai-explanation-video-kit,"Word timeline format for narrated video: strict validation, anchors, one- or two-word caption chunks, and SRT, WebVTT and ASS export"
+2026-12-01T01:50:40.006145Z,vidlint,0.0.1,0,0,https://github.com/ikhanhmai/aevk-ai-explanation-video-kit,"Lint for rendered video files: black and frozen frames, loudness, timing and container checks, with exit codes for CI"
+2026-12-01T01:50:48.378877Z,aevk,0.0.1,0,0,https://github.com/ikhanhmai/aevk-ai-explanation-video-kit,"Command of the AI Explanation Video Kit: environment checks and a bundled demo render through flatshade, wordstamp, vidlint and ffmpeg"
+2026-12-01T02:10:27.47573Z,funcspec-client,0.2.56,0,0,https://github.com/narbs/funcspec-cli,Rust client library for the FuncSpec API
+2026-12-01T02:11:14.207325Z,funcspec-cli,0.2.56,0,0,https://github.com/narbs/funcspec-cli,Command-line interface for FuncSpec
