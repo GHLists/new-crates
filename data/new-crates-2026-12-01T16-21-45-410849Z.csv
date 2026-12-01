@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T15:22:29.264112Z,xm125,0.1.0,0,0,https://github.com/sunsided/acconeer-a121,Platform-agnostic embedded-hal driver for the Acconeer XM125 radar module (I²C distance detector)
+2026-12-01T15:25:02.955517Z,latvija-personas-kods,0.1.0,0,0,https://github.com/publicprojects-io/latvija-personas-kods-with-rust,"Validate the Personal Code of Latvia: format, embedded date and check digit where published."
+2026-12-01T15:26:06.95974Z,opendex,1.0.0,0,0,https://github.com/opendex-ws/sdk-rust,OpenDEX REST and realtime SDK
+2026-12-01T15:26:35.89874Z,zonks-cli,0.1.0,0,0,https://github.com/LinkeTh/zonks,Command line of the native Rust Mermaid renderer
+2026-12-01T15:27:17.801659Z,rustc-cfgs,0.1.1,0,0,https://github.com/cargo-extracted/rustc-cfgs,"`rustc --print=cfg` of every target of every stable Rust release, recorded from the releases themselves"
+2026-12-01T15:27:20.978584Z,emu198x-runtime-tatung-einstein,0.48.8,0,0,https://github.com/emu198x/tatung-einstein,Tatung Einstein family metadata and headless runtime wrapper
+2026-12-01T15:28:10.737038Z,cosmian_kms_secret_backends,5.30.0,0,0,https://github.com/Cosmian/kms,Resolution of secret:// URIs in KMS and client configuration files
+2026-12-01T15:28:19.971234Z,idemia_sphere_pkcs11_loader,5.30.0,0,0,https://github.com/Cosmian/kms,Idemia SPHERE HSM PKCS#11 loader
+2026-12-01T15:28:20.167278Z,kryoptic_pkcs11_loader,5.30.0,0,0,https://github.com/Cosmian/kms,Kryoptic HSM PKCS#11 loader
+2026-12-01T15:28:20.392965Z,luna_pkcs11_loader,5.30.0,0,0,https://github.com/Cosmian/kms,Thales Luna HSM PKCS#11 loader
+2026-12-01T15:29:09.117387Z,treiglad,0.1.0,0,0,https://github.com/jonesjacklewis/rustWelshMutations,A command-line tool for applying Welsh initial consonant mutations (treigladau)
+2026-12-01T15:32:48.03728Z,egui_palettes,0.1.0,0,0,https://github.com/ManfredMuM/egui_palettes,"Visual Studio style tool windows and document tabs for egui: drop compass, floating windows, auto-hide side bars"
+2026-12-01T15:36:06.681548Z,liechtenstein-national-identity-card-number,0.1.0,0,0,https://github.com/publicprojects-io/liechtenstein-national-identity-card-number-with-rust,"Validate the National Identity Card Number of Liechtenstein: format, embedded date and check digit where published."
+2026-12-01T15:37:28.333504Z,emu198x-common-mattel-aquarius,0.48.8,0,0,https://github.com/emu198x/mattel-aquarius,Shared Aquarius regional wiring — Z80 + memory-mapped char display
+2026-12-01T15:39:16.771819Z,cstp,0.1.0,0,0,https://github.com/oksyd/RustTerm,An AnyConnect-compatible SSL VPN client library for Rust
+2026-12-01T15:47:10.423055Z,liechtenstein-passport-number,0.1.0,0,0,https://github.com/publicprojects-io/liechtenstein-passport-number-with-rust,"Validate the National Passport Number of Liechtenstein: format, embedded date and check digit where published."
+2026-12-01T15:47:37.249088Z,emu198x-machine-mattel-aquarius,0.48.8,0,0,https://github.com/emu198x/mattel-aquarius,Fixed Aquarius Ntsc board owner
+2026-12-01T15:50:53.05933Z,nitid,0.2.6,0,0,https://github.com/paolostefan/nitid,"A C-derived language that transpiles to readable C, with packages, UTF strings and no implicit casts"
+2026-12-01T15:53:10.784227Z,pressjet-engine,0.1.0-beta.8,0,0,https://github.com/tonysantana1492/pressjet,"Pressjet's PDF engine: flexbox layout, pagination, flow drawing, rasterization, merging and PAdES signing."
+2026-12-01T15:53:11.673094Z,pressjet-html,0.1.0-beta.8,0,0,https://github.com/tonysantana1492/pressjet,"Compiles print HTML and CSS into Pressjet's native document tree, so HTML renders with the same engine as JSON."
+2026-12-01T15:53:12.683995Z,pressjet,0.1.0-beta.8,0,0,https://github.com/tonysantana1492/pressjet,"In-process Rust SDK for rendering HTML, creating accessible PDF forms, and editing PDFs."
+2026-12-01T15:54:17.21219Z,ffsel,0.1.0,0,0,https://github.com/louisgregg/ffsel,Select and launch a firefox profile from the terminal
+2026-12-01T15:57:43.734206Z,emu198x-machine-mattel-aquarius-pal,0.48.8,0,0,https://github.com/emu198x/mattel-aquarius,Fixed Aquarius Pal board owner
+2026-12-01T15:58:14.472265Z,lietuva-asmens-kodas,0.1.0,0,0,https://github.com/publicprojects-io/lietuva-asmens-kodas-with-rust,"Validate the Personal Code of Lithuania: format, embedded date and check digit where published."
+2026-12-01T15:58:15.161129Z,telluride-rs,49.0.0,0,0,https://github.com/frostwire/telluride,"Extract and download video and audio from YouTube, SoundCloud, Instagram, X and about 60 other sites: a Rust library and the `telluride` command line tool behind FrostWire"
+2026-12-01T16:01:14.307765Z,rcache-server,0.13.0,0,0,https://github.com/ZerosAndOnesLLC/rCache,"Valkey-compatible in-memory data store written in Rust: Valkey 9.2 commands over RESP2/RESP3, works with Valkey and Redis clients, persistence, Lua, ACL, TLS"
+2026-12-01T16:03:03.806067Z,creeba-core,0.1.0,0,0,https://github.com/streamline-pulse/creeba,"Portable Creeba P2P core: presence, peers and routing of opaque payloads over a pluggable transport"
+2026-12-01T16:03:05.007425Z,creeba-oplog,0.1.0,0,0,https://github.com/streamline-pulse/creeba,"Portable Creeba op-log: hybrid logical clock, operation journal, field-level LWW convergence and compaction"
+2026-12-01T16:03:08.538899Z,creeba-iroh,0.1.0,0,0,https://github.com/streamline-pulse/creeba,"Creeba transport over iroh: encrypted QUIC with holepunching and relays, LAN discovery over mDNS"
+2026-12-01T16:03:09.558476Z,creeba-mesh,0.1.0,0,0,https://github.com/streamline-pulse/creeba,"Creeba mesh: ed25519 node identity, offline membership certificates, org scoping and op-log catch-up between peers"
+2026-12-01T16:04:52.859362Z,thruput-operator,0.71.0,0,0,https://github.com/thruputchain/thruput-protocol-rs,"Bindings for Thruput Operator1, the read-only status program every daemon can serve"
+2026-12-01T16:08:00.551433Z,emu198x-runtime-mattel-aquarius,0.48.8,0,0,https://github.com/emu198x/mattel-aquarius,Mattel Aquarius family metadata and headless runtime wrapper
+2026-12-01T16:09:17.92406Z,lietuva-pasas,0.1.0,0,0,https://github.com/publicprojects-io/lietuva-pasas-with-rust,"Validate the Lithuanian Passport Number of Lithuania: format, embedded date and check digit where published."
+2026-12-01T16:10:05.663104Z,wavegraph-core,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,"Patch objects, frame-timed events and bytecode instructions for WaveGraph"
+2026-12-01T16:12:51.817698Z,aea,1.0.4,0,0,https://github.com/Abrams-Research-Systems-LLC/Abrams-Event-Address-AEA,"Zero-heap, #![no_std] Abrams Event Address state labeler (C ABI)"
+2026-12-01T16:13:44.067608Z,hazard3-usb,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,Async USB device and host stack for RISC-V embedded Rust.
+2026-12-01T16:15:40.164907Z,hazard3-crypto,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,"Pluggable cryptography API for RISC-V embedded systems, with software and hardware drivers."
+2026-12-01T16:16:03.991765Z,ligament,0.0.0,0,0,,"Reserved for graphs a coding agent draws, that you can rewire and hand back"
+2026-12-01T16:16:11.967436Z,hazard3-crypto-rand,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,getrandom-backed RNG driver for RISC-V embedded systems using hazard3-crypto.
+2026-12-01T16:17:12.358763Z,runelex,0.0.0,0,0,,Reserved name for Runelex: natural-language access to data on the edge. Not usable yet.
+2026-12-01T16:18:07.533805Z,emu198x-common-spectravideo-svi-328,0.48.8,0,0,https://github.com/emu198x/spectravideo-svi-328,Shared SVI-328 wiring bound to a concrete board at compile time
+2026-12-01T16:19:15.449372Z,aws-sdk-assurance,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS Assurance
+2026-12-01T16:19:55.944691Z,aws-sdk-context,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS Context
