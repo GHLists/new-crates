@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T19:22:05.890365Z,cdk-rsx-page-profile,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Wasm page-access profiling scopes for CDK RSX
+2026-12-01T19:22:46.273435Z,bevy_mod_mdl,0.1.1,0,0,https://github.com/eira-fransham/seismon,Load Bevy meshes from Quake 1 .mdl files
+2026-12-01T19:23:19.311072Z,ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami,0.1.0,0,0,https://github.com/publicprojects-io/ozbekiston-jismoniy-shaxsning-shaxsiy-identifikatsion-raqami-with-rust,"Validate the Personal Identification Number of an Individual (PINFL) of Uzbekistan: format, embedded date and check digit where published."
+2026-12-01T19:26:30.244741Z,hyperlane-plugin-maintenance,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A lock-free atomic maintenance and read-only mode plugin for the Hyperlane framework with live zero-restart switching, path and constant-time bypass-token exemptions, Retry-After headers, and prebuil…"
+2026-12-01T19:31:05.817739Z,wavegraph-monosynth,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Four-waveform monophonic synthesizer for WaveGraph
+2026-12-01T19:31:36.942834Z,metaobjects,1.3.0,0,0,https://github.com/metaobjectsdev/metaobjects,"MetaObjects metamodel registry, loader and canonical serializer for Rust."
+2026-12-01T19:31:39.482406Z,metaobjects-render,1.3.0,0,0,https://github.com/metaobjectsdev/metaobjects,"MetaObjects prompt rendering for Rust: deterministic, format-escaped Mustache render over a typed payload."
+2026-12-01T19:31:47.105342Z,metaobjects-codegen,1.3.0,0,0,https://github.com/metaobjectsdev/metaobjects,MetaObjects code generation for Rust: the run engine and the shipped generators.
+2026-12-01T19:31:53.405617Z,metaobjects-cli,1.3.0,0,0,https://github.com/metaobjectsdev/metaobjects,"The `cargo meta` command for MetaObjects on Rust: init, gen, verify and eject."
+2026-12-01T19:32:10.849919Z,cdk-rsx-sys,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Internet Computer system API bindings for CDK RSX
+2026-12-01T19:32:47.677557Z,parallel-task-set,0.1.0,0,0,,"A set of Tokio tasks running in parallel, with a built-in concurrency limit. """
+2026-12-01T19:34:06.205088Z,multicast-observe,2.0.0,0,0,https://github.com/douglance/multicast,Explicitly authorized shared observations for multicast hosts
+2026-12-01T19:34:09.380596Z,multicast-observe-local,2.0.0,0,0,https://github.com/douglance/multicast,Private native observation coordinator and client for multicast
+2026-12-01T19:34:17.772306Z,multicast-observe-cloudflare,2.0.0,0,0,https://github.com/douglance/multicast,Cloudflare hosts and private binding transport for Multicast shared observations
+2026-12-01T19:34:23.186396Z,pakistan-computerized-national-identity-card,0.1.0,0,0,https://github.com/publicprojects-io/pakistan-computerized-national-identity-card-with-rust,"Validate the Computerized National Identity Card Number (CNIC) of Pakistan: format, embedded date and check digit where published."
+2026-12-01T19:34:24.466501Z,multicast-mcp-apps,2.0.0,0,0,https://github.com/douglance/multicast,Provider-neutral MCP App runtime bridge for Rust and WASM clients
+2026-12-01T19:34:27.279062Z,multicast-mcp-discovery,2.0.0,0,0,https://github.com/douglance/multicast,Reads and normalizes MCP server configuration already present in installed coding agents
+2026-12-01T19:36:30.282314Z,hyperlane-plugin-multipart,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A bounded, traversal-proof RFC 7578 multipart/form-data upload parser and validation middleware plugin for the Hyperlane framework with part/file/size limits, filename sanitization, magic-byte MIME s…"
+2026-12-01T19:37:22.259498Z,wavegraph-fm,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,"Four-voice, two-operator FM synthesizer for WaveGraph"
+2026-12-01T19:37:39.127709Z,wavegraph-hoover,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Four-voice Alpha Juno-style PWM synthesizer for WaveGraph
+2026-12-01T19:38:45.876108Z,wavegraph-organ,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,"Four-voice, allocation-free house organ for WaveGraph"
+2026-12-01T19:38:59.327366Z,multicast-telemetry,2.0.0,0,0,https://github.com/douglance/multicast,Explicit native OpenTelemetry provider setup and OTLP lifecycle for multicast hosts
+2026-12-01T19:39:08.185484Z,wavegraph-supersaw,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,JP-8000-inspired seven-saw instrument for WaveGraph
+2026-12-01T19:39:26.848892Z,wavegraph-wavetable,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Polyphonic wavetable scanning and per-note timbre sweeps for WaveGraph
+2026-12-01T19:42:14.466161Z,cdk-rsx-takt-derive,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Derives for Takt workflow progress
+2026-12-01T19:43:59.321654Z,jaccl-rs,0.1.1,0,0,https://github.com/cylewitruk/jaccl-rs,"Unofficial Rust-native, wire-compatible port of MLX's JACCL collectives over RDMA on Thunderbolt"
+2026-12-01T19:44:10.152096Z,tokencrunch,1.0.0,0,0,https://github.com/eyaltoledano/tokencrunch,"Fast Rust context optimizer, Code Mode MCP, offline Ettin-17M ONNX reranker, and cache-aware proxy for AI coding agents"
+2026-12-01T19:44:35.566042Z,wfx,0.0.3,0,0,https://github.com/Gordon01/filanori,Rust support for writing Unicode WFX filesystem plugins for Double Commander
+2026-12-01T19:45:26.65578Z,peru-documento-nacional-de-identidad,0.1.0,0,0,https://github.com/publicprojects-io/peru-documento-nacional-de-identidad-with-rust,"Validate the National Identity Document (DNI) of Peru: format, embedded date and check digit where published."
+2026-12-01T19:46:28.429577Z,hyperlane-plugin-openapi,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,An OpenAPI 3.1.0 specification builder and zero-allocation interactive API docs plugin for the Hyperlane framework serving ETag-cached /openapi.json (with 304 support) and a self-contained zero-CDN /…
+2026-12-01T19:48:08.749559Z,wavegraph-dsp,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Pure Data-like embedded-oriented graph-based synthesis engine
+2026-12-01T19:49:03.613346Z,vai,0.1.2,0,0,https://github.com/binado/vai,Turn TOML and JSON files into command lines
+2026-12-01T19:49:17.371083Z,multicast-extras,2.0.0,0,0,https://github.com/douglance/multicast,Opt-in output formats and extensions for multicast
+2026-12-01T19:52:18.612423Z,cdk-rsx-compat,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Build-host lookup of qualified CDK RSX source identities
+2026-12-01T19:52:29.629661Z,termoxide_event,0.1.0,0,0,https://github.com/TermOxide/TermOxide,Event system for TermOxide
+2026-12-01T19:52:30.253509Z,termoxide_hot_reload_macros,0.1.0,0,0,https://github.com/TermOxide/TermOxide,The macros termoxide_hot_reload can't write with macro_rules!
+2026-12-01T19:52:30.443531Z,termoxide_layout,0.1.0,0,0,https://github.com/TermOxide/TermOxide,Layout primitives for TermOxide
+2026-12-01T19:52:30.93135Z,termoxide_macros,0.1.0,0,0,https://github.com/TermOxide/TermOxide,Procedural macros for TermOxide
+2026-12-01T19:52:31.145694Z,termoxide_reactive,0.1.0,0,0,https://github.com/TermOxide/TermOxide,Reactive primitives for TermOxide — Signal system
+2026-12-01T19:54:06.914868Z,cargo-ark,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-ark,Cargo release utilities
+2026-12-01T19:55:21.385778Z,leadwebia,0.2.0,0,0,https://github.com/leadwebia/leadwebia-sdk,"Official LeadWebia API client: find local businesses on Google Maps by niche and city, with their emails, phones and website audit; leads, CRM status, exports, reports and signed webhooks."
+2026-12-01T19:56:30.085052Z,hyperlane-plugin-problem-details,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,An RFC 9457 Problem Details (application/problem+json) error normalizer and builder plugin for the Hyperlane framework with zero-overhead 2xx/3xx fast path and automatic 4xx/5xx error structuring.
+2026-12-01T19:56:30.206723Z,pilipinas-philhealth-identification-number,0.1.0,0,0,https://github.com/publicprojects-io/pilipinas-philhealth-identification-number-with-rust,"Validate the PhilHealth Identification Number (PIN) of Philippines: format, embedded date and check digit where published."
+2026-12-01T19:56:50.132201Z,csrsrs,0.1.0-rc.1,0,0,https://github.com/HakaiInstitute/csrsrs,"ITRF / NAD83(CSRS) coordinate transformations with epoch and vertical datum shifts, built on PROJ"
+2026-12-01T19:56:52.280113Z,csrsrs-cli,0.1.0-rc.1,0,0,https://github.com/HakaiInstitute/csrsrs,Command-line ITRF / NAD83(CSRS) coordinate transformations
+2026-12-01T19:57:51.387859Z,halogen,0.0.1,0,0,https://github.com/halogenhq/halogen,Type-safe admin panel framework for Laravel for Rust. Under development; not ready for use.
+2026-12-01T19:57:52.000665Z,halogen-macros,0.0.1,0,0,https://github.com/halogenhq/halogen,Procedural macros for the Halogen admin panel. Under development; not ready for use.
+2026-12-01T19:57:52.45272Z,halogen-schema,0.0.1,0,0,https://github.com/halogenhq/halogen,Versioned UI schema types for the Halogen admin panel. Under development; not ready for use.
+2026-12-01T19:58:29.554846Z,multicast-workflows,2.0.0,0,0,https://github.com/douglance/multicast,Durable Code Mode workflows attached to multicast CLIs as first-party commands
+2026-12-01T20:00:33.102004Z,drawen-ember,0.1.0,0,0,https://github.com/NMogolev/drawen,"Lean Vulkan context, swapchain, and frame lifecycle for Rust"
+2026-12-01T20:02:23.457039Z,cdk-rsx-crypto-ed25519-dalek,2.2.0,0,0,https://github.com/3V-Interactive/cdk-rsx,"Fast and efficient ed25519 EdDSA key generations, signing, and verification in pure Rust."
+2026-12-01T20:02:29.519638Z,drawen-vulkan,0.5.0,0,0,https://github.com/NMogolev/drawen,"Vulkan display-list renderer for Drawen, built on ember"
+2026-12-01T20:02:34.307004Z,rig-ag-ui,0.47.9,0,0,https://github.com/pingedbrain/rig-contrib,"Serve Rig agents over the AG-UI protocol, so CopilotKit and other AG-UI clients can drive them, with frontend tools."
+2026-12-01T20:02:43.838262Z,bevy_mod_spr,0.1.0,0,0,https://github.com/eira-fransham/seismon,Load billboard textures from Quake 1 .spr files
+2026-12-01T20:02:45.692771Z,seismon-lq-downloader,0.4.0,0,0,https://github.com/eira-fransham/seismon,Offers to download LibreQuake when no Quake data directory can be found
+2026-12-01T20:02:47.951267Z,seismon-net,0.4.0,0,0,https://github.com/eira-fransham/seismon,"The Quake network protocol, as used by Seismon"
+2026-12-01T20:02:53.470033Z,seismon,0.4.0,0,0,https://github.com/eira-fransham/seismon,"A modern, extensible Quake engine"
+2026-12-01T20:03:10.974846Z,wavegraph-303,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,WaveGraph instrument inspired by the iconic Roland TB-303
+2026-12-01T20:06:29.008368Z,hyperlane-plugin-scheduler,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A background async interval and 5-field cron job scheduler plugin for the Hyperlane framework with lock-free overlap protection, Tokio panic isolation, atomic per-job metrics, and graceful shutdown."
+2026-12-01T20:07:34.038579Z,polska-numer-identyfikacji-podatkowej,0.1.0,0,0,https://github.com/publicprojects-io/polska-numer-identyfikacji-podatkowej-with-rust,"Validate the Tax Identification Number (NIP) of Poland: format, embedded date and check digit where published."
+2026-12-01T20:08:29.793959Z,wavegraph-808,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,Four synthesized TR-808-style drum voices and a playable kit
+2026-12-01T20:08:48.341869Z,multicast-mcp-client,2.0.0,0,0,https://github.com/douglance/multicast,Lazy process-lifecycle MCP client implementing the multicast Code Mode client contract
+2026-12-01T20:09:50.019343Z,scars-fault-macros,0.2.0,0,0,https://github.com/terohuttunen/scars/,Derive and attribute macros of scars-fault
+2026-12-01T20:09:52.658959Z,laravel-rust-pbac,0.1.0,0,0,https://github.com/kirchDev/laravel-rust-pbac,"Policy-based access control for laravel-rust: roles, permissions, organisation-scoped authorization and decision traces."
+2026-12-01T20:09:54.462386Z,scars-fault,0.2.0,0,0,https://github.com/terohuttunen/scars/,Fault types with domain-numbered fault codes for no_std environments
+2026-12-01T20:09:57.450859Z,scars-khal,0.2.0,0,0,https://github.com/terohuttunen/scars/,Kernel hardware abstraction layer (KHAL) traits of the SCARS RTOS
+2026-12-01T20:10:04.25606Z,scars-arch-cortex-m,0.2.0,0,0,https://github.com/terohuttunen/scars/,ARMv7-M and ARMv8-M support of the SCARS RTOS kernel HALs
+2026-12-01T20:10:07.476485Z,scars-arch-cortex-m0,0.2.0,0,0,https://github.com/terohuttunen/scars/,ARMv6-M support of the SCARS RTOS kernel HALs
+2026-12-01T20:12:30.608659Z,cdk-rsx-crypto-garbled-circuit,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Garbled-circuit primitives and WebAssembly SIMD kernels
+2026-12-01T20:14:33.50084Z,duenna,0.1.1,0,0,,"duenna — NTRanch's media classification MCP stdio server: the fathom-video content classifier (rating + explicit-tag rule, fail closed) extracted as a standalone gate for the estate's animation pipel…"
+2026-12-01T20:15:01.974316Z,greenci,0.1.0,0,0,https://github.com/EL4CTEO/greenci,"Run your GitHub Actions workflows on your own machine, then re-run from the step that broke. Built for people and coding agents."
+2026-12-01T20:16:29.412383Z,hyperlane-plugin-tenant,23.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-allocation multi-tenant resolution and isolation plugin for the Hyperlane framework supporting X-Tenant-Id header, Host subdomain, and path-prefix extraction, XxHash3_64 tenant registry, plugg…"
+2026-12-01T20:17:44.385364Z,format198x-csw,0.1.0,0,0,https://github.com/format198x/format198x,Lossless Compressed Square Wave (CSW) cassette recording codec
+2026-12-01T20:17:48.360314Z,ledgeline-invoicer-core,0.4.0,0,0,https://github.com/zmre/ledgeline,"Ledgeline Invoicer core: invoice documents, the bill-table engine and the booking bridge."
+2026-12-01T20:17:50.43839Z,ledgeline-invoicer,0.4.0,0,0,https://github.com/zmre/ledgeline,"Ledgeline Invoicer: plain-text invoices linked into hledger books, as a desktop app and a CLI."
+2026-12-01T20:17:52.058109Z,scars-arch-riscv,0.2.0,0,0,https://github.com/terohuttunen/scars/,RV32 support of the SCARS RTOS kernel HALs
+2026-12-01T20:18:38.719428Z,polska-pesel,0.1.0,0,0,https://github.com/publicprojects-io/polska-pesel-with-rust,"Validate the National Identification Number (PESEL) of Poland: format, embedded date and check digit where published."
+2026-12-01T20:18:42.234169Z,rs_retrace,0.0.1,0,0,https://github.com/mozilla/rs_retrace,Retrace R8 and ProGuard mappings in Rust
+2026-12-01T20:18:44.004976Z,retrace-cli,0.0.1,0,0,https://github.com/mozilla/rs_retrace,"Command-line retrace for R8 and ProGuard mappings, compatible with R8's retrace"
+2026-12-01T20:19:08.086238Z,wavegraph-sampler,0.1.0,0,0,https://github.com/fm1-rust/wavegraph,One-shot PCM sample player for WaveGraph
+2026-12-01T20:19:10.158403Z,multicast-mcp-registry,2.0.0,0,0,https://github.com/douglance/multicast,Aggregates discovered MCP servers into stable multicast Code Mode connector namespaces
