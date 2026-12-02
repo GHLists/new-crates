@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T14:25:36.384576Z,aoc-tui,0.6.0,0,0,https://github.com/craftty-org/aoc-tui,A TUI for Advent of Code
+2026-12-02T14:27:22.036469Z,sidex-gen-rs,0.6.2,0,0,https://github.com/silitics/sidex,Sidex code generator for Rust.
+2026-12-02T14:28:34.686267Z,laravel-image-rust,0.1.0,0,0,https://github.com/mischasigtermans/laravel-image-rust,"Fast image resizing, cropping and encoding, with a signed image URL route, for Laravel for Rust"
+2026-12-02T14:29:07.03565Z,fiu,1.9.0,0,0,https://gitlab.com/alteronauta/fiu,"A Mastodon CLI client, a Rust port of toot's command line interface"
+2026-12-02T14:29:39.429419Z,laravel-passkeys-rust,0.1.0,0,0,https://github.com/mischasigtermans/laravel-passkeys-rust,"Passkey login without passwords or usernames, for Laravel for Rust"
+2026-12-02T14:30:52.656866Z,score-set-macros,4.0.0,0,0,https://github.com/jcfangc/score-set,Procedural macros for score-set
+2026-12-02T14:31:48.115754Z,semguard-lang-csharp,0.1.0,0,0,https://github.com/leostera/semguard,"semguard's C# frontend: each file summarized with tree-sitter-c-sharp, names resolved through namespaces and usings."
+2026-12-02T14:31:48.42677Z,laravel-notification-channels,0.1.0,0,0,https://github.com/rivervo/laravel-notification-channels,"Web Push, Telegram, Twilio, and FCM notification channels for Laravel Rust: a port of the laravel-notification-channels packages."
+2026-12-02T14:31:53.458075Z,semguard-lang-go,0.1.0,0,0,https://github.com/leostera/semguard,"semguard's Go frontend: each file summarized with tree-sitter-go, a package a directory, names resolved through imports."
+2026-12-02T14:36:05.233028Z,seamlock-core,0.3.2,0,0,https://github.com/lucas-rus/seamlock,Domain model and contract-coherence protocol for coordinating parallel AI coding agents
+2026-12-02T14:36:30.503965Z,seamlock-git,0.3.2,0,0,https://github.com/lucas-rus/seamlock,"Git plumbing for Seamlock: reading trees, diffs, in-memory merges, worktree snapshots"
+2026-12-02T14:37:00.43991Z,seamlock-lang,0.3.2,0,0,https://github.com/lucas-rus/seamlock,"Language front-ends for Seamlock: symbols, contracts, bodies and references (tree-sitter)"
+2026-12-02T14:37:32.470427Z,seamlock-cli,0.3.2,0,0,https://github.com/lucas-rus/seamlock,Contract-level coherence and smart merging for parallel AI coding agents
+2026-12-02T14:37:55.670103Z,semguard-lang-java,0.1.0,0,0,https://github.com/leostera/semguard,"semguard's Java frontend: each file summarized with tree-sitter-java, a package across its source roots, names resolved through imports."
+2026-12-02T14:37:57.81039Z,sidex-gen-rs-embedded,0.6.2,0,0,https://github.com/silitics/sidex,Sidex code generator for Rust on embedded targets without an allocator.
+2026-12-02T14:37:58.04545Z,norikum,0.0.0,0,0,,"Runtime of Norikum, an AI-first headless CMS on Laravel Rust. In active development, the first release follows under this name."
+2026-12-02T14:37:59.867747Z,sidex-build-rs,0.6.2,0,0,https://github.com/silitics/sidex,Generates Rust code from Sidex schemas in Cargo build scripts.
+2026-12-02T14:38:00.912191Z,norikum-codegen,0.0.0,0,0,,"Code generator of Norikum (YAML content types to Laravel Rust models, migrations and admin resources). In active development, the first release follows under this name."
+2026-12-02T14:39:00.366849Z,debugbar,0.1.0,0,0,,Debug bar in the browser for Rust web applications (port of php-debugbar)
+2026-12-02T14:39:46.43895Z,laravel-debugbar,0.1.1,0,0,https://github.com/barryvdh/rust-laravel-debugbar,Debug bar for Laravel for Rust applications
+2026-12-02T14:41:47.428496Z,laravel-paytr,0.1.0,0,0,https://github.com/ozkanozcan/laravel-paytr-rust,"OzSuite: PayTR iFrame API payments for Laravel Rust: signed get-token, verified idempotent callbacks, refunds and status queries"
+2026-12-02T14:43:20.85618Z,laravel-socialite-providers,0.1.1,0,0,https://github.com/rivervo/laravel-socialite-providers,"More social login providers for Laravel Rust (Facebook, LinkedIn, Discord, GitLab, Slack, Twitch, Spotify, Yandex, VKontakte, Azure, X, Telegram): a port of SocialiteProviders and Laravel Socialite's…"
+2026-12-02T14:45:56.159424Z,ryuko,0.1.0,0,0,https://github.com/ChiakoRh/Ryuko,"Safe, idiomatic Rust API over the CUI immediate-mode UI library"
+2026-12-02T14:47:44.631833Z,fncosmos-ai,0.1.0,0,0,,"Answers from AI models for fncosmos apps, shown while they're written, with calls that are never repeated automatically. For OpenRouter and OpenAI-style APIs."
+2026-12-02T14:48:35.433527Z,sidex-types-openapi,0.6.2,0,0,https://github.com/silitics/sidex,"Rust types for the OpenAPI specification, generated with Sidex."
+2026-12-02T14:51:46.622153Z,warden-rust,0.1.0,0,0,https://github.com/dgtlss/warden-rust,A dependency security gate for Laravel Rust applications and Cargo projects
+2026-12-02T14:52:23.518527Z,xmachines-workflow-wasi,6.1.0,0,0,https://gitlab.com/xmachin-es/xmachines-rs,"WASI 0.3 component that runs an XState v6 machine as streams: chunks in, records out, over the same stepper as the sync world"
+2026-12-02T14:52:54.595541Z,tighten-ziggy,0.1.1,0,0,https://github.com/tighten/ziggy-rust,Use your Laravel Rust routes in JavaScript with Ziggy.
+2026-12-02T14:52:54.802741Z,semguard-lang-python,0.1.0,0,0,https://github.com/leostera/semguard,"semguard's Python frontend: each file summarized with Ruff's parser, names resolved through modules, imports and self."
+2026-12-02T14:56:07.237648Z,cosmos-llm-retry-policy,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Retry schedules with exponential backoff, jitter, and attempt records"
+2026-12-02T14:56:09.497287Z,cosmos-llm-registry,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Link-time plugin registries with priority-based overrides, built on inventory"
+2026-12-02T14:56:11.954414Z,cosmos-llm-virtual-filesystem,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,Minimal in-memory virtual filesystem for LLM contexts
+2026-12-02T14:56:19.104343Z,cosmos-llm,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Unified client for multiple LLM providers (OpenAI, Anthropic, and more)"
+2026-12-02T14:56:24.21034Z,cosmos-llm-signature,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,Declarative typed input/output signatures for LLM calls
+2026-12-02T14:57:28.699873Z,statscc,0.0.0,0,0,https://github.com/stats-cc/sdk,Reserved for the official stats.cc Rust SDK. The first release is on its way.
+2026-12-02T14:57:31.326884Z,statscc-cli,0.0.0,0,0,https://github.com/stats-cc/sdk,Reserved for the official stats.cc command line tool. The first release is on its way.
+2026-12-02T14:57:57.223483Z,semguard-lang-swift,0.1.0,0,0,https://github.com/leostera/semguard,"semguard's Swift frontend: each file summarized with tree-sitter-swift, names resolved through modules, imports and extensions."
+2026-12-02T15:00:11.361823Z,elsmith,0.1.0,0,0,https://github.com/conao3/rust-elsmith,An Emacs Lisp language server with Lean-verified protocol and editing rules
+2026-12-02T15:00:30.255172Z,cosmos-llm-example,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,Labeled examples and devsets for evaluating and tuning LLM programs
+2026-12-02T15:01:30.323854Z,turbo-dom-tiny-skia,0.11.4,0,0,https://github.com/miaskiewicz/turbo-dom,turbo-dom derivative of tiny-skia 0.11.4 with canonical-window raster support
+2026-12-02T15:02:16.313288Z,hypersender-laravel,0.0.0,0,0,https://github.com/hypersender/hypersender-laravel-rust,"Send WhatsApp and SMS messages, OTP codes and handle webhooks from Laravel Rust with Hypersender."
+2026-12-02T15:03:04.447487Z,netlink-packet-nl80211,1.0.0-rc1,0,0,https://github.com/rust-netlink/netlink-packet-nl80211,nl80211 generic netlink packet types
+2026-12-02T15:05:19.229227Z,rstsr-accelerate-ffi,0.1.0,0,0,https://github.com/RESTGroup/rstsr-ffi,Apple Accelerate framework BLAS/LAPACK FFI bindings (new LAPACK interface)
+2026-12-02T15:06:25.099051Z,rca-diesel-derives,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Procedural macros for RCA's SQLite fork of Diesel
+2026-12-02T15:06:25.844875Z,rca-event-listener,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,RCA fork of event-listener
+2026-12-02T15:06:26.252164Z,rca-macros,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Optional syntax for Rust Composable Architecture
+2026-12-02T15:06:26.716277Z,rca-sharing,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Share values and read-only projections between Rust components without a Store or runtime
+2026-12-02T15:06:27.8167Z,rca-dependencies,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Typed dependency injection with owned values and scoped overrides
+2026-12-02T15:07:03.734403Z,siftgl,0.1.0,0,0,https://github.com/omrcooking/siftgl,"Memory-safe, ergonomic, zero-dependency, security-hardened OpenGL 3.3-4.6 Core frontend for Rust"
+2026-12-02T15:07:54.768937Z,hypersender-laravel-rust,0.1.0,0,0,https://github.com/hypersender/hypersender-laravel-rust,"Send WhatsApp and SMS messages, OTP codes and handle webhooks from Laravel Rust with Hypersender."
+2026-12-02T15:08:43.937126Z,rastra,0.1.0,0,0,,"Astronomical computations and FITS data tools for Rust, Python, C and C++"
+2026-12-02T15:10:40.971607Z,cosmos-llm-cache,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Swappable JSON-value caches for LLM completions: memory LRU, sharded disk, tiered"
+2026-12-02T15:10:42.505403Z,semguard-check,0.1.0,0,0,https://github.com/leostera/semguard,"semguard.toml, rules in .semguard/rules, and checking a project against them."
+2026-12-02T15:10:54.521178Z,harfstudio,0.1.1288,0,0,https://github.com/dbugom/harfstudio,"Installs HarfStudio, an offline OCR and PDF editor, from its signed release builds (macOS and Windows)"
+2026-12-02T15:10:56.733292Z,siftx11,0.1.0,0,0,https://github.com/omrcooking/siftx11,"A memory-safe, ergonomic, and security-hardened DirectX 11 frontend for Rust on Windows."
+2026-12-02T15:12:54.303473Z,storyfeed,0.0.0,0,0,https://github.com/storyfeed/storyfeed,Reserved for a future Storyfeed activity-feed crate for Laravel Rust.
+2026-12-02T15:15:28.158593Z,flash-pinyin-theme-abi,0.1.0,0,0,,Zero-dependency no_std binary ABI and DisplayList protocol for Flash Pinyin WASM theme plugins
+2026-12-02T15:16:00.191241Z,flash-pinyin-theme-sdk,0.1.0,0,0,,Ergonomic Rust SDK for authoring Flash Pinyin WASM theme plugins
+2026-12-02T15:16:19.935285Z,vital-cli,1.4.4,0,0,https://gitlab.com/alteronauta/vital,"A minimal, fast terminal monitor for CPU, GPU, NPU, memory and disk usage"
+2026-12-02T15:16:48.616329Z,dewasm-backend-codon,0.2.0,0,0,https://github.com/dewasm/dewasm,Codon backend for dewasm
+2026-12-02T15:16:58.405347Z,dewasm-backend-spinel,0.2.0,0,0,https://github.com/dewasm/dewasm,Spinel backend for dewasm
+2026-12-02T15:17:10.342791Z,rca-diesel,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,"RCA's fork of Diesel, with SQLite-specific query builder operations"
+2026-12-02T15:18:56.455608Z,laralocale,0.1.0,0,0,https://github.com/edulazaro/laralocale-rust,"The current locale for Laravel Rust, with the API of laravel::lang: locale, set_locale, locales, negotiate and preferred_locale."
+2026-12-02T15:19:40.088851Z,laratext,0.1.0,0,0,https://github.com/edulazaro/laratext-rust,"Laratext for Laravel Rust: translation keys with their source text, and auto-translation with OpenAI, Claude, Google Translate or Translatorio."
