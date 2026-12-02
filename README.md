@@ -8,52 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 04:19 UTC
+## Latest list — 2026-12-02 05:21 UTC
 
-New crates published between 2026-12-02 03:21 UTC and 2026-12-02 04:19 UTC.
+New crates published between 2026-12-02 04:19 UTC and 2026-12-02 05:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-02T04-19-04-346817Z.csv)
+[Full CSV](data/new-crates-2026-12-02T05-21-58-541495Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-02 03:25:08 | [rocket-openapi](https://crates.io/crates/rocket-openapi) | 0.1.0 | 0 | A simple API framework based on Rocket. |
-| 2026-12-02 03:29:37 | [crucible-codegen-csharp](https://crates.io/crates/crucible-codegen-csharp) | 0.10.0 | 0 | C# client package generation for Crucible API models |
-| 2026-12-02 03:31:09 | [autp](https://crates.io/crates/autp) | 0.1.0-alpha.1 | 0 | Agent UI Tree Protocol (AUTP) v0.1 — Semantic UI tree data models, Compact DSL… |
-| 2026-12-02 03:32:52 | [fireweed-dsl-local](https://crates.io/crates/fireweed-dsl-local) | 0.37.0 | 0 | Local executor for Fireweed's data-plane DSL (API-008): one Turso MVCC database… |
-| 2026-12-02 03:33:32 | [fb-core](https://crates.io/crates/fb-core) | 0.2.1 | 0 | Unified bus, signal, diagnostic, simulation, and temporal assertion IR for Fiel… |
-| 2026-12-02 03:33:38 | [fb-schema](https://crates.io/crates/fb-schema) | 0.2.1 | 0 | Multi-format bus database engine (DBC, KCD, SYM, ARXML, LDF, ODX, J1939), stati… |
-| 2026-12-02 03:33:43 | [fb-codec](https://crates.io/crates/fb-codec) | 0.2.1 | 0 | Bit-exact CAN/CAN-FD wire codec, AUTOSAR E2E, ISO-TP, J1939, SOME/IP, and binar… |
-| 2026-12-02 03:33:51 | [fb-diag](https://crates.io/crates/fb-diag) | 0.2.1 | 0 | ISO 14229-1 UDS client & virtual ECU server, OBD-II SAE J1979, XCP calibration,… |
-| 2026-12-02 03:33:55 | [fb-sim](https://crates.io/crates/fb-sim) | 0.2.1 | 0 | Deterministic discrete-event CAN/CAN-FD bus simulator, Restbus generator, fault… |
-| 2026-12-02 03:34:13 | [opentsm](https://crates.io/crates/opentsm) | 0.0.0 | 0 | OpenTSM placeholder crate |
-| 2026-12-02 03:34:18 | [crucible-codegen-dart](https://crates.io/crates/crucible-codegen-dart) | 0.10.0 | 0 | Dart client package generation for Crucible API models |
-| 2026-12-02 03:35:33 | [ng-gateway-error](https://crates.io/crates/ng-gateway-error) | 0.2.0 | 0 | Stable Gateway request and native-extension failure contracts |
-| 2026-12-02 03:35:50 | [ng-gateway-models](https://crates.io/crates/ng-gateway-models) | 0.2.0 | 0 | Shared Gateway values, samples, and clock provenance |
-| 2026-12-02 03:36:01 | [ng-gateway-plugin-wire](https://crates.io/crates/ng-gateway-plugin-wire) | 0.2.0 | 0 | Public wire envelope types for NG Gateway plugins |
-| 2026-12-02 03:37:20 | [fb-assert](https://crates.io/crates/fb-assert) | 0.2.1 | 0 | Signal Temporal Logic (STL/MTL) robustness evaluator, bus conformance assertion… |
-| 2026-12-02 03:39:11 | [order](https://crates.io/crates/order) | 0.1.1 | 0 | A simple tool to reorder command line arguments for other programs |
-| 2026-12-02 03:44:16 | [crucible-codegen-docs](https://crates.io/crates/crucible-codegen-docs) | 0.10.0 | 0 | Service API reference documentation from the lowered Crucible IR |
-| 2026-12-02 03:49:23 | [postshiba-laravel](https://crates.io/crates/postshiba-laravel) | 0.1.0 | 0 | PostShiba mail driver for Laravel for Rust: send email through PostShiba, call… |
-| 2026-12-02 03:50:42 | [hispark-sys](https://crates.io/crates/hispark-sys) | 0.1.0-alpha.1 | 0 | Raw Rust bindings for the fixed HiDiTing C SDK ABI |
-| 2026-12-02 03:51:11 | [hispark-hal](https://crates.io/crates/hispark-hal) | 0.1.0-alpha.1 | 0 | Peripheral ownership and board resources for HiSpark Rust applications |
-| 2026-12-02 03:51:51 | [flm-audio](https://crates.io/crates/flm-audio) | 0.2.0 | 0 | Pure-Rust cross-platform PocketTTS neural speech synthesis, RVQ audio vocoder,… |
-| 2026-12-02 03:54:22 | [crucible-codegen-go](https://crates.io/crates/crucible-codegen-go) | 0.10.0 | 0 | Go client package generation for Crucible API models |
-| 2026-12-02 03:57:29 | [hispark-rt](https://crates.io/crates/hispark-rt) | 0.1.0-alpha.1 | 0 | Application entry macro for the HiSpark C loader |
-| 2026-12-02 03:58:36 | [hispark-embassy](https://crates.io/crates/hispark-embassy) | 0.1.0-alpha.1 | 0 | Embassy executor on HiDiTing V100 OSAL |
-| 2026-12-02 03:58:40 | [hispark-storage](https://crates.io/crates/hispark-storage) | 0.1.0-alpha.1 | 0 | NOR flash and SDK filesystem access for HiSpark applications |
-| 2026-12-02 04:01:17 | [proto-packet-parse](https://crates.io/crates/proto-packet-parse) | 0.1.0 | 0 | This library aids in parsing ProtoPacket schema files. |
-| 2026-12-02 04:01:18 | [proto-packet-tree](https://crates.io/crates/proto-packet-tree) | 0.1.0 | 0 | This library provides the ProtoPacket semantic schema tree. |
-| 2026-12-02 04:01:19 | [proto-packet-gen](https://crates.io/crates/proto-packet-gen) | 0.1.0 | 0 | This library aids in generating code from ProtoPacket schemas. |
-| 2026-12-02 04:01:19 | [proto-packet-link](https://crates.io/crates/proto-packet-link) | 0.1.0 | 0 | This library aids in linking ProtoPacket projects. |
-| 2026-12-02 04:01:20 | [proto-packet-validate](https://crates.io/crates/proto-packet-validate) | 0.1.0 | 0 | This library aids in validating parsed ProtoPacket schema files. |
-| 2026-12-02 04:01:32 | [cbpf-assembly](https://crates.io/crates/cbpf-assembly) | 0.1.0 | 0 | Zero-dependency no_std classic BPF (cBPF) assembler, macro DSL, and VM for Linux |
-| 2026-12-02 04:04:16 | [crucible-codegen-java](https://crates.io/crates/crucible-codegen-java) | 0.10.0 | 0 | Java client package generation for Crucible API models |
-| 2026-12-02 04:08:59 | [proto-packet-compile](https://crates.io/crates/proto-packet-compile) | 0.1.0 | 0 | This library aids in compiling ProtoPacket projects. |
-| 2026-12-02 04:12:22 | [reynotech-laravel-approvals](https://crates.io/crates/reynotech-laravel-approvals) | 0.0.0 | 0 | Approval workflows for laravel-rust models: capture a pending change, gate it b… |
-| 2026-12-02 04:14:15 | [crucible-codegen-jsonschema](https://crates.io/crates/crucible-codegen-jsonschema) | 0.10.0 | 0 | Standalone JSON Schema Draft 2020-12 from Crucible's lowered IR |
-| 2026-12-02 04:14:24 | [laravel-approvals](https://crates.io/crates/laravel-approvals) | 0.1.0 | 0 | Approval workflows for laravel-rust models: capture a pending change, gate it b… |
-| 2026-12-02 04:16:27 | [proto-packet-cli](https://crates.io/crates/proto-packet-cli) | 0.1.0 | 0 | This crate provides the ProtoPacket command-line interface. |
-| 2026-12-02 04:18:47 | [bes-errors](https://crates.io/crates/bes-errors) | 0.0.0 | 0 | BES tooling: application error type and error-chain rendering |
+| 2026-12-02 04:19:16 | [surfaceant-proto](https://crates.io/crates/surfaceant-proto) | 0.0.0 | 0 | Name reservation for the SurfaceAnt wire protocol crate; the real crate is plan… |
+| 2026-12-02 04:21:19 | [bento-laravel](https://crates.io/crates/bento-laravel) | 0.1.0 | 0 | Bento SDK for Laravel for Rust: send transactional email through Bento, track e… |
+| 2026-12-02 04:23:51 | [laraindexnow](https://crates.io/crates/laraindexnow) | 0.1.1 | 0 | IndexNow for Laravel Rust: tell Bing, Yandex and other search engines a URL cha… |
+| 2026-12-02 04:24:01 | [hispark-graphics](https://crates.io/crates/hispark-graphics) | 0.1.0-alpha.1 | 0 | HiSpark display adapters and software graphics |
+| 2026-12-02 04:24:16 | [hispark-net](https://crates.io/crates/hispark-net) | 0.1.0-alpha.1 | 0 | Wi-Fi and cellular networking for HiSpark applications |
+| 2026-12-02 04:24:21 | [crucible-codegen-kotlin](https://crates.io/crates/crucible-codegen-kotlin) | 0.10.0 | 0 | Kotlin client package generation for Crucible API models |
+| 2026-12-02 04:24:25 | [hispark-sensors](https://crates.io/crates/hispark-sensors) | 0.1.0-alpha.1 | 0 | Embedded sensor drivers for HiSpark applications |
+| 2026-12-02 04:29:23 | [tona-studio-protocol](https://crates.io/crates/tona-studio-protocol) | 0.1.0 | 0 | Shared Rust and Dart wire protocol types for Tona commands, events, and telemet… |
+| 2026-12-02 04:29:59 | [tonarack-common](https://crates.io/crates/tonarack-common) | 0.1.0 | 0 | Shared application state and Bevy resource types for TonaRack. |
+| 2026-12-02 04:30:07 | [tonband-macros](https://crates.io/crates/tonband-macros) | 0.1.0 | 0 | Procedural macros for defining real-time DSP nodes, port schemas, and typed par… |
+| 2026-12-02 04:30:23 | [vut-core](https://crates.io/crates/vut-core) | 0.2.0 | 0 | Pure #![no_std] + alloc core for VUT: design tokens, OKLCH/WCAG/APCA color math… |
+| 2026-12-02 04:30:30 | [vut-derive](https://crates.io/crates/vut-derive) | 0.2.0 | 0 | Procedural derive macros for the vut Bevy UI widget toolkit. |
+| 2026-12-02 04:31:03 | [hispark-wireless](https://crates.io/crates/hispark-wireless) | 0.1.0-alpha.1 | 0 | BLE, SLE and Cat.1 services for HiSpark |
+| 2026-12-02 04:34:15 | [crucible-codegen-openapi](https://crates.io/crates/crucible-codegen-openapi) | 0.10.0 | 0 | OpenAPI 3.1 documents from Crucible's lowered IR |
+| 2026-12-02 04:35:14 | [rust-glass-ipc](https://crates.io/crates/rust-glass-ipc) | 0.1.0 | 0 | Protocol types shared by tauri-plugin-rust-glass and rust-glass-host |
+| 2026-12-02 04:35:57 | [rust-glass-host](https://crates.io/crates/rust-glass-host) | 0.1.0 | 0 | Host binary library for rust-glass windows controlled by tauri-plugin-rust-glass |
+| 2026-12-02 04:36:12 | [tonband](https://crates.io/crates/tonband) | 0.1.0 | 0 | Real-time and no_std modular DSP audio engine for synthesizers, DAWs, embedded… |
+| 2026-12-02 04:36:34 | [tauri-plugin-rust-glass](https://crates.io/crates/tauri-plugin-rust-glass) | 0.1.0 | 0 | Use rust-glass Liquid Glass UI windows in Tauri 2 apps (macOS, Windows, Linux) |
+| 2026-12-02 04:38:22 | [gfskeep](https://crates.io/crates/gfskeep) | 0.1.0 | 0 | Decide which timestamped backup files to keep under a grandfather-father-son po… |
+| 2026-12-02 04:43:58 | [kempt-core](https://crates.io/crates/kempt-core) | 0.7.0 | 0 | Reusable formatter tool caching and command APIs for kempt |
+| 2026-12-02 04:44:15 | [crucible-codegen-php](https://crates.io/crates/crucible-codegen-php) | 0.10.0 | 0 | PHP client package generation for Crucible API models |
+| 2026-12-02 04:44:29 | [cargo-hispark](https://crates.io/crates/cargo-hispark) | 0.1.0-alpha.1 | 0 | Generate, build and flash independent HiDiTing Rust applications |
+| 2026-12-02 04:47:15 | [xlsynth-bx-ls](https://crates.io/crates/xlsynth-bx-ls) | 0.88.0 | 0 | Language server for BX hardware designs |
+| 2026-12-02 04:48:02 | [vut](https://crates.io/crates/vut) | 0.2.0 | 0 | Cross-platform UI toolkit for Bevy 0.20: SVG & animated vector graphics, Dual-K… |
+| 2026-12-02 04:49:57 | [fipe-ffi](https://crates.io/crates/fipe-ffi) | 0.2.2 | 0 | Native C ABI providers for Fipe hosts |
+| 2026-12-02 04:50:38 | [fipe-io](https://crates.io/crates/fipe-io) | 0.2.2 | 0 | Portable native I/O accounting and retained byte ownership |
+| 2026-12-02 04:50:40 | [fipe-host-runtime](https://crates.io/crates/fipe-host-runtime) | 0.2.2 | 0 | Native lifecycle ownership, scoped work and physical debt |
+| 2026-12-02 04:52:02 | [ratchet-rules-core](https://crates.io/crates/ratchet-rules-core) | 0.1.3 | 0 | Ratchet pure logic: types, matching, evaluation, rendering. No IO. |
+| 2026-12-02 04:52:20 | [ratchet-shell](https://crates.io/crates/ratchet-shell) | 0.1.3 | 0 | Ratchet shell command lexer (pure). |
+| 2026-12-02 04:52:39 | [ratchet-syntax](https://crates.io/crates/ratchet-syntax) | 0.1.3 | 0 | Ratchet parsers of untrusted bytes: checks.yaml, guidance prose (pure). |
+| 2026-12-02 04:52:59 | [ratchet-io](https://crates.io/crates/ratchet-io) | 0.1.3 | 0 | Ratchet IO: git children, state directory, plan cache, and multi-harness hook a… |
+| 2026-12-02 04:53:17 | [ratchet-hook](https://crates.io/crates/ratchet-hook) | 0.1.3 | 0 | Ratchet multi-harness hook entry points with fail-open exit discipline. |
+| 2026-12-02 04:54:15 | [crucible-codegen-python](https://crates.io/crates/crucible-codegen-python) | 0.10.0 | 0 | Typed synchronous and asynchronous Python clients from Crucible IR |
+| 2026-12-02 04:56:43 | [tona-compiler](https://crates.io/crates/tona-compiler) | 0.1.0 | 0 | Ahead-of-time DSP graph compiler emitting Cranelift native object files and C99… |
+| 2026-12-02 04:58:20 | [i18ngen](https://crates.io/crates/i18ngen) | 0.2.0 | 0 | CLI and library to generate thin-shell Rust bindings and diagnostics for i18n_n… |
+| 2026-12-02 05:00:11 | [lararust](https://crates.io/crates/lararust) | 0.1.0 | 0 | Migrate a Laravel PHP app to Laravel for Rust (laravel/rust), route by route, c… |
+| 2026-12-02 05:02:40 | [ratchet-modeltest](https://crates.io/crates/ratchet-modeltest) | 0.1.3 | 0 | Ratchet model tests: runs scenarios against real agents in sandboxes and report… |
+| 2026-12-02 05:04:10 | [oxagent](https://crates.io/crates/oxagent) | 0.0.1 | 0 | OxAgent — local-first coding-agent platform: CLI entry point, session and gatew… |
+| 2026-12-02 05:04:16 | [crucible-codegen-r](https://crates.io/crates/crucible-codegen-r) | 0.10.0 | 0 | R client package generation for Crucible API models |
+| 2026-12-02 05:06:42 | [tona-video](https://crates.io/crates/tona-video) | 0.1.0 | 0 | GPU compute shader audio-reactive video renderer and MP4/Y4M/GIF/PNG exporter. |
+| 2026-12-02 05:12:38 | [ratchet-cli](https://crates.io/crates/ratchet-cli) | 0.1.3 | 0 | Typecheck your skills and enforce agent rules deterministically across coding-a… |
+| 2026-12-02 05:13:46 | [cverif](https://crates.io/crates/cverif) | 0.0.0 | 0 | Verifies that compiled machine code faithfully matches its C source |
+| 2026-12-02 05:14:15 | [unpdf-cad](https://crates.io/crates/unpdf-cad) | 0.1.0 | 0 | A permissive PDF reader for the uncad-model entity model: the paths and the tex… |
+| 2026-12-02 05:14:42 | [crucible-codegen-ruby](https://crates.io/crates/crucible-codegen-ruby) | 0.10.0 | 0 | Ruby client package generation for Crucible API models |
+| 2026-12-02 05:18:53 | [vut-audio](https://crates.io/crates/vut-audio) | 0.2.0 | 0 | Audio and DAW-specific Bevy UI widgets built on top of the generic vut toolkit… |
+| 2026-12-02 05:21:10 | [activitysmith](https://crates.io/crates/activitysmith) | 0.1.0 | 0 | Official ActivitySmith Rust SDK: send Push Notifications, Live Activities, and… |
 
 ## Data source
 
