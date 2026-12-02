@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T15:19:45.234266Z,laralang,0.1.0,0,0,https://github.com/edulazaro/laralang-rust,"Localized routes for Laravel Rust: one route per language, translated paths, resources and hreflang alternates."
+2026-12-02T15:19:53.314265Z,semguard-server,0.1.0,0,0,https://github.com/leostera/semguard,"semguard server: checks kept warm between changes, found or started by semguard check."
+2026-12-02T15:20:52.762318Z,cosmos-llm-context,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,DSL for building structured agentic LLM contexts
+2026-12-02T15:22:08.345586Z,trace-recorder-sys,0.1.0,0,0,https://github.com/jj-libre/trace-recorder-rs,Raw FFI bindings to Percepio TraceRecorder
+2026-12-02T15:22:23.832845Z,trace-recorder,0.1.0,0,0,https://github.com/jj-libre/trace-recorder-rs,Safe Rust API for Percepio TraceRecorder
+2026-12-02T15:22:29.658615Z,trace-recorder-rtt,0.1.0,0,0,https://github.com/jj-libre/trace-recorder-rs,RTT stream port for trace-recorder
+2026-12-02T15:22:35.26301Z,trace-recorder-embassy,0.1.0,0,0,https://github.com/jj-libre/trace-recorder-rs,Embassy integration for trace-recorder
+2026-12-02T15:22:40.289981Z,trace-recorder-cortex-m,0.1.0,0,0,https://github.com/jj-libre/trace-recorder-rs,Cortex-M integration for trace-recorder
+2026-12-02T15:22:45.357351Z,trace-recorder-riscv,0.1.0,0,0,https://github.com/jj-libre/trace-recorder-rs,RISC-V integration for trace-recorder
+2026-12-02T15:28:14.997094Z,topolab-memory-phase,0.1.0,0,0,,"Allocation sizes that cannot overflow on wasm32, and the stage a WebAssembly engine was in when an allocation failed; used by topolab-tda and topolab-ot"
+2026-12-02T15:28:17.747321Z,topolab-musl-math,0.1.0,0,0,,"exp, log, pow and hypot of musl 1.2 (the libm Emscripten links), ported to Rust operation for operation so that every target gives the same bits"
+2026-12-02T15:28:29.626616Z,topolab-tda,0.1.0,0,0,,"Persistent homology in pure Rust: Vietoris-Rips, cubical, alpha, Delaunay-Cech, Cech, witness, k-fold cover, ellipsoid, wing and box complexes, zigzag persistence and vineyards, two-parameter persist…"
+2026-12-02T15:29:48.888392Z,brud-sdk,0.1.0,0,0,https://github.com/rahatarch/brud,Rust SDK for building BrudOS participants (WASM cage & native)
+2026-12-02T15:29:58.321091Z,brud-daemon-client,0.1.0,0,0,https://github.com/rahatarch/brud,Rust client for connecting to and calling BrudOS daemon instances over Noise-encrypted local sockets
+2026-12-02T15:30:15.011928Z,tasklet-macros,0.7.0,0,0,https://github.com/stav121/tasklet,Attribute macros for the tasklet task scheduler. Use them through tasklet's `macros` feature.
+2026-12-02T15:31:03.437525Z,cosmos-llm-adapter,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,Render LLM signatures into chat messages and parse replies back into typed values
+2026-12-02T15:31:22.214537Z,semguard,0.1.0,0,0,https://github.com/leostera/semguard,"Keep your program's shape: rules over its graph, checked on every change."
+2026-12-02T15:34:47.426364Z,nishiki-core,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,"Core types, arena, themes, limits, and streaming documents for nishiki"
+2026-12-02T15:34:54.502373Z,nishiki-detect,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,Zero-allocation language detection for nishiki
+2026-12-02T15:35:02.695736Z,nishiki-textmate,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,"TextMate grammar compiler, regex engine, linker, and tokenizer for nishiki"
+2026-12-02T15:35:12.425107Z,nishiki-grammars,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,Bundled permissive long-tail TextMate grammars for nishiki-textmate
+2026-12-02T15:35:31.924094Z,nishiki-langs,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,Compiled language lexers and shared rule engine for nishiki
+2026-12-02T15:35:55.853061Z,laravel-multitenancy,0.1.0,0,0,https://github.com/rivervo/laravel-multitenancy,Unopinionated multitenancy for Laravel Rust: a port of spatie/laravel-multitenancy.
+2026-12-02T15:37:35.94913Z,topolab-ot,0.1.0,0,0,,"Optimal transport in pure Rust: exact transport by network simplex, Sinkhorn and its divergence, 1-D and sliced Wasserstein, unbalanced transport, barycenters, Gromov-Wasserstein, and the bottleneck…"
+2026-12-02T15:38:18.726977Z,ai-balance-kit,0.1.0,0,0,https://github.com/JayMeDotDot/balance-monitor,AI Account Balance Kit
+2026-12-02T15:39:07.633132Z,ordstate-core,0.1.0,0,0,https://github.com/joaquinbejar/ordstate,Pure Rust deterministic order state machine core
+2026-12-02T15:39:21.86638Z,ordstate-ffi,0.1.0,0,0,https://github.com/joaquinbejar/ordstate,Stable C ABI bindings for ordstate-core
+2026-12-02T15:40:50.007919Z,madpie-core,0.0.1,0,0,https://github.com/46ki75/madpie,Task types and SQLite storage for the madpie task manager.
+2026-12-02T15:40:52.308367Z,madpie,0.0.1,0,0,https://github.com/46ki75/madpie,A command-line task manager backed by a local SQLite database.
+2026-12-02T15:41:19.421554Z,cosmos-llm-tool,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,Function-calling layer and preset tools for LLM agents
+2026-12-02T15:42:23.665351Z,softwin,0.1.0,0,0,https://github.com/jupyterj0nes/softwin,"A window drawn without a GPU for egui applications: winit, a CPU rasteriser made for egui's meshes that redraws only what changed, and softbuffer. For remote desktop sessions, servers and VMs, where…"
+2026-12-02T15:43:43.544773Z,nishiki-render,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,Sans-IO HTML and ANSI syntax highlight renderers for nishiki
+2026-12-02T15:44:12.547837Z,musicbrainz-api,0.1.0,0,0,https://github.com/tagwire/musicbrainz-api,"MusicBrainz API client: typed requests, process-wide rate limiting, blocking and async transports"
+2026-12-02T15:50:34.698558Z,nishiki-themes,0.2.0-rc.1,0,0,https://github.com/victor-software-house/nishiki,Pre-baked permissive Shiki themes for nishiki with zero JSON parsing
+2026-12-02T15:51:33.391493Z,cosmos-llm-observe,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Secret and PII redaction, fail-closed tool payload policy, and trace exporters for LLM logs and traces"
+2026-12-02T15:56:31.212142Z,rotui,0.0.1,0,0,https://github.com/Pedgux/rotui,"Really Opinionated TUI: a fast, diffing terminal cell renderer on crossterm"
+2026-12-02T15:57:00.29468Z,rca-diesel-migrations,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,SQLite migrations for RCA's fork of Diesel
+2026-12-02T15:57:00.686618Z,weavon-ast,0.1.0,0,0,https://github.com/weavon/weavon,"The Pandoc document model for Weavon, with Pandoc-compatible JSON"
+2026-12-02T15:57:00.772055Z,rca-event-listener-strategy,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,RCA fork of event-listener-strategy
+2026-12-02T15:57:01.883337Z,rca-async-channel,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,RCA fork of async-channel
+2026-12-02T15:57:03.534199Z,rca-core,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Runtime-neutral core for Rust Composable Architecture
+2026-12-02T15:57:09.96226Z,weavon-data,0.1.0,0,0,https://github.com/weavon/weavon,Pandoc data templates for Weavon
+2026-12-02T15:57:29.845567Z,weavon-highlight,0.1.0,0,0,https://github.com/weavon/weavon,"Syntax highlighting compatible with skylighting, for Weavon writers"
+2026-12-02T15:57:36.263424Z,weavon-layout,0.1.0,0,0,https://github.com/weavon/weavon,Text layout with line wrapping for Weavon writers
+2026-12-02T15:57:41.479346Z,weavon-yaml,0.1.0,0,0,https://github.com/weavon/weavon,"The YAML reader of Weavon, with the values and the error texts of Pandoc"
+2026-12-02T15:57:48.741272Z,youtubetranscript-net,0.1.0,0,0,https://github.com/youtube-transcript/youtubetranscript-rust,"Official Rust SDK for the YouTubeTranscript.net API: get YouTube transcripts with timestamps, manage your library and run batches."
+2026-12-02T16:01:49.006327Z,cosmos-llm-evaluate,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Score LLM programs against labeled devsets, and verify quoted evidence"
+2026-12-02T16:02:03.191901Z,rgb-baid64,0.1.0,0,0,https://github.com/rgb-protocol/rgb-baid64,Easy-to-check URL-safe Base64 encoding for identities
+2026-12-02T16:06:09.752026Z,laravel-workflow-lens,0.2.4,0,0,https://github.com/solutionforest/laravel-workflow-lens,Horizon-style observability and recovery dashboard for Laravel Rust durable workflows
+2026-12-02T16:09:03.123326Z,vpf,0.1.0,0,0,https://github.com/verifiableplanformat/rust-sdk,"Read, check and show plans in the Verifiable Plan Format (VPF)."
+2026-12-02T16:09:04.724831Z,vpf-cli,0.1.0,0,0,https://github.com/verifiableplanformat/rust-sdk,The `vpf` command: check plans in the Verifiable Plan Format and show them in words.
+2026-12-02T16:12:13.055982Z,cosmos-llm-predict,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Signature-driven LLM calls: predict, chain-of-thought, and best-of-N"
+2026-12-02T16:12:33.415404Z,limn-ratatui,0.0.0,0,0,https://github.com/ekesti/limn,"Stream limn syntax highlighting tokens directly into Ratatui Text, Line, and Span values"
+2026-12-02T16:12:41.037536Z,limn-pulldown-cmark,0.0.0,0,0,https://github.com/ekesti/limn,Stream-highlight fenced code blocks in pulldown-cmark Markdown events with limn
+2026-12-02T16:13:55.15563Z,baozi-core,0.1.0,0,0,https://github.com/Latias94/baozi,Owned 3D scene types and structural validation for Baozi
+2026-12-02T16:14:00.874009Z,baozi-eval-derive,0.1.0,0,0,https://github.com/Latias94/baozi,Derive tight vertex layouts for Baozi's mesh packer
+2026-12-02T16:14:07.806973Z,baozi-eval,0.1.0,0,0,https://github.com/Latias94/baozi,"Animation, deformation and vertex packing for Baozi scenes"
+2026-12-02T16:14:57.799817Z,baozi-binary-derive,0.1.0,0,0,https://github.com/Latias94/baozi,Derive bounded binary record readers for Baozi format plugins
+2026-12-02T16:16:04.650707Z,baozi-import,0.1.0,0,0,https://github.com/Latias94/baozi,"Format plugins, asset IO, and import orchestration for Baozi"
+2026-12-02T16:17:06.903358Z,confsequence-core,0.1.1,0,0,https://github.com/Ian684/Confsequence,"Core library of Confsequence: a typed configuration IR, version-pinned Compose, dotenv, Dockerfile and Python/Pydantic readers, provenance, rules and finite-domain witnesses."
+2026-12-02T16:17:10.495563Z,confsequence,0.1.1,0,0,https://github.com/Ian684/Confsequence,"Trace configuration values to their sources across Docker Compose, dotenv, Dockerfile and Python/Pydantic, compare effective changes across Git revisions, and verify counterexamples and repairs offli…"
+2026-12-02T16:20:33.439516Z,your-turn,0.4.0,0,0,https://github.com/iprodev/YourTURN,"YourTURN: a standalone, zero-setup WebRTC TURN/STUN server with a one-click desktop GUI and a CLI."
+2026-12-02T16:20:40.729016Z,cosmos-llm-coding-tools,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Coding-agent tools for LLM agents: disk filesystem, edit, file tracking, search, shell"
+2026-12-02T16:21:56.622943Z,lac-core,1.2.0,0,0,https://github.com/gunterkoenigsmann/losslessaudiocut,"Core data model of losslessaudiocut: time base, packets, edit lists, cut planning."
+2026-12-02T16:21:59.666227Z,lac-container,1.2.0,0,0,https://github.com/gunterkoenigsmann/losslessaudiocut,Demuxers and muxers of losslessaudiocut: lossless packet-level cutting per container format.
