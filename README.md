@@ -8,81 +8,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 01:19 UTC
+## Latest list — 2026-12-02 02:19 UTC
 
-New crates published between 2026-12-02 00:19 UTC and 2026-12-02 01:19 UTC.
+New crates published between 2026-12-02 01:19 UTC and 2026-12-02 02:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-02T01-19-06-938053Z.csv)
+[Full CSV](data/new-crates-2026-12-02T02-19-11-06331Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-02 00:21:26 | [axion-macros](https://crates.io/crates/axion-macros) | 0.0.5 | 1 | Procedural macros for Axion (#[axion_authorizer], #[axion_context], #[derive(Ax… |
-| 2026-12-02 00:21:28 | [axion-postgres](https://crates.io/crates/axion-postgres) | 0.0.5 | 0 | PostgreSQL driver plugin for Axion |
-| 2026-12-02 00:21:28 | [axion-server](https://crates.io/crates/axion-server) | 0.0.5 | 0 | Driver-agnostic Axum HTTP runtime, matchit router, and OpenAPI/Scalar/Swagger/R… |
-| 2026-12-02 00:21:29 | [axion-sqlite](https://crates.io/crates/axion-sqlite) | 0.0.5 | 0 | SQLite driver plugin for Axion |
-| 2026-12-02 00:21:29 | [axion-surrealql](https://crates.io/crates/axion-surrealql) | 0.0.5 | 0 | SurrealDB 4.0.1 (SurrealQL) driver plugin for Axion |
-| 2026-12-02 00:24:32 | [cdk-rsx-candid](https://crates.io/crates/cdk-rsx-candid) | 0.10.38 | 0 | Candid is an interface description language (IDL) for interacting with canister… |
-| 2026-12-02 00:26:07 | [axion-turso](https://crates.io/crates/axion-turso) | 0.0.5 | 0 | Turso Database (v0.7.2) driver plugin for Axion |
-| 2026-12-02 00:27:24 | [sashiko-notes-pack](https://crates.io/crates/sashiko-notes-pack) | 0.1.0 | 0 | Build-time packer and runtime unpacker for bundled Sashiko code-notes crates |
-| 2026-12-02 00:27:33 | [sashiko-linux-notes-6-18](https://crates.io/crates/sashiko-linux-notes-6-18) | 0.1.0 | 0 | Bundled Linux 6.18 code notes for Sashiko |
-| 2026-12-02 00:27:42 | [sashiko-linux-notes-7-3](https://crates.io/crates/sashiko-linux-notes-7-3) | 0.1.0 | 0 | Bundled Linux 7.3 code notes for Sashiko |
-| 2026-12-02 00:31:43 | [usagi-object](https://crates.io/crates/usagi-object) | 0.6.0 | 0 | Unreal Engine 2 objects' properties and values: class layouts, default properti… |
-| 2026-12-02 00:33:06 | [united-kingdom-national-insurance-number](https://crates.io/crates/united-kingdom-national-insurance-number) | 0.1.0 | 0 | Validate the National Insurance Number (NINO) of United Kingdom: format, embedd… |
-| 2026-12-02 00:34:37 | [cdk-rsx-collections](https://crates.io/crates/cdk-rsx-collections) | 0.1.0 | 0 | Owner-scoped persistent collections for Nyxus and Hylix |
-| 2026-12-02 00:36:11 | [opm_model](https://crates.io/crates/opm_model) | 0.2.1 | 0 | OPM (ISO 19450) metamodel, the juiz_opm XML interchange format and the core wel… |
-| 2026-12-02 00:36:13 | [opm_opl](https://crates.io/crates/opm_opl) | 0.2.1 | 0 | juiz-OPL (the English Object-Process Language of juiz_opm): parse, check, write… |
-| 2026-12-02 00:36:15 | [opm_graph](https://crates.io/crates/opm_graph) | 0.2.1 | 0 | Draw OPM (ISO 19450) models of juiz_opm as diagrams: Graphviz DOT, and SVG thro… |
-| 2026-12-02 00:36:17 | [juiz_opm](https://crates.io/crates/juiz_opm) | 0.2.1 | 0 | Convert juiz system confs and running Systems to and from juiz-OPL / the juiz_o… |
-| 2026-12-02 00:43:55 | [nsh-gpu](https://crates.io/crates/nsh-gpu) | 0.8.0 | 0 | GPU views: the renderers an app writes with wgpu to draw a view's box every fra… |
-| 2026-12-02 00:44:17 | [flm-common](https://crates.io/crates/flm-common) | 0.2.0 | 0 | Core types, configuration, and data structures for ferrisLM |
-| 2026-12-02 00:44:42 | [cdk-rsx-engine-minima](https://crates.io/crates/cdk-rsx-engine-minima) | 0.1.0 | 0 | Fixed-width stable block storage for cdk-rsx |
-| 2026-12-02 00:45:05 | [flm-vcs](https://crates.io/crates/flm-vcs) | 0.2.0 | 0 | In-process Jujutsu (jj-lib architecture) workspace VCS engine, TurnVcsGuard sna… |
-| 2026-12-02 00:45:34 | [laravel-phone-rust](https://crates.io/crates/laravel-phone-rust) | 0.1.0 | 0 | Phone number validation, formatting and database columns for Laravel for Rust |
-| 2026-12-02 00:45:41 | [laravel-two-factor-rust](https://crates.io/crates/laravel-two-factor-rust) | 0.1.0 | 0 | Two-factor authentication with one-time codes from an authenticator app, for La… |
-| 2026-12-02 00:45:53 | [flm-safetensors](https://crates.io/crates/flm-safetensors) | 0.2.0 | 0 | Hardened safetensors parsing and zero-copy mmap tensor access for ferrisLM |
-| 2026-12-02 00:46:49 | [flm-tokenizer](https://crates.io/crates/flm-tokenizer) | 0.2.0 | 0 | BPE Tokenizer and chat template rendering for ferrisLM |
-| 2026-12-02 00:47:33 | [graph-device](https://crates.io/crates/graph-device) | 0.2.0 | 0 | GPU-free coprocessor seam abstractions, prepared graphs, tickets, and oracle ti… |
-| 2026-12-02 00:47:59 | [channel-masque](https://crates.io/crates/channel-masque) | 0.10.2 | 0 | MASQUE CONNECT-UDP over HTTP/3: relay legs for ISEKAI P2P Connect, and the UDP-… |
-| 2026-12-02 00:48:46 | [flm-get](https://crates.io/crates/flm-get) | 0.2.0 | 0 | Model repository downloader and acquisition client for Hugging Face and compati… |
-| 2026-12-02 00:50:53 | [laravel-telegram-channel](https://crates.io/crates/laravel-telegram-channel) | 0.0.0 | 0 | Community notification channel for Laravel for Rust: Telegram. Work in progress. |
-| 2026-12-02 00:50:56 | [laravel-discord-channel](https://crates.io/crates/laravel-discord-channel) | 0.0.0 | 0 | Community notification channel for Laravel for Rust: Discord. Work in progress. |
-| 2026-12-02 00:50:59 | [laravel-fcm-channel](https://crates.io/crates/laravel-fcm-channel) | 0.0.0 | 0 | Community notification channel for Laravel for Rust: Firebase Cloud Messaging.… |
-| 2026-12-02 00:51:03 | [laravel-webpush-channel](https://crates.io/crates/laravel-webpush-channel) | 0.0.0 | 0 | Community notification channel for Laravel for Rust: Web Push. Work in progress. |
-| 2026-12-02 00:52:59 | [jingzhe-http](https://crates.io/crates/jingzhe-http) | 0.1.0 | 0 | 惊蛰的异步 HTTP 传输层，支持 reqwest 和 ureq 后端 |
-| 2026-12-02 00:52:59 | [jingzhe-macros](https://crates.io/crates/jingzhe-macros) | 0.1.0 | 0 | 惊蛰 Telegram Bot API 库的过程宏 |
-| 2026-12-02 00:53:01 | [jingzhe](https://crates.io/crates/jingzhe) | 0.1.0 | 0 | 惊蛰：声明式、异步、类型安全的 Rust Telegram Bot API 库 |
-| 2026-12-02 00:53:22 | [quickjs-capi](https://crates.io/crates/quickjs-capi) | 0.12.0 | 0 | C ABI compatibility layer: the QuickJS C API on top of the pure-Rust engine |
-| 2026-12-02 00:53:41 | [ubl-invoice](https://crates.io/crates/ubl-invoice) | 0.1.0 | 0 | Create, read and validate UBL 2.1 documents such as Peppol BIS invoices and cre… |
-| 2026-12-02 00:53:43 | [laravel-two-factor](https://crates.io/crates/laravel-two-factor) | 0.0.0 | 0 | Community two-factor authentication (TOTP and recovery codes) for Laravel for R… |
-| 2026-12-02 00:54:04 | [rs-embedding-inference](https://crates.io/crates/rs-embedding-inference) | 0.1.0 | 0 | Pure-Rust sentence embedding inference engine for all-MiniLM-L6-v2, with an opt… |
-| 2026-12-02 00:54:48 | [cdk-rsx-memory-abi](https://crates.io/crates/cdk-rsx-memory-abi) | 0.1.0 | 0 | Retained-memory layout contracts for CDK RSX |
-| 2026-12-02 00:55:10 | [uruguay-cedula-de-identidad](https://crates.io/crates/uruguay-cedula-de-identidad) | 0.1.0 | 0 | Validate the Identity Card Number of Uruguay: format, embedded date and check d… |
-| 2026-12-02 00:55:41 | [flm-quant](https://crates.io/crates/flm-quant) | 0.2.0 | 0 | 4-bit affine quantization, CPU dequantization, and quantized matmul for ferrisLM |
-| 2026-12-02 00:58:03 | [bevy_exto_assets](https://crates.io/crates/bevy_exto_assets) | 0.1.2 | 0 | Pure-Rust Bevy plugin that packs assets into deterministic compressed and encry… |
-| 2026-12-02 00:58:17 | [sapphire-framework-net](https://crates.io/crates/sapphire-framework-net) | 0.29.2 | 0 | Peer layer of sapphire-framework: iroh transport, pairing, Hello and the primar… |
-| 2026-12-02 01:00:58 | [laravel-passkeys](https://crates.io/crates/laravel-passkeys) | 0.0.0 | 0 | Community passkey (WebAuthn) login for Laravel for Rust. Work in progress. |
-| 2026-12-02 01:04:06 | [laravel-rust-tenancy](https://crates.io/crates/laravel-rust-tenancy) | 0.1.0-beta.1 | 0 | An unofficial multi-tenancy package for Laravel Rust: a PostgreSQL database per… |
-| 2026-12-02 01:04:54 | [cdk-rsx-timers](https://crates.io/crates/cdk-rsx-timers) | 0.1.0 | 0 | Async timers for CDK RSX canisters |
-| 2026-12-02 01:06:13 | [viet-nam-can-cuoc-cong-dan](https://crates.io/crates/viet-nam-can-cuoc-cong-dan) | 0.1.0 | 0 | Validate the Citizen Identification Number (CCCD) of Viet Nam: format, embedded… |
-| 2026-12-02 01:06:25 | [stackr-core](https://crates.io/crates/stackr-core) | 0.4.2 | 0 | Core library for stackr, a declarative user-level tool manager |
-| 2026-12-02 01:06:46 | [stackr-cli](https://crates.io/crates/stackr-cli) | 0.4.2 | 0 | Declarative user-level tool manager |
-| 2026-12-02 01:07:57 | [ikigai-knowledge](https://crates.io/crates/ikigai-knowledge) | 0.1.2 | 0 | Grounded, cited answers over an organization's documents, as ikigai resources:… |
-| 2026-12-02 01:08:48 | [stackr-gui](https://crates.io/crates/stackr-gui) | 0.4.2 | 0 | stackr desktop window. Runs the stackr CLI. |
-| 2026-12-02 01:09:45 | [flm-agent](https://crates.io/crates/flm-agent) | 0.2.0 | 0 | Agent runtime, tool registry, security policy, and task execution for ferrisLM |
-| 2026-12-02 01:11:11 | [laravel-api-tokens](https://crates.io/crates/laravel-api-tokens) | 0.0.0 | 0 | Community API token authentication (hashed, scoped, expiring tokens) for Larave… |
-| 2026-12-02 01:13:54 | [laramod](https://crates.io/crates/laramod) | 0.0.1 | 0 | Laramod: modular Laravel without the magic. Placeholder reserving the name for… |
-| 2026-12-02 01:14:23 | [neco-atproto-core](https://crates.io/crates/neco-atproto-core) | 0.1.0 | 0 | core identifier and protocol primitives for at protocol |
-| 2026-12-02 01:14:49 | [neco-atproto-xrpc](https://crates.io/crates/neco-atproto-xrpc) | 0.1.0 | 0 | minimal xrpc transport and auth boundary for at protocol |
-| 2026-12-02 01:14:56 | [neco-atproto-identity](https://crates.io/crates/neco-atproto-identity) | 0.1.0 | 0 | offline fixture-based identity primitives for at protocol |
-| 2026-12-02 01:14:59 | [cdk-rsx](https://crates.io/crates/cdk-rsx) | 0.1.0 | 0 | Rust SDK for Internet Computer canisters |
-| 2026-12-02 01:15:06 | [neco-atproto-repo](https://crates.io/crates/neco-atproto-repo) | 0.1.0 | 0 | repository primitives for at protocol |
-| 2026-12-02 01:15:16 | [neco-atproto-sync](https://crates.io/crates/neco-atproto-sync) | 0.1.0 | 0 | sync and subscription helpers for at protocol |
-| 2026-12-02 01:15:36 | [trimtest-core](https://crates.io/crates/trimtest-core) | 0.1.1 | 0 | Selection engine for trimtest: fingerprints, change detection, the dependency m… |
-| 2026-12-02 01:15:36 | [trimtest-graph](https://crates.io/crates/trimtest-graph) | 0.1.1 | 0 | Import-graph and function-unit extraction for trimtest (tree-sitter). |
-| 2026-12-02 01:15:37 | [trimtest-adapters](https://crates.io/crates/trimtest-adapters) | 0.1.1 | 0 | Per-language adapters for trimtest: project detection, import graphs, runners a… |
-| 2026-12-02 01:15:39 | [trimtest](https://crates.io/crates/trimtest) | 0.1.1 | 0 | Run only the tests a change can reach, across languages. |
-| 2026-12-02 01:16:52 | [flm-ops](https://crates.io/crates/flm-ops) | 0.2.0 | 0 | GPU tensors, compute kernels, WGSL shaders, and CPU reference implementations f… |
-| 2026-12-02 01:17:17 | [yisrael-teudat-zehut](https://crates.io/crates/yisrael-teudat-zehut) | 0.1.0 | 0 | Validate the Israeli Identity Number of Israel: format, embedded date and check… |
+| 2026-12-02 01:19:46 | [masque-connect-udp](https://crates.io/crates/masque-connect-udp) | 0.1.0 | 0 | HTTP/3 MASQUE CONNECT-UDP client and proxy |
+| 2026-12-02 01:22:57 | [leylinedb](https://crates.io/crates/leylinedb) | 0.0.1-alpha.0 | 0 | Rust SDK for the Leyline serverless graph database API. |
+| 2026-12-02 01:23:52 | [laminapdf-sign](https://crates.io/crates/laminapdf-sign) | 0.8.0 | 0 | Sign PDFs in Rust: PAdES B-B signatures built in two phases, so the private key… |
+| 2026-12-02 01:25:03 | [cdk-rsx-collections-minima](https://crates.io/crates/cdk-rsx-collections-minima) | 0.1.0 | 0 | Fixed-width persistent collections for the Minima storage engine |
+| 2026-12-02 01:26:01 | [flm-stream](https://crates.io/crates/flm-stream) | 0.2.0 | 0 | Streaming expert weights from disk on demand, LRU residency manager, and asynch… |
+| 2026-12-02 01:27:13 | [laravel-rust-typescript-bridge-macros](https://crates.io/crates/laravel-rust-typescript-bridge-macros) | 0.0.1 | 0 | Procedural macros for laravel-rust-typescript-bridge. Depend on `laravel-rust-t… |
+| 2026-12-02 01:27:42 | [sapphire-framework-embed](https://crates.io/crates/sapphire-framework-embed) | 0.29.2 | 0 | Embedding component of the sapphire framework: a local Qwen3-VL-Embedding model… |
+| 2026-12-02 01:28:20 | [zhongguo-jumin-shenfenzheng-haoma](https://crates.io/crates/zhongguo-jumin-shenfenzheng-haoma) | 0.1.0 | 0 | Validate the Resident Identity Card Number of China: format, embedded date and… |
+| 2026-12-02 01:29:45 | [patina_pcd](https://crates.io/crates/patina_pcd) | 24.6.1 | 0 | PCD (Platform Configuration Database) service support for components. |
+| 2026-12-02 01:35:08 | [cdk-rsx-graph-nyxus](https://crates.io/crates/cdk-rsx-graph-nyxus) | 0.1.0 | 0 | Exact directed graphs over the native Nyxus persistent heap |
+| 2026-12-02 01:35:33 | [taxudromeio](https://crates.io/crates/taxudromeio) | 0.1.0 | 0 | A Keychain-backed, folder-scoped IMAP CLI and MCP server for mail triage |
+| 2026-12-02 01:36:03 | [esp32c3-nrf24](https://crates.io/crates/esp32c3-nrf24) | 0.2.0 | 0 | nRF24L01+-compatible frames on the ESP32-C3's own Bluetooth radio: no nRF24 mod… |
+| 2026-12-02 01:37:52 | [hunkdiff](https://crates.io/crates/hunkdiff) | 0.1.1 | 0 | Zero-dependency line diff with unified hunks, deterministic tie-breaking and di… |
+| 2026-12-02 01:37:59 | [sifr-md](https://crates.io/crates/sifr-md) | 0.0.0 | 0 | Zero-dependency Markdown to ANSI terminal renderer with headings, lists, code f… |
+| 2026-12-02 01:38:07 | [sifr-query](https://crates.io/crates/sifr-query) | 0.0.0 | 0 | Zero-dependency streaming CSV query engine with filter, select, group-by and to… |
+| 2026-12-02 01:39:38 | [flm-agy-bridge](https://crates.io/crates/flm-agy-bridge) | 0.2.0 | 0 | agy-bridge Runtime backend powered by the standalone flm-agent execution loop |
+| 2026-12-02 01:40:33 | [tailcove](https://crates.io/crates/tailcove) | 0.1.0 | 0 | Send your Rust app's logs to Tailcove: a tracing layer that batches lines and s… |
+| 2026-12-02 01:44:10 | [jsonschemars](https://crates.io/crates/jsonschemars) | 0.1.0 | 0 | Command-line tool for json-schema-rs: validate JSON and YAML against a JSON Sch… |
+| 2026-12-02 01:44:25 | [turbo-laravel-rust](https://crates.io/crates/turbo-laravel-rust) | 0.1.1 | 0 | Hotwire Turbo for Laravel for Rust: Turbo Streams, Frames, Drive helpers, and R… |
+| 2026-12-02 01:45:13 | [cdk-rsx-management-types](https://crates.io/crates/cdk-rsx-management-types) | 0.11.0 | 0 | Types for calling the IC management canister |
+| 2026-12-02 01:47:13 | [flm-model](https://crates.io/crates/flm-model) | 0.2.0 | 0 | Model graph, weight maps, MLA, KDA, MoE, and LoRA modules for ferrisLM |
+| 2026-12-02 01:48:19 | [crucible-wire](https://crates.io/crates/crucible-wire) | 0.10.0 | 0 | What a crucible server and client share about the wire: operation descriptions,… |
+| 2026-12-02 01:48:33 | [crucible-client-runtime-rust](https://crates.io/crates/crucible-client-runtime-rust) | 0.10.0 | 0 | The runtime generated Rust clients use: transport, retries, idempotency tokens,… |
+| 2026-12-02 01:49:25 | [crucible-cli-runtime](https://crates.io/crates/crucible-cli-runtime) | 0.10.0 | 0 | Shared command-line behavior for generated Crucible service clients |
+| 2026-12-02 01:49:27 | [crucible-explorer-assets](https://crates.io/crates/crucible-explorer-assets) | 0.10.0 | 0 | Shared static renderer assets for Crucible API references and the local explorer |
+| 2026-12-02 01:49:38 | [crucible-ir](https://crates.io/crates/crucible-ir) | 0.10.0 | 0 | The Crucible IR, release snapshots and the helpers every generator shares. |
+| 2026-12-02 01:54:15 | [crucible-revision](https://crates.io/crates/crucible-revision) | 0.10.0 | 0 | The verified Crucible Git revision the generators were built from |
+| 2026-12-02 01:55:18 | [cdk-rsx-store](https://crates.io/crates/cdk-rsx-store) | 0.1.0 | 0 | Scoped persistent memory owners for CDK RSX |
+| 2026-12-02 01:57:22 | [flm-engine](https://crates.io/crates/flm-engine) | 0.2.0 | 0 | Inference engine orchestration, session state, prefill and decode loops, and sa… |
+| 2026-12-02 01:57:28 | [neco-atproto-datum](https://crates.io/crates/neco-atproto-datum) | 0.1.0 | 0 | secondary index engine for at protocol records |
+| 2026-12-02 01:58:39 | [neco-atproto](https://crates.io/crates/neco-atproto) | 0.1.0 | 0 | Lexicon-derived AT Protocol SDK types, credentials, and typed operations |
+| 2026-12-02 01:58:47 | [neco-atproto-server-core](https://crates.io/crates/neco-atproto-server-core) | 0.1.0 | 0 | xrpc server framework for at protocol |
+| 2026-12-02 01:59:15 | [neco-atproto-pds](https://crates.io/crates/neco-atproto-pds) | 0.1.0 | 0 | AT Protocol Personal Data Server (PDS) |
+| 2026-12-02 02:00:02 | [mhome-crypto](https://crates.io/crates/mhome-crypto) | 0.2.0 | 0 | Bounded MeowLink ES256 encodings and key identifiers |
+| 2026-12-02 02:03:20 | [unstrip-stdlib](https://crates.io/crates/unstrip-stdlib) | 2.2.0 | 0 | Go standard library function signatures per Go release, for unstrip. Derived fr… |
+| 2026-12-02 02:03:24 | [mink-rim](https://crates.io/crates/mink-rim) | 0.1.0 | 0 | Optional declarative microkernel rim (Scope, SeatRegistry, RimProfile) for mink |
+| 2026-12-02 02:03:31 | [mink-goal](https://crates.io/crates/mink-goal) | 0.1.0 | 0 | Goal lifecycle, independent review, and verification extension for mink |
+| 2026-12-02 02:04:16 | [crucible-codegen-common](https://crates.io/crates/crucible-codegen-common) | 0.10.0 | 0 | Shared lowered wire descriptions and documentation support for Crucible client… |
+| 2026-12-02 02:04:24 | [neco-atproto-relay](https://crates.io/crates/neco-atproto-relay) | 0.1.0 | 0 | big graph service relay for at protocol |
+| 2026-12-02 02:05:23 | [cdk-rsx-ashroot](https://crates.io/crates/cdk-rsx-ashroot) | 0.1.0 | 0 | Optional typed tables, maintained indexes and relationships for cdk-rsx |
+| 2026-12-02 02:09:03 | [mink-mcp](https://crates.io/crates/mink-mcp) | 0.1.0 | 0 | MCP (Model Context Protocol) client integration for mink |
+| 2026-12-02 02:10:44 | [flm-train](https://crates.io/crates/flm-train) | 0.2.0 | 0 | Autograd Tape, closed Op enum, SavedTensors (TrainingRetainedArena), recompute… |
+| 2026-12-02 02:10:49 | [citoapi](https://crates.io/crates/citoapi) | 0.1.0 | 0 | Official Rust SDK for the Cito Sports and Esports API: Tennis (ATP/WTA/ITF + El… |
+| 2026-12-02 02:12:06 | [laravel-schemaless-attributes](https://crates.io/crates/laravel-schemaless-attributes) | 0.1.0 | 0 | A Rust port of spatie/laravel-schemaless-attributes: a JSON column you read and… |
+| 2026-12-02 02:14:24 | [neco-atproto-server](https://crates.io/crates/neco-atproto-server) | 0.1.0 | 0 | at protocol server layer umbrella crate |
+| 2026-12-02 02:15:28 | [cdk-rsx-management](https://crates.io/crates/cdk-rsx-management) | 0.1.0 | 0 | CDK RSX calls to the Internet Computer management canister |
+| 2026-12-02 02:16:58 | [wesley-parley-vous](https://crates.io/crates/wesley-parley-vous) | 0.1.0-alpha.1 | 0 | Wesley target for Parley-vous: interprets Parley-vous's @parley_vous_* directiv… |
+| 2026-12-02 02:17:06 | [flm-runtime](https://crates.io/crates/flm-runtime) | 0.2.0 | 0 | Multi-session scheduling, dedicated GPU worker thread, and LocalBackend for fer… |
+| 2026-12-02 02:17:15 | [surrender](https://crates.io/crates/surrender) | 0.1.0 | 0 | Custodian's realization and release command: surrender desired state to an evid… |
+| 2026-12-02 02:18:09 | [crucible-codegen-infra](https://crates.io/crates/crucible-codegen-infra) | 0.10.0 | 0 | Validated provisioning bindings shared by infrastructure emitters |
 
 ## Data source
 

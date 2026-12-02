@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T01:19:46.350155Z,masque-connect-udp,0.1.0,0,0,https://github.com/3rg0n/masque,HTTP/3 MASQUE CONNECT-UDP client and proxy
+2026-12-02T01:22:57.432917Z,leylinedb,0.0.1-alpha.0,0,0,,Rust SDK for the Leyline serverless graph database API.
+2026-12-02T01:23:52.396657Z,laminapdf-sign,0.8.0,0,0,https://github.com/laudebugs/laminapdf,"Sign PDFs in Rust: PAdES B-B signatures built in two phases, so the private key never enters the library."
+2026-12-02T01:25:03.917723Z,cdk-rsx-collections-minima,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Fixed-width persistent collections for the Minima storage engine
+2026-12-02T01:26:01.434164Z,flm-stream,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Streaming expert weights from disk on demand, LRU residency manager, and asynchronous prefetching for ferrisLM"
+2026-12-02T01:27:13.580281Z,laravel-rust-typescript-bridge-macros,0.0.1,0,0,https://github.com/n7olkachev/laravel-rust-typescript-bridge,Procedural macros for laravel-rust-typescript-bridge. Depend on `laravel-rust-typescript-bridge` instead.
+2026-12-02T01:27:42.534895Z,sapphire-framework-embed,0.29.2,0,0,https://github.com/sapphire-turtle/sapphire-framework,Embedding component of the sapphire framework: a local Qwen3-VL-Embedding model (texts and images) or an OpenAI-compatible endpoint
+2026-12-02T01:28:20.386326Z,zhongguo-jumin-shenfenzheng-haoma,0.1.0,0,0,https://github.com/publicprojects-io/zhongguo-jumin-shenfenzheng-haoma-with-rust,"Validate the Resident Identity Card Number of China: format, embedded date and check digit where published."
+2026-12-02T01:29:45.03086Z,patina_pcd,24.6.1,0,0,https://github.com/OpenDevicePartnership/patina,PCD (Platform Configuration Database) service support for components.
+2026-12-02T01:35:08.762782Z,cdk-rsx-graph-nyxus,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Exact directed graphs over the native Nyxus persistent heap
+2026-12-02T01:35:33.837623Z,taxudromeio,0.1.0,0,0,https://github.com/nikomatsakis/taxudromeio,"A Keychain-backed, folder-scoped IMAP CLI and MCP server for mail triage"
+2026-12-02T01:36:03.048494Z,esp32c3-nrf24,0.2.0,0,0,https://github.com/synthe-se/esp32c3-nrf24,"nRF24L01+-compatible frames on the ESP32-C3's own Bluetooth radio: no nRF24 module, no wiring."
+2026-12-02T01:37:52.907726Z,hunkdiff,0.1.1,0,0,https://github.com/Sifr-Dev/hunkdiff,"Zero-dependency line diff with unified hunks, deterministic tie-breaking and diff -u exit codes"
+2026-12-02T01:37:59.32307Z,sifr-md,0.0.0,0,0,https://github.com/Sifr-Dev/glyphmd,"Zero-dependency Markdown to ANSI terminal renderer with headings, lists, code fences and inline styles"
+2026-12-02T01:38:07.178494Z,sifr-query,0.0.0,0,0,https://github.com/Sifr-Dev/rowscan,"Zero-dependency streaming CSV query engine with filter, select, group-by and top-N"
+2026-12-02T01:39:38.557723Z,flm-agy-bridge,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,agy-bridge Runtime backend powered by the standalone flm-agent execution loop
+2026-12-02T01:40:33.500901Z,tailcove,0.1.0,0,0,https://github.com/tailcove/rust,"Send your Rust app's logs to Tailcove: a tracing layer that batches lines and ships them in the background, with a service provider for Laravel Rust."
+2026-12-02T01:44:10.5039Z,jsonschemars,0.1.0,0,0,https://github.com/goddtriffin/json-schema-rs,"Command-line tool for json-schema-rs: validate JSON and YAML against a JSON Schema, generate Rust types from a schema, and bundle, dereference or canonicalize schemas."
+2026-12-02T01:44:25.309394Z,turbo-laravel-rust,0.1.1,0,0,https://github.com/gianargamosa/turbo-laravel-rust,"Hotwire Turbo for Laravel for Rust: Turbo Streams, Frames, Drive helpers, and Reverb broadcasting"
+2026-12-02T01:45:13.572374Z,cdk-rsx-management-types,0.11.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Types for calling the IC management canister
+2026-12-02T01:47:13.462225Z,flm-model,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Model graph, weight maps, MLA, KDA, MoE, and LoRA modules for ferrisLM"
+2026-12-02T01:48:19.591394Z,crucible-wire,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,"What a crucible server and client share about the wire: operation descriptions, the error model, validation, timestamps and the JSON readers and writers"
+2026-12-02T01:48:33.146518Z,crucible-client-runtime-rust,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,"The runtime generated Rust clients use: transport, retries, idempotency tokens, error decoding, pagination"
+2026-12-02T01:49:25.744204Z,crucible-cli-runtime,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Shared command-line behavior for generated Crucible service clients
+2026-12-02T01:49:27.837443Z,crucible-explorer-assets,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Shared static renderer assets for Crucible API references and the local explorer
+2026-12-02T01:49:38.045422Z,crucible-ir,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,"The Crucible IR, release snapshots and the helpers every generator shares."
+2026-12-02T01:54:15.301124Z,crucible-revision,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,The verified Crucible Git revision the generators were built from
+2026-12-02T01:55:18.457391Z,cdk-rsx-store,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Scoped persistent memory owners for CDK RSX
+2026-12-02T01:57:22.385831Z,flm-engine,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Inference engine orchestration, session state, prefill and decode loops, and sampling for ferrisLM"
+2026-12-02T01:57:28.392485Z,neco-atproto-datum,0.1.0,0,0,https://github.com/barineco/neco-atproto,secondary index engine for at protocol records
+2026-12-02T01:58:39.904371Z,neco-atproto,0.1.0,0,0,https://github.com/barineco/neco-atproto,"Lexicon-derived AT Protocol SDK types, credentials, and typed operations"
+2026-12-02T01:58:47.513691Z,neco-atproto-server-core,0.1.0,0,0,https://github.com/barineco/neco-atproto,xrpc server framework for at protocol
+2026-12-02T01:59:15.304757Z,neco-atproto-pds,0.1.0,0,0,https://github.com/barineco/neco-atproto,AT Protocol Personal Data Server (PDS)
+2026-12-02T02:00:02.725622Z,mhome-crypto,0.2.0,0,0,https://github.com/mhome-ai/foundation,Bounded MeowLink ES256 encodings and key identifiers
+2026-12-02T02:03:20.348541Z,unstrip-stdlib,2.2.0,0,0,https://github.com/riven-labs/unstrip,"Go standard library function signatures per Go release, for unstrip. Derived from Ghidra's Go API snapshots."
+2026-12-02T02:03:24.521957Z,mink-rim,0.1.0,0,0,https://github.com/fierceX/mink,"Optional declarative microkernel rim (Scope, SeatRegistry, RimProfile) for mink"
+2026-12-02T02:03:31.803338Z,mink-goal,0.1.0,0,0,https://github.com/fierceX/mink,"Goal lifecycle, independent review, and verification extension for mink"
+2026-12-02T02:04:16.765952Z,crucible-codegen-common,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Shared lowered wire descriptions and documentation support for Crucible client generators
+2026-12-02T02:04:24.045128Z,neco-atproto-relay,0.1.0,0,0,https://github.com/barineco/neco-atproto,big graph service relay for at protocol
+2026-12-02T02:05:23.877001Z,cdk-rsx-ashroot,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,"Optional typed tables, maintained indexes and relationships for cdk-rsx"
+2026-12-02T02:09:03.256805Z,mink-mcp,0.1.0,0,0,https://github.com/fierceX/mink,MCP (Model Context Protocol) client integration for mink
+2026-12-02T02:10:44.403984Z,flm-train,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Autograd Tape, closed Op enum, SavedTensors (TrainingRetainedArena), recompute segments, and QLoRA/CPU reference trainer for ferrisLM"
+2026-12-02T02:10:49.255697Z,citoapi,0.1.0,0,0,https://github.com/Cito-GG/cito-rs,"Official Rust SDK for the Cito Sports and Esports API: Tennis (ATP/WTA/ITF + Elo + Odds), UFC/MMA/BKFC, Valorant VCT, CS2 (Matches, Vetoes, VRS, Skins), League of Legends, Dota 2, and Polymarket/Kals…"
+2026-12-02T02:12:06.025671Z,laravel-schemaless-attributes,0.1.0,0,0,https://github.com/reynotech/laravel-schemaless-attributes-rust,"A Rust port of spatie/laravel-schemaless-attributes: a JSON column you read and write with dot paths, faithful to the PHP arrays Laravel stores"
+2026-12-02T02:14:24.769304Z,neco-atproto-server,0.1.0,0,0,https://github.com/barineco/neco-atproto,at protocol server layer umbrella crate
+2026-12-02T02:15:28.743928Z,cdk-rsx-management,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,CDK RSX calls to the Internet Computer management canister
+2026-12-02T02:16:58.481814Z,wesley-parley-vous,0.1.0-alpha.1,0,0,https://github.com/flyingrobots/wesley-parley-vous,Wesley target for Parley-vous: interprets Parley-vous's @parley_vous_* directives and renders Parley-vous's message schemas and bindings
+2026-12-02T02:17:06.200105Z,flm-runtime,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Multi-session scheduling, dedicated GPU worker thread, and LocalBackend for ferrisLM"
+2026-12-02T02:17:15.22158Z,surrender,0.1.0,0,0,,Custodian's realization and release command: surrender desired state to an evidence-driven realization workflow. Preview release; no realization is executed yet.
+2026-12-02T02:18:09.915986Z,crucible-codegen-infra,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Validated provisioning bindings shared by infrastructure emitters
