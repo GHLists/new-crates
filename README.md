@@ -8,60 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 18:19 UTC
+## Latest list — 2026-12-02 19:20 UTC
 
-New crates published between 2026-12-02 17:21 UTC and 2026-12-02 18:19 UTC.
+New crates published between 2026-12-02 18:19 UTC and 2026-12-02 19:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-02T18-19-54-282257Z.csv)
+[Full CSV](data/new-crates-2026-12-02T19-20-42-413683Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-02 17:21:50 | [sagui-d2d](https://crates.io/crates/sagui-d2d) | 0.1.1 | 0 | Native Win32 Direct2D + DirectWrite GPU renderer backend for sagui |
-| 2026-12-02 17:23:12 | [okazaki-bam](https://crates.io/crates/okazaki-bam) | 0.1.0 | 0 | Parallel BAM reader and writer, record builder and editor, and BAI and CSI inde… |
-| 2026-12-02 17:23:37 | [rumenx-sitemap](https://crates.io/crates/rumenx-sitemap) | 0.1.0-beta.1 | 0 | Framework-agnostic XML, text, HTML, and Google News sitemap generator |
-| 2026-12-02 17:24:28 | [baozi-format-collada](https://crates.io/crates/baozi-format-collada) | 0.1.0 | 0 | COLLADA 1.4 and 1.5 importer for Baozi |
-| 2026-12-02 17:26:23 | [sagui-wgpu](https://crates.io/crates/sagui-wgpu) | 0.1.1 | 0 | GPU-accelerated 2D renderer backend for sagui via wgpu |
-| 2026-12-02 17:26:34 | [sagui-headless](https://crates.io/crates/sagui-headless) | 0.1.1 | 0 | Headless test harness, virtual clock, and command-stream capture for sagui |
-| 2026-12-02 17:26:56 | [sagui-winit](https://crates.io/crates/sagui-winit) | 0.1.1 | 0 | Cross-platform desktop and WebAssembly platform host for sagui via winit |
-| 2026-12-02 17:27:20 | [donk-core](https://crates.io/crates/donk-core) | 26.12.3 | 0 | Tools, projection, snapshot, config and session storage for donk |
-| 2026-12-02 17:27:27 | [donk-tui](https://crates.io/crates/donk-tui) | 26.12.3 | 0 | Raw ANSI terminal interface for donk: scrollback, split footer, prompt editor |
-| 2026-12-02 17:27:37 | [donk-llm](https://crates.io/crates/donk-llm) | 26.12.3 | 0 | Provider, turn loop and stream events for donk, on top of rig |
-| 2026-12-02 17:27:41 | [donk-cli](https://crates.io/crates/donk-cli) | 26.12.3 | 0 | The donk binary |
-| 2026-12-02 17:28:15 | [sagui](https://crates.io/crates/sagui) | 0.1.1 | 0 | A tiny, agile, code-first cross-platform Rust GUI framework |
-| 2026-12-02 17:30:51 | [prismata](https://crates.io/crates/prismata) | 0.0.0 | 0 | Reserved for Prismata Rust: the crate an application depends on: re-exports the… |
-| 2026-12-02 17:30:54 | [prismata-core](https://crates.io/crates/prismata-core) | 0.0.0 | 0 | Reserved for Prismata Rust: core's tokens, recipes and arithmetic, generated an… |
-| 2026-12-02 17:31:15 | [prismata-motion](https://crates.io/crates/prismata-motion) | 0.0.0 | 0 | Reserved for Prismata Rust: the spring engine, motion tiers, gesture drive and… |
-| 2026-12-02 17:31:27 | [okazaki-vcf](https://crates.io/crates/okazaki-vcf) | 0.1.0 | 0 | VCF and BCF reading and writing, tabix and CSI index building, and region queri… |
-| 2026-12-02 17:31:30 | [prismata-codegen](https://crates.io/crates/prismata-codegen) | 0.0.0 | 0 | Reserved for Prismata Rust: the generator that turns @prismata/core's published… |
-| 2026-12-02 17:31:32 | [prismata-ui](https://crates.io/crates/prismata-ui) | 0.0.0 | 0 | Reserved for Prismata Rust: the view model, layout, focus, input, forms and the… |
-| 2026-12-02 17:31:40 | [poolcast](https://crates.io/crates/poolcast) | 0.0.0 | 0 | Name reservation for Poolcast, a high-performance pooled MPMC communication lib… |
-| 2026-12-02 17:32:56 | [baby-js](https://crates.io/crates/baby-js) | 0.1.0 | 0 | Embeddable JavaScript engine and command-line runner |
-| 2026-12-02 17:33:34 | [embedded-quic](https://crates.io/crates/embedded-quic) | 0.1.0 | 0 | A `no_std` QUIC client and server for microcontrollers. |
-| 2026-12-02 17:34:12 | [baozi-format-usd](https://crates.io/crates/baozi-format-usd) | 0.1.0 | 0 | Bounded OpenUSD runtime scene import for Baozi |
-| 2026-12-02 17:36:23 | [debugbar-for-laravel-rust](https://crates.io/crates/debugbar-for-laravel-rust) | 1.0.1 | 0 | A debug bar for Laravel for Rust applications: an async-aware timeline, queries… |
-| 2026-12-02 17:41:35 | [prismata-render](https://crates.io/crates/prismata-render) | 0.0.0 | 0 | Reserved for Prismata Rust: the wgpu renderer and Prismata's material composito… |
-| 2026-12-02 17:41:50 | [okazaki-cram](https://crates.io/crates/okazaki-cram) | 0.1.0 | 0 | CRAM 3.0 and 3.1 reader and writer with reference-based compression and CRAI in… |
-| 2026-12-02 17:42:59 | [telstore](https://crates.io/crates/telstore) | 0.1.0 | 0 | Split large files into chunks, store them on Telegram, and restore them byte-fo… |
-| 2026-12-02 17:44:35 | [majestix-core](https://crates.io/crates/majestix-core) | 0.1.0 | 0 | What the majestix graphics layers share: handle registry, retire queue, arenas,… |
-| 2026-12-02 17:44:38 | [majestix-gl](https://crates.io/crates/majestix-gl) | 0.1.0 | 0 | A safe OpenGL 3.3+ and OpenGL ES 3.0+ call layer over glow, with the majestix h… |
-| 2026-12-02 17:44:59 | [baozi-format-bvh](https://crates.io/crates/baozi-format-bvh) | 0.1.0 | 0 | Biovision Hierarchy motion capture importer for Baozi |
-| 2026-12-02 17:47:16 | [cx-kdf](https://crates.io/crates/cx-kdf) | 1.0.0-rc.1 | 0 | HMAC-SHA256 and HKDF-SHA256. |
-| 2026-12-02 17:47:18 | [cx-transcript](https://crates.io/crates/cx-transcript) | 1.0.0-rc.1 | 0 | Domain-separated SHA-256 transcript hashing. |
-| 2026-12-02 17:48:31 | [cloud-login](https://crates.io/crates/cloud-login) | 0.1.0 | 0 | Switch AWS, Azure, and Google Cloud targets with credential checks and registry… |
-| 2026-12-02 17:51:39 | [prismata-scene](https://crates.io/crates/prismata-scene) | 0.0.0 | 0 | Reserved for Prismata Rust: the paint model: a display list in strata with mate… |
-| 2026-12-02 17:52:09 | [okazaki](https://crates.io/crates/okazaki) | 0.1.0 | 0 | Fast, parallel BAM, CRAM, SAM, VCF, FASTQ, FASTA and gzip I/O for bioinformatics |
-| 2026-12-02 17:54:43 | [qexec](https://crates.io/crates/qexec) | 0.1.0 | 0 | Event-driven quantitative backtesting engine with realistic execution models, t… |
-| 2026-12-02 17:56:15 | [baozi-format-robotics](https://crates.io/crates/baozi-format-robotics) | 0.1.0 | 0 | URDF and MuJoCo scene importers for Baozi |
-| 2026-12-02 17:57:41 | [laravel-tenancy-rust](https://crates.io/crates/laravel-tenancy-rust) | 0.1.0 | 0 | Unofficial multi-tenancy for Laravel for Rust: a database per tenant (or RLS),… |
-| 2026-12-02 17:59:36 | [canonical-kt](https://crates.io/crates/canonical-kt) | 0.2.0 | 0 | Canonical Keyed Tree — a keyed mutable Merkle tree over the Merkle Spine, store… |
-| 2026-12-02 17:59:54 | [spatie-laravel-csp](https://crates.io/crates/spatie-laravel-csp) | 0.1.0 | 0 | Set Content Security Policy headers in a Laravel Rust app |
-| 2026-12-02 18:01:23 | [qnt](https://crates.io/crates/qnt) | 0.1.0 | 0 | Quanteon CLI for quantitative finance: distributions, RNG, statistics, pricing/… |
-| 2026-12-02 18:01:43 | [prismata-text](https://crates.io/crates/prismata-text) | 0.0.0 | 0 | Reserved for Prismata Rust: shaping, bidirectional layout, editing and selectio… |
-| 2026-12-02 18:08:14 | [baozi-export](https://crates.io/crates/baozi-export) | 0.1.0 | 0 | Plugin-based scene export engine with STL, OBJ, and PLY writers for Baozi |
-| 2026-12-02 18:11:47 | [prismata-a11y](https://crates.io/crates/prismata-a11y) | 0.0.0 | 0 | Reserved for Prismata Rust: the element tree as an accessibility tree, and the… |
-| 2026-12-02 18:11:51 | [dagis](https://crates.io/crates/dagis) | 0.1.0 | 0 | Directed acyclic graph checker |
-| 2026-12-02 18:12:48 | [laravel-rust-razorpay](https://crates.io/crates/laravel-rust-razorpay) | 0.1.0 | 0 | Razorpay payments for Laravel for Rust: API client, Checkout, signature verific… |
-| 2026-12-02 18:14:40 | [baozi-export-gltf](https://crates.io/crates/baozi-export-gltf) | 0.1.0 | 0 | glTF 2.0 and GLB exporter for Baozi |
+| 2026-12-02 18:20:56 | [tgg-hsd](https://crates.io/crates/tgg-hsd) | 0.1.0 | 0 | Pure-Rust, zero-unsafe HAL HSD (.dat) archive parser, mutable block graph, and… |
+| 2026-12-02 18:21:23 | [rustxc](https://crates.io/crates/rustxc) | 0.1.1 | 0 | Pure Rust implementation of exchange-correlation functionals for Density Functi… |
+| 2026-12-02 18:21:51 | [prismata-platform](https://crates.io/crates/prismata-platform) | 0.0.0 | 0 | Reserved for Prismata Rust: platform services for Windows, Linux, macOS, iOS, i… |
+| 2026-12-02 18:23:42 | [fabric_geom](https://crates.io/crates/fabric_geom) | 0.1.56 | 0 | Fabric UI's points, rectangles and colours. |
+| 2026-12-02 18:23:44 | [fabric_png](https://crates.io/crates/fabric_png) | 0.1.56 | 0 | Fabric UI's PNG decoder (with its own DEFLATE), for colour emoji fonts. |
+| 2026-12-02 18:23:47 | [fabric_unicode](https://crates.io/crates/fabric_unicode) | 0.1.56 | 0 | Fabric UI's Unicode character data: marks, emoji, line breaks, and (with featur… |
+| 2026-12-02 18:23:49 | [fabric_font](https://crates.io/crates/fabric_font) | 0.1.56 | 0 | Fabric UI's font reader and glyph rasterizer: TrueType and CFF outlines, charac… |
+| 2026-12-02 18:23:52 | [fabric_shape](https://crates.io/crates/fabric_shape) | 0.1.56 | 0 | Fabric UI's text shaper: OpenType GSUB and GPOS (ligatures, kerning, marks, emo… |
+| 2026-12-02 18:24:32 | [baozi-export-usd](https://crates.io/crates/baozi-export-usd) | 0.1.0 | 0 | OpenUSD layer and USDZ package exporter for Baozi |
+| 2026-12-02 18:24:35 | [raso-hdbscan](https://crates.io/crates/raso-hdbscan) | 0.1.0 | 0 | HDBSCAN density-based clustering in pure Rust |
+| 2026-12-02 18:26:39 | [raso-umap](https://crates.io/crates/raso-umap) | 0.1.0 | 0 | UMAP (Uniform Manifold Approximation and Projection) in pure Rust |
+| 2026-12-02 18:26:41 | [raso](https://crates.io/crates/raso) | 0.1.0 | 0 | Pure-Rust manifold projection and density clustering (UMAP, HDBSCAN) |
+| 2026-12-02 18:30:03 | [fabric_bidi](https://crates.io/crates/fabric_bidi) | 0.1.56 | 0 | Fabric UI's Unicode Bidirectional Algorithm (UAX #9), for right-to-left and mix… |
+| 2026-12-02 18:31:55 | [prismata-shell](https://crates.io/crates/prismata-shell) | 0.0.0 | 0 | Reserved for Prismata Rust: the standalone application shell. Not usable yet; s… |
+| 2026-12-02 18:34:18 | [stdnum-centroamerica](https://crates.io/crates/stdnum-centroamerica) | 0.1.0 | 0 | Validación de documentos de identidad y fiscales para Centroamérica (NIT, DUI,… |
+| 2026-12-02 18:35:26 | [postillion](https://crates.io/crates/postillion) | 0.1.1 | 0 | Shared report-an-issue logic and dialog for Pilgrimage Software GPUI apps |
+| 2026-12-02 18:35:37 | [baozi-export-3mf](https://crates.io/crates/baozi-export-3mf) | 0.1.0 | 0 | 3D Manufacturing Format (3MF) exporter for Baozi |
+| 2026-12-02 18:35:56 | [praline-rs](https://crates.io/crates/praline-rs) | 0.4.1 | 0 | Build your repo like a lazy boss. |
+| 2026-12-02 18:36:41 | [tiered-cache-for-laravel-rust](https://crates.io/crates/tiered-cache-for-laravel-rust) | 0.1.0 | 0 | A cache store for Laravel for Rust that answers from the process's memory and k… |
+| 2026-12-02 18:39:10 | [lcms](https://crates.io/crates/lcms) | 0.1.0 | 0 | Color management in safe Rust: ICC profiles and pixel transforms, a bit-exact p… |
+| 2026-12-02 18:39:57 | [hipg](https://crates.io/crates/hipg) | 0.1.0 | 0 | High-performance single-core async PostgreSQL client built on hio |
+| 2026-12-02 18:40:04 | [fabric_text](https://crates.io/crates/fabric_text) | 0.1.56 | 0 | Fabric UI's text: fonts with fallback, layout into lines of shaped glyphs, and… |
+| 2026-12-02 18:40:40 | [monitor-for-laravel-rust](https://crates.io/crates/monitor-for-laravel-rust) | 0.1.0 | 0 | A production monitor for Laravel for Rust applications: latency percentiles per… |
+| 2026-12-02 18:41:05 | [sysmon-tray](https://crates.io/crates/sysmon-tray) | 0.1.0 | 0 | Tiny GNOME tray indicator that shows CPU and RAM usage as text in the top bar |
+| 2026-12-02 18:41:59 | [prismata-embed](https://crates.io/crates/prismata-embed) | 0.0.0 | 0 | Reserved for Prismata Rust: Prismata views inside native Swift, Kotlin and Wind… |
+| 2026-12-02 18:42:26 | [ashare-hots](https://crates.io/crates/ashare-hots) | 0.1.0 | 0 | 多平台 A 股热门股票榜单聚合：综合排名、各平台 TOP 与失效自检 |
+| 2026-12-02 18:43:21 | [tsnx-core](https://crates.io/crates/tsnx-core) | 0.4.0 | 0 | Workspace discovery, dependency graph, and project scaffolding core for TSNX |
+| 2026-12-02 18:43:24 | [tsnx-hosting](https://crates.io/crates/tsnx-hosting) | 0.4.0 | 0 | Dependency injection, layered configuration, options, and hosted service lifecy… |
+| 2026-12-02 18:43:27 | [tsnx-data-build](https://crates.io/crates/tsnx-data-build) | 0.4.0 | 0 | Compile-time migration discovery and code generation for tsnx-data build scripts |
+| 2026-12-02 18:43:35 | [tsnx-web](https://crates.io/crates/tsnx-web) | 0.3.0 | 0 | HTTP web application framework with routing, declarative extractors, middleware… |
+| 2026-12-02 18:43:44 | [tsnx-health-checks](https://crates.io/crates/tsnx-health-checks) | 0.3.0 | 0 | Health checks service, tag filtering, timeouts, and HTTP endpoint integration f… |
+| 2026-12-02 18:44:34 | [hyperpane-core](https://crates.io/crates/hyperpane-core) | 0.2.0 | 0 | The hyperpane host's platform-free core: serving a fusor publication and the br… |
+| 2026-12-02 18:44:36 | [hyperpane-ios-std](https://crates.io/crates/hyperpane-ios-std) | 0.2.0 | 0 | hyperpane's standard library of native iOS features, which pages call through t… |
+| 2026-12-02 18:44:36 | [hyperpane-utils](https://crates.io/crates/hyperpane-utils) | 0.2.0 | 0 | Running tools and reading versions, shared by the hyperpane command and its Xco… |
+| 2026-12-02 18:44:37 | [hyperpane-apple](https://crates.io/crates/hyperpane-apple) | 0.2.0 | 0 | The hyperpane host on Apple platforms: WKWebView in a macOS window and an iOS a… |
+| 2026-12-02 18:44:37 | [hyperpane-xcode](https://crates.io/crates/hyperpane-xcode) | 0.2.0 | 0 | Builds and runs hyperpane's iOS apps with Xcode's tools |
+| 2026-12-02 18:45:08 | [baozi-image-codec](https://crates.io/crates/baozi-image-codec) | 0.1.0 | 0 | Optional in-memory image transcoding for Baozi scenes |
+| 2026-12-02 18:50:05 | [fabric_ui](https://crates.io/crates/fabric_ui) | 0.1.56 | 0 | Immediate-mode GUI widget library for desktop tools, rendered with wgpu. |
+| 2026-12-02 18:52:04 | [prismata-charts](https://crates.io/crates/prismata-charts) | 0.0.0 | 0 | Reserved for Prismata Rust: the chart components. Not usable yet; see the repos… |
+| 2026-12-02 18:55:07 | [baozi-cli](https://crates.io/crates/baozi-cli) | 0.1.0 | 0 | Inspect, compare, condition, and convert 3D assets with Baozi |
+| 2026-12-02 18:56:19 | [tsnx-data](https://crates.io/crates/tsnx-data) | 0.3.0 | 0 | EF Core-like DbContext, DbSet, ChangeTracker, query builder, and migrations bui… |
+| 2026-12-02 19:02:07 | [prismata-media](https://crates.io/crates/prismata-media) | 0.0.0 | 0 | Reserved for Prismata Rust: the media components, over the platform playback en… |
+| 2026-12-02 19:03:56 | [cdk-rsx-cli](https://crates.io/crates/cdk-rsx-cli) | 0.1.1 | 0 | Build and test Internet Computer canisters with CDK RSX |
+| 2026-12-02 19:04:47 | [derec-types](https://crates.io/crates/derec-types) | 1.0.0-alpha.2 | 0 | Data types and store/transport traits shared by every layer of the DeRec protoc… |
+| 2026-12-02 19:05:11 | [bsed-lang](https://crates.io/crates/bsed-lang) | 1.1.0 | 0 | Programmable byte-pattern compiler, matcher, and checked binary rewriter |
+| 2026-12-02 19:05:14 | [zildoc](https://crates.io/crates/zildoc) | 0.0.1 | 0 | Zildoc: a report engine for AI agents. Name reserved; first release to come. |
+| 2026-12-02 19:05:39 | [bsed-isa-x86](https://crates.io/crates/bsed-isa-x86) | 1.1.0 | 0 | Template-only x86/x86-64 instruction codec for Bsed (generated by mkasm) |
+| 2026-12-02 19:05:43 | [bsed-isa-arm64](https://crates.io/crates/bsed-isa-arm64) | 1.1.0 | 0 | Template-only ARM64 (A64) instruction codec for Bsed (generated by mkasm) |
+| 2026-12-02 19:05:45 | [bsed-isa-riscv](https://crates.io/crates/bsed-isa-riscv) | 1.1.0 | 0 | Template-only RISC-V (RV32/RV64) instruction codec for Bsed (generated by mkasm) |
+| 2026-12-02 19:05:48 | [bsed-isa-wasm](https://crates.io/crates/bsed-isa-wasm) | 1.1.0 | 0 | Template-only WebAssembly (wasm32/wasm64) instruction codec for Bsed (generated… |
+| 2026-12-02 19:12:12 | [prismata-commerce](https://crates.io/crates/prismata-commerce) | 0.0.0 | 0 | Reserved for Prismata Rust: the commerce components. Not usable yet; see the re… |
+| 2026-12-02 19:12:27 | [rumenx-feed](https://crates.io/crates/rumenx-feed) | 0.1.0-beta.1 | 0 | Framework-agnostic RSS, Atom, and JSON Feed generator |
+| 2026-12-02 19:12:29 | [acde-blitz-fonts](https://crates.io/crates/acde-blitz-fonts) | 0.3.0-beta.5.git.07… | 0 | System font context and fallbacks for Blitz, usable without a document |
+| 2026-12-02 19:13:18 | [rdw-opendata](https://crates.io/crates/rdw-opendata) | 0.1.0 | 0 | A typed client for the RDW Open Data Voertuigen datasets |
+| 2026-12-02 19:13:25 | [acde-wire](https://crates.io/crates/acde-wire) | 1.1.2 | 0 | The session manager's control channel (JSON frames with fds) and the acomposito… |
+| 2026-12-02 19:15:46 | [laravel-rust-telegram-notifications](https://crates.io/crates/laravel-rust-telegram-notifications) | 0.1.0 | 0 | Telegram sendMessage notification channel for Laravel Rust |
+| 2026-12-02 19:18:47 | [bsed-isa-mips](https://crates.io/crates/bsed-isa-mips) | 1.1.0 | 0 | Template-only MIPS (MIPS32/64, microMIPS, MIPS16) instruction codec for Bsed (g… |
+| 2026-12-02 19:19:00 | [jamz](https://crates.io/crates/jamz) | 1.0.0 | 0 | Terminal MPRIS display and controller |
 
 ## Data source
 
