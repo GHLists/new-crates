@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-01T23:22:59.05096Z,rutter,0.9.0,0,0,https://github.com/dljsjr/rutter,Search and read the session history of coding agents
+2026-12-01T23:24:04.564493Z,cdk-rsx-graph,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Borrowed logical adjacency and bounded neighbor merging
+2026-12-01T23:25:24.422996Z,xynthex-registry,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The run registry: store, add, verify and reproduce."
+2026-12-01T23:26:40.466502Z,sverige-personnummer,0.1.0,0,0,https://github.com/publicprojects-io/sverige-personnummer-with-rust,"Validate the Personal Identity Number of Sweden: format, embedded date and check digit where published."
+2026-12-01T23:26:51.875184Z,taji,0.0.0,0,0,,"Taji, a local trading terminal. Reserved for its release: see https://taji.is"
+2026-12-01T23:27:24.054251Z,hexga_fs,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-01T23:29:10.171304Z,hexga_file_system,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-01T23:31:37.951335Z,flm-config,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Unified configuration schema, precedence chain, and provenance for ferrisLM"
+2026-12-01T23:34:09.31306Z,cdk-rsx-platform,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Target and memory primitives for CDK RSX
+2026-12-01T23:34:57.423609Z,jj-tree-sync,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Pure-Rust colocated Jujutsu (.jj) + Git (.git) synchronization, atomic fdatasync persistence, crash-truncation self-healing, and two-tier re-entrant advisory flock engine"
+2026-12-01T23:35:36.613146Z,xynthex-rl,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,The Xynthex RL environment over the lockstep seam.
+2026-12-01T23:37:01.284913Z,verctl-core,0.8.6-rc.18,0,0,https://github.com/victor-software-house/verctl,"Core configuration, manifest, fragment, changelog, and version domain logic for verctl"
+2026-12-01T23:37:41.775097Z,verctl-git,0.8.6-rc.18,0,0,https://github.com/victor-software-house/verctl,Git repository access and history queries for verctl
+2026-12-01T23:37:44.978108Z,taiwan-guomin-shenfenzheng-tongyi-bianhao,0.1.0,0,0,https://github.com/publicprojects-io/taiwan-guomin-shenfenzheng-tongyi-bianhao-with-rust,"Validate the National Identification Card Number of Taiwan: format, embedded date and check digit where published."
+2026-12-01T23:37:47.850552Z,verctl-github,0.8.6-rc.18,0,0,https://github.com/victor-software-house/verctl,"GitHub REST client for verctl releases, pull requests, tags, and branch rules"
+2026-12-01T23:37:52.272744Z,verctl-registry,0.8.6-rc.18,0,0,https://github.com/victor-software-house/verctl,Package registry queries and crates.io API client for verctl
+2026-12-01T23:37:55.728508Z,verctl-release,0.8.6-rc.18,0,0,https://github.com/victor-software-house/verctl,"Release planning, publishing, gating, assets, packslip, and verification for verctl"
+2026-12-01T23:41:56.837951Z,fusion-stack-laravel-rust,0.2.1,0,0,https://github.com/fusion-stack/framework,"Fusion Stack for Laravel for Rust: versioned, documented JSON APIs with standard errors"
+2026-12-01T23:44:14.286016Z,cdk-rsx-engine-hylix,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Encoded stable-memory engine for CDK RSX
+2026-12-01T23:45:46.662283Z,xynthex-bench,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The reference benchmark harness: the baseline roster, its points, the baseline runs configuration and benchmark group, and the result table."
+2026-12-01T23:45:58.812791Z,php-dates,0.2.0,0,0,https://github.com/reynotech/php-dates-rust,"PHP date() patterns for Rust: strict createFromFormat-style parsing, a pattern resolution contract and a Day.js export, with no framework dependency"
+2026-12-01T23:46:13.864734Z,plumb-lang,0.0.1,0,0,https://github.com/sprajs/plumb,"Top-down verifier for physical correspondence, observational constraints, and explicit assumption lineage"
+2026-12-01T23:48:48.660344Z,tuaisceart-eireann-health-and-care-number,0.1.0,0,0,https://github.com/publicprojects-io/tuaisceart-eireann-health-and-care-number-with-rust,"Validate the Health and Care (H&C) Number of Tuaisceart Eireann: format, embedded date and check digit where published."
+2026-12-01T23:49:08.124659Z,pawsh,0.1.0,0,0,https://github.com/baguettege/pawsh,A cat-themed idle clicker for your shell
+2026-12-01T23:54:11.481736Z,codetrotter_aoc_solutions,0.10.0,0,0,https://github.com/ctsrc/aoc,Advent of Code Solutions
+2026-12-01T23:54:20.005822Z,cdk-rsx-engine-nyxus,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Retained heap engine for CDK RSX
+2026-12-01T23:56:01.273973Z,xynthex-cli,0.1.0,0,0,https://github.com/joaquinbejar/xynthex,"The `xynthex` command: replay, resim, serve and registry."
+2026-12-01T23:59:53.396465Z,turkiye-tc-kimlik-numarasi,0.1.0,0,0,https://github.com/publicprojects-io/turkiye-tc-kimlik-numarasi-with-rust,"Validate the Turkish Republic Identity Number of Turkey: format, embedded date and check digit where published."
+2026-12-02T00:01:48.625599Z,psbt-guard,0.0.1,0,0,https://github.com/eoSalinas/psbt-guard,"Verify a PSBT against your wallet before signing it. no_std, for Bitcoin signers."
+2026-12-02T00:04:13.432697Z,laravel-rust-tauri,0.0.1,0,0,https://github.com/n7olkachev/laravel-rust-tauri,"Build native desktop applications with Laravel for Rust and Tauri v2: single-binary Rust server + OS WebView, native windows, tray, menus, dialogs, notifications, and Laravel DI/events integration."
+2026-12-02T00:04:23.58682Z,cdk-rsx-executor,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Async executor for CDK RSX canisters
+2026-12-02T00:10:59.739242Z,ukrayina-rnokpp,0.1.0,0,0,https://github.com/publicprojects-io/ukrayina-rnokpp-with-rust,"Validate the Taxpayer Registration Card Number (RNOKPP) of Ukraine: format, embedded date and check digit where published."
+2026-12-02T00:14:27.665784Z,cdk-rsx-wasm,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Host tools for preparing and validating CDK RSX canister artifacts
