@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T13:23:32.036853Z,sidex-gen,0.6.2,0,0,https://github.com/silitics/sidex,Code generation framework for Sidex definitions.
+2026-12-02T13:23:49.047549Z,bonsai-arch-facts,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Bonsai's fact graph: content-addressed snapshots, BQL queries and a GraphQL projection."
+2026-12-02T13:24:46.740906Z,laravel-log-viewer-rs,0.1.0,0,0,https://github.com/rivervo/laravel-log-viewer-rs,A fast and beautiful log viewer for Laravel Rust: a port of opcodesio/log-viewer with its dashboard.
+2026-12-02T13:28:22.242858Z,pharaonic-hijri,1.0.0,0,0,https://github.com/Pharaonic/rust-hijri,"Hijri (Islamic) calendar dates for Jiff: conversion, calendar math, formatting and Arabic/English month names."
+2026-12-02T13:29:40.068701Z,allblue,0.1.0,0,0,https://github.com/fewensa/allblue,"Unified byte-stream SDK for Bluetooth, USB, and serial devices"
+2026-12-02T13:32:44.000798Z,laravel-webhook-client,0.1.0,0,0,https://github.com/rivervo/laravel-webhook-client,Receive webhooks in Laravel Rust: a port of spatie/laravel-webhook-client.
+2026-12-02T13:34:11.048151Z,sidex-attrs-json,0.6.2,0,0,https://github.com/silitics/sidex,Typed attributes of Sidex's JSON representation.
+2026-12-02T13:35:04.750126Z,bonsai-arch-rules,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,Bonsai's rules: the registry of rule ids and every check that produces findings.
+2026-12-02T13:35:40.491889Z,laravel-webhook-server,0.1.0,0,0,https://github.com/rivervo/laravel-webhook-server,Send signed webhooks from Laravel Rust: a port of spatie/laravel-webhook-server.
+2026-12-02T13:35:41.092673Z,kali-mcp-core,0.1.0,0,0,https://github.com/hebertcisco/kali-mcp-core,Core traits and execution infrastructure for kali-mcp
+2026-12-02T13:38:18.948038Z,kosmeo-core,0.1.0,0,0,https://github.com/GrafeoDB/kosmeo,"Shared parts of kosmeo: input, options, output, graph, shapes and the Engine trait"
+2026-12-02T13:38:42.991526Z,ocb3-aes,0.0.1,0,0,https://github.com/UNamur-PSLab/ocb3,Efficient OCB3 implementation
+2026-12-02T13:38:43.082434Z,sadad,0.1.0,0,0,https://github.com/kfv/sadad-rs,Unofficial client for the Sadad (Bank Melli Iran) internet payment gateway
+2026-12-02T13:38:58.302628Z,ilek-bundler,0.5.0,0,0,https://github.com/borolgs/ilek,Build-script half of ilek: drives bun over the page entrypoints and hands rustc the manifest.
+2026-12-02T13:38:59.013824Z,ilek-macros,0.5.0,0,0,https://github.com/borolgs/ilek,"Proc-macro half of ilek: #[action], #[route], #[id], #[fragment], #[derive(ReqCtx)], assets!, asset! and assets_router!. Use them through ilek."
+2026-12-02T13:39:01.386343Z,kosmeo-energy,0.1.0,0,0,https://github.com/GrafeoDB/kosmeo,The energy engine of kosmeo: weighted terms minimised by annealing or SGD and Adam
+2026-12-02T13:39:01.493021Z,ilek,0.5.0,0,0,https://github.com/borolgs/ilek,"Server-driven UI with Rust, axum and htmx. Typed actions, HTML fragments, and page-local TypeScript and CSS bundling."
+2026-12-02T13:39:02.876833Z,laravel-csp,0.1.0,0,0,https://github.com/rivervo/laravel-csp,Content Security Policy headers for Laravel Rust: a port of spatie/laravel-csp.
+2026-12-02T13:39:23.326945Z,kosmeo-multilevel,0.1.0,0,0,https://github.com/GrafeoDB/kosmeo,The multilevel force engine of kosmeo: coarsening with Barnes-Hut forces
+2026-12-02T13:39:40.543463Z,kosmeo-layered,0.1.0,0,0,https://github.com/GrafeoDB/kosmeo,"The layered engine of kosmeo: layers, orderings and trees"
+2026-12-02T13:41:36.450621Z,allblue-ffi,0.1.0,0,0,https://github.com/fewensa/allblue,C ABI for ALLBlue byte-stream channels and devices
+2026-12-02T13:42:34.90391Z,kali-mcp-tools,0.1.0,0,0,https://github.com/hebertcisco/kali-mcp-tools,Built-in Kali tool adapters for kali-mcp
+2026-12-02T13:42:46.90644Z,laravel-model-states,0.1.0,0,0,https://github.com/rivervo/laravel-model-states,State machines and transitions for your Laravel Rust models: a port of spatie/laravel-model-states.
+2026-12-02T13:44:48.080861Z,sidex-attrs-rust,0.6.2,0,0,https://github.com/silitics/sidex,Typed attributes of Sidex's Rust code generation.
+2026-12-02T13:46:15.4021Z,bonsai-arch-engine,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Bonsai's analysis pipeline: rules, allow-lists, inline suppression and diff scoping."
+2026-12-02T13:47:15.8132Z,laravel-sortable,0.1.0,0,0,https://github.com/rivervo/laravel-sortable,Sortable behaviour for Laravel Rust models: a port of spatie/eloquent-sortable.
+2026-12-02T13:48:30.014261Z,semguard-cache,0.1.0,0,0,https://github.com/leostera/semguard,semguard's home: content-addressed per-file results shared by every worktree of a project.
+2026-12-02T13:48:31.036669Z,semguard-fsevents,0.1.0,0,0,https://github.com/leostera/semguard,"Changes under a directory from macOS's FSEvents, loaded only once something watches."
+2026-12-02T13:48:31.805883Z,semguard-graph,0.1.0,0,0,https://github.com/leostera/semguard,"A program's graph: symbols, containment, references, and the facts rules see."
+2026-12-02T13:48:34.934572Z,semguard-lang,0.1.0,0,0,https://github.com/leostera/semguard,"What semguard's frontends of summarized languages share: the summary format, its facts, the walk's state, layouts and name resolution."
+2026-12-02T13:48:35.926381Z,semguard-lang-rust,0.1.0,0,0,https://github.com/leostera/semguard,"semguard's Rust frontend: Cargo workspaces, per-file extraction, and name resolution."
+2026-12-02T13:49:31.730803Z,xmloom,0.1.0,0,0,https://github.com/Huckcity/xmloom,"XSLT 3.0, XPath 3.1 and Schematron in pure Rust"
+2026-12-02T13:49:53.554841Z,czsls,0.1.1,0,0,https://github.com/MiSawa/czsls,A language server for cargo -Zscripts
+2026-12-02T13:50:25.162989Z,allblue-hid-ffi,0.1.0,0,0,https://github.com/fewensa/allblue,C ABI for ALLBlue HID device discovery and report I/O
+2026-12-02T13:50:50.348663Z,xmloom-cli,0.1.0,0,0,https://github.com/Huckcity/xmloom,"CLI for xmloom: pure-Rust XSLT 3.0, XPath 3.1 and ISO Schematron (EN 16931 / Peppol) engine"
+2026-12-02T13:51:05.783185Z,keldradb-api,0.26.0,0,0,,Rust gRPC messages and service bindings for KeldraDB
+2026-12-02T13:53:01.140686Z,laravel-image,0.1.0,0,0,https://github.com/rivervo/laravel-image,"Image handling and manipulation for Laravel Rust, in pure Rust: a port of intervention/image-laravel and Intervention Image."
+2026-12-02T13:54:04.658593Z,yaya,0.1.0,0,0,https://github.com/f135h/yaya,"Core of the yaya scripting language: no_std + alloc, no dependencies"
+2026-12-02T13:54:06.915566Z,yaya-std,0.1.0,0,0,https://github.com/f135h/yaya,"Standard library for yaya hosts: fs.read, fs.glob, sys.args, permissions"
+2026-12-02T13:54:09.226597Z,yaya-cli,0.1.0,0,0,https://github.com/f135h/yaya,The yaya command-line runner
+2026-12-02T13:54:34.388268Z,laravel-firebase,0.1.0,0,0,https://github.com/rivervo/laravel-firebase,Firebase Admin SDK for Laravel Rust: Cloud Messaging and Auth. A port of kreait/laravel-firebase.
+2026-12-02T13:54:58.939459Z,codegauge-model,0.4.0,0,0,https://github.com/yacosta738/codegauge,"Canonical, policy-free CodeGauge result and error contracts"
+2026-12-02T13:55:24.423734Z,sidex-syntax,0.6.2,0,0,https://github.com/silitics/sidex,Parser and syntax trees of Sidex schemas.
+2026-12-02T13:55:50.085025Z,codegauge-core,0.4.0,0,0,https://github.com/yacosta738/codegauge,Pure deterministic CRAP metric calculations for CodeGauge
+2026-12-02T13:56:00.061159Z,salt-lang,1.0.1,0,0,https://github.com/SaltyScientistStudios/salt,"Salt: an AI-friendly music language and audio engine for games, with a real-time player and an MCP server"
+2026-12-02T13:56:43.007217Z,codegauge-application,0.4.0,0,0,https://github.com/yacosta738/codegauge,Artifact orchestration and canonical serialization for CodeGauge
+2026-12-02T13:57:33.898847Z,codegauge-provider-jacoco,0.4.0,0,0,https://github.com/yacosta738/codegauge,Bounded JaCoCo XML provider for CodeGauge
+2026-12-02T13:58:00.927927Z,bonsai-arch,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,Bonsai: an architecture gate and safe-refactoring tool for production repositories.
+2026-12-02T13:58:42.376625Z,codegauge-provider-typescript,0.4.0,0,0,https://github.com/yacosta738/codegauge,Bounded TypeScript Oxc/Istanbul provider for CodeGauge
+2026-12-02T13:58:47.219804Z,kyaid,0.0.1,0,0,,Know Your Agent for payments. Placeholder: not released yet.
+2026-12-02T13:59:10.466428Z,semguard-lang-ts,0.1.0,0,0,https://github.com/leostera/semguard,"TypeScript and JavaScript for semguard: each file's facts, with oxc."
+2026-12-02T13:59:45.884916Z,kali-mcp,0.1.0,0,0,https://github.com/hebertcisco/kali-mcp,stdio MCP server for Kali security tools
+2026-12-02T13:59:46.402326Z,codegauge-cli,0.4.0,0,0,https://github.com/yacosta738/codegauge,Deterministic CodeGauge command-line interface
+2026-12-02T14:02:28.43223Z,laravel-schedule-monitor,0.1.0,0,0,https://github.com/rivervo/laravel-schedule-monitor,Monitor the scheduled tasks of your Laravel Rust application: a port of spatie/laravel-schedule-monitor.
+2026-12-02T14:02:35.570764Z,agent-loadout-core,1.0.0,0,0,https://github.com/DailenG/agent-loadout,"Core library of Loadout: MCP servers, skills and secret references for AI coding clients"
+2026-12-02T14:02:35.914046Z,laravel-anydoc,0.1.0,0,0,https://github.com/hosmelq/laravel-anydoc-rust,Convert documents to GitHub-Flavored Markdown from Laravel Rust
+2026-12-02T14:02:38.251601Z,agent-loadout,1.0.0,0,0,https://github.com/DailenG/agent-loadout,"Loadout CLI: manage MCP servers, skills and secret references for AI coding clients"
+2026-12-02T14:06:03.52572Z,sidex-validate-expr,0.6.2,0,0,https://github.com/silitics/sidex,Expression grammar + recognizer for Sidex's validation extension.
+2026-12-02T14:06:14.742528Z,tauri-plugin-mediapipe,0.1.0-alpha.1,0,0,https://github.com/dsjerry/tauri-plugin-mediapipe,MediaPipe hand landmarks & gesture recognition for Tauri v2
+2026-12-02T14:06:21.56384Z,cesium-tiler-core,0.1.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,GPGPU-first GDAL to CesiumJS quantized-mesh-1.0 terrain & OGC 3D Tiles 1.1 tiling engine
+2026-12-02T14:06:38.891007Z,cesium-tiler,0.1.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,GPGPU-first GDAL to CesiumJS quantized-mesh-1.0 terrain & OGC 3D Tiles 1.1 tiling engine
+2026-12-02T14:06:43.841997Z,cesium-export,0.1.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,"Standalone zero-dependency SQLite/MBTiles to static quantized-mesh-1.0 / 3D Tiles 1.1 pyramid exporter (no GDAL, no external SQLite)"
+2026-12-02T14:06:53.250352Z,cesium-viewer,0.1.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,Standalone zero-dependency HTTP/1.1 test & CesiumJS visualization server for quantized-mesh-1.0 & OGC 3D Tiles 1.1
+2026-12-02T14:06:58.405947Z,cesium-ign-downloader,0.1.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,France-specific IGN Geoplateforme Atom (gpf_dl) downloader & extractor companion for cesium-tiler
+2026-12-02T14:07:50.847243Z,sokuou,1.0.0,0,0,https://github.com/GuitaristRin/Sokuou,即応エンジン - 进度驱动的空间状态解析器，面向 Rust 应用开发者的动画引擎
+2026-12-02T14:10:03.763185Z,d9s-compose,0.1.0,0,0,https://github.com/Ludr/d9s,"Run the host's docker compose CLI from Rust: typed query results and streaming, cancellable commands"
+2026-12-02T14:10:24.707362Z,d9s,0.1.0,0,0,https://github.com/Ludr/d9s,"A fast, k9s-style terminal UI for Docker"
+2026-12-02T14:11:56.512287Z,semguard-scip,0.1.0,0,0,https://github.com/leostera/semguard,"rust-analyzer's SCIP index, as semguard facts: what method calls call."
+2026-12-02T14:12:06.875439Z,laravel-lang,0.1.0,0,0,https://github.com/rivervo/laravel-lang,"Laravel-Lang translations (validation, auth, passwords, pagination in 100+ locales) and a Laravel-style translator for Laravel Rust."
+2026-12-02T14:13:28.106529Z,sirius-core,0.2.0,0,0,https://github.com/Univeracity/sirius,"Core protocol (sirius.code.v1), workspace discovery, token budgeting, and artifact/snapshot engine for Sirius"
+2026-12-02T14:13:30.262555Z,sirius-go,0.2.0,0,0,https://github.com/Univeracity/sirius,"Go language adapter for Sirius (go vet/test, gofmt, and sirius-go-helper bridge)"
+2026-12-02T14:13:30.725812Z,sirius-rust,0.2.0,0,0,https://github.com/Univeracity/sirius,"Rust language adapter for Sirius (syn AST, cargo check/test, rust-analyzer LSP + warm daemon)"
+2026-12-02T14:13:31.948728Z,sirius-cli,0.2.0,0,0,https://github.com/Univeracity/sirius,"Code intelligence CLI for Rust and Go, designed to compact context and reduce token use"
+2026-12-02T14:13:32.548273Z,sirius-mcp,0.2.0,0,0,https://github.com/Univeracity/sirius,"Stdio MCP server for Rust and Go code intelligence, with compact context for lower token use"
+2026-12-02T14:14:43.319745Z,todo-txt-rs,0.2.0,0,0,https://github.com/TonioGela/todo-txt-rs,"Inline ratatui front-end for todo.txt, synced with git"
+2026-12-02T14:14:46.972886Z,ryuko-sys,0.1.0,0,0,https://github.com/ChiakoRh/Ryuko,Raw FFI bindings and the native CUI build for Ryuko
+2026-12-02T14:16:44.837791Z,sidex-attrs-validate,0.6.2,0,0,https://github.com/silitics/sidex,Typed attributes of Sidex's validation extension.
+2026-12-02T14:21:12.254137Z,satay-model,0.17.7,0,0,https://github.com/zeon256/satay-rs,Model support types and serde helpers for Satay generated crates
+2026-12-02T14:22:10.838358Z,laravel-datatables,0.1.0,0,0,https://github.com/rivervo/laravel-datatables,The server side of jQuery DataTables for Laravel Rust: a port of yajra/laravel-datatables.
