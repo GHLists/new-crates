@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T03:25:08.131079Z,rocket-openapi,0.1.0,0,0,https://github.com/luolingchun/rocket-openapi,A simple API framework based on Rocket.
+2026-12-02T03:29:37.766594Z,crucible-codegen-csharp,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,C# client package generation for Crucible API models
+2026-12-02T03:31:09.978185Z,autp,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp,"Agent UI Tree Protocol (AUTP) v0.1 — Semantic UI tree data models, Compact DSL renderer, validator, diff, and risk policy engine."
+2026-12-02T03:32:52.16221Z,fireweed-dsl-local,0.37.0,0,0,https://github.com/7thsense/fireweed,"Local executor for Fireweed's data-plane DSL (API-008): one Turso MVCC database per space on local disk, with its log shipped to object storage."
+2026-12-02T03:33:32.248523Z,fb-core,0.2.1,0,0,https://github.com/Huckcity/fieldbench,"Unified bus, signal, diagnostic, simulation, and temporal assertion IR for Fieldbench"
+2026-12-02T03:33:38.625094Z,fb-schema,0.2.1,0,0,https://github.com/Huckcity/fieldbench,"Multi-format bus database engine (DBC, KCD, SYM, ARXML, LDF, ODX, J1939), static linter, and schema diff"
+2026-12-02T03:33:43.84444Z,fb-codec,0.2.1,0,0,https://github.com/Huckcity/fieldbench,"Bit-exact CAN/CAN-FD wire codec, AUTOSAR E2E, ISO-TP, J1939, SOME/IP, and binary trace logs (ASC/BLF/MF4/TRC/PCAPNG)"
+2026-12-02T03:33:51.073893Z,fb-diag,0.2.1,0,0,https://github.com/Huckcity/fieldbench,"ISO 14229-1 UDS client & virtual ECU server, OBD-II SAE J1979, XCP calibration, and diagnostic sequencer"
+2026-12-02T03:33:55.775971Z,fb-sim,0.2.1,0,0,https://github.com/Huckcity/fieldbench,"Deterministic discrete-event CAN/CAN-FD bus simulator, Restbus generator, fault injection, FBS scripting VM, CAPL transpiler, and EV-600 digital twin"
+2026-12-02T03:34:13.967078Z,opentsm,0.0.0,0,0,,OpenTSM placeholder crate
+2026-12-02T03:34:18.215815Z,crucible-codegen-dart,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Dart client package generation for Crucible API models
+2026-12-02T03:35:33.010807Z,ng-gateway-error,0.2.0,0,0,https://github.com/shiyuecamus/ng-gateway,Stable Gateway request and native-extension failure contracts
+2026-12-02T03:35:50.655251Z,ng-gateway-models,0.2.0,0,0,https://github.com/shiyuecamus/ng-gateway,"Shared Gateway values, samples, and clock provenance"
+2026-12-02T03:36:01.218902Z,ng-gateway-plugin-wire,0.2.0,0,0,https://github.com/shiyuecamus/ng-gateway,Public wire envelope types for NG Gateway plugins
+2026-12-02T03:37:20.715489Z,fb-assert,0.2.1,0,0,https://github.com/Huckcity/fieldbench,"Signal Temporal Logic (STL/MTL) robustness evaluator, bus conformance assertions, trace regression diff, and JUnit/SARIF/HTML reports"
+2026-12-02T03:39:11.470112Z,order,0.1.1,0,0,https://github.com/kylestang/order,A simple tool to reorder command line arguments for other programs
+2026-12-02T03:44:16.350703Z,crucible-codegen-docs,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Service API reference documentation from the lowered Crucible IR
+2026-12-02T03:49:23.12694Z,postshiba-laravel,0.1.0,0,0,https://github.com/postshiba/postshiba-laravel-rust,"PostShiba mail driver for Laravel for Rust: send email through PostShiba, call the API, and receive verified delivery webhooks."
+2026-12-02T03:50:42.236031Z,hispark-sys,0.1.0-alpha.1,0,0,,Raw Rust bindings for the fixed HiDiTing C SDK ABI
+2026-12-02T03:51:11.433432Z,hispark-hal,0.1.0-alpha.1,0,0,,Peripheral ownership and board resources for HiSpark Rust applications
+2026-12-02T03:51:51.849496Z,flm-audio,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Pure-Rust cross-platform PocketTTS neural speech synthesis, RVQ audio vocoder, and polyphase sinc resampler for ferrisLM."
+2026-12-02T03:54:22.723042Z,crucible-codegen-go,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Go client package generation for Crucible API models
+2026-12-02T03:57:29.291136Z,hispark-rt,0.1.0-alpha.1,0,0,,Application entry macro for the HiSpark C loader
+2026-12-02T03:58:36.973118Z,hispark-embassy,0.1.0-alpha.1,0,0,,Embassy executor on HiDiTing V100 OSAL
+2026-12-02T03:58:40.986686Z,hispark-storage,0.1.0-alpha.1,0,0,,NOR flash and SDK filesystem access for HiSpark applications
+2026-12-02T04:01:17.981064Z,proto-packet-parse,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in parsing ProtoPacket schema files.
+2026-12-02T04:01:18.431528Z,proto-packet-tree,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This library provides the ProtoPacket semantic schema tree.
+2026-12-02T04:01:19.233286Z,proto-packet-gen,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in generating code from ProtoPacket schemas.
+2026-12-02T04:01:19.635598Z,proto-packet-link,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in linking ProtoPacket projects.
+2026-12-02T04:01:20.108219Z,proto-packet-validate,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in validating parsed ProtoPacket schema files.
+2026-12-02T04:01:32.934594Z,cbpf-assembly,0.1.0,0,0,https://github.com/oldienki/cbpf-assembly,"Zero-dependency no_std classic BPF (cBPF) assembler, macro DSL, and VM for Linux"
+2026-12-02T04:04:16.529606Z,crucible-codegen-java,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Java client package generation for Crucible API models
+2026-12-02T04:08:59.544511Z,proto-packet-compile,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in compiling ProtoPacket projects.
+2026-12-02T04:12:22.145304Z,reynotech-laravel-approvals,0.0.0,0,0,https://github.com/reynotech/laravel-approvals-rust,"Approval workflows for laravel-rust models: capture a pending change, gate it behind N approvers and disapprovers, and apply the diff once approved (port of reynotech/laravel-approvals)"
+2026-12-02T04:14:15.905374Z,crucible-codegen-jsonschema,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Standalone JSON Schema Draft 2020-12 from Crucible's lowered IR
+2026-12-02T04:14:24.966319Z,laravel-approvals,0.1.0,0,0,https://github.com/reynotech/laravel-approvals-rust,"Approval workflows for laravel-rust models: capture a pending change, gate it behind N approvers and disapprovers, and apply the diff once approved (port of reynotech/laravel-approvals)"
+2026-12-02T04:16:27.278817Z,proto-packet-cli,0.1.0,0,0,https://github.com/proto-packet/proto-packet,This crate provides the ProtoPacket command-line interface.
+2026-12-02T04:18:47.772534Z,bes-errors,0.0.0,0,0,https://github.com/beyondessential/bestool/tree/main/crates/errors,BES tooling: application error type and error-chain rendering
