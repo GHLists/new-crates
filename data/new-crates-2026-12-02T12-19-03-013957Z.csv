@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T11:22:14.413857Z,laravel-horizon,0.0.0,0,0,https://github.com/rivervo/laravel-horizon,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T11:22:53.376636Z,datafusion-hash-grouped-order,0.56.0,0,0,https://github.com/datafusion-contrib/datafusion-match-recognize,Hash-grouped per-partition ordering operator and engine for Apache DataFusion
+2026-12-02T11:22:55.871106Z,datafusion-match-recognize,0.56.0,0,0,https://github.com/datafusion-contrib/datafusion-match-recognize,MATCH_RECOGNIZE extension for DataFusion
+2026-12-02T11:24:25.802977Z,axum-lands,0.1.0,0,0,https://github.com/daaku/axum-lands,"Listen and serve for axum: systemd socket activation, PORT/ADDR from the environment, and graceful shutdown."
+2026-12-02T11:24:31.023663Z,mdr-cli,0.1.0-alpha.1,0,0,https://github.com/sjtwc/mdr,"A fast, native Markdown reader for Kitty-compatible terminals"
+2026-12-02T11:25:11.074021Z,axum-livereload,0.1.0,0,0,https://github.com/daaku/axum-livereload,Reload the browser when an axum server restarts.
+2026-12-02T11:25:39.170371Z,meowz-rules,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Rule matching engine and parser (domain, IP-CIDR, GeoIP, process, logic) for the MeowZ proxy kernel."
+2026-12-02T11:27:01.742665Z,webpush,0.1.0,0,0,https://github.com/daaku/webpush-rs,"Web Push (VAPID and aes128gcm encryption) as plain http::Requests, for any HTTP client."
+2026-12-02T11:27:47.987786Z,laravel-sendgrid,0.1.0,0,0,https://github.com/ozkanozcan/laravel-sendgrid-rust,"OzSuite: SendGrid mail transport for Laravel Rust, with a framework-independent SendGrid v3 Mail Send client"
+2026-12-02T11:32:22.627559Z,laravel-pulse,0.0.0,0,0,https://github.com/rivervo/laravel-pulse,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T11:33:53.427323Z,emailvalidator,0.1.1,0,0,https://github.com/harungecit/rust-email-validator,"Email validation and disposable email detection: 148,000+ disposable domains (updated daily, false-positive filtered), MX/DNS, RFC & spoof checks, role-based and typo detection, SMTP verification. Ru…"
+2026-12-02T11:35:19.879505Z,gram-frame,0.1.0,0,0,https://github.com/gram-data/gram-frame,"The semantic layer of the gram notation: a flat, graph-neutral element table (the frame), derived graph view, provenance, profiles, and lowering"
+2026-12-02T11:35:31.71157Z,laravel-rust-email-validator,0.1.1,0,0,https://github.com/harungecit/rust-email-validator,"Email validation and disposable email detection for Laravel for Rust: async validation rules (#[validate(NotDisposableEmail)]), a service provider, email-validator:* commands and scheduled list sync.…"
+2026-12-02T11:35:39.776199Z,meowz-dns,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"DNS resolver, cache, snooping (IP to domain), and FakeIP for the MeowZ proxy kernel."
+2026-12-02T11:35:47.581297Z,gram-frame-cli,0.1.0,0,0,https://github.com/gram-data/gram-frame,The gram-frame command: check gram files and inspect their frames
+2026-12-02T11:35:52.956611Z,mimiq-derive,0.1.0,0,0,https://github.com/joelbieli/mimiq,`#[derive(Config)]` for Mimiq config files.
+2026-12-02T11:35:53.453384Z,mimiq-syntax,0.1.0,0,0,https://github.com/joelbieli/mimiq,"Lexer, error-tolerant parser and lossless syntax tree for Mimiq config files."
+2026-12-02T11:35:55.83301Z,mimiq-schema,0.1.0,0,0,https://github.com/joelbieli/mimiq,Schema representation for Mimiq config files.
+2026-12-02T11:35:58.298769Z,mimiq-check,0.1.0,0,0,https://github.com/joelbieli/mimiq,Validation of Mimiq config files against a schema.
+2026-12-02T11:36:01.041294Z,mimiq,0.1.0,0,0,https://github.com/joelbieli/mimiq,Typed configuration files: load Mimiq (.mmq) config files into Rust types.
+2026-12-02T11:38:56.770311Z,laravel-purifier,0.1.0,0,0,https://github.com/ozkanozcan/laravel-purifier-rust,"OzSuite: HTML sanitizing for Laravel Rust: named profiles, allowed tags, attributes and URL schemes, link rel handling, request input helpers and a view filter"
+2026-12-02T11:44:13.205932Z,cx-sha2,1.0.0-rc.1,0,0,https://github.com/cxhq/crypto,"SHA-256, SHA-384, and SHA-512 with portable and accelerated backends."
+2026-12-02T11:44:19.823775Z,speedyspec-wp-users-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's users contracts: roles and capabilities, their store, surfaces, ports and errors."
+2026-12-02T11:44:44.967128Z,tsdb-blockset,0.1.0,0,0,https://github.com/zhuyanxi/tsdb-blockset,"Query layer over multiple immutable Prometheus TSDB blocks: block catalog, time-range selection, cross-block series merge and lazy sample streams"
+2026-12-02T11:45:42.665992Z,meowz-proxy,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Proxy protocol implementations (Shadowsocks, Trojan, VLESS, ...) and groups for the MeowZ proxy kernel."
+2026-12-02T11:45:44.410144Z,laravel-saloon,0.1.1,0,0,https://github.com/hsanJaballi/laravel-rust-saloon,"Saloon-style API integrations for Laravel Rust: connectors, requests, pagination, OAuth2, caching, rate limits and mocking, built on the laravel::http::client."
+2026-12-02T11:47:55.964687Z,architectura-core,0.1.0,0,0,https://github.com/valeria-org/architectura,"IR-agnostic instruction-semantics framework: the IrEmitter trait, micro-op VM, operation vocabulary, architecture manifests, and decoder contracts."
+2026-12-02T11:48:16.164487Z,architectura-lang,0.1.0,0,0,https://github.com/valeria-org/architectura,Asem: the Architectura Semantics source language compiler and build.rs driver.
+2026-12-02T11:48:34.924149Z,tauri-plugin-gamecenter,0.2.0,0,0,https://github.com/shbmx/tauri-plugin-gamecenter,"Apple Game Center (GameKit) for Tauri apps: sign-in, leaderboards, achievements and the dashboard on iOS and macOS."
+2026-12-02T11:48:53.608262Z,predsync-schema,0.1.0-rc.4,0,0,https://github.com/tgodfrey0/predsync,Deterministic low-bandwidth predictor-state synchronisation
+2026-12-02T11:48:57.491176Z,architectura,0.1.0,0,0,https://github.com/valeria-org/architectura,"Standalone, IR-agnostic instruction semantics for lifting, executing, simplifying, and verifying machine code and VM bytecode."
+2026-12-02T11:48:57.962507Z,predsync-core,0.1.0-rc.4,0,0,https://github.com/tgodfrey0/predsync,Deterministic low-bandwidth predictor-state synchronisation
+2026-12-02T11:49:05.748089Z,predsync-compiler,0.1.0-rc.4,0,0,https://github.com/tgodfrey0/predsync,Deterministic low-bandwidth predictor-state synchronisation
+2026-12-02T11:49:10.290941Z,predsync,0.1.0-rc.4,0,0,https://github.com/tgodfrey0/predsync,Deterministic low-bandwidth predictor-state synchronisation
+2026-12-02T11:50:00.418408Z,senate-acp,0.18.0,0,0,https://github.com/oops-rs/senate,"A terminal-free Agent Client Protocol (ACP v1) client: JSON-RPC over stdio, the session state machine, fs and terminal handlers, and a permission policy, driven by typed commands and events."
+2026-12-02T11:50:59.96688Z,laravel-turkiye,0.1.0,0,0,https://github.com/ozkanozcan/laravel-turkiye-rust,"OzSuite: Turkish provinces, districts, neighbourhoods and postal codes (il, ilçe, mahalle, posta kodu) for Laravel Rust"
+2026-12-02T11:51:45.191221Z,KikoConf,0.0.1,0,0,https://github.com/Pijook/KikoConf,Simple package for managing configuration file
+2026-12-02T11:52:20.458919Z,tauri-plugin-play-games-services,0.1.0,0,0,https://github.com/shbmx/tauri-plugin-play-games-services,"Google Play Games Services (v2) for Tauri apps: sign-in, leaderboards, achievements and the Play Games screens on Android."
+2026-12-02T11:52:47.786892Z,flowcull,0.1.0,0,0,https://github.com/RalfG/FlowCull,Fast photo culling with raw/JPEG pair support
+2026-12-02T11:54:07.992263Z,rprompts,0.1.1,0,0,https://github.com/rhighs/rprompts,Zero-dependency Rust port of @clack/prompts.
+2026-12-02T11:55:44.715941Z,meowz-config,1.0.0,0,0,https://github.com/BryanHeBY/meowz,YAML configuration parsing for the MeowZ proxy kernel.
+2026-12-02T11:59:03.499579Z,laravel-rs-toolbar,0.1.0,0,0,https://github.com/CodeWithDennis/laravel-rs-toolbar,Extensible developer inspector toolbar for laravel-rust applications
+2026-12-02T11:59:39.165241Z,web-transporter,0.0.0,0,0,https://github.com/nekomakura-nyan/transporter,Reserved name for the web-transporter Rust facade
+2026-12-02T12:00:46.358275Z,grpc-sans-io,0.1.0,0,0,https://github.com/Vidpic/grpc-sans-io,"no_std gRPC over HTTP/2, sans-IO: server and client, unary and streaming calls"
+2026-12-02T12:00:49.172129Z,grpc-sans-io-build,0.1.0,0,0,https://github.com/Vidpic/grpc-sans-io,"Code generator for grpc-sans-io: typed service traits, dispatchers and client helpers from .proto files (prost-build)"
+2026-12-02T12:03:18.102274Z,testsurfer,0.4.0,0,0,https://github.com/frane/testsurfer,"End-to-end tests for the web in Rust, with Playwright's locators and web-first assertions, on the web view the OS already ships (via vibesurfer)."
+2026-12-02T12:03:41.1863Z,tmkr-sdk,0.0.0,0,0,,Where to install the TMKR SDK from: TMKR's package registry
+2026-12-02T12:03:43.196372Z,laravel-world,0.1.0,0,0,https://github.com/ozkanozcan/laravel-world-rust,"OzSuite: World countries, states and cities with localized names, lookups and nearest-city search for Laravel Rust, with optional database seeding"
+2026-12-02T12:04:29.702898Z,novel-shared,0.7.0,0,0,https://github.com/taidge/novel,Shared configuration and data types for Novel.
+2026-12-02T12:04:30.767517Z,novel-core,0.7.0,0,0,https://github.com/taidge/novel,Core static site generation engine for Novel.
+2026-12-02T12:05:44.259986Z,meowz-tunnel,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Core routing engine (TCP/UDP relay, rule dispatch, connection statistics) for the MeowZ proxy kernel."
+2026-12-02T12:06:15.651528Z,laravel-iban,0.1.0,0,0,https://github.com/ozkanozcan/laravel-iban-rust,"OzSuite: IBAN and BIC/SWIFT validation, formatting and SEPA checks for Laravel Rust: validation rules, config and a template filter"
+2026-12-02T12:12:56.045216Z,stynx-remote,0.35.0,0,0,https://github.com/maulanasdqn/stynx-code,"Remote machines for stynx-code: SSH hosts, the stynx serve daemon, agents, terminals, files, and git"
+2026-12-02T12:13:26.150084Z,xph,0.1.0,0,0,https://github.com/sijad/xph,Runtime for xph components compiled to Rust
+2026-12-02T12:13:57.484983Z,xpanse-runes,0.1.0,0,0,https://github.com/KOEGlike/hackxpansion-nes-emulator,"RuNES NES emulation core, optimized for microcontrollers like the hackxpansion console"
+2026-12-02T12:14:36.891201Z,siftvulkan,0.1.0,0,0,,"Memory-safe, ergonomic, zero-dependency, security-hardened Vulkan 1.0-1.3 frontend for Rust"
+2026-12-02T12:15:07.395603Z,nes-emulator-app,0.1.0,0,0,https://github.com/KOEGlike/hackxpansion-nes-emulator,NES emulator app for the hackxpansion console
+2026-12-02T12:15:54.818882Z,meowz-listener,1.0.0,0,0,https://github.com/BryanHeBY/meowz,Inbound protocol listeners (Mixed/HTTP/SOCKS5/TProxy/TUN) for the MeowZ proxy kernel.
+2026-12-02T12:16:47.71307Z,cx-sha3,1.0.0-rc.1,0,0,https://github.com/cxhq/crypto,"SHA3-256, SHA3-512, SHAKE128, and SHAKE256 in no_std Rust."
+2026-12-02T12:18:52.670116Z,laravel-vat,0.1.0,0,0,https://github.com/ozkanozcan/laravel-vat-rust,"OzSuite: VAT number validation (EU, UK, CH, NO), VIES and HMRC checks, VAT rates and exact decimal calculations for Laravel Rust"
