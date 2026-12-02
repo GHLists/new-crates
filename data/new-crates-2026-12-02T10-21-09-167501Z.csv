@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T09:22:08.157129Z,laravel-passkey,0.1.0,0,0,https://github.com/rivervo/laravel-passkey,Passwordless authentication with WebAuthn passkeys for Laravel Rust: a port of Laravel Passkeys.
+2026-12-02T09:23:05.561608Z,ogeom-fit,0.22.0,0,0,https://github.com/gilbertorconde/ogeom-rs,"Fitting and reading of measured points and meshes: primitive fits, zones, curve networks, registration"
+2026-12-02T09:23:11.324898Z,ogeom-recon,0.22.0,0,0,https://github.com/gilbertorconde/ogeom-rs,"A B-rep solid from a triangle mesh: regions recognized, fitted and built into faces"
+2026-12-02T09:23:53.386039Z,laravel-telegram,0.1.1,0,0,https://github.com/ozkanozcan/laravel-telegram-rust,"OzSuite: Telegram Bot notification channel for Laravel Rust, with a framework-independent Bot API client"
+2026-12-02T09:35:02.620771Z,tuikusto,0.1.0,0,0,https://github.com/christianhelle/tuikusto,Terminal user interface for Azure Data Explorer (Kusto)
+2026-12-02T09:39:54.635874Z,laravel-whatsapp,0.1.0,0,0,https://github.com/ozkanozcan/laravel-whatsapp-rust,"OzSuite: WhatsApp Business Cloud API notification channel for Laravel Rust, with a framework-independent client"
+2026-12-02T09:40:12.42447Z,laravel-twilio,0.1.0,0,0,https://github.com/ozkanozcan/laravel-twilio-rust,"OzSuite: Twilio SMS, MMS, WhatsApp and voice call notification channel for Laravel Rust, with a framework-independent REST client"
+2026-12-02T09:40:30.152183Z,laravel-netgsm,0.1.0,0,0,https://github.com/ozkanozcan/laravel-netgsm-rust,"OzSuite: NetGSM SMS notification channel for Laravel Rust, with a framework-independent REST v2 client"
+2026-12-02T09:40:37.744374Z,laravel-sluggable,0.1.0,0,0,https://github.com/rivervo/laravel-sluggable,Easy creation of slugs for your Laravel Rust models: a port of cviebrock/eloquent-sluggable.
+2026-12-02T09:40:47.747511Z,laravel-iletimerkezi,0.1.0,0,0,https://github.com/ozkanozcan/laravel-iletimerkezi-rust,"OzSuite: İleti Merkezi SMS notification channel for Laravel Rust, with a framework-independent JSON API client"
+2026-12-02T09:41:01.650833Z,noname,0.2.36,0,0,https://github.com/Silvertree2010/noname,"A quiet terminal UI (TUI) for Claude Code, written in Rust"
+2026-12-02T09:41:04.514933Z,laravel-qrcode,0.1.0,0,0,https://github.com/ozkanozcan/laravel-qrcode-rust,"OzSuite: QR code generation for Laravel Rust: fluent builder, SVG and PNG output, data helpers, view function and response helpers"
+2026-12-02T09:42:42.066514Z,laravel-tags,0.1.0,0,0,https://github.com/rivervo/laravel-tags,Add tags and taggable behaviour to your Laravel Rust models: a port of spatie/laravel-tags.
+2026-12-02T09:44:50.454953Z,laravel-barcode,0.1.0,0,0,https://github.com/ozkanozcan/laravel-barcode-rust,"OzSuite: 1D barcode generation for Laravel Rust: Code 128, Code 39, EAN, UPC, ITF and Codabar as SVG and PNG, with view functions and response helpers"
+2026-12-02T09:46:16.81814Z,offrig-protocol,0.2.0,0,0,https://github.com/spiritledsoftware/offrig,"Wire framing, yamux session seam, and RPC types shared by offrig and offrigd"
+2026-12-02T09:46:33.836924Z,offrigd,0.2.0,0,0,https://github.com/spiritledsoftware/offrig,Static Linux Worker binary running inside offrig Sandboxes
+2026-12-02T09:47:38.775481Z,offrig,0.2.0,0,0,https://github.com/spiritledsoftware/offrig,Provider-agnostic CLI for offloading commands onto snapshotted remote containers and VMs
+2026-12-02T09:48:43.008678Z,tuselib,0.16.1,0,0,https://github.com/ethanhamilthon/tuselib,"Tuse agent core: a headless AI coding agent engine driven by requests and events, scriptable with Lua"
+2026-12-02T09:52:13.327192Z,cairo-lang-casm-run,2.23.0-rc.0,0,0,https://github.com/starkware-libs/cairo/,Execution of CASM hints on the Cairo VM.
+2026-12-02T09:52:51.301933Z,laravel-honeypot,0.1.0,0,0,https://github.com/rivervo/laravel-honeypot,Preventing spam submitted through forms for Laravel Rust: a port of spatie/laravel-honeypot.
+2026-12-02T09:55:23.873126Z,sayhisort,0.1.0,0,0,https://github.com/grafi-tt/sayhisort,"Fast, in-place and stable sort, which works in no_std without allocation"
+2026-12-02T09:56:12.896516Z,laravel-sqids,0.1.0,0,0,https://github.com/ozkanozcan/laravel-sqids-rust,"OzSuite: Sqids for Laravel Rust: named connections, a container singleton, encode and decode helpers and route model binding by encoded id"
+2026-12-02T09:56:25.531679Z,midas-macros,0.8.0,0,0,https://github.com/ffimnsr/midas,Procedural macros for the midas migration library
+2026-12-02T09:57:15.169763Z,midas-schema,0.8.0,0,0,https://github.com/ffimnsr/midas,"Schema DSL, code generation, and offline SQLx metadata for Midas"
+2026-12-02T09:58:49.325327Z,poly-verifier,0.1.0,0,0,https://github.com/ludoprgrm/poly-verifier,"A simple library to verify serial numbers for a given software identified by a given string with an expiration date. For simple protection, offline usage, without keypairs, and no others dependencies."
+2026-12-02T09:59:31.83786Z,contract-units,1.0.0,0,0,https://github.com/occam-trading/contract-units,Fixed-point price and quantity types for prediction-market and event-contract venues
+2026-12-02T10:02:29.235869Z,mermaid-ink-rs,0.1.0,0,0,https://github.com/KrabsWong/mermaid-ink-rs,Pure Rust Mermaid diagram renderer with ELK orthogonal rounded routing and built-in themes (no JS runtime)
+2026-12-02T10:02:59.73855Z,laravel-responsecache,0.0.0,0,0,https://github.com/rivervo/laravel-responsecache,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T10:07:09.577293Z,perk-config,0.0.0,0,0,https://github.com/nicholas-johnson/rust-kit,"Placeholder for the perk.toml schema shared by the Perk web framework's compiler, runtime and CLI."
+2026-12-02T10:07:12.13562Z,perk-compiler,0.0.0,0,0,https://github.com/nicholas-johnson/rust-kit,"Placeholder for the Perk page compiler, which turns .perk files into a native Rust renderer and browser JavaScript."
+2026-12-02T10:07:14.422774Z,perk,0.0.0,0,0,https://github.com/nicholas-johnson/rust-kit,"Placeholder for Perk, a small web framework: Rust-rendered pages with just enough JavaScript."
+2026-12-02T10:07:16.710496Z,perk-cli,0.0.0,0,0,https://github.com/nicholas-johnson/rust-kit,"Placeholder for the perk command, which creates Perk apps and runs a reloading development server."
+2026-12-02T10:07:34.413636Z,laravel-hashids,0.1.0,0,0,https://github.com/ozkanozcan/laravel-hashids-rust,"OzSuite: Hashids for Laravel Rust, compatible with PHP vinkla/hashids ids: named connections, a container singleton, helpers and route model binding by encoded id"
+2026-12-02T10:08:08.498991Z,laravel-rust-enums-macros,0.1.0,0,0,https://github.com/osama-98/laravel-rust-enums,Derive macros for laravel-rust-enums. Use them through the laravel-rust-enums crate.
+2026-12-02T10:08:11.60495Z,laravel-rust-enums,0.1.0,0,0,https://github.com/osama-98/laravel-rust-enums,"Translatable enums for Laravel Rust: labels per locale, select options, and case helpers."
+2026-12-02T10:08:28.052481Z,poly-generator,0.1.0,0,0,https://github.com/ludoprgrm/poly-generator,"A simple library to compute serial numbers for a given software identified by a given string with an expiration date. For simple protection, offline usage, without keypairs, and no others dependencie…"
+2026-12-02T10:13:08.840526Z,laravel-impersonate,0.0.0,0,0,https://github.com/rivervo/laravel-impersonate,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T10:17:08.033861Z,monaco-yaml,0.0.0,0,0,https://github.com/ctron/monaco-wasm,Optional YAML module for monaco-wasm (placeholder; the real crate ships with monaco-wasm 0.2.0)
+2026-12-02T10:19:02.706383Z,laravel-geoip,0.1.0,0,0,https://github.com/ozkanozcan/laravel-geoip-rust,"OzSuite: IP geolocation for Laravel Rust: MaxMind GeoLite2 database and web service, ipinfo.io and ip-api.com drivers with fallback, caching and a geoip:update command"
