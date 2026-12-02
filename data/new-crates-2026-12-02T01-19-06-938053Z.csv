@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T00:21:26.872969Z,axion-macros,0.0.5,1,1,https://github.com/Yrrrrrf/axion,"Procedural macros for Axion (#[axion_authorizer], #[axion_context], #[derive(AxionResource)])"
+2026-12-02T00:21:28.022444Z,axion-postgres,0.0.5,0,0,https://github.com/Yrrrrrf/axion,PostgreSQL driver plugin for Axion
+2026-12-02T00:21:28.567701Z,axion-server,0.0.5,0,0,https://github.com/Yrrrrrf/axion,"Driver-agnostic Axum HTTP runtime, matchit router, and OpenAPI/Scalar/Swagger/ReDoc docs for Axion"
+2026-12-02T00:21:29.033797Z,axion-sqlite,0.0.5,0,0,https://github.com/Yrrrrrf/axion,SQLite driver plugin for Axion
+2026-12-02T00:21:29.588451Z,axion-surrealql,0.0.5,0,0,https://github.com/Yrrrrrf/axion,SurrealDB 4.0.1 (SurrealQL) driver plugin for Axion
+2026-12-02T00:24:32.17668Z,cdk-rsx-candid,0.10.38,0,0,https://github.com/3V-Interactive/cdk-rsx,Candid is an interface description language (IDL) for interacting with canisters running on the Internet Computer.
+2026-12-02T00:26:07.914646Z,axion-turso,0.0.5,0,0,https://github.com/Yrrrrrf/axion,Turso Database (v0.7.2) driver plugin for Axion
+2026-12-02T00:27:24.653201Z,sashiko-notes-pack,0.1.0,0,0,https://github.com/sashiko-dev/sashiko,Build-time packer and runtime unpacker for bundled Sashiko code-notes crates
+2026-12-02T00:27:33.707702Z,sashiko-linux-notes-6-18,0.1.0,0,0,https://github.com/sashiko-dev/sashiko,Bundled Linux 6.18 code notes for Sashiko
+2026-12-02T00:27:42.813452Z,sashiko-linux-notes-7-3,0.1.0,0,0,https://github.com/sashiko-dev/sashiko,Bundled Linux 7.3 code notes for Sashiko
+2026-12-02T00:31:43.52453Z,usagi-object,0.6.0,0,0,https://github.com/DarklightGames/usagi,"Unreal Engine 2 objects' properties and values: class layouts, default properties and their text"
+2026-12-02T00:33:06.175504Z,united-kingdom-national-insurance-number,0.1.0,0,0,https://github.com/publicprojects-io/united-kingdom-national-insurance-number-with-rust,"Validate the National Insurance Number (NINO) of United Kingdom: format, embedded date and check digit where published."
+2026-12-02T00:34:37.571544Z,cdk-rsx-collections,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Owner-scoped persistent collections for Nyxus and Hylix
+2026-12-02T00:36:11.989864Z,opm_model,0.2.1,0,0,https://github.com/OpenJUIZ/juiz_opm,"OPM (ISO 19450) metamodel, the juiz_opm XML interchange format and the core well-formedness checks"
+2026-12-02T00:36:13.734782Z,opm_opl,0.2.1,0,0,https://github.com/OpenJUIZ/juiz_opm,"juiz-OPL (the English Object-Process Language of juiz_opm): parse, check, write in canonical form, convert to and from the XML"
+2026-12-02T00:36:15.400404Z,opm_graph,0.2.1,0,0,https://github.com/OpenJUIZ/juiz_opm,"Draw OPM (ISO 19450) models of juiz_opm as diagrams: Graphviz DOT, and SVG through Graphviz"
+2026-12-02T00:36:17.128034Z,juiz_opm,0.2.1,0,0,https://github.com/OpenJUIZ/juiz_opm,"Convert juiz system confs and running Systems to and from juiz-OPL / the juiz_opm XML, and check the juiz rules J1 to J13"
+2026-12-02T00:43:55.706945Z,nsh-gpu,0.8.0,0,0,https://github.com/longbridge/nsh,"GPU views: the renderers an app writes with wgpu to draw a view's box every frame, on a thread of their own."
+2026-12-02T00:44:17.634203Z,flm-common,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Core types, configuration, and data structures for ferrisLM"
+2026-12-02T00:44:42.945123Z,cdk-rsx-engine-minima,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Fixed-width stable block storage for cdk-rsx
+2026-12-02T00:45:05.535934Z,flm-vcs,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"In-process Jujutsu (jj-lib architecture) workspace VCS engine, TurnVcsGuard snapshot sandwich, WorkspaceContainmentSandbox, and algebraic N-way tree merging for ferrisLM"
+2026-12-02T00:45:34.536171Z,laravel-phone-rust,0.1.0,0,0,https://github.com/mischasigtermans/laravel-phone-rust,"Phone number validation, formatting and database columns for Laravel for Rust"
+2026-12-02T00:45:41.822852Z,laravel-two-factor-rust,0.1.0,0,0,https://github.com/mischasigtermans/laravel-two-factor-rust,"Two-factor authentication with one-time codes from an authenticator app, for Laravel for Rust"
+2026-12-02T00:45:53.025972Z,flm-safetensors,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,Hardened safetensors parsing and zero-copy mmap tensor access for ferrisLM
+2026-12-02T00:46:49.227064Z,flm-tokenizer,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,BPE Tokenizer and chat template rendering for ferrisLM
+2026-12-02T00:47:33.444886Z,graph-device,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"GPU-free coprocessor seam abstractions, prepared graphs, tickets, and oracle tiers for ferrisLM"
+2026-12-02T00:47:59.265913Z,channel-masque,0.10.2,0,0,https://github.com/seera-networks/ISEKAI-link,"MASQUE CONNECT-UDP over HTTP/3: relay legs for ISEKAI P2P Connect, and the UDP-to-QUIC bridge at each end of one."
+2026-12-02T00:48:46.925712Z,flm-get,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,Model repository downloader and acquisition client for Hugging Face and compatible providers in ferrisLM
+2026-12-02T00:50:53.524108Z,laravel-telegram-channel,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-channels,Community notification channel for Laravel for Rust: Telegram. Work in progress.
+2026-12-02T00:50:56.6838Z,laravel-discord-channel,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-channels,Community notification channel for Laravel for Rust: Discord. Work in progress.
+2026-12-02T00:50:59.901369Z,laravel-fcm-channel,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-channels,Community notification channel for Laravel for Rust: Firebase Cloud Messaging. Work in progress.
+2026-12-02T00:51:03.220285Z,laravel-webpush-channel,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-channels,Community notification channel for Laravel for Rust: Web Push. Work in progress.
+2026-12-02T00:52:59.273782Z,jingzhe-http,0.1.0,0,0,https://github.com/Jixiangup/jingzhe,惊蛰的异步 HTTP 传输层，支持 reqwest 和 ureq 后端
+2026-12-02T00:52:59.848581Z,jingzhe-macros,0.1.0,0,0,https://github.com/Jixiangup/jingzhe,惊蛰 Telegram Bot API 库的过程宏
+2026-12-02T00:53:01.604181Z,jingzhe,0.1.0,0,0,https://github.com/Jixiangup/jingzhe,惊蛰：声明式、异步、类型安全的 Rust Telegram Bot API 库
+2026-12-02T00:53:22.515651Z,quickjs-capi,0.12.0,0,0,https://github.com/qiuzhanghua/quickjs-rs,C ABI compatibility layer: the QuickJS C API on top of the pure-Rust engine
+2026-12-02T00:53:41.458024Z,ubl-invoice,0.1.0,0,0,https://github.com/brtdv/ubl-invoice,"Create, read and validate UBL 2.1 documents such as Peppol BIS invoices and credit notes"
+2026-12-02T00:53:43.154253Z,laravel-two-factor,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-auth,Community two-factor authentication (TOTP and recovery codes) for Laravel for Rust. Work in progress.
+2026-12-02T00:54:04.174868Z,rs-embedding-inference,0.1.0,0,0,https://gitee.com/luzhihaoTestingLab/rs-embedding-inference.git,"Pure-Rust sentence embedding inference engine for all-MiniLM-L6-v2, with an optional OpenAI-compatible HTTP server"
+2026-12-02T00:54:48.061585Z,cdk-rsx-memory-abi,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Retained-memory layout contracts for CDK RSX
+2026-12-02T00:55:10.420526Z,uruguay-cedula-de-identidad,0.1.0,0,0,https://github.com/publicprojects-io/uruguay-cedula-de-identidad-with-rust,"Validate the Identity Card Number of Uruguay: format, embedded date and check digit where published."
+2026-12-02T00:55:41.314883Z,flm-quant,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"4-bit affine quantization, CPU dequantization, and quantized matmul for ferrisLM"
+2026-12-02T00:58:03.872964Z,bevy_exto_assets,0.1.2,0,0,https://github.com/mholiv/bevy_exto_assets,Pure-Rust Bevy plugin that packs assets into deterministic compressed and encrypted external bucket files at build time
+2026-12-02T00:58:17.130568Z,sapphire-framework-net,0.29.2,0,0,https://github.com/sapphire-turtle/sapphire-framework,"Peer layer of sapphire-framework: iroh transport, pairing, Hello and the primary-device election"
+2026-12-02T01:00:58.924857Z,laravel-passkeys,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-auth,Community passkey (WebAuthn) login for Laravel for Rust. Work in progress.
+2026-12-02T01:04:06.898971Z,laravel-rust-tenancy,0.1.0-beta.1,0,0,https://github.com/jonobuilds/laravel-rust-tenancy,"An unofficial multi-tenancy package for Laravel Rust: a PostgreSQL database per tenant, checked on every query, failing closed."
+2026-12-02T01:04:54.028457Z,cdk-rsx-timers,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Async timers for CDK RSX canisters
+2026-12-02T01:06:13.54754Z,viet-nam-can-cuoc-cong-dan,0.1.0,0,0,https://github.com/publicprojects-io/viet-nam-can-cuoc-cong-dan-with-rust,"Validate the Citizen Identification Number (CCCD) of Viet Nam: format, embedded date and check digit where published."
+2026-12-02T01:06:25.264204Z,stackr-core,0.4.2,0,0,https://github.com/jasenmichael/stackr,"Core library for stackr, a declarative user-level tool manager"
+2026-12-02T01:06:46.054113Z,stackr-cli,0.4.2,0,0,https://github.com/jasenmichael/stackr,Declarative user-level tool manager
+2026-12-02T01:07:57.066295Z,ikigai-knowledge,0.1.2,0,0,https://github.com/ikigai-rs/ikigai-knowledge,"Grounded, cited answers over an organization's documents, as ikigai resources: source declarations, lifts, passages, drafts, entities and answers, each a resource under the caller's capability."
+2026-12-02T01:08:48.420432Z,stackr-gui,0.4.2,0,0,https://github.com/jasenmichael/stackr,stackr desktop window. Runs the stackr CLI.
+2026-12-02T01:09:45.68346Z,flm-agent,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Agent runtime, tool registry, security policy, and task execution for ferrisLM"
+2026-12-02T01:11:11.687366Z,laravel-api-tokens,0.0.0,0,0,https://github.com/mberatsanli/laravel-rust-auth,"Community API token authentication (hashed, scoped, expiring tokens) for Laravel for Rust. Work in progress."
+2026-12-02T01:13:54.528964Z,laramod,0.0.1,0,0,,Laramod: modular Laravel without the magic. Placeholder reserving the name for Laramod tooling.
+2026-12-02T01:14:23.615675Z,neco-atproto-core,0.1.0,0,0,https://github.com/barineco/neco-atproto,core identifier and protocol primitives for at protocol
+2026-12-02T01:14:49.781428Z,neco-atproto-xrpc,0.1.0,0,0,https://github.com/barineco/neco-atproto,minimal xrpc transport and auth boundary for at protocol
+2026-12-02T01:14:56.036138Z,neco-atproto-identity,0.1.0,0,0,https://github.com/barineco/neco-atproto,offline fixture-based identity primitives for at protocol
+2026-12-02T01:14:59.093215Z,cdk-rsx,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Rust SDK for Internet Computer canisters
+2026-12-02T01:15:06.162676Z,neco-atproto-repo,0.1.0,0,0,https://github.com/barineco/neco-atproto,repository primitives for at protocol
+2026-12-02T01:15:16.509493Z,neco-atproto-sync,0.1.0,0,0,https://github.com/barineco/neco-atproto,sync and subscription helpers for at protocol
+2026-12-02T01:15:36.198583Z,trimtest-core,0.1.1,0,0,https://github.com/RabinApps/trimtest,"Selection engine for trimtest: fingerprints, change detection, the dependency map and test selection."
+2026-12-02T01:15:36.785557Z,trimtest-graph,0.1.1,0,0,https://github.com/RabinApps/trimtest,Import-graph and function-unit extraction for trimtest (tree-sitter).
+2026-12-02T01:15:37.845832Z,trimtest-adapters,0.1.1,0,0,https://github.com/RabinApps/trimtest,"Per-language adapters for trimtest: project detection, import graphs, runners and coverage recording."
+2026-12-02T01:15:39.622305Z,trimtest,0.1.1,0,0,https://github.com/RabinApps/trimtest,"Run only the tests a change can reach, across languages."
+2026-12-02T01:16:52.858882Z,flm-ops,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"GPU tensors, compute kernels, WGSL shaders, and CPU reference implementations for ferrisLM"
+2026-12-02T01:17:17.183553Z,yisrael-teudat-zehut,0.1.0,0,0,https://github.com/publicprojects-io/yisrael-teudat-zehut-with-rust,"Validate the Israeli Identity Number of Israel: format, embedded date and check digit where published."
