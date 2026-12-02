@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T10:23:18.556549Z,laravel-auditing,0.1.0,0,0,https://github.com/rivervo/laravel-auditing,Record the changes of your Laravel Rust models: a port of owen-it/laravel-auditing.
+2026-12-02T10:23:37.438014Z,cohabity,0.1.0,0,0,https://github.com/Kajiih/cohabity,"Lets your dotfiles and apps share JSON, JSONC, TOML, and YAML config files without silent overwrites"
+2026-12-02T10:27:35.072684Z,mediars,0.4.1,0,0,https://codeberg.org/mdft/mediars,"Serve images from a directory with on-the-fly resizing, a disk cache, and ETags."
+2026-12-02T10:28:00.877673Z,glint-shot,0.2.1,0,0,https://github.com/guitaripod/glint,"Fast screenshots for KDE Plasma Wayland, straight through KWin ScreenShot2"
+2026-12-02T10:30:51.002678Z,etars,0.2.0,0,0,https://codeberg.org/mdft/etars,"An Eta-like template parser written in Rust, optimized for performance"
+2026-12-02T10:30:56.528073Z,directurs,0.1.0,0,0,https://codeberg.org/mdft/directurs,"A lightweight Directus SDK for Rust (REST, GraphQL and realtime)"
+2026-12-02T10:31:48.969148Z,laravel-captcha,0.1.0,0,0,https://github.com/ozkanozcan/laravel-captcha-rust,"OzSuite: reCAPTCHA v2/v3, Cloudflare Turnstile and hCaptcha verification for Laravel Rust: validation rule, middleware and widget helper"
+2026-12-02T10:33:28.438419Z,laravel-settings,0.1.0,0,0,https://github.com/rivervo/laravel-settings,Store strongly typed application settings in Laravel Rust: a port of spatie/laravel-settings.
+2026-12-02T10:34:22.080227Z,blue-lang-ir,0.0.301,0,0,https://github.com/pleme-io/blue,"The type-preserving mid-level IR lowered from a checked program: postures, records, unions, capabilities and explicit seams for the stacked backends."
+2026-12-02T10:34:23.593986Z,blue-seam,0.0.301,0,0,https://github.com/pleme-io/blue,"The canonical flat ABI of the stacked backends plan (Phase 2): the two-tier layout engine, the canonical preorder writer, the iterative O(N) untrusted verifier, and the loan/ownership types across th…"
+2026-12-02T10:35:18.955331Z,gradelint,0.1.0,0,0,https://github.com/farming-labs/gradelint,Test that RL task graders can't be fooled.
+2026-12-02T10:43:01.036192Z,laravel-breadcrumbs,0.1.0,0,0,https://github.com/ozkanozcan/laravel-breadcrumbs-rust,"OzSuite: Named breadcrumbs with parents and parameters for Laravel Rust, rendered as Bootstrap 5 or Tailwind HTML and as JSON-LD BreadcrumbList"
+2026-12-02T10:43:36.683468Z,laravel-data,0.1.0,0,0,https://github.com/rivervo/laravel-data,Powerful data objects for Laravel Rust: a port of spatie/laravel-data.
+2026-12-02T10:51:22.246556Z,rhoella-dictionaries,0.1.0,0,0,https://github.com/rhoella/rhoella-dictionaries,"rhoella-dictionaries — the sealed dictionaries data package for the rhoella fleet: the audited number-profile vocabulary as checksum-sealed YAML (the neutral structure root, the language profiles, th…"
+2026-12-02T10:51:34.493313Z,compatifont-arimo-black-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Arimo Black CF, the open font that tracks the layout of Arial Black, compiled into the program."
+2026-12-02T10:51:45.135139Z,laravel-tenancy,0.1.0,0,0,https://github.com/rivervo/laravel-tenancy,Automatic multi-tenancy for Laravel Rust: a port of stancl/tenancy.
+2026-12-02T10:54:11.242457Z,laravel-slug,0.1.0,0,0,https://github.com/ozkanozcan/laravel-slug-rust,"OzSuite: URL slug generation for Laravel Rust: Turkish-aware transliteration, unique slugs and model integration"
+2026-12-02T10:54:18.046024Z,laravel-404to301,0.1.0,0,0,https://github.com/ozkanozcan/laravel-404to301-rust,OzSuite: Redirect 404 responses with 301/302 rules from the database and log missing URLs for Laravel Rust
+2026-12-02T11:01:54.520694Z,laravel-passport,0.0.0,0,0,https://github.com/rivervo/laravel-passport,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T11:02:41.64477Z,kirby-ocpp-http,0.9.0,0,0,https://github.com/archhaze24/kirby-ocpp,"HTTP control API plumbing shared by kirby-ocpp and kirby-csms: hardened listener, bearer and loopback auth, event ring and Server-Sent Events, and the HTTP client and MCP server of their ctl commands"
+2026-12-02T11:04:15.519469Z,meowz-common,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Core traits and types (ProxyAdapter, Rule, Metadata) for the MeowZ proxy kernel."
+2026-12-02T11:04:24.003536Z,meowz-trie,1.0.0,0,0,https://github.com/BryanHeBY/meowz,Domain trie for efficient pattern matching in the MeowZ proxy kernel.
+2026-12-02T11:04:46.145336Z,midas-migrate-cli,0.8.1,0,0,https://github.com/ffimnsr/midas,Do painless migration 🦀
+2026-12-02T11:04:47.056628Z,meowz-anytls,1.0.0,0,0,https://github.com/BryanHeBY/meowz,Vendored AnyTLS protocol implementation (madeye fork) for the MeowZ proxy kernel.
+2026-12-02T11:05:02.542446Z,meowz-lwip,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Vendored lwIP TCP/IP stack bindings (madeye fork, single-owner core) for the MeowZ proxy kernel."
+2026-12-02T11:05:11.740029Z,meowz-wireguard,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Vendored boringtun 0.7.1 WireGuard Noise implementation with ring replaced by RustCrypto, for the MeowZ proxy kernel."
+2026-12-02T11:05:24.28453Z,meowz-wgstack,1.0.0,0,0,https://github.com/BryanHeBY/meowz,Shared smoltcp/tokio plumbing for the MeowZ WireGuard outbound pump and inbound listener.
+2026-12-02T11:05:27.645957Z,laravel-mailgun,0.1.0,0,0,https://github.com/ozkanozcan/laravel-mailgun-rust,"OzSuite: Mailgun mail transport for Laravel Rust, with a framework-independent Mailgun send API client"
+2026-12-02T11:09:24.796292Z,hawdb-scheduler,0.42.0,0,0,https://github.com/nowledge-co/hawdb,Multi-level feedback scheduling for HawDB background and prioritized work
+2026-12-02T11:09:27.212543Z,hawdb-util,0.42.0,0,0,https://github.com/nowledge-co/hawdb,An embedded Rust graph database for local data-plane workloads
+2026-12-02T11:09:41.987667Z,hawdb-vector-planning,0.42.0,0,0,https://github.com/nowledge-co/hawdb,An embedded Rust graph database for local data-plane workloads
+2026-12-02T11:12:04.686563Z,laravel-telescope,0.0.0,0,0,https://github.com/rivervo/laravel-telescope,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T11:14:54.884711Z,orion-core-verified,0.4.0,0,0,https://github.com/steveSujo/orion,Formally verified #![no_std] LWW-Element-Map CRDT ordering and merge core for orion-vdb.
+2026-12-02T11:15:36.057555Z,meowz-transport,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"Reusable composable stream-transport layers (TLS, WS, gRPC, H2, HTTPUpgrade) for MeowZ"
+2026-12-02T11:16:36.613589Z,laravel-postmark,0.1.0,0,0,https://github.com/ozkanozcan/laravel-postmark-rust,"OzSuite: Postmark mail transport for Laravel Rust, with a framework-independent Postmark email API client"
