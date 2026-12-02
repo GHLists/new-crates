@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T02:19:42.372548Z,cbm-disk,0.1.0,0,0,https://github.com/Calab/cbm-disk,"Read and write Commodore disk images (D64, D71, D81) and their CBM DOS file systems"
+2026-12-02T02:21:41.713764Z,tenancy-laravel-rust,0.5.1,0,0,https://github.com/sitefinitysteve/tenancy-laravel-rust,"Multi-tenancy for Laravel Rust applications. A community package, not an official Laravel package."
+2026-12-02T02:22:20.258825Z,spock_smt,0.6.0,0,0,https://github.com/leostera/spock,SMT-backed symbolic model checking and automatic inductive proofs for spock (RFD0009)
+2026-12-02T02:24:05.566489Z,wasmnest-audio-engine,0.1.0,0,0,,WasmNest 音频采集能力域（host-audio 8 条原语 + 可复用 PCM 采集引擎面）：输入设备枚举 / 采集会话生命周期 / 格式归一（目标采样率 + 声道数，产出交错 S16LE）/ 帧环游标拉取 / 电平计量——只做机制，为语音转文字（ASR 归应用仓）铺底座。默认形态 = 纯引擎机制 + 端口抽象 + `CaptureBackend` trait（零 WIT、零 SDK、零…
+2026-12-02T02:24:12.906977Z,wasmnest-server-browser,0.1.0,0,0,,WasmNest 浏览器渲染能力域（host-browser 1 条原语）：导航后按声明式 CSS 选择器提取结构化结果，内置协议白名单 / 私网闸门 / 响应上限与稳定错误码。默认形态 = 纯引擎机制 + BrowserPorts 端口抽象（零 WIT、零 SDK、零 native 浏览器依赖），任何宿主可直接引用；`common-host` feature 装配 WIT 绑定层（bindge…
+2026-12-02T02:24:16.881031Z,crucible-policy,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Build-time API policies and model compatibility checks over Crucible's IR
+2026-12-02T02:24:21.80204Z,wasmnest-stt-engine,0.1.0,0,0,,WasmNest 语音识别能力域（host-stt）：宿主侧本地 ASR 的模型目录 / 会话 / 异步任务 / 结果归一；默认形态 = 纯机制 + 端口 + SttBackend trait，`common-host` 装配 WIT 绑定层，`backend-whisper` 装配 whisper.cpp 后端，`model-download` 装配模型下载与校验
+2026-12-02T02:25:33.866308Z,cdk-rsx-reactor,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Durable delivery and scheduling for CDK RSX canisters
+2026-12-02T02:25:57.480795Z,laravel-casts,0.1.0,0,0,https://github.com/reynotech/laravel-casts-rust,"Eloquent-style attribute casts for laravel-rust models: DateCast and DateTimeCast read, write and serialize a date column in a PHP format"
+2026-12-02T02:26:24.061079Z,witt,0.1.0,0,0,https://github.com/HoldMyBeer-gg/witt,Weather in the terminal: a pixel-art forecast dashboard built on textual-rs
+2026-12-02T02:31:01.528995Z,flm-web,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"WebGPU, OPFS, and Web Worker runtime for ferrisLM in-browser inference"
+2026-12-02T02:31:45.057517Z,morse-forge-core,0.1.1,0,0,,"Lossless ITU & Unicode Morse codec, auto-detect decoder, binary-tree keyer navigator, WAV synthesizer, and history store."
+2026-12-02T02:32:53.721162Z,morse-forge,0.1.1,0,0,,"Command-line and interactive terminal (TUI) Morse code transceiver, WAV synthesizer, and binary-tree keyer."
+2026-12-02T02:33:02.934999Z,test-kit,0.1.0,0,0,,"Executor probes and poll assertion helpers for async tests: deterministic busy_block_on, noop contexts, Ready/Pending assertions"
+2026-12-02T02:33:18.914959Z,bench-kit,0.1.0,0,0,,"Deterministic bench fixture builders: arithmetic-chain buffers, seeded byte streams, sorted sequences — reproducible iai inputs, no_std"
+2026-12-02T02:34:00.737918Z,tachyon-fetch,0.7.1,0,0,https://github.com/Sifr-Dev/Tachyon,A cockpit-grade system readout with a built-in configurator
+2026-12-02T02:34:16.007562Z,crucible-server-runtime-rust,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,"The Rust server runtime for APIs modelled in Crucible: phased pipeline, context, protocols, validation, errors, service log, hosting"
+2026-12-02T02:35:38.543964Z,cdk-rsx-rechain,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,"Certified, replayable history for CDK RSX canisters"
+2026-12-02T02:37:49.684144Z,flm-chat,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Conversation core, tree branching, event persistence, and facade for ferrisLM"
+2026-12-02T02:42:18.675202Z,mcp-revolver,0.1.0,0,0,https://github.com/emcd/mcp-revolver,Restartable stdio proxy for Model Context Protocol (MCP) servers.
+2026-12-02T02:44:16.036581Z,crucible-auth,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Opt-in JWT/OIDC verification and model-driven authenticator chains
+2026-12-02T02:44:55.057523Z,laravel-rust-i18n,0.1.0,0,0,https://github.com/WentTheFox/laravel-rust-i18n,"ICU MessageFormat localization for Laravel for Rust apps: JSON catalogs, CLDR plurals, Accept-Language negotiation and a converter for Laravel PHP lang files"
+2026-12-02T02:45:17.880657Z,amplicut,0.2.0,0,0,https://github.com/keithyin/amplicut,"Fast, auditable primer cutting for long-read SSR FASTQ data"
+2026-12-02T02:45:37.1908Z,flm-serve,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,HTTP and WebSocket serving runtime and wire protocols for ferrisLM
+2026-12-02T02:45:43.329787Z,cdk-rsx-takt,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Durable workflows for CDK RSX canisters
+2026-12-02T02:49:00.934614Z,perennial,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/perennial,"Persistent collections for Rust: HashMap, HashSet, OrdMap, OrdSet and an RRB Vector with O(1) clone and structural sharing. API-compatible with im 15.1 (Arc flavour)."
+2026-12-02T02:49:10.498856Z,perennial-rc,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/perennial,"Persistent collections for Rust on Rc: HashMap, HashSet, OrdMap, OrdSet and an RRB Vector. API-compatible with im-rc 15.1, so migrating is one Cargo.toml line."
+2026-12-02T02:51:08.458224Z,audio-stretch,0.1.0,0,0,https://github.com/neodsp/audio-stretch,A native Rust pitch/time stretching library
+2026-12-02T02:54:16.550898Z,crucible-codegen-c,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,C17 client package generation for Crucible API models
+2026-12-02T02:55:48.87643Z,cdk-rsx-takt-generator,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Rust code generation for Takt workflow graphs
+2026-12-02T02:56:46.560649Z,riglite,0.47.0,0,0,https://github.com/shuvarie/riglite,Rig fork focusing on lightweight and portability
+2026-12-02T03:03:30.733619Z,reynotech-laravel-query-builder-custom,0.1.0,0,0,https://github.com/reynotech/laravel-query-builder-custom-rust,"Advanced string, number, date and select filters, boolean expressions and select helpers on top of spatie-laravel-query-builder (port of reynotech/laravel-query-builder-custom)"
+2026-12-02T03:03:34.118858Z,flm-cli,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,Command-line interface and binary entry points for ferrisLM
+2026-12-02T03:04:17.03552Z,crucible-codegen-cdk,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,Jsii-compatible CDK construct emitter for crucible resources
+2026-12-02T03:09:02.484231Z,hifd,0.1.0,0,0,https://gitcode.com/hunting/hifd,"no_std fd/socket I/O primitives with async, iovec and zero-copy"
+2026-12-02T03:12:20.736825Z,flm-ffi,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,Flutter Rust Bridge FFI layer for ferrisLM
+2026-12-02T03:14:16.161482Z,crucible-codegen-cpp,0.10.0,0,0,https://github.com/Operation-Leyline/crucible,C++ client package generation for Crucible API models
+2026-12-02T03:15:53.286873Z,flm-testkit,0.2.0,0,0,https://github.com/ferrisLM-AI/ferrisLM,"Test harness, golden vector fixtures, and tolerance assertions for ferrisLM"
+2026-12-02T03:16:38.970701Z,eventdispatch,0.3.3,0,0,https://github.com/pontlabsai/rust-eventdispatch,"Events dispatched from a queue, each finish deciding what runs next. Clockless, thread-based, no async runtime."
