@@ -8,72 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 08:22 UTC
+## Latest list — 2026-12-02 09:21 UTC
 
-New crates published between 2026-12-02 07:21 UTC and 2026-12-02 08:22 UTC.
+New crates published between 2026-12-02 08:22 UTC and 2026-12-02 09:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-02T08-22-37-094656Z.csv)
+[Full CSV](data/new-crates-2026-12-02T09-21-37-981508Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-02 07:21:42 | [connduit](https://crates.io/crates/connduit) | 0.1.0 | 0 | A small configurable HTTP reverse proxy |
-| 2026-12-02 07:22:56 | [laravel-activitylog](https://crates.io/crates/laravel-activitylog) | 0.1.0 | 0 | Log the activity of your users and models in Laravel Rust: a port of spatie/lar… |
-| 2026-12-02 07:23:39 | [shuttle-enabler](https://crates.io/crates/shuttle-enabler) | 0.1.0 | 0 | Enables the Shuttle-compatible implementation of every Shuttle wrapper crate wi… |
-| 2026-12-02 07:24:48 | [crymovault](https://crates.io/crates/crymovault) | 0.1.1 | 0 | Encrypted vault format with on-demand metadata, uncoordinated multi-device writ… |
-| 2026-12-02 07:28:30 | [chart-guru](https://crates.io/crates/chart-guru) | 0.1.0 | 0 | SVG chart generator for Rust - bar charts with gap control, line charts with po… |
-| 2026-12-02 07:29:04 | [laravel-permission](https://crates.io/crates/laravel-permission) | 0.1.1 | 0 | Roles and permissions for Laravel Rust: a port of spatie/laravel-permission. |
-| 2026-12-02 07:30:13 | [fae-async-openai-macros](https://crates.io/crates/fae-async-openai-macros) | 0.3.0 | 0 | Macros for fae-async-openai, forked from async-openai-macros |
-| 2026-12-02 07:30:47 | [fae-async-openai](https://crates.io/crates/fae-async-openai) | 0.40.2 | 0 | FAE fork of the async-openai Rust library for OpenAI |
-| 2026-12-02 07:31:51 | [embedded-shell](https://crates.io/crates/embedded-shell) | 0.0.1 | 0 | A simple shell for embedded systems |
-| 2026-12-02 07:31:57 | [fae-agent](https://crates.io/crates/fae-agent) | 0.1.0 | 0 | Agent engine for free-agent system. |
-| 2026-12-02 07:32:04 | [laravel-sanctum](https://crates.io/crates/laravel-sanctum) | 0.1.0 | 0 | API tokens and SPA cookie authentication for Laravel Rust: a port of Laravel Sa… |
-| 2026-12-02 07:32:15 | [laravel-codicefiscale](https://crates.io/crates/laravel-codicefiscale) | 0.1.0 | 0 | Laravel for Rust adapter for the codicefiscale crate |
-| 2026-12-02 07:33:30 | [fae-engine](https://crates.io/crates/fae-engine) | 0.1.0 | 0 | Agent engine for free-agent system |
-| 2026-12-02 07:34:44 | [snapshot-diff](https://crates.io/crates/snapshot-diff) | 0.1.0 | 0 | Normalized diffs for text, JSON and HTML snapshots: canonical forms, ignore rul… |
-| 2026-12-02 07:37:02 | [cargo-cpd](https://crates.io/crates/cargo-cpd) | 0.1.0 | 0 | Copy/paste and orphan-file detection for Rust, with a first-class Laravel for R… |
-| 2026-12-02 07:38:12 | [envai](https://crates.io/crates/envai) | 0.4.0 | 0 | Which Claude works in which folder: every login on a Mac, kept apart and seen a… |
-| 2026-12-02 07:39:30 | [celery-guru](https://crates.io/crates/celery-guru) | 0.1.0 | 0 | Celery-style distributed task queue for Rust - an in-memory broker with task en… |
-| 2026-12-02 07:42:23 | [mirui-schema](https://crates.io/crates/mirui-schema) | 0.59.0 | 0 | Shared no_std widget, style, property, event, and extension schema for mirui, m… |
-| 2026-12-02 07:42:30 | [miril](https://crates.io/crates/miril) | 0.59.0 | 0 | Shared syn + xrune DSL frontend and normalized intermediate language for mirui-… |
-| 2026-12-02 07:42:42 | [laravel-queue-dashboard](https://crates.io/crates/laravel-queue-dashboard) | 0.1.1 | 0 | A dashboard for Laravel Rust queues: throughput, run times, failed jobs, retrie… |
-| 2026-12-02 07:43:05 | [mirvm](https://crates.io/crates/mirvm) | 0.59.0 | 0 | Zero-allocation no_std bytecode virtual machine and runtime linker for mirui dy… |
-| 2026-12-02 07:43:11 | [mircc](https://crates.io/crates/mircc) | 0.59.0 | 0 | Dual-mode Rust subset compiler and typed binding generator for mirui MRVM/.mirx… |
-| 2026-12-02 07:44:37 | [snapshot-testing-laravel](https://crates.io/crates/snapshot-testing-laravel) | 0.1.0 | 0 | Snapshot testing for Laravel Rust apps: browser screenshots plus HTML, JSON and… |
-| 2026-12-02 07:48:46 | [hpc_launch_codegen](https://crates.io/crates/hpc_launch_codegen) | 0.1.0 | 0 | Shared code generator behind #[hpc_launch::main] and #[lamellar::main]; not int… |
-| 2026-12-02 07:48:48 | [lamellar-xpmem-sys](https://crates.io/crates/lamellar-xpmem-sys) | 0.1.0 | 0 | This system crate provides Rust language bindings (via the use of Bindgen) to t… |
-| 2026-12-02 07:50:01 | [otf-fonts-core](https://crates.io/crates/otf-fonts-core) | 0.1.0 | 0 | Load and inspect fonts: names, metrics, character coverage and embedding rights… |
-| 2026-12-02 07:50:07 | [otf-fonts-bundled](https://crates.io/crates/otf-fonts-bundled) | 0.1.0 | 0 | Fallback fonts compiled into the binary (Noto Sans, Noto Sans Tamil, Noto Sans… |
-| 2026-12-02 07:50:28 | [autofix-guru](https://crates.io/crates/autofix-guru) | 0.1.0 | 0 | Codemod/autofix rule engine for Rust - ordered rewrite rules (literal or regex… |
-| 2026-12-02 07:50:28 | [otf-fonts-shape](https://crates.io/crates/otf-fonts-shape) | 0.1.0 | 0 | Shape text with font fallback: script itemization, bidi (UAX #9) and HarfBuzz-c… |
-| 2026-12-02 07:50:50 | [otf-fonts-subset](https://crates.io/crates/otf-fonts-subset) | 0.1.0 | 0 | Subset fonts for embedding in PDF and other documents: keep the glyphs you used… |
-| 2026-12-02 07:50:56 | [otf-fonts-woff](https://crates.io/crates/otf-fonts-woff) | 0.1.0 | 0 | Decode WOFF and WOFF2 web fonts to OpenType, byte-identical to fontTools. Pure… |
-| 2026-12-02 07:52:21 | [otf-fonts-system](https://crates.io/crates/otf-fonts-system) | 0.1.0 | 0 | Find the fonts installed on Linux, macOS and Windows without fontconfig, descri… |
-| 2026-12-02 07:56:10 | [laravel-excel](https://crates.io/crates/laravel-excel) | 0.1.1 | 0 | Excel, CSV and ODS exports and imports for Laravel Rust: a port of Laravel Exce… |
-| 2026-12-02 07:57:39 | [hpc_launch_impl](https://crates.io/crates/hpc_launch_impl) | 0.1.0 | 0 | Proc-macro implementation for #[hpc_launch::main], not intended to be used dire… |
-| 2026-12-02 08:00:37 | [laravel-mcp](https://crates.io/crates/laravel-mcp) | 0.1.0 | 0 | Model Context Protocol servers for Laravel Rust applications: a port of Laravel… |
-| 2026-12-02 08:01:23 | [knotrel-storage](https://crates.io/crates/knotrel-storage) | 1.3.0 | 0 | Engine-neutral graph snapshots for Knotrel: deterministic format and local file… |
-| 2026-12-02 08:01:26 | [knotrel-runtime](https://crates.io/crates/knotrel-runtime) | 1.3.0 | 0 | Graph registry, lifecycle and admission for several Knotrel graphs in one proce… |
-| 2026-12-02 08:01:31 | [lamellar_main_impl](https://crates.io/crates/lamellar_main_impl) | 0.1.0 | 0 | Proc-macro implementation for #[lamellar_main::main], not intended to be used d… |
-| 2026-12-02 08:02:22 | [otf-fonts-layout](https://crates.io/crates/otf-fonts-layout) | 0.1.0 | 0 | Lay out paragraphs: UAX #14 line breaking, wrapping, bidi per line, alignment,… |
-| 2026-12-02 08:03:17 | [laravel-backup](https://crates.io/crates/laravel-backup) | 0.1.1 | 0 | Back up the files and databases of your Laravel Rust application: a port of spa… |
-| 2026-12-02 08:04:26 | [laravel-sitemap](https://crates.io/crates/laravel-sitemap) | 0.1.0 | 0 | Create sitemaps and sitemap indexes in Laravel Rust: a port of spatie/laravel-s… |
-| 2026-12-02 08:05:40 | [imgui-guru](https://crates.io/crates/imgui-guru) | 0.1.0 | 0 | Dear ImGui-style immediate mode GUI state engine for Rust - an ID stack with la… |
-| 2026-12-02 08:09:07 | [laravel-health](https://crates.io/crates/laravel-health) | 0.1.0 | 0 | Monitor the health of your Laravel Rust application: a port of spatie/laravel-h… |
-| 2026-12-02 08:09:30 | [laravel-fortify](https://crates.io/crates/laravel-fortify) | 0.1.0 | 0 | Frontend agnostic authentication backend for Laravel Rust: a port of Laravel Fo… |
-| 2026-12-02 08:11:39 | [laravel-bangladesh-geocode](https://crates.io/crates/laravel-bangladesh-geocode) | 0.1.0 | 0 | Bangladesh administrative divisions and post offices for Laravel for Rust |
-| 2026-12-02 08:12:22 | [otf-fonts](https://crates.io/crates/otf-fonts) | 0.1.0 | 0 | Fonts for Rust: load, inspect and outline fonts, shape and lay out text with fa… |
-| 2026-12-02 08:14:09 | [kartta-lang-jvm](https://crates.io/crates/kartta-lang-jvm) | 0.0.0 | 0 | Java and Kotlin extraction for the kartta code graph |
-| 2026-12-02 08:14:18 | [kartta-lang-csharp](https://crates.io/crates/kartta-lang-csharp) | 0.0.0 | 0 | C# extraction for the kartta code graph |
-| 2026-12-02 08:14:21 | [kartta-lang-jam](https://crates.io/crates/kartta-lang-jam) | 0.0.0 | 0 | Jam extraction for the kartta code graph |
-| 2026-12-02 08:14:24 | [kartta-lang-proto](https://crates.io/crates/kartta-lang-proto) | 0.0.0 | 0 | Protocol Buffers extraction for the kartta code graph |
-| 2026-12-02 08:16:28 | [rusty-daytona](https://crates.io/crates/rusty-daytona) | 0.1.0 | 0 | Unofficial async Rust SDK for Daytona v2 sandboxes |
-| 2026-12-02 08:16:40 | [gunt](https://crates.io/crates/gunt) | 0.1.0 | 0 | A lazygit-style terminal git UI that keeps a warm nvim server and hands off to… |
-| 2026-12-02 08:18:52 | [hpc_launch](https://crates.io/crates/hpc_launch) | 0.1.0 | 0 | Launcher support for self-launching multi-process binaries (#[hpc_launch::main]… |
-| 2026-12-02 08:21:46 | [corgio](https://crates.io/crates/corgio) | 0.0.1 | 0 | Thread-per-core network runtime on mio (work in progress, not released yet). |
-| 2026-12-02 08:21:48 | [corgio-async](https://crates.io/crates/corgio-async) | 0.0.1 | 0 | Thread-per-core network runtime on mio (work in progress, not released yet). |
-| 2026-12-02 08:21:51 | [corgio-tls](https://crates.io/crates/corgio-tls) | 0.0.1 | 0 | Thread-per-core network runtime on mio (work in progress, not released yet). |
-| 2026-12-02 08:21:53 | [corgio-uring](https://crates.io/crates/corgio-uring) | 0.0.1 | 0 | Thread-per-core network runtime on mio (work in progress, not released yet). |
-| 2026-12-02 08:21:56 | [corgi-uring](https://crates.io/crates/corgi-uring) | 0.0.1 | 0 | Thread-per-core network runtime on mio (work in progress, not released yet). |
+| 2026-12-02 08:25:56 | [occur](https://crates.io/crates/occur) | 0.1.0 | 0 | Expand iCalendar recurrence sets (RFC 5545 RRULE, RDATE, EXDATE) with two expan… |
+| 2026-12-02 08:27:39 | [crymomount](https://crates.io/crates/crymomount) | 0.2.0 | 0 | CrymoMount: serves a CrymoVault vault as a directory on macOS over a built-in N… |
+| 2026-12-02 08:28:08 | [feyn-cli](https://crates.io/crates/feyn-cli) | 0.1.1 | 0 | Command line for the Feyn platform: train LoRA adapters and manage runs and che… |
+| 2026-12-02 08:28:24 | [boltz-uuid](https://crates.io/crates/boltz-uuid) | 0.1.0 | 0 | Unique IDs for multi-cluster systems: Instagram-style 64-bit sharded IDs and RF… |
+| 2026-12-02 08:29:27 | [occur-icu](https://crates.io/crates/occur-icu) | 0.1.0 | 0 | ICU4X calendar systems for Occur's RFC 7529 RSCALE support |
+| 2026-12-02 08:30:12 | [occur-cli](https://crates.io/crates/occur-cli) | 0.1.0 | 0 | Command-line front end for the Occur recurrence engine |
+| 2026-12-02 08:31:45 | [rs-yolo26-inference](https://crates.io/crates/rs-yolo26-inference) | 0.2.0 | 0 | YOLO26-n instance segmentation and monocular depth estimation in pure Rust, rea… |
+| 2026-12-02 08:33:10 | [hakka](https://crates.io/crates/hakka) | 0.1.0 | 0 | Computational linguistics and phonology library for Hakka Chinese (HPS-Ext, IPA… |
+| 2026-12-02 08:33:12 | [to-hakka](https://crates.io/crates/to-hakka) | 0.1.0 | 0 | Standardized Chinese-to-Hakka romanization (Standard Huiyang Hakka, HPS-Ext & I… |
+| 2026-12-02 08:39:16 | [laravel-openapi](https://crates.io/crates/laravel-openapi) | 0.1.0 | 0 | OpenAPI 3.1 documentation for Laravel Rust APIs, with a /docs/api page: a port… |
+| 2026-12-02 08:42:40 | [laravel-jwt-auth](https://crates.io/crates/laravel-jwt-auth) | 0.1.0 | 0 | JSON Web Token authentication for Laravel Rust: a port of tymon/jwt-auth. |
+| 2026-12-02 08:42:59 | [laravel-query-builder](https://crates.io/crates/laravel-query-builder) | 0.1.0 | 0 | Build database queries from API requests in Laravel Rust: a port of spatie/lara… |
+| 2026-12-02 08:50:24 | [laravel-ai](https://crates.io/crates/laravel-ai) | 0.0.0 | 0 | Laravel Rust port by Rivervo. Work in progress; the first release is coming soo… |
+| 2026-12-02 08:51:46 | [laravel-translatable](https://crates.io/crates/laravel-translatable) | 0.1.0 | 0 | Translatable model attributes for Laravel Rust, stored as JSON: a port of spati… |
+| 2026-12-02 08:54:07 | [atari-disk](https://crates.io/crates/atari-disk) | 0.1.0 | 0 | Read and write Atari 8-bit disk images (ATR, XFD) and their DOS 2 and SpartaDOS… |
+| 2026-12-02 08:58:41 | [crtx-ed25519-dalek-compat](https://crates.io/crates/crtx-ed25519-dalek-compat) | 0.9.0 | 0 | Cortex derivative of ed25519-dalek 2.2 with corrected Curve25519 5.1 arithmetic |
+| 2026-12-02 08:58:43 | [crtx-lopdf-compat](https://crates.io/crates/crtx-lopdf-compat) | 0.9.0 | 0 | Cortex derivative of lopdf 0.45 retaining bounded parsing with registry-compati… |
+| 2026-12-02 08:58:51 | [crtx-broker](https://crates.io/crates/crtx-broker) | 0.9.0 | 0 | Bounded local Linux transport for the Cortex writer broker. |
+| 2026-12-02 09:00:20 | [oxidane](https://crates.io/crates/oxidane) | 0.3.1 | 0 | Cheminformatics in pure Rust: SMILES, SMARTS, SDF, stereochemistry, canonical S… |
+| 2026-12-02 09:02:00 | [laravel-pdf](https://crates.io/crates/laravel-pdf) | 0.1.0 | 0 | PDFs for Laravel Rust with the APIs of barryvdh/laravel-dompdf and spatie/larav… |
+| 2026-12-02 09:03:57 | [puerto-ficheros](https://crates.io/crates/puerto-ficheros) | 0.34.0 | 0 | Runtime de Puerto: los ficheros de los proyectos Puerto: el adaptador del almac… |
+| 2026-12-02 09:08:01 | [teneo-laravel](https://crates.io/crates/teneo-laravel) | 0.1.0 | 0 | Teneo for Laravel Rust: send email through the Teneo SMTP relay and receive ver… |
+| 2026-12-02 09:12:13 | [laravel-medialibrary](https://crates.io/crates/laravel-medialibrary) | 0.1.0 | 0 | Associate files with models in Laravel Rust, with collections and image convers… |
+| 2026-12-02 09:17:09 | [pi_graph_walk](https://crates.io/crates/pi_graph_walk) | 0.7.0 | 0 | Resumable sync and async BFS and DFS over graph capabilities |
+| 2026-12-02 09:17:29 | [pi_graph_template](https://crates.io/crates/pi_graph_template) | 0.7.0 | 0 | Versioned graph templates and expanded graph instances |
+| 2026-12-02 09:21:14 | [scrusted-feel](https://crates.io/crates/scrusted-feel) | 0.1.0 | 0 | The FEEL subset of scripted-yaml: lexer, parser, references, evaluator and buil… |
+| 2026-12-02 09:21:17 | [scrusted-yaml](https://crates.io/crates/scrusted-yaml) | 0.1.0 | 0 | Validates, loads and resolves scripted-yaml files: YAML with FEEL formulas in m… |
+| 2026-12-02 09:21:19 | [scrusted-yaml-cli](https://crates.io/crates/scrusted-yaml-cli) | 0.1.0 | 0 | The scrusted-yaml command: validate, test, resolve, merge and type scripted-yam… |
 
 ## Data source
 

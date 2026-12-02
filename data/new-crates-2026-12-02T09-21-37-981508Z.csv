@@ -1,0 +1,29 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T08:25:56.582132Z,occur,0.1.0,0,0,https://github.com/candavere/occur,"Expand iCalendar recurrence sets (RFC 5545 RRULE, RDATE, EXDATE) with two expansion strategies that must agree"
+2026-12-02T08:27:39.629136Z,crymomount,0.2.0,0,0,https://github.com/gicek/crymovault,CrymoMount: serves a CrymoVault vault as a directory on macOS over a built-in NFSv3 server
+2026-12-02T08:28:08.806509Z,feyn-cli,0.1.1,0,0,https://github.com/feyninc/sdk,Command line for the Feyn platform: train LoRA adapters and manage runs and checkpoints
+2026-12-02T08:28:24.281818Z,boltz-uuid,0.1.0,0,0,https://github.com/boltz-one/rust,"Unique IDs for multi-cluster systems: Instagram-style 64-bit sharded IDs and RFC 9562 UUID v1-v7 (cluster/shard node embedded in v1, v2, v6, v7), lock-free and time-sortable"
+2026-12-02T08:29:27.958211Z,occur-icu,0.1.0,0,0,https://github.com/candavere/occur,ICU4X calendar systems for Occur's RFC 7529 RSCALE support
+2026-12-02T08:30:12.556047Z,occur-cli,0.1.0,0,0,https://github.com/candavere/occur,Command-line front end for the Occur recurrence engine
+2026-12-02T08:31:45.942456Z,rs-yolo26-inference,0.2.0,0,0,https://gitee.com/luzhihaoTestingLab/rs-yolo26-inference,"YOLO26-n instance segmentation and monocular depth estimation in pure Rust, reading Ultralytics .pt checkpoints directly"
+2026-12-02T08:33:10.812186Z,hakka,0.1.0,0,0,https://github.com/HakkaCL/hakka,"Computational linguistics and phonology library for Hakka Chinese (HPS-Ext, IPA, multi-dialect tone sandhi)."
+2026-12-02T08:33:12.423154Z,to-hakka,0.1.0,0,0,https://github.com/HakkaCL/to-hakka,"Standardized Chinese-to-Hakka romanization (Standard Huiyang Hakka, HPS-Ext & IPA) with word-level disambiguation."
+2026-12-02T08:39:16.399969Z,laravel-openapi,0.1.0,0,0,https://github.com/rivervo/laravel-openapi,"OpenAPI 3.1 documentation for Laravel Rust APIs, with a /docs/api page: a port of dedoc/scramble."
+2026-12-02T08:42:40.088604Z,laravel-jwt-auth,0.1.0,0,0,https://github.com/rivervo/laravel-jwt-auth,JSON Web Token authentication for Laravel Rust: a port of tymon/jwt-auth.
+2026-12-02T08:42:59.124129Z,laravel-query-builder,0.1.0,0,0,https://github.com/rivervo/laravel-query-builder,Build database queries from API requests in Laravel Rust: a port of spatie/laravel-query-builder.
+2026-12-02T08:50:24.352297Z,laravel-ai,0.0.0,0,0,https://github.com/rivervo/laravel-ai,Laravel Rust port by Rivervo. Work in progress; the first release is coming soon.
+2026-12-02T08:51:46.666296Z,laravel-translatable,0.1.0,0,0,https://github.com/rivervo/laravel-translatable,"Translatable model attributes for Laravel Rust, stored as JSON: a port of spatie/laravel-translatable."
+2026-12-02T08:54:07.551559Z,atari-disk,0.1.0,0,0,https://github.com/Calab/atari-disk,"Read and write Atari 8-bit disk images (ATR, XFD) and their DOS 2 and SpartaDOS file systems"
+2026-12-02T08:58:41.461917Z,crtx-ed25519-dalek-compat,0.9.0,0,0,https://github.com/0ryant/cortex,Cortex derivative of ed25519-dalek 2.2 with corrected Curve25519 5.1 arithmetic
+2026-12-02T08:58:43.655171Z,crtx-lopdf-compat,0.9.0,0,0,https://github.com/0ryant/cortex,Cortex derivative of lopdf 0.45 retaining bounded parsing with registry-compatible crypto
+2026-12-02T08:58:51.068463Z,crtx-broker,0.9.0,0,0,https://github.com/0ryant/cortex,Bounded local Linux transport for the Cortex writer broker.
+2026-12-02T09:00:20.051197Z,oxidane,0.3.1,0,0,https://github.com/um-univie/oxidane,"Cheminformatics in pure Rust: SMILES, SMARTS, SDF, stereochemistry, canonical SMILES and tautomer keys, substructure and maximum common subgraph search, reactions, fingerprints, descriptors, 3D embed…"
+2026-12-02T09:02:00.678602Z,laravel-pdf,0.1.0,0,0,https://github.com/rivervo/laravel-pdf,"PDFs for Laravel Rust with the APIs of barryvdh/laravel-dompdf and spatie/laravel-pdf, rendered in pure Rust."
+2026-12-02T09:03:57.951583Z,puerto-ficheros,0.34.0,0,0,https://github.com/Guuri11/Puerto,"Runtime de Puerto: los ficheros de los proyectos Puerto: el adaptador del almacén de ficheros sobre object_store (disco, memoria y, con la feature `s3`, S3 o compatibles), elegido por FICHEROS_URL."
+2026-12-02T09:08:01.445489Z,teneo-laravel,0.1.0,0,0,https://github.com/teneo-be/teneo-laravel-rust,Teneo for Laravel Rust: send email through the Teneo SMTP relay and receive verified delivery events.
+2026-12-02T09:12:13.381427Z,laravel-medialibrary,0.1.0,0,0,https://github.com/rivervo/laravel-medialibrary,"Associate files with models in Laravel Rust, with collections and image conversions: a port of spatie/laravel-medialibrary."
+2026-12-02T09:17:09.531501Z,pi_graph_walk,0.7.0,0,0,https://github.com/GaiaWorld/pi_graph,Resumable sync and async BFS and DFS over graph capabilities
+2026-12-02T09:17:29.666509Z,pi_graph_template,0.7.0,0,0,https://github.com/GaiaWorld/pi_graph,Versioned graph templates and expanded graph instances
+2026-12-02T09:21:14.685062Z,scrusted-feel,0.1.0,0,0,https://github.com/DavertMik/scrusted-yaml,"The FEEL subset of scripted-yaml: lexer, parser, references, evaluator and built-in functions."
+2026-12-02T09:21:17.957589Z,scrusted-yaml,0.1.0,0,0,https://github.com/DavertMik/scrusted-yaml,"Validates, loads and resolves scripted-yaml files: YAML with FEEL formulas in marked keys, reloaded live."
+2026-12-02T09:21:19.745256Z,scrusted-yaml-cli,0.1.0,0,0,https://github.com/DavertMik/scrusted-yaml,"The scrusted-yaml command: validate, test, resolve, merge and type scripted-yaml files."
