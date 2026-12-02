@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T22:20:46.982316Z,laravel-compoships,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-compoships,"Relationships on composite (multi-column) keys for Laravel for Rust models. Work in progress, not usable yet."
+2026-12-02T22:21:21.913112Z,noonoo-accesskit,0.20.1,0,0,https://github.com/nixpt/noonoo,Opt-in: project a Noonoo accessibility tree into AccessKit.
+2026-12-02T22:22:07.09443Z,noonoo-winit,0.20.1,0,0,https://github.com/nixpt/noonoo,Opt-in: run a noonoo-shell Host in a winit window (GPU + input).
+2026-12-02T22:23:18.779709Z,allblue-net,0.2.0,0,0,https://github.com/fewensa/allblue,"Raw TCP and UDP channels, LAN discovery and hotspot association for ALLBlue"
+2026-12-02T22:30:56.56606Z,laravel-sushi,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-sushi,"Laravel for Rust models backed by rows defined in code instead of a database table. Work in progress, not usable yet."
+2026-12-02T22:32:06.604211Z,rockjumper_intl_data,0.27.6,0,0,https://github.com/64birdkeepers/rockjumper,Intl data for the rockjumper JavaScript engine
+2026-12-02T22:32:08.328777Z,rockjumper_jit,0.27.6,0,0,https://github.com/64birdkeepers/rockjumper,Native code generation for the rockjumper JavaScript engine
+2026-12-02T22:32:09.654412Z,rockjumper_syntax,0.27.6,0,0,https://github.com/64birdkeepers/rockjumper,Parser for the rockjumper JavaScript engine
+2026-12-02T22:32:14.994073Z,rockjumper,0.27.6,0,0,https://github.com/64birdkeepers/rockjumper,"A JavaScript and WebAssembly engine in Rust, with an interpreter and two compiling tiers"
+2026-12-02T22:33:25.782652Z,auto-drive-cloud-grpc-protocol,0.0.1,0,0,https://github.com/Hugos-Tech-Lab/AutoDrive,Defines the cloud's gRPC protocol
+2026-12-02T22:37:45.993283Z,auto-drive-cli,0.0.1,0,0,https://github.com/Hugos-Tech-Lab/AutoDrive,The AutoDrive SDK runner uploads your script to the car and then monitors it.
+2026-12-02T22:37:54.362078Z,rust256,0.1.0,0,0,https://github.com/mikyjet06/rust256.git,A simple implementation of SHA256
+2026-12-02T22:38:52.557111Z,laravel-template-engine-macros,0.1.0,0,0,https://github.com/axvilab/laravel-template-engine-rs,The derive macro of laravel-template-engine
+2026-12-02T22:39:08.513622Z,laravel-template-engine,0.1.0,0,0,https://github.com/axvilab/laravel-template-engine-rs,"Templates for emails, documents and notifications that your team edits, stored in the database"
+2026-12-02T22:39:22.593718Z,bacchetta,0.1.0,0,0,,"Qompass remote device provisioning MCP: diagnostics and operator-gated package management for Android, Windows, and iOS (full MDM)."
+2026-12-02T22:40:52.407261Z,blade-syntax,0.1.1,0,0,https://github.com/roderio/blade-rs,Lossless parser for Laravel Blade templates
+2026-12-02T22:41:06.840769Z,blade-lint,0.1.1,0,0,https://github.com/roderio/blade-rs,Lint rules for Laravel Blade templates
+2026-12-02T22:41:08.901017Z,laravel-repository,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-repository,"Repositories, reusable query criteria and cached reads for Laravel for Rust models. Work in progress, not usable yet."
+2026-12-02T22:41:21.486261Z,blade-cli,0.1.1,0,0,https://github.com/roderio/blade-rs,"Fast, Node-free linter for Laravel Blade templates"
+2026-12-02T22:42:38.804962Z,opencpu,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,"Open, modular CPU translation toolkit with WebAssembly as a first-class target (facade crate)."
+2026-12-02T22:42:39.598316Z,opencpu-backend-cranelift,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU backend that compiles the IR to native code through Cranelift.
+2026-12-02T22:42:40.234827Z,opencpu-backend-wasm,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU backend that compiles the IR to WebAssembly modules.
+2026-12-02T22:42:40.872518Z,opencpu-decode-aarch64,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU AArch64 instruction decoder and disassembler.
+2026-12-02T22:42:41.507314Z,opencpu-decode-riscv,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU RISC-V instruction decoder and disassembler.
+2026-12-02T22:44:02.780606Z,licanius-core,0.3.0,0,0,https://github.com/eddiethedean/licanius,Rust-first validation for Arrow data and Python records
+2026-12-02T22:44:05.157343Z,tessera-quickjs-wasm,0.1.1590001,0,0,https://github.com/kindlingai/tessera-quickjs-wasm,Prebuilt gzip-compressed QuickJS WebAssembly guest module for Tessera
+2026-12-02T22:44:21.418523Z,licanius-python,0.3.0,0,0,https://github.com/eddiethedean/licanius,Rust-first validation for Arrow data and Python records
+2026-12-02T22:46:58.896104Z,shuyi-server,0.0.0,0,0,https://github.com/ibasho-corp/shuyi-engine,"Reserved for Shuyi Engine, an open-source 2D game engine in Rust. Nothing here yet: the first release will replace this placeholder."
+2026-12-02T22:48:26.090452Z,raso-mds,0.2.0,0,0,https://github.com/mmacpherson/raso,Classical multidimensional scaling in pure Rust
+2026-12-02T22:48:26.855666Z,raso-pacmap,0.2.0,0,0,https://github.com/mmacpherson/raso,PaCMAP dimensionality reduction in pure Rust
+2026-12-02T22:48:27.533255Z,raso-pca,0.2.0,0,0,https://github.com/mmacpherson/raso,"PCA, probabilistic PCA, truncated SVD and kernel PCA in pure Rust"
+2026-12-02T22:48:27.986863Z,raso-tsne,0.2.0,0,0,https://github.com/mmacpherson/raso,t-SNE (t-Distributed Stochastic Neighbor Embedding) in pure Rust
+2026-12-02T22:48:29.451233Z,raso-manifold,0.2.0,0,0,https://github.com/mmacpherson/raso,Spectral embedding and Isomap in pure Rust
+2026-12-02T22:50:37.250978Z,sim-check-pack,0.1.0,0,0,https://github.com/sim-nest/sim-tooling,Exact native invocation adapter for SIM conformance packs.
+2026-12-02T22:51:25.46016Z,laravel-cte,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-cte,"Common table expressions and recursive tree queries for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T22:51:49.519137Z,skybox,0.0.1,0,0,,Placeholder for the skybox crate. No functionality yet.
+2026-12-02T22:51:51.292086Z,tundras,0.0.1,0,0,,Placeholder for the tundras crate. No functionality yet.
+2026-12-02T22:52:27.841405Z,romanian-cnp-validator,1.0.0,0,0,https://github.com/andyhatestheworld/romanian-cnp-validator,"Validate, parse and generate Romanian personal numeric codes (CNP). Zero dependencies, rules backed by official sources."
+2026-12-02T22:53:53.908659Z,rs-strs2tinylut2zeek,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-strs2tinylut2zeek,Converts the strings to zstd seekable w/ LUT.
+2026-12-02T22:54:09.803836Z,slabs-auth,0.2.0,0,0,https://github.com/sogamoso/slabs,"Explicit low-level auth battery: Argon2id passwords, DB sessions, magic links, Bearer API tokens, and HMAC signing"
+2026-12-02T22:54:10.171033Z,slabs-cache,0.2.0,0,0,https://github.com/sogamoso/slabs,SQLite-backed TTL key-value cache battery (Solid Cache style)
+2026-12-02T22:54:10.43026Z,slabs-cli,0.2.0,0,0,https://github.com/sogamoso/slabs,"CLI for Slabs: scaffold transaction scripts & jobs, run migrations, dump schema.sql, inspect routes"
+2026-12-02T22:54:10.693084Z,slabs-jobs,0.2.0,0,0,https://github.com/sogamoso/slabs,SQLite-backed durable background job queue (Solid Queue style) with transactional outbox support
+2026-12-02T22:54:10.948387Z,slabs-mail,0.2.0,0,0,https://github.com/sogamoso/slabs,"Low-level transactional mailer battery with SQLite dev/test outbox, Resend HTTP, and SMTP (lettre) transports"
+2026-12-02T22:54:13.509138Z,laravel-comments,0.1.0,0,0,https://github.com/axvilab/laravel-comments-rs,"Comments for Laravel Rust models: threaded replies, moderation, reactions, and events, without N+1 queries."
+2026-12-02T22:55:00.88144Z,sim-projection-admission-protocol,0.1.0,0,0,https://github.com/sim-nest/sim-sdk,Canonical dependency-light child protocol for native SIM projection admission.
+2026-12-02T23:01:36.60454Z,laravel-onesignal,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-onesignal,"OneSignal push notifications and a notification channel for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T23:03:29.142181Z,ensemble-weather,0.1.0,0,0,https://github.com/Ourea-Technologies/ensemble-weather-rust,"Official Rust SDK for the Ourea probabilistic weather API: ensemble forecasts, probabilities and window totals computed by the server."
+2026-12-02T23:03:48.344486Z,dimvexa-ops,0.12.1,0,0,https://github.com/welworx/dimvexa,"The operations behind the dimvexa commands (convert, calc, units, configs, constants) as library functions, with their JSON documents. Shared by the CLI and the MCP server. Exact factors. Loud failur…"
+2026-12-02T23:04:04.569431Z,dimvexa-mcp,0.12.1,0,0,https://github.com/welworx/dimvexa,"MCP server for dimvexa: exact, cited unit conversion for LLM clients, read-only, config per call. Exact factors. Loud failures. Zero guessing."
+2026-12-02T23:11:47.785185Z,laravel-pivot-events,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-pivot-events,"Events for many-to-many attach, detach and sync in Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T23:11:56.769564Z,servlet-macros,1.0.0,0,0,https://github.com/chimlet/servlet,Entry-point procedural macros for Servlet
+2026-12-02T23:12:57.549582Z,uatlasgen-core,1.0.1,0,0,https://github.com/eliellimasilva/uatlasgen,"Image decoding, MaxRects packing, and manifest generation for uAtlasGen"
+2026-12-02T23:13:26.232598Z,uatlasgen-cli,1.0.1,0,0,https://github.com/eliellimasilva/uatlasgen,Command-line interface for uAtlasGen
