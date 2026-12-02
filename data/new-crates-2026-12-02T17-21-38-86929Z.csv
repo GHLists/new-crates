@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T16:23:52.263629Z,lazy-writer,0.2.3,0,0,https://github.com/max-gaspers-scott/lazy-writer,gets text input from user for cli apps
+2026-12-02T16:24:24.422451Z,tesmin,0.0.0,0,0,,"Forthcoming package from escapace, in active development. No functionality yet."
+2026-12-02T16:25:38.016624Z,laracards,0.1.0,0,0,https://github.com/edulazaro/laracards-rust,"Editorial social cards and blog covers for Laravel Rust: SVG templates rendered natively, measured text fitting and pluggable backgrounds."
+2026-12-02T16:25:42.109607Z,laractions-macros,0.1.0,0,0,https://github.com/edulazaro/laractions-rust,The #[action] macro of the laractions crate.
+2026-12-02T16:25:46.761579Z,lararand,0.1.0,0,0,https://github.com/edulazaro/lararand-rust,"Randomness for Laravel Rust with the source as a config line: quantum vacuum noise from the ANU, atmospheric noise from random.org, or the system CSPRNG, chained with fallbacks."
+2026-12-02T16:25:51.557006Z,laracaptcha,0.1.0,0,0,https://github.com/edulazaro/laracaptcha-rust,Driver-based captcha for Laravel Rust: Cloudflare Turnstile and Google reCAPTCHA v2 and v3 behind one API.
+2026-12-02T16:25:55.999529Z,larameili,0.1.0,0,0,https://github.com/edulazaro/larameili-rust,"Larameili for Laravel Rust: Eloquent-style models for Meilisearch, where the index is the primary store."
+2026-12-02T16:26:30.118528Z,cson_edit,0.1.0,0,0,https://github.com/lhpt2/cson_edit,"A CSON parser and editor that preserves comments and formatting, analogous to toml_edit."
+2026-12-02T16:26:33.868411Z,baozi-postprocess,0.1.0,0,0,https://github.com/Latias94/baozi,Composable geometry processing passes for Baozi scenes
+2026-12-02T16:27:05.17635Z,gpui-scroll,0.1.0,0,0,https://github.com/altobellidardo/gpui-scroll,"Batteries-included smooth scrolling, overlay scrollbars, and variable-height virtualization for GPUI."
+2026-12-02T16:28:35.945651Z,laravel-rust-notification-channels,0.1.0,0,0,https://github.com/theanupambista/laravel-rust-notification-channels,"Extra notification channels, such as Discord, for Laravel for Rust."
+2026-12-02T16:30:50.33119Z,atrace,1.0.1,0,0,https://github.com/YoannDev90/android-tools,Capture an Android atrace/perfetto trace from the connected device
+2026-12-02T16:30:58.090838Z,uiflow,1.0.1,0,0,https://github.com/YoannDev90/android-tools,Record and replay UI touch flows on a connected Android device
+2026-12-02T16:31:07.945864Z,cosmos-llm-backend,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Drive installed coding-agent CLIs (Claude Code, Codex, OpenCode, Gemini CLI) described as data"
+2026-12-02T16:31:49.078015Z,tygr-objectscript-macros,0.8.0,0,0,https://github.com/intersystems-community/ascot,"The derives of tygr-objectscript's SQL grammar: a type's core form without its syntactic sugar, and the map to it"
+2026-12-02T16:34:24.464949Z,larasearch,0.1.0,0,0,https://github.com/edulazaro/larasearch-rust,"Text search for Laravel Rust models on your own database: a normalized search column for lists, and a global index for command palettes."
+2026-12-02T16:34:30.69022Z,lkgrep,0.1.0,0,0,https://github.com/regawaras/lk/modules/lkgrep,High-speed hybrid Multi-Core CPU (Rayon) and Vulkan GPU (wgpu) grep utility
+2026-12-02T16:37:04.805437Z,resethint,0.1.0,0,0,https://github.com/ernestas-poskus/resethint,"Extract reset hints (resets 3:45pm, try again at …, in 1h 20m) from coding-agent output — deterministic, timezone-aware, agent-first"
+2026-12-02T16:37:39.286851Z,baozi-format-mesh,0.1.0,0,0,https://github.com/Latias94/baozi,"STL, Wavefront OBJ, and PLY importers for Baozi"
+2026-12-02T16:39:05.265401Z,egui_inspection_tools,0.1.0,0,0,https://github.com/rerun-io/egui_crates,"Agent tools that drive a live egui app over the egui_inspection protocol, with no MCP or async runtime"
+2026-12-02T16:39:07.473707Z,egui_webview,0.1.0,0,0,https://github.com/rerun-io/egui_crates,Web pages as egui widgets
+2026-12-02T16:41:27.437129Z,cosmos-llm-memory,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Typed, file-backed memory for LLM agents: markdown facts activated by an index"
+2026-12-02T16:44:19.867805Z,baozi-format-gltf,0.1.0,0,0,https://github.com/Latias94/baozi,glTF 2.0 and GLB importer for Baozi
+2026-12-02T16:44:41.86087Z,larascraper,0.1.0,0,0,https://github.com/edulazaro/larascraper-rust,"A scraper toolkit for Laravel Rust: scrapers, crawlers and spiders, with retries, proxies, throttling and a headless browser."
+2026-12-02T16:47:54.99627Z,rca-test,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Deterministic testing for Rust Composable Architecture
+2026-12-02T16:47:57.445061Z,rca-persistence,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Runtime-neutral document persistence for Rust Composable Architecture
+2026-12-02T16:47:57.986401Z,rca-tokio,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Tokio runtime adapter for Rust Composable Architecture
+2026-12-02T16:48:01.489661Z,rca-sqlite,0.1.0,0,0,https://github.com/jacobcxdev/rust-composable-architecture,Local SQLite transactions and shared live queries for Rust applications
+2026-12-02T16:48:23.631827Z,sha256-llrs,0.1.0,0,0,https://gitea.c1ph3rc4t.com/c1ph3rc4t/sha256-llrs,A SHA2-256 implementation in LLVM-IR for Rust
+2026-12-02T16:50:10.891444Z,cosmos-llm-agent-core,0.1.0,0,0,https://github.com/durableprogramming/cosmos-llm-rust,"Agent core for coding frontends: Op/Event protocol, session log, approval policy, config"
+2026-12-02T16:53:51.704189Z,foxfire-remote,0.1.0,0,0,https://github.com/jcarver989/foxfire,"Remote machines apps open terminals and agents on, defined by the commands that list, launch, change and reach them"
+2026-12-02T16:54:09.427142Z,laravel-rust-exact-macros,0.0.1,0,0,https://github.com/n7olkachev/laravel-rust-exact,Procedural macros for laravel-rust-exact. Depend on `laravel-rust-exact` instead.
+2026-12-02T16:54:12.739337Z,laravel-rust-exact,0.0.1,0,0,https://github.com/n7olkachev/laravel-rust-exact,"Expo Exact integration for Laravel for Rust: Contract shape/source codegen, dual Web/Native auth, Reverb live sync, web hosting, and exact verify support."
+2026-12-02T16:54:37.772655Z,baozi-draco,0.1.0,0,0,https://github.com/Latias94/baozi,Budgeted pure Rust Draco mesh decoding for Baozi's glTF importer
+2026-12-02T16:55:12.935852Z,laractions,0.1.0,0,0,https://github.com/edulazaro/laractions-rust,Actions for Laravel Rust: encapsulate business logic in classes that run now or on the queue.
+2026-12-02T16:55:52.418204Z,zorn,0.1.0,0,0,https://github.com/athif23/zorn,"Fast, zero-dependency TLA+ compiler and verification engine (bit-packed parallel BFS, liveness, POR, and BTOR2/IC3)"
+2026-12-02T16:58:55.288967Z,lora-mqtt,0.1.0,0,0,https://github.com/meshview/lora-mqtt,"A minimal MQTT 3.1.1 and 5 client for listening to LoRa meshes (Meshtastic, MeshCore) through their brokers"
+2026-12-02T17:01:49.370076Z,asound_uapi_raw,0.1.0,0,0,,"Raw generated bindings for the Linux ALSA kernel UAPI (sound/asound.h), for direct ioctl-based PCM access without alsa-lib"
+2026-12-02T17:03:17.255515Z,pharaonic-laravel-hijri,1.0.0,0,0,https://github.com/Pharaonic/laravel-rust-hijri,"Hijri (Islamic) dates for Laravel Rust: configuration, a template filter, a validation rule and a model column, powered by pharaonic-hijri."
+2026-12-02T17:04:59.075871Z,baozi-format-3mf,0.1.0,0,0,https://github.com/Latias94/baozi,3D Manufacturing Format (3MF) importer for Baozi
+2026-12-02T17:05:43.336645Z,larablog,0.1.0,0,0,https://github.com/edulazaro/larablog-rust,"Markdown blogs for Laravel Rust in several languages, where every language has its own URL."
+2026-12-02T17:06:27.653721Z,okazaki-bgzf,0.1.0,0,0,https://github.com/erdikilic/okazaki,"Multithreaded BGZF reader and writer, gzip stream decoding, and parallel decompression of plain gzip"
+2026-12-02T17:06:28.491465Z,okazaki-core,0.1.0,0,0,https://github.com/erdikilic/okazaki,Genomic regions shared by the okazaki sequencing-data crates
+2026-12-02T17:06:29.098161Z,okazaki-sam,0.1.0,0,0,https://github.com/erdikilic/okazaki,"SAM header, flags, CIGAR and auxiliary fields, and a SAM text reader and writer"
+2026-12-02T17:06:32.430416Z,okazaki-csi,0.1.0,0,0,https://github.com/erdikilic/okazaki,"Coordinate-sorted index (CSI) reading, writing, building and binning queries"
+2026-12-02T17:06:32.980817Z,okazaki-fasta,0.1.0,0,0,https://github.com/erdikilic/okazaki,"FASTA reading and writing, .fai indexes, and samtools faidx-style region fetches"
+2026-12-02T17:06:41.605361Z,linebender_include_doc_path,0.1.0,0,0,https://github.com/linebender/xilem,Helper macro for linking to files in docs.rs.
+2026-12-02T17:10:11.29216Z,pardev,0.1.0,0,0,https://github.com/matszpk/pardev,Base library for parallel device memory access.
+2026-12-02T17:12:55.970304Z,okazaki-fastq,0.1.0,0,0,https://github.com/erdikilic/okazaki,"Parallel FASTQ reading and writing for plain, BGZF, gzip and Zstandard data"
+2026-12-02T17:14:39.570908Z,baozi-format-fbx,0.1.0,0,0,https://github.com/Latias94/baozi,Binary and ASCII FBX importer for Baozi
+2026-12-02T17:15:21.423418Z,dns-sniffer,0.1.0,0,0,https://github.com/oldienki/dns-sniffer,"A lightweight, Linux-focused Rust library for passively capturing cleartext DNS responses on layer-2 network interfaces"
+2026-12-02T17:16:24.638842Z,nalufx-engine,0.0.21,0,0,https://github.com/sebastienrousseau/nalufx/,"Deterministic cash-flow forecasting, covariance estimation, constrained portfolio allocation, backtests and stress tests. Pure maths: no I/O, no async runtime."
+2026-12-02T17:17:47.425065Z,kache-hash-sys,0.8.0,0,0,https://github.com/jamshed/kache-hash,"Raw bindings to kache-hash's C interface, and its build: concurrent sets of k-mers, and maps from k-mers to values"
+2026-12-02T17:17:49.475946Z,kache-hash,0.8.0,0,0,https://github.com/jamshed/kache-hash,"Concurrent sets of k-mers, and maps from k-mers to values, for building and querying them from many threads"
+2026-12-02T17:18:11.11358Z,legit-streams,0.1.0,0,0,https://github.com/mferrara/legit-rs,"A Redis Streams work contract for task and result envelopes, with a worker loop that leases, reclaims and replies, a producer and a result reader"
