@@ -8,72 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 21:19 UTC
+## Latest list — 2026-12-02 22:20 UTC
 
-New crates published between 2026-12-02 20:21 UTC and 2026-12-02 21:19 UTC.
+New crates published between 2026-12-02 21:19 UTC and 2026-12-02 22:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-02T21-19-00-108817Z.csv)
+[Full CSV](data/new-crates-2026-12-02T22-20-44-273145Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-02 20:22:26 | [odnu](https://crates.io/crates/odnu) | 0.12.0 | 0 | A runtime for coding agents: terminals that outlive you, status from the agents… |
-| 2026-12-02 20:22:30 | [bsed-cli](https://crates.io/crates/bsed-cli) | 1.1.0 | 0 | Search, extract, diff, and patch binary files using hex, regex, assembly, and t… |
-| 2026-12-02 20:22:41 | [prismata-egui](https://crates.io/crates/prismata-egui) | 0.0.0 | 0 | Reserved for Prismata Rust: a Prismata island inside egui. Not usable yet; see… |
-| 2026-12-02 20:23:19 | [mcp-for-laravel-rust](https://crates.io/crates/mcp-for-laravel-rust) | 0.1.1 | 0 | A Model Context Protocol server for Laravel for Rust applications: give Claude… |
-| 2026-12-02 20:23:30 | [dora-rustdds](https://crates.io/crates/dora-rustdds) | 0.15.2 | 0 | Native Rust DDS implementation with RTPS. A fork of RustDDS maintained by dora-… |
-| 2026-12-02 20:25:27 | [diffvault-core](https://crates.io/crates/diffvault-core) | 0.0.0 | 0 | Reserved for DiffVault (https://diffvault.com). Not released yet. |
-| 2026-12-02 20:25:30 | [diffvault-cli](https://crates.io/crates/diffvault-cli) | 0.0.0 | 0 | Reserved for DiffVault (https://diffvault.com). Not released yet. |
-| 2026-12-02 20:25:32 | [diffvault](https://crates.io/crates/diffvault) | 0.0.0 | 0 | Reserved for DiffVault (https://diffvault.com). Not released yet. |
-| 2026-12-02 20:27:22 | [laravel-rust-auto-audit](https://crates.io/crates/laravel-rust-auto-audit) | 0.1.0 | 0 | Audit logging for Laravel Rust models: one audit row per create/update/delete i… |
-| 2026-12-02 20:31:58 | [bexio-for-laravel-rust](https://crates.io/crates/bexio-for-laravel-rust) | 0.1.1 | 0 | The whole bexio API for Laravel for Rust applications: contacts, invoices, quot… |
-| 2026-12-02 20:32:12 | [ai-bots-for-laravel-rust](https://crates.io/crates/ai-bots-for-laravel-rust) | 0.1.0 | 0 | Recognizes the crawlers of AI companies in your Laravel for Rust application, a… |
-| 2026-12-02 20:32:26 | [helpers-for-laravel-rust](https://crates.io/crates/helpers-for-laravel-rust) | 0.1.0 | 0 | The helpers Laravel has in PHP and Laravel for Rust doesn't: number formatting,… |
-| 2026-12-02 20:32:40 | [json-ld-reader-for-laravel-rust](https://crates.io/crates/json-ld-reader-for-laravel-rust) | 0.1.0 | 0 | Reads the JSON-LD structured data of a web page: products, articles, events, an… |
-| 2026-12-02 20:32:45 | [prismata-iced](https://crates.io/crates/prismata-iced) | 0.0.0 | 0 | Reserved for Prismata Rust: a Prismata island inside iced. Not usable yet; see… |
-| 2026-12-02 20:32:54 | [json-ld-for-laravel-rust](https://crates.io/crates/json-ld-for-laravel-rust) | 0.1.0 | 0 | Writes JSON-LD structured data for your pages, so search engines show them with… |
-| 2026-12-02 20:33:31 | [dora-ros2-client](https://crates.io/crates/dora-ros2-client) | 0.12.2 | 0 | ROS2 client library based on RustDDS. A fork of ros2-client maintained by dora-… |
-| 2026-12-02 20:33:43 | [tmux-sessions](https://crates.io/crates/tmux-sessions) | 0.1.0 | 0 | Run a program in a detached tmux session and watch it: create, capture output,… |
-| 2026-12-02 20:36:12 | [embedded-graphics-glyphix](https://crates.io/crates/embedded-graphics-glyphix) | 0.6.0 | 0 | Bitmap font rendering for embedded-graphics with anchor and tracking support |
-| 2026-12-02 20:41:28 | [pagescan](https://crates.io/crates/pagescan) | 0.1.0 | 0 | Scan pages from flatbed and feeder scanners on Windows (WIA), macOS (ImageCaptu… |
-| 2026-12-02 20:42:46 | [spinto](https://crates.io/crates/spinto) | 0.1.0 | 0 | A dashboard for Laravel for Rust durable workflows: runs, steps, waits, retries… |
-| 2026-12-02 20:42:49 | [cargo-prismata](https://crates.io/crates/cargo-prismata) | 0.0.0 | 0 | Reserved for Prismata Rust: the cargo subcommand: project templates, doctor and… |
-| 2026-12-02 20:44:09 | [hasher-lib](https://crates.io/crates/hasher-lib) | 0.3.0 | 0 | Streaming hash functions implemented in Rust |
-| 2026-12-02 20:44:14 | [hasher-cli](https://crates.io/crates/hasher-cli) | 0.3.0 | 0 | Compute file and stream digests from the command line |
-| 2026-12-02 20:44:39 | [weirdnet-dsp](https://crates.io/crates/weirdnet-dsp) | 0.1.1 | 0 | Weirdnet DSP building blocks: RBJ biquad filters, level helpers (dB, peak, RMS)… |
-| 2026-12-02 20:46:22 | [ista](https://crates.io/crates/ista) | 0.1.0 | 0 | Async Rust client for the Ista energy consumption portal (mijn.ista.nl) |
-| 2026-12-02 20:46:44 | [explicit_layout_macros](https://crates.io/crates/explicit_layout_macros) | 0.1.0 | 0 | Proc macro implementation for `explicit_layout`. Use that crate instead. |
-| 2026-12-02 20:46:47 | [explicit_layout](https://crates.io/crates/explicit_layout) | 0.1.0 | 0 | Attribute macro for #[repr(C)] structs with explicit field offsets |
-| 2026-12-02 20:50:52 | [rig-linear](https://crates.io/crates/rig-linear) | 0.47.2 | 0 | Mirrors a Rig coding agent run into a Linear agent session: its plan, notes, to… |
-| 2026-12-02 20:51:51 | [carbon-loader-v3-program-decoder](https://crates.io/crates/carbon-loader-v3-program-decoder) | 3.0.0 | 0 | Loader v3 program decoder |
-| 2026-12-02 20:56:35 | [weirdnet-audio-plugin](https://crates.io/crates/weirdnet-audio-plugin) | 0.1.0 | 0 | Audio plugins for Weirdnet: the Plugin trait, typed parameters, a registry, cha… |
-| 2026-12-02 20:56:52 | [weirdnet-audio-engine](https://crates.io/crates/weirdnet-audio-engine) | 0.2.0 | 0 | Audio engine pieces for Weirdnet: the AudioSink trait, a manual sink for tests,… |
-| 2026-12-02 20:58:21 | [allen-types](https://crates.io/crates/allen-types) | 0.1.0 | 0 | Leaf domain vocabulary, validated boundary primitives, session/lifecycle/journa… |
-| 2026-12-02 20:58:27 | [allen-http](https://crates.io/crates/allen-http) | 0.1.0 | 0 | HTTP/1.1 + rustls transport streams, CONNECT proxy support, and SSRF-hardened e… |
-| 2026-12-02 20:58:31 | [allen-policy](https://crates.io/crates/allen-policy) | 0.1.0 | 0 | Pure wasm32-ready separation-of-duties policy gates, spend guardrails, and chat… |
-| 2026-12-02 20:58:36 | [allen-protocol](https://crates.io/crates/allen-protocol) | 0.1.0 | 0 | Pure wire contracts, generic protocol envelopes, command admission preflight, a… |
-| 2026-12-02 20:58:40 | [allen-store](https://crates.io/crates/allen-store) | 0.1.0 | 0 | Storage-agnostic persistence typeclass (AgentStore), InMemoryStore, and shared… |
-| 2026-12-02 21:01:20 | [fuel-hub](https://crates.io/crates/fuel-hub) | 0.0.0 | 0 | Name reservation for the Fuel Hugging Face Hub client crate; the real crate is… |
-| 2026-12-02 21:01:40 | [melee-status](https://crates.io/crates/melee-status) | 0.1.0 | 0 | Clean-room MEP-2 Melee Game Status Protocol: read-only local NDJSON status stre… |
-| 2026-12-02 21:02:17 | [sk-serial](https://crates.io/crates/sk-serial) | 0.11.0 | 0 | Serial ports for Skathi: open, settings, reads with timeouts, writes, modem lin… |
-| 2026-12-02 21:02:19 | [sk-hid](https://crates.io/crates/sk-hid) | 0.11.0 | 0 | USB HID devices for Skathi: listing with their collections, input reports, outp… |
-| 2026-12-02 21:02:22 | [sk-usb](https://crates.io/crates/sk-usb) | 0.11.0 | 0 | USB devices for Skathi: listing with their descriptors, claiming interfaces, co… |
-| 2026-12-02 21:02:23 | [nibe](https://crates.io/crates/nibe) | 0.1.0 | 0 | A general-purpose GPU compute shader library built with WESL |
-| 2026-12-02 21:02:24 | [sk-net](https://crates.io/crates/sk-net) | 0.11.0 | 0 | Client sockets for Skathi: TCP with system DNS, address racing, timeouts and ha… |
-| 2026-12-02 21:03:05 | [jos-core](https://crates.io/crates/jos-core) | 0.1.0 | 0 | Zero-dependency Rust reference primitives for .jos (JSON Operating System): RFC… |
-| 2026-12-02 21:03:08 | [jos](https://crates.io/crates/jos) | 0.1.0 | 0 | Official Rust & C FFI SDK (libjos) for .jos (JSON Operating System): seal inten… |
-| 2026-12-02 21:03:12 | [athena-jos](https://crates.io/crates/athena-jos) | 0.1.0 | 0 | Official native ATHENA L2 Judge Engine for .jos (specs/engines/judge/0.1.0): Ga… |
-| 2026-12-02 21:03:17 | [foxtana](https://crates.io/crates/foxtana) | 0.1.0 | 0 | Official Rust coordinator SDK for FOXTANA (.jos): Paso Cero context crystals, i… |
-| 2026-12-02 21:03:22 | [alaia](https://crates.io/crates/alaia) | 0.1.0 | 0 | Official Rust multi-agent .jos Swarm DAG orchestrator with capability confineme… |
-| 2026-12-02 21:04:00 | [cf-gears-quota-resolver-sdk](https://crates.io/crates/cf-gears-quota-resolver-sdk) | 0.1.0 | 0 | SDK for quota_resolver gear: platform and tenant quota contracts, plugin contra… |
-| 2026-12-02 21:05:58 | [aeon-web](https://crates.io/crates/aeon-web) | 0.1.1 | 0 | Framework-free Rust/WASM web runtime, SSR/SEO renderer, router, HTTP/WS transpo… |
-| 2026-12-02 21:06:01 | [allen-model](https://crates.io/crates/allen-model) | 0.1.0 | 0 | Headless LLM wire protocols, provider transports, residency/ZDR/caching contrac… |
-| 2026-12-02 21:07:04 | [cf-gears-quota-resolver](https://crates.io/crates/cf-gears-quota-resolver) | 0.1.0 | 0 | Quota resolver gear - maps principals to quota subjects and delegates quota ope… |
-| 2026-12-02 21:10:57 | [mini-scope-for-laravel-rust](https://crates.io/crates/mini-scope-for-laravel-rust) | 0.1.0 | 0 | A searchable history of what your Laravel for Rust application did: requests, j… |
-| 2026-12-02 21:12:10 | [stripe-for-laravel-rust](https://crates.io/crates/stripe-for-laravel-rust) | 0.1.0 | 0 | The whole Stripe API for Laravel for Rust applications: payments, customers, su… |
-| 2026-12-02 21:14:15 | [krmen](https://crates.io/crates/krmen) | 0.1.0 | 0 | Multi-layer .jos UI compiler (L0 7-device CSS @container grid, L1 marble backgr… |
-| 2026-12-02 21:15:27 | [spearfish-splice](https://crates.io/crates/spearfish-splice) | 0.4.0 | 0 | Spliced genome mapping of long RNA-seq reads for the spearfish mapper (use it t… |
-| 2026-12-02 21:16:30 | [allen-store-sqlite](https://crates.io/crates/allen-store-sqlite) | 0.1.0 | 0 | SQLite single-owner Tokio actor backend for allen-store (BEGIN IMMEDIATE, FULL… |
-| 2026-12-02 21:17:59 | [chipsoft-j2534](https://crates.io/crates/chipsoft-j2534) | 0.1.0 | 0 | Drive CHIPSOFT J2534 Lite/Mid/Pro vehicle diagnostic adapters without the vendo… |
+| 2026-12-02 21:25:12 | [josfox](https://crates.io/crates/josfox) | 0.1.0 | 0 | Official Rust SDK for JOSFOX Cloud (josfox.cloud): Zero-Knowledge vault envelop… |
+| 2026-12-02 21:25:58 | [rosier](https://crates.io/crates/rosier) | 0.2.0 | 0 | A fast picture and video viewer for large folders |
+| 2026-12-02 21:26:01 | [allen-credentials](https://crates.io/crates/allen-credentials) | 1.0.0 | 0 | Workstation and per-organization layered credential resolution implementing all… |
+| 2026-12-02 21:27:06 | [nlink-nft](https://crates.io/crates/nlink-nft) | 0.1.1 | 0 | Minimal zero-dependency Netlink client for Linux nf_tables |
+| 2026-12-02 21:35:50 | [allen-runtime](https://crates.io/crates/allen-runtime) | 1.0.0 | 0 | Headless interactive and batch agent runtime generic over allen-store, allen-mo… |
+| 2026-12-02 21:37:02 | [rship-exit-clock](https://crates.io/crates/rship-exit-clock) | 4.0.0-canary.185 | 0 | Stamps values as they leave the rship scene graph, on PTP time when the host is… |
+| 2026-12-02 21:42:53 | [memsonic](https://crates.io/crates/memsonic) | 0.1.0 | 0 | MEMS sensor simulation for HPR |
+| 2026-12-02 21:46:11 | [allen-harness](https://crates.io/crates/allen-harness) | 1.0.0 | 0 | Reusable client-agnostic agent harness primitives: tool-accurate prompt assembl… |
+| 2026-12-02 21:47:08 | [fireweed-postgres](https://crates.io/crates/fireweed-postgres) | 0.38.0 | 0 | PostgreSQL executor for Fireweed's data-plane DSL (API-008): DDL from schemas a… |
+| 2026-12-02 21:47:47 | [imageflow](https://crates.io/crates/imageflow) | 0.1.0-placeholder.0 | 0 | Crates.io placeholder for the Imageflow project |
+| 2026-12-02 21:48:03 | [fireweed-turso](https://crates.io/crates/fireweed-turso) | 0.38.0 | 0 | Turso executor for Fireweed's data-plane DSL (API-008): one Turso MVCC database… |
+| 2026-12-02 21:49:40 | [laravel-modules](https://crates.io/crates/laravel-modules) | 0.0.1 | 0 | Modular application structure for Laravel for Rust: one workspace crate per mod… |
+| 2026-12-02 21:49:49 | [laravel-migrations-generator](https://crates.io/crates/laravel-migrations-generator) | 0.0.1 | 0 | Generate Laravel for Rust migration files from an existing database schema. Wor… |
+| 2026-12-02 21:49:58 | [laravel-model-generator](https://crates.io/crates/laravel-model-generator) | 0.0.1 | 0 | Generate Laravel for Rust models and relationships from an existing database sc… |
+| 2026-12-02 21:50:05 | [laravel-iseed](https://crates.io/crates/laravel-iseed) | 0.0.1 | 0 | Generate Laravel for Rust seeders from the rows of existing database tables. Wo… |
+| 2026-12-02 21:50:15 | [laravel-queue-rabbitmq](https://crates.io/crates/laravel-queue-rabbitmq) | 0.0.1 | 0 | RabbitMQ queue driver for Laravel for Rust. Work in progress, not usable yet. |
+| 2026-12-02 21:51:56 | [slabs-assets](https://crates.io/crates/slabs-assets) | 0.1.0 | 0 | Zero-build static asset & micro-behavior battery with SHA-256 content-hashed UR… |
+| 2026-12-02 21:51:56 | [slabs-build](https://crates.io/crates/slabs-build) | 0.1.0 | 0 | Zero-conflict filesystem auto-discovery for Slabs transaction scripts and backg… |
+| 2026-12-02 21:51:56 | [slabs-core](https://crates.io/crates/slabs-core) | 0.1.0 | 0 | Core error, ID, config, and manifest primitives for Slabs |
+| 2026-12-02 21:51:56 | [slabs-realtime](https://crates.io/crates/slabs-realtime) | 0.1.0 | 0 | Low-level pub/sub broadcast hub for SSE and WebSockets |
+| 2026-12-02 21:51:58 | [slabs-db](https://crates.io/crates/slabs-db) | 0.1.0 | 0 | Low-level SQLite/SQLx raw-SQL battery with WAL tuning, explicit transactions, m… |
+| 2026-12-02 21:52:59 | [tail-logs](https://crates.io/crates/tail-logs) | 2.0.0 | 0 | Fast split-pane CLI log tailer for local files and Docker containers |
+| 2026-12-02 21:55:55 | [urepo-sys](https://crates.io/crates/urepo-sys) | 202612.2.0 | 0 | The seam between urepo and the world: the clock, files, processes, the network… |
+| 2026-12-02 21:55:57 | [urepo-core](https://crates.io/crates/urepo-core) | 202612.2.0 | 0 | The rules of urepo: configuration, the graph, keys, the store, the scheduler, t… |
+| 2026-12-02 21:55:59 | [urepo-ext](https://crates.io/crates/urepo-ext) | 202612.2.0 | 0 | The extensions compiled into urepo, and the one that runs a repository's own |
+| 2026-12-02 21:56:01 | [urepo-cli](https://crates.io/crates/urepo-cli) | 202612.2.0 | 0 | The `urepo` command, which runs the tasks of a repository, installs its tools,… |
+| 2026-12-02 21:57:50 | [legit-hasher](https://crates.io/crates/legit-hasher) | 0.1.0 | 0 | Every legit-hashes definition, images and text, for callers in any language: a… |
+| 2026-12-02 22:00:24 | [laravel-has-many-deep](https://crates.io/crates/laravel-has-many-deep) | 0.0.1 | 0 | Relationships through any number of intermediate models for Laravel for Rust. W… |
+| 2026-12-02 22:03:01 | [kumosql-duckdb](https://crates.io/crates/kumosql-duckdb) | 0.2.0 | 0 | One contained, read-only DuckDB backend for KumoSQL-Rust: GoogleSQL translated… |
+| 2026-12-02 22:03:39 | [laravel-rust-permission](https://crates.io/crates/laravel-rust-permission) | 0.1.0 | 0 | Roles and permissions for Laravel for Rust, ported from spatie/laravel-permissi… |
+| 2026-12-02 22:10:34 | [laravel-belongs-to-through](https://crates.io/crates/laravel-belongs-to-through) | 0.0.1 | 0 | Reach a distant parent through intermediate models in Laravel for Rust. Work in… |
+| 2026-12-02 22:16:34 | [easydate](https://crates.io/crates/easydate) | 0.1.0 | 0 | Human-friendly dates and times on top of chrono. |
+| 2026-12-02 22:17:46 | [shyshell](https://crates.io/crates/shyshell) | 0.1.0 | 0 | A shy wayland shell that hides away when you don't use it |
+| 2026-12-02 22:18:32 | [oxabl_debug](https://crates.io/crates/oxabl_debug) | 0.2.0 | 0 | Client for the classic AVM debug protocol: framing, typed commands and replies,… |
+| 2026-12-02 22:18:34 | [oxabl_dap](https://crates.io/crates/oxabl_dap) | 0.2.0 | 0 | A Debug Adapter Protocol server for classic AVM sessions, on top of oxabl_debug |
 
 ## Data source
 

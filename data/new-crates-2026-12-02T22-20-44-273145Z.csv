@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T21:25:12.917757Z,josfox,0.1.0,0,0,https://github.com/josfox-jos/jos-rs,"Official Rust SDK for JOSFOX Cloud (josfox.cloud): Zero-Knowledge vault envelopes, .jos crystals, and multi-model AI routing."
+2026-12-02T21:25:58.519232Z,rosier,0.2.0,0,0,https://github.com/nao1215/rosier,A fast picture and video viewer for large folders
+2026-12-02T21:26:01.485153Z,allen-credentials,1.0.0,0,0,https://github.com/National-Compute/allen,Workstation and per-organization layered credential resolution implementing allen-model::provider::CredentialProvider
+2026-12-02T21:27:06.627218Z,nlink-nft,0.1.1,0,0,https://github.com/oldienki/nlink-nft,Minimal zero-dependency Netlink client for Linux nf_tables
+2026-12-02T21:35:50.66844Z,allen-runtime,1.0.0,0,0,https://github.com/National-Compute/allen,"Headless interactive and batch agent runtime generic over allen-store, allen-model, PolicyGate, and ToolRegistry"
+2026-12-02T21:37:02.678532Z,rship-exit-clock,4.0.0-canary.185,0,0,,"Stamps values as they leave the rship scene graph, on PTP time when the host is synced"
+2026-12-02T21:42:53.332636Z,memsonic,0.1.0,0,0,https://codeberg.org/slowguitarist/memsonic,MEMS sensor simulation for HPR
+2026-12-02T21:46:11.802328Z,allen-harness,1.0.0,0,0,https://github.com/National-Compute/allen,"Reusable client-agnostic agent harness primitives: tool-accurate prompt assembly, shell/file approval guards, recursive skills, ask/todo tools, MCP client, and pricing catalog"
+2026-12-02T21:47:08.783124Z,fireweed-postgres,0.38.0,0,0,https://github.com/7thsense/fireweed,PostgreSQL executor for Fireweed's data-plane DSL (API-008): DDL from schemas and plain SQL for each statement.
+2026-12-02T21:47:47.540734Z,imageflow,0.1.0-placeholder.0,0,0,https://github.com/imazen/imageflow,Crates.io placeholder for the Imageflow project
+2026-12-02T21:48:03.669234Z,fireweed-turso,0.38.0,0,0,https://github.com/7thsense/fireweed,"Turso executor for Fireweed's data-plane DSL (API-008): one Turso MVCC database per space on local disk, with its log shipped to object storage."
+2026-12-02T21:49:40.833452Z,laravel-modules,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-modules,"Modular application structure for Laravel for Rust: one workspace crate per module, with scaffolding and a module registry. Work in progress, not usable yet."
+2026-12-02T21:49:49.641157Z,laravel-migrations-generator,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-migrations-generator,"Generate Laravel for Rust migration files from an existing database schema. Work in progress, not usable yet."
+2026-12-02T21:49:58.300952Z,laravel-model-generator,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-model-generator,"Generate Laravel for Rust models and relationships from an existing database schema. Work in progress, not usable yet."
+2026-12-02T21:50:05.855202Z,laravel-iseed,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-iseed,"Generate Laravel for Rust seeders from the rows of existing database tables. Work in progress, not usable yet."
+2026-12-02T21:50:15.560038Z,laravel-queue-rabbitmq,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-queue-rabbitmq,"RabbitMQ queue driver for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T21:51:56.027403Z,slabs-assets,0.1.0,0,0,https://github.com/sogamoso/slabs,Zero-build static asset & micro-behavior battery with SHA-256 content-hashed URLs
+2026-12-02T21:51:56.304625Z,slabs-build,0.1.0,0,0,https://github.com/sogamoso/slabs,Zero-conflict filesystem auto-discovery for Slabs transaction scripts and background jobs
+2026-12-02T21:51:56.606182Z,slabs-core,0.1.0,0,0,https://github.com/sogamoso/slabs,"Core error, ID, config, and manifest primitives for Slabs"
+2026-12-02T21:51:56.95234Z,slabs-realtime,0.1.0,0,0,https://github.com/sogamoso/slabs,Low-level pub/sub broadcast hub for SSE and WebSockets
+2026-12-02T21:51:58.434953Z,slabs-db,0.1.0,0,0,https://github.com/sogamoso/slabs,"Low-level SQLite/SQLx raw-SQL battery with WAL tuning, explicit transactions, migrations, and schema.sql dump"
+2026-12-02T21:52:59.949934Z,tail-logs,2.0.0,0,0,https://github.com/gwdhost/tail-logs,Fast split-pane CLI log tailer for local files and Docker containers
+2026-12-02T21:55:55.454019Z,urepo-sys,202612.2.0,0,0,https://github.com/2xf-org/urepo,"The seam between urepo and the world: the clock, files, processes, the network and randomness, real or simulated from one seed"
+2026-12-02T21:55:57.629761Z,urepo-core,202612.2.0,0,0,https://github.com/2xf-org/urepo,"The rules of urepo: configuration, the graph, keys, the store, the scheduler, tools, stacks and releases"
+2026-12-02T21:55:59.888696Z,urepo-ext,202612.2.0,0,0,https://github.com/2xf-org/urepo,"The extensions compiled into urepo, and the one that runs a repository's own"
+2026-12-02T21:56:01.433741Z,urepo-cli,202612.2.0,0,0,https://github.com/2xf-org/urepo,"The `urepo` command, which runs the tasks of a repository, installs its tools, starts its stacks and releases its projects"
+2026-12-02T21:57:50.398393Z,legit-hasher,0.1.0,0,0,https://github.com/mferrara/legit-rs,"Every legit-hashes definition, images and text, for callers in any language: a command-line runner over JSON lines with resumable batches, and with the `serve` feature a worker that takes hashing tas…"
+2026-12-02T22:00:24.55856Z,laravel-has-many-deep,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-has-many-deep,"Relationships through any number of intermediate models for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T22:03:01.008778Z,kumosql-duckdb,0.2.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"One contained, read-only DuckDB backend for KumoSQL-Rust: GoogleSQL translated for DuckDB from the parsed tree, run through the optional duckdb command-line program with external access off and a tim…"
+2026-12-02T22:03:39.414546Z,laravel-rust-permission,0.1.0,0,0,https://github.com/ikidnapmyself/laravel-rust-permission,"Roles and permissions for Laravel for Rust, ported from spatie/laravel-permission."
+2026-12-02T22:10:34.156628Z,laravel-belongs-to-through,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-belongs-to-through,"Reach a distant parent through intermediate models in Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T22:16:34.22181Z,easydate,0.1.0,0,0,https://github.com/arlindabdurahmani/easydate,Human-friendly dates and times on top of chrono.
+2026-12-02T22:17:46.839411Z,shyshell,0.1.0,0,0,https://codeberg.org/joele/shyshell,A shy wayland shell that hides away when you don't use it
+2026-12-02T22:18:32.711812Z,oxabl_debug,0.2.0,0,0,https://github.com/oxabl-project/oxabl/crates/oxabl_debug,"Client for the classic AVM debug protocol: framing, typed commands and replies, and a debug session"
+2026-12-02T22:18:34.629957Z,oxabl_dap,0.2.0,0,0,https://github.com/oxabl-project/oxabl/crates/oxabl_dap,"A Debug Adapter Protocol server for classic AVM sessions, on top of oxabl_debug"
