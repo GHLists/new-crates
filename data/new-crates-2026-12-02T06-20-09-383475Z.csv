@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T05:22:13.03135Z,activitysmith-laravel,0.1.0,0,0,https://github.com/ActivitySmithHQ/activitysmith-rust,"ActivitySmith for Laravel Rust: send Push Notifications and Live Activities to your iPhone from Laravel notifications, jobs, and handlers."
+2026-12-02T05:24:12.251724Z,oauth-provider-laravel,0.1.0,0,0,https://github.com/DocSpring/oauth-provider-laravel-rs,"An OAuth 2.1 authorization server for Laravel Rust: MCP authorization, consent, tokens and a request guard, on oauth-provider."
+2026-12-02T05:26:35.212901Z,crucible-codegen-rust,0.10.1,0,0,https://github.com/Operation-Leyline/crucible,Rust service bindings and native Cargo client SDK packages for crucible
+2026-12-02T05:27:26.489207Z,tonalang,0.1.0,0,0,https://github.com/domenukk/tona,"Compiler, formatter, AST workspace lens, real-time AudioRuntime, offline renderer, and collaboration server for Tona (.tona)."
+2026-12-02T05:30:21.059148Z,reef-ids,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-12-02T05:30:49.69619Z,otf-compress,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Compress,"Compression in pure Rust: deflate, zlib, LZW and checksums. No dependencies, no_std, built for untrusted input."
+2026-12-02T05:36:19.517987Z,jsonsmol,0.0.0,0,0,https://github.com/synesissoftware/jsonsmol.Rust,Compact quoted decimal strings in JSON financial data (for Rust)
+2026-12-02T05:36:21.685646Z,tona-studio-core,0.1.0,0,0,https://github.com/domenukk/tona,"Core state machine, AST code lens synchronization, and transport controller for Tona."
+2026-12-02T05:37:53.709827Z,crucible-codegen-swift,0.10.1,0,0,https://github.com/Operation-Leyline/crucible,Swift client package generation for Crucible API models
+2026-12-02T05:38:18.883785Z,reef-state,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
+2026-12-02T05:39:54.958911Z,libseam,0.0.0,0,0,,Placeholder.
+2026-12-02T05:41:56.346299Z,rust2-std,0.1.0,0,0,https://github.com/kixel-ai/rust2,The runtime every rust2-ffi export's glue shares
+2026-12-02T05:44:20.396048Z,crucible-codegen-ts,0.10.1,0,0,https://github.com/Operation-Leyline/crucible,TypeScript client emitter for crucible
+2026-12-02T05:46:24.467352Z,tona-project-store,0.1.0,0,0,https://github.com/domenukk/tona,Durable write-ahead log and snapshot storage for Tona studio projects.
+2026-12-02T05:49:03.5355Z,gitpoulpi-app,1.4.0,0,0,https://github.com/Poulpi-Lab/GitPoulpi,"Frontend-neutral application logic shared by the terminal UI and the desktop UI: the commit-graph lane model, stash rows, lazy log paging, the refs sidebar tree, the branching-workflow models."
+2026-12-02T05:49:45.361267Z,boltz-browser,0.1.0,0,0,https://github.com/boltz-one/rust,"Real Chromium through CEF driven off-screen: tabs, DevTools channel and an agent tool loop (no UI types)"
+2026-12-02T05:49:59.486191Z,boltz-telemetry,0.1.0,0,0,https://github.com/boltz-one/rust,"Metrics, traces, logs and profiles (timing, CPU, allocations, process, hotspot report) on top of boltz-logger and OpenTelemetry"
+2026-12-02T05:50:03.762354Z,boltz-sandbox,0.1.0,0,0,https://github.com/boltz-one/rust,"Run semi-trusted commands inside a policy-driven sandbox (Landlock, seccomp, eBPF, PTY)"
+2026-12-02T05:50:09.299047Z,laravel-rust-debugbar,0.1.0,0,0,https://github.com/eznix86/laravel-rust-debugbar,"A debug bar for Laravel for Rust applications: requests, queries, logs, timeline, and Inertia visits."
+2026-12-02T05:50:09.315418Z,boltz-cronjob,0.1.0,0,0,https://github.com/boltz-one/rust,"Background job and cron scheduling engine for Rust: durable queues, recurring jobs, continuations and SQLite storage"
+2026-12-02T05:50:12.848454Z,boltz-database-derive,0.1.1,0,0,https://github.com/boltz-one/rust,Derive macro (#[derive(Entity)]) for boltz-database
+2026-12-02T05:50:37.656343Z,phrust,0.0.1,0,0,https://github.com/brf-tech/phrust,Phrust for Laravel: call native PHP Composer packages from a Laravel Rust app (pre-alpha)
+2026-12-02T05:50:39.433007Z,cargo-phrust,0.0.1,0,0,https://github.com/brf-tech/phrust,Phrust for Laravel CLI: audit and convert Laravel PHP apps to Laravel Rust (pre-alpha)
+2026-12-02T05:51:31.065278Z,gitpoulpi-link,1.4.0,0,0,https://github.com/Poulpi-Lab/GitPoulpi,The daemon client every graphical frontend shares: a link to the session daemon that runs requests off the render thread and hands results back over channels.
+2026-12-02T05:52:20.665643Z,lean-ctx-engine-ext,3.12.10,0,0,https://github.com/yvgude/lean-ctx,"LeanCTX | Engine extensions: the engine modules above the core (setup, reports, graph analysis, knowledge routing, sandboxing)."
+2026-12-02T05:53:06.553543Z,laracrust-rut,0.1.1,0,0,https://github.com/Laracrust/Rut,"Tools to parse, validate and generate Chilean RUT in Laravel Rust."
+2026-12-02T05:54:17.611393Z,crucible-lang,0.10.1,0,0,https://github.com/Operation-Leyline/crucible,"The Crucible modelling language front end: lossless lexer, parser and syntax tree"
+2026-12-02T05:56:34.505129Z,neurorust-entangle-derive,0.1.0,0,0,https://github.com/routinecrew/neurorust-entangle,Derive macros for entangle zero-copy IPC (ZeroCopySafe)
+2026-12-02T05:56:35.452776Z,neurorust-entangle-lockfree,0.1.0,0,0,https://github.com/routinecrew/neurorust-entangle,Lock-free data structures for entangle zero-copy IPC
+2026-12-02T05:56:36.074479Z,neurorust-entangle-platform,0.1.0,0,0,https://github.com/routinecrew/neurorust-entangle,Platform abstraction layer for entangle zero-copy IPC
+2026-12-02T05:56:38.608665Z,neurorust-entangle-transport,0.1.0,0,0,https://github.com/routinecrew/neurorust-entangle,Zero-copy transport layer for entangle IPC
+2026-12-02T05:56:40.691552Z,neurorust-entangle,0.1.0,0,0,https://github.com/routinecrew/neurorust-entangle,"Zero-copy IPC library for Rust — inspired by iceoryx2, redesigned from scratch"
+2026-12-02T05:57:30.490122Z,tona-studio-native,0.1.0,0,0,https://github.com/domenukk/tona,Native C-ABI FFI bridge and audio engine host for Tona.
+2026-12-02T05:58:06.051354Z,boltz-database,0.1.0,0,0,https://github.com/boltz-one/rust,"Synchronous PostgreSQL access layer: connection pool, schema-scoped transactions (SET LOCAL search_path), migrations, EF Core metadata/query port and error mapping"
+2026-12-02T05:58:46.828221Z,sniparinject,2.0.0,0,0,https://github.com/airvzxf/sniparinject,"Sniff, parse and inject the packets of a network game, with the protocol described in a YAML file."
+2026-12-02T06:00:25.918343Z,ezceq-core,0.1.0,0,0,https://github.com/monozukuri-ai/ezceq,BE-Bridge Ver.7.0 CEQ record reader
+2026-12-02T06:00:37.92293Z,datalove-diagnostic-codes,0.2.0,0,0,https://github.com/brson/datalove,The codes of the datalove compiler's diagnostics.
+2026-12-02T06:00:39.032588Z,datalove-vio,0.2.0,0,0,https://github.com/brson/datalove,The file I/O interface datalove reads and writes through.
+2026-12-02T06:00:47.085234Z,datalove-datalit-bin,0.2.0,0,0,https://github.com/brson/datalove,An ordered binary encoding of datalit values.
+2026-12-02T06:01:45.904267Z,datalove-script-engine,0.2.0,0,0,https://github.com/brson/datalove,The datalove interactive scripting engine.
+2026-12-02T06:03:05.309863Z,foundation_infracore,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Pure core infrastructure primitives shared by the Foundation crates
+2026-12-02T06:04:01.378446Z,faden,0.0.1,0,0,,"A connected tool for time and self-management: every mail, task, note, timebox and person is an element, and each element keeps its whole thread. Early stage."
+2026-12-02T06:04:16.596557Z,crucible-sdk-release,0.10.1,0,0,https://github.com/Operation-Leyline/crucible,"SDK release channels: reading the last release, choosing the next version, and resumable publishing to npm and git tags"
+2026-12-02T06:09:05.778499Z,boltz-workflow,0.1.0,0,0,https://github.com/boltz-one/rust,"Workflow engine: YAML DSL compiled to an immutable IR, run by a pure reducer over a PostgreSQL event log (schema-scoped), with durable queue, timers, leases and plugin runtimes"
+2026-12-02T06:09:12.761239Z,untwist-restore,0.7.0,0,0,https://github.com/Sorte1/untwist,"Shared pieces of untwist's framework restores: template parser, source rewriter, function fingerprints"
+2026-12-02T06:09:14.996494Z,untwist-solid,0.7.0,0,0,https://github.com/Sorte1/untwist,Restore compiled SolidJS components to readable JSX
+2026-12-02T06:09:16.286837Z,untwist-svelte,0.7.0,0,0,https://github.com/Sorte1/untwist,Restore compiled Svelte 5 client components to readable .svelte files
+2026-12-02T06:10:40.338228Z,ark-oauth-client,2.4.9,0,0,https://github.com/ir-dev/ark-oauth-oidc,"The OAuth 2.1 / OpenID Connect client for Rust applications, built for Ark.oAuth.Oidc. Authorization code + PKCE with state, nonce, iss and at_hash checks, JWKS rotation, silent refresh, client crede…"
+2026-12-02T06:14:15.756969Z,crucible-api,0.10.1,0,0,https://github.com/Operation-Leyline/crucible,"Opt-in server, client and authentication entry points for Crucible APIs"
+2026-12-02T06:17:55.303407Z,antd-guru,0.1.0,0,0,https://github.com/StarcevAlexander/antd-guru,"Ant Design 5-style design token engine for Rust - seed/map/alias token chain, the antd color palette algorithm (10 steps from a seed color), built-in and dark theme derivation, and message/notificati…"
+2026-12-02T06:19:02.856262Z,laravel-rust-ziggy,0.1.0,0,0,https://github.com/WentTheFox/laravel-rust-ziggy,"Shares a Laravel for Rust app's routes with its JavaScript frontend, like Ziggy does for Laravel: a typed route() helper for Inertia apps"
+2026-12-02T06:20:05.87332Z,reef-doc,0.0.0,0,0,https://github.com/reef-rs/reef,Reserved for the reef framework (reef-rs). Not yet published.
