@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T07:21:42.825414Z,connduit,0.1.0,0,0,https://github.com/salmanwnl44/connduit,A small configurable HTTP reverse proxy
+2026-12-02T07:22:56.132043Z,laravel-activitylog,0.1.0,0,0,https://github.com/rivervo/laravel-activitylog,Log the activity of your users and models in Laravel Rust: a port of spatie/laravel-activitylog.
+2026-12-02T07:23:39.714992Z,shuttle-enabler,0.1.0,0,0,https://github.com/awslabs/shuttle,Enables the Shuttle-compatible implementation of every Shuttle wrapper crate with a single feature flag.
+2026-12-02T07:24:48.743919Z,crymovault,0.1.1,0,0,https://github.com/gicek/crymovault,"Encrypted vault format with on-demand metadata, uncoordinated multi-device writes and conservative space reclamation"
+2026-12-02T07:28:30.63248Z,chart-guru,0.1.0,0,0,https://github.com/StarcevAlexander/chart-guru,"SVG chart generator for Rust - bar charts with gap control, line charts with point markers, pie charts with donut holes, linear and category axes with nice tick calculation, a legend model and a colo…"
+2026-12-02T07:29:04.177064Z,laravel-permission,0.1.1,0,0,https://github.com/rivervo/laravel-permission,Roles and permissions for Laravel Rust: a port of spatie/laravel-permission.
+2026-12-02T07:30:13.615155Z,fae-async-openai-macros,0.3.0,0,0,https://github.com/woshihaoren4/free-agent-engine,"Macros for fae-async-openai, forked from async-openai-macros"
+2026-12-02T07:30:47.997907Z,fae-async-openai,0.40.2,0,0,https://github.com/woshihaoren4/free-agent-engine,FAE fork of the async-openai Rust library for OpenAI
+2026-12-02T07:31:51.263008Z,embedded-shell,0.0.1,0,0,https://github.com/ypsitau/embedded-shell,A simple shell for embedded systems
+2026-12-02T07:31:57.836635Z,fae-agent,0.1.0,0,0,https://github.com/woshihaoren4/free-agent-engine,Agent engine for free-agent system.
+2026-12-02T07:32:04.004674Z,laravel-sanctum,0.1.0,0,0,https://github.com/rivervo/laravel-sanctum,API tokens and SPA cookie authentication for Laravel Rust: a port of Laravel Sanctum.
+2026-12-02T07:32:15.589651Z,laravel-codicefiscale,0.1.0,0,0,https://github.com/robertogallea/laravel-codicefiscale-rs,Laravel for Rust adapter for the codicefiscale crate
+2026-12-02T07:33:30.440986Z,fae-engine,0.1.0,0,0,https://github.com/woshihaoren4/free-agent-engine,Agent engine for free-agent system
+2026-12-02T07:34:44.134485Z,snapshot-diff,0.1.0,0,0,https://github.com/DocSpring/visualci,"Normalized diffs for text, JSON and HTML snapshots: canonical forms, ignore rules for volatile values, JSON changes by path, and unified diffs"
+2026-12-02T07:37:02.033649Z,cargo-cpd,0.1.0,0,0,https://github.com/cruciblerust/cpd,"Copy/paste and orphan-file detection for Rust, with a first-class Laravel for Rust preset."
+2026-12-02T07:38:12.738541Z,envai,0.4.0,0,0,https://gitlab.com/dryaglin.andrei/envai,"Which Claude works in which folder: every login on a Mac, kept apart and seen at once"
+2026-12-02T07:39:30.804274Z,celery-guru,0.1.0,0,0,https://github.com/StarcevAlexander/celery-guru,"Celery-style distributed task queue for Rust - an in-memory broker with task envelopes, a worker loop with ack/reject, retry policies with countdown, ETA scheduling, a result backend (pending/success…"
+2026-12-02T07:42:23.59996Z,mirui-schema,0.59.0,0,0,https://github.com/W-Mai/mirui,"Shared no_std widget, style, property, event, and extension schema for mirui, mirui-macros, miril, mircc, and mirvm"
+2026-12-02T07:42:30.909056Z,miril,0.59.0,0,0,https://github.com/W-Mai/mirui,Shared syn + xrune DSL frontend and normalized intermediate language for mirui-macros and mircc (no proc_macro dependency)
+2026-12-02T07:42:42.595314Z,laravel-queue-dashboard,0.1.1,0,0,https://github.com/MeysamRezazadeh/laravel-queue-dashboard,"A dashboard for Laravel Rust queues: throughput, run times, failed jobs, retries and workers, on every queue driver."
+2026-12-02T07:43:05.171872Z,mirvm,0.59.0,0,0,https://github.com/W-Mai/mirui,Zero-allocation no_std bytecode virtual machine and runtime linker for mirui dynamic modules
+2026-12-02T07:43:11.953389Z,mircc,0.59.0,0,0,https://github.com/W-Mai/mirui,Dual-mode Rust subset compiler and typed binding generator for mirui MRVM/.mirx modules
+2026-12-02T07:44:37.227131Z,snapshot-testing-laravel,0.1.0,0,0,https://github.com/DocSpring/snapshot-testing-laravel-rs,"Snapshot testing for Laravel Rust apps: browser screenshots plus HTML, JSON and text snapshots, with optional VisualCI review."
+2026-12-02T07:48:46.141973Z,hpc_launch_codegen,0.1.0,0,0,https://github.com/pnnl/lamellar,Shared code generator behind #[hpc_launch::main] and #[lamellar::main]; not intended to be used directly.
+2026-12-02T07:48:48.614436Z,lamellar-xpmem-sys,0.1.0,0,0,https://github.com/pnnl/lamellar,This system crate provides Rust language bindings (via the use of Bindgen) to the XPMEM user-space library.
+2026-12-02T07:50:01.95046Z,otf-fonts-core,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Load and inspect fonts: names, metrics, character coverage and embedding rights. Pure Rust, built for untrusted input."
+2026-12-02T07:50:07.07165Z,otf-fonts-bundled,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Fallback fonts compiled into the binary (Noto Sans, Noto Sans Tamil, Noto Sans Arabic), so text renders where no fonts are installed. Part of otf-fonts."
+2026-12-02T07:50:28.373423Z,autofix-guru,0.1.0,0,0,https://github.com/StarcevAlexander/autofix-guru,"Codemod/autofix rule engine for Rust - ordered rewrite rules (literal or regex patterns), literal vs regex matching, dry-run plans vs applied patches, per-rule match reports with line/column, idempot…"
+2026-12-02T07:50:28.816016Z,otf-fonts-shape,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Shape text with font fallback: script itemization, bidi (UAX #9) and HarfBuzz-compatible shaping. Pure Rust."
+2026-12-02T07:50:50.779495Z,otf-fonts-subset,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Subset fonts for embedding in PDF and other documents: keep the glyphs you used, get the old-to-new glyph map, ToUnicode text and widths. Honours fsType. Pure Rust."
+2026-12-02T07:50:56.625806Z,otf-fonts-woff,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Decode WOFF and WOFF2 web fonts to OpenType, byte-identical to fontTools. Pure Rust, no unsafe, bounded memory on hostile input."
+2026-12-02T07:52:21.772525Z,otf-fonts-system,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Find the fonts installed on Linux, macOS and Windows without fontconfig, describe them from a few tables, and load each only when matched. Bundled fallback for empty containers. Part of otf-fonts."
+2026-12-02T07:56:10.442429Z,laravel-excel,0.1.1,0,0,https://github.com/rivervo/laravel-excel,"Excel, CSV and ODS exports and imports for Laravel Rust: a port of Laravel Excel (maatwebsite/excel)."
+2026-12-02T07:57:39.881312Z,hpc_launch_impl,0.1.0,0,0,https://github.com/pnnl/lamellar,"Proc-macro implementation for #[hpc_launch::main], not intended to be used directly (use hpc_launch instead)."
+2026-12-02T08:00:37.773882Z,laravel-mcp,0.1.0,0,0,https://github.com/rivervo/laravel-mcp,Model Context Protocol servers for Laravel Rust applications: a port of Laravel MCP.
+2026-12-02T08:01:23.568449Z,knotrel-storage,1.3.0,0,0,https://github.com/knotrel/knotrel,Engine-neutral graph snapshots for Knotrel: deterministic format and local filesystem store.
+2026-12-02T08:01:26.887429Z,knotrel-runtime,1.3.0,0,0,https://github.com/knotrel/knotrel,"Graph registry, lifecycle and admission for several Knotrel graphs in one process."
+2026-12-02T08:01:31.977001Z,lamellar_main_impl,0.1.0,0,0,https://github.com/pnnl/lamellar,"Proc-macro implementation for #[lamellar_main::main], not intended to be used directly (use lamellar_main instead)."
+2026-12-02T08:02:22.114757Z,otf-fonts-layout,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Lay out paragraphs: UAX #14 line breaking, wrapping, bidi per line, alignment, justification and ellipsis, on shaped text with font fallback. Pure Rust."
+2026-12-02T08:03:17.343695Z,laravel-backup,0.1.1,0,0,https://github.com/rivervo/laravel-backup,Back up the files and databases of your Laravel Rust application: a port of spatie/laravel-backup.
+2026-12-02T08:04:26.608854Z,laravel-sitemap,0.1.0,0,0,https://github.com/rivervo/laravel-sitemap,Create sitemaps and sitemap indexes in Laravel Rust: a port of spatie/laravel-sitemap.
+2026-12-02T08:05:40.823256Z,imgui-guru,0.1.0,0,0,https://github.com/StarcevAlexander/imgui-guru,"Dear ImGui-style immediate mode GUI state engine for Rust - an ID stack with label hashing, mouse IO (position, clicks, drags), stateful Button/Checkbox/Slider widgets, persisting Windows with positi…"
+2026-12-02T08:09:07.393273Z,laravel-health,0.1.0,0,0,https://github.com/rivervo/laravel-health,Monitor the health of your Laravel Rust application: a port of spatie/laravel-health.
+2026-12-02T08:09:30.828785Z,laravel-fortify,0.1.0,0,0,https://github.com/rivervo/laravel-fortify,Frontend agnostic authentication backend for Laravel Rust: a port of Laravel Fortify.
+2026-12-02T08:11:39.276919Z,laravel-bangladesh-geocode,0.1.0,0,0,,Bangladesh administrative divisions and post offices for Laravel for Rust
+2026-12-02T08:12:22.430288Z,otf-fonts,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Fonts,"Fonts for Rust: load, inspect and outline fonts, shape and lay out text with fallback and bidi, subset fonts for embedding, decode WOFF and WOFF2. Pure Rust, built for untrusted input."
+2026-12-02T08:14:09.919886Z,kartta-lang-jvm,0.0.0,0,0,https://github.com/GaijinEntertainment/kartta,Java and Kotlin extraction for the kartta code graph
+2026-12-02T08:14:18.868757Z,kartta-lang-csharp,0.0.0,0,0,https://github.com/GaijinEntertainment/kartta,C# extraction for the kartta code graph
+2026-12-02T08:14:21.98906Z,kartta-lang-jam,0.0.0,0,0,https://github.com/GaijinEntertainment/kartta,Jam extraction for the kartta code graph
+2026-12-02T08:14:24.577451Z,kartta-lang-proto,0.0.0,0,0,https://github.com/GaijinEntertainment/kartta,Protocol Buffers extraction for the kartta code graph
+2026-12-02T08:16:28.030943Z,rusty-daytona,0.1.0,0,0,,Unofficial async Rust SDK for Daytona v2 sandboxes
+2026-12-02T08:16:40.365515Z,gunt,0.1.0,0,0,https://github.com/qozymandias/gunt,A lazygit-style terminal git UI that keeps a warm nvim server and hands off to it for editing
+2026-12-02T08:18:52.347371Z,hpc_launch,0.1.0,0,0,https://github.com/pnnl/lamellar,"Launcher support for self-launching multi-process binaries (#[hpc_launch::main]), usable standalone."
+2026-12-02T08:21:46.45106Z,corgio,0.0.1,0,0,https://github.com/dbcorgi/corgio,"Thread-per-core network runtime on mio (work in progress, not released yet)."
+2026-12-02T08:21:48.693632Z,corgio-async,0.0.1,0,0,https://github.com/dbcorgi/corgio,"Thread-per-core network runtime on mio (work in progress, not released yet)."
+2026-12-02T08:21:51.303441Z,corgio-tls,0.0.1,0,0,https://github.com/dbcorgi/corgio,"Thread-per-core network runtime on mio (work in progress, not released yet)."
+2026-12-02T08:21:53.931599Z,corgio-uring,0.0.1,0,0,https://github.com/dbcorgi/corgio,"Thread-per-core network runtime on mio (work in progress, not released yet)."
+2026-12-02T08:21:56.018082Z,corgi-uring,0.0.1,0,0,https://github.com/dbcorgi/corgio,"Thread-per-core network runtime on mio (work in progress, not released yet)."
