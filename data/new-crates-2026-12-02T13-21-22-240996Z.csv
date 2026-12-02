@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T12:19:58.695795Z,waos-engine,0.9.0,0,0,https://github.com/waos-dev/waos,"WaOS's engine, for any app to embed: runs programs, WASI components written with wasdk, and serves them wasdk:platform and wasdk:media through its capabilities and the embedding app's shell."
+2026-12-02T12:23:12.012162Z,daygic-plugin-contract,0.3.0,0,0,https://github.com/talogic-automation/daygic-plugins,The contract between daygic and its plugins: the WIT world and the JSON Schemas.
+2026-12-02T12:23:15.398896Z,daygic-plugin-sdk,0.1.0,0,0,https://github.com/talogic-automation/daygic-plugins,The Rust guest crate for daygic plugins.
+2026-12-02T12:23:53.838624Z,emu198x-common-amstrad-cpc,0.48.8,0,0,https://github.com/emu198x/amstrad-cpc,Shared CPC wiring and regression tests for fixed board owners
+2026-12-02T12:23:58.473935Z,emu198x-machine-amstrad-cpc464,0.48.8,0,0,https://github.com/emu198x/amstrad-cpc,Fixed Amstrad CPC464 configuration over shared CPC wiring
+2026-12-02T12:24:02.010155Z,emu198x-machine-amstrad-cpc664,0.48.8,0,0,https://github.com/emu198x/amstrad-cpc,Fixed Amstrad CPC664 configuration over shared CPC wiring
+2026-12-02T12:24:04.827886Z,emu198x-machine-amstrad-cpc6128,0.48.8,0,0,https://github.com/emu198x/amstrad-cpc,Fixed Amstrad CPC6128 configuration over shared CPC wiring
+2026-12-02T12:24:17.872575Z,emu198x-runtime-amstrad-cpc,0.48.8,0,0,https://github.com/emu198x/amstrad-cpc,Amstrad CPC family metadata and headless runtime wrapper
+2026-12-02T12:25:47.622313Z,yogolint-core,0.1.0,0,0,https://github.com/suzukimitsuru/yogolint,"Core of yogolint: extract definition names, split into words, check them against term dictionaries"
+2026-12-02T12:25:50.80787Z,yogolint,0.1.0,0,0,https://github.com/suzukimitsuru/yogolint,Lint the vocabulary of definition names against term dictionaries
+2026-12-02T12:26:34.790919Z,meowz-api,1.0.0,0,0,https://github.com/BryanHeBY/meowz,REST API server (Axum) for the MeowZ proxy kernel.
+2026-12-02T12:30:15.178517Z,leptoskit_email,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Responsive, cross-client HTML email components and plain-text rendering for leptoskit."
+2026-12-02T12:31:15.214872Z,diesel-kit-macros,0.1.0,0,0,https://github.com/DigitalTax/diesel-kit,Procedural macros for diesel-kit. Use the `diesel-kit` crate instead of depending on this one.
+2026-12-02T12:31:18.023418Z,diesel-kit,0.1.0,0,0,https://github.com/DigitalTax/diesel-kit,"Schema-as-code migrations for Diesel: define the schema once in Rust, generate SQL migrations, apply them safely, and keep schema.rs in sync. A community tool, not part of the Diesel project."
+2026-12-02T12:35:52.608532Z,meowz,1.0.0,0,0,https://github.com/BryanHeBY/meowz,"A high-performance, rule-based tunneling proxy kernel in Rust, compatible with mihomo (Clash.Meta)."
+2026-12-02T12:36:17.386088Z,mimiq-project,0.1.0,0,0,https://github.com/joelbieli/mimiq,Find and check the config files of a Mimiq project (`.mimiq`): for tools and build scripts.
+2026-12-02T12:36:23.925895Z,mimiq-cli,0.1.0,0,0,https://github.com/joelbieli/mimiq,Command line tool for Mimiq config files.
+2026-12-02T12:36:30.102101Z,mimiq-lsp,0.1.0,0,0,https://github.com/joelbieli/mimiq,Language server for Mimiq config files (.mmq) and .mimiq project files.
+2026-12-02T12:36:37.205384Z,cargo-mimiq,0.1.0,0,0,https://github.com/joelbieli/mimiq,"`cargo mimiq`: check Mimiq config files against schema snapshots, and export the snapshots."
+2026-12-02T12:38:37.281239Z,iya-pep,0.1.0,0,0,https://github.com/rcbj/iya-pep-rust,"The iya-sts remote PEP, embedded in an application: a lightweight XACML engine, the control plane and the AuthZEN client"
+2026-12-02T12:40:55.33494Z,esp-agent-pack,0.4.0,0,0,https://github.com/veeso/esp-agent,Packs esp-agent models into one image that firmware loads from a flash partition
+2026-12-02T12:43:31.956034Z,laravel-rust-typegen-macros,0.2.0,0,0,https://github.com/ivanfuhr/laravel-rust-typegen,Derive macros for laravel-rust-typegen.
+2026-12-02T12:43:33.405435Z,larktools,0.0.0,0,0,https://github.com/verhas/larktools,"Name reservation. larktools: run user-managed, sandboxed Starlark scripts that edit text documents"
+2026-12-02T12:43:34.835438Z,laravel-rust-typegen,0.2.0,0,0,https://github.com/ivanfuhr/laravel-rust-typegen,"Generate TypeScript types, route functions, and Inertia page props from a Laravel for Rust application."
+2026-12-02T12:44:08.259577Z,laravel-postcodes,0.1.0,0,0,https://github.com/ozkanozcan/laravel-postcodes-rust,"OzSuite: Postal code validation, formatting and an optional GeoNames lookup for Laravel Rust"
+2026-12-02T12:45:40.146326Z,laravel-holidays,0.1.0,0,0,https://github.com/ozkanozcan/laravel-holidays-rust,"OzSuite: Public holidays and business days for Laravel Rust: rule-based calendars for 26 countries, with a framework-independent core"
+2026-12-02T12:48:49.464187Z,hon-core,0.2.0,0,0,https://github.com/OseSem/hon,"Source plugins, search, library and downloads behind the hon manga reader"
+2026-12-02T12:49:08.463287Z,ojak-jsonld,0.1.0,0,0,https://github.com/eunha-space/ojak,"JSON-LD expansion, compaction and canonical RDF over bundled contexts, for ActivityPub, without std"
+2026-12-02T12:49:11.577367Z,ojak-sig,0.1.0,0,0,https://github.com/eunha-space/ojak,"HTTP signatures and object integrity proofs for ActivityPub, without I/O"
+2026-12-02T12:49:13.076575Z,ojak-vocab,0.1.0,0,0,https://github.com/eunha-space/ojak,"The Activity Vocabulary and the fediverse's extensions to it as Rust types, without std"
+2026-12-02T12:49:16.081959Z,ojak,0.1.0,0,0,https://github.com/eunha-space/ojak,An ActivityPub application framework
+2026-12-02T12:49:18.139906Z,ojak-axum,0.1.0,0,0,https://github.com/eunha-space/ojak,Serving an Ojak federation from an axum application
+2026-12-02T12:49:31.123248Z,openharmony-ability-plugin-navigation,1.0.0-beta.7,0,0,https://github.com/harmony-contrib/openharmony-ability,Mobile navigation (tabs and stack bar) bridge plugin facade for openharmony-ability
+2026-12-02T12:55:41.716083Z,allblue-core,0.1.0,0,0,https://github.com/fewensa/allblue,"Channel, device, and transport interfaces for ALLBlue"
+2026-12-02T12:55:44.829851Z,allblue-pal,0.1.0,0,0,https://github.com/fewensa/allblue,Platform primitives for ALLBlue native transports
+2026-12-02T12:55:46.917546Z,allblue-wasm,0.1.0,0,0,https://github.com/fewensa/allblue,WebAssembly channel engine for ALLBlue browser transports
+2026-12-02T12:55:51.810775Z,allblue-ble,0.1.0,0,0,https://github.com/fewensa/allblue,Bluetooth Low Energy transport for ALLBlue
+2026-12-02T12:55:55.671709Z,allblue-classic,0.1.0,0,0,https://github.com/fewensa/allblue,Bluetooth Classic transport for ALLBlue
+2026-12-02T12:56:10.022689Z,neurz,0.0.2,0,0,https://github.com/bayramkotan/neurz,"See RNN, LSTM, GRU and CNN work step by step: the neurz runs recorded operation by operation with real numbers."
+2026-12-02T12:57:32.856462Z,hackathon-radar,0.1.0,0,0,https://github.com/edouard38000/hackathon-radar,A self-hosted tracker that finds hackathons that fit you and alerts you about them.
+2026-12-02T12:58:08.686786Z,yourturn,0.1.0,0,0,https://github.com/ffcabbar/yourturn,Your own sound when your AI coding agent stops and it is your turn. Works with Claude Code and Codex.
+2026-12-02T12:58:15.757719Z,graven-rs,0.1.0,0,0,https://github.com/spare-cycles/graven-rs,"Event sourcing: typed events, pure decisions, transactional projections, in-memory and SQLite stores. Rust port of graven."
+2026-12-02T12:59:05.445992Z,laravel-national-ids,0.1.0,0,0,https://github.com/ozkanozcan/laravel-national-ids-rust,"OzSuite: National ID, tax ID and company registry number validation (TR, BR, ES, IT, FR, DE and more) for Laravel Rust: offline checksum and format checks, validation rule and masking"
+2026-12-02T12:59:26.79987Z,ojak-postgres,0.1.0,0,0,https://github.com/eunha-space/ojak,PostgreSQL queue and key-value backends for ojak
+2026-12-02T13:01:31.757182Z,scrusted-yaml-laravel-macros,0.2.0,0,0,https://github.com/DavertMik/scrusted-yaml,The compiled! macro of scrusted-yaml-laravel: checks rule files and builds them into the binary.
+2026-12-02T13:01:45.127362Z,scrusted-yaml-laravel,0.2.0,0,0,https://github.com/DavertMik/scrusted-yaml,"Rule files for Laravel Rust: config/*.yml reloaded live in development, checked and compiled into the binary for production."
+2026-12-02T13:01:59.016263Z,cx-poly1305,1.0.0-rc.1,0,0,https://github.com/cxhq/crypto,Poly1305 one-time message authenticator (RFC 8439).
+2026-12-02T13:05:05.084358Z,swissecho,0.1.0,0,0,https://github.com/tekkenking/swissecho-rust,"SMS and WhatsApp notifications for Laravel Rust, routed per country across Termii, Twilio, Vonage and six more gateways"
+2026-12-02T13:05:57.211766Z,akousma-flac,0.2.0,0,0,https://github.com/MuXolotl/Akousma,Native FLAC demuxer and packet-based FLAC decoder in pure Rust
+2026-12-02T13:06:34.576513Z,allblue-usb,0.1.0,0,0,https://github.com/fewensa/allblue,USB device transport for ALLBlue
+2026-12-02T13:08:46.184399Z,allblue-serial,0.1.0,0,0,https://github.com/fewensa/allblue,Serial port transport for ALLBlue
+2026-12-02T13:09:16.652701Z,bonsai-arch-config,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Loaders for Bonsai's files: bonsai.toml, bonsai.lean.json, blueprints, locks and witness results."
+2026-12-02T13:09:17.16388Z,bonsai-arch-core,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Bonsai's finding model, rule metadata and report renderers (JSON, SARIF 2.1.0, text)."
+2026-12-02T13:09:17.463243Z,bonsai-arch-lang,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Bonsai's language layer: repository walking, package discovery, module resolution and syntax items (tree-sitter)."
+2026-12-02T13:09:17.983137Z,bonsai-arch-scip,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,Bonsai's SCIP reader: compiler-grade symbols and the file dependency graph.
+2026-12-02T13:09:19.40948Z,bonsai-arch-blueprint,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Bonsai blueprints: validation, shape digests, evolution, locks, witnesses and contract scaffolds."
+2026-12-02T13:09:27.204837Z,ojak-redis,0.1.0,0,0,https://github.com/eunha-space/ojak,A Redis key-value backend for ojak
+2026-12-02T13:11:36.498007Z,gh-recap,0.1.0,0,0,https://github.com/maxulysse/gh-recap,"Report GitHub activity of users over a period, grouped by project"
+2026-12-02T13:12:15.721566Z,sidex-embedded,0.6.2,0,0,https://github.com/silitics/sidex,Allocation-free runtime support for Sidex types on embedded targets.
+2026-12-02T13:12:17.387619Z,sidex-ir,0.6.2,0,0,https://github.com/silitics/sidex,Intermediate representation of Sidex schemas.
+2026-12-02T13:12:17.713Z,sidex-types-json-schema,0.6.2,0,0,https://github.com/silitics/sidex,"Rust types for JSON Schema, generated with Sidex."
+2026-12-02T13:12:19.609589Z,sidex-diagnostics,0.6.2,0,0,https://github.com/silitics/sidex,Diagnostics for Sidex schemas.
+2026-12-02T13:12:21.558017Z,sidex-attrs-api,0.6.2,0,0,https://github.com/silitics/sidex,"Typed attributes for API stability, lifecycle, and groups in Sidex schemas."
+2026-12-02T13:13:35.706333Z,iss-core,0.1.0,0,0,https://github.com/worldssmalleststudio/iss,"Zero-dependency Tailwind CSS v4 utility parser, color palette, and CSS emitter for ISS"
+2026-12-02T13:13:47.458913Z,iss-macros,0.1.0,0,0,https://github.com/worldssmalleststudio/iss,Compile-time Tailwind CSS v4 `tw!()` proc-macro for ISS
+2026-12-02T13:14:06.489902Z,laravel-mutlucell,0.1.0,0,0,https://github.com/ozkanozcan/laravel-mutlucell-rust,"OzSuite: Mutlucell SMS notification channel for Laravel Rust, with a framework-independent XML gateway client"
+2026-12-02T13:14:18.747978Z,qum,0.9.0,0,0,https://github.com/vaderyang/qum,Post-quantum file encryption library and command-line tool supporting X-Wing and ML-KEM-1024 recipients.
+2026-12-02T13:15:20.484302Z,freyja-sqlx,0.7.0,0,0,https://github.com/rizukirr/Freyja,"Postgres, MySQL and SQLite storage for freyja conversations, through sqlx"
+2026-12-02T13:15:34.605686Z,pisa-protocol,1.0.0,0,0,https://github.com/aqora-io/pisa,"pisa's protocol types: its HTTP API, the Lean REPL's protocol, and its servers' messages to workers"
+2026-12-02T13:15:36.3118Z,pisa-client,1.0.0,0,0,https://github.com/aqora-io/pisa,"Async client for pisa, a server that checks Lean 4 code"
+2026-12-02T13:15:42.048993Z,iss,0.1.0,0,0,https://github.com/worldssmalleststudio/iss,ISS (Iced Style Sheet): One canonical Tailwind CSS v4 styling engine for Iced 0.13
+2026-12-02T13:15:43.216731Z,laravel-turkiye-kargo,0.1.0,0,0,https://github.com/ozkanozcan/laravel-turkiye-kargo-rust,"OzSuite: Turkish carrier registry, tracking links, tracking number detection, a unified shipment status model and a carrier driver framework for Laravel Rust"
+2026-12-02T13:15:52.516906Z,freyja-mcp,0.7.0,0,0,https://github.com/rizukirr/Freyja,"MCP servers' tools for freyja agents, through the official rmcp SDK"
+2026-12-02T13:16:00.683373Z,cratestack-catalog,0.21.1,0,0,https://github.com/cratestack/cratestack,"CrateStack's RFC 9727 API catalogue: a checked config section, a linkset document built once with its ETag, and the GET/HEAD answer of /.well-known/api-catalog. The axum route sits behind the default…"
+2026-12-02T13:16:33.247821Z,licensespring-sys,0.1.0,0,0,https://gitlab.com/l3178/sdk-rust,Raw FFI declarations for the LicenseSpring SDK's C API (licensespring.h)
+2026-12-02T13:16:34.993636Z,licensespring,0.1.0,0,0,https://gitlab.com/l3178/sdk-rust,"LicenseSpring SDK for Rust: license activation, checks, features and consumption"
+2026-12-02T13:17:16.877346Z,bonsai-arch-model,0.9.0-alpha.0,0,0,https://github.com/Quitetall/bonsai,"Bonsai's repository model: configuration, files, packages and syntax, loaded once."
+2026-12-02T13:17:50.991142Z,epaper-pipeline,0.1.0,0,0,https://github.com/bnussbau/epaper-pipeline-rust,Convert HTML content into optimized images for a range of e-paper devices.
+2026-12-02T13:18:55.14601Z,allblue-hid,0.1.0,0,0,https://github.com/fewensa/allblue,Cross-platform HID device discovery and report I/O
+2026-12-02T13:19:29.791914Z,ojak-cli,0.1.0,0,0,https://github.com/eunha-space/ojak,Command-line tools for testing ActivityPub with Ojak
