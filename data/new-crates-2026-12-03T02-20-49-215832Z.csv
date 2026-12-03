@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T01:20:42.66311Z,forkline,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,Forkline: a plan engine that runs a configured graph of modules for every request
+2026-12-03T01:22:58.244457Z,slopgate,0.1.0,0,0,https://github.com/F0Rextasy/slopgate,"Deterministic Rust + tree-sitter gate that catches AI coding slop (fake tests, swallowed errors, lint bypasses, secret leaks) in milliseconds with 0 LLM tokens."
+2026-12-03T01:24:48.600932Z,kripke-cfg,0.9.1,0,0,https://github.com/jrobhoward/kripke,"TLC model configuration files (.cfg). Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:24:49.294383Z,kripke-ir,0.9.1,0,0,https://github.com/jrobhoward/kripke,"The semantic tree kripke checks: modules, definitions and resolved expressions. Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:24:50.026497Z,kripke-value,0.9.1,0,0,https://github.com/jrobhoward/kripke,"TLA+ values with TLC's equality and ordering, and their fingerprints. Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:24:51.536958Z,kripke-sany,0.9.1,0,0,https://github.com/jrobhoward/kripke,"Reads SANY's XML export (tla2sany.xml.XMLExporter) into kripke-ir. Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:28:44.320357Z,milkflow,0.1.0,0,0,https://github.com/StrategicProjects/milkflow,"Simplified flow maps: aggregate, filter, route flows through shared corridors, draw"
+2026-12-03T01:29:04.210805Z,milkflow-cli,0.1.0,0,0,https://github.com/StrategicProjects/milkflow,"Command line of milkflow: simplified flow maps in the style of a metro map (SVG, HTML, TikZ)"
+2026-12-03T01:30:43.861872Z,forkline-server,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,"HTTP and gRPC adapters, configuration, telemetry and the CLI around the Forkline engine"
+2026-12-03T01:30:57.600688Z,octara-core,0.2.0,0,0,https://github.com/octoii-works/octara,"Core kernel, data model, retained tree, and reactive runtime for Octara."
+2026-12-03T01:35:26.798203Z,opencpu-ir,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,"OpenCPU intermediate representation: types, operations and terminators shared by all guests and backends."
+2026-12-03T01:36:21.150206Z,kripke-eval,0.9.1,0,0,https://github.com/jrobhoward/kripke,"Evaluates kripke-ir expressions: initial states, successors, invariants. Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:37:00.056586Z,opencpu-decode-x86,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU x86-64 instruction decoder and disassembler.
+2026-12-03T01:37:12.330701Z,octara-modules,0.2.0,0,0,https://github.com/octoii-works/octara,Optional native and Web capability modules and signed release management for Octara.
+2026-12-03T01:37:47.439789Z,opencpu-interp,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU reference interpreter for the IR.
+2026-12-03T01:37:48.187249Z,opencpu-lift-aarch64,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU lifter from AArch64 instructions to the OpenCPU IR.
+2026-12-03T01:37:48.79817Z,opencpu-lift-x86,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU lifter from x86-64 instructions to the OpenCPU IR.
+2026-12-03T01:37:49.105514Z,opencpu-opt,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU optimization passes over the IR.
+2026-12-03T01:39:18.973262Z,axui,0.1.0,0,0,https://github.com/furkanhaney/axui,"An egui design system with shared controls, typography, Unicode text, and application hosting"
+2026-12-03T01:39:32.933359Z,shellveil,0.1.0,0,0,https://github.com/F0Rextasy/shellveil,"VM-less Rust zero-trust wrapper for coding agents: placeholder secret injection proxy, real-time stdout redaction, and destructive command policy gate."
+2026-12-03T01:40:42.822809Z,forkline-testkit,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,"Run one Forkline module in a test: typed inputs, mock services, no server"
+2026-12-03T01:44:45.065957Z,logforth-logfmt,0.1.0,0,0,https://github.com/fast/logforth,Dependency-free logfmt encoder and decoder.
+2026-12-03T01:45:55.696134Z,weirdnet-contacts,0.1.0,0,0,https://github.com/WeirdBrains/weirdnet-contacts,"A contact book for Weirdnet apps: trusted and blocked identities, presence with privacy rules (base to everyone, detail to trusted contacts), signed text direct messages with delivery state and an of…"
+2026-12-03T01:45:59.505036Z,logforth-syslog,0.1.0,0,0,https://github.com/fast/logforth,"Syslog RFC 3164/5424 formatters, socket senders, and POSIX <syslog.h> backend."
+2026-12-03T01:49:53.472766Z,kripke-check,0.9.1,0,0,https://github.com/jrobhoward/kripke,"State-space search: breadth-first and simulation, the fingerprint store, traces, checkpoints. Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:49:54.315119Z,kripke-syntax,0.9.1,0,0,https://github.com/jrobhoward/kripke,"kripke's own TLA+ front end: lexer, parser, semantic analysis into kripke-ir, and TLC's string order. Part of the kripke command, not a library: its interface changes without notice."
+2026-12-03T01:52:48.764266Z,readmeclip,0.1.0,0,0,https://github.com/F0Rextasy/readmeclip,"Open-source Rust Screen Studio alternative: spring-physics auto-zoom compositor, keystroke overlays, and adaptive <5 MB GitHub README GIF exporter."
+2026-12-03T01:57:47.555269Z,sandbolt-intl,0.2.0,0,0,https://github.com/mesa-hills-research/sandbolt,Locale identifiers and internationalization data for Sandbolt
+2026-12-03T01:58:48.231951Z,opencpu-lift-riscv,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,OpenCPU lifter from RISC-V instructions to the OpenCPU IR.
+2026-12-03T01:58:55.816588Z,opencpu-runtime,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,"OpenCPU runtime shared by user and system modes: dispatcher, translation cache and guest memory interface."
+2026-12-03T02:01:44.790428Z,muse_image_prompts,0.1.0,0,0,https://github.com/ethanbrooks5827/muse-image-prompts,"Structured prompt template builder, aspect-ratio validator, and domain preset catalog for browser AI image generation workflows."
+2026-12-03T02:02:06.118174Z,edittextinphoto_masks,0.1.0,0,0,https://github.com/ethanbrooks5827/edittextinphoto-masks,"Normalized bounding-box and brush-region mask utilities for localized text replacement, screenshot copy updates, and pixel redaction."
+2026-12-03T02:02:25.762987Z,textinimage_canvas,0.1.0,0,0,https://github.com/ethanbrooks5827/textinimage-canvas,"Client-side HTML5 Canvas typography math: 4K offscreen scaling, curved circle-text arc geometry, speech-bubble layout, and DSEG7 date stamp formatting."
+2026-12-03T02:02:42.486864Z,upscaylai_toolkit,0.1.0,0,0,https://github.com/ethanbrooks5827/upscaylai-toolkit,"Model preset registry, scale factor planner, and REST/MCP helper metadata for browser-based AI image upscaling workflows (Real-ESRGAN, waifu2x, GFPGAN, SeedVR2)."
+2026-12-03T02:02:53.370211Z,seedmotionai_presets,0.1.0,0,0,https://github.com/ethanbrooks5827/seedmotionai-presets,"Aspect-ratio, duration, and model capability preset utilities for browser AI image and video generation workflows (GPT Image 2, Nano Banana, Seedance 2.0, Veo 3.1, MiniMax)."
+2026-12-03T02:03:15.554001Z,kripke,0.9.1,0,0,https://github.com/jrobhoward/kripke,A TLA+ model checker: the kripke command
+2026-12-03T02:03:46.127051Z,weirdnet-collab,0.1.0,0,0,https://github.com/WeirdBrains/weirdnet-collab,"Collaboration control for Weirdnet apps: project members and roles, signed allow and deny rules, owner consent grants, a decision with a reason chain, invites and a signed, mergeable audit log. App-a…"
+2026-12-03T02:04:12.080961Z,warm-worktrees,0.1.1,0,0,https://github.com/theblixguy/warm-worktrees,Reuse build checkouts across Git worktrees.
+2026-12-03T02:17:05.69092Z,opencpu-system,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,"OpenCPU system-mode platform: privileged CPU, soft-MMU, devices and full-machine snapshots."
+2026-12-03T02:17:06.470283Z,opencpu-user,0.0.0,0,0,https://github.com/atlanticsh/OpenCPU,"OpenCPU user-mode platform: ELF loader, Linux syscall layer and process snapshots."
