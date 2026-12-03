@@ -8,62 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 08:22 UTC
+## Latest list — 2026-12-03 09:19 UTC
 
-New crates published between 2026-12-03 07:20 UTC and 2026-12-03 08:22 UTC.
+New crates published between 2026-12-03 08:22 UTC and 2026-12-03 09:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-03T08-22-46-784299Z.csv)
+[Full CSV](data/new-crates-2026-12-03T09-19-59-073426Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-03 07:21:35 | [jitpomi-portmapper](https://crates.io/crates/jitpomi-portmapper) | 0.19.3 | 0 | JITPOMI-maintained compatibility build of portmapper for DogRS. |
-| 2026-12-03 07:21:40 | [dbview](https://crates.io/crates/dbview) | 0.1.0 | 0 | Terminal UI for browsing MySQL/MariaDB servers and SQLite files: pick a databas… |
-| 2026-12-03 07:23:32 | [hio_idle](https://crates.io/crates/hio_idle) | 0.1.0 | 0 | High-density idle TCP batch watch for hio: zero-tag PagedGenSlab<T>, direct try… |
-| 2026-12-03 07:28:41 | [vrchat-location](https://crates.io/crates/vrchat-location) | 0.1.0 | 0 | Parses VRChat location tags and instance IDs into their world, instance type, o… |
-| 2026-12-03 07:30:39 | [cargobay-codec](https://crates.io/crates/cargobay-codec) | 0.1.0 | 0 | File formats for the Cargobay IDE: JSON and JSONC, TOML, XML, plist, a YAML sub… |
-| 2026-12-03 07:31:37 | [jitpomi-iroh](https://crates.io/crates/jitpomi-iroh) | 1.4.1 | 0 | JITPOMI-maintained compatibility build of iroh for DogRS. |
-| 2026-12-03 07:32:03 | [argosfs](https://crates.io/crates/argosfs) | 1.2.2 | 0 | ArgosFS self-driving erasure-coded root filesystem |
-| 2026-12-03 07:34:18 | [abyss-broker-config](https://crates.io/crates/abyss-broker-config) | 3.0.0 | 0 | Startup configuration and runtime policy files for the Abyss broker |
-| 2026-12-03 07:35:28 | [stav-caps](https://crates.io/crates/stav-caps) | 0.0.0 | 0 | The standard host modules of Stav: a directory, a clock and the environment. Pl… |
-| 2026-12-03 07:35:46 | [kesava-test](https://crates.io/crates/kesava-test) | 0.1.0 | 0 | Test crate for crates.io publishing |
-| 2026-12-03 07:41:24 | [cargobay-font](https://crates.io/crates/cargobay-font) | 0.1.0 | 0 | The Cargobay IDE's TrueType parser, glyph rasterizer, glyph atlas and text layo… |
-| 2026-12-03 07:41:34 | [jitpomi-bao-tree](https://crates.io/crates/jitpomi-bao-tree) | 0.17.0 | 0 | JITPOMI-maintained compatibility build of bao-tree for DogRS. |
-| 2026-12-03 07:46:47 | [rawr-core](https://crates.io/crates/rawr-core) | 0.0.12 | 0 | Core pane index, session, transcript, configuration, and daemon protocol domain… |
-| 2026-12-03 07:47:01 | [rawr-rex](https://crates.io/crates/rawr-rex) | 0.0.12 | 0 | Rex WebSocket control protocol client, events, navigation, and pane status quer… |
-| 2026-12-03 07:47:14 | [rawr-daemon](https://crates.io/crates/rawr-daemon) | 0.0.12 | 0 | Shared Unix-socket daemon, Rex live feed, LRU transcript cache, and headless se… |
-| 2026-12-03 07:47:35 | [rawr-app](https://crates.io/crates/rawr-app) | 0.0.12 | 0 | Ratatui terminal interface, markdown and nishiki syntax highlighting, smooth sc… |
-| 2026-12-03 07:47:49 | [rawr-cli](https://crates.io/crates/rawr-cli) | 0.0.12 | 0 | Bring Claude Code agents back into their Rex panes after a Rex server restart |
-| 2026-12-03 07:48:30 | [michiu_renderer](https://crates.io/crates/michiu_renderer) | 0.3.0 | 0 | The michiu library handles rendering. |
-| 2026-12-03 07:50:47 | [hiproxy](https://crates.io/crates/hiproxy) | 0.0.0 | 0 | HTTP forward proxy with NTLM proxy authentication |
-| 2026-12-03 07:51:34 | [jitpomi-iroh-tickets](https://crates.io/crates/jitpomi-iroh-tickets) | 1.0.0 | 0 | JITPOMI-maintained compatibility build of iroh-tickets for DogRS. |
-| 2026-12-03 07:52:07 | [cargobay-gfx](https://crates.io/crates/cargobay-gfx) | 0.1.0 | 0 | The Cargobay IDE's CPU rasterizer, with its backdrop cache and damage tracking. |
-| 2026-12-03 07:52:45 | [billplz-laravel](https://crates.io/crates/billplz-laravel) | 0.1.0 | 0 | Typed Billplz client for Laravel Rust: bills, collections, webhooks, and signat… |
-| 2026-12-03 07:53:06 | [compass_services](https://crates.io/crates/compass_services) | 0.0.6 | 0 | Internal planning services, authoritative validation, and artifact persistence.… |
-| 2026-12-03 07:53:09 | [compass_render](https://crates.io/crates/compass_render) | 0.0.6 | 0 | Internal report rendering and Explorer projections for bot-compass. No stable A… |
-| 2026-12-03 07:55:35 | [outage](https://crates.io/crates/outage) | 0.1.0 | 0 | Crash-consistency test kit for storage code: records file operations, builds th… |
-| 2026-12-03 07:58:57 | [twitterviewer](https://crates.io/crates/twitterviewer) | 0.1.0 | 0 | Official async Rust client for the TwitterViewer API: read public X (Twitter) p… |
-| 2026-12-03 08:00:06 | [cpui-notify](https://crates.io/crates/cpui-notify) | 0.1.3 | 0 | System notifications for CPUI applications: post, replace and remove them, and… |
-| 2026-12-03 08:01:32 | [legit-hamming](https://crates.io/crates/legit-hamming) | 0.1.0 | 0 | Exact Hamming radius search over 64-bit and 256-bit hashes in memory: a scan or… |
-| 2026-12-03 08:01:35 | [jitpomi-iroh-util](https://crates.io/crates/jitpomi-iroh-util) | 0.7.0 | 0 | JITPOMI-maintained compatibility build of iroh-util for DogRS. |
-| 2026-12-03 08:02:53 | [cargobay-lang](https://crates.io/crates/cargobay-lang) | 0.1.0 | 0 | Language sessions, LSP features, cargo tasks, Markdown services and DAP for the… |
-| 2026-12-03 08:05:56 | [boltz-agents](https://crates.io/crates/boltz-agents) | 0.1.0 | 0 | Headless control of coding-agent CLIs (Claude Code, Codex, pi/omp, OpenCode): p… |
-| 2026-12-03 08:07:57 | [boltz-extensia](https://crates.io/crates/boltz-extensia) | 0.1.0 | 0 | Embeddable extension framework for Rust applications: Luau runtime, manifests,… |
-| 2026-12-03 08:09:40 | [asqueel](https://crates.io/crates/asqueel) | 0.10.0 | 0 | Rust port of the Asqueel model-driven SQL compiler |
-| 2026-12-03 08:11:35 | [jitpomi-irpc](https://crates.io/crates/jitpomi-irpc) | 1.0.0 | 0 | JITPOMI-maintained compatibility build of irpc for DogRS. |
-| 2026-12-03 08:13:40 | [cargobay-markdown](https://crates.io/crates/cargobay-markdown) | 0.1.0 | 0 | CommonMark and GitHub Flavored Markdown parser for the Cargobay IDE. |
-| 2026-12-03 08:15:30 | [veilmark-core](https://crates.io/crates/veilmark-core) | 0.1.0 | 0 | Blind image watermarking (DWT-DCT-SVD, dithered QIM, convolutionally coded payl… |
-| 2026-12-03 08:15:41 | [neo-json](https://crates.io/crates/neo-json) | 0.23.0 | 0 | JSON types and utilities for Neo blockchain (matches C# Neo.Json) |
-| 2026-12-03 08:15:52 | [veilmark-attacks](https://crates.io/crates/veilmark-attacks) | 0.1.0 | 0 | Attack generators (JPEG, resize, crop, brightness, salt, occlusion, rotation) f… |
-| 2026-12-03 08:15:54 | [guardblox-core](https://crates.io/crates/guardblox-core) | 0.1.1 | 0 | Project model, run context and diagnostics for GuardBlox |
-| 2026-12-03 08:18:23 | [rustblade-core](https://crates.io/crates/rustblade-core) | 0.1.0 | 0 | Lexer, parser, expressions and diagnostics for the RustBlade template engine (i… |
-| 2026-12-03 08:18:50 | [rustblade](https://crates.io/crates/rustblade) | 0.1.0 | 0 | A Blade-inspired template engine with Rust-native expressions and .blade.rs tem… |
-| 2026-12-03 08:19:06 | [rustblade-axum](https://crates.io/crates/rustblade-axum) | 0.1.0 | 0 | RustBlade (.blade.rs) templates for Axum |
-| 2026-12-03 08:19:33 | [rustblade-actix](https://crates.io/crates/rustblade-actix) | 0.1.0 | 0 | RustBlade (.blade.rs) templates for Actix Web |
-| 2026-12-03 08:20:52 | [shapeshift-inflection](https://crates.io/crates/shapeshift-inflection) | 0.1.0 | 0 | Rust port of the Python inflection library (pluralize, singularize, camelize, u… |
-| 2026-12-03 08:21:38 | [jitpomi-iroh-blobs](https://crates.io/crates/jitpomi-iroh-blobs) | 0.105.0 | 0 | JITPOMI-maintained compatibility build of iroh-blobs for DogRS. |
-| 2026-12-03 08:21:54 | [lamellar-openshmem](https://crates.io/crates/lamellar-openshmem) | 0.1.0 | 0 | OpenSHMEM 1.4 C API implemented on top of the Lamellar runtime |
-| 2026-12-03 08:21:57 | [lamellar-openshmem-tools](https://crates.io/crates/lamellar-openshmem-tools) | 0.1.0 | 0 | Compiler wrappers (shmemcc, oshcc, shmemcxx, oshcxx), launcher (oshrun, shmemru… |
-| 2026-12-03 08:22:33 | [awhile](https://crates.io/crates/awhile) | 0.1.0 | 0 | Parse and format human-readable durations and RFC 3339 timestamps. Same grammar… |
+| 2026-12-03 08:24:15 | [upgrade-anything](https://crates.io/crates/upgrade-anything) | 0.1.0 | 0 | Upgrade Python and Node dependencies one version at a time with regression and… |
+| 2026-12-03 08:24:28 | [cargobay-mobile](https://crates.io/crates/cargobay-mobile) | 0.1.0 | 0 | Android and iOS builds, signing, verification and devices for the Cargobay IDE. |
+| 2026-12-03 08:25:46 | [rustblade-laravel](https://crates.io/crates/rustblade-laravel) | 0.1.0 | 0 | RustBlade (.blade.rs) templates for the Laravel Rust framework |
+| 2026-12-03 08:25:47 | [mf4_parse](https://crates.io/crates/mf4_parse) | 0.1.0 | 0 | Reader and writer for MF4 (ASAM MDF 4) measurement data files |
+| 2026-12-03 08:26:13 | [chhankitek](https://crates.io/crates/chhankitek) | 0.1.0 | 0 | Khmer Lunar Calendar (Chhankitek) for Rust and Laravel for Rust. |
+| 2026-12-03 08:26:30 | [veilmark-recover](https://crates.io/crates/veilmark-recover) | 0.1.1 | 0 | Estimate and undo crop/scale attacks by multi-scale template matching against t… |
+| 2026-12-03 08:26:54 | [veilmark-wasm](https://crates.io/crates/veilmark-wasm) | 0.1.1 | 0 | WebAssembly bindings for veilmark-core (wasm-bindgen) |
+| 2026-12-03 08:27:21 | [veilmark-cli](https://crates.io/crates/veilmark-cli) | 0.1.1 | 0 | Command-line forensics tool: embed, extract, inspect, bench, attack, recover, r… |
+| 2026-12-03 08:27:51 | [parallax-widgets](https://crates.io/crates/parallax-widgets) | 0.4.0 | 0 | Stylable widgets for GPUI: select, combobox, popover, tooltip, menu, dialog, sh… |
+| 2026-12-03 08:29:50 | [deepstrike-kernel](https://crates.io/crates/deepstrike-kernel) | 0.3.0 | 0 | DeepStrike v0.3 pure, zero-I/O run microkernel |
+| 2026-12-03 08:29:56 | [deepstrike-runtime](https://crates.io/crates/deepstrike-runtime) | 0.3.0 | 0 | DeepStrike v0.3 unified durable persistence and Always-On runtime |
+| 2026-12-03 08:30:00 | [deepstrike-store-sqlite](https://crates.io/crates/deepstrike-store-sqlite) | 0.3.0 | 0 | Optional SQLite WAL storage backend for DeepStrike ds-runtime |
+| 2026-12-03 08:30:13 | [limebase](https://crates.io/crates/limebase) | 0.1.0 | 0 | Embedded Turso databases with object-store durability |
+| 2026-12-03 08:30:33 | [rustblade-cli](https://crates.io/crates/rustblade-cli) | 0.1.0 | 0 | Check RustBlade templates, and report on and migrate Laravel Blade templates to… |
+| 2026-12-03 08:31:35 | [jitpomi-typedb-protocol](https://crates.io/crates/jitpomi-typedb-protocol) | 3.13.4 | 0 | JITPOMI-maintained compatibility build of typedb-protocol for DogRS. |
+| 2026-12-03 08:34:54 | [openui-lang](https://crates.io/crates/openui-lang) | 0.1.1 | 0 | OpenUI Lang in Rust: parser, streaming parser, evaluator, runtime, edit merge a… |
+| 2026-12-03 08:35:17 | [cargobay-regex](https://crates.io/crates/cargobay-regex) | 0.1.0 | 0 | Linear-time regular expressions for the Cargobay IDE. |
+| 2026-12-03 08:41:35 | [jitpomi-typedb-driver](https://crates.io/crates/jitpomi-typedb-driver) | 3.13.6 | 0 | JITPOMI-maintained compatibility build of typedb-driver for DogRS. |
+| 2026-12-03 08:46:07 | [cargobay-rpc](https://crates.io/crates/cargobay-rpc) | 0.1.0 | 0 | JSON-RPC transport for the Cargobay IDE, with LSP, DAP and Cargobay Agent Proto… |
+| 2026-12-03 08:48:57 | [libnftables-rs](https://crates.io/crates/libnftables-rs) | 0.1.0 | 0 | Safe wrapper and low level FFI bindings for libnftables. |
+| 2026-12-03 08:49:23 | [neo-codec](https://crates.io/crates/neo-codec) | 0.23.0 | 0 | IO operations and data structures for the Neo blockchain |
+| 2026-12-03 08:51:35 | [jitpomi-typeql](https://crates.io/crates/jitpomi-typeql) | 3.15.0 | 0 | JITPOMI-maintained compatibility build of typeql for DogRS. |
+| 2026-12-03 08:53:57 | [doppler](https://crates.io/crates/doppler) | 0.0.0 | 0 | Doppler feeds: the account format, the program that writes it, and the reads th… |
+| 2026-12-03 08:54:13 | [doppler-sdk](https://crates.io/crates/doppler-sdk) | 0.0.0 | 0 | Rust client for Doppler feeds: load a manifest, deploy once, update and read. |
+| 2026-12-03 08:56:58 | [cargobay-syntax](https://crates.io/crates/cargobay-syntax) | 0.1.0 | 0 | Lexers for Rust, Markdown and TOML, language packs, brackets and indentation fo… |
+| 2026-12-03 08:58:34 | [sid-harness](https://crates.io/crates/sid-harness) | 0.1.0 | 0 | A general-purpose agent harness: observe, plan, act, verify. |
+| 2026-12-03 09:05:20 | [otf-2d-engine-color](https://crates.io/crates/otf-2d-engine-color) | 0.1.0 | 0 | Colour spaces and blend math for the 2D-Engine vector graphics engine. |
+| 2026-12-03 09:05:26 | [otf-2d-engine-geom](https://crates.io/crates/otf-2d-engine-geom) | 0.1.0 | 0 | Geometry primitives for the 2D-Engine vector graphics engine. |
+| 2026-12-03 09:05:31 | [leastward](https://crates.io/crates/leastward) | 0.0.1 | 0 | Reserved for the Rust core of Leastward (authorization of AI agent tool calls). |
+| 2026-12-03 09:05:33 | [otf-2d-engine-scene](https://crates.io/crates/otf-2d-engine-scene) | 0.1.0 | 0 | Immutable scene IR and encoder for the 2D-Engine vector graphics engine. |
+| 2026-12-03 09:06:03 | [zibal](https://crates.io/crates/zibal) | 0.1.0 | 0 | Unofficial client for Zibal: payment gateway, PolPay, payment platform, corpora… |
+| 2026-12-03 09:07:11 | [protobuf-varint-deframer](https://crates.io/crates/protobuf-varint-deframer) | 0.1.0 | 0 | Incremental push state machine for framing varint (LEB128) length-prefixed stre… |
+| 2026-12-03 09:07:50 | [cargobay-sys](https://crates.io/crates/cargobay-sys) | 0.1.0 | 0 | Hand-written raw FFI declarations for the Cargobay IDE: libc, X11, AppKit, Win3… |
+| 2026-12-03 09:08:47 | [inl-ort](https://crates.io/crates/inl-ort) | 0.1.0 | 0 | Learned-sparse (SPLADE) encoder on ONNX Runtime: DirectML FP16 on Windows GPUs,… |
+| 2026-12-03 09:11:18 | [aureole-devtools-app](https://crates.io/crates/aureole-devtools-app) | 0.0.1-beta.4 | 0 | Aureole 的开发工具窗口：连上运行中的应用，看元素、事件、动画、帧和信号，现场改属性和值 |
+| 2026-12-03 09:11:54 | [rocos-code](https://crates.io/crates/rocos-code) | 0.1.0 | 0 | Run coding agents (Claude Code, Codex, Gemini CLI, ...) on remote hosts and dri… |
+| 2026-12-03 09:12:50 | [aureole-icons](https://crates.io/crates/aureole-icons) | 0.0.1-beta.4 | 0 | Aureole 的图标包：两千多个线条图标，写名字就能用，颜色跟着文字 |
+| 2026-12-03 09:12:57 | [aureole-kit](https://crates.io/crates/aureole-kit) | 0.0.1-beta.4 | 0 | Aureole 的组件包：应用外壳、页面、设置分组、列表、标签页、对话框、轻提示、菜单、表单、抽屉、树、命令面板，一行样式都不用写就能搭出应用 |
+| 2026-12-03 09:13:02 | [aureole-theme](https://crates.io/crates/aureole-theme) | 0.0.1-beta.4 | 0 | Aureole 的外观包：给基础控件和组件换一套样子，侧栏、内容区、分组、控件、圆角、强调色自由组合 |
+| 2026-12-03 09:14:15 | [boltz-agui](https://crates.io/crates/boltz-agui) | 0.1.0 | 0 | AG-UI (Agent-User Interaction) protocol SDK: typed events, messages and run inp… |
+| 2026-12-03 09:14:30 | [sofi-types](https://crates.io/crates/sofi-types) | 0.1.0 | 0 | Shared types of sofi; internal, re-exported by `sofi` |
+| 2026-12-03 09:14:32 | [sofi](https://crates.io/crates/sofi) | 0.1.0 | 0 | Rust types from a Custom Elements Manifest: the build-script API |
+| 2026-12-03 09:14:32 | [sofi-core](https://crates.io/crates/sofi-core) | 0.1.0 | 0 | The pure part of the sofi binary: everything except the real world |
+| 2026-12-03 09:14:35 | [sofi-cli](https://crates.io/crates/sofi-cli) | 0.1.0 | 0 | The sofi command: Rust types from a Custom Elements Manifest |
+| 2026-12-03 09:18:44 | [cargobay-platform](https://crates.io/crates/cargobay-platform) | 0.1.0 | 0 | The Cargobay IDE's safe OS layer: windows, events, presenting, clipboard, termi… |
+| 2026-12-03 09:19:52 | [emberwave-wgpu](https://crates.io/crates/emberwave-wgpu) | 0.20.0 | 0 | PyroWave decoder and encoder on the GPU, in wgpu/WGSL, on top of emberwave-core |
 
 ## Data source
 

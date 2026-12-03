@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T08:24:15.03024Z,upgrade-anything,0.1.0,0,0,https://github.com/datphalm/upgrade-anything,Upgrade Python and Node dependencies one version at a time with regression and anti-cheat checks
+2026-12-03T08:24:28.736978Z,cargobay-mobile,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Android and iOS builds, signing, verification and devices for the Cargobay IDE."
+2026-12-03T08:25:46.439354Z,rustblade-laravel,0.1.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,RustBlade (.blade.rs) templates for the Laravel Rust framework
+2026-12-03T08:25:47.376231Z,mf4_parse,0.1.0,0,0,https://github.com/huibing/mf4_rust,Reader and writer for MF4 (ASAM MDF 4) measurement data files
+2026-12-03T08:26:13.825222Z,chhankitek,0.1.0,0,0,https://github.com/putheakhem/chhankitek-rust,Khmer Lunar Calendar (Chhankitek) for Rust and Laravel for Rust.
+2026-12-03T08:26:30.004705Z,veilmark-recover,0.1.1,0,0,https://github.com/XSIJIE975/veilmark,Estimate and undo crop/scale attacks by multi-scale template matching against the original image
+2026-12-03T08:26:54.138439Z,veilmark-wasm,0.1.1,0,0,https://github.com/XSIJIE975/veilmark,WebAssembly bindings for veilmark-core (wasm-bindgen)
+2026-12-03T08:27:21.443545Z,veilmark-cli,0.1.1,0,0,https://github.com/XSIJIE975/veilmark,"Command-line forensics tool: embed, extract, inspect, bench, attack, recover, robustness matrix"
+2026-12-03T08:27:51.367567Z,parallax-widgets,0.4.0,0,0,https://github.com/xuckless/parallax,"Stylable widgets for GPUI: select, combobox, popover, tooltip, menu, dialog, sheet, text field, date picker, slider, switch, checkbox, radio, lists, scroll view, card, avatar, app bar, tab bar, tabs,…"
+2026-12-03T08:29:50.318594Z,deepstrike-kernel,0.3.0,0,0,https://github.com/kongusen/deepstrike,"DeepStrike v0.3 pure, zero-I/O run microkernel"
+2026-12-03T08:29:56.238209Z,deepstrike-runtime,0.3.0,0,0,https://github.com/kongusen/deepstrike,DeepStrike v0.3 unified durable persistence and Always-On runtime
+2026-12-03T08:30:00.732708Z,deepstrike-store-sqlite,0.3.0,0,0,https://github.com/kongusen/deepstrike,Optional SQLite WAL storage backend for DeepStrike ds-runtime
+2026-12-03T08:30:13.89363Z,limebase,0.1.0,0,0,,Embedded Turso databases with object-store durability
+2026-12-03T08:30:33.42653Z,rustblade-cli,0.1.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,"Check RustBlade templates, and report on and migrate Laravel Blade templates to .blade.rs"
+2026-12-03T08:31:35.456921Z,jitpomi-typedb-protocol,3.13.4,0,0,https://github.com/Jitpomi/typedb-protocol,JITPOMI-maintained compatibility build of typedb-protocol for DogRS.
+2026-12-03T08:34:54.540872Z,openui-lang,0.1.1,0,0,https://github.com/wenod/openui-lang,"OpenUI Lang in Rust: parser, streaming parser, evaluator, runtime, edit merge and message format, checked against OpenUI's conformance fixtures."
+2026-12-03T08:35:17.171057Z,cargobay-regex,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,Linear-time regular expressions for the Cargobay IDE.
+2026-12-03T08:41:35.496009Z,jitpomi-typedb-driver,3.13.6,0,0,,JITPOMI-maintained compatibility build of typedb-driver for DogRS.
+2026-12-03T08:46:07.220939Z,cargobay-rpc,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"JSON-RPC transport for the Cargobay IDE, with LSP, DAP and Cargobay Agent Protocol (CAP) messages."
+2026-12-03T08:48:57.699367Z,libnftables-rs,0.1.0,0,0,https://github.com/btjawa/libnftables-rs,Safe wrapper and low level FFI bindings for libnftables.
+2026-12-03T08:49:23.763655Z,neo-codec,0.23.0,0,0,https://github.com/r3e-network/neo-rs,IO operations and data structures for the Neo blockchain
+2026-12-03T08:51:35.364496Z,jitpomi-typeql,3.15.0,0,0,,JITPOMI-maintained compatibility build of typeql for DogRS.
+2026-12-03T08:53:57.56332Z,doppler,0.0.0,0,0,https://github.com/blueshift-gg/doppler,"Doppler feeds: the account format, the program that writes it, and the reads that consume it."
+2026-12-03T08:54:13.78773Z,doppler-sdk,0.0.0,0,0,https://github.com/blueshift-gg/doppler,"Rust client for Doppler feeds: load a manifest, deploy once, update and read."
+2026-12-03T08:56:58.01306Z,cargobay-syntax,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Lexers for Rust, Markdown and TOML, language packs, brackets and indentation for the Cargobay IDE."
+2026-12-03T08:58:34.50389Z,sid-harness,0.1.0,0,0,https://github.com/sid0709/sid-harness,"A general-purpose agent harness: observe, plan, act, verify."
+2026-12-03T09:05:20.531392Z,otf-2d-engine-color,0.1.0,0,0,https://github.com/Open-Tech-Foundation/2D-Engine,Colour spaces and blend math for the 2D-Engine vector graphics engine.
+2026-12-03T09:05:26.578363Z,otf-2d-engine-geom,0.1.0,0,0,https://github.com/Open-Tech-Foundation/2D-Engine,Geometry primitives for the 2D-Engine vector graphics engine.
+2026-12-03T09:05:31.97612Z,leastward,0.0.1,0,0,https://github.com/Mcqscan/leastward,Reserved for the Rust core of Leastward (authorization of AI agent tool calls).
+2026-12-03T09:05:33.001297Z,otf-2d-engine-scene,0.1.0,0,0,https://github.com/Open-Tech-Foundation/2D-Engine,Immutable scene IR and encoder for the 2D-Engine vector graphics engine.
+2026-12-03T09:06:03.800714Z,zibal,0.1.0,0,0,https://github.com/kfv/zibal-rs,"Unofficial client for Zibal: payment gateway, PolPay, payment platform, corporate banking and enquiries"
+2026-12-03T09:07:11.937234Z,protobuf-varint-deframer,0.1.0,0,0,https://github.com/celet-ff-io/protobuf-varint-deframer,"Incremental push state machine for framing varint (LEB128) length-prefixed streams, protobuf-compatible"
+2026-12-03T09:07:50.686221Z,cargobay-sys,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Hand-written raw FFI declarations for the Cargobay IDE: libc, X11, AppKit, Win32 and ConPTY."
+2026-12-03T09:08:47.084011Z,inl-ort,0.1.0,0,0,https://github.com/NomaDamas/im-not-llm,"Learned-sparse (SPLADE) encoder on ONNX Runtime: DirectML FP16 on Windows GPUs, INT8 / FP16 / FP32 on the CPU"
+2026-12-03T09:11:18.982143Z,aureole-devtools-app,0.0.1-beta.4,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的开发工具窗口：连上运行中的应用，看元素、事件、动画、帧和信号，现场改属性和值
+2026-12-03T09:11:54.024003Z,rocos-code,0.1.0,0,0,https://gitlab.com/rocshers/projects/rocos/rcode,"Run coding agents (Claude Code, Codex, Gemini CLI, ...) on remote hosts and drive them from a terminal or browser: rcode CLI + TUI with embedded agent/backend"
+2026-12-03T09:12:50.242151Z,aureole-icons,0.0.1-beta.4,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的图标包：两千多个线条图标，写名字就能用，颜色跟着文字
+2026-12-03T09:12:57.135366Z,aureole-kit,0.0.1-beta.4,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的组件包：应用外壳、页面、设置分组、列表、标签页、对话框、轻提示、菜单、表单、抽屉、树、命令面板，一行样式都不用写就能搭出应用
+2026-12-03T09:13:02.935342Z,aureole-theme,0.0.1-beta.4,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的外观包：给基础控件和组件换一套样子，侧栏、内容区、分组、控件、圆角、强调色自由组合
+2026-12-03T09:14:15.675583Z,boltz-agui,0.1.0,0,0,https://github.com/boltz-one/rust,"AG-UI (Agent-User Interaction) protocol SDK: typed events, messages and run input, plus an HTTP/SSE agent client with lifecycle subscribers and JSON Patch state"
+2026-12-03T09:14:30.235363Z,sofi-types,0.1.0,0,0,https://github.com/easymikey/sofi,"Shared types of sofi; internal, re-exported by `sofi`"
+2026-12-03T09:14:32.068488Z,sofi,0.1.0,0,0,https://github.com/easymikey/sofi,Rust types from a Custom Elements Manifest: the build-script API
+2026-12-03T09:14:32.995926Z,sofi-core,0.1.0,0,0,https://github.com/easymikey/sofi,The pure part of the sofi binary: everything except the real world
+2026-12-03T09:14:35.17046Z,sofi-cli,0.1.0,0,0,https://github.com/easymikey/sofi,The sofi command: Rust types from a Custom Elements Manifest
+2026-12-03T09:18:44.803817Z,cargobay-platform,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's safe OS layer: windows, events, presenting, clipboard, terminal raw mode, PTY, processes, file watching and paths."
+2026-12-03T09:19:52.48591Z,emberwave-wgpu,0.20.0,0,0,https://github.com/with-developer/emberwave,"PyroWave decoder and encoder on the GPU, in wgpu/WGSL, on top of emberwave-core"
