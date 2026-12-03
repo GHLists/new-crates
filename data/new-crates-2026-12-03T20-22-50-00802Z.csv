@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T19:19:06.6464Z,iron-security,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T19:28:47.586857Z,laravel-tenanted,0.1.0,0,0,https://github.com/cole-robertson/laravel-tenanted,"Storage-agnostic database-per-tenant package for laravel-rust (ActiveRecord::Tenanted equivalent) — works with plain SQLite, Postgres, MySQL, or LiteVault"
+2026-12-03T19:29:17.879146Z,iron-semantics,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T19:32:15.29853Z,tokprof-usage,0.1.8,0,0,https://github.com/ignatov/tokprof,"The token usage and cost of agent logs, priced from a LiteLLM catalog, for hosts outside tokprof"
+2026-12-03T19:32:16.484498Z,ripgraph,0.10.1,0,0,https://github.com/Tikkaaa3/ripgraph,"Fast, standalone, zero-daemon Tree-sitter AST code graph and token-budgeted context packer for AI coding agents and developers."
+2026-12-03T19:36:34.513303Z,jj-config,0.48.0,0,0,https://github.com/jj-vcs/jj,Configuration and user settings for Jujutsu - an experimental version control system
+2026-12-03T19:36:36.014396Z,jj-simple-stores,0.48.0,0,0,https://github.com/jj-vcs/jj,"Simple file-based commit backend, operation store, and operation heads store for Jujutsu - an experimental version control system"
+2026-12-03T19:36:36.698416Z,jj-working-copy,0.48.0,0,0,https://github.com/jj-vcs/jj,Working copy traits for Jujutsu - an experimental version control system
+2026-12-03T19:36:38.76553Z,jj-local-working-copy,0.48.0,0,0,https://github.com/jj-vcs/jj,Local-disk working copy implementation for Jujutsu - an experimental version control system
+2026-12-03T19:38:06.108028Z,laravel-trend,0.1.0,0,0,https://github.com/ozkanozcan/laravel-trend-rust,"OzSuite: Trends for Laravel Rust: grouped count, sum, average, min and max per minute, hour, day, week, month or year, with empty periods filled with 0"
+2026-12-03T19:38:21.544103Z,lavacrab-setupkit,0.1.0,0,0,https://github.com/zv-lab/lavacrab-setupkit,LavaCrab SetupKit: a WordPress-style setup wizard for Laravel for Rust applications
+2026-12-03T19:38:30.566353Z,lavacrab-plugin-sdk,0.1.0,0,0,https://github.com/zv-lab/lavacrab-pluginkit,"Write LavaCrab PluginKit plugins in Rust, compiled to WebAssembly components"
+2026-12-03T19:38:31.35089Z,lavacrab-pluginkit,0.1.0,0,0,https://github.com/zv-lab/lavacrab-pluginkit,"LavaCrab PluginKit: plugins that administrators install, turn on, configure and remove in Laravel for Rust applications"
+2026-12-03T19:38:34.030787Z,lavacrab-pluginkit-wasm,0.1.0,0,0,https://github.com/zv-lab/lavacrab-pluginkit,WebAssembly plugins for LavaCrab PluginKit: upload plugins written in any language and run them in a sandbox
+2026-12-03T19:39:29.063974Z,iron-text,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T19:39:47.613044Z,urepo-import,202612.3.8,0,0,https://github.com/2xf-org/urepo,"The `urepo-import` command, which translates a repository's `mise.toml` files into urepo's configuration once"
+2026-12-03T19:45:16.113364Z,claude-swap-core,0.2.1,0,0,https://github.com/pedrobartolini/claude-swap,"Backend of claude-swap: Claude Code account profiles, the swap itself, OAuth login, token refresh and usage."
+2026-12-03T19:46:50.321771Z,rust-blender-mcp-proto,0.2.0,0,0,https://github.com/EL4CTEO/rust-blender-mcp,Wire protocol and tool arguments shared by rust-blender-mcp and its Blender bridge
+2026-12-03T19:47:05.427091Z,laravel-seed-generator,0.1.0,0,0,https://github.com/ozkanozcan/laravel-seed-generator-rust,"OzSuite: generate Laravel Rust seeders from existing database tables, the counterpart of orangehill/iseed"
+2026-12-03T19:47:17.932469Z,rust-blender-mcp,0.2.0,0,0,https://github.com/EL4CTEO/rust-blender-mcp,MCP server for Blender in Rust: 26 typed tools over a native bridge loaded inside Blender
+2026-12-03T19:48:52.884996Z,laravel-rust-pwa,0.0.1,0,0,https://github.com/eramitgupta/laravel-rust-pwa,"Progressive Web App support for Laravel for Rust applications: manifest, service worker, offline page and install button"
+2026-12-03T19:49:40.784987Z,iron-video,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T19:49:41.140373Z,gc-card,0.1.0,0,0,https://github.com/texturesgg/gc-card,Clean-room pure-Rust Dolphin-compatible GameCube memory card (GCI-folder) library and C99 CARD ABI
+2026-12-03T19:49:48.507647Z,gc-mtx,0.1.0,0,0,https://github.com/texturesgg/gc-mtx,"Bit-exact GameCube/Wii Gekko & Broadway paired-single MTX, VEC, QUAT, and MTXStack math"
+2026-12-03T19:50:52.048488Z,infinite-db-vkey,0.5.0,0,0,https://github.com/joneseysinno/infinitedb.git,"Axis-agnostic vector keys: bit-string lanes, encoders, trie, and serialization orders."
+2026-12-03T19:54:49.568643Z,iron-web,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T19:56:31.786762Z,netipar-simplepay,0.1.0,0,0,https://github.com/NETipar/simplepay-rust,SimplePay online payment integration for Laravel Rust applications
+2026-12-03T19:57:21.373314Z,laravel-migration-generator,0.1.0,0,0,https://github.com/ozkanozcan/laravel-migration-generator-rust,"OzSuite: generate Laravel Rust migrations from an existing SQLite, PostgreSQL or MySQL database (migrate:generate)"
+2026-12-03T19:59:21.87431Z,laravel-paypal-rest,0.1.0,0,0,https://github.com/ozkanozcan/laravel-paypal-rest-rust,"OzSuite: PayPal REST API client for Laravel Rust (orders, payments, subscriptions, invoices, payouts, disputes, webhooks), counterpart of srmklive/paypal"
+2026-12-03T20:02:48.236242Z,ic-xmss,0.5.0,0,0,https://github.com/nervosys/IronCrypto,"XMSS and XMSS^MT hash-based signature verification (RFC 8391, SP 800-208) for IronCrypto"
+2026-12-03T20:05:00.141583Z,iron-webview,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T20:11:31.182167Z,meshforge-cli,0.2.0,0,0,https://github.com/PartiiGames/meshforge,"The meshforge command-line tool: model, edit, auto-rig and preview glTF/OBJ meshes from the shell with JSON commands (pure Rust, CPU only). Installs the `meshforge` binary."
+2026-12-03T20:11:31.861949Z,meshforge-wasm,0.2.0,0,0,https://github.com/PartiiGames/meshforge,"wasm-bindgen bindings for meshforge: the JSON command API, fast three.js preview buffers, skin weights and decimation in the browser."
+2026-12-03T20:13:00.212209Z,laravel-auditor,0.1.0,0,0,https://github.com/MrPunyapal/laravel-auditor,Evidence-first structural auditing for Laravel Rust
+2026-12-03T20:13:16.749817Z,agntcy-agentbridge-a2a,0.5.0,0,0,https://github.com/agntcy/agentbridge,"A2A channel support for AgentBridge (SLIMRPC, gRPC, JSON-RPC, and HTTP+JSON)."
+2026-12-03T20:14:06.3504Z,scim2-rfc,0.1.0,0,0,https://github.com/crabisoft/scim2-rfc,"SCIM 2.0 (RFC 7643, RFC 7644) resources, filters and PATCH engine"
+2026-12-03T20:15:03.125898Z,laravel-lighthouse,0.1.0,0,0,https://github.com/ozkanozcan/laravel-lighthouse-rust,"OzSuite: SDL-first GraphQL server for Laravel Rust: schema directives over models and the query builder, the counterpart of nuwave/lighthouse"
+2026-12-03T20:15:11.162517Z,iron-webview-core,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T20:17:02.394939Z,agntcy-agentbridge-transport-slim,0.6.0,0,0,https://github.com/agntcy/agentbridge,SLIM transport integration and stdio bridge support for AgentBridge.
+2026-12-03T20:17:23.509391Z,ferriscad-core,0.1.0,0,0,https://github.com/kerryhatcher/cad-skills,Shared library for FerrisCAD.
+2026-12-03T20:17:32.933295Z,agntcy-agentbridge-mas,0.7.0,0,0,https://github.com/agntcy/agentbridge,Coordination runtime for AgentBridge multi-agent systems.
+2026-12-03T20:17:34.36692Z,ferriscad,0.1.0,0,0,https://github.com/kerryhatcher/cad-skills,FerrisCAD desktop application.
+2026-12-03T20:21:41.514518Z,spatie-laravel-slack-alerts,0.1.0,0,0,https://github.com/spatie/laravel-slack-alerts-rust,Quickly send a message to Slack
+2026-12-03T20:22:42.247029Z,neotales-dbapi-macros,0.0.0-alpha.0,0,0,https://github.com/neotales/rs-db,"Procedural macros (FromRow, Table, and sql!) for neotales-dbapi"
+2026-12-03T20:22:46.607446Z,neotales-dbapi-tls,0.0.0-alpha.0,0,0,https://github.com/neotales/rs-db,Pure-Rust verified TLS transport and RFC 5929 channel binding for neotales-dbapi providers
