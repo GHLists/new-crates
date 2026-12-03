@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T04:22:46.112263Z,weft-svg-syntax,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"SVG 1.1's micro-syntaxes: path data, transform lists, lengths, colours, paint and a subset of CSS declarations. No dependencies."
+2026-12-03T04:22:47.45058Z,weft-xdm-generated,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"Tables for weft's XPath, XQuery and XSLT crates, generated from a reference engine and committed: function signatures, the casting matrix, error descriptions, Unicode normalization and case mapping."
+2026-12-03T04:22:51.903517Z,weft-xdm,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"The XQuery and XPath Data Model for weft: atomic values, sequences, an owned document tree and its builder, the XML, HTML, XHTML and text serializers, and errors as W3C codes."
+2026-12-03T04:22:55.507895Z,weft-xquery-parser,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,XQuery 3.1 and XPath 3.1 read into weft's expression IR by a parser generated from the specification's grammar.
+2026-12-03T04:22:57.06574Z,weft-xslt-runner,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"The host side of an XSLT stylesheet compiled ahead of time to Rust by weft: read the source document, run the transform, serialize the result."
+2026-12-03T04:28:35.563669Z,waylandshot,0.1.1,0,0,https://github.com/vanlueckn/WaylandShot,"ShareX-style screenshot, screen recording and upload tool for Wayland desktops"
+2026-12-03T04:32:59.94412Z,unquic,0.1.0,0,0,https://github.com/menhera-org/UnQuic,experimental user-space L2 encapsulation for kernel Linux
+2026-12-03T04:33:11.064525Z,weft-xpath-ir,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"XPath 3.1 and XQuery 3.1 planned and evaluated over weft's data model; with the xslt feature, an XSLT 3.0 compiler and fn:transform."
+2026-12-03T04:34:48.281102Z,jitpomi-oauth2,5.1.0,0,0,https://github.com/ramosbugs/oauth2-rs,JITPOMI-maintained compatibility build of oauth2 for DogRS.
+2026-12-03T04:34:52.958724Z,kaal,0.2.0,0,0,https://github.com/nixpt/kaal,"Std-only time library: UTC instants, spans, civil dates, fixed offsets, RFC 3339, strftime, local time from TZif."
+2026-12-03T04:35:18.962447Z,jitpomi-async-nats,0.53.0,0,0,https://github.com/nats-io/nats.rs,JITPOMI-maintained compatibility build of async-nats for DogRS.
+2026-12-03T04:35:25.626411Z,jitpomi-serde-with-macros,3.24.0,0,0,https://github.com/jonasbb/serde_with/,JITPOMI-maintained compatibility build of serde_with_macros for DogRS.
+2026-12-03T04:35:29.855582Z,jitpomi-serde-with,3.24.0,0,0,https://github.com/jonasbb/serde_with/,JITPOMI-maintained compatibility build of serde_with for DogRS.
+2026-12-03T04:35:43.190896Z,jitpomi-google-cloud-wkt,1.11.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-wkt for DogRS.
+2026-12-03T04:41:34.514774Z,jitpomi-google-cloud-rpc,1.6.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-rpc for DogRS.
+2026-12-03T04:42:29.795627Z,lunaferra,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The embedding API of Lunaferra, a VM with a JIT compiler for a scripting language derived from Lua 5.5, with no third-party code."
+2026-12-03T04:42:30.109097Z,lunaferra-analysis,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The semantic model of Lunaferra's tools: scopes, symbols, control flow, data flow, and modules."
+2026-12-03T04:42:30.292733Z,lunaferra-bytecode,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The instruction set, function prototypes, chunk format, and verifier of Lunaferra's register bytecode."
+2026-12-03T04:42:30.637304Z,lunaferra-dap,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The debug adapter of Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T04:42:30.810551Z,lunaferra-fmt,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The formatter of Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T04:43:09.13045Z,weft-xpath-parse,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,XPath 3.1 read into weft's expression IR by a hand-written parser.
+2026-12-03T04:46:40.574566Z,nibe_gpu,0.1.0,0,0,,A general-purpose GPU compute shader library built with WESL
+2026-12-03T04:47:11.094749Z,configguard-domain,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard domain model: secrets, findings, evidence and credential contracts (no I/O)."
+2026-12-03T04:47:13.954645Z,configguard-parser,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard parsers: Compose, Dockerfile, dotenv, YAML/JSON/TOML/INI, CI files, with source maps."
+2026-12-03T04:47:15.056122Z,configguard-verification,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard verification: static, build and runtime (protocol-level authentication) checks."
+2026-12-03T04:47:16.580354Z,configguard-analysis,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard analysis: secret dependency graph, detectors, credential strength and risk."
+2026-12-03T04:47:19.150612Z,configguard-intelligence,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard dynamic image intelligence: image references, entrypoint analysis and credential contract inference."
+2026-12-03T04:47:45.525311Z,bare-spec,0.1.7,0,0,https://github.com/tlpinney/runbare,"OCI manifest, image reference, platform, and daemon API types for runbare"
+2026-12-03T04:48:26.41307Z,bare-store,0.1.7,0,0,https://github.com/tlpinney/runbare,Content-addressable SHA-256 blob store and SQLite metadata index for runbare
+2026-12-03T04:49:10.309675Z,bare-registry,0.1.7,0,0,https://github.com/tlpinney/runbare,Hugging Face (hf://) and OCI Distribution v2 (oci://) registry client for runbare
+2026-12-03T04:49:54.993198Z,bared,0.1.7,0,0,https://github.com/tlpinney/runbare,"Background daemon, shim supervisor, and OpenAI/Anthropic proxy for runbare"
+2026-12-03T04:50:59.38896Z,kodecs-vaapi,0.1.0,0,0,https://github.com/moq-dev/kodecs,"VA-API H.264 and H.265 hardware encode and decode, forked from discord/cros-libva and discord/cros-codecs, with libva loaded at runtime"
+2026-12-03T04:51:06.593795Z,bare-cli,0.1.7,0,0,https://github.com/tlpinney/runbare,"CLI for runbare — bare-metal LLM micro-VM runtime (bare chat, bench, top, trace, profile, doctor)"
+2026-12-03T04:51:10.826696Z,isis-report-lib,0.1.0,0,0,https://github.com/thepaneb/rust-isis-report-lib,"Tabular reports with hierarchical layouts: HTML, PDF, XLSX, CSV and plain text"
+2026-12-03T04:51:34.48016Z,jitpomi-google-cloud-gax,1.15.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-gax for DogRS.
+2026-12-03T04:52:45.631184Z,lunaferra-jit,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The just-in-time compiler of Lunaferra, for x86-64 and AArch64."
+2026-12-03T04:53:09.10048Z,weft-xforms,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"The XForms processing model over a compiled form, on weft's XPath, and the frames of an SVG scene."
+2026-12-03T04:54:14.471738Z,bare-shim-kvm,0.1.7,0,0,https://github.com/tlpinney/runbare,Native Linux /dev/kvm bare-metal micro-VM shim for runbare
+2026-12-03T04:57:52.356736Z,configguard-adapters,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard I/O adapters: filesystem, processes, Docker/OCI, secret providers, storage."
+2026-12-03T05:01:35.393402Z,jitpomi-google-cloud-auth,1.19.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-auth for DogRS.
+2026-12-03T05:02:48.230209Z,laravel-permission-role-rust,0.1.0,0,0,https://github.com/seragasantri/laravel-permission-role-rust,Roles and permissions for Laravel for Rust applications.
+2026-12-03T05:03:01.031042Z,lunaferra-json,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"JSON values, parser, and writer for Lunaferra, with the message framing of the Language Server and Debug Adapter Protocols."
+2026-12-03T05:03:09.217759Z,weft-xml,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"XPath 3.1, XQuery 3.1 and XSLT 3.0 in Rust: a command and the libraries under it, tested on the W3C suites"
+2026-12-03T05:08:03.370572Z,configguard-remediation,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard remediation: lifecycle classification, secret generation, planning and redacted diffs."
+2026-12-03T05:11:34.863378Z,jitpomi-google-cloud-api,1.8.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-api for DogRS.
+2026-12-03T05:13:12.406902Z,weft-xpath-ffi,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"XPath 3.1 for Swift and Kotlin through uniffi: compile an expression once, evaluate it from any thread over parsed documents to typed results, W3C error codes and host functions."
+2026-12-03T05:13:16.609149Z,lunaferra-lint,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The lint rules of Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T05:17:41.362639Z,neko-maid,0.1.0,0,0,https://github.com/TheDudeFromCI/neko-maid,"A hot-reloadable, HTML/CSS-inspired UI templating language for Bevy."
+2026-12-03T05:18:22.046489Z,configguard-core,0.1.2,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard engine: orchestration, capability gate, scan/plan/apply/verify and reporting."
+2026-12-03T05:19:12.123583Z,winterbaume-lambda-vm,0.1.0,0,0,https://github.com/moriyoshi/winterbaume,Runs Lambda functions for winterbaume in libkrun microVMs booted from the stock AWS Lambda base images
+2026-12-03T05:21:35.432807Z,jitpomi-google-cloud-gax-internal,0.7.22,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-gax-internal for DogRS.
