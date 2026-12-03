@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-02T23:19:35.518241Z,cargo-prybox,0.1.0,0,0,https://github.com/tevkert/prybox,`cargo prybox install` adds the prybox console to a Laravel for Rust app; `cargo pry` opens it.
+2026-12-02T23:19:36.554426Z,prybox-macros,0.1.0,0,0,https://github.com/tevkert/prybox,Procedural macros for prybox: `discover!()` and `#[expose]`. Depend on `prybox` instead.
+2026-12-02T23:19:39.1767Z,prybox,0.1.0,0,0,https://github.com/tevkert/prybox,An interactive REPL and production scripting console (QuickJS) for Laravel for Rust applications.
+2026-12-02T23:19:44.173814Z,microrti-cli,0.5.0,0,0,https://github.com/microrti/microrti,"microrti-cli, an operator tool for any HLA 4 RTI that serves the Federate Protocol (IEEE 1516.1-2025): list federation executions and members, watch the traffic decoded with the FOM, send an interact…"
+2026-12-02T23:20:13.652254Z,microrti-examples,0.5.0,0,0,https://github.com/microrti/microrti,"Example HLA 4 federates for MicroRTI (IEEE 1516.1-2025): a chat room, the Restaurant sample FOM, and the self-checking interoperability scenario."
+2026-12-02T23:21:58.248804Z,laravel-imap,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-imap,"IMAP client integration for Laravel for Rust: read, search and react to incoming mail. Work in progress, not usable yet."
+2026-12-02T23:27:25.100476Z,forthr-core,0.1.0,0,0,https://github.com/gwangjinkim/forthr,Checked Forth scripting engine for Rust
+2026-12-02T23:27:26.20067Z,forthr-forthling,0.2.5,0,0,https://github.com/gwangjinkim/forthr,Forthr’s MIT-licensed fork of the Forthling VM
+2026-12-02T23:27:28.261747Z,forthr-cranelift,0.1.0,0,0,https://github.com/gwangjinkim/forthr,Cranelift backend for the Forthr checked engine
+2026-12-02T23:27:28.778387Z,forthr-forth2012-jit,0.1.0,0,0,https://github.com/gwangjinkim/forthr,Cranelift backend for Forthr's conventional Forth runtime
+2026-12-02T23:27:29.178055Z,forthr-wasm,0.1.0,0,0,https://github.com/gwangjinkim/forthr,Wasmtime backend for the Forthr checked engine
+2026-12-02T23:28:36.154012Z,sp-additional-data,0.0.0,0,0,,Reserved by Parity while we work on an official release
+2026-12-02T23:31:04.626503Z,ish-data-plane,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Content-addressed virtual memory, BlobTable, ObjectTable, SecretMasker, guardrails, and foundational types for ISH."
+2026-12-02T23:31:07.170946Z,ish-caps,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Capabilities, OS sandboxing (Seatbelt, Bubblewrap, Docker), WASM isolation, and MCP transports for ISH."
+2026-12-02T23:31:09.410484Z,ish-context,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Context memory, inverted-postings BM25 search, skill catalog, and lossless compaction for ISH."
+2026-12-02T23:31:11.796484Z,ish-eval,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Evaluation, cryptographic artifact diffing, quality gates, and metric aggregation for ISH."
+2026-12-02T23:31:14.449851Z,ish-models,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"LLM wire protocols, OpenAI/Anthropic/Gemini adapters, SSE streaming, failover cascade, and gateway support for ISH."
+2026-12-02T23:32:09.386909Z,laravel-avatar,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-avatar,"Initial-based avatars (SVG and PNG) and Gravatar URLs for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T23:32:58.587409Z,slabs-storage,0.2.0,0,0,https://github.com/sogamoso/slabs,"Low-level blob storage battery: local disk + S3-compatible SigV4 backend (AWS S3, Cloudflare R2, MinIO, Tigris)"
+2026-12-02T23:33:14.372466Z,myko-auth-client,7.2.0,0,0,,Native OAuth 2.0 client credentials and user sign-in for Myko clients
+2026-12-02T23:33:19.170926Z,slabs-html,0.2.0,0,0,https://github.com/sogamoso/slabs,"Hypermedia SSR HTML battery: compile-time maud markup, Turbo-style HTML streams, layouts, and CSRF tokens"
+2026-12-02T23:33:34.112182Z,slabs-webhooks,0.2.0,0,0,https://github.com/sogamoso/slabs,"Low-level outbound webhooks battery: HMAC-SHA256 signing, SSRF-checked URL validation, transactional delivery logging, and live HTTP deliverer"
+2026-12-02T23:34:06.161191Z,slabs-http,0.2.0,0,0,https://github.com/sogamoso/slabs,"HTTP router, AppCtx, SlabDef, JobDef, ScheduleDef, background job runner, and built-in observability/dev routes for Slabs"
+2026-12-02T23:34:06.589148Z,myko-auth-jwt,7.2.0,0,0,,Verification of JWT access tokens from an external authorization server for Myko
+2026-12-02T23:35:33.893759Z,forthr-forth2012,0.1.0,0,0,https://github.com/gwangjinkim/forthr,Embeddable Forth 2012 runtime for Rust
+2026-12-02T23:38:01.699366Z,laravel-rust-device-sessions,0.1.0,0,0,https://github.com/kirchDev/laravel-rust-device-sessions,"Device-bound login sessions for laravel-rust: per-device remember-me tokens, a ""where am I signed in"" device list, and revoke/rename."
+2026-12-02T23:38:05.748982Z,laravel-rust-notification-delivery,0.1.0,0,0,https://github.com/kirchDev/laravel-rust-notification-delivery,"The layer laravel-rust's notifications leave out: stored notifications with read state, per-recipient channel preferences, and a gate chain that decides delivery before a channel is picked."
+2026-12-02T23:42:32.657658Z,laravel-paypal,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-paypal,"PayPal REST API client (orders, subscriptions, webhooks) for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T23:43:50.622751Z,mockforge-ai-core,0.3.251,0,0,https://github.com/SaaSy-Solutions/mockforge,Core AI/LLM infrastructure for MockForge intelligent behavior
+2026-12-02T23:45:21.73513Z,forthr,0.1.0,0,0,https://github.com/gwangjinkim/forthr,Embeddable Forth for Rust with a checked engine and a Forth 2012 runtime
+2026-12-02T23:46:34.959153Z,fsward-common,0.0.1,0,0,https://github.com/20syldev/fsward,Types shared by the fsward kernel program and the fsward daemon.
+2026-12-02T23:47:00.138457Z,fsward,0.0.1,0,0,https://github.com/20syldev/fsward,"Pauses any process of yours that deletes too many files at once, whatever tool started it."
+2026-12-02T23:49:33.697825Z,slabs-test,0.2.0,0,0,https://github.com/sogamoso/slabs,Isolated parallel test harness for Slabs transaction scripts
+2026-12-02T23:49:43.59766Z,ssm-cli,1.5.0,0,0,https://github.com/CtrlUserKnown/ssm,SSH session manager
+2026-12-02T23:51:19.59737Z,facturx-laravel-rust,0.1.0,0,0,https://github.com/Antoine-Collard/facturx-laravel-rust,"French e-invoicing for Laravel Rust: Factur-X / ZUGFeRD PDF/A-3 invoices checked against EN 16931 and French rules, with credit notes, deposits, gap-free numbering and inspection of received invoices"
+2026-12-02T23:52:05.063087Z,ish-storage,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Durable SQLite WAL persistence, CAS revision claims, event mailbox, and async job store for ISH."
+2026-12-02T23:52:07.837199Z,ish-engine,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Core runtime, turn execution loop, parallel read-only tool batching, and checkpoint resumption for ISH."
+2026-12-02T23:52:11.226064Z,starlex-data,0.1.0,0,0,https://github.com/r2d4/starlex-data,SQLite data store and migrations for Starlex
+2026-12-02T23:52:42.61165Z,laravel-saml2,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-saml2,"SAML 2.0 service provider (single sign-on) for Laravel for Rust. Work in progress, not usable yet."
+2026-12-02T23:53:53.409392Z,rasterizeddb_client_enterprise,1.2.0,0,0,https://github.com/milen-denev/rasterizeddb,RasterizedDB enterprise client features: secret vaults and ledger tables over rasterizeddb_client
+2026-12-02T23:55:31.659705Z,starlex-api,0.1.0,0,0,https://github.com/r2d4/starlex-api,Semantic HTTP and WebSocket API server and EPUB parser for Starlex
+2026-12-02T23:56:02.338875Z,laranative,0.0.0,0,0,,WIP
+2026-12-02T23:56:12.079476Z,chisel-rs-russh,0.65.4,0,0,https://github.com/JLCodeSource/chisel-rs,Patched fork of russh 0.65.4 (an SSH client and server library) carrying the chisel protocol patches used by chisel-rs.
+2026-12-02T23:56:54.512152Z,chisel-rs-core,0.1.0,0,0,https://github.com/JLCodeSource/chisel-rs,"Internal building block of the chisel-rs binary (settings, remotes, users, crypto); no stable API yet."
+2026-12-02T23:57:03.917884Z,chisel-rs-tunnel,0.1.0,0,0,https://github.com/JLCodeSource/chisel-rs,Internal building block of the chisel-rs binary (SSH over WebSocket tunnel plumbing); no stable API yet.
+2026-12-02T23:57:10.902919Z,chisel-rs-client,0.1.0,0,0,https://github.com/JLCodeSource/chisel-rs,Internal building block of the chisel-rs binary (client mode); no stable API yet.
+2026-12-02T23:57:31.023979Z,starlex,0.1.0,0,0,https://github.com/r2d4/starlex,Retina Kitty Graphics EPUB reader and cross-device reading CLI
+2026-12-02T23:57:40.93535Z,chisel-rs-server,0.1.0,0,0,https://github.com/JLCodeSource/chisel-rs,Internal building block of the chisel-rs binary (server mode); no stable API yet.
+2026-12-03T00:02:52.972987Z,laravel-spatial,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-spatial,"Spatial types and queries (PostGIS, MySQL, MariaDB) for Laravel for Rust models. Work in progress, not usable yet."
+2026-12-03T00:03:16.508001Z,ludix-core,0.2.1,0,0,https://github.com/ludix-gg/sdk,"Ludix update engine: signed manifests, downloads, hash checks and atomic installs"
+2026-12-03T00:03:18.066457Z,ludix-cli,0.2.1,0,0,https://github.com/ludix-gg/sdk,"ldx, the Ludix command line tool: push releases, manage channels, sync and verify installs"
+2026-12-03T00:03:18.619734Z,tauri-plugin-ludix,0.2.1,0,0,https://github.com/ludix-gg/sdk,"Tauri v2 plugin for Ludix launchers: game updates, launch and launcher self-update"
+2026-12-03T00:03:20.938161Z,ludix-launcher,0.2.1,0,0,https://github.com/ludix-gg/sdk,"Native core of Ludix launcher templates: baked config, launch options, player prefs and the launcher's IPC commands"
+2026-12-03T00:05:17.902876Z,slabs-framework,0.2.0,0,0,https://github.com/sogamoso/slabs,"Batteries-included, agent-first Transaction Script web framework in Rust"
+2026-12-03T00:10:25.074703Z,selvedge-tensor,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Read-only, hardened reader for GGUF and safetensors files, with reproducible SHA-256 manifests and diffs"
+2026-12-03T00:10:32.11759Z,selvedge-audit,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Static weight statistics for model files: deltas from a base, LoRA adapter summaries and feed-forward neuron censuses"
+2026-12-03T00:10:39.768435Z,selvedge-edit,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Declared, hash-bound byte edits to GGUF and safetensors checkpoint files: author, apply, invert, rebase and explain"
+2026-12-03T00:10:44.158939Z,selvedge-envelope,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Per-neuron activation envelopes (selvedge.envelope/1): construction, scoring, thresholds and hardware facts, as canonical JSON"
+2026-12-03T00:10:48.947144Z,selvedge-ledger,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Reviewed revision history for a model file, and paired-evaluation receipts, as canonical JSON"
+2026-12-03T00:11:44.837789Z,ish-workflows,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Durable workflow execution with fan-out, conditional routing, loops, and Saga compensation for ISH."
+2026-12-03T00:11:48.027276Z,ish-testkit,0.1.0,0,0,https://github.com/ish-harness/ish-harness,"Shared test harness, deterministic mock LLM, and mock tools for ISH unit and integration testing."
+2026-12-03T00:12:01.532878Z,logika-otel,0.0.0,0,0,,"OpenTelemetry for Rust apps that Logika judges: standard traces, logs and metrics, plus hang markers, loss counts and PII encryption"
+2026-12-03T00:12:55.007883Z,chisel-rs,0.1.0,0,0,https://github.com/JLCodeSource/chisel-rs,"Fast TCP/UDP tunnel over HTTP, secured via SSH: a wire-compatible Rust port of jpillora/chisel. Installs the `chisel` binary."
+2026-12-03T00:13:02.572683Z,laravel-google-sheets,0.0.1,0,0,https://github.com/mohamed-ashraf-elsaed/laravel-google-sheets,"Google Sheets API v4 client for Laravel for Rust. Work in progress, not usable yet."
+2026-12-03T00:14:17.395926Z,briefingroom,0.0.1,0,0,,Coding agents push their questions to your phone and get decisions back.
+2026-12-03T00:14:19.399258Z,briefingprotocol,0.0.1,0,0,,A protocol for agent-human interaction.
+2026-12-03T00:14:55.487421Z,selvedge-policy,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Validated, hash-bound experiment policies for weight-space interventions"
+2026-12-03T00:18:33.135536Z,turbo-surf-http2,0.5.20,0,0,https://github.com/miaskiewicz/turbo-surf,Reviewed turbo-surf distribution of http2: An HTTP/2 client and server
+2026-12-03T00:18:35.158065Z,turbo-surf-wreq-proto,0.2.6,0,0,https://github.com/miaskiewicz/turbo-surf,Reviewed turbo-surf distribution of wreq-proto: Protocol utilities for wreq
+2026-12-03T00:18:37.827119Z,turbo-surf-wreq-rt,0.2.2-rc.5,0,0,https://github.com/miaskiewicz/turbo-surf,Reviewed turbo-surf distribution of wreq-rt: Runtime utilities for wreq
