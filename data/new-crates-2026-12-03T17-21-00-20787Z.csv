@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T16:20:42.238785Z,yomi-sketch-bevy,0.2.0,0,0,https://github.com/lovelygenerator/yomi-lang,Draws yomi sketches (the gfx and frame packages) in Bevy
+2026-12-03T16:25:46.846156Z,cortexa-aws-amplifybackend,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AMPLIFYBACKEND service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T16:26:09.361948Z,iron-gpu-wgpu,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T16:26:30.859891Z,hardshell-plan,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's binder, rewriter, and cost-based planner."
+2026-12-03T16:26:42.33565Z,usd-point-mask,0.1.0,0,0,https://github.com/jeff-hykin/usd-point-mask-rust,"Cut or label a robot's own body in point clouds, using the collision shapes of its USD (UsdPhysics rigid bodies and joints)"
+2026-12-03T16:27:54.609059Z,usd-hardware-compose,0.1.0,0,0,https://github.com/jeff-hykin/usd-hardware-compose-rust,"Fetch every dimos HardwareModule's USD over zenoh and compose them into one robot USD, mounted parts under their mounts (dimos sim2 semantics)"
+2026-12-03T16:28:13.323065Z,ebtp-object-store,0.8.0,0,0,https://github.com/4thel00z/ebtp,"object_store::ObjectStore over an ebtp server: DataFusion, Polars and delta-rs read and write ebtp files by name"
+2026-12-03T16:30:40.577891Z,cargo-spellotron-extract,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-spellotron-extract,Internal source extraction for cargo-spellotron
+2026-12-03T16:33:39.593504Z,laputa-graviola,0.4.5,0,0,https://github.com/laputa-systems/graviola/,"graviola is a modern, fast cryptography library"
+2026-12-03T16:33:42.232504Z,laputa-rustls-graviola,0.4.0,0,0,https://github.com/laputa-systems/graviola/,"graviola is a modern, fast cryptography library"
+2026-12-03T16:35:48.107884Z,cortexa-aws-amplifyuibuilder,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AMPLIFYUIBUILDER service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T16:36:18.314711Z,iron-host-web,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T16:36:58.802397Z,hardshell-sql,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's SQL lexer, parser, syntax tree, and printer."
+2026-12-03T16:37:27.350589Z,ruline,0.1.0,0,0,https://github.com/unixwin/ruline,A GNU readline-compatible line editor for niubash
+2026-12-03T16:37:53.902529Z,readline-abi,0.1.0,0,0,,Clean-room GNU readline 8.x C ABI adapter for ruline
+2026-12-03T16:41:25.520383Z,tc_asn1_cms,0.1.0,0,0,https://github.com/TomiCheng/tc_asn1,CMS (RFC 5652) structures and streaming readers and writers on top of tc_asn1.
+2026-12-03T16:41:41.881377Z,riichi-mahjong,0.1.0,0,0,https://github.com/danxiaogu520/RiichiMahjong,"Comprehensive 4-player and 3-player (sanma) Riichi Mahjong engine, shanten/scoring algorithms, 18 rule presets, replay parsers, and Mortal AI adapter"
+2026-12-03T16:42:07.395547Z,thruput-xdr-codegen,0.19.0,0,0,https://github.com/thruputchain/xdrs,Parser and code generator for XDR specifications
+2026-12-03T16:45:46.200937Z,cortexa-aws-api-gateway,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS API-GATEWAY service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T16:46:28.006597Z,iron-host-winit,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T16:47:27.165954Z,hardshell-storage,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's file format, buffer pool, write-ahead log, transactions, and crash recovery."
+2026-12-03T16:47:50.933157Z,kovlet,0.1.0,0,0,https://github.com/kovlethq/kovletd,"Kovlet's portable sync client core: sign-in, sync, merge, outbox and files for Rust, Tauri, Swift and Kotlin apps"
+2026-12-03T16:48:21.697071Z,tauri-plugin-kovlet,0.1.0,0,0,https://github.com/kovlethq/kovletd,"Tauri 2 glue for Kovlet: the sync client as managed state, PKCE sign-in, status events, space access requests and lifecycle pause/resume"
+2026-12-03T16:54:19.718771Z,capbomb,0.1.0,0,0,https://github.com/jay-tank/capbomb,"Flags a Vec::with_capacity(n)/String::with_capacity(n)/.reserve(n) call whose capacity argument traces back (directly, or via a same-function local-variable binding) to a deserialized field or a raw…"
+2026-12-03T16:54:43.943234Z,tts-polyphone,0.1.0,0,0,https://github.com/aiti-ai/aiti-ai,"Chinese TTS polyphone disambiguation via same-pronunciation rewriting (多音字同音字替换): literal + regex rules, curated default table for text-to-speech preprocessing"
+2026-12-03T16:55:43.602605Z,cortexa-aws-apigatewaymanagementapi,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APIGATEWAYMANAGEMENTAPI service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T16:55:44.170854Z,cargo-spellotron-engine,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-spellotron-engine,Internal spell-checking engine for cargo-spellotron
+2026-12-03T16:55:56.170352Z,codeigniter-rs,0.1.0,0,0,https://github.com/imamrasyid/Rustigniter-3,CodeIgniter 3 web framework faithfully rebuilt in pure Rust with Actix Web and Askama.
+2026-12-03T16:56:38.016602Z,iron-js,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T16:57:55.338556Z,hardshell-types,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's SQL data types and values, their text forms, casts, and byte encodings."
+2026-12-03T17:00:42.523867Z,arks-kinetic,2.0.0,0,0,https://github.com/modootoday/arks,"arks v2.0 Kinetic engine: K-Store dual-plane metadata, K-Merge algebraic conflict lattice, K-Journal lock-free MVCC op-log, and deterministic resolvers"
+2026-12-03T17:00:51.373248Z,flagd-eval,0.1.0,0,0,https://github.com/mkeedlinger/flagd-eval-rs,Synchronous local evaluation of flagd feature flags
+2026-12-03T17:01:28.138926Z,lacodix-laravel-model-filter,0.1.0,0,0,https://github.com/lacodix/laravel-model-filter-rust,"Allowlisted filtering, search and sorting for Laravel for Rust model queries"
+2026-12-03T17:01:37.265778Z,exi-syntax,28.0.0,0,0,https://github.com/selcuko/exi-gateway,Lossless syntax of venue text: exact decimal tokens and JSON documents.
+2026-12-03T17:01:39.119459Z,arks-revset,2.0.0,0,0,https://github.com/modootoday/arks,"Clean-room Kinetic Revset and Fileset parser, optimizer, and evaluator for arks v2.0"
+2026-12-03T17:01:46.093151Z,arks-vfs,2.0.0,0,0,https://github.com/modootoday/arks,"Clean-room pure-Rust VFS projection, OS CoW reflink helper, and FS-watcher for arks v2.0"
+2026-12-03T17:02:01.255836Z,exi-contract,28.0.0,0,0,https://github.com/selcuko/exi-gateway,Canonical versioned Protobuf contract and generated Rust surface for EXI.
+2026-12-03T17:05:49.899721Z,cortexa-aws-apigatewayv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APIGATEWAYV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T17:06:49.04093Z,iron-layout,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T17:08:22.994093Z,hardshell-wire,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"Messages of PostgreSQL's frontend/backend protocol 3.0, decoded and encoded without I/O."
+2026-12-03T17:10:13.165554Z,cargo-spellotron-lib,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-spellotron-lib,Internal library for cargo-spellotron
+2026-12-03T17:12:59.343651Z,riemann-encabulator-2,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Checked finite mathematical operations and exact-data certificates
+2026-12-03T17:13:02.318393Z,riemann-encabulator-2-integer-lattice,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Independent bounded exact integer Smith certificate checks
+2026-12-03T17:13:06.357048Z,riemann-encabulator-2-arbitrary-precision,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Opt-in checked arbitrary-precision arithmetic for Riemann Encabulator
+2026-12-03T17:13:14.075312Z,riemann-encabulator-2-proof-verifier,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Offline verifier for portable Encabulator proof certificates
+2026-12-03T17:13:18.76694Z,riemann-encabulator-2-exact-complex,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Bounded Gaussian rational matrices and exact finite certificates
+2026-12-03T17:15:48.94228Z,cortexa-aws-apiportal,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APIPORTAL service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T17:16:58.840695Z,iron-mcp,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T17:17:50.729951Z,cargo-spellotron,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-spellotron,"A fast spell checker for source code, with automatic fixes and a language server"
+2026-12-03T17:18:51.042266Z,hardshelldb,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's server, which PostgreSQL clients reach over PostgreSQL's wire protocol."
+2026-12-03T17:19:02.140164Z,riemann-encabulator-2-finite-combinatorics,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Checked threshold determinants and bounded finite sphere counts
