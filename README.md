@@ -8,41 +8,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:20 UTC
+## Latest list — 2026-12-03 04:22 UTC
 
-New crates published between 2026-12-03 02:20 UTC and 2026-12-03 03:20 UTC.
+New crates published between 2026-12-03 03:20 UTC and 2026-12-03 04:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-03T03-20-17-639305Z.csv)
+[Full CSV](data/new-crates-2026-12-03T04-22-09-880872Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-03 02:22:19 | [baozi-bevy](https://crates.io/crates/baozi-bevy) | 0.1.0 | 0 | Load Baozi 3D assets into Bevy scenes |
-| 2026-12-03 02:25:20 | [dameng-cli](https://crates.io/crates/dameng-cli) | 0.2.2 | 0 | 达梦数据库 Rust 插件管理器 |
-| 2026-12-03 02:28:02 | [rmrtd-cbor](https://crates.io/crates/rmrtd-cbor) | 0.1.0 | 0 | Deterministic CBOR and DAG-CBOR adapters for passport claims and artifacts. |
-| 2026-12-03 02:28:15 | [rmrtd-proto](https://crates.io/crates/rmrtd-proto) | 0.1.0 | 0 | Versioned Protobuf contracts and generated messages for passport verification. |
-| 2026-12-03 02:28:21 | [rmrtd-types](https://crates.io/crates/rmrtd-types) | 0.1.0 | 0 | Protected passport domain values and deterministic typed validation errors. |
-| 2026-12-03 02:28:31 | [rmrtd-crypto](https://crates.io/crates/rmrtd-crypto) | 0.1.0 | 0 | Cryptographic provider adapters for ICAO passport verification. |
-| 2026-12-03 02:28:37 | [rmrtd-core](https://crates.io/crates/rmrtd-core) | 0.1.0 | 0 | ICAO passport parsing, authentication protocols, and validation policy. |
-| 2026-12-03 02:32:49 | [rmrtd-proto-codec](https://crates.io/crates/rmrtd-proto-codec) | 0.1.0 | 0 | Validated Protobuf conversion and issuance verification for passport evidence. |
-| 2026-12-03 02:39:51 | [dcmnorm-jpegls](https://crates.io/crates/dcmnorm-jpegls) | 0.22.4 | 0 | Pure-Rust ITU-T T.87 JPEG-LS codec for dcmnorm, derived from pure_jpegls 2.1.0… |
-| 2026-12-03 02:44:31 | [fit-encoder](https://crates.io/crates/fit-encoder) | 0.1.0 | 0 | Write FIT activity files (the Flexible and Interoperable Data Transfer format)… |
-| 2026-12-03 02:45:02 | [weirdnet-songnotes](https://crates.io/crates/weirdnet-songnotes) | 0.1.2 | 0 | SongNotes collaboration: the roles, permissions, links and consent requests for… |
-| 2026-12-03 02:45:42 | [kitchen-math](https://crates.io/crates/kitchen-math) | 0.0.1 | 0 | The neuro-kitchen general math in CubeCL: statistics, linear algebra, clusterin… |
-| 2026-12-03 02:46:15 | [sagys](https://crates.io/crates/sagys) | 0.1.0 | 0 | Yet Another SSG |
-| 2026-12-03 02:52:56 | [procward](https://crates.io/crates/procward) | 0.4.0 | 0 | Process-tree ownership and job control for CLI programs |
-| 2026-12-03 02:59:48 | [comcom-common-semver](https://crates.io/crates/comcom-common-semver) | 0.1.0 | 0 | Parses major.minor.patch tool versions for comcom. |
-| 2026-12-03 02:59:48 | [comcom-output](https://crates.io/crates/comcom-output) | 0.1.0 | 0 | Diagnostic and file output helpers for comcom. |
-| 2026-12-03 02:59:49 | [comcom-db](https://crates.io/crates/comcom-db) | 0.1.0 | 0 | Compile-commands database model and serialization for comcom. |
-| 2026-12-03 02:59:51 | [comcom-build-system](https://crates.io/crates/comcom-build-system) | 0.1.0 | 0 | Build-system drivers that record compile commands for comcom. |
-| 2026-12-03 02:59:53 | [comcom-cli](https://crates.io/crates/comcom-cli) | 0.1.0 | 0 | Generates compile_commands.json databases for C and C++ projects across build s… |
-| 2026-12-03 03:02:19 | [natter-cli](https://crates.io/crates/natter-cli) | 0.1.1 | 0 | Microsoft Teams and Outlook (mail, calendar, contacts, tasks) from the command… |
-| 2026-12-03 03:04:44 | [dprint-plugin-ini](https://crates.io/crates/dprint-plugin-ini) | 0.1.0 | 0 | INI formatter for dprint. |
-| 2026-12-03 03:09:22 | [stardust-xr-asteroids-derive](https://crates.io/crates/stardust-xr-asteroids-derive) | 0.53.0-rc.2 | 0 | Derive macros for stardust-xr-asteroids |
-| 2026-12-03 03:10:37 | [coip-format](https://crates.io/crates/coip-format) | 0.1.0 | 0 | Core binary format definitions, schema, varint, CRC32C, and wire codecs for COI… |
-| 2026-12-03 03:10:40 | [coip-builder](https://crates.io/crates/coip-builder) | 0.1.0 | 0 | Generic columnar .coi builder and 100% lossless MaxMind .mmdb importer |
-| 2026-12-03 03:10:42 | [coip-reader](https://crates.io/crates/coip-reader) | 0.1.0 | 0 | High-performance read-only reader for COI (.coi) columnar IP databases with pro… |
-| 2026-12-03 03:10:44 | [coip-cli](https://crates.io/crates/coip-cli) | 0.1.0 | 0 | CLI for converting, importing, exporting, diffing, inspecting, querying, verify… |
-| 2026-12-03 03:17:58 | [routeopt](https://crates.io/crates/routeopt) | 0.1.0 | 0 | Cross-platform CDN route optimizer with a mouse-driven TUI and dynamic OS firew… |
+| 2026-12-03 03:21:08 | [shadekit](https://crates.io/crates/shadekit) | 0.1.0 | 0 | Composable GPU shader animations (WGSL) with vec4-aligned uniform packing for w… |
+| 2026-12-03 03:22:48 | [weirdnet-audio-stream](https://crates.io/crates/weirdnet-audio-stream) | 0.1.0 | 0 | General-purpose audio streaming for Weirdnet: publish and subscribe to live or… |
+| 2026-12-03 03:28:13 | [weirdnet-audio-route](https://crates.io/crates/weirdnet-audio-route) | 0.1.0 | 0 | Audio routing model for Weirdnet: ports with stable ids, a graph of output-to-i… |
+| 2026-12-03 03:33:31 | [sutradb-core](https://crates.io/crates/sutradb-core) | 5.6.0 | 0 | Embedded Rust + Python hybrid vector database (HNSW, BM25, WAND sparse, ColBERT… |
+| 2026-12-03 03:34:06 | [crumble-appleid](https://crates.io/crates/crumble-appleid) | 0.9.0 | 0 | Apple ID authentication and provisioning helpers used internally by crumble |
+| 2026-12-03 03:35:59 | [crumble-dmg](https://crates.io/crates/crumble-dmg) | 0.9.0 | 0 | Read and edit DMG disk images. |
+| 2026-12-03 03:36:16 | [crumble-icon](https://crates.io/crates/crumble-icon) | 0.9.0 | 0 | Composite macOS-style squircle app icons from foreground artwork |
+| 2026-12-03 03:36:25 | [weirdnet-audio-record](https://crates.io/crates/weirdnet-audio-record) | 0.1.0 | 0 | Recording for Weirdnet audio: stems, device outputs and a mix from streams, lat… |
+| 2026-12-03 03:37:04 | [crumble-cli](https://crates.io/crates/crumble-cli) | 0.9.0 | 0 | Build and ship macOS/iOS apps without touching Xcode |
+| 2026-12-03 03:38:21 | [tailwind-variants-macros](https://crates.io/crates/tailwind-variants-macros) | 0.1.0 | 0 | Recipe declaration macro for tailwind-variants |
+| 2026-12-03 03:38:23 | [tailwind-variants](https://crates.io/crates/tailwind-variants) | 0.1.0 | 0 | An independent Rust port of Tailwind Variants for native and WebAssembly apps |
+| 2026-12-03 03:43:40 | [obf-agent-runtime](https://crates.io/crates/obf-agent-runtime) | 0.0.0-placeholder | 0 | Placeholder for the OpenBitFun Agent Runtime SDK. |
+| 2026-12-03 03:54:17 | [oxc_transform_react_napi](https://crates.io/crates/oxc_transform_react_napi) | 0.143.0 | 0 | A collection of JavaScript tools written in Rust. |
+| 2026-12-03 03:54:19 | [flashgrep](https://crates.io/crates/flashgrep) | 0.0.0-placeholder | 0 | Placeholder for FlashGrep, the indexed code search engine for OpenBitFun. |
+| 2026-12-03 03:59:35 | [fxrank-lang-shell](https://crates.io/crates/fxrank-lang-shell) | 0.5.0 | 0 | Shell (Bash/POSIX) frontend for fxrank |
+| 2026-12-03 04:09:59 | [prosecop](https://crates.io/crates/prosecop) | 0.1.0 | 0 | Checks identifiers and doc comments against a repository's house style |
+| 2026-12-03 04:10:55 | [sshhelm](https://crates.io/crates/sshhelm) | 0.1.0 | 0 | Keyboard-driven terminal UI to browse, edit and connect to the hosts in your ~/… |
+| 2026-12-03 04:16:13 | [awsctl](https://crates.io/crates/awsctl) | 1.5.1 | 0 | CLI for AWS SSO, EC2, RDS, SSM and EKS operations |
+| 2026-12-03 04:17:46 | [cadenzia](https://crates.io/crates/cadenzia) | 0.1.0 | 0 | Fast, local, zero-GPL Rust text-to-speech library. |
+| 2026-12-03 04:18:27 | [igvlink](https://crates.io/crates/igvlink) | 0.1.0 | 0 | Magically open igv:// links in IGV, starting IGV when it is not running. |
+| 2026-12-03 04:19:47 | [mliruno](https://crates.io/crates/mliruno) | 0.0.1 | 0 | MLIR in Rust: text and bytecode formats, passes, LLVM lowering and code generat… |
 
 ## Data source
 

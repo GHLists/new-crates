@@ -1,0 +1,22 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T03:21:08.421703Z,shadekit,0.1.0,0,0,https://github.com/Ikziriv/shadekit,"Composable GPU shader animations (WGSL) with vec4-aligned uniform packing for wgpu, iced, egui, bevy, and WASM"
+2026-12-03T03:22:48.475935Z,weirdnet-audio-stream,0.1.0,0,0,https://github.com/WeirdBrains/weirdnet-audio-stream,"General-purpose audio streaming for Weirdnet: publish and subscribe to live or recorded streams of codec-agnostic frames, many listeners with their own bounded queues, seeking, arrival statistics and…"
+2026-12-03T03:28:13.77621Z,weirdnet-audio-route,0.1.0,0,0,https://github.com/WeirdBrains/weirdnet-audio-route,"Audio routing model for Weirdnet: ports with stable ids, a graph of output-to-input connections, validation (cycles, formats), permission hooks, latency along paths and records for saving and syncing."
+2026-12-03T03:33:31.036165Z,sutradb-core,5.6.0,0,0,https://github.com/Sam-CodesAI/SutraDB,"Embedded Rust + Python hybrid vector database (HNSW, BM25, WAND sparse, ColBERT) with AVX2/NEON SIMD, 32x BQ quantization, and sub-ms Roaring filtering."
+2026-12-03T03:34:06.697733Z,crumble-appleid,0.9.0,0,0,https://github.com/octavore/crumble,Apple ID authentication and provisioning helpers used internally by crumble
+2026-12-03T03:35:59.705254Z,crumble-dmg,0.9.0,0,0,https://github.com/octavore/crumble,Read and edit DMG disk images.
+2026-12-03T03:36:16.682479Z,crumble-icon,0.9.0,0,0,https://github.com/octavore/crumble,Composite macOS-style squircle app icons from foreground artwork
+2026-12-03T03:36:25.244922Z,weirdnet-audio-record,0.1.0,0,0,https://github.com/WeirdBrains/weirdnet-audio-record,"Recording for Weirdnet audio: stems, device outputs and a mix from streams, latency records, take manifests with per-source offsets, gap handling, alignment and re-alignment on export."
+2026-12-03T03:37:04.822211Z,crumble-cli,0.9.0,0,0,https://github.com/octavore/crumble,Build and ship macOS/iOS apps without touching Xcode
+2026-12-03T03:38:21.269925Z,tailwind-variants-macros,0.1.0,0,0,https://github.com/nickwelsh/tailwind-variants-rs,Recipe declaration macro for tailwind-variants
+2026-12-03T03:38:23.162342Z,tailwind-variants,0.1.0,0,0,https://github.com/nickwelsh/tailwind-variants-rs,An independent Rust port of Tailwind Variants for native and WebAssembly apps
+2026-12-03T03:43:40.736466Z,obf-agent-runtime,0.0.0-placeholder,0,0,https://github.com/openBitFun/OpenBitFun,Placeholder for the OpenBitFun Agent Runtime SDK.
+2026-12-03T03:54:17.101141Z,oxc_transform_react_napi,0.143.0,0,0,https://github.com/oxc-project/oxc,A collection of JavaScript tools written in Rust.
+2026-12-03T03:54:19.755931Z,flashgrep,0.0.0-placeholder,0,0,https://github.com/openBitFun/FlashGrep,"Placeholder for FlashGrep, the indexed code search engine for OpenBitFun."
+2026-12-03T03:59:35.492956Z,fxrank-lang-shell,0.5.0,0,0,https://github.com/caasi/fxrank,Shell (Bash/POSIX) frontend for fxrank
+2026-12-03T04:09:59.898517Z,prosecop,0.1.0,0,0,https://github.com/alfredjeanlab/prosecop,Checks identifiers and doc comments against a repository's house style
+2026-12-03T04:10:55.218264Z,sshhelm,0.1.0,0,0,https://github.com/HaNgocHieu0301/sshhelm,"Keyboard-driven terminal UI to browse, edit and connect to the hosts in your ~/.ssh/config"
+2026-12-03T04:16:13.610202Z,awsctl,1.5.1,0,0,https://github.com/Souldiv/awsctl,"CLI for AWS SSO, EC2, RDS, SSM and EKS operations"
+2026-12-03T04:17:46.47183Z,cadenzia,0.1.0,0,0,https://github.com/JazzplayerL9/cadenzia,"Fast, local, zero-GPL Rust text-to-speech library."
+2026-12-03T04:18:27.84597Z,igvlink,0.1.0,0,0,https://github.com/clintval/igvlink,"Magically open igv:// links in IGV, starting IGV when it is not running."
+2026-12-03T04:19:47.569351Z,mliruno,0.0.1,0,0,https://github.com/Jabberwocky238/mliruno,"MLIR in Rust: text and bytecode formats, passes, LLVM lowering and code generation"
