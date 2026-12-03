@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T21:22:23.862043Z,fornthulani-plugin-policy,0.1.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,Laravel-style authorization (Gates and Policies) for the fornthulani micro HTTP framework. Deny by default.
+2026-12-03T21:24:48.253288Z,river-bpfdoc,0.1.0,0,0,,Port of the Linux kernel's scripts/bpf_doc.py (--header for helpers): generates libbpf's bpf_helper_defs.h with no Python interpreter
+2026-12-03T21:25:47.42183Z,mcut,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Zero-copy, low-memory multilingual word segmenter using pointwise linear classification and minimal FST"
+2026-12-03T21:26:12.927615Z,longshore_tcp,0.3.0,0,0,https://github.com/carverauto/longshore,"TCP connections over longshore I/O: framing, frames lent in place, caller-owned time"
+2026-12-03T21:26:14.196109Z,longshore_file,0.3.0,0,0,https://github.com/carverauto/longshore,"File I/O over longshore I/O: one API on io_uring, kqueue/epoll and the simulator"
+2026-12-03T21:26:26.815103Z,md3-fonts,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T21:26:55.05293Z,semguard-lang-asm,0.2.0,0,0,https://github.com/leostera/semguard,semguard's Assembly frontend: each file summarized with tree-sitter.
+2026-12-03T21:26:59.159706Z,semguard-lang-bash,0.2.0,0,0,https://github.com/leostera/semguard,"semguard's Bash frontend: each script summarized with tree-sitter-bash, names resolved through source calls."
+2026-12-03T21:27:03.071394Z,semguard-lang-c,0.2.0,0,0,https://github.com/leostera/semguard,semguard's C frontend: each file summarized with tree-sitter-c.
+2026-12-03T21:27:07.089053Z,semguard-lang-carbon,0.2.0,0,0,https://github.com/leostera/semguard,semguard's Carbon frontend: parses Carbon (.carbon) files into graph and AST facts.
+2026-12-03T21:27:10.708204Z,semguard-lang-clojure,0.2.0,0,0,https://github.com/leostera/semguard,semguard's Clojure frontend: each file summarized with tree-sitter.
+2026-12-03T21:34:12.179037Z,zmark-core,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"The zMark CommonMark parser: block structure, inline content, options, limits, and the extension API"
+2026-12-03T21:34:13.126203Z,zmark-spec-harness,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,CommonMark spec example harness: parses and runs test suites in the spec example format
+2026-12-03T21:34:13.898696Z,zmark-ext,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"Built-in zMark extensions: GitHub Flavored Markdown, footnotes, front matter, heading identifiers, definition lists"
+2026-12-03T21:34:14.721536Z,zmark-ext-loader,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"Loads zMark extensions in the standard format, including the WebAssembly sandbox"
+2026-12-03T21:34:15.074646Z,zmark-highlight,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,Syntax highlighting for zMark fenced code blocks: syntect scopes mapped to CSS class tokens
+2026-12-03T21:34:46.069499Z,taalvek-core,0.0.1,0,0,https://github.com/taalvek/taalvek,"Taalvek (TLVK) core: denomination constants, unit conversion and the varint codec of the wire format. No dependencies, no_std. The reference node is not released yet."
+2026-12-03T21:34:51.824804Z,taalvek,0.0.1,0,0,https://github.com/taalvek/taalvek,"Taalvek (TLVK): denomination constants, unit conversion and amount formatting. The reference node and SDK are not released yet."
+2026-12-03T21:36:36.370116Z,md3-icons,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T21:41:23.265694Z,rosy-macros,1.19.0,0,0,https://github.com/rosy-team/rosy,Embed Rosy programs in Rust: rosy! and include_rosy! transpile at compile time and return the program's output
+2026-12-03T21:41:28.007044Z,gardawg-core,0.5.0,0,0,https://github.com/Oceans-Niagara/gardawg,Core static AST & physical-layer RF/serial analysis engine for Gardawg.
+2026-12-03T21:41:31.128314Z,rosy-embed,1.19.0,0,0,https://github.com/rosy-team/rosy,"Run Rosy (COSY INFINITY) programs inside Rust: rosy! and include_rosy! with the runtime they need, in one dependency"
+2026-12-03T21:41:45.482162Z,erased_hashmap,0.1.0,0,0,https://github.com/larsraph/erased_hashmap,"A runtime-erased hash map with inline, dynamically sized values."
+2026-12-03T21:44:24.585283Z,zmark-incremental,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"Incremental reparsing for editor use: update a parsed document for an edited source, reusing the unchanged blocks"
+2026-12-03T21:44:51.887187Z,mallops-core,0.1.0,0,0,https://github.com/bighands2304/mallops,"Core traits, artifacts and runtime of the mallops MLOps framework"
+2026-12-03T21:44:53.930107Z,mallops-std,0.1.0,0,0,https://github.com/bighands2304/mallops,Standard blocks of the mallops MLOps framework (one feature flag per block)
+2026-12-03T21:44:55.65449Z,mallops-cli,0.1.0,0,0,https://github.com/bighands2304/mallops,The `mallops` command-line interface
+2026-12-03T21:45:10.017481Z,laravel-restify-macros,0.1.0,0,0,https://github.com/BinarCode/laravel-restify-rust,"The derive macro of laravel-restify, #[derive(Schema)]. Use it through laravel-restify."
+2026-12-03T21:45:49.408315Z,melee-replay,0.1.0,0,0,https://github.com/texturesgg/melee-replay,"Clean, lean, zero-Apache-Arrow Super Smash Bros. Melee replay library (.slp reader, streaming writer, deterministic differ, console match codec, Gecko walker)"
+2026-12-03T21:46:06.498174Z,laravel-restify,0.1.0,0,0,https://github.com/BinarCode/laravel-restify-rust,JSON:API endpoints and MCP tools from your Laravel for Rust models.
+2026-12-03T21:46:46.068927Z,md3-icons-outlined,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T21:47:50.228556Z,shaul-ed2k,3.0.0,0,0,https://github.com/hushink/shaul,ED2K link parsing and download-only backend for shaul
+2026-12-03T21:53:15.405476Z,semguard-langs,0.3.0,0,0,https://github.com/leostera/semguard,Tree-sitter grammar and lightweight language frontends for semguard
+2026-12-03T21:54:27.1327Z,zmark-ffi,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"Stable C-compatible API for the zMark Markdown engine, the base for native bindings"
+2026-12-03T21:54:29.150301Z,rgconf,0.2.0,0,0,https://github.com/OmniPotentRPC/rgconf,Layered Cap'n Proto parameter resolution and RFC 9162 provenance for the OmniPotentRPC stack.
+2026-12-03T21:55:13.86441Z,rgconf-cli,0.2.0,0,0,https://github.com/OmniPotentRPC/rgconf,Command line resolver for rgconf.
+2026-12-03T21:55:56.047101Z,rgconf-c-abi,0.2.0,0,0,https://github.com/OmniPotentRPC/rgconf,C ABI for the rgconf parameter resolver.
+2026-12-03T21:56:57.18803Z,md3-icons-rounded,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T21:58:37.833489Z,melee-handoff,0.2.0,0,0,https://github.com/texturesgg/melee-handoff,"Clean-room MEP-3 Session & Scenario Handoff: local-only, token-authenticated, capability-gated NDJSON control protocol"
+2026-12-03T22:00:51.198358Z,oliviadb,0.1.0,0,0,https://github.com/OliviaDB/oliviadb-rust,"Client of OliviaDB's network API: agent memory, agent state, native aggregates, change streams, with failover across the nodes of a high-availability pair; and the runtime of generated typed clients"
+2026-12-03T22:00:57.309828Z,oliviadb-dli,0.1.0,0,0,https://github.com/OliviaDB/oliviadb-rust,"DL/I calls from Rust: binds OliviaDB's DL/I library (liboliviadb_dli, loaded at run time) to schedule programs on DBD/PSB definitions and make GU, GN, ISRT, REPL, DLET and the other calls"
+2026-12-03T22:02:40.860884Z,j2k-jpegls,0.15.0,0,0,https://github.com/frames-sg/j2k,"Pure-Rust JPEG-LS (ITU-T T.87) inspect, decode, and lossless and near-lossless encode for j2k"
+2026-12-03T22:04:28.111672Z,zmark-mdast,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"mdast (unist) export for the zMark document tree, with positions mapped from source spans"
+2026-12-03T22:05:52.596453Z,terset,0.9.0,0,0,https://github.com/stackdeckhq/terset,"A compact text format for JSON records in LLM prompts. Same data, fewer input tokens."
+2026-12-03T22:06:09.602494Z,parole-core,0.0.1,0,0,https://github.com/samshapley/parole,Core library for parole — local secret broker and capability firewall for AI agents.
+2026-12-03T22:06:12.792289Z,parole,0.0.1,0,0,https://github.com/samshapley/parole,"Local secret broker, same-site misuse firewall, and Touch ID gate for AI agents."
+2026-12-03T22:07:07.90801Z,md3-icons-sharp,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T22:07:18.785519Z,rustblade-macros,0.3.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,#[derive(Template)] for RustBlade: compiles .blade.rs templates to Rust (use it through the `rustblade` crate)
+2026-12-03T22:09:10.767134Z,aster_forge_redis,0.1.0-alpha.1,0,0,https://github.com/AsterCommunity/AsterForge,Redis client construction and the one Redis TLS backend choice for Aster services
+2026-12-03T22:11:40.024823Z,faqieh,0.0.2,0,0,https://github.com/ieasybooks/faqieh-sdks,Client for the Faqieh public API
+2026-12-03T22:14:25.812272Z,zmark-json,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"The zMark JSON tree format: the parsed document tree as versioned, schema-described JSON"
+2026-12-03T22:15:32.401547Z,framehop-in-process,0.1.0,0,0,https://github.com/mstange/framehop-in-process,"Unwinds the stacks of the current process's threads, for sampling profilers. Uses framehop."
+2026-12-03T22:17:18.104996Z,iron-engine-winit,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
