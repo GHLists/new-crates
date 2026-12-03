@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T14:20:05.342008Z,crux-gen,0.1.0,0,0,https://github.com/DDre4m3r/crux-gen,CLI tools for managing Crux projects
+2026-12-03T14:20:56.424601Z,blit-cpu,0.1.0,0,0,https://github.com/nicoburniske/blit,cpu renderer for blit
+2026-12-03T14:21:50.475738Z,cargo-tooci,0.1.1,0,0,https://git.inqode.solutions/inqode/tools/cargo-oci.git,Build and publish Rust binaries as OCI images
+2026-12-03T14:22:55.857244Z,eclipse-core,0.13.1,0,0,https://github.com/mmhorda/eclipse,"Core library for eclipse: providers, tools, sessions, config, runtime"
+2026-12-03T14:23:23.375312Z,admin-core,0.1.0,0,0,https://gitee.com/dcat_admin/rust,"Dcat Admin core package for laravel-rust: RBAC tables, session auth, grid schemas, and the embedded admin UI."
+2026-12-03T14:24:01.332528Z,dcat-rust,0.1.0,0,0,https://gitee.com/dcat_admin/rust,Dcat Admin for Laravel Rust: facade crate. Hosts depend only on this one.
+2026-12-03T14:24:15.473877Z,tilefab-quickstart,0.1.1,0,0,https://github.com/tilefab/tilefab,"The smallest tilefab program: a progress bar at the bottom of the terminal, log lines above it"
+2026-12-03T14:26:14.888473Z,blit-wgpu,0.1.0,0,0,https://github.com/nicoburniske/blit,wgpu renderer for blit
+2026-12-03T14:26:47.061281Z,cortexa-aws-abuse-signal,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ABUSE-SIGNAL service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T14:27:30.485868Z,kanesumi-a11y,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 无障碍平台桥：元素树快照 → AccessKit 树（AT-SPI / UIA 的共同输入）
+2026-12-03T14:29:33.647235Z,pastelito,0.0.0,0,0,,Reserved for Pastelito: Laravel Rust conventions on Cloudflare Workers. In development.
+2026-12-03T14:29:36.635126Z,cargo-pastelito,0.0.0,0,0,,Reserved for Pastelito: Laravel Rust conventions on Cloudflare Workers. In development.
+2026-12-03T14:31:33.885614Z,bnuuy,0.1.0,0,0,https://github.com/lur1an/bnuuy,Compilation of mini-frameworks & utilities for data-streaming applications
+2026-12-03T14:32:07.157808Z,agntcy-polis-did,0.1.0,0,0,https://github.com/agntcy/polis,did:key identities and the JWKS derived from them.
+2026-12-03T14:32:44.763117Z,agntcy-polis-telemetry,0.2.0,0,0,https://github.com/agntcy/polis,OpenTelemetry initialization and tracing sinks for polis runtimes and tools.
+2026-12-03T14:33:10.133185Z,agntcy-polis-secrets,0.5.0,0,0,https://github.com/agntcy/polis,Keychain-backed secret storage and access verification for polis.
+2026-12-03T14:34:10.902935Z,agntcy-polis-identity,0.5.0,0,0,https://github.com/agntcy/polis,Ed25519 did:key agent identity primitives for polis.
+2026-12-03T14:34:23.26939Z,promptui-media,0.2.0,0,0,https://github.com/sshine/promptui,Image and frame widgets for promptui
+2026-12-03T14:34:24.952245Z,promptui-qrcode,0.2.0,0,0,https://github.com/sshine/promptui,QR code widget for promptui
+2026-12-03T14:34:31.188569Z,agntcy-polis-credential,0.1.0,0,0,https://github.com/agntcy/polis,Verifiable credential vault and SD-JWT handling for polis.
+2026-12-03T14:35:51.290514Z,cortexa-aws-accessanalyzer,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ACCESSANALYZER service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T14:36:18.892312Z,blit-tui,0.1.0,0,0,https://github.com/nicoburniske/blit,terminal backend for blit
+2026-12-03T14:36:41.130546Z,kanesumi-appmenu,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 全局应用菜单：com.canonical.dbusmenu 服务 + org_kde_kwin_appmenu 绑定 + Registrar 兜底
+2026-12-03T14:38:05.062267Z,kanesumi-platform,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 平台服务层：设置来源 / portal / 图标 / 通知 / 应用生命周期的统一请求-事件层（与窗口无关，参 docs/third_party/ARCHITECTURE.md §1/§4/§5）
+2026-12-03T14:39:29.393264Z,kanesumi-controls,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 标准控件库：MetroSurface / Button / List …
+2026-12-03T14:39:34.850862Z,larder-sources,0.5.2,0,0,https://github.com/hushink/larder,Built-in Source implementations for larder
+2026-12-03T14:40:22.40053Z,serenade-mcp,1.0.0,0,0,https://github.com/Interchouette-ITC/Serenade,"HTTP-agnostic MCP and WebMCP helpers for Serenade apps (schemas, annotations, head tags)"
+2026-12-03T14:42:14.445225Z,circlet,0.2.1,0,0,https://github.com/wandlet/circlet,"Run an agent's reflexes: microsecond wasm sandboxes — secrets stay outside, every run leaves a receipt and replays."
+2026-12-03T14:44:12.65448Z,agntcy-polis-cli,0.1.0,0,0,https://github.com/agntcy/polis,"polisctl: identity, trust and credential operations for POLIS."
+2026-12-03T14:45:28.01821Z,model-mcp,0.11.0,0,0,https://github.com/badetitou/Model,MCP server keeping a Model in memory for coding agents
+2026-12-03T14:45:47.479096Z,cortexa-aws-account,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ACCOUNT service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T14:48:26.241953Z,isni,0.1.0,0,0,https://github.com/deutsche-nationalbibliothek/isni-rs,A library to work with ISNIs and ORCIDs
+2026-12-03T14:48:28.25818Z,kanesumi-harness,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 应用壳：ETHER_ROLE 解析 / App trait / Scene 场景 + Linux Wayland+wgpu 外壳
+2026-12-03T14:48:59.710373Z,riemann-encabulator,1.0.0-rc.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator,Checked finite mathematical operations and exact-data certificates
+2026-12-03T14:53:34.495061Z,blit-desktop,0.1.0,0,0,https://github.com/nicoburniske/blit,desktop backend for blit on linux and macos
+2026-12-03T14:55:47.226994Z,cortexa-aws-account-access,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ACCOUNT-ACCESS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T14:56:58.110546Z,ras-commander-fast-mesh,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-mesh,Research-stage standalone Rust meshing for HEC-RAS 7.x
+2026-12-03T14:57:08.907333Z,blit-gui-widget,0.1.0,0,0,https://github.com/nicoburniske/blit,gui widgets for blit
+2026-12-03T14:57:23.821647Z,spock_gpu,0.11.0,0,0,https://github.com/leostera/spock,Bit-packed and GPU-accelerated exact-state model checking for spock (RFD0010)
+2026-12-03T14:57:44.853957Z,taceo-mpc-net,0.5.0,0,0,https://github.com/TaceoLabs/co-snarks,Networking layer for the MPC protocols in co-snarks
+2026-12-03T14:58:03.933318Z,taceo-mpc-core,0.10.0,0,0,https://github.com/TaceoLabs/co-snarks,MPC protocols used in co-snarks
+2026-12-03T14:58:13.965682Z,lyxvo-router,0.1.0,0,0,https://github.com/lyxvoai/Lyxvo-framework-php-rust,Route matcher (radix trie) shared by the Lyxvo PHP extension and server
+2026-12-03T15:05:49.576625Z,cortexa-aws-account-access-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ACCOUNT-ACCESS-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T15:06:52.978932Z,zenzstd,0.1.0,0,0,https://github.com/imazen/zenzstd,"Pure Rust Zstandard (zstd) compression and decompression — forbid(unsafe_code), no_std+alloc"
+2026-12-03T15:07:43.871208Z,reanki,0.1.0,0,0,https://github.com/Heliozoa/reanki,Create Anki decks programmatically.
+2026-12-03T15:09:35.223956Z,rocket-runtime-sys,0.1.0,0,0,https://github.com/boydjohnson/iree-rocket,Raw FFI bindings to libiree_rocket_runtime.so: rocket/runtime.h and IREE's runtime C API
+2026-12-03T15:09:37.187503Z,rocket-runtime,0.1.0,0,0,https://github.com/boydjohnson/iree-rocket,Run rocket-compiler modules on the RK3588 NPU from Rust: a safe wrapper over libiree_rocket_runtime.so
+2026-12-03T15:11:38.446452Z,kla,0.1.0,0,0,https://github.com/kixel-ai/rust2,An exhaustive model checker for pure Rust state machines
+2026-12-03T15:13:30.210275Z,fastsecrets,0.4.1,0,0,https://github.com/abe238/fastsecrets,Encrypted secrets for people and AI agents: an age-encrypted git store with a millisecond read path and Secure Enclave keys
+2026-12-03T15:15:41.383236Z,cortexa-aws-acm-pca,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ACM-PCA service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T15:16:17.714098Z,huntsman-rs,0.1.0,0,0,https://github.com/TulipFarm/huntsman,Rust HTTP client SDK for Huntsman
+2026-12-03T15:16:27.572468Z,hotset-model,0.1.0,0,0,https://github.com/AbdHajjar/hotset,Reads GGUF models and describes their Mixture-of-Experts layout.
+2026-12-03T15:16:32.312665Z,hotset-trace,0.1.0,0,0,https://github.com/AbdHajjar/hotset,"Stores, validates, imports and exports expert routing traces."
+2026-12-03T15:16:35.604354Z,hotset-capture,0.1.0,0,0,https://github.com/AbdHajjar/hotset,Records routing traces from llama.cpp.
+2026-12-03T15:16:41.534374Z,hotset-hw,0.1.0,0,0,https://github.com/AbdHajjar/hotset,Describes and measures memory tiers and the links between them.
+2026-12-03T15:16:43.485474Z,hotset-pack,0.1.0,0,0,https://github.com/AbdHajjar/hotset,Writes and verifies expert packs: one contiguous block per expert.
