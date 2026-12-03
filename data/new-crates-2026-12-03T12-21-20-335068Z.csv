@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T11:19:06.209095Z,ipmapper-rs,2.0.0,0,0,https://github.com/anxkhn/ipmapper-rs,Fast offline IP-to-country lookup in Rust using RIR data with bundled air-gapped snapshot and internal HTTP service
+2026-12-03T11:21:00.939935Z,benchmark-for-laravel-rust,0.1.0,0,0,https://github.com/swissrust/benchmark-for-laravel-rust,"Benchmarks and load tests for Laravel for Rust applications: measure routes and code, compare against a saved baseline, and let AI agents optimize with numbers."
+2026-12-03T11:23:39.262174Z,jber,1.0.0,0,0,https://github.com/kurveno/jber,"Turn Altium, KiCad and EasyEDA Gerber archives into fab-ready manufacturing sets"
+2026-12-03T11:24:05.323263Z,kannadi-flow,0.2.0,0,0,https://github.com/openkannada/kannadi,"Read the text and each run's font from Word 97 to 2003 .doc and RTF files, and sort the runs into legacy Kannada font text and other text"
+2026-12-03T11:25:43.152714Z,cortexa-aws-sts,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS STS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T11:28:05.598252Z,jflib-pdf,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"PDF writer (vector pages, font subsets, links, outlines, forms, encryption) and reader (encryption, text, outlines, forms, attachments, drawing pages)"
+2026-12-03T11:29:12.140026Z,proofmode-sign,0.14.0,0,0,https://gitlab.com/guardianproject/proofmode/proofmode-rust,"Signing and attestation for ProofMode: key attestation, App Attest, Play Integrity, ES256 and certificates"
+2026-12-03T11:29:26.01782Z,rcode-cli,0.1.0,0,0,,"Run coding agents (Claude Code, Codex, Gemini CLI, ...) on remote hosts and drive them from a terminal or browser: rcode CLI + TUI with embedded agent/backend"
+2026-12-03T11:30:36.739274Z,cargo-rustpress,0.1.0,0,0,https://github.com/goagain/rustpress,"Create, build and package plugins and themes for the RustPress CMS"
+2026-12-03T11:32:12.221795Z,laravel-rust-firebase,0.1.0,0,0,https://github.com/indiafirstlab/laravel-rust-firebase,"Firebase for Laravel for Rust: Auth, Cloud Messaging, Firestore, Realtime Database, Storage, Remote Config and App Check."
+2026-12-03T11:34:57.725866Z,nocompiler-frontend,0.1.3,0,0,https://github.com/h5i-dev/NoCompiler,"The source frontend of `nocompiler compile`: builds C, C++ and Rust for RV64, generates the annotations and runs the typed checker"
+2026-12-03T11:35:44.7466Z,cortexa-aws-sqs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SQS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T11:36:04.982466Z,tokenfire-core,1.2.0,0,0,https://github.com/keemtj/tokenfire,"Core token collection, ledger and badge rendering for tokenfire"
+2026-12-03T11:36:19.040847Z,tokenfire,1.2.0,0,0,https://github.com/keemtj/tokenfire,Turn your AI coding token usage into an animated pixel badge for your GitHub profile README
+2026-12-03T11:38:13.009429Z,tomes,0.1.0,0,0,https://github.com/jeroenjanssens/tomes,Read books made with Quarto in the terminal
+2026-12-03T11:38:44.519217Z,jflib-diagram-view,0.2.2,0,0,https://github.com/JFLibrary/JFLib,draws diagram pages (the display list of diagram_core) on render2d and gfx
+2026-12-03T11:39:07.492201Z,einbuergerungstest-deutschland,1.0.0,0,0,https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026,Official Einbürgerungstest / Leben in Deutschland question catalogue (460 questions) and Destatis naturalisation statistics 2025 as CSV.
+2026-12-03T11:40:12.54878Z,proofmode-cli,0.14.0,0,0,https://gitlab.com/guardianproject/proofmode/proofmode-rust,"Capture, share, and preserve verifiable photos and videos"
+2026-12-03T11:40:35.030115Z,crumbkit-client,0.6.4,0,0,https://github.com/crumbkit/crumbkit,"Reads another crumbkit tool's JSON documents and failure document into typed results, telling an absent field from a null one"
+2026-12-03T11:40:53.765833Z,waysta,0.0.1,0,0,https://github.com/kookyleo/waysta,The waysta crate. This initial release is a name placeholder; the project structure will be filled in later.
+2026-12-03T11:41:22.479945Z,serde-ryml,0.1.0,0,0,https://github.com/NiceneNerd/serde-ryml,"Serde support for YAML using the safe, no_std-capable ryml engine"
+2026-12-03T11:45:33.858771Z,egui-frogquad,0.18.0,0,0,https://github.com/crumblingstatue/egui-frogquad,Bindings between egui and frogquad
+2026-12-03T11:45:38.097821Z,cortexa-aws-sns,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SNS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T11:48:33.060552Z,sqlx-orm,0.8.0,0,0,https://github.com/xiuno/sqlx-orm,"A small, readable ORM, based on sqlx."
+2026-12-03T11:49:17.767499Z,jflib-game-render3d,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"The bridge from the game core to render3d: entities with a mesh or a model as scene instances, glTF and image assets"
+2026-12-03T11:51:36.016698Z,lamboot-capcheck,0.1.4,0,0,https://github.com/lamco-admin/lamboot-capcheck,"Firmware/BIOS capability detection and verification tool. Discovers what the firmware claims, verifies what holds up, matches against a curated quirks database. Bootloader-focused and vendor-neutral."
+2026-12-03T11:51:38.598233Z,lamboot-reader,0.1.2,0,0,https://github.com/lamco-admin/lamboot-reader,"Reader and resolver for GRUB boot configuration (grub.cfg, /etc/default/grub, grubenv). Proxmox-focused today; see ROADMAP.md for the path to a universal boot-entry reader."
+2026-12-03T11:56:09.342796Z,cortexa-aws-ssm,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SSM service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T11:58:27.555696Z,obf-agent-core,0.1.0,0,0,https://github.com/OpenBitFun-AI/OpenBitFun-SDK,"Model, event, permission and host contracts for OpenBitFun agents"
+2026-12-03T12:00:04.0881Z,obf-agent-providers,0.1.0,0,0,https://github.com/OpenBitFun-AI/OpenBitFun-SDK,Built-in model transports for OpenBitFun agents
+2026-12-03T12:02:58.08871Z,wsl-doctor-probe,0.3.0,0,0,https://github.com/dongjay00/wsl-doctor,Read-only system probes for wsl-doctor
+2026-12-03T12:03:00.461908Z,wsl-doctor-doctor,0.3.0,0,0,https://github.com/dongjay00/wsl-doctor,WSL2 checks over probe snapshots for wsl-doctor
+2026-12-03T12:03:02.800388Z,wsl-doctor-cockpit,0.3.0,0,0,https://github.com/dongjay00/wsl-doctor,Terminal UI for wsl-doctor: live resources and checks with fixes
+2026-12-03T12:03:03.73684Z,wsl-doctor-remedy,0.3.0,0,0,https://github.com/dongjay00/wsl-doctor,"Plan, apply and undo fixes for wsl-doctor findings"
+2026-12-03T12:03:05.796318Z,wsl-doctor,0.3.0,0,0,https://github.com/dongjay00/wsl-doctor,Diagnose and fix common WSL2 problems
+2026-12-03T12:03:10.85254Z,surjection-core,1.1.0,0,0,https://github.com/DailenG/surjection,"Core library of Surjection: MCP servers, skills and secret references for AI coding clients"
+2026-12-03T12:04:11.167098Z,surjection,1.1.0,0,0,https://github.com/DailenG/surjection,"Surjection CLI: manage MCP servers, skills and secret references for AI coding clients"
+2026-12-03T12:05:57.897928Z,cortexa-aws-logs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LOGS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T12:14:52.450715Z,xybrid-transcribe-sys,0.22.0,0,0,https://github.com/xybrid-ai/xybrid,Raw FFI bindings to transcribe.cpp. Compiles the transcribe library against the ggml that xybrid-llama-sys already builds — never a second copy.
+2026-12-03T12:15:55.052143Z,cortexa-aws-iam,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IAM service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T12:19:28.846301Z,noctis,0.4.0,0,0,https://github.com/fDarkShadow/noctis,"Open-source black-box vulnerability scanner: readable YAML checks that prove each bug on the live service, QoD-graded findings, REST API."
+2026-12-03T12:19:44.412701Z,varoon,0.1.2,0,0,https://github.com/R0X4R/varoon,"A tool for detecting reflection of query parameters, rewritten in Rust"
