@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T15:22:33.172819Z,aizen-core,0.0.0,0,0,https://github.com/aizen-rs/aizen,Reserved for Aizen — Post-Quantum Cryptography (PQC) security infrastructure in Rust.
+2026-12-03T15:22:35.453385Z,aizen-scan,0.0.0,0,0,https://github.com/aizen-rs/aizen,Reserved for Aizen — Post-Quantum Cryptography (PQC) security infrastructure in Rust.
+2026-12-03T15:22:37.365819Z,aizen-gate,0.0.0,0,0,https://github.com/aizen-rs/aizen,Reserved for Aizen — Post-Quantum Cryptography (PQC) security infrastructure in Rust.
+2026-12-03T15:22:38.145953Z,dbdrift-core,0.1.0,0,0,https://github.com/arsyadal/drift,"Core schema model, conservative SQL normalizer, deterministic diff engine, and safety planner for Drift (dbdrift)."
+2026-12-03T15:22:39.206995Z,aizen-tunnel,0.0.0,0,0,https://github.com/aizen-rs/aizen,Reserved for Aizen — Post-Quantum Cryptography (PQC) security infrastructure in Rust.
+2026-12-03T15:23:12.851036Z,dbdrift-mssql,0.1.0,0,0,https://github.com/arsyadal/drift,Read-only Microsoft SQL Server schema and programmable object inspector for Drift (dbdrift).
+2026-12-03T15:23:31.618184Z,dbdrift,0.1.0,0,0,https://github.com/arsyadal/drift,"Drift — local-first, read-only-by-default CLI toolkit for comparing database schemas and stored procedures across environments."
+2026-12-03T15:23:34.496836Z,wrangle-mhl,0.1.0,0,0,https://github.com/joennespreuwers/wrangle,"ASC MHL v1.0 chain-of-custody histories for Wrangle: read, write, verify"
+2026-12-03T15:23:39.365784Z,wrangle-report,0.1.0,0,0,https://github.com/joennespreuwers/wrangle,"TXT, CSV and JSON offload reports for Wrangle"
+2026-12-03T15:23:58.763014Z,aizen,0.0.0,0,0,https://github.com/aizen-rs/aizen,Reserved for Aizen — Post-Quantum Cryptography (PQC) security infrastructure in Rust.
+2026-12-03T15:24:24.702216Z,moshpit-copy,0.26.0,0,0,https://git.jasonozias.com/moshpit.git,moshpit copy (mcp) — scp-style file copy over the moshpit protocol
+2026-12-03T15:25:54.758692Z,cortexa-aws-agent-discovery,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AGENT-DISCOVERY service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T15:26:44.116564Z,gramlot-tree,0.5.0,0,0,https://github.com/gramlot-org/gramlot-rust-server,"Child methods of gramlot-rust-server page recipes, made from the Gramlot builder vocabulary"
+2026-12-03T15:27:00.811011Z,gramlot-rust-server,0.5.0,0,0,https://github.com/gramlot-org/gramlot-rust-server,"Rust server for Gramlot pages: native Rust page recipes, Data Bags and PageStore"
+2026-12-03T15:29:26.356843Z,cargo-spellotron-text,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-spellotron-text,Internal text primitives for cargo-spellotron
+2026-12-03T15:29:40.7196Z,webarc,0.1.0,0,0,https://github.com/apanoush/webarc,"Capture a web page as a self-contained offline copy: localized HTML, PDF, Markdown, metadata, and assets."
+2026-12-03T15:31:15.150147Z,sizerin,0.0.0,0,0,,Name reserved for a building energy simulation engine. No usable release yet.
+2026-12-03T15:31:19.062499Z,sizerin-core,0.0.0,0,0,,Name reserved for a building energy simulation engine. No usable release yet.
+2026-12-03T15:31:23.063971Z,sizerin-math,0.0.0,0,0,,Name reserved for a building energy simulation engine. No usable release yet.
+2026-12-03T15:31:27.433314Z,sizerin-series,0.0.0,0,0,,Name reserved for a building energy simulation engine. No usable release yet.
+2026-12-03T15:34:45.086502Z,iron-engine-ui,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:34:59.557425Z,iron-components,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:35:04.240548Z,iron-components-data,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:35:08.356063Z,iron-components-document,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:35:13.006309Z,iron-controls,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:35:53.049906Z,cortexa-aws-agent-registry,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AGENT-REGISTRY service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T15:36:47.13491Z,routwatch,0.10.6,0,0,https://github.com/root-secyrity/routwatch,"Huawei LTE/5G CPE manager in the terminal - live signal, traffic, clients, bands and DNS"
+2026-12-03T15:37:42.198557Z,eclipse-web,0.13.2,0,0,https://github.com/mmhorda/eclipse,Local web dashboard for eclipse
+2026-12-03T15:37:52.064608Z,wab-template-macros,0.1.0,0,0,https://github.com/akesling/wab,The macros for wab-template. Use them through wab-template's `derive` feature
+2026-12-03T15:37:55.934613Z,wab-template,0.1.0,0,0,https://github.com/akesling/wab,"HTML templates with no template syntax: plain HTML files, slots, and typed Rust bindings checked at startup"
+2026-12-03T15:38:00.11199Z,wab,0.1.0,0,0,https://github.com/akesling/wab,WAB: Applications Better. A web framework built on plain HTML templates
+2026-12-03T15:38:32.753497Z,eclipse-cli,0.13.2,0,0,https://github.com/mmhorda/eclipse,Command-line interface for eclipse
+2026-12-03T15:39:05.459266Z,eclipse-gateway,0.13.2,0,0,https://github.com/mmhorda/eclipse,"The Eclipse gateway: the dashboard, the OpenAI-compatible API and the scheduled check, on one pid"
+2026-12-03T15:41:47.751943Z,hotset-sim,0.1.1,0,0,https://github.com/AbdHajjar/hotset,Replays routing traces against cache policies and computes bounds.
+2026-12-03T15:41:51.166882Z,hotset-plan,0.1.1,0,0,https://github.com/AbdHajjar/hotset,Plans expert placement across memory tiers and exports it to engines.
+2026-12-03T15:45:23.922102Z,iron-engine-core,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:45:50.454352Z,cortexa-aws-agent-registry-control,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AGENT-REGISTRY-CONTROL service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T15:49:25.507963Z,netseek,0.1.0,0,0,https://github.com/a-box-of-scraps/netseek.git,"A lightweight, agent-first web search CLI."
+2026-12-03T15:55:05.946712Z,hardshell,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's shell, which runs SQL and psql-style commands against a database file."
+2026-12-03T15:55:06.343412Z,hardshell-bench,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's benchmarks, their stored baseline, and the checks of its performance budgets."
+2026-12-03T15:55:06.755793Z,hardshell-btree,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"B+trees over hardshellDB's pages, for tables and indexes."
+2026-12-03T15:55:07.010275Z,hardshell-catalog,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's system tables, which describe its schemas, tables, indexes, views, and roles."
+2026-12-03T15:55:07.424037Z,hardshell-core,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"The bottom layer of hardshellDB: errors, SQLSTATE codes, checksums, integer encodings, and logging."
+2026-12-03T15:55:34.333576Z,iron-engine-runtime,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T15:55:41.852686Z,cortexa-aws-aiops,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AIOPS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T15:56:16.737358Z,exif-core,0.2.0-alpha.1,0,0,https://github.com/jysf/diamond-exif,"Panic-free, pure-Rust, zero-copy EXIF/XMP/IPTC/ICC metadata reader, writer and stripper (pre-release)."
+2026-12-03T15:59:12.426597Z,harmonia-coupling,0.1.5,0,0,https://github.com/ryancinsight/harmonia,Atlas partitioned multiphysics coupling orchestration
+2026-12-03T16:02:03.750443Z,cargo-spellotron-lsp,0.1.0,0,0,https://github.com/microsoft/ox-tools/tree/main/crates/cargo-spellotron-lsp,Internal Language Server Protocol adapter for cargo-spellotron
+2026-12-03T16:03:20.972501Z,gaia-cartesian,0.1.0,0,0,https://github.com/ryancinsight/gaia,Allocation-free Cartesian voxel geometry and face traversal
+2026-12-03T16:03:35.926383Z,everything-laravel,0.1.0,0,0,https://github.com/sarvamel/everything-laravel-rust,"A Laravel for Rust package template with a database-backed service provider, migrations, tests, and a playground application."
+2026-12-03T16:05:33.458667Z,async-lattice,0.1.0,0,0,https://github.com/F000NKKK/async-lattice,"Runtime-agnostic async primitives for the Lattice networking stack: executor contracts, deadlines, and a fair semaphore with zero dependencies."
+2026-12-03T16:05:36.225438Z,hardshell-exec,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's query executor: operators, expressions, functions, and data changes."
+2026-12-03T16:05:38.326377Z,rumenx-vcard,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-vcard,Framework-agnostic vCard 3.0 and 4.0 generator
+2026-12-03T16:05:46.388701Z,iron-ffi,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T16:05:47.692599Z,cortexa-aws-amp,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AMP service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T16:07:16.363996Z,rumenx-calendar,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-calendar,Framework-agnostic iCalendar generator
+2026-12-03T16:07:59.964748Z,faer-fast,0.24.401,0,0,https://github.com/gpt-cmdr/faer-fast,Maintained fork of the faer linear algebra library with a reusable plan for sparse LLT refactorization on a fixed pattern; import it as `faer`
+2026-12-03T16:08:56.494668Z,rumenx-geolocation,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-geolocation,"Cloudflare country headers, language negotiation, and a small client hint parser"
+2026-12-03T16:09:26.613118Z,rumenx-seo,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-seo,"Deterministic meta tags, JSON-LD, and SEO scoring"
+2026-12-03T16:09:36.492035Z,rodio-launcher,1.0.0,0,0,https://github.com/eiei114/rodio,"Rodio: a lightweight launcher that lists your Roblox Studio experiences, including sub-places, and opens any place in Studio with one click"
+2026-12-03T16:10:23.846491Z,rumenx-chatbot,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-chatbot,"Conversation state, message checks, and a model trait for chat replies"
+2026-12-03T16:11:57.30276Z,tikultra,1.0.0,0,0,https://github.com/xtekky/tikultra-rust,"TikTok API for Rust: TikTok Shop API, managed TikTok accounts, scraping and X-Argus signing."
+2026-12-03T16:14:49.811496Z,visual-cortex-core,0.1.0,0,0,https://github.com/russell-brain/visual-cortex,Geosentinel visual cortex core library
+2026-12-03T16:15:19.744839Z,baukit-audit,0.37.0,0,0,https://github.com/PatrickKoss/baukit,"Tamper-evident, per-tenant hash-chained audit log on PostgreSQL."
+2026-12-03T16:15:50.116224Z,cortexa-aws-amplify,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AMPLIFY service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T16:15:58.364805Z,iron-gpu-cache,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T16:16:03.793561Z,hardshell-os,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,"hardshellDB's file and clock interfaces, over the standard library, with fakes for tests."
+2026-12-03T16:18:25.514894Z,yomi-sketch,0.2.0,0,0,https://github.com/lovelygenerator/yomi-lang,Packages for drawing every frame with the yomi scripting language: gfx (shapes and colors) and frame
+2026-12-03T16:18:31.256769Z,yomi-runs,0.2.0,0,0,https://github.com/lovelygenerator/yomi-lang,Keeps many sleeping runs of yomi scripts in a store and resumes them when events arrive or time limits pass
+2026-12-03T16:19:48.009602Z,yomi-bevy,0.2.0,0,0,https://github.com/lovelygenerator/yomi-lang,Bevy plugin for running yomi scripts
