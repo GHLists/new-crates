@@ -8,59 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 20:22 UTC
+## Latest list — 2026-12-03 21:19 UTC
 
-New crates published between 2026-12-03 19:19 UTC and 2026-12-03 20:22 UTC.
+New crates published between 2026-12-03 20:22 UTC and 2026-12-03 21:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-03T20-22-50-00802Z.csv)
+[Full CSV](data/new-crates-2026-12-03T21-19-37-749285Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-03 19:19:06 | [iron-security](https://crates.io/crates/iron-security) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 19:28:47 | [laravel-tenanted](https://crates.io/crates/laravel-tenanted) | 0.1.0 | 0 | Storage-agnostic database-per-tenant package for laravel-rust (ActiveRecord::Te… |
-| 2026-12-03 19:29:17 | [iron-semantics](https://crates.io/crates/iron-semantics) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 19:32:15 | [tokprof-usage](https://crates.io/crates/tokprof-usage) | 0.1.8 | 0 | The token usage and cost of agent logs, priced from a LiteLLM catalog, for host… |
-| 2026-12-03 19:32:16 | [ripgraph](https://crates.io/crates/ripgraph) | 0.10.1 | 0 | Fast, standalone, zero-daemon Tree-sitter AST code graph and token-budgeted con… |
-| 2026-12-03 19:36:34 | [jj-config](https://crates.io/crates/jj-config) | 0.48.0 | 0 | Configuration and user settings for Jujutsu - an experimental version control s… |
-| 2026-12-03 19:36:36 | [jj-simple-stores](https://crates.io/crates/jj-simple-stores) | 0.48.0 | 0 | Simple file-based commit backend, operation store, and operation heads store fo… |
-| 2026-12-03 19:36:36 | [jj-working-copy](https://crates.io/crates/jj-working-copy) | 0.48.0 | 0 | Working copy traits for Jujutsu - an experimental version control system |
-| 2026-12-03 19:36:38 | [jj-local-working-copy](https://crates.io/crates/jj-local-working-copy) | 0.48.0 | 0 | Local-disk working copy implementation for Jujutsu - an experimental version co… |
-| 2026-12-03 19:38:06 | [laravel-trend](https://crates.io/crates/laravel-trend) | 0.1.0 | 0 | OzSuite: Trends for Laravel Rust: grouped count, sum, average, min and max per… |
-| 2026-12-03 19:38:21 | [lavacrab-setupkit](https://crates.io/crates/lavacrab-setupkit) | 0.1.0 | 0 | LavaCrab SetupKit: a WordPress-style setup wizard for Laravel for Rust applicat… |
-| 2026-12-03 19:38:30 | [lavacrab-plugin-sdk](https://crates.io/crates/lavacrab-plugin-sdk) | 0.1.0 | 0 | Write LavaCrab PluginKit plugins in Rust, compiled to WebAssembly components |
-| 2026-12-03 19:38:31 | [lavacrab-pluginkit](https://crates.io/crates/lavacrab-pluginkit) | 0.1.0 | 0 | LavaCrab PluginKit: plugins that administrators install, turn on, configure and… |
-| 2026-12-03 19:38:34 | [lavacrab-pluginkit-wasm](https://crates.io/crates/lavacrab-pluginkit-wasm) | 0.1.0 | 0 | WebAssembly plugins for LavaCrab PluginKit: upload plugins written in any langu… |
-| 2026-12-03 19:39:29 | [iron-text](https://crates.io/crates/iron-text) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 19:39:47 | [urepo-import](https://crates.io/crates/urepo-import) | 202612.3.8 | 0 | The `urepo-import` command, which translates a repository's `mise.toml` files i… |
-| 2026-12-03 19:45:16 | [claude-swap-core](https://crates.io/crates/claude-swap-core) | 0.2.1 | 0 | Backend of claude-swap: Claude Code account profiles, the swap itself, OAuth lo… |
-| 2026-12-03 19:46:50 | [rust-blender-mcp-proto](https://crates.io/crates/rust-blender-mcp-proto) | 0.2.0 | 0 | Wire protocol and tool arguments shared by rust-blender-mcp and its Blender bri… |
-| 2026-12-03 19:47:05 | [laravel-seed-generator](https://crates.io/crates/laravel-seed-generator) | 0.1.0 | 0 | OzSuite: generate Laravel Rust seeders from existing database tables, the count… |
-| 2026-12-03 19:47:17 | [rust-blender-mcp](https://crates.io/crates/rust-blender-mcp) | 0.2.0 | 0 | MCP server for Blender in Rust: 26 typed tools over a native bridge loaded insi… |
-| 2026-12-03 19:48:52 | [laravel-rust-pwa](https://crates.io/crates/laravel-rust-pwa) | 0.0.1 | 0 | Progressive Web App support for Laravel for Rust applications: manifest, servic… |
-| 2026-12-03 19:49:40 | [iron-video](https://crates.io/crates/iron-video) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 19:49:41 | [gc-card](https://crates.io/crates/gc-card) | 0.1.0 | 0 | Clean-room pure-Rust Dolphin-compatible GameCube memory card (GCI-folder) libra… |
-| 2026-12-03 19:49:48 | [gc-mtx](https://crates.io/crates/gc-mtx) | 0.1.0 | 0 | Bit-exact GameCube/Wii Gekko & Broadway paired-single MTX, VEC, QUAT, and MTXSt… |
-| 2026-12-03 19:50:52 | [infinite-db-vkey](https://crates.io/crates/infinite-db-vkey) | 0.5.0 | 0 | Axis-agnostic vector keys: bit-string lanes, encoders, trie, and serialization… |
-| 2026-12-03 19:54:49 | [iron-web](https://crates.io/crates/iron-web) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 19:56:31 | [netipar-simplepay](https://crates.io/crates/netipar-simplepay) | 0.1.0 | 0 | SimplePay online payment integration for Laravel Rust applications |
-| 2026-12-03 19:57:21 | [laravel-migration-generator](https://crates.io/crates/laravel-migration-generator) | 0.1.0 | 0 | OzSuite: generate Laravel Rust migrations from an existing SQLite, PostgreSQL o… |
-| 2026-12-03 19:59:21 | [laravel-paypal-rest](https://crates.io/crates/laravel-paypal-rest) | 0.1.0 | 0 | OzSuite: PayPal REST API client for Laravel Rust (orders, payments, subscriptio… |
-| 2026-12-03 20:02:48 | [ic-xmss](https://crates.io/crates/ic-xmss) | 0.5.0 | 0 | XMSS and XMSS^MT hash-based signature verification (RFC 8391, SP 800-208) for I… |
-| 2026-12-03 20:05:00 | [iron-webview](https://crates.io/crates/iron-webview) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 20:11:31 | [meshforge-cli](https://crates.io/crates/meshforge-cli) | 0.2.0 | 0 | The meshforge command-line tool: model, edit, auto-rig and preview glTF/OBJ mes… |
-| 2026-12-03 20:11:31 | [meshforge-wasm](https://crates.io/crates/meshforge-wasm) | 0.2.0 | 0 | wasm-bindgen bindings for meshforge: the JSON command API, fast three.js previe… |
-| 2026-12-03 20:13:00 | [laravel-auditor](https://crates.io/crates/laravel-auditor) | 0.1.0 | 0 | Evidence-first structural auditing for Laravel Rust |
-| 2026-12-03 20:13:16 | [agntcy-agentbridge-a2a](https://crates.io/crates/agntcy-agentbridge-a2a) | 0.5.0 | 0 | A2A channel support for AgentBridge (SLIMRPC, gRPC, JSON-RPC, and HTTP+JSON). |
-| 2026-12-03 20:14:06 | [scim2-rfc](https://crates.io/crates/scim2-rfc) | 0.1.0 | 0 | SCIM 2.0 (RFC 7643, RFC 7644) resources, filters and PATCH engine |
-| 2026-12-03 20:15:03 | [laravel-lighthouse](https://crates.io/crates/laravel-lighthouse) | 0.1.0 | 0 | OzSuite: SDL-first GraphQL server for Laravel Rust: schema directives over mode… |
-| 2026-12-03 20:15:11 | [iron-webview-core](https://crates.io/crates/iron-webview-core) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
-| 2026-12-03 20:17:02 | [agntcy-agentbridge-transport-slim](https://crates.io/crates/agntcy-agentbridge-transport-slim) | 0.6.0 | 0 | SLIM transport integration and stdio bridge support for AgentBridge. |
-| 2026-12-03 20:17:23 | [ferriscad-core](https://crates.io/crates/ferriscad-core) | 0.1.0 | 0 | Shared library for FerrisCAD. |
-| 2026-12-03 20:17:32 | [agntcy-agentbridge-mas](https://crates.io/crates/agntcy-agentbridge-mas) | 0.7.0 | 0 | Coordination runtime for AgentBridge multi-agent systems. |
-| 2026-12-03 20:17:34 | [ferriscad](https://crates.io/crates/ferriscad) | 0.1.0 | 0 | FerrisCAD desktop application. |
-| 2026-12-03 20:21:41 | [spatie-laravel-slack-alerts](https://crates.io/crates/spatie-laravel-slack-alerts) | 0.1.0 | 0 | Quickly send a message to Slack |
-| 2026-12-03 20:22:42 | [neotales-dbapi-macros](https://crates.io/crates/neotales-dbapi-macros) | 0.0.0-alpha.0 | 0 | Procedural macros (FromRow, Table, and sql!) for neotales-dbapi |
-| 2026-12-03 20:22:46 | [neotales-dbapi-tls](https://crates.io/crates/neotales-dbapi-tls) | 0.0.0-alpha.0 | 0 | Pure-Rust verified TLS transport and RFC 5929 channel binding for neotales-dbap… |
+| 2026-12-03 20:24:53 | [nexpdf-sys](https://crates.io/crates/nexpdf-sys) | 1.1.1 | 0 | Raw FFI declarations for libnexpdf_ffi, the NexPDF engine's C ABI (use nexpdf-s… |
+| 2026-12-03 20:24:56 | [nexpdf-sdk](https://crates.io/crates/nexpdf-sdk) | 1.1.1 | 0 | NexPDF for Rust: render, edit, convert, sign and validate PDFs (safe bindings o… |
+| 2026-12-03 20:25:22 | [iron-webview-linux](https://crates.io/crates/iron-webview-linux) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
+| 2026-12-03 20:27:18 | [nexpdf-cloud](https://crates.io/crates/nexpdf-cloud) | 1.1.1 | 0 | Client for the NexPDF Cloud HTTP API (convert, OCR, merge, extract, edit, build… |
+| 2026-12-03 20:28:51 | [soulsteads-agent-workboard](https://crates.io/crates/soulsteads-agent-workboard) | 0.4.0 | 0 | Durable issue coordination for autonomous agents, via JSON CLI and MCP |
+| 2026-12-03 20:31:36 | [brokkr-store-pg](https://crates.io/crates/brokkr-store-pg) | 0.17.0 | 0 | PostgreSQL backend implementing EventLog, ProjectionStore, and CoordinationStor… |
+| 2026-12-03 20:31:59 | [brokkr-hands](https://crates.io/crates/brokkr-hands) | 0.17.0 | 0 | Brokkr's sandbox: the bubblewrap box behind the one boxed workspace tool, the s… |
+| 2026-12-03 20:32:16 | [brokkr-drivers](https://crates.io/crates/brokkr-drivers) | 0.17.0 | 0 | The built-in forge-driver/v1 harness drivers: the adapters, the dsh sandbox run… |
+| 2026-12-03 20:35:15 | [sqlws-ir](https://crates.io/crates/sqlws-ir) | 0.1.0 | 0 | Relational domain model for the sqlws SQL verifier: schemas, axioms, relational… |
+| 2026-12-03 20:35:18 | [sqlws-frontend](https://crates.io/crates/sqlws-frontend) | 0.1.0 | 0 | SQL and TOML ingestion for the sqlws SQL verifier, lowered into the sqlws-ir do… |
+| 2026-12-03 20:35:19 | [sqlws-solver](https://crates.io/crates/sqlws-solver) | 0.1.0 | 0 | Z3 encoding for the sqlws SQL verifier: bounded checks and counterexample extra… |
+| 2026-12-03 20:35:21 | [sqlws](https://crates.io/crates/sqlws) | 0.1.0 | 0 | Static SQL invariant verifier powered by Z3: proves a law holds up to a row bou… |
+| 2026-12-03 20:35:32 | [iron-webview-macos](https://crates.io/crates/iron-webview-macos) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
+| 2026-12-03 20:37:22 | [spatie-laravel-newsletter](https://crates.io/crates/spatie-laravel-newsletter) | 0.1.0 | 0 | Manage newsletters in Laravel Rust |
+| 2026-12-03 20:39:16 | [inertia-gpui](https://crates.io/crates/inertia-gpui) | 0.3.0 | 0 | A native Rust client for the Inertia.js v3 protocol, with a GPUI adapter |
+| 2026-12-03 20:39:48 | [neotales-mysql-wire](https://crates.io/crates/neotales-mysql-wire) | 0.0.0-alpha.1 | 0 | Clean-room pure-Rust MySQL protocol v10 wire driver for neotales-dbapi |
+| 2026-12-03 20:40:09 | [netipar-szamlazzhu](https://crates.io/crates/netipar-szamlazzhu) | 0.1.0 | 0 | Szamlazz.hu invoicing API integration for Laravel Rust applications |
+| 2026-12-03 20:45:44 | [iron-webview-web](https://crates.io/crates/iron-webview-web) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
+| 2026-12-03 20:51:26 | [yamlchk](https://crates.io/crates/yamlchk) | 0.0.0 | 0 | Placeholder release for yamlchk |
+| 2026-12-03 20:52:14 | [flyway4rust](https://crates.io/crates/flyway4rust) | 0.0.1 | 0 | Flyway-compatible SQL migrations for Rust and PostgreSQL: Flyway's file names,… |
+| 2026-12-03 20:52:44 | [blastradius](https://crates.io/crates/blastradius) | 0.1.0 | 0 | Structure-aware branch comparison for code review: findings, interface changes… |
+| 2026-12-03 20:54:14 | [laravel-mailing-list](https://crates.io/crates/laravel-mailing-list) | 0.1.0 | 0 | Mailing lists for Laravel Rust: double opt-in, campaigns from your own app, one… |
+| 2026-12-03 20:55:42 | [freenet-crypto](https://crates.io/crates/freenet-crypto) | 0.1.0 | 0 | Algorithm-tagged hybrid post-quantum signatures and key encapsulation for Freen… |
+| 2026-12-03 20:55:53 | [iron-webview-windows](https://crates.io/crates/iron-webview-windows) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
+| 2026-12-03 20:56:29 | [js2rust-jsrt](https://crates.io/crates/js2rust-jsrt) | 0.1.0 | 0 | JavaScript builtins (Date, RegExp, small pure helpers) as plain Rust functions… |
+| 2026-12-03 20:57:27 | [laravel-cloudflare](https://crates.io/crates/laravel-cloudflare) | 0.1.0 | 0 | OzSuite: Cloudflare IP ranges, cached reload, scheduler hook and real client IP… |
+| 2026-12-03 21:00:21 | [spatie-laravel-sluggable](https://crates.io/crates/spatie-laravel-sluggable) | 0.1.0 | 0 | Generate slugs when saving Laravel Rust models |
+| 2026-12-03 21:00:32 | [querylint](https://crates.io/crates/querylint) | 0.2.0 | 0 | A semantic linter for PostgreSQL queries embedded in application code: authoriz… |
+| 2026-12-03 21:01:19 | [lexf](https://crates.io/crates/lexf) | 0.1.0 | 0 | Zero-unsafe multilingual morphological expander and query normalizer for search… |
+| 2026-12-03 21:01:23 | [mcut_ja](https://crates.io/crates/mcut_ja) | 0.1.0 | 0 | Pre-trained large Japanese word segmentation model for mcut |
+| 2026-12-03 21:01:27 | [mcut_ja_sm](https://crates.io/crates/mcut_ja_sm) | 0.1.0 | 0 | Pre-trained compact Japanese word segmentation model for mcut |
+| 2026-12-03 21:01:31 | [mcut_th](https://crates.io/crates/mcut_th) | 0.1.0 | 0 | Pre-trained large Thai word segmentation model for mcut |
+| 2026-12-03 21:01:35 | [mcut_th_sm](https://crates.io/crates/mcut_th_sm) | 0.1.0 | 0 | Pre-trained compact Thai word segmentation model for mcut |
+| 2026-12-03 21:01:53 | [efesus](https://crates.io/crates/efesus) | 0.0.1 | 0 | Efesus: an explicit, composable REST API framework on top of your database sche… |
+| 2026-12-03 21:05:46 | [mcut_zh](https://crates.io/crates/mcut_zh) | 0.1.0 | 0 | Pre-trained large Chinese (Simplified & Traditional) word segmentation model fo… |
+| 2026-12-03 21:05:59 | [efesus-cli](https://crates.io/crates/efesus-cli) | 0.0.1 | 0 | The `efesus` command: schema codegen and route listing for Efesus projects. |
+| 2026-12-03 21:06:04 | [md3-charts](https://crates.io/crates/md3-charts) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
+| 2026-12-03 21:07:25 | [fornthulani](https://crates.io/crates/fornthulani) | 0.2.1 | 0 | A micro HTTP framework that responds with JSON, MessagePack, or streamed file d… |
+| 2026-12-03 21:07:27 | [fornthulani-gen](https://crates.io/crates/fornthulani-gen) | 0.7.1 | 0 | Project generator for the fornthulani micro HTTP framework. |
+| 2026-12-03 21:07:30 | [fornthulani-plugin-auth](https://crates.io/crates/fornthulani-plugin-auth) | 0.1.1 | 0 | Authentication & request-security plugin for fornthulani: Argon2id passwords, A… |
+| 2026-12-03 21:07:33 | [fornthulani-plugin-cors](https://crates.io/crates/fornthulani-plugin-cors) | 0.2.1 | 0 | CORS middleware for the fornthulani micro HTTP framework. |
+| 2026-12-03 21:07:33 | [fabric_jpeg](https://crates.io/crates/fabric_jpeg) | 0.1.56 | 0 | Fabric UI's JPEG decoder: baseline and progressive, with no dependencies. |
+| 2026-12-03 21:07:34 | [fornthulani-plugin-json-body](https://crates.io/crates/fornthulani-plugin-json-body) | 0.2.1 | 0 | JSON body parsing plugin for the fornthulani micro HTTP framework. |
+| 2026-12-03 21:07:36 | [fabric_gif](https://crates.io/crates/fabric_gif) | 0.1.56 | 0 | Fabric UI's GIF decoder, with its own LZW and every frame of an animation, with… |
+| 2026-12-03 21:07:39 | [fabric_webp](https://crates.io/crates/fabric_webp) | 0.1.56 | 0 | Fabric UI's WebP decoder: lossy, lossless, alpha and animation, with no depende… |
+| 2026-12-03 21:08:18 | [fabric_gtk](https://crates.io/crates/fabric_gtk) | 0.1.56 | 0 | Fabric UI in a GTK 3 window on Linux: frames drawn with wgpu into a drawing are… |
+| 2026-12-03 21:11:39 | [torus-gba-audio](https://crates.io/crates/torus-gba-audio) | 0.1.0 | 0 | Clean-room no_std parser, software synthesizers, ProTracker-derived sequencer,… |
+| 2026-12-03 21:12:05 | [realnative-cards](https://crates.io/crates/realnative-cards) | 0.1.0-alpha.6 | 0 | RealNative module: swipeable and flippable cards (SwiftUI and Jetpack Compose v… |
+| 2026-12-03 21:12:44 | [gareth](https://crates.io/crates/gareth) | 0.6.1 | 0 | LLM agent harness for pipelines. |
+| 2026-12-03 21:13:28 | [fornthulani-plugin-log](https://crates.io/crates/fornthulani-plugin-log) | 0.1.1 | 0 | Laravel-style logging for the fornthulani micro HTTP framework: app.log + named… |
+| 2026-12-03 21:15:45 | [mcut_zh_sm](https://crates.io/crates/mcut_zh_sm) | 0.1.0 | 0 | Pre-trained compact Chinese (Simplified & Traditional) word segmentation model… |
+| 2026-12-03 21:16:16 | [md3-design](https://crates.io/crates/md3-design) | 0.0.0 | 0 | Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved;… |
 
 ## Data source
 

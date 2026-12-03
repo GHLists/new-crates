@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T20:24:53.070106Z,nexpdf-sys,1.1.1,0,0,https://github.com/nexdevit/nexpdf-rust,"Raw FFI declarations for libnexpdf_ffi, the NexPDF engine's C ABI (use nexpdf-sdk for the safe API)"
+2026-12-03T20:24:56.740812Z,nexpdf-sdk,1.1.1,0,0,https://github.com/nexdevit/nexpdf-rust,"NexPDF for Rust: render, edit, convert, sign and validate PDFs (safe bindings over the NexPDF engine)"
+2026-12-03T20:25:22.632473Z,iron-webview-linux,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T20:27:18.916412Z,nexpdf-cloud,1.1.1,0,0,,"Client for the NexPDF Cloud HTTP API (convert, OCR, merge, extract, edit, build pipelines)"
+2026-12-03T20:28:51.061986Z,soulsteads-agent-workboard,0.4.0,0,0,,"Durable issue coordination for autonomous agents, via JSON CLI and MCP"
+2026-12-03T20:31:36.830559Z,brokkr-store-pg,0.17.0,0,0,https://github.com/feedback-loop-ai/brokkr,"PostgreSQL backend implementing EventLog, ProjectionStore, and CoordinationStore over v3 wire protocol."
+2026-12-03T20:31:59.985971Z,brokkr-hands,0.17.0,0,0,https://github.com/feedback-loop-ai/brokkr,"Brokkr's sandbox: the bubblewrap box behind the one boxed workspace tool, the sealed secret bindings and the capability broker's records."
+2026-12-03T20:32:16.077627Z,brokkr-drivers,0.17.0,0,0,https://github.com/feedback-loop-ai/brokkr,"The built-in forge-driver/v1 harness drivers: the adapters, the dsh sandbox runner, the harness probe and the fake driver."
+2026-12-03T20:35:15.726372Z,sqlws-ir,0.1.0,0,0,https://github.com/iankressin/sql-verifier,"Relational domain model for the sqlws SQL verifier: schemas, axioms, relational IR, laws, and counterexamples."
+2026-12-03T20:35:18.735431Z,sqlws-frontend,0.1.0,0,0,https://github.com/iankressin/sql-verifier,"SQL and TOML ingestion for the sqlws SQL verifier, lowered into the sqlws-ir domain model."
+2026-12-03T20:35:19.390829Z,sqlws-solver,0.1.0,0,0,https://github.com/iankressin/sql-verifier,Z3 encoding for the sqlws SQL verifier: bounded checks and counterexample extraction.
+2026-12-03T20:35:21.771585Z,sqlws,0.1.0,0,0,https://github.com/iankressin/sql-verifier,Static SQL invariant verifier powered by Z3: proves a law holds up to a row bound or prints a counterexample.
+2026-12-03T20:35:32.23215Z,iron-webview-macos,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T20:37:22.76719Z,spatie-laravel-newsletter,0.1.0,0,0,https://github.com/spatie/laravel-newsletter-rust,Manage newsletters in Laravel Rust
+2026-12-03T20:39:16.24944Z,inertia-gpui,0.3.0,0,0,https://github.com/YannBirba/inertia-gpui,"A native Rust client for the Inertia.js v3 protocol, with a GPUI adapter"
+2026-12-03T20:39:48.847797Z,neotales-mysql-wire,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-db,Clean-room pure-Rust MySQL protocol v10 wire driver for neotales-dbapi
+2026-12-03T20:40:09.675115Z,netipar-szamlazzhu,0.1.0,0,0,https://github.com/NETipar/szamlazzhu-rust,Szamlazz.hu invoicing API integration for Laravel Rust applications
+2026-12-03T20:45:44.35416Z,iron-webview-web,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T20:51:26.699899Z,yamlchk,0.0.0,0,0,https://github.com/astral-sh/astral-yaml,Placeholder release for yamlchk
+2026-12-03T20:52:14.878571Z,flyway4rust,0.0.1,0,0,https://gitlab.com/jan.hendrik.telke/flyway4rust,"Flyway-compatible SQL migrations for Rust and PostgreSQL: Flyway's file names, history table, checksums and lock, so Rust and Java (Flyway) can take turns on one database"
+2026-12-03T20:52:44.11656Z,blastradius,0.1.0,0,0,https://github.com/mgierada/blastradius,"Structure-aware branch comparison for code review: findings, interface changes and call flows"
+2026-12-03T20:54:14.339692Z,laravel-mailing-list,0.1.0,0,0,https://github.com/axvilab/laravel-mailing-list-rs,"Mailing lists for Laravel Rust: double opt-in, campaigns from your own app, one-click unsubscribe, or Mailchimp behind the same API"
+2026-12-03T20:55:42.841505Z,freenet-crypto,0.1.0,0,0,https://github.com/freenet/freenet-stdlib,"Algorithm-tagged hybrid post-quantum signatures and key encapsulation for Freenet contracts, delegates and apps"
+2026-12-03T20:55:53.340518Z,iron-webview-windows,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T20:56:29.242108Z,js2rust-jsrt,0.1.0,0,0,,"JavaScript builtins (Date, RegExp, small pure helpers) as plain Rust functions - no I/O, no globals, no panics; the time zone is a parameter. Shared runtime layer of the js2rust toolchain."
+2026-12-03T20:57:27.271923Z,laravel-cloudflare,0.1.0,0,0,https://github.com/ozkanozcan/laravel-cloudflare-rust,"OzSuite: Cloudflare IP ranges, cached reload, scheduler hook and real client IP middleware for Laravel Rust"
+2026-12-03T21:00:21.210311Z,spatie-laravel-sluggable,0.1.0,0,0,https://github.com/spatie/laravel-sluggable-rust,Generate slugs when saving Laravel Rust models
+2026-12-03T21:00:32.083269Z,querylint,0.2.0,0,0,https://github.com/imanect-labs/querylint,"A semantic linter for PostgreSQL queries embedded in application code: authorization scope, schema mismatches, destructive statements, wrong results, index use and SQL injection"
+2026-12-03T21:01:19.610406Z,lexf,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Zero-unsafe multilingual morphological expander and query normalizer for search indexing
+2026-12-03T21:01:23.720848Z,mcut_ja,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Pre-trained large Japanese word segmentation model for mcut
+2026-12-03T21:01:27.62284Z,mcut_ja_sm,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Pre-trained compact Japanese word segmentation model for mcut
+2026-12-03T21:01:31.958507Z,mcut_th,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Pre-trained large Thai word segmentation model for mcut
+2026-12-03T21:01:35.790923Z,mcut_th_sm,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Pre-trained compact Thai word segmentation model for mcut
+2026-12-03T21:01:53.486689Z,efesus,0.0.1,0,0,https://github.com/ozziest/efesus,"Efesus: an explicit, composable REST API framework on top of your database schema."
+2026-12-03T21:05:46.123882Z,mcut_zh,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Pre-trained large Chinese (Simplified & Traditional) word segmentation model for mcut
+2026-12-03T21:05:59.370233Z,efesus-cli,0.0.1,0,0,https://github.com/ozziest/efesus,The `efesus` command: schema codegen and route listing for Efesus projects.
+2026-12-03T21:06:04.677702Z,md3-charts,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T21:07:25.756772Z,fornthulani,0.2.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,"A micro HTTP framework that responds with JSON, MessagePack, or streamed file downloads. Built from scratch on std::net."
+2026-12-03T21:07:27.537914Z,fornthulani-gen,0.7.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,Project generator for the fornthulani micro HTTP framework.
+2026-12-03T21:07:30.955937Z,fornthulani-plugin-auth,0.1.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,"Authentication & request-security plugin for fornthulani: Argon2id passwords, API keys, HS256 JWT, per-IP rate limiting, signed double-submit CSRF and database-backed sessions."
+2026-12-03T21:07:33.383659Z,fornthulani-plugin-cors,0.2.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,CORS middleware for the fornthulani micro HTTP framework.
+2026-12-03T21:07:33.695943Z,fabric_jpeg,0.1.56,0,0,https://github.com/Wyrdloom/FabricUI,"Fabric UI's JPEG decoder: baseline and progressive, with no dependencies."
+2026-12-03T21:07:34.950706Z,fornthulani-plugin-json-body,0.2.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,JSON body parsing plugin for the fornthulani micro HTTP framework.
+2026-12-03T21:07:36.337855Z,fabric_gif,0.1.56,0,0,https://github.com/Wyrdloom/FabricUI,"Fabric UI's GIF decoder, with its own LZW and every frame of an animation, with no dependencies."
+2026-12-03T21:07:39.769198Z,fabric_webp,0.1.56,0,0,https://github.com/Wyrdloom/FabricUI,"Fabric UI's WebP decoder: lossy, lossless, alpha and animation, with no dependencies."
+2026-12-03T21:08:18.529373Z,fabric_gtk,0.1.56,0,0,https://github.com/Wyrdloom/FabricUI,"Fabric UI in a GTK 3 window on Linux: frames drawn with wgpu into a drawing area, and GTK's input (IME too) turned into Fabric UI's."
+2026-12-03T21:11:39.106881Z,torus-gba-audio,0.1.0,0,0,https://github.com/JidouGhost-TL/torus-gba-audio-rs,"Clean-room no_std parser, software synthesizers, ProTracker-derived sequencer, WAV16 exporter, and SF2 2.04 builder for the Torus Games GBA Stereo DirectSound audio engine"
+2026-12-03T21:12:05.071937Z,realnative-cards,0.1.0-alpha.6,0,0,https://github.com/ovvyx/realnative,RealNative module: swipeable and flippable cards (SwiftUI and Jetpack Compose views).
+2026-12-03T21:12:44.873159Z,gareth,0.6.1,0,0,https://github.com/hashbangcore/gareth,LLM agent harness for pipelines.
+2026-12-03T21:13:28.315376Z,fornthulani-plugin-log,0.1.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,Laravel-style logging for the fornthulani micro HTTP framework: app.log + named channels.
+2026-12-03T21:15:45.803741Z,mcut_zh_sm,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Pre-trained compact Chinese (Simplified & Traditional) word segmentation model for mcut
+2026-12-03T21:16:16.531905Z,md3-design,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
