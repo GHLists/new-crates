@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T06:21:36.595223Z,jitpomi-iroh-relay,1.4.1,0,0,https://github.com/n0-computer/iroh,JITPOMI-maintained compatibility build of iroh-relay for DogRS.
+2026-12-03T06:25:10.05053Z,lunaferra-cli,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The lunaferra command, for Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T06:25:18.866296Z,mement0-pty,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,"Zero-latency PTY proxy, OSC 133/7770 parser, and vte output normalizer for Mement0"
+2026-12-03T06:25:20.164129Z,mement0-tui,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,"Ratatui interactive terminal history timeline, FTS5 search, and file-diff inspector (`recall`) for Mement0"
+2026-12-03T06:26:08.485732Z,polymat,1.0.0,0,0,https://github.com/nanithefkuc/polymat,Matrices and modules over univariate polynomial rings over finite fields.
+2026-12-03T06:31:33.609746Z,jitpomi-netlink-packet-core,0.8.2,0,0,https://github.com/rust-netlink/netlink-packet-core,JITPOMI-maintained compatibility build of netlink-packet-core for DogRS.
+2026-12-03T06:35:23.980497Z,lunaferra-compiler,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The compiler of Lunaferra, a scripting language derived from Lua 5.5, from syntax trees to register bytecode."
+2026-12-03T06:36:26.097493Z,mement0,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,"Minority Report, Undo, Redo, Déjà Vu? — Linux terminal safety layer (whatif, undo/redo, recall)"
+2026-12-03T06:37:16.991032Z,unixd-os,0.0.7,0,0,https://github.com/victor-software-house/unixd,"Safe Unix OS primitives for per-user daemons: private sockets, RuntimeDir, verified locks, hardened child spawn, process hardening, and Shutdown"
+2026-12-03T06:38:33.326681Z,unixd-protocol,0.0.7,0,0,https://github.com/victor-software-house/unixd,"Protocol version negotiation, externally-tagged handshake and RPC envelopes, pluggable framing codecs, and 64 KiB buffered Unix streams"
+2026-12-03T06:38:38.487697Z,unixd-secrets,0.0.7,0,0,https://github.com/victor-software-house/unixd,"In-memory zeroized secret store with epoch fencing, idle and max-age expiry, deterministic clocks, and process core-dump hardening"
+2026-12-03T06:38:46.775259Z,unixd-service,0.0.7,0,0,https://github.com/victor-software-house/unixd,Service-manager unit installation (launchd and systemd --user) with explicit environment variables and verified stdin socket activation
+2026-12-03T06:38:56.4068Z,unixd-tokio,0.0.7,0,0,https://github.com/victor-software-house/unixd,"Tokio async Unix-socket RPC server (Semaphore-bounded, unified Shutdown), native async RPC client, lock-safe AsyncSingleFlight, and async framing"
+2026-12-03T06:41:34.93437Z,jitpomi-netlink-packet-route,0.31.0,0,0,https://github.com/rust-netlink/netlink-packet-route,JITPOMI-maintained compatibility build of netlink-packet-route for DogRS.
+2026-12-03T06:43:36.115589Z,tokn-maintenance,0.2.4,0,0,https://github.com/tokn-ai/tokn-gateway,"Archive, verification and retention jobs for gateway request history"
+2026-12-03T06:44:03.714978Z,tokn-viewer,0.2.4,0,0,https://github.com/tokn-ai/tokn-gateway,"Read-only request history, session trees and usage reports for Tokn"
+2026-12-03T06:44:52.626357Z,tokn-gateway-service,0.2.4,0,0,https://github.com/tokn-ai/tokn-gateway,"Tokn gateway orchestration, worker registration, and process supervision"
+2026-12-03T06:45:37.906635Z,lunaferra-toml,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"TOML values, parser, and writer for Lunaferra's package files, with documents that keep their comments for editing."
+2026-12-03T06:47:33.339638Z,ramax,0.1.1,0,0,https://github.com/0x83k/ramax,Ramax Encoding — compress toward the receiver's prior knowledge. H(M|K): only send what the receiver does not already know.
+2026-12-03T06:49:16.334549Z,kodecs-alsa,0.1.0,0,0,https://github.com/moq-dev/kodecs,Linux PCM streams and audio device enumeration with runtime-loaded ALSA
+2026-12-03T06:50:18.35545Z,laravel-lucid-rust,0.1.1,0,0,https://github.com/vov4ik08/laravel-lucid-rust,Lucid Architecture runtime and scaffolding for Laravel for Rust
+2026-12-03T06:51:34.943193Z,jitpomi-netdev,0.45.1,0,0,https://github.com/shellrow/netdev,JITPOMI-maintained compatibility build of netdev for DogRS.
+2026-12-03T06:54:57.532102Z,mlirbytecode,0.1.0,0,0,https://github.com/Jabberwocky238/mlirbinary,"Binary formats of MLIR modules in Rust: write and read them as mlirformat IR, with formats as plugins (SPIR-V, MLIR bytecode, GLSL, GPU machine code built in)"
+2026-12-03T06:55:50.896627Z,lunaferra-types,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The gradual type checker of Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T06:56:27.542984Z,magic_channels,0.1.0,0,0,https://github.com/rsansores/magic_channels,"Send email, WhatsApp and chat messages through interchangeable providers: one trait per channel, each provider a cargo feature, every send bounded by a timeout and every failure told apart as worth r…"
+2026-12-03T06:56:40.01299Z,laravel-traga-admin-kit-rust,0.1.0,0,0,https://github.com/seragasantri/laravel-traga-admin-kit-rust,"Admin starter kit installer for Laravel for Rust: auth, dashboard, profile, users, roles, and permissions with an Inertia + React frontend."
+2026-12-03T06:56:40.890885Z,magic_automations,0.1.0,0,0,https://github.com/rsansores/magic_automations,"The facts a PostgreSQL application can automate over, read from the database itself: the tables a role can read, their typed and described columns, the relations between them both ways, fact paths th…"
+2026-12-03T06:59:04.451726Z,tanny-cli,0.4.0,0,0,https://github.com/soasme/tanny,The command line of tanny.
+2026-12-03T06:59:06.001012Z,tanny-frontend,0.4.0,0,0,https://github.com/soasme/tanny,"Read temporal-typing declarations from Python source, without running it."
+2026-12-03T06:59:08.593548Z,tanny-translate,0.4.0,0,0,https://github.com/soasme/tanny,Give a temporal-typing model its meaning in TLA+.
+2026-12-03T06:59:10.764126Z,tanny,0.4.0,0,0,https://github.com/soasme/tanny,Check Python's temporal typing with Manyan.
+2026-12-03T07:00:36.008061Z,megamemory,0.1.0,0,0,https://github.com/JB-SelfCompany/megamemory-rs,"MCP stdio server: a persistent project knowledge graph for coding agents, tuned for small local LLMs"
+2026-12-03T07:00:49.402149Z,defenderemus-core,0.1.1,0,0,https://github.com/kerryhatcher/defenderemus,Shared local audit logic and mitigation report types
+2026-12-03T07:00:50.981247Z,defenderemus,0.1.1,0,0,https://github.com/kerryhatcher/defenderemus,Local mitigation audits for network defenders
+2026-12-03T07:01:34.005639Z,jitpomi-netlink-proto,0.12.2,0,0,https://github.com/rust-netlink/netlink-proto,JITPOMI-maintained compatibility build of netlink-proto for DogRS.
+2026-12-03T07:05:01.773313Z,mlirllvm,0.1.0,0,0,https://github.com/Jabberwocky238/mliruno,"The llvm side of mlirpass: the LLVM type converter, convert-to-llvm and every lowering into the llvm dialect (and nvvm / rocdl / xevm)"
+2026-12-03T07:06:04.010445Z,lunaferra-vm,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The virtual machine of Lunaferra: its heap, loop collector, values, tables, interpreter, metamethods, and coroutines."
+2026-12-03T07:09:05.758073Z,limebase-turso-core,0.8.4-limebase.1,0,0,https://github.com/lilienblum/turso,The Turso database library
+2026-12-03T07:09:16.534389Z,compass_runtime,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal runtime layer of bot-compass: cancellation, metrics, I/O, cache locking, redaction, progress, and memory observation. No stable API."
+2026-12-03T07:09:18.703041Z,compass_contract,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal contract layer of bot-compass: configuration, artifact data model, identities, and shared limits. No stable API."
+2026-12-03T07:09:20.632685Z,compass_helper_protocol,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal Helper protocol layer of bot-compass: request/response models, versions, limits, path boundaries, bounded execution, and validation. No stable API."
+2026-12-03T07:09:21.584298Z,compass_planning,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal planning algorithms, planning IR, scheduling, and hotspot scoring. No stable API."
+2026-12-03T07:09:23.815702Z,compass_extractor,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal extraction layer of bot-compass: Clang AST and Helper collection, build and compilation-database inputs, toolchain probing, GitNexus adapter, AST cache identity, and budgets. No stable API."
+2026-12-03T07:11:06.420445Z,limebase-turso-sdk-kit,0.8.4-limebase.1,0,0,https://github.com/lilienblum/turso,"Low-level C ABI for building Turso language bindings. For Rust applications, use the `turso` crate instead."
+2026-12-03T07:11:35.793124Z,jitpomi-netwatch,0.19.3,0,0,https://github.com/n0-computer/net-tools,JITPOMI-maintained compatibility build of netwatch for DogRS.
+2026-12-03T07:12:41.954005Z,limebase-turso-sync-engine,0.8.4-limebase.1,0,0,https://github.com/lilienblum/turso,Turso sync engine
+2026-12-03T07:14:23.772284Z,limebase-turso-sync-sdk-kit,0.8.4-limebase.1,0,0,https://github.com/lilienblum/turso,"Low-level C ABI for Turso Cloud sync in language bindings. For Rust applications, use the `turso` crate instead."
+2026-12-03T07:14:38.365754Z,isekai-p2p-core,0.10.2,0,0,https://github.com/seera-networks/ISEKAI-link,"Client-side protocol primitives for ISEKAI P2P Connect: Endpoint keys and proofs, the Identity and proxy clients, and the MASQUE relay legs."
+2026-12-03T07:14:42.495812Z,compass_analysis,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal analysis pipeline of bot-compass: fact reconciliation, coverage, and semantic projection. No stable API."
+2026-12-03T07:15:26.562915Z,isekai-link-utils,0.10.2,0,0,https://github.com/seera-networks/ISEKAI-link,"Shared pieces for the ISEKAI Link crates: msquic listeners and client configurations, and the managed-domain certificate route."
+2026-12-03T07:16:02.605Z,quantxau,0.1.0,0,0,,A high-performance quantitative trading and backtesting engine for XAUUSD.
+2026-12-03T07:16:06.403216Z,mlirtarget,0.1.0,0,0,https://github.com/Jabberwocky238/mliruno,"What mlirpass compiles to: EmitC, SPIR-V binaries, GLSL source and CPU machine code, and the lowerings into them"
+2026-12-03T07:16:58.451832Z,limebase-turso,0.8.4-limebase.1,0,0,https://github.com/lilienblum/turso,Turso Rust API
+2026-12-03T07:17:06.083003Z,isekai-p2p,0.10.2,0,0,https://github.com/seera-networks/ISEKAI-link,"Relayed peer-to-peer sessions over an ISEKAI MASQUE proxy: a listener side, an initiator side, and the loops that keep one alive."
+2026-12-03T07:17:29.48917Z,sonic-pi-mcp,0.1.0,0,0,https://github.com/ashishra0/sonic-pi-mcp,"A reliable MCP server for Sonic Pi: run, stop and debug live music code from AI agents"
+2026-12-03T07:17:45.357391Z,isekai-sdk,0.1.0,0,0,https://github.com/seera-networks/ISEKAI-link,"Two of your own devices talking to each other wherever they are: one dependency, relayed sessions, and a direct path when one can be had."
+2026-12-03T07:17:59.534105Z,senate-a2a,0.19.0,0,0,https://github.com/oops-rs/senate,"An Agent2Agent (A2A v1.0) agent as a Senate senator: agent card discovery, JSON-RPC SendMessage and SSE streaming, a per-request header hook, and the loop that maps Senate threads to A2A tasks."
+2026-12-03T07:19:56.767653Z,cargobay-agent,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's AI agent host: the Cargobay Agent Protocol (CAP), context and consent, and predictive text."
+2026-12-03T07:19:57.437815Z,cargobay-core,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Foundations of the Cargobay IDE: errors, logging, test harness, RNG, hashing, CLI, time, geometry, color, input types and paths."
