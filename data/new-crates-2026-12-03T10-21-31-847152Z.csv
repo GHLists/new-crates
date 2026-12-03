@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T09:29:39.810659Z,cargobay-term,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,VT parser and terminal grid for the Cargobay IDE.
+2026-12-03T09:30:36.46886Z,neo-cryptography,0.23.0,0,0,https://github.com/r3e-network/neo-rs,"Cryptographic utilities for Neo blockchain (hashing, ECC, signatures)"
+2026-12-03T09:31:33.45291Z,neo-vm,0.23.0,0,0,https://github.com/r3e-network/neo-rs,Neo Virtual Machine (NeoVM) runtime for neo-rs
+2026-12-03T09:33:06.789056Z,neo-storage,0.23.0,0,0,https://github.com/r3e-network/neo-rs,Storage traits and abstractions for Neo blockchain
+2026-12-03T09:33:29.980715Z,neo-smart-contract,0.23.0,0,0,https://github.com/r3e-network/neo-rs,"Smart contract application engine, manifests, and storage for neo-rs"
+2026-12-03T09:36:33.67201Z,laradebug,0.0.1,0,0,https://github.com/laradebugger/laradebug-agent,Runs Laradebug requests inside Laravel for Rust applications
+2026-12-03T09:36:37.15692Z,neo-native-contracts,0.23.0,0,0,https://github.com/r3e-network/neo-rs,Native contract definitions and metadata for neo-rs
+2026-12-03T09:40:36.132175Z,cargobay-text,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's text engine: rope, positions (UTF-16 too), selections, transactions, undo tree, encodings and atomic save."
+2026-12-03T09:40:36.67797Z,cargobay-toolchain,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's managed tools: descriptors, detection, installs, downloads, processes, sessions and secrets."
+2026-12-03T09:40:43.89153Z,canic-coordinator,0.299.0,0,0,https://github.com/dragginzgame/canic,Canic fleet membership coordinator
+2026-12-03T09:40:44.311858Z,laravel-ticket,0.1.0,0,0,https://github.com/coderflexx/laravel-ticket-rs,"Support tickets with messages, categories, and labels for Laravel Rust applications."
+2026-12-03T09:40:50.656787Z,laravisit,0.1.0,0,0,https://github.com/coderflexx/laravisit-rs,"Track page views and visitors on Laravel Rust models, then rank them by popularity."
+2026-12-03T09:40:56.043966Z,laravel-turnstile,0.1.0,0,0,https://github.com/coderflexx/laravel-turnstile-rs,"Cloudflare Turnstile CAPTCHA for Laravel Rust: a siteverify client, a validation rule and the widget markup."
+2026-12-03T09:40:57.70858Z,hs-m3u8-ffmpeg-sys,0.1.0,0,0,https://github.com/x-haose/hs-m3u8,"Raw FFI bindings to the parts of FFmpeg 9.0 (libavformat, libavcodec, libavutil) used by hs-m3u8, linked statically"
+2026-12-03T09:40:59.143484Z,hs-m3u8-hls,0.1.0,0,0,https://github.com/x-haose/hs-m3u8,"Lenient HLS playlist parser that normalizes keys, IVs, init sections and byte ranges per segment"
+2026-12-03T09:41:00.028239Z,hs-m3u8-subtitle,0.1.0,0,0,https://github.com/x-haose/hs-m3u8,"WebVTT parsing with HLS X-TIMESTAMP-MAP, and SRT / WebVTT / mov_text output"
+2026-12-03T09:41:01.467344Z,hs-m3u8-sysproxy,0.1.0,0,0,https://github.com/x-haose/hs-m3u8,"Read the operating system's proxy settings as stored: macOS SystemConfiguration, Windows Internet Settings"
+2026-12-03T09:41:05.090809Z,hs-m3u8-remux,0.1.0,0,0,https://github.com/x-haose/hs-m3u8,"Stream-copy HLS track files (TS / fMP4 / packed audio) or whole media files into a single MP4 or Matroska file, via a statically linked FFmpeg"
+2026-12-03T09:42:48.757247Z,pdftext,0.2.1,0,0,https://github.com/Ryan-Sayer/pdftext,"Extract text from PDFs in pure Rust, with the position of every letter, the words and lines they form, and the table lines drawn on the page. Reads encrypted PDFs too."
+2026-12-03T09:42:59.294699Z,excel,0.1.1,0,0,https://github.com/Ryan-Sayer/excel,"Read, write and edit Excel workbooks (.xlsx, .xlsm, .xls) in pure Rust. Edits keep everything else in the file untouched."
+2026-12-03T09:43:17.086813Z,neo-actors,0.23.0,0,0,https://github.com/r3e-network/neo-rs,"Generic asynchronous actor runtime (Actor, ActorRef, ActorSystem, Mailbox, Scheduler, EventStream)"
+2026-12-03T09:47:52.140179Z,jackline-budget,0.1.0-alpha.2,0,0,https://github.com/fakiolinho/jackline,"Hard budgets for AI agents: worst-case cost reservation across money, tokens, steps and time. Part of Jackline."
+2026-12-03T09:47:52.991662Z,jackline-policy,0.1.0-alpha.2,0,0,https://github.com/fakiolinho/jackline,"Capabilities, labels and data-flow rules for AI agent tool calls. Part of Jackline."
+2026-12-03T09:47:55.74929Z,jackline-core,0.1.0-alpha.2,0,0,https://github.com/fakiolinho/jackline,"Jackline's sans-IO enforcement kernel for AI agents: budgets, capabilities, labels, approvals and a hash-chained effect log."
+2026-12-03T09:47:57.024033Z,jackline-journal,0.1.0-alpha.2,0,0,https://github.com/fakiolinho/jackline,"SQLite journal for Jackline runs: hash-chained, replayable, crash-safe."
+2026-12-03T09:48:56.623364Z,steery-guest,0.1.0,0,0,https://github.com/steery-dev/server,"Typed Steery guest SDK for Circlet WebAssembly functions: generated catalog operations, wire schemas, and structured error handling."
+2026-12-03T09:49:10.438243Z,zenith-motion,0.3.0,0,0,https://github.com/zenitheditor/zenith,"Deterministic timeline compilation, reverse-step evaluation, Morph planning, and HTML export IR for Zenith."
+2026-12-03T09:49:26.751037Z,richview-chart,0.1.0,0,0,,"The chart engine behind RichView chart blocks: one geometry model per chart, drawn as SVG and by the browser runtime."
+2026-12-03T09:49:30.124653Z,richview-chart-spec,0.1.0,0,0,,"Pure chart vocabulary, validation and preparation for RichView"
+2026-12-03T09:49:33.609484Z,richview-charts,0.1.0,0,0,,Draw RichView charts from rows and typed data in Rust
+2026-12-03T09:49:38.622357Z,jackline,0.0.1,0,0,https://github.com/fakiolinho/jackline,"A safety line for AI agents: budgets, permissions, data-flow policy and a replayable journal. Planning stage, not usable yet."
+2026-12-03T09:50:09.565122Z,jflib-formats,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"bounded JSON, typed JSON records, an XML subset and the text encodings of the web and of old files"
+2026-12-03T09:51:34.742483Z,cargobay-tui,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,The Cargobay IDE's terminal UI front end.
+2026-12-03T09:51:44.002141Z,jflib-cidmap,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"The predefined CMaps of Adobe's Chinese, Japanese and Korean character collections and their CID to Unicode tables, for JFLib"
+2026-12-03T09:51:51.653057Z,hs-m3u8-core,0.1.0,0,0,https://github.com/x-haose/hs-m3u8,"HLS download engine: planning, concurrent segment fetching, AES-128 decryption with verification, resumable work directories, and remuxing into MP4 or Matroska"
+2026-12-03T09:51:53.800199Z,jflib-dxf,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"DXF import (ASCII): tables, blocks and entities of model space, without a GPU"
+2026-12-03T09:51:59.278045Z,jflib-geom,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"Deterministic modelling kernel: indexed meshes from primitives, profiles and operations, with checks"
+2026-12-03T09:52:10.272397Z,jflib-physics,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"Collision, deterministic queries and rigid bodies with joints for games"
+2026-12-03T09:54:12.312276Z,embedded-search-for-laravel-rust,0.1.0,0,0,https://github.com/swissrust/embedded-search-for-laravel-rust,"A search engine inside your Laravel for Rust application: typo-tolerant, ranked full-text search for the framework's search, with no service to run."
+2026-12-03T09:54:18.271883Z,malware-scanner-for-laravel-rust,0.1.0,0,0,https://github.com/swissrust/malware-scanner-for-laravel-rust,"Malware scanning for Laravel for Rust applications: refuse harmful uploads before they are stored, and scan your storage, with ClamAV and built-in checks."
+2026-12-03T09:54:38.842245Z,shiguredo_zstd,2026.1.0-canary.0,0,0,https://github.com/shiguredo/zstd-rs,Zstandard (RFC 8878) Library
+2026-12-03T09:59:32.104881Z,ergo-sbe-inspect,0.1.43,0,0,https://github.com/mimran1980/ergon,"Decode SBE bytes at run time with no compile step: load many schemas, detect which message and framing the bytes hold, and print them with the evidence"
+2026-12-03T09:59:41.08039Z,ergo-aeron-tools,0.1.43,0,0,https://github.com/mimran1980/ergon,"Read an Aeron media driver's counters, streams, errors and loss without a client, or join a stream through a guarded embedded driver: a front-end-free core, a command line and a terminal UI (ergo-aer…"
+2026-12-03T10:00:01.339306Z,vsql-sea-orm,1.9.2,0,0,https://github.com/elliotchance/vsql-rust,"SeaORM for vsql, an embedded SQL database"
+2026-12-03T10:02:34.859562Z,cargobay-ui,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's UI toolkit: widget tree, layout, focus, the jabbott.dev theme, draw lists and accessibility tree."
+2026-12-03T10:02:44.623713Z,jflib-x509,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"X.509 certificates in plain Rust for JFLib: strict parsing, path validation, a private CA's builder"
+2026-12-03T10:08:28.0585Z,asqueel-migration,0.4.0,0,0,https://github.com/asqueel-org/asqueel-migration-rs,Rust port of the Asqueel migrator asqueel-migration 0.4.0
+2026-12-03T10:13:20.672925Z,jflib-diagram-core,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"the diagram model: ShapeSheet cells, formulas, geometry, routing and layout"
+2026-12-03T10:13:36.672079Z,cargobay-editor,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's editor: editor view, commands, modal keymaps, vim mode and panels."
+2026-12-03T10:20:55.280751Z,shrincs,0.0.1,0,0,,Scaffold for a Rust implementation of the draft SHRINCS hash-based signature scheme

@@ -8,60 +8,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 09:19 UTC
+## Latest list — 2026-12-03 10:21 UTC
 
-New crates published between 2026-12-03 08:22 UTC and 2026-12-03 09:19 UTC.
+New crates published between 2026-12-03 09:19 UTC and 2026-12-03 10:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-03T09-19-59-073426Z.csv)
+[Full CSV](data/new-crates-2026-12-03T10-21-31-847152Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-03 08:24:15 | [upgrade-anything](https://crates.io/crates/upgrade-anything) | 0.1.0 | 0 | Upgrade Python and Node dependencies one version at a time with regression and… |
-| 2026-12-03 08:24:28 | [cargobay-mobile](https://crates.io/crates/cargobay-mobile) | 0.1.0 | 0 | Android and iOS builds, signing, verification and devices for the Cargobay IDE. |
-| 2026-12-03 08:25:46 | [rustblade-laravel](https://crates.io/crates/rustblade-laravel) | 0.1.0 | 0 | RustBlade (.blade.rs) templates for the Laravel Rust framework |
-| 2026-12-03 08:25:47 | [mf4_parse](https://crates.io/crates/mf4_parse) | 0.1.0 | 0 | Reader and writer for MF4 (ASAM MDF 4) measurement data files |
-| 2026-12-03 08:26:13 | [chhankitek](https://crates.io/crates/chhankitek) | 0.1.0 | 0 | Khmer Lunar Calendar (Chhankitek) for Rust and Laravel for Rust. |
-| 2026-12-03 08:26:30 | [veilmark-recover](https://crates.io/crates/veilmark-recover) | 0.1.1 | 0 | Estimate and undo crop/scale attacks by multi-scale template matching against t… |
-| 2026-12-03 08:26:54 | [veilmark-wasm](https://crates.io/crates/veilmark-wasm) | 0.1.1 | 0 | WebAssembly bindings for veilmark-core (wasm-bindgen) |
-| 2026-12-03 08:27:21 | [veilmark-cli](https://crates.io/crates/veilmark-cli) | 0.1.1 | 0 | Command-line forensics tool: embed, extract, inspect, bench, attack, recover, r… |
-| 2026-12-03 08:27:51 | [parallax-widgets](https://crates.io/crates/parallax-widgets) | 0.4.0 | 0 | Stylable widgets for GPUI: select, combobox, popover, tooltip, menu, dialog, sh… |
-| 2026-12-03 08:29:50 | [deepstrike-kernel](https://crates.io/crates/deepstrike-kernel) | 0.3.0 | 0 | DeepStrike v0.3 pure, zero-I/O run microkernel |
-| 2026-12-03 08:29:56 | [deepstrike-runtime](https://crates.io/crates/deepstrike-runtime) | 0.3.0 | 0 | DeepStrike v0.3 unified durable persistence and Always-On runtime |
-| 2026-12-03 08:30:00 | [deepstrike-store-sqlite](https://crates.io/crates/deepstrike-store-sqlite) | 0.3.0 | 0 | Optional SQLite WAL storage backend for DeepStrike ds-runtime |
-| 2026-12-03 08:30:13 | [limebase](https://crates.io/crates/limebase) | 0.1.0 | 0 | Embedded Turso databases with object-store durability |
-| 2026-12-03 08:30:33 | [rustblade-cli](https://crates.io/crates/rustblade-cli) | 0.1.0 | 0 | Check RustBlade templates, and report on and migrate Laravel Blade templates to… |
-| 2026-12-03 08:31:35 | [jitpomi-typedb-protocol](https://crates.io/crates/jitpomi-typedb-protocol) | 3.13.4 | 0 | JITPOMI-maintained compatibility build of typedb-protocol for DogRS. |
-| 2026-12-03 08:34:54 | [openui-lang](https://crates.io/crates/openui-lang) | 0.1.1 | 0 | OpenUI Lang in Rust: parser, streaming parser, evaluator, runtime, edit merge a… |
-| 2026-12-03 08:35:17 | [cargobay-regex](https://crates.io/crates/cargobay-regex) | 0.1.0 | 0 | Linear-time regular expressions for the Cargobay IDE. |
-| 2026-12-03 08:41:35 | [jitpomi-typedb-driver](https://crates.io/crates/jitpomi-typedb-driver) | 3.13.6 | 0 | JITPOMI-maintained compatibility build of typedb-driver for DogRS. |
-| 2026-12-03 08:46:07 | [cargobay-rpc](https://crates.io/crates/cargobay-rpc) | 0.1.0 | 0 | JSON-RPC transport for the Cargobay IDE, with LSP, DAP and Cargobay Agent Proto… |
-| 2026-12-03 08:48:57 | [libnftables-rs](https://crates.io/crates/libnftables-rs) | 0.1.0 | 0 | Safe wrapper and low level FFI bindings for libnftables. |
-| 2026-12-03 08:49:23 | [neo-codec](https://crates.io/crates/neo-codec) | 0.23.0 | 0 | IO operations and data structures for the Neo blockchain |
-| 2026-12-03 08:51:35 | [jitpomi-typeql](https://crates.io/crates/jitpomi-typeql) | 3.15.0 | 0 | JITPOMI-maintained compatibility build of typeql for DogRS. |
-| 2026-12-03 08:53:57 | [doppler](https://crates.io/crates/doppler) | 0.0.0 | 0 | Doppler feeds: the account format, the program that writes it, and the reads th… |
-| 2026-12-03 08:54:13 | [doppler-sdk](https://crates.io/crates/doppler-sdk) | 0.0.0 | 0 | Rust client for Doppler feeds: load a manifest, deploy once, update and read. |
-| 2026-12-03 08:56:58 | [cargobay-syntax](https://crates.io/crates/cargobay-syntax) | 0.1.0 | 0 | Lexers for Rust, Markdown and TOML, language packs, brackets and indentation fo… |
-| 2026-12-03 08:58:34 | [sid-harness](https://crates.io/crates/sid-harness) | 0.1.0 | 0 | A general-purpose agent harness: observe, plan, act, verify. |
-| 2026-12-03 09:05:20 | [otf-2d-engine-color](https://crates.io/crates/otf-2d-engine-color) | 0.1.0 | 0 | Colour spaces and blend math for the 2D-Engine vector graphics engine. |
-| 2026-12-03 09:05:26 | [otf-2d-engine-geom](https://crates.io/crates/otf-2d-engine-geom) | 0.1.0 | 0 | Geometry primitives for the 2D-Engine vector graphics engine. |
-| 2026-12-03 09:05:31 | [leastward](https://crates.io/crates/leastward) | 0.0.1 | 0 | Reserved for the Rust core of Leastward (authorization of AI agent tool calls). |
-| 2026-12-03 09:05:33 | [otf-2d-engine-scene](https://crates.io/crates/otf-2d-engine-scene) | 0.1.0 | 0 | Immutable scene IR and encoder for the 2D-Engine vector graphics engine. |
-| 2026-12-03 09:06:03 | [zibal](https://crates.io/crates/zibal) | 0.1.0 | 0 | Unofficial client for Zibal: payment gateway, PolPay, payment platform, corpora… |
-| 2026-12-03 09:07:11 | [protobuf-varint-deframer](https://crates.io/crates/protobuf-varint-deframer) | 0.1.0 | 0 | Incremental push state machine for framing varint (LEB128) length-prefixed stre… |
-| 2026-12-03 09:07:50 | [cargobay-sys](https://crates.io/crates/cargobay-sys) | 0.1.0 | 0 | Hand-written raw FFI declarations for the Cargobay IDE: libc, X11, AppKit, Win3… |
-| 2026-12-03 09:08:47 | [inl-ort](https://crates.io/crates/inl-ort) | 0.1.0 | 0 | Learned-sparse (SPLADE) encoder on ONNX Runtime: DirectML FP16 on Windows GPUs,… |
-| 2026-12-03 09:11:18 | [aureole-devtools-app](https://crates.io/crates/aureole-devtools-app) | 0.0.1-beta.4 | 0 | Aureole 的开发工具窗口：连上运行中的应用，看元素、事件、动画、帧和信号，现场改属性和值 |
-| 2026-12-03 09:11:54 | [rocos-code](https://crates.io/crates/rocos-code) | 0.1.0 | 0 | Run coding agents (Claude Code, Codex, Gemini CLI, ...) on remote hosts and dri… |
-| 2026-12-03 09:12:50 | [aureole-icons](https://crates.io/crates/aureole-icons) | 0.0.1-beta.4 | 0 | Aureole 的图标包：两千多个线条图标，写名字就能用，颜色跟着文字 |
-| 2026-12-03 09:12:57 | [aureole-kit](https://crates.io/crates/aureole-kit) | 0.0.1-beta.4 | 0 | Aureole 的组件包：应用外壳、页面、设置分组、列表、标签页、对话框、轻提示、菜单、表单、抽屉、树、命令面板，一行样式都不用写就能搭出应用 |
-| 2026-12-03 09:13:02 | [aureole-theme](https://crates.io/crates/aureole-theme) | 0.0.1-beta.4 | 0 | Aureole 的外观包：给基础控件和组件换一套样子，侧栏、内容区、分组、控件、圆角、强调色自由组合 |
-| 2026-12-03 09:14:15 | [boltz-agui](https://crates.io/crates/boltz-agui) | 0.1.0 | 0 | AG-UI (Agent-User Interaction) protocol SDK: typed events, messages and run inp… |
-| 2026-12-03 09:14:30 | [sofi-types](https://crates.io/crates/sofi-types) | 0.1.0 | 0 | Shared types of sofi; internal, re-exported by `sofi` |
-| 2026-12-03 09:14:32 | [sofi](https://crates.io/crates/sofi) | 0.1.0 | 0 | Rust types from a Custom Elements Manifest: the build-script API |
-| 2026-12-03 09:14:32 | [sofi-core](https://crates.io/crates/sofi-core) | 0.1.0 | 0 | The pure part of the sofi binary: everything except the real world |
-| 2026-12-03 09:14:35 | [sofi-cli](https://crates.io/crates/sofi-cli) | 0.1.0 | 0 | The sofi command: Rust types from a Custom Elements Manifest |
-| 2026-12-03 09:18:44 | [cargobay-platform](https://crates.io/crates/cargobay-platform) | 0.1.0 | 0 | The Cargobay IDE's safe OS layer: windows, events, presenting, clipboard, termi… |
-| 2026-12-03 09:19:52 | [emberwave-wgpu](https://crates.io/crates/emberwave-wgpu) | 0.20.0 | 0 | PyroWave decoder and encoder on the GPU, in wgpu/WGSL, on top of emberwave-core |
+| 2026-12-03 09:29:39 | [cargobay-term](https://crates.io/crates/cargobay-term) | 0.1.0 | 0 | VT parser and terminal grid for the Cargobay IDE. |
+| 2026-12-03 09:30:36 | [neo-cryptography](https://crates.io/crates/neo-cryptography) | 0.23.0 | 0 | Cryptographic utilities for Neo blockchain (hashing, ECC, signatures) |
+| 2026-12-03 09:31:33 | [neo-vm](https://crates.io/crates/neo-vm) | 0.23.0 | 0 | Neo Virtual Machine (NeoVM) runtime for neo-rs |
+| 2026-12-03 09:33:06 | [neo-storage](https://crates.io/crates/neo-storage) | 0.23.0 | 0 | Storage traits and abstractions for Neo blockchain |
+| 2026-12-03 09:33:29 | [neo-smart-contract](https://crates.io/crates/neo-smart-contract) | 0.23.0 | 0 | Smart contract application engine, manifests, and storage for neo-rs |
+| 2026-12-03 09:36:33 | [laradebug](https://crates.io/crates/laradebug) | 0.0.1 | 0 | Runs Laradebug requests inside Laravel for Rust applications |
+| 2026-12-03 09:36:37 | [neo-native-contracts](https://crates.io/crates/neo-native-contracts) | 0.23.0 | 0 | Native contract definitions and metadata for neo-rs |
+| 2026-12-03 09:40:36 | [cargobay-text](https://crates.io/crates/cargobay-text) | 0.1.0 | 0 | The Cargobay IDE's text engine: rope, positions (UTF-16 too), selections, trans… |
+| 2026-12-03 09:40:36 | [cargobay-toolchain](https://crates.io/crates/cargobay-toolchain) | 0.1.0 | 0 | The Cargobay IDE's managed tools: descriptors, detection, installs, downloads,… |
+| 2026-12-03 09:40:43 | [canic-coordinator](https://crates.io/crates/canic-coordinator) | 0.299.0 | 0 | Canic fleet membership coordinator |
+| 2026-12-03 09:40:44 | [laravel-ticket](https://crates.io/crates/laravel-ticket) | 0.1.0 | 0 | Support tickets with messages, categories, and labels for Laravel Rust applicat… |
+| 2026-12-03 09:40:50 | [laravisit](https://crates.io/crates/laravisit) | 0.1.0 | 0 | Track page views and visitors on Laravel Rust models, then rank them by popular… |
+| 2026-12-03 09:40:56 | [laravel-turnstile](https://crates.io/crates/laravel-turnstile) | 0.1.0 | 0 | Cloudflare Turnstile CAPTCHA for Laravel Rust: a siteverify client, a validatio… |
+| 2026-12-03 09:40:57 | [hs-m3u8-ffmpeg-sys](https://crates.io/crates/hs-m3u8-ffmpeg-sys) | 0.1.0 | 0 | Raw FFI bindings to the parts of FFmpeg 9.0 (libavformat, libavcodec, libavutil… |
+| 2026-12-03 09:40:59 | [hs-m3u8-hls](https://crates.io/crates/hs-m3u8-hls) | 0.1.0 | 0 | Lenient HLS playlist parser that normalizes keys, IVs, init sections and byte r… |
+| 2026-12-03 09:41:00 | [hs-m3u8-subtitle](https://crates.io/crates/hs-m3u8-subtitle) | 0.1.0 | 0 | WebVTT parsing with HLS X-TIMESTAMP-MAP, and SRT / WebVTT / mov_text output |
+| 2026-12-03 09:41:01 | [hs-m3u8-sysproxy](https://crates.io/crates/hs-m3u8-sysproxy) | 0.1.0 | 0 | Read the operating system's proxy settings as stored: macOS SystemConfiguration… |
+| 2026-12-03 09:41:05 | [hs-m3u8-remux](https://crates.io/crates/hs-m3u8-remux) | 0.1.0 | 0 | Stream-copy HLS track files (TS / fMP4 / packed audio) or whole media files int… |
+| 2026-12-03 09:42:48 | [pdftext](https://crates.io/crates/pdftext) | 0.2.1 | 0 | Extract text from PDFs in pure Rust, with the position of every letter, the wor… |
+| 2026-12-03 09:42:59 | [excel](https://crates.io/crates/excel) | 0.1.1 | 0 | Read, write and edit Excel workbooks (.xlsx, .xlsm, .xls) in pure Rust. Edits k… |
+| 2026-12-03 09:43:17 | [neo-actors](https://crates.io/crates/neo-actors) | 0.23.0 | 0 | Generic asynchronous actor runtime (Actor, ActorRef, ActorSystem, Mailbox, Sche… |
+| 2026-12-03 09:47:52 | [jackline-budget](https://crates.io/crates/jackline-budget) | 0.1.0-alpha.2 | 0 | Hard budgets for AI agents: worst-case cost reservation across money, tokens, s… |
+| 2026-12-03 09:47:52 | [jackline-policy](https://crates.io/crates/jackline-policy) | 0.1.0-alpha.2 | 0 | Capabilities, labels and data-flow rules for AI agent tool calls. Part of Jackl… |
+| 2026-12-03 09:47:55 | [jackline-core](https://crates.io/crates/jackline-core) | 0.1.0-alpha.2 | 0 | Jackline's sans-IO enforcement kernel for AI agents: budgets, capabilities, lab… |
+| 2026-12-03 09:47:57 | [jackline-journal](https://crates.io/crates/jackline-journal) | 0.1.0-alpha.2 | 0 | SQLite journal for Jackline runs: hash-chained, replayable, crash-safe. |
+| 2026-12-03 09:48:56 | [steery-guest](https://crates.io/crates/steery-guest) | 0.1.0 | 0 | Typed Steery guest SDK for Circlet WebAssembly functions: generated catalog ope… |
+| 2026-12-03 09:49:10 | [zenith-motion](https://crates.io/crates/zenith-motion) | 0.3.0 | 0 | Deterministic timeline compilation, reverse-step evaluation, Morph planning, an… |
+| 2026-12-03 09:49:26 | [richview-chart](https://crates.io/crates/richview-chart) | 0.1.0 | 0 | The chart engine behind RichView chart blocks: one geometry model per chart, dr… |
+| 2026-12-03 09:49:30 | [richview-chart-spec](https://crates.io/crates/richview-chart-spec) | 0.1.0 | 0 | Pure chart vocabulary, validation and preparation for RichView |
+| 2026-12-03 09:49:33 | [richview-charts](https://crates.io/crates/richview-charts) | 0.1.0 | 0 | Draw RichView charts from rows and typed data in Rust |
+| 2026-12-03 09:49:38 | [jackline](https://crates.io/crates/jackline) | 0.0.1 | 0 | A safety line for AI agents: budgets, permissions, data-flow policy and a repla… |
+| 2026-12-03 09:50:09 | [jflib-formats](https://crates.io/crates/jflib-formats) | 0.2.2 | 0 | bounded JSON, typed JSON records, an XML subset and the text encodings of the w… |
+| 2026-12-03 09:51:34 | [cargobay-tui](https://crates.io/crates/cargobay-tui) | 0.1.0 | 0 | The Cargobay IDE's terminal UI front end. |
+| 2026-12-03 09:51:44 | [jflib-cidmap](https://crates.io/crates/jflib-cidmap) | 0.2.2 | 0 | The predefined CMaps of Adobe's Chinese, Japanese and Korean character collecti… |
+| 2026-12-03 09:51:51 | [hs-m3u8-core](https://crates.io/crates/hs-m3u8-core) | 0.1.0 | 0 | HLS download engine: planning, concurrent segment fetching, AES-128 decryption… |
+| 2026-12-03 09:51:53 | [jflib-dxf](https://crates.io/crates/jflib-dxf) | 0.2.2 | 0 | DXF import (ASCII): tables, blocks and entities of model space, without a GPU |
+| 2026-12-03 09:51:59 | [jflib-geom](https://crates.io/crates/jflib-geom) | 0.2.2 | 0 | Deterministic modelling kernel: indexed meshes from primitives, profiles and op… |
+| 2026-12-03 09:52:10 | [jflib-physics](https://crates.io/crates/jflib-physics) | 0.2.2 | 0 | Collision, deterministic queries and rigid bodies with joints for games |
+| 2026-12-03 09:54:12 | [embedded-search-for-laravel-rust](https://crates.io/crates/embedded-search-for-laravel-rust) | 0.1.0 | 0 | A search engine inside your Laravel for Rust application: typo-tolerant, ranked… |
+| 2026-12-03 09:54:18 | [malware-scanner-for-laravel-rust](https://crates.io/crates/malware-scanner-for-laravel-rust) | 0.1.0 | 0 | Malware scanning for Laravel for Rust applications: refuse harmful uploads befo… |
+| 2026-12-03 09:54:38 | [shiguredo_zstd](https://crates.io/crates/shiguredo_zstd) | 2026.1.0-canary.0 | 0 | Zstandard (RFC 8878) Library |
+| 2026-12-03 09:59:32 | [ergo-sbe-inspect](https://crates.io/crates/ergo-sbe-inspect) | 0.1.43 | 0 | Decode SBE bytes at run time with no compile step: load many schemas, detect wh… |
+| 2026-12-03 09:59:41 | [ergo-aeron-tools](https://crates.io/crates/ergo-aeron-tools) | 0.1.43 | 0 | Read an Aeron media driver's counters, streams, errors and loss without a clien… |
+| 2026-12-03 10:00:01 | [vsql-sea-orm](https://crates.io/crates/vsql-sea-orm) | 1.9.2 | 0 | SeaORM for vsql, an embedded SQL database |
+| 2026-12-03 10:02:34 | [cargobay-ui](https://crates.io/crates/cargobay-ui) | 0.1.0 | 0 | The Cargobay IDE's UI toolkit: widget tree, layout, focus, the jabbott.dev them… |
+| 2026-12-03 10:02:44 | [jflib-x509](https://crates.io/crates/jflib-x509) | 0.2.2 | 0 | X.509 certificates in plain Rust for JFLib: strict parsing, path validation, a… |
+| 2026-12-03 10:08:28 | [asqueel-migration](https://crates.io/crates/asqueel-migration) | 0.4.0 | 0 | Rust port of the Asqueel migrator asqueel-migration 0.4.0 |
+| 2026-12-03 10:13:20 | [jflib-diagram-core](https://crates.io/crates/jflib-diagram-core) | 0.2.2 | 0 | the diagram model: ShapeSheet cells, formulas, geometry, routing and layout |
+| 2026-12-03 10:13:36 | [cargobay-editor](https://crates.io/crates/cargobay-editor) | 0.1.0 | 0 | The Cargobay IDE's editor: editor view, commands, modal keymaps, vim mode and p… |
+| 2026-12-03 10:20:55 | [shrincs](https://crates.io/crates/shrincs) | 0.0.1 | 0 | Scaffold for a Rust implementation of the draft SHRINCS hash-based signature sc… |
 
 ## Data source
 
