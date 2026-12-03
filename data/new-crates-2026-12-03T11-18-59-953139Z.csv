@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T10:24:01.9421Z,jflib-diagram-io,0.2.2,0,0,https://github.com/JFLibrary/JFLib,Visio file formats (the VSDX family) and diagram exports
+2026-12-03T10:24:38.016806Z,cargobay-gui,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,The Cargobay IDE's native GUI front end.
+2026-12-03T10:25:08.534039Z,axross-files-matrix,0.1.0,0,0,https://github.com/c0decave/axross-files-matrix,"The data on your mountpoints as a 3D city you fly through, Matrix style: local disks, every mount and axross's remote backends, with real file access"
+2026-12-03T10:29:49.608155Z,cant-proxy,0.0.18,0,0,https://github.com/cantainer/cantainer,The filtering CONNECT proxy behind Cantainer's network allow lists.
+2026-12-03T10:32:41.577492Z,kasanagi,0.19.0,0,0,https://github.com/2youg1/sprawling-agents,"Project-scoped identity, publication authorization and the Kasanagi stdio MCP endpoint"
+2026-12-03T10:34:28.85773Z,jflib-sheet-io,0.2.2,0,0,https://github.com/JFLibrary/JFLib,XLSX and CSV import and export: workbooks and delimited text as typed tables
+2026-12-03T10:35:40.398665Z,cargobay-vcs,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Git for the Cargobay IDE, through the managed git command line."
+2026-12-03T10:44:43.285602Z,ecommerce,0.1.0,0,0,,"Create a complete e-commerce website (GP247, built on Laravel for Rust) with one command: `ecommerce new my-shop`"
+2026-12-03T10:45:24.66534Z,jflib-img-jbig2,0.2.2,0,0,https://github.com/JFLibrary/JFLib,JBIG2 decoder
+2026-12-03T10:45:37.9997Z,livekit-session,0.0.0,0,0,https://github.com/livekit/rust-sdks,Agent sessions for the LiveKit Rust SDK
+2026-12-03T10:46:45.441486Z,cargobay-workspace,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Folders, trust, settings, files, watching, search, buffers and sessions for the Cargobay IDE."
+2026-12-03T10:50:29.388819Z,kabinet,0.0.1,0,0,https://github.com/kabinethq/kabinet,"Admin panels and business applications for Laravel Rust. Placeholder, work in progress."
+2026-12-03T10:56:19.196911Z,kanok-gpu,0.7.0,0,0,https://github.com/kfuangsung/kanok,"CUDA versions of kanok's algorithms, with kernels written in Rust (cuTile)"
+2026-12-03T10:56:26.165348Z,jflib-img-jp2,0.2.2,0,0,https://github.com/JFLibrary/JFLib,JPEG 2000 decoder
+2026-12-03T10:57:52.884959Z,cargobay,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Cargobay, an IDE for Rust and Markdown with a native GUI and managed toolchains, built with no third-party code."
+2026-12-03T10:58:21.253862Z,s-cart,0.1.0,0,0,,"Create a complete e-commerce website (GP247, built on Laravel for Rust) with one command: `ecommerce new my-shop`"
+2026-12-03T10:59:44.486005Z,rustflake-client,0.1.0,0,0,https://github.com/yakenator/rustflake,"Rust client for YakLake and Snowflake (beta) — unofficial, community-driven"
+2026-12-03T11:02:57.641443Z,laravel-telegraph,0.1.0,0,0,https://github.com/pepperfm/laravel-telegraph,Fluent Telegram bot integration for Laravel Rust
+2026-12-03T11:03:20.843525Z,rust-cordis-process,0.1.11,0,0,https://github.com/yun1091724578/rust-cordis,"Out-of-process Tier-3 supervised subprocess carrier for Cordis (NDJSON stdio, OS process-tree & resource-limit isolation, zero core/abi changes)"
+2026-12-03T11:05:13.087439Z,cortexa-aws-errors,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Compact, redacted AWS SDK error contracts and retryability types for cortexa-rust-aws."
+2026-12-03T11:05:43.832631Z,cortexa-aws-core,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Core runtime for cortexa-rust-aws: SigV4, credentials, HTTP transport, retries, pagination, waiters, batching, and Typestate resources."
+2026-12-03T11:06:06.75584Z,cortexa-aws-protocols,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Wire protocol codecs (REST-XML, AWS-JSON 1.0, EC2-Query) for cortexa-rust-aws."
+2026-12-03T11:06:51.638971Z,cortexa-aws-s3,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Amazon S3 REST-XML resource client, paginators, DeleteObjects batch, and non-blocking waiters for cortexa-rust-aws."
+2026-12-03T11:07:01.045206Z,jflib-netchan,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"Message channels for games: UDP with sequence numbers and acks, WebSocket, the browser's network"
+2026-12-03T11:07:11.708477Z,cortexa-aws-dynamodb,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Amazon DynamoDB AWS-JSON 1.0 resource client, paginators, BatchWrite/BatchGet with UnprocessedItems retry, and non-blocking waiters."
+2026-12-03T11:07:23.16104Z,elua-icons,0.1.0,0,0,,"elua's own filled icon set: about 50 single-colour SVGs on a 32-unit grid, by name, ready to place at any size and colour."
+2026-12-03T11:07:42.689162Z,elua-sdk,0.1.0,0,0,,"Sign in with elua, licences and feedback for apps published on elua."
+2026-12-03T11:08:06.237176Z,elua-ui,0.1.0,0,0,,"One look for every elua app: palette, liquid glass, motion, type, controls and the window, drawn with egui."
+2026-12-03T11:08:21.768811Z,elua-account,0.1.0,0,0,,"One elua account for every elua app: sign in once, signed in everywhere on this PC."
+2026-12-03T11:08:37.42928Z,elua-design,0.1.0,0,0,,"Ready-made egui components for elua apps, each in several visual styles: Elua (the default, drawn by elua-ui), Apple, Flat, Neumorphism, Glassmorphism, and any you add."
+2026-12-03T11:10:25.171879Z,rmrtd,0.1.0,0,0,https://github.com/reallyme/rmrtd,"Rust facade for ICAO travel document parsing, verification, and chip protocols."
+2026-12-03T11:11:05.301555Z,realnative-google-sign-in,0.1.0-alpha.4,0,0,https://github.com/ovvyx/realnative,RealNative module: Sign in with Google on iOS (Google Sign-In SDK) and Android (Credential Manager).
+2026-12-03T11:11:10.246515Z,realnative-apple-sign-in,0.1.0-alpha.4,0,0,https://github.com/ovvyx/realnative,RealNative module: Sign in with Apple on iOS (AuthenticationServices) and Android (Apple web sign-in in an Auth Tab).
+2026-12-03T11:16:24.016227Z,square_avoider,0.1.0,0,0,https://github.com/Akheke/cli-gadget-gifts,It's a game where you use the WASD keys to control the @ symbol on the screen and avoid the squares that appear.
+2026-12-03T11:16:30.848442Z,cortexa-aws-ec2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Amazon EC2 EC2-Query resource client, paginators, instance batching, and non-blocking waiters."
+2026-12-03T11:17:14.445575Z,matrix_picker,0.1.0,0,0,https://github.com/Akheke/cli-gadget-gifts,"In this puzzle, several pairs of two random two-dimensional letters or numbers are displayed. Starting with the pair to the left of the given key, search for the same pair as the key, and when you fi…"
+2026-12-03T11:17:37.374418Z,jflib-game,0.2.2,0,0,https://github.com/JFLibrary/JFLib,"The game core: a world of entities and components, a fixed tick, input actions, cameras, the netcode"
