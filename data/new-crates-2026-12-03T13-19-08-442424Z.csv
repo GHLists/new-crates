@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T12:22:56.4807Z,docnook-core,0.1.0,0,0,https://github.com/ynishi/docnook,"Core (SDK) of docnook: A thin hosted store for reference material: any file, kept unchanged and addressed by SHA-256, for coding agents over MCP"
+2026-12-03T12:23:34.313624Z,docnook,0.1.0,0,0,https://github.com/ynishi/docnook,"A thin hosted store for reference material: any file, kept unchanged and addressed by SHA-256, for coding agents over MCP"
+2026-12-03T12:25:40.978926Z,cortexa-aws-secretsmanager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SECRETSMANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T12:29:14.632717Z,inertiaui-notifications-core,0.1.0-beta.1,0,0,https://github.com/inertiaui/notifications,Core library for Inertia Notifications for Laravel Rust
+2026-12-03T12:29:17.419325Z,inertiaui-notifications,0.1.0-beta.1,0,0,https://github.com/inertiaui/notifications,"Inertia Notifications for Laravel Rust: toasts, a notification center, preferences and Web Push for Inertia apps. The Laravel Rust counterpart of inertiaui/notifications."
+2026-12-03T12:32:30.856636Z,analytics-for-laravel-rust,0.2.0,0,0,https://github.com/swissrust/analytics-for-laravel-rust,"Self-hosted, privacy-friendly web analytics for Laravel for Rust applications: counted on the server without cookies, with real-user speed, events, goals, funnels, a dashboard, and tools for AI agent…"
+2026-12-03T12:32:31.932336Z,qvizz-core,0.1.0,0,0,https://github.com/xylium117/quanteon,"Core types for QVizz: ChartConfig, ChartData, Theme, Palette, RenderSpec, registries, and Backend trait"
+2026-12-03T12:32:44.172685Z,wrangle-hash,0.0.1,0,0,https://github.com/joennespreuwers/wrangle,Streaming hashers for Wrangle
+2026-12-03T12:32:44.916969Z,wrangle-io,0.0.1,0,0,https://github.com/joennespreuwers/wrangle,"Platform I/O for Wrangle: uncached reads, full flushes, aligned buffers"
+2026-12-03T12:32:46.716165Z,wrangle-core,0.0.1,0,0,https://github.com/joennespreuwers/wrangle,"Wrangle offload engine: scan, preflight, copy, verify"
+2026-12-03T12:32:47.894287Z,wrangle,0.0.1,0,0,https://github.com/joennespreuwers/wrangle,"Open-source, verified multi-destination media offload for DITs (camera cards to drives, ASC MHL)"
+2026-12-03T12:34:24.248093Z,sqlite-thin,0.1.0-rc.0,0,0,https://git.rust-bitcoin.org/thesimplekid/sqlite-thin,"A small, safe SQLite wrapper that accepts a wide libsqlite3-sys version range"
+2026-12-03T12:34:40.913179Z,ooo,0.0.0,0,0,https://github.com/uoxone/ooo,High-performance full-stack web framework in pure Rust (zero external crates).
+2026-12-03T12:34:52.075107Z,scmod,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,"Host-independent SCMOD manifests and bounded, verified distribution archives"
+2026-12-03T12:35:49.963783Z,qvizz-charts,0.1.0,0,0,https://github.com/xylium117/quanteon,"33 chart types across 8 categories (Distributions, Scatter, Time Series, Categorical, Statistical, Correlation, 3D/Surface, Financial, Specialized) with RenderSpec builders"
+2026-12-03T12:35:54.603338Z,cortexa-aws-kms,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KMS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T12:36:12.596781Z,sc-protocol,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,"Bounded, transport-independent SimCity 2013 application protocol codecs"
+2026-12-03T12:36:16.889721Z,sc-save,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,"Bounded EcoGame save inspection, city metadata and surgical map edits"
+2026-12-03T12:36:20.437548Z,cv_foi,0.1.1,0,0,https://github.com/cocohungandyaya/cv_foi,"A lightweight multi-scale subimage matching crate without OpenCV. One function, zero config, zero fluff---trades raw speed for dead-simple use."
+2026-12-03T12:36:21.608801Z,sc-launch,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,"Explicit, shell-free SimCity launch plans and process startup"
+2026-12-03T12:36:29.070767Z,qvizz-backends,0.1.0,0,0,https://github.com/xylium117/quanteon,"4 render backends for QVizz: SVG (resvg), Plotly JSON/HTML, Canvas 2D, WebGL2"
+2026-12-03T12:37:44.412875Z,qvizz-adapters,0.1.0,0,0,https://github.com/xylium117/quanteon,"Quanteon crate adapters: transforms quantcore, qdata, qallocation, qexec outputs into qvizz ChartData for visualization"
+2026-12-03T12:38:46.875162Z,qvizz,0.1.0,0,0,https://github.com/xylium117/quanteon,"Quantitative visualization: 33 chart types, 4 backends (SVG/Plotly/Canvas/WebGL), 4 frontends (Rust/CLI/Python/WASM), themes, Quanteon adapters"
+2026-12-03T12:40:01.02338Z,permission-for-laravel-rust,0.1.0,0,0,https://github.com/swissrust/permission-for-laravel-rust,"Roles and permissions for Laravel for Rust applications: roles are defined in code, who has them is kept in the database, and checks fit into policies."
+2026-12-03T12:40:58.190915Z,vexor-core,1.0.3-beta,0,0,https://github.com/davi-1337/vexor,"Vexor engine: mitmproxy bridge, flow store, repeater, intruder, AI reports and shared browser control"
+2026-12-03T12:41:06.979807Z,innoge-laravel-msgraph-mail,0.1.0,0,0,https://github.com/InnoGE/laravel-msgraph-mail-rust,Send Laravel Rust mail through the Microsoft Graph API
+2026-12-03T12:41:28.528498Z,vexor-server,1.0.3-beta,0,0,https://github.com/davi-1337/vexor,"Vexor local HTTP/WebSocket API, client, and MCP server"
+2026-12-03T12:41:49.884049Z,bitview_plugin_silent_payments,0.14.0,0,0,https://github.com/bitcoinresearchkit/mono,"BIP352 silent payments: each eligible transaction's tweak, the data wallets scan with, for Bitview"
+2026-12-03T12:41:50.154396Z,rufast,0.4.7,0,0,https://github.com/kangpcode/rufast,"Rufast full-stack cross-platform framework: unified controller, compiler, server, desktop and CLI"
+2026-12-03T12:41:50.297932Z,vexor-proxy,1.0.3-beta,0,0,https://github.com/davi-1337/vexor,"Vexor — AI-native intercepting web proxy CLI, headless daemon, and MCP server"
+2026-12-03T12:44:15.80121Z,mut-tracker,0.1.0,0,0,https://github.com/martinrupprecht/mut-tracker,A lightweight wrapper that tracks mutable accesses to an inner value.
+2026-12-03T12:44:51.31228Z,cube-proto,0.2.0,0,0,https://github.com/bjoernh/cube-proto,"Wire-protocol types (JSON requests, responses, events) and shared error types for the LED Cube 2.0 control plane."
+2026-12-03T12:45:49.370114Z,sashimi-for-laravel-rust,0.1.0,0,0,https://github.com/swissrust/sashimi-for-laravel-rust,"Models without a database for Laravel for Rust applications: rows that live in your code or in a JSON or CSV file, typed, indexed, and in memory."
+2026-12-03T12:45:52.05428Z,cortexa-aws-eventbridge,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EVENTBRIDGE service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T12:45:55.89204Z,cube-config,0.2.0,0,0,https://github.com/bjoernh/cube-proto,"TOML loaders and schema types for LED Cube 2.0 system.toml, app manifest.toml and param schema.toml."
+2026-12-03T12:46:07.543526Z,cube-presets,0.2.0,0,0,https://github.com/bjoernh/cube-proto,Preset TOML I/O for LED Cube 2.0 with flock-protected atomic writes and fsync ordering.
+2026-12-03T12:46:19.559513Z,cube-admin-client,0.2.0,0,0,https://github.com/bjoernh/cube-proto,"Async JSON-Lines client for the LED Cube 2.0 daemon's admin socket: handshake, request/response demux and event subscriptions."
+2026-12-03T12:48:05.639798Z,qvizz-wasm,0.1.0,0,0,https://github.com/xylium117/quanteon,WebAssembly bindings for QVizz via wasm-bindgen: exposes Rust charts to browser JavaScript
+2026-12-03T12:50:33.483487Z,key-value-for-laravel-rust,0.1.0,0,0,https://github.com/swissrust/key-value-for-laravel-rust,"A durable key-value store for Laravel for Rust applications: typed settings, counters, and markers that are kept in your database and must not be lost."
+2026-12-03T12:52:09.049067Z,wradio-c100-core,0.1.0,0,0,,"Async Rust DAB+ core for the wRadio C100 / Raontech-based USB DAB dongle (VID:PID 16c0:05dc), ported from the wradio-c100 C++ codebase."
+2026-12-03T12:52:30.619175Z,qvizz-python,0.1.0,0,0,https://github.com/xylium117/quanteon,Python bindings for QVizz via PyO3: exposes Rust charts as Python package 'qvizz'
+2026-12-03T12:54:30.817682Z,re_mirror,0.45.0,0,0,https://github.com/rerun-io/rerun,The axes along which a 2D scene is mirrored when it is shown in the ui
+2026-12-03T12:55:00.299935Z,llm-guard-proxy,0.1.0,0,0,https://github.com/mhrrmsmsk/llm-guard-proxy,"Single-binary semantic cache, cost guard, and fallback OpenAI-compatible LLM proxy"
+2026-12-03T12:55:18.456912Z,re_agent_tools,0.45.0,0,0,https://github.com/rerun-io/rerun,The interface between an LLM agent and the tools a host offers it.
+2026-12-03T12:55:22.316057Z,calcit-core,0.58.1,0,0,https://github.com/calcit-lang/calcit,"Core runtime, Cirru snapshot model, and preprocessor for Calcit"
+2026-12-03T12:55:25.295704Z,calcit-js,0.58.1,0,0,https://github.com/calcit-lang/calcit,JavaScript code generator for Calcit
+2026-12-03T12:55:28.080201Z,calcit-wasm,0.58.1,0,0,https://github.com/calcit-lang/calcit,WebAssembly and WASI code generator for Calcit
+2026-12-03T12:55:31.043741Z,calcit-cli,0.58.1,0,0,https://github.com/calcit-lang/calcit,"CLI command handlers, static analysis, diffing, and native FFI host injection for Calcit"
+2026-12-03T12:55:44.767963Z,cortexa-aws-cloudwatch,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDWATCH service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T12:58:58.67852Z,edgeai-cluster-traits,0.1.5,0,0,https://gitee.com/edgeai-infra/edgeai-cluster,Resource Management API
+2026-12-03T12:59:15.650116Z,edgeai-cluster-macros,0.1.5,0,0,https://gitee.com/edgeai-infra/edgeai-cluster,Resource Management API
+2026-12-03T13:02:03.731342Z,qvizz-cli,0.1.0,0,0,https://github.com/xylium117/quanteon,"Standalone CLI for QVizz: render charts from data files with config, list types/backends"
+2026-12-03T13:04:59.332077Z,e2etest-chroot,0.1.0,0,0,https://github.com/scylladb/e2etest-rs,Chroot manager for e2etest
+2026-12-03T13:05:33.142841Z,cubekit-macros,0.5.0,0,0,https://github.com/bjoernh/cubekit,"Proc-macros for cubekit (derive(Params), derive(ParamEnum), cubekit::main)."
+2026-12-03T13:05:53.54497Z,cortexa-aws-lambda,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LAMBDA service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T13:07:04.913138Z,graphon,0.0.1,0,0,https://github.com/gradium-ai/xn-ptts,Graphon streaming speech-to-text inference. Placeholder: the crate is released with ptts 0.9.0.
+2026-12-03T13:07:17.561122Z,doris,0.1.0,0,0,https://github.com/lowRISC/doris,Infrastructure Runner
+2026-12-03T13:08:19.283388Z,verimath,0.1.0-rc.59,0,0,https://github.com/hsreika/VeriMath,"Rust-native mathematical answer verification for model evaluation and training, with exact grading and structured diagnostics"
+2026-12-03T13:09:05.215588Z,edgeai-cluster-eventbus,0.1.5,0,0,https://gitee.com/edgeai-infra/edgeai-cluster,Resource Management API
+2026-12-03T13:10:39.771227Z,edgeai-axum-apiserver,0.1.5,0,0,https://gitee.com/edgeai-infra/edgeai-cluster,Resource Management API
+2026-12-03T13:13:28.324142Z,nexaloid-data,1.0.6,0,0,https://github.com/Nexaloid/Nexaloid,"Runtime data (dictionary, HMM and entity models) for the Nexaloid tokenizer"
+2026-12-03T13:14:06.840347Z,bevy_ui_debugger,0.1.4,0,0,https://github.com/ParkSnoopy/bevy_ui_debugger,Opt-in in-game overlay for annotating Bevy UI nodes with uniquely identified log lines
+2026-12-03T13:14:19.979934Z,kaikosdk,1.45.0,0,0,https://github.com/kaikodata/kaiko-rust-sdk,Rust client for the Kaiko gRPC market data API
+2026-12-03T13:15:04.868746Z,discovery-ai-core,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,"Core domain types, events, tool contract and output schema for the discovery harness"
+2026-12-03T13:15:07.3546Z,discovery-ai-llm,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,"Provider-neutral LLM layer (Anthropic, OpenAI-compatible, Claude Code CLI, mock) for the discovery harness"
+2026-12-03T13:15:09.918522Z,discovery-ai-integrations,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,"Integration transports for profiles: MCP client manager, command runner, HTTP, templating"
+2026-12-03T13:15:12.321606Z,discovery-ai-data,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,"Canonical data model on DuckDB: ingestion, features, segmentation, funnels, stats, data tools"
+2026-12-03T13:15:14.862479Z,discovery-ai-browser,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,"Experience taster: browser backends (Playwright MCP), browsing tools, transaction guard, draft injection"
+2026-12-03T13:15:48.110145Z,cortexa-aws-sfn,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SFN service client and resource abstractions for cortexa-rust-aws.

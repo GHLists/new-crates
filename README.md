@@ -8,56 +8,83 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 12:21 UTC
+## Latest list — 2026-12-03 13:19 UTC
 
-New crates published between 2026-12-03 11:18 UTC and 2026-12-03 12:21 UTC.
+New crates published between 2026-12-03 12:21 UTC and 2026-12-03 13:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-03T12-21-20-335068Z.csv)
+[Full CSV](data/new-crates-2026-12-03T13-19-08-442424Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-03 11:19:06 | [ipmapper-rs](https://crates.io/crates/ipmapper-rs) | 2.0.0 | 0 | Fast offline IP-to-country lookup in Rust using RIR data with bundled air-gappe… |
-| 2026-12-03 11:21:00 | [benchmark-for-laravel-rust](https://crates.io/crates/benchmark-for-laravel-rust) | 0.1.0 | 0 | Benchmarks and load tests for Laravel for Rust applications: measure routes and… |
-| 2026-12-03 11:23:39 | [jber](https://crates.io/crates/jber) | 1.0.0 | 0 | Turn Altium, KiCad and EasyEDA Gerber archives into fab-ready manufacturing sets |
-| 2026-12-03 11:24:05 | [kannadi-flow](https://crates.io/crates/kannadi-flow) | 0.2.0 | 0 | Read the text and each run's font from Word 97 to 2003 .doc and RTF files, and… |
-| 2026-12-03 11:25:43 | [cortexa-aws-sts](https://crates.io/crates/cortexa-aws-sts) | 0.1.0 | 0 | AWS STS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 11:28:05 | [jflib-pdf](https://crates.io/crates/jflib-pdf) | 0.2.2 | 0 | PDF writer (vector pages, font subsets, links, outlines, forms, encryption) and… |
-| 2026-12-03 11:29:12 | [proofmode-sign](https://crates.io/crates/proofmode-sign) | 0.14.0 | 0 | Signing and attestation for ProofMode: key attestation, App Attest, Play Integr… |
-| 2026-12-03 11:29:26 | [rcode-cli](https://crates.io/crates/rcode-cli) | 0.1.0 | 0 | Run coding agents (Claude Code, Codex, Gemini CLI, ...) on remote hosts and dri… |
-| 2026-12-03 11:30:36 | [cargo-rustpress](https://crates.io/crates/cargo-rustpress) | 0.1.0 | 0 | Create, build and package plugins and themes for the RustPress CMS |
-| 2026-12-03 11:32:12 | [laravel-rust-firebase](https://crates.io/crates/laravel-rust-firebase) | 0.1.0 | 0 | Firebase for Laravel for Rust: Auth, Cloud Messaging, Firestore, Realtime Datab… |
-| 2026-12-03 11:34:57 | [nocompiler-frontend](https://crates.io/crates/nocompiler-frontend) | 0.1.3 | 0 | The source frontend of `nocompiler compile`: builds C, C++ and Rust for RV64, g… |
-| 2026-12-03 11:35:44 | [cortexa-aws-sqs](https://crates.io/crates/cortexa-aws-sqs) | 0.1.0 | 0 | AWS SQS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 11:36:04 | [tokenfire-core](https://crates.io/crates/tokenfire-core) | 1.2.0 | 0 | Core token collection, ledger and badge rendering for tokenfire |
-| 2026-12-03 11:36:19 | [tokenfire](https://crates.io/crates/tokenfire) | 1.2.0 | 0 | Turn your AI coding token usage into an animated pixel badge for your GitHub pr… |
-| 2026-12-03 11:38:13 | [tomes](https://crates.io/crates/tomes) | 0.1.0 | 0 | Read books made with Quarto in the terminal |
-| 2026-12-03 11:38:44 | [jflib-diagram-view](https://crates.io/crates/jflib-diagram-view) | 0.2.2 | 0 | draws diagram pages (the display list of diagram_core) on render2d and gfx |
-| 2026-12-03 11:39:07 | [einbuergerungstest-deutschland](https://crates.io/crates/einbuergerungstest-deutschland) | 1.0.0 | 0 | Official Einbürgerungstest / Leben in Deutschland question catalogue (460 quest… |
-| 2026-12-03 11:40:12 | [proofmode-cli](https://crates.io/crates/proofmode-cli) | 0.14.0 | 0 | Capture, share, and preserve verifiable photos and videos |
-| 2026-12-03 11:40:35 | [crumbkit-client](https://crates.io/crates/crumbkit-client) | 0.6.4 | 0 | Reads another crumbkit tool's JSON documents and failure document into typed re… |
-| 2026-12-03 11:40:53 | [waysta](https://crates.io/crates/waysta) | 0.0.1 | 0 | The waysta crate. This initial release is a name placeholder; the project struc… |
-| 2026-12-03 11:41:22 | [serde-ryml](https://crates.io/crates/serde-ryml) | 0.1.0 | 0 | Serde support for YAML using the safe, no_std-capable ryml engine |
-| 2026-12-03 11:45:33 | [egui-frogquad](https://crates.io/crates/egui-frogquad) | 0.18.0 | 0 | Bindings between egui and frogquad |
-| 2026-12-03 11:45:38 | [cortexa-aws-sns](https://crates.io/crates/cortexa-aws-sns) | 0.1.0 | 0 | AWS SNS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 11:48:33 | [sqlx-orm](https://crates.io/crates/sqlx-orm) | 0.8.0 | 0 | A small, readable ORM, based on sqlx. |
-| 2026-12-03 11:49:17 | [jflib-game-render3d](https://crates.io/crates/jflib-game-render3d) | 0.2.2 | 0 | The bridge from the game core to render3d: entities with a mesh or a model as s… |
-| 2026-12-03 11:51:36 | [lamboot-capcheck](https://crates.io/crates/lamboot-capcheck) | 0.1.4 | 0 | Firmware/BIOS capability detection and verification tool. Discovers what the fi… |
-| 2026-12-03 11:51:38 | [lamboot-reader](https://crates.io/crates/lamboot-reader) | 0.1.2 | 0 | Reader and resolver for GRUB boot configuration (grub.cfg, /etc/default/grub, g… |
-| 2026-12-03 11:56:09 | [cortexa-aws-ssm](https://crates.io/crates/cortexa-aws-ssm) | 0.1.0 | 0 | AWS SSM service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 11:58:27 | [obf-agent-core](https://crates.io/crates/obf-agent-core) | 0.1.0 | 0 | Model, event, permission and host contracts for OpenBitFun agents |
-| 2026-12-03 12:00:04 | [obf-agent-providers](https://crates.io/crates/obf-agent-providers) | 0.1.0 | 0 | Built-in model transports for OpenBitFun agents |
-| 2026-12-03 12:02:58 | [wsl-doctor-probe](https://crates.io/crates/wsl-doctor-probe) | 0.3.0 | 0 | Read-only system probes for wsl-doctor |
-| 2026-12-03 12:03:00 | [wsl-doctor-doctor](https://crates.io/crates/wsl-doctor-doctor) | 0.3.0 | 0 | WSL2 checks over probe snapshots for wsl-doctor |
-| 2026-12-03 12:03:02 | [wsl-doctor-cockpit](https://crates.io/crates/wsl-doctor-cockpit) | 0.3.0 | 0 | Terminal UI for wsl-doctor: live resources and checks with fixes |
-| 2026-12-03 12:03:03 | [wsl-doctor-remedy](https://crates.io/crates/wsl-doctor-remedy) | 0.3.0 | 0 | Plan, apply and undo fixes for wsl-doctor findings |
-| 2026-12-03 12:03:05 | [wsl-doctor](https://crates.io/crates/wsl-doctor) | 0.3.0 | 0 | Diagnose and fix common WSL2 problems |
-| 2026-12-03 12:03:10 | [surjection-core](https://crates.io/crates/surjection-core) | 1.1.0 | 0 | Core library of Surjection: MCP servers, skills and secret references for AI co… |
-| 2026-12-03 12:04:11 | [surjection](https://crates.io/crates/surjection) | 1.1.0 | 0 | Surjection CLI: manage MCP servers, skills and secret references for AI coding… |
-| 2026-12-03 12:05:57 | [cortexa-aws-logs](https://crates.io/crates/cortexa-aws-logs) | 0.1.0 | 0 | AWS LOGS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 12:14:52 | [xybrid-transcribe-sys](https://crates.io/crates/xybrid-transcribe-sys) | 0.22.0 | 0 | Raw FFI bindings to transcribe.cpp. Compiles the transcribe library against the… |
-| 2026-12-03 12:15:55 | [cortexa-aws-iam](https://crates.io/crates/cortexa-aws-iam) | 0.1.0 | 0 | AWS IAM service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 12:19:28 | [noctis](https://crates.io/crates/noctis) | 0.4.0 | 0 | Open-source black-box vulnerability scanner: readable YAML checks that prove ea… |
-| 2026-12-03 12:19:44 | [varoon](https://crates.io/crates/varoon) | 0.1.2 | 0 | A tool for detecting reflection of query parameters, rewritten in Rust |
+| 2026-12-03 12:22:56 | [docnook-core](https://crates.io/crates/docnook-core) | 0.1.0 | 0 | Core (SDK) of docnook: A thin hosted store for reference material: any file, ke… |
+| 2026-12-03 12:23:34 | [docnook](https://crates.io/crates/docnook) | 0.1.0 | 0 | A thin hosted store for reference material: any file, kept unchanged and addres… |
+| 2026-12-03 12:25:40 | [cortexa-aws-secretsmanager](https://crates.io/crates/cortexa-aws-secretsmanager) | 0.1.0 | 0 | AWS SECRETSMANAGER service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-03 12:29:14 | [inertiaui-notifications-core](https://crates.io/crates/inertiaui-notifications-core) | 0.1.0-beta.1 | 0 | Core library for Inertia Notifications for Laravel Rust |
+| 2026-12-03 12:29:17 | [inertiaui-notifications](https://crates.io/crates/inertiaui-notifications) | 0.1.0-beta.1 | 0 | Inertia Notifications for Laravel Rust: toasts, a notification center, preferen… |
+| 2026-12-03 12:32:30 | [analytics-for-laravel-rust](https://crates.io/crates/analytics-for-laravel-rust) | 0.2.0 | 0 | Self-hosted, privacy-friendly web analytics for Laravel for Rust applications:… |
+| 2026-12-03 12:32:31 | [qvizz-core](https://crates.io/crates/qvizz-core) | 0.1.0 | 0 | Core types for QVizz: ChartConfig, ChartData, Theme, Palette, RenderSpec, regis… |
+| 2026-12-03 12:32:44 | [wrangle-hash](https://crates.io/crates/wrangle-hash) | 0.0.1 | 0 | Streaming hashers for Wrangle |
+| 2026-12-03 12:32:44 | [wrangle-io](https://crates.io/crates/wrangle-io) | 0.0.1 | 0 | Platform I/O for Wrangle: uncached reads, full flushes, aligned buffers |
+| 2026-12-03 12:32:46 | [wrangle-core](https://crates.io/crates/wrangle-core) | 0.0.1 | 0 | Wrangle offload engine: scan, preflight, copy, verify |
+| 2026-12-03 12:32:47 | [wrangle](https://crates.io/crates/wrangle) | 0.0.1 | 0 | Open-source, verified multi-destination media offload for DITs (camera cards to… |
+| 2026-12-03 12:34:24 | [sqlite-thin](https://crates.io/crates/sqlite-thin) | 0.1.0-rc.0 | 0 | A small, safe SQLite wrapper that accepts a wide libsqlite3-sys version range |
+| 2026-12-03 12:34:40 | [ooo](https://crates.io/crates/ooo) | 0.0.0 | 0 | High-performance full-stack web framework in pure Rust (zero external crates). |
+| 2026-12-03 12:34:52 | [scmod](https://crates.io/crates/scmod) | 0.1.0 | 0 | Host-independent SCMOD manifests and bounded, verified distribution archives |
+| 2026-12-03 12:35:49 | [qvizz-charts](https://crates.io/crates/qvizz-charts) | 0.1.0 | 0 | 33 chart types across 8 categories (Distributions, Scatter, Time Series, Catego… |
+| 2026-12-03 12:35:54 | [cortexa-aws-kms](https://crates.io/crates/cortexa-aws-kms) | 0.1.0 | 0 | AWS KMS service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 12:36:12 | [sc-protocol](https://crates.io/crates/sc-protocol) | 0.1.0 | 0 | Bounded, transport-independent SimCity 2013 application protocol codecs |
+| 2026-12-03 12:36:16 | [sc-save](https://crates.io/crates/sc-save) | 0.1.0 | 0 | Bounded EcoGame save inspection, city metadata and surgical map edits |
+| 2026-12-03 12:36:20 | [cv_foi](https://crates.io/crates/cv_foi) | 0.1.1 | 0 | A lightweight multi-scale subimage matching crate without OpenCV. One function,… |
+| 2026-12-03 12:36:21 | [sc-launch](https://crates.io/crates/sc-launch) | 0.1.0 | 0 | Explicit, shell-free SimCity launch plans and process startup |
+| 2026-12-03 12:36:29 | [qvizz-backends](https://crates.io/crates/qvizz-backends) | 0.1.0 | 0 | 4 render backends for QVizz: SVG (resvg), Plotly JSON/HTML, Canvas 2D, WebGL2 |
+| 2026-12-03 12:37:44 | [qvizz-adapters](https://crates.io/crates/qvizz-adapters) | 0.1.0 | 0 | Quanteon crate adapters: transforms quantcore, qdata, qallocation, qexec output… |
+| 2026-12-03 12:38:46 | [qvizz](https://crates.io/crates/qvizz) | 0.1.0 | 0 | Quantitative visualization: 33 chart types, 4 backends (SVG/Plotly/Canvas/WebGL… |
+| 2026-12-03 12:40:01 | [permission-for-laravel-rust](https://crates.io/crates/permission-for-laravel-rust) | 0.1.0 | 0 | Roles and permissions for Laravel for Rust applications: roles are defined in c… |
+| 2026-12-03 12:40:58 | [vexor-core](https://crates.io/crates/vexor-core) | 1.0.3-beta | 0 | Vexor engine: mitmproxy bridge, flow store, repeater, intruder, AI reports and… |
+| 2026-12-03 12:41:06 | [innoge-laravel-msgraph-mail](https://crates.io/crates/innoge-laravel-msgraph-mail) | 0.1.0 | 0 | Send Laravel Rust mail through the Microsoft Graph API |
+| 2026-12-03 12:41:28 | [vexor-server](https://crates.io/crates/vexor-server) | 1.0.3-beta | 0 | Vexor local HTTP/WebSocket API, client, and MCP server |
+| 2026-12-03 12:41:49 | [bitview_plugin_silent_payments](https://crates.io/crates/bitview_plugin_silent_payments) | 0.14.0 | 0 | BIP352 silent payments: each eligible transaction's tweak, the data wallets sca… |
+| 2026-12-03 12:41:50 | [rufast](https://crates.io/crates/rufast) | 0.4.7 | 0 | Rufast full-stack cross-platform framework: unified controller, compiler, serve… |
+| 2026-12-03 12:41:50 | [vexor-proxy](https://crates.io/crates/vexor-proxy) | 1.0.3-beta | 0 | Vexor — AI-native intercepting web proxy CLI, headless daemon, and MCP server |
+| 2026-12-03 12:44:15 | [mut-tracker](https://crates.io/crates/mut-tracker) | 0.1.0 | 0 | A lightweight wrapper that tracks mutable accesses to an inner value. |
+| 2026-12-03 12:44:51 | [cube-proto](https://crates.io/crates/cube-proto) | 0.2.0 | 0 | Wire-protocol types (JSON requests, responses, events) and shared error types f… |
+| 2026-12-03 12:45:49 | [sashimi-for-laravel-rust](https://crates.io/crates/sashimi-for-laravel-rust) | 0.1.0 | 0 | Models without a database for Laravel for Rust applications: rows that live in… |
+| 2026-12-03 12:45:52 | [cortexa-aws-eventbridge](https://crates.io/crates/cortexa-aws-eventbridge) | 0.1.0 | 0 | AWS EVENTBRIDGE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 12:45:55 | [cube-config](https://crates.io/crates/cube-config) | 0.2.0 | 0 | TOML loaders and schema types for LED Cube 2.0 system.toml, app manifest.toml a… |
+| 2026-12-03 12:46:07 | [cube-presets](https://crates.io/crates/cube-presets) | 0.2.0 | 0 | Preset TOML I/O for LED Cube 2.0 with flock-protected atomic writes and fsync o… |
+| 2026-12-03 12:46:19 | [cube-admin-client](https://crates.io/crates/cube-admin-client) | 0.2.0 | 0 | Async JSON-Lines client for the LED Cube 2.0 daemon's admin socket: handshake,… |
+| 2026-12-03 12:48:05 | [qvizz-wasm](https://crates.io/crates/qvizz-wasm) | 0.1.0 | 0 | WebAssembly bindings for QVizz via wasm-bindgen: exposes Rust charts to browser… |
+| 2026-12-03 12:50:33 | [key-value-for-laravel-rust](https://crates.io/crates/key-value-for-laravel-rust) | 0.1.0 | 0 | A durable key-value store for Laravel for Rust applications: typed settings, co… |
+| 2026-12-03 12:52:09 | [wradio-c100-core](https://crates.io/crates/wradio-c100-core) | 0.1.0 | 0 | Async Rust DAB+ core for the wRadio C100 / Raontech-based USB DAB dongle (VID:P… |
+| 2026-12-03 12:52:30 | [qvizz-python](https://crates.io/crates/qvizz-python) | 0.1.0 | 0 | Python bindings for QVizz via PyO3: exposes Rust charts as Python package 'qviz… |
+| 2026-12-03 12:54:30 | [re_mirror](https://crates.io/crates/re_mirror) | 0.45.0 | 0 | The axes along which a 2D scene is mirrored when it is shown in the ui |
+| 2026-12-03 12:55:00 | [llm-guard-proxy](https://crates.io/crates/llm-guard-proxy) | 0.1.0 | 0 | Single-binary semantic cache, cost guard, and fallback OpenAI-compatible LLM pr… |
+| 2026-12-03 12:55:18 | [re_agent_tools](https://crates.io/crates/re_agent_tools) | 0.45.0 | 0 | The interface between an LLM agent and the tools a host offers it. |
+| 2026-12-03 12:55:22 | [calcit-core](https://crates.io/crates/calcit-core) | 0.58.1 | 0 | Core runtime, Cirru snapshot model, and preprocessor for Calcit |
+| 2026-12-03 12:55:25 | [calcit-js](https://crates.io/crates/calcit-js) | 0.58.1 | 0 | JavaScript code generator for Calcit |
+| 2026-12-03 12:55:28 | [calcit-wasm](https://crates.io/crates/calcit-wasm) | 0.58.1 | 0 | WebAssembly and WASI code generator for Calcit |
+| 2026-12-03 12:55:31 | [calcit-cli](https://crates.io/crates/calcit-cli) | 0.58.1 | 0 | CLI command handlers, static analysis, diffing, and native FFI host injection f… |
+| 2026-12-03 12:55:44 | [cortexa-aws-cloudwatch](https://crates.io/crates/cortexa-aws-cloudwatch) | 0.1.0 | 0 | AWS CLOUDWATCH service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 12:58:58 | [edgeai-cluster-traits](https://crates.io/crates/edgeai-cluster-traits) | 0.1.5 | 0 | Resource Management API |
+| 2026-12-03 12:59:15 | [edgeai-cluster-macros](https://crates.io/crates/edgeai-cluster-macros) | 0.1.5 | 0 | Resource Management API |
+| 2026-12-03 13:02:03 | [qvizz-cli](https://crates.io/crates/qvizz-cli) | 0.1.0 | 0 | Standalone CLI for QVizz: render charts from data files with config, list types… |
+| 2026-12-03 13:04:59 | [e2etest-chroot](https://crates.io/crates/e2etest-chroot) | 0.1.0 | 0 | Chroot manager for e2etest |
+| 2026-12-03 13:05:33 | [cubekit-macros](https://crates.io/crates/cubekit-macros) | 0.5.0 | 0 | Proc-macros for cubekit (derive(Params), derive(ParamEnum), cubekit::main). |
+| 2026-12-03 13:05:53 | [cortexa-aws-lambda](https://crates.io/crates/cortexa-aws-lambda) | 0.1.0 | 0 | AWS LAMBDA service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 13:07:04 | [graphon](https://crates.io/crates/graphon) | 0.0.1 | 0 | Graphon streaming speech-to-text inference. Placeholder: the crate is released… |
+| 2026-12-03 13:07:17 | [doris](https://crates.io/crates/doris) | 0.1.0 | 0 | Infrastructure Runner |
+| 2026-12-03 13:08:19 | [verimath](https://crates.io/crates/verimath) | 0.1.0-rc.59 | 0 | Rust-native mathematical answer verification for model evaluation and training,… |
+| 2026-12-03 13:09:05 | [edgeai-cluster-eventbus](https://crates.io/crates/edgeai-cluster-eventbus) | 0.1.5 | 0 | Resource Management API |
+| 2026-12-03 13:10:39 | [edgeai-axum-apiserver](https://crates.io/crates/edgeai-axum-apiserver) | 0.1.5 | 0 | Resource Management API |
+| 2026-12-03 13:13:28 | [nexaloid-data](https://crates.io/crates/nexaloid-data) | 1.0.6 | 0 | Runtime data (dictionary, HMM and entity models) for the Nexaloid tokenizer |
+| 2026-12-03 13:14:06 | [bevy_ui_debugger](https://crates.io/crates/bevy_ui_debugger) | 0.1.4 | 0 | Opt-in in-game overlay for annotating Bevy UI nodes with uniquely identified lo… |
+| 2026-12-03 13:14:19 | [kaikosdk](https://crates.io/crates/kaikosdk) | 1.45.0 | 0 | Rust client for the Kaiko gRPC market data API |
+| 2026-12-03 13:15:04 | [discovery-ai-core](https://crates.io/crates/discovery-ai-core) | 0.1.0-rc.1 | 0 | Core domain types, events, tool contract and output schema for the discovery ha… |
+| 2026-12-03 13:15:07 | [discovery-ai-llm](https://crates.io/crates/discovery-ai-llm) | 0.1.0-rc.1 | 0 | Provider-neutral LLM layer (Anthropic, OpenAI-compatible, Claude Code CLI, mock… |
+| 2026-12-03 13:15:09 | [discovery-ai-integrations](https://crates.io/crates/discovery-ai-integrations) | 0.1.0-rc.1 | 0 | Integration transports for profiles: MCP client manager, command runner, HTTP,… |
+| 2026-12-03 13:15:12 | [discovery-ai-data](https://crates.io/crates/discovery-ai-data) | 0.1.0-rc.1 | 0 | Canonical data model on DuckDB: ingestion, features, segmentation, funnels, sta… |
+| 2026-12-03 13:15:14 | [discovery-ai-browser](https://crates.io/crates/discovery-ai-browser) | 0.1.0-rc.1 | 0 | Experience taster: browser backends (Playwright MCP), browsing tools, transacti… |
+| 2026-12-03 13:15:48 | [cortexa-aws-sfn](https://crates.io/crates/cortexa-aws-sfn) | 0.1.0 | 0 | AWS SFN service client and resource abstractions for cortexa-rust-aws. |
 
 ## Data source
 
