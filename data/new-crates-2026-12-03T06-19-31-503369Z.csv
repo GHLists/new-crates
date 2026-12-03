@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T05:23:12.443415Z,weft-xpointer,0.2.1,0,0,https://github.com/afluentlife-loom/rust-xml-vocabularies,"XPointer: the framework's shorthand and scheme-based pointers, the element() and xmlns() schemes, and the xpointer() scheme on weft's XPath 3.1."
+2026-12-03T05:23:31.404944Z,lunaferra-lsp,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The language server of Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T05:23:52.202739Z,femtocut,0.2.0,0,0,https://github.com/ealdent/femtocut,"Small, fast linear SVM for dense data (dual coordinate descent) with warm-start incremental updates"
+2026-12-03T05:28:40.935381Z,configguard-lsp,0.1.3,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard language server: diagnostics, hover and code actions over the core engine."
+2026-12-03T05:31:34.278439Z,jitpomi-google-cloud-type,1.6.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-type for DogRS.
+2026-12-03T05:33:51.784207Z,lunaferra-math,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"Floating-point math functions for Lunaferra, with the same bits on every target."
+2026-12-03T05:34:59.79011Z,kodecs-srt,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Sans-io SRT (Secure Reliable Transport) in live mode: handshake, ARQ, TSBPD, and statistics"
+2026-12-03T05:37:25.445047Z,coco-disk,0.2.1,0,0,https://github.com/Calab/coco-disk,"Read and write TRS-80 Color Computer and Dragon disk images (DSK, JVC, VDK, DMK, SDF) and their file systems (RS-DOS, OS-9, DragonDOS)"
+2026-12-03T05:39:05.05157Z,configguard-cli,0.1.3,0,0,https://github.com/dennislee928/ConfigGuard,"ConfigGuard command line: detect, explain, remediate and verify configuration secrets."
+2026-12-03T05:41:34.68892Z,horo,0.0.1,0,0,,Local-first personal agent harness and daemon
+2026-12-03T05:41:35.060337Z,jitpomi-google-cloud-iam-v1,1.13.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-iam-v1 for DogRS.
+2026-12-03T05:44:09.488067Z,lunaferra-package,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"Lunaferra's package manifests, lock files, config files, versions, dependency resolver, and module graph."
+2026-12-03T05:46:43.618942Z,linkxtr-qrcode,0.1.0,0,0,https://github.com/Linkxtr/linkxtr-qrcode,"A clean, modern, and full-featured QR code generator for Laravel for Rust"
+2026-12-03T05:51:35.844228Z,jitpomi-google-cloud-pubsub,1.8.0,0,0,https://github.com/googleapis/google-cloud-rust/tree/main,JITPOMI-maintained compatibility build of google-cloud-pubsub for DogRS.
+2026-12-03T05:53:05.425062Z,iso10962-types,0.0.1,0,0,https://github.com/jcape/iso10962,ISO 10962 Types for Classification of Financial Instruments
+2026-12-03T05:53:23.091725Z,taji-sdk,0.1.0,0,0,https://github.com/TajiAI/Taji,Taji's Rust plugin SDK: a plugin process speaking taji-plugin/1
+2026-12-03T05:54:24.441188Z,lunaferra-sast,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The security scanner of Lunaferra: taint analysis and security rules, with SARIF output."
+2026-12-03T05:56:27.470692Z,rustlineage,0.1.0,0,0,https://github.com/hupe1980/openlineage,"OpenLineage for Rust: the lineage model, an async client, an embeddable lineage server and a CLI"
+2026-12-03T05:58:56.74397Z,bevy_instanced_text_core,0.1.0,0,0,https://github.com/PoHsuanLai/bevy_instanced_text,"Model, layout, CPU glyph atlas and editing model for bevy_instanced_text. No rendering, no input."
+2026-12-03T05:59:00.233195Z,bevy_instanced_text_render,0.1.0,0,0,https://github.com/PoHsuanLai/bevy_instanced_text,"GPU instanced-quad renderer for bevy_instanced_text: batch building, render-world pipeline and selection underlays."
+2026-12-03T05:59:01.4616Z,bevy_instanced_text_widgets,0.1.0,0,0,https://github.com/PoHsuanLai/bevy_instanced_text,"Input handling for bevy_instanced_text views: keyboard, pointer selection, IME, focus."
+2026-12-03T05:59:04.696948Z,bevy_instanced_text,0.1.0,0,0,https://github.com/PoHsuanLai/bevy_instanced_text,"GPU-accelerated text rendering engine for Bevy. Umbrella crate over the layout/editing core, the instanced renderer and the input widgets, for building editors, terminals, chat panels, log viewers, a…"
+2026-12-03T06:00:13.706666Z,winperf,0.1.0,0,0,https://github.com/rishalsha/winperf,A Windows Task Manager Performance tab TUI for Linux built with Ratatui
+2026-12-03T06:01:34.524095Z,jitpomi-rskafka,0.6.0,0,0,https://github.com/influxdata/rskafka/,JITPOMI-maintained compatibility build of rskafka for DogRS.
+2026-12-03T06:03:55.882613Z,mement0-core,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,"Core configuration, domain types, command classifier, and Linux capability probes for Mement0"
+2026-12-03T06:03:59.575715Z,mement0-store,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,"BLAKE3/Zstd/FICLONE content-addressed store, SQLite WAL + FTS5 trigram index, and GC for Mement0"
+2026-12-03T06:04:03.023535Z,mement0-daemon,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,Local single-writer Unix domain socket daemon (`mement0d`) with SO_PEERCRED auth for Mement0
+2026-12-03T06:04:04.513948Z,mement0-sandbox,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,"Unprivileged Linux namespace, overlayfs, and Landlock dry-run sandbox (`whatif`) engine for Mement0"
+2026-12-03T06:04:05.853527Z,mement0-trace,0.1.0,0,0,https://github.com/DevMohanbagri/mement0,cBPF seccomp_unotify copy-on-write tracer and BLAKE3 drift-checked undo/redo engine for Mement0
+2026-12-03T06:04:39.737935Z,lunaferra-stdlib,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The standard libraries of Lunaferra: Lua 5.5's, with positions that start at 0."
+2026-12-03T06:09:52.701763Z,persis-times,0.1.0,0,0,https://github.com/PersisLabs/persis-times-rust,"Hisab PERSIS TIMES: waktu salat, arah kiblat, kalender Hijriah (MABIMS/WH/UQ/KHGT), hisab awal bulan, visibilitas hilal, gerhana. VSOP87D & ELPMPP02, paritas dengan package Dart persis_times."
+2026-12-03T06:10:14.858147Z,rho-browser,0.1.0,0,0,https://github.com/matthewyjiang/rho,Rho's browser engine driver: chrome-headless-shell over the Chrome DevTools Protocol pipe
+2026-12-03T06:11:33.918318Z,jitpomi-postcard,1.1.3,0,0,https://github.com/jamesmunns/postcard,JITPOMI-maintained compatibility build of postcard for DogRS.
+2026-12-03T06:14:50.303782Z,view3d,0.1.0,0,0,https://github.com/MEKOU-projects/3d_view,A minimal 3D rendering wrapper built on winit and wgpu
+2026-12-03T06:14:54.777924Z,lunaferra-syntax,0.1.0,0,0,https://github.com/jabbott-iii/Lunaferra,"The lexer, parser, syntax trees, spans, and diagnostics of Lunaferra, a scripting language derived from Lua 5.5."
+2026-12-03T06:18:49.486096Z,lucid-rust,0.1.0,0,0,,Lucid Architecture runtime and scaffolding for Laravel for Rust
+2026-12-03T06:19:03.091986Z,cronitor-sdk,2.0.0,0,0,https://github.com/cronitorio/cronitor-rust,"Official Rust SDK for Cronitor: job monitoring, telemetry pings and monitor configuration"
