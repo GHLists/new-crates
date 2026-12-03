@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T07:21:35.608505Z,jitpomi-portmapper,0.19.3,0,0,https://github.com/n0-computer/net-tools,JITPOMI-maintained compatibility build of portmapper for DogRS.
+2026-12-03T07:21:40.415469Z,dbview,0.1.0,0,0,https://github.com/201nz/dbview,"Terminal UI for browsing MySQL/MariaDB servers and SQLite files: pick a database, pick a table, page through its rows"
+2026-12-03T07:23:32.479502Z,hio_idle,0.1.0,0,0,https://atomgit.com/net3/hio.git,"High-density idle TCP batch watch for hio: zero-tag PagedGenSlab<T>, direct try_recv/try_send/rearm fast path, piggybacked kqueue, epoll_ctl_mod and 512B-aligned IOCP wake pages"
+2026-12-03T07:28:41.811111Z,vrchat-location,0.1.0,0,0,https://github.com/Map1en/VRCX-0,"Parses VRChat location tags and instance IDs into their world, instance type, owner, region and flags"
+2026-12-03T07:30:39.335678Z,cargobay-codec,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"File formats for the Cargobay IDE: JSON and JSONC, TOML, XML, plist, a YAML subset, CSV, INI, DEFLATE, ZIP, PNG and QOI."
+2026-12-03T07:31:37.244613Z,jitpomi-iroh,1.4.1,0,0,https://github.com/n0-computer/iroh,JITPOMI-maintained compatibility build of iroh for DogRS.
+2026-12-03T07:32:03.012401Z,argosfs,1.2.2,0,0,https://github.com/fwerkor/argosfs,ArgosFS self-driving erasure-coded root filesystem
+2026-12-03T07:34:18.482151Z,abyss-broker-config,3.0.0,0,0,https://github.com/lexmount/abyss-rs,Startup configuration and runtime policy files for the Abyss broker
+2026-12-03T07:35:28.180068Z,stav-caps,0.0.0,0,0,https://github.com/laft-linux/stav,"The standard host modules of Stav: a directory, a clock and the environment. Placeholder release, under active development."
+2026-12-03T07:35:46.954441Z,kesava-test,0.1.0,0,0,,Test crate for crates.io publishing
+2026-12-03T07:41:24.196028Z,cargobay-font,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's TrueType parser, glyph rasterizer, glyph atlas and text layout, with its bundled Saira and JetBrains Mono fonts."
+2026-12-03T07:41:34.834691Z,jitpomi-bao-tree,0.17.0,0,0,https://github.com/n0-computer/bao-tree,JITPOMI-maintained compatibility build of bao-tree for DogRS.
+2026-12-03T07:46:47.125827Z,rawr-core,0.0.12,0,0,https://github.com/victor-software-house/rawr,"Core pane index, session, transcript, configuration, and daemon protocol domain types for rawr"
+2026-12-03T07:47:01.873531Z,rawr-rex,0.0.12,0,0,https://github.com/victor-software-house/rawr,"Rex WebSocket control protocol client, events, navigation, and pane status queries for rawr"
+2026-12-03T07:47:14.500761Z,rawr-daemon,0.0.12,0,0,https://github.com/victor-software-house/rawr,"Shared Unix-socket daemon, Rex live feed, LRU transcript cache, and headless session resume for rawr"
+2026-12-03T07:47:35.952135Z,rawr-app,0.0.12,0,0,https://github.com/victor-software-house/rawr,"Ratatui terminal interface, markdown and nishiki syntax highlighting, smooth scrolling, and hibernation for rawr"
+2026-12-03T07:47:49.065178Z,rawr-cli,0.0.12,0,0,https://github.com/victor-software-house/rawr,Bring Claude Code agents back into their Rex panes after a Rex server restart
+2026-12-03T07:48:30.745786Z,michiu_renderer,0.3.0,0,0,https://github.com/eto0202/michiu,The michiu library handles rendering.
+2026-12-03T07:50:47.06545Z,hiproxy,0.0.0,0,0,,HTTP forward proxy with NTLM proxy authentication
+2026-12-03T07:51:34.271472Z,jitpomi-iroh-tickets,1.0.0,0,0,https://github.com/n0-computer/iroh-tickets,JITPOMI-maintained compatibility build of iroh-tickets for DogRS.
+2026-12-03T07:52:07.342979Z,cargobay-gfx,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"The Cargobay IDE's CPU rasterizer, with its backdrop cache and damage tracking."
+2026-12-03T07:52:45.217016Z,billplz-laravel,0.1.0,0,0,https://github.com/izzudin96/billplz-laravel-rust,"Typed Billplz client for Laravel Rust: bills, collections, webhooks, and signature verification."
+2026-12-03T07:53:06.845505Z,compass_services,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,"Internal planning services, authoritative validation, and artifact persistence. No stable API."
+2026-12-03T07:53:09.112167Z,compass_render,0.0.6,0,0,https://gitcode.com/xuanwu/bot-compass,Internal report rendering and Explorer projections for bot-compass. No stable API.
+2026-12-03T07:55:35.207092Z,outage,0.1.0,0,0,https://github.com/jamesgober/outage,"Crash-consistency test kit for storage code: records file operations, builds the disk states a power cut could leave, and checks recovery on each."
+2026-12-03T07:58:57.015451Z,twitterviewer,0.1.0,0,0,https://github.com/TwitterViewer/twitterviewer-rust,"Official async Rust client for the TwitterViewer API: read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF."
+2026-12-03T08:00:06.668524Z,cpui-notify,0.1.3,0,0,https://github.com/DEEIX-AI/cpui,"System notifications for CPUI applications: post, replace and remove them, and learn which one the user clicked."
+2026-12-03T08:01:32.075611Z,legit-hamming,0.1.0,0,0,https://github.com/mferrara/legit-rs,"Exact Hamming radius search over 64-bit and 256-bit hashes in memory: a scan or multi-index hashing, chosen per query, checked against one reference, and a search service over snapshots"
+2026-12-03T08:01:35.005493Z,jitpomi-iroh-util,0.7.0,0,0,https://github.com/n0-computer/iroh-util,JITPOMI-maintained compatibility build of iroh-util for DogRS.
+2026-12-03T08:02:53.571335Z,cargobay-lang,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,"Language sessions, LSP features, cargo tasks, Markdown services and DAP for the Cargobay IDE."
+2026-12-03T08:05:56.655162Z,boltz-agents,0.1.0,0,0,https://github.com/boltz-one/rust,"Headless control of coding-agent CLIs (Claude Code, Codex, pi/omp, OpenCode): process supervision, JSONL/JSON-RPC peers and per-provider session protocols"
+2026-12-03T08:07:57.763218Z,boltz-extensia,0.1.0,0,0,https://github.com/boltz-one/rust,"Embeddable extension framework for Rust applications: Luau runtime, manifests, lifecycle, permissions, resource ownership and host services"
+2026-12-03T08:09:40.801211Z,asqueel,0.10.0,0,0,https://github.com/asqueel-org/asqueel-rs,Rust port of the Asqueel model-driven SQL compiler
+2026-12-03T08:11:35.70243Z,jitpomi-irpc,1.0.0,0,0,https://github.com/n0-computer/irpc,JITPOMI-maintained compatibility build of irpc for DogRS.
+2026-12-03T08:13:40.713287Z,cargobay-markdown,0.1.0,0,0,https://github.com/jabbott-iii/Cargobay,CommonMark and GitHub Flavored Markdown parser for the Cargobay IDE.
+2026-12-03T08:15:30.171034Z,veilmark-core,0.1.0,0,0,https://github.com/XSIJIE975/veilmark,"Blind image watermarking (DWT-DCT-SVD, dithered QIM, convolutionally coded payload) — pure Rust, zero dependencies"
+2026-12-03T08:15:41.355659Z,neo-json,0.23.0,0,0,https://github.com/r3e-network/neo-rs,JSON types and utilities for Neo blockchain (matches C# Neo.Json)
+2026-12-03T08:15:52.919313Z,veilmark-attacks,0.1.0,0,0,https://github.com/XSIJIE975/veilmark,"Attack generators (JPEG, resize, crop, brightness, salt, occlusion, rotation) for robustness testing"
+2026-12-03T08:15:54.937716Z,guardblox-core,0.1.1,0,0,https://github.com/XopoIII/GuardBlox,"Project model, run context and diagnostics for GuardBlox"
+2026-12-03T08:18:23.210892Z,rustblade-core,0.1.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,"Lexer, parser, expressions and diagnostics for the RustBlade template engine (internal; use the `rustblade` crate)"
+2026-12-03T08:18:50.477396Z,rustblade,0.1.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,A Blade-inspired template engine with Rust-native expressions and .blade.rs templates
+2026-12-03T08:19:06.227283Z,rustblade-axum,0.1.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,RustBlade (.blade.rs) templates for Axum
+2026-12-03T08:19:33.224813Z,rustblade-actix,0.1.0,0,0,https://github.com/Arsalan-Khan17/RustBlade,RustBlade (.blade.rs) templates for Actix Web
+2026-12-03T08:20:52.679152Z,shapeshift-inflection,0.1.0,0,0,https://github.com/Pushkal-Gupta/shapeshift-inflection,"Rust port of the Python inflection library (pluralize, singularize, camelize, underscore and more), proved by replaying 4,736 calls recorded from the Python original"
+2026-12-03T08:21:38.615239Z,jitpomi-iroh-blobs,0.105.0,0,0,https://github.com/n0-computer/iroh-blobs,JITPOMI-maintained compatibility build of iroh-blobs for DogRS.
+2026-12-03T08:21:54.346071Z,lamellar-openshmem,0.1.0,0,0,https://github.com/pnnl/lamellar,OpenSHMEM 1.4 C API implemented on top of the Lamellar runtime
+2026-12-03T08:21:57.86541Z,lamellar-openshmem-tools,0.1.0,0,0,https://github.com/pnnl/lamellar,"Compiler wrappers (shmemcc, oshcc, shmemcxx, oshcxx), launcher (oshrun, shmemrun) and installer (lamellar-openshmem-install) for the Lamellar OpenSHMEM library"
+2026-12-03T08:22:33.997632Z,awhile,0.1.0,0,0,https://github.com/jamesgober/awhile,Parse and format human-readable durations and RFC 3339 timestamps. Same grammar and function names as humantime.
