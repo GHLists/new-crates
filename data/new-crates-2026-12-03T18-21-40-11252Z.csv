@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T17:23:10.407404Z,upstox-rust,1.0.0,0,0,https://github.com/upstox/upstox-rust,Official Rust client for the Upstox API
+2026-12-03T17:27:09.398842Z,iron-platform,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T17:27:26.991443Z,triad-rs-core,0.1.0,0,0,https://github.com/justhamade/triad-rs,"Pure decide/evolve aggregates, scenarios, registry and the model catalog."
+2026-12-03T17:27:30.573793Z,triad-rs-cli,0.1.0,0,0,https://github.com/justhamade/triad-rs,"Argument handling for the per-app `triad` binary (describe, check, query)."
+2026-12-03T17:27:33.310331Z,triad-rs-runtime,0.1.0,0,0,https://github.com/justhamade/triad-rs,Async execution of triad aggregates against a pluggable store (in-memory included).
+2026-12-03T17:27:36.754916Z,triad-rs-http,0.1.0,0,0,https://github.com/justhamade/triad-rs,"axum routes for triad aggregates: POST commands, GET state, GET /model, problem+json errors."
+2026-12-03T17:27:40.501127Z,triad-rs-store-postgres,0.1.0,0,0,https://github.com/justhamade/triad-rs,"PostgreSQL implementation of the triad-runtime Store (events, state rows, outbox)."
+2026-12-03T17:29:02.496372Z,riemann-encabulator-2-validated-real,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Directed rational enclosures and interval certificates
+2026-12-03T17:29:18.820363Z,hardshellite,0.1.0,0,0,https://github.com/jabbott-iii/hardshellDB,hardshellDB's embedded library: open a database file and run SQL in your own process.
+2026-12-03T17:35:12.66455Z,wesley-ir,0.4.0-alpha.2,0,0,https://github.com/flyingrobots/wesley,Serializable types for Wesley's versioned GraphQL intermediate representation
+2026-12-03T17:35:18.512907Z,softshell-cli,0.1.0,0,0,https://github.com/jabbott-iii/softshellDB,"softshell, the command-line tool that checks, inspects, and maintains softshellDB databases."
+2026-12-03T17:36:01.589248Z,rsup,0.1.2,0,0,https://github.com/Liangdi/rsup,Rust 环境和全局 crates 管理工具：用原生 GUI 管理 rustup 工具链、cargo install 的全局包与 Cargo 镜像源
+2026-12-03T17:37:19.913085Z,iron-platform-android,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T17:37:59.810618Z,cargo-triad,0.1.0,0,0,https://github.com/justhamade/triad-rs,"`cargo triad`: scaffold a triad-rs project (`cargo triad new`) and run its model gate (`describe`, `check`, `query`, `doctor`) from any project directory."
+2026-12-03T17:38:02.070334Z,deras-proto,0.0.1,0,0,https://github.com/aprian1337/deras,"Wire types shared by the Deras broker, SDK, CLI, and console."
+2026-12-03T17:38:03.661864Z,deras,0.0.1,0,0,https://github.com/aprian1337/deras,"Rust SDK for Deras, a native Rust message broker where streams and queues share one log."
+2026-12-03T17:39:02.332855Z,riemann-encabulator-2-multivariate,2.0.0-alpha.1,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Bounded exact multivariate and residue-ring polynomial certificates
+2026-12-03T17:45:32.32589Z,softshell-codec,0.1.0,0,0,https://github.com/jabbott-iii/softshellDB,"Formats of softshellDB: the Value model, JSON, SDOC documents, order-preserving keycode keys, SLZ compression, and record framing."
+2026-12-03T17:47:29.624584Z,iron-platform-detect,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T17:48:13.348622Z,paperdex,0.1.0,0,0,https://github.com/apanoush/paperdex,Scan a filesystem tree of academic papers and aggregate bibliographic metadata into a local SQLite database
+2026-12-03T17:49:09.368468Z,hotset-runtime,0.1.1,0,0,https://github.com/AbdHajjar/hotset,"Keeps experts resident across VRAM, RAM and SSD for an inference engine."
+2026-12-03T17:49:17.833Z,rawdata-client,3.2.0,0,0,https://github.com/descoped/rawdata-client-project,"Rawdata client for Rust: ordered streams of raw data on S3, GCS, a file system or PostgreSQL, through the rawdata bridge"
+2026-12-03T17:49:18.361135Z,hotset,0.1.1,0,0,https://github.com/AbdHajjar/hotset,Profile-guided expert placement for Mixture-of-Experts inference on machines that cannot hold the whole model.
+2026-12-03T17:49:21.298068Z,hotset-capi,0.1.1,0,0,https://github.com/AbdHajjar/hotset,C ABI over the hotset runtime.
+2026-12-03T17:50:03.339468Z,scmod-install,0.1.1,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,Shared SCMOD native installer capabilities for OpenSCP SDK hosts
+2026-12-03T17:50:47.802934Z,docket-ship-core,0.4.0,0,0,https://github.com/tralk331/docket-ship,"The docket-ship core: header parser, checks, index and export, over a file interface."
+2026-12-03T17:50:54.399429Z,docket-ship,0.4.0,0,0,https://github.com/tralk331/docket-ship,"Keeps a project's specs, decisions and tickets consistent."
+2026-12-03T17:52:44.47191Z,egui-pad,0.1.0,0,0,https://github.com/christianbraghette/egui-pad,"Make any egui UI usable with keyboard and gamepad as well as mouse and touch: spatial focus, gamepad input, TV-style text fields."
+2026-12-03T17:55:45.607795Z,softshell-core,0.1.0,0,0,https://github.com/jabbott-iii/softshellDB,"Foundation of softshellDB: checked byte readers, varints, limits, checksums, IDs, logging, and a property-test harness."
+2026-12-03T17:55:59.358362Z,ruststream-rust-mqtt,0.8.0-rc.2,0,0,https://github.com/powersemmi/ruststream-rust-mqtt,"MQTT 5 broker for the RustStream messaging framework: a device variant without a heap on embassy, and a heap variant over rust-mqtt for embassy and compio."
+2026-12-03T17:56:37.154523Z,sharedcontext,0.2.0,0,0,https://github.com/cogniumhq/sharedcontext,"A signed, append-only log of work items, its fold and policy, a fjall store, the MCP tools and the store-backed service, with GitHub sync, the directory port and plug points for the binary that compo…"
+2026-12-03T17:57:40.068675Z,iron-platform-ios,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T17:58:16.035892Z,oxtail-html-to-pdf,1.6.0,0,0,https://gitlab.com/oxbloom/oxtail-releases,Idiomatic zero-dependency Rust SDK over the prebuilt Oxtail libhtml_to_pdf C ABI v1
+2026-12-03T17:58:59.196174Z,au-probability-analysis,0.1.0,0,0,,"Probability, expected return and variance analysis for statistical research"
+2026-12-03T18:01:36.421221Z,boltz-socket,0.1.0,0,0,https://github.com/boltz-one/rust,"Embeddable, protocol-agnostic realtime communication engine: events, rooms, topics, request/reply, work queues and replayable AI streams over memory, WebSocket, Socket.IO, SSE, TCP, Unix, QUIC, WebTr…"
+2026-12-03T18:05:58.182931Z,softshell-documents,0.1.0,0,0,https://github.com/jabbott-iii/softshellDB,"Document collections for softshellDB, with secondary indexes and queries."
+2026-12-03T18:06:36.436699Z,gempub-rs,0.1.1,0,0,https://codeberg.org/cipres/gempub-rs,Gempub ebook file format library
+2026-12-03T18:07:50.482151Z,iron-platform-linux,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T18:10:10.143194Z,tokenomy,0.1.0,0,0,https://github.com/MohammadaminAlbooyeh/tokenomy,"Unified cost tracking, budgeting, and resilience for LLM API usage"
+2026-12-03T18:12:39.378336Z,esp32h4,0.1.0,0,0,https://github.com/esp-rs/esp-pacs,Peripheral access crate for the ESP32-H4
+2026-12-03T18:14:46.331331Z,idenumbra-arg,0.1.0-beta.3,0,0,https://github.com/ailuracollective/idenumbra,"Argentina identification validator (DNI, CUIT/CUIL)"
+2026-12-03T18:14:48.582717Z,idenumbra-bol,0.1.0-beta.3,0,0,https://github.com/ailuracollective/idenumbra,"Bolivia identification validator (CI, NIT)"
+2026-12-03T18:14:50.718328Z,idenumbra-bra,0.1.0-beta.3,0,0,https://github.com/ailuracollective/idenumbra,"Brazil identification validator (CPF, CNPJ)"
+2026-12-03T18:14:52.674753Z,idenumbra-chl,0.1.0-beta.3,0,0,https://github.com/ailuracollective/idenumbra,Chile identification validator (RUT/RUN)
+2026-12-03T18:14:54.891061Z,idenumbra-col,0.1.0-beta.3,0,0,https://github.com/ailuracollective/idenumbra,"Colombia identification validator (CC, NIT, passport)"
+2026-12-03T18:15:30.929552Z,gpui-native,0.0.0,0,0,,"A Rust UI engine for Android with GPUI's API shape, rendered with native Android views."
+2026-12-03T18:16:11.087291Z,softshell-expr,0.1.0,0,0,https://github.com/jabbott-iii/softshellDB,"Query and update documents for softshellDB, parsed into typed trees and evaluated over values."
+2026-12-03T18:17:12.50699Z,seismograph_model,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/seismograph_model,Immutable in-memory models for one Seismograph snapshot.
+2026-12-03T18:18:01.380375Z,iron-platform-macos,0.0.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Part of Iron Engine UI, a Material Design 3 UI library for Rust. Name reserved; the first release (0.1.0) is being prepared."
+2026-12-03T18:21:21.310803Z,zoomies-stree,0.1.0,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"Ragnar Groot Koerkamp's static search tree (S+-tree) over sorted keys: exact and floor lookups, one at a time or batched, over an owned copy or a stored column searched in place. SIMD chosen at run t…"
