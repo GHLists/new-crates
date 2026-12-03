@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T00:19:09.630194Z,rusty_nvenc,0.1.0,0,0,https://github.com/Remade-With-Rust/remade_ffmpeg_rs,"Pure-Rust front end to NVIDIA's NVENC hardware encoder. 0.1: H.264 at constant QP on Linux, byte-identical to FFmpeg's h264_nvenc at matched settings; hand-written ABI (API 12.1) proven against the C…"
+2026-12-03T00:23:50.256486Z,turbo-laravel-macros,0.1.0,0,0,https://github.com/hotwired-laravel/turbo-laravel-rust,"The procedural macros of `turbo-laravel`, re-exported by it"
+2026-12-03T00:23:53.265696Z,turbo-laravel,0.1.0,0,0,https://github.com/hotwired-laravel/turbo-laravel-rust,"Turbo for Laravel Rust: streams, frames, broadcasting and Hotwire Native"
+2026-12-03T00:25:11.133718Z,selvedge-watch,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,Alert-response controller and run record for a runtime watch on a served language model
+2026-12-03T00:26:43.510841Z,kirino-crypto,0.1.0,0,0,https://github.com/celestia-island/kirino,"One facade for the kirino family's encryption: classical, ShangMi, and post-quantum algorithms behind identifiers"
+2026-12-03T00:30:30.401083Z,interwiki,0.1.0,0,0,https://github.com/bryceac/interwiki,library that allows parsing interwiki links.
+2026-12-03T00:31:52.102176Z,foxlogin,0.3.1,0,0,https://github.com/METANETSOFT/foxlogin-rust,"Fox Login SDK: end-user sign-in sessions, server-side token verification and a management API client."
+2026-12-03T00:34:40.923071Z,ish-core,0.1.0,0,0,https://github.com/ish-harness/ish-harness,Rust agent execution runtime and shared ISH harness core.
+2026-12-03T00:34:45.73557Z,ish-harness,0.1.0,0,0,https://github.com/ish-harness/ish-harness,Isolated State Harness: Rust SDK facade over ish-core.
+2026-12-03T00:35:29.76148Z,selvedge,0.1.0,0,0,https://github.com/DreamLab-AI/selvedge,"Record, verify, compare, patch, review and measure GGUF and safetensors model files"
+2026-12-03T00:38:22.28342Z,cargo-poly,0.1.0,0,0,https://codeberg.org/durantschoon/cargo-poly,A Cargo subcommand for the Polylith architecture in Rust workspaces
+2026-12-03T00:38:43.253587Z,mcpdiet,0.1.1,0,0,https://github.com/F0Rextasy/mcpdiet,Put bloated MCP servers on a diet: audit context token waste and compile mcp.json into a lightweight Rust CLI + compact SKILL.md.
+2026-12-03T00:43:57.360743Z,anymount,1.0.0,0,0,https://github.com/jrobhoward/anymount,"Cross-platform read-only userspace filesystems: FUSE on Linux, NFS on macOS, Cloud Files on Windows"
+2026-12-03T00:44:24.686846Z,spectral-arc,0.1.1,0,0,https://github.com/simke9445/spectral-arc,"Zero-atomic, constant-L1-space concurrent reference-counted smart pointers via GF(2^31 - 1) Degree-2 Berlekamp-Massey peeling and wait-free owned atomic loads"
+2026-12-03T00:45:15.935763Z,flexik,0.1.0,0,0,https://github.com/NeLy-EPFL/FlexIK,"Fast and flexible whole-body inverse kinematics library written in Rust, with Python and C++ bindings"
+2026-12-03T00:46:23.307453Z,ish-server,0.1.0,0,0,https://github.com/ish-harness/ish-harness,Embedded daemon and native local-first control plane server for ISH.
+2026-12-03T00:46:52.147598Z,anyprobe-macros,0.9.0,0,0,https://github.com/jrobhoward/anyprobe,Procedural macros for anyprobe; use them through the anyprobe crate
+2026-12-03T00:46:54.275307Z,anyprobe,0.9.0,0,0,https://github.com/jrobhoward/anyprobe,"USDT-style probes for Rust: SystemTap SDT on Linux, DTrace on macOS and FreeBSD, ETW on Windows"
+2026-12-03T00:46:56.152765Z,cargo-anyprobe,0.9.0,0,0,https://github.com/jrobhoward/anyprobe,"Lists the anyprobe probes in a binary and writes bpftrace, DTrace and WPR scripts for them"
+2026-12-03T00:47:17.479831Z,hopmail-core,0.1.0-alpha.1,0,0,https://github.com/justin13888/hopmail,"Internal library of hopmail, the sealed inbound mail relay. Not a stable API."
+2026-12-03T00:47:19.607402Z,hopmail-drain,0.1.0-alpha.1,0,0,https://github.com/justin13888/hopmail,The private side of hopmail: opens sealed mail from the relay and delivers it to your mail server
+2026-12-03T00:47:20.241543Z,hopmail-relay,0.1.0-alpha.1,0,0,https://github.com/justin13888/hopmail,The public side of hopmail: an inbound MX that seals every message to a key the public host doesn't hold
+2026-12-03T00:49:48.452399Z,hudpill,0.1.1,0,0,https://github.com/F0Rextasy/hudpill,"Ultra-lightweight native Rust Dynamic Island HUD for coding agents (Claude Code, Codex, OpenCode, Cursor) on Windows, macOS, and Linux."
+2026-12-03T00:52:51.82525Z,bgrt,0.9.0,0,0,https://github.com/jrobhoward/bgrt,"Run async tasks and threads at a low energy footprint: efficiency cores, low clock, no fan spin-up."
+2026-12-03T00:56:54.522376Z,weirdnet-presence,0.1.1,0,0,https://github.com/WeirdBrains/weirdnet-presence,"A presence directory for Weirdnet: signed, short-lived presence records, a paged online list, abuse controls (signature, ban list, rate limit) and a client, served over weirdnet-service. Records live…"
+2026-12-03T01:02:47.340326Z,wrex,0.1.1,0,0,https://github.com/datah4zard/wrex,A terminal hex editor built with Ratatui
+2026-12-03T01:10:27.014578Z,forkline-core,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,"Request map, data contracts, context and node traits for the Forkline plan engine"
+2026-12-03T01:10:27.404871Z,forkline-macros,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,The interface! macro for Forkline data contracts
+2026-12-03T01:10:28.068142Z,forkline-services,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,"Named services for Forkline modules: tower layer stacks from config, HTTP and gRPC clients"
+2026-12-03T01:10:28.602731Z,forkline-plan,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,"Plan configuration, validation and compilation for the Forkline plan engine"
+2026-12-03T01:10:30.38489Z,forkline-engine,1.0.0-rc.2,0,0,https://github.com/xihe92/forkline,The Forkline plan executor
+2026-12-03T01:18:06.788608Z,memrail-dsl,0.1.0,0,0,https://github.com/cadenzai/memrail-dsl,"Reference parser, evaluator, and analyzer for the Memrail trigger DSL"
