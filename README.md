@@ -8,83 +8,97 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 13:19 UTC
+## Latest list — 2026-12-03 14:19 UTC
 
-New crates published between 2026-12-03 12:21 UTC and 2026-12-03 13:19 UTC.
+New crates published between 2026-12-03 13:19 UTC and 2026-12-03 14:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-03T13-19-08-442424Z.csv)
+[Full CSV](data/new-crates-2026-12-03T14-19-17-257496Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-03 12:22:56 | [docnook-core](https://crates.io/crates/docnook-core) | 0.1.0 | 0 | Core (SDK) of docnook: A thin hosted store for reference material: any file, ke… |
-| 2026-12-03 12:23:34 | [docnook](https://crates.io/crates/docnook) | 0.1.0 | 0 | A thin hosted store for reference material: any file, kept unchanged and addres… |
-| 2026-12-03 12:25:40 | [cortexa-aws-secretsmanager](https://crates.io/crates/cortexa-aws-secretsmanager) | 0.1.0 | 0 | AWS SECRETSMANAGER service client and resource abstractions for cortexa-rust-aw… |
-| 2026-12-03 12:29:14 | [inertiaui-notifications-core](https://crates.io/crates/inertiaui-notifications-core) | 0.1.0-beta.1 | 0 | Core library for Inertia Notifications for Laravel Rust |
-| 2026-12-03 12:29:17 | [inertiaui-notifications](https://crates.io/crates/inertiaui-notifications) | 0.1.0-beta.1 | 0 | Inertia Notifications for Laravel Rust: toasts, a notification center, preferen… |
-| 2026-12-03 12:32:30 | [analytics-for-laravel-rust](https://crates.io/crates/analytics-for-laravel-rust) | 0.2.0 | 0 | Self-hosted, privacy-friendly web analytics for Laravel for Rust applications:… |
-| 2026-12-03 12:32:31 | [qvizz-core](https://crates.io/crates/qvizz-core) | 0.1.0 | 0 | Core types for QVizz: ChartConfig, ChartData, Theme, Palette, RenderSpec, regis… |
-| 2026-12-03 12:32:44 | [wrangle-hash](https://crates.io/crates/wrangle-hash) | 0.0.1 | 0 | Streaming hashers for Wrangle |
-| 2026-12-03 12:32:44 | [wrangle-io](https://crates.io/crates/wrangle-io) | 0.0.1 | 0 | Platform I/O for Wrangle: uncached reads, full flushes, aligned buffers |
-| 2026-12-03 12:32:46 | [wrangle-core](https://crates.io/crates/wrangle-core) | 0.0.1 | 0 | Wrangle offload engine: scan, preflight, copy, verify |
-| 2026-12-03 12:32:47 | [wrangle](https://crates.io/crates/wrangle) | 0.0.1 | 0 | Open-source, verified multi-destination media offload for DITs (camera cards to… |
-| 2026-12-03 12:34:24 | [sqlite-thin](https://crates.io/crates/sqlite-thin) | 0.1.0-rc.0 | 0 | A small, safe SQLite wrapper that accepts a wide libsqlite3-sys version range |
-| 2026-12-03 12:34:40 | [ooo](https://crates.io/crates/ooo) | 0.0.0 | 0 | High-performance full-stack web framework in pure Rust (zero external crates). |
-| 2026-12-03 12:34:52 | [scmod](https://crates.io/crates/scmod) | 0.1.0 | 0 | Host-independent SCMOD manifests and bounded, verified distribution archives |
-| 2026-12-03 12:35:49 | [qvizz-charts](https://crates.io/crates/qvizz-charts) | 0.1.0 | 0 | 33 chart types across 8 categories (Distributions, Scatter, Time Series, Catego… |
-| 2026-12-03 12:35:54 | [cortexa-aws-kms](https://crates.io/crates/cortexa-aws-kms) | 0.1.0 | 0 | AWS KMS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 12:36:12 | [sc-protocol](https://crates.io/crates/sc-protocol) | 0.1.0 | 0 | Bounded, transport-independent SimCity 2013 application protocol codecs |
-| 2026-12-03 12:36:16 | [sc-save](https://crates.io/crates/sc-save) | 0.1.0 | 0 | Bounded EcoGame save inspection, city metadata and surgical map edits |
-| 2026-12-03 12:36:20 | [cv_foi](https://crates.io/crates/cv_foi) | 0.1.1 | 0 | A lightweight multi-scale subimage matching crate without OpenCV. One function,… |
-| 2026-12-03 12:36:21 | [sc-launch](https://crates.io/crates/sc-launch) | 0.1.0 | 0 | Explicit, shell-free SimCity launch plans and process startup |
-| 2026-12-03 12:36:29 | [qvizz-backends](https://crates.io/crates/qvizz-backends) | 0.1.0 | 0 | 4 render backends for QVizz: SVG (resvg), Plotly JSON/HTML, Canvas 2D, WebGL2 |
-| 2026-12-03 12:37:44 | [qvizz-adapters](https://crates.io/crates/qvizz-adapters) | 0.1.0 | 0 | Quanteon crate adapters: transforms quantcore, qdata, qallocation, qexec output… |
-| 2026-12-03 12:38:46 | [qvizz](https://crates.io/crates/qvizz) | 0.1.0 | 0 | Quantitative visualization: 33 chart types, 4 backends (SVG/Plotly/Canvas/WebGL… |
-| 2026-12-03 12:40:01 | [permission-for-laravel-rust](https://crates.io/crates/permission-for-laravel-rust) | 0.1.0 | 0 | Roles and permissions for Laravel for Rust applications: roles are defined in c… |
-| 2026-12-03 12:40:58 | [vexor-core](https://crates.io/crates/vexor-core) | 1.0.3-beta | 0 | Vexor engine: mitmproxy bridge, flow store, repeater, intruder, AI reports and… |
-| 2026-12-03 12:41:06 | [innoge-laravel-msgraph-mail](https://crates.io/crates/innoge-laravel-msgraph-mail) | 0.1.0 | 0 | Send Laravel Rust mail through the Microsoft Graph API |
-| 2026-12-03 12:41:28 | [vexor-server](https://crates.io/crates/vexor-server) | 1.0.3-beta | 0 | Vexor local HTTP/WebSocket API, client, and MCP server |
-| 2026-12-03 12:41:49 | [bitview_plugin_silent_payments](https://crates.io/crates/bitview_plugin_silent_payments) | 0.14.0 | 0 | BIP352 silent payments: each eligible transaction's tweak, the data wallets sca… |
-| 2026-12-03 12:41:50 | [rufast](https://crates.io/crates/rufast) | 0.4.7 | 0 | Rufast full-stack cross-platform framework: unified controller, compiler, serve… |
-| 2026-12-03 12:41:50 | [vexor-proxy](https://crates.io/crates/vexor-proxy) | 1.0.3-beta | 0 | Vexor — AI-native intercepting web proxy CLI, headless daemon, and MCP server |
-| 2026-12-03 12:44:15 | [mut-tracker](https://crates.io/crates/mut-tracker) | 0.1.0 | 0 | A lightweight wrapper that tracks mutable accesses to an inner value. |
-| 2026-12-03 12:44:51 | [cube-proto](https://crates.io/crates/cube-proto) | 0.2.0 | 0 | Wire-protocol types (JSON requests, responses, events) and shared error types f… |
-| 2026-12-03 12:45:49 | [sashimi-for-laravel-rust](https://crates.io/crates/sashimi-for-laravel-rust) | 0.1.0 | 0 | Models without a database for Laravel for Rust applications: rows that live in… |
-| 2026-12-03 12:45:52 | [cortexa-aws-eventbridge](https://crates.io/crates/cortexa-aws-eventbridge) | 0.1.0 | 0 | AWS EVENTBRIDGE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 12:45:55 | [cube-config](https://crates.io/crates/cube-config) | 0.2.0 | 0 | TOML loaders and schema types for LED Cube 2.0 system.toml, app manifest.toml a… |
-| 2026-12-03 12:46:07 | [cube-presets](https://crates.io/crates/cube-presets) | 0.2.0 | 0 | Preset TOML I/O for LED Cube 2.0 with flock-protected atomic writes and fsync o… |
-| 2026-12-03 12:46:19 | [cube-admin-client](https://crates.io/crates/cube-admin-client) | 0.2.0 | 0 | Async JSON-Lines client for the LED Cube 2.0 daemon's admin socket: handshake,… |
-| 2026-12-03 12:48:05 | [qvizz-wasm](https://crates.io/crates/qvizz-wasm) | 0.1.0 | 0 | WebAssembly bindings for QVizz via wasm-bindgen: exposes Rust charts to browser… |
-| 2026-12-03 12:50:33 | [key-value-for-laravel-rust](https://crates.io/crates/key-value-for-laravel-rust) | 0.1.0 | 0 | A durable key-value store for Laravel for Rust applications: typed settings, co… |
-| 2026-12-03 12:52:09 | [wradio-c100-core](https://crates.io/crates/wradio-c100-core) | 0.1.0 | 0 | Async Rust DAB+ core for the wRadio C100 / Raontech-based USB DAB dongle (VID:P… |
-| 2026-12-03 12:52:30 | [qvizz-python](https://crates.io/crates/qvizz-python) | 0.1.0 | 0 | Python bindings for QVizz via PyO3: exposes Rust charts as Python package 'qviz… |
-| 2026-12-03 12:54:30 | [re_mirror](https://crates.io/crates/re_mirror) | 0.45.0 | 0 | The axes along which a 2D scene is mirrored when it is shown in the ui |
-| 2026-12-03 12:55:00 | [llm-guard-proxy](https://crates.io/crates/llm-guard-proxy) | 0.1.0 | 0 | Single-binary semantic cache, cost guard, and fallback OpenAI-compatible LLM pr… |
-| 2026-12-03 12:55:18 | [re_agent_tools](https://crates.io/crates/re_agent_tools) | 0.45.0 | 0 | The interface between an LLM agent and the tools a host offers it. |
-| 2026-12-03 12:55:22 | [calcit-core](https://crates.io/crates/calcit-core) | 0.58.1 | 0 | Core runtime, Cirru snapshot model, and preprocessor for Calcit |
-| 2026-12-03 12:55:25 | [calcit-js](https://crates.io/crates/calcit-js) | 0.58.1 | 0 | JavaScript code generator for Calcit |
-| 2026-12-03 12:55:28 | [calcit-wasm](https://crates.io/crates/calcit-wasm) | 0.58.1 | 0 | WebAssembly and WASI code generator for Calcit |
-| 2026-12-03 12:55:31 | [calcit-cli](https://crates.io/crates/calcit-cli) | 0.58.1 | 0 | CLI command handlers, static analysis, diffing, and native FFI host injection f… |
-| 2026-12-03 12:55:44 | [cortexa-aws-cloudwatch](https://crates.io/crates/cortexa-aws-cloudwatch) | 0.1.0 | 0 | AWS CLOUDWATCH service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 12:58:58 | [edgeai-cluster-traits](https://crates.io/crates/edgeai-cluster-traits) | 0.1.5 | 0 | Resource Management API |
-| 2026-12-03 12:59:15 | [edgeai-cluster-macros](https://crates.io/crates/edgeai-cluster-macros) | 0.1.5 | 0 | Resource Management API |
-| 2026-12-03 13:02:03 | [qvizz-cli](https://crates.io/crates/qvizz-cli) | 0.1.0 | 0 | Standalone CLI for QVizz: render charts from data files with config, list types… |
-| 2026-12-03 13:04:59 | [e2etest-chroot](https://crates.io/crates/e2etest-chroot) | 0.1.0 | 0 | Chroot manager for e2etest |
-| 2026-12-03 13:05:33 | [cubekit-macros](https://crates.io/crates/cubekit-macros) | 0.5.0 | 0 | Proc-macros for cubekit (derive(Params), derive(ParamEnum), cubekit::main). |
-| 2026-12-03 13:05:53 | [cortexa-aws-lambda](https://crates.io/crates/cortexa-aws-lambda) | 0.1.0 | 0 | AWS LAMBDA service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-03 13:07:04 | [graphon](https://crates.io/crates/graphon) | 0.0.1 | 0 | Graphon streaming speech-to-text inference. Placeholder: the crate is released… |
-| 2026-12-03 13:07:17 | [doris](https://crates.io/crates/doris) | 0.1.0 | 0 | Infrastructure Runner |
-| 2026-12-03 13:08:19 | [verimath](https://crates.io/crates/verimath) | 0.1.0-rc.59 | 0 | Rust-native mathematical answer verification for model evaluation and training,… |
-| 2026-12-03 13:09:05 | [edgeai-cluster-eventbus](https://crates.io/crates/edgeai-cluster-eventbus) | 0.1.5 | 0 | Resource Management API |
-| 2026-12-03 13:10:39 | [edgeai-axum-apiserver](https://crates.io/crates/edgeai-axum-apiserver) | 0.1.5 | 0 | Resource Management API |
-| 2026-12-03 13:13:28 | [nexaloid-data](https://crates.io/crates/nexaloid-data) | 1.0.6 | 0 | Runtime data (dictionary, HMM and entity models) for the Nexaloid tokenizer |
-| 2026-12-03 13:14:06 | [bevy_ui_debugger](https://crates.io/crates/bevy_ui_debugger) | 0.1.4 | 0 | Opt-in in-game overlay for annotating Bevy UI nodes with uniquely identified lo… |
-| 2026-12-03 13:14:19 | [kaikosdk](https://crates.io/crates/kaikosdk) | 1.45.0 | 0 | Rust client for the Kaiko gRPC market data API |
-| 2026-12-03 13:15:04 | [discovery-ai-core](https://crates.io/crates/discovery-ai-core) | 0.1.0-rc.1 | 0 | Core domain types, events, tool contract and output schema for the discovery ha… |
-| 2026-12-03 13:15:07 | [discovery-ai-llm](https://crates.io/crates/discovery-ai-llm) | 0.1.0-rc.1 | 0 | Provider-neutral LLM layer (Anthropic, OpenAI-compatible, Claude Code CLI, mock… |
-| 2026-12-03 13:15:09 | [discovery-ai-integrations](https://crates.io/crates/discovery-ai-integrations) | 0.1.0-rc.1 | 0 | Integration transports for profiles: MCP client manager, command runner, HTTP,… |
-| 2026-12-03 13:15:12 | [discovery-ai-data](https://crates.io/crates/discovery-ai-data) | 0.1.0-rc.1 | 0 | Canonical data model on DuckDB: ingestion, features, segmentation, funnels, sta… |
-| 2026-12-03 13:15:14 | [discovery-ai-browser](https://crates.io/crates/discovery-ai-browser) | 0.1.0-rc.1 | 0 | Experience taster: browser backends (Playwright MCP), browsing tools, transacti… |
-| 2026-12-03 13:15:48 | [cortexa-aws-sfn](https://crates.io/crates/cortexa-aws-sfn) | 0.1.0 | 0 | AWS SFN service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 13:20:02 | [cubekit](https://crates.io/crates/cubekit) | 0.5.0 | 0 | Rust-native app SDK for LED Cube 2.0: render, params, input, audio and lifecycl… |
+| 2026-12-03 13:21:59 | [goldenhoop-protocol](https://crates.io/crates/goldenhoop-protocol) | 0.1.0-beta.1 | 0 | Wire models for the GoldenHoop sandbox API |
+| 2026-12-03 13:22:01 | [goldenhoop-policy](https://crates.io/crates/goldenhoop-policy) | 0.1.0-beta.1 | 0 | Network policy validation for GoldenHoop |
+| 2026-12-03 13:22:04 | [goldenhoop-credentials](https://crates.io/crates/goldenhoop-credentials) | 0.1.0-beta.1 | 0 | Credential declarations and trusted broker support for GoldenHoop |
+| 2026-12-03 13:22:06 | [goldenhoop-client](https://crates.io/crates/goldenhoop-client) | 0.1.0-beta.1 | 0 | Async Rust client for the GoldenHoop sandbox API |
+| 2026-12-03 13:23:01 | [drawzee-canvas](https://crates.io/crates/drawzee-canvas) | 0.1.2 | 0 | Canvas 2D semantics on a Skia raster surface. |
+| 2026-12-03 13:23:04 | [drawzee](https://crates.io/crates/drawzee) | 0.1.2 | 0 | The drawzee drawing engine natively: the cursor grid, the viewport and the ink… |
+| 2026-12-03 13:23:07 | [drawzee-pointer](https://crates.io/crates/drawzee-pointer) | 0.1.2 | 0 | drawzee's pointers, drawn natively: a dot, a laser, an arrowhead, and the gestu… |
+| 2026-12-03 13:23:27 | [drawzee-web](https://crates.io/crates/drawzee-web) | 0.1.2 | 0 | The drawzee ink renderer for a web page: crates/draw on the browser's canvas. |
+| 2026-12-03 13:23:34 | [discovery-ai-profile](https://crates.io/crates/discovery-ai-profile) | 0.1.0-rc.1 | 0 | Profiles, knowledge packs, taxonomies and target resolution for the discovery h… |
+| 2026-12-03 13:23:56 | [fastosc](https://crates.io/crates/fastosc) | 0.1.0 | 0 | Ultra-fast, zero-copy, zero-allocation Open Sound Control (OSC 1.0/1.1) library… |
+| 2026-12-03 13:25:17 | [edgeai-seaorm-storage](https://crates.io/crates/edgeai-seaorm-storage) | 0.1.5 | 0 | Resource Management API |
+| 2026-12-03 13:25:50 | [cortexa-aws-ecr](https://crates.io/crates/cortexa-aws-ecr) | 0.1.0 | 0 | AWS ECR service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 13:27:13 | [irond](https://crates.io/crates/irond) | 0.1.0 | 0 | A simple 2d physics simulator with macroquad. |
+| 2026-12-03 13:29:10 | [luaur-checked-macros](https://crates.io/crates/luaur-checked-macros) | 0.2.0 | 0 | Compile-time checked Luau source macros for luaur. |
+| 2026-12-03 13:29:14 | [rust-lua](https://crates.io/crates/rust-lua) | 2.0.0 | 0 | A memory-safe Lua 5.5 interpreter written in Rust |
+| 2026-12-03 13:29:23 | [rust-lua-cli](https://crates.io/crates/rust-lua-cli) | 2.0.0 | 0 | Command-line interpreter and REPL for rust-lua |
+| 2026-12-03 13:32:00 | [axross-buddy-adb](https://crates.io/crates/axross-buddy-adb) | 0.1.1 | 0 | The ADB server's host protocol (smart sockets, shell v2, exec, sync), with dead… |
+| 2026-12-03 13:32:02 | [gemini-unbox](https://crates.io/crates/gemini-unbox) | 0.1.0 | 0 | Break Gemini App out of its sandbox on macOS & Windows — zero-dependency Rust M… |
+| 2026-12-03 13:32:08 | [axross-buddy-media](https://crates.io/crates/axross-buddy-media) | 0.1.1 | 0 | The screen stream's pictures: decoders behind one trait (JPEG now, H.264 later)… |
+| 2026-12-03 13:32:13 | [axross-buddy-fastboot](https://crates.io/crates/axross-buddy-fastboot) | 0.1.1 | 0 | Fastboot through the platform's fastboot program: argv only, a process group, a… |
+| 2026-12-03 13:32:18 | [axross-buddy-rt](https://crates.io/crates/axross-buddy-rt) | 0.1.1 | 0 | The program's small runtime on std threads: hierarchical cancel, an injectable… |
+| 2026-12-03 13:32:23 | [axross-buddy-device](https://crates.io/crates/axross-buddy-device) | 0.1.1 | 0 | Typed operations on one Android device bound to its ADB transport: files, packa… |
+| 2026-12-03 13:33:25 | [discovery-ai-agent](https://crates.io/crates/discovery-ai-agent) | 0.1.0-rc.1 | 0 | Agent runtime and segment-first playbook engine for the discovery harness |
+| 2026-12-03 13:35:48 | [qalibrate](https://crates.io/crates/qalibrate) | 0.1.1 | 0 | Model calibration & inference: MLE (BFGS/L-BFGS/Nelder-Mead), Bayesian (NUTS/HM… |
+| 2026-12-03 13:36:10 | [cortexa-aws-ecs](https://crates.io/crates/cortexa-aws-ecs) | 0.1.0 | 0 | AWS ECS service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 13:38:36 | [xenorchestra-generated-sdk](https://crates.io/crates/xenorchestra-generated-sdk) | 0.1.0 | 0 | Rust client for the Xen Orchestra REST API |
+| 2026-12-03 13:38:43 | [canic-retired](https://crates.io/crates/canic-retired) | 0.301.0 | 0 | Canic retirement module that retains one retirement receipt |
+| 2026-12-03 13:40:59 | [heelr](https://crates.io/crates/heelr) | 0.0.1 | 0 | Brings an agent to heel |
+| 2026-12-03 13:41:23 | [firmseed](https://crates.io/crates/firmseed) | 0.0.1 | 0 | Build and run AI firms. |
+| 2026-12-03 13:41:38 | [formless](https://crates.io/crates/formless) | 0.0.1 | 0 | Define yourself. |
+| 2026-12-03 13:42:06 | [axross-buddy-companion](https://crates.io/crates/axross-buddy-companion) | 0.1.1 | 0 | The axross companion's protocol 2 (revision 3) on the computer's side: frames,… |
+| 2026-12-03 13:43:20 | [discovery-ai-tui](https://crates.io/crates/discovery-ai-tui) | 0.1.0-rc.1 | 0 | Terminal UI (ratatui) for live and replayed discovery runs |
+| 2026-12-03 13:44:01 | [elinvar-logic](https://crates.io/crates/elinvar-logic) | 0.1.0 | 0 | The relational logic of Elinvar and its evaluator, the referee for every answer |
+| 2026-12-03 13:44:09 | [elinvar-engine](https://crates.io/crates/elinvar-engine) | 0.1.0 | 0 | The engine of Elinvar, a relational model finder: models, translation, the SAT… |
+| 2026-12-03 13:44:18 | [elinvar-als](https://crates.io/crates/elinvar-als) | 0.1.0 | 0 | Reads a documented subset of Alloy 6 into an Elinvar model |
+| 2026-12-03 13:44:28 | [elinvar](https://crates.io/crates/elinvar) | 0.1.0 | 0 | Find the holes in a design before you build it: a relational model finder, its… |
+| 2026-12-03 13:44:30 | [antauth-desktop-passkey](https://crates.io/crates/antauth-desktop-passkey) | 0.1.0 | 0 | Cross-platform native desktop WebAuthn/Passkey bridge for AntAuth SDKs |
+| 2026-12-03 13:45:53 | [cortexa-aws-route53](https://crates.io/crates/cortexa-aws-route53) | 0.1.0 | 0 | AWS ROUTE53 service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 13:46:03 | [tauri-plugin-antauth](https://crates.io/crates/tauri-plugin-antauth) | 0.1.0 | 0 | AntAuth native authentication and OIDC/PKCE plugin for Tauri 2 |
+| 2026-12-03 13:47:53 | [yaguid](https://crates.io/crates/yaguid) | 0.1.0 | 0 | Typed ID generators with independent atomic counters, configurable starts, and… |
+| 2026-12-03 13:49:46 | [promptui-core](https://crates.io/crates/promptui-core) | 0.1.2 | 0 | A TUI widget collection for Ratatui based on OpenCode's CLI |
+| 2026-12-03 13:49:47 | [promptui-keymap](https://crates.io/crates/promptui-keymap) | 0.2.0 | 0 | Layered key bindings and command dispatch for promptui |
+| 2026-12-03 13:49:48 | [promptui-terminal](https://crates.io/crates/promptui-terminal) | 0.2.0 | 0 | Terminal capability detection and OSC helpers for promptui |
+| 2026-12-03 13:49:48 | [promptui-code](https://crates.io/crates/promptui-code) | 0.2.0 | 0 | Code and diff widgets with tree-sitter highlighting for promptui |
+| 2026-12-03 13:49:50 | [promptui-markdown](https://crates.io/crates/promptui-markdown) | 0.2.0 | 0 | Streaming CommonMark/GFM widget for promptui |
+| 2026-12-03 13:51:04 | [kanesumi-core](https://crates.io/crates/kanesumi-core) | 0.1.0 | 0 | Kanesumi（矩隅）· Ether 扇区核心：设计 tokens / 主题 / 排版 / 几何（Scene 迁出至 kanesumi-canvas） |
+| 2026-12-03 13:51:22 | [kanesumi-i18n](https://crates.io/crates/kanesumi-i18n) | 0.1.0 | 0 | Kanesumi（矩隅）· 文案层：界面语言判定 / Fluent 资源加载 / 回落链（对标 WinRT ResourceLoader） |
+| 2026-12-03 13:51:34 | [kanesumi-anim](https://crates.io/crates/kanesumi-anim) | 0.1.0 | 0 | Kanesumi（矩隅）· 动画层：消费 Sokuou（即応エンジン）的 Kanesumi 动画预设 |
+| 2026-12-03 13:51:49 | [kanesumi-canvas](https://crates.io/crates/kanesumi-canvas) | 0.1.0 | 0 | Kanesumi（矩隅）· 2D 图形：Scene 渲染命令 + TextEngine 排版（对应 Win2D） |
+| 2026-12-03 13:52:07 | [re_db_local](https://crates.io/crates/re_db_local) | 0.45.0 | 0 | An ephemeral Rerun DB Local |
+| 2026-12-03 13:52:08 | [axross-buddy-cert](https://crates.io/crates/axross-buddy-cert) | 0.1.1 | 0 | CA certificates for display: a minimal, bounded DER/X.509 reader (subject, issu… |
+| 2026-12-03 13:52:10 | [kanesumi-render](https://crates.io/crates/kanesumi-render) | 0.1.0 | 0 | Kanesumi（矩隅）· 平台无关渲染基座：实例化批渲染 GPU 画布（v2）/ 字形排版 / CPU 光栅器 / 离屏渲染 |
+| 2026-12-03 13:53:25 | [discovery-ai](https://crates.io/crates/discovery-ai) | 0.1.0-rc.1 | 0 | discovery — experience analysis harness CLI |
+| 2026-12-03 13:53:31 | [blit-profile](https://crates.io/crates/blit-profile) | 0.1.0 | 0 | a no_std frame profiler for blit |
+| 2026-12-03 13:53:32 | [blit-ui](https://crates.io/crates/blit-ui) | 0.1.0 | 0 | an experimental immediate-mode ui library |
+| 2026-12-03 13:53:32 | [blit-util](https://crates.io/crates/blit-util) | 0.1.0 | 0 | utilities for blit |
+| 2026-12-03 13:53:33 | [blit-executor](https://crates.io/crates/blit-executor) | 0.1.0 | 0 | local task execution for blit |
+| 2026-12-03 13:53:34 | [blit-gui](https://crates.io/crates/blit-gui) | 0.1.0 | 0 | 2d drawing for blit |
+| 2026-12-03 13:55:44 | [cortexa-aws-acm](https://crates.io/crates/cortexa-aws-acm) | 0.1.0 | 0 | AWS ACM service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-03 13:55:56 | [tilefab-core](https://crates.io/crates/tilefab-core) | 0.1.0 | 0 | Common base of tilefab: cells, buffer, styles, geometry, styled text, widget tr… |
+| 2026-12-03 13:55:58 | [tilefab-input](https://crates.io/crates/tilefab-input) | 0.1.0 | 0 | Prompt line editor of tilefab: readline-style editing, history, completion and… |
+| 2026-12-03 13:55:59 | [tilefab-term](https://crates.io/crates/tilefab-term) | 0.1.0 | 0 | Terminal side of tilefab: crossterm backend, double-buffered terminal, inline v… |
+| 2026-12-03 13:56:00 | [tilefab-widget](https://crates.io/crates/tilefab-widget) | 0.1.0 | 0 | One-line composed widget of tilefab, drawn in a buffer without I/O |
+| 2026-12-03 13:56:02 | [tilefab-session](https://crates.io/crates/tilefab-session) | 0.1.0 | 0 | Prompt session of tilefab: a terminal owner thread, a cloneable writer and awai… |
+| 2026-12-03 13:56:14 | [re_catalog_tools](https://crates.io/crates/re_catalog_tools) | 0.45.0 | 0 | Rerun catalog operations as tools for LLM agents. |
+| 2026-12-03 13:56:42 | [bodywave](https://crates.io/crates/bodywave) | 0.0.1 | 0 | Invert teleseismic body waves for earthquake sources with the Kikuchi-Kanamori… |
+| 2026-12-03 13:58:19 | [blit-widget](https://crates.io/crates/blit-widget) | 0.1.0 | 0 | built-in widgets for blit |
+| 2026-12-03 13:58:39 | [re_rerun_mcp](https://crates.io/crates/re_rerun_mcp) | 0.45.0 | 0 | MCP server that lets LLM agents use Rerun. |
+| 2026-12-03 14:00:16 | [promptui-embedded-terminal](https://crates.io/crates/promptui-embedded-terminal) | 0.2.0 | 0 | Embedded terminal widget for promptui |
+| 2026-12-03 14:01:14 | [re_view_web](https://crates.io/crates/re_view_web) | 0.45.0 | 0 | A view that shows a web page. |
+| 2026-12-03 14:02:04 | [axross-buddy-messages](https://crates.io/crates/axross-buddy-messages) | 0.1.1 | 0 | Messages and contacts through the axross companion: the durable outbox (written… |
+| 2026-12-03 14:03:19 | [kanesumi-element](https://crates.io/crates/kanesumi-element) | 0.1.0 | 0 | Kanesumi（矩隅）· 元素树：框架持有的保留树 —— 布局失效 / 路由事件 / 焦点 / 覆盖层 / 损伤 |
+| 2026-12-03 14:04:34 | [tilefab](https://crates.io/crates/tilefab) | 0.1.0 | 0 | Small TUI library on crossterm with an inline viewport: façade over the tilefab… |
+| 2026-12-03 14:05:39 | [xilem_masonry](https://crates.io/crates/xilem_masonry) | 0.5.0 | 0 | Masonry backend for the Xilem Rust UI framework. |
+| 2026-12-03 14:05:50 | [cortexa-aws-cloudformation](https://crates.io/crates/cortexa-aws-cloudformation) | 0.1.0 | 0 | AWS CLOUDFORMATION service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-03 14:07:24 | [re_view_transforms](https://crates.io/crates/re_view_transforms) | 0.45.0 | 0 | A view that shows the transform graph, with transform frames as nodes and trans… |
+| 2026-12-03 14:07:48 | [blit-text-parley](https://crates.io/crates/blit-text-parley) | 0.1.0 | 0 | parley text for blit |
+| 2026-12-03 14:10:44 | [tooci](https://crates.io/crates/tooci) | 0.1.0 | 0 | Build and publish Rust binaries as OCI images |
+| 2026-12-03 14:12:30 | [axross-android-buddy](https://crates.io/crates/axross-android-buddy) | 0.1.1 | 0 | Full control of Android phones from the desktop: files, apps, Logcat, shell, de… |
+| 2026-12-03 14:12:30 | [wakamole](https://crates.io/crates/wakamole) | 0.1.0 | 0 | Keeps Windows awake while something is running. Contains no avocado. |
+| 2026-12-03 14:14:56 | [tilefab-demo](https://crates.io/crates/tilefab-demo) | 0.1.0 | 0 | Demo CLI with a variable-height inline viewport, built on tilefab |
+| 2026-12-03 14:16:58 | [cortexa-rust-aws](https://crates.io/crates/cortexa-rust-aws) | 0.1.0 | 0 | Resource-oriented Rust AWS SDK built 100% from scratch with unified resource st… |
 
 ## Data source
 

@@ -1,0 +1,84 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T13:20:02.755747Z,cubekit,0.5.0,0,0,https://github.com/bjoernh/cubekit,"Rust-native app SDK for LED Cube 2.0: render, params, input, audio and lifecycle on top of the cubed v6 protocol."
+2026-12-03T13:21:59.95783Z,goldenhoop-protocol,0.1.0-beta.1,0,0,https://github.com/mark0-cn/GoldenHoop,Wire models for the GoldenHoop sandbox API
+2026-12-03T13:22:01.955372Z,goldenhoop-policy,0.1.0-beta.1,0,0,https://github.com/mark0-cn/GoldenHoop,Network policy validation for GoldenHoop
+2026-12-03T13:22:04.14907Z,goldenhoop-credentials,0.1.0-beta.1,0,0,https://github.com/mark0-cn/GoldenHoop,Credential declarations and trusted broker support for GoldenHoop
+2026-12-03T13:22:06.287918Z,goldenhoop-client,0.1.0-beta.1,0,0,https://github.com/mark0-cn/GoldenHoop,Async Rust client for the GoldenHoop sandbox API
+2026-12-03T13:23:01.432826Z,drawzee-canvas,0.1.2,0,0,https://github.com/gkurt/drawzee,Canvas 2D semantics on a Skia raster surface.
+2026-12-03T13:23:04.739226Z,drawzee,0.1.2,0,0,https://github.com/gkurt/drawzee,"The drawzee drawing engine natively: the cursor grid, the viewport and the ink renderer."
+2026-12-03T13:23:07.074963Z,drawzee-pointer,0.1.2,0,0,https://github.com/gkurt/drawzee,"drawzee's pointers, drawn natively: a dot, a laser, an arrowhead, and the gestures around them."
+2026-12-03T13:23:27.225268Z,drawzee-web,0.1.2,0,0,https://github.com/gkurt/drawzee,The drawzee ink renderer for a web page: crates/draw on the browser's canvas.
+2026-12-03T13:23:34.696881Z,discovery-ai-profile,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,"Profiles, knowledge packs, taxonomies and target resolution for the discovery harness"
+2026-12-03T13:23:56.842209Z,fastosc,0.1.0,0,0,https://github.com/nuskey8/fastosc,"Ultra-fast, zero-copy, zero-allocation Open Sound Control (OSC 1.0/1.1) library for Rust"
+2026-12-03T13:25:17.144743Z,edgeai-seaorm-storage,0.1.5,0,0,https://gitee.com/edgeai-infra/edgeai-cluster,Resource Management API
+2026-12-03T13:25:50.627347Z,cortexa-aws-ecr,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ECR service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T13:27:13.17517Z,irond,0.1.0,0,0,,A simple 2d physics simulator with macroquad.
+2026-12-03T13:29:10.613761Z,luaur-checked-macros,0.2.0,0,0,https://github.com/pjankiewicz/luaur,Compile-time checked Luau source macros for luaur.
+2026-12-03T13:29:14.845567Z,rust-lua,2.0.0,0,0,https://git.javerik.dev/opensource/rust-lua,A memory-safe Lua 5.5 interpreter written in Rust
+2026-12-03T13:29:23.714953Z,rust-lua-cli,2.0.0,0,0,https://git.javerik.dev/opensource/rust-lua,Command-line interpreter and REPL for rust-lua
+2026-12-03T13:32:00.060246Z,axross-buddy-adb,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"The ADB server's host protocol (smart sockets, shell v2, exec, sync), with deadlines and cancellation on every call"
+2026-12-03T13:32:02.885246Z,gemini-unbox,0.1.0,0,0,https://github.com/M-Adoo/gemini-unbox,Break Gemini App out of its sandbox on macOS & Windows — zero-dependency Rust MCP host runner with a Gemini-anchored native approval bar
+2026-12-03T13:32:08.242944Z,axross-buddy-media,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"The screen stream's pictures: decoders behind one trait (JPEG now, H.264 later) and an MJPEG AVI writer for recordings"
+2026-12-03T13:32:13.398138Z,axross-buddy-fastboot,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"Fastboot through the platform's fastboot program: argv only, a process group, a journal; image checks, the typed-serial rules and identity checks before a change"
+2026-12-03T13:32:18.855203Z,axross-buddy-rt,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"The program's small runtime on std threads: hierarchical cancel, an injectable clock, latest-value cells, bounded pipes, ordered locks, registered threads, the job scheduler and its worker pool"
+2026-12-03T13:32:23.232951Z,axross-buddy-device,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"Typed operations on one Android device bound to its ADB transport: files, packages, logcat, properties, device info"
+2026-12-03T13:33:25.445446Z,discovery-ai-agent,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,Agent runtime and segment-first playbook engine for the discovery harness
+2026-12-03T13:35:48.778153Z,qalibrate,0.1.1,0,0,https://github.com/xylium117/quanteon,"Model calibration & inference: MLE (BFGS/L-BFGS/Nelder-Mead), Bayesian (NUTS/HMC/ADVI), 21 financial models (vol, SV, jumps, term structure, copulas), diagnostics"
+2026-12-03T13:36:10.188602Z,cortexa-aws-ecs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ECS service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T13:38:36.997868Z,xenorchestra-generated-sdk,0.1.0,0,0,https://github.com/vatesfr/xenorchestra-generated-sdk,Rust client for the Xen Orchestra REST API
+2026-12-03T13:38:43.616182Z,canic-retired,0.301.0,0,0,https://github.com/dragginzgame/canic,Canic retirement module that retains one retirement receipt
+2026-12-03T13:40:59.397245Z,heelr,0.0.1,0,0,https://github.com/si618/heelr,Brings an agent to heel
+2026-12-03T13:41:23.720964Z,firmseed,0.0.1,0,0,https://github.com/firmseed/firmseed,Build and run AI firms.
+2026-12-03T13:41:38.585879Z,formless,0.0.1,0,0,https://github.com/formless-labs/formless,Define yourself.
+2026-12-03T13:42:06.447435Z,axross-buddy-companion,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"The axross companion's protocol 2 (revision 3) on the computer's side: frames, the mutual HMAC handshake, sessions, the screen stream and input"
+2026-12-03T13:43:20.241961Z,discovery-ai-tui,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,Terminal UI (ratatui) for live and replayed discovery runs
+2026-12-03T13:44:01.884792Z,elinvar-logic,0.1.0,0,0,https://github.com/rustborg/elinvar,"The relational logic of Elinvar and its evaluator, the referee for every answer"
+2026-12-03T13:44:09.907821Z,elinvar-engine,0.1.0,0,0,https://github.com/rustborg/elinvar,"The engine of Elinvar, a relational model finder: models, translation, the SAT solver, and verdicts"
+2026-12-03T13:44:18.711519Z,elinvar-als,0.1.0,0,0,https://github.com/rustborg/elinvar,Reads a documented subset of Alloy 6 into an Elinvar model
+2026-12-03T13:44:28.288173Z,elinvar,0.1.0,0,0,https://github.com/rustborg/elinvar,"Find the holes in a design before you build it: a relational model finder, its command line, and an MCP server"
+2026-12-03T13:44:30.569166Z,antauth-desktop-passkey,0.1.0,0,0,https://github.com/shenyubao/antauth-sdks,Cross-platform native desktop WebAuthn/Passkey bridge for AntAuth SDKs
+2026-12-03T13:45:53.028216Z,cortexa-aws-route53,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ROUTE53 service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T13:46:03.327276Z,tauri-plugin-antauth,0.1.0,0,0,https://github.com/shenyubao/antauth-sdks,AntAuth native authentication and OIDC/PKCE plugin for Tauri 2
+2026-12-03T13:47:53.846223Z,yaguid,0.1.0,0,0,https://github.com/YagirProtect/Rust-Yaguid-Lib,"Typed ID generators with independent atomic counters, configurable starts, and optional UUID v4 support."
+2026-12-03T13:49:46.958483Z,promptui-core,0.1.2,0,0,https://github.com/sshine/promptui,A TUI widget collection for Ratatui based on OpenCode's CLI
+2026-12-03T13:49:47.692149Z,promptui-keymap,0.2.0,0,0,https://github.com/sshine/promptui,Layered key bindings and command dispatch for promptui
+2026-12-03T13:49:48.175487Z,promptui-terminal,0.2.0,0,0,https://github.com/sshine/promptui,Terminal capability detection and OSC helpers for promptui
+2026-12-03T13:49:48.92155Z,promptui-code,0.2.0,0,0,https://github.com/sshine/promptui,Code and diff widgets with tree-sitter highlighting for promptui
+2026-12-03T13:49:50.709791Z,promptui-markdown,0.2.0,0,0,https://github.com/sshine/promptui,Streaming CommonMark/GFM widget for promptui
+2026-12-03T13:51:04.66345Z,kanesumi-core,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· Ether 扇区核心：设计 tokens / 主题 / 排版 / 几何（Scene 迁出至 kanesumi-canvas）
+2026-12-03T13:51:22.431527Z,kanesumi-i18n,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 文案层：界面语言判定 / Fluent 资源加载 / 回落链（对标 WinRT ResourceLoader）
+2026-12-03T13:51:34.153472Z,kanesumi-anim,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 动画层：消费 Sokuou（即応エンジン）的 Kanesumi 动画预设
+2026-12-03T13:51:49.190641Z,kanesumi-canvas,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 2D 图形：Scene 渲染命令 + TextEngine 排版（对应 Win2D）
+2026-12-03T13:52:07.622118Z,re_db_local,0.45.0,0,0,https://github.com/rerun-io/rerun,An ephemeral Rerun DB Local
+2026-12-03T13:52:08.410462Z,axross-buddy-cert,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"CA certificates for display: a minimal, bounded DER/X.509 reader (subject, issuer, validity, SHA-256, key), PEM, Android's subject-hash names; the phone's stores read over ADB"
+2026-12-03T13:52:10.502787Z,kanesumi-render,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 平台无关渲染基座：实例化批渲染 GPU 画布（v2）/ 字形排版 / CPU 光栅器 / 离屏渲染
+2026-12-03T13:53:25.821426Z,discovery-ai,0.1.0-rc.1,0,0,https://github.com/ollie-shop/discovery,discovery — experience analysis harness CLI
+2026-12-03T13:53:31.673654Z,blit-profile,0.1.0,0,0,https://github.com/nicoburniske/blit,a no_std frame profiler for blit
+2026-12-03T13:53:32.127012Z,blit-ui,0.1.0,0,0,https://github.com/nicoburniske/blit,an experimental immediate-mode ui library
+2026-12-03T13:53:32.474795Z,blit-util,0.1.0,0,0,https://github.com/nicoburniske/blit,utilities for blit
+2026-12-03T13:53:33.731136Z,blit-executor,0.1.0,0,0,https://github.com/nicoburniske/blit,local task execution for blit
+2026-12-03T13:53:34.020176Z,blit-gui,0.1.0,0,0,https://github.com/nicoburniske/blit,2d drawing for blit
+2026-12-03T13:55:44.939453Z,cortexa-aws-acm,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ACM service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T13:55:56.614546Z,tilefab-core,0.1.0,0,0,https://github.com/tilefab/tilefab,"Common base of tilefab: cells, buffer, styles, geometry, styled text, widget traits"
+2026-12-03T13:55:58.838254Z,tilefab-input,0.1.0,0,0,https://github.com/tilefab/tilefab,"Prompt line editor of tilefab: readline-style editing, history, completion and horizontal scrolling"
+2026-12-03T13:55:59.669673Z,tilefab-term,0.1.0,0,0,https://github.com/tilefab/tilefab,"Terminal side of tilefab: crossterm backend, double-buffered terminal, inline viewport"
+2026-12-03T13:56:00.545976Z,tilefab-widget,0.1.0,0,0,https://github.com/tilefab/tilefab,"One-line composed widget of tilefab, drawn in a buffer without I/O"
+2026-12-03T13:56:02.918355Z,tilefab-session,0.1.0,0,0,https://github.com/tilefab/tilefab,"Prompt session of tilefab: a terminal owner thread, a cloneable writer and awaitable input events"
+2026-12-03T13:56:14.088874Z,re_catalog_tools,0.45.0,0,0,https://github.com/rerun-io/rerun,Rerun catalog operations as tools for LLM agents.
+2026-12-03T13:56:42.91221Z,bodywave,0.0.1,0,0,https://github.com/risinghq/bodywave,Invert teleseismic body waves for earthquake sources with the Kikuchi-Kanamori method
+2026-12-03T13:58:19.029663Z,blit-widget,0.1.0,0,0,https://github.com/nicoburniske/blit,built-in widgets for blit
+2026-12-03T13:58:39.078428Z,re_rerun_mcp,0.45.0,0,0,https://github.com/rerun-io/rerun,MCP server that lets LLM agents use Rerun.
+2026-12-03T14:00:16.124547Z,promptui-embedded-terminal,0.2.0,0,0,https://github.com/sshine/promptui,Embedded terminal widget for promptui
+2026-12-03T14:01:14.526412Z,re_view_web,0.45.0,0,0,https://github.com/rerun-io/rerun,A view that shows a web page.
+2026-12-03T14:02:04.663625Z,axross-buddy-messages,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"Messages and contacts through the axross companion: the durable outbox (written before a send, leased per send), client_ref dedupe, ""?"" for uncertain sends, ""not sent"" only on proof"
+2026-12-03T14:03:19.72453Z,kanesumi-element,0.1.0,0,0,https://github.com/ProjectArcturius/Kanesumi,Kanesumi（矩隅）· 元素树：框架持有的保留树 —— 布局失效 / 路由事件 / 焦点 / 覆盖层 / 损伤
+2026-12-03T14:04:34.197298Z,tilefab,0.1.0,0,0,https://github.com/tilefab/tilefab,Small TUI library on crossterm with an inline viewport: façade over the tilefab-* crates
+2026-12-03T14:05:39.709215Z,xilem_masonry,0.5.0,0,0,https://github.com/linebender/xilem,Masonry backend for the Xilem Rust UI framework.
+2026-12-03T14:05:50.955736Z,cortexa-aws-cloudformation,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDFORMATION service client and resource abstractions for cortexa-rust-aws.
+2026-12-03T14:07:24.872561Z,re_view_transforms,0.45.0,0,0,https://github.com/rerun-io/rerun,"A view that shows the transform graph, with transform frames as nodes and transforms as edges."
+2026-12-03T14:07:48.713441Z,blit-text-parley,0.1.0,0,0,https://github.com/nicoburniske/blit,parley text for blit
+2026-12-03T14:10:44.293492Z,tooci,0.1.0,0,0,https://git.inqode.solutions/inqode/tools/cargo-oci.git,Build and publish Rust binaries as OCI images
+2026-12-03T14:12:30.301652Z,axross-android-buddy,0.1.1,0,0,https://github.com/c0decave/axross-android-buddy,"Full control of Android phones from the desktop: files, apps, Logcat, shell, device info - and, with the axross companion, the screen, input and messages"
+2026-12-03T14:12:30.326871Z,wakamole,0.1.0,0,0,https://github.com/HEnquist/wakamole,Keeps Windows awake while something is running. Contains no avocado.
+2026-12-03T14:14:56.079398Z,tilefab-demo,0.1.0,0,0,https://github.com/tilefab/tilefab,"Demo CLI with a variable-height inline viewport, built on tilefab"
+2026-12-03T14:16:58.307329Z,cortexa-rust-aws,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,"Resource-oriented Rust AWS SDK built 100% from scratch with unified resource structs, Smithy 2.0 generated models, non-blocking waiters, batch execution, and centralized retry/pagination/SigV4."
