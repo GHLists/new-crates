@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T22:20:49.81979Z,agnostic-cashier-stripe-rs,0.0.0,0,0,https://github.com/rezaulhreza/agnostic-cashier-stripe-rs,A framework-agnostic Rust library for Stripe billing.
+2026-12-03T22:20:59.006061Z,agnostic-cashier-stripe-rs-sqlx,0.0.0,0,0,https://github.com/rezaulhreza/agnostic-cashier-stripe-rs,"A sqlx-backed store for agnostic-cashier-stripe-rs, for Postgres, MySQL and SQLite."
+2026-12-03T22:24:25.39423Z,zmark-writer,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,CommonMark writer: serialize a zMark document tree back to normalized CommonMark source.
+2026-12-03T22:24:33.294746Z,cfd-core,0.3.0,0,0,https://github.com/ryancinsight/CFDrs,Core abstractions and plugin system for the CFD simulation suite
+2026-12-03T22:24:45.540209Z,cfd-io,0.3.0,0,0,https://github.com/ryancinsight/CFDrs,I/O operations and file format support for CFD simulations
+2026-12-03T22:24:57.849311Z,cfd-math,0.3.0,0,0,https://github.com/ryancinsight/CFDrs,Mathematical utilities and numerical methods for CFD simulations
+2026-12-03T22:24:59.89423Z,cashier-stripe-rs,0.1.0,0,0,https://github.com/rezaulhreza/cashier-stripe-rs,A framework-agnostic Rust library for Stripe billing.
+2026-12-03T22:25:05.27261Z,cashier-stripe-rs-sqlx,0.1.0,0,0,https://github.com/rezaulhreza/cashier-stripe-rs,"A sqlx-backed store for cashier-stripe-rs, for Postgres, MySQL and SQLite."
+2026-12-03T22:25:14.618363Z,cfd-schematics,0.3.0,0,0,https://github.com/ryancinsight/CFDrs,"Schematic network design, geometry generation, and metadata export for microfluidic/millifluidic devices"
+2026-12-03T22:25:31.361475Z,cfd-1d,0.3.0,0,0,https://github.com/ryancinsight/CFDrs,1D CFD simulations for microfluidic networks
+2026-12-03T22:25:37.224682Z,ras-commander-fast-preprocess-hdf,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,Pure-Rust reader for HEC-RAS 2D geometry HDF preprocessor tables
+2026-12-03T22:25:40.382029Z,ras-commander-fast-preprocess-core,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,"I/O-free, deterministic HEC-RAS 2D preprocessor hydraulic math (Stage 3 face property tables)."
+2026-12-03T22:27:47.47165Z,opentide-datadog,1.2.0,0,0,https://github.com/opentidehq/opentide,opentide engine component: I/O-free Datadog log search syntax engine (Datadog Cloud SIEM). Internal: depend on the opentide crate.
+2026-12-03T22:28:06.365939Z,ras-commander-fast-preprocess-terrain,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,"Terrain and classification raster access for the HEC-RAS 2D preprocessor, on terrio"
+2026-12-03T22:28:16.903215Z,ras-commander-fast-preprocess-stage4,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,"Native HEC-RAS 7.0.1 Stage 4 (2D cell elevation-volume tables), Stage 1 face profiles and terrain modifications; Rayon-parallel and deterministic"
+2026-12-03T22:28:25.321707Z,ras-commander-fast-preprocess-xs,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,HEC-RAS 7.0.2 cross-section hydraulic property table kernel
+2026-12-03T22:32:47.500021Z,zxcide,0.1.0,0,0,https://github.com/rektide/zxcide,"Pure, safe Rust implementation of the ZXC v9 lossless compression format: streaming encoder and decoder, dictionaries, and optional SIMD."
+2026-12-03T22:32:54.085162Z,zxcide-seek,0.1.0,0,0,https://github.com/rektide/zxcide,"O(1) random access into seekable ZXC v9 archives over any ReadAt source, without decoding untouched blocks."
+2026-12-03T22:32:58.974806Z,zxcide-parallel,0.1.0,0,0,https://github.com/rektide/zxcide,"Bounded, ordered multi-worker encode and decode pipelines for zxcide, producing byte-identical archives regardless of worker count."
+2026-12-03T22:33:06.44881Z,zxcide-cli,0.1.0,0,0,https://github.com/rektide/zxcide,"Command-line codec for the ZXC v9 lossless compression format: encode, decode, test, info, and range extraction."
+2026-12-03T22:34:24.590975Z,zmark-cli,0.3.0-beta.1,0,0,https://github.com/BITS-Freeware/zMark,"The zMark command-line tool: render, check, ast, format, ext check"
+2026-12-03T22:34:43.107168Z,ras-commander-fast-preprocess-pipes,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,HEC-RAS 7.0.2 pipe-network geometry preprocessing
+2026-12-03T22:35:07.985717Z,sqlview,0.1.1,0,0,https://github.com/sergioia-dev/sqlview,Keyboard-driven terminal ER diagram viewer for live SQL databases
+2026-12-03T22:35:15.77994Z,tensmath,0.1.0,0,0,https://github.com/tensmath/tensmath,"CPU arithmetic for language models, full-precision or quantised: float and GGUF block formats decoded, dot and matrix products in a defined order, llama.cpp's packed 8-bit products and a model's othe…"
+2026-12-03T22:38:36.617134Z,kleene-datalog-macros,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"The datalog! macro of kleene-datalog: Datalog rules written as text in Rust, turned at build time into the typed builder calls of kleene_datalog::Program (no parser at run time)"
+2026-12-03T22:38:37.524868Z,kleene-sparse,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"Sparse matrices and vectors over semirings on Arrow buffers, behind a backend trait (CPU here, GPU in kleene-cubecl)"
+2026-12-03T22:38:40.102701Z,kleene-graph,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"Graph algorithms (BFS push and pull, with masks) on kleene-sparse's backend trait"
+2026-12-03T22:38:43.204035Z,kleene-plan,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"The plan under kleene's query clients: relations and rules as values, stratified, planned onto graph kernels or column joins, run semi-naive, with the why of every fact"
+2026-12-03T22:38:45.700029Z,kleene-gar,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"X.gar node and edge tables as DataFusion table providers, read in place from their Arrow files"
+2026-12-03T22:39:06.368365Z,si-fs,0.1.0,0,0,https://github.com/silitics/rust-libs,"Replace files atomically and durably, so that a crash leaves either the old or the new content."
+2026-12-03T22:39:08.793105Z,ironaccelerator-coreml,3.3.0,0,0,https://github.com/nervosys/IronAccelerator,"Apple Core ML backend for IronAccelerator — enumerates the CPU, GPU and Apple Neural Engine, and loads and runs compiled .mlmodelc artifacts."
+2026-12-03T22:39:23.041287Z,ironaccelerator-nnapi,3.3.0,0,0,https://github.com/nervosys/IronAccelerator,"Android NNAPI backend for IronAccelerator — enumerates on-device NPUs / DSPs (Samsung Exynos, Google Tensor, Qualcomm) and drives the raw model / compile / execute API via libneuralnetworks.so."
+2026-12-03T22:42:04.662464Z,ccmiru,0.1.2,0,0,https://github.com/haruka-7/ccmiru,"Terminal dashboard to watch Claude Code sessions, their subagents and 5-hour / weekly usage limits"
+2026-12-03T22:45:26.122993Z,ras-commander-fast-preprocess-structures,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,"HEC-RAS 7.0.2 2D-structure connectivity tables (2D bridges, SA/2D connection weir maps)"
+2026-12-03T22:45:44.400971Z,neo-wallets,0.23.0,0,0,https://github.com/r3e-network/neo-rs,Wallet primitives: BIP-32 key paths and BIP-39 mnemonics for neo-rs
+2026-12-03T22:46:01.422571Z,neo-ledger,0.23.0,0,0,https://github.com/r3e-network/neo-rs,Ledger persistence and block/transaction validation for neo-rs
+2026-12-03T22:46:17.175201Z,neo-rpc-client,0.23.0,0,0,https://github.com/r3e-network/neo-rs,RPC client and shared RPC error vocabulary for Neo blockchain
+2026-12-03T22:51:07.941824Z,kleene-datalog,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"Datalog rules built in Rust as typed values, a client of kleene-plan (which runs them: recursive two-column rules on kleene-graph and kleene-sparse, the rest as DataFusion joins)"
+2026-12-03T22:51:40.927014Z,rs-primitive2splitmix64,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-primitive2splitmix64,Computes splitmix64 for primitive inputs.
+2026-12-03T22:52:25.187131Z,nmbrs-adapter-logfile,0.7.1,0,0,https://github.com/nosqlbench/nmbrs,"Logfile adapter for nmbrs: follows a log and delivers what named rules find as captures, instruments and awaitable events"
+2026-12-03T22:52:35.05226Z,hazard3-esp32-c3-hal,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,"HAL for Espressif ESP32-C3 microcontrollers, integrated with the Hazard3 ecosystem."
+2026-12-03T22:53:38.194421Z,stratum-node-core,0.1.0-alpha.1,0,0,https://github.com/DreamLab-AI/stratum,"Zero-I/O core types for Stratum pod nodes: did:nostr principals, typed identifiers, a strict NIP-98 signed-request verifier and bootstrap claim bodies"
+2026-12-03T22:53:47.498476Z,stratum-node-config,0.1.0-alpha.1,0,0,https://github.com/DreamLab-AI/stratum,"Versioned stratum.toml schema, comment-preserving editor, semantic validator, change preview and public-config hash for Stratum nodes"
+2026-12-03T22:53:54.951436Z,stratum-node-cli,0.1.0-alpha.1,0,0,https://github.com/DreamLab-AI/stratum,"The `stratum` operator client for Stratum pod nodes: operator key files, bootstrap claim, signed config apply, audit checkpoint and backup over the loopback API"
+2026-12-03T22:55:56.112623Z,ras-commander-fast-preprocess-cli,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,"Command-line entry point for the HEC-RAS geometry preprocessor (2D, 1D-only 7.0.2 rivers and storage, 7.0.2 pipe networks)"
+2026-12-03T22:57:06.002801Z,wasm-junction-core,0.1.0,0,0,https://github.com/luizribeiro/wasm-junction,Internal to wasm-junction: its engine contract and value model. Depend on wasm-junction instead.
+2026-12-03T22:57:06.559856Z,wasm-junction-macros,0.1.0,0,0,https://github.com/luizribeiro/wasm-junction,Internal to wasm-junction: its bindgen! macro. Use wasm_junction::bindgen! instead.
+2026-12-03T22:57:07.043715Z,wasm-junction-jco,0.1.0,0,0,https://github.com/luizribeiro/wasm-junction,"Internal to wasm-junction: its browser engine, built on jco. Depend on wasm-junction instead."
+2026-12-03T22:57:08.705939Z,wasm-junction-wasmtime,0.1.0,0,0,https://github.com/luizribeiro/wasm-junction,"Internal to wasm-junction: its native engine, built on Wasmtime. Depend on wasm-junction instead."
+2026-12-03T22:57:09.726059Z,wasm-junction,0.1.0,0,0,https://github.com/luizribeiro/wasm-junction,"Build Rust applications out of WebAssembly components, with middleware on every call, natively and in the browser"
+2026-12-03T22:57:50.159744Z,kleene-index,0.5.0,0,0,https://git.gunnar.rs/nordisk/kleene,"Static indexes over a GraphAr set, built once and kept beside it, keyed by the set's root hash: address lookups, reachability, candidates, why chains, nesting."
+2026-12-03T23:04:26.354194Z,ppdf,0.1.0,0,0,https://github.com/fschutt/printpdf,"Command-line PDF tool built on printpdf: PDF to JSON and back, text and box extraction, SVG rendering, HTML to PDF"
+2026-12-03T23:05:11.947135Z,ras-commander-fast-preprocess,0.1.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-preprocess,"Experimental HEC-RAS geometry preprocessor in Rust: 2D property tables, 1D-only 7.0.2 river and storage tables and 7.0.2 pipe networks, refusing unqualified components (not for regulatory use)"
+2026-12-03T23:09:41.881285Z,argos-sdk,1.0.0,0,0,https://github.com/Argos-Security/argos-rs,Argos Security SDK for Rust: real-time threat detection and IP blocking
+2026-12-03T23:14:34.427493Z,cddlc-parser,1.4.0,0,0,https://github.com/dgtlrift/cddlc,CDDL (RFC 8610) parser — AST + pragma extraction for cddlc
+2026-12-03T23:14:36.424068Z,cddlc-ir,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Semantic analysis and IR lowering for cddlc
+2026-12-03T23:14:38.113689Z,cddlc-codegen,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Backend trait and shared code-generation utilities for cddlc
+2026-12-03T23:14:38.567176Z,cddlc-validate,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Runtime JSON/CBOR data validation against a resolved CDDL IR
+2026-12-03T23:14:39.413378Z,cddlc-backend-c,1.4.0,0,0,https://github.com/dgtlrift/cddlc,C code-generation backend for cddlc (nanocbor runtime)
+2026-12-03T23:16:16.059247Z,smcstylus-anchorvec,0.5.1,0,0,https://github.com/smcstylus/smcstylus-anchorvec,Vector whose elements never move: push(&self) returns references that stay valid; removal needs &mut self.
+2026-12-03T23:17:55.50382Z,rightkit-password-vault,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Local encrypted credential vault for Right Suite apps: password plus device Secret Key unlock (Argon2id, HKDF), a key per collection and per item revision (XChaCha20-Poly1305), exact-origin matching,…"
