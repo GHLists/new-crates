@@ -1,0 +1,28 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-03T02:22:19.925102Z,baozi-bevy,0.1.0,0,0,https://github.com/Latias94/baozi,Load Baozi 3D assets into Bevy scenes
+2026-12-03T02:25:20.449298Z,dameng-cli,0.2.2,0,0,https://github.com/guangl/dameng-cli,达梦数据库 Rust 插件管理器
+2026-12-03T02:28:02.678515Z,rmrtd-cbor,0.1.0,0,0,https://github.com/reallyme/rmrtd,Deterministic CBOR and DAG-CBOR adapters for passport claims and artifacts.
+2026-12-03T02:28:15.948159Z,rmrtd-proto,0.1.0,0,0,https://github.com/reallyme/rmrtd,Versioned Protobuf contracts and generated messages for passport verification.
+2026-12-03T02:28:21.408743Z,rmrtd-types,0.1.0,0,0,https://github.com/reallyme/rmrtd,Protected passport domain values and deterministic typed validation errors.
+2026-12-03T02:28:31.956506Z,rmrtd-crypto,0.1.0,0,0,https://github.com/reallyme/rmrtd,Cryptographic provider adapters for ICAO passport verification.
+2026-12-03T02:28:37.840229Z,rmrtd-core,0.1.0,0,0,https://github.com/reallyme/rmrtd,"ICAO passport parsing, authentication protocols, and validation policy."
+2026-12-03T02:32:49.702682Z,rmrtd-proto-codec,0.1.0,0,0,https://github.com/reallyme/rmrtd,Validated Protobuf conversion and issuance verification for passport evidence.
+2026-12-03T02:39:51.412499Z,dcmnorm-jpegls,0.22.4,0,0,https://github.com/pohcee/dcmnorm,"Pure-Rust ITU-T T.87 JPEG-LS codec for dcmnorm, derived from pure_jpegls 2.1.0 (jpfielding/dicos.rs). See README.md."
+2026-12-03T02:44:31.142849Z,fit-encoder,0.1.0,0,0,https://github.com/tobymurray/wrist-rs,"Write FIT activity files (the Flexible and Interoperable Data Transfer format) as a stream: file header first, CRC last, sizes known in advance. no_std, no allocation. Independent; not affiliated wit…"
+2026-12-03T02:45:02.506571Z,weirdnet-songnotes,0.1.2,0,0,https://github.com/WeirdBrains/weirdnet-songnotes,"SongNotes collaboration: the roles, permissions, links and consent requests for a SongNotes session, built on weirdnet-collab."
+2026-12-03T02:45:42.117411Z,kitchen-math,0.0.1,0,0,https://github.com/neuro-kitchen/kitchen-math,"The neuro-kitchen general math in CubeCL: statistics, linear algebra, clustering and FFT, on the device with host references"
+2026-12-03T02:46:15.457878Z,sagys,0.1.0,0,0,https://github.com/metta-systems/sagys,Yet Another SSG
+2026-12-03T02:52:56.198716Z,procward,0.4.0,0,0,,Process-tree ownership and job control for CLI programs
+2026-12-03T02:59:48.576326Z,comcom-common-semver,0.1.0,0,0,https://github.com/brontosource/comcom,Parses major.minor.patch tool versions for comcom.
+2026-12-03T02:59:48.990459Z,comcom-output,0.1.0,0,0,https://github.com/brontosource/comcom,Diagnostic and file output helpers for comcom.
+2026-12-03T02:59:49.684933Z,comcom-db,0.1.0,0,0,https://github.com/brontosource/comcom,Compile-commands database model and serialization for comcom.
+2026-12-03T02:59:51.582992Z,comcom-build-system,0.1.0,0,0,https://github.com/brontosource/comcom,Build-system drivers that record compile commands for comcom.
+2026-12-03T02:59:53.359647Z,comcom-cli,0.1.0,0,0,https://github.com/brontosource/comcom,Generates compile_commands.json databases for C and C++ projects across build systems.
+2026-12-03T03:02:19.491353Z,natter-cli,0.1.1,0,0,https://github.com/paddo/natter,"Microsoft Teams and Outlook (mail, calendar, contacts, tasks) from the command line, as yourself"
+2026-12-03T03:04:44.643022Z,dprint-plugin-ini,0.1.0,0,0,https://github.com/dprint/dprint-plugin-ini,INI formatter for dprint.
+2026-12-03T03:09:22.852937Z,stardust-xr-asteroids-derive,0.53.0-rc.2,0,0,https://github.com/StardustXR/asteroids/,Derive macros for stardust-xr-asteroids
+2026-12-03T03:10:37.188088Z,coip-format,0.1.0,0,0,https://github.com/netkn001/coip,"Core binary format definitions, schema, varint, CRC32C, and wire codecs for COI (.coi) columnar IP databases"
+2026-12-03T03:10:40.195416Z,coip-builder,0.1.0,0,0,https://github.com/netkn001/coip,Generic columnar .coi builder and 100% lossless MaxMind .mmdb importer
+2026-12-03T03:10:42.441094Z,coip-reader,0.1.0,0,0,https://github.com/netkn001/coip,"High-performance read-only reader for COI (.coi) columnar IP databases with projection, LRU caching, and serde support"
+2026-12-03T03:10:44.591942Z,coip-cli,0.1.0,0,0,https://github.com/netkn001/coip,"CLI for converting, importing, exporting, diffing, inspecting, querying, verifying, and benchmarking COI (.coi) IP databases"
+2026-12-03T03:17:58.230083Z,routeopt,0.1.0,0,0,https://github.com/Mai0313/routeopt,Cross-platform CDN route optimizer with a mouse-driven TUI and dynamic OS firewall blocking
