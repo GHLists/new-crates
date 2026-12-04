@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T17:20:58.445088Z,blok-collab-journal,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (collaboration journal). Not a stable API.
+2026-12-04T17:21:01.980679Z,ringwillow,1.0.1,0,0,,"Official Ringwillow SDK for Rust: phone numbers, call flows, AI voice, texting and signed webhooks."
+2026-12-04T17:21:13.002311Z,okinawa-rc-state-tls-relay-slotmap,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Slot-map event relay for Okinawa state observations
+2026-12-04T17:24:23.897328Z,shuttle-module-api,0.3.2,0,0,https://github.com/dimm-com-ua/shuttle-erp,"Domain-neutral manifests, WIT and UI contracts for Shuttle ERP modules"
+2026-12-04T17:26:10.223034Z,coldforge-macros,0.0.1,0,0,https://github.com/konstantinos193/coldforge,"Procedural macros for Coldforge: view!, #[page], #[layout], #[action], #[component]."
+2026-12-04T17:26:11.279608Z,coldforge-router,0.0.1,0,0,https://github.com/konstantinos193/coldforge,Scans the app/ folder at build time and generates typed routes for Coldforge.
+2026-12-04T17:26:12.156228Z,coldforge-view,0.0.1,0,0,https://github.com/konstantinos193/coldforge,"View type, HTML rendering and escaping for Coldforge."
+2026-12-04T17:26:15.700976Z,coldforge-cli,0.0.1,0,0,https://github.com/konstantinos193/coldforge,"The coldforge command line: new, dev, build, start, routes."
+2026-12-04T17:26:16.828817Z,coldforge-server,0.0.1,0,0,https://github.com/konstantinos193/coldforge,"Axum integration and request pipeline for Coldforge: actions, CSRF, sessions, uploads."
+2026-12-04T17:27:10.486721Z,opendal-service-git,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T17:27:11.010456Z,weavon-typst,0.2.0,0,0,https://github.com/weavon/weavon,Typst formats for Weavon
+2026-12-04T17:29:23.594646Z,oxleaf-macros,0.0.1,0,0,https://github.com/oxleaf/cms,"Procedural macros of the Oxleaf CMS, re-exported by the crate `oxleaf`."
+2026-12-04T17:29:27.760664Z,oxleaf,0.0.1,0,0,https://github.com/oxleaf/cms,"A lightweight, agent-first CMS for Laravel Rust."
+2026-12-04T17:29:47.69561Z,shuttle-module-macros,0.3.2,0,0,https://github.com/dimm-com-ua/shuttle-erp,Model and form declaration macros for Shuttle ERP modules
+2026-12-04T17:30:00.257419Z,bald-input-file-name,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T17:30:13.231341Z,shuttle-module-codegen,0.3.2,0,0,https://github.com/dimm-com-ua/shuttle-erp,Typed payload generation for Shuttle ERP module schemas
+2026-12-04T17:30:31.099039Z,callout-rewards-algo,0.2.0,0,0,https://github.com/pump-fun/callout-rewards-algo,The callout rewards algorithm: how attributed volume becomes reward dollars
+2026-12-04T17:30:57.513481Z,shuttle-module-sdk,0.3.2,0,0,https://github.com/dimm-com-ua/shuttle-erp,Public Rust and WebAssembly module SDK for Shuttle ERP
+2026-12-04T17:31:05.069316Z,insum-core,0.1.0,0,0,https://github.com/inscriptum/insum,"Core library of the insum CLI: containers, manifest, JSON documents, pointers, revisions"
+2026-12-04T17:31:13.276183Z,orno-core,2.0.0,0,0,https://github.com/DoctorMozg/orno,"Core library for orno, a CI-native runner for strict agentic loops."
+2026-12-04T17:31:14.513223Z,okinawa-scope-slots-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Slot-backed recomposition scopes with thread-local observation
+2026-12-04T17:31:16.421079Z,orno,2.0.0,0,0,https://github.com/DoctorMozg/orno,"CI-native runner for strict agentic loops: bounded, recorded, replayable LLM agent pipelines."
+2026-12-04T17:31:18.60367Z,insum,0.1.0,0,0,https://github.com/inscriptum/insum,insum — CLI for reading and writing Inscriptum knowledge bases (.um / .note)
+2026-12-04T17:31:37.387165Z,blok-collab-wire,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (collaboration wire format). Not a stable API.
+2026-12-04T17:33:45.740011Z,npro-gencrypto,0.0.2,0,0,https://libwebsockets.org/git/npro,"Generic crypto for npro: the traits and key types a crypto library is bound to, and what needs no library"
+2026-12-04T17:33:50.234605Z,npro-certdist,0.0.2,0,0,https://libwebsockets.org/git/npro,"npro's certificate distribution client: lws' cert-dist protocol, the messages and the rules of installing what comes, sans-IO"
+2026-12-04T17:33:51.400888Z,npro-jose,0.0.2,0,0,https://libwebsockets.org/git/npro,"JOSE for npro: JSON Web Keys, Signatures, Encryption and Tokens, sans-IO, over npro-gencrypto"
+2026-12-04T17:33:53.984309Z,npro-login,0.0.2,0,0,https://libwebsockets.org/git/npro,"Login for npro: a route guarded by a session an oauth2 authorization server signed, sans-IO"
+2026-12-04T17:34:00.899517Z,npro-cgi,0.0.2,0,0,https://libwebsockets.org/git/npro,"npro's CGI service: a request's environment for a script, and the script's answer parsed, sans-IO, the process the runner's"
+2026-12-04T17:37:09.637058Z,weavon-wasm-filter,0.2.0,0,0,https://github.com/weavon/weavon,Sandboxed pure-Rust WebAssembly filter interpreter for Weavon
+2026-12-04T17:37:10.769527Z,opendal-service-remotestorage,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T17:38:07.243972Z,coldforge,0.0.1,0,0,https://github.com/konstantinos193/coldforge,"Server-first web framework on Axum: file-based routing, typed links, server actions and forms that work without JavaScript, in one binary."
+2026-12-04T17:39:19.418853Z,rustls-pq-rustcrypto,0.1.1,0,0,https://github.com/jasonjurotich/rustls-pq-rustcrypto,"Pure-Rust (RustCrypto) CryptoProvider for rustls with post-quantum hybrid key exchange X25519MLKEM768 (ML-KEM-768 + X25519, FIPS 203) offered first by default. No C, no ring, no aws-lc."
+2026-12-04T17:39:59.790653Z,bald-input-script-depth,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T17:41:15.412087Z,okinawa-rc-recomposer,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Recomposition and scoped observation for Okinawa RcState
+2026-12-04T17:42:04.012077Z,fairlane-derive,0.1.1,0,0,https://github.com/al8n/fairlane,`#[derive(Lane)]` and `#[derive(Routed)]` for fairlane. Use them through fairlane's `derive` feature.
+2026-12-04T17:42:08.67776Z,fairlane,0.1.1,0,0,https://github.com/al8n/fairlane,"A bounded multi-lane MPMC channel: messages that name their own lane, a bound per lane, an anti-starvation policy, batched receives, and both awaited and blocking doors."
+2026-12-04T17:42:33.149139Z,blok-collab-room,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (collaboration rooms). Not a stable API.
+2026-12-04T17:44:11.013681Z,npro-files,0.0.2,0,0,https://libwebsockets.org/git/npro,"npro's file service: a directory served under a route, sans-IO, the reads the runner's"
+2026-12-04T17:46:35.664962Z,trug-icons,0.2.0,0,0,https://github.com/udoprog/trug,A trug module that bundles a project's SVG icons into dist under hashed names and generates a typed style::Icon enum.
+2026-12-04T17:47:09.538936Z,weavon-embed,0.2.0,0,0,https://github.com/weavon/weavon,HTML resource embedding for Weavon
+2026-12-04T17:47:10.877068Z,opendal-service-hf3fs,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T17:50:02.672103Z,bald-join,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T17:51:15.584562Z,okinawa-scope-dsl,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Retained recomposition boundaries for Okinawa DSL dialects
+2026-12-04T17:53:19.76304Z,blok-blokagent,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (agent command engine). Not a stable API.
+2026-12-04T17:55:45.238452Z,npro-proxy,0.0.2,0,0,https://libwebsockets.org/git/npro,"npro's reverse proxy: a request passed to an origin over h1 and its answer passed back, sans-IO, one bounded buffer each way"
+2026-12-04T17:57:08.718442Z,nmbrs-host,0.7.3,0,0,https://github.com/nosqlbench/nmbrs,"Host readings for nmbrs: CPU, memory, disks, network, pressure, processes, control groups and directory sizes"
+2026-12-04T17:57:11.144562Z,weavon-html,0.2.0,0,0,https://github.com/weavon/weavon,The HTML writer of Weavon
+2026-12-04T17:58:42.388156Z,pqc-anything,0.1.1,0,0,https://github.com/TANTIRA/pqc-anything,"Referee for post-quantum cryptography migrations: scan, probe and gate, as a CLI and an MCP server"
+2026-12-04T17:59:58.657456Z,bald-layout-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T18:01:30.125216Z,okinawa-node-dsl,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Reactive node and child-emission syntax for Okinawa
+2026-12-04T18:01:49.571243Z,rupirate-sanctum,0.1.1,0,0,https://github.com/SaadMajeed565/rupirate,"API-token authentication for Laravel Rust, in the spirit of laravel/sanctum — personal access tokens with abilities and expiry, on the framework's RequestGuard."
+2026-12-04T18:03:59.135918Z,blok-ticket,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (ticket signing). Not a stable API.
+2026-12-04T18:07:11.366438Z,weavon-html-reader,0.2.0,0,0,https://github.com/weavon/weavon,The HTML reader of Weavon
+2026-12-04T18:09:13.099977Z,earbud,0.1.0,0,0,https://github.com/jaredforth/earbud,Search and listen to YouTube from the terminal: a REPL over yt-dlp and mpv
+2026-12-04T18:09:59.530962Z,bald-link-api,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T18:11:14.51088Z,okinawa-dsl-standard,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Compiler configuration for the standard Okinawa DSL dialect
+2026-12-04T18:11:24.146933Z,litesearch,0.1.0,0,0,https://github.com/otabekoff/litesearch,"Blazingly fast full-text search engine: a Rust port of MiniSearch, with the same results and serialization format"
+2026-12-04T18:12:42.94422Z,tensmath-cuda,0.2.0,0,0,https://github.com/tensmath/tensmath-cuda,"tensmath on NVIDIA GPUs: model weights kept in GPU memory in their file's format, matrix products in both of tensmath's modes for every format, and the operations on rows, each the bits of tensmath's…"
+2026-12-04T18:12:57.235739Z,rustysan-sword,0.1.0,0,0,https://github.com/rustysan/sword,Blade-inspired HTML templates for Rust
+2026-12-04T18:14:38.753278Z,blok-blokserver-ticket,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (room tickets). Not a stable API.
+2026-12-04T18:14:45.81739Z,blok-http,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (HTTP/1.1 server). Not a stable API.
+2026-12-04T18:15:31.894241Z,pqfault,1.0.3,0,0,https://github.com/BardLaudian/pqfault,Hostile TLS server/middlebox fixture for the post-quantum transition
+2026-12-04T18:18:41.410841Z,warebase,0.0.1,0,0,,Warebase by Adytum Labs. Coming soon.

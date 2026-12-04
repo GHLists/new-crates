@@ -8,82 +8,78 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 17:20 UTC
+## Latest list — 2026-12-04 18:19 UTC
 
-New crates published between 2026-12-04 16:21 UTC and 2026-12-04 17:20 UTC.
+New crates published between 2026-12-04 17:20 UTC and 2026-12-04 18:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T17-20-45-573781Z.csv)
+[Full CSV](data/new-crates-2026-12-04T18-19-48-450342Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 16:21:23 | [okinawa-rc-state-provider](https://crates.io/crates/okinawa-rc-state-provider) | 0.1.0 | 0 | Typed Okinawa provider bindings backed by observable RcState |
-| 2026-12-04 16:21:37 | [bebox-sdk](https://crates.io/crates/bebox-sdk) | 0.1.0 | 0 | Zero-boilerplate Rust SDK for writing in-process bebox WebAssembly handlers. |
-| 2026-12-04 16:22:41 | [rodedb](https://crates.io/crates/rodedb) | 0.1.1 | 0 | Relational on-disk embedded database with CoW paged B+-trees, SIEVE cache, and… |
-| 2026-12-04 16:23:00 | [aluxweb-ws-bytes](https://crates.io/crates/aluxweb-ws-bytes) | 0.1.0 | 0 | WebSocket frames as RFC 6455 lays them out in bytes, close codes by number, and… |
-| 2026-12-04 16:23:52 | [duxell](https://crates.io/crates/duxell) | 0.1.0 | 0 | Duxell: a Rust superset with classes, interfaces and an LSP. |
-| 2026-12-04 16:26:13 | [nmbrs-adapter-host](https://crates.io/crates/nmbrs-adapter-host) | 0.7.2 | 0 | Host adapter for nmbrs: measures the host on demand from an op, starting with t… |
-| 2026-12-04 16:27:04 | [psign-core](https://crates.io/crates/psign-core) | 0.10.0 | 0 | Portable Authenticode digest recomputation, CMS/OPC/package parsing, and trust… |
-| 2026-12-04 16:27:07 | [psign-signing](https://crates.io/crates/psign-signing) | 0.10.0 | 0 | Portable Authenticode and package signing, PKCS#12/cert-store loading, timestam… |
-| 2026-12-04 16:27:11 | [weavon-latex-reader](https://crates.io/crates/weavon-latex-reader) | 0.2.0 | 0 | The LaTeX reader of Weavon |
-| 2026-12-04 16:27:26 | [blok-mediatype](https://crates.io/crates/blok-mediatype) | 3.0.0 | 0 | Internal part of blok-mcp (media types). Not a stable API. |
-| 2026-12-04 16:29:33 | [ruststream-rdkafka-schema-macros](https://crates.io/crates/ruststream-rdkafka-schema-macros) | 0.8.0-rc.2 | 0 | The Schema derive of ruststream-rdkafka: checks a message type against the sche… |
-| 2026-12-04 16:29:58 | [bald-gcc-lto-policy](https://crates.io/crates/bald-gcc-lto-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 16:31:12 | [okinawa-rc-state-tls-relay](https://crates.io/crates/okinawa-rc-state-tls-relay) | 0.1.0 | 0 | Subscription interfaces for Okinawa state event relays |
-| 2026-12-04 16:31:21 | [strongroom](https://crates.io/crates/strongroom) | 0.9.0 | 0 | Strongroom client SDK: the delegated-grant rules, a typed service-API client, a… |
-| 2026-12-04 16:34:17 | [ruststream-rdkafka-schema-cli](https://crates.io/crates/ruststream-rdkafka-schema-cli) | 0.8.0-rc.2 | 0 | cargo kafka-schema: schema migrations for a Confluent Schema Registry, kept in… |
-| 2026-12-04 16:36:08 | [lairport](https://crates.io/crates/lairport) | 0.0.0 | 0 | Reserved for Lairport. |
-| 2026-12-04 16:37:10 | [weavon-native](https://crates.io/crates/weavon-native) | 0.2.0 | 0 | The native reader and writer of Weavon: the Haskell show form of the document t… |
-| 2026-12-04 16:38:21 | [blok-outbound](https://crates.io/crates/blok-outbound) | 3.0.0 | 0 | Internal part of blok-mcp (outbound HTTP). Not a stable API. |
-| 2026-12-04 16:39:58 | [bald-gcc-options](https://crates.io/crates/bald-gcc-options) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 16:41:07 | [opendal-executor-compio](https://crates.io/crates/opendal-executor-compio) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:41:13 | [opendal-executor-tokio](https://crates.io/crates/opendal-executor-tokio) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:41:17 | [opendal-http-transport-cyper](https://crates.io/crates/opendal-http-transport-cyper) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:41:22 | [opendal-layer-aimd](https://crates.io/crates/opendal-layer-aimd) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:41:24 | [okinawa-recomposer](https://crates.io/crates/okinawa-recomposer) | 0.1.0 | 0 | State-independent recomposition and lifecycle dispatch for Okinawa |
-| 2026-12-04 16:41:27 | [opendal-layer-cache](https://crates.io/crates/opendal-layer-cache) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:46:55 | [charon](https://crates.io/crates/charon) | 0.1.1 | 0 | Drops your slow values on another thread, so that your fast code does not wait… |
-| 2026-12-04 16:47:05 | [tec-cli](https://crates.io/crates/tec-cli) | 0.1.0 | 0 | Ionosphere TEC reconstruction app |
-| 2026-12-04 16:47:10 | [weavon-pod](https://crates.io/crates/weavon-pod) | 0.2.0 | 0 | Perl Plain Old Documentation (POD) support for Weavon |
-| 2026-12-04 16:47:11 | [opendal-layer-checksum](https://crates.io/crates/opendal-layer-checksum) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:49:03 | [blok-collab-docendpoint](https://crates.io/crates/blok-collab-docendpoint) | 3.0.0 | 0 | Internal part of blok-mcp (document endpoint client). Not a stable API. |
-| 2026-12-04 16:49:58 | [bald-global-name](https://crates.io/crates/bald-global-name) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 16:50:03 | [reclaim-cli](https://crates.io/crates/reclaim-cli) | 0.1.0 | 0 | Find and free disk space on a developer machine, with real sizes for copy-on-wr… |
-| 2026-12-04 16:51:13 | [okinawa-slots-dsl](https://crates.io/crates/okinawa-slots-dsl) | 0.1.0 | 0 | Memoization and slot-aware control flow for Okinawa DSL dialects |
-| 2026-12-04 16:57:10 | [opendal-layer-hedge](https://crates.io/crates/opendal-layer-hedge) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 16:57:10 | [weavon-roff](https://crates.io/crates/weavon-roff) | 0.2.0 | 0 | roff formats for Weavon |
-| 2026-12-04 16:58:19 | [taudem-fast](https://crates.io/crates/taudem-fast) | 0.1.2 | 0 | Fast single-process Rust port of TauDEM by David Tarboton, Utah State University |
-| 2026-12-04 16:58:43 | [echeck](https://crates.io/crates/echeck) | 0.1.0 | 0 | Verify Intel SGX DCAP quotes embedded in X.509 certificates (RA-TLS), with a CL… |
-| 2026-12-04 16:59:39 | [blok-collab](https://crates.io/crates/blok-collab) | 3.0.0 | 0 | Internal part of blok-mcp (collaboration types). Not a stable API. |
-| 2026-12-04 16:59:44 | [weighing-scale-engine](https://crates.io/crates/weighing-scale-engine) | 0.1.0 | 0 | Reads weighing scales from protocol drivers written as JSON data: framing, pars… |
-| 2026-12-04 16:59:58 | [bald-id](https://crates.io/crates/bald-id) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 17:00:02 | [tauri-plugin-weighing-scale](https://crates.io/crates/tauri-plugin-weighing-scale) | 0.1.0 | 0 | Tauri plugin to read weighing scales (serial, USB, Bluetooth) from protocol dri… |
-| 2026-12-04 17:01:08 | [fsprims-core](https://crates.io/crates/fsprims-core) | 0.1.0 | 0 | Shared vocabulary for fsprims: policy profiles, error kinds and capability repo… |
-| 2026-12-04 17:01:15 | [okinawa-tracked-slots-tls](https://crates.io/crates/okinawa-tracked-slots-tls) | 0.1.0 | 0 | Thread-local lifecycle integration for Okinawa slot groups |
-| 2026-12-04 17:07:10 | [weavon-tabular](https://crates.io/crates/weavon-tabular) | 0.2.0 | 0 | CSV and TSV support for Weavon |
-| 2026-12-04 17:07:11 | [opendal-layer-sanity-check](https://crates.io/crates/opendal-layer-sanity-check) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 17:09:58 | [bald-indexed-names](https://crates.io/crates/bald-indexed-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 17:10:17 | [blok-collab-workingset](https://crates.io/crates/blok-collab-workingset) | 3.0.0 | 0 | Internal part of blok-mcp (collaboration working set). Not a stable API. |
-| 2026-12-04 17:10:18 | [pipedash-plugin-argo-workflows](https://crates.io/crates/pipedash-plugin-argo-workflows) | 0.15.0 | 0 | Monitor Argo Workflows templates, cron workflows and their runs across Kubernet… |
-| 2026-12-04 17:10:56 | [graphlink-os](https://crates.io/crates/graphlink-os) | 0.1.7 | 0 | graphlink-os: a read-only, reactive window of a host's OS (host, CPU, memory, m… |
-| 2026-12-04 17:10:57 | [graphlink-react](https://crates.io/crates/graphlink-react) | 0.1.7 | 0 | graphlink-react: any OpenAI-compatible chat completions server as a model node… |
-| 2026-12-04 17:11:13 | [okinawa-rc-state-tls-default](https://crates.io/crates/okinawa-rc-state-tls-default) | 0.1.0 | 0 | Default observation and event relay channel for Okinawa |
-| 2026-12-04 17:15:06 | [lairport-cli](https://crates.io/crates/lairport-cli) | 0.0.0 | 0 | Reserved for Lairport. |
-| 2026-12-04 17:15:08 | [lairport-config](https://crates.io/crates/lairport-config) | 0.0.0 | 0 | Reserved for Lairport. |
-| 2026-12-04 17:15:10 | [lairport-biometric-login](https://crates.io/crates/lairport-biometric-login) | 0.0.0 | 0 | Reserved for Lairport. |
-| 2026-12-04 17:15:12 | [lairport-offline](https://crates.io/crates/lairport-offline) | 0.0.0 | 0 | Reserved for Lairport. |
-| 2026-12-04 17:15:14 | [lairport-secure-storage](https://crates.io/crates/lairport-secure-storage) | 0.0.0 | 0 | Reserved for Lairport. |
-| 2026-12-04 17:17:09 | [weavon-tagsoup](https://crates.io/crates/weavon-tagsoup) | 0.2.0 | 0 | HTML tokenization and rendering for Weavon |
-| 2026-12-04 17:17:10 | [opendal-service-baidu-netdisk](https://crates.io/crates/opendal-service-baidu-netdisk) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
-| 2026-12-04 17:17:59 | [portals-sys](https://crates.io/crates/portals-sys) | 0.1.0 | 0 | The portals core in C, built into the crate with fixed limits, and the plain fu… |
-| 2026-12-04 17:18:02 | [portals](https://crates.io/crates/portals) | 0.1.0 | 0 | Portals in Rust: expose actions under a name, enter a name and call them, over… |
-| 2026-12-04 17:19:59 | [bald-input-cache-check](https://crates.io/crates/bald-input-cache-check) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 17:20:21 | [open_table_truco](https://crates.io/crates/open_table_truco) | 1.2.2 | 0 | Motor determinista de Truco Argentino (baraja española de 40 cartas, 2/4/6 juga… |
-| 2026-12-04 17:20:23 | [open_table_dominoes](https://crates.io/crates/open_table_dominoes) | 1.2.2 | 0 | Motor determinista de Dominó Doble 6 (28 fichas, 2 a 4 jugadores, pozo configur… |
-| 2026-12-04 17:20:26 | [open_table_escoba](https://crates.io/crates/open_table_escoba) | 1.2.2 | 0 | Motor determinista de Escoba de 15 (baraja española de 40 cartas, captura a 15,… |
-| 2026-12-04 17:20:28 | [open_table_hearts](https://crates.io/crates/open_table_hearts) | 1.2.2 | 0 | Motor determinista de Corazones (Hearts: baraja inglesa de 52 cartas, rotación… |
-| 2026-12-04 17:20:30 | [open_table_escalera](https://crates.io/crates/open_table_escalera) | 1.2.2 | 0 | Motor determinista de Escalera / Rummy Clásico (baraja inglesa con 2 comodines,… |
-| 2026-12-04 17:20:40 | [f-office-schema](https://crates.io/crates/f-office-schema) | 0.4.0 | 0 | Checks Office Open XML parts against the XML schemas of ECMA-376. |
-| 2026-12-04 17:20:42 | [lairport-sqlite](https://crates.io/crates/lairport-sqlite) | 0.0.0 | 0 | Reserved for Lairport. |
+| 2026-12-04 17:20:58 | [blok-collab-journal](https://crates.io/crates/blok-collab-journal) | 3.0.0 | 0 | Internal part of blok-mcp (collaboration journal). Not a stable API. |
+| 2026-12-04 17:21:01 | [ringwillow](https://crates.io/crates/ringwillow) | 1.0.1 | 0 | Official Ringwillow SDK for Rust: phone numbers, call flows, AI voice, texting… |
+| 2026-12-04 17:21:13 | [okinawa-rc-state-tls-relay-slotmap](https://crates.io/crates/okinawa-rc-state-tls-relay-slotmap) | 0.1.0 | 0 | Slot-map event relay for Okinawa state observations |
+| 2026-12-04 17:24:23 | [shuttle-module-api](https://crates.io/crates/shuttle-module-api) | 0.3.2 | 0 | Domain-neutral manifests, WIT and UI contracts for Shuttle ERP modules |
+| 2026-12-04 17:26:10 | [coldforge-macros](https://crates.io/crates/coldforge-macros) | 0.0.1 | 0 | Procedural macros for Coldforge: view!, #[page], #[layout], #[action], #[compon… |
+| 2026-12-04 17:26:11 | [coldforge-router](https://crates.io/crates/coldforge-router) | 0.0.1 | 0 | Scans the app/ folder at build time and generates typed routes for Coldforge. |
+| 2026-12-04 17:26:12 | [coldforge-view](https://crates.io/crates/coldforge-view) | 0.0.1 | 0 | View type, HTML rendering and escaping for Coldforge. |
+| 2026-12-04 17:26:15 | [coldforge-cli](https://crates.io/crates/coldforge-cli) | 0.0.1 | 0 | The coldforge command line: new, dev, build, start, routes. |
+| 2026-12-04 17:26:16 | [coldforge-server](https://crates.io/crates/coldforge-server) | 0.0.1 | 0 | Axum integration and request pipeline for Coldforge: actions, CSRF, sessions, u… |
+| 2026-12-04 17:27:10 | [opendal-service-git](https://crates.io/crates/opendal-service-git) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
+| 2026-12-04 17:27:11 | [weavon-typst](https://crates.io/crates/weavon-typst) | 0.2.0 | 0 | Typst formats for Weavon |
+| 2026-12-04 17:29:23 | [oxleaf-macros](https://crates.io/crates/oxleaf-macros) | 0.0.1 | 0 | Procedural macros of the Oxleaf CMS, re-exported by the crate `oxleaf`. |
+| 2026-12-04 17:29:27 | [oxleaf](https://crates.io/crates/oxleaf) | 0.0.1 | 0 | A lightweight, agent-first CMS for Laravel Rust. |
+| 2026-12-04 17:29:47 | [shuttle-module-macros](https://crates.io/crates/shuttle-module-macros) | 0.3.2 | 0 | Model and form declaration macros for Shuttle ERP modules |
+| 2026-12-04 17:30:00 | [bald-input-file-name](https://crates.io/crates/bald-input-file-name) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 17:30:13 | [shuttle-module-codegen](https://crates.io/crates/shuttle-module-codegen) | 0.3.2 | 0 | Typed payload generation for Shuttle ERP module schemas |
+| 2026-12-04 17:30:31 | [callout-rewards-algo](https://crates.io/crates/callout-rewards-algo) | 0.2.0 | 0 | The callout rewards algorithm: how attributed volume becomes reward dollars |
+| 2026-12-04 17:30:57 | [shuttle-module-sdk](https://crates.io/crates/shuttle-module-sdk) | 0.3.2 | 0 | Public Rust and WebAssembly module SDK for Shuttle ERP |
+| 2026-12-04 17:31:05 | [insum-core](https://crates.io/crates/insum-core) | 0.1.0 | 0 | Core library of the insum CLI: containers, manifest, JSON documents, pointers,… |
+| 2026-12-04 17:31:13 | [orno-core](https://crates.io/crates/orno-core) | 2.0.0 | 0 | Core library for orno, a CI-native runner for strict agentic loops. |
+| 2026-12-04 17:31:14 | [okinawa-scope-slots-tls](https://crates.io/crates/okinawa-scope-slots-tls) | 0.1.0 | 0 | Slot-backed recomposition scopes with thread-local observation |
+| 2026-12-04 17:31:16 | [orno](https://crates.io/crates/orno) | 2.0.0 | 0 | CI-native runner for strict agentic loops: bounded, recorded, replayable LLM ag… |
+| 2026-12-04 17:31:18 | [insum](https://crates.io/crates/insum) | 0.1.0 | 0 | insum — CLI for reading and writing Inscriptum knowledge bases (.um / .note) |
+| 2026-12-04 17:31:37 | [blok-collab-wire](https://crates.io/crates/blok-collab-wire) | 3.0.0 | 0 | Internal part of blok-mcp (collaboration wire format). Not a stable API. |
+| 2026-12-04 17:33:45 | [npro-gencrypto](https://crates.io/crates/npro-gencrypto) | 0.0.2 | 0 | Generic crypto for npro: the traits and key types a crypto library is bound to,… |
+| 2026-12-04 17:33:50 | [npro-certdist](https://crates.io/crates/npro-certdist) | 0.0.2 | 0 | npro's certificate distribution client: lws' cert-dist protocol, the messages a… |
+| 2026-12-04 17:33:51 | [npro-jose](https://crates.io/crates/npro-jose) | 0.0.2 | 0 | JOSE for npro: JSON Web Keys, Signatures, Encryption and Tokens, sans-IO, over… |
+| 2026-12-04 17:33:53 | [npro-login](https://crates.io/crates/npro-login) | 0.0.2 | 0 | Login for npro: a route guarded by a session an oauth2 authorization server sig… |
+| 2026-12-04 17:34:00 | [npro-cgi](https://crates.io/crates/npro-cgi) | 0.0.2 | 0 | npro's CGI service: a request's environment for a script, and the script's answ… |
+| 2026-12-04 17:37:09 | [weavon-wasm-filter](https://crates.io/crates/weavon-wasm-filter) | 0.2.0 | 0 | Sandboxed pure-Rust WebAssembly filter interpreter for Weavon |
+| 2026-12-04 17:37:10 | [opendal-service-remotestorage](https://crates.io/crates/opendal-service-remotestorage) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
+| 2026-12-04 17:38:07 | [coldforge](https://crates.io/crates/coldforge) | 0.0.1 | 0 | Server-first web framework on Axum: file-based routing, typed links, server act… |
+| 2026-12-04 17:39:19 | [rustls-pq-rustcrypto](https://crates.io/crates/rustls-pq-rustcrypto) | 0.1.1 | 0 | Pure-Rust (RustCrypto) CryptoProvider for rustls with post-quantum hybrid key e… |
+| 2026-12-04 17:39:59 | [bald-input-script-depth](https://crates.io/crates/bald-input-script-depth) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 17:41:15 | [okinawa-rc-recomposer](https://crates.io/crates/okinawa-rc-recomposer) | 0.1.0 | 0 | Recomposition and scoped observation for Okinawa RcState |
+| 2026-12-04 17:42:04 | [fairlane-derive](https://crates.io/crates/fairlane-derive) | 0.1.1 | 0 | `#[derive(Lane)]` and `#[derive(Routed)]` for fairlane. Use them through fairla… |
+| 2026-12-04 17:42:08 | [fairlane](https://crates.io/crates/fairlane) | 0.1.1 | 0 | A bounded multi-lane MPMC channel: messages that name their own lane, a bound p… |
+| 2026-12-04 17:42:33 | [blok-collab-room](https://crates.io/crates/blok-collab-room) | 3.0.0 | 0 | Internal part of blok-mcp (collaboration rooms). Not a stable API. |
+| 2026-12-04 17:44:11 | [npro-files](https://crates.io/crates/npro-files) | 0.0.2 | 0 | npro's file service: a directory served under a route, sans-IO, the reads the r… |
+| 2026-12-04 17:46:35 | [trug-icons](https://crates.io/crates/trug-icons) | 0.2.0 | 0 | A trug module that bundles a project's SVG icons into dist under hashed names a… |
+| 2026-12-04 17:47:09 | [weavon-embed](https://crates.io/crates/weavon-embed) | 0.2.0 | 0 | HTML resource embedding for Weavon |
+| 2026-12-04 17:47:10 | [opendal-service-hf3fs](https://crates.io/crates/opendal-service-hf3fs) | 0.0.0 | 0 | Namespace reservation for a crate planned by Apache OpenDAL. |
+| 2026-12-04 17:50:02 | [bald-join](https://crates.io/crates/bald-join) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 17:51:15 | [okinawa-scope-dsl](https://crates.io/crates/okinawa-scope-dsl) | 0.1.0 | 0 | Retained recomposition boundaries for Okinawa DSL dialects |
+| 2026-12-04 17:53:19 | [blok-blokagent](https://crates.io/crates/blok-blokagent) | 3.0.0 | 0 | Internal part of blok-mcp (agent command engine). Not a stable API. |
+| 2026-12-04 17:55:45 | [npro-proxy](https://crates.io/crates/npro-proxy) | 0.0.2 | 0 | npro's reverse proxy: a request passed to an origin over h1 and its answer pass… |
+| 2026-12-04 17:57:08 | [nmbrs-host](https://crates.io/crates/nmbrs-host) | 0.7.3 | 0 | Host readings for nmbrs: CPU, memory, disks, network, pressure, processes, cont… |
+| 2026-12-04 17:57:11 | [weavon-html](https://crates.io/crates/weavon-html) | 0.2.0 | 0 | The HTML writer of Weavon |
+| 2026-12-04 17:58:42 | [pqc-anything](https://crates.io/crates/pqc-anything) | 0.1.1 | 0 | Referee for post-quantum cryptography migrations: scan, probe and gate, as a CL… |
+| 2026-12-04 17:59:58 | [bald-layout-records](https://crates.io/crates/bald-layout-records) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 18:01:30 | [okinawa-node-dsl](https://crates.io/crates/okinawa-node-dsl) | 0.1.0 | 0 | Reactive node and child-emission syntax for Okinawa |
+| 2026-12-04 18:01:49 | [rupirate-sanctum](https://crates.io/crates/rupirate-sanctum) | 0.1.1 | 0 | API-token authentication for Laravel Rust, in the spirit of laravel/sanctum — p… |
+| 2026-12-04 18:03:59 | [blok-ticket](https://crates.io/crates/blok-ticket) | 3.0.0 | 0 | Internal part of blok-mcp (ticket signing). Not a stable API. |
+| 2026-12-04 18:07:11 | [weavon-html-reader](https://crates.io/crates/weavon-html-reader) | 0.2.0 | 0 | The HTML reader of Weavon |
+| 2026-12-04 18:09:13 | [earbud](https://crates.io/crates/earbud) | 0.1.0 | 0 | Search and listen to YouTube from the terminal: a REPL over yt-dlp and mpv |
+| 2026-12-04 18:09:59 | [bald-link-api](https://crates.io/crates/bald-link-api) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 18:11:14 | [okinawa-dsl-standard](https://crates.io/crates/okinawa-dsl-standard) | 0.1.0 | 0 | Compiler configuration for the standard Okinawa DSL dialect |
+| 2026-12-04 18:11:24 | [litesearch](https://crates.io/crates/litesearch) | 0.1.0 | 0 | Blazingly fast full-text search engine: a Rust port of MiniSearch, with the sam… |
+| 2026-12-04 18:12:42 | [tensmath-cuda](https://crates.io/crates/tensmath-cuda) | 0.2.0 | 0 | tensmath on NVIDIA GPUs: model weights kept in GPU memory in their file's forma… |
+| 2026-12-04 18:12:57 | [rustysan-sword](https://crates.io/crates/rustysan-sword) | 0.1.0 | 0 | Blade-inspired HTML templates for Rust |
+| 2026-12-04 18:14:38 | [blok-blokserver-ticket](https://crates.io/crates/blok-blokserver-ticket) | 3.0.0 | 0 | Internal part of blok-mcp (room tickets). Not a stable API. |
+| 2026-12-04 18:14:45 | [blok-http](https://crates.io/crates/blok-http) | 3.0.0 | 0 | Internal part of blok-mcp (HTTP/1.1 server). Not a stable API. |
+| 2026-12-04 18:15:31 | [pqfault](https://crates.io/crates/pqfault) | 1.0.3 | 0 | Hostile TLS server/middlebox fixture for the post-quantum transition |
+| 2026-12-04 18:18:41 | [warebase](https://crates.io/crates/warebase) | 0.0.1 | 0 | Warebase by Adytum Labs. Coming soon. |
 
 ## Data source
 
