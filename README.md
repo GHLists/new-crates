@@ -8,61 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 04:19 UTC
+## Latest list — 2026-12-04 05:19 UTC
 
-New crates published between 2026-12-04 03:18 UTC and 2026-12-04 04:19 UTC.
+New crates published between 2026-12-04 04:19 UTC and 2026-12-04 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T04-19-55-723028Z.csv)
+[Full CSV](data/new-crates-2026-12-04T05-19-50-852016Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 03:23:02 | [aft-edit](https://crates.io/crates/aft-edit) | 0.69.0 | 0 | File editing, formatting, and recovery for Agent Foundational Toolkit |
-| 2026-12-04 03:23:11 | [serv-cli](https://crates.io/crates/serv-cli) | 0.1.0 | 0 | A fast, single-binary static file server with a built-in file browser and viewe… |
-| 2026-12-04 03:24:45 | [aft-index](https://crates.io/crates/aft-index) | 0.69.0 | 0 | Search indexes and filesystem watchers for Agent Foundational Toolkit |
-| 2026-12-04 03:25:41 | [corridor-bridges](https://crates.io/crates/corridor-bridges) | 0.0.0 | 0 | Builds of corridor's bridge for Linux remotes, embedded in corridor's client so… |
-| 2026-12-04 03:26:04 | [humanymous-platform](https://crates.io/crates/humanymous-platform) | 0.1.0 | 0 | Isolated Humanymous platform bindings and explicit qualification helpers |
-| 2026-12-04 03:26:44 | [humanymous-core](https://crates.io/crates/humanymous-core) | 0.1.0 | 0 | Humanymous security contracts and pure automation-resistance engines |
-| 2026-12-04 03:26:57 | [aft-inspect](https://crates.io/crates/aft-inspect) | 0.69.0 | 0 | Source inspection and language server management for Agent Foundational Toolkit |
-| 2026-12-04 03:26:58 | [humanymous-collector](https://crates.io/crates/humanymous-collector) | 0.1.0 | 0 | Humanymous browser signal collector compiled to WebAssembly |
-| 2026-12-04 03:28:09 | [humanymous-runtime](https://crates.io/crates/humanymous-runtime) | 0.1.0 | 0 | Humanymous gateway, authority, audit and capture runtime |
-| 2026-12-04 03:28:11 | [aft-github](https://crates.io/crates/aft-github) | 0.69.0 | 0 | GitHub reads and governed GitHub shim for Agent Foundational Toolkit |
-| 2026-12-04 03:28:55 | [humanymous-adapter-go](https://crates.io/crates/humanymous-adapter-go) | 0.1.0 | 0 | Humanymous Gate deployment contracts for external Go HTTP origins |
-| 2026-12-04 03:30:18 | [aft-shell](https://crates.io/crates/aft-shell) | 0.69.0 | 0 | Shell execution and background tasks for Agent Foundational Toolkit |
-| 2026-12-04 03:31:28 | [humanymous-cli](https://crates.io/crates/humanymous-cli) | 0.1.0 | 0 | Humanymous command-line interface |
-| 2026-12-04 03:34:48 | [transaction-rules](https://crates.io/crates/transaction-rules) | 0.1.0 | 0 | Configurable transaction accounts (savings, loans, mortgages): daily forecasts,… |
-| 2026-12-04 03:40:22 | [aft-engine](https://crates.io/crates/aft-engine) | 0.69.0 | 0 | Analysis and execution engine for Agent Foundational Toolkit |
-| 2026-12-04 03:41:19 | [anabasis-everystate](https://crates.io/crates/anabasis-everystate) | 1.0.0 | 0 | The TLA+ model checker anabasis runs: everystate 0.4.6 by Matt Carey, vendored |
-| 2026-12-04 03:41:23 | [humanymous](https://crates.io/crates/humanymous) | 0.1.0 | 0 | Humanymous public Rust library facade |
-| 2026-12-04 03:42:30 | [tiktok-live-connector-rust](https://crates.io/crates/tiktok-live-connector-rust) | 0.2.0 | 0 | Rust TikTok LIVE event library inspired by TikTok-Live-Connector |
-| 2026-12-04 03:45:21 | [ochreml](https://crates.io/crates/ochreml) | 0.3.7 | 0 | Fast Rust Machine Learning & Deep Learning library for Python with CLI & MCP Se… |
-| 2026-12-04 03:52:48 | [aft-tools](https://crates.io/crates/aft-tools) | 0.69.0 | 0 | Tool handlers and the dispatch pipeline for Agent Foundational Toolkit |
-| 2026-12-04 03:55:07 | [aft-subc](https://crates.io/crates/aft-subc) | 0.69.0 | 0 | Subconscious daemon integration for Agent Foundational Toolkit |
-| 2026-12-04 03:59:02 | [infinite-db-reader](https://crates.io/crates/infinite-db-reader) | 0.1.0 | 0 | Mix-and-match readers over the InfiniteDB claim ledger. |
-| 2026-12-04 03:59:14 | [lux-compiler](https://crates.io/crates/lux-compiler) | 1.4.0 | 0 | Lenguaje de programación en español compilado a WebAssembly nativo con sandbox… |
-| 2026-12-04 04:02:16 | [moonproof-node-client](https://crates.io/crates/moonproof-node-client) | 0.2.1 | 0 | Rust client for the Midnight node's Substrate submission RPC |
-| 2026-12-04 04:02:17 | [moonproof-privacy-audit](https://crates.io/crates/moonproof-privacy-audit) | 0.2.1 | 0 | Pure-Rust inter-procedural static IR taint and privacy auditor (MP001-MP005) fo… |
-| 2026-12-04 04:02:18 | [moonproof-prover](https://crates.io/crates/moonproof-prover) | 0.2.1 | 0 | Core ZK proof engine for Moonproof, dispatching across the Midnight ZKIR v2 + v… |
-| 2026-12-04 04:02:18 | [moonproof-runtime](https://crates.io/crates/moonproof-runtime) | 0.2.1 | 0 | Wasm-friendly Compact contract runtime core — IR walker, IR-driven circuit exec… |
-| 2026-12-04 04:02:19 | [moonproof-zkir-compiler](https://crates.io/crates/moonproof-zkir-compiler) | 0.2.1 | 0 | Direct single-IR compiler from moonproof-runtime-ir to ZKIR v3.2 with Halo2 key… |
-| 2026-12-04 04:04:57 | [moonproof-backend](https://crates.io/crates/moonproof-backend) | 0.2.1 | 0 | ProverBackend trait with local and remote implementations for Moonproof |
-| 2026-12-04 04:09:23 | [cargo-proptastic](https://crates.io/crates/cargo-proptastic) | 0.0.1 | 0 | cargo proptastic: proptastic's command line as a cargo subcommand, in early dev… |
-| 2026-12-04 04:09:25 | [proptastic-cli](https://crates.io/crates/proptastic-cli) | 0.0.1 | 0 | proptastic's command line: run, fuzz, explain, example and corpus, in early dev… |
-| 2026-12-04 04:09:26 | [proptastic-files](https://crates.io/crates/proptastic-files) | 0.0.1 | 0 | The files a proptastic run leaves, read and written for proptastic's command li… |
-| 2026-12-04 04:09:28 | [proptastic-hosts](https://crates.io/crates/proptastic-hosts) | 0.0.1 | 0 | Running proptastic through a project's own build (Gradle, Maven), for proptasti… |
-| 2026-12-04 04:09:31 | [proptastic-macros](https://crates.io/crates/proptastic-macros) | 0.0.1 | 0 | proptastic's derive and attribute macros, in early development. |
-| 2026-12-04 04:10:41 | [fornthulani-plugin-validate](https://crates.io/crates/fornthulani-plugin-validate) | 0.1.1 | 0 | Laravel-style request validation for the fornthulani micro HTTP framework. |
-| 2026-12-04 04:10:55 | [fornthulani-plugin-orm](https://crates.io/crates/fornthulani-plugin-orm) | 0.4.1 | 0 | Eloquent-style models, relations with eager loading, query builder, migrations,… |
-| 2026-12-04 04:10:56 | [trialtrust-sdk](https://crates.io/crates/trialtrust-sdk) | 0.1.0 | 0 | Rust client for TrialTrust search, screening runs, and signed reports |
-| 2026-12-04 04:12:51 | [fornthulani-plugin-jobs](https://crates.io/crates/fornthulani-plugin-jobs) | 0.1.1 | 0 | Database-backed background jobs, queues, retries, batches and scheduling for th… |
-| 2026-12-04 04:13:34 | [ras-commander-fast-dss-hdf5-reader](https://crates.io/crates/ras-commander-fast-dss-hdf5-reader) | 0.12.1 | 0 | Pure-Rust, read-only HDF5 file decoder with no C dependencies. A fork of hdf5-r… |
-| 2026-12-04 04:13:54 | [ras-commander-fast-dss-netcdf-reader](https://crates.io/crates/ras-commander-fast-dss-netcdf-reader) | 0.12.1 | 0 | Pure-Rust NetCDF-3 classic and NetCDF-4 (HDF5-backed) file reader. A fork of ne… |
-| 2026-12-04 04:14:03 | [ras-commander-fast-dss-core](https://crates.io/crates/ras-commander-fast-dss-core) | 0.2.0 | 0 | Pure-Rust reader and writer for HEC-DSS version 6 and 7 files (RAS Commander fa… |
-| 2026-12-04 04:14:18 | [cashier-stripe-rs-macros](https://crates.io/crates/cashier-stripe-rs-macros) | 1.0.0 | 0 | The Billable derive macro of cashier-stripe-rs. |
-| 2026-12-04 04:14:28 | [ras-commander-fast-dss-vortex](https://crates.io/crates/ras-commander-fast-dss-vortex) | 0.2.0 | 0 | Pure-Rust gridded import for HEC-DSS: the Tier V replacement for HEC-Vortex |
-| 2026-12-04 04:14:48 | [cashier-stripe-rs-pdf](https://crates.io/crates/cashier-stripe-rs-pdf) | 1.0.0 | 0 | PDF invoices for cashier-stripe-rs, written in pure Rust. |
-| 2026-12-04 04:14:57 | [moonproof-codegen](https://crates.io/crates/moonproof-codegen) | 0.2.1 | 0 | In-process Rust emitter that turns a TypedContractIR (from moonproof-codegen-co… |
-| 2026-12-04 04:15:31 | [fornthulani-plugin-msgpack-body](https://crates.io/crates/fornthulani-plugin-msgpack-body) | 0.1.1 | 0 | MessagePack body parsing plugin for the fornthulani micro HTTP framework. |
-| 2026-12-04 04:16:36 | [proptastic](https://crates.io/crates/proptastic) | 0.0.1 | 0 | Property-based testing that says how sure a pass is: the Rust edition, in early… |
+| 2026-12-04 04:21:07 | [neotales-exec](https://crates.io/crates/neotales-exec) | 0.0.0-alpha.1 | 0 | Run external commands and pipelines with owned, chainable builders and no shell… |
+| 2026-12-04 04:21:10 | [soup-guru](https://crates.io/crates/soup-guru) | 0.1.0 | 0 | Beautiful Soup-style HTML parsing and searching for Rust - zero-dependency HTML… |
+| 2026-12-04 04:22:34 | [taxfront-core](https://crates.io/crates/taxfront-core) | 0.1.0 | 0 | Year-specific US federal, New Jersey, and self-employment tax estimates in inte… |
+| 2026-12-04 04:23:12 | [y2q](https://crates.io/crates/y2q) | 0.0.0 | 0 | Post-quantum readiness scanner. This version only reserves the name; the tool i… |
+| 2026-12-04 04:23:37 | [neotales-run-script](https://crates.io/crates/neotales-run-script) | 0.0.0-alpha.1 | 0 | Build neotales-exec commands for 28 shell and scripting runtimes including bash… |
+| 2026-12-04 04:23:51 | [neotales-exec-script](https://crates.io/crates/neotales-exec-script) | 0.0.0-alpha.1 | 0 | Portable command script parser and runner (.vrun) with gotmpl, sprig, env, and… |
+| 2026-12-04 04:24:57 | [moonproof-compact-lift](https://crates.io/crates/moonproof-compact-lift) | 0.2.1 | 0 | Lift stock (non-fork) compactc `contract/index.js` emit into runtime-ir. A seco… |
+| 2026-12-04 04:26:41 | [tastic-cli](https://crates.io/crates/tastic-cli) | 0.0.1 | 0 | Command-line plumbing shared by the Tastic tools, mutastic and proptastic, in e… |
+| 2026-12-04 04:28:04 | [pdbtop](https://crates.io/crates/pdbtop) | 0.7.0 | 0 | Find the functions that use CPU, leak memory and wait on Windows, with source l… |
+| 2026-12-04 04:28:13 | [telegram-laravel](https://crates.io/crates/telegram-laravel) | 0.1.0 | 0 | Telegram bots for Laravel Rust, built on the frankenstein Bot API client. |
+| 2026-12-04 04:29:07 | [hagelslag](https://crates.io/crates/hagelslag) | 0.0.0 | 0 | A portfolio constraint-based local search (CBLS) solver for MiniZinc: a scatter… |
+| 2026-12-04 04:31:32 | [semver-guru](https://crates.io/crates/semver-guru) | 0.1.0 | 0 | npm-style semantic versioning for Rust - strict and loose version parsing, semv… |
+| 2026-12-04 04:33:34 | [pqsniff](https://crates.io/crates/pqsniff) | 0.1.1 | 0 | See which TLS and QUIC connections on your network use post-quantum key exchang… |
+| 2026-12-04 04:34:20 | [kaal-git](https://crates.io/crates/kaal-git) | 0.1.0 | 0 | Zero-config Shadow-Git Time Machine and Cross-Agent Context Handoff engine for… |
+| 2026-12-04 04:34:56 | [moonproof-compactc-runner](https://crates.io/crates/moonproof-compactc-runner) | 0.2.1 | 0 | Locate and invoke the compactc fork. Shared between the moonproof CLI (build /… |
+| 2026-12-04 04:35:19 | [stav-lsp](https://crates.io/crates/stav-lsp) | 0.0.0 | 0 | The Stav language server, which the stav lsp command runs. Placeholder release,… |
+| 2026-12-04 04:35:49 | [numri](https://crates.io/crates/numri) | 0.1.0 | 0 | NumPy-style n-dimensional arrays in Rust: strided zero-copy views, pooled 64-by… |
+| 2026-12-04 04:36:45 | [tastic-output](https://crates.io/crates/tastic-output) | 0.0.1 | 0 | Output formats shared by the Tastic tools, mutastic and proptastic, in early de… |
+| 2026-12-04 04:37:21 | [crystalworkshop-ext-sdk-derive](https://crates.io/crates/crystalworkshop-ext-sdk-derive) | 0.7.0 | 0 | Derive macros for crystalworkshop-ext-sdk: #[derive(PackedRecord)] and #[derive… |
+| 2026-12-04 04:37:40 | [crystalworkshop-ext-sdk](https://crates.io/crates/crystalworkshop-ext-sdk) | 0.7.0 | 0 | SDK for Crux extension units (native DLL mods for the FINAL FANTASY XIII trilog… |
+| 2026-12-04 04:38:57 | [override-hir](https://crates.io/crates/override-hir) | 0.0.0 | 0 | Initial crate registration for the override Rust source editor. |
+| 2026-12-04 04:38:58 | [override-hir-ide](https://crates.io/crates/override-hir-ide) | 0.0.0 | 0 | Initial crate registration for the override Rust source editor. |
+| 2026-12-04 04:38:59 | [override-hir-ty](https://crates.io/crates/override-hir-ty) | 0.0.0 | 0 | Initial crate registration for the override Rust source editor. |
+| 2026-12-04 04:39:09 | [dockerref](https://crates.io/crates/dockerref) | 0.1.0 | 0 | Parse Docker image references (registry, repository, tag, digest) with Docker H… |
+| 2026-12-04 04:39:12 | [composeinterp](https://crates.io/crates/composeinterp) | 0.1.0 | 0 | Docker Compose style variable interpolation (${VAR}, ${VAR:-default}, ${VAR:?er… |
+| 2026-12-04 04:41:46 | [click-guru](https://crates.io/crates/click-guru) | 0.1.0 | 0 | Click-style CLI framework for Rust - commands with flags, valued and repeatable… |
+| 2026-12-04 04:44:59 | [moonproof-codegen-build](https://crates.io/crates/moonproof-codegen-build) | 0.2.1 | 0 | Project build.rs helper that walks [contracts.*] in moonproof.toml, runs the in… |
+| 2026-12-04 04:47:28 | [tastic-terminal](https://crates.io/crates/tastic-terminal) | 0.0.1 | 0 | Terminal colour and width handling shared by the Tastic tools, mutastic and pro… |
+| 2026-12-04 04:48:38 | [blade-fmt](https://crates.io/crates/blade-fmt) | 0.2.0 | 0 | A formatter for Laravel Blade templates, built not to change what they render |
+| 2026-12-04 04:50:11 | [cortexa-aws-app-mesh](https://crates.io/crates/cortexa-aws-app-mesh) | 0.1.0 | 0 | AWS APP-MESH service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-04 04:50:25 | [cortexa-aws-appconfig](https://crates.io/crates/cortexa-aws-appconfig) | 0.1.0 | 0 | AWS APPCONFIG service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-04 04:50:32 | [cortexa-aws-appconfigdata](https://crates.io/crates/cortexa-aws-appconfigdata) | 0.1.0 | 0 | AWS APPCONFIGDATA service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-04 04:50:41 | [cortexa-aws-appfabric](https://crates.io/crates/cortexa-aws-appfabric) | 0.1.0 | 0 | AWS APPFABRIC service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-04 04:50:56 | [cortexa-aws-appflow](https://crates.io/crates/cortexa-aws-appflow) | 0.1.0 | 0 | AWS APPFLOW service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-04 04:51:32 | [oximg-jpegli-sys](https://crates.io/crates/oximg-jpegli-sys) | 0.1.0+libjxl.3d6e26b | 0 | FFI bindings to jpegli (libjpeg-compatible JPEG codec), built from source; oxim… |
+| 2026-12-04 04:52:28 | [template-guru](https://crates.io/crates/template-guru) | 0.1.0 | 0 | Go text/template-style rendering for Rust - {{pipeline}} actions with the dot,… |
+| 2026-12-04 04:54:12 | [komlos-split](https://crates.io/crates/komlos-split) | 0.1.0 | 0 | Dafny-verified Komlos discrepancy rounding (Guo-Fang-Lu spectral-potential walk… |
+| 2026-12-04 04:54:14 | [mtp-windows](https://crates.io/crates/mtp-windows) | 0.1.0 | 0 | Sync music to MTP devices (phones, music players) from Windows through the Wind… |
+| 2026-12-04 04:54:30 | [funnel-map](https://crates.io/crates/funnel-map) | 0.1.0 | 0 | Dafny-verified Funnel Hashing (arXiv:2501.02305) — high-density open-addressing… |
+| 2026-12-04 04:54:56 | [moonproof-server](https://crates.io/crates/moonproof-server) | 0.2.1 | 0 | HTTP proof server for Moonproof, compatible with the Midnight proof-server prot… |
+| 2026-12-04 04:55:48 | [cortexa-aws-appintegrations](https://crates.io/crates/cortexa-aws-appintegrations) | 0.1.0 | 0 | AWS APPINTEGRATIONS service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-04 04:57:18 | [otaru-engine](https://crates.io/crates/otaru-engine) | 0.2.0 | 0 | Extensible compile-time engine for DSLs embedded in Rust |
+| 2026-12-04 04:57:18 | [otaru-protocol](https://crates.io/crates/otaru-protocol) | 0.2.0 | 0 | Token rendering and metadata protocol for the Otaru DSL engine |
+| 2026-12-04 04:57:20 | [otaru-closure](https://crates.io/crates/otaru-closure) | 0.2.0 | 0 | Trailing closure arguments for Rust DSLs |
+| 2026-12-04 04:57:21 | [otaru-context](https://crates.io/crates/otaru-context) | 0.2.0 | 0 | Typed context bindings and contextual calls for Rust DSLs |
+| 2026-12-04 04:57:23 | [otaru](https://crates.io/crates/otaru) | 0.2.0 | 0 | A toolkit for building extensible Rust DSLs |
+| 2026-12-04 04:57:33 | [proptastic-pin](https://crates.io/crates/proptastic-pin) | 0.0.1 | 0 | Pinning a proptastic counterexample as an example in a test's source, for propt… |
+| 2026-12-04 05:01:10 | [jvminsight](https://crates.io/crates/jvminsight) | 0.1.0 | 0 | Analyze JVM thread dumps: summarize thread states and detect deadlocks |
+| 2026-12-04 05:02:33 | [ratelimit-guru](https://crates.io/crates/ratelimit-guru) | 0.1.0 | 0 | Rate limiting for Rust - token bucket, sliding window and GCRA algorithms, per-… |
+| 2026-12-04 05:04:57 | [moonproof-wallet](https://crates.io/crates/moonproof-wallet) | 0.2.1 | 0 | Native Rust wallet for the Midnight blockchain — HD derivation, coin balancing,… |
+| 2026-12-04 05:05:31 | [tsubamegaeshi-rs](https://crates.io/crates/tsubamegaeshi-rs) | 0.2.1 | 0 | 燕返 — Lightweight dual-rail DNS splitter with IP-based geo decisions, caching, a… |
+| 2026-12-04 05:05:50 | [cortexa-aws-application-auto-scaling](https://crates.io/crates/cortexa-aws-application-auto-scaling) | 0.1.0 | 0 | AWS APPLICATION-AUTO-SCALING service client and resource abstractions for corte… |
+| 2026-12-04 05:07:06 | [wavegraph-polysynth](https://crates.io/crates/wavegraph-polysynth) | 0.1.0 | 0 | Polyphonic synthesizer built from a fixed number of WaveGraph monosynth voices |
+| 2026-12-04 05:07:38 | [proptastic-probes](https://crates.io/crates/proptastic-probes) | 0.0.1 | 0 | Coverage probes for proptastic's coverage-guided fuzz, in early development. |
+| 2026-12-04 05:12:51 | [protobuf-guru](https://crates.io/crates/protobuf-guru) | 0.1.0 | 0 | Protobuf wire format for Rust - varints, zigzag encoding, field tags, length-de… |
+| 2026-12-04 05:14:54 | [moonproof-config](https://crates.io/crates/moonproof-config) | 0.2.1 | 0 | Layered moonproof.toml schema, resolver, and contract dependency graph helpers.… |
+| 2026-12-04 05:15:35 | [parallax-presets](https://crates.io/crates/parallax-presets) | 0.6.0 | 0 | OS looks for Parallax apps: Matter, liquid27, laptop-liquid27, Doors11 and Donu… |
+| 2026-12-04 05:15:47 | [cortexa-aws-application-discovery-service](https://crates.io/crates/cortexa-aws-application-discovery-service) | 0.1.0 | 0 | AWS APPLICATION-DISCOVERY-SERVICE service client and resource abstractions for… |
 
 ## Data source
 
