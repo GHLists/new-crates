@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T13:19:58.731943Z,bald-coff-directive-option,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T13:23:40.801672Z,merman-render-graph,0.12.0,0,0,https://github.com/Latias94/merman,Geometry and SVG rendering primitives for Merman's graph families.
+2026-12-04T13:23:50.262813Z,simple-ipc-worker,0.1.0,0,0,,"Boilerplate to run work in worker processes. Implements IPC, automatic periodic restarts, and retries."
+2026-12-04T13:24:24.6417Z,taceo-co-circom-types,0.6.0,0,0,https://github.com/TaceoLabs/co-snarks,Types and input handling for collaborative circom proving in co-snarks
+2026-12-04T13:24:42.488633Z,port-zap,1.0.0,0,0,https://github.com/couldbeharshith/port-zap,Inspect Windows ports and stop development servers by project
+2026-12-04T13:24:48.096917Z,taceo-co-groth16,0.10.0,0,0,https://github.com/TaceoLabs/co-snarks,Collaborative Groth16 prover on top of the MPC protocols in co-snarks
+2026-12-04T13:27:55.10338Z,lazy-ecs-core,1.0.0,0,0,https://github.com/vertti/lazy-ecs,Domain types and pure logic for lazy-ecs
+2026-12-04T13:28:55.221196Z,http-over-x,0.1.0,0,0,https://github.com/ailoy-co/http-over-x,"One HTTP client for a server that is a child process or a URL: requests over its stdio or over TCP, with the refusals, retries, credentials and event-stream logs both share."
+2026-12-04T13:29:30.758494Z,lazy-ecs-aws,1.0.0,0,0,https://github.com/vertti/lazy-ecs,AWS access layer for lazy-ecs
+2026-12-04T13:29:58.808739Z,bald-coff-directives,1.0.0,0,0,https://github.com/kevinheavey/bald,Tokenize linker options from COFF .drectve sections.
+2026-12-04T13:30:57.31018Z,lazy-ecs,1.0.0,0,0,https://github.com/vertti/lazy-ecs,A fast terminal UI for browsing and managing Amazon ECS
+2026-12-04T13:33:59.055094Z,merman-render-sequence,0.12.0,0,0,https://github.com/Latias94/merman,Layout and SVG rendering for Merman's Sequence and ZenUML diagrams.
+2026-12-04T13:35:57.84277Z,plut-syntax,2.0.0,0,0,https://github.com/XopoIII/Plut,Luau parsing and source spans for Plut
+2026-12-04T13:37:23.752014Z,iw-crdt,0.1.0,0,0,https://github.com/BasalBit/iw-crdt,"A collaborative rich-text CRDT: one sequence of characters and embedded objects, marks with an expand rule per key (Peritext), last-writer-wins fields and maps, sections that move as themselves, undo…"
+2026-12-04T13:38:07.292599Z,sori-mp3-enc,0.3.0,0,0,https://github.com/p14jeffwest/sori-mp3,"Pure-Rust MP3 (MPEG-1/2 Layer III) encoder: CBR, ABR and VBR, gapless Info tag, built-in resampling, streaming. no_std + alloc, no dependencies, no unsafe."
+2026-12-04T13:38:10.177925Z,sori-mp3-cli,0.1.0,0,0,https://github.com/p14jeffwest/sori-mp3,"sori — command-line MP3 encoder and inspector built on the pure-Rust sori-mp3 crates (WAV in, MP3 out: CBR, ABR, VBR, presets, gapless tag)."
+2026-12-04T13:38:11.67516Z,plut-taint,2.0.0,0,0,https://github.com/XopoIII/Plut,Interprocedural taint analysis for Plut
+2026-12-04T13:39:14.679922Z,plut-report,2.0.0,0,0,https://github.com/XopoIII/Plut,"Human, JSON and SARIF output for Plut"
+2026-12-04T13:39:23.373102Z,laravel-rust-qrcode-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-qrcode,"Rust port of simplesoftwareio/simple-qrcode for SVG, PNG and EPS. Community package, not affiliated with Laravel."
+2026-12-04T13:39:34.733881Z,laravel-rust-qrcode,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-qrcode,"Rust port of simplesoftwareio/simple-qrcode for SVG, PNG and EPS. Community package, not affiliated with Laravel."
+2026-12-04T13:39:58.76338Z,bald-demangle-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T13:40:24.524964Z,plut-rules,2.0.0,0,0,https://github.com/XopoIII/Plut,Rule trait and built-in rules for Plut
+2026-12-04T13:41:28.74145Z,plut-metrics,2.0.0,0,0,https://github.com/XopoIII/Plut,Radon-style maintainability metrics for Luau and Roblox projects
+2026-12-04T13:42:04.399342Z,rs-boundaries,0.1.0,0,0,https://github.com/codixor/rs-boundaries,Offline country and subdivision lookup from coordinates using compact single-file LZ4 boundary packs
+2026-12-04T13:43:14.575492Z,shomei-core,0.8.0,0,0,https://github.com/adrianchifor/shomei,Identity records and YubiKey attestation policy shared by the Shomei gateway and its clients
+2026-12-04T13:43:16.360695Z,shomei-client,0.8.0,0,0,https://github.com/adrianchifor/shomei,"Client SDK for a Shomei gateway: enroll a YubiKey, approve access, and open tunnels"
+2026-12-04T13:43:28.704235Z,laravel-rust-captcha,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-captcha,"Rust port of mews/captcha: a self-hosted image captcha for Laravel for Rust, with profiles, session and keyed modes, one-time challenges and validation rules. Community package, not affiliated with L…"
+2026-12-04T13:44:19.633369Z,clips-rs-sys,0.1.0,0,0,https://github.com/pstlab/clips-rs,Low-level FFI bindings to the CLIPS 6.4 expert system C library
+2026-12-04T13:44:54.120995Z,clips-rs,0.1.0,0,0,https://github.com/pstlab/clips-rs,"Safe, idiomatic Rust wrapper for the CLIPS expert system"
+2026-12-04T13:47:12.601926Z,plut-cli,2.0.0,0,0,https://github.com/XopoIII/Plut,The plut command line
+2026-12-04T13:48:32.466101Z,aluxdb-schema,0.1.0,0,0,https://github.com/alux-network/alux-rust,"The meaning of a relational database schema: tables, typed columns, indexes, foreign keys, virtual tables"
+2026-12-04T13:48:37.925783Z,aluxdb-schema-sqlite,0.1.0,0,0,https://github.com/alux-network/alux-rust,Writes a schema as the SQLite statements that create it
+2026-12-04T13:48:44.952204Z,aluxdb-migration-sqlite,0.1.0,0,0,https://github.com/alux-network/alux-rust,Interprets migration plans in SQLite with a completion ledger and baseline adoption
+2026-12-04T13:48:48.982333Z,aluxdb-query-memory,0.1.0,0,0,https://github.com/alux-network/alux-rust,Interprets queries over tables kept in memory
+2026-12-04T13:48:52.708694Z,aluxdb-schema-ruby,0.1.0,0,0,https://github.com/alux-network/alux-rust,Writes a schema as the Ruby that defines it in a Rails application's db/schema.rb
+2026-12-04T13:49:59.459575Z,bald-eh-personality,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T13:54:33.189748Z,merman-render-structured,0.12.0,0,0,https://github.com/Latias94/merman,Layout and SVG emission for Merman's structured diagram families.
+2026-12-04T13:59:08.441187Z,aluxweb-auth,0.1.0,0,0,https://github.com/alux-network/alux-rust,Credential authentication and capability authorization
+2026-12-04T13:59:31.866277Z,tower-proxy-path,0.1.0,0,0,https://git.sr.ht/~waynr/tower-middleware,Tower HTTP middleware to proxy HTTP requests to backends by URI path
+2026-12-04T13:59:33.649282Z,tower-subrequest-auth,0.1.0,0,0,https://git.sr.ht/~waynr/tower-middleware,Tower HTTP middleware to support subrequest authentication.
+2026-12-04T13:59:34.770469Z,lenapirust,0.1.1,0,0,https://github.com/Mikandex/lenapirust,A lightweight async Rust HTTP API framework
+2026-12-04T13:59:35.423293Z,tower-subrequest-auth-anubis,0.1.0,0,0,https://git.sr.ht/~waynr/tower-middleware,Tower HTTP middleware that integrates Anubis in subrequest authentiation mode.
+2026-12-04T13:59:58.812555Z,bald-elf-abi,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T14:04:52.697915Z,tranquil-tools-table-builder,0.1.1,0,0,https://github.com/ComfyCodersBV/laravel-table-builder-rust,"Sortable, searchable and filterable tables for Laravel Rust, rendered by the tranquil-tools Vue table builder"
+2026-12-04T14:06:54.5354Z,tranquil-tools-form-builder,0.1.1,0,0,https://github.com/ComfyCodersBV/laravel-form-builder-rust,"Forms for Laravel Rust, rendered by the tranquil-tools Vue form builder"
+2026-12-04T14:09:11.399863Z,scat,0.1.0-alpha.1,0,0,https://github.com/golovinengineer/scat,Serial and RTT terminal for embedded developers
+2026-12-04T14:09:23.737383Z,aluxweb-encoding,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Writing bytes as text and reading them back: base64, base64url, and percent-encoding"
+2026-12-04T14:09:58.763075Z,bald-elf-arm-pc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T14:12:35.5491Z,laravel-rust-format-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-format,"Rust port of illuminate/support: Laravel's Str, Number and Carbon formatting, matching PHP output byte for byte. No framework dependency. Community package, not affiliated with Laravel."
+2026-12-04T14:12:40.196716Z,laravel-rust-format,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-format,"Rust port of illuminate/support: Laravel's Str, Number and Carbon formatting as Laravel for Rust MiniJinja filters, matching PHP byte for byte. Community package, not affiliated with Laravel."
+2026-12-04T14:13:02.364053Z,observed_destination_file,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/observed_destination_file,File destination for Observed pipeline.
+2026-12-04T14:13:44.695758Z,laravel-rust-phone-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-phone,"Rust port of propaganistas/laravel-phone with framework-free parsing, formatting, and validation. Community package, not affiliated with Laravel."
+2026-12-04T14:13:47.311038Z,laravel-rust-phone,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-phone,"Rust port of propaganistas/laravel-phone for parsing, validation, formatting, and model storage. Community package, not affiliated with Laravel."
+2026-12-04T14:15:02.003885Z,aecr-ai,0.1.0,0,0,https://github.com/ml-rust/aecr,"Bounded spatial MCP tools, GBNF command schemas, and Spatial Diff Staging"
+2026-12-04T14:17:34.022551Z,rost_sessionizer,0.1.0,0,0,https://github.com/Vaengir-Projects/rost_sessionizer,CLI tool which integrates with tmux to manage sessions based on project directories. It is intended to work well with git worktrees.
+2026-12-04T14:17:45.836787Z,termite-render,0.1.0,0,0,https://github.com/vanedaltro/termite,Alloc-only cell renderer and frame format behind Termite's terminal UI runtime
+2026-12-04T14:18:11.206851Z,termite-tui,0.1.0,0,0,https://github.com/vanedaltro/termite,"Terminal UI runtime with layout, stylesheets, widgets and motion, shared with C, C++, Python, Go and Lua bindings"

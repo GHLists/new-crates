@@ -8,67 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 13:18 UTC
+## Latest list — 2026-12-04 14:18 UTC
 
-New crates published between 2026-12-04 12:18 UTC and 2026-12-04 13:18 UTC.
+New crates published between 2026-12-04 13:18 UTC and 2026-12-04 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T13-18-40-291426Z.csv)
+[Full CSV](data/new-crates-2026-12-04T14-18-39-155052Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 12:19:52 | [isobmff-tokio](https://crates.io/crates/isobmff-tokio) | 0.1.0 | 0 | Async (tokio) driver over the isobmff sans-IO MP4 reader. |
-| 2026-12-04 12:19:58 | [bald-call-graph-sort](https://crates.io/crates/bald-call-graph-sort) | 1.0.0 | 0 | Call-graph-based function ordering for linker code layout. |
-| 2026-12-04 12:20:23 | [cargo-cryptolint](https://crates.io/crates/cargo-cryptolint) | 0.16.0 | 0 | Source-level cryptographic policy enforcement for Rust |
-| 2026-12-04 12:21:07 | [broadcast-bitstream](https://crates.io/crates/broadcast-bitstream) | 0.1.0 | 0 | Codec bitstream parsers for rust-broadcast: the exp-Golomb/RBSP bit reader, NAL… |
-| 2026-12-04 12:21:16 | [broadcast-net](https://crates.io/crates/broadcast-net) | 0.1.0 | 0 | Runtime foundation for the rust-broadcast network crates: retry and reconnect s… |
-| 2026-12-04 12:22:57 | [aecr-cost](https://crates.io/crates/aecr-cost) | 0.1.0 | 0 | Live 5D quantity takeoff and BoM/BQ compiler (building, civil, configurable sta… |
-| 2026-12-04 12:23:40 | [merman-ascii-graph](https://crates.io/crates/merman-ascii-graph) | 0.12.0 | 0 | Terminal rendering for Merman's graph diagram families. |
-| 2026-12-04 12:25:25 | [runi-forecast](https://crates.io/crates/runi-forecast) | 0.1.0 | 0 | ARIMAX fitting and forecasting, and seasonal decomposition (period detection, F… |
-| 2026-12-04 12:29:01 | [lambdaorm-data-gateway-client](https://crates.io/crates/lambdaorm-data-gateway-client) | 0.4.0 | 0 | Rust client of the λORM Data Gateway: one API over REST, WebSocket and MCP |
-| 2026-12-04 12:29:59 | [bald-call-graph-types](https://crates.io/crates/bald-call-graph-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 12:32:27 | [sayn](https://crates.io/crates/sayn) | 0.1.0 | 0 | sayn (pronounced "sane"): read text files aloud with local Kokoro TTS, a nicer… |
-| 2026-12-04 12:33:41 | [merman-ascii-sequence](https://crates.io/crates/merman-ascii-sequence) | 0.12.0 | 0 | Terminal rendering for Merman's Sequence and ZenUML diagrams. |
-| 2026-12-04 12:34:04 | [corvax](https://crates.io/crates/corvax) | 0.2.0 | 0 | CORVAX in Rust: find any peer by its key or a topic, sealed messages, post boxe… |
-| 2026-12-04 12:36:30 | [aecr-codes](https://crates.io/crates/aecr-codes) | 0.1.0 | 0 | Deterministic config-driven building code evaluator across global and regional… |
-| 2026-12-04 12:39:47 | [argossecops-sdk](https://crates.io/crates/argossecops-sdk) | 1.0.0 | 0 | Argos Security SDK for Rust: real-time threat detection and IP blocking |
-| 2026-12-04 12:39:58 | [bald-cardinality](https://crates.io/crates/bald-cardinality) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 12:41:40 | [thaidate-laravel-rust](https://crates.io/crates/thaidate-laravel-rust) | 0.2.0 | 0 | Thai dates for Laravel for Rust: Buddhist-era years, Thai month and day names,… |
-| 2026-12-04 12:43:40 | [merman-ascii-structured](https://crates.io/crates/merman-ascii-structured) | 0.12.0 | 0 | Terminal rendering for Merman's charts and structured diagram families. |
-| 2026-12-04 12:44:09 | [parallax-3d](https://crates.io/crates/parallax-3d) | 0.6.1 | 0 | 3D in a Parallax app: a wgpu renderer drawing into its own native-view surface… |
-| 2026-12-04 12:48:32 | [aecr-draw](https://crates.io/crates/aecr-draw) | 0.1.0 | 0 | Live 2D sheet engine, symbolic slicing, analytic HLR, and DXF/DWG/PDF-A export |
-| 2026-12-04 12:49:59 | [bald-chroot](https://crates.io/crates/bald-chroot) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 12:50:05 | [tempcord-http](https://crates.io/crates/tempcord-http) | 0.1.0 | 0 | An HTTP server inside a Tempcord Discord bot, with routes declared like command… |
-| 2026-12-04 12:50:06 | [tempcord-tasks-macros](https://crates.io/crates/tempcord-tasks-macros) | 0.1.0 | 0 | The #[task] attribute for Tempcord Tasks. |
-| 2026-12-04 12:50:08 | [tempcord-tasks](https://crates.io/crates/tempcord-tasks) | 0.1.0 | 0 | Scheduled tasks for Tempcord: work a Discord bot does on a timer. |
-| 2026-12-04 12:50:48 | [timely_lib](https://crates.io/crates/timely_lib) | 0.3.0 | 0 | Timely API client library |
-| 2026-12-04 12:51:00 | [timely-cli](https://crates.io/crates/timely-cli) | 0.3.0 | 0 | Timely API CLI, MCP server, and local Memory reader |
-| 2026-12-04 12:52:30 | [thai-id-card-validation-laravel-rust](https://crates.io/crates/thai-id-card-validation-laravel-rust) | 0.1.0 | 0 | Thai national ID and tax ID validation for Laravel for Rust: the check-digit ru… |
-| 2026-12-04 12:53:40 | [merman-render-core](https://crates.io/crates/merman-render-core) | 0.12.0 | 0 | Shared geometry and resource contracts for Merman renderers. |
-| 2026-12-04 12:53:47 | [fish-audio](https://crates.io/crates/fish-audio) | 0.1.0 | 0 | Async Rust client and text-to-speech CLI for the Fish Audio API |
-| 2026-12-04 12:53:58 | [desearch](https://crates.io/crates/desearch) | 0.1.0 | 0 | Rust client for the Desearch Search API |
-| 2026-12-04 12:56:46 | [ironflowx-host](https://crates.io/crates/ironflowx-host) | 0.5.0 | 0 | Readiness, access logging and graceful shutdown for an embedded Ironflow X HTTP… |
-| 2026-12-04 12:58:28 | [ami-router-client](https://crates.io/crates/ami-router-client) | 0.1.0 | 0 | Client for the AMI Router's HTTP API |
-| 2026-12-04 12:59:59 | [bald-code-addresses](https://crates.io/crates/bald-code-addresses) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 13:01:27 | [ts-remux](https://crates.io/crates/ts-remux) | 0.1.0 | 0 | MPEG-2 TS remultiplexer: N inputs (SPTS or MPTS) to one constant-bitrate MPTS w… |
-| 2026-12-04 13:02:38 | [proxy-pilot](https://crates.io/crates/proxy-pilot) | 0.6.1 | 0 | Core-agnostic proxy health monitor, automatic failover daemon, and multi-channe… |
-| 2026-12-04 13:03:39 | [merman-render-charts](https://crates.io/crates/merman-render-charts) | 0.12.0 | 0 | Layout, geometry, and presentation for Merman's chart families. |
-| 2026-12-04 13:03:41 | [lmp-core](https://crates.io/crates/lmp-core) | 0.1.0 | 0 | ListenMesh Protocol (LMP) core: wire messages, codec, clock estimation and drif… |
-| 2026-12-04 13:04:43 | [aecr-sync](https://crates.io/crates/aecr-sync) | 0.1.0 | 0 | ISO 19650 Workset CDE and element-borrow synchronization |
-| 2026-12-04 13:04:47 | [barrierlab-cli](https://crates.io/crates/barrierlab-cli) | 0.1.0 | 0 | Accessibility audit of a web page from its source, without a browser. |
-| 2026-12-04 13:06:04 | [tui-lipan-desktop-text](https://crates.io/crates/tui-lipan-desktop-text) | 0.1.0 | 0 | Fonts, shaping, glyph rasterization and atlas packing for a cell grid |
-| 2026-12-04 13:06:05 | [tui-lipan-desktop-window](https://crates.io/crates/tui-lipan-desktop-window) | 0.1.0 | 0 | winit windows, input translation and IME for tui-lipan |
-| 2026-12-04 13:06:07 | [tui-lipan-desktop-render](https://crates.io/crates/tui-lipan-desktop-render) | 0.1.0 | 0 | wgpu renderer for cell surfaces and pixel layers |
-| 2026-12-04 13:06:10 | [tui-lipan-desktop](https://crates.io/crates/tui-lipan-desktop) | 0.1.0 | 0 | Run tui-lipan applications in a native window |
-| 2026-12-04 13:06:40 | [pgchangeling-inflection](https://crates.io/crates/pgchangeling-inflection) | 0.2.0 | 0 | Rust port of the Python inflection library (pluralize, singularize, camelize, u… |
-| 2026-12-04 13:07:21 | [pgchangeling-pep440](https://crates.io/crates/pgchangeling-pep440) | 0.1.0 | 0 | Rust port of the version and specifier rules of Python's packaging 26.4 (PEP 44… |
-| 2026-12-04 13:08:22 | [pgchangeling-micrograd](https://crates.io/crates/pgchangeling-micrograd) | 0.1.0 | 0 | Rust port of a scalar autograd engine (Value, Neuron, Layer, MLP), proved by re… |
-| 2026-12-04 13:09:58 | [bald-code-rewrite](https://crates.io/crates/bald-code-rewrite) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 13:11:53 | [plut-core](https://crates.io/crates/plut-core) | 1.17.0 | 0 | Project model, run context and diagnostics for Plut |
-| 2026-12-04 13:13:41 | [merman-render-flow](https://crates.io/crates/merman-render-flow) | 0.12.0 | 0 | Layout and SVG rendering for Merman's Flowchart, Swimlane, and Agentflow diagra… |
-| 2026-12-04 13:15:30 | [aecr-arch](https://crates.io/crates/aecr-arch) | 0.1.0 | 0 | Parametric architectural authoring on the aecr PIG |
-| 2026-12-04 13:17:19 | [voice-audio](https://crates.io/crates/voice-audio) | 0.2.0 | 0 | Audio container and codec helpers for voice |
-| 2026-12-04 13:17:52 | [voice-kokoro](https://crates.io/crates/voice-kokoro) | 0.1.0 | 0 | Kokoro-82M TTS on candle with Metal acceleration |
-| 2026-12-04 13:18:09 | [voice-whisper](https://crates.io/crates/voice-whisper) | 0.2.0 | 0 | Whisper STT on candle with Metal acceleration |
+| 2026-12-04 13:19:58 | [bald-coff-directive-option](https://crates.io/crates/bald-coff-directive-option) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 13:23:40 | [merman-render-graph](https://crates.io/crates/merman-render-graph) | 0.12.0 | 0 | Geometry and SVG rendering primitives for Merman's graph families. |
+| 2026-12-04 13:23:50 | [simple-ipc-worker](https://crates.io/crates/simple-ipc-worker) | 0.1.0 | 0 | Boilerplate to run work in worker processes. Implements IPC, automatic periodic… |
+| 2026-12-04 13:24:24 | [taceo-co-circom-types](https://crates.io/crates/taceo-co-circom-types) | 0.6.0 | 0 | Types and input handling for collaborative circom proving in co-snarks |
+| 2026-12-04 13:24:42 | [port-zap](https://crates.io/crates/port-zap) | 1.0.0 | 0 | Inspect Windows ports and stop development servers by project |
+| 2026-12-04 13:24:48 | [taceo-co-groth16](https://crates.io/crates/taceo-co-groth16) | 0.10.0 | 0 | Collaborative Groth16 prover on top of the MPC protocols in co-snarks |
+| 2026-12-04 13:27:55 | [lazy-ecs-core](https://crates.io/crates/lazy-ecs-core) | 1.0.0 | 0 | Domain types and pure logic for lazy-ecs |
+| 2026-12-04 13:28:55 | [http-over-x](https://crates.io/crates/http-over-x) | 0.1.0 | 0 | One HTTP client for a server that is a child process or a URL: requests over it… |
+| 2026-12-04 13:29:30 | [lazy-ecs-aws](https://crates.io/crates/lazy-ecs-aws) | 1.0.0 | 0 | AWS access layer for lazy-ecs |
+| 2026-12-04 13:29:58 | [bald-coff-directives](https://crates.io/crates/bald-coff-directives) | 1.0.0 | 0 | Tokenize linker options from COFF .drectve sections. |
+| 2026-12-04 13:30:57 | [lazy-ecs](https://crates.io/crates/lazy-ecs) | 1.0.0 | 0 | A fast terminal UI for browsing and managing Amazon ECS |
+| 2026-12-04 13:33:59 | [merman-render-sequence](https://crates.io/crates/merman-render-sequence) | 0.12.0 | 0 | Layout and SVG rendering for Merman's Sequence and ZenUML diagrams. |
+| 2026-12-04 13:35:57 | [plut-syntax](https://crates.io/crates/plut-syntax) | 2.0.0 | 0 | Luau parsing and source spans for Plut |
+| 2026-12-04 13:37:23 | [iw-crdt](https://crates.io/crates/iw-crdt) | 0.1.0 | 0 | A collaborative rich-text CRDT: one sequence of characters and embedded objects… |
+| 2026-12-04 13:38:07 | [sori-mp3-enc](https://crates.io/crates/sori-mp3-enc) | 0.3.0 | 0 | Pure-Rust MP3 (MPEG-1/2 Layer III) encoder: CBR, ABR and VBR, gapless Info tag,… |
+| 2026-12-04 13:38:10 | [sori-mp3-cli](https://crates.io/crates/sori-mp3-cli) | 0.1.0 | 0 | sori — command-line MP3 encoder and inspector built on the pure-Rust sori-mp3 c… |
+| 2026-12-04 13:38:11 | [plut-taint](https://crates.io/crates/plut-taint) | 2.0.0 | 0 | Interprocedural taint analysis for Plut |
+| 2026-12-04 13:39:14 | [plut-report](https://crates.io/crates/plut-report) | 2.0.0 | 0 | Human, JSON and SARIF output for Plut |
+| 2026-12-04 13:39:23 | [laravel-rust-qrcode-core](https://crates.io/crates/laravel-rust-qrcode-core) | 0.1.0 | 0 | Rust port of simplesoftwareio/simple-qrcode for SVG, PNG and EPS. Community pac… |
+| 2026-12-04 13:39:34 | [laravel-rust-qrcode](https://crates.io/crates/laravel-rust-qrcode) | 0.1.0 | 0 | Rust port of simplesoftwareio/simple-qrcode for SVG, PNG and EPS. Community pac… |
+| 2026-12-04 13:39:58 | [bald-demangle-tables](https://crates.io/crates/bald-demangle-tables) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 13:40:24 | [plut-rules](https://crates.io/crates/plut-rules) | 2.0.0 | 0 | Rule trait and built-in rules for Plut |
+| 2026-12-04 13:41:28 | [plut-metrics](https://crates.io/crates/plut-metrics) | 2.0.0 | 0 | Radon-style maintainability metrics for Luau and Roblox projects |
+| 2026-12-04 13:42:04 | [rs-boundaries](https://crates.io/crates/rs-boundaries) | 0.1.0 | 0 | Offline country and subdivision lookup from coordinates using compact single-fi… |
+| 2026-12-04 13:43:14 | [shomei-core](https://crates.io/crates/shomei-core) | 0.8.0 | 0 | Identity records and YubiKey attestation policy shared by the Shomei gateway an… |
+| 2026-12-04 13:43:16 | [shomei-client](https://crates.io/crates/shomei-client) | 0.8.0 | 0 | Client SDK for a Shomei gateway: enroll a YubiKey, approve access, and open tun… |
+| 2026-12-04 13:43:28 | [laravel-rust-captcha](https://crates.io/crates/laravel-rust-captcha) | 0.1.0 | 0 | Rust port of mews/captcha: a self-hosted image captcha for Laravel for Rust, wi… |
+| 2026-12-04 13:44:19 | [clips-rs-sys](https://crates.io/crates/clips-rs-sys) | 0.1.0 | 0 | Low-level FFI bindings to the CLIPS 6.4 expert system C library |
+| 2026-12-04 13:44:54 | [clips-rs](https://crates.io/crates/clips-rs) | 0.1.0 | 0 | Safe, idiomatic Rust wrapper for the CLIPS expert system |
+| 2026-12-04 13:47:12 | [plut-cli](https://crates.io/crates/plut-cli) | 2.0.0 | 0 | The plut command line |
+| 2026-12-04 13:48:32 | [aluxdb-schema](https://crates.io/crates/aluxdb-schema) | 0.1.0 | 0 | The meaning of a relational database schema: tables, typed columns, indexes, fo… |
+| 2026-12-04 13:48:37 | [aluxdb-schema-sqlite](https://crates.io/crates/aluxdb-schema-sqlite) | 0.1.0 | 0 | Writes a schema as the SQLite statements that create it |
+| 2026-12-04 13:48:44 | [aluxdb-migration-sqlite](https://crates.io/crates/aluxdb-migration-sqlite) | 0.1.0 | 0 | Interprets migration plans in SQLite with a completion ledger and baseline adop… |
+| 2026-12-04 13:48:48 | [aluxdb-query-memory](https://crates.io/crates/aluxdb-query-memory) | 0.1.0 | 0 | Interprets queries over tables kept in memory |
+| 2026-12-04 13:48:52 | [aluxdb-schema-ruby](https://crates.io/crates/aluxdb-schema-ruby) | 0.1.0 | 0 | Writes a schema as the Ruby that defines it in a Rails application's db/schema.… |
+| 2026-12-04 13:49:59 | [bald-eh-personality](https://crates.io/crates/bald-eh-personality) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 13:54:33 | [merman-render-structured](https://crates.io/crates/merman-render-structured) | 0.12.0 | 0 | Layout and SVG emission for Merman's structured diagram families. |
+| 2026-12-04 13:59:08 | [aluxweb-auth](https://crates.io/crates/aluxweb-auth) | 0.1.0 | 0 | Credential authentication and capability authorization |
+| 2026-12-04 13:59:31 | [tower-proxy-path](https://crates.io/crates/tower-proxy-path) | 0.1.0 | 0 | Tower HTTP middleware to proxy HTTP requests to backends by URI path |
+| 2026-12-04 13:59:33 | [tower-subrequest-auth](https://crates.io/crates/tower-subrequest-auth) | 0.1.0 | 0 | Tower HTTP middleware to support subrequest authentication. |
+| 2026-12-04 13:59:34 | [lenapirust](https://crates.io/crates/lenapirust) | 0.1.1 | 0 | A lightweight async Rust HTTP API framework |
+| 2026-12-04 13:59:35 | [tower-subrequest-auth-anubis](https://crates.io/crates/tower-subrequest-auth-anubis) | 0.1.0 | 0 | Tower HTTP middleware that integrates Anubis in subrequest authentiation mode. |
+| 2026-12-04 13:59:58 | [bald-elf-abi](https://crates.io/crates/bald-elf-abi) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 14:04:52 | [tranquil-tools-table-builder](https://crates.io/crates/tranquil-tools-table-builder) | 0.1.1 | 0 | Sortable, searchable and filterable tables for Laravel Rust, rendered by the tr… |
+| 2026-12-04 14:06:54 | [tranquil-tools-form-builder](https://crates.io/crates/tranquil-tools-form-builder) | 0.1.1 | 0 | Forms for Laravel Rust, rendered by the tranquil-tools Vue form builder |
+| 2026-12-04 14:09:11 | [scat](https://crates.io/crates/scat) | 0.1.0-alpha.1 | 0 | Serial and RTT terminal for embedded developers |
+| 2026-12-04 14:09:23 | [aluxweb-encoding](https://crates.io/crates/aluxweb-encoding) | 0.1.0 | 0 | Writing bytes as text and reading them back: base64, base64url, and percent-enc… |
+| 2026-12-04 14:09:58 | [bald-elf-arm-pc](https://crates.io/crates/bald-elf-arm-pc) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 14:12:35 | [laravel-rust-format-core](https://crates.io/crates/laravel-rust-format-core) | 0.1.0 | 0 | Rust port of illuminate/support: Laravel's Str, Number and Carbon formatting, m… |
+| 2026-12-04 14:12:40 | [laravel-rust-format](https://crates.io/crates/laravel-rust-format) | 0.1.0 | 0 | Rust port of illuminate/support: Laravel's Str, Number and Carbon formatting as… |
+| 2026-12-04 14:13:02 | [observed_destination_file](https://crates.io/crates/observed_destination_file) | 0.1.0 | 0 | File destination for Observed pipeline. |
+| 2026-12-04 14:13:44 | [laravel-rust-phone-core](https://crates.io/crates/laravel-rust-phone-core) | 0.1.0 | 0 | Rust port of propaganistas/laravel-phone with framework-free parsing, formattin… |
+| 2026-12-04 14:13:47 | [laravel-rust-phone](https://crates.io/crates/laravel-rust-phone) | 0.1.0 | 0 | Rust port of propaganistas/laravel-phone for parsing, validation, formatting, a… |
+| 2026-12-04 14:15:02 | [aecr-ai](https://crates.io/crates/aecr-ai) | 0.1.0 | 0 | Bounded spatial MCP tools, GBNF command schemas, and Spatial Diff Staging |
+| 2026-12-04 14:17:34 | [rost_sessionizer](https://crates.io/crates/rost_sessionizer) | 0.1.0 | 0 | CLI tool which integrates with tmux to manage sessions based on project directo… |
+| 2026-12-04 14:17:45 | [termite-render](https://crates.io/crates/termite-render) | 0.1.0 | 0 | Alloc-only cell renderer and frame format behind Termite's terminal UI runtime |
+| 2026-12-04 14:18:11 | [termite-tui](https://crates.io/crates/termite-tui) | 0.1.0 | 0 | Terminal UI runtime with layout, stylesheets, widgets and motion, shared with C… |
 
 ## Data source
 
