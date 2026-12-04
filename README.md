@@ -8,61 +8,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 03:18 UTC
+## Latest list — 2026-12-04 04:19 UTC
 
-New crates published between 2026-12-04 02:21 UTC and 2026-12-04 03:18 UTC.
+New crates published between 2026-12-04 03:18 UTC and 2026-12-04 04:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T03-18-55-576914Z.csv)
+[Full CSV](data/new-crates-2026-12-04T04-19-55-723028Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 02:23:38 | [rustext-core](https://crates.io/crates/rustext-core) | 0.1.1 | 0 | UI-agnostic text model, selections, edits, history and commands of the rustext… |
-| 2026-12-04 02:23:44 | [rustext-diff](https://crates.io/crates/rustext-diff) | 0.1.1 | 0 | Diff computation for the rustext diff editor: hunks, inner changes, aligned row… |
-| 2026-12-04 02:24:35 | [rustext-syntax](https://crates.io/crates/rustext-syntax) | 0.1.1 | 0 | Languages and syntax highlighting of the rustext editor (syntect + two-face gra… |
-| 2026-12-04 02:24:44 | [rustext-workspace](https://crates.io/crates/rustext-workspace) | 0.1.1 | 0 | Folder-level logic of the rustext editor: file tree, fuzzy finder, find in files |
-| 2026-12-04 02:24:50 | [visado-ssf](https://crates.io/crates/visado-ssf) | 0.5.0 | 0 | Receive OpenID Shared Signals (SSF 1.0, CAEP 1.0, RISC 1.0) Security Event Toke… |
-| 2026-12-04 02:25:09 | [rustext-egui](https://crates.io/crates/rustext-egui) | 0.1.1 | 0 | egui widgets of the rustext editor: CodeEditor and DiffEditor |
-| 2026-12-04 02:28:00 | [tc_ecdh_kek](https://crates.io/crates/tc_ecdh_kek) | 0.1.0 | 0 | The RFC 5753 ECDH KEK derivation for CMS, and agreement with it, after Bouncy C… |
-| 2026-12-04 02:30:02 | [hxy-editor](https://crates.io/crates/hxy-editor) | 0.5.0 | 0 | Framework-agnostic hex editor model: edit state, undo/redo, vim-style input |
-| 2026-12-04 02:33:39 | [spongey](https://crates.io/crates/spongey) | 0.1.1 | 0 | sARcaStIC SpONgE bOB |
-| 2026-12-04 02:34:00 | [rustext-lsp](https://crates.io/crates/rustext-lsp) | 0.1.1 | 0 | A Language Server Protocol client implementing rustext's LanguageServices |
-| 2026-12-04 02:34:04 | [proxy-net](https://crates.io/crates/proxy-net) | 0.7.0 | 0 | Reverse proxy and load balancer for services on serve-net: upstream pools, heal… |
-| 2026-12-04 02:39:31 | [runway-db](https://crates.io/crates/runway-db) | 0.1.0 | 0 | Database migrations ordered by a dependency graph, packaged for any language |
-| 2026-12-04 02:40:23 | [stegosaur](https://crates.io/crates/stegosaur) | 0.2.0 | 0 | Hide encrypted files inside images, audio and text. Library and command line to… |
-| 2026-12-04 02:40:34 | [libtdocs](https://crates.io/crates/libtdocs) | 0.1.0 | 0 | Turn Markdown and HTML into searchable terminal pages: convert, pack, search an… |
-| 2026-12-04 02:41:32 | [rgnutls](https://crates.io/crates/rgnutls) | 0.3.0 | 0 | Safe blocking TLS client and server bindings for GnuTLS |
-| 2026-12-04 02:44:16 | [saola-compiler](https://crates.io/crates/saola-compiler) | 0.0.1 | 0 | Saola .sao compiler in Rust: emits JS/TS, Jinja and Blade from one AST |
-| 2026-12-04 02:44:26 | [saola-kit](https://crates.io/crates/saola-kit) | 0.1.0 | 0 | Saola core toolkit for Laravel for Rust (contexts, envelope protocol, i18n, mas… |
-| 2026-12-04 02:44:31 | [saola-permission](https://crates.io/crates/saola-permission) | 0.1.0 | 0 | Scoped role-based permissions for Laravel for Rust, compatible with saola/permi… |
-| 2026-12-04 02:44:33 | [saola-admin](https://crates.io/crates/saola-admin) | 0.1.0 | 0 | Versioned settings for Saola applications on Laravel for Rust |
-| 2026-12-04 02:46:37 | [moonproof-test-macros](https://crates.io/crates/moonproof-test-macros) | 0.2.1 | 0 | Procedural macros for moonproof-test. `#[moonproof::test]` expands a test body… |
-| 2026-12-04 02:46:37 | [moonproof-utils](https://crates.io/crates/moonproof-utils) | 0.2.1 | 0 | Shared helpers (hex parsing, validation) used across moonproof crates. Mirror o… |
-| 2026-12-04 02:46:39 | [moonproof-codegen-core](https://crates.io/crates/moonproof-codegen-core) | 0.2.1 | 0 | Loads contract.mpir, runs a type-mapping table over every TypeDescriptor, attac… |
-| 2026-12-04 02:46:39 | [moonproof-dapp-bridge](https://crates.io/crates/moonproof-dapp-bridge) | 0.2.1 | 0 | Loopback JSON-RPC bridge that exposes the Midnight dApp connector API surface t… |
-| 2026-12-04 02:46:40 | [moonproof-indexer-client](https://crates.io/crates/moonproof-indexer-client) | 0.2.1 | 0 | Rust client for the Midnight indexer's GraphQL API |
-| 2026-12-04 02:47:15 | [delta-mdcat](https://crates.io/crates/delta-mdcat) | 0.1.0 | 0 | A fork of pulldown-cmark-mdcat with OSC 1717 line metadata, published as a libr… |
-| 2026-12-04 02:49:11 | [marathon-core](https://crates.io/crates/marathon-core) | 0.1.2 | 0 | Marathon's rules: sessions, timers, triggers and time parsing |
-| 2026-12-04 02:49:13 | [marathon-power](https://crates.io/crates/marathon-power) | 0.1.2 | 0 | The one place Marathon asks macOS to stay awake |
-| 2026-12-04 02:49:14 | [marathon-sensors](https://crates.io/crates/marathon-sensors) | 0.1.2 | 0 | Power source, battery and display state for Marathon's triggers (FFI; may use `… |
-| 2026-12-04 02:49:16 | [marathon-engine](https://crates.io/crates/marathon-engine) | 0.1.2 | 0 | The part of Marathon that runs: keeps the Mac awake, keeps time, answers the co… |
-| 2026-12-04 02:49:19 | [marathon-cli](https://crates.io/crates/marathon-cli) | 0.1.2 | 0 | Keep your Mac awake while AI agents and local models work. The `marathon` comma… |
-| 2026-12-04 02:51:17 | [laravel-klaviyo-rust](https://crates.io/crates/laravel-klaviyo-rust) | 0.1.0 | 0 | Klaviyo for Laravel Rust: profiles, events, lists and consent, with queued deli… |
-| 2026-12-04 02:59:10 | [lookup-exa-api](https://crates.io/crates/lookup-exa-api) | 0.0.0 | 0 | Typed client for the Exa API, generated from its OpenAPI description |
-| 2026-12-04 02:59:13 | [local-rcu-async](https://crates.io/crates/local-rcu-async) | 0.0.0 | 0 | Placeholder: async change notification (tokio::sync::watch style) on top of loc… |
-| 2026-12-04 02:59:14 | [lookup-firecrawl-api](https://crates.io/crates/lookup-firecrawl-api) | 0.0.0 | 0 | Typed client for the Firecrawl v2 Scrape API, generated from its OpenAPI descri… |
-| 2026-12-04 02:59:15 | [local-rcu-left-right](https://crates.io/crates/local-rcu-left-right) | 0.0.0 | 0 | Placeholder: left-right style double buffering on top of local-rcu |
-| 2026-12-04 02:59:19 | [lookup-perplexity-api](https://crates.io/crates/lookup-perplexity-api) | 0.0.0 | 0 | Typed client for the Perplexity Search, Context, and Agent APIs, generated from… |
-| 2026-12-04 02:59:25 | [lookup-core](https://crates.io/crates/lookup-core) | 0.0.0 | 0 | Pure Rust SDK for free-first web fetch, search, cited answers, disk caching, an… |
-| 2026-12-04 02:59:32 | [lookup-mcp](https://crates.io/crates/lookup-mcp) | 0.0.0 | 0 | Model Context Protocol (MCP) server over lookup-core |
-| 2026-12-04 03:07:54 | [safe-expr](https://crates.io/crates/safe-expr) | 0.1.0 | 0 | A safe, compiled expression language with exact decimal arithmetic and dates, g… |
-| 2026-12-04 03:09:24 | [lookup-cli](https://crates.io/crates/lookup-cli) | 0.0.0 | 0 | Search, fetch, scrape, and synthesize web content, free sources first |
-| 2026-12-04 03:16:24 | [tempcord-cron](https://crates.io/crates/tempcord-cron) | 0.1.0 | 0 | Five-field cron expressions for Tempcord Tasks, with no dependencies. |
-| 2026-12-04 03:16:25 | [tempcord-http-path](https://crates.io/crates/tempcord-http-path) | 0.1.0 | 0 | Route paths such as /guilds/{guild} for Tempcord HTTP, with no dependencies. |
-| 2026-12-04 03:16:25 | [tempcord-macros](https://crates.io/crates/tempcord-macros) | 0.1.0 | 0 | Attribute macros for Tempcord: #[command], #[button], #[select_menu], #[modal],… |
-| 2026-12-04 03:16:27 | [hostmem-scryer-media](https://crates.io/crates/hostmem-scryer-media) | 0.1.0 | 0 | Internal crate of the scryer-media archive crates (par2-rs, par3-rs): the memor… |
-| 2026-12-04 03:16:28 | [tempcord](https://crates.io/crates/tempcord) | 0.1.0 | 0 | Discord bots whose commands, components and events are declared with attributes… |
-| 2026-12-04 03:16:29 | [tempcord-http-macros](https://crates.io/crates/tempcord-http-macros) | 0.1.0 | 0 | The #[route] attribute for Tempcord HTTP. |
-| 2026-12-04 03:16:42 | [blake3-scryer-media](https://crates.io/crates/blake3-scryer-media) | 0.1.0 | 0 | Internal crate of the scryer-media archive crates (par2-rs, par3-rs): BLAKE3 ha… |
+| 2026-12-04 03:23:02 | [aft-edit](https://crates.io/crates/aft-edit) | 0.69.0 | 0 | File editing, formatting, and recovery for Agent Foundational Toolkit |
+| 2026-12-04 03:23:11 | [serv-cli](https://crates.io/crates/serv-cli) | 0.1.0 | 0 | A fast, single-binary static file server with a built-in file browser and viewe… |
+| 2026-12-04 03:24:45 | [aft-index](https://crates.io/crates/aft-index) | 0.69.0 | 0 | Search indexes and filesystem watchers for Agent Foundational Toolkit |
+| 2026-12-04 03:25:41 | [corridor-bridges](https://crates.io/crates/corridor-bridges) | 0.0.0 | 0 | Builds of corridor's bridge for Linux remotes, embedded in corridor's client so… |
+| 2026-12-04 03:26:04 | [humanymous-platform](https://crates.io/crates/humanymous-platform) | 0.1.0 | 0 | Isolated Humanymous platform bindings and explicit qualification helpers |
+| 2026-12-04 03:26:44 | [humanymous-core](https://crates.io/crates/humanymous-core) | 0.1.0 | 0 | Humanymous security contracts and pure automation-resistance engines |
+| 2026-12-04 03:26:57 | [aft-inspect](https://crates.io/crates/aft-inspect) | 0.69.0 | 0 | Source inspection and language server management for Agent Foundational Toolkit |
+| 2026-12-04 03:26:58 | [humanymous-collector](https://crates.io/crates/humanymous-collector) | 0.1.0 | 0 | Humanymous browser signal collector compiled to WebAssembly |
+| 2026-12-04 03:28:09 | [humanymous-runtime](https://crates.io/crates/humanymous-runtime) | 0.1.0 | 0 | Humanymous gateway, authority, audit and capture runtime |
+| 2026-12-04 03:28:11 | [aft-github](https://crates.io/crates/aft-github) | 0.69.0 | 0 | GitHub reads and governed GitHub shim for Agent Foundational Toolkit |
+| 2026-12-04 03:28:55 | [humanymous-adapter-go](https://crates.io/crates/humanymous-adapter-go) | 0.1.0 | 0 | Humanymous Gate deployment contracts for external Go HTTP origins |
+| 2026-12-04 03:30:18 | [aft-shell](https://crates.io/crates/aft-shell) | 0.69.0 | 0 | Shell execution and background tasks for Agent Foundational Toolkit |
+| 2026-12-04 03:31:28 | [humanymous-cli](https://crates.io/crates/humanymous-cli) | 0.1.0 | 0 | Humanymous command-line interface |
+| 2026-12-04 03:34:48 | [transaction-rules](https://crates.io/crates/transaction-rules) | 0.1.0 | 0 | Configurable transaction accounts (savings, loans, mortgages): daily forecasts,… |
+| 2026-12-04 03:40:22 | [aft-engine](https://crates.io/crates/aft-engine) | 0.69.0 | 0 | Analysis and execution engine for Agent Foundational Toolkit |
+| 2026-12-04 03:41:19 | [anabasis-everystate](https://crates.io/crates/anabasis-everystate) | 1.0.0 | 0 | The TLA+ model checker anabasis runs: everystate 0.4.6 by Matt Carey, vendored |
+| 2026-12-04 03:41:23 | [humanymous](https://crates.io/crates/humanymous) | 0.1.0 | 0 | Humanymous public Rust library facade |
+| 2026-12-04 03:42:30 | [tiktok-live-connector-rust](https://crates.io/crates/tiktok-live-connector-rust) | 0.2.0 | 0 | Rust TikTok LIVE event library inspired by TikTok-Live-Connector |
+| 2026-12-04 03:45:21 | [ochreml](https://crates.io/crates/ochreml) | 0.3.7 | 0 | Fast Rust Machine Learning & Deep Learning library for Python with CLI & MCP Se… |
+| 2026-12-04 03:52:48 | [aft-tools](https://crates.io/crates/aft-tools) | 0.69.0 | 0 | Tool handlers and the dispatch pipeline for Agent Foundational Toolkit |
+| 2026-12-04 03:55:07 | [aft-subc](https://crates.io/crates/aft-subc) | 0.69.0 | 0 | Subconscious daemon integration for Agent Foundational Toolkit |
+| 2026-12-04 03:59:02 | [infinite-db-reader](https://crates.io/crates/infinite-db-reader) | 0.1.0 | 0 | Mix-and-match readers over the InfiniteDB claim ledger. |
+| 2026-12-04 03:59:14 | [lux-compiler](https://crates.io/crates/lux-compiler) | 1.4.0 | 0 | Lenguaje de programación en español compilado a WebAssembly nativo con sandbox… |
+| 2026-12-04 04:02:16 | [moonproof-node-client](https://crates.io/crates/moonproof-node-client) | 0.2.1 | 0 | Rust client for the Midnight node's Substrate submission RPC |
+| 2026-12-04 04:02:17 | [moonproof-privacy-audit](https://crates.io/crates/moonproof-privacy-audit) | 0.2.1 | 0 | Pure-Rust inter-procedural static IR taint and privacy auditor (MP001-MP005) fo… |
+| 2026-12-04 04:02:18 | [moonproof-prover](https://crates.io/crates/moonproof-prover) | 0.2.1 | 0 | Core ZK proof engine for Moonproof, dispatching across the Midnight ZKIR v2 + v… |
+| 2026-12-04 04:02:18 | [moonproof-runtime](https://crates.io/crates/moonproof-runtime) | 0.2.1 | 0 | Wasm-friendly Compact contract runtime core — IR walker, IR-driven circuit exec… |
+| 2026-12-04 04:02:19 | [moonproof-zkir-compiler](https://crates.io/crates/moonproof-zkir-compiler) | 0.2.1 | 0 | Direct single-IR compiler from moonproof-runtime-ir to ZKIR v3.2 with Halo2 key… |
+| 2026-12-04 04:04:57 | [moonproof-backend](https://crates.io/crates/moonproof-backend) | 0.2.1 | 0 | ProverBackend trait with local and remote implementations for Moonproof |
+| 2026-12-04 04:09:23 | [cargo-proptastic](https://crates.io/crates/cargo-proptastic) | 0.0.1 | 0 | cargo proptastic: proptastic's command line as a cargo subcommand, in early dev… |
+| 2026-12-04 04:09:25 | [proptastic-cli](https://crates.io/crates/proptastic-cli) | 0.0.1 | 0 | proptastic's command line: run, fuzz, explain, example and corpus, in early dev… |
+| 2026-12-04 04:09:26 | [proptastic-files](https://crates.io/crates/proptastic-files) | 0.0.1 | 0 | The files a proptastic run leaves, read and written for proptastic's command li… |
+| 2026-12-04 04:09:28 | [proptastic-hosts](https://crates.io/crates/proptastic-hosts) | 0.0.1 | 0 | Running proptastic through a project's own build (Gradle, Maven), for proptasti… |
+| 2026-12-04 04:09:31 | [proptastic-macros](https://crates.io/crates/proptastic-macros) | 0.0.1 | 0 | proptastic's derive and attribute macros, in early development. |
+| 2026-12-04 04:10:41 | [fornthulani-plugin-validate](https://crates.io/crates/fornthulani-plugin-validate) | 0.1.1 | 0 | Laravel-style request validation for the fornthulani micro HTTP framework. |
+| 2026-12-04 04:10:55 | [fornthulani-plugin-orm](https://crates.io/crates/fornthulani-plugin-orm) | 0.4.1 | 0 | Eloquent-style models, relations with eager loading, query builder, migrations,… |
+| 2026-12-04 04:10:56 | [trialtrust-sdk](https://crates.io/crates/trialtrust-sdk) | 0.1.0 | 0 | Rust client for TrialTrust search, screening runs, and signed reports |
+| 2026-12-04 04:12:51 | [fornthulani-plugin-jobs](https://crates.io/crates/fornthulani-plugin-jobs) | 0.1.1 | 0 | Database-backed background jobs, queues, retries, batches and scheduling for th… |
+| 2026-12-04 04:13:34 | [ras-commander-fast-dss-hdf5-reader](https://crates.io/crates/ras-commander-fast-dss-hdf5-reader) | 0.12.1 | 0 | Pure-Rust, read-only HDF5 file decoder with no C dependencies. A fork of hdf5-r… |
+| 2026-12-04 04:13:54 | [ras-commander-fast-dss-netcdf-reader](https://crates.io/crates/ras-commander-fast-dss-netcdf-reader) | 0.12.1 | 0 | Pure-Rust NetCDF-3 classic and NetCDF-4 (HDF5-backed) file reader. A fork of ne… |
+| 2026-12-04 04:14:03 | [ras-commander-fast-dss-core](https://crates.io/crates/ras-commander-fast-dss-core) | 0.2.0 | 0 | Pure-Rust reader and writer for HEC-DSS version 6 and 7 files (RAS Commander fa… |
+| 2026-12-04 04:14:18 | [cashier-stripe-rs-macros](https://crates.io/crates/cashier-stripe-rs-macros) | 1.0.0 | 0 | The Billable derive macro of cashier-stripe-rs. |
+| 2026-12-04 04:14:28 | [ras-commander-fast-dss-vortex](https://crates.io/crates/ras-commander-fast-dss-vortex) | 0.2.0 | 0 | Pure-Rust gridded import for HEC-DSS: the Tier V replacement for HEC-Vortex |
+| 2026-12-04 04:14:48 | [cashier-stripe-rs-pdf](https://crates.io/crates/cashier-stripe-rs-pdf) | 1.0.0 | 0 | PDF invoices for cashier-stripe-rs, written in pure Rust. |
+| 2026-12-04 04:14:57 | [moonproof-codegen](https://crates.io/crates/moonproof-codegen) | 0.2.1 | 0 | In-process Rust emitter that turns a TypedContractIR (from moonproof-codegen-co… |
+| 2026-12-04 04:15:31 | [fornthulani-plugin-msgpack-body](https://crates.io/crates/fornthulani-plugin-msgpack-body) | 0.1.1 | 0 | MessagePack body parsing plugin for the fornthulani micro HTTP framework. |
+| 2026-12-04 04:16:36 | [proptastic](https://crates.io/crates/proptastic) | 0.0.1 | 0 | Property-based testing that says how sure a pass is: the Rust edition, in early… |
 
 ## Data source
 

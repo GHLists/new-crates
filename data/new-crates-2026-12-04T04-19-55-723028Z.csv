@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T03:23:02.297771Z,aft-edit,0.69.0,0,0,https://github.com/cortexkit/aft,"File editing, formatting, and recovery for Agent Foundational Toolkit"
+2026-12-04T03:23:11.85221Z,serv-cli,0.1.0,0,0,https://github.com/codemonkey800/serv,"A fast, single-binary static file server with a built-in file browser and viewers"
+2026-12-04T03:24:45.065471Z,aft-index,0.69.0,0,0,https://github.com/cortexkit/aft,Search indexes and filesystem watchers for Agent Foundational Toolkit
+2026-12-04T03:25:41.813472Z,corridor-bridges,0.0.0,0,0,https://github.com/solo-swe/corridor,"Builds of corridor's bridge for Linux remotes, embedded in corridor's client so it can install them"
+2026-12-04T03:26:04.216674Z,humanymous-platform,0.1.0,0,0,https://github.com/modootoday/humanymous,Isolated Humanymous platform bindings and explicit qualification helpers
+2026-12-04T03:26:44.633043Z,humanymous-core,0.1.0,0,0,https://github.com/modootoday/humanymous,Humanymous security contracts and pure automation-resistance engines
+2026-12-04T03:26:57.664841Z,aft-inspect,0.69.0,0,0,https://github.com/cortexkit/aft,Source inspection and language server management for Agent Foundational Toolkit
+2026-12-04T03:26:58.593551Z,humanymous-collector,0.1.0,0,0,https://github.com/modootoday/humanymous,Humanymous browser signal collector compiled to WebAssembly
+2026-12-04T03:28:09.730284Z,humanymous-runtime,0.1.0,0,0,https://github.com/modootoday/humanymous,"Humanymous gateway, authority, audit and capture runtime"
+2026-12-04T03:28:11.480709Z,aft-github,0.69.0,0,0,https://github.com/cortexkit/aft,GitHub reads and governed GitHub shim for Agent Foundational Toolkit
+2026-12-04T03:28:55.967791Z,humanymous-adapter-go,0.1.0,0,0,https://github.com/modootoday/humanymous,Humanymous Gate deployment contracts for external Go HTTP origins
+2026-12-04T03:30:18.382527Z,aft-shell,0.69.0,0,0,https://github.com/cortexkit/aft,Shell execution and background tasks for Agent Foundational Toolkit
+2026-12-04T03:31:28.486579Z,humanymous-cli,0.1.0,0,0,https://github.com/modootoday/humanymous,Humanymous command-line interface
+2026-12-04T03:34:48.867355Z,transaction-rules,0.1.0,0,0,https://github.com/FreeSideNomad/transaction-rules,"Configurable transaction accounts (savings, loans, mortgages): daily forecasts, rule-driven postings and payment solving, with product formulas in safe-expr"
+2026-12-04T03:40:22.323259Z,aft-engine,0.69.0,0,0,https://github.com/cortexkit/aft,Analysis and execution engine for Agent Foundational Toolkit
+2026-12-04T03:41:19.729788Z,anabasis-everystate,1.0.0,0,0,https://github.com/IsraelAraujo70/anabasis,"The TLA+ model checker anabasis runs: everystate 0.4.6 by Matt Carey, vendored"
+2026-12-04T03:41:23.861061Z,humanymous,0.1.0,0,0,https://github.com/modootoday/humanymous,Humanymous public Rust library facade
+2026-12-04T03:42:30.88718Z,tiktok-live-connector-rust,0.2.0,0,0,https://github.com/35ni/TikTokLiveConnectorRust,Rust TikTok LIVE event library inspired by TikTok-Live-Connector
+2026-12-04T03:45:21.319283Z,ochreml,0.3.7,0,0,https://github.com/arufadesuwa/ochreml,Fast Rust Machine Learning & Deep Learning library for Python with CLI & MCP Server (*^▽^*)
+2026-12-04T03:52:48.828677Z,aft-tools,0.69.0,0,0,https://github.com/cortexkit/aft,Tool handlers and the dispatch pipeline for Agent Foundational Toolkit
+2026-12-04T03:55:07.842627Z,aft-subc,0.69.0,0,0,https://github.com/cortexkit/aft,Subconscious daemon integration for Agent Foundational Toolkit
+2026-12-04T03:59:02.909611Z,infinite-db-reader,0.1.0,0,0,https://github.com/joneseysinno/infinitedb,Mix-and-match readers over the InfiniteDB claim ledger.
+2026-12-04T03:59:14.485859Z,lux-compiler,1.4.0,0,0,https://github.com/carc3lt1/lux-lang,Lenguaje de programación en español compilado a WebAssembly nativo con sandbox por capacidades
+2026-12-04T04:02:16.764065Z,moonproof-node-client,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Rust client for the Midnight node's Substrate submission RPC
+2026-12-04T04:02:17.403955Z,moonproof-privacy-audit,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Pure-Rust inter-procedural static IR taint and privacy auditor (MP001-MP005) for compiled Midnight Compact contracts — native and wasm32 compatible.
+2026-12-04T04:02:18.097468Z,moonproof-prover,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Core ZK proof engine for Moonproof, dispatching across the Midnight ZKIR v2 + v3 pipelines (mirrors midnight-ledger's proof-server)"
+2026-12-04T04:02:18.693278Z,moonproof-runtime,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Wasm-friendly Compact contract runtime core — IR walker, IR-driven circuit executor, contract state, runtime values"
+2026-12-04T04:02:19.640946Z,moonproof-zkir-compiler,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Direct single-IR compiler from moonproof-runtime-ir to ZKIR v3.2 with Halo2 keygen and contract-manifest.json emission
+2026-12-04T04:04:57.916108Z,moonproof-backend,0.2.1,0,0,https://github.com/salamaashoush/moonproof,ProverBackend trait with local and remote implementations for Moonproof
+2026-12-04T04:09:23.796919Z,cargo-proptastic,0.0.1,0,0,https://github.com/proptastic/proptastic-rs,"cargo proptastic: proptastic's command line as a cargo subcommand, in early development."
+2026-12-04T04:09:25.237993Z,proptastic-cli,0.0.1,0,0,https://github.com/proptastic/proptastic-rs,"proptastic's command line: run, fuzz, explain, example and corpus, in early development."
+2026-12-04T04:09:26.766286Z,proptastic-files,0.0.1,0,0,https://github.com/proptastic/proptastic-rs,"The files a proptastic run leaves, read and written for proptastic's command line, in early development."
+2026-12-04T04:09:28.875007Z,proptastic-hosts,0.0.1,0,0,https://github.com/proptastic/proptastic-rs,"Running proptastic through a project's own build (Gradle, Maven), for proptastic's command line, in early development."
+2026-12-04T04:09:31.196351Z,proptastic-macros,0.0.1,0,0,https://github.com/proptastic/proptastic-rs,"proptastic's derive and attribute macros, in early development."
+2026-12-04T04:10:41.79241Z,fornthulani-plugin-validate,0.1.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,Laravel-style request validation for the fornthulani micro HTTP framework.
+2026-12-04T04:10:55.457601Z,fornthulani-plugin-orm,0.4.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,"Eloquent-style models, relations with eager loading, query builder, migrations, SQLite, PostgreSQL and MySQL/MariaDB drivers for the fornthulani micro HTTP framework."
+2026-12-04T04:10:56.311489Z,trialtrust-sdk,0.1.0,0,0,https://github.com/Davidglx/TrialTrust,"Rust client for TrialTrust search, screening runs, and signed reports"
+2026-12-04T04:12:51.59279Z,fornthulani-plugin-jobs,0.1.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,"Database-backed background jobs, queues, retries, batches and scheduling for the fornthulani micro HTTP framework."
+2026-12-04T04:13:34.201392Z,ras-commander-fast-dss-hdf5-reader,0.12.1,0,0,https://github.com/gpt-cmdr/ras-commander-fast-dss,"Pure-Rust, read-only HDF5 file decoder with no C dependencies. A fork of hdf5-reader 0.12.1 (roteiro-gis/netcdf-rust) with CLB's resource-limit patches, used by ras-commander-fast-dss"
+2026-12-04T04:13:54.166438Z,ras-commander-fast-dss-netcdf-reader,0.12.1,0,0,https://github.com/gpt-cmdr/ras-commander-fast-dss,"Pure-Rust NetCDF-3 classic and NetCDF-4 (HDF5-backed) file reader. A fork of netcdf-reader 0.12.1 (roteiro-gis/netcdf-rust) with CLB's resource-limit patches, used by ras-commander-fast-dss"
+2026-12-04T04:14:03.181863Z,ras-commander-fast-dss-core,0.2.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-dss,Pure-Rust reader and writer for HEC-DSS version 6 and 7 files (RAS Commander fast-dss engine)
+2026-12-04T04:14:18.151022Z,cashier-stripe-rs-macros,1.0.0,0,0,https://github.com/rezaulhreza/cashier-stripe-rs,The Billable derive macro of cashier-stripe-rs.
+2026-12-04T04:14:28.042505Z,ras-commander-fast-dss-vortex,0.2.0,0,0,https://github.com/gpt-cmdr/ras-commander-fast-dss,Pure-Rust gridded import for HEC-DSS: the Tier V replacement for HEC-Vortex
+2026-12-04T04:14:48.815595Z,cashier-stripe-rs-pdf,1.0.0,0,0,https://github.com/rezaulhreza/cashier-stripe-rs,"PDF invoices for cashier-stripe-rs, written in pure Rust."
+2026-12-04T04:14:57.918717Z,moonproof-codegen,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"In-process Rust emitter that turns a TypedContractIR (from moonproof-codegen-core) into idiomatic per-contract typed bindings — deploy / join free fns, typed circuit methods, and a typed ledger reade…"
+2026-12-04T04:15:31.698181Z,fornthulani-plugin-msgpack-body,0.1.1,0,0,https://github.com/thomas666-beast/fornthulani-workspace,MessagePack body parsing plugin for the fornthulani micro HTTP framework.
+2026-12-04T04:16:36.569002Z,proptastic,0.0.1,0,0,https://github.com/proptastic/proptastic-rs,"Property-based testing that says how sure a pass is: the Rust edition, in early development."
