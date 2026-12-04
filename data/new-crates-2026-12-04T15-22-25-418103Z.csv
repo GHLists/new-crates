@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T14:19:39.655318Z,aluxweb-encoding-plain,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Base64, base64url, and percent-encoding written and read with their alphabets alone"
+2026-12-04T14:19:59.651079Z,bald-elf-byteorder,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T14:20:24.00081Z,tranquil-tools-crud-builder,0.1.1,0,0,https://github.com/ComfyCodersBV/laravel-crud-builder-rust,"CRUD scaffolding for Laravel Rust, built on the tranquil-tools form and table builders"
+2026-12-04T14:27:18.76044Z,okinawa-arc-state,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Observable shared state for multithreaded Rust applications
+2026-12-04T14:27:19.290175Z,okinawa-graph,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Dependency tracking and invalidation for reactive recomposition
+2026-12-04T14:27:19.67796Z,okinawa-lifecycle,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Lifecycle observers and occurrence tracking for Okinawa
+2026-12-04T14:27:20.175439Z,okinawa-provider,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Persistent typed dependency maps for Okinawa compositions
+2026-12-04T14:27:20.557208Z,okinawa-rc-state,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Reference-counted observable state for single-threaded Rust
+2026-12-04T14:29:54.615131Z,aluxweb-httpcall,0.1.0,0,0,https://github.com/alux-network/alux-rust,"An HTTP call as a value: what it asks, where each argument goes, and what it answers with"
+2026-12-04T14:29:58.524035Z,bald-elf-hash,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T14:31:11.204211Z,okinawa-scope,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Retained computation scopes for reactive recomposition
+2026-12-04T14:37:10.142964Z,starkom-bn254,1.0.0,0,0,https://github.com/libernet-xyz/bn254.git,Scalar field of the BN254 elliptic curve.
+2026-12-04T14:39:02.436079Z,taudem-fast-terrio,0.10.1,0,0,https://github.com/CLB-Engineering-Corporation/terrio,"Pure-Rust geospatial raster, vector and point cloud data I/O (fork of opengeos/terrio at a2bc9985 for taudem-fast)"
+2026-12-04T14:39:58.889552Z,bald-elf-loongarch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T14:40:12.683863Z,aluxweb-httpcall-rust,0.1.0,0,0,https://github.com/alux-network/alux-rust,Interprets an alux-http program as the Rust client that calls it
+2026-12-04T14:41:16.174337Z,okinawa-slots,0.1.0,0,0,https://github.com/rclongloaf/okinawa,"Positional, keyed, and branch-local memoization for Rust"
+2026-12-04T14:43:51.945963Z,rs-geojson,0.1.0,0,0,https://github.com/codixor/rs-geojson,Validated GeoJSON geometry and feature readers with lossless JSON output and optional LZ4 frames
+2026-12-04T14:45:12.092119Z,socha-cli,0.0.0,0,0,https://github.com/software-challenge/player_rust,Build-CLI für Rust-Spieler der Software Challenge Germany
+2026-12-04T14:45:53.371424Z,ferris-idea-sdk,0.0.1,0,0,https://github.com/DamienDrash/ferris-idea,"Early preview: call Ferris IDEA's capabilities from Rust over stdio, with stable error codes (the API will change)"
+2026-12-04T14:46:45.12696Z,laravel-litebucket,0.2.0,0,0,https://github.com/cole-robertson/litebucket,"Drop-in LiteBucket integration for laravel-rust: 1-line .with_litebucket(), durable SQLite on S3/R2/Laravel Cloud Object Storage, 1-line laravel-tenanted pairing, write-forwarding middleware, and Art…"
+2026-12-04T14:50:16.198362Z,bald-elf-ppc64-abi,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T14:50:29.067507Z,aluxweb-httpcall-serde,0.1.0,0,0,https://github.com/alux-network/alux-rust,"An HTTP call as a value built with serde: its path, headers, cookies, query, and JSON body, and its answer read as JSON"
+2026-12-04T14:51:23.208358Z,okinawa-arc-state-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Thread-local observation channels for shared Okinawa state
+2026-12-04T14:52:22.592871Z,kian-abi,0.6.0,0,0,https://github.com/flyer103/kian-runtime,"Stable extension contract: re-exported seam traits, event/wire types and hook ports"
+2026-12-04T14:52:27.493482Z,pactole-app,0.5.0,0,0,https://github.com/etienne-monier/pactole,Transport-independent application use cases for Pactole.
+2026-12-04T14:52:31.292843Z,pactole-web,0.5.0,0,0,https://github.com/etienne-monier/pactole,Local read-only web server for Pactole reports.
+2026-12-04T14:52:32.904441Z,scarf,0.1.0,0,0,https://github.com/ekesti/scarf,Strongly typed Rust-to-Go FFI bindings without cgo
+2026-12-04T14:52:35.989345Z,scarf-macros,0.1.0,0,0,https://github.com/ekesti/scarf,Procedural macro implementation for scarf
+2026-12-04T14:52:39.64371Z,scarf-schema,0.1.0,0,0,https://github.com/ekesti/scarf,Internal schema parser and canonical hasher for scarf
+2026-12-04T14:54:23.49417Z,flatpack,0.1.0,0,0,https://github.com/martin-cowie/flatpack,An in-memory FTP server that publishes uploaded files to Kafka via a custom SITE SEND command
+2026-12-04T14:55:42.717684Z,lamco-dmabuf-read,0.4.2,0,0,https://github.com/lamco-admin/lamco-dsi-tools,Maps a DMA-BUF read-only and copies rows of it out. The one crate of lamco-dsi-tools that may use unsafe code.
+2026-12-04T14:56:27.337378Z,lamco-dsi-tools,0.4.2,0,0,https://github.com/lamco-admin/lamco-dsi-tools,"A toolkit that measures and diagnoses how programs see and control a Linux desktop: dsisee watches, dsido drives, dsitell analyzes."
+2026-12-04T14:57:48.156453Z,weirdnet-streaming,0.1.0,0,0,https://github.com/WeirdBrains/weirdnet-streaming,"Streaming for Weirdnet: live and recorded audio streams over weirdnet-net with per-listener queues, clocks and remote routing, a follow-transport protocol (start, stop, locate, tempo, beacon), and lo…"
+2026-12-04T14:58:22.257641Z,kian-bin,0.6.0,0,0,https://github.com/flyer103/kian-runtime,The kian binary: the kernel composition root (serve + operator CLI) over the assembly library
+2026-12-04T14:59:59.58669Z,bald-elf-property-read,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T15:00:43.605517Z,aluxweb-origin,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Web origins: a scheme, a host, and a port, as RFC 6454 states them"
+2026-12-04T15:02:19.581495Z,okinawa-lifecycle-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Thread-local lifecycle tracking for Okinawa
+2026-12-04T15:03:25.256784Z,canolean,0.0.0,0,0,https://github.com/achamayou/canolean,A bounded canonical Lean 4 source formatter using Lean's real parser
+2026-12-04T15:03:32.15111Z,tket-migrate,0.1.0,0,0,https://github.com/quantinuum/tket2,Migrate HUGR extension operations and types between versions
+2026-12-04T15:06:21.428624Z,stimulus-laravel,0.1.0,0,0,https://github.com/hotwired-laravel/stimulus-laravel-rust,Stimulus for Laravel Rust: install Stimulus with Vite and make controllers
+2026-12-04T15:09:58.487474Z,bald-elf-relr,1.0.0,0,0,https://github.com/kevinheavey/bald,ELF RELR bitmap encoding.
+2026-12-04T15:10:28.352341Z,linux-file-access,0.1.2,0,0,,"a console app which can see linux files and folder access to hard drive, and file modification, creation, and deletion"
+2026-12-04T15:11:00.017847Z,aluxweb-origin-memory,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Web origins as values in memory, their schemes by name: an interpreter of aluxweb-origin"
+2026-12-04T15:11:12.26797Z,qrco_core,0.1.0,0,0,https://github.com/bipboy/qrco.git,"QR Code Model 2 encoder with text, binary, and segment APIs"
+2026-12-04T15:12:42.601889Z,gitignore-sync,0.7.0,0,0,https://github.com/kirchDev/gitignore-sync,"Keep a repo's .gitignore maintained: curated blocks in a managed region, re-rendered on demand"
+2026-12-04T15:13:00.920887Z,qrco_render,0.1.0,0,0,https://github.com/bipboy/qrco.git,Styled QR code rendering to SVG and raster images
+2026-12-04T15:13:15.70013Z,okinawa-node,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Reactive output nodes and ordered child traversal
+2026-12-04T15:14:12.820153Z,qrco_reader,0.1.0,0,0,https://github.com/bipboy/qrco.git,QR code decoder for module matrices with optional image detection
+2026-12-04T15:14:55.63092Z,qrco_validator,0.1.0,0,0,https://github.com/bipboy/qrco.git,Validate QR code readability from luma or RGBA pixels and return scanability diagnostics
+2026-12-04T15:15:36.205959Z,qrco,0.1.0,0,0,https://github.com/bipboy/qrco.git,QR code generation and styled rendering in Rust
+2026-12-04T15:19:59.040385Z,bald-elf-replace-settle,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T15:21:15.938678Z,aluxweb-proxy,0.1.0,0,0,https://github.com/alux-network/alux-rust,"A gate in front of a service: answers, forwards, or rejects each request, checked by aluxweb-auth"
