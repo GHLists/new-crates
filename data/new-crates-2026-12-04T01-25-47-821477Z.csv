@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T00:25:07.451755Z,laravel-meta-capi-rust,0.1.0,0,0,https://github.com/f4llenz/laravel-meta-capi-rust,"Meta Conversions API for Laravel Rust: server events, hashing, fbp/fbc capture and queued delivery."
+2026-12-04T00:25:38.912879Z,cddlc-backend-php,1.4.0,0,0,https://github.com/dgtlrift/cddlc,PHP 8.1+ code-generation backend for cddlc (self-contained CBOR/JSON codec)
+2026-12-04T00:26:26.561156Z,laravel-google2fa,0.1.0,0,0,https://github.com/ozkanozcan/laravel-google2fa-rust,"OzSuite: Google Authenticator compatible two-factor authentication (TOTP/HOTP, QR codes, OTP middleware) for Laravel Rust"
+2026-12-04T00:28:27.131005Z,laravel-browser-detect,0.1.0,0,0,https://github.com/ozkanozcan/laravel-browser-detect-rust,"OzSuite: Browser, platform, engine and device detection from the User-Agent for Laravel Rust, with MiniJinja view functions"
+2026-12-04T00:28:41.045647Z,laravel-model-filter,0.1.0,0,0,https://github.com/ozkanozcan/laravel-model-filter-rust,"OzSuite: Eloquent-style model filters for Laravel Rust: map query input to filter methods, relation filters, pagination that keeps the filters, and a model:filter generator"
+2026-12-04T00:29:11.443448Z,beacon-attraction,0.1.0,0,0,https://github.com/Casuso/beacon-attraction-geometric-graphs,"Beacon attraction in geometric graphs: attracted sets, kernels and covers, with exact integer predicates."
+2026-12-04T00:29:52.291919Z,laravel-initials-avatar,0.1.0,0,0,https://github.com/ozkanozcan/laravel-initials-avatar-rust,"OzSuite: initials avatars for Laravel Rust: PNG, SVG and Gravatar output from names and emails, themes, config section, view functions and responses"
+2026-12-04T00:30:42.737075Z,laravel-revisionable,0.1.0,0,0,https://github.com/ozkanozcan/laravel-revisionable-rust,"OzSuite: model revision history for Laravel Rust: who changed which field from what to what, with keep and dont-keep lists, history limits, formatters and events"
+2026-12-04T00:33:38.664937Z,blr_sys,0.1.0,0,0,https://github.com/AndrejOrsula/blr,"Generated raw PyO3 bindings for Blender's Python API (bpy), emitted from the pinned RNA schema via pyo3_bindgen"
+2026-12-04T00:34:55.662891Z,craton-core,0.1.0,0,0,,"Portable algebra, exact arithmetic, and deterministic replay primitives"
+2026-12-04T00:35:13.741479Z,craton-code,0.1.0,0,0,,Information theory and succinct representations.
+2026-12-04T00:35:16.440228Z,craton-index,0.1.0,0,0,,Ordered data structures and retrieval.
+2026-12-04T00:35:19.492253Z,craton-flow,0.1.0,0,0,,Incremental computation and algebraic dataflow.
+2026-12-04T00:35:23.029401Z,craton-logic,0.1.0,0,0,,"Symbolic computation, automata, and formal reasoning."
+2026-12-04T00:35:43.320699Z,cddlc-backend-python,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Python code-generation backend for cddlc (cbor2 runtime)
+2026-12-04T00:39:40.790521Z,hyperlark-types,0.1.0-beta.4,0,0,,"The plain data types of the Hyperlark parser, re-exported by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-04T00:39:43.990914Z,hyperlark-prebuilt-x86_64-linux-gnu,0.1.0-beta.4,0,0,,"The prebuilt Hyperlark parser for x86_64-linux-gnu, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-04T00:39:47.108908Z,hyperlark-prebuilt-aarch64-linux-gnu,0.1.0-beta.4,0,0,,"The prebuilt Hyperlark parser for aarch64-linux-gnu, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-04T00:39:51.084395Z,hyperlark,0.1.0-beta.4,0,0,,"Hyperlark, a Rust reimplementation of the Lark parsing toolkit, with a prebuilt parser."
+2026-12-04T00:39:56.841464Z,laravel-query-cache,0.1.0,0,0,https://github.com/ozkanozcan/laravel-query-cache-rust,"OzSuite: cache query results for Laravel Rust with cache_for, tags, prefixes, store choice and automatic flushing on model events"
+2026-12-04T00:44:19.314174Z,cutver-core,0.1.0,0,0,https://github.com/cutver/cutver,"The Cutver release engine: plan, bump, changelog, publish, without the CLI"
+2026-12-04T00:45:55.860813Z,cddlc-backend-interop,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Cross-language interoperability test generation for cddlc
+2026-12-04T00:50:31.641326Z,laravel-mobile-config,0.1.0,0,0,https://ampcode.com/@meir/laravel-rust-mobile,"The mobile.toml schema, validation, and native config generators for laravel-rust-mobile."
+2026-12-04T00:50:33.510826Z,laravel-mobile-cli,0.1.0,0,0,https://ampcode.com/@meir/laravel-rust-mobile,"The laravel-mobile CLI: init, doctor, dev, and sync for Laravel Rust mobile apps."
+2026-12-04T00:53:41.652494Z,laravel-column-sortable,0.1.0,0,0,https://github.com/ozkanozcan/laravel-column-sortable-rust,"OzSuite: Column sorting for Laravel Rust: allowlisted sortable columns, relation sorting, default sort and sortable table header links"
+2026-12-04T00:56:00.320394Z,cddlc-backend-nodejs,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Node.js / TypeScript code-generation backend for cddlc (cborg runtime)
+2026-12-04T00:56:06.404307Z,vlk-base,0.3.0,0,0,https://github.com/yutljp/vlk,"Addresses, targets, errors and other shared basics of the vlk decompiler"
+2026-12-04T00:56:09.125838Z,vlk-arch,0.3.0,0,0,https://github.com/yutljp/vlk,Register numbering and per-architecture properties of the vlk decompiler
+2026-12-04T00:56:10.002843Z,vlk-types,0.3.0,0,0,https://github.com/yutljp/vlk,C types and calling conventions of the vlk decompiler
+2026-12-04T00:56:11.959076Z,vlk-ir,0.3.0,0,0,https://github.com/yutljp/vlk,Intermediate representation of the vlk decompiler
+2026-12-04T00:56:14.777263Z,vlk-loader,0.3.0,0,0,https://github.com/yutljp/vlk,Executable and object file loading of the vlk decompiler
+2026-12-04T00:56:38.980843Z,laravel-geocoder,0.1.0,0,0,https://github.com/ozkanozcan/laravel-geocoder-rust,"OzSuite: Geocoding and reverse geocoding for Laravel Rust with chained providers (Google Maps, Nominatim, Mapbox, OpenCage, HERE, Bing Maps, GeoPlugin), caching and GeoJSON, WKT, WKB, GPX and KML dum…"
+2026-12-04T01:06:05.269724Z,cddlc-backend-rust,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Rust code-generation backend for cddlc (minicbor runtime)
+2026-12-04T01:06:50.773213Z,vlk-program,0.3.0,0,0,https://github.com/yutljp/vlk,Whole-program facts of the vlk decompiler
+2026-12-04T01:10:20.240543Z,revo-db,0.1.0,0,0,https://github.com/tuphy/revo,Database support for the Revo web framework.
+2026-12-04T01:10:32.923432Z,laravel-openai,0.1.0,0,0,https://github.com/ozkanozcan/laravel-openai-rust,"OzSuite: OpenAI API client for Laravel Rust (responses, chat, embeddings, images, audio, files, assistants and more) with streaming and a test fake"
+2026-12-04T01:16:14.114874Z,cddlc-backend-schema,1.4.0,0,0,https://github.com/dgtlrift/cddlc,Zod and JSON Schema output for cddlc (the JSON side of a schema)
+2026-12-04T01:17:00.586439Z,vlk-prototypes,0.3.0,0,0,https://github.com/yutljp/vlk,Library and system call prototypes of the vlk decompiler
+2026-12-04T01:22:04.291757Z,moonproof-harness,0.2.0,0,0,https://github.com/salamaashoush/moonproof,Programmatic local-dev harness for Midnight — spins up node + indexer + proof-server containers via bollard. Usable as a library by Rust dApp tests; the moonproof CLI is just one consumer.
+2026-12-04T01:22:04.844253Z,moonproof-keystore,0.2.0,0,0,https://github.com/salamaashoush/moonproof,"Keystore for moonproof — Secret<T>, Argon2id-derived AES-256-GCM envelopes with AAD binding, BIP39 seed handling, atomic on-disk format, and the SigningProvider trait the FFI bridges depend on."
+2026-12-04T01:22:05.435659Z,moonproof-ledger,0.2.0,0,0,https://github.com/salamaashoush/moonproof,Ledger facade — selects the Midnight ledger generation moonproof builds against
+2026-12-04T01:22:05.730723Z,moonproof-macros,0.2.0,0,0,https://github.com/salamaashoush/moonproof,Attribute macros shared by moonproof's libraries.
+2026-12-04T01:22:06.059863Z,moonproof-runtime-ir,0.2.0,0,0,https://github.com/salamaashoush/moonproof,"Rust consumer for compactc's contract.mpir — language-agnostic Compact contract IR. Loads, validates, and (eventually) interprets the IR to drive moonproof's contract runtime."
+2026-12-04T01:24:19.138551Z,gymnasium_core,0.1.0,0,0,https://github.com/AndrejOrsula/gymnasium_rs,"Core environment, space, vector, dataset, and backend APIs for gymnasium_rs"
+2026-12-04T01:24:30.234697Z,laravel-mollie,0.1.0,0,0,https://github.com/ozkanozcan/laravel-mollie-rust,"OzSuite: Mollie API client for Laravel Rust (payments, refunds, customers, mandates, subscriptions, orders, settlements, webhooks with signature checks, Mollie Connect OAuth), counterpart of mollie/l…"
+2026-12-04T01:24:40.516099Z,gymnasium_envs,0.1.0,0,0,https://github.com/AndrejOrsula/gymnasium_rs,Native Rust environments for gymnasium_rs
