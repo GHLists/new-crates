@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T10:21:31.649073Z,storkv-client,0.1.0,0,0,https://github.com/HardBoss07/storkv,Async and sync Rust clients for StorKV
+2026-12-04T10:21:39.679383Z,syncat-cli,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Save locally. Sync remotely.
+2026-12-04T10:22:14.168436Z,storkv-server,0.1.0,0,0,https://github.com/HardBoss07/storkv,StorKV network daemon and multi-protocol transports
+2026-12-04T10:22:40.726387Z,starling-flock,0.5.0,0,0,https://github.com/monk-eee/starling,MCP workload runner and live performance dashboard
+2026-12-04T10:22:49.879948Z,storkv-sdk,0.1.0,0,0,https://github.com/HardBoss07/storkv,Unified embedded and remote SDK for StorKV
+2026-12-04T10:23:18.026046Z,storkv-cli,0.1.0,0,0,https://github.com/HardBoss07/storkv,Operator CLI for the StorKV storage engine
+2026-12-04T10:23:53.89736Z,storkv-tui,0.1.0,0,0,https://github.com/HardBoss07/storkv,Terminal dashboard for StorKV servers
+2026-12-04T10:25:36.138767Z,storkv-ffi,0.1.0,0,0,https://github.com/HardBoss07/storkv,C ABI bindings for the StorKV storage engine
+2026-12-04T10:25:43.964203Z,xitekit,0.0.0,0,0,https://github.com/xitedev/xitekit-rs,Reserved name. Under development.
+2026-12-04T10:27:46.041263Z,effekt,0.1.0,0,0,https://github.com/lbirkert/notwig,Effekt - A library for hosting audio plugins
+2026-12-04T10:27:49.933062Z,ifcr-step,0.1.0,0,0,https://github.com/ml-rust/ifcr,Two-pass parallel ISO 10303-21 STEP Part 21 lexer and offset indexer
+2026-12-04T10:27:52.304509Z,ifcr-schema,0.1.0,0,0,https://github.com/ml-rust/ifcr,Typed IFC4 and IFC4.3 ADD2 schema codecs and georeferencing
+2026-12-04T10:27:55.381287Z,ifcr-geom,0.1.0,0,0,https://github.com/ml-rust/ifcr,Fast IFC extrusion/mesh tessellation and lazy B-Rep cache
+2026-12-04T10:27:56.064293Z,ifcr-ids,0.1.0,0,0,https://github.com/ml-rust/ifcr,buildingSMART Information Delivery Specification (IDS) validator
+2026-12-04T10:27:58.158888Z,ifcr,0.1.0,0,0,https://github.com/ml-rust/ifcr,"Pure-Rust streaming ISO 10303-21 STEP, IFC4/IFC4.3, and IDS library"
+2026-12-04T10:29:58.111665Z,bald-arm-a8,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T10:33:42.594653Z,laravel-api-docs,0.1.1,0,0,https://github.com/codewithamirshakya/api-documentation,"OpenAPI documentation for Laravel for Rust applications, read from their routes and source: no annotations."
+2026-12-04T10:35:44.71247Z,storkv,0.1.0,0,0,https://github.com/HardBoss07/storkv,"Embeddable, network-capable LSM key-value storage engine"
+2026-12-04T10:38:54.184184Z,cadr-predicates,0.1.0,0,0,https://github.com/ml-rust/cadr,Adaptive exact geometric predicates and rational fallback arithmetic
+2026-12-04T10:39:58.098692Z,bald-balanced-order-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T10:40:16.707059Z,system-design-quiz,0.1.0,0,0,https://github.com/bsamarji/system-design-quiz,A system design quiz CLI app
+2026-12-04T10:44:42.411996Z,hermaily,0.1.0,0,0,https://github.com/davefx/hermaily-rs,"Official Rust client for Hermaily, the EU-hosted transactional email service: send email, query messages and verify webhooks."
+2026-12-04T10:48:32.355367Z,dr-strange-image,2.35.0,0,0,https://github.com/wangyingsm/dr-strange,"How dr-strange reads a container image reference: registry, repository, tag, digest, and the git revision a tag names"
+2026-12-04T10:48:48.756948Z,maleo-buildpacks,0.2.0,0,0,https://github.com/kangpcode/maleocloud,Polyglot framework detection and build planning for MaleoCloud
+2026-12-04T10:49:06.717646Z,maleo,0.2.0,0,0,https://github.com/kangpcode/maleocloud,"MaleoCloud developer CLI: init, deploy, logs, env and rollback"
+2026-12-04T10:49:58.736605Z,bald-balanced-partition,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T10:51:56.783121Z,cadr-brep,0.1.0,0,0,https://github.com/ml-rust/cadr,"Non-manifold Radial-Edge B-Rep topology, Booleans, and evolution history"
+2026-12-04T10:52:55.206786Z,necom,0.5.0,0,0,https://github.com/wang-q/necom,"Core algorithms for clustering, distance-matrix processing, and phylogenetic-tree manipulation"
+2026-12-04T10:52:57.874059Z,necom-cli,0.5.0,0,0,https://github.com/wang-q/necom,"Command-line toolkit for clustering, distance-matrix processing, and phylogenetic-tree manipulation"
+2026-12-04T10:53:10.86944Z,statime-ntp,0.1.0,0,0,https://github.com/trifectatechfoundation/statime,Statime packet parsing and algorithms
+2026-12-04T10:55:38.027981Z,huawei-cloud-api-definitions-AICS,0.1.20261204,0,0,https://github.com/mingyang91/huawei-cloud-api-definitions,"Huawei Cloud API definitions, generated from OpenAPI spec"
+2026-12-04T10:56:32.385084Z,factorgraph-math,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"Rotations, poses and points as Lie groups for factorgraph, a factor-graph library modeled on GTSAM."
+2026-12-04T10:56:55.396922Z,factorgraph-inference,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"Keys and symbols for factorgraph, a factor-graph library modeled on GTSAM."
+2026-12-04T10:57:20.228002Z,factorgraph-linear,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"Linear factor graphs and the incremental Bayes tree behind factorgraph, a factor-graph library modeled on GTSAM."
+2026-12-04T10:58:24.822386Z,factorgraph-nonlinear,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"Factors, noise models, nonlinear optimizers and iSAM2 for factorgraph, a factor-graph library modeled on GTSAM."
+2026-12-04T10:58:51.061144Z,factorgraph-navigation,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"IMU preintegration, IMU and GPS factors for factorgraph, a factor-graph library modeled on GTSAM."
+2026-12-04T10:59:58.660691Z,bald-binary-read,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T11:01:28.364032Z,yk-nudge,0.2.0,0,0,https://github.com/choo121600/yk-nudge,"Flash the screen when an SSH FIDO security key (YubiKey) is waiting for a touch, and show which command asked"
+2026-12-04T11:02:03.773774Z,umbr-repomap,0.1.0,0,0,https://github.com/tung1883/umbr,"Maps a git repository: modules, types, architecture pages, process diagrams and rules linked to code"
+2026-12-04T11:04:14.43931Z,zuvra,0.0.1,0,0,,"Open-source realtime server: durable pub/sub channels, presence, history and resumable streams. Early development."
+2026-12-04T11:04:20.780415Z,cadr-nurbs,0.1.0,0,0,https://github.com/ml-rust/cadr,"Rational B-spline curves and surfaces (Cox-de Boor, refinement, intersections)"
+2026-12-04T11:05:40.073295Z,laravel-keyring,0.1.0,0,0,https://github.com/keyringauth/keyring,"Keyring for Laravel for Rust: passwords, passkeys and second factors, tracked sessions and step-up"
+2026-12-04T11:07:43.477152Z,scry,0.2.0-pre.1,0,0,https://github.com/BlancoBAM/Scry,"Scry — Unified, secure, persistent web terminal sharing for Linux"
+2026-12-04T11:09:44.253329Z,runi-rate,0.1.0,0,0,,"Per-interval rates from cumulative counters (wraps and resets), windowed min/max, peak and polling-interval summaries."
+2026-12-04T11:09:46.491647Z,runi-context,0.1.0,0,0,,"Cancellation and deadlines for blocking waits, the std-only analogue of Go's context.Context."
+2026-12-04T11:09:49.194285Z,runi-chain,0.1.0,0,0,,"Tamper-evident hash chains: seal records, verify where and how a chain broke."
+2026-12-04T11:09:51.275482Z,runi-stats,0.1.0,0,0,,"Describe, split, scale and test a column: the first ten minutes of a data problem."
+2026-12-04T11:09:53.917731Z,runi-toon,0.1.0,0,0,,"TOON, the token-frugal table format models write: reader, writer, typed encode/decode"
+2026-12-04T11:09:59.253239Z,bald-binary-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T11:10:37.245646Z,factorgraph-slam,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"Pose-graph, landmark and camera factors and a g2o reader for factorgraph, a factor-graph library modeled on GTSAM."
+2026-12-04T11:12:33.144896Z,allot-updater,0.7.0,0,0,https://github.com/meh7an/allot,"Internal to Allot, no stable API: finds, downloads and checks Allot releases"
+2026-12-04T11:12:44.196595Z,factorgraph,0.1.0,0,0,https://codeberg.org/stelzo/factorgraph,"A factor-graph library for robotics and SLAM, modeled on GTSAM."
+2026-12-04T11:14:57.632926Z,runi-drift,0.1.0,0,0,,"Streaming regime-change detection: Welford, EWMA, EWMA chart, CUSUM, Page-Hinkley and decayed counter rates."
+2026-12-04T11:15:17.001357Z,lib_tsaialign,9.0.0,0,0,https://github.com/sebschmi/template-switch-aligner,Experimental sequence alignment with template switches
+2026-12-04T11:17:16.264548Z,cadr-constraints,0.1.0,0,0,https://github.com/ml-rust/cadr,2D and 3D parametric geometric constraint solver

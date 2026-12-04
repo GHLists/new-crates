@@ -8,71 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:20 UTC
+## Latest list — 2026-12-04 11:19 UTC
 
-New crates published between 2026-12-04 09:19 UTC and 2026-12-04 10:20 UTC.
+New crates published between 2026-12-04 10:20 UTC and 2026-12-04 11:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T10-20-04-870232Z.csv)
+[Full CSV](data/new-crates-2026-12-04T11-19-29-760523Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 09:21:56 | [uuid-guru](https://crates.io/crates/uuid-guru) | 0.1.0 | 0 | UUID parsing, formatting and generation for Rust - canonical and braced/urn for… |
-| 2026-12-04 09:22:34 | [omskill](https://crates.io/crates/omskill) | 0.1.1 | 0 | omskill |
-| 2026-12-04 09:24:36 | [cargo-for-each](https://crates.io/crates/cargo-for-each) | 0.1.4 | 0 | Perform commands for each Rust workspace or each Rust crate mentioned in a user… |
-| 2026-12-04 09:24:57 | [laravel-rust-devtools](https://crates.io/crates/laravel-rust-devtools) | 0.1.0 | 0 | Developer tools for Laravel for Rust applications: an app inspector and request… |
-| 2026-12-04 09:27:38 | [effekt-core](https://crates.io/crates/effekt-core) | 0.1.0 | 0 | Core traits and types for Effekt, a library for hosting audio plugins |
-| 2026-12-04 09:27:49 | [effekt-ara-bridge-host](https://crates.io/crates/effekt-ara-bridge-host) | 0.0.0 | 0 | ARA 2.3 host-authoring runtime fork used by Effekt |
-| 2026-12-04 09:27:59 | [effekt-ara](https://crates.io/crates/effekt-ara) | 0.1.1 | 0 | ARA (Audio Random Access) hosting for Effekt |
-| 2026-12-04 09:28:04 | [effekt-clap](https://crates.io/crates/effekt-clap) | 0.1.0 | 0 | CLAP plugin hosting for Effekt |
-| 2026-12-04 09:28:09 | [effekt-vst3](https://crates.io/crates/effekt-vst3) | 0.1.0 | 0 | VST3 plugin hosting for Effekt |
-| 2026-12-04 09:29:44 | [azuniverse-seed](https://crates.io/crates/azuniverse-seed) | 0.1.0 | 0 | Bounded TOML seed loading, contained fixture payloads and idempotent apply repo… |
-| 2026-12-04 09:30:07 | [azuniverse-store](https://crates.io/crates/azuniverse-store) | 0.1.0 | 0 | Guarded SQLite storage with versioned migrations, a writer thread and a WAL rea… |
-| 2026-12-04 09:30:11 | [azuniverse-testkit](https://crates.io/crates/azuniverse-testkit) | 0.1.0 | 0 | Sanitized cassette recording and scoped conformance evidence |
-| 2026-12-04 09:30:26 | [azuniverse-tls](https://crates.io/crates/azuniverse-tls) | 0.1.0 | 0 | Local certificate authority and rustls server identity loading |
-| 2026-12-04 09:31:36 | [cheese-cronet-sys](https://crates.io/crates/cheese-cronet-sys) | 0.1.1 | 0 | Rust FFI bindings and native linking for SagerNet's Cronet |
-| 2026-12-04 09:31:38 | [cheese-cronet](https://crates.io/crates/cheese-cronet) | 0.1.1 | 0 | Rust bindings for the Cronet engine and asynchronous streams |
-| 2026-12-04 09:31:40 | [cheese-naive](https://crates.io/crates/cheese-naive) | 0.1.1 | 0 | NaiveProxy clients and servers for authenticated HTTP/2 and HTTP/3 CONNECT |
-| 2026-12-04 09:32:59 | [laravel-iyzico](https://crates.io/crates/laravel-iyzico) | 0.1.0 | 0 | iyzico payments for Laravel Rust: signed API client, 3D Secure, checkout form,… |
-| 2026-12-04 09:34:17 | [egui-web-accesskit](https://crates.io/crates/egui-web-accesskit) | 0.37.5 | 0 | Drop-in egui Plugin that mirrors AccessKit trees to the browser DOM on wasm32 |
-| 2026-12-04 09:34:42 | [perch-mcp](https://crates.io/crates/perch-mcp) | 2.0.1 | 0 | Token-lean MCP server for desktop control: five compact tools to see and use th… |
-| 2026-12-04 09:35:42 | [apcore-surfaces](https://crates.io/crates/apcore-surfaces) | 0.1.0 | 0 | Toolkit, MCP, A2A, and CLI integrations for APCore |
-| 2026-12-04 09:36:23 | [bald-aarch64-encoding](https://crates.io/crates/bald-aarch64-encoding) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:36:30 | [bald-aarch64-errata-types](https://crates.io/crates/bald-aarch64-errata-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:36:37 | [bald-aarch64-pauth](https://crates.io/crates/bald-aarch64-pauth) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:36:44 | [bald-address-domains](https://crates.io/crates/bald-address-domains) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:36:51 | [bald-arena-counter](https://crates.io/crates/bald-arena-counter) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:37:36 | [ms-guru](https://crates.io/crates/ms-guru) | 0.1.0 | 0 | ms-style duration parsing and formatting for Rust - strings like 2d, 1.5h, -3m… |
-| 2026-12-04 09:37:46 | [effekt-vst2](https://crates.io/crates/effekt-vst2) | 0.1.0 | 0 | VST 2.4 plugin hosting for Effekt |
-| 2026-12-04 09:39:25 | [gl-compute](https://crates.io/crates/gl-compute) | 0.1.0 | 0 | A lightweight OpenGL compute shader library built on glow |
-| 2026-12-04 09:39:58 | [bald-args-common](https://crates.io/crates/bald-args-common) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:47:12 | [tc_asn1_x9](https://crates.io/crates/tc_asn1_x9) | 0.1.0 | 0 | ANSI X9.62 elliptic-curve and X9.42 Diffie-Hellman structures on top of tc_asn1. |
-| 2026-12-04 09:47:44 | [effekt-lv2](https://crates.io/crates/effekt-lv2) | 0.1.0 | 0 | LV2 plugin hosting for Effekt |
-| 2026-12-04 09:49:34 | [cargo-crush](https://crates.io/crates/cargo-crush) | 0.1.0 | 0 | Run a cargo command, then delete the build artifacts it made obsolete |
-| 2026-12-04 09:49:58 | [bald-args-elf-formats](https://crates.io/crates/bald-args-elf-formats) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 09:51:26 | [syncat-core](https://crates.io/crates/syncat-core) | 0.6.2 | 0 | Domain contracts and validation for Syncat |
-| 2026-12-04 09:51:40 | [syncat-watcher](https://crates.io/crates/syncat-watcher) | 0.6.2 | 0 | Filesystem observation and reconciliation for Syncat |
-| 2026-12-04 09:51:46 | [syncat-transfer](https://crates.io/crates/syncat-transfer) | 0.6.2 | 0 | Secure remote deployment adapters for Syncat |
-| 2026-12-04 09:51:57 | [syncat-client](https://crates.io/crates/syncat-client) | 0.6.2 | 0 | Local IPC client for Syncat |
-| 2026-12-04 09:52:05 | [syncat-storage](https://crates.io/crates/syncat-storage) | 0.6.2 | 0 | Persistence adapters for Syncat |
-| 2026-12-04 09:57:45 | [effekt-au](https://crates.io/crates/effekt-au) | 0.1.0 | 0 | Audio Unit v2 plugin hosting for Effekt (Apple platforms) |
-| 2026-12-04 09:59:59 | [bald-args-spelling](https://crates.io/crates/bald-args-spelling) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 10:01:37 | [syncat-tui](https://crates.io/crates/syncat-tui) | 0.6.2 | 0 | Ratatui terminal interface for Syncat |
-| 2026-12-04 10:02:38 | [enactor](https://crates.io/crates/enactor) | 0.1.0 | 0 | Typed actors with prioritized lifecycle control for the Arty thread-per-core ru… |
-| 2026-12-04 10:02:43 | [larakiln](https://crates.io/crates/larakiln) | 0.2.0 | 0 | Port Laravel PHP apps to a new Laravel runtime (Laravel Rust today) and check n… |
-| 2026-12-04 10:03:07 | [baredeck](https://crates.io/crates/baredeck) | 0.1.0 | 0 | Live T3 Code state on a Stream Deck MK.2, and Studio, its editor |
-| 2026-12-04 10:06:08 | [apollo-service-pool](https://crates.io/crates/apollo-service-pool) | 0.1.1 | 0 | Tower layer that lends each request an idle instance of a cloneable service ins… |
-| 2026-12-04 10:07:44 | [effekt-au3](https://crates.io/crates/effekt-au3) | 0.1.0 | 0 | Audio Unit v3 plugin hosting for Effekt (Apple platforms) |
-| 2026-12-04 10:09:59 | [bald-args-targets](https://crates.io/crates/bald-args-targets) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 10:11:28 | [azuniverse-trace](https://crates.io/crates/azuniverse-trace) | 0.1.0 | 0 | Credential redaction, request correlation, and bounded request recording |
-| 2026-12-04 10:11:28 | [syncat-daemon](https://crates.io/crates/syncat-daemon) | 0.6.2 | 0 | Persistent Syncat daemon |
-| 2026-12-04 10:11:34 | [azuniverse-ui](https://crates.io/crates/azuniverse-ui) | 0.1.0 | 0 | Embedded, loopback-only admin web UI for the Azuniverse admin API |
-| 2026-12-04 10:11:53 | [azuniverse-runtime](https://crates.io/crates/azuniverse-runtime) | 0.1.0 | 0 | Shared CLI flags, loopback admin HTTP server, graceful shutdown and logging for… |
-| 2026-12-04 10:12:21 | [azuniverse-identity](https://crates.io/crates/azuniverse-identity) | 0.1.0 | 0 | Bearer challenges, JWT validation, a local token issuer and an experimental man… |
-| 2026-12-04 10:15:46 | [revisit](https://crates.io/crates/revisit) | 0.0.1 | 0 | Read what your agents wrote, and see what changed since you last looked. |
-| 2026-12-04 10:17:47 | [effekt-editor](https://crates.io/crates/effekt-editor) | 0.1.0 | 0 | Native plugin editor windows for Effekt |
-| 2026-12-04 10:18:56 | [axum-jwt-authorizer](https://crates.io/crates/axum-jwt-authorizer) | 0.16.0 | 0 | jwt authorizer middleware for axum and tonic |
-| 2026-12-04 10:18:56 | [hundredxprompt](https://crates.io/crates/hundredxprompt) | 0.1.175 | 0 | Rust SDK for 100XPrompt: a typed async (and optionally blocking) client for the… |
-| 2026-12-04 10:19:59 | [bald-arithmetic](https://crates.io/crates/bald-arithmetic) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 10:21:31 | [storkv-client](https://crates.io/crates/storkv-client) | 0.1.0 | 0 | Async and sync Rust clients for StorKV |
+| 2026-12-04 10:21:39 | [syncat-cli](https://crates.io/crates/syncat-cli) | 0.6.2 | 0 | Save locally. Sync remotely. |
+| 2026-12-04 10:22:14 | [storkv-server](https://crates.io/crates/storkv-server) | 0.1.0 | 0 | StorKV network daemon and multi-protocol transports |
+| 2026-12-04 10:22:40 | [starling-flock](https://crates.io/crates/starling-flock) | 0.5.0 | 0 | MCP workload runner and live performance dashboard |
+| 2026-12-04 10:22:49 | [storkv-sdk](https://crates.io/crates/storkv-sdk) | 0.1.0 | 0 | Unified embedded and remote SDK for StorKV |
+| 2026-12-04 10:23:18 | [storkv-cli](https://crates.io/crates/storkv-cli) | 0.1.0 | 0 | Operator CLI for the StorKV storage engine |
+| 2026-12-04 10:23:53 | [storkv-tui](https://crates.io/crates/storkv-tui) | 0.1.0 | 0 | Terminal dashboard for StorKV servers |
+| 2026-12-04 10:25:36 | [storkv-ffi](https://crates.io/crates/storkv-ffi) | 0.1.0 | 0 | C ABI bindings for the StorKV storage engine |
+| 2026-12-04 10:25:43 | [xitekit](https://crates.io/crates/xitekit) | 0.0.0 | 0 | Reserved name. Under development. |
+| 2026-12-04 10:27:46 | [effekt](https://crates.io/crates/effekt) | 0.1.0 | 0 | Effekt - A library for hosting audio plugins |
+| 2026-12-04 10:27:49 | [ifcr-step](https://crates.io/crates/ifcr-step) | 0.1.0 | 0 | Two-pass parallel ISO 10303-21 STEP Part 21 lexer and offset indexer |
+| 2026-12-04 10:27:52 | [ifcr-schema](https://crates.io/crates/ifcr-schema) | 0.1.0 | 0 | Typed IFC4 and IFC4.3 ADD2 schema codecs and georeferencing |
+| 2026-12-04 10:27:55 | [ifcr-geom](https://crates.io/crates/ifcr-geom) | 0.1.0 | 0 | Fast IFC extrusion/mesh tessellation and lazy B-Rep cache |
+| 2026-12-04 10:27:56 | [ifcr-ids](https://crates.io/crates/ifcr-ids) | 0.1.0 | 0 | buildingSMART Information Delivery Specification (IDS) validator |
+| 2026-12-04 10:27:58 | [ifcr](https://crates.io/crates/ifcr) | 0.1.0 | 0 | Pure-Rust streaming ISO 10303-21 STEP, IFC4/IFC4.3, and IDS library |
+| 2026-12-04 10:29:58 | [bald-arm-a8](https://crates.io/crates/bald-arm-a8) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 10:33:42 | [laravel-api-docs](https://crates.io/crates/laravel-api-docs) | 0.1.1 | 0 | OpenAPI documentation for Laravel for Rust applications, read from their routes… |
+| 2026-12-04 10:35:44 | [storkv](https://crates.io/crates/storkv) | 0.1.0 | 0 | Embeddable, network-capable LSM key-value storage engine |
+| 2026-12-04 10:38:54 | [cadr-predicates](https://crates.io/crates/cadr-predicates) | 0.1.0 | 0 | Adaptive exact geometric predicates and rational fallback arithmetic |
+| 2026-12-04 10:39:58 | [bald-balanced-order-types](https://crates.io/crates/bald-balanced-order-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 10:40:16 | [system-design-quiz](https://crates.io/crates/system-design-quiz) | 0.1.0 | 0 | A system design quiz CLI app |
+| 2026-12-04 10:44:42 | [hermaily](https://crates.io/crates/hermaily) | 0.1.0 | 0 | Official Rust client for Hermaily, the EU-hosted transactional email service: s… |
+| 2026-12-04 10:48:32 | [dr-strange-image](https://crates.io/crates/dr-strange-image) | 2.35.0 | 0 | How dr-strange reads a container image reference: registry, repository, tag, di… |
+| 2026-12-04 10:48:48 | [maleo-buildpacks](https://crates.io/crates/maleo-buildpacks) | 0.2.0 | 0 | Polyglot framework detection and build planning for MaleoCloud |
+| 2026-12-04 10:49:06 | [maleo](https://crates.io/crates/maleo) | 0.2.0 | 0 | MaleoCloud developer CLI: init, deploy, logs, env and rollback |
+| 2026-12-04 10:49:58 | [bald-balanced-partition](https://crates.io/crates/bald-balanced-partition) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 10:51:56 | [cadr-brep](https://crates.io/crates/cadr-brep) | 0.1.0 | 0 | Non-manifold Radial-Edge B-Rep topology, Booleans, and evolution history |
+| 2026-12-04 10:52:55 | [necom](https://crates.io/crates/necom) | 0.5.0 | 0 | Core algorithms for clustering, distance-matrix processing, and phylogenetic-tr… |
+| 2026-12-04 10:52:57 | [necom-cli](https://crates.io/crates/necom-cli) | 0.5.0 | 0 | Command-line toolkit for clustering, distance-matrix processing, and phylogenet… |
+| 2026-12-04 10:53:10 | [statime-ntp](https://crates.io/crates/statime-ntp) | 0.1.0 | 0 | Statime packet parsing and algorithms |
+| 2026-12-04 10:55:38 | [huawei-cloud-api-definitions-AICS](https://crates.io/crates/huawei-cloud-api-definitions-AICS) | 0.1.20261204 | 0 | Huawei Cloud API definitions, generated from OpenAPI spec |
+| 2026-12-04 10:56:32 | [factorgraph-math](https://crates.io/crates/factorgraph-math) | 0.1.0 | 0 | Rotations, poses and points as Lie groups for factorgraph, a factor-graph libra… |
+| 2026-12-04 10:56:55 | [factorgraph-inference](https://crates.io/crates/factorgraph-inference) | 0.1.0 | 0 | Keys and symbols for factorgraph, a factor-graph library modeled on GTSAM. |
+| 2026-12-04 10:57:20 | [factorgraph-linear](https://crates.io/crates/factorgraph-linear) | 0.1.0 | 0 | Linear factor graphs and the incremental Bayes tree behind factorgraph, a facto… |
+| 2026-12-04 10:58:24 | [factorgraph-nonlinear](https://crates.io/crates/factorgraph-nonlinear) | 0.1.0 | 0 | Factors, noise models, nonlinear optimizers and iSAM2 for factorgraph, a factor… |
+| 2026-12-04 10:58:51 | [factorgraph-navigation](https://crates.io/crates/factorgraph-navigation) | 0.1.0 | 0 | IMU preintegration, IMU and GPS factors for factorgraph, a factor-graph library… |
+| 2026-12-04 10:59:58 | [bald-binary-read](https://crates.io/crates/bald-binary-read) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 11:01:28 | [yk-nudge](https://crates.io/crates/yk-nudge) | 0.2.0 | 0 | Flash the screen when an SSH FIDO security key (YubiKey) is waiting for a touch… |
+| 2026-12-04 11:02:03 | [umbr-repomap](https://crates.io/crates/umbr-repomap) | 0.1.0 | 0 | Maps a git repository: modules, types, architecture pages, process diagrams and… |
+| 2026-12-04 11:04:14 | [zuvra](https://crates.io/crates/zuvra) | 0.0.1 | 0 | Open-source realtime server: durable pub/sub channels, presence, history and re… |
+| 2026-12-04 11:04:20 | [cadr-nurbs](https://crates.io/crates/cadr-nurbs) | 0.1.0 | 0 | Rational B-spline curves and surfaces (Cox-de Boor, refinement, intersections) |
+| 2026-12-04 11:05:40 | [laravel-keyring](https://crates.io/crates/laravel-keyring) | 0.1.0 | 0 | Keyring for Laravel for Rust: passwords, passkeys and second factors, tracked s… |
+| 2026-12-04 11:07:43 | [scry](https://crates.io/crates/scry) | 0.2.0-pre.1 | 0 | Scry — Unified, secure, persistent web terminal sharing for Linux |
+| 2026-12-04 11:09:44 | [runi-rate](https://crates.io/crates/runi-rate) | 0.1.0 | 0 | Per-interval rates from cumulative counters (wraps and resets), windowed min/ma… |
+| 2026-12-04 11:09:46 | [runi-context](https://crates.io/crates/runi-context) | 0.1.0 | 0 | Cancellation and deadlines for blocking waits, the std-only analogue of Go's co… |
+| 2026-12-04 11:09:49 | [runi-chain](https://crates.io/crates/runi-chain) | 0.1.0 | 0 | Tamper-evident hash chains: seal records, verify where and how a chain broke. |
+| 2026-12-04 11:09:51 | [runi-stats](https://crates.io/crates/runi-stats) | 0.1.0 | 0 | Describe, split, scale and test a column: the first ten minutes of a data probl… |
+| 2026-12-04 11:09:53 | [runi-toon](https://crates.io/crates/runi-toon) | 0.1.0 | 0 | TOON, the token-frugal table format models write: reader, writer, typed encode/… |
+| 2026-12-04 11:09:59 | [bald-binary-write](https://crates.io/crates/bald-binary-write) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 11:10:37 | [factorgraph-slam](https://crates.io/crates/factorgraph-slam) | 0.1.0 | 0 | Pose-graph, landmark and camera factors and a g2o reader for factorgraph, a fac… |
+| 2026-12-04 11:12:33 | [allot-updater](https://crates.io/crates/allot-updater) | 0.7.0 | 0 | Internal to Allot, no stable API: finds, downloads and checks Allot releases |
+| 2026-12-04 11:12:44 | [factorgraph](https://crates.io/crates/factorgraph) | 0.1.0 | 0 | A factor-graph library for robotics and SLAM, modeled on GTSAM. |
+| 2026-12-04 11:14:57 | [runi-drift](https://crates.io/crates/runi-drift) | 0.1.0 | 0 | Streaming regime-change detection: Welford, EWMA, EWMA chart, CUSUM, Page-Hinkl… |
+| 2026-12-04 11:15:17 | [lib_tsaialign](https://crates.io/crates/lib_tsaialign) | 9.0.0 | 0 | Experimental sequence alignment with template switches |
+| 2026-12-04 11:17:16 | [cadr-constraints](https://crates.io/crates/cadr-constraints) | 0.1.0 | 0 | 2D and 3D parametric geometric constraint solver |
 
 ## Data source
 
