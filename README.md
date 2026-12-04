@@ -8,40 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 08:18 UTC
+## Latest list — 2026-12-04 09:19 UTC
 
-New crates published between 2026-12-04 07:18 UTC and 2026-12-04 08:18 UTC.
+New crates published between 2026-12-04 08:18 UTC and 2026-12-04 09:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T08-18-32-677625Z.csv)
+[Full CSV](data/new-crates-2026-12-04T09-19-40-868425Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 07:20:03 | [numpre](https://crates.io/crates/numpre) | 0.2.0 | 0 | NumPy-style n-dimensional arrays in Rust: strided zero-copy views, pooled 64-by… |
-| 2026-12-04 07:20:47 | [hive_metastore_kerberos](https://crates.io/crates/hive_metastore_kerberos) | 0.4.0 | 0 | Kerberos/GSSAPI authentication for the hive_metastore client |
-| 2026-12-04 07:27:14 | [lc-runtime](https://crates.io/crates/lc-runtime) | 0.33.0 | 0 | Production HTTP runtime for langchainrust agents: sessions, OpenAI-compatible c… |
-| 2026-12-04 07:37:57 | [pasejo-secret-service](https://crates.io/crates/pasejo-secret-service) | 2026.12.4 | 0 | The freedesktop Secret Service protocol layer of pasejo, over pluggable collect… |
-| 2026-12-04 07:38:00 | [pasejo-store](https://crates.io/crates/pasejo-store) | 2026.12.4 | 0 | The age-encrypted store file format shared by the pasejo CLI and apps |
-| 2026-12-04 07:38:26 | [automatix](https://crates.io/crates/automatix) | 0.1.0 | 0 | Input devices for games: controllers, keyboards, mice and touch, each owned by… |
-| 2026-12-04 07:47:10 | [mustache-guru](https://crates.io/crates/mustache-guru) | 0.1.0 | 0 | Mustache-style logic-less templates for Rust - variables, dotted names, section… |
-| 2026-12-04 07:50:39 | [gpu-lexer-ratatui](https://crates.io/crates/gpu-lexer-ratatui) | 0.1.0 | 0 | Language-agnostic neural syntax highlighting for Ratatui using native WebGPU co… |
-| 2026-12-04 07:53:00 | [whatup](https://crates.io/crates/whatup) | 0.1.0 | 0 | WhatsApp from the command line, as yourself (unofficial client) |
-| 2026-12-04 07:56:03 | [pretensor](https://crates.io/crates/pretensor) | 0.1.0 | 0 | A small PyTorch-style deep-learning library in Rust for image models: tensors w… |
-| 2026-12-04 07:57:53 | [nanoid-guru](https://crates.io/crates/nanoid-guru) | 0.1.0 | 0 | NanoID-style compact ID generation for Rust - URL-safe and custom alphabets, co… |
-| 2026-12-04 07:58:10 | [sonarllm](https://crates.io/crates/sonarllm) | 0.0.1 | 0 | Local LLM inference profiler: proxy, CLI and dashboard |
-| 2026-12-04 08:01:00 | [geostore](https://crates.io/crates/geostore) | 0.1.0 | 0 | A small spatial store for moving geographic entities with collision detection |
-| 2026-12-04 08:02:32 | [espn_sdk](https://crates.io/crates/espn_sdk) | 0.0.1 | 0 | Unofficial ESPN SDK: typed reads of ESPN's web APIs for Rust, Python, and JavaS… |
-| 2026-12-04 08:07:18 | [mc-api](https://crates.io/crates/mc-api) | 0.1.0 | 0 | Unified async Rust client for the Minecraft ecosystem (Mojang, Modrinth, CurseF… |
-| 2026-12-04 08:07:42 | [laravel-tenancy-rs](https://crates.io/crates/laravel-tenancy-rs) | 0.1.0 | 0 | Multi-tenancy for Laravel for Rust, inspired by stancl/tenancy |
-| 2026-12-04 08:07:46 | [laravel-query-cache-rs](https://crates.io/crates/laravel-query-cache-rs) | 0.1.0 | 0 | Query-level result caching for Laravel for Rust models and query builders, port… |
-| 2026-12-04 08:07:55 | [laravel-operations](https://crates.io/crates/laravel-operations) | 0.1.0 | 0 | One-time data operations tracked like migrations for Laravel for Rust, port of… |
-| 2026-12-04 08:07:59 | [laravel-json-relations](https://crates.io/crates/laravel-json-relations) | 0.1.0 | 0 | Relations through JSON columns for laravel-rust models, ported from staudenmeir… |
-| 2026-12-04 08:08:03 | [laravel-json-api](https://crates.io/crates/laravel-json-api) | 0.1.0 | 0 | JSON:API servers for laravel-rust: schemas, compound documents, query parameter… |
-| 2026-12-04 08:16:36 | [h264r-common](https://crates.io/crates/h264r-common) | 0.1.0 | 0 | Shared H.264/AVC syntax, tables, transforms, prediction, and deblocking core fo… |
-| 2026-12-04 08:17:04 | [h264r-decoder](https://crates.io/crates/h264r-decoder) | 0.1.0 | 0 | Pure-Rust progressive 4:2:0 8-bit H.264/AVC decoder (Constrained Baseline, Main… |
-| 2026-12-04 08:17:07 | [h264r-encoder](https://crates.io/crates/h264r-encoder) | 0.1.0 | 0 | Pure-Rust deterministic H.264/AVC encoder (High and Constrained Baseline) |
-| 2026-12-04 08:17:34 | [h264r](https://crates.io/crates/h264r) | 0.1.0 | 0 | H.264/AVC decoder and encoder in safe Rust with no C dependencies and determini… |
-| 2026-12-04 08:18:00 | [laravel-fast-paginate](https://crates.io/crates/laravel-fast-paginate) | 0.1.0 | 0 | Deferred-join pagination for laravel-rust model queries, ported from aaronfranc… |
-| 2026-12-04 08:18:08 | [teksilo-widgets-testkit](https://crates.io/crates/teksilo-widgets-testkit) | 0.31.0 | 0 | Test support for the Teksilo widget crates: an assistive-technology listener, t… |
+| 2026-12-04 08:18:44 | [bytes-guru](https://crates.io/crates/bytes-guru) | 0.1.0 | 0 | bytes-style byte size formatting and parsing for Rust - SI (1000) and IEC (1024… |
+| 2026-12-04 08:19:06 | [teksilo-widgets-base](https://crates.io/crates/teksilo-widgets-base) | 0.31.0 | 0 | The base layer of Teksilo's widgets: layout and rendering primitives, scrolling… |
+| 2026-12-04 08:19:29 | [teksilo-widgets-controls](https://crates.io/crates/teksilo-widgets-controls) | 0.31.0 | 0 | The self-contained interactive controls of Teksilo's widgets: buttons, toggles,… |
+| 2026-12-04 08:19:39 | [teksilo-widgets-text](https://crates.io/crates/teksilo-widgets-text) | 0.31.0 | 0 | The text-editing layer of Teksilo's widgets: the single-line text field and the… |
+| 2026-12-04 08:20:00 | [teksilo-widgets-editors](https://crates.io/crates/teksilo-widgets-editors) | 0.31.0 | 0 | The multi-line document editors of Teksilo's widgets: RichTextEditor, CodeEdito… |
+| 2026-12-04 08:20:04 | [jamsrpay](https://crates.io/crates/jamsrpay) | 0.1.0 | 0 | Official async Rust SDK for the JamsrPay cryptocurrency payment gateway. |
+| 2026-12-04 08:28:00 | [laravel-closure-table](https://crates.io/crates/laravel-closure-table) | 0.2.0 | 0 | Closure table hierarchies for laravel-rust models: ancestors, descendants, sibl… |
+| 2026-12-04 08:28:13 | [corvid-hub](https://crates.io/crates/corvid-hub) | 0.13.0 | 0 | Multi-host state, snapshot extraction, and event-diff core for Corvid |
+| 2026-12-04 08:29:18 | [moment-guru](https://crates.io/crates/moment-guru) | 0.1.0 | 0 | Moment.js-style date handling for Rust - civil-calendar date math (add/subtract… |
+| 2026-12-04 08:31:05 | [teksilo-widgets-fields](https://crates.io/crates/teksilo-widgets-fields) | 0.31.0 | 0 | The text-entry controls of Teksilo's widgets: TextInput, PasswordField, SearchF… |
+| 2026-12-04 08:31:11 | [rscc-common](https://crates.io/crates/rscc-common) | 0.1.1 | 0 | RSCC 공통 Rust 라이브러리 — Java/JS/Python 과 와이어 계약을 공유하는 응답 봉투·에러 코드·X-Trace-Id·인스턴스… |
+| 2026-12-04 08:33:16 | [tc_naccache_stern](https://crates.io/crates/tc_naccache_stern) | 0.1.0 | 0 | Naccache-Stern additively homomorphic encryption, with its keys and key pair ge… |
+| 2026-12-04 08:34:46 | [apple2gs-rs](https://crates.io/crates/apple2gs-rs) | 0.2.1 | 0 | A cycle-accurate Apple IIGS emulator in Rust, built on the m65c816 CPU crate |
+| 2026-12-04 08:37:19 | [teksilo-widgets-collections](https://crates.io/crates/teksilo-widgets-collections) | 0.31.0 | 0 | The data views of Teksilo's widgets: ListView, TreeView, TableView, TreeTableVi… |
+| 2026-12-04 08:37:39 | [rustcanvas-webview](https://crates.io/crates/rustcanvas-webview) | 0.1.1 | 0 | A web view (inline html or allow-listed origins) as a native widget for rustcan… |
+| 2026-12-04 08:38:00 | [dicomfs](https://crates.io/crates/dicomfs) | 0.1.3 | 0 | FUSE filesystem that shows the content of a DICOM server. |
+| 2026-12-04 08:38:14 | [laravel-addressing](https://crates.io/crates/laravel-addressing) | 0.2.0 | 0 | Countries, subdivisions, postal address formats and address validation for Lara… |
+| 2026-12-04 08:39:46 | [joi-guru](https://crates.io/crates/joi-guru) | 0.1.0 | 0 | Joi-style schema validation for Rust - string/number/boolean schemas with requi… |
+| 2026-12-04 08:43:30 | [tidemap](https://crates.io/crates/tidemap) | 0.1.0 | 0 | Draw maps of ocean grids, coasts, stations and focal mechanisms as SVG, PNG and… |
+| 2026-12-04 08:46:09 | [azuniverse-bench](https://crates.io/crates/azuniverse-bench) | 0.1.0 | 0 | Bounded async load measurement and benchmark comparisons |
+| 2026-12-04 08:46:13 | [azuniverse-clock](https://crates.io/crates/azuniverse-clock) | 0.1.0 | 0 | Injectable system and test clocks with ISO-8601 parsing for the az* emulator fa… |
+| 2026-12-04 08:46:16 | [azuniverse-discovery](https://crates.io/crates/azuniverse-discovery) | 0.1.0 | 0 | Local service announcements and SDK environment export |
+| 2026-12-04 08:46:18 | [azuniverse-faults](https://crates.io/crates/azuniverse-faults) | 0.1.0 | 0 | Bounded, deterministic fault rules for local testing |
+| 2026-12-04 08:46:45 | [azuniverse-http](https://crates.io/crates/azuniverse-http) | 0.1.0 | 0 | Ring-only outbound HTTP and bounded resilience |
+| 2026-12-04 08:47:21 | [teksilo-widgets-pickers](https://crates.io/crates/teksilo-widgets-pickers) | 0.31.0 | 0 | The value pickers of Teksilo's widgets: Calendar, DateEdit, TimeEdit, DateTimeE… |
+| 2026-12-04 08:50:15 | [yargs-guru](https://crates.io/crates/yargs-guru) | 0.1.0 | 0 | Yargs-style command-line argument parsing for Rust - positional arguments, opti… |
+| 2026-12-04 08:51:09 | [ghostrun](https://crates.io/crates/ghostrun) | 0.1.0 | 0 | Run a package.json script the way pnpm run does, then become the command: no pa… |
+| 2026-12-04 08:54:26 | [mcapi](https://crates.io/crates/mcapi) | 0.2.0 | 0 | Unified async Rust client for the Minecraft ecosystem (Mojang, Modrinth, CurseF… |
+| 2026-12-04 08:54:33 | [calabi-bcs](https://crates.io/crates/calabi-bcs) | 0.1.4 | 0 | Binary Canonical Serialization (BCS). A fork of aptos-labs/bcs. |
+| 2026-12-04 08:57:53 | [teksilo-widgets-containers](https://crates.io/crates/teksilo-widgets-containers) | 0.31.0 | 0 | The layout containers and window chrome of Teksilo's widgets: TabWidget, Dockin… |
+| 2026-12-04 09:00:32 | [fleckhash](https://crates.io/crates/fleckhash) | 0.1.0-beta | 0 | Variable-output hash on a 512-bit permutation of four Speck-style lanes. Experi… |
+| 2026-12-04 09:00:50 | [glob-guru](https://crates.io/crates/glob-guru) | 0.1.0 | 0 | Glob-style pattern matching for Rust - star, question mark, doublestar, charact… |
+| 2026-12-04 09:08:08 | [teksilo-widgets-dialogs](https://crates.io/crates/teksilo-widgets-dialogs) | 0.31.0 | 0 | The dialogs, transient surfaces and ready-made panels of Teksilo's widgets: Dia… |
+| 2026-12-04 09:11:29 | [neverthrow-guru](https://crates.io/crates/neverthrow-guru) | 0.1.0 | 0 | NeverThrow-style typed Result for Rust - Ok/Err containers with map, map_err, a… |
+| 2026-12-04 09:14:56 | [synops](https://crates.io/crates/synops) | 0.1.0 | 0 | A small example Rust library crate for learning how to publish to crates.io. |
+| 2026-12-04 09:17:11 | [storkv-proto](https://crates.io/crates/storkv-proto) | 0.1.0 | 0 | Wire protocol codecs for the StorKV storage engine |
+| 2026-12-04 09:17:43 | [storkv-core](https://crates.io/crates/storkv-core) | 0.1.0 | 0 | Embeddable scoped MVCC LSM key-value storage engine |
+| 2026-12-04 09:18:31 | [egui-focus-recovery](https://crates.io/crates/egui-focus-recovery) | 0.37.0 | 0 | egui Plugin that moves keyboard focus to the next control when the focused one… |
 
 ## Data source
 
