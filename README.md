@@ -8,60 +8,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 02:21 UTC
+## Latest list — 2026-12-04 03:18 UTC
 
-New crates published between 2026-12-04 01:25 UTC and 2026-12-04 02:21 UTC.
+New crates published between 2026-12-04 02:21 UTC and 2026-12-04 03:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T02-21-28-527746Z.csv)
+[Full CSV](data/new-crates-2026-12-04T03-18-55-576914Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 01:26:25 | [cddlc](https://crates.io/crates/cddlc) | 1.4.0 | 0 | CDDL (RFC 8610) compiler: typed CBOR and JSON codecs for Rust, C, C++, C#, Type… |
-| 2026-12-04 01:27:11 | [vlk-analysis](https://crates.io/crates/vlk-analysis) | 0.3.0 | 0 | Lifting, SSA and simplification passes of the vlk decompiler |
-| 2026-12-04 01:27:11 | [mdf3_parse](https://crates.io/crates/mdf3_parse) | 0.1.1 | 0 | Reader for MDF 3.x (ASAM MDF version 3) measurement data files |
-| 2026-12-04 01:27:35 | [laravel-laratrust](https://crates.io/crates/laravel-laratrust) | 0.1.0 | 0 | OzSuite: roles, permissions and teams for Laravel Rust, a counterpart of santig… |
-| 2026-12-04 01:31:57 | [uast-cfb](https://crates.io/crates/uast-cfb) | 0.1.4 | 0 | Compound File Binary and legacy Word readers for UAST |
-| 2026-12-04 01:37:21 | [vlk-render](https://crates.io/crates/vlk-render) | 0.3.0 | 0 | C rendering of the vlk decompiler |
-| 2026-12-04 01:38:19 | [craton-num](https://crates.io/crates/craton-num) | 0.1.0 | 0 | Numerical algebra and signal processing. |
-| 2026-12-04 01:38:26 | [craton-space](https://crates.io/crates/craton-space) | 0.1.0 | 0 | Computational geometry and spatial algorithms. |
-| 2026-12-04 01:38:33 | [craton-opt](https://crates.io/crates/craton-opt) | 0.1.0 | 0 | Optimization and multi-objective search. |
-| 2026-12-04 01:38:38 | [craton-prob](https://crates.io/crates/craton-prob) | 0.1.0 | 0 | Probability and online inference. |
-| 2026-12-04 01:38:45 | [craton-crypto](https://crates.io/crates/craton-crypto) | 0.1.0 | 0 | Public-input verification utilities and portable byte formats. |
-| 2026-12-04 01:39:24 | [speedyspec-wp-screen-contracts](https://crates.io/crates/speedyspec-wp-screen-contracts) | 0.1.0 | 0 | WordPress's admin screen contracts: the current screen port and its plain value. |
-| 2026-12-04 01:39:25 | [speedyspec-wp-scripts-contracts](https://crates.io/crates/speedyspec-wp-scripts-contracts) | 0.1.0 | 0 | WordPress's script and style dependency contracts: the queue, registered handle… |
-| 2026-12-04 01:39:27 | [speedyspec-wp-sites-contracts](https://crates.io/crates/speedyspec-wp-sites-contracts) | 0.1.0 | 0 | WordPress's multisite contracts for the admin shell: a user's sites, site URLs… |
-| 2026-12-04 01:40:45 | [laravel-rust-filemanager](https://crates.io/crates/laravel-rust-filemanager) | 0.1.0 | 0 | Backend file manager package for Laravel for Rust (laravel-rust) with ACL, even… |
-| 2026-12-04 01:41:26 | [gallery](https://crates.io/crates/gallery) | 0.1.1 | 0 | Archive Yandex Images to a folder with an offline gallery, or serve them as a w… |
-| 2026-12-04 01:41:38 | [laravel-bouncer](https://crates.io/crates/laravel-bouncer) | 0.1.0 | 0 | OzSuite: roles and abilities for Laravel Rust: fluent allow/forbid/assign API,… |
-| 2026-12-04 01:42:11 | [craton-verify](https://crates.io/crates/craton-verify) | 0.1.0 | 0 | Portable deterministic simulation and mathematical verification |
-| 2026-12-04 01:47:31 | [vlk-smt](https://crates.io/crates/vlk-smt) | 0.3.0 | 0 | Bit-vector translation and equivalence checks of the vlk decompiler |
-| 2026-12-04 01:48:06 | [rginstanton](https://crates.io/crates/rginstanton) | 0.1.0 | 0 | Fixed-energy instanton paths and harmonic quantum transition-state rates |
-| 2026-12-04 01:53:16 | [yrby-core](https://crates.io/crates/yrby-core) | 0.1.0 | 0 | yrby's Yjs sync and storage rules as plain functions: frame classification, sta… |
-| 2026-12-04 01:55:26 | [yrby-laravel](https://crates.io/crates/yrby-laravel) | 0.1.0 | 0 | Collaborative documents for Laravel Rust: Yjs sync over HTTP and Reverb, stored… |
-| 2026-12-04 01:57:28 | [ferrous_storage](https://crates.io/crates/ferrous_storage) | 0.1.0-rc.3 | 0 | Paged B+Tree and WAL storage engine for FerrousDB. |
-| 2026-12-04 01:57:36 | [ferrous_db](https://crates.io/crates/ferrous_db) | 0.1.0-rc.3 | 0 | An embedded SQL database written in Rust with a paged WAL/B+Tree storage engine. |
-| 2026-12-04 01:57:39 | [ferrous_ffi](https://crates.io/crates/ferrous_ffi) | 0.1.0-rc.3 | 0 | Stable C-ABI (FFI) bindings for FerrousDB |
-| 2026-12-04 01:57:40 | [ferrous_mcp](https://crates.io/crates/ferrous_mcp) | 0.1.0-rc.3 | 0 | Model Context Protocol (MCP) stdio server for FerrousDB. |
-| 2026-12-04 01:57:41 | [ferrous_pgwire](https://crates.io/crates/ferrous_pgwire) | 0.1.0-rc.3 | 0 | PostgreSQL wire protocol v3 server for FerrousDB. |
-| 2026-12-04 01:57:41 | [vlk-eval](https://crates.io/crates/vlk-eval) | 0.3.0 | 0 | Emulation, symbolic execution and unpacking of the vlk decompiler |
-| 2026-12-04 01:58:27 | [detoxify-sh](https://crates.io/crates/detoxify-sh) | 0.1.0 | 0 | Client for the Detoxify API: toxicity scores for any text, from one call. |
-| 2026-12-04 02:03:34 | [mln-rs-camera-scale](https://crates.io/crates/mln-rs-camera-scale) | 0.0.23 | 0 | Camera ground-resolution expression plugin for mln-rs (org.maplibre.camera-scal… |
-| 2026-12-04 02:03:37 | [mln-rs-color-expressions](https://crates.io/crates/mln-rs-color-expressions) | 0.0.23 | 0 | Color expression plugins for mln-rs: org.maplibre.mix-color and org.maplibre.co… |
-| 2026-12-04 02:03:49 | [mln-rs-opening-hours](https://crates.io/crates/mln-rs-opening-hours) | 0.0.23 | 0 | OpenStreetMap opening_hours style expression plugin for mln-rs (org.maplibre.is… |
-| 2026-12-04 02:03:51 | [mln-rs-regex](https://crates.io/crates/mln-rs-regex) | 0.0.23 | 0 | Regular expression style expression plugins for mln-rs: org.maplibre.regex-matc… |
-| 2026-12-04 02:07:29 | [shader-abi-diff](https://crates.io/crates/shader-abi-diff) | 0.1.0 | 0 | Diff entry-point SPIR-V resource layouts and specialization constants in CI |
-| 2026-12-04 02:07:53 | [vlk-sigs](https://crates.io/crates/vlk-sigs) | 0.3.0 | 0 | Library function signatures of the vlk decompiler |
-| 2026-12-04 02:07:59 | [ferrous_wasm](https://crates.io/crates/ferrous_wasm) | 0.1.0-rc.3 | 0 | WebAssembly (wasm32) runtime and browser OPFS/IndexedDB storage bridge for Ferr… |
-| 2026-12-04 02:08:09 | [link-rehearsal](https://crates.io/crates/link-rehearsal) | 0.1.0 | 0 | Seeded multi-peer datagram fault simulation on a virtual clock |
-| 2026-12-04 02:08:23 | [fracture-graph](https://crates.io/crates/fracture-graph) | 0.1.0 | 0 | Deterministic support graphs, bonded fracture, and rollback for games |
-| 2026-12-04 02:09:22 | [say-hello-goodbye](https://crates.io/crates/say-hello-goodbye) | 0.1.0 | 0 | This is crate is useless |
-| 2026-12-04 02:11:23 | [soulsteads-agent-forge](https://crates.io/crates/soulsteads-agent-forge) | 0.3.0 | 0 | Standalone native Rust DBOS execution with dashboard and authenticated MCP |
-| 2026-12-04 02:15:18 | [shorline](https://crates.io/crates/shorline) | 0.0.0 | 0 | Placeholder release; the tool is in development. |
-| 2026-12-04 02:16:48 | [agent-md](https://crates.io/crates/agent-md) | 0.5.3 | 0 | A linter and formatter for markdown files designed for AI agents |
-| 2026-12-04 02:17:44 | [ferrous_cli](https://crates.io/crates/ferrous_cli) | 0.1.0-rc.3 | 0 | Command-line shell (REPL) for FerrousDB. |
-| 2026-12-04 02:18:04 | [vlk](https://crates.io/crates/vlk) | 0.3.0 | 0 | A decompiler that turns machine code back into C that compiles |
-| 2026-12-04 02:20:50 | [featherweight-conformance](https://crates.io/crates/featherweight-conformance) | 0.6.0 | 0 | Isotope conformance checks for Block authors: split invariance of a turn-driven… |
-| 2026-12-04 02:21:19 | [fireweed](https://crates.io/crates/fireweed) | 0.38.0 | 0 | Opens a Fireweed executor (PostgreSQL or Turso, with its log in S3) from a conf… |
+| 2026-12-04 02:23:38 | [rustext-core](https://crates.io/crates/rustext-core) | 0.1.1 | 0 | UI-agnostic text model, selections, edits, history and commands of the rustext… |
+| 2026-12-04 02:23:44 | [rustext-diff](https://crates.io/crates/rustext-diff) | 0.1.1 | 0 | Diff computation for the rustext diff editor: hunks, inner changes, aligned row… |
+| 2026-12-04 02:24:35 | [rustext-syntax](https://crates.io/crates/rustext-syntax) | 0.1.1 | 0 | Languages and syntax highlighting of the rustext editor (syntect + two-face gra… |
+| 2026-12-04 02:24:44 | [rustext-workspace](https://crates.io/crates/rustext-workspace) | 0.1.1 | 0 | Folder-level logic of the rustext editor: file tree, fuzzy finder, find in files |
+| 2026-12-04 02:24:50 | [visado-ssf](https://crates.io/crates/visado-ssf) | 0.5.0 | 0 | Receive OpenID Shared Signals (SSF 1.0, CAEP 1.0, RISC 1.0) Security Event Toke… |
+| 2026-12-04 02:25:09 | [rustext-egui](https://crates.io/crates/rustext-egui) | 0.1.1 | 0 | egui widgets of the rustext editor: CodeEditor and DiffEditor |
+| 2026-12-04 02:28:00 | [tc_ecdh_kek](https://crates.io/crates/tc_ecdh_kek) | 0.1.0 | 0 | The RFC 5753 ECDH KEK derivation for CMS, and agreement with it, after Bouncy C… |
+| 2026-12-04 02:30:02 | [hxy-editor](https://crates.io/crates/hxy-editor) | 0.5.0 | 0 | Framework-agnostic hex editor model: edit state, undo/redo, vim-style input |
+| 2026-12-04 02:33:39 | [spongey](https://crates.io/crates/spongey) | 0.1.1 | 0 | sARcaStIC SpONgE bOB |
+| 2026-12-04 02:34:00 | [rustext-lsp](https://crates.io/crates/rustext-lsp) | 0.1.1 | 0 | A Language Server Protocol client implementing rustext's LanguageServices |
+| 2026-12-04 02:34:04 | [proxy-net](https://crates.io/crates/proxy-net) | 0.7.0 | 0 | Reverse proxy and load balancer for services on serve-net: upstream pools, heal… |
+| 2026-12-04 02:39:31 | [runway-db](https://crates.io/crates/runway-db) | 0.1.0 | 0 | Database migrations ordered by a dependency graph, packaged for any language |
+| 2026-12-04 02:40:23 | [stegosaur](https://crates.io/crates/stegosaur) | 0.2.0 | 0 | Hide encrypted files inside images, audio and text. Library and command line to… |
+| 2026-12-04 02:40:34 | [libtdocs](https://crates.io/crates/libtdocs) | 0.1.0 | 0 | Turn Markdown and HTML into searchable terminal pages: convert, pack, search an… |
+| 2026-12-04 02:41:32 | [rgnutls](https://crates.io/crates/rgnutls) | 0.3.0 | 0 | Safe blocking TLS client and server bindings for GnuTLS |
+| 2026-12-04 02:44:16 | [saola-compiler](https://crates.io/crates/saola-compiler) | 0.0.1 | 0 | Saola .sao compiler in Rust: emits JS/TS, Jinja and Blade from one AST |
+| 2026-12-04 02:44:26 | [saola-kit](https://crates.io/crates/saola-kit) | 0.1.0 | 0 | Saola core toolkit for Laravel for Rust (contexts, envelope protocol, i18n, mas… |
+| 2026-12-04 02:44:31 | [saola-permission](https://crates.io/crates/saola-permission) | 0.1.0 | 0 | Scoped role-based permissions for Laravel for Rust, compatible with saola/permi… |
+| 2026-12-04 02:44:33 | [saola-admin](https://crates.io/crates/saola-admin) | 0.1.0 | 0 | Versioned settings for Saola applications on Laravel for Rust |
+| 2026-12-04 02:46:37 | [moonproof-test-macros](https://crates.io/crates/moonproof-test-macros) | 0.2.1 | 0 | Procedural macros for moonproof-test. `#[moonproof::test]` expands a test body… |
+| 2026-12-04 02:46:37 | [moonproof-utils](https://crates.io/crates/moonproof-utils) | 0.2.1 | 0 | Shared helpers (hex parsing, validation) used across moonproof crates. Mirror o… |
+| 2026-12-04 02:46:39 | [moonproof-codegen-core](https://crates.io/crates/moonproof-codegen-core) | 0.2.1 | 0 | Loads contract.mpir, runs a type-mapping table over every TypeDescriptor, attac… |
+| 2026-12-04 02:46:39 | [moonproof-dapp-bridge](https://crates.io/crates/moonproof-dapp-bridge) | 0.2.1 | 0 | Loopback JSON-RPC bridge that exposes the Midnight dApp connector API surface t… |
+| 2026-12-04 02:46:40 | [moonproof-indexer-client](https://crates.io/crates/moonproof-indexer-client) | 0.2.1 | 0 | Rust client for the Midnight indexer's GraphQL API |
+| 2026-12-04 02:47:15 | [delta-mdcat](https://crates.io/crates/delta-mdcat) | 0.1.0 | 0 | A fork of pulldown-cmark-mdcat with OSC 1717 line metadata, published as a libr… |
+| 2026-12-04 02:49:11 | [marathon-core](https://crates.io/crates/marathon-core) | 0.1.2 | 0 | Marathon's rules: sessions, timers, triggers and time parsing |
+| 2026-12-04 02:49:13 | [marathon-power](https://crates.io/crates/marathon-power) | 0.1.2 | 0 | The one place Marathon asks macOS to stay awake |
+| 2026-12-04 02:49:14 | [marathon-sensors](https://crates.io/crates/marathon-sensors) | 0.1.2 | 0 | Power source, battery and display state for Marathon's triggers (FFI; may use `… |
+| 2026-12-04 02:49:16 | [marathon-engine](https://crates.io/crates/marathon-engine) | 0.1.2 | 0 | The part of Marathon that runs: keeps the Mac awake, keeps time, answers the co… |
+| 2026-12-04 02:49:19 | [marathon-cli](https://crates.io/crates/marathon-cli) | 0.1.2 | 0 | Keep your Mac awake while AI agents and local models work. The `marathon` comma… |
+| 2026-12-04 02:51:17 | [laravel-klaviyo-rust](https://crates.io/crates/laravel-klaviyo-rust) | 0.1.0 | 0 | Klaviyo for Laravel Rust: profiles, events, lists and consent, with queued deli… |
+| 2026-12-04 02:59:10 | [lookup-exa-api](https://crates.io/crates/lookup-exa-api) | 0.0.0 | 0 | Typed client for the Exa API, generated from its OpenAPI description |
+| 2026-12-04 02:59:13 | [local-rcu-async](https://crates.io/crates/local-rcu-async) | 0.0.0 | 0 | Placeholder: async change notification (tokio::sync::watch style) on top of loc… |
+| 2026-12-04 02:59:14 | [lookup-firecrawl-api](https://crates.io/crates/lookup-firecrawl-api) | 0.0.0 | 0 | Typed client for the Firecrawl v2 Scrape API, generated from its OpenAPI descri… |
+| 2026-12-04 02:59:15 | [local-rcu-left-right](https://crates.io/crates/local-rcu-left-right) | 0.0.0 | 0 | Placeholder: left-right style double buffering on top of local-rcu |
+| 2026-12-04 02:59:19 | [lookup-perplexity-api](https://crates.io/crates/lookup-perplexity-api) | 0.0.0 | 0 | Typed client for the Perplexity Search, Context, and Agent APIs, generated from… |
+| 2026-12-04 02:59:25 | [lookup-core](https://crates.io/crates/lookup-core) | 0.0.0 | 0 | Pure Rust SDK for free-first web fetch, search, cited answers, disk caching, an… |
+| 2026-12-04 02:59:32 | [lookup-mcp](https://crates.io/crates/lookup-mcp) | 0.0.0 | 0 | Model Context Protocol (MCP) server over lookup-core |
+| 2026-12-04 03:07:54 | [safe-expr](https://crates.io/crates/safe-expr) | 0.1.0 | 0 | A safe, compiled expression language with exact decimal arithmetic and dates, g… |
+| 2026-12-04 03:09:24 | [lookup-cli](https://crates.io/crates/lookup-cli) | 0.0.0 | 0 | Search, fetch, scrape, and synthesize web content, free sources first |
+| 2026-12-04 03:16:24 | [tempcord-cron](https://crates.io/crates/tempcord-cron) | 0.1.0 | 0 | Five-field cron expressions for Tempcord Tasks, with no dependencies. |
+| 2026-12-04 03:16:25 | [tempcord-http-path](https://crates.io/crates/tempcord-http-path) | 0.1.0 | 0 | Route paths such as /guilds/{guild} for Tempcord HTTP, with no dependencies. |
+| 2026-12-04 03:16:25 | [tempcord-macros](https://crates.io/crates/tempcord-macros) | 0.1.0 | 0 | Attribute macros for Tempcord: #[command], #[button], #[select_menu], #[modal],… |
+| 2026-12-04 03:16:27 | [hostmem-scryer-media](https://crates.io/crates/hostmem-scryer-media) | 0.1.0 | 0 | Internal crate of the scryer-media archive crates (par2-rs, par3-rs): the memor… |
+| 2026-12-04 03:16:28 | [tempcord](https://crates.io/crates/tempcord) | 0.1.0 | 0 | Discord bots whose commands, components and events are declared with attributes… |
+| 2026-12-04 03:16:29 | [tempcord-http-macros](https://crates.io/crates/tempcord-http-macros) | 0.1.0 | 0 | The #[route] attribute for Tempcord HTTP. |
+| 2026-12-04 03:16:42 | [blake3-scryer-media](https://crates.io/crates/blake3-scryer-media) | 0.1.0 | 0 | Internal crate of the scryer-media archive crates (par2-rs, par3-rs): BLAKE3 ha… |
 
 ## Data source
 

@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T02:23:38.597772Z,rustext-core,0.1.1,0,0,https://github.com/zeuros/rustext,"UI-agnostic text model, selections, edits, history and commands of the rustext editor"
+2026-12-04T02:23:44.602447Z,rustext-diff,0.1.1,0,0,https://github.com/zeuros/rustext,"Diff computation for the rustext diff editor: hunks, inner changes, aligned rows, patches"
+2026-12-04T02:24:35.948372Z,rustext-syntax,0.1.1,0,0,https://github.com/zeuros/rustext,Languages and syntax highlighting of the rustext editor (syntect + two-face grammars)
+2026-12-04T02:24:44.120598Z,rustext-workspace,0.1.1,0,0,https://github.com/zeuros/rustext,"Folder-level logic of the rustext editor: file tree, fuzzy finder, find in files"
+2026-12-04T02:24:50.559405Z,visado-ssf,0.5.0,0,0,https://github.com/dyokto/visado,"Receive OpenID Shared Signals (SSF 1.0, CAEP 1.0, RISC 1.0) Security Event Tokens and keep the revocations they carry."
+2026-12-04T02:25:09.725755Z,rustext-egui,0.1.1,0,0,https://github.com/zeuros/rustext,egui widgets of the rustext editor: CodeEditor and DiffEditor
+2026-12-04T02:28:00.377488Z,tc_ecdh_kek,0.1.0,0,0,https://github.com/TomiCheng/tc_kdf,"The RFC 5753 ECDH KEK derivation for CMS, and agreement with it, after Bouncy Castle's ECDHKekGenerator and ECDHWithKdfBasicAgreement."
+2026-12-04T02:30:02.078745Z,hxy-editor,0.5.0,0,0,https://github.com/landaire/hxy,"Framework-agnostic hex editor model: edit state, undo/redo, vim-style input"
+2026-12-04T02:33:39.171363Z,spongey,0.1.1,0,0,https://codeberg.org/kapin/spongey,sARcaStIC SpONgE bOB
+2026-12-04T02:34:00.110663Z,rustext-lsp,0.1.1,0,0,https://github.com/zeuros/rustext,A Language Server Protocol client implementing rustext's LanguageServices
+2026-12-04T02:34:04.648371Z,proxy-net,0.7.0,0,0,https://github.com/jamesgober/proxy-net,"Reverse proxy and load balancer for services on serve-net: upstream pools, health checks, balancing policies, re-serialized forwarding, and forwarding headers rebuilt from the real client."
+2026-12-04T02:39:31.891868Z,runway-db,0.1.0,0,0,https://github.com/runway-db/runway,"Database migrations ordered by a dependency graph, packaged for any language"
+2026-12-04T02:40:23.174313Z,stegosaur,0.2.0,0,0,https://github.com/tung1883/stegosaur,"Hide encrypted files inside images, audio and text. Library and command line tool."
+2026-12-04T02:40:34.055499Z,libtdocs,0.1.0,0,0,https://github.com/tung1883/tdocs,"Turn Markdown and HTML into searchable terminal pages: convert, pack, search and lay out"
+2026-12-04T02:41:32.172693Z,rgnutls,0.3.0,0,0,https://github.com/Soccera1/rgnutls,Safe blocking TLS client and server bindings for GnuTLS
+2026-12-04T02:44:16.977835Z,saola-compiler,0.0.1,0,0,https://github.com/saolabs/saola-compiler,"Saola .sao compiler in Rust: emits JS/TS, Jinja and Blade from one AST"
+2026-12-04T02:44:26.385269Z,saola-kit,0.1.0,0,0,https://github.com/saolabs/saola-kit,"Saola core toolkit for Laravel for Rust (contexts, envelope protocol, i18n, masks, modules, Sanctum-compatible tokens)"
+2026-12-04T02:44:31.159876Z,saola-permission,0.1.0,0,0,https://github.com/saolabs/saola-permission,"Scoped role-based permissions for Laravel for Rust, compatible with saola/permission schema and semantics"
+2026-12-04T02:44:33.556037Z,saola-admin,0.1.0,0,0,https://github.com/saolabs/saola-admin,Versioned settings for Saola applications on Laravel for Rust
+2026-12-04T02:46:37.549783Z,moonproof-test-macros,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Procedural macros for moonproof-test. `#[moonproof::test]` expands a test body into a `#[tokio::test]` that acquires a TestContext for the chosen layer (simulator | sandbox).
+2026-12-04T02:46:37.806131Z,moonproof-utils,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Shared helpers (hex parsing, validation) used across moonproof crates. Mirror of midnight-js/packages/utils."
+2026-12-04T02:46:39.669279Z,moonproof-codegen-core,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Loads contract.mpir, runs a type-mapping table over every TypeDescriptor, attaches a content-addressed manifest of binary key material, and produces a TypedContractIR bundle for emitters."
+2026-12-04T02:46:39.953846Z,moonproof-dapp-bridge,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Loopback JSON-RPC bridge that exposes the Midnight dApp connector API surface to local dApps. Sits between the wallet session (crates/wallet) and a browser companion extension or native dApp process.
+2026-12-04T02:46:40.365561Z,moonproof-indexer-client,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Rust client for the Midnight indexer's GraphQL API
+2026-12-04T02:47:15.432387Z,delta-mdcat,0.1.0,0,0,https://github.com/dandavison/mdcat,"A fork of pulldown-cmark-mdcat with OSC 1717 line metadata, published as a library for delta to embed"
+2026-12-04T02:49:11.195596Z,marathon-core,0.1.2,0,0,https://github.com/abe238/marathon,"Marathon's rules: sessions, timers, triggers and time parsing"
+2026-12-04T02:49:13.169851Z,marathon-power,0.1.2,0,0,https://github.com/abe238/marathon,The one place Marathon asks macOS to stay awake
+2026-12-04T02:49:14.922418Z,marathon-sensors,0.1.2,0,0,https://github.com/abe238/marathon,"Power source, battery and display state for Marathon's triggers (FFI; may use `unsafe`)"
+2026-12-04T02:49:16.987778Z,marathon-engine,0.1.2,0,0,https://github.com/abe238/marathon,"The part of Marathon that runs: keeps the Mac awake, keeps time, answers the command"
+2026-12-04T02:49:19.09625Z,marathon-cli,0.1.2,0,0,https://github.com/abe238/marathon,Keep your Mac awake while AI agents and local models work. The `marathon` command.
+2026-12-04T02:51:17.800212Z,laravel-klaviyo-rust,0.1.0,0,0,https://github.com/f4llenz/laravel-klaviyo-rust,"Klaviyo for Laravel Rust: profiles, events, lists and consent, with queued delivery that obeys rate limits."
+2026-12-04T02:59:10.32532Z,lookup-exa-api,0.0.0,0,0,https://github.com/victor-software-house/lookup,"Typed client for the Exa API, generated from its OpenAPI description"
+2026-12-04T02:59:13.620247Z,local-rcu-async,0.0.0,0,0,https://github.com/codyps/local-rcu,Placeholder: async change notification (tokio::sync::watch style) on top of local-rcu
+2026-12-04T02:59:14.346138Z,lookup-firecrawl-api,0.0.0,0,0,https://github.com/victor-software-house/lookup,"Typed client for the Firecrawl v2 Scrape API, generated from its OpenAPI description"
+2026-12-04T02:59:15.762637Z,local-rcu-left-right,0.0.0,0,0,https://github.com/codyps/local-rcu,Placeholder: left-right style double buffering on top of local-rcu
+2026-12-04T02:59:19.600506Z,lookup-perplexity-api,0.0.0,0,0,https://github.com/victor-software-house/lookup,"Typed client for the Perplexity Search, Context, and Agent APIs, generated from its OpenAPI description"
+2026-12-04T02:59:25.800615Z,lookup-core,0.0.0,0,0,https://github.com/victor-software-house/lookup,"Pure Rust SDK for free-first web fetch, search, cited answers, disk caching, and daemon coalescing"
+2026-12-04T02:59:32.832106Z,lookup-mcp,0.0.0,0,0,https://github.com/victor-software-house/lookup,Model Context Protocol (MCP) server over lookup-core
+2026-12-04T03:07:54.296691Z,safe-expr,0.1.0,0,0,https://github.com/FreeSideNomad/safe-expr,"A safe, compiled expression language with exact decimal arithmetic and dates, generic over the host context"
+2026-12-04T03:09:24.025092Z,lookup-cli,0.0.0,0,0,https://github.com/victor-software-house/lookup,"Search, fetch, scrape, and synthesize web content, free sources first"
+2026-12-04T03:16:24.493976Z,tempcord-cron,0.1.0,0,0,https://github.com/Tempcord/rust,"Five-field cron expressions for Tempcord Tasks, with no dependencies."
+2026-12-04T03:16:25.289273Z,tempcord-http-path,0.1.0,0,0,https://github.com/Tempcord/rust,"Route paths such as /guilds/{guild} for Tempcord HTTP, with no dependencies."
+2026-12-04T03:16:25.82881Z,tempcord-macros,0.1.0,0,0,https://github.com/Tempcord/rust,"Attribute macros for Tempcord: #[command], #[button], #[select_menu], #[modal], #[event]."
+2026-12-04T03:16:27.664003Z,hostmem-scryer-media,0.1.0,0,0,https://github.com/scryer-media/rarpar,"Internal crate of the scryer-media archive crates (par2-rs, par3-rs): the memory a host gives the process. No API stability or outside support."
+2026-12-04T03:16:28.871288Z,tempcord,0.1.0,0,0,https://github.com/Tempcord/rust,"Discord bots whose commands, components and events are declared with attributes and found on their own."
+2026-12-04T03:16:29.395467Z,tempcord-http-macros,0.1.0,0,0,https://github.com/Tempcord/rust,The #[route] attribute for Tempcord HTTP.
+2026-12-04T03:16:42.317947Z,blake3-scryer-media,0.1.0,0,0,https://github.com/scryer-media/rarpar,"Internal crate of the scryer-media archive crates (par2-rs, par3-rs): BLAKE3 hashing with a wide AArch64 NEON kernel. No API stability or outside support; use the blake3 crate."
