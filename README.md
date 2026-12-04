@@ -8,69 +8,80 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 11:19 UTC
+## Latest list — 2026-12-04 12:18 UTC
 
-New crates published between 2026-12-04 10:20 UTC and 2026-12-04 11:19 UTC.
+New crates published between 2026-12-04 11:19 UTC and 2026-12-04 12:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T11-19-29-760523Z.csv)
+[Full CSV](data/new-crates-2026-12-04T12-18-52-889676Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 10:21:31 | [storkv-client](https://crates.io/crates/storkv-client) | 0.1.0 | 0 | Async and sync Rust clients for StorKV |
-| 2026-12-04 10:21:39 | [syncat-cli](https://crates.io/crates/syncat-cli) | 0.6.2 | 0 | Save locally. Sync remotely. |
-| 2026-12-04 10:22:14 | [storkv-server](https://crates.io/crates/storkv-server) | 0.1.0 | 0 | StorKV network daemon and multi-protocol transports |
-| 2026-12-04 10:22:40 | [starling-flock](https://crates.io/crates/starling-flock) | 0.5.0 | 0 | MCP workload runner and live performance dashboard |
-| 2026-12-04 10:22:49 | [storkv-sdk](https://crates.io/crates/storkv-sdk) | 0.1.0 | 0 | Unified embedded and remote SDK for StorKV |
-| 2026-12-04 10:23:18 | [storkv-cli](https://crates.io/crates/storkv-cli) | 0.1.0 | 0 | Operator CLI for the StorKV storage engine |
-| 2026-12-04 10:23:53 | [storkv-tui](https://crates.io/crates/storkv-tui) | 0.1.0 | 0 | Terminal dashboard for StorKV servers |
-| 2026-12-04 10:25:36 | [storkv-ffi](https://crates.io/crates/storkv-ffi) | 0.1.0 | 0 | C ABI bindings for the StorKV storage engine |
-| 2026-12-04 10:25:43 | [xitekit](https://crates.io/crates/xitekit) | 0.0.0 | 0 | Reserved name. Under development. |
-| 2026-12-04 10:27:46 | [effekt](https://crates.io/crates/effekt) | 0.1.0 | 0 | Effekt - A library for hosting audio plugins |
-| 2026-12-04 10:27:49 | [ifcr-step](https://crates.io/crates/ifcr-step) | 0.1.0 | 0 | Two-pass parallel ISO 10303-21 STEP Part 21 lexer and offset indexer |
-| 2026-12-04 10:27:52 | [ifcr-schema](https://crates.io/crates/ifcr-schema) | 0.1.0 | 0 | Typed IFC4 and IFC4.3 ADD2 schema codecs and georeferencing |
-| 2026-12-04 10:27:55 | [ifcr-geom](https://crates.io/crates/ifcr-geom) | 0.1.0 | 0 | Fast IFC extrusion/mesh tessellation and lazy B-Rep cache |
-| 2026-12-04 10:27:56 | [ifcr-ids](https://crates.io/crates/ifcr-ids) | 0.1.0 | 0 | buildingSMART Information Delivery Specification (IDS) validator |
-| 2026-12-04 10:27:58 | [ifcr](https://crates.io/crates/ifcr) | 0.1.0 | 0 | Pure-Rust streaming ISO 10303-21 STEP, IFC4/IFC4.3, and IDS library |
-| 2026-12-04 10:29:58 | [bald-arm-a8](https://crates.io/crates/bald-arm-a8) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 10:33:42 | [laravel-api-docs](https://crates.io/crates/laravel-api-docs) | 0.1.1 | 0 | OpenAPI documentation for Laravel for Rust applications, read from their routes… |
-| 2026-12-04 10:35:44 | [storkv](https://crates.io/crates/storkv) | 0.1.0 | 0 | Embeddable, network-capable LSM key-value storage engine |
-| 2026-12-04 10:38:54 | [cadr-predicates](https://crates.io/crates/cadr-predicates) | 0.1.0 | 0 | Adaptive exact geometric predicates and rational fallback arithmetic |
-| 2026-12-04 10:39:58 | [bald-balanced-order-types](https://crates.io/crates/bald-balanced-order-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 10:40:16 | [system-design-quiz](https://crates.io/crates/system-design-quiz) | 0.1.0 | 0 | A system design quiz CLI app |
-| 2026-12-04 10:44:42 | [hermaily](https://crates.io/crates/hermaily) | 0.1.0 | 0 | Official Rust client for Hermaily, the EU-hosted transactional email service: s… |
-| 2026-12-04 10:48:32 | [dr-strange-image](https://crates.io/crates/dr-strange-image) | 2.35.0 | 0 | How dr-strange reads a container image reference: registry, repository, tag, di… |
-| 2026-12-04 10:48:48 | [maleo-buildpacks](https://crates.io/crates/maleo-buildpacks) | 0.2.0 | 0 | Polyglot framework detection and build planning for MaleoCloud |
-| 2026-12-04 10:49:06 | [maleo](https://crates.io/crates/maleo) | 0.2.0 | 0 | MaleoCloud developer CLI: init, deploy, logs, env and rollback |
-| 2026-12-04 10:49:58 | [bald-balanced-partition](https://crates.io/crates/bald-balanced-partition) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 10:51:56 | [cadr-brep](https://crates.io/crates/cadr-brep) | 0.1.0 | 0 | Non-manifold Radial-Edge B-Rep topology, Booleans, and evolution history |
-| 2026-12-04 10:52:55 | [necom](https://crates.io/crates/necom) | 0.5.0 | 0 | Core algorithms for clustering, distance-matrix processing, and phylogenetic-tr… |
-| 2026-12-04 10:52:57 | [necom-cli](https://crates.io/crates/necom-cli) | 0.5.0 | 0 | Command-line toolkit for clustering, distance-matrix processing, and phylogenet… |
-| 2026-12-04 10:53:10 | [statime-ntp](https://crates.io/crates/statime-ntp) | 0.1.0 | 0 | Statime packet parsing and algorithms |
-| 2026-12-04 10:55:38 | [huawei-cloud-api-definitions-AICS](https://crates.io/crates/huawei-cloud-api-definitions-AICS) | 0.1.20261204 | 0 | Huawei Cloud API definitions, generated from OpenAPI spec |
-| 2026-12-04 10:56:32 | [factorgraph-math](https://crates.io/crates/factorgraph-math) | 0.1.0 | 0 | Rotations, poses and points as Lie groups for factorgraph, a factor-graph libra… |
-| 2026-12-04 10:56:55 | [factorgraph-inference](https://crates.io/crates/factorgraph-inference) | 0.1.0 | 0 | Keys and symbols for factorgraph, a factor-graph library modeled on GTSAM. |
-| 2026-12-04 10:57:20 | [factorgraph-linear](https://crates.io/crates/factorgraph-linear) | 0.1.0 | 0 | Linear factor graphs and the incremental Bayes tree behind factorgraph, a facto… |
-| 2026-12-04 10:58:24 | [factorgraph-nonlinear](https://crates.io/crates/factorgraph-nonlinear) | 0.1.0 | 0 | Factors, noise models, nonlinear optimizers and iSAM2 for factorgraph, a factor… |
-| 2026-12-04 10:58:51 | [factorgraph-navigation](https://crates.io/crates/factorgraph-navigation) | 0.1.0 | 0 | IMU preintegration, IMU and GPS factors for factorgraph, a factor-graph library… |
-| 2026-12-04 10:59:58 | [bald-binary-read](https://crates.io/crates/bald-binary-read) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 11:01:28 | [yk-nudge](https://crates.io/crates/yk-nudge) | 0.2.0 | 0 | Flash the screen when an SSH FIDO security key (YubiKey) is waiting for a touch… |
-| 2026-12-04 11:02:03 | [umbr-repomap](https://crates.io/crates/umbr-repomap) | 0.1.0 | 0 | Maps a git repository: modules, types, architecture pages, process diagrams and… |
-| 2026-12-04 11:04:14 | [zuvra](https://crates.io/crates/zuvra) | 0.0.1 | 0 | Open-source realtime server: durable pub/sub channels, presence, history and re… |
-| 2026-12-04 11:04:20 | [cadr-nurbs](https://crates.io/crates/cadr-nurbs) | 0.1.0 | 0 | Rational B-spline curves and surfaces (Cox-de Boor, refinement, intersections) |
-| 2026-12-04 11:05:40 | [laravel-keyring](https://crates.io/crates/laravel-keyring) | 0.1.0 | 0 | Keyring for Laravel for Rust: passwords, passkeys and second factors, tracked s… |
-| 2026-12-04 11:07:43 | [scry](https://crates.io/crates/scry) | 0.2.0-pre.1 | 0 | Scry — Unified, secure, persistent web terminal sharing for Linux |
-| 2026-12-04 11:09:44 | [runi-rate](https://crates.io/crates/runi-rate) | 0.1.0 | 0 | Per-interval rates from cumulative counters (wraps and resets), windowed min/ma… |
-| 2026-12-04 11:09:46 | [runi-context](https://crates.io/crates/runi-context) | 0.1.0 | 0 | Cancellation and deadlines for blocking waits, the std-only analogue of Go's co… |
-| 2026-12-04 11:09:49 | [runi-chain](https://crates.io/crates/runi-chain) | 0.1.0 | 0 | Tamper-evident hash chains: seal records, verify where and how a chain broke. |
-| 2026-12-04 11:09:51 | [runi-stats](https://crates.io/crates/runi-stats) | 0.1.0 | 0 | Describe, split, scale and test a column: the first ten minutes of a data probl… |
-| 2026-12-04 11:09:53 | [runi-toon](https://crates.io/crates/runi-toon) | 0.1.0 | 0 | TOON, the token-frugal table format models write: reader, writer, typed encode/… |
-| 2026-12-04 11:09:59 | [bald-binary-write](https://crates.io/crates/bald-binary-write) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 11:10:37 | [factorgraph-slam](https://crates.io/crates/factorgraph-slam) | 0.1.0 | 0 | Pose-graph, landmark and camera factors and a g2o reader for factorgraph, a fac… |
-| 2026-12-04 11:12:33 | [allot-updater](https://crates.io/crates/allot-updater) | 0.7.0 | 0 | Internal to Allot, no stable API: finds, downloads and checks Allot releases |
-| 2026-12-04 11:12:44 | [factorgraph](https://crates.io/crates/factorgraph) | 0.1.0 | 0 | A factor-graph library for robotics and SLAM, modeled on GTSAM. |
-| 2026-12-04 11:14:57 | [runi-drift](https://crates.io/crates/runi-drift) | 0.1.0 | 0 | Streaming regime-change detection: Welford, EWMA, EWMA chart, CUSUM, Page-Hinkl… |
-| 2026-12-04 11:15:17 | [lib_tsaialign](https://crates.io/crates/lib_tsaialign) | 9.0.0 | 0 | Experimental sequence alignment with template switches |
-| 2026-12-04 11:17:16 | [cadr-constraints](https://crates.io/crates/cadr-constraints) | 0.1.0 | 0 | 2D and 3D parametric geometric constraint solver |
+| 2026-12-04 11:19:59 | [bald-bitcode-blob](https://crates.io/crates/bald-bitcode-blob) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 11:24:22 | [phantom-fractal-lang](https://crates.io/crates/phantom-fractal-lang) | 0.1.0 | 0 | Language trait for Phantom extractors. |
+| 2026-12-04 11:24:44 | [phantom-fractal-store](https://crates.io/crates/phantom-fractal-store) | 0.1.0 | 0 | Store for a Phantom extract. |
+| 2026-12-04 11:24:47 | [phantom-fractal-lang-rust](https://crates.io/crates/phantom-fractal-lang-rust) | 0.1.0 | 0 | Rust source extractor for Phantom. |
+| 2026-12-04 11:24:50 | [phantom-fractal-lang-go](https://crates.io/crates/phantom-fractal-lang-go) | 0.1.0 | 0 | Go source extractor and resolver for Phantom. |
+| 2026-12-04 11:25:01 | [runi-sustain](https://crates.io/crates/runi-sustain) | 0.1.0 | 0 | Anti-flap decisions on noisy series: hysteresis, debounce, N-of-M, banded level… |
+| 2026-12-04 11:25:10 | [phantom-fractal-git](https://crates.io/crates/phantom-fractal-git) | 0.1.0 | 0 | Read-only git co-change mining for Phantom. |
+| 2026-12-04 11:26:58 | [xeps](https://crates.io/crates/xeps) | 0.1.0 | 0 | 极简像素绘图库：Canvas 光栅画布 + Button / Slider 即时模式 UI 控件（基于 minifb） |
+| 2026-12-04 11:28:00 | [cadr-hlr](https://crates.io/crates/cadr-hlr) | 0.1.0 | 0 | Analytic Hidden Line Removal (HLR), section slicing, and 2D vector projection |
+| 2026-12-04 11:28:59 | [azuniverse-events](https://crates.io/crates/azuniverse-events) | 0.1.0 | 0 | Service-independent event envelopes and opt-in outbound delivery |
+| 2026-12-04 11:29:46 | [azuniverse](https://crates.io/crates/azuniverse) | 0.1.0 | 0 | Optional local host for the az* emulator family: shared identity, CA, discovery… |
+| 2026-12-04 11:30:01 | [bald-bucket-sort](https://crates.io/crates/bald-bucket-sort) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 11:33:20 | [blt](https://crates.io/crates/blt) | 1.4.2 | 0 | A file-based issue tracker and project memory for people and coding agents |
+| 2026-12-04 11:35:07 | [runi-lazy](https://crates.io/crates/runi-lazy) | 0.1.0 | 0 | Deferred values computed at most once, that can be started early and composed. |
+| 2026-12-04 11:36:59 | [fsconventions](https://crates.io/crates/fsconventions) | 0.1.1 | 0 | Shared commit grammar, bump policy, tag templates, config, and diagnostics for… |
+| 2026-12-04 11:39:28 | [fscommit](https://crates.io/crates/fscommit) | 0.1.1 | 0 | Lint commit messages against Conventional Commits. |
+| 2026-12-04 11:39:53 | [fschangelog](https://crates.io/crates/fschangelog) | 0.1.1 | 0 | Render changelog sections from git history. |
+| 2026-12-04 11:39:58 | [bald-build-runtime](https://crates.io/crates/bald-build-runtime) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 11:40:48 | [vantage-crypto](https://crates.io/crates/vantage-crypto) | 0.1.0 | 0 | Inventory quantum-vulnerable cryptography in code and endpoints; emit CycloneDX… |
+| 2026-12-04 11:41:02 | [fsversion](https://crates.io/crates/fsversion) | 0.1.1 | 0 | Computes the next version and releases one package. |
+| 2026-12-04 11:42:27 | [merman-fs-tx](https://crates.io/crates/merman-fs-tx) | 0.12.0 | 0 | Crash-recoverable atomic file and multi-file publication transactions for Merma… |
+| 2026-12-04 11:43:03 | [merman-layout-shoal](https://crates.io/crates/merman-layout-shoal) | 0.12.0 | 0 | Experimental layered, lane, and grid layout for measured directed graphs. |
+| 2026-12-04 11:44:03 | [sagacore](https://crates.io/crates/sagacore) | 0.1.0 | 0 | Saga pattern orchestration for distributed transactions across microservices |
+| 2026-12-04 11:45:10 | [runi-salvage](https://crates.io/crates/runi-salvage) | 0.1.0 | 0 | JSON out of a language model's reply: scan prose for balanced values and decode… |
+| 2026-12-04 11:47:06 | [merman-ascii-core](https://crates.io/crates/merman-ascii-core) | 0.12.0 | 0 | Shared terminal rendering primitives and model contracts for Merman. |
+| 2026-12-04 11:49:20 | [merman-core-preprocess](https://crates.io/crates/merman-core-preprocess) | 0.12.0 | 0 | Controlled source text edits and byte-span mapping for Merman. |
+| 2026-12-04 11:49:59 | [bald-byte-search](https://crates.io/crates/bald-byte-search) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 11:51:40 | [broadcast-core](https://crates.io/crates/broadcast-core) | 0.1.0 | 0 | Frozen wire-format contract for the rust-broadcast crates: symmetric Parse/Seri… |
+| 2026-12-04 11:52:03 | [merman-icon-fetch](https://crates.io/crates/merman-icon-fetch) | 0.12.0 | 0 | SSRF-hardened remote icon pack fetcher and DNS/IP validator for Merman. |
+| 2026-12-04 11:52:27 | [merman-core-flow](https://crates.io/crates/merman-core-flow) | 0.12.0 | 0 | Source parsing and semantic model construction for Merman's Flowchart, Swimlane… |
+| 2026-12-04 11:53:24 | [broadcast-codec](https://crates.io/crates/broadcast-codec) | 0.1.0 | 0 | Codec seam for rust-broadcast: raw audio/video frame types, the sans-IO Decoder… |
+| 2026-12-04 11:54:04 | [merman-core-graph](https://crates.io/crates/merman-core-graph) | 0.12.0 | 0 | Syntax parsers for Merman's graph diagram families. |
+| 2026-12-04 11:55:14 | [runi-throttle](https://crates.io/crates/runi-throttle) | 0.1.0 | 0 | Caps on how often something acts: GCRA bucket, fixed-window quota, per-key cool… |
+| 2026-12-04 11:55:19 | [pdf-password-remover-qpdf-linux-arm64](https://crates.io/crates/pdf-password-remover-qpdf-linux-arm64) | 0.1.0 | 0 | QPDF runtime for pdf-password-remover on linux-arm64 |
+| 2026-12-04 11:55:25 | [pdf-password-remover-qpdf-linux-x86-64](https://crates.io/crates/pdf-password-remover-qpdf-linux-x86-64) | 0.1.0 | 0 | QPDF runtime for pdf-password-remover on linux-x86_64 |
+| 2026-12-04 11:55:32 | [pdf-password-remover-qpdf-macos-arm64](https://crates.io/crates/pdf-password-remover-qpdf-macos-arm64) | 0.1.0 | 0 | QPDF runtime for pdf-password-remover on macos-arm64 |
+| 2026-12-04 11:55:39 | [pdf-password-remover-qpdf-macos-x86-64](https://crates.io/crates/pdf-password-remover-qpdf-macos-x86-64) | 0.1.0 | 0 | QPDF runtime for pdf-password-remover on macos-x86_64 |
+| 2026-12-04 11:55:47 | [pdf-password-remover-qpdf-windows-x86-64](https://crates.io/crates/pdf-password-remover-qpdf-windows-x86-64) | 0.1.0 | 0 | QPDF runtime for pdf-password-remover on windows-x86_64 |
+| 2026-12-04 11:56:12 | [broadcast-matroska](https://crates.io/crates/broadcast-matroska) | 0.1.0 | 0 | EBML (RFC 8794) and Matroska/WebM (RFC 9559) element syntax with a sans-IO read… |
+| 2026-12-04 11:57:54 | [luagee_capi](https://crates.io/crates/luagee_capi) | 1.0.0 | 0 | Lua 5.1 C-API (cdylib + staticlib) over the safe, sandboxed, deterministic luag… |
+| 2026-12-04 11:58:01 | [luagee_mlua](https://crates.io/crates/luagee_mlua) | 1.0.0 | 0 | An mlua-style safe, Send + Sync, reentrant ergonomic facade over the sandboxed… |
+| 2026-12-04 11:59:01 | [cadr](https://crates.io/crates/cadr) | 0.1.0 | 0 | Pure-Rust CAD geometry kernel: exact predicates, Radial-Edge B-Rep, NURBS, cons… |
+| 2026-12-04 11:59:59 | [bald-cache-generation](https://crates.io/crates/bald-cache-generation) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 12:02:02 | [isobmff](https://crates.io/crates/isobmff) | 0.1.0 | 0 | ISO/IEC 14496-12:2026 (ISO BMFF) box syntax — box/FullBox headers, sample table… |
+| 2026-12-04 12:03:38 | [merman-core-sequence](https://crates.io/crates/merman-core-sequence) | 0.12.0 | 0 | Syntax and semantic model construction for Merman's sequence diagrams. |
+| 2026-12-04 12:05:13 | [pluginkit-build](https://crates.io/crates/pluginkit-build) | 0.3.0 | 0 | Authoring and management tools for pluginkit: scaffolding, pre-load checks, gra… |
+| 2026-12-04 12:05:17 | [runi-bm25](https://crates.io/crates/runi-bm25) | 0.1.0 | 0 | BM25 document ranking: Unicode tokeniser, flat postings, explained scores |
+| 2026-12-04 12:05:23 | [pdf-password-remover](https://crates.io/crates/pdf-password-remover) | 0.1.0 | 0 | Remove PDF encryption with a supplied password and bundled QPDF |
+| 2026-12-04 12:05:50 | [structmat](https://crates.io/crates/structmat) | 1.0.0 | 0 | Displacement-structured matrices over finite fields: Cauchy, Vandermonde, close… |
+| 2026-12-04 12:09:58 | [bald-cache-metadata-types](https://crates.io/crates/bald-cache-metadata-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 12:11:00 | [midad-rt](https://crates.io/crates/midad-rt) | 0.1.1 | 0 | Runtime support linked into midad native binaries |
+| 2026-12-04 12:11:02 | [midad-core](https://crates.io/crates/midad-core) | 0.1.1 | 0 | Parser, checker and interpreter for midad, a Markdown file that runs |
+| 2026-12-04 12:11:18 | [midad-native](https://crates.io/crates/midad-native) | 0.1.1 | 0 | Native backends for midad: Cranelift JIT and a C backend |
+| 2026-12-04 12:11:36 | [midad](https://crates.io/crates/midad) | 0.1.1 | 0 | The midad command line: check, run, build, fmt, vendor |
+| 2026-12-04 12:12:03 | [aecr-pig](https://crates.io/crates/aecr-pig) | 0.1.0 | 0 | Parametric Intent Graph (PIG), semantic datum anchors, Command Bus, and 3-tier… |
+| 2026-12-04 12:12:39 | [evorule-context-api](https://crates.io/crates/evorule-context-api) | 0.1.0 | 0 | EvoRule context plugin contract: the four-slot trait family (Store / Retriever… |
+| 2026-12-04 12:12:55 | [evorule-state-object](https://crates.io/crates/evorule-state-object) | 0.1.0 | 0 | State Object implementation crate: the H_exact verbatim region guard (constrain… |
+| 2026-12-04 12:13:05 | [evorule-state-recall](https://crates.io/crates/evorule-state-recall) | 0.1.0 | 0 | Incremental state surface: an append-only, recallable state event ledger (quota… |
+| 2026-12-04 12:13:14 | [evorule-state-lifecycle](https://crates.io/crates/evorule-state-lifecycle) | 0.1.0 | 0 | State Object lifecycle crate: checkpoint (deterministic serialization plus a di… |
+| 2026-12-04 12:14:24 | [merman-core-structured](https://crates.io/crates/merman-core-structured) | 0.12.0 | 0 | Syntax parsers for Merman's structured diagram families. |
+| 2026-12-04 12:15:21 | [runi-budget](https://crates.io/crates/runi-budget) | 0.1.0 | 0 | One deadline split between the phases of a piece of work, with an honest ledger… |
+| 2026-12-04 12:15:36 | [aluxdb-migration](https://crates.io/crates/aluxdb-migration) | 0.1.0 | 0 | The meaning of migrating a database: identified transitions applied once, in or… |
+| 2026-12-04 12:16:45 | [aluxdb-migration-memory](https://crates.io/crates/aluxdb-migration-memory) | 0.1.0 | 0 | Interprets migration plans in memory, and lists a plan without running it |
+| 2026-12-04 12:16:50 | [aluxdb-query](https://crates.io/crates/aluxdb-query) | 0.1.0 | 0 | The meaning of querying shaped tables: values, typed columns, filters, and a st… |
+| 2026-12-04 12:16:54 | [aluxdb-query-value](https://crates.io/crates/aluxdb-query-value) | 0.1.0 | 0 | Interprets cells and rows of queries as plain values |
+| 2026-12-04 12:17:00 | [aluxdb-query-sqlite](https://crates.io/crates/aluxdb-query-sqlite) | 0.1.0 | 0 | Interprets queries as SQLite statements, and shapes as SQLite tables |
 
 ## Data source
 

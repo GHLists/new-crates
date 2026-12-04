@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T11:19:59.438898Z,bald-bitcode-blob,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T11:24:22.614071Z,phantom-fractal-lang,0.1.0,0,0,https://github.com/Hedronite/phantom,Language trait for Phantom extractors.
+2026-12-04T11:24:44.64236Z,phantom-fractal-store,0.1.0,0,0,https://github.com/Hedronite/phantom,Store for a Phantom extract.
+2026-12-04T11:24:47.913465Z,phantom-fractal-lang-rust,0.1.0,0,0,https://github.com/Hedronite/phantom,Rust source extractor for Phantom.
+2026-12-04T11:24:50.78975Z,phantom-fractal-lang-go,0.1.0,0,0,https://github.com/Hedronite/phantom,Go source extractor and resolver for Phantom.
+2026-12-04T11:25:01.750581Z,runi-sustain,0.1.0,0,0,,"Anti-flap decisions on noisy series: hysteresis, debounce, N-of-M, banded levels with deadbands, slew limiting."
+2026-12-04T11:25:10.424309Z,phantom-fractal-git,0.1.0,0,0,https://github.com/Hedronite/phantom,Read-only git co-change mining for Phantom.
+2026-12-04T11:26:58.909893Z,xeps,0.1.0,0,0,,极简像素绘图库：Canvas 光栅画布 + Button / Slider 即时模式 UI 控件（基于 minifb）
+2026-12-04T11:28:00.794383Z,cadr-hlr,0.1.0,0,0,https://github.com/ml-rust/cadr,"Analytic Hidden Line Removal (HLR), section slicing, and 2D vector projection"
+2026-12-04T11:28:59.106997Z,azuniverse-events,0.1.0,0,0,https://github.com/monk-eee/azuniverse,Service-independent event envelopes and opt-in outbound delivery
+2026-12-04T11:29:46.206204Z,azuniverse,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Optional local host for the az* emulator family: shared identity, CA, discovery, clock and UI"
+2026-12-04T11:30:01.045154Z,bald-bucket-sort,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T11:33:20.898063Z,blt,1.4.2,0,0,https://github.com/EntropyLogix/Billet,A file-based issue tracker and project memory for people and coding agents
+2026-12-04T11:35:07.103906Z,runi-lazy,0.1.0,0,0,,"Deferred values computed at most once, that can be started early and composed."
+2026-12-04T11:36:59.624988Z,fsconventions,0.1.1,0,0,https://github.com/invictrae/fsconventions,"Shared commit grammar, bump policy, tag templates, config, and diagnostics for the fsconventions suite."
+2026-12-04T11:39:28.255971Z,fscommit,0.1.1,0,0,https://github.com/invictrae/fsconventions,Lint commit messages against Conventional Commits.
+2026-12-04T11:39:53.038262Z,fschangelog,0.1.1,0,0,https://github.com/invictrae/fsconventions,Render changelog sections from git history.
+2026-12-04T11:39:58.301069Z,bald-build-runtime,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T11:40:48.283093Z,vantage-crypto,0.1.0,0,0,https://github.com/damndeepesh/vantage,Inventory quantum-vulnerable cryptography in code and endpoints; emit CycloneDX CBOM and SARIF
+2026-12-04T11:41:02.401873Z,fsversion,0.1.1,0,0,https://github.com/invictrae/fsconventions,Computes the next version and releases one package.
+2026-12-04T11:42:27.483124Z,merman-fs-tx,0.12.0,0,0,https://github.com/Latias94/merman,Crash-recoverable atomic file and multi-file publication transactions for Merman.
+2026-12-04T11:43:03.951538Z,merman-layout-shoal,0.12.0,0,0,https://github.com/Latias94/merman,"Experimental layered, lane, and grid layout for measured directed graphs."
+2026-12-04T11:44:03.667698Z,sagacore,0.1.0,0,0,https://github.com/MohammadaminAlbooyeh/sagacore-rs,Saga pattern orchestration for distributed transactions across microservices
+2026-12-04T11:45:10.366141Z,runi-salvage,0.1.0,0,0,,JSON out of a language model's reply: scan prose for balanced values and decode the first that fits a typed destination.
+2026-12-04T11:47:06.182965Z,merman-ascii-core,0.12.0,0,0,https://github.com/Latias94/merman,Shared terminal rendering primitives and model contracts for Merman.
+2026-12-04T11:49:20.487371Z,merman-core-preprocess,0.12.0,0,0,https://github.com/Latias94/merman,Controlled source text edits and byte-span mapping for Merman.
+2026-12-04T11:49:59.95503Z,bald-byte-search,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T11:51:40.882931Z,broadcast-core,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"Frozen wire-format contract for the rust-broadcast crates: symmetric Parse/Serialize traits, checked field-width helpers, MSB-first bit I/O, reserved-bit fields, media timescales, the shared error ki…"
+2026-12-04T11:52:03.928481Z,merman-icon-fetch,0.12.0,0,0,https://github.com/Latias94/merman,SSRF-hardened remote icon pack fetcher and DNS/IP validator for Merman.
+2026-12-04T11:52:27.038919Z,merman-core-flow,0.12.0,0,0,https://github.com/Latias94/merman,"Source parsing and semantic model construction for Merman's Flowchart, Swimlane, and Agentflow diagrams."
+2026-12-04T11:53:24.120878Z,broadcast-codec,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"Codec seam for rust-broadcast: raw audio/video frame types, the sans-IO Decoder/Encoder traits an outside codec plugs into, and the registry that chooses among providers. Holds no codec itself. no_st…"
+2026-12-04T11:54:04.095414Z,merman-core-graph,0.12.0,0,0,https://github.com/Latias94/merman,Syntax parsers for Merman's graph diagram families.
+2026-12-04T11:55:14.235942Z,runi-throttle,0.1.0,0,0,,"Caps on how often something acts: GCRA bucket, fixed-window quota, per-key cooldown, jittered backoff, circuit breaker."
+2026-12-04T11:55:19.704433Z,pdf-password-remover-qpdf-linux-arm64,0.1.0,0,0,,QPDF runtime for pdf-password-remover on linux-arm64
+2026-12-04T11:55:25.833647Z,pdf-password-remover-qpdf-linux-x86-64,0.1.0,0,0,,QPDF runtime for pdf-password-remover on linux-x86_64
+2026-12-04T11:55:32.599706Z,pdf-password-remover-qpdf-macos-arm64,0.1.0,0,0,,QPDF runtime for pdf-password-remover on macos-arm64
+2026-12-04T11:55:39.124401Z,pdf-password-remover-qpdf-macos-x86-64,0.1.0,0,0,,QPDF runtime for pdf-password-remover on macos-x86_64
+2026-12-04T11:55:47.531386Z,pdf-password-remover-qpdf-windows-x86-64,0.1.0,0,0,,QPDF runtime for pdf-password-remover on windows-x86_64
+2026-12-04T11:56:12.370356Z,broadcast-matroska,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"EBML (RFC 8794) and Matroska/WebM (RFC 9559) element syntax with a sans-IO reader and writer, no_std."
+2026-12-04T11:57:54.919231Z,luagee_capi,1.0.0,0,0,https://github.com/alexstanovoy/luagee,"Lua 5.1 C-API (cdylib + staticlib) over the safe, sandboxed, deterministic luagee interpreter."
+2026-12-04T11:58:01.104993Z,luagee_mlua,1.0.0,0,0,https://github.com/alexstanovoy/luagee,"An mlua-style safe, Send + Sync, reentrant ergonomic facade over the sandboxed deterministic luagee Lua 5.1 interpreter, with zero unsafe code and zero external dependencies."
+2026-12-04T11:59:01.573364Z,cadr,0.1.0,0,0,https://github.com/ml-rust/cadr,"Pure-Rust CAD geometry kernel: exact predicates, Radial-Edge B-Rep, NURBS, constraint solver, and analytic HLR"
+2026-12-04T11:59:59.046371Z,bald-cache-generation,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T12:02:02.23568Z,isobmff,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"ISO/IEC 14496-12:2026 (ISO BMFF) box syntax — box/FullBox headers, sample tables, movie fragments, CENC, DASH emsg, still-image items, plus a sans-IO reader and writers. no_std."
+2026-12-04T12:03:38.297942Z,merman-core-sequence,0.12.0,0,0,https://github.com/Latias94/merman,Syntax and semantic model construction for Merman's sequence diagrams.
+2026-12-04T12:05:13.109555Z,pluginkit-build,0.3.0,0,0,https://github.com/ferrole/pluginkit,"Authoring and management tools for pluginkit: scaffolding, pre-load checks, grain compilation, signing, packaging, install and listing, usable as a library or from the command line"
+2026-12-04T12:05:17.583273Z,runi-bm25,0.1.0,0,0,,"BM25 document ranking: Unicode tokeniser, flat postings, explained scores"
+2026-12-04T12:05:23.707674Z,pdf-password-remover,0.1.0,0,0,,Remove PDF encryption with a supplied password and bundled QPDF
+2026-12-04T12:05:50.619169Z,structmat,1.0.0,0,0,https://github.com/nanithefkuc/structmat,"Displacement-structured matrices over finite fields: Cauchy, Vandermonde, closed-form inverses."
+2026-12-04T12:09:58.696503Z,bald-cache-metadata-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T12:11:00.378019Z,midad-rt,0.1.1,0,0,https://github.com/mdexec/midad,Runtime support linked into midad native binaries
+2026-12-04T12:11:02.514403Z,midad-core,0.1.1,0,0,https://github.com/mdexec/midad,"Parser, checker and interpreter for midad, a Markdown file that runs"
+2026-12-04T12:11:18.434117Z,midad-native,0.1.1,0,0,https://github.com/mdexec/midad,Native backends for midad: Cranelift JIT and a C backend
+2026-12-04T12:11:36.717084Z,midad,0.1.1,0,0,https://github.com/mdexec/midad,"The midad command line: check, run, build, fmt, vendor"
+2026-12-04T12:12:03.952117Z,aecr-pig,0.1.0,0,0,https://github.com/ml-rust/aecr,"Parametric Intent Graph (PIG), semantic datum anchors, Command Bus, and 3-tier verification state"
+2026-12-04T12:12:39.854488Z,evorule-context-api,0.1.0,0,0,https://github.com/evorule/evorule-context,EvoRule context plugin contract: the four-slot trait family (Store / Retriever / Memory / ContextAssembler) with capability handshake and snapshot payload primitives
+2026-12-04T12:12:55.670677Z,evorule-state-object,0.1.0,0,0,https://github.com/evorule/evorule-context,State Object implementation crate: the H_exact verbatim region guard (constraint / decision / veto / redline) and the deterministic State Object builder
+2026-12-04T12:13:05.394967Z,evorule-state-recall,0.1.0,0,0,https://github.com/evorule/evorule-context,"Incremental state surface: an append-only, recallable state event ledger (quota / sequence / prev-chain technique port) feeding the State Object"
+2026-12-04T12:13:14.667127Z,evorule-state-lifecycle,0.1.0,0,0,https://github.com/evorule/evorule-context,State Object lifecycle crate: checkpoint (deterministic serialization plus a digest anchor) and restore (verbatim exact-region rebuild plus incremental state surface reclaim)
+2026-12-04T12:14:24.159744Z,merman-core-structured,0.12.0,0,0,https://github.com/Latias94/merman,Syntax parsers for Merman's structured diagram families.
+2026-12-04T12:15:21.409115Z,runi-budget,0.1.0,0,0,,"One deadline split between the phases of a piece of work, with an honest ledger of how each spent its share."
+2026-12-04T12:15:36.851995Z,aluxdb-migration,0.1.0,0,0,https://github.com/alux-network/alux-rust,"The meaning of migrating a database: identified transitions applied once, in order, with baseline adoption"
+2026-12-04T12:16:45.954159Z,aluxdb-migration-memory,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Interprets migration plans in memory, and lists a plan without running it"
+2026-12-04T12:16:50.631977Z,aluxdb-query,0.1.0,0,0,https://github.com/alux-network/alux-rust,"The meaning of querying shaped tables: values, typed columns, filters, and a store"
+2026-12-04T12:16:54.908026Z,aluxdb-query-value,0.1.0,0,0,https://github.com/alux-network/alux-rust,Interprets cells and rows of queries as plain values
+2026-12-04T12:17:00.919819Z,aluxdb-query-sqlite,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Interprets queries as SQLite statements, and shapes as SQLite tables"
