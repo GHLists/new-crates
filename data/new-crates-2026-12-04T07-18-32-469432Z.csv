@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T06:19:38.460168Z,tailwind-typed-core,0.1.2,0,0,https://github.com/akesson/tailwind-typed,Manifest model and class checker behind the tailwind-typed `tw!` macro
+2026-12-04T06:19:40.90413Z,cargo-tw,0.1.2,0,0,https://github.com/akesson/tailwind-typed,"cargo tw: manifest, fmt, inline and dead-class tools for tailwind-typed"
+2026-12-04T06:19:41.945172Z,tailwind-typed-macros,0.1.2,0,0,https://github.com/akesson/tailwind-typed,Proc macros for tailwind-typed
+2026-12-04T06:19:43.536388Z,tailwind-typed,0.1.2,0,0,https://github.com/akesson/tailwind-typed,Tailwind v4 classes verified at build time against your Tailwind setup
+2026-12-04T06:22:50.100873Z,zap-guru,0.1.0,0,0,https://github.com/StarcevAlexander/zap-guru,"Uber Zap-style structured logging for Rust - typed fields, levels, JSON and console encoders, base fields, sampling and an in-memory sink for tests. Zero dependencies."
+2026-12-04T06:22:59.526899Z,kargo-build-cli,0.7.0,0,0,https://github.com/kargobuild/kargo,Kargo CLI binary: command-line interface for the Kargo Kotlin build tool
+2026-12-04T06:24:51.270621Z,moonproof-session,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Shared session helpers used by the moonproof CLI and console: keystore unlock, network resolution, wallet sync, contract-arg encoding, sentinels."
+2026-12-04T06:25:02.426728Z,capyshield-pq,0.3.0,0,0,https://github.com/capyshield-hq/capyshield,"Post-quantum readiness from observed TLS traffic: classify, probe, CBOM"
+2026-12-04T06:25:52.976658Z,cortexa-aws-arc-region-switch,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ARC-REGION-SWITCH service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T06:27:26.264635Z,gpt_image2,0.1.0,0,0,,"Prompt toolkit and website helper for GPT Image 2, a free AI image generator and photo editor (https://gpt-image2.net/)"
+2026-12-04T06:31:26.524387Z,rustwhere-core,0.1.6,0,0,https://github.com/namhoangdev31/rustwhere,"Core toolchain discovery, workspace manifest resolution, and Cargo JSON parsing for RustWhere."
+2026-12-04T06:31:44.928456Z,rustwhere-lsp,0.1.6,0,0,https://github.com/namhoangdev31/rustwhere,Crash-recovering rust-analyzer LSP supervisor with process-group cleanup and UDS bridge.
+2026-12-04T06:32:02.732144Z,rustwhere-dap,0.1.6,0,0,https://github.com/namhoangdev31/rustwhere,DAP debug adapter wrapper for lldb-dap and GDB 14+ with Rust pretty-printers and Android NDK helpers.
+2026-12-04T06:32:28.273227Z,rustwhere-mcp,0.1.6,0,0,https://github.com/namhoangdev31/rustwhere,AI-native Model Context Protocol (MCP) stdio bridge multiplexing live rust-analyzer UDS state and Cargo diagnostics.
+2026-12-04T06:32:51.034532Z,rustwhere-cli,0.1.6,0,0,https://github.com/namhoangdev31/rustwhere,"Unified RustWhere CLI binary (doctor, lsp, dap, mcp, android, install) for Antigravity IDE, VS Code, and Android Studio."
+2026-12-04T06:34:50.515788Z,moonproof-testkit,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"The contract environment tests and scripts drive in any language: contract artifacts, accounts, deploy, call, typed ledger reads and cheatcodes on an in-process chain"
+2026-12-04T06:37:35.59175Z,rouge-update,0.1.0,0,0,https://github.com/jcarver989/rouge,"Signed update manifests, update checks and in-place installs for Rouge apps"
+2026-12-04T06:39:21.615141Z,litebucket-cas,0.1.0,0,0,https://github.com/cole-robertson/litebucket,"Zero-dependency AWS SigV4 S3/R2 conditional-CAS client (If-None-Match / If-Match), HTTP Range GETs, and fenced distributed leases for LiteBucket."
+2026-12-04T06:39:47.246405Z,litebucket-vfs,0.1.1,0,0,https://github.com/cole-robertson/litebucket,"Pure-Rust SQLite VFS backed directly by S3, Cloudflare R2, and Laravel Cloud Object Storage: lazy 4 KB Range GETs, AES-256-GCM per-page encryption, If-None-Match fencing, and PITR."
+2026-12-04T06:40:01.1122Z,litebucket-handoff,0.1.0,0,0,https://github.com/cole-robertson/litebucket,Zero-downtime primary/standby SQLite handoff controller with S3/R2 CAS fenced leases for rolling container deployments.
+2026-12-04T06:40:11.412049Z,litebucket,0.1.0,0,0,https://github.com/cole-robertson/litebucket,"Durable SQLite on S3, Cloudflare R2, and Laravel Cloud Object Storage — CLI & proxy for zero-sidecar cloud-native SQLite with PITR, encryption, and per-tenant isolation."
+2026-12-04T06:40:17.254841Z,laravel-rust-litebucket,0.1.2,0,0,https://github.com/cole-robertson/litebucket,"Drop-in LiteBucket integration for laravel-rust: 1-line .with_litebucket(), durable SQLite on S3/R2/Laravel Cloud Object Storage, per-tenant hooks, write-forwarding middleware, and Artisan commands."
+2026-12-04T06:41:36.603736Z,hivo-core,0.1.0,0,0,,"Core library of hivo, an agent-native version control system"
+2026-12-04T06:41:39.814027Z,hivo-git,0.1.0,0,0,,Git import and export for hivo
+2026-12-04T06:41:41.853025Z,hivo-server,0.1.0,0,0,,hivo serve: hosts hivo repositories over HTTP with a group-committing land queue and MCP
+2026-12-04T06:41:43.518926Z,hivo,0.1.0,0,0,,"Agent-native version control: lanes for every agent, CAS landing, JSON CLI and MCP server"
+2026-12-04T06:43:52.580675Z,dzmba-cc_cost_statusline,1.0.1,0,0,https://github.com/DerekZiemba/cc_cost_statusline,"Fast Claude Code statusline: cost, tokens, cache usage, model, and prompt-cache expiry"
+2026-12-04T06:44:48.642868Z,moonproof-dapp,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Dapp-facing facade — single import surface for Rust dapps. Re-exports the contracts pipeline (deploy / find_deployed / ContractCalls / providers) plus high-level helpers for opening a moonproof CLI k…
+2026-12-04T06:45:39.383114Z,envoy-post-quantum,0.1.0,0,0,https://github.com/introspection-org/envoy-post-quantum,"Envoy ext_authz service verifying JWTs, including ML-DSA-65 post-quantum signatures"
+2026-12-04T06:46:41.414932Z,xtee-model-provider-protocol,0.1.0,0,0,https://github.com/TomGoh/xtee-model-provider-protocol,LSP/1 wire protocol for model-provider relays
+2026-12-04T06:47:47.211429Z,pamba,0.4.0,0,0,https://github.com/shuwariafrica/pamba,"The loop a native program runs on: state that answers messages with effects as data, on any platform, testable with no window"
+2026-12-04T06:47:54.744809Z,pamba-host,0.4.0,0,0,https://github.com/shuwariafrica/pamba,"What a native program asks of the computer it runs on, with no window and no drawing: on every platform, each by that platform's own means"
+2026-12-04T06:48:02.020701Z,pamba-windows,0.4.0,0,0,https://github.com/shuwariafrica/pamba,"Pamba's Windows layer: a program drawn with WinUI 3, its effects performed and its loop run on the window's thread"
+2026-12-04T06:48:20.147917Z,pamba-windows-build,0.4.0,0,0,https://github.com/shuwariafrica/pamba,What the build script of a program on Pamba's Windows layer calls: the Windows App Runtime staged beside the executable
+2026-12-04T06:49:38.715797Z,xtee-tipc-channel,0.1.0,0,0,https://github.com/TomGoh/xtee-tipc-channel,A TLS-PSK byte channel for the XTEE TIPC bridge
+2026-12-04T06:50:02.15441Z,snip-format,0.1.0,0,0,https://github.com/eggstack/snip-it,The snip-it snippet record and its TOML dialect: types and validation only
+2026-12-04T06:54:48.599509Z,moonproof-test,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Ergonomic test harness for moonproof contracts. Owns the boilerplate of bringing up a docker sandbox, deriving a genesis test wallet, loading verifier keys, and wiring fee-balancing + pre-submit hook…"
+2026-12-04T06:57:36.190663Z,qshift-core,0.1.0,0,0,https://github.com/Implemit/qshift,"Core model for Implemit QShift: algorithms, TLS groups, evidence, findings and closure rules"
+2026-12-04T06:57:37.691651Z,qshift-egress,0.1.0,0,0,https://github.com/Implemit/qshift,"The single outbound network path for Implemit QShift: destination policy, DNS pinning and SSRF guard"
+2026-12-04T06:57:40.689642Z,qshift-tls,0.1.0,0,0,https://github.com/Implemit/qshift,"TLS probing for Implemit QShift: version, cipher suite and group enumeration, key-exchange parameters and certificate analysis"
+2026-12-04T06:57:44.218586Z,qshift-net,0.1.0,0,0,https://github.com/Implemit/qshift,"Host scans for Implemit QShift: TLS legs with STARTTLS, SSH key exchange and host keys, and findings"
+2026-12-04T06:57:47.472122Z,qshift,0.1.0,0,0,https://github.com/Implemit/qshift,"Check servers for weak and quantum-vulnerable cryptography: TLS versions, suites, post-quantum key exchange, certificates and SSH"
+2026-12-04T07:00:00.437993Z,e-runtime,2.0.0,0,0,https://github.com/gloridifice/e,Headless contracts for native agent runtimes
+2026-12-04T07:00:11.704706Z,merman-usvg,0.50.2,0,0,https://github.com/Latias94/merman,"Merman's SVG parser and text shaping library, based on usvg."
+2026-12-04T07:00:23.624812Z,merman-krilla,0.8.2,0,0,https://github.com/Latias94/merman,"Merman's PDF writer, based on Krilla."
+2026-12-04T07:01:03.675839Z,e-codex,2.0.0,0,0,https://github.com/gloridifice/e,Headless Codex app-server adapter for eagent
+2026-12-04T07:01:11.922375Z,e-antigravity,2.0.0,0,0,https://github.com/gloridifice/e,Native Antigravity CLI ACP adapter for e-agent
+2026-12-04T07:01:32.916326Z,flux3,0.1.0,0,0,,"Prompt toolkit and website helper for Flux 3 AI, a free image and video generator (https://flux3-ai.com/)"
+2026-12-04T07:01:35.936634Z,merman-resvg,0.50.0,0,0,https://github.com/Latias94/merman,"Merman's SVG rasterizer, based on resvg."
+2026-12-04T07:02:08.97497Z,merman-krilla-svg,0.8.1,0,0,https://github.com/Latias94/merman,"Merman's SVG-to-PDF adapter, based on krilla-svg."
+2026-12-04T07:04:44.521064Z,laravel-queue-rabbitmq-rs,0.1.0,0,0,https://github.com/thangnm93/laravel-queue-rabbitmq-rs,"A RabbitMQ queue driver for Laravel for Rust, compatible with the topology of vladimir-yuldashev/laravel-queue-rabbitmq"
+2026-12-04T07:04:46.803765Z,moonproof,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Single-crate Rust SDK for building, testing, and deploying Midnight Compact contracts with Moonproof."
+2026-12-04T07:06:04.175971Z,laravel-search-elasticsearch-rs,0.1.0,0,0,https://github.com/thangnm93/laravel-search-elasticsearch-rs,"Elasticsearch search engine for Laravel for Rust, compatible with indexes maintained by the PHP scout-elasticsearch-driver"
+2026-12-04T07:10:07.282313Z,nordisk-russh-util,0.52.1,0,0,https://git.gunnar.rs/nordisk/russh,"russh-util (runtime abstraction utilities for russh) as upstream's tag v0.65.4 has it, for nordisk-russh: russh-util 0.52.0 on crates.io pulls chrono on wasm32 and through it a C build for Haiku; thi…"
+2026-12-04T07:10:19.304345Z,nordisk-russh,0.65.5,0,0,https://git.gunnar.rs/nordisk/russh,"russh 0.65.4 (a client and server SSH library) with the aws-lc-rs / ring crypto backend replaced by RustCrypto: pure Rust, the same API, the same bytes on the wire"
+2026-12-04T07:16:29.681801Z,no-mistakes-rules-actions,0.109.130,0,0,https://github.com/jongleberry/no-mistakes,GitHub Actions workflow and shell rule evaluation for no-mistakes
+2026-12-04T07:17:08.407638Z,canvist_crdt,0.0.0,0,0,https://github.com/canvist/canvist,"Purpose-built CRDT engine for canvist documents and canvas scenes: Kleppmann movable trees, UTF-8 B+ tree FugueMax text, lossless splits, Peritext marks, GC-safe undo, and columnar snapshots"
