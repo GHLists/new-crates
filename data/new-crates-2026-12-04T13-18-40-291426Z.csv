@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T12:19:52.853985Z,isobmff-tokio,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,Async (tokio) driver over the isobmff sans-IO MP4 reader.
+2026-12-04T12:19:58.174803Z,bald-call-graph-sort,1.0.0,0,0,https://github.com/kevinheavey/bald,Call-graph-based function ordering for linker code layout.
+2026-12-04T12:20:23.284409Z,cargo-cryptolint,0.16.0,0,0,https://github.com/paweljakubas/cargo-cryptolint,Source-level cryptographic policy enforcement for Rust
+2026-12-04T12:21:07.584695Z,broadcast-bitstream,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"Codec bitstream parsers for rust-broadcast: the exp-Golomb/RBSP bit reader, NAL classification, SPS/slice/interlace facts, HDR metadata, AAC AudioSpecificConfig and ADTS, AC-3/E-AC-3, AC-4, DTS core,…"
+2026-12-04T12:21:16.511412Z,broadcast-net,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"Runtime foundation for the rust-broadcast network crates: retry and reconnect schedules, connection timeouts, ABR variant choice, UDP socket options, the HTTP Range header, HTTP range, Date and URL h…"
+2026-12-04T12:22:57.615347Z,aecr-cost,0.1.0,0,0,https://github.com/ml-rust/aecr,"Live 5D quantity takeoff and BoM/BQ compiler (building, civil, configurable standards and rate books)"
+2026-12-04T12:23:40.577509Z,merman-ascii-graph,0.12.0,0,0,https://github.com/Latias94/merman,Terminal rendering for Merman's graph diagram families.
+2026-12-04T12:25:25.325928Z,runi-forecast,0.1.0,0,0,,"ARIMAX fitting and forecasting, and seasonal decomposition (period detection, Fourier seasonality, trend changepoints), std only."
+2026-12-04T12:29:01.520156Z,lambdaorm-data-gateway-client,0.4.0,0,0,https://github.com/lambda-orm/data-gateway,"Rust client of the λORM Data Gateway: one API over REST, WebSocket and MCP"
+2026-12-04T12:29:59.156642Z,bald-call-graph-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T12:32:27.370881Z,sayn,0.1.0,0,0,https://github.com/samuelcolvin/sayn,"sayn (pronounced ""sane""): read text files aloud with local Kokoro TTS, a nicer `say`"
+2026-12-04T12:33:41.805435Z,merman-ascii-sequence,0.12.0,0,0,https://github.com/Latias94/merman,Terminal rendering for Merman's Sequence and ZenUML diagrams.
+2026-12-04T12:34:04.304735Z,corvax,0.2.0,0,0,https://github.com/sloev/CORVAX,"CORVAX in Rust: find any peer by its key or a topic, sealed messages, post boxes for offline peers, WebRTC DataChannels. Runs on desktops and ESP32."
+2026-12-04T12:36:30.976258Z,aecr-codes,0.1.0,0,0,https://github.com/ml-rust/aecr,Deterministic config-driven building code evaluator across global and regional jurisdictions
+2026-12-04T12:39:47.840736Z,argossecops-sdk,1.0.0,0,0,,Argos Security SDK for Rust: real-time threat detection and IP blocking
+2026-12-04T12:39:58.776242Z,bald-cardinality,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T12:41:40.015145Z,thaidate-laravel-rust,0.2.0,0,0,https://github.com/phattarachai/thaidate-rust,"Thai dates for Laravel for Rust: Buddhist-era years, Thai month and day names, Thai digits, reading Thai input, and the Thai fiscal year"
+2026-12-04T12:43:40.840777Z,merman-ascii-structured,0.12.0,0,0,https://github.com/Latias94/merman,Terminal rendering for Merman's charts and structured diagram families.
+2026-12-04T12:44:09.787512Z,parallax-3d,0.6.1,0,0,https://github.com/xuckless/parallax,"3D in a Parallax app: a wgpu renderer drawing into its own native-view surface under GPUI's window, on every target but X11."
+2026-12-04T12:48:32.869435Z,aecr-draw,0.1.0,0,0,https://github.com/ml-rust/aecr,"Live 2D sheet engine, symbolic slicing, analytic HLR, and DXF/DWG/PDF-A export"
+2026-12-04T12:49:59.404062Z,bald-chroot,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T12:50:05.704942Z,tempcord-http,0.1.0,0,0,https://github.com/Tempcord/rust,"An HTTP server inside a Tempcord Discord bot, with routes declared like commands."
+2026-12-04T12:50:06.625425Z,tempcord-tasks-macros,0.1.0,0,0,https://github.com/Tempcord/rust,The #[task] attribute for Tempcord Tasks.
+2026-12-04T12:50:08.714086Z,tempcord-tasks,0.1.0,0,0,https://github.com/Tempcord/rust,Scheduled tasks for Tempcord: work a Discord bot does on a timer.
+2026-12-04T12:50:48.655429Z,timely_lib,0.3.0,0,0,https://github.com/amkisko/timely-cli.rs,Timely API client library
+2026-12-04T12:51:00.250286Z,timely-cli,0.3.0,0,0,https://github.com/amkisko/timely-cli.rs,"Timely API CLI, MCP server, and local Memory reader"
+2026-12-04T12:52:30.886169Z,thai-id-card-validation-laravel-rust,0.1.0,0,0,https://github.com/phattarachai/thai-id-card-validation-rust,"Thai national ID and tax ID validation for Laravel for Rust: the check-digit rule for #[validate(...)], with a Thai default message"
+2026-12-04T12:53:40.167642Z,merman-render-core,0.12.0,0,0,https://github.com/Latias94/merman,Shared geometry and resource contracts for Merman renderers.
+2026-12-04T12:53:47.889588Z,fish-audio,0.1.0,0,0,https://github.com/sirenityapps/fish-audio-rs,Async Rust client and text-to-speech CLI for the Fish Audio API
+2026-12-04T12:53:58.51745Z,desearch,0.1.0,0,0,https://github.com/Desearch-ai/desearch-rust,Rust client for the Desearch Search API
+2026-12-04T12:56:46.875454Z,ironflowx-host,0.5.0,0,0,https://github.com/ironflowx/foundation,"Readiness, access logging and graceful shutdown for an embedded Ironflow X HTTP door."
+2026-12-04T12:58:28.071944Z,ami-router-client,0.1.0,0,0,https://github.com/tbdsux/ami-sdk,Client for the AMI Router's HTTP API
+2026-12-04T12:59:59.569283Z,bald-code-addresses,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T13:01:27.548572Z,ts-remux,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"MPEG-2 TS remultiplexer: N inputs (SPTS or MPTS) to one constant-bitrate MPTS with PID remap, regenerated PSI/SI and PCR recomputed from the output slot (ISO/IEC 13818-1, ETSI EN 300 468)."
+2026-12-04T13:02:38.298728Z,proxy-pilot,0.6.1,0,0,https://github.com/amirhosein2004/proxy-pilot,"Core-agnostic proxy health monitor, automatic failover daemon, and multi-channel alerting tool for Linux servers."
+2026-12-04T13:03:39.474835Z,merman-render-charts,0.12.0,0,0,https://github.com/Latias94/merman,"Layout, geometry, and presentation for Merman's chart families."
+2026-12-04T13:03:41.775185Z,lmp-core,0.1.0,0,0,https://github.com/Infinifar/listenmesh,"ListenMesh Protocol (LMP) core: wire messages, codec, clock estimation and drift control."
+2026-12-04T13:04:43.707579Z,aecr-sync,0.1.0,0,0,https://github.com/ml-rust/aecr,ISO 19650 Workset CDE and element-borrow synchronization
+2026-12-04T13:04:47.954777Z,barrierlab-cli,0.1.0,0,0,https://github.com/casoon/barrierlab-cli,"Accessibility audit of a web page from its source, without a browser."
+2026-12-04T13:06:04.45477Z,tui-lipan-desktop-text,0.1.0,0,0,https://github.com/tui-lipan/tui-lipan-desktop,"Fonts, shaping, glyph rasterization and atlas packing for a cell grid"
+2026-12-04T13:06:05.782073Z,tui-lipan-desktop-window,0.1.0,0,0,https://github.com/tui-lipan/tui-lipan-desktop,"winit windows, input translation and IME for tui-lipan"
+2026-12-04T13:06:07.660922Z,tui-lipan-desktop-render,0.1.0,0,0,https://github.com/tui-lipan/tui-lipan-desktop,wgpu renderer for cell surfaces and pixel layers
+2026-12-04T13:06:10.084799Z,tui-lipan-desktop,0.1.0,0,0,https://github.com/tui-lipan/tui-lipan-desktop,Run tui-lipan applications in a native window
+2026-12-04T13:06:40.495368Z,pgchangeling-inflection,0.2.0,0,0,https://github.com/Pushkal-Gupta/pgchangeling-inflection,"Rust port of the Python inflection library (pluralize, singularize, camelize, underscore and more), proved by replaying 13,639 calls recorded from the Python original"
+2026-12-04T13:07:21.45886Z,pgchangeling-pep440,0.1.0,0,0,https://github.com/Pushkal-Gupta/pgchangeling-pep440-rs,"Rust port of the version and specifier rules of Python's packaging 26.4 (PEP 440), proved by replaying calls recorded from the Python original"
+2026-12-04T13:08:22.205565Z,pgchangeling-micrograd,0.1.0,0,0,https://github.com/Pushkal-Gupta/pgchangeling-micrograd-rs,"Rust port of a scalar autograd engine (Value, Neuron, Layer, MLP), proved by replaying calls recorded from the Python original"
+2026-12-04T13:09:58.710544Z,bald-code-rewrite,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T13:11:53.522824Z,plut-core,1.17.0,0,0,https://github.com/XopoIII/Plut,"Project model, run context and diagnostics for Plut"
+2026-12-04T13:13:41.25768Z,merman-render-flow,0.12.0,0,0,https://github.com/Latias94/merman,"Layout and SVG rendering for Merman's Flowchart, Swimlane, and Agentflow diagrams."
+2026-12-04T13:15:30.793171Z,aecr-arch,0.1.0,0,0,https://github.com/ml-rust/aecr,Parametric architectural authoring on the aecr PIG
+2026-12-04T13:17:19.958707Z,voice-audio,0.2.0,0,0,https://github.com/rgbkrk/voice,Audio container and codec helpers for voice
+2026-12-04T13:17:52.564751Z,voice-kokoro,0.1.0,0,0,https://github.com/rgbkrk/voice,Kokoro-82M TTS on candle with Metal acceleration
+2026-12-04T13:18:09.90317Z,voice-whisper,0.2.0,0,0,https://github.com/rgbkrk/voice,Whisper STT on candle with Metal acceleration
