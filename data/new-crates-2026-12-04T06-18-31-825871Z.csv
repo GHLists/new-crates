@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T05:24:56.342201Z,moonproof-contracts,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Node-side host orchestration for the moonproof contract pipeline — providers, deploy/call/maintenance lifecycle, fee balancing, submission, indexer-driven sync"
+2026-12-04T05:25:44.072514Z,cortexa-aws-application-insights,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APPLICATION-INSIGHTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T05:28:25.247122Z,xnihilo-exact,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:29:45.017396Z,kargo-build-lint,0.7.0,0,0,https://github.com/kargobuild/kargo,"Lint engine and code formatter for Kotlin: tree-sitter parsing, built-in rules, auto-fix, SARIF output"
+2026-12-04T05:29:48.770858Z,kargo-build-plugin,0.7.0,0,0,https://github.com/kargobuild/kargo,"Plugin system: subcommand discovery, Rhai embedded scripting, WASM extensions (future), hook dispatch"
+2026-12-04T05:29:53.996356Z,kargo-build-util,0.7.0,0,0,https://github.com/kargobuild/kargo,"Shared utilities for the Kargo build tool: error types, FS helpers, process spawning, hashing, TOML helpers, progress UI"
+2026-12-04T05:30:00.977444Z,kargo-build-core,0.7.0,0,0,https://github.com/kargobuild/kargo,"Core data types for Kargo: manifest parsing, packages, workspaces, targets, source sets, dependencies, profiles, flavors, variants, lockfiles"
+2026-12-04T05:30:09.762947Z,kargo-build-toolchain,0.7.0,0,0,https://github.com/kargobuild/kargo,"Kotlin toolchain management: compiler auto-download, version switching, JDK discovery, SDK detection (Xcode, Android SDK)"
+2026-12-04T05:30:20.147706Z,prompter-cli,1.1.0,0,0,https://github.com/project-kingmaker/prompter,Visual prompt card manager and CLI command runner for JSON prompt lists
+2026-12-04T05:30:45.055893Z,xnihilo,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:31:07.828848Z,xnihilo-graph-computer,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:33:36.159489Z,tenacity-guru,0.1.0,0,0,https://github.com/StarcevAlexander/tenacity-guru,"Tenacity-style retrying for Rust - stop conditions, fixed/exponential/random waits with caps, retry predicates, reraise semantics, attempt history and totals with logical waits for deterministic test…"
+2026-12-04T05:33:53.951475Z,kvm-common,0.2.0,0,0,https://github.com/quinnjr/kvm,"Shared parts of kvm-server and kvm-client: wire protocol, keyring and window"
+2026-12-04T05:33:56.044834Z,kvm-client,0.2.0,0,0,https://github.com/quinnjr/kvm,Takes keyboard and mouse input from a kvm-server on the LAN
+2026-12-04T05:33:56.633901Z,kvm-server,0.2.0,0,0,https://github.com/quinnjr/kvm,Shares this machine's keyboard and mouse with a kvm-client on the LAN
+2026-12-04T05:34:55.367446Z,moonproof-lsp,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Compiler-backed Language Server Protocol (LSP) server for Midnight Compact contracts — Tree-sitter syntax analysis, debounced compactc --skip-zk diagnostics, live MP001-MP005 privacy auditing, format…"
+2026-12-04T05:35:12.886928Z,xnihilo-graph-computer-sys,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:35:48.020143Z,cortexa-aws-application-signals,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APPLICATION-SIGNALS service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T05:39:47.4338Z,basistime,0.1.0-alpha.1,0,0,https://github.com/dedalus-labs/basistime,Clocks with error bounds.
+2026-12-04T05:40:27.816155Z,xnihilo-ledgerdb,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:40:39.44536Z,kargo-build-maven,0.7.0,0,0,https://github.com/kargobuild/kargo,"Maven repository protocol: POM parsing, metadata.xml, artifact download, checksum verification, local cache, authentication, publishing"
+2026-12-04T05:40:50.423114Z,xnihilo-ledgerdb-sys,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:41:54.778295Z,oauth-dpop,0.1.0,0,0,https://github.com/doxxx93/oauth-dpop,"OAuth 2.0 Demonstrating Proof of Possession (DPoP, RFC 9449) for clients: proofs, protected resource requests and a wrapper for the oauth2 crate"
+2026-12-04T05:42:54.312329Z,cfdiutils,0.1.0,0,0,https://github.com/Codigoaxaca/rust-cfdi-utils,"Utilerías para CFDI (factura electrónica de México): creación fácil de XML, sellado con CSD, cadena de origen, certificados, validación y consulta de estado en el SAT."
+2026-12-04T05:44:06.595183Z,cpr-guru,0.1.1,0,0,https://github.com/StarcevAlexander/cpr-guru,"cpr (C++ Requests) style HTTP client for Rust - a Session with Url/Header/Parameter/Payload builders, Get/Post/Put/Patch/Delete verbs, Basic auth, timeout and redirect following, served by a zero-dep…"
+2026-12-04T05:44:56.611725Z,moonproof-mcp,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Native Model Context Protocol (MCP) stdio server and Compact agent knowledge/skills for AI-assisted Midnight smart contract development.
+2026-12-04T05:45:48.366743Z,cortexa-aws-applicationcostprofiler,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APPLICATIONCOSTPROFILER service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T05:51:11.296173Z,kargo-build-compiler,0.7.0,0,0,https://github.com/kargobuild/kargo,"Kotlin compiler orchestration: kotlinc invocation, Compose plugin, KSP/KAPT, CInterop, incremental builds, unit graph, job queue, build cache"
+2026-12-04T05:51:16.34281Z,xnihilo-exact-sys,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T05:52:06.878871Z,anydb,0.0.0,0,0,https://atomgit.com/anydb/anydb,"Placeholder for AnyDB, a distributed multi-protocol database compatible with PostgreSQL, MariaDB, Oracle and Valkey"
+2026-12-04T05:52:07.464697Z,wasm-hostile,0.1.0,0,0,https://github.com/SohamWalam11/HostBound,"Hostile WebAssembly guests that test whether a Wasm embedding contains runaway CPU, memory and table growth, host-side allocation attacks, blocking host calls and sandbox escapes. Runtime-independent."
+2026-12-04T05:54:54.991556Z,vixel,0.4.0,0,0,https://github.com/TonPC64/vixel,"High-velocity, minimal-memory Pure-Rust HTTP image processor, signed proxy, and CLI"
+2026-12-04T05:54:55.538563Z,moonproof-simulator,0.2.1,0,0,https://github.com/salamaashoush/moonproof,"Pure-Rust offline ledger simulator for Compact dApp testing — applies transactions against an in-memory LedgerState without a running node, indexer, or proof server"
+2026-12-04T05:55:48.938925Z,cortexa-aws-apprunner,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APPRUNNER service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T05:55:58.260553Z,hostbound,0.1.0,0,0,https://github.com/SohamWalam11/HostBound,"Run untrusted WebAssembly on Wasmtime with a validated policy, one shared memory budget for guest and host allocations, and a hostile-guest audit suite."
+2026-12-04T06:01:21.712969Z,xnihilo-implicit-magic,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T06:01:26.586764Z,gizmo-rs-core,0.1.0,0,0,https://github.com/gizmo-rs/gizmo,Core data structures for Gizmo native desktop application framework
+2026-12-04T06:01:41.289877Z,gizmo-rs-bundler,0.1.0,0,0,https://github.com/gizmo-rs/gizmo,Cross-platform bundler for Gizmo native desktop applications
+2026-12-04T06:01:42.478784Z,kargo-build-resolver,0.7.0,0,0,https://github.com/kargobuild/kargo,"Dependency resolution engine: Maven-compatible nearest-wins algorithm, transitive deps, scope propagation, lockfile management"
+2026-12-04T06:02:42.492108Z,gizmo-rs,0.1.0,0,0,https://github.com/gizmo-rs/gizmo,Native desktop application framework in pure Rust
+2026-12-04T06:03:45.345341Z,gizmo-rs-cli,0.1.0,0,0,https://github.com/gizmo-rs/gizmo,CLI tool for Gizmo native desktop application framework
+2026-12-04T06:04:51.724135Z,moonproof-wallet-server,0.2.1,0,0,https://github.com/salamaashoush/moonproof,HTTP wallet host for Moonproof — exposes a continuously-synced Midnight wallet to web services
+2026-12-04T06:05:50.487618Z,cortexa-aws-appstream,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APPSTREAM service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T06:09:20.055058Z,xnihilo-implicit-magic-sys,0.0.0,0,0,,Name reserved by Leanthing PBC. Placeholder only: the official xnihilo crates are served from https://engines.leanthing.com
+2026-12-04T06:12:21.95976Z,kargo-build-ops,0.7.0,0,0,https://github.com/kargobuild/kargo,"High-level operations wiring CLI commands to core subsystems: build, run, test, add, remove, publish, package, audit, etc."
+2026-12-04T06:13:43.882847Z,anvil-md,0.1.0,0,0,https://github.com/anvil-md/anvil,"ANVIL, the fenced-block UI language an agent writes mid-answer: a total parser and the stamp a host sends back. Zero dependencies."
+2026-12-04T06:13:48.309687Z,tc_sm2,0.1.0,0,0,https://github.com/TomiCheng/tc_ec,"SM2 public-key cryptography of GM/T 0003 after Bouncy Castle: encryption, key exchange and signatures over tc_ec_key keys."
+2026-12-04T06:14:52.153952Z,moonproof-witness-adapters,0.2.1,0,0,https://github.com/salamaashoush/moonproof,Witness backends for the IR-driven runtime: in-process constants and child-process JSON-stdio scripts.
+2026-12-04T06:15:39.085213Z,rustcanvas,0.1.0,0,0,https://github.com/trmquang93/rustcanvas,Write the whole app UI once in Rust; each platform host is one thin canvas view.
+2026-12-04T06:15:46.650926Z,cortexa-aws-appsync,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS APPSYNC service client and resource abstractions for cortexa-rust-aws.
+2026-12-04T06:15:53.039842Z,rustcanvas-cli,0.1.0,0,0,https://github.com/trmquang93/rustcanvas,"The `rustcanvas` command: scaffold, build and run rustcanvas apps for iOS and Android (scriptable, --json)."
+2026-12-04T06:18:31.280932Z,blenderesque_transform_gizmos,0.1.0,0,0,https://github.com/Dusty844/blenderesque_transform_gizmos,Blender-like transform gizmos for the bevy game engine
