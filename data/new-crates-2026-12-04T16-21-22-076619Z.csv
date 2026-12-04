@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T15:29:59.033725Z,bald-elf-replace-spans,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T15:31:32.51797Z,aluxweb-push,0.1.0,0,0,https://github.com/alux-network/alux-rust,"The meaning of push notifications: the subscriptions a recipient is notified on, and notifying them"
+2026-12-04T15:32:35.133354Z,pagerctl,0.1.0,0,0,https://github.com/wowy/pagerctl-rs,"Graphics, input and hardware library for the WiFi Pineapple Pager (Rust port of pagerctl.py)"
+2026-12-04T15:32:37.085612Z,pagerctl-assetgen,0.1.0,0,0,https://github.com/wowy/pagerctl-rs,Host-side asset builder for pagerctl-rs: a port of pagerctl.py's tools/build_assets.py
+2026-12-04T15:34:18.933476Z,tokensave-core,0.1.0,0,0,https://github.com/tokensave-dev/tokensave-core,"Code intelligence engine behind TokenSave: tree-sitter extraction, reference resolution, a libSQL code graph, graph queries and context assembly"
+2026-12-04T15:37:24.587645Z,flowrust-compiler,0.1.1,0,0,https://github.com/EdwinAbreu47/FlowRust,"Expressive web DSL and full-stack framework compiled to native Rust (Axum, SeaORM, Tokio, Mediator, FluentValidation, JWT)"
+2026-12-04T15:37:47.432911Z,flowrust-runtime,0.1.1,0,0,https://github.com/EdwinAbreu47/FlowRust,"Expressive web DSL and full-stack framework compiled to native Rust (Axum, SeaORM, Tokio, Mediator, FluentValidation, JWT)"
+2026-12-04T15:37:57.320174Z,flowrust-lsp,0.1.1,0,0,https://github.com/EdwinAbreu47/FlowRust,"Expressive web DSL and full-stack framework compiled to native Rust (Axum, SeaORM, Tokio, Mediator, FluentValidation, JWT)"
+2026-12-04T15:38:51.488198Z,flowrust-cli,0.1.1,0,0,https://github.com/EdwinAbreu47/FlowRust,"Expressive web DSL and full-stack framework compiled to native Rust (Axum, SeaORM, Tokio, Mediator, FluentValidation, JWT)"
+2026-12-04T15:38:54.998041Z,okinawa-provider-dsl,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Memoized provider overrides for Okinawa DSL dialects
+2026-12-04T15:39:07.473832Z,zuplo-sdk-build,0.0.0,0,0,https://github.com/zuplo/core,Reserved for the Zuplo Rust SDK. Use a released version.
+2026-12-04T15:39:58.376282Z,bald-elf-rpath,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T15:41:48.512533Z,aluxweb-webpush,0.1.0,0,0,https://github.com/alux-network/alux-rust,"The Web Push protocol's message encryption and VAPID identification, with no I/O"
+2026-12-04T15:44:10.786936Z,blok-jsjson,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (JSON reader and writer that matches JavaScript). Not a stable API.
+2026-12-04T15:44:26.481687Z,blok-jsruntime,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (embedded JavaScript runtime). Not a stable API.
+2026-12-04T15:44:33.56928Z,blok-blokdocs,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (document helpers). Not a stable API.
+2026-12-04T15:44:38.40172Z,blok-collab-operation,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (collaboration operations). Not a stable API.
+2026-12-04T15:44:42.705835Z,blok-dotnet,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (.NET-compatible helpers). Not a stable API.
+2026-12-04T15:45:12.776197Z,rumenx-langid,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-langid,"Detect the main language of a text, or a percentage split when languages are too close"
+2026-12-04T15:46:59.341142Z,pql,0.1.0,0,0,https://git.31c0.org/threadexio/pql-rs,"A SQL-like query language for Rust data structures, built from composable, iterator-style combinators."
+2026-12-04T15:48:39.727656Z,weavon-font,0.2.0,0,0,https://github.com/weavon/weavon,"Pure-Rust TrueType/OpenType font parser, subsetter, bidi, line breaking, and shaping for Weavon"
+2026-12-04T15:48:42.62534Z,weavon-math,0.2.0,0,0,https://github.com/weavon/weavon,TeX math conversion to MathML and to Pandoc inlines for Weavon writers
+2026-12-04T15:48:42.992917Z,weavon-templates,0.2.0,0,0,https://github.com/weavon/weavon,The Pandoc template language for Weavon
+2026-12-04T15:48:44.129041Z,weavon-core,0.2.0,0,0,https://github.com/weavon/weavon,"Shared contracts for Weavon readers and writers: options, extensions, errors and the conversion context"
+2026-12-04T15:48:46.085805Z,weavon-archive,0.2.0,0,0,https://github.com/weavon/weavon,"Bounded ZIP container, OPC, media, and XML parsing helpers for Weavon"
+2026-12-04T15:49:38.77254Z,actuarial-core,0.2.1,0,0,https://github.com/SinisterRob/actuarial-core,Shared pure-Rust numerical primitives and risk-modeling building blocks for P&C actuarial kernels.
+2026-12-04T15:49:42.421185Z,slopdam,0.1.0,0,0,https://github.com/slopdam/slopdam,"Strip AI-generated traces (em dashes, emoji, separators, markdown) from log messages. Rust port of slopdam, conformance-tested against its spec."
+2026-12-04T15:49:59.550417Z,bald-elf-sh4,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T15:50:21.242884Z,okinawa-rc-state-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Thread-local observation channels for Okinawa RcState
+2026-12-04T15:50:47.464304Z,cesium-osm,0.2.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,"Zero-GDAL streaming .osm.pbf reader with tag-driven filtering for CesiumJS 3D Tiles, vector/raster pyramids, and offline geocoders"
+2026-12-04T15:52:13.772011Z,aluxweb-push-webpush,0.1.0,0,0,https://github.com/alux-network/alux-rust,"Push notifications sent over the Web Push protocol, with VAPID and aes128gcm encryption"
+2026-12-04T15:52:32.41085Z,okinawa-scope-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Thread-local observation context for Okinawa scopes
+2026-12-04T15:52:50.980893Z,rpi-a2a-core,0.1.0,0,0,https://github.com/pi-rust/rpi-extension,Embeddable Agent2Agent JSON-RPC server adapter
+2026-12-04T15:53:20.989422Z,okinawa-tracked-slots,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Lifecycle-managed slot groups for Okinawa compositions
+2026-12-04T15:53:34.957709Z,hs-m3u8-dash,0.3.0,0,0,https://github.com/x-haose/hs-m3u8,MPEG-DASH manifest parser that maps an MPD onto the hs-m3u8-hls playlist model
+2026-12-04T15:54:25.192361Z,rpi-a2a,0.1.1,0,0,https://github.com/pi-rust/rpi-extension,Agent2Agent JSON-RPC adapter and native rpi service
+2026-12-04T15:55:18.74339Z,blok-lib0,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (lib0 encoding). Not a stable API.
+2026-12-04T15:58:40.794864Z,xiyiml,0.1.0-alpha,0,0,,希夷（XiyiML）是一套使用安全 Rust 构建的人工智能研究框架。
+2026-12-04T15:59:58.948015Z,bald-elf-sparc64-plt,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T16:00:08.113853Z,arise-recovery,0.1.0,0,0,https://github.com/seyallius/arise,"Wakey Wakey Igris~ A lightweight Rust-based Linux recovery agent controlled through a private Telegram bot. Monitor, manage, and revive remote machines without requiring VPN access or inbound connect…"
+2026-12-04T16:00:59.461661Z,cd-spec-runner,1.54.0,0,0,https://forgejo.clarob.uk/rob/continuous-delivery,The runner a cd-pipeline Rust step crate's main calls: it runs the frozen suite's scenarios through cucumber and writes their Messages
+2026-12-04T16:01:16.023868Z,okinawa-arc-state-provider,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Typed Okinawa provider bindings backed by observable ArcState
+2026-12-04T16:02:28.662912Z,aluxweb-webroot,0.1.0,0,0,https://github.com/alux-network/alux-rust,"A site built ahead of time, as files: which file answers a request, and a single-page app's entry point"
+2026-12-04T16:04:45.502697Z,capsara-crypto,0.1.0,0,0,https://github.com/tessarai-corpus/capsara-rust,"Cryptographic primitives and their composition for the Capsara SDK: hybrid ML-KEM-1024 and P-384 key encapsulation, ML-DSA-87 and ECDSA P-384 signatures, AES-256-GCM, HKDF and SHA-2/SHA-3"
+2026-12-04T16:05:51.036326Z,rupirate-passport,0.1.1,0,0,https://github.com/SaadMajeed565/Larust,"A full OAuth2 server for Laravel Rust: authorization codes (+PKCE), client credentials, refresh tokens, personal access tokens, scopes, revocation and introspection (laravel/passport for Rust)."
+2026-12-04T16:06:00.982953Z,blok-yjs,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (Yjs document model). Not a stable API.
+2026-12-04T16:06:48.629761Z,build-geocoder,0.2.0,0,0,https://github.com/kaktus40/cesiumjs-gdal-gpu-tiler,Build an offline FTS5 + R*Tree address database for cesium-viewer --geocoder
+2026-12-04T16:09:02.2177Z,weavon-citeproc,0.2.0,0,0,https://github.com/weavon/weavon,The CSL processor of Weavon: a port of the Haskell library citeproc 0.14.1.1
+2026-12-04T16:09:06.162057Z,weavon-commonmark,0.2.0,0,0,https://github.com/weavon/weavon,"The CommonMark, GFM and CommonMark-X readers of Weavon"
+2026-12-04T16:09:58.96755Z,bald-env,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T16:11:13.967608Z,okinawa-node-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Reactive node trees with typed observation channels
+2026-12-04T16:12:44.168708Z,aluxweb-ws,0.1.0,0,0,https://github.com/alux-network/alux-rust,"The WebSocket protocol: handshake, frames, and sessions, with no I/O"
+2026-12-04T16:14:24.810138Z,kvcs-kernel,0.1.0,0,0,https://github.com/kvcs-labs/kvcs,Experimental Sans-I/O replay kernel for KVCS
+2026-12-04T16:14:26.814232Z,kvcs-py,0.1.0,0,0,https://github.com/kvcs-labs/kvcs,Experimental CPython binding for KVCS replay
+2026-12-04T16:14:28.494609Z,kvcs-wasm,0.1.0,0,0,https://github.com/kvcs-labs/kvcs,Experimental WebAssembly binding for KVCS replay
+2026-12-04T16:15:02.838003Z,rc-mmu040,0.1.0,0,0,https://github.com/elpapimango/retroclawd-core,"MC68040 on-chip memory management units (instruction and data) for rc-m68k: three-level table walks, ATC, transparent translation, PFLUSH/PTEST"
+2026-12-04T16:16:48.372226Z,blok-collab-convert,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (document conversion for collaboration). Not a stable API.
+2026-12-04T16:17:10.188416Z,weavon-djot,0.2.0,0,0,https://github.com/weavon/weavon,Djot support for Weavon
+2026-12-04T16:19:55.722134Z,hep-combine,1.2.0,0,0,https://gitlab.cern.ch/dgrove/hep-combine,"Read a CMS Combine datacard and fit it: the same likelihood as Combine (asymmetric log-normals, rateParams, autoMCStats), with every step visible"
+2026-12-04T16:19:59.167629Z,bald-execution,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
