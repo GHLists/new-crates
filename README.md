@@ -8,84 +8,68 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 20:19 UTC
+## Latest list — 2026-12-04 21:21 UTC
 
-New crates published between 2026-12-04 19:18 UTC and 2026-12-04 20:19 UTC.
+New crates published between 2026-12-04 20:19 UTC and 2026-12-04 21:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T20-19-29-405909Z.csv)
+[Full CSV](data/new-crates-2026-12-04T21-21-13-012137Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 19:19:46 | [kftray-ssh](https://crates.io/crates/kftray-ssh) | 0.36.0 | 0 | SSH port forwarding engine for kftray |
-| 2026-12-04 19:20:00 | [bald-lto-process](https://crates.io/crates/bald-lto-process) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 19:20:41 | [hazard3-embassy](https://crates.io/crates/hazard3-embassy) | 0.2.0 | 0 | Async Hazard 3 and embassy (optional) HAL driver for the LD2410C human presence… |
-| 2026-12-04 19:20:52 | [crabana](https://crates.io/crates/crabana) | 0.1.3 | 0 | Async Kibana client for security operations and Fleet management |
-| 2026-12-04 19:24:30 | [lookup-api-auth](https://crates.io/crates/lookup-api-auth) | 0.0.1-rc.2 | 0 | Shared sensitive API-key header and progenitor ClientHooks helpers for lookup A… |
-| 2026-12-04 19:24:44 | [lookup-typesafe-api](https://crates.io/crates/lookup-typesafe-api) | 0.0.1-rc.2 | 0 | Typed client for the TypeSafe System One API, generated from its OpenAPI descri… |
-| 2026-12-04 19:25:59 | [aitrack-pricing](https://crates.io/crates/aitrack-pricing) | 6.0.2 | 0 | Per-model token prices for Claude, OpenAI, Gemini, Mistral and more: bundled ta… |
-| 2026-12-04 19:27:49 | [weavon-rst](https://crates.io/crates/weavon-rst) | 0.2.0 | 0 | The reStructuredText reader and writer of Weavon |
-| 2026-12-04 19:28:40 | [egui_reactive](https://crates.io/crates/egui_reactive) | 0.1.1 | 0 | Reactive signals and memoized, composable components for egui |
-| 2026-12-04 19:30:00 | [bald-lto-runtime-symbols](https://crates.io/crates/bald-lto-runtime-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 19:30:33 | [autorouter-board](https://crates.io/crates/autorouter-board) | 0.1.0 | 0 | The board as the router holds it, independent of any file format |
-| 2026-12-04 19:30:34 | [autorouter-sexpr](https://crates.io/crates/autorouter-sexpr) | 0.1.0 | 0 | S-expressions with byte spans, as KiCad's files are written |
-| 2026-12-04 19:30:36 | [autorouter-kicad](https://crates.io/crates/autorouter-kicad) | 0.1.0 | 0 | KiCad's .kicad_pcb read into autorouter-board's model |
-| 2026-12-04 19:30:36 | [autorouter-topo](https://crates.io/crates/autorouter-topo) | 0.1.0 | 0 | A copper layer as a triangulation: features, seams between them, and what cross… |
-| 2026-12-04 19:30:38 | [autorouter-block](https://crates.io/crates/autorouter-block) | 0.1.0 | 0 | A board's components as blocks that belong together, and the seams between the… |
-| 2026-12-04 19:32:29 | [rouge-inspect](https://crates.io/crates/rouge-inspect) | 0.1.0 | 0 | The wire vocabulary and client for inspecting a running Rouge app |
-| 2026-12-04 19:33:55 | [aecr-cli](https://crates.io/crates/aecr-cli) | 0.1.0 | 0 | Headless CLI and MCP server binary for aecr |
-| 2026-12-04 19:35:21 | [autorouter-route](https://crates.io/crates/autorouter-route) | 0.1.0 | 0 | Ways for the connections still to be made, found through the cuts and negotiate… |
-| 2026-12-04 19:35:33 | [hazard3-l9110-motor](https://crates.io/crates/hazard3-l9110-motor) | 0.2.0 | 0 | A no_std asynchronous L9110 H-bridge motor driver for Embassy, with support for… |
-| 2026-12-04 19:36:05 | [attestory](https://crates.io/crates/attestory) | 0.1.0 | 0 | Deterministic evidence and consistency verification. |
-| 2026-12-04 19:36:09 | [rc-x509-proto-helpers](https://crates.io/crates/rc-x509-proto-helpers) | 0.1.0 | 0 | Helper types for the RC X509 platform protocol |
-| 2026-12-04 19:36:13 | [netlinker](https://crates.io/crates/netlinker) | 0.1.0 | 0 | Runtime for generic netlink code generated from YNL specs |
-| 2026-12-04 19:36:15 | [netlinker-build](https://crates.io/crates/netlinker-build) | 0.1.0 | 0 | Code generator for generic netlink families from YNL specs |
-| 2026-12-04 19:37:51 | [weavon-rtf](https://crates.io/crates/weavon-rtf) | 0.2.0 | 0 | Rich Text Format (rtf) reader and writer for Weavon |
-| 2026-12-04 19:39:35 | [larakit](https://crates.io/crates/larakit) | 0.1.0-beta.2 | 0 | Admin panels for Laravel for Rust. |
-| 2026-12-04 19:39:58 | [bald-macho-incr-slots-state](https://crates.io/crates/bald-macho-incr-slots-state) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 19:43:10 | [ds-arena](https://crates.io/crates/ds-arena) | 0.2.0 | 0 | Region (bump) arena with a hard byte budget: no per-object free, reset reclaims… |
-| 2026-12-04 19:43:32 | [ds-mpmc](https://crates.io/crates/ds-mpmc) | 0.2.0 | 0 | Bounded multi-producer multi-consumer queue (Vyukov sequence protocol): the san… |
-| 2026-12-04 19:44:29 | [autorouter-lay](https://crates.io/crates/autorouter-lay) | 0.1.0 | 0 | Tracks laid: the ways found for a board's connections made into tracks and vias… |
-| 2026-12-04 19:44:35 | [rightkit-vault-ssh](https://crates.io/crates/rightkit-vault-ssh) | 0.1.0 | 0 | The RightPass SSH signing agent: the ssh-agent wire protocol (draft-miller-ssh-… |
-| 2026-12-04 19:45:16 | [monotype](https://crates.io/crates/monotype) | 0.0.1 | 0 | The package provides typos. |
-| 2026-12-04 19:47:46 | [weavon-tail-writers](https://crates.io/crates/weavon-tail-writers) | 0.2.0 | 0 | Additional document writers for Weavon |
-| 2026-12-04 19:48:00 | [larabug](https://crates.io/crates/larabug) | 0.1.0-beta.1 | 0 | Error tracking and monitoring for Rust and Laravel Rust applications, reported… |
-| 2026-12-04 19:49:57 | [plakous-providers](https://crates.io/crates/plakous-providers) | 0.0.5 | 0 | Provider adapters and shared wire, transport and authentication foundations for… |
-| 2026-12-04 19:50:02 | [bald-macho-section-name](https://crates.io/crates/bald-macho-section-name) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 19:50:02 | [rouge-cli](https://crates.io/crates/rouge-cli) | 0.1.0 | 0 | The rouge command: inspect and drive running Rouge apps |
-| 2026-12-04 19:50:04 | [rightkit-vault-health](https://crates.io/crates/rightkit-vault-health) | 0.1.0 | 0 | Local vault health for RightPass: reused, duplicate, weak and old credential de… |
-| 2026-12-04 19:53:07 | [mliruno-macros](https://crates.io/crates/mliruno-macros) | 0.1.0 | 0 | The proc macros of mliruno, one crate for all: mlircontext's #[dialect] and #[d… |
-| 2026-12-04 19:53:27 | [mlircontext](https://crates.io/crates/mlircontext) | 0.1.3 | 0 | The core of MLIR in Rust: SSA (the IR, with use-def) over an op set, an enum of… |
-| 2026-12-04 19:55:35 | [autorouter-view](https://crates.io/crates/autorouter-view) | 0.1.0 | 0 | A board judged, and what there is to draw of it: the estimate as one value, and… |
-| 2026-12-04 19:55:38 | [moq-file](https://crates.io/crates/moq-file) | 0.1.0 | 0 | Record and replay MoQ broadcasts |
-| 2026-12-04 19:55:58 | [kakaocli](https://crates.io/crates/kakaocli) | 0.1.0 | 0 | Unofficial CLI that reads and sends KakaoTalk messages through the app on your… |
-| 2026-12-04 19:56:02 | [bytewise](https://crates.io/crates/bytewise) | 0.7.0 | 0 | The package provides a foundation for reading and writing binary data. |
-| 2026-12-04 19:57:45 | [weavon-vector](https://crates.io/crates/weavon-vector) | 0.2.0 | 0 | Pure-Rust SVG subset parser, vector scene IR, PDF operator emitter, anti-aliase… |
-| 2026-12-04 19:58:51 | [hazard3-pwm-buzzer](https://crates.io/crates/hazard3-pwm-buzzer) | 0.2.0 | 0 | Asynchronous RISC-V Hazard3 driver for passive piezo buzzers using hardware PWM. |
-| 2026-12-04 20:00:02 | [bald-macho-types](https://crates.io/crates/bald-macho-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 20:01:12 | [pinget-publisher](https://crates.io/crates/pinget-publisher) | 0.15.0 | 0 | Native WinGet v2 preindexed source publisher for Pinget |
-| 2026-12-04 20:04:48 | [keri-http](https://crates.io/crates/keri-http) | 0.1.0 | 0 | HTTP messages for KERI: validated headers, URLs, requests and responses, CESR o… |
-| 2026-12-04 20:04:48 | [aws-sdk-partnercentralanalytics](https://crates.io/crates/aws-sdk-partnercentralanalytics) | 1.0.0 | 0 | AWS SDK for Partner Central Analytics API |
-| 2026-12-04 20:05:10 | [atm-runtime-test-support](https://crates.io/crates/atm-runtime-test-support) | 1.7.0 | 0 | SQLite-backed retained-runtime test support for ATM workspace crates. |
-| 2026-12-04 20:06:10 | [sizescan](https://crates.io/crates/sizescan) | 0.2.0 | 0 | What takes the space under a folder, scanned on several threads |
-| 2026-12-04 20:06:24 | [rightkit-vault-connectors](https://crates.io/crates/rightkit-vault-connectors) | 0.1.0 | 0 | Typed service connectors for the RightPass broker: GitHub pull requests, Stripe… |
-| 2026-12-04 20:06:36 | [keri-http-client](https://crates.io/crates/keri-http-client) | 0.1.0 | 0 | The HTTP client KERI services use to reach witnesses, OOBI endpoints and peers,… |
-| 2026-12-04 20:07:47 | [weavon-docx](https://crates.io/crates/weavon-docx) | 0.2.0 | 0 | DOCX reader and writer for Weavon |
-| 2026-12-04 20:07:59 | [keri-oobi](https://crates.io/crates/keri-oobi) | 0.1.0 | 0 | KERI OOBI resolution: the URL grammar, durable records and the resolution state… |
-| 2026-12-04 20:08:35 | [atm-cron](https://crates.io/crates/atm-cron) | 1.7.0 | 0 | Persistent cron scheduling through ATM's sealed scheduler boundary. |
-| 2026-12-04 20:09:18 | [tempcord-database](https://crates.io/crates/tempcord-database) | 0.2.0 | 0 | A database for Tempcord bots: SeaORM on MySQL or SQLite, with migrations that r… |
-| 2026-12-04 20:09:27 | [unclump](https://crates.io/crates/unclump) | 0.1.0 | 0 | Requires blank lines around multi-line statements ending with a block and befor… |
-| 2026-12-04 20:10:00 | [bald-memory-advice](https://crates.io/crates/bald-memory-advice) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 20:10:06 | [autorouter-plan](https://crates.io/crates/autorouter-plan) | 0.1.0 | 0 | What is wrong with a board and a scheme to mend it: where it is too tight, wher… |
-| 2026-12-04 20:10:36 | [keri-http-server](https://crates.io/crates/keri-http-server) | 0.1.0 | 0 | The axum routes KERI services share: CESR streams received over HTTP and OOBI a… |
-| 2026-12-04 20:14:10 | [rightkit-vault-native-host](https://crates.io/crates/rightkit-vault-native-host) | 0.1.0 | 0 | Browser native-messaging host for the Right Suite password vault: bounded lengt… |
-| 2026-12-04 20:15:39 | [autorouter-server](https://crates.io/crates/autorouter-server) | 0.1.0 | 0 | The autorouter daemon: boards and the tries made of them, shown to browsers ove… |
-| 2026-12-04 20:16:54 | [cgg-taint-trace](https://crates.io/crates/cgg-taint-trace) | 0.16.0 | 0 | Python source-to-sink taint tracing over a saved cgg call graph (JSON or mermai… |
-| 2026-12-04 20:17:33 | [bt-classic-core](https://crates.io/crates/bt-classic-core) | 0.0.1 | 0 | Sans-IO Bluetooth BR/EDR host protocol core |
-| 2026-12-04 20:17:37 | [bt-classic-sbc](https://crates.io/crates/bt-classic-sbc) | 0.0.1 | 0 | Fixed-point SBC and mSBC encoder/decoder with AVDTP capabilities for A2DP and H… |
-| 2026-12-04 20:17:42 | [weavon-epub](https://crates.io/crates/weavon-epub) | 0.2.0 | 0 | EPUB readers and writers for Weavon |
-| 2026-12-04 20:19:06 | [bt-classic-rfcomm](https://crates.io/crates/bt-classic-rfcomm) | 0.0.1 | 0 | Sans-IO RFCOMM (TS 07.10) multiplexer and DLCs for Bluetooth Classic |
-| 2026-12-04 20:19:14 | [bt-classic-a2dp](https://crates.io/crates/bt-classic-a2dp) | 0.0.1 | 0 | Sans-IO A2DP profile with AVDTP signaling, RTP, and SBC source/sink |
-| 2026-12-04 20:19:21 | [bt-classic-obex](https://crates.io/crates/bt-classic-obex) | 0.0.1 | 0 | Sans-IO OBEX/GOEP and BIP Image Pull for Bluetooth Classic |
+| 2026-12-04 20:19:59 | [bald-name-table](https://crates.io/crates/bald-name-table) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 20:20:46 | [rightkit-vault-mcp](https://crates.io/crates/rightkit-vault-mcp) | 0.1.0 | 0 | The RightPass agent surface: a typed-tools-only MCP server (stdio) and a thin R… |
+| 2026-12-04 20:20:47 | [happy-eval](https://crates.io/crates/happy-eval) | 0.2.3 | 0 | Fast, dependency-free Rust replacement for hap.py and rtg vcfeval variant bench… |
+| 2026-12-04 20:23:02 | [autorouter](https://crates.io/crates/autorouter) | 0.1.0 | 0 | KiCad-compatible autorouter |
+| 2026-12-04 20:26:53 | [wrangle-api](https://crates.io/crates/wrangle-api) | 0.2.0 | 0 | The daemon API of Wrangle, the verified camera-card offload tool: JSON-RPC type… |
+| 2026-12-04 20:26:55 | [wrangled](https://crates.io/crates/wrangled) | 0.2.0 | 0 | The daemon of Wrangle, the verified camera-card offload tool: runs offloads and… |
+| 2026-12-04 20:27:40 | [weavon-latex](https://crates.io/crates/weavon-latex) | 0.2.0 | 0 | The LaTeX and Beamer writers of Weavon |
+| 2026-12-04 20:29:23 | [mlircontext-macros](https://crates.io/crates/mlircontext-macros) | 0.1.0 | 0 | Proc macros for mlircontext: a dialect (#[dialect]) and a set of dialects (#[de… |
+| 2026-12-04 20:29:59 | [bald-output-bytes](https://crates.io/crates/bald-output-bytes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 20:30:15 | [cdrm_math](https://crates.io/crates/cdrm_math) | 0.1.9 | 0 | Symbolic math for Rhai: calculus, algebra, Taylor series, LaTeX output and fast… |
+| 2026-12-04 20:30:31 | [bt-classic-spp](https://crates.io/crates/bt-classic-spp) | 0.0.1 | 0 | Sans-IO Serial Port Profile (SPP) for Bluetooth Classic |
+| 2026-12-04 20:37:37 | [fiscalbase](https://crates.io/crates/fiscalbase) | 1.0.1 | 0 | Async Rust client for Fiscalbase's public electronic invoicing API in Ecuador |
+| 2026-12-04 20:37:45 | [weavon-bibtex](https://crates.io/crates/weavon-bibtex) | 0.2.0 | 0 | BibTeX, BibLaTeX and RIS readers and writers for Weavon |
+| 2026-12-04 20:38:21 | [bt-classic-hfp](https://crates.io/crates/bt-classic-hfp) | 0.0.1 | 0 | Sans-IO HSP/HFP profiles for Bluetooth Classic, built on RFCOMM and SCO |
+| 2026-12-04 20:39:58 | [bald-output-field](https://crates.io/crates/bald-output-field) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 20:43:38 | [rightkit-vault-agent](https://crates.io/crates/rightkit-vault-agent) | 0.1.0 | 0 | Engine side of agent access to a rightkit-password-vault: pairing, grants, the… |
+| 2026-12-04 20:44:40 | [hazard3-max4466](https://crates.io/crates/hazard3-max4466) | 0.2.0 | 0 | Async no_std driver for the MAX4466 sensor, based on hazard3. |
+| 2026-12-04 20:46:28 | [kitmux](https://crates.io/crates/kitmux) | 0.1.1 | 0 | Now tabmux: save and restore kitty tabs, layouts, and the coding-agent sessions… |
+| 2026-12-04 20:47:40 | [weavon-office](https://crates.io/crates/weavon-office) | 0.2.0 | 0 | Spreadsheet and presentation formats for Weavon |
+| 2026-12-04 20:48:26 | [rouge-stories](https://crates.io/crates/rouge-stories) | 0.1.0 | 0 | A component workbench for Rouge apps: browse stories in a window, and screensho… |
+| 2026-12-04 20:49:09 | [rightkit-vault-import](https://crates.io/crates/rightkit-vault-import) | 0.1.0 | 0 | Import into and export from the RightPass vault: NordPass, 1Password (CSV and 1… |
+| 2026-12-04 20:49:58 | [bald-output-gdb-cu-vector](https://crates.io/crates/bald-output-gdb-cu-vector) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 20:50:14 | [xrack-painter](https://crates.io/crates/xrack-painter) | 0.12.0 | 0 | 2D path, text and image rasterization for XRack's wgpu renderer |
+| 2026-12-04 20:50:21 | [xrack-pdf](https://crates.io/crates/xrack-pdf) | 0.12.0 | 0 | PDF document loading and page rendering for XRack |
+| 2026-12-04 20:50:23 | [xrack-renderer-wgpu](https://crates.io/crates/xrack-renderer-wgpu) | 0.12.0 | 0 | wgpu rendering for XRack UI |
+| 2026-12-04 20:50:54 | [frostwire-dht](https://crates.io/crates/frostwire-dht) | 0.1.0 | 0 | Mainline DHT (BEP 5, 32, 33, 42, 43, 44, 51) as a sans-IO Rust library, ported… |
+| 2026-12-04 20:56:41 | [trustscript-compiler](https://crates.io/crates/trustscript-compiler) | 0.1.0 | 0 | TrustScript Compiler |
+| 2026-12-04 20:57:38 | [weavon-pdf](https://crates.io/crates/weavon-pdf) | 0.2.0 | 0 | PDF engine support for Weavon |
+| 2026-12-04 20:59:59 | [bald-output-gdb-hash](https://crates.io/crates/bald-output-gdb-hash) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 21:00:28 | [rtklib2](https://crates.io/crates/rtklib2) | 0.0.0 | 0 | GNSS positioning library in Rust, a rewrite of RTKLIB. This version only reserv… |
+| 2026-12-04 21:00:38 | [rtklib2-core](https://crates.io/crates/rtklib2-core) | 0.0.0 | 0 | Core of rtklib2: time, coordinates, models, ephemeris and GNSS positioning engi… |
+| 2026-12-04 21:00:40 | [rtklib2-formats](https://crates.io/crates/rtklib2-formats) | 0.0.0 | 0 | Formats of rtklib2: RINEX, SP3, IONEX, ANTEX, RTCM and raw receiver formats. Th… |
+| 2026-12-04 21:00:43 | [rtklib2-stream](https://crates.io/crates/rtklib2-stream) | 0.0.0 | 0 | Streams of rtklib2: serial, TCP, NTRIP and the real-time server. This version o… |
+| 2026-12-04 21:00:46 | [rtklib2-cli](https://crates.io/crates/rtklib2-cli) | 0.0.0 | 0 | Command-line tools of rtklib2, a GNSS positioning library. This version only re… |
+| 2026-12-04 21:01:34 | [bt-classic-avrcp](https://crates.io/crates/bt-classic-avrcp) | 0.0.1 | 0 | Sans-IO AVCTP and AVRCP controller/target profiles for Bluetooth Classic |
+| 2026-12-04 21:01:39 | [bt-classic-pbap](https://crates.io/crates/bt-classic-pbap) | 0.0.1 | 0 | Sans-IO Phonebook Access Profile (PBAP) client and server for Bluetooth Classic |
+| 2026-12-04 21:07:37 | [weavon-wiki](https://crates.io/crates/weavon-wiki) | 0.2.0 | 0 | Wiki format readers and writers (mediawiki, dokuwiki, jira, creole, tikiwiki, t… |
+| 2026-12-04 21:07:42 | [bt-classic-map](https://crates.io/crates/bt-classic-map) | 0.0.1 | 0 | Sans-IO Message Access Profile (MAP) client and server for Bluetooth Classic |
+| 2026-12-04 21:09:03 | [serversmtp](https://crates.io/crates/serversmtp) | 0.1.0 | 0 | Official Rust SDK for ServerSMTP.ro (Transactional Email, Batch, Scheduled & SM… |
+| 2026-12-04 21:09:45 | [mako-service](https://crates.io/crates/mako-service) | 0.50.0 | 0 | Service SDK for the mako daemons: lifecycle runner, config loading, health rout… |
+| 2026-12-04 21:10:02 | [bald-output-patch-write](https://crates.io/crates/bald-output-patch-write) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-04 21:10:35 | [tabmux](https://crates.io/crates/tabmux) | 0.2.0 | 0 | Save and restore terminal tabs, split panes, and the coding-agent sessions runn… |
+| 2026-12-04 21:13:33 | [axes-template](https://crates.io/crates/axes-template) | 0.1.0 | 0 | Expand %{...} glob placeholders over a TOML or JSON value, and inline lists, in… |
+| 2026-12-04 21:13:38 | [axes](https://crates.io/crates/axes) | 0.1.0 | 0 | Expand glob placeholders over TOML and JSON files, and inline lists, into comma… |
+| 2026-12-04 21:14:34 | [pqtrace-ebpf-common](https://crates.io/crates/pqtrace-ebpf-common) | 0.1.0 | 0 | no_std #[repr(C)] ABI event types shared between pqtrace-ebpf and Linux userspa… |
+| 2026-12-04 21:14:39 | [pqtrace-core](https://crates.io/crates/pqtrace-core) | 0.1.0 | 0 | Zero-OS-dependency TLS wire parser, sequence-aware TCP reassembler, HTTP/1.1 &… |
+| 2026-12-04 21:15:01 | [pqtrace-probe](https://crates.io/crates/pqtrace-probe) | 0.1.0 | 0 | Zero-C-dependency RFC 10024 wire TLS PQC capability prober with 24h SNI cache a… |
+| 2026-12-04 21:15:08 | [pqtrace-cbom](https://crates.io/crates/pqtrace-cbom) | 0.1.0 | 0 | CycloneDX 1.6 CBOM, GitHub SARIF v2.1.0, and Prometheus exporters for pqtrace. |
+| 2026-12-04 21:15:26 | [zoo-manufacturing-types](https://crates.io/crates/zoo-manufacturing-types) | 0.1.0 | 0 | Shared Rust types for Zoo’s manufacturing APIs |
+| 2026-12-04 21:15:42 | [pqtrace-server](https://crates.io/crates/pqtrace-server) | 0.1.0 | 0 | Control Plane telemetry collector, zero-CDN web dashboard, and CycloneDX 1.6 fl… |
+| 2026-12-04 21:16:59 | [hird-factory](https://crates.io/crates/hird-factory) | 0.3.0 | 0 | The factory: roles, gated stages and the transitions between them, over the hir… |
+| 2026-12-04 21:17:00 | [hird-server](https://crates.io/crates/hird-server) | 0.3.0 | 0 | The central queue: hird served over HTTP for harnesses on other machines. |
+| 2026-12-04 21:17:34 | [weavon-xmlformats](https://crates.io/crates/weavon-xmlformats) | 0.2.0 | 0 | XML document format readers and writers for Weavon |
+| 2026-12-04 21:19:58 | [bald-output-policy](https://crates.io/crates/bald-output-policy) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
