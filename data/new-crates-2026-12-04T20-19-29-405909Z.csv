@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T19:19:46.65883Z,kftray-ssh,0.36.0,0,0,https://github.com/hcavarsan/kftray,SSH port forwarding engine for kftray
+2026-12-04T19:20:00.692356Z,bald-lto-process,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T19:20:41.481326Z,hazard3-embassy,0.2.0,0,0,https://github.com/jorgeandrecastro/hazard3-ld2410,Async Hazard 3 and embassy (optional) HAL driver for the LD2410C human presence radar
+2026-12-04T19:20:52.550548Z,crabana,0.1.3,0,0,https://github.com/nestyy1337/crabana,Async Kibana client for security operations and Fleet management
+2026-12-04T19:24:30.630428Z,lookup-api-auth,0.0.1-rc.2,0,0,https://github.com/victor-software-house/lookup,Shared sensitive API-key header and progenitor ClientHooks helpers for lookup API crates
+2026-12-04T19:24:44.047074Z,lookup-typesafe-api,0.0.1-rc.2,0,0,https://github.com/victor-software-house/lookup,"Typed client for the TypeSafe System One API, generated from its OpenAPI description"
+2026-12-04T19:25:59.994286Z,aitrack-pricing,6.0.2,0,0,https://github.com/bircni/aitrack,"Per-model token prices for Claude, OpenAI, Gemini, Mistral and more: bundled tables, a refreshable pack and one lookup."
+2026-12-04T19:27:49.884363Z,weavon-rst,0.2.0,0,0,https://github.com/weavon/weavon,The reStructuredText reader and writer of Weavon
+2026-12-04T19:28:40.420528Z,egui_reactive,0.1.1,0,0,https://github.com/joeyballentine/egui-reactive,"Reactive signals and memoized, composable components for egui"
+2026-12-04T19:30:00.061322Z,bald-lto-runtime-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T19:30:33.564486Z,autorouter-board,0.1.0,0,0,https://warmcat.com/repo/autorouter,"The board as the router holds it, independent of any file format"
+2026-12-04T19:30:34.332266Z,autorouter-sexpr,0.1.0,0,0,https://warmcat.com/repo/autorouter,"S-expressions with byte spans, as KiCad's files are written"
+2026-12-04T19:30:36.237879Z,autorouter-kicad,0.1.0,0,0,https://warmcat.com/repo/autorouter,KiCad's .kicad_pcb read into autorouter-board's model
+2026-12-04T19:30:36.807277Z,autorouter-topo,0.1.0,0,0,https://warmcat.com/repo/autorouter,"A copper layer as a triangulation: features, seams between them, and what crosses each seam"
+2026-12-04T19:30:38.601886Z,autorouter-block,0.1.0,0,0,https://warmcat.com/repo/autorouter,"A board's components as blocks that belong together, and the seams between the blocks"
+2026-12-04T19:32:29.234668Z,rouge-inspect,0.1.0,0,0,https://github.com/jcarver989/rouge,The wire vocabulary and client for inspecting a running Rouge app
+2026-12-04T19:33:55.436203Z,aecr-cli,0.1.0,0,0,https://github.com/ml-rust/aecr,Headless CLI and MCP server binary for aecr
+2026-12-04T19:35:21.870224Z,autorouter-route,0.1.0,0,0,https://warmcat.com/repo/autorouter,"Ways for the connections still to be made, found through the cuts and negotiated between them"
+2026-12-04T19:35:33.679187Z,hazard3-l9110-motor,0.2.0,0,0,https://github.com/jorgeandrecastro/hazard3-l9110-motor,"A no_std asynchronous L9110 H-bridge motor driver for Embassy, with support for RP2040 and RP2350 targets."
+2026-12-04T19:36:05.313572Z,attestory,0.1.0,0,0,,Deterministic evidence and consistency verification.
+2026-12-04T19:36:09.73387Z,rc-x509-proto-helpers,0.1.0,0,0,https://github.com/DataDog/libdd-rc,Helper types for the RC X509 platform protocol
+2026-12-04T19:36:13.738326Z,netlinker,0.1.0,0,0,https://github.com/TheLustreCollective/netlinker,Runtime for generic netlink code generated from YNL specs
+2026-12-04T19:36:15.642293Z,netlinker-build,0.1.0,0,0,https://github.com/TheLustreCollective/netlinker,Code generator for generic netlink families from YNL specs
+2026-12-04T19:37:51.735984Z,weavon-rtf,0.2.0,0,0,https://github.com/weavon/weavon,Rich Text Format (rtf) reader and writer for Weavon
+2026-12-04T19:39:35.225174Z,larakit,0.1.0-beta.2,0,0,https://github.com/larakitdev/larakit,Admin panels for Laravel for Rust.
+2026-12-04T19:39:58.517162Z,bald-macho-incr-slots-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T19:43:10.375023Z,ds-arena,0.2.0,0,0,,"Region (bump) arena with a hard byte budget: no per-object free, reset reclaims, allocation cannot exceed the budget"
+2026-12-04T19:43:32.651671Z,ds-mpmc,0.2.0,0,0,,"Bounded multi-producer multi-consumer queue (Vyukov sequence protocol): the sanctioned unsafe exception, loom-modeled"
+2026-12-04T19:44:29.885332Z,autorouter-lay,0.1.0,0,0,https://warmcat.com/repo/autorouter,"Tracks laid: the ways found for a board's connections made into tracks and vias, each kept only if it is clear of all else"
+2026-12-04T19:44:35.468965Z,rightkit-vault-ssh,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The RightPass SSH signing agent: the ssh-agent wire protocol (draft-miller-ssh-agent) as a sign-only server over any stream. It lists only keys the owner marked exposable, signs ed25519 and ecdsa-sha…"
+2026-12-04T19:45:16.724427Z,monotype,0.0.1,0,0,https://github.com/hilbert-space/monotype,The package provides typos.
+2026-12-04T19:47:46.273371Z,weavon-tail-writers,0.2.0,0,0,https://github.com/weavon/weavon,Additional document writers for Weavon
+2026-12-04T19:48:00.619391Z,larabug,0.1.0-beta.1,0,0,https://github.com/LaraBug/larabug-rust,"Error tracking and monitoring for Rust and Laravel Rust applications, reported to LaraBug"
+2026-12-04T19:49:57.711287Z,plakous-providers,0.0.5,0,0,https://github.com/N0xMare/plak,"Provider adapters and shared wire, transport and authentication foundations for Plakous"
+2026-12-04T19:50:02.137737Z,bald-macho-section-name,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T19:50:02.715396Z,rouge-cli,0.1.0,0,0,https://github.com/jcarver989/rouge,The rouge command: inspect and drive running Rouge apps
+2026-12-04T19:50:04.970754Z,rightkit-vault-health,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Local vault health for RightPass: reused, duplicate, weak and old credential detection with ids and scores only, plus an opt-in Pwned Passwords k-anonymity breach check behind a trait the engine can…"
+2026-12-04T19:53:07.561353Z,mliruno-macros,0.1.0,0,0,https://github.com/Jabberwocky238/mliruno,"The proc macros of mliruno, one crate for all: mlircontext's #[dialect] and #[derive(DialectSet)]"
+2026-12-04T19:53:27.994275Z,mlircontext,0.1.3,0,0,https://github.com/Jabberwocky238/mliruno,"The core of MLIR in Rust: SSA (the IR, with use-def) over an op set, an enum of the ops a program knows"
+2026-12-04T19:55:35.732668Z,autorouter-view,0.1.0,0,0,https://warmcat.com/repo/autorouter,"A board judged, and what there is to draw of it: the estimate as one value, and a layer of it as drawing data"
+2026-12-04T19:55:38.283251Z,moq-file,0.1.0,0,0,https://github.com/cathode-ray-tube/moq-file,Record and replay MoQ broadcasts
+2026-12-04T19:55:58.431874Z,kakaocli,0.1.0,0,0,https://github.com/elfenomenokim/kakaocli,"Unofficial CLI that reads and sends KakaoTalk messages through the app on your own Mac, Windows PC or Android phone"
+2026-12-04T19:56:02.93382Z,bytewise,0.7.0,0,0,https://github.com/bodoni/bytewise,The package provides a foundation for reading and writing binary data.
+2026-12-04T19:57:45.94631Z,weavon-vector,0.2.0,0,0,https://github.com/weavon/weavon,"Pure-Rust SVG subset parser, vector scene IR, PDF operator emitter, anti-aliased rasterizer, and PNG encoder for Weavon"
+2026-12-04T19:58:51.367417Z,hazard3-pwm-buzzer,0.2.0,0,0,https://github.com/jorgeandrecastro/hazard3-pwm-buzzer,Asynchronous RISC-V Hazard3 driver for passive piezo buzzers using hardware PWM.
+2026-12-04T20:00:02.058685Z,bald-macho-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T20:01:12.046792Z,pinget-publisher,0.15.0,0,0,https://github.com/Devolutions/pinget,Native WinGet v2 preindexed source publisher for Pinget
+2026-12-04T20:04:48.307924Z,keri-http,0.1.0,0,0,https://github.com/AABelkhiria/keri-transport,"HTTP messages for KERI: validated headers, URLs, requests and responses, CESR over HTTP, and server-sent events"
+2026-12-04T20:04:48.625838Z,aws-sdk-partnercentralanalytics,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for Partner Central Analytics API
+2026-12-04T20:05:10.790666Z,atm-runtime-test-support,1.7.0,0,0,https://github.com/randlee/atm-core,SQLite-backed retained-runtime test support for ATM workspace crates.
+2026-12-04T20:06:10.103264Z,sizescan,0.2.0,0,0,https://github.com/KrushnXGIT/sizescan,"What takes the space under a folder, scanned on several threads"
+2026-12-04T20:06:24.307082Z,rightkit-vault-connectors,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Typed service connectors for the RightPass broker: GitHub pull requests, Stripe invoice reads and owner-defined custom actions, each one fixed host, method and path template, policy-gated, request-fo…"
+2026-12-04T20:06:36.021236Z,keri-http-client,0.1.0,0,0,https://github.com/AABelkhiria/keri-transport,"The HTTP client KERI services use to reach witnesses, OOBI endpoints and peers, with deadlines, retries and streaming"
+2026-12-04T20:07:47.458144Z,weavon-docx,0.2.0,0,0,https://github.com/weavon/weavon,DOCX reader and writer for Weavon
+2026-12-04T20:07:59.585476Z,keri-oobi,0.1.0,0,0,https://github.com/AABelkhiria/keri-transport,"KERI OOBI resolution: the URL grammar, durable records and the resolution state machine"
+2026-12-04T20:08:35.368394Z,atm-cron,1.7.0,0,0,https://github.com/randlee/atm-core,Persistent cron scheduling through ATM's sealed scheduler boundary.
+2026-12-04T20:09:18.80238Z,tempcord-database,0.2.0,0,0,https://github.com/Tempcord/rust,"A database for Tempcord bots: SeaORM on MySQL or SQLite, with migrations that run as the bot starts."
+2026-12-04T20:09:27.330601Z,unclump,0.1.0,0,0,https://github.com/ahakkar/rust-unclump,Requires blank lines around multi-line statements ending with a block and before section comments in Rust source
+2026-12-04T20:10:00.772848Z,bald-memory-advice,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T20:10:06.699867Z,autorouter-plan,0.1.0,0,0,https://warmcat.com/repo/autorouter,"What is wrong with a board and a scheme to mend it: where it is too tight, where there is room, and what to move to bring the room to the trouble"
+2026-12-04T20:10:36.460141Z,keri-http-server,0.1.0,0,0,https://github.com/AABelkhiria/keri-transport,The axum routes KERI services share: CESR streams received over HTTP and OOBI answers
+2026-12-04T20:14:10.888419Z,rightkit-vault-native-host,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Browser native-messaging host for the Right Suite password vault: bounded length-prefixed JSON on stdio, the calling extension checked against the host manifest's allowlist, and a four-method surface…"
+2026-12-04T20:15:39.243357Z,autorouter-server,0.1.0,0,0,https://warmcat.com/repo/autorouter,"The autorouter daemon: boards and the tries made of them, shown to browsers over npro"
+2026-12-04T20:16:54.640965Z,cgg-taint-trace,0.16.0,0,0,https://github.com/NeuralNotwerk/cgg,Python source-to-sink taint tracing over a saved cgg call graph (JSON or mermaid).
+2026-12-04T20:17:33.406309Z,bt-classic-core,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO Bluetooth BR/EDR host protocol core
+2026-12-04T20:17:37.5727Z,bt-classic-sbc,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Fixed-point SBC and mSBC encoder/decoder with AVDTP capabilities for A2DP and HFP
+2026-12-04T20:17:42.888098Z,weavon-epub,0.2.0,0,0,https://github.com/weavon/weavon,EPUB readers and writers for Weavon
+2026-12-04T20:19:06.77625Z,bt-classic-rfcomm,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO RFCOMM (TS 07.10) multiplexer and DLCs for Bluetooth Classic
+2026-12-04T20:19:14.201476Z,bt-classic-a2dp,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,"Sans-IO A2DP profile with AVDTP signaling, RTP, and SBC source/sink"
+2026-12-04T20:19:21.046856Z,bt-classic-obex,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO OBEX/GOEP and BIP Image Pull for Bluetooth Classic
