@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T01:26:25.858538Z,cddlc,1.4.0,0,0,https://github.com/dgtlrift/cddlc,"CDDL (RFC 8610) compiler: typed CBOR and JSON codecs for Rust, C, C++, C#, TypeScript, Python, Dart, Go, Java, Lua and PHP, plus JSON Schema and Zod, as a CLI and a library for build.rs"
+2026-12-04T01:27:11.537044Z,vlk-analysis,0.3.0,0,0,https://github.com/yutljp/vlk,"Lifting, SSA and simplification passes of the vlk decompiler"
+2026-12-04T01:27:11.950734Z,mdf3_parse,0.1.1,0,0,https://github.com/huibing/mdf3_parse,Reader for MDF 3.x (ASAM MDF version 3) measurement data files
+2026-12-04T01:27:35.067413Z,laravel-laratrust,0.1.0,0,0,https://github.com/ozkanozcan/laravel-laratrust-rust,"OzSuite: roles, permissions and teams for Laravel Rust, a counterpart of santigarcor/laratrust: wildcard checks, requireAll, cache, events, middleware, seeder"
+2026-12-04T01:31:57.997429Z,uast-cfb,0.1.4,0,0,https://github.com/rexlunae/uast,Compound File Binary and legacy Word readers for UAST
+2026-12-04T01:37:21.320296Z,vlk-render,0.3.0,0,0,https://github.com/yutljp/vlk,C rendering of the vlk decompiler
+2026-12-04T01:38:19.42501Z,craton-num,0.1.0,0,0,,Numerical algebra and signal processing.
+2026-12-04T01:38:26.172348Z,craton-space,0.1.0,0,0,,Computational geometry and spatial algorithms.
+2026-12-04T01:38:33.030519Z,craton-opt,0.1.0,0,0,,Optimization and multi-objective search.
+2026-12-04T01:38:38.697532Z,craton-prob,0.1.0,0,0,,Probability and online inference.
+2026-12-04T01:38:45.759452Z,craton-crypto,0.1.0,0,0,,Public-input verification utilities and portable byte formats.
+2026-12-04T01:39:24.248275Z,speedyspec-wp-screen-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,WordPress's admin screen contracts: the current screen port and its plain value.
+2026-12-04T01:39:25.90678Z,speedyspec-wp-scripts-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's script and style dependency contracts: the queue, registered handles, load order and script modules."
+2026-12-04T01:39:27.605207Z,speedyspec-wp-sites-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's multisite contracts for the admin shell: a user's sites, site URLs and switching."
+2026-12-04T01:40:45.368509Z,laravel-rust-filemanager,0.1.0,0,0,https://github.com/MinServices/laravel-rust-filemanager,"Backend file manager package for Laravel for Rust (laravel-rust) with ACL, events, image thumbnails, zip archives, and optional database metadata."
+2026-12-04T01:41:26.936097Z,gallery,0.1.1,0,0,https://github.com/maxylev/gallery,"Archive Yandex Images to a folder with an offline gallery, or serve them as a website"
+2026-12-04T01:41:38.692155Z,laravel-bouncer,0.1.0,0,0,https://github.com/ozkanozcan/laravel-bouncer-rust,"OzSuite: roles and abilities for Laravel Rust: fluent allow/forbid/assign API, model-scoped abilities, ownership, multi-tenancy scopes, caching and gate checks"
+2026-12-04T01:42:11.302934Z,craton-verify,0.1.0,0,0,,Portable deterministic simulation and mathematical verification
+2026-12-04T01:47:31.175345Z,vlk-smt,0.3.0,0,0,https://github.com/yutljp/vlk,Bit-vector translation and equivalence checks of the vlk decompiler
+2026-12-04T01:48:06.368064Z,rginstanton,0.1.0,0,0,https://github.com/lode-org/rginstanton,Fixed-energy instanton paths and harmonic quantum transition-state rates
+2026-12-04T01:53:16.734346Z,yrby-core,0.1.0,0,0,https://github.com/jpcamara/yrby,"yrby's Yjs sync and storage rules as plain functions: frame classification, state vectors and diffs over encoded updates, snapshot-plus-log compaction, and a transport-neutral document engine"
+2026-12-04T01:55:26.804039Z,yrby-laravel,0.1.0,0,0,https://github.com/jpcamara/yrby-laravel,"Collaborative documents for Laravel Rust: Yjs sync over HTTP and Reverb, stored in your app's database"
+2026-12-04T01:57:28.33648Z,ferrous_storage,0.1.0-rc.3,0,0,https://github.com/cleissonbarbosa/FerrousDB,Paged B+Tree and WAL storage engine for FerrousDB.
+2026-12-04T01:57:36.035489Z,ferrous_db,0.1.0-rc.3,0,0,https://github.com/cleissonbarbosa/FerrousDB,An embedded SQL database written in Rust with a paged WAL/B+Tree storage engine.
+2026-12-04T01:57:39.314649Z,ferrous_ffi,0.1.0-rc.3,0,0,,Stable C-ABI (FFI) bindings for FerrousDB
+2026-12-04T01:57:40.325623Z,ferrous_mcp,0.1.0-rc.3,0,0,https://github.com/cleissonbarbosa/FerrousDB,Model Context Protocol (MCP) stdio server for FerrousDB.
+2026-12-04T01:57:41.181745Z,ferrous_pgwire,0.1.0-rc.3,0,0,https://github.com/cleissonbarbosa/FerrousDB,PostgreSQL wire protocol v3 server for FerrousDB.
+2026-12-04T01:57:41.62095Z,vlk-eval,0.3.0,0,0,https://github.com/yutljp/vlk,"Emulation, symbolic execution and unpacking of the vlk decompiler"
+2026-12-04T01:58:27.19146Z,detoxify-sh,0.1.0,0,0,https://github.com/detoxify-sh/detoxify-clients,"Client for the Detoxify API: toxicity scores for any text, from one call."
+2026-12-04T02:03:34.56254Z,mln-rs-camera-scale,0.0.23,0,0,https://github.com/maplibre/mln-rs,Camera ground-resolution expression plugin for mln-rs (org.maplibre.camera-scale)
+2026-12-04T02:03:37.031686Z,mln-rs-color-expressions,0.0.23,0,0,https://github.com/maplibre/mln-rs,Color expression plugins for mln-rs: org.maplibre.mix-color and org.maplibre.contrast-color
+2026-12-04T02:03:49.027436Z,mln-rs-opening-hours,0.0.23,0,0,https://github.com/maplibre/mln-rs,OpenStreetMap opening_hours style expression plugin for mln-rs (org.maplibre.is-open-now)
+2026-12-04T02:03:51.372388Z,mln-rs-regex,0.0.23,0,0,https://github.com/maplibre/mln-rs,Regular expression style expression plugins for mln-rs: org.maplibre.regex-match and org.maplibre.regex-replace
+2026-12-04T02:07:29.69623Z,shader-abi-diff,0.1.0,0,0,https://github.com/peakoshi/shader-abi-diff,Diff entry-point SPIR-V resource layouts and specialization constants in CI
+2026-12-04T02:07:53.053173Z,vlk-sigs,0.3.0,0,0,https://github.com/yutljp/vlk,Library function signatures of the vlk decompiler
+2026-12-04T02:07:59.053649Z,ferrous_wasm,0.1.0-rc.3,0,0,,WebAssembly (wasm32) runtime and browser OPFS/IndexedDB storage bridge for FerrousDB
+2026-12-04T02:08:09.341856Z,link-rehearsal,0.1.0,0,0,https://github.com/peakoshi/link-rehearsal,Seeded multi-peer datagram fault simulation on a virtual clock
+2026-12-04T02:08:23.555056Z,fracture-graph,0.1.0,0,0,https://github.com/peakoshi/fracture-graph,"Deterministic support graphs, bonded fracture, and rollback for games"
+2026-12-04T02:09:22.728738Z,say-hello-goodbye,0.1.0,0,0,,This is crate is useless
+2026-12-04T02:11:23.08421Z,soulsteads-agent-forge,0.3.0,0,0,,Standalone native Rust DBOS execution with dashboard and authenticated MCP
+2026-12-04T02:15:18.621531Z,shorline,0.0.0,0,0,,Placeholder release; the tool is in development.
+2026-12-04T02:16:48.423543Z,agent-md,0.5.3,0,0,https://github.com/loclv/agent-md,A linter and formatter for markdown files designed for AI agents
+2026-12-04T02:17:44.429361Z,ferrous_cli,0.1.0-rc.3,0,0,https://github.com/cleissonbarbosa/FerrousDB,Command-line shell (REPL) for FerrousDB.
+2026-12-04T02:18:04.746719Z,vlk,0.3.0,0,0,https://github.com/yutljp/vlk,A decompiler that turns machine code back into C that compiles
+2026-12-04T02:20:50.682309Z,featherweight-conformance,0.6.0,0,0,https://github.com/StructFS/structfs,"Isotope conformance checks for Block authors: split invariance of a turn-driven guest, run on the Featherweight runtime"
+2026-12-04T02:21:19.175857Z,fireweed,0.38.0,0,0,https://github.com/7thsense/fireweed,"Opens a Fireweed executor (PostgreSQL or Turso, with its log in S3) from a config file, as an Arc<dyn fireweed_dsl::Executor>."

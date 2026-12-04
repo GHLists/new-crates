@@ -8,60 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:25 UTC
+## Latest list — 2026-12-04 02:21 UTC
 
-New crates published between 2026-12-04 00:20 UTC and 2026-12-04 01:25 UTC.
+New crates published between 2026-12-04 01:25 UTC and 2026-12-04 02:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-04T01-25-47-821477Z.csv)
+[Full CSV](data/new-crates-2026-12-04T02-21-28-527746Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 00:25:07 | [laravel-meta-capi-rust](https://crates.io/crates/laravel-meta-capi-rust) | 0.1.0 | 0 | Meta Conversions API for Laravel Rust: server events, hashing, fbp/fbc capture… |
-| 2026-12-04 00:25:38 | [cddlc-backend-php](https://crates.io/crates/cddlc-backend-php) | 1.4.0 | 0 | PHP 8.1+ code-generation backend for cddlc (self-contained CBOR/JSON codec) |
-| 2026-12-04 00:26:26 | [laravel-google2fa](https://crates.io/crates/laravel-google2fa) | 0.1.0 | 0 | OzSuite: Google Authenticator compatible two-factor authentication (TOTP/HOTP,… |
-| 2026-12-04 00:28:27 | [laravel-browser-detect](https://crates.io/crates/laravel-browser-detect) | 0.1.0 | 0 | OzSuite: Browser, platform, engine and device detection from the User-Agent for… |
-| 2026-12-04 00:28:41 | [laravel-model-filter](https://crates.io/crates/laravel-model-filter) | 0.1.0 | 0 | OzSuite: Eloquent-style model filters for Laravel Rust: map query input to filt… |
-| 2026-12-04 00:29:11 | [beacon-attraction](https://crates.io/crates/beacon-attraction) | 0.1.0 | 0 | Beacon attraction in geometric graphs: attracted sets, kernels and covers, with… |
-| 2026-12-04 00:29:52 | [laravel-initials-avatar](https://crates.io/crates/laravel-initials-avatar) | 0.1.0 | 0 | OzSuite: initials avatars for Laravel Rust: PNG, SVG and Gravatar output from n… |
-| 2026-12-04 00:30:42 | [laravel-revisionable](https://crates.io/crates/laravel-revisionable) | 0.1.0 | 0 | OzSuite: model revision history for Laravel Rust: who changed which field from… |
-| 2026-12-04 00:33:38 | [blr_sys](https://crates.io/crates/blr_sys) | 0.1.0 | 0 | Generated raw PyO3 bindings for Blender's Python API (bpy), emitted from the pi… |
-| 2026-12-04 00:34:55 | [craton-core](https://crates.io/crates/craton-core) | 0.1.0 | 0 | Portable algebra, exact arithmetic, and deterministic replay primitives |
-| 2026-12-04 00:35:13 | [craton-code](https://crates.io/crates/craton-code) | 0.1.0 | 0 | Information theory and succinct representations. |
-| 2026-12-04 00:35:16 | [craton-index](https://crates.io/crates/craton-index) | 0.1.0 | 0 | Ordered data structures and retrieval. |
-| 2026-12-04 00:35:19 | [craton-flow](https://crates.io/crates/craton-flow) | 0.1.0 | 0 | Incremental computation and algebraic dataflow. |
-| 2026-12-04 00:35:23 | [craton-logic](https://crates.io/crates/craton-logic) | 0.1.0 | 0 | Symbolic computation, automata, and formal reasoning. |
-| 2026-12-04 00:35:43 | [cddlc-backend-python](https://crates.io/crates/cddlc-backend-python) | 1.4.0 | 0 | Python code-generation backend for cddlc (cbor2 runtime) |
-| 2026-12-04 00:39:40 | [hyperlark-types](https://crates.io/crates/hyperlark-types) | 0.1.0-beta.4 | 0 | The plain data types of the Hyperlark parser, re-exported by the `hyperlark` cr… |
-| 2026-12-04 00:39:43 | [hyperlark-prebuilt-x86_64-linux-gnu](https://crates.io/crates/hyperlark-prebuilt-x86_64-linux-gnu) | 0.1.0-beta.4 | 0 | The prebuilt Hyperlark parser for x86_64-linux-gnu, linked by the `hyperlark` c… |
-| 2026-12-04 00:39:47 | [hyperlark-prebuilt-aarch64-linux-gnu](https://crates.io/crates/hyperlark-prebuilt-aarch64-linux-gnu) | 0.1.0-beta.4 | 0 | The prebuilt Hyperlark parser for aarch64-linux-gnu, linked by the `hyperlark`… |
-| 2026-12-04 00:39:51 | [hyperlark](https://crates.io/crates/hyperlark) | 0.1.0-beta.4 | 0 | Hyperlark, a Rust reimplementation of the Lark parsing toolkit, with a prebuilt… |
-| 2026-12-04 00:39:56 | [laravel-query-cache](https://crates.io/crates/laravel-query-cache) | 0.1.0 | 0 | OzSuite: cache query results for Laravel Rust with cache_for, tags, prefixes, s… |
-| 2026-12-04 00:44:19 | [cutver-core](https://crates.io/crates/cutver-core) | 0.1.0 | 0 | The Cutver release engine: plan, bump, changelog, publish, without the CLI |
-| 2026-12-04 00:45:55 | [cddlc-backend-interop](https://crates.io/crates/cddlc-backend-interop) | 1.4.0 | 0 | Cross-language interoperability test generation for cddlc |
-| 2026-12-04 00:50:31 | [laravel-mobile-config](https://crates.io/crates/laravel-mobile-config) | 0.1.0 | 0 | The mobile.toml schema, validation, and native config generators for laravel-ru… |
-| 2026-12-04 00:50:33 | [laravel-mobile-cli](https://crates.io/crates/laravel-mobile-cli) | 0.1.0 | 0 | The laravel-mobile CLI: init, doctor, dev, and sync for Laravel Rust mobile app… |
-| 2026-12-04 00:53:41 | [laravel-column-sortable](https://crates.io/crates/laravel-column-sortable) | 0.1.0 | 0 | OzSuite: Column sorting for Laravel Rust: allowlisted sortable columns, relatio… |
-| 2026-12-04 00:56:00 | [cddlc-backend-nodejs](https://crates.io/crates/cddlc-backend-nodejs) | 1.4.0 | 0 | Node.js / TypeScript code-generation backend for cddlc (cborg runtime) |
-| 2026-12-04 00:56:06 | [vlk-base](https://crates.io/crates/vlk-base) | 0.3.0 | 0 | Addresses, targets, errors and other shared basics of the vlk decompiler |
-| 2026-12-04 00:56:09 | [vlk-arch](https://crates.io/crates/vlk-arch) | 0.3.0 | 0 | Register numbering and per-architecture properties of the vlk decompiler |
-| 2026-12-04 00:56:10 | [vlk-types](https://crates.io/crates/vlk-types) | 0.3.0 | 0 | C types and calling conventions of the vlk decompiler |
-| 2026-12-04 00:56:11 | [vlk-ir](https://crates.io/crates/vlk-ir) | 0.3.0 | 0 | Intermediate representation of the vlk decompiler |
-| 2026-12-04 00:56:14 | [vlk-loader](https://crates.io/crates/vlk-loader) | 0.3.0 | 0 | Executable and object file loading of the vlk decompiler |
-| 2026-12-04 00:56:38 | [laravel-geocoder](https://crates.io/crates/laravel-geocoder) | 0.1.0 | 0 | OzSuite: Geocoding and reverse geocoding for Laravel Rust with chained provider… |
-| 2026-12-04 01:06:05 | [cddlc-backend-rust](https://crates.io/crates/cddlc-backend-rust) | 1.4.0 | 0 | Rust code-generation backend for cddlc (minicbor runtime) |
-| 2026-12-04 01:06:50 | [vlk-program](https://crates.io/crates/vlk-program) | 0.3.0 | 0 | Whole-program facts of the vlk decompiler |
-| 2026-12-04 01:10:20 | [revo-db](https://crates.io/crates/revo-db) | 0.1.0 | 0 | Database support for the Revo web framework. |
-| 2026-12-04 01:10:32 | [laravel-openai](https://crates.io/crates/laravel-openai) | 0.1.0 | 0 | OzSuite: OpenAI API client for Laravel Rust (responses, chat, embeddings, image… |
-| 2026-12-04 01:16:14 | [cddlc-backend-schema](https://crates.io/crates/cddlc-backend-schema) | 1.4.0 | 0 | Zod and JSON Schema output for cddlc (the JSON side of a schema) |
-| 2026-12-04 01:17:00 | [vlk-prototypes](https://crates.io/crates/vlk-prototypes) | 0.3.0 | 0 | Library and system call prototypes of the vlk decompiler |
-| 2026-12-04 01:22:04 | [moonproof-harness](https://crates.io/crates/moonproof-harness) | 0.2.0 | 0 | Programmatic local-dev harness for Midnight — spins up node + indexer + proof-s… |
-| 2026-12-04 01:22:04 | [moonproof-keystore](https://crates.io/crates/moonproof-keystore) | 0.2.0 | 0 | Keystore for moonproof — Secret<T>, Argon2id-derived AES-256-GCM envelopes with… |
-| 2026-12-04 01:22:05 | [moonproof-ledger](https://crates.io/crates/moonproof-ledger) | 0.2.0 | 0 | Ledger facade — selects the Midnight ledger generation moonproof builds against |
-| 2026-12-04 01:22:05 | [moonproof-macros](https://crates.io/crates/moonproof-macros) | 0.2.0 | 0 | Attribute macros shared by moonproof's libraries. |
-| 2026-12-04 01:22:06 | [moonproof-runtime-ir](https://crates.io/crates/moonproof-runtime-ir) | 0.2.0 | 0 | Rust consumer for compactc's contract.mpir — language-agnostic Compact contract… |
-| 2026-12-04 01:24:19 | [gymnasium_core](https://crates.io/crates/gymnasium_core) | 0.1.0 | 0 | Core environment, space, vector, dataset, and backend APIs for gymnasium_rs |
-| 2026-12-04 01:24:30 | [laravel-mollie](https://crates.io/crates/laravel-mollie) | 0.1.0 | 0 | OzSuite: Mollie API client for Laravel Rust (payments, refunds, customers, mand… |
-| 2026-12-04 01:24:40 | [gymnasium_envs](https://crates.io/crates/gymnasium_envs) | 0.1.0 | 0 | Native Rust environments for gymnasium_rs |
+| 2026-12-04 01:26:25 | [cddlc](https://crates.io/crates/cddlc) | 1.4.0 | 0 | CDDL (RFC 8610) compiler: typed CBOR and JSON codecs for Rust, C, C++, C#, Type… |
+| 2026-12-04 01:27:11 | [vlk-analysis](https://crates.io/crates/vlk-analysis) | 0.3.0 | 0 | Lifting, SSA and simplification passes of the vlk decompiler |
+| 2026-12-04 01:27:11 | [mdf3_parse](https://crates.io/crates/mdf3_parse) | 0.1.1 | 0 | Reader for MDF 3.x (ASAM MDF version 3) measurement data files |
+| 2026-12-04 01:27:35 | [laravel-laratrust](https://crates.io/crates/laravel-laratrust) | 0.1.0 | 0 | OzSuite: roles, permissions and teams for Laravel Rust, a counterpart of santig… |
+| 2026-12-04 01:31:57 | [uast-cfb](https://crates.io/crates/uast-cfb) | 0.1.4 | 0 | Compound File Binary and legacy Word readers for UAST |
+| 2026-12-04 01:37:21 | [vlk-render](https://crates.io/crates/vlk-render) | 0.3.0 | 0 | C rendering of the vlk decompiler |
+| 2026-12-04 01:38:19 | [craton-num](https://crates.io/crates/craton-num) | 0.1.0 | 0 | Numerical algebra and signal processing. |
+| 2026-12-04 01:38:26 | [craton-space](https://crates.io/crates/craton-space) | 0.1.0 | 0 | Computational geometry and spatial algorithms. |
+| 2026-12-04 01:38:33 | [craton-opt](https://crates.io/crates/craton-opt) | 0.1.0 | 0 | Optimization and multi-objective search. |
+| 2026-12-04 01:38:38 | [craton-prob](https://crates.io/crates/craton-prob) | 0.1.0 | 0 | Probability and online inference. |
+| 2026-12-04 01:38:45 | [craton-crypto](https://crates.io/crates/craton-crypto) | 0.1.0 | 0 | Public-input verification utilities and portable byte formats. |
+| 2026-12-04 01:39:24 | [speedyspec-wp-screen-contracts](https://crates.io/crates/speedyspec-wp-screen-contracts) | 0.1.0 | 0 | WordPress's admin screen contracts: the current screen port and its plain value. |
+| 2026-12-04 01:39:25 | [speedyspec-wp-scripts-contracts](https://crates.io/crates/speedyspec-wp-scripts-contracts) | 0.1.0 | 0 | WordPress's script and style dependency contracts: the queue, registered handle… |
+| 2026-12-04 01:39:27 | [speedyspec-wp-sites-contracts](https://crates.io/crates/speedyspec-wp-sites-contracts) | 0.1.0 | 0 | WordPress's multisite contracts for the admin shell: a user's sites, site URLs… |
+| 2026-12-04 01:40:45 | [laravel-rust-filemanager](https://crates.io/crates/laravel-rust-filemanager) | 0.1.0 | 0 | Backend file manager package for Laravel for Rust (laravel-rust) with ACL, even… |
+| 2026-12-04 01:41:26 | [gallery](https://crates.io/crates/gallery) | 0.1.1 | 0 | Archive Yandex Images to a folder with an offline gallery, or serve them as a w… |
+| 2026-12-04 01:41:38 | [laravel-bouncer](https://crates.io/crates/laravel-bouncer) | 0.1.0 | 0 | OzSuite: roles and abilities for Laravel Rust: fluent allow/forbid/assign API,… |
+| 2026-12-04 01:42:11 | [craton-verify](https://crates.io/crates/craton-verify) | 0.1.0 | 0 | Portable deterministic simulation and mathematical verification |
+| 2026-12-04 01:47:31 | [vlk-smt](https://crates.io/crates/vlk-smt) | 0.3.0 | 0 | Bit-vector translation and equivalence checks of the vlk decompiler |
+| 2026-12-04 01:48:06 | [rginstanton](https://crates.io/crates/rginstanton) | 0.1.0 | 0 | Fixed-energy instanton paths and harmonic quantum transition-state rates |
+| 2026-12-04 01:53:16 | [yrby-core](https://crates.io/crates/yrby-core) | 0.1.0 | 0 | yrby's Yjs sync and storage rules as plain functions: frame classification, sta… |
+| 2026-12-04 01:55:26 | [yrby-laravel](https://crates.io/crates/yrby-laravel) | 0.1.0 | 0 | Collaborative documents for Laravel Rust: Yjs sync over HTTP and Reverb, stored… |
+| 2026-12-04 01:57:28 | [ferrous_storage](https://crates.io/crates/ferrous_storage) | 0.1.0-rc.3 | 0 | Paged B+Tree and WAL storage engine for FerrousDB. |
+| 2026-12-04 01:57:36 | [ferrous_db](https://crates.io/crates/ferrous_db) | 0.1.0-rc.3 | 0 | An embedded SQL database written in Rust with a paged WAL/B+Tree storage engine. |
+| 2026-12-04 01:57:39 | [ferrous_ffi](https://crates.io/crates/ferrous_ffi) | 0.1.0-rc.3 | 0 | Stable C-ABI (FFI) bindings for FerrousDB |
+| 2026-12-04 01:57:40 | [ferrous_mcp](https://crates.io/crates/ferrous_mcp) | 0.1.0-rc.3 | 0 | Model Context Protocol (MCP) stdio server for FerrousDB. |
+| 2026-12-04 01:57:41 | [ferrous_pgwire](https://crates.io/crates/ferrous_pgwire) | 0.1.0-rc.3 | 0 | PostgreSQL wire protocol v3 server for FerrousDB. |
+| 2026-12-04 01:57:41 | [vlk-eval](https://crates.io/crates/vlk-eval) | 0.3.0 | 0 | Emulation, symbolic execution and unpacking of the vlk decompiler |
+| 2026-12-04 01:58:27 | [detoxify-sh](https://crates.io/crates/detoxify-sh) | 0.1.0 | 0 | Client for the Detoxify API: toxicity scores for any text, from one call. |
+| 2026-12-04 02:03:34 | [mln-rs-camera-scale](https://crates.io/crates/mln-rs-camera-scale) | 0.0.23 | 0 | Camera ground-resolution expression plugin for mln-rs (org.maplibre.camera-scal… |
+| 2026-12-04 02:03:37 | [mln-rs-color-expressions](https://crates.io/crates/mln-rs-color-expressions) | 0.0.23 | 0 | Color expression plugins for mln-rs: org.maplibre.mix-color and org.maplibre.co… |
+| 2026-12-04 02:03:49 | [mln-rs-opening-hours](https://crates.io/crates/mln-rs-opening-hours) | 0.0.23 | 0 | OpenStreetMap opening_hours style expression plugin for mln-rs (org.maplibre.is… |
+| 2026-12-04 02:03:51 | [mln-rs-regex](https://crates.io/crates/mln-rs-regex) | 0.0.23 | 0 | Regular expression style expression plugins for mln-rs: org.maplibre.regex-matc… |
+| 2026-12-04 02:07:29 | [shader-abi-diff](https://crates.io/crates/shader-abi-diff) | 0.1.0 | 0 | Diff entry-point SPIR-V resource layouts and specialization constants in CI |
+| 2026-12-04 02:07:53 | [vlk-sigs](https://crates.io/crates/vlk-sigs) | 0.3.0 | 0 | Library function signatures of the vlk decompiler |
+| 2026-12-04 02:07:59 | [ferrous_wasm](https://crates.io/crates/ferrous_wasm) | 0.1.0-rc.3 | 0 | WebAssembly (wasm32) runtime and browser OPFS/IndexedDB storage bridge for Ferr… |
+| 2026-12-04 02:08:09 | [link-rehearsal](https://crates.io/crates/link-rehearsal) | 0.1.0 | 0 | Seeded multi-peer datagram fault simulation on a virtual clock |
+| 2026-12-04 02:08:23 | [fracture-graph](https://crates.io/crates/fracture-graph) | 0.1.0 | 0 | Deterministic support graphs, bonded fracture, and rollback for games |
+| 2026-12-04 02:09:22 | [say-hello-goodbye](https://crates.io/crates/say-hello-goodbye) | 0.1.0 | 0 | This is crate is useless |
+| 2026-12-04 02:11:23 | [soulsteads-agent-forge](https://crates.io/crates/soulsteads-agent-forge) | 0.3.0 | 0 | Standalone native Rust DBOS execution with dashboard and authenticated MCP |
+| 2026-12-04 02:15:18 | [shorline](https://crates.io/crates/shorline) | 0.0.0 | 0 | Placeholder release; the tool is in development. |
+| 2026-12-04 02:16:48 | [agent-md](https://crates.io/crates/agent-md) | 0.5.3 | 0 | A linter and formatter for markdown files designed for AI agents |
+| 2026-12-04 02:17:44 | [ferrous_cli](https://crates.io/crates/ferrous_cli) | 0.1.0-rc.3 | 0 | Command-line shell (REPL) for FerrousDB. |
+| 2026-12-04 02:18:04 | [vlk](https://crates.io/crates/vlk) | 0.3.0 | 0 | A decompiler that turns machine code back into C that compiles |
+| 2026-12-04 02:20:50 | [featherweight-conformance](https://crates.io/crates/featherweight-conformance) | 0.6.0 | 0 | Isotope conformance checks for Block authors: split invariance of a turn-driven… |
+| 2026-12-04 02:21:19 | [fireweed](https://crates.io/crates/fireweed) | 0.38.0 | 0 | Opens a Fireweed executor (PostgreSQL or Turso, with its log in S3) from a conf… |
 
 ## Data source
 
