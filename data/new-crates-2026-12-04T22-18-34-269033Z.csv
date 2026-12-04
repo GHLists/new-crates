@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T21:21:16.743169Z,laravel-rust-mcp-macros,0.1.0,0,0,https://github.com/laravel/rust-framework,"The `#[tool]`, `#[resource]`, and `#[prompt]` attributes of laravel-rust-mcp, re-exported by it."
+2026-12-04T21:21:19.94162Z,icebridge-rs,0.0.1,0,0,https://github.com/frostwire/icebridge-rs,"IceBridge in Rust: an authenticated peer-to-peer service mesh over UDP (rUDP v2) with search, catalog and metadata protocols and rendezvous on the BitTorrent DHT; interoperates with FrostWire's Java…"
+2026-12-04T21:21:44.124255Z,laravel-rust-localization,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-localization,"Translations, locale detection and translated validation messages for Laravel for Rust applications."
+2026-12-04T21:21:51.918047Z,laravel-rust-permissions,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-permissions,Roles and permissions for Laravel for Rust applications.
+2026-12-04T21:25:36.065429Z,pqtrace-cli,0.1.0,0,0,https://github.com/notnotdurgesh/pqtrace,"pqtrace CLI: runtime TLS PQC downgrade detector, wire prober, Docker audit runner, repo auto-fixer, offline demo, and CycloneDX 1.6 CBOM / SARIF exporter."
+2026-12-04T21:27:32.47743Z,weavon,0.2.0,0,0,https://github.com/weavon/weavon,"Fast Rust document converter compatible with Pandoc 3.13 across Markdown, HTML, LaTeX, DOCX, EPUB, Typst, and embedded PDF"
+2026-12-04T21:27:45.476984Z,aecr-civil,0.1.0,0,0,https://github.com/ml-rust/aecr,"Civil engineering authoring (TIN, earthworks, alignments) and hydr stormwater bridge"
+2026-12-04T21:28:35.789797Z,aecr,0.1.0,0,0,https://github.com/ml-rust/aecr,Unified pure-Rust open-source AEC/BIM platform built on the ml-rust stack
+2026-12-04T21:29:21.30871Z,wgpu-sync,31.0.0,0,0,https://github.com/gfx-rs/wgpu,Synchronization primitives for wgpu. Not meant for general use.
+2026-12-04T21:29:26.092473Z,wgpu-core-remote-types,31.0.0,0,0,https://github.com/gfx-rs/wgpu,Types for remoting version of wgpu-core for browser implementing WebGPU
+2026-12-04T21:29:30.730284Z,wgpu-core-deps-linux-android-bsd,31.0.0,0,0,https://github.com/gfx-rs/wgpu,Feature unification helper crate for the Linux/Android/BSD platforms
+2026-12-04T21:29:31.127488Z,wgpu-core-deps-windows,31.0.0,0,0,https://github.com/gfx-rs/wgpu,Feature unification helper crate for the Windows/Linux/Android platforms
+2026-12-04T21:29:35.642108Z,wgpu-core-remote,31.0.0,0,0,https://github.com/gfx-rs/wgpu,Remoting version of wgpu-core for browser implementing WebGPU
+2026-12-04T21:29:59.885481Z,bald-output-populate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T21:31:26.506866Z,creuset,0.1.1,0,0,https://github.com/guillaumepellegrino/creuset,Creuset is an simple LLM agentic CLI to cast your Rust software
+2026-12-04T21:34:14.61027Z,openmates-voprf,0.5.0,0,0,https://github.com/glowingkitty/OpenMates,"OpenMates fork of voprf 0.5.0, Ristretto255 only (no elliptic-curve 0.13, see RUSTSEC-2026-0387); imported as `voprf`"
+2026-12-04T21:34:25.780155Z,rgi,0.1.0,0,0,https://github.com/dandavison/rgi,"Interactive file search via ripgrep, fzf, and delta"
+2026-12-04T21:34:56.218071Z,openmates-opaque-ke,4.0.0,0,0,https://github.com/glowingkitty/OpenMates,"OpenMates fork of opaque-ke 4.0.0, Ristretto255 only (no elliptic-curve 0.13, see RUSTSEC-2026-0387); imported as `opaque_ke`"
+2026-12-04T21:36:07.207871Z,niitrous-io,0.1.1,0,0,https://github.com/idinsmore1/niitrous,Reading and writing neuroimaging volumes
+2026-12-04T21:36:08.620325Z,niitrous-core,0.1.1,0,0,https://github.com/idinsmore1/niitrous,Fast DICOM to NIfTI conversion
+2026-12-04T21:36:09.825375Z,niitrous-cli,0.1.1,0,0,https://github.com/idinsmore1/niitrous,Command-line interface for niitrous
+2026-12-04T21:37:33.228534Z,weavon-c,0.2.0,0,0,https://github.com/weavon/weavon,"C ABI for Weavon: sandboxed in-memory conversion, diff, chunks and lint"
+2026-12-04T21:38:26.785375Z,openmates-sdk,0.1.0-alpha.1,0,0,https://github.com/glowingkitty/OpenMates,"Headless, end-to-end encrypted OpenMates Rust SDK"
+2026-12-04T21:39:58.357588Z,bald-output-section-bits,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T21:41:38.873202Z,gd32l2-pac,0.1.0,0,0,https://github.com/Szizoid/gd32l2-pac,"Peripheral access crate for the GD32L23x series (Cortex-M23), currently the GD32L233"
+2026-12-04T21:42:43.966179Z,openmates,0.1.0-alpha.1,0,0,https://github.com/glowingkitty/OpenMates,OpenMates CLI/TUI and Rust SDK (re-exported as openmates::sdk)
+2026-12-04T21:44:36.514848Z,vsr-core,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,"Foundational traits, error types, and primitive abstractions for the VSR workspace"
+2026-12-04T21:44:55.941875Z,vsr_schema_doc,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,Shared schema document model for VSR EON and TypeScript bindings
+2026-12-04T21:44:56.329678Z,frostwire-rlibtorrent-sys,0.1.0,0,0,https://github.com/frostwire/frostwire-rlibtorrent,"Raw FFI to libtorrent through a small C ABI shim, with libtorrent bundled (use frostwire-rlibtorrent instead)"
+2026-12-04T21:45:05.348297Z,vsr-runtime,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,"Framework-neutral runtime traits for VSR services: HTTP, auth, authz, storage, audit"
+2026-12-04T21:45:30.816101Z,vsr-codegen,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,"EON schema parser, semantic validator, SQL migration, OpenAPI, and Rust handler codegen for VSR"
+2026-12-04T21:45:46.546611Z,vsr-ops,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,"Framework-neutral operational helpers for VSR: TLS generation, environment templates, and platform utilities"
+2026-12-04T21:46:54.744439Z,frostwire-rlibtorrent,0.1.0,0,0,https://github.com/frostwire/frostwire-rlibtorrent,"jlibtorrent for Rust: the libtorrent BitTorrent engine API (sessions, torrents, alerts, DHT, I2P) as safe Rust"
+2026-12-04T21:47:28.124527Z,weavon-lua,0.2.0,0,0,https://github.com/weavon/weavon,Lua 5.4 for Weavon: the Pandoc document types in Lua and Lua filters
+2026-12-04T21:49:58.673518Z,bald-output-spare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T21:50:24.723504Z,laravel-rust-credit-card-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-credit-card,"Rust port of laravel-validation-rules/credit-card: credit card number, expiration date, and CVC validation rules. Community package, not affiliated with Laravel."
+2026-12-04T21:50:27.552923Z,laravel-rust-credit-card,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-credit-card,"Rust port of laravel-validation-rules/credit-card: credit card number, expiration date, and CVC validation rules. Community package, not affiliated with Laravel."
+2026-12-04T21:52:42.659348Z,rest_macro,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,Procedural macros for very_simple_rest
+2026-12-04T21:54:43.267719Z,lumen-pcapfast,0.2.0,0,0,https://github.com/juanmaneo/LumenDB,Zero-copy multithreaded pcap/pcapng parser with flow extraction
+2026-12-04T21:54:58.153343Z,konomanoasa-tree-sitter-diagnostic-dash,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-diagnostic-dash,Tree-sitter grammar for diagnostics of dash.
+2026-12-04T21:55:11.599882Z,tulib,0.1.0,0,0,https://github.com/OkayishDEV/TuLIB,"A zero-dependency Rust library for building beautiful, stylish, and functional terminal user interfaces (TUIs)."
+2026-12-04T21:55:17.190074Z,dfc-core-sys,2.1.0,0,0,https://github.com/cindersocket/dfc-core,Raw native bindings for dfc-core
+2026-12-04T21:55:18.235398Z,dfc-core,2.1.0,0,0,https://github.com/cindersocket/dfc-core,"Safe Rust bindings for dfc-core DESFire credentials, emulation, and readers"
+2026-12-04T21:56:09.539762Z,bt-classic-hid,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO HID Profile (HIDP) host and device for Bluetooth Classic
+2026-12-04T21:56:15.913223Z,bt-classic-pan,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO Personal Area Networking (PAN/BNEP) profile for Bluetooth Classic
+2026-12-04T21:56:32.828064Z,bt-classic-embassy,0.0.1,0,0,https://github.com/MatMaul/bt-classic-rs,Embassy async and blocking adapters for the bt-classic sans-IO Bluetooth Classic core
+2026-12-04T21:56:52.806624Z,lumen-tsvdb,0.2.0,0,0,https://github.com/juanmaneo/LumenDB,"Columnar time-series database on top of flashkv, inspired by InfluxDB v3: line protocol, columnar chunks, time partitioning, aggregation/downsampling"
+2026-12-04T21:57:27.656868Z,weavon-server,0.2.0,0,0,https://github.com/weavon/weavon,HTTP conversion service for Weavon
+2026-12-04T21:59:24.3305Z,svol,0.1.0,0,0,https://github.com/Xpt0xZv/svol,"Zero-dependency, single-pass streaming XML 1.0 (Fifth Edition) + Namespaces in XML 1.0 linter, formatter, and LSP server"
+2026-12-04T21:59:59.943773Z,bald-output-superseded,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T22:00:03.48597Z,cortexkit-release-index,0.1.0,0,0,https://github.com/cortexkit/subconscious,"CortexKit release index schema, signature verification, and Linux index storage."
+2026-12-04T22:00:38.868886Z,oxyaml_syntax,1.0.1,0,0,https://github.com/marwanvx/oxyaml,Internal crate of oxyaml; no stable API.
+2026-12-04T22:00:46.93854Z,oxyaml_settings,1.0.1,0,0,https://github.com/marwanvx/oxyaml,Internal crate of oxyaml; no stable API.
+2026-12-04T22:01:03.032094Z,oxyaml_schema,1.0.1,0,0,https://github.com/marwanvx/oxyaml,Internal crate of oxyaml; no stable API.
+2026-12-04T22:01:19.905749Z,oxyaml_resolver,1.0.1,0,0,https://github.com/marwanvx/oxyaml,Internal crate of oxyaml; no stable API.
+2026-12-04T22:01:29.883904Z,oxyaml_ide,1.0.1,0,0,https://github.com/marwanvx/oxyaml,Internal crate of oxyaml; no stable API.
+2026-12-04T22:02:05.427639Z,ticketprint,0.1.0,0,0,https://github.com/marck2040/ticketprint,"Print receipts (80/58 mm thermal tickets) on Windows by drawing directly with GDI, with dynamic page height so long tickets are never cut. Optional ESC/POS raw backend. No PDF, no third-party printin…"
+2026-12-04T22:02:07.846878Z,tauri-plugin-ticketprint,0.1.0,0,0,https://github.com/marck2040/ticketprint,Tauri 2 plugin to print receipts (80/58 mm thermal tickets) on Windows with GDI or ESC/POS through ticketprint. Long tickets are never cut.
+2026-12-04T22:02:16.521278Z,procwatch-cli,0.1.0,0,0,https://github.com/Chakibceran22/my_cli_tools,Watch a single macOS process in a Catppuccin Frappe terminal UI
+2026-12-04T22:04:10.227433Z,very_simple_rest,0.2.0,0,0,https://github.com/MatiasHiltunen/very_simple_rest,An opinionated macro wrapper for building REST APIs with Actix Web and SQLx
+2026-12-04T22:04:39.76087Z,vpf-runner,0.4.1,0,0,https://github.com/verifiableplanformat/runner,The reference runner of the Verifiable Plan Format (VPF): runs a plan step by step and proves each step.
+2026-12-04T22:07:19.947499Z,weavon-cli,0.2.0,0,0,https://github.com/weavon/weavon,"Fast single-binary Rust replacement for Pandoc 3.13 with embedded PDF, Lua 5.4, and 194 highlight languages"
+2026-12-04T22:09:58.681979Z,bald-output-windows-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T22:12:10.524113Z,oxyaml_server,1.0.1,0,0,https://github.com/marwanvx/oxyaml,Internal crate of oxyaml; no stable API.
+2026-12-04T22:15:43.56534Z,onerig-gateway,0.2.9,0,0,https://github.com/NecmiKural/onerig,Optional companion of onerig: a gateway on this computer that moves one lane's requests between API keys.
+2026-12-04T22:15:44.787225Z,rightkit-vault-sync,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Signed device roster and client sync for the RightPass vault: an append-only Ed25519 roster with short-code pairing, a ciphertext-only operation log with conflict heads, tombstones, signed checkpoint…"
+2026-12-04T22:17:15.7086Z,weavon-wasm,0.2.0,0,0,https://github.com/weavon/weavon,"WebAssembly module for Weavon: sandboxed in-memory conversion, diff, chunks and lint"
