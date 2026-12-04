@@ -1,0 +1,27 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T07:20:03.609276Z,numpre,0.2.0,0,0,https://github.com/AndrewsConsulting/numpre,"NumPy-style n-dimensional arrays in Rust: strided zero-copy views, pooled 64-byte-aligned memory, fused broadcast kernels."
+2026-12-04T07:20:47.162783Z,hive_metastore_kerberos,0.4.0,0,0,https://github.com/Xuanwo/hive_metastore_rs,Kerberos/GSSAPI authentication for the hive_metastore client
+2026-12-04T07:27:14.871075Z,lc-runtime,0.33.0,0,0,https://github.com/atliliw/langchainrust,"Production HTTP runtime for langchainrust agents: sessions, OpenAI-compatible chat, auth, metrics"
+2026-12-04T07:37:57.926799Z,pasejo-secret-service,2026.12.4,0,0,https://github.com/metio/pasejo,"The freedesktop Secret Service protocol layer of pasejo, over pluggable collections"
+2026-12-04T07:38:00.040858Z,pasejo-store,2026.12.4,0,0,https://github.com/metio/pasejo,The age-encrypted store file format shared by the pasejo CLI and apps
+2026-12-04T07:38:26.109513Z,automatix,0.1.0,0,0,https://github.com/zinedinp/automatix,"Input devices for games: controllers, keyboards, mice and touch, each owned by a player seat"
+2026-12-04T07:47:10.460711Z,mustache-guru,0.1.0,0,0,https://github.com/StarcevAlexander/mustache-guru,"Mustache-style logic-less templates for Rust - variables, dotted names, sections, inverted sections, unescaped triples, comments and HTML escaping, plus a JSON-like data model. Zero dependencies."
+2026-12-04T07:50:39.121629Z,gpu-lexer-ratatui,0.1.0,0,0,https://github.com/gloridifice/gpu-lexer-ratatui,Language-agnostic neural syntax highlighting for Ratatui using native WebGPU compute
+2026-12-04T07:53:00.2615Z,whatup,0.1.0,0,0,https://github.com/paddo/whatup,"WhatsApp from the command line, as yourself (unofficial client)"
+2026-12-04T07:56:03.085378Z,pretensor,0.1.0,0,0,https://github.com/AndrewsConsulting/numpre,"A small PyTorch-style deep-learning library in Rust for image models: tensors with autograd, Conv2d/Linear, SGD/Adam, image loaders. Uses Apple Accelerate on macOS via numpre."
+2026-12-04T07:57:53.886978Z,nanoid-guru,0.1.0,0,0,https://github.com/StarcevAlexander/nanoid-guru,"NanoID-style compact ID generation for Rust - URL-safe and custom alphabets, configurable sizes, a deterministic xorshift PRNG for reproducible IDs and a random-backed default. Zero dependencies."
+2026-12-04T07:58:10.447862Z,sonarllm,0.0.1,0,0,https://github.com/kn-xu/sonarllm,"Local LLM inference profiler: proxy, CLI and dashboard"
+2026-12-04T08:01:00.636078Z,geostore,0.1.0,0,0,,A small spatial store for moving geographic entities with collision detection
+2026-12-04T08:02:32.686016Z,espn_sdk,0.0.1,0,0,,"Unofficial ESPN SDK: typed reads of ESPN's web APIs for Rust, Python, and JavaScript. Not affiliated with ESPN."
+2026-12-04T08:07:18.403071Z,mc-api,0.1.0,0,0,https://github.com/morphismx/mc-api,"Unified async Rust client for the Minecraft ecosystem (Mojang, Modrinth, CurseForge, Yggdrasil, Blessing Skin, Loaders, Java Runtimes, and SLP)"
+2026-12-04T08:07:42.663997Z,laravel-tenancy-rs,0.1.0,0,0,https://github.com/jfatr/laravel-tenancy-rs,"Multi-tenancy for Laravel for Rust, inspired by stancl/tenancy"
+2026-12-04T08:07:46.327031Z,laravel-query-cache-rs,0.1.0,0,0,https://github.com/jfatr/laravel-query-cache-rs,"Query-level result caching for Laravel for Rust models and query builders, ported from rennokki/laravel-eloquent-query-cache"
+2026-12-04T08:07:55.236126Z,laravel-operations,0.1.0,0,0,https://github.com/jfatr/laravel-operations-rs,"One-time data operations tracked like migrations for Laravel for Rust, port of atrinium/laravel-operations"
+2026-12-04T08:07:59.570813Z,laravel-json-relations,0.1.0,0,0,https://github.com/jfatr/laravel-json-relations-rs,"Relations through JSON columns for laravel-rust models, ported from staudenmeir/eloquent-json-relations"
+2026-12-04T08:08:03.354395Z,laravel-json-api,0.1.0,0,0,https://github.com/jfatr/laravel-json-api-rs,"JSON:API servers for laravel-rust: schemas, compound documents, query parameters and resource routes"
+2026-12-04T08:16:36.344898Z,h264r-common,0.1.0,0,0,https://github.com/ml-rust/h264r,"Shared H.264/AVC syntax, tables, transforms, prediction, and deblocking core for h264r"
+2026-12-04T08:17:04.794185Z,h264r-decoder,0.1.0,0,0,https://github.com/ml-rust/h264r,"Pure-Rust progressive 4:2:0 8-bit H.264/AVC decoder (Constrained Baseline, Main, High)"
+2026-12-04T08:17:07.46299Z,h264r-encoder,0.1.0,0,0,https://github.com/ml-rust/h264r,Pure-Rust deterministic H.264/AVC encoder (High and Constrained Baseline)
+2026-12-04T08:17:34.669082Z,h264r,0.1.0,0,0,https://github.com/ml-rust/h264r,H.264/AVC decoder and encoder in safe Rust with no C dependencies and deterministic output
+2026-12-04T08:18:00.488743Z,laravel-fast-paginate,0.1.0,0,0,https://github.com/jfatr/laravel-fast-paginate-rs,"Deferred-join pagination for laravel-rust model queries, ported from aaronfrancis/fast-paginate"
+2026-12-04T08:18:08.460889Z,teksilo-widgets-testkit,0.31.0,0,0,https://github.com/FernTech-EU/teksilo.git,"Test support for the Teksilo widget crates: an assistive-technology listener, touch and double-click drivers, a focusable stand-in leaf. No stability promise."
