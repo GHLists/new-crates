@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T09:21:56.510919Z,uuid-guru,0.1.0,0,0,https://github.com/StarcevAlexander/uuid-guru,"UUID parsing, formatting and generation for Rust - canonical and braced/urn forms, hyphenated and simple formats, validation, nil and max UUIDs, timestamp-based v7 and random v4 with a xorshift PRNG.…"
+2026-12-04T09:22:34.921943Z,omskill,0.1.1,0,0,https://gitee.com/ip2a/omskill,omskill
+2026-12-04T09:24:36.457313Z,cargo-for-each,0.1.4,0,0,https://github.com/taladar/cargo-for-each,Perform commands for each Rust workspace or each Rust crate mentioned in a user specific configuration file
+2026-12-04T09:24:57.0929Z,laravel-rust-devtools,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-devtools,Developer tools for Laravel for Rust applications: an app inspector and request debugger in a floating toolbar.
+2026-12-04T09:27:38.158504Z,effekt-core,0.1.0,0,0,https://github.com/lbirkert/notwig,"Core traits and types for Effekt, a library for hosting audio plugins"
+2026-12-04T09:27:49.731325Z,effekt-ara-bridge-host,0.0.0,0,0,https://github.com/lbirkert/notwig,ARA 2.3 host-authoring runtime fork used by Effekt
+2026-12-04T09:27:59.646784Z,effekt-ara,0.1.1,0,0,https://github.com/lbirkert/notwig,ARA (Audio Random Access) hosting for Effekt
+2026-12-04T09:28:04.201717Z,effekt-clap,0.1.0,0,0,https://github.com/lbirkert/notwig,CLAP plugin hosting for Effekt
+2026-12-04T09:28:09.840088Z,effekt-vst3,0.1.0,0,0,https://github.com/lbirkert/notwig,VST3 plugin hosting for Effekt
+2026-12-04T09:29:44.495355Z,azuniverse-seed,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Bounded TOML seed loading, contained fixture payloads and idempotent apply reporting for the az* emulator family"
+2026-12-04T09:30:07.006224Z,azuniverse-store,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Guarded SQLite storage with versioned migrations, a writer thread and a WAL reader pool for the az* emulator family"
+2026-12-04T09:30:11.287271Z,azuniverse-testkit,0.1.0,0,0,https://github.com/monk-eee/azuniverse,Sanitized cassette recording and scoped conformance evidence
+2026-12-04T09:30:26.284228Z,azuniverse-tls,0.1.0,0,0,https://github.com/monk-eee/azuniverse,Local certificate authority and rustls server identity loading
+2026-12-04T09:31:36.493521Z,cheese-cronet-sys,0.1.1,0,0,https://github.com/mizu3ki/cheese-cronet,Rust FFI bindings and native linking for SagerNet's Cronet
+2026-12-04T09:31:38.330545Z,cheese-cronet,0.1.1,0,0,https://github.com/mizu3ki/cheese-cronet,Rust bindings for the Cronet engine and asynchronous streams
+2026-12-04T09:31:40.151601Z,cheese-naive,0.1.1,0,0,https://github.com/mizu3ki/cheese-cronet,NaiveProxy clients and servers for authenticated HTTP/2 and HTTP/3 CONNECT
+2026-12-04T09:32:59.138648Z,laravel-iyzico,0.1.0,0,0,https://github.com/mehmetcansahin/laravel-iyzico-rust,"iyzico payments for Laravel Rust: signed API client, 3D Secure, checkout form, stored cards, refunds, and verified callbacks and webhooks"
+2026-12-04T09:34:17.360223Z,egui-web-accesskit,0.37.5,0,0,https://github.com/Spodeian/egui-web-accesskit,Drop-in egui Plugin that mirrors AccessKit trees to the browser DOM on wasm32
+2026-12-04T09:34:42.393105Z,perch-mcp,2.0.1,0,0,https://github.com/RedFoxxo/perch,Token-lean MCP server for desktop control: five compact tools to see and use the apps on a Linux or Windows desktop
+2026-12-04T09:35:42.840002Z,apcore-surfaces,0.1.0,0,0,https://github.com/apstack/apcore-surfaces,"Toolkit, MCP, A2A, and CLI integrations for APCore"
+2026-12-04T09:36:23.224385Z,bald-aarch64-encoding,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:36:30.072128Z,bald-aarch64-errata-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:36:37.480616Z,bald-aarch64-pauth,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:36:44.864375Z,bald-address-domains,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:36:51.706121Z,bald-arena-counter,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:37:36.014078Z,ms-guru,0.1.0,0,0,https://github.com/StarcevAlexander/ms-guru,"ms-style duration parsing and formatting for Rust - strings like 2d, 1.5h, -3m to milliseconds and back, with long-form formatting (2 days), unit-aware round trips and negatives. Zero dependencies."
+2026-12-04T09:37:46.695861Z,effekt-vst2,0.1.0,0,0,https://github.com/lbirkert/notwig,VST 2.4 plugin hosting for Effekt
+2026-12-04T09:39:25.885373Z,gl-compute,0.1.0,0,0,https://github.com/SickleFire/gl-compute,A lightweight OpenGL compute shader library built on glow
+2026-12-04T09:39:58.760701Z,bald-args-common,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:47:12.720476Z,tc_asn1_x9,0.1.0,0,0,https://github.com/TomiCheng/tc_asn1,ANSI X9.62 elliptic-curve and X9.42 Diffie-Hellman structures on top of tc_asn1.
+2026-12-04T09:47:44.447286Z,effekt-lv2,0.1.0,0,0,https://github.com/lbirkert/notwig,LV2 plugin hosting for Effekt
+2026-12-04T09:49:34.959763Z,cargo-crush,0.1.0,0,0,https://github.com/Akanoa/cargo-crush,"Run a cargo command, then delete the build artifacts it made obsolete"
+2026-12-04T09:49:58.774541Z,bald-args-elf-formats,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T09:51:26.892833Z,syncat-core,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Domain contracts and validation for Syncat
+2026-12-04T09:51:40.112099Z,syncat-watcher,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Filesystem observation and reconciliation for Syncat
+2026-12-04T09:51:46.269914Z,syncat-transfer,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Secure remote deployment adapters for Syncat
+2026-12-04T09:51:57.895339Z,syncat-client,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Local IPC client for Syncat
+2026-12-04T09:52:05.664143Z,syncat-storage,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Persistence adapters for Syncat
+2026-12-04T09:57:45.778103Z,effekt-au,0.1.0,0,0,https://github.com/lbirkert/notwig,Audio Unit v2 plugin hosting for Effekt (Apple platforms)
+2026-12-04T09:59:59.562849Z,bald-args-spelling,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T10:01:37.459199Z,syncat-tui,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Ratatui terminal interface for Syncat
+2026-12-04T10:02:38.63787Z,enactor,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/enactor,Typed actors with prioritized lifecycle control for the Arty thread-per-core runtime.
+2026-12-04T10:02:43.67341Z,larakiln,0.2.0,0,0,https://github.com/andre-arc/LaraKiln,"Port Laravel PHP apps to a new Laravel runtime (Laravel Rust today) and check nothing was lost: audit, plan, codegen, route parity"
+2026-12-04T10:03:07.893037Z,baredeck,0.1.0,0,0,https://github.com/DivMode/baredeck,"Live T3 Code state on a Stream Deck MK.2, and Studio, its editor"
+2026-12-04T10:06:08.211794Z,apollo-service-pool,0.1.1,0,0,https://github.com/apollographql/apollo-platform-rs,Tower layer that lends each request an idle instance of a cloneable service instead of cloning it per call
+2026-12-04T10:07:44.531543Z,effekt-au3,0.1.0,0,0,https://github.com/lbirkert/notwig,Audio Unit v3 plugin hosting for Effekt (Apple platforms)
+2026-12-04T10:09:59.433311Z,bald-args-targets,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T10:11:28.367821Z,azuniverse-trace,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Credential redaction, request correlation, and bounded request recording"
+2026-12-04T10:11:28.953463Z,syncat-daemon,0.6.2,0,0,https://codeberg.org/ReneKrewinkel/syncat,Persistent Syncat daemon
+2026-12-04T10:11:34.145752Z,azuniverse-ui,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Embedded, loopback-only admin web UI for the Azuniverse admin API"
+2026-12-04T10:11:53.975263Z,azuniverse-runtime,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Shared CLI flags, loopback admin HTTP server, graceful shutdown and logging for the az* emulator family"
+2026-12-04T10:12:21.622274Z,azuniverse-identity,0.1.0,0,0,https://github.com/monk-eee/azuniverse,"Bearer challenges, JWT validation, a local token issuer and an experimental managed-identity endpoint for the az* emulator family"
+2026-12-04T10:15:46.332864Z,revisit,0.0.1,0,0,https://github.com/erikwa/revisit,"Read what your agents wrote, and see what changed since you last looked."
+2026-12-04T10:17:47.509074Z,effekt-editor,0.1.0,0,0,https://github.com/lbirkert/notwig,Native plugin editor windows for Effekt
+2026-12-04T10:18:56.295099Z,axum-jwt-authorizer,0.16.0,0,0,https://github.com/evilbluebeaver/axum-jwt-authorizer,jwt authorizer middleware for axum and tonic
+2026-12-04T10:18:56.994972Z,hundredxprompt,0.1.175,0,0,https://github.com/nipurn123/100xprompt,"Rust SDK for 100XPrompt: a typed async (and optionally blocking) client for the 100xprompt engine, plus a launcher for `100xprompt serve`."
+2026-12-04T10:19:59.004966Z,bald-arithmetic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
