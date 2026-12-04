@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T22:19:58.810309Z,bald-parallel-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T22:23:05.485284Z,oxyaml,1.0.1,0,0,https://github.com/marwanvx/oxyaml,"Fast YAML language server and checker in Rust. Drop-in replacement for yaml-language-server: same settings, no Node.js."
+2026-12-04T22:23:19.795026Z,shownet,0.1.0,0,0,https://github.com/Swiftb0y/lasershow-net-rs,"Interoperable implementation of the Laserworld ShowNet protocol: discovery, DMX and laser frame output"
+2026-12-04T22:25:16.542915Z,capsid-oci-spec,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"OCI image and distribution data models, with validation."
+2026-12-04T22:25:18.669398Z,capsid-protocol,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Versioned, size-bounded messages between the Capsid host and its guest agent."
+2026-12-04T22:25:21.230551Z,capsid-image,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"OCI image selection and validation, shared by the Capsid host and its image builder."
+2026-12-04T22:25:21.963647Z,capsid-model,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Types that Capsid's CLI, host, and manifests share: IDs, instance specs, lifecycle states, and API messages, with validation."
+2026-12-04T22:25:22.954756Z,capsid-p2p,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Peer networking between Capsid hosts over libp2p, with relays for hosts behind firewalls."
+2026-12-04T22:26:41.412214Z,oxblade-macros,0.1.0,0,0,https://github.com/bowerbird-si/oxblade,"Derive and attribute macros for oxblade. Community package, not affiliated with Laravel."
+2026-12-04T22:26:42.403675Z,shownet-capi,0.1.0,0,0,https://github.com/Swiftb0y/lasershow-net-rs,C ABI shim for the shownet crate (libShowNet clean-room reimplementation)
+2026-12-04T22:26:44.364551Z,oxblade,0.1.0,0,0,https://github.com/bowerbird-si/oxblade,"Blade templates for Laravel for Rust: Blade's markup and directives, Laravel's helpers, Rust's expressions. Community package, not affiliated with Laravel."
+2026-12-04T22:26:47.622302Z,oxblade-cli,0.1.0,0,0,https://github.com/bowerbird-si/oxblade,"The oxblade command: migrate PHP Blade templates to oxblade. Community package, not affiliated with Laravel."
+2026-12-04T22:26:48.213473Z,shownet-cxx,0.1.0,0,0,https://github.com/Swiftb0y/lasershow-net-rs,C++ bindings (via cxx) for the shownet crate
+2026-12-04T22:26:50.642727Z,oxblade-mail,0.1.0,0,0,https://github.com/bowerbird-si/oxblade,"Laravel's Markdown mail components for oxblade. Community package, not affiliated with Laravel."
+2026-12-04T22:26:53.431574Z,oxblade-laravel,0.1.0,0,0,https://github.com/bowerbird-si/oxblade,"The Laravel for Rust adapter for oxblade. Community package, not affiliated with Laravel."
+2026-12-04T22:29:46.693477Z,quant1x-console,0.1.2,0,0,https://github.com/quant1x/console,Quant1X 终端基础能力：颜色、宽度与终端抽象
+2026-12-04T22:30:00.442293Z,bald-pe-definition-dotted,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T22:33:13.200058Z,capsid-host,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Linux host primitives that the Capsid crates share: durable files, the state layout, processes, systemd units, and stream relays."
+2026-12-04T22:36:25.721148Z,dynamo-admission,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:37:11.314953Z,dynamo-discovery,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:37:29.203174Z,dynamo-env-names,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:37:42.859374Z,pudding-core,0.1.0-beta.9,0,0,https://github.com/bytewaveco/pudding,"Language-agnostic IR, Lean 4 prover backend, theorem cache, and counterexample search for Pudding"
+2026-12-04T22:37:43.453983Z,pudding-macros,0.1.0-beta.9,0,0,https://github.com/bytewaveco/pudding,"Procedural macros (#[law], #[derive(Domain)]) for Pudding"
+2026-12-04T22:37:44.312499Z,cargo-pudding,0.1.0-beta.9,0,0,https://github.com/bytewaveco/pudding,Cargo subcommand and Rust-to-Lean 4 law prover powered by pudding-core
+2026-12-04T22:37:44.81606Z,pudding,0.1.0-beta.9,0,0,https://github.com/bytewaveco/pudding,"Laws for Rust, written like #[test] functions and proved by Lean 4 for every input"
+2026-12-04T22:37:46.574119Z,dynamo-error,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:38:03.335895Z,dynamo-fpm,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:38:20.065321Z,dynamo-http-server,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:39:59.59098Z,bald-pe-incr-container,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T22:46:58.237191Z,avam,1.22.4,0,0,https://github.com/Shroudmoa/avam,avam
+2026-12-04T22:47:15.362096Z,dynamo-metrics,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:47:29.213996Z,capsid-identity,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Cluster identity for Capsid: a certificate authority, member and grant certificates, and TLS configurations."
+2026-12-04T22:49:05.878692Z,ancient-container,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Container reader/writer, manifest and hashes.tsv parsers, SHA-256 (D02)"
+2026-12-04T22:49:07.149019Z,ancient-kernels,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"SIMD tiers, dispatch, and the normative NVFP4 tile (D03)"
+2026-12-04T22:49:08.338617Z,ancient-runtime,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Pinned pool, slabs, expert cache, I/O pool, trace (D01, R10-R12)"
+2026-12-04T22:49:59.079055Z,bald-pe-incr-image,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T22:50:29.621799Z,ancient-image,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Std-only vision preprocessing: smart_resize, uint8 antialiased bicubic, normalize, patchify (SEMANTICS-qwen35 §12.1-§12.2)"
+2026-12-04T22:50:30.748423Z,ancient-tokenizer,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"o200k scanner, BPE, streaming detok, chat template - Python-free (R13)"
+2026-12-04T22:50:32.929739Z,laravel-rust-mcp-access,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-mcp-access,"MCP for Laravel for Rust applications, with personal tokens that act with their user's own rights."
+2026-12-04T22:52:23.478319Z,polycentric-common,0.0.1,0,0,https://github.com/futo-org/harbor,Common rust code for the Polycentric protocol
+2026-12-04T22:55:27.608081Z,capsid-raft,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"A replicated command log on openraft and SQLite, for Capsid controllers."
+2026-12-04T22:55:37.980383Z,claykit,0.1.0,0,0,https://github.com/OuterSpacee/claykit,"Headless solid and organic 3D modeling kernel with exact booleans, a small script language and a software renderer"
+2026-12-04T22:55:45.656129Z,tinyeda,0.1.0,0,0,https://github.com/OuterSpacee/tinyeda,"A tiny headless electronics design engine: circuit script to checked schematic, simulation, routed 2-layer board and Gerbers."
+2026-12-04T22:55:55.50166Z,tinyoffice,0.1.0,0,0,https://github.com/OuterSpacee/tinyoffice,"Tiny headless office-document engine for agents: docx, xlsx, pptx read/create/edit/render plus a spreadsheet formula engine"
+2026-12-04T22:56:01.995706Z,mathreel,0.1.0,0,0,https://github.com/OuterSpacee/mathreel,"Math animation engine: a short scene script to GIF, APNG, SVG/HTML or MP4, with TeX-style math layout built in."
+2026-12-04T22:56:24.874475Z,claykit-cli,0.1.0,0,0,https://github.com/OuterSpacee/claykit,Command-line interface and MCP server for claykit
+2026-12-04T22:57:15.397702Z,dynamo-model-card,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T22:58:46.136889Z,byo-agent-kit,0.1.0-alpha.2,0,0,https://github.com/2witstudios/byo-agent-kit,"Build a custom agent UI on Claude Code, Codex, and OpenCode with one Rust conversation API"
+2026-12-04T22:59:58.868096Z,bald-pe-incr-pseudo-scopes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T23:01:04.057934Z,polycentric-core,0.0.1,0,0,https://github.com/futo-org/harbor,Rust core for the Polycentric protocol
+2026-12-04T23:02:47.942134Z,lamco-dbus-tools,0.4.1,0,0,https://github.com/lamco-admin/lamco-dbus-tools,"A toolkit that records, measures, diagnoses and audits D-Bus: dbussee watches, dbusdo drives, dbustell analyzes, dbuskeep keeps the last minutes."
+2026-12-04T23:04:44.972954Z,iconlets,0.1.0,0,0,https://github.com/roblillack/iconlets,Tiny Wayland status programs shown as a minimized window's icon and title
+2026-12-04T23:05:57.655752Z,adrlog,0.1.0,0,0,https://github.com/Eirik2020/adrlog-rs,Create and maintain architecture decision records
+2026-12-04T23:06:17.669034Z,mathreel-cli,0.1.0,0,0,https://github.com/OuterSpacee/mathreel,Command-line interface and MCP server for mathreel.
+2026-12-04T23:06:23.926171Z,capsid-registry,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"A read-only OCI registry client for Capsid, anonymous or with credentials."
+2026-12-04T23:06:38.05902Z,femr-core,0.1.0,0,0,https://github.com/ml-rust/femr,"Canonical SI structural model: nodes, 6-DOF boundary conditions, materials, sections, loads, and combinations"
+2026-12-04T23:07:04.851822Z,femr-elements,0.1.0,0,0,https://github.com/ml-rust/femr,"3D Euler-Bernoulli/Timoshenko beam-column elements, MITC4 Mindlin-Reissner shells, and 8-node hexahedral solids"
+2026-12-04T23:07:08.696782Z,femr-design,0.1.0,0,0,https://github.com/ml-rust/femr,"Config-driven structural design packs (Eurocode, ACI, AISC, ISO), RC/steel member checks, and 3D rebar/BBS generation"
+2026-12-04T23:07:15.398862Z,dynamo-pool-relay,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T23:07:34.379948Z,femr-solver,0.1.0,0,0,https://github.com/ml-rust/femr,"Global FEA assembly, linear static, P-Delta geometric nonlinear, and generalized modal eigensolvers on numr"
+2026-12-04T23:07:42.4559Z,femr,0.1.0,0,0,https://github.com/ml-rust/femr,"Pure-Rust 3D structural finite element analysis kernel: beam, shell, and solid elements, linear/P-Delta/modal solvers on numr, and config-driven structural design"
+2026-12-04T23:08:35.849244Z,fg-chum,0.4.0,0,0,https://github.com/fg-labs/chum,In silico hybrid selection bait validator (installs the `chum` binary).
+2026-12-04T23:08:41.47344Z,laravel-tenants,0.1.1,0,0,https://github.com/mateffy/laravel-rust-tenants,"Database-per-tenant multi-tenancy for Laravel Rust: isolated databases for your tenants, one app"
+2026-12-04T23:08:44.530661Z,electr-core,0.1.0,0,0,https://github.com/ml-rust/electr,"Power network model: buses, lines/cables, transformers, generators, loads, shunts, per-unit system, and config-driven cable and ambient derating tables"
+2026-12-04T23:09:59.0968Z,bald-performance-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T23:14:55.43289Z,livewire-rs-core,0.1.0,0,0,https://github.com/peterquentin/livewire.rs,"The framework-independent core of livewire.rs: signed snapshots, the component lifecycle, embedded livewire.js, and the wire protocol."
+2026-12-04T23:14:56.474107Z,livewire-rs-macros,0.1.0,0,0,https://github.com/peterquentin/livewire.rs,"Procedural macros for livewire.rs: #[livewire::component], html!, #[derive(Component)], #[actions], and #[derive(Form)]."
+2026-12-04T23:14:58.645839Z,livewire-rs,0.1.0,0,0,https://github.com/peterquentin/livewire.rs,"Laravel Livewire for Rust: single-file interactive components with zero JS build step, signed snapshots, SSE streaming, and Laravel Rust integration."
+2026-12-04T23:14:59.560371Z,livewire-rs-axum,0.1.0,0,0,https://github.com/peterquentin/livewire.rs,"Bare Axum 0.8 router adapter for livewire.rs with zero-build SSR, signed uploads, SSE streaming, and WebSockets."
+2026-12-04T23:17:13.239133Z,quilt-attribution,0.1.0,0,0,https://github.com/facebookincubator/optimism,Low-cost information-flow recording with pluggable sinks
+2026-12-04T23:17:15.822464Z,dynamo-telemetry,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-04T23:17:22.68748Z,capsid-relay,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,Thread-based TCP relays and a connection pool that carry forwarded streams over Capsid guest channels.
+2026-12-04T23:17:45.483916Z,quilt-attribution-secrets,0.1.0,0,0,https://github.com/facebookincubator/optimism,Zeroizing secret byte storage for quilt-attribution
+2026-12-04T23:18:18.016003Z,quilt-attribution-crypto,0.1.0,0,0,https://github.com/facebookincubator/optimism,Cryptographic purpose vocabularies for quilt-attribution
