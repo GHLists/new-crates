@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T16:21:23.06385Z,okinawa-rc-state-provider,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Typed Okinawa provider bindings backed by observable RcState
+2026-12-04T16:21:37.617101Z,bebox-sdk,0.1.0,0,0,https://github.com/j4crev/bebox,Zero-boilerplate Rust SDK for writing in-process bebox WebAssembly handlers.
+2026-12-04T16:22:41.739033Z,rodedb,0.1.1,0,0,https://github.com/j4crev/rodedb,"Relational on-disk embedded database with CoW paged B+-trees, SIEVE cache, and deterministic I/O"
+2026-12-04T16:23:00.550037Z,aluxweb-ws-bytes,0.1.0,0,0,https://github.com/alux-network/alux-rust,"WebSocket frames as RFC 6455 lays them out in bytes, close codes by number, and the handshake's SHA-1 and base64"
+2026-12-04T16:23:52.355141Z,duxell,0.1.0,0,0,,"Duxell: a Rust superset with classes, interfaces and an LSP."
+2026-12-04T16:26:13.829205Z,nmbrs-adapter-host,0.7.2,0,0,https://github.com/nosqlbench/nmbrs,"Host adapter for nmbrs: measures the host on demand from an op, starting with the disk space a directory takes"
+2026-12-04T16:27:04.977198Z,psign-core,0.10.0,0,0,https://github.com/Devolutions/psign,"Portable Authenticode digest recomputation, CMS/OPC/package parsing, and trust verification without Win32"
+2026-12-04T16:27:07.21026Z,psign-signing,0.10.0,0,0,https://github.com/Devolutions/psign,"Portable Authenticode and package signing, PKCS#12/cert-store loading, timestamping, and Azure remote signing APIs"
+2026-12-04T16:27:11.906907Z,weavon-latex-reader,0.2.0,0,0,https://github.com/weavon/weavon,The LaTeX reader of Weavon
+2026-12-04T16:27:26.280436Z,blok-mediatype,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (media types). Not a stable API.
+2026-12-04T16:29:33.072798Z,ruststream-rdkafka-schema-macros,0.8.0-rc.2,0,0,https://github.com/powersemmi/ruststream-rdkafka,The Schema derive of ruststream-rdkafka: checks a message type against the schema migrations of its subjects when the crate compiles. Use it through ruststream-rdkafka's `schema-check` feature.
+2026-12-04T16:29:58.548874Z,bald-gcc-lto-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T16:31:12.079215Z,okinawa-rc-state-tls-relay,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Subscription interfaces for Okinawa state event relays
+2026-12-04T16:31:21.387585Z,strongroom,0.9.0,0,0,https://github.com/seuros/strongroom,"Strongroom client SDK: the delegated-grant rules, a typed service-API client, a framework-neutral OAuth 2.1 adapter, offline audience-token verification and rama helpers"
+2026-12-04T16:34:17.292584Z,ruststream-rdkafka-schema-cli,0.8.0-rc.2,0,0,https://github.com/powersemmi/ruststream-rdkafka,"cargo kafka-schema: schema migrations for a Confluent Schema Registry, kept in the repository of the service that owns them."
+2026-12-04T16:36:08.442681Z,lairport,0.0.0,0,0,,Reserved for Lairport.
+2026-12-04T16:37:10.355954Z,weavon-native,0.2.0,0,0,https://github.com/weavon/weavon,The native reader and writer of Weavon: the Haskell show form of the document tree
+2026-12-04T16:38:21.798521Z,blok-outbound,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (outbound HTTP). Not a stable API.
+2026-12-04T16:39:58.9031Z,bald-gcc-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T16:41:07.99924Z,opendal-executor-compio,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:41:13.02452Z,opendal-executor-tokio,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:41:17.717017Z,opendal-http-transport-cyper,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:41:22.479708Z,opendal-layer-aimd,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:41:24.682934Z,okinawa-recomposer,0.1.0,0,0,https://github.com/rclongloaf/okinawa,State-independent recomposition and lifecycle dispatch for Okinawa
+2026-12-04T16:41:27.057143Z,opendal-layer-cache,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:46:55.38168Z,charon,0.1.1,0,0,https://github.com/shergin/charon,"Drops your slow values on another thread, so that your fast code does not wait for them"
+2026-12-04T16:47:05.060854Z,tec-cli,0.1.0,0,0,https://github.com/nav-solutions/tec-cli,Ionosphere TEC reconstruction app
+2026-12-04T16:47:10.767914Z,weavon-pod,0.2.0,0,0,https://github.com/weavon/weavon,Perl Plain Old Documentation (POD) support for Weavon
+2026-12-04T16:47:11.298589Z,opendal-layer-checksum,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:49:03.665477Z,blok-collab-docendpoint,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (document endpoint client). Not a stable API.
+2026-12-04T16:49:58.390871Z,bald-global-name,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T16:50:03.984021Z,reclaim-cli,0.1.0,0,0,https://github.com/gabrielkoerich/reclaim,"Find and free disk space on a developer machine, with real sizes for copy-on-write clones"
+2026-12-04T16:51:13.358396Z,okinawa-slots-dsl,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Memoization and slot-aware control flow for Okinawa DSL dialects
+2026-12-04T16:57:10.681511Z,opendal-layer-hedge,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T16:57:10.985626Z,weavon-roff,0.2.0,0,0,https://github.com/weavon/weavon,roff formats for Weavon
+2026-12-04T16:58:19.139821Z,taudem-fast,0.1.2,0,0,https://github.com/gpt-cmdr/TauDEM-fast,"Fast single-process Rust port of TauDEM by David Tarboton, Utah State University"
+2026-12-04T16:58:43.575241Z,echeck,0.1.0,0,0,https://github.com/KarpelesLab/echeck,"Verify Intel SGX DCAP quotes embedded in X.509 certificates (RA-TLS), with a CLI tool"
+2026-12-04T16:59:39.159242Z,blok-collab,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (collaboration types). Not a stable API.
+2026-12-04T16:59:44.359895Z,weighing-scale-engine,0.1.0,0,0,https://github.com/luis3132/tauri-plugin-weighing-scale,"Reads weighing scales from protocol drivers written as JSON data: framing, parsing, checksums, commands and a simulated scale"
+2026-12-04T16:59:58.857716Z,bald-id,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T17:00:02.628304Z,tauri-plugin-weighing-scale,0.1.0,0,0,https://github.com/luis3132/tauri-plugin-weighing-scale,"Tauri plugin to read weighing scales (serial, USB, Bluetooth) from protocol drivers written as data"
+2026-12-04T17:01:08.179838Z,fsprims-core,0.1.0,0,0,https://github.com/3leaps/fsprims,"Shared vocabulary for fsprims: policy profiles, error kinds and capability reports"
+2026-12-04T17:01:15.267364Z,okinawa-tracked-slots-tls,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Thread-local lifecycle integration for Okinawa slot groups
+2026-12-04T17:07:10.754913Z,weavon-tabular,0.2.0,0,0,https://github.com/weavon/weavon,CSV and TSV support for Weavon
+2026-12-04T17:07:11.033226Z,opendal-layer-sanity-check,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T17:09:58.912746Z,bald-indexed-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T17:10:17.240721Z,blok-collab-workingset,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-mcp (collaboration working set). Not a stable API.
+2026-12-04T17:10:18.1939Z,pipedash-plugin-argo-workflows,0.15.0,0,0,https://github.com/hcavarsan/pipedash,"Monitor Argo Workflows templates, cron workflows and their runs across Kubernetes clusters, using a kubeconfig file or pasted kubeconfig content"
+2026-12-04T17:10:56.606818Z,graphlink-os,0.1.7,0,0,https://github.com/chedim/graphlink,"graphlink-os: a read-only, reactive window of a host's OS (host, CPU, memory, mounts, network, processes) onto a GraphLink seat, joined over shared memory"
+2026-12-04T17:10:57.072989Z,graphlink-react,0.1.7,0,0,https://github.com/chedim/graphlink,"graphlink-react: any OpenAI-compatible chat completions server as a model node that owns the React loop between a seat and a model backend, joined over shared memory"
+2026-12-04T17:11:13.364182Z,okinawa-rc-state-tls-default,0.1.0,0,0,https://github.com/rclongloaf/okinawa,Default observation and event relay channel for Okinawa
+2026-12-04T17:15:06.796678Z,lairport-cli,0.0.0,0,0,,Reserved for Lairport.
+2026-12-04T17:15:08.935156Z,lairport-config,0.0.0,0,0,,Reserved for Lairport.
+2026-12-04T17:15:10.898086Z,lairport-biometric-login,0.0.0,0,0,,Reserved for Lairport.
+2026-12-04T17:15:12.67244Z,lairport-offline,0.0.0,0,0,,Reserved for Lairport.
+2026-12-04T17:15:14.572888Z,lairport-secure-storage,0.0.0,0,0,,Reserved for Lairport.
+2026-12-04T17:17:09.641312Z,weavon-tagsoup,0.2.0,0,0,https://github.com/weavon/weavon,HTML tokenization and rendering for Weavon
+2026-12-04T17:17:10.782156Z,opendal-service-baidu-netdisk,0.0.0,0,0,https://github.com/apache/opendal,Namespace reservation for a crate planned by Apache OpenDAL.
+2026-12-04T17:17:59.89454Z,portals-sys,0.1.0,0,0,https://github.com/ceil-portals/portals-rust,"The portals core in C, built into the crate with fixed limits, and the plain functions over it, for the portals crate"
+2026-12-04T17:18:02.348299Z,portals,0.1.0,0,0,https://github.com/ceil-portals/portals-rust,"Portals in Rust: expose actions under a name, enter a name and call them, over any medium that carries frames"
+2026-12-04T17:19:59.372712Z,bald-input-cache-check,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T17:20:21.134663Z,open_table_truco,1.2.2,0,0,https://github.com/joduranvillan/games_tables_sdk,"Motor determinista de Truco Argentino (baraja española de 40 cartas, 2/4/6 jugadores, Envido, Flor opcional y Truco) para OpenTable SDK."
+2026-12-04T17:20:23.548063Z,open_table_dominoes,1.2.2,0,0,https://github.com/joduranvillan/games_tables_sdk,"Motor determinista de Dominó Doble 6 (28 fichas, 2 a 4 jugadores, pozo configurable y resolución de tranca) para OpenTable SDK."
+2026-12-04T17:20:26.138232Z,open_table_escoba,1.2.2,0,0,https://github.com/joduranvillan/games_tables_sdk,"Motor determinista de Escoba de 15 (baraja española de 40 cartas, captura a 15, Escobas y 7 de Oros) para OpenTable SDK."
+2026-12-04T17:20:28.496715Z,open_table_hearts,1.2.2,0,0,https://github.com/joduranvillan/games_tables_sdk,"Motor determinista de Corazones (Hearts: baraja inglesa de 52 cartas, rotación de pase, ruptura de Corazones y Shoot the Moon) para OpenTable SDK."
+2026-12-04T17:20:30.751943Z,open_table_escalera,1.2.2,0,0,https://github.com/joduranvillan/games_tables_sdk,"Motor determinista de Escalera / Rummy Clásico (baraja inglesa con 2 comodines, tríos, escaleras As bajo/alto y apoyos) para OpenTable SDK."
+2026-12-04T17:20:40.396122Z,f-office-schema,0.4.0,0,0,https://github.com/osolmaz/f-office,Checks Office Open XML parts against the XML schemas of ECMA-376.
+2026-12-04T17:20:42.50913Z,lairport-sqlite,0.0.0,0,0,,Reserved for Lairport.
