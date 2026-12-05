@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T16:19:45.813356Z,d3-live,0.1.0,0,0,https://github.com/google/aetherux,"Cross-platform D3 v7 engine on Boa producing deterministic D3Scene, SVG, CL2D and AE2D outputs."
+2026-12-05T16:20:02.127401Z,bald-elf-arch-dynamic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T16:22:37.867276Z,oomtop-state,0.2.1,0,0,https://github.com/iprajax/oomtop,"oomtop state: SQLite lineage journal, profile and impression store"
+2026-12-05T16:25:57.33085Z,cortexa-aws-cloudhsm-v2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDHSM-V2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T16:26:13.42Z,nodh,0.1.0,0,0,https://github.com/uttam-gelot/nodh,"Backups as plain files, with every copy checked: the nodh command-line tool"
+2026-12-05T16:26:31.886755Z,d3-live-cli,0.1.0,0,0,https://github.com/google/aetherux,"The d3-live command line and MCP server: validate, lint, render, simulate, repair and share D3 v7 charts."
+2026-12-05T16:26:52.179286Z,torchietto-model,1.0.0,0,0,https://github.com/wanted80/torchietto,"Portable content, Markdown, JSON and route types for Torchietto"
+2026-12-05T16:26:53.934697Z,torchietto-theme,1.0.0,0,0,https://github.com/wanted80/torchietto,Template validation and HTML rendering for Torchietto sites
+2026-12-05T16:26:55.921633Z,torchietto-native,1.0.0,0,0,https://github.com/wanted80/torchietto,"Native authoring, validation, publication and preview for Torchietto"
+2026-12-05T16:26:57.731272Z,torchietto,1.0.0,0,0,https://github.com/wanted80/torchietto,A native static site publisher for Markdown and editable themes
+2026-12-05T16:28:43.602446Z,labelint,0.1.1,0,0,https://github.com/lehuuchinh/labelint-rust,"A fast linter for computer-vision datasets: finds broken labels, train/val leakage and format problems in YOLO, COCO and Pascal VOC datasets."
+2026-12-05T16:29:11.514237Z,field-label,0.6.0,0,0,https://github.com/rickprice/field-label-tools,"Shared field-label format: the label payload, SMPTE LTC timecode generation with shoot metadata in the user bits, and the matching decoder"
+2026-12-05T16:29:30.57604Z,rupirate-tenancy,0.2.0,0,0,https://github.com/SaadMajeed565/rupirate,"Multi-tenancy for Laravel Rust, in the spirit of stancl/tenancy: tenant identification, per-tenant database connections, and cache/storage/queue scoping."
+2026-12-05T16:29:58.866748Z,bald-elf-code-fill,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T16:31:53.032496Z,sshkey-probe,0.1.1,0,0,https://github.com/ThomasHabets/sshkey-audit,Tooling to audit SSH key distribution
+2026-12-05T16:32:51.856164Z,cimoxide-import,0.8.0,0,0,https://github.com/m-mirz/cimoxide,"Importers from other power-grid formats (MATPOWER, UCTE-DEF) into CGMES 3.0: EQ, SSH, TP and SV"
+2026-12-05T16:32:55.657204Z,lokey-midi,0.1.0,0,0,https://github.com/nn1ks/lokey,MIDI component for the lokey framework
+2026-12-05T16:33:13.754874Z,oomtop-mcp,0.2.1,0,0,https://github.com/iprajax/oomtop,"oomtop MCP server over stdio (JSON-RPC 2.0, read-only unless --allow-actions)"
+2026-12-05T16:33:46.647397Z,lokey-nrf,0.1.0,0,0,https://github.com/nn1ks/lokey,nRF microcontroller support for the lokey framework
+2026-12-05T16:34:55.13799Z,k500-tui,0.1.0,0,0,https://github.com/IvelOt/k500-tui,"Ratatui TUI and CLI for Machenike K500-B61 RGB, layouts, profiles, and keymaps on Linux"
+2026-12-05T16:35:46.364455Z,cortexa-aws-cloudsearch,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDSEARCH service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T16:36:01.844005Z,grpc-fuzz,0.0.1-alpha.1,0,0,,A fuzzer for grpc servers.
+2026-12-05T16:36:29.499273Z,mermaid-live-compiler,0.1.0,0,0,https://github.com/google/aetherux,"Zero-dependency, pure-std Mermaid compiler: parses Mermaid and lays it out into SVG primitives, hit targets and structured diagnostics."
+2026-12-05T16:37:24.678876Z,sshkey-audit,0.1.1,0,0,https://github.com/ThomasHabets/sshkey-audit,Tooling to audit SSH key distribution
+2026-12-05T16:37:44.523668Z,rwfw-macros,0.1.0-alpha.8,0,0,https://github.com/brunosps/rwfw,Procedural macros of RWFW: file-based routing (`rwfw_routes!`) and reactive components.
+2026-12-05T16:37:45.331867Z,rwfw-shared,0.1.0-alpha.8,0,0,https://github.com/brunosps/rwfw,"Types shared by the RWFW crates and modules: the signed-in user, its id and the auth service trait."
+2026-12-05T16:37:50.963603Z,rwfw-core,0.1.0-alpha.8,0,0,https://github.com/brunosps/rwfw,"Core of RWFW, a Rust web framework on axum with server-rendered MiniJinja views, Hotwire and no npm."
+2026-12-05T16:37:53.844371Z,mod-auth,0.1.0-alpha.8,0,0,https://github.com/brunosps/rwfw,"Auth module of RWFW: email and password sign-in, registration and OIDC single sign-on."
+2026-12-05T16:37:54.984775Z,rwfw-cli,0.1.0-alpha.8,0,0,https://github.com/brunosps/rwfw,"The `rwfw` command: create RWFW apps and modules, generate code, run migrations and the dev server."
+2026-12-05T16:39:55.337782Z,evan,0.1.0,0,0,https://github.com/aonyx-ai/evan.git,An embeddable event log for Rust applications
+2026-12-05T16:39:58.655469Z,evan-postgres,0.1.0,0,0,https://github.com/aonyx-ai/evan.git,A PostgreSQL store for the Evan event log
+2026-12-05T16:39:59.992694Z,bald-elf-i386,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T16:40:51.462005Z,oomtop-tui,0.2.0,0,0,https://github.com/iprajax/oomtop,oomtop terminal UI (ratatui + crossterm)
+2026-12-05T16:44:48.25487Z,vhdkit,0.1.0,0,0,https://github.com/b1tninja-labs/vhdkit,"Read-only, sans-I/O reader for VHDX virtual disk images, built from [MS-VHDX]."
+2026-12-05T16:45:06.355807Z,hazard3-ssd1306-sprites,0.1.0,0,0,https://github.com/jorgeandrecastro/hazard3-ssd1306-sprites,Allocation-free RGB565 sprite conversion and drawing helpers for hazard3-ssd1306
+2026-12-05T16:45:15.670094Z,rwfw-tauri,0.1.0-alpha.8,0,0,https://github.com/brunosps/rwfw,"Boot the rwfw axum app in-process on 127.0.0.1:0 with graceful shutdown, for a Tauri desktop window."
+2026-12-05T16:45:46.692988Z,ntfskit,0.1.0,0,0,https://github.com/b1tninja-labs/ntfskit,"Read-only, sans-I/O NTFS volume reader: files and directories out of a volume, built for reading registry hives from Windows images"
+2026-12-05T16:45:47.711011Z,cortexa-aws-cloudsearch-domain,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDSEARCH-DOMAIN service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T16:45:59.859907Z,hashtree-buckets,0.1.0,0,0,https://git.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/hashtree,"Named logical storage allocations, retention claims, quota reservations, read audiences, and fixed-term storage leases for Hashtree"
+2026-12-05T16:46:27.243511Z,mermaid-live,0.1.0,0,0,https://github.com/google/aetherux,"Render Mermaid diagrams natively: a 2D scene (SVG, CL2D, AE2D) with a hit index and structured diagnostics."
+2026-12-05T16:46:29.765372Z,diskkit,0.1.0,0,0,https://github.com/b1tninja-labs/diskkit,"Sans-I/O disk layer: the byte-source trait, partition maps (MBR, GPT, APM) and partition slices, shared by the image and file-system readers"
+2026-12-05T16:47:15.81661Z,wimkit,0.1.0,0,0,https://github.com/b1tninja-labs/wimkit,"Read-only, sans-I/O reader for Windows Imaging (WIM) files"
+2026-12-05T16:47:24.073369Z,fatkit,0.1.0,0,0,https://github.com/b1tninja-labs/fatkit,"Read-only, sans-I/O FAT12/FAT16/FAT32 volume reader: list directories, resolve long names and read files from a volume you supply as bytes."
+2026-12-05T16:47:51.344629Z,laravel-rust-gravatar-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-gravatar,"Rust port of creativeorange/gravatar: framework-free Gravatar image URLs (email validation, hashing, options, groups). Community package, not affiliated with Laravel."
+2026-12-05T16:47:54.277438Z,laravel-rust-gravatar,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-gravatar,"Rust port of creativeorange/gravatar: Gravatar image URLs, configuration groups, existence checks and a MiniJinja template function for Laravel for Rust. Community package, not affiliated with Larave…"
+2026-12-05T16:49:59.848008Z,bald-elf-image-headers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T16:50:15.859896Z,glide-ui,1.0.0,0,0,https://github.com/mozyk96/glide,"Native Rust UI with declarative .gld files, reactive state, and GPU scene effects"
+2026-12-05T16:50:31.336203Z,efikit,0.1.0,0,0,https://github.com/b1tninja-labs/efikit,"Read-only, sans-I/O reader for UEFI data: variable stores, signature lists (Secure Boot db and dbx), boot options and the EFI system partition's well-known paths"
+2026-12-05T16:51:35.575838Z,glide-cli,1.0.0,0,0,https://github.com/mozyk96/glide,Project and development commands for the Glide Rust UI framework
+2026-12-05T16:51:39.827861Z,oomtop-cli,0.2.0,0,0,https://github.com/iprajax/oomtop,oomtop: see the OOM coming. Terminal resource monitor for local AI work.
+2026-12-05T16:52:30.520946Z,lokey-rp,0.1.0,0,0,https://github.com/nn1ks/lokey,Raspberry Pi RP2040 and RP235x microcontroller support for the lokey framework
+2026-12-05T16:55:54.589415Z,cortexa-aws-cloudtrail,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDTRAIL service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T16:56:30.78507Z,mermaid-live-cli,0.1.0,0,0,https://github.com/google/aetherux,"The mermaid-live command line and MCP server: validate, render (SVG, PNG, ASCII), repair and share Mermaid diagrams."
+2026-12-05T16:58:13.450741Z,coldforge-island,0.0.2,0,0,https://github.com/konstantinos193/coldforge,"Islands runtime for Coldforge: signals, server rendering of islands, and hydration in the browser."
+2026-12-05T16:59:56.017213Z,petersen,0.1.1,0,0,https://github.com/sreyassabbani/petersen,Mouse-first terminal graph editor that exports Typst/Fletcher drawings
+2026-12-05T17:00:02.211624Z,bald-elf-incr-errata-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T17:00:20.373968Z,pekit,0.1.0,0,0,https://github.com/b1tninja-labs/pekit,"Read-only, sans-I/O PE/COFF reader: headers, sections, the certificate table and the Authenticode image digest, for .efi applications and Windows binaries"
+2026-12-05T17:01:44.007928Z,arc-gpui-fast-platform,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: gpui_platform: GPUI with gpui-fast rendering and layout optimizations
+2026-12-05T17:05:24.040981Z,edel-sdk,0.0.2,0,0,https://github.com/Edel-Finance/edel-sdks,Official Rust SDK for Edel Markets (REST + Realtime WebSockets).
+2026-12-05T17:05:45.678996Z,cortexa-aws-cloudtrail-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDTRAIL-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T17:06:29.217642Z,chart-live-cli,0.1.0,0,0,https://github.com/google/aetherux,chart-live: one command line and MCP server for Mermaid-Live and D3-Live.
+2026-12-05T17:06:31.502419Z,lpc54616-pac,0.1.0,0,0,https://github.com/BogdanOlar/lpc54616-pac,Peripheral access API for the NXP LPC54616 microcontroller
+2026-12-05T17:07:30.849937Z,page,0.4.0,0,0,https://github.com/spaceavenue/page,A rusty terminal pager.
+2026-12-05T17:10:02.485943Z,bald-elf-incr-route,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T17:10:30.360421Z,berkit,0.1.0,0,0,https://github.com/b1tninja-labs/berkit,"ASN.1 BER and DER reading and writing, built clause by clause from ITU-T X.690 and X.680"
+2026-12-05T17:13:53.02544Z,estema,0.1.0,0,0,,Deterministic feature graph regeneration planning for parametric CAD
+2026-12-05T17:14:57.462997Z,shellous-gfx,0.1.0,0,0,https://github.com/shellous/shellous,EGL and OpenGL ES rendering and graphics resource management for Wayland surfaces.
+2026-12-05T17:14:58.250339Z,shellous-text,0.1.0,0,0,https://github.com/shellous/shellous,"Font loading, text shaping, layout, glyph rasterization, and glyph atlas management."
+2026-12-05T17:14:58.91424Z,shellous-wayland,0.1.0,0,0,https://github.com/shellous/shellous,"Wayland client integration for desktop shells, including surfaces, outputs, seats, and input handling."
+2026-12-05T17:15:01.663158Z,shellous-ui,0.1.0,0,0,https://github.com/shellous/shellous,"A retained-mode reactive UI toolkit with declarative views, layout, animations, and event handling."
+2026-12-05T17:15:04.171761Z,shellous,0.1.0,0,0,https://github.com/shellous/shellous,"A decent Wayland shell library, or something like that."
+2026-12-05T17:15:55.156546Z,cortexa-aws-cloudwatch-events,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDWATCH-EVENTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T17:16:03.203954Z,cilly-net-runtime-profile,0.1.1,0,0,https://github.com/sharifhsn/cilly,Managed runtime profiles used in cilly's versioned assembly artifacts
+2026-12-05T17:16:04.182527Z,trkit,0.5.0,0,0,https://github.com/akiciemir/trkit,"Turkish text tools: casing, normalization, noun suffixes, numbers, search keys, tokenizing, stemming, deasciifying"
+2026-12-05T17:16:28.319316Z,d3-live-ffi,0.1.0,0,0,https://github.com/google/aetherux,C ABI and JNI exports for standalone D3-Live hosts (include/d3_live.h).
+2026-12-05T17:16:31.677839Z,cilly-net,0.1.1,0,0,https://github.com/sharifhsn/cilly,"Build, verify, optimize and emit managed .NET assemblies from Rust"

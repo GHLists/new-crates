@@ -8,77 +8,90 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 16:19 UTC
+## Latest list — 2026-12-05 17:19 UTC
 
-New crates published between 2026-12-05 15:20 UTC and 2026-12-05 16:19 UTC.
+New crates published between 2026-12-05 16:19 UTC and 2026-12-05 17:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T16-19-38-299746Z.csv)
+[Full CSV](data/new-crates-2026-12-05T17-19-19-884113Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 15:25:24 | [shellous-ipc](https://crates.io/crates/shellous-ipc) | 0.1.0 | 0 | Unix socket IPC and a command-line client for invoking named actions in running… |
-| 2026-12-05 15:25:24 | [shellous-reactive](https://crates.io/crates/shellous-reactive) | 0.1.0 | 0 | A fine-grained reactive runtime with signals, memos, effects, and automatic dep… |
-| 2026-12-05 15:25:25 | [shellous-service](https://crates.io/crates/shellous-service) | 0.1.0 | 0 | A common interface for integrating system services into a calloop event loop. |
-| 2026-12-05 15:25:25 | [shellous-types](https://crates.io/crates/shellous-types) | 0.1.0 | 0 | Shared common types for Shellous. |
-| 2026-12-05 15:25:28 | [shellous-battery](https://crates.io/crates/shellous-battery) | 0.1.0 | 0 | Reactive battery and charging state monitoring on Linux using sysfs and kernel… |
-| 2026-12-05 15:25:52 | [cortexa-aws-cloud9](https://crates.io/crates/cortexa-aws-cloud9) | 0.1.0 | 0 | AWS CLOUD9 service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 15:26:54 | [boltz-zod-derive](https://crates.io/crates/boltz-zod-derive) | 0.1.0 | 0 | Derive macro (#[derive(ZodSchema)]) for boltz-zod |
-| 2026-12-05 15:27:08 | [boltz-zod](https://crates.io/crates/boltz-zod) | 0.1.1 | 0 | Zod-inspired schema validation for serde_json values: string, number, boolean,… |
-| 2026-12-05 15:30:01 | [bald-args-macho](https://crates.io/crates/bald-args-macho) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 15:33:34 | [lokey-keyboard-macros](https://crates.io/crates/lokey-keyboard-macros) | 0.1.0 | 0 | Keyboard component for the lokey framework (macro crate) |
-| 2026-12-05 15:34:56 | [shellous-compositor](https://crates.io/crates/shellous-compositor) | 0.1.0 | 0 | Reactive compositor state and workspace control through extensible compositor b… |
-| 2026-12-05 15:35:46 | [cortexa-aws-cloudcontrol](https://crates.io/crates/cortexa-aws-cloudcontrol) | 0.1.0 | 0 | AWS CLOUDCONTROL service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 15:36:34 | [bytebury-cli](https://crates.io/crates/bytebury-cli) | 0.2.0 | 0 | The official CLI for Bytebury (`bytebury` / `bb`) — powered by the `bibby` Rust… |
-| 2026-12-05 15:37:36 | [difftrio](https://crates.io/crates/difftrio) | 0.1.0 | 0 | Three-way merge for JSON documents with conflict reporting |
-| 2026-12-05 15:39:59 | [bald-ctf-dedup](https://crates.io/crates/bald-ctf-dedup) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 15:41:36 | [lokey-keyboard-odyn](https://crates.io/crates/lokey-keyboard-odyn) | 0.1.0 | 0 | Keyboard odyn component for the lokey framework |
-| 2026-12-05 15:41:37 | [lokey-led-array-odyn](https://crates.io/crates/lokey-led-array-odyn) | 0.1.0 | 0 | LED array odyn component for the lokey framework |
-| 2026-12-05 15:41:39 | [libcronet-sys](https://crates.io/crates/libcronet-sys) | 0.1.0 | 0 | Low-level FFI bindings to Chromium Cronet (libcronet), with optional prebuilt-b… |
-| 2026-12-05 15:41:40 | [libcronet](https://crates.io/crates/libcronet) | 0.1.0 | 0 | Rust bindings for Chromium Cronet (naiveproxy) - port of github.com/SagerNet/cr… |
-| 2026-12-05 15:41:45 | [lokey-layer](https://crates.io/crates/lokey-layer) | 0.1.0 | 0 | Layer management for the lokey framework |
-| 2026-12-05 15:41:48 | [lokey-odyn](https://crates.io/crates/lokey-odyn) | 0.1.0 | 0 | Dynamic configuration protocol support for the lokey framework |
-| 2026-12-05 15:42:18 | [shellous-image](https://crates.io/crates/shellous-image) | 0.1.0 | 0 | Image handles, decoding, downscaling, and pixel transfer to the renderer. |
-| 2026-12-05 15:45:54 | [cortexa-aws-clouddirectory](https://crates.io/crates/cortexa-aws-clouddirectory) | 0.1.0 | 0 | AWS CLOUDDIRECTORY service client and resource abstractions for cortexa-rust-aw… |
-| 2026-12-05 15:46:27 | [zwire-core](https://crates.io/crates/zwire-core) | 0.1.0 | 0 | Zero-global scoped push-pull reactive arena with Copy handles, forward-only unw… |
-| 2026-12-05 15:46:31 | [zwire-collections](https://crates.io/crates/zwire-collections) | 0.1.0 | 0 | Zero-dependency, no_std-compatible exact incremental 2-level Chunked B-Tree wit… |
-| 2026-12-05 15:46:40 | [zwire-tx](https://crates.io/crates/zwire-tx) | 0.1.0 | 0 | Rebaseable optimistic mutation layers, RAII auto-revert guards, atomic zero-fli… |
-| 2026-12-05 15:47:45 | [zwire-protocol](https://crates.io/crates/zwire-protocol) | 0.1.0 | 0 | Open wire protocols, zero-dependency JSON hydration, ExternalSource, SyncBridge… |
-| 2026-12-05 15:47:52 | [zwire](https://crates.io/crates/zwire) | 0.1.0 | 0 | Zero-dependency, no_std-compatible transactional reactive state engine: scoped… |
-| 2026-12-05 15:48:29 | [dismips](https://crates.io/crates/dismips) | 0.1.0 | 0 | MIPS instruction decoder generated from LLVM's MIPS description: MIPS I to V, M… |
-| 2026-12-05 15:49:58 | [bald-ctf-validate](https://crates.io/crates/bald-ctf-validate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 15:50:53 | [nodh-core](https://crates.io/crates/nodh-core) | 0.1.0 | 0 | Domain types and traits for the nodh backup tool, with no I/O |
-| 2026-12-05 15:50:55 | [nodh-fs-s3](https://crates.io/crates/nodh-fs-s3) | 0.1.0 | 0 | S3 and S3-compatible destination for the nodh backup tool |
-| 2026-12-05 15:50:55 | [nodh-os](https://crates.io/crates/nodh-os) | 0.1.0 | 0 | Operating-system adapters for the nodh backup tool |
-| 2026-12-05 15:50:55 | [nodh-fs-local](https://crates.io/crates/nodh-fs-local) | 0.1.0 | 0 | Local file system source and destination for the nodh backup tool |
-| 2026-12-05 15:50:56 | [nodh-index](https://crates.io/crates/nodh-index) | 0.1.0 | 0 | SQLite catalog for the nodh backup tool |
-| 2026-12-05 15:53:32 | [lokey-led-array](https://crates.io/crates/lokey-led-array) | 0.1.0 | 0 | LED array component for the lokey framework |
-| 2026-12-05 15:54:43 | [hazard3-ld2410](https://crates.io/crates/hazard3-ld2410) | 0.2.0 | 0 | Async Hazard 3 and Embassy HAL driver for the LD2410C human presence radar |
-| 2026-12-05 15:55:54 | [cortexa-aws-cloudfront](https://crates.io/crates/cortexa-aws-cloudfront) | 0.1.0 | 0 | AWS CLOUDFRONT service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 15:59:28 | [laravel-mcp-server](https://crates.io/crates/laravel-mcp-server) | 0.2.0 | 0 | Model Context Protocol servers for Laravel for Rust: tools, resources, and prom… |
-| 2026-12-05 15:59:59 | [bald-ctf-wire](https://crates.io/crates/bald-ctf-wire) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 16:00:22 | [oomtop-core](https://crates.io/crates/oomtop-core) | 0.2.1 | 0 | oomtop core: pure data model, units, attribution, headroom, forecast, throttle,… |
-| 2026-12-05 16:00:33 | [oomtop-adapters](https://crates.io/crates/oomtop-adapters) | 0.2.1 | 0 | oomtop adapters: local model-server and sandbox APIs (localhost only, 200 ms ti… |
-| 2026-12-05 16:00:38 | [oomtop-collect](https://crates.io/crates/oomtop-collect) | 0.2.1 | 0 | oomtop collectors: OS Sources (I/O) and pure decoders, sampler, fixture replay |
-| 2026-12-05 16:00:51 | [oomtop-config](https://crates.io/crates/oomtop-config) | 0.2.1 | 0 | oomtop configuration: layered config, themes, keymaps, JSON Schema, comment-pre… |
-| 2026-12-05 16:01:01 | [oomtop-detect](https://crates.io/crates/oomtop-detect) | 0.2.1 | 0 | oomtop detection rules: built-in and user TOML rule sets for attribution |
-| 2026-12-05 16:01:07 | [lokey-keyboard](https://crates.io/crates/lokey-keyboard) | 0.1.0 | 0 | Keyboard component for the lokey framework |
-| 2026-12-05 16:01:50 | [fm-score](https://crates.io/crates/fm-score) | 0.1.0 | 0 | The score model: what a score says (its parts, bars, notes and marks, as .fmn w… |
-| 2026-12-05 16:01:59 | [arc-gpui-ios](https://crates.io/crates/arc-gpui-ios) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_ios` crate (gpui-pre snapshot of zed@f12695… |
-| 2026-12-05 16:02:07 | [fm-transcribe](https://crates.io/crates/fm-transcribe) | 0.1.0 | 0 | The .fmn compiler: a score written as text (docs/transcribing.md) checked bar b… |
-| 2026-12-05 16:02:32 | [fm-vector](https://crates.io/crates/fm-vector) | 0.1.0 | 0 | A notation program's PDF read from its vectors: every notehead, stem, beam and… |
-| 2026-12-05 16:05:47 | [cortexa-aws-cloudfront-keyvaluestore](https://crates.io/crates/cortexa-aws-cloudfront-keyvaluestore) | 0.1.0 | 0 | AWS CLOUDFRONT-KEYVALUESTORE service client and resource abstractions for corte… |
-| 2026-12-05 16:07:06 | [tauri-plugin-m3ui](https://crates.io/crates/tauri-plugin-m3ui) | 0.1.0 | 0 | Rust side of @m3ui-vue/tauri: the desktop's window button layout for MTitleBar,… |
-| 2026-12-05 16:09:58 | [bald-dso-gnu-hash](https://crates.io/crates/bald-dso-gnu-hash) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 16:11:36 | [oomtop-serve](https://crates.io/crates/oomtop-serve) | 0.2.1 | 0 | oomtop HTTP JSON + Prometheus /metrics server (127.0.0.1 by default) |
-| 2026-12-05 16:11:48 | [laravel-rust-cookieconsent](https://crates.io/crates/laravel-rust-cookieconsent) | 0.2.0 | 0 | GDPR cookie consent banner, consent log and consent middleware for Laravel for… |
-| 2026-12-05 16:13:33 | [lokey-mouse](https://crates.io/crates/lokey-mouse) | 0.1.0 | 0 | Mouse component for the lokey framework |
-| 2026-12-05 16:15:02 | [nodh-engine](https://crates.io/crates/nodh-engine) | 0.1.0 | 0 | Backup, verify, restore and delete-source logic for the nodh backup tool |
-| 2026-12-05 16:15:04 | [nodh-mcp](https://crates.io/crates/nodh-mcp) | 0.1.0 | 0 | Model Context Protocol server for the nodh backup tool |
-| 2026-12-05 16:15:53 | [cortexa-aws-cloudhsm](https://crates.io/crates/cortexa-aws-cloudhsm) | 0.1.0 | 0 | AWS CLOUDHSM service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 16:19:00 | [chart-live-scene](https://crates.io/crates/chart-live-scene) | 0.1.0 | 0 | A renderer-independent 2D chart scene with a hit index, and its SVG, CL2D and A… |
-| 2026-12-05 16:19:05 | [chart-live-accel](https://crates.io/crates/chart-live-accel) | 0.1.0 | 0 | Zero-dependency 2D geometry and layout kernels (point-in-path, Delaunay, marchi… |
-| 2026-12-05 16:19:12 | [chart-live-ai](https://crates.io/crates/chart-live-ai) | 0.1.0 | 0 | Bring-your-own-model AI for chart-live: selection-aware chart editing, talk-to-… |
-| 2026-12-05 16:19:16 | [chart-live-share](https://crates.io/crates/chart-live-share) | 0.1.0 | 0 | Playground links and QR codes for the chart-live command lines. |
+| 2026-12-05 16:19:45 | [d3-live](https://crates.io/crates/d3-live) | 0.1.0 | 0 | Cross-platform D3 v7 engine on Boa producing deterministic D3Scene, SVG, CL2D a… |
+| 2026-12-05 16:20:02 | [bald-elf-arch-dynamic](https://crates.io/crates/bald-elf-arch-dynamic) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 16:22:37 | [oomtop-state](https://crates.io/crates/oomtop-state) | 0.2.1 | 0 | oomtop state: SQLite lineage journal, profile and impression store |
+| 2026-12-05 16:25:57 | [cortexa-aws-cloudhsm-v2](https://crates.io/crates/cortexa-aws-cloudhsm-v2) | 0.1.0 | 0 | AWS CLOUDHSM-V2 service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 16:26:13 | [nodh](https://crates.io/crates/nodh) | 0.1.0 | 0 | Backups as plain files, with every copy checked: the nodh command-line tool |
+| 2026-12-05 16:26:31 | [d3-live-cli](https://crates.io/crates/d3-live-cli) | 0.1.0 | 0 | The d3-live command line and MCP server: validate, lint, render, simulate, repa… |
+| 2026-12-05 16:26:52 | [torchietto-model](https://crates.io/crates/torchietto-model) | 1.0.0 | 0 | Portable content, Markdown, JSON and route types for Torchietto |
+| 2026-12-05 16:26:53 | [torchietto-theme](https://crates.io/crates/torchietto-theme) | 1.0.0 | 0 | Template validation and HTML rendering for Torchietto sites |
+| 2026-12-05 16:26:55 | [torchietto-native](https://crates.io/crates/torchietto-native) | 1.0.0 | 0 | Native authoring, validation, publication and preview for Torchietto |
+| 2026-12-05 16:26:57 | [torchietto](https://crates.io/crates/torchietto) | 1.0.0 | 0 | A native static site publisher for Markdown and editable themes |
+| 2026-12-05 16:28:43 | [labelint](https://crates.io/crates/labelint) | 0.1.1 | 0 | A fast linter for computer-vision datasets: finds broken labels, train/val leak… |
+| 2026-12-05 16:29:11 | [field-label](https://crates.io/crates/field-label) | 0.6.0 | 0 | Shared field-label format: the label payload, SMPTE LTC timecode generation wit… |
+| 2026-12-05 16:29:30 | [rupirate-tenancy](https://crates.io/crates/rupirate-tenancy) | 0.2.0 | 0 | Multi-tenancy for Laravel Rust, in the spirit of stancl/tenancy: tenant identif… |
+| 2026-12-05 16:29:58 | [bald-elf-code-fill](https://crates.io/crates/bald-elf-code-fill) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 16:31:53 | [sshkey-probe](https://crates.io/crates/sshkey-probe) | 0.1.1 | 0 | Tooling to audit SSH key distribution |
+| 2026-12-05 16:32:51 | [cimoxide-import](https://crates.io/crates/cimoxide-import) | 0.8.0 | 0 | Importers from other power-grid formats (MATPOWER, UCTE-DEF) into CGMES 3.0: EQ… |
+| 2026-12-05 16:32:55 | [lokey-midi](https://crates.io/crates/lokey-midi) | 0.1.0 | 0 | MIDI component for the lokey framework |
+| 2026-12-05 16:33:13 | [oomtop-mcp](https://crates.io/crates/oomtop-mcp) | 0.2.1 | 0 | oomtop MCP server over stdio (JSON-RPC 2.0, read-only unless --allow-actions) |
+| 2026-12-05 16:33:46 | [lokey-nrf](https://crates.io/crates/lokey-nrf) | 0.1.0 | 0 | nRF microcontroller support for the lokey framework |
+| 2026-12-05 16:34:55 | [k500-tui](https://crates.io/crates/k500-tui) | 0.1.0 | 0 | Ratatui TUI and CLI for Machenike K500-B61 RGB, layouts, profiles, and keymaps… |
+| 2026-12-05 16:35:46 | [cortexa-aws-cloudsearch](https://crates.io/crates/cortexa-aws-cloudsearch) | 0.1.0 | 0 | AWS CLOUDSEARCH service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 16:36:01 | [grpc-fuzz](https://crates.io/crates/grpc-fuzz) | 0.0.1-alpha.1 | 0 | A fuzzer for grpc servers. |
+| 2026-12-05 16:36:29 | [mermaid-live-compiler](https://crates.io/crates/mermaid-live-compiler) | 0.1.0 | 0 | Zero-dependency, pure-std Mermaid compiler: parses Mermaid and lays it out into… |
+| 2026-12-05 16:37:24 | [sshkey-audit](https://crates.io/crates/sshkey-audit) | 0.1.1 | 0 | Tooling to audit SSH key distribution |
+| 2026-12-05 16:37:44 | [rwfw-macros](https://crates.io/crates/rwfw-macros) | 0.1.0-alpha.8 | 0 | Procedural macros of RWFW: file-based routing (`rwfw_routes!`) and reactive com… |
+| 2026-12-05 16:37:45 | [rwfw-shared](https://crates.io/crates/rwfw-shared) | 0.1.0-alpha.8 | 0 | Types shared by the RWFW crates and modules: the signed-in user, its id and the… |
+| 2026-12-05 16:37:50 | [rwfw-core](https://crates.io/crates/rwfw-core) | 0.1.0-alpha.8 | 0 | Core of RWFW, a Rust web framework on axum with server-rendered MiniJinja views… |
+| 2026-12-05 16:37:53 | [mod-auth](https://crates.io/crates/mod-auth) | 0.1.0-alpha.8 | 0 | Auth module of RWFW: email and password sign-in, registration and OIDC single s… |
+| 2026-12-05 16:37:54 | [rwfw-cli](https://crates.io/crates/rwfw-cli) | 0.1.0-alpha.8 | 0 | The `rwfw` command: create RWFW apps and modules, generate code, run migrations… |
+| 2026-12-05 16:39:55 | [evan](https://crates.io/crates/evan) | 0.1.0 | 0 | An embeddable event log for Rust applications |
+| 2026-12-05 16:39:58 | [evan-postgres](https://crates.io/crates/evan-postgres) | 0.1.0 | 0 | A PostgreSQL store for the Evan event log |
+| 2026-12-05 16:39:59 | [bald-elf-i386](https://crates.io/crates/bald-elf-i386) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 16:40:51 | [oomtop-tui](https://crates.io/crates/oomtop-tui) | 0.2.0 | 0 | oomtop terminal UI (ratatui + crossterm) |
+| 2026-12-05 16:44:48 | [vhdkit](https://crates.io/crates/vhdkit) | 0.1.0 | 0 | Read-only, sans-I/O reader for VHDX virtual disk images, built from [MS-VHDX]. |
+| 2026-12-05 16:45:06 | [hazard3-ssd1306-sprites](https://crates.io/crates/hazard3-ssd1306-sprites) | 0.1.0 | 0 | Allocation-free RGB565 sprite conversion and drawing helpers for hazard3-ssd1306 |
+| 2026-12-05 16:45:15 | [rwfw-tauri](https://crates.io/crates/rwfw-tauri) | 0.1.0-alpha.8 | 0 | Boot the rwfw axum app in-process on 127.0.0.1:0 with graceful shutdown, for a… |
+| 2026-12-05 16:45:46 | [ntfskit](https://crates.io/crates/ntfskit) | 0.1.0 | 0 | Read-only, sans-I/O NTFS volume reader: files and directories out of a volume,… |
+| 2026-12-05 16:45:47 | [cortexa-aws-cloudsearch-domain](https://crates.io/crates/cortexa-aws-cloudsearch-domain) | 0.1.0 | 0 | AWS CLOUDSEARCH-DOMAIN service client and resource abstractions for cortexa-rus… |
+| 2026-12-05 16:45:59 | [hashtree-buckets](https://crates.io/crates/hashtree-buckets) | 0.1.0 | 0 | Named logical storage allocations, retention claims, quota reservations, read a… |
+| 2026-12-05 16:46:27 | [mermaid-live](https://crates.io/crates/mermaid-live) | 0.1.0 | 0 | Render Mermaid diagrams natively: a 2D scene (SVG, CL2D, AE2D) with a hit index… |
+| 2026-12-05 16:46:29 | [diskkit](https://crates.io/crates/diskkit) | 0.1.0 | 0 | Sans-I/O disk layer: the byte-source trait, partition maps (MBR, GPT, APM) and… |
+| 2026-12-05 16:47:15 | [wimkit](https://crates.io/crates/wimkit) | 0.1.0 | 0 | Read-only, sans-I/O reader for Windows Imaging (WIM) files |
+| 2026-12-05 16:47:24 | [fatkit](https://crates.io/crates/fatkit) | 0.1.0 | 0 | Read-only, sans-I/O FAT12/FAT16/FAT32 volume reader: list directories, resolve… |
+| 2026-12-05 16:47:51 | [laravel-rust-gravatar-core](https://crates.io/crates/laravel-rust-gravatar-core) | 0.1.0 | 0 | Rust port of creativeorange/gravatar: framework-free Gravatar image URLs (email… |
+| 2026-12-05 16:47:54 | [laravel-rust-gravatar](https://crates.io/crates/laravel-rust-gravatar) | 0.1.0 | 0 | Rust port of creativeorange/gravatar: Gravatar image URLs, configuration groups… |
+| 2026-12-05 16:49:59 | [bald-elf-image-headers](https://crates.io/crates/bald-elf-image-headers) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 16:50:15 | [glide-ui](https://crates.io/crates/glide-ui) | 1.0.0 | 0 | Native Rust UI with declarative .gld files, reactive state, and GPU scene effec… |
+| 2026-12-05 16:50:31 | [efikit](https://crates.io/crates/efikit) | 0.1.0 | 0 | Read-only, sans-I/O reader for UEFI data: variable stores, signature lists (Sec… |
+| 2026-12-05 16:51:35 | [glide-cli](https://crates.io/crates/glide-cli) | 1.0.0 | 0 | Project and development commands for the Glide Rust UI framework |
+| 2026-12-05 16:51:39 | [oomtop-cli](https://crates.io/crates/oomtop-cli) | 0.2.0 | 0 | oomtop: see the OOM coming. Terminal resource monitor for local AI work. |
+| 2026-12-05 16:52:30 | [lokey-rp](https://crates.io/crates/lokey-rp) | 0.1.0 | 0 | Raspberry Pi RP2040 and RP235x microcontroller support for the lokey framework |
+| 2026-12-05 16:55:54 | [cortexa-aws-cloudtrail](https://crates.io/crates/cortexa-aws-cloudtrail) | 0.1.0 | 0 | AWS CLOUDTRAIL service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 16:56:30 | [mermaid-live-cli](https://crates.io/crates/mermaid-live-cli) | 0.1.0 | 0 | The mermaid-live command line and MCP server: validate, render (SVG, PNG, ASCII… |
+| 2026-12-05 16:58:13 | [coldforge-island](https://crates.io/crates/coldforge-island) | 0.0.2 | 0 | Islands runtime for Coldforge: signals, server rendering of islands, and hydrat… |
+| 2026-12-05 16:59:56 | [petersen](https://crates.io/crates/petersen) | 0.1.1 | 0 | Mouse-first terminal graph editor that exports Typst/Fletcher drawings |
+| 2026-12-05 17:00:02 | [bald-elf-incr-errata-state](https://crates.io/crates/bald-elf-incr-errata-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 17:00:20 | [pekit](https://crates.io/crates/pekit) | 0.1.0 | 0 | Read-only, sans-I/O PE/COFF reader: headers, sections, the certificate table an… |
+| 2026-12-05 17:01:44 | [arc-gpui-fast-platform](https://crates.io/crates/arc-gpui-fast-platform) | 0.4.0 | 0 | Arc-rs maintained fork: gpui_platform: GPUI with gpui-fast rendering and layout… |
+| 2026-12-05 17:05:24 | [edel-sdk](https://crates.io/crates/edel-sdk) | 0.0.2 | 0 | Official Rust SDK for Edel Markets (REST + Realtime WebSockets). |
+| 2026-12-05 17:05:45 | [cortexa-aws-cloudtrail-data](https://crates.io/crates/cortexa-aws-cloudtrail-data) | 0.1.0 | 0 | AWS CLOUDTRAIL-DATA service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-05 17:06:29 | [chart-live-cli](https://crates.io/crates/chart-live-cli) | 0.1.0 | 0 | chart-live: one command line and MCP server for Mermaid-Live and D3-Live. |
+| 2026-12-05 17:06:31 | [lpc54616-pac](https://crates.io/crates/lpc54616-pac) | 0.1.0 | 0 | Peripheral access API for the NXP LPC54616 microcontroller |
+| 2026-12-05 17:07:30 | [page](https://crates.io/crates/page) | 0.4.0 | 0 | A rusty terminal pager. |
+| 2026-12-05 17:10:02 | [bald-elf-incr-route](https://crates.io/crates/bald-elf-incr-route) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 17:10:30 | [berkit](https://crates.io/crates/berkit) | 0.1.0 | 0 | ASN.1 BER and DER reading and writing, built clause by clause from ITU-T X.690… |
+| 2026-12-05 17:13:53 | [estema](https://crates.io/crates/estema) | 0.1.0 | 0 | Deterministic feature graph regeneration planning for parametric CAD |
+| 2026-12-05 17:14:57 | [shellous-gfx](https://crates.io/crates/shellous-gfx) | 0.1.0 | 0 | EGL and OpenGL ES rendering and graphics resource management for Wayland surfac… |
+| 2026-12-05 17:14:58 | [shellous-text](https://crates.io/crates/shellous-text) | 0.1.0 | 0 | Font loading, text shaping, layout, glyph rasterization, and glyph atlas manage… |
+| 2026-12-05 17:14:58 | [shellous-wayland](https://crates.io/crates/shellous-wayland) | 0.1.0 | 0 | Wayland client integration for desktop shells, including surfaces, outputs, sea… |
+| 2026-12-05 17:15:01 | [shellous-ui](https://crates.io/crates/shellous-ui) | 0.1.0 | 0 | A retained-mode reactive UI toolkit with declarative views, layout, animations,… |
+| 2026-12-05 17:15:04 | [shellous](https://crates.io/crates/shellous) | 0.1.0 | 0 | A decent Wayland shell library, or something like that. |
+| 2026-12-05 17:15:55 | [cortexa-aws-cloudwatch-events](https://crates.io/crates/cortexa-aws-cloudwatch-events) | 0.1.0 | 0 | AWS CLOUDWATCH-EVENTS service client and resource abstractions for cortexa-rust… |
+| 2026-12-05 17:16:03 | [cilly-net-runtime-profile](https://crates.io/crates/cilly-net-runtime-profile) | 0.1.1 | 0 | Managed runtime profiles used in cilly's versioned assembly artifacts |
+| 2026-12-05 17:16:04 | [trkit](https://crates.io/crates/trkit) | 0.5.0 | 0 | Turkish text tools: casing, normalization, noun suffixes, numbers, search keys,… |
+| 2026-12-05 17:16:28 | [d3-live-ffi](https://crates.io/crates/d3-live-ffi) | 0.1.0 | 0 | C ABI and JNI exports for standalone D3-Live hosts (include/d3_live.h). |
+| 2026-12-05 17:16:31 | [cilly-net](https://crates.io/crates/cilly-net) | 0.1.1 | 0 | Build, verify, optimize and emit managed .NET assemblies from Rust |
 
 ## Data source
 
