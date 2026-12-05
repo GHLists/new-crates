@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T08:19:58.999127Z,bald-coff-directive-sources,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T08:21:33.599393Z,callpact,0.17.0,0,0,https://github.com/apstack/callpact,Governed CLI execution and OpenAPI tools for humans and AI agents
+2026-12-05T08:22:53.031761Z,ligerito-veil,0.9.0,0,0,https://github.com/rotkonetworks/ligerito,"VEIL-ZK Ligerito prefix-reveal signatures, full executable ZK simulator, and AVX-512/AVX2/NEON SIMD primitives"
+2026-12-05T08:24:29.007615Z,silverspot,0.1.0,0,0,https://github.com/evaera/Silverspot,Silverspot library and CLI (content-addressed Artifacts and slvr.spot preview tunnels)
+2026-12-05T08:25:25.438141Z,gitiverse-node,0.1.0,0,0,https://github.com/ExaDev/gitiverse,"Peer-to-peer daemon, wire-mesh transport/sync runtime, capability enforcement, and Unix socket IPC for gitiverse"
+2026-12-05T08:25:53.865052Z,aikido-desktop,0.1.0,0,0,https://kaizenkobo.com/paul/aikido,Desktop editor for Jujutsu revision graphs
+2026-12-05T08:29:51.788777Z,renewables,0.0.1,0,0,https://github.com/hupe1980/renewables,"What PV and wind plants can produce from the weather, and what they lose when curtailed; starting with PV cell temperature"
+2026-12-05T08:29:59.070533Z,bald-coff-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T08:34:27.034056Z,vcrust,0.7.2,0,0,https://github.com/coltwillcox/vcrust,"A blazing-fast, synthwave-themed terminal code editor in the image of VS Code"
+2026-12-05T08:35:26.042673Z,gitiverse-cli,0.1.0,0,0,https://github.com/ExaDev/gitiverse,Command-line interface for the gitiverse peer-to-peer Git forge
+2026-12-05T08:35:46.21541Z,aikido-cli,0.1.0,0,0,https://kaizenkobo.com/paul/aikido,Live sync for Jujutsu repositories: the aikido command line and headless sync service
+2026-12-05T08:39:59.382483Z,bald-ctf-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T08:43:33.963121Z,agent-coord,0.3.1,0,0,https://github.com/StudentWeis/coord,"Advisory coordination ledger, Git worktree integrator, and multi-project TUI dashboard for concurrent coding agents."
+2026-12-05T08:45:25.564407Z,git-remote-gitiverse,0.1.0,0,0,https://github.com/ExaDev/gitiverse,Git remote helper binary for gitiverse:// repositories
+2026-12-05T08:47:27.256598Z,resplix-hash,0.1.0,0,0,https://github.com/resplix/resplix-hash,"A modular, algorithm-agnostic hashing crate for the Resplix platform."
+2026-12-05T08:49:32.384306Z,bao-webdriver,0.54.0,0,0,https://hg.mozilla.org/mozilla-central/file/tip/testing/webdriver,Library implementing the wire protocol for the W3C WebDriver specification.
+2026-12-05T08:50:00.171511Z,bald-debug-probe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T08:51:46.727131Z,cortexa-aws-arc-zonal-shift,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ARC-ZONAL-SHIFT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T08:51:56.854469Z,cortexa-aws-artifact,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ARTIFACT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T08:52:11.714499Z,cortexa-aws-athena,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ATHENA service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T08:52:25.229273Z,cortexa-aws-auditmanager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AUDITMANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T08:52:35.361794Z,cortexa-aws-auto-scaling,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AUTO-SCALING service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T08:55:34.869532Z,bao-sea-query-rusqlite,0.8.0,0,0,https://github.com/SeaQL/sea-query,Binder traits for connecting sea-query with Rusqlite
+2026-12-05T08:55:38.964656Z,cortexa-aws-auto-scaling-plans,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS AUTO-SCALING-PLANS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T08:56:09.358604Z,wire-mesh,0.1.0,0,0,https://github.com/ExaDev/wire-mesh,"Unified Rust facade for the wire-mesh peer-to-peer capability mesh protocol, re-exporting wire-mesh-wire, wire-mesh-core, and optional wire-mesh-threshold"
+2026-12-05T08:56:29.494746Z,mahzenterm-core,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm core: command bus, configuration, workspace model and language packs (no UI)"
+2026-12-05T08:56:30.638514Z,mahzenterm-platform,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm platform layer: the only place with operating-system specific code
+2026-12-05T08:56:33.932352Z,mahzenterm-config-switcher,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: configuration profiles
+2026-12-05T08:56:34.452369Z,mahzenterm-editor-bridge,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: open files in the built-in or an external editor
+2026-12-05T08:56:35.106111Z,mahzenterm-lsp,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: Language Server Protocol client
+2026-12-05T08:56:59.724276Z,bilarem,0.0.1,0,0,https://github.com/hupe1980/bilarem,"Redispatch 2.0 settlement for Rust (BilAReM, BNetzA BK6-23-241): lost energy, balancing models and deadlines; starting with the effective dates"
+2026-12-05T08:57:48.852997Z,prizm-cli,0.2.0,0,0,,"Command-line client for Prizm, with device keys bound to the TPM"
+2026-12-05T08:59:04.722691Z,text-kit,0.1.0,0,0,https://github.com/WyattAu/text-kit,"Total text primitives: HTML/XML escaping, percent encoding, ASCII slugs, boundary-safe truncation"
+2026-12-05T09:00:04.245456Z,bald-driver-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T09:05:50.628519Z,cortexa-aws-b2bi,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS B2BI service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T09:06:42.821089Z,mask-gateway,1.0.1,0,0,https://github.com/yf-1229/mask,PII pseudonymization gateway for local/cloud LLMs — real names never reach the model
+2026-12-05T09:07:16.585514Z,gitiverse,0.1.0,0,0,https://github.com/ExaDev/gitiverse,"Decentralised peer-to-peer Git forge built on wire-mesh (CLI, Git remote helper, and unified library facade)"
+2026-12-05T09:07:29.792144Z,mahzenterm-term,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm terminal engine: VT parsing, PTY sessions, mouse reporting and graphics protocols"
+2026-12-05T09:09:58.027657Z,hdf5-pure-metadata,0.0.0,0,0,https://github.com/CramBL/hdf5-pure,"Pure-Rust HDF5 metadata interpretation, traversal, resolution, and planning"
+2026-12-05T09:09:58.46402Z,bald-eh-frame-read,1.0.0,0,0,https://github.com/kevinheavey/bald,"Checked, zero-copy framing of .eh_frame records."
+2026-12-05T09:11:26.256427Z,hdf5-pure-data,0.0.0,0,0,https://github.com/CramBL/hdf5-pure,"Pure-Rust HDF5 dataset data encoding, decoding, selection, and layout mapping"
+2026-12-05T09:12:50.646089Z,karyos-cluster-sim,0.1.0-alpha.5,0,0,https://github.com/quantstratum/karyos,"Deterministic simulation of a Karyos Cluster: scheduler, network, disk and clocks."
+2026-12-05T09:13:42.559149Z,persian-time,0.1.0,0,0,https://github.com/DraumVisker/PTime,"Persian Calendar, History & Civilization"
+2026-12-05T09:14:31.387799Z,searchdump-rs,1.5.1,0,0,https://github.com/robertgoley/searchdump-rs,"Fast Elasticsearch/OpenSearch dump, restore and copy tool with an elasticdump-compatible CLI (derived from elasticdump-rs)"
+2026-12-05T09:15:58.655072Z,cortexa-aws-backup,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BACKUP service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T09:17:10.00105Z,mahzenterm-ui-kit,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm UI kit: themes, fonts and the terminal view widget"
+2026-12-05T09:17:23.335131Z,qdns,0.9.0,0,0,https://github.com/genmeta/dquic,dquic's dns abstractions
+2026-12-05T09:17:25.786423Z,wsync,0.0.1,0,0,,One-way project sync between two machines over SSH (placeholder; first release in preparation)
