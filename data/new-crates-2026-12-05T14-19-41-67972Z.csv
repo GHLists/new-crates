@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T13:19:58.735267Z,bald-reloc-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T13:23:20.193413Z,aethel-mcp,0.1.0,0,0,,Local MCP server that lets developers try the published 0x307 crates from inside Claude. Development use only.
+2026-12-05T13:25:59.553407Z,cortexa-aws-billingconductor,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BILLINGCONDUCTOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T13:29:58.704855Z,bald-script-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T13:34:11.18077Z,eztfas-core,0.1.0-alpha.1,0,0,https://github.com/monozukuri-ai/eztfas,"Read sheets, 2D entities, pipe and duct ports, and raw records from CADWe'll Tfas drawings"
+2026-12-05T13:36:43.226154Z,cortexa-aws-braket,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BRAKET service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T13:37:03.561399Z,unthrottled,0.1.0,0,0,https://github.com/Unknown2077/unthrottled,Lightweight Linux daemon to override Intel CPU thermal and power throttling limits (Rust rewrite of throttled)
+2026-12-05T13:39:55.81657Z,neomark,1.0.0,0,0,https://repos.nchagnet.eu/repos/neomark,An extensible CommonMark parser and renderer
+2026-12-05T13:39:59.655422Z,bald-script-env,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T13:40:05.466545Z,neomark-lua,1.0.0,0,0,https://repos.nchagnet.eu/repos/neomark,Lua 5.4 extension API for the neomark Markdown parser
+2026-12-05T13:40:13.115211Z,neomark-cli,1.0.0,0,0,https://repos.nchagnet.eu/repos/neomark,Markdown-to-HTML command-line tool built on neomark
+2026-12-05T13:41:42.333999Z,integrationspruefung-oesterreich,1.0.0,0,0,https://github.com/nesravomigarbi/integrationspruefung-oesterreich-2026,"Austrian naturalisation statistics (Statistik Austria 1946-2026), OeIF integration exam pass rates and Staatsbuergerschaftstest rules as CSV"
+2026-12-05T13:43:52.24721Z,runi-seal,0.1.0,0,0,,"AES-256-GCM envelope encryption for data at rest: a random DEK per object, wrapped by a rotating KEK."
+2026-12-05T13:43:54.374702Z,runi-avro,0.1.0,0,0,,"Apache Avro binary encoding and Object Container Files (null and deflate codecs), std only."
+2026-12-05T13:43:55.099874Z,runi-delta,0.1.0,0,0,,"Embedded Delta Lake tables (Parquet data + _delta_log JSON), every file sealed at rest."
+2026-12-05T13:43:56.788858Z,runi-barn,0.1.0,0,0,,"Append-only versioned key/value tables on an object store: Avro data files, a JSON commit log, time travel, every object sealed at rest."
+2026-12-05T13:43:58.73435Z,laravel-fast-excel,0.1.0,0,0,https://github.com/jfatr/laravel-fast-excel-rs,"Fast Excel (XLSX, ODS, CSV) import and export for laravel-rust, ported from rap2hpoutre/fast-excel"
+2026-12-05T13:46:42.61609Z,mindcore-knowledge,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-05T13:47:00.60084Z,mindcore-spoke,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-05T13:47:15.894662Z,mindcore-runtime,0.0.0,0,0,https://github.com/42ch-dev/mindcore,Placeholder crate for Mindcore Trusted Publishing setup.
+2026-12-05T13:49:04.589635Z,vexor-gui,1.2.0-beta.1,0,0,https://github.com/davi-1337/vexor,"Vexor cross-platform Burp/Caido-style desktop app (macOS, Linux, Windows)"
+2026-12-05T13:49:23.072007Z,cortexa-aws-budgets,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BUDGETS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T13:49:58.660304Z,bald-script-sort-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T13:56:22.012226Z,cortexa-aws-chatbot,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHATBOT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T13:59:58.79527Z,bald-script-text,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T14:00:01.032551Z,hidns,0.1.0,0,0,https://gitcode.com/hunting/hidns,An asynchronous DNS client library built on hifd and hiasync
+2026-12-05T14:00:13.499073Z,asmrone-sdk,0.1.0,0,0,https://github.com/fireinrain/asmrone-rs,Typed async client for the asmr.one public API
+2026-12-05T14:00:48.790602Z,asmrone-cli,0.1.0,0,0,https://github.com/fireinrain/asmrone-rs,Command-line client for asmr.one
+2026-12-05T14:02:36.618363Z,birdwatch-protocol,0.1.0,0,0,https://github.com/bitswizzle/bevy_birdwatch,The JSON-lines protocol between the birdwatch command line and a served Bevy game
+2026-12-05T14:02:39.666968Z,birdwatch-diff,0.1.0,0,0,https://github.com/bitswizzle/bevy_birdwatch,"Which pixels differ between two shots, for bevy_birdwatch and the birdwatch command line"
+2026-12-05T14:03:13.079697Z,birdwatch,0.1.0,0,0,https://github.com/bitswizzle/bevy_birdwatch,"The birdwatch command line, which drives a Bevy game served with bevy_birdwatch"
+2026-12-05T14:03:56.689491Z,lintlint,0.1.0,0,0,https://github.com/lintlint/lintlint,"Fast, local-first CLI workspace auditor for repository hygiene, git hooks, CI workflows and toolchain choices"
+2026-12-05T14:06:36.033936Z,cortexa-aws-chime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T14:09:21.702284Z,birdwatch-cli,0.0.0,0,0,https://github.com/bitswizzle/bevy_birdwatch,Renamed: the birdwatch command line is published as the `birdwatch` crate. Install it with `cargo install birdwatch`.
+2026-12-05T14:09:24.841256Z,birdwatch-mcp,0.0.0,0,0,https://github.com/bitswizzle/bevy_birdwatch,Reserved for an MCP server that lets agents drive a Bevy game served with bevy_birdwatch. Nothing is published here yet.
+2026-12-05T14:09:58.719533Z,bald-sha256,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T14:10:54.907633Z,arc-gpui-wgpu,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_wgpu` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T14:11:26.857108Z,pka-rapidcbs,0.1.0,0,0,https://github.com/panpka/rapidcbs,Extremely fast RisuAI CBS (Curly Braced Syntax) template engine
+2026-12-05T14:12:20.749441Z,bevy_birdwatch_macros,0.0.0,0,0,https://github.com/bitswizzle/bevy_birdwatch,Reserved for derive macros of bevy_birdwatch. Nothing is published here yet.
+2026-12-05T14:13:15.270689Z,laravel-rust-barcode-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-barcode,"Rust port of milon/barcode: framework-free barcode encoding and rendering. Community package, not affiliated with Laravel."
+2026-12-05T14:13:18.085451Z,laravel-rust-barcode,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-barcode,"Rust port of milon/barcode: 1D and 2D barcode generator (SVG, HTML, PNG, JPEG) for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-05T14:13:48.688598Z,rof-macros,0.1.0,0,0,https://github.com/fefit/rof,Proc macros for the rof template engine
+2026-12-05T14:14:16.038435Z,rof,0.1.0,0,0,https://github.com/fefit/rof,JavaScript-like template engine for Rust
+2026-12-05T14:15:28.776234Z,laravel-flash,0.1.0,0,0,https://github.com/ozkanozcan/laravel-flash-rust,"OzSuite: Flash notifications for Laravel Rust, the port of laracasts/flash: success, error, warning and info messages, overlay modals and important alerts rendered as Bootstrap HTML"
+2026-12-05T14:16:03.877126Z,cortexa-aws-chime-sdk-identity,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHIME-SDK-IDENTITY service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T14:17:47.556386Z,aolib,2.6.6,0,0,https://github.com/AO-Underground/aolib,"Attorney Online 2 wire protocol: schema-generated packets, FantaCode and JSON codecs, sessions, and custom packets."
+2026-12-05T14:19:35.278084Z,pspdec,0.1.0,0,0,https://codeberg.org/NeverAnswers/pspdec,"Pure-Rust decryption crate for PSOne Classics / PSP PGD/AMCTRL containers, legacy DES DOCUMENT.DAT, and DATA.PSAR encrypted sections"
