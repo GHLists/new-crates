@@ -8,50 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 21:21 UTC
+## Latest list — 2026-12-05 22:20 UTC
 
-New crates published between 2026-12-05 20:20 UTC and 2026-12-05 21:21 UTC.
+New crates published between 2026-12-05 21:21 UTC and 2026-12-05 22:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T21-21-05-361094Z.csv)
+[Full CSV](data/new-crates-2026-12-05T22-20-17-315393Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 20:21:41 | [pqchunter-nginx](https://crates.io/crates/pqchunter-nginx) | 0.0.1 | 0 | NGINX configuration collector implementing pqchunter_core::Collector |
-| 2026-12-05 20:25:46 | [laravel-rust-wayfinder-macros](https://crates.io/crates/laravel-rust-wayfinder-macros) | 0.2.0 | 0 | The derive macros of laravel-rust-wayfinder: #[derive(Page)] and #[derive(Share… |
-| 2026-12-05 20:28:57 | [kubectl-pingap](https://crates.io/crates/kubectl-pingap) | 0.17.0 | 0 | kubectl plugin for pingap-k8s: shows what the controller wrote to Pingap, per u… |
-| 2026-12-05 20:30:03 | [bald-msvc-reader](https://crates.io/crates/bald-msvc-reader) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 20:30:35 | [kprun-core](https://crates.io/crates/kprun-core) | 0.8.0 | 0 | Core library for kprun: KeePass vault access, OS keyring unlock, per-process se… |
-| 2026-12-05 20:30:38 | [kprun](https://crates.io/crates/kprun) | 0.8.0 | 0 | Inject KeePass vault secrets into a single child process or MCP server without… |
-| 2026-12-05 20:33:41 | [pqchunter-postgres](https://crates.io/crates/pqchunter-postgres) | 0.0.1 | 0 | PostgreSQL configuration and pg_hba.conf collector implementing pqchunter_core:… |
-| 2026-12-05 20:33:58 | [handrolled_macros](https://crates.io/crates/handrolled_macros) | 0.1.0 | 0 | Procedural macros for handrolled; re-exported by it, so depend on handrolled, n… |
-| 2026-12-05 20:34:59 | [handrolled](https://crates.io/crates/handrolled) | 0.1.0 | 0 | A personal toolkit of Rust building blocks: traceable errors, typed paths, lazy… |
-| 2026-12-05 20:35:17 | [cadmpeg-codec-onshape](https://crates.io/crates/cadmpeg-codec-onshape) | 0.7.0 | 0 | Offline Onshape Part Studio bundle decoder. |
-| 2026-12-05 20:35:49 | [temper-usb](https://crates.io/crates/temper-usb) | 1.0.0 | 0 | A command-line utility for reading temperature and humidity from USB TEMPer sen… |
-| 2026-12-05 20:39:27 | [valet-proxy](https://crates.io/crates/valet-proxy) | 0.2.0 | 0 | A local proxy that lets agents call OpenRouter without holding the OpenRouter k… |
-| 2026-12-05 20:40:01 | [bald-name-routes](https://crates.io/crates/bald-name-routes) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 20:43:05 | [rdpkit](https://crates.io/crates/rdpkit) | 0.1.0 | 0 | Offline RDP codec built from the published specifications: X.224, MCS, MS-RDPBC… |
-| 2026-12-05 20:45:14 | [laravel-apn](https://crates.io/crates/laravel-apn) | 0.1.0 | 0 | Apple Push Notification service (APNs) channel for Laravel Rust: push notificat… |
-| 2026-12-05 20:49:30 | [okkama-ext-abi](https://crates.io/crates/okkama-ext-abi) | 0.1.0 | 0 | The C ABI (version 1) between the Okkama runtime and native extensions, with it… |
-| 2026-12-05 20:50:26 | [bald-native-argv](https://crates.io/crates/bald-native-argv) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 20:50:34 | [okkama-ext-macros](https://crates.io/crates/okkama-ext-macros) | 0.1.0 | 0 | Procedural macros of okkama-ext, the Rust SDK for Okkama native extensions |
-| 2026-12-05 20:51:29 | [bootkit](https://crates.io/crates/bootkit) | 0.1.0 | 0 | Read-only, sans-I/O examiner for boot artifacts: Boot Loader Specification entr… |
-| 2026-12-05 20:52:51 | [bootkit-cli](https://crates.io/crates/bootkit-cli) | 0.1.0 | 0 | Command-line front end of bootkit: examines one boot artifact (boot sector, boo… |
-| 2026-12-05 20:53:12 | [vaegram-macros](https://crates.io/crates/vaegram-macros) | 0.4.0 | 0 | Derive macros for vaegram, a Telegram MTProto client library; use them through… |
-| 2026-12-05 20:53:26 | [okkama-ext](https://crates.io/crates/okkama-ext) | 0.1.0 | 0 | Rust SDK for Okkama native extensions (C ABI 1) |
-| 2026-12-05 20:54:06 | [isokit](https://crates.io/crates/isokit) | 0.1.0 | 0 | Read-only, sans-I/O reader for ISO 9660 / ECMA-119 volumes: volume descriptors,… |
-| 2026-12-05 20:54:21 | [kmodkit](https://crates.io/crates/kmodkit) | 0.1.0 | 0 | Read-only, sans-I/O reader for Linux loadable kernel modules (.ko): modinfo, mo… |
-| 2026-12-05 21:00:03 | [bald-output-apply-util](https://crates.io/crates/bald-output-apply-util) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 21:00:23 | [formatkit-audio](https://crates.io/crates/formatkit-audio) | 0.2.0 | 0 | Platform-neutral audio containers and codecs: RIFF/WAVE, IMA ADPCM, SMF, and So… |
-| 2026-12-05 21:00:27 | [formatkit-image](https://crates.io/crates/formatkit-image) | 0.2.0 | 0 | Bounded image container codecs: PNG, GIF87a/89a, PCX, TGA, and DDS |
-| 2026-12-05 21:02:27 | [arc-gpui-windows](https://crates.io/crates/arc-gpui-windows) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_windows` crate (gpui-pre snapshot of zed@f1… |
-| 2026-12-05 21:10:03 | [bald-output-compare-policy](https://crates.io/crates/bald-output-compare-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 21:10:50 | [laravel-short-url](https://crates.io/crates/laravel-short-url) | 0.1.0 | 0 | Short URLs for Laravel Rust: custom keys, single-use and scheduled links, and v… |
-| 2026-12-05 21:10:57 | [ocloc-core](https://crates.io/crates/ocloc-core) | 2.0.0 | 0 | Zero-allocation SIMD/SWAR byte-level lines-of-code and language detection engine |
-| 2026-12-05 21:10:59 | [ocloc-git](https://crates.io/crates/ocloc-git) | 2.0.0 | 0 | Pure-Rust Git diff, churn, history, and hotspot intelligence powered by gix and… |
-| 2026-12-05 21:12:47 | [rfm12b-commands](https://crates.io/crates/rfm12b-commands) | 0.2.0 | 0 | A typed map of the HopeRF RFM12B FSK transceiver commands |
-| 2026-12-05 21:16:32 | [ytsled](https://crates.io/crates/ytsled) | 0.1.0 | 0 | High-speed Rust sidecar and post-processor for yt-dlp with SQLite archiving and… |
-| 2026-12-05 21:20:04 | [bald-output-stage](https://crates.io/crates/bald-output-stage) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 21:20:06 | [co5300-commands](https://crates.io/crates/co5300-commands) | 0.2.0 | 0 | A typed map of the Chipone CO5300 AMOLED display controller commands |
+| 2026-12-05 21:21:20 | [ili9341-commands](https://crates.io/crates/ili9341-commands) | 0.4.0 | 0 | A typed map of the Ilitek ILI9341 TFT LCD controller commands |
+| 2026-12-05 21:28:22 | [vix-edit-plan](https://crates.io/crates/vix-edit-plan) | 3.2.0 | 0 | One plan for every multi-file edit: files, ranges, new text, fingerprints, crea… |
+| 2026-12-05 21:29:25 | [mdnav](https://crates.io/crates/mdnav) | 0.4.0 | 0 | Navigate Markdown by structure -- headings, sections and links for coding agents |
+| 2026-12-05 21:29:34 | [aluxweb-ratelimit](https://crates.io/crates/aluxweb-ratelimit) | 0.1.0 | 0 | How often each key may act: a burst, then a wait, independent per key |
+| 2026-12-05 21:29:40 | [aluxweb-ratelimit-memory](https://crates.io/crates/aluxweb-ratelimit-memory) | 0.1.0 | 0 | Rate limits held in memory: a token bucket per key |
+| 2026-12-05 21:29:43 | [aluxweb-acme](https://crates.io/crates/aluxweb-acme) | 0.1.0 | 0 | Certificate issuance as ACME means it: accounts, orders, challenges that prove… |
+| 2026-12-05 21:29:48 | [aluxweb-acme-sim](https://crates.io/crates/aluxweb-acme-sim) | 0.1.0 | 0 | ACME issuance as plain values: numbered keys, an issuer in memory, and names th… |
+| 2026-12-05 21:29:58 | [aluxweb-acme-ca](https://crates.io/crates/aluxweb-acme-ca) | 0.1.0 | 0 | An ACME certificate authority: P-256 keys, certificate requests, and certificat… |
+| 2026-12-05 21:30:04 | [bald-output-tail-compare](https://crates.io/crates/bald-output-tail-compare) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 21:34:36 | [pdftext-ocr](https://crates.io/crates/pdftext-ocr) | 0.1.0 | 0 | Read scanned and outlined PDF pages with OCR, in pure Rust: renders the page wi… |
+| 2026-12-05 21:38:19 | [evebook-language](https://crates.io/crates/evebook-language) | 1.2.0 | 0 | Evebook deterministic language frontend for Evechain Web4 operations. |
+| 2026-12-05 21:38:38 | [libdnsx](https://crates.io/crates/libdnsx) | 0.6.0 | 0 | A series of utilities for libev and libudp to assist with DNS |
+| 2026-12-05 21:40:02 | [bald-output-unmap](https://crates.io/crates/bald-output-unmap) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 21:40:24 | [aluxweb-acme-http](https://crates.io/crates/aluxweb-acme-http) | 0.1.0 | 0 | ACME over HTTP: the protocol's surface as an alux-http program served for an au… |
+| 2026-12-05 21:41:05 | [xbm-image](https://crates.io/crates/xbm-image) | 0.1.0 | 0 | An image type for XBM (X BitMap) data, used by code generated by xbm-converter. |
+| 2026-12-05 21:41:09 | [rs-strs2reals2le](https://crates.io/crates/rs-strs2reals2le) | 0.1.0 | 0 | Convert float strings to little-endian f32 |
+| 2026-12-05 21:41:17 | [xbm-converter](https://crates.io/crates/xbm-converter) | 0.1.0 | 0 | Converts XBM (X BitMap) files into Rust source code, intended for use in build… |
+| 2026-12-05 21:45:33 | [pqchunter-rulepack](https://crates.io/crates/pqchunter-rulepack) | 0.0.1 | 0 | Declarative TOML vendor rule pack evaluator for pqchunter-core |
+| 2026-12-05 21:46:11 | [pqchunter-k8s](https://crates.io/crates/pqchunter-k8s) | 0.0.1 | 0 | Kubernetes static pod manifests, kubelet config, and PKI collector implementing… |
+| 2026-12-05 21:46:41 | [pqchunter-libssl](https://crates.io/crates/pqchunter-libssl) | 0.0.1 | 0 | Live check of the installed OpenSSL: asks the system's libssl what programs get… |
+| 2026-12-05 21:48:29 | [pqchunter-cli](https://crates.io/crates/pqchunter-cli) | 0.0.1 | 0 | PQCHunter — Post-Quantum Cryptographic Discovery, CBOM & CNSA 2.0 Auditor |
+| 2026-12-05 21:50:18 | [kstatus](https://crates.io/crates/kstatus) | 0.1.0 | 0 | Compute the reconcile status of Kubernetes resources; a port of kstatus |
+| 2026-12-05 21:50:41 | [bald-pe-binary-input](https://crates.io/crates/bald-pe-binary-input) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 21:50:50 | [aluxweb-acme-server](https://crates.io/crates/aluxweb-acme-server) | 0.1.0 | 0 | Hosts an ACME certificate authority over HTTP, proving names with real HTTP-01… |
+| 2026-12-05 21:51:05 | [dhcpkit](https://crates.io/crates/dhcpkit) | 0.1.0 | 0 | Sans-I/O DHCPv4 and DHCPv6 codec: messages, options, relay framing, DUIDs; no I… |
+| 2026-12-05 21:51:53 | [dhcpkit-cli](https://crates.io/crates/dhcpkit-cli) | 0.1.0 | 0 | dhcpkit: a read-only DHCPv4 and DHCPv6 packet inspector |
+| 2026-12-05 21:53:19 | [evechain-types](https://crates.io/crates/evechain-types) | 0.2.0 | 0 | Canonical types, identifiers, identities, 3D token vectors, commitments, and co… |
+| 2026-12-05 21:53:22 | [evechain-core](https://crates.io/crates/evechain-core) | 0.2.0 | 0 | Authoritative Evechain protocol engine, entity state machine, language verifica… |
+| 2026-12-05 21:53:25 | [evechain-sdk](https://crates.io/crates/evechain-sdk) | 0.2.0 | 0 | Official Rust SDK for Evechain (async + blocking clients, Ed25519 auth, .vx/.vd… |
+| 2026-12-05 21:55:43 | [vmlinuxkit](https://crates.io/crates/vmlinuxkit) | 0.1.0 | 0 | Read-only, sans-I/O reader for Linux kernel images: vmlinux, x86 bzImage and it… |
+| 2026-12-05 21:55:43 | [sbkit](https://crates.io/crates/sbkit) | 0.1.0 | 0 | Secure Boot checks without firmware access: image-digest lookup in db and dbx h… |
+| 2026-12-05 21:56:22 | [vmlinuxkit-cli](https://crates.io/crates/vmlinuxkit-cli) | 0.1.0 | 0 | Command-line front end for vmlinuxkit: prints what a Linux kernel image is, as… |
+| 2026-12-05 21:57:18 | [clivid](https://crates.io/crates/clivid) | 0.1.1 | 0 | Encode and play back video in the terminal |
+| 2026-12-05 21:57:39 | [clivid-macros](https://crates.io/crates/clivid-macros) | 0.1.1 | 0 | Compile-time video embedding for clivid |
+| 2026-12-05 21:59:16 | [lav-vrf](https://crates.io/crates/lav-vrf) | 0.0.1 | 0 | Pure Rust implementation of LaV, an experimental lattice-based verifiable rando… |
+| 2026-12-05 21:59:53 | [timberfs-core](https://crates.io/crates/timberfs-core) | 0.0.0 | 0 | The timberfs log store format and writer, without the filesystem, intakes or CLI |
+| 2026-12-05 22:00:01 | [bald-pe-guard-proof](https://crates.io/crates/bald-pe-guard-proof) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 22:01:00 | [sbkit-cli](https://crates.io/crates/sbkit-cli) | 0.1.0 | 0 | Command-line front end of sbkit: looks an image digest up in Secure Boot db and… |
+| 2026-12-05 22:02:11 | [arc-gpui-platform](https://crates.io/crates/arc-gpui-platform) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_platform` crate (gpui-pre snapshot of zed@f… |
+| 2026-12-05 22:03:22 | [emu-launcher-core](https://crates.io/crates/emu-launcher-core) | 0.3.0 | 0 | Game-independent launcher services: configuration, changelog, probes and manage… |
+| 2026-12-05 22:03:25 | [emu-launcher-ui](https://crates.io/crates/emu-launcher-ui) | 0.3.0 | 0 | Themeable GPUI components and window shell shared by emulator launchers |
+| 2026-12-05 22:05:34 | [uniroute](https://crates.io/crates/uniroute) | 0.1.1 | 0 | A lightweight, backend-independent HTTP routing and handler framework for Rust. |
+| 2026-12-05 22:10:02 | [bald-pe-incr-ordered-state](https://crates.io/crates/bald-pe-incr-ordered-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 22:11:01 | [datex-facades](https://crates.io/crates/datex-facades) | 0.0.1 | 0 | DATEX Facades for Traits used by the datex crate |
+| 2026-12-05 22:11:02 | [datex-impls-esp32](https://crates.io/crates/datex-impls-esp32) | 0.0.1 | 0 | Embedded ESP32 target implementation of the DATEX facades |
+| 2026-12-05 22:11:10 | [datex-impls-native](https://crates.io/crates/datex-impls-native) | 0.0.1 | 0 | Native implementation of the DATEX facades |
+| 2026-12-05 22:11:27 | [datex-impls-web](https://crates.io/crates/datex-impls-web) | 0.0.1 | 0 | Web implementation of the DATEX facades for WASM targets |
+| 2026-12-05 22:14:07 | [datex-code-generator](https://crates.io/crates/datex-code-generator) | 0.0.1 | 0 | DATEX Code Generator trait and utilities |
+| 2026-12-05 22:19:08 | [dnskit](https://crates.io/crates/dnskit) | 0.1.0 | 0 | A sans-I/O DNS toolkit: wire codec, TCP stream framing and a static-zone author… |
+| 2026-12-05 22:20:02 | [bald-pe-incr-roots](https://crates.io/crates/bald-pe-incr-roots) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 22:20:09 | [giong-flate](https://crates.io/crates/giong-flate) | 1.6.9 | 0 | deflate, zlib and gzip for giong: compression and decompression in safe Rust, i… |
+| 2026-12-05 22:20:10 | [giong-json](https://crates.io/crates/giong-json) | 1.6.9 | 0 | JSON for giong: strict parsing with limits and coded errors, insertion-ordered… |
 
 ## Data source
 
