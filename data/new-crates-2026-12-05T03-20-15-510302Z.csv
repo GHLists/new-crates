@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T02:19:58.987506Z,bald-test-support-verdict,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T02:23:04.218345Z,aluxcat-circuit,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T02:25:32.321021Z,capsid-transfer,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Moves Capsid disk images between hosts in resumable, verified extents."
+2026-12-05T02:26:49.45767Z,waterui-resources,0.0.0,0,0,https://github.com/water-rs/waterui,Application resource directory discovery for WaterUI
+2026-12-05T02:27:15.712448Z,dynamo-worker-selection-policy-catalog,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T02:28:57.197606Z,streamforge-rs,0.1.0,0,0,https://github.com/PacLeonardo97/streamforge,Asynchronous Rust media streaming toolkit
+2026-12-05T02:29:59.002971Z,bald-version-script-scope,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T02:33:18.048727Z,aluxcat-demand,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T02:35:04.822844Z,capsid-worker-journal,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"A Capsid worker's journal: its membership, the attempts it runs and their history, and deliveries from controllers."
+2026-12-05T02:36:49.321393Z,waterui-capture,0.0.0,0,0,https://github.com/water-rs/waterui,Offscreen view capture and async content settlement for WaterUI
+2026-12-05T02:37:15.164556Z,dynamo-kv-events,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T02:39:59.508484Z,bald-wasm-room,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T02:43:31.667327Z,aluxcat-distribution,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T02:44:59.601102Z,capsid-membership,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"A Capsid node's side of cluster membership: enrollment, certificate renewal and recovery, and peer networking."
+2026-12-05T02:46:49.587675Z,waterui-accessibility,0.0.0,0,0,https://github.com/water-rs/waterui,Accessibility metadata and role semantics for WaterUI
+2026-12-05T02:47:15.326349Z,dynamo-kv-hints,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T02:49:59.052376Z,bald-wasm-section-rank,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T02:53:45.725252Z,aluxcat-fn,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T02:54:50.102323Z,rasteron,0.1.0,0,0,https://github.com/moyanj/rasteron,"A no_std, dependency-free 2D software rasterizer that draws directly into your framebuffer."
+2026-12-05T02:55:13.912581Z,capsid-egress-authority,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The local service that a Capsid worker's egress gateway asks for grants, accounting, and credentials."
+2026-12-05T02:56:52.045427Z,waterui-animation,0.0.0,0,0,https://github.com/water-rs/waterui,"Animation, easing, frame-rate voting, and angle primitives for WaterUI"
+2026-12-05T02:57:15.587518Z,dynamo-kv-indexer,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T02:58:52.780307Z,btpipe,0.2.0,0,0,https://github.com/situ2001/btpipe,Stream macOS system audio to Bluetooth headsets over custom codecs
+2026-12-05T02:59:25.811644Z,pqpolicy,0.1.0,0,0,https://github.com/beardthelion/keygraft,Threshold policy evaluator that counts quantum-resistant signers separately
+2026-12-05T02:59:39.46761Z,midland-uapi,0.1.0-rc.1,0,0,https://github.com/midlanx/core-generator,"La UAPI del kernel de Linux para Midland: syscalls, ioctls, constantes y layouts, no_std y sin libc"
+2026-12-05T02:59:54.896139Z,keygraft,0.1.0,0,0,https://github.com/beardthelion/keygraft,Post-quantum did:key binding and pre-rotation log verifier
+2026-12-05T02:59:59.984821Z,bald-x86-features,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T03:00:37.465197Z,unpackable,0.1.1,0,0,https://github.com/Exotik850/typeward,Target-directed recursive unpacking for transparent wrapper types.
+2026-12-05T03:03:59.504135Z,aluxcat-glsl,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T03:05:36.961397Z,capsid-store,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The Capsid controller's records in its replicated database, with request receipts and the recovery database."
+2026-12-05T03:06:52.827739Z,waterui-interaction,0.0.0,0,0,https://github.com/water-rs/waterui,"Interaction, gesture, event, and keyboard semantics for WaterUI"
+2026-12-05T03:07:16.155222Z,dynamo-kv-state-agent,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T03:09:59.174244Z,bald-x86-retpoline,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T03:14:03.093731Z,tdfiglet,0.1.0,0,0,https://github.com/kellegous/tdfiglet,Render text with TheDraw color bitmap fonts
+2026-12-05T03:14:12.92847Z,aluxcat-gui,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T03:15:20.324935Z,capsid-checkpoint,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Captures and restores Firecracker VM state for Capsid checkpoints, forks, and moves."
+2026-12-05T03:16:49.525134Z,waterui-structural-transition,0.0.0,0,0,https://github.com/water-rs/waterui,Structural view transitions for WaterUI: insertion and removal effects and the retained removal contract
+2026-12-05T03:17:15.576998Z,dynamo-lora,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T03:18:05.780513Z,sektron-ssrf,0.1.0,0,0,https://github.com/sektronium/sektron,"Zero-dependency, fail-closed IP address classifier for SSRF defense across IANA special-purpose and exotic ranges."
+2026-12-05T03:19:59.171149Z,bald-aarch64-errata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
