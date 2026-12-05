@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T14:19:59.547479Z,bald-symbol-pattern,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T14:20:14.178645Z,laravel-fcm,0.1.0,0,0,https://github.com/ozkanozcan/laravel-fcm-rust,"OzSuite: Firebase Cloud Messaging (FCM HTTP v1) push notification channel for Laravel Rust, with a framework-independent client"
+2026-12-05T14:21:12.902442Z,laravel-localized-routes,0.1.0,0,0,https://github.com/ozkanozcan/laravel-localized-routes-rust,"OzSuite: Locale URL prefixes, translated routes, language selector helpers and session/cookie redirects for Laravel Rust, a port of mcamara/laravel-localization"
+2026-12-05T14:25:00.616922Z,nclex,0.1.0,0,0,https://github.com/0ndrec/nclex,"Lossless, dialect-aware lexer for CNC (G-code) programs with exact decimal values"
+2026-12-05T14:25:29.445149Z,laravel-fastexcel,0.1.0,0,0,https://github.com/ozkanozcan/laravel-fast-excel-rust,"OzSuite: fast Excel import and export for Laravel Rust: xlsx, csv and ods, streaming rows, multiple sheets, styles and download responses"
+2026-12-05T14:25:50.145592Z,cortexa-aws-chime-sdk-media-pipelines,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHIME-SDK-MEDIA-PIPELINES service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T14:27:15.116671Z,laravel-uuid,0.1.0,0,0,https://github.com/ozkanozcan/laravel-uuid-rust,"OzSuite: UUIDs for Laravel Rust, a port of webpatser/laravel-uuid: versions 1, 3, 4, 5, 6, 7 and 8, binary and SQL Server GUID storage, a validation rule and model key helpers"
+2026-12-05T14:28:14.672727Z,archbook,0.1.0,0,0,https://github.com/Eirik2020/archbook,"Mirrors a crate's module folders as mdBook chapters that include each folder's README, and flags READMEs whose code changed"
+2026-12-05T14:28:57.346131Z,sagax-core,0.1.0,0,0,https://github.com/sourcenetwork/sagax,"SAGAX: Core types, error enum, and host plug traits for the sagax query engine"
+2026-12-05T14:28:59.553965Z,sagax-data,0.1.0,0,0,https://github.com/sourcenetwork/sagax,"SAGAX: String views, validity bitmaps, selection vectors, row layouts, column batches, and normalized sort keys"
+2026-12-05T14:29:00.254502Z,sagax-plan,0.1.0,0,0,https://github.com/sourcenetwork/sagax,"SAGAX: Typed query plans, canonical zero-copy plan builder, plan keys, type checker, and reference evaluator"
+2026-12-05T14:29:01.056974Z,sagax-simd,0.1.0,0,0,https://github.com/sourcenetwork/sagax,SAGAX: Per-CPU-tier hand-written SIMD primitives shared by the interpreter and native tier
+2026-12-05T14:29:03.60456Z,sagax-vm,0.1.0,0,0,https://github.com/sourcenetwork/sagax,"SAGAX: Platform-independent register bytecode, verifier, lowerer, vectorized interpreter, blocking spill operators, and resumable effect driver"
+2026-12-05T14:29:50.121179Z,devdoctor-cli,0.1.2,0,0,https://github.com/Bannawat01/DevDoctor,Local-first developer environment diagnostics CLI.
+2026-12-05T14:29:59.018181Z,bald-wasm-binary,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T14:35:49.59139Z,cortexa-aws-chime-sdk-meetings,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHIME-SDK-MEETINGS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T14:39:50.515547Z,sagax-jit,0.1.0,0,0,https://github.com/sourcenetwork/sagax,"SAGAX: Cranelift native compilation tier, helper table, relocation/trap checker, code tags, and executable memory loader"
+2026-12-05T14:39:58.743327Z,bald-wasm-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T14:41:50.440724Z,hazard3-cli,0.1.3,0,0,https://github.com/jorgeandrecastro/Hazard3,Project generator for the Hazard3 embedded Rust ecosystem.
+2026-12-05T14:42:17.88447Z,laravel-icons,0.1.0,0,0,https://github.com/laravel-rust/crates,"SVG icons for Laravel Rust views: icon sets, default classes and attributes, and an svg() template function"
+2026-12-05T14:42:19.680977Z,laravel-heroicons,0.1.0,0,0,https://github.com/laravel-rust/crates,"Heroicons for Laravel Rust views: all 1,288 icons embedded, rendered with the svg() template function"
+2026-12-05T14:42:25.350901Z,meetrs,0.3.0,0,0,https://github.com/kerryhatcher/meetrs,"Terminal meeting recorder: captures mic + system audio, chunked on natural pauses"
+2026-12-05T14:45:51.620024Z,cortexa-aws-chime-sdk-messaging,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHIME-SDK-MESSAGING service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T14:47:04.220425Z,oxidems,0.2.0,0,0,https://github.com/um-univie/OxideMS,Spectral clustering and SIRIUS-style annotation for mass spectrometry
+2026-12-05T14:47:38.007416Z,clarypt,0.0.1,0,0,https://github.com/Implemit/clarypt,"Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder."
+2026-12-05T14:47:41.221935Z,clarypt-core,0.0.1,0,0,https://github.com/Implemit/clarypt,"Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder."
+2026-12-05T14:47:44.496213Z,clarypt-tls,0.0.1,0,0,https://github.com/Implemit/clarypt,"Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder."
+2026-12-05T14:47:47.712723Z,clarypt-net,0.0.1,0,0,https://github.com/Implemit/clarypt,"Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder."
+2026-12-05T14:47:50.364504Z,clarypt-egress,0.0.1,0,0,https://github.com/Implemit/clarypt,"Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner. The first release replaces this placeholder."
+2026-12-05T14:49:59.605137Z,bald-aarch64-got-relax,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T14:50:12.149789Z,akros,0.0.1,0,0,https://github.com/nicodes/akros,"Placeholder for akros, a CI and repository tool. Not released yet; see the repository."
+2026-12-05T14:50:49.217535Z,sagax-cache,0.1.0,0,0,https://github.com/sourcenetwork/sagax,"SAGAX: Shared lock-free kovan query cache, .sgax segment files, crash recovery, and eviction"
+2026-12-05T14:51:38.646874Z,egret,0.6.0,0,0,https://github.com/indseta/egret,Bevy importer for the Egret Blender addon: turns glTF extras into Bevy and Avian components
+2026-12-05T14:51:49.116245Z,connekt-core,0.1.0,0,0,https://github.com/K0ST/Connekt,"Transport-agnostic bidirectional communication core between PC and mobile/web peers (ADB, usbmuxd, LAN WebSocket)"
+2026-12-05T14:55:53.264503Z,cortexa-aws-chime-sdk-voice,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CHIME-SDK-VOICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T14:57:51.116938Z,baht-text-laravel-rust,0.1.0,0,0,https://github.com/phattarachai/baht-text-rust,"Thai baht amounts in words for Laravel for Rust, as Excel's BAHTTEXT writes them: exact decimals, satang rounding, and a MiniJinja filter"
+2026-12-05T14:58:04.349862Z,laravel-onesignal-channel,0.1.0,0,0,https://github.com/laravel-rust/crates,"OneSignal notification channel for Laravel Rust: push notifications to users, subscriptions, segments and tags"
+2026-12-05T14:58:21.810006Z,precentor,0.0.0,0,0,,"Initial name reservation for Precentor, a plugin-based build and test orchestrator."
+2026-12-05T14:58:24.814106Z,precentor-protocol,0.0.0,0,0,,Initial name reservation for the protocol for communication between Precentor and its plugins.
+2026-12-05T14:58:27.559692Z,precentor-plugin,0.0.0,0,0,,Initial name reservation for the Rust SDK for writing Precentor plugins.
+2026-12-05T14:58:30.292303Z,precentor-cargo,0.0.0,0,0,,Initial name reservation for the Cargo workspace plugin for Precentor.
+2026-12-05T14:58:37.393521Z,farrier-service,0.1.0,0,0,https://gitlab.com/guyjrt/farrier,"Install, start, restart and remove a per-user launchd or systemd job from one value"
+2026-12-05T14:59:58.908836Z,bald-archive-extract,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T15:01:44.670963Z,sagax,0.1.0,0,0,https://github.com/sourcenetwork/sagax,SAGAX: Adaptive Query Engine
+2026-12-05T15:01:47.574175Z,pinpoint-bench,0.1.0,0,0,https://github.com/hachiware-labs/pinpoint-bench,"Measure how little context a code search tool needs to find the code an issue must fix: what an agent with the tool submits and the tokens of tool output, compared task by task with file search"
+2026-12-05T15:03:42.184295Z,blerivo-core,0.1.0-dev.1,0,0,https://github.com/Vestcodes/Blerivo,Wearable protocol codecs for Blerivo
+2026-12-05T15:03:45.266747Z,blerivo-ffi,0.1.0-dev.1,0,0,https://github.com/Vestcodes/Blerivo,"Kotlin, Swift and React Native bindings for blerivo-core"
+2026-12-05T15:04:09.568941Z,embedded-graphics-keyboard,0.1.1,0,0,https://github.com/tes-maker/embedded-graphics-keyboard,"no_std on-screen keyboard and text field widgets for embedded-graphics, driven by buttons or touch"
+2026-12-05T15:04:52.968791Z,superslice-sdk,0.1.0,0,0,https://github.com/superslice-co/superslice-rust,Official Rust library for the Superslice API
+2026-12-05T15:06:05.837722Z,cortexa-aws-cleanrooms,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLEANROOMS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T15:09:58.387327Z,bald-arena-core,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T15:12:11.593675Z,outcome-hip,0.1.0,0,0,https://github.com/Outcome-xyz/outcome-hyperliquid-rs,"Shared Hyperliquid signing, market data and transport"
+2026-12-05T15:12:48.665487Z,outcome-hip3,0.1.0,0,0,https://github.com/Outcome-xyz/outcome-hyperliquid-rs,Discovery and market data for Hyperliquid builder-deployed perpetuals
+2026-12-05T15:12:58.474508Z,outcome-hip4,0.1.0,0,0,https://github.com/Outcome-xyz/outcome-hyperliquid-rs,"Hyperliquid outcome markets, retail trading and optional deployment"
+2026-12-05T15:14:14.276357Z,retiformai,0.0.1,0,0,https://github.com/retiform-labs,Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:14:35.704318Z,retiformlabs,0.0.1,0,0,https://github.com/retiform-labs,Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:14:38.194232Z,retiform-ai,0.0.1,0,0,https://github.com/retiform-labs,Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:14:40.575629Z,retiform-labs,0.0.1,0,0,https://github.com/retiform-labs,Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. See https://retiform.dev
+2026-12-05T15:15:58.501532Z,cortexa-aws-cleanroomsml,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLEANROOMSML service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T15:18:59.683241Z,atomic-write-kit,0.1.0,0,0,https://github.com/WyattAu/atomic-write-kit,"Crash-safe file persistence: sibling temp file, fsync, atomic rename; io errors propagate as Error sources, never swallowed"
+2026-12-05T15:19:58.944808Z,bald-args-gnu-defaults,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T15:20:25.707194Z,cyclic-thermal,0.1.0,0,0,https://github.com/ARelaxedScholar/cyclic-thermal,Formally certified IEC 60853 cyclic and transient thermal bounds for buried power cables under soil uncertainty
