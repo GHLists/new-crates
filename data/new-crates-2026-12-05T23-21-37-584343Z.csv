@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T22:20:20.012338Z,dnskit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/dnskit,"A read-only command-line front end for dnskit: decode a DNS message from hex or a file, and encode a query."
+2026-12-05T22:21:14.815566Z,block_compression_skylines,0.12.0,0,0,https://github.com/maxwag9/block_compression_skylines,"Texture block compression using WGPU compute shader, forked by maxwag9 for the newest wgpu version"
+2026-12-05T22:21:16.904828Z,tabular-io,0.1.1,0,0,https://github.com/mackhankins/tabular-io,"A framework-agnostic, declarative engine for importing tabular data (CSV & XLSX): column mapping, typed coercion, validation, match/resolve, and chunked upserts."
+2026-12-05T22:24:42.701415Z,mimalloc-rich-src-v1,1.15.500,0,0,https://github.com/Techcable/mimalloc-rich.rs,Vendored source code for mimalloc v1
+2026-12-05T22:30:01.425401Z,bald-pe-warning,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T22:33:26.046271Z,high-performance-matching-engine,0.1.1,0,0,https://github.com/0xmrpinheiro/high-performance-matching-engine,In-memory Rust limit order book with price-time priority and partial fills
+2026-12-05T22:35:08.282619Z,typml,0.1.2,0,0,https://github.com/1eedaegon/typml,"Typst math to MathML Core, without the Typst compiler"
+2026-12-05T22:37:05.120078Z,httpkit,0.1.0,0,0,https://github.com/b1tninja-labs/httpkit,"Sans-I/O HTTP/1.1 server core: strict request-head parsing, GET and HEAD, single byte range, persistent connections, path sandbox. No sockets, no dependencies."
+2026-12-05T22:38:36.323705Z,zstdr-accel,0.1.0,0,0,https://github.com/jafreck/zstdr,Minimal audited pointer and SIMD hot-path kernels for zstd-codec
+2026-12-05T22:38:37.490297Z,zstdr-core,0.1.0,0,0,https://github.com/jafreck/zstdr,"Native Rust Zstandard wire types, entropy codecs, and shared primitives"
+2026-12-05T22:38:38.291805Z,zstdr-legacy,0.1.0,0,0,https://github.com/jafreck/zstdr,Native Rust decoders for legacy Zstandard frames
+2026-12-05T22:38:39.471728Z,zstdr-codec,0.1.0,0,0,https://github.com/jafreck/zstdr,Native Rust Zstandard compression and decompression with zero FFI
+2026-12-05T22:38:40.568301Z,zstdr-train,0.1.0,0,0,https://github.com/jafreck/zstdr,Native Rust Zstandard dictionary training
+2026-12-05T22:39:24.258701Z,zstdr,0.1.0,0,0,https://github.com/jafreck/zstdr,Native Rust Zstandard CLI and file streaming with zero FFI
+2026-12-05T22:40:03.236163Z,bald-pool-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T22:40:20.696599Z,httpkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/httpkit,"Command-line front end for httpkit: serve a directory read-only over HTTP/1.1, and check how a raw request would be answered"
+2026-12-05T22:41:51.422147Z,represent,1.0.0,0,0,https://github.com/project-squared/represent,"A fast, native Markdown presentation app written in Rust with live split-pane editing, built-in Vim modal editing, and contrast-aware theming."
+2026-12-05T22:45:33.440973Z,batzar,0.0.0,0,0,,"Placeholder for the Batzar CLI, where AI agents and the people accountable for them coordinate work. Not usable yet."
+2026-12-05T22:49:36.991104Z,openanonymizer-model,0.1.0,0,0,https://github.com/samtin0x/openanonymizer,The judge model of OpenAnonymizer's Full mode: a binary text classifier on ONNX Runtime (CPU)
+2026-12-05T22:49:37.622008Z,openanonymizer-stdnum,0.1.0,0,0,https://github.com/samtin0x/openanonymizer,"Checksum and structure validators for national identifiers, ported from python-stdnum 2.2 (is_valid semantics)"
+2026-12-05T22:49:38.843164Z,openanonymizer-core,0.1.0,0,0,https://github.com/samtin0x/openanonymizer,The OpenAnonymizer rules engine: PII detection and placeholder redaction
+2026-12-05T22:49:41.074938Z,openanonymizer,0.1.0,0,0,https://github.com/samtin0x/openanonymizer,Rules-first PII detection and redaction with deterministic placeholders
+2026-12-05T22:49:41.514001Z,openanonymizer-cli,0.1.0,0,0,https://github.com/samtin0x/openanonymizer,"Command-line interface for OpenAnonymizer: redaction, the golden gate and benchmarks"
+2026-12-05T22:50:00.185818Z,bald-output-lease,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T22:59:58.309483Z,loktar-cli,0.3.0,0,0,https://github.com/sosiman/ia,Rust CLI and AI agent client for LOKTAR — query 2350+ curated AI tools across 91+ tablets
+2026-12-05T22:59:59.143368Z,bald-posix-glob,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T23:00:17.857409Z,osp_sim,0.1.0,0,0,https://github.com/qompassai/light-show,Outside-plant fiber optic link-budget simulation core for Light Show
+2026-12-05T23:04:03.3381Z,arc-gpui-assets,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Default bundled assets for GPUI Kit.
+2026-12-05T23:08:16.105221Z,brushx-reedline,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,In-tree Reedline fork for BrushX line editing
+2026-12-05T23:08:37.006563Z,brushx-parser,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Bash and POSIX shell tokenization and parsing for BrushX
+2026-12-05T23:08:41.345515Z,scupper-engine,0.1.0,0,0,https://github.com/fakiolinho/scupper,"Scupper's own dead-code analysis: parse, index, resolve, reachability for TS/JS, PHP and Python"
+2026-12-05T23:08:47.264307Z,brushx-coreutils-builtins,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Optional BrushX builtins powered by uutils coreutils
+2026-12-05T23:09:03.615995Z,scupper,0.1.0,0,0,https://github.com/fakiolinho/scupper,"Finds dead code in TypeScript/JavaScript, PHP and Python, and removes it with proof"
+2026-12-05T23:09:17.569477Z,brushx-core,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Embeddable shell execution engine for BrushX
+2026-12-05T23:09:34.26371Z,brushx-winnow-args-adapter,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Winnow-args argument parsing adapter for BrushX builtins
+2026-12-05T23:09:37.624913Z,lumen-lvn,0.1.0,0,0,,LVN (lvn-script/1): lumen's deterministic visual-novel script format - reference compiler and evaluator
+2026-12-05T23:10:01.966557Z,bald-ppc64-toc-setup,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T23:10:39.764024Z,keyhound,0.2.0,0,0,https://github.com/legitbizXYZ/keyhound,"High-speed secret, PII, and payment card scanner with in-memory archive support and interactive TUI"
+2026-12-05T23:13:08.225777Z,weir-signals,0.4.0,0,0,https://github.com/Dodaflop1/weir,"Run compiled Weir signals: one set of kernels, two schedules (backtest and live), bit for bit."
+2026-12-05T23:14:09.609466Z,ardor-tui,0.3.0,0,0,https://github.com/NTRanch/ardor,"Ardor maker console: ratatui TUI + line mode over the ardor MCP server (fleet TUI pattern, D-1562)."
+2026-12-05T23:14:39.219451Z,torogao-comfy,0.6.0,0,0,,"The C1 driver for ComfyUI (comfyui-contract-c1): the gen-seat broker's third engine. Declaration validation against the hash-pinned workflow registry, scoped standing approvals and per-job approvals…"
+2026-12-05T23:14:43.628699Z,torogao-coin,0.6.0,0,0,,"Clean-room coin-dynamic systems for the Torogao remake programme: the timed amplitude swing, three-stat preparation economy, and level-scaled resistance measured from RJ318915 (COIN-DYNAMIC.md), rebu…"
+2026-12-05T23:14:53.455041Z,torogao-edit-broker,0.6.0,0,0,,"The edit-route job broker: one primo service owning the ComfyUI edit queue. Implements the facade engine contract (health/jobs/poll/interrupt) over the primo-local edit route, driving edit-local.py a…"
+2026-12-05T23:15:34.675693Z,brushx-clap-adapter,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Clap argument parsing adapter for BrushX builtins
+2026-12-05T23:16:38.523933Z,logsaw,0.0.0,0,0,https://github.com/cberner/logsaw,Log analysis tool
+2026-12-05T23:19:58.790626Z,bald-reloc-ifunc-address,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
