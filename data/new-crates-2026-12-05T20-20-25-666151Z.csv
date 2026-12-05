@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T19:19:05.190573Z,laravel-rust-security-headers,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-security-headers,"Browser security headers for Laravel for Rust applications: a strict Content Security Policy with a nonce per request, HSTS over HTTPS and the cross-origin policies."
+2026-12-05T19:19:13.933344Z,neotales-config-keepass,0.0.0-alpha.0,0,0,https://github.com/neotales/rs-config,"KeePass KDBX configuration source for neotales-config: tree mapping, prefix filters, or explicit UUID mappings"
+2026-12-05T19:19:49.638771Z,krak,0.4.0,0,0,https://github.com/clintval/krak,An addicting set of Kraken-enhancing tools.
+2026-12-05T19:20:00.249919Z,bald-itanium-context,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T19:20:30.597807Z,fatkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/fatkit,"Read-only command-line tool for FAT12/16/32 volume images: info, ls, stat, cat and extract, with JSON output."
+2026-12-05T19:21:40.741484Z,veyrheim-test,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"Test client, JSON-LD/Hydra assertions, and in-memory provider/processor fakes for Veyrheim."
+2026-12-05T19:22:22.715844Z,aggregate-cidr,0.1.0,0,0,https://github.com/MarjovanLier/aggregate-cidr-rs,"Combine IP address blocks (CIDR, ranges, wildcards, netmasks) into the smallest set of CIDR prefixes."
+2026-12-05T19:22:48.257848Z,katar,0.1.0,0,0,https://github.com/maslenn1koff/katar,Portable no_std SIMD for Rust with runtime CPU feature dispatch.
+2026-12-05T19:24:54.844824Z,memscope,0.0.1,0,0,,A long-term memory debugger for AI agents.
+2026-12-05T19:25:53.048863Z,dpapi-store,0.1.0,0,0,https://github.com/rvben/dpapi-store,"Credential files encrypted with Windows DPAPI, from native Windows and from WSL"
+2026-12-05T19:30:02.270219Z,bald-itanium-demangle-print,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T19:30:12.65398Z,salvatore,0.2.0,0,0,https://github.com/8falcone/salvatore,"Fast tensor network contraction path optimizer (greedy, hypergraph partitioning, DP reconfiguration, annealing)"
+2026-12-05T19:30:31.144215Z,efikit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/efikit,"Command-line front end of efikit: read-only dumps of UEFI signature lists, Secure Boot databases, variables and boot options as JSON or a table."
+2026-12-05T19:31:40.753446Z,veyrheim,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,A compile-time JSON-LD / Hydra REST API framework for Rust.
+2026-12-05T19:33:05.612894Z,sample-rate,0.1.0,0,0,https://github.com/jj2218/sample-rate-rs,"Pure-Rust port of libsamplerate (Secret Rabbit Code): sinc, zero-order-hold and linear sample rate converters, bit-exact with the C"
+2026-12-05T19:40:02.369182Z,bald-layout-control,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T19:40:19.814053Z,diskkit-vhdx-cli,0.1.0,0,0,,Partition table of the virtual disk inside one VHDX file: diskkit-cli's inspection over a vhdkit image.
+2026-12-05T19:42:55.396139Z,luna-grpc,0.0.1-alpha.1,0,0,https://github.com/preiter93/luna-grpc,"Load gRPC schemas from proto files, server reflection or descriptor sets, describe them and call any method dynamically"
+2026-12-05T19:46:13.433112Z,mmsat,0.1.0,0,0,https://github.com/ARU-life-sciences/cdet,"Fast tandem-repeat (satellite) array detection, consensus, monomer decomposition and higher-order-repeat structure"
+2026-12-05T19:46:47.605706Z,cdet,0.1.0,0,0,https://github.com/ARU-life-sciences/cdet,Fast centromere detection for eukaryotic genome assemblies
+2026-12-05T19:47:13.68171Z,luna-grpc-mcp,0.0.1-alpha.1,0,0,https://github.com/preiter93/luna-grpc,"MCP server that lets AI agents list, describe and call the methods of any gRPC server"
+2026-12-05T19:48:32.399899Z,flexpool-pq,0.8.0,0,0,https://github.com/hupe1980/flexpool,"flexpool prequalification: the TSOs' operating test (the double-peak curve) as a programme, a second-by-second battery response for rehearsals, and its evaluation as the German PQ conditions evaluate…"
+2026-12-05T19:48:33.030878Z,flexpool-rt,0.8.0,0,0,https://github.com/hupe1980/flexpool,"flexpool's real-time plane, sans I/O: the signed plan as the core checks it, an aFRR controller stepping once a second (TSO target, ramp to 0 on a lost setpoint, manual setpoint, split with backup, P…"
+2026-12-05T19:50:00.272043Z,bald-layout-default-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T19:50:31.082204Z,pekit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/pekit,"Prints a PE file's headers, sections, certificate table and Authenticode digest as JSON, using pekit."
+2026-12-05T19:57:17.947311Z,pqchunter-core,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,"Slim core domain model, Collector trait, and PQC/CNSA 2.0 risk primitives"
+2026-12-05T19:58:07.262614Z,pqchunter-binscan,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,Binary constant and DER OID scanner producing pqchunter-core findings
+2026-12-05T19:58:18.433737Z,pqchunter-cdx,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,CycloneDX 1.6 CBOM serializer built directly on pqchunter-core domain types
+2026-12-05T19:58:31.139202Z,pqchunter-certs,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,X.509 certificate store scanner producing pqchunter-core CertRecord findings
+2026-12-05T19:58:41.669389Z,pqchunter-configs,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,"OpenSSH, OpenSSL, MySQL, and MariaDB configuration collector implementing pqchunter_core::Collector"
+2026-12-05T20:00:03.284848Z,bald-llvm-locate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T20:01:40.554927Z,arc-gpui-web,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_web` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T20:01:42.930523Z,laravel-tenantry,0.1.0,0,0,https://github.com/redhaven-rs/laravel-tenantry,Multi-tenancy for Laravel for Rust.
+2026-12-05T20:03:28.162085Z,hardware-commands,0.1.0,0,0,https://github.com/sunsided/hardware-commands,Traits for chips that take commands (opcode and parameters) instead of exposing registers
+2026-12-05T20:05:00.515575Z,balise-settings,0.1.0-beta.1,0,0,https://github.com/balise-rs/balise,"What balise.toml says of the optional modules, which the CLI reads without building them"
+2026-12-05T20:05:09.469512Z,balise-http,0.1.0-beta.1,0,0,https://github.com/balise-rs/balise,"Calling another service from a Balise route: an HTTP client that never shows its parts, faked in tests"
+2026-12-05T20:06:03.247917Z,cadmpeg-derive,0.7.0,0,0,https://github.com/cadmpeg/cadmpeg,Derive macros for the cadmpeg wire types.
+2026-12-05T20:06:09.868955Z,cadmpeg-codec-edrawings,0.7.0,0,0,https://github.com/cadmpeg/cadmpeg,Inspect and decode SolidWorks eDrawings .eprt and .easm packages.
+2026-12-05T20:06:17.449288Z,cadmpeg-codec-solidedge,0.7.0,0,0,https://github.com/cadmpeg/cadmpeg,Read Solid Edge compound documents.
+2026-12-05T20:06:22.580416Z,cadmpeg-codec-alibre,0.7.0,0,0,https://github.com/cadmpeg/cadmpeg,Inspect and decode Alibre Design AD_PRT part files.
+2026-12-05T20:06:24.183766Z,cadmpeg-codec-ironcad,0.7.0,0,0,https://github.com/cadmpeg/cadmpeg,Read IronCAD scene files.
+2026-12-05T20:09:25.720883Z,secp384k1,0.0.1,0,0,https://github.com/hskang9/secp384k1,A 384-bit Koblitz-style curve y^2 = x^3 + 7 with GLV endomorphism (placeholder release; implementation in progress)
+2026-12-05T20:10:04.459769Z,bald-macho-tbd-syntax,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T20:14:06.222797Z,frn,0.1.0,0,0,https://github.com/Quigleybits/frn,"Fast, security-first Linux terminal file browser, editor, and sandboxed git UI"
+2026-12-05T20:16:32.549687Z,openbutler-protocol,0.0.6,0,0,https://github.com/m4rs1l/openbutler-protocol,"The wire contract between the OpenButler daemon and its clients: frame encoding, action envelopes, and the shared state types."
+2026-12-05T20:19:09.923833Z,noetl-rhai-pure,0.1.0,0,0,https://github.com/noetl/tools,"The deterministic half of NoETL's rhai tool: the pure host functions, the JSON <-> Dynamic bridge and the step scope, shared by the worker's rhai tool and compiled (wasm32) playbooks."
+2026-12-05T20:19:12.539896Z,pqchunter-docker,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,"Docker daemon.json, certs.d, and trust path collector implementing pqchunter_core::Collector"
+2026-12-05T20:20:03.555131Z,bald-merge-eligibility,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.

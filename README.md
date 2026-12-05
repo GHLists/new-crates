@@ -8,69 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:19 UTC
+## Latest list — 2026-12-05 20:20 UTC
 
-New crates published between 2026-12-05 18:21 UTC and 2026-12-05 19:19 UTC.
+New crates published between 2026-12-05 19:19 UTC and 2026-12-05 20:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T19-19-04-032156Z.csv)
+[Full CSV](data/new-crates-2026-12-05T20-20-25-666151Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 18:25:47 | [cortexa-aws-codedeploy](https://crates.io/crates/cortexa-aws-codedeploy) | 0.1.0 | 0 | AWS CODEDEPLOY service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 18:27:24 | [tinytop-types](https://crates.io/crates/tinytop-types) | 0.29.3 | 0 | Shared telemetry, snapshot, and history data types for TinyTop |
-| 2026-12-05 18:27:43 | [tinytop-collectors](https://crates.io/crates/tinytop-collectors) | 0.29.3 | 0 | Native Linux, macOS, and Windows system telemetry collectors for TinyTop |
-| 2026-12-05 18:28:14 | [tinytop-store](https://crates.io/crates/tinytop-store) | 0.29.3 | 0 | Tiered SQLite telemetry history and configuration store for TinyTop |
-| 2026-12-05 18:30:03 | [bald-input-cache-notes](https://crates.io/crates/bald-input-cache-notes) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 18:30:31 | [berkit-cli](https://crates.io/crates/berkit-cli) | 0.1.0 | 0 | The berkit command line: dump BER and DER as a tree, check DER, convert OIDs |
-| 2026-12-05 18:35:49 | [cortexa-aws-codeguru-reviewer](https://crates.io/crates/cortexa-aws-codeguru-reviewer) | 0.1.0 | 0 | AWS CODEGURU-REVIEWER service client and resource abstractions for cortexa-rust… |
-| 2026-12-05 18:40:00 | [bald-input-facts](https://crates.io/crates/bald-input-facts) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 18:40:34 | [vhdkit-cli](https://crates.io/crates/vhdkit-cli) | 0.1.0 | 0 | Command-line front end of vhdkit: a bounded, read-only inspection of one VHDX f… |
-| 2026-12-05 18:44:22 | [drifters-core](https://crates.io/crates/drifters-core) | 0.1.0 | 0 | no_std core types for aided inertial navigation (GNSS/INS): fixed-size linear a… |
-| 2026-12-05 18:44:23 | [drifters-eqf](https://crates.io/crates/drifters-eqf) | 0.1.0 | 0 | Equivariant filter (EqF) for aided inertial navigation, after Fornasier et al.… |
-| 2026-12-05 18:44:24 | [drifters-eskf](https://crates.io/crates/drifters-eskf) | 0.1.0 | 0 | no_std error-state Kalman filter for aided inertial navigation (GNSS/INS): esti… |
-| 2026-12-05 18:44:25 | [drifters-gnss](https://crates.io/crates/drifters-gnss) | 0.1.0 | 0 | GNSS observable processing for aided inertial navigation: robust pseudorange po… |
-| 2026-12-05 18:44:25 | [drifters-interop](https://crates.io/crates/drifters-interop) | 0.1.0 | 0 | Optional adapters between drifters types and third-party navigation crates |
-| 2026-12-05 18:44:48 | [zinc-esplora-client](https://crates.io/crates/zinc-esplora-client) | 0.1.0 | 0 | Zinc-maintained Esplora client with shared pacing and bounded read extensions |
-| 2026-12-05 18:45:13 | [realnative-location](https://crates.io/crates/realnative-location) | 0.1.0-alpha.9 | 0 | RealNative module: the device location, permissions and geocoding (Core Locatio… |
-| 2026-12-05 18:45:16 | [realnative-maps](https://crates.io/crates/realnative-maps) | 0.1.0-alpha.9 | 0 | RealNative module: maps with markers and camera control (Apple MapKit on iOS, G… |
-| 2026-12-05 18:45:18 | [realnative-maps-google](https://crates.io/crates/realnative-maps-google) | 0.1.0-alpha.9 | 0 | RealNative module: Google Maps on iOS for the maps module (Google Maps SDK for… |
-| 2026-12-05 18:45:41 | [cortexa-aws-codeguru-security](https://crates.io/crates/cortexa-aws-codeguru-security) | 0.1.0 | 0 | AWS CODEGURU-SECURITY service client and resource abstractions for cortexa-rust… |
-| 2026-12-05 18:46:14 | [hiss-apple](https://crates.io/crates/hiss-apple) | 0.1.0 | 0 | Secure Enclave custody of static ML-KEM keys for hiss on macOS and iOS, with a… |
-| 2026-12-05 18:46:50 | [crawlapi](https://crates.io/crates/crawlapi) | 0.1.0 | 0 | Turn any web page into clean markdown or structured JSON |
-| 2026-12-05 18:48:11 | [zwire-derive](https://crates.io/crates/zwire-derive) | 0.2.0 | 0 | Dependency-free compile-time WireCodec derive for named Rust structs |
-| 2026-12-05 18:49:24 | [zinc-bdk-esplora](https://crates.io/crates/zinc-bdk-esplora) | 0.1.0 | 0 | Zinc-maintained BDK Esplora adapter for the Zinc Esplora client |
-| 2026-12-05 18:50:00 | [bald-input-policy](https://crates.io/crates/bald-input-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 18:50:20 | [diskkit-cli](https://crates.io/crates/diskkit-cli) | 0.1.0 | 0 | Command-line front end of diskkit: a bounded, read-only look at the partition t… |
-| 2026-12-05 18:51:25 | [hikari-surface](https://crates.io/crates/hikari-surface) | 0.6.5 | 0 | Wire contract for model-free Hikari surfaces: the SurfaceMessage tree, its clos… |
-| 2026-12-05 18:51:25 | [veyrheim-core](https://crates.io/crates/veyrheim-core) | 0.1.0 | 0 | Transport- and persistence-agnostic core types, metadata, and state provider/pr… |
-| 2026-12-05 18:51:55 | [veyrheim-macros](https://crates.io/crates/veyrheim-macros) | 0.1.0 | 0 | Procedural macros (#[derive(ApiResource)], filters, properties, operations) for… |
-| 2026-12-05 18:52:05 | [arael-gpu](https://crates.io/crates/arael-gpu) | 0.10.0 | 0 | arael's GPU runtime and kernels for CUDA, HIP and Metal: the block supernodal C… |
-| 2026-12-05 18:52:24 | [veyrheim-jsonld](https://crates.io/crates/veyrheim-jsonld) | 0.1.0 | 0 | JSON-LD serialization/deserialization, @context generation, and Hydra vocabular… |
-| 2026-12-05 18:53:18 | [veyrheim-cache](https://crates.io/crates/veyrheim-cache) | 0.1.0 | 0 | HTTP caching (ETag, Last-Modified, Cache-Control, Vary) and IRI-based invalidat… |
-| 2026-12-05 18:53:53 | [zwire-wasm](https://crates.io/crates/zwire-wasm) | 0.2.0 | 0 | A wasm-bindgen transport for a zwire scope |
-| 2026-12-05 18:54:03 | [veyrheim-orm](https://crates.io/crates/veyrheim-orm) | 0.1.0 | 0 | Reusable ORM query, filter, ordering, pagination, and IRI resolution helpers fo… |
-| 2026-12-05 18:55:35 | [drifters-proto](https://crates.io/crates/drifters-proto) | 0.1.0 | 0 | no_std protobuf serialization for drifters aided-inertial-navigation types |
-| 2026-12-05 18:56:37 | [zuplo-sdk](https://crates.io/crates/zuplo-sdk) | 0.0.1 | 0 | Zuplo SDK for Rust. No code yet. |
-| 2026-12-05 18:59:37 | [mastr](https://crates.io/crates/mastr) | 0.0.1 | 0 | The German Marktstammdatenregister (MaStR) for Rust: the public full export and… |
-| 2026-12-05 19:00:01 | [bald-input-prefetch](https://crates.io/crates/bald-input-prefetch) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 19:00:31 | [ntfskit-cli](https://crates.io/crates/ntfskit-cli) | 0.1.0 | 0 | Read-only command-line front end of ntfskit: info, ls, stat, cat and extract on… |
-| 2026-12-05 19:02:08 | [tgs-cli](https://crates.io/crates/tgs-cli) | 1.1.0 | 0 | A secure, cross-platform Telegram notification CLI |
-| 2026-12-05 19:02:12 | [arc-gpui-macos](https://crates.io/crates/arc-gpui-macos) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_macos` crate (gpui-pre snapshot of zed@f126… |
-| 2026-12-05 19:04:43 | [truegrad](https://crates.io/crates/truegrad) | 0.1.0 | 0 | Eager f32 tensors whose forward values and gradients match PyTorch |
-| 2026-12-05 19:06:57 | [veyrheim-openapi](https://crates.io/crates/veyrheim-openapi) | 0.1.0 | 0 | OpenAPI 3.1 and JSON-LD-flavored JSON Schema generation from Veyrheim metadata. |
-| 2026-12-05 19:07:31 | [shotsmith-core](https://crates.io/crates/shotsmith-core) | 0.1.0 | 0 | Shotsmith render core: project model, layout and renderer for App Store and Goo… |
-| 2026-12-05 19:07:49 | [shotsmith-cli](https://crates.io/crates/shotsmith-cli) | 0.1.0 | 0 | The shotsmith command line: render App Store and Google Play screenshots from a… |
-| 2026-12-05 19:07:54 | [public-ai-install](https://crates.io/crates/public-ai-install) | 0.0.86 | 0 | Download the public AI pack |
-| 2026-12-05 19:09:01 | [shotsmith-editor](https://crates.io/crates/shotsmith-editor) | 0.1.0 | 0 | The Shotsmith desktop editor: compose App Store and Google Play screenshots wit… |
-| 2026-12-05 19:09:02 | [knowledge-architect-worktree-pool](https://crates.io/crates/knowledge-architect-worktree-pool) | 0.0.0 | 0 | Placeholder of a crate of knowledge-architect, published at its next release |
-| 2026-12-05 19:10:00 | [bald-input-probe-digests](https://crates.io/crates/bald-input-probe-digests) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 19:10:31 | [wimkit-cli](https://crates.io/crates/wimkit-cli) | 0.1.0 | 0 | Inspect a Windows Imaging (WIM) file with wimkit: header, resources and XML sum… |
-| 2026-12-05 19:11:40 | [veyrheim-http](https://crates.io/crates/veyrheim-http) | 0.1.0 | 0 | HTTP transport layer, request pipelines, content negotiation, and state registr… |
-| 2026-12-05 19:14:21 | [rind-digest](https://crates.io/crates/rind-digest) | 0.11.0 | 0 | RustCrypto's digest 0.11 traits on rind |
-| 2026-12-05 19:14:44 | [rind-aead](https://crates.io/crates/rind-aead) | 0.6.0 | 0 | RustCrypto's aead 0.6 traits on rind |
-| 2026-12-05 19:15:11 | [rind-signature](https://crates.io/crates/rind-signature) | 3.0.0 | 0 | RustCrypto's signature 3 traits on rind |
-| 2026-12-05 19:16:28 | [polonaise-x](https://crates.io/crates/polonaise-x) | 1.0.0 | 0 | Implementation of dancing links for exact cover aka Knuth's algorithm X |
-| 2026-12-05 19:18:23 | [neotales-config](https://crates.io/crates/neotales-config) | 0.0.0-alpha.0 | 0 | Process-local configuration: ordered sources merged into one immutable, typed s… |
+| 2026-12-05 19:19:05 | [laravel-rust-security-headers](https://crates.io/crates/laravel-rust-security-headers) | 0.1.0 | 0 | Browser security headers for Laravel for Rust applications: a strict Content Se… |
+| 2026-12-05 19:19:13 | [neotales-config-keepass](https://crates.io/crates/neotales-config-keepass) | 0.0.0-alpha.0 | 0 | KeePass KDBX configuration source for neotales-config: tree mapping, prefix fil… |
+| 2026-12-05 19:19:49 | [krak](https://crates.io/crates/krak) | 0.4.0 | 0 | An addicting set of Kraken-enhancing tools. |
+| 2026-12-05 19:20:00 | [bald-itanium-context](https://crates.io/crates/bald-itanium-context) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 19:20:30 | [fatkit-cli](https://crates.io/crates/fatkit-cli) | 0.1.0 | 0 | Read-only command-line tool for FAT12/16/32 volume images: info, ls, stat, cat… |
+| 2026-12-05 19:21:40 | [veyrheim-test](https://crates.io/crates/veyrheim-test) | 0.1.0 | 0 | Test client, JSON-LD/Hydra assertions, and in-memory provider/processor fakes f… |
+| 2026-12-05 19:22:22 | [aggregate-cidr](https://crates.io/crates/aggregate-cidr) | 0.1.0 | 0 | Combine IP address blocks (CIDR, ranges, wildcards, netmasks) into the smallest… |
+| 2026-12-05 19:22:48 | [katar](https://crates.io/crates/katar) | 0.1.0 | 0 | Portable no_std SIMD for Rust with runtime CPU feature dispatch. |
+| 2026-12-05 19:24:54 | [memscope](https://crates.io/crates/memscope) | 0.0.1 | 0 | A long-term memory debugger for AI agents. |
+| 2026-12-05 19:25:53 | [dpapi-store](https://crates.io/crates/dpapi-store) | 0.1.0 | 0 | Credential files encrypted with Windows DPAPI, from native Windows and from WSL |
+| 2026-12-05 19:30:02 | [bald-itanium-demangle-print](https://crates.io/crates/bald-itanium-demangle-print) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 19:30:12 | [salvatore](https://crates.io/crates/salvatore) | 0.2.0 | 0 | Fast tensor network contraction path optimizer (greedy, hypergraph partitioning… |
+| 2026-12-05 19:30:31 | [efikit-cli](https://crates.io/crates/efikit-cli) | 0.1.0 | 0 | Command-line front end of efikit: read-only dumps of UEFI signature lists, Secu… |
+| 2026-12-05 19:31:40 | [veyrheim](https://crates.io/crates/veyrheim) | 0.1.0 | 0 | A compile-time JSON-LD / Hydra REST API framework for Rust. |
+| 2026-12-05 19:33:05 | [sample-rate](https://crates.io/crates/sample-rate) | 0.1.0 | 0 | Pure-Rust port of libsamplerate (Secret Rabbit Code): sinc, zero-order-hold and… |
+| 2026-12-05 19:40:02 | [bald-layout-control](https://crates.io/crates/bald-layout-control) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 19:40:19 | [diskkit-vhdx-cli](https://crates.io/crates/diskkit-vhdx-cli) | 0.1.0 | 0 | Partition table of the virtual disk inside one VHDX file: diskkit-cli's inspect… |
+| 2026-12-05 19:42:55 | [luna-grpc](https://crates.io/crates/luna-grpc) | 0.0.1-alpha.1 | 0 | Load gRPC schemas from proto files, server reflection or descriptor sets, descr… |
+| 2026-12-05 19:46:13 | [mmsat](https://crates.io/crates/mmsat) | 0.1.0 | 0 | Fast tandem-repeat (satellite) array detection, consensus, monomer decompositio… |
+| 2026-12-05 19:46:47 | [cdet](https://crates.io/crates/cdet) | 0.1.0 | 0 | Fast centromere detection for eukaryotic genome assemblies |
+| 2026-12-05 19:47:13 | [luna-grpc-mcp](https://crates.io/crates/luna-grpc-mcp) | 0.0.1-alpha.1 | 0 | MCP server that lets AI agents list, describe and call the methods of any gRPC… |
+| 2026-12-05 19:48:32 | [flexpool-pq](https://crates.io/crates/flexpool-pq) | 0.8.0 | 0 | flexpool prequalification: the TSOs' operating test (the double-peak curve) as… |
+| 2026-12-05 19:48:33 | [flexpool-rt](https://crates.io/crates/flexpool-rt) | 0.8.0 | 0 | flexpool's real-time plane, sans I/O: the signed plan as the core checks it, an… |
+| 2026-12-05 19:50:00 | [bald-layout-default-names](https://crates.io/crates/bald-layout-default-names) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 19:50:31 | [pekit-cli](https://crates.io/crates/pekit-cli) | 0.1.0 | 0 | Prints a PE file's headers, sections, certificate table and Authenticode digest… |
+| 2026-12-05 19:57:17 | [pqchunter-core](https://crates.io/crates/pqchunter-core) | 0.0.1 | 0 | Slim core domain model, Collector trait, and PQC/CNSA 2.0 risk primitives |
+| 2026-12-05 19:58:07 | [pqchunter-binscan](https://crates.io/crates/pqchunter-binscan) | 0.0.1 | 0 | Binary constant and DER OID scanner producing pqchunter-core findings |
+| 2026-12-05 19:58:18 | [pqchunter-cdx](https://crates.io/crates/pqchunter-cdx) | 0.0.1 | 0 | CycloneDX 1.6 CBOM serializer built directly on pqchunter-core domain types |
+| 2026-12-05 19:58:31 | [pqchunter-certs](https://crates.io/crates/pqchunter-certs) | 0.0.1 | 0 | X.509 certificate store scanner producing pqchunter-core CertRecord findings |
+| 2026-12-05 19:58:41 | [pqchunter-configs](https://crates.io/crates/pqchunter-configs) | 0.0.1 | 0 | OpenSSH, OpenSSL, MySQL, and MariaDB configuration collector implementing pqchu… |
+| 2026-12-05 20:00:03 | [bald-llvm-locate](https://crates.io/crates/bald-llvm-locate) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 20:01:40 | [arc-gpui-web](https://crates.io/crates/arc-gpui-web) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_web` crate (gpui-pre snapshot of zed@f12695… |
+| 2026-12-05 20:01:42 | [laravel-tenantry](https://crates.io/crates/laravel-tenantry) | 0.1.0 | 0 | Multi-tenancy for Laravel for Rust. |
+| 2026-12-05 20:03:28 | [hardware-commands](https://crates.io/crates/hardware-commands) | 0.1.0 | 0 | Traits for chips that take commands (opcode and parameters) instead of exposing… |
+| 2026-12-05 20:05:00 | [balise-settings](https://crates.io/crates/balise-settings) | 0.1.0-beta.1 | 0 | What balise.toml says of the optional modules, which the CLI reads without buil… |
+| 2026-12-05 20:05:09 | [balise-http](https://crates.io/crates/balise-http) | 0.1.0-beta.1 | 0 | Calling another service from a Balise route: an HTTP client that never shows it… |
+| 2026-12-05 20:06:03 | [cadmpeg-derive](https://crates.io/crates/cadmpeg-derive) | 0.7.0 | 0 | Derive macros for the cadmpeg wire types. |
+| 2026-12-05 20:06:09 | [cadmpeg-codec-edrawings](https://crates.io/crates/cadmpeg-codec-edrawings) | 0.7.0 | 0 | Inspect and decode SolidWorks eDrawings .eprt and .easm packages. |
+| 2026-12-05 20:06:17 | [cadmpeg-codec-solidedge](https://crates.io/crates/cadmpeg-codec-solidedge) | 0.7.0 | 0 | Read Solid Edge compound documents. |
+| 2026-12-05 20:06:22 | [cadmpeg-codec-alibre](https://crates.io/crates/cadmpeg-codec-alibre) | 0.7.0 | 0 | Inspect and decode Alibre Design AD_PRT part files. |
+| 2026-12-05 20:06:24 | [cadmpeg-codec-ironcad](https://crates.io/crates/cadmpeg-codec-ironcad) | 0.7.0 | 0 | Read IronCAD scene files. |
+| 2026-12-05 20:09:25 | [secp384k1](https://crates.io/crates/secp384k1) | 0.0.1 | 0 | A 384-bit Koblitz-style curve y^2 = x^3 + 7 with GLV endomorphism (placeholder… |
+| 2026-12-05 20:10:04 | [bald-macho-tbd-syntax](https://crates.io/crates/bald-macho-tbd-syntax) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 20:14:06 | [frn](https://crates.io/crates/frn) | 0.1.0 | 0 | Fast, security-first Linux terminal file browser, editor, and sandboxed git UI |
+| 2026-12-05 20:16:32 | [openbutler-protocol](https://crates.io/crates/openbutler-protocol) | 0.0.6 | 0 | The wire contract between the OpenButler daemon and its clients: frame encoding… |
+| 2026-12-05 20:19:09 | [noetl-rhai-pure](https://crates.io/crates/noetl-rhai-pure) | 0.1.0 | 0 | The deterministic half of NoETL's rhai tool: the pure host functions, the JSON… |
+| 2026-12-05 20:19:12 | [pqchunter-docker](https://crates.io/crates/pqchunter-docker) | 0.0.1 | 0 | Docker daemon.json, certs.d, and trust path collector implementing pqchunter_co… |
+| 2026-12-05 20:20:03 | [bald-merge-eligibility](https://crates.io/crates/bald-merge-eligibility) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
