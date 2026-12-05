@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-04T23:19:55.268717Z,ai-router-shared,0.1.0,0,0,https://github.com/juanmaneo/ai-router-rs,Types and the routing scorer shared between the ai-router server and the router-model tool
+2026-12-04T23:19:59.225253Z,bald-process-lifetime,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T23:20:28.186138Z,ancient-constrain,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Std-only constrained decoding: a JSON Schema subset compiler, the Qwen XML tool-call grammar, a byte-level matcher and token masks (ADR-0013)"
+2026-12-04T23:20:29.05183Z,ancient-model,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Inkling graph + config, router semantics (R01/R02/R17)"
+2026-12-04T23:20:42.330861Z,ancient-converter,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Offline HF snapshot -> container converter (D02, R14)"
+2026-12-04T23:20:55.552772Z,kiri-migemo,0.1.2,0,0,https://github.com/yukimemi/kiri,Migemo romaji-to-regex engine used by kiri (vendored from oguna/rustmigemo)
+2026-12-04T23:21:00.002065Z,ai-router-model,0.1.0,0,0,https://github.com/juanmaneo/ai-router-rs,"Fits, evaluates and exports the ai-router scoring weights (linear model, CPU)"
+2026-12-04T23:21:10.158864Z,kiri-core,0.1.2,0,0,https://github.com/yukimemi/kiri,Progressive asynchronous search engine for kiri
+2026-12-04T23:21:14.833507Z,kiri-protocol,0.1.2,0,0,https://github.com/yukimemi/kiri,Framed MessagePack protocol for the kiri search worker
+2026-12-04T23:21:45.87542Z,kiri-cli,0.1.2,0,0,https://github.com/yukimemi/kiri,Terminal and Neovim worker for the progressive kiri fuzzy finder
+2026-12-04T23:22:11.485091Z,ai-router-rs,0.1.0,0,0,https://github.com/juanmaneo/ai-router-rs,OpenAI-compatible router with configurable Ollama and cloud providers
+2026-12-04T23:24:16.798856Z,tcscrc,0.1.0,0,0,https://github.com/vomlehn/tcscrc,"Every CRC: the reveng catalogue's algorithms by name or alias, and any other by its parameters, of any width from 1 to 128 bits; no_std and allocation-free"
+2026-12-04T23:24:44.740988Z,capsid-file,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,Bounded file snapshots and descriptor-rooted writes behind capsid cp.
+2026-12-04T23:29:59.669219Z,bald-ragged-table,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T23:30:04.239364Z,ancient-engine,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"Prefill/decode loops, KV, speculation, sampling (D01)"
+2026-12-04T23:30:51.445683Z,electr-flow,0.1.0,0,0,https://github.com/ml-rust/electr,Y-bus admittance matrix assembly and Newton-Raphson and Fast-Decoupled AC power flow on numr
+2026-12-04T23:31:19.182175Z,rightkit-vault-wasm,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"WebAssembly binding of the RightPass vault core for the web vault (W3-06, W3-07): the exact surface of web/src/crypto/pkg.d.ts (VaultCore, generate_password, abi_version, kdf_capacity_kib) and web/sr…"
+2026-12-04T23:31:23.097297Z,electr-fault,0.1.0,0,0,https://github.com/ml-rust/electr,"IEC 60909 symmetrical and asymmetrical short-circuit analysis via positive, negative, and zero sequence Z-bus on numr"
+2026-12-04T23:34:58.177751Z,polytext,0.1.1,0,0,,"A complete text engine in Rust: markup styles, BiDi, shaping, layout, SDF atlas, mesh, rendering, selection and editing"
+2026-12-04T23:36:47.782234Z,capsid-client,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The HTTP client for the Capsid daemon API, over its Unix socket, HTTPS, or SSH."
+2026-12-04T23:39:59.027323Z,bald-range-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T23:40:20.770503Z,ancient-gpu,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,Phase E device tier: bit-identical CUDA mirrors of the bf16/NVFP4 kernels (ADR-0008)
+2026-12-04T23:40:43.025151Z,groover,1.0.0,0,0,https://github.com/delta-orchid/groover,"A lightweight desktop DJ mixing and audio transition tool with BPM detection, time-stretching, and MP3 export"
+2026-12-04T23:41:36.957567Z,electr-protect,0.1.0,0,0,https://github.com/ml-rust/electr,"Cable sizing and voltage-drop checks, IEC 60255 inverse-time overcurrent relay curves and grading coordination, and deterministic Single-Line Diagram SVG export"
+2026-12-04T23:44:27.970845Z,wspeyes,0.1.0,0,0,https://github.com/roblillack/wspeyes,"South Park eyes that follow the pointer, as a Wayland iconlet (port of speyes)"
+2026-12-04T23:45:50.119781Z,laravel-rust-cache-query,0.1.0,0,0,https://github.com/atldays/laravel-rust-cache-query,"Opt-in query result caching for Laravel Rust with tags, invalidation, and cache locks"
+2026-12-04T23:46:50.971653Z,fabric_recorder,0.1.0,0,0,https://github.com/Wyrdloom/FabricRecorder,"Video recording for Fabric apps: frames piped to ffmpeg, paced, with a soundtrack and a poster."
+2026-12-04T23:48:18.03987Z,ctl-fixture,0.8.0-rc.8,0,0,https://github.com/victor-software-house/ctl-core,Temporary fixture trees and declarative git repositories for Rust integration tests
+2026-12-04T23:48:45.174375Z,device-daemon-core,0.0.2,0,0,,Reusable async daemon and MQTT infrastructure for device clients
+2026-12-04T23:49:27.937208Z,electr,0.1.0,0,0,https://github.com/ml-rust/electr,"Pure-Rust electrical engineering library: power network modeling, AC power flow and IEC 60909 fault analysis on numr, cable sizing, protection coordination, and SLD SVG export"
+2026-12-04T23:49:41.351609Z,olai-stack-host,0.0.1,0,0,https://github.com/open-lakehouse/trestle,"The trestle environment host: the one object a CLI, desktop app or server holds to run, bind and deploy environments, over olai-stack-runtime, -state and -topology"
+2026-12-04T23:49:58.475002Z,bald-relink-cost,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-04T23:50:35.92273Z,laravel-rust-mcp-oauth,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-mcp-oauth,"OAuth 2.1 sign-in for Model Context Protocol (MCP) servers in Laravel for Rust: discovery, client registration (CIMD and DCR), an approval page, rotating tokens and route middleware. Community packag…"
+2026-12-04T23:50:52.550108Z,ancient-server,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,OpenAI-compatible Axum server (D05)
+2026-12-04T23:52:29.556541Z,capsid-egress,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Controls what Capsid guests reach on the network: access policies, grants, the egress gateway, and a pinning DNS resolver."
+2026-12-04T23:52:30.587903Z,capsid-guest,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Code that the Capsid guest programs share: boot configuration, the host channel, and atomic files."
+2026-12-04T23:54:09.009609Z,visualci-gallery,0.1.0,0,0,https://github.com/DocSpring/visualci,"A screenshots page from VisualCI's public gallery, rendered in Rust (or an Askama template) and hydrated by the visualci-gallery script."
+2026-12-04T23:55:55.224909Z,fabric_wav,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,Fabric Media's WAV (RIFF WAVE) decoder: PCM and floating point samples.
+2026-12-04T23:55:58.972511Z,fabric_flac,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's FLAC decoder, in Rust with no dependencies."
+2026-12-04T23:56:02.751844Z,fabric_ogg,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's Ogg container reader: pages checked by their CRCs, packets put back together per stream."
+2026-12-04T23:59:05.508246Z,mepr-core,0.1.0,0,0,https://github.com/ml-rust/mepr,"Canonical SI MEP types, ASHRAE psychrometrics, fluid/duct/pipe/envelope primitives, and config-driven regional climate and design packs"
+2026-12-04T23:59:59.142753Z,bald-relink-reason,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T00:00:04.211894Z,fabric_vorbis,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's Vorbis decoder, in Rust with no dependencies."
+2026-12-05T00:01:11.268034Z,ancient,0.1.0,0,0,https://code.sylvanfoundry.com/sentientforest/ancient,"MoE LLM inference for old x86 and Apple Silicon hosts, experts streamed from SSD: generate, chat, bench, verify, convert, and an OpenAI-compatible server"
+2026-12-05T00:01:37.499751Z,animateqr,0.1.0,0,0,https://github.com/Rasaboun/animateqr,"QR codes that scan, look good, and come out the same everywhere: basic, art (picture blended in) and animated."
+2026-12-05T00:01:39.383723Z,animateqr-cli,0.1.0,0,0,https://github.com/Rasaboun/animateqr,"Command-line tool for animateqr: basic, art and animated QR codes, checked after writing."
+2026-12-05T00:05:46.209284Z,laravel-rust-api-tokens,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-api-tokens,Personal API tokens for Laravel for Rust applications: bearer tokens with abilities and an expiry.
+2026-12-05T00:06:36.23046Z,capsid-database,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The schema version check, record encoding, errors, targets, and transaction helpers that Capsid's SQLite databases share."
+2026-12-05T00:07:59.7716Z,kerb-sdk,0.1.0,0,0,https://github.com/kerb-trade/kerb-sdk,Zero-dependency Rust SDK for Kerb (kerb.trade) — Solana's ultra-low-CU 32-asset multi-maker clearing hub & atomic any-asset SPL / Token-2022 flash loans.
+2026-12-05T00:08:38.326799Z,sawmill,0.1.0,0,0,https://github.com/ogital-net/sawmill,Background logging for the log facade with a bounded queue and pluggable appenders
+2026-12-05T00:09:58.618376Z,bald-resolve-lazy-buffers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T00:10:04.003645Z,fabric_opus,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's Opus decoder (RFC 6716 with RFC 8251's fixes): SILK, CELT and hybrid, ported to safe Rust."
+2026-12-05T00:10:47.617485Z,mepr-thermal,0.1.0,0,0,https://github.com/ml-rust/mepr,"Building envelope steady-state and ASHRAE Radiant Time Series (RTS) 24-hour cooling/heating load solver, solar irradiation, and OTTV/RTTV thermal transfer checks"
+2026-12-05T00:10:53.151112Z,grammr,0.1.0,0,0,https://github.com/a1v0lut10n/grammr,"A performance-focused LR/GLR parser generator: grammars in, self-contained Rust parsers out."
+2026-12-05T00:15:48.366647Z,wbatticon,0.1.0,0,0,https://github.com/roblillack/wbatticon,"Battery status/charging indicator for Wayland, shown as a minimized window's icon (port of xbatticon)"
+2026-12-05T00:16:17.166594Z,capsid-authority,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The Capsid controller's SQLite database, replicated between controllers over Raft."
