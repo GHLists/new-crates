@@ -1,0 +1,37 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T06:18:32.631871Z,oxblade-fa,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-icon-sets,Font Awesome Free icons for oxblade
+2026-12-05T06:20:37.274222Z,recipher-macros,0.1.0,0,0,,Reserved package name for future release
+2026-12-05T06:23:06.695151Z,modbus-kit,0.0.1,0,0,https://github.com/hupe1980/modbus-kit,"Modbus for Rust, sans-I/O and no_std: starting with the RTU CRC-16"
+2026-12-05T06:24:36.793762Z,capsid-daemon,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Wires the Capsid host service together: the daemon, its periodic work, helper processes, and doctor checks."
+2026-12-05T06:27:15.675079Z,vaeljs-lite,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,"Command-line ECMAScript runtime for VaelJS Lite, built on QuickJS"
+2026-12-05T06:29:19.198555Z,oxblade-lucide-lab,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-icon-sets,SVG icons from Lucide Lab 0.2.0 for oxblade.
+2026-12-05T06:30:26.054778Z,crosswire-core,0.1.0,0,0,https://github.com/kjmin-dev/xwire,"Zero-global scoped push-pull reactive arena with Copy handles, forward-only unwatched links, and zero-deadlock SyncScope"
+2026-12-05T06:30:28.084233Z,crosswire-collections,0.1.0,0,0,https://github.com/kjmin-dev/xwire,"Zero-dependency, no_std-compatible exact incremental 2-level Chunked B-Tree with O(1) Top-K boundary pruning"
+2026-12-05T06:30:30.457346Z,crosswire-tx,0.1.0,0,0,https://github.com/kjmin-dev/xwire,"Rebaseable optimistic mutation layers, RAII auto-revert guards, atomic zero-flicker settle, and STM read-verify drafts for crosswire-core"
+2026-12-05T06:30:32.59916Z,crosswire-protocol,0.1.0,0,0,https://github.com/kjmin-dev/xwire,"Open wire protocols, zero-dependency JSON hydration, ExternalSource, SyncBridge, and Inspector hooks compatible with @xwire/core"
+2026-12-05T06:30:35.399758Z,crosswire,0.1.0,0,0,https://github.com/kjmin-dev/xwire,"Zero-dependency, no_std-compatible transactional reactive state engine: scoped push-pull arena, rebaseable optimistic layers + STM drafts, exact incremental Top-K collections, and open @xwire/core wi…"
+2026-12-05T06:31:02.13526Z,recipher-sys,0.1.0,0,0,,Reserved package name for future release
+2026-12-05T06:31:28.377417Z,warmi,0.1.0,0,0,https://github.com/aprogramq/warmi,A windows app for adjusting display brightness and temperature
+2026-12-05T06:32:46.133582Z,capsid,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,Universal workload orchestrator.
+2026-12-05T06:33:01.232727Z,turbodot-wgpu-core-deps-linux-android-bsd,31.0.1,0,0,https://github.com/nokola/wgpu,"Feature unification helper crate for the Linux/Android/BSD platforms, for turbodot-wgpu"
+2026-12-05T06:33:02.214716Z,turbodot-wgpu-core-deps-windows,31.0.1,0,0,https://github.com/nokola/wgpu,"Feature unification helper crate for the Windows/Linux/Android platforms, for turbodot-wgpu"
+2026-12-05T06:36:06.156496Z,ebics-kit,0.0.1,0,0,https://github.com/hupe1980/ebics-kit,"EBICS 3.0 (H005) for Rust: the customer side of the bank channel, sans-I/O; starting with order IDs"
+2026-12-05T06:37:49.923439Z,vaeljs-core,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,"Embeddable ECMAScript module runtime built on Deno's V8 bindings, with erasable TypeScript"
+2026-12-05T06:40:33.489162Z,boltz-iam-derive,0.1.0,0,0,https://github.com/boltz-one/rust,Derive macros (#[derive(Action)]) for boltz-iam
+2026-12-05T06:40:54.605481Z,boltz-iam,0.1.0,0,0,https://github.com/boltz-one/rust,"Identity and access management: pure authorization core (principal/resource/action/decision), layered PDP with ACL/RBAC/ABAC/PBAC/ReBAC/CapBAC, data filtering, authentication, STS, IAM control plane…"
+2026-12-05T06:42:34.052892Z,capsid-agent,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,The init process and application supervisor that runs as PID 1 in every Capsid guest.
+2026-12-05T06:42:39.473956Z,recipher-proxy,0.1.0,0,0,,Reserved package name for future release
+2026-12-05T06:45:34.34348Z,wavegraph-vibefm,0.0.0,0,0,,A playable WaveGraph 303 instrument built with the VIBE FM SDK
+2026-12-05T06:48:18.14858Z,vaeljs,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,Command-line ECMAScript and erasable TypeScript runtime built on vaeljs-core
+2026-12-05T06:50:49.188735Z,ottertrail,0.1.0,0,0,https://github.com/ottertrail/ottertrail-rust,Rust SDK for Ottertrail: sign user IDs on your server.
+2026-12-05T06:51:54.316627Z,fourfaam-dice-engine,0.1.0,0,0,https://github.com/mohammad-hasanzadeh89/fourfaam-dice-engine,Deterministic dice and mathematical engine for Rust and WebAssembly
+2026-12-05T06:53:19.271968Z,capsid-builder,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,Unpacks OCI images into root filesystem disks inside a Capsid builder VM.
+2026-12-05T06:55:24.416164Z,laravel-rust-multitenancy,0.1.0,0,0,https://github.com/yousefkadah/laravel-rust-multitenancy,"Automatic multi-tenancy for Laravel Rust: a database per tenant (or a shared one), with cache, files, queues and logs that follow the tenant. Community package, not affiliated with Laravel."
+2026-12-05T07:00:07.617851Z,recipher-sdk,0.1.0,0,0,,Reserved package name for future release
+2026-12-05T07:03:13.937268Z,capsid-workspace,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,The guest service that stores Capsid's shared workspaces and serves them over confined SFTP sessions.
+2026-12-05T07:08:11.429883Z,rupirate-permission,0.2.0,0,0,https://github.com/SaadMajeed565/rupirate,"Database-backed roles and permissions with checks, route middleware, and audit logging, for Laravel Rust. Inspired by spatie/laravel-permission."
+2026-12-05T07:12:33.89574Z,cargo-utility-section,0.6.0,0,0,https://git.sr.ht/~scwork/utility-section,Store general data on bare metal
+2026-12-05T07:16:18.762346Z,lcms-core,0.1.0,0,0,https://github.com/chikien276/lcms-rs,Little-CMS 2 color management engine ported to Rust (no_std + alloc)
+2026-12-05T07:16:34.251573Z,lcms-std,0.1.0,0,0,https://github.com/chikien276/lcms-rs,"std layer for lcms-core: file I/O, clock, optional rayon threading, CLI tools"
+2026-12-05T07:16:41.644099Z,lcms-wasm,0.1.0,0,0,https://github.com/chikien276/lcms-rs,wasm-bindgen JS API for lcms-core
+2026-12-05T07:18:05.806376Z,recipher-client,0.1.0,0,0,,Reserved package name for future release
