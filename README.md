@@ -8,62 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 20:20 UTC
+## Latest list — 2026-12-05 21:21 UTC
 
-New crates published between 2026-12-05 19:19 UTC and 2026-12-05 20:20 UTC.
+New crates published between 2026-12-05 20:20 UTC and 2026-12-05 21:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T20-20-25-666151Z.csv)
+[Full CSV](data/new-crates-2026-12-05T21-21-05-361094Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 19:19:05 | [laravel-rust-security-headers](https://crates.io/crates/laravel-rust-security-headers) | 0.1.0 | 0 | Browser security headers for Laravel for Rust applications: a strict Content Se… |
-| 2026-12-05 19:19:13 | [neotales-config-keepass](https://crates.io/crates/neotales-config-keepass) | 0.0.0-alpha.0 | 0 | KeePass KDBX configuration source for neotales-config: tree mapping, prefix fil… |
-| 2026-12-05 19:19:49 | [krak](https://crates.io/crates/krak) | 0.4.0 | 0 | An addicting set of Kraken-enhancing tools. |
-| 2026-12-05 19:20:00 | [bald-itanium-context](https://crates.io/crates/bald-itanium-context) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 19:20:30 | [fatkit-cli](https://crates.io/crates/fatkit-cli) | 0.1.0 | 0 | Read-only command-line tool for FAT12/16/32 volume images: info, ls, stat, cat… |
-| 2026-12-05 19:21:40 | [veyrheim-test](https://crates.io/crates/veyrheim-test) | 0.1.0 | 0 | Test client, JSON-LD/Hydra assertions, and in-memory provider/processor fakes f… |
-| 2026-12-05 19:22:22 | [aggregate-cidr](https://crates.io/crates/aggregate-cidr) | 0.1.0 | 0 | Combine IP address blocks (CIDR, ranges, wildcards, netmasks) into the smallest… |
-| 2026-12-05 19:22:48 | [katar](https://crates.io/crates/katar) | 0.1.0 | 0 | Portable no_std SIMD for Rust with runtime CPU feature dispatch. |
-| 2026-12-05 19:24:54 | [memscope](https://crates.io/crates/memscope) | 0.0.1 | 0 | A long-term memory debugger for AI agents. |
-| 2026-12-05 19:25:53 | [dpapi-store](https://crates.io/crates/dpapi-store) | 0.1.0 | 0 | Credential files encrypted with Windows DPAPI, from native Windows and from WSL |
-| 2026-12-05 19:30:02 | [bald-itanium-demangle-print](https://crates.io/crates/bald-itanium-demangle-print) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 19:30:12 | [salvatore](https://crates.io/crates/salvatore) | 0.2.0 | 0 | Fast tensor network contraction path optimizer (greedy, hypergraph partitioning… |
-| 2026-12-05 19:30:31 | [efikit-cli](https://crates.io/crates/efikit-cli) | 0.1.0 | 0 | Command-line front end of efikit: read-only dumps of UEFI signature lists, Secu… |
-| 2026-12-05 19:31:40 | [veyrheim](https://crates.io/crates/veyrheim) | 0.1.0 | 0 | A compile-time JSON-LD / Hydra REST API framework for Rust. |
-| 2026-12-05 19:33:05 | [sample-rate](https://crates.io/crates/sample-rate) | 0.1.0 | 0 | Pure-Rust port of libsamplerate (Secret Rabbit Code): sinc, zero-order-hold and… |
-| 2026-12-05 19:40:02 | [bald-layout-control](https://crates.io/crates/bald-layout-control) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 19:40:19 | [diskkit-vhdx-cli](https://crates.io/crates/diskkit-vhdx-cli) | 0.1.0 | 0 | Partition table of the virtual disk inside one VHDX file: diskkit-cli's inspect… |
-| 2026-12-05 19:42:55 | [luna-grpc](https://crates.io/crates/luna-grpc) | 0.0.1-alpha.1 | 0 | Load gRPC schemas from proto files, server reflection or descriptor sets, descr… |
-| 2026-12-05 19:46:13 | [mmsat](https://crates.io/crates/mmsat) | 0.1.0 | 0 | Fast tandem-repeat (satellite) array detection, consensus, monomer decompositio… |
-| 2026-12-05 19:46:47 | [cdet](https://crates.io/crates/cdet) | 0.1.0 | 0 | Fast centromere detection for eukaryotic genome assemblies |
-| 2026-12-05 19:47:13 | [luna-grpc-mcp](https://crates.io/crates/luna-grpc-mcp) | 0.0.1-alpha.1 | 0 | MCP server that lets AI agents list, describe and call the methods of any gRPC… |
-| 2026-12-05 19:48:32 | [flexpool-pq](https://crates.io/crates/flexpool-pq) | 0.8.0 | 0 | flexpool prequalification: the TSOs' operating test (the double-peak curve) as… |
-| 2026-12-05 19:48:33 | [flexpool-rt](https://crates.io/crates/flexpool-rt) | 0.8.0 | 0 | flexpool's real-time plane, sans I/O: the signed plan as the core checks it, an… |
-| 2026-12-05 19:50:00 | [bald-layout-default-names](https://crates.io/crates/bald-layout-default-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 19:50:31 | [pekit-cli](https://crates.io/crates/pekit-cli) | 0.1.0 | 0 | Prints a PE file's headers, sections, certificate table and Authenticode digest… |
-| 2026-12-05 19:57:17 | [pqchunter-core](https://crates.io/crates/pqchunter-core) | 0.0.1 | 0 | Slim core domain model, Collector trait, and PQC/CNSA 2.0 risk primitives |
-| 2026-12-05 19:58:07 | [pqchunter-binscan](https://crates.io/crates/pqchunter-binscan) | 0.0.1 | 0 | Binary constant and DER OID scanner producing pqchunter-core findings |
-| 2026-12-05 19:58:18 | [pqchunter-cdx](https://crates.io/crates/pqchunter-cdx) | 0.0.1 | 0 | CycloneDX 1.6 CBOM serializer built directly on pqchunter-core domain types |
-| 2026-12-05 19:58:31 | [pqchunter-certs](https://crates.io/crates/pqchunter-certs) | 0.0.1 | 0 | X.509 certificate store scanner producing pqchunter-core CertRecord findings |
-| 2026-12-05 19:58:41 | [pqchunter-configs](https://crates.io/crates/pqchunter-configs) | 0.0.1 | 0 | OpenSSH, OpenSSL, MySQL, and MariaDB configuration collector implementing pqchu… |
-| 2026-12-05 20:00:03 | [bald-llvm-locate](https://crates.io/crates/bald-llvm-locate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 20:01:40 | [arc-gpui-web](https://crates.io/crates/arc-gpui-web) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_web` crate (gpui-pre snapshot of zed@f12695… |
-| 2026-12-05 20:01:42 | [laravel-tenantry](https://crates.io/crates/laravel-tenantry) | 0.1.0 | 0 | Multi-tenancy for Laravel for Rust. |
-| 2026-12-05 20:03:28 | [hardware-commands](https://crates.io/crates/hardware-commands) | 0.1.0 | 0 | Traits for chips that take commands (opcode and parameters) instead of exposing… |
-| 2026-12-05 20:05:00 | [balise-settings](https://crates.io/crates/balise-settings) | 0.1.0-beta.1 | 0 | What balise.toml says of the optional modules, which the CLI reads without buil… |
-| 2026-12-05 20:05:09 | [balise-http](https://crates.io/crates/balise-http) | 0.1.0-beta.1 | 0 | Calling another service from a Balise route: an HTTP client that never shows it… |
-| 2026-12-05 20:06:03 | [cadmpeg-derive](https://crates.io/crates/cadmpeg-derive) | 0.7.0 | 0 | Derive macros for the cadmpeg wire types. |
-| 2026-12-05 20:06:09 | [cadmpeg-codec-edrawings](https://crates.io/crates/cadmpeg-codec-edrawings) | 0.7.0 | 0 | Inspect and decode SolidWorks eDrawings .eprt and .easm packages. |
-| 2026-12-05 20:06:17 | [cadmpeg-codec-solidedge](https://crates.io/crates/cadmpeg-codec-solidedge) | 0.7.0 | 0 | Read Solid Edge compound documents. |
-| 2026-12-05 20:06:22 | [cadmpeg-codec-alibre](https://crates.io/crates/cadmpeg-codec-alibre) | 0.7.0 | 0 | Inspect and decode Alibre Design AD_PRT part files. |
-| 2026-12-05 20:06:24 | [cadmpeg-codec-ironcad](https://crates.io/crates/cadmpeg-codec-ironcad) | 0.7.0 | 0 | Read IronCAD scene files. |
-| 2026-12-05 20:09:25 | [secp384k1](https://crates.io/crates/secp384k1) | 0.0.1 | 0 | A 384-bit Koblitz-style curve y^2 = x^3 + 7 with GLV endomorphism (placeholder… |
-| 2026-12-05 20:10:04 | [bald-macho-tbd-syntax](https://crates.io/crates/bald-macho-tbd-syntax) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 20:14:06 | [frn](https://crates.io/crates/frn) | 0.1.0 | 0 | Fast, security-first Linux terminal file browser, editor, and sandboxed git UI |
-| 2026-12-05 20:16:32 | [openbutler-protocol](https://crates.io/crates/openbutler-protocol) | 0.0.6 | 0 | The wire contract between the OpenButler daemon and its clients: frame encoding… |
-| 2026-12-05 20:19:09 | [noetl-rhai-pure](https://crates.io/crates/noetl-rhai-pure) | 0.1.0 | 0 | The deterministic half of NoETL's rhai tool: the pure host functions, the JSON… |
-| 2026-12-05 20:19:12 | [pqchunter-docker](https://crates.io/crates/pqchunter-docker) | 0.0.1 | 0 | Docker daemon.json, certs.d, and trust path collector implementing pqchunter_co… |
-| 2026-12-05 20:20:03 | [bald-merge-eligibility](https://crates.io/crates/bald-merge-eligibility) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 20:21:41 | [pqchunter-nginx](https://crates.io/crates/pqchunter-nginx) | 0.0.1 | 0 | NGINX configuration collector implementing pqchunter_core::Collector |
+| 2026-12-05 20:25:46 | [laravel-rust-wayfinder-macros](https://crates.io/crates/laravel-rust-wayfinder-macros) | 0.2.0 | 0 | The derive macros of laravel-rust-wayfinder: #[derive(Page)] and #[derive(Share… |
+| 2026-12-05 20:28:57 | [kubectl-pingap](https://crates.io/crates/kubectl-pingap) | 0.17.0 | 0 | kubectl plugin for pingap-k8s: shows what the controller wrote to Pingap, per u… |
+| 2026-12-05 20:30:03 | [bald-msvc-reader](https://crates.io/crates/bald-msvc-reader) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 20:30:35 | [kprun-core](https://crates.io/crates/kprun-core) | 0.8.0 | 0 | Core library for kprun: KeePass vault access, OS keyring unlock, per-process se… |
+| 2026-12-05 20:30:38 | [kprun](https://crates.io/crates/kprun) | 0.8.0 | 0 | Inject KeePass vault secrets into a single child process or MCP server without… |
+| 2026-12-05 20:33:41 | [pqchunter-postgres](https://crates.io/crates/pqchunter-postgres) | 0.0.1 | 0 | PostgreSQL configuration and pg_hba.conf collector implementing pqchunter_core:… |
+| 2026-12-05 20:33:58 | [handrolled_macros](https://crates.io/crates/handrolled_macros) | 0.1.0 | 0 | Procedural macros for handrolled; re-exported by it, so depend on handrolled, n… |
+| 2026-12-05 20:34:59 | [handrolled](https://crates.io/crates/handrolled) | 0.1.0 | 0 | A personal toolkit of Rust building blocks: traceable errors, typed paths, lazy… |
+| 2026-12-05 20:35:17 | [cadmpeg-codec-onshape](https://crates.io/crates/cadmpeg-codec-onshape) | 0.7.0 | 0 | Offline Onshape Part Studio bundle decoder. |
+| 2026-12-05 20:35:49 | [temper-usb](https://crates.io/crates/temper-usb) | 1.0.0 | 0 | A command-line utility for reading temperature and humidity from USB TEMPer sen… |
+| 2026-12-05 20:39:27 | [valet-proxy](https://crates.io/crates/valet-proxy) | 0.2.0 | 0 | A local proxy that lets agents call OpenRouter without holding the OpenRouter k… |
+| 2026-12-05 20:40:01 | [bald-name-routes](https://crates.io/crates/bald-name-routes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 20:43:05 | [rdpkit](https://crates.io/crates/rdpkit) | 0.1.0 | 0 | Offline RDP codec built from the published specifications: X.224, MCS, MS-RDPBC… |
+| 2026-12-05 20:45:14 | [laravel-apn](https://crates.io/crates/laravel-apn) | 0.1.0 | 0 | Apple Push Notification service (APNs) channel for Laravel Rust: push notificat… |
+| 2026-12-05 20:49:30 | [okkama-ext-abi](https://crates.io/crates/okkama-ext-abi) | 0.1.0 | 0 | The C ABI (version 1) between the Okkama runtime and native extensions, with it… |
+| 2026-12-05 20:50:26 | [bald-native-argv](https://crates.io/crates/bald-native-argv) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 20:50:34 | [okkama-ext-macros](https://crates.io/crates/okkama-ext-macros) | 0.1.0 | 0 | Procedural macros of okkama-ext, the Rust SDK for Okkama native extensions |
+| 2026-12-05 20:51:29 | [bootkit](https://crates.io/crates/bootkit) | 0.1.0 | 0 | Read-only, sans-I/O examiner for boot artifacts: Boot Loader Specification entr… |
+| 2026-12-05 20:52:51 | [bootkit-cli](https://crates.io/crates/bootkit-cli) | 0.1.0 | 0 | Command-line front end of bootkit: examines one boot artifact (boot sector, boo… |
+| 2026-12-05 20:53:12 | [vaegram-macros](https://crates.io/crates/vaegram-macros) | 0.4.0 | 0 | Derive macros for vaegram, a Telegram MTProto client library; use them through… |
+| 2026-12-05 20:53:26 | [okkama-ext](https://crates.io/crates/okkama-ext) | 0.1.0 | 0 | Rust SDK for Okkama native extensions (C ABI 1) |
+| 2026-12-05 20:54:06 | [isokit](https://crates.io/crates/isokit) | 0.1.0 | 0 | Read-only, sans-I/O reader for ISO 9660 / ECMA-119 volumes: volume descriptors,… |
+| 2026-12-05 20:54:21 | [kmodkit](https://crates.io/crates/kmodkit) | 0.1.0 | 0 | Read-only, sans-I/O reader for Linux loadable kernel modules (.ko): modinfo, mo… |
+| 2026-12-05 21:00:03 | [bald-output-apply-util](https://crates.io/crates/bald-output-apply-util) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 21:00:23 | [formatkit-audio](https://crates.io/crates/formatkit-audio) | 0.2.0 | 0 | Platform-neutral audio containers and codecs: RIFF/WAVE, IMA ADPCM, SMF, and So… |
+| 2026-12-05 21:00:27 | [formatkit-image](https://crates.io/crates/formatkit-image) | 0.2.0 | 0 | Bounded image container codecs: PNG, GIF87a/89a, PCX, TGA, and DDS |
+| 2026-12-05 21:02:27 | [arc-gpui-windows](https://crates.io/crates/arc-gpui-windows) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_windows` crate (gpui-pre snapshot of zed@f1… |
+| 2026-12-05 21:10:03 | [bald-output-compare-policy](https://crates.io/crates/bald-output-compare-policy) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 21:10:50 | [laravel-short-url](https://crates.io/crates/laravel-short-url) | 0.1.0 | 0 | Short URLs for Laravel Rust: custom keys, single-use and scheduled links, and v… |
+| 2026-12-05 21:10:57 | [ocloc-core](https://crates.io/crates/ocloc-core) | 2.0.0 | 0 | Zero-allocation SIMD/SWAR byte-level lines-of-code and language detection engine |
+| 2026-12-05 21:10:59 | [ocloc-git](https://crates.io/crates/ocloc-git) | 2.0.0 | 0 | Pure-Rust Git diff, churn, history, and hotspot intelligence powered by gix and… |
+| 2026-12-05 21:12:47 | [rfm12b-commands](https://crates.io/crates/rfm12b-commands) | 0.2.0 | 0 | A typed map of the HopeRF RFM12B FSK transceiver commands |
+| 2026-12-05 21:16:32 | [ytsled](https://crates.io/crates/ytsled) | 0.1.0 | 0 | High-speed Rust sidecar and post-processor for yt-dlp with SQLite archiving and… |
+| 2026-12-05 21:20:04 | [bald-output-stage](https://crates.io/crates/bald-output-stage) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 21:20:06 | [co5300-commands](https://crates.io/crates/co5300-commands) | 0.2.0 | 0 | A typed map of the Chipone CO5300 AMOLED display controller commands |
 
 ## Data source
 

@@ -1,0 +1,37 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T20:21:41.920134Z,pqchunter-nginx,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,NGINX configuration collector implementing pqchunter_core::Collector
+2026-12-05T20:25:46.307792Z,laravel-rust-wayfinder-macros,0.2.0,0,0,https://github.com/bastianhenneberg/laravel-rust-wayfinder,The derive macros of laravel-rust-wayfinder: #[derive(Page)] and #[derive(SharedProps)]. Use them through that crate.
+2026-12-05T20:28:57.069619Z,kubectl-pingap,0.17.0,0,0,https://github.com/mehdyhaghy/pingap-k8s,"kubectl plugin for pingap-k8s: shows what the controller wrote to Pingap, per upstream"
+2026-12-05T20:30:03.446746Z,bald-msvc-reader,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T20:30:35.184197Z,kprun-core,0.8.0,0,0,https://github.com/numikel/kprun,"Core library for kprun: KeePass vault access, OS keyring unlock, per-process secret injection, and audit logging"
+2026-12-05T20:30:38.241295Z,kprun,0.8.0,0,0,https://github.com/numikel/kprun,Inject KeePass vault secrets into a single child process or MCP server without exporting them to your shell
+2026-12-05T20:33:41.741446Z,pqchunter-postgres,0.0.1,0,0,https://github.com/monsoondream/PQCHunter,PostgreSQL configuration and pg_hba.conf collector implementing pqchunter_core::Collector
+2026-12-05T20:33:58.348231Z,handrolled_macros,0.1.0,0,0,https://github.com/PepperedTwit/handrolled,"Procedural macros for handrolled; re-exported by it, so depend on handrolled, not this."
+2026-12-05T20:34:59.562149Z,handrolled,0.1.0,0,0,https://github.com/PepperedTwit/handrolled,"A personal toolkit of Rust building blocks: traceable errors, typed paths, lazy state, locks, borrowed collections and unit-typed maths. Nightly only."
+2026-12-05T20:35:17.369362Z,cadmpeg-codec-onshape,0.7.0,0,0,https://github.com/cadmpeg/cadmpeg,Offline Onshape Part Studio bundle decoder.
+2026-12-05T20:35:49.648133Z,temper-usb,1.0.0,0,0,https://github.com/drupol/temper-usb,A command-line utility for reading temperature and humidity from USB TEMPer sensors on Linux
+2026-12-05T20:39:27.319419Z,valet-proxy,0.2.0,0,0,https://github.com/karlll/valet-proxy,A local proxy that lets agents call OpenRouter without holding the OpenRouter key
+2026-12-05T20:40:01.971749Z,bald-name-routes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T20:43:05.751116Z,rdpkit,0.1.0,0,0,https://github.com/b1tninja-labs/rdpkit,"Offline RDP codec built from the published specifications: X.224, MCS, MS-RDPBCGR PDUs."
+2026-12-05T20:45:14.964094Z,laravel-apn,0.1.0,0,0,https://github.com/laravel-rust/crates,"Apple Push Notification service (APNs) channel for Laravel Rust: push notifications to iOS, macOS and watchOS devices"
+2026-12-05T20:49:30.472618Z,okkama-ext-abi,0.1.0,0,0,https://github.com/Okkama-lang/okkama,"The C ABI (version 1) between the Okkama runtime and native extensions, with its C header"
+2026-12-05T20:50:26.883035Z,bald-native-argv,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T20:50:34.997569Z,okkama-ext-macros,0.1.0,0,0,https://github.com/Okkama-lang/okkama,"Procedural macros of okkama-ext, the Rust SDK for Okkama native extensions"
+2026-12-05T20:51:29.451968Z,bootkit,0.1.0,0,0,https://github.com/b1tninja-labs/bootkit,"Read-only, sans-I/O examiner for boot artifacts: Boot Loader Specification entries, shim SBAT metadata and MBR boot-code regions. Examines only; never boots, runs or installs anything"
+2026-12-05T20:52:51.359702Z,bootkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/bootkit,"Command-line front end of bootkit: examines one boot artifact (boot sector, boot entry, SBAT text, loader.conf, grub.cfg) and prints JSON or a human view. Examines only; never boots, runs or installs…"
+2026-12-05T20:53:12.997356Z,vaegram-macros,0.4.0,0,0,https://github.com/rjriajul/vaegram,"Derive macros for vaegram, a Telegram MTProto client library; use them through vaegram's `macros` feature"
+2026-12-05T20:53:26.874524Z,okkama-ext,0.1.0,0,0,https://github.com/Okkama-lang/okkama,Rust SDK for Okkama native extensions (C ABI 1)
+2026-12-05T20:54:06.825127Z,isokit,0.1.0,0,0,https://github.com/b1tninja-labs/isokit,"Read-only, sans-I/O reader for ISO 9660 / ECMA-119 volumes: volume descriptors, directories and bounded file reads (Joliet, Rock Ridge and El Torito are planned)"
+2026-12-05T20:54:21.769047Z,kmodkit,0.1.0,0,0,https://github.com/b1tninja-labs/kmodkit,"Read-only, sans-I/O reader for Linux loadable kernel modules (.ko): modinfo, modversions CRCs, exported symbols, signature trailer, depmod indexes"
+2026-12-05T21:00:03.858877Z,bald-output-apply-util,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T21:00:23.397042Z,formatkit-audio,0.2.0,0,0,https://github.com/JidouGhost-TL/formatkit,"Platform-neutral audio containers and codecs: RIFF/WAVE, IMA ADPCM, SMF, and SoundFont 2"
+2026-12-05T21:00:27.921665Z,formatkit-image,0.2.0,0,0,https://github.com/JidouGhost-TL/formatkit,"Bounded image container codecs: PNG, GIF87a/89a, PCX, TGA, and DDS"
+2026-12-05T21:02:27.561347Z,arc-gpui-windows,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_windows` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T21:10:03.624484Z,bald-output-compare-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T21:10:50.781122Z,laravel-short-url,0.1.0,0,0,https://github.com/laravel-rust/crates,"Short URLs for Laravel Rust: custom keys, single-use and scheduled links, and visit tracking"
+2026-12-05T21:10:57.131205Z,ocloc-core,2.0.0,0,0,https://github.com/adhishthite/ocloc,Zero-allocation SIMD/SWAR byte-level lines-of-code and language detection engine
+2026-12-05T21:10:59.942002Z,ocloc-git,2.0.0,0,0,https://github.com/adhishthite/ocloc,"Pure-Rust Git diff, churn, history, and hotspot intelligence powered by gix and imara-diff"
+2026-12-05T21:12:47.569539Z,rfm12b-commands,0.2.0,0,0,https://github.com/sunsided/rfm12b,A typed map of the HopeRF RFM12B FSK transceiver commands
+2026-12-05T21:16:32.364652Z,ytsled,0.1.0,0,0,https://github.com/ChinmayShanbhag/ytsled,High-speed Rust sidecar and post-processor for yt-dlp with SQLite archiving and parallel subtitle cleaning
+2026-12-05T21:20:04.792353Z,bald-output-stage,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T21:20:06.165285Z,co5300-commands,0.2.0,0,0,https://github.com/sunsided/co5300,A typed map of the Chipone CO5300 AMOLED display controller commands
