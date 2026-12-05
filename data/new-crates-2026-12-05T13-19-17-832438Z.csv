@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T12:19:57.221487Z,tango-rs,0.3.0,0,0,https://github.com/krvspacetime/tango-rs,"Harvest YouTube metadata into PostgreSQL, and search it"
+2026-12-05T12:19:59.437535Z,bald-msvc-syntax,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T12:20:30.327927Z,mahzenterm-tui-store,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: catalog and installer of terminal apps
+2026-12-05T12:24:11.874933Z,spiderfootplus-core,0.10.0,0,0,https://github.com/spiderfootplus/spiderfootplus,"Spiderfootplus core: event model, module contract, scan orchestrator, storage"
+2026-12-05T12:24:13.754751Z,spiderfootplus-api,0.10.0,0,0,https://github.com/spiderfootplus/spiderfootplus,Spiderfootplus REST API and embedded web UI
+2026-12-05T12:24:14.223752Z,spiderfootplus-python,0.10.0,0,0,https://github.com/spiderfootplus/spiderfootplus,Runs legacy Python modules inside the Spiderfootplus engine
+2026-12-05T12:24:14.492085Z,spiderfootplus-templates,0.10.0,0,0,https://github.com/spiderfootplus/spiderfootplus,Template-driven vulnerability checks for Spiderfootplus
+2026-12-05T12:24:15.474199Z,spiderfootplus-modules,0.10.0,0,0,https://github.com/spiderfootplus/spiderfootplus,Spiderfootplus native (Rust) modules
+2026-12-05T12:25:59.904915Z,cortexa-aws-bedrock-agentcore,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-AGENTCORE service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T12:28:21.361281Z,mq-syntax,0.11.1,0,0,https://github.com/harehare/mq,"Lexer, AST parser and CST parser for the mq query language"
+2026-12-05T12:29:58.824318Z,bald-output-digest,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T12:33:27.420677Z,mahzenterm,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm: a terminal with depth - terminal, code editor with language servers, browser and workspaces in one fast native window"
+2026-12-05T12:36:18.761805Z,cortexa-aws-bedrock-agentcore-control,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-AGENTCORE-CONTROL service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T12:36:23.876831Z,spiderfootplus,0.10.0,0,0,https://github.com/spiderfootplus/spiderfootplus,"OSINT and attack-surface scanner: command line, REST API, web UI and MCP server"
+2026-12-05T12:38:07.998557Z,hemlock-rex,0.1.0,0,0,https://github.com/SurajAdsul/hemlock-rex,"A suite of Rex terminal features in one binary, starting with a prompt library popup"
+2026-12-05T12:39:58.708325Z,bald-pe-incr-dependencies,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T12:42:48.368422Z,zpq-sha2-160,0.2.0,0,0,https://github.com/valargroup/bonsai,"Bonsai (ZPQ-SHA2-160), an experimental hash-based signature scheme for Zcash transparent outputs"
+2026-12-05T12:43:39.664324Z,mahzenterm-viewer,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm module: viewers for documents, archives, databases and binary files"
+2026-12-05T12:45:44.601091Z,cortexa-aws-bedrock-data-automation,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-DATA-AUTOMATION service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T12:47:22.068387Z,oxblade-adminlte,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-adminlte,"Rust port of jeroennoten/laravel-adminlte: AdminLTE dashboard layouts, menus and plugins for Laravel for Rust."
+2026-12-05T12:47:27.722161Z,calden,0.0.0,0,0,,"Calden: native desktop apps in HTML, CSS and JS or Rust, without a browser engine. Name reserved; not released yet."
+2026-12-05T12:47:31.089471Z,calden-cli,0.0.0,0,0,,"Calden: native desktop apps in HTML, CSS and JS or Rust, without a browser engine. Name reserved; not released yet."
+2026-12-05T12:49:58.727513Z,bald-pe-incr-pseudo-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T12:54:00.533581Z,mahzenterm-tf,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"tf: the MahzenTerm helper that shows files, documents, PDF, images, video and web pages in the terminal"
+2026-12-05T12:54:24.050008Z,dupsize,0.1.0,0,0,https://github.com/Congiuntivo/dupsize,What would my Deja Dup backup actually contain?
+2026-12-05T12:55:47.226364Z,cortexa-aws-bedrock-data-automation-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-DATA-AUTOMATION-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T12:59:59.709545Z,bald-pe-resource-values,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T13:01:38.77184Z,wslplug,0.1.0,0,0,https://github.com/inaku-Gyan/wslplug,Windows terminal UI for forwarding USB devices to WSL 2
+2026-12-05T13:06:38.726968Z,cortexa-aws-bedrock-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T13:10:01.078634Z,bald-pool-topology,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T13:14:13.937245Z,pnt-primitives,1.0.0,0,0,https://github.com/rust-pnt/primitives,Navigation and estimation math for PNT.
+2026-12-05T13:15:49.811519Z,cortexa-aws-billing,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BILLING service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T13:18:27.717135Z,ferrik-core,0.0.2,0,0,https://github.com/dpassarini/ferrik,"Core runtime, triple-response engine, AI discovery, and testing framework for Ferrik"
+2026-12-05T13:18:42.588709Z,ferrik-cli,0.0.2,0,0,https://github.com/dpassarini/ferrik,CLI tool and AI-operable project scaffolding for the Ferrik web framework
