@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T17:20:01.860062Z,bald-elf-s390x,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T17:20:31.130944Z,pemkit,0.1.0,0,0,https://github.com/b1tninja-labs/pemkit,"PEM (RFC 7468) and PKCS #8, PKCS #1 and SEC1 private key reading and writing for no_std Rust, no I/O and no third-party dependency."
+2026-12-05T17:22:33.998864Z,opal-rust,0.2.0,0,0,https://github.com/neutralsoftware/opal-rust,"Rust bindings for the Opal graphics engine with Vulkan, Metal and OpenGL backends"
+2026-12-05T17:24:29.481879Z,lpc54616-hal,0.1.0,0,0,https://github.com/BogdanOlar/lpc54616-hal,"Hardware abstraction layer for the NXP LPC54616: blocking drivers, plus async drivers for Embassy"
+2026-12-05T17:25:53.172222Z,cortexa-aws-cloudwatchomni,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDWATCHOMNI service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T17:26:28.048891Z,d3-live-kernels,0.1.0,0,0,https://github.com/google/aetherux,"The d3-live native kernels (Delaunay, contours, d3-force ticks) as a C ABI v1 kernel table (include/d3_live_kernels.h)."
+2026-12-05T17:27:00.306261Z,laravel-rust-lexware-office,0.1.0,0,0,https://github.com/kirchDev/laravel-rust-lexware-office,"Lexware Office (formerly lexoffice) API client for Laravel for Rust: typed resources, rate limiting, retries, and verified webhooks."
+2026-12-05T17:28:31.507237Z,orionrs-env,5.0.0,0,0,https://github.com/orionjs/orionjs,Reads Orionjs encrypted env files (orion-env) from Rust
+2026-12-05T17:28:32.827558Z,pqcheck,0.1.0,0,0,https://github.com/mikewestin/pqcheck,"Passive post-quantum and domain security check: DNS, email, TLS"
+2026-12-05T17:28:55.557972Z,orionrs-mongo,5.0.0,0,0,https://github.com/orionjs/orionjs,A thin layer over the official MongoDB driver for Orionjs apps: connection from env and Orionjs ids
+2026-12-05T17:29:06.286715Z,orionrs-core,5.0.0,0,0,https://github.com/orionjs/orionjs,The base of orionrs: the error type and the Orionjs (Node) worker
+2026-12-05T17:29:23.677719Z,orionrs-pulse,5.0.0,0,0,https://github.com/orionjs/orionjs,"A Rust port of @orion-js/pulse: distributed, recoverable pub/sub backed by MongoDB, wire-compatible with the JS package"
+2026-12-05T17:29:49.586133Z,orionrs-jobs,5.0.0,0,0,https://github.com/orionjs/orionjs,"Scheduled and event jobs for orionrs, compatible with @orion-js/dogs"
+2026-12-05T17:30:01.956619Z,bald-elf-x86-64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T17:30:30.758757Z,x509kit,0.1.0,0,0,https://github.com/b1tninja-labs/x509kit,"First-party X.509 certificate and CRL reader: typed RFC 5280 extensions, RFC 4514 names, profile lint. no_std, no allocation, built on berkit."
+2026-12-05T17:35:53.725265Z,cortexa-aws-codeartifact,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEARTIFACT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T17:36:14.701565Z,cargo-garden,0.1.0,0,0,https://github.com/McNull/cargo-garden,An offline collection of local Rust playgrounds for macOS and Linux
+2026-12-05T17:36:27.86388Z,mermaid-live-ffi,0.1.0,0,0,https://github.com/google/aetherux,"C ABI, JNI and wasm32 exports for Mermaid-Live (include/mermaid_live.h)."
+2026-12-05T17:39:17.603423Z,noerd,0.0.1,0,0,https://github.com/noerd-dev/rust,"noerd for Laravel for Rust: the screen runtime, tenants, the YAML-driven lists and details behind the noerd Vue frontend."
+2026-12-05T17:39:45.110382Z,orionrs-echoes,5.0.0,0,0,https://github.com/orionjs/orionjs,"Orionjs echoes in Rust: event and request handlers over Pulse and the echoes HTTP protocol, with the rest handled by the Orionjs app"
+2026-12-05T17:40:02.083154Z,bald-elf64-view,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T17:40:21.106877Z,certpath,0.1.0,0,0,https://github.com/b1tninja-labs/certpath,"First-party no_std RFC 5280 certification path validator with RFC 9525 hostname checks and revocation inputs; no I/O, no third-party dependencies."
+2026-12-05T17:42:05.471087Z,puth-macros,0.1.0,0,0,https://github.com/puth-io/puth,The #[puth::test] attribute. Use it through the puth crate.
+2026-12-05T17:42:44.264593Z,puth,0.1.0,0,0,https://github.com/puth-io/puth,Browser testing with Puth
+2026-12-05T17:43:04.698844Z,clash-rs,0.0.0-placeholder,0,0,https://github.com/ibigbug/clash-rs,Placeholder for the ClashRS network proxy. Download the proxy from GitHub Releases.
+2026-12-05T17:43:34.61634Z,cloudcache-core,0.1.0,0,0,https://github.com/leostera/cloudcache,"I/O-free concurrency core (LRU pinning, async singleflight, BLAKE3 hashes) for cloudcache"
+2026-12-05T17:43:58.509271Z,cloudcache,0.1.0,0,0,https://github.com/leostera/cloudcache,Content-addressed lazy dependency & build cache over NFSv3/FUSE backed by Cloudflare R2
+2026-12-05T17:45:53.834278Z,cortexa-aws-codebuild,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEBUILD service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T17:48:31.757456Z,orionrs,5.0.0,0,0,https://github.com/orionjs/orionjs,Orionjs in Rust: an axum host that runs your Orionjs app as a worker and takes over its controllers one by one
+2026-12-05T17:48:49.473445Z,discord_client_network,0.1.0,0,0,https://github.com/UwUDev/discord-client-rs,HTTP and WebSocket clients matching Discord Phoenix on the wire
+2026-12-05T17:49:28.110798Z,discord_client_utils,0.2.0,0,0,https://github.com/UwUDev/discord-client-rs,Undetected discord client backend reimplementation
+2026-12-05T17:50:00.764857Z,bald-gcc-lto-route,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T17:50:21.727943Z,rs-ar-sum,0.2.0,0,0,https://github.com/codixor/rs-ar-sum,"Extractive summarisation by sentence ranking (TF-IDF centroid, TextRank, query focus, MMR) for Arabic, English, French, Persian and Urdu"
+2026-12-05T17:50:31.662586Z,tlskit,0.1.0,0,0,https://github.com/b1tninja-labs/tlskit,"A native, sans-I/O TLS and DTLS library: record layer and handshake engines with no I/O in the core, no third-party dependency."
+2026-12-05T17:51:42.975603Z,community-databricks-sdk-geniemigrate,0.1.0,0,0,https://github.com/OffeneDatenmodellierung/databricks-rs,"Databricks `geniemigrate` API models and services (community-maintained, generated; use via community-databricks-sdk)"
+2026-12-05T17:51:52.43569Z,pq-doctor,0.3.0,0,0,https://github.com/fakiolinho/pq-doctor,"Is your stack post-quantum? Audits TLS, SSH, outbound runtimes, databases, tunnels and Kubernetes services for hybrid ML-KEM key exchange, layer by layer."
+2026-12-05T17:55:49.712334Z,cortexa-aws-codecatalyst,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODECATALYST service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T17:56:16.685024Z,potirom-changeset,0.1.0,0,0,https://gitlab.com/alteronauta/potirom,"Changesets, the next version by scheme, and a CHANGELOG a program can read back"
+2026-12-05T17:56:23.105861Z,cycles-rs,0.1.0,0,0,https://github.com/gridaco/nothing,Rust bindings for embedding the standalone Cycles renderer
+2026-12-05T18:00:00.789566Z,bald-gnu-default-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T18:00:20.574836Z,tlskit-io,0.1.0,0,0,https://github.com/b1tninja-labs/tlskit,"Operating-system entropy, a monotonic clock and blocking TCP/UDP drivers for the sans-I/O tlskit engines."
+2026-12-05T18:02:08.553887Z,arc-gpui-linux,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_linux` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T18:05:56.093573Z,cortexa-aws-codecommit,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODECOMMIT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T18:06:24.500629Z,exiq-format,0.1.1,0,0,,Parser for the EXIQ quantized-model container format (std only)
+2026-12-05T18:07:17.500997Z,exiq-cuda,0.1.1,0,0,,CUDA kernels and FFI for the EXIQ inference engine (requires nvcc)
+2026-12-05T18:08:38.136507Z,exiq,0.1.1,0,0,,Standalone inference engine for EXIQ (Q4 block-32) quantized LLMs: CPU (AVX2) and CUDA
+2026-12-05T18:09:46.402481Z,cranpose-shader-precompile,0.32.0,0,0,https://github.com/samoylenkodmitry/cranpose,Build-time WGSL to MetalLib and SPIR-V precompiler for Cranpose RuntimeShaders
+2026-12-05T18:09:59.940772Z,bald-gnu-section-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T18:10:28.392187Z,wayforpay-laravel,0.2.0,0,0,https://github.com/AratKruglik/wayforpay-laravel-rust,WayForPay payment gateway integration for Laravel Rust.
+2026-12-05T18:10:30.645389Z,tlskit-pki,0.1.0,0,0,https://github.com/b1tninja-labs/tlskit,"The tlskit adapter over pemkit and x509kit: private keys, certificate keys, SHA-256 pins and a display-only certificate summary. Not a validator."
+2026-12-05T18:11:51.274065Z,jdogo,3.0.0,0,0,https://github.com/jdogo-dev/jdogo-rust,"JDogo: a compact, lossless text format for JSON-like data, aimed at LLM prompts (spec 2.3.1 codec)"
+2026-12-05T18:15:44.427179Z,cortexa-aws-codeconnections,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODECONNECTIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T18:16:52.688134Z,gyeol,0.1.1,0,0,https://github.com/eatnows/gyeol,"결 (gyeol): a native UI toolkit for Rust, written from scratch on winit, wgpu and cosmic-text"
+2026-12-05T18:20:02.056565Z,bald-i386-tls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T18:20:20.143506Z,tlskit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/tlskit,"The tlskit command line: connect, listen, dtls, probe, inspect, cert. std only, no argument-parsing crate."
