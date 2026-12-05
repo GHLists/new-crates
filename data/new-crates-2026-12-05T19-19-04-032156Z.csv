@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T18:25:47.569568Z,cortexa-aws-codedeploy,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEDEPLOY service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T18:27:24.658804Z,tinytop-types,0.29.3,0,0,https://github.com/michelabboud/tinytop,"Shared telemetry, snapshot, and history data types for TinyTop"
+2026-12-05T18:27:43.390024Z,tinytop-collectors,0.29.3,0,0,https://github.com/michelabboud/tinytop,"Native Linux, macOS, and Windows system telemetry collectors for TinyTop"
+2026-12-05T18:28:14.46364Z,tinytop-store,0.29.3,0,0,https://github.com/michelabboud/tinytop,Tiered SQLite telemetry history and configuration store for TinyTop
+2026-12-05T18:30:03.498046Z,bald-input-cache-notes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T18:30:31.546271Z,berkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/berkit,"The berkit command line: dump BER and DER as a tree, check DER, convert OIDs"
+2026-12-05T18:35:49.496757Z,cortexa-aws-codeguru-reviewer,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEGURU-REVIEWER service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T18:40:00.956055Z,bald-input-facts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T18:40:34.862278Z,vhdkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/vhdkit,"Command-line front end of vhdkit: a bounded, read-only inspection of one VHDX file, one line of JSON."
+2026-12-05T18:44:22.510822Z,drifters-core,0.1.0,0,0,https://github.com/hewers/drifters,"no_std core types for aided inertial navigation (GNSS/INS): fixed-size linear algebra, quaternions, WGS-84 earth model, and frame transforms"
+2026-12-05T18:44:23.78961Z,drifters-eqf,0.1.0,0,0,https://github.com/hewers/drifters,"Equivariant filter (EqF) for aided inertial navigation, after Fornasier et al. ICRA 2024: self-calibrating, with a fixed linearisation origin"
+2026-12-05T18:44:24.657948Z,drifters-eskf,0.1.0,0,0,https://github.com/hewers/drifters,"no_std error-state Kalman filter for aided inertial navigation (GNSS/INS): estimates extended pose and IMU errors from IMU, GNSS, and auxiliary sensors"
+2026-12-05T18:44:25.330504Z,drifters-gnss,0.1.0,0,0,https://github.com/hewers/drifters,"GNSS observable processing for aided inertial navigation: robust pseudorange positioning, time-differenced carrier phase, RINEX ingest, reference-station corrections, and batch trajectory fitting"
+2026-12-05T18:44:25.871009Z,drifters-interop,0.1.0,0,0,https://github.com/hewers/drifters,Optional adapters between drifters types and third-party navigation crates
+2026-12-05T18:44:48.748876Z,zinc-esplora-client,0.1.0,0,0,https://github.com/bitcoiner-dev/zinc-core,Zinc-maintained Esplora client with shared pacing and bounded read extensions
+2026-12-05T18:45:13.068564Z,realnative-location,0.1.0-alpha.9,0,0,https://github.com/ovvyx/realnative,"RealNative module: the device location, permissions and geocoding (Core Location on iOS, LocationManager on Android)."
+2026-12-05T18:45:16.303738Z,realnative-maps,0.1.0-alpha.9,0,0,https://github.com/ovvyx/realnative,"RealNative module: maps with markers and camera control (Apple MapKit on iOS, Google Maps on Android)."
+2026-12-05T18:45:18.764566Z,realnative-maps-google,0.1.0-alpha.9,0,0,https://github.com/ovvyx/realnative,RealNative module: Google Maps on iOS for the maps module (Google Maps SDK for iOS).
+2026-12-05T18:45:41.068231Z,cortexa-aws-codeguru-security,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEGURU-SECURITY service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T18:46:14.292133Z,hiss-apple,0.1.0,0,0,https://github.com/primetype/hiss,"Secure Enclave custody of static ML-KEM keys for hiss on macOS and iOS, with a software fallback."
+2026-12-05T18:46:50.399507Z,crawlapi,0.1.0,0,0,https://github.com/crawlapi-dev/crawl,Turn any web page into clean markdown or structured JSON
+2026-12-05T18:48:11.691703Z,zwire-derive,0.2.0,0,0,https://github.com/kjmin-dev/zwire,Dependency-free compile-time WireCodec derive for named Rust structs
+2026-12-05T18:49:24.052161Z,zinc-bdk-esplora,0.1.0,0,0,https://github.com/bitcoiner-dev/zinc-core,Zinc-maintained BDK Esplora adapter for the Zinc Esplora client
+2026-12-05T18:50:00.565665Z,bald-input-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T18:50:20.630121Z,diskkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/diskkit,"Command-line front end of diskkit: a bounded, read-only look at the partition table of one disk image."
+2026-12-05T18:51:25.019103Z,hikari-surface,0.6.5,0,0,,"Wire contract for model-free Hikari surfaces: the SurfaceMessage tree, its closed component catalog and the TypeScript bindings generated from them"
+2026-12-05T18:51:25.358089Z,veyrheim-core,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"Transport- and persistence-agnostic core types, metadata, and state provider/processor traits for Veyrheim."
+2026-12-05T18:51:55.8364Z,veyrheim-macros,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"Procedural macros (#[derive(ApiResource)], filters, properties, operations) for Veyrheim."
+2026-12-05T18:52:05.323939Z,arael-gpu,0.10.0,0,0,https://github.com/harakas/arael,"arael's GPU runtime and kernels for CUDA, HIP and Metal: the block supernodal Cholesky, the Schur reduction, conjugate gradients and the LM loop's vector passes"
+2026-12-05T18:52:24.58615Z,veyrheim-jsonld,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"JSON-LD serialization/deserialization, @context generation, and Hydra vocabularies for Veyrheim."
+2026-12-05T18:53:18.739619Z,veyrheim-cache,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"HTTP caching (ETag, Last-Modified, Cache-Control, Vary) and IRI-based invalidation for Veyrheim."
+2026-12-05T18:53:53.918613Z,zwire-wasm,0.2.0,0,0,https://github.com/kjmin-dev/zwire,A wasm-bindgen transport for a zwire scope
+2026-12-05T18:54:03.859353Z,veyrheim-orm,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"Reusable ORM query, filter, ordering, pagination, and IRI resolution helpers for Veyrheim providers and processors."
+2026-12-05T18:55:35.133134Z,drifters-proto,0.1.0,0,0,https://github.com/hewers/drifters,no_std protobuf serialization for drifters aided-inertial-navigation types
+2026-12-05T18:56:37.238156Z,zuplo-sdk,0.0.1,0,0,,Zuplo SDK for Rust. No code yet.
+2026-12-05T18:59:37.97623Z,mastr,0.0.1,0,0,https://github.com/hupe1980/mastr,"The German Marktstammdatenregister (MaStR) for Rust: the public full export and, later, the web services; starting with the export's file names"
+2026-12-05T19:00:01.781368Z,bald-input-prefetch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T19:00:31.216478Z,ntfskit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/ntfskit,"Read-only command-line front end of ntfskit: info, ls, stat, cat and extract on an NTFS volume image, with JSON output."
+2026-12-05T19:02:08.534134Z,tgs-cli,1.1.0,0,0,https://github.com/wanted80/tgs,"A secure, cross-platform Telegram notification CLI"
+2026-12-05T19:02:12.553242Z,arc-gpui-macos,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_macos` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T19:04:43.562154Z,truegrad,0.1.0,0,0,https://github.com/shashishekhar37/truegrad,Eager f32 tensors whose forward values and gradients match PyTorch
+2026-12-05T19:06:57.69258Z,veyrheim-openapi,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,OpenAPI 3.1 and JSON-LD-flavored JSON Schema generation from Veyrheim metadata.
+2026-12-05T19:07:31.88327Z,shotsmith-core,0.1.0,0,0,https://github.com/WeirdBrains/shotsmith,"Shotsmith render core: project model, layout and renderer for App Store and Google Play screenshots."
+2026-12-05T19:07:49.04173Z,shotsmith-cli,0.1.0,0,0,https://github.com/WeirdBrains/shotsmith,The shotsmith command line: render App Store and Google Play screenshots from a project file.
+2026-12-05T19:07:54.579282Z,public-ai-install,0.0.86,0,0,https://github.com/CodyTVWeber/Public-AI,Download the public AI pack
+2026-12-05T19:09:01.421703Z,shotsmith-editor,0.1.0,0,0,https://github.com/WeirdBrains/shotsmith,The Shotsmith desktop editor: compose App Store and Google Play screenshots with a live preview.
+2026-12-05T19:09:02.180707Z,knowledge-architect-worktree-pool,0.0.0,0,0,https://github.com/teoboutin/knowledge-architect,"Placeholder of a crate of knowledge-architect, published at its next release"
+2026-12-05T19:10:00.621246Z,bald-input-probe-digests,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T19:10:31.219035Z,wimkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/wimkit,"Inspect a Windows Imaging (WIM) file with wimkit: header, resources and XML summary as JSON"
+2026-12-05T19:11:40.564619Z,veyrheim-http,0.1.0,0,0,https://github.com/Veyrheim/veyrheim,"HTTP transport layer, request pipelines, content negotiation, and state registry for Veyrheim."
+2026-12-05T19:14:21.466917Z,rind-digest,0.11.0,0,0,https://github.com/kixel-ai/rind,RustCrypto's digest 0.11 traits on rind
+2026-12-05T19:14:44.48798Z,rind-aead,0.6.0,0,0,https://github.com/kixel-ai/rind,RustCrypto's aead 0.6 traits on rind
+2026-12-05T19:15:11.070962Z,rind-signature,3.0.0,0,0,https://github.com/kixel-ai/rind,RustCrypto's signature 3 traits on rind
+2026-12-05T19:16:28.277308Z,polonaise-x,1.0.0,0,0,https://github.com/197g/polonaise-x,Implementation of dancing links for exact cover aka Knuth's algorithm X
+2026-12-05T19:18:23.59734Z,neotales-config,0.0.0-alpha.0,0,0,https://github.com/neotales/rs-config,"Process-local configuration: ordered sources merged into one immutable, typed snapshot"
