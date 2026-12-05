@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T09:19:59.032979Z,bald-elf-m68k,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T09:21:35.491678Z,product-os-log-trace,0.0.1,0,0,https://github.com/eremyjay/product-os,Consumer-configured structured event hooks for Product OS crates
+2026-12-05T09:23:17.894899Z,clinic-core,0.3.0,0,0,https://github.com/sudoRmMyLife/linux-clinic,"Core engine for Linux Clinic: findings, scoring, safe fixes with undo"
+2026-12-05T09:23:35.289605Z,clinic-checks,0.3.0,0,0,https://github.com/sudoRmMyLife/linux-clinic,"Diagnostic checks for Linux Clinic: disk, boot, services, hygiene"
+2026-12-05T09:23:53.531439Z,usefloor-macros,0.6.0,0,0,https://github.com/alihussnainrb/floor,"Internal: the attributes and derive of the usefloor crate, used through it (floor::get, floor::prelude). Don't add it yourself."
+2026-12-05T09:24:37.749543Z,clinic-tui,0.3.0,0,0,https://github.com/sudoRmMyLife/linux-clinic,Terminal UI for Linux Clinic
+2026-12-05T09:24:47.172527Z,usefloor,0.6.0,0,0,https://github.com/alihussnainrb/floor,"Floor in one crate: the framework for product backends, the floor CLI, and Floor's API client and types"
+2026-12-05T09:25:20.94443Z,clinic,0.3.0,0,0,https://github.com/sudoRmMyLife/linux-clinic,"Linux doctor & system cleaner: health score, disk cleanup, boot-time fixes, failed-service diagnosis. Safe dry-run fixes with undo. Rust TUI."
+2026-12-05T09:25:51.617935Z,cortexa-aws-backup-gateway,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BACKUP-GATEWAY service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T09:27:24.01652Z,mahzenterm-ai-sessions,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: live AI coding sessions card
+2026-12-05T09:28:55.558343Z,gizmo-gpui-component-macros,0.12.0,0,0,https://github.com/jishi-studio/gizmo,"Procedural macros for GPUI Component, the styled layer of GPUI Kit."
+2026-12-05T09:29:59.096358Z,bald-elf-ppc32,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T09:30:44.667689Z,gizmo-gpui-base,0.12.0,0,0,https://github.com/jishi-studio/gizmo,"Behavior, interaction, and infrastructure foundations for GPUI applications."
+2026-12-05T09:30:59.121656Z,product-os-jsonrpc,0.0.1,0,0,https://github.com/eremyjay/product-os,Product OS: JSON-RPC 2.0 transport and dispatch over stdio (newline-delimited and Content-Length framing).
+2026-12-05T09:31:51.878177Z,gizmo-gpui-kit-assets,0.12.0,0,0,https://github.com/jishi-studio/gizmo,Default bundled assets for GPUI Kit.
+2026-12-05T09:32:17.984795Z,troublemaker,0.2.0,0,0,https://github.com/andersk/troublemaker,Find missing dependencies in GNU make builds by tracing the files each recipe reads and writes
+2026-12-05T09:35:44.0184Z,ed-a2a,0.0.1,0,0,https://github.com/edagents/ed,"Serve any ed-acp agent over the A2A (Agent2Agent) protocol, and call other A2A agents from a tool."
+2026-12-05T09:35:48.371051Z,cortexa-aws-backupsearch,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BACKUPSEARCH service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T09:37:23.872339Z,ng-bot-api,0.1.0,0,0,https://github.com/NetGram-su/ng-bot-api,Fully typed async client for the NetGram Bot API (a 1:1 copy of Telegram Bot API 10.5)
+2026-12-05T09:37:34.042154Z,mahzenterm-ai-usage,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: AI token usage card
+2026-12-05T09:39:52.499772Z,gizmo-gpui-component,0.12.0,0,0,https://github.com/jishi-studio/gizmo,"GPUI Component: the styled component library of GPUI Kit, with 60+ desktop UI components for GPUI."
+2026-12-05T09:40:00.034756Z,bald-elf-ppc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T09:45:34.902273Z,mosa-simplecss,0.2.2,0,0,https://github.com/rwe-engine/mosa-simplecss,Simple CSS parser and selector with Mosa and RWE patches.
+2026-12-05T09:47:21.840721Z,gizmo-gpui-kit,0.12.0,0,0,https://github.com/jishi-studio/gizmo,"GPUI Kit: one dependency for building desktop applications with GPUI, GPUI Base, GPUI Component and default assets."
+2026-12-05T09:47:45.17808Z,mahzenterm-ci,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: the pipeline runs of the current branch
+2026-12-05T09:47:53.948749Z,gizmo-fps,0.3.0,0,0,https://github.com/jishi-studio/gizmo,FPS monitoring for Gizmo applications
+2026-12-05T09:47:58.80778Z,gizmo-macros,0.3.0,0,0,https://github.com/jishi-studio/gizmo,"Procedural macros for Gizmo hot reload: #[derive(HotState)], #[gizmo_handler]"
+2026-12-05T09:49:58.988455Z,bald-graph-components,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T09:53:33.937989Z,mosa-taffy,0.15.1,0,0,https://github.com/rwe-engine/mosa-taffy,Taffy layout engine with the shared Mosa and RWE patches
+2026-12-05T09:54:03.993486Z,mosa-usvg,0.48.1,0,0,https://github.com/rwe-engine/mosa-usvg,SVG simplification with the Mosa and RWE patches to usvg.
+2026-12-05T09:57:57.282732Z,mahzenterm-cliptools,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm module: decode what is on the clipboard, locally"
+2026-12-05T09:58:26.856496Z,taskade,0.1.0,0,0,https://github.com/taskade/mcp,"Entry point to the Taskade developer platform: API base URL, OpenAPI spec and MCP server links for Taskade, the AI-native workspace for apps, agents and automations."
+2026-12-05T09:59:59.024207Z,bald-elf-sparc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T10:03:23.091182Z,zvidlib-flac-syntax,0.5.804,0,0,https://github.com/lsegal/zvidlib,FLAC metadata parsing and frame-header timing shared by zvidlib's containers and FLAC codecs
+2026-12-05T10:03:40.508935Z,zvidlib-flac-decoder,0.5.804,0,0,https://github.com/lsegal/zvidlib,Pure-Rust FLAC decoder for zvidlib
+2026-12-05T10:05:37.791161Z,product-os-analytics,0.0.1,0,0,https://github.com/eremyjay/product-os,"Provider-neutral analytics events, validation, and delivery adapters for Product OS."
+2026-12-05T10:06:40.589017Z,dbmcp-miniglob,0.0.0,0,0,https://github.com/haymon-ai/dbmcp,Case-folding glob matching for dotted name keys
+2026-12-05T10:08:08.812354Z,mosa-anyrender-svg,0.15.0,0,0,https://github.com/rwe-engine/mosa-anyrender-svg,Render SVGs with the Mosa patches to AnyRender
+2026-12-05T10:08:08.836748Z,mahzenterm-docker,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: Docker containers panel
+2026-12-05T10:09:58.939768Z,bald-elf-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T10:10:29.262832Z,rpf9,0.3.0,0,0,https://github.com/zeozeozeo/rpf9,RPF9 archive reader
+2026-12-05T10:12:09.150233Z,quorumfs-store,0.1.1,0,0,https://github.com/prasenjit-net/quorumfs,"Replicated namespaces for quorumfs, shared by the KV store and volumes."
+2026-12-05T10:12:10.727285Z,quorumfs-kv,0.1.1,0,0,https://github.com/prasenjit-net/quorumfs,Key-value API for quorumfs namespaces.
+2026-12-05T10:12:11.188153Z,quorumfs-volume,0.1.1,0,0,https://github.com/prasenjit-net/quorumfs,File API for quorumfs volumes.
+2026-12-05T10:12:12.940193Z,quorumfs,0.1.1,0,0,https://github.com/prasenjit-net/quorumfs,"Embeddable clustering for Rust apps: membership, leader election with fencing tokens, and optional replicated KV, volumes and a distributed cache."
+2026-12-05T10:14:56.243221Z,mosa-vello-cpu,0.3.0,0,0,https://github.com/linebender/vello,"A CPU-based renderer for Vello, optimized for SIMD and multithreaded execution."
+2026-12-05T10:15:51.379541Z,mosa-anyrender-vello-cpu,0.18.0,0,0,https://github.com/dioxuslabs/anyrender,vello_cpu backend for anyrender
+2026-12-05T10:17:45.729635Z,causaldata,0.1.7,0,0,https://github.com/vaijira/causaldata-rs,"Example data sets for causal inference textbooks, returned as Polars DataFrames"
+2026-12-05T10:18:21.805354Z,mahzenterm-editor,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: code editor with syntax colours from tree-sitter grammars
+2026-12-05T10:19:59.061702Z,bald-input-io,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
