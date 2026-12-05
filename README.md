@@ -8,76 +8,77 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 15:20 UTC
+## Latest list — 2026-12-05 16:19 UTC
 
-New crates published between 2026-12-05 14:19 UTC and 2026-12-05 15:20 UTC.
+New crates published between 2026-12-05 15:20 UTC and 2026-12-05 16:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T15-20-40-002702Z.csv)
+[Full CSV](data/new-crates-2026-12-05T16-19-38-299746Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 14:19:59 | [bald-symbol-pattern](https://crates.io/crates/bald-symbol-pattern) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 14:20:14 | [laravel-fcm](https://crates.io/crates/laravel-fcm) | 0.1.0 | 0 | OzSuite: Firebase Cloud Messaging (FCM HTTP v1) push notification channel for L… |
-| 2026-12-05 14:21:12 | [laravel-localized-routes](https://crates.io/crates/laravel-localized-routes) | 0.1.0 | 0 | OzSuite: Locale URL prefixes, translated routes, language selector helpers and… |
-| 2026-12-05 14:25:00 | [nclex](https://crates.io/crates/nclex) | 0.1.0 | 0 | Lossless, dialect-aware lexer for CNC (G-code) programs with exact decimal valu… |
-| 2026-12-05 14:25:29 | [laravel-fastexcel](https://crates.io/crates/laravel-fastexcel) | 0.1.0 | 0 | OzSuite: fast Excel import and export for Laravel Rust: xlsx, csv and ods, stre… |
-| 2026-12-05 14:25:50 | [cortexa-aws-chime-sdk-media-pipelines](https://crates.io/crates/cortexa-aws-chime-sdk-media-pipelines) | 0.1.0 | 0 | AWS CHIME-SDK-MEDIA-PIPELINES service client and resource abstractions for cort… |
-| 2026-12-05 14:27:15 | [laravel-uuid](https://crates.io/crates/laravel-uuid) | 0.1.0 | 0 | OzSuite: UUIDs for Laravel Rust, a port of webpatser/laravel-uuid: versions 1,… |
-| 2026-12-05 14:28:14 | [archbook](https://crates.io/crates/archbook) | 0.1.0 | 0 | Mirrors a crate's module folders as mdBook chapters that include each folder's… |
-| 2026-12-05 14:28:57 | [sagax-core](https://crates.io/crates/sagax-core) | 0.1.0 | 0 | SAGAX: Core types, error enum, and host plug traits for the sagax query engine |
-| 2026-12-05 14:28:59 | [sagax-data](https://crates.io/crates/sagax-data) | 0.1.0 | 0 | SAGAX: String views, validity bitmaps, selection vectors, row layouts, column b… |
-| 2026-12-05 14:29:00 | [sagax-plan](https://crates.io/crates/sagax-plan) | 0.1.0 | 0 | SAGAX: Typed query plans, canonical zero-copy plan builder, plan keys, type che… |
-| 2026-12-05 14:29:01 | [sagax-simd](https://crates.io/crates/sagax-simd) | 0.1.0 | 0 | SAGAX: Per-CPU-tier hand-written SIMD primitives shared by the interpreter and… |
-| 2026-12-05 14:29:03 | [sagax-vm](https://crates.io/crates/sagax-vm) | 0.1.0 | 0 | SAGAX: Platform-independent register bytecode, verifier, lowerer, vectorized in… |
-| 2026-12-05 14:29:50 | [devdoctor-cli](https://crates.io/crates/devdoctor-cli) | 0.1.2 | 0 | Local-first developer environment diagnostics CLI. |
-| 2026-12-05 14:29:59 | [bald-wasm-binary](https://crates.io/crates/bald-wasm-binary) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 14:35:49 | [cortexa-aws-chime-sdk-meetings](https://crates.io/crates/cortexa-aws-chime-sdk-meetings) | 0.1.0 | 0 | AWS CHIME-SDK-MEETINGS service client and resource abstractions for cortexa-rus… |
-| 2026-12-05 14:39:50 | [sagax-jit](https://crates.io/crates/sagax-jit) | 0.1.0 | 0 | SAGAX: Cranelift native compilation tier, helper table, relocation/trap checker… |
-| 2026-12-05 14:39:58 | [bald-wasm-names](https://crates.io/crates/bald-wasm-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 14:41:50 | [hazard3-cli](https://crates.io/crates/hazard3-cli) | 0.1.3 | 0 | Project generator for the Hazard3 embedded Rust ecosystem. |
-| 2026-12-05 14:42:17 | [laravel-icons](https://crates.io/crates/laravel-icons) | 0.1.0 | 0 | SVG icons for Laravel Rust views: icon sets, default classes and attributes, an… |
-| 2026-12-05 14:42:19 | [laravel-heroicons](https://crates.io/crates/laravel-heroicons) | 0.1.0 | 0 | Heroicons for Laravel Rust views: all 1,288 icons embedded, rendered with the s… |
-| 2026-12-05 14:42:25 | [meetrs](https://crates.io/crates/meetrs) | 0.3.0 | 0 | Terminal meeting recorder: captures mic + system audio, chunked on natural paus… |
-| 2026-12-05 14:45:51 | [cortexa-aws-chime-sdk-messaging](https://crates.io/crates/cortexa-aws-chime-sdk-messaging) | 0.1.0 | 0 | AWS CHIME-SDK-MESSAGING service client and resource abstractions for cortexa-ru… |
-| 2026-12-05 14:47:04 | [oxidems](https://crates.io/crates/oxidems) | 0.2.0 | 0 | Spectral clustering and SIRIUS-style annotation for mass spectrometry |
-| 2026-12-05 14:47:38 | [clarypt](https://crates.io/crates/clarypt) | 0.0.1 | 0 | Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner… |
-| 2026-12-05 14:47:41 | [clarypt-core](https://crates.io/crates/clarypt-core) | 0.0.1 | 0 | Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner… |
-| 2026-12-05 14:47:44 | [clarypt-tls](https://crates.io/crates/clarypt-tls) | 0.0.1 | 0 | Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner… |
-| 2026-12-05 14:47:47 | [clarypt-net](https://crates.io/crates/clarypt-net) | 0.0.1 | 0 | Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner… |
-| 2026-12-05 14:47:50 | [clarypt-egress](https://crates.io/crates/clarypt-egress) | 0.0.1 | 0 | Reserved for Clarypt by Implemit, a post-quantum cryptography readiness scanner… |
-| 2026-12-05 14:49:59 | [bald-aarch64-got-relax](https://crates.io/crates/bald-aarch64-got-relax) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 14:50:12 | [akros](https://crates.io/crates/akros) | 0.0.1 | 0 | Placeholder for akros, a CI and repository tool. Not released yet; see the repo… |
-| 2026-12-05 14:50:49 | [sagax-cache](https://crates.io/crates/sagax-cache) | 0.1.0 | 0 | SAGAX: Shared lock-free kovan query cache, .sgax segment files, crash recovery,… |
-| 2026-12-05 14:51:38 | [egret](https://crates.io/crates/egret) | 0.6.0 | 0 | Bevy importer for the Egret Blender addon: turns glTF extras into Bevy and Avia… |
-| 2026-12-05 14:51:49 | [connekt-core](https://crates.io/crates/connekt-core) | 0.1.0 | 0 | Transport-agnostic bidirectional communication core between PC and mobile/web p… |
-| 2026-12-05 14:55:53 | [cortexa-aws-chime-sdk-voice](https://crates.io/crates/cortexa-aws-chime-sdk-voice) | 0.1.0 | 0 | AWS CHIME-SDK-VOICE service client and resource abstractions for cortexa-rust-a… |
-| 2026-12-05 14:57:51 | [baht-text-laravel-rust](https://crates.io/crates/baht-text-laravel-rust) | 0.1.0 | 0 | Thai baht amounts in words for Laravel for Rust, as Excel's BAHTTEXT writes the… |
-| 2026-12-05 14:58:04 | [laravel-onesignal-channel](https://crates.io/crates/laravel-onesignal-channel) | 0.1.0 | 0 | OneSignal notification channel for Laravel Rust: push notifications to users, s… |
-| 2026-12-05 14:58:21 | [precentor](https://crates.io/crates/precentor) | 0.0.0 | 0 | Initial name reservation for Precentor, a plugin-based build and test orchestra… |
-| 2026-12-05 14:58:24 | [precentor-protocol](https://crates.io/crates/precentor-protocol) | 0.0.0 | 0 | Initial name reservation for the protocol for communication between Precentor a… |
-| 2026-12-05 14:58:27 | [precentor-plugin](https://crates.io/crates/precentor-plugin) | 0.0.0 | 0 | Initial name reservation for the Rust SDK for writing Precentor plugins. |
-| 2026-12-05 14:58:30 | [precentor-cargo](https://crates.io/crates/precentor-cargo) | 0.0.0 | 0 | Initial name reservation for the Cargo workspace plugin for Precentor. |
-| 2026-12-05 14:58:37 | [farrier-service](https://crates.io/crates/farrier-service) | 0.1.0 | 0 | Install, start, restart and remove a per-user launchd or systemd job from one v… |
-| 2026-12-05 14:59:58 | [bald-archive-extract](https://crates.io/crates/bald-archive-extract) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 15:01:44 | [sagax](https://crates.io/crates/sagax) | 0.1.0 | 0 | SAGAX: Adaptive Query Engine |
-| 2026-12-05 15:01:47 | [pinpoint-bench](https://crates.io/crates/pinpoint-bench) | 0.1.0 | 0 | Measure how little context a code search tool needs to find the code an issue m… |
-| 2026-12-05 15:03:42 | [blerivo-core](https://crates.io/crates/blerivo-core) | 0.1.0-dev.1 | 0 | Wearable protocol codecs for Blerivo |
-| 2026-12-05 15:03:45 | [blerivo-ffi](https://crates.io/crates/blerivo-ffi) | 0.1.0-dev.1 | 0 | Kotlin, Swift and React Native bindings for blerivo-core |
-| 2026-12-05 15:04:09 | [embedded-graphics-keyboard](https://crates.io/crates/embedded-graphics-keyboard) | 0.1.1 | 0 | no_std on-screen keyboard and text field widgets for embedded-graphics, driven… |
-| 2026-12-05 15:04:52 | [superslice-sdk](https://crates.io/crates/superslice-sdk) | 0.1.0 | 0 | Official Rust library for the Superslice API |
-| 2026-12-05 15:06:05 | [cortexa-aws-cleanrooms](https://crates.io/crates/cortexa-aws-cleanrooms) | 0.1.0 | 0 | AWS CLEANROOMS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 15:09:58 | [bald-arena-core](https://crates.io/crates/bald-arena-core) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 15:12:11 | [outcome-hip](https://crates.io/crates/outcome-hip) | 0.1.0 | 0 | Shared Hyperliquid signing, market data and transport |
-| 2026-12-05 15:12:48 | [outcome-hip3](https://crates.io/crates/outcome-hip3) | 0.1.0 | 0 | Discovery and market data for Hyperliquid builder-deployed perpetuals |
-| 2026-12-05 15:12:58 | [outcome-hip4](https://crates.io/crates/outcome-hip4) | 0.1.0 | 0 | Hyperliquid outcome markets, retail trading and optional deployment |
-| 2026-12-05 15:14:14 | [retiformai](https://crates.io/crates/retiformai) | 0.0.1 | 0 | Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. Se… |
-| 2026-12-05 15:14:35 | [retiformlabs](https://crates.io/crates/retiformlabs) | 0.0.1 | 0 | Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. Se… |
-| 2026-12-05 15:14:38 | [retiform-ai](https://crates.io/crates/retiform-ai) | 0.0.1 | 0 | Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. Se… |
-| 2026-12-05 15:14:40 | [retiform-labs](https://crates.io/crates/retiform-labs) | 0.0.1 | 0 | Name reserved for Retiform Labs LLC - agentic memory and MCP infrastructure. Se… |
-| 2026-12-05 15:15:58 | [cortexa-aws-cleanroomsml](https://crates.io/crates/cortexa-aws-cleanroomsml) | 0.1.0 | 0 | AWS CLEANROOMSML service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-05 15:18:59 | [atomic-write-kit](https://crates.io/crates/atomic-write-kit) | 0.1.0 | 0 | Crash-safe file persistence: sibling temp file, fsync, atomic rename; io errors… |
-| 2026-12-05 15:19:58 | [bald-args-gnu-defaults](https://crates.io/crates/bald-args-gnu-defaults) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 15:20:25 | [cyclic-thermal](https://crates.io/crates/cyclic-thermal) | 0.1.0 | 0 | Formally certified IEC 60853 cyclic and transient thermal bounds for buried pow… |
+| 2026-12-05 15:25:24 | [shellous-ipc](https://crates.io/crates/shellous-ipc) | 0.1.0 | 0 | Unix socket IPC and a command-line client for invoking named actions in running… |
+| 2026-12-05 15:25:24 | [shellous-reactive](https://crates.io/crates/shellous-reactive) | 0.1.0 | 0 | A fine-grained reactive runtime with signals, memos, effects, and automatic dep… |
+| 2026-12-05 15:25:25 | [shellous-service](https://crates.io/crates/shellous-service) | 0.1.0 | 0 | A common interface for integrating system services into a calloop event loop. |
+| 2026-12-05 15:25:25 | [shellous-types](https://crates.io/crates/shellous-types) | 0.1.0 | 0 | Shared common types for Shellous. |
+| 2026-12-05 15:25:28 | [shellous-battery](https://crates.io/crates/shellous-battery) | 0.1.0 | 0 | Reactive battery and charging state monitoring on Linux using sysfs and kernel… |
+| 2026-12-05 15:25:52 | [cortexa-aws-cloud9](https://crates.io/crates/cortexa-aws-cloud9) | 0.1.0 | 0 | AWS CLOUD9 service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 15:26:54 | [boltz-zod-derive](https://crates.io/crates/boltz-zod-derive) | 0.1.0 | 0 | Derive macro (#[derive(ZodSchema)]) for boltz-zod |
+| 2026-12-05 15:27:08 | [boltz-zod](https://crates.io/crates/boltz-zod) | 0.1.1 | 0 | Zod-inspired schema validation for serde_json values: string, number, boolean,… |
+| 2026-12-05 15:30:01 | [bald-args-macho](https://crates.io/crates/bald-args-macho) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 15:33:34 | [lokey-keyboard-macros](https://crates.io/crates/lokey-keyboard-macros) | 0.1.0 | 0 | Keyboard component for the lokey framework (macro crate) |
+| 2026-12-05 15:34:56 | [shellous-compositor](https://crates.io/crates/shellous-compositor) | 0.1.0 | 0 | Reactive compositor state and workspace control through extensible compositor b… |
+| 2026-12-05 15:35:46 | [cortexa-aws-cloudcontrol](https://crates.io/crates/cortexa-aws-cloudcontrol) | 0.1.0 | 0 | AWS CLOUDCONTROL service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 15:36:34 | [bytebury-cli](https://crates.io/crates/bytebury-cli) | 0.2.0 | 0 | The official CLI for Bytebury (`bytebury` / `bb`) — powered by the `bibby` Rust… |
+| 2026-12-05 15:37:36 | [difftrio](https://crates.io/crates/difftrio) | 0.1.0 | 0 | Three-way merge for JSON documents with conflict reporting |
+| 2026-12-05 15:39:59 | [bald-ctf-dedup](https://crates.io/crates/bald-ctf-dedup) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 15:41:36 | [lokey-keyboard-odyn](https://crates.io/crates/lokey-keyboard-odyn) | 0.1.0 | 0 | Keyboard odyn component for the lokey framework |
+| 2026-12-05 15:41:37 | [lokey-led-array-odyn](https://crates.io/crates/lokey-led-array-odyn) | 0.1.0 | 0 | LED array odyn component for the lokey framework |
+| 2026-12-05 15:41:39 | [libcronet-sys](https://crates.io/crates/libcronet-sys) | 0.1.0 | 0 | Low-level FFI bindings to Chromium Cronet (libcronet), with optional prebuilt-b… |
+| 2026-12-05 15:41:40 | [libcronet](https://crates.io/crates/libcronet) | 0.1.0 | 0 | Rust bindings for Chromium Cronet (naiveproxy) - port of github.com/SagerNet/cr… |
+| 2026-12-05 15:41:45 | [lokey-layer](https://crates.io/crates/lokey-layer) | 0.1.0 | 0 | Layer management for the lokey framework |
+| 2026-12-05 15:41:48 | [lokey-odyn](https://crates.io/crates/lokey-odyn) | 0.1.0 | 0 | Dynamic configuration protocol support for the lokey framework |
+| 2026-12-05 15:42:18 | [shellous-image](https://crates.io/crates/shellous-image) | 0.1.0 | 0 | Image handles, decoding, downscaling, and pixel transfer to the renderer. |
+| 2026-12-05 15:45:54 | [cortexa-aws-clouddirectory](https://crates.io/crates/cortexa-aws-clouddirectory) | 0.1.0 | 0 | AWS CLOUDDIRECTORY service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-05 15:46:27 | [zwire-core](https://crates.io/crates/zwire-core) | 0.1.0 | 0 | Zero-global scoped push-pull reactive arena with Copy handles, forward-only unw… |
+| 2026-12-05 15:46:31 | [zwire-collections](https://crates.io/crates/zwire-collections) | 0.1.0 | 0 | Zero-dependency, no_std-compatible exact incremental 2-level Chunked B-Tree wit… |
+| 2026-12-05 15:46:40 | [zwire-tx](https://crates.io/crates/zwire-tx) | 0.1.0 | 0 | Rebaseable optimistic mutation layers, RAII auto-revert guards, atomic zero-fli… |
+| 2026-12-05 15:47:45 | [zwire-protocol](https://crates.io/crates/zwire-protocol) | 0.1.0 | 0 | Open wire protocols, zero-dependency JSON hydration, ExternalSource, SyncBridge… |
+| 2026-12-05 15:47:52 | [zwire](https://crates.io/crates/zwire) | 0.1.0 | 0 | Zero-dependency, no_std-compatible transactional reactive state engine: scoped… |
+| 2026-12-05 15:48:29 | [dismips](https://crates.io/crates/dismips) | 0.1.0 | 0 | MIPS instruction decoder generated from LLVM's MIPS description: MIPS I to V, M… |
+| 2026-12-05 15:49:58 | [bald-ctf-validate](https://crates.io/crates/bald-ctf-validate) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 15:50:53 | [nodh-core](https://crates.io/crates/nodh-core) | 0.1.0 | 0 | Domain types and traits for the nodh backup tool, with no I/O |
+| 2026-12-05 15:50:55 | [nodh-fs-s3](https://crates.io/crates/nodh-fs-s3) | 0.1.0 | 0 | S3 and S3-compatible destination for the nodh backup tool |
+| 2026-12-05 15:50:55 | [nodh-os](https://crates.io/crates/nodh-os) | 0.1.0 | 0 | Operating-system adapters for the nodh backup tool |
+| 2026-12-05 15:50:55 | [nodh-fs-local](https://crates.io/crates/nodh-fs-local) | 0.1.0 | 0 | Local file system source and destination for the nodh backup tool |
+| 2026-12-05 15:50:56 | [nodh-index](https://crates.io/crates/nodh-index) | 0.1.0 | 0 | SQLite catalog for the nodh backup tool |
+| 2026-12-05 15:53:32 | [lokey-led-array](https://crates.io/crates/lokey-led-array) | 0.1.0 | 0 | LED array component for the lokey framework |
+| 2026-12-05 15:54:43 | [hazard3-ld2410](https://crates.io/crates/hazard3-ld2410) | 0.2.0 | 0 | Async Hazard 3 and Embassy HAL driver for the LD2410C human presence radar |
+| 2026-12-05 15:55:54 | [cortexa-aws-cloudfront](https://crates.io/crates/cortexa-aws-cloudfront) | 0.1.0 | 0 | AWS CLOUDFRONT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 15:59:28 | [laravel-mcp-server](https://crates.io/crates/laravel-mcp-server) | 0.2.0 | 0 | Model Context Protocol servers for Laravel for Rust: tools, resources, and prom… |
+| 2026-12-05 15:59:59 | [bald-ctf-wire](https://crates.io/crates/bald-ctf-wire) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 16:00:22 | [oomtop-core](https://crates.io/crates/oomtop-core) | 0.2.1 | 0 | oomtop core: pure data model, units, attribution, headroom, forecast, throttle,… |
+| 2026-12-05 16:00:33 | [oomtop-adapters](https://crates.io/crates/oomtop-adapters) | 0.2.1 | 0 | oomtop adapters: local model-server and sandbox APIs (localhost only, 200 ms ti… |
+| 2026-12-05 16:00:38 | [oomtop-collect](https://crates.io/crates/oomtop-collect) | 0.2.1 | 0 | oomtop collectors: OS Sources (I/O) and pure decoders, sampler, fixture replay |
+| 2026-12-05 16:00:51 | [oomtop-config](https://crates.io/crates/oomtop-config) | 0.2.1 | 0 | oomtop configuration: layered config, themes, keymaps, JSON Schema, comment-pre… |
+| 2026-12-05 16:01:01 | [oomtop-detect](https://crates.io/crates/oomtop-detect) | 0.2.1 | 0 | oomtop detection rules: built-in and user TOML rule sets for attribution |
+| 2026-12-05 16:01:07 | [lokey-keyboard](https://crates.io/crates/lokey-keyboard) | 0.1.0 | 0 | Keyboard component for the lokey framework |
+| 2026-12-05 16:01:50 | [fm-score](https://crates.io/crates/fm-score) | 0.1.0 | 0 | The score model: what a score says (its parts, bars, notes and marks, as .fmn w… |
+| 2026-12-05 16:01:59 | [arc-gpui-ios](https://crates.io/crates/arc-gpui-ios) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_ios` crate (gpui-pre snapshot of zed@f12695… |
+| 2026-12-05 16:02:07 | [fm-transcribe](https://crates.io/crates/fm-transcribe) | 0.1.0 | 0 | The .fmn compiler: a score written as text (docs/transcribing.md) checked bar b… |
+| 2026-12-05 16:02:32 | [fm-vector](https://crates.io/crates/fm-vector) | 0.1.0 | 0 | A notation program's PDF read from its vectors: every notehead, stem, beam and… |
+| 2026-12-05 16:05:47 | [cortexa-aws-cloudfront-keyvaluestore](https://crates.io/crates/cortexa-aws-cloudfront-keyvaluestore) | 0.1.0 | 0 | AWS CLOUDFRONT-KEYVALUESTORE service client and resource abstractions for corte… |
+| 2026-12-05 16:07:06 | [tauri-plugin-m3ui](https://crates.io/crates/tauri-plugin-m3ui) | 0.1.0 | 0 | Rust side of @m3ui-vue/tauri: the desktop's window button layout for MTitleBar,… |
+| 2026-12-05 16:09:58 | [bald-dso-gnu-hash](https://crates.io/crates/bald-dso-gnu-hash) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 16:11:36 | [oomtop-serve](https://crates.io/crates/oomtop-serve) | 0.2.1 | 0 | oomtop HTTP JSON + Prometheus /metrics server (127.0.0.1 by default) |
+| 2026-12-05 16:11:48 | [laravel-rust-cookieconsent](https://crates.io/crates/laravel-rust-cookieconsent) | 0.2.0 | 0 | GDPR cookie consent banner, consent log and consent middleware for Laravel for… |
+| 2026-12-05 16:13:33 | [lokey-mouse](https://crates.io/crates/lokey-mouse) | 0.1.0 | 0 | Mouse component for the lokey framework |
+| 2026-12-05 16:15:02 | [nodh-engine](https://crates.io/crates/nodh-engine) | 0.1.0 | 0 | Backup, verify, restore and delete-source logic for the nodh backup tool |
+| 2026-12-05 16:15:04 | [nodh-mcp](https://crates.io/crates/nodh-mcp) | 0.1.0 | 0 | Model Context Protocol server for the nodh backup tool |
+| 2026-12-05 16:15:53 | [cortexa-aws-cloudhsm](https://crates.io/crates/cortexa-aws-cloudhsm) | 0.1.0 | 0 | AWS CLOUDHSM service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 16:19:00 | [chart-live-scene](https://crates.io/crates/chart-live-scene) | 0.1.0 | 0 | A renderer-independent 2D chart scene with a hit index, and its SVG, CL2D and A… |
+| 2026-12-05 16:19:05 | [chart-live-accel](https://crates.io/crates/chart-live-accel) | 0.1.0 | 0 | Zero-dependency 2D geometry and layout kernels (point-in-path, Delaunay, marchi… |
+| 2026-12-05 16:19:12 | [chart-live-ai](https://crates.io/crates/chart-live-ai) | 0.1.0 | 0 | Bring-your-own-model AI for chart-live: selection-aware chart editing, talk-to-… |
+| 2026-12-05 16:19:16 | [chart-live-share](https://crates.io/crates/chart-live-share) | 0.1.0 | 0 | Playground links and QR codes for the chart-live command lines. |
 
 ## Data source
 

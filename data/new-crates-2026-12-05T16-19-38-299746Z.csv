@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T15:25:24.175168Z,shellous-ipc,0.1.0,0,0,https://github.com/shellous/shellous,Unix socket IPC and a command-line client for invoking named actions in running Shellous applications.
+2026-12-05T15:25:24.657403Z,shellous-reactive,0.1.0,0,0,https://github.com/shellous/shellous,"A fine-grained reactive runtime with signals, memos, effects, and automatic dependency tracking."
+2026-12-05T15:25:25.117175Z,shellous-service,0.1.0,0,0,https://github.com/shellous/shellous,A common interface for integrating system services into a calloop event loop.
+2026-12-05T15:25:25.690232Z,shellous-types,0.1.0,0,0,https://github.com/shellous/shellous,Shared common types for Shellous.
+2026-12-05T15:25:28.594704Z,shellous-battery,0.1.0,0,0,https://github.com/shellous/shellous,Reactive battery and charging state monitoring on Linux using sysfs and kernel uevents.
+2026-12-05T15:25:52.573525Z,cortexa-aws-cloud9,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUD9 service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T15:26:54.56833Z,boltz-zod-derive,0.1.0,0,0,https://github.com/boltz-one/rust,Derive macro (#[derive(ZodSchema)]) for boltz-zod
+2026-12-05T15:27:08.774825Z,boltz-zod,0.1.1,0,0,https://github.com/boltz-one/rust,"Zod-inspired schema validation for serde_json values: string, number, boolean, array, object, tuple, union, literal, optional schemas, path-aware errors, localized messages, and #[derive(ZodSchema)]"
+2026-12-05T15:30:01.370078Z,bald-args-macho,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T15:33:34.760647Z,lokey-keyboard-macros,0.1.0,0,0,https://github.com/nn1ks/lokey,Keyboard component for the lokey framework (macro crate)
+2026-12-05T15:34:56.47196Z,shellous-compositor,0.1.0,0,0,https://github.com/shellous/shellous,Reactive compositor state and workspace control through extensible compositor backends.
+2026-12-05T15:35:46.73849Z,cortexa-aws-cloudcontrol,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDCONTROL service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T15:36:34.27702Z,bytebury-cli,0.2.0,0,0,https://github.com/bytebury/cli,The official CLI for Bytebury (`bytebury` / `bb`) — powered by the `bibby` Rust SDK.
+2026-12-05T15:37:36.116096Z,difftrio,0.1.0,0,0,https://github.com/aether-flux/difftrio,Three-way merge for JSON documents with conflict reporting
+2026-12-05T15:39:59.266383Z,bald-ctf-dedup,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T15:41:36.699998Z,lokey-keyboard-odyn,0.1.0,0,0,https://github.com/nn1ks/lokey,Keyboard odyn component for the lokey framework
+2026-12-05T15:41:37.148251Z,lokey-led-array-odyn,0.1.0,0,0,https://github.com/nn1ks/lokey,LED array odyn component for the lokey framework
+2026-12-05T15:41:39.486886Z,libcronet-sys,0.1.0,0,0,https://github.com/rust-proxy/cronet-rs,"Low-level FFI bindings to Chromium Cronet (libcronet), with optional prebuilt-binary download."
+2026-12-05T15:41:40.864819Z,libcronet,0.1.0,0,0,https://github.com/rust-proxy/cronet-rs,Rust bindings for Chromium Cronet (naiveproxy) - port of github.com/SagerNet/cronet-go
+2026-12-05T15:41:45.048686Z,lokey-layer,0.1.0,0,0,https://github.com/nn1ks/lokey,Layer management for the lokey framework
+2026-12-05T15:41:48.475684Z,lokey-odyn,0.1.0,0,0,https://github.com/nn1ks/lokey,Dynamic configuration protocol support for the lokey framework
+2026-12-05T15:42:18.99122Z,shellous-image,0.1.0,0,0,https://github.com/shellous/shellous,"Image handles, decoding, downscaling, and pixel transfer to the renderer."
+2026-12-05T15:45:54.029548Z,cortexa-aws-clouddirectory,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDDIRECTORY service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T15:46:27.210721Z,zwire-core,0.1.0,0,0,https://github.com/kjmin-dev/zwire,"Zero-global scoped push-pull reactive arena with Copy handles, forward-only unwatched links, and zero-deadlock SyncScope"
+2026-12-05T15:46:31.774616Z,zwire-collections,0.1.0,0,0,https://github.com/kjmin-dev/zwire,"Zero-dependency, no_std-compatible exact incremental 2-level Chunked B-Tree with O(1) Top-K boundary pruning"
+2026-12-05T15:46:40.557619Z,zwire-tx,0.1.0,0,0,https://github.com/kjmin-dev/zwire,"Rebaseable optimistic mutation layers, RAII auto-revert guards, atomic zero-flicker settle, and STM read-verify drafts for zwire-core"
+2026-12-05T15:47:45.679789Z,zwire-protocol,0.1.0,0,0,https://github.com/kjmin-dev/zwire,"Open wire protocols, zero-dependency JSON hydration, ExternalSource, SyncBridge, and Inspector hooks compatible with @zwire/core"
+2026-12-05T15:47:52.510615Z,zwire,0.1.0,0,0,https://github.com/kjmin-dev/zwire,"Zero-dependency, no_std-compatible transactional reactive state engine: scoped push-pull arena, rebaseable optimistic layers + STM drafts, exact incremental Top-K collections, and open @zwire/core wi…"
+2026-12-05T15:48:29.117985Z,dismips,0.1.0,0,0,https://github.com/ATRAPSLLC/dismips,"MIPS instruction decoder generated from LLVM's MIPS description: MIPS I to V, MIPS32/MIPS64 R1 to R6, microMIPS, and the DSP, MSA, MT, VZ, EVA, CRC, GINV and Octeon extensions"
+2026-12-05T15:49:58.907832Z,bald-ctf-validate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T15:50:53.359707Z,nodh-core,0.1.0,0,0,https://github.com/uttam-gelot/nodh,"Domain types and traits for the nodh backup tool, with no I/O"
+2026-12-05T15:50:55.052331Z,nodh-fs-s3,0.1.0,0,0,https://github.com/uttam-gelot/nodh,S3 and S3-compatible destination for the nodh backup tool
+2026-12-05T15:50:55.318046Z,nodh-os,0.1.0,0,0,https://github.com/uttam-gelot/nodh,Operating-system adapters for the nodh backup tool
+2026-12-05T15:50:55.97046Z,nodh-fs-local,0.1.0,0,0,https://github.com/uttam-gelot/nodh,Local file system source and destination for the nodh backup tool
+2026-12-05T15:50:56.280347Z,nodh-index,0.1.0,0,0,https://github.com/uttam-gelot/nodh,SQLite catalog for the nodh backup tool
+2026-12-05T15:53:32.863195Z,lokey-led-array,0.1.0,0,0,https://github.com/nn1ks/lokey,LED array component for the lokey framework
+2026-12-05T15:54:43.814712Z,hazard3-ld2410,0.2.0,0,0,https://github.com/jorgeandrecastro/hazard3-ld2410,Async Hazard 3 and Embassy HAL driver for the LD2410C human presence radar
+2026-12-05T15:55:54.278709Z,cortexa-aws-cloudfront,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDFRONT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T15:59:28.830973Z,laravel-mcp-server,0.2.0,0,0,https://github.com/reusserdesign/laravel-rust-mcp,"Model Context Protocol servers for Laravel for Rust: tools, resources, and prompts over Streamable HTTP and stdio."
+2026-12-05T15:59:59.866579Z,bald-ctf-wire,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T16:00:22.03631Z,oomtop-core,0.2.1,0,0,https://github.com/iprajax/oomtop,"oomtop core: pure data model, units, attribution, headroom, forecast, throttle, query and ranking logic (no I/O)"
+2026-12-05T16:00:33.042641Z,oomtop-adapters,0.2.1,0,0,https://github.com/iprajax/oomtop,"oomtop adapters: local model-server and sandbox APIs (localhost only, 200 ms timeouts)"
+2026-12-05T16:00:38.179126Z,oomtop-collect,0.2.1,0,0,https://github.com/iprajax/oomtop,"oomtop collectors: OS Sources (I/O) and pure decoders, sampler, fixture replay"
+2026-12-05T16:00:51.787031Z,oomtop-config,0.2.1,0,0,https://github.com/iprajax/oomtop,"oomtop configuration: layered config, themes, keymaps, JSON Schema, comment-preserving writes"
+2026-12-05T16:01:01.684379Z,oomtop-detect,0.2.1,0,0,https://github.com/iprajax/oomtop,oomtop detection rules: built-in and user TOML rule sets for attribution
+2026-12-05T16:01:07.849839Z,lokey-keyboard,0.1.0,0,0,https://github.com/nn1ks/lokey,Keyboard component for the lokey framework
+2026-12-05T16:01:50.249189Z,fm-score,0.1.0,0,0,https://github.com/fermata-music/copyist,"The score model: what a score says (its parts, bars, notes and marks, as .fmn writes them) and what is worked out from that for the page. The .fmn compiler, the PDF reader and an editor share it."
+2026-12-05T16:01:59.31358Z,arc-gpui-ios,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_ios` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T16:02:07.188663Z,fm-transcribe,0.1.0,0,0,https://github.com/fermata-music/copyist,"The .fmn compiler: a score written as text (docs/transcribing.md) checked bar by bar and compiled to MusicXML. Used by the CLI, the scan-to-score skill and the web player's PDF reading."
+2026-12-05T16:02:32.312575Z,fm-vector,0.1.0,0,0,https://github.com/fermata-music/copyist,"A notation program's PDF read from its vectors: every notehead, stem, beam and barline where the engraver put it, read into .fmn and compiled to MusicXML, with the words from the PDF's text. No model…"
+2026-12-05T16:05:47.232081Z,cortexa-aws-cloudfront-keyvaluestore,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDFRONT-KEYVALUESTORE service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T16:07:06.341338Z,tauri-plugin-m3ui,0.1.0,0,0,https://github.com/m3ui-vue/m3ui-vue-tauri,"Rust side of @m3ui-vue/tauri: the desktop's window button layout for MTitleBar, and switching decorations and native menus in a running window"
+2026-12-05T16:09:58.980739Z,bald-dso-gnu-hash,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T16:11:36.375347Z,oomtop-serve,0.2.1,0,0,https://github.com/iprajax/oomtop,oomtop HTTP JSON + Prometheus /metrics server (127.0.0.1 by default)
+2026-12-05T16:11:48.901593Z,laravel-rust-cookieconsent,0.2.0,0,0,https://github.com/core45/laravel-rust-cookieconsent,"GDPR cookie consent banner, consent log and consent middleware for Laravel for Rust."
+2026-12-05T16:13:33.971942Z,lokey-mouse,0.1.0,0,0,https://github.com/nn1ks/lokey,Mouse component for the lokey framework
+2026-12-05T16:15:02.479252Z,nodh-engine,0.1.0,0,0,https://github.com/uttam-gelot/nodh,"Backup, verify, restore and delete-source logic for the nodh backup tool"
+2026-12-05T16:15:04.389525Z,nodh-mcp,0.1.0,0,0,https://github.com/uttam-gelot/nodh,Model Context Protocol server for the nodh backup tool
+2026-12-05T16:15:53.745173Z,cortexa-aws-cloudhsm,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CLOUDHSM service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T16:19:00.827361Z,chart-live-scene,0.1.0,0,0,https://github.com/google/aetherux,"A renderer-independent 2D chart scene with a hit index, and its SVG, CL2D and AE2D writers."
+2026-12-05T16:19:05.335866Z,chart-live-accel,0.1.0,0,0,https://github.com/google/aetherux,"Zero-dependency 2D geometry and layout kernels (point-in-path, Delaunay, marching-squares contours, Barnes-Hut force layout) for D3-Live."
+2026-12-05T16:19:12.870793Z,chart-live-ai,0.1.0,0,0,https://github.com/google/aetherux,"Bring-your-own-model AI for chart-live: selection-aware chart editing, talk-to-select, chart from image and voice session setup."
+2026-12-05T16:19:16.052849Z,chart-live-share,0.1.0,0,0,https://github.com/google/aetherux,Playground links and QR codes for the chart-live command lines.
