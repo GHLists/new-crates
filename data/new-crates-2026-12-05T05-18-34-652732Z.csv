@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T04:21:03.856146Z,ocrblaze,0.1.0,0,0,https://github.com/sundarshahi/ocrblaze,"PaddleOCR (PP-OCRv5) text detection and recognition in Rust, with the same readings as RapidOCR in Python, in less memory"
+2026-12-05T04:25:18.922994Z,capsid-volume,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Named Capsid volumes: provisioning, backups, and moves between hosts."
+2026-12-05T04:25:47.594882Z,aluxcat-matrix,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T04:26:49.491629Z,cherenkov,0.0.0,0,0,https://github.com/water-rs/waterui,GPU 2D rendering engine for modern hardware
+2026-12-05T04:27:15.165707Z,dynamo-lpx,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T04:29:04.66969Z,incierge-kernel,0.4.1,0,0,https://github.com/Incierge3789/incierge-oss,"Incierge native Rust kernel: desired-state diff-compute, recurring-defect scan, capability state machine, identity, capacity ledger, dispatch ranking, Done gate, supervisor and message-bus protocol."
+2026-12-05T04:29:48.336156Z,gpui-kit-block-editor,0.1.0,0,0,https://github.com/nrf110/gpui-kit-block-editor,Collaborative native rich-text block editor for GPUI Kit
+2026-12-05T04:35:09.321846Z,oxblade-icons,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-icons,Rust port of blade-ui-kit/blade-icons: render inline SVG icons in Rust and oxblade.
+2026-12-05T04:35:27.607812Z,capsid-supervisor,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The Capsid VM supervisor, a process that boots one instance attempt, monitors it, and handles its boot snapshot."
+2026-12-05T04:36:00.828547Z,aluxcat-mealy,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T04:36:49.568054Z,cherenkov-gpu,0.0.0,0,0,https://github.com/water-rs/waterui,wgpu backend for the Cherenkov 2D rendering engine
+2026-12-05T04:37:00.868953Z,oxblade-heroicons,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-icon-sets,SVG icons from Heroicons 2.2.0 for oxblade.
+2026-12-05T04:37:14.974208Z,dynamo-lpx-sidecar,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T04:37:45.965105Z,mindz,0.0.2,0,0,https://github.com/bayramkotan/mindz,"Learn AI by watching it think: gradient descent and BPE tokenization recorded step by step with real numbers, the same runs as the mindz desktop app."
+2026-12-05T04:39:32.736236Z,musicbrainz-api-ureq,0.1.0,0,0,https://github.com/tagwire/musicbrainz-api,ureq transport for musicbrainz-api: the blocking MusicBrainz client
+2026-12-05T04:39:37.327902Z,musicbrainz-api-reqwest,0.1.0,0,0,https://github.com/tagwire/musicbrainz-api,reqwest transport for musicbrainz-api: the async MusicBrainz client (tokio)
+2026-12-05T04:40:48.029822Z,oxblade-lucide,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-icon-sets,SVG icons from Lucide 1.66.0 for oxblade.
+2026-12-05T04:42:25.373745Z,sparrow-access,0.0.0,0,0,https://github.com/Blackcat-Informatics/sparrow,Name reservation for a Sparrow workspace crate; no functionality yet
+2026-12-05T04:42:31.651137Z,sparrow-archive,0.0.0,0,0,https://github.com/Blackcat-Informatics/sparrow,Name reservation for a Sparrow workspace crate; no functionality yet
+2026-12-05T04:42:35.42223Z,sparrow-server,0.0.0,0,0,https://github.com/Blackcat-Informatics/sparrow,Name reservation for a Sparrow workspace crate; no functionality yet
+2026-12-05T04:44:44.456732Z,capsid-worker,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"A Capsid worker, which admits instances against host capacity, launches them through VM supervisors, and reconciles them."
+2026-12-05T04:46:14.450884Z,aluxcat-num,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T04:46:49.632112Z,cherenkov-cpu,0.0.0,0,0,https://github.com/water-rs/waterui,CPU raster backend for the Cherenkov 2D rendering engine
+2026-12-05T04:47:15.320701Z,dynamo-mocker-engine,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T04:47:45.427394Z,laravel-rust-passport,0.2.1,0,0,https://github.com/reusserdesign/laravel-rust-passport,"An OAuth 2 authorization server for Laravel for Rust: authorization codes with PKCE, refresh tokens, client credentials, dynamic client registration, and consent."
+2026-12-05T04:50:38.369676Z,laravel-rust-passkeys,0.1.0,0,0,https://github.com/reusserdesign/laravel-rust-passkeys-server,"Passwordless authentication with WebAuthn passkeys for Laravel for Rust, serving the routes the @laravel/passkeys client calls."
+2026-12-05T04:52:00.500779Z,laravel-rust-fortify,0.1.0,0,0,https://github.com/reusserdesign/laravel-rust-fortify,"A frontend-agnostic authentication backend for Laravel for Rust: login, registration, password resets, email verification, password confirmation, and two-factor authentication."
+2026-12-05T04:55:07.723526Z,capsid-controller,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The Capsid control actor's request framework: the context requests run against, the channel that queues them, and the replies they wait on."
+2026-12-05T04:56:02.091999Z,vaeljs-module-policy,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,Engine-independent module format and path policy shared by vaeljs runtimes
+2026-12-05T04:56:04.477016Z,vaeljs-dts,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,Engine-neutral TypeScript declaration (.d.ts) bundles for vaeljs and vaeljs-lite runtime profiles
+2026-12-05T04:56:07.100538Z,vaeljs-builtins,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,Engine-independent Vael built-in module implementations shared by the V8 and QuickJS runtimes
+2026-12-05T04:56:09.961117Z,vaeljs-std,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,Engine-neutral synchronous standard library cores for vael:* modules shared by V8 and QuickJS runtimes
+2026-12-05T04:56:27.725408Z,aluxcat-rep,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T04:56:49.60023Z,cherenkov-stroke,0.0.0,0,0,https://github.com/water-rs/waterui,Stroke expansion that splits cubic Beziers at cusps before kurbo strokes them
+2026-12-05T04:57:15.255141Z,dynamo-sglang,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T04:57:35.133384Z,rust-fmtoml,0.1.1,0,0,https://github.com/Ray12131415/rust-fmtoml,A cargo subcommand that formats Cargo.toml files with correct key alignment
+2026-12-05T04:57:43.291682Z,pqqr,0.1.1,0,0,https://github.com/cB-Sigma/pqqr,Post-quantum signed QR codes that still scan: issue and verify codes signed with ML-DSA-44 through a transparency log
+2026-12-05T05:02:08.012347Z,kirino-auth-server,0.13.0,0,0,,"The auth composition layer: machine-readable error codes, mountable endpoints, session plumbing"
+2026-12-05T05:02:28.637196Z,rollbook-sdk,0.4.0,0,0,https://github.com/LBreede/rollbook-sdk,Blocking Rust client for the Rollbook film-photography journal API
+2026-12-05T05:04:30.335597Z,capsid-job,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Capsid jobs, job groups, and function runs: placing them on workers and recording how they finish."
+2026-12-05T05:05:11.503498Z,vaeljs-dbapi,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,Driver-neutral SQL API with strict JSON configuration and portable named or positional parameters
+2026-12-05T05:06:40.995373Z,aluxcat-series,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T05:06:49.474584Z,cherenkov-simd,0.0.0,0,0,https://github.com/water-rs/waterui,Shared SIMD dispatch and math for the graphics stack
+2026-12-05T05:07:15.774242Z,dynamo-sglang-mocker,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T05:08:11.099571Z,tailnet,0.1.0,0,0,https://github.com/signal-slot/tailnet-rs,"A device that joins a Tailscale network by itself: the node (ts2021 control, WireGuard, DERP, disco, smoltcp TCP), its setup shell, and an ESP32 (ESP-IDF) platform"
+2026-12-05T05:08:29.030855Z,rupirate-socialite,0.2.0,0,0,https://github.com/SaadMajeed565/rupirate,"OAuth login for Laravel Rust in the Socialite style: Google, GitHub, Microsoft and Facebook drivers, redirect + callback routes (laravel/socialite for Rust)."
+2026-12-05T05:12:22.528579Z,laravel-openid-connect,0.1.0,0,0,https://github.com/adrum/openid-connect-rust,"OpenID Connect providers for Laravel for Rust's social login: discovery, ID token checks, RP-initiated and back-channel logout."
+2026-12-05T05:13:26.381616Z,capsid-recovery,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,Checks a Capsid node's state after a restart and inventories what a lost worker left behind.
+2026-12-05T05:15:11.163811Z,vaeljs-messaging-core,0.0.0-alpha.4,0,0,https://github.com/neotales/vaeljs,"Engine-neutral pure-Rust async messaging core (Redis RESP2/RESP3, NATS + JetStream, AMQP 0-9-1) over TCP and rustls TLS"
+2026-12-05T05:16:29.191678Z,wavegraph-ui,0.0.1,0,0,https://github.com/fm1-rust/wavegraph,Portable drawing traits and controls for WaveGraph instrument panels
+2026-12-05T05:16:49.568085Z,waterui-ts-schema,0.0.0,0,0,https://github.com/water-rs/waterui,"TypeScript props contract schema for WaterUI, encoded into the compiled artifact"
+2026-12-05T05:16:54.233506Z,aluxcat-smt,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T05:17:15.126427Z,dynamo-triton,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate

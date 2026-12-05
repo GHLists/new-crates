@@ -8,55 +8,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:19 UTC
+## Latest list — 2026-12-05 05:18 UTC
 
-New crates published between 2026-12-05 03:20 UTC and 2026-12-05 04:19 UTC.
+New crates published between 2026-12-05 04:19 UTC and 2026-12-05 05:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T04-19-03-695788Z.csv)
+[Full CSV](data/new-crates-2026-12-05T05-18-34-652732Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 03:20:23 | [rupirate-cashier](https://crates.io/crates/rupirate-cashier) | 0.2.0 | 0 | Subscriptions and billing for Laravel Rust: a fluent wrapper over the Stripe HT… |
-| 2026-12-05 03:24:26 | [aluxcat-incremental](https://crates.io/crates/aluxcat-incremental) | 0.0.0 | 0 | Reserved for AluxCat. |
-| 2026-12-05 03:25:00 | [capsid-cluster-registry](https://crates.io/crates/capsid-cluster-registry) | 0.1.0-alpha.1 | 0 | The Capsid controller's records of cluster members: enrollment tokens, certific… |
-| 2026-12-05 03:26:48 | [ai_image_editor](https://crates.io/crates/ai_image_editor) | 0.1.0 | 0 | Prompt toolkit and website helper for AI Image Editor, a free prompt-driven pho… |
-| 2026-12-05 03:26:49 | [waterui-markdown](https://crates.io/crates/waterui-markdown) | 0.0.0 | 0 | Markdown and streaming rich-text rendering components for WaterUI |
-| 2026-12-05 03:27:15 | [dynamo-global-discovery-service](https://crates.io/crates/dynamo-global-discovery-service) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
-| 2026-12-05 03:29:59 | [bald-alloc-pages](https://crates.io/crates/bald-alloc-pages) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 03:31:20 | [lumen-dioxus](https://crates.io/crates/lumen-dioxus) | 0.0.0 | 0 | Name placeholder for the Lumen UI crate. Depend on lumen-dioxus 6.0 or later. |
-| 2026-12-05 03:34:40 | [aluxcat-interval](https://crates.io/crates/aluxcat-interval) | 0.0.0 | 0 | Reserved for AluxCat. |
-| 2026-12-05 03:35:18 | [capsid-attachment](https://crates.io/crates/capsid-attachment) | 0.1.0-alpha.1 | 0 | Connects Capsid clients to a process, port, or workspace on any worker, through… |
-| 2026-12-05 03:36:01 | [dcc-buddy-protocol](https://crates.io/crates/dcc-buddy-protocol) | 0.2.2 | 0 | Wire protocol types and IPC endpoint constants for dcc-buddy |
-| 2026-12-05 03:36:11 | [dcc-buddy-client](https://crates.io/crates/dcc-buddy-client) | 0.2.2 | 0 | Thin non-blocking IPC client SDK for dcc-buddy backed by ipckit with automatic… |
-| 2026-12-05 03:36:35 | [dcc-buddy-daemon](https://crates.io/crates/dcc-buddy-daemon) | 0.2.2 | 0 | Standalone cross-platform visual AI companion daemon for DCC-MCP and DCC-CUA |
-| 2026-12-05 03:36:49 | [waterui-widgets](https://crates.io/crates/waterui-widgets) | 0.0.0 | 0 | The type-restricted authoring surface, shared state store, and timeline reload… |
-| 2026-12-05 03:37:15 | [dynamo-global-frontend](https://crates.io/crates/dynamo-global-frontend) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
-| 2026-12-05 03:39:58 | [bald-ar](https://crates.io/crates/bald-ar) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 03:42:16 | [redblue](https://crates.io/crates/redblue) | 0.2.0 | 0 | Seal files with an embedded BLAKE3 trailer and verify them later |
-| 2026-12-05 03:42:18 | [redblue-cli](https://crates.io/crates/redblue-cli) | 0.1.0 | 0 | The redblue command: seal, verify and unseal files |
-| 2026-12-05 03:42:19 | [redblue-redb](https://crates.io/crates/redblue-redb) | 0.1.0 | 0 | A redb storage backend that keeps redb files sealed with a redblue trailer |
-| 2026-12-05 03:44:54 | [aluxcat-iso](https://crates.io/crates/aluxcat-iso) | 0.0.0 | 0 | Reserved for AluxCat. |
-| 2026-12-05 03:45:13 | [capsid-preparation](https://crates.io/crates/capsid-preparation) | 0.1.0-alpha.1 | 0 | Turns OCI images into bootable Capsid disks: registry pulls, the builder VM, an… |
-| 2026-12-05 03:46:21 | [tsnode](https://crates.io/crates/tsnode) | 0.1.0 | 0 | Minimal userspace Tailscale node: ts2021 control client, WireGuard, DERP, disco… |
-| 2026-12-05 03:46:24 | [tailnet-shell](https://crates.io/crates/tailnet-shell) | 0.1.0 | 0 | The setup shell of a device that joins a tailnet by itself: Wi-Fi, hostname, Ta… |
-| 2026-12-05 03:46:49 | [waterui-inspector-runtime](https://crates.io/crates/waterui-inspector-runtime) | 0.0.0 | 0 | Runtime Inspector server and telemetry bridge for WaterUI |
-| 2026-12-05 03:47:15 | [dynamo-global-router](https://crates.io/crates/dynamo-global-router) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
-| 2026-12-05 03:49:33 | [tailnet-esp](https://crates.io/crates/tailnet-esp) | 0.1.0 | 0 | An ESP32 (ESP-IDF) that joins a tailnet by itself: Wi-Fi, NVS, TLS, the setup s… |
-| 2026-12-05 03:54:38 | [lumen-gpui-theme](https://crates.io/crates/lumen-gpui-theme) | 0.0.0 | 0 | Name placeholder for the Lumen UI crate. Depend on lumen-gpui-theme 6.0 or late… |
-| 2026-12-05 03:54:41 | [lumen-gpui](https://crates.io/crates/lumen-gpui) | 0.0.0 | 0 | Name placeholder for the Lumen UI crate. Depend on lumen-gpui 6.0 or later. |
-| 2026-12-05 03:54:47 | [lumen-gpui-ce](https://crates.io/crates/lumen-gpui-ce) | 0.0.0 | 0 | Name placeholder for the Lumen UI crate. Depend on lumen-gpui-ce 6.0 or later. |
-| 2026-12-05 03:55:06 | [capsid-publication](https://crates.io/crates/capsid-publication) | 0.1.0-alpha.1 | 0 | Publishes Capsid guest ports on the host, with HTTP and TCP forwarders into the… |
-| 2026-12-05 03:55:07 | [aluxcat-linear](https://crates.io/crates/aluxcat-linear) | 0.0.0 | 0 | Reserved for AluxCat. |
-| 2026-12-05 03:56:49 | [hydrolysis-style](https://crates.io/crates/hydrolysis-style) | 0.0.0 | 0 | Renderer-independent style and widget-theme contract for Hydrolysis |
-| 2026-12-05 03:57:15 | [dynamo-global-router-store-dynamodb](https://crates.io/crates/dynamo-global-router-store-dynamodb) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
-| 2026-12-05 04:04:44 | [capsid-proxy](https://crates.io/crates/capsid-proxy) | 0.1.0-alpha.1 | 0 | Capsid service proxies, which carry connections to guest ports on workers along… |
-| 2026-12-05 04:05:20 | [aluxcat-local](https://crates.io/crates/aluxcat-local) | 0.0.0 | 0 | Reserved for AluxCat. |
-| 2026-12-05 04:06:49 | [waterui-apple-menu](https://crates.io/crates/waterui-apple-menu) | 0.0.0 | 0 | Projects WaterUI menus onto the native menu tree of cocoa-ui, for the Apple and… |
-| 2026-12-05 04:07:15 | [dynamo-global-view-broadcaster](https://crates.io/crates/dynamo-global-view-broadcaster) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
-| 2026-12-05 04:15:12 | [capsid-template](https://crates.io/crates/capsid-template) | 0.1.0-alpha.1 | 0 | Capsid templates, instance disks that new instances start from, and their copie… |
-| 2026-12-05 04:15:33 | [aluxcat-macros](https://crates.io/crates/aluxcat-macros) | 0.0.0 | 0 | Reserved for AluxCat. |
-| 2026-12-05 04:16:49 | [cherenkov-record](https://crates.io/crates/cherenkov-record) | 0.0.0 | 0 | Render-target-neutral recording layer of the Cherenkov 2D engine |
-| 2026-12-05 04:17:15 | [dynamo-global-view-receiver](https://crates.io/crates/dynamo-global-view-receiver) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 04:21:03 | [ocrblaze](https://crates.io/crates/ocrblaze) | 0.1.0 | 0 | PaddleOCR (PP-OCRv5) text detection and recognition in Rust, with the same read… |
+| 2026-12-05 04:25:18 | [capsid-volume](https://crates.io/crates/capsid-volume) | 0.1.0-alpha.1 | 0 | Named Capsid volumes: provisioning, backups, and moves between hosts. |
+| 2026-12-05 04:25:47 | [aluxcat-matrix](https://crates.io/crates/aluxcat-matrix) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 04:26:49 | [cherenkov](https://crates.io/crates/cherenkov) | 0.0.0 | 0 | GPU 2D rendering engine for modern hardware |
+| 2026-12-05 04:27:15 | [dynamo-lpx](https://crates.io/crates/dynamo-lpx) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 04:29:04 | [incierge-kernel](https://crates.io/crates/incierge-kernel) | 0.4.1 | 0 | Incierge native Rust kernel: desired-state diff-compute, recurring-defect scan,… |
+| 2026-12-05 04:29:48 | [gpui-kit-block-editor](https://crates.io/crates/gpui-kit-block-editor) | 0.1.0 | 0 | Collaborative native rich-text block editor for GPUI Kit |
+| 2026-12-05 04:35:09 | [oxblade-icons](https://crates.io/crates/oxblade-icons) | 0.1.0 | 0 | Rust port of blade-ui-kit/blade-icons: render inline SVG icons in Rust and oxbl… |
+| 2026-12-05 04:35:27 | [capsid-supervisor](https://crates.io/crates/capsid-supervisor) | 0.1.0-alpha.1 | 0 | The Capsid VM supervisor, a process that boots one instance attempt, monitors i… |
+| 2026-12-05 04:36:00 | [aluxcat-mealy](https://crates.io/crates/aluxcat-mealy) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 04:36:49 | [cherenkov-gpu](https://crates.io/crates/cherenkov-gpu) | 0.0.0 | 0 | wgpu backend for the Cherenkov 2D rendering engine |
+| 2026-12-05 04:37:00 | [oxblade-heroicons](https://crates.io/crates/oxblade-heroicons) | 0.1.0 | 0 | SVG icons from Heroicons 2.2.0 for oxblade. |
+| 2026-12-05 04:37:14 | [dynamo-lpx-sidecar](https://crates.io/crates/dynamo-lpx-sidecar) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 04:37:45 | [mindz](https://crates.io/crates/mindz) | 0.0.2 | 0 | Learn AI by watching it think: gradient descent and BPE tokenization recorded s… |
+| 2026-12-05 04:39:32 | [musicbrainz-api-ureq](https://crates.io/crates/musicbrainz-api-ureq) | 0.1.0 | 0 | ureq transport for musicbrainz-api: the blocking MusicBrainz client |
+| 2026-12-05 04:39:37 | [musicbrainz-api-reqwest](https://crates.io/crates/musicbrainz-api-reqwest) | 0.1.0 | 0 | reqwest transport for musicbrainz-api: the async MusicBrainz client (tokio) |
+| 2026-12-05 04:40:48 | [oxblade-lucide](https://crates.io/crates/oxblade-lucide) | 0.1.0 | 0 | SVG icons from Lucide 1.66.0 for oxblade. |
+| 2026-12-05 04:42:25 | [sparrow-access](https://crates.io/crates/sparrow-access) | 0.0.0 | 0 | Name reservation for a Sparrow workspace crate; no functionality yet |
+| 2026-12-05 04:42:31 | [sparrow-archive](https://crates.io/crates/sparrow-archive) | 0.0.0 | 0 | Name reservation for a Sparrow workspace crate; no functionality yet |
+| 2026-12-05 04:42:35 | [sparrow-server](https://crates.io/crates/sparrow-server) | 0.0.0 | 0 | Name reservation for a Sparrow workspace crate; no functionality yet |
+| 2026-12-05 04:44:44 | [capsid-worker](https://crates.io/crates/capsid-worker) | 0.1.0-alpha.1 | 0 | A Capsid worker, which admits instances against host capacity, launches them th… |
+| 2026-12-05 04:46:14 | [aluxcat-num](https://crates.io/crates/aluxcat-num) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 04:46:49 | [cherenkov-cpu](https://crates.io/crates/cherenkov-cpu) | 0.0.0 | 0 | CPU raster backend for the Cherenkov 2D rendering engine |
+| 2026-12-05 04:47:15 | [dynamo-mocker-engine](https://crates.io/crates/dynamo-mocker-engine) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 04:47:45 | [laravel-rust-passport](https://crates.io/crates/laravel-rust-passport) | 0.2.1 | 0 | An OAuth 2 authorization server for Laravel for Rust: authorization codes with… |
+| 2026-12-05 04:50:38 | [laravel-rust-passkeys](https://crates.io/crates/laravel-rust-passkeys) | 0.1.0 | 0 | Passwordless authentication with WebAuthn passkeys for Laravel for Rust, servin… |
+| 2026-12-05 04:52:00 | [laravel-rust-fortify](https://crates.io/crates/laravel-rust-fortify) | 0.1.0 | 0 | A frontend-agnostic authentication backend for Laravel for Rust: login, registr… |
+| 2026-12-05 04:55:07 | [capsid-controller](https://crates.io/crates/capsid-controller) | 0.1.0-alpha.1 | 0 | The Capsid control actor's request framework: the context requests run against,… |
+| 2026-12-05 04:56:02 | [vaeljs-module-policy](https://crates.io/crates/vaeljs-module-policy) | 0.0.0-alpha.4 | 0 | Engine-independent module format and path policy shared by vaeljs runtimes |
+| 2026-12-05 04:56:04 | [vaeljs-dts](https://crates.io/crates/vaeljs-dts) | 0.0.0-alpha.4 | 0 | Engine-neutral TypeScript declaration (.d.ts) bundles for vaeljs and vaeljs-lit… |
+| 2026-12-05 04:56:07 | [vaeljs-builtins](https://crates.io/crates/vaeljs-builtins) | 0.0.0-alpha.4 | 0 | Engine-independent Vael built-in module implementations shared by the V8 and Qu… |
+| 2026-12-05 04:56:09 | [vaeljs-std](https://crates.io/crates/vaeljs-std) | 0.0.0-alpha.4 | 0 | Engine-neutral synchronous standard library cores for vael:* modules shared by… |
+| 2026-12-05 04:56:27 | [aluxcat-rep](https://crates.io/crates/aluxcat-rep) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 04:56:49 | [cherenkov-stroke](https://crates.io/crates/cherenkov-stroke) | 0.0.0 | 0 | Stroke expansion that splits cubic Beziers at cusps before kurbo strokes them |
+| 2026-12-05 04:57:15 | [dynamo-sglang](https://crates.io/crates/dynamo-sglang) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 04:57:35 | [rust-fmtoml](https://crates.io/crates/rust-fmtoml) | 0.1.1 | 0 | A cargo subcommand that formats Cargo.toml files with correct key alignment |
+| 2026-12-05 04:57:43 | [pqqr](https://crates.io/crates/pqqr) | 0.1.1 | 0 | Post-quantum signed QR codes that still scan: issue and verify codes signed wit… |
+| 2026-12-05 05:02:08 | [kirino-auth-server](https://crates.io/crates/kirino-auth-server) | 0.13.0 | 0 | The auth composition layer: machine-readable error codes, mountable endpoints,… |
+| 2026-12-05 05:02:28 | [rollbook-sdk](https://crates.io/crates/rollbook-sdk) | 0.4.0 | 0 | Blocking Rust client for the Rollbook film-photography journal API |
+| 2026-12-05 05:04:30 | [capsid-job](https://crates.io/crates/capsid-job) | 0.1.0-alpha.1 | 0 | Capsid jobs, job groups, and function runs: placing them on workers and recordi… |
+| 2026-12-05 05:05:11 | [vaeljs-dbapi](https://crates.io/crates/vaeljs-dbapi) | 0.0.0-alpha.4 | 0 | Driver-neutral SQL API with strict JSON configuration and portable named or pos… |
+| 2026-12-05 05:06:40 | [aluxcat-series](https://crates.io/crates/aluxcat-series) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 05:06:49 | [cherenkov-simd](https://crates.io/crates/cherenkov-simd) | 0.0.0 | 0 | Shared SIMD dispatch and math for the graphics stack |
+| 2026-12-05 05:07:15 | [dynamo-sglang-mocker](https://crates.io/crates/dynamo-sglang-mocker) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 05:08:11 | [tailnet](https://crates.io/crates/tailnet) | 0.1.0 | 0 | A device that joins a Tailscale network by itself: the node (ts2021 control, Wi… |
+| 2026-12-05 05:08:29 | [rupirate-socialite](https://crates.io/crates/rupirate-socialite) | 0.2.0 | 0 | OAuth login for Laravel Rust in the Socialite style: Google, GitHub, Microsoft… |
+| 2026-12-05 05:12:22 | [laravel-openid-connect](https://crates.io/crates/laravel-openid-connect) | 0.1.0 | 0 | OpenID Connect providers for Laravel for Rust's social login: discovery, ID tok… |
+| 2026-12-05 05:13:26 | [capsid-recovery](https://crates.io/crates/capsid-recovery) | 0.1.0-alpha.1 | 0 | Checks a Capsid node's state after a restart and inventories what a lost worker… |
+| 2026-12-05 05:15:11 | [vaeljs-messaging-core](https://crates.io/crates/vaeljs-messaging-core) | 0.0.0-alpha.4 | 0 | Engine-neutral pure-Rust async messaging core (Redis RESP2/RESP3, NATS + JetStr… |
+| 2026-12-05 05:16:29 | [wavegraph-ui](https://crates.io/crates/wavegraph-ui) | 0.0.1 | 0 | Portable drawing traits and controls for WaveGraph instrument panels |
+| 2026-12-05 05:16:49 | [waterui-ts-schema](https://crates.io/crates/waterui-ts-schema) | 0.0.0 | 0 | TypeScript props contract schema for WaterUI, encoded into the compiled artifact |
+| 2026-12-05 05:16:54 | [aluxcat-smt](https://crates.io/crates/aluxcat-smt) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 05:17:15 | [dynamo-triton](https://crates.io/crates/dynamo-triton) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
 
 ## Data source
 
