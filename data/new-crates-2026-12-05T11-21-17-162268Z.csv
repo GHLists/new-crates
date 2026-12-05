@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T10:23:26.276118Z,taskmaster-api,0.3.1,0,0,https://github.com/narensen/taskmaster-api,Client for the Taskmaster Computer agent
+2026-12-05T10:25:35.286003Z,deltascribe,0.1.0,0,0,https://github.com/sunilksundaram/deltascribe,"Format-aware, bit-exact lossless document delta and Git-like versioning library for PDF, Office, ODF, images, 2D, and 3D files"
+2026-12-05T10:26:40.614013Z,senselogic_gson,0.4.0,0,0,https://github.com/SenseLogic/GSON,"Granular Structured Object Notation (GSON), a JSON superset with multiline strings, file inclusion, and UUID/TUID generation."
+2026-12-05T10:26:49.469914Z,mosa-parley-engine,0.12.0,0,0,https://github.com/rwe-engine/mosa-parley,Parley Engine provides low level APIs for implementing text layout.
+2026-12-05T10:27:55.029687Z,mosa-stylo,0.22.0,0,0,https://github.com/rwe-engine/mosa-stylo,The Stylo CSS engine
+2026-12-05T10:28:17.693641Z,mosa-parley,0.12.0,0,0,https://github.com/rwe-engine/mosa-parley,Parley provides an API for implementing rich text layout.
+2026-12-05T10:28:33.587461Z,mahzenterm-errors,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: collect the errors from every pane and jump to them
+2026-12-05T10:29:42.371659Z,ccrust,0.0.1,0,0,,"Placeholder: Rust re-implementation of ccswap, a multi-account switcher for Claude Code."
+2026-12-05T10:29:58.934295Z,bald-input-name,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T10:32:52.375033Z,keyix-protocol-rs,0.0.2,0,0,https://codeberg.org/keyix/keyix-protocol,Rust bindings for the Keyix Protocol
+2026-12-05T10:35:47.9577Z,paseto-v5,0.1.0-rc.1,0,0,https://github.com/conradludgate/paseto-rs,PASETO V5 (ML-DSA-87) and draft PASERK V5 based on RustCrypto
+2026-12-05T10:35:51.389847Z,paseto-v5-aws-lc,0.1.0-rc.1,0,0,https://github.com/conradludgate/paseto-rs,PASETO V5 based on AWS-LC
+2026-12-05T10:35:55.60651Z,paseto-v6,0.1.0-rc.1,0,0,https://github.com/conradludgate/paseto-rs,PASETO V6 (ML-DSA-44) and draft PASERK V6 (X-Wing) based on RustCrypto
+2026-12-05T10:36:48.998553Z,bat-core,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,What two or more bat-cli crates need and none of them owns
+2026-12-05T10:36:52.042979Z,bat-facts-evm,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,"solc's own facts, read out of the Foundry build-info"
+2026-12-05T10:36:53.074788Z,bat-metadata,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,"What bat-cli persists: BatMetadata.json, in both of its shapes"
+2026-12-05T10:36:55.78258Z,bat-facts-solana,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,"The SVM scan: syn over Rust source, into what BatMetadata.json carries"
+2026-12-05T10:36:56.784863Z,bat-guide,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,The assistant-facing surface: the machine-global guide and the router skills
+2026-12-05T10:38:43.609003Z,mahzenterm-explorer,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: file explorer with git marks
+2026-12-05T10:38:48.513635Z,product-os-messaging,0.0.1,0,0,https://github.com/eremyjay/product-os,Outbound messaging content and provider interfaces for Product OS.
+2026-12-05T10:39:59.085799Z,bald-input-origin,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T10:40:29.471076Z,bat-reading-evm,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,"What the EVM map judges, read from solc's facts"
+2026-12-05T10:45:20.08641Z,chm-rs,0.1.0,0,0,https://github.com/dottedmag/chm-rs,Read Microsoft Compiled HTML Help (CHM) archives in Rust
+2026-12-05T10:48:55.508446Z,mahzenterm-git,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: Git panel
+2026-12-05T10:49:59.684992Z,bald-itanium-demangle-ast,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T10:50:30.057956Z,bat-reading-solana,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,"What a Solana drawing judges, read from the scan cache"
+2026-12-05T10:51:37.887413Z,mts-esp-client-sys,0.1.0,0,0,https://github.com/MELOD-plugins/mts-esp,Raw bindings to ODDSound's MTS-ESP client library (libMTSClient)
+2026-12-05T10:51:45.44646Z,mts-esp-master-sys,0.1.0,0,0,https://github.com/MELOD-plugins/mts-esp,Raw bindings to ODDSound's MTS-ESP master library (libMTSMaster)
+2026-12-05T10:51:54.637092Z,mts-esp-client,0.1.0,0,0,https://github.com/MELOD-plugins/mts-esp,Safe bindings to ODDSound's MTS-ESP microtuning client
+2026-12-05T10:52:02.585905Z,mts-esp-master,0.1.0,0,0,https://github.com/MELOD-plugins/mts-esp,Safe bindings to ODDSound's MTS-ESP microtuning master
+2026-12-05T10:54:54.873314Z,hexcore,0.1.1,0,0,,"GUI-independent core of the hex editor: byte sources, page cache, search, row formatting"
+2026-12-05T10:54:58.83136Z,hexedit-gui,0.1.2,0,0,https://github.com/ernos/hexedit-gui,GTK4 vertical slice for the HexForge hex editor
+2026-12-05T10:55:15.067769Z,oxihang,0.1.0,0,0,https://github.com/Unknown2077/oxihang,Lightweight Linux low-memory and OOM prevention daemon written in Rust
+2026-12-05T10:55:33.129786Z,mosa-blitz-traits,0.3.0-beta.4,0,0,https://github.com/dioxuslabs/blitz,Shared traits and types for Blitz
+2026-12-05T10:55:35.332444Z,mosa-stylo-taffy,0.3.0-beta.4,0,0,https://github.com/dioxuslabs/blitz,Interop crate for the stylo and taffy crates
+2026-12-05T10:55:37.997787Z,mosa-resvg,0.48.1,0,0,https://github.com/linebender/resvg,An SVG rendering library.
+2026-12-05T10:57:57.103014Z,soulshale,0.0.0,0,0,https://github.com/hthoene/soulshale,Name reserved for the Soulshale Minecraft server project. Real releases will follow.
+2026-12-05T10:58:00.192969Z,soulshale-plugin,0.0.0,0,0,https://github.com/hthoene/soulshale,Name reserved for the Soulshale Minecraft server project. Real releases will follow.
+2026-12-05T10:58:02.683815Z,soulshale-abi,0.0.0,0,0,https://github.com/hthoene/soulshale,Name reserved for the Soulshale Minecraft server project. Real releases will follow.
+2026-12-05T10:58:05.354523Z,soulshale-proxy,0.0.0,0,0,https://github.com/hthoene/soulshale,Name reserved for the Soulshale Minecraft server project. Real releases will follow.
+2026-12-05T10:58:08.161669Z,soulshale-server,0.0.0,0,0,https://github.com/hthoene/soulshale,Name reserved for the Soulshale Minecraft server project. Real releases will follow.
+2026-12-05T10:58:48.368791Z,sinf,0.1.0,0,0,https://github.com/rscluster/sinf,Library for obtaining in-depth system information at both the hardware and software levels
+2026-12-05T10:59:06.923579Z,mahzenterm-health,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm module: is the service up, and how fast"
+2026-12-05T10:59:58.35104Z,bald-lld-lto-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T11:00:27.771469Z,bat-plan,1.0.0,0,0,https://github.com/matiasbn/bat-cli.git,"bat-cli: a drawing, described -- the pure planning half of the board"
+2026-12-05T11:02:40.742178Z,ichr,0.4.0,0,0,https://github.com/Lucasldab/ichr,Terminal-UI Minecraft Java Edition launcher
+2026-12-05T11:04:28.024632Z,zvidlib-flac-encoder,0.5.815,0,0,https://github.com/lsegal/zvidlib,Pure-Rust FLAC encoder for zvidlib
+2026-12-05T11:09:15.844297Z,sabuhft-derive,0.2.0,0,0,https://github.com/eniyos/sabuhft,sabuHFT (hftbacktest): [internal] helper derive proc-macros
+2026-12-05T11:09:15.928176Z,mahzenterm-history,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm module: what was run before, where, and how it went"
+2026-12-05T11:09:58.430842Z,bald-llvm-lto-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T11:10:04.388971Z,cbrng,0.13.0,0,0,https://github.com/tensor4all/tenferro-rs,"Counter-based random number algorithms (Philox4x32-10, Threefry2x32-20) and bit-reproducible sample transforms for tenferro."
+2026-12-05T11:10:12.366724Z,sabuhft,0.9.4,0,0,https://github.com/eniyos/sabuhft,"sabuHFT: a high-frequency trading and market-making backtesting engine accounting for limit orders, queue positions, and latencies using full tick data for trades and order books."
+2026-12-05T11:11:13.331569Z,product-os-mcp,0.0.1,0,0,https://github.com/eremyjay/product-os,"Product OS MCP server/client framework: tools, resources, prompts, composition, compatibility, and Product OS integrations."
+2026-12-05T11:13:31.836881Z,babelqueue-redis,0.1.0,0,0,https://github.com/BabelQueue/babelqueue-rust,BabelQueue Redis transport (broker-bindings section 1) for Rust.
+2026-12-05T11:14:13.39065Z,mosa-blitz-dom,0.3.0-beta.4,0,0,https://github.com/dioxuslabs/blitz,Blitz DOM implementation
+2026-12-05T11:15:40.552476Z,mosa-blitz-html,0.3.0-beta.4,0,0,https://github.com/dioxuslabs/blitz,Blitz HTML parser
+2026-12-05T11:19:25.572003Z,mahzenterm-jobs,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm module: what runs in every pane, tab and workspace, and what just finished"
+2026-12-05T11:19:59.026624Z,bald-llvm-yaml,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T11:21:07.284329Z,tenstag,0.12.1,0,0,https://github.com/tenstag/tenstag,"Finds language and image models on disk, wherever programs keep them, and tags them by their contents."
