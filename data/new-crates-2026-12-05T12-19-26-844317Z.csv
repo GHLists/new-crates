@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T11:25:42.239847Z,mosa-blitz-paint,0.3.0-beta.4,0,0,https://github.com/dioxuslabs/blitz,Paint a Blitz Document using anyrender
+2026-12-05T11:26:20.954438Z,uzol,0.1.0,0,0,https://git.davidon.top/dot/uzol,uzol
+2026-12-05T11:29:35.320395Z,mahzenterm-kubernetes,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: Kubernetes panel
+2026-12-05T11:29:58.882474Z,bald-lto-input-fd,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T11:33:09.053056Z,sensirion-core,0.2.0,0,0,https://github.com/swigg/sensirion-core,Shared I2C command/response plumbing for Sensirion sensor drivers
+2026-12-05T11:33:21.241613Z,blok-auth,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (auth). Not a stable API.
+2026-12-05T11:33:32.250302Z,blok-blob,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (file storage). Not a stable API.
+2026-12-05T11:33:43.386121Z,blok-route,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (routing). Not a stable API.
+2026-12-05T11:33:49.688627Z,blok-ws,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (WebSocket). Not a stable API.
+2026-12-05T11:34:11.099223Z,blok-collab-synchttp,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (collaboration sync socket). Not a stable API.
+2026-12-05T11:34:33.726072Z,blok-collab-collabhttp,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (collaboration HTTP). Not a stable API.
+2026-12-05T11:35:41.412816Z,mosa-blitz-shell,0.3.0-beta.4,0,0,https://github.com/dioxuslabs/blitz,Blitz application shell
+2026-12-05T11:36:06.0711Z,sensirion-sht3x,0.2.0,0,0,https://github.com/swigg/sensirion-sht3x,Platform-agnostic no_std driver for the Sensirion SHT3x temperature and humidity sensors
+2026-12-05T11:36:11.222027Z,sensirion-sgp4x,0.2.0,0,0,https://github.com/swigg/sensirion-sgp4x,Platform-agnostic no_std driver for the Sensirion SGP40 and SGP41 VOC and NOx gas sensors
+2026-12-05T11:38:24.918057Z,realnative-barcode-scanner,0.1.0-alpha.7,0,0,https://github.com/ovvyx/realnative,"RealNative module: scan QR codes and barcodes with the camera or from an image (AVFoundation and Vision on iOS, CameraX and zxing-cpp on Android)."
+2026-12-05T11:39:47.446717Z,mahzenterm-plugins,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: WebAssembly widget plugins
+2026-12-05T11:39:58.863663Z,bald-lto-session-wire,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T11:41:49.933431Z,rachis-api,0.1.0,0,0,https://github.com/Zunetra/rachis,Shared HTTP error and response envelope shapes for Rust web backends
+2026-12-05T11:41:51.689509Z,rachis-providers,0.1.0,0,0,https://github.com/Zunetra/rachis,"Email, SMS, payment and storage provider traits for Rust web backends"
+2026-12-05T11:41:55.149848Z,rachis-crypto,0.1.0,0,0,https://github.com/Zunetra/rachis,"Hashing, constant-time comparison and opaque token helpers for Rust web backends"
+2026-12-05T11:41:56.465625Z,rachis-http,0.1.0,0,0,https://github.com/Zunetra/rachis,Standard middleware stack and request helpers for Rust web backends
+2026-12-05T11:41:58.681938Z,rachis-ratelimit,0.1.0,0,0,https://github.com/Zunetra/rachis,"Rate limiting for Rust web services, with in-memory and Redis backends"
+2026-12-05T11:44:19.496048Z,proc-macro-unique,0.1.0,0,0,https://github.com/yasuo-ozu/proc-macro-unique,"Numbers for source positions, for proc macros: exact within a crate, with a hash between crates"
+2026-12-05T11:45:14.111862Z,blok-framecheck,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (embed frame check). Not a stable API.
+2026-12-05T11:45:18.461758Z,mpu6050-registers,0.1.0,0,0,https://github.com/sunsided/mpu6050,A typed map of the InvenSense MPU-6050 IMU registers
+2026-12-05T11:45:20.649557Z,mpu6050-ng,0.1.0,0,0,https://github.com/sunsided/mpu6050,A platform-agnostic blocking and async embedded-hal driver for the InvenSense MPU-6050 IMU
+2026-12-05T11:45:40.378461Z,mosa-glifo,0.4.0,0,0,https://github.com/rwe-engine/mosa-vello,Glifo provides APIs for efficiently rendering text.
+2026-12-05T11:47:05.73368Z,docproc-core,0.1.0,0,0,https://github.com/Midnightcovn/docproc-core,Parse and compare container shipping records in Rust.
+2026-12-05T11:47:35.078032Z,sqlcommenter-core,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,"The SQLCommenter comment the Rust integrations append: serialization, placement, the calling function's name and the request's route"
+2026-12-05T11:47:47.079391Z,sqlcommenter-axum,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,Add an axum request's route and method to the SQLCommenter comment of every statement it sends
+2026-12-05T11:48:06.257942Z,sqlcommenter-actix-web,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,Add an actix-web request's route and method to the SQLCommenter comment of every statement it sends
+2026-12-05T11:48:32.771765Z,sqlcommenter-sqlx,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,"Tag sqlx queries with the file and function that issued them, as a SQLCommenter comment"
+2026-12-05T11:48:40.54002Z,sqlcommenter-tokio-postgres,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,"Tag tokio-postgres statements with the file and function that issued them, as a SQLCommenter comment"
+2026-12-05T11:49:58.367493Z,mahzenterm-ports,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,"MahzenTerm module: listening ports, who owns them, open or free them"
+2026-12-05T11:49:58.810025Z,bald-lto-wrap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T11:52:54.972403Z,laravel-rust-localization-macros,0.2.0,0,0,https://github.com/bastianhenneberg/laravel-rust-localization,The key! macro of laravel-rust-localization: translation keys checked against the language files at build time.
+2026-12-05T11:53:18.588891Z,cortexa-aws-batch,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BATCH service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T11:53:30.060673Z,cortexa-aws-bcm-dashboards,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BCM-DASHBOARDS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T11:53:38.6244Z,cortexa-aws-bcm-data-exports,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BCM-DATA-EXPORTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T11:53:49.941181Z,cortexa-aws-bcm-pricing-calculator,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BCM-PRICING-CALCULATOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T11:53:57.319731Z,cortexa-aws-bcm-recommended-actions,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BCM-RECOMMENDED-ACTIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T11:55:02.947768Z,oxbeam-core,0.1.0,0,0,https://github.com/samsepi0l-1337/oxbeam,"Processes, mailboxes, GenServer-style call/cast, links and monitors for oxbeam."
+2026-12-05T11:55:04.247998Z,oxbeam-task,0.1.0,0,0,https://github.com/samsepi0l-1337/oxbeam,"Elixir-style tasks, async_stream with bounded concurrency and task supervisors for oxbeam."
+2026-12-05T11:55:06.780681Z,oxbeam-registry,0.1.0,0,0,https://github.com/samsepi0l-1337/oxbeam,Elixir-style process registry with unique and duplicate keys for oxbeam.
+2026-12-05T11:55:07.996975Z,oxbeam-supervisor,0.1.0,0,0,https://github.com/samsepi0l-1337/oxbeam,"OTP-style supervisors (one_for_one, one_for_all, rest_for_one) and dynamic supervisors for oxbeam."
+2026-12-05T11:55:10.376792Z,oxbeam,0.1.0,0,0,https://github.com/samsepi0l-1337/oxbeam,"Elixir/OTP philosophy for Rust: lightweight processes, let-it-crash supervision trees, registries and parallel tasks for highly available services."
+2026-12-05T11:55:23.415046Z,speedyspec-wp-filesystem-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,WordPress's filesystem API contracts: the filesystem method and connection ports and the theme and plugin file editor.
+2026-12-05T11:55:25.27007Z,speedyspec-wp-plugins-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's plugin API contracts: the plugin ports the admin calls, from reading plugin headers to activating, resuming and deleting."
+2026-12-05T11:55:27.093946Z,speedyspec-wp-themes-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's theme API contracts: the theme ports the admin calls, from reading themes to switching, resuming and deleting."
+2026-12-05T11:55:28.79448Z,speedyspec-wp-upgrader-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's upgrader contracts: the plugin and theme upgrader, the skin it reports to and the uploaded package attachments."
+2026-12-05T11:55:30.32332Z,speedyspec-wp-updates-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,WordPress's update contracts: the plugin and theme update checks and auto-update settings.
+2026-12-05T11:55:55.72688Z,blok-unfurl,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (link previews). Not a stable API.
+2026-12-05T11:56:00.386826Z,cortexa-aws-bedrock,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T11:56:06.282356Z,sguaba-pnt,0.11.0,0,0,https://github.com/rust-pnt/sguaba,"Hard to misuse rigid body transforms (aka ""spatial math"") for engineers with other things to worry about than linear algebra."
+2026-12-05T11:57:36.104596Z,speedyspec-wp-extension-directory-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's extension directory contracts: plugins_api() and themes_api(), the WordPress.org plugin and theme directory."
+2026-12-05T11:58:11.860548Z,sqlcommenter-diesel,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,"Tag diesel and diesel-async queries with the file and function that issued them, as a SQLCommenter comment"
+2026-12-05T11:58:29.246605Z,zenkit-rs-daedalus,0.1.4,0,0,https://github.com/Zira3l137/zenkit-rs,"Reader and writer for compiled Daedalus scripts (.DAT), the script language of ZenGin games"
+2026-12-05T11:59:58.261986Z,bald-macho-fat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T12:00:06.468365Z,mahzenterm-project-search,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: file and text search in a project
+2026-12-05T12:02:41.746486Z,tango-core,0.3.0,0,0,https://github.com/krvspacetime/tango-rs,"The tango schema, entities, migrations, and search contract"
+2026-12-05T12:04:23.946163Z,laravel-rust-iban-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-iban,"Rust port of globalcitizen/php-iban: Framework-free IBAN validation, formatting, and country metadata. Community package, not affiliated with Laravel."
+2026-12-05T12:04:27.138478Z,laravel-rust-iban,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-iban,"Rust port of globalcitizen/php-iban: IBAN validation, formatting, national check digits and country data for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-05T12:06:03.029682Z,cortexa-aws-bedrock-agent,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-AGENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T12:06:43.94107Z,blok-blokserver,3.0.0,0,0,https://github.com/JackUait/blok,Internal part of blok-server (routes and wiring). Not a stable API.
+2026-12-05T12:07:36.52041Z,speedyspec-admin-members-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"SpeedySpec's connected-installations contracts: members, grants, links, connection secrets and the signed identity assertion."
+2026-12-05T12:08:24.908946Z,sqlcommenter-sea-orm,0.1.0,0,0,https://github.com/Query-Doctor/sqlcommenter,"Tag sea-orm queries with the file and function that issued them, as a SQLCommenter comment"
+2026-12-05T12:09:58.141367Z,bald-macho-ids,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T12:10:19.476806Z,mahzenterm-tasks,2.2.0,0,0,https://github.com/nuricanozturk01/mahzen-term,MahzenTerm module: run the project tasks and see how each ended
+2026-12-05T12:10:43.442562Z,tango-harvest,0.3.0,0,0,https://github.com/krvspacetime/tango-rs,YouTube harvesting pipelines over the tango-core schema
+2026-12-05T12:11:17.211388Z,rumenx-assign,0.1.0-beta.1,0,0,https://github.com/RumenDamyanov/rust-assign,"Hungarian, Jonker-Volgenant, auction, and greedy solvers for the assignment problem"
+2026-12-05T12:12:23.460076Z,rachis,0.1.0,0,0,https://github.com/Zunetra/rachis,"The shared backbone for Rust web backends: errors, responses, middleware, crypto, rate limiting and providers"
+2026-12-05T12:15:57.917517Z,cortexa-aws-bedrock-agent-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS BEDROCK-AGENT-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-05T12:17:00.773737Z,arc-gpui-component-macros,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Arc-rs maintained fork: Procedural macros for GPUI Component, the styled layer of GPUI Kit."
+2026-12-05T12:17:01.287168Z,arc-gpui-macros,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Macros used by gpui (gpui-pre snapshot of zed@f126950)
+2026-12-05T12:17:10.194203Z,arc-physics3d,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Minimal deterministic 3D rigid body physics: sweep-and-prune broad phase, GJK/EPA narrow phase, sequential impulse solver."
+2026-12-05T12:17:25.094362Z,arc-gpui-runtime,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's GPU-accelerated UI framework (gpui-pre snapshot of zed@f126950)
+2026-12-05T12:17:29.487191Z,arc-gpui-apple,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,Arc-rs maintained fork: Zed's `gpui_apple` crate (gpui-pre snapshot of zed@f126950)
+2026-12-05T12:17:31.002466Z,blok-server,3.0.0,0,0,https://github.com/JackUait/blok,"Blok's document server, built in Rust: storage, uploads and live collaboration."
+2026-12-05T12:17:36.008584Z,speedyspec-wp-tokens-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"SpeedySpec's fine-grained API token contracts: tokens, route scopes and the ApiTokens port."
+2026-12-05T12:18:40.464057Z,tango-api,0.3.0,0,0,https://github.com/krvspacetime/tango-rs,Read-only HTTP API over the database tango-rs writes

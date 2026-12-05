@@ -8,73 +8,94 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 11:21 UTC
+## Latest list — 2026-12-05 12:19 UTC
 
-New crates published between 2026-12-05 10:20 UTC and 2026-12-05 11:21 UTC.
+New crates published between 2026-12-05 11:21 UTC and 2026-12-05 12:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T11-21-17-162268Z.csv)
+[Full CSV](data/new-crates-2026-12-05T12-19-26-844317Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 10:23:26 | [taskmaster-api](https://crates.io/crates/taskmaster-api) | 0.3.1 | 0 | Client for the Taskmaster Computer agent |
-| 2026-12-05 10:25:35 | [deltascribe](https://crates.io/crates/deltascribe) | 0.1.0 | 0 | Format-aware, bit-exact lossless document delta and Git-like versioning library… |
-| 2026-12-05 10:26:40 | [senselogic_gson](https://crates.io/crates/senselogic_gson) | 0.4.0 | 0 | Granular Structured Object Notation (GSON), a JSON superset with multiline stri… |
-| 2026-12-05 10:26:49 | [mosa-parley-engine](https://crates.io/crates/mosa-parley-engine) | 0.12.0 | 0 | Parley Engine provides low level APIs for implementing text layout. |
-| 2026-12-05 10:27:55 | [mosa-stylo](https://crates.io/crates/mosa-stylo) | 0.22.0 | 0 | The Stylo CSS engine |
-| 2026-12-05 10:28:17 | [mosa-parley](https://crates.io/crates/mosa-parley) | 0.12.0 | 0 | Parley provides an API for implementing rich text layout. |
-| 2026-12-05 10:28:33 | [mahzenterm-errors](https://crates.io/crates/mahzenterm-errors) | 2.2.0 | 0 | MahzenTerm module: collect the errors from every pane and jump to them |
-| 2026-12-05 10:29:42 | [ccrust](https://crates.io/crates/ccrust) | 0.0.1 | 0 | Placeholder: Rust re-implementation of ccswap, a multi-account switcher for Cla… |
-| 2026-12-05 10:29:58 | [bald-input-name](https://crates.io/crates/bald-input-name) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 10:32:52 | [keyix-protocol-rs](https://crates.io/crates/keyix-protocol-rs) | 0.0.2 | 0 | Rust bindings for the Keyix Protocol |
-| 2026-12-05 10:35:47 | [paseto-v5](https://crates.io/crates/paseto-v5) | 0.1.0-rc.1 | 0 | PASETO V5 (ML-DSA-87) and draft PASERK V5 based on RustCrypto |
-| 2026-12-05 10:35:51 | [paseto-v5-aws-lc](https://crates.io/crates/paseto-v5-aws-lc) | 0.1.0-rc.1 | 0 | PASETO V5 based on AWS-LC |
-| 2026-12-05 10:35:55 | [paseto-v6](https://crates.io/crates/paseto-v6) | 0.1.0-rc.1 | 0 | PASETO V6 (ML-DSA-44) and draft PASERK V6 (X-Wing) based on RustCrypto |
-| 2026-12-05 10:36:48 | [bat-core](https://crates.io/crates/bat-core) | 1.0.0 | 0 | What two or more bat-cli crates need and none of them owns |
-| 2026-12-05 10:36:52 | [bat-facts-evm](https://crates.io/crates/bat-facts-evm) | 1.0.0 | 0 | solc's own facts, read out of the Foundry build-info |
-| 2026-12-05 10:36:53 | [bat-metadata](https://crates.io/crates/bat-metadata) | 1.0.0 | 0 | What bat-cli persists: BatMetadata.json, in both of its shapes |
-| 2026-12-05 10:36:55 | [bat-facts-solana](https://crates.io/crates/bat-facts-solana) | 1.0.0 | 0 | The SVM scan: syn over Rust source, into what BatMetadata.json carries |
-| 2026-12-05 10:36:56 | [bat-guide](https://crates.io/crates/bat-guide) | 1.0.0 | 0 | The assistant-facing surface: the machine-global guide and the router skills |
-| 2026-12-05 10:38:43 | [mahzenterm-explorer](https://crates.io/crates/mahzenterm-explorer) | 2.2.0 | 0 | MahzenTerm module: file explorer with git marks |
-| 2026-12-05 10:38:48 | [product-os-messaging](https://crates.io/crates/product-os-messaging) | 0.0.1 | 0 | Outbound messaging content and provider interfaces for Product OS. |
-| 2026-12-05 10:39:59 | [bald-input-origin](https://crates.io/crates/bald-input-origin) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 10:40:29 | [bat-reading-evm](https://crates.io/crates/bat-reading-evm) | 1.0.0 | 0 | What the EVM map judges, read from solc's facts |
-| 2026-12-05 10:45:20 | [chm-rs](https://crates.io/crates/chm-rs) | 0.1.0 | 0 | Read Microsoft Compiled HTML Help (CHM) archives in Rust |
-| 2026-12-05 10:48:55 | [mahzenterm-git](https://crates.io/crates/mahzenterm-git) | 2.2.0 | 0 | MahzenTerm module: Git panel |
-| 2026-12-05 10:49:59 | [bald-itanium-demangle-ast](https://crates.io/crates/bald-itanium-demangle-ast) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 10:50:30 | [bat-reading-solana](https://crates.io/crates/bat-reading-solana) | 1.0.0 | 0 | What a Solana drawing judges, read from the scan cache |
-| 2026-12-05 10:51:37 | [mts-esp-client-sys](https://crates.io/crates/mts-esp-client-sys) | 0.1.0 | 0 | Raw bindings to ODDSound's MTS-ESP client library (libMTSClient) |
-| 2026-12-05 10:51:45 | [mts-esp-master-sys](https://crates.io/crates/mts-esp-master-sys) | 0.1.0 | 0 | Raw bindings to ODDSound's MTS-ESP master library (libMTSMaster) |
-| 2026-12-05 10:51:54 | [mts-esp-client](https://crates.io/crates/mts-esp-client) | 0.1.0 | 0 | Safe bindings to ODDSound's MTS-ESP microtuning client |
-| 2026-12-05 10:52:02 | [mts-esp-master](https://crates.io/crates/mts-esp-master) | 0.1.0 | 0 | Safe bindings to ODDSound's MTS-ESP microtuning master |
-| 2026-12-05 10:54:54 | [hexcore](https://crates.io/crates/hexcore) | 0.1.1 | 0 | GUI-independent core of the hex editor: byte sources, page cache, search, row f… |
-| 2026-12-05 10:54:58 | [hexedit-gui](https://crates.io/crates/hexedit-gui) | 0.1.2 | 0 | GTK4 vertical slice for the HexForge hex editor |
-| 2026-12-05 10:55:15 | [oxihang](https://crates.io/crates/oxihang) | 0.1.0 | 0 | Lightweight Linux low-memory and OOM prevention daemon written in Rust |
-| 2026-12-05 10:55:33 | [mosa-blitz-traits](https://crates.io/crates/mosa-blitz-traits) | 0.3.0-beta.4 | 0 | Shared traits and types for Blitz |
-| 2026-12-05 10:55:35 | [mosa-stylo-taffy](https://crates.io/crates/mosa-stylo-taffy) | 0.3.0-beta.4 | 0 | Interop crate for the stylo and taffy crates |
-| 2026-12-05 10:55:37 | [mosa-resvg](https://crates.io/crates/mosa-resvg) | 0.48.1 | 0 | An SVG rendering library. |
-| 2026-12-05 10:57:57 | [soulshale](https://crates.io/crates/soulshale) | 0.0.0 | 0 | Name reserved for the Soulshale Minecraft server project. Real releases will fo… |
-| 2026-12-05 10:58:00 | [soulshale-plugin](https://crates.io/crates/soulshale-plugin) | 0.0.0 | 0 | Name reserved for the Soulshale Minecraft server project. Real releases will fo… |
-| 2026-12-05 10:58:02 | [soulshale-abi](https://crates.io/crates/soulshale-abi) | 0.0.0 | 0 | Name reserved for the Soulshale Minecraft server project. Real releases will fo… |
-| 2026-12-05 10:58:05 | [soulshale-proxy](https://crates.io/crates/soulshale-proxy) | 0.0.0 | 0 | Name reserved for the Soulshale Minecraft server project. Real releases will fo… |
-| 2026-12-05 10:58:08 | [soulshale-server](https://crates.io/crates/soulshale-server) | 0.0.0 | 0 | Name reserved for the Soulshale Minecraft server project. Real releases will fo… |
-| 2026-12-05 10:58:48 | [sinf](https://crates.io/crates/sinf) | 0.1.0 | 0 | Library for obtaining in-depth system information at both the hardware and soft… |
-| 2026-12-05 10:59:06 | [mahzenterm-health](https://crates.io/crates/mahzenterm-health) | 2.2.0 | 0 | MahzenTerm module: is the service up, and how fast |
-| 2026-12-05 10:59:58 | [bald-lld-lto-options](https://crates.io/crates/bald-lld-lto-options) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 11:00:27 | [bat-plan](https://crates.io/crates/bat-plan) | 1.0.0 | 0 | bat-cli: a drawing, described -- the pure planning half of the board |
-| 2026-12-05 11:02:40 | [ichr](https://crates.io/crates/ichr) | 0.4.0 | 0 | Terminal-UI Minecraft Java Edition launcher |
-| 2026-12-05 11:04:28 | [zvidlib-flac-encoder](https://crates.io/crates/zvidlib-flac-encoder) | 0.5.815 | 0 | Pure-Rust FLAC encoder for zvidlib |
-| 2026-12-05 11:09:15 | [sabuhft-derive](https://crates.io/crates/sabuhft-derive) | 0.2.0 | 0 | sabuHFT (hftbacktest): [internal] helper derive proc-macros |
-| 2026-12-05 11:09:15 | [mahzenterm-history](https://crates.io/crates/mahzenterm-history) | 2.2.0 | 0 | MahzenTerm module: what was run before, where, and how it went |
-| 2026-12-05 11:09:58 | [bald-llvm-lto-types](https://crates.io/crates/bald-llvm-lto-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 11:10:04 | [cbrng](https://crates.io/crates/cbrng) | 0.13.0 | 0 | Counter-based random number algorithms (Philox4x32-10, Threefry2x32-20) and bit… |
-| 2026-12-05 11:10:12 | [sabuhft](https://crates.io/crates/sabuhft) | 0.9.4 | 0 | sabuHFT: a high-frequency trading and market-making backtesting engine accounti… |
-| 2026-12-05 11:11:13 | [product-os-mcp](https://crates.io/crates/product-os-mcp) | 0.0.1 | 0 | Product OS MCP server/client framework: tools, resources, prompts, composition,… |
-| 2026-12-05 11:13:31 | [babelqueue-redis](https://crates.io/crates/babelqueue-redis) | 0.1.0 | 0 | BabelQueue Redis transport (broker-bindings section 1) for Rust. |
-| 2026-12-05 11:14:13 | [mosa-blitz-dom](https://crates.io/crates/mosa-blitz-dom) | 0.3.0-beta.4 | 0 | Blitz DOM implementation |
-| 2026-12-05 11:15:40 | [mosa-blitz-html](https://crates.io/crates/mosa-blitz-html) | 0.3.0-beta.4 | 0 | Blitz HTML parser |
-| 2026-12-05 11:19:25 | [mahzenterm-jobs](https://crates.io/crates/mahzenterm-jobs) | 2.2.0 | 0 | MahzenTerm module: what runs in every pane, tab and workspace, and what just fi… |
-| 2026-12-05 11:19:59 | [bald-llvm-yaml](https://crates.io/crates/bald-llvm-yaml) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 11:21:07 | [tenstag](https://crates.io/crates/tenstag) | 0.12.1 | 0 | Finds language and image models on disk, wherever programs keep them, and tags… |
+| 2026-12-05 11:25:42 | [mosa-blitz-paint](https://crates.io/crates/mosa-blitz-paint) | 0.3.0-beta.4 | 0 | Paint a Blitz Document using anyrender |
+| 2026-12-05 11:26:20 | [uzol](https://crates.io/crates/uzol) | 0.1.0 | 0 | uzol |
+| 2026-12-05 11:29:35 | [mahzenterm-kubernetes](https://crates.io/crates/mahzenterm-kubernetes) | 2.2.0 | 0 | MahzenTerm module: Kubernetes panel |
+| 2026-12-05 11:29:58 | [bald-lto-input-fd](https://crates.io/crates/bald-lto-input-fd) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 11:33:09 | [sensirion-core](https://crates.io/crates/sensirion-core) | 0.2.0 | 0 | Shared I2C command/response plumbing for Sensirion sensor drivers |
+| 2026-12-05 11:33:21 | [blok-auth](https://crates.io/crates/blok-auth) | 3.0.0 | 0 | Internal part of blok-server (auth). Not a stable API. |
+| 2026-12-05 11:33:32 | [blok-blob](https://crates.io/crates/blok-blob) | 3.0.0 | 0 | Internal part of blok-server (file storage). Not a stable API. |
+| 2026-12-05 11:33:43 | [blok-route](https://crates.io/crates/blok-route) | 3.0.0 | 0 | Internal part of blok-server (routing). Not a stable API. |
+| 2026-12-05 11:33:49 | [blok-ws](https://crates.io/crates/blok-ws) | 3.0.0 | 0 | Internal part of blok-server (WebSocket). Not a stable API. |
+| 2026-12-05 11:34:11 | [blok-collab-synchttp](https://crates.io/crates/blok-collab-synchttp) | 3.0.0 | 0 | Internal part of blok-server (collaboration sync socket). Not a stable API. |
+| 2026-12-05 11:34:33 | [blok-collab-collabhttp](https://crates.io/crates/blok-collab-collabhttp) | 3.0.0 | 0 | Internal part of blok-server (collaboration HTTP). Not a stable API. |
+| 2026-12-05 11:35:41 | [mosa-blitz-shell](https://crates.io/crates/mosa-blitz-shell) | 0.3.0-beta.4 | 0 | Blitz application shell |
+| 2026-12-05 11:36:06 | [sensirion-sht3x](https://crates.io/crates/sensirion-sht3x) | 0.2.0 | 0 | Platform-agnostic no_std driver for the Sensirion SHT3x temperature and humidit… |
+| 2026-12-05 11:36:11 | [sensirion-sgp4x](https://crates.io/crates/sensirion-sgp4x) | 0.2.0 | 0 | Platform-agnostic no_std driver for the Sensirion SGP40 and SGP41 VOC and NOx g… |
+| 2026-12-05 11:38:24 | [realnative-barcode-scanner](https://crates.io/crates/realnative-barcode-scanner) | 0.1.0-alpha.7 | 0 | RealNative module: scan QR codes and barcodes with the camera or from an image… |
+| 2026-12-05 11:39:47 | [mahzenterm-plugins](https://crates.io/crates/mahzenterm-plugins) | 2.2.0 | 0 | MahzenTerm module: WebAssembly widget plugins |
+| 2026-12-05 11:39:58 | [bald-lto-session-wire](https://crates.io/crates/bald-lto-session-wire) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 11:41:49 | [rachis-api](https://crates.io/crates/rachis-api) | 0.1.0 | 0 | Shared HTTP error and response envelope shapes for Rust web backends |
+| 2026-12-05 11:41:51 | [rachis-providers](https://crates.io/crates/rachis-providers) | 0.1.0 | 0 | Email, SMS, payment and storage provider traits for Rust web backends |
+| 2026-12-05 11:41:55 | [rachis-crypto](https://crates.io/crates/rachis-crypto) | 0.1.0 | 0 | Hashing, constant-time comparison and opaque token helpers for Rust web backends |
+| 2026-12-05 11:41:56 | [rachis-http](https://crates.io/crates/rachis-http) | 0.1.0 | 0 | Standard middleware stack and request helpers for Rust web backends |
+| 2026-12-05 11:41:58 | [rachis-ratelimit](https://crates.io/crates/rachis-ratelimit) | 0.1.0 | 0 | Rate limiting for Rust web services, with in-memory and Redis backends |
+| 2026-12-05 11:44:19 | [proc-macro-unique](https://crates.io/crates/proc-macro-unique) | 0.1.0 | 0 | Numbers for source positions, for proc macros: exact within a crate, with a has… |
+| 2026-12-05 11:45:14 | [blok-framecheck](https://crates.io/crates/blok-framecheck) | 3.0.0 | 0 | Internal part of blok-server (embed frame check). Not a stable API. |
+| 2026-12-05 11:45:18 | [mpu6050-registers](https://crates.io/crates/mpu6050-registers) | 0.1.0 | 0 | A typed map of the InvenSense MPU-6050 IMU registers |
+| 2026-12-05 11:45:20 | [mpu6050-ng](https://crates.io/crates/mpu6050-ng) | 0.1.0 | 0 | A platform-agnostic blocking and async embedded-hal driver for the InvenSense M… |
+| 2026-12-05 11:45:40 | [mosa-glifo](https://crates.io/crates/mosa-glifo) | 0.4.0 | 0 | Glifo provides APIs for efficiently rendering text. |
+| 2026-12-05 11:47:05 | [docproc-core](https://crates.io/crates/docproc-core) | 0.1.0 | 0 | Parse and compare container shipping records in Rust. |
+| 2026-12-05 11:47:35 | [sqlcommenter-core](https://crates.io/crates/sqlcommenter-core) | 0.1.0 | 0 | The SQLCommenter comment the Rust integrations append: serialization, placement… |
+| 2026-12-05 11:47:47 | [sqlcommenter-axum](https://crates.io/crates/sqlcommenter-axum) | 0.1.0 | 0 | Add an axum request's route and method to the SQLCommenter comment of every sta… |
+| 2026-12-05 11:48:06 | [sqlcommenter-actix-web](https://crates.io/crates/sqlcommenter-actix-web) | 0.1.0 | 0 | Add an actix-web request's route and method to the SQLCommenter comment of ever… |
+| 2026-12-05 11:48:32 | [sqlcommenter-sqlx](https://crates.io/crates/sqlcommenter-sqlx) | 0.1.0 | 0 | Tag sqlx queries with the file and function that issued them, as a SQLCommenter… |
+| 2026-12-05 11:48:40 | [sqlcommenter-tokio-postgres](https://crates.io/crates/sqlcommenter-tokio-postgres) | 0.1.0 | 0 | Tag tokio-postgres statements with the file and function that issued them, as a… |
+| 2026-12-05 11:49:58 | [mahzenterm-ports](https://crates.io/crates/mahzenterm-ports) | 2.2.0 | 0 | MahzenTerm module: listening ports, who owns them, open or free them |
+| 2026-12-05 11:49:58 | [bald-lto-wrap](https://crates.io/crates/bald-lto-wrap) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 11:52:54 | [laravel-rust-localization-macros](https://crates.io/crates/laravel-rust-localization-macros) | 0.2.0 | 0 | The key! macro of laravel-rust-localization: translation keys checked against t… |
+| 2026-12-05 11:53:18 | [cortexa-aws-batch](https://crates.io/crates/cortexa-aws-batch) | 0.1.0 | 0 | AWS BATCH service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 11:53:30 | [cortexa-aws-bcm-dashboards](https://crates.io/crates/cortexa-aws-bcm-dashboards) | 0.1.0 | 0 | AWS BCM-DASHBOARDS service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-05 11:53:38 | [cortexa-aws-bcm-data-exports](https://crates.io/crates/cortexa-aws-bcm-data-exports) | 0.1.0 | 0 | AWS BCM-DATA-EXPORTS service client and resource abstractions for cortexa-rust-… |
+| 2026-12-05 11:53:49 | [cortexa-aws-bcm-pricing-calculator](https://crates.io/crates/cortexa-aws-bcm-pricing-calculator) | 0.1.0 | 0 | AWS BCM-PRICING-CALCULATOR service client and resource abstractions for cortexa… |
+| 2026-12-05 11:53:57 | [cortexa-aws-bcm-recommended-actions](https://crates.io/crates/cortexa-aws-bcm-recommended-actions) | 0.1.0 | 0 | AWS BCM-RECOMMENDED-ACTIONS service client and resource abstractions for cortex… |
+| 2026-12-05 11:55:02 | [oxbeam-core](https://crates.io/crates/oxbeam-core) | 0.1.0 | 0 | Processes, mailboxes, GenServer-style call/cast, links and monitors for oxbeam. |
+| 2026-12-05 11:55:04 | [oxbeam-task](https://crates.io/crates/oxbeam-task) | 0.1.0 | 0 | Elixir-style tasks, async_stream with bounded concurrency and task supervisors… |
+| 2026-12-05 11:55:06 | [oxbeam-registry](https://crates.io/crates/oxbeam-registry) | 0.1.0 | 0 | Elixir-style process registry with unique and duplicate keys for oxbeam. |
+| 2026-12-05 11:55:07 | [oxbeam-supervisor](https://crates.io/crates/oxbeam-supervisor) | 0.1.0 | 0 | OTP-style supervisors (one_for_one, one_for_all, rest_for_one) and dynamic supe… |
+| 2026-12-05 11:55:10 | [oxbeam](https://crates.io/crates/oxbeam) | 0.1.0 | 0 | Elixir/OTP philosophy for Rust: lightweight processes, let-it-crash supervision… |
+| 2026-12-05 11:55:23 | [speedyspec-wp-filesystem-contracts](https://crates.io/crates/speedyspec-wp-filesystem-contracts) | 0.1.0 | 0 | WordPress's filesystem API contracts: the filesystem method and connection port… |
+| 2026-12-05 11:55:25 | [speedyspec-wp-plugins-contracts](https://crates.io/crates/speedyspec-wp-plugins-contracts) | 0.1.0 | 0 | WordPress's plugin API contracts: the plugin ports the admin calls, from readin… |
+| 2026-12-05 11:55:27 | [speedyspec-wp-themes-contracts](https://crates.io/crates/speedyspec-wp-themes-contracts) | 0.1.0 | 0 | WordPress's theme API contracts: the theme ports the admin calls, from reading… |
+| 2026-12-05 11:55:28 | [speedyspec-wp-upgrader-contracts](https://crates.io/crates/speedyspec-wp-upgrader-contracts) | 0.1.0 | 0 | WordPress's upgrader contracts: the plugin and theme upgrader, the skin it repo… |
+| 2026-12-05 11:55:30 | [speedyspec-wp-updates-contracts](https://crates.io/crates/speedyspec-wp-updates-contracts) | 0.1.0 | 0 | WordPress's update contracts: the plugin and theme update checks and auto-updat… |
+| 2026-12-05 11:55:55 | [blok-unfurl](https://crates.io/crates/blok-unfurl) | 3.0.0 | 0 | Internal part of blok-server (link previews). Not a stable API. |
+| 2026-12-05 11:56:00 | [cortexa-aws-bedrock](https://crates.io/crates/cortexa-aws-bedrock) | 0.1.0 | 0 | AWS BEDROCK service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 11:56:06 | [sguaba-pnt](https://crates.io/crates/sguaba-pnt) | 0.11.0 | 0 | Hard to misuse rigid body transforms (aka "spatial math") for engineers with ot… |
+| 2026-12-05 11:57:36 | [speedyspec-wp-extension-directory-contracts](https://crates.io/crates/speedyspec-wp-extension-directory-contracts) | 0.1.0 | 0 | WordPress's extension directory contracts: plugins_api() and themes_api(), the… |
+| 2026-12-05 11:58:11 | [sqlcommenter-diesel](https://crates.io/crates/sqlcommenter-diesel) | 0.1.0 | 0 | Tag diesel and diesel-async queries with the file and function that issued them… |
+| 2026-12-05 11:58:29 | [zenkit-rs-daedalus](https://crates.io/crates/zenkit-rs-daedalus) | 0.1.4 | 0 | Reader and writer for compiled Daedalus scripts (.DAT), the script language of… |
+| 2026-12-05 11:59:58 | [bald-macho-fat](https://crates.io/crates/bald-macho-fat) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 12:00:06 | [mahzenterm-project-search](https://crates.io/crates/mahzenterm-project-search) | 2.2.0 | 0 | MahzenTerm module: file and text search in a project |
+| 2026-12-05 12:02:41 | [tango-core](https://crates.io/crates/tango-core) | 0.3.0 | 0 | The tango schema, entities, migrations, and search contract |
+| 2026-12-05 12:04:23 | [laravel-rust-iban-core](https://crates.io/crates/laravel-rust-iban-core) | 0.1.0 | 0 | Rust port of globalcitizen/php-iban: Framework-free IBAN validation, formatting… |
+| 2026-12-05 12:04:27 | [laravel-rust-iban](https://crates.io/crates/laravel-rust-iban) | 0.1.0 | 0 | Rust port of globalcitizen/php-iban: IBAN validation, formatting, national chec… |
+| 2026-12-05 12:06:03 | [cortexa-aws-bedrock-agent](https://crates.io/crates/cortexa-aws-bedrock-agent) | 0.1.0 | 0 | AWS BEDROCK-AGENT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-05 12:06:43 | [blok-blokserver](https://crates.io/crates/blok-blokserver) | 3.0.0 | 0 | Internal part of blok-server (routes and wiring). Not a stable API. |
+| 2026-12-05 12:07:36 | [speedyspec-admin-members-contracts](https://crates.io/crates/speedyspec-admin-members-contracts) | 0.1.0 | 0 | SpeedySpec's connected-installations contracts: members, grants, links, connect… |
+| 2026-12-05 12:08:24 | [sqlcommenter-sea-orm](https://crates.io/crates/sqlcommenter-sea-orm) | 0.1.0 | 0 | Tag sea-orm queries with the file and function that issued them, as a SQLCommen… |
+| 2026-12-05 12:09:58 | [bald-macho-ids](https://crates.io/crates/bald-macho-ids) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 12:10:19 | [mahzenterm-tasks](https://crates.io/crates/mahzenterm-tasks) | 2.2.0 | 0 | MahzenTerm module: run the project tasks and see how each ended |
+| 2026-12-05 12:10:43 | [tango-harvest](https://crates.io/crates/tango-harvest) | 0.3.0 | 0 | YouTube harvesting pipelines over the tango-core schema |
+| 2026-12-05 12:11:17 | [rumenx-assign](https://crates.io/crates/rumenx-assign) | 0.1.0-beta.1 | 0 | Hungarian, Jonker-Volgenant, auction, and greedy solvers for the assignment pro… |
+| 2026-12-05 12:12:23 | [rachis](https://crates.io/crates/rachis) | 0.1.0 | 0 | The shared backbone for Rust web backends: errors, responses, middleware, crypt… |
+| 2026-12-05 12:15:57 | [cortexa-aws-bedrock-agent-runtime](https://crates.io/crates/cortexa-aws-bedrock-agent-runtime) | 0.1.0 | 0 | AWS BEDROCK-AGENT-RUNTIME service client and resource abstractions for cortexa-… |
+| 2026-12-05 12:17:00 | [arc-gpui-component-macros](https://crates.io/crates/arc-gpui-component-macros) | 0.4.0 | 0 | Arc-rs maintained fork: Procedural macros for GPUI Component, the styled layer… |
+| 2026-12-05 12:17:01 | [arc-gpui-macros](https://crates.io/crates/arc-gpui-macros) | 0.4.0 | 0 | Arc-rs maintained fork: Macros used by gpui (gpui-pre snapshot of zed@f126950) |
+| 2026-12-05 12:17:10 | [arc-physics3d](https://crates.io/crates/arc-physics3d) | 0.4.0 | 0 | Minimal deterministic 3D rigid body physics: sweep-and-prune broad phase, GJK/E… |
+| 2026-12-05 12:17:25 | [arc-gpui-runtime](https://crates.io/crates/arc-gpui-runtime) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's GPU-accelerated UI framework (gpui-pre snapshot o… |
+| 2026-12-05 12:17:29 | [arc-gpui-apple](https://crates.io/crates/arc-gpui-apple) | 0.4.0 | 0 | Arc-rs maintained fork: Zed's `gpui_apple` crate (gpui-pre snapshot of zed@f126… |
+| 2026-12-05 12:17:31 | [blok-server](https://crates.io/crates/blok-server) | 3.0.0 | 0 | Blok's document server, built in Rust: storage, uploads and live collaboration. |
+| 2026-12-05 12:17:36 | [speedyspec-wp-tokens-contracts](https://crates.io/crates/speedyspec-wp-tokens-contracts) | 0.1.0 | 0 | SpeedySpec's fine-grained API token contracts: tokens, route scopes and the Api… |
+| 2026-12-05 12:18:40 | [tango-api](https://crates.io/crates/tango-api) | 0.3.0 | 0 | Read-only HTTP API over the database tango-rs writes |
 
 ## Data source
 
