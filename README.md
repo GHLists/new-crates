@@ -8,63 +8,82 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 01:20 UTC
+## Latest list — 2026-12-05 02:18 UTC
 
-New crates published between 2026-12-05 00:18 UTC and 2026-12-05 01:20 UTC.
+New crates published between 2026-12-05 01:20 UTC and 2026-12-05 02:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T01-20-17-623732Z.csv)
+[Full CSV](data/new-crates-2026-12-05T02-18-35-248234Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-05 00:19:53 | [spotquote](https://crates.io/crates/spotquote) | 0.0.0 | 0 | Serve spot prices for GPUs from AWS, GCP, Azure, and Nebius, with an emphasis o… |
-| 2026-12-05 00:19:59 | [bald-riscv-isa-implications](https://crates.io/crates/bald-riscv-isa-implications) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 00:20:03 | [fabric_mp3](https://crates.io/crates/fabric_mp3) | 0.1.0 | 0 | Fabric Media's MP3 decoder: MPEG-1, 2 and 2.5 audio, Layers I, II and III, port… |
-| 2026-12-05 00:20:20 | [mepr-fluid](https://crates.io/crates/mepr-fluid) | 0.1.0 | 0 | Pressurized pipe network Global Gradient Algorithm (Todini-Pilati / EPANET 2.2… |
-| 2026-12-05 00:23:11 | [wcalicon](https://crates.io/crates/wcalicon) | 0.1.0 | 0 | Date and time widget for Wayland, shown as a minimized window's icon and title… |
-| 2026-12-05 00:25:35 | [capsid-image-catalog](https://crates.io/crates/capsid-image-catalog) | 0.1.0-alpha.1 | 0 | The catalog of a Capsid host's prepared images, with journals of registry pulls… |
-| 2026-12-05 00:28:59 | [symphonia-sori-mp3](https://crates.io/crates/symphonia-sori-mp3) | 0.1.0 | 0 | MP3 decoder for Symphonia backed by sori-mp3-dec: ISO/IEC 11172-4 full-accuracy… |
-| 2026-12-05 00:29:01 | [fenwick-mmd](https://crates.io/crates/fenwick-mmd) | 0.3.0 | 0 | Formally verified, sub-quadratic minimax-optimal kernel two-sample testing (MMD… |
-| 2026-12-05 00:29:10 | [sori-mp3](https://crates.io/crates/sori-mp3) | 0.1.0 | 0 | Pure-Rust MP3 decoder and encoder. The decoder (default) passes ISO/IEC 11172-4… |
-| 2026-12-05 00:29:21 | [globalid-laravel-macros](https://crates.io/crates/globalid-laravel-macros) | 0.1.0 | 0 | The procedural macros of `globalid-laravel`, re-exported by it |
-| 2026-12-05 00:29:59 | [bald-running-build-id](https://crates.io/crates/bald-running-build-id) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 00:30:03 | [fabric_mp4](https://crates.io/crates/fabric_mp4) | 0.1.0 | 0 | Fabric Media's MP4 and QuickTime (MOV) reader: tracks, their codecs, and each s… |
-| 2026-12-05 00:33:11 | [mepr-fire](https://crates.io/crates/mepr-fire) | 0.1.0 | 0 | NFPA 13, EN 12845, and MS 1910 remote-area fire sprinkler loop and tree hydraul… |
-| 2026-12-05 00:33:19 | [globalid-laravel](https://crates.io/crates/globalid-laravel) | 0.1.0 | 0 | GlobalID for Laravel Rust: app-wide URIs that identify a model, plain or signed |
-| 2026-12-05 00:34:23 | [wcpuload](https://crates.io/crates/wcpuload) | 0.1.0 | 0 | CPU usage monitor for Wayland, shown as a minimized window's icon and title (po… |
-| 2026-12-05 00:35:22 | [capsid-placement](https://crates.io/crates/capsid-placement) | 0.1.0-alpha.1 | 0 | Chooses the worker for a Capsid instance from node capacity, reservations, and… |
-| 2026-12-05 00:38:05 | [wnet](https://crates.io/crates/wnet) | 0.1.0 | 0 | Network traffic monitor for Wayland, shown as a minimized window's icon and tit… |
-| 2026-12-05 00:39:59 | [bald-rustc-unit-name](https://crates.io/crates/bald-rustc-unit-name) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 00:40:03 | [fabric_matroska](https://crates.io/crates/fabric_matroska) | 0.1.0 | 0 | Fabric Media's Matroska and WebM reader: tracks, their codecs, and their frames… |
-| 2026-12-05 00:42:02 | [inlean-runtime](https://crates.io/crates/inlean-runtime) | 0.1.0 | 0 | Runtime support for Rust code generated from Lean by inlean |
-| 2026-12-05 00:42:04 | [inlean-codegen](https://crates.io/crates/inlean-codegen) | 0.1.0 | 0 | Runs Lean on a snippet and translates its compiler IR to Rust; the engine behin… |
-| 2026-12-05 00:42:06 | [inlean-macros](https://crates.io/crates/inlean-macros) | 0.1.0 | 0 | Procedural macros of inlean |
-| 2026-12-05 00:42:07 | [mepr](https://crates.io/crates/mepr) | 0.1.0 | 0 | Pure-Rust MEP engineering library: ASHRAE psychrometrics and thermal loads, pip… |
-| 2026-12-05 00:42:09 | [inlean](https://crates.io/crates/inlean) | 0.1.0 | 0 | Inline Lean 4 in Rust, checked by Lean and compiled to Rust |
-| 2026-12-05 00:42:15 | [jobe-common](https://crates.io/crates/jobe-common) | 0.1.0 | 0 | Shared eBPF/userspace event types for the jobe workload enforcer |
-| 2026-12-05 00:42:32 | [jobe](https://crates.io/crates/jobe) | 0.1.0 | 0 | Fail-closed eBPF workload enforcement with a verifiable receipt chain |
-| 2026-12-05 00:45:14 | [capsid-runtime](https://crates.io/crates/capsid-runtime) | 0.1.0-alpha.1 | 0 | Runs Capsid instances as Firecracker microVMs, or as Docker containers under ru… |
-| 2026-12-05 00:48:16 | [opac](https://crates.io/crates/opac) | 0.0.1 | 0 | opac |
-| 2026-12-05 00:49:25 | [agentscope-extensions-script](https://crates.io/crates/agentscope-extensions-script) | 0.3.0 | 0 | AgentScope Rust - embedded JavaScript (rquickjs) script engine exposing Toolkit… |
-| 2026-12-05 00:49:59 | [bald-script-bytes](https://crates.io/crates/bald-script-bytes) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 00:50:04 | [fabric_vp8](https://crates.io/crates/fabric_vp8) | 0.1.0 | 0 | Fabric Media's VP8 decoder (RFC 6386), ported to safe Rust: key and inter frame… |
-| 2026-12-05 00:52:30 | [backbone-testing](https://crates.io/crates/backbone-testing) | 3.20.0 | 0 | Test harness for Backbone modules: an isolated Postgres database per test, clon… |
-| 2026-12-05 00:55:06 | [capsid-error](https://crates.io/crates/capsid-error) | 0.1.0-alpha.1 | 0 | The error type of the Capsid host crates, whose category sets the HTTP status o… |
-| 2026-12-05 00:57:47 | [dynamo-frontend-protocols](https://crates.io/crates/dynamo-frontend-protocols) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
-| 2026-12-05 00:58:50 | [livewire-rust-macros](https://crates.io/crates/livewire-rust-macros) | 0.1.0 | 0 | Derive macros for livewire-rust: component state and action dispatch. |
-| 2026-12-05 00:59:38 | [livewire-rust](https://crates.io/crates/livewire-rust) | 0.1.4 | 0 | Livewire for Rust: server-rendered reactive components for Laravel for Rust. |
-| 2026-12-05 01:00:00 | [bald-script-clause-policy](https://crates.io/crates/bald-script-clause-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 01:00:03 | [fabric_vp9](https://crates.io/crates/fabric_vp9) | 0.1.0 | 0 | Fabric Media's VP9 decoder, ported to safe Rust: profiles 0 to 3 to YUV picture… |
-| 2026-12-05 01:00:10 | [mobilityhub-ocpp-types](https://crates.io/crates/mobilityhub-ocpp-types) | 1.0.1 | 0 | Core types and data structures for OCPP protocol implementation |
-| 2026-12-05 01:00:13 | [mobilityhub-ocpp-messages](https://crates.io/crates/mobilityhub-ocpp-messages) | 1.0.1 | 0 | OCPP message definitions and serialization for all protocol versions |
-| 2026-12-05 01:00:17 | [mobilityhub-ocpp-transport](https://crates.io/crates/mobilityhub-ocpp-transport) | 1.0.1 | 0 | Transport layer implementation for OCPP protocol over WebSocket |
-| 2026-12-05 01:00:20 | [mobilityhub-ocpp-cp](https://crates.io/crates/mobilityhub-ocpp-cp) | 1.0.1 | 0 | OCPP Charge Point simulator speaking OCPP 1.6J and 2.0.1 over WebSocket |
-| 2026-12-05 01:03:27 | [pqr](https://crates.io/crates/pqr) | 0.1.0 | 0 | Post-quantum resistant encryption, decryption, and key generation from the comm… |
-| 2026-12-05 01:05:10 | [capsid-attempt](https://crates.io/crates/capsid-attempt) | 0.1.0-alpha.1 | 0 | The records of one Capsid instance attempt that the worker and the VM superviso… |
-| 2026-12-05 01:10:00 | [bald-script-name](https://crates.io/crates/bald-script-name) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 01:15:00 | [capsid-bundle](https://crates.io/crates/capsid-bundle) | 0.1.0-alpha.1 | 0 | Content-addressed code bundles that Capsid stages into guests before launch. |
-| 2026-12-05 01:19:59 | [bald-script-name-lex](https://crates.io/crates/bald-script-name-lex) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 01:20:00 | [laravel-cte-rs](https://crates.io/crates/laravel-cte-rs) | 0.1.0 | 0 | Common table expressions (WITH, WITH RECURSIVE) for laravel-rust queries, porte… |
-| 2026-12-05 01:20:17 | [laravel-rust-ogm](https://crates.io/crates/laravel-rust-ogm) | 0.1.0 | 0 | Rust port of ruudvdd/ogm: generate and validate Belgian structured payment refe… |
+| 2026-12-05 01:20:43 | [laravel-adjacency-list](https://crates.io/crates/laravel-adjacency-list) | 0.1.0 | 0 | Recursive tree relationships (ancestors, descendants, bloodline, trees) for lar… |
+| 2026-12-05 01:20:47 | [manifatura-core](https://crates.io/crates/manifatura-core) | 0.7.0 | 0 | The core of manifatura: the agent loop, typed hooks, sessions as a tree, and th… |
+| 2026-12-05 01:20:49 | [laravel-typescript-transformer-macros](https://crates.io/crates/laravel-typescript-transformer-macros) | 0.1.0 | 0 | The #[typescript] attribute of laravel-typescript-transformer |
+| 2026-12-05 01:21:31 | [laravel-typescript-transformer](https://crates.io/crates/laravel-typescript-transformer) | 0.1.0 | 0 | TypeScript types for laravel-rust models, enums and data structs, ported from s… |
+| 2026-12-05 01:22:17 | [laravel-has-many-deep-rs](https://crates.io/crates/laravel-has-many-deep-rs) | 0.1.0 | 0 | Relations across any number of intermediate tables for laravel-rust models, por… |
+| 2026-12-05 01:24:02 | [fabric_av1](https://crates.io/crates/fabric_av1) | 0.1.0 | 0 | Fabric Media's AV1 decoder, ported to safe Rust: AV1 main and high profiles to… |
+| 2026-12-05 01:24:05 | [fabric_audio](https://crates.io/crates/fabric_audio) | 0.1.0 | 0 | Fabric Media's audio output on each OS: ALSA (and PipeWire or PulseAudio throug… |
+| 2026-12-05 01:24:50 | [capsid-cluster-protocol](https://crates.io/crates/capsid-cluster-protocol) | 0.1.0-alpha.1 | 0 | The wire protocol between Capsid nodes: routes, size limits, and enrollment, re… |
+| 2026-12-05 01:27:56 | [agent-link-config](https://crates.io/crates/agent-link-config) | 0.1.0 | 0 | Agent settings for applications built on agent-link: what each agent supports,… |
+| 2026-12-05 01:28:55 | [stenust](https://crates.io/crates/stenust) | 0.1.1 | 0 | TUI para cadastrar palavras em dicionários de estenotipia do Plover, com flexõe… |
+| 2026-12-05 01:28:59 | [laravel-microsoft-teams](https://crates.io/crates/laravel-microsoft-teams) | 0.1.0 | 0 | Microsoft Teams notification channel for Laravel Rust: Adaptive Cards through W… |
+| 2026-12-05 01:29:59 | [bald-script-number](https://crates.io/crates/bald-script-number) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 01:30:03 | [fabric_media](https://crates.io/crates/fabric_media) | 0.1.0 | 0 | Audio and video made in-house: containers, decoders, audio output and playback,… |
+| 2026-12-05 01:30:40 | [lookup-parallel-api](https://crates.io/crates/lookup-parallel-api) | 0.0.1-rc.4 | 0 | Typed client for the Parallel Search and Extract API, generated from its OpenAP… |
+| 2026-12-05 01:31:48 | [lz0-dec](https://crates.io/crates/lz0-dec) | 0.9.0 | 0 | Zero-allocation #![no_std] decompressor for the LZ0 v0.1 format |
+| 2026-12-05 01:32:00 | [dynamo-generate-format](https://crates.io/crates/dynamo-generate-format) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:32:16 | [dynamo-generate-format-catalog](https://crates.io/crates/dynamo-generate-format-catalog) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:32:34 | [dynamo-preprocessor](https://crates.io/crates/dynamo-preprocessor) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:32:50 | [dynamo-router-host](https://crates.io/crates/dynamo-router-host) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:33:08 | [dynamo-router-protocol](https://crates.io/crates/dynamo-router-protocol) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:33:23 | [gofd-sys](https://crates.io/crates/gofd-sys) | 0.2.4 | 0 | OFD 转换库的底层 C ABI 绑定 |
+| 2026-12-05 01:33:27 | [gofd](https://crates.io/crates/gofd) | 0.2.4 | 0 | 复用 Go OFD 转换引擎的安全 Rust 接口 |
+| 2026-12-05 01:34:05 | [laravel-compoships-rs](https://crates.io/crates/laravel-compoships-rs) | 0.1.0 | 0 | hasOne, hasMany and belongsTo relations on composite (multi-column) keys for la… |
+| 2026-12-05 01:35:22 | [capsid-fault](https://crates.io/crates/capsid-fault) | 0.1.0-alpha.1 | 0 | Fault-injection points for Capsid's acceptance suites, compiled out unless thei… |
+| 2026-12-05 01:37:15 | [dynamo-scheduler](https://crates.io/crates/dynamo-scheduler) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:39:59 | [bald-script-relro-types](https://crates.io/crates/bald-script-relro-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 01:45:26 | [ductbank-opt](https://crates.io/crates/ductbank-opt) | 0.1.0 | 0 | Formally verified, exact branch-and-bound Neher-McGrath / IEC 60287 underground… |
+| 2026-12-05 01:45:29 | [capsid-artifact](https://crates.io/crates/capsid-artifact) | 0.1.0-alpha.1 | 0 | The content-addressed cache where a Capsid host keeps prepared images and other… |
+| 2026-12-05 01:45:48 | [laravel-belongs-to-through-rs](https://crates.io/crates/laravel-belongs-to-through-rs) | 0.1.0 | 0 | BelongsToThrough relations across any number of intermediate models for laravel… |
+| 2026-12-05 01:46:25 | [brrrty-webc](https://crates.io/crates/brrrty-webc) | 0.2.0 | 0 | Static WebC components for Brrrty, an Eleventy-compatible static site generator. |
+| 2026-12-05 01:47:16 | [dynamo-session-affinity](https://crates.io/crates/dynamo-session-affinity) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:47:25 | [nl-udev](https://crates.io/crates/nl-udev) | 0.1.0 | 0 | Async Linux netlink monitor for processed udev events |
+| 2026-12-05 01:49:58 | [bald-script-sort-kind](https://crates.io/crates/bald-script-sort-kind) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 01:52:12 | [aluxcat](https://crates.io/crates/aluxcat) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 01:52:15 | [aluxcat-ad](https://crates.io/crates/aluxcat-ad) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 01:52:18 | [aluxcat-array](https://crates.io/crates/aluxcat-array) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 01:52:20 | [aluxcat-both](https://crates.io/crates/aluxcat-both) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 01:52:24 | [aluxcat-category](https://crates.io/crates/aluxcat-category) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 01:55:21 | [capsid-disk](https://crates.io/crates/capsid-disk) | 0.1.0-alpha.1 | 0 | Instance and volume disks for Capsid: sparse backing files, ext4 formatting, an… |
+| 2026-12-05 01:55:51 | [sag2-http](https://crates.io/crates/sag2-http) | 0.3.0 | 0 | HTTP transport for the SAG2 judge: the reference's retry matrix, backoff and ca… |
+| 2026-12-05 01:55:57 | [sag2-mcp](https://crates.io/crates/sag2-mcp) | 0.3.0 | 0 | Read-only MCP (JSON-RPC 2.0 over stdio) surface over a SAG2 index |
+| 2026-12-05 01:56:06 | [sag2-server](https://crates.io/crates/sag2-server) | 0.3.0 | 0 | Read-only local HTTP search API over a SAG2 index: fast (BM25) and deep (judged… |
+| 2026-12-05 01:57:10 | [vid-remix](https://crates.io/crates/vid-remix) | 1.0.0 | 0 | Match a video's duration to an audio file with live preview and FFmpeg export |
+| 2026-12-05 01:57:15 | [dynamo-slot-tracker](https://crates.io/crates/dynamo-slot-tracker) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 01:57:47 | [laravel-sushi-rs](https://crates.io/crates/laravel-sushi-rs) | 0.1.0 | 0 | Models whose rows come from an array, backed by their own SQLite database, for… |
+| 2026-12-05 01:59:58 | [bald-stack-work](https://crates.io/crates/bald-stack-work) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 02:02:37 | [aluxcat-chain](https://crates.io/crates/aluxcat-chain) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 02:06:01 | [capsid-task](https://crates.io/crates/capsid-task) | 0.1.0-alpha.1 | 0 | The command line with which the Capsid binary re-executes itself as a superviso… |
+| 2026-12-05 02:07:17 | [dynamo-state-sync](https://crates.io/crates/dynamo-state-sync) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 02:09:59 | [bald-temporal-text](https://crates.io/crates/bald-temporal-text) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 02:10:17 | [ic-ratchet](https://crates.io/crates/ic-ratchet) | 0.6.0 | 0 | End-to-end messaging encryption for IronCrypto: PQXDH with ML-KEM-1024 and the… |
+| 2026-12-05 02:10:21 | [ic-ffi](https://crates.io/crates/ic-ffi) | 0.6.0 | 0 | A stable C ABI over IronCrypto's ML-DSA-87, ECDSA P-384 and composite signature… |
+| 2026-12-05 02:11:40 | [waterui-locale-parser](https://crates.io/crates/waterui-locale-parser) | 0.0.0 | 0 | TOML translation file parser shared by waterui-locale and waterui-macros |
+| 2026-12-05 02:11:44 | [waterui-signal](https://crates.io/crates/waterui-signal) | 0.0.0 | 0 | Signal composition, f32 coercion, and main-thread confinement helpers for Water… |
+| 2026-12-05 02:11:47 | [waterui-meta](https://crates.io/crates/waterui-meta) | 0.0.0 | 0 | Metadata-directory record format for WaterUI artifact channels |
+| 2026-12-05 02:11:51 | [waterui-contract](https://crates.io/crates/waterui-contract) | 0.0.0 | 0 | Contract-violation reporting for WaterUI: panic in debug builds, log in release… |
+| 2026-12-05 02:11:55 | [apple-availability](https://crates.io/crates/apple-availability) | 0.0.0 | 0 | Compile-time gates on the Apple OS version a build targets |
+| 2026-12-05 02:11:59 | [westering](https://crates.io/crates/westering) | 0.1.0 | 0 | An offline policy lab for a graded stall rescue ladder. It reads recorded trace… |
+| 2026-12-05 02:12:26 | [emon-financial-marks](https://crates.io/crates/emon-financial-marks) | 0.3.0-preview.7 | 0 | Optional financial label embedding for Emon |
+| 2026-12-05 02:12:50 | [aluxcat-choice](https://crates.io/crates/aluxcat-choice) | 0.0.0 | 0 | Reserved for AluxCat. |
+| 2026-12-05 02:14:29 | [cera-hexagon-skels](https://crates.io/crates/cera-hexagon-skels) | 0.7.6 | 0 | Embedded Qualcomm Hexagon DSP skeleton libraries for the cera inference engine |
+| 2026-12-05 02:14:34 | [cera-xdna-kernels](https://crates.io/crates/cera-xdna-kernels) | 0.7.6 | 0 | Embedded AMD XDNA2 AIE2P NPU kernel binaries for the cera inference engine |
+| 2026-12-05 02:15:05 | [capsid-network](https://crates.io/crates/capsid-network) | 0.1.0-alpha.1 | 0 | Network namespaces for Capsid guests, with uplinks and nftables egress and prot… |
+| 2026-12-05 02:15:11 | [laravel-power-joins](https://crates.io/crates/laravel-power-joins) | 0.1.0 | 0 | Join laravel-rust model relations, query their existence and order by them with… |
+| 2026-12-05 02:15:57 | [evechainbots](https://crates.io/crates/evechainbots) | 0.0.1 | 0 | Evechain Web4 Entity and Agent SDK |
+| 2026-12-05 02:16:50 | [waterui-frame-rate](https://crates.io/crates/waterui-frame-rate) | 0.0.0 | 0 | Content-classified refresh-rate votes and host resolution shared by WaterUI, Ch… |
+| 2026-12-05 02:17:19 | [laravel-zipstream](https://crates.io/crates/laravel-zipstream) | 0.1.0 | 0 | Streaming zip downloads for Laravel Rust: build a zip from files, storage disks… |
+| 2026-12-05 02:17:22 | [dynamo-worker-selection](https://crates.io/crates/dynamo-worker-selection) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
 
 ## Data source
 

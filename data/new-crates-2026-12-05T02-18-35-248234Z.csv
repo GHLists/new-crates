@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T01:20:43.430486Z,laravel-adjacency-list,0.1.0,0,0,https://github.com/jfatr/laravel-adjacency-list-rs,"Recursive tree relationships (ancestors, descendants, bloodline, trees) for laravel-rust models with WITH RECURSIVE, ported from staudenmeir/laravel-adjacency-list"
+2026-12-05T01:20:47.940605Z,manifatura-core,0.7.0,0,0,https://github.com/onatm/manifatura,"The core of manifatura: the agent loop, typed hooks, sessions as a tree, and the Provider, Env and Store traits."
+2026-12-05T01:20:49.068307Z,laravel-typescript-transformer-macros,0.1.0,0,0,https://github.com/jfatr/laravel-typescript-transformer-rs,The #[typescript] attribute of laravel-typescript-transformer
+2026-12-05T01:21:31.67114Z,laravel-typescript-transformer,0.1.0,0,0,https://github.com/jfatr/laravel-typescript-transformer-rs,"TypeScript types for laravel-rust models, enums and data structs, ported from spatie/laravel-typescript-transformer"
+2026-12-05T01:22:17.428246Z,laravel-has-many-deep-rs,0.1.0,0,0,https://github.com/jfatr/laravel-has-many-deep-rs,"Relations across any number of intermediate tables for laravel-rust models, ported from staudenmeir/eloquent-has-many-deep"
+2026-12-05T01:24:02.291612Z,fabric_av1,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's AV1 decoder, ported to safe Rust: AV1 main and high profiles to YUV pictures."
+2026-12-05T01:24:05.508854Z,fabric_audio,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's audio output on each OS: ALSA (and PipeWire or PulseAudio through it) on Linux, WASAPI on Windows, Core Audio on macOS, and a player."
+2026-12-05T01:24:50.089475Z,capsid-cluster-protocol,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The wire protocol between Capsid nodes: routes, size limits, and enrollment, renewal, and session messages."
+2026-12-05T01:27:56.261832Z,agent-link-config,0.1.0,0,0,https://github.com/sporadic-nomad/agent-link,"Agent settings for applications built on agent-link: what each agent supports, its form fields, the host's roles, and the saved settings."
+2026-12-05T01:28:55.027043Z,stenust,0.1.1,0,0,https://github.com/Gabriel-c0Nsp/stenust,"TUI para cadastrar palavras em dicionários de estenotipia do Plover, com flexões, conflitos e busca"
+2026-12-05T01:28:59.794959Z,laravel-microsoft-teams,0.1.0,0,0,https://github.com/laravel-rust/crates,Microsoft Teams notification channel for Laravel Rust: Adaptive Cards through Workflows webhooks
+2026-12-05T01:29:59.011087Z,bald-script-number,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T01:30:03.758799Z,fabric_media,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Audio and video made in-house: containers, decoders, audio output and playback, for Fabric apps."
+2026-12-05T01:30:40.011865Z,lookup-parallel-api,0.0.1-rc.4,0,0,https://github.com/victor-software-house/lookup,"Typed client for the Parallel Search and Extract API, generated from its OpenAPI description"
+2026-12-05T01:31:48.488557Z,lz0-dec,0.9.0,0,0,https://github.com/seb3773/lz0,Zero-allocation #![no_std] decompressor for the LZ0 v0.1 format
+2026-12-05T01:32:00.047397Z,dynamo-generate-format,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:32:16.719672Z,dynamo-generate-format-catalog,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:32:34.029568Z,dynamo-preprocessor,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:32:50.938357Z,dynamo-router-host,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:33:08.194334Z,dynamo-router-protocol,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:33:23.634797Z,gofd-sys,0.2.4,0,0,https://github.com/zc310/ofd,OFD 转换库的底层 C ABI 绑定
+2026-12-05T01:33:27.710591Z,gofd,0.2.4,0,0,https://github.com/zc310/ofd,复用 Go OFD 转换引擎的安全 Rust 接口
+2026-12-05T01:34:05.896264Z,laravel-compoships-rs,0.1.0,0,0,https://github.com/jfatr/laravel-compoships-rs,"hasOne, hasMany and belongsTo relations on composite (multi-column) keys for laravel-rust, ported from awobaz/compoships"
+2026-12-05T01:35:22.334541Z,capsid-fault,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Fault-injection points for Capsid's acceptance suites, compiled out unless their feature is on."
+2026-12-05T01:37:15.601881Z,dynamo-scheduler,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:39:59.040237Z,bald-script-relro-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T01:45:26.370727Z,ductbank-opt,0.1.0,0,0,https://github.com/ARelaxedScholar/ductbank-opt,"Formally verified, exact branch-and-bound Neher-McGrath / IEC 60287 underground duct-bank slot and ampacity optimizer"
+2026-12-05T01:45:29.062535Z,capsid-artifact,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,The content-addressed cache where a Capsid host keeps prepared images and other artifacts.
+2026-12-05T01:45:48.491561Z,laravel-belongs-to-through-rs,0.1.0,0,0,https://github.com/jfatr/laravel-belongs-to-through-rs,"BelongsToThrough relations across any number of intermediate models for laravel-rust, ported from staudenmeir/belongs-to-through"
+2026-12-05T01:46:25.32076Z,brrrty-webc,0.2.0,0,0,https://github.com/brrrty/brrrty,"Static WebC components for Brrrty, an Eleventy-compatible static site generator."
+2026-12-05T01:47:16.063346Z,dynamo-session-affinity,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:47:25.31815Z,nl-udev,0.1.0,0,0,https://github.com/rust-netlink/nl-udev,Async Linux netlink monitor for processed udev events
+2026-12-05T01:49:58.978558Z,bald-script-sort-kind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T01:52:12.341079Z,aluxcat,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T01:52:15.627226Z,aluxcat-ad,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T01:52:18.306118Z,aluxcat-array,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T01:52:20.84974Z,aluxcat-both,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T01:52:24.065951Z,aluxcat-category,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T01:55:21.314965Z,capsid-disk,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Instance and volume disks for Capsid: sparse backing files, ext4 formatting, and the leases that guard them."
+2026-12-05T01:55:51.010763Z,sag2-http,0.3.0,0,0,https://github.com/brianmiller123/sag2-rs,"HTTP transport for the SAG2 judge: the reference's retry matrix, backoff and cancel channel"
+2026-12-05T01:55:57.914804Z,sag2-mcp,0.3.0,0,0,https://github.com/brianmiller123/sag2-rs,Read-only MCP (JSON-RPC 2.0 over stdio) surface over a SAG2 index
+2026-12-05T01:56:06.105101Z,sag2-server,0.3.0,0,0,https://github.com/brianmiller123/sag2-rs,Read-only local HTTP search API over a SAG2 index: fast (BM25) and deep (judged) modes
+2026-12-05T01:57:10.379949Z,vid-remix,1.0.0,0,0,https://github.com/loud-thunder/vid-remix,Match a video's duration to an audio file with live preview and FFmpeg export
+2026-12-05T01:57:15.497812Z,dynamo-slot-tracker,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T01:57:47.139112Z,laravel-sushi-rs,0.1.0,0,0,https://github.com/jfatr/laravel-sushi-rs,"Models whose rows come from an array, backed by their own SQLite database, for laravel-rust; ported from calebporzio/sushi"
+2026-12-05T01:59:58.971938Z,bald-stack-work,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T02:02:37.558704Z,aluxcat-chain,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T02:06:01.712099Z,capsid-task,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The command line with which the Capsid binary re-executes itself as a supervisor, preparer, or network helper."
+2026-12-05T02:07:17.205493Z,dynamo-state-sync,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T02:09:59.584618Z,bald-temporal-text,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T02:10:17.08436Z,ic-ratchet,0.6.0,0,0,https://github.com/nervosys/IronCrypto,"End-to-end messaging encryption for IronCrypto: PQXDH with ML-KEM-1024 and the Triple Ratchet (Double Ratchet plus the ML-KEM Braid), built from Signal's public-domain specifications, CNSA 2.0 suite…"
+2026-12-05T02:10:21.643452Z,ic-ffi,0.6.0,0,0,https://github.com/nervosys/IronCrypto,"A stable C ABI over IronCrypto's ML-DSA-87, ECDSA P-384 and composite signatures, for mobile and other non-Rust callers, with optional hand-declared JNI entry points"
+2026-12-05T02:11:40.470359Z,waterui-locale-parser,0.0.0,0,0,https://github.com/water-rs/waterui,TOML translation file parser shared by waterui-locale and waterui-macros
+2026-12-05T02:11:44.421086Z,waterui-signal,0.0.0,0,0,https://github.com/water-rs/waterui,"Signal composition, f32 coercion, and main-thread confinement helpers for WaterUI"
+2026-12-05T02:11:47.744757Z,waterui-meta,0.0.0,0,0,https://github.com/water-rs/waterui,Metadata-directory record format for WaterUI artifact channels
+2026-12-05T02:11:51.513699Z,waterui-contract,0.0.0,0,0,https://github.com/water-rs/waterui,"Contract-violation reporting for WaterUI: panic in debug builds, log in release builds"
+2026-12-05T02:11:55.27901Z,apple-availability,0.0.0,0,0,https://github.com/water-rs/waterui,Compile-time gates on the Apple OS version a build targets
+2026-12-05T02:11:59.763551Z,westering,0.1.0,0,0,https://github.com/david-engelmann/westering,"An offline policy lab for a graded stall rescue ladder. It reads recorded traces of agent work, detects looping and fixation stalls, and replays scripted scenarios against the ladder, recording which…"
+2026-12-05T02:12:26.379479Z,emon-financial-marks,0.3.0-preview.7,0,0,,Optional financial label embedding for Emon
+2026-12-05T02:12:50.963539Z,aluxcat-choice,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T02:14:29.453879Z,cera-hexagon-skels,0.7.6,0,0,https://github.com/hyeons-lab/cera,Embedded Qualcomm Hexagon DSP skeleton libraries for the cera inference engine
+2026-12-05T02:14:34.898617Z,cera-xdna-kernels,0.7.6,0,0,https://github.com/hyeons-lab/cera,Embedded AMD XDNA2 AIE2P NPU kernel binaries for the cera inference engine
+2026-12-05T02:15:05.790532Z,capsid-network,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Network namespaces for Capsid guests, with uplinks and nftables egress and protection rules."
+2026-12-05T02:15:11.239429Z,laravel-power-joins,0.1.0,0,0,https://github.com/jfatr/laravel-power-joins-rs,"Join laravel-rust model relations, query their existence and order by them with joins, ported from kirschbaum-development/eloquent-power-joins"
+2026-12-05T02:15:57.583343Z,evechainbots,0.0.1,0,0,https://github.com/Evechain/bots,Evechain Web4 Entity and Agent SDK
+2026-12-05T02:16:50.10203Z,waterui-frame-rate,0.0.0,0,0,https://github.com/water-rs/waterui,"Content-classified refresh-rate votes and host resolution shared by WaterUI, Cherenkov, and backends"
+2026-12-05T02:17:19.902861Z,laravel-zipstream,0.1.0,0,0,https://github.com/laravel-rust/crates,"Streaming zip downloads for Laravel Rust: build a zip from files, storage disks, URLs and raw data without buffering it"
+2026-12-05T02:17:22.23565Z,dynamo-worker-selection,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
