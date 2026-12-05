@@ -8,70 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 00:18 UTC
+## Latest list — 2026-12-05 01:20 UTC
 
-New crates published between 2026-12-04 23:19 UTC and 2026-12-05 00:18 UTC.
+New crates published between 2026-12-05 00:18 UTC and 2026-12-05 01:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-05T00-18-30-33468Z.csv)
+[Full CSV](data/new-crates-2026-12-05T01-20-17-623732Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-04 23:19:55 | [ai-router-shared](https://crates.io/crates/ai-router-shared) | 0.1.0 | 0 | Types and the routing scorer shared between the ai-router server and the router… |
-| 2026-12-04 23:19:59 | [bald-process-lifetime](https://crates.io/crates/bald-process-lifetime) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 23:20:28 | [ancient-constrain](https://crates.io/crates/ancient-constrain) | 0.1.0 | 0 | Std-only constrained decoding: a JSON Schema subset compiler, the Qwen XML tool… |
-| 2026-12-04 23:20:29 | [ancient-model](https://crates.io/crates/ancient-model) | 0.1.0 | 0 | Inkling graph + config, router semantics (R01/R02/R17) |
-| 2026-12-04 23:20:42 | [ancient-converter](https://crates.io/crates/ancient-converter) | 0.1.0 | 0 | Offline HF snapshot -> container converter (D02, R14) |
-| 2026-12-04 23:20:55 | [kiri-migemo](https://crates.io/crates/kiri-migemo) | 0.1.2 | 0 | Migemo romaji-to-regex engine used by kiri (vendored from oguna/rustmigemo) |
-| 2026-12-04 23:21:00 | [ai-router-model](https://crates.io/crates/ai-router-model) | 0.1.0 | 0 | Fits, evaluates and exports the ai-router scoring weights (linear model, CPU) |
-| 2026-12-04 23:21:10 | [kiri-core](https://crates.io/crates/kiri-core) | 0.1.2 | 0 | Progressive asynchronous search engine for kiri |
-| 2026-12-04 23:21:14 | [kiri-protocol](https://crates.io/crates/kiri-protocol) | 0.1.2 | 0 | Framed MessagePack protocol for the kiri search worker |
-| 2026-12-04 23:21:45 | [kiri-cli](https://crates.io/crates/kiri-cli) | 0.1.2 | 0 | Terminal and Neovim worker for the progressive kiri fuzzy finder |
-| 2026-12-04 23:22:11 | [ai-router-rs](https://crates.io/crates/ai-router-rs) | 0.1.0 | 0 | OpenAI-compatible router with configurable Ollama and cloud providers |
-| 2026-12-04 23:24:16 | [tcscrc](https://crates.io/crates/tcscrc) | 0.1.0 | 0 | Every CRC: the reveng catalogue's algorithms by name or alias, and any other by… |
-| 2026-12-04 23:24:44 | [capsid-file](https://crates.io/crates/capsid-file) | 0.1.0-alpha.1 | 0 | Bounded file snapshots and descriptor-rooted writes behind capsid cp. |
-| 2026-12-04 23:29:59 | [bald-ragged-table](https://crates.io/crates/bald-ragged-table) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 23:30:04 | [ancient-engine](https://crates.io/crates/ancient-engine) | 0.1.0 | 0 | Prefill/decode loops, KV, speculation, sampling (D01) |
-| 2026-12-04 23:30:51 | [electr-flow](https://crates.io/crates/electr-flow) | 0.1.0 | 0 | Y-bus admittance matrix assembly and Newton-Raphson and Fast-Decoupled AC power… |
-| 2026-12-04 23:31:19 | [rightkit-vault-wasm](https://crates.io/crates/rightkit-vault-wasm) | 0.1.0 | 0 | WebAssembly binding of the RightPass vault core for the web vault (W3-06, W3-07… |
-| 2026-12-04 23:31:23 | [electr-fault](https://crates.io/crates/electr-fault) | 0.1.0 | 0 | IEC 60909 symmetrical and asymmetrical short-circuit analysis via positive, neg… |
-| 2026-12-04 23:34:58 | [polytext](https://crates.io/crates/polytext) | 0.1.1 | 0 | A complete text engine in Rust: markup styles, BiDi, shaping, layout, SDF atlas… |
-| 2026-12-04 23:36:47 | [capsid-client](https://crates.io/crates/capsid-client) | 0.1.0-alpha.1 | 0 | The HTTP client for the Capsid daemon API, over its Unix socket, HTTPS, or SSH. |
-| 2026-12-04 23:39:59 | [bald-range-index](https://crates.io/crates/bald-range-index) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 23:40:20 | [ancient-gpu](https://crates.io/crates/ancient-gpu) | 0.1.0 | 0 | Phase E device tier: bit-identical CUDA mirrors of the bf16/NVFP4 kernels (ADR-… |
-| 2026-12-04 23:40:43 | [groover](https://crates.io/crates/groover) | 1.0.0 | 0 | A lightweight desktop DJ mixing and audio transition tool with BPM detection, t… |
-| 2026-12-04 23:41:36 | [electr-protect](https://crates.io/crates/electr-protect) | 0.1.0 | 0 | Cable sizing and voltage-drop checks, IEC 60255 inverse-time overcurrent relay… |
-| 2026-12-04 23:44:27 | [wspeyes](https://crates.io/crates/wspeyes) | 0.1.0 | 0 | South Park eyes that follow the pointer, as a Wayland iconlet (port of speyes) |
-| 2026-12-04 23:45:50 | [laravel-rust-cache-query](https://crates.io/crates/laravel-rust-cache-query) | 0.1.0 | 0 | Opt-in query result caching for Laravel Rust with tags, invalidation, and cache… |
-| 2026-12-04 23:46:50 | [fabric_recorder](https://crates.io/crates/fabric_recorder) | 0.1.0 | 0 | Video recording for Fabric apps: frames piped to ffmpeg, paced, with a soundtra… |
-| 2026-12-04 23:48:18 | [ctl-fixture](https://crates.io/crates/ctl-fixture) | 0.8.0-rc.8 | 0 | Temporary fixture trees and declarative git repositories for Rust integration t… |
-| 2026-12-04 23:48:45 | [device-daemon-core](https://crates.io/crates/device-daemon-core) | 0.0.2 | 0 | Reusable async daemon and MQTT infrastructure for device clients |
-| 2026-12-04 23:49:27 | [electr](https://crates.io/crates/electr) | 0.1.0 | 0 | Pure-Rust electrical engineering library: power network modeling, AC power flow… |
-| 2026-12-04 23:49:41 | [olai-stack-host](https://crates.io/crates/olai-stack-host) | 0.0.1 | 0 | The trestle environment host: the one object a CLI, desktop app or server holds… |
-| 2026-12-04 23:49:58 | [bald-relink-cost](https://crates.io/crates/bald-relink-cost) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-04 23:50:35 | [laravel-rust-mcp-oauth](https://crates.io/crates/laravel-rust-mcp-oauth) | 0.1.0 | 0 | OAuth 2.1 sign-in for Model Context Protocol (MCP) servers in Laravel for Rust:… |
-| 2026-12-04 23:50:52 | [ancient-server](https://crates.io/crates/ancient-server) | 0.1.0 | 0 | OpenAI-compatible Axum server (D05) |
-| 2026-12-04 23:52:29 | [capsid-egress](https://crates.io/crates/capsid-egress) | 0.1.0-alpha.1 | 0 | Controls what Capsid guests reach on the network: access policies, grants, the… |
-| 2026-12-04 23:52:30 | [capsid-guest](https://crates.io/crates/capsid-guest) | 0.1.0-alpha.1 | 0 | Code that the Capsid guest programs share: boot configuration, the host channel… |
-| 2026-12-04 23:54:09 | [visualci-gallery](https://crates.io/crates/visualci-gallery) | 0.1.0 | 0 | A screenshots page from VisualCI's public gallery, rendered in Rust (or an Aska… |
-| 2026-12-04 23:55:55 | [fabric_wav](https://crates.io/crates/fabric_wav) | 0.1.0 | 0 | Fabric Media's WAV (RIFF WAVE) decoder: PCM and floating point samples. |
-| 2026-12-04 23:55:58 | [fabric_flac](https://crates.io/crates/fabric_flac) | 0.1.0 | 0 | Fabric Media's FLAC decoder, in Rust with no dependencies. |
-| 2026-12-04 23:56:02 | [fabric_ogg](https://crates.io/crates/fabric_ogg) | 0.1.0 | 0 | Fabric Media's Ogg container reader: pages checked by their CRCs, packets put b… |
-| 2026-12-04 23:59:05 | [mepr-core](https://crates.io/crates/mepr-core) | 0.1.0 | 0 | Canonical SI MEP types, ASHRAE psychrometrics, fluid/duct/pipe/envelope primiti… |
-| 2026-12-04 23:59:59 | [bald-relink-reason](https://crates.io/crates/bald-relink-reason) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 00:00:04 | [fabric_vorbis](https://crates.io/crates/fabric_vorbis) | 0.1.0 | 0 | Fabric Media's Vorbis decoder, in Rust with no dependencies. |
-| 2026-12-05 00:01:11 | [ancient](https://crates.io/crates/ancient) | 0.1.0 | 0 | MoE LLM inference for old x86 and Apple Silicon hosts, experts streamed from SS… |
-| 2026-12-05 00:01:37 | [animateqr](https://crates.io/crates/animateqr) | 0.1.0 | 0 | QR codes that scan, look good, and come out the same everywhere: basic, art (pi… |
-| 2026-12-05 00:01:39 | [animateqr-cli](https://crates.io/crates/animateqr-cli) | 0.1.0 | 0 | Command-line tool for animateqr: basic, art and animated QR codes, checked afte… |
-| 2026-12-05 00:05:46 | [laravel-rust-api-tokens](https://crates.io/crates/laravel-rust-api-tokens) | 0.1.0 | 0 | Personal API tokens for Laravel for Rust applications: bearer tokens with abili… |
-| 2026-12-05 00:06:36 | [capsid-database](https://crates.io/crates/capsid-database) | 0.1.0-alpha.1 | 0 | The schema version check, record encoding, errors, targets, and transaction hel… |
-| 2026-12-05 00:07:59 | [kerb-sdk](https://crates.io/crates/kerb-sdk) | 0.1.0 | 0 | Zero-dependency Rust SDK for Kerb (kerb.trade) — Solana's ultra-low-CU 32-asset… |
-| 2026-12-05 00:08:38 | [sawmill](https://crates.io/crates/sawmill) | 0.1.0 | 0 | Background logging for the log facade with a bounded queue and pluggable append… |
-| 2026-12-05 00:09:58 | [bald-resolve-lazy-buffers](https://crates.io/crates/bald-resolve-lazy-buffers) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-05 00:10:04 | [fabric_opus](https://crates.io/crates/fabric_opus) | 0.1.0 | 0 | Fabric Media's Opus decoder (RFC 6716 with RFC 8251's fixes): SILK, CELT and hy… |
-| 2026-12-05 00:10:47 | [mepr-thermal](https://crates.io/crates/mepr-thermal) | 0.1.0 | 0 | Building envelope steady-state and ASHRAE Radiant Time Series (RTS) 24-hour coo… |
-| 2026-12-05 00:10:53 | [grammr](https://crates.io/crates/grammr) | 0.1.0 | 0 | A performance-focused LR/GLR parser generator: grammars in, self-contained Rust… |
-| 2026-12-05 00:15:48 | [wbatticon](https://crates.io/crates/wbatticon) | 0.1.0 | 0 | Battery status/charging indicator for Wayland, shown as a minimized window's ic… |
-| 2026-12-05 00:16:17 | [capsid-authority](https://crates.io/crates/capsid-authority) | 0.1.0-alpha.1 | 0 | The Capsid controller's SQLite database, replicated between controllers over Ra… |
+| 2026-12-05 00:19:53 | [spotquote](https://crates.io/crates/spotquote) | 0.0.0 | 0 | Serve spot prices for GPUs from AWS, GCP, Azure, and Nebius, with an emphasis o… |
+| 2026-12-05 00:19:59 | [bald-riscv-isa-implications](https://crates.io/crates/bald-riscv-isa-implications) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 00:20:03 | [fabric_mp3](https://crates.io/crates/fabric_mp3) | 0.1.0 | 0 | Fabric Media's MP3 decoder: MPEG-1, 2 and 2.5 audio, Layers I, II and III, port… |
+| 2026-12-05 00:20:20 | [mepr-fluid](https://crates.io/crates/mepr-fluid) | 0.1.0 | 0 | Pressurized pipe network Global Gradient Algorithm (Todini-Pilati / EPANET 2.2… |
+| 2026-12-05 00:23:11 | [wcalicon](https://crates.io/crates/wcalicon) | 0.1.0 | 0 | Date and time widget for Wayland, shown as a minimized window's icon and title… |
+| 2026-12-05 00:25:35 | [capsid-image-catalog](https://crates.io/crates/capsid-image-catalog) | 0.1.0-alpha.1 | 0 | The catalog of a Capsid host's prepared images, with journals of registry pulls… |
+| 2026-12-05 00:28:59 | [symphonia-sori-mp3](https://crates.io/crates/symphonia-sori-mp3) | 0.1.0 | 0 | MP3 decoder for Symphonia backed by sori-mp3-dec: ISO/IEC 11172-4 full-accuracy… |
+| 2026-12-05 00:29:01 | [fenwick-mmd](https://crates.io/crates/fenwick-mmd) | 0.3.0 | 0 | Formally verified, sub-quadratic minimax-optimal kernel two-sample testing (MMD… |
+| 2026-12-05 00:29:10 | [sori-mp3](https://crates.io/crates/sori-mp3) | 0.1.0 | 0 | Pure-Rust MP3 decoder and encoder. The decoder (default) passes ISO/IEC 11172-4… |
+| 2026-12-05 00:29:21 | [globalid-laravel-macros](https://crates.io/crates/globalid-laravel-macros) | 0.1.0 | 0 | The procedural macros of `globalid-laravel`, re-exported by it |
+| 2026-12-05 00:29:59 | [bald-running-build-id](https://crates.io/crates/bald-running-build-id) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 00:30:03 | [fabric_mp4](https://crates.io/crates/fabric_mp4) | 0.1.0 | 0 | Fabric Media's MP4 and QuickTime (MOV) reader: tracks, their codecs, and each s… |
+| 2026-12-05 00:33:11 | [mepr-fire](https://crates.io/crates/mepr-fire) | 0.1.0 | 0 | NFPA 13, EN 12845, and MS 1910 remote-area fire sprinkler loop and tree hydraul… |
+| 2026-12-05 00:33:19 | [globalid-laravel](https://crates.io/crates/globalid-laravel) | 0.1.0 | 0 | GlobalID for Laravel Rust: app-wide URIs that identify a model, plain or signed |
+| 2026-12-05 00:34:23 | [wcpuload](https://crates.io/crates/wcpuload) | 0.1.0 | 0 | CPU usage monitor for Wayland, shown as a minimized window's icon and title (po… |
+| 2026-12-05 00:35:22 | [capsid-placement](https://crates.io/crates/capsid-placement) | 0.1.0-alpha.1 | 0 | Chooses the worker for a Capsid instance from node capacity, reservations, and… |
+| 2026-12-05 00:38:05 | [wnet](https://crates.io/crates/wnet) | 0.1.0 | 0 | Network traffic monitor for Wayland, shown as a minimized window's icon and tit… |
+| 2026-12-05 00:39:59 | [bald-rustc-unit-name](https://crates.io/crates/bald-rustc-unit-name) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 00:40:03 | [fabric_matroska](https://crates.io/crates/fabric_matroska) | 0.1.0 | 0 | Fabric Media's Matroska and WebM reader: tracks, their codecs, and their frames… |
+| 2026-12-05 00:42:02 | [inlean-runtime](https://crates.io/crates/inlean-runtime) | 0.1.0 | 0 | Runtime support for Rust code generated from Lean by inlean |
+| 2026-12-05 00:42:04 | [inlean-codegen](https://crates.io/crates/inlean-codegen) | 0.1.0 | 0 | Runs Lean on a snippet and translates its compiler IR to Rust; the engine behin… |
+| 2026-12-05 00:42:06 | [inlean-macros](https://crates.io/crates/inlean-macros) | 0.1.0 | 0 | Procedural macros of inlean |
+| 2026-12-05 00:42:07 | [mepr](https://crates.io/crates/mepr) | 0.1.0 | 0 | Pure-Rust MEP engineering library: ASHRAE psychrometrics and thermal loads, pip… |
+| 2026-12-05 00:42:09 | [inlean](https://crates.io/crates/inlean) | 0.1.0 | 0 | Inline Lean 4 in Rust, checked by Lean and compiled to Rust |
+| 2026-12-05 00:42:15 | [jobe-common](https://crates.io/crates/jobe-common) | 0.1.0 | 0 | Shared eBPF/userspace event types for the jobe workload enforcer |
+| 2026-12-05 00:42:32 | [jobe](https://crates.io/crates/jobe) | 0.1.0 | 0 | Fail-closed eBPF workload enforcement with a verifiable receipt chain |
+| 2026-12-05 00:45:14 | [capsid-runtime](https://crates.io/crates/capsid-runtime) | 0.1.0-alpha.1 | 0 | Runs Capsid instances as Firecracker microVMs, or as Docker containers under ru… |
+| 2026-12-05 00:48:16 | [opac](https://crates.io/crates/opac) | 0.0.1 | 0 | opac |
+| 2026-12-05 00:49:25 | [agentscope-extensions-script](https://crates.io/crates/agentscope-extensions-script) | 0.3.0 | 0 | AgentScope Rust - embedded JavaScript (rquickjs) script engine exposing Toolkit… |
+| 2026-12-05 00:49:59 | [bald-script-bytes](https://crates.io/crates/bald-script-bytes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 00:50:04 | [fabric_vp8](https://crates.io/crates/fabric_vp8) | 0.1.0 | 0 | Fabric Media's VP8 decoder (RFC 6386), ported to safe Rust: key and inter frame… |
+| 2026-12-05 00:52:30 | [backbone-testing](https://crates.io/crates/backbone-testing) | 3.20.0 | 0 | Test harness for Backbone modules: an isolated Postgres database per test, clon… |
+| 2026-12-05 00:55:06 | [capsid-error](https://crates.io/crates/capsid-error) | 0.1.0-alpha.1 | 0 | The error type of the Capsid host crates, whose category sets the HTTP status o… |
+| 2026-12-05 00:57:47 | [dynamo-frontend-protocols](https://crates.io/crates/dynamo-frontend-protocols) | 0.0.0-prerelease.0 | 0 | Placeholder for soon-to-be-published crate |
+| 2026-12-05 00:58:50 | [livewire-rust-macros](https://crates.io/crates/livewire-rust-macros) | 0.1.0 | 0 | Derive macros for livewire-rust: component state and action dispatch. |
+| 2026-12-05 00:59:38 | [livewire-rust](https://crates.io/crates/livewire-rust) | 0.1.4 | 0 | Livewire for Rust: server-rendered reactive components for Laravel for Rust. |
+| 2026-12-05 01:00:00 | [bald-script-clause-policy](https://crates.io/crates/bald-script-clause-policy) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 01:00:03 | [fabric_vp9](https://crates.io/crates/fabric_vp9) | 0.1.0 | 0 | Fabric Media's VP9 decoder, ported to safe Rust: profiles 0 to 3 to YUV picture… |
+| 2026-12-05 01:00:10 | [mobilityhub-ocpp-types](https://crates.io/crates/mobilityhub-ocpp-types) | 1.0.1 | 0 | Core types and data structures for OCPP protocol implementation |
+| 2026-12-05 01:00:13 | [mobilityhub-ocpp-messages](https://crates.io/crates/mobilityhub-ocpp-messages) | 1.0.1 | 0 | OCPP message definitions and serialization for all protocol versions |
+| 2026-12-05 01:00:17 | [mobilityhub-ocpp-transport](https://crates.io/crates/mobilityhub-ocpp-transport) | 1.0.1 | 0 | Transport layer implementation for OCPP protocol over WebSocket |
+| 2026-12-05 01:00:20 | [mobilityhub-ocpp-cp](https://crates.io/crates/mobilityhub-ocpp-cp) | 1.0.1 | 0 | OCPP Charge Point simulator speaking OCPP 1.6J and 2.0.1 over WebSocket |
+| 2026-12-05 01:03:27 | [pqr](https://crates.io/crates/pqr) | 0.1.0 | 0 | Post-quantum resistant encryption, decryption, and key generation from the comm… |
+| 2026-12-05 01:05:10 | [capsid-attempt](https://crates.io/crates/capsid-attempt) | 0.1.0-alpha.1 | 0 | The records of one Capsid instance attempt that the worker and the VM superviso… |
+| 2026-12-05 01:10:00 | [bald-script-name](https://crates.io/crates/bald-script-name) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 01:15:00 | [capsid-bundle](https://crates.io/crates/capsid-bundle) | 0.1.0-alpha.1 | 0 | Content-addressed code bundles that Capsid stages into guests before launch. |
+| 2026-12-05 01:19:59 | [bald-script-name-lex](https://crates.io/crates/bald-script-name-lex) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-05 01:20:00 | [laravel-cte-rs](https://crates.io/crates/laravel-cte-rs) | 0.1.0 | 0 | Common table expressions (WITH, WITH RECURSIVE) for laravel-rust queries, porte… |
+| 2026-12-05 01:20:17 | [laravel-rust-ogm](https://crates.io/crates/laravel-rust-ogm) | 0.1.0 | 0 | Rust port of ruudvdd/ogm: generate and validate Belgian structured payment refe… |
 
 ## Data source
 

@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T00:19:53.488727Z,spotquote,0.0.0,0,0,,"Serve spot prices for GPUs from AWS, GCP, Azure, and Nebius, with an emphasis on freshness and performance."
+2026-12-05T00:19:59.854278Z,bald-riscv-isa-implications,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T00:20:03.193844Z,fabric_mp3,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's MP3 decoder: MPEG-1, 2 and 2.5 audio, Layers I, II and III, ported from minimp3 to safe Rust."
+2026-12-05T00:20:20.870149Z,mepr-fluid,0.1.0,0,0,https://github.com/ml-rust/mepr,"Pressurized pipe network Global Gradient Algorithm (Todini-Pilati / EPANET 2.2 parity with Hazen-Williams and Darcy-Weisbach friction) on numr, plus equal-friction and static-regain HVAC duct sizing"
+2026-12-05T00:23:11.40443Z,wcalicon,0.1.0,0,0,https://github.com/roblillack/wcalicon,"Date and time widget for Wayland, shown as a minimized window's icon and title (port of xcalicon)"
+2026-12-05T00:25:35.427131Z,capsid-image-catalog,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The catalog of a Capsid host's prepared images, with journals of registry pulls and cache prunes."
+2026-12-05T00:28:59.434379Z,symphonia-sori-mp3,0.1.0,0,0,https://github.com/p14jeffwest/sori-mp3,"MP3 decoder for Symphonia backed by sori-mp3-dec: ISO/IEC 11172-4 full-accuracy output, bit-reproducible, no unsafe. Register it and Symphonia decodes MP3 with it."
+2026-12-05T00:29:01.632881Z,fenwick-mmd,0.3.0,0,0,https://github.com/ARelaxedScholar/fenwick-mmd,"Formally verified, sub-quadratic minimax-optimal kernel two-sample testing (MMD) via compressed multidimensional Fenwick trees and orthantwise separable kernels"
+2026-12-05T00:29:10.848341Z,sori-mp3,0.1.0,0,0,https://github.com/p14jeffwest/sori-mp3,"Pure-Rust MP3 decoder and encoder. The decoder (default) passes ISO/IEC 11172-4 at full accuracy; the encoder is an optional feature. no_std, no dependencies outside the sori-mp3 crates, no unsafe."
+2026-12-05T00:29:21.20588Z,globalid-laravel-macros,0.1.0,0,0,https://github.com/tonysm/globalid-laravel-rust,"The procedural macros of `globalid-laravel`, re-exported by it"
+2026-12-05T00:29:59.082512Z,bald-running-build-id,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T00:30:03.503934Z,fabric_mp4,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's MP4 and QuickTime (MOV) reader: tracks, their codecs, and each sample's place and time."
+2026-12-05T00:33:11.739031Z,mepr-fire,0.1.0,0,0,https://github.com/ml-rust/mepr,"NFPA 13, EN 12845, and MS 1910 remote-area fire sprinkler loop and tree hydraulic solver with K-factor nozzle discharge, Hazen-Williams pipe friction, and pump duty-point verification"
+2026-12-05T00:33:19.361532Z,globalid-laravel,0.1.0,0,0,https://github.com/tonysm/globalid-laravel-rust,"GlobalID for Laravel Rust: app-wide URIs that identify a model, plain or signed"
+2026-12-05T00:34:23.92889Z,wcpuload,0.1.0,0,0,https://github.com/roblillack/wcpuload,"CPU usage monitor for Wayland, shown as a minimized window's icon and title (port of WMCPULoad)"
+2026-12-05T00:35:22.941382Z,capsid-placement,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Chooses the worker for a Capsid instance from node capacity, reservations, and labels."
+2026-12-05T00:38:05.660087Z,wnet,0.1.0,0,0,https://github.com/roblillack/wnet,"Network traffic monitor for Wayland, shown as a minimized window's icon and title (port of wmnet)"
+2026-12-05T00:39:59.1921Z,bald-rustc-unit-name,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T00:40:03.701895Z,fabric_matroska,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's Matroska and WebM reader: tracks, their codecs, and their frames in order."
+2026-12-05T00:42:02.942204Z,inlean-runtime,0.1.0,0,0,https://github.com/shergin/inlean,Runtime support for Rust code generated from Lean by inlean
+2026-12-05T00:42:04.863503Z,inlean-codegen,0.1.0,0,0,https://github.com/shergin/inlean,Runs Lean on a snippet and translates its compiler IR to Rust; the engine behind inlean's macros
+2026-12-05T00:42:06.629081Z,inlean-macros,0.1.0,0,0,https://github.com/shergin/inlean,Procedural macros of inlean
+2026-12-05T00:42:07.19707Z,mepr,0.1.0,0,0,https://github.com/ml-rust/mepr,"Pure-Rust MEP engineering library: ASHRAE psychrometrics and thermal loads, pipe and duct network hydraulics on numr, and fire sprinkler sizing"
+2026-12-05T00:42:09.163595Z,inlean,0.1.0,0,0,https://github.com/shergin/inlean,"Inline Lean 4 in Rust, checked by Lean and compiled to Rust"
+2026-12-05T00:42:15.741976Z,jobe-common,0.1.0,0,0,https://github.com/residualdelta/jobe,Shared eBPF/userspace event types for the jobe workload enforcer
+2026-12-05T00:42:32.944293Z,jobe,0.1.0,0,0,https://github.com/residualdelta/jobe,Fail-closed eBPF workload enforcement with a verifiable receipt chain
+2026-12-05T00:45:14.498588Z,capsid-runtime,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Runs Capsid instances as Firecracker microVMs, or as Docker containers under runc or gVisor."
+2026-12-05T00:48:16.758291Z,opac,0.0.1,0,0,,opac
+2026-12-05T00:49:25.155257Z,agentscope-extensions-script,0.3.0,0,0,https://github.com/Endlessworld/agentscope-rust,AgentScope Rust - embedded JavaScript (rquickjs) script engine exposing Toolkit tools
+2026-12-05T00:49:59.173172Z,bald-script-bytes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T00:50:04.112477Z,fabric_vp8,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's VP8 decoder (RFC 6386), ported to safe Rust: key and inter frames to YUV 4:2:0 pictures."
+2026-12-05T00:52:30.726395Z,backbone-testing,3.20.0,0,0,https://github.com/faridlab/backbone-framework,"Test harness for Backbone modules: an isolated Postgres database per test, cloned from a template built once from the module's migrations."
+2026-12-05T00:55:06.047415Z,capsid-error,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The error type of the Capsid host crates, whose category sets the HTTP status of a reply."
+2026-12-05T00:57:47.436229Z,dynamo-frontend-protocols,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T00:58:50.962686Z,livewire-rust-macros,0.1.0,0,0,https://github.com/sdbruder/livewire-rust,Derive macros for livewire-rust: component state and action dispatch.
+2026-12-05T00:59:38.743529Z,livewire-rust,0.1.4,0,0,https://github.com/sdbruder/livewire-rust,Livewire for Rust: server-rendered reactive components for Laravel for Rust.
+2026-12-05T01:00:00.501811Z,bald-script-clause-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T01:00:03.743772Z,fabric_vp9,0.1.0,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's VP9 decoder, ported to safe Rust: profiles 0 to 3 to YUV pictures."
+2026-12-05T01:00:10.160353Z,mobilityhub-ocpp-types,1.0.1,0,0,https://github.com/mobilityhub-vn/ocpp-rs,Core types and data structures for OCPP protocol implementation
+2026-12-05T01:00:13.744856Z,mobilityhub-ocpp-messages,1.0.1,0,0,https://github.com/mobilityhub-vn/ocpp-rs,OCPP message definitions and serialization for all protocol versions
+2026-12-05T01:00:17.03807Z,mobilityhub-ocpp-transport,1.0.1,0,0,https://github.com/mobilityhub-vn/ocpp-rs,Transport layer implementation for OCPP protocol over WebSocket
+2026-12-05T01:00:20.12955Z,mobilityhub-ocpp-cp,1.0.1,0,0,https://github.com/mobilityhub-vn/ocpp-rs,OCPP Charge Point simulator speaking OCPP 1.6J and 2.0.1 over WebSocket
+2026-12-05T01:03:27.070244Z,pqr,0.1.0,0,0,https://github.com/prith-pal/pqr,"Post-quantum resistant encryption, decryption, and key generation from the command line. Easy to use, with sane defaults."
+2026-12-05T01:05:10.226081Z,capsid-attempt,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,The records of one Capsid instance attempt that the worker and the VM supervisor share.
+2026-12-05T01:10:00.14982Z,bald-script-name,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T01:15:00.032509Z,capsid-bundle,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,Content-addressed code bundles that Capsid stages into guests before launch.
+2026-12-05T01:19:59.055404Z,bald-script-name-lex,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T01:20:00.15966Z,laravel-cte-rs,0.1.0,0,0,https://github.com/jfatr/laravel-cte-rs,"Common table expressions (WITH, WITH RECURSIVE) for laravel-rust queries, ported from staudenmeir/laravel-cte"
+2026-12-05T01:20:17.34033Z,laravel-rust-ogm,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ogm,"Rust port of ruudvdd/ogm: generate and validate Belgian structured payment references (OGM/VCS) for Laravel for Rust. Community package, not affiliated with Laravel."
