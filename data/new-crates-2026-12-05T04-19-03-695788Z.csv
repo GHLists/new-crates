@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T03:20:23.805564Z,rupirate-cashier,0.2.0,0,0,https://github.com/SaadMajeed565/rupirate,"Subscriptions and billing for Laravel Rust: a fluent wrapper over the Stripe HTTP API (customers, subscriptions, checkout, billing portal, invoices) plus verified Stripe webhooks that dispatch framew…"
+2026-12-05T03:24:26.710692Z,aluxcat-incremental,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T03:25:00.038689Z,capsid-cluster-registry,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"The Capsid controller's records of cluster members: enrollment tokens, certificates, sessions, and relays."
+2026-12-05T03:26:48.689073Z,ai_image_editor,0.1.0,0,0,,"Prompt toolkit and website helper for AI Image Editor, a free prompt-driven photo editor (https://aggiii.com/ai-image-editor)"
+2026-12-05T03:26:49.848363Z,waterui-markdown,0.0.0,0,0,https://github.com/water-rs/waterui,Markdown and streaming rich-text rendering components for WaterUI
+2026-12-05T03:27:15.238712Z,dynamo-global-discovery-service,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T03:29:59.62433Z,bald-alloc-pages,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T03:31:20.880236Z,lumen-dioxus,0.0.0,0,0,https://github.com/santi020k/lumen,Name placeholder for the Lumen UI crate. Depend on lumen-dioxus 6.0 or later.
+2026-12-05T03:34:40.598914Z,aluxcat-interval,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T03:35:18.732955Z,capsid-attachment,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Connects Capsid clients to a process, port, or workspace on any worker, through brokered tickets or direct grants."
+2026-12-05T03:36:01.024375Z,dcc-buddy-protocol,0.2.2,0,0,https://github.com/dcc-mcp/dcc-buddy,Wire protocol types and IPC endpoint constants for dcc-buddy
+2026-12-05T03:36:11.674144Z,dcc-buddy-client,0.2.2,0,0,https://github.com/dcc-mcp/dcc-buddy,Thin non-blocking IPC client SDK for dcc-buddy backed by ipckit with automatic headless no-op
+2026-12-05T03:36:35.095243Z,dcc-buddy-daemon,0.2.2,0,0,https://github.com/dcc-mcp/dcc-buddy,Standalone cross-platform visual AI companion daemon for DCC-MCP and DCC-CUA
+2026-12-05T03:36:49.620347Z,waterui-widgets,0.0.0,0,0,https://github.com/water-rs/waterui,"The type-restricted authoring surface, shared state store, and timeline reload bridge for home-screen widgets on Apple WidgetKit and Android"
+2026-12-05T03:37:15.414597Z,dynamo-global-frontend,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T03:39:58.904429Z,bald-ar,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T03:42:16.166462Z,redblue,0.2.0,0,0,https://github.com/lambdanature/redblue,Seal files with an embedded BLAKE3 trailer and verify them later
+2026-12-05T03:42:18.801236Z,redblue-cli,0.1.0,0,0,https://github.com/lambdanature/redblue,"The redblue command: seal, verify and unseal files"
+2026-12-05T03:42:19.388949Z,redblue-redb,0.1.0,0,0,https://github.com/lambdanature/redblue,A redb storage backend that keeps redb files sealed with a redblue trailer
+2026-12-05T03:44:54.163542Z,aluxcat-iso,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T03:45:13.490597Z,capsid-preparation,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Turns OCI images into bootable Capsid disks: registry pulls, the builder VM, and cache pruning."
+2026-12-05T03:46:21.438859Z,tsnode,0.1.0,0,0,https://github.com/signal-slot/tailnet-rs,"Minimal userspace Tailscale node: ts2021 control client, WireGuard, DERP, disco and a smoltcp netstack, as state machines without I/O (alloc only) and drivers for std targets including ESP-IDF"
+2026-12-05T03:46:24.902731Z,tailnet-shell,0.1.0,0,0,https://github.com/signal-slot/tailnet-rs,"The setup shell of a device that joins a tailnet by itself: Wi-Fi, hostname, Tailscale login and status on a serial console, with room for the device's own commands"
+2026-12-05T03:46:49.524822Z,waterui-inspector-runtime,0.0.0,0,0,https://github.com/water-rs/waterui,Runtime Inspector server and telemetry bridge for WaterUI
+2026-12-05T03:47:15.32353Z,dynamo-global-router,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T03:49:33.983649Z,tailnet-esp,0.1.0,0,0,https://github.com/signal-slot/tailnet-rs,"An ESP32 (ESP-IDF) that joins a tailnet by itself: Wi-Fi, NVS, TLS, the setup shell's platform and the boot flow around tsnode"
+2026-12-05T03:54:38.137739Z,lumen-gpui-theme,0.0.0,0,0,https://github.com/santi020k/lumen,Name placeholder for the Lumen UI crate. Depend on lumen-gpui-theme 6.0 or later.
+2026-12-05T03:54:41.322224Z,lumen-gpui,0.0.0,0,0,https://github.com/santi020k/lumen,Name placeholder for the Lumen UI crate. Depend on lumen-gpui 6.0 or later.
+2026-12-05T03:54:47.748581Z,lumen-gpui-ce,0.0.0,0,0,https://github.com/santi020k/lumen,Name placeholder for the Lumen UI crate. Depend on lumen-gpui-ce 6.0 or later.
+2026-12-05T03:55:06.83609Z,capsid-publication,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Publishes Capsid guest ports on the host, with HTTP and TCP forwarders into the guest."
+2026-12-05T03:55:07.557115Z,aluxcat-linear,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T03:56:49.44746Z,hydrolysis-style,0.0.0,0,0,https://github.com/water-rs/waterui,Renderer-independent style and widget-theme contract for Hydrolysis
+2026-12-05T03:57:15.542889Z,dynamo-global-router-store-dynamodb,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T04:04:44.480675Z,capsid-proxy,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Capsid service proxies, which carry connections to guest ports on workers along routes a controller assigns."
+2026-12-05T04:05:20.740928Z,aluxcat-local,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T04:06:49.60374Z,waterui-apple-menu,0.0.0,0,0,https://github.com/water-rs/waterui,"Projects WaterUI menus onto the native menu tree of cocoa-ui, for the Apple and Hydrolysis hosts"
+2026-12-05T04:07:15.933557Z,dynamo-global-view-broadcaster,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
+2026-12-05T04:15:12.44865Z,capsid-template,0.1.0-alpha.1,0,0,https://github.com/tinrab/capsid,"Capsid templates, instance disks that new instances start from, and their copies and moves between hosts."
+2026-12-05T04:15:33.391636Z,aluxcat-macros,0.0.0,0,0,https://github.com/alux-network/aluxcat,Reserved for AluxCat.
+2026-12-05T04:16:49.530632Z,cherenkov-record,0.0.0,0,0,https://github.com/water-rs/waterui,Render-target-neutral recording layer of the Cherenkov 2D engine
+2026-12-05T04:17:15.708691Z,dynamo-global-view-receiver,0.0.0-prerelease.0,0,0,https://github.com/ai-dynamo/dynamo,Placeholder for soon-to-be-published crate
