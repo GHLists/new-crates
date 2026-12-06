@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T05:29:50.742489Z,mf-tui,0.1.0,0,0,https://github.com/linw1995/miniflow,Terminal observation of locally launched miniflow workflows
+2026-12-06T05:30:00.910438Z,bald-llvm-irsymtab,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T05:37:52.923677Z,http-local,0.2.0,0,0,https://github.com/youyuanwu/rust-dpdk-net,"HTTP clients and servers for !Send transports, powered by Tokio local tasks"
+2026-12-06T05:39:48.546759Z,mf-web-protocol,0.1.0,0,0,https://github.com/linw1995/miniflow,Display-only contract between a miniflow chat owner and its browser window
+2026-12-06T05:39:58.851312Z,bald-lto-assembly,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T05:40:36.749743Z,hdf5-rt-types,0.1.0,0,0,https://github.com/tensor4all/hdf5-rt,Native Rust equivalents of HDF5 types for hdf5-rt
+2026-12-06T05:40:47.514349Z,hdf5-rt,0.1.0,0,0,https://github.com/tensor4all/hdf5-rt,Thread-safe Rust bindings for the HDF5 library with runtime loading
+2026-12-06T05:42:50.250041Z,acp-adapter,0.0.0,0,0,https://github.com/adroit-app/acp-adapter,Serves coding agents such as Claude Code and Codex over the Agent Client Protocol. Placeholder: the first release is in preparation.
+2026-12-06T05:42:52.935954Z,adroit-link,0.0.0,0,0,https://github.com/adroit-app/next-Adroit,"Adroit Link: keys, the Noise handshake, multiplexed streams and pairing between Adroit servers and clients (name reserved; not yet released)"
+2026-12-06T05:42:53.556228Z,adroit-chat,0.0.0,0,0,https://github.com/adroit-app/adroit-chat,"A chat window for any coding agent that speaks the Agent Client Protocol, as a Tauri plugin. Placeholder: the first release is in preparation."
+2026-12-06T05:43:25.866454Z,meat-proxy,0.0.1,0,0,,A harness for agents of flesh
+2026-12-06T05:46:50.845634Z,dpdk-net-util,0.2.0,0,0,https://github.com/youyuanwu/rust-dpdk-net,"Application utilities, HTTP clients, and TCP/UDP thread bridges for DPDK networking"
+2026-12-06T05:46:52.555729Z,dpdk-net-tonic,0.2.0,0,0,https://github.com/youyuanwu/rust-dpdk-net,Axum and tonic gRPC adapters for DPDK TCP sockets
+2026-12-06T05:49:50.017789Z,mfn-coding,0.1.0,0,0,https://github.com/linw1995/miniflow,Workspace file and shell tools for miniflow
+2026-12-06T05:49:58.85875Z,bald-lto-profile,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T05:52:40.048105Z,dynamic_module,0.1.0,0,0,https://github.com/sunyuze21/dynaminc_moudle,运行时加载动态库插件、校验 hook、管理模块元数据与许可证策略的 Rust 框架
+2026-12-06T05:55:23.965727Z,lapk-core,0.1.0,0,0,https://github.com/Lyco-team/lilyco-apk,no_std + alloc domain & config core for lilyco-apk
+2026-12-06T05:56:52.084527Z,lapk-packer,0.1.0,0,0,https://github.com/Lyco-team/lilyco-apk,"Pure-Rust Android APK packager, AXML compiler & v2/v3 signer (zero JDK/Gradle)"
+2026-12-06T05:56:53.92507Z,mesher-hook-sdk,0.1.0,0,0,https://github.com/agentrq/mesher-sdks,Write webhook hooks in Rust: WASI preview1 commands that run on mesher.sh and AgentRQ alike.
+2026-12-06T05:56:54.169621Z,mesher-manifest,0.1.0,0,0,https://github.com/agentrq/mesher-sdks,"The rules of a mesher connector manifest, shared by the host and the SDK's build-time checks."
+2026-12-06T05:56:55.154487Z,mesher-sdk-macros,0.1.0,0,0,https://github.com/agentrq/mesher-sdks,Build-time macros for mesher-sdk: manifest and skills validation and embedding.
+2026-12-06T05:56:56.652879Z,mesher-sdk,0.1.0,0,0,https://github.com/agentrq/mesher-sdks,Guest-side SDK for writing connectors as wasm32-wasip2 components.
+2026-12-06T05:57:04.787908Z,web-dl,0.1.0,0,0,https://github.com/web-dl-net,"web-dl: download anything from a URL, using yt-dlp for media sites and curl for files"
+2026-12-06T05:57:05.879469Z,lapk-runtime,0.1.1,0,0,https://github.com/Lyco-team/lilyco-apk,Lightweight loopback OpenAPI/REST + Android cdylib JNI runtime for lilyco-apk
+2026-12-06T05:57:17.251109Z,lapk-cli,0.1.0,0,0,https://github.com/Lyco-team/lilyco-apk,Zero-JDK/Gradle pure-Rust Android APK scaffold & builder CLI (lapk)
+2026-12-06T05:59:50.524825Z,mf-web,0.1.0,0,0,https://github.com/linw1995/miniflow,Local browser presentation for a CLI-owned chat host
+2026-12-06T06:00:04.293664Z,bald-lto-request,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T06:03:56.519937Z,no-mistakes-rules-queues,0.109.131,0,0,https://github.com/jongleberry/no-mistakes,"Queue analysis, extraction, resolution, and checking for no-mistakes"
+2026-12-06T06:06:10.764616Z,lichtung-plot-cli,0.3.0,0,0,https://github.com/PythiaLaurus/lichtung-plot,Command-line tools for Lichtung Plot's native scientific renderer
+2026-12-06T06:07:26.291418Z,audiovek,0.11.0,0,0,https://github.com/airvzxf/audiovek,Rust library for Bose Bluetooth headphones and speakers over RFCOMM. Not affiliated with or endorsed by Bose.
+2026-12-06T06:08:46.604457Z,iris-shared-httputil,0.1.0,0,0,https://github.com/park285/shared-rs,"Bounded HTTP body, header, and digest helpers for iris-stack"
+2026-12-06T06:08:50.287367Z,iris-shared-h3,0.1.0,0,0,https://github.com/park285/shared-rs,HTTP/3 over QUIC transport helpers for iris-stack
+2026-12-06T06:08:54.110358Z,iris-shared-jsonv,0.1.0,0,0,https://github.com/park285/shared-rs,Canonical JSON validation and strict key-order utilities for iris-stack
+2026-12-06T06:09:49.963536Z,mf-cli,0.1.0,0,0,https://github.com/linw1995/miniflow,Compile declarative workflows into native executables
+2026-12-06T06:10:01.827058Z,bald-macho-chain-encoding,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T06:10:30.677397Z,iris-client-rs,0.1.0,0,0,https://github.com/park285/iris-client-rs,Rust HTTP/3 and HTTP/1.1 client and webhook SDK for Iris
+2026-12-06T06:10:56.349103Z,iris-shared-envutil,0.1.0,0,0,https://github.com/park285/shared-rs,"Environment variable parsing, redaction, and secret-file helpers for iris-stack"

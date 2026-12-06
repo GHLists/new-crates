@@ -8,48 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 05:22 UTC
+## Latest list — 2026-12-06 06:19 UTC
 
-New crates published between 2026-12-06 04:18 UTC and 2026-12-06 05:22 UTC.
+New crates published between 2026-12-06 05:22 UTC and 2026-12-06 06:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T05-22-14-30698Z.csv)
+[Full CSV](data/new-crates-2026-12-06T06-19-01-086882Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 04:20:00 | [bald-elf-estimate](https://crates.io/crates/bald-elf-estimate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 04:20:14 | [service-engine](https://crates.io/crates/service-engine) | 2.0.0 | 0 | Auto-provisioned REST, GraphQL & gRPC CRUD services for database tables, views… |
-| 2026-12-06 04:21:54 | [weft-model](https://crates.io/crates/weft-model) | 0.4.58 | 0 | UMF model loading, identity resolution, logical typing and exact values shared… |
-| 2026-12-06 04:21:56 | [weft-backend](https://crates.io/crates/weft-backend) | 0.4.58 | 0 | Backend manifests, the assess/lower/emit boundary, registry and SQL emission ca… |
-| 2026-12-06 04:21:56 | [weft-expr](https://crates.io/crates/weft-expr) | 0.4.58 | 0 | Typed field, literal, comparison and exact-arithmetic expressions and the weft.… |
-| 2026-12-06 04:21:57 | [weft-postgresql-emit](https://crates.io/crates/weft-postgresql-emit) | 0.4.58 | 0 | PostgreSQL emission primitives: identifier quoting, parameter slots, string lit… |
-| 2026-12-06 04:27:01 | [laravel-bugsnag](https://crates.io/crates/laravel-bugsnag) | 0.1.1 | 0 | Bugsnag error reporting for Laravel Rust: unhandled errors, panics and failed j… |
-| 2026-12-06 04:29:58 | [bald-elf-replace-reloc](https://crates.io/crates/bald-elf-replace-reloc) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 04:39:58 | [bald-elf-section-table](https://crates.io/crates/bald-elf-section-table) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 04:44:45 | [mf-runtime-derive](https://crates.io/crates/mf-runtime-derive) | 0.1.0 | 0 | Input and output definition derives for the miniflow runtime |
-| 2026-12-06 04:44:48 | [mf-telemetry](https://crates.io/crates/mf-telemetry) | 0.1.0 | 0 | Versioned workflow observation contracts for miniflow |
-| 2026-12-06 04:44:50 | [mf-runtime](https://crates.io/crates/mf-runtime) | 0.1.0 | 0 | Runtime contracts and execution support for miniflow |
-| 2026-12-06 04:44:53 | [mfn-code](https://crates.io/crates/mfn-code) | 0.1.0 | 0 | Typed expression nodes for miniflow |
-| 2026-12-06 04:44:55 | [mfn-core](https://crates.io/crates/mfn-core) | 0.1.0 | 0 | Core data and control nodes for miniflow |
-| 2026-12-06 04:49:48 | [fumint](https://crates.io/crates/fumint) | 0.1.0 | 0 | Fumint: grammar checker for Vietnamese, Japanese and English |
-| 2026-12-06 04:49:59 | [bald-input-shared-digests](https://crates.io/crates/bald-input-shared-digests) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 04:50:48 | [flow-jsonrpc](https://crates.io/crates/flow-jsonrpc) | 0.1.0-rc.5 | 0 | JSON-RPC 2.0 messages and their two framings, as Flow's language server, MCP se… |
-| 2026-12-06 04:50:50 | [flow-span](https://crates.io/crates/flow-span) | 0.1.0-rc.5 | 0 | Source positions, source files, the identifier interner, and the places in a ru… |
-| 2026-12-06 04:50:51 | [flow-start](https://crates.io/crates/flow-start) | 0.1.0-rc.5 | 0 | Process and thread start, and the descriptors a started process may inherit. |
-| 2026-12-06 04:50:54 | [flow-types](https://crates.io/crates/flow-types) | 0.1.0-rc.5 | 0 | The Flow declaration model with no values: types, declarations and their identi… |
-| 2026-12-06 04:51:04 | [flow-tool-protocol](https://crates.io/crates/flow-tool-protocol) | 0.1.0-rc.5 | 0 | The Tool process protocol's frames, which a Flow host and a Tool implementation… |
-| 2026-12-06 04:54:39 | [a2a-gateway](https://crates.io/crates/a2a-gateway) | 0.2.0 | 0 | Lean, production-grade Rust A2A Edge Gateway with strict media-type/CSRF defens… |
-| 2026-12-06 04:59:40 | [laravel-charts](https://crates.io/crates/laravel-charts) | 0.1.0 | 0 | Charts for Laravel Rust: build a chart in Rust and render it with Chart.js, ECh… |
-| 2026-12-06 05:00:03 | [bald-input-storage](https://crates.io/crates/bald-input-storage) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 05:00:05 | [mfn-deepseek](https://crates.io/crates/mfn-deepseek) | 0.1.0 | 0 | DeepSeek web search and fetch nodes for miniflow |
-| 2026-12-06 05:00:09 | [mfn-llm](https://crates.io/crates/mfn-llm) | 0.1.0 | 0 | Terminal text conversations for miniflow |
-| 2026-12-06 05:02:22 | [flow-toolkit-rust](https://crates.io/crates/flow-toolkit-rust) | 0.1.0-rc.5 | 0 | The Rust toolkit's command: builds a Rust Tool library's launcher, extracts its… |
-| 2026-12-06 05:08:07 | [githarbor](https://crates.io/crates/githarbor) | 0.1.0 | 0 | Unified async client for GitHub, GitLab, and Gitea/Forgejo repositories |
-| 2026-12-06 05:08:42 | [githarbor-cli](https://crates.io/crates/githarbor-cli) | 0.1.0 | 0 | CLI and MCP server for githarbor (GitHub, GitLab, Gitea/Forgejo) |
-| 2026-12-06 05:09:49 | [mf-compiler](https://crates.io/crates/mf-compiler) | 0.1.0 | 0 | Workflow validation and native code generation for miniflow |
-| 2026-12-06 05:09:58 | [bald-itanium-demangle-parse](https://crates.io/crates/bald-itanium-demangle-parse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 05:17:10 | [bech32ct](https://crates.io/crates/bech32ct) | 0.1.0 | 0 | Constant-time implementation of Bech32/Bech32m encoding |
-| 2026-12-06 05:19:50 | [mf-chat](https://crates.io/crates/mf-chat) | 0.1.0 | 0 | Persistent multi-session chat through embedded miniflow workflows |
-| 2026-12-06 05:19:58 | [bald-link-isolate](https://crates.io/crates/bald-link-isolate) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 05:29:50 | [mf-tui](https://crates.io/crates/mf-tui) | 0.1.0 | 0 | Terminal observation of locally launched miniflow workflows |
+| 2026-12-06 05:30:00 | [bald-llvm-irsymtab](https://crates.io/crates/bald-llvm-irsymtab) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 05:37:52 | [http-local](https://crates.io/crates/http-local) | 0.2.0 | 0 | HTTP clients and servers for !Send transports, powered by Tokio local tasks |
+| 2026-12-06 05:39:48 | [mf-web-protocol](https://crates.io/crates/mf-web-protocol) | 0.1.0 | 0 | Display-only contract between a miniflow chat owner and its browser window |
+| 2026-12-06 05:39:58 | [bald-lto-assembly](https://crates.io/crates/bald-lto-assembly) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 05:40:36 | [hdf5-rt-types](https://crates.io/crates/hdf5-rt-types) | 0.1.0 | 0 | Native Rust equivalents of HDF5 types for hdf5-rt |
+| 2026-12-06 05:40:47 | [hdf5-rt](https://crates.io/crates/hdf5-rt) | 0.1.0 | 0 | Thread-safe Rust bindings for the HDF5 library with runtime loading |
+| 2026-12-06 05:42:50 | [acp-adapter](https://crates.io/crates/acp-adapter) | 0.0.0 | 0 | Serves coding agents such as Claude Code and Codex over the Agent Client Protoc… |
+| 2026-12-06 05:42:52 | [adroit-link](https://crates.io/crates/adroit-link) | 0.0.0 | 0 | Adroit Link: keys, the Noise handshake, multiplexed streams and pairing between… |
+| 2026-12-06 05:42:53 | [adroit-chat](https://crates.io/crates/adroit-chat) | 0.0.0 | 0 | A chat window for any coding agent that speaks the Agent Client Protocol, as a… |
+| 2026-12-06 05:43:25 | [meat-proxy](https://crates.io/crates/meat-proxy) | 0.0.1 | 0 | A harness for agents of flesh |
+| 2026-12-06 05:46:50 | [dpdk-net-util](https://crates.io/crates/dpdk-net-util) | 0.2.0 | 0 | Application utilities, HTTP clients, and TCP/UDP thread bridges for DPDK networ… |
+| 2026-12-06 05:46:52 | [dpdk-net-tonic](https://crates.io/crates/dpdk-net-tonic) | 0.2.0 | 0 | Axum and tonic gRPC adapters for DPDK TCP sockets |
+| 2026-12-06 05:49:50 | [mfn-coding](https://crates.io/crates/mfn-coding) | 0.1.0 | 0 | Workspace file and shell tools for miniflow |
+| 2026-12-06 05:49:58 | [bald-lto-profile](https://crates.io/crates/bald-lto-profile) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 05:52:40 | [dynamic_module](https://crates.io/crates/dynamic_module) | 0.1.0 | 0 | 运行时加载动态库插件、校验 hook、管理模块元数据与许可证策略的 Rust 框架 |
+| 2026-12-06 05:55:23 | [lapk-core](https://crates.io/crates/lapk-core) | 0.1.0 | 0 | no_std + alloc domain & config core for lilyco-apk |
+| 2026-12-06 05:56:52 | [lapk-packer](https://crates.io/crates/lapk-packer) | 0.1.0 | 0 | Pure-Rust Android APK packager, AXML compiler & v2/v3 signer (zero JDK/Gradle) |
+| 2026-12-06 05:56:53 | [mesher-hook-sdk](https://crates.io/crates/mesher-hook-sdk) | 0.1.0 | 0 | Write webhook hooks in Rust: WASI preview1 commands that run on mesher.sh and A… |
+| 2026-12-06 05:56:54 | [mesher-manifest](https://crates.io/crates/mesher-manifest) | 0.1.0 | 0 | The rules of a mesher connector manifest, shared by the host and the SDK's buil… |
+| 2026-12-06 05:56:55 | [mesher-sdk-macros](https://crates.io/crates/mesher-sdk-macros) | 0.1.0 | 0 | Build-time macros for mesher-sdk: manifest and skills validation and embedding. |
+| 2026-12-06 05:56:56 | [mesher-sdk](https://crates.io/crates/mesher-sdk) | 0.1.0 | 0 | Guest-side SDK for writing connectors as wasm32-wasip2 components. |
+| 2026-12-06 05:57:04 | [web-dl](https://crates.io/crates/web-dl) | 0.1.0 | 0 | web-dl: download anything from a URL, using yt-dlp for media sites and curl for… |
+| 2026-12-06 05:57:05 | [lapk-runtime](https://crates.io/crates/lapk-runtime) | 0.1.1 | 0 | Lightweight loopback OpenAPI/REST + Android cdylib JNI runtime for lilyco-apk |
+| 2026-12-06 05:57:17 | [lapk-cli](https://crates.io/crates/lapk-cli) | 0.1.0 | 0 | Zero-JDK/Gradle pure-Rust Android APK scaffold & builder CLI (lapk) |
+| 2026-12-06 05:59:50 | [mf-web](https://crates.io/crates/mf-web) | 0.1.0 | 0 | Local browser presentation for a CLI-owned chat host |
+| 2026-12-06 06:00:04 | [bald-lto-request](https://crates.io/crates/bald-lto-request) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 06:03:56 | [no-mistakes-rules-queues](https://crates.io/crates/no-mistakes-rules-queues) | 0.109.131 | 0 | Queue analysis, extraction, resolution, and checking for no-mistakes |
+| 2026-12-06 06:06:10 | [lichtung-plot-cli](https://crates.io/crates/lichtung-plot-cli) | 0.3.0 | 0 | Command-line tools for Lichtung Plot's native scientific renderer |
+| 2026-12-06 06:07:26 | [audiovek](https://crates.io/crates/audiovek) | 0.11.0 | 0 | Rust library for Bose Bluetooth headphones and speakers over RFCOMM. Not affili… |
+| 2026-12-06 06:08:46 | [iris-shared-httputil](https://crates.io/crates/iris-shared-httputil) | 0.1.0 | 0 | Bounded HTTP body, header, and digest helpers for iris-stack |
+| 2026-12-06 06:08:50 | [iris-shared-h3](https://crates.io/crates/iris-shared-h3) | 0.1.0 | 0 | HTTP/3 over QUIC transport helpers for iris-stack |
+| 2026-12-06 06:08:54 | [iris-shared-jsonv](https://crates.io/crates/iris-shared-jsonv) | 0.1.0 | 0 | Canonical JSON validation and strict key-order utilities for iris-stack |
+| 2026-12-06 06:09:49 | [mf-cli](https://crates.io/crates/mf-cli) | 0.1.0 | 0 | Compile declarative workflows into native executables |
+| 2026-12-06 06:10:01 | [bald-macho-chain-encoding](https://crates.io/crates/bald-macho-chain-encoding) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 06:10:30 | [iris-client-rs](https://crates.io/crates/iris-client-rs) | 0.1.0 | 0 | Rust HTTP/3 and HTTP/1.1 client and webhook SDK for Iris |
+| 2026-12-06 06:10:56 | [iris-shared-envutil](https://crates.io/crates/iris-shared-envutil) | 0.1.0 | 0 | Environment variable parsing, redaction, and secret-file helpers for iris-stack |
 
 ## Data source
 
