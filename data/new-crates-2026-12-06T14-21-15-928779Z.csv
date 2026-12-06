@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T13:20:50.757819Z,awanfs,0.1.0,0,0,https://github.com/iskandarnorazli/Awanfs,High-performance S3-compatible object storage server with columnar SoA metadata index and 4096B WORM needle volume
+2026-12-06T13:21:31.965465Z,sutegi-otel,0.17.0,0,0,https://github.com/enekos/sutegi,"OpenTelemetry tracing for Sutegi on std only: W3C trace context, sampling, and batched OTLP/HTTP JSON export."
+2026-12-06T13:24:48.188461Z,recite-godot,0.2.0,0,0,https://github.com/plethu/recite,Godot 4 GDExtension adapter for Recite dialogue runtime.
+2026-12-06T13:25:11.442233Z,nativeview-view-syntax,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Zero-bloat canonical view! syntax AST, parser, deterministic XXH64 AnchorKey hasher, Tier-1 allowlist, and string interpolation analyzer shared by view-macros and cli/view_diff."
+2026-12-06T13:25:57.182695Z,cortexa-aws-devops-guru,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DEVOPS-GURU service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:28:41.628667Z,laks-db,0.1.1,0,0,https://github.com/geyerandreas/laks,"We don't have a map, but we have momentum. Let's see where this road goes."
+2026-12-06T13:28:55.533648Z,laks,0.1.1,0,0,https://github.com/geyerandreas/laks,"We don't have a map, but we have momentum. Let's see where this road goes."
+2026-12-06T13:29:59.22443Z,bald-input-relocations,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T13:32:14.338599Z,hao-vm,0.0.1,0,0,https://github.com/pigeonhands/hao,"A sandboxed static .NET IL evaluator built on hao: abstract and bounded-concrete interpretation of method bodies, with no runtime"
+2026-12-06T13:32:20.872607Z,hao-obf,0.0.1,0,0,https://github.com/pigeonhands/hao,"Obfuscate .NET assemblies with hao (renaming, control-flow, string/constant encryption)"
+2026-12-06T13:32:26.648555Z,hao-deob,0.0.1,0,0,https://github.com/pigeonhands/hao,"A static .NET deobfuscator built on hao: reads a Module, applies deobfuscation, returns a cleaned Module"
+2026-12-06T13:32:31.405292Z,openjoc-hrtf-sadie-ii-d2-kemar,0.21.1,0,0,https://github.com/chyinan/OpenJOC,SADIE II D2/KEMAR built-in HRTF resource for OpenJOC
+2026-12-06T13:35:13.474312Z,nativeview-abi,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Single-source C ABI structs, constants, policies, and Direct-FFI contracts for Native View Engine."
+2026-12-06T13:36:31.938729Z,cortexa-aws-direct-connect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DIRECT-CONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:37:36.186967Z,openjoc-sofa,0.21.1,0,0,https://github.com/chyinan/OpenJOC,"Strict, read-only SimpleFreeFieldHRIR SOFA ingestion for OpenJOC"
+2026-12-06T13:37:47.630043Z,tachibana,1.0.1,0,0,https://github.com/ilyankin/tachibana,"Offline Japanese dictionary engine: Yomitan import, immutable SQLite installations, lookup at a tap"
+2026-12-06T13:39:15.988586Z,tron-abi,0.6.0,0,0,https://github.com/throgxyz/tron-core,TRON contract ABI metadata types and optional Alloy JSON ABI conversion.
+2026-12-06T13:39:25.429638Z,tron-sol-macro,0.6.0,0,0,https://github.com/throgxyz/tron-core,"The `tron_sol!` procedural macro for the TRON SDK — generates provider-bound, type-safe contract bindings from Solidity."
+2026-12-06T13:39:44.152998Z,tron-rpc-types,0.6.0,0,0,https://github.com/throgxyz/tron-core,TRON domain model and protobuf message types for the SDK.
+2026-12-06T13:39:55.854809Z,tron-signer,0.6.0,0,0,https://github.com/throgxyz/tron-core,Signing traits and local key signer for the TRON SDK.
+2026-12-06T13:39:59.41633Z,bald-itanium-demangle-modern,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T13:40:12.406541Z,tron-contract,0.6.0,0,0,https://github.com/throgxyz/tron-core,ABI bindings and contract instances for the TRON SDK.
+2026-12-06T13:41:33.4507Z,tftpkit,0.1.0,0,0,https://github.com/b1tninja-labs/tftpkit,"Sans-I/O TFTP: codec, option extensions (blksize, tsize, timeout, windowsize), server and client state machines, path sandbox"
+2026-12-06T13:43:27.981996Z,hushencrypt,0.1.0,0,0,https://github.com/hushencrypt/hushencrypt,Encrypt config files in a git repository to post-quantum age keys; git hooks decrypt them only on machines that hold a key.
+2026-12-06T13:44:43.314877Z,openjoc-adm,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Interoperable reconstructed RIFF/RF64 ADM BWF export for OpenJOC scenes
+2026-12-06T13:45:10.767457Z,nativeview-hybrid-macros,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Proc-macro attribute `#[nativeview_hybrid_spec]` expanding inline Direct-FFI / Hybrid FFI Rust spec modules.
+2026-12-06T13:45:47.683537Z,heifer-av1-enc,1.1.0,0,0,https://github.com/HarpeLm/Heifer,"Pure-Rust AV1 encoder for AVIF images and .avis sequences — no C/rav1e dependency, no unsafe code"
+2026-12-06T13:45:59.934692Z,cortexa-aws-directory-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DIRECTORY-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:46:58.262295Z,sys-pulse-mcp,0.8.0,0,0,https://github.com/latentnull/sys-pulse-mcp,"Read-only stdio MCP server for local system telemetry, Git status, and diagnostics."
+2026-12-06T13:48:05.174054Z,owlfold-laravel-lang,0.1.0,0,0,https://github.com/owlfold/laravel-rust-lang,"Laravel's lang/*.php and lang/*.json translations for Laravel Rust: __(), trans_choice() with Laravel's plural rules, :replacements, MiniJinja functions"
+2026-12-06T13:48:22.556337Z,owlfold-laravel-php-session,0.1.0,0,0,https://github.com/owlfold/laravel-rust-php-bridge,"Read a PHP Laravel session from Laravel Rust: the encrypted cookie, the database, Redis or file store, the signed-in user"
+2026-12-06T13:49:52.832295Z,laravel-rust-pdf-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pdf,"Rust port of barryvdh/laravel-dompdf: pure-Rust HTML5 and CSS to PDF 1.7 engine. No framework dependency. Community package, not affiliated with Laravel."
+2026-12-06T13:49:57.715899Z,laravel-rust-pdf,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-pdf,"Rust port of barryvdh/laravel-dompdf: HTML-to-PDF rendering for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T13:51:18.755715Z,tweeq-gpui,0.1.0-alpha.2,0,0,https://github.com/Aodaruma/tweeq-rs,Tweeq parameter-tuning widgets for GPUI on Windows
+2026-12-06T13:51:43.384113Z,muro-http,0.3.1,0,0,,"A Muro HTTP/1.1 and HTTP/2 library and server host, emitted to safe Rust."
+2026-12-06T13:54:32.79784Z,bald-llvm-deplibs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T13:54:48.894733Z,openjoc-api,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Headless embeddable OpenJOC streaming session API
+2026-12-06T13:55:11.893544Z,nativeview-rpc,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Composable, transport-agnostic RPC contracts, schema-evolvable CBOR (minicbor) codec, typed cache tags, and form decoding."
+2026-12-06T13:55:50.704527Z,cortexa-aws-directory-service-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DIRECTORY-SERVICE-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:56:47.321343Z,laravel-pack,0.5.0,0,0,https://github.com/mohamed-rekiba/laravel-pack,"Runs a Laravel for Rust app as one binary, or as a desktop app with a native window."
+2026-12-06T13:58:43.748945Z,weft-executor,0.0.2,0,0,https://github.com/theweft/weft-agent,weft executor: artifact store and OS updates with confirm or roll back (weft-design docs/24)
+2026-12-06T13:59:59.269749Z,bald-llvm-lto-output,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T14:00:10.611106Z,named-file,0.1.0,0,0,https://github.com/ultimaweapon/named-file,Encapsulates std::fs::File and its name
+2026-12-06T14:00:56.198559Z,seedkit-core,2.1.1,0,0,https://github.com/kclaka/seedkit,Core library for SeedKit — realistic database seed data generation
+2026-12-06T14:00:58.915958Z,seedkit,2.1.1,0,0,https://github.com/kclaka/seedkit,"Generate realistic, constraint-safe seed data for PostgreSQL, MySQL, and SQLite"
+2026-12-06T14:04:41.307667Z,openjoc-inspect,0.21.1,0,0,https://github.com/chyinan/OpenJOC,"Read-only, streaming E-AC-3 JOC semantic inspection"
+2026-12-06T14:05:50.986573Z,cortexa-aws-dlm,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DLM service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T14:07:01.988873Z,shed-proto,0.1.0,0,0,https://gitlab.com/guyjrt/shed,shed's API types and JSON-RPC method list.
+2026-12-06T14:07:28.002831Z,shed-client,0.1.0,0,0,https://gitlab.com/guyjrt/shed,"The one client for shed's socket: the handshake, a pool, typed calls and streams."
+2026-12-06T14:10:03.915921Z,bald-llvm-lto-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T14:14:13.763753Z,vai-api,0.3.0,0,0,https://github.com/binado/vai,"The vai daemon API: request, response and job types, and an async client"
+2026-12-06T14:14:25.182044Z,vai-daemon,0.3.0,0,0,https://github.com/binado/vai,"The vai daemon: jobs scheduled under a shared CPU budget, stored on disk, served over a Unix socket"
+2026-12-06T14:14:39.7963Z,vai-tui,0.3.0,0,0,https://github.com/binado/vai,"A terminal UI for the vai daemon: the job queue, with logs, cancel and resubmit"
+2026-12-06T14:15:05.187433Z,openjoc-ffmpeg,0.21.1,0,0,https://github.com/chyinan/OpenJOC,External FFmpeg packet/frame bridge for OpenJOC
+2026-12-06T14:15:42.210049Z,cortexa-aws-docdb,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DOCDB service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T14:15:58.740835Z,gaia-hands,0.1.0,0,0,https://github.com/ecoPrimals/squirrel,Gaia's hands â€” local agent loop + stdio MCP server. Reduction (read) is free; oxidation (write/exec) is gated.
+2026-12-06T14:16:13.435639Z,sandvis,0.1.0,0,0,https://github.com/Imagination12357/sandvis,SandVis stacks layers of musical meter like a sandwich and renders them as a silent video.
+2026-12-06T14:16:16.630316Z,gaia-bubble,0.1.0,0,0,https://github.com/ecoPrimals/squirrel,"Gaia's bubbles â€” attenuated, read-only window thumbnails (the taskbar-preview path) for biomeOS and the silicon eyes. Local only."
+2026-12-06T14:16:33.912984Z,gaia-pin,0.1.0,0,0,https://github.com/ecoPrimals/squirrel,Gaia's pin â€” the world stays put while an eye drops out and returns. Windows are pinned to monitor identity and put back once the layout settles.
+2026-12-06T14:16:51.18897Z,beardog-errors,0.9.0,0,0,https://github.com/ecoPrimals/beardog,Comprehensive error handling for the BearDog distributed security ecosystem
+2026-12-06T14:17:23.024721Z,hypercurl-types,0.0.0,0,0,https://github.com/tidesift/hypercurl,Data models for Hyperliquid's Core API
+2026-12-06T14:17:25.750844Z,hypercurl-proto,0.0.0,0,0,https://github.com/tidesift/hypercurl,Sans-I/O protocol layer for Hyperliquid's Core API
+2026-12-06T14:17:29.408684Z,hypercurl,0.0.0,0,0,https://github.com/tidesift/hypercurl,Rust models and HTTP client for Hyperliquid's Core API
+2026-12-06T14:17:33.63771Z,beardog-config,0.9.0,0,0,https://github.com/ecoPrimals/beardog,Configuration management for BearDog with zero hardcoding
+2026-12-06T14:18:12.977196Z,gimmelines,0.1.0,0,0,https://github.com/rbuck/gimme-fmt-lines-rs,Insert missing blank lines between Rust functions without rewriting source code
+2026-12-06T14:20:02.264708Z,bald-lto-build-lib,1.0.0,0,0,https://github.com/kevinheavey/bald,Internal LLVM LTO helper build support. External use is unsupported.
+2026-12-06T14:20:43.789007Z,tweeq-slint-build,0.1.0-alpha.2,0,0,https://github.com/Aodaruma/tweeq-rs,Build-time source distribution for Tweeq Slint controls
+2026-12-06T14:20:47.064899Z,tweeq-slint,0.1.0-alpha.2,0,0,https://github.com/Aodaruma/tweeq-rs,Rust editing bridge for Tweeq Slint controls
