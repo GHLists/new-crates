@@ -8,72 +8,84 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 19:19 UTC
+## Latest list — 2026-12-06 20:20 UTC
 
-New crates published between 2026-12-06 18:20 UTC and 2026-12-06 19:19 UTC.
+New crates published between 2026-12-06 19:19 UTC and 2026-12-06 20:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T19-19-01-60515Z.csv)
+[Full CSV](data/new-crates-2026-12-06T20-20-50-456563Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 18:20:56 | [cargo-crucible](https://crates.io/crates/cargo-crucible) | 0.1.1 | 0 | One agent-first loop for Laravel for Rust: tests, framework analysis, one repor… |
-| 2026-12-06 18:24:08 | [ecies_pqc](https://crates.io/crates/ecies_pqc) | 0.1.0 | 0 | Post-quantum public-key encryption: HPKE with X-Wing (ML-KEM-768 + X25519) or M… |
-| 2026-12-06 18:25:12 | [nativeview-reactive](https://crates.io/crates/nativeview-reactive) | 0.1.0-rc.1 | 0 | NodeStore-native fine-grained reactive kernel (Signal, Memo, Effect, Scope, and… |
-| 2026-12-06 18:26:20 | [cortexa-aws-firehose](https://crates.io/crates/cortexa-aws-firehose) | 0.1.0 | 0 | AWS FIREHOSE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 18:27:52 | [vito-inertia](https://crates.io/crates/vito-inertia) | 0.1.0 | 0 | Pages rendered with Svelte and Vite for the Vito web framework. |
-| 2026-12-06 18:28:41 | [candura](https://crates.io/crates/candura) | 0.0.0 | 0 | Nome reservado para o projeto Candura (SDK de agentes com kernel em Rust). Aind… |
-| 2026-12-06 18:28:44 | [candura-kernel](https://crates.io/crates/candura-kernel) | 0.0.0 | 0 | Nome reservado para o projeto Candura (SDK de agentes com kernel em Rust). Aind… |
-| 2026-12-06 18:28:49 | [candura-lake](https://crates.io/crates/candura-lake) | 0.0.0 | 0 | Nome reservado para o projeto Candura (SDK de agentes com kernel em Rust). Aind… |
-| 2026-12-06 18:29:17 | [crunk-rules](https://crates.io/crates/crunk-rules) | 0.533.4 | 0 | crunk's rule registry: family metadata, release severities, [lint] severity res… |
-| 2026-12-06 18:35:13 | [nativeview-rpc-wire](https://crates.io/crates/nativeview-rpc-wire) | 0.1.0-rc.1 | 0 | Multiplexed binary RPC transport and real-time server-push Tag64 invalidation h… |
-| 2026-12-06 18:36:10 | [cortexa-aws-fis](https://crates.io/crates/cortexa-aws-fis) | 0.1.0 | 0 | AWS FIS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 18:38:55 | [palette_array](https://crates.io/crates/palette_array) | 0.1.0 | 0 | Fixed-length palette arrays with packed indices and concurrent access |
-| 2026-12-06 18:41:17 | [grimble-arch](https://crates.io/crates/grimble-arch) | 0.533.4 | 0 | The architecture rules CYCLE, LARGE and DEAD over the symbol graph: import cycl… |
-| 2026-12-06 18:41:58 | [qtv-crypto](https://crates.io/crates/qtv-crypto) | 0.6.5 | 0 | The post quantum cryptography crate for the Quantova stack, with ML-KEM-768 and… |
-| 2026-12-06 18:42:59 | [bald-wasm-type-check](https://crates.io/crates/bald-wasm-type-check) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 18:43:13 | [bald-codeview-incremental](https://crates.io/crates/bald-codeview-incremental) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 18:43:26 | [bald-elf-equiv](https://crates.io/crates/bald-elf-equiv) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 18:44:22 | [jsonapi_openapi_derive](https://crates.io/crates/jsonapi_openapi_derive) | 0.1.0 | 0 | Derive macro for jsonapi_openapi |
-| 2026-12-06 18:44:34 | [jsonapi_openapi](https://crates.io/crates/jsonapi_openapi) | 0.1.0 | 0 | OpenAPI 3.1 schemas for jsonapi_core resources (utoipa) |
-| 2026-12-06 18:45:12 | [nativeview-accessibility](https://crates.io/crates/nativeview-accessibility) | 0.1.0-rc.1 | 0 | Platform-agnostic AccessKit accessibility tree projection, incremental diffing,… |
-| 2026-12-06 18:46:23 | [cortexa-aws-fms](https://crates.io/crates/cortexa-aws-fms) | 0.1.0 | 0 | AWS FMS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 18:46:30 | [crunk-fix](https://crates.io/crates/crunk-fix) | 0.533.4 | 0 | crunk fix: Tier A autofix engine over gob-fix (stylesheet sites only, atomic, d… |
-| 2026-12-06 18:46:57 | [strait](https://crates.io/crates/strait) | 0.0.1 | 0 | Continuous synchronization between Git forges (GitHub, GitLab, Forgejo...) |
-| 2026-12-06 18:49:33 | [tower-http-access-authorizers](https://crates.io/crates/tower-http-access-authorizers) | 0.0.2 | 0 | Collection of common authorizers |
-| 2026-12-06 18:50:57 | [vf_audio](https://crates.io/crates/vf_audio) | 0.1.0 | 0 | Cross-platform audio playback and recording on any device, in mono, stereo or s… |
-| 2026-12-06 18:50:57 | [vf_audio-dsp](https://crates.io/crates/vf_audio-dsp) | 0.1.0 | 0 | DSP building blocks for vf_audio: FFTs and windows, biquad filters, delay lines… |
-| 2026-12-06 18:51:00 | [vf_audio-file](https://crates.io/crates/vf_audio-file) | 0.1.0 | 0 | Load and save audio files (WAV, AIFF, FLAC; MP3, Ogg Vorbis and AAC through sym… |
-| 2026-12-06 18:51:02 | [vf_audio-player](https://crates.io/crates/vf_audio-player) | 0.1.0 | 0 | Play sounds, files and generated audio on vf_audio devices: a lock-free mixer w… |
-| 2026-12-06 18:51:04 | [vf_audio-analysis](https://crates.io/crates/vf_audio-analysis) | 0.1.0 | 0 | Audio analysis for vf_audio: FFT, spectrum analyzers, peak/RMS/LUFS meters and… |
-| 2026-12-06 18:54:15 | [begonia](https://crates.io/crates/begonia) | 0.0.0 | 0 | Efficient and portable storage (and analysis) for population-scale omics |
-| 2026-12-06 18:55:11 | [nativeview-backend-headless](https://crates.io/crates/nativeview-backend-headless) | 0.1.0-rc.1 | 0 | Deterministic headless rendering and semantic/layout inspection backend for Nat… |
-| 2026-12-06 18:56:19 | [cortexa-aws-forecast](https://crates.io/crates/cortexa-aws-forecast) | 0.1.0 | 0 | AWS FORECAST service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 18:56:51 | [gob-product](https://crates.io/crates/gob-product) | 0.533.4 | 0 | The Product trait and the generic check, doctor and workspace verbs every gobli… |
-| 2026-12-06 18:58:01 | [chessdb](https://crates.io/crates/chessdb) | 0.1.0 | 0 | Storage-independent chess database query semantics, native execution primitives… |
-| 2026-12-06 18:59:52 | [tower-http-access-basic](https://crates.io/crates/tower-http-access-basic) | 0.0.1 | 0 | HTTP Basic authentication for Tower HTTP Access |
-| 2026-12-06 19:01:21 | [vf_audio-fx](https://crates.io/crates/vf_audio-fx) | 0.1.0 | 0 | Audio effects for vf_audio-player sources: reverb (Freeverb and convolution), f… |
-| 2026-12-06 19:04:30 | [laravel-rust-html-to-markdown-core](https://crates.io/crates/laravel-rust-html-to-markdown-core) | 0.1.0 | 0 | Rust port of league/html-to-markdown: extensible HTML to Markdown converter for… |
-| 2026-12-06 19:04:33 | [laravel-rust-html-to-markdown](https://crates.io/crates/laravel-rust-html-to-markdown) | 0.1.0 | 0 | Rust port of league/html-to-markdown: extensible HTML to Markdown converter for… |
-| 2026-12-06 19:05:13 | [nativeview-interop](https://crates.io/crates/nativeview-interop) | 0.1.0-rc.1 | 0 | Shared theme context, CRDT document primitives, channel bus, and surface intero… |
-| 2026-12-06 19:05:16 | [bald-elf-replace-arch](https://crates.io/crates/bald-elf-replace-arch) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 19:05:24 | [bald-elf-replace-dso](https://crates.io/crates/bald-elf-replace-dso) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 19:05:42 | [cortexa-aws-forecastquery](https://crates.io/crates/cortexa-aws-forecastquery) | 0.1.0 | 0 | AWS FORECASTQUERY service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 19:05:46 | [fluidsynth-rs](https://crates.io/crates/fluidsynth-rs) | 0.1.0 | 0 | Real-time SoundFont 2 synthesizer written in Rust |
-| 2026-12-06 19:08:29 | [grimble-serve](https://crates.io/crates/grimble-serve) | 0.533.4 | 0 | grimble's read-only MCP tools (check, graph, explore) on gob-serve, behind a pe… |
-| 2026-12-06 19:08:29 | [axvora-core](https://crates.io/crates/axvora-core) | 0.1.0 | 0 | Infrastructure-independent service contracts for AXVORA. |
-| 2026-12-06 19:09:40 | [vf_audio-synth](https://crates.io/crates/vf_audio-synth) | 0.1.0 | 0 | Synthesize sounds: oscillators, noise, envelopes, filters, sfxr-style presets,… |
-| 2026-12-06 19:10:01 | [bald-elf-replace-eh](https://crates.io/crates/bald-elf-replace-eh) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 19:10:18 | [rind-kem](https://crates.io/crates/rind-kem) | 0.3.0 | 0 | RustCrypto's kem 0.3 traits on rind |
-| 2026-12-06 19:10:34 | [disjoint-set-wait-free](https://crates.io/crates/disjoint-set-wait-free) | 0.1.0 | 0 | Wait-free concurrent union-find with compact parent storage and batched operati… |
-| 2026-12-06 19:12:32 | [axvora-integration](https://crates.io/crates/axvora-integration) | 0.1.0 | 0 | Outbound integration contracts with retries, backoff, and HMAC signing for AXVO… |
-| 2026-12-06 19:13:07 | [pressjet-pades](https://crates.io/crates/pressjet-pades) | 0.1.0-beta.9 | 0 | Pressjet's PDF signature engine: PAdES B-B to B-LTA, CMS, RFC 3161, OCSP/CRL, v… |
-| 2026-12-06 19:13:45 | [axvora-resilience](https://crates.io/crates/axvora-resilience) | 0.1.0 | 0 | Circuit breakers, rate limiting, timeouts, and bounded concurrency for AXVORA. |
-| 2026-12-06 19:14:38 | [axvora-observability](https://crates.io/crates/axvora-observability) | 0.1.0 | 0 | Bounded metrics, Prometheus exposition, and health aggregation for AXVORA. |
-| 2026-12-06 19:14:57 | [axvora-api](https://crates.io/crates/axvora-api) | 0.1.0 | 0 | HTTP API primitives for AXVORA: RFC 9457 problems, validation, and pagination. |
-| 2026-12-06 19:15:12 | [nativeview-view-macros](https://crates.io/crates/nativeview-view-macros) | 0.1.0-rc.1 | 0 | Proc-macros (`view!`, `#[component]`, `#[derive(FlatState)]`, `#[derive(Reactiv… |
-| 2026-12-06 19:15:59 | [cortexa-aws-frauddetector](https://crates.io/crates/cortexa-aws-frauddetector) | 0.1.0 | 0 | AWS FRAUDDETECTOR service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 19:18:35 | [axvora-tenancy](https://crates.io/crates/axvora-tenancy) | 0.1.0 | 0 | Tenant identifiers, resolution, and isolation guards for AXVORA. |
-| 2026-12-06 19:18:54 | [nakama-client](https://crates.io/crates/nakama-client) | 0.1.0 | 0 | Unofficial, Bevy-free async client for the Nakama game server. |
+| 2026-12-06 19:19:40 | [bevy_nakama](https://crates.io/crates/bevy_nakama) | 0.2.0 | 0 | Unofficial Bevy plugin for the Nakama game server. |
+| 2026-12-06 19:19:56 | [vf_audio-midi](https://crates.io/crates/vf_audio-midi) | 0.1.0 | 0 | MIDI for vf_audio: standard MIDI files, MIDI input devices, and playing them on… |
+| 2026-12-06 19:20:04 | [bald-elf-replace-index](https://crates.io/crates/bald-elf-replace-index) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 19:21:19 | [enclaveme](https://crates.io/crates/enclaveme) | 0.0.0 | 0 | Detect and use whatever hardware enclave or TEE is available, with post-quantum… |
+| 2026-12-06 19:21:21 | [enclaveme-core](https://crates.io/crates/enclaveme-core) | 0.0.0 | 0 | Core traits, algorithm and error types for EnclaveMe (placeholder; under develo… |
+| 2026-12-06 19:21:23 | [cargo-enclaveme](https://crates.io/crates/cargo-enclaveme) | 0.0.0 | 0 | Cargo subcommand to package and launch enclaves with EnclaveMe (placeholder; un… |
+| 2026-12-06 19:21:25 | [enclaveme-mpc](https://crates.io/crates/enclaveme-mpc) | 0.0.0 | 0 | MPC virtual enclave backend for EnclaveMe (placeholder; under development) |
+| 2026-12-06 19:21:27 | [enclaveme-tpm](https://crates.io/crates/enclaveme-tpm) | 0.0.0 | 0 | TPM 2.0 backend for EnclaveMe (placeholder; under development) |
+| 2026-12-06 19:25:13 | [nativeview-backend-skia](https://crates.io/crates/nativeview-backend-skia) | 0.1.0-rc.1 | 0 | Cross-platform GPU/CPU Skia rendering backend with retained compositor scene an… |
+| 2026-12-06 19:26:35 | [livre-layout](https://crates.io/crates/livre-layout) | 0.1.0 | 0 | Lines and paragraphs from the text runs of Livre, a type-safe PDF parser |
+| 2026-12-06 19:27:07 | [tsundere-regexp](https://crates.io/crates/tsundere-regexp) | 0.1.0 | 0 | The tsundere engine's ECMAScript regular expressions: a backtracking matcher on… |
+| 2026-12-06 19:27:15 | [tsundere-core](https://crates.io/crates/tsundere-core) | 0.1.0 | 0 | The tsundere engine's values, objects, shapes, interpreter, bytecode file and v… |
+| 2026-12-06 19:27:32 | [tsundere-compiler](https://crates.io/crates/tsundere-compiler) | 0.1.0 | 0 | The tsundere engine's compiler: TypeScript or JavaScript (SWC's tree) to its by… |
+| 2026-12-06 19:27:42 | [tsundere-builtins](https://crates.io/crates/tsundere-builtins) | 0.1.0 | 0 | The tsundere engine's builtins (Object, Array, String, Promise, RegExp, ...), i… |
+| 2026-12-06 19:27:59 | [tsundere-jit](https://crates.io/crates/tsundere-jit) | 0.1.0 | 0 | The tsundere engine's JIT: functions with declared number types to machine code… |
+| 2026-12-06 19:28:27 | [boltz-kafka](https://crates.io/crates/boltz-kafka) | 0.1.0 | 0 | Kafka producer and consumer for horizontally scaled services: idempotent produc… |
+| 2026-12-06 19:28:51 | [monsterft](https://crates.io/crates/monsterft) | 0.5.3 | 0 | Write apps that survive cosmic radiation |
+| 2026-12-06 19:29:03 | [vf_audio-spatial](https://crates.io/crates/vf_audio-spatial) | 0.1.0 | 0 | 3D audio for vf_audio-player: positioned sounds around a listener, panned to an… |
+| 2026-12-06 19:29:39 | [gdanalyzer](https://crates.io/crates/gdanalyzer) | 0.1.0 | 0 | GDScript's type analyzer, translated from Godot's: types, constant values, erro… |
+| 2026-12-06 19:30:01 | [bald-elf-replace-object](https://crates.io/crates/bald-elf-replace-object) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 19:31:38 | [rustellar-orbit](https://crates.io/crates/rustellar-orbit) | 0.1.0 | 0 | Keplerian orbits in pure Rust: Kepler's equation to full precision, for radial… |
+| 2026-12-06 19:31:44 | [enclaveme-cvm](https://crates.io/crates/enclaveme-cvm) | 0.0.0 | 0 | AMD SEV-SNP and Intel TDX confidential VM backend for EnclaveMe (placeholder; u… |
+| 2026-12-06 19:31:45 | [rustellar-joint](https://crates.io/crates/rustellar-joint) | 0.1.0 | 0 | Joint radial-velocity, transit and astrometric posteriors in pure Rust: one orb… |
+| 2026-12-06 19:33:48 | [axvora-authz](https://crates.io/crates/axvora-authz) | 0.1.0 | 0 | Deny-by-default RBAC and ABAC authorization decisions for AXVORA. |
+| 2026-12-06 19:35:12 | [nativeview-host-services](https://crates.io/crates/nativeview-host-services) | 0.1.0-rc.1 | 0 | Binary NV_IFACE_HOST = 5 host-service transport, FFI client, binary codec, and… |
+| 2026-12-06 19:35:36 | [openemr](https://crates.io/crates/openemr) | 0.0.1 | 0 | Placeholder for openemr-rust, a Rust rewrite of OpenEMR; the work is in the rep… |
+| 2026-12-06 19:37:53 | [laravel-rust-markdown-core](https://crates.io/crates/laravel-rust-markdown-core) | 0.1.0 | 0 | Rust port of graham-campbell/markdown: framework-free CommonMark rendering. Com… |
+| 2026-12-06 19:37:57 | [laravel-rust-markdown](https://crates.io/crates/laravel-rust-markdown) | 0.1.0 | 0 | Rust port of graham-campbell/markdown: CommonMark Markdown rendering and Blade… |
+| 2026-12-06 19:38:34 | [ristretto_jdb](https://crates.io/crates/ristretto_jdb) | 0.36.0 | 0 | A Java compliant jdb debugger library and CLI. |
+| 2026-12-06 19:38:42 | [axvora-auth](https://crates.io/crates/axvora-auth) | 0.1.0 | 0 | Authentication primitives for AXVORA: principals, JWT, and hashed API keys. |
+| 2026-12-06 19:39:28 | [ristretto_jar](https://crates.io/crates/ristretto_jar) | 0.36.0 | 0 | A Java compliant jar archive library and CLI. |
+| 2026-12-06 19:39:28 | [ristretto_javadoc](https://crates.io/crates/ristretto_javadoc) | 0.36.0 | 0 | A Java compliant javadoc API documentation generator library and CLI. |
+| 2026-12-06 19:39:29 | [ristretto_javap](https://crates.io/crates/ristretto_javap) | 0.36.0 | 0 | A Java 25 compliant javap disassembler library and CLI. |
+| 2026-12-06 19:39:30 | [ristretto_jfr](https://crates.io/crates/ristretto_jfr) | 0.36.0 | 0 | A Java compliant JFR recording library and CLI. |
+| 2026-12-06 19:40:04 | [bald-input-be64](https://crates.io/crates/bald-input-be64) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 19:41:50 | [enclaveme-nitro](https://crates.io/crates/enclaveme-nitro) | 0.0.0 | 0 | AWS Nitro Enclaves backend for EnclaveMe (placeholder; under development) |
+| 2026-12-06 19:41:56 | [tsundere-vm](https://crates.io/crates/tsundere-vm) | 0.1.0 | 0 | tsundere, a TypeScript interpreter in Rust (nightly only): compile TypeScript o… |
+| 2026-12-06 19:45:13 | [nativeview-sync](https://crates.io/crates/nativeview-sync) | 0.1.0-rc.1 | 0 | Sans-I/O unified SDUI and multiplayer room engine with cache-line DOD SyncDoc C… |
+| 2026-12-06 19:46:44 | [ristretto_jdeps](https://crates.io/crates/ristretto_jdeps) | 0.36.0 | 0 | A Java compliant jdeps static bytecode dependency analyzer library and CLI. |
+| 2026-12-06 19:48:47 | [axvora-transfer](https://crates.io/crates/axvora-transfer) | 0.1.0 | 0 | Streaming CSV import and export contracts for AXVORA. |
+| 2026-12-06 19:51:55 | [enclaveme-apple](https://crates.io/crates/enclaveme-apple) | 0.0.0 | 0 | Apple Secure Enclave backend for EnclaveMe (placeholder; under development) |
+| 2026-12-06 19:55:13 | [nativeview-view](https://crates.io/crates/nativeview-view) | 0.1.0-rc.1 | 0 | NodeStore-native fine-grained Push-Pull UI view layer with zero VDOM overhead. |
+| 2026-12-06 19:56:49 | [ristretto_jmod](https://crates.io/crates/ristretto_jmod) | 0.36.0 | 0 | A Java compliant jmod archive library and CLI. |
+| 2026-12-06 19:57:07 | [outcome-hydromancer-rs](https://crates.io/crates/outcome-hydromancer-rs) | 0.1.0 | 0 | Hydromancer API client: Hyperliquid oracle prices, HIP-4 outcome markets, and W… |
+| 2026-12-06 19:57:55 | [bald-itanium-demangle-expr](https://crates.io/crates/bald-itanium-demangle-expr) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 19:58:03 | [navis-macros](https://crates.io/crates/navis-macros) | 0.1.0 | 0 | Macros of the Navis admin panel for Laravel Rust; use them through the `navis`… |
+| 2026-12-06 19:58:06 | [navis](https://crates.io/crates/navis) | 0.1.0 | 0 | An admin panel for Laravel Rust: tables, forms, filters and actions from your m… |
+| 2026-12-06 19:58:46 | [axvora-notifications](https://crates.io/crates/axvora-notifications) | 0.1.0 | 0 | Notification rendering, routing, and delivery contracts for AXVORA. |
+| 2026-12-06 20:00:04 | [bald-layout-merge-types](https://crates.io/crates/bald-layout-merge-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 20:00:21 | [netlinker-c](https://crates.io/crates/netlinker-c) | 0.3.0 | 0 | C code generator for generic netlink families from YNL specs |
+| 2026-12-06 20:01:23 | [vibefm](https://crates.io/crates/vibefm) | 0.1.0 | 0 | Write VIBE FM instruments in Rust using the VIBE FM SDK |
+| 2026-12-06 20:02:00 | [enclaveme-win](https://crates.io/crates/enclaveme-win) | 0.0.0 | 0 | Windows CNG and VBS enclave backend for EnclaveMe (placeholder; under developme… |
+| 2026-12-06 20:05:11 | [nativeview-adaptive-paint](https://crates.io/crates/nativeview-adaptive-paint) | 0.1.0-rc.1 | 0 | Standalone opt-in NV adaptive paint capability module: nv.adaptive_paint sparse… |
+| 2026-12-06 20:06:11 | [ribcage](https://crates.io/crates/ribcage) | 0.0.1 | 0 | Ribcage robotics framework |
+| 2026-12-06 20:07:13 | [ristretto_jlink](https://crates.io/crates/ristretto_jlink) | 0.36.0 | 0 | A Java compliant jlink custom runtime image linker library and CLI. |
+| 2026-12-06 20:08:53 | [axvora-i18n](https://crates.io/crates/axvora-i18n) | 0.1.0 | 0 | Locale negotiation, message catalogs, and pluralization for AXVORA. |
+| 2026-12-06 20:09:09 | [crisol-circuit](https://crates.io/crates/crisol-circuit) | 1.0.0 | 0 | A Boukamp DSL circuit editor for crisol: parser, validation, layout, SVG export… |
+| 2026-12-06 20:10:03 | [bald-layout-script-loadaddr](https://crates.io/crates/bald-layout-script-loadaddr) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 20:12:05 | [enclaveme-sgx](https://crates.io/crates/enclaveme-sgx) | 0.0.0 | 0 | Intel SGX (Gramine) backend for EnclaveMe (placeholder; under development) |
+| 2026-12-06 20:13:16 | [katt](https://crates.io/crates/katt) | 0.1.0 | 0 | Cat for markdown - render formatted markdown with images and diagrams in the te… |
+| 2026-12-06 20:15:04 | [ok-usbc-pd](https://crates.io/crates/ok-usbc-pd) | 0.1.0 | 0 | USB Power Delivery 3.2 for embedded: source and sink policy engines, the protoc… |
+| 2026-12-06 20:15:08 | [oxblade-basecoat](https://crates.io/crates/oxblade-basecoat) | 0.1.0 | 0 | Blade components for Basecoat UI on oxblade and Laravel for Rust. Community pac… |
+| 2026-12-06 20:15:12 | [nativeview-app](https://crates.io/crates/nativeview-app) | 0.1.0-rc.1 | 0 | Thin C ABI and host-bridge application adapter over nativeview-reactive, native… |
+| 2026-12-06 20:16:13 | [oxeon-standalone](https://crates.io/crates/oxeon-standalone) | 0.0.14 | 0 | Runs programs built by `oxeon build`: the sandbox and Wasmtime, without the com… |
+| 2026-12-06 20:17:34 | [ristretto_jshell](https://crates.io/crates/ristretto_jshell) | 0.36.0 | 0 | A Java compliant jshell REPL library and CLI. |
+| 2026-12-06 20:18:58 | [axvora-flags](https://crates.io/crates/axvora-flags) | 0.1.0 | 0 | Feature flag evaluation with deterministic targeting for AXVORA. |
+| 2026-12-06 20:20:05 | [bald-loader-host](https://crates.io/crates/bald-loader-host) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 20:20:26 | [nameplate-events](https://crates.io/crates/nameplate-events) | 0.0.1 | 0 | The CloudEvents catalogue of the nameplate asset register: its event types and… |
+| 2026-12-06 20:20:29 | [nameplate-service](https://crates.io/crates/nameplate-service) | 0.0.1 | 0 | The service shell of the nameplate asset register: configuration, probes and te… |
+| 2026-12-06 20:20:32 | [nameplate](https://crates.io/crates/nameplate) | 0.0.1 | 0 | The installed base of a utility: which device is installed where, its Eichfrist… |
 
 ## Data source
 

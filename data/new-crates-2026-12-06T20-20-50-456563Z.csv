@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T19:19:40.445799Z,bevy_nakama,0.2.0,0,0,https://github.com/WhaleCoderz/nakama_bevy,Unofficial Bevy plugin for the Nakama game server.
+2026-12-06T19:19:56.454224Z,vf_audio-midi,0.1.0,0,0,,"MIDI for vf_audio: standard MIDI files, MIDI input devices, and playing them on vf_audio-synth synthesizers"
+2026-12-06T19:20:04.669574Z,bald-elf-replace-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:21:19.313766Z,enclaveme,0.0.0,0,0,https://github.com/mikecb/enclaveme,"Detect and use whatever hardware enclave or TEE is available, with post-quantum defaults (placeholder; under development)"
+2026-12-06T19:21:21.304601Z,enclaveme-core,0.0.0,0,0,https://github.com/mikecb/enclaveme,"Core traits, algorithm and error types for EnclaveMe (placeholder; under development)"
+2026-12-06T19:21:23.318833Z,cargo-enclaveme,0.0.0,0,0,https://github.com/mikecb/enclaveme,Cargo subcommand to package and launch enclaves with EnclaveMe (placeholder; under development)
+2026-12-06T19:21:25.189339Z,enclaveme-mpc,0.0.0,0,0,https://github.com/mikecb/enclaveme,MPC virtual enclave backend for EnclaveMe (placeholder; under development)
+2026-12-06T19:21:27.032953Z,enclaveme-tpm,0.0.0,0,0,https://github.com/mikecb/enclaveme,TPM 2.0 backend for EnclaveMe (placeholder; under development)
+2026-12-06T19:25:13.063417Z,nativeview-backend-skia,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Cross-platform GPU/CPU Skia rendering backend with retained compositor scene and CosmicText shaping.
+2026-12-06T19:26:35.305224Z,livre-layout,0.1.0,0,0,https://github.com/bdura/livre,"Lines and paragraphs from the text runs of Livre, a type-safe PDF parser"
+2026-12-06T19:27:07.357875Z,tsundere-regexp,0.1.0,0,0,https://github.com/letary/tsundere,"The tsundere engine's ECMAScript regular expressions: a backtracking matcher on Latin-1 or UTF-16. Internal to tsundere-vm, the tsundere engine's library; no stability."
+2026-12-06T19:27:15.127796Z,tsundere-core,0.1.0,0,0,https://github.com/letary/tsundere,"The tsundere engine's values, objects, shapes, interpreter, bytecode file and verifier. Internal to tsundere-vm, the tsundere engine's library; no stability."
+2026-12-06T19:27:32.166358Z,tsundere-compiler,0.1.0,0,0,https://github.com/letary/tsundere,"The tsundere engine's compiler: TypeScript or JavaScript (SWC's tree) to its bytecode. Internal to tsundere-vm, the tsundere engine's library; no stability."
+2026-12-06T19:27:42.340033Z,tsundere-builtins,0.1.0,0,0,https://github.com/letary/tsundere,"The tsundere engine's builtins (Object, Array, String, Promise, RegExp, ...), in safe Rust. Internal to tsundere-vm, the tsundere engine's library; no stability."
+2026-12-06T19:27:59.675259Z,tsundere-jit,0.1.0,0,0,https://github.com/letary/tsundere,"The tsundere engine's JIT: functions with declared number types to machine code with Cranelift. Internal to tsundere-vm, the tsundere engine's library; no stability."
+2026-12-06T19:28:27.226329Z,boltz-kafka,0.1.0,0,0,https://github.com/boltz-one/rust,"Kafka producer and consumer for horizontally scaled services: idempotent producer, consumer groups with at-least-once delivery, per-partition ordering, backpressure, graceful shutdown, lag reporting,…"
+2026-12-06T19:28:51.528929Z,monsterft,0.5.3,0,0,https://github.com/rhodey/MonsterFt,Write apps that survive cosmic radiation
+2026-12-06T19:29:03.061241Z,vf_audio-spatial,0.1.0,0,0,,"3D audio for vf_audio-player: positioned sounds around a listener, panned to any speaker layout (with height) or rendered binaurally, with distance attenuation, air absorption, sound cones, a shared…"
+2026-12-06T19:29:39.546711Z,gdanalyzer,0.1.0,0,0,https://github.com/q-rault/gdanalyzer,"GDScript's type analyzer, translated from Godot's: types, constant values, errors and warnings, outside the engine"
+2026-12-06T19:30:01.557371Z,bald-elf-replace-object,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:31:38.275719Z,rustellar-orbit,0.1.0,0,0,https://github.com/khaelemw/rustellar,"Keplerian orbits in pure Rust: Kepler's equation to full precision, for radial velocities and astrometry"
+2026-12-06T19:31:44.989162Z,enclaveme-cvm,0.0.0,0,0,https://github.com/mikecb/enclaveme,AMD SEV-SNP and Intel TDX confidential VM backend for EnclaveMe (placeholder; under development)
+2026-12-06T19:31:45.050496Z,rustellar-joint,0.1.0,0,0,https://github.com/khaelemw/rustellar,"Joint radial-velocity, transit and astrometric posteriors in pure Rust: one orbit from light curves or astrometry and velocities, sampled by ensemble MCMC"
+2026-12-06T19:33:48.647357Z,axvora-authz,0.1.0,0,0,https://github.com/axvora-rs/identity,Deny-by-default RBAC and ABAC authorization decisions for AXVORA.
+2026-12-06T19:35:12.656117Z,nativeview-host-services,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Binary NV_IFACE_HOST = 5 host-service transport, FFI client, binary codec, and composable handler registry"
+2026-12-06T19:35:36.574011Z,openemr,0.0.1,0,0,https://github.com/openemr-rust/openemr-rust,"Placeholder for openemr-rust, a Rust rewrite of OpenEMR; the work is in the repository."
+2026-12-06T19:37:53.743868Z,laravel-rust-markdown-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-markdown,"Rust port of graham-campbell/markdown: framework-free CommonMark rendering. Community package, not affiliated with Laravel."
+2026-12-06T19:37:57.238421Z,laravel-rust-markdown,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-markdown,"Rust port of graham-campbell/markdown: CommonMark Markdown rendering and Blade integration for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T19:38:34.456898Z,ristretto_jdb,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jdb debugger library and CLI.
+2026-12-06T19:38:42.173162Z,axvora-auth,0.1.0,0,0,https://github.com/axvora-rs/identity,"Authentication primitives for AXVORA: principals, JWT, and hashed API keys."
+2026-12-06T19:39:28.044066Z,ristretto_jar,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jar archive library and CLI.
+2026-12-06T19:39:28.717702Z,ristretto_javadoc,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant javadoc API documentation generator library and CLI.
+2026-12-06T19:39:29.504417Z,ristretto_javap,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java 25 compliant javap disassembler library and CLI.
+2026-12-06T19:39:30.213176Z,ristretto_jfr,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant JFR recording library and CLI.
+2026-12-06T19:40:04.520644Z,bald-input-be64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:41:50.336312Z,enclaveme-nitro,0.0.0,0,0,https://github.com/mikecb/enclaveme,AWS Nitro Enclaves backend for EnclaveMe (placeholder; under development)
+2026-12-06T19:41:56.20636Z,tsundere-vm,0.1.0,0,0,https://github.com/letary/tsundere,"tsundere, a TypeScript interpreter in Rust (nightly only): compile TypeScript or JavaScript to verified bytecode and run it, embedded in a Rust program with its own functions and objects; declared f6…"
+2026-12-06T19:45:13.070078Z,nativeview-sync,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Sans-I/O unified SDUI and multiplayer room engine with cache-line DOD SyncDoc CRDT slab, bounded zero-alloc PresenceTable, binary wire codecs, Room state machine, SyncClient, and MemorySyncHub."
+2026-12-06T19:46:44.403769Z,ristretto_jdeps,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jdeps static bytecode dependency analyzer library and CLI.
+2026-12-06T19:48:47.914707Z,axvora-transfer,0.1.0,0,0,https://github.com/axvora-rs/enterprise,Streaming CSV import and export contracts for AXVORA.
+2026-12-06T19:51:55.568638Z,enclaveme-apple,0.0.0,0,0,https://github.com/mikecb/enclaveme,Apple Secure Enclave backend for EnclaveMe (placeholder; under development)
+2026-12-06T19:55:13.526455Z,nativeview-view,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,NodeStore-native fine-grained Push-Pull UI view layer with zero VDOM overhead.
+2026-12-06T19:56:49.488314Z,ristretto_jmod,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jmod archive library and CLI.
+2026-12-06T19:57:07.909865Z,outcome-hydromancer-rs,0.1.0,0,0,https://github.com/Outcome-xyz/outcome-hydromancer-rs,"Hydromancer API client: Hyperliquid oracle prices, HIP-4 outcome markets, and WebSocket streams with session resume"
+2026-12-06T19:57:55.347658Z,bald-itanium-demangle-expr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:58:03.021536Z,navis-macros,0.1.0,0,0,https://github.com/axvilab/navis-rs,Macros of the Navis admin panel for Laravel Rust; use them through the `navis` crate
+2026-12-06T19:58:06.577394Z,navis,0.1.0,0,0,https://github.com/axvilab/navis-rs,"An admin panel for Laravel Rust: tables, forms, filters and actions from your models"
+2026-12-06T19:58:46.699623Z,axvora-notifications,0.1.0,0,0,https://github.com/axvora-rs/enterprise,"Notification rendering, routing, and delivery contracts for AXVORA."
+2026-12-06T20:00:04.137752Z,bald-layout-merge-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T20:00:21.245134Z,netlinker-c,0.3.0,0,0,https://github.com/TheLustreCollective/netlinker,C code generator for generic netlink families from YNL specs
+2026-12-06T20:01:23.89491Z,vibefm,0.1.0,0,0,https://github.com/fm1-rust/vibefm,Write VIBE FM instruments in Rust using the VIBE FM SDK
+2026-12-06T20:02:00.546165Z,enclaveme-win,0.0.0,0,0,https://github.com/mikecb/enclaveme,Windows CNG and VBS enclave backend for EnclaveMe (placeholder; under development)
+2026-12-06T20:05:11.061775Z,nativeview-adaptive-paint,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Standalone opt-in NV adaptive paint capability module: nv.adaptive_paint sparse table, SystemColor / SemanticTone OS roles, AdaptiveColor / AdaptivePaintSpec, and optional TypedStyle integration."
+2026-12-06T20:06:11.222388Z,ribcage,0.0.1,0,0,,Ribcage robotics framework
+2026-12-06T20:07:13.344387Z,ristretto_jlink,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jlink custom runtime image linker library and CLI.
+2026-12-06T20:08:53.491115Z,axvora-i18n,0.1.0,0,0,https://github.com/axvora-rs/enterprise,"Locale negotiation, message catalogs, and pluralization for AXVORA."
+2026-12-06T20:09:09.094181Z,crisol-circuit,1.0.0,0,0,https://github.com/jigonzalez930209/crisol,"A Boukamp DSL circuit editor for crisol: parser, validation, layout, SVG export, and an egui canvas for electrochemical impedance circuits."
+2026-12-06T20:10:03.917702Z,bald-layout-script-loadaddr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T20:12:05.728242Z,enclaveme-sgx,0.0.0,0,0,https://github.com/mikecb/enclaveme,Intel SGX (Gramine) backend for EnclaveMe (placeholder; under development)
+2026-12-06T20:13:16.217864Z,katt,0.1.0,0,0,https://github.com/johannilsson/katt,Cat for markdown - render formatted markdown with images and diagrams in the terminal
+2026-12-06T20:15:04.804604Z,ok-usbc-pd,0.1.0,0,0,https://github.com/GilbertzRivi/ok-usbc-pd,"USB Power Delivery 3.2 for embedded: source and sink policy engines, the protocol, message and physical layers. no_std, no allocation, no hardware access."
+2026-12-06T20:15:08.486376Z,oxblade-basecoat,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-basecoat,"Blade components for Basecoat UI on oxblade and Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T20:15:12.292965Z,nativeview-app,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Thin C ABI and host-bridge application adapter over nativeview-reactive, nativeview-view, and nativeview-engine."
+2026-12-06T20:16:13.541624Z,oxeon-standalone,0.0.14,0,0,https://github.com/kcuwashere/oxeon,"Runs programs built by `oxeon build`: the sandbox and Wasmtime, without the compiler, loading code compiled ahead of time."
+2026-12-06T20:17:34.385138Z,ristretto_jshell,0.36.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jshell REPL library and CLI.
+2026-12-06T20:18:58.729342Z,axvora-flags,0.1.0,0,0,https://github.com/axvora-rs/enterprise,Feature flag evaluation with deterministic targeting for AXVORA.
+2026-12-06T20:20:05.008936Z,bald-loader-host,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T20:20:26.20734Z,nameplate-events,0.0.1,0,0,https://github.com/hupe1980/nameplate,"The CloudEvents catalogue of the nameplate asset register: its event types and payloads; no_std, no I/O"
+2026-12-06T20:20:29.665878Z,nameplate-service,0.0.1,0,0,https://github.com/hupe1980/nameplate,"The service shell of the nameplate asset register: configuration, probes and telemetry for a daemon of your own"
+2026-12-06T20:20:32.624778Z,nameplate,0.0.1,0,0,https://github.com/hupe1980/nameplate,"The installed base of a utility: which device is installed where, its Eichfrist and due dates, lots, replacement plans and work requests"
