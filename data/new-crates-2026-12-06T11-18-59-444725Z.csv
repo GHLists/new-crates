@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T10:25:07.571142Z,kimoyo,0.1.0,0,0,https://github.com/pulkitxm/kimoyo,"Hundreds of file, image, PDF, audio, data and developer tools in one small binary, with a built-in MCP server for AI agents"
+2026-12-06T10:26:12.036617Z,cortexa-aws-continuum,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONTINUUM service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T10:26:59.180017Z,openscp-extension,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,Host-independent OpenSCP extension manifests and CLI execution plans
+2026-12-06T10:28:57.558598Z,openscp-extension-host,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,Explicitly authorized CLI task supervision for OpenSCP community extensions
+2026-12-06T10:30:02.812687Z,bald-wasm-instructions,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T10:31:29.046749Z,rtflow-storage,0.7.0,0,0,https://github.com/varphone/rtflow,"Crash-safe recording, recovery index and VOD sources for rtflow"
+2026-12-06T10:34:06.030904Z,quinn-congestions,0.0.0-reserved,0,0,https://github.com/rust-proxy/quinn-congestions,Name reservation for the quinn-congestions project. Development continues in the linked repository.
+2026-12-06T10:34:20.340286Z,oxidin,0.1.0,0,0,,An implementation of the Noise Protocol Framework inspired from the snow crate
+2026-12-06T10:35:50.408333Z,cortexa-aws-controlcatalog,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONTROLCATALOG service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T10:38:16.467241Z,tenslib,0.0.1,0,0,https://github.com/tenslib/tenslib,"Running language models in Rust. This early release gathers the tenslib libraries published so far under the names the full library gives them: model files, grammars and number formats; tokenizers, c…"
+2026-12-06T10:39:25.806953Z,srvpro-portal,0.1.0,0,0,https://github.com/IamIpanda/srvpru,The web portal for the srvpro duel server.
+2026-12-06T10:39:59.201796Z,bald-wasm-rec-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T10:40:35.070452Z,rtflow-rtsp-server,0.7.0,0,0,https://github.com/varphone/rtflow,"RTSP server with publishing, playback, proxying and VOD sessions for rtflow"
+2026-12-06T10:45:36.221963Z,batchdiff,0.1.0,0,0,https://github.com/mrfrost1110/batchdiff,Local Rust CLI to diff two saved JSONL batches of AI/LLM outputs by record ID
+2026-12-06T10:45:50.592541Z,qstate,0.1.0,0,0,https://github.com/Mattbusel/qstate,Experimental post-quantum hybrid signatures (ML-DSA + SLH-DSA) with evolving keys and proactive secret sharing
+2026-12-06T10:46:39.968461Z,cortexa-aws-controltower,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONTROLTOWER service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T10:50:10.134519Z,ssm-tunnel,0.1.0,0,0,https://github.com/enkhjile/ssm-tunnel,AWS SSM remote-host port forwarding through the user's AWS CLI and Session Manager plugin
+2026-12-06T10:51:15.305636Z,quatron-kokten,0.1.0,0,0,https://github.com/muhamedsahin/Quatron_Tokenizer,"Turkish morphological, lossless, causal tokenizer engine (KoktenV2 core) bundled for QuatronTokenizer"
+2026-12-06T10:51:34.969834Z,bald-pe-asan-libs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T10:51:41.701548Z,rtflow-gateway,0.7.0,0,0,https://github.com/varphone/rtflow,Multi-protocol gateway orchestration for rtflow
+2026-12-06T10:51:42.244853Z,quatron-codex,0.1.0,0,0,https://github.com/muhamedsahin/Quatron_Tokenizer,"22-language source code, shell, and LaTeX-Math lossless causal tokenizer engine bundled for QuatronTokenizer"
+2026-12-06T10:52:01.302691Z,disvortilo,0.1.0,0,0,https://github.com/LerniloEO/disvortilo,Disvortilo is a simple tool that breaks Esperanto words into roots and affixes.
+2026-12-06T10:52:09.534645Z,quatron-english,0.1.0,0,0,https://github.com/muhamedsahin/Quatron_Tokenizer,English root/affix-aware lossless causal tokenizer engine bundled for QuatronTokenizer
+2026-12-06T10:52:52.042235Z,quatron-core,0.1.0,0,0,https://github.com/muhamedsahin/Quatron_Tokenizer,"QuatronTokenizer core: UnifiedVocab (65K/81K/97K), O(1) LUT, causal multi-domain router (TR/EN/Code/Math), 20-channel FiLM adapter, Stream/Checkpoint, KOKTEN2S"
+2026-12-06T10:53:22.462018Z,quatron-cli,0.1.0,0,0,https://github.com/muhamedsahin/Quatron_Tokenizer,"QuatronTokenizer CLI (encode, decode, vectors, stream, build-unified, encode-corpus, verify, bench)"
+2026-12-06T10:56:03.395316Z,cortexa-aws-cost-and-usage-report-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COST-AND-USAGE-REPORT-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T10:57:22.26821Z,mobilityhub-ocpi-types,0.1.0,0,0,https://github.com/mobilityhub-vn/ocpi-rs,"Typed OCPI protocol models: response envelope, status codes, common data types, version negotiation."
+2026-12-06T10:57:24.691086Z,mobilityhub-ocpi-server,0.1.0,0,0,https://github.com/mobilityhub-vn/ocpi-rs,OCPI server-side handler traits and optional axum routers for receiver interfaces.
+2026-12-06T10:57:26.841488Z,mobilityhub-ocpi-client,0.1.0,0,0,https://github.com/mobilityhub-vn/ocpi-rs,"Async OCPI HTTP client (sender role): version negotiation, credentials handshake, typed module senders."
+2026-12-06T10:57:28.048206Z,mobilityhub-ocpi-cli,0.1.0,0,0,https://github.com/mobilityhub-vn/ocpi-rs,Command-line tools for OCPI: list a party's versions and validate response envelopes.
+2026-12-06T10:59:59.016501Z,bald-wasm-runtime,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T11:00:48.013875Z,rtflow-gst,0.7.0,0,0,https://github.com/varphone/rtflow,GStreamer source/sink adapters for rtflow
+2026-12-06T11:02:59.315693Z,jocforge-domain,1.2.1,0,0,https://github.com/chyinan/JOCForge,"Selected-profile JOC encode domain for codec, metering, and spatial state"
+2026-12-06T11:03:01.869729Z,jocforge-application,1.2.1,0,0,https://github.com/chyinan/JOCForge,Application owner roots and encode admission for JOCForge
+2026-12-06T11:03:04.33026Z,jocforge-io,1.2.1,0,0,https://github.com/chyinan/JOCForge,File and provider adapters for the JOCForge encode pipeline
+2026-12-06T11:03:06.659537Z,jocforge-pipeline,1.2.1,0,0,https://github.com/chyinan/JOCForge,Selected-profile encode pipeline over the application owner roots and io adapters
+2026-12-06T11:03:08.516837Z,jocforge,1.2.1,0,0,https://github.com/chyinan/JOCForge,ADM BWF to E-AC-3 JOC encoder
+2026-12-06T11:06:44.839733Z,cortexa-aws-cost-explorer,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COST-EXPLORER service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T11:07:49.704723Z,tsumugi,0.2.1,0,0,https://github.com/HHKK0127/Tsumugi,Tsumugi — a SQLite-backed TODO tracker exposed as a Model Context Protocol (MCP) server
+2026-12-06T11:09:53.835168Z,rtflow-http-flv,0.7.0,0,0,https://github.com/varphone/rtflow,HTTP-FLV and WS-FLV endpoints for rtflow
+2026-12-06T11:09:59.212173Z,bald-codeview-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T11:13:38.709316Z,acola-proto,26.12.0,0,0,https://github.com/soylent-io/acola,"acola's wire format: frames and messages, no I/O"
+2026-12-06T11:13:39.604898Z,acola-tools,26.12.0,0,0,https://github.com/soylent-io/acola,acola's tool presets and the .acola model
+2026-12-06T11:13:41.458799Z,acola-link,26.12.0,0,0,https://github.com/soylent-io/acola,"acola's link: lanes, priority scheduler, pacing, compression and the ssh launcher"
+2026-12-06T11:13:48.100329Z,acola-local,26.12.0,0,0,https://github.com/soylent-io/acola,"acola's client side: tree server, platform layer, predictor and result applier"
+2026-12-06T11:13:50.399126Z,acola-remote,26.12.0,0,0,https://github.com/soylent-io/acola,"acola's agent side: FUSE file system, caches, staging and the remote platform layer"
+2026-12-06T11:14:39.087853Z,openjoc-bitio,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Checked MSB-first bit reader for OpenJOC codec syntax
+2026-12-06T11:16:42.875223Z,cortexa-aws-cost-optimization-hub,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COST-OPTIMIZATION-HUB service client and resource abstractions for cortexa-rust-aws.
