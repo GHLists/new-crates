@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T07:19:59.214267Z,bald-msvc-demangle,1.0.0,0,0,https://github.com/kevinheavey/bald,Microsoft Visual C++ symbol demangling.
+2026-12-06T07:21:05.459657Z,cloudevents-kit,0.0.1,0,0,https://github.com/hupe1980/cloudevents-kit,"Strict, sans-I/O CloudEvents for Rust: typed extensions, receiver profiles, protocol bindings as pure functions and Subscriptions API filters; no_std"
+2026-12-06T07:27:58.564345Z,quantum-agent-harness,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent-harness,Rust agent library with file tools and subagents on Quantum Agent
+2026-12-06T07:29:29.123526Z,freshet-embed,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Freshet's JSON funnel and frozen wire contract: the one entry point the CLI, daemon and every binding call."
+2026-12-06T07:29:52.78655Z,micup-rs,0.1.0,0,0,https://github.com/yestefir/micup.rs,Async Rust SDK for Micup bots
+2026-12-06T07:29:59.908684Z,bald-output-apply-aarch64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T07:30:55.441192Z,rtflow-media,0.7.0,0,0,https://github.com/varphone/rtflow,"Encoded media types, bitstream helpers and container-agnostic demuxing for rtflow"
+2026-12-06T07:31:59.36814Z,rtflow-rtp,0.7.0,0,0,https://github.com/varphone/rtflow,"RTP packetization, depacketization and jitter buffering for rtflow"
+2026-12-06T07:36:59.319652Z,libxpc-sys,0.1.0,0,0,https://github.com/DipityCo/xpc-rs,"Raw FFI bindings to libxpc, generated from the macOS SDK headers"
+2026-12-06T07:37:05.711714Z,xpc,0.1.0,0,0,https://github.com/DipityCo/xpc-rs,Safe bindings to macOS libxpc
+2026-12-06T07:39:58.980255Z,bald-output-clone,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T07:40:43.611253Z,freshet-cli,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"The freshet CLI: what a SQL change must rebuild (models, columns, partitions), as a plan any orchestrator can run."
+2026-12-06T07:41:25.30236Z,rtflow-rtsp,0.7.0,0,0,https://github.com/varphone/rtflow,"RTSP message codec, SDP, ranges, authentication and transport for rtflow"
+2026-12-06T07:44:16.457867Z,xcsp3-rust-parser,0.1.0,0,0,https://github.com/xcsp3team/XCSP3-Rust-Parser,xcsp3-rust-parser is a library that help constraint programming solvers implemented by Rust to read XCSP3 files.
+2026-12-06T07:46:42.210911Z,pnj2k,0.3.0,0,0,https://github.com/AlchemyViewer/pnj2k,"JPEG 2000 Part 1 and HTJ2K decoder and encoder, with Second Life's texture upload profile as an encoder preset"
+2026-12-06T07:46:44.598588Z,pnj2k-capi,0.3.0,0,0,https://github.com/AlchemyViewer/pnj2k,C API of the pnj2k JPEG 2000 codec
+2026-12-06T07:46:45.066973Z,pnj2k-cli,0.3.0,0,0,https://github.com/AlchemyViewer/pnj2k,Command-line tool for the pnj2k JPEG 2000 codec
+2026-12-06T07:50:00.877603Z,bald-output-reloc-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T07:50:36.565629Z,rtflow-srtp,0.7.0,0,0,https://github.com/varphone/rtflow,SRTP/SRTCP contexts and key derivation for rtflow
+2026-12-06T07:51:17.248759Z,freshet-serve,0.3.1,0,0,https://github.com/lucheeseng827/freshet,Freshet as a long-running daemon: a warm project with incremental reparse and a revision-stamped plan-to-commit handoff.
+2026-12-06T07:53:23.525314Z,cortexa-aws-codeguruprofiler,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEGURUPROFILER service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T07:53:41.624241Z,cortexa-aws-codepipeline,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODEPIPELINE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T07:53:53.843468Z,cortexa-aws-codestar-connections,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODESTAR-CONNECTIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T07:54:05.214262Z,cortexa-aws-codestar-notifications,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CODESTAR-NOTIFICATIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T07:54:33.262593Z,cortexa-aws-cognito,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COGNITO service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T07:55:41.53838Z,cortexa-aws-cognito-identity,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COGNITO-IDENTITY service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T07:58:00.735357Z,lib-unknown-lock,0.7.0,0,0,https://github.com/AlbusPhos/lib-unknown,no_std OnceLock / LazyLock / Mutex / RwLock primitives for lib-unknown.
+2026-12-06T07:59:58.718917Z,bald-pdb-model,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T08:01:18.595691Z,toctou,0.1.0,0,0,https://github.com/KarpelesLab/toctou,"Race-free filesystem access: hold directories open, resolve paths under them with a chosen symlink policy, and check what was opened rather than what a path named"
+2026-12-06T08:01:49.329629Z,rtflow-rtcp,0.7.0,0,0,https://github.com/varphone/rtflow,"RTCP compound packets, reception statistics and RTT estimation for rtflow"
+2026-12-06T08:04:48.930157Z,dynaprune,0.1.0,0,0,https://github.com/sriramxdev/dynaprune,"Real-time, camera-agnostic skeletal landmark pruning and kinematic decimation engine"
+2026-12-06T08:05:52.818395Z,cortexa-aws-cognito-sync,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COGNITO-SYNC service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T08:08:47.515362Z,celesta-update,0.0.0,0,0,https://github.com/celesta-studio/Celesta,Placeholder for the Celesta project. The real crate is not published yet.
+2026-12-06T08:09:59.973267Z,bald-pe-export,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T08:10:59.607327Z,rtflow-framing,0.7.0,0,0,https://github.com/varphone/rtflow,RTSP control-connection framing (messages and interleaved frames) for rtflow
+2026-12-06T08:12:55.606702Z,atsam4c32e-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4C32E microcontroller
+2026-12-06T08:12:56.549689Z,atsam4ec-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for ATSAM4E8C and ATSAM4E16C microcontrollers
+2026-12-06T08:12:56.938994Z,atsam4ee-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for ATSAM4E8E and ATSAM4E16E microcontrollers
+2026-12-06T08:12:57.178174Z,atsam4lc-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,"Peripheral access crate for ATSAM4LC2, ATSAM4LC4, and ATSAM4LC8 microcontrollers"
+2026-12-06T08:12:57.417479Z,atsam4ls-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,"Peripheral access crate for ATSAM4LS2, ATSAM4LS4, and ATSAM4LS8 microcontrollers"
+2026-12-06T08:15:57.701006Z,cortexa-aws-comprehend,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COMPREHEND service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T08:16:16.621655Z,atsam4cms16c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMS16C microcontroller
