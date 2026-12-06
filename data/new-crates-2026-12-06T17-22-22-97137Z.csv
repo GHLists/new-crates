@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T16:22:39.839069Z,vf_argument-derive,0.1.0,0,0,,Derive macros for the vf_argument crate
+2026-12-06T16:22:56.748472Z,vf_argument-res,0.1.0,0,0,,Built-in translations of vf_argument's help and error texts (14 languages)
+2026-12-06T16:23:43.497067Z,mellow-ui-icons,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,Built-in SVG icons and icon component for mellow-ui
+2026-12-06T16:24:55.458346Z,lairport-laravel,0.0.0,0,0,,Reserved for Lairport.
+2026-12-06T16:25:12.365485Z,nativeview-tables,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Core data-oriented `NvTable` definitions (layout, visual, typography, interaction, overlays, semantics)."
+2026-12-06T16:25:38.335397Z,cortexa-aws-elasticache,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELASTICACHE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T16:26:45.422372Z,vf_argument,0.1.0,0,0,,An argument parser with commands defined at runtime or at compile time
+2026-12-06T16:27:03.558351Z,vf_argument-console,0.1.0,0,0,,"Line editing, history and tab completion for in-app consoles built with vf_argument"
+2026-12-06T16:27:07.922145Z,ctok-rs,0.1.3,0,0,https://github.com/StevenTran0410/ctok-rs,"Exact Rust port of ctok's offline Claude token counter, with Python bindings"
+2026-12-06T16:27:16.468347Z,vf_argument-json,0.1.0,0,0,,Save vf_argument command definitions to JSON and load them back
+2026-12-06T16:30:01.9434Z,frob-mirror,0.533.4,0,0,https://github.com/lognd/frob,"Tracker mirror for frob: marker keyring, identity and sync."
+2026-12-06T16:30:03.164471Z,bald-output-gdb-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T16:31:15.926546Z,projfs-rs,0.5.0,0,0,https://github.com/brmmm3/projfs-rs,"A safe, idiomatic Rust library for the Windows Projected File System (ProjFS)"
+2026-12-06T16:31:43.627537Z,genet-scripted,0.2.0,0,0,https://github.com/servo/servo,Host-neutral scripted document tier over interchangeable JavaScript engines.
+2026-12-06T16:31:45.583337Z,genet-documents,0.1.0,0,0,https://github.com/merely-made/genet,"Genet's retained document sessions — the Livery and scripted HTML lanes as session engines (2026-07-10 session-engines plan), with the local-scheme resource fetcher. The reader and smolweb lanes are…"
+2026-12-06T16:34:09.364598Z,cue-netrender,0.1.2,0,0,https://github.com/merely-made/wgpu-cue,Netrender scene jobs and CPU or hybrid frames for Cue hosts
+2026-12-06T16:34:09.880655Z,cue-weld,0.1.2,0,0,https://github.com/merely-made/wgpu-cue,CEF browser surfaces on a Cue host device
+2026-12-06T16:34:10.514823Z,mellow-ui-theme,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,"Theming, palettes, and component styles for mellow-ui"
+2026-12-06T16:34:12.463511Z,nexus-review,0.1.1,0,0,https://github.com/caniko/nexus,Read-only web and JSON views for scientific review results
+2026-12-06T16:35:11.403321Z,nativeview-text-input,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Standalone opt-in NV text-input capability module: nv.text_input table, TextInputEvent, InputKind, InputMode, AutofillHint, and cross-language host foundations."
+2026-12-06T16:35:42.489874Z,laravel-admin,0.1.0,0,0,https://github.com/Majkie/laravel-admin,"An admin panel for Laravel for Rust: resources, forms, tables, actions, dashboards, auth and multi-tenancy, rendered with Inertia and React."
+2026-12-06T16:35:45.052856Z,cortexa-aws-elasticsearch-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELASTICSEARCH-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T16:35:54.769972Z,genet-cue,0.1.0,0,0,https://github.com/merely-made/genet,Retained Genet Livery documents as a Cue engine on the host's wgpu device.
+2026-12-06T16:37:00.516247Z,spate-object-store,0.5.0,0,0,https://github.com/spate-etl/spate,The object_store client builder that the Spate pipeline framework's object-storage connectors share. This release reserves the name and holds no code. Applications should depend on the `spate` facade…
+2026-12-06T16:37:43.261071Z,tefas,1.0.0-rc.2,0,0,https://github.com/develooper1994/tefas-cli,Client library for Turkish investment fund data from tefas.gov.tr
+2026-12-06T16:37:44.966016Z,tefas-cli,1.0.0-rc.2,0,0,https://github.com/develooper1994/tefas-cli,"Command line tool, HTTP API and MCP server for tefas.gov.tr fund data"
+2026-12-06T16:38:12.620353Z,iocc-bus,0.1.0,0,0,https://github.com/Thiapalm/iocc,Client for the iocc TUI device broker
+2026-12-06T16:38:19.832243Z,vf_setting-derive,0.1.0,0,0,,"Derive macros for the vf_setting crate: settings from structs, choices from enums"
+2026-12-06T16:38:22.151039Z,iocc,1.3.0,0,0,https://github.com/Thiapalm/iocc,This is a command line tool for communicating with I2C devices connected to the USBIOExtender
+2026-12-06T16:39:31.834062Z,abacus-flags-client,0.1.0,0,0,https://github.com/loggerheads-with-binary/abacus,"Client-side SDK for abacus feature flags: evaluate flags, no admin actions."
+2026-12-06T16:40:04.073703Z,bald-output-io,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T16:40:34.827718Z,vf_setting-res,0.1.0,0,0,,"Built-in translations of vf_setting's texts: setting kinds, validation errors, values (14 languages)"
+2026-12-06T16:40:54.965198Z,crunk-scene,0.533.4,0,0,https://github.com/lognd/frob,"crunk's scene dialect: restricted HTML and CSS with data-id and component tags, parsed through the gob adapters, and the SCENE001 unsupported-property check."
+2026-12-06T16:44:41.809991Z,mellow-ui-components,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,Built-in themed UI components for mellow-ui
+2026-12-06T16:45:12.206166Z,nativeview-toggle,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Accessible toggle and switch component primitives and table schemas for Native View Engine.
+2026-12-06T16:45:38.623674Z,cortexa-aws-elb-proxy,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELB-PROXY service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T16:46:11.875738Z,latticegate-ct-grind,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,Valgrind memcheck client requests for constant-time taint testing: mark memory as secret (undefined) or public (defined). A no-op outside Valgrind. Test tooling for the latticegate primitives.
+2026-12-06T16:46:14.381664Z,latticegate-keccak,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"FIPS 202 SHA-3 and SHAKE in safe, dependency-minimal, no_std Rust. Foundation of the latticegate ML-KEM and ML-DSA implementations."
+2026-12-06T16:46:21.946465Z,latticegate-policy,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"Named, versioned, machine-checkable post-quantum migration policy profiles (CNSA 2.0, NIST, EU hybrid, web) with an algorithm registry, a dated decision engine and token size budgets. Contains no cry…"
+2026-12-06T16:46:25.559472Z,latticegate-rng,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"Minimal fallible random-source trait and an operating-system implementation, used by the latticegate ML-KEM and ML-DSA implementations."
+2026-12-06T16:46:27.286092Z,frob-doc,0.533.4,0,0,https://github.com/lognd/frob,frob doc remap: the docs/MOVED.toml relocation map and the rewrite of citations that point at moved docs.
+2026-12-06T16:46:27.674751Z,latticegate-ct,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"Constant-time selection and comparison helpers in safe, dependency-free, no_std Rust, used by the latticegate ML-KEM and ML-DSA implementations."
+2026-12-06T16:49:31.700132Z,vf_setting,0.1.0,0,0,,"Application settings: typed values with defaults and validation, groups, dependencies, change events, translation and saving in any format"
+2026-12-06T16:52:55.755156Z,tenorquant-core,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Foundational scalars, forward/adjoint automatic differentiation, dates, calendars, schedules, and numerical solvers for TenorQuant."
+2026-12-06T16:52:57.117448Z,tenorquant-data,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Reference-data catalogues, content-hashed market snapshots, fixing history, and versioned data schemas for TenorQuant."
+2026-12-06T16:52:58.765015Z,tenorquant-market,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Immutable generic markets, curves, FX and CSA routing, SABR/SSVI volatility surfaces, and topological solver chains for TenorQuant."
+2026-12-06T16:53:00.393928Z,tenorquant-pricing,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Scalar-generic products, causal payoff DSL, and shared Fourier, tree, ADI PDE, and LSMC Monte Carlo engines for TenorQuant."
+2026-12-06T16:53:02.317819Z,tenorquant-commodity,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Commodity conventions, seasonal/basis forward curves, linear/Asian/spread derivatives, and forward-curve models for TenorQuant."
+2026-12-06T16:55:09.989454Z,mellow-ui-router,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,In-memory component router for mellow-ui
+2026-12-06T16:55:12.043181Z,nativeview-engine,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Framework-agnostic scene engine traits, hot-reload cdylib loader, and Frame-0 snapshot codecs."
+2026-12-06T16:55:20.406881Z,preader,1.0.1,0,0,https://github.com/eredotpkfr/preader,A file reader that tracks read percentage and manages read state
+2026-12-06T16:55:37.191759Z,cortexa-aws-elbv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELBV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T16:56:34.46343Z,latticegate-mldsa,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"ML-DSA (FIPS 204) signatures in safe, allocation-free, no_std Rust: ML-DSA-44/65/87, HashML-DSA and external mu. Unaudited."
+2026-12-06T16:56:38.090757Z,gob-frameworks,0.533.4,0,0,https://github.com/lognd/frob,"Framework registry, per-workspace detection, routes and entrypoints for the frob goblins."
+2026-12-06T16:57:42.096385Z,tenorquant-rates,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Interest-rate and inflation conventions, RFR/OIS and bond products, swaption/caplet/CMS volatility, and term-structure models for TenorQuant."
+2026-12-06T16:58:40.613733Z,vf_setting-egui,0.1.0,0,0,,"A settings menu for egui, built from vf_setting definitions"
+2026-12-06T16:59:07.815621Z,scant,0.1.0,0,0,https://github.com/sheduxdevworks/scant,"Token-lean code search for AI coding agents. Capped, grouped output, optional in-memory index daemon."
+2026-12-06T17:00:30.067739Z,bald-pdb-linker,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T17:00:41.888894Z,bald-pdb-msf-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T17:01:50.886368Z,static_vector,0.6.1,0,0,https://github.com/andreiavrammsd/static_vector.rs,"A no-std, stack-allocated vector with fixed capacity and dynamic length"
+2026-12-06T17:02:25.12794Z,xzc-study-abroad-audit,0.1.0,0,0,https://github.com/xzcacademic/xzc-study-abroad-audit-tool,"Zero-dependency Rust library & CLI for auditing China study-abroad agency contracts (12-item risk score), 2026-2027 5-region fee benchmarks, and PRC Civil Code Art. 496-498 / 12315 refund compliance."
+2026-12-06T17:03:02.732178Z,rsfusion_macros,0.1.0,0,0,,"Procedural macros for rsfusion, the reactive native UI framework for Rust"
+2026-12-06T17:03:05.621217Z,cue-scry,0.1.2,0,0,https://github.com/merely-made/wgpu-cue,System WebView surfaces through Scry on a Cue host device
+2026-12-06T17:03:18.178879Z,rsfusion,0.1.0,0,0,,Reactive native look & feel UI framework for Rust with a XUL-like declarative DSL
+2026-12-06T17:05:12.633051Z,nativeview-image,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Standalone opt-in NV image capability module: nv.image table, nv.res.image_src resource, IMAGE_CACHE_POLICY, bounded LRU image cache, pure-Rust PNG/data-URI decoder, and nv_image_cache_* C ABI."
+2026-12-06T17:05:36.94852Z,mellow-ui-devtools,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,Optional runtime inspector and devtools window for mellow-ui
+2026-12-06T17:05:42.227006Z,cortexa-aws-elementalinference,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELEMENTALINFERENCE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T17:06:41.120741Z,latticegate-mlkem,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"ML-KEM (FIPS 203) key encapsulation for ML-KEM-512, ML-KEM-768 and ML-KEM-1024 in safe, allocation-free, no_std Rust. Unaudited; not FIPS 140-3 validated."
+2026-12-06T17:07:12.292792Z,grimble-ci,0.533.4,0,0,https://github.com/lognd/frob,The CI and DK rule families: owned policy and consistency rules over GitHub Actions workflows and Dockerfiles.
+2026-12-06T17:09:30.351108Z,tenorquant-credit,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"ISDA credit default swaps, survival curves, risky bonds, dated indices, CDS options, and Gaussian-copula tranches for TenorQuant."
+2026-12-06T17:10:03.281462Z,bald-pe-guid,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T17:10:25.37813Z,computemesh,1.2.0,0,0,https://github.com/Marioiubas/computemesh,"Turn the computers you own into a personal compute cluster: a hardware-aware, fault-tolerant job scheduler."
+2026-12-06T17:11:57.531857Z,esp-csi-cli-rs,0.10.2,0,0,https://github.com/csi-rs/esp-csi-cli-rs,"Interactive firmware CLI for Wi-Fi Channel State Information (CSI) collection on ESP32, ESP32-C3, ESP32-C5, ESP32-C6 and ESP32-S3, built on esp-csi-rs"
+2026-12-06T17:14:25.497769Z,just-kit-claude-code,0.2.0-canary.0,0,0,https://github.com/justAnArthur/just-kit,"Run the `claude` CLI as a stream-json session: find it, clean its env, build its args, parse its events, stop its process group."
+2026-12-06T17:15:11.770585Z,nativeview-mdx,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Zero-runtime-JS Markdown/MDX parser, frontmatter validator, and AST renderer for Native View Engine."
+2026-12-06T17:16:02.681777Z,mellow-ui,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,A reactive Rust GUI library with JSX-style views and a wgpu-backed renderer
+2026-12-06T17:16:35.117647Z,cortexa-aws-emr,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EMR service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T17:16:49.331004Z,latticegate,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"Algorithm-agile post-quantum core: runtime-selected ML-DSA and ML-KEM, hybrid key establishment (X25519MLKEM768, X-Wing), PKCS#8 / SubjectPublicKeyInfo / PEM key encodings, and a truthful report of t…"
+2026-12-06T17:17:29.403833Z,grimble-lints,0.533.4,0,0,https://github.com/lognd/frob,"Syntactic detectors behind grimble's universal lint rules: host-path portability (PATH001-PATH003), clock discipline (TIME001-TIME002) for Rust and Python, swallowed errors (ERR001-ERR003) for Rust,…"
+2026-12-06T17:19:04.787459Z,ic-observability,0.1.0,0,0,https://github.com/dragginzgame/ic-observability,Shared bounded operational counters and logs for canisters
+2026-12-06T17:20:00.328135Z,bald-pe-pdb-chunks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
