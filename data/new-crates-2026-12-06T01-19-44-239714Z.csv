@@ -1,0 +1,32 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T00:20:01.810912Z,bald-script-targets,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T00:21:36.926906Z,ic-frodokem,0.7.0,0,0,https://github.com/nervosys/IronCrypto,"FrodoKEM-1344 (SHAKE and AES), post-quantum key encapsulation from plain LWE, for IronCrypto; checked against the designers' known-answer tests, not FIPS approved, for use in a hybrid only"
+2026-12-06T00:24:40.925979Z,lactea-host,0.3.3,0,0,https://github.com/M0Rf30/lactea,"Host-side helpers for embedding lactea: directory texture provider, image decoding, headless GPU setup, non-blocking frame read-back, rendering on the host's own Vulkan or Metal device, WAV reading."
+2026-12-06T00:27:10.1046Z,tinymem,0.1.0,0,0,https://github.com/OpenServoCore/tinymem,"Small memcpy, memmove, memset, memcmp and bcmp for bare-metal targets."
+2026-12-06T00:27:19.767026Z,control-table-derive,0.1.0,0,0,https://github.com/OpenServoCore/control-table,Derive macros for the control-table crate.
+2026-12-06T00:27:23.208193Z,control-table,0.1.0,0,0,https://github.com/OpenServoCore/control-table,"A no_std register table derived from plain structs, shared by a control loop and a host protocol without a lock."
+2026-12-06T00:28:25.919627Z,dyffr,0.0.1,0,0,https://github.com/dyffr/dyffr,"Stateless state-sync SDK for decoupled, concurrent callers over stdio and JSON-RPC (CLI + MCP transports). Name-reservation placeholder release; see the repository."
+2026-12-06T00:29:58.761502Z,bald-section-class,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T00:32:15.654994Z,seikika-connect-core,0.6.0,0,0,https://github.com/seikika/seikika,"Seikika: the connector control channel's rules without I/O (command hub, session framing, validation hints, reconciliation, backoff, conformance kit and a deterministic simulation). The server and th…"
+2026-12-06T00:36:20.792293Z,voxglyph,0.2.0,0,0,https://github.com/michelabboud/voxglyph,"Reusable Rust 3D SDF talking-avatar library and CLI with parallel Rayon raymarching, ASCII/Half-Block HD/Braille/RGBA rendering, liquid morphing, FFT lip-sync, pluggable TTS, and embeddable Axum stud…"
+2026-12-06T00:39:34.812251Z,seikika-meta-signals,0.6.0,0,0,https://github.com/seikika/seikika,"The meta-scoring package's signals about a portal's standards, as NDJSON records: criteria a check could decide, compound questions, criteria every assessment passes, and the meta cards' committed le…"
+2026-12-06T00:39:43.690281Z,tensgrammar,0.2.0,0,0,https://github.com/tenslib/tensgrammar,"Grammars (GBNF) and JSON schemas that hold a language model's output to a form: which tokens may come next, matched by code point or token, compatible with llama.cpp."
+2026-12-06T00:39:51.356671Z,seikika-connector-tokei,0.6.0,0,0,https://github.com/seikika/seikika,"Seikika connector that counts code, comments and blank lines per language with the tokei library."
+2026-12-06T00:39:58.907576Z,bald-veneer-routes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T00:48:20.631721Z,capcli,0.1.0,0,0,https://github.com/capcli/capcli,Placeholder crate reserving the 'capcli' name. The real CLI lives at https://github.com/capcli/capcli
+2026-12-06T00:50:18.45516Z,vito-macros,0.1.0,0,0,https://github.com/zerotrait/vito,Macros for the Vito web framework.
+2026-12-06T00:52:10.778045Z,bald-version-script-lex,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T00:52:20.535882Z,vito-db,0.1.0,0,0,https://github.com/zerotrait/vito,Database support for the Vito web framework.
+2026-12-06T00:53:25.493768Z,vito-openapi,0.1.0,0,0,https://github.com/zerotrait/vito,OpenAPI documents and API docs for the Vito web framework.
+2026-12-06T00:53:36.702722Z,vito-ui,0.1.0,0,0,https://github.com/zerotrait/vito,Pages rendered with Svelte and Vite for the Vito web framework.
+2026-12-06T00:53:59.748697Z,vito,0.1.0,0,0,https://github.com/zerotrait/vito,"A small, friendly web framework for Rust, built on axum."
+2026-12-06T00:56:23.406932Z,mdtohtml-cli,0.5.1,0,0,https://github.com/Kz1wg/mdtohtml,"Turn project Markdown (specs, design notes, decision logs) into standalone HTML that is easy to read — tables, math, Mermaid diagrams, table of contents, and links between documents"
+2026-12-06T00:57:04.465437Z,laravel-cookie-consent,0.1.0,0,0,https://github.com/laravel-rust/crates,"A cookie consent banner for Laravel Rust: one include in your layout, with the visitor's answer available on the server"
+2026-12-06T00:59:59.924243Z,bald-version-wildcards,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T01:02:44.709004Z,dma-buffers,0.1.0,0,0,https://github.com/OpenServoCore/dma-buffers,Ring and queue buffers for DMA transfers on small microcontrollers.
+2026-12-06T01:03:37.937808Z,rogrid,0.6.0,0,0,https://github.com/RoGrid-HQ/rogrid,"Next.js for Luau Roblox games — typed RPC, zero boilerplate, automatic runtime validation"
+2026-12-06T01:04:27.498141Z,knowledge-architect-history,0.0.0,0,0,https://github.com/teoboutin/knowledge-architect,"Placeholder of a crate of knowledge-architect, published at its next release"
+2026-12-06T01:07:26.347668Z,osc-protocol,0.1.0,0,0,https://github.com/OpenServoCore/osc-protocol,OpenServoCore servo bus protocol: builders and in-place parsers for OSC protocol frames. It takes no locks and has no required dependencies.
+2026-12-06T01:09:59.065658Z,bald-vfs-overlay,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T01:15:59.542872Z,issy-macros,0.2.0,0,0,https://github.com/almanaculum/issy,Procedural macro implementation for the Issy frontend
+2026-12-06T01:18:54.887143Z,arc-gpui-component,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Arc-rs maintained fork: GPUI Component: the styled component library of GPUI Kit, with 60+ desktop UI components for GPUI."
