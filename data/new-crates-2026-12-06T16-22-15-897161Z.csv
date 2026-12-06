@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T15:19:58.934366Z,bald-macho-tbd-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T15:20:34.224995Z,bat-registry,1.0.3,0,0,https://github.com/matiasbn/bat-cli.git,"The window a drawing looks at the project's persisted state through: the Miro registry and the EVM project state, and nothing else"
+2026-12-06T15:21:39.100262Z,bat-board,1.0.3,0,0,https://github.com/matiasbn/bat-cli.git,"The drawing layer: screenshots, layout, and everything that talks to Miro"
+2026-12-06T15:25:12.719005Z,nativeview-http-hyper,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Thin Hyper HTTP/1.1 + HTTP/2 server adapter (tower_service::Service mountable in Axum) and native HTTP/1.1 client Transport for nativeview-server / nativeview-rpc.
+2026-12-06T15:25:43.765222Z,cortexa-aws-ecr-public,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ECR-PUBLIC service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T15:29:58.998416Z,bald-merge-radix,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T15:34:01.420334Z,shdn,0.35.2,0,0,https://github.com/ksevelyar/shodan,A console agent built around switchable system prompts
+2026-12-06T15:35:11.581738Z,nativeview-http-wasip2,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Thin wasi:http/incoming-handler edge/serverless adapter and compact wasi:io/poll reactor for nativeview-server.
+2026-12-06T15:36:15.037546Z,cortexa-aws-efs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EFS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T15:39:23.396213Z,redu-sandbox-sdk,0.1.1,0,0,https://github.com/redu-cloud/redu-sandbox-sdk-rust,Rust client for the redu.cloud API: sandboxes.
+2026-12-06T15:39:25.029181Z,uniji-protocol,0.1.0,0,0,https://github.com/non-identifie/uniji,"Wire types for the Uniji protocol, an extension of the Agent Client Protocol"
+2026-12-06T15:39:46.967679Z,oxdall,0.1.0,0,0,https://github.com/bowerbird-si/oxdall,"Rust port of github.com/linuxserver/Heimdall: self-hosted application dashboard for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T15:40:00.908226Z,bald-output-apply-aarch64-rare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T15:40:48.023404Z,apple-imageio,0.1.0,0,0,https://github.com/yaroslav/apple-imageio,"HEIC and every other picture macOS reads, decoded by Apple's ImageIO, its frameworks loaded at the first call instead of linked"
+2026-12-06T15:41:11.885093Z,energyzero,0.1.0-alpha.1,0,0,https://github.com/Baspa/energyzero-rs,Unofficial async client for EnergyZero's dynamic electricity and gas prices in the Netherlands
+2026-12-06T15:45:10.974941Z,nativeview-http-web,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Minimal-WASM browser FetchTransport, BrowserClock, and visibility/online lifecycle bridge for nativeview-rpc and nativeview-query."
+2026-12-06T15:45:36.201588Z,mug,0.0.0,0,0,https://github.com/shenghaiyang/mug,A lightweight Homebrew GUI manager.
+2026-12-06T15:46:00.771087Z,cortexa-aws-eks,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EKS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T15:49:19.736846Z,boltz-redis,0.1.0,0,0,https://github.com/boltz-one/rust,"Redis building blocks: pooled async connections, JSON cache with single-flight loading, distributed lock, rate limiter, pub/sub invalidation, dedupe and stream batch buffer"
+2026-12-06T15:50:53.614657Z,orionrs-graphql,5.0.4,0,0,https://github.com/orionjs/orionjs,"GraphQL for orionrs on async-graphql, answered like @orion-js/graphql (Apollo Server): Orionjs errors, CSRF prevention, status codes and the AutoForm params query"
+2026-12-06T15:55:10.861971Z,nativeview-island,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Lazy interactive island boundary primitives for streaming SSR and partial hydration.
+2026-12-06T15:55:13.303177Z,base32-key,1.0.0,0,0,https://github.com/ducminhquan/base32-key,"Human-friendly Base32 keys with a check digit per group (222ET-3ZZGN): per-group errors, typo suggestions, HMAC-signed keys and key templates for vouchers"
+2026-12-06T15:55:40.087457Z,cortexa-aws-eks-auth,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EKS-AUTH service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T15:56:24.742972Z,wings-analysis,0.0.4,0,0,https://github.com/wsafight/wings,Dependency-free static analysis helpers for the Wings toolchain
+2026-12-06T15:56:41.267237Z,owlspace-types,0.0.0,0,0,https://github.com/owlfoundry/owlspace,"Public and internal HTTP DTOs, WebSocket envelopes, and OpenAPI contracts for OwlSpace"
+2026-12-06T15:57:25.239292Z,owlspace-client,0.0.0,0,0,https://github.com/owlfoundry/owlspace,Typed HTTP and WebSocket client for OwlSpace
+2026-12-06T15:57:53.038823Z,owlspace-cli,0.0.0,0,0,https://github.com/owlfoundry/owlspace,"CLI, Machine daemon, and local MCP entrypoint for OwlSpace"
+2026-12-06T15:57:53.694894Z,bald-output-apply-arm,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T15:58:41.610672Z,atticdb-sys,0.4.0,0,0,https://github.com/Clawdlinux/atticdb,Safe wrappers over the Win32 calls AtticDB needs. Empty on other targets.
+2026-12-06T15:58:45.878577Z,owlspace-server,0.0.0,0,0,https://github.com/owlfoundry/owlspace,"OwlSpace Rust Gateway, Core, scheduler, and embedded PWA server"
+2026-12-06T15:58:46.28873Z,atticdb-tape,0.4.0,0,0,https://github.com/Clawdlinux/atticdb,The append-only log under AtticDB: fsync-acked segments with CRC-checked records.
+2026-12-06T15:58:55.628967Z,atticdb-core,0.4.0,0,0,https://github.com/Clawdlinux/atticdb,"The AtticDB engine: sessions, keyed facts with revision history, and word search over a durable log."
+2026-12-06T15:59:07.240935Z,atticdb,0.4.0,0,0,https://github.com/Clawdlinux/atticdb,"Local, durable memory for coding agents. An MCP server and CLI that wires into Copilot, Claude Code and Codex."
+2026-12-06T15:59:54.125477Z,retake,0.1.0,0,0,https://github.com/simdugas/retake,Record real LLM API exchanges and replay them deterministically in tests
+2026-12-06T15:59:59.175817Z,bald-output-debug-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T16:05:10.696656Z,nativeview-media-fit,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Zero-platform-dependency shared ImageFit, ImageSampling, and pure media placement/sampling math."
+2026-12-06T16:05:35.935429Z,cortexa-aws-elastic-beanstalk,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELASTIC-BEANSTALK service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T16:10:02.108081Z,bald-output-debug-split,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T16:13:15.329545Z,mellow-ui-core,0.1.0,0,0,https://git.flufi.uk/Mellow-UI/mellow,"Reactive runtime, signals, hooks, and component tree for mellow-ui"
+2026-12-06T16:14:07.133672Z,csvwalker,0.1.0,0,0,https://github.com/yaroslav/csvwalker,"Read CSV and TSV files of any size without loading them: find the separator and header, jump to any record at once, and walk the file to number every record"
+2026-12-06T16:15:11.707318Z,nativeview-resources,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Zero-copy external-frame lease/hub primitives and OS memory-pressure types for Native View Engine.
+2026-12-06T16:15:36.658502Z,cortexa-aws-elastic-load-balancing,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ELASTIC-LOAD-BALANCING service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T16:18:15.227322Z,gob-pattern,0.533.4,0,0,https://github.com/lognd/frob,"The declarative rule engine over U terms: rules/*.grl.toml with kind, role, callee, all, any, not, inside and has, one rule file for every language."
+2026-12-06T16:18:35.711363Z,gob-fix,0.533.4,0,0,https://github.com/lognd/frob,"Fix engine shared by frob, grimble and crunk: edits, tiers, overlap resolution, dry-run diff, atomic write, journal."
+2026-12-06T16:18:37.720428Z,grimble-verdict,0.533.4,0,0,https://github.com/lognd/frob,The verdict a grimble rule pass returns before the product interns its span; shared by the architecture and CI passes.
+2026-12-06T16:19:20.383677Z,grimble-vet,0.533.4,0,0,https://github.com/lognd/frob,"Dependency vetting: Cargo.lock delta, vet allowlist, offline RustSec advisory snapshot, duplicate versions."
+2026-12-06T16:19:39.374842Z,frob-metrics,0.533.4,0,0,https://github.com/lognd/frob,"frob metrics: velocity, capacity, points remaining, throughput, cycle and lead time percentiles and log-normal cost per point, as pure functions."
+2026-12-06T16:20:01.952856Z,bald-output-eh-reloc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T16:20:22.203578Z,rupple_diagnostics,0.1.0,0,0,https://github.com/thecybro/rupple,Diagnostics crate for the rupple language
+2026-12-06T16:21:27.059063Z,necroassembler,0.9.0,0,0,https://github.com/rdeioris/necroassembler,A framework for building assemblers for old CPUs and consoles
+2026-12-06T16:21:36.138633Z,necro-cli,0.9.0,0,0,https://github.com/rdeioris/necroassembler,Command line front end for necroassembler
