@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T18:20:56.118746Z,cargo-crucible,0.1.1,0,0,https://github.com/cruciblerust/crucible,"One agent-first loop for Laravel for Rust: tests, framework analysis, one report."
+2026-12-06T18:24:08.695358Z,ecies_pqc,0.1.0,0,0,https://github.com/normano/xs_ecies,"Post-quantum public-key encryption: HPKE with X-Wing (ML-KEM-768 + X25519) or ML-KEM, HKDF-SHA256 and AES-256-GCM."
+2026-12-06T18:25:12.336848Z,nativeview-reactive,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"NodeStore-native fine-grained reactive kernel (Signal, Memo, Effect, Scope, and StateSlab) for NativeView"
+2026-12-06T18:26:20.716198Z,cortexa-aws-firehose,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FIREHOSE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T18:27:52.402627Z,vito-inertia,0.1.0,0,0,https://github.com/zerotrait/vito,Pages rendered with Svelte and Vite for the Vito web framework.
+2026-12-06T18:28:41.783975Z,candura,0.0.0,0,0,,Nome reservado para o projeto Candura (SDK de agentes com kernel em Rust). Ainda sem código publicado.
+2026-12-06T18:28:44.777365Z,candura-kernel,0.0.0,0,0,,Nome reservado para o projeto Candura (SDK de agentes com kernel em Rust). Ainda sem código publicado.
+2026-12-06T18:28:49.725121Z,candura-lake,0.0.0,0,0,,Nome reservado para o projeto Candura (SDK de agentes com kernel em Rust). Ainda sem código publicado.
+2026-12-06T18:29:17.570678Z,crunk-rules,0.533.4,0,0,https://github.com/lognd/frob,"crunk's rule registry: family metadata, release severities, [lint] severity resolution, crunk:waive waivers and WAIVE001."
+2026-12-06T18:35:13.024314Z,nativeview-rpc-wire,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Multiplexed binary RPC transport and real-time server-push Tag64 invalidation hub over nativeview-wire (QUIC, HTTP/3 WebTransport, WSS) with sans-I/O wasm32-clean wire codec."
+2026-12-06T18:36:10.040877Z,cortexa-aws-fis,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FIS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T18:38:55.64049Z,palette_array,0.1.0,0,0,https://github.com/larsraph/palette,Fixed-length palette arrays with packed indices and concurrent access
+2026-12-06T18:41:17.42909Z,grimble-arch,0.533.4,0,0,https://github.com/lognd/frob,"The architecture rules CYCLE, LARGE and DEAD over the symbol graph: import cycles, oversized units and unreferenced private units."
+2026-12-06T18:41:58.399845Z,qtv-crypto,0.6.5,0,0,https://github.com/Quantova/Q-Crypto,"The post quantum cryptography crate for the Quantova stack, with ML-KEM-768 and ML-KEM-1024, ML-DSA-65 and ML-DSA-87, SLH-DSA, SHA-3 and SHAKE, SHA-384 and SHA-512, written from scratch to the FIPS s…"
+2026-12-06T18:42:59.859324Z,bald-wasm-type-check,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T18:43:13.646625Z,bald-codeview-incremental,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T18:43:26.61895Z,bald-elf-equiv,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T18:44:22.892421Z,jsonapi_openapi_derive,0.1.0,0,0,https://github.com/rankitbishnoi/jsonapi_core,Derive macro for jsonapi_openapi
+2026-12-06T18:44:34.664747Z,jsonapi_openapi,0.1.0,0,0,https://github.com/rankitbishnoi/jsonapi_core,OpenAPI 3.1 schemas for jsonapi_core resources (utoipa)
+2026-12-06T18:45:12.54528Z,nativeview-accessibility,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Platform-agnostic AccessKit accessibility tree projection, incremental diffing, and action translation over NodeStore for Native View Engine"
+2026-12-06T18:46:23.851733Z,cortexa-aws-fms,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FMS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T18:46:30.359696Z,crunk-fix,0.533.4,0,0,https://github.com/lognd/frob,"crunk fix: Tier A autofix engine over gob-fix (stylesheet sites only, atomic, dry-run identical to the real run)."
+2026-12-06T18:46:57.388365Z,strait,0.0.1,0,0,https://github.com/strait-sync/strait,"Continuous synchronization between Git forges (GitHub, GitLab, Forgejo...)"
+2026-12-06T18:49:33.998466Z,tower-http-access-authorizers,0.0.2,0,0,https://github.com/Jankbyte/tower-http-access,Collection of common authorizers
+2026-12-06T18:50:57.308555Z,vf_audio,0.1.0,0,0,,"Cross-platform audio playback and recording on any device, in mono, stereo or surround, with multi-channel buffers and device events through vf_event"
+2026-12-06T18:50:57.944541Z,vf_audio-dsp,0.1.0,0,0,,"DSP building blocks for vf_audio: FFTs and windows, biquad filters, delay lines, smoothing and level conversions; realtime-safe and dependency-free"
+2026-12-06T18:51:00.00974Z,vf_audio-file,0.1.0,0,0,,"Load and save audio files (WAV, AIFF, FLAC; MP3, Ogg Vorbis and AAC through symphonia) as vf_audio sounds, or stream them frame by frame"
+2026-12-06T18:51:02.442881Z,vf_audio-player,0.1.0,0,0,,"Play sounds, files and generated audio on vf_audio devices: a lock-free mixer with per-voice volume, pan, speed and resampling"
+2026-12-06T18:51:04.26138Z,vf_audio-analysis,0.1.0,0,0,,"Audio analysis for vf_audio: FFT, spectrum analyzers, peak/RMS/LUFS meters and loudness normalization"
+2026-12-06T18:54:15.206584Z,begonia,0.0.0,0,0,,Efficient and portable storage (and analysis) for population-scale omics
+2026-12-06T18:55:11.258128Z,nativeview-backend-headless,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Deterministic headless rendering and semantic/layout inspection backend for Native View Engine.
+2026-12-06T18:56:19.360965Z,cortexa-aws-forecast,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FORECAST service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T18:56:51.537745Z,gob-product,0.533.4,0,0,https://github.com/lognd/frob,"The Product trait and the generic check, doctor and workspace verbs every goblin binary instantiates."
+2026-12-06T18:58:01.02907Z,chessdb,0.1.0,0,0,https://github.com/itshak/chessdb,"Storage-independent chess database query semantics, native execution primitives and interoperable Rust APIs."
+2026-12-06T18:59:52.238179Z,tower-http-access-basic,0.0.1,0,0,https://github.com/Jankbyte/tower-http-access,HTTP Basic authentication for Tower HTTP Access
+2026-12-06T19:01:21.193226Z,vf_audio-fx,0.1.0,0,0,,"Audio effects for vf_audio-player sources: reverb (Freeverb and convolution), filters and EQ, dynamics (also multiband), distortion, bitcrusher, fades, time stretching, pitch and frequency shifting,…"
+2026-12-06T19:04:30.780921Z,laravel-rust-html-to-markdown-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-html-to-markdown,"Rust port of league/html-to-markdown: extensible HTML to Markdown converter for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T19:04:33.673121Z,laravel-rust-html-to-markdown,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-html-to-markdown,"Rust port of league/html-to-markdown: extensible HTML to Markdown converter for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T19:05:13.636318Z,nativeview-interop,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Shared theme context, CRDT document primitives, channel bus, and surface interop for Native View Engine."
+2026-12-06T19:05:16.707911Z,bald-elf-replace-arch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:05:24.826683Z,bald-elf-replace-dso,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:05:42.85805Z,cortexa-aws-forecastquery,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FORECASTQUERY service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T19:05:46.393758Z,fluidsynth-rs,0.1.0,0,0,https://github.com/frett27/fluidsynth-rs,Real-time SoundFont 2 synthesizer written in Rust
+2026-12-06T19:08:29.815358Z,grimble-serve,0.533.4,0,0,https://github.com/lognd/frob,"grimble's read-only MCP tools (check, graph, explore) on gob-serve, behind a per-launch token."
+2026-12-06T19:08:29.873313Z,axvora-core,0.1.0,0,0,https://github.com/axvora-rs/foundation,Infrastructure-independent service contracts for AXVORA.
+2026-12-06T19:09:40.073627Z,vf_audio-synth,0.1.0,0,0,,"Synthesize sounds: oscillators, noise, envelopes, filters, sfxr-style presets, FM and wavetable synthesis, a live polyphonic synthesizer with a modulation matrix, and a physical model of blown air"
+2026-12-06T19:10:01.181855Z,bald-elf-replace-eh,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T19:10:18.090628Z,rind-kem,0.3.0,0,0,https://github.com/kixel-ai/rind,RustCrypto's kem 0.3 traits on rind
+2026-12-06T19:10:34.514512Z,disjoint-set-wait-free,0.1.0,0,0,https://github.com/elazarg/disjoint_set_wait_free,Wait-free concurrent union-find with compact parent storage and batched operations
+2026-12-06T19:12:32.38288Z,axvora-integration,0.1.0,0,0,https://github.com/axvora-rs/storage,"Outbound integration contracts with retries, backoff, and HMAC signing for AXVORA."
+2026-12-06T19:13:07.232352Z,pressjet-pades,0.1.0-beta.9,0,0,https://github.com/tonysantana1492/pressjet,"Pressjet's PDF signature engine: PAdES B-B to B-LTA, CMS, RFC 3161, OCSP/CRL, validation and pluggable signing providers."
+2026-12-06T19:13:45.232406Z,axvora-resilience,0.1.0,0,0,https://github.com/axvora-rs/runtime,"Circuit breakers, rate limiting, timeouts, and bounded concurrency for AXVORA."
+2026-12-06T19:14:38.345386Z,axvora-observability,0.1.0,0,0,https://github.com/axvora-rs/runtime,"Bounded metrics, Prometheus exposition, and health aggregation for AXVORA."
+2026-12-06T19:14:57.787866Z,axvora-api,0.1.0,0,0,https://github.com/axvora-rs/runtime,"HTTP API primitives for AXVORA: RFC 9457 problems, validation, and pagination."
+2026-12-06T19:15:12.113837Z,nativeview-view-macros,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Proc-macros (`view!`, `#[component]`, `#[derive(FlatState)]`, `#[derive(ReactiveStore)]`) for nativeview-view and nativeview-reactive."
+2026-12-06T19:15:59.566013Z,cortexa-aws-frauddetector,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FRAUDDETECTOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T19:18:35.459505Z,axvora-tenancy,0.1.0,0,0,https://github.com/axvora-rs/identity,"Tenant identifiers, resolution, and isolation guards for AXVORA."
+2026-12-06T19:18:54.779764Z,nakama-client,0.1.0,0,0,https://github.com/WhaleCoderz/nakama_bevy,"Unofficial, Bevy-free async client for the Nakama game server."
