@@ -1,0 +1,87 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T11:19:59.586684Z,bald-coff,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T11:20:44.174754Z,half-sample,0.1.29,0,0,https://github.com/KD-Group/Half.Sample,Half.Sample acquisition client with a bundled Windows x64 runtime
+2026-12-06T11:21:03.230337Z,rtflow,0.7.0,0,0,https://github.com/varphone/rtflow,"Async RTSP/RTP client, server and on-demand proxy framework for embedded media"
+2026-12-06T11:21:06.971562Z,tenstok,0.3.0,0,0,https://github.com/tenslib/tenstok,"Tokenizers for language models, from the model's own files: a GGUF file's vocabulary (BPE, SentencePiece, Unigram, WordPiece) or a Hugging Face tokenizer.json, giving the ids the model was trained wi…"
+2026-12-06T11:23:35.829538Z,cindra-ir,0.1.0,0,0,https://github.com/ferrolites/cindra,Shared flat IR for Cindra
+2026-12-06T11:23:39.138359Z,cindra-compiler,0.1.0,0,0,https://github.com/ferrolites/cindra,HTML/CSS subset compiler for Cindra (dev and build only)
+2026-12-06T11:23:40.681093Z,cindra-runtime,0.1.0,0,0,https://github.com/ferrolites/cindra,CPU-first native GUI runtime for Cindra
+2026-12-06T11:23:43.384573Z,cindra-cli,0.1.0,0,0,https://github.com/ferrolites/cindra,The cindra developer command-line tool
+2026-12-06T11:23:44.192936Z,cindra-macros,0.1.0,0,0,https://github.com/ferrolites/cindra,Derive and attribute macros for Cindra state
+2026-12-06T11:24:38.642368Z,openjoc-qmf,0.21.1,0,0,https://github.com/chyinan/OpenJOC,ETSI QMF analysis and synthesis for OpenJOC
+2026-12-06T11:25:49.612685Z,bakanotifier-schema,0.1.0,0,0,https://github.com/bakatrouble/bakanotifier,Request and response types for the bakanotifier HTTP API
+2026-12-06T11:25:57.831838Z,cuttle-local-llm,0.4.0,0,0,https://github.com/saman-mb/cuttle,Cuttle: local LLM orchestrator for heterogeneous home clusters. One OpenAI-compatible address across every machine you own.
+2026-12-06T11:26:00.168647Z,bakanotifier-sdk,0.1.0,0,0,https://github.com/bakatrouble/bakanotifier,Rust client for the bakanotifier HTTP API
+2026-12-06T11:26:22.62793Z,cortexa-aws-customer-profiles,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CUSTOMER-PROFILES service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T11:28:43.712652Z,laravel-rust-image-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-image,"Rust port of intervention/image-laravel: image manipulation, resizing, encoding and Laravel integration. Community package, not affiliated with Laravel."
+2026-12-06T11:28:46.571183Z,aifuel-runtime,0.2.0,0,0,https://github.com/ducquoc97/aifuel,Portable agent runtime facade: typed command dispatch over provider adapters and the durable session event log
+2026-12-06T11:28:49.289527Z,laravel-rust-image,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-image,"Rust port of intervention/image-laravel: image manipulation, resizing, encoding and Laravel integration. Community package, not affiliated with Laravel."
+2026-12-06T11:29:25.359443Z,datalink-wasm,0.4.0,0,0,https://github.com/xoolive/datalink,"WebAssembly bindings for ACARS, ARINC 622, ADS-C, and FANS-1/A CPDLC decoding"
+2026-12-06T11:29:59.368271Z,bald-ctf-relabel,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T11:31:54.396918Z,recite-core,0.2.0,0,0,https://github.com/plethu/recite,"Core Recite AST, identifiers, values, diagnostics, and schema model."
+2026-12-06T11:32:09.410691Z,recite-ui,0.2.0,0,0,https://github.com/plethu/recite,Shared Fluent resource contract for Recite-owned user interfaces.
+2026-12-06T11:32:25.378935Z,recite-config,0.2.0,0,0,https://github.com/plethu/recite,Shared local configuration and capability contracts for Recite tooling.
+2026-12-06T11:32:29.273129Z,recite-parser,0.2.0,0,0,https://github.com/plethu/recite,Recite DSL parser and source mapping.
+2026-12-06T11:32:34.514559Z,tackroom,0.1.0,0,0,https://github.com/pleahmacaka/tackroom,"Find, install and launch coding agent harnesses as ACP agents"
+2026-12-06T11:32:36.678663Z,tackroom-cli,0.1.0,0,0,https://github.com/pleahmacaka/tackroom,Command line tool for trying the tackroom library
+2026-12-06T11:32:38.168825Z,injectguard,0.1.0,0,0,https://github.com/engineer948/injectguard,Heuristic prompt-injection detector and sanitizer for untrusted text fed to AI agents
+2026-12-06T11:32:39.273249Z,recite-compiler,0.2.0,0,0,https://github.com/plethu/recite,"Recite compiler, validator, POT extractor, and compiled asset writer."
+2026-12-06T11:33:10.730232Z,acp-room,0.1.0,0,0,https://github.com/pleahmacaka/acp-room,"Shared chat rooms where people, ACP clients and coding agents talk together"
+2026-12-06T11:34:39.351838Z,openjoc-emdf,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Bounded EMDF parsing and explicit JOC profile validation
+2026-12-06T11:34:47.682782Z,recite-prose,0.2.0,0,0,https://github.com/plethu/recite,Spelling and grammar checking of Recite dialogue prose.
+2026-12-06T11:35:02.922334Z,xfmp4,0.1.1,0,0,https://github.com/harlanc/xiu,Stateless ISO BMFF / CMAF fMP4 initialization and media fragment packer for xiu
+2026-12-06T11:35:52.970048Z,cortexa-aws-data-pipeline,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DATA-PIPELINE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T11:39:59.131249Z,bald-dso-definitions,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T11:40:22.307213Z,ftr-io,1.0.0,0,0,https://github.com/kleverhq/ftr-io,Read and write FTR transaction traces
+2026-12-06T11:40:22.581349Z,hwp-rs,0.1.1,0,0,https://github.com/coreonai/hwp-rs,Rust parser for Hancom Office HWP5 (.hwp) and HWPX (.hwpx) documents
+2026-12-06T11:42:05.373883Z,calibr-step,0.1.1,0,0,https://github.com/ml-rust/calibr,"Pure-Rust STEP AP214/AP242 (ISO 10303-21) reader, writer, and vendor geometry healer for Calibr"
+2026-12-06T11:42:09.68069Z,calibr-features,0.1.1,0,0,https://github.com/ml-rust/calibr,"Multi-body 3D feature modeling, direct-edit delta ops, and V-die sheet metal for Calibr"
+2026-12-06T11:42:13.147423Z,calibr-io,0.1.1,0,0,https://github.com/ml-rust/calibr,"Mesh (STL, 3MF, OBJ, glTF), 2D vector (true-arc DXF, SVG), and URDF interchange for Calibr"
+2026-12-06T11:42:16.259936Z,calibr-draw,0.1.1,0,0,https://github.com/ml-rust/calibr,"Associative 2D manufacturing drawings, hole tables, GD&T/MBD, and PDF/A-2b + DXF export for Calibr"
+2026-12-06T11:42:19.880429Z,calibr-assembly,0.1.1,0,0,https://github.com/ml-rust/calibr,"Instanced assembly DAG, SE(3) mate solver, standard hardware library, interference checks, and eBOM/mBOM for Calibr"
+2026-12-06T11:44:40.114751Z,openjoc-oamd,0.21.1,0,0,https://github.com/chyinan/OpenJOC,ETSI OAMD metadata parsing with explicit strict/vendor boundaries
+2026-12-06T11:44:47.485922Z,recite-build,0.2.0,0,0,https://github.com/plethu/recite,Saved-project build preparation and publication for Recite clients.
+2026-12-06T11:46:06.029299Z,cortexa-aws-database-migration-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DATABASE-MIGRATION-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T11:46:44.554598Z,taktsim-units,0.1.0,0,0,https://github.com/taktsim/taktsim,"Unit newtypes and parsing for taktsim: 42s, 6h, 20 parts"
+2026-12-06T11:46:46.781028Z,taktsim-core,0.1.0,0,0,https://github.com/taktsim/taktsim,"Event loop, RNG streams, trace records and invariants for taktsim; no I/O"
+2026-12-06T11:46:48.824505Z,taktsim-stats,0.1.0,0,0,https://github.com/taktsim/taktsim,"KPIs, warm-up detection, replication control and confidence intervals for taktsim"
+2026-12-06T11:46:51.00676Z,taktsim-model,0.1.0,0,0,https://github.com/taktsim/taktsim,"Model types, expression language, loader and schema generation for taktsim"
+2026-12-06T11:46:53.066474Z,taktsim-trace,0.1.0,0,0,https://github.com/taktsim/taktsim,"Trace writer, reader and replay for taktsim"
+2026-12-06T11:51:58.661598Z,attodo-sync,0.1.2,0,0,https://github.com/orta/todos.at,"The attodo sync engine: to-dos that sync through atproto permissioned spaces, merged per field, verified against each repo's commits"
+2026-12-06T11:52:52.494929Z,calibr,0.1.1,0,0,https://github.com/ml-rust/calibr,"Pure-Rust parametric 3D CAD, assembly, drawing, and FEA studio built on cadr, femr, solvr, and numr"
+2026-12-06T11:53:51.936389Z,katang-core,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Browser-independent animation lifecycle and time progression for Katang
+2026-12-06T11:54:15.112847Z,katang-easing,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Easing functions for the Katang animation engine
+2026-12-06T11:54:25.5696Z,katang-interpolate,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Typed interpolation primitives for Katang
+2026-12-06T11:54:39.758292Z,openjoc-joc,0.21.1,0,0,https://github.com/chyinan/OpenJOC,ETSI JOC payload parsing and reconstruction-basis decoding
+2026-12-06T11:54:47.951449Z,recite-import,0.2.0,0,0,https://github.com/plethu/recite,Bounded migration assistants for editable Recite source.
+2026-12-06T11:55:42.126891Z,katang-transform,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Renderer-independent 2D and 3D transform primitives for Katang
+2026-12-06T11:55:48.948244Z,katang-tween,0.1.0,0,0,https://github.com/rjaysolamo/Katang,"Typed, renderer-independent tweens for Katang"
+2026-12-06T11:55:57.695424Z,cortexa-aws-databrew,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DATABREW service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T11:56:17.989164Z,ownchat,0.1.0,0,0,https://github.com/F0Rextasy/ownchat,"100% local multi-AI chat archive, <5ms FTS5 search, live Markdown mirror, cross-AI Teleport, read-only MCP, and Chrome MV3 bridge."
+2026-12-06T11:56:55.830193Z,taktsim-components,0.1.0,0,0,https://github.com/taktsim/taktsim,"Production components for taktsim: Source, Machine, Buffer, Sink and more"
+2026-12-06T11:57:14.024258Z,earnest_tla_syntax,0.4.0,0,0,https://github.com/cpeaustriajc/earnest,"Internal part of earnest: a TLA+ module read into a syntax tree, as SANY reads it"
+2026-12-06T11:57:27.676376Z,earnest_tla_values,0.4.0,0,0,https://github.com/cpeaustriajc/earnest,"Internal part of earnest: the values TLC computes with, compared and printed as TLC does"
+2026-12-06T11:57:45.116313Z,sprcode,1.2.0,0,0,https://github.com/smolkov/sprcode,"AI coding agent for the terminal, with tools behind permission rules"
+2026-12-06T11:58:00.688219Z,bald-elf-reloc-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T11:59:59.138742Z,bald-elf-replace-elf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T12:00:54.983872Z,cindra,0.1.0,0,0,https://github.com/ferrolites/cindra,Native HTML-driven GUI toolkit
+2026-12-06T12:02:41.428565Z,sunns-hearth-http-client,0.7.0,0,0,https://github.com/SunnsTechnologies/sunns-hearth,The outbound HTTPS client the sunns-hearth provider adapters share.
+2026-12-06T12:02:54.012618Z,sunns-hearth-notify-http,0.7.0,0,0,https://github.com/SunnsTechnologies/sunns-hearth,"An SMS gateway for sunns-hearth that relays each message, signed, to a URL you run."
+2026-12-06T12:02:54.721399Z,sunns-hearth-notify-smtp,0.7.0,0,0,https://github.com/SunnsTechnologies/sunns-hearth,An SMTP email gateway for sunns-hearth.
+2026-12-06T12:02:55.618646Z,sunns-hearth-notify-twilio,0.7.0,0,0,https://github.com/SunnsTechnologies/sunns-hearth,A Twilio SMS gateway for sunns-hearth.
+2026-12-06T12:03:04.936022Z,bengali-spell-checker,0.1.0,0,0,https://github.com/habibium/bengali-spell-checker,Offline Bengali (Bangla) spell checker
+2026-12-06T12:03:15.139975Z,bnspell-cli,0.1.0,0,0,https://github.com/habibium/bengali-spell-checker,Command-line Bengali (Bangla) spell checker
+2026-12-06T12:03:29.661223Z,bnspell-api,0.1.0,0,0,https://github.com/habibium/bengali-spell-checker,HTTP API for the Bengali spell checker
+2026-12-06T12:04:24.714327Z,konomanoasa-tree-sitter-typescript,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-typescript,Tree-sitter grammar for TypeScript.
+2026-12-06T12:04:41.436325Z,openjoc-eac3,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Research-grade E-AC-3 syntax and base-audio decoding for OpenJOC
+2026-12-06T12:04:48.192396Z,recite-runtime,0.2.0,0,0,https://github.com/plethu/recite,Deterministic Recite runtime with no engine dependencies.
+2026-12-06T12:05:59.624783Z,cortexa-aws-dataexchange,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DATAEXCHANGE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T12:06:59.165622Z,taktsim-run,0.1.0,0,0,https://github.com/taktsim/taktsim,Run models into a run store and report typed results: the library behind the taktsim CLI
+2026-12-06T12:10:02.954582Z,bald-elf-replace-reloc-aarch64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T12:14:40.052012Z,openjoc-render,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Explicit spatial-scene and streaming speaker renderer foundation
+2026-12-06T12:14:47.841036Z,recite-adapter,0.2.0,0,0,https://github.com/plethu/recite,Bounded host driver for Recite dialogue sessions
+2026-12-06T12:15:30.084186Z,laravel-rust-purifier-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-purifier,"Rust port of mews/purifier: HTML sanitization for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T12:15:32.896481Z,laravel-rust-purifier,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-purifier,"Rust port of mews/purifier: HTML sanitization for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-06T12:15:38.151209Z,agent-box,0.1.2,0,0,https://github.com/Maribbit/agent-box,Session-level resource guardrail and task manager for Coding Agents on Linux / WSL2
+2026-12-06T12:16:37.46417Z,cortexa-aws-datasync,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DATASYNC service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T12:17:02.250353Z,taktsim-cli,0.1.0,0,0,https://github.com/taktsim/taktsim,"The taktsim command line: describe, schema, validate and run"
