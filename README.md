@@ -8,54 +8,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 04:18 UTC
+## Latest list — 2026-12-06 05:22 UTC
 
-New crates published between 2026-12-06 03:21 UTC and 2026-12-06 04:18 UTC.
+New crates published between 2026-12-06 04:18 UTC and 2026-12-06 05:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T04-18-59-083356Z.csv)
+[Full CSV](data/new-crates-2026-12-06T05-22-14-30698Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 03:27:27 | [gpui-mui](https://crates.io/crates/gpui-mui) | 0.1.0 | 0 | Unofficial port of Material UI components and Motion springs to GPUI |
-| 2026-12-06 03:28:48 | [pointbreak-libsqlite3-sys](https://crates.io/crates/pointbreak-libsqlite3-sys) | 0.38.1-pb.1 | 0 | Pointbreak native SQLite provider and ownership ABI |
-| 2026-12-06 03:29:28 | [pointbreak-rusqlite](https://crates.io/crates/pointbreak-rusqlite) | 0.40.1-pb.1 | 0 | Pointbreak fork of rusqlite pinned to its patched SQLite provider |
-| 2026-12-06 03:30:00 | [bald-dwarf-read](https://crates.io/crates/bald-dwarf-read) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 03:36:05 | [anycms-gpui](https://crates.io/crates/anycms-gpui) | 0.1.0 | 0 | Reusable UI components for GPUI desktop apps: floatable panels, property panel… |
-| 2026-12-06 03:36:38 | [zakura-pq-keys](https://crates.io/crates/zakura-pq-keys) | 0.0.0 | 0 | Reserved |
-| 2026-12-06 03:38:22 | [agentkit-runtime-core](https://crates.io/crates/agentkit-runtime-core) | 0.1.0 | 0 | Deterministic, pure Sans-I/O Rust agent runtime core state machine |
-| 2026-12-06 03:38:23 | [agentkit-runtime-store](https://crates.io/crates/agentkit-runtime-store) | 0.1.0 | 0 | Atomic CommitBatch persistence seam with MemoryStore and optional SQLite WAL ba… |
-| 2026-12-06 03:38:26 | [agentkit-runtime-host](https://crates.io/crates/agentkit-runtime-host) | 0.1.0 | 0 | Single-writer Tokio host driver for agentkit-runtime with bounded workers, stre… |
-| 2026-12-06 03:38:28 | [agentkit-runtime](https://crates.io/crates/agentkit-runtime) | 0.1.0 | 0 | Deterministic, Sans-I/O Rust agent runtime with atomic SQLite persistence and s… |
-| 2026-12-06 03:39:59 | [bald-dynamic-library](https://crates.io/crates/bald-dynamic-library) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 03:40:18 | [bacnet-device-core](https://crates.io/crates/bacnet-device-core) | 0.16.0 | 0 | Sans-IO BACnet request core: answers ReadProperty, ReadPropertyMultiple, WriteP… |
-| 2026-12-06 03:40:31 | [bacnet-tool](https://crates.io/crates/bacnet-tool) | 0.16.0 | 0 | The bacnet tool's own layer over bacnet-ops: write safety, command classes and… |
-| 2026-12-06 03:49:16 | [laravel-chunk-upload](https://crates.io/crates/laravel-chunk-upload) | 0.1.1 | 0 | Chunked and resumable file uploads for Laravel Rust: receives chunks from Resum… |
-| 2026-12-06 03:50:00 | [bald-eh-frame-rewrite](https://crates.io/crates/bald-eh-frame-rewrite) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 03:52:48 | [recipher-normalize](https://crates.io/crates/recipher-normalize) | 0.1.0 | 0 | Reserved package name for future release |
-| 2026-12-06 03:54:33 | [laravel-html](https://crates.io/crates/laravel-html) | 0.1.0 | 0 | Painless HTML for Laravel Rust: a fluent element builder, and form fields that… |
-| 2026-12-06 03:54:52 | [laravel-rust-wasm](https://crates.io/crates/laravel-rust-wasm) | 0.1.0 | 0 | Runs a Laravel Rust app in a browser tab with laravel-rust-wasm: WASIX shims an… |
-| 2026-12-06 03:59:58 | [bald-elf-arm](https://crates.io/crates/bald-elf-arm) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 04:00:00 | [withings](https://crates.io/crates/withings) | 0.1.0 | 0 | Typed async client for the Withings API |
-| 2026-12-06 04:00:13 | [withings-cli](https://crates.io/crates/withings-cli) | 0.1.0 | 0 | Command-line client for the Withings API: body measurements, activity, sleep an… |
-| 2026-12-06 04:01:57 | [perfect6502_rs](https://crates.io/crates/perfect6502_rs) | 1.0.0 | 0 | A safe rust wrapper for the perfect6502 library |
-| 2026-12-06 04:06:17 | [sci-form-core](https://crates.io/crates/sci-form-core) | 3.0.0 | 0 | Molecular graph, SMILES/SMARTS, geometry, units and standard chemical IO for sc… |
-| 2026-12-06 04:07:25 | [sci-form-ff](https://crates.io/crates/sci-form-ff) | 3.0.0 | 0 | sci-form ff layer |
-| 2026-12-06 04:09:24 | [service-engine-core](https://crates.io/crates/service-engine-core) | 2.0.0 | 0 | Internal crate of service-engine (core model: config, values, validation, query… |
-| 2026-12-06 04:09:26 | [service-engine-dialects](https://crates.io/crates/service-engine-dialects) | 2.0.0 | 0 | Internal crate of service-engine (dialects: survey queries, type maps, knex-com… |
-| 2026-12-06 04:09:26 | [service-engine-graphql](https://crates.io/crates/service-engine-graphql) | 2.0.0 | 0 | Internal crate of service-engine (GraphQL: SDL generation, a graphql-js-compati… |
-| 2026-12-06 04:09:27 | [service-engine-grpc](https://crates.io/crates/service-engine-grpc) | 2.0.0 | 0 | Internal crate of service-engine (gRPC: runtime .proto generation, generic toni… |
-| 2026-12-06 04:09:27 | [service-engine-rest](https://crates.io/crates/service-engine-rest) | 2.0.0 | 0 | Internal crate of service-engine (REST interface and OpenAPI generation). Use t… |
-| 2026-12-06 04:09:58 | [bald-elf-crel](https://crates.io/crates/bald-elf-crel) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 04:10:04 | [sci-form-conformer](https://crates.io/crates/sci-form-conformer) | 3.0.0 | 0 | sci-form conformer layer |
-| 2026-12-06 04:11:08 | [laravel-rust-monitor](https://crates.io/crates/laravel-rust-monitor) | 0.1.0 | 0 | Watches a Laravel for Rust application in production: grouped errors, slow page… |
-| 2026-12-06 04:11:25 | [sci-form-qm](https://crates.io/crates/sci-form-qm) | 3.0.0 | 0 | sci-form qm layer |
-| 2026-12-06 04:12:39 | [sci-form-dynamics](https://crates.io/crates/sci-form-dynamics) | 3.0.0 | 0 | sci-form dynamics layer |
-| 2026-12-06 04:13:46 | [sci-form-spectroscopy](https://crates.io/crates/sci-form-spectroscopy) | 3.0.0 | 0 | sci-form spectroscopy layer |
-| 2026-12-06 04:15:16 | [laravel-observe](https://crates.io/crates/laravel-observe) | 0.1.0 | 0 | Self-hosted observability for Laravel Rust: requests, jobs, commands, queries,… |
-| 2026-12-06 04:17:01 | [laravel-rustwire-macros](https://crates.io/crates/laravel-rustwire-macros) | 0.1.0-alpha.1 | 0 | Procedural macros for laravel-rustwire (experimental) |
-| 2026-12-06 04:17:03 | [laravel-rustwire](https://crates.io/crates/laravel-rustwire) | 0.1.0-alpha.1 | 0 | Experimental: stateful, typed server components for Laravel Rust, with React-fi… |
-| 2026-12-06 04:18:43 | [dcmproof](https://crates.io/crates/dcmproof) | 0.1.0 | 0 | Checks what a DICOM conversion did to the pixels: proves a lossless conversion,… |
-| 2026-12-06 04:18:46 | [dcmproof-cli](https://crates.io/crates/dcmproof-cli) | 0.1.0 | 0 | Command-line interface of dcmproof: checks what a DICOM conversion did to the p… |
+| 2026-12-06 04:20:00 | [bald-elf-estimate](https://crates.io/crates/bald-elf-estimate) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 04:20:14 | [service-engine](https://crates.io/crates/service-engine) | 2.0.0 | 0 | Auto-provisioned REST, GraphQL & gRPC CRUD services for database tables, views… |
+| 2026-12-06 04:21:54 | [weft-model](https://crates.io/crates/weft-model) | 0.4.58 | 0 | UMF model loading, identity resolution, logical typing and exact values shared… |
+| 2026-12-06 04:21:56 | [weft-backend](https://crates.io/crates/weft-backend) | 0.4.58 | 0 | Backend manifests, the assess/lower/emit boundary, registry and SQL emission ca… |
+| 2026-12-06 04:21:56 | [weft-expr](https://crates.io/crates/weft-expr) | 0.4.58 | 0 | Typed field, literal, comparison and exact-arithmetic expressions and the weft.… |
+| 2026-12-06 04:21:57 | [weft-postgresql-emit](https://crates.io/crates/weft-postgresql-emit) | 0.4.58 | 0 | PostgreSQL emission primitives: identifier quoting, parameter slots, string lit… |
+| 2026-12-06 04:27:01 | [laravel-bugsnag](https://crates.io/crates/laravel-bugsnag) | 0.1.1 | 0 | Bugsnag error reporting for Laravel Rust: unhandled errors, panics and failed j… |
+| 2026-12-06 04:29:58 | [bald-elf-replace-reloc](https://crates.io/crates/bald-elf-replace-reloc) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 04:39:58 | [bald-elf-section-table](https://crates.io/crates/bald-elf-section-table) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 04:44:45 | [mf-runtime-derive](https://crates.io/crates/mf-runtime-derive) | 0.1.0 | 0 | Input and output definition derives for the miniflow runtime |
+| 2026-12-06 04:44:48 | [mf-telemetry](https://crates.io/crates/mf-telemetry) | 0.1.0 | 0 | Versioned workflow observation contracts for miniflow |
+| 2026-12-06 04:44:50 | [mf-runtime](https://crates.io/crates/mf-runtime) | 0.1.0 | 0 | Runtime contracts and execution support for miniflow |
+| 2026-12-06 04:44:53 | [mfn-code](https://crates.io/crates/mfn-code) | 0.1.0 | 0 | Typed expression nodes for miniflow |
+| 2026-12-06 04:44:55 | [mfn-core](https://crates.io/crates/mfn-core) | 0.1.0 | 0 | Core data and control nodes for miniflow |
+| 2026-12-06 04:49:48 | [fumint](https://crates.io/crates/fumint) | 0.1.0 | 0 | Fumint: grammar checker for Vietnamese, Japanese and English |
+| 2026-12-06 04:49:59 | [bald-input-shared-digests](https://crates.io/crates/bald-input-shared-digests) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 04:50:48 | [flow-jsonrpc](https://crates.io/crates/flow-jsonrpc) | 0.1.0-rc.5 | 0 | JSON-RPC 2.0 messages and their two framings, as Flow's language server, MCP se… |
+| 2026-12-06 04:50:50 | [flow-span](https://crates.io/crates/flow-span) | 0.1.0-rc.5 | 0 | Source positions, source files, the identifier interner, and the places in a ru… |
+| 2026-12-06 04:50:51 | [flow-start](https://crates.io/crates/flow-start) | 0.1.0-rc.5 | 0 | Process and thread start, and the descriptors a started process may inherit. |
+| 2026-12-06 04:50:54 | [flow-types](https://crates.io/crates/flow-types) | 0.1.0-rc.5 | 0 | The Flow declaration model with no values: types, declarations and their identi… |
+| 2026-12-06 04:51:04 | [flow-tool-protocol](https://crates.io/crates/flow-tool-protocol) | 0.1.0-rc.5 | 0 | The Tool process protocol's frames, which a Flow host and a Tool implementation… |
+| 2026-12-06 04:54:39 | [a2a-gateway](https://crates.io/crates/a2a-gateway) | 0.2.0 | 0 | Lean, production-grade Rust A2A Edge Gateway with strict media-type/CSRF defens… |
+| 2026-12-06 04:59:40 | [laravel-charts](https://crates.io/crates/laravel-charts) | 0.1.0 | 0 | Charts for Laravel Rust: build a chart in Rust and render it with Chart.js, ECh… |
+| 2026-12-06 05:00:03 | [bald-input-storage](https://crates.io/crates/bald-input-storage) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 05:00:05 | [mfn-deepseek](https://crates.io/crates/mfn-deepseek) | 0.1.0 | 0 | DeepSeek web search and fetch nodes for miniflow |
+| 2026-12-06 05:00:09 | [mfn-llm](https://crates.io/crates/mfn-llm) | 0.1.0 | 0 | Terminal text conversations for miniflow |
+| 2026-12-06 05:02:22 | [flow-toolkit-rust](https://crates.io/crates/flow-toolkit-rust) | 0.1.0-rc.5 | 0 | The Rust toolkit's command: builds a Rust Tool library's launcher, extracts its… |
+| 2026-12-06 05:08:07 | [githarbor](https://crates.io/crates/githarbor) | 0.1.0 | 0 | Unified async client for GitHub, GitLab, and Gitea/Forgejo repositories |
+| 2026-12-06 05:08:42 | [githarbor-cli](https://crates.io/crates/githarbor-cli) | 0.1.0 | 0 | CLI and MCP server for githarbor (GitHub, GitLab, Gitea/Forgejo) |
+| 2026-12-06 05:09:49 | [mf-compiler](https://crates.io/crates/mf-compiler) | 0.1.0 | 0 | Workflow validation and native code generation for miniflow |
+| 2026-12-06 05:09:58 | [bald-itanium-demangle-parse](https://crates.io/crates/bald-itanium-demangle-parse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 05:17:10 | [bech32ct](https://crates.io/crates/bech32ct) | 0.1.0 | 0 | Constant-time implementation of Bech32/Bech32m encoding |
+| 2026-12-06 05:19:50 | [mf-chat](https://crates.io/crates/mf-chat) | 0.1.0 | 0 | Persistent multi-session chat through embedded miniflow workflows |
+| 2026-12-06 05:19:58 | [bald-link-isolate](https://crates.io/crates/bald-link-isolate) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

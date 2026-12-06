@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T04:20:00.004285Z,bald-elf-estimate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T04:20:14.305233Z,service-engine,2.0.0,0,0,https://github.com/sudowing/service-engine-rs,"Auto-provisioned REST, GraphQL & gRPC CRUD services for database tables, views and materialized views"
+2026-12-06T04:21:54.749544Z,weft-model,0.4.58,0,0,https://github.com/DocumentDrivenDX/weft,"UMF model loading, identity resolution, logical typing and exact values shared by weft and other compilers"
+2026-12-06T04:21:56.461231Z,weft-backend,0.4.58,0,0,https://github.com/DocumentDrivenDX/weft,"Backend manifests, the assess/lower/emit boundary, registry and SQL emission carrier shared by weft and other compilers"
+2026-12-06T04:21:56.702755Z,weft-expr,0.4.58,0,0,https://github.com/DocumentDrivenDX/weft,"Typed field, literal, comparison and exact-arithmetic expressions and the weft.update-selection/1 predicate format"
+2026-12-06T04:21:57.440838Z,weft-postgresql-emit,0.4.58,0,0,https://github.com/DocumentDrivenDX/weft,"PostgreSQL emission primitives: identifier quoting, parameter slots, string literals, typed casts, collation and result decoders"
+2026-12-06T04:27:01.753069Z,laravel-bugsnag,0.1.1,0,0,https://github.com/laravel-rust/crates,"Bugsnag error reporting for Laravel Rust: unhandled errors, panics and failed jobs, with breadcrumbs, request data, sessions and build notifications"
+2026-12-06T04:29:58.895122Z,bald-elf-replace-reloc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T04:39:58.977991Z,bald-elf-section-table,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T04:44:45.556757Z,mf-runtime-derive,0.1.0,0,0,https://github.com/linw1995/miniflow,Input and output definition derives for the miniflow runtime
+2026-12-06T04:44:48.265547Z,mf-telemetry,0.1.0,0,0,https://github.com/linw1995/miniflow,Versioned workflow observation contracts for miniflow
+2026-12-06T04:44:50.985776Z,mf-runtime,0.1.0,0,0,https://github.com/linw1995/miniflow,Runtime contracts and execution support for miniflow
+2026-12-06T04:44:53.409851Z,mfn-code,0.1.0,0,0,https://github.com/linw1995/miniflow,Typed expression nodes for miniflow
+2026-12-06T04:44:55.844044Z,mfn-core,0.1.0,0,0,https://github.com/linw1995/miniflow,Core data and control nodes for miniflow
+2026-12-06T04:49:48.475854Z,fumint,0.1.0,0,0,https://github.com/thangldw/fumint,"Fumint: grammar checker for Vietnamese, Japanese and English"
+2026-12-06T04:49:59.064687Z,bald-input-shared-digests,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T04:50:48.656677Z,flow-jsonrpc,0.1.0-rc.5,0,0,https://github.com/buttercrab/flow,"JSON-RPC 2.0 messages and their two framings, as Flow's language server, MCP server and host speak them."
+2026-12-06T04:50:50.071093Z,flow-span,0.1.0-rc.5,0,0,,"Source positions, source files, the identifier interner, and the places in a run."
+2026-12-06T04:50:51.584468Z,flow-start,0.1.0-rc.5,0,0,,"Process and thread start, and the descriptors a started process may inherit."
+2026-12-06T04:50:54.098097Z,flow-types,0.1.0-rc.5,0,0,https://github.com/buttercrab/flow,"The Flow declaration model with no values: types, declarations and their identities, record and enum shapes, and which types decoding may build."
+2026-12-06T04:51:04.589401Z,flow-tool-protocol,0.1.0-rc.5,0,0,https://github.com/buttercrab/flow,"The Tool process protocol's frames, which a Flow host and a Tool implementation both speak."
+2026-12-06T04:54:39.41566Z,a2a-gateway,0.2.0,0,0,https://github.com/csa7mdm/a2a-gateway,"Lean, production-grade Rust A2A Edge Gateway with strict media-type/CSRF defense, SSE streaming proxy, Mizan zero-PII telemetry, and MCP 2.0 discovery."
+2026-12-06T04:59:40.465947Z,laravel-charts,0.1.0,0,0,https://github.com/laravel-rust/crates,"Charts for Laravel Rust: build a chart in Rust and render it with Chart.js, ECharts, Highcharts, ApexCharts, Billboard.js, Frappe Charts, FusionCharts or Lightweight Charts"
+2026-12-06T05:00:03.439294Z,bald-input-storage,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T05:00:05.870588Z,mfn-deepseek,0.1.0,0,0,https://github.com/linw1995/miniflow,DeepSeek web search and fetch nodes for miniflow
+2026-12-06T05:00:09.060596Z,mfn-llm,0.1.0,0,0,https://github.com/linw1995/miniflow,Terminal text conversations for miniflow
+2026-12-06T05:02:22.312572Z,flow-toolkit-rust,0.1.0-rc.5,0,0,https://github.com/buttercrab/flow,"The Rust toolkit's command: builds a Rust Tool library's launcher, extracts its contract and serves it."
+2026-12-06T05:08:07.818665Z,githarbor,0.1.0,0,0,https://github.com/phil65/githarbor-rs,"Unified async client for GitHub, GitLab, and Gitea/Forgejo repositories"
+2026-12-06T05:08:42.258059Z,githarbor-cli,0.1.0,0,0,https://github.com/phil65/githarbor-rs,"CLI and MCP server for githarbor (GitHub, GitLab, Gitea/Forgejo)"
+2026-12-06T05:09:49.32385Z,mf-compiler,0.1.0,0,0,https://github.com/linw1995/miniflow,Workflow validation and native code generation for miniflow
+2026-12-06T05:09:58.869271Z,bald-itanium-demangle-parse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T05:17:10.19202Z,bech32ct,0.1.0,0,0,https://github.com/iqlusioninc/crates/tree/main/bech32ct,Constant-time implementation of Bech32/Bech32m encoding
+2026-12-06T05:19:50.064683Z,mf-chat,0.1.0,0,0,https://github.com/linw1995/miniflow,Persistent multi-session chat through embedded miniflow workflows
+2026-12-06T05:19:58.877569Z,bald-link-isolate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
