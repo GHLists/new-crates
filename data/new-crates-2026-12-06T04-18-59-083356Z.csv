@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T03:27:27.307177Z,gpui-mui,0.1.0,0,0,https://github.com/Fly-onlyone/gpui-mui,Unofficial port of Material UI components and Motion springs to GPUI
+2026-12-06T03:28:48.059467Z,pointbreak-libsqlite3-sys,0.38.1-pb.1,0,0,https://github.com/withpointbreak/rusqlite,Pointbreak native SQLite provider and ownership ABI
+2026-12-06T03:29:28.839888Z,pointbreak-rusqlite,0.40.1-pb.1,0,0,https://github.com/withpointbreak/rusqlite,Pointbreak fork of rusqlite pinned to its patched SQLite provider
+2026-12-06T03:30:00.89092Z,bald-dwarf-read,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T03:36:05.411543Z,anycms-gpui,0.1.0,0,0,https://github.com/anycms/anycms-gpui,"Reusable UI components for GPUI desktop apps: floatable panels, property panel layout and property value inputs"
+2026-12-06T03:36:38.315472Z,zakura-pq-keys,0.0.0,0,0,https://github.com/zakura-core/zakura,Reserved
+2026-12-06T03:38:22.289752Z,agentkit-runtime-core,0.1.0,0,0,https://github.com/Cyinx/agentkit-rs,"Deterministic, pure Sans-I/O Rust agent runtime core state machine"
+2026-12-06T03:38:23.91994Z,agentkit-runtime-store,0.1.0,0,0,https://github.com/Cyinx/agentkit-rs,Atomic CommitBatch persistence seam with MemoryStore and optional SQLite WAL backend for agentkit-runtime
+2026-12-06T03:38:26.362691Z,agentkit-runtime-host,0.1.0,0,0,https://github.com/Cyinx/agentkit-rs,"Single-writer Tokio host driver for agentkit-runtime with bounded workers, stream gating, and graceful shutdown"
+2026-12-06T03:38:28.330535Z,agentkit-runtime,0.1.0,0,0,https://github.com/Cyinx/agentkit-rs,"Deterministic, Sans-I/O Rust agent runtime with atomic SQLite persistence and single-writer Tokio host"
+2026-12-06T03:39:59.080423Z,bald-dynamic-library,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T03:40:18.375861Z,bacnet-device-core,0.16.0,0,0,https://github.com/jscott3201/rusty-bacnet,"Sans-IO BACnet request core: answers ReadProperty, ReadPropertyMultiple, WriteProperty, WritePropertyMultiple, Who-Is and Who-Has from an ObjectDatabase, keeps the COV subscription table and runs int…"
+2026-12-06T03:40:31.18114Z,bacnet-tool,0.16.0,0,0,https://github.com/jscott3201/rusty-bacnet,"The bacnet tool's own layer over bacnet-ops: write safety, command classes and the BBMD survey"
+2026-12-06T03:49:16.2364Z,laravel-chunk-upload,0.1.1,0,0,https://github.com/laravel-rust/crates,"Chunked and resumable file uploads for Laravel Rust: receives chunks from Resumable.js, Dropzone, Flow.js, Plupload, jQuery File Upload and others, and assembles the file without holding it in memory"
+2026-12-06T03:50:00.931982Z,bald-eh-frame-rewrite,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T03:52:48.303531Z,recipher-normalize,0.1.0,0,0,,Reserved package name for future release
+2026-12-06T03:54:33.531379Z,laravel-html,0.1.0,0,0,https://github.com/laravel-rust/crates,"Painless HTML for Laravel Rust: a fluent element builder, and form fields that fill themselves in from old input, a model or a starting value"
+2026-12-06T03:54:52.074749Z,laravel-rust-wasm,0.1.0,0,0,https://github.com/mateffy/laravel-rust-wasm,Runs a Laravel Rust app in a browser tab with laravel-rust-wasm: WASIX shims and browser settings
+2026-12-06T03:59:58.898618Z,bald-elf-arm,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T04:00:00.11619Z,withings,0.1.0,0,0,https://github.com/yoshiori/withings-cli,Typed async client for the Withings API
+2026-12-06T04:00:13.888537Z,withings-cli,0.1.0,0,0,https://github.com/yoshiori/withings-cli,"Command-line client for the Withings API: body measurements, activity, sleep and workouts as JSON Lines, JSON or a table"
+2026-12-06T04:01:57.764788Z,perfect6502_rs,1.0.0,0,0,https://github.com/edmccard/perfect6502-rs,A safe rust wrapper for the perfect6502 library
+2026-12-06T04:06:17.48457Z,sci-form-core,3.0.0,0,0,https://github.com/jigonzalez930209/sci-form,"Molecular graph, SMILES/SMARTS, geometry, units and standard chemical IO for sci-form"
+2026-12-06T04:07:25.444841Z,sci-form-ff,3.0.0,0,0,https://github.com/jigonzalez930209/sci-form,sci-form ff layer
+2026-12-06T04:09:24.028017Z,service-engine-core,2.0.0,0,0,https://github.com/sudowing/service-engine-rs,"Internal crate of service-engine (core model: config, values, validation, query language, resources, permissions). Use the `service-engine` crate; this API has no stability guarantee."
+2026-12-06T04:09:26.073114Z,service-engine-dialects,2.0.0,0,0,https://github.com/sudowing/service-engine-rs,"Internal crate of service-engine (dialects: survey queries, type maps, knex-compatible SQL compiler, drivers). Use the `service-engine` crate; this API has no stability guarantee."
+2026-12-06T04:09:26.713711Z,service-engine-graphql,2.0.0,0,0,https://github.com/sudowing/service-engine-rs,"Internal crate of service-engine (GraphQL: SDL generation, a graphql-js-compatible engine, Apollo-compatible endpoint). Use the `service-engine` crate; this API has no stability guarantee."
+2026-12-06T04:09:27.161213Z,service-engine-grpc,2.0.0,0,0,https://github.com/sudowing/service-engine-rs,"Internal crate of service-engine (gRPC: runtime .proto generation, generic tonic service). Use the `service-engine` crate; this API has no stability guarantee."
+2026-12-06T04:09:27.618635Z,service-engine-rest,2.0.0,0,0,https://github.com/sudowing/service-engine-rs,Internal crate of service-engine (REST interface and OpenAPI generation). Use the `service-engine` crate; this API has no stability guarantee.
+2026-12-06T04:09:58.968058Z,bald-elf-crel,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T04:10:04.259594Z,sci-form-conformer,3.0.0,0,0,https://github.com/jigonzalez930209/sci-form,sci-form conformer layer
+2026-12-06T04:11:08.675188Z,laravel-rust-monitor,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-monitor,"Watches a Laravel for Rust application in production: grouped errors, slow pages and queries, failed jobs, a mail on a new error."
+2026-12-06T04:11:25.228267Z,sci-form-qm,3.0.0,0,0,https://github.com/jigonzalez930209/sci-form,sci-form qm layer
+2026-12-06T04:12:39.444592Z,sci-form-dynamics,3.0.0,0,0,https://github.com/jigonzalez930209/sci-form,sci-form dynamics layer
+2026-12-06T04:13:46.609781Z,sci-form-spectroscopy,3.0.0,0,0,https://github.com/jigonzalez930209/sci-form,sci-form spectroscopy layer
+2026-12-06T04:15:16.453825Z,laravel-observe,0.1.0,0,0,https://github.com/laravel-rust/crates,"Self-hosted observability for Laravel Rust: requests, jobs, commands, queries, errors, traces and logs, recorded with no code changes and shown in a dashboard your application serves"
+2026-12-06T04:17:01.394318Z,laravel-rustwire-macros,0.1.0-alpha.1,0,0,https://github.com/mateffy/rustwire,Procedural macros for laravel-rustwire (experimental)
+2026-12-06T04:17:03.781075Z,laravel-rustwire,0.1.0-alpha.1,0,0,https://github.com/mateffy/rustwire,"Experimental: stateful, typed server components for Laravel Rust, with React-first clients"
+2026-12-06T04:18:43.463125Z,dcmproof,0.1.0,0,0,https://github.com/dcmproof/dcmproof,"Checks what a DICOM conversion did to the pixels: proves a lossless conversion, measures a lossy one."
+2026-12-06T04:18:46.240382Z,dcmproof-cli,0.1.0,0,0,https://github.com/dcmproof/dcmproof,Command-line interface of dcmproof: checks what a DICOM conversion did to the pixels.

@@ -8,39 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 03:21 UTC
+## Latest list — 2026-12-06 04:18 UTC
 
-New crates published between 2026-12-06 02:21 UTC and 2026-12-06 03:21 UTC.
+New crates published between 2026-12-06 03:21 UTC and 2026-12-06 04:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T03-21-42-888936Z.csv)
+[Full CSV](data/new-crates-2026-12-06T04-18-59-083356Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 02:27:09 | [native-gui-showcase](https://crates.io/crates/native-gui-showcase) | 1.0.0 | 0 | Backend-generic example scene builders shared by the desktop, Web, and TUI lanes |
-| 2026-12-06 02:30:06 | [bald-atomic-write](https://crates.io/crates/bald-atomic-write) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 02:30:56 | [defoe](https://crates.io/crates/defoe) | 0.0.1 | 0 | Defoe — verbatim personal and institutional AI memory client (early access). |
-| 2026-12-06 02:34:22 | [embed-kit](https://crates.io/crates/embed-kit) | 0.1.0 | 0 | Get the information of any web page (oEmbed, Open Graph, Twitter Cards, JSON-LD… |
-| 2026-12-06 02:34:31 | [quiescent](https://crates.io/crates/quiescent) | 0.1.0 | 0 | Sealable admission gates, drain barriers, and ownership primitives for quiescen… |
-| 2026-12-06 02:36:14 | [oxmgr-sdk](https://crates.io/crates/oxmgr-sdk) | 0.1.0 | 0 | Typed, async Rust client for the oxmgr process manager: authenticated IPC contr… |
-| 2026-12-06 02:39:27 | [do-anything](https://crates.io/crates/do-anything) | 0.2.5 | 0 | A declarative test runner for HTTP APIs, command-line programs, SQL databases a… |
-| 2026-12-06 02:39:34 | [native-gui-tui](https://crates.io/crates/native-gui-tui) | 1.0.0 | 0 | Headless cell-grid TUI backend for Native GUI screenshots and smoke frames |
-| 2026-12-06 02:40:10 | [bald-bumpalloc](https://crates.io/crates/bald-bumpalloc) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 02:40:42 | [ouraring-cli](https://crates.io/crates/ouraring-cli) | 0.2.0 | 0 | Command-line client for the Oura Ring API v2: print your data as JSON or keep a… |
-| 2026-12-06 02:43:13 | [nsh-fonts](https://crates.io/crates/nsh-fonts) | 0.1.0 | 0 | Cross-platform system font family enumeration for Native Shell apps in Rust and… |
-| 2026-12-06 02:50:09 | [bald-coff-archive](https://crates.io/crates/bald-coff-archive) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 02:50:14 | [native-gui-web](https://crates.io/crates/native-gui-web) | 1.0.0 | 0 | WebAssembly/HTML5 DOM backend for Native GUI |
-| 2026-12-06 02:53:58 | [langextract-core](https://crates.io/crates/langextract-core) | 0.3.0 | 0 | 150x faster zero-unsafe Rust grounding, chunking, and multilingual alignment co… |
-| 2026-12-06 02:58:04 | [native-gui](https://crates.io/crates/native-gui) | 1.0.0 | 0 | Native cross-platform Rust GUI framework using real Win32, GTK4, Cocoa/AppKit,… |
-| 2026-12-06 02:58:58 | [laravel-embed](https://crates.io/crates/laravel-embed) | 0.1.0 | 0 | Laravel Rust package for embed-kit: get the information of any web page (oEmbed… |
-| 2026-12-06 02:59:59 | [bald-ctf-link](https://crates.io/crates/bald-ctf-link) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 03:02:17 | [rusty_csv](https://crates.io/crates/rusty_csv) | 0.1.0 | 0 | Byte-level RFC 4180 CSV reader with borrowed fields, bounded on hostile input,… |
-| 2026-12-06 03:06:40 | [diffuser](https://crates.io/crates/diffuser) | 1.0.0 | 0 | Convert Represent Markdown presentations into timed MP4 videos with an egui stu… |
-| 2026-12-06 03:08:00 | [handy-models](https://crates.io/crates/handy-models) | 0.4.0 | 0 | The curated transcribe.cpp model catalog shared by Handy, Pi Voice and models.h… |
-| 2026-12-06 03:09:59 | [bald-ctf-read](https://crates.io/crates/bald-ctf-read) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 03:17:59 | [lz0-sys](https://crates.io/crates/lz0-sys) | 0.9.0 | 0 | Raw FFI bindings to the LZ0 v0.1 lossless compressor and decompressor C library |
-| 2026-12-06 03:19:41 | [lz0](https://crates.io/crates/lz0) | 0.9.0 | 0 | Safe Rust bindings for the LZ0 v0.1 lossless compressor and zero-allocation dec… |
-| 2026-12-06 03:19:59 | [bald-ctf-write](https://crates.io/crates/bald-ctf-write) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 03:20:51 | [hep-rjr](https://crates.io/crates/hep-rjr) | 0.2.0 | 0 | Fast, deterministic, inspectable Recursive Jigsaw Reconstruction (RJR) in pure… |
+| 2026-12-06 03:27:27 | [gpui-mui](https://crates.io/crates/gpui-mui) | 0.1.0 | 0 | Unofficial port of Material UI components and Motion springs to GPUI |
+| 2026-12-06 03:28:48 | [pointbreak-libsqlite3-sys](https://crates.io/crates/pointbreak-libsqlite3-sys) | 0.38.1-pb.1 | 0 | Pointbreak native SQLite provider and ownership ABI |
+| 2026-12-06 03:29:28 | [pointbreak-rusqlite](https://crates.io/crates/pointbreak-rusqlite) | 0.40.1-pb.1 | 0 | Pointbreak fork of rusqlite pinned to its patched SQLite provider |
+| 2026-12-06 03:30:00 | [bald-dwarf-read](https://crates.io/crates/bald-dwarf-read) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 03:36:05 | [anycms-gpui](https://crates.io/crates/anycms-gpui) | 0.1.0 | 0 | Reusable UI components for GPUI desktop apps: floatable panels, property panel… |
+| 2026-12-06 03:36:38 | [zakura-pq-keys](https://crates.io/crates/zakura-pq-keys) | 0.0.0 | 0 | Reserved |
+| 2026-12-06 03:38:22 | [agentkit-runtime-core](https://crates.io/crates/agentkit-runtime-core) | 0.1.0 | 0 | Deterministic, pure Sans-I/O Rust agent runtime core state machine |
+| 2026-12-06 03:38:23 | [agentkit-runtime-store](https://crates.io/crates/agentkit-runtime-store) | 0.1.0 | 0 | Atomic CommitBatch persistence seam with MemoryStore and optional SQLite WAL ba… |
+| 2026-12-06 03:38:26 | [agentkit-runtime-host](https://crates.io/crates/agentkit-runtime-host) | 0.1.0 | 0 | Single-writer Tokio host driver for agentkit-runtime with bounded workers, stre… |
+| 2026-12-06 03:38:28 | [agentkit-runtime](https://crates.io/crates/agentkit-runtime) | 0.1.0 | 0 | Deterministic, Sans-I/O Rust agent runtime with atomic SQLite persistence and s… |
+| 2026-12-06 03:39:59 | [bald-dynamic-library](https://crates.io/crates/bald-dynamic-library) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 03:40:18 | [bacnet-device-core](https://crates.io/crates/bacnet-device-core) | 0.16.0 | 0 | Sans-IO BACnet request core: answers ReadProperty, ReadPropertyMultiple, WriteP… |
+| 2026-12-06 03:40:31 | [bacnet-tool](https://crates.io/crates/bacnet-tool) | 0.16.0 | 0 | The bacnet tool's own layer over bacnet-ops: write safety, command classes and… |
+| 2026-12-06 03:49:16 | [laravel-chunk-upload](https://crates.io/crates/laravel-chunk-upload) | 0.1.1 | 0 | Chunked and resumable file uploads for Laravel Rust: receives chunks from Resum… |
+| 2026-12-06 03:50:00 | [bald-eh-frame-rewrite](https://crates.io/crates/bald-eh-frame-rewrite) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 03:52:48 | [recipher-normalize](https://crates.io/crates/recipher-normalize) | 0.1.0 | 0 | Reserved package name for future release |
+| 2026-12-06 03:54:33 | [laravel-html](https://crates.io/crates/laravel-html) | 0.1.0 | 0 | Painless HTML for Laravel Rust: a fluent element builder, and form fields that… |
+| 2026-12-06 03:54:52 | [laravel-rust-wasm](https://crates.io/crates/laravel-rust-wasm) | 0.1.0 | 0 | Runs a Laravel Rust app in a browser tab with laravel-rust-wasm: WASIX shims an… |
+| 2026-12-06 03:59:58 | [bald-elf-arm](https://crates.io/crates/bald-elf-arm) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 04:00:00 | [withings](https://crates.io/crates/withings) | 0.1.0 | 0 | Typed async client for the Withings API |
+| 2026-12-06 04:00:13 | [withings-cli](https://crates.io/crates/withings-cli) | 0.1.0 | 0 | Command-line client for the Withings API: body measurements, activity, sleep an… |
+| 2026-12-06 04:01:57 | [perfect6502_rs](https://crates.io/crates/perfect6502_rs) | 1.0.0 | 0 | A safe rust wrapper for the perfect6502 library |
+| 2026-12-06 04:06:17 | [sci-form-core](https://crates.io/crates/sci-form-core) | 3.0.0 | 0 | Molecular graph, SMILES/SMARTS, geometry, units and standard chemical IO for sc… |
+| 2026-12-06 04:07:25 | [sci-form-ff](https://crates.io/crates/sci-form-ff) | 3.0.0 | 0 | sci-form ff layer |
+| 2026-12-06 04:09:24 | [service-engine-core](https://crates.io/crates/service-engine-core) | 2.0.0 | 0 | Internal crate of service-engine (core model: config, values, validation, query… |
+| 2026-12-06 04:09:26 | [service-engine-dialects](https://crates.io/crates/service-engine-dialects) | 2.0.0 | 0 | Internal crate of service-engine (dialects: survey queries, type maps, knex-com… |
+| 2026-12-06 04:09:26 | [service-engine-graphql](https://crates.io/crates/service-engine-graphql) | 2.0.0 | 0 | Internal crate of service-engine (GraphQL: SDL generation, a graphql-js-compati… |
+| 2026-12-06 04:09:27 | [service-engine-grpc](https://crates.io/crates/service-engine-grpc) | 2.0.0 | 0 | Internal crate of service-engine (gRPC: runtime .proto generation, generic toni… |
+| 2026-12-06 04:09:27 | [service-engine-rest](https://crates.io/crates/service-engine-rest) | 2.0.0 | 0 | Internal crate of service-engine (REST interface and OpenAPI generation). Use t… |
+| 2026-12-06 04:09:58 | [bald-elf-crel](https://crates.io/crates/bald-elf-crel) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 04:10:04 | [sci-form-conformer](https://crates.io/crates/sci-form-conformer) | 3.0.0 | 0 | sci-form conformer layer |
+| 2026-12-06 04:11:08 | [laravel-rust-monitor](https://crates.io/crates/laravel-rust-monitor) | 0.1.0 | 0 | Watches a Laravel for Rust application in production: grouped errors, slow page… |
+| 2026-12-06 04:11:25 | [sci-form-qm](https://crates.io/crates/sci-form-qm) | 3.0.0 | 0 | sci-form qm layer |
+| 2026-12-06 04:12:39 | [sci-form-dynamics](https://crates.io/crates/sci-form-dynamics) | 3.0.0 | 0 | sci-form dynamics layer |
+| 2026-12-06 04:13:46 | [sci-form-spectroscopy](https://crates.io/crates/sci-form-spectroscopy) | 3.0.0 | 0 | sci-form spectroscopy layer |
+| 2026-12-06 04:15:16 | [laravel-observe](https://crates.io/crates/laravel-observe) | 0.1.0 | 0 | Self-hosted observability for Laravel Rust: requests, jobs, commands, queries,… |
+| 2026-12-06 04:17:01 | [laravel-rustwire-macros](https://crates.io/crates/laravel-rustwire-macros) | 0.1.0-alpha.1 | 0 | Procedural macros for laravel-rustwire (experimental) |
+| 2026-12-06 04:17:03 | [laravel-rustwire](https://crates.io/crates/laravel-rustwire) | 0.1.0-alpha.1 | 0 | Experimental: stateful, typed server components for Laravel Rust, with React-fi… |
+| 2026-12-06 04:18:43 | [dcmproof](https://crates.io/crates/dcmproof) | 0.1.0 | 0 | Checks what a DICOM conversion did to the pixels: proves a lossless conversion,… |
+| 2026-12-06 04:18:46 | [dcmproof-cli](https://crates.io/crates/dcmproof-cli) | 0.1.0 | 0 | Command-line interface of dcmproof: checks what a DICOM conversion did to the p… |
 
 ## Data source
 
