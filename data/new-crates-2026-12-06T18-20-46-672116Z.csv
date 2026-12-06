@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T17:25:11.532867Z,nativeview-style,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Framework-agnostic TypedStyle builder, Arc-shared state/media/container rules, and O(1) StyleOverrideMask application directly onto NodeStore word tables."
+2026-12-06T17:26:04.014218Z,cortexa-aws-emr-containers,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EMR-CONTAINERS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T17:26:59.118342Z,latticegate-jose,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"Post-quantum JSON Web Signatures and JSON Web Tokens: ML-DSA (RFC 9964) JWK, JWS and JWT, with a migration verifier that accepts classical tokens only under an explicit policy. Unaudited."
+2026-12-06T17:28:03.249739Z,crunk-ingest,0.533.4,0,0,https://github.com/lognd/frob,"CSS ingest for crunk: ProjectStyles from a project's stylesheets, bucket placement and the organization inventory."
+2026-12-06T17:30:03.05316Z,bald-pool,1.1.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T17:35:15.456275Z,nativeview-wire,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Unified dual-ALPN QUIC / WebTransport + WSS Happy-Eyeballs wire transport for NV
+2026-12-06T17:36:05.812096Z,cortexa-aws-emr-serverless,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EMR-SERVERLESS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T17:36:53.952692Z,sea-orm-turso-driver,0.1.3,0,0,https://github.com/web-casa/sea-orm-turso-driver,"Embedded pure-Rust Turso (Limbo) driver for Sea-ORM 2.0 via ProxyDatabaseTrait, with optional F32_BLOB vector search and schema helpers"
+2026-12-06T17:37:08.782397Z,latticegate-tower,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"Post-quantum bearer-token authentication for Tower and axum: one layer that verifies ML-DSA (RFC 9964) JWTs from a static key or a remote JWK Set, with secure defaults. Unaudited."
+2026-12-06T17:37:56.672767Z,vf_setting-json,0.1.0,0,0,,Save and load vf_setting values as JSON
+2026-12-06T17:38:06.411446Z,vf_setting-toml,0.1.0,0,0,,Save and load vf_setting values as TOML
+2026-12-06T17:38:14.957748Z,vf_setting-yaml,0.1.0,0,0,,Save and load vf_setting values as YAML
+2026-12-06T17:38:31.121644Z,crunk-tokens,0.533.4,0,0,https://github.com/lognd/frob,"The crunk design-token model: the token set derived from a DesignSpec, token naming and Tailwind theme mapping inputs."
+2026-12-06T17:38:43.65142Z,vf_setting-ron,0.1.0,0,0,,Save and load vf_setting values as RON
+2026-12-06T17:40:02.352964Z,bald-response,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T17:40:05.170726Z,mseq_drivers,0.1.0,0,0,https://github.com/MF-Room/mseq_drivers,"Drivers for the chips of the MSeq board: its OLED's SSD1309, the I2C bus to it, and its W25Q16JV NOR flash."
+2026-12-06T17:41:04.368657Z,weida-mqtt,0.1.0-alpha.19,0,0,https://github.com/tuco86/weida,"An MQTT 5.0 client in Rust: connection, session, QoS and subscriptions, usable with no weida in the picture"
+2026-12-06T17:41:05.088111Z,weida-nats,0.1.0-alpha.19,0,0,https://github.com/tuco86/weida,"A NATS core client in Rust: connections, subscriptions, queue groups and request-reply, usable with no weida in the picture"
+2026-12-06T17:41:06.072973Z,weida-nng,0.1.0-alpha.19,0,0,https://github.com/tuco86/weida,"An implementation of the nanomsg Scalability Protocols in Rust: sockets, endpoints and pipes, usable with no weida in the picture"
+2026-12-06T17:41:07.024047Z,weida-zmq,0.1.0-alpha.19,0,0,https://github.com/tuco86/weida,"A ZeroMQ implementation in Rust: contexts, sockets and endpoints, usable with no weida in the picture"
+2026-12-06T17:41:37.615287Z,rupirate,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,The rupirate ecosystem for Laravel Rust: native Rust ports of the Laravel PHP packages.
+2026-12-06T17:44:44.879959Z,shirube,0.1.0,0,0,https://github.com/leamandeep/shirube,Graph-routed memory: SQLite index over JSONL knowledge graph
+2026-12-06T17:45:12.139602Z,nativeview-date-text,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Locale-aware formatted date and countdown text node primitives for Native View Engine.
+2026-12-06T17:46:01.227187Z,cortexa-aws-endusermessaging,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ENDUSERMESSAGING service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T17:47:23.177086Z,latticegate-cli,0.1.0,0,0,https://github.com/BetaBots-LLC/latticegate,"The latticegate command-line tool: post-quantum (ML-DSA, ML-KEM) keys, signatures, JSON Web Tokens, policy profiles and token size checks. Unaudited; not FIPS 140-3 validated."
+2026-12-06T17:48:03.201654Z,monsterxt,0.5.0,0,0,https://github.com/rhodey/MonsterXt,Write apps that survive cosmic radiation
+2026-12-06T17:48:17.231328Z,grit-rs,2.5.1,0,0,https://github.com/Ciriol/grit-rs,Multitree-based personal task manager — Rust + TUI port of climech/grit
+2026-12-06T17:50:01.95403Z,bald-cache-domain,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T17:51:03.121521Z,crunk-layout,0.533.4,0,0,https://github.com/lognd/frob,"crunk's layout-side graphs over parsed scenes: the gamepad focus graph (reachability, traps, default selection, wrap)."
+2026-12-06T17:53:02.934638Z,tenorquant-equity,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Listed-index and single-stock equity derivatives, discrete-dividend American options, SSVI surfaces, and structured notes for TenorQuant."
+2026-12-06T17:53:23.73458Z,passmcp-sdk,0.0.11,0,0,https://github.com/sebastienrousseau/passmcp-sdk-rust,Apache-2.0 Rust MCP client and server SDK with capability-gated 2026-07-28 conformance and offline passmcp attestation verification.
+2026-12-06T17:53:55.333936Z,miglint,0.1.0,0,0,https://github.com/westend-hideout/miglint,"Static safety checks for Rails schema changes, without a database connection"
+2026-12-06T17:55:11.877706Z,nativeview-hot-reload,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Direct O(1) AnchorKey hot-patch index and bounded zero-alloc PendingHotPatchQueue directly over NodeStore transactions.
+2026-12-06T17:56:14.471251Z,cortexa-aws-entityresolution,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ENTITYRESOLUTION service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T17:57:42.003124Z,excel-to-x,0.1.2,0,0,https://github.com/Knackline/rust-excel-to-x,Convert Excel (xlsx/xls) files to JSON or ordered row maps.
+2026-12-06T18:00:33.751504Z,bald-script-expr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T18:00:35.490084Z,crunk-query,0.533.4,0,0,https://github.com/lognd/frob,"The crunk project queries: find, component, dupes, unused, uses, color, map and explain over ingested styles and the token set."
+2026-12-06T18:00:52.464898Z,tenorquant-analytics,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Quote sensitivities, P&L explain, historical/PCA VaR, FRTB SBM, XVA/WWR CVA, SA-CCR, ISDA SIMM, and strategy analytics for TenorQuant."
+2026-12-06T18:01:06.996519Z,tenorquant-fx,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Deliverable and NDF FX forwards/swaps, cross-currency swaps, smile surfaces, local/stochastic volatility models, and FX exotics for TenorQuant."
+2026-12-06T18:01:22.047502Z,tenorquant-hybrids,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Cross-asset joint models, quanto and composite derivatives, callable PRDCs, convertible bonds, and hybrid correlation risk for TenorQuant."
+2026-12-06T18:01:46.147334Z,tenorquant-api,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Practitioner front-door workflows, observable registration, text/HTML reports, and trade interoperability for TenorQuant."
+2026-12-06T18:05:14.056793Z,nativeview-layout,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Shared NodeStore layout layer: StoreLayoutEngine / TextMeasurer traits and the default direct Taffy engine
+2026-12-06T18:06:19.098352Z,cortexa-aws-eventbridgev2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EVENTBRIDGEV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T18:06:40.393347Z,grimble-capabilities,0.533.4,0,0,https://github.com/lognd/frob,"The capability matrix (`docs/design/grimble/binding.md` section 7): per-node, per-atom cells and the one-Unresolved-per-node summary."
+2026-12-06T18:07:09.35616Z,reede,0.9.0,0,0,https://github.com/tectic-ai/reede,"Governed runtime for AI agents: budget, egress, grants and leases checked per run, with signed, hash-chained receipts that verify offline."
+2026-12-06T18:07:55.847144Z,tenorquant,0.1.0,0,0,https://github.com/sigmafieldlabs/tenorquant,"Derivatives pricing, calibration, risk, and analytics for Rust, Python, and WebAssembly."
+2026-12-06T18:09:49.526947Z,hanafubuki-agent-plugin-remote,0.17.0,0,0,https://github.com/licyk/hanafubuki-agent,The hanafubuki-agent plugin that drives a deepseek-harness agent over WebSocket JSON-RPC
+2026-12-06T18:10:02.544727Z,bald-script-parse-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T18:11:19.253391Z,ccitt,0.1.0,0,0,https://github.com/sheaf-pdf/ccitt,"CCITT fax codec (ITU-T T.4 Group 3 and T.6 Group 4), no_std: encoder and decoder with PDF /CCITTFaxDecode and TIFF support"
+2026-12-06T18:14:44.398409Z,tower-http-access-core,0.0.1,0,0,https://github.com/Jankbyte/tower-http-access,Composable HTTP authentication and authorization middleware for Tower and Axum
+2026-12-06T18:15:11.551057Z,nativeview-progress,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Determinate and indeterminate progress indicator primitives and table schemas for Native View Engine.
+2026-12-06T18:15:58.996361Z,cortexa-aws-evs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS EVS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T18:17:10.248551Z,crunk-gallery,0.533.4,0,0,https://github.com/lognd/frob,"The crunk gallery: manifest v1-v3 with shipped JSON Schemas, cell enumeration over [[platform]] and [[screen]], and GALLERY001-005."
+2026-12-06T18:19:09.348797Z,lyite,0.1.0,0,0,https://github.com/fromcode119/lyitejs,"React-compatible server rendering in Rust. Templates produce the same HTML as React's renderToString, so React hydrates it, with no JavaScript on the server."
