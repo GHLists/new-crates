@@ -1,0 +1,72 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T20:21:06.895546Z,briefingprotocol-cli,0.1.1,0,0,https://github.com/briefingprotocol/brief,The Briefing Protocol's native command-line client
+2026-12-06T20:22:10.905123Z,enclaveme-verify,0.0.0,0,0,https://github.com/mikecb/enclaveme,Attestation evidence verification for EnclaveMe (placeholder; under development)
+2026-12-06T20:22:45.944068Z,vta-hcp-client,0.1.0,0,0,https://github.com/OpenVTC/verifiable-trust-infrastructure,"The Human Context Protocol Context Client: asks a person's VTA for a grant, holds its access token out of every log and model context, and reads and writes under it"
+2026-12-06T20:25:13.529279Z,nativeview-backend-web,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,WASM DOM and streaming Declarative Shadow DOM SSR backend for Native View Engine.
+2026-12-06T20:26:38.672648Z,hol-ark30-signature-slh,2.3.0-pre.4,0,0,https://github.com/RustCrypto/traits,"Traits for cryptographic signature algorithms (e.g. ECDSA, Ed25519)"
+2026-12-06T20:27:50.129625Z,hol-ark30-slh-dsa,0.1.0,0,0,https://github.com/RustCrypto/signatures,Pure Rust implementation of SLH-DSA (aka SPHINCS+) as described in the FIPS-205 standard
+2026-12-06T20:28:21.82983Z,hol-ark30-codec,0.2.0,0,0,https://github.com/hashgraph-online/ark-30,Bounded deterministic CBOR for the provisional ARK-30 wire profile
+2026-12-06T20:28:51.078186Z,hol-ark30-crypto,0.2.0,0,0,https://github.com/hashgraph-online/ark-30,Replaceable post-quantum providers with opaque ARK-30 key custody
+2026-12-06T20:29:14.414149Z,hol-ark30-core,0.2.0,0,0,https://github.com/hashgraph-online/ark-30,Deterministic ARK-30 protocol model and authorization engine
+2026-12-06T20:30:01.163953Z,bald-lto-build,1.0.0,0,0,https://github.com/kevinheavey/bald,Internal LLVM LTO helper build and packaging tool. External use is unsupported.
+2026-12-06T20:30:39.784925Z,axvora-documents,0.1.0,0,0,https://github.com/axvora-rs/enterprise,Safe document templating and rendering for AXVORA.
+2026-12-06T20:32:03.667612Z,hol-ark30-keystore,0.2.0,0,0,https://github.com/hashgraph-online/ark-30,"Authenticated ARK-30 vaults, durable snapshots and wrapping-key storage"
+2026-12-06T20:32:40.283204Z,enclaveme-android,0.0.0,0,0,https://github.com/mikecb/enclaveme,Android Keystore backend for EnclaveMe (placeholder; under development)
+2026-12-06T20:33:37.048481Z,jevy-core,0.2.0,0,0,https://github.com/sangddn/jevy,"Sans-IO parser, checker, normalizer, and stepping evaluator for jevy decision flows."
+2026-12-06T20:34:18.792896Z,ifcx-param,0.1.0,0,0,https://github.com/LTplus-AG/ifcx-param,Reference evaluator for ifcx-param parametric object definitions
+2026-12-06T20:35:10.925252Z,nativeview-clipboard,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Standalone opt-in NV clipboard capability module (NV_MOD_CLIPBOARD_SERVICE_ID = 0x0010)
+2026-12-06T20:35:46.609142Z,ferro-http,0.1.0,0,0,https://github.com/vardan-developer/ferro-http,"Zero-Cargo-dependency Rust web server and HTTP/1.1, HTTP/2, HTTP/3 (QUIC), TLS 1.3, WebSocket, SSE & reverse proxy engine."
+2026-12-06T20:37:00.486829Z,detente-core,0.1.1,0,0,https://github.com/jaemk/detente,"Conflict parsing, diffing, and repository access for detente"
+2026-12-06T20:37:02.931299Z,detente-gui,0.1.1,0,0,https://github.com/jaemk/detente,gpui window for detente
+2026-12-06T20:37:05.593742Z,detente,0.1.1,0,0,https://github.com/jaemk/detente,"GitHub PR review, git merge conflict resolution, and code navigation"
+2026-12-06T20:38:52.531431Z,gpui-cupertino,0.0.0,0,0,https://github.com/shenghaiyang/gpui-cupertino,"A Cupertino Design Library for GPUI, aligned with Apple's Human Interface Guidelines"
+2026-12-06T20:39:36.528784Z,oxi-ssl-symm,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"Constant-time symmetric ciphers and AEAD modes for oxi-ssl: AES, ChaCha20-Poly1305, GCM, and more"
+2026-12-06T20:40:06.775106Z,bald-lto-built,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T20:40:14.953259Z,jixel-cli,0.5.15,0,0,,CLI adapter for jixel JPEG XL encoder
+2026-12-06T20:40:24.22579Z,oxi-ssl-rand,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,CTR_DRBG (NIST SP 800-90A) and the operating system's entropy source for oxi-ssl
+2026-12-06T20:40:28.622624Z,oxi-ssl-asn1,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"ASN.1 DER reader and writer, with BER-to-DER conversion, for oxi-ssl"
+2026-12-06T20:40:32.412436Z,oxi-ssl-hash,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"Message digests, MACs, and key derivation functions for oxi-ssl: SHA-2, SHA-3, HMAC, HKDF, Argon2, and more"
+2026-12-06T20:40:37.311568Z,oxi-ssl-pem,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"PEM (RFC 7468) encoding and decoding for oxi-ssl, read the way OpenSSL reads it"
+2026-12-06T20:42:03.950315Z,hol-ark30-adaptive,0.1.0,0,0,https://github.com/hashgraph-online/ark-30,Policy-selected ARK-30 signatures for existing accounts and post-quantum co-signers
+2026-12-06T20:42:45.206826Z,enclaveme-ffi,0.0.0,0,0,https://github.com/mikecb/enclaveme,Swift and Kotlin bindings for EnclaveMe (placeholder; under development)
+2026-12-06T20:43:52.549837Z,axvora-calendar,0.1.0,0,0,https://github.com/axvora-rs/enterprise,"Calendar events, recurrence, and availability for AXVORA."
+2026-12-06T20:45:14.823262Z,creduent,2.5.0,0,0,https://github.com/idevsec/creduent-rs,"The official Rust SDK for Creduent: the open standard and security protocol for cryptographic AI agent identity, capability delegation, and trust verification using Ed25519 and DNS."
+2026-12-06T20:45:21.205866Z,nativeview-codegen,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Multi-language ABI, policy, flat-op codec, and hybrid Direct-FFI code generator for Native View Engine."
+2026-12-06T20:45:23.577782Z,mhd,0.1.0,0,0,https://github.com/almanaculum/marcellus,Periodic quasi-static magnetohydrodynamics for staggered Stokes flow and steady currents
+2026-12-06T20:47:27.886618Z,trigibber,0.1.0,0,0,,"Tamper-evident, deterministically replayable event log with seals and signed checkpoints; no_std + alloc core with a WASM verifier."
+2026-12-06T20:47:31.797192Z,anyvoice,0.2.0,0,0,https://github.com/phil65/anyvoice-rs,"Unified async Rust Text-to-Speech library with streaming, pipelined sentence synthesis, word timings, disk caching, and multiple providers (OpenAI, Edge TTS, ElevenLabs)"
+2026-12-06T20:47:45.371663Z,anyvoice-cli,0.2.0,0,0,https://github.com/phil65/anyvoice-rs,"CLI for anyvoice Text-to-Speech (Edge TTS, OpenAI, ElevenLabs)"
+2026-12-06T20:48:55.155111Z,oxi-ssl-bignum,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,Constant-time arbitrary-precision integers and prime generation for oxi-ssl
+2026-12-06T20:53:12.229439Z,enclaveme-nvidia,0.0.0,0,0,https://github.com/mikecb/enclaveme,NVIDIA confidential-computing GPU backend for EnclaveMe (placeholder; under development)
+2026-12-06T20:55:12.769862Z,nativeview-linking,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Standalone opt-in NV deep linking & external URL capability module (NV_MOD_LINKING_SERVICE_ID = 0x0013)
+2026-12-06T20:55:55.419072Z,zpq-blake2-160,0.3.0,0,0,https://github.com/valargroup/bonsai,"Bonsai (ZPQ-B2SB-160), a hash-based signature scheme for Zcash transparent outputs"
+2026-12-06T20:58:13.911782Z,bald-macho-dependency-info,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T20:58:16.918206Z,axvora-audit,0.1.0,0,0,https://github.com/axvora-rs/enterprise,Tamper-evident audit event contracts for AXVORA.
+2026-12-06T20:59:10.415229Z,oxi-ssl-pkey,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"Public-key algorithms for oxi-ssl: ML-KEM, ML-DSA, SLH-DSA, RSA, the NIST curves, Ed25519, Ed448, X25519, X448, and DH"
+2026-12-06T21:00:02.70062Z,bald-macho-dylib,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T21:01:32.179732Z,enclaveme-agent,0.0.0,0,0,https://github.com/mikecb/enclaveme,Key agent that holds EnclaveMe keys inside a compute enclave (placeholder; under development)
+2026-12-06T21:01:46.542955Z,flay-core,0.1.0,0,0,https://github.com/gloom-fm/flay-rs,"Flay 2.14.5's structural duplication analysis for Ruby, computed from Prism's syntax tree"
+2026-12-06T21:02:05.534972Z,flay-cli,0.1.0,0,0,https://github.com/gloom-fm/flay-rs,"flay-rs: Flay 2.14.5's structural duplication analysis for Ruby files, as JSON"
+2026-12-06T21:02:23.983903Z,flog-core,0.1.0,0,0,https://github.com/gloom-fm/flog-rs,"Flog 4.10.0's complexity scores for Ruby, computed from Prism's syntax tree"
+2026-12-06T21:02:30.968371Z,flog-cli,0.1.0,0,0,https://github.com/gloom-fm/flog-rs,"flog-rs: Flog 4.10.0's complexity scores for Ruby files, as JSON"
+2026-12-06T21:02:51.480296Z,reek-core,0.1.0,0,0,https://github.com/gloom-fm/reek-rs,"Reek 6.5.0's code smells for Ruby, computed from Prism's syntax tree"
+2026-12-06T21:03:16.111715Z,meshcraft,0.1.0,0,0,https://github.com/cpmech/meshcraft,Mesh Generators for Finite Element Analyses
+2026-12-06T21:05:12.036615Z,nativeview-router,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Type-safe stack, tab, modal, and deep-link router bridged over binary navigation packets."
+2026-12-06T21:05:35.068088Z,ferro-netsim,0.2.0,0,0,https://github.com/vardan-developer/network-simulator,"Rootless Linux network simulator with real kernel namespaces, L3 Clos routing, fault injection, NAT gateway, declarative services, shared FUSE storage, and live SVG GUI"
+2026-12-06T21:08:41.43221Z,klopf,0.0.0,0,0,,Link two computers with an invite and let their agents exchange messages. In development; this version is a placeholder.
+2026-12-06T21:08:53.058585Z,atomic-write-file-xplat,0.1.0,0,0,https://github.com/thehouseisonfire/rust-atomic-write-file,Streaming single-file replacement with explicit publication outcomes
+2026-12-06T21:09:27.983984Z,oxi-ssl-pkcs,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"Key files for oxi-ssl: PKCS #8, SubjectPublicKeyInfo, PKCS #1, SEC1, and DH parameters, in DER and PEM"
+2026-12-06T21:10:01.933928Z,bald-output-prepopulate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T21:11:48.061529Z,rubycritic-core,0.1.0,0,0,https://github.com/gloom-fm/rubycritic-rs,"RubyCritic 5.0.0's quality report for Ruby code, computed with the flay-core, flog-core and reek-core engines"
+2026-12-06T21:13:11.592543Z,laravel-brain,0.1.0,0,0,https://github.com/jyoungblood/laravel-brain-rust,Laravel Brain's interactive architecture viewer with a Rust source-code analyzer
+2026-12-06T21:13:59.508846Z,axvora-query,0.1.0,0,0,https://github.com/axvora-rs/data,"Typed, injection-resistant filtering, sorting, and pagination for AXVORA."
+2026-12-06T21:14:34.050455Z,lilytub-studio,0.1.14,0,0,https://github.com/ad-si/LilyTub,LilyTub Studio: a desktop app for engraving LilyPond scores with LilyTub
+2026-12-06T21:15:14.834169Z,nativeview-runtime,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Framework-agnostic host runtime for NV: zero-copy NvSceneView publication, LaidOutScene orchestration, WakeBridge, FrameTickHook, and single-entry C ABI"
+2026-12-06T21:15:26.304491Z,kumikit-plugin,0.1.0,0,0,https://github.com/kumikit/kumikit,Guest-side SDK for Kumikit core plugins (WASM components)
+2026-12-06T21:15:32.666351Z,kumikit-provider,0.1.0,0,0,https://github.com/kumikit/kumikit,Guest-side SDK for Kumikit provider plugins (WASM components)
+2026-12-06T21:15:35.767699Z,kumikit-tool,0.1.0,0,0,https://github.com/kumikit/kumikit,Guest-side SDK for Kumikit tool plugins (WASM components)
+2026-12-06T21:16:57.042404Z,xul_grrs,0.1.0,0,0,https://github.com/CYBERWOLF333/grrs,A tool to search files
+2026-12-06T21:17:10.603221Z,laravel-rollbar,0.1.0,0,0,https://github.com/laravel-rust/crates,"Rollbar error reporting for Laravel Rust: errors, panics, failed jobs and logged errors, with the person, the request, telemetry and deploy notifications"
+2026-12-06T21:18:43.09173Z,oxi-ssl-x509,0.1.0-alpha.1,0,0,https://github.com/NewEarthTech/oxi-ssl,"X.509 certificates, CRLs, and certificate requests for oxi-ssl: parse, write, sign, and verify"
+2026-12-06T21:19:24.01803Z,rvoip-sip-policy,0.5.4,0,0,https://github.com/eisenzopf/rvoip,Transport-independent SIP policy evaluation for rvoip
+2026-12-06T21:20:01.68963Z,bald-pdb-dbi,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
