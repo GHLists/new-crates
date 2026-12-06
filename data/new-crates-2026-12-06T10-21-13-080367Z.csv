@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T09:20:35.526088Z,rtflow-dash,0.7.0,0,0,https://github.com/varphone/rtflow,MPEG-DASH MPD and segment endpoints for rtflow
+2026-12-06T09:20:39.156473Z,interoptopus_delphi_macros,0.1.0,0,0,https://github.com/AccredoNZ/interoptopus-delphi,Delphi panic boundary macros for Interoptopus.
+2026-12-06T09:20:43.918553Z,interoptopus_delphi_types,0.1.0,0,0,https://github.com/AccredoNZ/interoptopus-delphi,Same-bits Delphi carrier types for the Interoptopus Delphi backend.
+2026-12-06T09:20:49.033472Z,interoptopus_delphi,0.1.0,0,0,https://github.com/AccredoNZ/interoptopus-delphi,Delphi declaration backend for Interoptopus 0.16.6.
+2026-12-06T09:20:53.986867Z,rust4delphi,0.1.0,0,0,https://github.com/AccredoNZ/rust4delphi,Statically link Rust crates into Win32 and Win64 Delphi applications.
+2026-12-06T09:21:09.704656Z,mink-trace,0.1.0,0,0,https://github.com/fierceX/mink,Read-only offline session trace builder and Perfetto/OTLP/HTML exporter for mink
+2026-12-06T09:23:09.395762Z,cretula-release-drill,0.0.1,0,0,https://github.com/cretula/release-drill,"Throwaway package for drills of cretula's release process; test keys only, not cretula"
+2026-12-06T09:25:50.8389Z,cortexa-aws-connectcampaigns,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECTCAMPAIGNS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T09:27:23.168653Z,atsam4cmp16c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMP16C microcontroller
+2026-12-06T09:28:05.605312Z,tensmem,0.11.0,0,0,https://github.com/tenslib/tensmem,"Memory for tensors: CPU RAM and GPU VRAM buffers behind one type, memory-mapped files, the list of devices."
+2026-12-06T09:28:10.336854Z,troll-core,0.3.2,0,0,https://github.com/michelabboud/troll,"Registry model, locked store, leases and sweep for troll. No network, no terminal."
+2026-12-06T09:28:16.932611Z,troll-probe,0.3.2,0,0,https://github.com/michelabboud/troll,"Listening-socket probe and owner classification for troll, one implementation per platform."
+2026-12-06T09:29:03.838297Z,smudge-test,0.5.0,0,0,https://github.com/QaidVoid/smudge,Headless test harness for the Smudge GUI library
+2026-12-06T09:30:02.319132Z,bald-subprocess,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T09:30:46.555189Z,rtflow-file,0.7.0,0,0,https://github.com/varphone/rtflow,"Container demuxing and file playback for rtflow (MP4, MKV, MPEG-TS, WAV, raw)"
+2026-12-06T09:31:55.885841Z,byeoljari,0.1.1,0,0,https://github.com/choidaruhan/byeoljari,"Find the right agent skill for the task, and load only that one."
+2026-12-06T09:33:37.894093Z,laravel-rust-audit,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-audit,"An audit log for Laravel for Rust applications: who changed what on which record, when, with the old and new values."
+2026-12-06T09:36:08.893546Z,cortexa-aws-connectcampaignsv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECTCAMPAIGNSV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T09:37:32.633883Z,atsam4cmp8c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMP8C microcontroller
+2026-12-06T09:39:19.081726Z,nineto5-core,0.2.0,0,0,,"Shared 9to5 foundation: constants, civil-date helpers, and alloc/std shim"
+2026-12-06T09:39:20.712944Z,nineto5-ast,0.2.0,0,0,,9to5 calendar language AST types and chumsky parser
+2026-12-06T09:39:21.597607Z,nineto5-bf,0.2.0,0,0,,Brainfuck to 9to5 schedule compiler
+2026-12-06T09:39:22.481659Z,nineto5-lang,0.2.0,0,0,,9to5 bytecode and Calendar storage
+2026-12-06T09:39:25.891909Z,nineto5-png,0.2.0,0,0,,9to5 PNG calendar codec: embed/extract calendars in tEXt chunks
+2026-12-06T09:39:52.132371Z,rtflow-rtmp,0.7.0,0,0,https://github.com/varphone/rtflow,RTMP publish/play server for rtflow
+2026-12-06T09:40:01.410873Z,bald-temporal-profile,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T09:41:42.841747Z,tensformats,0.3.0,0,0,https://github.com/tenslib/tensformats,"Model files (GGUF, safetensors, Hugging Face directories, SentencePiece models) read into one description, checked against their formats' rules as they are read."
+2026-12-06T09:41:57.272614Z,scancipher-core,0.1.0-alpha.1,0,0,https://github.com/blackberrylabs/scancipher-rs,Cryptographic inventory and post-quantum compliance engine for scancipher-rs
+2026-12-06T09:42:05.790015Z,scancipher,0.1.0-alpha.1,0,0,https://github.com/blackberrylabs/scancipher-rs,Umbrella crate of the scancipher-rs project: re-exports the scancipher-core engine
+2026-12-06T09:42:09.089526Z,scancipher-mcp,0.1.0-alpha.1,0,0,https://github.com/blackberrylabs/scancipher-rs,"MCP server (stdio) for scancipher-rs, started by the scancipher-rs mcp subcommand"
+2026-12-06T09:42:14.75457Z,scancipher-rs,0.1.0-alpha.1,0,0,https://github.com/blackberrylabs/scancipher-rs,Cryptographic inventory and post-quantum compliance scanner
+2026-12-06T09:42:17.062274Z,scancipher-gui,0.1.0-alpha.1,0,0,https://github.com/blackberrylabs/scancipher-rs,"Graphical interface for scancipher-rs (Tauri v2, phase 6)"
+2026-12-06T09:46:11.004221Z,cortexa-aws-connectcases,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECTCASES service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T09:46:30.695646Z,konomanoasa-tree-sitter-corpus,0.1.0,0,0,https://github.com/konomanoasa/tree-sitter-corpus,Tree-sitter grammar for Tree-sitter test corpus files.
+2026-12-06T09:46:31.83863Z,mekiki,0.3.0,0,0,https://github.com/sahenjp/mekiki,"Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server and CLI"
+2026-12-06T09:47:41.908596Z,atsam4cms4c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMS4C microcontroller
+2026-12-06T09:49:54.501655Z,zwire-serde,0.3.0,0,0,https://github.com/kjmin-dev/zwire,"Optional serde Serialize/Deserialize bridge for zwire-protocol WireValue, WireCodec, and StatePatch"
+2026-12-06T09:50:59.173107Z,rtflow-source,0.7.0,0,0,https://github.com/varphone/rtflow,Built-in synthetic media sources for rtflow tests and demos
+2026-12-06T09:51:31.049743Z,nineto5-sck,0.2.0,0,0,https://github.com/Nauja/9to5,9to5 Schedule Compiler Kit
+2026-12-06T09:52:57.514511Z,bald-version-collating,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T09:54:03.475294Z,nineto5-cli,0.2.0,0,0,https://github.com/Nauja/9to5,Headless runner and terminal UI for the 9to5 language
+2026-12-06T09:55:52.084569Z,nsh-kline,0.1.0,0,0,https://github.com/Ancienttwo/byok-sdk,"A candlestick (K-line) stock chart for Native Shell (NSH) apps, drawn and driven in Rust on desktop and mobile"
+2026-12-06T09:56:01.107838Z,cortexa-aws-connecthealth,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECTHEALTH service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T09:57:51.188222Z,atsam4cms8c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMS8C microcontroller
+2026-12-06T10:00:01.122771Z,bald-version-script-exact,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T10:00:05.386819Z,rtflow-webrtc,0.7.0,0,0,https://github.com/varphone/rtflow,WHIP/WHEP endpoints for rtflow
+2026-12-06T10:01:40.209899Z,nineto5-pico,0.2.0,0,0,https://github.com/Nauja/9to5,9to5 runtime and hardware services for RP2040
+2026-12-06T10:05:30.312009Z,ruanim,0.1.0,0,0,https://github.com/levogne/ruanim,"Dependency-free animation, smooth-scroll and gesture core in safe Rust: commands and timestamps in, numbers and events out."
+2026-12-06T10:05:40.888455Z,ruanim-mcp,0.1.0,0,0,https://github.com/levogne/ruanim,MCP server over stdio that lets AI agents drive the RuAnim animation core with JSON commands.
+2026-12-06T10:05:44.358576Z,ruanim-web,0.1.0,0,0,https://github.com/levogne/ruanim,"WebAssembly exports for the RuAnim animation core, without bindgen or outside code."
+2026-12-06T10:06:19.14093Z,cortexa-aws-connectparticipant,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECTPARTICIPANT service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T10:09:50.304468Z,mukutistsh,0.1.0,0,0,https://github.com/muktiaji13/mukutistsh,Multi-language scripting orchestrator and universal CLI toolkit
+2026-12-06T10:09:59.995665Z,bald-wasm-const-expr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T10:10:48.381136Z,calibr-model,0.1.0,0,0,https://github.com/ml-rust/calibr,"Canonical parametric CST IR, multi-body/configuration feature DAG, and persistent topological naming for Calibr"
+2026-12-06T10:11:12.961387Z,rtflow-rtsp-client,0.7.0,0,0,https://github.com/varphone/rtflow,RTSP play/publish client with automatic transport fallback for rtflow
+2026-12-06T10:12:55.398079Z,nineto5-wasm,0.2.0,0,0,https://github.com/Nauja/9to5,WebAssembly bindings for the 9to5 Schedule Compiler Kit
+2026-12-06T10:13:23.856564Z,corvid-extension-host,0.14.0,0,0,https://github.com/DosangGu/corvid,"Plugin manifest loader, permission registry, and ExtensionHost core for Corvid"
+2026-12-06T10:13:34.226279Z,calibr-sketch,0.1.0,0,0,https://github.com/ml-rust/calibr,2D parametric constraint sketcher and planar half-edge profile extractor for Calibr
+2026-12-06T10:13:41.313889Z,calibr-view,0.1.0,0,0,https://github.com/ml-rust/calibr,"CAD-first 120 Hz viewport engine, shading modes, SAH BVH picking, measure, section, 2D overlay, and WGSL rasterization for Calibr"
+2026-12-06T10:13:45.247911Z,calibr-ai,0.1.0,0,0,https://github.com/ml-rust/calibr,"Local/BYOK MCP tool router, LSP server, and dry-run CST diff review for Calibr"
+2026-12-06T10:13:50.567753Z,calibr-sim,0.1.0,0,0,https://github.com/ml-rust/calibr,"Watertight Tet4/Tet10 meshing, femr FEA bridge, live GPU DFM linter, and Monte Carlo tolerance stack-up for Calibr"
+2026-12-06T10:15:03.487786Z,qtcloud-create-cli,0.1.0-alpha.1,0,0,https://github.com/quanttide/qtcloud-create,量潮创意云的命令行：读写内容服务的租户 / 类别 / 创意
+2026-12-06T10:16:25.516314Z,freshcrab,0.1.1,0,0,https://github.com/scarabeusiv/freshcrab,Automatic updater and validator for openSUSE Tumbleweed/Factory
+2026-12-06T10:16:51.499669Z,cortexa-aws-connectscheduling,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECTSCHEDULING service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T10:17:19.034638Z,greencrag,0.1.0,0,0,https://github.com/greenharness/greencrag,Lint and query a repository's features/*.md feature map
+2026-12-06T10:19:32.873495Z,doc-template-engine,0.1.0,0,0,https://github.com/lugata/doc-template-engine,"High-performance document template engine for DOCX, XLSX, PDF, TXT, CSV, and XML"
+2026-12-06T10:20:00.40513Z,bald-wasm-import-identities,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T10:20:20.647706Z,rtflow-admin,0.7.0,0,0,https://github.com/varphone/rtflow,Optional admin console (API + SPA) for rtflow
