@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-05T23:22:36.90282Z,torogao-meshfit,0.6.0,0,0,,"Image/video to animatable-mesh conversion middle for Torogao: fail-closed GLB intake and freeze, topology disposition, canonical skeleton fitting, hash-bound weight transfer, morph carry-over, the M1…"
+2026-12-05T23:25:37.254207Z,brushx-interactive,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Interactive editing and hosted sessions for BrushX
+2026-12-05T23:30:01.103609Z,bald-riscv-encoding,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T23:34:04.826593Z,term-graphics,0.1.0,0,0,https://github.com/akitenkrad/rs-term-graphics,"Image protocol detection (kitty/sixel/iTerm2), kitty-safe terminal setup and teardown, image caching and a stroke font for ratatui apps"
+2026-12-05T23:35:19.700169Z,zgx-mlua-sys,0.13.1,0,0,https://github.com/mlua-rs/mlua,Low level (FFI) bindings to Lua 5.5/5.4/5.3/5.2/5.1 (including LuaJIT) and Luau. zgx's fork of mlua-sys 0.13.0: Luau is built without its asserts where the build has no debug assertions (see ZGX_PATC…
+2026-12-05T23:35:39.017965Z,brushx-builtins,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Standard Bash and POSIX builtins for BrushX
+2026-12-05T23:36:05.00584Z,tanny-ir,0.5.0,0,0,https://github.com/soasme/tanny,Give a model of the Temporal IR its meaning in TLA+.
+2026-12-05T23:39:59.085969Z,bald-script-class-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T23:41:17.946327Z,rs-tickets,0.1.0,0,0,https://github.com/akitenkrad/rs-tickets,Local-first issue tracker for the terminal
+2026-12-05T23:45:37.737088Z,brushx-experimental-builtins,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,Experimental builtins for BrushX
+2026-12-05T23:47:55.028993Z,plurto,0.0.1,0,0,,Official Rust library for building Plurto bots. Reserved name; the full library is coming soon.
+2026-12-05T23:48:06.313774Z,softfern-icons,0.1.0,0,0,https://github.com/Softfern/Softfern-Core,"A curated, locally bundled Hugeicons Stroke Rounded icon set with optional Iced rendering."
+2026-12-05T23:48:16.989626Z,softfern-config,0.1.0,0,0,https://github.com/Softfern/Softfern-Core,"Typed, recoverable JSON and TOML configuration management with atomic writes and migrations."
+2026-12-05T23:48:29.581706Z,softfern-ui,0.1.0,0,0,https://github.com/Softfern/Softfern-Core,"A calm, accessible Iced design system with fern-green accents, shared themes, and reusable desktop components."
+2026-12-05T23:48:43.772214Z,softfern-core,0.1.0,0,0,https://github.com/Softfern/Softfern-Core,A general-purpose foundation for lightweight Rust desktop applications.
+2026-12-05T23:52:58.266349Z,depz-camera-sdk-sys,0.3.1,0,0,,"The C ABI of the DEPZ camera SDK, one to one (generated from contracts/sdk/include/depz)"
+2026-12-05T23:52:59.868574Z,depz-camera-sdk,0.3.1,0,0,,"The DEPZ camera SDK for Rust: cameras, recordings, the depth pipeline (a binding over the native SDK's C ABI)"
+2026-12-05T23:53:01.641366Z,bald-script-env-methods,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-05T23:55:46.107111Z,brushx-shell,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,BrushX command-line shell and embeddable invocation API
+2026-12-05T23:57:49.895637Z,vti-passkey,0.1.0,0,0,https://github.com/OpenVTC/verifiable-trust-infrastructure,Shared WebAuthn passkey ceremonies and storage for the VTA and VTC
+2026-12-06T00:00:01.87299Z,bald-script-file-match,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T00:03:15.011074Z,laravel-rust-infinispan,0.2.0,0,0,https://github.com/marciopaiva/laravel-rust-infinispan,"Infinispan cache and session drivers for Laravel for Rust, over the Hot Rod protocol"
+2026-12-06T00:05:42.655219Z,brushx,0.1.0,0,0,https://github.com/BryanHeBY/BrushX,"BrushX, a Bash-compatible shell written in Rust and built for embedding"
+2026-12-06T00:06:21.644501Z,entsoe,0.0.1,0,0,https://github.com/hupe1980/entsoe,"The ENTSO-E Transparency Platform for Rust: typed queries and market documents (IEC 62325-451-6) for day-ahead prices, load and generation"
+2026-12-06T00:06:24.691668Z,eeg,0.0.1,0,0,https://github.com/hupe1980/eeg,"The German Renewable Energy Sources Act (EEG) for Rust: support rates, degression and the negative-price rule, cited by paragraph"
+2026-12-06T00:06:27.880087Z,cargo-turbodot,0.6.0,0,0,https://github.com/nokola/storvald,"Builds a TurboDot app for Android: makes its Android project from the facts in its Cargo.toml, builds its Rust with cargo-ndk, then runs Gradle."
+2026-12-06T00:06:45.47083Z,phantom-fractal-lang-ts,0.1.0,0,0,https://github.com/Hedronite/phantom,TypeScript source extractor for Phantom.
+2026-12-06T00:06:46.126627Z,alpha2-diagnose,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"Format-neutral document diagnostics for alpha2: a document tree, a JSON reader that recovers, a schema walker, advice and fixes. Placeholder; the first release is 0.1.0."
+2026-12-06T00:06:48.328035Z,phantom-fractal-analyze,0.1.0,0,0,https://github.com/Hedronite/phantom,Impact analysis over a Phantom call graph.
+2026-12-06T00:08:22.03906Z,phantom-fractal-extract,0.1.0,0,0,https://github.com/Hedronite/phantom,"Walk, hash, and persist Rust, Go, and TypeScript trees for Phantom."
+2026-12-06T00:09:46.557251Z,arc-gpui-base,0.4.0,0,0,https://github.com/eighteendreamer/Arc-rs,"Arc-rs maintained fork: Behavior, interaction, and infrastructure foundations for GPUI applications."
+2026-12-06T00:09:59.810549Z,bald-script-spec-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
