@@ -8,45 +8,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 01:19 UTC
+## Latest list — 2026-12-06 02:21 UTC
 
-New crates published between 2026-12-06 00:19 UTC and 2026-12-06 01:19 UTC.
+New crates published between 2026-12-06 01:19 UTC and 2026-12-06 02:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T01-19-44-239714Z.csv)
+[Full CSV](data/new-crates-2026-12-06T02-21-01-166173Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 00:20:01 | [bald-script-targets](https://crates.io/crates/bald-script-targets) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 00:21:36 | [ic-frodokem](https://crates.io/crates/ic-frodokem) | 0.7.0 | 0 | FrodoKEM-1344 (SHAKE and AES), post-quantum key encapsulation from plain LWE, f… |
-| 2026-12-06 00:24:40 | [lactea-host](https://crates.io/crates/lactea-host) | 0.3.3 | 0 | Host-side helpers for embedding lactea: directory texture provider, image decod… |
-| 2026-12-06 00:27:10 | [tinymem](https://crates.io/crates/tinymem) | 0.1.0 | 0 | Small memcpy, memmove, memset, memcmp and bcmp for bare-metal targets. |
-| 2026-12-06 00:27:19 | [control-table-derive](https://crates.io/crates/control-table-derive) | 0.1.0 | 0 | Derive macros for the control-table crate. |
-| 2026-12-06 00:27:23 | [control-table](https://crates.io/crates/control-table) | 0.1.0 | 0 | A no_std register table derived from plain structs, shared by a control loop an… |
-| 2026-12-06 00:28:25 | [dyffr](https://crates.io/crates/dyffr) | 0.0.1 | 0 | Stateless state-sync SDK for decoupled, concurrent callers over stdio and JSON-… |
-| 2026-12-06 00:29:58 | [bald-section-class](https://crates.io/crates/bald-section-class) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 00:32:15 | [seikika-connect-core](https://crates.io/crates/seikika-connect-core) | 0.6.0 | 0 | Seikika: the connector control channel's rules without I/O (command hub, sessio… |
-| 2026-12-06 00:36:20 | [voxglyph](https://crates.io/crates/voxglyph) | 0.2.0 | 0 | Reusable Rust 3D SDF talking-avatar library and CLI with parallel Rayon raymarc… |
-| 2026-12-06 00:39:34 | [seikika-meta-signals](https://crates.io/crates/seikika-meta-signals) | 0.6.0 | 0 | The meta-scoring package's signals about a portal's standards, as NDJSON record… |
-| 2026-12-06 00:39:43 | [tensgrammar](https://crates.io/crates/tensgrammar) | 0.2.0 | 0 | Grammars (GBNF) and JSON schemas that hold a language model's output to a form:… |
-| 2026-12-06 00:39:51 | [seikika-connector-tokei](https://crates.io/crates/seikika-connector-tokei) | 0.6.0 | 0 | Seikika connector that counts code, comments and blank lines per language with… |
-| 2026-12-06 00:39:58 | [bald-veneer-routes](https://crates.io/crates/bald-veneer-routes) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 00:48:20 | [capcli](https://crates.io/crates/capcli) | 0.1.0 | 0 | Placeholder crate reserving the 'capcli' name. The real CLI lives at https://gi… |
-| 2026-12-06 00:50:18 | [vito-macros](https://crates.io/crates/vito-macros) | 0.1.0 | 0 | Macros for the Vito web framework. |
-| 2026-12-06 00:52:10 | [bald-version-script-lex](https://crates.io/crates/bald-version-script-lex) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 00:52:20 | [vito-db](https://crates.io/crates/vito-db) | 0.1.0 | 0 | Database support for the Vito web framework. |
-| 2026-12-06 00:53:25 | [vito-openapi](https://crates.io/crates/vito-openapi) | 0.1.0 | 0 | OpenAPI documents and API docs for the Vito web framework. |
-| 2026-12-06 00:53:36 | [vito-ui](https://crates.io/crates/vito-ui) | 0.1.0 | 0 | Pages rendered with Svelte and Vite for the Vito web framework. |
-| 2026-12-06 00:53:59 | [vito](https://crates.io/crates/vito) | 0.1.0 | 0 | A small, friendly web framework for Rust, built on axum. |
-| 2026-12-06 00:56:23 | [mdtohtml-cli](https://crates.io/crates/mdtohtml-cli) | 0.5.1 | 0 | Turn project Markdown (specs, design notes, decision logs) into standalone HTML… |
-| 2026-12-06 00:57:04 | [laravel-cookie-consent](https://crates.io/crates/laravel-cookie-consent) | 0.1.0 | 0 | A cookie consent banner for Laravel Rust: one include in your layout, with the… |
-| 2026-12-06 00:59:59 | [bald-version-wildcards](https://crates.io/crates/bald-version-wildcards) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 01:02:44 | [dma-buffers](https://crates.io/crates/dma-buffers) | 0.1.0 | 0 | Ring and queue buffers for DMA transfers on small microcontrollers. |
-| 2026-12-06 01:03:37 | [rogrid](https://crates.io/crates/rogrid) | 0.6.0 | 0 | Next.js for Luau Roblox games — typed RPC, zero boilerplate, automatic runtime… |
-| 2026-12-06 01:04:27 | [knowledge-architect-history](https://crates.io/crates/knowledge-architect-history) | 0.0.0 | 0 | Placeholder of a crate of knowledge-architect, published at its next release |
-| 2026-12-06 01:07:26 | [osc-protocol](https://crates.io/crates/osc-protocol) | 0.1.0 | 0 | OpenServoCore servo bus protocol: builders and in-place parsers for OSC protoco… |
-| 2026-12-06 01:09:59 | [bald-vfs-overlay](https://crates.io/crates/bald-vfs-overlay) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 01:15:59 | [issy-macros](https://crates.io/crates/issy-macros) | 0.2.0 | 0 | Procedural macro implementation for the Issy frontend |
-| 2026-12-06 01:18:54 | [arc-gpui-component](https://crates.io/crates/arc-gpui-component) | 0.4.0 | 0 | Arc-rs maintained fork: GPUI Component: the styled component library of GPUI Ki… |
+| 2026-12-06 01:20:00 | [bald-wasm-data-order](https://crates.io/crates/bald-wasm-data-order) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 01:29:59 | [bald-wasm-definitions](https://crates.io/crates/bald-wasm-definitions) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 01:35:45 | [ouraring](https://crates.io/crates/ouraring) | 0.1.0 | 0 | Typed async client for the Oura Ring API v2 |
+| 2026-12-06 01:40:02 | [bald-wasm-sections](https://crates.io/crates/bald-wasm-sections) | 1.0.0 | 0 | Checked, zero-copy framing of WebAssembly sections. |
+| 2026-12-06 01:40:14 | [photophore](https://crates.io/crates/photophore) | 0.0.0 | 0 | A design and motion system for Rust interfaces, as a layer on egui. Work in pro… |
+| 2026-12-06 01:49:08 | [laravel-tenants-domains](https://crates.io/crates/laravel-tenants-domains) | 0.1.0 | 0 | Custom domains for laravel-tenants: tenants prove they own a domain with a DNS… |
+| 2026-12-06 01:50:41 | [bald-wasm-shared](https://crates.io/crates/bald-wasm-shared) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 01:50:52 | [emob-events](https://crates.io/crates/emob-events) | 0.11.0 | 0 | The de.emob.* CloudEvents catalogue: event types, schema URIs, data classificat… |
+| 2026-12-06 01:53:40 | [myapigw](https://crates.io/crates/myapigw) | 0.0.1 | 0 | Local-first AI & GitHub API security gateway (name reserved — development in pr… |
+| 2026-12-06 01:54:43 | [fonttide](https://crates.io/crates/fonttide) | 0.1.0 | 0 | Bounded, cancellable font discovery and on-demand OpenType font snapshots. |
+| 2026-12-06 01:59:59 | [bald-wasm-value-types](https://crates.io/crates/bald-wasm-value-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 02:01:09 | [tunr-plugin-sdk](https://crates.io/crates/tunr-plugin-sdk) | 0.1.0 | 0 | C ABI and Rust SDK for authoring Tunr native CLI command plugins |
+| 2026-12-06 02:01:12 | [tunr](https://crates.io/crates/tunr) | 1.0.0 | 0 | Command-line music player with interactive TUI |
+| 2026-12-06 02:03:52 | [phrase-codec](https://crates.io/crates/phrase-codec) | 0.1.0 | 0 | Phrase-based compression with very fast decoding, for sequencing quality scores… |
+| 2026-12-06 02:04:50 | [native-gui-core](https://crates.io/crates/native-gui-core) | 1.0.0 | 0 | Core abstraction, widget model, and layout engine for Native GUI |
+| 2026-12-06 02:04:52 | [native-gui-cocoa](https://crates.io/crates/native-gui-cocoa) | 1.0.0 | 0 | Native Cocoa/AppKit backend for Native GUI |
+| 2026-12-06 02:04:52 | [native-gui-gtk](https://crates.io/crates/native-gui-gtk) | 1.0.0 | 0 | Native GTK4 backend for Native GUI |
+| 2026-12-06 02:04:53 | [native-gui-mock](https://crates.io/crates/native-gui-mock) | 1.0.0 | 0 | Headless Mock backend and in-process E2E testing framework for Native GUI |
+| 2026-12-06 02:04:55 | [native-gui-win32](https://crates.io/crates/native-gui-win32) | 1.0.0 | 0 | Native Win32 backend for Native GUI |
+| 2026-12-06 02:05:34 | [photophore-ui](https://crates.io/crates/photophore-ui) | 0.0.0 | 0 | Photophore UI: a design and motion system for Rust interfaces, as a layer on eg… |
+| 2026-12-06 02:07:01 | [arc-gpui-kit](https://crates.io/crates/arc-gpui-kit) | 0.4.0 | 0 | Arc-rs maintained fork: GPUI Kit: one dependency for building desktop applicati… |
+| 2026-12-06 02:09:46 | [laravel-pail](https://crates.io/crates/laravel-pail) | 0.1.0 | 0 | Tail your Laravel Rust application's logs in the terminal, live, with filters,… |
+| 2026-12-06 02:10:01 | [bald-wasm-values](https://crates.io/crates/bald-wasm-values) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 02:14:27 | [midad-net](https://crates.io/crates/midad-net) | 0.2.0 | 0 | Where a midad program may connect: the address rules the interpreter and a comp… |
+| 2026-12-06 02:15:18 | [zst-tokens](https://crates.io/crates/zst-tokens) | 0.1.0 | 0 | Utilities for working with zero-sized types (ZSTs) as tokens in Rust. |
+| 2026-12-06 02:16:35 | [native-gui-host](https://crates.io/crates/native-gui-host) | 1.0.0 | 0 | Backend-agnostic application host services (local, mock, or remote/MCP-backed)… |
+| 2026-12-06 02:19:59 | [bald-x86-got-relax](https://crates.io/crates/bald-x86-got-relax) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
