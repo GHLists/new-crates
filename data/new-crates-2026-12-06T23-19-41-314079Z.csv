@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T22:20:03.928903Z,bald-pdb-uses,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T22:23:42.223945Z,axvora-storage,0.1.0,0,0,https://github.com/axvora-rs/storage,Streaming object storage contracts and a local filesystem provider for AXVORA.
+2026-12-06T22:25:11.565437Z,nativeview-shortcuts,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Standalone opt-in NV declarative keyboard shortcuts module: sparse 1-word nv.shortcuts table, nv.res.shortcut_bindings flat resource, zero-alloc priority-scoped ShortcutRegistry, and ActiveShortcuts…"
+2026-12-06T22:26:46.277946Z,camus-actor-macros,0.4.0,0,0,https://github.com/thepartly/camus,"The macro of the actor kind: #[actor], an actor as a module of handlers"
+2026-12-06T22:26:50.679527Z,camus-actor,0.4.0,0,0,https://github.com/thepartly/camus,"The actor kind: an execution that holds a state and reacts to what it receives, declared as a module of handlers"
+2026-12-06T22:27:16.6172Z,viskit-pipeline,1.0.0,0,0,https://github.com/akahmys/viskit,Cached pull-based DAG execution over viskit's filters
+2026-12-06T22:27:46.624504Z,skill-router-agent-orchestrator,1.0.0-rc.1,0,0,https://github.com/callmetechnophile/skills,Dependency DAG topological wave scheduler for multi-agent execution
+2026-12-06T22:29:30.470324Z,variant-client,0.1.1,0,0,https://github.com/vpegado/variant,Rust client for the Variant A/B testing service
+2026-12-06T22:30:04.501837Z,bald-pe-weak,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T22:30:35.841036Z,torogao-rig,0.6.0,0,0,,"INP1 puppet evaluation for Torogao: container/payload import, fixed-step deterministic parameter and physics evaluation, and a measurement-grade CPU rasterizer. Independent Torogao-lane implementatio…"
+2026-12-06T22:34:52.800326Z,axvora-communication,0.1.0,0,0,https://github.com/axvora-rs/runtime,Typed provider-neutral service calls with an optional authenticated HTTP transport.
+2026-12-06T22:35:11.895363Z,nativeview-tv,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Standalone opt-in TV spatial focus engine, remote/web key normalizer, and title-safe overscan calculator for Native View Engine"
+2026-12-06T22:35:22.037046Z,moq-rtsp,0.0.1,0,0,https://github.com/moq-dev/moq,RTSP camera ingest for Media over QUIC
+2026-12-06T22:36:54.987299Z,nagara_ecs_derive,0.2.0,0,0,https://github.com/EgorLin/nagara_ecs,Derive macros for nagara_ecs
+2026-12-06T22:38:03.961039Z,moq-webrtc,0.22.0,0,0,https://github.com/moq-dev/moq,Media over QUIC - WebRTC: the WHIP/WHEP gateway
+2026-12-06T22:39:20.649877Z,skill-router-skill-activation,1.0.0-rc.1,0,0,https://github.com/callmetechnophile/skills,Skill activation planning and directory hash verification
+2026-12-06T22:39:47.377697Z,leptoskit_auth_ui,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Drop-in sign-in and account screens for leptoskit, restyled with Tailwind classes, on the web and natively."
+2026-12-06T22:39:58.799593Z,leptoskit_gpu,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Shared wgpu device, capability tier probing, surface configuration, and device-lost recovery shared by leptoskit_canvas, leptoskit_3d, leptoskit_rive, and leptoskit_game."
+2026-12-06T22:40:01.659276Z,bald-pe-write-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T22:40:04.898218Z,leptoskit_mcp,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"First-class Model Context Protocol (MCP) server, macros, hierarchical access levels, guides, and scoped Personal Access Tokens for leptoskit apps."
+2026-12-06T22:40:08.278173Z,leptoskit_mcp_codegen,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Extensible AI provider plugin, marketplace, desktop bundle (.mcpb), and local installer codegen for leptoskit MCP servers."
+2026-12-06T22:40:11.969211Z,leptoskit_mcp_macros,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Procedural macros (#[mcp::tool], #[mcp::hidden], #[mcp::resource], #[mcp::prompt]) for leptoskit_mcp."
+2026-12-06T22:44:39.66476Z,filecrew,0.2.0,0,0,https://github.com/acus9345/filecrew,"Edit Word, Excel, PowerPoint, OpenDocument and PDF form files from AI agents by ref, keeping every untouched byte of the original."
+2026-12-06T22:45:11.750337Z,nativeview-web-html-web,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Web DOM and SSR table system renderer for `nativeview-web-html` semantic elements.
+2026-12-06T22:46:02.12075Z,axvora-messaging,0.1.0,0,0,https://github.com/axvora-rs/messaging,Transactional outbox and idempotent inbox contracts for AXVORA.
+2026-12-06T22:46:39.653263Z,torogao-viseme,0.6.0,0,0,,"Deterministic bake of Rhubarb Lip Sync mouth-shape cues onto Torogao's Fac_ mouth morph channels at 60 Hz: the oracle stays at authoring time, the baked torogao-viseme-track/1 document is the shippin…"
+2026-12-06T22:50:25.161694Z,minigun,0.0.1,0,0,https://github.com/soren-n/minigun-rs,"Property-based testing with integrated shrinking, a run-wide time budget and reproducible runs"
+2026-12-06T22:55:11.449891Z,nativeview-query-view,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Reactive query/action hooks, detached Trigger slot bridge, RAII SuspendGuard QuerySuspense streaming boundary, and progressive ActionForm for nativeview-query and nativeview-view."
+2026-12-06T22:56:39.366197Z,torogao-motion-clip,0.6.0,0,0,,"Parser, validator, and deterministic layer-replay evaluator for torogao-motion-clip/1 documents (mocap P1): field-strict JSON, the D-736 additive layer model, canonical 60 Hz evaluation per the forma…"
+2026-12-06T22:56:48.606207Z,dedup-format,0.1.0,0,0,https://github.com/adapt-to-it/dedup,"deDUP: compact binary serialization format with in-message deduplication, columnar encoding and entropy coding"
+2026-12-06T22:57:16.248187Z,torogao-mobile-rig,0.6.0,0,0,,"Torogao Mobile rig lane: the torogao-character/1 record schema (identity lock, prompt identity, body/face parameters, expressions, rig and art sections), the Step 0 derive gate, the A10.1/A10.2 verdi…"
+2026-12-06T22:57:18.634511Z,axvora-ai,0.1.0,0,0,https://github.com/axvora-rs/ai,Optional provider-neutral AI contracts for AXVORA.
+2026-12-06T22:58:12.128282Z,rs-reals2halves,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-reals2halves,Convert little-endian f32 reals to f16/bf16
+2026-12-06T22:58:12.654395Z,dengjen-voice-loader,5.0.0,0,0,https://github.com/ZirekHQ/dengjen,Loads a dengjen voice by dispatching its config to the matching model backend
+2026-12-06T23:02:07.835321Z,ref-lease,0.1.0,0,0,https://github.com/osdlc/osdlc,"The protocol half of compare-and-swap leases on git refs: how a push result and a fetch error are read, and the canonical JSON a lease payload is written as. The Rust twin of @osdlc/ref-lease."
+2026-12-06T23:02:32.892645Z,bald-resolve-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:02:41.244445Z,harness-knowledge,0.4.0,0,0,https://github.com/osdlc/osdlc,"Compiled, cited facts about coding-agent harnesses (binaries, flags, environment markers, config and skills folders, instruction files) with a lookup by harness, subject, version, platform and model.…"
+2026-12-06T23:02:45.339552Z,laravel-postgresql-enhanced,0.1.0,0,0,https://github.com/laravel-rust/crates,"PostgreSQL features for Laravel Rust: extensions, views, functions, triggers, domains, partial and covering indexes, PostgreSQL column types, row level security, zero-downtime migrations, explain, la…"
+2026-12-06T23:03:23.135797Z,leptoskit_mcp_ui,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Drop-in builder UI components for connecting external AI assistants (ConnectAi), managing OAuth + PAT grants (ConnectedAiApps), and creating scoped Personal Access Tokens (PersonalAccessTokens)."
+2026-12-06T23:03:46.874337Z,leptoskit_reactive,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Fine-grained push-pull reactive graph, stores, scoped async executor, causal observability, and production flight recorder for leptoskit."
+2026-12-06T23:04:22.330559Z,bald-reproduce,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:05:11.926977Z,nativeview-scroll-physics,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Pluggable, zero-allocation scroll physics engine, composable ScrollBehavior decorators, platform presets, and per-container nv.scroll_physics overrides."
+2026-12-06T23:08:28.515291Z,axvora-host,0.1.0,0,0,https://github.com/axvora-rs/runtime,Application composition and lifecycle management for AXVORA.
+2026-12-06T23:09:54.815627Z,comtai,0.2.0,0,0,https://github.com/SYKhayyat/comtai,"Branch-scoped task list that lives in your repo, and that your coding agent can write to"
+2026-12-06T23:10:02.896069Z,bald-script-assignments,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:10:31.328646Z,formatkit-schema,0.2.1,0,0,https://github.com/JidouGhost-TL/formatkit,"Declarative binary schema IR, verifier, and round-trip editing engine"
+2026-12-06T23:13:51.411159Z,leptoskit_web,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Zero-Tachys fine-grained DOM renderer, Async SSR, single-pass hydrator, islands, lightweight HTML builder, and Axum integration for leptoskit."
+2026-12-06T23:15:11.780637Z,nativeview-sync-view,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Reactive multiplayer/SDUI bridge, detached Trigger slot recycling, split meta/cursor presence hooks, and Declarative Shadow DOM LiveSlot/LiveInputSlot for nativeview-sync and nativeview-view."
+2026-12-06T23:19:39.706172Z,axvora-harness,0.1.0,0,0,https://github.com/axvora-rs/harness,"Dependency-aware, evidence-based engineering harness for AXVORA."
