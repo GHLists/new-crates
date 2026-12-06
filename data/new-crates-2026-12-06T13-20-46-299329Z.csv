@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T12:19:58.944415Z,bald-elf-replace-reloc-riscv64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T12:20:59.641341Z,uirapia-core,0.1.0,0,0,https://github.com/fike/uirapia,"Core domain types, safe file walker, line index, and baseline primitives for Uirapia."
+2026-12-06T12:21:01.48177Z,uirapia-iac,0.1.0,0,0,https://github.com/fike/uirapia,Infrastructure-as-Code and AI Agent/MCP configuration security auditor.
+2026-12-06T12:21:02.035366Z,uirapia-lsp,0.1.0,0,0,https://github.com/fike/uirapia,Built-in Language Server Protocol engine for real-time editor diagnostics.
+2026-12-06T12:21:02.896928Z,uirapia-mcp,0.1.0,0,0,https://github.com/fike/uirapia,Built-in Model Context Protocol server for AI Code Agents.
+2026-12-06T12:21:03.236965Z,uirapia-sarif,0.1.0,0,0,https://github.com/fike/uirapia,"SARIF 2.1.0, CycloneDX, and OpenVEX serialization and deduplication."
+2026-12-06T12:24:13.275407Z,uirapia-sast,0.1.0,0,0,https://github.com/fike/uirapia,Tree-sitter CST/AST SAST engine and intraprocedural taint tracking.
+2026-12-06T12:24:40.069451Z,openjoc-scene,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Metadata-only scene and reconstruction-basis assembly for OpenJOC
+2026-12-06T12:24:46.833625Z,recite-fixture,0.2.0,0,0,https://github.com/plethu/recite,"Runtime fixtures: host answers that drive Recite dialogue headlessly, for traces and coverage."
+2026-12-06T12:27:04.492964Z,taktsim,0.0.0,0,0,https://github.com/taktsim/taktsim,"The taktsim project's name: discrete-event simulation of production lines. For now, use taktsim-cli (the command) or taktsim-run (the library)."
+2026-12-06T12:27:10.65807Z,cortexa-aws-datazone,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DATAZONE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T12:27:16.471464Z,weida-amqp-codec,0.1.0-alpha.18,0,0,https://github.com/tuco86/weida,"AMQP 1.0 codec: the Part 1 type system, frames, performatives and message sections, sans-I/O"
+2026-12-06T12:27:18.187099Z,weida-mqtt-codec,0.1.0-alpha.18,0,0,https://github.com/tuco86/weida,"MQTT 5.0 wire codec: fixed header, Variable Byte Integers, the property framework and the control packets, sans-I/O"
+2026-12-06T12:27:18.714719Z,weida-nats-codec,0.1.0-alpha.18,0,0,https://github.com/tuco86/weida,"NATS client protocol codec: the twelve control-line verbs and the NATS/1.0 header block, sans-I/O"
+2026-12-06T12:27:19.044356Z,weida-sp,0.1.0-alpha.18,0,0,https://github.com/tuco86/weida,"nanomsg/NNG Scalability Protocols (SP v1) codec: TCP protocol header, message framing and the per-protocol headers, sans-I/O"
+2026-12-06T12:27:28.346215Z,weida-amqp,0.1.0-alpha.18,0,0,https://github.com/tuco86/weida,"An AMQP 1.0 client in Rust: connections, sessions and links, usable with no weida in the picture"
+2026-12-06T12:30:01.143132Z,bald-gcc-lto-discovery,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T12:30:46.0507Z,secure-my-env-core,0.1.0,0,0,https://github.com/inbox-hasibur/secure-my-env,"Core encryption, .env parser, diff/merge engine, and .gitignore safety guard for secure-my-env"
+2026-12-06T12:31:23.963288Z,secure-my-env-cli,0.1.0,0,0,https://github.com/inbox-hasibur/secure-my-env,"Standalone CLI binary for pushing, pulling, and merging encrypted .env bundles"
+2026-12-06T12:34:13.338284Z,uirapia-sca,0.1.0,0,0,https://github.com/fike/uirapia,"Lockfile parser, OSV/EPSS/KEV enrichment, and reachability analyzer."
+2026-12-06T12:34:39.864068Z,openjoc-container,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Bounded raw E-AC-3 and seekable ISO BMFF input for OpenJOC
+2026-12-06T12:34:47.480633Z,recite-fixturegen,0.2.0,0,0,https://github.com/plethu/recite,Deterministic synthetic fixture generator for Recite benchmark profiles.
+2026-12-06T12:35:58.33383Z,agito-mcp,0.4.0,0,0,https://github.com/TahaHachana/agito,A Model Context Protocol server that lets AI agents drive a browser through agito
+2026-12-06T12:36:01.979525Z,cortexa-aws-dax,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DAX service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T12:37:51.944421Z,hyprzero-rudiment-sdk,0.1.0-alpha.2,0,0,https://github.com/hyprzero-ai/hyprzero,Author native extensions for HyprZero
+2026-12-06T12:39:59.043997Z,bald-icf-relocations,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T12:42:15.436682Z,xenos_macros,0.1.0,0,0,,Procedural macros for the [`xenos`](https://crates.io/crates/xenos) HTTP server framework.
+2026-12-06T12:44:11.686087Z,uirapia-secrets,0.1.0,0,0,https://github.com/fike/uirapia,"Contextual secret scanner (SIMD patterns, entropy, AST & Git history)."
+2026-12-06T12:44:39.260064Z,openjoc-wave,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Checked WAV serialization for OpenJOC diagnostic and base PCM
+2026-12-06T12:44:50.429712Z,recite-lsp,0.2.0,0,0,https://github.com/plethu/recite,Language server for Recite source files.
+2026-12-06T12:45:06.243747Z,nativeview-abi-macros,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Procedural derive macros (`#[derive(NvAbi)]`, `nv_policy!`) for Native View Engine C ABI schemas."
+2026-12-06T12:45:08.614689Z,nativeview-hash,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Zero-dependency no_std const-fn XXH64 and compile-time identity keys shared by every NV crate and host.
+2026-12-06T12:45:11.230403Z,nativeview-i18n,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Platform-first, wasm32-ready CLDR internationalization and localization for Native View Engine"
+2026-12-06T12:45:14.608604Z,nativeview-module-build,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Shared build.rs helpers (cc compilation and pkg-config probing) for NV native OS capability modules.
+2026-12-06T12:45:16.723953Z,nativeview-physics,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Zero-dependency, zero-allocation closed-form spring, decay, rubber-band, smooth-wheel, velocity, and easing solvers for Native View Engine."
+2026-12-06T12:46:45.52121Z,cortexa-aws-deadline,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DEADLINE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T12:50:16.502592Z,sdk-claude-code,0.1.0,0,0,https://github.com/BeHuk-D/claude-code-sdk-rs,Async Rust SDK for driving the Claude Code CLI
+2026-12-06T12:54:13.03677Z,uirapia,0.1.0,0,0,https://github.com/fike/uirapia,"Single-binary CLI entry point for Uirapia (scan, lsp, mcp, merge, init)."
+2026-12-06T12:54:34.179565Z,bald-input-arena-seed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T12:54:38.879223Z,openjoc-hrtf-distribution,0.21.1,0,0,https://github.com/chyinan/OpenJOC,Lossless signed-24-bit packing for OpenJOC built-in HRTF resources
+2026-12-06T12:54:43.416053Z,katang-timeline,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Deterministic timeline primitives for Katang
+2026-12-06T12:54:46.683986Z,katang-scheduler,0.1.0,0,0,https://github.com/rjaysolamo/Katang,"Generic, allocation-conscious animation scheduling for Katang"
+2026-12-06T12:54:49.575614Z,katang-spring,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Deterministic analytical spring physics for Katang
+2026-12-06T12:54:52.316279Z,recite-benchmarks,0.2.0,0,0,https://github.com/plethu/recite,"Benchmark fixtures, drivers, and report generation for Recite."
+2026-12-06T12:54:52.807817Z,katang-keyframes,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Typed keyframe tracks and repeat/reverse playback for Katang
+2026-12-06T12:54:56.562225Z,katang-visual,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Renderer-independent visual effect values for Katang
+2026-12-06T12:55:10.801547Z,nativeview-timer,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Cancel-on-drop one-shot sleep future shared by every NV crate: one lazily spawned timer thread on native, setTimeout on wasm32."
+2026-12-06T12:55:37.93435Z,laravel-rust-translation,0.1.0-beta.2,0,0,https://github.com/ekrist1/laravel-rust-localization,Laravel-style localization and optional LibreTranslate support for Laravel for Rust.
+2026-12-06T12:56:37.934471Z,cortexa-aws-detective,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DETECTIVE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:00:00.985277Z,bald-input-binary-object,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T13:02:20.152665Z,reallyme-hsm-kit,0.5.1,0,0,https://github.com/reallyme/platform,Pinned key and signing contracts for application key custody
+2026-12-06T13:02:43.199355Z,typed-cedar-ir,0.0.0,0,0,https://github.com/sagikazarmark/typed-cedar,Internal schema model shared by typed-cedar crates; not a public API
+2026-12-06T13:02:57.841532Z,typed-cedar-macros,0.0.0,0,0,https://github.com/sagikazarmark/typed-cedar,Procedural macros for typed-cedar; use typed-cedar instead
+2026-12-06T13:03:00.605625Z,xenos,0.1.0,0,0,https://github.com/oxidized-js/xenos,"HTTP framework on Hyper and Tokio with routing, request extractors, shared state, and optional route macros"
+2026-12-06T13:03:05.901074Z,synthllm,0.1.0,0,0,https://gitlab.com/aarcange/synthmerge,"Self-contained LLM client with retries, SSE streaming, response caching and endpoint fallbacks"
+2026-12-06T13:03:24.635737Z,typed-cedar-build,0.0.0,0,0,https://github.com/sagikazarmark/typed-cedar,"Generate typed-cedar Rust code from a Cedar schema, in build.rs or as a checked-in file"
+2026-12-06T13:03:27.082388Z,synthcore,0.1.0,0,0,https://gitlab.com/aarcange/synthmerge,"Git, hunk and patch-location utilities"
+2026-12-06T13:03:46.796788Z,typed-cedar,0.0.0,0,0,https://github.com/sagikazarmark/typed-cedar,"Typed Cedar entities, actions, requests and schemas for Rust: derive them, generate them from a schema, or check one against the other"
+2026-12-06T13:04:08.784129Z,katang-style,0.1.0,0,0,https://github.com/rjaysolamo/Katang,"Typed, renderer-independent styling primitives for Katang"
+2026-12-06T13:04:47.329165Z,recite-bevy,0.2.0,0,0,https://github.com/plethu/recite,Headless-friendly Bevy 0.20 companion for Recite dialogue assets and sessions.
+2026-12-06T13:05:03.360201Z,openjoc-hrtf-sadie-ii-d1-ku100,0.21.1,0,0,https://github.com/chyinan/OpenJOC,SADIE II D1/KU100 built-in HRTF resource for OpenJOC
+2026-12-06T13:05:10.8757Z,nativeview-codec,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Zero-unsafe, zero-runtime-dependency Tier-2 little-endian binary codec primitives and #[derive(NvCodec)]"
+2026-12-06T13:06:01.637179Z,grabbr,0.0.1,0,0,https://github.com/humanlysystems/grab,Core library of grab: download videos and audio as MP4 or MP3
+2026-12-06T13:06:08.354054Z,cortexa-aws-device-farm,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DEVICE-FARM service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:10:04.310885Z,bald-input-decompress,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T13:10:40.779233Z,ppr-rs,0.1.0,0,0,https://github.com{GH_USER}/ppr-rs,"Fast CLI ETL pipeline for web scraping, CSV cleaning, fuzzy deduplication, and ML feature signal auditing"
+2026-12-06T13:11:41.703695Z,kavach-ai-sdk,0.4.0,0,0,https://github.com/bluehawksai/kavach-ai-sdk,Official Rust SDK for the Kavach governed agent platform (preview).
+2026-12-06T13:14:47.679357Z,recite-ffi,0.9.0,0,0,https://github.com/plethu/recite,C ABI and MessagePack host bindings for Recite dialogue sessions
+2026-12-06T13:15:13.337926Z,nativeview-hybrid-spec,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Lean declarative Direct-FFI / Hybrid FFI specification IR, syn frontend, shared lowering model, and Rust code emitter."
+2026-12-06T13:16:02.39403Z,cortexa-aws-devops-agent,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS DEVOPS-AGENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T13:18:04.91676Z,magpiedb,0.1.0,0,0,https://github.com/magpiedb/magpie,"Embedded store for AI-agent traces: full-text search, whole-trace queries and sums in one engine."
+2026-12-06T13:19:59.086085Z,bald-input-ppc64-opd,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T13:20:19.762246Z,xenos_client,0.1.0,0,0,,"An asynchronous HTTP/HTTPS client crate for [`Xenos`](https://crates.io/crates/xenos), built on Hyper and Tokio."

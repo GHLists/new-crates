@@ -8,100 +8,87 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 12:19 UTC
+## Latest list — 2026-12-06 13:20 UTC
 
-New crates published between 2026-12-06 11:18 UTC and 2026-12-06 12:19 UTC.
+New crates published between 2026-12-06 12:19 UTC and 2026-12-06 13:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T12-19-03-232191Z.csv)
+[Full CSV](data/new-crates-2026-12-06T13-20-46-299329Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 11:19:59 | [bald-coff](https://crates.io/crates/bald-coff) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 11:20:44 | [half-sample](https://crates.io/crates/half-sample) | 0.1.29 | 0 | Half.Sample acquisition client with a bundled Windows x64 runtime |
-| 2026-12-06 11:21:03 | [rtflow](https://crates.io/crates/rtflow) | 0.7.0 | 0 | Async RTSP/RTP client, server and on-demand proxy framework for embedded media |
-| 2026-12-06 11:21:06 | [tenstok](https://crates.io/crates/tenstok) | 0.3.0 | 0 | Tokenizers for language models, from the model's own files: a GGUF file's vocab… |
-| 2026-12-06 11:23:35 | [cindra-ir](https://crates.io/crates/cindra-ir) | 0.1.0 | 0 | Shared flat IR for Cindra |
-| 2026-12-06 11:23:39 | [cindra-compiler](https://crates.io/crates/cindra-compiler) | 0.1.0 | 0 | HTML/CSS subset compiler for Cindra (dev and build only) |
-| 2026-12-06 11:23:40 | [cindra-runtime](https://crates.io/crates/cindra-runtime) | 0.1.0 | 0 | CPU-first native GUI runtime for Cindra |
-| 2026-12-06 11:23:43 | [cindra-cli](https://crates.io/crates/cindra-cli) | 0.1.0 | 0 | The cindra developer command-line tool |
-| 2026-12-06 11:23:44 | [cindra-macros](https://crates.io/crates/cindra-macros) | 0.1.0 | 0 | Derive and attribute macros for Cindra state |
-| 2026-12-06 11:24:38 | [openjoc-qmf](https://crates.io/crates/openjoc-qmf) | 0.21.1 | 0 | ETSI QMF analysis and synthesis for OpenJOC |
-| 2026-12-06 11:25:49 | [bakanotifier-schema](https://crates.io/crates/bakanotifier-schema) | 0.1.0 | 0 | Request and response types for the bakanotifier HTTP API |
-| 2026-12-06 11:25:57 | [cuttle-local-llm](https://crates.io/crates/cuttle-local-llm) | 0.4.0 | 0 | Cuttle: local LLM orchestrator for heterogeneous home clusters. One OpenAI-comp… |
-| 2026-12-06 11:26:00 | [bakanotifier-sdk](https://crates.io/crates/bakanotifier-sdk) | 0.1.0 | 0 | Rust client for the bakanotifier HTTP API |
-| 2026-12-06 11:26:22 | [cortexa-aws-customer-profiles](https://crates.io/crates/cortexa-aws-customer-profiles) | 0.1.0 | 0 | AWS CUSTOMER-PROFILES service client and resource abstractions for cortexa-rust… |
-| 2026-12-06 11:28:43 | [laravel-rust-image-core](https://crates.io/crates/laravel-rust-image-core) | 0.1.0 | 0 | Rust port of intervention/image-laravel: image manipulation, resizing, encoding… |
-| 2026-12-06 11:28:46 | [aifuel-runtime](https://crates.io/crates/aifuel-runtime) | 0.2.0 | 0 | Portable agent runtime facade: typed command dispatch over provider adapters an… |
-| 2026-12-06 11:28:49 | [laravel-rust-image](https://crates.io/crates/laravel-rust-image) | 0.1.0 | 0 | Rust port of intervention/image-laravel: image manipulation, resizing, encoding… |
-| 2026-12-06 11:29:25 | [datalink-wasm](https://crates.io/crates/datalink-wasm) | 0.4.0 | 0 | WebAssembly bindings for ACARS, ARINC 622, ADS-C, and FANS-1/A CPDLC decoding |
-| 2026-12-06 11:29:59 | [bald-ctf-relabel](https://crates.io/crates/bald-ctf-relabel) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 11:31:54 | [recite-core](https://crates.io/crates/recite-core) | 0.2.0 | 0 | Core Recite AST, identifiers, values, diagnostics, and schema model. |
-| 2026-12-06 11:32:09 | [recite-ui](https://crates.io/crates/recite-ui) | 0.2.0 | 0 | Shared Fluent resource contract for Recite-owned user interfaces. |
-| 2026-12-06 11:32:25 | [recite-config](https://crates.io/crates/recite-config) | 0.2.0 | 0 | Shared local configuration and capability contracts for Recite tooling. |
-| 2026-12-06 11:32:29 | [recite-parser](https://crates.io/crates/recite-parser) | 0.2.0 | 0 | Recite DSL parser and source mapping. |
-| 2026-12-06 11:32:34 | [tackroom](https://crates.io/crates/tackroom) | 0.1.0 | 0 | Find, install and launch coding agent harnesses as ACP agents |
-| 2026-12-06 11:32:36 | [tackroom-cli](https://crates.io/crates/tackroom-cli) | 0.1.0 | 0 | Command line tool for trying the tackroom library |
-| 2026-12-06 11:32:38 | [injectguard](https://crates.io/crates/injectguard) | 0.1.0 | 0 | Heuristic prompt-injection detector and sanitizer for untrusted text fed to AI… |
-| 2026-12-06 11:32:39 | [recite-compiler](https://crates.io/crates/recite-compiler) | 0.2.0 | 0 | Recite compiler, validator, POT extractor, and compiled asset writer. |
-| 2026-12-06 11:33:10 | [acp-room](https://crates.io/crates/acp-room) | 0.1.0 | 0 | Shared chat rooms where people, ACP clients and coding agents talk together |
-| 2026-12-06 11:34:39 | [openjoc-emdf](https://crates.io/crates/openjoc-emdf) | 0.21.1 | 0 | Bounded EMDF parsing and explicit JOC profile validation |
-| 2026-12-06 11:34:47 | [recite-prose](https://crates.io/crates/recite-prose) | 0.2.0 | 0 | Spelling and grammar checking of Recite dialogue prose. |
-| 2026-12-06 11:35:02 | [xfmp4](https://crates.io/crates/xfmp4) | 0.1.1 | 0 | Stateless ISO BMFF / CMAF fMP4 initialization and media fragment packer for xiu |
-| 2026-12-06 11:35:52 | [cortexa-aws-data-pipeline](https://crates.io/crates/cortexa-aws-data-pipeline) | 0.1.0 | 0 | AWS DATA-PIPELINE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 11:39:59 | [bald-dso-definitions](https://crates.io/crates/bald-dso-definitions) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 11:40:22 | [ftr-io](https://crates.io/crates/ftr-io) | 1.0.0 | 0 | Read and write FTR transaction traces |
-| 2026-12-06 11:40:22 | [hwp-rs](https://crates.io/crates/hwp-rs) | 0.1.1 | 0 | Rust parser for Hancom Office HWP5 (.hwp) and HWPX (.hwpx) documents |
-| 2026-12-06 11:42:05 | [calibr-step](https://crates.io/crates/calibr-step) | 0.1.1 | 0 | Pure-Rust STEP AP214/AP242 (ISO 10303-21) reader, writer, and vendor geometry h… |
-| 2026-12-06 11:42:09 | [calibr-features](https://crates.io/crates/calibr-features) | 0.1.1 | 0 | Multi-body 3D feature modeling, direct-edit delta ops, and V-die sheet metal fo… |
-| 2026-12-06 11:42:13 | [calibr-io](https://crates.io/crates/calibr-io) | 0.1.1 | 0 | Mesh (STL, 3MF, OBJ, glTF), 2D vector (true-arc DXF, SVG), and URDF interchange… |
-| 2026-12-06 11:42:16 | [calibr-draw](https://crates.io/crates/calibr-draw) | 0.1.1 | 0 | Associative 2D manufacturing drawings, hole tables, GD&T/MBD, and PDF/A-2b + DX… |
-| 2026-12-06 11:42:19 | [calibr-assembly](https://crates.io/crates/calibr-assembly) | 0.1.1 | 0 | Instanced assembly DAG, SE(3) mate solver, standard hardware library, interfere… |
-| 2026-12-06 11:44:40 | [openjoc-oamd](https://crates.io/crates/openjoc-oamd) | 0.21.1 | 0 | ETSI OAMD metadata parsing with explicit strict/vendor boundaries |
-| 2026-12-06 11:44:47 | [recite-build](https://crates.io/crates/recite-build) | 0.2.0 | 0 | Saved-project build preparation and publication for Recite clients. |
-| 2026-12-06 11:46:06 | [cortexa-aws-database-migration-service](https://crates.io/crates/cortexa-aws-database-migration-service) | 0.1.0 | 0 | AWS DATABASE-MIGRATION-SERVICE service client and resource abstractions for cor… |
-| 2026-12-06 11:46:44 | [taktsim-units](https://crates.io/crates/taktsim-units) | 0.1.0 | 0 | Unit newtypes and parsing for taktsim: 42s, 6h, 20 parts |
-| 2026-12-06 11:46:46 | [taktsim-core](https://crates.io/crates/taktsim-core) | 0.1.0 | 0 | Event loop, RNG streams, trace records and invariants for taktsim; no I/O |
-| 2026-12-06 11:46:48 | [taktsim-stats](https://crates.io/crates/taktsim-stats) | 0.1.0 | 0 | KPIs, warm-up detection, replication control and confidence intervals for takts… |
-| 2026-12-06 11:46:51 | [taktsim-model](https://crates.io/crates/taktsim-model) | 0.1.0 | 0 | Model types, expression language, loader and schema generation for taktsim |
-| 2026-12-06 11:46:53 | [taktsim-trace](https://crates.io/crates/taktsim-trace) | 0.1.0 | 0 | Trace writer, reader and replay for taktsim |
-| 2026-12-06 11:51:58 | [attodo-sync](https://crates.io/crates/attodo-sync) | 0.1.2 | 0 | The attodo sync engine: to-dos that sync through atproto permissioned spaces, m… |
-| 2026-12-06 11:52:52 | [calibr](https://crates.io/crates/calibr) | 0.1.1 | 0 | Pure-Rust parametric 3D CAD, assembly, drawing, and FEA studio built on cadr, f… |
-| 2026-12-06 11:53:51 | [katang-core](https://crates.io/crates/katang-core) | 0.1.0 | 0 | Browser-independent animation lifecycle and time progression for Katang |
-| 2026-12-06 11:54:15 | [katang-easing](https://crates.io/crates/katang-easing) | 0.1.0 | 0 | Easing functions for the Katang animation engine |
-| 2026-12-06 11:54:25 | [katang-interpolate](https://crates.io/crates/katang-interpolate) | 0.1.0 | 0 | Typed interpolation primitives for Katang |
-| 2026-12-06 11:54:39 | [openjoc-joc](https://crates.io/crates/openjoc-joc) | 0.21.1 | 0 | ETSI JOC payload parsing and reconstruction-basis decoding |
-| 2026-12-06 11:54:47 | [recite-import](https://crates.io/crates/recite-import) | 0.2.0 | 0 | Bounded migration assistants for editable Recite source. |
-| 2026-12-06 11:55:42 | [katang-transform](https://crates.io/crates/katang-transform) | 0.1.0 | 0 | Renderer-independent 2D and 3D transform primitives for Katang |
-| 2026-12-06 11:55:48 | [katang-tween](https://crates.io/crates/katang-tween) | 0.1.0 | 0 | Typed, renderer-independent tweens for Katang |
-| 2026-12-06 11:55:57 | [cortexa-aws-databrew](https://crates.io/crates/cortexa-aws-databrew) | 0.1.0 | 0 | AWS DATABREW service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 11:56:17 | [ownchat](https://crates.io/crates/ownchat) | 0.1.0 | 0 | 100% local multi-AI chat archive, <5ms FTS5 search, live Markdown mirror, cross… |
-| 2026-12-06 11:56:55 | [taktsim-components](https://crates.io/crates/taktsim-components) | 0.1.0 | 0 | Production components for taktsim: Source, Machine, Buffer, Sink and more |
-| 2026-12-06 11:57:14 | [earnest_tla_syntax](https://crates.io/crates/earnest_tla_syntax) | 0.4.0 | 0 | Internal part of earnest: a TLA+ module read into a syntax tree, as SANY reads… |
-| 2026-12-06 11:57:27 | [earnest_tla_values](https://crates.io/crates/earnest_tla_values) | 0.4.0 | 0 | Internal part of earnest: the values TLC computes with, compared and printed as… |
-| 2026-12-06 11:57:45 | [sprcode](https://crates.io/crates/sprcode) | 1.2.0 | 0 | AI coding agent for the terminal, with tools behind permission rules |
-| 2026-12-06 11:58:00 | [bald-elf-reloc-names](https://crates.io/crates/bald-elf-reloc-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 11:59:59 | [bald-elf-replace-elf](https://crates.io/crates/bald-elf-replace-elf) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 12:00:54 | [cindra](https://crates.io/crates/cindra) | 0.1.0 | 0 | Native HTML-driven GUI toolkit |
-| 2026-12-06 12:02:41 | [sunns-hearth-http-client](https://crates.io/crates/sunns-hearth-http-client) | 0.7.0 | 0 | The outbound HTTPS client the sunns-hearth provider adapters share. |
-| 2026-12-06 12:02:54 | [sunns-hearth-notify-http](https://crates.io/crates/sunns-hearth-notify-http) | 0.7.0 | 0 | An SMS gateway for sunns-hearth that relays each message, signed, to a URL you… |
-| 2026-12-06 12:02:54 | [sunns-hearth-notify-smtp](https://crates.io/crates/sunns-hearth-notify-smtp) | 0.7.0 | 0 | An SMTP email gateway for sunns-hearth. |
-| 2026-12-06 12:02:55 | [sunns-hearth-notify-twilio](https://crates.io/crates/sunns-hearth-notify-twilio) | 0.7.0 | 0 | A Twilio SMS gateway for sunns-hearth. |
-| 2026-12-06 12:03:04 | [bengali-spell-checker](https://crates.io/crates/bengali-spell-checker) | 0.1.0 | 0 | Offline Bengali (Bangla) spell checker |
-| 2026-12-06 12:03:15 | [bnspell-cli](https://crates.io/crates/bnspell-cli) | 0.1.0 | 0 | Command-line Bengali (Bangla) spell checker |
-| 2026-12-06 12:03:29 | [bnspell-api](https://crates.io/crates/bnspell-api) | 0.1.0 | 0 | HTTP API for the Bengali spell checker |
-| 2026-12-06 12:04:24 | [konomanoasa-tree-sitter-typescript](https://crates.io/crates/konomanoasa-tree-sitter-typescript) | 0.2.0 | 0 | Tree-sitter grammar for TypeScript. |
-| 2026-12-06 12:04:41 | [openjoc-eac3](https://crates.io/crates/openjoc-eac3) | 0.21.1 | 0 | Research-grade E-AC-3 syntax and base-audio decoding for OpenJOC |
-| 2026-12-06 12:04:48 | [recite-runtime](https://crates.io/crates/recite-runtime) | 0.2.0 | 0 | Deterministic Recite runtime with no engine dependencies. |
-| 2026-12-06 12:05:59 | [cortexa-aws-dataexchange](https://crates.io/crates/cortexa-aws-dataexchange) | 0.1.0 | 0 | AWS DATAEXCHANGE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 12:06:59 | [taktsim-run](https://crates.io/crates/taktsim-run) | 0.1.0 | 0 | Run models into a run store and report typed results: the library behind the ta… |
-| 2026-12-06 12:10:02 | [bald-elf-replace-reloc-aarch64](https://crates.io/crates/bald-elf-replace-reloc-aarch64) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 12:14:40 | [openjoc-render](https://crates.io/crates/openjoc-render) | 0.21.1 | 0 | Explicit spatial-scene and streaming speaker renderer foundation |
-| 2026-12-06 12:14:47 | [recite-adapter](https://crates.io/crates/recite-adapter) | 0.2.0 | 0 | Bounded host driver for Recite dialogue sessions |
-| 2026-12-06 12:15:30 | [laravel-rust-purifier-core](https://crates.io/crates/laravel-rust-purifier-core) | 0.1.0 | 0 | Rust port of mews/purifier: HTML sanitization for Laravel for Rust. Community p… |
-| 2026-12-06 12:15:32 | [laravel-rust-purifier](https://crates.io/crates/laravel-rust-purifier) | 0.1.0 | 0 | Rust port of mews/purifier: HTML sanitization for Laravel for Rust. Community p… |
-| 2026-12-06 12:15:38 | [agent-box](https://crates.io/crates/agent-box) | 0.1.2 | 0 | Session-level resource guardrail and task manager for Coding Agents on Linux /… |
-| 2026-12-06 12:16:37 | [cortexa-aws-datasync](https://crates.io/crates/cortexa-aws-datasync) | 0.1.0 | 0 | AWS DATASYNC service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 12:17:02 | [taktsim-cli](https://crates.io/crates/taktsim-cli) | 0.1.0 | 0 | The taktsim command line: describe, schema, validate and run |
+| 2026-12-06 12:19:58 | [bald-elf-replace-reloc-riscv64](https://crates.io/crates/bald-elf-replace-reloc-riscv64) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 12:20:59 | [uirapia-core](https://crates.io/crates/uirapia-core) | 0.1.0 | 0 | Core domain types, safe file walker, line index, and baseline primitives for Ui… |
+| 2026-12-06 12:21:01 | [uirapia-iac](https://crates.io/crates/uirapia-iac) | 0.1.0 | 0 | Infrastructure-as-Code and AI Agent/MCP configuration security auditor. |
+| 2026-12-06 12:21:02 | [uirapia-lsp](https://crates.io/crates/uirapia-lsp) | 0.1.0 | 0 | Built-in Language Server Protocol engine for real-time editor diagnostics. |
+| 2026-12-06 12:21:02 | [uirapia-mcp](https://crates.io/crates/uirapia-mcp) | 0.1.0 | 0 | Built-in Model Context Protocol server for AI Code Agents. |
+| 2026-12-06 12:21:03 | [uirapia-sarif](https://crates.io/crates/uirapia-sarif) | 0.1.0 | 0 | SARIF 2.1.0, CycloneDX, and OpenVEX serialization and deduplication. |
+| 2026-12-06 12:24:13 | [uirapia-sast](https://crates.io/crates/uirapia-sast) | 0.1.0 | 0 | Tree-sitter CST/AST SAST engine and intraprocedural taint tracking. |
+| 2026-12-06 12:24:40 | [openjoc-scene](https://crates.io/crates/openjoc-scene) | 0.21.1 | 0 | Metadata-only scene and reconstruction-basis assembly for OpenJOC |
+| 2026-12-06 12:24:46 | [recite-fixture](https://crates.io/crates/recite-fixture) | 0.2.0 | 0 | Runtime fixtures: host answers that drive Recite dialogue headlessly, for trace… |
+| 2026-12-06 12:27:04 | [taktsim](https://crates.io/crates/taktsim) | 0.0.0 | 0 | The taktsim project's name: discrete-event simulation of production lines. For… |
+| 2026-12-06 12:27:10 | [cortexa-aws-datazone](https://crates.io/crates/cortexa-aws-datazone) | 0.1.0 | 0 | AWS DATAZONE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 12:27:16 | [weida-amqp-codec](https://crates.io/crates/weida-amqp-codec) | 0.1.0-alpha.18 | 0 | AMQP 1.0 codec: the Part 1 type system, frames, performatives and message secti… |
+| 2026-12-06 12:27:18 | [weida-mqtt-codec](https://crates.io/crates/weida-mqtt-codec) | 0.1.0-alpha.18 | 0 | MQTT 5.0 wire codec: fixed header, Variable Byte Integers, the property framewo… |
+| 2026-12-06 12:27:18 | [weida-nats-codec](https://crates.io/crates/weida-nats-codec) | 0.1.0-alpha.18 | 0 | NATS client protocol codec: the twelve control-line verbs and the NATS/1.0 head… |
+| 2026-12-06 12:27:19 | [weida-sp](https://crates.io/crates/weida-sp) | 0.1.0-alpha.18 | 0 | nanomsg/NNG Scalability Protocols (SP v1) codec: TCP protocol header, message f… |
+| 2026-12-06 12:27:28 | [weida-amqp](https://crates.io/crates/weida-amqp) | 0.1.0-alpha.18 | 0 | An AMQP 1.0 client in Rust: connections, sessions and links, usable with no wei… |
+| 2026-12-06 12:30:01 | [bald-gcc-lto-discovery](https://crates.io/crates/bald-gcc-lto-discovery) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 12:30:46 | [secure-my-env-core](https://crates.io/crates/secure-my-env-core) | 0.1.0 | 0 | Core encryption, .env parser, diff/merge engine, and .gitignore safety guard fo… |
+| 2026-12-06 12:31:23 | [secure-my-env-cli](https://crates.io/crates/secure-my-env-cli) | 0.1.0 | 0 | Standalone CLI binary for pushing, pulling, and merging encrypted .env bundles |
+| 2026-12-06 12:34:13 | [uirapia-sca](https://crates.io/crates/uirapia-sca) | 0.1.0 | 0 | Lockfile parser, OSV/EPSS/KEV enrichment, and reachability analyzer. |
+| 2026-12-06 12:34:39 | [openjoc-container](https://crates.io/crates/openjoc-container) | 0.21.1 | 0 | Bounded raw E-AC-3 and seekable ISO BMFF input for OpenJOC |
+| 2026-12-06 12:34:47 | [recite-fixturegen](https://crates.io/crates/recite-fixturegen) | 0.2.0 | 0 | Deterministic synthetic fixture generator for Recite benchmark profiles. |
+| 2026-12-06 12:35:58 | [agito-mcp](https://crates.io/crates/agito-mcp) | 0.4.0 | 0 | A Model Context Protocol server that lets AI agents drive a browser through agi… |
+| 2026-12-06 12:36:01 | [cortexa-aws-dax](https://crates.io/crates/cortexa-aws-dax) | 0.1.0 | 0 | AWS DAX service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 12:37:51 | [hyprzero-rudiment-sdk](https://crates.io/crates/hyprzero-rudiment-sdk) | 0.1.0-alpha.2 | 0 | Author native extensions for HyprZero |
+| 2026-12-06 12:39:59 | [bald-icf-relocations](https://crates.io/crates/bald-icf-relocations) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 12:42:15 | [xenos_macros](https://crates.io/crates/xenos_macros) | 0.1.0 | 0 | Procedural macros for the [`xenos`](https://crates.io/crates/xenos) HTTP server… |
+| 2026-12-06 12:44:11 | [uirapia-secrets](https://crates.io/crates/uirapia-secrets) | 0.1.0 | 0 | Contextual secret scanner (SIMD patterns, entropy, AST & Git history). |
+| 2026-12-06 12:44:39 | [openjoc-wave](https://crates.io/crates/openjoc-wave) | 0.21.1 | 0 | Checked WAV serialization for OpenJOC diagnostic and base PCM |
+| 2026-12-06 12:44:50 | [recite-lsp](https://crates.io/crates/recite-lsp) | 0.2.0 | 0 | Language server for Recite source files. |
+| 2026-12-06 12:45:06 | [nativeview-abi-macros](https://crates.io/crates/nativeview-abi-macros) | 0.1.0-rc.1 | 0 | Procedural derive macros (`#[derive(NvAbi)]`, `nv_policy!`) for Native View Eng… |
+| 2026-12-06 12:45:08 | [nativeview-hash](https://crates.io/crates/nativeview-hash) | 0.1.0-rc.1 | 0 | Zero-dependency no_std const-fn XXH64 and compile-time identity keys shared by… |
+| 2026-12-06 12:45:11 | [nativeview-i18n](https://crates.io/crates/nativeview-i18n) | 0.1.0-rc.1 | 0 | Platform-first, wasm32-ready CLDR internationalization and localization for Nat… |
+| 2026-12-06 12:45:14 | [nativeview-module-build](https://crates.io/crates/nativeview-module-build) | 0.1.0-rc.1 | 0 | Shared build.rs helpers (cc compilation and pkg-config probing) for NV native O… |
+| 2026-12-06 12:45:16 | [nativeview-physics](https://crates.io/crates/nativeview-physics) | 0.1.0-rc.1 | 0 | Zero-dependency, zero-allocation closed-form spring, decay, rubber-band, smooth… |
+| 2026-12-06 12:46:45 | [cortexa-aws-deadline](https://crates.io/crates/cortexa-aws-deadline) | 0.1.0 | 0 | AWS DEADLINE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 12:50:16 | [sdk-claude-code](https://crates.io/crates/sdk-claude-code) | 0.1.0 | 0 | Async Rust SDK for driving the Claude Code CLI |
+| 2026-12-06 12:54:13 | [uirapia](https://crates.io/crates/uirapia) | 0.1.0 | 0 | Single-binary CLI entry point for Uirapia (scan, lsp, mcp, merge, init). |
+| 2026-12-06 12:54:34 | [bald-input-arena-seed](https://crates.io/crates/bald-input-arena-seed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 12:54:38 | [openjoc-hrtf-distribution](https://crates.io/crates/openjoc-hrtf-distribution) | 0.21.1 | 0 | Lossless signed-24-bit packing for OpenJOC built-in HRTF resources |
+| 2026-12-06 12:54:43 | [katang-timeline](https://crates.io/crates/katang-timeline) | 0.1.0 | 0 | Deterministic timeline primitives for Katang |
+| 2026-12-06 12:54:46 | [katang-scheduler](https://crates.io/crates/katang-scheduler) | 0.1.0 | 0 | Generic, allocation-conscious animation scheduling for Katang |
+| 2026-12-06 12:54:49 | [katang-spring](https://crates.io/crates/katang-spring) | 0.1.0 | 0 | Deterministic analytical spring physics for Katang |
+| 2026-12-06 12:54:52 | [recite-benchmarks](https://crates.io/crates/recite-benchmarks) | 0.2.0 | 0 | Benchmark fixtures, drivers, and report generation for Recite. |
+| 2026-12-06 12:54:52 | [katang-keyframes](https://crates.io/crates/katang-keyframes) | 0.1.0 | 0 | Typed keyframe tracks and repeat/reverse playback for Katang |
+| 2026-12-06 12:54:56 | [katang-visual](https://crates.io/crates/katang-visual) | 0.1.0 | 0 | Renderer-independent visual effect values for Katang |
+| 2026-12-06 12:55:10 | [nativeview-timer](https://crates.io/crates/nativeview-timer) | 0.1.0-rc.1 | 0 | Cancel-on-drop one-shot sleep future shared by every NV crate: one lazily spawn… |
+| 2026-12-06 12:55:37 | [laravel-rust-translation](https://crates.io/crates/laravel-rust-translation) | 0.1.0-beta.2 | 0 | Laravel-style localization and optional LibreTranslate support for Laravel for… |
+| 2026-12-06 12:56:37 | [cortexa-aws-detective](https://crates.io/crates/cortexa-aws-detective) | 0.1.0 | 0 | AWS DETECTIVE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 13:00:00 | [bald-input-binary-object](https://crates.io/crates/bald-input-binary-object) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 13:02:20 | [reallyme-hsm-kit](https://crates.io/crates/reallyme-hsm-kit) | 0.5.1 | 0 | Pinned key and signing contracts for application key custody |
+| 2026-12-06 13:02:43 | [typed-cedar-ir](https://crates.io/crates/typed-cedar-ir) | 0.0.0 | 0 | Internal schema model shared by typed-cedar crates; not a public API |
+| 2026-12-06 13:02:57 | [typed-cedar-macros](https://crates.io/crates/typed-cedar-macros) | 0.0.0 | 0 | Procedural macros for typed-cedar; use typed-cedar instead |
+| 2026-12-06 13:03:00 | [xenos](https://crates.io/crates/xenos) | 0.1.0 | 0 | HTTP framework on Hyper and Tokio with routing, request extractors, shared stat… |
+| 2026-12-06 13:03:05 | [synthllm](https://crates.io/crates/synthllm) | 0.1.0 | 0 | Self-contained LLM client with retries, SSE streaming, response caching and end… |
+| 2026-12-06 13:03:24 | [typed-cedar-build](https://crates.io/crates/typed-cedar-build) | 0.0.0 | 0 | Generate typed-cedar Rust code from a Cedar schema, in build.rs or as a checked… |
+| 2026-12-06 13:03:27 | [synthcore](https://crates.io/crates/synthcore) | 0.1.0 | 0 | Git, hunk and patch-location utilities |
+| 2026-12-06 13:03:46 | [typed-cedar](https://crates.io/crates/typed-cedar) | 0.0.0 | 0 | Typed Cedar entities, actions, requests and schemas for Rust: derive them, gene… |
+| 2026-12-06 13:04:08 | [katang-style](https://crates.io/crates/katang-style) | 0.1.0 | 0 | Typed, renderer-independent styling primitives for Katang |
+| 2026-12-06 13:04:47 | [recite-bevy](https://crates.io/crates/recite-bevy) | 0.2.0 | 0 | Headless-friendly Bevy 0.20 companion for Recite dialogue assets and sessions. |
+| 2026-12-06 13:05:03 | [openjoc-hrtf-sadie-ii-d1-ku100](https://crates.io/crates/openjoc-hrtf-sadie-ii-d1-ku100) | 0.21.1 | 0 | SADIE II D1/KU100 built-in HRTF resource for OpenJOC |
+| 2026-12-06 13:05:10 | [nativeview-codec](https://crates.io/crates/nativeview-codec) | 0.1.0-rc.1 | 0 | Zero-unsafe, zero-runtime-dependency Tier-2 little-endian binary codec primitiv… |
+| 2026-12-06 13:06:01 | [grabbr](https://crates.io/crates/grabbr) | 0.0.1 | 0 | Core library of grab: download videos and audio as MP4 or MP3 |
+| 2026-12-06 13:06:08 | [cortexa-aws-device-farm](https://crates.io/crates/cortexa-aws-device-farm) | 0.1.0 | 0 | AWS DEVICE-FARM service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 13:10:04 | [bald-input-decompress](https://crates.io/crates/bald-input-decompress) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 13:10:40 | [ppr-rs](https://crates.io/crates/ppr-rs) | 0.1.0 | 0 | Fast CLI ETL pipeline for web scraping, CSV cleaning, fuzzy deduplication, and… |
+| 2026-12-06 13:11:41 | [kavach-ai-sdk](https://crates.io/crates/kavach-ai-sdk) | 0.4.0 | 0 | Official Rust SDK for the Kavach governed agent platform (preview). |
+| 2026-12-06 13:14:47 | [recite-ffi](https://crates.io/crates/recite-ffi) | 0.9.0 | 0 | C ABI and MessagePack host bindings for Recite dialogue sessions |
+| 2026-12-06 13:15:13 | [nativeview-hybrid-spec](https://crates.io/crates/nativeview-hybrid-spec) | 0.1.0-rc.1 | 0 | Lean declarative Direct-FFI / Hybrid FFI specification IR, syn frontend, shared… |
+| 2026-12-06 13:16:02 | [cortexa-aws-devops-agent](https://crates.io/crates/cortexa-aws-devops-agent) | 0.1.0 | 0 | AWS DEVOPS-AGENT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 13:18:04 | [magpiedb](https://crates.io/crates/magpiedb) | 0.1.0 | 0 | Embedded store for AI-agent traces: full-text search, whole-trace queries and s… |
+| 2026-12-06 13:19:59 | [bald-input-ppc64-opd](https://crates.io/crates/bald-input-ppc64-opd) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 13:20:19 | [xenos_client](https://crates.io/crates/xenos_client) | 0.1.0 | 0 | An asynchronous HTTP/HTTPS client crate for [`Xenos`](https://crates.io/crates/… |
 
 ## Data source
 
