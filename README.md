@@ -8,56 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 08:19 UTC
+## Latest list — 2026-12-06 09:20 UTC
 
-New crates published between 2026-12-06 07:19 UTC and 2026-12-06 08:19 UTC.
+New crates published between 2026-12-06 08:19 UTC and 2026-12-06 09:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-06T08-19-03-437993Z.csv)
+[Full CSV](data/new-crates-2026-12-06T09-20-27-445585Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 07:19:59 | [bald-msvc-demangle](https://crates.io/crates/bald-msvc-demangle) | 1.0.0 | 0 | Microsoft Visual C++ symbol demangling. |
-| 2026-12-06 07:21:05 | [cloudevents-kit](https://crates.io/crates/cloudevents-kit) | 0.0.1 | 0 | Strict, sans-I/O CloudEvents for Rust: typed extensions, receiver profiles, pro… |
-| 2026-12-06 07:27:58 | [quantum-agent-harness](https://crates.io/crates/quantum-agent-harness) | 0.0.1 | 0 | Rust agent library with file tools and subagents on Quantum Agent |
-| 2026-12-06 07:29:29 | [freshet-embed](https://crates.io/crates/freshet-embed) | 0.3.1 | 0 | Freshet's JSON funnel and frozen wire contract: the one entry point the CLI, da… |
-| 2026-12-06 07:29:52 | [micup-rs](https://crates.io/crates/micup-rs) | 0.1.0 | 0 | Async Rust SDK for Micup bots |
-| 2026-12-06 07:29:59 | [bald-output-apply-aarch64](https://crates.io/crates/bald-output-apply-aarch64) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 07:30:55 | [rtflow-media](https://crates.io/crates/rtflow-media) | 0.7.0 | 0 | Encoded media types, bitstream helpers and container-agnostic demuxing for rtfl… |
-| 2026-12-06 07:31:59 | [rtflow-rtp](https://crates.io/crates/rtflow-rtp) | 0.7.0 | 0 | RTP packetization, depacketization and jitter buffering for rtflow |
-| 2026-12-06 07:36:59 | [libxpc-sys](https://crates.io/crates/libxpc-sys) | 0.1.0 | 0 | Raw FFI bindings to libxpc, generated from the macOS SDK headers |
-| 2026-12-06 07:37:05 | [xpc](https://crates.io/crates/xpc) | 0.1.0 | 0 | Safe bindings to macOS libxpc |
-| 2026-12-06 07:39:58 | [bald-output-clone](https://crates.io/crates/bald-output-clone) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 07:40:43 | [freshet-cli](https://crates.io/crates/freshet-cli) | 0.3.1 | 0 | The freshet CLI: what a SQL change must rebuild (models, columns, partitions),… |
-| 2026-12-06 07:41:25 | [rtflow-rtsp](https://crates.io/crates/rtflow-rtsp) | 0.7.0 | 0 | RTSP message codec, SDP, ranges, authentication and transport for rtflow |
-| 2026-12-06 07:44:16 | [xcsp3-rust-parser](https://crates.io/crates/xcsp3-rust-parser) | 0.1.0 | 0 | xcsp3-rust-parser is a library that help constraint programming solvers impleme… |
-| 2026-12-06 07:46:42 | [pnj2k](https://crates.io/crates/pnj2k) | 0.3.0 | 0 | JPEG 2000 Part 1 and HTJ2K decoder and encoder, with Second Life's texture uplo… |
-| 2026-12-06 07:46:44 | [pnj2k-capi](https://crates.io/crates/pnj2k-capi) | 0.3.0 | 0 | C API of the pnj2k JPEG 2000 codec |
-| 2026-12-06 07:46:45 | [pnj2k-cli](https://crates.io/crates/pnj2k-cli) | 0.3.0 | 0 | Command-line tool for the pnj2k JPEG 2000 codec |
-| 2026-12-06 07:50:00 | [bald-output-reloc-order](https://crates.io/crates/bald-output-reloc-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 07:50:36 | [rtflow-srtp](https://crates.io/crates/rtflow-srtp) | 0.7.0 | 0 | SRTP/SRTCP contexts and key derivation for rtflow |
-| 2026-12-06 07:51:17 | [freshet-serve](https://crates.io/crates/freshet-serve) | 0.3.1 | 0 | Freshet as a long-running daemon: a warm project with incremental reparse and a… |
-| 2026-12-06 07:53:23 | [cortexa-aws-codeguruprofiler](https://crates.io/crates/cortexa-aws-codeguruprofiler) | 0.1.0 | 0 | AWS CODEGURUPROFILER service client and resource abstractions for cortexa-rust-… |
-| 2026-12-06 07:53:41 | [cortexa-aws-codepipeline](https://crates.io/crates/cortexa-aws-codepipeline) | 0.1.0 | 0 | AWS CODEPIPELINE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 07:53:53 | [cortexa-aws-codestar-connections](https://crates.io/crates/cortexa-aws-codestar-connections) | 0.1.0 | 0 | AWS CODESTAR-CONNECTIONS service client and resource abstractions for cortexa-r… |
-| 2026-12-06 07:54:05 | [cortexa-aws-codestar-notifications](https://crates.io/crates/cortexa-aws-codestar-notifications) | 0.1.0 | 0 | AWS CODESTAR-NOTIFICATIONS service client and resource abstractions for cortexa… |
-| 2026-12-06 07:54:33 | [cortexa-aws-cognito](https://crates.io/crates/cortexa-aws-cognito) | 0.1.0 | 0 | AWS COGNITO service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 07:55:41 | [cortexa-aws-cognito-identity](https://crates.io/crates/cortexa-aws-cognito-identity) | 0.1.0 | 0 | AWS COGNITO-IDENTITY service client and resource abstractions for cortexa-rust-… |
-| 2026-12-06 07:58:00 | [lib-unknown-lock](https://crates.io/crates/lib-unknown-lock) | 0.7.0 | 0 | no_std OnceLock / LazyLock / Mutex / RwLock primitives for lib-unknown. |
-| 2026-12-06 07:59:58 | [bald-pdb-model](https://crates.io/crates/bald-pdb-model) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 08:01:18 | [toctou](https://crates.io/crates/toctou) | 0.1.0 | 0 | Race-free filesystem access: hold directories open, resolve paths under them wi… |
-| 2026-12-06 08:01:49 | [rtflow-rtcp](https://crates.io/crates/rtflow-rtcp) | 0.7.0 | 0 | RTCP compound packets, reception statistics and RTT estimation for rtflow |
-| 2026-12-06 08:04:48 | [dynaprune](https://crates.io/crates/dynaprune) | 0.1.0 | 0 | Real-time, camera-agnostic skeletal landmark pruning and kinematic decimation e… |
-| 2026-12-06 08:05:52 | [cortexa-aws-cognito-sync](https://crates.io/crates/cortexa-aws-cognito-sync) | 0.1.0 | 0 | AWS COGNITO-SYNC service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 08:08:47 | [celesta-update](https://crates.io/crates/celesta-update) | 0.0.0 | 0 | Placeholder for the Celesta project. The real crate is not published yet. |
-| 2026-12-06 08:09:59 | [bald-pe-export](https://crates.io/crates/bald-pe-export) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 08:10:59 | [rtflow-framing](https://crates.io/crates/rtflow-framing) | 0.7.0 | 0 | RTSP control-connection framing (messages and interleaved frames) for rtflow |
-| 2026-12-06 08:12:55 | [atsam4c32e-pac](https://crates.io/crates/atsam4c32e-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4C32E microcontroller |
-| 2026-12-06 08:12:56 | [atsam4ec-pac](https://crates.io/crates/atsam4ec-pac) | 0.1.0 | 0 | Peripheral access crate for ATSAM4E8C and ATSAM4E16C microcontrollers |
-| 2026-12-06 08:12:56 | [atsam4ee-pac](https://crates.io/crates/atsam4ee-pac) | 0.1.0 | 0 | Peripheral access crate for ATSAM4E8E and ATSAM4E16E microcontrollers |
-| 2026-12-06 08:12:57 | [atsam4lc-pac](https://crates.io/crates/atsam4lc-pac) | 0.1.0 | 0 | Peripheral access crate for ATSAM4LC2, ATSAM4LC4, and ATSAM4LC8 microcontrollers |
-| 2026-12-06 08:12:57 | [atsam4ls-pac](https://crates.io/crates/atsam4ls-pac) | 0.1.0 | 0 | Peripheral access crate for ATSAM4LS2, ATSAM4LS4, and ATSAM4LS8 microcontrollers |
-| 2026-12-06 08:15:57 | [cortexa-aws-comprehend](https://crates.io/crates/cortexa-aws-comprehend) | 0.1.0 | 0 | AWS COMPREHEND service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-06 08:16:16 | [atsam4cms16c-pac](https://crates.io/crates/atsam4cms16c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4CMS16C microcontroller |
+| 2026-12-06 08:19:58 | [bald-pe-implib-archive](https://crates.io/crates/bald-pe-implib-archive) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 08:20:00 | [redundant-streams](https://crates.io/crates/redundant-streams) | 0.1.0 | 0 | Send messages redundantly over several unreliable streams and reassemble them:… |
+| 2026-12-06 08:20:40 | [saxson](https://crates.io/crates/saxson) | 0.0.0 | 0 | SAX-like, streaming, event-driven JSON parser (for Rust) |
+| 2026-12-06 08:22:25 | [stride-hub](https://crates.io/crates/stride-hub) | 0.1.0 | 0 | Stride: a cozy, keyboard-first app launcher for Windows 11, inspired by Walker |
+| 2026-12-06 08:23:21 | [rtflow-http](https://crates.io/crates/rtflow-http) | 0.7.0 | 0 | Minimal bounded HTTP/1.1 server and router used by rtflow protocol adapters |
+| 2026-12-06 08:25:03 | [config-replay](https://crates.io/crates/config-replay) | 0.1.0 | 0 | Compare effective configuration snapshots across application versions |
+| 2026-12-06 08:25:18 | [trill](https://crates.io/crates/trill) | 0.7.3 | 0 | Lean terminal Spotify client: Spotify's own player, small and quiet when idle |
+| 2026-12-06 08:25:50 | [cortexa-aws-comprehendmedical](https://crates.io/crates/cortexa-aws-comprehendmedical) | 0.1.0 | 0 | AWS COMPREHENDMEDICAL service client and resource abstractions for cortexa-rust… |
+| 2026-12-06 08:26:18 | [write-all-vectored](https://crates.io/crates/write-all-vectored) | 0.1.0 | 0 | Stable write_all over multiple buffers: partial-write advance, Interrupted retr… |
+| 2026-12-06 08:26:26 | [atsam4c16c-pac](https://crates.io/crates/atsam4c16c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4C16C microcontroller |
+| 2026-12-06 08:27:11 | [corestore](https://crates.io/crates/corestore) | 0.1.0 | 0 | Create and manage collections of related Hypercores, like JavaScript's corestore |
+| 2026-12-06 08:27:36 | [spectro](https://crates.io/crates/spectro) | 0.1.0 | 0 | Modern, modular observability helpers for Rust — traces, metrics, and logs via… |
+| 2026-12-06 08:29:53 | [hark-podcasts](https://crates.io/crates/hark-podcasts) | 0.1.10 | 0 | Lean terminal podcast player |
+| 2026-12-06 08:29:59 | [bald-pe-import](https://crates.io/crates/bald-pe-import) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 08:32:28 | [rtflow-mount](https://crates.io/crates/rtflow-mount) | 0.7.0 | 0 | Stream mount registry, publisher handles and broadcast bus for rtflow |
+| 2026-12-06 08:34:35 | [tightlip](https://crates.io/crates/tightlip) | 0.1.0 | 0 | Paste secrets into terminal coding agents without the model ever seeing them |
+| 2026-12-06 08:34:50 | [vpsgui](https://crates.io/crates/vpsgui) | 0.1.0 | 0 | Rust client for the VPSGUI agent API |
+| 2026-12-06 08:35:57 | [cortexa-aws-compute-optimizer](https://crates.io/crates/cortexa-aws-compute-optimizer) | 0.1.0 | 0 | AWS COMPUTE-OPTIMIZER service client and resource abstractions for cortexa-rust… |
+| 2026-12-06 08:36:18 | [par1-ir](https://crates.io/crates/par1-ir) | 0.1.0 | 0 | Arrow-free columnar representation shared by the par1 reader and writer |
+| 2026-12-06 08:36:36 | [atsam4c32c-pac](https://crates.io/crates/atsam4c32c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4C32C microcontroller |
+| 2026-12-06 08:36:54 | [rstx](https://crates.io/crates/rstx) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 08:36:57 | [rstx-core](https://crates.io/crates/rstx-core) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 08:37:01 | [rstx-render](https://crates.io/crates/rstx-render) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 08:37:04 | [rstx-sphinx](https://crates.io/crates/rstx-sphinx) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 08:37:06 | [rstx-docstring](https://crates.io/crates/rstx-docstring) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 08:39:58 | [bald-pe-incr-synthetic](https://crates.io/crates/bald-pe-incr-synthetic) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 08:41:35 | [rtflow-metrics](https://crates.io/crates/rtflow-metrics) | 0.7.0 | 0 | Prometheus/JSON metrics exporter for rtflow servers |
+| 2026-12-06 08:42:44 | [pagesift-compute](https://crates.io/crates/pagesift-compute) | 1.8.1 | 0 | Evidence-native analytical computation engine for pagesift (align, calc, increm… |
+| 2026-12-06 08:42:58 | [prasasti-pdf](https://crates.io/crates/prasasti-pdf) | 0.1.0 | 0 | PDF engine for prasasti: fast text extraction with reading order, decryption an… |
+| 2026-12-06 08:43:00 | [prasasti-txt](https://crates.io/crates/prasasti-txt) | 0.1.0 | 0 | Plain text support for prasasti: encoding detection (UTF-8, UTF-16, Windows-125… |
+| 2026-12-06 08:43:04 | [prasasti](https://crates.io/crates/prasasti) | 0.1.0 | 0 | Fast text extraction from documents (PDF, plain text, more to come) with one API |
+| 2026-12-06 08:43:07 | [prasasti-cli](https://crates.io/crates/prasasti-cli) | 0.1.0 | 0 | Command-line tool for prasasti: extract text, count pages, benchmark |
+| 2026-12-06 08:43:55 | [pagesift-mesh](https://crates.io/crates/pagesift-mesh) | 1.8.1 | 0 | 1.8 Mesh: federated knowledge discovery, originRoot alignment, zstd bundles, sh… |
+| 2026-12-06 08:44:10 | [bystrex-commerce](https://crates.io/crates/bystrex-commerce) | 0.0.2 | 0 | Bystrex CMS: payment providers and 54-FZ receipts for the shop module |
+| 2026-12-06 08:44:16 | [pagesift-runtime](https://crates.io/crates/pagesift-runtime) | 1.8.1 | 0 | 2.0 Runtime: declarative task contracts, dynamic compile/route, persistent live… |
+| 2026-12-06 08:45:53 | [cortexa-aws-compute-optimizer-automation](https://crates.io/crates/cortexa-aws-compute-optimizer-automation) | 0.1.0 | 0 | AWS COMPUTE-OPTIMIZER-AUTOMATION service client and resource abstractions for c… |
+| 2026-12-06 08:46:45 | [atsam4cmp32c-pac](https://crates.io/crates/atsam4cmp32c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4CMP32C microcontroller |
+| 2026-12-06 08:49:35 | [rstx-capi](https://crates.io/crates/rstx-capi) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 08:49:59 | [bald-relink-args](https://crates.io/crates/bald-relink-args) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 08:50:41 | [rtflow-pipeline](https://crates.io/crates/rtflow-pipeline) | 0.7.0 | 0 | Bounded element graph and frame bus for rtflow media pipelines |
+| 2026-12-06 08:56:02 | [cortexa-aws-config-service](https://crates.io/crates/cortexa-aws-config-service) | 0.1.0 | 0 | AWS CONFIG-SERVICE service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-06 08:56:54 | [atsam4cms32c-pac](https://crates.io/crates/atsam4cms32c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4CMS32C microcontroller |
+| 2026-12-06 08:59:58 | [bald-response-bytes](https://crates.io/crates/bald-response-bytes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 09:01:01 | [kernite-launch](https://crates.io/crates/kernite-launch) | 0.9.0 | 0 | What a launch of a kernel that is no `unsafe fn` must hold, and the check of it… |
+| 2026-12-06 09:03:49 | [rtflow-hls](https://crates.io/crates/rtflow-hls) | 0.7.0 | 0 | HLS (MPEG-TS live, fMP4 VOD and LL-HLS) endpoints for rtflow |
+| 2026-12-06 09:06:33 | [cortexa-aws-connect](https://crates.io/crates/cortexa-aws-connect) | 0.1.0 | 0 | AWS CONNECT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-06 09:06:57 | [rstx-cli](https://crates.io/crates/rstx-cli) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 09:07:00 | [rstx-lsp](https://crates.io/crates/rstx-lsp) | 0.0.0 | 0 | Placeholder: name reserved for rstx, a reStructuredText parser and converter in… |
+| 2026-12-06 09:07:03 | [atsam4c4c-pac](https://crates.io/crates/atsam4c4c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4C4C microcontroller |
+| 2026-12-06 09:07:43 | [lamina-green](https://crates.io/crates/lamina-green) | 0.1.0-alpha.1 | 0 | Continuous driven Maxwell, spectral Green and radiation operators for stratifie… |
+| 2026-12-06 09:09:59 | [bald-script-operators](https://crates.io/crates/bald-script-operators) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 09:11:28 | [rtflow-srt](https://crates.io/crates/rtflow-srt) | 0.7.0 | 0 | SRT ingest server for rtflow |
+| 2026-12-06 09:11:59 | [argvio](https://crates.io/crates/argvio) | 0.1.0 | 0 | Rust SDK for emitting CLI usage telemetry to Argvio's ingest server, with a cli… |
+| 2026-12-06 09:12:06 | [argvio-clap](https://crates.io/crates/argvio-clap) | 0.1.0 | 0 | clap integration for the argvio telemetry SDK: automatic command, flag, help an… |
+| 2026-12-06 09:15:47 | [cortexa-aws-connect-contact-lens](https://crates.io/crates/cortexa-aws-connect-contact-lens) | 0.1.0 | 0 | AWS CONNECT-CONTACT-LENS service client and resource abstractions for cortexa-r… |
+| 2026-12-06 09:15:51 | [assur](https://crates.io/crates/assur) | 0.1.0 | 0 | Rigid-body assembly constraints for CAD and kinematics |
+| 2026-12-06 09:17:13 | [atsam4c8c-pac](https://crates.io/crates/atsam4c8c-pac) | 0.1.0 | 0 | Peripheral access crate for the ATSAM4C8C microcontroller |
+| 2026-12-06 09:18:31 | [tensapi](https://crates.io/crates/tensapi) | 0.7.1 | 0 | The OpenAI-compatible HTTP API of local model servers: its request and response… |
+| 2026-12-06 09:19:29 | [inburgering-examen-nederland](https://crates.io/crates/inburgering-examen-nederland) | 1.0.0 | 0 | Dutch naturalisation statistics (CBS 1985-2025, IND 2021-2026), inburgeringsexa… |
+| 2026-12-06 09:20:01 | [bald-special-output](https://crates.io/crates/bald-special-output) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-06 09:20:19 | [asmrone-master](https://crates.io/crates/asmrone-master) | 0.1.0 | 0 | A Rust CLI/TUI client for asmr.one |
 
 ## Data source
 

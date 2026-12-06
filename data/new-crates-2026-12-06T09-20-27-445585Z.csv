@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T08:19:58.881741Z,bald-pe-implib-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T08:20:00.322721Z,redundant-streams,0.1.0,0,0,https://github.com/liranmi/redundant-streams,"Send messages redundantly over several unreliable streams and reassemble them: erasure codes, in-order receive strategies and quorum building blocks, with no I/O of their own."
+2026-12-06T08:20:40.159848Z,saxson,0.0.0,0,0,https://github.com/synesissoftware/saxson.Rust,"SAX-like, streaming, event-driven JSON parser (for Rust)"
+2026-12-06T08:22:25.530321Z,stride-hub,0.1.0,0,0,https://github.com/itlogsandwich/stride-hub,"Stride: a cozy, keyboard-first app launcher for Windows 11, inspired by Walker"
+2026-12-06T08:23:21.397432Z,rtflow-http,0.7.0,0,0,https://github.com/varphone/rtflow,Minimal bounded HTTP/1.1 server and router used by rtflow protocol adapters
+2026-12-06T08:25:03.210947Z,config-replay,0.1.0,0,0,https://github.com/onerkoray/config-replay,Compare effective configuration snapshots across application versions
+2026-12-06T08:25:18.122715Z,trill,0.7.3,0,0,https://github.com/junaydirfan/trill,"Lean terminal Spotify client: Spotify's own player, small and quiet when idle"
+2026-12-06T08:25:50.60964Z,cortexa-aws-comprehendmedical,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COMPREHENDMEDICAL service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T08:26:18.589895Z,write-all-vectored,0.1.0,0,0,https://github.com/0xA672/write-all-vectored,"Stable write_all over multiple buffers: partial-write advance, Interrupted retry, and over-report defense for Write::write_vectored."
+2026-12-06T08:26:26.129766Z,atsam4c16c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4C16C microcontroller
+2026-12-06T08:27:11.668672Z,corestore,0.1.0,0,0,https://github.com/cowlicks/corestore,"Create and manage collections of related Hypercores, like JavaScript's corestore"
+2026-12-06T08:27:36.83338Z,spectro,0.1.0,0,0,https://github.com/auricvex/spectro,"Modern, modular observability helpers for Rust — traces, metrics, and logs via OTLP."
+2026-12-06T08:29:53.938109Z,hark-podcasts,0.1.10,0,0,https://github.com/junaydirfan/hark,Lean terminal podcast player
+2026-12-06T08:29:59.925843Z,bald-pe-import,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T08:32:28.961592Z,rtflow-mount,0.7.0,0,0,https://github.com/varphone/rtflow,"Stream mount registry, publisher handles and broadcast bus for rtflow"
+2026-12-06T08:34:35.630199Z,tightlip,0.1.0,0,0,https://github.com/aicronic/tightlip,Paste secrets into terminal coding agents without the model ever seeing them
+2026-12-06T08:34:50.287993Z,vpsgui,0.1.0,0,0,https://github.com/NotGamerPratham/vpsgui,Rust client for the VPSGUI agent API
+2026-12-06T08:35:57.009519Z,cortexa-aws-compute-optimizer,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COMPUTE-OPTIMIZER service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T08:36:18.014008Z,par1-ir,0.1.0,0,0,https://github.com/yshcz/par1,Arrow-free columnar representation shared by the par1 reader and writer
+2026-12-06T08:36:36.138767Z,atsam4c32c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4C32C microcontroller
+2026-12-06T08:36:54.934901Z,rstx,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:36:57.915481Z,rstx-core,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:37:01.217274Z,rstx-render,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:37:04.057494Z,rstx-sphinx,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:37:06.889543Z,rstx-docstring,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:39:58.236497Z,bald-pe-incr-synthetic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T08:41:35.497078Z,rtflow-metrics,0.7.0,0,0,https://github.com/varphone/rtflow,Prometheus/JSON metrics exporter for rtflow servers
+2026-12-06T08:42:44.024302Z,pagesift-compute,1.8.1,0,0,https://github.com/YOLOW92/pagesift,"Evidence-native analytical computation engine for pagesift (align, calc, incremental DAG update, isolated scenario, recipe, delegated run)."
+2026-12-06T08:42:58.825665Z,prasasti-pdf,0.1.0,0,0,https://github.com/zakiego/prasasti,"PDF engine for prasasti: fast text extraction with reading order, decryption and damaged-file recovery"
+2026-12-06T08:43:00.949538Z,prasasti-txt,0.1.0,0,0,https://github.com/zakiego/prasasti,"Plain text support for prasasti: encoding detection (UTF-8, UTF-16, Windows-1252) and decoding"
+2026-12-06T08:43:04.610996Z,prasasti,0.1.0,0,0,https://github.com/zakiego/prasasti,"Fast text extraction from documents (PDF, plain text, more to come) with one API"
+2026-12-06T08:43:07.06511Z,prasasti-cli,0.1.0,0,0,https://github.com/zakiego/prasasti,"Command-line tool for prasasti: extract text, count pages, benchmark"
+2026-12-06T08:43:55.443717Z,pagesift-mesh,1.8.1,0,0,https://github.com/YOLOW92/pagesift,"1.8 Mesh: federated knowledge discovery, originRoot alignment, zstd bundles, shared memory, events, and trust/anti-leakage"
+2026-12-06T08:44:10.894108Z,bystrex-commerce,0.0.2,0,0,https://github.com/bystrex/bystrex,Bystrex CMS: payment providers and 54-FZ receipts for the shop module
+2026-12-06T08:44:16.905251Z,pagesift-runtime,1.8.1,0,0,https://github.com/YOLOW92/pagesift,"2.0 Runtime: declarative task contracts, dynamic compile/route, persistent live execution with generation fencing, experience reuse, and cycle/privilege-safe composition"
+2026-12-06T08:45:53.39196Z,cortexa-aws-compute-optimizer-automation,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS COMPUTE-OPTIMIZER-AUTOMATION service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T08:46:45.186692Z,atsam4cmp32c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMP32C microcontroller
+2026-12-06T08:49:35.398453Z,rstx-capi,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T08:49:59.117279Z,bald-relink-args,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T08:50:41.330473Z,rtflow-pipeline,0.7.0,0,0,https://github.com/varphone/rtflow,Bounded element graph and frame bus for rtflow media pipelines
+2026-12-06T08:56:02.251415Z,cortexa-aws-config-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONFIG-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T08:56:54.441215Z,atsam4cms32c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4CMS32C microcontroller
+2026-12-06T08:59:58.744683Z,bald-response-bytes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T09:01:01.385284Z,kernite-launch,0.9.0,0,0,https://github.com/fxeqxmulfx/kernite,"What a launch of a kernel that is no `unsafe fn` must hold, and the check of it before the kernel runs"
+2026-12-06T09:03:49.235525Z,rtflow-hls,0.7.0,0,0,https://github.com/varphone/rtflow,"HLS (MPEG-TS live, fMP4 VOD and LL-HLS) endpoints for rtflow"
+2026-12-06T09:06:33.027326Z,cortexa-aws-connect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T09:06:57.353055Z,rstx-cli,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T09:07:00.701504Z,rstx-lsp,0.0.0,0,0,https://github.com/eseifert/rstx,"Placeholder: name reserved for rstx, a reStructuredText parser and converter in development"
+2026-12-06T09:07:03.989111Z,atsam4c4c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4C4C microcontroller
+2026-12-06T09:07:43.054858Z,lamina-green,0.1.0-alpha.1,0,0,https://github.com/cgubbin/lamina-green,"Continuous driven Maxwell, spectral Green and radiation operators for stratified media"
+2026-12-06T09:09:59.053022Z,bald-script-operators,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T09:11:28.936627Z,rtflow-srt,0.7.0,0,0,https://github.com/varphone/rtflow,SRT ingest server for rtflow
+2026-12-06T09:11:59.180534Z,argvio,0.1.0,0,0,https://github.com/getargvio/argvio-rs,"Rust SDK for emitting CLI usage telemetry to Argvio's ingest server, with a client-enforced consent tier model"
+2026-12-06T09:12:06.188962Z,argvio-clap,0.1.0,0,0,https://github.com/getargvio/argvio-rs,"clap integration for the argvio telemetry SDK: automatic command, flag, help and unknown-command capture"
+2026-12-06T09:15:47.557068Z,cortexa-aws-connect-contact-lens,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS CONNECT-CONTACT-LENS service client and resource abstractions for cortexa-rust-aws.
+2026-12-06T09:15:51.090905Z,assur,0.1.0,0,0,,Rigid-body assembly constraints for CAD and kinematics
+2026-12-06T09:17:13.714046Z,atsam4c8c-pac,0.1.0,0,0,https://github.com/atsam-rs/atsam-pac,Peripheral access crate for the ATSAM4C8C microcontroller
+2026-12-06T09:18:31.021172Z,tensapi,0.7.1,0,0,https://github.com/tenslib/tensapi,"The OpenAI-compatible HTTP API of local model servers: its request and response types, server-sent events, and a small client."
+2026-12-06T09:19:29.232574Z,inburgering-examen-nederland,1.0.0,0,0,https://github.com/nesravomigarbi/inburgering-examen-nederland-2026,"Dutch naturalisation statistics (CBS 1985-2025, IND 2021-2026), inburgeringsexamen and Staatsexamen NT2 pass rates and DUO integration data as CSV"
+2026-12-06T09:20:01.801938Z,bald-special-output,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T09:20:19.071845Z,asmrone-master,0.1.0,0,0,https://github.com/fireinrain/asmrone-master,A Rust CLI/TUI client for asmr.one
