@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T06:19:58.817284Z,bald-macho-export-trie,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T06:23:56.767638Z,gob-caps,0.533.2,0,0,https://github.com/lognd/frob,"The closed language list, fidelity ladder and const capability matrix every adapter and rule reads."
+2026-12-06T06:24:05.920839Z,gob-path,0.533.2,0,0,https://github.com/lognd/frob,"Repository-relative path type, host-path bridges and display paths for the frob/grimble/crunk goblins."
+2026-12-06T06:24:09.729785Z,gob-serve,0.533.2,0,0,https://github.com/lognd/frob,"Shared MCP transport plumbing for the goblins: per-launch token, JSON-RPC dispatch over a line transport, read-only tool trait."
+2026-12-06T06:24:12.241512Z,gob-term,0.533.2,0,0,https://github.com/lognd/frob,Terminal capability detection and the semantic colour palette shared by the frob/grimble/crunk goblins.
+2026-12-06T06:24:19.601224Z,frob-present,0.533.2,0,0,https://github.com/lognd/frob,"Terminal presentation for frob: palette, capability detection, stage progress and throbber presenters."
+2026-12-06T06:24:50.615612Z,iris-shared-gotext,0.1.1,0,0,https://github.com/park285/shared-rs,"Go-compatible duration, float64, and Unix millisecond formatting helpers for iris-stack"
+2026-12-06T06:27:41.697373Z,quantum-agent-derive,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,#[derive(State)] for quantum-agent's typed layer
+2026-12-06T06:28:01.353399Z,quantum-agent-sdk,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,Async Rust client for Quantum Agent servers
+2026-12-06T06:28:06.203738Z,quantum-agent-checkpoint,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,"Checkpoint, store, and cache interfaces for Quantum Agent"
+2026-12-06T06:28:11.23629Z,quantum-agent-cli,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,Command-line tools for Quantum Agent projects
+2026-12-06T06:28:28.294746Z,quantum-agent-checkpoint-conformance,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,Conformance tests for Quantum Agent checkpoint implementations
+2026-12-06T06:29:32.729645Z,iris-shared-healthprobe,0.1.1,0,0,https://github.com/park285/shared-rs,Bounded HTTP/1.1 and HTTP/3 container health-probe runner for iris-stack
+2026-12-06T06:29:59.141984Z,bald-macho-read,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T06:34:03.606643Z,pace,0.1.0-alpha.1,0,0,https://codeberg.org/civitas-project/pace,Hard-budget typed object storage and resource-aware concurrent coordination for Rust.
+2026-12-06T06:35:14.973067Z,tokensave-mcp,0.1.1,0,0,https://github.com/tokensave-dev/tokensave-mcp,"MCP server, agent hooks and project registry shared by the TokenSave CLI and native agent plugins"
+2026-12-06T06:37:00.77854Z,freshet-core,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Freshet's planner core: model graph, column-level lineage and the minimal-backfill computation. No SQL engine, no dbt."
+2026-12-06T06:37:11.685027Z,freshet-sql,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"SQL to lineage for Freshet: each model's dependencies and per-column upstream, derived with sqlparser."
+2026-12-06T06:37:15.313147Z,freshet-state,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Freshet's incremental state: model fingerprints, watermarks and a pluggable StateBackend with a local file backend."
+2026-12-06T06:37:17.849362Z,freshet-api,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Embeddable Freshet facade: load a project and prior state, get the minimal backfill plan, commit state after the run succeeds."
+2026-12-06T06:37:31.765595Z,freshet-fingerprint,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"AST-canonical SQL fingerprints for Freshet: cosmetic edits never trigger a rebuild, semantic edits always do."
+2026-12-06T06:38:47.187997Z,quantum-agent-checkpoint-postgres,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,PostgreSQL checkpoints and stores for Quantum Agent
+2026-12-06T06:39:37.951884Z,iris-shared-kakaoformat,0.1.1,0,0,https://github.com/park285/shared-rs,Markdown-to-KakaoTalk plain-text formatting helpers for iris-stack
+2026-12-06T06:40:02.285943Z,bald-macho-sign,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T06:45:55.420884Z,freshet-incremental,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Partition scoping for Freshet: ordered partition domains, lookback windows, non-aligned grains, watermarks and replace strategies."
+2026-12-06T06:46:26.290089Z,given-when-then-names,0.1.0,0,0,https://github.com/CheckPickerUpper/given-when-then-rust,"The names scenarios declare, parsed once for the macro and the report"
+2026-12-06T06:46:28.256019Z,given-when-then-macros,0.1.0,0,0,https://github.com/CheckPickerUpper/given-when-then-rust,Scenario catalog and native Rust test generation
+2026-12-06T06:46:30.32361Z,given-when-then,0.1.0,0,0,https://github.com/CheckPickerUpper/given-when-then-rust,Rust scenarios that generate native tests and a readable catalog
+2026-12-06T06:46:32.373403Z,given-when-then-report,0.1.0,0,0,https://github.com/CheckPickerUpper/given-when-then-rust,"Join a run's scenario catalogs and attempts into a report, saved as JSON and drawn as HTML"
+2026-12-06T06:46:34.924847Z,cargo-given-when-then,0.1.0,0,0,https://github.com/CheckPickerUpper/given-when-then-rust,Run a workspace's scenario tests once and write the scenario report
+2026-12-06T06:48:19.45151Z,quantum-agent-checkpoint-sqlite,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,"SQLite checkpoints, stores, and node caches for Quantum Agent"
+2026-12-06T06:49:23.578316Z,iris-shared-logging,0.1.1,0,0,https://github.com/park285/shared-rs,"Structured JSON tracing, privacy redaction, and rotating log helpers for iris-stack"
+2026-12-06T06:49:58.982302Z,bald-macho-strtab,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T06:50:46.581137Z,retach-screen,0.11.0,0,0,https://github.com/gHexaByte/retach,"Headless terminal emulator (VT parser, grid, scrollback) extracted from retach"
+2026-12-06T06:57:03.786697Z,freshet-state-server,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Hosted state for Freshet that a team runs itself: versioned snapshots, compare-and-swap commits and a commit history, over HTTP."
+2026-12-06T06:57:46.193827Z,archeara,0.0.1,0,0,https://github.com/GaldrixProject/archeara,"archeara: piggyback package-management + extensible build system above cargo (root build.rs builder, manifest control, custom tooling root)"
+2026-12-06T06:58:06.97586Z,quantum-agent,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,Stateful graph and agent runtime for Rust
+2026-12-06T06:59:58.791962Z,bald-macho-tbd-json-schema,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T07:04:07.034046Z,iris-shared-sqlitedb,0.1.1,0,0,https://github.com/park285/shared-rs,"Hardened SQLite WAL connection, migration, and transaction helpers for iris-stack"
+2026-12-06T07:07:48.91992Z,freshet-dbt,0.3.1,0,0,https://github.com/lucheeseng827/freshet,Reads a dbt project's artifacts and reports what Freshet would have pruned from its last run. Read-only.
+2026-12-06T07:07:57.578351Z,quantum-agent-llm,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,"Chat models, messages, tools, and graph nodes for Quantum Agent"
+2026-12-06T07:09:58.816366Z,bald-macho-unwind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T07:14:34.074019Z,iris-shared-workercontract,0.1.1,0,0,https://github.com/park285/shared-rs,"Stack Worker Contract v1 profile loader, diagnostics, and Prometheus metrics for iris-stack"
+2026-12-06T07:18:03.544697Z,quantum-agent-api,0.0.1,0,0,https://github.com/BitterSecurity/quantum-agent,HTTP server and runtime integration for Quantum Agent applications
+2026-12-06T07:18:41.19578Z,freshet-render,0.3.1,0,0,https://github.com/lucheeseng827/freshet,"Renders Freshet's replace operations as SQL text for postgres, snowflake, bigquery, databricks and redshift. Never connects to anything."
+2026-12-06T07:18:53.65018Z,rtflow-core,0.7.0,0,0,https://github.com/varphone/rtflow,"Errors, identifiers, events and metric counters shared by the rtflow crates"
+2026-12-06T07:18:53.966074Z,rtflow-onvif,0.7.0,0,0,https://github.com/varphone/rtflow,ONVIF WS-Discovery and SOAP client for rtflow
+2026-12-06T07:18:54.96411Z,rtflow-multicast,0.7.0,0,0,https://github.com/varphone/rtflow,IPv4/IPv6 multicast socket configuration for rtflow
+2026-12-06T07:18:55.12782Z,rtflow-runtime,0.7.0,0,0,https://github.com/varphone/rtflow,"Task supervision, control connections and UDP batching for rtflow"
+2026-12-06T07:18:55.293271Z,rtflow-security,0.7.0,0,0,https://github.com/varphone/rtflow,"IP ACLs, connection rate limits and TLS configuration for rtflow"
