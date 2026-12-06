@@ -1,0 +1,26 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T02:27:09.587917Z,native-gui-showcase,1.0.0,0,0,https://github.com/chrisliebert/native-gui-rs,"Backend-generic example scene builders shared by the desktop, Web, and TUI lanes"
+2026-12-06T02:30:06.239893Z,bald-atomic-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T02:30:56.547399Z,defoe,0.0.1,0,0,https://github.com/defoe-ai/defoe,Defoe — verbatim personal and institutional AI memory client (early access).
+2026-12-06T02:34:22.126223Z,embed-kit,0.1.0,0,0,https://github.com/php-embed/embed-rs,"Get the information of any web page (oEmbed, Open Graph, Twitter Cards, JSON-LD, HTML), on its own or in Laravel Rust. A port of php-embed/Embed 4.8.0."
+2026-12-06T02:34:31.424392Z,quiescent,0.1.0,0,0,https://github.com/nakashima-hikaru/quiescent,"Sealable admission gates, drain barriers, and ownership primitives for quiescent shutdown"
+2026-12-06T02:36:14.529136Z,oxmgr-sdk,0.1.0,0,0,https://github.com/Vladimir-Urik/oxmgr-sdk-rs,"Typed, async Rust client for the oxmgr process manager: authenticated IPC control plane, live event stream and HTTP API."
+2026-12-06T02:39:27.869675Z,do-anything,0.2.5,0,0,https://github.com/LnYo-Cly/do-anything,"A declarative test runner for HTTP APIs, command-line programs, SQL databases and browsers."
+2026-12-06T02:39:34.881105Z,native-gui-tui,1.0.0,0,0,https://github.com/chrisliebert/native-gui-rs,Headless cell-grid TUI backend for Native GUI screenshots and smoke frames
+2026-12-06T02:40:10.830405Z,bald-bumpalloc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T02:40:42.731996Z,ouraring-cli,0.2.0,0,0,https://github.com/yoshiori/oura-rs,Command-line client for the Oura Ring API v2: print your data as JSON or keep a local copy
+2026-12-06T02:43:13.570321Z,nsh-fonts,0.1.0,0,0,https://github.com/AkaraChen/nsh-fonts,Cross-platform system font family enumeration for Native Shell apps in Rust and TSX
+2026-12-06T02:50:09.946087Z,bald-coff-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T02:50:14.911323Z,native-gui-web,1.0.0,0,0,https://github.com/chrisliebert/native-gui-rs,WebAssembly/HTML5 DOM backend for Native GUI
+2026-12-06T02:53:58.0403Z,langextract-core,0.3.0,0,0,https://github.com/csa7mdm/langextract-core,"150x faster zero-unsafe Rust grounding, chunking, and multilingual alignment core for google/langextract"
+2026-12-06T02:58:04.177738Z,native-gui,1.0.0,0,0,https://github.com/chrisliebert/native-gui-rs,"Native cross-platform Rust GUI framework using real Win32, GTK4, Cocoa/AppKit, Web/DOM, and TUI backends."
+2026-12-06T02:58:58.295479Z,laravel-embed,0.1.0,0,0,https://github.com/php-embed/embed-rs,"Laravel Rust package for embed-kit: get the information of any web page (oEmbed, Open Graph, Twitter Cards, JSON-LD, HTML)."
+2026-12-06T02:59:59.95804Z,bald-ctf-link,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T03:02:17.640253Z,rusty_csv,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_csv,"Byte-level RFC 4180 CSV reader with borrowed fields, bounded on hostile input, plus text decoding, delimiter sniffing and quoting (spun out of GridCraft)"
+2026-12-06T03:06:40.56427Z,diffuser,1.0.0,0,0,https://github.com/project-squared/diffuser,Convert Represent Markdown presentations into timed MP4 videos with an egui studio.
+2026-12-06T03:08:00.291684Z,handy-models,0.4.0,0,0,https://github.com/handy-computer/models,"The curated transcribe.cpp model catalog shared by Handy, Pi Voice and models.handy.computer"
+2026-12-06T03:09:59.936225Z,bald-ctf-read,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T03:17:59.68365Z,lz0-sys,0.9.0,0,0,https://github.com/seb3773/lz0,Raw FFI bindings to the LZ0 v0.1 lossless compressor and decompressor C library
+2026-12-06T03:19:41.371924Z,lz0,0.9.0,0,0,https://github.com/seb3773/lz0,Safe Rust bindings for the LZ0 v0.1 lossless compressor and zero-allocation decoder
+2026-12-06T03:19:59.994643Z,bald-ctf-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T03:20:51.96365Z,hep-rjr,0.2.0,0,0,https://github.com/derekgrove/hep-rjr,"Fast, deterministic, inspectable Recursive Jigsaw Reconstruction (RJR) in pure Rust, numerically matching RestFrames without ROOT"
