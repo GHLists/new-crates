@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T01:21:03.8412Z,needreload-domain,0.1.0,0,0,https://github.com/kilnprojects/needreload,"Core pure-domain types, Type-State blinded secret matching, SC-081v3 certificate policy, and aligned metrics for needreload"
+2026-12-07T01:21:23.343953Z,needreload-linux,0.1.0,0,0,https://github.com/kilnprojects/needreload,"Zero-copy safe Linux /proc, mountinfo, net/tcp, systemd EnvironmentFile, and cron inspection adapter for needreload"
+2026-12-07T01:22:00.821681Z,needreload-tls,0.1.0,0,0,https://github.com/kilnprojects/needreload,Bounded PEM/DER X.509 & SPKI key-match inspector plus multi-protocol active wire TLS/PostgreSQL/Redis/SMTP prober for needreload
+2026-12-07T01:22:26.208609Z,needreload-app,0.1.0,0,0,https://github.com/kilnprojects/needreload,"Application orchestration engine, preflight SPKI/CA validator, digest-only revoke gate, SARIF/OpenMetrics exporters, and daemon server for needreload"
+2026-12-07T01:22:51.819848Z,needreload-cli,0.1.0,0,0,https://github.com/kilnprojects/needreload,"CLI auditing Linux/container TLS reload drift, EnvironmentFile divergence, pre-SIGHUP safety, and digest-only secret revocation"
+2026-12-07T01:30:03.840392Z,bald-layout-bin-merge-core,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T01:34:53.791142Z,reqwest-metered,0.1.0,0,0,https://github.com/stphnsmpsn/reqwest-metered,Per-attempt Prometheus metrics for reqwest clients: a transport-agnostic guard plus a reqwest-middleware adapter
+2026-12-07T01:40:05.009352Z,bald-layout-file-overlap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T01:40:53.461781Z,genui-lang,0.1.0,0,0,https://github.com/whit3rabbit/genui,"OpenUI Lang 1.0 parser, validator and evaluator. No I/O."
+2026-12-07T01:40:58.102479Z,genui-ffi,0.1.0,0,0,https://github.com/whit3rabbit/genui,"C ABI over genui-lang for native hosts (Swift). JSON in and out, opaque handles."
+2026-12-07T01:43:54.805086Z,sloplint-grammar-alloy,0.1.1,0,0,https://github.com/gosuda/sloplint,"Alloy grammar for tree-sitter, patched for sloplint"
+2026-12-07T01:44:06.339042Z,sloplint-grammar-bash,0.1.1,0,0,https://github.com/gosuda/sloplint,"Bash grammar for tree-sitter, patched for sloplint"
+2026-12-07T01:44:23.854258Z,sloplint-grammar-c-sharp,0.1.1,0,0,https://github.com/gosuda/sloplint,"C# grammar for tree-sitter, patched for sloplint"
+2026-12-07T01:44:39.870894Z,sloplint-grammar-c,0.1.1,0,0,https://github.com/gosuda/sloplint,"C grammar for tree-sitter, patched for sloplint"
+2026-12-07T01:45:18.203714Z,sloplint-grammar-cpp,0.1.1,0,0,https://github.com/gosuda/sloplint,"C++ grammar for tree-sitter, patched for sloplint"
+2026-12-07T01:47:49.939722Z,passwurd,0.0.1,0,0,,"Reserved for Passwurd, a password manager with an agent broker. See https://passwurd.app."
+2026-12-07T01:48:11.520779Z,darkhttpd,0.1.0,0,0,https://github.com/fokx/darkhttpd-rs,"A simple, single-threaded, static content webserver (Rust rewrite of darkhttpd)"
+2026-12-07T01:48:13.513723Z,darkhttpd-rs,0.1.0,0,0,https://github.com/fokx/darkhttpd-rs,"A simple, single-threaded, static content webserver (Rust rewrite of darkhttpd)"
+2026-12-07T01:49:54.083317Z,laravel-deep-relations,0.1.0,0,0,https://github.com/laravel-rust/crates,"Deep relations for Laravel Rust models: has-many-deep and has-one-deep through any number of tables, and belongs-to-through, with eager loading and existence queries"
+2026-12-07T01:53:32.585983Z,mayberetryerr,0.1.0,0,0,https://fsl.locryus.com/pub/mayberetryerr,A wrapper around error types used to signal retryability to caller
+2026-12-07T01:55:11.80073Z,laravel-query-cte,0.1.1,0,0,https://github.com/laravel-rust/crates,"Common table expressions for Laravel Rust's query builder: WITH and WITH RECURSIVE on PostgreSQL, MySQL, MariaDB and SQLite, with column lists, materialized hints, cycle detection, models, and insert…"
+2026-12-07T01:55:55.064794Z,sloplint-grammar-dafny,0.1.1,0,0,https://github.com/gosuda/sloplint,"Tree-sitter grammar for Dafny, patched for sloplint"
+2026-12-07T02:00:34.939861Z,bald-layout-script-groups,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:00:43.87274Z,bald-layout-unloaded,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:06:17.533652Z,sloplint-grammar-dart,0.1.1,0,0,https://github.com/gosuda/sloplint,"Dart grammar for tree-sitter, patched for sloplint"
+2026-12-07T02:08:07.95529Z,forgemap,0.0.0,0,0,https://github.com/kirchDev/forgemap,Placeholder. Manage local repositories grouped by forge and namespace
+2026-12-07T02:10:02.060382Z,bald-llvm-lto-core,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:10:10.746151Z,simforge_graph,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,Build and validate geometry graphs for SimForge recipes
+2026-12-07T02:10:13.415673Z,simforge_core,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,"SimForge types for recipes, meshes, scenes, generators, seeds, catalogs and limits"
+2026-12-07T02:10:15.681082Z,simforge_engine,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,"Run SimForge batches, cache results and verify files"
+2026-12-07T02:10:16.552973Z,simforge_format,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,"Export SimForge scenes as OBJ, STL, PLY, glTF, GLB or SDF"
+2026-12-07T02:10:18.748601Z,simforge_native,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,Generate and check repeatable SimForge meshes on the CPU
+2026-12-07T02:10:54.042682Z,simforge_agent,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,Gymnasium environments that edit SimForge geometry graphs
+2026-12-07T02:12:47.102541Z,tc_kem,0.1.0,0,0,https://github.com/TomiCheng/tc_kem,"The key encapsulation mechanism (KEM) traits, after Bouncy Castle's IKemEncapsulator and IKemDecapsulator."
+2026-12-07T02:13:09.451016Z,tc_ml_kem,0.1.0,0,0,https://github.com/TomiCheng/tc_kem,"ML-KEM (FIPS 203) key encapsulation, with its keys and key pair generation, after Bouncy Castle."
+2026-12-07T02:15:38.543782Z,stak-run,0.12.36,0,0,https://github.com/raviqqe/stak,Stak Scheme interpreter
+2026-12-07T02:15:41.361026Z,stak-vm-run,0.12.36,0,0,https://github.com/raviqqe/stak,Stak Scheme bytecode interpreter
+2026-12-07T02:16:35.655417Z,sloplint-grammar-go,0.1.1,0,0,https://github.com/gosuda/sloplint,"Go grammar for tree-sitter, patched for sloplint"
+2026-12-07T02:19:05.739183Z,nang,0.1.0,0,0,https://github.com/gianargamosa/nang,"A small, fast HTML template engine with Blade-style directives, components, and JavaScript-style expressions"
+2026-12-07T02:20:00.939704Z,bald-macho-dylib-directives,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:20:56.251441Z,simforge,0.5.0,0,0,https://github.com/AndrejOrsula/simforge,"Generate, inspect and verify 3D assets with Rust or the CLI"
+2026-12-07T02:21:27.229348Z,jsonlscan,0.1.0,0,0,https://github.com/phil65/jsonlscan,"Parallel filter, projection and aggregation over JSON Lines files, without materializing every line"

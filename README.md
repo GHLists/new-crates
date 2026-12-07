@@ -8,63 +8,56 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 01:20 UTC
+## Latest list — 2026-12-07 02:21 UTC
 
-New crates published between 2026-12-07 00:19 UTC and 2026-12-07 01:20 UTC.
+New crates published between 2026-12-07 01:20 UTC and 2026-12-07 02:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-07T01-20-05-358779Z.csv)
+[Full CSV](data/new-crates-2026-12-07T02-21-38-428488Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-07 00:19:26 | [calibr-frame](https://crates.io/crates/calibr-frame) | 0.4.0 | 0 | Structural steel profile catalog, 3D wireframe frame/weldment solid generator,… |
-| 2026-12-07 00:19:29 | [calibr-accel](https://crates.io/crates/calibr-accel) | 0.4.0 | 0 | Deterministic conditional rules engine and mechanical engineering design accele… |
-| 2026-12-07 00:19:34 | [calibr-mbd](https://crates.io/crates/calibr-mbd) | 0.4.0 | 0 | Rigid-body multi-body dynamics (RK4 DAE solver, joint reactions) and collision-… |
-| 2026-12-07 00:19:58 | [bald-android-relocs](https://crates.io/crates/bald-android-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 00:21:22 | [fafa-cli](https://crates.io/crates/fafa-cli) | 0.1.0 | 0 | A developer toolbox command-line tool |
-| 2026-12-07 00:22:36 | [ntfysend](https://crates.io/crates/ntfysend) | 1.0.0 | 0 | A 'ntfy send' clone in Rust. My workaround for the official client's fallback t… |
-| 2026-12-07 00:23:53 | [elench-core](https://crates.io/crates/elench-core) | 0.1.1 | 0 | Types of the Elench memory engine: node ids, the evidence graph and the rule ba… |
-| 2026-12-07 00:23:55 | [elench-solver](https://crates.io/crates/elench-solver) | 0.1.1 | 0 | Selects the context.lock of the Elench memory engine with Weighted MaxSAT |
-| 2026-12-07 00:23:56 | [elench-store](https://crates.io/crates/elench-store) | 0.1.1 | 0 | Stored generations and the API cache of the Elench memory engine |
-| 2026-12-07 00:23:58 | [elench-runtime](https://crates.io/crates/elench-runtime) | 0.1.1 | 0 | The Elench memory engine: ingest, lazy recompute, context lock, rule evolution… |
-| 2026-12-07 00:24:00 | [elench-mcp](https://crates.io/crates/elench-mcp) | 0.1.1 | 0 | Model Context Protocol server for the Elench memory engine |
-| 2026-12-07 00:26:20 | [urepo-deploy-wrangler](https://crates.io/crates/urepo-deploy-wrangler) | 202612.5.0 | 0 | The deploy extension of urepo for Cloudflare Workers |
-| 2026-12-07 00:26:25 | [urepo-deploy-pulumi](https://crates.io/crates/urepo-deploy-pulumi) | 202612.5.0 | 0 | The deploy extension of urepo for Pulumi |
-| 2026-12-07 00:26:40 | [urepo-forge-github](https://crates.io/crates/urepo-forge-github) | 202612.5.0 | 0 | The forge extension of urepo for GitHub |
-| 2026-12-07 00:26:41 | [ferroq-storage-sqlite](https://crates.io/crates/ferroq-storage-sqlite) | 0.2.0 | 0 | Embedded SQLite WAL storage backend for Ferroq background job engine |
-| 2026-12-07 00:26:43 | [urepo-services-compose](https://crates.io/crates/urepo-services-compose) | 202612.5.0 | 0 | The services extension of urepo for Docker Compose |
-| 2026-12-07 00:26:52 | [gpui-pre-d3d11](https://crates.io/crates/gpui-pre-d3d11) | 0.3.15 | 0 | Zed's `gpui_d3d11` crate (gpui-pre snapshot of zed@344bcda) |
-| 2026-12-07 00:28:06 | [nomac](https://crates.io/crates/nomac) | 0.2.1 | 0 | Agent-friendly CLI for the x86Sim iOS simulator on Linux |
-| 2026-12-07 00:30:03 | [bald-args-pe](https://crates.io/crates/bald-args-pe) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 00:35:39 | [ferroq-storage-redis](https://crates.io/crates/ferroq-storage-redis) | 0.2.0 | 0 | Redis / Valkey storage backend with atomic Lua scripts for Ferroq |
-| 2026-12-07 00:39:15 | [bt-classic](https://crates.io/crates/bt-classic) | 0.0.4 | 0 | Main entry point: Sans-IO composed facade for Bluetooth Classic profiles |
-| 2026-12-07 00:39:59 | [bald-codeview-reindex](https://crates.io/crates/bald-codeview-reindex) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 00:41:34 | [ferroq-storage-postgres](https://crates.io/crates/ferroq-storage-postgres) | 0.2.0 | 0 | PostgreSQL storage backend with FOR UPDATE SKIP LOCKED and LISTEN/NOTIFY for Fe… |
-| 2026-12-07 00:44:30 | [agent-iphone-protocol](https://crates.io/crates/agent-iphone-protocol) | 0.2.0 | 0 | CoreDevice, RemotePairing, USB/Wi-Fi userspace tunnel, HID, DisplayService, HEV… |
-| 2026-12-07 00:45:05 | [agent-iphone-vision](https://crates.io/crates/agent-iphone-vision) | 0.2.0 | 0 | OCR engine trait (macOS Apple Vision, Tesseract, optional ONNX), Cobalt Set-of-… |
-| 2026-12-07 00:47:11 | [rustjx](https://crates.io/crates/rustjx) | 0.1.0 | 0 | Render React applications on a native Rust server with routing, metadata, and c… |
-| 2026-12-07 00:47:15 | [agent-iphone-core](https://crates.io/crates/agent-iphone-core) | 0.2.0 | 0 | Embeddable async SoT crate for physical iOS 27+ control: PhoneClient, control l… |
-| 2026-12-07 00:49:39 | [broker-wire-codec](https://crates.io/crates/broker-wire-codec) | 0.1.0 | 0 | Offline binary wire-protocol codecs for direct retail broker sessions |
-| 2026-12-07 00:49:40 | [agent-iphone-mcp](https://crates.io/crates/agent-iphone-mcp) | 0.2.0 | 0 | Reusable MCP JSON-RPC 2.0 stdio server exposing all 25 phone_* tools with compi… |
-| 2026-12-07 00:50:03 | [broker-wire-fix](https://crates.io/crates/broker-wire-fix) | 0.1.0 | 0 | Zero-dependency FIX 4.4 / 5.0 SP2 / FIXT.1.1 protocol engine and framing library |
-| 2026-12-07 00:50:03 | [bald-elf-replace-copies](https://crates.io/crates/bald-elf-replace-copies) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 00:50:10 | [broker-wire-openapi](https://crates.io/crates/broker-wire-openapi) | 0.1.0 | 0 | Zero-dependency protobuf Open API broker wire client and framing codec |
-| 2026-12-07 00:52:41 | [rhaix-rs](https://crates.io/crates/rhaix-rs) | 0.1.1 | 0 | RhaiX: A custom Rhai implementation with a 32/64-bit register VM, AARC + Bacon-… |
-| 2026-12-07 00:53:05 | [sigauth](https://crates.io/crates/sigauth) | 0.1.0 | 0 | Bitcoin Cash (BCH) CashAddress, key derivation, transaction serialization, and… |
-| 2026-12-07 00:53:16 | [yallroad](https://crates.io/crates/yallroad) | 0.0.1 | 0 | Y'all Road: fast diff and merge by Fixin Labs. Coming soon. |
-| 2026-12-07 00:54:55 | [agent-iphone](https://crates.io/crates/agent-iphone) | 0.2.0 | 0 | Single-binary drop-in CLI (`agent-iphone`) and MCP server (`agent-iphone-mcp`)… |
-| 2026-12-07 00:55:06 | [calibr-cam](https://crates.io/crates/calibr-cam) | 0.4.0 | 0 | CNC CAM toolpath generation (2.5D milling, 3+2/5-axis surface finishing, lathe… |
-| 2026-12-07 00:55:35 | [broker-wire-webterm](https://crates.io/crates/broker-wire-webterm) | 0.1.0 | 0 | Async WebSocket retail broker terminal client and browser codec |
-| 2026-12-07 00:56:14 | [broker-wire-session](https://crates.io/crates/broker-wire-session) | 0.1.0 | 0 | Blocking TCP broker session client built on broker-wire-codec |
-| 2026-12-07 00:57:54 | [ferroq-cli](https://crates.io/crates/ferroq-cli) | 0.2.0 | 0 | Standalone ultra-lightweight Rust axum Web UI server for Ferroq |
-| 2026-12-07 00:58:33 | [liquid-rs](https://crates.io/crates/liquid-rs) | 0.0.0 | 0 | Liquid template engine in Rust |
-| 2026-12-07 00:59:21 | [mcp-guard-cli](https://crates.io/crates/mcp-guard-cli) | 0.2.0 | 0 | Deterministic pre-execution policy gate for Model Context Protocol (MCP) tool c… |
-| 2026-12-07 00:59:46 | [decimal-ledger-diff](https://crates.io/crates/decimal-ledger-diff) | 0.2.0 | 0 | Order-independent ledger diff over base-10 Decimal amounts, with a SHA-256 fing… |
-| 2026-12-07 00:59:52 | [cf-tail-pii-scrubber](https://crates.io/crates/cf-tail-pii-scrubber) | 0.2.1 | 0 | Dependency-free log scrubber (query secrets, Bearer tokens, emails) usable from… |
-| 2026-12-07 00:59:59 | [bald-elf-replace-own](https://crates.io/crates/bald-elf-replace-own) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 01:10:01 | [bald-input-elf32](https://crates.io/crates/bald-input-elf32) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 01:10:26 | [cargo-rustjx](https://crates.io/crates/cargo-rustjx) | 0.1.0 | 0 | Create and run RustJX applications with Cargo. |
-| 2026-12-07 01:15:11 | [zshe](https://crates.io/crates/zshe) | 0.6.0 | 0 | Set environment variables for Bash, Zsh, and fish from a single TOML file. |
-| 2026-12-07 01:19:58 | [bald-itanium-demangle](https://crates.io/crates/bald-itanium-demangle) | 1.0.0 | 0 | Itanium C++ ABI symbol demangling. |
+| 2026-12-07 01:21:03 | [needreload-domain](https://crates.io/crates/needreload-domain) | 0.1.0 | 0 | Core pure-domain types, Type-State blinded secret matching, SC-081v3 certificat… |
+| 2026-12-07 01:21:23 | [needreload-linux](https://crates.io/crates/needreload-linux) | 0.1.0 | 0 | Zero-copy safe Linux /proc, mountinfo, net/tcp, systemd EnvironmentFile, and cr… |
+| 2026-12-07 01:22:00 | [needreload-tls](https://crates.io/crates/needreload-tls) | 0.1.0 | 0 | Bounded PEM/DER X.509 & SPKI key-match inspector plus multi-protocol active wir… |
+| 2026-12-07 01:22:26 | [needreload-app](https://crates.io/crates/needreload-app) | 0.1.0 | 0 | Application orchestration engine, preflight SPKI/CA validator, digest-only revo… |
+| 2026-12-07 01:22:51 | [needreload-cli](https://crates.io/crates/needreload-cli) | 0.1.0 | 0 | CLI auditing Linux/container TLS reload drift, EnvironmentFile divergence, pre-… |
+| 2026-12-07 01:30:03 | [bald-layout-bin-merge-core](https://crates.io/crates/bald-layout-bin-merge-core) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 01:34:53 | [reqwest-metered](https://crates.io/crates/reqwest-metered) | 0.1.0 | 0 | Per-attempt Prometheus metrics for reqwest clients: a transport-agnostic guard… |
+| 2026-12-07 01:40:05 | [bald-layout-file-overlap](https://crates.io/crates/bald-layout-file-overlap) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 01:40:53 | [genui-lang](https://crates.io/crates/genui-lang) | 0.1.0 | 0 | OpenUI Lang 1.0 parser, validator and evaluator. No I/O. |
+| 2026-12-07 01:40:58 | [genui-ffi](https://crates.io/crates/genui-ffi) | 0.1.0 | 0 | C ABI over genui-lang for native hosts (Swift). JSON in and out, opaque handles. |
+| 2026-12-07 01:43:54 | [sloplint-grammar-alloy](https://crates.io/crates/sloplint-grammar-alloy) | 0.1.1 | 0 | Alloy grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 01:44:06 | [sloplint-grammar-bash](https://crates.io/crates/sloplint-grammar-bash) | 0.1.1 | 0 | Bash grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 01:44:23 | [sloplint-grammar-c-sharp](https://crates.io/crates/sloplint-grammar-c-sharp) | 0.1.1 | 0 | C# grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 01:44:39 | [sloplint-grammar-c](https://crates.io/crates/sloplint-grammar-c) | 0.1.1 | 0 | C grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 01:45:18 | [sloplint-grammar-cpp](https://crates.io/crates/sloplint-grammar-cpp) | 0.1.1 | 0 | C++ grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 01:47:49 | [passwurd](https://crates.io/crates/passwurd) | 0.0.1 | 0 | Reserved for Passwurd, a password manager with an agent broker. See https://pas… |
+| 2026-12-07 01:48:11 | [darkhttpd](https://crates.io/crates/darkhttpd) | 0.1.0 | 0 | A simple, single-threaded, static content webserver (Rust rewrite of darkhttpd) |
+| 2026-12-07 01:48:13 | [darkhttpd-rs](https://crates.io/crates/darkhttpd-rs) | 0.1.0 | 0 | A simple, single-threaded, static content webserver (Rust rewrite of darkhttpd) |
+| 2026-12-07 01:49:54 | [laravel-deep-relations](https://crates.io/crates/laravel-deep-relations) | 0.1.0 | 0 | Deep relations for Laravel Rust models: has-many-deep and has-one-deep through… |
+| 2026-12-07 01:53:32 | [mayberetryerr](https://crates.io/crates/mayberetryerr) | 0.1.0 | 0 | A wrapper around error types used to signal retryability to caller |
+| 2026-12-07 01:55:11 | [laravel-query-cte](https://crates.io/crates/laravel-query-cte) | 0.1.1 | 0 | Common table expressions for Laravel Rust's query builder: WITH and WITH RECURS… |
+| 2026-12-07 01:55:55 | [sloplint-grammar-dafny](https://crates.io/crates/sloplint-grammar-dafny) | 0.1.1 | 0 | Tree-sitter grammar for Dafny, patched for sloplint |
+| 2026-12-07 02:00:34 | [bald-layout-script-groups](https://crates.io/crates/bald-layout-script-groups) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 02:00:43 | [bald-layout-unloaded](https://crates.io/crates/bald-layout-unloaded) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 02:06:17 | [sloplint-grammar-dart](https://crates.io/crates/sloplint-grammar-dart) | 0.1.1 | 0 | Dart grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 02:08:07 | [forgemap](https://crates.io/crates/forgemap) | 0.0.0 | 0 | Placeholder. Manage local repositories grouped by forge and namespace |
+| 2026-12-07 02:10:02 | [bald-llvm-lto-core](https://crates.io/crates/bald-llvm-lto-core) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 02:10:10 | [simforge_graph](https://crates.io/crates/simforge_graph) | 0.5.0 | 0 | Build and validate geometry graphs for SimForge recipes |
+| 2026-12-07 02:10:13 | [simforge_core](https://crates.io/crates/simforge_core) | 0.5.0 | 0 | SimForge types for recipes, meshes, scenes, generators, seeds, catalogs and lim… |
+| 2026-12-07 02:10:15 | [simforge_engine](https://crates.io/crates/simforge_engine) | 0.5.0 | 0 | Run SimForge batches, cache results and verify files |
+| 2026-12-07 02:10:16 | [simforge_format](https://crates.io/crates/simforge_format) | 0.5.0 | 0 | Export SimForge scenes as OBJ, STL, PLY, glTF, GLB or SDF |
+| 2026-12-07 02:10:18 | [simforge_native](https://crates.io/crates/simforge_native) | 0.5.0 | 0 | Generate and check repeatable SimForge meshes on the CPU |
+| 2026-12-07 02:10:54 | [simforge_agent](https://crates.io/crates/simforge_agent) | 0.5.0 | 0 | Gymnasium environments that edit SimForge geometry graphs |
+| 2026-12-07 02:12:47 | [tc_kem](https://crates.io/crates/tc_kem) | 0.1.0 | 0 | The key encapsulation mechanism (KEM) traits, after Bouncy Castle's IKemEncapsu… |
+| 2026-12-07 02:13:09 | [tc_ml_kem](https://crates.io/crates/tc_ml_kem) | 0.1.0 | 0 | ML-KEM (FIPS 203) key encapsulation, with its keys and key pair generation, aft… |
+| 2026-12-07 02:15:38 | [stak-run](https://crates.io/crates/stak-run) | 0.12.36 | 0 | Stak Scheme interpreter |
+| 2026-12-07 02:15:41 | [stak-vm-run](https://crates.io/crates/stak-vm-run) | 0.12.36 | 0 | Stak Scheme bytecode interpreter |
+| 2026-12-07 02:16:35 | [sloplint-grammar-go](https://crates.io/crates/sloplint-grammar-go) | 0.1.1 | 0 | Go grammar for tree-sitter, patched for sloplint |
+| 2026-12-07 02:19:05 | [nang](https://crates.io/crates/nang) | 0.1.0 | 0 | A small, fast HTML template engine with Blade-style directives, components, and… |
+| 2026-12-07 02:20:00 | [bald-macho-dylib-directives](https://crates.io/crates/bald-macho-dylib-directives) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 02:20:56 | [simforge](https://crates.io/crates/simforge) | 0.5.0 | 0 | Generate, inspect and verify 3D assets with Rust or the CLI |
+| 2026-12-07 02:21:27 | [jsonlscan](https://crates.io/crates/jsonlscan) | 0.1.0 | 0 | Parallel filter, projection and aggregation over JSON Lines files, without mate… |
 
 ## Data source
 
