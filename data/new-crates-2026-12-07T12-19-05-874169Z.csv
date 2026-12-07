@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T11:19:33.685236Z,resign-fors,0.1.0,0,0,https://github.com/simplysabir/resign,"FORS few-time signatures from FIPS 205 (SLH-DSA), with the SLH-DSA-SHA2-128s parameters."
+2026-12-07T11:19:46.964021Z,resign-program,0.1.0,0,0,https://github.com/simplysabir/resign,"Solana program for Resign wallets, whose spending key is a FORS hash-based signature."
+2026-12-07T11:20:00.818137Z,bald-script-empty-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T11:20:04.029627Z,resign,0.1.0,0,0,https://github.com/simplysabir/resign,A Solana wallet whose spending key is a hash-based (FORS) signature instead of Ed25519.
+2026-12-07T11:24:12.382212Z,midimap-gui,2026.12.7,0,0,https://github.com/a-skua/midimap,Piano-keyboard editor for midimap config files.
+2026-12-07T11:24:32.426755Z,woxi-data,0.1.0,0,0,https://github.com/ad-si/Woxi,Data tables and fonts embedded by the Woxi Wolfram Language interpreter
+2026-12-07T11:25:47.747122Z,cortexa-aws-kendra,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KENDRA service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T11:27:19.696081Z,outbox-publisher-derive,0.2.0,0,0,https://github.com/volodymyrd/outbox-publisher-rs,Proc-macro crate: #[derive(DomainEvent)] for outbox-publisher.
+2026-12-07T11:28:43.26465Z,laravel-saml,0.1.1,0,0,https://github.com/laravel-rust/crates,"SAML 2.0 single sign-on for Laravel Rust: a service provider for several identity providers, with signed and encrypted messages, single logout, metadata, and login and logout events"
+2026-12-07T11:30:02.818725Z,bald-script-inserts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T11:32:43.625355Z,sc7a20htr,0.1.0,0,0,https://github.com/atlas-aero/rt-SC7A20HTR,Platform-independent embedded-hal-async driver for the SC7A20HTR accelerometer
+2026-12-07T11:33:41.464923Z,sinha,1.2.1,0,0,https://github.com/Ishanoshada/Sinha-Rust,"Rust port of Sinha: a custom sponge hash/MAC/XOF, Sinhala-letter encoding, memory-hard KDF, AEAD cipher, RSA-OAEP/PSS, and Sinhala-JWT."
+2026-12-07T11:34:07.82415Z,behavior-verification,0.1.0,0,0,https://github.com/gswy/behavior-verification,Rust implementation of the tianai-captcha backend core
+2026-12-07T11:35:40.42047Z,cortexa-aws-kendra-ranking,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KENDRA-RANKING service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T11:35:55.230879Z,dashu-ball,0.1.0,0,0,https://github.com/cmpute/dashu-extras,"Arbitrary-precision ball (interval) arithmetic — rigorous enclosures for verified real/complex computation, on dashu."
+2026-12-07T11:36:56.79973Z,dashu-ntheory,0.1.0,0,0,https://github.com/cmpute/dashu-extras,"Elementary number theory for dashu — primality testing, integer factorization and the multiplicative structure of the integers, on dashu."
+2026-12-07T11:37:15.595865Z,c4-e5-mate,0.4.0,0,0,https://github.com/TintifaxTheGreat/c4-e5-mate,"A chess mate finder (UCI interface) with Graphviz DOT and PGN export, built on cozy-chess."
+2026-12-07T11:37:40.624834Z,rustyphoenixserializer,3.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/serialize-io/RustyPhoenixSerializer,Save/load/serialize/deserialize data easily
+2026-12-07T11:37:42.415811Z,aspn,1.0.0,0,0,https://github.com/rust-pnt/aspn,"Rust types for the ASPN 2023 navigation messages, generated from the ICD. no_std, no dependencies."
+2026-12-07T11:37:43.844816Z,aspn-icd,0.1.0,0,0,https://github.com/rust-pnt/aspn,"Parser and data model for the ASPN 2023 ICD, for code generators."
+2026-12-07T11:37:46.914183Z,aspn-lcm,1.0.0,0,0,https://github.com/rust-pnt/aspn,LCM encoding and decoding for ASPN 2023 messages.
+2026-12-07T11:38:03.019261Z,dashu-poly,0.1.0,0,0,https://github.com/cmpute/dashu-extras,"Dense univariate polynomials over arbitrary-precision coefficients — the classic computer-algebra poly layer in Rust, on dashu."
+2026-12-07T11:38:08.475328Z,fhir-axum,0.4.0,0,0,https://github.com/fhir-rust/fhir-rust/,"FHIR® RESTful API server: Axum, Axa, Tokio and Hyper over the fhir-* relational stores. HL7®, and FHIR® are the registered trademarks of Health Level Seven International and their use of these tradem…"
+2026-12-07T11:39:11.663663Z,loran-relay-protocol,0.11.0,0,0,https://github.com/Actrium/actrium,Platform-neutral multiplexed WebSocket relay protocol
+2026-12-07T11:39:26.62033Z,loran-relay,0.11.0,0,0,https://github.com/Actrium/actrium,"Authenticated, bounded multiplexed WebSocket relay with external policy"
+2026-12-07T11:39:33.002152Z,actr-relay-security,0.11.0,0,0,,Authenticated Noise sessions for native and browser relay adapters
+2026-12-07T11:40:01.088801Z,bald-script-memory,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T11:40:45.569013Z,dashu-quadratic,0.1.0,0,0,https://github.com/cmpute/dashu-extras,"Quadratic field arithmetic for dashu — real quadratic surds, Gaussian/Eisenstein integers, exact periodic continued fractions."
+2026-12-07T11:41:10.057057Z,dashu-algebraic,0.1.0,0,0,https://github.com/cmpute/dashu-extras,"Exact real and complex algebraic numbers — minimal polynomials, isolating intervals and rectangles, exact comparison and arithmetic, on dashu."
+2026-12-07T11:41:56.499Z,owlfold-laravel-php-cache,0.1.0,0,0,https://github.com/owlfold/laravel-rust-php-bridge,Read values a PHP Laravel application put in its cache (Redis or database store) from Laravel Rust
+2026-12-07T11:41:59.264447Z,owlfold-laravel-carbon,0.1.0,0,0,https://github.com/owlfold/laravel-rust-carbon,"Carbon's diffForHumans() for Laravel Rust: ""2 weeks ago"", ""через 3 дня"", ""il y a 1 mois"" in 798 locales, word for word as PHP's Carbon"
+2026-12-07T11:42:19.923786Z,actrium-core,0.11.0,0,0,https://github.com/Actrium/actrium,"Actrium package verification, trust, and application storage"
+2026-12-07T11:42:44.354431Z,matlib,0.1.0,0,0,https://github.com/akashkmarpr/matlib,"A dependency-free, MATLAB-inspired numerical linear algebra library"
+2026-12-07T11:42:45.790331Z,actrium-runtime,0.11.0,0,0,https://github.com/Actrium/actrium,Actrium actor assurance and session runtime
+2026-12-07T11:43:53.450029Z,tracing-termfmt,0.1.0,0,0,https://github.com/jpramosi/tracing-termfmt,A tracing formatter specifically tailored for concise non-verbose terminal output.
+2026-12-07T11:45:39.186305Z,cortexa-aws-keyspaces,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KEYSPACES service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T11:47:47.7156Z,pnt-aspn,0.1.0,0,0,https://github.com/rust-pnt/pnt-aspn,Typed units and reference frames for ASPN 2023 messages.
+2026-12-07T11:55:37.676025Z,cortexa-aws-keyspacesstreams,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KEYSPACESSTREAMS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T11:56:12.661763Z,json2kvd,1.1.1,0,0,https://github.com/key-value-document/json2kvd,Convert JSON documents to KVD — and KVD to JSON with --reverse
+2026-12-07T11:56:13.581184Z,yaml2kvd,1.1.1,0,0,https://github.com/key-value-document/yaml2kvd,Convert YAML documents to KVD — and KVD to YAML with --reverse
+2026-12-07T12:05:42.909874Z,cortexa-aws-kinesis,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KINESIS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T12:06:50.190682Z,shed-catalog,0.2.0,0,0,https://gitlab.com/guyjrt/shed,"The agent records: built in, under the host's files, under an app's own rows."
+2026-12-07T12:06:59.905157Z,shed-skills,0.2.0,0,0,https://gitlab.com/guyjrt/shed,"Agent skills: a folder of <name>/SKILL.md files, listed and read for any agent, and a pinned library with its lock."
+2026-12-07T12:07:12.844928Z,shed-secrets,0.2.0,0,0,https://gitlab.com/guyjrt/shed,"A program's own secrets: Keychain items on macOS, 0600 files elsewhere, never printed."
+2026-12-07T12:10:55.606022Z,outbox-publisher,0.2.0,0,0,https://github.com/volodymyrd/outbox-publisher-rs,"Write domain events to a Postgres outbox table atomically, plus HMAC webhook verification helpers."
+2026-12-07T12:11:25.247367Z,ratotp,0.1.0,0,0,https://github.com/hellblazeerr/ratotp,Offline encrypted TOTP authenticator
+2026-12-07T12:11:28.118233Z,outbox-publisher-sqlx,0.2.0,0,0,https://github.com/volodymyrd/outbox-publisher-rs,SQLx Postgres adapter for outbox-publisher.
+2026-12-07T12:13:20.217818Z,lamelle,0.1.0,0,0,https://github.com/AzAvalon/lamelle,"Fast, thread-safe whole-slide image reader for digital pathology, from local files or object storage"
+2026-12-07T12:13:58.407804Z,loran-proto,0.11.0,0,0,https://github.com/Actrium/actrium,Protocol buffer definitions for Loran services
+2026-12-07T12:13:59.674966Z,envai-embed,0.1.0,0,0,https://gitlab.com/dryaglin.andrei/envai,Core ML embeddings for envai recall on macOS
+2026-12-07T12:14:40.783004Z,loran-signer,0.11.0,0,0,https://github.com/Actrium/actrium,Signer - Ed25519 signing key generation and management service; private keys never leave Signer
+2026-12-07T12:15:31.916012Z,loran-platform,0.11.0,0,0,https://github.com/Actrium/actrium,Loran platform core infrastructure components
+2026-12-07T12:15:40.475289Z,cortexa-aws-kinesis-analytics,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KINESIS-ANALYTICS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T12:15:53.060086Z,khive-pack-projects,0.27.0,0,0,https://github.com/ohdearquant/khive,The projects pack: what each project store a khive server serves holds.
+2026-12-07T12:15:55.03706Z,loran-signaling,0.11.0,0,0,https://github.com/Actrium/actrium,WebRTC signaling server implementation for Loran
+2026-12-07T12:16:24.714796Z,laravel-fuse,0.1.0,0,0,https://github.com/harris21/laravel-fuse-rust,Circuit breaker for Laravel Rust queue jobs.
