@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T04:20:01.181621Z,bald-plt-unwind-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T04:22:20.926035Z,sloplint-grammar-quint,0.1.1,0,0,https://github.com/gosuda/sloplint,"Tree-sitter grammar for Quint, patched for sloplint"
+2026-12-07T04:24:32.756318Z,readability-html,1.0.0,0,0,https://github.com/Tlaster/readability,Rust port of Mozilla's Readability.js
+2026-12-07T04:25:06.432083Z,electronic-patient-record,0.1.0,0,0,,"Electronic patient record service: the clinical record, audit, consent and a FHIR R4 facade (patient identity first)"
+2026-12-07T04:29:59.108583Z,bald-script-linker-made,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T04:32:39.197507Z,sloplint-grammar-racket,0.1.1,0,0,https://github.com/gosuda/sloplint,"Racket parser for tree-sitter, patched for sloplint"
+2026-12-07T04:35:04.83975Z,hereticus-hil,0.10.0,0,0,https://github.com/wc0x2b/hereticus,The IL and the high IL as trees of statements
+2026-12-07T04:35:19.398198Z,abigate,0.1.0-alpha.1,0,0,https://github.com/dhjohan/abigate,Static pre-release compatibility gate for Linux binaries and packages
+2026-12-07T04:38:15.976824Z,patient-administration-system-domain,0.51.0,0,0,https://github.com/patient-administration-system/patient-administration-system,"Domain logic and business rules for the Patient Administration System: models, state lists, validation, identifiers, and the rules with no web or database"
+2026-12-07T04:40:01.287206Z,bald-tlsdesc-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T04:43:05.112082Z,sloplint-grammar-ruby,0.1.1,0,0,https://github.com/gosuda/sloplint,"Ruby grammar for tree-sitter, patched for sloplint"
+2026-12-07T04:47:12.863925Z,pasang-core,0.1.0,0,0,,"Zero-dependency Rust OTA engine, liblp CoW extent-aliasing planner, CrAU payload parser, and recovery shared core for Yasvara ROM"
+2026-12-07T04:48:35.162894Z,yv-cli,0.1.0,0,0,https://github.com/Yasvara/yv,"Fast zero-dependency Rust CLI unifying Android/AOSP ROM building, overlayfs deployment, ELF64 DT_NEEDED & bootloop safety guards, and Copy-on-Write in-OS dynamic kernel flashing"
+2026-12-07T04:49:59.024102Z,bald-veneer-bins,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T04:53:24.822216Z,sloplint-grammar-rust,0.1.1,0,0,https://github.com/gosuda/sloplint,"Rust grammar for tree-sitter, patched for sloplint"
+2026-12-07T04:55:57.44105Z,laravel-rust-htmldiff-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-htmldiff,"Rust port of ssddanbrown/htmldiff: visual HTML diff generator for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-07T04:56:01.221742Z,laravel-rust-htmldiff,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-htmldiff,"Rust port of ssddanbrown/htmldiff: visual HTML diff generator for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-07T04:56:25.568152Z,herobrine,0.1.0,0,0,,A desktop frontend for kacco
+2026-12-07T04:58:11.285709Z,acdom,0.1.0,0,0,https://github.com/0x00-Community/acrender,"HTML document model, ACSS style resolution, text, and layout for ACDE"
+2026-12-07T04:58:43.978451Z,acrender,0.1.0,0,0,https://github.com/0x00-Community/acrender,Paint ACDE documents into 2D scene commands
+2026-12-07T05:00:04.113997Z,bald-veneer-ranges,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T05:01:57.274552Z,cronnext,0.1.0,0,0,,"Validate 5-field cron expressions and list the next run times in UTC, with clear per-field errors. Supports lists, ranges, steps, month/day names and @daily style macros. No dependencies."
+2026-12-07T05:02:04.870269Z,previewslug,0.1.0,0,0,,"Turn Git branch names into safe, unique DNS labels for preview deployment subdomains (lowercase, 63 char limit, stable hash suffix when truncated). No dependencies."
+2026-12-07T05:02:16.028761Z,viskit,1.1.0,0,0,https://github.com/akahmys/viskit,"Scientific data in pure Rust, in the style of VTK: data model, XML I/O, filters, pipelines and WebGPU drawing"
+2026-12-07T05:02:49.899023Z,connekt-hub,0.3.0,0,0,https://github.com/K0ST/Connekt,"Connekt Hub SDK for Rust desktop apps. Connect Android, iOS and web clients over USB or Wi-Fi."
+2026-12-07T05:03:57.964647Z,sloplint-grammar-scala,0.1.1,0,0,https://github.com/gosuda/sloplint,"Scala grammar for tree-sitter, patched for sloplint"
+2026-12-07T05:05:16.859314Z,spice-rs,0.0.0,0,0,https://github.com/KarpelesLab/spice-rs,"A pure-Rust, GUI-less client library for the SPICE remote display protocol (QEMU / libvirt)."
+2026-12-07T05:09:59.07671Z,bald-wasm-dso,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T05:11:59.351005Z,composedur,0.1.0,0,0,,"Parse Docker Compose style durations (1m30s, 500ms, 2h) and sanity check healthcheck timing: timeout vs interval, start_period, and how long until a container is marked unhealthy. No dependencies."
+2026-12-07T05:12:06.023205Z,dfwarn,0.1.0,0,0,,"Read `df -P` output and flag real filesystems above a usage threshold, skipping tmpfs, overlay and other pseudo mounts. Exit code 1 for cron and CI alerts. No dependencies."
+2026-12-07T05:12:54.449781Z,cortexa-aws-freetier,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FREETIER service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:13:16.602528Z,cortexa-aws-fsx,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS FSX service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:13:41.310941Z,cortexa-aws-gamelift,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GAMELIFT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:13:55.992052Z,cortexa-aws-gameliftstreams,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GAMELIFTSTREAMS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:14:04.424672Z,cortexa-aws-geo-maps,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GEO-MAPS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:14:22.188121Z,sloplint-grammar-starlark,0.1.1,0,0,https://github.com/gosuda/sloplint,"Starlark grammar for tree-sitter, patched for sloplint"
+2026-12-07T05:14:54.311218Z,broker-wire,0.1.0,0,0,https://github.com/Jordan-Hall/broker-wire,"Unified MIT-licensed Rust SDK for multi-broker wire protocols (binary TCP, WebSocket, FIX 4.4/5.0 SP2, Open API protobuf)"
+2026-12-07T05:15:39.538549Z,cortexa-aws-geo-places,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GEO-PLACES service client and resource abstractions for cortexa-rust-aws.
