@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T20:20:15.368404Z,lithium-net,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium multiplayer: protocol, transport, server and client"
+2026-12-07T20:22:20.902844Z,laravel-rust-ldap-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ldap,"Rust port of directorytree/ldaprecord-laravel: framework-free pure-Rust LDAP client, RFC 4515/4514 escaping, DN parser, and query builder. Community package, not affiliated with Laravel."
+2026-12-07T20:22:24.814592Z,laravel-rust-ldap,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ldap,"Rust port of directorytree/ldaprecord-laravel: pure-Rust LDAP client, RFC 4515/4514 escaping, directory queries, and Laravel auth adapter. Community package, not affiliated with Laravel."
+2026-12-07T20:22:49.606048Z,mobula-queue-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,"`#[job]` and `#[queue]`, re-exported and documented by `mobula-queue`."
+2026-12-07T20:25:22.65597Z,owlfold-laravel-mcp,0.1.0,0,0,https://github.com/owlfold/laravel-rust-mcp,"A Model Context Protocol (MCP) server core for Laravel Rust and axum: stateless Streamable HTTP, JSON-RPC dispatch, tools with JSON Schema, and the exact wire format of a PHP Laravel MCP server"
+2026-12-07T20:25:35.459761Z,flare-im-server-runtime-infra,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"Infrastructure adapters for Flare server applications: KV, auth, metrics, and telemetry."
+2026-12-07T20:25:52.484299Z,flare-im-server-runtime-lifecycle,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"Service runtime, task orchestration, health, shutdown, plugin, and state tracking primitives."
+2026-12-07T20:28:24.151926Z,laravel-rust-saml2-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-saml2,"Rust port of scaler-tech/laravel-saml2: framework-free pure-Rust SAML 2.0 Service Provider, Exclusive C14N, and XML-DSig verification. Community package, not affiliated with Laravel."
+2026-12-07T20:28:27.972291Z,laravel-rust-saml2,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-saml2,"Rust port of scaler-tech/laravel-saml2: pure-Rust SAML 2.0 Service Provider, Exclusive C14N, XML-DSig verification, and Laravel integration. Community package, not affiliated with Laravel."
+2026-12-07T20:30:36.47518Z,lithium-server,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,Lithium dedicated server: a headless world that clients join
+2026-12-07T20:30:47.493287Z,plate-cli,0.1.0,0,0,https://github.com/micouy/plate,"Collects what your coding agents need from you on one local page, and hands your answers back to them"
+2026-12-07T20:31:07.605976Z,psx-psyq-sys,0.1.0,0,0,https://codeberg.org/prochazkaml/psx-psyq-rs,Use Rust and the Psy-Q SDK to develop software for the Sony PlayStation 1.
+2026-12-07T20:32:02.053732Z,flare-im-server-runtime-messaging,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"Event bus and MQ primitives for Flare server applications, including NATS and Kafka support."
+2026-12-07T20:32:53.823527Z,mobula-rbac-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[derive(Permission)].
+2026-12-07T20:36:59.394966Z,haex-crdt,0.5.0,0,0,https://github.com/haexmas/haex-crdt,SQLite + SQLCipher storage with column-level LWW CRDT sync (uhlc-based HLC). Extracted from haex-vault.
+2026-12-07T20:38:15.659632Z,gd-heckler-macros,0.1.0,0,0,https://github.com/artstar/gd-heckler,"Procedural macros for gd-heckler, an integration test framework for godot-rust"
+2026-12-07T20:38:30.197042Z,gd-heckler,0.1.0,0,0,https://github.com/artstar/gd-heckler,Modern integration test framework for godot-rust (gdext) with async/await and scene isolation
+2026-12-07T20:38:40.414712Z,cargo-heckler,0.1.1,0,0,https://github.com/artstar/gd-heckler,CLI launcher for running gd-heckler integration tests inside Godot
+2026-12-07T20:39:47.025866Z,openstack-sdk-key-manager,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack SDK Key-manager service bindings
+2026-12-07T20:40:38.835553Z,vsrnap,0.1.0,0,0,https://github.com/DanielQu9/vsrnap,Automatically suspend NVIDIA RTX Video Super Resolution during high GPU load on Windows.
+2026-12-07T20:41:06.229033Z,lithium-app,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium binary: interactive renderer, offscreen screenshots and benchmarks, CLI tools"
+2026-12-07T20:41:28.151284Z,feathermail,0.2.0,0,0,https://github.com/cloogmbh/feathermail,A featherweight local mail catcher for development and tests
+2026-12-07T20:42:00.45763Z,flare-im-server-runtime-transport,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"HTTP, gRPC, service discovery, and transport middleware primitives for Flare server applications."
+2026-12-07T20:42:58.127523Z,mobula-redis-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula-redis's #[redis] attribute.
+2026-12-07T20:44:50.306033Z,modpad,0.0.1,0,0,,Modpad by Adytum Labs. Coming soon.
+2026-12-07T20:47:55.814746Z,openstack-types-accelerator,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack API Types - Accelerator
+2026-12-07T20:48:08.518616Z,openstack-types-key-manager,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack API Types - Key-manager
+2026-12-07T20:48:28.624379Z,openstack-types-baremetal,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack API Types - Baremetal
+2026-12-07T20:48:41.269051Z,openstack-types-shared-file-system,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack API Types - Shared-File-System
+2026-12-07T20:52:00.995816Z,flare-im-server-runtime,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"Server-side infrastructure toolkit for Flare IM services: runtime, transport, messaging, auth, telemetry, and context propagation."
+2026-12-07T20:53:01.654521Z,mobula-route-syntax,0.0.1,0,0,https://github.com/manta-fund/mobula,"The rules a route path and a route name follow, checked by mobula's route attributes and at boot."
+2026-12-07T20:57:10.454759Z,tephro,0.2.0,0,0,https://github.com/spiffelight/tephro,"Fast, local long-term memory for AI assistants, agents, and apps"
+2026-12-07T21:01:40.531339Z,iets,0.4.0,0,0,https://github.com/numtide/iets,"A fast re-implementation of the Nix client: evaluator, fetchers and build front end"
+2026-12-07T21:02:12.981198Z,hazard3-bl61x-hal,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,HAL foundation for Bouffalo Lab BL616 and BL618 microcontrollers.
+2026-12-07T21:03:06.304769Z,mobula-schema-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[derive(Schema)].
+2026-12-07T21:03:58.725104Z,openstack-cli-key-manager,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack CLI Key-manager commands
+2026-12-07T21:05:17.304462Z,flare-im-plugin-runtime,1.0.0,0,0,https://github.com/flare-im/flare-im-plugin-runtime,Flare 能力插件的宿主接入库：应用状态、调用校验、资源能力
+2026-12-07T21:07:37.216471Z,proto-packet-breaking,0.2.0,0,0,https://github.com/proto-packet/proto-packet,This library aids in finding the breaking changes between versions of ProtoPacket projects.
+2026-12-07T21:07:41.264768Z,proto-packet-lsp,0.2.0,0,0,https://github.com/proto-packet/proto-packet,This library provides the ProtoPacket language server.
+2026-12-07T21:13:10.591596Z,mobula-seaorm-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula-seaorm's #[database] attribute: a database resource's marker.
+2026-12-07T21:14:38.010589Z,rust-wire-macros,0.1.0,0,0,https://github.com/edsuuu/rustwire,Procedural macros of rust-wire.
+2026-12-07T21:14:40.968816Z,rust-wire,0.1.0,0,0,https://github.com/edsuuu/rustwire,Server-rendered reactive components for any Rust web app.
+2026-12-07T21:16:10.521523Z,flare-im-plugin-sdk,1.0.0,0,0,https://github.com/flare-im/flare-im-plugin-sdk,"Shared server skeleton of Flare business plugins: runtime wiring, PostgreSQL, migrations, idempotent commands, outbox, membership checks and entity state publishing"
+2026-12-07T21:18:25.247582Z,chaski-log,0.1.0,0,0,https://github.com/roanbrasil/chaski,"Durable append-only event log, storage traits, and crash recovery"
+2026-12-07T21:18:25.727919Z,chaski-proto,0.1.0,0,0,https://github.com/roanbrasil/chaski,Protobuf definitions and generated gRPC/CloudEvents types for Chaski
+2026-12-07T21:18:26.723308Z,chaski-core,0.1.0,0,0,https://github.com/roanbrasil/chaski,"Core domain models, CloudEvents agent envelope, consumer groups, and interceptors"
+2026-12-07T21:18:28.329398Z,chaski-server,0.1.0,0,0,https://github.com/roanbrasil/chaski,"Single-binary Chaski broker server (gRPC, HTTP/SSE/WS, gateways, and embedded Web Console)"
+2026-12-07T21:18:29.824994Z,chaski-client,0.1.0,0,0,https://github.com/roanbrasil/chaski,Official Rust client SDK for Chaski
+2026-12-07T21:19:37.733081Z,perk-markdown,0.2.0,0,0,https://github.com/nicholas-johnson/perk,GitHub-flavoured Markdown to HTML for Perk pages
