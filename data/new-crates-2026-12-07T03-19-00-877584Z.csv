@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T02:21:49.866142Z,jsonlscan-cli,0.1.0,0,0,https://github.com/phil65/jsonlscan,"Command line for jsonlscan: filter, select and aggregate over JSON Lines files in parallel"
+2026-12-07T02:25:01.956258Z,code-map,0.2.1,0,0,https://github.com/jmclaughlin724/code-map,"Repository code map for AI coding agents: import graph, ranked skeletons, change impact, CODEOWNERS, co-change coupling, MCP server, hooks, and CLI"
+2026-12-07T02:25:11.547914Z,cipfs-sys,0.3.4,0,0,https://github.com/RandyMcMillan/c-ipfs,Raw FFI bindings to libipfs.a (the c-ipfs embed archive)
+2026-12-07T02:26:54.609531Z,sloplint-grammar-java,0.1.1,0,0,https://github.com/gosuda/sloplint,"Java grammar for tree-sitter, patched for sloplint"
+2026-12-07T02:30:03.052639Z,bald-macho-dylib-merge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:30:29.967807Z,uat-rs,0.1.0,0,0,https://github.com/outofbears/uat-rs,Rust parser for decoding RTL-SDR written from the UAT frame format.
+2026-12-07T02:32:39.895043Z,wavebody,0.1.0,0,0,https://github.com/cmccomb/wavebody,Boundary element methods for linear wave–body hydrodynamics
+2026-12-07T02:33:19.594897Z,agent-android-protocol,0.1.0,0,0,https://github.com/minpeter/agent-android,"Pure-Rust Android ADB/TCP-5037, dumpsys parsers, zero-APK MIT helper DEX bridge, scrcpy v5.0.1 wire protocol, UIAutomator AX, logcat, and MP4 screen recording layer."
+2026-12-07T02:36:48.885829Z,shared-yaml,0.3.0,0,0,,Transactional YAML snapshots and cross-process change notifications on Windows
+2026-12-07T02:37:14.383903Z,sloplint-grammar-javascript,0.1.1,0,0,https://github.com/gosuda/sloplint,"JavaScript grammar for tree-sitter, patched for sloplint"
+2026-12-07T02:38:18.598508Z,agent-android-vision,0.1.0,0,0,https://github.com/minpeter/agent-android,"Android OCR & hybrid AX+Vision fusion (Tesseract, macOS Apple Vision, optional ONNX), Cobalt #3A5CFF Set-of-Mark overlays, coordinate transforms, visual diff, and banner/call guards."
+2026-12-07T02:39:59.049421Z,bald-macho-dylib-retain,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:40:09.786128Z,pocillator,1.0.0,0,0,https://github.com/JeronimoColon/pocillator,"A small Rust library that serves files at your localhost (local loopback address 127.0.0.1), so only your own computer can reach them."
+2026-12-07T02:44:55.140909Z,sam4l8_xplained_pro,0.1.0,0,0,https://github.com/atsam-rs/sam_xplained,Experimental bring-up example for the SAM4L8 Xplained Pro
+2026-12-07T02:47:50.270434Z,sloplint-grammar-kotlin-ng,0.1.1,0,0,https://github.com/gosuda/sloplint,"Kotlin grammar for tree-sitter, patched for sloplint"
+2026-12-07T02:48:15.686582Z,jiraiya,0.1.0,0,0,https://github.com/rust-works/jiraiya,"CLI and MCP server for Jira and Confluence, reading and writing them as JFM markdown."
+2026-12-07T02:50:00.230438Z,bald-output-binary,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T02:51:18.546457Z,pi-rust-outline,0.1.0,0,0,https://github.com/GaiaWorld/pi-rust-outline,解析 Rust 源码并生成具体语法树（CST）、单文件大纲（file outline）与逻辑模块树（logical module tree）
+2026-12-07T02:52:45.833948Z,tapnat,0.1.0,0,0,https://github.com/cowlicks/tapnat,Simulated NAT devices for deterministic testing of UDP holepunching
+2026-12-07T02:53:55.62462Z,agent-android-core,0.1.0,0,0,https://github.com/minpeter/agent-android,"Embeddable async SoT crate for physical Android automation: AndroidClient, fail-closed safety policy, cooperative FIFO control locks, AX selectors, IME-safe Korean typing, QuickJS scripting, and cros…"
+2026-12-07T02:58:18.377491Z,dodo_sui,0.16.4,0,0,https://github.com/denoland/sui,"A injection tool for executable formats (ELF, PE, Mach-O) that allows you to embed files into existing binary and extract them at runtime"
+2026-12-07T02:58:26.532668Z,sloplint-grammar-lean,0.1.1,0,0,https://github.com/gosuda/sloplint,"Rust bindings for a tree-sitter grammar for the Lean theorem prover, patched for sloplint"
+2026-12-07T02:59:11.109456Z,lairport-browser,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"An in-app browser for Lairport apps: web pages over the app, without leaving it."
+2026-12-07T02:59:14.092793Z,lairport-camera,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"Photos and videos for Lairport apps: the phone's camera, and its photo library."
+2026-12-07T02:59:17.306523Z,lairport-keyboard,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"The on-screen keyboard for Lairport apps: when it opens and closes, its height, and hiding it."
+2026-12-07T02:59:19.932729Z,lairport-share,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"The system share sheet for Lairport apps: text, links, and files."
+2026-12-07T03:00:00.208626Z,bald-output-rel-addends,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T03:05:52.243082Z,epistem,0.1.0,0,0,https://github.com/eindiran/epistem,A store of project knowledge written by and for coding agents
+2026-12-07T03:06:43.599099Z,agent-android-mcp,0.1.0,0,0,https://github.com/minpeter/agent-android,Reusable MCP JSON-RPC 2.0 stdio and hardened loopback HTTP server exposing 25 android_* tools with 4-profile compile-time schemas (strict_mcp/gemini/openai/openapi) and stale-screen protection.
+2026-12-07T03:09:04.350237Z,sloplint-grammar-logos,0.1.1,0,0,https://github.com/gosuda/sloplint,"LoGOs grammar for tree-sitter, patched for sloplint"
+2026-12-07T03:10:01.206686Z,bald-pdb-globals,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T03:11:20.847038Z,stardew-sync,0.1.0,0,0,https://gitlab.com/asimm.hirani/stardew-sync,Sync Stardew Valley saves between computers on the same LAN
+2026-12-07T03:16:51.346222Z,ferogram-ffi,0.0.0,0,0,https://github.com/ankit-chaubey/ferogram,"C ABI for ferogram, the Rust MTProto Telegram client. Placeholder, coming soon."
+2026-12-07T03:18:29.016089Z,agent-android,0.1.0,0,0,https://github.com/minpeter/agent-android,"Single-binary Rust CLI (`agent-android`) and MCP server (`agent-android-mcp`) for physical Android automation over USB/Wireless ADB, zero-APK helper DEX, and scrcpy."
