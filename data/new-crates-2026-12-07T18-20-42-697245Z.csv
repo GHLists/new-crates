@@ -1,0 +1,32 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T17:25:43.797452Z,cortexa-aws-marketplace-deployment,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-DEPLOYMENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T17:28:18.754175Z,cogzilla-pmtiles,0.15.0,0,0,https://github.com/moradology/cogzilla,"Pure-Rust, IO-free PMTiles v3 parser, Hilbert curve mapper, directory decoder, and writer"
+2026-12-07T17:35:42.479819Z,cortexa-aws-marketplace-discovery,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-DISCOVERY service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T17:38:15.523686Z,cogzilla-tiff,0.15.0,0,0,https://github.com/moradology/cogzilla,"Zero-unsafe Cloud Optimized GeoTIFF (COG), BigTIFF, GeoKeys, GCP, RPC metadata parser, and GeoTIFF/COG writer"
+2026-12-07T17:38:49.73945Z,oxi-ssl-ocsp,0.1.0-alpha.2,0,0,https://github.com/NewEarthTech/oxi-ssl,"OCSP (RFC 6960) for oxi-ssl: requests, responses signed with every key type, post-quantum included, responder checks, and status"
+2026-12-07T17:45:30.909805Z,fundaia-cli,0.82.0,0,0,https://github.com/alhertech/fundaia-cli,"Command line for the Fundaia deployment platform: projects, services, variables, deployments, logs and metrics"
+2026-12-07T17:45:38.456081Z,cortexa-aws-marketplace-entitlement-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-ENTITLEMENT-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T17:48:15.52753Z,cogzilla-tms,0.15.0,0,0,https://github.com/moradology/cogzilla,"Zero-unsafe OGC Tile Matrix Set (TMS), GeoBox, and UTM grid math for cogzilla"
+2026-12-07T17:51:44.378674Z,laravel-api-generator,0.1.0-beta.1,0,0,https://github.com/Nameless0l/laravel-api-generator-rust,"Generate a complete, tested REST API for a Laravel Rust application"
+2026-12-07T17:51:46.684324Z,cargo-fullapi,0.1.0-beta.1,0,0,https://github.com/Nameless0l/laravel-api-generator-rust,"cargo fullapi: generate a complete, tested REST API for a Laravel Rust application"
+2026-12-07T17:52:04.399358Z,xfetch-layer-api,0.3.3,0,0,https://github.com/xfetch-cli/api,Shared layer protocol types and IO helpers for xfetch
+2026-12-07T17:55:18.983132Z,cuadrs,0.1.0,0,0,https://github.com/opengeos/cuadrs,Pure-Rust labeled N-dimensional arrays and multi-dimensional datasets
+2026-12-07T17:55:38.733538Z,cortexa-aws-marketplace-metering,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-METERING service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T17:57:41.264611Z,compatifont-tulkas-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Tulkas CF, the open font that tracks the layout of Tahoma, compiled into the program."
+2026-12-07T17:57:45.793925Z,compatifont-varda-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Varda CF, the open font that tracks the layout of Verdana, compiled into the program."
+2026-12-07T17:57:50.017234Z,compatifont-plumeria-cf,0.1.0,0,0,https://github.com/osolmaz/compatifont,"Plumeria CF, the open font that tracks the layout of Leelawadee UI, compiled into the program."
+2026-12-07T17:58:16.462816Z,cogzilla-zarr,0.15.0,0,0,https://github.com/moradology/cogzilla,"Pure-Rust Zarr v2 and v3 array metadata, chunk addressing, and codec pipeline support for cogzilla"
+2026-12-07T18:00:57.342144Z,o41-transport,0.1.0,0,0,,Verified hybrid TLS transports for 041 clients
+2026-12-07T18:03:52.261855Z,menger-tickets-client,0.13.0,0,0,https://github.com/hypermemetic-ai/menger,Menger ticket wire types and generated Plexus RPC clients
+2026-12-07T18:05:39.608095Z,cortexa-aws-marketplace-reporting,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-REPORTING service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T18:08:54.169745Z,mm-natives,0.0.5,0,0,https://github.com/N0xMare/micro-monty,"micro-monty cold native stdlib modules and math, compiled for size"
+2026-12-07T18:10:21.107039Z,outl-config,0.14.0-beta.336,0,0,https://github.com/outlmd/outl,Shared user-config (TOML at ~/.config/outl/config.toml) consumed by outl-tui and outl-desktop.
+2026-12-07T18:11:10.245425Z,upbeat,0.1.0,0,0,https://github.com/momiji-rs/upbeat,"Agent-native, high-performance uptime monitor and incident engine built with Rust and SQLite"
+2026-12-07T18:15:55.398562Z,cortexa-aws-mediaconnect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIACONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T18:16:37.776768Z,mobula,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:16:40.51888Z,mobula-core,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:16:43.025586Z,mobula-http,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:16:45.749265Z,mobula-cli,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:16:48.618747Z,mobula-di,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:17:30.970733Z,heimdall-hints,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"Declare the effect of an unsafe function (syscall, pointer targets, own memory) for Heimdall's exact graph; verified against the binary."
+2026-12-07T18:18:19.729631Z,diam-audio-codec,0.1.0,0,0,https://github.com/DiamTek/diam-audio-core,"Zero-dependency, memory-safe real-time voice DSP & constant-size Opus engine in pure Rust (Opus codec & LBRR FEC)"

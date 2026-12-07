@@ -8,59 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 17:19 UTC
+## Latest list — 2026-12-07 18:20 UTC
 
-New crates published between 2026-12-07 16:21 UTC and 2026-12-07 17:19 UTC.
+New crates published between 2026-12-07 17:19 UTC and 2026-12-07 18:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-07T17-19-29-817547Z.csv)
+[Full CSV](data/new-crates-2026-12-07T18-20-42-697245Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-07 16:21:29 | [v-api](https://crates.io/crates/v-api) | 0.1.0 | 0 | Veda API client and common result types (NNG) |
-| 2026-12-07 16:21:33 | [v-runtime-wrapper](https://crates.io/crates/v-runtime-wrapper) | 0.1.0 | 0 | Tokio runtime wrapper for the veda platform |
-| 2026-12-07 16:21:59 | [v-async-storage](https://crates.io/crates/v-async-storage) | 0.1.0 | 0 | Async individual storage and authorization provider for the veda platform |
-| 2026-12-07 16:22:10 | [v-search](https://crates.io/crates/v-search) | 0.1.0 | 0 | Search clients of the veda platform: full-text, ClickHouse, SPARQL |
-| 2026-12-07 16:22:22 | [v-module](https://crates.io/crates/v-module) | 0.1.0 | 0 | Veda module runtime: backend, tickets, remote storage |
-| 2026-12-07 16:23:24 | [v-ft-xapian](https://crates.io/crates/v-ft-xapian) | 0.1.0 | 0 | Xapian full-text search reader for the veda platform |
-| 2026-12-07 16:25:44 | [cortexa-aws-mailmanager](https://crates.io/crates/cortexa-aws-mailmanager) | 0.1.0 | 0 | AWS MAILMANAGER service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 16:27:20 | [ounce](https://crates.io/crates/ounce) | 0.1.1 | 0 | Lightweight local experiment tracking for machine learning: metrics, events, we… |
-| 2026-12-07 16:27:32 | [ounce-cli](https://crates.io/crates/ounce-cli) | 0.1.1 | 0 | Terminal dashboard and command line for ounce experiment tracking. |
-| 2026-12-07 16:28:53 | [jsonschema-graph](https://crates.io/crates/jsonschema-graph) | 0.65.0 | 0 | The graph of subschemas and references a JSON Schema applies |
-| 2026-12-07 16:30:08 | [bald-script-fill-eval](https://crates.io/crates/bald-script-fill-eval) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 16:31:17 | [nsips](https://crates.io/crates/nsips) | 0.1.0 | 0 | Extract just the IP addresses from nslookup output |
-| 2026-12-07 16:35:15 | [karat](https://crates.io/crates/karat) | 0.0.0 | 0 | Exact fixed-point decimal numbers of up to 307 digits, or 308 with u1024, with… |
-| 2026-12-07 16:35:39 | [cortexa-aws-managedblockchain](https://crates.io/crates/cortexa-aws-managedblockchain) | 0.1.0 | 0 | AWS MANAGEDBLOCKCHAIN service client and resource abstractions for cortexa-rust… |
-| 2026-12-07 16:36:55 | [procgraph](https://crates.io/crates/procgraph) | 0.1.0 | 0 | Run a dependency graph of processes with a TUI and web dashboard |
-| 2026-12-07 16:38:28 | [proxy-attest](https://crates.io/crates/proxy-attest) | 0.7.6 | 0 | Consumer side base types and utilities used throughout proxy ecosystem |
-| 2026-12-07 16:40:03 | [bald-script-parse-selectors](https://crates.io/crates/bald-script-parse-selectors) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 16:41:48 | [surface-api](https://crates.io/crates/surface-api) | 0.2.0 | 0 | Application host contracts above Genet: the settings projection and product sur… |
-| 2026-12-07 16:45:44 | [cortexa-aws-managedblockchain-query](https://crates.io/crates/cortexa-aws-managedblockchain-query) | 0.1.0 | 0 | AWS MANAGEDBLOCKCHAIN-QUERY service client and resource abstractions for cortex… |
-| 2026-12-07 16:45:49 | [packvec](https://crates.io/crates/packvec) | 0.0.0 | 0 | Compact vector handles with inline storage |
-| 2026-12-07 16:50:00 | [bald-lto-index](https://crates.io/crates/bald-lto-index) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 16:51:56 | [blanket-fmt](https://crates.io/crates/blanket-fmt) | 0.0.1 | 0 | Deterministic human-readable formatting helpers for Blanket logs, cutoffs, and… |
-| 2026-12-07 16:52:26 | [blanket-pio](https://crates.io/crates/blanket-pio) | 0.0.1 | 0 | Plan PIO instruction memory and prepare E0 input and waveform programs |
-| 2026-12-07 16:52:53 | [blanket-spi](https://crates.io/crates/blanket-spi) | 0.0.1 | 0 | Allocation-free decoding and checksum validation for BLS1 and BLS2 SPI slots |
-| 2026-12-07 16:53:20 | [blanket-wireguard](https://crates.io/crates/blanket-wireguard) | 0.0.1 | 0 | In-tree, zero-dependency, no_std, sans-I/O WireGuard Noise_IKpsk2 engine with r… |
-| 2026-12-07 16:53:51 | [blanket-core](https://crates.io/crates/blanket-core) | 0.0.1 | 0 | Pure, I/O-free domain types, event identity, security posture, and deterministi… |
-| 2026-12-07 16:54:53 | [unixd-mcp](https://crates.io/crates/unixd-mcp) | 0.1.0-rc.1 | 0 | Zero-Tokio local Streamable HTTP MCP over Unix sockets, shared loopback router… |
-| 2026-12-07 16:55:50 | [cortexa-aws-marketplace-agreement](https://crates.io/crates/cortexa-aws-marketplace-agreement) | 0.1.0 | 0 | AWS MARKETPLACE-AGREEMENT service client and resource abstractions for cortexa-… |
-| 2026-12-07 16:55:50 | [yottabomb](https://crates.io/crates/yottabomb) | 1.0.0 | 0 | A fully customizable zip bomb creator written in Rust that can fill any hard dr… |
-| 2026-12-07 16:56:15 | [hazard3-bl61x-pac](https://crates.io/crates/hazard3-bl61x-pac) | 0.1.0 | 0 | Peripheral Access Crate (PAC) for the Bouffalo Lab BL616/BL618 (RISC-V E907), p… |
-| 2026-12-07 17:04:48 | [neotales-notification-sinks](https://crates.io/crates/neotales-notification-sinks) | 0.0.0-alpha.1 | 0 | Multi-sink notification and alerting router for Rust (Webhook, Slack, Discord,… |
-| 2026-12-07 17:05:45 | [cortexa-aws-marketplace-catalog](https://crates.io/crates/cortexa-aws-marketplace-catalog) | 0.1.0 | 0 | AWS MARKETPLACE-CATALOG service client and resource abstractions for cortexa-ru… |
-| 2026-12-07 17:05:51 | [bald-pe-option-files](https://crates.io/crates/bald-pe-option-files) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 17:07:26 | [cogzilla-lz4](https://crates.io/crates/cogzilla-lz4) | 0.15.0 | 0 | Safe, no_std LZ4 block decoder matching lz4 1.10.0 acceptance rules |
-| 2026-12-07 17:07:29 | [cogzilla-raster](https://crates.io/crates/cogzilla-raster) | 0.15.0 | 0 | Format-agnostic raster vocabulary (SampleType, Affine2D, and DemAlgorithm) shar… |
-| 2026-12-07 17:07:31 | [cogzilla-rt](https://crates.io/crates/cogzilla-rt) | 0.15.0 | 0 | Zero-dependency runtime primitives (errors, working-memory budgets, telemetry,… |
-| 2026-12-07 17:07:40 | [cogzilla-codec](https://crates.io/crates/cogzilla-codec) | 0.15.0 | 0 | Raster tile decompression and image encoding codecs (Deflate, LZW, Zstd, JPEG,… |
-| 2026-12-07 17:07:43 | [cogzilla-proj](https://crates.io/crates/cogzilla-proj) | 0.15.0 | 0 | Zero-unsafe coordinate reference system (CRS), EPSG, ellipsoid, geodesic, Web M… |
-| 2026-12-07 17:08:28 | [sublease](https://crates.io/crates/sublease) | 0.1.0 | 0 | Keyed, reference-counted subscription pool with RAII leases and cancellable, de… |
-| 2026-12-07 17:08:29 | [cogzilla-kernel](https://crates.io/crates/cogzilla-kernel) | 0.15.0 | 0 | SIMD raster resampling, band math expression VM, colormaps, terrain algorithms,… |
-| 2026-12-07 17:10:05 | [bald-script-parse-expr](https://crates.io/crates/bald-script-parse-expr) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 17:10:56 | [aprumo](https://crates.io/crates/aprumo) | 0.0.1 | 0 | Primitives-first framework for business systems: Objects, Links, Events, Runs,… |
-| 2026-12-07 17:14:16 | [termquarium](https://crates.io/crates/termquarium) | 0.1.0 | 0 | A small, living ASCII aquarium for your terminal: fish that grow, breed, hunt a… |
-| 2026-12-07 17:15:41 | [cortexa-aws-marketplace-commerce-analytics](https://crates.io/crates/cortexa-aws-marketplace-commerce-analytics) | 0.1.0 | 0 | AWS MARKETPLACE-COMMERCE-ANALYTICS service client and resource abstractions for… |
-| 2026-12-07 17:18:18 | [cogzilla-parquet](https://crates.io/crates/cogzilla-parquet) | 0.15.0 | 0 | Minimal pure-Rust ranged Apache Parquet reader for Kerchunk reference stores an… |
+| 2026-12-07 17:25:43 | [cortexa-aws-marketplace-deployment](https://crates.io/crates/cortexa-aws-marketplace-deployment) | 0.1.0 | 0 | AWS MARKETPLACE-DEPLOYMENT service client and resource abstractions for cortexa… |
+| 2026-12-07 17:28:18 | [cogzilla-pmtiles](https://crates.io/crates/cogzilla-pmtiles) | 0.15.0 | 0 | Pure-Rust, IO-free PMTiles v3 parser, Hilbert curve mapper, directory decoder,… |
+| 2026-12-07 17:35:42 | [cortexa-aws-marketplace-discovery](https://crates.io/crates/cortexa-aws-marketplace-discovery) | 0.1.0 | 0 | AWS MARKETPLACE-DISCOVERY service client and resource abstractions for cortexa-… |
+| 2026-12-07 17:38:15 | [cogzilla-tiff](https://crates.io/crates/cogzilla-tiff) | 0.15.0 | 0 | Zero-unsafe Cloud Optimized GeoTIFF (COG), BigTIFF, GeoKeys, GCP, RPC metadata… |
+| 2026-12-07 17:38:49 | [oxi-ssl-ocsp](https://crates.io/crates/oxi-ssl-ocsp) | 0.1.0-alpha.2 | 0 | OCSP (RFC 6960) for oxi-ssl: requests, responses signed with every key type, po… |
+| 2026-12-07 17:45:30 | [fundaia-cli](https://crates.io/crates/fundaia-cli) | 0.82.0 | 0 | Command line for the Fundaia deployment platform: projects, services, variables… |
+| 2026-12-07 17:45:38 | [cortexa-aws-marketplace-entitlement-service](https://crates.io/crates/cortexa-aws-marketplace-entitlement-service) | 0.1.0 | 0 | AWS MARKETPLACE-ENTITLEMENT-SERVICE service client and resource abstractions fo… |
+| 2026-12-07 17:48:15 | [cogzilla-tms](https://crates.io/crates/cogzilla-tms) | 0.15.0 | 0 | Zero-unsafe OGC Tile Matrix Set (TMS), GeoBox, and UTM grid math for cogzilla |
+| 2026-12-07 17:51:44 | [laravel-api-generator](https://crates.io/crates/laravel-api-generator) | 0.1.0-beta.1 | 0 | Generate a complete, tested REST API for a Laravel Rust application |
+| 2026-12-07 17:51:46 | [cargo-fullapi](https://crates.io/crates/cargo-fullapi) | 0.1.0-beta.1 | 0 | cargo fullapi: generate a complete, tested REST API for a Laravel Rust applicat… |
+| 2026-12-07 17:52:04 | [xfetch-layer-api](https://crates.io/crates/xfetch-layer-api) | 0.3.3 | 0 | Shared layer protocol types and IO helpers for xfetch |
+| 2026-12-07 17:55:18 | [cuadrs](https://crates.io/crates/cuadrs) | 0.1.0 | 0 | Pure-Rust labeled N-dimensional arrays and multi-dimensional datasets |
+| 2026-12-07 17:55:38 | [cortexa-aws-marketplace-metering](https://crates.io/crates/cortexa-aws-marketplace-metering) | 0.1.0 | 0 | AWS MARKETPLACE-METERING service client and resource abstractions for cortexa-r… |
+| 2026-12-07 17:57:41 | [compatifont-tulkas-cf](https://crates.io/crates/compatifont-tulkas-cf) | 0.1.0 | 0 | Tulkas CF, the open font that tracks the layout of Tahoma, compiled into the pr… |
+| 2026-12-07 17:57:45 | [compatifont-varda-cf](https://crates.io/crates/compatifont-varda-cf) | 0.1.0 | 0 | Varda CF, the open font that tracks the layout of Verdana, compiled into the pr… |
+| 2026-12-07 17:57:50 | [compatifont-plumeria-cf](https://crates.io/crates/compatifont-plumeria-cf) | 0.1.0 | 0 | Plumeria CF, the open font that tracks the layout of Leelawadee UI, compiled in… |
+| 2026-12-07 17:58:16 | [cogzilla-zarr](https://crates.io/crates/cogzilla-zarr) | 0.15.0 | 0 | Pure-Rust Zarr v2 and v3 array metadata, chunk addressing, and codec pipeline s… |
+| 2026-12-07 18:00:57 | [o41-transport](https://crates.io/crates/o41-transport) | 0.1.0 | 0 | Verified hybrid TLS transports for 041 clients |
+| 2026-12-07 18:03:52 | [menger-tickets-client](https://crates.io/crates/menger-tickets-client) | 0.13.0 | 0 | Menger ticket wire types and generated Plexus RPC clients |
+| 2026-12-07 18:05:39 | [cortexa-aws-marketplace-reporting](https://crates.io/crates/cortexa-aws-marketplace-reporting) | 0.1.0 | 0 | AWS MARKETPLACE-REPORTING service client and resource abstractions for cortexa-… |
+| 2026-12-07 18:08:54 | [mm-natives](https://crates.io/crates/mm-natives) | 0.0.5 | 0 | micro-monty cold native stdlib modules and math, compiled for size |
+| 2026-12-07 18:10:21 | [outl-config](https://crates.io/crates/outl-config) | 0.14.0-beta.336 | 0 | Shared user-config (TOML at ~/.config/outl/config.toml) consumed by outl-tui an… |
+| 2026-12-07 18:11:10 | [upbeat](https://crates.io/crates/upbeat) | 0.1.0 | 0 | Agent-native, high-performance uptime monitor and incident engine built with Ru… |
+| 2026-12-07 18:15:55 | [cortexa-aws-mediaconnect](https://crates.io/crates/cortexa-aws-mediaconnect) | 0.1.0 | 0 | AWS MEDIACONNECT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-07 18:16:37 | [mobula](https://crates.io/crates/mobula) | 0.0.0 | 0 | Reserved for the mobula application framework. Not usable yet. |
+| 2026-12-07 18:16:40 | [mobula-core](https://crates.io/crates/mobula-core) | 0.0.0 | 0 | Reserved for the mobula application framework. Not usable yet. |
+| 2026-12-07 18:16:43 | [mobula-http](https://crates.io/crates/mobula-http) | 0.0.0 | 0 | Reserved for the mobula application framework. Not usable yet. |
+| 2026-12-07 18:16:45 | [mobula-cli](https://crates.io/crates/mobula-cli) | 0.0.0 | 0 | Reserved for the mobula application framework. Not usable yet. |
+| 2026-12-07 18:16:48 | [mobula-di](https://crates.io/crates/mobula-di) | 0.0.0 | 0 | Reserved for the mobula application framework. Not usable yet. |
+| 2026-12-07 18:17:30 | [heimdall-hints](https://crates.io/crates/heimdall-hints) | 0.1.0 | 0 | Declare the effect of an unsafe function (syscall, pointer targets, own memory)… |
+| 2026-12-07 18:18:19 | [diam-audio-codec](https://crates.io/crates/diam-audio-codec) | 0.1.0 | 0 | Zero-dependency, memory-safe real-time voice DSP & constant-size Opus engine in… |
 
 ## Data source
 
