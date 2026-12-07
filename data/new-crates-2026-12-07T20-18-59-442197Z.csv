@@ -1,0 +1,113 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T18:21:11.117842Z,diam-audio-core,0.1.1,0,0,https://github.com/DiamTek/diam-audio-core,"Zero-dependency, memory-safe real-time voice DSP & constant-size Opus engine in pure Rust"
+2026-12-07T18:23:49.906685Z,halogen-react,0.1.0,0,0,https://github.com/halogenhq/halogen,The React renderer of the Halogen admin panel.
+2026-12-07T18:23:51.605895Z,halogen-vue,0.0.1,0,0,https://github.com/halogenhq/halogen,The Vue renderer for the Halogen admin panel. Under development; not ready for use.
+2026-12-07T18:23:53.223198Z,halogen-svelte,0.0.1,0,0,https://github.com/halogenhq/halogen,The Svelte renderer for the Halogen admin panel. Under development; not ready for use.
+2026-12-07T18:24:24.86241Z,discourse-mcp-rs,0.1.1,0,0,https://github.com/galachad/discourse-mcp-rs,Rust port of the Discourse MCP server (@discourse/mcp): Discourse forums as Model Context Protocol tools over stdio or loopback HTTP.
+2026-12-07T18:24:29.818075Z,rustolonia-bindgen,12.2.3,0,0,https://github.com/Devolutions/rustolonia,Code generator that emits rustolonia-sys/rustolonia from projection.ir.json
+2026-12-07T18:24:30.439724Z,rustolonia-core,12.2.3,0,0,https://github.com/Devolutions/rustolonia,"Pure-Rust Avalonia core: object model, styling, layout, rendering, input and AXAML loading"
+2026-12-07T18:24:31.02609Z,rustolonia-macros,12.2.3,0,0,https://github.com/Devolutions/rustolonia,"Procedural macros (rsx!, #[component], color!, tracks!, #[derive(Lens)]) for Rustolonia"
+2026-12-07T18:24:31.439906Z,rustolonia-sys,12.2.3,0,0,https://github.com/Devolutions/rustolonia,Raw nano-COM bindings for the Avalonia NativeAOT host
+2026-12-07T18:24:34.405286Z,rustolonia-host,12.2.3,0,0,https://github.com/Devolutions/rustolonia,"In-process Rust implementation of the Rustolonia host ABI, built on rustolonia-core"
+2026-12-07T18:24:43.732641Z,aureole-markup-syntax,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 声明式视图（.aur）与样式表（.aurs）的词法、语法解析、统一中间表示与静态校验
+2026-12-07T18:24:52.59023Z,aureole-markup-macros,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 声明式视图（.aur）与样式表（.aurs）的编译期展开过程宏
+2026-12-07T18:24:55.474773Z,iris-shared-cache,0.1.0,0,0,https://github.com/park285/shared-rs,"SIEVE eviction cache, singleflight request coalescing, and generation fences for iris-stack"
+2026-12-07T18:25:02.768797Z,aureole-markup,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 声明式视图（.aur）与样式表（.aurs）的运行期编译、绑定表与调试期热重载引擎
+2026-12-07T18:25:08.117455Z,aureole-lsp,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 声明式视图（.aur）与样式表（.aurs）语言服务器
+2026-12-07T18:25:45.442045Z,aureole-highlight,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的语法高亮：按行增量的词法分析（带跨行状态）和跟着外观走的配色，代码编辑器和 Markdown 代码块共用
+2026-12-07T18:26:04.690153Z,cortexa-aws-mediaconvert,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIACONVERT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T18:26:51.685443Z,mobula-config,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:27:15.389077Z,diam-audio-io,0.1.1,0,0,https://github.com/DiamTek/diam-audio-core,"Zero-dependency, memory-safe real-time voice DSP & constant-size Opus engine in pure Rust (OS audio I/O)"
+2026-12-07T18:29:26.422731Z,diam-audio-cli,0.1.1,0,0,https://github.com/DiamTek/diam-audio-core,"Zero-dependency, memory-safe real-time voice DSP & constant-size Opus engine in pure Rust (CLI)"
+2026-12-07T18:31:16.803146Z,aureole-dock,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的工作台停靠布局包：面板拆分、标签合并、浮动窗口、弹出独立窗口、撤销重做、多工作区与 JSON 持久化
+2026-12-07T18:31:35.535227Z,vaelx-audit-core,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-audit,"Core audit record types, OpenTelemetry correlation, privacy redaction, and sink/query traits"
+2026-12-07T18:35:24.738484Z,apac-bwe2,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,Optional BWE2 spectral restoration for apac-core with externally supplied LSF tables
+2026-12-07T18:35:36.145452Z,apac-cac,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,"CAC inverse mixing for apac-core, kept separate from the core (the core's `cac` feature)"
+2026-12-07T18:35:50.962507Z,apac-core,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,"Independent APAC configuration, frame parsing and SQ/HOA synthesis"
+2026-12-07T18:36:06.523016Z,apac-container,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,APAC CAF/MP4 input and streaming Float32 WAV/RF64/CAF output
+2026-12-07T18:36:19.802613Z,apac-research,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,"APAC research reports, packet bundles, containers and CLI drivers"
+2026-12-07T18:36:35.072529Z,vaelx-audit,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-audit,"Configurable multi-sink audit pipeline with OTEL correlation, hostname enrichment, hash-chaining, and jittered batch retry"
+2026-12-07T18:36:55.12669Z,mobula-macros,0.0.0,0,0,https://github.com/kerwanp/talos,Reserved for the mobula application framework. Not usable yet.
+2026-12-07T18:36:56.933704Z,vaelx-audit-sink-dbapi,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-audit,"Database AuditSink and AuditQueryStore over neotales-dbapi (SQLite, PostgreSQL, MySQL, MariaDB, MSSQL, ClickHouse, libSQL)"
+2026-12-07T18:37:09.765939Z,botty-release,0.1.0,0,0,https://github.com/jeffreykentjr/botty-shop,The Verus-verified release rule at the core of botty-shop
+2026-12-07T18:37:15.542662Z,rustolonia,12.2.3,0,0,https://github.com/Devolutions/rustolonia,Idiomatic Rust API for Avalonia
+2026-12-07T18:37:23.255678Z,botty-shop,0.1.0,0,0,https://github.com/jeffreykentjr/botty-shop,Product lifecycle and quality control tools for video game car development
+2026-12-07T18:38:24.650743Z,median-filter,1.0.2,0,0,https://github.com/RReverser/median-filter,A fast circular-window median and percentile filter for 8- and 16-bit images
+2026-12-07T18:40:18.843152Z,gqlcli,0.1.0,0,0,https://github.com/galachad/gqlcli,"Explore GraphQL endpoints from the command line: schema slicing, minified SDL, type graph, paths, validation, and Voyager-style HTML visualization. Built for agents."
+2026-12-07T18:41:07.132855Z,apac-native,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,macOS AudioToolbox reference tools for APAC research
+2026-12-07T18:41:48.159964Z,aureole-3d,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 官方三维引擎：场景、相机、基于物理的材质、阴影、拾取和交互视口，和界面在同一次提交里合成；动画、粒子、模型加载、变换手柄、碰撞漫游、屏幕空间反射是可选模块
+2026-12-07T18:43:23.597983Z,vaelx-auth-core,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,I/O-independent multi-tenant authentication types and AuthStore traits
+2026-12-07T18:43:38.255923Z,vaelx-auth-verify,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,Zero-database stateless EdDSA (Ed25519) JWT and JWKS verifier for OIDC tokens
+2026-12-07T18:43:49.853315Z,vaelx-auth,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,"Embeddable multi-tenant authentication workflows (Argon2id, BLAKE3 sessions, MFA, Passkeys, API keys, RBAC)"
+2026-12-07T18:45:40.759569Z,vaelx-auth-oidc,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,"OpenID Connect and OAuth 2.0 Identity Provider engine (EdDSA JWKS, PKCE S256, refresh rotation, client_credentials)"
+2026-12-07T18:46:32.981112Z,vetter-macros-core,0.1.0,0,0,https://github.com/upwell-rs/vetter,"Expansion logic behind vetter's derives, reusable by other proc-macro crates."
+2026-12-07T18:46:37.477369Z,vetter-macros,0.1.0,0,0,https://github.com/upwell-rs/vetter,The `#[derive(Validate)]` and `#[derive(Code)]` macros for vetter; use them through `vetter`.
+2026-12-07T18:46:39.932593Z,vetter,0.1.0,0,0,https://github.com/upwell-rs/vetter,"Typed, declarative validation with static dispatch and no allocation on success."
+2026-12-07T18:48:37.368127Z,nilk-core,0.0.1,0,0,,"Core of Nilk: signals, components and hooks, the virtual tree and diff, Flutter-style layout on Taffy, and the Backend trait."
+2026-12-07T18:48:38.804453Z,nilk-syntax,0.0.1,0,0,,"The ui! syntax tree and parser, shared by the proc macros and (later) hot reload."
+2026-12-07T18:48:42.075573Z,nilk-android,0.0.1,0,0,,Android backend for Nilk: real android.view widgets driven over JNI.
+2026-12-07T18:48:43.523222Z,nilk-ios,0.0.1,0,0,,iOS backend for Nilk: real UIKit views driven through objc2.
+2026-12-07T18:48:44.818515Z,nilk-macros,0.0.1,0,0,,"The ui!, text! and widgets! macros and #[component] for Nilk."
+2026-12-07T18:49:49.791377Z,shellous-clipboard,0.1.0,0,0,https://github.com/shellous/shellous,"Clipboard history as signals on Wayland, through the data-control protocol: what was copied, and copying it again."
+2026-12-07T18:50:20.088727Z,mobula-cmd-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[command] attribute.
+2026-12-07T18:50:20.741903Z,mobula-core-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[derive(Error)] and #[resource].
+2026-12-07T18:51:07.757541Z,mapac,0.3.0,0,0,https://github.com/SakuzyPeng/MacinDecode-APAC-Core,Portable Apple Positional Audio Codec decoder and inspection CLI
+2026-12-07T18:52:21.115277Z,aureole-charts,0.0.1-beta.5,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的官方数据图表包：折线/面积/柱状/散点/K 线/箱线、饼/环形、雷达、热力、仪表盘、漏斗与迷你趋势图，双层零重绘交互、降采样、SVG 矢量导出与三层主题定制
+2026-12-07T18:54:59.57552Z,openkeri-serve,0.2.0,0,0,https://github.com/bizarc/openkeri,"Runnable KERI services on openkeri: a witness with a mailbox, a watcher, a ledger registrar, and the registrar and observer of credential registries."
+2026-12-07T18:55:35.658592Z,vaelx-auth-store-sqlite,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,SQLite AuthStore adapter over neotales-dbapi for vaelx-auth
+2026-12-07T18:58:39.425532Z,libpanel-rs,0.1.0,0,0,,"A Rust reimplementation of libpanel, the dock and panel widget library for GTK 4"
+2026-12-07T18:59:18.036847Z,nilk-test,0.0.1,0,0,,"Mock Backend that records operations, for testing Nilk apps without a device."
+2026-12-07T19:01:33.243462Z,spate-csv,0.5.0,0,0,https://github.com/spate-etl/spate,The CSV and TSV format for the Spate pipeline framework. This release reserves the name and holds no code. Applications should depend on the `spate` facade crate.
+2026-12-07T19:02:05.076802Z,mcp2cli-rs,0.5.1,0,0,https://github.com/galachad/mcp2cli,Turn any MCP (Model Context Protocol) server into a command-line tool
+2026-12-07T19:02:36.347862Z,congrust,0.1.0,0,0,https://github.com/roncofaber/congrust,Alignment of atomic structures
+2026-12-07T19:04:39.321212Z,vera-light-client,0.2.0,0,0,https://github.com/sourcenetwork/vera.rs,"Proof-validated ACP cache for vera consumers: header sync, freshness and verified reads"
+2026-12-07T19:05:33.756646Z,vaelx-auth-store-postgres,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,PostgreSQL AuthStore adapter over neotales-dbapi for vaelx-auth
+2026-12-07T19:09:24.165107Z,nilk,0.0.1,0,0,,Nilk: native mobile UI in Rust. Facade over nilk-core and nilk-macros.
+2026-12-07T19:12:12.253214Z,mobula-di-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[service] and #[port] attributes.
+2026-12-07T19:12:15.237786Z,mobula-events-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,"`#[event]`, `#[events]` and `#[receiver]`, re-exported and documented by `mobula-events`."
+2026-12-07T19:14:05.290773Z,qrcode-ai-rxing,0.10.0,0,0,https://github.com/qrcode-ai-com/rxing,"A fork of rxing, the rust port of the zxing barcode library: rxing main (0.10.0) with a GS1 DataBar Limited reader, the GS1 DataBar 2D linkage flag stripped, tied PDF417 values in a fixed order and a…"
+2026-12-07T19:15:37.175674Z,vaelx-auth-store-mysql,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,MySQL AuthStore adapter over neotales-dbapi for vaelx-auth
+2026-12-07T19:15:58.000641Z,oi-kit-inference-failure,0.1.0,0,0,https://github.com/aaif-goose/oi-kit-inference,Portable failure classifications for inference mechanisms
+2026-12-07T19:17:00.749643Z,laravel-rust-socialite-providers-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-socialite-providers,"Rust port of socialiteproviders/manager and BookStack social login drivers (OAuth 2.0 and OAuth 1.0a). Framework-free core library. Community package, not affiliated with Laravel."
+2026-12-07T19:17:04.902761Z,laravel-rust-socialite-providers,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-socialite-providers,"Rust port of socialiteproviders/manager and BookStack social login drivers (OAuth 2.0 and OAuth 1.0a) for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-07T19:22:19.474916Z,mobula-graphql-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula-graphql's derives and #[object].
+2026-12-07T19:22:49.526278Z,aprender-simulate-webgl,0.76.1,0,0,https://github.com/paiml/aprender,WebGL2 + WASM 3D orbital mechanics renderer for aprender-simulate
+2026-12-07T19:25:29.767121Z,vaelx-auth-store-mssql,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,Microsoft SQL Server AuthStore adapter over neotales-dbapi for vaelx-auth
+2026-12-07T19:30:55.467335Z,plurimus,1.0.0,0,0,https://github.com/SlightlyFunnyDeal/plurimus,"A Bevy-native terminal renderer: cameras, widgets, and 2d/3d pipelines drawn to terminal cells."
+2026-12-07T19:32:25.962629Z,mobula-hotpatch,0.0.1,0,0,https://github.com/manta-fund/mobula,Hot-patching for mobula dev.
+2026-12-07T19:35:33.976889Z,vaelx-axum-auth,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,Framework-agnostic Axum integration for vaelx-auth with zero laravel-rust dependency
+2026-12-07T19:37:18.184188Z,flare-im-core-protocol-grpc-types,1.0.0,0,0,https://github.com/flare-im/flare-im-core-protocol-grpc,Flare IM gRPC Protocol Definitions - Shared protocol definitions for both client and server
+2026-12-07T19:37:49.018799Z,flare-im-core-protocol-grpc,1.0.0,0,0,https://github.com/flare-im/flare-im-core-protocol-grpc,Flare IM gRPC 服务 proto 生成（tonic client/server + 消息），依赖 flare-im-core-protocol-grpc-types 基础类型
+2026-12-07T19:38:04.894221Z,flare-im-core-protocol-grpc-access,1.0.0,0,0,https://github.com/flare-im/flare-im-core-protocol-grpc,"Flare signed access, recovery, release and trust document contracts"
+2026-12-07T19:38:37.787392Z,lithium-core,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium world data model: bricks, chunks, clipmap levels, editing, LOD and CPU raycast"
+2026-12-07T19:38:40.183783Z,lithium-entity,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,Lithium players: player entities moved by a controller from their recorded input
+2026-12-07T19:38:40.85538Z,lithium-gen,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium procedural world generation: terrain, caves, grass, flowers, trees"
+2026-12-07T19:38:42.494533Z,lithium-render,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium renderer: wgpu context, GPU world mirror, compute passes, camera, screenshots"
+2026-12-07T19:38:43.260725Z,lithium-stream,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium world streaming: distance-ordered chunk generation on the engine's work pool, budgeted insertion, eviction"
+2026-12-07T19:38:59.492336Z,flare-im-transport,1.0.0,0,0,https://github.com/flare-im/flare-im-transport,"A high-performance, reliable long-connection communication toolkit for Rust, supporting WebSocket and QUIC protocols with features like authentication, device management, serialization negotiation, a…"
+2026-12-07T19:39:03.584301Z,flare-im-notify-rules,1.0.0,0,0,https://github.com/flare-im/flare-im-notify-rules,"Pure Flare IM notification rules: alert decision, per-conversation coalescing and device budget"
+2026-12-07T19:39:11.658156Z,shopkit-core,0.1.0,0,0,https://github.com/Dev-Waheed/laravel-shopkit,"Framework-agnostic Shopify app building blocks in Rust: session tokens, token exchange, expiring tokens, webhooks, GraphQL and REST clients, billing."
+2026-12-07T19:39:13.707711Z,shopkit-testing,0.1.0,0,0,https://github.com/Dev-Waheed/laravel-shopkit,"Test helpers for ShopKit: a fake Shopify Admin API and token server, plus webhook, proxy and OAuth signing helpers."
+2026-12-07T19:39:16.014434Z,laravel-shopkit,0.1.0,0,0,https://github.com/Dev-Waheed/laravel-shopkit,"Shopify app development in Rust for Laravel Rust: session-token auth, expiring tokens, webhooks, GraphQL and REST clients, billing and app proxy in one service provider."
+2026-12-07T19:42:09.520647Z,flare-im-plugin-sdk-protocol,1.0.0,0,0,https://github.com/flare-im/flare-im-plugin-sdk,"Business-neutral Flare plugin manifests, registry, grants and lifecycle contracts"
+2026-12-07T19:42:30.357353Z,mobula-limiter-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula-limiter's #[limiter] attribute.
+2026-12-07T19:43:46.836943Z,avs13,0.1.0,0,0,https://github.com/nhedger/avs13,"Parse, validate and format Swiss AVS (AHV) social security numbers"
+2026-12-07T19:45:34.894538Z,vaelx-laravel-auth,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-auth,Embeddable multi-tenant Vael Auth integration for Laravel Rust over neotales-dbapi
+2026-12-07T19:49:24.936077Z,lithium-sim,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium tick simulation: sparse deterministic world rules (fire, grass, saplings, snow, damage healing) on a dedicated thread pool"
+2026-12-07T19:50:13.212222Z,x0k-object-store,0.1.0,0,0,https://github.com/0k-dot-computer/x0k-object-store,Content-addressed object store with local and S3-compatible backends
+2026-12-07T19:52:01.448088Z,flare-im-server-runtime-base,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"Shared server primitives for Flare services: context, errors, configuration, IDs, and common types."
+2026-12-07T19:52:11.940842Z,fastpkg,0.2.0,0,0,https://github.com/edwinjhlee/fast-pkg,"Local caching proxy and mirror server that accelerates apt, apk, npm, pip, brew, cargo, go and nix package downloads"
+2026-12-07T19:52:35.148266Z,mobula-logging-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's #[instrument] attribute, a port of tracing-attributes 0.1.31."
+2026-12-07T19:59:04.472884Z,f-office-svg,0.5.2,0,0,https://github.com/osolmaz/f-office,Vector SVG lowering into display list items and text runs.
+2026-12-07T19:59:49.833016Z,lithium-audio,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium sound engine: a voxel-driven ambience, ray-traced reverb and occlusion, events; presentation only"
+2026-12-07T20:01:59.310997Z,flare-im-server-runtime-config,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,"Typed, layered configuration loading for Flare server processes: files, environment overrides, secret references and startup validation."
+2026-12-07T20:02:39.288761Z,mobula-mail-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula-mail's #[mailer] attribute.
+2026-12-07T20:06:18.052688Z,pasm,0.0.0,0,0,,"Assembler for the TI PRU (Programmable Real-time Unit), a Rust reimplementation of pasm 0.87"
+2026-12-07T20:10:00.868442Z,lithium-content,0.1.0,0,0,https://github.com/BerkZerker/Lithium-Voxel-Engine,"Lithium content packs: the materials, generator stages, rules and tools a game ships, with the default pack built in"
+2026-12-07T20:12:43.731866Z,mobula-openapi-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[openapi] attribute.
+2026-12-07T20:13:31.49068Z,coordinode-client,0.12.0,0,0,https://github.com/structured-world/coordinode,"Official Rust client for CoordiNode: interactive transactions, conditional commits, operation recovery, schema publication and typed errors over gRPC"
+2026-12-07T20:17:19.624624Z,codeseism,0.0.2,0,0,https://gitlab.com/rocshers/projects/codeseism/cli,Collects integer metrics of a repository in CI/CD and sends them to codeseism
+2026-12-07T20:18:24.55854Z,fast-pkg,0.1.0,0,0,https://github.com/edwinjhlee/fast-pkg,Renamed to `fastpkg` — this crate is a placeholder; install `fastpkg` instead
+2026-12-07T20:18:29.7924Z,fpkg,0.1.0,0,0,https://github.com/edwinjhlee/fast-pkg,Renamed to `fastpkg` — this crate is a placeholder; install `fastpkg` instead
+2026-12-07T20:18:46.209606Z,gwa-service,0.8.0,0,0,https://github.com/hupe1980/imsys,"The HTTP shell of a GWA desk: RFC 9457 problem details, a loopback request guard, strict security headers, the built desk's files, MCP tools from OpenAPI and RFC 9068 platform tokens"
+2026-12-07T20:18:46.896254Z,smgw-wan,0.8.0,0,0,https://github.com/hupe1980/imsys,"Smart meter gateway WAN side: BSI WAN-API 2.0.0 delivery orders, gateway state and device information, the administrator's wake-up and pinned callback, and INFO-REPORT sealing for the EMT"
