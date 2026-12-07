@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T06:20:02.190676Z,bald-macho-stub-prepare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T06:20:50.92402Z,laravel-repositories,0.1.0,0,0,https://github.com/laravel-rust/crates,"Repositories for Laravel Rust models: criteria, a RequestCriteria that searches, filters, sorts and eager-loads from the query string, cached reads that clear themselves on writes, validators, presen…"
+2026-12-07T06:25:00.179409Z,wxsl-ffi,0.1.0,0,0,https://github.com/lapiequichante/wxsl,Data-only C ABI for wxsl's shared planning and shader compilation.
+2026-12-07T06:25:39.721465Z,cortexa-aws-greengrassv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GREENGRASSV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T06:29:00.473135Z,multi-core,4.0.1,0,0,https://github.com/montaguegabe/multi-rs,Core library for multi: manage multiple Git repositories as one workspace
+2026-12-07T06:29:06.030342Z,multi-cli,4.0.1,0,0,https://github.com/montaguegabe/multi-rs,multi: manage multiple Git repositories as one VS Code / Cursor workspace
+2026-12-07T06:29:08.247748Z,boilersync-core,2.0.1,0,0,https://github.com/montaguegabe/boilersync-rs,Core library for boilersync: scaffold projects from templates and keep templates alive as projects evolve
+2026-12-07T06:29:14.575755Z,boilersync-cli,2.0.1,0,0,https://github.com/montaguegabe/boilersync-rs,boilersync: scaffold projects from templates and keep templates alive as projects evolve
+2026-12-07T06:29:19.381137Z,triad-rs-macros,0.2.0,0,0,https://github.com/justhamade/triad-rs,"Derive macros for triad-rs: DomainError (codes, HTTP statuses, hints) and Variants (wire names)."
+2026-12-07T06:29:20.771226Z,viewdat,0.1.0-rc.1,0,0,https://github.com/jayson-clark/viewdat,"Viewdat server SDK: server-driven UI documents, ops, sections, progressive documents, live channels, and an HTTP router with an axum adapter."
+2026-12-07T06:29:27.407666Z,triad-rs-web,0.2.0,0,0,https://github.com/justhamade/triad-rs,"Server-rendered UI for triad apps: Maud views, Datastar forms that become commands, and live updates over SSE."
+2026-12-07T06:29:58.949069Z,bald-pdb-incremental-linker,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T06:31:25.188655Z,markdown-engine-native,0.37.1,0,0,https://github.com/markdown-engine-native/markdown-engine-native,"Core of a cross-platform live-preview Markdown editor: parse, lay out (parley + RaTeX math), edit, emit draw commands for native shells (C API)"
+2026-12-07T06:33:58.566842Z,pib-studio-i18n,0.35.0,0,0,,Internationalization for pib-studio
+2026-12-07T06:35:13.776046Z,wxsl,0.1.0,0,0,https://github.com/lapiequichante/wxsl,"WXSL shader node graphs on wgpu, with an optional visual node editor. See README for feature flags."
+2026-12-07T06:35:34.126501Z,cfdr,0.1.0,0,0,https://github.com/ml-rust/cfdr,"Pure-Rust continuum fluid dynamics and aerodynamics: 1D pressurized pipe networks and MOC water hammer, 3D Vortex Lattice Method, and D3Q19/D3Q7 Lattice Boltzmann Method"
+2026-12-07T06:35:36.817377Z,operaton-external-task-client,0.1.0,0,0,https://github.com/kthoms/operaton-extensions,"External task client for Operaton: long-polling fetch-and-lock workers over the REST API, typed variables, retries, BPMN errors and graceful shutdown."
+2026-12-07T06:35:46.496202Z,cortexa-aws-groundstation,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GROUNDSTATION service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T06:40:02.927725Z,bald-pdb-type-parallel,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T06:41:55.06167Z,airsupply,0.1.0,0,0,https://github.com/ananthb/airsupply,Pure-Rust protocol library for ResMed AirMini CPAP devices over Bluetooth Classic RFCOMM/SPP
+2026-12-07T06:45:59.983448Z,cortexa-aws-guardduty,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GUARDDUTY service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T06:47:35.401153Z,matlr,0.1.0,0,0,https://github.com/ml-rust/matlr,"Engineering materials, fluids, and surface-friction library for CAD, FEA, CFD, and BIM."
+2026-12-07T06:49:59.010525Z,bald-pe-definition-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T06:50:07.627213Z,aegis-ci,0.5.0,0,0,https://github.com/adambernier/aegis-ci,Fast single-binary Rust security scanner defending open-source repositories against AI-era threats and 1-day CVEs
+2026-12-07T06:52:09.734135Z,twenty-core,0.1.0,0,0,https://github.com/TheGreatAxios/twenty,"Pure, runtime-agnostic core protocol, plugins, and HTTP router for twenty"
+2026-12-07T06:52:30.785837Z,twenty-cli,0.1.0,0,0,https://github.com/TheGreatAxios/twenty,"CLI server, native adapters, and publisher for twenty"
+2026-12-07T06:52:53.47491Z,kupel,0.9.2,0,0,https://github.com/Leucosiann/Kupel,"Focus-agnostic OSINT investigation skill and CLI for AI agents — live-verified open APIs, optional local CLIs, and an evidence-first epistemic spine."
+2026-12-07T06:55:48.41649Z,cortexa-aws-health,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS HEALTH service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T06:57:28.710722Z,zhihu,0.2.4,0,0,https://github.com/BAIGUANGMEI/zhihu-cli,知乎命令行工具
+2026-12-07T07:00:04.114622Z,bald-pe-extract-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T07:01:59.290701Z,alkfs,0.1.0,0,0,https://git.alk.dev/alkdev/alkfs,"Content-addressed, branch-aware virtual filesystem: path-tree engine over alkblobs/alkstore plus a producer/consumer serving protocol on alkcall channels"
+2026-12-07T07:05:48.79072Z,cortexa-aws-healthlake,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS HEALTHLAKE service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T07:10:03.318018Z,bald-pe-gnu-defaults,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T07:10:19.639476Z,earnest_tla_evaluator,0.4.1,0,0,https://github.com/cpeaustriajc/earnest,Internal part of earnest: TLA+ expressions evaluated as TLC evaluates them
+2026-12-07T07:15:38.508271Z,cortexa-aws-iam-toolbox,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IAM-TOOLBOX service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T07:16:46.788439Z,mcpgrader-core,0.2.0-alpha.4,0,0,https://github.com/pureartisan/mcpgrader,"Shared types for mcpgrader: Snapshot, Finding, Severity, Category"
+2026-12-07T07:16:47.36742Z,mcpgrader-tokens,0.2.0-alpha.4,0,0,https://github.com/pureartisan/mcpgrader,Token counting helpers for mcpgrader
+2026-12-07T07:16:49.599392Z,mcpgrader-checks,0.2.0-alpha.4,0,0,https://github.com/pureartisan/mcpgrader,Offline checks over an mcpgrader Snapshot
+2026-12-07T07:16:51.798125Z,mcpgrader-probe,0.2.0-alpha.4,0,0,https://github.com/pureartisan/mcpgrader,Connects to an MCP server and collects a Snapshot
+2026-12-07T07:16:52.384066Z,mcpgrader-report,0.2.0-alpha.4,0,0,https://github.com/pureartisan/mcpgrader,"Report serializers (JSON, SARIF, JUnit) for mcpgrader"
