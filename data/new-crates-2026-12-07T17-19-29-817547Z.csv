@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T16:21:29.706174Z,v-api,0.1.0,0,0,,Veda API client and common result types (NNG)
+2026-12-07T16:21:33.701741Z,v-runtime-wrapper,0.1.0,0,0,,Tokio runtime wrapper for the veda platform
+2026-12-07T16:21:59.252643Z,v-async-storage,0.1.0,0,0,,Async individual storage and authorization provider for the veda platform
+2026-12-07T16:22:10.536091Z,v-search,0.1.0,0,0,,"Search clients of the veda platform: full-text, ClickHouse, SPARQL"
+2026-12-07T16:22:22.101608Z,v-module,0.1.0,0,0,,"Veda module runtime: backend, tickets, remote storage"
+2026-12-07T16:23:24.650071Z,v-ft-xapian,0.1.0,0,0,,Xapian full-text search reader for the veda platform
+2026-12-07T16:25:44.964098Z,cortexa-aws-mailmanager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MAILMANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T16:27:20.044248Z,ounce,0.1.1,0,0,https://github.com/ceyhuncakir/ounce,"Lightweight local experiment tracking for machine learning: metrics, events, weights and artifacts in plain files."
+2026-12-07T16:27:32.905467Z,ounce-cli,0.1.1,0,0,https://github.com/ceyhuncakir/ounce,Terminal dashboard and command line for ounce experiment tracking.
+2026-12-07T16:28:53.819553Z,jsonschema-graph,0.65.0,0,0,https://github.com/Stranger6667/jsonschema,The graph of subschemas and references a JSON Schema applies
+2026-12-07T16:30:08.329565Z,bald-script-fill-eval,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T16:31:17.670039Z,nsips,0.1.0,0,0,,Extract just the IP addresses from nslookup output
+2026-12-07T16:35:15.113507Z,karat,0.0.0,0,0,https://github.com/al8n/karat,"Exact fixed-point decimal numbers of up to 307 digits, or 308 with u1024, with type-level digit counts and selectable integer storage, for no_std without allocation"
+2026-12-07T16:35:39.972523Z,cortexa-aws-managedblockchain,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MANAGEDBLOCKCHAIN service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T16:36:55.167031Z,procgraph,0.1.0,0,0,https://github.com/tgriesser/procgraph,Run a dependency graph of processes with a TUI and web dashboard
+2026-12-07T16:38:28.852139Z,proxy-attest,0.7.6,0,0,https://github.com/cryptoishere/proxy-attest,Consumer side base types and utilities used throughout proxy ecosystem
+2026-12-07T16:40:03.881353Z,bald-script-parse-selectors,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T16:41:48.929014Z,surface-api,0.2.0,0,0,https://github.com/merely-made/graphshell,Application host contracts above Genet: the settings projection and product surface admission vocabulary. Formerly mere-surface-api.
+2026-12-07T16:45:44.055643Z,cortexa-aws-managedblockchain-query,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MANAGEDBLOCKCHAIN-QUERY service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T16:45:49.113814Z,packvec,0.0.0,0,0,https://github.com/al8n/packvec,Compact vector handles with inline storage
+2026-12-07T16:50:00.30703Z,bald-lto-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T16:51:56.357378Z,blanket-fmt,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"Deterministic human-readable formatting helpers for Blanket logs, cutoffs, and diagnostics"
+2026-12-07T16:52:26.068898Z,blanket-pio,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,Plan PIO instruction memory and prepare E0 input and waveform programs
+2026-12-07T16:52:53.188323Z,blanket-spi,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,Allocation-free decoding and checksum validation for BLS1 and BLS2 SPI slots
+2026-12-07T16:53:20.700944Z,blanket-wireguard,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"In-tree, zero-dependency, no_std, sans-I/O WireGuard Noise_IKpsk2 engine with radix-2^44 Poly1305, unrolled BLAKE2s, 32-bit radix-2^25.5 X25519, TimingProfile, and pluggable fused AEAD"
+2026-12-07T16:53:51.71408Z,blanket-core,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"Pure, I/O-free domain types, event identity, security posture, and deterministic fold contracts for Predictive Blanket"
+2026-12-07T16:54:53.88594Z,unixd-mcp,0.1.0-rc.1,0,0,https://github.com/victor-software-house/unixd,"Zero-Tokio local Streamable HTTP MCP over Unix sockets, shared loopback router with strict Host/Origin/bearer defenses, and stateless stdio-to-UDS bridge"
+2026-12-07T16:55:50.6489Z,cortexa-aws-marketplace-agreement,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-AGREEMENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T16:55:50.850487Z,yottabomb,1.0.0,0,0,https://github.com/badluma/yottabomb,A fully customizable zip bomb creator written in Rust that can fill any hard drive up easily.
+2026-12-07T16:56:15.102622Z,hazard3-bl61x-pac,0.1.0,0,0,https://github.com/jorgeandrecastro/Hazard3,"Peripheral Access Crate (PAC) for the Bouffalo Lab BL616/BL618 (RISC-V E907), part of the Hazard3 ecosystem"
+2026-12-07T17:04:48.223416Z,neotales-notification-sinks,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-notification-sinks,"Multi-sink notification and alerting router for Rust (Webhook, Slack, Discord, Teams, Gotify, ntfy, SMS, Email)"
+2026-12-07T17:05:45.882705Z,cortexa-aws-marketplace-catalog,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-CATALOG service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T17:05:51.131258Z,bald-pe-option-files,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T17:07:26.091987Z,cogzilla-lz4,0.15.0,0,0,https://github.com/moradology/cogzilla,"Safe, no_std LZ4 block decoder matching lz4 1.10.0 acceptance rules"
+2026-12-07T17:07:29.03948Z,cogzilla-raster,0.15.0,0,0,https://github.com/moradology/cogzilla,"Format-agnostic raster vocabulary (SampleType, Affine2D, and DemAlgorithm) shared across cogzilla crates"
+2026-12-07T17:07:31.475117Z,cogzilla-rt,0.15.0,0,0,https://github.com/moradology/cogzilla,"Zero-dependency runtime primitives (errors, working-memory budgets, telemetry, text, fs identity) shared across cogzilla crates"
+2026-12-07T17:07:40.186386Z,cogzilla-codec,0.15.0,0,0,https://github.com/moradology/cogzilla,"Raster tile decompression and image encoding codecs (Deflate, LZW, Zstd, JPEG, WebP, JXL, LERC, PNG, predictors)"
+2026-12-07T17:07:43.865204Z,cogzilla-proj,0.15.0,0,0,https://github.com/moradology/cogzilla,"Zero-unsafe coordinate reference system (CRS), EPSG, ellipsoid, geodesic, Web Mercator, and RPC projection engine"
+2026-12-07T17:08:28.311885Z,sublease,0.1.0,0,0,https://github.com/tatimblin/sublease,"Keyed, reference-counted subscription pool with RAII leases and cancellable, debounced teardown"
+2026-12-07T17:08:29.843348Z,cogzilla-kernel,0.15.0,0,0,https://github.com/moradology/cogzilla,"SIMD raster resampling, band math expression VM, colormaps, terrain algorithms, and fast tile encoders"
+2026-12-07T17:10:05.182444Z,bald-script-parse-expr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T17:10:56.425689Z,aprumo,0.0.1,0,0,https://github.com/inthurns/aprumo,"Primitives-first framework for business systems: Objects, Links, Events, Runs, Blobs and Cedar policies, built so code stays in shape as it grows."
+2026-12-07T17:14:16.548545Z,termquarium,0.1.0,0,0,https://github.com/mwhancock/termquarium,"A small, living ASCII aquarium for your terminal: fish that grow, breed, hunt and die, with water chemistry, day/night cycles and optional sound"
+2026-12-07T17:15:41.581657Z,cortexa-aws-marketplace-commerce-analytics,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MARKETPLACE-COMMERCE-ANALYTICS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T17:18:18.798323Z,cogzilla-parquet,0.15.0,0,0,https://github.com/moradology/cogzilla,Minimal pure-Rust ranged Apache Parquet reader for Kerchunk reference stores and STAC-GeoParquet catalogs
