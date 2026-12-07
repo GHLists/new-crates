@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T05:20:00.995448Z,bald-wasm-object,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T05:21:52.354668Z,skill-router-skill-lifecycle,1.0.0-rc.1,0,0,https://github.com/callmetechnophile/skills,Cross-process locked transactional skill installation and rollback
+2026-12-07T05:22:07.573318Z,skill-router-execution-engine,1.0.0-rc.1,0,0,https://github.com/callmetechnophile/skills,Multi-wave execution handoff formatting for Automatic Agent Skill Router
+2026-12-07T05:22:33.17963Z,skill-router-core,1.0.0-rc.1,0,0,https://github.com/callmetechnophile/skills,End-to-end orchestration facade for Automatic Agent Skill Router
+2026-12-07T05:23:09.291425Z,skill-router,1.0.0-rc.1,0,0,https://github.com/callmetechnophile/skills,Public CLI and library facade for Automatic Agent Skill Router
+2026-12-07T05:24:54.687872Z,sloplint-grammar-swift,0.1.1,0,0,https://github.com/gosuda/sloplint,"swift grammar for the tree-sitter parsing library, patched for sloplint"
+2026-12-07T05:25:44.017331Z,cortexa-aws-geo-routes,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GEO-ROUTES service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:26:31.818041Z,lamco-frame-orientation,0.1.0,0,0,https://github.com/lamco-admin/lamco-wayland,"The eight wl_output transforms, orientation claims and rectangle mapping for captured frames, by Lamco Development LLC"
+2026-12-07T05:28:41.707531Z,obscrawl,0.8.0,0,0,https://github.com/Chelik22/ObsCrawl,"Firecrawl-style site crawling on the Obscura engine — a unified CLI over a fast Rust headless browser, built for AI agents"
+2026-12-07T05:28:49.938863Z,dpc-tau-blob,0.1.0,0,0,https://github.com/dpc/tau,Bounded in-process Tau directory blob encoding.
+2026-12-07T05:29:59.743394Z,bald-args-pe-gnu,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T05:30:02.470507Z,axp-proto,0.1.0,0,0,https://github.com/ml-rust/axp,Wire-protocol payload types for the Agent Execution Protocol (AXP)
+2026-12-07T05:30:54.428454Z,axp-codemode,0.1.0,0,0,https://github.com/ml-rust/axp,WASM Component Model execution engine for AXP code-mode jobs
+2026-12-07T05:31:04.263253Z,axp-sandbox,0.1.0,0,0,https://github.com/ml-rust/axp,"Cross-platform process sandbox backends (Landlock, seccomp, Seatbelt) for AXP"
+2026-12-07T05:31:40.724878Z,axp-core,0.1.0,0,0,https://github.com/ml-rust/axp,"Core runtime, session, capability, job, and artifact management for AXP"
+2026-12-07T05:32:29.1106Z,axp-transport,0.1.0,0,0,https://github.com/ml-rust/axp,JSON-RPC 2.0 over HTTP and SSE streaming transport for AXP
+2026-12-07T05:33:15.952077Z,wxsl-core,0.1.0,0,0,https://github.com/lapiequichante/wxsl,"GUI-agnostic shader node graph model, node/socket traits and WXSL codegen glue for wxsl. No wgpu, no GUI toolkit."
+2026-12-07T05:33:18.894031Z,wxsl-frame,0.1.0,0,0,https://github.com/lapiequichante/wxsl,Device-free frame descriptions and planning for wxsl.
+2026-12-07T05:33:19.855649Z,wxsl-lang,0.1.0,0,0,https://github.com/lapiequichante/wxsl,"WXSL: lexer, parser, template monomorphization and WGSL backend for the WXSL shading language. No wgpu, no GUI toolkit."
+2026-12-07T05:33:21.964932Z,wxsl-stdlib,0.1.0,0,0,https://github.com/lapiequichante/wxsl,Granular WXSL shader nodes: original functions and attributed permissive ports.
+2026-12-07T05:33:24.438985Z,wxsl-gltf,0.1.0,0,0,https://github.com/lapiequichante/wxsl,"Device-free glTF 2.0 import for wxsl: geometry, and whole files as scene documents with generated material graphs."
+2026-12-07T05:33:57.653168Z,katang-render,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Backend-independent rendering contracts and deterministic CPU renderer for Katang
+2026-12-07T05:34:03.278075Z,katang-runtime,0.1.0,0,0,https://github.com/rjaysolamo/Katang,Platform-neutral native runtime lifecycle for Katang
+2026-12-07T05:35:23.765055Z,sloplint-grammar-tlaplus,0.1.1,0,0,https://github.com/gosuda/sloplint,"A tree-sitter grammar for TLA⁺ and PlusCal, patched for sloplint"
+2026-12-07T05:35:39.792313Z,cortexa-aws-glacier,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GLACIER service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:38:57.873618Z,hlc-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Bounded Hybrid Logical Clock — drift-bounded receive with typed quarantine (L0 pattern, ADR-0012)"
+2026-12-07T05:39:02.959004Z,sat-kit,0.1.0,0,0,,"CDCL SAT solver (sat-kit): DIMACS in, model out - brute-force-verified correctness"
+2026-12-07T05:39:17.381876Z,axp-client,0.1.0,0,0,https://github.com/ml-rust/axp,Async HTTP and SSE client for the AXP JSON-RPC API
+2026-12-07T05:39:58.908242Z,bald-demangle,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T05:41:17.440159Z,hunimal,0.1.0,0,0,https://codeberg.org/nagaa/hunimal-rs,A library for working with hunimals
+2026-12-07T05:42:56.766358Z,tc_ml_dsa,0.1.0,0,0,https://github.com/TomiCheng/tc_signer,"ML-DSA (FIPS 204) and HashML-DSA signatures, after Bouncy Castle."
+2026-12-07T05:43:07.087166Z,tc_slh_dsa,0.1.0,0,0,https://github.com/TomiCheng/tc_signer,"SLH-DSA (FIPS 205) and HashSLH-DSA signatures, after Bouncy Castle."
+2026-12-07T05:43:30.695389Z,wxsl-prt,0.1.0,0,0,https://github.com/lapiequichante/wxsl,"Offline precomputed radiance transfer for wxsl: per-vertex SH visibility baked on the CPU, applied to imported materials."
+2026-12-07T05:45:40.610953Z,cortexa-aws-global-accelerator,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GLOBAL-ACCELERATOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:45:48.867086Z,sloplint-grammar-typescript,0.1.1,0,0,https://github.com/gosuda/sloplint,"TypeScript and TSX grammars for tree-sitter, patched for sloplint"
+2026-12-07T05:46:14.406762Z,wg338,0.0.1,0,0,https://github.com/fm1-rust/wavegraph,Play and export the WG-338 factory acid rack
+2026-12-07T05:47:25.455786Z,tse,0.0.0,0,0,https://github.com/cameronpcampbell/gpui-ce-tesserae,"Future home for the tesserae cli, a ui component system for gpui-ce."
+2026-12-07T05:49:09.846794Z,axp-cli,0.1.0,0,0,https://github.com/ml-rust/axp,Command-line interface and HTTP server for the Agent Execution Protocol (AXP)
+2026-12-07T05:49:59.039617Z,bald-llvm-lto-bridge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T05:52:55.257122Z,laravel-rust-nightwatch,0.1.0,0,0,https://github.com/reusserdesign/laravel-rust-nightwatch,"The Laravel Nightwatch agent client for Laravel for Rust: requests, queries, jobs, commands, scheduled tasks, exceptions, logs, and more, sent through the Nightwatch agent."
+2026-12-07T05:53:47.402033Z,wxsl-render,0.1.0,0,0,https://github.com/lapiequichante/wxsl,wgpu-based renderer for wxsl: pipeline abstraction with automatic forward/deferred shader variant switching.
+2026-12-07T05:56:10.981225Z,sloplint-grammar-zig,0.1.1,0,0,https://github.com/gosuda/sloplint,"Zig grammar for tree-sitter, patched for sloplint"
+2026-12-07T05:56:20.156638Z,cortexa-aws-glue,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GLUE service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T05:57:55.55628Z,laravel-app-modules,0.1.0,0,0,https://github.com/laravel-rust/crates,"Modules for Laravel Rust applications: crates in the application's workspace, each with its own routes, views, translations, config, migrations, seeders, commands and listeners, enabled or disabled w…"
+2026-12-07T05:57:58.607322Z,agent-post,0.1.0,0,0,https://github.com/loaful/agent-post,"Local rooms, posts, and session attention daemon and CLI (ap) for coding agents"
+2026-12-07T06:00:03.795982Z,bald-llvm-lto-capi,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T06:04:04.897512Z,laravel-geospatial,0.1.0,0,0,https://github.com/laravel-rust/crates,"Spatial columns and queries for Laravel Rust models on PostgreSQL with PostGIS, MySQL and MariaDB: geometry types with WKT, WKB and GeoJSON, distance and relation filters, and geometry and geography…"
+2026-12-07T06:04:05.05505Z,wxsl-editor,0.1.0,0,0,https://github.com/lapiequichante/wxsl,Visual node editor for wxsl graphs. Draws itself with wxsl-render; never a dependency of wxsl-core or wxsl-render.
+2026-12-07T06:05:47.635264Z,cortexa-aws-grafana,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GRAFANA service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T06:07:32.535001Z,senate-ipc,0.23.0,0,0,https://github.com/oops-rs/senate,"The foundation every client of a Senate developer machine shares: where its files live (`paths`), the local transport to its daemon (`local`: a Unix socket, a named pipe on Windows), and the HTTP and…"
+2026-12-07T06:07:37.842602Z,sloplint-core,0.1.1,0,0,https://github.com/gosuda/sloplint,"Rule engine, configuration, and finding model of the sloplint linter"
+2026-12-07T06:07:44.214845Z,synmesh-core,0.1.0,0,0,https://github.com/onerealm520/synmesh,"Core guaranteed-manifold 3D CSG, PBR materials, and DFM engine for SynMesh (pure Rust, Apache-2.0)"
+2026-12-07T06:08:09.822886Z,synmesh-lang,0.1.0,0,0,https://github.com/onerealm520/synmesh,"SynMesh-Pipe declarative 3D DSL parser, evaluator, JSON Schema params, and GBNF grammar"
+2026-12-07T06:08:14.119492Z,synmesh-export,0.1.0,0,0,https://github.com/onerealm520/synmesh,"Pure-Rust 3D exporters (.glb PBR/Glass/LED, .3mf, .stl, .obj, .svg) and zero-GPU SSAO PNG/turntable renderer"
+2026-12-07T06:08:34.949867Z,senate-machine,0.23.0,0,0,https://github.com/oops-rs/senate,"The developer-machine side of Senate: sessions, delivery, hosted terminals, MCP tools and hooks for a person's coding agents, across every Senate the machine serves. `senated --machine` runs it; the…"
+2026-12-07T06:08:41.818279Z,synmesh,0.1.0,0,0,https://github.com/onerealm520/synmesh,Apache-2.0 pure-Rust AI-agent-native headless 3D engine CLI and <400-token MCP server
+2026-12-07T06:09:59.00618Z,bald-llvm-wasm-metadata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T06:14:28.412626Z,wxsl-mcp,0.1.0,0,0,https://github.com/lapiequichante/wxsl,"An MCP server over the wxsl editor's commands: agents write shaders, inspect scenes and debug frames in a running editor."
+2026-12-07T06:15:50.365982Z,cortexa-aws-greengrass,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS GREENGRASS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T06:19:24.094379Z,sloplint-syntax,0.1.1,0,0,https://github.com/gosuda/sloplint,Tree-sitter language adapters of the sloplint linter
