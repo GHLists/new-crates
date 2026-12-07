@@ -8,70 +8,87 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 12:19 UTC
+## Latest list — 2026-12-07 13:19 UTC
 
-New crates published between 2026-12-07 11:18 UTC and 2026-12-07 12:19 UTC.
+New crates published between 2026-12-07 12:19 UTC and 2026-12-07 13:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-07T12-19-05-874169Z.csv)
+[Full CSV](data/new-crates-2026-12-07T13-19-10-111078Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-07 11:19:33 | [resign-fors](https://crates.io/crates/resign-fors) | 0.1.0 | 0 | FORS few-time signatures from FIPS 205 (SLH-DSA), with the SLH-DSA-SHA2-128s pa… |
-| 2026-12-07 11:19:46 | [resign-program](https://crates.io/crates/resign-program) | 0.1.0 | 0 | Solana program for Resign wallets, whose spending key is a FORS hash-based sign… |
-| 2026-12-07 11:20:00 | [bald-script-empty-policy](https://crates.io/crates/bald-script-empty-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 11:20:04 | [resign](https://crates.io/crates/resign) | 0.1.0 | 0 | A Solana wallet whose spending key is a hash-based (FORS) signature instead of… |
-| 2026-12-07 11:24:12 | [midimap-gui](https://crates.io/crates/midimap-gui) | 2026.12.7 | 0 | Piano-keyboard editor for midimap config files. |
-| 2026-12-07 11:24:32 | [woxi-data](https://crates.io/crates/woxi-data) | 0.1.0 | 0 | Data tables and fonts embedded by the Woxi Wolfram Language interpreter |
-| 2026-12-07 11:25:47 | [cortexa-aws-kendra](https://crates.io/crates/cortexa-aws-kendra) | 0.1.0 | 0 | AWS KENDRA service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 11:27:19 | [outbox-publisher-derive](https://crates.io/crates/outbox-publisher-derive) | 0.2.0 | 0 | Proc-macro crate: #[derive(DomainEvent)] for outbox-publisher. |
-| 2026-12-07 11:28:43 | [laravel-saml](https://crates.io/crates/laravel-saml) | 0.1.1 | 0 | SAML 2.0 single sign-on for Laravel Rust: a service provider for several identi… |
-| 2026-12-07 11:30:02 | [bald-script-inserts](https://crates.io/crates/bald-script-inserts) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 11:32:43 | [sc7a20htr](https://crates.io/crates/sc7a20htr) | 0.1.0 | 0 | Platform-independent embedded-hal-async driver for the SC7A20HTR accelerometer |
-| 2026-12-07 11:33:41 | [sinha](https://crates.io/crates/sinha) | 1.2.1 | 0 | Rust port of Sinha: a custom sponge hash/MAC/XOF, Sinhala-letter encoding, memo… |
-| 2026-12-07 11:34:07 | [behavior-verification](https://crates.io/crates/behavior-verification) | 0.1.0 | 0 | Rust implementation of the tianai-captcha backend core |
-| 2026-12-07 11:35:40 | [cortexa-aws-kendra-ranking](https://crates.io/crates/cortexa-aws-kendra-ranking) | 0.1.0 | 0 | AWS KENDRA-RANKING service client and resource abstractions for cortexa-rust-aw… |
-| 2026-12-07 11:35:55 | [dashu-ball](https://crates.io/crates/dashu-ball) | 0.1.0 | 0 | Arbitrary-precision ball (interval) arithmetic — rigorous enclosures for verifi… |
-| 2026-12-07 11:36:56 | [dashu-ntheory](https://crates.io/crates/dashu-ntheory) | 0.1.0 | 0 | Elementary number theory for dashu — primality testing, integer factorization a… |
-| 2026-12-07 11:37:15 | [c4-e5-mate](https://crates.io/crates/c4-e5-mate) | 0.4.0 | 0 | A chess mate finder (UCI interface) with Graphviz DOT and PGN export, built on… |
-| 2026-12-07 11:37:40 | [rustyphoenixserializer](https://crates.io/crates/rustyphoenixserializer) | 3.0.0 | 0 | Save/load/serialize/deserialize data easily |
-| 2026-12-07 11:37:42 | [aspn](https://crates.io/crates/aspn) | 1.0.0 | 0 | Rust types for the ASPN 2023 navigation messages, generated from the ICD. no_st… |
-| 2026-12-07 11:37:43 | [aspn-icd](https://crates.io/crates/aspn-icd) | 0.1.0 | 0 | Parser and data model for the ASPN 2023 ICD, for code generators. |
-| 2026-12-07 11:37:46 | [aspn-lcm](https://crates.io/crates/aspn-lcm) | 1.0.0 | 0 | LCM encoding and decoding for ASPN 2023 messages. |
-| 2026-12-07 11:38:03 | [dashu-poly](https://crates.io/crates/dashu-poly) | 0.1.0 | 0 | Dense univariate polynomials over arbitrary-precision coefficients — the classi… |
-| 2026-12-07 11:38:08 | [fhir-axum](https://crates.io/crates/fhir-axum) | 0.4.0 | 0 | FHIR® RESTful API server: Axum, Axa, Tokio and Hyper over the fhir-* relational… |
-| 2026-12-07 11:39:11 | [loran-relay-protocol](https://crates.io/crates/loran-relay-protocol) | 0.11.0 | 0 | Platform-neutral multiplexed WebSocket relay protocol |
-| 2026-12-07 11:39:26 | [loran-relay](https://crates.io/crates/loran-relay) | 0.11.0 | 0 | Authenticated, bounded multiplexed WebSocket relay with external policy |
-| 2026-12-07 11:39:33 | [actr-relay-security](https://crates.io/crates/actr-relay-security) | 0.11.0 | 0 | Authenticated Noise sessions for native and browser relay adapters |
-| 2026-12-07 11:40:01 | [bald-script-memory](https://crates.io/crates/bald-script-memory) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 11:40:45 | [dashu-quadratic](https://crates.io/crates/dashu-quadratic) | 0.1.0 | 0 | Quadratic field arithmetic for dashu — real quadratic surds, Gaussian/Eisenstei… |
-| 2026-12-07 11:41:10 | [dashu-algebraic](https://crates.io/crates/dashu-algebraic) | 0.1.0 | 0 | Exact real and complex algebraic numbers — minimal polynomials, isolating inter… |
-| 2026-12-07 11:41:56 | [owlfold-laravel-php-cache](https://crates.io/crates/owlfold-laravel-php-cache) | 0.1.0 | 0 | Read values a PHP Laravel application put in its cache (Redis or database store… |
-| 2026-12-07 11:41:59 | [owlfold-laravel-carbon](https://crates.io/crates/owlfold-laravel-carbon) | 0.1.0 | 0 | Carbon's diffForHumans() for Laravel Rust: "2 weeks ago", "через 3 дня", "il y… |
-| 2026-12-07 11:42:19 | [actrium-core](https://crates.io/crates/actrium-core) | 0.11.0 | 0 | Actrium package verification, trust, and application storage |
-| 2026-12-07 11:42:44 | [matlib](https://crates.io/crates/matlib) | 0.1.0 | 0 | A dependency-free, MATLAB-inspired numerical linear algebra library |
-| 2026-12-07 11:42:45 | [actrium-runtime](https://crates.io/crates/actrium-runtime) | 0.11.0 | 0 | Actrium actor assurance and session runtime |
-| 2026-12-07 11:43:53 | [tracing-termfmt](https://crates.io/crates/tracing-termfmt) | 0.1.0 | 0 | A tracing formatter specifically tailored for concise non-verbose terminal outp… |
-| 2026-12-07 11:45:39 | [cortexa-aws-keyspaces](https://crates.io/crates/cortexa-aws-keyspaces) | 0.1.0 | 0 | AWS KEYSPACES service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 11:47:47 | [pnt-aspn](https://crates.io/crates/pnt-aspn) | 0.1.0 | 0 | Typed units and reference frames for ASPN 2023 messages. |
-| 2026-12-07 11:55:37 | [cortexa-aws-keyspacesstreams](https://crates.io/crates/cortexa-aws-keyspacesstreams) | 0.1.0 | 0 | AWS KEYSPACESSTREAMS service client and resource abstractions for cortexa-rust-… |
-| 2026-12-07 11:56:12 | [json2kvd](https://crates.io/crates/json2kvd) | 1.1.1 | 0 | Convert JSON documents to KVD — and KVD to JSON with --reverse |
-| 2026-12-07 11:56:13 | [yaml2kvd](https://crates.io/crates/yaml2kvd) | 1.1.1 | 0 | Convert YAML documents to KVD — and KVD to YAML with --reverse |
-| 2026-12-07 12:05:42 | [cortexa-aws-kinesis](https://crates.io/crates/cortexa-aws-kinesis) | 0.1.0 | 0 | AWS KINESIS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 12:06:50 | [shed-catalog](https://crates.io/crates/shed-catalog) | 0.2.0 | 0 | The agent records: built in, under the host's files, under an app's own rows. |
-| 2026-12-07 12:06:59 | [shed-skills](https://crates.io/crates/shed-skills) | 0.2.0 | 0 | Agent skills: a folder of <name>/SKILL.md files, listed and read for any agent,… |
-| 2026-12-07 12:07:12 | [shed-secrets](https://crates.io/crates/shed-secrets) | 0.2.0 | 0 | A program's own secrets: Keychain items on macOS, 0600 files elsewhere, never p… |
-| 2026-12-07 12:10:55 | [outbox-publisher](https://crates.io/crates/outbox-publisher) | 0.2.0 | 0 | Write domain events to a Postgres outbox table atomically, plus HMAC webhook ve… |
-| 2026-12-07 12:11:25 | [ratotp](https://crates.io/crates/ratotp) | 0.1.0 | 0 | Offline encrypted TOTP authenticator |
-| 2026-12-07 12:11:28 | [outbox-publisher-sqlx](https://crates.io/crates/outbox-publisher-sqlx) | 0.2.0 | 0 | SQLx Postgres adapter for outbox-publisher. |
-| 2026-12-07 12:13:20 | [lamelle](https://crates.io/crates/lamelle) | 0.1.0 | 0 | Fast, thread-safe whole-slide image reader for digital pathology, from local fi… |
-| 2026-12-07 12:13:58 | [loran-proto](https://crates.io/crates/loran-proto) | 0.11.0 | 0 | Protocol buffer definitions for Loran services |
-| 2026-12-07 12:13:59 | [envai-embed](https://crates.io/crates/envai-embed) | 0.1.0 | 0 | Core ML embeddings for envai recall on macOS |
-| 2026-12-07 12:14:40 | [loran-signer](https://crates.io/crates/loran-signer) | 0.11.0 | 0 | Signer - Ed25519 signing key generation and management service; private keys ne… |
-| 2026-12-07 12:15:31 | [loran-platform](https://crates.io/crates/loran-platform) | 0.11.0 | 0 | Loran platform core infrastructure components |
-| 2026-12-07 12:15:40 | [cortexa-aws-kinesis-analytics](https://crates.io/crates/cortexa-aws-kinesis-analytics) | 0.1.0 | 0 | AWS KINESIS-ANALYTICS service client and resource abstractions for cortexa-rust… |
-| 2026-12-07 12:15:53 | [khive-pack-projects](https://crates.io/crates/khive-pack-projects) | 0.27.0 | 0 | The projects pack: what each project store a khive server serves holds. |
-| 2026-12-07 12:15:55 | [loran-signaling](https://crates.io/crates/loran-signaling) | 0.11.0 | 0 | WebRTC signaling server implementation for Loran |
-| 2026-12-07 12:16:24 | [laravel-fuse](https://crates.io/crates/laravel-fuse) | 0.1.0 | 0 | Circuit breaker for Laravel Rust queue jobs. |
+| 2026-12-07 12:24:30 | [ferrum-anvil-tungstenite](https://crates.io/crates/ferrum-anvil-tungstenite) | 0.30.0 | 0 | Ferrum Anvil's patched fork of tungstenite 0.30.0 (snapview/tungstenite-rs), a… |
+| 2026-12-07 12:24:32 | [ferrum-anvil-tokio-tungstenite](https://crates.io/crates/ferrum-anvil-tokio-tungstenite) | 0.30.0 | 0 | Ferrum Anvil's fork of tokio-tungstenite 0.30.0 (snapview/tokio-tungstenite), t… |
+| 2026-12-07 12:24:34 | [ferrum-anvil-h3](https://crates.io/crates/ferrum-anvil-h3) | 0.0.8 | 0 | Ferrum Anvil's patched fork of h3 0.0.8 (hyperium/h3), an async HTTP/3 implemen… |
+| 2026-12-07 12:24:36 | [ferrum-anvil-h3-quinn](https://crates.io/crates/ferrum-anvil-h3-quinn) | 0.0.10 | 0 | Ferrum Anvil's patched fork of h3-quinn 0.0.10 (hyperium/h3), the QUIC transpor… |
+| 2026-12-07 12:24:42 | [ferrum-anvil-domain](https://crates.io/crates/ferrum-anvil-domain) | 1.1.0 | 0 | Versioned request, configuration, evidence and outcome contracts shared by ever… |
+| 2026-12-07 12:25:48 | [cortexa-aws-kinesis-analytics-v2](https://crates.io/crates/cortexa-aws-kinesis-analytics-v2) | 0.1.0 | 0 | AWS KINESIS-ANALYTICS-V2 service client and resource abstractions for cortexa-r… |
+| 2026-12-07 12:26:29 | [ghosttext](https://crates.io/crates/ghosttext) | 0.5.0 | 0 | Hidden-text scanner: invisible Unicode, ASCII smuggling & prompt injection for… |
+| 2026-12-07 12:27:47 | [loran-stun](https://crates.io/crates/loran-stun) | 0.11.0 | 0 | WebRTC STUN service implementation for Loran |
+| 2026-12-07 12:28:11 | [acompositor](https://crates.io/crates/acompositor) | 0.0.1 | 0 | The Wayland compositor of Dopame OS (acdes). This is a placeholder release; the… |
+| 2026-12-07 12:28:15 | [codeproof](https://crates.io/crates/codeproof) | 0.7.1 | 0 | Evidence-based verification engine for software claims |
+| 2026-12-07 12:30:46 | [cadmio-core](https://crates.io/crates/cadmio-core) | 0.1.0 | 0 | Typed configuration for Cadmio |
+| 2026-12-07 12:30:46 | [cadmio-events](https://crates.io/crates/cadmio-events) | 0.1.0 | 0 | Normalized security events for Cadmio |
+| 2026-12-07 12:30:47 | [cadmio-inference](https://crates.io/crates/cadmio-inference) | 0.1.0 | 0 | Local inference providers for Cadmio |
+| 2026-12-07 12:30:48 | [cadmio-storage](https://crates.io/crates/cadmio-storage) | 0.1.0 | 0 | SQLite storage and migrations for Cadmio |
+| 2026-12-07 12:30:53 | [cadmio-audit](https://crates.io/crates/cadmio-audit) | 0.1.0 | 0 | Hash-chained audit records for Cadmio |
+| 2026-12-07 12:32:55 | [aimux-provider](https://crates.io/crates/aimux-provider) | 0.8.0 | 0 | V4 provider specification traits, call options, prompt/result/stream types, and… |
+| 2026-12-07 12:34:06 | [cadmio-correlation](https://crates.io/crates/cadmio-correlation) | 0.1.0 | 0 | Multi-signal incident correlation for Cadmio |
+| 2026-12-07 12:34:47 | [ferrum-anvil-storage](https://crates.io/crates/ferrum-anvil-storage) | 1.1.0 | 0 | Encrypted local persistence: per-profile data key, passphrase/recovery/OS-keych… |
+| 2026-12-07 12:35:38 | [irnoti](https://crates.io/crates/irnoti) | 1.0.0 | 0 | Official Rust SDK for the irnoti platform API (all services): SMS, OTP, email,… |
+| 2026-12-07 12:35:41 | [cortexa-aws-kinesis-video](https://crates.io/crates/cortexa-aws-kinesis-video) | 0.1.0 | 0 | AWS KINESIS-VIDEO service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-07 12:35:44 | [irnoti-sms](https://crates.io/crates/irnoti-sms) | 1.0.0 | 0 | Official Rust SDK for the irnoti platform API (SMS panel services): SMS, OTP, e… |
+| 2026-12-07 12:37:09 | [cognate](https://crates.io/crates/cognate) | 0.0.1 | 0 | Cognate for Laravel: run one Laravel app across PHP, Rust and Go. A connector t… |
+| 2026-12-07 12:37:13 | [cargo-cognate](https://crates.io/crates/cargo-cognate) | 0.0.1 | 0 | Cognate for Laravel: run one Laravel app across PHP, Rust and Go. A connector t… |
+| 2026-12-07 12:39:03 | [loran-turn](https://crates.io/crates/loran-turn) | 0.11.0 | 0 | WebRTC TURN service implementation for Loran |
+| 2026-12-07 12:41:33 | [bald-script-overwrite](https://crates.io/crates/bald-script-overwrite) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 12:41:43 | [bald-script-pattern-order](https://crates.io/crates/bald-script-pattern-order) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 12:42:09 | [bald-script-sort-section](https://crates.io/crates/bald-script-sort-section) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 12:43:03 | [bald-script-types](https://crates.io/crates/bald-script-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 12:44:01 | [cadmio-ebpf](https://crates.io/crates/cadmio-ebpf) | 0.1.0 | 0 | Linux eBPF sensor loader for Cadmio |
+| 2026-12-07 12:44:05 | [bald-version-script-quoted](https://crates.io/crates/bald-version-script-quoted) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 12:44:52 | [ferrum-anvil-portability](https://crates.io/crates/ferrum-anvil-portability) | 1.1.0 | 0 | Portable workspace/backup bundles: share-safely, encrypted transfer and full ba… |
+| 2026-12-07 12:45:05 | [rustyphoenixclockimplementer](https://crates.io/crates/rustyphoenixclockimplementer) | 3.0.0 | 0 | Library wrapping the usage of system's clock, allowing to use clock mock-ups. |
+| 2026-12-07 12:45:17 | [tippy](https://crates.io/crates/tippy) | 0.0.0 | 0 | Reserved. |
+| 2026-12-07 12:45:33 | [cortexa-aws-kinesis-video-archived-media](https://crates.io/crates/cortexa-aws-kinesis-video-archived-media) | 0.1.0 | 0 | AWS KINESIS-VIDEO-ARCHIVED-MEDIA service client and resource abstractions for c… |
+| 2026-12-07 12:46:30 | [wox-plugin](https://crates.io/crates/wox-plugin) | 0.1.0 | 0 | Rust SDK for Wox WebAssembly (WASM) sandboxed plugins |
+| 2026-12-07 12:47:42 | [quadric-mqom](https://crates.io/crates/quadric-mqom) | 0.1.0 | 0 | The MQOM signature scheme of the NIST round-3 specification (version 3.0, the 1… |
+| 2026-12-07 12:47:45 | [civitas](https://crates.io/crates/civitas) | 0.1.0 | 0 | Change tracing |
+| 2026-12-07 12:49:41 | [laravel-jsonapi-macros](https://crates.io/crates/laravel-jsonapi-macros) | 0.0.3 | 0 | Procedural macros for laravel-jsonapi. |
+| 2026-12-07 12:49:43 | [laravel-jsonapi](https://crates.io/crates/laravel-jsonapi) | 0.0.3 | 0 | JSON:API resources and automatic OpenAPI documentation for Laravel Rust applica… |
+| 2026-12-07 12:49:58 | [bald-args-package-metadata](https://crates.io/crates/bald-args-package-metadata) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 12:50:09 | [onlineproxy-rs-api](https://crates.io/crates/onlineproxy-rs-api) | 0.0.0 | 0 | OnlineProxy API client (onlineproxy.io). Name reserved for the upcoming 0.1.0 r… |
+| 2026-12-07 12:51:12 | [molnova-core](https://crates.io/crates/molnova-core) | 4.2.1 | 0 | Core molecular SoA data model, 118-element dictionary, PBC geometry, and tiled… |
+| 2026-12-07 12:51:58 | [microsandbox-jailer](https://crates.io/crates/microsandbox-jailer) | 0.9.0-rc.1 | 0 | Internal capability admission primitives for the microsandbox jailer. |
+| 2026-12-07 12:52:44 | [molnova-io](https://crates.io/crates/molnova-io) | 4.2.1 | 0 | High-throughput streaming PDB (Hybrid-36) and GROMACS GRO parsers with O(N) bon… |
+| 2026-12-07 12:52:48 | [microsandbox-supervisor-client](https://crates.io/crates/microsandbox-supervisor-client) | 0.9.0-rc.1 | 0 | Typed client for the local microsandbox supervisor protocol. |
+| 2026-12-07 12:52:57 | [frozencache-client](https://crates.io/crates/frozencache-client) | 1.3.7 | 0 | Rust client for the FrozenCache server (wire-compatible with the .NET CacheClie… |
+| 2026-12-07 12:53:11 | [microsandbox-supervisor](https://crates.io/crates/microsandbox-supervisor) | 0.9.0-rc.1 | 0 | Durable local supervisor service for microsandbox. |
+| 2026-12-07 12:53:59 | [cadmio-sensors](https://crates.io/crates/cadmio-sensors) | 0.1.0 | 0 | Linux filesystem sensors for Cadmio |
+| 2026-12-07 12:54:15 | [molnova-render](https://crates.io/crates/molnova-render) | 4.2.1 | 0 | Pure Rust wgpu GPU ray-cast impostor, Marching Cubes volumetric, and offscreen… |
+| 2026-12-07 12:54:42 | [molnova-science](https://crates.io/crates/molnova-science) | 4.2.1 | 0 | MD trajectory analysis (XTC/TRR/Kabsch RMSD/Welford RMSF), OSC morphology, and… |
+| 2026-12-07 12:54:57 | [ferrum-anvil-xml-limits](https://crates.io/crates/ferrum-anvil-xml-limits) | 1.1.0 | 0 | Linear pre-parse scan bounding the XML attribute and namespace work roxmltree d… |
+| 2026-12-07 12:55:44 | [cortexa-aws-kinesis-video-media](https://crates.io/crates/cortexa-aws-kinesis-video-media) | 0.1.0 | 0 | AWS KINESIS-VIDEO-MEDIA service client and resource abstractions for cortexa-ru… |
+| 2026-12-07 12:58:48 | [debim-core](https://crates.io/crates/debim-core) | 2.2.0 | 0 | Pure Rust declarative BIM engine: YAML parser, spatial resolver, QTO/BOQ, IFC4… |
+| 2026-12-07 12:58:49 | [tron-signer-aws](https://crates.io/crates/tron-signer-aws) | 0.6.0 | 0 | AWS KMS signer for the tronz TRON SDK. |
+| 2026-12-07 13:00:04 | [bald-args-pe-values](https://crates.io/crates/bald-args-pe-values) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 13:00:39 | [contextguard](https://crates.io/crates/contextguard) | 0.3.0 | 0 | Stop your AI agent from reading your secrets — and your wallet. A blazing-fast… |
+| 2026-12-07 13:03:31 | [sqlx-fmt](https://crates.io/crates/sqlx-fmt) | 0.4.0 | 0 | Format and check SQL inside Rust sqlx macros using sqruff. |
+| 2026-12-07 13:03:41 | [m65c816-isa](https://crates.io/crates/m65c816-isa) | 0.1.0 | 0 | The 65C816 instruction set as data: opcode table, addressing modes, flags, chip… |
+| 2026-12-07 13:04:01 | [cadmio-detection](https://crates.io/crates/cadmio-detection) | 0.1.0 | 0 | Signature, YARA and Sigma detection for Cadmio |
+| 2026-12-07 13:05:00 | [molnova-compat](https://crates.io/crates/molnova-compat) | 4.2.1 | 0 | Extended molecular structure, trajectory (TRR/DCD/LAMMPS/XDATCAR), and volumetr… |
+| 2026-12-07 13:05:03 | [ferrum-anvil-auth](https://crates.io/crates/ferrum-anvil-auth) | 1.1.0 | 0 | Credential generation applied after final request serialization: API key, Basic… |
+| 2026-12-07 13:05:37 | [cortexa-aws-kinesis-video-signaling](https://crates.io/crates/cortexa-aws-kinesis-video-signaling) | 0.1.0 | 0 | AWS KINESIS-VIDEO-SIGNALING service client and resource abstractions for cortex… |
+| 2026-12-07 13:08:30 | [tridi-formats](https://crates.io/crates/tridi-formats) | 3.1.0 | 0 | Readers for PCD, PLY, OFF and XYZ point clouds, with nothing to depend on |
+| 2026-12-07 13:08:31 | [tridi-step](https://crates.io/crates/tridi-step) | 3.1.0 | 0 | STEP files tessellated by OpenCASCADE, in a helper process that can be killed |
+| 2026-12-07 13:08:33 | [tridi](https://crates.io/crates/tridi) | 3.1.0 | 0 | A viewer window for point clouds, meshes and STEP files, callable from any Rust… |
+| 2026-12-07 13:08:36 | [tridi-cli](https://crates.io/crates/tridi-cli) | 3.1.0 | 0 | tridi: a fast viewer for point clouds, meshes and STEP files, and their file ma… |
+| 2026-12-07 13:10:08 | [bald-elf-error-policy](https://crates.io/crates/bald-elf-error-policy) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 13:10:45 | [tronvia](https://crates.io/crates/tronvia) | 0.1.0 | 0 | Typed asynchronous HTTP SDK for TRON nodes and TronGrid |
+| 2026-12-07 13:10:46 | [molnova-app](https://crates.io/crates/molnova-app) | 4.2.1 | 0 | Pure native Rust (wgpu + egui) GPU-accelerated molecular, trajectory, and volum… |
+| 2026-12-07 13:12:38 | [liutls](https://crates.io/crates/liutls) | 0.1.0 | 0 | Safari TLS / HTTP2 / HTTP3 / WebSocket client for Rust (precompiled native engi… |
+| 2026-12-07 13:14:00 | [cadmio-policy](https://crates.io/crates/cadmio-policy) | 0.1.0 | 0 | Response approvals and policy decisions for Cadmio |
+| 2026-12-07 13:15:08 | [ferrum-anvil-diagnostics](https://crates.io/crates/ferrum-anvil-diagnostics) | 1.1.0 | 0 | Deterministic, offline, evidence-based diagnostics: typed rules, Ferrum compati… |
+| 2026-12-07 13:15:48 | [cortexa-aws-kinesis-video-webrtc-storage](https://crates.io/crates/cortexa-aws-kinesis-video-webrtc-storage) | 0.1.0 | 0 | AWS KINESIS-VIDEO-WEBRTC-STORAGE service client and resource abstractions for c… |
 
 ## Data source
 
