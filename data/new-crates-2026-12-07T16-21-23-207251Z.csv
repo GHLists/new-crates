@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T15:19:43.410353Z,vaelx-laravel-resilience,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-laravel-resilience,"Retry, backoff, circuit-breaker, bulkhead, HTTP resilience, and GCRA throttling for Laravel Rust"
+2026-12-07T15:20:02.664804Z,bald-script-append,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T15:20:03.436001Z,hive-federation-composition,0.1.1,0,0,https://github.com/graphql-hive/federation-composition-rs,"Apollo Federation schema composition: a Rust port of @theguild/federation-composition, with the graphql-js port it parses and validates GraphQL with"
+2026-12-07T15:20:43.331631Z,syq-expr,0.11.0,0,0,https://github.com/greaber/syq,"Typed three-valued file selection expression parser, evaluator, and S3 pushdown planner for syq"
+2026-12-07T15:20:54.940379Z,syq-proto,0.11.0,0,0,https://github.com/greaber/syq,"Wire budget guards, payload framing, compression, hashing, and encrypted TCP records for syq"
+2026-12-07T15:20:59.333744Z,syq-rooted,0.11.0,0,0,https://github.com/greaber/syq,"Root-confined descriptor filesystem operations, capability profiles, metadata, and OS primitives for syq"
+2026-12-07T15:21:08.921864Z,syq-tune,0.11.0,0,0,https://github.com/greaber/syq,"Adaptive concurrency tuner, evidence scoring, SQLite history, inference, and network fingerprinting for syq"
+2026-12-07T15:21:54.048824Z,as65c816,0.0.1,0,0,https://github.com/harrowm/as65c816,A fully featured assembler for the 65C816 (early development: only instruction encoding so far)
+2026-12-07T15:23:13.643112Z,majama,0.1.0,0,0,https://github.com/thesmokinator/majama,"Encrypted, incremental backups of iCloud Photos, iCloud Drive and folders to storage you own"
+2026-12-07T15:25:11.643937Z,jeesh,0.3.10,0,0,https://github.com/3nd3r1/jeesh,Tmux-native multi-agent TUI and Web UI for Claude Code and Antigravity CLI
+2026-12-07T15:25:49.944989Z,unicon-laravel,0.1.0,0,0,https://github.com/unicon-rocks/unicon-laravel,Universal icon component for Laravel Rust
+2026-12-07T15:25:57.424916Z,cortexa-aws-lightsail,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LIGHTSAIL service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T15:29:22.904666Z,laravel-rust-ptah,0.1.0,0,0,https://github.com/jonytonet/laravel-rust-ptah,"Admin panel and low-code CRUD for Laravel for Rust: listing, filters, forms, permissions, dashboard, kanban, AI assistant; React and Vue (port of jonytonet/ptah)."
+2026-12-07T15:30:06.545281Z,bald-script-parse-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T15:32:00.902574Z,atomdance-scene,1.0.0,0,0,https://github.com/qperfect-io/atomdance-rs,Scene graph for neutral atom quantum computing visualization
+2026-12-07T15:32:04.01277Z,atomdance-render,1.0.0,0,0,https://github.com/qperfect-io/atomdance-rs,GPU rendering backend for atomdance
+2026-12-07T15:32:04.759408Z,atomdance-schedule,1.0.0,0,0,https://github.com/qperfect-io/atomdance-rs,"Flat, absolute schedule interchange format that lowers to an atomdance-scene Timeline"
+2026-12-07T15:32:07.029143Z,atomdance-app,1.0.0,0,0,https://github.com/qperfect-io/atomdance-rs,Application framework for atomdance demos
+2026-12-07T15:32:08.3436Z,atomdance-viewer,1.0.0,0,0,https://github.com/qperfect-io/atomdance-rs,Standalone viewer window for atomdance scenes
+2026-12-07T15:33:11.10244Z,ongit,0.3.0,0,0,https://github.com/ashidar/ongit,"Terminal UI for the git source control workflow: review, stage, commit, fetch, pull and push"
+2026-12-07T15:35:49.730171Z,cortexa-aws-location,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LOCATION service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T15:36:18.049917Z,desktop-sdk,0.1.0,0,0,,Rust subprocess bindings for the Recall.ai Desktop SDK (initial scaffold)
+2026-12-07T15:40:00.468759Z,bald-version-script,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T15:44:21.984728Z,texas-royalty-calc,1.0.0,0,0,,Simple oil and gas royalty calculations for Texas mineral owners: net revenue interest and estimated monthly royalty income.
+2026-12-07T15:45:50.355606Z,cortexa-aws-lookoutequipment,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LOOKOUTEQUIPMENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T15:45:51.410949Z,durably,0.1.0,0,0,https://github.com/chrysaor/durably,"Outbox, inbox, deadlines and sagas on PostgreSQL, for services that run as several processes that can stop at any time."
+2026-12-07T15:45:55.048142Z,atomdance,1.0.0,0,0,https://github.com/qperfect-io/atomdance-rs,"Renderer for neutral-atom quantum computing scenes: traps, atoms, tweezers and their schedules"
+2026-12-07T15:49:08.750768Z,solaris-agent,1.1.1,0,0,https://github.com/LordCasser/solaris-agent,Native cloud agent SDK for Rust
+2026-12-07T15:49:24.241772Z,therundown,1.0.0,0,0,https://github.com/TheRundown/therundown-rust,"Official Rust SDK for TheRundown sports data API: odds, lines, scores and live streams from 25+ books."
+2026-12-07T15:50:02.175907Z,bald-lto,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T15:52:27.077232Z,rustmp-macros,0.1.4,0,0,https://github.com/xfront/compose-rs,Proc-macro support for compose-rs: composable signature/call-site parameter injection
+2026-12-07T15:53:09.657341Z,sysfont,0.1.0,0,0,https://github.com/okkmnone/sysfont,A tiny crate related to system fonts.
+2026-12-07T15:53:15.167726Z,rustmp-core,0.1.4,0,0,https://github.com/xfront/compose-rs,A cross-platform Rust GUI library with Jetpack Compose architecture (render-agnostic core + merged render/platform layers)
+2026-12-07T15:54:55.162177Z,aevotum-core,0.1.0-preview.2,0,0,https://github.com/KohakuKirisame/Aevotum,Canonical encoding and domain-separated identifiers for the Aevotum recovery protocol
+2026-12-07T15:54:57.461452Z,aevotum-crypto,0.1.0-preview.2,0,0,https://github.com/KohakuKirisame/Aevotum,Post-quantum signature providers for Aevotum authorization and recovery
+2026-12-07T15:55:00.588764Z,aevotum-policy,0.1.0-preview.2,0,0,https://github.com/KohakuKirisame/Aevotum,"Deterministic authorization, recovery and local replay rules for Aevotum"
+2026-12-07T15:55:03.596509Z,aevotum-evidence,0.1.0-preview.2,0,0,https://github.com/KohakuKirisame/Aevotum,Offline verification of Aevotum recovery histories against independent checkpoints
+2026-12-07T15:55:06.114905Z,aevotum-sdk,0.1.0-preview.2,0,0,https://github.com/KohakuKirisame/Aevotum,Embeddable post-quantum recovery and verifiable evidence with external checkpoint anchors
+2026-12-07T15:55:44.271864Z,cortexa-aws-m2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS M2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T15:59:22.535805Z,fixroom,0.1.2,0,0,https://github.com/multiroomai/fixroom-sdk-rust,"Send logs, errors and panics from Rust apps to a Fixroom project."
+2026-12-07T16:00:16.400855Z,canonpack,0.5.0,0,0,https://github.com/caueguerra/canonpack,"Address-invariant canonical binary archiver, single-file FastCDC HTTP Range sync engine, and signed zero-cache delta distributor"
+2026-12-07T16:03:38.866877Z,laravel-nuxt,0.1.0,0,0,https://github.com/orls0xF/laravel-nuxt,"Laravel and Nuxt as one app: Laravel Go or Laravel Rust serves your Nuxt frontend from Laravel's own origin, like Inertia, but your pages are a Nuxt app."
+2026-12-07T16:04:04.968028Z,udibo-http-error,0.0.0,0,0,https://github.com/udibo/http-error,RFC 9457 problem details for Rust HTTP services. Placeholder; the first release is 0.1.0.
+2026-12-07T16:04:06.896668Z,udibo-oauth2,0.0.0,0,0,https://github.com/udibo/oauth2,"OAuth 2.0 and OpenID Connect clients, resource servers and authorization servers. Placeholder; the first release is 0.1.0."
+2026-12-07T16:04:08.772775Z,udibo-oauth2-identity,0.0.0,0,0,https://github.com/udibo/oauth2,"App-owned sign-in, MFA and passkeys for udibo-oauth2. Placeholder; the first release is 0.1.0."
+2026-12-07T16:04:10.426354Z,udibo-oauth2-axum,0.0.0,0,0,https://github.com/udibo/oauth2,axum adapters for udibo-oauth2. Placeholder; the first release is 0.1.0.
+2026-12-07T16:04:12.402576Z,udibo-oauth2-testing,0.0.0,0,0,https://github.com/udibo/oauth2,Test fixtures and store contract tests for udibo-oauth2. Placeholder; the first release is 0.1.0.
+2026-12-07T16:04:53.970259Z,bald-pe-auto-export,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T16:05:18.238703Z,openkeri-store,0.1.0,0,0,https://github.com/bizarc/openkeri,"A database behind openkeri's storage trait: key event logs, registries and the other state of a KERI party, kept in one file."
+2026-12-07T16:05:42.273516Z,cortexa-aws-machine-learning,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MACHINE-LEARNING service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T16:07:16.735074Z,openkeri-net,0.1.0,0,0,https://github.com/bizarc/openkeri,"Transport for openkeri: KERI messages over HTTP, HTTPS and TCP, for a controller, a witness and a watcher."
+2026-12-07T16:10:00.106896Z,bald-pe-driver-directives,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T16:14:14.84744Z,udibo-oauth2-cli,0.0.0,0,0,https://github.com/udibo/oauth2,Command-line tools for udibo-oauth2. Placeholder; the first release is 0.1.0.
+2026-12-07T16:15:53.290405Z,cortexa-aws-macie2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MACIE2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T16:16:53.451434Z,brash-cli,0.1.10,0,0,https://github.com/s-brue/brash,"A shell wrapper with an inline command bar, themes and configurable prompts"
+2026-12-07T16:20:08.958896Z,bald-pe-lto-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
