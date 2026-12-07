@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-06T23:20:02.128264Z,bald-script-decls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:21:44.011198Z,esr-client-sdk,1.1.0,0,0,https://github.com/labsbit/esr-sdk,"Typed settings and secrets from env-plane: asks the local esr agent, lets .env and the environment override, fails fast with one error naming every problem."
+2026-12-06T23:23:51.316928Z,leptoskit_wire,0.0.0,0,0,https://github.com/leptoskit/leptoskit,"Schema-aware, adaptive columnar binary wire format for Rust and multi-language RPCs."
+2026-12-06T23:24:26.94262Z,geirs-config,0.1.0,0,0,https://github.com/geirs-dev/geirs,The geirs.toml configuration schema
+2026-12-06T23:24:32.030846Z,geirs-core,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Core types of geirs: the language-neutral IR of an OpenAPI document, diagnostics and names"
+2026-12-06T23:24:37.82535Z,geirs-openapi,0.1.0,0,0,https://github.com/geirs-dev/geirs,OpenAPI 3.0/3.1 loader: JSON/YAML into a typed model with JSON pointers
+2026-12-06T23:24:42.996277Z,geirs-normalize,0.1.0,0,0,https://github.com/geirs-dev/geirs,Normalizer passes: OpenAPI document → geirs IR
+2026-12-06T23:25:05.656506Z,geirs-plugin,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Plugin contracts, emission context, templates and the file writer"
+2026-12-06T23:25:21.303051Z,nativeview-ui,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Accessible OKLCH-themed cross-platform UI component library for Native View Engine.
+2026-12-06T23:28:55.13349Z,laravel-salesforce,0.1.1,0,0,https://github.com/laravel-rust/crates,"Salesforce REST API client for Laravel Rust: OAuth sign-in flows, SOQL queries with paging, SOSL search, records, composite and batch requests, with tokens kept in the session or the cache"
+2026-12-06T23:30:00.944102Z,bald-script-dot,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:30:56.382358Z,axvora,0.1.0,0,0,https://github.com/axvora-rs/axvora,A composable Rust application framework built on Axum.
+2026-12-06T23:32:42.180395Z,tenschat,0.4.0,0,0,https://github.com/tenslib/tenschat,"Chat templates for language models, rendered safely as transformers renders them, and tool calling: the prompt, the grammar a reply must follow, and the reply read back into text, reasoning and tool…"
+2026-12-06T23:33:21.82896Z,temps-time,6.1.0,0,0,https://github.com/icepuma/temps,time crate integration for temps - time and date parsing library
+2026-12-06T23:35:13.321599Z,nativeview-docs,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Fumadocs-inspired documentation shell framework with search, sidebar, TOC, and live playgrounds."
+2026-12-06T23:35:26.259146Z,geirs-lang-go,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Go language plugin: naming, type mapping, go.mod, encoding/json/v2 models"
+2026-12-06T23:40:02.817207Z,bald-script-fold,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:42:10.070831Z,axvora-cli,0.1.0,0,0,https://github.com/axvora-rs/axvora,Command-line developer tools for AXVORA.
+2026-12-06T23:45:11.454878Z,nativeview-ssr,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Dedicated LocalSet streaming SSR orchestrator uniting nativeview-view ReactiveSurface, QuerySuspense, Declarative Shadow DOM slot deltas, NV0Q v2 streaming hydration, and Hyper HttpBody."
+2026-12-06T23:45:40.143099Z,lopatnov-conduit-udp,2.5.0,0,0,https://github.com/lopatnov/conduit,UDP datagram proxy config + implementation for conduit's feature-driven workspace (issue #757)
+2026-12-06T23:47:50.808375Z,urepo-api,202612.5.0,0,0,https://github.com/2xf-org/urepo,"The six primitives of urepo, the questions of its four extension points, and the seams between the folders of its core"
+2026-12-06T23:48:22.997979Z,urepo-lang-rust-cargo,202612.5.0,0,0,https://github.com/2xf-org/urepo,The language extension of urepo for Cargo workspaces
+2026-12-06T23:48:26.678754Z,urepo-lang-python-uv,202612.5.0,0,0,https://github.com/2xf-org/urepo,The language extension of urepo for uv workspaces
+2026-12-06T23:48:32.444489Z,urepo-lang-js-npm,202612.5.0,0,0,https://github.com/2xf-org/urepo,The language extension of urepo for npm and pnpm
+2026-12-06T23:48:34.78765Z,urepo-deploy-railway,202612.5.0,0,0,https://github.com/2xf-org/urepo,The deploy extension of urepo for Railway
+2026-12-06T23:49:03.386939Z,mgrs-tile,0.1.0,0,0,https://github.com/QuasareumGroup/geo-crates,"MGRS 100 km grid square of a WGS84 point (e.g. ""30TXQ""), the tile naming used by Sentinel-2."
+2026-12-06T23:49:18.377471Z,cog-window,0.1.0,0,0,https://github.com/QuasareumGroup/geo-crates,"Read pixel windows from Cloud Optimized GeoTIFFs (COG) over HTTP range requests or local files, in pure Rust."
+2026-12-06T23:55:12.737194Z,nativeview-sync-server,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Live multiplayer & unified SDUI server (`SyncWireServer`, `RoomRegistry`, `UiHostSession`, `NvWireProjection`, `HtmlDsdProjection`, and `WireSyncTransport`)"
+2026-12-06T23:57:41.188725Z,buildpool,0.2.0,0,0,https://github.com/pecheriere/buildpool,Remote build execution pool and HTTP controller client
+2026-12-06T23:57:43.796548Z,bald-timing,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-06T23:59:25.241444Z,ffkitty,0.1.0,0,0,https://github.com/cesarferreira/fftv,Play videos in terminals with Kitty graphics
+2026-12-06T23:59:27.54188Z,fftv,0.1.0,0,0,https://github.com/cesarferreira/fftv,Browse and play IPTV channels in Kitty-compatible terminals
+2026-12-06T23:59:42.103133Z,laravel-dynamodb,0.1.0,0,0,https://github.com/laravel-rust/crates,"DynamoDB models for Laravel Rust: serde structs as items, a query builder that chooses Query or Scan, paging, batches, conditional writes, counters and an in-memory fake"
+2026-12-06T23:59:59.116848Z,bald-wasm-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T00:02:27.15416Z,nameplate-core,0.1.0,0,0,https://github.com/hupe1980/nameplate,"The domain of the nameplate asset register: the Eichfrist with its Herleitung, sampling lots, and which device is installed where, as of a day and as known at a time"
+2026-12-07T00:05:12.013754Z,nativeview-sync-web,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,Sans-I/O browser WebSocket/WebTransport framing driver and minimal-WASM browser bindings connecting nativeview-sync + nativeview-wire-core to a nativeview-sync RoomHandle.
+2026-12-07T00:06:16.255204Z,prev,0.1.0,0,0,https://github.com/javdhu/prev,"Side-by-side terminal Preview for coding agents and humans — images, PDFs, Markdown + Mermaid, spreadsheets, SQLite, diffs, zero Cargo deps"
+2026-12-07T00:09:30.905961Z,laravel-kafka,0.1.0,0,0,https://github.com/laravel-rust/crates,"Apache Kafka for Laravel Rust: publish messages with a fluent builder, consume them with handlers, middlewares and dead letter queues, and fake both in tests"
+2026-12-07T00:10:03.034406Z,bald-aarch64-auth-relr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T00:11:21.167141Z,oxiscope-ingest,0.1.0,0,0,https://github.com/oxiscope/oxiscope,"OTLP HTTP and Sentry Envelope v1 ingestion, trace normalization, and log clustering for Oxiscope."
+2026-12-07T00:11:26.976956Z,oxiscope-catalog,0.1.0,0,0,https://github.com/oxiscope/oxiscope,"SQLite WAL storage, APM rollups, aggregate trace trees, and log indexing for Oxiscope."
+2026-12-07T00:11:41.495561Z,oxiscope-mcp,0.1.0,0,0,https://github.com/oxiscope/oxiscope,"Model Context Protocol (MCP) server tools, resources, and prompts for Oxiscope."
+2026-12-07T00:11:55.539376Z,oxiscope-cli,0.1.0,0,0,https://github.com/oxiscope/oxiscope,"Dual-mode local and remote CLI library for Oxiscope error tracking, APM, and logs."
+2026-12-07T00:12:04.816276Z,mln-rs-style-derive,0.0.24,0,0,https://github.com/maplibre/mln-rs,"Part of mln-rs, a MapLibre map renderer written in Rust. Depend on mln-rs instead."
+2026-12-07T00:12:10.544809Z,oxiscope,0.1.0,0,0,https://github.com/oxiscope/oxiscope,"Agent-native error tracking, deep APM, and structured logs. One binary, one SQLite database."
+2026-12-07T00:12:49.127421Z,mln-rs-gltf,0.0.24,0,0,https://github.com/maplibre/mln-rs,A layer plugin for mln-rs that renders 3D glTF/GLB models at points of a geometry source
+2026-12-07T00:13:03.300544Z,mln-rs-projections,0.0.24,0,0,https://github.com/maplibre/mln-rs,"Custom planar CRS projection plugins for mln-rs: EPSG:3413, EPSG:4326, and planar"
+2026-12-07T00:15:12.092346Z,nativeview,0.1.0-rc.1,0,0,https://github.com/nativeview/nativeview,"Cross-platform Rust UI engine with native OS hosts, Skia GPU rendering, Web DOM/SSR, typed RPC, and multiplayer CRDT sync."
+2026-12-07T00:18:54.158876Z,cadr-mesh,0.5.0,0,0,https://github.com/ml-rust/cadr,"Half-edge triangle mesh repair, quadric error metric decimation, exact mesh Booleans, and planar mesh-to-B-Rep conversion"
+2026-12-07T00:18:56.710721Z,cadr-subd,0.5.0,0,0,https://github.com/ml-rust/cadr,"Catmull-Clark subdivision surfaces with semi-sharp creases, exact limit evaluation, and bicubic NURBS solid conversion"
