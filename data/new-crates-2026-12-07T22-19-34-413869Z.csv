@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T21:22:02.659878Z,flare-im-server-runtime-gateway,1.0.0,0,0,https://github.com/flare-im/flare-im-server-runtime,Descriptor-driven HTTP gateways and signed gRPC admission for Flare services.
+2026-12-07T21:23:06.816739Z,ricemath-core,0.1.0,0,0,https://github.com/ricemath/ricemath-num-core-rust,"Shared sealed number traits for f32 and f64 and a small Copy dual number for exact first derivatives; no_std, no allocation, bit-identical on every platform through libm."
+2026-12-07T21:23:15.224561Z,mobula-storage-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula-storage's #[disk] attribute.
+2026-12-07T21:23:49.509557Z,ricemath-acoustics,0.1.0,0,0,https://github.com/ricemath/ricemath-acoustics-rust,"Acoustics: decibels, Leq/SEL, IEC octave bands and A/C/Z weighting, Sabine/Eyring/Millington reverberation, Schroeder decay, dry-air sound speed and mass law; f32/f64, no_std."
+2026-12-07T21:23:55.599681Z,ricemath-activity,0.1.0,0,0,https://github.com/ricemath/ricemath-activity-rust,"Liquid activity coefficients and excess Gibbs energy: Wilson, NRTL, UNIQUAC, UNIFAC, regular solution, Margules, van Laar; modified Raoult bubble and dew pressure. Caller parameters, no_std."
+2026-12-07T21:24:02.164219Z,ricemath-aero-basic,0.1.0,0,0,https://github.com/ricemath/ricemath-aero-basic-rust,"Rust aerodynamics: NACA airfoils, thin-airfoil theory, Joukowski flow, Hess-Smith panels, Prandtl lifting-line theory and vortex lattices; f32/f64, no allocation, no_std."
+2026-12-07T21:24:09.880958Z,ricemath-algebras,0.1.0,0,0,https://github.com/ricemath/ricemath-algebras-rust,"Cayley-Dickson algebras: quaternions, octonions, sedenions, split and dual numbers; checked i64, f32/f64 products, norms, inverses and derivatives; no_std, no allocation."
+2026-12-07T21:27:18.595637Z,ricemath-arch-geom,0.1.0,0,0,https://github.com/ricemath/ricemath-arch-geom-rust,"Architectural geometry: roof pitch, rafter length, stair and ramp layout, polygon area, frustum volume, sun shadow angles, arc radius from chord and rise. f32/f64, no_std."
+2026-12-07T21:28:19.1559Z,termantula-dom,0.1.0,0,0,https://github.com/termantula/termantula,Termantula's DOM: an arena-based document tree built from parsed HTML
+2026-12-07T21:28:29.834074Z,termantula-net,0.1.0,0,0,https://github.com/termantula/termantula,Termantula's networking: fetching pages over HTTP(S) or from local files
+2026-12-07T21:28:34.650462Z,termantula-style,0.1.0,0,0,https://github.com/termantula/termantula,"Termantula's styling: CSS parsing, selector matching and the cascade"
+2026-12-07T21:28:38.491328Z,termantula-layout,0.1.0,0,0,https://github.com/termantula/termantula,Termantula's layout: turns the document tree into positioned boxes and text
+2026-12-07T21:28:45.222396Z,termantula-tui,0.1.0,0,0,https://github.com/termantula/termantula,Termantula's terminal user interface
+2026-12-07T21:33:21.538938Z,mobula-validate-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[derive(Validate)].
+2026-12-07T21:33:24.572072Z,flare-im-core-engine,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,"Flare IM Client SDK — event-driven cross-platform IM client core: connection, conversations, messages, sync and offline recovery, shared by web / mobile / desktop bindings."
+2026-12-07T21:33:40.754851Z,tmdu,0.1.1,0,0,https://github.com/richarddlarson/tmdu,"TreeMap Disk Usage: a fast, cross-platform disk-usage visualizer for the terminal, with WinDirStat-style cushion treemaps"
+2026-12-07T21:37:18.814579Z,ricemath-astro-obs,0.1.0,0,0,https://github.com/ricemath/ricemath-astro-obs-rust,"Observational astronomy: airmass, Snell refraction, Bouguer extinction, AB/ST magnitudes, CCD signal-to-noise, plate scale and horizon geometry for f32/f64 and no_std Rust."
+2026-12-07T21:40:22.968979Z,termantula,0.1.0,0,0,https://github.com/termantula/termantula,A terminal web browser with its own engine
+2026-12-07T21:41:16.966042Z,tidepack-core,0.1.0,0,0,https://github.com/prawesh-12/tidepack,Shared types and the canonical byte encoding for Tidepack stores
+2026-12-07T21:42:03.793023Z,flare-im-core-engine-bindings-runtime,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Contract-driven shared binding runtime for Flare IM Core SDK
+2026-12-07T21:42:27.663722Z,tidepack-chunk,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Keyed Chk-PHTE content-defined chunking, hashing and compression for Tidepack"
+2026-12-07T21:43:16.627982Z,tidepack-store,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Repository keys, sealed pack files and the metadata index for Tidepack"
+2026-12-07T21:43:40.522547Z,mobula-http-macros,0.0.1,0,0,https://github.com/manta-fund/mobula,mobula's #[middleware] and route attributes.
+2026-12-07T21:44:08.949919Z,tidepack-scan,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Workspace file selection, scanning and the stat cache for Tidepack snapshots"
+2026-12-07T21:45:20.72306Z,tidepack-agents,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Coding-agent session adapters (Claude Code, Codex) for Tidepack"
+2026-12-07T21:46:58.815196Z,servlet-api,0.1.0,0,0,https://github.com/tautonym/servlet,"Axum validation, cursor pagination, and Recourse OpenAPI helpers"
+2026-12-07T21:47:01.485141Z,servlet-jobs,0.1.0,0,0,https://github.com/tautonym/servlet,Transactional PostgreSQL jobs supervised by Servlet
+2026-12-07T21:47:18.181106Z,ricemath-beams,0.1.0,0,0,https://github.com/ricemath/ricemath-beams-rust,"Euler-Bernoulli beam analysis: shear force, bending moment, slope and deflection; superposition, influence lines, moving loads and continuous beams by the three-moment equation. Supports no_std."
+2026-12-07T21:51:53.622416Z,tidepack-engine,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Snapshot building for Tidepack: scan, chunk, seal and store in parallel"
+2026-12-07T21:51:58.495104Z,flare-im-core-engine-storage-sqlite,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Flare IM Core SDK - SQLite 连接与运行时（pool + schema 注册
+2026-12-07T21:53:47.689868Z,mobula-validate,0.0.1,0,0,https://github.com/manta-fund/mobula,"Validation rules derived on a type, and the errors they report."
+2026-12-07T21:53:48.683309Z,cipfs,0.3.6,0,0,https://github.com/RandyMcMillan/c-ipfs,Safe Rust API over libipfs.a — embed a c-ipfs node in-process
+2026-12-07T21:54:48.234501Z,pkgw-sanitize,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,CWE-150 terminal-escape sanitizer and the Untrusted<T> wrapper
+2026-12-07T21:54:49.384664Z,pkgw-versions,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"PEP 440 / node-semver ordering, range satisfaction and OSV range evaluation"
+2026-12-07T21:54:52.791442Z,pkgw-model,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,Plane-neutral data types shared by every pkgwatch crate (no I/O)
+2026-12-07T21:54:55.672012Z,pkgw-discovery,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 1: read-only, static discovery of npm/pnpm/uv/pip installs and lockfiles. Never executes anything."
+2026-12-07T21:54:57.195569Z,pkgw-policy,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 3: cooldown, provenance continuity, plan fingerprints and permission levels (pure logic, no I/O)"
+2026-12-07T21:57:17.939739Z,ricemath-cgt,0.1.0,0,0,https://github.com/ricemath/ricemath-cgt-rust,"Exact combinatorial game theory: nimber arithmetic, Sprague-Grundy values, nim, Wythoff, Hackenbush, surreal numbers and thermographs. No allocation or dependencies; supports no_std."
+2026-12-07T21:57:41.821379Z,flux-pm,0.1.0,0,0,https://github.com/lynicis/flux,A Flutter package manager and script runner in Rust
+2026-12-07T22:01:47.028418Z,tidepack-restore,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Restore, diff and fork for Tidepack workspaces"
+2026-12-07T22:03:10.57011Z,flare-im-core-engine-storage-sqlite-im,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Native SQLite IM storage adapter for the Flare Core SDK
+2026-12-07T22:03:27.054612Z,rheo-algebra,0.2.0,0,0,https://github.com/jadbox/rheo-algebra-rs,"Clifford/PGA algebra, groupoids, and field frames: the fixed-layout math seam of the Rheo engine family"
+2026-12-07T22:04:03.820268Z,mobula-console,0.0.1,0,0,https://github.com/manta-fund/mobula,"Command-line output: status lines on stderr, data on stdout."
+2026-12-07T22:04:15.094938Z,vasileuski-laravel-cloudflared,0.1.0,0,0,https://github.com/dzmitry-vasileuski/laravel-cloudflared-rust,"A public https address for a local Laravel for Rust application, through a Cloudflare Quick Tunnel"
+2026-12-07T22:05:38.508585Z,cargo-nilk,0.0.3,0,0,,"Create, build and run Nilk apps on Android and iOS: `cargo nilk new`, `cargo nilk run android`."
+2026-12-07T22:05:57.725947Z,pkgw-store,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 2: local SQLite state (private, 0600), migrations and typed accessors"
+2026-12-07T22:07:19.942222Z,ricemath-cheb,0.1.0,0,0,https://github.com/ricemath/ricemath-cheb-rust,"Chebyshev series and interpolation for f32 and f64: Chebyshev points, Clenshaw evaluation, barycentric interpolation, adaptive fit, derivative, integral, real roots. no_std."
+2026-12-07T22:10:54.915175Z,create-rune-app,0.1.0,0,0,https://github.com/involvex/create-rune-app,Scaffold a cross-platform Rune app (desktop + Android) with OpenCode kit aesthetics
+2026-12-07T22:11:48.148029Z,tidepack-transport,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Sync between Tidepack stores over SSH, file and S3 remotes"
+2026-12-07T22:12:09.824528Z,flare-im-core-engine-ffi,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Flare IM Core SDK - C FFI Bindings
+2026-12-07T22:14:11.383948Z,mobula-schema,0.0.1,0,0,https://github.com/manta-fund/mobula,"Schema: the description of a type as it is on the wire, as JSON Schema."
+2026-12-07T22:16:02.792514Z,pkgw-intel,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 2: OSV (HTTP/2) client, CISA KEV + FIRST EPSS feeds, alias merging and deterministic 4-tier triage"
+2026-12-07T22:17:18.560395Z,ricemath-chem-props,0.1.0,0,0,https://github.com/ricemath/ricemath-chem-props-rust,"Chemical property correlations: vapor pressure, heat capacity, liquid volume, viscosity, thermal conductivity, and group contributions with Antoine, DIPPR, NASA, Joback; f32/f64, no_std."
