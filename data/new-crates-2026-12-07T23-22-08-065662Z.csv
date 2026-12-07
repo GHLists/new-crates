@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T22:20:36.109435Z,blanket-cli-ui,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,Minimal terminal layout and status rendering primitives for Blanket CLIs
+2026-12-07T22:21:06.873034Z,blanket-data-structures,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"Distributed objects, typed verb contracts, placement predicates, evidence evaluation, and deterministic state machines"
+2026-12-07T22:21:33.730705Z,blanket-code,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"Content-addressed Code-as-Data IR, type/effect/linear checking, formal verification (CDCL SAT, interval abstract interpretation, bounded model checking), and proof-carrying code certificates for Blan…"
+2026-12-07T22:21:50.561472Z,tidepack-cli,0.1.0,0,0,https://github.com/prawesh-12/tidepack,"Tidepack: snapshot, undo and hand off a coding agent's workspace"
+2026-12-07T22:22:00.514076Z,blanket-inputs,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"Tagged device hub, ordered slot retagging, and background-reduced reactive state cells"
+2026-12-07T22:22:21.556107Z,blanket-integration-api,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,Shared integration worker protocol and capability traits for Predictive Blanket
+2026-12-07T22:23:35.02851Z,ferridriver-bidi-proto,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Strongly typed WebDriver BiDi protocol command, response, and event definitions for ferridriver."
+2026-12-07T22:23:38.02752Z,ferridriver-cdp-proto,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Strongly typed Chrome DevTools Protocol (CDP) command, response, and event definitions for ferridriver."
+2026-12-07T22:23:42.052269Z,ferridriver-error,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,Structured error taxonomy shared across ferridriver crates.
+2026-12-07T22:24:13.32657Z,ferridriver-webdriver-proto,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,Strongly typed W3C Classic WebDriver HTTP protocol commands and responses
+2026-12-07T22:24:15.569501Z,ferridriver-webkit-proto,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Strongly typed Playwright WebKit Inspector Protocol command, response, and event definitions for ferridriver."
+2026-12-07T22:24:23.525262Z,mobula-logging,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's logging plugin, a tracing subscriber set up from config."
+2026-12-07T22:24:55.296359Z,ferridriver-audits,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,Lighthouse-compatible SEO and best-practices page quality audits.
+2026-12-07T22:25:54.95782Z,pkgw-snapshot,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 3: file digests, TOCTOU guards and journaled snapshot/rollback"
+2026-12-07T22:26:27.209481Z,squark-native-macros,0.5.0,0,0,https://github.com/project-strange-quark/strange-quark,The #[export] and handlers! macros of squark-native
+2026-12-07T22:26:50.256625Z,petunia-jpeg,0.1.2,0,0,https://github.com/ymvk/petunia,"Pure-Rust JPEG decoder for the baseline, extended and progressive streams whole-slide formats store, with region and restart-segment decoding."
+2026-12-07T22:26:52.034264Z,petunia-kernels,0.1.2,0,0,https://github.com/ymvk/petunia,"Platform kernels for petunia behind safe functions: vector byte swaps, byte and bit shuffles, Adler-32, reads into uninitialised buffers, each with a portable fallback, and the body of an LZ4 block."
+2026-12-07T22:26:53.817669Z,petunia-macros,0.1.2,0,0,https://github.com/ymvk/petunia,"Procedural macros for petunia: a copy of a crate's modules compiled for x86-64-v3, chosen at run time."
+2026-12-07T22:26:55.425189Z,petunia-core,0.1.2,0,0,https://github.com/ymvk/petunia,Shared traits and types for petunia histology image readers.
+2026-12-07T22:26:57.400166Z,petunia-jpeg-xr,0.1.2,0,0,https://github.com/ymvk/petunia,Pure-Rust JPEG XR (ITU-T T.832) decoder focused on the subset used by whole-slide histology (CZI).
+2026-12-07T22:27:18.403787Z,blanket-mailbox,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,Bounded control and LatestComplete data-plane lanes for Predictive Blanket streams
+2026-12-07T22:27:20.491003Z,ricemath-combustion,0.1.0,0,0,https://github.com/ricemath/ricemath-combustion-rust,"Ideal-gas combustion thermochemistry: NASA polynomials, Gibbs chemical equilibrium, adiabatic flame temperature and ideal rocket performance for f32/f64, with no_std and no allocation."
+2026-12-07T22:28:34.34351Z,squark-native,0.5.0,0,0,https://github.com/project-strange-quark/strange-quark,Native modules for Strange Quark apps: Rust commands and events that JavaScript calls by name
+2026-12-07T22:30:50.424325Z,nocuda,0.1.2,0,0,https://github.com/rotsl/homebrew-tap,Binary distribution launcher for the experimental noCUDA compute runtime
+2026-12-07T22:30:51.47614Z,spirv-validate,0.1.0,0,0,https://github.com/peakoshi/spirv-validate,Dependency-free SPIR-V subset validator for Vulkan shaders
+2026-12-07T22:31:36.737032Z,iso9660-joliet,0.1.0,0,0,https://github.com/peakoshi/iso9660-joliet,"Bounded, read-only ISO 9660 and Joliet image reader"
+2026-12-07T22:31:49.390974Z,pocket-voice-recorder,0.1.0,0,0,https://github.com/jimmystridh/pocket-rs,"Talk to a Pocket AI voice recorder over Bluetooth LE and WiFi: list, download and delete recordings, pair, without the vendor cloud."
+2026-12-07T22:31:52.658861Z,hybrid-fusion,0.4.0,0,0,https://github.com/rmems/hybrid-fusion,"Backend-agnostic pure-Rust orchestrator for hybrid transformer <-> spiking neural network stacks. Trait-based, zero external math dependencies."
+2026-12-07T22:31:53.683466Z,loop-resample,0.1.0,0,0,https://github.com/peakoshi/loop-resample,Offline interleaved PCM resampling with loop-aware filtering
+2026-12-07T22:32:07.101216Z,pocket-voice-recorder-cli,0.1.0,0,0,https://github.com/jimmystridh/pocket-rs,"`pocket`: a command line for the Pocket AI voice recorder. Pair, list, download over BLE or WiFi, delete safely, watch for new recordings."
+2026-12-07T22:32:10.789551Z,flare-im-core-engine-storage-indexeddb,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Flare IM Core SDK - browser IndexedDB-backed WASM storage adapter
+2026-12-07T22:33:39.992491Z,flare-im-core-engine-tauri,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Flare IM Core SDK - Tauri Plugin
+2026-12-07T22:34:16.778607Z,petunia-jpeg2000,0.1.2,0,0,https://github.com/ymvk/petunia,"Pure-Rust JPEG 2000 decoder focused on the subset used by whole-slide histology (SVS, OME-TIFF)."
+2026-12-07T22:34:43.417849Z,mobula-cmd,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's command line: the app's command tree, and the built-in serve, routes and resources."
+2026-12-07T22:34:44.062906Z,ferridriver-driver,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Backend-agnostic driver foundation: URL matching, deadlines, budgets, permissions, frame cache, screencast, keyboard state, and shared protocol helpers."
+2026-12-07T22:35:58.091729Z,pkgw-remediate,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 4: escalation ladder, plan builder, apply/rollback flow and hardened package-manager runners"
+2026-12-07T22:37:19.222776Z,ricemath-conjunction,0.1.0,0,0,https://github.com/ricemath/ricemath-conjunction-rust,"Spacecraft conjunction geometry and collision probability: closest approach, encounter covariance, Foster integration, Chan series, and Alfano small-radius maximum. Supports f32, f64, and no_std."
+2026-12-07T22:37:21.199517Z,blanket-proto,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"Generated protobuf wire contracts for Predictive Blanket v1, device shims, and credentials"
+2026-12-07T22:40:41.067454Z,ggen-rs,0.1.4,0,0,https://github.com/shiwano/ggen,"Image, video, and audio generation on the local GPU with a ggen child process"
+2026-12-07T22:41:57.555936Z,git-locks,0.1.0,0,0,https://github.com/git-stunts/locks,Git-backed synchronization primitives for cooperative Rust callers
+2026-12-07T22:42:03.718136Z,flare-im-core-engine-wasm,1.0.0,0,0,https://github.com/flare-im/flare-im-core-engine,Flare IM Core SDK WebAssembly binding
+2026-12-07T22:44:17.145584Z,petunia-codec,0.1.2,0,0,https://github.com/ymvk/petunia,"Shared, stateless image-codec primitives (JPEG, JPEG 2000, LZW, Deflate, PackBits, WebP, TIFF predictors) for the petunia whole-slide readers."
+2026-12-07T22:44:43.189508Z,ferridriver-process,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Cross-platform browser process-group lifecycle, reaper watchdog, and async tempdir cleanup."
+2026-12-07T22:44:53.178117Z,mobula-redis,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's `redis` resource kind: `#[redis] struct SessionsRedis;` is a connection to a Redis server, bound by `[redis.<name>]`."
+2026-12-07T22:45:46.206433Z,pkgw-tui,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Plane 4: interactive five-view terminal UI (ratatui); no process spawning, no network"
+2026-12-07T22:47:18.308975Z,ricemath-conv,0.1.0,0,0,https://github.com/ricemath/ricemath-conv-rust,"1-D convolution, correlation and Wiener deconvolution in Rust: direct, radix-2 FFT, overlap-add and streaming overlap-save; f32, f64 and complex samples, no_std, caller buffers."
+2026-12-07T22:47:19.5573Z,blanket-device-shim,0.0.1,0,0,https://github.com/MichaelLampe/Enamel,"no_std device shim, codec, and hardware bridge primitives for Predictive Blanket"
+2026-12-07T22:51:31.899211Z,fihan-core,0.1.0,0,0,https://github.com/fihan-labs/fihan-core,"Transaction intent decoder for Stellar/Soroban: simulate an unsigned XDR envelope and decode what it would actually do into a structured, human-readable report."
+2026-12-07T22:52:29.554196Z,rustywallet-airgap,0.1.0,0,0,https://github.com/nirvagold/rustywallet,"Air-gapped Bitcoin custody: BBQr animated QRs, pure-Rust QR encoder, BIP-329 labels, encrypted vaults, and Taproot vault policies"
+2026-12-07T22:53:04.601135Z,rustywallet-mcp,0.1.0,0,0,https://github.com/nirvagold/rustywallet,"Non-custodial, policy-guarded Bitcoin Model Context Protocol (MCP) server for AI agents"
+2026-12-07T22:54:16.570402Z,petunia-dicom,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for DICOM Whole Slide Imaging (VL Whole Slide Microscopy Image SOP class).
+2026-12-07T22:54:44.926038Z,ferridriver-install,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Browser binary, driver, and runtime downloader and cache manager for ferridriver."
+2026-12-07T22:54:58.580841Z,rs-le2be,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-le2be,Little-endian to big-endian byte conversion
+2026-12-07T22:55:00.99194Z,mobula-telemetry,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's telemetry: each request's spans, events and errors as one trace, handed to exporters."
+2026-12-07T22:55:26.521343Z,telco-service,0.3.0,0,0,https://github.com/hupe1980/telco,"Build a telco-compatible service on axum and PostgreSQL: API keys and roles, RFC 9457 problems, an injected business clock, a transactional outbox with a CloudEvents feed, Standard Webhooks delivery…"
+2026-12-07T22:55:30.539259Z,pkgw,0.1.0,0,0,https://github.com/pshah-lab/pkgwatch,"Local-first package vulnerability & malware scanner for npm, pnpm, uv and pip (zero telemetry)"
+2026-12-07T22:57:05.630022Z,budget-alloc,0.1.0,0,0,https://github.com/197g/static-alloc,Allocators with a limited budget
+2026-12-07T22:57:18.253745Z,ricemath-cosmo,0.1.0,0,0,https://github.com/ricemath/ricemath-cosmo-rust,"FLRW cosmology in Rust: LCDM, wCDM and CPL distances, universe age, lookback time, comoving volume, density parameters and redshift inversion; f32, f64 and no_std."
+2026-12-07T23:01:33.296294Z,ffcrate-mask,1.0.0,0,0,https://github.com/ffcrate/ffcrate,Dependency-free text masks and cursor-aware edits for FFCrate
+2026-12-07T23:01:36.789556Z,ffcrate-temporal,1.0.0,0,0,https://github.com/ffcrate/ffcrate,Validated civil date and time values for FFCrate
+2026-12-07T23:01:39.255618Z,ffcrate-android-bridge,0.9.0,0,0,https://github.com/ffcrate/ffcrate,First-party Android framework service bridge for FFCrate
+2026-12-07T23:01:42.938522Z,ffcrate-build-properties,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Validated configuration for Apple and Android builds
+2026-12-07T23:01:45.021501Z,ffcrate-crypto,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Streaming digests, message authentication and OS randomness"
+2026-12-07T23:04:16.996032Z,petunia-isyntax,0.1.2,0,0,https://github.com/ymvk/petunia,Reader for Philips iSyntax (.isyntax / .i2syntax) whole-slide images.
+2026-12-07T23:04:43.764221Z,ferridriver-transport,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,Protocol wire transports for ferridriver: WebDriver BiDi WebSocket and Playwright WebKit NUL-delimited JSON pipe.
+2026-12-07T23:05:29.120651Z,mobula-seaorm,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's `database` resource kind, on SeaORM: `#[database(engine = postgres)] struct PrimaryDatabase;`, bound by `[database.<name>]`, and the migrations the app lists for it."
+2026-12-07T23:06:28.352834Z,bigquerysql,0.0.0,0,0,https://github.com/fornwall/bigquerysql,"A dependency-free Rust port of the GoogleSQL front end: parse, name-resolve and type-check BigQuery SQL into a resolved AST."
+2026-12-07T23:07:18.774718Z,ricemath-cubic-eos,0.1.0,0,0,https://github.com/ricemath/ricemath-cubic-eos-rust,"Cubic equations of state in Rust: Peng-Robinson, SRK, fugacity, residual properties and PT flash for f32/f64, with no_std and no allocation."
+2026-12-07T23:11:39.372968Z,ffcrate-dnd,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Stable-key swap and move operations for sortable user interfaces
+2026-12-07T23:14:17.318518Z,petunia-kfbio,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for KFBio (.kfb / .kfbf) whole-slide images.
+2026-12-07T23:14:43.656931Z,ferridriver-adb,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,ADB wire protocol client and Playwright Android UI Automator driver for ferridriver.
+2026-12-07T23:15:49.542062Z,tauri-plugin-nookdb,2.0.0,0,0,https://github.com/nookwright/nookdb,"Tauri 2 plugin for nookdb: a schema-first, reactive, local-first database, driven from the webview with @nookdb/tauri."
+2026-12-07T23:15:52.071857Z,mobula-graphql,0.0.1,0,0,https://github.com/manta-fund/mobula,"A GraphQL schema built from mobula-native derives, served on mobula-http routes."
+2026-12-07T23:16:31.376847Z,agsource,0.18.0,0,0,https://github.com/agnesoft/agdb,"Source model of a Rust crate read with syn: modules, items, their resolution and macro calls"
+2026-12-07T23:16:54.156739Z,zipix-core,0.1.0,0,0,https://github.com/69Nesta/zipix,"Resize, crop, straighten and convert photos: the image engine of the zipix app, without its UI"
+2026-12-07T23:17:03.697088Z,agdb_memory,0.18.0,0,0,https://github.com/agnesoft/agdb,"Long-term graph memory for AI agents built on agdb, with an MCP server"
+2026-12-07T23:17:18.160744Z,ricemath-diamond,0.1.0,0,0,https://github.com/ricemath/ricemath-diamond-rust,"Quantum channel diamond-norm distances, Choi-matrix bounds, Pauli noise, Helstrom discrimination and gate fidelity for f32/f64 in allocation-free Rust with no_std support."
+2026-12-07T23:20:49.676432Z,confium-tc-ml-dsa,0.10.2,0,0,https://github.com/confium/confium,Threshold ML-DSA (FIPS 204) — dealer sharing and T-of-N aggregation over ML-DSA-44/65/87 for Confium
+2026-12-07T23:21:02.443218Z,confium-tc-frost-ml-dsa-87,0.10.2,0,0,https://github.com/confium/confium,Threshold ML-DSA-87 (FIPS 204) research scheme for Confium — re-export of the parameterised confium-tc-ml-dsa core
+2026-12-07T23:21:11.968818Z,confium-tc-rsa,0.10.2,0,0,https://github.com/confium/confium,Shoup threshold RSA (2048/3072/4096) with dealer-based sharing for Confium
+2026-12-07T23:21:39.39089Z,ffcrate-files,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"File, directory and application paths for FFCrate"

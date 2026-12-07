@@ -8,67 +8,95 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 22:19 UTC
+## Latest list — 2026-12-07 23:22 UTC
 
-New crates published between 2026-12-07 21:21 UTC and 2026-12-07 22:19 UTC.
+New crates published between 2026-12-07 22:19 UTC and 2026-12-07 23:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-07T22-19-34-413869Z.csv)
+[Full CSV](data/new-crates-2026-12-07T23-22-08-065662Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-07 21:22:02 | [flare-im-server-runtime-gateway](https://crates.io/crates/flare-im-server-runtime-gateway) | 1.0.0 | 0 | Descriptor-driven HTTP gateways and signed gRPC admission for Flare services. |
-| 2026-12-07 21:23:06 | [ricemath-core](https://crates.io/crates/ricemath-core) | 0.1.0 | 0 | Shared sealed number traits for f32 and f64 and a small Copy dual number for ex… |
-| 2026-12-07 21:23:15 | [mobula-storage-macros](https://crates.io/crates/mobula-storage-macros) | 0.0.1 | 0 | mobula-storage's #[disk] attribute. |
-| 2026-12-07 21:23:49 | [ricemath-acoustics](https://crates.io/crates/ricemath-acoustics) | 0.1.0 | 0 | Acoustics: decibels, Leq/SEL, IEC octave bands and A/C/Z weighting, Sabine/Eyri… |
-| 2026-12-07 21:23:55 | [ricemath-activity](https://crates.io/crates/ricemath-activity) | 0.1.0 | 0 | Liquid activity coefficients and excess Gibbs energy: Wilson, NRTL, UNIQUAC, UN… |
-| 2026-12-07 21:24:02 | [ricemath-aero-basic](https://crates.io/crates/ricemath-aero-basic) | 0.1.0 | 0 | Rust aerodynamics: NACA airfoils, thin-airfoil theory, Joukowski flow, Hess-Smi… |
-| 2026-12-07 21:24:09 | [ricemath-algebras](https://crates.io/crates/ricemath-algebras) | 0.1.0 | 0 | Cayley-Dickson algebras: quaternions, octonions, sedenions, split and dual numb… |
-| 2026-12-07 21:27:18 | [ricemath-arch-geom](https://crates.io/crates/ricemath-arch-geom) | 0.1.0 | 0 | Architectural geometry: roof pitch, rafter length, stair and ramp layout, polyg… |
-| 2026-12-07 21:28:19 | [termantula-dom](https://crates.io/crates/termantula-dom) | 0.1.0 | 0 | Termantula's DOM: an arena-based document tree built from parsed HTML |
-| 2026-12-07 21:28:29 | [termantula-net](https://crates.io/crates/termantula-net) | 0.1.0 | 0 | Termantula's networking: fetching pages over HTTP(S) or from local files |
-| 2026-12-07 21:28:34 | [termantula-style](https://crates.io/crates/termantula-style) | 0.1.0 | 0 | Termantula's styling: CSS parsing, selector matching and the cascade |
-| 2026-12-07 21:28:38 | [termantula-layout](https://crates.io/crates/termantula-layout) | 0.1.0 | 0 | Termantula's layout: turns the document tree into positioned boxes and text |
-| 2026-12-07 21:28:45 | [termantula-tui](https://crates.io/crates/termantula-tui) | 0.1.0 | 0 | Termantula's terminal user interface |
-| 2026-12-07 21:33:21 | [mobula-validate-macros](https://crates.io/crates/mobula-validate-macros) | 0.0.1 | 0 | mobula's #[derive(Validate)]. |
-| 2026-12-07 21:33:24 | [flare-im-core-engine](https://crates.io/crates/flare-im-core-engine) | 1.0.0 | 0 | Flare IM Client SDK — event-driven cross-platform IM client core: connection, c… |
-| 2026-12-07 21:33:40 | [tmdu](https://crates.io/crates/tmdu) | 0.1.1 | 0 | TreeMap Disk Usage: a fast, cross-platform disk-usage visualizer for the termin… |
-| 2026-12-07 21:37:18 | [ricemath-astro-obs](https://crates.io/crates/ricemath-astro-obs) | 0.1.0 | 0 | Observational astronomy: airmass, Snell refraction, Bouguer extinction, AB/ST m… |
-| 2026-12-07 21:40:22 | [termantula](https://crates.io/crates/termantula) | 0.1.0 | 0 | A terminal web browser with its own engine |
-| 2026-12-07 21:41:16 | [tidepack-core](https://crates.io/crates/tidepack-core) | 0.1.0 | 0 | Shared types and the canonical byte encoding for Tidepack stores |
-| 2026-12-07 21:42:03 | [flare-im-core-engine-bindings-runtime](https://crates.io/crates/flare-im-core-engine-bindings-runtime) | 1.0.0 | 0 | Contract-driven shared binding runtime for Flare IM Core SDK |
-| 2026-12-07 21:42:27 | [tidepack-chunk](https://crates.io/crates/tidepack-chunk) | 0.1.0 | 0 | Keyed Chk-PHTE content-defined chunking, hashing and compression for Tidepack |
-| 2026-12-07 21:43:16 | [tidepack-store](https://crates.io/crates/tidepack-store) | 0.1.0 | 0 | Repository keys, sealed pack files and the metadata index for Tidepack |
-| 2026-12-07 21:43:40 | [mobula-http-macros](https://crates.io/crates/mobula-http-macros) | 0.0.1 | 0 | mobula's #[middleware] and route attributes. |
-| 2026-12-07 21:44:08 | [tidepack-scan](https://crates.io/crates/tidepack-scan) | 0.1.0 | 0 | Workspace file selection, scanning and the stat cache for Tidepack snapshots |
-| 2026-12-07 21:45:20 | [tidepack-agents](https://crates.io/crates/tidepack-agents) | 0.1.0 | 0 | Coding-agent session adapters (Claude Code, Codex) for Tidepack |
-| 2026-12-07 21:46:58 | [servlet-api](https://crates.io/crates/servlet-api) | 0.1.0 | 0 | Axum validation, cursor pagination, and Recourse OpenAPI helpers |
-| 2026-12-07 21:47:01 | [servlet-jobs](https://crates.io/crates/servlet-jobs) | 0.1.0 | 0 | Transactional PostgreSQL jobs supervised by Servlet |
-| 2026-12-07 21:47:18 | [ricemath-beams](https://crates.io/crates/ricemath-beams) | 0.1.0 | 0 | Euler-Bernoulli beam analysis: shear force, bending moment, slope and deflectio… |
-| 2026-12-07 21:51:53 | [tidepack-engine](https://crates.io/crates/tidepack-engine) | 0.1.0 | 0 | Snapshot building for Tidepack: scan, chunk, seal and store in parallel |
-| 2026-12-07 21:51:58 | [flare-im-core-engine-storage-sqlite](https://crates.io/crates/flare-im-core-engine-storage-sqlite) | 1.0.0 | 0 | Flare IM Core SDK - SQLite 连接与运行时（pool + schema 注册 |
-| 2026-12-07 21:53:47 | [mobula-validate](https://crates.io/crates/mobula-validate) | 0.0.1 | 0 | Validation rules derived on a type, and the errors they report. |
-| 2026-12-07 21:53:48 | [cipfs](https://crates.io/crates/cipfs) | 0.3.6 | 0 | Safe Rust API over libipfs.a — embed a c-ipfs node in-process |
-| 2026-12-07 21:54:48 | [pkgw-sanitize](https://crates.io/crates/pkgw-sanitize) | 0.1.0 | 0 | CWE-150 terminal-escape sanitizer and the Untrusted<T> wrapper |
-| 2026-12-07 21:54:49 | [pkgw-versions](https://crates.io/crates/pkgw-versions) | 0.1.0 | 0 | PEP 440 / node-semver ordering, range satisfaction and OSV range evaluation |
-| 2026-12-07 21:54:52 | [pkgw-model](https://crates.io/crates/pkgw-model) | 0.1.0 | 0 | Plane-neutral data types shared by every pkgwatch crate (no I/O) |
-| 2026-12-07 21:54:55 | [pkgw-discovery](https://crates.io/crates/pkgw-discovery) | 0.1.0 | 0 | Plane 1: read-only, static discovery of npm/pnpm/uv/pip installs and lockfiles.… |
-| 2026-12-07 21:54:57 | [pkgw-policy](https://crates.io/crates/pkgw-policy) | 0.1.0 | 0 | Plane 3: cooldown, provenance continuity, plan fingerprints and permission leve… |
-| 2026-12-07 21:57:17 | [ricemath-cgt](https://crates.io/crates/ricemath-cgt) | 0.1.0 | 0 | Exact combinatorial game theory: nimber arithmetic, Sprague-Grundy values, nim,… |
-| 2026-12-07 21:57:41 | [flux-pm](https://crates.io/crates/flux-pm) | 0.1.0 | 0 | A Flutter package manager and script runner in Rust |
-| 2026-12-07 22:01:47 | [tidepack-restore](https://crates.io/crates/tidepack-restore) | 0.1.0 | 0 | Restore, diff and fork for Tidepack workspaces |
-| 2026-12-07 22:03:10 | [flare-im-core-engine-storage-sqlite-im](https://crates.io/crates/flare-im-core-engine-storage-sqlite-im) | 1.0.0 | 0 | Native SQLite IM storage adapter for the Flare Core SDK |
-| 2026-12-07 22:03:27 | [rheo-algebra](https://crates.io/crates/rheo-algebra) | 0.2.0 | 0 | Clifford/PGA algebra, groupoids, and field frames: the fixed-layout math seam o… |
-| 2026-12-07 22:04:03 | [mobula-console](https://crates.io/crates/mobula-console) | 0.0.1 | 0 | Command-line output: status lines on stderr, data on stdout. |
-| 2026-12-07 22:04:15 | [vasileuski-laravel-cloudflared](https://crates.io/crates/vasileuski-laravel-cloudflared) | 0.1.0 | 0 | A public https address for a local Laravel for Rust application, through a Clou… |
-| 2026-12-07 22:05:38 | [cargo-nilk](https://crates.io/crates/cargo-nilk) | 0.0.3 | 0 | Create, build and run Nilk apps on Android and iOS: `cargo nilk new`, `cargo ni… |
-| 2026-12-07 22:05:57 | [pkgw-store](https://crates.io/crates/pkgw-store) | 0.1.0 | 0 | Plane 2: local SQLite state (private, 0600), migrations and typed accessors |
-| 2026-12-07 22:07:19 | [ricemath-cheb](https://crates.io/crates/ricemath-cheb) | 0.1.0 | 0 | Chebyshev series and interpolation for f32 and f64: Chebyshev points, Clenshaw… |
-| 2026-12-07 22:10:54 | [create-rune-app](https://crates.io/crates/create-rune-app) | 0.1.0 | 0 | Scaffold a cross-platform Rune app (desktop + Android) with OpenCode kit aesthe… |
-| 2026-12-07 22:11:48 | [tidepack-transport](https://crates.io/crates/tidepack-transport) | 0.1.0 | 0 | Sync between Tidepack stores over SSH, file and S3 remotes |
-| 2026-12-07 22:12:09 | [flare-im-core-engine-ffi](https://crates.io/crates/flare-im-core-engine-ffi) | 1.0.0 | 0 | Flare IM Core SDK - C FFI Bindings |
-| 2026-12-07 22:14:11 | [mobula-schema](https://crates.io/crates/mobula-schema) | 0.0.1 | 0 | Schema: the description of a type as it is on the wire, as JSON Schema. |
-| 2026-12-07 22:16:02 | [pkgw-intel](https://crates.io/crates/pkgw-intel) | 0.1.0 | 0 | Plane 2: OSV (HTTP/2) client, CISA KEV + FIRST EPSS feeds, alias merging and de… |
-| 2026-12-07 22:17:18 | [ricemath-chem-props](https://crates.io/crates/ricemath-chem-props) | 0.1.0 | 0 | Chemical property correlations: vapor pressure, heat capacity, liquid volume, v… |
+| 2026-12-07 22:20:36 | [blanket-cli-ui](https://crates.io/crates/blanket-cli-ui) | 0.0.1 | 0 | Minimal terminal layout and status rendering primitives for Blanket CLIs |
+| 2026-12-07 22:21:06 | [blanket-data-structures](https://crates.io/crates/blanket-data-structures) | 0.0.1 | 0 | Distributed objects, typed verb contracts, placement predicates, evidence evalu… |
+| 2026-12-07 22:21:33 | [blanket-code](https://crates.io/crates/blanket-code) | 0.0.1 | 0 | Content-addressed Code-as-Data IR, type/effect/linear checking, formal verifica… |
+| 2026-12-07 22:21:50 | [tidepack-cli](https://crates.io/crates/tidepack-cli) | 0.1.0 | 0 | Tidepack: snapshot, undo and hand off a coding agent's workspace |
+| 2026-12-07 22:22:00 | [blanket-inputs](https://crates.io/crates/blanket-inputs) | 0.0.1 | 0 | Tagged device hub, ordered slot retagging, and background-reduced reactive stat… |
+| 2026-12-07 22:22:21 | [blanket-integration-api](https://crates.io/crates/blanket-integration-api) | 0.0.1 | 0 | Shared integration worker protocol and capability traits for Predictive Blanket |
+| 2026-12-07 22:23:35 | [ferridriver-bidi-proto](https://crates.io/crates/ferridriver-bidi-proto) | 0.9.0 | 0 | Strongly typed WebDriver BiDi protocol command, response, and event definitions… |
+| 2026-12-07 22:23:38 | [ferridriver-cdp-proto](https://crates.io/crates/ferridriver-cdp-proto) | 0.9.0 | 0 | Strongly typed Chrome DevTools Protocol (CDP) command, response, and event defi… |
+| 2026-12-07 22:23:42 | [ferridriver-error](https://crates.io/crates/ferridriver-error) | 0.9.0 | 0 | Structured error taxonomy shared across ferridriver crates. |
+| 2026-12-07 22:24:13 | [ferridriver-webdriver-proto](https://crates.io/crates/ferridriver-webdriver-proto) | 0.9.0 | 0 | Strongly typed W3C Classic WebDriver HTTP protocol commands and responses |
+| 2026-12-07 22:24:15 | [ferridriver-webkit-proto](https://crates.io/crates/ferridriver-webkit-proto) | 0.9.0 | 0 | Strongly typed Playwright WebKit Inspector Protocol command, response, and even… |
+| 2026-12-07 22:24:23 | [mobula-logging](https://crates.io/crates/mobula-logging) | 0.0.1 | 0 | mobula's logging plugin, a tracing subscriber set up from config. |
+| 2026-12-07 22:24:55 | [ferridriver-audits](https://crates.io/crates/ferridriver-audits) | 0.9.0 | 0 | Lighthouse-compatible SEO and best-practices page quality audits. |
+| 2026-12-07 22:25:54 | [pkgw-snapshot](https://crates.io/crates/pkgw-snapshot) | 0.1.0 | 0 | Plane 3: file digests, TOCTOU guards and journaled snapshot/rollback |
+| 2026-12-07 22:26:27 | [squark-native-macros](https://crates.io/crates/squark-native-macros) | 0.5.0 | 0 | The #[export] and handlers! macros of squark-native |
+| 2026-12-07 22:26:50 | [petunia-jpeg](https://crates.io/crates/petunia-jpeg) | 0.1.2 | 0 | Pure-Rust JPEG decoder for the baseline, extended and progressive streams whole… |
+| 2026-12-07 22:26:52 | [petunia-kernels](https://crates.io/crates/petunia-kernels) | 0.1.2 | 0 | Platform kernels for petunia behind safe functions: vector byte swaps, byte and… |
+| 2026-12-07 22:26:53 | [petunia-macros](https://crates.io/crates/petunia-macros) | 0.1.2 | 0 | Procedural macros for petunia: a copy of a crate's modules compiled for x86-64-… |
+| 2026-12-07 22:26:55 | [petunia-core](https://crates.io/crates/petunia-core) | 0.1.2 | 0 | Shared traits and types for petunia histology image readers. |
+| 2026-12-07 22:26:57 | [petunia-jpeg-xr](https://crates.io/crates/petunia-jpeg-xr) | 0.1.2 | 0 | Pure-Rust JPEG XR (ITU-T T.832) decoder focused on the subset used by whole-sli… |
+| 2026-12-07 22:27:18 | [blanket-mailbox](https://crates.io/crates/blanket-mailbox) | 0.0.1 | 0 | Bounded control and LatestComplete data-plane lanes for Predictive Blanket stre… |
+| 2026-12-07 22:27:20 | [ricemath-combustion](https://crates.io/crates/ricemath-combustion) | 0.1.0 | 0 | Ideal-gas combustion thermochemistry: NASA polynomials, Gibbs chemical equilibr… |
+| 2026-12-07 22:28:34 | [squark-native](https://crates.io/crates/squark-native) | 0.5.0 | 0 | Native modules for Strange Quark apps: Rust commands and events that JavaScript… |
+| 2026-12-07 22:30:50 | [nocuda](https://crates.io/crates/nocuda) | 0.1.2 | 0 | Binary distribution launcher for the experimental noCUDA compute runtime |
+| 2026-12-07 22:30:51 | [spirv-validate](https://crates.io/crates/spirv-validate) | 0.1.0 | 0 | Dependency-free SPIR-V subset validator for Vulkan shaders |
+| 2026-12-07 22:31:36 | [iso9660-joliet](https://crates.io/crates/iso9660-joliet) | 0.1.0 | 0 | Bounded, read-only ISO 9660 and Joliet image reader |
+| 2026-12-07 22:31:49 | [pocket-voice-recorder](https://crates.io/crates/pocket-voice-recorder) | 0.1.0 | 0 | Talk to a Pocket AI voice recorder over Bluetooth LE and WiFi: list, download a… |
+| 2026-12-07 22:31:52 | [hybrid-fusion](https://crates.io/crates/hybrid-fusion) | 0.4.0 | 0 | Backend-agnostic pure-Rust orchestrator for hybrid transformer <-> spiking neur… |
+| 2026-12-07 22:31:53 | [loop-resample](https://crates.io/crates/loop-resample) | 0.1.0 | 0 | Offline interleaved PCM resampling with loop-aware filtering |
+| 2026-12-07 22:32:07 | [pocket-voice-recorder-cli](https://crates.io/crates/pocket-voice-recorder-cli) | 0.1.0 | 0 | `pocket`: a command line for the Pocket AI voice recorder. Pair, list, download… |
+| 2026-12-07 22:32:10 | [flare-im-core-engine-storage-indexeddb](https://crates.io/crates/flare-im-core-engine-storage-indexeddb) | 1.0.0 | 0 | Flare IM Core SDK - browser IndexedDB-backed WASM storage adapter |
+| 2026-12-07 22:33:39 | [flare-im-core-engine-tauri](https://crates.io/crates/flare-im-core-engine-tauri) | 1.0.0 | 0 | Flare IM Core SDK - Tauri Plugin |
+| 2026-12-07 22:34:16 | [petunia-jpeg2000](https://crates.io/crates/petunia-jpeg2000) | 0.1.2 | 0 | Pure-Rust JPEG 2000 decoder focused on the subset used by whole-slide histology… |
+| 2026-12-07 22:34:43 | [mobula-cmd](https://crates.io/crates/mobula-cmd) | 0.0.1 | 0 | mobula's command line: the app's command tree, and the built-in serve, routes a… |
+| 2026-12-07 22:34:44 | [ferridriver-driver](https://crates.io/crates/ferridriver-driver) | 0.9.0 | 0 | Backend-agnostic driver foundation: URL matching, deadlines, budgets, permissio… |
+| 2026-12-07 22:35:58 | [pkgw-remediate](https://crates.io/crates/pkgw-remediate) | 0.1.0 | 0 | Plane 4: escalation ladder, plan builder, apply/rollback flow and hardened pack… |
+| 2026-12-07 22:37:19 | [ricemath-conjunction](https://crates.io/crates/ricemath-conjunction) | 0.1.0 | 0 | Spacecraft conjunction geometry and collision probability: closest approach, en… |
+| 2026-12-07 22:37:21 | [blanket-proto](https://crates.io/crates/blanket-proto) | 0.0.1 | 0 | Generated protobuf wire contracts for Predictive Blanket v1, device shims, and… |
+| 2026-12-07 22:40:41 | [ggen-rs](https://crates.io/crates/ggen-rs) | 0.1.4 | 0 | Image, video, and audio generation on the local GPU with a ggen child process |
+| 2026-12-07 22:41:57 | [git-locks](https://crates.io/crates/git-locks) | 0.1.0 | 0 | Git-backed synchronization primitives for cooperative Rust callers |
+| 2026-12-07 22:42:03 | [flare-im-core-engine-wasm](https://crates.io/crates/flare-im-core-engine-wasm) | 1.0.0 | 0 | Flare IM Core SDK WebAssembly binding |
+| 2026-12-07 22:44:17 | [petunia-codec](https://crates.io/crates/petunia-codec) | 0.1.2 | 0 | Shared, stateless image-codec primitives (JPEG, JPEG 2000, LZW, Deflate, PackBi… |
+| 2026-12-07 22:44:43 | [ferridriver-process](https://crates.io/crates/ferridriver-process) | 0.9.0 | 0 | Cross-platform browser process-group lifecycle, reaper watchdog, and async temp… |
+| 2026-12-07 22:44:53 | [mobula-redis](https://crates.io/crates/mobula-redis) | 0.0.1 | 0 | mobula's `redis` resource kind: `#[redis] struct SessionsRedis;` is a connectio… |
+| 2026-12-07 22:45:46 | [pkgw-tui](https://crates.io/crates/pkgw-tui) | 0.1.0 | 0 | Plane 4: interactive five-view terminal UI (ratatui); no process spawning, no n… |
+| 2026-12-07 22:47:18 | [ricemath-conv](https://crates.io/crates/ricemath-conv) | 0.1.0 | 0 | 1-D convolution, correlation and Wiener deconvolution in Rust: direct, radix-2… |
+| 2026-12-07 22:47:19 | [blanket-device-shim](https://crates.io/crates/blanket-device-shim) | 0.0.1 | 0 | no_std device shim, codec, and hardware bridge primitives for Predictive Blanket |
+| 2026-12-07 22:51:31 | [fihan-core](https://crates.io/crates/fihan-core) | 0.1.0 | 0 | Transaction intent decoder for Stellar/Soroban: simulate an unsigned XDR envelo… |
+| 2026-12-07 22:52:29 | [rustywallet-airgap](https://crates.io/crates/rustywallet-airgap) | 0.1.0 | 0 | Air-gapped Bitcoin custody: BBQr animated QRs, pure-Rust QR encoder, BIP-329 la… |
+| 2026-12-07 22:53:04 | [rustywallet-mcp](https://crates.io/crates/rustywallet-mcp) | 0.1.0 | 0 | Non-custodial, policy-guarded Bitcoin Model Context Protocol (MCP) server for A… |
+| 2026-12-07 22:54:16 | [petunia-dicom](https://crates.io/crates/petunia-dicom) | 0.1.2 | 0 | Self-contained reader for DICOM Whole Slide Imaging (VL Whole Slide Microscopy… |
+| 2026-12-07 22:54:44 | [ferridriver-install](https://crates.io/crates/ferridriver-install) | 0.9.0 | 0 | Browser binary, driver, and runtime downloader and cache manager for ferridrive… |
+| 2026-12-07 22:54:58 | [rs-le2be](https://crates.io/crates/rs-le2be) | 0.1.0 | 0 | Little-endian to big-endian byte conversion |
+| 2026-12-07 22:55:00 | [mobula-telemetry](https://crates.io/crates/mobula-telemetry) | 0.0.1 | 0 | mobula's telemetry: each request's spans, events and errors as one trace, hande… |
+| 2026-12-07 22:55:26 | [telco-service](https://crates.io/crates/telco-service) | 0.3.0 | 0 | Build a telco-compatible service on axum and PostgreSQL: API keys and roles, RF… |
+| 2026-12-07 22:55:30 | [pkgw](https://crates.io/crates/pkgw) | 0.1.0 | 0 | Local-first package vulnerability & malware scanner for npm, pnpm, uv and pip (… |
+| 2026-12-07 22:57:05 | [budget-alloc](https://crates.io/crates/budget-alloc) | 0.1.0 | 0 | Allocators with a limited budget |
+| 2026-12-07 22:57:18 | [ricemath-cosmo](https://crates.io/crates/ricemath-cosmo) | 0.1.0 | 0 | FLRW cosmology in Rust: LCDM, wCDM and CPL distances, universe age, lookback ti… |
+| 2026-12-07 23:01:33 | [ffcrate-mask](https://crates.io/crates/ffcrate-mask) | 1.0.0 | 0 | Dependency-free text masks and cursor-aware edits for FFCrate |
+| 2026-12-07 23:01:36 | [ffcrate-temporal](https://crates.io/crates/ffcrate-temporal) | 1.0.0 | 0 | Validated civil date and time values for FFCrate |
+| 2026-12-07 23:01:39 | [ffcrate-android-bridge](https://crates.io/crates/ffcrate-android-bridge) | 0.9.0 | 0 | First-party Android framework service bridge for FFCrate |
+| 2026-12-07 23:01:42 | [ffcrate-build-properties](https://crates.io/crates/ffcrate-build-properties) | 0.9.0 | 0 | Validated configuration for Apple and Android builds |
+| 2026-12-07 23:01:45 | [ffcrate-crypto](https://crates.io/crates/ffcrate-crypto) | 0.9.0 | 0 | Streaming digests, message authentication and OS randomness |
+| 2026-12-07 23:04:16 | [petunia-isyntax](https://crates.io/crates/petunia-isyntax) | 0.1.2 | 0 | Reader for Philips iSyntax (.isyntax / .i2syntax) whole-slide images. |
+| 2026-12-07 23:04:43 | [ferridriver-transport](https://crates.io/crates/ferridriver-transport) | 0.9.0 | 0 | Protocol wire transports for ferridriver: WebDriver BiDi WebSocket and Playwrig… |
+| 2026-12-07 23:05:29 | [mobula-seaorm](https://crates.io/crates/mobula-seaorm) | 0.0.1 | 0 | mobula's `database` resource kind, on SeaORM: `#[database(engine = postgres)] s… |
+| 2026-12-07 23:06:28 | [bigquerysql](https://crates.io/crates/bigquerysql) | 0.0.0 | 0 | A dependency-free Rust port of the GoogleSQL front end: parse, name-resolve and… |
+| 2026-12-07 23:07:18 | [ricemath-cubic-eos](https://crates.io/crates/ricemath-cubic-eos) | 0.1.0 | 0 | Cubic equations of state in Rust: Peng-Robinson, SRK, fugacity, residual proper… |
+| 2026-12-07 23:11:39 | [ffcrate-dnd](https://crates.io/crates/ffcrate-dnd) | 0.9.0 | 0 | Stable-key swap and move operations for sortable user interfaces |
+| 2026-12-07 23:14:17 | [petunia-kfbio](https://crates.io/crates/petunia-kfbio) | 0.1.2 | 0 | Self-contained reader for KFBio (.kfb / .kfbf) whole-slide images. |
+| 2026-12-07 23:14:43 | [ferridriver-adb](https://crates.io/crates/ferridriver-adb) | 0.9.0 | 0 | ADB wire protocol client and Playwright Android UI Automator driver for ferridr… |
+| 2026-12-07 23:15:49 | [tauri-plugin-nookdb](https://crates.io/crates/tauri-plugin-nookdb) | 2.0.0 | 0 | Tauri 2 plugin for nookdb: a schema-first, reactive, local-first database, driv… |
+| 2026-12-07 23:15:52 | [mobula-graphql](https://crates.io/crates/mobula-graphql) | 0.0.1 | 0 | A GraphQL schema built from mobula-native derives, served on mobula-http routes. |
+| 2026-12-07 23:16:31 | [agsource](https://crates.io/crates/agsource) | 0.18.0 | 0 | Source model of a Rust crate read with syn: modules, items, their resolution an… |
+| 2026-12-07 23:16:54 | [zipix-core](https://crates.io/crates/zipix-core) | 0.1.0 | 0 | Resize, crop, straighten and convert photos: the image engine of the zipix app,… |
+| 2026-12-07 23:17:03 | [agdb_memory](https://crates.io/crates/agdb_memory) | 0.18.0 | 0 | Long-term graph memory for AI agents built on agdb, with an MCP server |
+| 2026-12-07 23:17:18 | [ricemath-diamond](https://crates.io/crates/ricemath-diamond) | 0.1.0 | 0 | Quantum channel diamond-norm distances, Choi-matrix bounds, Pauli noise, Helstr… |
+| 2026-12-07 23:20:49 | [confium-tc-ml-dsa](https://crates.io/crates/confium-tc-ml-dsa) | 0.10.2 | 0 | Threshold ML-DSA (FIPS 204) — dealer sharing and T-of-N aggregation over ML-DSA… |
+| 2026-12-07 23:21:02 | [confium-tc-frost-ml-dsa-87](https://crates.io/crates/confium-tc-frost-ml-dsa-87) | 0.10.2 | 0 | Threshold ML-DSA-87 (FIPS 204) research scheme for Confium — re-export of the p… |
+| 2026-12-07 23:21:11 | [confium-tc-rsa](https://crates.io/crates/confium-tc-rsa) | 0.10.2 | 0 | Shoup threshold RSA (2048/3072/4096) with dealer-based sharing for Confium |
+| 2026-12-07 23:21:39 | [ffcrate-files](https://crates.io/crates/ffcrate-files) | 0.9.0 | 0 | File, directory and application paths for FFCrate |
 
 ## Data source
 
