@@ -8,80 +8,84 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 08:18 UTC
+## Latest list — 2026-12-07 09:18 UTC
 
-New crates published between 2026-12-07 07:18 UTC and 2026-12-07 08:18 UTC.
+New crates published between 2026-12-07 08:18 UTC and 2026-12-07 09:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-07T08-18-37-927946Z.csv)
+[Full CSV](data/new-crates-2026-12-07T09-18-43-282606Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-07 07:20:01 | [bald-pe-implib](https://crates.io/crates/bald-pe-implib) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 07:25:34 | [cortexa-aws-identitystore](https://crates.io/crates/cortexa-aws-identitystore) | 0.1.0 | 0 | AWS IDENTITYSTORE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 07:26:48 | [slug4rust-core](https://crates.io/crates/slug4rust-core) | 0.0.1 | 0 | The counting behind cargo-slug4rust: the instructions a Rust codebase executes… |
-| 2026-12-07 07:27:08 | [slug4rust-host](https://crates.io/crates/slug4rust-host) | 0.0.1 | 0 | The host's side of cargo-slug4rust: the counters a hosted profile target can re… |
-| 2026-12-07 07:27:12 | [slug4rust-board](https://crates.io/crates/slug4rust-board) | 0.0.1 | 0 | The microcontroller's side of cargo-slug4rust: the counts a profile run on a bo… |
-| 2026-12-07 07:27:14 | [cargo-slug4rust](https://crates.io/crates/cargo-slug4rust) | 0.0.1 | 0 | A cargo subcommand that holds a Rust codebase to instruction budgets: the instr… |
-| 2026-12-07 07:27:36 | [mcpgrader](https://crates.io/crates/mcpgrader) | 0.2.0-alpha.4 | 0 | Test, lint and grade MCP (Model Context Protocol) servers A to F, offline |
-| 2026-12-07 07:28:35 | [geirs-lang-java](https://crates.io/crates/geirs-lang-java) | 0.1.0 | 0 | Java language plugin: naming, type mapping, Maven project, Jackson models, java… |
-| 2026-12-07 07:28:39 | [geirs-lang-kotlin](https://crates.io/crates/geirs-lang-kotlin) | 0.1.0 | 0 | Kotlin language plugin (JVM and Android): naming, type mapping, Gradle module,… |
-| 2026-12-07 07:28:43 | [geirs-lang-python](https://crates.io/crates/geirs-lang-python) | 0.1.0 | 0 | Python language plugin: naming, type mapping, pyproject project, pydantic v2 mo… |
-| 2026-12-07 07:28:47 | [geirs-lang-rust](https://crates.io/crates/geirs-lang-rust) | 0.1.0 | 0 | Rust language plugin: naming, type mapping, Cargo project, serde models |
-| 2026-12-07 07:28:51 | [geirs-lang-swift](https://crates.io/crates/geirs-lang-swift) | 0.1.0 | 0 | Swift language plugin: naming, type mapping, SwiftPM package, Codable models |
-| 2026-12-07 07:29:40 | [menhera-weathermap](https://crates.io/crates/menhera-weathermap) | 0.1.0 | 0 | Generate SVG network weathermaps from Prometheus interface counters |
-| 2026-12-07 07:30:00 | [bald-script-sections](https://crates.io/crates/bald-script-sections) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 07:35:49 | [cortexa-aws-imagebuilder](https://crates.io/crates/cortexa-aws-imagebuilder) | 0.1.0 | 0 | AWS IMAGEBUILDER service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 07:39:33 | [setpoint](https://crates.io/crates/setpoint) | 0.0.0 | 0 | An embeddable control plane for desired state and continuous reconciliation |
-| 2026-12-07 07:39:36 | [setpoint-inputs](https://crates.io/crates/setpoint-inputs) | 0.0.0 | 0 | Revision-tracked read-only inputs for Setpoint controllers |
-| 2026-12-07 07:39:37 | [setpoint-server](https://crates.io/crates/setpoint-server) | 0.0.0 | 0 | Typed local REST, SSE, and MCP hosting for Setpoint resources |
-| 2026-12-07 07:40:00 | [bald-wasm-code-relocs](https://crates.io/crates/bald-wasm-code-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 07:41:26 | [geirs-lang-typescript](https://crates.io/crates/geirs-lang-typescript) | 0.1.0 | 0 | TypeScript language plugin: naming, type mapping, an ESM npm package, plain mod… |
-| 2026-12-07 07:42:20 | [talyon-studies](https://crates.io/crates/talyon-studies) | 0.1.0 | 0 | talyon family: pure deterministic chart studies, volume profiles (VPVR/FRVP), T… |
-| 2026-12-07 07:42:23 | [talyon-alerts](https://crates.io/crates/talyon-alerts) | 0.1.0 | 0 | talyon family: deterministic price, trendline/ray cross, zone touch, and indica… |
-| 2026-12-07 07:42:26 | [talyon-propguard](https://crates.io/crates/talyon-propguard) | 0.1.0 | 0 | talyon family: deterministic account and prop-firm risk guardrails (daily/trail… |
-| 2026-12-07 07:42:29 | [talyon-analytics](https://crates.io/crates/talyon-analytics) | 0.1.0 | 0 | talyon family: deterministic MAE/MFE excursion analytics, session heatmaps, and… |
-| 2026-12-07 07:42:31 | [talyon-sizing](https://crates.io/crates/talyon-sizing) | 0.1.0 | 0 | talyon family: deterministic multi-asset position sizing, risk math, margin gua… |
-| 2026-12-07 07:43:29 | [ohos-mindspore-lite-sys](https://crates.io/crates/ohos-mindspore-lite-sys) | 0.1.0 | 0 | OpenHarmony's mindspore lite sys binding for rust |
-| 2026-12-07 07:43:38 | [ohos-mindspore-lite-binding](https://crates.io/crates/ohos-mindspore-lite-binding) | 0.1.0 | 0 | Safe Rust bindings for OpenHarmony MindSpore Lite Kit |
-| 2026-12-07 07:45:45 | [cortexa-aws-inspector](https://crates.io/crates/cortexa-aws-inspector) | 0.1.0 | 0 | AWS INSPECTOR service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 07:46:42 | [tesseract-core](https://crates.io/crates/tesseract-core) | 5.5.3-0 | 0 | Pure-Rust implementation of the Tesseract OCR engine (LSTM), API-compatible in… |
-| 2026-12-07 07:46:44 | [geirs-registry](https://crates.io/crates/geirs-registry) | 0.1.0 | 0 | The static registry of compiled-in plugins |
-| 2026-12-07 07:46:53 | [tesseract-cli](https://crates.io/crates/tesseract-cli) | 5.5.3-0 | 0 | Tesseract-compatible command line interface backed by the pure-Rust tesseract-c… |
-| 2026-12-07 07:49:45 | [acdevd](https://crates.io/crates/acdevd) | 0.5.0 | 0 | The guest device daemon of the acdev emulator, and the host's vsock relay to it… |
-| 2026-12-07 07:50:03 | [bald-wasm-compress](https://crates.io/crates/bald-wasm-compress) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 07:50:29 | [convcommit-core](https://crates.io/crates/convcommit-core) | 0.1.0 | 0 | Core parser and validator for Conventional Commits and imperative mood |
-| 2026-12-07 07:50:37 | [convcommit](https://crates.io/crates/convcommit) | 0.1.0 | 0 | CLI for verifying Conventional Commits and present-tense imperative subjects |
-| 2026-12-07 07:51:06 | [acdev-agent](https://crates.io/crates/acdev-agent) | 0.1.0 | 0 | acdev's agent in the guest: the dev socket's line protocol over the session man… |
-| 2026-12-07 07:51:16 | [talyon-copier](https://crates.io/crates/talyon-copier) | 0.1.0 | 0 | talyon family: deterministic multi-account trade copier with per-follower risk… |
-| 2026-12-07 07:51:25 | [acdevtool](https://crates.io/crates/acdevtool) | 0.1.0 | 0 | acdev's host helper: relay (stdin and stdout to a Unix socket, for Windows wher… |
-| 2026-12-07 07:51:30 | [acdev-cli](https://crates.io/crates/acdev-cli) | 2.1.0 | 0 | Shared host and guest command dispatch for acdev |
-| 2026-12-07 07:53:13 | [eave](https://crates.io/crates/eave) | 0.1.0 | 0 | A Git-backed dotfile manager compatible with yadm repositories |
-| 2026-12-07 07:54:00 | [tessaly_math](https://crates.io/crates/tessaly_math) | 1.0.0 | 0 | Math types for Tessaly, built on `glam`, plus SIMD helpers. |
-| 2026-12-07 07:54:43 | [tessaly_assets](https://crates.io/crates/tessaly_assets) | 1.0.0 | 0 | Asset pipeline: glTF import, cooking to platform formats, streaming and hot-rel… |
-| 2026-12-07 07:54:48 | [tessaly_core](https://crates.io/crates/tessaly_core) | 1.0.0 | 0 | Foundation types shared by every Tessaly crate: profiling hooks and file watchi… |
-| 2026-12-07 07:54:58 | [tessaly_jobs](https://crates.io/crates/tessaly_jobs) | 1.0.0 | 0 | Work-stealing job system with priorities and frame pipelining. |
-| 2026-12-07 07:55:28 | [tessaly_ecs](https://crates.io/crates/tessaly_ecs) | 1.0.0 | 0 | Archetype entity-component-system: storage, queries, schedules and serializatio… |
-| 2026-12-07 07:55:39 | [cortexa-aws-inspector-scan](https://crates.io/crates/cortexa-aws-inspector-scan) | 0.1.0 | 0 | AWS INSPECTOR-SCAN service client and resource abstractions for cortexa-rust-aw… |
-| 2026-12-07 07:56:26 | [p2p-tunnel-core](https://crates.io/crates/p2p-tunnel-core) | 0.1.0 | 0 | NAT traversal and UDP hole-punching engine: STUN classification, predictive pun… |
-| 2026-12-07 07:57:16 | [whatsapp-flows-crypto](https://crates.io/crates/whatsapp-flows-crypto) | 0.1.0 | 0 | Encryption, decryption and request signature verification for WhatsApp Flows da… |
-| 2026-12-07 07:58:57 | [geirs](https://crates.io/crates/geirs) | 0.1.0 | 0 | OpenAPI 3.0/3.1 client generator |
-| 2026-12-07 08:00:03 | [bald-wasm-global-order](https://crates.io/crates/bald-wasm-global-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 08:00:56 | [laravel-whatsapp-flows-crypto](https://crates.io/crates/laravel-whatsapp-flows-crypto) | 0.1.0 | 0 | Laravel for Rust integration for WhatsApp Flows data endpoints: verification, d… |
-| 2026-12-07 08:02:08 | [laravel-rust-oauth](https://crates.io/crates/laravel-rust-oauth) | 0.1.0 | 0 | An OAuth 2.1 authorization server for Laravel for Rust applications, so that ag… |
-| 2026-12-07 08:04:25 | [tessaly_anim](https://crates.io/crates/tessaly_anim) | 1.0.0 | 0 | Animation: keyframe sampling, players and crossfades. |
-| 2026-12-07 08:05:20 | [tweetctl](https://crates.io/crates/tweetctl) | 0.9.0 | 0 | Read and manage posts, timelines, and bookmarks on X from your terminal |
-| 2026-12-07 08:05:50 | [cortexa-aws-inspector2](https://crates.io/crates/cortexa-aws-inspector2) | 0.1.0 | 0 | AWS INSPECTOR2 service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 08:09:02 | [ramshared-vram](https://crates.io/crates/ramshared-vram) | 1.0.7 | 0 | VRAM budget telemetry, GPU slab pool accounting, and provider-neutral contracts… |
-| 2026-12-07 08:09:14 | [ramshared-tier](https://crates.io/crates/ramshared-tier) | 1.0.7 | 0 | Three-tier memory cascade drain headroom, reserve budgets, and eviction policy… |
-| 2026-12-07 08:09:25 | [ramshared-integrity](https://crates.io/crates/ramshared-integrity) | 1.0.7 | 0 | End-to-end 4 KiB block checksumming, epoch fencing, and integrity verification… |
-| 2026-12-07 08:09:36 | [ramshared-uring](https://crates.io/crates/ramshared-uring) | 1.0.7 | 0 | Linux io_uring and ublk control-plane helpers for vRamShared block storage |
-| 2026-12-07 08:09:48 | [ramshared-broker](https://crates.io/crates/ramshared-broker) | 1.0.7 | 0 | Bounded multi-consumer VRAM lease arbiter and fencing epoch protocol for vRamSh… |
-| 2026-12-07 08:09:58 | [bald-wasm-input-relocs](https://crates.io/crates/bald-wasm-input-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 08:11:36 | [vulpine](https://crates.io/crates/vulpine) | 0.0.1 | 0 | Vulpine: a self-hosted voice assistant and its GPUI visuals libraries (name hel… |
-| 2026-12-07 08:11:38 | [vulpine-gpui](https://crates.io/crates/vulpine-gpui) | 0.0.1 | 0 | The vulpine-gpui visuals libraries for GPUI: surfaces, motion, looks, component… |
-| 2026-12-07 08:15:37 | [tessaly_audio](https://crates.io/crates/tessaly_audio) | 1.0.0 | 0 | Audio mixer and spatial audio. |
-| 2026-12-07 08:15:40 | [cortexa-aws-interconnect](https://crates.io/crates/cortexa-aws-interconnect) | 0.1.0 | 0 | AWS INTERCONNECT service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-07 08:16:15 | [build-intent](https://crates.io/crates/build-intent) | 0.0.0 | 0 | Tell cargo what a build script uses, so reruns track real changes. |
+| 2026-12-07 08:19:04 | [ad4m-literal](https://crates.io/crates/ad4m-literal) | 0.13.1-staging.26 | 0 | AD4M's literal:// URLs: strings, numbers and JSON encoded as expression address… |
+| 2026-12-07 08:19:15 | [ramshared-exec](https://crates.io/crates/ramshared-exec) | 1.0.7 | 0 | Exact, bounded custody for short-lived RamShared production subprocesses |
+| 2026-12-07 08:19:59 | [bald-wasm-stubs](https://crates.io/crates/bald-wasm-stubs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 08:22:53 | [tower-request-chain](https://crates.io/crates/tower-request-chain) | 0.0.1 | 0 | Select Tower HTTP middleware stacks using ordered request matchers |
+| 2026-12-07 08:25:36 | [tessaly_physics](https://crates.io/crates/tessaly_physics) | 1.0.0 | 0 | Physics interface for Tessaly, backed by Jolt Physics. |
+| 2026-12-07 08:25:41 | [cortexa-aws-internetmonitor](https://crates.io/crates/cortexa-aws-internetmonitor) | 0.1.0 | 0 | AWS INTERNETMONITOR service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-07 08:29:49 | [ramshared-hostlaunch](https://crates.io/crates/ramshared-hostlaunch) | 1.0.7 | 0 | Windowless Windows host launcher (SPEC wsl2-transparent-tier-service) |
+| 2026-12-07 08:29:58 | [bald-args-diagnostics](https://crates.io/crates/bald-args-diagnostics) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 08:30:33 | [talyon-orderflow](https://crates.io/crates/talyon-orderflow) | 0.1.0 | 0 | talyon family: deterministic multi-venue orderbook, heatmap, footprint bars, de… |
+| 2026-12-07 08:30:40 | [talyon-pine](https://crates.io/crates/talyon-pine) | 0.1.0 | 0 | talyon family: deterministic Pine Script v4/v5/v6 compiler, bar-by-bar VM, 50+… |
+| 2026-12-07 08:30:42 | [talyon-exec-audit](https://crates.io/crates/talyon-exec-audit) | 0.1.0 | 0 | talyon family: deterministic execution latency, signed slippage, and broker fil… |
+| 2026-12-07 08:30:45 | [talyon-orders](https://crates.io/crates/talyon-orders) | 0.1.0 | 0 | talyon family: deterministic OCO bracket coordinator, pending-order invalidatio… |
+| 2026-12-07 08:34:02 | [tessaly_platform](https://crates.io/crates/tessaly_platform) | 1.0.0 | 0 | Projects and game folders: the project manifest and where a game finds its file… |
+| 2026-12-07 08:35:39 | [cortexa-aws-invoicing](https://crates.io/crates/cortexa-aws-invoicing) | 0.1.0 | 0 | AWS INVOICING service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-07 08:36:40 | [hsrcpay](https://crates.io/crates/hsrcpay) | 0.0.1 | 0 | Official Rust SDK for HSRCPay: payments, checkout, subscriptions, invoices and… |
+| 2026-12-07 08:39:19 | [laravel-operations](https://crates.io/crates/laravel-operations) | 0.2.1 | 0 | One-time data operations tracked like migrations for Laravel for Rust, inspired… |
+| 2026-12-07 08:39:38 | [laravel-query-cache-rs](https://crates.io/crates/laravel-query-cache-rs) | 0.2.1 | 0 | Query-level result caching for Laravel for Rust models and query builders, port… |
+| 2026-12-07 08:39:48 | [ramshared-dxg](https://crates.io/crates/ramshared-dxg) | 1.0.7 | 0 | WSL2 /dev/dxg WDDM GPU memory budget and adapter identity probes for vRamShared |
+| 2026-12-07 08:39:59 | [bald-args-script-aliases](https://crates.io/crates/bald-args-script-aliases) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 08:40:21 | [laravel-json-api](https://crates.io/crates/laravel-json-api) | 0.3.1 | 0 | JSON:API servers for laravel-rust: schemas, compound documents, query parameter… |
+| 2026-12-07 08:41:11 | [oxiview-vello-cpu](https://crates.io/crates/oxiview-vello-cpu) | 0.0.1-alpha.1 | 0 | Temporary vendored Vello CPU 0.4.0 patch with linear image sampling and straigh… |
+| 2026-12-07 08:42:01 | [talyon-positions](https://crates.io/crates/talyon-positions) | 0.1.0 | 0 | talyon family: deterministic live position lifecycle (multi-stage partials, bre… |
+| 2026-12-07 08:43:14 | [oxiview-media-macos](https://crates.io/crates/oxiview-media-macos) | 0.0.1-alpha.1 | 0 | macOS AVKit and AVFoundation native video child-view adapter for oxiview |
+| 2026-12-07 08:43:50 | [midrank](https://crates.io/crates/midrank) | 0.1.0 | 0 | Concurrent-safe base-62 fractional indexing keys with ASCII byte-order sorting… |
+| 2026-12-07 08:44:21 | [tessaly_rhi](https://crates.io/crates/tessaly_rhi) | 1.0.0 | 0 | Render Hardware Interface: the backend-neutral GPU API that the renderer is wri… |
+| 2026-12-07 08:44:23 | [oxiview-window](https://crates.io/crates/oxiview-window) | 0.0.1-alpha.1 | 0 | Managed window turn, frame scheduling, and presentation loop for oxiview |
+| 2026-12-07 08:44:29 | [treeloom](https://crates.io/crates/treeloom) | 0.1.0 | 0 | IO-free HLC, movable-tree CRDT topology, and field-level LWW sync engine (extra… |
+| 2026-12-07 08:44:33 | [sendfeather-laravel](https://crates.io/crates/sendfeather-laravel) | 0.1.1 | 0 | Sendfeather mail transport and API client for Laravel Rust. |
+| 2026-12-07 08:44:48 | [oxiview-widgets](https://crates.io/crates/oxiview-widgets) | 0.0.1-alpha.1 | 0 | Official Linear Precision controls, overlays, and 100k-row virtual collections… |
+| 2026-12-07 08:44:53 | [oxiview-widgets-extra](https://crates.io/crates/oxiview-widgets-extra) | 0.0.1-alpha.1 | 0 | Interactive 2D canvas, charts, node graphs, diff viewers, and flamegraphs for o… |
+| 2026-12-07 08:46:03 | [cortexa-aws-iot](https://crates.io/crates/cortexa-aws-iot) | 0.1.0 | 0 | AWS IOT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-07 08:48:27 | [fornir-ir](https://crates.io/crates/fornir-ir) | 0.1.0 | 0 | Sandbox-verified declarative SSA IR (.fnir), Safetensors manifest loader, and s… |
+| 2026-12-07 08:48:47 | [fornir-hal](https://crates.io/crates/fornir-hal) | 0.1.0 | 0 | Zero-SDK hardware abstraction layer (CUDA via dynamic libloading, Vulkan SPIR-V… |
+| 2026-12-07 08:49:08 | [fornir-jit](https://crates.io/crates/fornir-jit) | 0.1.0 | 0 | Pure-Rust runtime JIT compiler and fusion planner emitting PTX 8.0, SPIR-V, and… |
+| 2026-12-07 08:49:11 | [scrollmap](https://crates.io/crates/scrollmap) | 0.1.0 | 0 | Fenwick variable-height virtual list map and overlay scrollbar for GPUI (extrac… |
+| 2026-12-07 08:49:29 | [fornir-runtime](https://crates.io/crates/fornir-runtime) | 0.1.0 | 0 | Continuous-batch paged KV runtime, multi-model state slab pool, and VRAM budget… |
+| 2026-12-07 08:49:50 | [fornir-serve](https://crates.io/crates/fornir-serve) | 0.1.0 | 0 | Async single-binary OpenAI-compatible HTTP/SSE continuous-batch inference serve… |
+| 2026-12-07 08:49:54 | [ramshared-cuda](https://crates.io/crates/ramshared-cuda) | 1.0.7 | 0 | Dynamic CUDA/NVML runtime bindings and GPU-side PTX LZ4 compression codec for v… |
+| 2026-12-07 08:50:10 | [fornir-cli](https://crates.io/crates/fornir-cli) | 0.1.0 | 0 | Command-line model validator, Hugging Face pull tool, and kernel emitter for Fo… |
+| 2026-12-07 08:50:16 | [setpoint-wasm](https://crates.io/crates/setpoint-wasm) | 0.1.0 | 0 | Bounded local WebAssembly component execution for Setpoint consumers |
+| 2026-12-07 08:50:19 | [setpoint-module](https://crates.io/crates/setpoint-module) | 0.1.0 | 0 | Manifest and validation for pinned Setpoint WebAssembly module bundles |
+| 2026-12-07 08:50:21 | [cargo-setpoint](https://crates.io/crates/cargo-setpoint) | 0.1.0 | 0 | Scaffold, build, verify, and test Setpoint WASM modules |
+| 2026-12-07 08:50:22 | [setpoint-daemon](https://crates.io/crates/setpoint-daemon) | 0.1.0 | 0 | Local REST, SSE, and MCP host for durable Setpoint module invocations |
+| 2026-12-07 08:50:36 | [setpoint-content](https://crates.io/crates/setpoint-content) | 0.1.0 | 0 | Optional artifact and acquisition controllers for Setpoint |
+| 2026-12-07 08:51:20 | [talyon-scanner](https://crates.io/crates/talyon-scanner) | 0.1.0 | 0 | talyon family: deterministic multi-symbol x multi-timeframe confluence market s… |
+| 2026-12-07 08:54:50 | [tessaly_shader](https://crates.io/crates/tessaly_shader) | 1.0.0 | 0 | Shader pipeline: Slang compilation to SPIR-V, DXIL and MSL, reflection and cach… |
+| 2026-12-07 08:55:56 | [cortexa-aws-iot-data-plane](https://crates.io/crates/cortexa-aws-iot-data-plane) | 0.1.0 | 0 | AWS IOT-DATA-PLANE service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-07 08:56:59 | [mathglyph](https://crates.io/crates/mathglyph) | 0.1.0 | 0 | Vector KaTeX math layout and native GPUI rendering built on RaTeX (extracted fr… |
+| 2026-12-07 08:59:40 | [setpoint-filesystem](https://crates.io/crates/setpoint-filesystem) | 0.1.0 | 0 | Filesystem evidence and explicitly owned staging for Setpoint applications |
+| 2026-12-07 08:59:48 | [ramshared-vulkan](https://crates.io/crates/ramshared-vulkan) | 1.0.7 | 0 | Dynamic Vulkan transfer-queue and VK_EXT_memory_budget VRAM cache provider for… |
+| 2026-12-07 09:00:37 | [string2fingerprint](https://crates.io/crates/string2fingerprint) | 0.1.0-beta.1 | 0 | Scores untrusted text for malformed content and escape attempts using SIMD fing… |
+| 2026-12-07 09:00:50 | [aac-decoder](https://crates.io/crates/aac-decoder) | 0.0.1 | 0 | Decoder of AAC-LC, HE-AAC and HE-AAC v2 audio to 32-bit float PCM |
+| 2026-12-07 09:01:50 | [teste-de-cidadania-portugal](https://crates.io/crates/teste-de-cidadania-portugal) | 1.0.0 | 0 | Portuguese nationality statistics (INE 2008-2025, Eurostat, IRN), CIPLE A2 exam… |
+| 2026-12-07 09:02:31 | [fornir](https://crates.io/crates/fornir) | 0.1.0 | 0 | Pure-Rust zero-SDK multi-model LLM inference runtime compiling sandbox-verified… |
+| 2026-12-07 09:02:51 | [bald-layout-insert-contract](https://crates.io/crates/bald-layout-insert-contract) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 09:03:03 | [bald-layout-script-phdr-expr](https://crates.io/crates/bald-layout-script-phdr-expr) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 09:05:25 | [tessaly_ui](https://crates.io/crates/tessaly_ui) | 1.0.0 | 0 | In-game UI with bidirectional text: layout, widgets and text shaping. |
+| 2026-12-07 09:05:38 | [cortexa-aws-iot-jobs-data-plane](https://crates.io/crates/cortexa-aws-iot-jobs-data-plane) | 0.1.0 | 0 | AWS IOT-JOBS-DATA-PLANE service client and resource abstractions for cortexa-ru… |
+| 2026-12-07 09:09:41 | [setpoint-git](https://crates.io/crates/setpoint-git) | 0.1.0 | 0 | Publish immutable artifact manifests to Git through Setpoint |
+| 2026-12-07 09:09:48 | [ramshared-config](https://crates.io/crates/ramshared-config) | 1.0.7 | 0 | Signed resource profile schemas, kernel capability sizing, and validation for v… |
+| 2026-12-07 09:10:00 | [bald-llvm-lto-adapter](https://crates.io/crates/bald-llvm-lto-adapter) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 09:10:02 | [awaken-sdk](https://crates.io/crates/awaken-sdk) | 0.1.0-beta.1 | 0 | Rust client for the Awaken game protocol (awaken/1): a game declares its state… |
+| 2026-12-07 09:14:05 | [tessaly_rhi_vulkan](https://crates.io/crates/tessaly_rhi_vulkan) | 1.0.0 | 0 | Vulkan 1.3 backend of the Tessaly RHI, built on `ash`. |
+| 2026-12-07 09:15:42 | [cortexa-aws-iot-managed-integrations](https://crates.io/crates/cortexa-aws-iot-managed-integrations) | 0.1.0 | 0 | AWS IOT-MANAGED-INTEGRATIONS service client and resource abstractions for corte… |
+| 2026-12-07 09:16:24 | [gatr](https://crates.io/crates/gatr) | 0.1.0 | 0 | Machine-wide readers/writer lock between heavy agent work and performance measu… |
+| 2026-12-07 09:16:25 | [rr-value](https://crates.io/crates/rr-value) | 1.0.0 | 0 | A recursive, dynamically typed runtime value with a direct Serde serializer and… |
+| 2026-12-07 09:18:02 | [docxleaf](https://crates.io/crates/docxleaf) | 0.0.1 | 0 | Reads DOCX files into structured, Markdown-like text |
+| 2026-12-07 09:18:05 | [pdfleaf](https://crates.io/crates/pdfleaf) | 0.0.1 | 0 | Turn the pages of a PDF into Markdown, in reading order |
+| 2026-12-07 09:18:08 | [talyon-core](https://crates.io/crates/talyon-core) | 0.1.0 | 0 | talyon family: multi-broker trading engine, risk ledger, signal channel router,… |
+| 2026-12-07 09:18:20 | [talyon](https://crates.io/crates/talyon) | 0.1.0 | 0 | Unified MIT-licensed Rust multi-asset trading SDK (Pine Script, chart studies,… |
 
 ## Data source
 
