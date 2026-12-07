@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T03:19:47.178557Z,sloplint-grammar-objc,0.1.1,0,0,https://github.com/gosuda/sloplint,"Objective-C grammar for tree-sitter, patched for sloplint"
+2026-12-07T03:20:02.264057Z,bald-pdb-incremental-edits,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T03:20:46.381416Z,pqsb-script,0.1.0,0,0,https://github.com/citguru/pqsb-rs,"Quantum-safe Bitcoin locks (PQSB-segwit), the public side: a lock's script, output and address from its commitments. No secrets. Experimental and unaudited"
+2026-12-07T03:20:48.420981Z,pqsb,0.1.0,0,0,https://github.com/citguru/pqsb-rs,"Quantum-safe Bitcoin locks (PQSB-segwit), the signer's side: a lock's secrets from a seed, the search for its spend, the witness, and the signed-once record. Experimental and unaudited"
+2026-12-07T03:20:49.987597Z,pqsb-cli,0.1.0,0,0,https://github.com/citguru/pqsb-rs,"Quantum-safe Bitcoin locks (PQSB-segwit), the command line: a wallet of locks, their addresses and their spends. Experimental and unaudited"
+2026-12-07T03:23:17.2098Z,reliable-command,0.1.0,0,0,https://github.com/FreeSideNomad/reliable-command,"A command bus on PostgreSQL and pgmq: FIFO order per group, retries with backoff, a troubleshooting queue for operators, and versioned schema migrations"
+2026-12-07T03:25:42.75678Z,speedyspec-admin-journal-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"The SpeedySpec admin API's offline journal: entries, diffs, results and the ports that store and replay them."
+2026-12-07T03:25:48.546122Z,speedyspec-live-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,The admin API's live transports: JSON-RPC 2.0 values and the runtime's dispatch and guard ports.
+2026-12-07T03:25:51.744381Z,speedyspec-wp-privacy-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,WordPress's privacy contracts for the admin: personal data requests and the export and erasure steps.
+2026-12-07T03:27:50.623128Z,simd-yenc,0.1.0,0,0,https://github.com/infinidysk/simd-yenc,"Fast yEnc decoding, encoding and CRC-32 with SIMD kernels for x86-64 (SSE2 to AVX-512 VBMI2) and arm64 (NEON)"
+2026-12-07T03:29:59.277594Z,bald-pdb-incremental-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T03:30:29.807114Z,sloplint-grammar-ocaml,0.1.1,0,0,https://github.com/gosuda/sloplint,"OCaml grammar for tree-sitter, patched for sloplint"
+2026-12-07T03:34:04.281529Z,tin-dameng-types,0.1.0,0,0,https://gitee.com/J_Tang/sqlx-dameng.git,Dameng database type definitions and conversions
+2026-12-07T03:34:15.086946Z,laravel-composite-relations,0.1.0,0,0,https://github.com/laravel-rust/crates,"Relations on keys of more than one column for Laravel Rust models: has-one, has-many and belongs-to with eager loading, existence queries, counts and writes that set every key column"
+2026-12-07T03:34:25.672427Z,tin-dameng-protocol,0.1.0,0,0,https://gitee.com/J_Tang/sqlx-dameng.git,Dameng DM8 binary wire protocol (frame + messages)
+2026-12-07T03:35:06.292862Z,tin-sqlx-dameng,0.1.0,0,0,https://gitee.com/J_Tang/sqlx-dameng.git,Dameng (DM8) database driver for SQLx
+2026-12-07T03:35:58.45108Z,async-scheduler,0.9.0,0,0,https://github.com/rblaze/rust-async-scheduler,Zero-allocation no_std cooperative async coroutine scheduler for embedded systems
+2026-12-07T03:39:05.022397Z,modlist,0.3.0,0,0,https://github.com/modlist-org/modlist-org-cli,modlist.org on the command line
+2026-12-07T03:40:04.17402Z,bald-pdb-type-server,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T03:40:55.800491Z,sloplint-grammar-odin,0.1.1,0,0,https://github.com/gosuda/sloplint,"Odin grammar for tree-sitter, patched for sloplint"
+2026-12-07T03:44:00.271682Z,oniro_derive,0.1.0,0,0,https://github.com/AndrejOrsula/oniro,Derive JSON Schemas for Oniro configuration types
+2026-12-07T03:44:04.251085Z,oniro_cli,0.1.0,0,0,https://github.com/AndrejOrsula/oniro,Command-line interface for Oniro
+2026-12-07T03:45:12.251834Z,nlh,0.2.0,0,0,https://github.com/NLH-rs/NLH,"A compact no-limit Texas Hold'em server with crypto bankrolls: cash tables, multi-table tournaments, ETH and ERC-20 deposits and payouts"
+2026-12-07T03:47:42.636317Z,apcore-kit,0.2.0,0,0,https://github.com/apstack/apcore-kit,"APCore application toolkit: Core re-export plus Toolkit, MCP, A2A, and CLI integrations"
+2026-12-07T03:49:38.915206Z,qwen4-rs-core,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Core types, YAML server configuration, sampling parameters, and virtual model aliases for qwen4-rs"
+2026-12-07T03:49:42.757313Z,qwen4-rs-mlx-bridge,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Safe MLX runtime initialization, M5 NAX metallib verification, GPU claim locking, and memory controls for qwen4-rs"
+2026-12-07T03:49:45.832412Z,qwen4-rs-loader,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Qwen4-35B-A3B config parser, mixed-precision quantization metadata, safetensors loader, and checkpoint sanitizer"
+2026-12-07T03:49:59.334426Z,bald-pe-export-request,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T03:50:06.94213Z,qwen4-rs-tokenizer,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Zero-Python Qwen4 tokenizer, minijinja chat template, streaming tool/thinking parser, and llguidance grammar engine"
+2026-12-07T03:50:10.182236Z,qwen4-rs-kernels,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Custom Metal 4 and MSL compute kernels for Qwen4-35B-A3B (Gated DeltaNet recurrence, QSA Metal 4 tensor_ops sparse attention)"
+2026-12-07T03:50:38.510322Z,qwen4-rs-model,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Qwen4-35B-A3B (qwen4_moe) 40-layer hybrid forward graph, HybridModelCache, and zero-sync async decode loop"
+2026-12-07T03:51:19.833477Z,sloplint-grammar-php,0.1.1,0,0,https://github.com/gosuda/sloplint,"PHP grammar for tree-sitter, patched for sloplint"
+2026-12-07T03:53:24.838533Z,driftcheck-core,0.1.0,0,0,https://github.com/immutlex-dev/driftcheck,Deterministic Markdown doc-reference checks and shared rendering handlers
+2026-12-07T03:53:53.796166Z,driftcheck,0.1.0,0,0,https://github.com/immutlex-dev/driftcheck,"Check Markdown paths, symbol tokens, banned terms, and CLI help references"
+2026-12-07T03:53:59.913061Z,driftcheck-mcp,0.1.0,0,0,https://github.com/immutlex-dev/driftcheck,MCP server (stdio and Streamable HTTP) over shared driftcheck-core handlers
+2026-12-07T03:56:11.382735Z,hikvision-isapi,0.1.0,0,0,https://github.com/andriantp/hikvision-rs,"Blocking and async client for Hikvision cameras via ISAPI (digest auth, PTZ presets, snapshots)"
+2026-12-07T03:58:58.884457Z,laravel-imap-client,0.1.0,0,0,https://github.com/laravel-rust/crates,"IMAP for Laravel Rust: accounts from .env, folders, a query builder for messages, attachments, flags, IDLE with an imap:idle command and events, and in-memory mailboxes for tests"
+2026-12-07T04:00:03.288326Z,bald-pe-icf-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T04:00:47.510462Z,qwen4-rs-server,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Pure Rust Apple M5 Pro Qwen4-35B-A3B local inference server (OpenAI + Anthropic SSE, /v1/state/fork, llguidance)"
+2026-12-07T04:01:41.849878Z,sloplint-grammar-powershell,0.1.1,0,0,https://github.com/gosuda/sloplint,"A Powershell grammar for tree-sitter, patched for sloplint"
+2026-12-07T04:07:10.036456Z,oxblade-spaceless,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-spaceless,"Rust port of hedronium/spaceless-blade: remove whitespace between HTML tags with the @spaceless directive for oxblade. Community package, not affiliated with Laravel."
+2026-12-07T04:09:59.207122Z,bald-pe-implib-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T04:10:33.09404Z,prosopon,0.0.0,0,0,https://github.com/fulfilium/prosopon,"A framework for local-first applications: a program is a model, a pure step and a view. This release holds the name; the code follows."
+2026-12-07T04:10:53.015284Z,qwen4-rs-cli,0.1.0,0,0,https://github.com/tyrchen/qwen4-rs,"Unified `qwen4` CLI with automatic Hugging Face model downloads, local server + embedded Web UI, terminal chat, and hardware doctor"
+2026-12-07T04:12:01.034789Z,sloplint-grammar-python,0.1.1,0,0,https://github.com/gosuda/sloplint,"Python grammar for tree-sitter, patched for sloplint"
+2026-12-07T04:13:01.238504Z,laravel-dusk,0.1.0,0,0,https://github.com/laravel-rust/crates,"Browser tests for Laravel Rust: serves your application on a real port, drives Chrome, and gives you Dusk's browser API, pages, components and assertions"
+2026-12-07T04:16:38.35111Z,litz-spice,0.15.0,0,0,https://github.com/Litz-Sim/litz,"SPICE fidelity for Litz: Dune engine, PSpice dialect and vendor model libraries."
