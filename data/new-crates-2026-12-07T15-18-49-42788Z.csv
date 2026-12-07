@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T14:23:45.453516Z,pb-mapper-desktop-viewer,0.17.0,0,0,https://github.com/acking-you/pb-mapper,"The viewer of pb-mapper's remote desktop: a session with a host, its video sink, input and reconnection"
+2026-12-07T14:24:12.933615Z,bald-incremental-slots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T14:24:17.968975Z,cargo-acola,26.12.0,0,0,https://github.com/soylent-io/acola,"`cargo acola build`: Cargo on a remote Linux host against the local tree, without copying it"
+2026-12-07T14:25:40.058397Z,ferrum-anvil-runner,1.1.0,0,0,https://github.com/ferrum-edge/ferrum-anvil,"Collection runner: ordered request chains with datasets, extraction and assertions over the shared execution engine; JSON, JUnit XML and offline HTML reports"
+2026-12-07T14:26:02.08038Z,cortexa-aws-lex-models-v2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LEX-MODELS-V2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T14:27:42.999675Z,actr-mock-loran,0.11.0,0,0,https://github.com/Actrium/actrium,Mock loran server (WS signaling + HTTP Issuer + Publisher Registry) for Actr integration tests
+2026-12-07T14:28:30.451108Z,perceptloom,0.0.1,0,0,,PerceptLoom: DataOps and MLOps for perception data (name reservation; functional release to follow)
+2026-12-07T14:28:56.278492Z,curve448,0.1.0,0,0,https://github.com/aeeravsar/curve448,"no_std, zero-unsafe Rust implementation of Curve448 (X448, Ed448, Decaf448) formally verified in Lean 4"
+2026-12-07T14:30:01.07838Z,bald-riscv-eflags,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T14:30:39.630793Z,simple-starter-core,0.1.0,0,0,https://github.com/ruofeng611/simple-starter,"Runtime core for simple-starter: component model, dependency injection, plugin system, layered configuration and event system | simple-starter 运行时核心：组件模型、依赖注入、插件系统、分层配置与事件系统"
+2026-12-07T14:31:37.746225Z,simple-starter-web,0.1.0,0,0,https://github.com/ruofeng611/simple-starter,"Web plugin for simple-starter: Axum integration, automatic route collection and unified JSON responses | simple-starter Web 插件：Axum 集成、路由自动收集与统一 JSON 响应"
+2026-12-07T14:32:10.34805Z,simple-starter-schedule,0.1.0,0,0,https://github.com/ruofeng611/simple-starter,Scheduling plugin for simple-starter: declarative cron and fixed-interval jobs | simple-starter 定时任务插件：声明式 Cron 与固定间隔任务
+2026-12-07T14:32:29.817322Z,simple-starter-security,0.1.0,0,0,https://github.com/ruofeng611/simple-starter,"Security plugin for simple-starter: whitelist, user authentication and permission checks | simple-starter 安全插件：白名单放行、用户认证与权限校验"
+2026-12-07T14:34:44.323504Z,loran-packages,0.11.0,0,0,https://github.com/Actrium/actrium,Content-addressed .actr artifact hosting for Loran
+2026-12-07T14:35:40.231783Z,loran-publisher-registry,0.11.0,0,0,https://github.com/Actrium/actrium,Loran Publisher Registry - Publisher domain identity and signing keys
+2026-12-07T14:35:43.380061Z,fabric_system_codecs,0.1.1,0,0,https://github.com/Wyrdloom/FabricMedia,"Fabric Media's H.264, HEVC and AAC through the computer's own decoders: FFmpeg's libavcodec loaded at run time on Linux, Media Foundation on Windows, VideoToolbox and AudioToolbox on macOS."
+2026-12-07T14:35:43.599981Z,ferrum-anvil-app,1.1.0,0,0,https://github.com/ferrum-edge/ferrum-anvil,"Application services shared by the Anvil desktop shell and CLI: profiles, workspace tree, revisions, execution context building, history, portability"
+2026-12-07T14:35:45.460123Z,cortexa-aws-lex-runtime-service,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LEX-RUNTIME-SERVICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T14:36:18.112875Z,loran-issuer,0.11.0,0,0,https://github.com/Actrium/actrium,Actr Identity Service (Issuer) - ActrId registration and credential issuing
+2026-12-07T14:36:58.887803Z,loran-admin,0.11.0,0,0,https://github.com/Actrium/actrium,Admin control-plane implementation for loran nodes
+2026-12-07T14:37:03.551392Z,loran-sdk,0.11.0,0,0,https://github.com/Actrium/actrium,Unified public SDK facade for Loran control-plane APIs
+2026-12-07T14:37:24.724015Z,rose-eng,0.1.0,0,0,https://github.com/Thirtexe/Rose,"A blazing-fast, line-by-line logic-gates interpreter and engine written in Rust. Features custom gates, variables, and JSON output."
+2026-12-07T14:41:57.138159Z,bald-macho-symtab-events,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T14:45:44.496468Z,cortexa-aws-lex-runtime-v2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LEX-RUNTIME-V2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T14:45:46.63919Z,ferrum-anvil-cli,1.1.0,0,0,https://github.com/ferrum-edge/ferrum-anvil,"Headless Ferrum Anvil: send, run, export/import and inspect using the same engine as the desktop app"
+2026-12-07T14:48:39.755376Z,vaelx-laravel-config,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-laravel-config,Layered neotales-config integration and hot reload for Laravel Rust
+2026-12-07T14:48:56.121573Z,espial,0.3.1,0,0,https://github.com/hamza-gouda1/espial,Live quota monitor for every AI subscription account at once
+2026-12-07T14:48:56.796171Z,vaelx-laravel-dbapi,0.0.0-alpha.1,0,0,https://github.com/neotales/rs-vaelx-laravel-dbapi,"neotales-dbapi pools, migrations, models, and zero-sqlx session/cache/queue drivers for Laravel Rust"
+2026-12-07T14:50:04.513576Z,bald-pe-comdat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T14:50:36.058468Z,loran-server,0.11.0,0,0,https://github.com/Actrium/actrium,"Collection of WebRTC auxiliary servers including Signaling, STUN and TURN services"
+2026-12-07T14:54:28.448847Z,rndr_graph,0.9.0,0,0,https://github.com/EntasisLabs/rndr,Force-directed node-link graphs laid out headlessly and painted with rndr_paint on a pan and zoom surface
+2026-12-07T14:54:33.887557Z,rndr_view,0.9.0,0,0,https://github.com/EntasisLabs/rndr,Project typed view-tree nodes onto rndr widgets
+2026-12-07T14:54:39.315284Z,rndr_markdown,0.9.0,0,0,https://github.com/EntasisLabs/rndr,Lossless markdown concrete syntax tree for live editing
+2026-12-07T14:54:44.550704Z,rndr_markdown_ui,0.9.0,0,0,https://github.com/EntasisLabs/rndr,Retained live markdown editing surface
+2026-12-07T14:55:44.566055Z,cortexa-aws-license-manager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LICENSE-MANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T14:57:01.366036Z,inlinegit,0.2.0,0,0,https://github.com/ashidar/inlinegit,"Terminal UI for the git source control workflow: review, stage, commit, fetch, pull and push"
+2026-12-07T15:02:03.276515Z,image-generator-mcp,0.1.0,0,0,https://github.com/endrik-exe/image-generator,Local Rust CLI hosting a stdio MCP server that generates one verified project-local image via OpenRouter
+2026-12-07T15:03:25.632963Z,bald-pe-gnu-directives,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T15:05:47.165611Z,mpp-reader,0.1.0,0,0,https://github.com/DHTMLX/mpp-reader,"Read Microsoft Project .mpp files: tasks, resources, assignments, dependencies, calendars and custom fields"
+2026-12-07T15:05:50.80586Z,cortexa-aws-license-manager-linux-subscriptions,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LICENSE-MANAGER-LINUX-SUBSCRIPTIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T15:09:59.959046Z,bald-pe-pdb,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T15:11:50.196464Z,briefkasten,0.1.0,0,0,https://github.com/mateffy/briefkasten,"The briefkasten client: receive verified webhook events from a briefkasten gateway over a WebSocket or SSE, with delivery receipts."
+2026-12-07T15:15:40.792467Z,cortexa-aws-license-manager-user-subscriptions,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS LICENSE-MANAGER-USER-SUBSCRIPTIONS service client and resource abstractions for cortexa-rust-aws.
