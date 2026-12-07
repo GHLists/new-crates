@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T07:20:01.071718Z,bald-pe-implib,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T07:25:34.372176Z,cortexa-aws-identitystore,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IDENTITYSTORE service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T07:26:48.696718Z,slug4rust-core,0.0.1,0,0,https://github.com/umbgtt10/slug4rust,"The counting behind cargo-slug4rust: the instructions a Rust codebase executes under fixed load profiles, by scope, held to a budget. In development: this release reserves the name."
+2026-12-07T07:27:08.505586Z,slug4rust-host,0.0.1,0,0,https://github.com/umbgtt10/slug4rust,The host's side of cargo-slug4rust: the counters a hosted profile target can read. In development: this release reserves the name.
+2026-12-07T07:27:12.18675Z,slug4rust-board,0.0.1,0,0,https://github.com/umbgtt10/slug4rust,The microcontroller's side of cargo-slug4rust: the counts a profile run on a board reports. In development: this release reserves the name.
+2026-12-07T07:27:14.701791Z,cargo-slug4rust,0.0.1,0,0,https://github.com/umbgtt10/slug4rust,"A cargo subcommand that holds a Rust codebase to instruction budgets: the instructions each fixed load profile executes, by scope, counted deterministically. In development: this release reserves the…"
+2026-12-07T07:27:36.054817Z,mcpgrader,0.2.0-alpha.4,0,0,https://github.com/pureartisan/mcpgrader,"Test, lint and grade MCP (Model Context Protocol) servers A to F, offline"
+2026-12-07T07:28:35.644771Z,geirs-lang-java,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Java language plugin: naming, type mapping, Maven project, Jackson models, java.net.http client"
+2026-12-07T07:28:39.46823Z,geirs-lang-kotlin,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Kotlin language plugin (JVM and Android): naming, type mapping, Gradle module, kotlinx.serialization models"
+2026-12-07T07:28:43.908041Z,geirs-lang-python,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Python language plugin: naming, type mapping, pyproject project, pydantic v2 models"
+2026-12-07T07:28:47.945788Z,geirs-lang-rust,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Rust language plugin: naming, type mapping, Cargo project, serde models"
+2026-12-07T07:28:51.413778Z,geirs-lang-swift,0.1.0,0,0,https://github.com/geirs-dev/geirs,"Swift language plugin: naming, type mapping, SwiftPM package, Codable models"
+2026-12-07T07:29:40.166321Z,menhera-weathermap,0.1.0,0,0,https://github.com/menhera-org/menhera-weathermap,Generate SVG network weathermaps from Prometheus interface counters
+2026-12-07T07:30:00.00604Z,bald-script-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T07:35:49.394052Z,cortexa-aws-imagebuilder,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IMAGEBUILDER service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T07:39:33.925374Z,setpoint,0.0.0,0,0,https://github.com/ztripez/setpoint,An embeddable control plane for desired state and continuous reconciliation
+2026-12-07T07:39:36.236293Z,setpoint-inputs,0.0.0,0,0,https://github.com/ztripez/setpoint,Revision-tracked read-only inputs for Setpoint controllers
+2026-12-07T07:39:37.849499Z,setpoint-server,0.0.0,0,0,https://github.com/ztripez/setpoint,"Typed local REST, SSE, and MCP hosting for Setpoint resources"
+2026-12-07T07:40:00.970529Z,bald-wasm-code-relocs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T07:41:26.882897Z,geirs-lang-typescript,0.1.0,0,0,https://github.com/geirs-dev/geirs,"TypeScript language plugin: naming, type mapping, an ESM npm package, plain models, a fetch client"
+2026-12-07T07:42:20.101748Z,talyon-studies,0.1.0,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: pure deterministic chart studies, volume profiles (VPVR/FRVP), TPO market profile, CVD, and Renko/Range bars"
+2026-12-07T07:42:23.780098Z,talyon-alerts,0.1.0,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: deterministic price, trendline/ray cross, zone touch, and indicator-cross alert engine"
+2026-12-07T07:42:26.277171Z,talyon-propguard,0.1.0,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: deterministic account and prop-firm risk guardrails (daily/trailing drawdown, consistency, news blackout)"
+2026-12-07T07:42:29.129568Z,talyon-analytics,0.1.0,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: deterministic MAE/MFE excursion analytics, session heatmaps, and zero-lookahead multi-timeframe replay"
+2026-12-07T07:42:31.765166Z,talyon-sizing,0.1.0,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: deterministic multi-asset position sizing, risk math, margin guard, split-entry ladders, and TP planners"
+2026-12-07T07:43:29.334686Z,ohos-mindspore-lite-sys,0.1.0,0,0,,OpenHarmony's mindspore lite sys binding for rust
+2026-12-07T07:43:38.18223Z,ohos-mindspore-lite-binding,0.1.0,0,0,,Safe Rust bindings for OpenHarmony MindSpore Lite Kit
+2026-12-07T07:45:45.267356Z,cortexa-aws-inspector,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS INSPECTOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T07:46:42.73762Z,tesseract-core,5.5.3-0,0,0,https://tangled.org/hammerklavier.tngl.sh/tesseract-rust,"Pure-Rust implementation of the Tesseract OCR engine (LSTM), API-compatible in semantics with tesseract 5"
+2026-12-07T07:46:44.465829Z,geirs-registry,0.1.0,0,0,https://github.com/geirs-dev/geirs,The static registry of compiled-in plugins
+2026-12-07T07:46:53.199575Z,tesseract-cli,5.5.3-0,0,0,https://tangled.org/hammerklavier.tngl.sh/tesseract-rust,Tesseract-compatible command line interface backed by the pure-Rust tesseract-core engine
+2026-12-07T07:49:45.620352Z,acdevd,0.5.0,0,0,https://github.com/0x00-Community/acdev,"The guest device daemon of the acdev emulator, and the host's vsock relay to it: only std"
+2026-12-07T07:50:03.031149Z,bald-wasm-compress,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T07:50:29.484357Z,convcommit-core,0.1.0,0,0,https://github.com/rolandjitsu/convcommit,Core parser and validator for Conventional Commits and imperative mood
+2026-12-07T07:50:37.082353Z,convcommit,0.1.0,0,0,https://github.com/rolandjitsu/convcommit,CLI for verifying Conventional Commits and present-tense imperative subjects
+2026-12-07T07:51:06.085102Z,acdev-agent,0.1.0,0,0,https://github.com/0x00-Community/acdev,acdev's agent in the guest: the dev socket's line protocol over the session manager's dev hooks and a dev-level acompositor connection
+2026-12-07T07:51:16.43073Z,talyon-copier,0.1.0,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: deterministic multi-account trade copier with per-follower risk scaling, symbol aliasing, and slippage caps"
+2026-12-07T07:51:25.065815Z,acdevtool,0.1.0,0,0,https://github.com/0x00-Community/acdev,"acdev's host helper: relay (stdin and stdout to a Unix socket, for Windows where Node cannot reach one), view (the window on a QEMU guest's D-Bus display) and fit (resize QEMU's window on Windows onc…"
+2026-12-07T07:51:30.017402Z,acdev-cli,2.1.0,0,0,https://github.com/0x00-Community/acdev,Shared host and guest command dispatch for acdev
+2026-12-07T07:53:13.938389Z,eave,0.1.0,0,0,https://github.com/casonadams/eave,A Git-backed dotfile manager compatible with yadm repositories
+2026-12-07T07:54:00.50184Z,tessaly_math,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,"Math types for Tessaly, built on `glam`, plus SIMD helpers."
+2026-12-07T07:54:43.077874Z,tessaly_assets,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,"Asset pipeline: glTF import, cooking to platform formats, streaming and hot-reload."
+2026-12-07T07:54:48.51704Z,tessaly_core,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,Foundation types shared by every Tessaly crate: profiling hooks and file watching.
+2026-12-07T07:54:58.304965Z,tessaly_jobs,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,Work-stealing job system with priorities and frame pipelining.
+2026-12-07T07:55:28.22079Z,tessaly_ecs,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,"Archetype entity-component-system: storage, queries, schedules and serialization."
+2026-12-07T07:55:39.447566Z,cortexa-aws-inspector-scan,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS INSPECTOR-SCAN service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T07:56:26.832476Z,p2p-tunnel-core,0.1.0,0,0,https://github.com/J1a-Ha0/p2p-tunnel-core,"NAT traversal and UDP hole-punching engine: STUN classification, predictive punching, multi-socket transport, and QUIC/KCP tunnels over punched paths."
+2026-12-07T07:57:16.090226Z,whatsapp-flows-crypto,0.1.0,0,0,https://github.com/kerustudio/whatsapp-flows-crypto-rs,"Encryption, decryption and request signature verification for WhatsApp Flows data endpoints."
+2026-12-07T07:58:57.641533Z,geirs,0.1.0,0,0,https://github.com/geirs-dev/geirs,OpenAPI 3.0/3.1 client generator
+2026-12-07T08:00:03.06986Z,bald-wasm-global-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T08:00:56.738768Z,laravel-whatsapp-flows-crypto,0.1.0,0,0,https://github.com/kerustudio/whatsapp-flows-crypto-rs,"Laravel for Rust integration for WhatsApp Flows data endpoints: verification, decryption and encrypted responses."
+2026-12-07T08:02:08.860328Z,laravel-rust-oauth,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-oauth,"An OAuth 2.1 authorization server for Laravel for Rust applications, so that agents sign in to MCP without copying a token."
+2026-12-07T08:04:25.079407Z,tessaly_anim,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,"Animation: keyframe sampling, players and crossfades."
+2026-12-07T08:05:20.404865Z,tweetctl,0.9.0,0,0,https://github.com/Super1Windcloud/twitter-rs,"Read and manage posts, timelines, and bookmarks on X from your terminal"
+2026-12-07T08:05:50.975586Z,cortexa-aws-inspector2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS INSPECTOR2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T08:09:02.506507Z,ramshared-vram,1.0.7,0,0,https://github.com/emersonbusson/vramshared,"VRAM budget telemetry, GPU slab pool accounting, and provider-neutral contracts for vRamShared"
+2026-12-07T08:09:14.18553Z,ramshared-tier,1.0.7,0,0,https://github.com/emersonbusson/vramshared,"Three-tier memory cascade drain headroom, reserve budgets, and eviction policy math for vRamShared"
+2026-12-07T08:09:25.738874Z,ramshared-integrity,1.0.7,0,0,https://github.com/emersonbusson/vramshared,"End-to-end 4 KiB block checksumming, epoch fencing, and integrity verification for vRamShared"
+2026-12-07T08:09:36.892314Z,ramshared-uring,1.0.7,0,0,https://github.com/emersonbusson/vramshared,Linux io_uring and ublk control-plane helpers for vRamShared block storage
+2026-12-07T08:09:48.762336Z,ramshared-broker,1.0.7,0,0,https://github.com/emersonbusson/vramshared,Bounded multi-consumer VRAM lease arbiter and fencing epoch protocol for vRamShared
+2026-12-07T08:09:58.431877Z,bald-wasm-input-relocs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T08:11:36.953933Z,vulpine,0.0.1,0,0,https://github.com/voidfab/vulpine-gpui,Vulpine: a self-hosted voice assistant and its GPUI visuals libraries (name held; code to follow).
+2026-12-07T08:11:38.047098Z,vulpine-gpui,0.0.1,0,0,https://github.com/voidfab/vulpine-gpui,"The vulpine-gpui visuals libraries for GPUI: surfaces, motion, looks, components and 3D scenes (name held; code to follow)."
+2026-12-07T08:15:37.993952Z,tessaly_audio,1.0.0,0,0,https://github.com/DrummingBird1/tessaly,Audio mixer and spatial audio.
+2026-12-07T08:15:40.41897Z,cortexa-aws-interconnect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS INTERCONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T08:16:15.774158Z,build-intent,0.0.0,0,0,https://github.com/chippers/build-intent,"Tell cargo what a build script uses, so reruns track real changes."
