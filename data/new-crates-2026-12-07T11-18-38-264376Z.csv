@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T10:22:48.02756Z,mogambo,0.0.0,0,0,https://github.com/mogambo-studio/mogambo,"Mogambo, an open-source 3D CAD system. Early development; this release reserves the name."
+2026-12-07T10:25:35.874824Z,rattle-protocol,0.1.0,0,0,https://github.com/GrokPub/all-in-one,GrokPub HTTP contract types for the content service
+2026-12-07T10:25:44.095692Z,cortexa-aws-iottwinmaker,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IOTTWINMAKER service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T10:25:57.733017Z,rattle-ingest,0.1.0,0,0,https://github.com/GrokPub/all-in-one,GrokPub content ingest push SDK for POST /api/v1/webhooks/push
+2026-12-07T10:26:35.569168Z,laravel-moamalat-pay,0.1.0,0,0,https://github.com/MElkmeshi/laravel-moamalat-pay-rust,"Moamalat (Libya) payment gateway: Lightbox secure hashes, transaction lookup, refunds and notification verification, with an optional Laravel for Rust service provider"
+2026-12-07T10:28:48.627826Z,weavon-latex-reader-core,0.3.0,0,0,https://github.com/weavon/weavon,"Hot LaTeX tokenizer, token stream, and inline parser core for Weavon (internal crate of Weavon; no semver stability guarantee)"
+2026-12-07T10:30:00.877477Z,bald-pe-input-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T10:30:22.885867Z,cleanco-rs,0.1.0,0,0,https://github.com/TrilokD/cleanco-rs,"Unofficial, compatibility-first, native Rust port of the Python Cleanco library (v2.3)"
+2026-12-07T10:33:42.868733Z,ferris-idea,0.0.2,0,0,https://github.com/DamienDrash/ferris-idea,"Early preview: the Rust library of Ferris IDEA, calling its capabilities over the ferris-idea program (re-exports ferris-idea-sdk; the API will change)"
+2026-12-07T10:35:56.206014Z,cortexa-aws-ivs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IVS service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T10:37:41.763905Z,boltz-isa,0.1.0,0,0,https://github.com/DomnicAmalan/boltzos,"no_std 64-bit Binary Quantum Kernel ISA (QBIN), Virtual-Z, 2-bit Pauli Frame, and Reversible Binary Oracle compiler"
+2026-12-07T10:37:45.084241Z,boltz-kernel,0.1.0,0,0,https://github.com/DomnicAmalan/boltzos,"no_std Quantum+Thermal OS microkernel: QMMU virtual-to-physical qubit allocator, crosstalk guard zones, and spatio-temporal scheduler"
+2026-12-07T10:37:46.616229Z,boltz-vm,0.1.0,0,0,https://github.com/DomnicAmalan/boltzos,"BoltzVM: Full Quantum Virtual Machine with two-pass QBIN assembler, branching/subroutines, Repeat-Until-Success loops, step debugger, and noisy hardware backends"
+2026-12-07T10:37:49.972562Z,boltz-runtime,0.1.0,0,0,https://github.com/DomnicAmalan/boltzos,BoltzOS QDriver HAL & Quantum/Thermal Runtime powered by qtherm physics
+2026-12-07T10:37:52.236136Z,boltz-shell,0.1.0,0,0,https://github.com/DomnicAmalan/boltzos,Interactive BoltzOS Quantum+Thermal Operating System Shell (`bsh`)
+2026-12-07T10:39:29.861695Z,weavon-tagsoup-core,0.3.0,0,0,https://github.com/weavon/weavon,Hot compact HTML tag lexer for weavon-tagsoup (internal crate of Weavon; no semver stability guarantee)
+2026-12-07T10:40:01.276457Z,bald-pe-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T10:45:25.155868Z,hwmedia,0.1.0,0,0,https://github.com/v0l/hwmedia,"Hardware media encode and decode behind one small submit and poll API, backend chosen at run time"
+2026-12-07T10:45:39.75425Z,cortexa-aws-ivs-realtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IVS-REALTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T10:47:18.649629Z,fieldlink-events,0.4.0,0,0,https://github.com/hupe1980/fieldlink,"The CloudEvents types fieldlink sends: name, schema URI, data classification and personal data per type, with an optional strict envelope. no_std, no dependencies by default."
+2026-12-07T10:47:37.684487Z,fieldlink-service,0.4.0,0,0,https://github.com/hupe1980/fieldlink,"The kit a fieldlink daemon is built from: configuration, the clock, bearer tokens and access tokens, problems, the event table and envelope, idempotency, the operations listener with probes and metri…"
+2026-12-07T10:49:17.866483Z,weavon-markdown-core,0.3.0,0,0,https://github.com/weavon/weavon,"Hot Pandoc Markdown block, pipe-table, and inline parser core for Weavon (internal crate of Weavon; no semver stability guarantee)"
+2026-12-07T10:53:58.102751Z,bald-cache-placement,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T10:55:36.89064Z,cortexa-aws-ivschat,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS IVSCHAT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T10:59:05.703679Z,weavon-html-reader-cold,0.3.0,0,0,https://github.com/weavon/weavon,"Cold HTML reader helpers (Google Docs normalization, readability, URI resolution) for Weavon (internal crate of Weavon; no semver stability guarantee)"
+2026-12-07T11:01:31.630414Z,rustyphoenixserializerderive,3.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/serialize-io/RustyPhoenixSerializerDerive,Define the **proc-macro** necessary for the implementation of RustyPhoenixDataStream
+2026-12-07T11:03:55.290561Z,gitforgeops,1.1.0,0,0,https://github.com/ferrum-edge/ferrum-edge-git-forge-ops,GitOps workflow for managing Ferrum Edge gateway configuration via pull requests
+2026-12-07T11:05:48.352834Z,cortexa-aws-kafka,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KAFKA service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T11:05:57.061249Z,bald-jobserver,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T11:07:03.232668Z,minigun-macros,0.0.2,0,0,https://github.com/soren-n/minigun-rs,Procedural macros for minigun: #[prop] and derive(Generate)
+2026-12-07T11:09:14.647001Z,either-rpit,0.1.0,0,0,https://github.com/A4-Tacks/either-rpit-rs,"Helpers for Either<impl Trait, Either<impl Trait, impl Trait>> ..."
+2026-12-07T11:09:52.999637Z,honeyporter,0.1.0,0,0,https://github.com/Uekue/honeyporter-rs/,Minimal TCP honeypot that logs every connection for fail2ban
+2026-12-07T11:11:27.302053Z,bald-script-early,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T11:12:03.128376Z,duya-protocol,0.1.0,0,0,https://github.com/lava-chen/duya,"Wire protocol frames, payloads, and schemas for the Duya microkernel."
+2026-12-07T11:15:04.198512Z,inertiaui-modal,0.1.0-beta.1,0,0,https://github.com/inertiaui/modal,"Inertia Modal for Laravel Rust: open routes in Vue and React modals and slideovers, with a base URL for direct visits. The Laravel Rust counterpart of inertiaui/modal."
+2026-12-07T11:15:39.462291Z,cortexa-aws-kafkaconnect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS KAFKACONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-07T11:16:49.407129Z,dump-and-die,0.1.0,0,0,https://github.com/zfhassaan/dump-and-die,"DUMPKIN by zfhassaan — dump and die for Laravel for Rust. PHP-style dd() and dump() for arrays, maps, JSON, and calculations."
+2026-12-07T11:17:38.390531Z,tauri-plugin-barrel-kit,0.1.0-beta.1,0,0,https://github.com/barrelsystems/sdk-tauri,Barrel's release-intelligence SDK for Tauri apps.
