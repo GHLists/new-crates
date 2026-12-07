@@ -8,64 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:19 UTC
+## Latest list — 2026-12-07 01:20 UTC
 
-New crates published between 2026-12-06 23:19 UTC and 2026-12-07 00:19 UTC.
+New crates published between 2026-12-07 00:19 UTC and 2026-12-07 01:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-07T00-19-03-228666Z.csv)
+[Full CSV](data/new-crates-2026-12-07T01-20-05-358779Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-06 23:20:02 | [bald-script-decls](https://crates.io/crates/bald-script-decls) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 23:21:44 | [esr-client-sdk](https://crates.io/crates/esr-client-sdk) | 1.1.0 | 0 | Typed settings and secrets from env-plane: asks the local esr agent, lets .env… |
-| 2026-12-06 23:23:51 | [leptoskit_wire](https://crates.io/crates/leptoskit_wire) | 0.0.0 | 0 | Schema-aware, adaptive columnar binary wire format for Rust and multi-language… |
-| 2026-12-06 23:24:26 | [geirs-config](https://crates.io/crates/geirs-config) | 0.1.0 | 0 | The geirs.toml configuration schema |
-| 2026-12-06 23:24:32 | [geirs-core](https://crates.io/crates/geirs-core) | 0.1.0 | 0 | Core types of geirs: the language-neutral IR of an OpenAPI document, diagnostic… |
-| 2026-12-06 23:24:37 | [geirs-openapi](https://crates.io/crates/geirs-openapi) | 0.1.0 | 0 | OpenAPI 3.0/3.1 loader: JSON/YAML into a typed model with JSON pointers |
-| 2026-12-06 23:24:42 | [geirs-normalize](https://crates.io/crates/geirs-normalize) | 0.1.0 | 0 | Normalizer passes: OpenAPI document → geirs IR |
-| 2026-12-06 23:25:05 | [geirs-plugin](https://crates.io/crates/geirs-plugin) | 0.1.0 | 0 | Plugin contracts, emission context, templates and the file writer |
-| 2026-12-06 23:25:21 | [nativeview-ui](https://crates.io/crates/nativeview-ui) | 0.1.0-rc.1 | 0 | Accessible OKLCH-themed cross-platform UI component library for Native View Eng… |
-| 2026-12-06 23:28:55 | [laravel-salesforce](https://crates.io/crates/laravel-salesforce) | 0.1.1 | 0 | Salesforce REST API client for Laravel Rust: OAuth sign-in flows, SOQL queries… |
-| 2026-12-06 23:30:00 | [bald-script-dot](https://crates.io/crates/bald-script-dot) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 23:30:56 | [axvora](https://crates.io/crates/axvora) | 0.1.0 | 0 | A composable Rust application framework built on Axum. |
-| 2026-12-06 23:32:42 | [tenschat](https://crates.io/crates/tenschat) | 0.4.0 | 0 | Chat templates for language models, rendered safely as transformers renders the… |
-| 2026-12-06 23:33:21 | [temps-time](https://crates.io/crates/temps-time) | 6.1.0 | 0 | time crate integration for temps - time and date parsing library |
-| 2026-12-06 23:35:13 | [nativeview-docs](https://crates.io/crates/nativeview-docs) | 0.1.0-rc.1 | 0 | Fumadocs-inspired documentation shell framework with search, sidebar, TOC, and… |
-| 2026-12-06 23:35:26 | [geirs-lang-go](https://crates.io/crates/geirs-lang-go) | 0.1.0 | 0 | Go language plugin: naming, type mapping, go.mod, encoding/json/v2 models |
-| 2026-12-06 23:40:02 | [bald-script-fold](https://crates.io/crates/bald-script-fold) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 23:42:10 | [axvora-cli](https://crates.io/crates/axvora-cli) | 0.1.0 | 0 | Command-line developer tools for AXVORA. |
-| 2026-12-06 23:45:11 | [nativeview-ssr](https://crates.io/crates/nativeview-ssr) | 0.1.0-rc.1 | 0 | Dedicated LocalSet streaming SSR orchestrator uniting nativeview-view ReactiveS… |
-| 2026-12-06 23:45:40 | [lopatnov-conduit-udp](https://crates.io/crates/lopatnov-conduit-udp) | 2.5.0 | 0 | UDP datagram proxy config + implementation for conduit's feature-driven workspa… |
-| 2026-12-06 23:47:50 | [urepo-api](https://crates.io/crates/urepo-api) | 202612.5.0 | 0 | The six primitives of urepo, the questions of its four extension points, and th… |
-| 2026-12-06 23:48:22 | [urepo-lang-rust-cargo](https://crates.io/crates/urepo-lang-rust-cargo) | 202612.5.0 | 0 | The language extension of urepo for Cargo workspaces |
-| 2026-12-06 23:48:26 | [urepo-lang-python-uv](https://crates.io/crates/urepo-lang-python-uv) | 202612.5.0 | 0 | The language extension of urepo for uv workspaces |
-| 2026-12-06 23:48:32 | [urepo-lang-js-npm](https://crates.io/crates/urepo-lang-js-npm) | 202612.5.0 | 0 | The language extension of urepo for npm and pnpm |
-| 2026-12-06 23:48:34 | [urepo-deploy-railway](https://crates.io/crates/urepo-deploy-railway) | 202612.5.0 | 0 | The deploy extension of urepo for Railway |
-| 2026-12-06 23:49:03 | [mgrs-tile](https://crates.io/crates/mgrs-tile) | 0.1.0 | 0 | MGRS 100 km grid square of a WGS84 point (e.g. "30TXQ"), the tile naming used b… |
-| 2026-12-06 23:49:18 | [cog-window](https://crates.io/crates/cog-window) | 0.1.0 | 0 | Read pixel windows from Cloud Optimized GeoTIFFs (COG) over HTTP range requests… |
-| 2026-12-06 23:55:12 | [nativeview-sync-server](https://crates.io/crates/nativeview-sync-server) | 0.1.0-rc.1 | 0 | Live multiplayer & unified SDUI server (`SyncWireServer`, `RoomRegistry`, `UiHo… |
-| 2026-12-06 23:57:41 | [buildpool](https://crates.io/crates/buildpool) | 0.2.0 | 0 | Remote build execution pool and HTTP controller client |
-| 2026-12-06 23:57:43 | [bald-timing](https://crates.io/crates/bald-timing) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-06 23:59:25 | [ffkitty](https://crates.io/crates/ffkitty) | 0.1.0 | 0 | Play videos in terminals with Kitty graphics |
-| 2026-12-06 23:59:27 | [fftv](https://crates.io/crates/fftv) | 0.1.0 | 0 | Browse and play IPTV channels in Kitty-compatible terminals |
-| 2026-12-06 23:59:42 | [laravel-dynamodb](https://crates.io/crates/laravel-dynamodb) | 0.1.0 | 0 | DynamoDB models for Laravel Rust: serde structs as items, a query builder that… |
-| 2026-12-06 23:59:59 | [bald-wasm-types](https://crates.io/crates/bald-wasm-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 00:02:27 | [nameplate-core](https://crates.io/crates/nameplate-core) | 0.1.0 | 0 | The domain of the nameplate asset register: the Eichfrist with its Herleitung,… |
-| 2026-12-07 00:05:12 | [nativeview-sync-web](https://crates.io/crates/nativeview-sync-web) | 0.1.0-rc.1 | 0 | Sans-I/O browser WebSocket/WebTransport framing driver and minimal-WASM browser… |
-| 2026-12-07 00:06:16 | [prev](https://crates.io/crates/prev) | 0.1.0 | 0 | Side-by-side terminal Preview for coding agents and humans — images, PDFs, Mark… |
-| 2026-12-07 00:09:30 | [laravel-kafka](https://crates.io/crates/laravel-kafka) | 0.1.0 | 0 | Apache Kafka for Laravel Rust: publish messages with a fluent builder, consume… |
-| 2026-12-07 00:10:03 | [bald-aarch64-auth-relr](https://crates.io/crates/bald-aarch64-auth-relr) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-07 00:11:21 | [oxiscope-ingest](https://crates.io/crates/oxiscope-ingest) | 0.1.0 | 0 | OTLP HTTP and Sentry Envelope v1 ingestion, trace normalization, and log cluste… |
-| 2026-12-07 00:11:26 | [oxiscope-catalog](https://crates.io/crates/oxiscope-catalog) | 0.1.0 | 0 | SQLite WAL storage, APM rollups, aggregate trace trees, and log indexing for Ox… |
-| 2026-12-07 00:11:41 | [oxiscope-mcp](https://crates.io/crates/oxiscope-mcp) | 0.1.0 | 0 | Model Context Protocol (MCP) server tools, resources, and prompts for Oxiscope. |
-| 2026-12-07 00:11:55 | [oxiscope-cli](https://crates.io/crates/oxiscope-cli) | 0.1.0 | 0 | Dual-mode local and remote CLI library for Oxiscope error tracking, APM, and lo… |
-| 2026-12-07 00:12:04 | [mln-rs-style-derive](https://crates.io/crates/mln-rs-style-derive) | 0.0.24 | 0 | Part of mln-rs, a MapLibre map renderer written in Rust. Depend on mln-rs inste… |
-| 2026-12-07 00:12:10 | [oxiscope](https://crates.io/crates/oxiscope) | 0.1.0 | 0 | Agent-native error tracking, deep APM, and structured logs. One binary, one SQL… |
-| 2026-12-07 00:12:49 | [mln-rs-gltf](https://crates.io/crates/mln-rs-gltf) | 0.0.24 | 0 | A layer plugin for mln-rs that renders 3D glTF/GLB models at points of a geomet… |
-| 2026-12-07 00:13:03 | [mln-rs-projections](https://crates.io/crates/mln-rs-projections) | 0.0.24 | 0 | Custom planar CRS projection plugins for mln-rs: EPSG:3413, EPSG:4326, and plan… |
-| 2026-12-07 00:15:12 | [nativeview](https://crates.io/crates/nativeview) | 0.1.0-rc.1 | 0 | Cross-platform Rust UI engine with native OS hosts, Skia GPU rendering, Web DOM… |
-| 2026-12-07 00:18:54 | [cadr-mesh](https://crates.io/crates/cadr-mesh) | 0.5.0 | 0 | Half-edge triangle mesh repair, quadric error metric decimation, exact mesh Boo… |
-| 2026-12-07 00:18:56 | [cadr-subd](https://crates.io/crates/cadr-subd) | 0.5.0 | 0 | Catmull-Clark subdivision surfaces with semi-sharp creases, exact limit evaluat… |
+| 2026-12-07 00:19:26 | [calibr-frame](https://crates.io/crates/calibr-frame) | 0.4.0 | 0 | Structural steel profile catalog, 3D wireframe frame/weldment solid generator,… |
+| 2026-12-07 00:19:29 | [calibr-accel](https://crates.io/crates/calibr-accel) | 0.4.0 | 0 | Deterministic conditional rules engine and mechanical engineering design accele… |
+| 2026-12-07 00:19:34 | [calibr-mbd](https://crates.io/crates/calibr-mbd) | 0.4.0 | 0 | Rigid-body multi-body dynamics (RK4 DAE solver, joint reactions) and collision-… |
+| 2026-12-07 00:19:58 | [bald-android-relocs](https://crates.io/crates/bald-android-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 00:21:22 | [fafa-cli](https://crates.io/crates/fafa-cli) | 0.1.0 | 0 | A developer toolbox command-line tool |
+| 2026-12-07 00:22:36 | [ntfysend](https://crates.io/crates/ntfysend) | 1.0.0 | 0 | A 'ntfy send' clone in Rust. My workaround for the official client's fallback t… |
+| 2026-12-07 00:23:53 | [elench-core](https://crates.io/crates/elench-core) | 0.1.1 | 0 | Types of the Elench memory engine: node ids, the evidence graph and the rule ba… |
+| 2026-12-07 00:23:55 | [elench-solver](https://crates.io/crates/elench-solver) | 0.1.1 | 0 | Selects the context.lock of the Elench memory engine with Weighted MaxSAT |
+| 2026-12-07 00:23:56 | [elench-store](https://crates.io/crates/elench-store) | 0.1.1 | 0 | Stored generations and the API cache of the Elench memory engine |
+| 2026-12-07 00:23:58 | [elench-runtime](https://crates.io/crates/elench-runtime) | 0.1.1 | 0 | The Elench memory engine: ingest, lazy recompute, context lock, rule evolution… |
+| 2026-12-07 00:24:00 | [elench-mcp](https://crates.io/crates/elench-mcp) | 0.1.1 | 0 | Model Context Protocol server for the Elench memory engine |
+| 2026-12-07 00:26:20 | [urepo-deploy-wrangler](https://crates.io/crates/urepo-deploy-wrangler) | 202612.5.0 | 0 | The deploy extension of urepo for Cloudflare Workers |
+| 2026-12-07 00:26:25 | [urepo-deploy-pulumi](https://crates.io/crates/urepo-deploy-pulumi) | 202612.5.0 | 0 | The deploy extension of urepo for Pulumi |
+| 2026-12-07 00:26:40 | [urepo-forge-github](https://crates.io/crates/urepo-forge-github) | 202612.5.0 | 0 | The forge extension of urepo for GitHub |
+| 2026-12-07 00:26:41 | [ferroq-storage-sqlite](https://crates.io/crates/ferroq-storage-sqlite) | 0.2.0 | 0 | Embedded SQLite WAL storage backend for Ferroq background job engine |
+| 2026-12-07 00:26:43 | [urepo-services-compose](https://crates.io/crates/urepo-services-compose) | 202612.5.0 | 0 | The services extension of urepo for Docker Compose |
+| 2026-12-07 00:26:52 | [gpui-pre-d3d11](https://crates.io/crates/gpui-pre-d3d11) | 0.3.15 | 0 | Zed's `gpui_d3d11` crate (gpui-pre snapshot of zed@344bcda) |
+| 2026-12-07 00:28:06 | [nomac](https://crates.io/crates/nomac) | 0.2.1 | 0 | Agent-friendly CLI for the x86Sim iOS simulator on Linux |
+| 2026-12-07 00:30:03 | [bald-args-pe](https://crates.io/crates/bald-args-pe) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 00:35:39 | [ferroq-storage-redis](https://crates.io/crates/ferroq-storage-redis) | 0.2.0 | 0 | Redis / Valkey storage backend with atomic Lua scripts for Ferroq |
+| 2026-12-07 00:39:15 | [bt-classic](https://crates.io/crates/bt-classic) | 0.0.4 | 0 | Main entry point: Sans-IO composed facade for Bluetooth Classic profiles |
+| 2026-12-07 00:39:59 | [bald-codeview-reindex](https://crates.io/crates/bald-codeview-reindex) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 00:41:34 | [ferroq-storage-postgres](https://crates.io/crates/ferroq-storage-postgres) | 0.2.0 | 0 | PostgreSQL storage backend with FOR UPDATE SKIP LOCKED and LISTEN/NOTIFY for Fe… |
+| 2026-12-07 00:44:30 | [agent-iphone-protocol](https://crates.io/crates/agent-iphone-protocol) | 0.2.0 | 0 | CoreDevice, RemotePairing, USB/Wi-Fi userspace tunnel, HID, DisplayService, HEV… |
+| 2026-12-07 00:45:05 | [agent-iphone-vision](https://crates.io/crates/agent-iphone-vision) | 0.2.0 | 0 | OCR engine trait (macOS Apple Vision, Tesseract, optional ONNX), Cobalt Set-of-… |
+| 2026-12-07 00:47:11 | [rustjx](https://crates.io/crates/rustjx) | 0.1.0 | 0 | Render React applications on a native Rust server with routing, metadata, and c… |
+| 2026-12-07 00:47:15 | [agent-iphone-core](https://crates.io/crates/agent-iphone-core) | 0.2.0 | 0 | Embeddable async SoT crate for physical iOS 27+ control: PhoneClient, control l… |
+| 2026-12-07 00:49:39 | [broker-wire-codec](https://crates.io/crates/broker-wire-codec) | 0.1.0 | 0 | Offline binary wire-protocol codecs for direct retail broker sessions |
+| 2026-12-07 00:49:40 | [agent-iphone-mcp](https://crates.io/crates/agent-iphone-mcp) | 0.2.0 | 0 | Reusable MCP JSON-RPC 2.0 stdio server exposing all 25 phone_* tools with compi… |
+| 2026-12-07 00:50:03 | [broker-wire-fix](https://crates.io/crates/broker-wire-fix) | 0.1.0 | 0 | Zero-dependency FIX 4.4 / 5.0 SP2 / FIXT.1.1 protocol engine and framing library |
+| 2026-12-07 00:50:03 | [bald-elf-replace-copies](https://crates.io/crates/bald-elf-replace-copies) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 00:50:10 | [broker-wire-openapi](https://crates.io/crates/broker-wire-openapi) | 0.1.0 | 0 | Zero-dependency protobuf Open API broker wire client and framing codec |
+| 2026-12-07 00:52:41 | [rhaix-rs](https://crates.io/crates/rhaix-rs) | 0.1.1 | 0 | RhaiX: A custom Rhai implementation with a 32/64-bit register VM, AARC + Bacon-… |
+| 2026-12-07 00:53:05 | [sigauth](https://crates.io/crates/sigauth) | 0.1.0 | 0 | Bitcoin Cash (BCH) CashAddress, key derivation, transaction serialization, and… |
+| 2026-12-07 00:53:16 | [yallroad](https://crates.io/crates/yallroad) | 0.0.1 | 0 | Y'all Road: fast diff and merge by Fixin Labs. Coming soon. |
+| 2026-12-07 00:54:55 | [agent-iphone](https://crates.io/crates/agent-iphone) | 0.2.0 | 0 | Single-binary drop-in CLI (`agent-iphone`) and MCP server (`agent-iphone-mcp`)… |
+| 2026-12-07 00:55:06 | [calibr-cam](https://crates.io/crates/calibr-cam) | 0.4.0 | 0 | CNC CAM toolpath generation (2.5D milling, 3+2/5-axis surface finishing, lathe… |
+| 2026-12-07 00:55:35 | [broker-wire-webterm](https://crates.io/crates/broker-wire-webterm) | 0.1.0 | 0 | Async WebSocket retail broker terminal client and browser codec |
+| 2026-12-07 00:56:14 | [broker-wire-session](https://crates.io/crates/broker-wire-session) | 0.1.0 | 0 | Blocking TCP broker session client built on broker-wire-codec |
+| 2026-12-07 00:57:54 | [ferroq-cli](https://crates.io/crates/ferroq-cli) | 0.2.0 | 0 | Standalone ultra-lightweight Rust axum Web UI server for Ferroq |
+| 2026-12-07 00:58:33 | [liquid-rs](https://crates.io/crates/liquid-rs) | 0.0.0 | 0 | Liquid template engine in Rust |
+| 2026-12-07 00:59:21 | [mcp-guard-cli](https://crates.io/crates/mcp-guard-cli) | 0.2.0 | 0 | Deterministic pre-execution policy gate for Model Context Protocol (MCP) tool c… |
+| 2026-12-07 00:59:46 | [decimal-ledger-diff](https://crates.io/crates/decimal-ledger-diff) | 0.2.0 | 0 | Order-independent ledger diff over base-10 Decimal amounts, with a SHA-256 fing… |
+| 2026-12-07 00:59:52 | [cf-tail-pii-scrubber](https://crates.io/crates/cf-tail-pii-scrubber) | 0.2.1 | 0 | Dependency-free log scrubber (query secrets, Bearer tokens, emails) usable from… |
+| 2026-12-07 00:59:59 | [bald-elf-replace-own](https://crates.io/crates/bald-elf-replace-own) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 01:10:01 | [bald-input-elf32](https://crates.io/crates/bald-input-elf32) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-07 01:10:26 | [cargo-rustjx](https://crates.io/crates/cargo-rustjx) | 0.1.0 | 0 | Create and run RustJX applications with Cargo. |
+| 2026-12-07 01:15:11 | [zshe](https://crates.io/crates/zshe) | 0.6.0 | 0 | Set environment variables for Bash, Zsh, and fish from a single TOML file. |
+| 2026-12-07 01:19:58 | [bald-itanium-demangle](https://crates.io/crates/bald-itanium-demangle) | 1.0.0 | 0 | Itanium C++ ABI symbol demangling. |
 
 ## Data source
 

@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T00:19:26.491607Z,calibr-frame,0.4.0,0,0,https://github.com/ml-rust/calibr,"Structural steel profile catalog, 3D wireframe frame/weldment solid generator, and cut-list BOM for Calibr"
+2026-12-07T00:19:29.952281Z,calibr-accel,0.4.0,0,0,https://github.com/ml-rust/calibr,"Deterministic conditional rules engine and mechanical engineering design accelerators (gears, stepped shafts, VDI 2230 bolted joints, ISO 281 bearings, compression springs) for Calibr"
+2026-12-07T00:19:34.636759Z,calibr-mbd,0.4.0,0,0,https://github.com/ml-rust/calibr,"Rigid-body multi-body dynamics (RK4 DAE solver, joint reactions) and collision-aware exploded assembly storyboards for Calibr"
+2026-12-07T00:19:58.577289Z,bald-android-relocs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T00:21:22.796664Z,fafa-cli,0.1.0,0,0,https://github.com/shenghaiyang/fafa-cli,A developer toolbox command-line tool
+2026-12-07T00:22:36.58099Z,ntfysend,1.0.0,0,0,https://github.com/tessus/ntfysend,A 'ntfy send' clone in Rust. My workaround for the official client's fallback to the public server.
+2026-12-07T00:23:53.455595Z,elench-core,0.1.1,0,0,https://github.com/esshka/elench,"Types of the Elench memory engine: node ids, the evidence graph and the rule bandit"
+2026-12-07T00:23:55.78859Z,elench-solver,0.1.1,0,0,https://github.com/esshka/elench,Selects the context.lock of the Elench memory engine with Weighted MaxSAT
+2026-12-07T00:23:56.386101Z,elench-store,0.1.1,0,0,https://github.com/esshka/elench,Stored generations and the API cache of the Elench memory engine
+2026-12-07T00:23:58.365708Z,elench-runtime,0.1.1,0,0,https://github.com/esshka/elench,"The Elench memory engine: ingest, lazy recompute, context lock, rule evolution and rollback"
+2026-12-07T00:24:00.778799Z,elench-mcp,0.1.1,0,0,https://github.com/esshka/elench,Model Context Protocol server for the Elench memory engine
+2026-12-07T00:26:20.504771Z,urepo-deploy-wrangler,202612.5.0,0,0,https://github.com/2xf-org/urepo,The deploy extension of urepo for Cloudflare Workers
+2026-12-07T00:26:25.56947Z,urepo-deploy-pulumi,202612.5.0,0,0,https://github.com/2xf-org/urepo,The deploy extension of urepo for Pulumi
+2026-12-07T00:26:40.343016Z,urepo-forge-github,202612.5.0,0,0,https://github.com/2xf-org/urepo,The forge extension of urepo for GitHub
+2026-12-07T00:26:41.661926Z,ferroq-storage-sqlite,0.2.0,0,0,https://github.com/momiji-rs/ferroq,Embedded SQLite WAL storage backend for Ferroq background job engine
+2026-12-07T00:26:43.347404Z,urepo-services-compose,202612.5.0,0,0,https://github.com/2xf-org/urepo,The services extension of urepo for Docker Compose
+2026-12-07T00:26:52.092802Z,gpui-pre-d3d11,0.3.15,0,0,https://github.com/zed-industries/zed,Zed's `gpui_d3d11` crate (gpui-pre snapshot of zed@344bcda)
+2026-12-07T00:28:06.604826Z,nomac,0.2.1,0,0,https://github.com/consultantstanleymn/nomac-ios-sim,Agent-friendly CLI for the x86Sim iOS simulator on Linux
+2026-12-07T00:30:03.556075Z,bald-args-pe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T00:35:39.416913Z,ferroq-storage-redis,0.2.0,0,0,https://github.com/momiji-rs/ferroq,Redis / Valkey storage backend with atomic Lua scripts for Ferroq
+2026-12-07T00:39:15.348255Z,bt-classic,0.0.4,0,0,https://github.com/MatMaul/bt-classic-rs,Main entry point: Sans-IO composed facade for Bluetooth Classic profiles
+2026-12-07T00:39:59.122382Z,bald-codeview-reindex,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T00:41:34.63688Z,ferroq-storage-postgres,0.2.0,0,0,https://github.com/momiji-rs/ferroq,PostgreSQL storage backend with FOR UPDATE SKIP LOCKED and LISTEN/NOTIFY for Ferroq
+2026-12-07T00:44:30.807018Z,agent-iphone-protocol,0.2.0,0,0,https://github.com/minpeter/agent-iphone,"CoreDevice, RemotePairing, USB/Wi-Fi userspace tunnel, HID, DisplayService, HEVC MP4 muxer, RemoteAX, and Syslog protocol layer for iOS 27+."
+2026-12-07T00:45:05.820478Z,agent-iphone-vision,0.2.0,0,0,https://github.com/minpeter/agent-iphone,"OCR engine trait (macOS Apple Vision, Tesseract, optional ONNX), Cobalt Set-of-Mark overlays, coordinate transforms, visual diff, and banner/call guards."
+2026-12-07T00:47:11.243821Z,rustjx,0.1.0,0,0,https://github.com/RustJX/rustjx,"Render React applications on a native Rust server with routing, metadata, and client navigation."
+2026-12-07T00:47:15.238538Z,agent-iphone-core,0.2.0,0,0,https://github.com/minpeter/agent-iphone,"Embeddable async SoT crate for physical iOS 27+ control: PhoneClient, control locks, safety policy, AX selectors, flows, QuickJS scripting, and cross-platform daemon IPC."
+2026-12-07T00:49:39.894761Z,broker-wire-codec,0.1.0,0,0,https://github.com/Jordan-Hall/broker-wire,Offline binary wire-protocol codecs for direct retail broker sessions
+2026-12-07T00:49:40.585567Z,agent-iphone-mcp,0.2.0,0,0,https://github.com/minpeter/agent-iphone,Reusable MCP JSON-RPC 2.0 stdio server exposing all 25 phone_* tools with compile-time schemas and stale-screen protection.
+2026-12-07T00:50:03.418815Z,broker-wire-fix,0.1.0,0,0,https://github.com/Jordan-Hall/broker-wire,Zero-dependency FIX 4.4 / 5.0 SP2 / FIXT.1.1 protocol engine and framing library
+2026-12-07T00:50:03.921697Z,bald-elf-replace-copies,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T00:50:10.822956Z,broker-wire-openapi,0.1.0,0,0,https://github.com/Jordan-Hall/broker-wire,Zero-dependency protobuf Open API broker wire client and framing codec
+2026-12-07T00:52:41.21228Z,rhaix-rs,0.1.1,0,0,https://github.com/Leitwolf11/rhaix-rs,"RhaiX: A custom Rhai implementation with a 32/64-bit register VM, AARC + Bacon-Rajan cycle collector, and Tier-1 baseline JIT"
+2026-12-07T00:53:05.54418Z,sigauth,0.1.0,0,0,https://github.com/ecwpz91/sigauth,"Bitcoin Cash (BCH) CashAddress, key derivation, transaction serialization, and SIGHASH_FORKID signing primitives"
+2026-12-07T00:53:16.992437Z,yallroad,0.0.1,0,0,,Y'all Road: fast diff and merge by Fixin Labs. Coming soon.
+2026-12-07T00:54:55.243041Z,agent-iphone,0.2.0,0,0,https://github.com/minpeter/agent-iphone,Single-binary drop-in CLI (`agent-iphone`) and MCP server (`agent-iphone-mcp`) for physical iPhone automation.
+2026-12-07T00:55:06.980075Z,calibr-cam,0.4.0,0,0,https://github.com/ml-rust/calibr,"CNC CAM toolpath generation (2.5D milling, 3+2/5-axis surface finishing, lathe turning), dexel stock removal verification, and G-code post-processors for Calibr"
+2026-12-07T00:55:35.274675Z,broker-wire-webterm,0.1.0,0,0,https://github.com/Jordan-Hall/broker-wire,Async WebSocket retail broker terminal client and browser codec
+2026-12-07T00:56:14.368312Z,broker-wire-session,0.1.0,0,0,https://github.com/Jordan-Hall/broker-wire,Blocking TCP broker session client built on broker-wire-codec
+2026-12-07T00:57:54.601376Z,ferroq-cli,0.2.0,0,0,https://github.com/momiji-rs/ferroq,Standalone ultra-lightweight Rust axum Web UI server for Ferroq
+2026-12-07T00:58:33.806565Z,liquid-rs,0.0.0,0,0,https://github.com/inflite-dev/liquid-rs,Liquid template engine in Rust
+2026-12-07T00:59:21.51037Z,mcp-guard-cli,0.2.0,0,0,https://github.com/gchaitanyabharath9/mcp-guard-cli,Deterministic pre-execution policy gate for Model Context Protocol (MCP) tool calls: tool allow/deny lists and AST-based read-only SQL checks.
+2026-12-07T00:59:46.577215Z,decimal-ledger-diff,0.2.0,0,0,https://github.com/gchaitanyabharath9/decimal-ledger-diff,"Order-independent ledger diff over base-10 Decimal amounts, with a SHA-256 fingerprint of the result."
+2026-12-07T00:59:52.507738Z,cf-tail-pii-scrubber,0.2.1,0,0,https://github.com/gchaitanyabharath9/cf-tail-pii-scrubber,"Dependency-free log scrubber (query secrets, Bearer tokens, emails) usable from Cloudflare Tail Workers compiled to WASM, or natively."
+2026-12-07T00:59:59.138246Z,bald-elf-replace-own,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T01:10:01.330685Z,bald-input-elf32,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-07T01:10:26.762832Z,cargo-rustjx,0.1.0,0,0,https://github.com/RustJX/rustjx,Create and run RustJX applications with Cargo.
+2026-12-07T01:15:11.814681Z,zshe,0.6.0,0,0,https://github.com/razvanazamfirei/zshe,"Set environment variables for Bash, Zsh, and fish from a single TOML file."
+2026-12-07T01:19:58.882113Z,bald-itanium-demangle,1.0.0,0,0,https://github.com/kevinheavey/bald,Itanium C++ ABI symbol demangling.
