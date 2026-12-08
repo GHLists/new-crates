@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T19:19:59.239628Z,noruma-autolearn,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Autolearn controller, prompt-cache-preserving background capture, managed-skills store, and learn/manage_skill tools for noruma"
+2026-12-08T19:19:59.434031Z,bald-exiting,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T19:24:25.557719Z,jeffersongoncalves-laravel-rust-gdpr-dsar,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar,"GDPR data subject requests (Arts. 15-22) for Laravel for Rust: open, verify, fulfil access/portability exports and erasure, one-month deadline with extension, overdue checks"
+2026-12-08T19:25:03.830485Z,pactbox-ir,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Pact's intermediate representation and the lowering from syntax
+2026-12-08T19:25:42.228605Z,audigma,0.0.1,0,0,https://github.com/benedictjohannes/audigma,Linux audio service and CLI: high-precision PCM resampling and real-time PCM-to-DSD conversion over PipeWire and ALSA
+2026-12-08T19:26:21.250769Z,oop_toolkit_macros,0.1.0,0,0,https://github.com,Procedural macros powering oop_toolkit
+2026-12-08T19:26:33.53445Z,cohere-transcribe-core,0.1.0,0,0,https://github.com/tyrchen/cohere-transcribe-rs,"Audio frontend (Log-Mel, energy chunking), Viterbi CTC + boundary DP alignment, verbatim/clean filler diffing, and subtitle export for cohere-transcribe-rs"
+2026-12-08T19:26:35.395495Z,cohere-transcribe-metal-runtime,0.1.0,0,0,https://github.com/tyrchen/cohere-transcribe-rs,"Zero-MLX native Apple Metal 4 AOT runtime, static arena allocator, parallel safetensors loader, and fused FastConformer + Decoder + Alignment compute kernels for Cohere Transcribe 2"
+2026-12-08T19:26:37.326073Z,cohere-transcribe,0.1.0,0,0,https://github.com/tyrchen/cohere-transcribe-rs,"Zero-MLX native Apple Metal 4 speech-to-text, dual verbatim/clean filler detection, and word-level forced alignment engine for CohereLabs/cohere-transcribe-2.0"
+2026-12-08T19:26:39.41498Z,cohere-transcribe-server,0.1.0,0,0,https://github.com/tyrchen/cohere-transcribe-rs,"HTTP/SSE server (OpenAI /v1/audio/transcriptions compatible), SQLite history, and embedded Waveform Studio for cohere-transcribe-rs"
+2026-12-08T19:26:41.396809Z,cohere-transcribe-cli,0.1.0,0,0,https://github.com/tyrchen/cohere-transcribe-rs,CLI & embedded Waveform Studio launcher for cohere-transcribe-rs (Zero-MLX native Apple Metal 4 ASR & 10 ms alignment)
+2026-12-08T19:27:09.670442Z,oop_toolkit,0.1.0,0,0,https://github.com,"Ergonomic object-oriented encapsulation, validation, inheritance, and trait delegation macros for Rust"
+2026-12-08T19:27:57.645193Z,lumink-language-go,0.1.0,0,0,https://github.com/magic-akari/lumink,Go highlighting for Lumink
+2026-12-08T19:27:59.084075Z,reyin-render,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Label layout and 1-bit rendering for Reyin.
+2026-12-08T19:29:55.665571Z,laravel-rust-gpio,0.2.0,0,0,https://github.com/meirdick/laravel-rust-gpio,"Raspberry Pi GPIO for Laravel for Rust: named pins, parts, events, workflows, and a mock driver"
+2026-12-08T19:29:59.961907Z,noruma-subagent,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Subagents, agent definitions, and multi-agent tools for noruma"
+2026-12-08T19:30:04.529675Z,laravel-pi,0.2.0,0,0,https://github.com/meirdick/laravel-pi,"Raspberry Pi tools for Laravel for Rust apps: deploy, Wi-Fi setup, find, status, and logs as artisan-style commands"
+2026-12-08T19:30:05.120188Z,bald-script-dot-offset,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T19:33:55.78131Z,rust-dev-mcp,0.1.0,0,0,https://github.com/csa7mdm/rust-dev-mcp,"Zero-unsafe, zero-dependency Rust MCP server for AI-agent borrow-checker diagnostics, ownership fix-plans, and anti-clone/unwrap/unsafe hygiene gates."
+2026-12-08T19:34:54.650745Z,gamgee,1.0.0,0,0,https://github.com/kpdemetriou/gamgee,"Gamgee, a code-based key encapsulation mechanism derived from HQC with a random public matrix"
+2026-12-08T19:34:55.737319Z,pactbox-db,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Pact's storage interface and its in-memory backend
+2026-12-08T19:35:31.021553Z,rs-thread-core,0.1.0,0,0,https://github.com/markushx/rs-thread,"Core types, errors, buffers, timers, crypto/settings traits and logging for rs-thread"
+2026-12-08T19:35:32.166609Z,rs-thread-spinel,0.1.0,0,0,https://github.com/markushx/rs-thread,"Spinel frame codec and HDLC-lite framing for rs-thread (no_std, no alloc)"
+2026-12-08T19:35:34.151229Z,rs-thread-br,0.1.0,0,0,https://github.com/markushx/rs-thread,"Thread Border Router components: TUN interface, OMR prefix / routing, SRP advertising proxy, DNS proxy"
+2026-12-08T19:35:34.735026Z,rs-thread-dns,0.1.0,0,0,https://github.com/markushx/rs-thread,"DNS codec, DNS / DNS-SD client and SRP client (RFC 9665) for rs-thread"
+2026-12-08T19:35:35.193146Z,rs-thread-platform,0.1.0,0,0,https://github.com/markushx/rs-thread,"Platform abstraction traits (radio, clock/alarm, entropy, settings) for rs-thread"
+2026-12-08T19:35:44.02815Z,oxwire-core,0.1.0,0,0,https://github.com/bowerbird-si/oxwire,"Framework-free Livewire snapshot and update protocol for Oxwire. Community package, not affiliated with Laravel."
+2026-12-08T19:35:47.542986Z,oxwire-macros,0.1.0,0,0,https://github.com/bowerbird-si/oxwire,"Typed state policy derives for Oxwire. Community package, not affiliated with Laravel."
+2026-12-08T19:35:50.735364Z,oxwire,0.1.0,0,0,https://github.com/bowerbird-si/oxwire,"Server-driven, reactive components for Laravel for Rust, rendered with oxblade and driven by Livewire's own JavaScript (not affiliated with Livewire). Community package, not affiliated with Laravel."
+2026-12-08T19:38:07.913559Z,reyin-data,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Tabular data model, limits, errors and the CSV, TSV, JSON and NDJSON readers for Reyin batch printing."
+2026-12-08T19:39:59.476165Z,noruma-transcript,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Session transcript storage (JSONL, SQLite, PostgreSQL), writer and resume for noruma"
+2026-12-08T19:40:02.997095Z,bald-resolve-tls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T19:40:04.891787Z,lumink-language-graphql,0.1.0,0,0,https://github.com/magic-akari/lumink,GraphQL highlighting for Lumink
+2026-12-08T19:40:51.725581Z,rs-thread-flash,0.1.0,0,0,https://github.com/markushx/rs-thread,Power-fail-safe settings storage in NOR flash for rs-thread (RAM image plus an async log-structured writer)
+2026-12-08T19:42:29.61737Z,axion-client,0.1.1,0,0,https://github.com/narrrl/axion-client,"Client for Axion's own API (/axion/v1): server identity, SRP modulus-key pinning, event push and search indexes, on top of a proton-sdk session"
+2026-12-08T19:44:26.440648Z,lancet-grep,0.1.0,0,0,https://github.com/CREE1116/lancet-grep,"ripgrep, byte for byte, on an always-fresh trigram index: same flags, output and exit codes, several times faster on repeated searches"
+2026-12-08T19:44:58.043291Z,pactbox-db-sqlite,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Pact's SQLite storage backend, in the reference's schema and encodings"
+2026-12-08T19:45:22.814386Z,clam-server,4.0.1,0,0,https://codeberg.org/proycon/clam,Quickly build RESTful webservices and user interfaces around your command-line tools
+2026-12-08T19:46:11.429456Z,ct-rs,0.1.0,0,0,,Change tracing; Core
+2026-12-08T19:48:17.91111Z,reyin-templates,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Templates, variables and data merge for Reyin."
+2026-12-08T19:49:10.316098Z,decentdb,3.0.0,0,0,https://github.com/sphildreth/decentdb,"Durable, embeddable, Rust-native relational database with a stable C ABI"
+2026-12-08T19:49:59.421272Z,noruma-ttsr,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Time-Traveling Stream Rules (TTSR) and 3-bucket rule pipeline for noruma
+2026-12-08T19:50:00.474182Z,bald-resolve-wrap-metadata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T19:52:15.444806Z,lumink-language-lua,0.1.0,0,0,https://github.com/magic-akari/lumink,Lua highlighting for Lumink
+2026-12-08T19:54:54.149847Z,pactbox-typecheck,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Static type checking of Pact modules: inference over the IR with row-typed objects
+2026-12-08T19:55:15.182328Z,kvarpc,0.3.0,0,0,,"RPC over kvarb documents: the request/response envelope, typed params, and line-per-element streaming"
+2026-12-08T19:57:46.652247Z,octox,1.0.0,0,0,https://github.com/octopus-harness/octo-x,Lightweight menu-bar script launcher using octo-run style markdown files
+2026-12-08T19:58:31.749918Z,reyin-core,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Reyin print engine: printer actors, journal, recovery and confirmation."
+2026-12-08T20:00:00.486508Z,noruma-agentcore,0.2.0,0,0,https://github.com/bitbytelabio/noruma,High-level agent session SDK entry point for noruma
+2026-12-08T20:01:00.256869Z,gadk-decide,0.5.51,0,0,https://github.com/sirhco/gadk-rust,"Typed decisions with probabilities for gadk: yes/no, choice and score questions answered by sampling Gemini"
+2026-12-08T20:01:03.007201Z,rs-thread-mac,0.1.0,0,0,https://github.com/markushx/rs-thread,"IEEE 802.15.4 MAC layer (frames, security, CSMA-CA, CSL, link metrics) for rs-thread"
+2026-12-08T20:01:04.440057Z,rs-thread-lowpan,0.1.0,0,0,https://github.com/markushx/rs-thread,"6LoWPAN adaptation layer (IPHC/NHC, mesh and fragmentation headers) for rs-thread"
+2026-12-08T20:02:31.361507Z,zappkg,0.1.2,0,0,https://github.com/ninjaninja140/zap,"a tiny, fast node package manager with a custom pnp runtime"
+2026-12-08T20:02:34.477337Z,flexpool-events,0.8.0,0,0,https://github.com/hupe1980/flexpool,"The CloudEvents types flexpool sends: their schema URIs and data classification, a typed alarm payload, and an optional envelope to build and open them (cloudevents-kit)."
+2026-12-08T20:02:35.428852Z,flexpool-service,0.8.0,0,0,https://github.com/hupe1980/flexpool,"flexpool daemon shell: schema-driven layered configuration, telemetry, RFC 9457 problem documents, a hardened HTTP server with graceful shutdown."
+2026-12-08T20:04:04.702088Z,proxy-client,0.7.6,0,0,https://github.com/cryptoishere/proxy-client,"An SOCKS5 proxy client powered by Iroh, with encrypted QUIC transport, direct peer-to-peer connectivity, and relay fallback."
+2026-12-08T20:04:30.630515Z,lumink-language-php,0.1.0,0,0,https://github.com/magic-akari/lumink,PHP highlighting for Lumink
+2026-12-08T20:04:56.878203Z,pactbox-target,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Target profiles, @model target metadata, privacy taint analysis, and ZK standard library for Pact"
+2026-12-08T20:05:23.190618Z,jdtopup,0.1.1,0,0,https://github.com/jdtopup/jdtopup-rust,"Official Rust client for the JDTopup Gateway API v1: deposits, withdrawals, Hosted Pay Page checkouts, slip uploads and signed webhooks."
+2026-12-08T20:05:34.93057Z,kohi,0.0.0,0,0,https://github.com/nickspiker/kohi,"Randomness gathered from every source a device has, none trusted alone"
+2026-12-08T20:08:47.127918Z,reyin-batch,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Batch printing for Reyin: batch types, row range, copies and the chunk planner."
+2026-12-08T20:09:59.136494Z,noruma-noa-adapter,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Adapter wiring the NOA context-compression engine into noruma sessions
+2026-12-08T20:13:29.505274Z,jeffersongoncalves-laravel-rust-gdpr-retention,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-retention,"GDPR retention (Art. 5(1)(e), storage limitation) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore"
+2026-12-08T20:13:35.451341Z,jeffersongoncalves-laravel-rust-gdpr-vendors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors,"GDPR vendor register for Laravel for Rust: processors and Art. 28 contracts, transfers outside the EEA, periodic reviews and offboarding"
+2026-12-08T20:13:40.71101Z,jeffersongoncalves-laravel-rust-github-client,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-client,"Small GitHub client for Laravel for Rust: tri-state repo probe, branches, version branches, manifests and rate limits"
+2026-12-08T20:13:46.397615Z,jeffersongoncalves-laravel-rust-github-contributions,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-contributions,"GitHub contribution calendar for Laravel for Rust: GraphQL to heatmap levels, cached, never throws"
+2026-12-08T20:14:10.328451Z,bald-resolve-wrappers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T20:14:22.168181Z,bald-retained-build-id,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T20:14:24.322666Z,jeffersongoncalves-laravel-rust-github-readme,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-readme,"Render GitHub repository READMEs to HTML in Laravel for Rust: ETag revalidation, negative cache, relative asset and link rewriting"
+2026-12-08T20:14:42.229988Z,rs-thread-ncp,0.1.0,0,0,https://github.com/markushx/rs-thread,Spinel RCP (radio co-processor) and NCP support for the rs-thread Thread stack
+2026-12-08T20:14:57.212088Z,pactbox-target-midnight,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Direct Pact 5 to MoonIr backend for Midnight Network
+2026-12-08T20:16:44.780363Z,lumink-language-python,0.1.0,0,0,https://github.com/magic-akari/lumink,Python highlighting for Lumink
+2026-12-08T20:18:32.779145Z,nocompiler-proof,0.1.4,0,0,https://github.com/h5i-dev/NoCompiler,"Lean proof infrastructure shared by the checkers: the Lean process runner (time and memory limits), the axiom audit, the trusted artifact audit, hash binding and the unified proof report."
+2026-12-08T20:18:34.851627Z,reavr,0.0.1,0,0,https://github.com/si618/heelr,Raids a pull request for its faults
+2026-12-08T20:18:54.516329Z,reyin-driver-brother-pt,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Brother P-touch raster driver for Reyin.
