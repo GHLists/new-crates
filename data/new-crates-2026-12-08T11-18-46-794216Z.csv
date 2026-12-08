@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T10:20:02.033575Z,kinet,0.0.1,0,0,https://github.com/overtrue/kinet,Kinet: a GPU 2D rendering engine. Umbrella crate re-exporting the public API.
+2026-12-08T10:21:25.379827Z,octoii-browser-core,0.0.1,0,0,https://github.com/octoii-works/octoii-browser,"Pure-Rust browser automation contracts, OriginPolicy, and Sanitizer for AI agents."
+2026-12-08T10:21:27.295063Z,octoii-browser-cdp,0.0.1,0,0,https://github.com/octoii-works/octoii-browser,Pure-Rust headless Chromium isolation launcher and pipe CDP client.
+2026-12-08T10:21:27.969032Z,octoii-browser-mcp,0.0.1,0,0,https://github.com/octoii-works/octoii-browser,Model Context Protocol (MCP) stdio server wrapping octoii-browser backends.
+2026-12-08T10:21:30.203585Z,octoii-browser-bridge,0.0.1,0,0,https://github.com/octoii-works/octoii-browser,"Chrome Native Messaging bridge, 0600 UDS daemon, Tab Lease, and Handoff state machine."
+2026-12-08T10:21:31.434805Z,termantula-paint,0.2.0,0,0,https://github.com/termantula/termantula,Termantula's painter: turns a laid-out page into a display list of cells
+2026-12-08T10:21:31.483964Z,octoii-browser-cli,0.0.1,0,0,https://github.com/octoii-works/octoii-browser,"Unified CLI, MCP server, Native Messaging host, and setup tool for octoii-browser."
+2026-12-08T10:21:36.501804Z,termantula-engine,0.2.0,0,0,https://github.com/termantula/termantula,"Termantula's engine: loads a page, its stylesheets and its styles, ready to lay out"
+2026-12-08T10:22:25.43613Z,bald-input-rank,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T10:23:44.022144Z,synthesis-theory,0.1.1,0,0,https://github.com/chethandvg/synthesis-theory,"Beats, FM sidebands, free-bar mode ratios and Karplus-Strong strings in Rust, Python and WebAssembly, proved in Lean 4 or verified numerically."
+2026-12-08T10:24:20.531764Z,egg-activation-models,0.1.1,0,0,https://github.com/chethandvg/egg-activation-models,"Calcium, zinc and CaMKII models of egg activation in Rust, Python and WebAssembly, checked against the earlier toolkit and against measured ranges."
+2026-12-08T10:24:22.326715Z,laravel-rust-github-client,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-client,"Small GitHub client for Laravel for Rust: tri-state repo probe, branches, version branches, manifests and rate limits"
+2026-12-08T10:25:13.209897Z,stafett-core,0.0.1,0,0,https://github.com/mklab-se/stafett,Core types and configuration for stafett
+2026-12-08T10:25:46.508211Z,outlinemd,0.1.0,0,0,https://github.com/wesleyel/flowie,"Lossless Markdown, indented plain-text, and OPML 2.0 outline parser and serializer (extracted from https://github.com/wesleyel/flowie)"
+2026-12-08T10:25:46.722736Z,cortexa-aws-observabilityadmin,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OBSERVABILITYADMIN service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T10:26:37.872519Z,stafett,0.0.1,0,0,https://github.com/mklab-se/stafett,"Shared memory for all your AI harnesses: one memory that Claude, ChatGPT, Gemini and Copilot can all read and write"
+2026-12-08T10:26:46.938723Z,sqlx-cloud-sql-proxy,0.2.0,0,0,https://github.com/emilpriver/sqlx-cloud-sql-proxy-connector,"Cloud SQL Auth Proxy connector for Rust with first-class SQLx support for PostgreSQL, MySQL, and MariaDB"
+2026-12-08T10:27:49.661959Z,uuce-core,1.0.0,0,0,https://github.com/CalculatorX-AI/calculatorwithuuce,"Offline, snapshot-pinned UUCE registered-unit conversions"
+2026-12-08T10:30:02.910274Z,bald-input-scan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T10:32:39.043968Z,rupirate-robots-txt,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Parse robots.txt, robots meta tags and X-Robots-Tag headers."
+2026-12-08T10:34:21.355244Z,laravel-rust-github-contributions,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-contributions,"GitHub contribution calendar for Laravel for Rust: GraphQL to heatmap levels, cached, never throws"
+2026-12-08T10:34:54.400894Z,endpoint,0.1.0,0,0,,A lightweight asynchronous HTTP/2 server framework built on Tokio and h2.
+2026-12-08T10:35:06.125725Z,nhs,0.0.1,0,0,,"United Kingdom (UK) National Health Service (NHS) — umbrella crate for NHS data, standards, and identifiers (placeholder)."
+2026-12-08T10:35:54.527043Z,cortexa-aws-odb,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ODB service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T10:37:12.261181Z,sonification-core,0.1.1,0,0,https://github.com/chethandvg/sonification-core,"Turns measured rhythms into sound that keeps their ratios: a mapping grammar, audification and sonification manifests, in Rust, Python and WebAssembly."
+2026-12-08T10:40:08.794371Z,bald-layout-bin-attrs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T10:44:21.317601Z,laravel-rust-github-readme,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-readme,"Render GitHub repository READMEs to HTML in Laravel for Rust: ETag revalidation, negative cache, relative asset and link rewriting"
+2026-12-08T10:44:53.000778Z,rupirate-activitylog,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Audit log of model changes with diffs, for Laravel Rust. A port of spatie/laravel-activitylog."
+2026-12-08T10:45:54.852405Z,cortexa-aws-omics,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OMICS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T10:47:34.881832Z,fertilization-sonification,0.1.1,0,0,https://github.com/chethandvg/fertilization-sonification,"A four-movement piece driven by measured and modelled values from fertilisation to the embryo's heartbeat, built on proved maths and tested code, and playable in the browser."
+2026-12-08T10:48:20.720031Z,kinet-layers,0.0.1,0,0,https://github.com/overtrue/kinet,Retained layer tree and display list for Kinet.
+2026-12-08T10:48:25.808523Z,kinet-svg,0.0.1,0,0,https://github.com/overtrue/kinet,SVG import and export for Kinet.
+2026-12-08T10:49:02.583671Z,laravel-paystack,0.2.0,0,0,https://github.com/sadorect/laravel-paystack,"Paystack payments, subscriptions, transfers and signed webhooks for Laravel Rust."
+2026-12-08T10:50:03.455148Z,kinet-pdf,0.0.1,0,0,https://github.com/overtrue/kinet,PDF export for Kinet.
+2026-12-08T10:51:31.828734Z,logpipe,0.1.0,0,0,https://git.donsz.nl/jana/logviewer,Prettyprint logs by piping through `log`. Tries to extract structure using [`logparse`](https://docs.rs/logparse) where possible.
+2026-12-08T10:54:41.764624Z,laravel-rust-github-stats,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-stats,"Self-hosted GitHub stat cards for Laravel for Rust: stats, top languages, streak, trophies and metrics as themed, cached SVG"
+2026-12-08T10:55:47.75601Z,pyratite-engine,0.1.0,0,0,https://github.com/panitdev/pyratite,"The storage and logic core of Pyratite: identities, credentials, sessions, login flows and OAuth on PostgreSQL or SQLite"
+2026-12-08T10:55:50.012587Z,pyratite,0.1.0,0,0,https://github.com/panitdev/pyratite,Authentication for Axum applications: run Pyratite in-process or call a pyratite-server through one AuthProvider trait
+2026-12-08T10:55:52.686837Z,pyratite-server,0.1.0,0,0,https://github.com/panitdev/pyratite,"A standalone Pyratite authentication server shared by several applications, with an admin CLI"
+2026-12-08T10:55:58.032233Z,cortexa-aws-opensearch,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OPENSEARCH service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T10:59:58.005996Z,kinet-ffi,0.0.1,0,0,https://github.com/overtrue/kinet,Stable C ABI for Kinet.
+2026-12-08T11:01:27.706339Z,oxshelf-cache,0.1.0,0,0,https://github.com/bowerbird-si/oxshelf,"Rust port of github.com/BookStackApp/BookStack: File cache and sessions for OxShelf. Community package, not affiliated with Laravel."
+2026-12-08T11:01:32.133671Z,oxshelf-lang,0.1.0,0,0,https://github.com/bowerbird-si/oxshelf,"Rust port of github.com/BookStackApp/BookStack: JSON catalogs and locale fallback for OxShelf. Community package, not affiliated with Laravel."
+2026-12-08T11:01:36.135977Z,oxshelf-mail,0.1.0,0,0,https://github.com/bowerbird-si/oxshelf,"Rust port of github.com/BookStackApp/BookStack: Mail transport adapters for OxShelf. Community package, not affiliated with Laravel."
+2026-12-08T11:01:39.864031Z,oxshelf-core,0.1.0,0,0,https://github.com/bowerbird-si/oxshelf,"Rust port of github.com/BookStackApp/BookStack: BookStack configuration and database foundation for OxShelf. Community package, not affiliated with Laravel."
+2026-12-08T11:01:43.451697Z,oxshelf-views,0.1.0,0,0,https://github.com/bowerbird-si/oxshelf,"Rust port of github.com/BookStackApp/BookStack: BookStack-compatible view rendering for OxShelf. Community package, not affiliated with Laravel."
+2026-12-08T11:03:44.252112Z,asnoryn-core,0.1.0,0,0,https://github.com/asnur/asnoryn,Shared error and result types for the Asnoryn SDK
+2026-12-08T11:03:46.645138Z,asnoryn-cache,0.1.0,0,0,https://github.com/asnur/asnoryn,"Redis and Memcached cache stores behind one trait, part of the Asnoryn SDK"
+2026-12-08T11:03:47.283657Z,asnoryn-config,0.1.0,0,0,https://github.com/asnur/asnoryn,"Load env vars and .env files into typed structs, part of the Asnoryn SDK"
+2026-12-08T11:03:47.849201Z,asnoryn-database,0.1.0,0,0,https://github.com/asnur/asnoryn,"PostgreSQL and MySQL connections behind one trait, part of the Asnoryn SDK"
+2026-12-08T11:03:48.388201Z,asnoryn-logging,0.1.0,0,0,https://github.com/asnur/asnoryn,"tracing-based logger setup driven by env vars, part of the Asnoryn SDK"
+2026-12-08T11:03:55.3455Z,quadric-qruov,0.1.0,0,0,https://github.com/votura-io/quadric,"The QR-UOV signature scheme of the NIST round-3 specification (version 3.0, the 30 instances), byte compatible with the reference implementation"
+2026-12-08T11:04:21.367544Z,laravel-rust-google-ads,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-google-ads,"Google Ads REST client for Laravel for Rust: GAQL search, performance reports, pause/enable campaigns, budgets"
+2026-12-08T11:05:52.635073Z,cortexa-aws-opensearchmemory,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OPENSEARCHMEMORY service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T11:06:01.822516Z,cligrader,0.0.1,0,0,https://github.com/mcpgrader/mcpgrader,"Report cards for command-line tools: grade a CLI A-F on conventions, help quality, agent-readiness and token cost. Early placeholder from the mcpgrader project; CLI grading is in development."
+2026-12-08T11:07:55.757913Z,atm-cli,0.8.0,0,0,https://github.com/damelLP/agent-tmux-manager,The atm command line and the client for atmd's socket
+2026-12-08T11:07:58.18158Z,atm-agy-adapter,0.8.0,0,0,https://github.com/damelLP/agent-tmux-manager,How atm starts agy: its command line
+2026-12-08T11:08:00.842092Z,rupirate-backup,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"App and database backups to local disk, for Laravel Rust. A port of spatie/laravel-backup."
+2026-12-08T11:08:07.241861Z,atm-sandbox,0.8.0,0,0,https://github.com/damelLP/agent-tmux-manager,"Boxes an agent in bubblewrap: path checks, harness login mounts, grant subsets and the bwrap command line"
+2026-12-08T11:09:52.59794Z,kinet-web,0.0.1,0,0,https://github.com/overtrue/kinet,JavaScript and TypeScript bindings for Kinet (wasm-bindgen).
+2026-12-08T11:10:26.584343Z,nlink-tc,0.1.4,0,0,https://github.com/oldienki/maxwell,Minimalist async rtnetlink Traffic Control (HTB + fq_codel + link/tc monitor) for Linux
+2026-12-08T11:10:28.8485Z,qos-pool,0.1.4,0,0,https://github.com/oldienki/maxwell,"Async Linux HTB class pool manager with RAII tokens, deferred GC, and self-healing netlink reconciliation"
+2026-12-08T11:10:56.927099Z,exasms,0.1.4,0,0,https://github.com/exasms/exasms-rust,"Official Rust client for the ExaSMS public API: SMS and voice messages, delivery status, credit, and callback verification"
+2026-12-08T11:12:06.722347Z,bald-layout-dyn-demand,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:12:25.983777Z,bald-layout-dynamic-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:13:02.400993Z,bald-layout-placement,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:14:15.178948Z,asnoryn,0.1.0,0,0,https://github.com/asnur/asnoryn,"Modular backend SDK for Rust: config, logging, database and cache with Laravel-style facades"
+2026-12-08T11:15:34.597704Z,oxshelf,0.1.0,0,0,https://github.com/bowerbird-si/oxshelf,"Rust port of github.com/BookStackApp/BookStack: Self-hosted knowledge base and wiki built on Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-08T11:15:46.092852Z,cortexa-aws-opensearchserverless,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OPENSEARCHSERVERLESS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T11:17:42.77893Z,moxie-runtime-macros,0.1.0,0,0,https://github.com/prranavv/moxie,Procedural macros for the Moxie asynchronous runtime.
