@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T18:21:48.96068Z,analyzed-ra-vfs-notify,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:21:51.199785Z,analyzed-ra-proc-macro-api,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:21:53.131948Z,analyzed-ra-base-db,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:21:55.046376Z,analyzed-ra-hir-expand,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:21:56.915337Z,analyzed-ra-hir-def,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:24:27.117413Z,jeffersongoncalves-laravel-rust-gdpr-audit-log,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log,"GDPR audit trail (Arts. 5(2) and 30) for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained"
+2026-12-08T18:27:07.492491Z,theta-core,0.1.0,0,0,https://github.com/lu-zero/theta-rs,Weight-space autoencoder for neural network checkpoints
+2026-12-08T18:27:30.5044Z,photon-lm,0.1.0,0,0,https://github.com/lu-zero/photon,Reference implementation of the PHOTON hierarchical autoregressive language model
+2026-12-08T18:27:57.821442Z,ffier,0.4.0,0,0,https://github.com/mtjhrc/ffier,Automatic FFI binding generator for Rust libraries
+2026-12-08T18:29:28.734234Z,quartier,0.0.1,0,0,,"The rented building and the Quartier: service-charge statements (Betriebskostenabrechnung), the tenant portal, tenant PV under § 42b EnWG and Mieterstrom"
+2026-12-08T18:30:01.062252Z,noruma-mcp,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Model Context Protocol (MCP 2.0 / 2026-07-28) stdio, Streamable HTTP, and in-process client for noruma"
+2026-12-08T18:30:09.056827Z,bald-resolve-extract-wrap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T18:31:49.341924Z,analyzed-ra-hir-ty,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:34:23.473092Z,jeffersongoncalves-laravel-rust-gdpr-breaches,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches,"GDPR personal data breaches (Arts. 33 and 34) for Laravel for Rust: register, assess risk, notify the supervisory authority within 72 hours, phased notices, data subject communication, overdue checks"
+2026-12-08T18:39:31.201747Z,pactbox-chainweb-version,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Chainweb network definitions: chain graphs, the fork table, upgrades, difficulty and genesis settings"
+2026-12-08T18:39:31.586932Z,pactbox-crypto,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Pact's hashes, signature schemes, Poseidon and BN254 operations, with the reference's encodings"
+2026-12-08T18:39:32.764651Z,pactbox-syntax,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Lexer and syntax trees for the Pact smart contract language
+2026-12-08T18:39:32.994507Z,pactbox-up,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Installer and version manager for PactBox (pact, chainweb-node, pactbox-chainweb-miner, pactbox-chainweb-indexer)"
+2026-12-08T18:39:34.317492Z,pactbox-fmt,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Source formatter for the Pact smart contract language
+2026-12-08T18:39:58.405078Z,noruma-memory,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Persistent file-backed long-term memory store and tools for noruma
+2026-12-08T18:40:10.043372Z,bald-resolve-queries,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T18:41:49.529867Z,analyzed-ra-hir-ide,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:42:12.250092Z,edw-core,0.3.0,0,0,https://github.com/ARelaxedScholar/edelweiss,"Verus-verified pure core for Edelweiss, a fail-closed formal verification gate for AI-generated Rust."
+2026-12-08T18:42:21.689841Z,edelweiss,0.3.0,0,0,https://github.com/ARelaxedScholar/edelweiss,"Fail-closed, self-verifying formal verification gate and Rust library for AI-generated Rust."
+2026-12-08T18:44:27.008753Z,jeffersongoncalves-laravel-rust-gdpr-children,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-children,"GDPR children's consent (Art. 8) for Laravel for Rust: age assurance that expires, age of digital consent per member state, verified guardian links, profiling only for verified adults, adult-only mid…"
+2026-12-08T18:44:55.002965Z,pactbox-num,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Pact's integers and decimals, with the reference's exact arithmetic"
+2026-12-08T18:45:17.29221Z,lns-init,0.2.0,0,0,https://github.com/lensapp/lens-sandbox,"LNS micro-init — PID 1 inside the guest initramfs. Mounts the composefs root and its writable upper, then execs lns-session-broker."
+2026-12-08T18:45:17.653133Z,lns-session-broker,0.2.0,0,0,https://github.com/lensapp/lens-sandbox,LNS guest-side session broker — listens on vsock and forks workload children for `lns run` / `lns exec` sessions.
+2026-12-08T18:46:59.581583Z,gridflow,0.0.1,0,0,https://github.com/hupe1980/gridflow,"Power flow for distribution grids in pure Rust: symmetric and three-phase unbalanced, radial and meshed, from medium to low voltage"
+2026-12-08T18:47:10.665593Z,scancipher-core,0.1.0,0,0,https://github.com/blackberrylabs/scancipher-rs,Cryptographic inventory and post-quantum compliance engine for scancipher-rs
+2026-12-08T18:47:23.077912Z,scancipher-rs,0.1.0,0,0,https://github.com/blackberrylabs/scancipher-rs,Cryptographic inventory and post-quantum compliance scanner
+2026-12-08T18:50:03.611713Z,noruma-nemo,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Dual SQLite/PostgreSQL hybrid & polyphonic long-term memory engine (Nemo) for noruma
+2026-12-08T18:50:08.295103Z,bald-resolve-scan-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T18:51:28.59892Z,vickrey,0.4.0,0,0,https://github.com/david-engelmann/vickrey,Pick the best agent bid and verify delivery using truthful VCG auctions and refundable deposits
+2026-12-08T18:51:30.861558Z,kamenica,0.4.0,0,0,https://github.com/david-engelmann/kamenica,Compress agent telemetry and audit misleading summaries using rational inattention and Bayesian persuasion
+2026-12-08T18:51:49.292596Z,analyzed-ra-hir,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T18:54:27.284924Z,jeffersongoncalves-laravel-rust-gdpr-consent,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent,"GDPR consent for Laravel for Rust: append-only consent ledger, a banner endpoint for visitors and users, and claiming a visitor's choices at login"
+2026-12-08T18:54:45.815423Z,noise-hybrid,0.1.0,0,0,https://github.com/moxie0/noise-hybrid,Hybrid post-quantum Noise handshakes
+2026-12-08T18:54:56.842452Z,pactbox-value,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Pact runtime values, names, guards and types"
+2026-12-08T18:55:27.334123Z,pixel_planets_rs,0.2.1,0,0,https://github.com/whipped-cream/pixel_planets_rs,A Bevy/Rust port of the amazing PixelPlanets Godot project by Deep-Fold
+2026-12-08T18:55:52.279999Z,scotfree,1.0.0,0,0,https://github.com/SlightlyFunnyDeal/scotfree,Retirement planning application for the terminal.
+2026-12-08T18:56:28.68834Z,audigma-dsp,0.0.1,0,0,https://github.com/benedictjohannes/audigma,"Core DSP types, rate domains, filter/modulator tables, and PCM/DSD signal processing for audigma"
+2026-12-08T18:56:32.288316Z,audigma-log,0.0.1,0,0,https://github.com/benedictjohannes/audigma,Structured logging and real-time-safe telemetry foundation for audigma
+2026-12-08T18:56:39.491931Z,audigma-format,0.0.1,0,0,https://github.com/benedictjohannes/audigma,"Audio container formats (DSF/WAV) and exact hardware bit-packers (DSD_U32_BE, DoP s32le/s24le/s24_3le) for audigma"
+2026-12-08T18:56:47.932648Z,audigma-settings,0.0.1,0,0,https://github.com/benedictjohannes/audigma,Schema v1 TOML configuration parser and config validator for audigma
+2026-12-08T18:56:59.942116Z,audigma-engine,0.0.1,0,0,https://github.com/benedictjohannes/audigma,"Pure-Rust audio pipeline planner, offline converter, and abstract I/O traits for audigma"
+2026-12-08T18:57:09.415103Z,lookup,0.0.1-rc.7,0,0,https://github.com/victor-software-house/lookup,"Search, fetch, scrape, and synthesize web content, free sources first"
+2026-12-08T18:59:58.155086Z,noruma-plan,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Plan-mode controller and approval tools for noruma
+2026-12-08T18:59:59.307421Z,lumink-core,0.1.0,0,0,https://github.com/magic-akari/lumink,"Token streams, theme matching, and rendering for Lumink"
+2026-12-08T19:00:05.679955Z,lumink-theme-compiler,0.1.0,0,0,https://github.com/magic-akari/lumink,Theme compiler for Lumink
+2026-12-08T19:00:06.61054Z,streamforge-librqbit-utp,0.7.0,0,0,https://github.com/PacLeonardo97/streamforge,"uTP (uTorrent Transport Protocol) library, implements BEP 29"
+2026-12-08T19:00:37.068297Z,lumink-themes,0.1.0,0,0,https://github.com/magic-akari/lumink,Built-in themes for Lumink
+2026-12-08T19:00:49.884906Z,lumink-language-typescript,0.1.0,0,0,https://github.com/magic-akari/lumink,"JavaScript, TypeScript, JSX, TSX, JSON, and JSONC highlighting for Lumink"
+2026-12-08T19:00:54.910976Z,lumink-language-markdown,0.1.0,0,0,https://github.com/magic-akari/lumink,Markdown highlighting for Lumink
+2026-12-08T19:01:15.428917Z,streamforge-librqbit,9.1.0,0,0,https://github.com/PacLeonardo97/streamforge,The main library used by rqbit torrent client. The binary is just a small wrapper on top of it.
+2026-12-08T19:01:49.524278Z,analyzed-ra-project-model,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T19:02:01.519729Z,jaeb-macro-support,0.6.0,0,0,https://github.com/LinkeTh/jaeb,Shared attribute parsing and code generation for the jaeb proc-macro crates (internal)
+2026-12-08T19:02:58.216081Z,bald-archive-extract-cyclic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T19:04:29.233294Z,jeffersongoncalves-laravel-rust-gdpr-records,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-records,"GDPR records of processing activities (Art. 30) for Laravel for Rust: controller, EU representative, DPO, activities joined with declared personal data, a ROPA command and a privacy notice in English…"
+2026-12-08T19:04:53.249203Z,pactbox-chainweb-payload,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Chainweb Merkle trees and block payloads
+2026-12-08T19:07:20.842625Z,reyin-model,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Shared vocabulary and contracts for Reyin: units, options, raster, Driver and Transport traits."
+2026-12-08T19:07:24.232759Z,reyin-formats,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Input formats, fitting and dithering for Reyin."
+2026-12-08T19:07:27.091947Z,reyin-local-origin,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Unforgeable proof that a person started a print job from a local file, for Reyin."
+2026-12-08T19:07:32.804108Z,reyin-pdf,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,PDF rendering for Reyin.
+2026-12-08T19:07:36.537534Z,reyin-profiles,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Device profiles and media catalog for Reyin.
+2026-12-08T19:07:44.887148Z,walras,0.4.0,0,0,https://github.com/david-engelmann/walras,"Allocate shared GPU, token, and review budgets across agent teams using Fisher market equilibrium"
+2026-12-08T19:08:52.389694Z,audigma-io,0.0.1,0,0,https://github.com/benedictjohannes/audigma,"Concrete file, stdio, and platform audio I/O backends for audigma"
+2026-12-08T19:09:52.179758Z,bald-lto-saved-objects,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T19:09:58.415164Z,noruma-skill,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Skill discovery, frontmatter parsing, registry, and Skill tool for noruma"
+2026-12-08T19:11:49.523654Z,analyzed-ra-test-fixture,0.0.0,0,0,https://github.com/zetaloop/analyzed,Initial package for the analyzed rust-analyzer backend
+2026-12-08T19:14:56.041521Z,pactbox-chainweb-header,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Chainweb block headers: hashing, encodings, genesis headers, consensus validation and cuts"
+2026-12-08T19:15:41.745939Z,audigma-configurator,0.0.1,0,0,https://github.com/benedictjohannes/audigma,"Configurator core for audigma: schema pipeline, assists, draft and config writer"
+2026-12-08T19:15:52.164975Z,jeffersongoncalves-laravel-rust-gdpr-dpia,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia,"GDPR data protection impact assessments (DPIA, Art. 35) for Laravel for Rust: scored risks with LINDDUN threats, residual risk and Art. 36 prior consultation, approval, periodic review and candidates…"
+2026-12-08T19:17:33.691762Z,fmv-rs,0.3.0,0,0,https://github.com/Sqrilizz/fmv,Fast multi-threaded file mover for Linux
+2026-12-08T19:17:44.500786Z,reyin-qr,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"QR payloads, fitting and verification for Reyin."
