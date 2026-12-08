@@ -8,75 +8,84 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 14:20 UTC
+## Latest list — 2026-12-08 15:19 UTC
 
-New crates published between 2026-12-08 13:18 UTC and 2026-12-08 14:20 UTC.
+New crates published between 2026-12-08 14:20 UTC and 2026-12-08 15:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-08T14-20-45-436508Z.csv)
+[Full CSV](data/new-crates-2026-12-08T15-19-11-877346Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-08 13:18:45 | [ricemath-psychro](https://crates.io/crates/ricemath-psychro) | 0.1.0 | 0 | Psychrometrics for HVAC and atmospheric science: dew point, wet bulb, humidity,… |
-| 2026-12-08 13:19:00 | [cia](https://crates.io/crates/cia) | 0.0.1 | 0 | Custom Initialize & Assign traits (stable, no feature gates) with blanket fallb… |
-| 2026-12-08 13:20:05 | [bald-comdat-twins](https://crates.io/crates/bald-comdat-twins) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 13:20:58 | [ricemath-descriptive-stats](https://crates.io/crates/ricemath-descriptive-stats) | 0.1.0 | 0 | Rust statistics: Hyndman-Fan quantiles, moments, robust estimators, exact rank… |
-| 2026-12-08 13:22:21 | [kleidouchos](https://crates.io/crates/kleidouchos) | 0.2.0 | 0 | Read secrets through one small interface, from the store your configuration nam… |
-| 2026-12-08 13:24:12 | [ricemath-astro](https://crates.io/crates/ricemath-astro) | 0.1.0 | 0 | The astro shelf of ricemath: one crate that re-exports the 6 crates of the shel… |
-| 2026-12-08 13:24:16 | [ricemath-build](https://crates.io/crates/ricemath-build) | 0.1.0 | 0 | The build shelf of ricemath: one crate that re-exports the 5 crates of the shel… |
-| 2026-12-08 13:24:20 | [ricemath-disc](https://crates.io/crates/ricemath-disc) | 0.1.0 | 0 | The disc shelf of ricemath: one crate that re-exports the 10 crates of the shel… |
-| 2026-12-08 13:24:22 | [jeffersongoncalves-laravel-rust-buffer](https://crates.io/crates/jeffersongoncalves-laravel-rust-buffer) | 0.1.0 | 0 | Buffer API client for Laravel for Rust: user, profiles and schedules, pending a… |
-| 2026-12-08 13:24:53 | [jenny-grpc](https://crates.io/crates/jenny-grpc) | 0.1.0 | 0 | The gRPC driving adapter of the jenny framework, on tonic, without generated co… |
-| 2026-12-08 13:24:59 | [jenny-macros](https://crates.io/crates/jenny-macros) | 0.1.0 | 0 | Macros (Dto, QueryFormat, Aggregate, DomainEvent, use_cases) for the jenny fram… |
-| 2026-12-08 13:25:39 | [jenny-messaging](https://crates.io/crates/jenny-messaging) | 0.1.0 | 0 | The event bus and messaging adapters of the jenny framework |
-| 2026-12-08 13:25:53 | [cortexa-aws-pca-connector-ad](https://crates.io/crates/cortexa-aws-pca-connector-ad) | 0.1.0 | 0 | AWS PCA-CONNECTOR-AD service client and resource abstractions for cortexa-rust-… |
-| 2026-12-08 13:26:07 | [jenny-objects](https://crates.io/crates/jenny-objects) | 0.1.0 | 0 | S3-compatible object storage (and local files) behind jenny's Blobs port |
-| 2026-12-08 13:26:29 | [jenny-persistence](https://crates.io/crates/jenny-persistence) | 0.1.0 | 0 | Postgres/sqlx persistence helpers for the jenny framework |
-| 2026-12-08 13:26:38 | [jenny-rest](https://crates.io/crates/jenny-rest) | 0.1.0 | 0 | The REST driving adapter of the jenny framework, on axum and tower |
-| 2026-12-08 13:26:41 | [bergraph-derive](https://crates.io/crates/bergraph-derive) | 0.1.1 | 0 | Attribute macros for bergraph |
-| 2026-12-08 13:26:44 | [bergraph](https://crates.io/crates/bergraph) | 0.1.1 | 0 | A graph tool library for building memory efficient and fast graphs |
-| 2026-12-08 13:27:27 | [lns-log](https://crates.io/crates/lns-log) | 0.1.0 | 0 | The one way LNS code logs: the lns.log target, its error/warn/info macros, run… |
-| 2026-12-08 13:27:33 | [symbfitrs](https://crates.io/crates/symbfitrs) | 0.2.0 | 0 | Fast nonlinear least-squares fitter (variable projection + LM) |
-| 2026-12-08 13:27:42 | [rupirate-og-image](https://crates.io/crates/rupirate-og-image) | 0.1.0 | 0 | Open Graph images for Laravel Rust: render 1200x630 social-share images (PNG or… |
-| 2026-12-08 13:29:18 | [llm-discovery](https://crates.io/crates/llm-discovery) | 0.1.0 | 0 | Discover self-hosted LLM servers (Ollama, vLLM, SGLang, llama.cpp, LM Studio an… |
-| 2026-12-08 13:29:20 | [llm-discovery-tui](https://crates.io/crates/llm-discovery-tui) | 0.1.0 | 0 | Terminal UI demo for the llm-discovery crate: scan for self-hosted LLM provider… |
-| 2026-12-08 13:30:07 | [bald-dso-selection-policy](https://crates.io/crates/bald-dso-selection-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 13:32:47 | [shellous](https://crates.io/crates/shellous) | 0.3.1 | 0 | A framework for building Wayland shells in Rust. |
-| 2026-12-08 13:34:09 | [rushdown-caret](https://crates.io/crates/rushdown-caret) | 0.1.0 | 0 | Carets for superscript `^text^` and insert `^^text^^` as a rushdown inline exte… |
-| 2026-12-08 13:34:22 | [jeffersongoncalves-laravel-rust-calendly](https://crates.io/crates/jeffersongoncalves-laravel-rust-calendly) | 0.1.0 | 0 | Calendly API v2 client for Laravel for Rust: event types, scheduled events and… |
-| 2026-12-08 13:34:26 | [ricemath-fluid](https://crates.io/crates/ricemath-fluid) | 0.1.0 | 0 | The fluid shelf of ricemath: one crate that re-exports the 8 crates of the shel… |
-| 2026-12-08 13:35:50 | [cortexa-aws-pca-connector-scep](https://crates.io/crates/cortexa-aws-pca-connector-scep) | 0.1.0 | 0 | AWS PCA-CONNECTOR-SCEP service client and resource abstractions for cortexa-rus… |
-| 2026-12-08 13:37:30 | [lns-name-lookup](https://crates.io/crates/lns-name-lookup) | 0.1.0 | 0 | Name lookups through the system resolver on a few threads of their own, each wi… |
-| 2026-12-08 13:39:31 | [hipeer](https://crates.io/crates/hipeer) | 0.1.0 | 0 | Single-core peer selection, exponential cooldown, URI parsing, slab, and hio tr… |
-| 2026-12-08 13:40:07 | [bald-eh-frame-policy](https://crates.io/crates/bald-eh-frame-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 13:40:11 | [hivk](https://crates.io/crates/hivk) | 0.1.0 | 0 | High-performance single-core async Valkey client built on hio |
-| 2026-12-08 13:41:47 | [mdoracle](https://crates.io/crates/mdoracle) | 0.1.0 | 0 | Index, query, and check tagged Markdown documentation. |
-| 2026-12-08 13:42:46 | [nautilus-events-macros](https://crates.io/crates/nautilus-events-macros) | 2.0.0 | 0 | Proc macros for Nautilus generated client CRUD events |
-| 2026-12-08 13:44:23 | [jeffersongoncalves-laravel-rust-privacy](https://crates.io/crates/jeffersongoncalves-laravel-rust-privacy) | 0.2.0 | 0 | Privacy engine for Laravel for Rust: personal data inventory, anonymization, re… |
-| 2026-12-08 13:44:31 | [ricemath-meas](https://crates.io/crates/ricemath-meas) | 0.1.0 | 0 | The meas shelf of ricemath: one crate that re-exports the 4 crates of the shelf. |
-| 2026-12-08 13:44:41 | [fastgentic](https://crates.io/crates/fastgentic) | 0.1.0 | 0 | Install and run the Fastgentic signed WASI application runtime |
-| 2026-12-08 13:45:56 | [cortexa-aws-pcs](https://crates.io/crates/cortexa-aws-pcs) | 0.1.0 | 0 | AWS PCS service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-08 13:47:26 | [lns-placement](https://crates.io/crates/lns-placement) | 0.1.0 | 0 | Where a written file lands against a run's mounts — the one rule the document c… |
-| 2026-12-08 13:50:01 | [bald-elf-archive-units](https://crates.io/crates/bald-elf-archive-units) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 13:51:01 | [sshlift](https://crates.io/crates/sshlift) | 0.2.0 | 0 | Shows whether SSH servers use post-quantum key exchange, and turns it on with a… |
-| 2026-12-08 13:51:44 | [fin-ui](https://crates.io/crates/fin-ui) | 0.1.0 | 0 | Finance components for Native Shell (NSH) apps: research, asset management and… |
-| 2026-12-08 13:54:26 | [jeffersongoncalves-laravel-rust-ccpa](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa) | 0.1.0 | 0 | CCPA/CPRA core for Laravel for Rust: personal and sensitive personal informatio… |
-| 2026-12-08 13:54:36 | [ricemath-num](https://crates.io/crates/ricemath-num) | 0.1.0 | 0 | The num shelf of ricemath: one crate that re-exports the 8 crates of the shelf. |
-| 2026-12-08 13:55:58 | [cortexa-aws-personalize](https://crates.io/crates/cortexa-aws-personalize) | 0.1.0 | 0 | AWS PERSONALIZE service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-08 13:57:25 | [lns-session](https://crates.io/crates/lns-session) | 0.1.0 | 0 | Wire protocol shared by lns-cli (host) and lns-session-broker (guest) for inter… |
-| 2026-12-08 13:59:08 | [email-code-for-laravel](https://crates.io/crates/email-code-for-laravel) | 0.1.0 | 0 | Passwordless sign-in by emailed one-time code or magic link, for Laravel for Ru… |
-| 2026-12-08 14:02:53 | [windows-zones](https://crates.io/crates/windows-zones) | 0.1.1 | 0 | Windows time zone names, as Outlook, Exchange and Microsoft Graph write them, t… |
-| 2026-12-08 14:04:28 | [jeffersongoncalves-laravel-rust-ccpa-audit-log](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-audit-log) | 0.1.0 | 0 | CCPA audit trail (security and integrity, §1798.140(e)(2)) for Laravel for Rust… |
-| 2026-12-08 14:04:40 | [ricemath-quantum](https://crates.io/crates/ricemath-quantum) | 0.1.0 | 0 | The quantum shelf of ricemath: one crate that re-exports the 5 crates of the sh… |
-| 2026-12-08 14:05:47 | [cortexa-aws-personalize-events](https://crates.io/crates/cortexa-aws-personalize-events) | 0.1.0 | 0 | AWS PERSONALIZE-EVENTS service client and resource abstractions for cortexa-rus… |
-| 2026-12-08 14:06:12 | [esp-wifi-sys-esp32h4](https://crates.io/crates/esp-wifi-sys-esp32h4) | 0.4.0 | 0 | Bindings to Espressif's Bluetooth low-level drivers for ESP32-H4 |
-| 2026-12-08 14:07:28 | [lns-vmm-contract](https://crates.io/crates/lns-vmm-contract) | 0.1.0 | 0 | The contract of the VMM a microVM sandbox runs on, types only: the VMM, where a… |
-| 2026-12-08 14:14:23 | [jeffersongoncalves-laravel-rust-ccpa-breaches](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-breaches) | 0.1.0 | 0 | California data breach notices (Cal. Civ. Code §1798.82) for Laravel for Rust:… |
-| 2026-12-08 14:14:44 | [ricemath-spectral](https://crates.io/crates/ricemath-spectral) | 0.1.0 | 0 | The spectral shelf of ricemath: one crate that re-exports the 1 crates of the s… |
-| 2026-12-08 14:15:23 | [rustdlna](https://crates.io/crates/rustdlna) | 1.1.0 | 0 | Lightweight, portable DLNA Media Server with egui GUI |
-| 2026-12-08 14:15:43 | [cortexa-aws-personalize-runtime](https://crates.io/crates/cortexa-aws-personalize-runtime) | 0.1.0 | 0 | AWS PERSONALIZE-RUNTIME service client and resource abstractions for cortexa-ru… |
-| 2026-12-08 14:17:26 | [lns-microvm-contract](https://crates.io/crates/lns-microvm-contract) | 0.1.0 | 0 | The contract of a microVM: the guest a run asks for, the handles a booted guest… |
-| 2026-12-08 14:17:48 | [laravel-rust-admin-panel](https://crates.io/crates/laravel-rust-admin-panel) | 0.1.0 | 0 | A CRUD admin for Laravel for Rust models, serving the sevak88/admin Vue interfa… |
-| 2026-12-08 14:17:58 | [basedirs](https://crates.io/crates/basedirs) | 0.1.0 | 0 | XDG base directories and one atomic file write, from pure std |
+| 2026-12-08 14:24:26 | [jeffersongoncalves-laravel-rust-ccpa-minors](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-minors) | 0.1.0 | 0 | CCPA/CPRA minors for Laravel for Rust: age assurance that expires, no sale or s… |
+| 2026-12-08 14:24:47 | [ricemath-statistics](https://crates.io/crates/ricemath-statistics) | 0.1.0 | 0 | The statistics shelf of ricemath: one crate that re-exports the 5 crates of the… |
+| 2026-12-08 14:25:46 | [cortexa-aws-pi](https://crates.io/crates/cortexa-aws-pi) | 0.1.0 | 0 | AWS PI service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 14:27:25 | [lns-vmm](https://crates.io/crates/lns-vmm) | 0.1.0 | 0 | The rules of the VMM a microVM sandbox runs on: which VMMs this computer runs,… |
+| 2026-12-08 14:28:44 | [jenny-security](https://crates.io/crates/jenny-security) | 0.1.0 | 0 | JWT/API-key authentication and Cedar policy authorization for the jenny framewo… |
+| 2026-12-08 14:29:24 | [jenny-server](https://crates.io/crates/jenny-server) | 0.1.0 | 0 | The runtime and composition root of jenny services |
+| 2026-12-08 14:29:41 | [jenny](https://crates.io/crates/jenny) | 0.1.0 | 0 | A pragmatic hexagonal webservice framework |
+| 2026-12-08 14:29:51 | [cargo-jenny](https://crates.io/crates/cargo-jenny) | 0.1.0 | 0 | Scaffolding and a dev environment for jenny services: `cargo jenny new`, `add r… |
+| 2026-12-08 14:33:29 | [neotales-vaults](https://crates.io/crates/neotales-vaults) | 0.0.0-alpha.1 | 0 | Unified vault interfaces, registry, and opt-in secret, key, and certificate pro… |
+| 2026-12-08 14:33:41 | [foundationdb-profiling](https://crates.io/crates/foundationdb-profiling) | 0.1.0 | 0 | Read and decode FoundationDB client transaction profiling data |
+| 2026-12-08 14:34:23 | [jeffersongoncalves-laravel-rust-ccpa-notices](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-notices) | 0.1.0 | 0 | CCPA/CPRA notices for Laravel for Rust: business purposes joined with declared… |
+| 2026-12-08 14:34:24 | [menger-shares](https://crates.io/crates/menger-shares) | 0.13.0 | 0 | menger's shares service — one note or one ticket made public and private again,… |
+| 2026-12-08 14:34:25 | [menger-study](https://crates.io/crates/menger-study) | 0.13.0 | 0 | Ordered course documents scoped to a menger organization |
+| 2026-12-08 14:35:02 | [rubash-build-info](https://crates.io/crates/rubash-build-info) | 1.5.4 | 0 | Git-derived build provenance stamp for the rubash shell |
+| 2026-12-08 14:35:04 | [ricemath-struct](https://crates.io/crates/ricemath-struct) | 0.1.0 | 0 | The struct shelf of ricemath: one crate that re-exports the 7 crates of the she… |
+| 2026-12-08 14:35:56 | [cortexa-aws-pinpoint](https://crates.io/crates/cortexa-aws-pinpoint) | 0.1.0 | 0 | AWS PINPOINT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 14:37:26 | [lns-microvm-backend](https://crates.io/crates/lns-microvm-backend) | 0.1.0 | 0 | What every LNS microVM backend shares: the guest's kernel command line and disk… |
+| 2026-12-08 14:37:38 | [process_health](https://crates.io/crates/process_health) | 0.1.0 | 0 | Application health aggregation with component reports. |
+| 2026-12-08 14:42:25 | [cc-telemetry](https://crates.io/crates/cc-telemetry) | 0.5.0 | 0 | Claude Code usage tracker: reads the local Claude Code logs, prices them like c… |
+| 2026-12-08 14:42:39 | [ais-webmcp](https://crates.io/crates/ais-webmcp) | 0.0.1 | 0 | Validate and manage WebMCP tool manifests: Rust port of the ais-webmcp manifest… |
+| 2026-12-08 14:42:55 | [yomi-otel](https://crates.io/crates/yomi-otel) | 0.4.0 | 0 | Passes the log records and the run steps of yomi scripts to OpenTelemetry |
+| 2026-12-08 14:43:21 | [rsguard](https://crates.io/crates/rsguard) | 0.1.0 | 0 | Pure-Rust SELinux user-space library: contexts, AVC, file_contexts labeling and… |
+| 2026-12-08 14:44:24 | [jeffersongoncalves-laravel-rust-ccpa-opt-out](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-opt-out) | 0.1.0 | 0 | CCPA/CPRA opt-outs for Laravel for Rust: append-only ledger for Do Not Sell or… |
+| 2026-12-08 14:45:21 | [ricemath-thermo](https://crates.io/crates/ricemath-thermo) | 0.1.0 | 0 | The thermo shelf of ricemath: one crate that re-exports the 8 crates of the she… |
+| 2026-12-08 14:45:44 | [cortexa-aws-pinpoint-email](https://crates.io/crates/cortexa-aws-pinpoint-email) | 0.1.0 | 0 | AWS PINPOINT-EMAIL service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-08 14:47:24 | [lns-vmm-programs](https://crates.io/crates/lns-vmm-programs) | 0.1.0 | 0 | Where LNS looks for the programs of Cloud Hypervisor: the LNS_*_BIN variable, t… |
+| 2026-12-08 14:48:54 | [laravel-pdf-merger](https://crates.io/crates/laravel-pdf-merger) | 0.1.0 | 0 | Merges PDF files from storage disks, uploads and bytes in Laravel Rust. |
+| 2026-12-08 14:49:03 | [turtles-model](https://crates.io/crates/turtles-model) | 0.3.0 | 0 | Domain models, fail-closed validators, and sanitized diagnostics for turtles mu… |
+| 2026-12-08 14:49:26 | [turtles-rewrite](https://crates.io/crates/turtles-rewrite) | 0.3.0 | 0 | Line-preserving AST mutant-schemata rewriter and skip accounting for turtles mu… |
+| 2026-12-08 14:49:32 | [buildbroker](https://crates.io/crates/buildbroker) | 0.1.0 | 0 | Standalone jobserver for per-user build coordination |
+| 2026-12-08 14:49:41 | [turtles-exec](https://crates.io/crates/turtles-exec) | 0.3.0 | 0 | Symlink-safe scratch mirroring, runtime injection, and isolated mutant executio… |
+| 2026-12-08 14:49:56 | [turtles-report](https://crates.io/crates/turtles-report) | 0.3.0 | 0 | Audit reports, streaming outcomes, shard merging, and offline schema export for… |
+| 2026-12-08 14:50:12 | [turtles-cli](https://crates.io/crates/turtles-cli) | 0.3.0 | 0 | Fast single-build mutant-schemata mutation-testing CLI runner (turtles and carg… |
+| 2026-12-08 14:51:30 | [esp-agent-model-macros](https://crates.io/crates/esp-agent-model-macros) | 0.6.0 | 0 | Compile-time model embedding for esp-agent-model |
+| 2026-12-08 14:51:31 | [esp-agent-turns-macros](https://crates.io/crates/esp-agent-turns-macros) | 0.6.0 | 0 | Compile-time turn declarations for esp-agent-turns |
+| 2026-12-08 14:51:33 | [esp-agent-model](https://crates.io/crates/esp-agent-model) | 0.6.0 | 0 | Static embedding models for esp-agent: model loading, WordPiece tokenizer, and… |
+| 2026-12-08 14:51:35 | [esp-agent-retrieval](https://crates.io/crates/esp-agent-retrieval) | 0.6.0 | 0 | On-device semantic search for esp-agent: vector index, knowledge store, and pro… |
+| 2026-12-08 14:51:36 | [esp-agent-turns](https://crates.io/crates/esp-agent-turns) | 0.6.0 | 0 | Conversation turns for esp-agent: command recognition, target catalogs, vocabul… |
+| 2026-12-08 14:51:57 | [shipfastlabs-grant](https://crates.io/crates/shipfastlabs-grant) | 0.1.0 | 0 | Minimal enum-first roles and permissions for Laravel Rust. |
+| 2026-12-08 14:54:27 | [jeffersongoncalves-laravel-rust-ccpa-requests](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-requests) | 0.1.0 | 0 | CCPA/CPRA verifiable consumer requests for Laravel for Rust: right to know expo… |
+| 2026-12-08 14:55:25 | [ricemath-wave](https://crates.io/crates/ricemath-wave) | 0.1.0 | 0 | The wave shelf of ricemath: one crate that re-exports the 6 crates of the shelf. |
+| 2026-12-08 14:55:32 | [rushdown-tilde](https://crates.io/crates/rushdown-tilde) | 0.1.0 | 0 | Tildes for subscript `~text~`, delete `~~text~~` and strike `~~~text~~~` as a r… |
+| 2026-12-08 14:55:46 | [cortexa-aws-pinpoint-sms-voice](https://crates.io/crates/cortexa-aws-pinpoint-sms-voice) | 0.1.0 | 0 | AWS PINPOINT-SMS-VOICE service client and resource abstractions for cortexa-rus… |
+| 2026-12-08 14:57:24 | [lns-host](https://crates.io/crates/lns-host) | 0.1.0 | 0 | The real side of the host's ports in lns-host-contract (file system, clocks, sl… |
+| 2026-12-08 14:57:38 | [sentinel1-grd](https://crates.io/crates/sentinel1-grd) | 0.1.0 | 0 | Read Sentinel-1 GRD radar backscatter from the open AWS bucket, calibrated and… |
+| 2026-12-08 14:58:24 | [foundationdb-simulation-tracing](https://crates.io/crates/foundationdb-simulation-tracing) | 0.1.0 | 0 | Forward tokio-tracing events into the FoundationDB simulator trace log |
+| 2026-12-08 14:59:16 | [laravel-rust-countries-core](https://crates.io/crates/laravel-rust-countries-core) | 0.1.0 | 0 | Rust port of rinvex/countries: framework-free country data, currencies, flags,… |
+| 2026-12-08 14:59:21 | [laravel-rust-countries](https://crates.io/crates/laravel-rust-countries) | 0.1.0 | 0 | Rust port of rinvex/countries: country data, currencies, flags, geodata, divisi… |
+| 2026-12-08 15:00:44 | [nxigma-studio-core](https://crates.io/crates/nxigma-studio-core) | 0.2.2 | 0 | Code-first AppHost resource model and dependency graph for Nxigma Studio |
+| 2026-12-08 15:00:49 | [nxigma-studio-telemetry](https://crates.io/crates/nxigma-studio-telemetry) | 0.2.2 | 0 | OTLP/HTTP JSON collector, Prometheus scraper parser, and in-memory telemetry st… |
+| 2026-12-08 15:01:07 | [nxigma-studio-orchestrator](https://crates.io/crates/nxigma-studio-orchestrator) | 0.2.2 | 0 | Process/container orchestrator, readiness probing, and file watcher for Nxigma… |
+| 2026-12-08 15:01:31 | [nxigma-studio](https://crates.io/crates/nxigma-studio) | 0.2.2 | 0 | Aspire-style local dev orchestrator, live diagnostic dashboard, and MCP server… |
+| 2026-12-08 15:01:35 | [nhs-ods](https://crates.io/crates/nhs-ods) | 0.0.1 | 0 | Offline NHS Organisation Data Service (ODS) lookup: ODS codes and readers for t… |
+| 2026-12-08 15:01:36 | [nhs-trud](https://crates.io/crates/nhs-trud) | 0.0.1 | 0 | Client for the NHS TRUD API: list an item's releases, download a release, and v… |
+| 2026-12-08 15:01:39 | [nhs-epd](https://crates.io/crates/nhs-epd) | 0.0.1 | 0 | Streaming reader for the NHSBSA English Prescribing Dataset (EPD) monthly CSV f… |
+| 2026-12-08 15:02:33 | [is-screen-sharing](https://crates.io/crates/is-screen-sharing) | 0.1.0 | 0 | Detect whether the screen is being shared or captured |
+| 2026-12-08 15:04:25 | [upwell-security-core](https://crates.io/crates/upwell-security-core) | 0.1.0-alpha.1 | 0 | Identity, authentication, authorization, session, and data contracts |
+| 2026-12-08 15:04:27 | [upwell-security](https://crates.io/crates/upwell-security) | 0.1.0-alpha.1 | 0 | Composable, transport-independent security contracts for Upwell applications |
+| 2026-12-08 15:04:29 | [jeffersongoncalves-laravel-rust-ccpa-retention](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-retention) | 0.1.0 | 0 | CCPA retention (Cal. Civ. Code §1798.100(a)(3): no longer than reasonably neces… |
+| 2026-12-08 15:05:34 | [ricemath](https://crates.io/crates/ricemath) | 0.1.0 | 0 | The umbrella crate of ricemath: re-exports the 12 shelf crates, ricemath-core a… |
+| 2026-12-08 15:06:09 | [cortexa-aws-pinpoint-sms-voice-v2](https://crates.io/crates/cortexa-aws-pinpoint-sms-voice-v2) | 0.1.0 | 0 | AWS PINPOINT-SMS-VOICE-V2 service client and resource abstractions for cortexa-… |
+| 2026-12-08 15:07:23 | [lns-microvm](https://crates.io/crates/lns-microvm) | 0.1.0 | 0 | Boots an LNS sandbox on Cloud Hypervisor, or under gVisor on a Linux host with… |
+| 2026-12-08 15:07:25 | [single-config](https://crates.io/crates/single-config) | 0.1.0 | 0 | Global, swappable, snapshot-based configuration singleton |
+| 2026-12-08 15:08:12 | [mandatum](https://crates.io/crates/mandatum) | 0.1.0 | 0 | Runtime-agnostic library for building tools that AI agents call: typed schemas,… |
+| 2026-12-08 15:14:26 | [jeffersongoncalves-laravel-rust-ccpa-risk-assessments](https://crates.io/crates/jeffersongoncalves-laravel-rust-ccpa-risk-assessments) | 0.1.0 | 0 | CCPA/CPRA risk assessments for Laravel for Rust: scored risks with LINDDUN thre… |
+| 2026-12-08 15:15:57 | [cortexa-aws-pipes](https://crates.io/crates/cortexa-aws-pipes) | 0.1.0 | 0 | AWS PIPES service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 15:16:03 | [laravel-aws](https://crates.io/crates/laravel-aws) | 0.1.0 | 0 | AWS SDK for Rust clients in Laravel Rust, configured from the application's env… |
+| 2026-12-08 15:17:21 | [oci-whiteouts](https://crates.io/crates/oci-whiteouts) | 0.1.0 | 0 | How a path in an OCI layer reads: normalized, and as an entry, a whiteout that… |
+| 2026-12-08 15:19:03 | [future-chaos-macros](https://crates.io/crates/future-chaos-macros) | 0.1.0 | 0 | Attribute macro for instrumenting Rust futures with chaos policies |
+| 2026-12-08 15:19:05 | [future-chaos](https://crates.io/crates/future-chaos) | 0.1.0 | 0 | Chaos testing for Rust futures |
 
 ## Data source
 
