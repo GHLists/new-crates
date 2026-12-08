@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T03:21:41.137819Z,ffcrate-network,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Network snapshots, subscriptions and endpoint probes"
+2026-12-08T03:24:18.894144Z,adminbooks-printing-sdk,0.1.0,0,0,https://github.com/CesarXiu/adminbooks-printing-sdk,Rust client for Centro Control local pairing and encrypted printing
+2026-12-08T03:24:20.696132Z,laravel-rust-beehiiv,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-beehiiv,"beehiiv API v2 client for Laravel for Rust: publications, subscriptions, posts, segments, automations and the referral program"
+2026-12-08T03:27:17.815821Z,ricemath-nbody,0.1.0,0,0,https://github.com/ricemath/ricemath-nbody-rust,"Gravitational N-body simulation: Plummer-softened forces, leapfrog and Yoshida symplectic integrators, Jacobi coordinates and encounter checks for f32/f64 in no_std Rust."
+2026-12-08T03:29:58.333602Z,bald-args-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T03:30:54.10814Z,tenantry,0.1.0,0,0,https://github.com/alexmeji/tenantry,"Framework-agnostic, fail-closed multi-tenancy for Rust services"
+2026-12-08T03:30:55.083661Z,tenantry-postgres,0.1.0,0,0,https://github.com/alexmeji/tenantry,"Driver-independent PostgreSQL building blocks for tenantry: names, isolation SQL and Row-Level Security"
+2026-12-08T03:30:55.738203Z,tenantry-tower,0.1.0,0,0,https://github.com/alexmeji/tenantry,Tower middleware that resolves the tenant of each request for tenantry
+2026-12-08T03:30:57.02283Z,tenantry-sqlx,0.1.0,0,0,https://github.com/alexmeji/tenantry,"Tenant databases, schemas and row-level isolation on PostgreSQL, MySQL and SQLite for tenantry, on sqlx"
+2026-12-08T03:30:58.056494Z,tenantry-axum,0.1.0,0,0,https://github.com/alexmeji/tenantry,Axum extractors for tenantry: the current tenant and its database
+2026-12-08T03:31:39.984131Z,ffcrate-notifications,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Typed toast queues and system notification contracts for FFCrate
+2026-12-08T03:32:26.407465Z,sheetah-model,0.1.1-pre-alpha,0,0,https://github.com/compilersEllie/sheetah,"Shared spreadsheet/database domain model, storage backends, and session for Sheetah"
+2026-12-08T03:32:46.660604Z,sheetah-tui,0.1.1-pre-alpha,0,0,https://github.com/compilersEllie/sheetah,Terminal UI for Sheetah backed by the shared sheetah-model session
+2026-12-08T03:34:21.108897Z,laravel-rust-brazil-holidays,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays,Brazilian national holidays and business-day math for Laravel for Rust.
+2026-12-08T03:35:27.168494Z,psychoscript-std,0.1.0,0,0,https://github.com/anomalyco/psychoscript,"Standard library for PsychoScript: WinterTC-shaped fetch, Web Crypto, streams, compression, zip, env, fs, process, time, and handle-aware secrets"
+2026-12-08T03:37:17.910877Z,ricemath-ode,0.1.0,0,0,https://github.com/ricemath/ricemath-ode-rust,"Rust ODE solvers: adaptive Runge-Kutta (Dormand-Prince, Bogacki-Shampine, Fehlberg, Cash-Karp), fixed-step RK4, dense output, events and stiff Rosenbrock integration; f32/f64, no_std, no allocation."
+2026-12-08T03:37:28.800943Z,keyed-nwid,0.1.0,0,0,https://github.com/Sparx-Foundation/KEYED_NWID,"Privacy-preserving network ids from keyed, monthly rotated digests of address prefixes, country and AS"
+2026-12-08T03:39:58.913861Z,bald-args-unresolved,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T03:41:16.311546Z,tenantry-test,0.1.0,0,0,https://github.com/alexmeji/tenantry,Isolation test harness for applications built on tenantry
+2026-12-08T03:41:40.183173Z,ffcrate-pdf,0.9.0,0,0,https://github.com/ffcrate/ffcrate,PDF inspection and rasterization
+2026-12-08T03:42:37.431139Z,nx-value-stream,0.13.0,0,0,https://github.com/nx-lang/nx,"The NX value stream: a binary format for changes to an NX value, with its encoder, decoder, host mirror and reference producer."
+2026-12-08T03:44:21.333838Z,laravel-rust-brevo,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-brevo,"Brevo (Sendinblue) API v3 client for Laravel for Rust: account, contacts, lists, email and SMS campaigns, senders, transactional email and SMS"
+2026-12-08T03:47:18.461605Z,ricemath-optim-small,0.1.0,0,0,https://github.com/ricemath/ricemath-optim-small-rust,"Allocation-free Rust optimization: Brent and golden-section search, Nelder-Mead, Powell, Levenberg-Marquardt least squares, Cholesky and finite differences for f32/f64 and no_std."
+2026-12-08T03:48:26.888438Z,ms5837x-driver,0.1.0,0,0,https://github.com/yabeniiii/ms5837x-driver,Async and blocking drivers for MS5837 series pressure sensors
+2026-12-08T03:51:39.590249Z,ffcrate-playback,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Shared typed playback transport
+2026-12-08T03:53:34.814023Z,sheetah-gpui,0.1.1-pre-alpha,0,0,https://github.com/compilersEllie/sheetah,GPUI desktop shell for Sheetah backed by the shared sheetah-model session
+2026-12-08T03:54:21.077416Z,laravel-rust-buffer,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-buffer,"Buffer API client for Laravel for Rust: user, profiles and schedules, pending and sent updates, create, edit, share, delete and shuffle posts"
+2026-12-08T03:57:18.008176Z,ricemath-orbit,0.1.0,0,0,https://github.com/ricemath/ricemath-orbit-rust,"Two-body orbital mechanics: Kepler and Barker equations, universal-variable propagation, orbital elements, Lambert transfers, Hohmann maneuvers and J2 rates for f32 and f64; no_std."
+2026-12-08T03:58:46.820669Z,bald-write-pressure,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T04:01:40.214772Z,ffcrate-audio,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Audio playback and recording
+2026-12-08T04:01:52.802761Z,ntkg,0.6.0,0,0,https://github.com/NakliTechie/ntkg,Single-file bi-temporal knowledge graph and stdio MCP server in Rust over SQLite + FTS5.
+2026-12-08T04:03:01.929428Z,ohos-ability-runtime-sys,0.1.0,0,0,,OpenHarmony's ability runtime sys binding for rust
+2026-12-08T04:03:09.761494Z,ohos-ability-runtime-binding,0.1.0,0,0,,Safe Rust bindings for OpenHarmony AbilityKit AbilityRuntime ApplicationContext
+2026-12-08T04:04:20.776866Z,laravel-rust-calendly,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-calendly,"Calendly API v2 client for Laravel for Rust: event types, scheduled events and invitees, cancellations, availability, busy times, webhooks and organization members"
+2026-12-08T04:04:33.976824Z,ohos-hidebug-sys,0.1.0,0,0,,OpenHarmony's hidebug sys binding for rust
+2026-12-08T04:04:38.591648Z,ohos-hidebug-binding,0.1.0,0,0,,Safe Rust bindings for OpenHarmony HiDebug system and process diagnostics
+2026-12-08T04:06:16.991361Z,bald-gnu-property-metadata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T04:07:32.988754Z,ricemath-orthopoly,0.1.0,0,0,https://github.com/ricemath/ricemath-orthopoly-rust,"Orthogonal polynomials, derivatives and Gaussian quadrature: Legendre, Chebyshev, Hermite, Laguerre, Gegenbauer, Jacobi; Golub-Welsch and Clenshaw methods for f32/f64, no_std, no allocation."
+2026-12-08T04:10:02.771241Z,bald-args-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T04:11:41.005691Z,ffcrate-print,0.9.0,0,0,https://github.com/ffcrate/ffcrate,System print dialogs
+2026-12-08T04:14:21.146349Z,laravel-rust-privacy,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-privacy,"Privacy engine for Laravel for Rust: personal data inventory, anonymization, retention, hash-chained audit log, consent ledger and k-anonymity"
+2026-12-08T04:15:53.014104Z,rupirate-crawler,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"A small web crawler: fetch pages, follow links, observe responses."
+2026-12-08T04:16:15.432218Z,corvid-plugin-sdk,0.15.0,0,0,https://github.com/DosangGu/corvid,Out-of-process plugin SDK (sync and runtime-agnostic async) for Corvid
+2026-12-08T04:17:17.690082Z,ricemath-padic,0.1.0,0,0,https://github.com/ricemath/ricemath-padic-rust,"p-adic numbers in Rust: p-adic valuation, rational to p-adic expansion, rational reconstruction, Hensel lifting, square roots, Teichmuller, p-adic log, exp, Morita gamma. Exact, no_std."
