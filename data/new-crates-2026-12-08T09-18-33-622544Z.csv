@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T08:24:21.279323Z,laravel-rust-g2,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-g2,"G2 Data API client for Laravel for Rust: reviews, products, reports, competitors, categories and tracking"
+2026-12-08T08:24:30.190636Z,bitspace,0.1.0,0,0,https://git.gay/Zepalesque/bitspace,"A crate for bitflag structures, allowing more usage of `const` functionality than others via unstable features"
+2026-12-08T08:24:30.832301Z,tutti-protocol,0.1.0-rc.1,0,0,https://github.com/terminalkitten/channels-tutti,Wire protocol for the Tutti channel layer broker
+2026-12-08T08:24:33.138087Z,tutti-broker,0.1.0-rc.1,0,0,https://github.com/terminalkitten/channels-tutti,"Broker for Tutti, a fast Django Channels channel layer"
+2026-12-08T08:25:42.945743Z,rupirate-pdf-to-text,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,Extract plain text from PDF files.
+2026-12-08T08:25:53.10043Z,cortexa-aws-neptune,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NEPTUNE service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T08:25:55.257543Z,cactusdb-protocol,0.1.0,0,0,https://github.com/Chiedo-Labs/CactusDB,"The Bolt wire protocol as used by CactusDB: PackStream, framing, handshake, messages and status codes (no I/O, no engine)"
+2026-12-08T08:27:18.215734Z,ricemath-stability,0.1.0,0,0,https://github.com/ricemath/ricemath-stability-rust,"Column, beam and plate buckling in Rust: Euler, secant, Johnson, Rankine-Gordon, alignment charts and elastic stability for f32/f64 and no_std."
+2026-12-08T08:28:05.80127Z,tokensonar,0.1.0,0,0,https://github.com/cantona/tokensonar,Codex and Claude usage limits on the command line and in the GNOME top bar
+2026-12-08T08:29:53.152616Z,soil_peri_poro,0.1.0,0,0,https://github.com/SueHeir/dev_soil_peri,Nonlocal peridynamic poroelasticity for dev_soil_peri: Darcy pore-pressure diffusion coupled to ordinary state-based mechanics via Biot effective stress
+2026-12-08T08:30:00.972866Z,bald-gc-edges,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T08:30:01.582298Z,shared-download,0.1.2,0,0,https://github.com/icai/nicasa-download,"Reusable multi-connection HTTP download engine with resume, progress and checksum verification."
+2026-12-08T08:34:05.056152Z,lightfind,0.1.0,0,0,https://github.com/NomaDamas/lightfind,"Light-speed, lightweight zero-copy mmap trigram and Hangul 2-gram file-name search engine"
+2026-12-08T08:34:19.746333Z,finetype-checksum,0.6.69,0,0,https://github.com/meridian-online/finetype,"Check-digit validation for identifier types (ISBN, IBAN, ISIN, LEI, Luhn, GS1 and more), as FineType runs it"
+2026-12-08T08:34:21.332065Z,laravel-rust-ga4,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ga4,"Google Analytics 4 client for Laravel for Rust: Data API reports, conversion events, Measurement Protocol"
+2026-12-08T08:35:59.761252Z,cortexa-aws-neptune-graph,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NEPTUNE-GRAPH service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T08:37:17.861113Z,ricemath-steam,0.1.0,0,0,https://github.com/ricemath/ricemath-steam-rust,"Water and steam properties in Rust by IAPWS-IF97: thermodynamic states, saturation, viscosity, background thermal conductivity and surface tension; f32, f64 and no_std."
+2026-12-08T08:37:28.327213Z,hui-rs,0.1.1,0,0,https://github.com/tcper/hui,"Write desktop apps in HTML + JS, rendered natively by GPUI. No browser engine, ~3 MB binary."
+2026-12-08T08:39:53.216118Z,soil_peri_thermal,0.1.0,0,0,https://github.com/SueHeir/dev_soil_peri,Bond-based peridynamic heat conduction with thermal strain coupling
+2026-12-08T08:40:08.914586Z,bald-got-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T08:44:25.92608Z,laravel-rust-gdpr,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr,"GDPR core for Laravel for Rust: data categories (Art. 4, 9, 10), lawful bases (Art. 6) and personal data declarations on the privacy engine"
+2026-12-08T08:44:44.566984Z,rtci-video,0.6.12,0,0,https://github.com/Brainwires/rtci,"Sans-I/O video pipeline for RTC: frame assembly, frame reference finding, a jitter buffer with playout timing, key-frame requests and the W3C video statistics"
+2026-12-08T08:45:01.34344Z,yori-relay-protocol,0.1.0,0,0,https://github.com/yori-project/yori-relay,"The relay protocol: its frames, the link they travel on, the proof of a device key, a relay's pin and the take-over of a connection."
+2026-12-08T08:45:52.231701Z,cortexa-aws-neptunedata,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NEPTUNEDATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T08:48:17.110811Z,excerr,0.1.0,0,0,https://github.com/zjurelinac/excerr,A stacked error implementation for providing context to errors
+2026-12-08T08:49:06.306546Z,kinet-color,0.0.1,0,0,https://github.com/overtrue/kinet,"Color types, color spaces and transfer functions for Kinet."
+2026-12-08T08:49:11.194506Z,kinet-geom,0.0.1,0,0,https://github.com/overtrue/kinet,"Geometry primitives, paths, flattening and stroking for Kinet."
+2026-12-08T08:49:16.309478Z,kinet-stats,0.0.1,0,0,https://github.com/overtrue/kinet,"Frame statistics, stage timing and tracing conventions for Kinet."
+2026-12-08T08:49:21.783798Z,kinet-gpu,0.0.1,0,0,https://github.com/overtrue/kinet,WebGPU-shaped hardware abstraction layer and backends for Kinet.
+2026-12-08T08:49:26.14338Z,kinet-paint,0.0.1,0,0,https://github.com/overtrue/kinet,"Pure-data paint, brush, blend and filter descriptors for Kinet."
+2026-12-08T08:49:51.605194Z,marlene,0.1.0,0,0,https://github.com/Aisuko/marlene,"A small, model-driven SDK for defining and running AI agents in Rust."
+2026-12-08T08:49:52.964768Z,soil_peri_core,0.1.0,0,0,https://github.com/SueHeir/dev_soil_peri,Peridynamics simulation framework with plugin architecture (dev_soil_peri umbrella crate)
+2026-12-08T08:54:22.344456Z,laravel-rust-gdpr-audit-log,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-audit-log,"GDPR audit trail (Arts. 5(2) and 30) for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained"
+2026-12-08T08:55:52.483216Z,cortexa-aws-network-firewall,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NETWORK-FIREWALL service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T08:55:55.512704Z,yamqtt,0.0.0,0,0,https://github.com/zjurelinac/yamqtt,Yet another MQTT library for Rust
+2026-12-08T08:57:42.038974Z,rupirate-image,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Image manipulation for Laravel Rust: read an image, chain operations on it, encode it."
+2026-12-08T08:59:37.170481Z,kinet-pathops,0.0.1,0,0,https://github.com/overtrue/kinet,"Boolean operations, simplification and offsetting of paths for Kinet."
+2026-12-08T08:59:53.294579Z,soil_peri_test_utils,0.1.0,0,0,https://github.com/SueHeir/dev_soil_peri,"Shared test, MPI-invariance, and example harness utilities for dev_soil_peri"
+2026-12-08T09:01:06.513026Z,atomdance-player,1.0.0,0,0,https://github.com/qperfect-io/atomdance-utils,"Plays and exports AtomDance scene files: a viewer window, PNG, SVG and MP4"
+2026-12-08T09:02:03.08714Z,dezhban,0.1.0,0,0,,Zero-dependency sync and runtime-independent async resilience strategies
+2026-12-08T09:03:55.091453Z,bald-icf-prefilter,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:04:06.292458Z,bald-icf-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:04:21.3537Z,laravel-rust-gdpr-breaches,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches,"GDPR personal data breaches (Arts. 33 and 34) for Laravel for Rust: register, assess risk, notify the supervisory authority within 72 hours, phased notices, data subject communication, overdue checks"
+2026-12-08T09:04:22.170873Z,sc-record-attr,0.5.0,0,0,https://github.com/randlee/sc-runtime,"No-op stand-in for sc-lint-attributes' `sc_lint` attribute, so record annotations compile until sc-lint-attributes with record(...) is on crates.io."
+2026-12-08T09:05:29.112447Z,sc-storage,0.5.0,0,0,https://github.com/randlee/sc-runtime,Engine-neutral row storage contracts with ordered composite keys.
+2026-12-08T09:05:50.923281Z,cortexa-aws-network-security-manager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NETWORK-SECURITY-MANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T09:06:54.946923Z,sc-runtime-db-sqlite,0.5.0,0,0,https://github.com/randlee/sc-runtime,SQLite adapter for the sc-storage contract: one serial writer plus a reader pool.
+2026-12-08T09:08:14.42507Z,sc-runtime-db-sqlx,0.5.0,0,0,https://github.com/randlee/sc-runtime,SQLx storage adapter for PostgreSQL and MySQL
+2026-12-08T09:09:08.594871Z,rupirate-spatie-image,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,Image manipulation with a Spatie-style fluent API.
+2026-12-08T09:09:23.163424Z,sc-invoke,0.5.0,0,0,https://github.com/randlee/sc-runtime,General asynchronous process and Python invocation contracts and implementations.
+2026-12-08T09:09:44.631621Z,kinet-codec,0.0.1,0,0,https://github.com/overtrue/kinet,Pixel buffers and image codecs for Kinet.
+2026-12-08T09:10:02.428518Z,bald-input-cache-format,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:10:36.241331Z,grippo-macros,0.4.0,0,0,https://github.com/hyperi-io/grippo-rs,Compile-time pattern checks for grippo.
+2026-12-08T09:11:30.713912Z,monty-invoke,0.5.0,0,0,https://github.com/randlee/sc-runtime,Monty (embedded Python) implementation of the sc-invoke Invoker interface.
+2026-12-08T09:13:47.255341Z,contdb,0.0.0,0,0,https://github.com/jurelinac/continuum,A timeseries+geospatial database
+2026-12-08T09:14:25.94712Z,laravel-rust-gdpr-children,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-children,"GDPR children's consent (Art. 8) for Laravel for Rust: age assurance that expires, age of digital consent per member state, verified guardian links, profiling only for verified adults, adult-only mid…"
+2026-12-08T09:15:42.597056Z,cortexa-aws-networkflowmonitor,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NETWORKFLOWMONITOR service client and resource abstractions for cortexa-rust-aws.

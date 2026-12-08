@@ -8,81 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 08:22 UTC
+## Latest list — 2026-12-08 09:18 UTC
 
-New crates published between 2026-12-08 07:18 UTC and 2026-12-08 08:22 UTC.
+New crates published between 2026-12-08 08:22 UTC and 2026-12-08 09:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-08T08-22-21-687536Z.csv)
+[Full CSV](data/new-crates-2026-12-08T09-18-33-622544Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-08 07:19:52 | [field_efvm_surface](https://crates.io/crates/field_efvm_surface) | 0.1.0 | 0 | Wall surface-load probe: wall shear stress, pressure and heat flux along an imm… |
-| 2026-12-08 07:20:05 | [bald-elf-cross-reference](https://crates.io/crates/bald-elf-cross-reference) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 07:21:42 | [ffcrate-pickers](https://crates.io/crates/ffcrate-pickers) | 0.9.0 | 0 | Native document and photo picker commands for FFCrate |
-| 2026-12-08 07:21:50 | [hanafubuki-agent-app-server-protocol](https://crates.io/crates/hanafubuki-agent-app-server-protocol) | 0.18.0 | 0 | The methods, payloads and frames this Agent and a client that drives it share |
-| 2026-12-08 07:21:52 | [hanafubuki-agent-local-socket](https://crates.io/crates/hanafubuki-agent-local-socket) | 0.18.0 | 0 | A Unix domain socket on every platform, so a host on this machine reaches the A… |
-| 2026-12-08 07:21:53 | [hanafubuki-agent-websocket-auth](https://crates.io/crates/hanafubuki-agent-websocket-auth) | 0.18.0 | 0 | Checks the credential a WebSocket client presents before an app-server connecti… |
-| 2026-12-08 07:21:56 | [rupirate-excel](https://crates.io/crates/rupirate-excel) | 0.1.0 | 0 | Spreadsheet import/export for Laravel Rust: XLSX/XLS/ODS/CSV/TSV read, XLSX/CSV… |
-| 2026-12-08 07:24:21 | [laravel-rust-demio](https://crates.io/crates/laravel-rust-demio) | 0.1.0 | 0 | Demio API v1 client for Laravel for Rust: webinar events and dates, registratio… |
-| 2026-12-08 07:25:43 | [cortexa-aws-migrationhubstrategy](https://crates.io/crates/cortexa-aws-migrationhubstrategy) | 0.1.0 | 0 | AWS MIGRATIONHUBSTRATEGY service client and resource abstractions for cortexa-r… |
-| 2026-12-08 07:25:50 | [port-seeker](https://crates.io/crates/port-seeker) | 0.1.0 | 0 | Zero-dependancy Rust library to find and bind the next available TCP port when… |
-| 2026-12-08 07:27:18 | [ricemath-uncertain](https://crates.io/crates/ricemath-uncertain) | 0.1.0 | 0 | Measurement uncertainty and error propagation in Rust: GUM first-order propagat… |
-| 2026-12-08 07:28:42 | [aquifer-value](https://crates.io/crates/aquifer-value) | 0.1.0-pre.1 | 0 | The config value tree, `${…}` templates and format parsers behind aquifer; use… |
-| 2026-12-08 07:28:46 | [aquifer-macros](https://crates.io/crates/aquifer-macros) | 0.1.0-pre.1 | 0 | The `#[derive(Config)]` and `defaults!` macros for aquifer; use them through `a… |
-| 2026-12-08 07:29:52 | [field_efvm_erosion](https://crates.io/crates/field_efvm_erosion) | 0.1.0 | 0 | Excess-shear regolith erosion: Roberts 1964 as modified by Metzger, Lane & Imme… |
-| 2026-12-08 07:30:00 | [bald-elf-drift](https://crates.io/crates/bald-elf-drift) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 07:31:39 | [ffcrate-table](https://crates.io/crates/ffcrate-table) | 0.9.0 | 0 | Typed tables and calendar-date filters for FFCrate |
-| 2026-12-08 07:31:46 | [stashd-protocol](https://crates.io/crates/stashd-protocol) | 0.1.0 | 0 | Canonical Stashd Plugin API types and native RPC v1 codecs |
-| 2026-12-08 07:32:37 | [hanafubuki-agent-app-server](https://crates.io/crates/hanafubuki-agent-app-server) | 0.18.0 | 0 | Serves this Agent over the app-server protocol, so another application can driv… |
-| 2026-12-08 07:33:24 | [couriers-eg](https://crates.io/crates/couriers-eg) | 0.1.0 | 0 | Egyptian couriers (Bosta, J&T Express, SideUp, Fincart) behind one async interf… |
-| 2026-12-08 07:34:21 | [laravel-rust-discord-logger](https://crates.io/crates/laravel-rust-discord-logger) | 0.2.0 | 0 | Send Laravel for Rust logs to Discord: deduplication, grouping, rate limiting,… |
-| 2026-12-08 07:34:27 | [cache-replay](https://crates.io/crates/cache-replay) | 0.1.0 | 0 | Deterministic replay of HTTP GET cache decisions |
-| 2026-12-08 07:35:46 | [cortexa-aws-mpa](https://crates.io/crates/cortexa-aws-mpa) | 0.1.0 | 0 | AWS MPA service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-08 07:35:59 | [kvarb](https://crates.io/crates/kvarb) | 0.16.0 | 0 | Reference implementation of the kvarb format (Levels 0-3): lexer, compiler, den… |
-| 2026-12-08 07:36:02 | [kvarb-cli](https://crates.io/crates/kvarb-cli) | 0.16.0 | 0 | Command-line toolchain for the kvarb format: compile, validate, infer, and impo… |
-| 2026-12-08 07:36:03 | [kvarb-lsp](https://crates.io/crates/kvarb-lsp) | 0.1.5 | 0 | Language server for the kvarb file family: live per-file diagnostics from the k… |
-| 2026-12-08 07:37:17 | [ricemath-fluid-friction](https://crates.io/crates/ricemath-fluid-friction) | 0.1.0 | 0 | Darcy pipe friction factor and Darcy-Weisbach pressure drop: Colebrook, Clamond… |
-| 2026-12-08 07:37:51 | [rupirate-simple-excel](https://crates.io/crates/rupirate-simple-excel) | 0.1.0 | 0 | Simple spreadsheet read/write: CSV, XLSX, XLS, and ODS. |
-| 2026-12-08 07:38:02 | [rustyphoenixclockmockimplementer](https://crates.io/crates/rustyphoenixclockmockimplementer) | 3.0.0 | 0 | Implement a mock clock implementer using RustyPhoenixGenericMock and RustyPhoen… |
-| 2026-12-08 07:39:52 | [soil_peri_atom](https://crates.io/crates/soil_peri_atom) | 0.1.0 | 0 | Per-point peridynamics data (PeriAtom), PD materials, and lattice point-cloud g… |
-| 2026-12-08 07:39:59 | [bald-elf-gc-report](https://crates.io/crates/bald-elf-gc-report) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 07:40:05 | [gradle-tui](https://crates.io/crates/gradle-tui) | 0.1.0 | 0 | A terminal UI for running Gradle tasks |
-| 2026-12-08 07:41:42 | [ffcrate-testkit](https://crates.io/crates/ffcrate-testkit) | 0.9.0 | 0 | Deterministic scene, input, and accessibility testing for FFCrate |
-| 2026-12-08 07:43:27 | [datafusion-table-providers-mssql](https://crates.io/crates/datafusion-table-providers-mssql) | 0.16.0 | 0 | DataFusion Microsoft SQL Server table provider |
-| 2026-12-08 07:44:21 | [laravel-rust-dub](https://crates.io/crates/laravel-rust-dub) | 0.1.0 | 0 | Dub.co API client for Laravel for Rust: short links (create, list, info, update… |
-| 2026-12-08 07:45:42 | [cortexa-aws-mq](https://crates.io/crates/cortexa-aws-mq) | 0.1.0 | 0 | AWS MQ service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-08 07:46:53 | [knight](https://crates.io/crates/knight) | 0.0.1 | 0 | A Linux sandbox for asynchronous reinforcement learning rollouts |
-| 2026-12-08 07:47:17 | [ricemath-outdoor-sound](https://crates.io/crates/ricemath-outdoor-sound) | 0.1.0 | 0 | Outdoor sound propagation for f32 and f64: atmospheric absorption (ISO 9613-1 e… |
-| 2026-12-08 07:48:22 | [rustyphoenixtypetostring](https://crates.io/crates/rustyphoenixtypetostring) | 3.0.0 | 0 | This library provides a trait to describe types compatible with PhoenixTypeToSt… |
-| 2026-12-08 07:49:22 | [rupirate-spreadsheet-ods](https://crates.io/crates/rupirate-spreadsheet-ods) | 0.1.0 | 0 | ODS spreadsheet read/write. |
-| 2026-12-08 07:49:53 | [soil_peri_bond](https://crates.io/crates/soil_peri_bond) | 0.1.0 | 0 | Bond-based peridynamics for dev_soil_peri: constant-micromodulus pairwise force… |
-| 2026-12-08 07:51:40 | [ffcrate-widgets](https://crates.io/crates/ffcrate-widgets) | 0.9.0 | 0 | Typed state for WidgetKit and Android app widgets |
-| 2026-12-08 07:54:21 | [laravel-rust-fake-cartoons](https://crates.io/crates/laravel-rust-fake-cartoons) | 0.2.0 | 0 | Cartoon company names for Laravel for Rust model factories: fake.cartoon_compan… |
-| 2026-12-08 07:55:48 | [cortexa-aws-mturk](https://crates.io/crates/cortexa-aws-mturk) | 0.1.0 | 0 | AWS MTURK service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-08 07:56:27 | [mojing-core](https://crates.io/crates/mojing-core) | 0.1.0 | 0 | Platform-agnostic GPU-driven 3D rendering engine core powered by wgpu: Cook-Tor… |
-| 2026-12-08 07:56:52 | [paw-cli](https://crates.io/crates/paw-cli) | 0.1.0 | 0 | A simple command-line file viewer written in Rust |
-| 2026-12-08 07:57:14 | [mojing-native](https://crates.io/crates/mojing-native) | 0.1.0 | 0 | Native Metal, Vulkan, and DX12 headless rendering host and Golden Image visual… |
-| 2026-12-08 07:57:18 | [ricemath-qmc](https://crates.io/crates/ricemath-qmc) | 0.1.0 | 0 | Quasi-Monte Carlo sampling in Rust: Halton, Hammersley, Sobol sequences, rank-1… |
-| 2026-12-08 07:57:34 | [mojing](https://crates.io/crates/mojing) | 0.1.0 | 0 | Mojing (《墨经》) — Modern GPU-driven 3D rendering engine in Rust and wgpu featurin… |
-| 2026-12-08 07:59:52 | [soil_peri_state](https://crates.io/crates/soil_peri_state) | 0.1.0 | 0 | Ordinary state-based peridynamics (linear peridynamic solid) for dev_soil_peri:… |
-| 2026-12-08 08:00:43 | [puy-markdown](https://crates.io/crates/puy-markdown) | 0.0.9 | 0 | Parse CommonMark Markdown and render it to HTML |
-| 2026-12-08 08:00:45 | [puy-toml](https://crates.io/crates/puy-toml) | 0.0.9 | 0 | A TOML 1.0 parser with positions (no dependencies, no I/O) |
-| 2026-12-08 08:02:55 | [bald-elf-replace-admit](https://crates.io/crates/bald-elf-replace-admit) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 08:03:02 | [bald-elf-stack-policy](https://crates.io/crates/bald-elf-stack-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 08:04:21 | [laravel-rust-favicon](https://crates.io/crates/laravel-rust-favicon) | 0.1.0 | 0 | Favicon set for Laravel for Rust: /favicon.ico and /browserconfig.xml routes pl… |
-| 2026-12-08 08:06:10 | [cortexa-aws-mwaa](https://crates.io/crates/cortexa-aws-mwaa) | 0.1.0 | 0 | AWS MWAA service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-08 08:07:18 | [ricemath-sections](https://crates.io/crates/ricemath-sections) | 0.1.0 | 0 | Cross section properties: area, centroid, moment of inertia, principal axes, se… |
-| 2026-12-08 08:09:53 | [soil_peri_corr](https://crates.io/crates/soil_peri_corr) | 0.1.0 | 0 | Non-ordinary state-based (correspondence) peridynamics with zero-energy-mode st… |
-| 2026-12-08 08:09:59 | [bald-elf-target-defaults](https://crates.io/crates/bald-elf-target-defaults) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 08:10:56 | [seikika-identity](https://crates.io/crates/seikika-identity) | 0.8.0 | 0 | Seikika: portal identity. Which repository, or other principal, published a por… |
-| 2026-12-08 08:11:45 | [seikika-dx](https://crates.io/crates/seikika-dx) | 0.8.0 | 0 | Carry Seikika report publications through DX custom tables: one binary that pub… |
-| 2026-12-08 08:11:49 | [rupirate-dompdf](https://crates.io/crates/rupirate-dompdf) | 0.1.0 | 0 | PDFs from HTML for Laravel Rust, in the spirit of barryvdh/laravel-dompdf — ren… |
-| 2026-12-08 08:12:20 | [zorvik](https://crates.io/crates/zorvik) | 0.1.0 | 0 | Terminal coding agent: talks to a local or remote OpenAI-compatible model, edit… |
-| 2026-12-08 08:14:21 | [laravel-rust-favicon-proxy](https://crates.io/crates/laravel-rust-favicon-proxy) | 0.2.0 | 0 | Same-origin favicon proxy for Laravel for Rust: raster-only, size-capped, cache… |
-| 2026-12-08 08:15:42 | [cortexa-aws-mwaa-serverless](https://crates.io/crates/cortexa-aws-mwaa-serverless) | 0.1.0 | 0 | AWS MWAA-SERVERLESS service client and resource abstractions for cortexa-rust-a… |
-| 2026-12-08 08:17:17 | [ricemath-roots](https://crates.io/crates/ricemath-roots) | 0.1.0 | 0 | One-dimensional root finding for f32 and f64: Brent, bisection, TOMS 748, Chand… |
-| 2026-12-08 08:19:52 | [soil_peri_aniso](https://crates.io/crates/soil_peri_aniso) | 0.1.0 | 0 | Direction-dependent bond micromodulus, effective stiffness, and anisotropic bon… |
-| 2026-12-08 08:20:18 | [bald-folded-sections](https://crates.io/crates/bald-folded-sections) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 08:24:21 | [laravel-rust-g2](https://crates.io/crates/laravel-rust-g2) | 0.2.0 | 0 | G2 Data API client for Laravel for Rust: reviews, products, reports, competitor… |
+| 2026-12-08 08:24:30 | [bitspace](https://crates.io/crates/bitspace) | 0.1.0 | 0 | A crate for bitflag structures, allowing more usage of `const` functionality th… |
+| 2026-12-08 08:24:30 | [tutti-protocol](https://crates.io/crates/tutti-protocol) | 0.1.0-rc.1 | 0 | Wire protocol for the Tutti channel layer broker |
+| 2026-12-08 08:24:33 | [tutti-broker](https://crates.io/crates/tutti-broker) | 0.1.0-rc.1 | 0 | Broker for Tutti, a fast Django Channels channel layer |
+| 2026-12-08 08:25:42 | [rupirate-pdf-to-text](https://crates.io/crates/rupirate-pdf-to-text) | 0.1.0 | 0 | Extract plain text from PDF files. |
+| 2026-12-08 08:25:53 | [cortexa-aws-neptune](https://crates.io/crates/cortexa-aws-neptune) | 0.1.0 | 0 | AWS NEPTUNE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 08:25:55 | [cactusdb-protocol](https://crates.io/crates/cactusdb-protocol) | 0.1.0 | 0 | The Bolt wire protocol as used by CactusDB: PackStream, framing, handshake, mes… |
+| 2026-12-08 08:27:18 | [ricemath-stability](https://crates.io/crates/ricemath-stability) | 0.1.0 | 0 | Column, beam and plate buckling in Rust: Euler, secant, Johnson, Rankine-Gordon… |
+| 2026-12-08 08:28:05 | [tokensonar](https://crates.io/crates/tokensonar) | 0.1.0 | 0 | Codex and Claude usage limits on the command line and in the GNOME top bar |
+| 2026-12-08 08:29:53 | [soil_peri_poro](https://crates.io/crates/soil_peri_poro) | 0.1.0 | 0 | Nonlocal peridynamic poroelasticity for dev_soil_peri: Darcy pore-pressure diff… |
+| 2026-12-08 08:30:00 | [bald-gc-edges](https://crates.io/crates/bald-gc-edges) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 08:30:01 | [shared-download](https://crates.io/crates/shared-download) | 0.1.2 | 0 | Reusable multi-connection HTTP download engine with resume, progress and checks… |
+| 2026-12-08 08:34:05 | [lightfind](https://crates.io/crates/lightfind) | 0.1.0 | 0 | Light-speed, lightweight zero-copy mmap trigram and Hangul 2-gram file-name sea… |
+| 2026-12-08 08:34:19 | [finetype-checksum](https://crates.io/crates/finetype-checksum) | 0.6.69 | 0 | Check-digit validation for identifier types (ISBN, IBAN, ISIN, LEI, Luhn, GS1 a… |
+| 2026-12-08 08:34:21 | [laravel-rust-ga4](https://crates.io/crates/laravel-rust-ga4) | 0.2.0 | 0 | Google Analytics 4 client for Laravel for Rust: Data API reports, conversion ev… |
+| 2026-12-08 08:35:59 | [cortexa-aws-neptune-graph](https://crates.io/crates/cortexa-aws-neptune-graph) | 0.1.0 | 0 | AWS NEPTUNE-GRAPH service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 08:37:17 | [ricemath-steam](https://crates.io/crates/ricemath-steam) | 0.1.0 | 0 | Water and steam properties in Rust by IAPWS-IF97: thermodynamic states, saturat… |
+| 2026-12-08 08:37:28 | [hui-rs](https://crates.io/crates/hui-rs) | 0.1.1 | 0 | Write desktop apps in HTML + JS, rendered natively by GPUI. No browser engine,… |
+| 2026-12-08 08:39:53 | [soil_peri_thermal](https://crates.io/crates/soil_peri_thermal) | 0.1.0 | 0 | Bond-based peridynamic heat conduction with thermal strain coupling |
+| 2026-12-08 08:40:08 | [bald-got-types](https://crates.io/crates/bald-got-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 08:44:25 | [laravel-rust-gdpr](https://crates.io/crates/laravel-rust-gdpr) | 0.1.0 | 0 | GDPR core for Laravel for Rust: data categories (Art. 4, 9, 10), lawful bases (… |
+| 2026-12-08 08:44:44 | [rtci-video](https://crates.io/crates/rtci-video) | 0.6.12 | 0 | Sans-I/O video pipeline for RTC: frame assembly, frame reference finding, a jit… |
+| 2026-12-08 08:45:01 | [yori-relay-protocol](https://crates.io/crates/yori-relay-protocol) | 0.1.0 | 0 | The relay protocol: its frames, the link they travel on, the proof of a device… |
+| 2026-12-08 08:45:52 | [cortexa-aws-neptunedata](https://crates.io/crates/cortexa-aws-neptunedata) | 0.1.0 | 0 | AWS NEPTUNEDATA service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 08:48:17 | [excerr](https://crates.io/crates/excerr) | 0.1.0 | 0 | A stacked error implementation for providing context to errors |
+| 2026-12-08 08:49:06 | [kinet-color](https://crates.io/crates/kinet-color) | 0.0.1 | 0 | Color types, color spaces and transfer functions for Kinet. |
+| 2026-12-08 08:49:11 | [kinet-geom](https://crates.io/crates/kinet-geom) | 0.0.1 | 0 | Geometry primitives, paths, flattening and stroking for Kinet. |
+| 2026-12-08 08:49:16 | [kinet-stats](https://crates.io/crates/kinet-stats) | 0.0.1 | 0 | Frame statistics, stage timing and tracing conventions for Kinet. |
+| 2026-12-08 08:49:21 | [kinet-gpu](https://crates.io/crates/kinet-gpu) | 0.0.1 | 0 | WebGPU-shaped hardware abstraction layer and backends for Kinet. |
+| 2026-12-08 08:49:26 | [kinet-paint](https://crates.io/crates/kinet-paint) | 0.0.1 | 0 | Pure-data paint, brush, blend and filter descriptors for Kinet. |
+| 2026-12-08 08:49:51 | [marlene](https://crates.io/crates/marlene) | 0.1.0 | 0 | A small, model-driven SDK for defining and running AI agents in Rust. |
+| 2026-12-08 08:49:52 | [soil_peri_core](https://crates.io/crates/soil_peri_core) | 0.1.0 | 0 | Peridynamics simulation framework with plugin architecture (dev_soil_peri umbre… |
+| 2026-12-08 08:54:22 | [laravel-rust-gdpr-audit-log](https://crates.io/crates/laravel-rust-gdpr-audit-log) | 0.1.0 | 0 | GDPR audit trail (Arts. 5(2) and 30) for Laravel for Rust: who viewed, changed,… |
+| 2026-12-08 08:55:52 | [cortexa-aws-network-firewall](https://crates.io/crates/cortexa-aws-network-firewall) | 0.1.0 | 0 | AWS NETWORK-FIREWALL service client and resource abstractions for cortexa-rust-… |
+| 2026-12-08 08:55:55 | [yamqtt](https://crates.io/crates/yamqtt) | 0.0.0 | 0 | Yet another MQTT library for Rust |
+| 2026-12-08 08:57:42 | [rupirate-image](https://crates.io/crates/rupirate-image) | 0.1.0 | 0 | Image manipulation for Laravel Rust: read an image, chain operations on it, enc… |
+| 2026-12-08 08:59:37 | [kinet-pathops](https://crates.io/crates/kinet-pathops) | 0.0.1 | 0 | Boolean operations, simplification and offsetting of paths for Kinet. |
+| 2026-12-08 08:59:53 | [soil_peri_test_utils](https://crates.io/crates/soil_peri_test_utils) | 0.1.0 | 0 | Shared test, MPI-invariance, and example harness utilities for dev_soil_peri |
+| 2026-12-08 09:01:06 | [atomdance-player](https://crates.io/crates/atomdance-player) | 1.0.0 | 0 | Plays and exports AtomDance scene files: a viewer window, PNG, SVG and MP4 |
+| 2026-12-08 09:02:03 | [dezhban](https://crates.io/crates/dezhban) | 0.1.0 | 0 | Zero-dependency sync and runtime-independent async resilience strategies |
+| 2026-12-08 09:03:55 | [bald-icf-prefilter](https://crates.io/crates/bald-icf-prefilter) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 09:04:06 | [bald-icf-types](https://crates.io/crates/bald-icf-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 09:04:21 | [laravel-rust-gdpr-breaches](https://crates.io/crates/laravel-rust-gdpr-breaches) | 0.1.0 | 0 | GDPR personal data breaches (Arts. 33 and 34) for Laravel for Rust: register, a… |
+| 2026-12-08 09:04:22 | [sc-record-attr](https://crates.io/crates/sc-record-attr) | 0.5.0 | 0 | No-op stand-in for sc-lint-attributes' `sc_lint` attribute, so record annotatio… |
+| 2026-12-08 09:05:29 | [sc-storage](https://crates.io/crates/sc-storage) | 0.5.0 | 0 | Engine-neutral row storage contracts with ordered composite keys. |
+| 2026-12-08 09:05:50 | [cortexa-aws-network-security-manager](https://crates.io/crates/cortexa-aws-network-security-manager) | 0.1.0 | 0 | AWS NETWORK-SECURITY-MANAGER service client and resource abstractions for corte… |
+| 2026-12-08 09:06:54 | [sc-runtime-db-sqlite](https://crates.io/crates/sc-runtime-db-sqlite) | 0.5.0 | 0 | SQLite adapter for the sc-storage contract: one serial writer plus a reader poo… |
+| 2026-12-08 09:08:14 | [sc-runtime-db-sqlx](https://crates.io/crates/sc-runtime-db-sqlx) | 0.5.0 | 0 | SQLx storage adapter for PostgreSQL and MySQL |
+| 2026-12-08 09:09:08 | [rupirate-spatie-image](https://crates.io/crates/rupirate-spatie-image) | 0.1.0 | 0 | Image manipulation with a Spatie-style fluent API. |
+| 2026-12-08 09:09:23 | [sc-invoke](https://crates.io/crates/sc-invoke) | 0.5.0 | 0 | General asynchronous process and Python invocation contracts and implementation… |
+| 2026-12-08 09:09:44 | [kinet-codec](https://crates.io/crates/kinet-codec) | 0.0.1 | 0 | Pixel buffers and image codecs for Kinet. |
+| 2026-12-08 09:10:02 | [bald-input-cache-format](https://crates.io/crates/bald-input-cache-format) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 09:10:36 | [grippo-macros](https://crates.io/crates/grippo-macros) | 0.4.0 | 0 | Compile-time pattern checks for grippo. |
+| 2026-12-08 09:11:30 | [monty-invoke](https://crates.io/crates/monty-invoke) | 0.5.0 | 0 | Monty (embedded Python) implementation of the sc-invoke Invoker interface. |
+| 2026-12-08 09:13:47 | [contdb](https://crates.io/crates/contdb) | 0.0.0 | 0 | A timeseries+geospatial database |
+| 2026-12-08 09:14:25 | [laravel-rust-gdpr-children](https://crates.io/crates/laravel-rust-gdpr-children) | 0.1.0 | 0 | GDPR children's consent (Art. 8) for Laravel for Rust: age assurance that expir… |
+| 2026-12-08 09:15:42 | [cortexa-aws-networkflowmonitor](https://crates.io/crates/cortexa-aws-networkflowmonitor) | 0.1.0 | 0 | AWS NETWORKFLOWMONITOR service client and resource abstractions for cortexa-rus… |
 
 ## Data source
 
