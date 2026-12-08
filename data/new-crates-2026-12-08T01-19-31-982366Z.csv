@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T00:23:53.071476Z,evaluate,0.0.1,0,0,https://github.com/BenjaminLucier/evaluate,Evaluation harness for LLM applications and agents.
+2026-12-08T00:24:17.423339Z,petunia-tiff,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for generic tiled / pyramidal TIFF and BigTIFF whole-slide histology images.
+2026-12-08T00:24:20.579199Z,octara-bridge-build,0.8.0,0,0,https://github.com/octoii-works/octara,Build-script helpers for Octara Swift and Android platform bridges.
+2026-12-08T00:24:53.723853Z,octara-native,0.8.0,0,0,https://github.com/octoii-works/octara,"Explicit native controls, system modals, and window chrome for Octara."
+2026-12-08T00:24:55.263673Z,octara-ui,0.8.0,0,0,https://github.com/octoii-works/octara,"Themed controls, headless interaction parts, control glyphs, and SVG utilities for Octara."
+2026-12-08T00:25:01.098986Z,octara-tui,0.8.0,0,0,https://github.com/octoii-works/octara,Cell-native terminal components for Octara.
+2026-12-08T00:27:04.259699Z,stadiamaps,0.1.0,0,0,https://github.com/BenjaminLucier/stadiamaps,"Unofficial async Rust client for the Stadia Maps API: geocoding, routing, elevation and time zones."
+2026-12-08T00:27:17.350644Z,mobula-rbac,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's role based access control: permissions declared in code, held by whatever the app says holds them, checked in handlers."
+2026-12-08T00:27:18.549395Z,ricemath-finite-fields-codes,0.1.0,0,0,https://github.com/ricemath/ricemath-finite-fields-codes-rust,"Finite field (Galois field GF(p), GF(p^m)) arithmetic, polynomial factoring, Reed-Solomon, BCH, Hamming and Reed-Muller error-correcting codes, code bounds. Exact integers, no_std."
+2026-12-08T00:31:41.121023Z,ffcrate-media-library,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Photo and video catalogue and native Photos access
+2026-12-08T00:34:16.634702Z,petunia-huron,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Huron TissueScope / MACROscan whole-slide histology images.
+2026-12-08T00:34:26.538524Z,ptvrs-codegen,0.1.0,0,0,https://github.com/tascord/ptvrs,Procedural macro for generating PTV API clients from Swagger specifications
+2026-12-08T00:34:33.280027Z,ptvrs-macros,0.1.0,0,0,https://github.com/tascord/ptvrs,Internal procedural macros for PTV API tests
+2026-12-08T00:37:18.325408Z,ricemath-finite-math,0.1.0,0,0,https://github.com/ricemath/ricemath-finite-math-rust,"Loan payment, future and present value, NPV, IRR, amortization, annuity, compound interest, depreciation, matrix and Markov chain math for f32 and f64; no_std, no allocation."
+2026-12-08T00:37:27.334313Z,mobula-limiter,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's rate limiting: a limiter is a value, attached to routes or spent from business code, over a memory or Redis store."
+2026-12-08T00:41:39.36652Z,ffcrate-orientation,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Independent physical and screen orientation values for FFCrate
+2026-12-08T00:44:16.847757Z,petunia-ome-tiff,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for OME-TIFF (Open Microscopy Environment) whole-slide histology images.
+2026-12-08T00:47:18.392372Z,ricemath-fluid-channel,0.1.0,0,0,https://github.com/ricemath/ricemath-fluid-channel-rust,"Open-channel hydraulics: Manning and Chezy discharge, normal and critical depth, hydraulic jumps, direct and standard steps, weirs, and culvert outlet control; f32/f64, no_std."
+2026-12-08T00:47:38.525658Z,mobula-oauth,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's OAuth 2.1 authorization server, embedded in the app: the app owns login and consent, the package owns the protocol."
+2026-12-08T00:48:57.015329Z,bsed-isa-arm,1.2.0,0,0,https://github.com/barewordlabs/bsed,Template-only ARM32 (A32) and Thumb/Thumb-2 (T16/T32) instruction codec for Bsed
+2026-12-08T00:51:40.904051Z,ffcrate-phone,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Offline international phone input and country metadata
+2026-12-08T00:53:17.927713Z,tty-fx,0.1.0,0,0,https://github.com/nyavke-abs/tty-fx,"Terminal ASCII player for video, GIFs, images, scenes, audio visualizer, clock, text effects, and karaoke lyrics"
+2026-12-08T00:53:29.823193Z,agent-framework-hosting-mcp,0.17.0,0,0,https://github.com/codehalwell/agent-framework-rs,Expose agents and workflows as MCP tools in an app-owned MCP server
+2026-12-08T00:53:45.815727Z,agent-framework-cohere,0.17.0,0,0,https://github.com/codehalwell/agent-framework-rs,Cohere multimodal embeddings (Cohere API and Microsoft Foundry) for agent-framework-rs
+2026-12-08T00:54:16.963682Z,petunia-philips,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Philips single-file TIFF whole-slide histology images.
+2026-12-08T00:57:17.901096Z,ricemath-fluid-compressible,0.1.0,0,0,https://github.com/ricemath/ricemath-fluid-compressible-rust,"Compressible gas flow in Rust: isentropic Mach relations, normal and oblique shocks, Prandtl-Meyer expansion, Fanno friction and Rayleigh heat addition; inverse solves, f32/f64, no_std."
+2026-12-08T01:01:39.352785Z,ffcrate-safe-area,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Dependency-free safe area measurements for FFCrate
+2026-12-08T01:01:49.753496Z,pdfukei,0.9.2,0,0,https://github.com/armaniacs/pdfukei,Automatically detect and split two-page spreads in scanned PDFs without quality loss
+2026-12-08T01:01:59.356897Z,microsoft-webui-css,3.4.0,0,0,https://github.com/microsoft/webui,Zero-dependency CSS lexical scanner and minifier for WebUI
+2026-12-08T01:03:48.755186Z,moonproof-ir,0.3.0,0,0,https://github.com/salamaashoush/moonproof,"MoonIr: the Compact contract IR moonproof's lifter produces and MoonVM executes, with its contract.mpir encoding"
+2026-12-08T01:03:54.31161Z,moonproof-vm,0.3.0,0,0,https://github.com/salamaashoush/moonproof,"MoonVM: the MoonIr contract interpreter, wasm-friendly"
+2026-12-08T01:04:17.04605Z,petunia-qptiff,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Akoya / PerkinElmer qptiff multiplex fluorescence and brightfield whole-slide images.
+2026-12-08T01:07:12.630097Z,talyon-script,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,"TalyonScript: non-repainting, orderflow-native TypeScript-syntax indicator and strategy language and VM"
+2026-12-08T01:07:17.961505Z,ricemath-fluid-fittings,0.1.0,0,0,https://github.com/ricemath/ricemath-fluid-fittings-rust,"Pipe fitting pressure loss coefficients, valve Cv and Kv conversions, and ISO 5167 orifice and nozzle flow meters for f32 and f64 in no_std Rust."
+2026-12-08T01:07:54.007911Z,streamy,0.1.0,0,0,https://github.com/kralverde/streamy,no_std streaming sync and async encode and decode generation
+2026-12-08T01:11:39.365939Z,ffcrate-dimensions,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Logical window measurements and safe areas for FFCrate
+2026-12-08T01:13:45.966812Z,synvak-db,0.1.4,0,0,https://github.com/synvak/synvak,"Embedded open database (CC0-1.0) of repository files that run code without an explicit command, for synvak"
+2026-12-08T01:13:48.991649Z,synvak-core,0.1.4,0,0,https://github.com/synvak/synvak,"Deterministic, offline engine that finds what a git tree can execute on its own"
+2026-12-08T01:13:55.343385Z,synvak,0.1.4,0,0,https://github.com/synvak/synvak,"Deterministic, offline scanner for files that make a repository run code on its own"
+2026-12-08T01:14:17.283921Z,petunia-trestle,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Trestle / MedScan multi-file TIFF whole-slide histology images.
+2026-12-08T01:16:04.29999Z,org-query,0.1.0,0,0,https://github.com/agent-harbor/oq,"Lossless Org-mode queries, edits, and declarative validation"
+2026-12-08T01:16:05.888812Z,org-query-cli,0.1.0,0,0,https://github.com/agent-harbor/oq,"Query, edit, and validate Org-mode documents"
+2026-12-08T01:17:18.158595Z,ricemath-fluid-network,0.1.0,0,0,https://github.com/ricemath/ricemath-fluid-network-rust,"Water pipe network hydraulics: Hazen-Williams, Darcy-Weisbach, Manning head loss, Todini-Pilati gradient solver and extended-period simulation. Allocation-free Rust for f32/f64 and no_std."
+2026-12-08T01:17:34.893007Z,laravel-socialite-apple,0.1.0,0,0,https://github.com/riseno/laravel-socialite-apple,Sign in with Apple driver for Laravel Rust social login.

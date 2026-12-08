@@ -8,68 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 00:22 UTC
+## Latest list — 2026-12-08 01:19 UTC
 
-New crates published between 2026-12-07 23:22 UTC and 2026-12-08 00:22 UTC.
+New crates published between 2026-12-08 00:22 UTC and 2026-12-08 01:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-08T00-22-16-297812Z.csv)
+[Full CSV](data/new-crates-2026-12-08T01-19-31-982366Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-07 23:24:16 | [petunia-mrxs](https://crates.io/crates/petunia-mrxs) | 0.1.2 | 0 | Self-contained reader for 3DHistech MIRAX (.mrxs) whole-slide images. |
-| 2026-12-07 23:24:45 | [ferridriver-codegen](https://crates.io/crates/ferridriver-codegen) | 0.9.0 | 0 | Interactive browser action recorder, code emitters (Rust, TypeScript, Gherkin),… |
-| 2026-12-07 23:26:05 | [mobula-openapi](https://crates.io/crates/mobula-openapi) | 0.0.1 | 0 | OpenAPI documents of a mobula app's routes, and the schemas of the types they r… |
-| 2026-12-07 23:27:19 | [ricemath-dimensional](https://crates.io/crates/ricemath-dimensional) | 0.1.0 | 0 | Dimensional analysis in Rust: exact Buckingham pi groups, dimension matrix rank… |
-| 2026-12-07 23:28:07 | [swapdrive](https://crates.io/crates/swapdrive) | 0.3.0 | 0 | Fast native Rust hot/cold object storage, folder mirror backup, and agent-first… |
-| 2026-12-07 23:31:09 | [eternalist-rat-contract](https://crates.io/crates/eternalist-rat-contract) | 0.1.1 | 0 | Rat product identity and native acceptance contract |
-| 2026-12-07 23:31:19 | [eternalist-rat-engine](https://crates.io/crates/eternalist-rat-engine) | 0.1.1 | 0 | Probabilistic modelling language, compiler and inference engine |
-| 2026-12-07 23:31:39 | [ffcrate-cache](https://crates.io/crates/ffcrate-cache) | 0.9.0 | 0 | Grouped disk and memory LRU caches for FFCrate |
-| 2026-12-07 23:32:17 | [eternalist-rat](https://crates.io/crates/eternalist-rat) | 0.1.1 | 0 | Bayesian sandtable: agent-built probabilistic models drawn as plate diagrams |
-| 2026-12-07 23:34:17 | [petunia-ndpi](https://crates.io/crates/petunia-ndpi) | 0.1.2 | 0 | Self-contained reader for Hamamatsu NDPI whole-slide histology images. |
-| 2026-12-07 23:34:30 | [bluffproof](https://crates.io/crates/bluffproof) | 0.1.0 | 0 | Test AI-generated code with differential fuzzing against a reference compiled f… |
-| 2026-12-07 23:36:18 | [mobula-queue](https://crates.io/crates/mobula-queue) | 0.0.1 | 0 | mobula's background jobs: `#[job]` declares one, a `#[queue]` on a resource car… |
-| 2026-12-07 23:36:47 | [mynox-macros](https://crates.io/crates/mynox-macros) | 0.1.0 | 0 | Procedural macros for mynox. |
-| 2026-12-07 23:37:18 | [ricemath-dynamics](https://crates.io/crates/ricemath-dynamics) | 0.1.0 | 0 | Linear structural dynamics: SDOF vibration, Newmark-beta time histories, elasti… |
-| 2026-12-07 23:41:41 | [ffcrate-http](https://crates.io/crates/ffcrate-http) | 0.9.0 | 0 | Platform HTTPS transport shared by FFCrate assets and updates |
-| 2026-12-07 23:44:17 | [petunia-raster](https://crates.io/crates/petunia-raster) | 0.1.2 | 0 | Reader for standard raster images (JPEG, PNG) as one-level petunia images. |
-| 2026-12-07 23:46:31 | [mobula-storage](https://crates.io/crates/mobula-storage) | 0.0.1 | 0 | mobula's file storage and its `disk` resource kind: `#[disk(name = "invoices")]… |
-| 2026-12-07 23:47:18 | [ricemath-elliptic-modular](https://crates.io/crates/ricemath-elliptic-modular) | 0.1.0 | 0 | Elliptic integrals, Jacobi elliptic and theta functions, elliptic nome, Dedekin… |
-| 2026-12-07 23:51:41 | [ffcrate-assets](https://crates.io/crates/ffcrate-assets) | 0.9.0 | 0 | Bundled, local and network assets for FFCrate |
-| 2026-12-07 23:52:25 | [laravel-archipelago-macros](https://crates.io/crates/laravel-archipelago-macros) | 0.1.0 | 0 | The attributes of laravel-archipelago: #[derive(Message)] and #[answers]. |
-| 2026-12-07 23:53:05 | [stygia](https://crates.io/crates/stygia) | 0.0.0 | 0 | Placeholder |
-| 2026-12-07 23:53:25 | [temporalio-aws-lambda-worker](https://crates.io/crates/temporalio-aws-lambda-worker) | 0.1.0 | 0 | AWS Lambda integration for the Temporal Rust SDK |
-| 2026-12-07 23:53:43 | [stratum-hub](https://crates.io/crates/stratum-hub) | 0.1.0-alpha.9 | 0 | Host daemon that serves stdio MCP servers to network-less workspace containers… |
-| 2026-12-07 23:54:16 | [petunia-remote](https://crates.io/crates/petunia-remote) | 0.1.2 | 0 | Remote (http/s3/gcs/azure/webdav) byte-range Source for the petunia readers. |
-| 2026-12-07 23:56:04 | [bt-classic-hsp](https://crates.io/crates/bt-classic-hsp) | 0.0.5 | 0 | Sans-IO HSP 1.2 Headset and Audio Gateway profiles for Bluetooth Classic |
-| 2026-12-07 23:56:39 | [bt-classic-stack](https://crates.io/crates/bt-classic-stack) | 0.0.5 | 0 | Sans-IO composed Bluetooth Classic stack over the core and profile crates |
-| 2026-12-07 23:56:45 | [mobula-auth](https://crates.io/crates/mobula-auth) | 0.0.1 | 0 | mobula's authentication: who is calling, through access tokens. |
-| 2026-12-07 23:57:03 | [voltaic-lean](https://crates.io/crates/voltaic-lean) | 2.0.0 | 0 | Emits a Lean 4 model of the pure fragment of a Voltaic source file. |
-| 2026-12-07 23:57:18 | [ricemath-energy-basic](https://crates.io/crates/ricemath-energy-basic) | 0.1.0 | 0 | Building energy: heating and cooling degree days, Met Office and Erbs methods,… |
-| 2026-12-07 23:58:14 | [laravel-archipelago](https://crates.io/crates/laravel-archipelago) | 0.1.0 | 0 | Independent services for Laravel Rust: signed calls, events, and read-only copi… |
-| 2026-12-07 23:58:25 | [laravel-archipelago-rpc-http](https://crates.io/crates/laravel-archipelago-rpc-http) | 0.1.0 | 0 | Signed HTTP calls between Laravel Rust services, for laravel-archipelago. |
-| 2026-12-07 23:58:34 | [laravel-archipelago-stream-transport-redis](https://crates.io/crates/laravel-archipelago-stream-transport-redis) | 0.1.0 | 0 | Events between Laravel Rust services over Redis Streams, for laravel-archipelag… |
-| 2026-12-07 23:58:44 | [laravel-archipelago-stream-publisher-outbox](https://crates.io/crates/laravel-archipelago-stream-publisher-outbox) | 0.1.0 | 0 | Events written in the service's database with its own work, then sent by stream… |
-| 2026-12-08 00:00:48 | [dataspace](https://crates.io/crates/dataspace) | 0.0.1 | 0 | The Eclipse Dataspace Protocol for Rust, sans-I/O: catalog, contract negotiatio… |
-| 2026-12-08 00:01:14 | [basalth](https://crates.io/crates/basalth) | 0.0.1 | 0 | Lightweight self-hosted monitoring and alerting |
-| 2026-12-08 00:01:41 | [ffcrate-i18n](https://crates.io/crates/ffcrate-i18n) | 0.9.0 | 0 | First-party locale negotiation, message catalogs and formatting for FFCrate |
-| 2026-12-08 00:01:42 | [certfuzz-adapter](https://crates.io/crates/certfuzz-adapter) | 0.1.0 | 0 | Adapter contract between certfuzz and the X.509 stacks it tests |
-| 2026-12-08 00:01:44 | [certfuzz](https://crates.io/crates/certfuzz) | 0.1.0 | 0 | Generator and differential tester for X.509 implementations |
-| 2026-12-08 00:02:52 | [laravel-archipelago-stream-consumer-inbox](https://crates.io/crates/laravel-archipelago-stream-consumer-inbox) | 0.1.0 | 0 | Events written in the service's database on arrival, each handler's work done o… |
-| 2026-12-08 00:04:16 | [petunia-scn](https://crates.io/crates/petunia-scn) | 0.1.2 | 0 | Self-contained reader for Leica SCN whole-slide images (single-file BigTIFF + L… |
-| 2026-12-08 00:06:55 | [mobula-events](https://crates.io/crates/mobula-events) | 0.0.1 | 0 | mobula's events: `#[event]` declares one, `Receivers` react to it, and `Events`… |
-| 2026-12-08 00:07:17 | [ricemath-expmath](https://crates.io/crates/ricemath-expmath) | 0.1.0 | 0 | Continued fractions, rational approximations, Pell equations, Pade approximants… |
-| 2026-12-08 00:08:24 | [rustmathx](https://crates.io/crates/rustmathx) | 0.1.0 | 0 | A lightweight and easy-to-use mathematical utility library for Rust. |
-| 2026-12-08 00:08:49 | [deboing](https://crates.io/crates/deboing) | 0.1.0 | 0 | A value debouncer that calls a closure with the debounced value. |
-| 2026-12-08 00:11:39 | [ffcrate-image](https://crates.io/crates/ffcrate-image) | 0.9.0 | 0 | Bounded RGBA image transformations and a portable PNG encoder |
-| 2026-12-08 00:11:45 | [cactusdb-cypher](https://crates.io/crates/cactusdb-cypher) | 0.1.0 | 0 | openCypher front end for CactusDB: parser, AST, pretty-printer and semantic ana… |
-| 2026-12-08 00:14:17 | [petunia-svs](https://crates.io/crates/petunia-svs) | 0.1.2 | 0 | Self-contained reader for Aperio SVS (TIFF-based) histology slides. |
-| 2026-12-08 00:17:06 | [mobula-mail](https://crates.io/crates/mobula-mail) | 0.0.1 | 0 | mobula's mail: plain, serializable `Message`s with parsed addresses, sent by a… |
-| 2026-12-08 00:17:19 | [ricemath-extreme](https://crates.io/crates/ricemath-extreme) | 0.1.0 | 0 | Extreme value statistics: generalized extreme value (GEV) and Pareto (GPD) dist… |
-| 2026-12-08 00:21:28 | [aegis-gitops-api](https://crates.io/crates/aegis-gitops-api) | 0.1.0 | 0 | HTTP wire types of the Aegis controller and agent API |
-| 2026-12-08 00:21:35 | [aegis-gitops-domain](https://crates.io/crates/aegis-gitops-domain) | 0.1.0 | 0 | Aegis domain model: validated value objects for GitOps over Docker Compose stac… |
-| 2026-12-08 00:21:39 | [ffcrate-macros](https://crates.io/crates/ffcrate-macros) | 0.9.0 | 0 | JSX and component macros for the FFCrate Rust UI framework |
-| 2026-12-08 00:21:54 | [aegis-gitops-application](https://crates.io/crates/aegis-gitops-application) | 0.1.0 | 0 | Aegis use cases and ports for GitOps over Docker Compose stacks |
-| 2026-12-08 00:22:00 | [laravel-rust-rijksregisternummer](https://crates.io/crates/laravel-rust-rijksregisternummer) | 0.1.0 | 0 | Rust port of setbased/rijksregisternummer: validate, format, parse and create B… |
+| 2026-12-08 00:23:53 | [evaluate](https://crates.io/crates/evaluate) | 0.0.1 | 0 | Evaluation harness for LLM applications and agents. |
+| 2026-12-08 00:24:17 | [petunia-tiff](https://crates.io/crates/petunia-tiff) | 0.1.2 | 0 | Self-contained reader for generic tiled / pyramidal TIFF and BigTIFF whole-slid… |
+| 2026-12-08 00:24:20 | [octara-bridge-build](https://crates.io/crates/octara-bridge-build) | 0.8.0 | 0 | Build-script helpers for Octara Swift and Android platform bridges. |
+| 2026-12-08 00:24:53 | [octara-native](https://crates.io/crates/octara-native) | 0.8.0 | 0 | Explicit native controls, system modals, and window chrome for Octara. |
+| 2026-12-08 00:24:55 | [octara-ui](https://crates.io/crates/octara-ui) | 0.8.0 | 0 | Themed controls, headless interaction parts, control glyphs, and SVG utilities… |
+| 2026-12-08 00:25:01 | [octara-tui](https://crates.io/crates/octara-tui) | 0.8.0 | 0 | Cell-native terminal components for Octara. |
+| 2026-12-08 00:27:04 | [stadiamaps](https://crates.io/crates/stadiamaps) | 0.1.0 | 0 | Unofficial async Rust client for the Stadia Maps API: geocoding, routing, eleva… |
+| 2026-12-08 00:27:17 | [mobula-rbac](https://crates.io/crates/mobula-rbac) | 0.0.1 | 0 | mobula's role based access control: permissions declared in code, held by whate… |
+| 2026-12-08 00:27:18 | [ricemath-finite-fields-codes](https://crates.io/crates/ricemath-finite-fields-codes) | 0.1.0 | 0 | Finite field (Galois field GF(p), GF(p^m)) arithmetic, polynomial factoring, Re… |
+| 2026-12-08 00:31:41 | [ffcrate-media-library](https://crates.io/crates/ffcrate-media-library) | 0.9.0 | 0 | Photo and video catalogue and native Photos access |
+| 2026-12-08 00:34:16 | [petunia-huron](https://crates.io/crates/petunia-huron) | 0.1.2 | 0 | Self-contained reader for Huron TissueScope / MACROscan whole-slide histology i… |
+| 2026-12-08 00:34:26 | [ptvrs-codegen](https://crates.io/crates/ptvrs-codegen) | 0.1.0 | 0 | Procedural macro for generating PTV API clients from Swagger specifications |
+| 2026-12-08 00:34:33 | [ptvrs-macros](https://crates.io/crates/ptvrs-macros) | 0.1.0 | 0 | Internal procedural macros for PTV API tests |
+| 2026-12-08 00:37:18 | [ricemath-finite-math](https://crates.io/crates/ricemath-finite-math) | 0.1.0 | 0 | Loan payment, future and present value, NPV, IRR, amortization, annuity, compou… |
+| 2026-12-08 00:37:27 | [mobula-limiter](https://crates.io/crates/mobula-limiter) | 0.0.1 | 0 | mobula's rate limiting: a limiter is a value, attached to routes or spent from… |
+| 2026-12-08 00:41:39 | [ffcrate-orientation](https://crates.io/crates/ffcrate-orientation) | 0.9.0 | 0 | Independent physical and screen orientation values for FFCrate |
+| 2026-12-08 00:44:16 | [petunia-ome-tiff](https://crates.io/crates/petunia-ome-tiff) | 0.1.2 | 0 | Self-contained reader for OME-TIFF (Open Microscopy Environment) whole-slide hi… |
+| 2026-12-08 00:47:18 | [ricemath-fluid-channel](https://crates.io/crates/ricemath-fluid-channel) | 0.1.0 | 0 | Open-channel hydraulics: Manning and Chezy discharge, normal and critical depth… |
+| 2026-12-08 00:47:38 | [mobula-oauth](https://crates.io/crates/mobula-oauth) | 0.0.1 | 0 | mobula's OAuth 2.1 authorization server, embedded in the app: the app owns logi… |
+| 2026-12-08 00:48:57 | [bsed-isa-arm](https://crates.io/crates/bsed-isa-arm) | 1.2.0 | 0 | Template-only ARM32 (A32) and Thumb/Thumb-2 (T16/T32) instruction codec for Bsed |
+| 2026-12-08 00:51:40 | [ffcrate-phone](https://crates.io/crates/ffcrate-phone) | 0.9.0 | 0 | Offline international phone input and country metadata |
+| 2026-12-08 00:53:17 | [tty-fx](https://crates.io/crates/tty-fx) | 0.1.0 | 0 | Terminal ASCII player for video, GIFs, images, scenes, audio visualizer, clock,… |
+| 2026-12-08 00:53:29 | [agent-framework-hosting-mcp](https://crates.io/crates/agent-framework-hosting-mcp) | 0.17.0 | 0 | Expose agents and workflows as MCP tools in an app-owned MCP server |
+| 2026-12-08 00:53:45 | [agent-framework-cohere](https://crates.io/crates/agent-framework-cohere) | 0.17.0 | 0 | Cohere multimodal embeddings (Cohere API and Microsoft Foundry) for agent-frame… |
+| 2026-12-08 00:54:16 | [petunia-philips](https://crates.io/crates/petunia-philips) | 0.1.2 | 0 | Self-contained reader for Philips single-file TIFF whole-slide histology images. |
+| 2026-12-08 00:57:17 | [ricemath-fluid-compressible](https://crates.io/crates/ricemath-fluid-compressible) | 0.1.0 | 0 | Compressible gas flow in Rust: isentropic Mach relations, normal and oblique sh… |
+| 2026-12-08 01:01:39 | [ffcrate-safe-area](https://crates.io/crates/ffcrate-safe-area) | 0.9.0 | 0 | Dependency-free safe area measurements for FFCrate |
+| 2026-12-08 01:01:49 | [pdfukei](https://crates.io/crates/pdfukei) | 0.9.2 | 0 | Automatically detect and split two-page spreads in scanned PDFs without quality… |
+| 2026-12-08 01:01:59 | [microsoft-webui-css](https://crates.io/crates/microsoft-webui-css) | 3.4.0 | 0 | Zero-dependency CSS lexical scanner and minifier for WebUI |
+| 2026-12-08 01:03:48 | [moonproof-ir](https://crates.io/crates/moonproof-ir) | 0.3.0 | 0 | MoonIr: the Compact contract IR moonproof's lifter produces and MoonVM executes… |
+| 2026-12-08 01:03:54 | [moonproof-vm](https://crates.io/crates/moonproof-vm) | 0.3.0 | 0 | MoonVM: the MoonIr contract interpreter, wasm-friendly |
+| 2026-12-08 01:04:17 | [petunia-qptiff](https://crates.io/crates/petunia-qptiff) | 0.1.2 | 0 | Self-contained reader for Akoya / PerkinElmer qptiff multiplex fluorescence and… |
+| 2026-12-08 01:07:12 | [talyon-script](https://crates.io/crates/talyon-script) | 0.1.1 | 0 | TalyonScript: non-repainting, orderflow-native TypeScript-syntax indicator and… |
+| 2026-12-08 01:07:17 | [ricemath-fluid-fittings](https://crates.io/crates/ricemath-fluid-fittings) | 0.1.0 | 0 | Pipe fitting pressure loss coefficients, valve Cv and Kv conversions, and ISO 5… |
+| 2026-12-08 01:07:54 | [streamy](https://crates.io/crates/streamy) | 0.1.0 | 0 | no_std streaming sync and async encode and decode generation |
+| 2026-12-08 01:11:39 | [ffcrate-dimensions](https://crates.io/crates/ffcrate-dimensions) | 0.9.0 | 0 | Logical window measurements and safe areas for FFCrate |
+| 2026-12-08 01:13:45 | [synvak-db](https://crates.io/crates/synvak-db) | 0.1.4 | 0 | Embedded open database (CC0-1.0) of repository files that run code without an e… |
+| 2026-12-08 01:13:48 | [synvak-core](https://crates.io/crates/synvak-core) | 0.1.4 | 0 | Deterministic, offline engine that finds what a git tree can execute on its own |
+| 2026-12-08 01:13:55 | [synvak](https://crates.io/crates/synvak) | 0.1.4 | 0 | Deterministic, offline scanner for files that make a repository run code on its… |
+| 2026-12-08 01:14:17 | [petunia-trestle](https://crates.io/crates/petunia-trestle) | 0.1.2 | 0 | Self-contained reader for Trestle / MedScan multi-file TIFF whole-slide histolo… |
+| 2026-12-08 01:16:04 | [org-query](https://crates.io/crates/org-query) | 0.1.0 | 0 | Lossless Org-mode queries, edits, and declarative validation |
+| 2026-12-08 01:16:05 | [org-query-cli](https://crates.io/crates/org-query-cli) | 0.1.0 | 0 | Query, edit, and validate Org-mode documents |
+| 2026-12-08 01:17:18 | [ricemath-fluid-network](https://crates.io/crates/ricemath-fluid-network) | 0.1.0 | 0 | Water pipe network hydraulics: Hazen-Williams, Darcy-Weisbach, Manning head los… |
+| 2026-12-08 01:17:34 | [laravel-socialite-apple](https://crates.io/crates/laravel-socialite-apple) | 0.1.0 | 0 | Sign in with Apple driver for Laravel Rust social login. |
 
 ## Data source
 
