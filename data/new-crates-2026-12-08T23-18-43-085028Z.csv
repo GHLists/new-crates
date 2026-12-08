@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T22:19:46.754469Z,paper-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,Printable paper-backup chunking and recovery — framed chunk format with checksums (L2 pattern)
+2026-12-08T22:20:00.897095Z,bald-args-script-command,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T22:20:22.274801Z,reyin-ipp,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,IPP Everywhere-style print server for Reyin (full conformance is not claimed yet).
+2026-12-08T22:20:52.902501Z,symblr,0.1.0,0,0,https://github.com/ml-rust/symblr,"Pure-Rust static engineering vector symbol catalog (SVG, anchor ports, metadata) for ISO 10628 P&ID, ISA-5.1, IEC 60617 electrical, and GD&T diagrams."
+2026-12-08T22:21:04.852285Z,carbyne-debug,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation diagnostic toolkit: canonical hexdump, byte-diff, linear-space Myers/Patience diff, and zero-copy ELF64/DWARF viewer"
+2026-12-08T22:22:00.896227Z,fieldr-core,0.1.0,0,0,https://github.com/ml-rust/fieldr,"Core VTQ telemetry types, PDU register-block coalescing, client traits, and SBO wire frames for fieldr"
+2026-12-08T22:22:03.765426Z,fieldr-modbus,0.1.0,0,0,https://github.com/ml-rust/fieldr,Pure-Rust Modbus TCP and RTU PDU frame codecs and register-block coalescing for fieldr
+2026-12-08T22:22:05.91306Z,fieldr-s7,0.1.0,0,0,https://github.com/ml-rust/fieldr,"Pure-Rust TPKT/COTP/S7comm read-only PDU codec, DB address parser, and PDU packer for fieldr"
+2026-12-08T22:22:16.233155Z,scadar-worm,0.1.0,0,0,https://github.com/ml-rust/scadar,"Zero-SQLite pure-Rust cryptographic WORM audit chain, Merkle root builder, TPM key trust store, and offline manifest verifier"
+2026-12-08T22:24:19.456107Z,valhalla-odin,0.1.0,0,0,https://github.com/wearekesk/valhalla,Maneuver generation and narratives for the Valhalla routing engine
+2026-12-08T22:24:22.530022Z,jeffersongoncalves-laravel-rust-keywords-everywhere,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-keywords-everywhere,"Keywords Everywhere API v1 client for Laravel for Rust: keyword data, related and PASF keywords, domain and URL keywords, traffic and backlinks, credits"
+2026-12-08T22:26:29.076182Z,irui-core,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 2 core: geometry, arena/style/signals, flex layout + structural-hash diff/damage, the batched scene and GpuDevice seam, CPU rasterizer. Dependency-free by default."
+2026-12-08T22:26:31.882031Z,irui-backend-baremetal,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 4 bare-metal backend: caller-owned fixed buffers, strip rendering, bounded input queue, exact RAM budget. `no_std`, depends only on irui-core."
+2026-12-08T22:26:33.118258Z,irui-backend-web,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 4 web target: binary arena-patch protocol plus LiveView DOM projection (consumer session projecting patches to HTML), no_std+alloc."
+2026-12-08T22:26:34.430662Z,irui-layout,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 3: swappable layout/text solver plugins (taffy whole-tree solver, cosmic-text shaping, parley measurement, ropey editor buffer) over irui-core types."
+2026-12-08T22:26:40.389241Z,irui-frontends,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 1 front-end: the immediate/Elm Rust API (Ui/App/Program, app-shape adapters, normalized ui-events input) over irui-core."
+2026-12-08T22:27:39.700832Z,bumpthis-core,0.0.0,0,0,https://github.com/kirchDev/bumpthis,"Commit parsing, bump rules and changelog rendering for bumpthis, free of I/O."
+2026-12-08T22:27:44.728899Z,bumpthis-git,0.0.0,0,0,https://github.com/kirchDev/bumpthis,Reads commits and tags from a Git repository for bumpthis.
+2026-12-08T22:28:00.775491Z,bumpthis-config,0.0.0,0,0,https://github.com/kirchDev/bumpthis,Loads the bumpthis configuration.
+2026-12-08T22:28:06.544734Z,bumpthis-forge,0.0.0,0,0,https://github.com/kirchDev/bumpthis,"GitHub, GitLab, Bitbucket Cloud, Forgejo and Gitea release forge adapters for bumpthis."
+2026-12-08T22:28:09.941456Z,bumpthis-mcp,0.0.0,0,0,https://github.com/kirchDev/bumpthis,MCP server exposing bumpthis to agents.
+2026-12-08T22:29:57.509779Z,bumpthis,0.0.0,0,0,https://github.com/kirchDev/bumpthis,Predicts and explains the next release version from Conventional Commits.
+2026-12-08T22:29:58.833506Z,uefi_hid,0.1.0,0,0,https://github.com/OpenDevicePartnership/patina-components,UEFI HID (Human Interface Device) support as a Patina component.
+2026-12-08T22:30:07.471847Z,bald-dso-group-rescan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T22:30:29.511289Z,reyin-sim,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Printer simulator for Reyin tests.
+2026-12-08T22:30:29.852079Z,laravel-rust-turnstile-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-turnstile,"Rust port of ryangjchandler/laravel-cloudflare-turnstile: framework-free core types, strict siteverify parser, translations and safe HTML helpers. Community package, not affiliated with Laravel."
+2026-12-08T22:30:32.717861Z,laravel-rust-turnstile,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-turnstile,"Rust port of ryangjchandler/laravel-cloudflare-turnstile: Cloudflare Turnstile verification, validation rule, testing fakes and view helpers. Community package, not affiliated with Laravel."
+2026-12-08T22:31:23.757921Z,carbyne-cli,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation CLI toolkit: table-driven argument parser, SemVer 2.0, ANSI/TrueColor styling, Unicode-width tables/bars/sparklines, and layered TOML/YAML/Env/CLI config"
+2026-12-08T22:34:23.351619Z,jeffersongoncalves-laravel-rust-klaviyo,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-klaviyo,"Klaviyo API client for Laravel for Rust: profiles, lists and list membership, events, campaigns, flows, metrics, segments and templates"
+2026-12-08T22:34:37.985687Z,valhalla-sif,0.1.0,0,0,https://github.com/wearekesk/valhalla,Costing models for the Valhalla routing engine
+2026-12-08T22:34:51.51054Z,mcforge,0.3.0,0,0,https://github.com/azw413/mcforge,"Binary rewriter for ELF, Mach-O and PE: decode, relocate, patch and add code for AArch64, ARMv7 and x86/x64"
+2026-12-08T22:36:48.276165Z,irui-backend-cpu,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 4 CPU targets: tiny-skia and vello_cpu scene devices plus the softbuffer/winit CPU window runner, over irui-core's batched scene."
+2026-12-08T22:39:28.651085Z,splicewire-connector-laravel,0.1.0,0,0,https://github.com/splicewire/rust-connector,Splicewire's API client inside a Laravel Rust application
+2026-12-08T22:40:00.807548Z,bald-elf-extraction-dependencies,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T22:40:37.895745Z,mutastic-core,1.5.1,0,0,https://github.com/mutastic/mutastic-rs,"What every edition of mutastic shares and no language's: errors and their codes, ids, ignores, the lines a change touched, the run records, baseline, flaky watch and next's queue, the formats and rep…"
+2026-12-08T22:40:39.931674Z,reyin-sync,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,End-to-end encrypted sync client and hub for Reyin.
+2026-12-08T22:41:41.923243Z,carbyne-io,0.1.0,0,0,https://github.com/jcalabro/carbyne,"OS-independent batch completion I/O primitives, Lease-owned DMA buffers, and Zombie cancellation safety"
+2026-12-08T22:42:39.228981Z,koel-macros,0.1.0,0,0,https://github.com/justanotherbyte/koel,Proc macros for koel (#[koel::module])
+2026-12-08T22:42:43.771879Z,koel,0.1.0,0,0,https://github.com/justanotherbyte/koel,"A Rust eDSL for hardware design: build a circuit graph in Rust, emit Verilog or simulate it"
+2026-12-08T22:43:35.914998Z,gracetop,0.1.0,0,0,https://github.com/jaredlyon/gracetop,Read-only terminal monitor for NVIDIA GB10 / DGX Spark unified memory
+2026-12-08T22:43:43.607952Z,usb_hid,0.1.0,0,0,https://github.com/OpenDevicePartnership/patina-components,USB HID driver that produces the HidIo protocol as a Patina component.
+2026-12-08T22:44:22.358684Z,jeffersongoncalves-laravel-rust-knowledge-base,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-knowledge-base,"Multilingual knowledge base for Laravel for Rust: category tree, versioned articles, collections, audiences, help center and article assets"
+2026-12-08T22:44:55.347306Z,valhalla-tile-store,0.1.0,0,0,https://github.com/wearekesk/valhalla,"Pluggable graph tile storage: directory, tar, HTTP and object-store sources plus tile caches"
+2026-12-08T22:45:01.267558Z,laravel-azure,0.1.0,0,0,https://github.com/riseno/laravel-azure,"Azure SDK for Rust clients in Laravel Rust, configured from the application's environment."
+2026-12-08T22:47:04.669848Z,irui-backend-gpu,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"IRUI Layer 4 GPU targets: wgpu instanced-quad renderer + winit runner, and the vello scene backend, over irui-core's batched scene."
+2026-12-08T22:47:28.151749Z,chronomock,0.6.0,0,0,https://github.com/donislawdev/ChronoMock,"Date arithmetic, a date calculator and holiday calendars for Poland and the USA, for testing software that depends on dates - the engine of Chrono Mock"
+2026-12-08T22:47:39.363276Z,rs-converror4bfloat16,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-converror4bfloat16,Basic error stats for f32 to bfloat16 conversion
+2026-12-08T22:50:03.257251Z,bald-input-cache-io,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T22:50:51.915865Z,reyin-transport-ble,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Bluetooth Low Energy transport for Reyin.
+2026-12-08T22:52:02.962947Z,carbyne-runtime,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-heap thread-per-core cooperative executor, io_uring reactor, sharded runtime, sync, threads, signals, processes, and tracing"
+2026-12-08T22:54:13.008307Z,lacre,0.1.0,0,0,https://github.com/Gn0m0-dei/lacre,"Rust port of the lacre v1 token format: signed or sealed, compact, URL-safe tokens."
+2026-12-08T22:54:19.701185Z,tcpdump-sys,0.1.0,0,0,https://github.com/BrineStorm/tcpdump-rs,Calls into the C library of the system for the port of tcpdump
+2026-12-08T22:54:23.61788Z,jeffersongoncalves-laravel-rust-lemlist,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lemlist,"lemlist API client for Laravel for Rust: team, campaigns and stats, leads, unsubscribes, activities and webhooks"
+2026-12-08T22:54:28.469879Z,tcpdump-capture,0.1.0,0,0,https://github.com/BrineStorm/tcpdump-rs,Capture from network interfaces through libpcap for the port of tcpdump
+2026-12-08T22:54:35.19412Z,mmat,0.1.0,0,0,https://github.com/ARU-life-sciences/mmat,"My minimal alignment toolkit: whole-genome alignment as FastGA makes it, and BLAST-like placement of sequences in a genome, in one library and one command."
+2026-12-08T22:54:44.390521Z,tcpdump-rs,0.1.0,0,0,https://github.com/BrineStorm/tcpdump-rs,"A port of the tcpdump packet analyzer to pure Rust, with the same output byte for byte"
+2026-12-08T22:55:12.547765Z,valhalla-graph-reader,0.1.0,0,0,https://github.com/wearekesk/valhalla,"baldr::GraphReader over pluggable tile storage: tile cache, graph traversal helpers, incidents, connectivity map and edge merging"
+2026-12-08T22:57:20.257794Z,irui-backend-tui,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,IRUI Layer 4 terminal target: ANSI TerminalDevice with UAX#14 wrapping and a crossterm input runner over the same scene/layout tree.
+2026-12-08T22:59:17.768039Z,benthic-preset,0.1.0,0,0,https://github.com/sagistiki/benthic,The preset codes of Benthic's builder and CLI.
+2026-12-08T22:59:20.896801Z,benthic-cli,0.1.0,0,0,https://github.com/sagistiki/benthic,"benthic init: start a Rust app, or bring Benthic into one, in the look made on Benthic's site."
+2026-12-08T22:59:23.481367Z,benthic-check,0.5.0,0,0,https://github.com/sagistiki/benthic,Renders a Benthic screen without a window and reports what is wrong with it: for agents and tests.
+2026-12-08T23:01:02.351776Z,reyin-transport-bt-classic,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Bluetooth Classic (SPP/RFCOMM) transport for Reyin.
+2026-12-08T23:02:23.013176Z,carbyne-dns,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation async cached DNS stub resolver (UDP + TCP fallback, 100% simulatable under carbyne-sim)"
+2026-12-08T23:03:52.962017Z,voice-vad,0.1.0,0,0,https://github.com/rgbkrk/voice,Pure-Rust Candle neural VAD (Silero VAD v5) and semantic end-of-turn detection (Pipecat Smart Turn v3)
+2026-12-08T23:04:34.27833Z,jeffersongoncalves-laravel-rust-lgpd,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd,"LGPD (Brazil's data protection law) core for Laravel for Rust: data categories, legal bases (art. 7 and 11) and personal data declarations on the privacy engine"
+2026-12-08T23:05:31.019204Z,valhalla-worker,0.1.0,0,0,https://github.com/wearekesk/valhalla,"Request parsing and service helpers shared by the Valhalla workers (src/worker.cc, src/proto_conversions.cc)"
+2026-12-08T23:05:37.723865Z,mote-rs-protocol,0.3.0,0,0,https://github.com/klarlabs-studio/mote-rs,Mote: Model Context Protocol for Rust (protocol engine for mote-rs)
+2026-12-08T23:05:55.099031Z,mote-rs,0.3.0,0,0,https://github.com/klarlabs-studio/mote-rs,Mote: Model Context Protocol for Rust
+2026-12-08T23:07:43.375833Z,irui,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,"Immediate-mode Rust UI that sleeps when nothing changes and renders on CPU or GPU from one scene, with damage-tracked repaint and a dependency-free core."
+2026-12-08T23:11:11.635171Z,reyin-transport-tcp,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,TCP (raw 9100) transport for Reyin.
+2026-12-08T23:12:19.189463Z,mm-io,0.1.0,0,0,https://github.com/ARU-life-sciences/mmio,"Shared output conventions for the mm* genomics tools: a provenance line in every output, and (later) one compressed-output writer"
+2026-12-08T23:12:48.073677Z,carbyne-tls,0.1.0,0,0,https://github.com/jcalabro/carbyne,100% in-house zero-dependency PQ-first TLS 1.3 (RFC 8446 + RFC 10024 + RFC 9881) and strict X.509 chain verifier
+2026-12-08T23:14:30.466675Z,jeffersongoncalves-laravel-rust-lgpd-audit-log,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-audit-log,"LGPD audit trail (art. 37) for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained"
+2026-12-08T23:15:49.33085Z,valhalla-loki,0.1.0,0,0,https://github.com/wearekesk/valhalla,Location correlation for the Valhalla routing engine
+2026-12-08T23:16:06.372323Z,verify-download,0.1.0,0,0,https://github.com/Brutus1066/verify-download,Verify a downloaded file against its GitHub release: SHA-256 checksum and signed build attestation.
+2026-12-08T23:17:51.817514Z,bald-input-fingerprint,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T23:17:59.542136Z,irui-backend-os,0.1.0,0,0,https://github.com/QromaDigital/IRUI-ImmediateRenderingUserInterface,IRUI Layer 4 native OS projector: diff arena snapshots onto live native widgets (changed properties only). Windows host behind feature `windows`; macOS/GTK hosts are later slices.
+2026-12-08T23:18:02.325173Z,bald-layout-gnu-notes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T23:18:21.776919Z,opencode,0.0.0,0,0,https://github.com/anomalyco/opencode,"OpenCode, the open source AI coding agent. Reserved for official OpenCode Rust crates."
+2026-12-08T23:18:24.500533Z,opencode-ai,0.0.0,0,0,https://github.com/anomalyco/opencode,The OpenCode inference SDK for Rust (Rust port of @opencode/ai). Work in progress.
