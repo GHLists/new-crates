@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T17:19:56.357662Z,mzd-protocol,0.2.0,0,0,https://github.com/aeharding/mzd-kit,Zero-dependency binary C-ABI + TLV /run/mzd/* protocol crate for Gen-1 Mazda Connect (mzd-kit)
+2026-12-08T17:20:00.6786Z,noruma-shardx,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Standalone ShardBrowser anti-detect browser Rust SDK fork for noruma (CDP over pipe, run_as, zip 9)"
+2026-12-08T17:20:06.809998Z,androidforge,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,AndroidForge command-line interface
+2026-12-08T17:20:07.472165Z,mzd-dmabuf-egl,0.2.0,0,0,https://github.com/aeharding/mzd-kit,"Zero-opinion, zero-copy Vivante GC2000 DMABUF EGLImage importer and SEQPACKET client for mzd-kit (/run/mzd/video.sock & camera.sock)"
+2026-12-08T17:21:10.159116Z,coinlore-crypto-api,1.0.0,0,0,https://github.com/coinlore/coinlore-crypto-api-rust,"Free cryptocurrency API for Rust. Live crypto prices, historical OHLCV, market data, technical analysis and forecasts. No API key required."
+2026-12-08T17:24:06.698621Z,sqlang-lang-kotlin,0.2.0,0,0,https://github.com/vitalics/sqlang,Kotlin backend for SQL-lang
+2026-12-08T17:24:23.880971Z,jeffersongoncalves-laravel-rust-fake-cartoons,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons,Cartoon company names for Laravel for Rust model factories: fake.cartoon_company()
+2026-12-08T17:25:52.475423Z,cortexa-aws-redshift,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS REDSHIFT service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T17:28:17.122853Z,bald-layout-section-init,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T17:28:24.31284Z,bald-layout-user-placement,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T17:28:24.909325Z,harsanyi,0.4.0,0,0,https://github.com/david-engelmann/harsanyi,Attribute credit and prune deadweight steps in multi-agent DAGs using Shapley values
+2026-12-08T17:28:34.856479Z,bald-output-stat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T17:28:53.568498Z,vexrs-cedar,0.1.0,0,0,https://github.com/askgui/Vexrs,Opt-in Cedar authorization engine plugin for Vexrs
+2026-12-08T17:29:58.640665Z,noruma-syntax,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Tree-sitter and ast-grep helpers for noruma's coding tools
+2026-12-08T17:29:59.402115Z,bald-lto-plugin-messages,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T17:30:23.406213Z,frn0,0.1.1,0,0,https://github.com/Quigleybits/frn0,Zero-crate #![no_std] static PIE x86_64 Linux TUI file browser & safe editor
+2026-12-08T17:34:16.606695Z,hubris-userlib,0.1.0,0,0,https://github.com/waltermin/hubris-userlib,syscall library for the Hubris RTOS
+2026-12-08T17:34:22.641011Z,jeffersongoncalves-laravel-rust-favicon,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-favicon,"Favicon set for Laravel for Rust: /favicon.ico and /browserconfig.xml routes plus icon, Apple touch and msapplication head tags from the Vite build"
+2026-12-08T17:34:30.169106Z,sqlang-lang-c,0.2.0,0,0,https://github.com/vitalics/sqlang,C backend for SQL-lang
+2026-12-08T17:38:25.779347Z,ondevice-guard-core,0.1.0-beta.2,0,0,https://github.com/dhruv1110/OnDeviceGuard,Local deterministic identifier and credential redaction with explicit scan coverage
+2026-12-08T17:39:59.181225Z,bald-pe-library-machine,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T17:40:09.789241Z,noruma-tool,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Coding-agent tool set and execution contracts for noruma
+2026-12-08T17:43:50.836986Z,aegis-engine,2.7.1,0,0,https://github.com/segfaultshade/aegis-engine,"Aegis Engine IaC security scanner, 1155 rules (binary wrapper)"
+2026-12-08T17:44:23.513505Z,jeffersongoncalves-laravel-rust-favicon-proxy,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy,"Same-origin favicon proxy for Laravel for Rust: raster-only, size-capped, cached hits and misses, transparent fallback"
+2026-12-08T17:44:55.907781Z,sqlang-lang-cpp,0.2.0,0,0,https://github.com/vitalics/sqlang,C++ backend for SQL-lang
+2026-12-08T17:46:23.084472Z,rslmfit,0.1.0,0,0,https://github.com/elongatedsquid/rslmfit,Composable nonlinear model fitting and optimization library with a zero-allocation tape evaluator in pure Rust
+2026-12-08T17:46:49.025516Z,vexrs-cli,0.1.0,0,0,https://github.com/askgui/Vexrs,"Command-line tool for Vexrs, Verified EXposure Rules for Services: check, report, explain, diff, doctor, new, and gen"
+2026-12-08T17:47:59.96182Z,vexrs,0.1.0,0,0,https://github.com/askgui/Vexrs,"Umbrella crate for Vexrs, Verified EXposure Rules for Services: core boundary types, exposure-rule policy model, and non-leaking typed errors"
+2026-12-08T17:49:50.941599Z,git-commit-tui,1.0.0,0,0,,"Fast, keyboard-driven terminal UI for dated Git commits"
+2026-12-08T17:50:00.979411Z,noruma-browser,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Chrome DevTools Protocol client, ShardX anti-detect browser management, and Browser tool for noruma"
+2026-12-08T17:50:10.091535Z,bald-ppc32-attributes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T17:51:51.594709Z,aecr-axp,0.18.0,0,0,https://github.com/ml-rust/aecr,"Headless AXP host runtime, BIM session engine, deterministic workflows, and loopback routers for AECR"
+2026-12-08T17:54:22.572563Z,jeffersongoncalves-laravel-rust-g2,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-g2,"G2 Data API client for Laravel for Rust: reviews, products, reports, competitors, categories and tracking"
+2026-12-08T17:55:21.577235Z,sqlang-lang-docker,0.2.0,0,0,https://github.com/vitalics/sqlang,Dockerfile and Containerfile backend for SQL-lang
+2026-12-08T17:57:12.198461Z,ffier-rt,0.4.0,0,0,https://github.com/mtjhrc/ffier,Runtime types for ffier FFI bindings
+2026-12-08T17:57:12.579258Z,ffier-schema,0.4.0,0,0,https://github.com/mtjhrc/ffier,JSON schema types for ffier FFI metadata
+2026-12-08T17:57:14.501957Z,ffier-bridge,0.4.0,0,0,https://github.com/mtjhrc/ffier,Handle allocation and destruction for ffier FFI bridges
+2026-12-08T17:57:15.101043Z,ffier-gen-c-header,0.4.0,0,0,https://github.com/mtjhrc/ffier,C header generator from ffier JSON schema
+2026-12-08T17:57:15.537244Z,ffier-gen-rust-client,0.4.0,0,0,https://github.com/mtjhrc/ffier,Rust client bindings generator from ffier JSON schema
+2026-12-08T17:57:47.037626Z,laravel-clickhouse-macros,0.1.0,0,0,https://github.com/riseno/laravel-clickhouse,"The `migrations!` macro of laravel-clickhouse, which registers a directory of ClickHouse migrations."
+2026-12-08T17:58:06.737113Z,laravel-clickhouse,0.1.0,0,0,https://github.com/riseno/laravel-clickhouse,"ClickHouse for Laravel Rust: connections from the environment, typed queries, models, inserts and migrations."
+2026-12-08T17:59:17.649336Z,dav-proto,0.1.0,0,0,https://github.com/Bardo-DE/dav-proto,"Sans-I/O WebDAV, CalDAV and CardDAV for any HTTP client."
+2026-12-08T18:00:01.502107Z,noruma-dap,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Debug Adapter Protocol client and Debug tool for noruma
+2026-12-08T18:04:22.622043Z,jeffersongoncalves-laravel-rust-ga4,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ga4,"Google Analytics 4 client for Laravel for Rust: Data API reports, conversion events, Measurement Protocol"
+2026-12-08T18:06:48.970213Z,yellowmist,0.1.25,0,0,https://github.com/Olaverse-Labs/yellowmist,"Tiny on-device text models for hundreds of languages: next-word suggestions, punctuation, code-switching, word segmentation"
+2026-12-08T18:07:41.276708Z,sqlang-scip,0.2.0,0,0,https://github.com/vitalics/sqlang,SCIP semantic index support for SQL-lang
+2026-12-08T18:07:42.33738Z,ffier-impl,0.4.0,0,0,https://github.com/mtjhrc/ffier,Proc macros and bridge codegen for ffier
+2026-12-08T18:07:59.615034Z,fractura-markdown,0.0.1,0,0,https://github.com/FracturaApp/markdown,Linear-time parser for Fractura's chat markdown dialect
+2026-12-08T18:08:01.509787Z,fractura-markdown-ffi,0.0.1,0,0,https://github.com/FracturaApp/markdown,C ABI (native and WASM) for the fractura-markdown parser
+2026-12-08T18:08:03.518351Z,fractura-markdown-node,0.0.1,0,0,https://github.com/FracturaApp/markdown,"Node-API addon for the fractura-markdown parser, for Node, Bun and Electron"
+2026-12-08T18:08:47.147414Z,mtrg,1.2.1,0,0,https://github.com/Railander/MTRgraph,A dependency-free per-hop latency and packet-loss monitor with a software-rendered timeline
+2026-12-08T18:09:58.872923Z,noruma-harness,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Core agent execution loop and event streaming harness for noruma
+2026-12-08T18:10:38.864917Z,bald-ppc64-save-restore,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T18:10:47.94908Z,bald-resolve-demand-preparation,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T18:14:26.857979Z,jeffersongoncalves-laravel-rust-gdpr,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr,"GDPR core for Laravel for Rust: data categories (Art. 4, 9, 10), lawful bases (Art. 6) and personal data declarations on the privacy engine"
+2026-12-08T18:16:22.176599Z,oneanonymizer,0.1.0,0,0,https://github.com/nickderobertis/oneanonymizer,"Detect identifying values through declared, isolated plugin workflows"
+2026-12-08T18:16:24.117438Z,bka,0.0.1,0,0,,"Service-charge statements for rented homes (Betriebskostenabrechnung): BetrKV, HeizkostenV and the CO2 split, every amount derived down to the receipt"
+2026-12-08T18:16:39.446366Z,oneanonymizer-cli,0.1.0,0,0,https://github.com/nickderobertis/oneanonymizer,Command line interface for oneanonymizer
+2026-12-08T18:17:49.610942Z,ffier-builtins,0.4.0,0,0,https://github.com/mtjhrc/ffier,Pre-annotated built-in traits for ffier
+2026-12-08T18:18:43.398545Z,sqlang-cli,0.2.0,0,0,https://github.com/vitalics/sqlang,Query and refactor source code with SQL
+2026-12-08T18:19:34.413835Z,laravel-mailbox,0.1.0,0,0,https://github.com/riseno/laravel-mailbox,"Receives inbound email from Mailgun, Postmark, Amazon SES, SendGrid and Resend webhooks in Laravel Rust, and routes it to handlers."
+2026-12-08T18:19:58.935336Z,noruma-hook,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Lifecycle hook registry and event runner for noruma
+2026-12-08T18:20:06.257494Z,bald-resolve-extract-globs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
