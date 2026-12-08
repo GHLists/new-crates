@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T04:20:06.155381Z,bald-dynamic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T04:21:07.927843Z,honeyhook-alert,0.3.0,0,0,https://github.com/venkyd/honeyhook,"Writes honeyhook alerts to stdout, a file or a webhook, off the request path."
+2026-12-08T04:21:08.2879Z,honeyhook-core,0.3.0,0,0,https://github.com/venkyd/honeyhook,"Honeytoken generator, registry, encoding-aware matcher and verdict. No network code, no async runtime."
+2026-12-08T04:21:09.04672Z,honeyhook-enforce,0.3.0,0,0,https://github.com/venkyd/honeyhook,"What honeyhook's enforcement points share: loading and reloading the tokens file, the common command-line options and the deny reply."
+2026-12-08T04:21:10.596572Z,honeyhook-envoy-filter,0.3.0,0,0,https://github.com/venkyd/honeyhook,Envoy external-processing filter that denies requests whose body contains a honeytoken.
+2026-12-08T04:21:11.037739Z,honeyhook-gateway,0.3.0,0,0,https://github.com/venkyd/honeyhook,"Tower middleware that denies an HTTP request whose body contains a honeytoken, for any model vendor."
+2026-12-08T04:21:40.521572Z,sidecarkit,0.2.0,0,0,https://github.com/loonghao/sidecarkit,"Cross-platform local sidecar/daemon lifecycle SDK built on ipckit: protocol-major isolation, SemVer higher-version eviction, guardian keepalive, test-guard auto-suppression, and atomic self-update."
+2026-12-08T04:21:40.971903Z,ffcrate-share,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Application share inbox and typed clipboard payloads
+2026-12-08T04:24:24.247125Z,laravel-rust-ccpa,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa,"CCPA/CPRA core for Laravel for Rust: personal and sensitive personal information, the statutory PI categories, sold/shared flags and personal information declarations on the privacy engine"
+2026-12-08T04:27:11.931303Z,loinc-rust,0.1.0,0,0,https://github.com/loinc-rust/loinc-rust,"LOINC® for Rust: LOINC codes with mod-10 check digits, the six-axis term model, a Loinc.csv reader, and an in-memory term store with search."
+2026-12-08T04:27:17.846775Z,ricemath-paraxial,0.1.0,0,0,https://github.com/ricemath/ricemath-paraxial-rust,"Paraxial optics: ABCD ray transfer matrices, Gaussian beams and q law, two-mirror laser cavities, lenses, cardinal points and Seidel aberrations; f32/f64, no_std, no allocation."
+2026-12-08T04:27:39.841404Z,custom-house,0.0.0,0,0,https://github.com/osdlc/custom-house,"Placeholder for Custom House: named checks over a change, and gates for commit, push and merge. In development; not usable yet."
+2026-12-08T04:29:32.620413Z,field_mesh_derive,0.1.0,0,0,https://github.com/SueHeir/field,Derive macro for the FIELD substrate's FieldData trait.
+2026-12-08T04:29:36.129183Z,field_core,0.1.0,0,0,https://github.com/SueHeir/field,"FIELD substrate core: physics-agnostic mesh traits, per-cell field registry, and halo exchange."
+2026-12-08T04:29:39.072311Z,field_amr,0.1.0,0,0,https://github.com/SueHeir/field,FIELD AMR substrate: a block-adaptive ForestMesh implementing FvMesh + AdaptiveMesh.
+2026-12-08T04:29:41.223789Z,field_transfer,0.1.0,0,0,https://github.com/SueHeir/field,"Particle <-> mesh transfer operators (conservative scatter / consistent gather) — the solver-agnostic hybrid primitive shared by PIC, MPM, CFD-DEM and IBM."
+2026-12-08T04:29:58.907983Z,bald-args-build-elf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T04:30:24.820799Z,roder-ext-claude-code-backend,0.1.5,0,0,https://github.com/RoderAI/roder,Agentic software development tools and SDKs for Roder.
+2026-12-08T04:31:39.527114Z,ffcrate-snapshot,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Typed component snapshot requests
+2026-12-08T04:31:44.339813Z,roder-ext-pi-backend,0.1.2,0,0,https://github.com/RoderAI/roder,Agentic software development tools and SDKs for Roder.
+2026-12-08T04:32:17.184949Z,rupirate-browsershot,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,Headless-Chrome screenshots and PDFs via the Chrome CLI.
+2026-12-08T04:32:27.405827Z,roder-http-kit,0.1.1,0,0,https://github.com/RoderAI/roder,Agentic software development tools and SDKs for Roder.
+2026-12-08T04:34:15.321999Z,soil_sph_constitutive,0.1.0,0,0,https://github.com/SueHeir/dev_soil_sph,"dev_soil_sph — Dunatunga–Kamrin elasto-viscoplastic + density-separation constitutive update. Pure, substrate-free."
+2026-12-08T04:34:16.969965Z,soil_sph_kernel,0.1.0,0,0,https://github.com/SueHeir/dev_soil_sph,"dev_soil_sph — Wendland smoothing kernels for SPH (W, grad W). Pure, substrate-free."
+2026-12-08T04:34:25.847751Z,laravel-rust-ccpa-audit-log,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log,"CCPA audit trail (security and integrity, §1798.140(e)(2)) for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained"
+2026-12-08T04:34:26.81451Z,honeyhook-server,0.3.0,0,0,https://github.com/venkyd/honeyhook,Hook server that denies model requests whose transcript contains a honeytoken.
+2026-12-08T04:37:18.901962Z,ricemath-pauli,0.1.0,0,0,https://github.com/ricemath/ricemath-pauli-rust,"Exact Pauli string products, commutation and Clifford tableaux in Rust: gates, circuit synthesis and uniform random Cliffords on caller storage; no_std, no allocation, no dependencies."
+2026-12-08T04:40:03.726562Z,bald-args-build-id,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T04:40:26.31391Z,xlcalc-legacy-tables,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,Generated Excel function and argument-mask tables for the xlcalc engine
+2026-12-08T04:40:31.978653Z,xlcalc-core,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,"Numeric core, addresses, values and other pure data types of the xlcalc engine"
+2026-12-08T04:40:39.184459Z,xlcalc-numfmt,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,Excel number formats for the xlcalc engine: parsing format codes and rendering values
+2026-12-08T04:40:44.079017Z,xlcalc-parser,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,Formula parser and printer of the xlcalc engine: text to syntax tree and back
+2026-12-08T04:40:50.32821Z,xlcalc-fnlib,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,Worksheet function library of the xlcalc engine: argument coercion and the functions that need only a small host interface
+2026-12-08T04:41:40.533184Z,ffcrate-speech,0.9.0,0,0,https://github.com/ffcrate/ffcrate,System synthesis and on-device speech recognition
+2026-12-08T04:42:51.157633Z,xlcalc-formula,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,"Compiled formula IR of the xlcalc engine: compile, reference adjusting, printing and function metadata"
+2026-12-08T04:44:18.545821Z,soil_sph_atom,0.1.0,0,0,https://github.com/SueHeir/dev_soil_sph,"dev_soil_sph — per-particle SPH data (SphAtom column) and granular material table, on the SOIL substrate."
+2026-12-08T04:44:21.150088Z,laravel-rust-ccpa-breaches,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches,"California data breach notices (Cal. Civ. Code §1798.82) for Laravel for Rust: register, assess, notify residents by your own target, law enforcement delay, Attorney General sample above 500 resident…"
+2026-12-08T04:44:30.971729Z,neume-core,0.1.0,0,0,https://github.com/neume-lang/neume,"Algebraic spine of neume: Event, Pattern, Voice, Section, Composition, Album."
+2026-12-08T04:44:34.601404Z,neume-cat,0.1.0,0,0,https://github.com/neume-lang/neume,"Categorical primitives for neume: Theories, models, and Rust trait surface for Group, GroupAction, Gis, Lattice, CyclicTower, Operad, Functor, Applicative, Monad, Comonad, Coalgebra, and Colimit."
+2026-12-08T04:44:38.409404Z,neume-bus,0.1.0,0,0,https://github.com/neume-lang/neume,Wiring-diagram-typed buses for neume: typed ports and a colored-operad substitution algebra.
+2026-12-08T04:44:42.05571Z,neume-hierarchy,0.1.0,0,0,https://github.com/neume-lang/neume,"Free hierarchy over events for neume: FreeHierarchy<E> recursive tree, catamorphic folds, and reductions."
+2026-12-08T04:44:45.523593Z,neume-package,0.1.0,0,0,https://github.com/neume-lang/neume,"Certified, open package contracts and deterministic registries for neume."
+2026-12-08T04:45:30.811678Z,honeyhook-mcp-proxy,0.3.0,0,0,https://github.com/venkyd/honeyhook,MCP proxy that withholds tool results holding a honeytoken and quarantines the session.
+2026-12-08T04:46:19.152659Z,mkp-say-hello,0.1.0,0,0,,This is a simple Rust library that provides functions to say hello and goodbye.
+2026-12-08T04:47:17.745383Z,ricemath-phys-stats,0.1.0,0,0,https://github.com/ricemath/ricemath-phys-stats-rust,"Poisson counting statistics for physics: Gaussian and Asimov significance, CLs limits, Feldman-Cousins intervals, Li-Ma on/off and look-elsewhere corrections; f32/f64, no_std."
+2026-12-08T04:47:20.796816Z,tenantry-diesel,0.2.0,0,0,https://github.com/alexmeji/tenantry,Diesel (diesel-async) support for tenantry: schema-per-tenant and row-level isolation on PostgreSQL
+2026-12-08T04:47:29.853253Z,tenantry-actix,0.2.0,0,0,https://github.com/alexmeji/tenantry,Actix Web middleware and extractors for tenantry
+2026-12-08T04:50:48.288155Z,soil_sph_physics,0.1.0,0,0,https://github.com/SueHeir/dev_soil_sph,"dev_soil_sph — the per-step SPH pipeline: density/velocity-gradient pass, constitutive update, momentum pass."
+2026-12-08T04:51:00.231883Z,fibre_tls,0.1.0,0,0,https://github.com/excsn/fibre,"X25519MLKEM768, the hybrid post-quantum TLS key exchange, for rustls on ring: ring's X25519 beside libcrux's ML-KEM-768."
+2026-12-08T04:51:40.918594Z,ffcrate-live-transcription,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Typed audio recordings with live, on-device transcripts"
+2026-12-08T04:52:51.090191Z,rupirate-pdf,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"PDF from HTML, a view, or a URL via headless Chrome, Browsershot-style, for Laravel Rust (Spatie PDF style API)."
+2026-12-08T04:54:25.014381Z,laravel-rust-ccpa-minors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-minors,"CCPA/CPRA minors for Laravel for Rust: age assurance that expires, no sale or sharing under 16 without opt-in, parent opt-in under 13 through verified guardian links, adult-only middleware"
+2026-12-08T04:54:40.118284Z,xlcalc-model,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,"Document model of the xlcalc engine: sheets, cells, formulas, names, tables, formats, drawings and pivot data"
+2026-12-08T04:56:38.439788Z,honeyhook-cli,0.3.0,0,0,https://github.com/venkyd/honeyhook,"Command-line tool to generate, plant, verify and rotate honeytokens, and to measure which ones an agent run would reach."
+2026-12-08T04:57:18.155075Z,ricemath-plates-shells,0.1.0,0,0,https://github.com/ricemath/ricemath-plates-shells-rust,"Thin plate and shell deflection, bending moment and membrane force: circular, annular and rectangular plates (Navier, Levy series), pressure vessels, domes, roofs, long cylinder edge bending. f32, f6…"
+2026-12-08T04:58:32.089599Z,goichi,0.0.1,0,0,https://github.com/goichi-dev/goichi-rs,"Experimental batteries-included web framework on hyper and tokio, after the Go framework goichi"
+2026-12-08T04:59:52.909551Z,soil_sph_core,0.1.0,0,0,https://github.com/SueHeir/dev_soil_sph,"dev_soil_sph — umbrella crate: CorePlugins, SphDefaultPlugins, prelude. Depend on this."
+2026-12-08T05:00:37.996408Z,unlimited-svg-core,0.1.0,0,0,https://github.com/tyrchen/unlimited-svg-rs,"Core domain types, image preprocessing, and SVG extraction/validation for unlimited-svg-rs"
+2026-12-08T05:00:46.768501Z,unlimited-svg-metal-runtime,0.1.0,0,0,https://github.com/tyrchen/unlimited-svg-rs,"Zero-MLX native Apple Metal 4 AOT runtime, static arena allocator, parallel safetensors loader, and fused Vision + MoE compute kernels for Unlimited-SVG"
+2026-12-08T05:00:53.476641Z,unlimited-svg,0.1.0,0,0,https://github.com/tyrchen/unlimited-svg-rs,Zero-MLX native Apple Metal 4 image-to-SVG inference engine for baidu/Unlimited-SVG
+2026-12-08T05:00:58.679166Z,unlimited-svg-server,0.1.0,0,0,https://github.com/tyrchen/unlimited-svg-rs,"HTTP/SSE server, SQLite trace history, and embedded Web Studio for unlimited-svg-rs"
+2026-12-08T05:01:03.117146Z,unlimited-svg-cli,0.1.0,0,0,https://github.com/tyrchen/unlimited-svg-rs,Single-binary CLI and embedded Web Studio for Zero-MLX Native Apple Metal 4 image-to-SVG tracing
+2026-12-08T05:01:41.292478Z,ffcrate-transfer,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Durable, verified and resumable application downloads"
+2026-12-08T05:03:24.352473Z,xlcalc-calc,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,"Calculation layer of the xlcalc engine: scheduler, evaluator, functions, dependency graph and the book views over the document model"
+2026-12-08T05:04:25.035759Z,laravel-rust-ccpa-notices,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices,"CCPA/CPRA notices for Laravel for Rust: business purposes joined with declared personal information, the privacy policy, notice at collection and opt-out links in English and Spanish, and a disclosur…"
+2026-12-08T05:04:53.88722Z,bald-args-incremental,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T05:04:55.874727Z,agent-rust-stats,0.1.0,0,0,https://github.com/leonidv/agent-rust-stats,CLI for reporting Rust source metrics and finding embedded tests in Cargo workspaces
+2026-12-08T05:05:03.509844Z,bald-args-native,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T05:05:20.779038Z,rustyfly,1.3.0,0,0,https://github.com/raw-lab/rustyfly,"Pure-Rust long-read assembler for isolates, large eukaryotes, metagenomes and metatranscriptomes, with strain phasing and HTML reports."
+2026-12-08T05:07:18.530999Z,ricemath-qinfo,0.1.0,0,0,https://github.com/ricemath/ricemath-qinfo-rust,"Quantum information math: density matrices, entropy, fidelity, entanglement, Kraus channels and Haar sampling for f32/f64 in Rust. Supports no_std without allocation."
+2026-12-08T05:07:45.223388Z,payup-cli,0.1.0,0,0,https://github.com/paddo/payup,"Unofficial command-line tool for Xero sales invoices: draft, review, approve and email"
+2026-12-08T05:08:20.12836Z,rupirate-db-dumper,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Dump MySQL, PostgreSQL, SQLite and MongoDB databases via their CLI tools."
+2026-12-08T05:09:52.646369Z,field_efvm_state,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,Conserved/primitive variables and the registered per-cell CFD state store.
+2026-12-08T05:09:53.352408Z,node-app-storage,7.7.95,0,0,https://github.com/econ-v1/node,"Shared storage helpers for Node app backends: SQLite opened by profile, one commit at FULL, durable file replacement, and group commit (ADR-467)"
+2026-12-08T05:10:01.428952Z,bald-args-pe-compat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T05:11:01.676064Z,nilk-hot,0.0.4,0,0,,The hot-reload patch format shared by cargo-nilk and the Nilk runtime.
+2026-12-08T05:11:40.889397Z,ffcrate-video,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Video playback, presentation and frame extraction"
+2026-12-08T05:12:04.468552Z,tenantry-laravel,0.2.0,0,0,https://github.com/alexmeji/tenantry,"Multi-tenancy for Laravel for Rust (laravel-rust), on tenantry: a database, schema or RLS setting per tenant, under a global connection budget"
+2026-12-08T05:14:01.266715Z,xlcalc-pivot,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,"PivotTables and slicers over the xlcalc document and calculation crates: layout engine, cache, refresh, grouping, Show Values As, GETPIVOTDATA and slicer items (no Workbook)"
+2026-12-08T05:14:24.775734Z,laravel-rust-ccpa-opt-out,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-opt-out,"CCPA/CPRA opt-outs for Laravel for Rust: append-only ledger for Do Not Sell or Share and Limit Sensitive PI, Global Privacy Control, 12-month re-ask rule, visitor endpoint and claim on login"
+2026-12-08T05:17:18.014387Z,ricemath-quad,0.1.0,0,0,https://github.com/ricemath/ricemath-quad-rust,"Numerical integration and quadrature for f32 and f64: QUADPACK QAG/QAGS/QAGI, Gauss-Legendre, Gauss-Kronrod, double exponential, Simpson and trapezoid rules; no_std, no allocation."
+2026-12-08T05:17:18.914938Z,wave-aligner,2.3.0,0,0,https://github.com/raw-lab/wave,"Pure-Rust short- and long-read aligner: compact minimizer index, anchor-guided gap-affine alignment, splice-aware RNA mode, SAM/BAM output. Library (`wave`) plus the `wave` command-line tool."
