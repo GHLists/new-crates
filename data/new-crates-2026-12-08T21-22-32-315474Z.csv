@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T20:19:58.693915Z,noruma,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Agent core of the RedTeam Platform: pure-Rust agent harness SDK and multi-account OAuth gateway
+2026-12-08T20:20:10.151121Z,bald-riscv-emit-relocs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T20:20:30.588904Z,rs-thread-net,0.1.0,0,0,https://github.com/markushx/rs-thread,"IPv6/UDP/ICMPv6 core, MPL, address resolution, SRP/DNS-SD client for rs-thread"
+2026-12-08T20:23:40.784428Z,shardscript-on-rust,0.2.0,0,0,https://github.com/shardscript-lang/shardscript-on-rust,Safe Rust SDK for authoring ShardScript native shards
+2026-12-08T20:24:23.01353Z,jeffersongoncalves-laravel-rust-github-stats,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-github-stats,"Self-hosted GitHub stat cards for Laravel for Rust: stats, top languages, streak, trophies and metrics as themed, cached SVG"
+2026-12-08T20:24:35.655439Z,voxbox-core,0.5.4,0,0,https://github.com/dheshanm/voxbox,"voxbox's viewer (NIfTI / MGH reading, slice rendering, UI and app state): an internal crate of the voxbox app, with no stable API"
+2026-12-08T20:24:38.116586Z,voxbox,0.5.4,0,0,https://github.com/dheshanm/voxbox,"Terminal viewer for NIfTI neuroimaging volumes: three orthogonal panes, slice and volume stepping"
+2026-12-08T20:24:55.295848Z,fetchloom,0.1.0,0,0,https://github.com/nikhil-yn-aix/fetchloom,put the exact data a project needs onto any machine with one command
+2026-12-08T20:24:59.811587Z,pactbox-vm,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Pact's evaluator: natives, gas, capabilities and defpacts"
+2026-12-08T20:28:08.418848Z,carbyne-sys,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Freestanding no_std/no_main entry, syscalls, SIMD memory primitives, runtime CpuFeatures, and always-on invariants"
+2026-12-08T20:28:10.22671Z,carbyne-alloc,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Up-front pre-faulted OS memory reservation, Arena, Scratch, Pool, Lease, Align, and Zeroable"
+2026-12-08T20:28:11.739072Z,carbyne-hash,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Hardware-dispatched non-cryptographic checksums, fast hashes, and consistent hashing"
+2026-12-08T20:28:12.02972Z,carbyne-math,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Pure no_std bit-reproducible libm, fixed-width U256/U512, exact Decimal, GUI geometry/color, and zero-heap sorting/graph algorithms"
+2026-12-08T20:28:12.899424Z,carbyne-collections,0.1.0,0,0,https://github.com/jcalabro/carbyne,Explicit fixed-capacity collections carved from Arena or stack slices
+2026-12-08T20:29:00.914493Z,reyin-driver-brother-ql,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Brother QL raster driver for Reyin.
+2026-12-08T20:29:14.039516Z,super-skills,0.4.0,0,0,https://github.com/coderaidershaun/super-skills,"A skill library with a deterministic search, served to any agent harness over MCP"
+2026-12-08T20:29:15.393975Z,lumink-language-rust,0.1.0,0,0,https://github.com/magic-akari/lumink,Rust highlighting for Lumink
+2026-12-08T20:30:11.271218Z,bald-script-gc-roots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T20:32:51.252726Z,kroner_plugin_api,1.0.0,0,0,https://github.com/Kroner-bit/chart,"Common plugin protocol for modular Rust hosts: C-ABI HostApi, declarative UiNode/UiEvent UI trees, RunnerMessage IPC"
+2026-12-08T20:33:22.868138Z,kroner_ui_kit,1.0.0,0,0,https://github.com/Kroner-bit/chart,"Shared egui theme and UI components (cards, tables, badges, declarative plugin panel renderer) for modular Rust hosts"
+2026-12-08T20:33:43.841039Z,kroner_plugin_runner,1.0.0,0,0,https://github.com/Kroner-bit/chart,"Runs a native Rust plugin DLL in its own process, isolated from the host (crash-safe plugin sandbox with localhost JSON IPC)"
+2026-12-08T20:34:14.356646Z,rs-thread-coap,0.1.0,0,0,https://github.com/markushx/rs-thread,"CoAP, Thread Management Framework (TMF) and CoAPS for rs-thread"
+2026-12-08T20:34:22.239827Z,jeffersongoncalves-laravel-rust-google-ads,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-google-ads,"Google Ads REST client for Laravel for Rust: GAQL search, performance reports, pause/enable campaigns, budgets"
+2026-12-08T20:34:59.043673Z,pactbox-api,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Pact commands and the request API: wire types, hashing and signature checks, request YAML, command results"
+2026-12-08T20:36:37.498583Z,hexga_random,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-08T20:36:39.75491Z,hexga_rng,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-08T20:39:07.740027Z,reyin-driver-cpcl,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,CPCL driver for Reyin.
+2026-12-08T20:39:58.339411Z,rs-thread-dtls,0.1.0,0,0,https://github.com/markushx/rs-thread,"Sans-IO DTLS 1.2 with TLS_ECJPAKE_WITH_AES_128_CCM_8 (Thread commissioning, CoAPS) for rs-thread"
+2026-12-08T20:40:02.1752Z,bald-script-type-choices,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T20:40:32.230727Z,dif-stats,0.1.0,0,0,https://github.com/dif-sh/dif,"Experiment statistics for dif analytics: lift, interval, sample size, sample ratio check and verdict from per-variant counts and sums."
+2026-12-08T20:41:25.115735Z,lumink-language-toml,0.1.0,0,0,https://github.com/magic-akari/lumink,TOML highlighting for Lumink
+2026-12-08T20:42:19.370116Z,waterui-catalog,0.0.0,0,0,https://github.com/water-rs/waterui,"Standard #[preview] cases for every rendering WaterUI component, rendered by every backend's gallery"
+2026-12-08T20:43:24.704172Z,carbyne-bytes,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Explicit bounds-checked byte builders, zero-copy readers, and bounded UTF-8 strings"
+2026-12-08T20:44:23.442165Z,jeffersongoncalves-laravel-rust-google-search-console,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-google-search-console,"Google Search Console API client for Laravel for Rust: search analytics by query, page and country, URL inspection and sitemaps"
+2026-12-08T20:44:55.897371Z,pactbox-chainweb-genesis,0.1.0,0,0,https://github.com/salamaashoush/pactbox,The bytes Chainweb ships: genesis payloads and upgrade transactions
+2026-12-08T20:46:01.428351Z,waterkit-hotkey,0.0.0,0,0,https://github.com/water-rs/waterkit,Global system-wide keyboard shortcuts for WaterKit
+2026-12-08T20:46:03.896683Z,waterui-transition,0.0.0,0,0,https://github.com/water-rs/transition,GPU pixel view transitions for WaterUI
+2026-12-08T20:46:07.693948Z,laravel-sns-channel,0.1.0,0,0,https://github.com/riseno/laravel-sns-channel,"Amazon SNS notification channel for Laravel Rust: text messages, topics and mobile push."
+2026-12-08T20:47:02.085074Z,timer_encoding,0.1.0,0,0,https://github.com/yevgeniy2000/timer_encoding,Efficient encoding of timers and time-dependent text for LED matrices.
+2026-12-08T20:47:41.897742Z,libtau,1.0.0,0,0,,An embeddable bitemporal time-series database.
+2026-12-08T20:48:13.644027Z,carbyne-time,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Strongly typed time primitives, explicit Clock capability, and arena-backed TimerWheel"
+2026-12-08T20:49:14.569943Z,reyin-driver-dymo,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,DYMO LabelWriter driver for Reyin.
+2026-12-08T20:50:09.778305Z,bald-sframe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T20:54:23.784802Z,jeffersongoncalves-laravel-rust-help-desk,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-help-desk,"Help desk and ticketing for Laravel for Rust: tickets, comments, attachments, departments, history, watchers and SLA"
+2026-12-08T20:54:56.923776Z,pactbox-chainweb-pact,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"The Chainweb Pact service: command execution, coinbase, genesis and block validation"
+2026-12-08T20:58:31.423997Z,carbyne-path,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation NUL-free paths, inline-NUL-terminated PathBuf, and capability FS flags"
+2026-12-08T20:59:21.533287Z,reyin-driver-epl,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,EPL2 driver for Reyin.
+2026-12-08T21:00:47.857147Z,tcs-xtce-format,0.8.0,0,0,https://github.com/vomlehn/tcs-xtce,"A software tool: lays out the C and Python the tcs-xtce parser and binding generator write, as the project's style asks, and checks the project's hand-written Python against it (pyalign)"
+2026-12-08T21:00:50.434039Z,tcsxtce-parse,0.8.0,0,0,https://github.com/vomlehn/tcs-xtce,"Operational code: reads OMG XTCE documents, by typed callbacks or into a tree, resolves a mission's model, packs and unpacks its packets at run time, and computes the digest of what a document means"
+2026-12-08T21:02:39.962714Z,rs-thread-mle,0.1.0,0,0,https://github.com/markushx/rs-thread,"Mesh Link Establishment (MLE): attach, roles, partitions for rs-thread"
+2026-12-08T21:02:41.955837Z,rs-thread-mesh,0.1.0,0,0,https://github.com/markushx/rs-thread,"Thread mesh routing, router IDs, child table and Network Data for rs-thread"
+2026-12-08T21:04:22.709536Z,jeffersongoncalves-laravel-rust-html-sanitizer,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-html-sanitizer,"HTML sanitizer for Laravel for Rust: safe elements, separate link and media URL schemes, length cap (ammonia)"
+2026-12-08T21:04:55.948949Z,pactbox-chainweb-mempool,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"A chain's pending transactions as Chainweb keeps them: insert checks, badlist, block filling, reorgs and the sync protocol between peers"
+2026-12-08T21:07:50.131018Z,oxilean-syntax,0.1.7,0,0,https://github.com/cool-japan/oxilean,"OxiLean syntax engine - a Rust port of Lean 4's parser engine, driven by grammar data"
+2026-12-08T21:08:22.621251Z,rgy-core,0.1.12,0,0,https://github.com/danalec/rgy,"Portable no_std core of rgy: index formats, codecs, tokenizers, BM25, RRF, query planner and platform traits"
+2026-12-08T21:08:49.131868Z,carbyne-rand,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Explicit seeded deterministic randomness, fast PRNGs, and swarm distributions"
+2026-12-08T21:09:28.552221Z,reyin-driver-escpos,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,ESC/POS raster driver for Reyin.
+2026-12-08T21:11:07.36052Z,staged-cubecl-cpu,0.1.0,0,0,https://github.com/dingyisun0101/staged-compute,Maintained CubeCL CPU runtime with scoped native jobs for staged-compute
+2026-12-08T21:11:25.383324Z,bald-symbol-insertion-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T21:11:36.940697Z,bald-symbol-order-warnings,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T21:12:10.926747Z,staged-compute,0.1.0,0,0,https://github.com/dingyisun0101/staged-compute,"Deferred definitions, resource admission and reusable CPU/CUDA execution"
+2026-12-08T21:13:39.351959Z,reylo-tiberius,0.13.0,0,0,https://github.com/reylosql/reylo,"tiberius 0.13.0, the TDS (SQL Server) driver, with ring as its TLS fallback in place of aws-lc-rs, for Reylo's engine."
+2026-12-08T21:13:40.450232Z,rgy-ann,0.1.12,0,0,https://github.com/danalec/rgy,"Approximate nearest neighbour indexes for rgy: HNSW and IVF-PQ, no_std"
+2026-12-08T21:14:14.310988Z,reylo-engine-sqlserver,0.11.0,0,0,https://github.com/reylosql/reylo,"Reylo's analysis engine for SQL Server: the server's own description of a statement's result and parameters, narrowed by a sqlparser tree, over the core's protocol."
+2026-12-08T21:14:22.932478Z,jeffersongoncalves-laravel-rust-hubspot,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-hubspot,"HubSpot API client for Laravel for Rust: CRM objects (contacts, companies, deals, tickets, custom), search, associations, form submissions and marketing emails, retrying on 429"
+2026-12-08T21:14:55.15707Z,pactbox-chainweb-provider,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Chainweb payload providers: the seam between consensus and a chain's execution, and the Minimal provider"
+2026-12-08T21:15:53.778893Z,rgy-embed,0.1.12,0,0,https://github.com/danalec/rgy,"Local embedding and reranking for rgy: ONNX Runtime seam, quantized models, optional accelerator"
+2026-12-08T21:16:00.805289Z,rgy-index,0.1.12,0,0,https://github.com/danalec/rgy,"The rgy ingestion coordinator: change events in, durable lexical and semantic index out"
+2026-12-08T21:16:17.166991Z,rgy-query,0.1.12,0,0,https://github.com/danalec/rgy,The rgy query executor: runs a plan over injected retrievers and fuses the results
+2026-12-08T21:16:47.999337Z,ddfacet-degrid,0.16.30,0,0,https://github.com/tmolteno/DDFacet,"DDFacet's BDA degridding kernel, and the Jones, Stokes and block-map helpers its gridding kernel shares"
+2026-12-08T21:19:06.857843Z,carbyne-text,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation string utilities, SIMD search, UTF-8 validation, exact float codecs, and SourceSpan diagnostics"
+2026-12-08T21:19:25.043228Z,oxilean-infoview,0.1.7,0,0,https://github.com/cool-japan/oxilean,"OxiLean infoview protocol - proof snapshots, proof DAGs, goal diffs and transports for terminal and editor infoviews"
+2026-12-08T21:19:35.96416Z,reyin-driver-niimbot,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Niimbot BLE label printer driver for Reyin.
+2026-12-08T21:19:53.417257Z,rs-thread-meshcop,0.1.0,0,0,https://github.com/markushx/rs-thread,"Mesh Commissioning Protocol (MeshCoP): datasets, joiner, commissioner for rs-thread"
+2026-12-08T21:19:55.012098Z,rs-thread-instance,0.1.0,0,0,https://github.com/markushx/rs-thread,Thread node integration layer (Instance) for rs-thread
+2026-12-08T21:20:02.586454Z,bald-tls-ie-bounds,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T21:20:34.286005Z,laravel-inertia-native-ssr,0.1.0,0,0,https://github.com/ace-of-aces/laravel-inertia-native-ssr,"Inertia server-side rendering for Laravel for Rust, inside your application instead of a Node process."
+2026-12-08T21:20:44.608587Z,staged-math,0.1.0,0,0,https://github.com/dingyisun0101/staged-math,Representation-independent mathematical definitions and native scalar arithmetic
+2026-12-08T21:22:02.587922Z,oxilean-tui,0.1.7,0,0,https://github.com/cool-japan/oxilean,OxiLean terminal infoview - follows the cursor and shows the proof state under it
