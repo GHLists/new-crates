@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T12:20:05.442192Z,bald-script-relocation-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T12:21:00.031245Z,rupirate-holidays,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Holiday calendars: country and year to holiday dates, regions, business days, and custom holidays."
+2026-12-08T12:21:06.967533Z,usb4-rdma,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,Rust SDK for tagged messaging and one-sided RDMA over USB4
+2026-12-08T12:22:00.175006Z,nanoflash-avr,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The AVR backend of nanoflash: flash Arduino's AVR boards through their STK500v1, STK500v2 and AVR109 bootloaders."
+2026-12-08T12:22:15.784848Z,huss-split,0.1.2,0,0,https://github.com/yawn-rs/huss,"Cuts a crate into smaller crates along its modules, so a change compiles only its part"
+2026-12-08T12:24:22.928854Z,jeffersongoncalves-laravel-rust-apollo,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-apollo,"Apollo.io API client for Laravel for Rust: people and company search, person enrichment (single and bulk) and company enrichment"
+2026-12-08T12:25:48.635495Z,cortexa-aws-partnercentral-marketing,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PARTNERCENTRAL-MARKETING service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T12:30:04.85785Z,bald-args-script,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T12:30:31.323927Z,soru,0.1.0,0,0,https://github.com/anistark/soru,"Push a folder into any Git repo at an exact path, without cloning it"
+2026-12-08T12:31:16.290743Z,usb4-sim,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,Deterministic in-memory USB4 stream and Unix-socket test transports
+2026-12-08T12:31:52.515223Z,nanoflash-espressif,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,The Espressif ROM loader backend of nanoflash: flash ESP32 chips over their serial bootloader.
+2026-12-08T12:32:18.371162Z,fish-tank,0.1.0,0,0,https://github.com/gysahlgreene/fishtank,Fishtank in your terminal
+2026-12-08T12:34:22.878968Z,jeffersongoncalves-laravel-rust-autentique,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-autentique,"Autentique e-signature GraphQL client for Laravel for Rust: documents, signers, links, folders and signed webhooks"
+2026-12-08T12:35:49.131Z,cortexa-aws-partnercentral-revenue-measurement,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PARTNERCENTRAL-REVENUE-MEASUREMENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T12:40:09.171829Z,bald-arm-attributes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T12:41:29.21578Z,usb4-rdma-ctl,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,USB4 RDMA daemon (usb4-rdmad) and control CLI (usb4-rdma-ctl)
+2026-12-08T12:41:45.170488Z,rupirate-opening-hours,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Business opening-hours logic: is it open now, when does it open next."
+2026-12-08T12:42:01.048267Z,nanoflash-samba,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,The SAM-BA backend of nanoflash: flash the Arduino Nano 33 BLE and the SAMD21 boards through Arduino's SAM-BA bootloaders.
+2026-12-08T12:44:21.61537Z,jeffersongoncalves-laravel-rust-auto-translate,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-auto-translate,"Machine translation for Laravel for Rust through MyMemory (free, no key): protected terms and code kept verbatim, long text sent sentence by sentence, quota errors with retry time, cached results"
+2026-12-08T12:46:05.717821Z,cortexa-aws-partnercentral-selling,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PARTNERCENTRAL-SELLING service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T12:47:53.080771Z,purevision,1.0.1,0,0,https://github.com/Leon24k/purevision,"Pure-Rust real-time computer vision library (capture, imgproc, features, optical flow, tracking)"
+2026-12-08T12:48:48.367855Z,laravel-mail-css-inliner,0.1.0,0,0,https://github.com/riseno/laravel-mail-css-inliner,Inlines the CSS of every HTML email Laravel Rust sends.
+2026-12-08T12:49:41.821855Z,astryx-nsh,0.1.0,0,0,https://github.com/faga295/astryx-nsh,Astryx Neutral controls for Native Shell
+2026-12-08T12:49:56.834042Z,docyard,0.1.0,0,0,,"Rust bindings for the Docyard API extractor: Python, Rust, TypeScript, and OpenAPI to one JSON schema."
+2026-12-08T12:50:01.518669Z,benthic,0.0.0,0,0,,"Benthic, a design system for Rust on egui. Coming soon: this release only holds the name."
+2026-12-08T12:51:40.581737Z,usb4-nccl-net,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,NCCL/RCCL v12 network plugin adapter for usb4-rdma
+2026-12-08T12:51:51.702987Z,nanoflash-flash,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The flash orchestration of nanoflash: board selection, image preparation and checks, and one code path for every backend."
+2026-12-08T12:54:23.256409Z,jeffersongoncalves-laravel-rust-beehiiv,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-beehiiv,"beehiiv API v2 client for Laravel for Rust: publications, subscriptions, posts, segments, automations and the referral program"
+2026-12-08T12:55:32.798039Z,rupirate-period,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Date periods and intervals: overlap, contains, boundaries."
+2026-12-08T12:55:49.202128Z,cortexa-aws-payment-cryptography,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PAYMENT-CRYPTOGRAPHY service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T12:56:07.628783Z,create2-rs,1.0.0,0,0,https://github.com/vektrace/create2-rs,Rust library for controlling iRobot Create 2 robots
+2026-12-08T12:58:06.215883Z,archive-limits,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"Limits on an archive that a program unpacks: how many bytes it may decompress and how many entries it may hold, and a reader that fails past its byte budget. Unstable: the API can change in each rele…"
+2026-12-08T12:58:06.82658Z,lns-composefs,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The composefs tree, the erofs writer and reader, and the fs-verity digests that a guest's composefs descriptors are built from. Unstable: the API can change in each release."
+2026-12-08T12:58:07.337741Z,lns-error-contract,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of an error, a warning or a note, types and traits only: its code, its outcome, its level, and its details. Unstable: the API can change in each release."
+2026-12-08T12:58:07.716031Z,lns-gateway-contract,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of a guest's network gateway: the judge it hands each flow to, the guest's network plan, and the gateway's run functions as one port. Unstable: the API can change in each release."
+2026-12-08T12:58:08.091917Z,lns-guest-contract,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of a guest's runtime layer, types only: a file that a caller adds to the layer, and where its body comes from. Unstable: the API can change in each release."
+2026-12-08T12:58:12.063178Z,ringb-rs,0.1.0,0,0,https://github.com/sadhbh-c0d3/ringb-rs,RingB is Lock-Free implementation of the Ring-Buffer.
+2026-12-08T13:01:28.398697Z,nilk-image-picker,0.0.11,0,0,,"Pick photos from the library or take one with the camera, from Nilk apps."
+2026-12-08T13:01:29.764322Z,nilk-notifications,0.0.11,0,0,,"Local notifications, now or scheduled, and their taps, from Nilk apps."
+2026-12-08T13:01:31.478325Z,nilk-permissions,0.0.11,0,0,,"Check and request runtime permissions (camera, photos, location, ..) from Nilk apps."
+2026-12-08T13:01:33.152516Z,nilk-secure-storage,0.0.11,0,0,,Storage for secrets in Nilk apps: the Android Keystore and the iOS Keychain.
+2026-12-08T13:01:50.253653Z,usb4-ofi-provider,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,Host-memory libfabric OFI engine for Open MPI over usb4-rdma
+2026-12-08T13:04:22.790576Z,jeffersongoncalves-laravel-rust-brazil-holidays,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays,Brazilian national holidays and business-day math for Laravel for Rust.
+2026-12-08T13:05:44.228168Z,plughost-remote-sender,0.3.0,0,0,https://github.com/emulette/plughost,"Serves plughost remote editor sessions to a browser: the editor's picture as H.264 and the preview's sound over WebRTC, the viewer's input, and the management API"
+2026-12-08T13:05:53.4482Z,cortexa-aws-payment-cryptography-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PAYMENT-CRYPTOGRAPHY-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T13:07:16.420065Z,qp-keys,1.0.0,0,0,https://github.com/quantumpurse/quantum-purse-v2,"The cryptography of Quantum Purse: seed phrase codec, key derivation helpers and encryption"
+2026-12-08T13:07:32.463885Z,lns-gateway,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The user-mode network gateway of one guest: DHCP, DNS, and TCP and UDP egress through host sockets. Unstable: the API can change in each release."
+2026-12-08T13:07:39.14369Z,qr-lock-kit,1.0.0,0,0,https://github.com/quantumpurse/quantum-purse-v2,QR Lock account constructions and ckb_tx_message_all signing message
+2026-12-08T13:09:01.592723Z,jenny-core,0.1.0,0,0,https://github.com/sashakm/jenny,"Domain vocabulary, ports and tasks for the jenny framework"
+2026-12-08T13:10:33.284468Z,lootrs-tui-ui,0.2.0,0,0,https://github.com/Gigas002/lootrs,"lootrs's terminal design system: tokens, atoms, molecules; no game logic"
+2026-12-08T13:11:04.137696Z,rupirate-scramble,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Auto-generated OpenAPI documentation for Laravel Rust, in the spirit of dedoc/scramble: reads the application's route table and turns it into an OpenAPI 3.1 document, with a `scramble:export` command."
+2026-12-08T13:11:42.125514Z,civil-date,0.1.0,0,0,https://github.com/WyattAu/civil-date,"Total civil-calendar math: Hinnant days_from_civil/civil_from_days as const fns, no_std, zero deps"
+2026-12-08T13:11:57.832552Z,taiz-domain,0.1.0,0,0,https://github.com/tarek780/taiz,"A Rust-based, Linux-first programmable reverse proxy and API gateway"
+2026-12-08T13:12:44.152609Z,bald-arm-be8,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:12:51.422909Z,bald-arm-purecode,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:12:57.48208Z,pavuc-tui-ui,0.2.0,0,0,https://github.com/Gigas002/pavuc,"pavuc's terminal design system: tokens, atoms, molecules; no audio logic"
+2026-12-08T13:13:03.470205Z,bald-arm-symbol-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:13:21.954662Z,cia_macros,0.0.1,0,0,,"Proc macros (cai! and #[cia]) for the := / ~ sugar, hand-written token engine (no third-party dependencies)"
+2026-12-08T13:13:59.434956Z,netman-tui-ui,0.2.0,0,0,https://github.com/Gigas002/netman,"netman's terminal design system: tokens, atoms, molecules; no network logic"
+2026-12-08T13:14:10.188689Z,taiz,0.1.0,0,0,https://github.com/tarek780/taiz,"A Rust-based, Linux-first programmable reverse proxy and API gateway"
+2026-12-08T13:14:16.832575Z,fast-bcpack,0.1.0,0,0,https://github.com/SergeAx/fast-bcpack,"Fast decoder for Xbox Series BCPack (MDU rANS) BC1-BC5, BC6H and BC7 texture streams"
+2026-12-08T13:14:22.456444Z,jeffersongoncalves-laravel-rust-brevo,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-brevo,"Brevo (Sendinblue) API v3 client for Laravel for Rust: account, contacts, lists, email and SMS campaigns, senders, transactional email and SMS"
+2026-12-08T13:15:24.041434Z,scanmem-app,0.2.0,0,0,https://github.com/Gigas002/scanmem-rs,"The use cases scanmem and gameconqueror share, over libscanmem"
+2026-12-08T13:15:47.765389Z,cortexa-aws-payments,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PAYMENTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T13:15:55.327236Z,scanmem-tui-ui,0.2.0,0,0,https://github.com/Gigas002/scanmem-rs,"gameconqueror's terminal design system: tokens, atoms, molecules; no scanning logic"
+2026-12-08T13:16:17.172972Z,hce,0.1.0,0,0,https://github.com/almanaculum/issy,"Owned state transitions, work budgets, verification verdicts, canonical framing, and exact binary64 accumulation"
+2026-12-08T13:16:32.172371Z,rustnx-resilience,0.8.0,0,0,https://github.com/nxigma/rustnx,"Polly-modeled resilience pipelines with retry, jitter, circuit breaker, timeout, fallback, and chaos controls for RustNX"
+2026-12-08T13:16:51.676113Z,rustnx-telemetry,0.8.0,0,0,https://github.com/nxigma/rustnx,"W3C traceparent propagation, tracing span ring buffer, Prometheus metrics, and live SSE waterfall streaming for RustNX"
+2026-12-08T13:17:26.655979Z,lns-host-contract,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The ports for the host's side effects (file system, clocks, sleep, the facts that decide whether it can run sandboxes, Unix socket dials, TCP dials and listeners, loopback listeners, signals) and the…"
