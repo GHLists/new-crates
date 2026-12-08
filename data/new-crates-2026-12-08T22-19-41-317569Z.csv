@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T21:23:02.100721Z,mock-nntp-server,0.1.0,0,0,https://github.com/TheDancingDeveloper-org/mock-nntp-server,"Scriptable mock NNTP server with yEnc and PAR2 fixtures, for testing Usenet download clients"
+2026-12-08T21:24:23.708394Z,jeffersongoncalves-laravel-rust-hunter,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-hunter,"Hunter.io API v2 client for Laravel for Rust: domain search, email finder and verifier, email count, account, leads, leads lists and campaigns"
+2026-12-08T21:24:56.442192Z,pactbox-chainweb-evm,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Chainweb Revolution EVM payload provider: header Merkle hash, RLP payloads, Engine API client, genesis chain specs, and cross-chain SPV events"
+2026-12-08T21:25:59.811652Z,splicewire-connector,0.1.0,0,0,https://github.com/splicewire/rust-connector,API client for Splicewire
+2026-12-08T21:28:35.201117Z,moonpool-prometheus,0.9.0,0,0,https://github.com/PierreZ/moonpool,Prometheus registry adapter for moonpool simulation metrics
+2026-12-08T21:28:39.740074Z,moonpool-buggify,0.9.0,0,0,https://github.com/PierreZ/moonpool,Standalone buggify fault-injection macros for the moonpool framework
+2026-12-08T21:28:44.172013Z,moonpool-rpc-derive,0.9.0,0,0,https://github.com/PierreZ/moonpool,Optional typed-interface generation for moonpool-rpc
+2026-12-08T21:28:54.653592Z,moonpool-rpc,0.9.0,0,0,https://github.com/PierreZ/moonpool,Typed dynamic-endpoint RPC over the moonpool provider traits
+2026-12-08T21:29:08.222462Z,moonpool-tla,0.9.0,0,0,https://github.com/PierreZ/moonpool,Model-based trace checking for the moonpool framework: check a run's events against a TLA+ spec with TLC
+2026-12-08T21:29:25.964219Z,carbyne-compress,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Caller-workspace zero-allocation compression (LZ4, Deflate/Zlib/Gzip, Zstd) and path-safe USTAR/PAX tar archives"
+2026-12-08T21:29:43.526876Z,reyin-driver-tspl,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,TSPL/TSPL2 driver for Reyin.
+2026-12-08T21:29:53.304617Z,moonpool-journal,0.9.0,0,0,https://github.com/PierreZ/moonpool,"A CLSTORE journal over moonpool's storage providers: positions in any order, crash vs. corruption, identified damage"
+2026-12-08T21:30:07.002897Z,bald-version-codes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T21:30:59.572743Z,linux-desktop-mcp,0.2.0,0,0,https://github.com/Mayaskara25/linux-desktop-mcp,Native Computer-Use MCP server for Linux & Wayland using live AT-SPI2 accessibility trees and direct /dev/uinput virtual input
+2026-12-08T21:32:07.141738Z,lahak-assets-build,0.1.1,0,0,https://github.com/lahak-dev/lahak,Build-time asset processing helpers for Lahak apps
+2026-12-08T21:32:07.861346Z,surrealdb-cbor,4.1.0,0,0,https://github.com/surrealdb/surrealdb,CBOR encoding and decoding primitives for SurrealDB's wire formats (internal API).
+2026-12-08T21:32:18.84586Z,lahak_derive,0.1.1,0,0,https://github.com/lahak-dev/lahak,Procedural macros used by the Lahak framework
+2026-12-08T21:32:26.676977Z,ld2413,0.0.0,0,0,https://github.com/sunsided/ld2413,Platform-agnostic no_std driver for the Hi-Link HLK-LD2413 24 GHz FMCW radar distance module (UART) (name reserved; first release in preparation)
+2026-12-08T21:32:29.800713Z,ld2413-commands,0.0.0,0,0,https://github.com/sunsided/ld2413,Typed UART commands and responses of the Hi-Link HLK-LD2413 24 GHz radar module (name reserved; first release in preparation)
+2026-12-08T21:32:32.773708Z,s5km312cl,0.0.0,0,0,https://github.com/sunsided/s5km312cl,Platform-agnostic no_std driver for the ICLegend Micro S5KM312CL 24 GHz FMCW radar SoC (name reserved; first release in preparation)
+2026-12-08T21:32:36.051936Z,s5km312cl-registers,0.0.0,0,0,https://github.com/sunsided/s5km312cl,Register map of the ICLegend Micro S5KM312CL 24 GHz FMCW radar SoC (name reserved; first release in preparation)
+2026-12-08T21:32:39.395209Z,radar-dsp,0.0.0,0,0,https://github.com/sunsided/acconeer-a121,"Hardware-independent no_std radar signal processing: FFT, CFAR, integration (name reserved; first release in preparation)"
+2026-12-08T21:34:23.792259Z,jeffersongoncalves-laravel-rust-ssrf-guard,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard,"SSRF guard for Laravel for Rust: public IPs only, DNS pinned per hop, redirects re-checked, response size capped"
+2026-12-08T21:34:56.384948Z,pactbox-chainweb-spv,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Chainweb SPV: transaction output proofs and their verification
+2026-12-08T21:35:24.750062Z,aws-sdk-startups,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for Startups
+2026-12-08T21:39:11.67733Z,metrikly,0.1.2,0,0,https://github.com/parshwa282011/metrikly,Rust FFI bindings for the Metrikly C utility library
+2026-12-08T21:39:38.838319Z,wasm-minify,0.1.3,0,0,https://github.com/logan-gatlin/wasm-minify,Size-reducing optimization passes for walrus modules
+2026-12-08T21:39:40.904762Z,wasm-minify-cli,0.1.3,0,0,https://github.com/logan-gatlin/wasm-minify,Command-line front end for wasm-minify
+2026-12-08T21:39:44.200933Z,carbyne-ops,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Deterministic observability and resilience primitives: HdrHist, OpenMetrics, GCRA/TokenBucket, jittered Backoff, and CircuitBreaker"
+2026-12-08T21:39:50.32254Z,reyin-driver-zpl,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,ZPL II driver for Reyin.
+2026-12-08T21:40:03.054648Z,bald-wrap-rename,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T21:40:37.055225Z,moonpool-walk,0.9.0,0,0,https://github.com/PierreZ/moonpool,Seeded random walk over sans-I/O state machines for the moonpool framework
+2026-12-08T21:41:52.783528Z,lahak-core,0.1.1,0,0,https://github.com/lahak-dev/lahak,Reusable core components for Lahak applications
+2026-12-08T21:41:53.525212Z,ma-zscheme-host,0.1.0,0,0,https://github.com/bahner/rust-ma-zscheme,"Native MA host, bootstrap, and generic zscheme daemon for ma-zscheme"
+2026-12-08T21:42:09.344574Z,lahak-admin,0.1.1,0,0,https://github.com/lahak-dev/lahak,Reusable admin site components for Lahak applications
+2026-12-08T21:42:29.699418Z,lahak-auth,0.1.1,0,0,https://github.com/lahak-dev/lahak,Authentication components for Lahak applications
+2026-12-08T21:42:46.866109Z,lahak,0.1.1,0,0,https://github.com/lahak-dev/lahak,Opinionated entry point for Lahak applications
+2026-12-08T21:44:31.053407Z,jeffersongoncalves-laravel-rust-image-cache,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-image-cache,"SSRF-safe fetch-and-persist cache for remote images on a Laravel for Rust disk: content-addressed blobs, negative cache, prune"
+2026-12-08T21:44:56.991118Z,pactbox-chainweb-sync,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"Chainweb block sources and peers: paging blocks from a node for replay and catch-up, the peer database, TLS to peers and their P2P API"
+2026-12-08T21:47:15.740065Z,rgy-store,0.1.12,0,0,https://github.com/danalec/rgy,"The rgy segment store: immutable segments, a write-ahead log, generations and an atomic manifest"
+2026-12-08T21:47:45.288194Z,ai-boost,0.1.0,0,0,https://github.com/lenorix/ai-boost,Give coding open agent ecosystem context for your app
+2026-12-08T21:49:00.96384Z,rgy-cli,0.1.12,0,0,https://github.com/danalec/rgy,"The rgy command line: parsing, the command surface, and rendering"
+2026-12-08T21:49:49.976958Z,rgy-platform,0.1.12,0,0,https://github.com/danalec/rgy,"Platform adapters for rgy-core: filesystem, change sources, clock and ids"
+2026-12-08T21:49:57.923758Z,reyin-flow,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Reyin automation flows: the definition model, the strict file parser, the validator and the capability summary."
+2026-12-08T21:50:03.936538Z,carbyne-encoding,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation binary-to-text, varint, and unified A+B+C structured data codecs (JSON, TOML, YAML 1.2, CBOR, CSV)"
+2026-12-08T21:50:04.940928Z,zenpath,0.1.0,0,0,https://github.com/zen-rs/zenpath,Cross-platform completion-first async network path monitoring and MPTCP transport.
+2026-12-08T21:50:07.847135Z,skyzen-h2,0.0.0,0,0,https://github.com/zen-rs/skyzen,"HTTP/2 server backend for the Skyzen framework, on http-kit-h2 and owned-buffer I/O"
+2026-12-08T21:50:09.421524Z,bald-args-parse-a,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T21:50:15.126103Z,laravel-gcp,0.1.0,0,0,https://github.com/riseno/laravel-gcp,"Google Cloud client libraries for Rust in Laravel Rust, configured from the application's environment."
+2026-12-08T21:53:07.511759Z,valhalla-errors,0.1.0,0,0,https://github.com/wearekesk/valhalla,"Valhalla error codes, HTTP statuses and messages (src/exceptions.cc)"
+2026-12-08T21:53:09.988157Z,valhalla-json,0.1.0,0,0,https://github.com/wearekesk/valhalla,rapidjson-compatible JSON writer and the baldr/json.h serialization API
+2026-12-08T21:53:13.056244Z,valhalla-midgard,0.1.0,0,0,https://github.com/wearekesk/valhalla,Geometry primitives for the Valhalla routing engine
+2026-12-08T21:53:26.995Z,valhalla-proto,0.1.0,0,0,https://github.com/wearekesk/valhalla,Protobuf definitions for the Valhalla routing engine
+2026-12-08T21:53:30.042141Z,valhalla-baldr,0.1.0,0,0,https://github.com/wearekesk/valhalla,Graph data structures and tile format for the Valhalla routing engine
+2026-12-08T21:54:23.467644Z,jeffersongoncalves-laravel-rust-instantly,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-instantly,"Instantly.ai API v1 client for Laravel for Rust: campaigns, leads, sending accounts and warmup, campaign analytics and the blocklist"
+2026-12-08T21:54:55.491711Z,pactbox-chainweb-miner,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"A mining client for Chainweb nodes: CPU, simulated, on-demand and external workers, and a Stratum server for ASICs"
+2026-12-08T21:56:55.70954Z,orf-api,0.1.0,0,0,https://github.com/M0Rf30/orf,Wire types of orf and a typed async client of the daemon's API
+2026-12-08T21:57:54.495343Z,gannet-stats,0.0.0,0,0,https://github.com/joseph-ruskiewicz/gannet,"Placeholder for gannet-stats: LOESS, STL, seasonal_decompose, ARIMA, Holt-Winters, and catch22 in pure Rust. Under active development."
+2026-12-08T21:57:56.013859Z,gannet,0.0.0,0,0,https://github.com/joseph-ruskiewicz/gannet,Placeholder for gannet: fast statistics and time-series modeling in pure Rust. Under active development.
+2026-12-08T21:58:28.096494Z,gannet-ml,0.0.0,0,0,https://github.com/joseph-ruskiewicz/gannet,"Placeholder for gannet-ml: machine learning for the gannet family of crates, in pure Rust. Not yet started."
+2026-12-08T22:00:05.136999Z,reyin-channel,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Channel policy for Reyin: endpoint checks, TLS 1.3 builders and the one certificate pin module."
+2026-12-08T22:00:27.119604Z,carbyne-crypto,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-dependency, hardware-accelerated, constant-time classical and post-quantum cryptography"
+2026-12-08T22:03:44.712767Z,valhalla-config,0.1.0,0,0,https://github.com/wearekesk/valhalla,boost::property_tree-like dotted-path access over a JSON configuration
+2026-12-08T22:04:22.924695Z,jeffersongoncalves-laravel-rust-intercom,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-intercom,"Intercom REST API client for Laravel for Rust: contacts, conversations, messages, companies, tags, articles, admins and events"
+2026-12-08T22:04:55.958222Z,pactbox-chainweb-rest,0.1.0,0,0,https://github.com/salamaashoush/pactbox,Chainweb's service and P2P APIs over a backend: a node or the in-process network of chains
+2026-12-08T22:07:19.938007Z,zeroxide,0.3.1,0,0,https://github.com/ryangjchandler/laravel-zeroxide-framework,The framework behind Zeroxide: console application defaults for Laravel Rust.
+2026-12-08T22:10:13.327905Z,reyin-hooks,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Reyin hooks: connection-owned secret stores, the zeroizing secret cache and the redaction types."
+2026-12-08T22:10:30.036302Z,castra-remote,0.1.0-alpha.9,0,0,https://github.com/castra-build/castra,"Calls a deployed Castra app's server functions from a native client: HTTPS, sessions that stay signed in, and errors a client can act on."
+2026-12-08T22:10:46.695785Z,carbyne-net,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-allocation network address types, CIDR prefixes, and raw kernel sockaddr codecs"
+2026-12-08T22:13:41.707384Z,magnetite-ext,0.7.0,0,0,https://codeberg.org/AstraLabs/magnetite-ext,Extension block library for Magnetite written in no_std Rust.
+2026-12-08T22:14:00.636813Z,valhalla-skadi,0.1.0,0,0,https://github.com/wearekesk/valhalla,Elevation access for the Valhalla routing engine
+2026-12-08T22:14:21.72889Z,jeffersongoncalves-laravel-rust-ip-reputation,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ip-reputation,"IP reputation for Laravel for Rust: VirusTotal, AbuseIPDB, GreyNoise, OTX, Shodan, IPQualityScore and CrowdSec, with cached verdicts and free-tier quotas"
+2026-12-08T22:14:51.561832Z,pactbox-network,0.1.0,0,0,https://github.com/salamaashoush/pactbox,"A local Chainweb for developing Pact: chains with separate Pact state that seal blocks together, built on the Chainweb crates"
+2026-12-08T22:15:41.554295Z,orset-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Observed-Remove Set CRDT core — pure, no_std-capable, convergence-tested (L0 pattern)"
+2026-12-08T22:16:11.104593Z,totp-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"HOTP (RFC 4226) and TOTP (RFC 6238) primitives — no_std-capable, dependency-free, zero workspace deps (L0 pattern)"
+2026-12-08T22:16:38.98821Z,otpauth-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Zero-copy otpauth://totp URI parser — offsets over &[u8], total bounded FSM (L0 pattern, ADR-0014)"
+2026-12-08T22:17:06.951804Z,aead-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Vendored symmetric primitives (RFC 8439 family: ChaCha20 → Poly1305 → AEAD; XChaCha20 per draft-irtf-cfrg-xchacha) — in-tree, dependency-free, forbid(unsafe_code), RFC-vector-verified (L0 pattern, AD…"
+2026-12-08T22:17:14.349914Z,bald-reloc-scan-split,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T22:17:40.126377Z,secmem-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Secret-memory primitives — redaction types, zero-on-drop storage, and the ADR-0011 guarded slab arena (L1 pattern)"
+2026-12-08T22:18:05.855582Z,bald-args-parse-b,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.

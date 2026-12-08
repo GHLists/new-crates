@@ -8,93 +8,94 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 21:22 UTC
+## Latest list — 2026-12-08 22:19 UTC
 
-New crates published between 2026-12-08 20:19 UTC and 2026-12-08 21:22 UTC.
+New crates published between 2026-12-08 21:22 UTC and 2026-12-08 22:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-08T21-22-32-315474Z.csv)
+[Full CSV](data/new-crates-2026-12-08T22-19-41-317569Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-08 20:19:58 | [noruma](https://crates.io/crates/noruma) | 0.2.0 | 0 | Agent core of the RedTeam Platform: pure-Rust agent harness SDK and multi-accou… |
-| 2026-12-08 20:20:10 | [bald-riscv-emit-relocs](https://crates.io/crates/bald-riscv-emit-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 20:20:30 | [rs-thread-net](https://crates.io/crates/rs-thread-net) | 0.1.0 | 0 | IPv6/UDP/ICMPv6 core, MPL, address resolution, SRP/DNS-SD client for rs-thread |
-| 2026-12-08 20:23:40 | [shardscript-on-rust](https://crates.io/crates/shardscript-on-rust) | 0.2.0 | 0 | Safe Rust SDK for authoring ShardScript native shards |
-| 2026-12-08 20:24:23 | [jeffersongoncalves-laravel-rust-github-stats](https://crates.io/crates/jeffersongoncalves-laravel-rust-github-stats) | 0.1.0 | 0 | Self-hosted GitHub stat cards for Laravel for Rust: stats, top languages, strea… |
-| 2026-12-08 20:24:35 | [voxbox-core](https://crates.io/crates/voxbox-core) | 0.5.4 | 0 | voxbox's viewer (NIfTI / MGH reading, slice rendering, UI and app state): an in… |
-| 2026-12-08 20:24:38 | [voxbox](https://crates.io/crates/voxbox) | 0.5.4 | 0 | Terminal viewer for NIfTI neuroimaging volumes: three orthogonal panes, slice a… |
-| 2026-12-08 20:24:55 | [fetchloom](https://crates.io/crates/fetchloom) | 0.1.0 | 0 | put the exact data a project needs onto any machine with one command |
-| 2026-12-08 20:24:59 | [pactbox-vm](https://crates.io/crates/pactbox-vm) | 0.1.0 | 0 | Pact's evaluator: natives, gas, capabilities and defpacts |
-| 2026-12-08 20:28:08 | [carbyne-sys](https://crates.io/crates/carbyne-sys) | 0.1.0 | 0 | Freestanding no_std/no_main entry, syscalls, SIMD memory primitives, runtime Cp… |
-| 2026-12-08 20:28:10 | [carbyne-alloc](https://crates.io/crates/carbyne-alloc) | 0.1.0 | 0 | Up-front pre-faulted OS memory reservation, Arena, Scratch, Pool, Lease, Align,… |
-| 2026-12-08 20:28:11 | [carbyne-hash](https://crates.io/crates/carbyne-hash) | 0.1.0 | 0 | Hardware-dispatched non-cryptographic checksums, fast hashes, and consistent ha… |
-| 2026-12-08 20:28:12 | [carbyne-math](https://crates.io/crates/carbyne-math) | 0.1.0 | 0 | Pure no_std bit-reproducible libm, fixed-width U256/U512, exact Decimal, GUI ge… |
-| 2026-12-08 20:28:12 | [carbyne-collections](https://crates.io/crates/carbyne-collections) | 0.1.0 | 0 | Explicit fixed-capacity collections carved from Arena or stack slices |
-| 2026-12-08 20:29:00 | [reyin-driver-brother-ql](https://crates.io/crates/reyin-driver-brother-ql) | 0.1.0-alpha.2 | 0 | Brother QL raster driver for Reyin. |
-| 2026-12-08 20:29:14 | [super-skills](https://crates.io/crates/super-skills) | 0.4.0 | 0 | A skill library with a deterministic search, served to any agent harness over M… |
-| 2026-12-08 20:29:15 | [lumink-language-rust](https://crates.io/crates/lumink-language-rust) | 0.1.0 | 0 | Rust highlighting for Lumink |
-| 2026-12-08 20:30:11 | [bald-script-gc-roots](https://crates.io/crates/bald-script-gc-roots) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 20:32:51 | [kroner_plugin_api](https://crates.io/crates/kroner_plugin_api) | 1.0.0 | 0 | Common plugin protocol for modular Rust hosts: C-ABI HostApi, declarative UiNod… |
-| 2026-12-08 20:33:22 | [kroner_ui_kit](https://crates.io/crates/kroner_ui_kit) | 1.0.0 | 0 | Shared egui theme and UI components (cards, tables, badges, declarative plugin… |
-| 2026-12-08 20:33:43 | [kroner_plugin_runner](https://crates.io/crates/kroner_plugin_runner) | 1.0.0 | 0 | Runs a native Rust plugin DLL in its own process, isolated from the host (crash… |
-| 2026-12-08 20:34:14 | [rs-thread-coap](https://crates.io/crates/rs-thread-coap) | 0.1.0 | 0 | CoAP, Thread Management Framework (TMF) and CoAPS for rs-thread |
-| 2026-12-08 20:34:22 | [jeffersongoncalves-laravel-rust-google-ads](https://crates.io/crates/jeffersongoncalves-laravel-rust-google-ads) | 0.2.0 | 0 | Google Ads REST client for Laravel for Rust: GAQL search, performance reports,… |
-| 2026-12-08 20:34:59 | [pactbox-api](https://crates.io/crates/pactbox-api) | 0.1.0 | 0 | Pact commands and the request API: wire types, hashing and signature checks, re… |
-| 2026-12-08 20:36:37 | [hexga_random](https://crates.io/crates/hexga_random) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-08 20:36:39 | [hexga_rng](https://crates.io/crates/hexga_rng) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-08 20:39:07 | [reyin-driver-cpcl](https://crates.io/crates/reyin-driver-cpcl) | 0.1.0-alpha.2 | 0 | CPCL driver for Reyin. |
-| 2026-12-08 20:39:58 | [rs-thread-dtls](https://crates.io/crates/rs-thread-dtls) | 0.1.0 | 0 | Sans-IO DTLS 1.2 with TLS_ECJPAKE_WITH_AES_128_CCM_8 (Thread commissioning, CoA… |
-| 2026-12-08 20:40:02 | [bald-script-type-choices](https://crates.io/crates/bald-script-type-choices) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 20:40:32 | [dif-stats](https://crates.io/crates/dif-stats) | 0.1.0 | 0 | Experiment statistics for dif analytics: lift, interval, sample size, sample ra… |
-| 2026-12-08 20:41:25 | [lumink-language-toml](https://crates.io/crates/lumink-language-toml) | 0.1.0 | 0 | TOML highlighting for Lumink |
-| 2026-12-08 20:42:19 | [waterui-catalog](https://crates.io/crates/waterui-catalog) | 0.0.0 | 0 | Standard #[preview] cases for every rendering WaterUI component, rendered by ev… |
-| 2026-12-08 20:43:24 | [carbyne-bytes](https://crates.io/crates/carbyne-bytes) | 0.1.0 | 0 | Explicit bounds-checked byte builders, zero-copy readers, and bounded UTF-8 str… |
-| 2026-12-08 20:44:23 | [jeffersongoncalves-laravel-rust-google-search-console](https://crates.io/crates/jeffersongoncalves-laravel-rust-google-search-console) | 0.1.0 | 0 | Google Search Console API client for Laravel for Rust: search analytics by quer… |
-| 2026-12-08 20:44:55 | [pactbox-chainweb-genesis](https://crates.io/crates/pactbox-chainweb-genesis) | 0.1.0 | 0 | The bytes Chainweb ships: genesis payloads and upgrade transactions |
-| 2026-12-08 20:46:01 | [waterkit-hotkey](https://crates.io/crates/waterkit-hotkey) | 0.0.0 | 0 | Global system-wide keyboard shortcuts for WaterKit |
-| 2026-12-08 20:46:03 | [waterui-transition](https://crates.io/crates/waterui-transition) | 0.0.0 | 0 | GPU pixel view transitions for WaterUI |
-| 2026-12-08 20:46:07 | [laravel-sns-channel](https://crates.io/crates/laravel-sns-channel) | 0.1.0 | 0 | Amazon SNS notification channel for Laravel Rust: text messages, topics and mob… |
-| 2026-12-08 20:47:02 | [timer_encoding](https://crates.io/crates/timer_encoding) | 0.1.0 | 0 | Efficient encoding of timers and time-dependent text for LED matrices. |
-| 2026-12-08 20:47:41 | [libtau](https://crates.io/crates/libtau) | 1.0.0 | 0 | An embeddable bitemporal time-series database. |
-| 2026-12-08 20:48:13 | [carbyne-time](https://crates.io/crates/carbyne-time) | 0.1.0 | 0 | Strongly typed time primitives, explicit Clock capability, and arena-backed Tim… |
-| 2026-12-08 20:49:14 | [reyin-driver-dymo](https://crates.io/crates/reyin-driver-dymo) | 0.1.0-alpha.2 | 0 | DYMO LabelWriter driver for Reyin. |
-| 2026-12-08 20:50:09 | [bald-sframe](https://crates.io/crates/bald-sframe) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 20:54:23 | [jeffersongoncalves-laravel-rust-help-desk](https://crates.io/crates/jeffersongoncalves-laravel-rust-help-desk) | 0.2.0 | 0 | Help desk and ticketing for Laravel for Rust: tickets, comments, attachments, d… |
-| 2026-12-08 20:54:56 | [pactbox-chainweb-pact](https://crates.io/crates/pactbox-chainweb-pact) | 0.1.0 | 0 | The Chainweb Pact service: command execution, coinbase, genesis and block valid… |
-| 2026-12-08 20:58:31 | [carbyne-path](https://crates.io/crates/carbyne-path) | 0.1.0 | 0 | Zero-allocation NUL-free paths, inline-NUL-terminated PathBuf, and capability F… |
-| 2026-12-08 20:59:21 | [reyin-driver-epl](https://crates.io/crates/reyin-driver-epl) | 0.1.0-alpha.2 | 0 | EPL2 driver for Reyin. |
-| 2026-12-08 21:00:47 | [tcs-xtce-format](https://crates.io/crates/tcs-xtce-format) | 0.8.0 | 0 | A software tool: lays out the C and Python the tcs-xtce parser and binding gene… |
-| 2026-12-08 21:00:50 | [tcsxtce-parse](https://crates.io/crates/tcsxtce-parse) | 0.8.0 | 0 | Operational code: reads OMG XTCE documents, by typed callbacks or into a tree,… |
-| 2026-12-08 21:02:39 | [rs-thread-mle](https://crates.io/crates/rs-thread-mle) | 0.1.0 | 0 | Mesh Link Establishment (MLE): attach, roles, partitions for rs-thread |
-| 2026-12-08 21:02:41 | [rs-thread-mesh](https://crates.io/crates/rs-thread-mesh) | 0.1.0 | 0 | Thread mesh routing, router IDs, child table and Network Data for rs-thread |
-| 2026-12-08 21:04:22 | [jeffersongoncalves-laravel-rust-html-sanitizer](https://crates.io/crates/jeffersongoncalves-laravel-rust-html-sanitizer) | 0.2.0 | 0 | HTML sanitizer for Laravel for Rust: safe elements, separate link and media URL… |
-| 2026-12-08 21:04:55 | [pactbox-chainweb-mempool](https://crates.io/crates/pactbox-chainweb-mempool) | 0.1.0 | 0 | A chain's pending transactions as Chainweb keeps them: insert checks, badlist,… |
-| 2026-12-08 21:07:50 | [oxilean-syntax](https://crates.io/crates/oxilean-syntax) | 0.1.7 | 0 | OxiLean syntax engine - a Rust port of Lean 4's parser engine, driven by gramma… |
-| 2026-12-08 21:08:22 | [rgy-core](https://crates.io/crates/rgy-core) | 0.1.12 | 0 | Portable no_std core of rgy: index formats, codecs, tokenizers, BM25, RRF, quer… |
-| 2026-12-08 21:08:49 | [carbyne-rand](https://crates.io/crates/carbyne-rand) | 0.1.0 | 0 | Explicit seeded deterministic randomness, fast PRNGs, and swarm distributions |
-| 2026-12-08 21:09:28 | [reyin-driver-escpos](https://crates.io/crates/reyin-driver-escpos) | 0.1.0-alpha.2 | 0 | ESC/POS raster driver for Reyin. |
-| 2026-12-08 21:11:07 | [staged-cubecl-cpu](https://crates.io/crates/staged-cubecl-cpu) | 0.1.0 | 0 | Maintained CubeCL CPU runtime with scoped native jobs for staged-compute |
-| 2026-12-08 21:11:25 | [bald-symbol-insertion-names](https://crates.io/crates/bald-symbol-insertion-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 21:11:36 | [bald-symbol-order-warnings](https://crates.io/crates/bald-symbol-order-warnings) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 21:12:10 | [staged-compute](https://crates.io/crates/staged-compute) | 0.1.0 | 0 | Deferred definitions, resource admission and reusable CPU/CUDA execution |
-| 2026-12-08 21:13:39 | [reylo-tiberius](https://crates.io/crates/reylo-tiberius) | 0.13.0 | 0 | tiberius 0.13.0, the TDS (SQL Server) driver, with ring as its TLS fallback in… |
-| 2026-12-08 21:13:40 | [rgy-ann](https://crates.io/crates/rgy-ann) | 0.1.12 | 0 | Approximate nearest neighbour indexes for rgy: HNSW and IVF-PQ, no_std |
-| 2026-12-08 21:14:14 | [reylo-engine-sqlserver](https://crates.io/crates/reylo-engine-sqlserver) | 0.11.0 | 0 | Reylo's analysis engine for SQL Server: the server's own description of a state… |
-| 2026-12-08 21:14:22 | [jeffersongoncalves-laravel-rust-hubspot](https://crates.io/crates/jeffersongoncalves-laravel-rust-hubspot) | 0.1.0 | 0 | HubSpot API client for Laravel for Rust: CRM objects (contacts, companies, deal… |
-| 2026-12-08 21:14:55 | [pactbox-chainweb-provider](https://crates.io/crates/pactbox-chainweb-provider) | 0.1.0 | 0 | Chainweb payload providers: the seam between consensus and a chain's execution,… |
-| 2026-12-08 21:15:53 | [rgy-embed](https://crates.io/crates/rgy-embed) | 0.1.12 | 0 | Local embedding and reranking for rgy: ONNX Runtime seam, quantized models, opt… |
-| 2026-12-08 21:16:00 | [rgy-index](https://crates.io/crates/rgy-index) | 0.1.12 | 0 | The rgy ingestion coordinator: change events in, durable lexical and semantic i… |
-| 2026-12-08 21:16:17 | [rgy-query](https://crates.io/crates/rgy-query) | 0.1.12 | 0 | The rgy query executor: runs a plan over injected retrievers and fuses the resu… |
-| 2026-12-08 21:16:47 | [ddfacet-degrid](https://crates.io/crates/ddfacet-degrid) | 0.16.30 | 0 | DDFacet's BDA degridding kernel, and the Jones, Stokes and block-map helpers it… |
-| 2026-12-08 21:19:06 | [carbyne-text](https://crates.io/crates/carbyne-text) | 0.1.0 | 0 | Zero-allocation string utilities, SIMD search, UTF-8 validation, exact float co… |
-| 2026-12-08 21:19:25 | [oxilean-infoview](https://crates.io/crates/oxilean-infoview) | 0.1.7 | 0 | OxiLean infoview protocol - proof snapshots, proof DAGs, goal diffs and transpo… |
-| 2026-12-08 21:19:35 | [reyin-driver-niimbot](https://crates.io/crates/reyin-driver-niimbot) | 0.1.0-alpha.2 | 0 | Niimbot BLE label printer driver for Reyin. |
-| 2026-12-08 21:19:53 | [rs-thread-meshcop](https://crates.io/crates/rs-thread-meshcop) | 0.1.0 | 0 | Mesh Commissioning Protocol (MeshCoP): datasets, joiner, commissioner for rs-th… |
-| 2026-12-08 21:19:55 | [rs-thread-instance](https://crates.io/crates/rs-thread-instance) | 0.1.0 | 0 | Thread node integration layer (Instance) for rs-thread |
-| 2026-12-08 21:20:02 | [bald-tls-ie-bounds](https://crates.io/crates/bald-tls-ie-bounds) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 21:20:34 | [laravel-inertia-native-ssr](https://crates.io/crates/laravel-inertia-native-ssr) | 0.1.0 | 0 | Inertia server-side rendering for Laravel for Rust, inside your application ins… |
-| 2026-12-08 21:20:44 | [staged-math](https://crates.io/crates/staged-math) | 0.1.0 | 0 | Representation-independent mathematical definitions and native scalar arithmetic |
-| 2026-12-08 21:22:02 | [oxilean-tui](https://crates.io/crates/oxilean-tui) | 0.1.7 | 0 | OxiLean terminal infoview - follows the cursor and shows the proof state under… |
+| 2026-12-08 21:23:02 | [mock-nntp-server](https://crates.io/crates/mock-nntp-server) | 0.1.0 | 0 | Scriptable mock NNTP server with yEnc and PAR2 fixtures, for testing Usenet dow… |
+| 2026-12-08 21:24:23 | [jeffersongoncalves-laravel-rust-hunter](https://crates.io/crates/jeffersongoncalves-laravel-rust-hunter) | 0.1.0 | 0 | Hunter.io API v2 client for Laravel for Rust: domain search, email finder and v… |
+| 2026-12-08 21:24:56 | [pactbox-chainweb-evm](https://crates.io/crates/pactbox-chainweb-evm) | 0.1.0 | 0 | Chainweb Revolution EVM payload provider: header Merkle hash, RLP payloads, Eng… |
+| 2026-12-08 21:25:59 | [splicewire-connector](https://crates.io/crates/splicewire-connector) | 0.1.0 | 0 | API client for Splicewire |
+| 2026-12-08 21:28:35 | [moonpool-prometheus](https://crates.io/crates/moonpool-prometheus) | 0.9.0 | 0 | Prometheus registry adapter for moonpool simulation metrics |
+| 2026-12-08 21:28:39 | [moonpool-buggify](https://crates.io/crates/moonpool-buggify) | 0.9.0 | 0 | Standalone buggify fault-injection macros for the moonpool framework |
+| 2026-12-08 21:28:44 | [moonpool-rpc-derive](https://crates.io/crates/moonpool-rpc-derive) | 0.9.0 | 0 | Optional typed-interface generation for moonpool-rpc |
+| 2026-12-08 21:28:54 | [moonpool-rpc](https://crates.io/crates/moonpool-rpc) | 0.9.0 | 0 | Typed dynamic-endpoint RPC over the moonpool provider traits |
+| 2026-12-08 21:29:08 | [moonpool-tla](https://crates.io/crates/moonpool-tla) | 0.9.0 | 0 | Model-based trace checking for the moonpool framework: check a run's events aga… |
+| 2026-12-08 21:29:25 | [carbyne-compress](https://crates.io/crates/carbyne-compress) | 0.1.0 | 0 | Caller-workspace zero-allocation compression (LZ4, Deflate/Zlib/Gzip, Zstd) and… |
+| 2026-12-08 21:29:43 | [reyin-driver-tspl](https://crates.io/crates/reyin-driver-tspl) | 0.1.0-alpha.2 | 0 | TSPL/TSPL2 driver for Reyin. |
+| 2026-12-08 21:29:53 | [moonpool-journal](https://crates.io/crates/moonpool-journal) | 0.9.0 | 0 | A CLSTORE journal over moonpool's storage providers: positions in any order, cr… |
+| 2026-12-08 21:30:07 | [bald-version-codes](https://crates.io/crates/bald-version-codes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 21:30:59 | [linux-desktop-mcp](https://crates.io/crates/linux-desktop-mcp) | 0.2.0 | 0 | Native Computer-Use MCP server for Linux & Wayland using live AT-SPI2 accessibi… |
+| 2026-12-08 21:32:07 | [lahak-assets-build](https://crates.io/crates/lahak-assets-build) | 0.1.1 | 0 | Build-time asset processing helpers for Lahak apps |
+| 2026-12-08 21:32:07 | [surrealdb-cbor](https://crates.io/crates/surrealdb-cbor) | 4.1.0 | 0 | CBOR encoding and decoding primitives for SurrealDB's wire formats (internal AP… |
+| 2026-12-08 21:32:18 | [lahak_derive](https://crates.io/crates/lahak_derive) | 0.1.1 | 0 | Procedural macros used by the Lahak framework |
+| 2026-12-08 21:32:26 | [ld2413](https://crates.io/crates/ld2413) | 0.0.0 | 0 | Platform-agnostic no_std driver for the Hi-Link HLK-LD2413 24 GHz FMCW radar di… |
+| 2026-12-08 21:32:29 | [ld2413-commands](https://crates.io/crates/ld2413-commands) | 0.0.0 | 0 | Typed UART commands and responses of the Hi-Link HLK-LD2413 24 GHz radar module… |
+| 2026-12-08 21:32:32 | [s5km312cl](https://crates.io/crates/s5km312cl) | 0.0.0 | 0 | Platform-agnostic no_std driver for the ICLegend Micro S5KM312CL 24 GHz FMCW ra… |
+| 2026-12-08 21:32:36 | [s5km312cl-registers](https://crates.io/crates/s5km312cl-registers) | 0.0.0 | 0 | Register map of the ICLegend Micro S5KM312CL 24 GHz FMCW radar SoC (name reserv… |
+| 2026-12-08 21:32:39 | [radar-dsp](https://crates.io/crates/radar-dsp) | 0.0.0 | 0 | Hardware-independent no_std radar signal processing: FFT, CFAR, integration (na… |
+| 2026-12-08 21:34:23 | [jeffersongoncalves-laravel-rust-ssrf-guard](https://crates.io/crates/jeffersongoncalves-laravel-rust-ssrf-guard) | 0.2.0 | 0 | SSRF guard for Laravel for Rust: public IPs only, DNS pinned per hop, redirects… |
+| 2026-12-08 21:34:56 | [pactbox-chainweb-spv](https://crates.io/crates/pactbox-chainweb-spv) | 0.1.0 | 0 | Chainweb SPV: transaction output proofs and their verification |
+| 2026-12-08 21:35:24 | [aws-sdk-startups](https://crates.io/crates/aws-sdk-startups) | 1.0.0 | 0 | AWS SDK for Startups |
+| 2026-12-08 21:39:11 | [metrikly](https://crates.io/crates/metrikly) | 0.1.2 | 0 | Rust FFI bindings for the Metrikly C utility library |
+| 2026-12-08 21:39:38 | [wasm-minify](https://crates.io/crates/wasm-minify) | 0.1.3 | 0 | Size-reducing optimization passes for walrus modules |
+| 2026-12-08 21:39:40 | [wasm-minify-cli](https://crates.io/crates/wasm-minify-cli) | 0.1.3 | 0 | Command-line front end for wasm-minify |
+| 2026-12-08 21:39:44 | [carbyne-ops](https://crates.io/crates/carbyne-ops) | 0.1.0 | 0 | Deterministic observability and resilience primitives: HdrHist, OpenMetrics, GC… |
+| 2026-12-08 21:39:50 | [reyin-driver-zpl](https://crates.io/crates/reyin-driver-zpl) | 0.1.0-alpha.2 | 0 | ZPL II driver for Reyin. |
+| 2026-12-08 21:40:03 | [bald-wrap-rename](https://crates.io/crates/bald-wrap-rename) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 21:40:37 | [moonpool-walk](https://crates.io/crates/moonpool-walk) | 0.9.0 | 0 | Seeded random walk over sans-I/O state machines for the moonpool framework |
+| 2026-12-08 21:41:52 | [lahak-core](https://crates.io/crates/lahak-core) | 0.1.1 | 0 | Reusable core components for Lahak applications |
+| 2026-12-08 21:41:53 | [ma-zscheme-host](https://crates.io/crates/ma-zscheme-host) | 0.1.0 | 0 | Native MA host, bootstrap, and generic zscheme daemon for ma-zscheme |
+| 2026-12-08 21:42:09 | [lahak-admin](https://crates.io/crates/lahak-admin) | 0.1.1 | 0 | Reusable admin site components for Lahak applications |
+| 2026-12-08 21:42:29 | [lahak-auth](https://crates.io/crates/lahak-auth) | 0.1.1 | 0 | Authentication components for Lahak applications |
+| 2026-12-08 21:42:46 | [lahak](https://crates.io/crates/lahak) | 0.1.1 | 0 | Opinionated entry point for Lahak applications |
+| 2026-12-08 21:44:31 | [jeffersongoncalves-laravel-rust-image-cache](https://crates.io/crates/jeffersongoncalves-laravel-rust-image-cache) | 0.2.0 | 0 | SSRF-safe fetch-and-persist cache for remote images on a Laravel for Rust disk:… |
+| 2026-12-08 21:44:56 | [pactbox-chainweb-sync](https://crates.io/crates/pactbox-chainweb-sync) | 0.1.0 | 0 | Chainweb block sources and peers: paging blocks from a node for replay and catc… |
+| 2026-12-08 21:47:15 | [rgy-store](https://crates.io/crates/rgy-store) | 0.1.12 | 0 | The rgy segment store: immutable segments, a write-ahead log, generations and a… |
+| 2026-12-08 21:47:45 | [ai-boost](https://crates.io/crates/ai-boost) | 0.1.0 | 0 | Give coding open agent ecosystem context for your app |
+| 2026-12-08 21:49:00 | [rgy-cli](https://crates.io/crates/rgy-cli) | 0.1.12 | 0 | The rgy command line: parsing, the command surface, and rendering |
+| 2026-12-08 21:49:49 | [rgy-platform](https://crates.io/crates/rgy-platform) | 0.1.12 | 0 | Platform adapters for rgy-core: filesystem, change sources, clock and ids |
+| 2026-12-08 21:49:57 | [reyin-flow](https://crates.io/crates/reyin-flow) | 0.1.0-alpha.2 | 0 | Reyin automation flows: the definition model, the strict file parser, the valid… |
+| 2026-12-08 21:50:03 | [carbyne-encoding](https://crates.io/crates/carbyne-encoding) | 0.1.0 | 0 | Zero-allocation binary-to-text, varint, and unified A+B+C structured data codec… |
+| 2026-12-08 21:50:04 | [zenpath](https://crates.io/crates/zenpath) | 0.1.0 | 0 | Cross-platform completion-first async network path monitoring and MPTCP transpo… |
+| 2026-12-08 21:50:07 | [skyzen-h2](https://crates.io/crates/skyzen-h2) | 0.0.0 | 0 | HTTP/2 server backend for the Skyzen framework, on http-kit-h2 and owned-buffer… |
+| 2026-12-08 21:50:09 | [bald-args-parse-a](https://crates.io/crates/bald-args-parse-a) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 21:50:15 | [laravel-gcp](https://crates.io/crates/laravel-gcp) | 0.1.0 | 0 | Google Cloud client libraries for Rust in Laravel Rust, configured from the app… |
+| 2026-12-08 21:53:07 | [valhalla-errors](https://crates.io/crates/valhalla-errors) | 0.1.0 | 0 | Valhalla error codes, HTTP statuses and messages (src/exceptions.cc) |
+| 2026-12-08 21:53:09 | [valhalla-json](https://crates.io/crates/valhalla-json) | 0.1.0 | 0 | rapidjson-compatible JSON writer and the baldr/json.h serialization API |
+| 2026-12-08 21:53:13 | [valhalla-midgard](https://crates.io/crates/valhalla-midgard) | 0.1.0 | 0 | Geometry primitives for the Valhalla routing engine |
+| 2026-12-08 21:53:26 | [valhalla-proto](https://crates.io/crates/valhalla-proto) | 0.1.0 | 0 | Protobuf definitions for the Valhalla routing engine |
+| 2026-12-08 21:53:30 | [valhalla-baldr](https://crates.io/crates/valhalla-baldr) | 0.1.0 | 0 | Graph data structures and tile format for the Valhalla routing engine |
+| 2026-12-08 21:54:23 | [jeffersongoncalves-laravel-rust-instantly](https://crates.io/crates/jeffersongoncalves-laravel-rust-instantly) | 0.1.0 | 0 | Instantly.ai API v1 client for Laravel for Rust: campaigns, leads, sending acco… |
+| 2026-12-08 21:54:55 | [pactbox-chainweb-miner](https://crates.io/crates/pactbox-chainweb-miner) | 0.1.0 | 0 | A mining client for Chainweb nodes: CPU, simulated, on-demand and external work… |
+| 2026-12-08 21:56:55 | [orf-api](https://crates.io/crates/orf-api) | 0.1.0 | 0 | Wire types of orf and a typed async client of the daemon's API |
+| 2026-12-08 21:57:54 | [gannet-stats](https://crates.io/crates/gannet-stats) | 0.0.0 | 0 | Placeholder for gannet-stats: LOESS, STL, seasonal_decompose, ARIMA, Holt-Winte… |
+| 2026-12-08 21:57:56 | [gannet](https://crates.io/crates/gannet) | 0.0.0 | 0 | Placeholder for gannet: fast statistics and time-series modeling in pure Rust.… |
+| 2026-12-08 21:58:28 | [gannet-ml](https://crates.io/crates/gannet-ml) | 0.0.0 | 0 | Placeholder for gannet-ml: machine learning for the gannet family of crates, in… |
+| 2026-12-08 22:00:05 | [reyin-channel](https://crates.io/crates/reyin-channel) | 0.1.0-alpha.2 | 0 | Channel policy for Reyin: endpoint checks, TLS 1.3 builders and the one certifi… |
+| 2026-12-08 22:00:27 | [carbyne-crypto](https://crates.io/crates/carbyne-crypto) | 0.1.0 | 0 | Zero-dependency, hardware-accelerated, constant-time classical and post-quantum… |
+| 2026-12-08 22:03:44 | [valhalla-config](https://crates.io/crates/valhalla-config) | 0.1.0 | 0 | boost::property_tree-like dotted-path access over a JSON configuration |
+| 2026-12-08 22:04:22 | [jeffersongoncalves-laravel-rust-intercom](https://crates.io/crates/jeffersongoncalves-laravel-rust-intercom) | 0.1.0 | 0 | Intercom REST API client for Laravel for Rust: contacts, conversations, message… |
+| 2026-12-08 22:04:55 | [pactbox-chainweb-rest](https://crates.io/crates/pactbox-chainweb-rest) | 0.1.0 | 0 | Chainweb's service and P2P APIs over a backend: a node or the in-process networ… |
+| 2026-12-08 22:07:19 | [zeroxide](https://crates.io/crates/zeroxide) | 0.3.1 | 0 | The framework behind Zeroxide: console application defaults for Laravel Rust. |
+| 2026-12-08 22:10:13 | [reyin-hooks](https://crates.io/crates/reyin-hooks) | 0.1.0-alpha.2 | 0 | Reyin hooks: connection-owned secret stores, the zeroizing secret cache and the… |
+| 2026-12-08 22:10:30 | [castra-remote](https://crates.io/crates/castra-remote) | 0.1.0-alpha.9 | 0 | Calls a deployed Castra app's server functions from a native client: HTTPS, ses… |
+| 2026-12-08 22:10:46 | [carbyne-net](https://crates.io/crates/carbyne-net) | 0.1.0 | 0 | Zero-allocation network address types, CIDR prefixes, and raw kernel sockaddr c… |
+| 2026-12-08 22:13:41 | [magnetite-ext](https://crates.io/crates/magnetite-ext) | 0.7.0 | 0 | Extension block library for Magnetite written in no_std Rust. |
+| 2026-12-08 22:14:00 | [valhalla-skadi](https://crates.io/crates/valhalla-skadi) | 0.1.0 | 0 | Elevation access for the Valhalla routing engine |
+| 2026-12-08 22:14:21 | [jeffersongoncalves-laravel-rust-ip-reputation](https://crates.io/crates/jeffersongoncalves-laravel-rust-ip-reputation) | 0.2.0 | 0 | IP reputation for Laravel for Rust: VirusTotal, AbuseIPDB, GreyNoise, OTX, Shod… |
+| 2026-12-08 22:14:51 | [pactbox-network](https://crates.io/crates/pactbox-network) | 0.1.0 | 0 | A local Chainweb for developing Pact: chains with separate Pact state that seal… |
+| 2026-12-08 22:15:41 | [orset-kit](https://crates.io/crates/orset-kit) | 0.1.0 | 0 | Observed-Remove Set CRDT core — pure, no_std-capable, convergence-tested (L0 pa… |
+| 2026-12-08 22:16:11 | [totp-kit](https://crates.io/crates/totp-kit) | 0.1.0 | 0 | HOTP (RFC 4226) and TOTP (RFC 6238) primitives — no_std-capable, dependency-fre… |
+| 2026-12-08 22:16:38 | [otpauth-kit](https://crates.io/crates/otpauth-kit) | 0.1.0 | 0 | Zero-copy otpauth://totp URI parser — offsets over &[u8], total bounded FSM (L0… |
+| 2026-12-08 22:17:06 | [aead-kit](https://crates.io/crates/aead-kit) | 0.1.0 | 0 | Vendored symmetric primitives (RFC 8439 family: ChaCha20 → Poly1305 → AEAD; XCh… |
+| 2026-12-08 22:17:14 | [bald-reloc-scan-split](https://crates.io/crates/bald-reloc-scan-split) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 22:17:40 | [secmem-kit](https://crates.io/crates/secmem-kit) | 0.1.0 | 0 | Secret-memory primitives — redaction types, zero-on-drop storage, and the ADR-0… |
+| 2026-12-08 22:18:05 | [bald-args-parse-b](https://crates.io/crates/bald-args-parse-b) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
