@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T01:21:40.747878Z,ffcrate-secrets,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Credentials stored in the platform's protected secret store
+2026-12-08T01:24:16.669572Z,petunia-ventana,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Ventana / Roche BIF whole-slide histology images.
+2026-12-08T01:25:36.1104Z,coco-reasoner,0.3.0,0,0,https://github.com/pstlab/CoCo,Combined deduCtiOn and abduCtiOn (CoCo) reasoner is a dual-process inspired cognitive architecture built in Rust
+2026-12-08T01:25:55.24768Z,chaski-cli,0.1.0,0,0,https://github.com/roanbrasil/chaski,Command-line interface for operating and inspecting Chaski
+2026-12-08T01:27:07.568864Z,shed-core,0.2.1,0,0,https://gitlab.com/guyjrt/shed,"shed's terminals, screen model, state machine and persistence; no sockets."
+2026-12-08T01:27:13.499926Z,shed-pattern,0.2.1,0,0,https://gitlab.com/guyjrt/shed,shed's pattern matcher: a Pike VM whose time is at most pattern size times line length.
+2026-12-08T01:27:19.529503Z,ricemath-fluid-particles,0.1.0,0,0,https://github.com/ricemath/ricemath-fluid-particles-rust,"Drag coefficient of spheres and non-spherical particles, terminal settling velocity, hindered settling, packed-bed pressure drop (Ergun) and minimum fluidization; f32 and f64, no_std."
+2026-12-08T01:28:05.911702Z,shed-search,0.2.1,0,0,https://gitlab.com/guyjrt/shed,"shed's code search: outlines by line rules, on shed-proto's types."
+2026-12-08T01:28:18.416693Z,shed-script,0.2.1,0,0,https://gitlab.com/guyjrt/shed,"shed's script engine: a JavaScript subset, pure, reaching the outside only through its host."
+2026-12-08T01:28:32.768508Z,shed-accounts,0.2.1,0,0,https://gitlab.com/guyjrt/shed,"shed's accounts: their folders and tokens, and what their status commands say."
+2026-12-08T01:29:49.255435Z,weegloo-realtime-handler,0.1.0,0,0,,Write Weegloo Realtime channel handlers in Rust and build them to WebAssembly
+2026-12-08T01:29:52.016089Z,shed-server,0.2.1,0,0,https://gitlab.com/guyjrt/shed,"shed's per-user server: socket, JSON-RPC and events."
+2026-12-08T01:31:41.302905Z,ffcrate-local-auth,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Platform user presence and biometric authentication
+2026-12-08T01:34:17.040224Z,petunia-vms,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Hamamatsu VMS whole-slide images (multi-file JPEG grid + map + macro).
+2026-12-08T01:37:18.555516Z,ricemath-frame,0.1.0,0,0,https://github.com/ricemath/ricemath-frame-rust,"Plane frame and truss analysis by the direct stiffness method: Euler-Bernoulli beams, end releases, loads, displacements, reactions and member forces. Allocation-free Rust for f32, f64 and no_std."
+2026-12-08T01:41:21.517754Z,speedyspec-wp-settings-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's settings API ports for the admin API: allowed options, settings errors, sections and fields, option rows."
+2026-12-08T01:41:32.364927Z,objective_db_engine,0.0.1,0,0,https://github.com/LiveUser/objective_db_engine,"A GraphQL engine for objective_db, with schema-based type validation"
+2026-12-08T01:41:39.630804Z,ffcrate-shaders,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Portable material parameters and the first-party Metal shader backend for FFCrate
+2026-12-08T01:44:07.710849Z,azcipher-wire,0.1.0,0,0,https://github.com/monk-eee/azcipher,"Azure Key Vault data-plane wire types: validated names, api-version policy, JSON DTOs, and structured errors."
+2026-12-08T01:44:16.35199Z,petunia-vsi,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Olympus VSI (.vsi + .ets) whole-slide images.
+2026-12-08T01:46:54.195867Z,azcipher-crypto,0.1.0,0,0,https://github.com/monk-eee/azcipher,"Azure Key Vault key generation, JWK import/export, and sign/verify/encrypt/decrypt/wrap/unwrap semantics."
+2026-12-08T01:47:18.797831Z,ricemath-graph-invariants,0.1.0,0,0,https://github.com/ricemath/ricemath-graph-invariants-rust,"Exact graph polynomials, spanning tree counts, graph enumeration and distances; adjacency and Laplacian eigenvalues by Jacobi iteration. Supports no_std without allocation."
+2026-12-08T01:48:05.764856Z,sgp4x-gas-index-algorithm,0.1.0,0,0,https://github.com/rblaze/rust-sgp4x-gas-index-algorithm,Pure Rust no_std/no_alloc implementation of Sensirion's VOC and NOx Gas Index Algorithm with f32 and Q16.16 fixed-point backends
+2026-12-08T01:51:39.813826Z,ffcrate-storage,0.9.0,0,0,https://github.com/ffcrate/ffcrate,First-party memory-mapped typed key-value store
+2026-12-08T01:52:01.965527Z,azcipher-store,0.1.0,0,0,https://github.com/monk-eee/azcipher,"Azure Key Vault vault storage: the VaultStore transaction boundary, soft delete, managed certificate families, and the AZCB v1 backup format."
+2026-12-08T01:53:45.600379Z,azcipher-cert,0.1.0,0,0,https://github.com/monk-eee/azcipher,Certificate chains and managed certificate secret formats for Azure Key Vault.
+2026-12-08T01:54:16.600545Z,petunia-zstd,0.1.2,0,0,https://github.com/ymvk/petunia,"Pure-Rust Zstandard (RFC 8878) decoder and encoder for whole frames, as whole-slide formats and Zarr chunks store them."
+2026-12-08T01:54:21.100944Z,bald-jobserver-unix,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T01:57:18.670121Z,ricemath-gum,0.1.0,0,0,https://github.com/ricemath/ricemath-gum-rust,"GUM measurement uncertainty (JCGM 100/101): correlated propagation, Welch-Satterthwaite degrees of freedom, coverage factors and Monte Carlo for f32/f64, with no_std and no allocation."
+2026-12-08T02:01:39.813501Z,ffcrate-auth-session,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Durable external browser authorization sessions
+2026-12-08T02:02:29.549676Z,bald-args-defsym-lex,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:02:38.150569Z,bald-script-parse-class,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:02:50.601179Z,bald-script-parse-directives,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:02:57.257105Z,bald-script-parse-overlay,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:03:07.060412Z,bald-script-parse-top,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:03:59.330905Z,azcipher-server,0.1.0,0,0,https://github.com/monk-eee/azcipher,"Local Azure Key Vault emulator: the `azcipher` binary and protocol engine with auth challenge, RBAC, azcipher.toml seeding, fault injection, and clock-driven maintenance over azcipher-store."
+2026-12-08T02:04:16.886844Z,petunia-blosc,0.1.2,0,0,https://github.com/ymvk/petunia,"Pure-Rust Blosc frames for Zarr chunks: byte and bit shuffles over BloscLZ, LZ4, Snappy, zlib and zstd blocks."
+2026-12-08T02:07:21.905497Z,ricemath-helmholtz,0.1.0,0,0,https://github.com/ricemath/ricemath-helmholtz-rust,"Pure-fluid thermodynamics from multiparameter Helmholtz equations of state: density, saturation, flash, enthalpy, heat capacities and virial coefficients. Caller data; f32, f64, no_std."
+2026-12-08T02:09:10.546183Z,rust-wire-axum,0.2.0-alpha.1,0,0,https://github.com/edsuuu/rustwire,ALPHA (experimental): axum adapter of rust-wire.
+2026-12-08T02:09:10.998243Z,rust-wire-laravel,0.2.0-alpha.1,0,0,https://github.com/edsuuu/rustwire,ALPHA (experimental): laravel-rust adapter of rust-wire.
+2026-12-08T02:09:36.666225Z,websentinel,0.3.0,0,0,https://github.com/Brutus1066/websentinel-kindware,"Shows which known flaws affect the PHP, Apache and nginx versions you run."
+2026-12-08T02:10:01.785563Z,bald-script-parse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:11:39.435236Z,ffcrate-system,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Typed device, sensor and system UI requests for FFCrate hosts"
+2026-12-08T02:12:29.440702Z,shed-cli,0.2.1,0,0,https://gitlab.com/guyjrt/shed,"Keeps coding-agent terminals alive, reads their screens and reports their state."
+2026-12-08T02:13:34.131081Z,boltz-proxy,0.1.0,0,0,https://github.com/boltz-one/rust,"Config-driven HTTP reverse proxy engine: declarative ReverseProxy routes, clusters, destinations, path normalization, deterministic route matching, RoundRobin/Random load balancing, path and header t…"
+2026-12-08T02:14:16.982851Z,petunia-czi,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Zeiss CZI whole-slide and multi-dimensional microscopy images.
+2026-12-08T02:17:19.297418Z,ricemath-ht-conv,0.1.0,0,0,https://github.com/ricemath/ricemath-ht-conv-rust,"Nusselt number correlations for forced and natural convection in Rust: Dittus-Boelter, Gnielinski, Churchill-Chu, Zukauskas, Whitaker, Hollands. f32 and f64, validity ranges, no_std."
+2026-12-08T02:20:05.319952Z,bald-input-script,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.

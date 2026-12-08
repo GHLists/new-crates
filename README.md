@@ -8,58 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 01:19 UTC
+## Latest list — 2026-12-08 02:21 UTC
 
-New crates published between 2026-12-08 00:22 UTC and 2026-12-08 01:19 UTC.
+New crates published between 2026-12-08 01:19 UTC and 2026-12-08 02:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-08T01-19-31-982366Z.csv)
+[Full CSV](data/new-crates-2026-12-08T02-21-16-411554Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-08 00:23:53 | [evaluate](https://crates.io/crates/evaluate) | 0.0.1 | 0 | Evaluation harness for LLM applications and agents. |
-| 2026-12-08 00:24:17 | [petunia-tiff](https://crates.io/crates/petunia-tiff) | 0.1.2 | 0 | Self-contained reader for generic tiled / pyramidal TIFF and BigTIFF whole-slid… |
-| 2026-12-08 00:24:20 | [octara-bridge-build](https://crates.io/crates/octara-bridge-build) | 0.8.0 | 0 | Build-script helpers for Octara Swift and Android platform bridges. |
-| 2026-12-08 00:24:53 | [octara-native](https://crates.io/crates/octara-native) | 0.8.0 | 0 | Explicit native controls, system modals, and window chrome for Octara. |
-| 2026-12-08 00:24:55 | [octara-ui](https://crates.io/crates/octara-ui) | 0.8.0 | 0 | Themed controls, headless interaction parts, control glyphs, and SVG utilities… |
-| 2026-12-08 00:25:01 | [octara-tui](https://crates.io/crates/octara-tui) | 0.8.0 | 0 | Cell-native terminal components for Octara. |
-| 2026-12-08 00:27:04 | [stadiamaps](https://crates.io/crates/stadiamaps) | 0.1.0 | 0 | Unofficial async Rust client for the Stadia Maps API: geocoding, routing, eleva… |
-| 2026-12-08 00:27:17 | [mobula-rbac](https://crates.io/crates/mobula-rbac) | 0.0.1 | 0 | mobula's role based access control: permissions declared in code, held by whate… |
-| 2026-12-08 00:27:18 | [ricemath-finite-fields-codes](https://crates.io/crates/ricemath-finite-fields-codes) | 0.1.0 | 0 | Finite field (Galois field GF(p), GF(p^m)) arithmetic, polynomial factoring, Re… |
-| 2026-12-08 00:31:41 | [ffcrate-media-library](https://crates.io/crates/ffcrate-media-library) | 0.9.0 | 0 | Photo and video catalogue and native Photos access |
-| 2026-12-08 00:34:16 | [petunia-huron](https://crates.io/crates/petunia-huron) | 0.1.2 | 0 | Self-contained reader for Huron TissueScope / MACROscan whole-slide histology i… |
-| 2026-12-08 00:34:26 | [ptvrs-codegen](https://crates.io/crates/ptvrs-codegen) | 0.1.0 | 0 | Procedural macro for generating PTV API clients from Swagger specifications |
-| 2026-12-08 00:34:33 | [ptvrs-macros](https://crates.io/crates/ptvrs-macros) | 0.1.0 | 0 | Internal procedural macros for PTV API tests |
-| 2026-12-08 00:37:18 | [ricemath-finite-math](https://crates.io/crates/ricemath-finite-math) | 0.1.0 | 0 | Loan payment, future and present value, NPV, IRR, amortization, annuity, compou… |
-| 2026-12-08 00:37:27 | [mobula-limiter](https://crates.io/crates/mobula-limiter) | 0.0.1 | 0 | mobula's rate limiting: a limiter is a value, attached to routes or spent from… |
-| 2026-12-08 00:41:39 | [ffcrate-orientation](https://crates.io/crates/ffcrate-orientation) | 0.9.0 | 0 | Independent physical and screen orientation values for FFCrate |
-| 2026-12-08 00:44:16 | [petunia-ome-tiff](https://crates.io/crates/petunia-ome-tiff) | 0.1.2 | 0 | Self-contained reader for OME-TIFF (Open Microscopy Environment) whole-slide hi… |
-| 2026-12-08 00:47:18 | [ricemath-fluid-channel](https://crates.io/crates/ricemath-fluid-channel) | 0.1.0 | 0 | Open-channel hydraulics: Manning and Chezy discharge, normal and critical depth… |
-| 2026-12-08 00:47:38 | [mobula-oauth](https://crates.io/crates/mobula-oauth) | 0.0.1 | 0 | mobula's OAuth 2.1 authorization server, embedded in the app: the app owns logi… |
-| 2026-12-08 00:48:57 | [bsed-isa-arm](https://crates.io/crates/bsed-isa-arm) | 1.2.0 | 0 | Template-only ARM32 (A32) and Thumb/Thumb-2 (T16/T32) instruction codec for Bsed |
-| 2026-12-08 00:51:40 | [ffcrate-phone](https://crates.io/crates/ffcrate-phone) | 0.9.0 | 0 | Offline international phone input and country metadata |
-| 2026-12-08 00:53:17 | [tty-fx](https://crates.io/crates/tty-fx) | 0.1.0 | 0 | Terminal ASCII player for video, GIFs, images, scenes, audio visualizer, clock,… |
-| 2026-12-08 00:53:29 | [agent-framework-hosting-mcp](https://crates.io/crates/agent-framework-hosting-mcp) | 0.17.0 | 0 | Expose agents and workflows as MCP tools in an app-owned MCP server |
-| 2026-12-08 00:53:45 | [agent-framework-cohere](https://crates.io/crates/agent-framework-cohere) | 0.17.0 | 0 | Cohere multimodal embeddings (Cohere API and Microsoft Foundry) for agent-frame… |
-| 2026-12-08 00:54:16 | [petunia-philips](https://crates.io/crates/petunia-philips) | 0.1.2 | 0 | Self-contained reader for Philips single-file TIFF whole-slide histology images. |
-| 2026-12-08 00:57:17 | [ricemath-fluid-compressible](https://crates.io/crates/ricemath-fluid-compressible) | 0.1.0 | 0 | Compressible gas flow in Rust: isentropic Mach relations, normal and oblique sh… |
-| 2026-12-08 01:01:39 | [ffcrate-safe-area](https://crates.io/crates/ffcrate-safe-area) | 0.9.0 | 0 | Dependency-free safe area measurements for FFCrate |
-| 2026-12-08 01:01:49 | [pdfukei](https://crates.io/crates/pdfukei) | 0.9.2 | 0 | Automatically detect and split two-page spreads in scanned PDFs without quality… |
-| 2026-12-08 01:01:59 | [microsoft-webui-css](https://crates.io/crates/microsoft-webui-css) | 3.4.0 | 0 | Zero-dependency CSS lexical scanner and minifier for WebUI |
-| 2026-12-08 01:03:48 | [moonproof-ir](https://crates.io/crates/moonproof-ir) | 0.3.0 | 0 | MoonIr: the Compact contract IR moonproof's lifter produces and MoonVM executes… |
-| 2026-12-08 01:03:54 | [moonproof-vm](https://crates.io/crates/moonproof-vm) | 0.3.0 | 0 | MoonVM: the MoonIr contract interpreter, wasm-friendly |
-| 2026-12-08 01:04:17 | [petunia-qptiff](https://crates.io/crates/petunia-qptiff) | 0.1.2 | 0 | Self-contained reader for Akoya / PerkinElmer qptiff multiplex fluorescence and… |
-| 2026-12-08 01:07:12 | [talyon-script](https://crates.io/crates/talyon-script) | 0.1.1 | 0 | TalyonScript: non-repainting, orderflow-native TypeScript-syntax indicator and… |
-| 2026-12-08 01:07:17 | [ricemath-fluid-fittings](https://crates.io/crates/ricemath-fluid-fittings) | 0.1.0 | 0 | Pipe fitting pressure loss coefficients, valve Cv and Kv conversions, and ISO 5… |
-| 2026-12-08 01:07:54 | [streamy](https://crates.io/crates/streamy) | 0.1.0 | 0 | no_std streaming sync and async encode and decode generation |
-| 2026-12-08 01:11:39 | [ffcrate-dimensions](https://crates.io/crates/ffcrate-dimensions) | 0.9.0 | 0 | Logical window measurements and safe areas for FFCrate |
-| 2026-12-08 01:13:45 | [synvak-db](https://crates.io/crates/synvak-db) | 0.1.4 | 0 | Embedded open database (CC0-1.0) of repository files that run code without an e… |
-| 2026-12-08 01:13:48 | [synvak-core](https://crates.io/crates/synvak-core) | 0.1.4 | 0 | Deterministic, offline engine that finds what a git tree can execute on its own |
-| 2026-12-08 01:13:55 | [synvak](https://crates.io/crates/synvak) | 0.1.4 | 0 | Deterministic, offline scanner for files that make a repository run code on its… |
-| 2026-12-08 01:14:17 | [petunia-trestle](https://crates.io/crates/petunia-trestle) | 0.1.2 | 0 | Self-contained reader for Trestle / MedScan multi-file TIFF whole-slide histolo… |
-| 2026-12-08 01:16:04 | [org-query](https://crates.io/crates/org-query) | 0.1.0 | 0 | Lossless Org-mode queries, edits, and declarative validation |
-| 2026-12-08 01:16:05 | [org-query-cli](https://crates.io/crates/org-query-cli) | 0.1.0 | 0 | Query, edit, and validate Org-mode documents |
-| 2026-12-08 01:17:18 | [ricemath-fluid-network](https://crates.io/crates/ricemath-fluid-network) | 0.1.0 | 0 | Water pipe network hydraulics: Hazen-Williams, Darcy-Weisbach, Manning head los… |
-| 2026-12-08 01:17:34 | [laravel-socialite-apple](https://crates.io/crates/laravel-socialite-apple) | 0.1.0 | 0 | Sign in with Apple driver for Laravel Rust social login. |
+| 2026-12-08 01:21:40 | [ffcrate-secrets](https://crates.io/crates/ffcrate-secrets) | 0.9.0 | 0 | Credentials stored in the platform's protected secret store |
+| 2026-12-08 01:24:16 | [petunia-ventana](https://crates.io/crates/petunia-ventana) | 0.1.2 | 0 | Self-contained reader for Ventana / Roche BIF whole-slide histology images. |
+| 2026-12-08 01:25:36 | [coco-reasoner](https://crates.io/crates/coco-reasoner) | 0.3.0 | 0 | Combined deduCtiOn and abduCtiOn (CoCo) reasoner is a dual-process inspired cog… |
+| 2026-12-08 01:25:55 | [chaski-cli](https://crates.io/crates/chaski-cli) | 0.1.0 | 0 | Command-line interface for operating and inspecting Chaski |
+| 2026-12-08 01:27:07 | [shed-core](https://crates.io/crates/shed-core) | 0.2.1 | 0 | shed's terminals, screen model, state machine and persistence; no sockets. |
+| 2026-12-08 01:27:13 | [shed-pattern](https://crates.io/crates/shed-pattern) | 0.2.1 | 0 | shed's pattern matcher: a Pike VM whose time is at most pattern size times line… |
+| 2026-12-08 01:27:19 | [ricemath-fluid-particles](https://crates.io/crates/ricemath-fluid-particles) | 0.1.0 | 0 | Drag coefficient of spheres and non-spherical particles, terminal settling velo… |
+| 2026-12-08 01:28:05 | [shed-search](https://crates.io/crates/shed-search) | 0.2.1 | 0 | shed's code search: outlines by line rules, on shed-proto's types. |
+| 2026-12-08 01:28:18 | [shed-script](https://crates.io/crates/shed-script) | 0.2.1 | 0 | shed's script engine: a JavaScript subset, pure, reaching the outside only thro… |
+| 2026-12-08 01:28:32 | [shed-accounts](https://crates.io/crates/shed-accounts) | 0.2.1 | 0 | shed's accounts: their folders and tokens, and what their status commands say. |
+| 2026-12-08 01:29:49 | [weegloo-realtime-handler](https://crates.io/crates/weegloo-realtime-handler) | 0.1.0 | 0 | Write Weegloo Realtime channel handlers in Rust and build them to WebAssembly |
+| 2026-12-08 01:29:52 | [shed-server](https://crates.io/crates/shed-server) | 0.2.1 | 0 | shed's per-user server: socket, JSON-RPC and events. |
+| 2026-12-08 01:31:41 | [ffcrate-local-auth](https://crates.io/crates/ffcrate-local-auth) | 0.9.0 | 0 | Platform user presence and biometric authentication |
+| 2026-12-08 01:34:17 | [petunia-vms](https://crates.io/crates/petunia-vms) | 0.1.2 | 0 | Self-contained reader for Hamamatsu VMS whole-slide images (multi-file JPEG gri… |
+| 2026-12-08 01:37:18 | [ricemath-frame](https://crates.io/crates/ricemath-frame) | 0.1.0 | 0 | Plane frame and truss analysis by the direct stiffness method: Euler-Bernoulli… |
+| 2026-12-08 01:41:21 | [speedyspec-wp-settings-contracts](https://crates.io/crates/speedyspec-wp-settings-contracts) | 0.1.0 | 0 | WordPress's settings API ports for the admin API: allowed options, settings err… |
+| 2026-12-08 01:41:32 | [objective_db_engine](https://crates.io/crates/objective_db_engine) | 0.0.1 | 0 | A GraphQL engine for objective_db, with schema-based type validation |
+| 2026-12-08 01:41:39 | [ffcrate-shaders](https://crates.io/crates/ffcrate-shaders) | 0.9.0 | 0 | Portable material parameters and the first-party Metal shader backend for FFCra… |
+| 2026-12-08 01:44:07 | [azcipher-wire](https://crates.io/crates/azcipher-wire) | 0.1.0 | 0 | Azure Key Vault data-plane wire types: validated names, api-version policy, JSO… |
+| 2026-12-08 01:44:16 | [petunia-vsi](https://crates.io/crates/petunia-vsi) | 0.1.2 | 0 | Self-contained reader for Olympus VSI (.vsi + .ets) whole-slide images. |
+| 2026-12-08 01:46:54 | [azcipher-crypto](https://crates.io/crates/azcipher-crypto) | 0.1.0 | 0 | Azure Key Vault key generation, JWK import/export, and sign/verify/encrypt/decr… |
+| 2026-12-08 01:47:18 | [ricemath-graph-invariants](https://crates.io/crates/ricemath-graph-invariants) | 0.1.0 | 0 | Exact graph polynomials, spanning tree counts, graph enumeration and distances;… |
+| 2026-12-08 01:48:05 | [sgp4x-gas-index-algorithm](https://crates.io/crates/sgp4x-gas-index-algorithm) | 0.1.0 | 0 | Pure Rust no_std/no_alloc implementation of Sensirion's VOC and NOx Gas Index A… |
+| 2026-12-08 01:51:39 | [ffcrate-storage](https://crates.io/crates/ffcrate-storage) | 0.9.0 | 0 | First-party memory-mapped typed key-value store |
+| 2026-12-08 01:52:01 | [azcipher-store](https://crates.io/crates/azcipher-store) | 0.1.0 | 0 | Azure Key Vault vault storage: the VaultStore transaction boundary, soft delete… |
+| 2026-12-08 01:53:45 | [azcipher-cert](https://crates.io/crates/azcipher-cert) | 0.1.0 | 0 | Certificate chains and managed certificate secret formats for Azure Key Vault. |
+| 2026-12-08 01:54:16 | [petunia-zstd](https://crates.io/crates/petunia-zstd) | 0.1.2 | 0 | Pure-Rust Zstandard (RFC 8878) decoder and encoder for whole frames, as whole-s… |
+| 2026-12-08 01:54:21 | [bald-jobserver-unix](https://crates.io/crates/bald-jobserver-unix) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 01:57:18 | [ricemath-gum](https://crates.io/crates/ricemath-gum) | 0.1.0 | 0 | GUM measurement uncertainty (JCGM 100/101): correlated propagation, Welch-Satte… |
+| 2026-12-08 02:01:39 | [ffcrate-auth-session](https://crates.io/crates/ffcrate-auth-session) | 0.9.0 | 0 | Durable external browser authorization sessions |
+| 2026-12-08 02:02:29 | [bald-args-defsym-lex](https://crates.io/crates/bald-args-defsym-lex) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 02:02:38 | [bald-script-parse-class](https://crates.io/crates/bald-script-parse-class) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 02:02:50 | [bald-script-parse-directives](https://crates.io/crates/bald-script-parse-directives) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 02:02:57 | [bald-script-parse-overlay](https://crates.io/crates/bald-script-parse-overlay) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 02:03:07 | [bald-script-parse-top](https://crates.io/crates/bald-script-parse-top) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 02:03:59 | [azcipher-server](https://crates.io/crates/azcipher-server) | 0.1.0 | 0 | Local Azure Key Vault emulator: the `azcipher` binary and protocol engine with… |
+| 2026-12-08 02:04:16 | [petunia-blosc](https://crates.io/crates/petunia-blosc) | 0.1.2 | 0 | Pure-Rust Blosc frames for Zarr chunks: byte and bit shuffles over BloscLZ, LZ4… |
+| 2026-12-08 02:07:21 | [ricemath-helmholtz](https://crates.io/crates/ricemath-helmholtz) | 0.1.0 | 0 | Pure-fluid thermodynamics from multiparameter Helmholtz equations of state: den… |
+| 2026-12-08 02:09:10 | [rust-wire-axum](https://crates.io/crates/rust-wire-axum) | 0.2.0-alpha.1 | 0 | ALPHA (experimental): axum adapter of rust-wire. |
+| 2026-12-08 02:09:10 | [rust-wire-laravel](https://crates.io/crates/rust-wire-laravel) | 0.2.0-alpha.1 | 0 | ALPHA (experimental): laravel-rust adapter of rust-wire. |
+| 2026-12-08 02:09:36 | [websentinel](https://crates.io/crates/websentinel) | 0.3.0 | 0 | Shows which known flaws affect the PHP, Apache and nginx versions you run. |
+| 2026-12-08 02:10:01 | [bald-script-parse](https://crates.io/crates/bald-script-parse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 02:11:39 | [ffcrate-system](https://crates.io/crates/ffcrate-system) | 0.9.0 | 0 | Typed device, sensor and system UI requests for FFCrate hosts |
+| 2026-12-08 02:12:29 | [shed-cli](https://crates.io/crates/shed-cli) | 0.2.1 | 0 | Keeps coding-agent terminals alive, reads their screens and reports their state. |
+| 2026-12-08 02:13:34 | [boltz-proxy](https://crates.io/crates/boltz-proxy) | 0.1.0 | 0 | Config-driven HTTP reverse proxy engine: declarative ReverseProxy routes, clust… |
+| 2026-12-08 02:14:16 | [petunia-czi](https://crates.io/crates/petunia-czi) | 0.1.2 | 0 | Self-contained reader for Zeiss CZI whole-slide and multi-dimensional microscop… |
+| 2026-12-08 02:17:19 | [ricemath-ht-conv](https://crates.io/crates/ricemath-ht-conv) | 0.1.0 | 0 | Nusselt number correlations for forced and natural convection in Rust: Dittus-B… |
+| 2026-12-08 02:20:05 | [bald-input-script](https://crates.io/crates/bald-input-script) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
