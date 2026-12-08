@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T13:18:45.814276Z,ricemath-psychro,0.1.0,0,0,https://github.com/ricemath/ricemath-psychro-rust,"Psychrometrics for HVAC and atmospheric science: dew point, wet bulb, humidity, enthalpy and pressure in SI/IP units using ASHRAE equations via PsychroLib; f64, f32 and no_std."
+2026-12-08T13:19:00.712072Z,cia,0.0.1,0,0,,"Custom Initialize & Assign traits (stable, no feature gates) with blanket fallback impls; re-exports the cai! / #[cia] sugar macros"
+2026-12-08T13:20:05.862877Z,bald-comdat-twins,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:20:58.716441Z,ricemath-descriptive-stats,0.1.0,0,0,https://github.com/ricemath/ricemath-descriptive-stats-rust,"Rust statistics: Hyndman-Fan quantiles, moments, robust estimators, exact rank tests, Fisher exact test and correlations for f32 and f64, with no_std and no allocation."
+2026-12-08T13:22:21.545694Z,kleidouchos,0.2.0,0,0,https://github.com/native-sherlock/kleidouchos,"Read secrets through one small interface, from the store your configuration names."
+2026-12-08T13:24:12.351742Z,ricemath-astro,0.1.0,0,0,https://github.com/ricemath/ricemath,The astro shelf of ricemath: one crate that re-exports the 6 crates of the shelf.
+2026-12-08T13:24:16.302654Z,ricemath-build,0.1.0,0,0,https://github.com/ricemath/ricemath,The build shelf of ricemath: one crate that re-exports the 5 crates of the shelf.
+2026-12-08T13:24:20.703392Z,ricemath-disc,0.1.0,0,0,https://github.com/ricemath/ricemath,The disc shelf of ricemath: one crate that re-exports the 10 crates of the shelf.
+2026-12-08T13:24:22.775768Z,jeffersongoncalves-laravel-rust-buffer,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-buffer,"Buffer API client for Laravel for Rust: user, profiles and schedules, pending and sent updates, create, edit, share, delete and shuffle posts"
+2026-12-08T13:24:53.13564Z,jenny-grpc,0.1.0,0,0,https://github.com/sashakm/jenny,"The gRPC driving adapter of the jenny framework, on tonic, without generated code"
+2026-12-08T13:24:59.008734Z,jenny-macros,0.1.0,0,0,https://github.com/sashakm/jenny,"Macros (Dto, QueryFormat, Aggregate, DomainEvent, use_cases) for the jenny framework"
+2026-12-08T13:25:39.459873Z,jenny-messaging,0.1.0,0,0,https://github.com/sashakm/jenny,The event bus and messaging adapters of the jenny framework
+2026-12-08T13:25:53.507771Z,cortexa-aws-pca-connector-ad,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PCA-CONNECTOR-AD service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T13:26:07.242797Z,jenny-objects,0.1.0,0,0,https://github.com/sashakm/jenny,S3-compatible object storage (and local files) behind jenny's Blobs port
+2026-12-08T13:26:29.328889Z,jenny-persistence,0.1.0,0,0,https://github.com/sashakm/jenny,Postgres/sqlx persistence helpers for the jenny framework
+2026-12-08T13:26:38.310967Z,jenny-rest,0.1.0,0,0,https://github.com/sashakm/jenny,"The REST driving adapter of the jenny framework, on axum and tower"
+2026-12-08T13:26:41.739412Z,bergraph-derive,0.1.1,0,0,https://github.com/Berack96/bergraph,Attribute macros for bergraph
+2026-12-08T13:26:44.144868Z,bergraph,0.1.1,0,0,https://github.com/Berack96/bergraph,A graph tool library for building memory efficient and fast graphs
+2026-12-08T13:27:27.764221Z,lns-log,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The one way LNS code logs: the lns.log target, its error/warn/info macros, run progress, and the cargo-style render. Unstable: the API can change in each release."
+2026-12-08T13:27:33.823613Z,symbfitrs,0.2.0,0,0,https://github.com/wd7512/symbfitrs,Fast nonlinear least-squares fitter (variable projection + LM)
+2026-12-08T13:27:42.716195Z,rupirate-og-image,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Open Graph images for Laravel Rust: render 1200x630 social-share images (PNG or SVG) with a title and subtitle, Spatie OG Image style."
+2026-12-08T13:29:18.25895Z,llm-discovery,0.1.0,0,0,https://github.com/hassounah/llm-discovery,"Discover self-hosted LLM servers (Ollama, vLLM, SGLang, llama.cpp, LM Studio and more) on localhost or a private network and list their models"
+2026-12-08T13:29:20.904939Z,llm-discovery-tui,0.1.0,0,0,https://github.com/hassounah/llm-discovery,Terminal UI demo for the llm-discovery crate: scan for self-hosted LLM providers and browse their models.
+2026-12-08T13:30:07.271128Z,bald-dso-selection-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:32:47.432651Z,shellous,0.3.1,0,0,https://github.com/shellous/shellous,A framework for building Wayland shells in Rust.
+2026-12-08T13:34:09.762998Z,rushdown-caret,0.1.0,0,0,https://github.com/fulgas/rushdown-caret,Carets for superscript `^text^` and insert `^^text^^` as a rushdown inline extension.
+2026-12-08T13:34:22.446794Z,jeffersongoncalves-laravel-rust-calendly,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-calendly,"Calendly API v2 client for Laravel for Rust: event types, scheduled events and invitees, cancellations, availability, busy times, webhooks and organization members"
+2026-12-08T13:34:26.716492Z,ricemath-fluid,0.1.0,0,0,https://github.com/ricemath/ricemath,The fluid shelf of ricemath: one crate that re-exports the 8 crates of the shelf.
+2026-12-08T13:35:50.832955Z,cortexa-aws-pca-connector-scep,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PCA-CONNECTOR-SCEP service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T13:37:30.608214Z,lns-name-lookup,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"Name lookups through the system resolver on a few threads of their own, each with a deadline and a breaker, so a resolver that never answers cannot pile up threads or hold a process at exit. Unstable…"
+2026-12-08T13:39:31.930838Z,hipeer,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Single-core peer selection, exponential cooldown, URI parsing, slab, and hio transport primitives"
+2026-12-08T13:40:07.375599Z,bald-eh-frame-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:40:11.114142Z,hivk,0.1.0,0,0,https://atomgit.com/i18n-site/rs,High-performance single-core async Valkey client built on hio
+2026-12-08T13:41:47.804928Z,mdoracle,0.1.0,0,0,https://github.com/kkshinkai/mdoracle,"Index, query, and check tagged Markdown documentation."
+2026-12-08T13:42:46.441636Z,nautilus-events-macros,2.0.0,0,0,https://github.com/nautilus-env/nautilus,Proc macros for Nautilus generated client CRUD events
+2026-12-08T13:44:23.279999Z,jeffersongoncalves-laravel-rust-privacy,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-privacy,"Privacy engine for Laravel for Rust: personal data inventory, anonymization, retention, hash-chained audit log, consent ledger and k-anonymity"
+2026-12-08T13:44:31.740273Z,ricemath-meas,0.1.0,0,0,https://github.com/ricemath/ricemath,The meas shelf of ricemath: one crate that re-exports the 4 crates of the shelf.
+2026-12-08T13:44:41.588403Z,fastgentic,0.1.0,0,0,https://github.com/profitgrowinginnovator/fastgentic,Install and run the Fastgentic signed WASI application runtime
+2026-12-08T13:45:56.244437Z,cortexa-aws-pcs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PCS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T13:47:26.67361Z,lns-placement,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"Where a written file lands against a run's mounts — the one rule the document check, the pre-boot check, the grant check, and the guest all decide by. Unstable: the API can change in each release."
+2026-12-08T13:50:01.260373Z,bald-elf-archive-units,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T13:51:01.449899Z,sshlift,0.2.0,0,0,https://github.com/Brutus1066/sshlift,"Shows whether SSH servers use post-quantum key exchange, and turns it on with an automatic undo."
+2026-12-08T13:51:44.011463Z,fin-ui,0.1.0,0,0,https://github.com/aimpact-inc/fin-ui,"Finance components for Native Shell (NSH) apps: research, asset management and quant"
+2026-12-08T13:54:26.548685Z,jeffersongoncalves-laravel-rust-ccpa,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa,"CCPA/CPRA core for Laravel for Rust: personal and sensitive personal information, the statutory PI categories, sold/shared flags and personal information declarations on the privacy engine"
+2026-12-08T13:54:36.786044Z,ricemath-num,0.1.0,0,0,https://github.com/ricemath/ricemath,The num shelf of ricemath: one crate that re-exports the 8 crates of the shelf.
+2026-12-08T13:55:58.382385Z,cortexa-aws-personalize,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PERSONALIZE service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T13:57:25.888315Z,lns-session,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,Wire protocol shared by lns-cli (host) and lns-session-broker (guest) for interactive sessions. Unstable: the API can change in each release.
+2026-12-08T13:59:08.034778Z,email-code-for-laravel,0.1.0,0,0,https://github.com/enigmabyte-hq/email-code-for-laravel,"Passwordless sign-in by emailed one-time code or magic link, for Laravel for Rust."
+2026-12-08T14:02:53.763213Z,windows-zones,0.1.1,0,0,https://github.com/Bardo-DE/windows-zones,"Windows time zone names, as Outlook, Exchange and Microsoft Graph write them, to IANA names: CLDR's territory-001 table, no_std, no dependencies."
+2026-12-08T14:04:28.303634Z,jeffersongoncalves-laravel-rust-ccpa-audit-log,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-audit-log,"CCPA audit trail (security and integrity, §1798.140(e)(2)) for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained"
+2026-12-08T14:04:40.991646Z,ricemath-quantum,0.1.0,0,0,https://github.com/ricemath/ricemath,The quantum shelf of ricemath: one crate that re-exports the 5 crates of the shelf.
+2026-12-08T14:05:47.509105Z,cortexa-aws-personalize-events,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PERSONALIZE-EVENTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T14:06:12.646596Z,esp-wifi-sys-esp32h4,0.4.0,0,0,https://github.com/esp-rs/esp-wifi-sys,Bindings to Espressif's Bluetooth low-level drivers for ESP32-H4
+2026-12-08T14:07:28.75454Z,lns-vmm-contract,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the VMM a microVM sandbox runs on, types only: the VMM, where a sandbox's VMM came from, and the coded refusal of a VMM that a computer cannot run. Unstable: the API can change in eac…"
+2026-12-08T14:14:23.152318Z,jeffersongoncalves-laravel-rust-ccpa-breaches,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-breaches,"California data breach notices (Cal. Civ. Code §1798.82) for Laravel for Rust: register, assess, notify residents by your own target, law enforcement delay, Attorney General sample above 500 resident…"
+2026-12-08T14:14:44.452795Z,ricemath-spectral,0.1.0,0,0,https://github.com/ricemath/ricemath,The spectral shelf of ricemath: one crate that re-exports the 1 crates of the shelf.
+2026-12-08T14:15:23.465024Z,rustdlna,1.1.0,0,0,https://github.com/omwardhanM/RustDLNA,"Lightweight, portable DLNA Media Server with egui GUI"
+2026-12-08T14:15:43.726098Z,cortexa-aws-personalize-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PERSONALIZE-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T14:17:26.862722Z,lns-microvm-contract,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of a microVM: the guest a run asks for, the handles a booted guest gives back, and the VMM's side effects as one port. Unstable: the API can change in each release."
+2026-12-08T14:17:48.476254Z,laravel-rust-admin-panel,0.1.0,0,0,,"A CRUD admin for Laravel for Rust models, serving the sevak88/admin Vue interface."
+2026-12-08T14:17:58.635686Z,basedirs,0.1.0,0,0,https://makenot.work/git/max/basedirs,"XDG base directories and one atomic file write, from pure std"
