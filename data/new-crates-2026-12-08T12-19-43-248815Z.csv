@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T11:19:20.896166Z,moxie-runtime,0.1.0,0,0,https://github.com/prranavv/moxie,A multithreaded asynchronous runtime built from scratch in Rust.
+2026-12-08T11:20:04.831928Z,bald-output-apply-errors,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:21:48.110966Z,json-to-prql,0.1.0,0,0,https://github.com/json-to-prql/json-to-prql,Turn a JSON query document into PRQL.
+2026-12-08T11:23:17.969154Z,nilk-clipboard,0.0.10,0,0,,Copy and paste text in Nilk apps.
+2026-12-08T11:23:19.95331Z,nilk-device-info,0.0.10,0,0,,"The device's model, maker and OS version, for Nilk apps."
+2026-12-08T11:23:21.664272Z,nilk-haptics,0.0.10,0,0,,"Haptic feedback (taps, selection ticks, success and error buzzes) for Nilk apps."
+2026-12-08T11:23:23.627667Z,nilk-http,0.0.10,0,0,,"An HTTP client for Nilk apps: async requests on the task pool, JSON, rustls TLS."
+2026-12-08T11:23:25.353978Z,nilk-share,0.0.10,0,0,,"Share text and links through the system share sheet, from Nilk apps."
+2026-12-08T11:25:33.043751Z,rupirate-analytics,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,Google Analytics 4 reporting for Laravel Rust. A port of spatie/laravel-analytics.
+2026-12-08T11:25:50.384449Z,cortexa-aws-organizations,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ORGANIZATIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T11:27:11.301045Z,cuprite_wire_web,0.5.0,0,0,https://github.com/hyranno/cuprite_wire,"Run a cuprite_wire co-simulation in a browser: ngspice and the circuit built for WebAssembly, paced to real time, with values changed from the page while it runs"
+2026-12-08T11:29:32.549947Z,rdevsweep,0.1.1,0,0,https://github.com/arwindpianist/devsweep,Fast parallel TUI and CLI developer artifact sweeper by Arwindpianist Multimedia & Consulting (ADPMC)
+2026-12-08T11:30:12.567634Z,bald-reloc-recovery-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:35:04.944125Z,nilk-storage,0.0.10,0,0,,"Key-value storage for Nilk apps: SharedPreferences on Android, UserDefaults on iOS."
+2026-12-08T11:35:32.219135Z,esp-log,0.1.0,0,0,https://github.com/esp-rs/esp-hal,"`log` and `defmt` backend for Espressif chips that writes to UART, USB-Serial-JTAG or any `embedded_io::Write`"
+2026-12-08T11:35:44.82759Z,cortexa-aws-osis,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OSIS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T11:35:50.972126Z,siphon-engine,0.1.0,0,0,https://github.com/hxyulin/siphon-engine,"Checkpoint loading, architecture configs, memory planning, and runtime traits for Siphon"
+2026-12-08T11:35:54.904068Z,siphon-mlx,0.1.0,0,0,https://github.com/hxyulin/siphon-engine,MLX text inference backend for Siphon on Apple Silicon
+2026-12-08T11:35:55.017739Z,pulseq,0.4.0,0,0,https://github.com/pulseq-frame/pulseq-rs,Parser for Pulseq MRI sequence (.seq) files
+2026-12-08T11:36:00.640488Z,siphon-cuda,0.1.0,0,0,https://github.com/hxyulin/siphon-engine,CUDA inference backend for Siphon
+2026-12-08T11:36:13.115928Z,siphon-cli,0.1.0,0,0,https://github.com/hxyulin/siphon-engine,"Serve, inspect, and plan LLM inference checkpoints"
+2026-12-08T11:36:18.991437Z,esp-bootloader-direct-boot,0.1.0,0,0,https://github.com/esp-rs/esp-hal,"Boot esp-hal applications directly from the ROM, without a 2nd-stage bootloader"
+2026-12-08T11:38:35.82125Z,nilk-url-launcher,0.0.10,0,0,,"Open links in the browser or another app, from Nilk apps."
+2026-12-08T11:40:00.403486Z,bald-resolve-extract-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:40:00.919994Z,x0k-user-credential,0.1.0,0,0,https://github.com/0k-dot-computer/x0k-identity,"A person's user credentials, the challenge a root act's assertion signs, and the check of its four assertion formats"
+2026-12-08T11:40:02.630514Z,x0k-fido2,0.1.0,0,0,https://github.com/0k-dot-computer/x0k-identity,FIDO2 hardware security key integration for x0k-daemon identity unlock
+2026-12-08T11:40:03.083737Z,x0k-identity-types,0.1.0,0,0,https://github.com/0k-dot-computer/x0k-identity,"Pure-Rust identity, key-history, post-quantum crypto-upgrade, and device-certificate primitives for x0k"
+2026-12-08T11:40:04.708355Z,x0k-crypto,0.1.0,0,0,https://github.com/0k-dot-computer/x0k-identity,"BIP39 key hierarchy, post-quantum signature/KEM suites, and encrypted key storage for x0k"
+2026-12-08T11:40:06.553052Z,x0k-identity,0.1.0,0,0,https://github.com/0k-dot-computer/x0k-identity,"Standalone person/device identity, BIP39 key hierarchy, post-quantum crypto upgrades, device certificates, and CLI"
+2026-12-08T11:43:04.035195Z,ecmwf-fdb-sys,5.26.0,0,0,https://github.com/ecmwf/fdb,C++ bindings to ECMWF FDB5 library using cxx
+2026-12-08T11:43:05.642519Z,ecmwf-fdb,5.26.0,0,0,https://github.com/ecmwf/fdb,Safe Rust wrapper for ECMWF's FDB (Fields DataBase)
+2026-12-08T11:45:26.315203Z,sleepytoken,1.0.1,0,0,https://github.com/erkamyaman/sleepytoken,"Spend the tokens you would waste. While you sleep, every coding agent you have works through the ideas in your own notes and sessions, until each usage limit runs out."
+2026-12-08T11:45:59.154781Z,cortexa-aws-outposts,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OUTPOSTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T11:47:20.955172Z,rupirate-mailcoach-sdk,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,Mailcoach API client for Laravel Rust. A port of spatie/mailcoach-sdk-php.
+2026-12-08T11:50:03.523409Z,bald-resolve-occ,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T11:52:14.992926Z,okazaki-seq,0.1.0,0,0,https://github.com/erdikilic/okazaki,"Fast DNA/RNA sequence, quality, k-mer, minimizer, trimming, translation, and FASTX statistics helpers"
+2026-12-08T11:55:43.968104Z,cortexa-aws-partnercentral-account,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PARTNERCENTRAL-ACCOUNT service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T11:56:21.41901Z,nhs-dmd,0.0.1,0,0,,NHS Dictionary of Medicines and Devices (dm+d)
+2026-12-08T11:57:28.241812Z,loggle,0.2.0,0,0,https://github.com/maximilianpw/loggle,"A terminal log viewer for local, newline-delimited logs."
+2026-12-08T11:59:00.508042Z,tagsweep,0.1.0,0,0,https://github.com/pie-ai/tagsweep,Delete old tags from a self-hosted Docker registry so garbage-collect can free the space
+2026-12-08T12:00:05.687957Z,bald-resolve-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T12:00:58.644835Z,jeffersongoncalves-laravel-rust-activecampaign,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-activecampaign,"ActiveCampaign API v3 client for Laravel for Rust: contacts, lists, tags, deals, pipelines, campaigns, automations, webhooks and users"
+2026-12-08T12:01:04.363249Z,jeffersongoncalves-laravel-rust-admin,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-admin,"Ready-made Admin model for Laravel for Rust: admins table, an admin session guard beside the user one, and a cached count"
+2026-12-08T12:01:25.699868Z,cino-ui,0.2.2,0,0,https://github.com/iamcino/Cino-UI,"Cino's shared Slint UI library: Theme (dark/light + accent), widgets, sidebar, window chrome, dialogs, accent tray icon"
+2026-12-08T12:02:30.007102Z,rupirate-mailcoach-mailer,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Transactional mail through Mailcoach, for Laravel Rust. A port of spatie/laravel-mailcoach-mailer."
+2026-12-08T12:04:18.052421Z,nanoflash-layout,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The layout files, board manifests, partition table writers and serial transport interface of nanoflash."
+2026-12-08T12:04:19.695391Z,nanoflash-build,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The board of a Cargo package, and the constants and linker scripts of a nanoflash layout file for the build.rs of a firmware."
+2026-12-08T12:04:19.994547Z,nanoflash-native,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The serial transport of the host for nanoflash, over the serialport crate."
+2026-12-08T12:04:20.378151Z,nanoflash-testing,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,Replay and record the serial sessions of nanoflash from transcripts.
+2026-12-08T12:04:20.599699Z,nanoflash-web-serial,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The serial transport of the browser for nanoflash, over Web Serial."
+2026-12-08T12:04:23.22776Z,jeffersongoncalves-laravel-rust-adobe-analytics,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics,"Adobe Analytics 2.0 API client for Laravel for Rust: report suites, dimensions, metrics, segments and reports, with cached OAuth server-to-server tokens"
+2026-12-08T12:05:12.810832Z,nabedra-container-apps,1.0.0,0,0,https://github.com/nabedra/container-apps,"A lightweight container orchestrator: one binary (nca) that is daemon and CLI on every machine, with Raft state, SWIM membership, a routed overlay and Caddy ingress."
+2026-12-08T12:05:42.522269Z,cortexa-aws-partnercentral-benefits,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PARTNERCENTRAL-BENEFITS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T12:09:16.442065Z,laravel-sentry,0.1.0,0,0,https://github.com/riseno/laravel-sentry,Sentry error reporting for Laravel Rust.
+2026-12-08T12:10:08.327088Z,agent-buddy-protocol,0.3.0,0,0,https://github.com/dcc-mcp/agent-buddy,"Shared Agent Buddy v2 event, status, session and local IPC types"
+2026-12-08T12:10:15.742414Z,bald-script-page-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T12:10:18.36747Z,sc-argscript,0.1.0,0,0,https://github.com/Fluffy-SC2013/fluffy-open-scp,Host-independent SimCity ArgScript source parsing and ER2 rule links
+2026-12-08T12:10:22.015823Z,agent-buddy-client,0.3.0,0,0,https://github.com/dcc-mcp/agent-buddy,Non-blocking Agent Buddy client for reporting agent activity over native local IPC
+2026-12-08T12:10:50.527958Z,agent-buddy-daemon,0.3.0,0,0,https://github.com/dcc-mcp/agent-buddy,"Local agent telemetry daemon and CLI for desktop companions, streaming observers and headless tools"
+2026-12-08T12:10:57.59099Z,usb4-proto,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,Portable USB4 RDMA wire codec and bounded stream framer
+2026-12-08T12:11:00.349446Z,usb4-gpu-staging,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,Pinned host staging for GPU transfers over USB4
+2026-12-08T12:11:01.322436Z,usb4-stream-hal,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,"USB4 stream, io_uring, and bonded link backends for usb4-rdma"
+2026-12-08T12:11:03.785335Z,usb4-rdma-core,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,"Core protocol framing, RDMA verbs state, and reassembly primitives for usb4-rdma"
+2026-12-08T12:11:06.369172Z,usb4-llama-rpc,0.1.0,0,0,https://github.com/han-minhee/usb4-rdma,Transactional byte-stream bridge for ggml-rpc
+2026-12-08T12:11:57.093445Z,ohmyrust,0.2.0,0,0,https://github.com/agnogad/ohmyrust,"Rust AI-agent skill & deterministic CLI toolkit for starting, caching, linting, testing, and porting Rust projects."
+2026-12-08T12:12:10.268107Z,stafett-engine,0.1.0,0,0,https://github.com/mklab-se/stafett,"The operations behind stafett: check-in, recall, remember, forget, log and reorganize, with an AI router and curator"
+2026-12-08T12:12:14.708829Z,nanoflash-backend,0.1.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The backend interface of nanoflash: the Backend trait, progress events, errors, and the 1200-baud touch of Arduino's bootloaders."
+2026-12-08T12:14:23.16816Z,jeffersongoncalves-laravel-rust-ahrefs,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ahrefs,"Ahrefs API v3 client for Laravel for Rust: domain rating, backlinks, referring domains, organic keywords, top pages, keyword overview and suggestions, SERP overview"
+2026-12-08T12:15:31.175107Z,purevision-core,1.0.1,0,0,https://github.com/Leon24k/purevision,"Core stride-aware image, frame, pixel format, geometry, and buffer pool primitives for purevision"
+2026-12-08T12:15:33.802281Z,purevision-imgproc,1.0.1,0,0,https://github.com/Leon24k/purevision,SIMD and parallel pure-Rust image processing operators for purevision
+2026-12-08T12:15:36.47556Z,purevision-features,1.0.1,0,0,https://github.com/Leon24k/purevision,"Pure-Rust keypoint detection (FAST, Shi-Tomasi), descriptors (BRIEF/ORB), and matching"
+2026-12-08T12:15:37.834128Z,purevision-io,1.0.1,0,0,https://github.com/Leon24k/purevision,"Cross-platform camera capture, synthetic sources, and frame pipeline abstractions for purevision"
+2026-12-08T12:15:39.294798Z,purevision-video,1.0.1,0,0,https://github.com/Leon24k/purevision,"Pure-Rust optical flow (Pyramidal Lucas-Kanade), FPS metering, and tracking primitives"
+2026-12-08T12:15:42.656344Z,cortexa-aws-partnercentral-channel,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PARTNERCENTRAL-CHANNEL service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T12:17:31.541703Z,allium-inspect-engine,0.1.11,0,0,https://github.com/mpecan/allium-inspect,"The simulator and search of allium-inspect over spec text held in memory, for a published page to run in the browser as WebAssembly. Part of allium-inspect, published so the `allium-inspect` and `all…"
+2026-12-08T12:18:41.794138Z,langfuse-rust-cli,0.3.0,0,0,https://github.com/lep511/langfuse-rust-sdk,"Command-line client for the Langfuse API, built on langfuse-rust-sdk"
+2026-12-08T12:18:58.208547Z,req_lib,0.1.0,0,0,https://github.com/twuerfl/req,"Domain types of req, the git-native requirement traceability tool (qualified kernel)"
+2026-12-08T12:19:00.86846Z,req_engine,0.1.0,0,0,https://github.com/twuerfl/req,"Engine of req, the git-native requirement traceability tool (qualified business logic)"
+2026-12-08T12:19:03.158467Z,req_host,0.1.0,0,0,https://github.com/twuerfl/req,"Git host adapters (GitHub, GitLab) for req approval evidence — outside the qualified core"
+2026-12-08T12:19:03.423056Z,req_mcp,0.1.0,0,0,https://github.com/twuerfl/req,"MCP server for req, the git-native requirement traceability tool"
+2026-12-08T12:19:05.398549Z,req-trace,0.1.0,0,0,https://github.com/twuerfl/req,"req: git-native requirement traceability for safety-critical systems (CLI, binary `req`)"
+2026-12-08T12:19:29.014249Z,hyprdesk,1.1.0,0,0,https://github.com/Besori-Company/HyprDesk,"HyprDesk by Besori: control center for Hyprland — brightness, night mode, monitors and appearance"
