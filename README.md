@@ -8,96 +8,92 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 05:18 UTC
+## Latest list — 2026-12-08 06:21 UTC
 
-New crates published between 2026-12-08 04:18 UTC and 2026-12-08 05:18 UTC.
+New crates published between 2026-12-08 05:18 UTC and 2026-12-08 06:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-08T05-18-37-227633Z.csv)
+[Full CSV](data/new-crates-2026-12-08T06-21-56-854501Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-08 04:20:06 | [bald-dynamic](https://crates.io/crates/bald-dynamic) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 04:21:07 | [honeyhook-alert](https://crates.io/crates/honeyhook-alert) | 0.3.0 | 0 | Writes honeyhook alerts to stdout, a file or a webhook, off the request path. |
-| 2026-12-08 04:21:08 | [honeyhook-core](https://crates.io/crates/honeyhook-core) | 0.3.0 | 0 | Honeytoken generator, registry, encoding-aware matcher and verdict. No network… |
-| 2026-12-08 04:21:09 | [honeyhook-enforce](https://crates.io/crates/honeyhook-enforce) | 0.3.0 | 0 | What honeyhook's enforcement points share: loading and reloading the tokens fil… |
-| 2026-12-08 04:21:10 | [honeyhook-envoy-filter](https://crates.io/crates/honeyhook-envoy-filter) | 0.3.0 | 0 | Envoy external-processing filter that denies requests whose body contains a hon… |
-| 2026-12-08 04:21:11 | [honeyhook-gateway](https://crates.io/crates/honeyhook-gateway) | 0.3.0 | 0 | Tower middleware that denies an HTTP request whose body contains a honeytoken,… |
-| 2026-12-08 04:21:40 | [sidecarkit](https://crates.io/crates/sidecarkit) | 0.2.0 | 0 | Cross-platform local sidecar/daemon lifecycle SDK built on ipckit: protocol-maj… |
-| 2026-12-08 04:21:40 | [ffcrate-share](https://crates.io/crates/ffcrate-share) | 0.9.0 | 0 | Application share inbox and typed clipboard payloads |
-| 2026-12-08 04:24:24 | [laravel-rust-ccpa](https://crates.io/crates/laravel-rust-ccpa) | 0.1.0 | 0 | CCPA/CPRA core for Laravel for Rust: personal and sensitive personal informatio… |
-| 2026-12-08 04:27:11 | [loinc-rust](https://crates.io/crates/loinc-rust) | 0.1.0 | 0 | LOINC® for Rust: LOINC codes with mod-10 check digits, the six-axis term model,… |
-| 2026-12-08 04:27:17 | [ricemath-paraxial](https://crates.io/crates/ricemath-paraxial) | 0.1.0 | 0 | Paraxial optics: ABCD ray transfer matrices, Gaussian beams and q law, two-mirr… |
-| 2026-12-08 04:27:39 | [custom-house](https://crates.io/crates/custom-house) | 0.0.0 | 0 | Placeholder for Custom House: named checks over a change, and gates for commit,… |
-| 2026-12-08 04:29:32 | [field_mesh_derive](https://crates.io/crates/field_mesh_derive) | 0.1.0 | 0 | Derive macro for the FIELD substrate's FieldData trait. |
-| 2026-12-08 04:29:36 | [field_core](https://crates.io/crates/field_core) | 0.1.0 | 0 | FIELD substrate core: physics-agnostic mesh traits, per-cell field registry, an… |
-| 2026-12-08 04:29:39 | [field_amr](https://crates.io/crates/field_amr) | 0.1.0 | 0 | FIELD AMR substrate: a block-adaptive ForestMesh implementing FvMesh + Adaptive… |
-| 2026-12-08 04:29:41 | [field_transfer](https://crates.io/crates/field_transfer) | 0.1.0 | 0 | Particle <-> mesh transfer operators (conservative scatter / consistent gather)… |
-| 2026-12-08 04:29:58 | [bald-args-build-elf](https://crates.io/crates/bald-args-build-elf) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 04:30:24 | [roder-ext-claude-code-backend](https://crates.io/crates/roder-ext-claude-code-backend) | 0.1.5 | 0 | Agentic software development tools and SDKs for Roder. |
-| 2026-12-08 04:31:39 | [ffcrate-snapshot](https://crates.io/crates/ffcrate-snapshot) | 0.9.0 | 0 | Typed component snapshot requests |
-| 2026-12-08 04:31:44 | [roder-ext-pi-backend](https://crates.io/crates/roder-ext-pi-backend) | 0.1.2 | 0 | Agentic software development tools and SDKs for Roder. |
-| 2026-12-08 04:32:17 | [rupirate-browsershot](https://crates.io/crates/rupirate-browsershot) | 0.1.0 | 0 | Headless-Chrome screenshots and PDFs via the Chrome CLI. |
-| 2026-12-08 04:32:27 | [roder-http-kit](https://crates.io/crates/roder-http-kit) | 0.1.1 | 0 | Agentic software development tools and SDKs for Roder. |
-| 2026-12-08 04:34:15 | [soil_sph_constitutive](https://crates.io/crates/soil_sph_constitutive) | 0.1.0 | 0 | dev_soil_sph — Dunatunga–Kamrin elasto-viscoplastic + density-separation consti… |
-| 2026-12-08 04:34:16 | [soil_sph_kernel](https://crates.io/crates/soil_sph_kernel) | 0.1.0 | 0 | dev_soil_sph — Wendland smoothing kernels for SPH (W, grad W). Pure, substrate-… |
-| 2026-12-08 04:34:25 | [laravel-rust-ccpa-audit-log](https://crates.io/crates/laravel-rust-ccpa-audit-log) | 0.1.0 | 0 | CCPA audit trail (security and integrity, §1798.140(e)(2)) for Laravel for Rust… |
-| 2026-12-08 04:34:26 | [honeyhook-server](https://crates.io/crates/honeyhook-server) | 0.3.0 | 0 | Hook server that denies model requests whose transcript contains a honeytoken. |
-| 2026-12-08 04:37:18 | [ricemath-pauli](https://crates.io/crates/ricemath-pauli) | 0.1.0 | 0 | Exact Pauli string products, commutation and Clifford tableaux in Rust: gates,… |
-| 2026-12-08 04:40:03 | [bald-args-build-id](https://crates.io/crates/bald-args-build-id) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 04:40:26 | [xlcalc-legacy-tables](https://crates.io/crates/xlcalc-legacy-tables) | 0.7.0 | 0 | Generated Excel function and argument-mask tables for the xlcalc engine |
-| 2026-12-08 04:40:31 | [xlcalc-core](https://crates.io/crates/xlcalc-core) | 0.7.0 | 0 | Numeric core, addresses, values and other pure data types of the xlcalc engine |
-| 2026-12-08 04:40:39 | [xlcalc-numfmt](https://crates.io/crates/xlcalc-numfmt) | 0.7.0 | 0 | Excel number formats for the xlcalc engine: parsing format codes and rendering… |
-| 2026-12-08 04:40:44 | [xlcalc-parser](https://crates.io/crates/xlcalc-parser) | 0.7.0 | 0 | Formula parser and printer of the xlcalc engine: text to syntax tree and back |
-| 2026-12-08 04:40:50 | [xlcalc-fnlib](https://crates.io/crates/xlcalc-fnlib) | 0.7.0 | 0 | Worksheet function library of the xlcalc engine: argument coercion and the func… |
-| 2026-12-08 04:41:40 | [ffcrate-speech](https://crates.io/crates/ffcrate-speech) | 0.9.0 | 0 | System synthesis and on-device speech recognition |
-| 2026-12-08 04:42:51 | [xlcalc-formula](https://crates.io/crates/xlcalc-formula) | 0.7.0 | 0 | Compiled formula IR of the xlcalc engine: compile, reference adjusting, printin… |
-| 2026-12-08 04:44:18 | [soil_sph_atom](https://crates.io/crates/soil_sph_atom) | 0.1.0 | 0 | dev_soil_sph — per-particle SPH data (SphAtom column) and granular material tab… |
-| 2026-12-08 04:44:21 | [laravel-rust-ccpa-breaches](https://crates.io/crates/laravel-rust-ccpa-breaches) | 0.1.0 | 0 | California data breach notices (Cal. Civ. Code §1798.82) for Laravel for Rust:… |
-| 2026-12-08 04:44:30 | [neume-core](https://crates.io/crates/neume-core) | 0.1.0 | 0 | Algebraic spine of neume: Event, Pattern, Voice, Section, Composition, Album. |
-| 2026-12-08 04:44:34 | [neume-cat](https://crates.io/crates/neume-cat) | 0.1.0 | 0 | Categorical primitives for neume: Theories, models, and Rust trait surface for… |
-| 2026-12-08 04:44:38 | [neume-bus](https://crates.io/crates/neume-bus) | 0.1.0 | 0 | Wiring-diagram-typed buses for neume: typed ports and a colored-operad substitu… |
-| 2026-12-08 04:44:42 | [neume-hierarchy](https://crates.io/crates/neume-hierarchy) | 0.1.0 | 0 | Free hierarchy over events for neume: FreeHierarchy<E> recursive tree, catamorp… |
-| 2026-12-08 04:44:45 | [neume-package](https://crates.io/crates/neume-package) | 0.1.0 | 0 | Certified, open package contracts and deterministic registries for neume. |
-| 2026-12-08 04:45:30 | [honeyhook-mcp-proxy](https://crates.io/crates/honeyhook-mcp-proxy) | 0.3.0 | 0 | MCP proxy that withholds tool results holding a honeytoken and quarantines the… |
-| 2026-12-08 04:46:19 | [mkp-say-hello](https://crates.io/crates/mkp-say-hello) | 0.1.0 | 0 | This is a simple Rust library that provides functions to say hello and goodbye. |
-| 2026-12-08 04:47:17 | [ricemath-phys-stats](https://crates.io/crates/ricemath-phys-stats) | 0.1.0 | 0 | Poisson counting statistics for physics: Gaussian and Asimov significance, CLs… |
-| 2026-12-08 04:47:20 | [tenantry-diesel](https://crates.io/crates/tenantry-diesel) | 0.2.0 | 0 | Diesel (diesel-async) support for tenantry: schema-per-tenant and row-level iso… |
-| 2026-12-08 04:47:29 | [tenantry-actix](https://crates.io/crates/tenantry-actix) | 0.2.0 | 0 | Actix Web middleware and extractors for tenantry |
-| 2026-12-08 04:50:48 | [soil_sph_physics](https://crates.io/crates/soil_sph_physics) | 0.1.0 | 0 | dev_soil_sph — the per-step SPH pipeline: density/velocity-gradient pass, const… |
-| 2026-12-08 04:51:00 | [fibre_tls](https://crates.io/crates/fibre_tls) | 0.1.0 | 0 | X25519MLKEM768, the hybrid post-quantum TLS key exchange, for rustls on ring: r… |
-| 2026-12-08 04:51:40 | [ffcrate-live-transcription](https://crates.io/crates/ffcrate-live-transcription) | 0.9.0 | 0 | Typed audio recordings with live, on-device transcripts |
-| 2026-12-08 04:52:51 | [rupirate-pdf](https://crates.io/crates/rupirate-pdf) | 0.1.0 | 0 | PDF from HTML, a view, or a URL via headless Chrome, Browsershot-style, for Lar… |
-| 2026-12-08 04:54:25 | [laravel-rust-ccpa-minors](https://crates.io/crates/laravel-rust-ccpa-minors) | 0.1.0 | 0 | CCPA/CPRA minors for Laravel for Rust: age assurance that expires, no sale or s… |
-| 2026-12-08 04:54:40 | [xlcalc-model](https://crates.io/crates/xlcalc-model) | 0.7.0 | 0 | Document model of the xlcalc engine: sheets, cells, formulas, names, tables, fo… |
-| 2026-12-08 04:56:38 | [honeyhook-cli](https://crates.io/crates/honeyhook-cli) | 0.3.0 | 0 | Command-line tool to generate, plant, verify and rotate honeytokens, and to mea… |
-| 2026-12-08 04:57:18 | [ricemath-plates-shells](https://crates.io/crates/ricemath-plates-shells) | 0.1.0 | 0 | Thin plate and shell deflection, bending moment and membrane force: circular, a… |
-| 2026-12-08 04:58:32 | [goichi](https://crates.io/crates/goichi) | 0.0.1 | 0 | Experimental batteries-included web framework on hyper and tokio, after the Go… |
-| 2026-12-08 04:59:52 | [soil_sph_core](https://crates.io/crates/soil_sph_core) | 0.1.0 | 0 | dev_soil_sph — umbrella crate: CorePlugins, SphDefaultPlugins, prelude. Depend… |
-| 2026-12-08 05:00:37 | [unlimited-svg-core](https://crates.io/crates/unlimited-svg-core) | 0.1.0 | 0 | Core domain types, image preprocessing, and SVG extraction/validation for unlim… |
-| 2026-12-08 05:00:46 | [unlimited-svg-metal-runtime](https://crates.io/crates/unlimited-svg-metal-runtime) | 0.1.0 | 0 | Zero-MLX native Apple Metal 4 AOT runtime, static arena allocator, parallel saf… |
-| 2026-12-08 05:00:53 | [unlimited-svg](https://crates.io/crates/unlimited-svg) | 0.1.0 | 0 | Zero-MLX native Apple Metal 4 image-to-SVG inference engine for baidu/Unlimited… |
-| 2026-12-08 05:00:58 | [unlimited-svg-server](https://crates.io/crates/unlimited-svg-server) | 0.1.0 | 0 | HTTP/SSE server, SQLite trace history, and embedded Web Studio for unlimited-sv… |
-| 2026-12-08 05:01:03 | [unlimited-svg-cli](https://crates.io/crates/unlimited-svg-cli) | 0.1.0 | 0 | Single-binary CLI and embedded Web Studio for Zero-MLX Native Apple Metal 4 ima… |
-| 2026-12-08 05:01:41 | [ffcrate-transfer](https://crates.io/crates/ffcrate-transfer) | 0.9.0 | 0 | Durable, verified and resumable application downloads |
-| 2026-12-08 05:03:24 | [xlcalc-calc](https://crates.io/crates/xlcalc-calc) | 0.7.0 | 0 | Calculation layer of the xlcalc engine: scheduler, evaluator, functions, depend… |
-| 2026-12-08 05:04:25 | [laravel-rust-ccpa-notices](https://crates.io/crates/laravel-rust-ccpa-notices) | 0.1.0 | 0 | CCPA/CPRA notices for Laravel for Rust: business purposes joined with declared… |
-| 2026-12-08 05:04:53 | [bald-args-incremental](https://crates.io/crates/bald-args-incremental) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 05:04:55 | [agent-rust-stats](https://crates.io/crates/agent-rust-stats) | 0.1.0 | 0 | CLI for reporting Rust source metrics and finding embedded tests in Cargo works… |
-| 2026-12-08 05:05:03 | [bald-args-native](https://crates.io/crates/bald-args-native) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 05:05:20 | [rustyfly](https://crates.io/crates/rustyfly) | 1.3.0 | 0 | Pure-Rust long-read assembler for isolates, large eukaryotes, metagenomes and m… |
-| 2026-12-08 05:07:18 | [ricemath-qinfo](https://crates.io/crates/ricemath-qinfo) | 0.1.0 | 0 | Quantum information math: density matrices, entropy, fidelity, entanglement, Kr… |
-| 2026-12-08 05:07:45 | [payup-cli](https://crates.io/crates/payup-cli) | 0.1.0 | 0 | Unofficial command-line tool for Xero sales invoices: draft, review, approve an… |
-| 2026-12-08 05:08:20 | [rupirate-db-dumper](https://crates.io/crates/rupirate-db-dumper) | 0.1.0 | 0 | Dump MySQL, PostgreSQL, SQLite and MongoDB databases via their CLI tools. |
-| 2026-12-08 05:09:52 | [field_efvm_state](https://crates.io/crates/field_efvm_state) | 0.1.0 | 0 | Conserved/primitive variables and the registered per-cell CFD state store. |
-| 2026-12-08 05:09:53 | [node-app-storage](https://crates.io/crates/node-app-storage) | 7.7.95 | 0 | Shared storage helpers for Node app backends: SQLite opened by profile, one com… |
-| 2026-12-08 05:10:01 | [bald-args-pe-compat](https://crates.io/crates/bald-args-pe-compat) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-08 05:11:01 | [nilk-hot](https://crates.io/crates/nilk-hot) | 0.0.4 | 0 | The hot-reload patch format shared by cargo-nilk and the Nilk runtime. |
-| 2026-12-08 05:11:40 | [ffcrate-video](https://crates.io/crates/ffcrate-video) | 0.9.0 | 0 | Video playback, presentation and frame extraction |
-| 2026-12-08 05:12:04 | [tenantry-laravel](https://crates.io/crates/tenantry-laravel) | 0.2.0 | 0 | Multi-tenancy for Laravel for Rust (laravel-rust), on tenantry: a database, sch… |
-| 2026-12-08 05:14:01 | [xlcalc-pivot](https://crates.io/crates/xlcalc-pivot) | 0.7.0 | 0 | PivotTables and slicers over the xlcalc document and calculation crates: layout… |
-| 2026-12-08 05:14:24 | [laravel-rust-ccpa-opt-out](https://crates.io/crates/laravel-rust-ccpa-opt-out) | 0.1.0 | 0 | CCPA/CPRA opt-outs for Laravel for Rust: append-only ledger for Do Not Sell or… |
-| 2026-12-08 05:17:18 | [ricemath-quad](https://crates.io/crates/ricemath-quad) | 0.1.0 | 0 | Numerical integration and quadrature for f32 and f64: QUADPACK QAG/QAGS/QAGI, G… |
-| 2026-12-08 05:17:18 | [wave-aligner](https://crates.io/crates/wave-aligner) | 2.3.0 | 0 | Pure-Rust short- and long-read aligner: compact minimizer index, anchor-guided… |
+| 2026-12-08 05:19:52 | [field_efvm_verify](https://crates.io/crates/field_efvm_verify) | 0.1.0 | 0 | The verification result sink: gated checks, ungated diagnostics, non-vacuity pr… |
+| 2026-12-08 05:20:05 | [bald-args-pe-defaults](https://crates.io/crates/bald-args-pe-defaults) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 05:20:25 | [blanket-client](https://crates.io/crates/blanket-client) | 0.0.2 | 0 | Zero-internal-dependency client SDK for querying blanket-node state and consumi… |
+| 2026-12-08 05:20:27 | [blanket-hw](https://crates.io/crates/blanket-hw) | 0.0.2 | 0 | Allocation-free PIO planning, BLS1/BLS2 SPI slot framing, and IPv6 hardware rou… |
+| 2026-12-08 05:20:29 | [blanket-macros](https://crates.io/crates/blanket-macros) | 0.0.2 | 0 | Procedural macros for Predictive Blanket |
+| 2026-12-08 05:20:29 | [blanket-time](https://crates.io/crates/blanket-time) | 0.0.2 | 0 | Hybrid logical time plus composable human-home temporal coordinates, schedules,… |
+| 2026-12-08 05:20:31 | [blanket-notification](https://crates.io/crates/blanket-notification) | 0.0.2 | 0 | Deliver application events and device reports to named paths over gRPC |
+| 2026-12-08 05:21:41 | [ffcrate-webrtc](https://crates.io/crates/ffcrate-webrtc) | 0.9.0 | 0 | Optional FFCrate WebRTC peer connections, data channels and ICE controls |
+| 2026-12-08 05:21:56 | [pencere-images](https://crates.io/crates/pencere-images) | 0.5.0 | 0 | The decoders of the images and documents pencere's views and programs read: PNG… |
+| 2026-12-08 05:23:11 | [xlcalc-commands](https://crates.io/crates/xlcalc-commands) | 0.7.0 | 0 | Excel data commands over the xlcalc engine: sort, subtotal, remove duplicates,… |
+| 2026-12-08 05:24:23 | [laravel-rust-ccpa-requests](https://crates.io/crates/laravel-rust-ccpa-requests) | 0.1.0 | 0 | CCPA/CPRA verifiable consumer requests for Laravel for Rust: right to know expo… |
+| 2026-12-08 05:27:17 | [ricemath-sampling](https://crates.io/crates/ricemath-sampling) | 0.1.0 | 0 | Random sampling: normal, exponential, gamma, beta, Weibull random numbers, alia… |
+| 2026-12-08 05:27:28 | [reknot_abi](https://crates.io/crates/reknot_abi) | 0.1.0-rc.3 | 0 | Versioned C ABI tables for Reknot handlers, tasks and host services |
+| 2026-12-08 05:27:29 | [reknot_macros](https://crates.io/crates/reknot_macros) | 0.1.0-rc.3 | 0 | Handler generation for the Reknot message ABI |
+| 2026-12-08 05:27:31 | [reknot](https://crates.io/crates/reknot) | 0.1.0-rc.3 | 0 | Message-oriented Rust hot reload with host-owned resources and explicit task li… |
+| 2026-12-08 05:29:53 | [field_efvm_eos](https://crates.io/crates/field_efvm_eos) | 0.1.0 | 0 | Equation of state and transport: ideal gas, Sutherland viscosity, conductivity. |
+| 2026-12-08 05:29:56 | [rupirate-honeypot](https://crates.io/crates/rupirate-honeypot) | 0.1.0 | 0 | Spam protection for forms with a honeypot field and a time check, for Laravel R… |
+| 2026-12-08 05:30:02 | [bald-args-pe-mingw](https://crates.io/crates/bald-args-pe-mingw) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 05:31:39 | [ffcrate-media](https://crates.io/crates/ffcrate-media) | 0.9.0 | 0 | Camera, Live Photos and file image transformations |
+| 2026-12-08 05:34:23 | [laravel-rust-ccpa-retention](https://crates.io/crates/laravel-rust-ccpa-retention) | 0.1.0 | 0 | CCPA retention (Cal. Civ. Code §1798.100(a)(3): no longer than reasonably neces… |
+| 2026-12-08 05:37:18 | [ricemath-sequences](https://crates.io/crates/ricemath-sequences) | 0.1.0 | 0 | Exact integer sequences, Fibonacci, combinatorics, primes, binomial and Moebius… |
+| 2026-12-08 05:39:53 | [field_efvm_boundary](https://crates.io/crates/field_efvm_boundary) | 0.1.0 | 0 | Per-patch boundary conditions: trait, registry, stock BCs, and the Boundary-pha… |
+| 2026-12-08 05:40:01 | [bald-args-values](https://crates.io/crates/bald-args-values) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 05:41:39 | [ffcrate-webview](https://crates.io/crates/ffcrate-webview) | 0.9.0 | 0 | First-party web embed sources and navigation policy for FFCrate |
+| 2026-12-08 05:41:44 | [laravel-livewire-macros](https://crates.io/crates/laravel-livewire-macros) | 0.1.0 | 0 | Procedural macros of laravel-livewire: #[derive(Component)], #[component] and #… |
+| 2026-12-08 05:41:46 | [laravel-livewire](https://crates.io/crates/laravel-livewire) | 0.1.0 | 0 | Livewire for Laravel Rust: full-stack components whose state lives on the serve… |
+| 2026-12-08 05:44:23 | [laravel-rust-ccpa-risk-assessments](https://crates.io/crates/laravel-rust-ccpa-risk-assessments) | 0.1.0 | 0 | CCPA/CPRA risk assessments for Laravel for Rust: scored risks with LINDDUN thre… |
+| 2026-12-08 05:44:54 | [blanket-kernel](https://crates.io/crates/blanket-kernel) | 0.0.2 | 0 | Predictive Blanket protocol, world log, identity, mailbox, coordination, shim,… |
+| 2026-12-08 05:44:55 | [blanket-systems](https://crates.io/crates/blanket-systems) | 0.0.2 | 0 | Clean-slate composed distributed systems (Kafka, PostgreSQL, Redis, Cassandra,… |
+| 2026-12-08 05:46:06 | [cortexa-aws-medialive](https://crates.io/crates/cortexa-aws-medialive) | 0.1.0 | 0 | AWS MEDIALIVE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 05:46:19 | [cortexa-aws-mediapackage](https://crates.io/crates/cortexa-aws-mediapackage) | 0.1.0 | 0 | AWS MEDIAPACKAGE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 05:46:31 | [cortexa-aws-mediapackage-vod](https://crates.io/crates/cortexa-aws-mediapackage-vod) | 0.1.0 | 0 | AWS MEDIAPACKAGE-VOD service client and resource abstractions for cortexa-rust-… |
+| 2026-12-08 05:46:42 | [cortexa-aws-mediapackagev2](https://crates.io/crates/cortexa-aws-mediapackagev2) | 0.1.0 | 0 | AWS MEDIAPACKAGEV2 service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-08 05:46:51 | [cortexa-aws-mediastore](https://crates.io/crates/cortexa-aws-mediastore) | 0.1.0 | 0 | AWS MEDIASTORE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 05:47:18 | [ricemath-sky](https://crates.io/crates/ricemath-sky) | 0.1.0 | 0 | Astronomy in Rust: Sun and Moon positions, sunrise, sunset, twilight, lunar pha… |
+| 2026-12-08 05:49:26 | [operant-monitor](https://crates.io/crates/operant-monitor) | 0.4.0-alpha.4 | 0 | Terminal and log observability for Operant: live interactive ratatui dashboard,… |
+| 2026-12-08 05:49:53 | [field_efvm_noneq](https://crates.io/crates/field_efvm_noneq) | 0.1.0 | 0 | Reusable 5-species air (N2, O2, NO, N, O) two-temperature (T, Tv) thermochemica… |
+| 2026-12-08 05:50:43 | [fiducial-board](https://crates.io/crates/fiducial-board) | 0.54.0 | 0 | no_std Board trait: what a topology node has, by name, so a firmware program ne… |
+| 2026-12-08 05:50:51 | [pamba-windows-reactor](https://crates.io/crates/pamba-windows-reactor) | 0.5.0-alpha.2 | 0 | windows-reactor as Pamba's Windows layer carries it: a value WinUI refuses is l… |
+| 2026-12-08 05:51:44 | [ffcrate](https://crates.io/crates/ffcrate) | 0.9.0 | 0 | Native retained-mode Rust UI with a first-party component and layout engine |
+| 2026-12-08 05:52:44 | [ast-codemap](https://crates.io/crates/ast-codemap) | 0.3.0 | 0 | Repository code map for AI coding agents: import graph, ranked skeletons, chang… |
+| 2026-12-08 05:54:20 | [silon-core](https://crates.io/crates/silon-core) | 0.1.0 | 0 | Pure TEA core of Silon: Feature, Command, EffectRunner and TestHarness |
+| 2026-12-08 05:54:20 | [silon-introspect](https://crates.io/crates/silon-introspect) | 0.1.0 | 0 | Local HTTP introspection bridge for Silon stores (no GPUI) |
+| 2026-12-08 05:54:21 | [laravel-rust-ccpa-vendors](https://crates.io/crates/laravel-rust-ccpa-vendors) | 0.1.0 | 0 | CCPA/CPRA vendor register for Laravel for Rust: service providers, contractors… |
+| 2026-12-08 05:54:22 | [silon-gpui](https://crates.io/crates/silon-gpui) | 0.1.0 | 0 | GPUI bridge for Silon: Store, Dispatcher, FeatureView and FeatureRoot |
+| 2026-12-08 05:54:23 | [silon-mcp](https://crates.io/crates/silon-mcp) | 0.1.0 | 0 | MCP server over stdio that forwards to the introspection API of a running Silon… |
+| 2026-12-08 05:54:24 | [silon-ui](https://crates.io/crates/silon-ui) | 0.1.0 | 0 | Design tokens, stateless primitives and widget adapters for Silon views |
+| 2026-12-08 05:55:43 | [cortexa-aws-mediastore-data](https://crates.io/crates/cortexa-aws-mediastore-data) | 0.1.0 | 0 | AWS MEDIASTORE-DATA service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-08 05:56:17 | [reso-cli](https://crates.io/crates/reso-cli) | 0.1.0 | 0 | Reso: A visual pixel-art logic-circuit design language (command-line simulator) |
+| 2026-12-08 05:57:17 | [ricemath-solar](https://crates.io/crates/ricemath-solar) | 0.1.0 | 0 | Solar position (Reda-Andreas SPA), clear-sky irradiance, Erbs decomposition, Ha… |
+| 2026-12-08 05:59:52 | [field_efvm_riemann](https://crates.io/crates/field_efvm_riemann) | 0.1.0 | 0 | Numerical flux schemes (Rusanov, HLLC+Thornber) for the compressible Euler equa… |
+| 2026-12-08 06:01:39 | [ffcrate-app-intents](https://crates.io/crates/ffcrate-app-intents) | 0.9.0 | 0 | Application actions linked from OS shortcuts and App Intents |
+| 2026-12-08 06:02:33 | [bald-dso-aliases](https://crates.io/crates/bald-dso-aliases) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 06:02:42 | [bald-input-types](https://crates.io/crates/bald-input-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 06:03:08 | [rupirate-suspicious-login](https://crates.io/crates/rupirate-suspicious-login) | 0.1.0 | 0 | Detect logins from new devices or locations for Laravel Rust, Spatie Suspicious… |
+| 2026-12-08 06:04:15 | [nomes-personalizados](https://crates.io/crates/nomes-personalizados) | 1.0.0 | 0 | Nomes personalizados para nick: gera nomes estilosos com letras Unicode (bolha,… |
+| 2026-12-08 06:04:21 | [laravel-rust-centrifugo](https://crates.io/crates/laravel-rust-centrifugo) | 0.2.0 | 0 | Centrifugo client for Laravel for Rust: server API broadcasts and HS256 connect… |
+| 2026-12-08 06:05:45 | [sonos-sdk-events](https://crates.io/crates/sonos-sdk-events) | 0.12.1 | 0 | Internal UPnP event subscriptions, callback server and polling fallback for son… |
+| 2026-12-08 06:05:54 | [cortexa-aws-mediatailor](https://crates.io/crates/cortexa-aws-mediatailor) | 0.1.0 | 0 | AWS MEDIATAILOR service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-08 06:07:18 | [ricemath-special](https://crates.io/crates/ricemath-special) | 0.1.0 | 0 | Real special functions for f32 and f64: gamma, beta, erf, Dawson, regularized i… |
+| 2026-12-08 06:08:33 | [acts-plugin-ui](https://crates.io/crates/acts-plugin-ui) | 0.27.0 | 0 | A2UI v1.0 provider plugin for the acts workflow engine — declared step UI over… |
+| 2026-12-08 06:09:52 | [field_efvm_solver](https://crates.io/crates/field_efvm_solver) | 0.1.0 | 0 | RHS assembly over FvMesh faces, CFL timestep, time integration, and the solver… |
+| 2026-12-08 06:09:59 | [bald-resolve-demand-state](https://crates.io/crates/bald-resolve-demand-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 06:11:40 | [ffcrate-bottom-sheet](https://crates.io/crates/ffcrate-bottom-sheet) | 0.9.0 | 0 | Draggable, keyboard-aware bottom sheets for FFCrate |
+| 2026-12-08 06:11:46 | [blanket-observability](https://crates.io/crates/blanket-observability) | 0.0.2 | 0 | Binary-only, flash-wear-aware observability backend, OLAP data cube analytics,… |
+| 2026-12-08 06:11:47 | [blanket-workload-core](https://crates.io/crates/blanket-workload-core) | 0.0.2 | 0 | Fenced leases, idempotent submission binding and DST-aware calendar times for a… |
+| 2026-12-08 06:11:47 | [blanket-sim](https://crates.io/crates/blanket-sim) | 0.0.2 | 0 | Deterministic hardware, radio, and network simulator with PIO compiler for Pred… |
+| 2026-12-08 06:14:21 | [laravel-rust-cep](https://crates.io/crates/laravel-rust-cep) | 0.2.0 | 0 | Brazilian CEP lookup for Laravel for Rust: BrasilAPI, ViaCEP and AwesomeAPI fal… |
+| 2026-12-08 06:16:04 | [cortexa-aws-medical-imaging](https://crates.io/crates/cortexa-aws-medical-imaging) | 0.1.0 | 0 | AWS MEDICAL-IMAGING service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-08 06:17:17 | [ricemath-teos10](https://crates.io/crates/ricemath-teos10) | 0.1.0 | 0 | TEOS-10 seawater thermodynamics from Gibbs functions: density, sound speed, sal… |
+| 2026-12-08 06:19:52 | [field_efvm_axisym](https://crates.io/crates/field_efvm_axisym) | 0.1.0 | 0 | Axisymmetric (r-z) formulation for the FIELD finite-volume CFD tier: cylindrica… |
+| 2026-12-08 06:19:53 | [rustnx-hosting](https://crates.io/crates/rustnx-hosting) | 0.6.2 | 0 | Dependency injection, layered configuration, options, and hosted service lifecy… |
+| 2026-12-08 06:19:56 | [rustnx-core](https://crates.io/crates/rustnx-core) | 0.6.2 | 0 | Workspace discovery, dependency graph, and project scaffolding core for RustNX |
+| 2026-12-08 06:19:57 | [rustnx-data-build](https://crates.io/crates/rustnx-data-build) | 0.6.2 | 0 | Compile-time migration discovery and code generation for rustnx-data build scri… |
+| 2026-12-08 06:20:06 | [bald-args-defsym-order](https://crates.io/crates/bald-args-defsym-order) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-08 06:20:06 | [rustnx-web](https://crates.io/crates/rustnx-web) | 0.6.2 | 0 | HTTP web application framework with routing, declarative extractors, middleware… |
+| 2026-12-08 06:20:15 | [rustnx-auth](https://crates.io/crates/rustnx-auth) | 0.6.2 | 0 | Authentication and policy-based authorization (ClaimsPrincipal, JWT Bearer, API… |
+| 2026-12-08 06:21:42 | [ffcrate-brownfield](https://crates.io/crates/ffcrate-brownfield) | 0.9.0 | 0 | Embed FFCrate in existing host applications |
 
 ## Data source
 

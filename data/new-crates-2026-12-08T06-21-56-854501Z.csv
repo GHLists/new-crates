@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T05:19:52.611437Z,field_efvm_verify,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"The verification result sink: gated checks, ungated diagnostics, non-vacuity preconditions, and the CSV they write."
+2026-12-08T05:20:05.930907Z,bald-args-pe-defaults,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T05:20:25.90186Z,blanket-client,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Zero-internal-dependency client SDK for querying blanket-node state and consuming live Blanket streams across Rust, Python, and WASM/browser"
+2026-12-08T05:20:27.071376Z,blanket-hw,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Allocation-free PIO planning, BLS1/BLS2 SPI slot framing, and IPv6 hardware routing"
+2026-12-08T05:20:29.48634Z,blanket-macros,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,Procedural macros for Predictive Blanket
+2026-12-08T05:20:29.940494Z,blanket-time,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Hybrid logical time plus composable human-home temporal coordinates, schedules, and overlap algebra"
+2026-12-08T05:20:31.700023Z,blanket-notification,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,Deliver application events and device reports to named paths over gRPC
+2026-12-08T05:21:41.190632Z,ffcrate-webrtc,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Optional FFCrate WebRTC peer connections, data channels and ICE controls"
+2026-12-08T05:21:56.855115Z,pencere-images,0.5.0,0,0,https://github.com/bateri/pencere,"The decoders of the images and documents pencere's views and programs read: PNG, JPEG, SVG and PDF, with the limits they are read under, the same in every terminal and in the programs that make thumb…"
+2026-12-08T05:23:11.004769Z,xlcalc-commands,0.7.0,0,0,https://github.com/zac-scheiwe/xlcalc,"Excel data commands over the xlcalc engine: sort, subtotal, remove duplicates, text to columns, advanced filter, data series, goal seek, replace, find, trace"
+2026-12-08T05:24:23.49742Z,laravel-rust-ccpa-requests,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-requests,"CCPA/CPRA verifiable consumer requests for Laravel for Rust: right to know exports, deletion, correction, 10-business-day acknowledgement, 45-day deadline with one extension, overdue checks"
+2026-12-08T05:27:17.775761Z,ricemath-sampling,0.1.0,0,0,https://github.com/ricemath/ricemath-sampling-rust,"Random sampling: normal, exponential, gamma, beta, Weibull random numbers, alias table, reservoir and Latin hypercube sampling for f32/f64; reproducible, no_std, bring your own RNG."
+2026-12-08T05:27:28.736743Z,reknot_abi,0.1.0-rc.3,0,0,https://github.com/exveria1015/reknot,"Versioned C ABI tables for Reknot handlers, tasks and host services"
+2026-12-08T05:27:29.046924Z,reknot_macros,0.1.0-rc.3,0,0,https://github.com/exveria1015/reknot,Handler generation for the Reknot message ABI
+2026-12-08T05:27:31.206578Z,reknot,0.1.0-rc.3,0,0,https://github.com/exveria1015/reknot,Message-oriented Rust hot reload with host-owned resources and explicit task lifetimes
+2026-12-08T05:29:53.099305Z,field_efvm_eos,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"Equation of state and transport: ideal gas, Sutherland viscosity, conductivity."
+2026-12-08T05:29:56.678936Z,rupirate-honeypot,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Spam protection for forms with a honeypot field and a time check, for Laravel Rust. A port of spatie/laravel-honeypot."
+2026-12-08T05:30:02.988196Z,bald-args-pe-mingw,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T05:31:39.796448Z,ffcrate-media,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Camera, Live Photos and file image transformations"
+2026-12-08T05:34:23.825879Z,laravel-rust-ccpa-retention,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-retention,"CCPA retention (Cal. Civ. Code §1798.100(a)(3): no longer than reasonably necessary) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply…"
+2026-12-08T05:37:18.138081Z,ricemath-sequences,0.1.0,0,0,https://github.com/ricemath/ricemath-sequences-rust,"Exact integer sequences, Fibonacci, combinatorics, primes, binomial and Moebius transforms, Berlekamp-Massey and linear recurrences; checked overflow, no_std, no allocation."
+2026-12-08T05:39:53.119683Z,field_efvm_boundary,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"Per-patch boundary conditions: trait, registry, stock BCs, and the Boundary-phase plugin."
+2026-12-08T05:40:01.11765Z,bald-args-values,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T05:41:39.308626Z,ffcrate-webview,0.9.0,0,0,https://github.com/ffcrate/ffcrate,First-party web embed sources and navigation policy for FFCrate
+2026-12-08T05:41:44.760804Z,laravel-livewire-macros,0.1.0,0,0,https://github.com/laravel-rust/crates,"Procedural macros of laravel-livewire: #[derive(Component)], #[component] and #[derive(Wireable)] for Livewire components in Laravel Rust"
+2026-12-08T05:41:46.32583Z,laravel-livewire,0.1.0,0,0,https://github.com/laravel-rust/crates,"Livewire for Laravel Rust: full-stack components whose state lives on the server, kept in step with the browser by the official livewire.js"
+2026-12-08T05:44:23.571064Z,laravel-rust-ccpa-risk-assessments,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-risk-assessments,"CCPA/CPRA risk assessments for Laravel for Rust: scored risks with LINDDUN threats and residual risk, reviewer opinion, approval, review every three years, CPPA submission and candidates that need one"
+2026-12-08T05:44:54.353856Z,blanket-kernel,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Predictive Blanket protocol, world log, identity, mailbox, coordination, shim, gRPC, and runtime kernel"
+2026-12-08T05:44:55.638399Z,blanket-systems,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Clean-slate composed distributed systems (Kafka, PostgreSQL, Redis, Cassandra, DirectoryLayer, and Zanzibar/Oso authz) built on blanket-data-structures primitives"
+2026-12-08T05:46:06.531243Z,cortexa-aws-medialive,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIALIVE service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T05:46:19.511586Z,cortexa-aws-mediapackage,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIAPACKAGE service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T05:46:31.344565Z,cortexa-aws-mediapackage-vod,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIAPACKAGE-VOD service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T05:46:42.748411Z,cortexa-aws-mediapackagev2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIAPACKAGEV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T05:46:51.764711Z,cortexa-aws-mediastore,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIASTORE service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T05:47:18.102363Z,ricemath-sky,0.1.0,0,0,https://github.com/ricemath/ricemath-sky-rust,"Astronomy in Rust: Sun and Moon positions, sunrise, sunset, twilight, lunar phases, Julian days and IAU sidereal time. f64, no_std, no allocation."
+2026-12-08T05:49:26.656735Z,operant-monitor,0.4.0-alpha.4,0,0,https://github.com/galenoshea/operant,"Terminal and log observability for Operant: live interactive ratatui dashboard, console reporter, live JSONL logger, and Session harness."
+2026-12-08T05:49:53.153232Z,field_efvm_noneq,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"Reusable 5-species air (N2, O2, NO, N, O) two-temperature (T, Tv) thermochemical nonequilibrium plugin: NASA9 thermo, Millikan-White/Park Landau-Teller relaxation, Park 1993 kinetics, stiff 0-D integ…"
+2026-12-08T05:50:43.217666Z,fiducial-board,0.54.0,0,0,https://github.com/AleksaZCodes/fiducial,"no_std Board trait: what a topology node has, by name, so a firmware program never names a chip."
+2026-12-08T05:50:51.867598Z,pamba-windows-reactor,0.5.0-alpha.2,0,0,https://github.com/shuwariafrica/pamba,"windows-reactor as Pamba's Windows layer carries it: a value WinUI refuses is left unset and told, not a panic"
+2026-12-08T05:51:44.462491Z,ffcrate,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Native retained-mode Rust UI with a first-party component and layout engine
+2026-12-08T05:52:44.909647Z,ast-codemap,0.3.0,0,0,https://github.com/jmclaughlin724/ast-codemap,"Repository code map for AI coding agents: import graph, ranked skeletons, change impact, CODEOWNERS, co-change coupling, MCP server, hooks, and CLI"
+2026-12-08T05:54:20.104734Z,silon-core,0.1.0,0,0,https://github.com/chansuke/silon,"Pure TEA core of Silon: Feature, Command, EffectRunner and TestHarness"
+2026-12-08T05:54:20.647067Z,silon-introspect,0.1.0,0,0,https://github.com/chansuke/silon,Local HTTP introspection bridge for Silon stores (no GPUI)
+2026-12-08T05:54:21.20608Z,laravel-rust-ccpa-vendors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors,"CCPA/CPRA vendor register for Laravel for Rust: service providers, contractors and third parties, the contract terms each role requires, periodic reviews and offboarding"
+2026-12-08T05:54:22.771077Z,silon-gpui,0.1.0,0,0,https://github.com/chansuke/silon,"GPUI bridge for Silon: Store, Dispatcher, FeatureView and FeatureRoot"
+2026-12-08T05:54:23.22896Z,silon-mcp,0.1.0,0,0,https://github.com/chansuke/silon,MCP server over stdio that forwards to the introspection API of a running Silon app
+2026-12-08T05:54:24.770426Z,silon-ui,0.1.0,0,0,https://github.com/chansuke/silon,"Design tokens, stateless primitives and widget adapters for Silon views"
+2026-12-08T05:55:43.294579Z,cortexa-aws-mediastore-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIASTORE-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T05:56:17.771359Z,reso-cli,0.1.0,0,0,https://github.com/resolang/reso,Reso: A visual pixel-art logic-circuit design language (command-line simulator)
+2026-12-08T05:57:17.971955Z,ricemath-solar,0.1.0,0,0,https://github.com/ricemath/ricemath-solar-rust,"Solar position (Reda-Andreas SPA), clear-sky irradiance, Erbs decomposition, Hay-Davies transposition, incidence angle modifiers and photovoltaic cell temperature; no_std Rust."
+2026-12-08T05:59:52.998907Z,field_efvm_riemann,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"Numerical flux schemes (Rusanov, HLLC+Thornber) for the compressible Euler equations."
+2026-12-08T06:01:39.785619Z,ffcrate-app-intents,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Application actions linked from OS shortcuts and App Intents
+2026-12-08T06:02:33.493372Z,bald-dso-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T06:02:42.680862Z,bald-input-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T06:03:08.651766Z,rupirate-suspicious-login,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Detect logins from new devices or locations for Laravel Rust, Spatie Suspicious Login style."
+2026-12-08T06:04:15.600447Z,nomes-personalizados,1.0.0,0,0,https://github.com/nbkdevs/nomes-personalizados,"Nomes personalizados para nick: gera nomes estilosos com letras Unicode (bolha, gótica, cursiva) e molduras como ꧁ ꧂ para Free Fire, Discord, TikTok. Biblioteca + CLI, sem dependências."
+2026-12-08T06:04:21.138025Z,laravel-rust-centrifugo,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-centrifugo,Centrifugo client for Laravel for Rust: server API broadcasts and HS256 connection and subscription tokens
+2026-12-08T06:05:45.500125Z,sonos-sdk-events,0.12.1,0,0,https://github.com/tatimblin/sonos-sdk,"Internal UPnP event subscriptions, callback server and polling fallback for sonos-sdk"
+2026-12-08T06:05:54.929459Z,cortexa-aws-mediatailor,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDIATAILOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T06:07:18.825001Z,ricemath-special,0.1.0,0,0,https://github.com/ricemath/ricemath-special-rust,"Real special functions for f32 and f64: gamma, beta, erf, Dawson, regularized incomplete gamma and beta, and inverses. Rust no_std with no allocation."
+2026-12-08T06:08:33.128085Z,acts-plugin-ui,0.27.0,0,0,https://github.com/yaojianpin/acts.git,A2UI v1.0 provider plugin for the acts workflow engine — declared step UI over the a2ui protocol
+2026-12-08T06:09:52.983225Z,field_efvm_solver,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"RHS assembly over FvMesh faces, CFL timestep, time integration, and the solver plugins."
+2026-12-08T06:09:59.119192Z,bald-resolve-demand-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T06:11:40.972648Z,ffcrate-bottom-sheet,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Draggable, keyboard-aware bottom sheets for FFCrate"
+2026-12-08T06:11:46.045635Z,blanket-observability,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Binary-only, flash-wear-aware observability backend, OLAP data cube analytics, closed-loop LP tuning, and trace structures"
+2026-12-08T06:11:47.002262Z,blanket-workload-core,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Fenced leases, idempotent submission binding and DST-aware calendar times for a durable work queue"
+2026-12-08T06:11:47.816938Z,blanket-sim,0.0.2,0,0,https://github.com/MichaelLampe/Enamel,"Deterministic hardware, radio, and network simulator with PIO compiler for Predictive Blanket"
+2026-12-08T06:14:21.199591Z,laravel-rust-cep,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-cep,"Brazilian CEP lookup for Laravel for Rust: BrasilAPI, ViaCEP and AwesomeAPI fallback with caching"
+2026-12-08T06:16:04.658165Z,cortexa-aws-medical-imaging,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS MEDICAL-IMAGING service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T06:17:17.972173Z,ricemath-teos10,0.1.0,0,0,https://github.com/ricemath/ricemath-teos10-rust,"TEOS-10 seawater thermodynamics from Gibbs functions: density, sound speed, salinity, Conservative Temperature, freezing point and buoyancy frequency for f32/f64; no_std."
+2026-12-08T06:19:52.958876Z,field_efvm_axisym,0.1.0,0,0,https://github.com/SueHeir/dev_field_efvm,"Axisymmetric (r-z) formulation for the FIELD finite-volume CFD tier: cylindrical mesh metrics, the hoop-pressure source term, and the axis boundary condition"
+2026-12-08T06:19:53.088167Z,rustnx-hosting,0.6.2,0,0,https://github.com/nxigma/rustnx,"Dependency injection, layered configuration, options, and hosted service lifecycle for RustNX"
+2026-12-08T06:19:56.103946Z,rustnx-core,0.6.2,0,0,https://github.com/nxigma/rustnx,"Workspace discovery, dependency graph, and project scaffolding core for RustNX"
+2026-12-08T06:19:57.888247Z,rustnx-data-build,0.6.2,0,0,https://github.com/nxigma/rustnx,Compile-time migration discovery and code generation for rustnx-data build scripts
+2026-12-08T06:20:06.237378Z,bald-args-defsym-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T06:20:06.9601Z,rustnx-web,0.6.2,0,0,https://github.com/nxigma/rustnx,"HTTP web application framework with routing, declarative extractors, middleware, and Problem Details"
+2026-12-08T06:20:15.169531Z,rustnx-auth,0.6.2,0,0,https://github.com/nxigma/rustnx,"Authentication and policy-based authorization (ClaimsPrincipal, JWT Bearer, API Key) for RustNX"
+2026-12-08T06:21:42.013191Z,ffcrate-brownfield,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Embed FFCrate in existing host applications
