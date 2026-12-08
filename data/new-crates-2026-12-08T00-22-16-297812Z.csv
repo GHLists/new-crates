@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-07T23:24:16.610798Z,petunia-mrxs,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for 3DHistech MIRAX (.mrxs) whole-slide images.
+2026-12-07T23:24:45.547512Z,ferridriver-codegen,0.9.0,0,0,https://github.com/salamaashoush/ferridriver,"Interactive browser action recorder, code emitters (Rust, TypeScript, Gherkin), and script code echo for ferridriver"
+2026-12-07T23:26:05.32467Z,mobula-openapi,0.0.1,0,0,https://github.com/manta-fund/mobula,"OpenAPI documents of a mobula app's routes, and the schemas of the types they read and return."
+2026-12-07T23:27:19.132091Z,ricemath-dimensional,0.1.0,0,0,https://github.com/ricemath/ricemath-dimensional-rust,"Dimensional analysis in Rust: exact Buckingham pi groups, dimension matrix rank and nullspace, and Reynolds, Prandtl, Nusselt and other dimensionless numbers for f32, f64 and no_std."
+2026-12-07T23:28:07.202712Z,swapdrive,0.3.0,0,0,https://github.com/basedanarki/swapdrive,"Fast native Rust hot/cold object storage, folder mirror backup, and agent-first swap CLI for Cloudflare R2, S3, and APFS/Linux reflinks"
+2026-12-07T23:31:09.137887Z,eternalist-rat-contract,0.1.1,0,0,https://github.com/forever-and-ever/rat,Rat product identity and native acceptance contract
+2026-12-07T23:31:19.475513Z,eternalist-rat-engine,0.1.1,0,0,https://github.com/forever-and-ever/rat,"Probabilistic modelling language, compiler and inference engine"
+2026-12-07T23:31:39.587208Z,ffcrate-cache,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Grouped disk and memory LRU caches for FFCrate
+2026-12-07T23:32:17.674755Z,eternalist-rat,0.1.1,0,0,https://github.com/forever-and-ever/rat,Bayesian sandtable: agent-built probabilistic models drawn as plate diagrams
+2026-12-07T23:34:17.03384Z,petunia-ndpi,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Hamamatsu NDPI whole-slide histology images.
+2026-12-07T23:34:30.597382Z,bluffproof,0.1.0,0,0,https://github.com/minikin/bluffproof,Test AI-generated code with differential fuzzing against a reference compiled from a formally proven specification.
+2026-12-07T23:36:18.715441Z,mobula-queue,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's background jobs: `#[job]` declares one, a `#[queue]` on a resource carries it, and a worker command runs it."
+2026-12-07T23:36:47.958447Z,mynox-macros,0.1.0,0,0,,Procedural macros for mynox.
+2026-12-07T23:37:18.095178Z,ricemath-dynamics,0.1.0,0,0,https://github.com/ricemath/ricemath-dynamics-rust,"Linear structural dynamics: SDOF vibration, Newmark-beta time histories, elastic response spectra, Rayleigh damping, modal analysis and SRSS/CQC. Allocation-free f32/f64, no_std."
+2026-12-07T23:41:41.267184Z,ffcrate-http,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Platform HTTPS transport shared by FFCrate assets and updates
+2026-12-07T23:44:17.137093Z,petunia-raster,0.1.2,0,0,https://github.com/ymvk/petunia,"Reader for standard raster images (JPEG, PNG) as one-level petunia images."
+2026-12-07T23:46:31.78288Z,mobula-storage,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's file storage and its `disk` resource kind: `#[disk(name = ""invoices"")] struct InvoicesDisk;`, over local files, memory or S3, bound by `[disks.<name>]` in `config/storage.toml`."
+2026-12-07T23:47:18.497609Z,ricemath-elliptic-modular,0.1.0,0,0,https://github.com/ricemath/ricemath-elliptic-modular-rust,"Elliptic integrals, Jacobi elliptic and theta functions, elliptic nome, Dedekind eta, Eisenstein series and Klein j-invariant for f32 and f64 in Rust; no_std, no allocation."
+2026-12-07T23:51:41.019472Z,ffcrate-assets,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Bundled, local and network assets for FFCrate"
+2026-12-07T23:52:25.615016Z,laravel-archipelago-macros,0.1.0,0,0,https://github.com/josias-mk/laravel-archipelago,The attributes of laravel-archipelago: #[derive(Message)] and #[answers].
+2026-12-07T23:53:05.293162Z,stygia,0.0.0,0,0,https://github.com/memparanoid/stygia,Placeholder
+2026-12-07T23:53:25.218404Z,temporalio-aws-lambda-worker,0.1.0,0,0,https://github.com/temporalio/sdk-rust,AWS Lambda integration for the Temporal Rust SDK
+2026-12-07T23:53:43.694191Z,stratum-hub,0.1.0-alpha.9,0,0,https://github.com/DreamLab-AI/stratum,"Host daemon that serves stdio MCP servers to network-less workspace containers over Unix sockets, holding the credentials so the workspace holds none"
+2026-12-07T23:54:16.708164Z,petunia-remote,0.1.2,0,0,https://github.com/ymvk/petunia,Remote (http/s3/gcs/azure/webdav) byte-range Source for the petunia readers.
+2026-12-07T23:56:04.066072Z,bt-classic-hsp,0.0.5,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO HSP 1.2 Headset and Audio Gateway profiles for Bluetooth Classic
+2026-12-07T23:56:39.631041Z,bt-classic-stack,0.0.5,0,0,https://github.com/MatMaul/bt-classic-rs,Sans-IO composed Bluetooth Classic stack over the core and profile crates
+2026-12-07T23:56:45.296131Z,mobula-auth,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's authentication: who is calling, through access tokens."
+2026-12-07T23:57:03.589408Z,voltaic-lean,2.0.0,0,0,https://github.com/Industrial/voltaic,Emits a Lean 4 model of the pure fragment of a Voltaic source file.
+2026-12-07T23:57:18.813926Z,ricemath-energy-basic,0.1.0,0,0,https://github.com/ricemath/ricemath-energy-basic-rust,"Building energy: heating and cooling degree days, Met Office and Erbs methods, Sherman-Grimsrud infiltration, blower-door power-law fits and RC thermal models for f32/f64; no_std."
+2026-12-07T23:58:14.88565Z,laravel-archipelago,0.1.0,0,0,https://github.com/josias-mk/laravel-archipelago,"Independent services for Laravel Rust: signed calls, events, and read-only copies of another service's data."
+2026-12-07T23:58:25.083784Z,laravel-archipelago-rpc-http,0.1.0,0,0,https://github.com/josias-mk/laravel-archipelago,"Signed HTTP calls between Laravel Rust services, for laravel-archipelago."
+2026-12-07T23:58:34.559694Z,laravel-archipelago-stream-transport-redis,0.1.0,0,0,https://github.com/josias-mk/laravel-archipelago,"Events between Laravel Rust services over Redis Streams, for laravel-archipelago."
+2026-12-07T23:58:44.187558Z,laravel-archipelago-stream-publisher-outbox,0.1.0,0,0,https://github.com/josias-mk/laravel-archipelago,"Events written in the service's database with its own work, then sent by stream:publish, for laravel-archipelago."
+2026-12-08T00:00:48.653341Z,dataspace,0.0.1,0,0,https://github.com/hupe1980/dataspace,"The Eclipse Dataspace Protocol for Rust, sans-I/O: catalog, contract negotiation and transfer process as state machines, with DCAT catalogues and ODRL policies"
+2026-12-08T00:01:14.359838Z,basalth,0.0.1,0,0,https://github.com/basalth/basalth,Lightweight self-hosted monitoring and alerting
+2026-12-08T00:01:41.519528Z,ffcrate-i18n,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"First-party locale negotiation, message catalogs and formatting for FFCrate"
+2026-12-08T00:01:42.114651Z,certfuzz-adapter,0.1.0,0,0,https://github.com/progwriter/certfuzz,Adapter contract between certfuzz and the X.509 stacks it tests
+2026-12-08T00:01:44.409336Z,certfuzz,0.1.0,0,0,https://github.com/progwriter/certfuzz,Generator and differential tester for X.509 implementations
+2026-12-08T00:02:52.348741Z,laravel-archipelago-stream-consumer-inbox,0.1.0,0,0,https://github.com/josias-mk/laravel-archipelago,"Events written in the service's database on arrival, each handler's work done once in its transaction, for laravel-archipelago."
+2026-12-08T00:04:16.953345Z,petunia-scn,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Leica SCN whole-slide images (single-file BigTIFF + Leica XML descriptor).
+2026-12-08T00:06:55.458073Z,mobula-events,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's events: `#[event]` declares one, `Receivers` react to it, and `Events` publishes it, in this process or in every one."
+2026-12-08T00:07:17.844245Z,ricemath-expmath,0.1.0,0,0,https://github.com/ricemath/ricemath-expmath-rust,"Continued fractions, rational approximations, Pell equations, Pade approximants, PSLQ integer relations and LLL lattice reduction for f32/f64 Rust, with no_std and no allocation."
+2026-12-08T00:08:24.387865Z,rustmathx,0.1.0,0,0,https://github.com/georgebelote92/rustmathx,A lightweight and easy-to-use mathematical utility library for Rust.
+2026-12-08T00:08:49.662964Z,deboing,0.1.0,0,0,https://fsl.locryus.com/pub/deboing,A value debouncer that calls a closure with the debounced value.
+2026-12-08T00:11:39.27607Z,ffcrate-image,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Bounded RGBA image transformations and a portable PNG encoder
+2026-12-08T00:11:45.076869Z,cactusdb-cypher,0.1.0,0,0,https://github.com/Chiedo-Labs/CactusDB,"openCypher front end for CactusDB: parser, AST, pretty-printer and semantic analysis"
+2026-12-08T00:14:17.175464Z,petunia-svs,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for Aperio SVS (TIFF-based) histology slides.
+2026-12-08T00:17:06.66563Z,mobula-mail,0.0.1,0,0,https://github.com/manta-fund/mobula,"mobula's mail: plain, serializable `Message`s with parsed addresses, sent by a `Mailer` through an open `Transport`."
+2026-12-08T00:17:19.058567Z,ricemath-extreme,0.1.0,0,0,https://github.com/ricemath/ricemath-extreme-rust,"Extreme value statistics: generalized extreme value (GEV) and Pareto (GPD) distributions, return levels, L-moments, PWM and maximum likelihood fits for f32/f64; no_std."
+2026-12-08T00:21:28.757236Z,aegis-gitops-api,0.1.0,0,0,https://github.com/jaoppb/aegis,HTTP wire types of the Aegis controller and agent API
+2026-12-08T00:21:35.356435Z,aegis-gitops-domain,0.1.0,0,0,https://github.com/jaoppb/aegis,Aegis domain model: validated value objects for GitOps over Docker Compose stacks
+2026-12-08T00:21:39.062555Z,ffcrate-macros,0.9.0,0,0,https://github.com/ffcrate/ffcrate,JSX and component macros for the FFCrate Rust UI framework
+2026-12-08T00:21:54.148197Z,aegis-gitops-application,0.1.0,0,0,https://github.com/jaoppb/aegis,Aegis use cases and ports for GitOps over Docker Compose stacks
+2026-12-08T00:22:00.267599Z,laravel-rust-rijksregisternummer,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-rijksregisternummer,"Rust port of setbased/rijksregisternummer: validate, format, parse and create Belgian national register numbers for Laravel for Rust. Community package, not affiliated with Laravel."
