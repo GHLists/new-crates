@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T15:24:22.467816Z,jeffersongoncalves-laravel-rust-ccpa-vendors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors,"CCPA/CPRA vendor register for Laravel for Rust: service providers, contractors and third parties, the contract terms each role requires, periodic reviews and offboarding"
+2026-12-08T15:25:56.639943Z,cortexa-aws-polly,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS POLLY service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T15:27:22.804158Z,lns-image,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"Turns OCI layers into a guest root: the layer cache, the content store, and the composefs image descriptor. Unstable: the API can change in each release."
+2026-12-08T15:27:26.451673Z,olostep,0.1.0,0,0,https://github.com/olostep-api/olostep-rust,"Async Rust client for the Olostep web scraping, crawling, and search API"
+2026-12-08T15:28:43.88248Z,depot-laravel,0.1.0,0,0,https://github.com/sarvamel/depot-laravel-rust,"Encrypted flat-file record store for Laravel for Rust, with no database driver."
+2026-12-08T15:29:01.687254Z,health_probe,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/health_probe,Readiness adapters for health.
+2026-12-08T15:31:33.248233Z,hazard3-gc9a01,0.1.0,0,0,https://github.com/jorgeandrecastro/hazard3-gc9a01,"Async no_std GC9A01 SPI display driver for embedded Rust, compatible with Hazard3 and Embassy."
+2026-12-08T15:33:57.07797Z,world-builder,0.1.0,0,0,https://github.com/Berack96/world-builder,"Deterministic planet generation on regular, jittered and Voronoi topologies"
+2026-12-08T15:34:23.389587Z,jeffersongoncalves-laravel-rust-centrifugo,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-centrifugo,Centrifugo client for Laravel for Rust: server API broadcasts and HS256 connection and subscription tokens
+2026-12-08T15:34:53.402791Z,ironshell-lsp,14.0.6,0,0,https://github.com/nervosys/IronShell,"Language Server Protocol implementation for IronShell — diagnostics, completion, hover, and symbols for .ish scripts."
+2026-12-08T15:35:45.838582Z,cortexa-aws-pricing,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PRICING service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T15:35:55.747489Z,usepurple,0.0.1,0,0,,"purple's licensing SDK for Rust: license keys, offline checks with signed replies, trials and updates. The first release arrives with purple's launch."
+2026-12-08T15:37:20.696865Z,pinned-download,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"Downloads a file that a caller pinned by its SHA-256 into a cache folder once: it reuses a cached copy that matches, refuses bytes that do not, and writes the file atomically, over the fetcher and fi…"
+2026-12-08T15:42:40.382323Z,rich-text-laravel-macros,0.1.1,0,0,https://github.com/tonysm/rich-text-laravel-rust,"The procedural macros of `rich-text-laravel`, re-exported by it"
+2026-12-08T15:42:43.239195Z,rich-text-laravel,0.1.1,0,0,https://github.com/tonysm/rich-text-laravel-rust,"Rich text for Laravel Rust: Lexxy and Trix content, with attachments"
+2026-12-08T15:43:06.034953Z,pathvector-credentials,0.1.0,0,0,https://github.com/dbrucknr/pathvector,"Validated, redacting credential types shared by the pathvector daemon and client"
+2026-12-08T15:44:22.606343Z,jeffersongoncalves-laravel-rust-cep,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-cep,"Brazilian CEP lookup for Laravel for Rust: BrasilAPI, ViaCEP and AwesomeAPI fallback with caching"
+2026-12-08T15:44:44.007225Z,bald-elf-expression-demand,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T15:44:51.642396Z,bald-elf-lto-diagnostics,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T15:45:03.183025Z,bald-elf-reports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T15:45:17.637755Z,bald-gc-section-scan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T15:45:26.309427Z,bald-gc-why-live,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T15:45:48.641989Z,cortexa-aws-pricing-plan-manager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PRICING-PLAN-MANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T15:47:18.58256Z,lns-guest,0.1.0,0,0,https://github.com/lensapp/lens-sandbox,"Boots one LNS guest: the kernel, the initramfs, the image root, the runtime layer, and the writable layer. Unstable: the API can change in each release."
+2026-12-08T15:50:01.790471Z,bald-gnu-properties,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T15:54:23.356075Z,jeffersongoncalves-laravel-rust-clearbit,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-clearbit,"Clearbit API client for Laravel for Rust: person, company and combined enrichment, Reveal (IP to company), Name to Domain and Prospector"
+2026-12-08T15:56:04.473041Z,cortexa-aws-proton,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS PROTON service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T15:57:14.887366Z,ashare,0.0.1,0,0,https://github.com/miaomiao1992,A股信息查询接口
+2026-12-08T16:00:02.65052Z,gotatun-crypto,0.1.0,0,0,https://github.com/mullvad/gotatun,WireGuard® crypto primites
+2026-12-08T16:00:03.67636Z,gotatun-packet,0.1.0,0,0,https://github.com/mullvad/gotatun,A rust library for parsing IP packets
+2026-12-08T16:00:06.176172Z,gotatun-noise,0.1.0,0,0,https://github.com/mullvad/gotatun,Noise protocol implementation for WireGuard cryptographic handshakes and sessions
+2026-12-08T16:00:50.855233Z,daemn,0.0.0,0,0,https://github.com/zetaloop/daemn,Native local IPC and daemon processes
+2026-12-08T16:01:21.478574Z,cascivo-blitz,0.1.0,0,0,https://github.com/cascivo/cascivo,"Render cascivo .cv text in a native Blitz window, with no browser and no Dioxus"
+2026-12-08T16:02:29.680191Z,pdfium-wasm,0.1.0,0,0,https://github.com/romnn/pdfium-wasm,"pdfium compiled to WebAssembly, run in wasmtime with a memory cap, a deadline and cancellation for every PDF"
+2026-12-08T16:04:22.954895Z,jeffersongoncalves-laravel-rust-cnpj,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-cnpj,"Brazilian CNPJ for Laravel for Rust: numeric and alphanumeric validation, formatting, Minha Receita lookup"
+2026-12-08T16:04:33.200882Z,patch-engine-helper,0.0.1,0,0,https://github.com/HelloWorld-PC/patch-engine,"Small root helper for patch-engine, run as a LaunchDaemon"
+2026-12-08T16:04:33.936265Z,patch-engine-protocol,0.0.1,0,0,https://github.com/HelloWorld-PC/patch-engine,Report format shared by the patch-engine agent and dashboards
+2026-12-08T16:04:36.364467Z,patch-engine-core,0.0.1,0,0,https://github.com/HelloWorld-PC/patch-engine,"OS-agnostic core of patch-engine: catalog, version compare, deferral logic"
+2026-12-08T16:04:38.965378Z,patch-engine,0.0.1,0,0,https://github.com/HelloWorld-PC/patch-engine,"Keep Mac apps up to date from Jamf, with a swiftDialog prompt"
+2026-12-08T16:04:39.751139Z,patch-engine-macos,0.0.1,0,0,https://github.com/HelloWorld-PC/patch-engine,"macOS adapter for patch-engine: signature checks, installs, swiftDialog"
+2026-12-08T16:05:50.710581Z,cortexa-aws-qapps,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS QAPPS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T16:07:51.836041Z,void_plugin_macros,0.1.0,0,0,,Derive and GLSL-embedding macros for VoidVideo plugins
+2026-12-08T16:07:52.376941Z,void_plugin_sys,0.1.0,0,0,,Raw Rust declarations of the VoidVideo plugin C ABI
+2026-12-08T16:07:53.756598Z,void_plugin,0.1.0,0,0,,Rust SDK for writing VoidVideo plugins
+2026-12-08T16:08:38.618376Z,latchet-proto,0.1.0,0,0,https://github.com/latchet-dev/latchet,Wire types and codecs for the Latchet protocol
+2026-12-08T16:09:04.068223Z,latchet-sys,0.1.0,0,0,https://github.com/latchet-dev/latchet,Platform layer for batched UDP I/O and UDP segmentation offload
+2026-12-08T16:09:22.163837Z,bald-icf-unwind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T16:09:37.031883Z,latchet-audit,0.1.0,0,0,https://github.com/latchet-dev/latchet,Transparency log formats for the Latchet approval log: RFC 6962 Merkle trees and C2SP checkpoints
+2026-12-08T16:10:03.988153Z,bald-resolve-symver,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T16:10:17.143627Z,latchet-policy,0.1.0,0,0,https://github.com/latchet-dev/latchet,"Policy validation, compilation and explanation for Latchet networks"
+2026-12-08T16:10:56.373342Z,latchet-tun,0.1.0,0,0,https://github.com/latchet-dev/latchet,Device independent IP packet handling for Latchet TUN mode
+2026-12-08T16:11:04.907807Z,corin-macros,1.0.0,0,0,https://github.com/yun1091724578/corin,Corin 插件声明过程宏：service / service_impl / events / plugin / config（M6）
+2026-12-08T16:14:18.13801Z,corin-core,1.0.0,0,0,https://github.com/yun1091724578/corin,Corin 零 unsafe 内核：服务容器 + epoch 驱动的 fiber 生命周期 + 可逆 effect + 统一治理与结构化错误
+2026-12-08T16:14:22.721923Z,jeffersongoncalves-laravel-rust-convertkit,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-convertkit,"ConvertKit (Kit) API v3 client for Laravel for Rust: subscribers, forms, sequences, tags and broadcasts"
+2026-12-08T16:15:09.316492Z,corin-process,1.0.0,0,0,https://github.com/yun1091724578/corin,"Out-of-process Tier-3 supervised subprocess carrier for Corin (NDJSON stdio, OS process-tree & resource-limit isolation, zero core changes)"
+2026-12-08T16:15:52.677506Z,cortexa-aws-qbusiness,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS QBUSINESS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T16:16:22.27508Z,corin,1.0.0,0,0,https://github.com/yun1091724578/corin,Corin 插件 SDK 门面：typed 服务/事件/配置的过程宏与运行时胶水（M6）
+2026-12-08T16:17:45.868013Z,vexrs-core,0.1.0,0,0,https://github.com/askgui/Vexrs,"Core types for Vexrs, Verified EXposure Rules for Services: roles, actors, authorized state, tenant scope, and typed IDs"
+2026-12-08T16:17:53.250141Z,vexrs-policy,0.1.0,0,0,https://github.com/askgui/Vexrs,"Exposure-rule model and static invariants (I1-I13) for Vexrs, Verified EXposure Rules for Services: validation, reporting, and offline explain"
+2026-12-08T16:17:58.618858Z,laravel-rust-leptos,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-leptos,"Leptos SSR, islands, server functions, and routing for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-08T16:18:01.560476Z,vexrs-errors-derive,0.1.0,0,0,https://github.com/askgui/Vexrs,Proc-macro #[derive(VexrsError)] enforcing gRPC codes and static public error messages
+2026-12-08T16:18:15.154179Z,vexrs-errors,0.1.0,0,0,https://github.com/askgui/Vexrs,Typed gRPC error codes and non-leaking public error messages for Vexrs
+2026-12-08T16:18:34.727639Z,vexrs-build,0.1.0,0,0,https://github.com/askgui/Vexrs,"build.rs helper for Vexrs: compiles .proto files via protoc, reads exposure rules, and fails the build on invariants"
