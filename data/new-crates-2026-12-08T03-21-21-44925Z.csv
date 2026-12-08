@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T02:21:39.768661Z,ffcrate-application,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Application identity and installed build metadata
+2026-12-08T02:24:17.476195Z,petunia-zarr,0.1.2,0,0,https://github.com/ymvk/petunia,"Zarr v2 and v3 arrays for petunia: metadata, chunk keys, codecs and region reads over a store, with sharding."
+2026-12-08T02:26:11.608157Z,aegis-gitops-adapters,0.2.1,0,0,https://github.com/jaoppb/aegis,"Aegis adapters: Docker, git, SOPS, Tailscale and HTTP implementations of the application ports"
+2026-12-08T02:26:56.429989Z,aegis-gitops-agent,0.2.1,0,0,https://github.com/jaoppb/aegis,The Aegis per-host agent: applies Docker Compose stacks on its host
+2026-12-08T02:27:04.507169Z,aegis-gitops-controller,0.2.1,0,0,https://github.com/jaoppb/aegis,The Aegis controller: reconciles Docker Compose stacks from git across hosts
+2026-12-08T02:27:19.456115Z,ricemath-ht-hx,0.1.0,0,0,https://github.com/ricemath/ricemath-ht-hx-rust,"Heat exchanger calculations: effectiveness-NTU, counterflow, parallel flow, shell-and-tube, crossflow, LMTD correction factor, heat duty and outlet temperatures; f32/f64, no_std."
+2026-12-08T02:27:59.427584Z,aegis-gitops,0.2.1,0,0,https://github.com/jaoppb/aegis,The aegis command line: GitOps for Docker Compose stacks
+2026-12-08T02:29:59.584025Z,bald-script,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:31:41.010313Z,ffcrate-blob,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Blob, MIME types and bounded binary reads"
+2026-12-08T02:33:55.10477Z,rlobkit-location,0.8.12,0,0,https://github.com/mlm-games/rlobkit,Partially cross-platform file-picking toolkit
+2026-12-08T02:34:04.265933Z,jq-rust,0.1.1,0,0,https://github.com/jeffersongoncalves/jq-rust,"A jq that just works on Windows: single native jq.exe, jq-compatible flags and exit codes, built on the jaq engine."
+2026-12-08T02:34:16.922817Z,petunia-ome-zarr,0.1.2,0,0,https://github.com/ymvk/petunia,Self-contained reader for OME-Zarr (NGFF) histology images.
+2026-12-08T02:35:49.204423Z,blincs-verify,0.0.0,0,0,https://github.com/servil-software-factory/blincs,"Standalone #![no_std], zero-alloc, zero-ROM-table verifier for BLINCS-128 (PID = 0x60) signatures."
+2026-12-08T02:35:51.807124Z,blincs,0.0.0,0,0,https://github.com/servil-software-factory/blincs,BLINCS-128 (PID = 0x60): stateless hash-based post-quantum signatures on standard BLAKE3.
+2026-12-08T02:37:18.113455Z,ricemath-interp,0.1.0,0,0,https://github.com/ricemath/ricemath-interp-rust,"Rust interpolation: linear and cubic splines, monotone PCHIP, Akima, makima, bilinear and bicubic grids, derivatives and integrals; f32/f64, no_std, no allocation."
+2026-12-08T02:40:00.793614Z,bald-args-elf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T02:40:02.854884Z,mycelium-adapters,0.1.0,0,0,https://github.com/savageAZfck/mycelium,"On-device continual learning for sovereign organisms: grow, prove, trial, graft, roll back"
+2026-12-08T02:41:41.430607Z,ffcrate-constants,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Typed build and host constants
+2026-12-08T02:43:51.378438Z,elmforge-elm,0.1.0,0,0,https://github.com/mgramigna/elmforge,ELM wire types generated from the reference translator's ELM schemas.
+2026-12-08T02:43:53.122134Z,elmforge,0.1.0,0,0,https://github.com/mgramigna/elmforge,"Pure CQL-to-ELM compiler core: no filesystem or network access, builds for wasm32."
+2026-12-08T02:43:55.017247Z,elmforge-cli,0.1.0,0,0,https://github.com/mgramigna/elmforge,Command-line front end for the Elmforge CQL-to-ELM compiler.
+2026-12-08T02:44:17.472115Z,petunia-zvi,0.1.2,0,0,https://github.com/ymvk/petunia,"Self-contained reader for Zeiss ZVI multi-channel, Z-stack and mosaic microscopy images."
+2026-12-08T02:47:18.023821Z,ricemath-knots,0.1.0,0,0,https://github.com/ricemath/ricemath-knots-rust,"Exact knot and braid invariants in Rust: Jones, Alexander, Conway and HOMFLY-PT polynomials, Kauffman bracket, Fox colorings and Dehornoy order. No allocation; no_std. Static limits, checked integers."
+2026-12-08T02:51:40.499176Z,recommend,0.0.1,0,0,https://github.com/BenjaminLucier/recommend,Recommender systems for Rust.
+2026-12-08T02:51:45.511715Z,ffcrate-db,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Composable typed queries and a first-party SQLite driver
+2026-12-08T02:54:17.437141Z,petunia-cli,0.1.2,0,0,https://github.com/ymvk/petunia,Command-line interface for petunia: convert / inspect whole-slide images.
+2026-12-08T02:57:18.616691Z,ricemath-lindblad,0.1.0,0,0,https://github.com/ricemath/ricemath-lindblad-rust,"Lindblad master equation for open quantum systems: Liouvillian evolution, RK4, Dormand-Prince, steady states and quantum jump trajectories; f32, f64 and no_std without allocation."
+2026-12-08T03:00:45.083318Z,econfri-core,0.1.0,0,0,https://github.com/nexustech-au/cloud-smtp,"ECONFRI (economic friction for SMTP): payment tokens, gate pricing, signed payment requests (PKCE + JWS), receiver policy records, and x402 / RFC 9421 helpers. Pure logic, no I/O."
+2026-12-08T03:01:40.057844Z,ffcrate-diagnostics,0.9.0,0,0,https://github.com/ffcrate/ffcrate,Bounded local release diagnostics and recovery reports
+2026-12-08T03:02:07.065153Z,laravel-rust-activecampaign,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-activecampaign,"ActiveCampaign API v3 client for Laravel for Rust: contacts, lists, tags, deals, pipelines, campaigns, automations, webhooks and users"
+2026-12-08T03:02:24.380876Z,jg-laravel-rust-admin,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-admin,"Ready-made Admin model for Laravel for Rust: admins table, an admin session guard beside the user one, and a cached count"
+2026-12-08T03:02:28.707102Z,laravel-rust-adobe-analytics,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-adobe-analytics,"Adobe Analytics 2.0 API client for Laravel for Rust: report suites, dimensions, metrics, segments and reports, with cached OAuth server-to-server tokens"
+2026-12-08T03:02:33.040328Z,laravel-rust-ahrefs,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-ahrefs,"Ahrefs API v3 client for Laravel for Rust: domain rating, backlinks, referring domains, organic keywords, top pages, keyword overview and suggestions, SERP overview"
+2026-12-08T03:02:37.43206Z,laravel-rust-apollo,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-apollo,"Apollo.io API client for Laravel for Rust: people and company search, person enrichment (single and bulk) and company enrichment"
+2026-12-08T03:03:09.596585Z,rupirate-medialibrary,0.2.0,0,0,https://github.com/SaadMajeed565/rupirate,"Attach files and image conversions to models, for Laravel Rust. A port of spatie/laravel-medialibrary."
+2026-12-08T03:03:21.665029Z,bald-script-wrap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T03:03:36.646814Z,bald-args-implicit-directives,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T03:04:21.031999Z,laravel-rust-autentique,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-autentique,"Autentique e-signature GraphQL client for Laravel for Rust: documents, signers, links, folders and signed webhooks"
+2026-12-08T03:07:17.802918Z,ricemath-materials-optical,0.1.0,0,0,https://github.com/ricemath/ricemath-materials-optical-rust,"Optical refractive index and complex permittivity: Sellmeier, Cauchy, Conrady, Herzberger, Drude, Lorentz and Brendel-Bormann models for f32, f64 and no_std."
+2026-12-08T03:09:58.925919Z,bald-args-ordering-fragment,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T03:10:43.657985Z,cloacina-tabular,0.13.0,0,0,https://github.com/colliery-io/cloacina,Writes rows to Parquet or CSV files for cloacina providers.
+2026-12-08T03:11:40.483326Z,ffcrate-media-stream,0.9.0,0,0,https://github.com/ffcrate/ffcrate,"Shared camera, display, PCM and recording requests across FFCrate hosts"
+2026-12-08T03:12:17.832691Z,routerai-xfce-monitor,1.0.1,0,0,https://github.com/smartlegionlab/routerai-xfce-monitor-rs,"XFCE genmon panel widget showing the RouterAI API key daily limit, spend and remaining balance"
+2026-12-08T03:12:34.311166Z,vantage-kafka,0.1.0,0,0,https://github.com/romaninsh/vantage,"Kafka topics as Vantage tables: insert produces JSON, workflows consume through share groups — incubating"
+2026-12-08T03:14:22.211201Z,laravel-rust-auto-translate,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-auto-translate,"Machine translation for Laravel for Rust through MyMemory (free, no key): protected terms and code kept verbatim, long text sent sentence by sentence, quota errors with retry time, cached results"
+2026-12-08T03:14:31.210123Z,optuna-rs,0.1.0,0,0,https://github.com/Allluminum/optuna-rs,"Unofficial pure-Rust port of Optuna's samplers (TPE, CMA-ES, GP, NSGA-II/MOTPE) with an ask/tell Study API; TPE verified against Python Optuna 4.9 oracle values"
+2026-12-08T03:16:29.594575Z,latticegate-dit,0.1.1,0,0,https://github.com/BetaBots-LLC/latticegate,Data-independent timing on AArch64: a guard that sets the DIT bit of the processor state around an operation on secret data and restores it afterwards. Does nothing on other architectures. Unaudited.
+2026-12-08T03:16:58.330088Z,reqsleuth,0.1.3,0,0,https://github.com/YOUR_GITHUB_USER/reqsleuth,"Fast CLI that scans Python projects, separates stdlib / local / third-party imports and generates requirements.txt"
+2026-12-08T03:17:18.397157Z,ricemath-mie,0.1.0,0,0,https://github.com/ricemath/ricemath-mie-rust,"Mie scattering by homogeneous spheres: coefficients, extinction, scattering, absorption, amplitudes, Mueller matrix, phase function, and Rayleigh limits. f32/f64, no_std, no allocation."
+2026-12-08T03:20:05.133981Z,bald-args-output-mode,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
