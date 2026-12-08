@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T16:19:31.194217Z,omp-streamer,0.1.0,0,0,https://github.com/Sreyas-Sreelal/streamer-rs,Native Rust streamer library for open.mp (omprs)
+2026-12-08T16:20:09.86397Z,bald-input-window-proof,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T16:20:37.171903Z,strelton,0.0.1,0,0,https://github.com/strelton/strelton,Placeholder release. Error tracking and application monitoring.
+2026-12-08T16:21:39.108683Z,latchet-core,0.1.0,0,0,https://github.com/latchet-dev/latchet,"Node runtime for Latchet: control client, path layer, sessions, services"
+2026-12-08T16:24:23.686842Z,jeffersongoncalves-laravel-rust-created-by,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-created-by,"Track which user created, updated, deleted or restored a model in Laravel for Rust"
+2026-12-08T16:25:59.079072Z,cortexa-aws-qconnect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS QCONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T16:29:43.797523Z,androidforge-schemas,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,Embedded JSON Schemas for AndroidForge command results
+2026-12-08T16:29:50.350205Z,androidforge-process,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"Bounded, UTF-8-safe external process execution for AndroidForge"
+2026-12-08T16:29:59.650218Z,bald-layout-common-storage,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T16:30:04.695407Z,androidforge-core,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"Core configuration, errors, sessions, artifacts and run reports for AndroidForge"
+2026-12-08T16:30:14.547757Z,androidforge-adb,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"ADB discovery, parsing and bounded command execution for AndroidForge"
+2026-12-08T16:30:23.23384Z,androidforge-emulator,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,Android emulator and AVD lifecycle management for AndroidForge
+2026-12-08T16:30:43.048414Z,androidforge-ui,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"UI hierarchy parsing, semantic selectors and interaction for AndroidForge"
+2026-12-08T16:32:11.874025Z,latchet,0.1.0,0,0,https://github.com/latchet-dev/latchet,"Rust SDK for Latchet: private, end-to-end encrypted networking for apps and agents"
+2026-12-08T16:34:23.298747Z,jeffersongoncalves-laravel-rust-customer-io,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-customer-io,"Customer.io client for Laravel for Rust: Track API (identify, events) and App API (campaigns, transactional email)"
+2026-12-08T16:37:06.067656Z,cortexa-aws-quicksight,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS QUICKSIGHT service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T16:39:24.50556Z,vexrs-store,0.1.0,0,0,https://github.com/askgui/Vexrs,Opt-in persistence isolation helpers using TenantScope and Postgres RLS statements
+2026-12-08T16:39:33.370686Z,vexrs-outbox,0.1.0,0,0,https://github.com/askgui/Vexrs,Opt-in transactional outbox and HMAC-SHA256 signed JobContext propagation for Vexrs
+2026-12-08T16:40:01.966791Z,bald-layout-dyn-common,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T16:42:44.306647Z,latchet-control,0.1.0,0,0,https://github.com/latchet-dev/latchet,Latchet control channel server
+2026-12-08T16:43:03.384674Z,pointcloud-rs,0.1.0,0,0,https://github.com/3D-Geodata-Academy/pointcloud-rs,"Fast, lightweight point cloud IO and processing for Rust: LAS, PLY, XYZ, bounds, voxel down-sampling, normals."
+2026-12-08T16:43:11.891745Z,voidvideo-plugin-macros,0.1.0,0,0,,Derive and GLSL-embedding macros for VoidVideo plugins
+2026-12-08T16:43:12.542186Z,voidvideo-plugin-sys,0.1.0,0,0,,Raw Rust declarations of the VoidVideo plugin C ABI
+2026-12-08T16:43:14.734185Z,voidvideo-plugin,0.1.0,0,0,,Rust SDK for writing VoidVideo plugins
+2026-12-08T16:44:23.546804Z,jeffersongoncalves-laravel-rust-dataforseo,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-dataforseo,"DataForSEO v3 API client (SERP, keywords, backlinks, on-page, Labs) for Laravel for Rust."
+2026-12-08T16:45:47.19086Z,cortexa-aws-ram,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RAM service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T16:47:47.824826Z,nsh-sqlite,0.1.0,0,0,https://github.com/honsunrise/nsh-sqlite,Reusable Native Shell module (nshm) for SQLite with selectable official SQLite (rusqlite) and Turso (pure-Rust) backends
+2026-12-08T16:50:10.046402Z,bald-layout-dyn-loader,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T16:53:28.101079Z,latchet-ffi,0.1.0,0,0,https://github.com/latchet-dev/latchet,C ABI for the Latchet SDK
+2026-12-08T16:54:21.636487Z,jeffersongoncalves-laravel-rust-demio,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-demio,"Demio API v1 client for Laravel for Rust: webinar events and dates, registrations and participants"
+2026-12-08T16:55:42.93722Z,cortexa-aws-rbin,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RBIN service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T16:56:34.434169Z,vexrs-server,0.1.0,0,0,https://github.com/askgui/Vexrs,"Tonic/Tower server gate for Vexrs: authentication, exposure-rule enforcement, context resolution, and boot-time verification"
+2026-12-08T16:57:53.121852Z,vexrs-testing,0.1.0,0,0,https://github.com/askgui/Vexrs,"Security test harness, policy sweep, and tenant isolation assertions for Vexrs"
+2026-12-08T16:58:03.542966Z,sqlang-core,0.2.0,0,0,https://github.com/vitalics/sqlang,SQL query engine and source refactoring core for SQL-lang
+2026-12-08T16:58:11.722795Z,sqlang-lang-js,0.2.0,0,0,https://github.com/vitalics/sqlang,JavaScript and TypeScript backend for SQL-lang
+2026-12-08T16:58:18.059473Z,sqlang-lang-py,0.2.0,0,0,https://github.com/vitalics/sqlang,Python backend for SQL-lang
+2026-12-08T16:58:24.111521Z,sqlang-lang-rust,0.2.0,0,0,https://github.com/vitalics/sqlang,Rust backend for SQL-lang
+2026-12-08T16:58:28.278Z,sqlang-lang-go,0.2.0,0,0,https://github.com/vitalics/sqlang,Go backend for SQL-lang
+2026-12-08T17:02:45.708666Z,sqlang-lang-csharp,0.2.0,0,0,https://github.com/vitalics/sqlang,C# backend for SQL-lang
+2026-12-08T17:03:57.18968Z,noruma-llm,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Vendor-neutral LLM message model and Anthropic/OpenAI/Codex providers for noruma
+2026-12-08T17:04:23.15568Z,jeffersongoncalves-laravel-rust-discord-logger,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-discord-logger,"Send Laravel for Rust logs to Discord: deduplication, grouping, rate limiting, redaction, background delivery."
+2026-12-08T17:04:24.29645Z,noruma-auth,0.2.0,0,0,https://github.com/bitbytelabio/noruma,"Multi-account OAuth pool, quota tracking, ranking, and rotation for Claude Code Max and OpenAI Codex"
+2026-12-08T17:04:51.690913Z,noruma-auth-gateway,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Multi-account OAuth HTTP gateway and CLI for Claude Code Max and OpenAI Codex
+2026-12-08T17:04:57.574938Z,noruma-compaction,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Conversation compaction and summarization for noruma
+2026-12-08T17:05:06.012214Z,noruma-noa,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Model-driven context-compression engine (NOA) for noruma
+2026-12-08T17:05:34.600064Z,chow,0.5.0,0,0,https://github.com/david-engelmann/chow,"Decide when to trust, verify, or block agent actions using tiered verification thresholds and spot audits"
+2026-12-08T17:05:36.43888Z,wald,0.4.0,0,0,https://github.com/david-engelmann/wald,Early stopping for AI evals and drift monitors using anytime-valid sequential e-processes
+2026-12-08T17:05:38.700771Z,brierbook,0.4.0,0,0,https://github.com/david-engelmann/brierbook,"Aggregate AI judge scores using Brier scoring, correlation discounting, and Bayesian Truth Serum"
+2026-12-08T17:05:40.632267Z,kantor,0.4.0,0,0,https://github.com/david-engelmann/kantor,"Pack high-value chunks into an LLM context budget using shadow pricing, dependency closure, and deduplication"
+2026-12-08T17:05:42.548655Z,deror,0.4.0,0,0,https://github.com/david-engelmann/deror,"Schedule shared locks across AI agents using karma credits, stable matching, and deadlock cycle netting"
+2026-12-08T17:05:54.846784Z,cortexa-aws-rds,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RDS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T17:08:05.522209Z,androidforge-app,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"Application, APK and package management for AndroidForge"
+2026-12-08T17:08:16.866406Z,androidforge-diagnostics,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"Logcat, dumpsys, capture and evidence collection for AndroidForge"
+2026-12-08T17:08:22.115866Z,vexrs-store-postgres,0.1.0,0,0,https://github.com/askgui/Vexrs,Postgres Row-Level Security (RLS) transaction adapter using sqlx and TenantScope for Vexrs
+2026-12-08T17:08:29.561549Z,androidforge-automation,1.1.1,0,0,https://github.com/JuggyBob/AndroidForge,"Fixtures, hooks, conformance, Maestro and external command orchestration for AndroidForge"
+2026-12-08T17:09:57.888165Z,noruma-permission,0.2.0,0,0,https://github.com/bitbytelabio/noruma,Tool permission evaluation pipeline for noruma
+2026-12-08T17:10:12.989287Z,zizz,0.1.0,0,0,https://github.com/SciaRook/zizz,A sleep command you can watch
+2026-12-08T17:11:10.939797Z,laravel-flutterwave,0.1.0,0,0,https://github.com/sadorect/laravel-flutterwave,"Flutterwave payments, refunds and signed webhooks for Laravel Rust."
+2026-12-08T17:13:10.709062Z,bitcoindtop,0.7.0,0,0,https://github.com/lazypapibara/bitcoindtop,A TUI dashboard for a Bitcoin Core node
+2026-12-08T17:13:43.546464Z,sqlang-lang-java,0.2.0,0,0,https://github.com/vitalics/sqlang,Java backend for SQL-lang
+2026-12-08T17:14:08.613264Z,libsocks,0.1.0,0,0,https://github.com/edengates/libsocks,A collection of SOCKS extensions for libev that make use with proxies easier
+2026-12-08T17:14:23.432088Z,jeffersongoncalves-laravel-rust-dub,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-dub,"Dub.co API client for Laravel for Rust: short links (create, list, info, update, delete, bulk) and click analytics by country and device"
+2026-12-08T17:14:50.63648Z,tisket-cli,0.1.0,0,0,,"Command-line client for Tisket (tisket.com): sign in, list your projects, read tickets and files."
+2026-12-08T17:14:58.955912Z,pigou,0.4.0,0,0,https://github.com/david-engelmann/pigou,Prevent 429 retry storms across AI agent fleets using priority admission and dynamic congestion pricing
+2026-12-08T17:15:44.891272Z,cortexa-aws-rds-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RDS-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T17:17:02.989385Z,weitzman,0.4.0,0,0,https://github.com/david-engelmann/weitzman,Order model and tool calls and stop early using Weitzman's Pandora's Box reservation prices
+2026-12-08T17:17:58.237748Z,vexrs-store-redis,0.1.0,0,0,https://github.com/askgui/Vexrs,"Optional shared Redis backend for Vexrs: IdempotencyStore, RateLimiter, RoleCache, and ReplayGuard"
