@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T09:19:47.80493Z,kinet-platform,0.0.1,0,0,https://github.com/overtrue/kinet,"Window surfaces, hardware buffers and platform integration for Kinet."
+2026-12-08T09:20:15.792923Z,bald-input-dedup,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:20:38.851633Z,yori-install-folders,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"When an install of Yori is a trial install, and whether its folders keep clear of the person's real ones: one rule for every program that installs Yori."
+2026-12-08T09:20:56.56514Z,yori-proto,0.1.0,0,0,https://github.com/yori-project/yori-daemon,The wire protocol between yori clients and the yori daemon.
+2026-12-08T09:20:59.799572Z,yori-scenario-macros,0.1.0,0,0,https://github.com/yori-project/yori-daemon,The #[scenario] attribute that registers a scenario with the yori-scenario harness.
+2026-12-08T09:21:02.662083Z,yori-version,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"The version every build of Yori says: its release version, its commit, and whether the release pipeline built it."
+2026-12-08T09:21:07.997886Z,yori-vt,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"Yori's terminal core: a safe wrapper over libghostty-vt (parse, resize and reflow, screen text, redraw, render state, input encoding)."
+2026-12-08T09:22:07.183837Z,unire,0.1.1,0,0,https://github.com/taquangtrung/unire,"A pure-Rust regex engine with lookaround and back-references that never hangs: Oniguruma's syntax today, more dialects planned."
+2026-12-08T09:22:59.569415Z,prds,0.1.0,0,0,https://github.com/zjurelinac/prds,Probabilistic data structures library
+2026-12-08T09:24:24.576433Z,laravel-rust-gdpr-consent,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-consent,"GDPR consent for Laravel for Rust: append-only consent ledger, a banner endpoint for visitors and users, and claiming a visitor's choices at login"
+2026-12-08T09:25:02.16328Z,yori-net,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"A machine's identity (its device key, fingerprints and the trust store of who may connect) and the QUIC transport between machines."
+2026-12-08T09:25:40.182941Z,rupirate-image-optimizer,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Optimize images via CLI tools (jpegoptim, pngquant, gifsicle, svgo)."
+2026-12-08T09:25:53.323908Z,cortexa-aws-networkmanager,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NETWORKMANAGER service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T09:28:24.638982Z,sis-service,0.1.0,0,0,https://github.com/mamon-t/si-service,Rule-based message routing engine for RabbitMQ with JSON/YAML rule definitions
+2026-12-08T09:29:56.543097Z,kinet-text,0.0.1,0,0,https://github.com/overtrue/kinet,"Font access, glyph outlines, metrics and glyph runs for Kinet."
+2026-12-08T09:30:20.854155Z,bald-input-groups,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:32:38.938366Z,tower-form-login,0.0.1,0,0,https://github.com/Jankbyte/tower-http-access,Framework-independent form login endpoint service for Tower
+2026-12-08T09:34:23.095382Z,laravel-rust-gdpr-records,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-records,"GDPR records of processing activities (Art. 30) for Laravel for Rust: controller, EU representative, DPO, activities joined with declared personal data, a ROPA command and a privacy notice in English…"
+2026-12-08T09:35:02.372751Z,yori-chat,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"A chat: an end-to-end encrypted group of devices (MLS, RFC 9420), its keys, its rules and its messages. Deciding only: no network, no files."
+2026-12-08T09:35:13.169615Z,spacelab-scenario,0.4.0,0,0,https://github.com/SpaceDataLab/spacelab,"Mission-feasibility scenarios: a key = value study file, its reader and writer, and a deterministic runner whose every number carries its kind."
+2026-12-08T09:35:39.224787Z,batchplan-data,0.19.0,0,0,https://github.com/natsuku-lab/batchplan,"Training data from batchplan's plans: reaches with recoveries, pick-and-place, two-arm handovers and reset states, as NumPy arrays or LeRobot v3.0 datasets"
+2026-12-08T09:35:40.468479Z,cortexa-aws-networkmonitor,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NETWORKMONITOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T09:35:47.304361Z,saola-native,0.1.0,0,0,https://github.com/saolabs/saola-native,"Saola for Tauri apps: login tokens in the OS keychain (macOS, iOS, Windows, Linux) and the Android Keystore"
+2026-12-08T09:37:30.514441Z,rhs-cli,0.1.0,0,0,https://github.com/aodihis/rhs,Keep project secrets out of files
+2026-12-08T09:38:15.579257Z,rpn-rs,0.1.1,0,0,https://github.com/theHausdorffMetric/rpn-rs,A Reverse Polish Notation calculator with exact fractions and arbitrary-precision decimals
+2026-12-08T09:39:03.167928Z,rupirate-ssl-certificate,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,Fetch and validate SSL certificates for a host.
+2026-12-08T09:39:56.571942Z,kinet-scene,0.0.1,0,0,https://github.com/overtrue/kinet,"Scene IR, pictures, persistent storage, diff-derived damage and spatial index for Kinet."
+2026-12-08T09:40:22.852781Z,bald-input-patch-spans,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:41:45.590988Z,ofdmanager-core,0.5.1,0,0,https://github.com/feuvan/ofdmanager,"Portable pure-Rust OFD (GB/T 33190-2016) parser, renderer, text extractor, and SM2/RSA/SES/CMS/CRL signature verifier."
+2026-12-08T09:41:47.016252Z,ofdmanager-pdf,0.5.1,0,0,https://github.com/feuvan/ofdmanager,Streaming searchable PDF and verification audit report generator for OFD (GB/T 33190) documents.
+2026-12-08T09:41:47.659283Z,ofdmanager-trust,0.5.1,0,0,https://github.com/feuvan/ofdmanager,"Tamper-resistant OFD trust store and official NRCAC/ChinaTax root CA, operating CA, and CRL synchronization."
+2026-12-08T09:41:49.007173Z,ofdmanager-cli,0.5.1,0,0,https://github.com/feuvan/ofdmanager,"Command-line toolkit to inspect, extract text, render, verify SM2/RSA signatures, and convert OFD (GB/T 33190) files."
+2026-12-08T09:42:11.17664Z,rhythm-units,0.1.1,0,0,https://github.com/chethandvg/rhythm-units,"Period, frequency and bpm conversions, with Lean 4 proofs that speeding time up scales every frequency by the same factor and keeps every ratio."
+2026-12-08T09:44:23.898779Z,laravel-rust-gdpr-dpia,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia,"GDPR data protection impact assessments (DPIA, Art. 35) for Laravel for Rust: scored risks with LINDDUN threats, residual risk and Art. 36 prior consultation, approval, periodic review and candidates…"
+2026-12-08T09:45:01.242456Z,yori-relay-client,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"A machine's end of the relay protocol: reach a relay over QUIC or TLS on TCP, prove a key, listen or dial, follow the machine's networks and take a connection over."
+2026-12-08T09:45:08.287915Z,syntactic-grammars,0.1.0,0,0,https://github.com/taquangtrung/syntactic,"VS Code's TextMate grammars, and those of languages it has none for, under permissive licenses, bundled for Syntactic."
+2026-12-08T09:45:15.375859Z,syntactic,0.1.0,0,0,https://github.com/taquangtrung/syntactic,"Unified syntax highlighting: TextMate and tree-sitter grammars, one set of highlight names."
+2026-12-08T09:45:43.476429Z,cortexa-aws-notifications,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NOTIFICATIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T09:47:38.414935Z,golden-vectors,0.1.1,0,0,https://github.com/chethandvg/evidence-kernel,Run shared JSON golden vectors (golden-vectors@1) against a Rust implementation.
+2026-12-08T09:50:05.488754Z,kinet-raster,0.0.1,0,0,https://github.com/overtrue/kinet,CPU rasterization kernels and the deterministic reference renderer for Kinet.
+2026-12-08T09:50:06.489453Z,zigbee2mqtt-rs-derive,0.1.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,Derive macros of zigbee2mqtt-rs (settings overridden by ZIGBEE2MQTT_CONFIG_* variables)
+2026-12-08T09:50:34.222886Z,ergol_macros,0.2.0-beta.1,0,0,https://github.com/polymny/ergol,Procedural macros for ergol
+2026-12-08T09:51:44.968458Z,rupirate-feed,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"RSS, Atom and JSON feeds for Laravel Rust. A port of spatie/laravel-feed."
+2026-12-08T09:52:49.488432Z,signal-core,0.1.1,0,0,https://github.com/chethandvg/signal-core,"Oscillators, envelopes, noise, filters, reverb and WAV I/O in Rust for Python and WebAssembly, with Lean 4 proofs about the moving-average filter and aliasing."
+2026-12-08T09:53:13.180092Z,learnkit,0.1.0,0,0,https://github.com/Mahmutcano/learnkit,"scikit-learn style machine learning for Rust: pipelines, preprocessing, model selection and metrics with one consistent API"
+2026-12-08T09:54:25.330468Z,laravel-rust-gdpr-dsar,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-dsar,"GDPR data subject requests (Arts. 15-22) for Laravel for Rust: open, verify, fulfil access/portability exports and erasure, one-month deadline with extension, overdue checks"
+2026-12-08T09:54:31.073621Z,vexil-proxy,0.1.0,0,0,https://github.com/Mahmutcano/vexil,"Self-hosted reverse proxy that verifies AI agents (Web Bot Auth / RFC 9421), catches spoofed crawlers and traps scrapers"
+2026-12-08T09:55:01.122891Z,yori-release,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"Yori's published releases: where they are, fetching one, and checking it against a release key."
+2026-12-08T09:55:42.590598Z,cortexa-aws-notificationscontacts,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NOTIFICATIONSCONTACTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T09:59:11.401512Z,sakanacode,0.1.0,0,0,,placeholder for the friends of sea.
+2026-12-08T09:59:36.880442Z,sakanacode-core,0.1.0,0,0,,placeholder for the friends of sea.
+2026-12-08T09:59:46.133572Z,bald-wasm-memory-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T09:59:53.72921Z,bald-wasm-output-kind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T10:00:06.102184Z,kinet-render,0.0.1,0,0,https://github.com/overtrue/kinet,"Render graph, tile cache, effects and compositor for Kinet."
+2026-12-08T10:04:05.130578Z,pitch-math,0.1.2,0,0,https://github.com/chethandvg/pitch-math,"Equal temperament, cents and octave folding, with a Lean 4 proof that every frequency folds into exactly one octave."
+2026-12-08T10:04:19.567863Z,biological-rhythms-dataset,0.1.2,0,0,https://github.com/chethandvg/biological-rhythms-dataset,"Measured frequencies and timings of early life, from sperm tail beat to embryonic heart rate, each value with its species, method and DOI."
+2026-12-08T10:04:23.76476Z,laravel-rust-gdpr-retention,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-retention,"GDPR retention (Art. 5(1)(e), storage limitation) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore"
+2026-12-08T10:04:39.032612Z,dynamics-core,0.1.1,0,0,https://github.com/chethandvg/dynamics-core,"Leaky integrators and periodic pulses, with Lean 4 proofs of when repeated pulses add up and when they are forgotten."
+2026-12-08T10:05:01.668102Z,yori-client,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"The app's and `yori attach`'s only way to a daemon: sessions, terminals, attaching, control and events, in Yori's own types."
+2026-12-08T10:05:52.23426Z,cortexa-aws-nova-act,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS NOVA-ACT service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T10:06:54.325974Z,inkcore-mlua-sys,0.13.0,0,0,https://github.com/ermakov-oleg/inkemu,Internal crate of inkemu: mlua-sys 0.13.0 and lua-src 551.0.2 (by Aleksandr Orlenko) with Lua 5.5.1 built with 32-bit integers and floats
+2026-12-08T10:07:02.016966Z,inkcore-mlua,0.12.2,0,0,https://github.com/ermakov-oleg/inkemu,Internal crate of inkemu: mlua 0.12.2 (by Aleksandr Orlenko and the rlua authors) for Lua 5.5 with 32-bit integers and floats
+2026-12-08T10:07:13.170219Z,inkcore,0.3.0,0,0,https://github.com/ermakov-oleg/inkemu,"Core of inkemu: the Xteink X4 Pro InkApp Lua host (Lua 5.5 with 32-bit numbers), drawing and input"
+2026-12-08T10:07:31.683356Z,inkemu,0.3.0,0,0,https://github.com/ermakov-oleg/inkemu,"Emulator of the Xteink X4 Pro InkApp Lua host: CLI, browser window, step daemon and MCP server"
+2026-12-08T10:09:59.377081Z,bald-wasm-unresolved,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T10:10:07.73092Z,kinet-canvas,0.0.1,0,0,https://github.com/overtrue/kinet,"Immediate-mode canvas, surfaces and rendering context for Kinet."
+2026-12-08T10:13:13.759655Z,audio-safety-math,0.1.1,0,0,https://github.com/chethandvg/audio-safety-math,"Decibel arithmetic, noise-dose rules and loudness metering in Rust, Python and WebAssembly, with Lean 4 proofs of the dose rule."
+2026-12-08T10:13:53.254165Z,cmm-core,0.1.0,0,0,https://github.com/dylanler/cmm-rs,"Optimized Rust implementation of Continuous Memory Machines (CMM), Plastic CTM, and Unified Plastic-CMM"
+2026-12-08T10:13:56.103556Z,cmm-memory,0.1.0,0,0,https://github.com/dylanler/cmm-rs,Plug-and-play continuous agent memory engine powered by Plastic-CMM
+2026-12-08T10:13:59.252057Z,cmm-mcp,0.1.0,0,0,https://github.com/dylanler/cmm-rs,"MCP server (stdio JSON-RPC 2.0), HTTP bridge, and harness auto-configurator for Claude Code, Codex, T3 Code, Antigravity, and Cursor"
+2026-12-08T10:14:02.479466Z,cmm-cli,0.1.0,0,0,https://github.com/dylanler/cmm-rs,CLI and MCP server binary (cmm) for Continuous Memory Machines
+2026-12-08T10:14:05.031457Z,cmm-eval,0.1.0,0,0,https://github.com/dylanler/cmm-rs,"Comprehensive research, agentic memory, and performance evaluation suite for cmm-rs"
+2026-12-08T10:14:20.987208Z,laravel-rust-gdpr-vendors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-gdpr-vendors,"GDPR vendor register for Laravel for Rust: processors and Art. 28 contracts, transfers outside the EEA, periodic reviews and offboarding"
+2026-12-08T10:15:03.97954Z,yori-scenario,0.1.0,0,0,https://github.com/yori-project/yori-daemon,"The scenario harness's core: people on isolated scratch machines, checked like a person would, which each end of the scenarios builds on."
+2026-12-08T10:15:46.789293Z,cortexa-aws-oam,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS OAM service client and resource abstractions for cortexa-rust-aws.
+2026-12-08T10:16:02.606778Z,warded-server,0.1.0-beta.1,0,0,https://github.com/viell-dev/slop-warded-server,"Ready-wired HTTP/1.1, HTTP/2 and HTTP/3 server for Warded routes and Tower applications"
+2026-12-08T10:19:15.513661Z,rupirate-sitemap,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"XML sitemaps for Laravel Rust: build urlsets and sitemap indexes by hand or by crawling the site, Spatie Sitemap style."
