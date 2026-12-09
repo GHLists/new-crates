@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T12:21:10.317006Z,pasion-config,1.8.0,0,0,https://github.com/meldry-com/pasion/,Configuration types and loaders for Pasion
+2026-12-09T12:21:34.172127Z,bald-input-selection,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T12:24:15.574128Z,dreamvm-build,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Compile and package Erlang, Elixir, and Gleam applications from Cargo build scripts"
+2026-12-09T12:24:22.384946Z,jeffersongoncalves-laravel-rust-typeform,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-typeform,"Typeform API client for Laravel for Rust: forms, responses, webhooks, themes, images and workspaces"
+2026-12-09T12:25:47.884506Z,cortexa-aws-schemas,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SCHEMAS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:25:51.132639Z,knar,0.0.0,0,0,https://github.com/yogaxpto/knar,"A fast Python linter for cleaner control flow, written in Rust."
+2026-12-09T12:31:13.515609Z,pasion-matrix-palpo,1.8.0,0,0,https://github.com/meldry-com/pasion/,Palpo implementation of Pasion's Matrix integration
+2026-12-09T12:34:19.460031Z,dreamvm-runner,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Runtime entry point and Erlang and Elixir tool launcher for assembled DREAM executables
+2026-12-09T12:34:23.347129Z,jeffersongoncalves-laravel-rust-us-privacy,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy,"US state privacy laws core for Laravel for Rust: sensitive data types and sold/targeted advertising/profiling flags on the privacy engine, the rules of 18 state laws, their strictest combination and…"
+2026-12-09T12:35:49.903065Z,cortexa-aws-security-ir,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SECURITY-IR service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:36:35.499279Z,searchface,0.1.1,0,0,https://github.com/maxylev/searchface,A local CLI and browser UI for finding face appearances in indexed photos and videos
+2026-12-09T12:37:46.974972Z,source2_toolsystem2_template,0.2.1,0,0,https://github.com/dEN5-tech/source2_toolsystem2_template,Native Source 2 Workshop Tool plugin shim in Rust exposing ToolSystem2_001 via CreateInterface
+2026-12-09T12:38:07.641003Z,rsemu-cpu-mips,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-mips,MIPS CPU core for the rsemu emulator
+2026-12-09T12:38:37.522533Z,rsemu-cpu-sm83,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-sm83,Sharp SM83 (Game Boy) CPU core for the rsemu emulator
+2026-12-09T12:39:26.391307Z,fieldr-iec104,0.2.0,0,0,https://github.com/ml-rust/fieldr,"Pure-Rust IEC 60870-5-104 APCI, ASDU, and CP56Time2a wire codec for fieldr"
+2026-12-09T12:39:40.277239Z,smaug-t,0.1.0,0,0,https://github.com/p14jeffwest/kpqc-rs,Pure Rust implementation of the SMAUG-T post-quantum key encapsulation mechanism (KpqC)
+2026-12-09T12:39:44.597454Z,rsemu-fw-pcbios,0.1.0,0,0,https://github.com/rsemu/rsemu-fw-pcbios,A PC BIOS generated in Rust for the rsemu emulator's PC machines
+2026-12-09T12:40:23.981163Z,rsemu-cpu-xtensa,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-xtensa,Xtensa LX6/LX7 CPU core for the rsemu emulator
+2026-12-09T12:40:36.21695Z,rsemu-cpu-sh4a,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-sh4a,SuperH SH-4A CPU core for the rsemu emulator
+2026-12-09T12:40:54.339531Z,pasion-oauth2-types,1.8.0,0,0,https://github.com/meldry-com/pasion/,OAuth 2.0 and OpenID Connect wire types for Pasion
+2026-12-09T12:44:17.123659Z,dreamvm-test,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Test BEAM modules and native services inside an embedded DREAM VM
+2026-12-09T12:44:25.718153Z,jeffersongoncalves-laravel-rust-us-privacy-notices,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy-notices,"US state privacy notices for Laravel for Rust: processing purposes joined with declared personal data, the privacy notice and Your Privacy Choices links in English and Spanish, and a disclosure report"
+2026-12-09T12:44:50.952962Z,laravel-rust-support,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-support,"What the Laravel for Rust packages share: writing a package's pages into an application, telling secret names, throttle keys for clients, hashes of stored secrets."
+2026-12-09T12:46:02.315091Z,cortexa-aws-securityagent,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SECURITYAGENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:48:32.281611Z,axum-contract-derive,0.1.1,0,0,https://github.com/paveg/axum-contract,Derive macros for axum-contract
+2026-12-09T12:48:40.346441Z,rsemu-dev-gb,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-gb,Game Boy hardware and boards for the rsemu emulator
+2026-12-09T12:49:00.947436Z,axum-contract,0.1.1,0,0,https://github.com/paveg/axum-contract,"Type-safe validation and RFC 9457 Problem Details for axum, with error types listed for OpenAPI and TypeScript clients"
+2026-12-09T12:49:04.415451Z,pixshade-math,0.3.0,0,0,https://github.com/FusumaLabs/pixshade,"Tiny GLSL-flavoured maths for pixels: vectors, colours, hashes, noise, easing. No dependencies; the types the pixshade crates share."
+2026-12-09T12:49:06.785503Z,pixshade-radiance,0.3.0,0,0,https://github.com/FusumaLabs/pixshade,"Radiance cascades on the CPU: 2D global illumination with soft shadows from lights, walls and coloured glow. No GPU, no toolkit."
+2026-12-09T12:49:23.203348Z,commitscape-map,0.5.0,0,0,https://github.com/pixelactstudio/commitscape,Reads commitscape's column files in place: the one place that maps memory.
+2026-12-09T12:50:49.085814Z,pasion-data,1.8.0,0,0,https://github.com/meldry-com/pasion/,PostgreSQL storage and migrations for Pasion
+2026-12-09T12:53:01.447603Z,trashpit-derive,0.1.0,0,0,https://github.com/estokes/trashpit,Derive macro for trashpit::Trace
+2026-12-09T12:53:10.36514Z,trashpit,0.1.0,0,0,https://github.com/estokes/trashpit,Thread-safe cycle-collecting reference-counted pointers with cooperative locks
+2026-12-09T12:54:15.349503Z,dreamvm-liveview-macro,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-liveview,Checked structural templates and event decoding for Rust LiveViews
+2026-12-09T12:54:24.392747Z,jeffersongoncalves-laravel-rust-us-privacy-assessments,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy-assessments,"Data protection assessments under the US state privacy laws for Laravel for Rust: benefits weighed against scored risks with LINDDUN threats and residual risk, approval, periodic review and candidate…"
+2026-12-09T12:55:10.269298Z,alfakit,0.2.0,0,0,https://github.com/alfasixbh/alfakit-rust,"Admin panels for Laravel Rust, rendered by AlfaKit's React frontend (beta)."
+2026-12-09T12:56:37.841967Z,cortexa-aws-securityhub,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SECURITYHUB service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:57:20.743903Z,req_view,0.2.0,0,0,https://github.com/twuerfl/req,Presentation helpers for req clients (diffs of requirement changes) — outside the qualified core
+2026-12-09T12:57:23.516175Z,req_gui,0.2.0,0,0,https://github.com/twuerfl/req,"Graphical user interface for req, the git-native requirement traceability tool"
+2026-12-09T12:58:55.462398Z,rsemu-cpu-mos6502,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-mos6502,MOS 6502 CPU core for the rsemu emulator
+2026-12-09T12:59:36.872251Z,glommio-actors-core,0.0.0,0,0,,OS-agnostic no_std + alloc core for glommio-actors (reserved placeholder).
+2026-12-09T13:00:03.071756Z,tasalio,0.2.0,0,0,https://github.com/tasalio/rust,"Errors, events, logs, traces and heartbeats for Rust services, sent to Tasalio"
+2026-12-09T13:00:22.148869Z,thai-tidy,0.2.0,0,0,https://github.com/sirawitphaopha/thai-tidy,"Fix Thai typing and encoding mistakes (เเ to แ, misordered tone marks, duplicated marks, decomposed sara am) and optionally tidy style: mai yamok spacing, ellipsis, curly quotes, digits, spaces"
+2026-12-09T13:00:22.803138Z,glommio-actors,0.0.0,0,0,,Strongly-typed thread-per-core actor framework built on Glommio (reserved placeholder).
+2026-12-09T13:00:47.049178Z,pasion-policy,1.8.0,0,0,https://github.com/meldry-com/pasion/,Authorization policy evaluation for Pasion
+2026-12-09T13:04:09.411562Z,animateicons-gtk4,0.1.2,0,0,https://github.com/vguardiola/animateicons-rs,"Native GTK4 + Cairo widget for AnimateIcons (all 1,500 icons)"
+2026-12-09T13:04:17.536448Z,dreamvm-liveview,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm-liveview,Typed Rust callbacks and checked templates for Phoenix LiveView
+2026-12-09T13:04:26.590905Z,jeffersongoncalves-laravel-rust-us-privacy-minors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy-minors,"US state privacy minors for Laravel for Rust: age assurance that expires, consent for targeted advertising and sale under each state's minor age (banned under 18 in Maryland), parent consent under 13…"
+2026-12-09T13:04:36.839584Z,animateicons,0.1.2,0,0,https://github.com/vguardiola/animateicons-rs,"Umbrella crate for AnimateIcons (1,500 animated vector icons) with feature-gated GUI adapters"
+2026-12-09T13:04:57.387424Z,bald-layout-dynamic-discard,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:05:03.068262Z,animateicons-mcp,0.1.2,0,0,https://github.com/vguardiola/animateicons-rs,"Native Rust MCP server and CLI for searching, inspecting, exporting, and generating snippets for AnimateIcons"
+2026-12-09T13:05:05.179501Z,bald-layout-emit-relocs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:05:13.914208Z,bald-layout-relax-drift,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:05:23.088373Z,bald-output-dyn-meta,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:05:33.398509Z,bald-output-plt,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:05:48.907338Z,cortexa-aws-securitylake,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SECURITYLAKE service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T13:08:40.26355Z,rsemu-cpu-w65c816,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-w65c816,WDC 65C816 CPU core for the rsemu emulator
+2026-12-09T13:09:31.983488Z,endgames-core,0.1.0,0,0,https://github.com/muratcanozdemir/chess-endgames,Canonical form and features for endgame position classes (shared by native pipeline and WASM)
+2026-12-09T13:09:35.251924Z,endgames-pipeline,0.1.0,0,0,https://github.com/muratcanozdemir/chess-endgames,Offline pipeline: PGN -> first <=6-piece position -> Syzygy WDL -> classes -> shards
+2026-12-09T13:10:00.994593Z,bald-output-plt-ppc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:10:34.583721Z,otf-pdf-write,0.3.0,0,0,https://github.com/Open-Tech-Foundation/PDF,"PDF creation for otf-pdf: writes 2D-Engine scenes as PDF pages, embedding subset fonts with ToUnicode and ActualText."
+2026-12-09T13:10:44.302352Z,pasion-templates,1.8.0,0,0,https://github.com/meldry-com/pasion/,HTML and email template rendering for Pasion
+2026-12-09T13:12:56.980366Z,opendaq-module,0.2.1,0,0,https://github.com/mihoci10/opendaq-rs,"Write openDAQ modules, with their function blocks and devices, in Rust"
+2026-12-09T13:14:23.704453Z,jeffersongoncalves-laravel-rust-us-privacy-opt-out,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy-opt-out,"US state privacy opt-outs for Laravel for Rust: append-only ledger for sale, targeted advertising, profiling and sensitive data consent, Global Privacy Control per state law, visitor endpoint and cla…"
+2026-12-09T13:15:43.797928Z,cortexa-aws-serverlessapplicationrepository,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SERVERLESSAPPLICATIONREPOSITORY service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T13:18:14.294491Z,kasitek-execution-contracts,0.1.0,0,0,https://github.com/Kasitek-Labs/execution,Public contracts and domain types for KasiTek Execution.
+2026-12-09T13:18:16.841978Z,artifacts,0.1.0,0,0,https://github.com/no3ma-platform/artifacts,"AI-first structured storage for living human-and-agent knowledge — typed, versioned, cross-linked records with lazy migration, crisp search, and replaceable backends."
