@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T00:20:04.674488Z,bald-resolve-load-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T00:20:48.776443Z,revivable,0.1.0,0,0,https://github.com/Brutus1066/revivable,"Find abandoned open-source projects on GitHub worth reviving, and see whether someone already carries them on."
+2026-12-09T00:22:36.080084Z,reyin-ffi,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,C ABI for Reyin.
+2026-12-09T00:22:52.621588Z,blocks-macros,3.1.1,0,0,https://github.com/jirathip-dev/blocks,The FromValues derive of the blocks crate: one struct as a form's fields and its handler's typed input
+2026-12-09T00:24:09.001585Z,flexispot,0.1.0,0,0,https://github.com/ManuelMuehlberger/flexispot-rs,Hardware-independent LoctekMotion / FlexiSpot desk bus protocol and keypad emulation
+2026-12-09T00:24:35.578353Z,jeffersongoncalves-laravel-rust-lgpd-ripd,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-ripd,"LGPD data protection impact assessments (RIPD, art. 38) for Laravel for Rust: scored risks with LINDDUN threats, residual risk, approval, periodic review and candidates that need one"
+2026-12-09T00:24:53.020812Z,pactbox-server,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"The reference's `pact -s` HTTP server: /send, /local, /poll, /listen and /version over one Pact database"
+2026-12-09T00:25:29.449023Z,laravel-server-timing,0.1.0,0,0,https://github.com/riseno/laravel-server-timing,"A Server-Timing header for Laravel Rust: where each request's time went, in the browser's devtools."
+2026-12-09T00:25:48.182163Z,outlast,0.2.1,0,0,https://github.com/chrysaor/outlast,"Outbox, inbox, deadlines and sagas on PostgreSQL, for services that run as several processes that can stop at any time."
+2026-12-09T00:27:59.727986Z,valhalla-cli,0.1.0,0,0,https://github.com/wearekesk/valhalla,The valhalla_* command line tools
+2026-12-09T00:29:21.961823Z,laravel-rust-hashids-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-hashids,"Rust port of vinkla/hashids: the Hashids algorithm that encodes integers into short salted strings and decodes them back, matching PHP's hashids/hashids. Community package, not affiliated with Larave…"
+2026-12-09T00:29:25.249364Z,laravel-rust-hashids,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-hashids,"Rust port of vinkla/hashids: encode integers into short salted strings and decode them back, with named connections, a manager and facade functions for Laravel for Rust. Community package, not affili…"
+2026-12-09T00:30:09.696165Z,bald-script-symbol-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T00:31:37.894843Z,helloasso-sdk,0.0.1,0,0,https://codeberg.org/adriantombu/helloasso-sdk,Rust SDK to access the HelloAsso API
+2026-12-09T00:32:51.566863Z,reyind,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Reyin daemon: IPP server, sync hub and connector."
+2026-12-09T00:34:28.500068Z,jeffersongoncalves-laravel-rust-lgpd-takedown,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-takedown,"Notice and takedown for children and adolescents (ECA Digital, Lei 15.211/2025, arts. 27 to 30) for Laravel for Rust: identified notices, immediate removal of grave content, authority reports, author…"
+2026-12-09T00:34:50.929207Z,pactbox-project,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Pact projects: the `pact.toml` manifest, project scaffolding, and deploy planning"
+2026-12-09T00:38:05.70071Z,grafton-vmix,1.0.0,0,0,https://github.com/GrantSparks/grafton-vmix,"Async client, state model and captured-behaviour simulator for the vMix TCP API"
+2026-12-09T00:39:50.780651Z,atuin-wrapped-film,18.27.0,0,0,https://github.com/atuinsh/atuin,"The wire between atuin and its shader side-car, atuin wrapped-gfx"
+2026-12-09T00:39:53.342519Z,atuin-wrapped-gfx,18.27.0,0,0,https://github.com/atuinsh/atuin,"Plays Atuin Wrapped with GPU shaders in the terminal, over kitty graphics or sixel"
+2026-12-09T00:40:01.925793Z,bald-symbol-insertion,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T00:40:47.854935Z,owl-uml-class-diagram,0.0.2,0,0,https://github.com/EKGF/owl-uml-class-diagram,Typed UML class neighbourhoods computed from OWL/RDF triples
+2026-12-09T00:40:57.491753Z,owl-uml-class-diagram-svg,0.0.2,0,0,https://github.com/EKGF/owl-uml-class-diagram,"Native, deterministic SVG rendering of OWL UML class neighbourhoods"
+2026-12-09T00:44:23.413179Z,jeffersongoncalves-laravel-rust-lgpd-vendors,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-vendors,"LGPD vendor register for Laravel for Rust: processors, DPAs, international transfers, periodic reviews and offboarding"
+2026-12-09T00:44:51.43138Z,pactbox-codegen,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"TypeScript generated from Pact module interfaces, for the JavaScript client"
+2026-12-09T00:45:23.940226Z,embassy-ambiq,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T00:45:31.99735Z,embassy-crypto-rand,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T00:45:39.912611Z,embassy-crypto-stub,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T00:45:47.852402Z,embassy-crypto-test,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T00:45:55.919867Z,embassy-microchip,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T00:46:03.645014Z,embassy-ptp-driver,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T00:47:41.207228Z,aprumo-macros,0.0.1,0,0,https://github.com/inthurns/aprumo,"Declaration macros for aprumo: define_type!, define_link!, define_operation!, define_role! and catalog!."
+2026-12-09T00:47:46.213627Z,aprumo-postgres,0.0.1,0,0,https://github.com/inthurns/aprumo,"Postgres storage for aprumo: base schema, migrations and per-root transactions with row-level security."
+2026-12-09T00:47:52.004027Z,aprumo-axum,0.0.1,0,0,https://github.com/inthurns/aprumo,"HTTP API for aprumo, generated from declared Operations, on top of axum."
+2026-12-09T00:47:56.211653Z,aprumo-cli,0.0.1,0,0,https://github.com/inthurns/aprumo,"The base command for aprumo projects: new, check and explain."
+2026-12-09T00:50:05.744508Z,bald-symbol-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T00:51:15.670057Z,warpspec-cachefile,0.3.1,0,0,https://github.com/praveenperera/warpspec,Reads and refreshes warpspec cache files without following symlinks out of the cache
+2026-12-09T00:51:21.537311Z,warpspec-intern,0.3.1,0,0,https://github.com/praveenperera/warpspec,"A concurrent hash-consed arena of TLA+ values with TLC's semantics, for models whose values have no fixed shape"
+2026-12-09T00:51:31.235384Z,warpspec-lir,0.3.1,0,0,https://github.com/praveenperera/warpspec,"The typed, structured IR the generated models lower to, and its C-family emitter for MSL and CUDA C++"
+2026-12-09T00:51:40.076103Z,warpspec-cranelift,0.3.1,0,0,https://github.com/praveenperera/warpspec,"A CPU backend that compiles warpspec-lir modules to native code in-process with Cranelift, no rustc or C compiler"
+2026-12-09T00:51:46.754072Z,warpspec-pcal,0.3.1,0,0,https://github.com/praveenperera/warpspec,A PlusCal translator in Rust: a port of pcal.trans 1.12 that needs no Java
+2026-12-09T00:51:53.519751Z,warpspec-ptx,0.3.1,0,0,https://github.com/praveenperera/warpspec,"A direct PTX emitter for warpspec-lir models: the CUDA fallback that needs no NVRTC, nvcc or rustc"
+2026-12-09T00:54:24.380577Z,jeffersongoncalves-laravel-rust-linkedin-ads,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads,"LinkedIn Marketing API client for Laravel for Rust: ad accounts, campaigns, analytics, creatives, audience counts"
+2026-12-09T00:54:50.227278Z,pactbox-bindings,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"The JavaScript packages' API, defined once in plain Rust: the runtime surface apps use, which the wasm and napi adapters expose unchanged"
+2026-12-09T00:55:59.293859Z,embassy-stm32-neochrom,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T01:02:09.830335Z,warpspec-store,0.3.1,0,0,https://github.com/praveenperera/warpspec,"The visited-set storage warpspec's CPU and GPU searches share: the compact fingerprint set, the spill tier and the host memory probe"
+2026-12-09T01:02:46.260538Z,owl-uml-class-diagram-plantuml,0.0.2,0,0,https://github.com/EKGF/owl-uml-class-diagram,Render PlantUML to SVG with a provisioned Java runtime and pinned PlantUML jar
+2026-12-09T01:04:19.273108Z,verify-backup,0.1.0,0,0,https://github.com/Brutus1066/verify-backup,"Compare a folder with its backup by content, and see which differences mean the backup cannot be trusted."
+2026-12-09T01:04:23.091107Z,jeffersongoncalves-laravel-rust-livestorm,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-livestorm,"Livestorm API v1 client for Laravel for Rust: events, sessions, registrations, people, chat, questions, recordings and webhooks"
+2026-12-09T01:04:51.240651Z,pactbox-packages,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Pact packages: resolving dependencies from path, git and on-chain sources, `pact.lock`, and source checksums"
+2026-12-09T01:07:13.340662Z,mcpfs-sync-core,0.2.0,0,0,https://github.com/leostera/mcpfs,Loom-verifiable concurrent state primitives for mcpfs
+2026-12-09T01:07:38.3793Z,mcpfs,0.2.0,0,0,https://github.com/leostera/mcpfs,"Mount your MCP servers, skills, and workspaces as local files"
+2026-12-09T01:08:29.165041Z,bald-aarch64-memtag,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T01:09:59.968171Z,bald-args-parse-c,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T01:10:39.318316Z,embassy-msp,0.0.0,0,0,https://github.com/embassy-rs/embassy,Crate name reserved
+2026-12-09T01:10:42.354355Z,chesswm,0.1.0,0,0,https://github.com/lsgalves/chesswm,Lichess Board API chess client for window managers like i3
+2026-12-09T01:12:10.894951Z,warpspec-host,0.3.1,0,0,https://github.com/praveenperera/warpspec,The CPU and CUDA search drivers warpspec builds each generated model's runner against
+2026-12-09T01:14:23.535373Z,jeffersongoncalves-laravel-rust-locale-cookie,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-locale-cookie,"Cookie-based locale for Laravel for Rust: locale middleware, safe switch route and helpers"
+2026-12-09T01:14:48.683347Z,pactbox-zk-kadena,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Kadena BN254 Groth16 proving bridge, hardened pure-Pact 5.4.1 verifier codegen, shielded pool template, and compositional Picus SMT audit bridge"
+2026-12-09T01:19:47.302862Z,radio-garden-api,0.1.0,0,0,https://github.com/fireinrain/radio-garden,Typed client for the radio.garden API (unofficial OpenAPI)
+2026-12-09T01:20:08.528365Z,bald-arm-exidx-elide,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T01:20:16.816605Z,radio-graden,0.1.0,0,0,https://github.com/fireinrain/radio-garden,A friendly terminal client for radio.garden
