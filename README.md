@@ -8,70 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 06:21 UTC
+## Latest list — 2026-12-09 07:20 UTC
 
-New crates published between 2026-12-09 05:18 UTC and 2026-12-09 06:21 UTC.
+New crates published between 2026-12-09 06:21 UTC and 2026-12-09 07:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-09T06-21-05-161527Z.csv)
+[Full CSV](data/new-crates-2026-12-09T07-20-48-600934Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-09 05:19:58 | [chessimg2pos-rs](https://crates.io/crates/chessimg2pos-rs) | 0.2.1 | 0 | FEN placement helpers (expand, compress, flip, index conversion) for chess boar… |
-| 2026-12-09 05:19:59 | [bald-layout-script-input-order](https://crates.io/crates/bald-layout-script-input-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 05:24:12 | [laravel-byl](https://crates.io/crates/laravel-byl) | 0.1.0 | 0 | Byl (byl.mn) payments, checkouts and subscription billing for Laravel for Rust |
-| 2026-12-09 05:24:23 | [jeffersongoncalves-laravel-rust-quebec-minors](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-minors) | 0.1.0 | 0 | Quebec Law 25 minors for Laravel for Rust: age assurance that expires, parental… |
-| 2026-12-09 05:24:56 | [seikika-connector-port](https://crates.io/crates/seikika-connector-port) | 0.9.0 | 0 | Reads Port catalogs and delegates self-service actions through the Port API. |
-| 2026-12-09 05:25:07 | [seikika-surface-port](https://crates.io/crates/seikika-surface-port) | 0.9.0 | 0 | Serves Port-compatible catalog reads from a Seikika portal. |
-| 2026-12-09 05:25:57 | [sewana-core](https://crates.io/crates/sewana-core) | 0.1.0 | 0 | AG-UI 1.0 protocol types for Sewana: events, messages, RunAgentInput and JSON P… |
-| 2026-12-09 05:25:59 | [sewana-store](https://crates.io/crates/sewana-store) | 0.1.0 | 0 | The Sewana thread model: a pure reducer that applies AG-UI events, capability d… |
-| 2026-12-09 05:25:59 | [sewana-transport](https://crates.io/crates/sewana-transport) | 0.1.0 | 0 | AG-UI transports for Sewana: HTTP/SSE and stdio clients on a dedicated Tokio th… |
-| 2026-12-09 05:26:00 | [sewana-ui](https://crates.io/crates/sewana-ui) | 0.1.0 | 0 | GPUI components for agent UIs: chat, streaming markdown, tool call cards with a… |
-| 2026-12-09 05:26:02 | [sewana-app](https://crates.io/crates/sewana-app) | 0.1.0 | 0 | Sewana: a native desktop client for AI agents that speak AG-UI. |
-| 2026-12-09 05:29:12 | [will](https://crates.io/crates/will) | 0.1.0 | 0 | Pure deterministic core for pinned project verification: manifests, pins, evide… |
-| 2026-12-09 05:30:03 | [rs-thread-cli](https://crates.io/crates/rs-thread-cli) | 0.1.0 | 0 | OpenThread-compatible CLI for the rs-thread Thread stack |
-| 2026-12-09 05:30:04 | [rs-thread-matter](https://crates.io/crates/rs-thread-matter) | 0.1.0 | 0 | rs-matter integration for the rs-thread Thread stack (Matter over Thread) |
-| 2026-12-09 05:30:09 | [bald-layout-script-merge](https://crates.io/crates/bald-layout-script-merge) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 05:32:27 | [postgres-client](https://crates.io/crates/postgres-client) | 0.1.1 | 0 | Runtime-agnostic, sans-IO PostgreSQL client and connection pool powered by plus… |
-| 2026-12-09 05:34:25 | [jeffersongoncalves-laravel-rust-quebec-pia](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-pia) | 0.1.0 | 0 | Quebec Law 25 privacy impact assessments (EFVP, ss. 3.3 and 17) for Laravel for… |
-| 2026-12-09 05:34:57 | [gitkb-cli](https://crates.io/crates/gitkb-cli) | 0.0.1 | 0 | Placeholder reserving the gitkb-cli crate name for the upcoming GitKB release. |
-| 2026-12-09 05:34:59 | [git-kb-code](https://crates.io/crates/git-kb-code) | 0.0.1 | 0 | Placeholder reserving the git-kb-code crate name for the upcoming GitKB release. |
-| 2026-12-09 05:35:01 | [git-kb-semantic](https://crates.io/crates/git-kb-semantic) | 0.0.1 | 0 | Placeholder reserving the git-kb-semantic crate name for the upcoming GitKB rel… |
-| 2026-12-09 05:35:04 | [atc](https://crates.io/crates/atc) | 0.0.1 | 0 | Placeholder reserving the atc crate name for the upcoming GitKB release. |
-| 2026-12-09 05:35:05 | [atc-core](https://crates.io/crates/atc-core) | 0.0.1 | 0 | Placeholder reserving the atc-core crate name for the upcoming GitKB release. |
-| 2026-12-09 05:36:07 | [viso-math](https://crates.io/crates/viso-math) | 0.1.0 | 0 | Allocation-free numeric and geometry types for Viso. |
-| 2026-12-09 05:37:14 | [viso-schema](https://crates.io/crates/viso-schema) | 0.1.0 | 0 | The data contract between the Viso compiler and runtime. |
-| 2026-12-09 05:38:26 | [zero-rs-archive](https://crates.io/crates/zero-rs-archive) | 0.3.1 | 0 | zero-rs: hash-chained immutable partition record archive. |
-| 2026-12-09 05:38:34 | [zero-rs-state](https://crates.io/crates/zero-rs-state) | 0.3.1 | 0 | zero-rs: the store of a partition's tables: versions published by the standby,… |
-| 2026-12-09 05:39:01 | [zero-rs-cluster](https://crates.io/crates/zero-rs-cluster) | 0.3.1 | 0 | zero-rs: the replicated cluster's core: Viewstamped Replication with protocol-a… |
-| 2026-12-09 05:39:51 | [probcast](https://crates.io/crates/probcast) | 0.0.1 | 0 | Probabilistic energy forecasting in Rust: one interface for load, PV, wind and… |
-| 2026-12-09 05:39:56 | [pipegrid](https://crates.io/crates/pipegrid) | 0.0.1 | 0 | Steady-state flow in district-heating and gas networks in pure Rust: pressures,… |
-| 2026-12-09 05:39:56 | [hoa-core](https://crates.io/crates/hoa-core) | 0.1.0 | 0 | Bounded primitives shared by every HOA crate: probabilities, confidences, ident… |
-| 2026-12-09 05:39:58 | [hoa-a2a-types](https://crates.io/crates/hoa-a2a-types) | 0.1.0 | 0 | A2A 1.0 objects, validation and the task lifecycle validator, built from the pi… |
-| 2026-12-09 05:39:59 | [hoa-codec](https://crates.io/crates/hoa-codec) | 0.1.0 | 0 | Bounded, incremental decoding and encoding: strict JSON, the SSE decoder and pa… |
-| 2026-12-09 05:39:59 | [hoa-jev-types](https://crates.io/crates/hoa-jev-types) | 0.1.0 | 0 | Jev System One questions, answers, requests and responses, validated against th… |
-| 2026-12-09 05:40:00 | [hoa-a2a-server](https://crates.io/crates/hoa-a2a-server) | 0.1.0 | 0 | Embeddable A2A 1.0 handlers; the consumer owns persistence. |
-| 2026-12-09 05:40:01 | [bald-layout-script-phdr-members](https://crates.io/crates/bald-layout-script-phdr-members) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 05:42:09 | [hoa-transport](https://crates.io/crates/hoa-transport) | 0.1.0 | 0 | Connection pool, executor, deadlines, permits and the retry classifier. |
-| 2026-12-09 05:42:32 | [misa77](https://crates.io/crates/misa77) | 0.1.0 | 0 | Pure Rust lossless misa77 decompression and compression (Light, Heavy, and Entr… |
-| 2026-12-09 05:44:24 | [jeffersongoncalves-laravel-rust-quebec-requests](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-requests) | 0.1.0 | 0 | Quebec Law 25 privacy requests (ss. 27-34) for Laravel for Rust: open, verify,… |
-| 2026-12-09 05:44:26 | [viso-behavior](https://crates.io/crates/viso-behavior) | 0.1.0 | 0 | Viso behavior bytecode and its interpreter. |
-| 2026-12-09 05:45:33 | [viso-dom](https://crates.io/crates/viso-dom) | 0.1.0 | 0 | The runtime of a Viso web-dom page. |
-| 2026-12-09 05:46:37 | [viso-handle](https://crates.io/crates/viso-handle) | 0.1.0 | 0 | Native window and surface handle types shared across Viso. |
-| 2026-12-09 05:47:46 | [viso-macros](https://crates.io/crates/viso-macros) | 0.1.0 | 0 | Derives and compile-time code generation for Viso. |
-| 2026-12-09 05:50:07 | [bald-lto-cache-dir](https://crates.io/crates/bald-lto-cache-dir) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 05:52:16 | [hoa-jev-client](https://crates.io/crates/hoa-jev-client) | 0.1.0 | 0 | Jev System One execution over the HOA transport. |
-| 2026-12-09 05:54:27 | [jeffersongoncalves-laravel-rust-quebec-retention](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-retention) | 0.1.0 | 0 | Quebec Law 25 retention (s. 23: destroy or anonymize once the purposes are achi… |
-| 2026-12-09 06:00:03 | [bald-macho-incr-state](https://crates.io/crates/bald-macho-incr-state) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 06:02:22 | [hoa-a2a-client](https://crates.io/crates/hoa-a2a-client) | 0.1.0 | 0 | A2A 1.0 client operations over the HOA transport. |
-| 2026-12-09 06:02:25 | [yuzuha](https://crates.io/crates/yuzuha) | 0.2.1 | 0 | A library for computing SU(2) X-symbols for arbitrary tensor network contractio… |
-| 2026-12-09 06:03:49 | [abp-rs](https://crates.io/crates/abp-rs) | 0.1.1 | 0 | abp world runtime: core wire types, wasmi host and bevy guest |
-| 2026-12-09 06:04:22 | [jeffersongoncalves-laravel-rust-quebec-vendors](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-vendors) | 0.1.0 | 0 | Quebec Law 25 vendor register for Laravel for Rust: service providers and third… |
-| 2026-12-09 06:10:10 | [bald-output-side](https://crates.io/crates/bald-output-side) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 06:12:29 | [hoa-interop](https://crates.io/crates/hoa-interop) | 0.1.0 | 0 | Optional Jev-over-A2A inference envelopes and adapters; the only crate that dep… |
-| 2026-12-09 06:13:15 | [piggybank](https://crates.io/crates/piggybank) | 0.1.0 | 0 | Harness-agnostic PostToolUse hook that dedups agent tool output to cut token bi… |
-| 2026-12-09 06:14:19 | [laravel-rust-edge-cache](https://crates.io/crates/laravel-rust-edge-cache) | 0.1.0 | 0 | CDN edge caching for Laravel Rust: cacheable public pages, cache tags, and purg… |
-| 2026-12-09 06:14:22 | [jeffersongoncalves-laravel-rust-queue-consumer](https://crates.io/crates/jeffersongoncalves-laravel-rust-queue-consumer) | 0.1.0 | 0 | Queue driver for Laravel for Rust that hands jobs to a queue hub over HTTP; the… |
-| 2026-12-09 06:20:02 | [bald-resolve-comdat](https://crates.io/crates/bald-resolve-comdat) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 06:22:35 | [hoa](https://crates.io/crates/hoa) | 0.1.0 | 0 | Optional facade over the HOA crates, selected by feature. |
+| 2026-12-09 06:24:01 | [quantulum-rs](https://crates.io/crates/quantulum-rs) | 0.1.0 | 0 | Unofficial, compatibility-first native Rust port of Python quantulum3 (0.11.0) |
+| 2026-12-09 06:24:12 | [ctxpage-mcp](https://crates.io/crates/ctxpage-mcp) | 0.4.0 | 0 | Local MCP server and CLI in safe Rust for disk-backed paging and search over la… |
+| 2026-12-09 06:24:22 | [jeffersongoncalves-laravel-rust-queue-management](https://crates.io/crates/jeffersongoncalves-laravel-rust-queue-management) | 0.1.0 | 0 | Inspect and manage Laravel for Rust queues from code: pending, failed and batch… |
+| 2026-12-09 06:26:17 | [quantulum-potion](https://crates.io/crates/quantulum-potion) | 0.1.0 | 0 | Optional ONNX + HuggingFace tokenizer neural disambiguation backend (PotionBack… |
+| 2026-12-09 06:27:25 | [rhodopsin](https://crates.io/crates/rhodopsin) | 0.4.1 | 0 | CLI and Rust library for converting PPTX to PNG or PDF, PDF to PNG, and XLSX to… |
+| 2026-12-09 06:30:07 | [bald-resolve-lazy-table](https://crates.io/crates/bald-resolve-lazy-table) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 06:31:57 | [rocket-openapi-rest](https://crates.io/crates/rocket-openapi-rest) | 0.1.2 | 0 | REST route macros for rocket-openapi. |
+| 2026-12-09 06:32:23 | [rocket-openapi-swagger](https://crates.io/crates/rocket-openapi-swagger) | 0.1.1 | 0 | Swagger UI component for rocket-openapi. |
+| 2026-12-09 06:32:26 | [rocket-openapi-redoc](https://crates.io/crates/rocket-openapi-redoc) | 0.1.1 | 0 | ReDoc component for rocket-openapi. |
+| 2026-12-09 06:32:29 | [rocket-openapi-rapidoc](https://crates.io/crates/rocket-openapi-rapidoc) | 0.1.1 | 0 | RapiDoc UI component for rocket-openapi. |
+| 2026-12-09 06:32:31 | [rocket-openapi-rapipdf](https://crates.io/crates/rocket-openapi-rapipdf) | 0.1.1 | 0 | RapiPDF UI component for rocket-openapi. |
+| 2026-12-09 06:34:22 | [jeffersongoncalves-laravel-rust-queue-worker](https://crates.io/crates/jeffersongoncalves-laravel-rust-queue-worker) | 0.1.0 | 0 | Queue hub for Laravel for Rust: receives jobs from other apps over HTTP (token,… |
+| 2026-12-09 06:35:11 | [agent-brief](https://crates.io/crates/agent-brief) | 0.1.0 | 0 | Write and check a six-line project brief before handing a task to an AI coding… |
+| 2026-12-09 06:39:59 | [bald-resolve-shard-state](https://crates.io/crates/bald-resolve-shard-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 06:40:26 | [dreamvm-alloc](https://crates.io/crates/dreamvm-alloc) | 0.1.0 | 0 | Track memory allocations by runtime component in DREAM |
+| 2026-12-09 06:40:35 | [dreamvm-test-macro](https://crates.io/crates/dreamvm-test-macro) | 0.1.0 | 0 | Test attribute for running Rust tests inside a fresh DREAM VM |
+| 2026-12-09 06:40:44 | [dreamvm-test-toolchain](https://crates.io/crates/dreamvm-test-toolchain) | 0.1.0 | 0 | Locate the pinned OTP and Elixir toolchains and run bounded child processes for… |
+| 2026-12-09 06:40:54 | [erly-source](https://crates.io/crates/erly-source) | 0.1.0 | 0 | Tree-sitter lossless source CST parsing for Erlang, Elixir, and Gleam, plus Eli… |
+| 2026-12-09 06:41:03 | [erly-symbols](https://crates.io/crates/erly-symbols) | 0.1.0 | 0 | BEAM identity types for atoms, processes, ports, references, and nodes, with po… |
+| 2026-12-09 06:44:14 | [dreamvm-core-word](https://crates.io/crates/dreamvm-core-word) | 0.1.0 | 0 | Tagged BEAM values, atom tables, and memory space identifiers for DREAM |
+| 2026-12-09 06:44:22 | [jeffersongoncalves-laravel-rust-report-url](https://crates.io/crates/jeffersongoncalves-laravel-rust-report-url) | 0.2.0 | 0 | Expiring, signed download links for generated reports in Laravel for Rust |
+| 2026-12-09 06:47:34 | [thlcoin](https://crates.io/crates/thlcoin) | 0.1.0 | 0 | Unofficial async client for the THL Coin web API v2: buy/sell THL, slip upload,… |
+| 2026-12-09 06:47:40 | [cortexa-aws-redshift-data](https://crates.io/crates/cortexa-aws-redshift-data) | 0.1.0 | 0 | AWS REDSHIFT-DATA service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 06:47:56 | [cortexa-aws-redshift-serverless](https://crates.io/crates/cortexa-aws-redshift-serverless) | 0.1.0 | 0 | AWS REDSHIFT-SERVERLESS service client and resource abstractions for cortexa-ru… |
+| 2026-12-09 06:48:09 | [beauty-share](https://crates.io/crates/beauty-share) | 0.1.0 | 0 | 下载微信公众号图片 |
+| 2026-12-09 06:48:17 | [cortexa-aws-rekognition](https://crates.io/crates/cortexa-aws-rekognition) | 0.1.0 | 0 | AWS REKOGNITION service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 06:48:28 | [cortexa-aws-repostspace](https://crates.io/crates/cortexa-aws-repostspace) | 0.1.0 | 0 | AWS REPOSTSPACE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 06:48:44 | [cortexa-aws-resiliencehub](https://crates.io/crates/cortexa-aws-resiliencehub) | 0.1.0 | 0 | AWS RESILIENCEHUB service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 06:50:35 | [bald-script-class-spill](https://crates.io/crates/bald-script-class-spill) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 06:54:18 | [erly-crashdump](https://crates.io/crates/erly-crashdump) | 0.1.0 | 0 | OTP erl_crash.dump reader, text encoder, and structured CBOR schemas for the er… |
+| 2026-12-09 06:54:22 | [jeffersongoncalves-laravel-rust-resend](https://crates.io/crates/jeffersongoncalves-laravel-rust-resend) | 0.1.0 | 0 | Resend API client for Laravel for Rust: emails, batch, domains, API keys, audie… |
+| 2026-12-09 06:54:27 | [luroa-spec](https://crates.io/crates/luroa-spec) | 0.1.0 | 0 | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
+| 2026-12-09 06:56:06 | [cortexa-aws-resiliencehubv2](https://crates.io/crates/cortexa-aws-resiliencehubv2) | 0.1.0 | 0 | AWS RESILIENCEHUBV2 service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-09 06:58:32 | [wasmoffice](https://crates.io/crates/wasmoffice) | 0.0.0 | 0 | Placeholder for wasmoffice, a browser Office SDK. No SDK release yet. |
+| 2026-12-09 06:59:44 | [tps6287x](https://crates.io/crates/tps6287x) | 0.1.0 | 0 | Platform-agnostic Rust driver for the TPS6287x (TPS62870, TPS62871, TPS62872, T… |
+| 2026-12-09 06:59:59 | [bald-teardown-marker](https://crates.io/crates/bald-teardown-marker) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 07:01:16 | [sourcedriver](https://crates.io/crates/sourcedriver) | 0.1.0 | 0 | Git-like CLI version control backed by Google Drive |
+| 2026-12-09 07:02:46 | [ina230](https://crates.io/crates/ina230) | 0.1.0 | 0 | Platform-agnostic Rust driver for the INA230 current, voltage and power monitor… |
+| 2026-12-09 07:04:15 | [erly-epmd](https://crates.io/crates/erly-epmd) | 0.1.0 | 0 | Erlang Port Mapper Daemon (EPMD) protocol codec, daemon state machine, cookie r… |
+| 2026-12-09 07:04:22 | [jeffersongoncalves-laravel-rust-rewardful](https://crates.io/crates/jeffersongoncalves-laravel-rust-rewardful) | 0.1.0 | 0 | Rewardful API client for Laravel for Rust: affiliates, affiliate links, referra… |
+| 2026-12-09 07:05:48 | [cortexa-aws-resource-explorer-2](https://crates.io/crates/cortexa-aws-resource-explorer-2) | 0.1.0 | 0 | AWS RESOURCE-EXPLORER-2 service client and resource abstractions for cortexa-ru… |
+| 2026-12-09 07:06:38 | [tmp464](https://crates.io/crates/tmp464) | 0.1.0 | 0 | Platform-agnostic Rust driver for the TMP464 and TMP468 multi-channel remote an… |
+| 2026-12-09 07:09:47 | [tps53647](https://crates.io/crates/tps53647) | 0.1.0 | 0 | Async, no_std driver for the TPS53647 4-phase PMBus buck controller with VID ou… |
+| 2026-12-09 07:10:11 | [bald-wasm-replace-state](https://crates.io/crates/bald-wasm-replace-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 07:11:14 | [xzc-visa-financial-calc](https://crates.io/crates/xzc-visa-financial-calc) | 0.1.0 | 0 | 2026-2027 Hong Kong IANG, UK UKVI/IHS & US F-1/OPT student visa and financial p… |
+| 2026-12-09 07:14:15 | [dreamvm](https://crates.io/crates/dreamvm) | 0.0.1-pre.0 | 0 | DREAM's Rust SDK and embeddable BEAM virtual machine for actors, supervision, c… |
+| 2026-12-09 07:14:22 | [jeffersongoncalves-laravel-rust-salesforce](https://crates.io/crates/jeffersongoncalves-laravel-rust-salesforce) | 0.1.0 | 0 | Salesforce REST API client for Laravel for Rust: SOQL queries, SOSL search and… |
+| 2026-12-09 07:15:43 | [cortexa-aws-resource-groups](https://crates.io/crates/cortexa-aws-resource-groups) | 0.1.0 | 0 | AWS RESOURCE-GROUPS service client and resource abstractions for cortexa-rust-a… |
+| 2026-12-09 07:19:52 | [tweeq-slint-editor](https://crates.io/crates/tweeq-slint-editor) | 0.2.0-alpha.1 | 0 | Rust editing bridge for Tweeq Slint controls |
+| 2026-12-09 07:19:59 | [bald-args-pe-options](https://crates.io/crates/bald-args-pe-options) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

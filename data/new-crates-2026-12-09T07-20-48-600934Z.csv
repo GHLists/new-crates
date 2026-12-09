@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T06:22:35.547076Z,hoa,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,"Optional facade over the HOA crates, selected by feature."
+2026-12-09T06:24:01.302708Z,quantulum-rs,0.1.0,0,0,https://github.com/TrilokD/quantulum-rs,"Unofficial, compatibility-first native Rust port of Python quantulum3 (0.11.0)"
+2026-12-09T06:24:12.113134Z,ctxpage-mcp,0.4.0,0,0,https://github.com/miraclembg/ctxpage-mcp,"Local MCP server and CLI in safe Rust for disk-backed paging and search over large logs, JSON, HTML, diffs, and code."
+2026-12-09T06:24:22.196868Z,jeffersongoncalves-laravel-rust-queue-management,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-queue-management,"Inspect and manage Laravel for Rust queues from code: pending, failed and batched jobs; retry, forget, flush, delete"
+2026-12-09T06:26:17.863338Z,quantulum-potion,0.1.0,0,0,https://github.com/TrilokD/quantulum-rs,Optional ONNX + HuggingFace tokenizer neural disambiguation backend (PotionBackend) for quantulum-rs
+2026-12-09T06:27:25.848506Z,rhodopsin,0.4.1,0,0,https://github.com/otiai10/rhodopsin,"CLI and Rust library for converting PPTX to PNG or PDF, PDF to PNG, and XLSX to PDF, without Office (early implementation)"
+2026-12-09T06:30:07.199396Z,bald-resolve-lazy-table,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T06:31:57.653779Z,rocket-openapi-rest,0.1.2,0,0,https://github.com/luolingchun/rocket-openapi,REST route macros for rocket-openapi.
+2026-12-09T06:32:23.816404Z,rocket-openapi-swagger,0.1.1,0,0,https://github.com/luolingchun/rocket-openapi,Swagger UI component for rocket-openapi.
+2026-12-09T06:32:26.758402Z,rocket-openapi-redoc,0.1.1,0,0,https://github.com/luolingchun/rocket-openapi,ReDoc component for rocket-openapi.
+2026-12-09T06:32:29.226009Z,rocket-openapi-rapidoc,0.1.1,0,0,https://github.com/luolingchun/rocket-openapi,RapiDoc UI component for rocket-openapi.
+2026-12-09T06:32:31.61048Z,rocket-openapi-rapipdf,0.1.1,0,0,https://github.com/luolingchun/rocket-openapi,RapiPDF UI component for rocket-openapi.
+2026-12-09T06:34:22.217743Z,jeffersongoncalves-laravel-rust-queue-worker,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-queue-worker,"Queue hub for Laravel for Rust: receives jobs from other apps over HTTP (token, HTTPS, allowed root) and runs each one in its app, PHP or Rust, with retries and deduplication"
+2026-12-09T06:35:11.653959Z,agent-brief,0.1.0,0,0,https://github.com/attila-albert/agent-brief,"Write and check a six-line project brief before handing a task to an AI coding agent (Claude Code, Codex, Gemini CLI, local models)."
+2026-12-09T06:39:59.54424Z,bald-resolve-shard-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T06:40:26.781339Z,dreamvm-alloc,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Track memory allocations by runtime component in DREAM
+2026-12-09T06:40:35.598166Z,dreamvm-test-macro,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Test attribute for running Rust tests inside a fresh DREAM VM
+2026-12-09T06:40:44.581118Z,dreamvm-test-toolchain,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Locate the pinned OTP and Elixir toolchains and run bounded child processes for DREAM tests
+2026-12-09T06:40:54.016726Z,erly-source,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Tree-sitter lossless source CST parsing for Erlang, Elixir, and Gleam, plus Elixir scanners for module and function definitions, relationship calls, and doc attributes."
+2026-12-09T06:41:03.446779Z,erly-symbols,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"BEAM identity types for atoms, processes, ports, references, and nodes, with portable term hashing"
+2026-12-09T06:44:14.983822Z,dreamvm-core-word,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Tagged BEAM values, atom tables, and memory space identifiers for DREAM"
+2026-12-09T06:44:22.247443Z,jeffersongoncalves-laravel-rust-report-url,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-report-url,"Expiring, signed download links for generated reports in Laravel for Rust"
+2026-12-09T06:47:34.054227Z,thlcoin,0.1.0,0,0,https://github.com/thlcoin/thlcoin-rust,"Unofficial async client for the THL Coin web API v2: buy/sell THL, slip upload, webhook verification"
+2026-12-09T06:47:40.057584Z,cortexa-aws-redshift-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS REDSHIFT-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T06:47:56.744576Z,cortexa-aws-redshift-serverless,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS REDSHIFT-SERVERLESS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T06:48:09.802115Z,beauty-share,0.1.0,0,0,https://github.com/HZHCoder1990/beauty_share,下载微信公众号图片
+2026-12-09T06:48:17.167746Z,cortexa-aws-rekognition,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS REKOGNITION service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T06:48:28.602252Z,cortexa-aws-repostspace,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS REPOSTSPACE service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T06:48:44.989514Z,cortexa-aws-resiliencehub,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RESILIENCEHUB service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T06:50:35.66162Z,bald-script-class-spill,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T06:54:18.725923Z,erly-crashdump,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"OTP erl_crash.dump reader, text encoder, and structured CBOR schemas for the erly toolbox."
+2026-12-09T06:54:22.219271Z,jeffersongoncalves-laravel-rust-resend,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-resend,"Resend API client for Laravel for Rust: emails, batch, domains, API keys, audiences, contacts, segments, broadcasts, templates and webhooks"
+2026-12-09T06:54:27.541875Z,luroa-spec,0.1.0,0,0,https://gitlab.com/senthillai/luroa-sdks,"Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency Rust spec constants, pl…"
+2026-12-09T06:56:06.513359Z,cortexa-aws-resiliencehubv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RESILIENCEHUBV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T06:58:32.893325Z,wasmoffice,0.0.0,0,0,https://github.com/elliothux/wasmoffice,"Placeholder for wasmoffice, a browser Office SDK. No SDK release yet."
+2026-12-09T06:59:44.266881Z,tps6287x,0.1.0,0,0,https://github.com/Georges760/tps6287x-rs,"Platform-agnostic Rust driver for the TPS6287x (TPS62870, TPS62871, TPS62872, TPS62873) step-down converters with I2C interface."
+2026-12-09T06:59:59.853992Z,bald-teardown-marker,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T07:01:16.990526Z,sourcedriver,0.1.0,0,0,,Git-like CLI version control backed by Google Drive
+2026-12-09T07:02:46.507638Z,ina230,0.1.0,0,0,https://github.com/Georges760/ina230-rs,"Platform-agnostic Rust driver for the INA230 current, voltage and power monitor with alert."
+2026-12-09T07:04:15.635267Z,erly-epmd,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Erlang Port Mapper Daemon (EPMD) protocol codec, daemon state machine, cookie reader, and blocking/tokio adapters."
+2026-12-09T07:04:22.178377Z,jeffersongoncalves-laravel-rust-rewardful,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-rewardful,"Rewardful API client for Laravel for Rust: affiliates, affiliate links, referrals and commissions"
+2026-12-09T07:05:48.804138Z,cortexa-aws-resource-explorer-2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RESOURCE-EXPLORER-2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T07:06:38.388887Z,tmp464,0.1.0,0,0,https://github.com/Georges760/tmp464-rs,Platform-agnostic Rust driver for the TMP464 and TMP468 multi-channel remote and local temperature sensors.
+2026-12-09T07:09:47.049382Z,tps53647,0.1.0,0,0,https://github.com/GPTechinno/tps53647,"Async, no_std driver for the TPS53647 4-phase PMBus buck controller with VID output voltage"
+2026-12-09T07:10:11.903416Z,bald-wasm-replace-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T07:11:14.579152Z,xzc-visa-financial-calc,0.1.0,0,0,https://github.com/xzcacademic/xzc-visa-financial-calc,"2026-2027 Hong Kong IANG, UK UKVI/IHS & US F-1/OPT student visa and financial proof benchmark library by XZC Academic"
+2026-12-09T07:14:15.212586Z,dreamvm,0.0.1-pre.0,0,0,https://github.com/erly-dreamer/dreamvm,"DREAM's Rust SDK and embeddable BEAM virtual machine for actors, supervision, clustering, sandboxed isolates, and OTP/Elixir interop"
+2026-12-09T07:14:22.289756Z,jeffersongoncalves-laravel-rust-salesforce,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-salesforce,"Salesforce REST API client for Laravel for Rust: SOQL queries, SOSL search and sObject CRUD with a cached OAuth username-password session"
+2026-12-09T07:15:43.689139Z,cortexa-aws-resource-groups,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RESOURCE-GROUPS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T07:19:52.409908Z,tweeq-slint-editor,0.2.0-alpha.1,0,0,https://github.com/Aodaruma/tweeq-rs,Rust editing bridge for Tweeq Slint controls
+2026-12-09T07:19:59.5237Z,bald-args-pe-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
