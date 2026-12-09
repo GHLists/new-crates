@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T08:19:43.549766Z,viso-spirv,0.1.0,0,0,https://github.com/visoui/viso,A SPIR-V binary module writer.
+2026-12-09T08:20:04.518684Z,bald-layout-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T08:20:53.403739Z,viso-gpu,0.1.0,0,0,https://github.com/visoui/viso,"A small, statically specialized GPU RHI for Viso: Metal, Vulkan, D3D12, WebGPU and GLES."
+2026-12-09T08:21:58.325745Z,viso-svg,0.1.0,0,0,https://github.com/visoui/viso,"An SVG parser producing a normalized vector document, for Viso."
+2026-12-09T08:22:42.093186Z,zenhash,0.1.0,0,0,https://github.com/imazen/zenhash,"Safe Rust hashing: XXH3, MurmurHash3, rapidhash v3, FNV and a pinned nonportable FxHasher."
+2026-12-09T08:22:42.327613Z,openstack-cli-resource-optimization,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack CLI Resource-optimization commands
+2026-12-09T08:23:07.600613Z,viso-image,0.1.0,0,0,https://github.com/visoui/viso,"Raster image decoding for Viso: PNG, JPEG, GIF, WebP, AVIF, BMP, ICO, QOI, EXR, HDR and KTX2."
+2026-12-09T08:24:12.612647Z,viso-media,0.1.0,0,0,https://github.com/visoui/viso,Audio and video playback through the OS for Viso.
+2026-12-09T08:24:16.009621Z,erly-storage,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Offline BEAM persistence formats: ETS tab2file snapshots, DETS v9 tables, disk_log logs, and Mnesia directories."
+2026-12-09T08:24:26.131295Z,jeffersongoncalves-laravel-rust-scanner-guard-caddy,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-caddy,"Caddy denylist sink for laravel-rust-scanner-guard: every banned IP and ip_blocklist entry in a Caddyfile snippet (client_ip matcher + abort), reloaded on change"
+2026-12-09T08:25:22.08254Z,viso-platform,0.1.0,0,0,https://github.com/visoui/viso,"The OS layer of Viso: windows, surfaces, input, lifecycle and native handles."
+2026-12-09T08:25:33.565819Z,mathrax,0.1.0,0,0,https://github.com/TortoTech/mathrax,A native Rust mathematical processing and OpenType MATH typesetting engine
+2026-12-09T08:25:51.086788Z,cortexa-aws-route53globalresolver,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ROUTE53GLOBALRESOLVER service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T08:28:21.867855Z,pite-anim,0.6.0,0,0,https://github.com/piteengine/pite,Animation library data model and .ptanim TOML format for Pite.
+2026-12-09T08:28:23.410201Z,r_engine_net,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,HTTP and WebSocket client abstraction for r_engine (native and wasm)
+2026-12-09T08:29:09.375312Z,r_engine_audio,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,Audio playback (kira) for r_engine
+2026-12-09T08:30:02.385363Z,bald-relink-store,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T08:30:08.830992Z,r_engine_input,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Input handling for r_engine: keyboard, mouse, gamepad and touch"
+2026-12-09T08:30:09.783117Z,revenuecat-for-laravel,0.0.0,0,0,https://github.com/enigmabyte-hq/revenuecat-for-laravel,RevenueCat webhooks and entitlements for Laravel for Rust.
+2026-12-09T08:30:30.197702Z,r_engine_localization,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,Fluent-based localization for r_engine
+2026-12-09T08:30:42.547562Z,r_engine_mods,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Mod packages for r_engine: manifest, defs and assets"
+2026-12-09T08:33:29.795921Z,qw-integrations,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,"Ticketing and source-control integrations (GitHub, GitLab, Jira, Linear) for QuantaWatch"
+2026-12-09T08:33:30.229074Z,qw-tee,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,"Offline verification (and Linux collection) of AWS Nitro Enclaves attestation documents, AMD SEV-SNP attestation reports and Intel TDX DCAP quotes, with Intel PCS / AMD KDS collateral and CRLs, for Q…"
+2026-12-09T08:33:30.752535Z,qw-tpm,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,"Minimal TPM 2.0 quote client, EK certificate verification and credential activation for QuantaWatch attestation"
+2026-12-09T08:33:31.69399Z,qw-cbom,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,Cryptographic Bill of Materials (CBOM) generation and posture scoring
+2026-12-09T08:34:16.877569Z,dreamvm-core-bif,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Registration and execution interface for BEAM built-in and native functions in DREAM
+2026-12-09T08:34:26.195543Z,jeffersongoncalves-laravel-rust-scanner-guard-cloudflare,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare,"Cloudflare denylist sink for laravel-rust-scanner-guard: keeps a Custom IP List in sync with the bans, blocked at the edge by a WAF rule"
+2026-12-09T08:35:51.396234Z,cortexa-aws-route53profiles,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ROUTE53PROFILES service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T08:36:17.067101Z,viso-rig,0.1.0,0,0,https://github.com/visoui/viso,"Model rigs for Viso: node hierarchies, skins, morphs and animations."
+2026-12-09T08:37:06.383717Z,openstack-cli-shared-file-system,0.1.0,0,0,https://github.com/gtema/openstack,OpenStack CLI Shared-file-system commands
+2026-12-09T08:37:49.640262Z,x_real_ip,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Read the client IP from proxy and CDN headers
+2026-12-09T08:38:47.335032Z,loeres-cli,0.28.0,0,0,https://github.com/nabbisen/loeres,"Loeres command-line front door: read a problem file, solve it, print the answer and the settings used."
+2026-12-09T08:40:05.080533Z,bald-resolve-binding,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T08:41:04.651555Z,liquidsrs,0.0.0,0,0,https://github.com/enigmabyte-hq/LiquidSRS-Core,"A spaced-repetition server for any subject, reviewed through the AI assistants you already use (MCP), scheduled with FSRS."
+2026-12-09T08:42:46.263123Z,r_engine_render,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"wgpu renderer for r_engine: sprites, shapes, text, vector map and an optional 3D pass"
+2026-12-09T08:43:26.759521Z,qw-store,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,"SQLite-backed, tenant-scoped persistence for QuantaWatch"
+2026-12-09T08:44:15.325731Z,dreamvm-etf,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Erlang external term format encoding and decoding for DREAM terms
+2026-12-09T08:44:25.431135Z,jeffersongoncalves-laravel-rust-scanner-guard-haproxy,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-haproxy,"HAProxy denylist sink for laravel-rust-scanner-guard: every banned IP and ip_blocklist entry in an HAProxy ACL file (one IP or CIDR per line), reloaded on change"
+2026-12-09T08:45:54.319383Z,cortexa-aws-route53resolver,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS ROUTE53RESOLVER service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T08:50:02.730267Z,bald-resolve-dso-commons,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T08:50:24.325043Z,viso-shader,0.1.0,0,0,https://github.com/visoui/viso,"The Viso shader compiler: .vs shaders to MSL, SPIR-V, HLSL, WGSL and GLSL."
+2026-12-09T08:50:51.425335Z,smwasmer,0.0.1,0,0,https://github.com/smwasm/smwasmer.git,WebAssembly runtime and compiler for SmartModule
+2026-12-09T08:54:08.333461Z,r_engine_save,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,Deterministic save/load format (postcard + zstd) for r_engine
+2026-12-09T08:54:16.84346Z,dreamvm-resources,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Native resource lifecycles and VM-owned coordination for DREAM
+2026-12-09T08:54:26.176316Z,jeffersongoncalves-laravel-rust-scanner-guard-nginx,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-nginx,"nginx denylist sink for laravel-rust-scanner-guard: banned IPs as nginx deny lines, reloaded on change"
+2026-12-09T08:56:26.694107Z,cortexa-aws-rtbfabric,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RTBFABRIC service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T08:58:48.540255Z,viso-text,0.1.0,0,0,https://github.com/visoui/viso,"The text and font runtime of Viso: shaping, BiDi, line layout and glyph rasterization."
+2026-12-09T09:02:57.115178Z,laranative-catalog,0.1.0,0,0,https://github.com/stackrats/laranative,"The native features and plugins a LaraNative app can include, what each needs on Android and iOS, and plugins' manifests."
+2026-12-09T09:02:58.420465Z,laranative-dev-protocol,0.1.0,0,0,https://github.com/stackrats/laranative,The messages between the LaraNative dev server and the LaraNative Dev app on a phone.
+2026-12-09T09:03:01.813635Z,laranative-build,0.1.0,0,0,https://github.com/stackrats/laranative,"A LaraNative phone app's build script (Tauri's build, the web files and views it watches, its plugins, and a Laravel Go app built as a C library), and a LaraNative plugin's."
+2026-12-09T09:03:02.943836Z,laranative-dev-console,0.1.0,0,0,https://github.com/stackrats/laranative,"The dev console `laranative dev` serves: a Laravel Rust app, with Vue pages through Inertia."
+2026-12-09T09:03:04.274821Z,tauri-plugin-laranative,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's native bridge: the phone's features and native screens, in Kotlin and Swift, for Rust, and their events streamed back."
+2026-12-09T09:04:16.710914Z,erly-release,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"OTP release artifacts (.rel, .app, .appup, .relup, .boot, sys.config, vm.args, RELEASES), optional tarball walker, and optional project/lockfile discovery."
+2026-12-09T09:04:27.229113Z,jeffersongoncalves-laravel-rust-scanner-guard-traefik,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-traefik,"Traefik integration for laravel-rust-scanner-guard: banned IPs as a denyip middleware, through the file or the HTTP provider"
+2026-12-09T09:05:41.208524Z,r_engine_collision,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"2D collision detection, triggers, queries and kinematic movement for r_engine"
+2026-12-09T09:05:48.279835Z,cortexa-aws-rum,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS RUM service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T09:06:13.494979Z,laranative-engine,0.1.0,0,0,https://github.com/stackrats/laranative,"Everything the LaraNative tooling does, as a library any client can drive: doctor, install, new, build, run, signing, and dev with its console and device tools."
+2026-12-09T09:08:03.572831Z,viso-dev-protocol,0.1.0,0,0,https://github.com/visoui/viso,The development link between the viso CLI and a running Viso app.
+2026-12-09T09:10:57.484752Z,intertense,0.2.0,0,0,https://github.com/pasocon-renai/intertense,basic dictionary based tokenization
+2026-12-09T09:13:57.952756Z,bald-resolve-extract-demand,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T09:14:05.169439Z,bald-resolve-extract-queue,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T09:14:17.259846Z,erly-syntax,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Pure-Rust, sans-I/O BEAM ASTs, Core Erlang, specs, EDoc, behaviours, and cross-dialect rendering, with opt-in Elixir Dbgi/typespec support, Gleam .cache reading, and structural module diffing."
+2026-12-09T09:14:22.269507Z,jeffersongoncalves-laravel-rust-security-headers,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-security-headers,"Baseline security headers (CSP with per-request nonce, HSTS, and friends) for Laravel for Rust."
+2026-12-09T09:15:52.147949Z,cortexa-aws-s3-control,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS S3-CONTROL service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T09:16:18.499763Z,laranative-plugin-biometrics,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's biometrics plugin: Face ID, fingerprints, or the device's PIN, to confirm it's the owner. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T09:16:44.346699Z,twila,0.0.1,0,0,https://github.com/KwaminaWhyte/twila,Twila: one language for native mobile apps and games. This crate holds the name; install Twila with Homebrew or its install script.
