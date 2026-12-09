@@ -1,0 +1,89 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T15:18:47.674225Z,llm-suite-decision,0.2.0,0,0,https://github.com/kkkqkx123/llm-suite,Decision capability for LLM providers (OpenAI and Jev/TypeSafe styles)
+2026-12-09T15:18:57.26302Z,bald-resolve-dso-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:19:00.417532Z,chematic-surface,1.3.4,0,0,https://github.com/kent-tokyo/chematic,Volumetric grid sampling and molecular isosurfaces
+2026-12-09T15:19:16.174789Z,llm-suite-discovery,0.2.0,0,0,https://github.com/kkkqkx123/llm-suite,Network model discovery for llm-suite providers
+2026-12-09T15:19:19.891887Z,bald-resolve-extract-shadows,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:19:31.023456Z,rsemu-dev-platform,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-platform,"Platform devices for the rsemu emulator: RISC-V CLINT/PLIC, ARM GIC/PL011, virtio, 16550, Linux boot, networking"
+2026-12-09T15:19:36.616622Z,bald-resolve-group-passes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:19:56.403478Z,bald-resolve-script-opening,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:19:57.194295Z,umeme,0.1.0,0,0,https://github.com/coleRodneyMigisha/umeme,"A battery and power-cut guard: learns your real runtime, warns, saves your work, suspends."
+2026-12-09T15:20:15.376179Z,bald-resolve-shards,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:20:40.791631Z,bald-tlsdesc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:22:29.352125Z,autoresearch-rs,0.1.1,0,0,https://github.com/wolven-tech/autoresearch-rs,"Measured improvement loops in Rust: frozen gates, one candidate per Git worktree, a journaled keep or discard"
+2026-12-09T15:22:51.111145Z,saddler-core,0.1.1,0,0,https://github.com/celestiaorg/saddler,"Types and traits shared by saddler providers, MCP hosting and session stores. No I/O."
+2026-12-09T15:22:52.939157Z,saddler-mcp,0.1.1,0,0,https://github.com/celestiaorg/saddler,"In-process MCP server that serves an app's ToolHost to agent harnesses, with per-turn allowlists and permission routing."
+2026-12-09T15:22:53.418257Z,saddler-store,0.1.1,0,0,https://github.com/celestiaorg/saddler,"Session transcript storage for saddler: the SessionStore trait, an AgentEvent recorder, SQLite, JSONL and memory engines, and a conformance suite."
+2026-12-09T15:22:54.452341Z,saddler-session,0.1.1,0,0,https://github.com/celestiaorg/saddler,"Sessions over saddler providers and stores: resume, mid-session provider switching with context carry-over, fork and rewind."
+2026-12-09T15:22:56.206853Z,saddler-providers,0.1.1,0,0,https://github.com/celestiaorg/saddler,"Agent harnesses behind saddler's Provider trait: Claude Code, Codex, Cursor, ACP agents and OpenAI-compatible endpoints."
+2026-12-09T15:24:42.172759Z,acp-rs,0.1.0,0,0,https://github.com/Jack4A/acp-rs,"Async Rust SDK for Codex, Claude Code and native ACP agents"
+2026-12-09T15:25:11.248757Z,wf-types,0.1.0,0,0,https://github.com/kkkqkx123/wf-agent,Core domain types shared across the workspace
+2026-12-09T15:25:50.550156Z,cortexa-aws-snowball,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SNOWBALL service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T15:25:52.588907Z,wf-common,0.1.0,0,0,https://github.com/kkkqkx123/wf-agent,"Common utilities, errors and helpers shared across the workspace"
+2026-12-09T15:26:47.808566Z,wf-core,0.1.0,0,0,https://github.com/kkkqkx123/wf-agent,Core runtime abstractions shared by the execution engines
+2026-12-09T15:27:08.128451Z,erallm,0.1.1,0,0,https://github.com/erallm/erallm,"EraLLM CLI: check, run, serve, and bench native erallm-checkpoint v1 Checkpoints"
+2026-12-09T15:28:58.291821Z,rsemu-accel,0.1.0,0,0,https://github.com/rsemu/rsemu-accel,KVM hardware acceleration for the rsemu emulator's x86 machines
+2026-12-09T15:29:58.729588Z,offline-protocol-webrtc-direct,0.35.0,0,0,https://github.com/Offline-Protocol/offline-protocol-sdk,A WebRTC Direct listener for the Offline Protocol SDK: a page on the local network dials a native device from a code
+2026-12-09T15:30:21.750824Z,bald-elf-memory,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:32:37.719948Z,confium-ceremony,0.10.3,0,0,https://github.com/confium/confium,"Auditable dealer ceremony transcripts, destruction attestations, and committee rotation for Confium threshold schemes"
+2026-12-09T15:32:44.329125Z,nightside-armor,0.2.0-rc.1,0,0,https://github.com/starside-io/nightside,"The Nightside armor text block and .nightside file form: one compact envelope as strict base64 text, decoded tolerantly. No I/O, no_std."
+2026-12-09T15:32:45.78587Z,confium-tc-ecdh,0.10.3,0,0,https://github.com/confium/confium,"Threshold ECDH — dealer sharing of a static private scalar and T-of-N Diffie-Hellman key agreement over X25519, X448, P-256, and P-384"
+2026-12-09T15:32:51.804776Z,hasard-time-driver,0.3.1,0,0,https://github.com/jorgeandrecastro/Hasard,Time-driver trait for async RISC-V embedded systems using hasard-time.
+2026-12-09T15:32:52.533702Z,confium-tc-slh-dsa,0.10.3,0,0,https://github.com/confium/confium,Threshold SLH-DSA (FIPS 205) research prototype — dealer sharing of the signing seed and T-of-N controlled signing for SLH-DSA-SHAKE-128s/128f
+2026-12-09T15:33:04.369304Z,pqscan,1.0.0,0,0,https://github.com/ethoic-inc/pqscan,"Find quantum-vulnerable cryptography in code, keys, configs and live TLS endpoints"
+2026-12-09T15:34:34.737081Z,laravel-rust-query-builder,0.5.0,0,0,https://github.com/cesarzambranod/laravel-rust-query-builder,"Type-safe, allowlist-driven query building from HTTP query strings for Laravel Rust"
+2026-12-09T15:34:54.120635Z,pioupiou-moteur-jepa,0.1.0,0,0,https://github.com/ricuicui/pioupiou-moteur-jepa,"Pioupiou moteur JEPA: CPU inference engine for JEPA text encoders stored as GGUF files, with an OpenAI-compatible server and a stable C API."
+2026-12-09T15:35:14.022532Z,hasard-unitrait-macros,0.3.1,0,0,https://github.com/jorgeandrecastro/Hasard,Procedural macros for global implementation traits in RISC-V embedded Rust.
+2026-12-09T15:35:53.907659Z,cortexa-aws-socialmessaging,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SOCIALMESSAGING service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T15:38:45.423518Z,rsemu-usermode,0.1.0,0,0,https://github.com/rsemu/rsemu-usermode,Linux user-mode emulation for the rsemu emulator
+2026-12-09T15:40:21.871406Z,bald-elf-replace-first,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:42:14.665551Z,mcp-firewall,0.1.0,0,0,https://github.com/notzenco/mcp-firewall,"Security proxy that logs, inspects and blocks dangerous MCP traffic between an AI agent and its MCP servers"
+2026-12-09T15:43:05.799586Z,hasard-usb-driver,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async USB driver traits for device and host stacks in RISC-V embedded Rust.
+2026-12-09T15:43:30.994191Z,wf-plugin-sdk,0.1.0,0,0,https://github.com/kkkqkx123/wf-agent,SDK for building native and WASM plugins
+2026-12-09T15:44:09.6619Z,wf-metrics,0.1.0,0,0,https://github.com/kkkqkx123/wf-agent,Metrics collection primitives
+2026-12-09T15:45:05.858042Z,tatu,0.1.0,0,0,https://github.com/mazulo/tatu,"Tatu — a Rust CLI that makes every new machine home. Idempotent, declarative setup replication for Claude Code / Cursor."
+2026-12-09T15:45:13.633039Z,agent-tripwire,0.1.0,0,0,https://github.com/notzenco/agent-tripwire,"Honeytoken credentials that alert when an AI coding agent reads, leaks or uses them"
+2026-12-09T15:45:51.539567Z,cortexa-aws-ssm-contacts,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SSM-CONTACTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T15:46:10.49305Z,sensirion-scd4x,0.1.0,0,0,https://github.com/swigg/sensirion-scd4x,"Platform-agnostic no_std Rust driver for the Sensirion SCD40, SCD41 and SCD43 CO2 sensors"
+2026-12-09T15:48:15.522584Z,super-code,0.1.0,0,0,https://github.com/coderaidershaun/super-code,"A small CLI that runs coding agents on a request, checks their work and records every call"
+2026-12-09T15:48:53.871437Z,rsemu-dev-display,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-display,Display controllers and panels for the rsemu emulator
+2026-12-09T15:49:32.718Z,orthel-core,0.1.0-alpha.0,0,0,https://github.com/sigma-2026/orthel,"Clean-room, zero-dependency, no_std-compatible orthogonal layered graph layout engine with fixed ports and mental-map stability."
+2026-12-09T15:49:36.58923Z,orthel-abi,0.1.0-alpha.0,0,0,https://github.com/sigma-2026/orthel,Zero-JSON flat TypedArray binary wire protocol (OTHL v1) for orthel WASM and FFI boundaries.
+2026-12-09T15:50:03.671398Z,parshwa-dataforge,0.1.1,0,0,https://github.com/parshwa282011/dataforge,"Raw Rust FFI bindings for Dataforge, the C library: file handling, data formats and serialization."
+2026-12-09T15:50:14.825251Z,bald-elf-replace-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T15:50:49.067643Z,packetra,0.1.1,0,0,https://github.com/parshwa282011/packetra,"Raw Rust FFI bindings for Packetra, the C library: URLs, DNS, TCP/UDP, HTTP, WebSockets and TLS."
+2026-12-09T15:51:57.543426Z,baozi-model,0.2.0,0,0,https://github.com/Latias94/baozi,Headless pure-Rust procedural 3D modeling kernel and Recipe v1 compiler for Baozi scenes
+2026-12-09T15:52:16.629782Z,apk-manifest-lint,0.1.0,0,0,https://github.com/visualcraft-lab/apk-manifest-lint-rs,"Zero-dependency validator for Android APK/AAB and WebView wrapper manifests: applicationId rules, SDK levels, versionCode bounds, permissions audit, cleartext HTTP policy, and deep-link checks."
+2026-12-09T15:54:15.7169Z,baozi-session,0.2.0,0,0,https://github.com/Latias94/baozi,Transactional recipe authoring and artifact storage for Baozi
+2026-12-09T15:54:24.099652Z,hasard-net,0.4.2,0,0,https://github.com/jorgeandrecastro/Hasard,No-heap async network stack for RISC-V embedded and real-time systems.
+2026-12-09T15:55:50.460489Z,cortexa-aws-ssm-guiconnect,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SSM-GUICONNECT service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T15:58:49.144386Z,rsemu-dev-secure,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-secure,Secure elements and NFC controllers for the rsemu emulator
+2026-12-09T15:59:58.587958Z,agent-cli-contract,0.1.0,0,0,https://github.com/etoilee-ai/agent-cli-maintenance,"Shared installation, update and shutdown types for agent-cli-maintenance."
+2026-12-09T16:00:00.49539Z,agent-cli-maintenance,0.1.0,0,0,https://github.com/etoilee-ai/agent-cli-maintenance,"Inspect, install, update and verify the Codex CLI and Claude Code selected by a host application."
+2026-12-09T16:02:51.262397Z,ahi-policy,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Pure authorization policy evaluation, capability tokens, and execution modes for ahi"
+2026-12-09T16:02:54.607397Z,ahi-agent,0.1.0,0,0,https://github.com/ahi-sh/ahi,"UI-free, HTTP-free agent runtime contracts, messages, protocols, and deterministic ports for ahi"
+2026-12-09T16:03:29.927348Z,cmi-docx-rs,0.1.0,0,0,https://github.com/childmindresearch/cmi-docx-rs,Declarative async authoring and preserving editing of Word documents
+2026-12-09T16:04:53.178381Z,orderfill,0.1.0,0,0,https://github.com/orderfill/orderfill-rust,"OrderFill: trade your own MT5 account from anywhere, by canonical symbol name"
+2026-12-09T16:04:53.792458Z,hasard-net-driver-channel,0.5.1,0,0,https://github.com/jorgeandrecastro/Hasard,Async channel-based network driver toolkit for RISC-V embedded TCP/IP stacks.
+2026-12-09T16:05:26.177758Z,motion-easing-kit,0.1.0,0,0,https://github.com/framekit-lab/motion-easing-kit-rs,"Zero-dependency 2D motion graphics math crate: cubic-bezier easing, damped spring curves, SMPTE/frame timecode conversion, and deterministic rank interpolation for data-driven animations."
+2026-12-09T16:05:51.509822Z,cortexa-aws-ssm-incidents,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SSM-INCIDENTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T16:06:25.003713Z,bald-coff-tail-merge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T16:08:37.280789Z,re_cef_dll_sys,0.1.0+158.0.7,0,0,https://github.com/rerun-io/re_cef,Rerun's fork of the cef-rs sys crate (cef-dll-sys)
+2026-12-09T16:08:41.307463Z,re_cef,0.1.0+158.0.7,0,0,https://github.com/rerun-io/re_cef,Use CEF in Rust. Rerun's fork of the cef crate.
+2026-12-09T16:09:06.604838Z,rsemu-dev-k210,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-k210,Kendryte K210 peripherals and boards for the rsemu emulator
+2026-12-09T16:09:38.521474Z,rcalc-gui,0.1.0,0,0,https://github.com/jo-neves/rcalc,"Desktop calculator with history and themes, built on GPUI. Installs the `rcalc` binary."
+2026-12-09T16:13:32.231203Z,realnative-biometrics,0.1.0-alpha.10,0,0,https://github.com/ovvyx/realnative,"RealNative module: biometric authentication (Face ID, Touch ID, BiometricPrompt) and secrets and signing keys unlocked by it."
+2026-12-09T16:13:54.146708Z,realnative-datetime,0.1.0-alpha.10,0,0,https://github.com/ovvyx/realnative,"RealNative module: dates and times (jiff) and locale-aware formatting of dates, times, relative times and numbers (ICU4X), in the app's language."
+2026-12-09T16:14:01.267595Z,veynu,0.1.0,0,0,,A runtime-free plugin and service container for Rust.
+2026-12-09T16:14:02.739685Z,realnative-system-format,0.1.0-alpha.10,0,0,https://github.com/ovvyx/realnative,"RealNative module: dates, times, relative times and numbers formatted by the platform with the user's system settings (Foundation on iOS, android.icu on Android)."
+2026-12-09T16:14:05.186121Z,realnative-files,0.1.0-alpha.10,0,0,https://github.com/ovvyx/realnative,"RealNative module: picking documents, saving and sharing files, opening them in other apps (UIDocumentPickerViewController, UIActivityViewController and Quick Look on iOS; the Storage Access Framewor…"
+2026-12-09T16:15:27.31675Z,hasard-unitrait,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,"Global implementation traits for RISC-V embedded Rust, resolved at link time."
+2026-12-09T16:15:51.77723Z,cortexa-aws-ssm-quicksetup,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SSM-QUICKSETUP service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T16:15:52.116422Z,anymcpapp,0.0.1,0,0,,Hello from anymcpapp
+2026-12-09T16:18:38.586073Z,libsql-remote-pooled,0.10.0-hub.1,0,0,https://github.com/Romanillos-Hub/libsql,"The libSQL database library, with remote connections that share sockets and leave no streams on the server"
+2026-12-09T16:19:20.922389Z,rsemu-dev-usb,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-usb,USB host and device controllers and USB devices for the rsemu emulator
+2026-12-09T16:19:49.475029Z,zencodec-coroutine,0.1.0,0,0,https://github.com/imazen/zencodec,Write zencodec incremental decoders as straight-line async code; the compiler synthesises the resumable state machine
+2026-12-09T16:19:50.409734Z,zencodec-io,0.1.0,0,0,https://github.com/imazen/zencodec,"Drivers that run zencodec incremental and pull-based decoders over files, streams, slices and async sources"
+2026-12-09T16:19:51.347499Z,zenmeta,0.1.0,0,0,https://github.com/imazen/zencodec,"Shared image metadata inspection, retention and inventory implementation"
+2026-12-09T16:19:52.512363Z,zencodec-media,0.1.0,0,0,https://github.com/imazen/zencodec,"Media contracts for zen codecs: packets, tracks, frames, codec sessions, sans-I/O containers, and animation over video"
+2026-12-09T16:19:54.151881Z,zencodec-media-testkit,0.1.0,0,0,https://github.com/imazen/zencodec,Conformance checks and reference implementations for zencodec-media sessions and containers
