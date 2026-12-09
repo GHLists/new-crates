@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T18:18:58.601067Z,hasard-net-async,0.9.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async TCP/IP network stack for RISC-V embedded systems.
+2026-12-09T18:19:09.677125Z,conn-pool,0.2.0,0,0,https://tangled.org/did:plc:iuqxbxvdyuflfioxutqbxeqw,Generic connection pool powered by plusthree statecharts
+2026-12-09T18:20:02.23075Z,bald-layout-bin-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:21:46.164712Z,rclipboard,0.0.1,0,0,https://github.com/github/rclipboard,"A small, typed, native clipboard library"
+2026-12-09T18:22:04.843617Z,bsonic-mcp,0.6.2,0,0,https://github.com/7erry/BSONic,"MCP server for the BSONic Redis protocol, vector search, and Atlas cache proxy"
+2026-12-09T18:22:08.849843Z,bsonic,0.6.2,0,0,https://github.com/7erry/BSONic,Redis-compatible in-memory database with MongoDB Atlas wire-protocol cache proxy
+2026-12-09T18:23:08.922149Z,rsemu-dev-nes,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-nes,"NES/Famicom hardware (PPU, APU, cartridges) and boards for the rsemu emulator"
+2026-12-09T18:23:32.708936Z,sentinel-ai-jailbreak-analysis,0.2.0,0,0,https://github.com/notzenco/sentinel,Jailbreak content checks for the Sentinel scanner
+2026-12-09T18:24:21.158097Z,seikika-languages,0.0.0,0,0,https://github.com/seikika/seikika,Reserved for Seikika's file-to-language resolver. This version has no API and is yanked; the first working version ships with the next Seikika workspace release.
+2026-12-09T18:25:53.084525Z,cortexa-aws-taxsettings,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TAXSETTINGS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T18:27:15.82965Z,knotrel-cluster,1.5.0,0,0,https://github.com/knotrel/knotrel,"Cluster control plane for Knotrel: graph catalog, ownership claims, migration records and creation idempotency."
+2026-12-09T18:27:23.671104Z,knotrel-client,1.5.0,0,0,https://github.com/knotrel/knotrel,"Asynchronous Rust client for the Knotrel graph connectivity server, with owner routing for cluster mode."
+2026-12-09T18:28:10.797744Z,gpui_platform_windows,0.3.0,0,0,https://github.com/zed-industries/gpui,The Windows platform backend for GPUI
+2026-12-09T18:28:44.099654Z,flight-host-audio-codecs,0.7.0,0,0,https://github.com/flighthq/flight,"Rust-native MP3, Ogg Vorbis and WAV decode provider for Flight audio"
+2026-12-09T18:29:57.57526Z,twinseal,0.1.0,0,0,https://github.com/teamlbdev/twinseal-rust,Twin Seal v1: two-key encryption with HKDF-SHA256 and XChaCha20-Poly1305.
+2026-12-09T18:30:11.085401Z,bald-layout-dyn-copies,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:30:12.494065Z,hasard-usb,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async USB device and host stack for RISC-V embedded Rust.
+2026-12-09T18:32:52.823584Z,human_core,0.1.1,0,0,https://github.com/jCzachor6/bevy-human,"Human recipe contract, body generation, rig fitting, skinning math, and clip adaptation. No Bevy and no I/O."
+2026-12-09T18:33:06.818723Z,human_assets,0.1.1,0,0,https://github.com/jCzachor6/bevy-human,"Native asset packages for generated humans: codecs, checked loading, catalogs, a GLB writer, and offline importers."
+2026-12-09T18:33:21.884106Z,bevy_human,0.1.1,0,0,https://github.com/jCzachor6/bevy-human,"Bevy plugin that generates rigged, dressed, animated humans at run time from a JSON recipe."
+2026-12-09T18:33:27.990856Z,human_tool,0.1.1,0,0,https://github.com/jCzachor6/bevy-human,"Command line tool for bevy_human: import asset packages, validate recipes, generate, bake, and write GLB files."
+2026-12-09T18:33:40.926669Z,human_preview,0.1.1,0,0,https://github.com/jCzachor6/bevy-human,"Preview window for bevy_human recipes: reload, animation controls, and screenshots."
+2026-12-09T18:33:47.772696Z,sentinel-ai-mcp-analysis,0.2.0,0,0,https://github.com/notzenco/sentinel,MCP server and agent configuration checks for the Sentinel scanner
+2026-12-09T18:33:52.182026Z,jzero-aot-ast,0.1.0,0,0,https://github.com/rabbittrix/jzero,AST definitions for JZero Java subset
+2026-12-09T18:34:11.801165Z,tempest-rust-sdk-macros,0.1.0,0,0,https://github.com/mauriciobenjamin700/tempest-rust-sdk,Procedural macros of tempest-rust-sdk. Use them through the tempest-rust-sdk crate.
+2026-12-09T18:34:15.059207Z,tempest-rust-sdk,0.1.0,0,0,https://github.com/mauriciobenjamin700/tempest-rust-sdk,Shared axum + SeaORM building blocks: a Rust port of the conventions in tempest-fastapi-sdk.
+2026-12-09T18:34:22.471147Z,jzero-aot-arena,0.1.0,0,0,https://github.com/rabbittrix/jzero,Arena allocator with deterministic deallocation for JZero runtime
+2026-12-09T18:34:35.670557Z,jzero-aot-lexer,0.1.0,0,0,https://github.com/rabbittrix/jzero,High-performance lexer for JZero Java subset
+2026-12-09T18:34:44.731427Z,jzero-aot-parser,0.1.0,0,0,https://github.com/rabbittrix/jzero,Recursive descent parser for JZero Java subset
+2026-12-09T18:35:00.662575Z,jzero-aot-types,0.1.0,0,0,https://github.com/rabbittrix/jzero,"Type system, inference, and checking for JZero"
+2026-12-09T18:35:44.170262Z,flight-host-net,0.7.0,0,0,https://github.com/flighthq/flight,"Native HTTP host: fills the net capability with a blocking HTTP client on per-request worker threads, usable from any async executor"
+2026-12-09T18:36:20.341547Z,aichat-lg,0.33.0,0,0,https://github.com/aslingguang/aichat-lg,All-in-one LLM CLI Tool
+2026-12-09T18:37:16.873747Z,glansu,0.0.1,0,0,,Reserved for an upcoming project.
+2026-12-09T18:37:27.750515Z,gpui_platform,0.3.0,0,0,https://github.com/zed-industries/gpui,Selects the GPUI platform backend for the current target
+2026-12-09T18:37:33.214787Z,tradesmart,2.3.0,0,0,https://github.com/trade-smart/TradeSmart-Rust-SDK,SDK for the TradeSmart API V2 (REST and WebSocket).
+2026-12-09T18:37:36.758349Z,tradesmart-cli,2.3.0,0,0,https://github.com/trade-smart/TradeSmart-Rust-SDK,The `tradesmart` login command of the TradeSmart SDK for Rust: log in once a day and save the token for `from_env`.
+2026-12-09T18:38:45.181846Z,easy-workflow,0.4.0,0,0,https://github.com/jorgeandrecastro/github-workflow,"Terminal dashboard to browse GitHub repositories, branches, pull requests, and CI/CD statuses"
+2026-12-09T18:40:00.945503Z,bald-layout-dyn-imports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:41:10.470096Z,rsemu-ffi,0.1.0,0,0,https://github.com/rsemu/rsemu-ffi,C ABI for the rsemu emulator over a caller-provided machine catalog
+2026-12-09T18:41:44.338189Z,flight-image-fetch,0.7.0,0,0,https://github.com/flighthq/flight,Fetches and decodes image URLs for native image hosts through host net and decode capabilities
+2026-12-09T18:41:54.026942Z,sentinel-ai-secret-analysis,0.2.0,0,0,https://github.com/notzenco/sentinel,Secret and high-entropy credential checks for the Sentinel scanner
+2026-12-09T18:44:33.699531Z,freeimagetovideo-prompt,0.1.0,0,0,https://gitlab.com/senthillai/freeimagetovideo-sdks,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Every video comes with sound and no watermark."
+2026-12-09T18:45:44.411035Z,flight-host-text,0.7.0,0,0,https://github.com/flighthq/flight,"Rust-native font loading, shaping and glyph rasterization capabilities for Flight"
+2026-12-09T18:45:51.760179Z,sentinel-ai-scanner,0.2.0,0,0,https://github.com/notzenco/sentinel,Scan orchestration for the Sentinel AI security scanner
+2026-12-09T18:46:23.501092Z,tsinterp,0.0.1,0,0,https://github.com/ep0ll/tsinterp,"A pure, sandboxed TypeScript interpreter written in Rust, powered by oxc"
+2026-12-09T18:47:15.786091Z,tsinterp-cli,0.0.1,0,0,https://github.com/ep0ll/tsinterp,Command-line interface for the tsinterp TypeScript interpreter
+2026-12-09T18:47:26.510468Z,agent-run-tracker,0.3.2,0,0,https://github.com/illusion-tech/agent-run-tracker,"Trustworthy CLI (`art`) for collecting, deduplicating, redacting, and summarizing AI coding agent runs across Git repositories."
+2026-12-09T18:49:01.845901Z,hasard-usb-synopsys-otg,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async Synopsys OTG USB driver for RISC-V embedded systems.
+2026-12-09T18:50:11.80357Z,bald-layout-dyn-version-nodes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:52:42.599444Z,graphar-rdf,0.1.0-alpha.2,0,0,https://github.com/Kanzo-Tech/graphar,"RDF in Apache GraphAr: an RDF graph that conforms to its shapes (SHACL, ShEx) as a table per shape, holding the nodes that validate against it, and an edge type per property between shapes, and its R…"
+2026-12-09T18:54:09.220522Z,strata-raftlog-check,0.1.0,0,0,https://github.com/VijayChamakuri/strata,Linearizability checker for concurrent operation histories
+2026-12-09T18:54:09.587286Z,strata-raftlog-core,0.1.0,0,0,https://github.com/VijayChamakuri/strata,"Clock, disk, and network interfaces for deterministic distributed systems"
+2026-12-09T18:54:09.980177Z,strata-raftlog-proto,0.1.0,0,0,https://github.com/VijayChamakuri/strata,Protobuf messages and gRPC bindings for the Strata log and KV store
+2026-12-09T18:54:11.453155Z,strata-raftlog-kv,0.1.0,0,0,https://github.com/VijayChamakuri/strata,Replicated key-value state machine with client operation deduplication
+2026-12-09T18:54:11.97286Z,strata-raftlog-log,0.1.0,0,0,https://github.com/VijayChamakuri/strata,Durable segmented append-only log with CRC-checked recovery
+2026-12-09T18:55:27.651069Z,flight-trianglebatch,0.7.0,0,0,https://github.com/flighthq/flight,"Indexed, textured and vertex-colored 2D triangle batch node drawn in one pass"
+2026-12-09T18:55:37.737259Z,loomfox-core,0.1.0,0,0,https://github.com/loomfoxAI/loomfox,"Loomfox's data: companies, workers, projects, tasks, worktrees, skills and memories, as plain folders under ~/loomfox."
+2026-12-09T18:55:41.812192Z,loomfox-agents,0.1.0,0,0,https://github.com/loomfoxAI/loomfox,"Loomfox's agent sessions: which worker runs which coding agent (Claude Code, Codex and others) in which worktree, and the hooks agents report through."
+2026-12-09T18:55:45.429197Z,loomfox-term,0.1.0,0,0,https://github.com/loomfoxAI/loomfox,"Loomfox's terminals: a program in a PTY with its screen kept by alacritty_terminal, plus key and color helpers. No UI."
+2026-12-09T18:55:49.542532Z,loomfox-host,0.1.0,0,0,https://github.com/loomfoxAI/loomfox,Loomfox's session host: a background process that keeps your workers' agent terminals running when the app quits or updates.
+2026-12-09T18:55:52.577658Z,sentinel-ai,0.2.0,0,0,https://github.com/notzenco/sentinel,"Offline-first security scanner for AI applications, agents, prompts and MCP servers"
+2026-12-09T18:55:54.104595Z,loomfox,0.1.0,0,0,https://github.com/loomfoxAI/loomfox,"Run teams of AI coding agents from the command line: hire workers, hand them tasks in their own git worktrees, and see who's doing what."
+2026-12-09T18:58:24.547Z,church-actor,0.2.0,0,0,https://github.com/sorinirimies/church,"Actors and message passing between nodes: a bounded mailbox, ask (local and remote), supervision, at-least-once and ordered delivery over any transport, a journal for restarts, and frames sealed with…"
+2026-12-09T18:58:49.238246Z,pureko,0.1.0,0,0,https://github.com/wahyudichrisdianto/pureko,"プレコ: one-command disk cleanup for a macOS dev machine: build artifacts, package caches, app caches, system junk, browser signing clones."
+2026-12-09T19:00:06.382586Z,hasard-boot,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,"Power-fail-safe bootloader for RISC-V embedded firmware, with trial boots, updates, and rollback."
+2026-12-09T19:02:16.982445Z,libudp-dns,0.4.0,0,0,https://github.com/libudp/libdns,A series of utilities for libudp to assist with DNS
+2026-12-09T19:04:59.174208Z,strata-raftlog-broker,0.1.0,0,0,https://github.com/VijayChamakuri/strata,Partitioned log and consumer group state machine for Strata
+2026-12-09T19:05:27.445572Z,flight-host-canvas,0.7.0,0,0,https://github.com/flighthq/flight,Native Canvas 2D host: lends HostCanvasCapability surfaces backed by a CPU rasterizer
+2026-12-09T19:06:42.537038Z,valdep,0.2.0,0,0,https://github.com/terrybrash/valdep,Only allowed dependencies.
+2026-12-09T19:08:47.690954Z,hasard-rp,0.9.1,0,0,https://github.com/jorgeandrecastro/Hasard,Async and blocking HAL for RP235x RISC-V cores in embedded Rust systems.
+2026-12-09T19:10:22.450126Z,zensally,0.2.0,0,0,https://github.com/imazen/zensally,Fast pure-Rust face detection and saliency for smart image cropping
+2026-12-09T19:10:24.751911Z,zensally-micro,0.2.0,0,0,https://github.com/imazen/zensally,"Pure-Rust SIMD micro-neural-network inference for zensally (MicroSalNet, YuNet, SelfieSeg)"
+2026-12-09T19:15:27.107783Z,flight-host-video-native,0.7.0,0,0,https://github.com/flighthq/flight,Renderer-neutral native HTTP Y4M video playback owner
+2026-12-09T19:15:32.929725Z,strata-raftlog-raft,0.1.0,0,0,https://github.com/VijayChamakuri/strata,Deterministic Raft consensus with snapshots and membership changes
+2026-12-09T19:18:46.096327Z,hasard-usb-logger,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async log facade implementation over USB serial for RISC-V embedded Rust.
+2026-12-09T19:18:48.435467Z,bald-layout-gnu-got-exports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T19:18:58.898789Z,bald-layout-ifunc-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T19:20:08.920061Z,bald-layout-input-placement,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
