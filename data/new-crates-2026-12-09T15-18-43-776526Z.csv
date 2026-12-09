@@ -1,0 +1,95 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T14:22:55.83027Z,toshi-vt,0.1.0,0,0,https://github.com/toshicloud/term,"Pure-Rust, #![forbid(unsafe_code)], clockless VT parser, grid, reflow, and scrollback engine"
+2026-12-09T14:23:09.16437Z,xdoc-model,0.1.0,0,0,https://github.com/chaojimct/findx,文档格式解析与版式模型：docx/doc/xlsx/xls/pptx/ppt/markdown/csv/rtf/pdf 文本 + 命中定位。零 UI 依赖，可独立复用
+2026-12-09T14:23:33.226014Z,lugos-otel,0.1.0,0,0,https://github.com/belenos-org/lugos,"GenAI spans and metrics of lugos runs, through the caller's own OpenTelemetry objects."
+2026-12-09T14:24:23.862604Z,jeffersongoncalves-laravel-rust-wistia,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-wistia,"Wistia Data API v1 client for Laravel for Rust: account, projects, medias, stats, visitors, events and captions"
+2026-12-09T14:25:16.579287Z,xdoc-gpui,0.1.0,0,0,https://github.com/chaojimct/findx,GPUI 文档视图组件：docx / markdown / pptx / xlsx 的通用渲染，配色与图片解码由宿主注入（零业务依赖）
+2026-12-09T14:25:52.300299Z,cortexa-aws-shield,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SHIELD service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T14:27:54.909539Z,proxcard-core,0.2.0,0,0,https://github.com/yufunagi/proxcard,no_std protocol encoder/decoder and typed card abstractions for JIS X 6319-4 (FeliCa) and ISO/IEC 7816-4.
+2026-12-09T14:28:09.456559Z,proxcard-pcsc,0.2.0,0,0,https://github.com/yufunagi/proxcard,"PC/SC transport, reader watcher, and CCID transparent session handling for proxcard."
+2026-12-09T14:28:18.991264Z,proxcard,0.2.0,0,0,https://github.com/yufunagi/proxcard,"Cross-platform Rust library for NFC and contactless smart cards (JIS X 6319-4 / FeliCa, ISO/IEC 7816-4, and Type A memory tags) over PC/SC."
+2026-12-09T14:29:05.49154Z,rsemu-dev-snes,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-snes,Super Nintendo hardware and boards for the rsemu emulator
+2026-12-09T14:32:58.998378Z,wherein,0.1.0,0,0,https://github.com/nixnado/wherein,"Finds the files of a project that a question is about, fast and without an index, and builds safe, budgeted context for a language model"
+2026-12-09T14:33:00.056364Z,zillion,0.1.0,0,0,https://github.com/monnocat/zillion,"A small crate to generate the n-th zillion number, according to a modified Conway-Wechsler system."
+2026-12-09T14:33:31.483397Z,qw-cli,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,QuantaWatch CLI tools
+2026-12-09T14:33:32.046366Z,qw-graph,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,"Quantum Attack-Path Engine — the cryptographic security graph, shared by the gateway and the desktop app"
+2026-12-09T14:33:32.58574Z,qw-pki,0.1.15,0,0,https://github.com/dyber-pqc/QuantaWatch,"Internal PQC certificate authority (hybrid Ed25519 + ML-DSA-65), shared by the gateway and the desktop app"
+2026-12-09T14:33:34.29906Z,lugos-provider-http,0.1.0,0,0,https://github.com/belenos-org/lugos,The lugos model port over HTTP; the caller brings the transport.
+2026-12-09T14:34:23.280443Z,jeffersongoncalves-laravel-rust-woocommerce,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-woocommerce,"WooCommerce REST API v3 client for Laravel for Rust: products, variations, categories, tags, orders, notes, refunds, customers, coupons, webhooks, taxes, payment gateways, shipping, reports and batch"
+2026-12-09T14:35:48.128169Z,cortexa-aws-signer,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SIGNER service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T14:35:54.295996Z,mapress_backend_skia,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Skia backend for mapress
+2026-12-09T14:37:13.973267Z,laravel-webpush,0.1.0,0,0,https://github.com/ozkanozcan/laravel-webpush-rust,"OzSuite: Web Push notifications (VAPID, RFC 8291 aes128gcm) channel for Laravel Rust, with a framework-independent client"
+2026-12-09T14:37:31.81551Z,speckle-bundle-spec,1.5.2,0,0,https://github.com/specklesystems/speckle-bundle-spec,"The official Speckle (speckle.systems) bundle format schema: relation and node-kind ids, per-table column schemas, and typed node and row models."
+2026-12-09T14:38:35.958872Z,rsemu-cpu-arm,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-arm,"ARM (A64, A-profile AArch32, v6-M/v7-M/v8-M) CPU core for the rsemu emulator"
+2026-12-09T14:38:56.746028Z,regulate,0.0.1,0,0,https://github.com/jbrodovsky/regulate,"Feedback control for embedded and desktop Rust, written the way the math is written."
+2026-12-09T14:39:30.591309Z,cst_time_macro,0.1.0,0,0,,Proc-macro for the cst_time crate (use cst_time instead)
+2026-12-09T14:39:44.073437Z,cst_time,0.1.0,0,0,,#[cst_time]: run a function with ARM FEAT_DIT (data-independent timing) enabled
+2026-12-09T14:40:45.985602Z,tui-see-pty,0.1.0,0,0,https://github.com/JangMan-J/tui-see,In-process PTY and terminal engine for tui-see (fork of Microsoft tui-test-rs with condvar frame streaming)
+2026-12-09T14:40:48.41864Z,tui-see,0.1.0,0,0,https://github.com/JangMan-J/tui-see,tui-see: deterministic terminal UI vision and scene-graph MCP server for coding agents
+2026-12-09T14:42:31.976914Z,orientate,0.0.1,0,0,https://github.com/jbrodovsky/orientate,"Embedded GNC guidance and path following in Rust: waypoints, LOS, pure pursuit, proportional navigation."
+2026-12-09T14:43:33.123529Z,lugos-rag,0.1.0,0,0,https://github.com/belenos-org/lugos,"Retrieval for lugos agents: Markdown chunking, incremental indexing, filtered retrieval and grounded citations."
+2026-12-09T14:43:51.077881Z,diffurch-macros,0.0.4,0,0,https://github.com/Danila-Bain/diffurch,State derive and heterogeneous-list macros for Diffurch
+2026-12-09T14:44:23.631479Z,jeffersongoncalves-laravel-rust-wordpress,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-wordpress,"WordPress REST API v2 client for Laravel for Rust: posts, pages, media uploads, categories, tags, comments and users with application passwords"
+2026-12-09T14:45:29.477062Z,req_reqif,0.2.1,0,0,https://github.com/twuerfl/req,"ReqIF import and export for req (DOORS, Polarion) — outside the qualified core"
+2026-12-09T14:45:50.241957Z,cortexa-aws-signer-data,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SIGNER-DATA service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T14:47:56.957033Z,axa-sqlite-seaorm,0.1.0,0,0,https://github.com/publicprojects-io/axa/,"SeaORM connections, migrations, schema helpers, and test resets on SQLite for Axum services, with an easy path from Loco."
+2026-12-09T14:48:50.928963Z,rsemu-cpu-m68k,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-m68k,Motorola 68000 family CPU core for the rsemu emulator
+2026-12-09T14:50:08.617273Z,cryptotop,0.2.1,0,0,https://github.com/post-q/cryptop,A TOP/HTOP/BTOP-like terminal user interface for observable cryptography
+2026-12-09T14:51:33.314348Z,kavel-mcp,0.1.0,0,0,https://gitlab.com/rublock70/kavel-sdks,Rust client helpers and JSON-RPC builders for the Kavel hosted MCP server (https://www.kavel.ai/api/mcp).
+2026-12-09T14:51:48.879252Z,farc-core,1.1.0,0,0,https://github.com/Enn3Developer/farc,"Pure-Rust FreeArc (.arc / .bin) parser, streaming decompression pipeline, and native repack codecs (LOLZ, SREP, XTool/Preflate, Reflate, Razor)"
+2026-12-09T14:51:51.594745Z,farc-cls,1.1.0,0,0,https://github.com/Enn3Developer/farc,FreeArc external compressor (arc.ini) and ClsMain native plugin bridge for farc-core
+2026-12-09T14:51:54.185033Z,farc,1.1.0,0,0,https://github.com/Enn3Developer/farc,"Blazingly fast, headless, cross-platform FreeArc (.arc) unpacker and repack pipeline runner"
+2026-12-09T14:52:04.296772Z,simvec-cli,0.2.0,0,0,https://github.com/kkkqkx123/simvec,Interactive command-line shell for simvec
+2026-12-09T14:53:33.070228Z,lugos-tools,0.1.0,0,0,https://github.com/belenos-org/lugos,Ready-made lugos tools.
+2026-12-09T14:53:54.783491Z,product-os-log-trace-tracing,0.0.1,0,0,https://github.com/eremyjay/product-os,Optional tracing subscriber adapter for consumer-defined Product OS event policies
+2026-12-09T14:54:23.215039Z,jeffersongoncalves-laravel-rust-zapier,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-zapier,"Zapier client for Laravel for Rust: send data to named Catch Hooks and manage zaps, tasks and the profile through the API"
+2026-12-09T14:55:00.077802Z,parry-cli,0.2.0,0,0,https://github.com/Petrov-Yehor/parry,"Time machine for AI agent shell actions: snapshot before every command, restore in one command"
+2026-12-09T14:55:25.969155Z,kakaotalk-bot,0.1.2,0,0,https://github.com/park285/kakaotalk-bot-rs,"General-purpose Rust SDK for the KakaoTalk Bot REST, Webhook, and Gateway APIs"
+2026-12-09T14:55:27.210583Z,kakaotalk-bot-macros,0.1.2,0,0,https://github.com/park285/kakaotalk-bot-rs,Optional derive and attribute macros wrapping kakaotalk-bot-framework command APIs
+2026-12-09T14:55:29.696997Z,kakaotalk-bot-runtime,0.1.2,0,0,https://github.com/park285/kakaotalk-bot-rs,"Composable embedded runtime, ingress/egress, and session checkpoint layer for kakaotalk-bot"
+2026-12-09T14:55:32.447696Z,kakaotalk-bot-framework,0.1.2,0,0,https://github.com/park285/kakaotalk-bot-rs,Declarative standalone bot framework built on kakaotalk-bot-runtime
+2026-12-09T14:55:32.994659Z,hasard-futures,0.1.3,0,0,https://github.com/jorgeandrecastro/Hasard,"no_std, no-alloc future utilities for async RISC-V embedded Rust."
+2026-12-09T14:55:34.624397Z,kakaotalk-bot-test,0.1.2,0,0,https://github.com/park285/kakaotalk-bot-rs,"Offline fixtures, mock gateway/webhook servers, and test harness for kakaotalk-bot"
+2026-12-09T14:55:48.616746Z,cortexa-aws-signin,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SIGNIN service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T14:56:30.869605Z,hasard-bl61x-pac,0.3.0,0,0,https://github.com/jorgeandrecastro/Hasard,"Peripheral Access Crate (PAC) for the Bouffalo Lab BL616/BL618 (RISC-V E907), part of the Hasard ecosystem"
+2026-12-09T14:56:34.301794Z,hasard-executor-macros,0.3.3,0,0,https://github.com/jorgeandrecastro/Hasard,Entry-point and task macros for async RISC-V embedded executors.
+2026-12-09T14:56:37.36209Z,hasard-hal-internal,0.5.0,0,0,https://github.com/jorgeandrecastro/Hasard,Internal implementation details supporting async RISC-V embedded HALs; not intended for direct use.
+2026-12-09T14:56:39.401746Z,erallm-format,0.1.1,0,0,https://github.com/erallm/erallm,"Canonical on-disk Checkpoint contract, codec verification, and conformance reader for EraLLM"
+2026-12-09T14:56:40.38026Z,hasard-net-driver,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,Driver traits for async RISC-V embedded networking with Xarxa.
+2026-12-09T14:57:07.237282Z,erallm-assets,0.1.1,0,0,https://github.com/erallm/erallm,"Shared host-RAM asset layer for EraLLM: zero-copy Safetensors mmap, Q4PLES1 PLE tables, embedding and draft-head helpers"
+2026-12-09T14:57:15.863625Z,erallm-runtime,0.1.1,0,0,https://github.com/erallm/erallm,"Generation orchestrator, native Checkpoint configuration, sampler, and coarse-grained Backend Step seam for EraLLM"
+2026-12-09T14:57:21.981373Z,erallm-tokenizer,0.1.1,0,0,https://github.com/erallm/erallm,"Pure-Rust byte-level BPE tokenizer, streaming UTF-8 decoder, JSON grammar mask, and chat template renderer for EraLLM"
+2026-12-09T14:58:15.842702Z,erallm-server,0.1.1,0,0,https://github.com/erallm/erallm,OpenAI-compatible HTTP/SSE server built on erallm-runtime and erallm-tokenizer
+2026-12-09T14:58:45.755892Z,rsemu-cpu-x86,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-x86,x86 (16/32/64-bit) CPU core for the rsemu emulator
+2026-12-09T14:59:10.665001Z,saddler,0.0.0,0,0,https://github.com/celestiaorg/saddler,"Reserved for the saddler agent SDK (saddler-core, saddler-providers, saddler-mcp, saddler-store, saddler-session)."
+2026-12-09T14:59:23.302265Z,hasard-rp-pac,0.4.1,0,0,https://github.com/jorgeandrecastro/Hasard,Peripheral access crate for RP235x RISC-V cores in embedded Rust systems.
+2026-12-09T15:00:08.850467Z,agency-proxy-cli,0.1.15,0,0,https://github.com/pathscale/agencyproxy,Command-line client for a running agency-proxy daemon
+2026-12-09T15:01:02.74295Z,autoresearch-core,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,Domain model and deterministic candidate policy for autoresearch
+2026-12-09T15:01:05.528726Z,autoresearch-config,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,Validated manifests and frozen identities for autoresearch
+2026-12-09T15:01:06.111955Z,autoresearch-git,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,Contained Git infrastructure for autoresearch experiments
+2026-12-09T15:01:06.661636Z,autoresearch-market,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,"Read-only, provenance-bound market receipt imports"
+2026-12-09T15:01:09.480836Z,autoresearch-evaluator,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,Validated native and process evaluator contract for autoresearch
+2026-12-09T15:01:44.208316Z,buckette-cli,0.1.0,0,0,https://github.com/buckette-co/buckette-cli,"Command-line client and MCP server for buckette-core, the bucket-based resource budgeting API"
+2026-12-09T15:02:28.46589Z,autoresearch-runner,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,Provider-neutral orchestration for frozen autoresearch runs
+2026-12-09T15:04:23.183473Z,jeffersongoncalves-laravel-rust-zapsign,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-zapsign,"ZapSign e-signature client for Laravel for Rust: documents, templates, signers, batch signing and webhooks"
+2026-12-09T15:05:33.163599Z,nestegg-core,0.2.0,0,0,https://github.com/noahdgrant/nestegg,"Nestegg's ledger: accounts, double-entry transactions, import staging, undo and query views on SQLite. Internal to Nestegg, with no stable API; install the nestegg crate instead"
+2026-12-09T15:05:34.822803Z,nestegg-gnucash,0.2.0,0,0,https://github.com/noahdgrant/nestegg,"Imports GnuCash books into Nestegg. Internal to Nestegg, with no stable API; install the nestegg crate instead"
+2026-12-09T15:05:35.323191Z,nestegg-plugins,0.2.0,0,0,https://github.com/noahdgrant/nestegg,"Nestegg's plugin host: sandboxed JavaScript plugins and the default plugins. Internal to Nestegg, with no stable API; install the nestegg crate instead"
+2026-12-09T15:05:36.334792Z,nestegg-server,0.2.0,0,0,https://github.com/noahdgrant/nestegg,"Nestegg's local web server, UI kit and agent guide. Internal to Nestegg, with no stable API; install the nestegg crate instead"
+2026-12-09T15:05:37.898411Z,nestegg,0.2.0,0,0,https://github.com/noahdgrant/nestegg,"Household finance app: a double-entry ledger with plugins, a local web UI and a CLI that AI agents can drive"
+2026-12-09T15:05:50.705822Z,cortexa-aws-simpledbv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SIMPLEDBV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T15:06:56.605381Z,erallm-cuda,0.1.1,0,0,https://github.com/erallm/erallm,Feature-gated NVIDIA CUDA Backend for EraLLM over a C ABI (compiles as a stub without the cuda feature)
+2026-12-09T15:07:32.709246Z,axa-sqlite-diesel,0.1.0,0,0,https://github.com/publicprojects-io/axa/,"Diesel pooling, migrations, and test resets for Axum services on SQLite."
+2026-12-09T15:09:03.207315Z,rsemu-cpu-riscv,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-riscv,RISC-V CPU core for the rsemu emulator
+2026-12-09T15:09:06.820948Z,hasard-sync,0.3.2,0,0,https://github.com/jorgeandrecastro/Hasard,"no_std, no-alloc synchronization primitives for async RISC-V embedded systems."
+2026-12-09T15:09:28.382359Z,llm-suite-auth,0.2.0,0,0,https://github.com/kkkqkx123/llm-suite,"Credential storage, OAuth login/refresh primitives and provider-owned authentication"
+2026-12-09T15:09:56.08894Z,swisseph-rs-se3-data,0.1.0,0,0,https://github.com/ninthhousestudios/swisseph-rs,"Swiss Ephemeris SE3 data files sepl_12.se3 and sepl_18.se3 (1200-2400 CE), embedded for swisseph-rs"
+2026-12-09T15:11:34.853398Z,stacker-plan,0.1.0,0,0,https://github.com/trydirect/stacker,"Detect -> plan -> render engine for Stacker: turns a project directory into a Dockerfile, .dockerignore and stacker.yml"
+2026-12-09T15:12:38.479875Z,autoresearch-report,0.1.0,0,0,https://github.com/wolven-tech/autoresearch-rs,Deterministic journal-backed run reports
+2026-12-09T15:13:57.033709Z,freeimagetovideo-mcp,0.1.0,0,0,https://gitlab.com/senthillai/freeimagetovideo-sdks,Zero-dependency Rust helpers and JSON-RPC builders for the Free Image to Video hosted Streamable HTTP Remote MCP server and MiniMax H3 video API.
+2026-12-09T15:14:58.194569Z,aoper,0.0.1,0,0,https://github.com/winter-love-dev/aoper-wip,Aoper: local-first orchestrator for AI coding agents. Work in progress.
+2026-12-09T15:15:48.417939Z,cortexa-aws-snow-device-management,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SNOW-DEVICE-MANAGEMENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T15:16:32.78027Z,chematic-trajectory,1.3.4,0,0,https://github.com/kent-tokyo/chematic,Streaming molecular trajectory analysis for chematic
+2026-12-09T15:16:56.641503Z,erallm-metal,0.1.1,0,0,https://github.com/erallm/erallm,Apple Silicon Metal Backend for EraLLM (non-macOS builds compile a stub)
+2026-12-09T15:17:37.84309Z,es-wifi-driver-ex,0.1.0,0,0,https://github.com/vvreutskiy/es-wifi-driver-ex,"Async driver for the Inventek ES-WiFi (ISM43362) module, over SPI."
+2026-12-09T15:18:29.058896Z,llm-suite-images,0.2.0,0,0,https://github.com/kkkqkx123/llm-suite,Image generation client for LLM providers
