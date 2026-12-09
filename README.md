@@ -8,81 +8,101 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 17:19 UTC
+## Latest list — 2026-12-09 18:18 UTC
 
-New crates published between 2026-12-09 16:20 UTC and 2026-12-09 17:19 UTC.
+New crates published between 2026-12-09 17:19 UTC and 2026-12-09 18:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-09T17-19-00-869562Z.csv)
+[Full CSV](data/new-crates-2026-12-09T18-18-37-681233Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-09 16:20:53 | [airfrog-client](https://crates.io/crates/airfrog-client) | 0.1.0 | 0 | Client for the Airfrog WebSocket Protocol |
-| 2026-12-09 16:20:54 | [airfrog-ext-api](https://crates.io/crates/airfrog-ext-api) | 0.1.0 | 0 | Airfrog Extension WASM API |
-| 2026-12-09 16:20:56 | [airfrog-fake](https://crates.io/crates/airfrog-fake) | 0.1.0 | 0 | A fake Airfrog for tests of Airfrog WebSocket Protocol clients |
-| 2026-12-09 16:20:57 | [picoboot-airfrog](https://crates.io/crates/picoboot-airfrog) | 0.1.0 | 0 | Airfrog transport for picoboot |
-| 2026-12-09 16:21:00 | [airfrog-cli](https://crates.io/crates/airfrog-cli) | 0.1.0 | 0 | The library that runs the Airfrog CLI's commands |
-| 2026-12-09 16:23:49 | [mmkt](https://crates.io/crates/mmkt) | 0.1.0 | 0 | My minimal k-mer toolkit: k-mer counting, tables, histograms and profiles. Base… |
-| 2026-12-09 16:24:55 | [zencodec-render](https://crates.io/crates/zencodec-render) | 0.1.0 | 0 | Checked canvas rendering and color conversion for zencodec collections |
-| 2026-12-09 16:25:31 | [zed-xim-ctext](https://crates.io/crates/zed-xim-ctext) | 0.3.0 | 0 | compound text en/decoder |
-| 2026-12-09 16:25:50 | [cortexa-aws-ssm-sap](https://crates.io/crates/cortexa-aws-ssm-sap) | 0.1.0 | 0 | AWS SSM-SAP service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-09 16:25:56 | [hasard-crypto](https://crates.io/crates/hasard-crypto) | 0.1.2 | 0 | Pluggable cryptography API for RISC-V embedded systems, with software and hardw… |
-| 2026-12-09 16:26:24 | [zed-xim-parser](https://crates.io/crates/zed-xim-parser) | 0.3.0 | 0 | XIM protocl parser |
-| 2026-12-09 16:27:21 | [bald-pe-symbol-plan](https://crates.io/crates/bald-pe-symbol-plan) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 16:28:38 | [rsemu-dev-pc](https://crates.io/crates/rsemu-dev-pc) | 0.1.0 | 0 | IBM PC, PC/AT and Q35 chipsets and boards for the rsemu emulator |
-| 2026-12-09 16:35:50 | [cortexa-aws-sso](https://crates.io/crates/cortexa-aws-sso) | 0.1.0 | 0 | AWS SSO service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-09 16:36:23 | [hasard-executor-timer-queue](https://crates.io/crates/hasard-executor-timer-queue) | 0.3.3 | 0 | Timer queue interface for async executors on RISC-V embedded systems. |
-| 2026-12-09 16:37:56 | [accesskit-kora](https://crates.io/crates/accesskit-kora) | 0.25.2 | 0 | UI accessibility infrastructure across platforms (Playtron's Kora fork of acces… |
-| 2026-12-09 16:37:58 | [accesskit-consumer-kora](https://crates.io/crates/accesskit-consumer-kora) | 0.25.2 | 0 | AccessKit consumer library (internal) (Playtron's Kora fork of accesskit_consum… |
-| 2026-12-09 16:38:00 | [accesskit-android-kora](https://crates.io/crates/accesskit-android-kora) | 0.25.2 | 0 | AccessKit UI accessibility infrastructure: Android adapter (Playtron's Kora for… |
-| 2026-12-09 16:38:00 | [accesskit-atspi-common-kora](https://crates.io/crates/accesskit-atspi-common-kora) | 0.25.2 | 0 | AccessKit UI accessibility infrastructure: core AT-SPI translation layer (Playt… |
-| 2026-12-09 16:38:01 | [accesskit-unix-kora](https://crates.io/crates/accesskit-unix-kora) | 0.25.2 | 0 | AccessKit UI accessibility infrastructure: Linux adapter (Playtron's Kora fork… |
-| 2026-12-09 16:38:38 | [rml-rs](https://crates.io/crates/rml-rs) | 0.1.0 | 0 | An RML-Core mapping (SQL logical sources): its AST, its RDF reading and writing… |
-| 2026-12-09 16:41:15 | [phantom-protect-core](https://crates.io/crates/phantom-protect-core) | 0.1.0 | 0 | Core IR definitions, pass trait, and pipeline for Phantom code protector |
-| 2026-12-09 16:41:20 | [airfrog](https://crates.io/crates/airfrog) | 0.1.0 | 0 | Airfrog's command line interface |
-| 2026-12-09 16:41:21 | [phantom-protect-disasm](https://crates.io/crates/phantom-protect-disasm) | 0.1.0 | 0 | Disassembly engine wrapping iced-x86 for Phantom |
-| 2026-12-09 16:41:29 | [phantom-protect-frontends](https://crates.io/crates/phantom-protect-frontends) | 0.1.0 | 0 | Binary lifters (ELF/PE/Mach-O to PhIR) for Phantom |
-| 2026-12-09 16:41:34 | [phantom-protect-backends](https://crates.io/crates/phantom-protect-backends) | 0.1.0 | 0 | Binary emitters (PhIR to ELF/PE/Mach-O) for Phantom |
-| 2026-12-09 16:41:39 | [phantom-protect-passes](https://crates.io/crates/phantom-protect-passes) | 0.1.0 | 0 | Transform passes (obfuscation, encryption, etc.) for Phantom |
-| 2026-12-09 16:42:38 | [rsemu-dev-stm32](https://crates.io/crates/rsemu-dev-stm32) | 0.1.0 | 0 | STM32 microcontrollers peripherals and boards for the rsemu emulator |
-| 2026-12-09 16:45:56 | [cortexa-aws-sso-admin](https://crates.io/crates/cortexa-aws-sso-admin) | 0.1.0 | 0 | AWS SSO-ADMIN service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-09 16:46:19 | [accesskit-ios-kora](https://crates.io/crates/accesskit-ios-kora) | 0.25.2 | 0 | AccessKit UI accessibility infrastructure: iOS adapter (Playtron's Kora fork of… |
-| 2026-12-09 16:46:52 | [hasard-crypto-rand](https://crates.io/crates/hasard-crypto-rand) | 0.1.2 | 0 | getrandom-backed RNG driver for RISC-V embedded systems using hasard-crypto. |
-| 2026-12-09 16:51:17 | [bald-script-locations](https://crates.io/crates/bald-script-locations) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 16:51:25 | [rsemu-dev-rp2](https://crates.io/crates/rsemu-dev-rp2) | 0.1.0 | 0 | Raspberry Pi RP2350 peripherals and boards for the rsemu emulator |
-| 2026-12-09 16:51:55 | [phantom-protect](https://crates.io/crates/phantom-protect) | 0.1.0 | 0 | Open-source code protector for security research and education: lifts x86-64 EL… |
-| 2026-12-09 16:53:53 | [darl](https://crates.io/crates/darl) | 0.0.1 | 0 | The Darl language: values, diagnostics, schemas, syntax, and checking |
-| 2026-12-09 16:53:56 | [darl-json](https://crates.io/crates/darl-json) | 0.0.1 | 0 | JSON for Darl: reads JSON files into Darl values and writes checked values as J… |
-| 2026-12-09 16:53:56 | [darl-kdl](https://crates.io/crates/darl-kdl) | 0.0.1 | 0 | KDL for Darl: reads KDL 2.0 and 1.x files into Darl values and writes checked v… |
-| 2026-12-09 16:53:57 | [darl-toml](https://crates.io/crates/darl-toml) | 0.0.1 | 0 | TOML for Darl: reads TOML 1.1 files into Darl values and writes checked values… |
-| 2026-12-09 16:53:58 | [darl-yaml](https://crates.io/crates/darl-yaml) | 0.0.1 | 0 | YAML for Darl: reads YAML 1.2 files into Darl values and writes checked values… |
-| 2026-12-09 16:54:55 | [hasard-crypto-test](https://crates.io/crates/hasard-crypto-test) | 0.1.2 | 0 | Known-answer tests for crypto drivers in RISC-V embedded systems, including Wyc… |
-| 2026-12-09 16:55:26 | [rackkit](https://crates.io/crates/rackkit) | 0.1.0 | 0 | Cross-platform real-time audio DSP graph engine and effects rack scripted in sa… |
-| 2026-12-09 16:55:47 | [cortexa-aws-sso-oidc](https://crates.io/crates/cortexa-aws-sso-oidc) | 0.1.0 | 0 | AWS SSO-OIDC service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-09 16:56:49 | [wgpu-naga-bridge-kora](https://crates.io/crates/wgpu-naga-bridge-kora) | 31.0.1 | 0 | Conversions between naga and wgpu-types. Part of the wgpu project (Playtron's K… |
-| 2026-12-09 16:59:07 | [darl-cli](https://crates.io/crates/darl-cli) | 0.0.1 | 0 | Checks configuration files in Darl, JSON, TOML, YAML, or KDL against typed sche… |
-| 2026-12-09 16:59:08 | [hasard-crypto-rustcrypto](https://crates.io/crates/hasard-crypto-rustcrypto) | 0.1.2 | 0 | RustCrypto software drivers for RISC-V embedded cryptography using hasard-crypt… |
-| 2026-12-09 16:59:28 | [rsemu-dev-esp32](https://crates.io/crates/rsemu-dev-esp32) | 0.1.0 | 0 | ESP32 and ESP32-S3 peripherals and boards for the rsemu emulator |
-| 2026-12-09 16:59:55 | [zocket](https://crates.io/crates/zocket) | 0.1.0 | 0 | Pass file descriptors and credentials over unix sockets |
-| 2026-12-09 17:02:02 | [sentinel-ai-findings](https://crates.io/crates/sentinel-ai-findings) | 0.2.0 | 0 | Finding, severity and report types for the Sentinel scanner |
-| 2026-12-09 17:03:39 | [swayward-ui](https://crates.io/crates/swayward-ui) | 0.1.0 | 0 | Shared UI, KDL widget config, and GLES rendering primitives for the swayward-wm… |
-| 2026-12-09 17:05:56 | [cortexa-aws-storage-gateway](https://crates.io/crates/cortexa-aws-storage-gateway) | 0.1.0 | 0 | AWS STORAGE-GATEWAY service client and resource abstractions for cortexa-rust-a… |
-| 2026-12-09 17:06:42 | [wgpu-core-deps-linux-android-bsd-kora](https://crates.io/crates/wgpu-core-deps-linux-android-bsd-kora) | 31.0.1 | 0 | Feature unification helper crate for the Linux/Android/BSD platforms (Playtron'… |
-| 2026-12-09 17:06:55 | [image-upscale-gpl](https://crates.io/crates/image-upscale-gpl) | 0.1.0 | 0 | GPL-3.0 upscalers for image-upscale: a pure-Rust port of Zenju's xBRZ |
-| 2026-12-09 17:06:58 | [image-upscale-lgpl](https://crates.io/crates/image-upscale-lgpl) | 0.1.0 | 0 | LGPL-3.0 upscalers for image-upscale: CPU ports of CuNNy and RAVU-lite |
-| 2026-12-09 17:07:05 | [image-upscale](https://crates.io/crates/image-upscale) | 0.1.0 | 0 | Pure-Rust CPU image upscalers for comics/manga: classic kernels, CAS, FSR1, NIS… |
-| 2026-12-09 17:07:09 | [openehr-proc](https://crates.io/crates/openehr-proc) | 0.0.0 | 0 | openEHR PROC Task Planning types, generated from a BMM of PROC Release-1.7.0. T… |
-| 2026-12-09 17:07:12 | [openehr-cds](https://crates.io/crates/openehr-cds) | 0.0.0 | 0 | openEHR CDS GDL2 types, generated from a BMM of CDS Release-2.0.1. This 0.0.0 r… |
-| 2026-12-09 17:08:43 | [hasard-executor](https://crates.io/crates/hasard-executor) | 0.4.2 | 0 | Async/await executor for RISC-V embedded systems. |
-| 2026-12-09 17:10:01 | [rsemu-dev-samd51](https://crates.io/crates/rsemu-dev-samd51) | 0.1.0 | 0 | Microchip SAMD51 peripherals and boards for the rsemu emulator |
-| 2026-12-09 17:10:15 | [satay-codegen-typescript](https://crates.io/crates/satay-codegen-typescript) | 0.18.0 | 0 | Generate TypeScript client code from the Satay semantic IR |
-| 2026-12-09 17:12:11 | [sentinel-ai-common](https://crates.io/crates/sentinel-ai-common) | 0.2.0 | 0 | Shared path and scan-profile helpers for the Sentinel scanner |
-| 2026-12-09 17:12:16 | [symjit-wasm](https://crates.io/crates/symjit-wasm) | 0.2.0 | 0 | symjit's compiler with WebAssembly as its only backend; itself compilable to We… |
-| 2026-12-09 17:15:54 | [cortexa-aws-supplychain](https://crates.io/crates/cortexa-aws-supplychain) | 0.1.0 | 0 | AWS SUPPLYCHAIN service client and resource abstractions for cortexa-rust-aws. |
-| 2026-12-09 17:16:36 | [wgpu-core-deps-windows-kora](https://crates.io/crates/wgpu-core-deps-windows-kora) | 31.0.1 | 0 | Feature unification helper crate for the Windows/Linux/Android platforms (Playt… |
-| 2026-12-09 17:17:11 | [zstd-turbo](https://crates.io/crates/zstd-turbo) | 0.1.0 | 0 | A fast Zstandard codec in safe Rust |
-| 2026-12-09 17:17:45 | [mseq_link_protocol](https://crates.io/crates/mseq_link_protocol) | 0.1.0 | 0 | The protocol between mseq_link, on the PC, and its server, on the MSeq board. |
-| 2026-12-09 17:17:48 | [mseq_link](https://crates.io/crates/mseq_link) | 0.1.0 | 0 | Program the MSeq board (STM32F413) from a PC through its USB-C port alone, with… |
-| 2026-12-09 17:18:55 | [mseq_rt](https://crates.io/crates/mseq_rt) | 0.1.0 | 0 | Write a MIDI sequencer once with mseq, and run it on the desktop or on the MSeq… |
+| 2026-12-09 17:19:10 | [hasard-time-queue-utils](https://crates.io/crates/hasard-time-queue-utils) | 0.3.3 | 0 | Timer queue utilities for async time drivers in RISC-V embedded systems. |
+| 2026-12-09 17:22:19 | [sentinel-ai-config](https://crates.io/crates/sentinel-ai-config) | 0.2.0 | 0 | AI agent and MCP configuration discovery and parsing for the Sentinel scanner |
+| 2026-12-09 17:23:10 | [rsemu-dev-nrf52](https://crates.io/crates/rsemu-dev-nrf52) | 0.1.0 | 0 | Nordic nRF52 peripherals and boards for the rsemu emulator |
+| 2026-12-09 17:25:49 | [cortexa-aws-support](https://crates.io/crates/cortexa-aws-support) | 0.1.0 | 0 | AWS SUPPORT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 17:29:31 | [hasard-time](https://crates.io/crates/hasard-time) | 0.5.2 | 0 | Instant, Duration, and async timers for no_std RISC-V (Hazard3 / RV32) embedded… |
+| 2026-12-09 17:31:36 | [gpui_shared_string](https://crates.io/crates/gpui_shared_string) | 0.3.0 | 0 | An immutable, cheaply cloneable string type used by GPUI |
+| 2026-12-09 17:32:00 | [flight-net-cookies](https://crates.io/crates/flight-net-cookies) | 0.7.0 | 0 | Explicit HTTP cookie parsing and storage with caller-supplied public suffix rul… |
+| 2026-12-09 17:32:24 | [flight-amf](https://crates.io/crates/flight-amf) | 0.7.0 | 0 | AMF0 and AMF3 codec over plain data values |
+| 2026-12-09 17:32:33 | [sentinel-ai-rules](https://crates.io/crates/sentinel-ai-rules) | 0.2.0 | 0 | YAML rule engine and bundled rule pack for the Sentinel scanner |
+| 2026-12-09 17:35:50 | [cortexa-aws-support-app](https://crates.io/crates/cortexa-aws-support-app) | 0.1.0 | 0 | AWS SUPPORT-APP service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 17:36:25 | [gpui_bench_metrics](https://crates.io/crates/gpui_bench_metrics) | 0.3.0 | 0 | Criterion measurements beyond wall time, such as hardware counters and allocati… |
+| 2026-12-09 17:37:04 | [gpui_scheduler](https://crates.io/crates/gpui_scheduler) | 0.3.0 | 0 | Task executors and the deterministic test scheduler used by GPUI |
+| 2026-12-09 17:37:18 | [rsemu-dev-rcar](https://crates.io/crates/rsemu-dev-rcar) | 0.1.0 | 0 | Renesas R-Car SoC, PowerVR SGX and the Alphard navigation board for the rsemu e… |
+| 2026-12-09 17:38:50 | [rsemu-dev-bcm2835](https://crates.io/crates/rsemu-dev-bcm2835) | 0.1.0 | 0 | Broadcom BCM2835 (Raspberry Pi Zero) peripherals and boards for the rsemu emula… |
+| 2026-12-09 17:38:57 | [hasard-bl61x-hal](https://crates.io/crates/hasard-bl61x-hal) | 0.3.0 | 0 | HAL foundation for Bouffalo Lab BL616 and BL618 microcontrollers. |
+| 2026-12-09 17:39:58 | [ferroswitch](https://crates.io/crates/ferroswitch) | 0.1.0 | 0 | High-performance Rust AI gateway for multi-provider routing, failover, and stre… |
+| 2026-12-09 17:40:23 | [gpui_platform_apple](https://crates.io/crates/gpui_platform_apple) | 0.3.0 | 0 | Metal rendering, task dispatch and system services shared by GPUI's Apple backe… |
+| 2026-12-09 17:41:56 | [agoraeus-derive](https://crates.io/crates/agoraeus-derive) | 0.1.0 | 0 | Derive macros for agoraeus-schema. |
+| 2026-12-09 17:41:59 | [agoraeus-protocol](https://crates.io/crates/agoraeus-protocol) | 0.1.0 | 0 | Colyseus wire protocol and msgpack codec. |
+| 2026-12-09 17:42:07 | [agoraeus-client](https://crates.io/crates/agoraeus-client) | 0.1.0 | 0 | Rust client for agoraeus and Colyseus-compatible servers. |
+| 2026-12-09 17:42:09 | [agoraeus-schema](https://crates.io/crates/agoraeus-schema) | 0.1.0 | 0 | Colyseus Schema v5-compatible reflection, collections and delta encoding. |
+| 2026-12-09 17:42:13 | [agoraeus-core](https://crates.io/crates/agoraeus-core) | 0.1.0 | 0 | Room runtime, matchmaking and Redis presence for agoraeus. |
+| 2026-12-09 17:42:15 | [gpui_platform_ios](https://crates.io/crates/gpui_platform_ios) | 0.3.0 | 0 | The iOS platform backend for GPUI |
+| 2026-12-09 17:42:44 | [sentinel-ai-sarif](https://crates.io/crates/sentinel-ai-sarif) | 0.2.0 | 0 | SARIF 2.1.0 output for the Sentinel scanner |
+| 2026-12-09 17:43:06 | [gpui_renderer_wgpu](https://crates.io/crates/gpui_renderer_wgpu) | 0.3.0 | 0 | A wgpu renderer for GPUI |
+| 2026-12-09 17:44:44 | [flight-video-codec](https://crates.io/crates/flight-video-codec) | 0.7.0 | 0 | Renderer-neutral decoded video frames and host decode capability contracts |
+| 2026-12-09 17:45:43 | [flight-print](https://crates.io/crates/flight-print) | 0.7.0 | 0 | Explicit print jobs with ordered rendered pages and a host capability |
+| 2026-12-09 17:45:54 | [cortexa-aws-supportauthz](https://crates.io/crates/cortexa-aws-supportauthz) | 0.1.0 | 0 | AWS SUPPORTAUTHZ service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 17:47:43 | [flight-host-image-codecs](https://crates.io/crates/flight-host-image-codecs) | 0.7.0 | 0 | Rust-native PNG and JPEG capability provider for Flight image codecs |
+| 2026-12-09 17:48:23 | [rust-zmalloc](https://crates.io/crates/rust-zmalloc) | 0.6.0 | 0 | BSONic memory allocator wrapper for mimalloc and jemalloc |
+| 2026-12-09 17:48:26 | [customhash](https://crates.io/crates/customhash) | 0.6.0 | 0 | BSONic concurrent hash map with epoch-based reclamation |
+| 2026-12-09 17:48:28 | [fyro-vector](https://crates.io/crates/fyro-vector) | 0.6.0 | 0 | BSONic vector engine: SIMD distance kernels, quantization, HNSW and exact (FLAT… |
+| 2026-12-09 17:48:30 | [bsonic-dbcache](https://crates.io/crates/bsonic-dbcache) | 0.6.2 | 0 | BSONic MongoDB wire-protocol cache proxy |
+| 2026-12-09 17:48:44 | [flight-host-platform-native](https://crates.io/crates/flight-host-platform-native) | 0.7.0 | 0 | Native platform identity host: fills the platform capability from the compile-t… |
+| 2026-12-09 17:48:51 | [hasard-cyw43](https://crates.io/crates/hasard-cyw43) | 0.7.2 | 0 | Async Rust driver for the CYW43439 Wi-Fi and Bluetooth chip in RISC-V embedded… |
+| 2026-12-09 17:49:15 | [bald-elf-reserved-symbols](https://crates.io/crates/bald-elf-reserved-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 17:49:18 | [rsemu-dev-amiga](https://crates.io/crates/rsemu-dev-amiga) | 0.1.0 | 0 | Commodore Amiga chipset and boards for the rsemu emulator |
+| 2026-12-09 17:49:31 | [gpui_platform_linux](https://crates.io/crates/gpui_platform_linux) | 0.3.0 | 0 | The Linux platform backend for GPUI, supporting Wayland and X11 |
+| 2026-12-09 17:49:35 | [bald-elf-script-constraints](https://crates.io/crates/bald-elf-script-constraints) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 17:49:43 | [flight-host-ipc-unix](https://crates.io/crates/flight-host-ipc-unix) | 0.7.0 | 0 | Message IPC over connected Unix streams supplied by an embedding host |
+| 2026-12-09 17:49:51 | [bald-elf-section-contracts](https://crates.io/crates/bald-elf-section-contracts) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 17:50:08 | [bald-got-reach](https://crates.io/crates/bald-got-reach) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 17:50:56 | [agoraeus-axum](https://crates.io/crates/agoraeus-axum) | 0.1.0 | 0 | Axum HTTP and WebSocket transport for agoraeus. |
+| 2026-12-09 17:52:45 | [corewsp](https://crates.io/crates/corewsp) | 0.0.1 | 0 | TBC |
+| 2026-12-09 17:52:57 | [sentinel-ai-html-report](https://crates.io/crates/sentinel-ai-html-report) | 0.2.0 | 0 | Self-contained HTML reports for the Sentinel scanner |
+| 2026-12-09 17:55:49 | [cortexa-aws-sustainability](https://crates.io/crates/cortexa-aws-sustainability) | 0.1.0 | 0 | AWS SUSTAINABILITY service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-09 17:58:19 | [iced-mobile-kora](https://crates.io/crates/iced-mobile-kora) | 0.16.0 | 0 | Writes the app icon and launch screen of an iced app for Android and iOS (Playt… |
+| 2026-12-09 17:58:20 | [iced-accessibility-kora](https://crates.io/crates/iced-accessibility-kora) | 0.16.0 | 0 | An AccessKit accessibility tree and AT-SPI bridge for iced shells (Playtron's K… |
+| 2026-12-09 17:58:25 | [gpui_platform_macos](https://crates.io/crates/gpui_platform_macos) | 0.3.0 | 0 | The macOS platform backend for GPUI |
+| 2026-12-09 17:59:25 | [hasard-embedded-hal](https://crates.io/crates/hasard-embedded-hal) | 0.5.2 | 0 | Async embedded-hal and embedded-storage adapters for RISC-V embedded Rust. |
+| 2026-12-09 18:01:18 | [rsemu-dev-mac](https://crates.io/crates/rsemu-dev-mac) | 0.1.0 | 0 | Macintosh 128K/512K/Plus hardware and boards for the rsemu emulator |
+| 2026-12-09 18:01:32 | [heic-core](https://crates.io/crates/heic-core) | 0.2.1 | 0 | Shared types and traits for the heic decoder backends (HevcBackend trait, Decod… |
+| 2026-12-09 18:01:36 | [heic-backend-mediafoundation](https://crates.io/crates/heic-backend-mediafoundation) | 0.2.1 | 0 | Windows Media Foundation HEVC decoder backend for the heic crate |
+| 2026-12-09 18:01:38 | [heic-backend-videotoolbox](https://crates.io/crates/heic-backend-videotoolbox) | 0.2.1 | 0 | Apple VideoToolbox HEVC decoder backend for the heic crate (macOS, iOS, tvOS, v… |
+| 2026-12-09 18:01:40 | [heic-backend-mediacodec](https://crates.io/crates/heic-backend-mediacodec) | 0.2.1 | 0 | Android NDK MediaCodec HEVC decoder backend for the heic crate |
+| 2026-12-09 18:01:42 | [heic-backend-vaapi](https://crates.io/crates/heic-backend-vaapi) | 0.2.1 | 0 | Linux VA-API (libva) HEVC decoder backend for the heic crate |
+| 2026-12-09 18:01:43 | [flight-host-shell](https://crates.io/crates/flight-host-shell) | 0.7.0 | 0 | Native std-only shell process host with argument-vector spawning and piped byte… |
+| 2026-12-09 18:02:44 | [skilltest-fake-provider](https://crates.io/crates/skilltest-fake-provider) | 0.15.0 | 0 | A deterministic reference implementation of skilltest's provider protocol: run… |
+| 2026-12-09 18:03:09 | [sentinel-ai-github-actions](https://crates.io/crates/sentinel-ai-github-actions) | 0.2.0 | 0 | GitHub Actions workflow checks for the Sentinel scanner |
+| 2026-12-09 18:05:06 | [worterbuch-orchestrator-common](https://crates.io/crates/worterbuch-orchestrator-common) | 1.7.0-rc.18 | 0 | Shared building blocks of the Wörterbuch cluster and redundancy orchestrators. |
+| 2026-12-09 18:05:27 | [flight-host-video-codecs](https://crates.io/crates/flight-host-video-codecs) | 0.7.0 | 0 | Bounded Rust-native YUV4MPEG2 video-only decode provider for Flight |
+| 2026-12-09 18:05:44 | [worterbuch-redundancy-orchestrator](https://crates.io/crates/worterbuch-redundancy-orchestrator) | 1.7.0-rc.18 | 0 | An orchestrator for running Wörterbuch as a redundant pair of one primary and o… |
+| 2026-12-09 18:05:54 | [cortexa-aws-swf](https://crates.io/crates/cortexa-aws-swf) | 0.1.0 | 0 | AWS SWF service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 18:08:05 | [gpui_platform_web](https://crates.io/crates/gpui_platform_web) | 0.3.0 | 0 | The web platform backend for GPUI |
+| 2026-12-09 18:08:28 | [tray-common](https://crates.io/crates/tray-common) | 0.1.0 | 0 | Shared Linux tray helpers: panel theme colours, theme watches, XDG paths and a… |
+| 2026-12-09 18:09:41 | [sole-writer-macros](https://crates.io/crates/sole-writer-macros) | 0.2.2 | 0 | Procedural macros for sole-writer (#[sole_writer::write]) |
+| 2026-12-09 18:09:43 | [sole-writer](https://crates.io/crates/sole-writer) | 0.2.2 | 0 | SQLite sole-writer kernel for Rust (sqlx + tokio): one writer task behind bound… |
+| 2026-12-09 18:09:55 | [hasard-esp32-c3-hal](https://crates.io/crates/hasard-esp32-c3-hal) | 0.4.0 | 0 | HAL for Espressif ESP32-C3 microcontrollers, integrated with the Hasard ecosyst… |
+| 2026-12-09 18:11:13 | [rsemu-host](https://crates.io/crates/rsemu-host) | 0.1.0 | 0 | Host frontends for the rsemu emulator: gdb stub, monitor, VNC, native window, t… |
+| 2026-12-09 18:11:40 | [worldports](https://crates.io/crates/worldports) | 0.1.0 | 0 | The World trait: one value for a program's clock, files and environment on Linu… |
+| 2026-12-09 18:11:51 | [openui-gpui-lang](https://crates.io/crates/openui-gpui-lang) | 0.1.0 | 0 | OpenUI Lang in Rust: parser, streaming parser, evaluator, runtime, edit merge a… |
+| 2026-12-09 18:13:16 | [exedra_math](https://crates.io/crates/exedra_math) | 0.1.0 | 0 | Shared coordinate arithmetic, placements and planes for Exedra |
+| 2026-12-09 18:13:20 | [exedra_curves](https://crates.io/crates/exedra_curves) | 0.1.0 | 0 | Deterministic curves for Exedra: cubic, Hermite and rational B-spline evaluatio… |
+| 2026-12-09 18:13:20 | [sentinel-ai-prompt-analysis](https://crates.io/crates/sentinel-ai-prompt-analysis) | 0.2.0 | 0 | Prompt injection checks for the Sentinel scanner |
+| 2026-12-09 18:13:22 | [exedra_triangulate](https://crates.io/crates/exedra_triangulate) | 0.1.0 | 0 | Deterministic 2D polygon triangulation for concave loops with holes |
+| 2026-12-09 18:13:25 | [tinyg2p](https://crates.io/crates/tinyg2p) | 0.2.0 | 0 | Fast, small and accurate multilingual grapheme-to-phoneme conversion (text to I… |
+| 2026-12-09 18:13:25 | [exedra_mesh](https://crates.io/crates/exedra_mesh) | 0.1.0 | 0 | Structural half-edge mesh kernel |
+| 2026-12-09 18:13:30 | [exedra_mesh_ops](https://crates.io/crates/exedra_mesh_ops) | 0.1.0 | 0 | Direct mesh modeling and geometric queries for Exedra |
+| 2026-12-09 18:14:56 | [exedra_primitives](https://crates.io/crates/exedra_primitives) | 0.1.0 | 0 | Deterministic mesh primitive generators for Exedra |
+| 2026-12-09 18:15:16 | [bald-input-cache-types](https://crates.io/crates/bald-input-cache-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 18:15:56 | [cortexa-aws-synthetics](https://crates.io/crates/cortexa-aws-synthetics) | 0.1.0 | 0 | AWS SYNTHETICS service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-09 18:15:56 | [openui-gpui](https://crates.io/crates/openui-gpui) | 0.1.0 | 0 | Render streaming OpenUI Lang natively in GPUI with gpui-component: a generative… |
+| 2026-12-09 18:16:11 | [heic-backend-d3d11va](https://crates.io/crates/heic-backend-d3d11va) | 0.2.1 | 0 | Windows Direct3D 11 Video Acceleration (D3D11VA) HEVC decoder backend for the h… |
+| 2026-12-09 18:16:37 | [bald-input-origins](https://crates.io/crates/bald-input-origins) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 18:16:45 | [bald-input-snapshots](https://crates.io/crates/bald-input-snapshots) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 18:17:08 | [bald-layout-bin-merge-names](https://crates.io/crates/bald-layout-bin-merge-names) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 18:17:12 | [gpui_renderer_d3d11](https://crates.io/crates/gpui_renderer_d3d11) | 0.3.0 | 0 | A Direct3D 11 renderer for GPUI |
 
 ## Data source
 

@@ -1,0 +1,88 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T17:19:10.757185Z,hasard-time-queue-utils,0.3.3,0,0,https://github.com/jorgeandrecastro/Hasard,Timer queue utilities for async time drivers in RISC-V embedded systems.
+2026-12-09T17:22:19.638544Z,sentinel-ai-config,0.2.0,0,0,https://github.com/notzenco/sentinel,AI agent and MCP configuration discovery and parsing for the Sentinel scanner
+2026-12-09T17:23:10.485102Z,rsemu-dev-nrf52,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-nrf52,Nordic nRF52 peripherals and boards for the rsemu emulator
+2026-12-09T17:25:49.159336Z,cortexa-aws-support,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SUPPORT service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T17:29:31.704405Z,hasard-time,0.5.2,0,0,https://github.com/jorgeandrecastro/Hasard,"Instant, Duration, and async timers for no_std RISC-V (Hazard3 / RV32) embedded systems."
+2026-12-09T17:31:36.038791Z,gpui_shared_string,0.3.0,0,0,https://github.com/zed-industries/gpui,"An immutable, cheaply cloneable string type used by GPUI"
+2026-12-09T17:32:00.548493Z,flight-net-cookies,0.7.0,0,0,https://github.com/flighthq/flight,Explicit HTTP cookie parsing and storage with caller-supplied public suffix rules
+2026-12-09T17:32:24.000533Z,flight-amf,0.7.0,0,0,https://github.com/flighthq/flight,AMF0 and AMF3 codec over plain data values
+2026-12-09T17:32:33.307705Z,sentinel-ai-rules,0.2.0,0,0,https://github.com/notzenco/sentinel,YAML rule engine and bundled rule pack for the Sentinel scanner
+2026-12-09T17:35:50.085834Z,cortexa-aws-support-app,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SUPPORT-APP service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T17:36:25.584134Z,gpui_bench_metrics,0.3.0,0,0,https://github.com/zed-industries/gpui,"Criterion measurements beyond wall time, such as hardware counters and allocations"
+2026-12-09T17:37:04.654147Z,gpui_scheduler,0.3.0,0,0,https://github.com/zed-industries/gpui,Task executors and the deterministic test scheduler used by GPUI
+2026-12-09T17:37:18.291958Z,rsemu-dev-rcar,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-rcar,"Renesas R-Car SoC, PowerVR SGX and the Alphard navigation board for the rsemu emulator"
+2026-12-09T17:38:50.047722Z,rsemu-dev-bcm2835,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-bcm2835,Broadcom BCM2835 (Raspberry Pi Zero) peripherals and boards for the rsemu emulator
+2026-12-09T17:38:57.183881Z,hasard-bl61x-hal,0.3.0,0,0,https://github.com/jorgeandrecastro/Hasard,HAL foundation for Bouffalo Lab BL616 and BL618 microcontrollers.
+2026-12-09T17:39:58.537056Z,ferroswitch,0.1.0,0,0,https://github.com/nullpointer-og/ferroswitch,"High-performance Rust AI gateway for multi-provider routing, failover, and streaming"
+2026-12-09T17:40:23.978294Z,gpui_platform_apple,0.3.0,0,0,https://github.com/zed-industries/gpui,"Metal rendering, task dispatch and system services shared by GPUI's Apple backends"
+2026-12-09T17:41:56.251338Z,agoraeus-derive,0.1.0,0,0,,Derive macros for agoraeus-schema.
+2026-12-09T17:41:59.792743Z,agoraeus-protocol,0.1.0,0,0,,Colyseus wire protocol and msgpack codec.
+2026-12-09T17:42:07.758695Z,agoraeus-client,0.1.0,0,0,,Rust client for agoraeus and Colyseus-compatible servers.
+2026-12-09T17:42:09.342254Z,agoraeus-schema,0.1.0,0,0,,"Colyseus Schema v5-compatible reflection, collections and delta encoding."
+2026-12-09T17:42:13.846539Z,agoraeus-core,0.1.0,0,0,,"Room runtime, matchmaking and Redis presence for agoraeus."
+2026-12-09T17:42:15.555839Z,gpui_platform_ios,0.3.0,0,0,https://github.com/zed-industries/gpui,The iOS platform backend for GPUI
+2026-12-09T17:42:44.812692Z,sentinel-ai-sarif,0.2.0,0,0,https://github.com/notzenco/sentinel,SARIF 2.1.0 output for the Sentinel scanner
+2026-12-09T17:43:06.916254Z,gpui_renderer_wgpu,0.3.0,0,0,https://github.com/zed-industries/gpui,A wgpu renderer for GPUI
+2026-12-09T17:44:44.245781Z,flight-video-codec,0.7.0,0,0,https://github.com/flighthq/flight,Renderer-neutral decoded video frames and host decode capability contracts
+2026-12-09T17:45:43.658239Z,flight-print,0.7.0,0,0,https://github.com/flighthq/flight,Explicit print jobs with ordered rendered pages and a host capability
+2026-12-09T17:45:54.781902Z,cortexa-aws-supportauthz,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SUPPORTAUTHZ service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T17:47:43.678178Z,flight-host-image-codecs,0.7.0,0,0,https://github.com/flighthq/flight,Rust-native PNG and JPEG capability provider for Flight image codecs
+2026-12-09T17:48:23.453404Z,rust-zmalloc,0.6.0,0,0,https://github.com/7erry/BSONic,BSONic memory allocator wrapper for mimalloc and jemalloc
+2026-12-09T17:48:26.166889Z,customhash,0.6.0,0,0,https://github.com/7erry/BSONic,BSONic concurrent hash map with epoch-based reclamation
+2026-12-09T17:48:28.235114Z,fyro-vector,0.6.0,0,0,https://github.com/7erry/BSONic,"BSONic vector engine: SIMD distance kernels, quantization, HNSW and exact (FLAT) search"
+2026-12-09T17:48:30.845718Z,bsonic-dbcache,0.6.2,0,0,https://github.com/7erry/BSONic,BSONic MongoDB wire-protocol cache proxy
+2026-12-09T17:48:44.372643Z,flight-host-platform-native,0.7.0,0,0,https://github.com/flighthq/flight,Native platform identity host: fills the platform capability from the compile-time target and what the running OS reports
+2026-12-09T17:48:51.969381Z,hasard-cyw43,0.7.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async Rust driver for the CYW43439 Wi-Fi and Bluetooth chip in RISC-V embedded systems.
+2026-12-09T17:49:15.637265Z,bald-elf-reserved-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T17:49:18.384105Z,rsemu-dev-amiga,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-amiga,Commodore Amiga chipset and boards for the rsemu emulator
+2026-12-09T17:49:31.324472Z,gpui_platform_linux,0.3.0,0,0,https://github.com/zed-industries/gpui,"The Linux platform backend for GPUI, supporting Wayland and X11"
+2026-12-09T17:49:35.865032Z,bald-elf-script-constraints,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T17:49:43.784179Z,flight-host-ipc-unix,0.7.0,0,0,https://github.com/flighthq/flight,Message IPC over connected Unix streams supplied by an embedding host
+2026-12-09T17:49:51.560339Z,bald-elf-section-contracts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T17:50:08.661035Z,bald-got-reach,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T17:50:56.912213Z,agoraeus-axum,0.1.0,0,0,,Axum HTTP and WebSocket transport for agoraeus.
+2026-12-09T17:52:45.825458Z,corewsp,0.0.1,0,0,,TBC
+2026-12-09T17:52:57.640097Z,sentinel-ai-html-report,0.2.0,0,0,https://github.com/notzenco/sentinel,Self-contained HTML reports for the Sentinel scanner
+2026-12-09T17:55:49.454256Z,cortexa-aws-sustainability,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SUSTAINABILITY service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T17:58:19.800502Z,iced-mobile-kora,0.16.0,0,0,https://github.com/kora-desktop/iced,Writes the app icon and launch screen of an iced app for Android and iOS (Playtron's Kora fork of iced_mobile)
+2026-12-09T17:58:20.521404Z,iced-accessibility-kora,0.16.0,0,0,https://github.com/kora-desktop/iced,An AccessKit accessibility tree and AT-SPI bridge for iced shells (Playtron's Kora fork of iced_accessibility)
+2026-12-09T17:58:25.996975Z,gpui_platform_macos,0.3.0,0,0,https://github.com/zed-industries/gpui,The macOS platform backend for GPUI
+2026-12-09T17:59:25.109217Z,hasard-embedded-hal,0.5.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async embedded-hal and embedded-storage adapters for RISC-V embedded Rust.
+2026-12-09T18:01:18.889114Z,rsemu-dev-mac,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-mac,Macintosh 128K/512K/Plus hardware and boards for the rsemu emulator
+2026-12-09T18:01:32.657437Z,heic-core,0.2.1,0,0,https://github.com/imazen/heic,"Shared types and traits for the heic decoder backends (HevcBackend trait, DecodedFrame, color conversion)"
+2026-12-09T18:01:36.186092Z,heic-backend-mediafoundation,0.2.1,0,0,https://github.com/imazen/heic,Windows Media Foundation HEVC decoder backend for the heic crate
+2026-12-09T18:01:38.483438Z,heic-backend-videotoolbox,0.2.1,0,0,https://github.com/imazen/heic,"Apple VideoToolbox HEVC decoder backend for the heic crate (macOS, iOS, tvOS, visionOS)"
+2026-12-09T18:01:40.68589Z,heic-backend-mediacodec,0.2.1,0,0,https://github.com/imazen/heic,Android NDK MediaCodec HEVC decoder backend for the heic crate
+2026-12-09T18:01:42.914433Z,heic-backend-vaapi,0.2.1,0,0,https://github.com/imazen/heic,Linux VA-API (libva) HEVC decoder backend for the heic crate
+2026-12-09T18:01:43.539966Z,flight-host-shell,0.7.0,0,0,https://github.com/flighthq/flight,Native std-only shell process host with argument-vector spawning and piped byte streams
+2026-12-09T18:02:44.218663Z,skilltest-fake-provider,0.15.0,0,0,https://github.com/nickderobertis/skilltest,A deterministic reference implementation of skilltest's provider protocol: run skilltest end to end with no model.
+2026-12-09T18:03:09.88611Z,sentinel-ai-github-actions,0.2.0,0,0,https://github.com/notzenco/sentinel,GitHub Actions workflow checks for the Sentinel scanner
+2026-12-09T18:05:06.650763Z,worterbuch-orchestrator-common,1.7.0-rc.18,0,0,https://github.com/babymotte/worterbuch,Shared building blocks of the Wörterbuch cluster and redundancy orchestrators.
+2026-12-09T18:05:27.103678Z,flight-host-video-codecs,0.7.0,0,0,https://github.com/flighthq/flight,Bounded Rust-native YUV4MPEG2 video-only decode provider for Flight
+2026-12-09T18:05:44.314267Z,worterbuch-redundancy-orchestrator,1.7.0-rc.18,0,0,https://github.com/babymotte/worterbuch,An orchestrator for running Wörterbuch as a redundant pair of one primary and one secondary instance.
+2026-12-09T18:05:54.938458Z,cortexa-aws-swf,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SWF service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T18:08:05.141532Z,gpui_platform_web,0.3.0,0,0,https://github.com/zed-industries/gpui,The web platform backend for GPUI
+2026-12-09T18:08:28.959796Z,tray-common,0.1.0,0,0,https://github.com/JageloR/tray-common,"Shared Linux tray helpers: panel theme colours, theme watches, XDG paths and a single-instance lock"
+2026-12-09T18:09:41.770348Z,sole-writer-macros,0.2.2,0,0,https://github.com/tee8z/sole-writer,Procedural macros for sole-writer (#[sole_writer::write])
+2026-12-09T18:09:43.563042Z,sole-writer,0.2.2,0,0,https://github.com/tee8z/sole-writer,"SQLite sole-writer kernel for Rust (sqlx + tokio): one writer task behind bounded admission, enforced read-only pool, and optional durable command journal"
+2026-12-09T18:09:55.039136Z,hasard-esp32-c3-hal,0.4.0,0,0,https://github.com/jorgeandrecastro/Hasard,"HAL for Espressif ESP32-C3 microcontrollers, integrated with the Hasard ecosystem."
+2026-12-09T18:11:13.761651Z,rsemu-host,0.1.0,0,0,https://github.com/rsemu/rsemu-host,"Host frontends for the rsemu emulator: gdb stub, monitor, VNC, native window, trace, PNG capture, media loaders"
+2026-12-09T18:11:40.503935Z,worldports,0.1.0,0,0,https://github.com/serle/worldports,"The World trait: one value for a program's clock, files and environment on Linux 7.0+, so tests and deterministic simulators can stand in for the OS (experimental)"
+2026-12-09T18:11:51.903295Z,openui-gpui-lang,0.1.0,0,0,https://github.com/haowjy/openui-gpui,"OpenUI Lang in Rust: parser, streaming parser, evaluator, runtime, edit merge and message format, checked against OpenUI's conformance fixtures. A fork of openui-lang, extended for the openui-gpui re…"
+2026-12-09T18:13:16.488533Z,exedra_math,0.1.0,0,0,https://github.com/forest-rs/exedra,"Shared coordinate arithmetic, placements and planes for Exedra"
+2026-12-09T18:13:20.105651Z,exedra_curves,0.1.0,0,0,https://github.com/forest-rs/exedra,"Deterministic curves for Exedra: cubic, Hermite and rational B-spline evaluation, sampling, frames, sweeps, arc length, realization for CPU meshes and GPU tessellation, and exact line, arc and Bezier…"
+2026-12-09T18:13:20.71343Z,sentinel-ai-prompt-analysis,0.2.0,0,0,https://github.com/notzenco/sentinel,Prompt injection checks for the Sentinel scanner
+2026-12-09T18:13:22.154446Z,exedra_triangulate,0.1.0,0,0,https://github.com/forest-rs/exedra,Deterministic 2D polygon triangulation for concave loops with holes
+2026-12-09T18:13:25.987837Z,tinyg2p,0.2.0,0,0,https://github.com/lars76/tinyg2p,"Fast, small and accurate multilingual grapheme-to-phoneme conversion (text to IPA)"
+2026-12-09T18:13:25.993699Z,exedra_mesh,0.1.0,0,0,https://github.com/forest-rs/exedra,Structural half-edge mesh kernel
+2026-12-09T18:13:30.866347Z,exedra_mesh_ops,0.1.0,0,0,https://github.com/forest-rs/exedra,Direct mesh modeling and geometric queries for Exedra
+2026-12-09T18:14:56.470779Z,exedra_primitives,0.1.0,0,0,https://github.com/forest-rs/exedra,Deterministic mesh primitive generators for Exedra
+2026-12-09T18:15:16.293665Z,bald-input-cache-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:15:56.37472Z,cortexa-aws-synthetics,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SYNTHETICS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T18:15:56.709562Z,openui-gpui,0.1.0,0,0,https://github.com/haowjy/openui-gpui,Render streaming OpenUI Lang natively in GPUI with gpui-component: a generative-UI view that draws a model's reply live as it arrives.
+2026-12-09T18:16:11.621833Z,heic-backend-d3d11va,0.2.1,0,0,https://github.com/imazen/heic,Windows Direct3D 11 Video Acceleration (D3D11VA) HEVC decoder backend for the heic crate
+2026-12-09T18:16:37.756193Z,bald-input-origins,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:16:45.914718Z,bald-input-snapshots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:17:08.254697Z,bald-layout-bin-merge-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T18:17:12.034491Z,gpui_renderer_d3d11,0.3.0,0,0,https://github.com/zed-industries/gpui,A Direct3D 11 renderer for GPUI
