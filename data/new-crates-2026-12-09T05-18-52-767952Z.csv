@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T04:19:30.252637Z,neotales-dbapi-resilience,0.0.0-alpha.4,0,0,https://github.com/neotales/rs-db,"Driver-aware resilience policies, circuit breakers, bulkheads, and transaction retries for neotales-dbapi"
+2026-12-09T04:23:56.331897Z,bald-input-member-hashes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T04:24:04.682835Z,bald-input-patch-bytes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T04:24:13.301651Z,bald-input-patch-compare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T04:24:23.01474Z,jeffersongoncalves-laravel-rust-pwa-service-worker,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-pwa-service-worker,"Service worker for Laravel for Rust PWAs: build-hash cache versions, network-first pages, cache-first assets, offline fallback"
+2026-12-09T04:27:05.970047Z,nexaccess-atspi-common,0.1.1,0,0,https://github.com/thirawat27/nexaccess,Primitive types for Linux accessibility (AT-SPI2) events on zbus 6; community-maintained fork of atspi-common.
+2026-12-09T04:27:07.965405Z,nexaccess-atspi-adapter,0.1.0,0,0,https://github.com/thirawat27/nexaccess,AccessKit to AT-SPI translation layer on zbus 6; community-maintained fork of accesskit_atspi_common.
+2026-12-09T04:27:08.681678Z,nexaccess-atspi-proxies,0.1.0,0,0,https://github.com/thirawat27/nexaccess,AT-SPI2 D-Bus proxies on zbus 6; community-maintained fork of atspi-proxies.
+2026-12-09T04:27:10.848815Z,nexaccess-atspi,0.1.0,0,0,https://github.com/thirawat27/nexaccess,Pure-Rust AT-SPI2 protocol implementation on zbus 6; community-maintained fork of atspi.
+2026-12-09T04:27:14.031088Z,nexaccess-unix,0.1.1,0,0,https://github.com/thirawat27/nexaccess,AccessKit Linux (AT-SPI) adapter on zbus 6; community-maintained fork of accesskit_unix with the same API.
+2026-12-09T04:30:06.254696Z,bald-layout-dyn-select,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T04:34:26.028038Z,jeffersongoncalves-laravel-rust-quebec,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec,"Quebec Law 25 (private sector privacy act) core for Laravel for Rust: personal and sensitive information, communications outside Quebec and profiling flagged on each column of the privacy engine"
+2026-12-09T04:35:00.443274Z,korpus,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T04:35:03.517616Z,korpus-domain,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T04:35:06.478703Z,korpus-proto,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T04:35:09.449446Z,korpus-crypto,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T04:35:12.358897Z,korpus-agent,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T04:40:10.632297Z,bald-layout-mbind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T04:42:10.547196Z,dockspace_chrome,0.3.0,0,0,https://github.com/Latias94/dockspace,Optional pure-math horizontal tab strip scrolling and overflow popup solver for dockspace hosts without native tab widgets
+2026-12-09T04:42:11.680487Z,dockspace_os,0.3.0,0,0,https://github.com/Latias94/dockspace,Thin zero-fork OS desktop probe and window-control bridge over raw-window-handle for Dear ImGui-parity multiview docking
+2026-12-09T04:42:16.364782Z,gpui_kit_dockspace,0.3.0,0,0,https://github.com/Latias94/dockspace,"Flagship GPUI + gpui-kit adapter for dockspace v0.3.0 (dual gpui-pre/gpui-fast backend, zero-fork native multiview)"
+2026-12-09T04:42:49.53474Z,golf_boolmesh,0.3.0,0,0,https://github.com/tom-ainc/boolmesh,"Robust 3D mesh boolean library in pure Rust (fork of boolmesh with typed errors, face-source tracking and robustness fixes)"
+2026-12-09T04:44:25.277309Z,jeffersongoncalves-laravel-rust-quebec-audit-log,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-audit-log,"Quebec Law 25 audit trail (accountability, s. 3.1) for Laravel for Rust: who viewed, changed, deleted or anonymized personal data, column names only, append-only and hash-chained"
+2026-12-09T04:45:45.490212Z,occam,0.0.1,0,0,https://github.com/Kalmarv/occam,"Unified GPU, shader, binary, crash, CPU profiler, and memory debugging toolkit."
+2026-12-09T04:46:01.721849Z,korpus-server,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T04:50:00.058724Z,bald-layout-partial-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T04:50:43.600568Z,graphrt-util,0.13.0,0,0,https://github.com/Graphrt/graphrt,"Small helpers every graphrt crate shares: hex, constant time comparison, HMAC-SHA256, AWS SigV4 signing, Retry-After parsing and a reqwest client factory."
+2026-12-09T04:54:26.71345Z,jeffersongoncalves-laravel-rust-quebec-consent,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-consent,"Quebec Law 25 consent for Laravel for Rust: append-only consent ledger, a banner endpoint for visitors and users, and claiming a visitor's choices at login"
+2026-12-09T04:56:46.096965Z,omapp,0.0.0,0,0,,Oh my app.
+2026-12-09T04:57:07.486838Z,exert,0.4.0,0,0,https://github.com/gunawanwijaya/exert,"Zero-dependency law, graph & integer-vector validation engine (native FFI + wasm32)"
+2026-12-09T04:57:54.982007Z,exert-mcp,0.4.0,0,0,https://github.com/gunawanwijaya/exert,"Local-first repository governance, MCP server/workbench, and read-only gate runner"
+2026-12-09T05:00:01.859712Z,bald-layout-script-empty,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T05:01:38.889777Z,vortex-aggregates,0.97.0,0,0,https://github.com/vortex-data/vortex,Vortex built-in aggregate functions
+2026-12-09T05:01:46.926451Z,vortex-enum,0.97.0,0,0,https://github.com/vortex-data/vortex,Vortex enum extension type
+2026-12-09T05:01:47.276532Z,vortex-temporal,0.97.0,0,0,https://github.com/vortex-data/vortex,Temporal extension types and operations for Vortex
+2026-12-09T05:02:03.324498Z,rs-thread-embassy,0.1.0,0,0,https://github.com/markushx/rs-thread,Executor-agnostic async facade (embassy-sync) for the rs-thread Thread stack
+2026-12-09T05:02:03.851182Z,rs-thread-esp,0.1.0,0,0,https://github.com/markushx/rs-thread,"ESP32-C6/H2 platform drivers (802.15.4 radio, RNG, clock/alarm) for rs-thread"
+2026-12-09T05:02:04.325461Z,rs-thread-nrf,0.1.0,0,0,https://github.com/markushx/rs-thread,"nRF52840 platform drivers (802.15.4 radio, RNG, clock/alarm) for rs-thread"
+2026-12-09T05:02:07.15999Z,rs-thread-sim,0.1.0,0,0,https://github.com/markushx/rs-thread,"Simulated 802.15.4 medium and network harness for rs-thread (std, for tests)"
+2026-12-09T05:02:07.94003Z,rsthread-br-posix,0.1.0,0,0,https://github.com/markushx/rs-thread,Thread Border Router reference binary (ot-br-posix port)
+2026-12-09T05:02:52.034952Z,korpus-cli,0.1.0,0,0,https://github.com/m3w-dev/korpus,Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus
+2026-12-09T05:04:25.410603Z,jeffersongoncalves-laravel-rust-quebec-governance,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-governance,"Quebec Law 25 governance for Laravel for Rust: person in charge, governance policies, processing activities joined with declared personal information, gaps, and a privacy policy in English and French"
+2026-12-09T05:08:58.868239Z,graphrt-heal,0.13.0,0,0,https://github.com/Graphrt/graphrt,"Workflows that mend themselves: classify a failed node, ask a model for the smallest YAML edit, prove it against recorded runs, and show it as a diff for a person to approve."
+2026-12-09T05:10:08.291435Z,bald-layout-script-flags,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T05:12:03.081489Z,graphrt-plugin-scan,0.13.0,0,0,https://github.com/Graphrt/graphrt,"Offline security scan of graphrt plugin archives: archive, manifest, secret, static code and capability rules."
+2026-12-09T05:12:38.000047Z,chessimg2pos-fen,0.2.1,0,0,https://github.com/Pa-dej/chessimg2pos-rs,"FEN placement helpers (expand, compress, flip, index conversion) for chess board recognition"
+2026-12-09T05:12:42.045972Z,graphrt-record,0.13.0,0,0,https://github.com/Graphrt/graphrt,"Record the outgoing calls of a graphrt run (models, tools, plugins, HTTP) to one file and replay them offline."
+2026-12-09T05:13:51.386648Z,chessimg2pos,0.2.1,0,0,https://github.com/Pa-dej/chessimg2pos-rs,"Chess image to FEN: recognize chessboard positions from screenshots, diagrams and photos with ONNX Runtime"
+2026-12-09T05:14:22.145289Z,jeffersongoncalves-laravel-rust-quebec-incidents,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-incidents,"Quebec Law 25 confidentiality incidents for Laravel for Rust: register, risk of serious injury, CAI and persons notices, public notice or deferral, overdue checks, 5-year keeping"
+2026-12-09T05:16:53.881996Z,hharness-runner,0.2.0,0,0,https://github.com/SteveVitali/HarnessHarness,"The committed experiment runner (experiments supplement §3.2/§3.3; manifest 261/R6.8; ADR-0427/AR-04): a coordinator process that drives hh-experiment's ExperimentEngine (next/claim/launch/settle, Re…"
+2026-12-09T05:17:59.26866Z,payment-id,0.1.0,0,0,https://github.com/mybooam/payment-id,"Provider-agnostic Indonesian payments for Rust: Midtrans Snap/Core, Xendit Invoices, QRIS, virtual accounts and e-wallets, with webhook verification."

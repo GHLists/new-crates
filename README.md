@@ -8,51 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:18 UTC
+## Latest list — 2026-12-09 05:18 UTC
 
-New crates published between 2026-12-09 03:20 UTC and 2026-12-09 04:18 UTC.
+New crates published between 2026-12-09 04:18 UTC and 2026-12-09 05:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-09T04-18-35-383023Z.csv)
+[Full CSV](data/new-crates-2026-12-09T05-18-52-767952Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-09 03:22:48 | [cargo-megabin](https://crates.io/crates/cargo-megabin) | 0.1.0 | 0 | Whole-program multi-entrypoint static isolator for Cortex-M LLVM bitcode |
-| 2026-12-09 03:22:48 | [megabin-macros](https://crates.io/crates/megabin-macros) | 0.1.0 | 0 | Procedural macros for megabin |
-| 2026-12-09 03:22:49 | [megabin](https://crates.io/crates/megabin) | 0.1.0 | 0 | User-facing macros and primitives for megabin single-binary multi-entrypoint bu… |
-| 2026-12-09 03:22:59 | [airlang_syntax](https://crates.io/crates/airlang_syntax) | 0.1.0 | 0 | Air syntax: values, parser and formatter. |
-| 2026-12-09 03:24:22 | [jeffersongoncalves-laravel-rust-visitor-fingerprint](https://crates.io/crates/jeffersongoncalves-laravel-rust-visitor-fingerprint) | 0.2.0 | 0 | Privacy-first visitor fingerprinting for Laravel for Rust: UA parsing, bot dete… |
-| 2026-12-09 03:27:31 | [aof-kit](https://crates.io/crates/aof-kit) | 0.1.0 | 0 | Headerless append-only frame log codec — fixed-size frames, MAC-chained recover… |
-| 2026-12-09 03:28:54 | [keymoat-cli](https://crates.io/crates/keymoat-cli) | 0.1.0 | 0 | Example CLI binary — clap + totp-kit, prints the current TOTP for a hex-encoded… |
-| 2026-12-09 03:29:10 | [yori-schema](https://crates.io/crates/yori-schema) | 0.1.1 | 0 | Yori's Protocol Buffers tooling: generates Rust from a repository's schemas and… |
-| 2026-12-09 03:29:21 | [keymoat-daemon](https://crates.io/crates/keymoat-daemon) | 0.1.0 | 0 | Daemon layer — decrypt-on-use slot vault (ADR-0010 §5), Linux kernel keyring pa… |
-| 2026-12-09 03:30:01 | [bald-elf-replace-state](https://crates.io/crates/bald-elf-replace-state) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 03:33:00 | [kew](https://crates.io/crates/kew) | 0.3.3 | 0 | Inline terminal editor, prompt input, syntax-highlighted pager, and interactive… |
-| 2026-12-09 03:33:56 | [cljsound](https://crates.io/crates/cljsound) | 0.2.1 | 0 | A Clojure type checker and diagnostics language server with Lean 4 soundness pr… |
-| 2026-12-09 03:34:25 | [jeffersongoncalves-laravel-rust-page-visits](https://crates.io/crates/jeffersongoncalves-laravel-rust-page-visits) | 0.2.0 | 0 | Page-view tracking for Laravel for Rust: device, browser, geo, referer and UTM… |
-| 2026-12-09 03:38:41 | [cargo-call-stack-bp](https://crates.io/crates/cargo-call-stack-bp) | 0.2.1 | 0 | Static, whole program stack usage analyzer |
-| 2026-12-09 03:39:40 | [thalam](https://crates.io/crates/thalam) | 0.1.0 | 0 | Embedded SQL database, encrypted by default, with per-tenant keys and vector se… |
-| 2026-12-09 03:40:02 | [bald-elf-replace-zeroed](https://crates.io/crates/bald-elf-replace-zeroed) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 03:44:22 | [jeffersongoncalves-laravel-rust-partnerstack](https://crates.io/crates/jeffersongoncalves-laravel-rust-partnerstack) | 0.2.0 | 0 | PartnerStack v2 API client (partnerships, customers, transactions, deals, leads… |
-| 2026-12-09 03:44:23 | [orckales-core](https://crates.io/crates/orckales-core) | 0.1.0-nightly.27 | 0 | Oracle testing for Rust: laws, independent models, generated histories, calibra… |
-| 2026-12-09 03:44:25 | [orckales-cli](https://crates.io/crates/orckales-cli) | 0.1.0-nightly.27 | 0 | `cargo orckales`: the gap check, the lints, and the agent skills of Orckales, t… |
-| 2026-12-09 03:48:53 | [ferris-v](https://crates.io/crates/ferris-v) | 0.2.0 | 0 | Zero-dependency, pure-Rust RISC-V full-system emulator (RV32IMAFDC + RV64IMAFDC… |
-| 2026-12-09 03:50:05 | [bald-input-archive-copy-proof](https://crates.io/crates/bald-input-archive-copy-proof) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 03:51:45 | [redoubt-memcheck](https://crates.io/crates/redoubt-memcheck) | 0.1.0-rc.24 | 0 | What Memcheck is told is secret, and what a construction declares public again |
-| 2026-12-09 03:52:45 | [mln-rs-building](https://crates.io/crates/mln-rs-building) | 0.0.25 | 0 | A 3D roofed buildings layer plugin for mln-rs supporting OSM Simple 3D Building… |
-| 2026-12-09 03:53:10 | [mln-rs-particles](https://crates.io/crates/mln-rs-particles) | 0.0.25 | 0 | GPU particle overlay layer plugin for mln-rs (weather and ambient effects) |
-| 2026-12-09 03:54:22 | [jeffersongoncalves-laravel-rust-posthog](https://crates.io/crates/jeffersongoncalves-laravel-rust-posthog) | 0.2.0 | 0 | PostHog client for Laravel for Rust: capture, identify, feature flags, persons,… |
-| 2026-12-09 03:59:04 | [byl-laravel](https://crates.io/crates/byl-laravel) | 0.1.0 | 0 | Byl (byl.mn) payments, checkouts and subscription billing for Laravel for Rust |
-| 2026-12-09 03:59:26 | [icode_derive](https://crates.io/crates/icode_derive) | 0.1.0 | 0 | Derive macros for icode |
-| 2026-12-09 03:59:33 | [icode](https://crates.io/crates/icode) | 0.1.0 | 0 | Columnar binary serializer with deterministic little-endian wire format, SIMD p… |
-| 2026-12-09 04:03:01 | [growler-macros](https://crates.io/crates/growler-macros) | 0.1.0 | 0 | Procedural macros for the growler crate. Do not add this crate. |
-| 2026-12-09 04:04:22 | [jeffersongoncalves-laravel-rust-postmark](https://crates.io/crates/jeffersongoncalves-laravel-rust-postmark) | 0.2.0 | 0 | Postmark API client for Laravel for Rust: send (single, template, batch), templ… |
-| 2026-12-09 04:07:48 | [plusthree-sim](https://crates.io/crates/plusthree-sim) | 0.1.8 | 0 | Deterministic simulation testing driver for plusthree actor systems |
-| 2026-12-09 04:09:17 | [jrsonnet-psm](https://crates.io/crates/jrsonnet-psm) | 0.1.32 | 0 | Portable Stack Manipulation: stack manipulation and introspection routines |
-| 2026-12-09 04:09:33 | [jrsonnet-stacker](https://crates.io/crates/jrsonnet-stacker) | 0.1.25 | 0 | A stack growth library useful when implementing deeply recursive algorithms tha… |
-| 2026-12-09 04:12:00 | [nexframe](https://crates.io/crates/nexframe) | 0.1.0 | 0 | Adwaita-like window frame for Smithay's client toolkit, drawing text with skrifa |
-| 2026-12-09 04:12:48 | [growler](https://crates.io/crates/growler) | 0.1.0 | 0 | Code-first nested RPC for Rust |
-| 2026-12-09 04:14:25 | [jeffersongoncalves-laravel-rust-pwa-favicon](https://crates.io/crates/jeffersongoncalves-laravel-rust-pwa-favicon) | 0.1.0 | 0 | PWA favicon set for Laravel for Rust: /manifest.json web app manifest with dens… |
-| 2026-12-09 04:16:12 | [wills](https://crates.io/crates/wills) | 0.1.0 | 0 | Claims, evidence, and staleness for pinned projects: which claims a component r… |
+| 2026-12-09 04:19:30 | [neotales-dbapi-resilience](https://crates.io/crates/neotales-dbapi-resilience) | 0.0.0-alpha.4 | 0 | Driver-aware resilience policies, circuit breakers, bulkheads, and transaction… |
+| 2026-12-09 04:23:56 | [bald-input-member-hashes](https://crates.io/crates/bald-input-member-hashes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 04:24:04 | [bald-input-patch-bytes](https://crates.io/crates/bald-input-patch-bytes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 04:24:13 | [bald-input-patch-compare](https://crates.io/crates/bald-input-patch-compare) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 04:24:23 | [jeffersongoncalves-laravel-rust-pwa-service-worker](https://crates.io/crates/jeffersongoncalves-laravel-rust-pwa-service-worker) | 0.2.0 | 0 | Service worker for Laravel for Rust PWAs: build-hash cache versions, network-fi… |
+| 2026-12-09 04:27:05 | [nexaccess-atspi-common](https://crates.io/crates/nexaccess-atspi-common) | 0.1.1 | 0 | Primitive types for Linux accessibility (AT-SPI2) events on zbus 6; community-m… |
+| 2026-12-09 04:27:07 | [nexaccess-atspi-adapter](https://crates.io/crates/nexaccess-atspi-adapter) | 0.1.0 | 0 | AccessKit to AT-SPI translation layer on zbus 6; community-maintained fork of a… |
+| 2026-12-09 04:27:08 | [nexaccess-atspi-proxies](https://crates.io/crates/nexaccess-atspi-proxies) | 0.1.0 | 0 | AT-SPI2 D-Bus proxies on zbus 6; community-maintained fork of atspi-proxies. |
+| 2026-12-09 04:27:10 | [nexaccess-atspi](https://crates.io/crates/nexaccess-atspi) | 0.1.0 | 0 | Pure-Rust AT-SPI2 protocol implementation on zbus 6; community-maintained fork… |
+| 2026-12-09 04:27:14 | [nexaccess-unix](https://crates.io/crates/nexaccess-unix) | 0.1.1 | 0 | AccessKit Linux (AT-SPI) adapter on zbus 6; community-maintained fork of access… |
+| 2026-12-09 04:30:06 | [bald-layout-dyn-select](https://crates.io/crates/bald-layout-dyn-select) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 04:34:26 | [jeffersongoncalves-laravel-rust-quebec](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec) | 0.1.0 | 0 | Quebec Law 25 (private sector privacy act) core for Laravel for Rust: personal… |
+| 2026-12-09 04:35:00 | [korpus](https://crates.io/crates/korpus) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 04:35:03 | [korpus-domain](https://crates.io/crates/korpus-domain) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 04:35:06 | [korpus-proto](https://crates.io/crates/korpus-proto) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 04:35:09 | [korpus-crypto](https://crates.io/crates/korpus-crypto) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 04:35:12 | [korpus-agent](https://crates.io/crates/korpus-agent) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 04:40:10 | [bald-layout-mbind](https://crates.io/crates/bald-layout-mbind) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 04:42:10 | [dockspace_chrome](https://crates.io/crates/dockspace_chrome) | 0.3.0 | 0 | Optional pure-math horizontal tab strip scrolling and overflow popup solver for… |
+| 2026-12-09 04:42:11 | [dockspace_os](https://crates.io/crates/dockspace_os) | 0.3.0 | 0 | Thin zero-fork OS desktop probe and window-control bridge over raw-window-handl… |
+| 2026-12-09 04:42:16 | [gpui_kit_dockspace](https://crates.io/crates/gpui_kit_dockspace) | 0.3.0 | 0 | Flagship GPUI + gpui-kit adapter for dockspace v0.3.0 (dual gpui-pre/gpui-fast… |
+| 2026-12-09 04:42:49 | [golf_boolmesh](https://crates.io/crates/golf_boolmesh) | 0.3.0 | 0 | Robust 3D mesh boolean library in pure Rust (fork of boolmesh with typed errors… |
+| 2026-12-09 04:44:25 | [jeffersongoncalves-laravel-rust-quebec-audit-log](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-audit-log) | 0.1.0 | 0 | Quebec Law 25 audit trail (accountability, s. 3.1) for Laravel for Rust: who vi… |
+| 2026-12-09 04:45:45 | [occam](https://crates.io/crates/occam) | 0.0.1 | 0 | Unified GPU, shader, binary, crash, CPU profiler, and memory debugging toolkit. |
+| 2026-12-09 04:46:01 | [korpus-server](https://crates.io/crates/korpus-server) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 04:50:00 | [bald-layout-partial-sections](https://crates.io/crates/bald-layout-partial-sections) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 04:50:43 | [graphrt-util](https://crates.io/crates/graphrt-util) | 0.13.0 | 0 | Small helpers every graphrt crate shares: hex, constant time comparison, HMAC-S… |
+| 2026-12-09 04:54:26 | [jeffersongoncalves-laravel-rust-quebec-consent](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-consent) | 0.1.0 | 0 | Quebec Law 25 consent for Laravel for Rust: append-only consent ledger, a banne… |
+| 2026-12-09 04:56:46 | [omapp](https://crates.io/crates/omapp) | 0.0.0 | 0 | Oh my app. |
+| 2026-12-09 04:57:07 | [exert](https://crates.io/crates/exert) | 0.4.0 | 0 | Zero-dependency law, graph & integer-vector validation engine (native FFI + was… |
+| 2026-12-09 04:57:54 | [exert-mcp](https://crates.io/crates/exert-mcp) | 0.4.0 | 0 | Local-first repository governance, MCP server/workbench, and read-only gate run… |
+| 2026-12-09 05:00:01 | [bald-layout-script-empty](https://crates.io/crates/bald-layout-script-empty) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 05:01:38 | [vortex-aggregates](https://crates.io/crates/vortex-aggregates) | 0.97.0 | 0 | Vortex built-in aggregate functions |
+| 2026-12-09 05:01:46 | [vortex-enum](https://crates.io/crates/vortex-enum) | 0.97.0 | 0 | Vortex enum extension type |
+| 2026-12-09 05:01:47 | [vortex-temporal](https://crates.io/crates/vortex-temporal) | 0.97.0 | 0 | Temporal extension types and operations for Vortex |
+| 2026-12-09 05:02:03 | [rs-thread-embassy](https://crates.io/crates/rs-thread-embassy) | 0.1.0 | 0 | Executor-agnostic async facade (embassy-sync) for the rs-thread Thread stack |
+| 2026-12-09 05:02:03 | [rs-thread-esp](https://crates.io/crates/rs-thread-esp) | 0.1.0 | 0 | ESP32-C6/H2 platform drivers (802.15.4 radio, RNG, clock/alarm) for rs-thread |
+| 2026-12-09 05:02:04 | [rs-thread-nrf](https://crates.io/crates/rs-thread-nrf) | 0.1.0 | 0 | nRF52840 platform drivers (802.15.4 radio, RNG, clock/alarm) for rs-thread |
+| 2026-12-09 05:02:07 | [rs-thread-sim](https://crates.io/crates/rs-thread-sim) | 0.1.0 | 0 | Simulated 802.15.4 medium and network harness for rs-thread (std, for tests) |
+| 2026-12-09 05:02:07 | [rsthread-br-posix](https://crates.io/crates/rsthread-br-posix) | 0.1.0 | 0 | Thread Border Router reference binary (ot-br-posix port) |
+| 2026-12-09 05:02:52 | [korpus-cli](https://crates.io/crates/korpus-cli) | 0.1.0 | 0 | Korpus household anti-virus placeholder; see https://github.com/m3w-dev/korpus |
+| 2026-12-09 05:04:25 | [jeffersongoncalves-laravel-rust-quebec-governance](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-governance) | 0.1.0 | 0 | Quebec Law 25 governance for Laravel for Rust: person in charge, governance pol… |
+| 2026-12-09 05:08:58 | [graphrt-heal](https://crates.io/crates/graphrt-heal) | 0.13.0 | 0 | Workflows that mend themselves: classify a failed node, ask a model for the sma… |
+| 2026-12-09 05:10:08 | [bald-layout-script-flags](https://crates.io/crates/bald-layout-script-flags) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 05:12:03 | [graphrt-plugin-scan](https://crates.io/crates/graphrt-plugin-scan) | 0.13.0 | 0 | Offline security scan of graphrt plugin archives: archive, manifest, secret, st… |
+| 2026-12-09 05:12:38 | [chessimg2pos-fen](https://crates.io/crates/chessimg2pos-fen) | 0.2.1 | 0 | FEN placement helpers (expand, compress, flip, index conversion) for chess boar… |
+| 2026-12-09 05:12:42 | [graphrt-record](https://crates.io/crates/graphrt-record) | 0.13.0 | 0 | Record the outgoing calls of a graphrt run (models, tools, plugins, HTTP) to on… |
+| 2026-12-09 05:13:51 | [chessimg2pos](https://crates.io/crates/chessimg2pos) | 0.2.1 | 0 | Chess image to FEN: recognize chessboard positions from screenshots, diagrams a… |
+| 2026-12-09 05:14:22 | [jeffersongoncalves-laravel-rust-quebec-incidents](https://crates.io/crates/jeffersongoncalves-laravel-rust-quebec-incidents) | 0.1.0 | 0 | Quebec Law 25 confidentiality incidents for Laravel for Rust: register, risk of… |
+| 2026-12-09 05:16:53 | [hharness-runner](https://crates.io/crates/hharness-runner) | 0.2.0 | 0 | The committed experiment runner (experiments supplement §3.2/§3.3; manifest 261… |
+| 2026-12-09 05:17:59 | [payment-id](https://crates.io/crates/payment-id) | 0.1.0 | 0 | Provider-agnostic Indonesian payments for Rust: Midtrans Snap/Core, Xendit Invo… |
 
 ## Data source
 
