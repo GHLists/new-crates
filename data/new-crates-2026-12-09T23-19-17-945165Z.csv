@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T22:21:47.685677Z,ifpdf-draw,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF creation for print: new document, canvas, inks, overprint and transparency, layers, forms, fonts, images"
+2026-12-09T22:22:42.329971Z,nativeview-style-macros,0.1.0,0,0,https://github.com/nativeview/nativeview,"Compile-time styling proc-macros (`tw!`, `define_tokens!`, `create_theme!`, `css_theme!`, `include_css_theme!`, `recipe!`) for nativeview-style."
+2026-12-09T22:22:49.008373Z,shlens,0.1.1,0,0,https://github.com/phil65/shlens,Parse shell commands into a readable flow of operations
+2026-12-09T22:23:04.517735Z,shlens-cli,0.1.1,0,0,https://github.com/phil65/shlens,Command line interface for shlens: explain shell commands
+2026-12-09T22:24:32.200865Z,nativeview-button,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native button and pressable primitives (nv.button, nv.pressable) for Native View Engine."
+2026-12-09T22:25:09.770546Z,rivio-liburing-sys,0.1.0,0,0,https://github.com/rakai93/rivio-liburing-sys,Bindings to liburing system library for rivio
+2026-12-09T22:25:15.270482Z,nativeview-checkbox,0.1.0,0,0,https://github.com/nativeview/nativeview,"Tri-state native checkbox primitive (nv.checkbox), policy, and layout hook for Native View Engine."
+2026-12-09T22:25:35.749018Z,fia-core,0.8.0,0,0,https://github.com/FerrumSL/fia,"Shared no_std FIA content model, stable positions and resource profiles"
+2026-12-09T22:25:58.631923Z,fia,0.8.0,0,0,https://github.com/FerrumSL/fia,"FIA book format: block/span model, ZIP+CBOR container, EPUB importer and layout-complexity score"
+2026-12-09T22:26:11.837863Z,fia-tiny,0.8.0,0,0,https://github.com/FerrumSL/fia,Allocation-free bitmap-font rendering of the FIA tiny text profile
+2026-12-09T22:26:13.350889Z,confium-tc-frost-ed448,0.10.4,0,0,https://github.com/confium/confium,FROST threshold signature over Ed448 for Confium
+2026-12-09T22:26:18.906364Z,fia-mcu,0.8.0,0,0,https://github.com/FerrumSL/fia,"no_std reader for FIA format-4 books (text, pictures, styles) through a minimal read-at storage trait"
+2026-12-09T22:26:25.979912Z,confium-composite-threshold,0.10.4,0,0,https://github.com/confium/confium,"RFC 9980 composite threshold signatures (ML-DSA-87+Ed448) — assemble, split, and verify threshold-generated component signatures for Confium"
+2026-12-09T22:26:32.140382Z,fia-render,0.8.0,0,0,https://github.com/FerrumSL/fia,"GTK-free text layout, hit-testing and software rendering for FIA chapters"
+2026-12-09T22:27:06.057922Z,confium-hybrid-kem,0.10.4,0,0,https://github.com/confium/confium,"PQ/T hybrid KEM combiners per draft-irtf-cfrg-concrete-hybrid-kems (CG framework): ML-KEM-768+X25519, ML-KEM-768+P-256, ML-KEM-1024+P-384, ML-KEM-1024+P-521, with threshold variants"
+2026-12-09T22:28:50.212802Z,jzero-aot-cli,0.2.0,0,0,https://github.com/rabbittrix/jzero,Command-line interface for JZero compiler
+2026-12-09T22:29:24.670835Z,stophy-parser,0.1.0,0,0,https://github.com/stophydotdev/parser,"Documents into page-cited Markdown for AI tools: PDF, web pages, Office, OpenDocument, EPUB, archives and more."
+2026-12-09T22:29:56.09961Z,cpgisle-core,0.3.0,0,0,https://github.com/bx-dojo/cpgisle,Core algorithms for CpG island detection (no I/O)
+2026-12-09T22:29:58.876991Z,cpgisle-io,0.3.0,0,0,https://github.com/bx-dojo/cpgisle,Sequence readers and feature writers for cpgisle
+2026-12-09T22:30:00.614987Z,cpgisle,0.3.0,0,0,https://github.com/bx-dojo/cpgisle,"CpG island detection with pluggable algorithms, shores/shelves annotation and multithreading"
+2026-12-09T22:30:12.169421Z,bald-elf-replace-debug,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T22:31:56.908643Z,hasard-st7789v,0.10.0,0,0,https://github.com/jorgeandrecastro/hasard-st7789v,"Async no_std ST7789V SPI display driver for RISC-V via Hasard Async and ARM via Embassy, with optional framebuffer support."
+2026-12-09T22:32:05.534287Z,ifpdf-font,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF fonts: the programs and map of non-embedded fonts, glyph choice, widths, glyphs through FreeType, caches"
+2026-12-09T22:33:14.272392Z,hasard-st7789v-graphics,0.7.0,0,0,https://github.com/jorgeandrecastro/hasard-st7789v-graphics,"Async no_std ST7789V SPI display driver for RISC-V via Hasard Async and ARM via Embassy, with optional framebuffer support."
+2026-12-09T22:34:33.106837Z,hasard-st7789v-plot,0.7.0,0,0,https://github.com/jorgeandrecastro/hasard-st7789v-plot,"Async no_std ST7789V SPI display driver for RISC-V via Hasard Async and ARM via Embassy, with optional framebuffer support."
+2026-12-09T22:35:15.455806Z,nativeview-color-picker,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native color picker primitive (nv.color_picker), hex color codec, ColorPickerEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-09T22:35:45.141514Z,hasard-st7789v-sprite,0.7.0,0,0,https://github.com/jorgeandrecastro/hasard-st7789v-sprite,"Async no_std ST7789V SPI display driver for RISC-V via Hasard Async and ARM via Embassy, with optional framebuffer support."
+2026-12-09T22:36:03.618065Z,allsource-skills,0.1.0,0,0,,"Repo skills as a committed graph, compiled into a local AllSource Prime store"
+2026-12-09T22:37:42.2052Z,Hasard-bmp280,0.4.0,0,0,https://github.com/jorgeandrecastro/Hasard-bmp280,Async no_std BMP280 driver for ARM Cortex-M with Embassy and RISC-V with the Hasard Async project.
+2026-12-09T22:38:19.317141Z,wekit,0.1.0,0,0,https://github.com/overtrue/wekit,An async Rust SDK for the WeChat and WeCom APIs
+2026-12-09T22:38:57.304579Z,hasard-mqtt-lite,0.6.0,0,0,https://github.com/jorgeandrecastro/embassy-mqtt-lite,"Minimal asynchronous no_std MQTT v3.1.1 client . Supports QoS 0, authentication, Last Will, keep-alive, subscriptions and optional TLS 1.3. Works with any transport implementing embedded_io_async::Re…"
+2026-12-09T22:40:04.790932Z,bald-elf-replace-replan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T22:42:20.445767Z,ifpdf-plates,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Plate files without knowledge of PDF: TIFF with LZW, PNG, CMYK composite, size estimates"
+2026-12-09T22:43:38.062701Z,pyrefly_bundled,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Typeshed stubs bundled into Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T22:43:38.944537Z,pyrefly_derive,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Derive macros for Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T22:43:39.285415Z,pyrefly_glean_schema,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Glean schema types for Pyrefly's code indexer. Internal to Pyrefly, with no stable API."
+2026-12-09T22:43:39.664147Z,pyrefly_tsp_types,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Type Server Protocol (TSP) types for Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T22:43:41.02585Z,pyrefly_util,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Utilities shared by Pyrefly's crates. Internal to Pyrefly, with no stable API."
+2026-12-09T22:44:34.10371Z,weixin,0.1.0,0,0,https://github.com/overtrue/wekit,An alternate crate name for the wekit WeChat and WeCom SDK
+2026-12-09T22:45:16.534753Z,nativeview-compositor,0.1.0,0,0,https://github.com/nativeview/nativeview,"Skia-free, wasm32-clean local-space retained compositor scene, property trees, display list, and generic ReplaySink traversal."
+2026-12-09T22:46:57.840849Z,revo-macros,0.1.0,0,0,https://github.com/if-not-nil/revo,macros for the revo crate
+2026-12-09T22:46:59.209819Z,revo-sys,0.1.0,0,0,https://github.com/if-not-nil/revo,good and evil bindings for embedding the revo and writing extensions
+2026-12-09T22:47:02.062937Z,revo,0.1.0,0,0,https://github.com/if-not-nil/revo,revo for rust
+2026-12-09T22:47:44.861696Z,kitchen-dataframe,0.0.16,0,0,https://github.com/neuro-kitchen/kitchen,"One dataframe for the neuro-kitchen apps: Arrow arrays with each column's role, unit and label; typed filters, search, sort, summaries, CSV, Parquet; arrow compute kernels everywhere (wasm too), Pola…"
+2026-12-09T22:47:46.127171Z,kitchen-threads,0.0.16,0,0,https://github.com/neuro-kitchen/kitchen,"The threads neuro-kitchen's data work is split over: rayon's on a desktop or a server, a pool of web workers in a page built with threads, one thread elsewhere"
+2026-12-09T22:47:46.379637Z,kitchen-time,0.0.16,0,0,https://github.com/neuro-kitchen/kitchen,"Time for the neuro-kitchen views: timelines, each source's time index (a rate or timestamps), clocks aligned by sync pulses, frame times, and a view's time binding; plain data, nothing drawn"
+2026-12-09T22:47:51.803654Z,kitchen-scene,0.0.16,0,0,https://github.com/neuro-kitchen/kitchen,"The neuro-kitchen scene: what is shown and how it lines up in time. Entities with stable ids, their archetypes and components, the scene.json manifest, queries and the shared selection; plain data, n…"
+2026-12-09T22:47:54.708527Z,kitchen-plot,0.0.16,0,0,https://github.com/neuro-kitchen/kitchen,"Live plots for the neuro-kitchen apps: charts as data (layers in the data's own units, colours by meaning), drawn into an image off the UI thread with text axes over it; zoom, pan, lasso and selectio…"
+2026-12-09T22:50:09.373887Z,bald-elf-replace-resolve,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T22:51:44.595523Z,kitchen-scene-store,0.0.16,0,0,https://github.com/neuro-kitchen/kitchen,"The neuro-kitchen scene store: a scene's data opened on demand, answering views at the resolution they draw (min/max envelopes from pyramids, rows and frames by time); the standard's fast paths for d…"
+2026-12-09T22:52:09.799574Z,saas-clinical-tco,0.1.0,0,0,https://github.com/vargani4artem-boop/saas_clinical_tco,Deterministic 36-month Total Cost of Ownership (TCO) modeling library for veterinary AI PIMS and orthodontic cloud PMS.
+2026-12-09T22:52:34.235241Z,ifpdf-raster,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Device geometry without knowledge of PDF: fixed 24.8, device path, guard box, flattening, fill, clip region"
+2026-12-09T22:55:15.742894Z,nativeview-date-picker,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native date picker primitive (nv.date_picker), packed YYYYMMDD calendar helpers, DatePickerEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-09T22:59:47.571516Z,rivio,0.1.0,0,0,https://github.com/rakai93/rivio,Thread-per-core asynchronous runtime built on io_uring
+2026-12-09T23:00:23.999891Z,umbruch,0.8.4,0,0,https://github.com/manuel-rhdt/umbruch,"Typeset HTML with CSS (and MathML) into a PDF, with the paragraph and page breaking of TeX"
+2026-12-09T23:02:12.749543Z,rs-converror4f16,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-converror4f16,Compute absolute/relative errors of f32 to f16 conversion
+2026-12-09T23:02:54.988041Z,ifpdf-image,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF image down to device pixels: dictionary, data and codecs, samples and /Decode numbers, index, colour key, interpolated mask upscaling"
+2026-12-09T23:05:17.001503Z,nativeview-segmented-control,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native segmented control primitive (nv.segmented_control), SegmentedOptions resource, SegmentedControlEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-09T23:06:14.089782Z,jeffersongoncalves-laravel-rust-faq,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-faq,"Translatable FAQs for Laravel for Rust: categories and questions/answers stored as locale JSON maps, active/ordered scopes and locale fallback"
+2026-12-09T23:06:18.518503Z,jeffersongoncalves-laravel-rust-benefit,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-benefit,"Translatable benefits for Laravel for Rust: name and description stored as locale JSON maps, unique slug and locale fallback"
+2026-12-09T23:06:22.858581Z,jeffersongoncalves-laravel-rust-how-it-works,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-how-it-works,"""How it works"" steps for Laravel for Rust: icon, translatable title/description stored as locale JSON maps, active/ordered scopes and locale fallback"
+2026-12-09T23:06:27.145073Z,jeffersongoncalves-laravel-rust-testimonial,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-testimonial,"Testimonials for Laravel for Rust: name, role, company, avatar, rating and translatable content stored as a locale JSON map, active/ordered scopes and locale fallback"
+2026-12-09T23:06:32.118997Z,jeffersongoncalves-laravel-rust-cms,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-cms,"Backend CMS for Laravel for Rust: translatable pages and posts, categories, tags, comments, revisions, SEO metadata, media, menus and a sitemap command"
+2026-12-09T23:10:34.722826Z,katana-js-runtime,0.1.0,0,0,https://github.com/HiroyukiFuruno/katana-js-runtime,Shared V8 script execution runtime for KatanA renderers
+2026-12-09T23:11:32.524622Z,calr,0.1.0,0,0,https://github.com/kyclark/calr,Rust version of cal
+2026-12-09T23:13:11.939946Z,ifpdf-downsample,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Downsampling and recompression of document images: one result per object, written in place"
+2026-12-09T23:13:35.508761Z,laravel-idempotency,0.1.0,0,0,https://github.com/axvilab/laravel-idempotency-rs,Idempotency keys for Laravel Rust: a repeated POST gets the first answer back instead of running twice.
+2026-12-09T23:13:50.057551Z,datalevin,0.0.0,0,0,https://github.com/datalevin/datalevin,"Simple, fast and versatile Datalog database (Rust core in development; placeholder release)"
+2026-12-09T23:14:22.355253Z,jeffersongoncalves-laravel-rust-newsletter,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-newsletter,"Newsletters for Laravel for Rust: email groups with double opt-in, signed confirm/unsubscribe links, batched queued sending with a delivery log, UTM tagging, open tracking pixel, scheduling, webview…"
+2026-12-09T23:14:28.794341Z,twig-embed,0.1.0,0,0,https://github.com/renickbuettner/twig-rs,"Proc-macros for twig-rs: embed templates, derive ToValue and Template (no dependencies besides std)"
+2026-12-09T23:14:55.172987Z,twig-rs,0.1.0,0,0,https://github.com/renickbuettner/twig-rs,A Rust implementation of the Twig template language
+2026-12-09T23:15:14.011446Z,nativeview-select,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native select primitive (nv.select), SelectOptions resource, SelectEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-09T23:15:18.809854Z,ni-payload,0.1.0,0,0,https://github.com/larsbrubaker/NativeInstaller,"Pack a program's files into a self-extracting setup exe, and verify and unpack them again, all or nothing, from any program: pure Rust, LZMA2 and SHA-256."
+2026-12-09T23:15:21.516251Z,twig-encoding,0.1.0,0,0,https://github.com/renickbuettner/twig-rs,Optional WHATWG charset and convert_encoding extension for twig-rs
+2026-12-09T23:15:55.711875Z,solwhy-core,0.1.1,0,0,https://github.com/0xNyk/solwhy,"Explain why a Solana transaction failed: log parsing, error catalogs, failure classification."
+2026-12-09T23:15:57.895352Z,solwhy,0.1.1,0,0,https://github.com/0xNyk/solwhy,"Why did my Solana transaction fail? A CLI that names the failing program, the decoded error, and the fix."
+2026-12-09T23:18:50.86044Z,winit-gtk4,0.0.0,0,0,,GTK4 backend for winit
+2026-12-09T23:19:00.772545Z,planned-arena,0.1.0,0,0,https://tangled.org/did:plc:ezyqqylbzxhsn7b5x42iwbft,Memory arenas with offline-planned slot lifetimes
+2026-12-09T23:19:05.664517Z,concinnity-runtime,0.0.0,0,0,https://github.com/concinnitygg/concinnity,Placeholder for the Concinnity runtime crate
