@@ -8,76 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 21:21 UTC
+## Latest list — 2026-12-09 22:20 UTC
 
-New crates published between 2026-12-09 20:18 UTC and 2026-12-09 21:21 UTC.
+New crates published between 2026-12-09 21:21 UTC and 2026-12-09 22:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-09T21-21-33-521604Z.csv)
+[Full CSV](data/new-crates-2026-12-09T22-20-43-326951Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-09 20:20:17 | [hasard-ssd1306-3d](https://crates.io/crates/hasard-ssd1306-3d) | 0.3.0 | 0 | A no_std wireframe 3D engine for SSD1306 OLED displays with Hasard RISC-V or Em… |
-| 2026-12-09 20:22:52 | [tof400f-commands](https://crates.io/crates/tof400f-commands) | 0.1.0 | 0 | Typed Modbus RTU register commands of the TOF400F VL53L1X laser ranging module |
-| 2026-12-09 20:23:24 | [bald-output-gdb-inputs](https://crates.io/crates/bald-output-gdb-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 20:23:36 | [oxblade-minify](https://crates.io/crates/oxblade-minify) | 0.1.0 | 0 | Rust port of fahlisaputra/laravel-minify: minify HTML responses, inline CSS and… |
-| 2026-12-09 20:23:40 | [bald-plt-unwind](https://crates.io/crates/bald-plt-unwind) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 20:23:43 | [tof400f-ng](https://crates.io/crates/tof400f-ng) | 0.1.0 | 0 | Platform-agnostic no_std driver for the TOF400F VL53L1X laser ranging module: M… |
-| 2026-12-09 20:25:27 | [flight-host-canvas-wgpu](https://crates.io/crates/flight-host-canvas-wgpu) | 0.7.0 | 0 | Native canvas image host for WGPU: lends live native canvas surfaces as WGPU ex… |
-| 2026-12-09 20:25:33 | [fframes-srt-parser](https://crates.io/crates/fframes-srt-parser) | 1.4.4 | 0 | SubRip (.srt) subtitle parser for Rust |
-| 2026-12-09 20:30:03 | [bald-reloc](https://crates.io/crates/bald-reloc) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 20:30:50 | [scadar-server](https://crates.io/crates/scadar-server) | 0.5.0 | 0 | SCADA server configuration (versioned YAML schema, secret sources, catalog cros… |
-| 2026-12-09 20:31:57 | [sis](https://crates.io/crates/sis) | 1.0.0 | 0 | terminal UI for systemd units, timers, sockets and the journal |
-| 2026-12-09 20:33:11 | [rustyui-icons](https://crates.io/crates/rustyui-icons) | 0.1.0 | 0 | The Lucide icon set as compact path data, with no dependencies |
-| 2026-12-09 20:33:11 | [rustyui-layout](https://crates.io/crates/rustyui-layout) | 0.1.0 | 0 | A standalone, incremental flexbox layout engine with pluggable text measurement. |
-| 2026-12-09 20:33:12 | [rustyui-motion](https://crates.io/crates/rustyui-motion) | 0.1.0 | 0 | Interruptible spring physics, tweens, keyframes and gesture-driven animation pr… |
-| 2026-12-09 20:33:13 | [rustyui-render](https://crates.io/crates/rustyui-render) | 0.1.0 | 0 | GPU-accelerated 2D UI renderer on wgpu: SDF shapes, shadows, text via a glyph a… |
-| 2026-12-09 20:33:15 | [rustyui](https://crates.io/crates/rustyui) | 0.1.0 | 0 | Rusty UI: a fast, GPU-rendered UI toolkit with fine-grained signals, spring ani… |
-| 2026-12-09 20:33:51 | [hasard-ssd1306-physics](https://crates.io/crates/hasard-ssd1306-physics) | 0.7.0 | 0 | no_std 2D drawings of physical objects for SSD1306 128×64 OLED displays, with R… |
-| 2026-12-09 20:34:19 | [dagr](https://crates.io/crates/dagr) | 0.1.0 | 0 | A small, deterministic directed acyclic graph with the walks schedulers and cac… |
-| 2026-12-09 20:35:27 | [flight-host-image-wgpu](https://crates.io/crates/flight-host-image-wgpu) | 0.7.0 | 0 | Native HTTP PNG/JPEG image host producing immutable WGPU external image sources |
-| 2026-12-09 20:38:45 | [hasard-gc9a01](https://crates.io/crates/hasard-gc9a01) | 0.4.0 | 0 | Async no_std GC9A01 SPI display driver for embedded Rust, compatible with Hasar… |
-| 2026-12-09 20:40:09 | [bald-reloc-scan-loop](https://crates.io/crates/bald-reloc-scan-loop) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 20:42:37 | [blazing-xz](https://crates.io/crates/blazing-xz) | 0.1.0 | 0 | Fast decompression of .xz, .lzma and .lz data, in pure Rust |
-| 2026-12-09 20:45:27 | [flight-host-video-wgpu](https://crates.io/crates/flight-host-video-wgpu) | 0.7.0 | 0 | Native HTTP Y4M video playback host producing WGPU external image sources |
-| 2026-12-09 20:45:30 | [anthropic-wire-derive](https://crates.io/crates/anthropic-wire-derive) | 0.0.0 | 0 | This name is reserved. |
-| 2026-12-09 20:49:04 | [hasard-ssd1306-sprites](https://crates.io/crates/hasard-ssd1306-sprites) | 0.2.0 | 0 | Allocation-free RGB565 sprite conversion and drawing helpers for hasard-ssd1306 |
-| 2026-12-09 20:50:07 | [bald-reloc-scan-tls-rescan](https://crates.io/crates/bald-reloc-scan-tls-rescan) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 20:52:25 | [lemon_pdf_derive](https://crates.io/crates/lemon_pdf_derive) | 0.1.0 | 0 | Derive macros for the lemon_pdf crate. Not meant to be used on its own. |
-| 2026-12-09 20:52:31 | [lemon_pdf](https://crates.io/crates/lemon_pdf) | 0.1.0 | 0 | A low-level, typed writer for PDF documents: pages, fonts, images, shadings, ta… |
-| 2026-12-09 20:52:49 | [astod_agent](https://crates.io/crates/astod_agent) | 0.1.0-alpha.17 | 0 | Maypole remote agent on Veilid (MVP005): an app that holds no identity reaches… |
-| 2026-12-09 20:54:00 | [sockel-core](https://crates.io/crates/sockel-core) | 0.24.0 | 0 | The integration points of sockel: the traits and data a translation engine or a… |
-| 2026-12-09 20:54:43 | [turso-macros-azul](https://crates.io/crates/turso-macros-azul) | 0.7.4 | 0 | Azul fork of turso_macros 0.7.2: the extension derives generate no unmangled C… |
-| 2026-12-09 20:55:11 | [turso-ext-azul](https://crates.io/crates/turso-ext-azul) | 0.7.4 | 0 | Azul fork of turso_ext 0.7.2, built against turso-macros-azul (the extension de… |
-| 2026-12-09 20:55:23 | [turso-parser-azul](https://crates.io/crates/turso-parser-azul) | 0.7.4 | 0 | Azul fork of turso_parser 0.7.2, built against turso-macros-azul. |
-| 2026-12-09 20:55:27 | [flight-host-headless](https://crates.io/crates/flight-host-headless) | 0.7.0 | 0 | Windowless native host: a real wgpu device, an offscreen presentation surface a… |
-| 2026-12-09 20:55:41 | [nyxel-luna-core](https://crates.io/crates/nyxel-luna-core) | 4.0.3 | 0 | luna-core 4.0.3 (a pure-Rust Lua runtime by GOLIA K.K.) that also runs in a bro… |
-| 2026-12-09 20:56:11 | [turso-core-azul](https://crates.io/crates/turso-core-azul) | 0.7.4 | 0 | Azul fork of turso_core 0.7.2, built against turso-macros-azul, turso-ext-azul… |
-| 2026-12-09 20:57:46 | [turso-sync-engine-azul](https://crates.io/crates/turso-sync-engine-azul) | 0.7.4 | 0 | Azul fork of turso_sync_engine 0.7.2, built against turso-core-azul. |
-| 2026-12-09 20:59:35 | [catalan-dggs](https://crates.io/crates/catalan-dggs) | 0.5.0 | 0 | Catalan primal-dual discrete global grid system on the sphere: pentakis-dodecah… |
-| 2026-12-09 21:04:27 | [nyxel-lua](https://crates.io/crates/nyxel-lua) | 0.6.4 | 0 | Lua scripts for nyxel games: a whole game in Lua, or scripts beside the Rust co… |
-| 2026-12-09 21:04:30 | [picbook](https://crates.io/crates/picbook) | 0.1.0-alpha.0 | 0 | Minimal image and comic book viewer |
-| 2026-12-09 21:05:20 | [keri-exchange](https://crates.io/crates/keri-exchange) | 0.1.0 | 0 | KERI exchange messages: verifying, escrowing and keeping exn messages and handi… |
-| 2026-12-09 21:05:27 | [flight-host-winit](https://crates.io/crates/flight-host-winit) | 0.7.0 | 0 | winit 0.30 native window, input, screen and wgpu capability provider for Flight |
-| 2026-12-09 21:07:18 | [bald-pe-image-buf](https://crates.io/crates/bald-pe-image-buf) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 21:07:26 | [bytebraise-util](https://crates.io/crates/bytebraise-util) | 0.1.0 | 0 | Shared utilities for ByteBraise |
-| 2026-12-09 21:09:04 | [church-seal](https://crates.io/crates/church-seal) | 0.4.0 | 0 | A secure channel between named peers with no I/O of its own: identities, hybrid… |
-| 2026-12-09 21:09:19 | [outlayer-custody](https://crates.io/crates/outlayer-custody) | 0.1.0 | 0 | Agent On-chain custody: the bytes that are signed, and the rules that are pure.… |
-| 2026-12-09 21:13:40 | [bytebraise-datasmart](https://crates.io/crates/bytebraise-datasmart) | 0.1.0 | 0 | DataSmart for ByteBraise |
-| 2026-12-09 21:14:14 | [statamic](https://crates.io/crates/statamic) | 0.0.1 | 0 | Placeholder for the official Statamic Rust crate. |
-| 2026-12-09 21:15:23 | [hasard-ld2410](https://crates.io/crates/hasard-ld2410) | 0.2.0 | 0 | Async no_std LD2410C presence radar driver for the Hasard/Embassy-RP Rust ecosy… |
-| 2026-12-09 21:15:26 | [terraphim_lockfile](https://crates.io/crates/terraphim_lockfile) | 2.0.0 | 0 | Kernel-held cross-process (flock) singleton lease shared by the Terraphim orche… |
-| 2026-12-09 21:15:27 | [flight-host-sdl](https://crates.io/crates/flight-host-sdl) | 0.7.0 | 0 | SDL3 native window, input, GL and wgpu capability provider for Flight |
-| 2026-12-09 21:16:15 | [spice-netlist-syntax](https://crates.io/crates/spice-netlist-syntax) | 0.1.0 | 0 | Syntax layer (tokenizer, parser, IR, dialect detection) for Berkeley SPICE netl… |
-| 2026-12-09 21:19:27 | [ifpdf-blend](https://crates.io/crates/ifpdf-blend) | 0.3.0 | 0 | Transparency compositor for plates without knowledge of PDF: numbers, blend mod… |
-| 2026-12-09 21:19:31 | [ifpdf-cos](https://crates.io/crates/ifpdf-cos) | 0.3.0 | 0 | PDF parsing by ISO 32000: bytes, revision index, values |
-| 2026-12-09 21:19:39 | [ifpdf-freetype](https://crates.io/crates/ifpdf-freetype) | 0.3.0 | 0 | FreeType 2.15.0 facade: a face from memory, glyph, outline and monochrome raster |
-| 2026-12-09 21:19:42 | [ifpdf-host](https://crates.io/crates/ifpdf-host) | 0.3.0 | 0 | Machine information (physical memory, free space of a volume, peak process RSS)… |
-| 2026-12-09 21:19:48 | [ifpdf-icc](https://crates.io/crates/ifpdf-icc) | 0.3.0 | 0 | LittleCMS 2.19.1 facade: 16-bit ICC transforms |
-| 2026-12-09 21:19:55 | [xtop-plugin-api](https://crates.io/crates/xtop-plugin-api) | 0.1.1 | 0 | Shared plugin protocol types and host context for xtop |
-| 2026-12-09 21:20:07 | [xtop-widget-api](https://crates.io/crates/xtop-widget-api) | 0.1.1 | 0 | Widget renderer contract for xtop: read-only widget state and glyph styles |
-| 2026-12-09 21:20:13 | [xtop-effect-api](https://crates.io/crates/xtop-effect-api) | 0.1.1 | 0 | Shared effect protocol (animation frames) for xtop |
-| 2026-12-09 21:20:17 | [xtop-extension-api](https://crates.io/crates/xtop-extension-api) | 0.1.1 | 0 | Shared extension protocol (hooks) for xtop |
-| 2026-12-09 21:21:25 | [bald-resolve-extract-seed-inputs](https://crates.io/crates/bald-resolve-extract-seed-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 21:21:36 | [bald-resolve-map-walk](https://crates.io/crates/bald-resolve-map-walk) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 21:25:27 | [suzent-identity](https://crates.io/crates/suzent-identity) | 0.1.0 | 0 | Verify Suzent Identity: a sovereign identity you own, with no account and no se… |
+| 2026-12-09 21:26:39 | [beamless](https://crates.io/crates/beamless) | 0.18.0 | 0 | An OTP-style actor runtime for Rust: supervision, lifecycle and crash semantics… |
+| 2026-12-09 21:30:07 | [ifpdf-jpeg](https://crates.io/crates/ifpdf-jpeg) | 0.3.0 | 0 | libjpeg-turbo 3.2.1 facade: 8-bit JPEG decompression and compression |
+| 2026-12-09 21:30:11 | [nfact](https://crates.io/crates/nfact) | 0.0.0 | 0 | Open source fact server: every fact carries its proof. Name reserved, first rel… |
+| 2026-12-09 21:30:11 | [bald-resolve-section-names](https://crates.io/crates/bald-resolve-section-names) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 21:30:58 | [tapers](https://crates.io/crates/tapers) | 0.0.1 | 0 | A Rust port of OpenROAD's chip physical-design engines, verified engine by engi… |
+| 2026-12-09 21:37:37 | [rubricator](https://crates.io/crates/rubricator) | 0.0.0 | 0 | Pygments' lexers, compiled to Rust (placeholder; the first release, 0.1.0, is t… |
+| 2026-12-09 21:37:43 | [oxblade-matice](https://crates.io/crates/oxblade-matice) | 0.1.0 | 0 | Rust port of genl/matice: Laravel translations for JavaScript, from an @transla… |
+| 2026-12-09 21:38:03 | [emu198x-common-dragon](https://crates.io/crates/emu198x-common-dragon) | 0.53.3 | 0 | Shared Dragon hardware substrate: MC6809, RAM/ROM map, PIA, SAM, keyboard, and… |
+| 2026-12-09 21:38:05 | [emu198x-machine-dragon-32](https://crates.io/crates/emu198x-machine-dragon-32) | 0.53.3 | 0 | Fixed Dragon32 Pal board |
+| 2026-12-09 21:38:06 | [emu198x-machine-dragon-64](https://crates.io/crates/emu198x-machine-dragon-64) | 0.53.3 | 0 | Fixed Dragon64 Pal board |
+| 2026-12-09 21:38:08 | [emu198x-runtime-dragon](https://crates.io/crates/emu198x-runtime-dragon) | 0.53.3 | 0 | Dragon 32/64 runtime bridge from emu198x-machine-dragon-32 to the shared emu198… |
+| 2026-12-09 21:38:57 | [emu198x-common-tandy-coco](https://crates.io/crates/emu198x-common-tandy-coco) | 0.53.3 | 0 | Shared Tandy CoCo hardware substrate (copied from emu198x-common-dragon): MC680… |
+| 2026-12-09 21:39:01 | [jzero-aot-ir](https://crates.io/crates/jzero-aot-ir) | 0.2.0 | 0 | SSA-form intermediate representation for JZero |
+| 2026-12-09 21:39:28 | [jzero-aot-optimizer](https://crates.io/crates/jzero-aot-optimizer) | 0.2.0 | 0 | Optimization passes for JZero IR (escape analysis, DCE, inlining) |
+| 2026-12-09 21:39:31 | [umbruch_derive](https://crates.io/crates/umbruch_derive) | 0.1.0 | 0 | Derive macros for the Umbruch layout engine. Not meant to be used on its own. |
+| 2026-12-09 21:39:35 | [iridia-wgsl](https://crates.io/crates/iridia-wgsl) | 0.6.1 | 0 | Write iridia's shader IR as WGSL |
+| 2026-12-09 21:39:40 | [umbruch_paginate](https://crates.io/crates/umbruch_paginate) | 0.1.0 | 0 | Page breaking for the Umbruch layout engine: the pagination objective and its s… |
+| 2026-12-09 21:39:53 | [jzero-aot-runtime](https://crates.io/crates/jzero-aot-runtime) | 0.2.0 | 0 | Minimal runtime for JZero compiled binaries (no GC, M:N threads) |
+| 2026-12-09 21:40:07 | [bald-script-rejected](https://crates.io/crates/bald-script-rejected) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 21:40:10 | [iridia-analysis](https://crates.io/crates/iridia-analysis) | 0.6.1 | 0 | Analyses of iridia's shader IR: what a program's outputs are made of, the const… |
+| 2026-12-09 21:40:15 | [jzero-aot-scheduler](https://crates.io/crates/jzero-aot-scheduler) | 0.2.0 | 0 | M:N green thread scheduler for JZero runtime |
+| 2026-12-09 21:40:25 | [ifpdf-jpx](https://crates.io/crates/ifpdf-jpx) | 0.3.0 | 0 | OpenJPEG 2.5.4 facade with two reference patches: JPEG 2000 decompression and o… |
+| 2026-12-09 21:40:58 | [jzero-aot-codegen](https://crates.io/crates/jzero-aot-codegen) | 0.2.0 | 0 | Native code generation using Cranelift backend |
+| 2026-12-09 21:41:39 | [umbruch_usvg](https://crates.io/crates/umbruch_usvg) | 0.50.0 | 0 | A fork of usvg 0.50 (https://github.com/linebender/resvg) that reads the DOM of… |
+| 2026-12-09 21:41:49 | [emu198x-machine-tandy-coco-1](https://crates.io/crates/emu198x-machine-tandy-coco-1) | 0.53.3 | 0 | Fixed CoCo1 Ntsc board |
+| 2026-12-09 21:43:08 | [diagon-diagram](https://crates.io/crates/diagon-diagram) | 0.1.1 | 0 | Generate a navigable diagram of a Rust workspace's types and calls |
+| 2026-12-09 21:44:44 | [kondensr](https://crates.io/crates/kondensr) | 0.0.1 | 0 | Kondensr, a laboratory information system. The name is reserved; there is no fu… |
+| 2026-12-09 21:48:20 | [jzero-aot-verify](https://crates.io/crates/jzero-aot-verify) | 0.2.0 | 0 | Proof obligation reports and verification hooks for JZero |
+| 2026-12-09 21:48:47 | [shaun](https://crates.io/crates/shaun) | 0.0.1 | 0 | A foreman for AI agents, built for herdr: manage and dispatch tasks for your pr… |
+| 2026-12-09 21:50:00 | [bald-section-hints](https://crates.io/crates/bald-section-hints) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 21:50:26 | [ramen-macros](https://crates.io/crates/ramen-macros) | 0.1.0 | 0 | The html! and html_file! macros of the ramen templating library. Use the ramen… |
+| 2026-12-09 21:50:43 | [ifpdf-model](https://crates.io/crates/ifpdf-model) | 0.3.0 | 0 | PDF document model for reading: page tree, boxes, resources, annotations, layers |
+| 2026-12-09 21:53:03 | [amaran-mesh](https://crates.io/crates/amaran-mesh) | 1.15.0 | 0 | Pure Bluetooth Mesh protocol layer for Aputure Amaran fixtures |
+| 2026-12-09 21:53:09 | [amaran-circadian](https://crates.io/crates/amaran-circadian) | 1.15.0 | 0 | Daylight simulation (circadian CCT/intensity) math for amaran-cli |
+| 2026-12-09 21:53:24 | [amaran-ble](https://crates.io/crates/amaran-ble) | 1.15.0 | 0 | Bluetooth mesh transport, verified controller and HTTP daemon for Aputure Amara… |
+| 2026-12-09 21:53:58 | [amaran-cli](https://crates.io/crates/amaran-cli) | 1.15.0 | 0 | CLI and BLE mesh daemon for Aputure Amaran lights (Rust port) |
+| 2026-12-09 21:55:52 | [hasard-ch32](https://crates.io/crates/hasard-ch32) | 0.2.2 | 0 | Async and blocking HAL for WCH CH32 RISC-V microcontrollers. |
+| 2026-12-09 21:58:20 | [jzero-aot-enterprise](https://crates.io/crates/jzero-aot-enterprise) | 0.2.0 | 0 | SBOM, audit log, and enterprise manifest hooks for JZero |
+| 2026-12-09 22:01:02 | [ifpdf-content](https://crates.io/crates/ifpdf-content) | 0.3.0 | 0 | PDF page content interpreter: graphics state, drawing events with the source co… |
+| 2026-12-09 22:02:22 | [viso-widgets](https://crates.io/crates/viso-widgets) | 0.1.0 | 0 | The official Viso widget kit. |
+| 2026-12-09 22:06:17 | [viso-game](https://crates.io/crates/viso-game) | 0.1.0 | 0 | The Viso Game Profile runtime: fixed-step clock, scheduler and native schema. |
+| 2026-12-09 22:07:53 | [viso-game-view](https://crates.io/crates/viso-game-view) | 0.1.0 | 0 | The Viso game runtime on a view: game sessions, viewport, 3D world and audio. |
+| 2026-12-09 22:08:45 | [jzero-aot-jsp-migrator](https://crates.io/crates/jzero-aot-jsp-migrator) | 0.2.0 | 0 | Tool for extracting business logic from legacy JSP files |
+| 2026-12-09 22:10:29 | [zerostack-client-sdk](https://crates.io/crates/zerostack-client-sdk) | 1.0.0 | 0 | Rust SDK for managing zerostack instances (CLI processes) |
+| 2026-12-09 22:11:03 | [nativeview-crdt](https://crates.io/crates/nativeview-crdt) | 0.1.0 | 0 | Portable binary CRDT data structures (HLC, LWW register, G/PN counters, OR-Set,… |
+| 2026-12-09 22:11:10 | [nativeview-graph-layout](https://crates.io/crates/nativeview-graph-layout) | 0.1.0 | 0 | Pure-Rust deterministic hierarchical graph layout (nested hex/Barnes-Hut overvi… |
+| 2026-12-09 22:11:21 | [ifpdf-color](https://crates.io/crates/ifpdf-color) | 0.3.0 | 0 | Colour down to the plate: quantisation, functions, ICC, Separation, DeviceN, ov… |
+| 2026-12-09 22:11:32 | [nativeview-canvas](https://crates.io/crates/nativeview-canvas) | 0.1.0 | 0 | Pure-spec declarative 2D Canvas table (nv.canvas), object-safe CanvasPainter/Gu… |
+| 2026-12-09 22:12:55 | [sawlog](https://crates.io/crates/sawlog) | 0.0.1 | 0 | Fast log analyzer (name reserved, work in progress) |
+| 2026-12-09 22:15:32 | [ironpost](https://crates.io/crates/ironpost) | 0.4.0 | 0 | A local tool-call firewall that sits between an agent and your machine, allowin… |
+| 2026-12-09 22:17:03 | [girgen-parser](https://crates.io/crates/girgen-parser) | 0.5.0 | 0 | Parser for GObject Introspection (GIR) files |
+| 2026-12-09 22:17:06 | [girgen-generator](https://crates.io/crates/girgen-generator) | 0.5.0 | 0 | GIR loading, type registry and caching for girgen generators |
+| 2026-12-09 22:17:09 | [girgen-gjs](https://crates.io/crates/girgen-gjs) | 0.5.0 | 0 | TypeScript type generator for GJS from GIR files |
+| 2026-12-09 22:18:08 | [nativeview-style-syntax](https://crates.io/crates/nativeview-style-syntax) | 0.1.0 | 0 | Zero-proc-macro Tailwind CSS v4 and Uniwind utility class and @theme/@variant C… |
+| 2026-12-09 22:18:40 | [bald-cache-path-policy](https://crates.io/crates/bald-cache-path-policy) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 22:18:52 | [jzero-aot-lsp](https://crates.io/crates/jzero-aot-lsp) | 0.2.0 | 0 | Language Server Protocol implementation for JZero |
+| 2026-12-09 22:18:54 | [bald-elf-absolute-assignments](https://crates.io/crates/bald-elf-absolute-assignments) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 22:20:06 | [bald-resolve-extract-expressions](https://crates.io/crates/bald-resolve-extract-expressions) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 22:20:36 | [gpui_headless](https://crates.io/crates/gpui_headless) | 0.1.0 | 0 | GPUI windows that render into memory and take input from a program |
 
 ## Data source
 

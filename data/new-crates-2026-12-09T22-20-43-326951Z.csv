@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T21:21:36.536122Z,bald-resolve-map-walk,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T21:25:27.933945Z,suzent-identity,0.1.0,0,0,https://github.com/suzent/identity,"Verify Suzent Identity: a sovereign identity you own, with no account and no server."
+2026-12-09T21:26:39.22252Z,beamless,0.18.0,0,0,https://github.com/uwejan/beamless,"An OTP-style actor runtime for Rust: supervision, lifecycle and crash semantics traced to Erlang/OTP, with the known departures listed in the README"
+2026-12-09T21:30:07.922436Z,ifpdf-jpeg,0.3.0,0,0,https://github.com/fisyuk/if-pdf,libjpeg-turbo 3.2.1 facade: 8-bit JPEG decompression and compression
+2026-12-09T21:30:11.03218Z,nfact,0.0.0,0,0,https://github.com/nfact-io/nfact,"Open source fact server: every fact carries its proof. Name reserved, first release coming soon."
+2026-12-09T21:30:11.313166Z,bald-resolve-section-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T21:30:58.869635Z,tapers,0.0.1,0,0,https://github.com/notbhargav/tapers,"A Rust port of OpenROAD's chip physical-design engines, verified engine by engine against the originals"
+2026-12-09T21:37:37.077157Z,rubricator,0.0.0,0,0,https://github.com/eseifert/rubricator,"Pygments' lexers, compiled to Rust (placeholder; the first release, 0.1.0, is to follow)"
+2026-12-09T21:37:43.72049Z,oxblade-matice,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-matice,"Rust port of genl/matice: Laravel translations for JavaScript, from an @translations directive for oxblade or a generated file. Community package, not affiliated with Laravel."
+2026-12-09T21:38:03.125446Z,emu198x-common-dragon,0.53.3,0,0,https://github.com/emu198x/dragon,"Shared Dragon hardware substrate: MC6809, RAM/ROM map, PIA, SAM, keyboard, and VDG text capture"
+2026-12-09T21:38:05.625477Z,emu198x-machine-dragon-32,0.53.3,0,0,https://github.com/emu198x/dragon,Fixed Dragon32 Pal board
+2026-12-09T21:38:06.286996Z,emu198x-machine-dragon-64,0.53.3,0,0,https://github.com/emu198x/dragon,Fixed Dragon64 Pal board
+2026-12-09T21:38:08.033904Z,emu198x-runtime-dragon,0.53.3,0,0,https://github.com/emu198x/dragon,Dragon 32/64 runtime bridge from emu198x-machine-dragon-32 to the shared emu198x shell
+2026-12-09T21:38:57.766388Z,emu198x-common-tandy-coco,0.53.3,0,0,https://github.com/emu198x/tandy-coco,"Shared Tandy CoCo hardware substrate (copied from emu198x-common-dragon): MC6809, RAM/ROM map, PIA, SAM, keyboard, and VDG text capture"
+2026-12-09T21:39:01.659115Z,jzero-aot-ir,0.2.0,0,0,https://github.com/rabbittrix/jzero,SSA-form intermediate representation for JZero
+2026-12-09T21:39:28.519663Z,jzero-aot-optimizer,0.2.0,0,0,https://github.com/rabbittrix/jzero,"Optimization passes for JZero IR (escape analysis, DCE, inlining)"
+2026-12-09T21:39:31.634836Z,umbruch_derive,0.1.0,0,0,https://github.com/manuel-rhdt/umbruch,Derive macros for the Umbruch layout engine. Not meant to be used on its own.
+2026-12-09T21:39:35.994936Z,iridia-wgsl,0.6.1,0,0,https://github.com/Kalmarv/iridia,Write iridia's shader IR as WGSL
+2026-12-09T21:39:40.471685Z,umbruch_paginate,0.1.0,0,0,https://github.com/manuel-rhdt/umbruch,Page breaking for the Umbruch layout engine: the pagination objective and its solver. Not meant to be used on its own.
+2026-12-09T21:39:53.655203Z,jzero-aot-runtime,0.2.0,0,0,https://github.com/rabbittrix/jzero,"Minimal runtime for JZero compiled binaries (no GC, M:N threads)"
+2026-12-09T21:40:07.709645Z,bald-script-rejected,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T21:40:10.97689Z,iridia-analysis,0.6.1,0,0,https://github.com/Kalmarv/iridia,"Analyses of iridia's shader IR: what a program's outputs are made of, the constants it reads, how it applies its matrices"
+2026-12-09T21:40:15.731078Z,jzero-aot-scheduler,0.2.0,0,0,https://github.com/rabbittrix/jzero,M:N green thread scheduler for JZero runtime
+2026-12-09T21:40:25.527777Z,ifpdf-jpx,0.3.0,0,0,https://github.com/fisyuk/if-pdf,OpenJPEG 2.5.4 facade with two reference patches: JPEG 2000 decompression and own parsing of jp2h boxes
+2026-12-09T21:40:58.450685Z,jzero-aot-codegen,0.2.0,0,0,https://github.com/rabbittrix/jzero,Native code generation using Cranelift backend
+2026-12-09T21:41:39.344134Z,umbruch_usvg,0.50.0,0,0,https://github.com/manuel-rhdt/umbruch,A fork of usvg 0.50 (https://github.com/linebender/resvg) that reads the DOM of Umbruch.
+2026-12-09T21:41:49.017882Z,emu198x-machine-tandy-coco-1,0.53.3,0,0,https://github.com/emu198x/tandy-coco,Fixed CoCo1 Ntsc board
+2026-12-09T21:43:08.046541Z,diagon-diagram,0.1.1,0,0,https://github.com/ramp-stack/diagon-diagram,Generate a navigable diagram of a Rust workspace's types and calls
+2026-12-09T21:44:44.467106Z,kondensr,0.0.1,0,0,https://github.com/Kondensr/kondensr,"Kondensr, a laboratory information system. The name is reserved; there is no functional code in this crate yet."
+2026-12-09T21:48:20.934503Z,jzero-aot-verify,0.2.0,0,0,https://github.com/rabbittrix/jzero,Proof obligation reports and verification hooks for JZero
+2026-12-09T21:48:47.904343Z,shaun,0.0.1,0,0,https://github.com/sam-jackson/shaun,"A foreman for AI agents, built for herdr: manage and dispatch tasks for your projects."
+2026-12-09T21:50:00.719088Z,bald-section-hints,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T21:50:26.845233Z,ramen-macros,0.1.0,0,0,https://github.com/Sn0wAlice/ramen,The html! and html_file! macros of the ramen templating library. Use the ramen crate.
+2026-12-09T21:50:43.734187Z,ifpdf-model,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF document model for reading: page tree, boxes, resources, annotations, layers"
+2026-12-09T21:53:03.321232Z,amaran-mesh,1.15.0,0,0,https://github.com/theontho/amaran-cli,Pure Bluetooth Mesh protocol layer for Aputure Amaran fixtures
+2026-12-09T21:53:09.792339Z,amaran-circadian,1.15.0,0,0,https://github.com/theontho/amaran-cli,Daylight simulation (circadian CCT/intensity) math for amaran-cli
+2026-12-09T21:53:24.496537Z,amaran-ble,1.15.0,0,0,https://github.com/theontho/amaran-cli,"Bluetooth mesh transport, verified controller and HTTP daemon for Aputure Amaran lights"
+2026-12-09T21:53:58.94482Z,amaran-cli,1.15.0,0,0,https://github.com/theontho/amaran-cli,CLI and BLE mesh daemon for Aputure Amaran lights (Rust port)
+2026-12-09T21:55:52.760397Z,hasard-ch32,0.2.2,0,0,https://github.com/jorgeandrecastro/Hasard,Async and blocking HAL for WCH CH32 RISC-V microcontrollers.
+2026-12-09T21:58:20.072104Z,jzero-aot-enterprise,0.2.0,0,0,https://github.com/rabbittrix/jzero,"SBOM, audit log, and enterprise manifest hooks for JZero"
+2026-12-09T22:01:02.0863Z,ifpdf-content,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF page content interpreter: graphics state, drawing events with the source colour, areas, spans, page inks"
+2026-12-09T22:02:22.217527Z,viso-widgets,0.1.0,0,0,https://github.com/visoui/viso,The official Viso widget kit.
+2026-12-09T22:06:17.681508Z,viso-game,0.1.0,0,0,https://github.com/visoui/viso,"The Viso Game Profile runtime: fixed-step clock, scheduler and native schema."
+2026-12-09T22:07:53.549458Z,viso-game-view,0.1.0,0,0,https://github.com/visoui/viso,"The Viso game runtime on a view: game sessions, viewport, 3D world and audio."
+2026-12-09T22:08:45.180029Z,jzero-aot-jsp-migrator,0.2.0,0,0,https://github.com/rabbittrix/jzero,Tool for extracting business logic from legacy JSP files
+2026-12-09T22:10:29.857159Z,zerostack-client-sdk,1.0.0,0,0,https://github.com/gi-dellav/zerostack-client-sdk,Rust SDK for managing zerostack instances (CLI processes)
+2026-12-09T22:11:03.489682Z,nativeview-crdt,0.1.0,0,0,https://github.com/nativeview/nativeview,"Portable binary CRDT data structures (HLC, LWW register, G/PN counters, OR-Set, RGA list) and XXH64-verified NvCrdtDelta wire codec for Native View Engine."
+2026-12-09T22:11:10.440961Z,nativeview-graph-layout,0.1.0,0,0,https://github.com/nativeview/nativeview,"Pure-Rust deterministic hierarchical graph layout (nested hex/Barnes-Hut overview, layered Sugiyama k-hop focus, shortest-path routing, LOD edge bundling, and XXH64 binary cache codec)."
+2026-12-09T22:11:21.885102Z,ifpdf-color,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Colour down to the plate: quantisation, functions, ICC, Separation, DeviceN, overprint"
+2026-12-09T22:11:32.269847Z,nativeview-canvas,0.1.0,0,0,https://github.com/nativeview/nativeview,"Pure-spec declarative 2D Canvas table (nv.canvas), object-safe CanvasPainter/GuardedPainter, DirectCanvasRegistry, and flat-word DrawList for Native View Engine."
+2026-12-09T22:12:55.870611Z,sawlog,0.0.1,0,0,https://github.com/oleglitvak1/sawlog,"Fast log analyzer (name reserved, work in progress)"
+2026-12-09T22:15:32.779635Z,ironpost,0.4.0,0,0,https://github.com/david-engelmann/ironpost,"A local tool-call firewall that sits between an agent and your machine, allowing, denying, or rewriting shell, file, and network calls by rule, and referring the calls its rules leave open to a decis…"
+2026-12-09T22:17:03.195695Z,girgen-parser,0.5.0,0,0,https://github.com/aylur/girgen,Parser for GObject Introspection (GIR) files
+2026-12-09T22:17:06.39786Z,girgen-generator,0.5.0,0,0,https://github.com/aylur/girgen,"GIR loading, type registry and caching for girgen generators"
+2026-12-09T22:17:09.033899Z,girgen-gjs,0.5.0,0,0,https://github.com/aylur/girgen,TypeScript type generator for GJS from GIR files
+2026-12-09T22:18:08.282669Z,nativeview-style-syntax,0.1.0,0,0,https://github.com/nativeview/nativeview,Zero-proc-macro Tailwind CSS v4 and Uniwind utility class and @theme/@variant CSS parser with byte spans and edit-distance diagnostics.
+2026-12-09T22:18:40.655514Z,bald-cache-path-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T22:18:52.292785Z,jzero-aot-lsp,0.2.0,0,0,https://github.com/rabbittrix/jzero,Language Server Protocol implementation for JZero
+2026-12-09T22:18:54.829692Z,bald-elf-absolute-assignments,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T22:20:06.325967Z,bald-resolve-extract-expressions,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T22:20:36.808742Z,gpui_headless,0.1.0,0,0,https://github.com/Terran-Tech/gpui_headless,GPUI windows that render into memory and take input from a program
