@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T05:19:58.550074Z,chessimg2pos-rs,0.2.1,0,0,https://github.com/Pa-dej/chessimg2pos-rs,"FEN placement helpers (expand, compress, flip, index conversion) for chess board recognition"
+2026-12-09T05:19:59.370057Z,bald-layout-script-input-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T05:24:12.114563Z,laravel-byl,0.1.0,0,0,https://github.com/kitelab-dev/byl-laravel-rust,"Byl (byl.mn) payments, checkouts and subscription billing for Laravel for Rust"
+2026-12-09T05:24:23.762341Z,jeffersongoncalves-laravel-rust-quebec-minors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-minors,"Quebec Law 25 minors for Laravel for Rust: age assurance that expires, parental consent under 14 (ss. 4.1 and 14), verified guardian links, profiling off for minors (s. 8.1), adult-only middleware"
+2026-12-09T05:24:56.483511Z,seikika-connector-port,0.9.0,0,0,https://github.com/seikika/seikika,Reads Port catalogs and delegates self-service actions through the Port API.
+2026-12-09T05:25:07.316245Z,seikika-surface-port,0.9.0,0,0,https://github.com/seikika/seikika,Serves Port-compatible catalog reads from a Seikika portal.
+2026-12-09T05:25:57.689941Z,sewana-core,0.1.0,0,0,https://github.com/kfuangsung/sewana,"AG-UI 1.0 protocol types for Sewana: events, messages, RunAgentInput and JSON Patch state deltas. No async, no GPUI."
+2026-12-09T05:25:59.522497Z,sewana-store,0.1.0,0,0,https://github.com/kfuangsung/sewana,"The Sewana thread model: a pure reducer that applies AG-UI events, capability detection, and SQLite persistence."
+2026-12-09T05:25:59.762772Z,sewana-transport,0.1.0,0,0,https://github.com/kfuangsung/sewana,"AG-UI transports for Sewana: HTTP/SSE and stdio clients on a dedicated Tokio thread, delivering events over runtime-agnostic channels."
+2026-12-09T05:26:00.526696Z,sewana-ui,0.1.0,0,0,https://github.com/kfuangsung/sewana,"GPUI components for agent UIs: chat, streaming markdown, tool call cards with approvals, state, plan, files and subagent panels, run timeline."
+2026-12-09T05:26:02.230901Z,sewana-app,0.1.0,0,0,https://github.com/kfuangsung/sewana,Sewana: a native desktop client for AI agents that speak AG-UI.
+2026-12-09T05:29:12.909721Z,will,0.1.0,0,0,https://github.com/almanaculum/issy,"Pure deterministic core for pinned project verification: manifests, pins, evidence evaluation, staleness impact, and Lean declaration graphs"
+2026-12-09T05:30:03.373501Z,rs-thread-cli,0.1.0,0,0,https://github.com/markushx/rs-thread,OpenThread-compatible CLI for the rs-thread Thread stack
+2026-12-09T05:30:04.259462Z,rs-thread-matter,0.1.0,0,0,https://github.com/markushx/rs-thread,rs-matter integration for the rs-thread Thread stack (Matter over Thread)
+2026-12-09T05:30:09.047583Z,bald-layout-script-merge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T05:32:27.946844Z,postgres-client,0.1.1,0,0,https://knot1.tangled.sh/did:plc:hbngypju6hhkoadglmsosyed,"Runtime-agnostic, sans-IO PostgreSQL client and connection pool powered by plusthree statecharts"
+2026-12-09T05:34:25.67758Z,jeffersongoncalves-laravel-rust-quebec-pia,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-pia,"Quebec Law 25 privacy impact assessments (EFVP, ss. 3.3 and 17) for Laravel for Rust: project, outside-Quebec and research assessments, scored risks with residual levels, adequate protection, approva…"
+2026-12-09T05:34:57.040945Z,gitkb-cli,0.0.1,0,0,https://github.com/gitkb/gitkb-core,Placeholder reserving the gitkb-cli crate name for the upcoming GitKB release.
+2026-12-09T05:34:59.488301Z,git-kb-code,0.0.1,0,0,https://github.com/gitkb/gitkb-core,Placeholder reserving the git-kb-code crate name for the upcoming GitKB release.
+2026-12-09T05:35:01.997507Z,git-kb-semantic,0.0.1,0,0,https://github.com/gitkb/gitkb-core,Placeholder reserving the git-kb-semantic crate name for the upcoming GitKB release.
+2026-12-09T05:35:04.558349Z,atc,0.0.1,0,0,https://github.com/gitkb/atc,Placeholder reserving the atc crate name for the upcoming GitKB release.
+2026-12-09T05:35:05.865961Z,atc-core,0.0.1,0,0,https://github.com/gitkb/atc,Placeholder reserving the atc-core crate name for the upcoming GitKB release.
+2026-12-09T05:36:07.104767Z,viso-math,0.1.0,0,0,https://github.com/visoui/viso,Allocation-free numeric and geometry types for Viso.
+2026-12-09T05:37:14.375328Z,viso-schema,0.1.0,0,0,https://github.com/visoui/viso,The data contract between the Viso compiler and runtime.
+2026-12-09T05:38:26.080943Z,zero-rs-archive,0.3.1,0,0,https://github.com/thezerolabs/zero-rs,zero-rs: hash-chained immutable partition record archive.
+2026-12-09T05:38:34.113332Z,zero-rs-state,0.3.1,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: the store of a partition's tables: versions published by the standby, and the store in memory."
+2026-12-09T05:39:01.521156Z,zero-rs-cluster,0.3.1,0,0,https://github.com/thezerolabs/zero-rs,"zero-rs: the replicated cluster's core: Viewstamped Replication with protocol-aware recovery, as a state machine that does no I/O."
+2026-12-09T05:39:51.566277Z,probcast,0.0.1,0,0,https://github.com/hupe1980/probcast,"Probabilistic energy forecasting in Rust: one interface for load, PV, wind and price forecasts as quantiles, baselines, ensembles and proper scoring"
+2026-12-09T05:39:56.552959Z,pipegrid,0.0.1,0,0,https://github.com/hupe1980/pipegrid,"Steady-state flow in district-heating and gas networks in pure Rust: pressures, mass flows and temperatures, radial and meshed"
+2026-12-09T05:39:56.818777Z,hoa-core,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,"Bounded primitives shared by every HOA crate: probabilities, confidences, identifiers, resource limits, execution certainty and error kinds."
+2026-12-09T05:39:58.540171Z,hoa-a2a-types,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,"A2A 1.0 objects, validation and the task lifecycle validator, built from the pinned specification."
+2026-12-09T05:39:59.085091Z,hoa-codec,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,"Bounded, incremental decoding and encoding: strict JSON, the SSE decoder and payload types."
+2026-12-09T05:39:59.578743Z,hoa-jev-types,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,"Jev System One questions, answers, requests and responses, validated against the pinned contract."
+2026-12-09T05:40:00.137473Z,hoa-a2a-server,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,Embeddable A2A 1.0 handlers; the consumer owns persistence.
+2026-12-09T05:40:01.792391Z,bald-layout-script-phdr-members,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T05:42:09.488305Z,hoa-transport,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,"Connection pool, executor, deadlines, permits and the retry classifier."
+2026-12-09T05:42:32.553457Z,misa77,0.1.0,0,0,https://github.com/imazen/misa77,"Pure Rust lossless misa77 decompression and compression (Light, Heavy, and Entropy formats)"
+2026-12-09T05:44:24.159106Z,jeffersongoncalves-laravel-rust-quebec-requests,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-requests,"Quebec Law 25 privacy requests (ss. 27-34) for Laravel for Rust: open, verify, fulfil access/portability exports and deletion, 30-day deadline (deemed refused), overdue checks"
+2026-12-09T05:44:26.445368Z,viso-behavior,0.1.0,0,0,https://github.com/visoui/viso,Viso behavior bytecode and its interpreter.
+2026-12-09T05:45:33.736432Z,viso-dom,0.1.0,0,0,https://github.com/visoui/viso,The runtime of a Viso web-dom page.
+2026-12-09T05:46:37.237624Z,viso-handle,0.1.0,0,0,https://github.com/visoui/viso,Native window and surface handle types shared across Viso.
+2026-12-09T05:47:46.040023Z,viso-macros,0.1.0,0,0,https://github.com/visoui/viso,Derives and compile-time code generation for Viso.
+2026-12-09T05:50:07.690562Z,bald-lto-cache-dir,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T05:52:16.012508Z,hoa-jev-client,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,Jev System One execution over the HOA transport.
+2026-12-09T05:54:27.603029Z,jeffersongoncalves-laravel-rust-quebec-retention,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-retention,"Quebec Law 25 retention (s. 23: destroy or anonymize once the purposes are achieved) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply…"
+2026-12-09T06:00:03.785391Z,bald-macho-incr-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T06:02:22.535023Z,hoa-a2a-client,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,A2A 1.0 client operations over the HOA transport.
+2026-12-09T06:02:25.923181Z,yuzuha,0.2.1,0,0,https://github.com/Ideogenesis-AI/Yuzuha,A library for computing SU(2) X-symbols for arbitrary tensor network contractions
+2026-12-09T06:03:49.017694Z,abp-rs,0.1.1,0,0,https://github.com/abpilot-cc/abp-rs,"abp world runtime: core wire types, wasmi host and bevy guest"
+2026-12-09T06:04:22.160567Z,jeffersongoncalves-laravel-rust-quebec-vendors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-quebec-vendors,"Quebec Law 25 vendor register for Laravel for Rust: service providers and third parties, s. 18.3 contract checklist, privacy impact assessment outside Quebec, risk-based reviews and offboarding"
+2026-12-09T06:10:10.146366Z,bald-output-side,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T06:12:29.654945Z,hoa-interop,0.1.0,0,0,https://github.com/copyleftdev/hoa-rs,Optional Jev-over-A2A inference envelopes and adapters; the only crate that depends on both families.
+2026-12-09T06:13:15.228448Z,piggybank,0.1.0,0,0,https://github.com/smolgroot/piggybank,Harness-agnostic PostToolUse hook that dedups agent tool output to cut token bills
+2026-12-09T06:14:19.436047Z,laravel-rust-edge-cache,0.1.0,0,0,https://github.com/GeekyAnts/laravel-rust-edge-cache,"CDN edge caching for Laravel Rust: cacheable public pages, cache tags, and purging for Cloudflare, Laravel Cloud, Fastly, bunny.net, CloudFront, and Varnish."
+2026-12-09T06:14:22.144075Z,jeffersongoncalves-laravel-rust-queue-consumer,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-queue-consumer,Queue driver for Laravel for Rust that hands jobs to a queue hub over HTTP; the hub runs each job back through queue:work
+2026-12-09T06:20:02.01442Z,bald-resolve-comdat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
