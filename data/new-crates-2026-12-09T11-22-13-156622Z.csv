@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T10:20:02.702933Z,bald-elf-replace-headers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T10:21:45.573619Z,church-stm,0.1.0,0,0,https://github.com/sorinirimies/church,"Software transactional memory for Rust: TVar, atomically, retry and or_else, for sync and async code"
+2026-12-09T10:21:54.871078Z,church-schedule,0.1.0,0,0,https://github.com/sorinirimies/church,"Composable schedules (constant, linear, exponential, fibonacci, jitter, caps, and/or) and the retry and repeat runners built on them, for async Rust"
+2026-12-09T10:21:58.773551Z,church-resilience,0.1.0,0,0,https://github.com/sorinirimies/church,"Composable resilience for async Rust: bulkhead, adaptive limiter, rate limiter, circuit breakers, retry budget, hedging, failover and cache, built on software transactional memory"
+2026-12-09T10:22:01.029176Z,church-saga,0.1.0,0,0,https://github.com/sorinirimies/church,"Sagas for async Rust: a typed chain of steps, each with a compensation that undoes it, run in reverse when a later step fails"
+2026-12-09T10:22:21.36686Z,viso-render,0.1.0,0,0,https://github.com/visoui/viso,"Paint primitives, batching and the render graph of Viso."
+2026-12-09T10:22:49.398319Z,jian-render,0.1.1,0,0,https://github.com/zseven-w/jian,Unified two-tier WGSL GPU renderer (zero compute shaders) with RenderBackend and Painter adapters.
+2026-12-09T10:22:50.231333Z,cactusdb,0.1.0,0,0,https://github.com/Chiedo-Labs/cactusdb-rs,"Rust client for CactusDB, the graph database: Bolt 5.4-5.8, blocking API by default, tokio API behind a feature, TLS with rustls"
+2026-12-09T10:23:34.589815Z,viso-runtime,0.1.0,0,0,https://github.com/visoui/viso,The application execution kernel of Viso.
+2026-12-09T10:24:19.177055Z,erly-inspect,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Inspect live Erlang and Elixir nodes and collect trace, profiling, and coverage data"
+2026-12-09T10:24:21.7895Z,jeffersongoncalves-laravel-rust-short-url,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-short-url,"Short URLs for Laravel for Rust: random or custom keys, expiry, visit limits, single-use links, query forwarding and UTM tagging, privacy-friendly visit tracking (hashed IPs, bots, devices, referers,…"
+2026-12-09T10:24:46.934546Z,viso-services,0.1.0,0,0,https://github.com/visoui/viso,"The OS services the Viso UI calls: launcher, haptics, app data and more."
+2026-12-09T10:25:46.148513Z,cortexa-aws-sagemaker-edge,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-EDGE service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T10:26:14.552822Z,laranative-plugin-push,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's push plugin: notifications from your server. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T10:26:40.280492Z,viso-ui,0.1.0,0,0,https://github.com/visoui/viso,"The retained UI runtime of Viso: nodes, state, layout, input and semantics."
+2026-12-09T10:27:22.115243Z,mcp-install,0.5.0,0,0,https://github.com/CleverCloud/mcp-install,Install an MCP server into agent harnesses by calling their command-line tools
+2026-12-09T10:27:51.617412Z,viso-lexer,0.1.0,0,0,https://github.com/visoui/viso,A lossless tokenizer for Viso .vs source.
+2026-12-09T10:29:15.179397Z,viso-dsl,0.1.0,0,0,https://github.com/visoui/viso,The Viso .vs UI/DSL compiler.
+2026-12-09T10:30:13.018914Z,bald-elf-replace-relr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T10:33:22.199647Z,etiage-coeur,0.1.0,0,0,https://github.com/CleverCloud/etiage,"Calculs d'étiage : niveaux, vitesses, inventaire"
+2026-12-09T10:33:29.643607Z,etiage-sondes,0.1.0,0,0,https://github.com/CleverCloud/etiage,"Sondes macOS d'étiage : disque, processus, notifications"
+2026-12-09T10:33:35.25944Z,mkcursor-core,0.1.0,0,0,https://github.com/itisrazza/mkcursor,"Cursor model, project schema and byte-level encoders for mkcursor"
+2026-12-09T10:33:37.818476Z,mkcursor,0.1.0,0,0,https://github.com/itisrazza/mkcursor,"Compile cursors drawn as SVG or PNG into cursor packs for Windows, macOS, Linux and the web"
+2026-12-09T10:33:40.763431Z,mkcursor-cli,0.1.0,0,0,https://github.com/itisrazza/mkcursor,"Command-line cursor pack compiler for Windows, macOS, Linux and the web"
+2026-12-09T10:33:51.550234Z,etiage-serveur,0.1.0,0,0,https://github.com/CleverCloud/etiage,Démon et serveur MCP d'étiage
+2026-12-09T10:34:01.973011Z,etiage,0.1.0,0,0,https://github.com/CleverCloud/etiage,"Surveillance de l'espace disque d'un poste macOS, sans jamais rien supprimer"
+2026-12-09T10:34:15.91416Z,erly-types-stdlib,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,OTP stdlib type-signature corpus over the erly-types lattice.
+2026-12-09T10:34:22.584473Z,jeffersongoncalves-laravel-rust-snov,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-snov,"Snov.io API client (domain search, email finder/verifier, prospects, campaigns) for Laravel for Rust."
+2026-12-09T10:34:34.939196Z,jian-engine-ffi,0.1.1,0,0,https://github.com/zseven-w/jian,Stable C ABI for embedding the Jian engine
+2026-12-09T10:34:49.182847Z,bes-calc,0.1.0,0,0,https://github.com/beyondessential/bestool/tree/main/crates/calc,BES tooling: survey calculation expressions
+2026-12-09T10:35:44.828767Z,cortexa-aws-sagemaker-featurestore-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-FEATURESTORE-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T10:36:16.47276Z,laranative-plugin-review,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's review plugin: the phone's own request for a rating. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T10:37:37.009099Z,komainu-vc-postgres,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,PostgreSQL stores for komainu-vci and komainu-status-list
+2026-12-09T10:37:45.149112Z,komainu-vc-http,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,axum routers for komainu-vci and komainu-status-list
+2026-12-09T10:38:03.71139Z,tower-http-access-session,0.1.0,0,0,https://github.com/Jankbyte/tower-http-access,Session authentication for Tower HTTP Access using tower-sessions
+2026-12-09T10:39:59.951198Z,bald-elf-replace-tls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T10:43:52.846562Z,youdotcom-reflex-search,0.4.7,0,0,https://github.com/youdotcom-oss/reflex-search,"Sans-I/O Rust SDK and C-ABI shared library for You.com Reflex Search, Extract, and Stateless System-1 Adapter Calibration"
+2026-12-09T10:44:18.293385Z,dreamvm-core-code,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,BEAM bytecode loading and module version management for DREAM
+2026-12-09T10:44:22.407705Z,jeffersongoncalves-laravel-rust-sso-client,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-sso-client,"SSO client for Laravel for Rust: OAuth2 authorization code + PKCE login against an SSO server, RS256/JWKS or signed userinfo verification, single logout"
+2026-12-09T10:44:56.518527Z,rustyphoenixmockfiledfb,4.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/serialize-io/RustyPhoenixMockFileDFB,This library provides mock backend for rusty_phoenix_socket. This is the C++ equivalent of [PhoenixMockFileDFB](https://cta-lapp.pages.in2p3.fr/PHOENIX_LIBS2/serialize-io/PhoenixMockFileDFB/)
+2026-12-09T10:45:45.645983Z,cortexa-aws-sagemaker-gateway-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-GATEWAY-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T10:45:54.130695Z,timeform,0.0.1,0,0,https://github.com/kawaz/timeform-rs,"timeform: short strings for datetimes, durations and ranges, resolved to a single value (name reservation; implementation in progress)"
+2026-12-09T10:46:15.83865Z,laranative-plugin-scanner,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's scanner plugin: QR codes and barcodes, read with the camera. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T10:46:26.465315Z,viso-ui-macros,0.1.0,0,0,https://github.com/visoui/viso,"The ui!, component! and view! macros of Viso."
+2026-12-09T10:46:38.155198Z,jian-host-desktop,0.1.1,0,0,https://github.com/zseven-w/jian,winit + wgpu desktop host for the Jian runtime
+2026-12-09T10:47:21.068634Z,profluens-core,0.1.0,0,0,https://github.com/MAlba124/profluens,Modular multimedia framework
+2026-12-09T10:48:10.976023Z,profluens-memory,0.1.0,0,0,https://github.com/MAlba124/profluens,Memory allocators for profluens
+2026-12-09T10:48:11.812764Z,profluens-registry,0.1.0,0,0,https://github.com/MAlba124/profluens,Element registry and launch syntax for profluens
+2026-12-09T10:48:29.563935Z,birdsms,0.1.0,0,0,https://github.com/exasms/birdsms-rust,"Async Rust client for the Bird (bird.com) SMS and Voice APIs, with webhook signature verification"
+2026-12-09T10:49:52.829323Z,profluens-audio,0.1.0,0,0,https://github.com/MAlba124/profluens,Audio extension to profluens
+2026-12-09T10:49:53.803853Z,profluens-core-elements,0.1.0,0,0,https://github.com/MAlba124/profluens,Core elements for profluens
+2026-12-09T10:50:01.249943Z,bald-input-note,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T10:53:40.223054Z,acop-devin,0.2.1,0,0,https://github.com/Unka-Malloc/Agent-Context-Operators,Read-only ACOP codec and indexed catalog for Devin CLI SQLite sessions.
+2026-12-09T10:53:53.512843Z,acop-factory,0.2.1,0,0,https://github.com/Unka-Malloc/Agent-Context-Operators,"ACOP codec for Factory session transcripts: browse, decode, encode, redact and import."
+2026-12-09T10:54:19.52891Z,dreamvm-bif-stdlib,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Erlang, stdlib, lists, maps, binary, unicode, math, re, zlib, asn1, and JSON BIF implementations for DREAM"
+2026-12-09T10:54:22.373257Z,jeffersongoncalves-laravel-rust-sso-server,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-sso-server,"SSO server for Laravel for Rust: OAuth2 authorization code + PKCE, RS256 access tokens with rotating keys and JWKS, signed userinfo, single logout webhooks"
+2026-12-09T10:55:03.275133Z,viso-view,0.1.0,0,0,https://github.com/visoui/viso,The runtime of a compiled Viso view.
+2026-12-09T10:55:41.688045Z,egress-guard,0.1.0,0,0,https://github.com/notzenco/egress-guard,"SSRF protection: decide whether an outbound request may reach a destination, and enforce it at connect time"
+2026-12-09T10:55:46.326257Z,cortexa-aws-sagemaker-geospatial,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-GEOSPATIAL service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T10:55:56.52801Z,datashader-core,0.1.0,0,0,https://github.com/philippjfr/datashader-rs,"Datashader's 2D point aggregation (count, sum, mean, min, max, count_cat) in pure Rust"
+2026-12-09T10:56:14.688794Z,laranative-plugin-video,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's video plugin: videos in native screens. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T10:56:31.038683Z,profluens-reactor,0.1.0,0,0,https://github.com/MAlba124/profluens,I/O backend for profluens
+2026-12-09T10:58:38.330959Z,jian-host-web,0.1.1,0,0,https://github.com/zseven-w/jian,Pure-Rust WebGPU/WebGL2 web host for Jian
+2026-12-09T11:03:03.638165Z,openscenario-cli,0.8.0,0,0,https://github.com/RI-SE/openscenario-rs,Command-line tools to inspect and validate OpenSCENARIO files
+2026-12-09T11:04:17.109614Z,dreamvm-core-actor,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Actor state, mailboxes, timers, and port drivers for the DREAM runtime"
+2026-12-09T11:04:22.735574Z,jeffersongoncalves-laravel-rust-stripe,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-stripe,"Stripe API client for Laravel for Rust: customers, subscriptions, products, prices, Checkout, billing portal, invoices, payment intents, events and webhook signature verification"
+2026-12-09T11:05:36.049094Z,solid-engine-spsc,1.2.0,0,0,https://github.com/nicolasva/solid-engine,"Primitive SPSC interne (G3-b1, copie octet pour octet de g3b1_spsc) : expérimentale, activée seulement par SOLID_ENGINE_SPSC"
+2026-12-09T11:05:48.265416Z,cortexa-aws-sagemaker-inference-router-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-INFERENCE-ROUTER-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T11:06:12.429707Z,laranative-runtime,0.1.0,0,0,https://github.com/stackrats/laranative,"Runs a Laravel application inside a native app with no server or open port, and serves it to the LaraNative Dev app. Laravel Rust first; other frameworks plug in through its backend boundary."
+2026-12-09T11:07:03.785654Z,winman,0.1.2,0,0,,"man for Windows (and everywhere): find and view man pages, Markdown, HTML and text docs from one central folder, with fruity colors"
+2026-12-09T11:10:27.447592Z,jian-scene,0.1.1,0,0,https://github.com/zseven-w/jian,"Jian render scene: laid-out node tree, hit testing, and path geometry."
+2026-12-09T11:10:28.889781Z,jian-ui,0.1.1,0,0,https://github.com/zseven-w/jian,"GPUI-style pure-Rust UI framework for Jian, OpenPencil, and Zode with embedded OpDslView"
+2026-12-09T11:14:17.587599Z,dreamvm-embedded-bundles,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Build-time embedded OTP and Elixir runtime archives and pinned toolchain metadata for DREAM
+2026-12-09T11:14:19.841962Z,laravel-rust-disposable-domains-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-disposable-domains,"Rust port of propaganistas/laravel-disposable-email: disposable email domain matching with updatable domain lists, whitelist, blacklist and optional MX inspection. No framework dependency. Community…"
+2026-12-09T11:14:22.512415Z,jeffersongoncalves-laravel-rust-teams,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-teams,"Teams for Laravel for Rust: personal teams, memberships, invitations and a current team per user"
+2026-12-09T11:14:24.198395Z,laravel-rust-disposable-domains,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-disposable-domains,"Rust port of propaganistas/laravel-disposable-email: disposable email domain validator with updatable domain lists, whitelist/blacklist support, and optional MX record inspection. Community package,…"
+2026-12-09T11:15:45.106773Z,cortexa-aws-sagemaker-metrics,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-METRICS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T11:16:12.867793Z,laranative-cli,0.1.0,0,0,https://github.com/stackrats/laranative,LaraNative from the terminal: the same engine any LaraNative client drives.
+2026-12-09T11:20:57.548078Z,gustcss,0.1.0,0,0,https://jump.frankmayer.dev/r/gustcss,"Tailwind CSS v4 compiler in pure Rust, for build scripts without a JavaScript runtime"
+2026-12-09T11:21:58.24037Z,jian,0.1.1,0,0,https://github.com/zseven-w/jian,Command-line toolchain for the Jian runtime (.op files)
