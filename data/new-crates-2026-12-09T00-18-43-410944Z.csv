@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-08T23:20:03.623095Z,bald-layout-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T23:21:19.265044Z,reyin-transport-usb,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,USB printer transport for Reyin.
+2026-12-08T23:21:33.146081Z,fsspec_redis,0.1.0,0,0,https://github.com/1kbgz/fsspec-redis,Redis keys and streams through fsspec
+2026-12-08T23:22:52.836284Z,observed_arty,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/observed_arty,Integrates Observed sinks with the Arty runtime.
+2026-12-08T23:23:06.75268Z,carbyne-storage,0.1.0,0,0,https://github.com/jcalabro/carbyne,Crash-safe sector-aligned CRC32C hash-chained RecordLog/WAL and atomic checkpointing engine
+2026-12-08T23:23:15.856678Z,fieldr,0.1.0,0,0,https://github.com/ml-rust/fieldr,"Pure-Rust, runtime-agnostic industrial OT protocol codecs: Modbus TCP/RTU, Siemens S7 (S7comm), PLC PDU register coalescing, VTQ samples, and SBO wire frames"
+2026-12-08T23:23:28.690407Z,scadar-core,0.1.0,0,0,https://github.com/ml-rust/scadar,"Deterministic SCADA core: VTQ Current Value Table, versioned YAML/JSON tag catalog, ISA-18.2 alarm state machine, and two-tier bounded ingest policy"
+2026-12-08T23:23:38.793142Z,scadar-store,0.1.0,0,0,https://github.com/ml-rust/scadar,Tier-1 embedded SQLite historian and audit store with Swinging Door Trending (SDT) compression
+2026-12-08T23:23:41.093969Z,scadar-hmi,0.1.0,0,0,https://github.com/ml-rust/scadar,Browser-first SCADA HMI contract: SVG data-tag/data-bind/data-faceplate validator and 13-byte binary WebSocket delta codec
+2026-12-08T23:23:55.981145Z,procr,0.1.0,0,0,https://github.com/ml-rust/procr,"Pure-Rust process engineering and wastewater simulation solver on CPU, CUDA, and WebGPU: IWA ASM1 activated sludge kinetics, Takacs 1D clarifier settling, and aeration oxygen transfer"
+2026-12-08T23:24:26.906917Z,jeffersongoncalves-laravel-rust-lgpd-consent,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-consent,"LGPD consent for Laravel for Rust: append-only consent ledger, a banner endpoint for visitors and users, and claiming a visitor's choices at login"
+2026-12-08T23:24:31.126918Z,oxreact-native-macros,0.5.1,0,0,https://github.com/project-oxreact/oxreact,The #[export] and handlers! macros of oxreact-native
+2026-12-08T23:24:49.968477Z,oxreact-native,0.5.1,0,0,https://github.com/project-oxreact/oxreact,Native modules for Oxreact apps: Rust commands and events that JavaScript calls by name
+2026-12-08T23:26:05.330269Z,valhalla-meili,0.1.0,0,0,https://github.com/wearekesk/valhalla,Map matching for the Valhalla routing engine
+2026-12-08T23:26:08.716838Z,quack-rs-tools,0.21.0,0,0,https://github.com/tomtom215/quack-rs,"Validation, scaffolding, testing harnesses, and metadata CLI tools for quack-rs DuckDB extensions"
+2026-12-08T23:26:51.375247Z,periplus,0.1.0,0,0,https://github.com/merely-made/eidetic,"A generic content-addressed container graph: Graph<N, E> on petgraph with capability traits, default Container/Relation payloads, an event-sourced edit spine over muniment journals, typed node facets…"
+2026-12-08T23:28:26.059961Z,wgpu-dsl-macros,0.1.0,0,0,https://github.com/melito/wgpu-dsl,"Derive proc-macros (GpuData, GpuLayout) for wgpu-dsl."
+2026-12-08T23:28:58.480719Z,wgpu-dsl,0.1.0,0,0,https://github.com/melito/wgpu-dsl,"A declarative domain-specific language and compiler for WebGPU pipelines, dual-sided variables, and render passes."
+2026-12-08T23:28:59.031565Z,clothoid-rust,0.1.0,0,0,https://github.com/AlexandreBinninger/clothoid-rust,Native Rust port of Enrico Bertolazzi and Marco Frego’s Clothoids library
+2026-12-08T23:30:09.092413Z,bald-layout-script-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T23:31:34.147925Z,reyin,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Reyin facade crate: the public Rust API.
+2026-12-08T23:33:33.212655Z,carbyne-http,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Zero-heap, anti-smuggling HTTP/1.0, HTTP/1.1, and HTTP/2 (RFC 9110/9112/9113/7541) server, client, router, and semantics"
+2026-12-08T23:34:27.433431Z,jeffersongoncalves-laravel-rust-lgpd-dsar,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-dsar,"LGPD data subject requests (art. 18) for Laravel for Rust: open, verify, fulfil access/portability exports and erasure, 15-day deadline, overdue checks"
+2026-12-08T23:34:48.651268Z,convergent-rs,0.7.1,0,0,https://github.com/nogipx/convergent,"Composable CRDTs for offline-first applications, with collaborative text and Dart-compatible snapshots"
+2026-12-08T23:35:25.937669Z,laravel-payments,0.1.0,0,0,https://github.com/sadorect/laravel-payments,One payments API for Laravel Rust over Paystack and Flutterwave.
+2026-12-08T23:36:24.831531Z,valhalla-mjolnir,0.1.0,0,0,https://github.com/wearekesk/valhalla,Tile builder for the Valhalla routing engine
+2026-12-08T23:37:29.575728Z,clione_terminal,0.1.10,0,0,https://github.com/kazanefu/clione,A terminal module for the Clione game engine
+2026-12-08T23:39:18.607237Z,scadar,0.1.0,0,0,https://github.com/ml-rust/scadar,"Pure-Rust open-source SCADA runtime, ISA-18.2 alarm engine, cryptographic WORM audit chain, embedded SQLite historian (SDT), and browser-first ISA-101 HMI"
+2026-12-08T23:40:01.794449Z,bald-layout-version-checks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T23:41:49.544867Z,reyin-cli,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Reyin command-line interface.
+2026-12-08T23:43:54.538639Z,carbyne-sim,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Single-seeded deterministic simulation engine, fault injection, Swarm runner, and carbyne_sim CLI"
+2026-12-08T23:44:08.484695Z,containerproxy,0.1.0,0,0,https://github.com/trueopenseat/containerproxy-rs,Starts the containers of an app definition and proxies HTTP and WebSocket traffic into them.
+2026-12-08T23:44:25.807383Z,jeffersongoncalves-laravel-rust-lgpd-incidents,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents,"LGPD security incidents (art. 48, Res. CD/ANPD 15/2024) for Laravel for Rust: register, assess risk, ANPD and data subject notices within 3 business days, partial notice complements, overdue checks"
+2026-12-08T23:44:39.780074Z,containerproxy-test,0.1.0,0,0,https://github.com/trueopenseat/containerproxy-rs,"An in-process container backend and gateway, for testing servers built on containerproxy."
+2026-12-08T23:44:49.544295Z,containerproxy-docker,0.1.0,0,0,https://github.com/trueopenseat/containerproxy-rs,The Docker backend of containerproxy: starts an app instance as a container through the Docker Engine API.
+2026-12-08T23:45:01.295449Z,containerproxy-kubernetes,0.1.0,0,0,https://github.com/trueopenseat/containerproxy-rs,The Kubernetes backend of containerproxy: starts an app instance as a pod with a service in front of it.
+2026-12-08T23:45:07.533533Z,containerproxy-sqlite,0.1.0,0,0,https://github.com/trueopenseat/containerproxy-rs,A SQLite state store for containerproxy: what the engine knows survives a restart of the server.
+2026-12-08T23:46:43.44334Z,valhalla-thor,0.1.0,0,0,https://github.com/wearekesk/valhalla,Pathfinding algorithms for the Valhalla routing engine
+2026-12-08T23:50:02.69969Z,bald-resolve-defsym,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-08T23:51:55.676116Z,reyin-raster,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Packed 1-bit raster payloads for the Reyin connector.
+2026-12-08T23:54:15.182118Z,carbyne,0.1.0,0,0,https://github.com/jcalabro/carbyne,"Umbrella facade for the carbyne freestanding no_std, no_main Rust core library workspace"
+2026-12-08T23:54:33.079613Z,jeffersongoncalves-laravel-rust-lgpd-minors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-minors,"Children and adolescents online (ECA Digital, Lei 15.211/2025) for Laravel for Rust: age assurance by band, guardian links, protective defaults, suspensions with appeal, adult-only and suspended-acco…"
+2026-12-08T23:56:45.07683Z,appproxy,0.1.0,0,0,https://github.com/trueopenseat/appproxy-rs,"Serves containerised data applications to signed-in users, one instance per user."
+2026-12-08T23:57:01.376357Z,valhalla-tyr,0.1.0,0,0,https://github.com/wearekesk/valhalla,Response serialization for the Valhalla routing engine
+2026-12-09T00:01:08.186848Z,pactbox-zk-ir,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Deterministic SSA zero-knowledge circuit IR, Pact lowerer, BN254 R1CS exporter, and ACIR JSON exporter"
+2026-12-09T00:01:09.898847Z,pactbox-verify,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Property checking of Pact modules: @model properties and invariants proved over SMT, counterexamples replayed in the VM"
+2026-12-09T00:01:18.876209Z,pactbox-accounts,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Coin accounts on a Chainweb network: balances across chains, creating, transferring (cross-chain as a resumable flow) and funding, as state machines a node client drives"
+2026-12-09T00:01:19.249984Z,pactbox-chainweb-indexer,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"An index of the canonical chain for explorers, wallets and dapps"
+2026-12-09T00:01:19.676814Z,pactbox-chainweb-store,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Chainweb node storage: headers, payloads, cut and branches, per-chain Pact state, and replay into them"
+2026-12-09T00:02:08.789951Z,reyin-connect,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,Connector to a remote Reyin print relay.
+2026-12-09T00:02:51.563289Z,purrdf-par,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-par; use the functional release
+2026-12-09T00:03:29.736351Z,purrdf-aes,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-aes; use the functional release
+2026-12-09T00:04:29.20419Z,jeffersongoncalves-laravel-rust-lgpd-records,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-records,"LGPD records of processing activities (art. 37) for Laravel for Rust: controller, DPO, activities joined with declared personal data, a ROPA command and a privacy policy page in English and Portuguese"
+2026-12-09T00:04:53.529091Z,pactbox-repl,0.1.1,0,0,https://github.com/salamaashoush/pactbox,"Pact's REPL: script loading, REPL-only natives, test results and a parallel test runner"
+2026-12-09T00:05:05.296743Z,appproxy-operator,0.1.0,0,0,https://github.com/trueopenseat/appproxy-rs,Deploys appproxy servers from AppProxy resources in a Kubernetes cluster.
+2026-12-09T00:07:14.271973Z,fms-core,0.9.0,0,0,https://github.com/hupe1980/fms,"The decision core of FMS, a § 14a EnWG Flexibilitätsmanagementsystem: feeder estimation, Mindestleistung floors, limits and a hash-chained evidence log, pure and deterministic"
+2026-12-09T00:07:15.152309Z,fms-events,0.9.0,0,0,https://github.com/hupe1980/fms,"The events of the FMS Flexibilitätsmanagementsystem: types, classifications, JSON Schemas and a CloudEvents envelope"
+2026-12-09T00:07:17.526645Z,fms-service,0.9.0,0,0,https://github.com/hupe1980/fms,"What a daemon beside the FMS Flexibilitätsmanagementsystem needs: secrets, Standard Webhooks, probes and OpenMetrics, an append-only inbox, an access gate, a clock, RFC 9457 problems, MCP and TLS 1.3"
+2026-12-09T00:07:22.985615Z,valhalla-rs,0.1.0,0,0,https://github.com/wearekesk/valhalla,Facade of the Valhalla routing engine: the module crates and the Actor (tyr::actor_t)
+2026-12-09T00:09:47.835912Z,geolang-geotiff-reader,0.1.0,0,0,https://github.com/GeoLang/geotiff-reader,"TIFF, BigTIFF, GeoTIFF and Cloud Optimized GeoTIFF reader with windowed reads over byte ranges"
+2026-12-09T00:09:50.392169Z,projicio-epsg-format,0.2.0,0,0,https://github.com/GeoLang/projicio,Binary layout of projicio's embedded EPSG metadata registry
+2026-12-09T00:10:10.46196Z,projicio-core,0.2.0,0,0,https://github.com/GeoLang/projicio,Pure-Rust coordinate reference system and map projection engine
+2026-12-09T00:10:28.403934Z,projicio-cli,0.2.0,0,0,https://github.com/GeoLang/projicio,CLI for the Projicio coordinate transformation library
+2026-12-09T00:10:29.119856Z,bald-resolve-extract-waiting,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T00:10:37.393714Z,bald-resolve-lazy-providers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T00:12:21.277074Z,reyin-editor-core,0.1.0-alpha.2,0,0,https://github.com/Ayni-Commons/reyin,"Editor state, command/undo model, resolve contract."
+2026-12-09T00:13:39.402438Z,vbf,0.0.1,0,0,https://github.com/verifiableformats/vbf-rust,"Reserved for the Rust library of the Verifiable Build Format (VBF), part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:13:43.308422Z,vbf-cli,0.0.1,0,0,https://github.com/verifiableformats/vbf-rust,"Reserved for the command line tool of the Verifiable Build Format (VBF), part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:13:47.158084Z,vf-verifier,0.0.1,0,0,https://github.com/verifiableformats/verifier,"Reserved for the Rust library of the Verifiable Formats verifier, part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:13:49.737783Z,vf-verifier-cli,0.0.1,0,0,https://github.com/verifiableformats/verifier,"Reserved for the command line tool of the Verifiable Formats verifier, part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:13:53.445406Z,verifiable-formats,0.0.1,0,0,https://github.com/verifiableformats,"Reserved for the package that pins the versions of the Verifiable Formats family that work together, part of the Verifiable Formats family. Not ready for use yet."
+2026-12-09T00:14:34.244742Z,jeffersongoncalves-laravel-rust-lgpd-retention,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-lgpd-retention,"LGPD retention (art. 15 and 16) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore"
+2026-12-09T00:14:50.880599Z,pactbox-lsp,0.1.1,0,0,https://github.com/salamaashoush/pactbox,Language server for the Pact smart contract language
+2026-12-09T00:17:41.78555Z,valhalla-service,0.1.0,0,0,https://github.com/wearekesk/valhalla,"The Valhalla HTTP service (valhalla_service), replacing prime_server"
+2026-12-09T00:17:44.112326Z,laravel-slack,0.1.0,0,0,https://github.com/riseno/laravel-slack,"Interactive Slack apps for Laravel Rust: slash commands, events, modals, shortcuts, App Home, OAuth and Socket Mode."
