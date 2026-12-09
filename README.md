@@ -8,55 +8,76 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 20:18 UTC
+## Latest list — 2026-12-09 21:21 UTC
 
-New crates published between 2026-12-09 19:20 UTC and 2026-12-09 20:18 UTC.
+New crates published between 2026-12-09 20:18 UTC and 2026-12-09 21:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-09T20-18-37-662223Z.csv)
+[Full CSV](data/new-crates-2026-12-09T21-21-33-521604Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-09 19:22:37 | [lplay](https://crates.io/crates/lplay) | 0.1.1 | 0 | Minimal hotkey-driven terminal audio player: cd into an album and press play |
-| 2026-12-09 19:24:02 | [laravel-clockwork](https://crates.io/crates/laravel-clockwork) | 0.1.0 | 0 | Clockwork for Laravel Rust: records each request's timing, database queries and… |
-| 2026-12-09 19:24:03 | [laravel-page-speed](https://crates.io/crates/laravel-page-speed) | 0.1.0 | 0 | Middleware that shrinks the HTML a Laravel Rust application sends: collapse whi… |
-| 2026-12-09 19:24:04 | [laravel-share](https://crates.io/crates/laravel-share) | 0.1.0 | 0 | Share links for Laravel Rust: WhatsApp, Telegram, Facebook, X, LinkedIn, Reddit… |
-| 2026-12-09 19:24:13 | [laravel-authentication-log](https://crates.io/crates/laravel-authentication-log) | 0.1.0 | 0 | Log logins, failed logins and logouts for Laravel Rust, notify users of sign-in… |
-| 2026-12-09 19:24:16 | [laravel-translatable-tables](https://crates.io/crates/laravel-translatable-tables) | 0.1.0 | 0 | Model translations for Laravel Rust, stored in a translations table per model w… |
-| 2026-12-09 19:24:34 | [laravel-mobile-pass](https://crates.io/crates/laravel-mobile-pass) | 0.1.0 | 0 | Apple Wallet and Google Wallet event tickets for Laravel Rust: build, deliver,… |
-| 2026-12-09 19:25:27 | [flight-host-audio-mixer](https://crates.io/crates/flight-host-audio-mixer) | 0.7.0 | 0 | Software audio mixer shared by Flight's native audio device hosts |
-| 2026-12-09 19:26:11 | [strata-raftlog-server](https://crates.io/crates/strata-raftlog-server) | 0.1.0 | 0 | Strata server and command-line client for a Raft-replicated log and KV store |
-| 2026-12-09 19:28:55 | [hasard-cyw43-pio](https://crates.io/crates/hasard-cyw43-pio) | 0.9.1 | 0 | RP2350 RISC-V PIO/SPI transport for the CYW43439 async Wi-Fi driver. |
-| 2026-12-09 19:29:38 | [mdplus](https://crates.io/crates/mdplus) | 0.1.1 | 0 | Markdown+ documents: GitHub-flavored Markdown with Obsidian's additions, read f… |
-| 2026-12-09 19:30:08 | [bald-layout-orphan-diagnostics](https://crates.io/crates/bald-layout-orphan-diagnostics) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 19:31:40 | [prism-platform](https://crates.io/crates/prism-platform) | 0.3.0 | 0 | PRISM UI platform layer: capability detection and native material hosting (AppK… |
-| 2026-12-09 19:31:41 | [prism-tokens](https://crates.io/crates/prism-tokens) | 0.3.0 | 0 | PRISM UI design tokens: color science (OKLCH, WCAG contrast), dynamic palettes,… |
-| 2026-12-09 19:31:43 | [prism-materials](https://crates.io/crates/prism-materials) | 0.3.0 | 0 | PRISM UI adaptive material engine: resolves semantic surface materials (Liquid… |
-| 2026-12-09 19:31:43 | [prism-motion](https://crates.io/crates/prism-motion) | 0.3.0 | 0 | PRISM UI motion engine: analytic springs, cubic-bezier curves, per-language mot… |
-| 2026-12-09 19:31:45 | [prism-components](https://crates.io/crates/prism-components) | 0.3.0 | 0 | PRISM UI components for GPUI: styled presentation over GPUI Kit behaviors (gpui… |
-| 2026-12-09 19:35:27 | [flight-host-cpal](https://crates.io/crates/flight-host-cpal) | 0.7.0 | 0 | cpal native audio playback capability provider for Flight |
-| 2026-12-09 19:36:51 | [strata-raftlog-sim](https://crates.io/crates/strata-raftlog-sim) | 0.1.0 | 0 | Seed-replayable fault simulator for a Raft-replicated log and KV store |
-| 2026-12-09 19:38:24 | [laravel-pdfmerger](https://crates.io/crates/laravel-pdfmerger) | 0.1.0 | 0 | Merge PDF files for Laravel Rust: whole documents or selected pages, from paths… |
-| 2026-12-09 19:38:27 | [entraid-token-extractor](https://crates.io/crates/entraid-token-extractor) | 0.1.0 | 0 | Extracts Microsoft Entra ID (Azure AD) access and refresh tokens from an MSAL b… |
-| 2026-12-09 19:38:53 | [hasard-usb-dfu](https://crates.io/crates/hasard-usb-dfu) | 0.3.2 | 0 | USB DFU 1.1 updates for RISC-V embedded firmware using hasard-boot. |
-| 2026-12-09 19:40:10 | [bald-layout-relax](https://crates.io/crates/bald-layout-relax) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 19:41:44 | [stillcode](https://crates.io/crates/stillcode) | 0.1.0 | 0 | Stillcode: a scannable circular code in the shape of the Stillpost mark. Encode… |
-| 2026-12-09 19:42:15 | [prism-ui](https://crates.io/crates/prism-ui) | 0.3.0 | 0 | PRISM UI: a native, adaptive design system for GPUI desktop apps (facade crate). |
-| 2026-12-09 19:45:05 | [astral-dotenv](https://crates.io/crates/astral-dotenv) | 0.0.0 | 0 | Placeholder release for astral-dotenv |
-| 2026-12-09 19:45:27 | [flight-scene2d-canvas](https://crates.io/crates/flight-scene2d-canvas) | 0.7.0 | 0 | Canvas 2D scene renderer: replays scene graph content into a host Canvas 2D con… |
-| 2026-12-09 19:49:05 | [docsin](https://crates.io/crates/docsin) | 0.1.0 | 0 | Deterministic documentation checks for your repo |
-| 2026-12-09 19:49:06 | [hasard-cli](https://crates.io/crates/hasard-cli) | 0.8.0 | 0 | Project generator for the Hasard embedded Rust ecosystem. |
-| 2026-12-09 19:50:09 | [bald-output-dyn-tables](https://crates.io/crates/bald-output-dyn-tables) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 19:52:29 | [sentry-laravel-rust](https://crates.io/crates/sentry-laravel-rust) | 0.1.0 | 0 | Report Laravel Rust errors to Sentry with request, user, context and job data,… |
-| 2026-12-09 19:53:29 | [riuku](https://crates.io/crates/riuku) | 0.0.1 | 0 | Riuku: an open, offline application for designing the built environment, made f… |
-| 2026-12-09 19:55:27 | [flight-host-canvas-gl](https://crates.io/crates/flight-host-canvas-gl) | 0.7.0 | 0 | Native canvas image host for GL: lends live native canvas surfaces as GL extern… |
-| 2026-12-09 19:59:04 | [kiri-plugin-sdk](https://crates.io/crates/kiri-plugin-sdk) | 0.1.0-alpha.1 | 0 | Rust SDK for building Kiri WebAssembly plugins |
-| 2026-12-09 20:01:16 | [bald-parallel-reads](https://crates.io/crates/bald-parallel-reads) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 20:04:42 | [latticrypt](https://crates.io/crates/latticrypt) | 0.1.0 | 0 | Starter program that prints the minute plus the second of the current time |
-| 2026-12-09 20:05:27 | [flight-host-video-gl](https://crates.io/crates/flight-host-video-gl) | 0.7.0 | 0 | Native Y4M video playback host producing GL external image sources |
-| 2026-12-09 20:08:23 | [bevy_infinite_props](https://crates.io/crates/bevy_infinite_props) | 1.0.0 | 0 | Bevy plugin for Infinite Props: seeded procedural pixel-art props generated at… |
-| 2026-12-09 20:12:48 | [hasard-ssd1306](https://crates.io/crates/hasard-ssd1306) | 0.8.2 | 0 | Async no_std SSD1306 I2C driver for RISC-V or Embassy on ARM. |
-| 2026-12-09 20:15:27 | [flight-effects-canvas](https://crates.io/crates/flight-effects-canvas) | 0.7.0 | 0 | Canvas 2D recipes for render effects: the CSS-filter and draw-op compositing pi… |
-| 2026-12-09 20:16:31 | [hasard-ssd1306-graphics](https://crates.io/crates/hasard-ssd1306-graphics) | 0.3.0 | 0 | no_std graphics primitives for SSD1306 OLED displays for Hasard RISC-V or Embas… |
+| 2026-12-09 20:20:17 | [hasard-ssd1306-3d](https://crates.io/crates/hasard-ssd1306-3d) | 0.3.0 | 0 | A no_std wireframe 3D engine for SSD1306 OLED displays with Hasard RISC-V or Em… |
+| 2026-12-09 20:22:52 | [tof400f-commands](https://crates.io/crates/tof400f-commands) | 0.1.0 | 0 | Typed Modbus RTU register commands of the TOF400F VL53L1X laser ranging module |
+| 2026-12-09 20:23:24 | [bald-output-gdb-inputs](https://crates.io/crates/bald-output-gdb-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 20:23:36 | [oxblade-minify](https://crates.io/crates/oxblade-minify) | 0.1.0 | 0 | Rust port of fahlisaputra/laravel-minify: minify HTML responses, inline CSS and… |
+| 2026-12-09 20:23:40 | [bald-plt-unwind](https://crates.io/crates/bald-plt-unwind) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 20:23:43 | [tof400f-ng](https://crates.io/crates/tof400f-ng) | 0.1.0 | 0 | Platform-agnostic no_std driver for the TOF400F VL53L1X laser ranging module: M… |
+| 2026-12-09 20:25:27 | [flight-host-canvas-wgpu](https://crates.io/crates/flight-host-canvas-wgpu) | 0.7.0 | 0 | Native canvas image host for WGPU: lends live native canvas surfaces as WGPU ex… |
+| 2026-12-09 20:25:33 | [fframes-srt-parser](https://crates.io/crates/fframes-srt-parser) | 1.4.4 | 0 | SubRip (.srt) subtitle parser for Rust |
+| 2026-12-09 20:30:03 | [bald-reloc](https://crates.io/crates/bald-reloc) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 20:30:50 | [scadar-server](https://crates.io/crates/scadar-server) | 0.5.0 | 0 | SCADA server configuration (versioned YAML schema, secret sources, catalog cros… |
+| 2026-12-09 20:31:57 | [sis](https://crates.io/crates/sis) | 1.0.0 | 0 | terminal UI for systemd units, timers, sockets and the journal |
+| 2026-12-09 20:33:11 | [rustyui-icons](https://crates.io/crates/rustyui-icons) | 0.1.0 | 0 | The Lucide icon set as compact path data, with no dependencies |
+| 2026-12-09 20:33:11 | [rustyui-layout](https://crates.io/crates/rustyui-layout) | 0.1.0 | 0 | A standalone, incremental flexbox layout engine with pluggable text measurement. |
+| 2026-12-09 20:33:12 | [rustyui-motion](https://crates.io/crates/rustyui-motion) | 0.1.0 | 0 | Interruptible spring physics, tweens, keyframes and gesture-driven animation pr… |
+| 2026-12-09 20:33:13 | [rustyui-render](https://crates.io/crates/rustyui-render) | 0.1.0 | 0 | GPU-accelerated 2D UI renderer on wgpu: SDF shapes, shadows, text via a glyph a… |
+| 2026-12-09 20:33:15 | [rustyui](https://crates.io/crates/rustyui) | 0.1.0 | 0 | Rusty UI: a fast, GPU-rendered UI toolkit with fine-grained signals, spring ani… |
+| 2026-12-09 20:33:51 | [hasard-ssd1306-physics](https://crates.io/crates/hasard-ssd1306-physics) | 0.7.0 | 0 | no_std 2D drawings of physical objects for SSD1306 128×64 OLED displays, with R… |
+| 2026-12-09 20:34:19 | [dagr](https://crates.io/crates/dagr) | 0.1.0 | 0 | A small, deterministic directed acyclic graph with the walks schedulers and cac… |
+| 2026-12-09 20:35:27 | [flight-host-image-wgpu](https://crates.io/crates/flight-host-image-wgpu) | 0.7.0 | 0 | Native HTTP PNG/JPEG image host producing immutable WGPU external image sources |
+| 2026-12-09 20:38:45 | [hasard-gc9a01](https://crates.io/crates/hasard-gc9a01) | 0.4.0 | 0 | Async no_std GC9A01 SPI display driver for embedded Rust, compatible with Hasar… |
+| 2026-12-09 20:40:09 | [bald-reloc-scan-loop](https://crates.io/crates/bald-reloc-scan-loop) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 20:42:37 | [blazing-xz](https://crates.io/crates/blazing-xz) | 0.1.0 | 0 | Fast decompression of .xz, .lzma and .lz data, in pure Rust |
+| 2026-12-09 20:45:27 | [flight-host-video-wgpu](https://crates.io/crates/flight-host-video-wgpu) | 0.7.0 | 0 | Native HTTP Y4M video playback host producing WGPU external image sources |
+| 2026-12-09 20:45:30 | [anthropic-wire-derive](https://crates.io/crates/anthropic-wire-derive) | 0.0.0 | 0 | This name is reserved. |
+| 2026-12-09 20:49:04 | [hasard-ssd1306-sprites](https://crates.io/crates/hasard-ssd1306-sprites) | 0.2.0 | 0 | Allocation-free RGB565 sprite conversion and drawing helpers for hasard-ssd1306 |
+| 2026-12-09 20:50:07 | [bald-reloc-scan-tls-rescan](https://crates.io/crates/bald-reloc-scan-tls-rescan) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 20:52:25 | [lemon_pdf_derive](https://crates.io/crates/lemon_pdf_derive) | 0.1.0 | 0 | Derive macros for the lemon_pdf crate. Not meant to be used on its own. |
+| 2026-12-09 20:52:31 | [lemon_pdf](https://crates.io/crates/lemon_pdf) | 0.1.0 | 0 | A low-level, typed writer for PDF documents: pages, fonts, images, shadings, ta… |
+| 2026-12-09 20:52:49 | [astod_agent](https://crates.io/crates/astod_agent) | 0.1.0-alpha.17 | 0 | Maypole remote agent on Veilid (MVP005): an app that holds no identity reaches… |
+| 2026-12-09 20:54:00 | [sockel-core](https://crates.io/crates/sockel-core) | 0.24.0 | 0 | The integration points of sockel: the traits and data a translation engine or a… |
+| 2026-12-09 20:54:43 | [turso-macros-azul](https://crates.io/crates/turso-macros-azul) | 0.7.4 | 0 | Azul fork of turso_macros 0.7.2: the extension derives generate no unmangled C… |
+| 2026-12-09 20:55:11 | [turso-ext-azul](https://crates.io/crates/turso-ext-azul) | 0.7.4 | 0 | Azul fork of turso_ext 0.7.2, built against turso-macros-azul (the extension de… |
+| 2026-12-09 20:55:23 | [turso-parser-azul](https://crates.io/crates/turso-parser-azul) | 0.7.4 | 0 | Azul fork of turso_parser 0.7.2, built against turso-macros-azul. |
+| 2026-12-09 20:55:27 | [flight-host-headless](https://crates.io/crates/flight-host-headless) | 0.7.0 | 0 | Windowless native host: a real wgpu device, an offscreen presentation surface a… |
+| 2026-12-09 20:55:41 | [nyxel-luna-core](https://crates.io/crates/nyxel-luna-core) | 4.0.3 | 0 | luna-core 4.0.3 (a pure-Rust Lua runtime by GOLIA K.K.) that also runs in a bro… |
+| 2026-12-09 20:56:11 | [turso-core-azul](https://crates.io/crates/turso-core-azul) | 0.7.4 | 0 | Azul fork of turso_core 0.7.2, built against turso-macros-azul, turso-ext-azul… |
+| 2026-12-09 20:57:46 | [turso-sync-engine-azul](https://crates.io/crates/turso-sync-engine-azul) | 0.7.4 | 0 | Azul fork of turso_sync_engine 0.7.2, built against turso-core-azul. |
+| 2026-12-09 20:59:35 | [catalan-dggs](https://crates.io/crates/catalan-dggs) | 0.5.0 | 0 | Catalan primal-dual discrete global grid system on the sphere: pentakis-dodecah… |
+| 2026-12-09 21:04:27 | [nyxel-lua](https://crates.io/crates/nyxel-lua) | 0.6.4 | 0 | Lua scripts for nyxel games: a whole game in Lua, or scripts beside the Rust co… |
+| 2026-12-09 21:04:30 | [picbook](https://crates.io/crates/picbook) | 0.1.0-alpha.0 | 0 | Minimal image and comic book viewer |
+| 2026-12-09 21:05:20 | [keri-exchange](https://crates.io/crates/keri-exchange) | 0.1.0 | 0 | KERI exchange messages: verifying, escrowing and keeping exn messages and handi… |
+| 2026-12-09 21:05:27 | [flight-host-winit](https://crates.io/crates/flight-host-winit) | 0.7.0 | 0 | winit 0.30 native window, input, screen and wgpu capability provider for Flight |
+| 2026-12-09 21:07:18 | [bald-pe-image-buf](https://crates.io/crates/bald-pe-image-buf) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-09 21:07:26 | [bytebraise-util](https://crates.io/crates/bytebraise-util) | 0.1.0 | 0 | Shared utilities for ByteBraise |
+| 2026-12-09 21:09:04 | [church-seal](https://crates.io/crates/church-seal) | 0.4.0 | 0 | A secure channel between named peers with no I/O of its own: identities, hybrid… |
+| 2026-12-09 21:09:19 | [outlayer-custody](https://crates.io/crates/outlayer-custody) | 0.1.0 | 0 | Agent On-chain custody: the bytes that are signed, and the rules that are pure.… |
+| 2026-12-09 21:13:40 | [bytebraise-datasmart](https://crates.io/crates/bytebraise-datasmart) | 0.1.0 | 0 | DataSmart for ByteBraise |
+| 2026-12-09 21:14:14 | [statamic](https://crates.io/crates/statamic) | 0.0.1 | 0 | Placeholder for the official Statamic Rust crate. |
+| 2026-12-09 21:15:23 | [hasard-ld2410](https://crates.io/crates/hasard-ld2410) | 0.2.0 | 0 | Async no_std LD2410C presence radar driver for the Hasard/Embassy-RP Rust ecosy… |
+| 2026-12-09 21:15:26 | [terraphim_lockfile](https://crates.io/crates/terraphim_lockfile) | 2.0.0 | 0 | Kernel-held cross-process (flock) singleton lease shared by the Terraphim orche… |
+| 2026-12-09 21:15:27 | [flight-host-sdl](https://crates.io/crates/flight-host-sdl) | 0.7.0 | 0 | SDL3 native window, input, GL and wgpu capability provider for Flight |
+| 2026-12-09 21:16:15 | [spice-netlist-syntax](https://crates.io/crates/spice-netlist-syntax) | 0.1.0 | 0 | Syntax layer (tokenizer, parser, IR, dialect detection) for Berkeley SPICE netl… |
+| 2026-12-09 21:19:27 | [ifpdf-blend](https://crates.io/crates/ifpdf-blend) | 0.3.0 | 0 | Transparency compositor for plates without knowledge of PDF: numbers, blend mod… |
+| 2026-12-09 21:19:31 | [ifpdf-cos](https://crates.io/crates/ifpdf-cos) | 0.3.0 | 0 | PDF parsing by ISO 32000: bytes, revision index, values |
+| 2026-12-09 21:19:39 | [ifpdf-freetype](https://crates.io/crates/ifpdf-freetype) | 0.3.0 | 0 | FreeType 2.15.0 facade: a face from memory, glyph, outline and monochrome raster |
+| 2026-12-09 21:19:42 | [ifpdf-host](https://crates.io/crates/ifpdf-host) | 0.3.0 | 0 | Machine information (physical memory, free space of a volume, peak process RSS)… |
+| 2026-12-09 21:19:48 | [ifpdf-icc](https://crates.io/crates/ifpdf-icc) | 0.3.0 | 0 | LittleCMS 2.19.1 facade: 16-bit ICC transforms |
+| 2026-12-09 21:19:55 | [xtop-plugin-api](https://crates.io/crates/xtop-plugin-api) | 0.1.1 | 0 | Shared plugin protocol types and host context for xtop |
+| 2026-12-09 21:20:07 | [xtop-widget-api](https://crates.io/crates/xtop-widget-api) | 0.1.1 | 0 | Widget renderer contract for xtop: read-only widget state and glyph styles |
+| 2026-12-09 21:20:13 | [xtop-effect-api](https://crates.io/crates/xtop-effect-api) | 0.1.1 | 0 | Shared effect protocol (animation frames) for xtop |
+| 2026-12-09 21:20:17 | [xtop-extension-api](https://crates.io/crates/xtop-extension-api) | 0.1.1 | 0 | Shared extension protocol (hooks) for xtop |
+| 2026-12-09 21:21:25 | [bald-resolve-extract-seed-inputs](https://crates.io/crates/bald-resolve-extract-seed-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

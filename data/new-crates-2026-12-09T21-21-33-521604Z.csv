@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T20:20:17.095295Z,hasard-ssd1306-3d,0.3.0,0,0,https://github.com/jorgeandrecastro/hasard-ssd1306-3d,A no_std wireframe 3D engine for SSD1306 OLED displays with Hasard RISC-V or Embassy ARM backends
+2026-12-09T20:22:52.211142Z,tof400f-commands,0.1.0,0,0,https://github.com/sunsided/tof400f,Typed Modbus RTU register commands of the TOF400F VL53L1X laser ranging module
+2026-12-09T20:23:24.156548Z,bald-output-gdb-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T20:23:36.736251Z,oxblade-minify,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-minify,"Rust port of fahlisaputra/laravel-minify: minify HTML responses, inline CSS and inline JS, and serve minified CSS and JS assets. Community package, not affiliated with Laravel."
+2026-12-09T20:23:40.900805Z,bald-plt-unwind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T20:23:43.867157Z,tof400f-ng,0.1.0,0,0,https://github.com/sunsided/tof400f,"Platform-agnostic no_std driver for the TOF400F VL53L1X laser ranging module: Modbus RTU over UART and the VL53L1X over I2C, blocking and async"
+2026-12-09T20:25:27.267528Z,flight-host-canvas-wgpu,0.7.0,0,0,https://github.com/flighthq/flight,Native canvas image host for WGPU: lends live native canvas surfaces as WGPU external image sources
+2026-12-09T20:25:33.49762Z,fframes-srt-parser,1.4.4,0,0,https://github.com/dmtrKovalenko/fframes,SubRip (.srt) subtitle parser for Rust
+2026-12-09T20:30:03.080856Z,bald-reloc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T20:30:50.139001Z,scadar-server,0.5.0,0,0,https://github.com/ml-rust/scadar,"SCADA server configuration (versioned YAML schema, secret sources, catalog cross-validation) and Modbus TCP and simulator field drivers"
+2026-12-09T20:31:57.042858Z,sis,1.0.0,0,0,https://code.kmein.de/sis,"terminal UI for systemd units, timers, sockets and the journal"
+2026-12-09T20:33:11.516724Z,rustyui-icons,0.1.0,0,0,,"The Lucide icon set as compact path data, with no dependencies"
+2026-12-09T20:33:11.990707Z,rustyui-layout,0.1.0,0,0,,"A standalone, incremental flexbox layout engine with pluggable text measurement."
+2026-12-09T20:33:12.30417Z,rustyui-motion,0.1.0,0,0,,"Interruptible spring physics, tweens, keyframes and gesture-driven animation primitives. no_std, pure, frame-loop agnostic."
+2026-12-09T20:33:13.428251Z,rustyui-render,0.1.0,0,0,,"GPU-accelerated 2D UI renderer on wgpu: SDF shapes, shadows, text via a glyph atlas, images, paths, clipping and diffed uploads."
+2026-12-09T20:33:15.155396Z,rustyui,0.1.0,0,0,,"Rusty UI: a fast, GPU-rendered UI toolkit with fine-grained signals, spring animation, 2,180 Lucide icons and 100+ widgets."
+2026-12-09T20:33:51.347262Z,hasard-ssd1306-physics,0.7.0,0,0,https://github.com/jorgeandrecastro/hasard-ssd1306-physics,"no_std 2D drawings of physical objects for SSD1306 128×64 OLED displays, with RISC-V and ARM support"
+2026-12-09T20:34:19.116094Z,dagr,0.1.0,0,0,https://github.com/binado/dagr,"A small, deterministic directed acyclic graph with the walks schedulers and caches need."
+2026-12-09T20:35:27.679619Z,flight-host-image-wgpu,0.7.0,0,0,https://github.com/flighthq/flight,Native HTTP PNG/JPEG image host producing immutable WGPU external image sources
+2026-12-09T20:38:45.389016Z,hasard-gc9a01,0.4.0,0,0,https://github.com/jorgeandrecastro/hasard-gc9a01,"Async no_std GC9A01 SPI display driver for embedded Rust, compatible with Hasard and Embassy."
+2026-12-09T20:40:09.939762Z,bald-reloc-scan-loop,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T20:42:37.880319Z,blazing-xz,0.1.0,0,0,https://github.com/OlivierBeq/blazing-xz,"Fast decompression of .xz, .lzma and .lz data, in pure Rust"
+2026-12-09T20:45:27.224052Z,flight-host-video-wgpu,0.7.0,0,0,https://github.com/flighthq/flight,Native HTTP Y4M video playback host producing WGPU external image sources
+2026-12-09T20:45:30.940601Z,anthropic-wire-derive,0.0.0,0,0,,This name is reserved.
+2026-12-09T20:49:04.349508Z,hasard-ssd1306-sprites,0.2.0,0,0,https://github.com/jorgeandrecastro/hasard-ssd1306-sprites,Allocation-free RGB565 sprite conversion and drawing helpers for hasard-ssd1306
+2026-12-09T20:50:07.576192Z,bald-reloc-scan-tls-rescan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T20:52:25.743006Z,lemon_pdf_derive,0.1.0,0,0,https://github.com/manuel-rhdt/lemon_pdf,Derive macros for the lemon_pdf crate. Not meant to be used on its own.
+2026-12-09T20:52:31.721248Z,lemon_pdf,0.1.0,0,0,https://github.com/manuel-rhdt/lemon_pdf,"A low-level, typed writer for PDF documents: pages, fonts, images, shadings, tagged structure and PDF/A building blocks."
+2026-12-09T20:52:49.01434Z,astod_agent,0.1.0-alpha.17,0,0,https://gitlab.com/astod/maypole_astod,Maypole remote agent on Veilid (MVP005): an app that holds no identity reaches the user's identity on another device. Experimental
+2026-12-09T20:54:00.373897Z,sockel-core,0.24.0,0,0,https://github.com/udoprog/sockel,The integration points of sockel: the traits and data a translation engine or a manual implements to plug into sockel's components.
+2026-12-09T20:54:43.969467Z,turso-macros-azul,0.7.4,0,0,https://github.com/tursodatabase/turso,"Azul fork of turso_macros 0.7.2: the extension derives generate no unmangled C symbols unless the feature `export-symbols` is on, so two copies of a crate that compiles an extension into itself link…"
+2026-12-09T20:55:11.235258Z,turso-ext-azul,0.7.4,0,0,https://github.com/tursodatabase/turso,"Azul fork of turso_ext 0.7.2, built against turso-macros-azul (the extension derives define no unmangled C symbols)."
+2026-12-09T20:55:23.208364Z,turso-parser-azul,0.7.4,0,0,https://github.com/tursodatabase/turso,"Azul fork of turso_parser 0.7.2, built against turso-macros-azul."
+2026-12-09T20:55:27.988678Z,flight-host-headless,0.7.0,0,0,https://github.com/flighthq/flight,"Windowless native host: a real wgpu device, an offscreen presentation surface and pixel read-back through the SDK's own capture path"
+2026-12-09T20:55:41.680338Z,nyxel-luna-core,4.0.3,0,0,https://github.com/elawbek/nyxel,luna-core 4.0.3 (a pure-Rust Lua runtime by GOLIA K.K.) that also runs in a browser: the Lua of nyxel-lua
+2026-12-09T20:56:11.955213Z,turso-core-azul,0.7.4,0,0,https://github.com/tursodatabase/turso,"Azul fork of turso_core 0.7.2, built against turso-macros-azul, turso-ext-azul and turso-parser-azul: the extensions compiled into the engine define no unmangled C symbols, so two copies of it link i…"
+2026-12-09T20:57:46.575115Z,turso-sync-engine-azul,0.7.4,0,0,https://github.com/tursodatabase/turso,"Azul fork of turso_sync_engine 0.7.2, built against turso-core-azul."
+2026-12-09T20:59:35.297082Z,catalan-dggs,0.5.0,0,0,https://github.com/ChiranjibChaudhuri/catalan-primal-dual-grid,"Catalan primal-dual discrete global grid system on the sphere: pentakis-dodecahedron-based Voronoi zones with level-independent area bounds, apertures 3/4/7/13, conservative transfer and mbd CLI"
+2026-12-09T21:04:27.802707Z,nyxel-lua,0.6.4,0,0,https://github.com/elawbek/nyxel,"Lua scripts for nyxel games: a whole game in Lua, or scripts beside the Rust code"
+2026-12-09T21:04:30.124195Z,picbook,0.1.0-alpha.0,0,0,https://github.com/deadnews/picbook,Minimal image and comic book viewer
+2026-12-09T21:05:20.000153Z,keri-exchange,0.1.0,0,0,https://github.com/AABelkhiria/keri-kel,"KERI exchange messages: verifying, escrowing and keeping exn messages and handing them to route handlers"
+2026-12-09T21:05:27.687162Z,flight-host-winit,0.7.0,0,0,https://github.com/flighthq/flight,"winit 0.30 native window, input, screen and wgpu capability provider for Flight"
+2026-12-09T21:07:18.385236Z,bald-pe-image-buf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T21:07:26.610345Z,bytebraise-util,0.1.0,0,0,https://github.com/Agilent/bytebraise,Shared utilities for ByteBraise
+2026-12-09T21:09:04.736357Z,church-seal,0.4.0,0,0,https://github.com/sorinirimies/church,"A secure channel between named peers with no I/O of its own: identities, hybrid post-quantum key agreement (X25519 + ML-KEM-768), a key per message (forward secrecy), replay protection. Bytes in, byt…"
+2026-12-09T21:09:19.043678Z,outlayer-custody,0.1.0,0,0,https://github.com/out-layer/shared-tee-helpers,"Agent On-chain custody: the bytes that are signed, and the rules that are pure. No I/O."
+2026-12-09T21:13:40.543433Z,bytebraise-datasmart,0.1.0,0,0,https://github.com/Agilent/bytebraise,DataSmart for ByteBraise
+2026-12-09T21:14:14.404473Z,statamic,0.0.1,0,0,,Placeholder for the official Statamic Rust crate.
+2026-12-09T21:15:23.679246Z,hasard-ld2410,0.2.0,0,0,https://github.com/jorgeandrecastro/hasard-ld2410,Async no_std LD2410C presence radar driver for the Hasard/Embassy-RP Rust ecosystem (not related to Hazard3)
+2026-12-09T21:15:26.330747Z,terraphim_lockfile,2.0.0,0,0,https://git.terraphim.cloud/terraphim/terraphim-agents,Kernel-held cross-process (flock) singleton lease shared by the Terraphim orchestrator and merge-coordinator
+2026-12-09T21:15:27.784065Z,flight-host-sdl,0.7.0,0,0,https://github.com/flighthq/flight,"SDL3 native window, input, GL and wgpu capability provider for Flight"
+2026-12-09T21:16:15.372836Z,spice-netlist-syntax,0.1.0,0,0,https://github.com/smprather/spice-netlist-syntax,"Syntax layer (tokenizer, parser, IR, dialect detection) for Berkeley SPICE netlists"
+2026-12-09T21:19:27.80444Z,ifpdf-blend,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Transparency compositor for plates without knowledge of PDF: numbers, blend modes, groups, soft masks, overprint, output to plates"
+2026-12-09T21:19:31.886268Z,ifpdf-cos,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF parsing by ISO 32000: bytes, revision index, values"
+2026-12-09T21:19:39.618001Z,ifpdf-freetype,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"FreeType 2.15.0 facade: a face from memory, glyph, outline and monochrome raster"
+2026-12-09T21:19:42.629349Z,ifpdf-host,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Machine information (physical memory, free space of a volume, peak process RSS), run resources, output file name and the sink of engine outputs"
+2026-12-09T21:19:48.355824Z,ifpdf-icc,0.3.0,0,0,https://github.com/fisyuk/if-pdf,LittleCMS 2.19.1 facade: 16-bit ICC transforms
+2026-12-09T21:19:55.794841Z,xtop-plugin-api,0.1.1,0,0,https://github.com/xtop-cli/api,Shared plugin protocol types and host context for xtop
+2026-12-09T21:20:07.682575Z,xtop-widget-api,0.1.1,0,0,https://github.com/xtop-cli/api,Widget renderer contract for xtop: read-only widget state and glyph styles
+2026-12-09T21:20:13.161337Z,xtop-effect-api,0.1.1,0,0,https://github.com/xtop-cli/api,Shared effect protocol (animation frames) for xtop
+2026-12-09T21:20:17.23361Z,xtop-extension-api,0.1.1,0,0,https://github.com/xtop-cli/api,Shared extension protocol (hooks) for xtop
+2026-12-09T21:21:25.038604Z,bald-resolve-extract-seed-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
