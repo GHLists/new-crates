@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T11:22:16.546253Z,mmbt,0.1.0,0,0,https://github.com/ARU-life-sciences/mmbt,"A minimal, fast interval toolkit with bedtools-identical output, and its parsers as a library."
+2026-12-09T11:24:18.199884Z,dreamvm-bif-io,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Filesystem, networking, os_mon, and Erlang port BIF implementations for DREAM"
+2026-12-09T11:24:22.455653Z,jeffersongoncalves-laravel-rust-telegram-logger,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-telegram-logger,"Send Laravel for Rust logs to Telegram: grouping, deduplication, rate limiting, redaction, forum topics, background delivery"
+2026-12-09T11:25:46.492138Z,cortexa-aws-sagemaker-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T11:28:04.312058Z,rblx-cli,0.1.0,0,0,,Command-line tool for looking up Roblox users
+2026-12-09T11:29:21.808754Z,profluens-subparse,0.1.0,0,0,https://github.com/MAlba124/profluens,Text subtitle parsers for profluens
+2026-12-09T11:29:22.675979Z,profluens-video,0.1.0,0,0,https://github.com/MAlba124/profluens,Video extension to profluens
+2026-12-09T11:29:31.234019Z,numconv,0.1.0,0,0,https://github.com/huanglian666/numconv,"A small CLI for converting unsigned 128-bit integers between decimal, binary, octal, and hexadecimal"
+2026-12-09T11:29:58.477911Z,profluens-codec-parsers,0.1.0,0,0,https://github.com/MAlba124/profluens,Codec header parsers for profluens
+2026-12-09T11:31:38.367039Z,dopesheet-core,0.1.0,0,0,https://github.com/Latias94/dopesheet,"Zero-allocation, no_std + alloc headless sequencer, dope sheet, and F-Curve kernel"
+2026-12-09T11:32:04.383144Z,dopesheet,0.1.0,0,0,https://github.com/Latias94/dopesheet,"Headless nonlinear timeline sequencer, dope sheet, and F-Curve engine facade"
+2026-12-09T11:33:02.001526Z,dopesheet-ffi,0.1.0,0,0,https://github.com/Latias94/dopesheet,C99 ABI for Dopesheet timeline documents and batch evaluation
+2026-12-09T11:33:18.405737Z,jian-kit,0.1.1,0,0,https://github.com/zseven-w/jian,"25 core GPUI-style pure-Rust UI components on jian-ui, jian-a11y, and jian-text"
+2026-12-09T11:33:24.564784Z,dopesheet-egui,0.1.0,0,0,https://github.com/Latias94/dopesheet,"egui painter and interactive timeline, dope sheet, and F-Curve widgets for dopesheet"
+2026-12-09T11:34:15.754933Z,dreamvm-cluster,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Plaintext, TLS, and multi-stream QUIC Erlang distribution, node coordination, and EPMD leasing for DREAM"
+2026-12-09T11:34:18.339795Z,solti-control,0.0.10,0,0,https://github.com/soltiHQ/sdk,Agent-side pull client of the Podium control plane for the Solti SDK.
+2026-12-09T11:34:24.125488Z,jeffersongoncalves-laravel-rust-tiktok-ads,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-tiktok-ads,"TikTok Marketing API client for Laravel for Rust: advertisers, campaigns, ad groups, reports, audiences"
+2026-12-09T11:35:01.716333Z,dopesheet-imgui,0.1.0,0,0,https://github.com/Latias94/dopesheet,Dear ImGui renderer and interactive timeline widget adapter for dopesheet
+2026-12-09T11:35:02.072595Z,sedes-sed,0.3.0,0,0,https://github.com/jasisz/sedes,"A fast sed: output byte-identical to GNU sed 4.10 (C locale), or a loud refusal"
+2026-12-09T11:35:18.206365Z,laravel-socialite-bitbucket,0.1.0,0,0,https://github.com/riseno/laravel-socialite-bitbucket,Bitbucket Cloud sign-in for Laravel Rust social login.
+2026-12-09T11:35:47.909288Z,cortexa-aws-sagemaker-runtime-http2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-RUNTIME-HTTP2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T11:36:08.4263Z,profluens-containers,0.1.0,0,0,https://github.com/MAlba124/profluens,Container muxers and demuxers for profluens
+2026-12-09T11:36:19.255993Z,bald-layout-assign-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T11:36:29.712477Z,bald-layout-bin-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T11:36:37.552177Z,bald-layout-bin-sframe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T11:36:47.002422Z,bald-layout-dyn-gnu-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T11:40:02.763249Z,bald-layout-dyn-init,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T11:43:57.797873Z,sunspec-kit,0.0.1,0,0,https://github.com/hupe1980/sunspec-kit,"SunSpec information models for Rust, sans-I/O: device discovery, model decoding with scale factors, and DER controls for inverters, batteries and meters"
+2026-12-09T11:44:17.425844Z,dreamvm-core-exec,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,BEAM bytecode interpreter and actor scheduler for DREAM
+2026-12-09T11:44:22.423081Z,jeffersongoncalves-laravel-rust-tolt,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-tolt,"Tolt affiliate API client (partners, links, commissions, transactions) for Laravel for Rust."
+2026-12-09T11:44:28.707851Z,dopesheet-wasm,0.1.0,0,0,https://github.com/Latias94/dopesheet,WebAssembly bindings for the Dopesheet timeline studio
+2026-12-09T11:44:42.705916Z,jian-gallery,0.1.1,0,0,https://github.com/zseven-w/jian,"7-platform interactive Gallery 2.0 showcase for jian-ui, jian-kit, and embedded OpDslView"
+2026-12-09T11:45:49.618526Z,cortexa-aws-sagemakerjobruntime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKERJOBRUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T11:46:56.879488Z,profluens-probe,0.1.0,0,0,https://github.com/MAlba124/profluens,Media file probing for profluens
+2026-12-09T11:48:39.442399Z,wxkit,0.7.0,0,0,https://github.com/liusheng22/wxkit,"Read and audit WeChat 4.x local databases offline: chats, messages, attachments and articles, with a strict read-only guarantee"
+2026-12-09T11:50:05.865148Z,bald-layout-dyn-strings,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T11:51:32.624229Z,rustle-sync,0.1.0-alpha.0,0,0,,Early Rustle Sync port scaffold; no file synchronization yet
+2026-12-09T11:51:38.218701Z,nightside-core,0.1.0-rc.1,0,0,https://github.com/starside-io/nightside,"The Nightside protocol core: seal, open, chunks and signed descriptors over deterministic CBOR. No I/O, no_std."
+2026-12-09T11:51:41.588343Z,nightside-protocol,0.1.0-rc.1,0,0,https://github.com/starside-io/nightside,"The Nightside sealed drop protocol for Rust apps. Imported as nightside, with features that pick the parts."
+2026-12-09T11:51:44.041023Z,nightside-carriers,0.1.0-rc.1,0,0,https://github.com/starside-io/nightside,"Nightside carriers: the HTTP carrier rules, drop request handler and client, with no I/O."
+2026-12-09T11:51:54.77366Z,nightside-drop,0.1.0-rc.1,0,0,https://github.com/starside-io/nightside,The Nightside drop server: a self-hosted HTTP carrier drop on the standard library with a folder store.
+2026-12-09T11:52:08.294975Z,nightside-cli,0.1.0-rc.1,0,0,https://github.com/starside-io/nightside,"The nightside command line: keys, descriptors, seal, open, send, inbox and inspect."
+2026-12-09T11:54:18.190575Z,dreamvm-fiber,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Stackful Rust process fibers integrated with DREAM's scheduler
+2026-12-09T11:54:22.358033Z,jeffersongoncalves-laravel-rust-topic-normalizer,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-topic-normalizer,Normalize free-form tags into unique GitHub-style topic slugs in Laravel for Rust
+2026-12-09T11:54:58.332053Z,pasion-frontend,1.8.0,0,0,https://github.com/meldry-com/pasion/,Web interface for Pasion
+2026-12-09T11:54:59.476696Z,pasion-i18n,1.8.0,0,0,https://github.com/meldry-com/pasion/,Internationalization support for Pasion
+2026-12-09T11:55:00.575675Z,pasion-i18n-scan,1.8.0,0,0,https://github.com/meldry-com/pasion/,Translation key scanner for Pasion
+2026-12-09T11:55:01.65334Z,pasion-iana,1.8.0,0,0,https://github.com/meldry-com/pasion/,IANA registry data for JOSE and OAuth 2.0
+2026-12-09T11:55:02.42319Z,pasion-matrix,1.8.0,0,0,https://github.com/meldry-com/pasion/,Matrix integration interfaces for Pasion
+2026-12-09T11:55:39.451062Z,profluens-tags,0.1.0,0,0,https://github.com/MAlba124/profluens,Media tag and metadata reader for profluens
+2026-12-09T11:55:47.507899Z,cortexa-aws-sagemakertrainingsessionruntime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKERTRAININGSESSIONRUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:00:10.153146Z,bald-driver-options-trie,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T12:00:32.868376Z,puskach,0.2.1,0,0,https://github.com/v1grom/puskach,Universal launcher and updater for SMB-deployed apps
+2026-12-09T12:01:06.982872Z,tokio-singleflight,0.1.0,0,0,https://github.com/Itsusinn/tokio-singleflight,Coalesce concurrent async work by key with cancellation-safe handoff
+2026-12-09T12:01:25.10634Z,pasion-jose,1.8.0,0,0,https://github.com/meldry-com/pasion/,JSON Object Signing and Encryption (JWT & co) utilities
+2026-12-09T12:03:27.188048Z,solovaykitaev,0.1.0,0,0,https://github.com/kadsendino/solovaykitaev,An Implementation of the Solovay-Kitaev Algorithm in Rust for Logosq.
+2026-12-09T12:03:52.785339Z,sidetty-tui,0.5.0,0,0,https://github.com/LambertMondo/sidetty,The terminal in the middle. Git on the side — a lightweight Linux workspace for coding agents and shell-first workflows.
+2026-12-09T12:04:20.782049Z,dreamvm-core-jit,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Cranelift just-in-time and ahead-of-time BEAM compilation for DREAM
+2026-12-09T12:04:22.423344Z,jeffersongoncalves-laravel-rust-translation-manager,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-translation-manager,Database translation overrides on top of JSON lang files for Laravel for Rust
+2026-12-09T12:05:09.123788Z,rchessimg2pos,0.2.3,0,0,https://github.com/Pa-dej/chessimg2pos-rs,"Chess image to FEN: recognize chessboard positions from screenshots, diagrams and photos with ONNX Runtime"
+2026-12-09T12:05:52.33722Z,cortexa-aws-savingsplans,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAVINGSPLANS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:06:36.258896Z,api17track,2.4.0,0,0,https://github.com/17TRACK/17track-sdk-rust,"Official 17TRACK API SDK covering Tracking API v2.4 (3,645+ carriers) and Air Cargo API 2.0 (IATA AWB)."
+2026-12-09T12:09:48.400876Z,animateicons-core,0.1.1,0,0,https://github.com/vguardiola/animateicons-rs,"Framework-agnostic animated vector icon engine ported from AnimateIcons (1,500 icons)"
+2026-12-09T12:10:27.79262Z,r_engine_physics,0.2.3,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,Deterministic 2D rigid-body dynamics on top of r_engine_collision
+2026-12-09T12:10:41.585329Z,r_engine_tilemap,0.2.3,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Chunked tile maps for r_engine: def-driven tilesets, autotiling, tile collisions and delta saves"
+2026-12-09T12:11:15.273719Z,pasion-keystore,1.8.0,0,0,https://github.com/meldry-com/pasion/,Secret key storage and management for Pasion
+2026-12-09T12:12:12.43312Z,animateicons-tiny-skia,0.1.1,0,0,https://github.com/vguardiola/animateicons-rs,"CPU vector rasterizer (tiny-skia) for AnimateIcons — RGBA buffers, PNG export, and Slint/Bevy textures"
+2026-12-09T12:12:42.934394Z,animateicons-egui,0.1.1,0,0,https://github.com/vguardiola/animateicons-rs,egui renderer and widget for AnimateIcons vector animations
+2026-12-09T12:12:59.772031Z,api17track-cli,2.4.0,0,0,https://github.com/17TRACK/17track-cli,Official 17TRACK command-line interface for Tracking API v2.4 and Air Cargo API 2.0
+2026-12-09T12:13:12.101944Z,animateicons-iced,0.1.1,0,0,https://github.com/vguardiola/animateicons-rs,"Iced canvas widget and renderer for AnimateIcons (all 1,500 icons)"
+2026-12-09T12:13:23.716261Z,r_engine,0.2.3,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Game-agnostic 2D game engine: bevy_ecs, RON defs, mods, wgpu rendering, optional 3D and vector map"
+2026-12-09T12:13:28.976541Z,ashk86,0.1.1,0,0,https://github.com/PedrocaODev/ashk86,Linux CLI configuration tool for the Attack Shark K86 mechanical keyboard
+2026-12-09T12:13:46.811321Z,animateicons-slint,0.1.1,0,0,https://github.com/vguardiola/animateicons-rs,"Slint image helper and demo for AnimateIcons (all 1,500 icons)"
+2026-12-09T12:14:22.008052Z,dreamvm-host-runtime,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"DREAM runtime for hosting BEAM code, native Rust actors, and sandboxed isolates"
+2026-12-09T12:14:22.414351Z,jeffersongoncalves-laravel-rust-trustpilot,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-trustpilot,"Trustpilot REST API client (reviews, invitations, replies, tags) for Laravel for Rust."
+2026-12-09T12:15:03.594599Z,deluac,0.1.0,0,0,https://github.com/Jx3Cloud/deluac,Disassemble and decompile Lua 5.1 bytecode with round-trip verification
+2026-12-09T12:15:44.375713Z,cortexa-aws-scheduler,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SCHEDULER service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T12:19:38.359155Z,cosmolkit-standardize,0.6.6-rc.1,0,0,https://github.com/cosmol-studio/COSMolKit,Molecular standardization over detached COSMolKit model values
+2026-12-09T12:19:41.746036Z,clawnote,0.1.0,0,0,https://github.com,`Clawnote` a safe pronote api written in rust.
