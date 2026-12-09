@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T03:22:48.465004Z,cargo-megabin,0.1.0,0,0,https://github.com/waltermin/megabin,Whole-program multi-entrypoint static isolator for Cortex-M LLVM bitcode
+2026-12-09T03:22:48.697803Z,megabin-macros,0.1.0,0,0,https://github.com/waltermin/megabin,Procedural macros for megabin
+2026-12-09T03:22:49.865479Z,megabin,0.1.0,0,0,https://github.com/waltermin/megabin,User-facing macros and primitives for megabin single-binary multi-entrypoint builds
+2026-12-09T03:22:59.479437Z,airlang_syntax,0.1.0,0,0,https://github.com/LambdaAlpha/airlang_rs,"Air syntax: values, parser and formatter."
+2026-12-09T03:24:22.122473Z,jeffersongoncalves-laravel-rust-visitor-fingerprint,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint,"Privacy-first visitor fingerprinting for Laravel for Rust: UA parsing, bot detection, IP hashing, referers, geo-IP, VPN checks"
+2026-12-09T03:27:31.779702Z,aof-kit,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Headerless append-only frame log codec — fixed-size frames, MAC-chained recovery (ADR-0013)"
+2026-12-09T03:28:54.285937Z,keymoat-cli,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Example CLI binary — clap + totp-kit, prints the current TOTP for a hex-encoded secret"
+2026-12-09T03:29:10.20324Z,yori-schema,0.1.1,0,0,https://github.com/yori-project/yori-daemon,Yori's Protocol Buffers tooling: generates Rust from a repository's schemas and checks every change to them is an addition within its protocol major.
+2026-12-09T03:29:21.451671Z,keymoat-daemon,0.1.0,0,0,https://github.com/WyattAu/keymoat,"Daemon layer — decrypt-on-use slot vault (ADR-0010 §5), Linux kernel keyring parking (ADR-0010 §4), the durable AOF state log (ADR-0013 §4-5), and the runtime lifecycle composing all three (park → st…"
+2026-12-09T03:30:01.251174Z,bald-elf-replace-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T03:33:00.861769Z,kew,0.3.3,0,0,https://github.com/NiltonVolpato/q,"Inline terminal editor, prompt input, syntax-highlighted pager, and interactive JSON/YAML/TOML/XML query tool"
+2026-12-09T03:33:56.323712Z,cljsound,0.2.1,0,0,https://github.com/conao3/rust-cljsound,A Clojure type checker and diagnostics language server with Lean 4 soundness proofs
+2026-12-09T03:34:25.700316Z,jeffersongoncalves-laravel-rust-page-visits,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-page-visits,"Page-view tracking for Laravel for Rust: device, browser, geo, referer and UTM capture, bot filtering, daily stats"
+2026-12-09T03:38:41.125159Z,cargo-call-stack-bp,0.2.1,0,0,https://github.com/BiggiePete/cargo-call-stack,"Static, whole program stack usage analyzer"
+2026-12-09T03:39:40.622981Z,thalam,0.1.0,0,0,https://github.com/Zyora-Dev/thalam,"Embedded SQL database, encrypted by default, with per-tenant keys and vector search"
+2026-12-09T03:40:02.616882Z,bald-elf-replace-zeroed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T03:44:22.119251Z,jeffersongoncalves-laravel-rust-partnerstack,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-partnerstack,"PartnerStack v2 API client (partnerships, customers, transactions, deals, leads) for Laravel for Rust."
+2026-12-09T03:44:23.863443Z,orckales-core,0.1.0-nightly.27,0,0,https://github.com/tunnckoCoreHQ/orckales,"Oracle testing for Rust: laws, independent models, generated histories, calibration, reach, and work bounds on top of proptest."
+2026-12-09T03:44:25.536095Z,orckales-cli,0.1.0-nightly.27,0,0,https://github.com/tunnckoCoreHQ/orckales,"`cargo orckales`: the gap check, the lints, and the agent skills of Orckales, the oracle testing toolkit for Rust."
+2026-12-09T03:48:53.796056Z,ferris-v,0.2.0,0,0,https://github.com/PradeepSelvi/ferris-v,"Zero-dependency, pure-Rust RISC-V full-system emulator (RV32IMAFDC + RV64IMAFDC, Sv32/Sv39/Sv48, VirtIO, CoW fuzzing, and time-travel GDB/Web UI)"
+2026-12-09T03:50:05.333576Z,bald-input-archive-copy-proof,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T03:51:45.945039Z,redoubt-memcheck,0.1.0-rc.24,0,0,https://github.com/memparanoid/redoubt,"What Memcheck is told is secret, and what a construction declares public again"
+2026-12-09T03:52:45.903283Z,mln-rs-building,0.0.25,0,0,https://github.com/maplibre/mln-rs,A 3D roofed buildings layer plugin for mln-rs supporting OSM Simple 3D Buildings roof shapes
+2026-12-09T03:53:10.170891Z,mln-rs-particles,0.0.25,0,0,https://github.com/maplibre/mln-rs,GPU particle overlay layer plugin for mln-rs (weather and ambient effects)
+2026-12-09T03:54:22.921623Z,jeffersongoncalves-laravel-rust-posthog,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-posthog,"PostHog client for Laravel for Rust: capture, identify, feature flags, persons, HogQL, insights"
+2026-12-09T03:59:04.871635Z,byl-laravel,0.1.0,0,0,https://github.com/kitelab-dev/byl-laravel-rust,"Byl (byl.mn) payments, checkouts and subscription billing for Laravel for Rust"
+2026-12-09T03:59:26.575327Z,icode_derive,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Derive macros for icode
+2026-12-09T03:59:33.245928Z,icode,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Columnar binary serializer with deterministic little-endian wire format, SIMD packing, and struct field evolution"
+2026-12-09T04:03:01.369284Z,growler-macros,0.1.0,0,0,,Procedural macros for the growler crate. Do not add this crate.
+2026-12-09T04:04:22.807584Z,jeffersongoncalves-laravel-rust-postmark,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-postmark,"Postmark API client for Laravel for Rust: send (single, template, batch), templates, bounces, messages, stats, suppressions"
+2026-12-09T04:07:48.171583Z,plusthree-sim,0.1.8,0,0,https://tangled.org/did:plc:x6uodia46cnmzpy6ruvrrzgm,Deterministic simulation testing driver for plusthree actor systems
+2026-12-09T04:09:17.377022Z,jrsonnet-psm,0.1.32,0,0,https://github.com/rust-lang/stacker/,Portable Stack Manipulation: stack manipulation and introspection routines
+2026-12-09T04:09:33.213962Z,jrsonnet-stacker,0.1.25,0,0,https://github.com/rust-lang/stacker,A stack growth library useful when implementing deeply recursive algorithms that may accidentally blow the stack.
+2026-12-09T04:12:00.714889Z,nexframe,0.1.0,0,0,https://github.com/thirawat27/nexframe,"Adwaita-like window frame for Smithay's client toolkit, drawing text with skrifa"
+2026-12-09T04:12:48.454523Z,growler,0.1.0,0,0,,Code-first nested RPC for Rust
+2026-12-09T04:14:25.187974Z,jeffersongoncalves-laravel-rust-pwa-favicon,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-pwa-favicon,"PWA favicon set for Laravel for Rust: /manifest.json web app manifest with density icons, theme-color and Apple web app head tags on top of laravel-rust-favicon"
+2026-12-09T04:16:12.936902Z,wills,0.1.0,0,0,https://github.com/almanaculum/issy,"Claims, evidence, and staleness for pinned projects: which claims a component relies on, what checks each claim, and what must run again when a pin moves"
