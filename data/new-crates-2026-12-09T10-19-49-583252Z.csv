@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T09:19:59.245104Z,bald-output-rename,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T09:20:15.437146Z,jian-gpu,0.1.1,0,0,https://github.com/zseven-w/jian,"Pure-Rust wgpu GPU context, swapchain surface slot, offscreen target, and texture pools for Jian."
+2026-12-09T09:20:16.933112Z,jian-ops-schema,0.1.1,0,0,https://github.com/zseven-w/jian,Canonical schema and types for Jian .op files.
+2026-12-09T09:20:24.197369Z,jian-core,0.1.1,0,0,https://github.com/zseven-w/jian,"Jian UI framework core — document, signals, scene graph, render trait."
+2026-12-09T09:20:29.039618Z,jian-a11y,0.1.1,0,0,https://github.com/zseven-w/jian,Cross-platform AccessKit accessibility tree projection and platform bridges for Jian
+2026-12-09T09:20:30.5186Z,jian-action-surface,0.1.1,0,0,https://github.com/zseven-w/jian,AI Action Surface — production end-user AI access (list_available_actions / execute_action) over a Jian Runtime
+2026-12-09T09:22:31.556089Z,brz-ctx,0.1.0,0,0,https://github.com/we-breeze/ctx,Explicit request and task context for Breeze applications
+2026-12-09T09:24:15.483747Z,dreamvm-bif-macro,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Attribute macro for declaring BEAM built-in functions in DREAM
+2026-12-09T09:24:22.265495Z,jeffersongoncalves-laravel-rust-segment,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-segment,"Segment client for Laravel for Rust: track, identify, page, batch and Profile API traits/events"
+2026-12-09T09:25:45.341657Z,cortexa-aws-s3files,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS S3FILES service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T09:26:18.690834Z,laranative-plugin-geolocation,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's geolocation plugin: where the phone is. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T09:26:29.314608Z,turboxlsx,2.2.0,0,0,https://github.com/GreyRaphael/turboxlsx,Ultra-fast pure-Rust library (with optional Python bindings) for reading and writing .xlsx files
+2026-12-09T09:29:30.860159Z,r_engine_debug,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Dev console, inspect registries and optional egui debug overlay for r_engine"
+2026-12-09T09:30:04.307404Z,r_engine_script,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,Rhai scripting integration for r_engine
+2026-12-09T09:30:07.045944Z,bald-resolve-group-growing,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T09:30:36.751999Z,r_engine_ui,0.2.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,Retained-mode UI widgets and taffy layout for r_engine
+2026-12-09T09:33:18.347701Z,jian-asp,0.1.1,0,0,https://github.com/zseven-w/jian,Jian Agent Shell Protocol — token-efficient AI driving channel for the Jian runtime (dev debug surface + lean prod surface)
+2026-12-09T09:33:44.949603Z,bluenrg-ms-ex,0.1.0,0,0,https://github.com/vvreutskiy/bluenrg-ms-ex,Async bt-hci transport for the ST BlueNRG-MS (SPBTLE-RF) BLE network coprocessor over SPI
+2026-12-09T09:34:10.99946Z,zenpsy-api,0.1.0,0,0,https://github.com/imazen/zenpixels,"Shared traits for still-image quality metrics (SSIMULACRA2, Butteraugli, PSNR, Zensim, and custom scorers) over zenpixels"
+2026-12-09T09:34:11.834447Z,zenpsy-testkit,0.1.0,0,0,https://github.com/imazen/zenpixels,Ready-made conformance test suite for crates implementing zenpsy-api image quality metrics
+2026-12-09T09:34:17.883577Z,dreamvm-nif,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,Typed Rust codecs for BEAM terms and native functions in DREAM
+2026-12-09T09:34:22.323652Z,jeffersongoncalves-laravel-rust-semrush,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-semrush,"Semrush Analytics API client for Laravel for Rust: domain, keyword and backlink reports as rows"
+2026-12-09T09:35:50.667093Z,cortexa-aws-s3outposts,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS S3OUTPOSTS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T09:36:24.883403Z,laranative-plugin-haptics,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's haptics plugin: taps and buzzes. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T09:36:42.438063Z,rust-fs-fat32,0.1.0,0,0,https://github.com/antimatter-studios/rust-fs-fat,"FAT12, FAT16 and FAT32 filesystem driver, read-only unless mounted for writing"
+2026-12-09T09:40:08.916754Z,bald-resolve-group-queries,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T09:41:06.846225Z,stillpost-core,0.0.0,0,0,https://github.com/stillpost/protocol,"The Stillpost cryptographic core: CBOR, COSE, CMS, envelopes, prekeys, groups, calls, pairing, profiles, attachments — the shared implementation behind the Stillpost clients."
+2026-12-09T09:44:18.137684Z,erly-trace,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Sans-I/O codecs for BEAM trace events, profiler output (cprof, eprof, fprof, msacc), cover data, and allocator/carrier diagnostics, with synchronous file-based session and trace readers."
+2026-12-09T09:44:21.95122Z,jeffersongoncalves-laravel-rust-sendgrid,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-sendgrid,"SendGrid v3 API client (mail, templates, contacts, campaigns, suppressions) for Laravel for Rust."
+2026-12-09T09:45:51.327838Z,cortexa-aws-s3tables,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS S3TABLES service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T09:45:52.800256Z,jian-host-wechat,0.1.1,0,0,https://github.com/zseven-w/jian,DOM-free pure-WASM Jian runtime host for WeChat Mini Program Canvas 2D + WXWebAssembly
+2026-12-09T09:46:09.470801Z,asnoryn-http,0.1.1,0,0,https://github.com/asnur/asnoryn,HTTP middleware (tower layers) for the Asnoryn SDK
+2026-12-09T09:46:13.150569Z,laranative-plugin-maps,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's maps plugin: maps with pins, in native screens. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T09:48:14.771419Z,cck,0.1.7,0,0,https://github.com/YYRise/cc-toolkit,Claude Code toolkit: manage local sessions and background tasks
+2026-12-09T09:48:32.20708Z,stillpost,0.3.2,0,0,https://github.com/stillpost/protocol,"The Stillpost protocol crate: CBOR, COSE, CMS, envelopes, prekeys, groups, calls, pairing, profiles, attachments — implements SPT/1 (errata 3) with the strictly additive SPT/1.1 (Boletus) features."
+2026-12-09T09:50:02.534066Z,bald-resolve-name-keys,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T09:54:18.987152Z,erly-types,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Set-theoretic BEAM type lattice over an arena BDD manager, with optional spec lowering."
+2026-12-09T09:54:22.349365Z,jeffersongoncalves-laravel-rust-service-desk,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-service-desk,"IT service desk for Laravel for Rust: tickets, SLA policies with business hours, service catalog with approvals and knowledge base"
+2026-12-09T09:55:51.379337Z,cortexa-aws-s3vectors,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS S3VECTORS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T09:56:15.615859Z,laranative-plugin-notifications,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's notifications plugin: notifications now or scheduled, even with the app closed. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T09:56:39.561757Z,oauth-wag,0.2.0,0,0,https://github.com/cB-Sigma/oauth-wag,Verify and sign Workload Authorization Grants (WAG): the OAuth jwt-bearer profile that gives each AI agent its own short-lived identity.
+2026-12-09T09:57:03.596902Z,smsup,0.1.1,0,0,https://github.com/exasms/smsup-rust,"Async Rust client for the SMS UP HTTP API v2.00 (send SMS, balance, OTP, delivery-report callbacks)"
+2026-12-09T09:58:21.149723Z,jian-platform,0.1.1,0,0,https://github.com/zseven-w/jian,"Unified platform host, deadlock-free mobile engine thread, bidirectional UTF-16 IME, OHOS surface bridge, and Web touch/ARIA contracts for Jian."
+2026-12-09T10:04:17.705048Z,dreamvm-bif-crypto,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"DREAM's native crypto, public_key, password-hashing, and zstd BIF implementations"
+2026-12-09T10:04:22.411416Z,jeffersongoncalves-laravel-rust-session-management,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-session-management,"Manage database sessions in Laravel for Rust: list a user's devices, revoke, sign out elsewhere, prune"
+2026-12-09T10:06:16.460989Z,laranative-plugin-photos,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's photos plugin: saving photos and videos to the phone's library. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T10:06:55.350521Z,cortexa-aws-sagemaker,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T10:07:03.22659Z,bs-mcp,0.1.0,0,0,https://github.com/priaansh-gupta/beast-search,MCP stdio and Streamable HTTP server for Beast Search.
+2026-12-09T10:09:15.744486Z,bs-cli,0.1.0,0,0,https://github.com/priaansh-gupta/beast-search,Unified CLI binary (`bs`) for Beast Search.
+2026-12-09T10:09:23.37285Z,p2pay,0.1.0,0,0,https://github.com/p2slip/p2pay-rust,"Async Rust client for the P2Pay merchant API v1 — signed requests, webhook verification and typed models with exact money."
+2026-12-09T10:10:43.114285Z,jian-text,0.1.1,0,0,https://github.com/zseven-w/jian,"Pure-Rust typography, shaping, measurement, text geometry, and glyph rasterization for Jian"
+2026-12-09T10:10:44.221452Z,jian-widgets,0.1.1,0,0,https://github.com/zseven-w/jian,Cross-platform shadcn-style widget library painting through the Painter trait
+2026-12-09T10:10:49.210477Z,komainu-cose,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,"A small CBOR (RFC 8949) and COSE (RFC 9052, RFC 9053) implementation for komainu: COSE_Sign1 with ES256 and COSE_Key"
+2026-12-09T10:10:50.63895Z,cbws-grpc,0.162.0,0,0,https://github.com/cbws/rust-cbws-grpc,Generated gRPC client libraries for CBWS
+2026-12-09T10:10:54.258848Z,komainu-status-list,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,"Token Status List (draft-ietf-oauth-status-list-21) for komainu: Status List encoding, Status List Tokens, and a Status Issuer"
+2026-12-09T10:10:57.906094Z,komainu-mdoc,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,"mdoc (ISO/IEC 18013-5) issuer side for komainu: IssuerSignedItem, MSO and issuerAuth (COSE_Sign1)"
+2026-12-09T10:11:01.333794Z,komainu-sd-jwt,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,SD-JWT (RFC 9901) issuance for komainu
+2026-12-09T10:11:42.763781Z,dlms-crypto-tool,0.2.0,0,0,https://github.com/ric-geek/dlms-encrypt-decrypt-tool,DLMS/COSEM security suite 0 encryption and HLS-GMAC authentication
+2026-12-09T10:11:55.422215Z,komainu-vci,0.1.0-alpha.5,0,0,https://github.com/ryoshrimp/komainu,"Credential Issuer support for komainu: OpenID for Verifiable Credential Issuance 1.0 Credential Issuer metadata, Nonce Endpoint, key proof verification, Credential Endpoint, Deferred Credential Endpo…"
+2026-12-09T10:14:15.326098Z,dreamvm-ets,0.1.0,0,0,https://github.com/erly-dreamer/dreamvm,"Erlang Term Storage tables, match specifications, and ownership lifecycle for DREAM"
+2026-12-09T10:14:22.303782Z,jeffersongoncalves-laravel-rust-shopify,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-shopify,Shopify Admin API client (REST + GraphQL) for Laravel for Rust.
+2026-12-09T10:14:35.028518Z,bald-wasm-replace-check,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T10:14:49.81146Z,bald-elf-replace-dynsym,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T10:15:46.894979Z,cortexa-aws-sagemaker-a2i-runtime,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SAGEMAKER-A2I-RUNTIME service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T10:16:14.683676Z,laranative-plugin-purchases,0.1.0,0,0,https://github.com/stackrats/laranative,"LaraNative's purchases plugin: in-app purchases and subscriptions. Its Kotlin and Swift, which an app that includes it links."
+2026-12-09T10:16:15.112825Z,uade,0.2.0,0,0,https://github.com/mlund/uade-rs,Play Amiga music with UADE's players: a pure-Rust UADE
