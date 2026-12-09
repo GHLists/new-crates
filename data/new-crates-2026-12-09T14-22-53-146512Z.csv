@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T13:18:38.615071Z,rsemu-dev-periph,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-periph,"Small board peripherals for the rsemu emulator: PMICs, touch controllers, RTCs, cameras, keypads"
+2026-12-09T13:18:58.201162Z,kasitek-execution-client,0.1.0,0,0,https://github.com/Kasitek-Labs/execution,Rust client for KasiTek Execution.
+2026-12-09T13:20:22.898033Z,bald-output-record-copy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:20:27.267897Z,tertaut-core,3.0.0,0,0,https://github.com/crediblemark-official/tertaut.com,"Shared Ed25519 offline licensing, HWID fingerprinting, air-gapped challenge-response, and local-first metering core for Tertaut"
+2026-12-09T13:20:41.897565Z,pasion-messaging,1.8.0,0,0,https://github.com/meldry-com/pasion/,Email delivery for Pasion
+2026-12-09T13:20:47.740198Z,seikika-linguist,0.1.0,0,0,https://github.com/seikika/linguist,"Seikika's fork of the linguist crate: language detection based on GitHub Linguist, plus shebang, .gitattributes, generated, documentation and binary detection."
+2026-12-09T13:20:56.995272Z,hawdb-storage-contracts,0.47.0,0,0,https://github.com/nowledge-co/hawdb,An embedded Rust graph database for local data-plane workloads
+2026-12-09T13:21:01.327067Z,tertaut-sdk,3.0.0,0,0,https://github.com/crediblemark-official/tertaut.com,"Official native Rust SDK for Tertaut Software Licensing (Ed25519 offline verification, HWID, floating leases, local-first metering)"
+2026-12-09T13:21:41.535564Z,uuid_to_pokemon_cli,0.4.0,0,0,https://github.com/CleverCloud/uuid_to_pokemon.rs,Command line tool translating UUIDs to qualified pokemon names.
+2026-12-09T13:22:29.553674Z,tauri-plugin-tertaut,3.0.0,0,0,https://github.com/crediblemark-official/tertaut.com,"Official Tauri v2 plugin for Tertaut Software Licensing (Ed25519 offline verification, HWID binding, floating leases, and usage metering)"
+2026-12-09T13:24:25.023158Z,jeffersongoncalves-laravel-rust-us-privacy-requests,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy-requests,"US state privacy consumer requests for Laravel for Rust: deadlines, extensions and appeals per state law, access and portability exports, deletion, overdue checks"
+2026-12-09T13:24:38.530637Z,qsecp256k1,0.0.1,0,0,,Reserved crate name for future stable post-quantum-ready secp256k1 release; see qsecp256k1e for experimental development
+2026-12-09T13:24:44.306193Z,qsecp256k1e,0.1.0-alpha.2,0,0,,Experimental post-quantum-ready secp256k1 library with backwards-compatible Pay-to-Contract/Sign-to-Contract hybrids and zero-trust rigid NUMS primitives
+2026-12-09T13:25:53.096318Z,cortexa-aws-service-catalog,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SERVICE-CATALOG service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T13:27:50.659653Z,sentroy-client-sdk,0.1.0,0,0,https://github.com/Sentroy-Co/client-sdk,"Async Rust client for Sentroy Mail, Storage, WhatsApp, Auth, Vault and MCP"
+2026-12-09T13:28:55.346031Z,rsemu-cpu-z80,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-z80,Zilog Z80 CPU core for the rsemu emulator
+2026-12-09T13:29:01.611931Z,snowball-signature,0.1.2,0,0,https://makenot.work/git/max/snowball,"Check a Tauri updater (minisign) signature over a file, and the file name it was signed for"
+2026-12-09T13:29:24.07723Z,snowball-client,0.2.1,0,0,https://makenot.work/git/max/snowball,"An app's optional components: declared once, fetched from the app's own MNW release, verified and installed on request"
+2026-12-09T13:29:30.17581Z,mepr-acoustics,0.3.0,0,0,https://github.com/ml-rust/mepr,"ISO 3382-1/2 octave-band room acoustics solver: Sabine, Eyring-Norris, and Fitzroy reverberation time, EDT, C80 clarity, and IEC 60268-16 STI"
+2026-12-09T13:29:59.909462Z,bald-output-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:30:24.725523Z,snowball-publish,0.4.0,0,0,https://makenot.work/git/max/snowball,"Publish an app's update and its snowball components to MNW, after checking them as an installed app will"
+2026-12-09T13:30:40.338339Z,pasion-tasks,1.8.0,0,0,https://github.com/meldry-com/pasion/,Background tasks for Pasion
+2026-12-09T13:34:22.523663Z,jeffersongoncalves-laravel-rust-us-privacy-vendors,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-us-privacy-vendors,"Vendor register under the US state privacy laws for Laravel for Rust: processors and third parties, controller-processor contract checklist, risk-based reviews and offboarding"
+2026-12-09T13:35:47.279603Z,cortexa-aws-service-catalog-appregistry,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SERVICE-CATALOG-APPREGISTRY service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T13:38:59.644259Z,rsemu-dev-apple,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-apple,Apple 1 and Ben Eater 6502 boards for the rsemu emulator
+2026-12-09T13:40:08.17806Z,bald-output-tail,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:40:16.762351Z,bevy_qcvm_scripting,0.1.0,0,0,https://github.com/eira-fransham/bevy_mod_scripting_qcvm,"QuakeC scripting for Bevy, hosting qcvm directly with typed builtins"
+2026-12-09T13:40:33.779413Z,pasion-backend,1.8.0,0,0,https://github.com/meldry-com/pasion/,HTTP handlers and application services for Pasion
+2026-12-09T13:42:32.156782Z,g502-core,0.1.0,0,0,https://git.blobfish.icu/agents/g502-fwconf,HID++ 2.0 protocol and onboard-memory codec for the Logitech G502 HERO (the library behind g502ctl)
+2026-12-09T13:42:36.150577Z,g502ctl,0.1.0,0,0,https://git.blobfish.icu/agents/g502-fwconf,"Back up, inspect and configure a Logitech G502 HERO over HID++ 2.0 (Linux only)"
+2026-12-09T13:44:13.13135Z,rtlink,0.1.1,0,0,,"Unified embedded motor/actuator communication, online parameter tuning, high-speed telemetry/DWARF sampling, and firmware flashing CLI over J-Link and EtherCAT"
+2026-12-09T13:44:22.448574Z,jeffersongoncalves-laravel-rust-user,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-user,"Ready-made User model for Laravel for Rust: users table, session login, active-only provider and cached count"
+2026-12-09T13:44:26.210229Z,rtscope,0.1.1,0,0,,"Waveform signal analyzer, FFT spectrum analyzer, step/Bode evaluator, and headless multi-panel SVG/PNG plotter CLI"
+2026-12-09T13:45:46.502Z,cortexa-aws-service-quotas,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SERVICE-QUOTAS service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T13:46:21.276395Z,matching-engine-rs,0.1.0,0,0,https://github.com/nelsontss/matching-engine-rs,"A generic, exchange-agnostic matching engine"
+2026-12-09T13:48:42.277031Z,rsemu-dev-sms,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-sms,Sega Master System hardware and boards for the rsemu emulator
+2026-12-09T13:50:03.864837Z,bald-reloc-scan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T13:50:28.599383Z,pasion,1.8.0,0,0,https://github.com/meldry-com/pasion/,Pasion authentication service and administration CLI
+2026-12-09T13:50:39.274428Z,mapress_primitives,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Primitives types used in mapress
+2026-12-09T13:50:42.23408Z,mapress_styles,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Vector styles used in mapress
+2026-12-09T13:50:45.611411Z,mapress_raster,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Raster data for mapress
+2026-12-09T13:50:46.834787Z,mapress_vector,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Vector data for mapress
+2026-12-09T13:50:49.522262Z,mapress_core,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Core library of mapress
+2026-12-09T13:53:22.18385Z,lugos-core,0.1.0,0,0,https://github.com/belenos-org/lugos,"The lugos core: agents, runs, events and ports."
+2026-12-09T13:53:25.010065Z,lugos-testing,0.1.0,0,0,https://github.com/belenos-org/lugos,"Test helpers of lugos: cassettes, a scripted model, a fixed clock, sequential ids and the port contracts."
+2026-12-09T13:53:27.441364Z,lugos-context,0.1.0,0,0,https://github.com/belenos-org/lugos,"Context control for lugos agents: compact a long transcript with your summarizer, offer the tools a step needs, and redact what a model call sends."
+2026-12-09T13:53:28.528372Z,lugos-evals,0.1.0,0,0,https://github.com/belenos-org/lugos,Deterministic lugos scorers and golden-set reports.
+2026-12-09T13:53:29.454808Z,lugos-hitl,0.1.0,0,0,https://github.com/belenos-org/lugos,"Human-in-the-loop for lugos: approval desks, questions to the user, durable runs and their task status."
+2026-12-09T13:54:24.679028Z,jeffersongoncalves-laravel-rust-webflow,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-webflow,"Webflow Data API v2 client for Laravel for Rust: sites and publishing, CMS collections and items, forms and submissions"
+2026-12-09T13:55:47.464602Z,cortexa-aws-servicediscovery,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SERVICEDISCOVERY service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T13:58:06.603331Z,mapress_mpp,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,MPP(Mapress Project Package) - Binary format for mapress projects
+2026-12-09T13:58:49.083009Z,rsemu-cpu-spc700,0.1.0,0,0,https://github.com/rsemu/rsemu-cpu-spc700,Sony SPC700 CPU core for the rsemu emulator
+2026-12-09T14:03:33.934108Z,lugos-models,0.1.0,0,0,https://github.com/belenos-org/lugos,"Model combinators over any lugos model port: fall back, route, replay cached replies, wait for a rate limiter; and a prompt source cache."
+2026-12-09T14:04:24.238653Z,jeffersongoncalves-laravel-rust-webhook-signatures,0.2.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-webhook-signatures,"Webhook signature verification for Laravel for Rust: GitHub, Mailgun, Postmark, Resend/Svix, SendGrid and AWS SNS, with a route middleware"
+2026-12-09T14:04:59.367924Z,bald-output-early-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T14:05:21.586273Z,zelcage-protocol,0.2.2,0,0,https://github.com/Ky1eYang/zelcage,"Shared DTOs and JSON Schemas for zelcage gateway, bridge plugin, and web frontend"
+2026-12-09T14:05:24.973105Z,zelcage-term-render,0.2.2,0,0,https://github.com/Ky1eYang/zelcage,Pure-Rust ANSI terminal grid rasterizer to PNG/WebP and plain-text previews
+2026-12-09T14:05:35.52925Z,zelcage-sandbox-runner,0.2.2,0,0,https://github.com/Ky1eYang/zelcage,"Linux cgroup v2, bubblewrap, and Landlock sandbox runner for headless Zellij servers"
+2026-12-09T14:05:44.342498Z,pulsenote,0.1.0,0,0,https://github.com/Pulsenote/pulsenote-rust,"Official Rust client for the Pulsenote email API — transactional email, templates and domains."
+2026-12-09T14:05:48.292249Z,cortexa-aws-ses,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SES service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T14:06:04.844431Z,mapress_resources,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,External resources used in mapress
+2026-12-09T14:07:03.471911Z,zelcage,0.2.2,0,0,https://github.com/Ky1eYang/zelcage,Sandboxed Linux terminal orchestration for human-AI co-viewing over Web & MCP
+2026-12-09T14:07:49.78749Z,axa-sqlite-sqlx,0.1.0,0,0,https://github.com/publicprojects-io/axa/,"SQLite pooling, migrations, and test resets over sqlx for Axum services."
+2026-12-09T14:08:43.638543Z,rsemu-dev-storage,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-storage,"Storage devices for the rsemu emulator: ATA, AHCI, NVMe, SCSI, SD, NOR flash, PSRAM, disk images"
+2026-12-09T14:12:27.850417Z,sc2ccm,1.0.1,0,0,https://github.com/MarloGr/sc2-ccm,Unofficial Linux implementation of the SC2 Custom Campaign Manager
+2026-12-09T14:13:32.816634Z,lugos-governance,0.1.0,0,0,https://github.com/belenos-org/lugos,"Governance for lugos stores and runs: tenant scopes, audit entries and erasure by subject."
+2026-12-09T14:13:33.969472Z,r_engine_pathfinding,0.2.4,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Deterministic A* pathfinding for r_engine: NavGraph trait, grid and list graphs, async requests via tasks, tilemap nav grids"
+2026-12-09T14:14:23.973588Z,jeffersongoncalves-laravel-rust-whatsapp-widget,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-whatsapp-widget,"Floating WhatsApp contact widget for Laravel for Rust: agents table, embedded views, CSS/JS/audio assets, 18 locales, open-hours hook, signed redirect page and a token-protected agents API"
+2026-12-09T14:14:30.111338Z,tako-macros,0.2.2,0,0,https://github.com/tako-sh/tako,Attribute macros for the Tako Rust SDK
+2026-12-09T14:14:44.781361Z,nice-try,0.1.0,0,0,,Tries to execute a function and discards any error that occurs
+2026-12-09T14:15:12.64218Z,xitekit-core,1.0.0,0,0,https://github.com/xitedev/xitekit-rs,"Serde types and builders for the xitekit JSON contract (forms, auth presets, tables, dashboards, layout, errors). Framework-free."
+2026-12-09T14:15:48.776622Z,xitekit-laravel-rust,1.0.0,0,0,https://github.com/xitedev/xitekit-rs,"Render xitekit pages as Inertia responses on laravel-rust 0.2, with spec error responses."
+2026-12-09T14:15:59.138125Z,cortexa-aws-sesv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS SESV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-09T14:16:44.170117Z,thetifo,0.1.0,0,0,https://github.com/occupymars/thetifo,Official The TIFO SDK for Rust: live football and cricket data over REST and SSE
+2026-12-09T14:16:48.953524Z,mapress_cartographer,0.1.0-rc.1,0,0,https://github.com/fralonra/mapress-core,Compositing layer for mapress
+2026-12-09T14:17:23.174714Z,parley_web,0.1.0,0,0,https://github.com/dioxuslabs/blitz,"CSS text-transform and white space collapsing for Parley, with a map between source and layout text offsets"
+2026-12-09T14:18:25.431637Z,esp-agent-classifier,0.7.0,0,0,https://github.com/veeso/esp-agent,Semantic classification and routing for esp-agent: rank firmware-defined labels by meaning on bare-metal ESP32 chips
+2026-12-09T14:18:46.170841Z,rsemu-jit,0.1.0,0,0,https://github.com/rsemu/rsemu-jit,"JIT backends (x86-64, AArch64, wasm) and the translation cache for the rsemu emulator"
+2026-12-09T14:21:22.611898Z,findx2-pinyin,2.7.3,0,0,https://github.com/chaojimct/findx,拼音字母表唯一实现：CJK → ASCII 全拼/首字母、音节切分、模糊音。无 IO/索引依赖，内容索引与 GUI 共用
+2026-12-09T14:21:49.54744Z,movoa-mcp,0.1.0,0,0,https://gitlab.com/sweaterswo/movoa-sdks,Zero-dependency Rust JSON-RPC payload builder and embed helper for Movoa MCP Server (AI video generator with sound)
