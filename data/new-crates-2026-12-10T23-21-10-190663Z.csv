@@ -1,0 +1,87 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T22:20:30.811123Z,tannate-core,0.0.0,0,0,https://github.com/masonpiwonka/tannate,"Core types for Tannate: checks, metrics, assertions, results and errors"
+2026-12-10T22:20:32.659398Z,tannate,0.0.0,0,0,https://github.com/masonpiwonka/tannate,"Rust-native, Arrow-first data quality engine"
+2026-12-10T22:20:34.33426Z,tannate-cli,0.0.0,0,0,https://github.com/masonpiwonka/tannate,tnn: the Tannate data quality command-line tool
+2026-12-10T22:22:30.765185Z,cypher-hyperion-vste,0.2.0,0,0,https://github.com/cypher-security-labs/hyperion-zero-vste,HYPERION-ZERO: Vectorized Semantic Topology Enclave and cryptographic kill-switch
+2026-12-10T22:23:03.111164Z,aimer_media,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Platform-neutral media capability, lifecycle, and capture contracts for Aimer"
+2026-12-10T22:23:03.272027Z,microsoft-webui-state-derive,3.5.1,0,0,https://github.com/microsoft/webui,Derive macro for zero-copy WebUI StateSource implementations
+2026-12-10T22:23:52.316105Z,wlk-vfs,0.0.1,0,0,https://github.com/wasmerio/wasmer,WASIX virtual filesystem layer
+2026-12-10T22:24:14.802335Z,emu198x-machine-atari-130xe-ntsc,0.53.3,0,0,https://github.com/emu198x/atari-800xl,Fixed atari-130xe-ntsc board
+2026-12-10T22:24:21.985027Z,lockwire-ai-demo-idp-host,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:25:16.981628Z,nestrs-authorization,0.1.0,0,0,https://github.com/nestrs/nest,Authorization policies and Core HTTP enforcement for Nest Rust
+2026-12-10T22:25:22.129601Z,zenav1-svt-types,0.1.0,0,0,https://github.com/imazen/zenav1-svt,"Core data structures, constants, and enums for SVT-AV1 Rust port"
+2026-12-10T22:25:23.9849Z,zenav1-svt-dsp,0.1.0,0,0,https://github.com/imazen/zenav1-svt,"Transforms, prediction, filtering — SIMD hot path for SVT-AV1 Rust port"
+2026-12-10T22:25:26.625717Z,zenav1-svt-encoder,0.1.0,0,0,https://github.com/imazen/zenav1-svt,"Mode decision, rate control, encoding loop, and pipeline for SVT-AV1 Rust port"
+2026-12-10T22:25:29.003003Z,zenav1-svt,0.1.0,0,0,https://github.com/imazen/zenav1-svt,Safe Rust AV1 encoder — algorithm-for-algorithm port of SVT-AV1
+2026-12-10T22:28:24.503736Z,gridplan,0.0.1,0,0,,"Planning for low-voltage distribution grids: what a street needs as heat pumps, electric cars and solar arrive, and what it costs"
+2026-12-10T22:30:40.215169Z,hanafubuki-agent-app-server-client,0.20.0,0,0,https://github.com/licyk/hanafubuki-agent,"The Agent app-server client for socket, WebSocket and in-process connections"
+2026-12-10T22:30:43.244349Z,hanafubuki-agent-settings-types,0.20.0,0,0,https://github.com/licyk/hanafubuki-agent,"Shared Agent settings, model policy and terminal preferences"
+2026-12-10T22:30:56.664681Z,hanafubuki-agent-session-types,0.20.0,0,0,https://github.com/licyk/hanafubuki-agent,"Shared Agent session, turn, event and committed history types"
+2026-12-10T22:30:59.943535Z,hanafubuki-agent-client-types,0.20.0,0,0,https://github.com/licyk/hanafubuki-agent,Shared Agent application requests and client views
+2026-12-10T22:33:02.207091Z,aws-durable-execution-sdk-telemetry-exporter,1.0.0,0,0,https://github.com/aws/aws-durable-execution-sdk-rust,Durable Execution Telemetry plugin for the AWS Lambda Durable Functions Rust SDK
+2026-12-10T22:33:03.205904Z,aimer_notification,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_notification, a part of the Aimer UI framework."
+2026-12-10T22:33:13.760613Z,bald-macho-partial-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T22:33:30.310285Z,wlk-vfs-host,0.0.1,0,0,https://github.com/wasmerio/wasmer,Host directory passthrough driver for the WASIX VFS
+2026-12-10T22:34:21.260531Z,emu198x-machine-atari-130xe-pal,0.53.3,0,0,https://github.com/emu198x/atari-800xl,Fixed atari-130xe-pal board
+2026-12-10T22:34:29.393298Z,lockwire-ai-demo-market-host,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:34:41.640832Z,bald-output-gdb-pub-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T22:35:34.023851Z,nestrs-drizzle,0.1.0,0,0,https://github.com/nestrs/nest,Named typed SQLx databases and migrations for Nest Rust
+2026-12-10T22:37:13.454648Z,hasard-apds9930,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-apds9930,Async no_std APDS-9930 ambient light and proximity sensor driver for RISC-V (Hasard) or Embassy on ARM.
+2026-12-10T22:39:01.294911Z,typed-spec-bindgen,0.1.0,0,0,,Fetches the W3C CSS/SVG specifications and generates Rust bindings for build.rs
+2026-12-10T22:39:03.422042Z,typed-css-sys,0.1.0,0,0,,"W3C CSS property, keyword and selector bindings generated from @webref/css at build time"
+2026-12-10T22:39:05.277321Z,typed-stylesheet,0.1.0,0,0,,"Typed, borrow-checked CSS stylesheets backed by the W3C specifications and lightningcss"
+2026-12-10T22:39:05.857831Z,typed-svg-sys,0.1.0,0,0,,W3C SVG element and attribute bindings generated from the SVG specifications at build time
+2026-12-10T22:39:06.440932Z,typed-svg,0.1.0,0,0,,"Typed, borrow-checked SVG documents with dead-<defs> pruning, sharing a scope with `css`"
+2026-12-10T22:39:38.001705Z,evoq,0.0.1,0,0,https://github.com/jonasp/evoq,"Deterministic WASM runtime, ABI, content-addressed snapshotting, hot-reloading, and replay stores"
+2026-12-10T22:40:04.034223Z,bald-output-gdb-units,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T22:43:03.273124Z,aimer_shape,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Validated, platform-neutral paths and paint values for Aimer shapes"
+2026-12-10T22:43:39.848083Z,wlk-vfs-mem,0.0.1,0,0,https://github.com/wasmerio/wasmer,In-memory filesystem driver for the WASIX VFS
+2026-12-10T22:43:43.681644Z,acx,0.1.1,0,0,https://github.com/defmlr/acx,In-memory context I/O for coding agents (acx).
+2026-12-10T22:44:28.879746Z,emu198x-machine-atari-800xl,0.53.3,0,0,https://github.com/emu198x/atari-800xl,Fixed atari-800xl board
+2026-12-10T22:44:36.638645Z,lockwire-ai-demo-mesh,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:45:47.203632Z,kiri-tui,0.6.0,0,0,https://github.com/yukimemi/kiri,Embeddable terminal picker for the kiri fuzzy search engine
+2026-12-10T22:47:02.194187Z,nestrs-dto,0.1.0,0,0,https://github.com/nestrs/nest,"Class transformer, validator and mapped types adapter for Nest Rust"
+2026-12-10T22:47:18.019717Z,overdue,0.1.0,0,0,https://github.com/Brutus1066/overdue,"Which of your scheduled jobs have quietly stopped working? Checks Task Scheduler, systemd timers and cron."
+2026-12-10T22:49:00.243132Z,mai_rs,0.1.0,0,0,https://github.com/aftirws/mai_rs,A wrapper-type library for limiting mutable data access to beyond a time interval.
+2026-12-10T22:50:07.85494Z,bald-output-kept,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T22:53:03.030197Z,aimer_sum_tree,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,A persistent B+tree whose nodes carry summaries of what is below them
+2026-12-10T22:53:32.045549Z,wlk-vfs-overlay,0.0.1,0,0,https://github.com/wasmerio/wasmer,Overlay filesystem driver for the WASIX VFS
+2026-12-10T22:54:35.684953Z,emu198x-machine-atari-800xl-pal,0.53.3,0,0,https://github.com/emu198x/atari-800xl,Fixed atari-800xl-pal board
+2026-12-10T22:54:42.924175Z,lockwire-ai-demo-native-app,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:57:23.334487Z,nestrs-nest-locks,0.1.0,0,0,https://github.com/nestrs/nest,Distributed leases with fencing for Nest Rust
+2026-12-10T22:59:33.185054Z,pb-mapper-android-bridge,0.18.0,0,0,https://github.com/acking-you/pb-mapper,"The seam between pb-mapper's hosts and an Android app: pull-only queues that the app's screen-capture and accessibility services drain, with no OS API and no JNI"
+2026-12-10T23:00:09.801628Z,bald-output-patch-windows,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T23:01:18.609515Z,tear_spock,0.15.0,0,0,https://github.com/leostera/spock,"Tear deterministic simulation, model-based, and property-based testing bridge for spock trace conformance"
+2026-12-10T23:01:23.587135Z,solite-build,0.2.0,0,0,https://github.com/only-cliches/solite,SolidJS JSX/TS compiler and ahead-of-time bundler for solite.
+2026-12-10T23:02:03.993351Z,mateodb,0.2.0,0,0,https://github.com/MateoDev2012/mateodb,"A fast, modern, embeddable key-value database engine written in Rust."
+2026-12-10T23:02:16.258986Z,planar-data-macros,0.1.0,0,0,https://github.com/dave-gray101/planar-data,#[derive(Planar)] and #[derive(Packed)] for planar-data.
+2026-12-10T23:02:23.301382Z,planar-data,0.1.0,0,0,https://github.com/dave-gray101/planar-data,"Planar (structure-of-arrays) data: planes shared by cloning, the ranges written in them, and revisions. No engine and no GPU dependency."
+2026-12-10T23:02:31.991418Z,planar-wgpu,0.1.0,0,0,https://github.com/dave-gray101/planar-data,"Planar data on the GPU, for wgpu without an engine: one storage buffer per plane, their bind group, and writing the ranges of a plane that changed."
+2026-12-10T23:02:33.37089Z,meridian-picture-loader,0.1.0,0,0,https://github.com/meridian-de/meridian,"Decodes one picture for Meridian, shut off from everything but its input and output"
+2026-12-10T23:02:34.161476Z,meridian-renderer,0.1.0,0,0,https://github.com/meridian-de/meridian,"Draws scenes of rounded rectangles, text, icons, pictures and glass on the GPU through Vulkan"
+2026-12-10T23:02:34.764381Z,meridian-style,0.1.0,0,0,https://github.com/meridian-de/meridian,"Meridian's look as typed values, for the compositor and its components"
+2026-12-10T23:02:37.563849Z,meridian-toolkit,0.1.0,0,0,https://github.com/meridian-de/meridian,"Apps written as views over their state, drawn by Meridian or by themselves on any Wayland compositor"
+2026-12-10T23:02:42.269618Z,planar-data-bevy,0.1.0,0,0,https://github.com/dave-gray101/planar-data,"Planar data in Bevy: a planar struct as an asset, with one storage buffer on the GPU for each plane, written in place by range."
+2026-12-10T23:03:02.928516Z,aimer_time,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Monotonic clocks, frame timing, timers and UTC calendar utilities for Aimer"
+2026-12-10T23:03:23.273574Z,cortexkit-role-budget,0.1.0,0,0,https://github.com/cortexkit/commons,Wire contract and pure validation for budget/v1.
+2026-12-10T23:03:29.174053Z,wlk-vfs-package,0.0.1,0,0,https://github.com/wasmerio/wasmer,Read-only package filesystem driver for the WASIX VFS
+2026-12-10T23:03:30.327291Z,libev-tls,0.1.0,0,0,https://github.com/libev/libtls,A series of tools for libev to assist in SSL & TLS layer
+2026-12-10T23:04:50.23745Z,lockwire-ai-demo-native-app-ffi,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T23:05:26.246929Z,emu198x-runtime-atari-800xl,0.53.3,0,0,https://github.com/emu198x/atari-800xl,Atari 800XL family metadata and headless runtime wrapper
+2026-12-10T23:07:32.347758Z,nestrs-nest-mail,0.1.0,0,0,https://github.com/nestrs/nest,Async SMTP and escaped message templates for Nest Rust
+2026-12-10T23:08:59.139611Z,music-lang,0.1.0,0,0,https://gitlab.com/porky11/musiclang,Sample-level synthesizer with a list-notation DSL
+2026-12-10T23:09:12.579564Z,conformance-kit,0.1.0,0,0,https://github.com/WyattAu/conformance-kit,Golden-fixture conformance harness: estate.data fixture loading and tolerance comparison for numeric code
+2026-12-10T23:10:32.916304Z,groma-model,0.0.0,0,0,https://github.com/CramBL/groma,"Data types, configuration schema and versioned artifacts for groma"
+2026-12-10T23:10:35.51685Z,groma-forge,0.0.0,0,0,https://github.com/CramBL/groma,Code forge adapters for groma
+2026-12-10T23:10:36.152286Z,groma-render,0.0.0,0,0,https://github.com/CramBL/groma,Comment and report rendering for groma
+2026-12-10T23:10:36.785666Z,groma-rules,0.0.0,0,0,https://github.com/CramBL/groma,Policy evaluation and publish planning for groma
+2026-12-10T23:10:37.377244Z,groma-vcs,0.0.0,0,0,https://github.com/CramBL/groma,Version control access for groma
+2026-12-10T23:12:52.731942Z,rhema-websearch-searxng,0.6.1,0,0,https://github.com/vhaudiquet/rhema,SearXNG JSON API adapter for the rhema WebSearchProvider seam
+2026-12-10T23:12:57.271362Z,wlk-vfs-web,0.0.1,0,0,https://github.com/wasmerio/wasmer,Browser filesystem provider driver for the WASIX VFS
+2026-12-10T23:13:04.890141Z,aimer_transpiler,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Transpiler from the .aimer shader language to WGSL, MSL, HLSL, GLSL and GLSL ES"
+2026-12-10T23:14:57.301777Z,lockwire-ai-demo-pki-bootstrap,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T23:17:05.102118Z,pg-stream-core,0.1.0,0,0,https://github.com/resplix/pg-stream,"PostgreSQL snapshot migration, verification, and physical WAL recovery primitives"
+2026-12-10T23:17:49.463362Z,nestrs-nest-microservices,0.1.0,0,0,https://github.com/nestrs/nest,Native Rust microservice transports for NestJS v12.6.3
+2026-12-10T23:18:09.561708Z,pg-stream-cli,0.1.0,0,0,https://github.com/resplix/pg-stream,"PostgreSQL migration, physical backups, and WAL recovery CLI"
+2026-12-10T23:18:37.197465Z,emu198x-common-sega-master-system,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Shared Sega Master System / Game Gear machine wiring — Z80 + Sega VDP + SN76489A
+2026-12-10T23:19:54.147669Z,groma-analyze,0.0.0,0,0,https://github.com/CramBL/groma,Language-aware file analysis for groma
