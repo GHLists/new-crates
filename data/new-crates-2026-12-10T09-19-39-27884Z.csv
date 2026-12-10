@@ -1,0 +1,92 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T08:21:00.915798Z,localscale,0.3.1,0,0,https://github.com/mikan-919/localscale,Zero-dependency MCP server with built-in Tailscale & OAuth 2.1
+2026-12-10T08:22:34.787341Z,edgec,0.0.1,0,0,https://github.com/attoedge/edgec-placeholder,"A compiler and runtime for AI on edge devices: GPU and CPU kernels written in Rust, on-device language models and Physical AI. Early placeholder; the first release is in preparation."
+2026-12-10T08:23:47.457425Z,macos-instant-replay,0.1.0,0,0,https://github.com/zdragg/macos-instant-replay,a library for keeping the last few seconds of a window or display on macOS
+2026-12-10T08:24:49.046327Z,rmcp-codemode,0.1.0,0,0,https://github.com/driftcell/rmcp-codemode,"Code Mode middleware for rmcp: TypeScript .d.ts generation, BM25F tool search, Askama templates, and sandboxed rquickjs execution."
+2026-12-10T08:25:01.563764Z,emu198x-machine-tandy-coco-2,0.53.3,0,0,https://github.com/emu198x/tandy-coco,Fixed CoCo2 Ntsc board
+2026-12-10T08:25:22.393373Z,emu198x-runtime-tandy-coco,0.53.3,0,0,https://github.com/emu198x/tandy-coco,Tandy CoCo runtime bridge to the shared emu198x shell (copied from emu198x-runtime-dragon)
+2026-12-10T08:26:03.589602Z,cortexa-aws-workspaces,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKSPACES service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T08:29:27.587306Z,lastpng-deflate,0.4.0,0,0,https://github.com/homm/lastpng,Streaming zlib compression with optional match-distance hints
+2026-12-10T08:30:07.934627Z,bald-macho-reexport-memo,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T08:30:10.38222Z,jadx-rs-aab-input,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Android App Bundle input plugin (port of jadx-aab-input). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T08:30:59.512732Z,emu198x-common-sinclair-zx80,0.53.3,0,0,https://github.com/emu198x/sinclair-zx80,Shared original ZX80 wiring and state
+2026-12-10T08:31:01.651529Z,emu198x-machine-sinclair-zx80,0.53.3,0,0,https://github.com/emu198x/sinclair-zx80,Fixed sinclair-zx80 physical board
+2026-12-10T08:31:02.13501Z,emu198x-machine-sinclair-zx80-usa,0.53.3,0,0,https://github.com/emu198x/sinclair-zx80,Fixed sinclair-zx80-usa physical board
+2026-12-10T08:31:03.728462Z,emu198x-runtime-sinclair-zx80,0.53.3,0,0,https://github.com/emu198x/sinclair-zx80,Sinclair ZX80 family metadata and headless runtime wrapper
+2026-12-10T08:32:47.313694Z,fdevs_translation,0.0.1,0,0,https://codeberg.org/4devs/4devs-rs,"Message translation: per-locale catalogues, locale fallback, {name} placeholders and ICU-style pluralization."
+2026-12-10T08:32:59.440164Z,storage-migration-validator,0.1.0,0,0,https://github.com/dentiny/storage-migration-lib,Lightweight library to validate storage migrations by comparing directory metadata.
+2026-12-10T08:33:07.753077Z,storage-migration-validator-cli,0.1.0,0,0,https://github.com/dentiny/storage-migration-lib,CLI tool to validate storage migrations by comparing directory metadata.
+2026-12-10T08:34:36.125648Z,laravel-tinker,0.1.0,0,0,https://github.com/rivervo/laravel-tinker,"Tinker for Laravel Rust: an interactive console with your database, models, cache and Artisan, scripted in Rhai."
+2026-12-10T08:34:59.483227Z,libev-socks,0.7.0,0,0,https://github.com/libev/libsocks,A collection of SOCKS extensions for libev that make use with proxies easier
+2026-12-10T08:36:01.901005Z,cortexa-aws-workspaces-instances,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKSPACES-INSTANCES service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T08:40:11.448716Z,bald-macho-sign-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T08:40:14.056863Z,jadx-rs-apkm-input,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"APKM input plugin (port of jadx-apkm-input). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T08:40:40.005366Z,luroa-mcp,0.1.0,0,0,https://gitlab.com/senthillai/luroa-sdks,"Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency Rust MCP tool registry,…"
+2026-12-10T08:41:42.423598Z,djangors-dylib,1.2.0,0,0,https://github.com/QUANTORA-ltd/djangors,Dynamic-linking container crate for Djangors development builds
+2026-12-10T08:41:58.861168Z,boltz-agentia-macros,0.1.0,0,0,https://github.com/boltz-one/rust,"Procedural macros for boltz-agentia: #[feature], #[action], #[query] and derives"
+2026-12-10T08:42:19.418259Z,boltz-agentia,0.1.0,0,0,https://github.com/boltz-one/rust,"Declarative agent-native infrastructure: expose existing Rust services to AI agents through feature metadata, typed handler binding and one secure invocation pipeline"
+2026-12-10T08:42:28.535365Z,boltz-one-macros,0.1.0,0,0,https://github.com/boltz-one/rust,Attribute macros for boltz-one: #[boltz_one::main] and #[boltz_one::test]
+2026-12-10T08:42:47.907825Z,boltz-one,0.1.0,0,0,https://github.com/boltz-one/rust,"Application framework composing the boltz-* crates: typed container, providers, modules, lifecycle, layered config and one invocation pipeline shared by every transport"
+2026-12-10T08:43:02.236358Z,boltz-one-cli,0.1.0,0,0,https://github.com/boltz-one/rust,"The `boltz` command: scaffolding, generators, diagnostics and a bridge to an application's own commands"
+2026-12-10T08:45:01.957836Z,emu198x-common-sinclair-zx81,0.53.3,0,0,https://github.com/emu198x/sinclair-zx81,Shared original ZX81 wiring and state
+2026-12-10T08:45:11.498872Z,rk-dma-buf-mem,0.7.1,0,0,https://github.com/leafkvm/rk-libs-rs,"DMA-BUF buffers allocated from Linux DMA heaps, with mmap and scoped, cache-synced CPU access"
+2026-12-10T08:45:12.092302Z,rk-kmpp,0.7.1,0,0,https://github.com/leafkvm/rk-libs-rs,Pure-Rust userspace client for the Rockchip KMPP in-kernel video encoder
+2026-12-10T08:45:12.490969Z,rkblob-sys,0.7.1,0,0,https://github.com/leafkvm/rk-libs-rs,"Raw FFI bindings to Rockchip librga and librkcrypto, generated with bindgen via pkg-config"
+2026-12-10T08:45:13.675637Z,rk-rga,0.7.1,0,0,https://github.com/leafkvm/rk-libs-rs,Safe wrapper for the Rockchip RGA 2D accelerator (librga) on DMA-BUF buffers
+2026-12-10T08:45:13.96311Z,rkcrypto,0.7.1,0,0,https://github.com/leafkvm/rk-libs-rs,"Safe wrappers for Rockchip librkcrypto: crypto memory, ciphers and OEM OTP keys"
+2026-12-10T08:45:26.183857Z,placekit-core,0.2.1,0,0,https://github.com/david-engelmann/placekit,"Rust core for placekit, a Google Places API (New) client"
+2026-12-10T08:45:53.696922Z,cortexa-aws-workspaces-thin-client,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKSPACES-THIN-CLIENT service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T08:50:02.940259Z,bald-output-apply-aarch64-auth,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T08:50:17.408733Z,jadx-rs-apks-input,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"APKS input plugin (port of jadx-apks-input). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T08:55:20.409379Z,nils-research-cli,1.46.17,0,0,https://github.com/sympoies/nils-cli,CLI crate for nils-research-cli in the nils-cli workspace.
+2026-12-10T08:55:25.730017Z,nils-remote-cli,1.46.17,0,0,https://github.com/sympoies/nils-cli,CLI crate for nils-remote-cli in the nils-cli workspace.
+2026-12-10T08:56:01.178635Z,cortexa-aws-workspaces-web,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKSPACES-WEB service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T08:58:58.547727Z,nils-agy-cli,1.46.17,0,0,https://github.com/sympoies/nils-cli,CLI crate for nils-agy-cli in the nils-cli workspace.
+2026-12-10T08:59:22.155389Z,laravel-graphiql,0.1.0,0,0,https://github.com/COCOUVI/laravel-rust-graphiql,Serve the GraphiQL in-browser IDE from a Laravel Rust application
+2026-12-10T08:59:33.24178Z,emu198x-machine-timex-ts1000,0.53.3,0,0,https://github.com/emu198x/sinclair-zx81,Fixed timex-ts1000 physical board
+2026-12-10T09:00:08.948568Z,bald-output-apply-arm-site,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T09:00:21.390533Z,rblx,0.2.0,0,0,https://github.com/kargnas/rblx,"Command-line tool for looking up Roblox users, avatars, and online status"
+2026-12-10T09:00:25.05443Z,jadx-rs,0.1.2,0,0,https://github.com/cbxss/jadx-rs,Dex to Java decompiler: a Rust port of jadx with the same output
+2026-12-10T09:01:55.123846Z,nils-speech-test-cli,1.46.17,0,0,https://github.com/sympoies/nils-cli,CLI crate for nils-speech-test-cli in the nils-cli workspace.
+2026-12-10T09:02:01.441218Z,nils-devlog,1.46.17,0,0,https://github.com/sympoies/nils-cli,CLI crate for nils-devlog in the nils-cli workspace.
+2026-12-10T09:03:02.979509Z,laravel-organization-macros,0.1.0,0,0,https://github.com/riseno/laravel-organization,The `#[belongs_to_organization]` and `#[belongs_to_project]` attributes of laravel-organization.
+2026-12-10T09:03:19.179492Z,laravel-organization,0.1.0,0,0,https://github.com/riseno/laravel-organization,"SaaS accounts and tenancy for Laravel Rust: organizations, projects, members, roles, invitations, the current tenant, and models scoped to it."
+2026-12-10T09:03:33.328823Z,zycode-pi-tools,1.5.0,0,0,https://github.com/zy1233/zycode,"pi-rust built-in coding tools: read, write, edit, bash, grep, find, ls"
+2026-12-10T09:03:35.070278Z,zycode-pi-mcp,1.5.0,0,0,https://github.com/zy1233/zycode,"pi-rust MCP client: the servers that an ACP client passes (stdio, Streamable HTTP, SSE)"
+2026-12-10T09:03:35.361043Z,zycode-pi-web,1.5.0,0,0,https://github.com/zy1233/zycode,pi-rust web tools: web_search and fetch_url (a port of pi-web-access)
+2026-12-10T09:03:36.349472Z,zycode-pi,1.5.0,0,0,https://github.com/zy1233/zycode,pi-rust: the Rust ACP agent of zycode (stdio)
+2026-12-10T09:03:39.967545Z,emu198x-machine-sinclair-zx81,0.53.3,0,0,https://github.com/emu198x/sinclair-zx81,Fixed sinclair-zx81 physical board
+2026-12-10T09:05:06.484631Z,raknet,0.1.0,0,0,https://github.com/bedrock-crustaceans/raknet,"Sans-io RakNet client, server and session implementation"
+2026-12-10T09:05:15.929567Z,raknet-tokio,0.1.0,0,0,https://github.com/bedrock-crustaceans/raknet,"Tokio RakNet client and server, built on a sans-io core"
+2026-12-10T09:05:16.445662Z,netlicensing,0.1.0,0,0,https://github.com/Labs64/NetLicensingClient-rust,Rust client for the Labs64 NetLicensing RESTful API
+2026-12-10T09:05:27.070329Z,bevy-raknet,0.1.0,0,0,https://github.com/bedrock-crustaceans/raknet,"RakNet client and server plugins for Bevy, built on a sans-io core"
+2026-12-10T09:05:55.787869Z,glassloom-gpui-desktop,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom renderer based on Zed GPUI 0.2.2
+2026-12-10T09:05:59.13135Z,cortexa-aws-xray,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS XRAY service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T09:06:03.356695Z,glassloom-derive-refineable,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed derive_refineable
+2026-12-10T09:06:08.992484Z,glassloom-gpui-macros,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed gpui_macros
+2026-12-10T09:06:14.705785Z,glassloom-gpui-shared-string,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed gpui_shared_string
+2026-12-10T09:06:20.17392Z,glassloom-gpui-util,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed gpui_util
+2026-12-10T09:08:06.02412Z,helligkeit-i2c,0.1.0,0,0,https://github.com/xnacly/helligkeit,Userspace i2c via linux i2c-dev
+2026-12-10T09:08:13.683748Z,helligkeit,0.1.0,0,0,https://github.com/xnacly/helligkeit,"Control linux device brightness of backlights, leds and DDC/CI monitors"
+2026-12-10T09:08:50.173813Z,type-safe-onepassword-sdk-unofficial-types,0.3.1-rev.1,0,0,https://github.com/sinofseven/type-safe-onepassword-sdk-unofficial,Typed wire models for the unofficial 1Password Desktop App SDK wrapper
+2026-12-10T09:10:01.09915Z,bald-output-apply-i386,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T09:10:19.884199Z,type-safe-onepassword-sdk-unofficial,0.3.1-rev.1,0,0,https://github.com/sinofseven/type-safe-onepassword-sdk-unofficial,Third-party type-safe wrapper for the unofficial 1Password Desktop App SDK
+2026-12-10T09:11:01.227437Z,ala-graph-macros,0.1.0,0,0,https://tangled.org/beeauvin.com/ala,"The macros of ala-graph: #[event], #[node] and #[graph]. Use them through ala-graph or ala."
+2026-12-10T09:11:06.457882Z,ala-graph,0.1.0,0,0,https://tangled.org/beeauvin.com/ala,"Events, nodes, and the typed edges a graph checks when it compiles."
+2026-12-10T09:11:07.759433Z,ala-data,0.1.0,0,0,https://tangled.org/beeauvin.com/ala,"Memory that stays where it is and is worked on in turns, handed out in batches."
+2026-12-10T09:11:09.452795Z,ala,0.1.0,0,0,https://tangled.org/beeauvin.com/ala,"The core of an event model: every part of à la, each behind a feature of its name."
+2026-12-10T09:12:58.203663Z,movoa-mcp-client,0.1.0,0,0,https://gitlab.com/sweaterswo/movoa-sdks,"Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Zero-dependency Rust Streamable HTTP MCP clien…"
+2026-12-10T09:13:23.021468Z,rustls-graviola-quic,0.4.7,0,0,https://github.com/3tieto/graviola/,"rustls CryptoProvider using Graviola, with QUIC support"
+2026-12-10T09:14:03.254761Z,ran-core,0.0.1,0,0,https://github.com/nora-release/Ran,"Core config, DAG scheduler, watcher, process supervisor, and plugin runtime for ran"
+2026-12-10T09:14:05.471448Z,ran-dev,0.0.1,0,0,https://github.com/nora-release/Ran,"Plugin-driven live dev orchestrator for native polyglot apps (Swift, Rust, CLI, and more)"
+2026-12-10T09:14:07.217474Z,ran-plugin-rust,0.0.1,0,0,https://github.com/nora-release/Ran,Rust Cargo dylib atomic generation hot-swap plugin for ran
+2026-12-10T09:14:08.648354Z,ran-plugin-sdk,0.0.1,0,0,https://github.com/nora-release/Ran,SDK for writing external plugins for ran over stdio JSON-RPC
+2026-12-10T09:14:10.180819Z,ran-plugin-swift,0.0.1,0,0,https://github.com/nora-release/Ran,Incremental SwiftPM CLI builder plugin with inode-safe staging for ran
+2026-12-10T09:14:36.835771Z,fastwsp,0.0.1,0,0,,fastwsp
+2026-12-10T09:14:46.953023Z,tycoon-io,0.1.0,0,0,https://github.com/bojackduy/tycoon-io,"A property-trading board game in your terminal: pixel art, mouse play, bots and online rooms"
+2026-12-10T09:15:11.103702Z,adblock-ast,0.0.1-beta.1,0,0,https://github.com/FilteringDev/adblock-ast-rs,Rust AST toolkit for adblock filter lists
+2026-12-10T09:15:58.592002Z,glassloom-http-client,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed http_client
+2026-12-10T09:17:45.129868Z,tape-kit,0.1.0,0,0,https://github.com/WyattAu/tape-kit,"Market data tape format: OHLCV series with fixed-point prices, monotonic-time validation, gap detection — no_std core"
+2026-12-10T09:18:03.459435Z,factors-kit,0.1.0,0,0,https://github.com/WyattAu/factors-kit,"Factor and macro rate series (Fama-French daily factors, FRED rates): estate.data envelopes, window alignment — no_std core"
+2026-12-10T09:18:34.86932Z,emu198x-runtime-sinclair-zx81,0.53.3,0,0,https://github.com/emu198x/sinclair-zx81,Sinclair ZX81 family metadata and headless runtime wrapper
+2026-12-10T09:19:25.457661Z,leansphincs,0.1.0,0,0,https://github.com/symbolicsoft/leansphincs-rs,"leanSPHINCS, a stateless hash-based signature scheme for Ethereum: a small no_std implementation"
