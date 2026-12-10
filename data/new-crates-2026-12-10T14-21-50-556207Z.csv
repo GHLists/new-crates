@@ -1,0 +1,72 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T13:18:41.233468Z,ganymede,0.1.0,0,0,https://github.com/Inero/ganymede,Public entry point for the Ganymede GPUI desktop framework
+2026-12-10T13:19:35.77881Z,emu198x-common-acorn-bbc-micro,0.53.3,0,0,https://github.com/emu198x/acorn-bbc-micro,Shared BBC Micro family wiring — 6502 + 6845 CRTC + Video ULA + 2x VIA + SN76489
+2026-12-10T13:19:42.696463Z,emu198x-machine-acorn-bbc-master-128,0.53.3,0,0,https://github.com/emu198x/acorn-bbc-micro,Concrete BBC Master128 motherboard
+2026-12-10T13:19:46.283919Z,emu198x-machine-acorn-bbc-micro,0.53.3,0,0,https://github.com/emu198x/acorn-bbc-micro,Concrete BBC ModelB motherboard
+2026-12-10T13:19:51.735292Z,kmipkit,0.1.0,0,0,https://github.com/NeverWe1come/KMIPKit,"A KMIP 2.0, 2.1 and 3.0 client library with a high-level, fluent API."
+2026-12-10T13:20:07.546284Z,bald-fast-relink-inspect,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T13:20:20.868516Z,bald-icf-partition,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T13:20:30.09276Z,bald-incremental-graph,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T13:21:17.398814Z,quadratique-core,0.12.4,0,0,https://github.com/Hebilicious/quadratique,"The Tokio-free, wasm-compatible core of Quadratique: domain rules, plain SQLite event-log store logic and AcidCat application."
+2026-12-10T13:21:21.805186Z,quadratique-migrate-doltlite,0.1.0,0,0,https://github.com/Hebilicious/quadratique,Export a 0.x DoltLite Quadratique workspace.db into a portable JSONL bundle for 1.0.0 SQLite import
+2026-12-10T13:22:21.149876Z,dear-imgui-backend-support,0.24.0,0,0,https://github.com/Latias94/dear-imgui-rs,Shared renderer primitives for dear-imgui-rs backends
+2026-12-10T13:22:50.640964Z,disk-tui,0.2.0,0,0,https://github.com/cesarferreira/disk,"See what is filling your disk, while it scans"
+2026-12-10T13:23:05.583017Z,throng-engine,0.2.1,0,0,https://github.com/Mattbusel/throng,"Multi-core verification engine: content-addressed check cache, coalescing, core-pinned priority scheduling, warm build slots."
+2026-12-10T13:23:07.496593Z,throng-harness,0.2.1,0,0,https://github.com/Mattbusel/throng,"Agent runtime for swarms: providers, scheduler, tools, guard, bus, patterns."
+2026-12-10T13:23:09.555359Z,throng,0.2.1,0,0,https://github.com/Mattbusel/throng,"throng: a Rust agent harness for swarm scale, with a multi-core verification engine."
+2026-12-10T13:23:38.696357Z,typewright,0.1.0,0,0,https://github.com/squillo/typewright,"Write the program in Rust; get TypeScript and JavaScript that are proven, not just type-checked. Typed builders print TS/JS, and an independent parser, an embedded engine and mutation gates check wha…"
+2026-12-10T13:26:44.284682Z,yc-sdk-monitoring,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: monitoring
+2026-12-10T13:28:58.968858Z,stillbeat,0.1.0,0,0,https://github.com/awxkee/stillbeat.git,"Motion artifact cancellation for camera PPG with an IMU noise reference, and fused heart rate tracking"
+2026-12-10T13:29:27.992526Z,selo,0.1.0,0,0,https://github.com/binado/selo,Content-hashed provenance lockfiles with dependency tracking for generated files.
+2026-12-10T13:29:52.840757Z,emu198x-machine-acorn-bbc-micro-b-plus,0.53.3,0,0,https://github.com/emu198x/acorn-bbc-micro,Concrete BBC BPlus motherboard
+2026-12-10T13:30:22.74433Z,bald-input-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T13:32:38.789354Z,agent-airlock-client,0.18.2,0,0,https://github.com/sattyamjjain/agent-airlock,Client for airlock serve: ask agent-airlock whether an AI agent's tool call may run. Fails closed.
+2026-12-10T13:35:52.248123Z,yc-sdk-marketplace,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: marketplace
+2026-12-10T13:40:08.65656Z,ai48code,0.1.0,0,0,https://github.com/sofyan48/AI48Code,Rust AI CLI Coding Agent with a beautiful terminal UI
+2026-12-10T13:40:11.397809Z,emu198x-runtime-acorn-bbc-micro,0.53.3,0,0,https://github.com/emu198x/acorn-bbc-micro,Acorn BBC Micro family metadata and headless runtime wrapper
+2026-12-10T13:40:56.955612Z,hasard-watchdog,0.1.0,0,0,,"Multi-task supervisor and RP2350 (Hasard RISC-V) hardware watchdog driver for no_std, zero-allocation firmware"
+2026-12-10T13:41:25.471653Z,siumai-compat-core,0.0.1-alpha.0,0,0,https://github.com/YumchaLabs/siumai,"Reusable provider execution engines and shared HTTP, SSE, and polling for Siumai"
+2026-12-10T13:41:36.8608Z,siumai-provider-audio,0.0.1-alpha.0,0,0,https://github.com/YumchaLabs/siumai,Native Deepgram and ElevenLabs audio providers for Siumai
+2026-12-10T13:42:17.732196Z,layerstack_mesh_export,0.1.0,0,0,https://github.com/forest-rs/layerstack,Polygon mesh export to USDA/USDC/USDZ (UsdGeomMesh) for layerstack.
+2026-12-10T13:42:42.947953Z,layerstack_schemagen,0.1.0,0,0,https://github.com/forest-rs/layerstack,"Generates the layerstack_schemas tables from OpenUSD's own schema definitions, and compiles schema.usda files as usdGenSchema does."
+2026-12-10T13:45:10.308119Z,tukagu,0.2.0,0,0,https://github.com/bukdu-group/tukagu-rust,"Rust SDK for Tukagu desktop license activation, offline validation, and feature checks"
+2026-12-10T13:46:00.534274Z,yc-sdk-loadbalancer,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: loadbalancer
+2026-12-10T13:49:23.562002Z,hasard-ttp223b,0.3.0,0,0,https://github.com/jorgeandrecastro/hasard-ttp223b,Async no_std TTP223B touch sensor driver for the Hasard ecosystem.
+2026-12-10T13:49:35.705881Z,reme-engine,0.1.0,0,0,https://github.com/agentscope-ai/ReMe,ReMe's in-memory engine for BM25 full-text search and streaming file operations
+2026-12-10T13:50:20.940315Z,emu198x-machine-acorn-electron,0.53.3,0,0,https://github.com/emu198x/acorn-electron,Acorn Electron machine wiring — 6502A + custom ULA
+2026-12-10T13:50:39.025257Z,emu198x-runtime-acorn-electron,0.53.3,0,0,https://github.com/emu198x/acorn-electron,Acorn Electron family metadata and headless runtime wrapper
+2026-12-10T13:52:43.559657Z,loup,0.1.0,0,0,https://github.com/almanaculum/wills,"Storage-agnostic deterministic gateway core: partitioned log state machine, dual-lane credits, hysteresis replay, monotonic-tick leases, model routing, and RLVR episode contracts"
+2026-12-10T13:52:46.195035Z,wide_b38,0.1.1,0,0,https://github.com/dsr2812/balanced38-wide,Native arbitrary-width balanced base-38 integers (BALANCED38 number-system family).
+2026-12-10T13:52:51.033238Z,lupe,0.1.0,0,0,https://github.com/almanaculum/wills,Metered deterministic agentic executor kernel integrating loup and hce pre-commit work budgets
+2026-12-10T13:52:58.197464Z,lupo,0.1.0,0,0,https://github.com/almanaculum/wills,"Exact, order-independent RLVR optimizer kernel using hce::ExactSum64 for GRPO/RLOO advantages and safety-gated policy updates"
+2026-12-10T13:53:06.857002Z,loopem,0.1.0,0,0,https://github.com/almanaculum/wills,"Deterministic closed-loop autopilot kernel with lease fencing, bounded budgets, failure circuit-breaking, and oscillation detection"
+2026-12-10T13:53:23.991215Z,lupum,0.1.0,0,0,https://github.com/almanaculum/wills,"Lupum OS Axum agentic model-routing gateway and observable RLVR service pipeline backed by loup, lupe, lupo, and loopem"
+2026-12-10T13:56:09.246006Z,yc-sdk-gitlab,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: gitlab
+2026-12-10T13:56:51.937335Z,velt-build,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt build helper for build.rs: embeds the app icon and version info into Windows executables (pure Rust, no rc.exe or windres); does nothing on other targets"
+2026-12-10T13:56:56.110466Z,velt-core,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt core: geometry, OKLCH color, signals, spring physics"
+2026-12-10T13:57:26.620261Z,velt-render,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt GPU renderer: SDF squircles, analytic shadows, glass blur, glyph atlas"
+2026-12-10T13:57:43.93388Z,velt-text,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt text: shaping, layout cache, glyph rasterization"
+2026-12-10T13:58:15.097633Z,velt-update,0.2.0,0,0,https://github.com/velt-rs/velt,Velt – signierte Delta-Updates (Ed25519 + bsdiff) mit automatischem Rollback für macOS-App-Bundles; unter Windows und Linux vorerst nur die Update-Prüfung
+2026-12-10T13:58:41.510077Z,chronosdb-core,0.1.1,0,0,https://github.com/Rick-Sanchez-C/chronosdb,Lossless checkpoint & controlled-lossy weight view binary storage engine (CKMF/CKSG/CKCM/CKBK/CKVW/CKSU/CKSM) for ML training
+2026-12-10T13:58:51.031297Z,datalium-strata-mcp,1.0.0,0,0,https://github.com/datalium/strata,"Strata's own MCP client: an MCP server's tools, over stdio or Streamable HTTP, as Datalium Strata tools"
+2026-12-10T14:00:50.514349Z,emu198x-machine-acorn-atom,0.53.3,0,0,https://github.com/emu198x/acorn-atom,Acorn Atom (1980) — 6502 + MC6847 text-mode VDG + 8255 PPI
+2026-12-10T14:02:01.465365Z,termantula-script,0.3.0,0,0,https://github.com/termantula/termantula,Termantula's JavaScript: runs a page's scripts
+2026-12-10T14:03:07.262555Z,mild-notify,0.1.0,0,0,https://github.com/CodeWithRiyan/mild-notify,"Notifications for applications: email (Resend, SMTP), WhatsApp and an in-app inbox, sent through a transactional outbox with retries, failover, delivery tracking, user preferences and quiet hours"
+2026-12-10T14:04:52.581599Z,sysprims-catalog,0.6.0,0,0,https://github.com/3leaps/sysprims,"Process reference data (contract: process-catalog/v0): signals, exit codes and directional profile mappings as generated static tables"
+2026-12-10T14:04:53.251151Z,mild-pay,0.1.0,0,0,https://github.com/CodeWithRiyan/mild-pay,"Payments for Indonesian apps: Midtrans and Xendit checkouts, cashier payments, refunds, subscriptions and an audit trail of every status change, on PostgreSQL or SQLite"
+2026-12-10T14:06:17.491905Z,yc-sdk-devtools,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: devtools
+2026-12-10T14:07:21.751407Z,queen-laravel-rust,0.1.0,0,0,https://github.com/queen-mq/queen,QueenMQ queue driver for Laravel Rust
+2026-12-10T14:07:54.498767Z,rsbinder-broker,0.1.0,0,0,https://github.com/hiking90/rsbinder,"A user-space stand-in for the binder driver (Experimental): the frames an rsbinder process exchanges with it over a Unix socket, and the broker that routes them."
+2026-12-10T14:07:57.417147Z,uv-sigstore,0.0.0,0,0,https://github.com/astral-sh/uv,Placeholder release for uv-sigstore
+2026-12-10T14:08:26.013058Z,velt-cli,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt CLI – new, add, dev, docs, devtools, MCP server for AI agents, bundle (macOS .app/.dmg, Windows .zip/installer, Linux .tar.gz/.deb/AppImage), install, keygen, release (Ed25519 + bsdiff), doctor…"
+2026-12-10T14:08:51.341544Z,polito-api,0.2.0,0,0,https://github.com/polito-students-rs/sdk,API bindings for the polito students API.
+2026-12-10T14:11:11.422165Z,polito-client,0.2.0,0,0,https://github.com/polito-students-rs/sdk,Unofficial async Rust SDK for the Politecnico di Torino students API.
+2026-12-10T14:11:13.072787Z,emu198x-runtime-acorn-atom,0.53.3,0,0,https://github.com/emu198x/acorn-atom,Acorn Atom family metadata and headless runtime wrapper
+2026-12-10T14:14:34.468885Z,rush-search,0.1.0,0,0,https://github.com/worakorn-prince/rush-search,"Keyless multi-engine search, fetch and document reading MCP server"
+2026-12-10T14:15:43.313439Z,subway-cli,0.1.0,0,0,https://github.com/ghaliomar/subway-cli,NYC Subway arrivals and service alerts in your terminal
+2026-12-10T14:15:58.979351Z,laravel-rust-openapi,0.0.1,0,0,https://github.com/g-battaglia/laravel-rust-openapi,"Code-first OpenAPI 3.1 and Swagger UI for Laravel for Rust, generated from typed handlers without endpoint annotations."
+2026-12-10T14:16:25.87002Z,yc-sdk-datatransfer,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: datatransfer
+2026-12-10T14:17:48.541145Z,lynx-wasm,0.1.0,0,0,https://github.com/ykai55/lynx-rust,WAMR Fast-Interp runtime implementing lynx_renderer::Handler for dynamic Wasm pages
+2026-12-10T14:19:04.746877Z,velt-ui,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt UI: element tree, flex layout, springs, events, widgets, theme, inspector"
+2026-12-10T14:20:43.694049Z,resplix-wal-rs,0.1.0,0,0,https://github.com/resplix/wal-rs,"A segmented binary Write-Ahead Log for Rust storage engines, CDC pipelines, and streaming infrastructure."
+2026-12-10T14:21:25.456959Z,emu198x-common-nintendo-game-boy,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Shared Game Boy-family hardware building blocks

@@ -8,79 +8,85 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 13:18 UTC
+## Latest list — 2026-12-10 14:21 UTC
 
-New crates published between 2026-12-10 12:20 UTC and 2026-12-10 13:18 UTC.
+New crates published between 2026-12-10 13:18 UTC and 2026-12-10 14:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T13-18-38-206307Z.csv)
+[Full CSV](data/new-crates-2026-12-10T14-21-50-556207Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 12:22:40 | [nsh-miuix](https://crates.io/crates/nsh-miuix) | 0.1.0 | 0 | A Miuix / HyperOS-style component library for Native Shell (NSH) apps: one Rust… |
-| 2026-12-10 12:25:45 | [yc-sdk](https://crates.io/crates/yc-sdk) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: core runtime |
-| 2026-12-10 12:25:47 | [yc-sdk-quota](https://crates.io/crates/yc-sdk-quota) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: quota |
-| 2026-12-10 12:25:49 | [yc-sdk-reference](https://crates.io/crates/yc-sdk-reference) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: reference |
-| 2026-12-10 12:25:51 | [yc-sdk-ytsaurus](https://crates.io/crates/yc-sdk-ytsaurus) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: ytsaurus |
-| 2026-12-10 12:25:53 | [yc-sdk-speechsense](https://crates.io/crates/yc-sdk-speechsense) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: speechsense |
-| 2026-12-10 12:26:21 | [portfind](https://crates.io/crates/portfind) | 0.1.0 | 0 | Check whether a TCP port is free, find the next free one, and list listening po… |
-| 2026-12-10 12:26:26 | [garmin-connect](https://crates.io/crates/garmin-connect) | 0.5.0 | 0 | Unofficial Rust client for Garmin Connect, ported from the garmin-connect JavaS… |
-| 2026-12-10 12:26:28 | [cidrclash](https://crates.io/crates/cidrclash) | 0.1.0 | 0 | Detect overlapping IPv4 CIDR ranges, for example Docker bridge networks that cl… |
-| 2026-12-10 12:27:36 | [polkit-agentd](https://crates.io/crates/polkit-agentd) | 0.1.0 | 0 | A pluggable polkit authentication agent daemon |
-| 2026-12-10 12:29:37 | [bald-elf-needed](https://crates.io/crates/bald-elf-needed) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 12:29:49 | [bald-elf-partial-reuse](https://crates.io/crates/bald-elf-partial-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 12:30:07 | [bald-elf-replace-old](https://crates.io/crates/bald-elf-replace-old) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 12:30:38 | [layerstack](https://crates.io/crates/layerstack) | 0.1.0 | 0 | AOUSD-aligned, no_std-friendly composition kernel (layer stacks, variants, refe… |
-| 2026-12-10 12:31:26 | [pamp](https://crates.io/crates/pamp) | 0.1.0 | 0 | Private Asynchronous Messaging Protocol (PAMP): wire types, key schedule, and r… |
-| 2026-12-10 12:34:24 | [layerstack_schemas](https://crates.io/crates/layerstack_schemas) | 0.1.0 | 0 | Every schema domain OpenUSD ships (usd, usdGeom, usdShade, usdLux, usdSkel, usd… |
-| 2026-12-10 12:35:33 | [layerstack_io](https://crates.io/crates/layerstack_io) | 0.1.0 | 0 | USDA, USDC and USDZ readers and writers, and explicit stage loading, saving and… |
-| 2026-12-10 12:36:02 | [yc-sdk-smartwebsecurity](https://crates.io/crates/yc-sdk-smartwebsecurity) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: smartwebsecurity |
-| 2026-12-10 12:36:13 | [layerstack_mtlx](https://crates.io/crates/layerstack_mtlx) | 0.1.0 | 0 | MaterialX (.mtlx) reader and UsdShade layer translator for layerstack. |
-| 2026-12-10 12:36:41 | [layerstack_optimize](https://crates.io/crates/layerstack_optimize) | 0.1.0 | 0 | Prepare geometry optimization edits for composed USD stages. |
-| 2026-12-10 12:37:17 | [unftp-site-mime-type](https://crates.io/crates/unftp-site-mime-type) | 0.1.0 | 0 | A SITE MIME-TYPE extension for libunftp that detects the likely media type of a… |
-| 2026-12-10 12:40:15 | [bald-elf-replace-others](https://crates.io/crates/bald-elf-replace-others) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 12:41:18 | [maolan-vocal](https://crates.io/crates/maolan-vocal) | 0.0.1 | 0 | Rust-native RVC-style voice conversion library and CLI using Burn |
-| 2026-12-10 12:41:54 | [fathomdb-vector-simd](https://crates.io/crates/fathomdb-vector-simd) | 0.0.0 | 0 | Pure-Rust SIMD Hamming, SQ8, L2, and cosine vector kernels for FathomDB. |
-| 2026-12-10 12:42:00 | [resplix-sentinel-io](https://crates.io/crates/resplix-sentinel-io) | 1.0.0 | 0 | Runtime fault detection and health monitoring for infrastructure applications. |
-| 2026-12-10 12:43:21 | [layerstack_cli](https://crates.io/crates/layerstack_cli) | 0.1.0 | 0 | Inspect, compare and explain USD scenes from the command line. |
-| 2026-12-10 12:44:33 | [tiffin-dlmalloc](https://crates.io/crates/tiffin-dlmalloc) | 0.1.1 | 0 | dlmalloc for Tiffin apps on Xous: a heap that gives free memory back to the ker… |
-| 2026-12-10 12:44:33 | [tiffin-manifest](https://crates.io/crates/tiffin-manifest) | 0.1.1 | 0 | Tiffin app manifest format, app identity and code hash |
-| 2026-12-10 12:44:34 | [cargo-tiffin](https://crates.io/crates/cargo-tiffin) | 0.1.1 | 0 | Create, build, sign and package Tiffin apps |
-| 2026-12-10 12:44:34 | [tiffin-app](https://crates.io/crates/tiffin-app) | 0.1.1 | 0 | Write Tiffin apps for the Dabao: identity, per-app keys, sealed storage and USB… |
-| 2026-12-10 12:45:47 | [compile-regex](https://crates.io/crates/compile-regex) | 0.1.0 | 0 | Compile-time regular expression validation and parsing |
-| 2026-12-10 12:46:04 | [emu198x-machine-atari-5200-ca020108](https://crates.io/crates/emu198x-machine-atari-5200-ca020108) | 0.53.3 | 0 | Atari 5200 CA020108 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY |
-| 2026-12-10 12:46:07 | [emu198x-machine-atari-5200-ca021374](https://crates.io/crates/emu198x-machine-atari-5200-ca021374) | 0.53.3 | 0 | Atari 5200 CA021374 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY |
-| 2026-12-10 12:46:10 | [yc-sdk-smartcaptcha](https://crates.io/crates/yc-sdk-smartcaptcha) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: smartcaptcha |
-| 2026-12-10 12:50:01 | [bald-elf-reuse](https://crates.io/crates/bald-elf-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 12:51:05 | [layerstack_wasm](https://crates.io/crates/layerstack_wasm) | 0.1.0 | 0 | WebAssembly bindings for Layerstack: open, resolve, inspect, explain and edit a… |
-| 2026-12-10 12:52:33 | [stillpost-client](https://crates.io/crates/stillpost-client) | 0.1.0 | 0 | The Rust client library for Stillpost: a complete PAMP client as a library, and… |
-| 2026-12-10 12:56:18 | [yc-sdk-searchapi](https://crates.io/crates/yc-sdk-searchapi) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: searchapi |
-| 2026-12-10 12:56:30 | [laravel-ticketing](https://crates.io/crates/laravel-ticketing) | 0.1.0 | 0 | Ticketing for Laravel Rust: events and ticket types the business defines, reser… |
-| 2026-12-10 12:57:59 | [universal-solver](https://crates.io/crates/universal-solver) | 0.1.0 | 0 | Pure safe Rust sub-second optimization solver for linear and non-linear continu… |
-| 2026-12-10 12:58:13 | [ganymede-bridge](https://crates.io/crates/ganymede-bridge) | 0.1.0 | 0 | JavaScript-to-native bridge for Ganymede |
-| 2026-12-10 12:58:14 | [ganymede-hermes](https://crates.io/crates/ganymede-hermes) | 0.1.0 | 0 | Hermes JavaScript runtime integration for Ganymede |
-| 2026-12-10 12:58:14 | [ganymede-linux](https://crates.io/crates/ganymede-linux) | 0.1.0 | 0 | Linux platform integration for Ganymede |
-| 2026-12-10 12:58:15 | [ganymede-mac](https://crates.io/crates/ganymede-mac) | 0.1.0 | 0 | macOS platform integration for Ganymede |
-| 2026-12-10 12:58:15 | [ganymede-renderer](https://crates.io/crates/ganymede-renderer) | 0.1.0 | 0 | GPUI rendering primitives for Ganymede |
-| 2026-12-10 13:00:00 | [emu198x-runtime-atari-5200](https://crates.io/crates/emu198x-runtime-atari-5200) | 0.53.3 | 0 | Atari 5200 family metadata and headless runtime wrapper |
-| 2026-12-10 13:02:13 | [ripplet-reactive](https://crates.io/crates/ripplet-reactive) | 0.2.0 | 0 | Fine-grained reactive core (signals, memos, effects, owners, context) for Rippl… |
-| 2026-12-10 13:02:20 | [sigver](https://crates.io/crates/sigver) | 1.0.0 | 0 | A crate to allow verification of a function's signature against a contract usin… |
-| 2026-12-10 13:02:25 | [ripplet](https://crates.io/crates/ripplet) | 0.2.0 | 0 | A Solid/React/Next-style application framework for GPUI |
-| 2026-12-10 13:02:48 | [lynx-renderer-sys](https://crates.io/crates/lynx-renderer-sys) | 0.1.0 | 0 | Raw C ABI bindings for Lynx Native Renderer |
-| 2026-12-10 13:02:49 | [stylist-lynx-cssc](https://crates.io/crates/stylist-lynx-cssc) | 0.1.0 | 0 | Experimental Stylist CSS to Lynx ruleList converter |
-| 2026-12-10 13:02:50 | [lynx-css-build](https://crates.io/crates/lynx-css-build) | 0.1.0 | 0 | Build-script support for compiling static Stylist CSS into Lynx fragments |
-| 2026-12-10 13:02:50 | [lynx-renderer](https://crates.io/crates/lynx-renderer) | 0.1.0 | 0 | Safe, zero-shadow-DOM Rust API over the Lynx Native Renderer C ABI |
-| 2026-12-10 13:02:51 | [lynx-dioxus](https://crates.io/crates/lynx-dioxus) | 0.1.0 | 0 | Dioxus VirtualDom renderer backend for LynxEngine |
-| 2026-12-10 13:03:30 | [sigless-program](https://crates.io/crates/sigless-program) | 0.1.0 | 0 | Solana program for sigless wallets, which spend by committing to and then revea… |
-| 2026-12-10 13:03:48 | [sigless](https://crates.io/crates/sigless) | 0.1.0 | 0 | A Solana wallet that spends by committing to and then revealing a hash secret,… |
-| 2026-12-10 13:04:15 | [wiresqueeze](https://crates.io/crates/wiresqueeze) | 0.1.0 | 0 | Lossless compression for JSON and text using JSON Schema or regex constraints |
-| 2026-12-10 13:06:26 | [yc-sdk-quotamanager](https://crates.io/crates/yc-sdk-quotamanager) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: quotamanager |
-| 2026-12-10 13:08:41 | [ganymede-win](https://crates.io/crates/ganymede-win) | 0.1.0 | 0 | Windows platform integration for Ganymede |
-| 2026-12-10 13:10:52 | [speakmux](https://crates.io/crates/speakmux) | 0.0.0 | 0 | Every speech engine, one API. Self-hosted, OpenAI-compatible gateway for speech… |
-| 2026-12-10 13:15:46 | [lynx-host](https://crates.io/crates/lynx-host) | 0.1.0 | 0 | Cross-platform host runtime for lynx-renderer (macOS desktop + Android LynxView) |
-| 2026-12-10 13:15:59 | [trezor-stabby-macros](https://crates.io/crates/trezor-stabby-macros) | 72.2.3-trezor.0 | 0 | the macros that make working with stabby possible, you shouldn't add this crate… |
-| 2026-12-10 13:16:35 | [yc-sdk-oauth](https://crates.io/crates/yc-sdk-oauth) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: oauth |
-| 2026-12-10 13:17:52 | [trezor-stabby-abi](https://crates.io/crates/trezor-stabby-abi) | 72.2.3-trezor.0 | 0 | stabby's core ABI, you shouldn't add this crate to your dependencies, only `sta… |
-| 2026-12-10 13:18:25 | [trezor-stabby](https://crates.io/crates/trezor-stabby) | 72.2.3-trezor.0 | 0 | A Stable ABI for Rust with compact sum-types (Trezor fork, use at your own risk… |
+| 2026-12-10 13:18:41 | [ganymede](https://crates.io/crates/ganymede) | 0.1.0 | 0 | Public entry point for the Ganymede GPUI desktop framework |
+| 2026-12-10 13:19:35 | [emu198x-common-acorn-bbc-micro](https://crates.io/crates/emu198x-common-acorn-bbc-micro) | 0.53.3 | 0 | Shared BBC Micro family wiring — 6502 + 6845 CRTC + Video ULA + 2x VIA + SN76489 |
+| 2026-12-10 13:19:42 | [emu198x-machine-acorn-bbc-master-128](https://crates.io/crates/emu198x-machine-acorn-bbc-master-128) | 0.53.3 | 0 | Concrete BBC Master128 motherboard |
+| 2026-12-10 13:19:46 | [emu198x-machine-acorn-bbc-micro](https://crates.io/crates/emu198x-machine-acorn-bbc-micro) | 0.53.3 | 0 | Concrete BBC ModelB motherboard |
+| 2026-12-10 13:19:51 | [kmipkit](https://crates.io/crates/kmipkit) | 0.1.0 | 0 | A KMIP 2.0, 2.1 and 3.0 client library with a high-level, fluent API. |
+| 2026-12-10 13:20:07 | [bald-fast-relink-inspect](https://crates.io/crates/bald-fast-relink-inspect) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 13:20:20 | [bald-icf-partition](https://crates.io/crates/bald-icf-partition) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 13:20:30 | [bald-incremental-graph](https://crates.io/crates/bald-incremental-graph) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 13:21:17 | [quadratique-core](https://crates.io/crates/quadratique-core) | 0.12.4 | 0 | The Tokio-free, wasm-compatible core of Quadratique: domain rules, plain SQLite… |
+| 2026-12-10 13:21:21 | [quadratique-migrate-doltlite](https://crates.io/crates/quadratique-migrate-doltlite) | 0.1.0 | 0 | Export a 0.x DoltLite Quadratique workspace.db into a portable JSONL bundle for… |
+| 2026-12-10 13:22:21 | [dear-imgui-backend-support](https://crates.io/crates/dear-imgui-backend-support) | 0.24.0 | 0 | Shared renderer primitives for dear-imgui-rs backends |
+| 2026-12-10 13:22:50 | [disk-tui](https://crates.io/crates/disk-tui) | 0.2.0 | 0 | See what is filling your disk, while it scans |
+| 2026-12-10 13:23:05 | [throng-engine](https://crates.io/crates/throng-engine) | 0.2.1 | 0 | Multi-core verification engine: content-addressed check cache, coalescing, core… |
+| 2026-12-10 13:23:07 | [throng-harness](https://crates.io/crates/throng-harness) | 0.2.1 | 0 | Agent runtime for swarms: providers, scheduler, tools, guard, bus, patterns. |
+| 2026-12-10 13:23:09 | [throng](https://crates.io/crates/throng) | 0.2.1 | 0 | throng: a Rust agent harness for swarm scale, with a multi-core verification en… |
+| 2026-12-10 13:23:38 | [typewright](https://crates.io/crates/typewright) | 0.1.0 | 0 | Write the program in Rust; get TypeScript and JavaScript that are proven, not j… |
+| 2026-12-10 13:26:44 | [yc-sdk-monitoring](https://crates.io/crates/yc-sdk-monitoring) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: monitoring |
+| 2026-12-10 13:28:58 | [stillbeat](https://crates.io/crates/stillbeat) | 0.1.0 | 0 | Motion artifact cancellation for camera PPG with an IMU noise reference, and fu… |
+| 2026-12-10 13:29:27 | [selo](https://crates.io/crates/selo) | 0.1.0 | 0 | Content-hashed provenance lockfiles with dependency tracking for generated file… |
+| 2026-12-10 13:29:52 | [emu198x-machine-acorn-bbc-micro-b-plus](https://crates.io/crates/emu198x-machine-acorn-bbc-micro-b-plus) | 0.53.3 | 0 | Concrete BBC BPlus motherboard |
+| 2026-12-10 13:30:22 | [bald-input-archive](https://crates.io/crates/bald-input-archive) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 13:32:38 | [agent-airlock-client](https://crates.io/crates/agent-airlock-client) | 0.18.2 | 0 | Client for airlock serve: ask agent-airlock whether an AI agent's tool call may… |
+| 2026-12-10 13:35:52 | [yc-sdk-marketplace](https://crates.io/crates/yc-sdk-marketplace) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: marketplace |
+| 2026-12-10 13:40:08 | [ai48code](https://crates.io/crates/ai48code) | 0.1.0 | 0 | Rust AI CLI Coding Agent with a beautiful terminal UI |
+| 2026-12-10 13:40:11 | [emu198x-runtime-acorn-bbc-micro](https://crates.io/crates/emu198x-runtime-acorn-bbc-micro) | 0.53.3 | 0 | Acorn BBC Micro family metadata and headless runtime wrapper |
+| 2026-12-10 13:40:56 | [hasard-watchdog](https://crates.io/crates/hasard-watchdog) | 0.1.0 | 0 | Multi-task supervisor and RP2350 (Hasard RISC-V) hardware watchdog driver for n… |
+| 2026-12-10 13:41:25 | [siumai-compat-core](https://crates.io/crates/siumai-compat-core) | 0.0.1-alpha.0 | 0 | Reusable provider execution engines and shared HTTP, SSE, and polling for Siumai |
+| 2026-12-10 13:41:36 | [siumai-provider-audio](https://crates.io/crates/siumai-provider-audio) | 0.0.1-alpha.0 | 0 | Native Deepgram and ElevenLabs audio providers for Siumai |
+| 2026-12-10 13:42:17 | [layerstack_mesh_export](https://crates.io/crates/layerstack_mesh_export) | 0.1.0 | 0 | Polygon mesh export to USDA/USDC/USDZ (UsdGeomMesh) for layerstack. |
+| 2026-12-10 13:42:42 | [layerstack_schemagen](https://crates.io/crates/layerstack_schemagen) | 0.1.0 | 0 | Generates the layerstack_schemas tables from OpenUSD's own schema definitions,… |
+| 2026-12-10 13:45:10 | [tukagu](https://crates.io/crates/tukagu) | 0.2.0 | 0 | Rust SDK for Tukagu desktop license activation, offline validation, and feature… |
+| 2026-12-10 13:46:00 | [yc-sdk-loadbalancer](https://crates.io/crates/yc-sdk-loadbalancer) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: loadbalancer |
+| 2026-12-10 13:49:23 | [hasard-ttp223b](https://crates.io/crates/hasard-ttp223b) | 0.3.0 | 0 | Async no_std TTP223B touch sensor driver for the Hasard ecosystem. |
+| 2026-12-10 13:49:35 | [reme-engine](https://crates.io/crates/reme-engine) | 0.1.0 | 0 | ReMe's in-memory engine for BM25 full-text search and streaming file operations |
+| 2026-12-10 13:50:20 | [emu198x-machine-acorn-electron](https://crates.io/crates/emu198x-machine-acorn-electron) | 0.53.3 | 0 | Acorn Electron machine wiring — 6502A + custom ULA |
+| 2026-12-10 13:50:39 | [emu198x-runtime-acorn-electron](https://crates.io/crates/emu198x-runtime-acorn-electron) | 0.53.3 | 0 | Acorn Electron family metadata and headless runtime wrapper |
+| 2026-12-10 13:52:43 | [loup](https://crates.io/crates/loup) | 0.1.0 | 0 | Storage-agnostic deterministic gateway core: partitioned log state machine, dua… |
+| 2026-12-10 13:52:46 | [wide_b38](https://crates.io/crates/wide_b38) | 0.1.1 | 0 | Native arbitrary-width balanced base-38 integers (BALANCED38 number-system fami… |
+| 2026-12-10 13:52:51 | [lupe](https://crates.io/crates/lupe) | 0.1.0 | 0 | Metered deterministic agentic executor kernel integrating loup and hce pre-comm… |
+| 2026-12-10 13:52:58 | [lupo](https://crates.io/crates/lupo) | 0.1.0 | 0 | Exact, order-independent RLVR optimizer kernel using hce::ExactSum64 for GRPO/R… |
+| 2026-12-10 13:53:06 | [loopem](https://crates.io/crates/loopem) | 0.1.0 | 0 | Deterministic closed-loop autopilot kernel with lease fencing, bounded budgets,… |
+| 2026-12-10 13:53:23 | [lupum](https://crates.io/crates/lupum) | 0.1.0 | 0 | Lupum OS Axum agentic model-routing gateway and observable RLVR service pipelin… |
+| 2026-12-10 13:56:09 | [yc-sdk-gitlab](https://crates.io/crates/yc-sdk-gitlab) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: gitlab |
+| 2026-12-10 13:56:51 | [velt-build](https://crates.io/crates/velt-build) | 0.2.0 | 0 | Velt build helper for build.rs: embeds the app icon and version info into Windo… |
+| 2026-12-10 13:56:56 | [velt-core](https://crates.io/crates/velt-core) | 0.2.0 | 0 | Velt core: geometry, OKLCH color, signals, spring physics |
+| 2026-12-10 13:57:26 | [velt-render](https://crates.io/crates/velt-render) | 0.2.0 | 0 | Velt GPU renderer: SDF squircles, analytic shadows, glass blur, glyph atlas |
+| 2026-12-10 13:57:43 | [velt-text](https://crates.io/crates/velt-text) | 0.2.0 | 0 | Velt text: shaping, layout cache, glyph rasterization |
+| 2026-12-10 13:58:15 | [velt-update](https://crates.io/crates/velt-update) | 0.2.0 | 0 | Velt – signierte Delta-Updates (Ed25519 + bsdiff) mit automatischem Rollback fü… |
+| 2026-12-10 13:58:41 | [chronosdb-core](https://crates.io/crates/chronosdb-core) | 0.1.1 | 0 | Lossless checkpoint & controlled-lossy weight view binary storage engine (CKMF/… |
+| 2026-12-10 13:58:51 | [datalium-strata-mcp](https://crates.io/crates/datalium-strata-mcp) | 1.0.0 | 0 | Strata's own MCP client: an MCP server's tools, over stdio or Streamable HTTP,… |
+| 2026-12-10 14:00:50 | [emu198x-machine-acorn-atom](https://crates.io/crates/emu198x-machine-acorn-atom) | 0.53.3 | 0 | Acorn Atom (1980) — 6502 + MC6847 text-mode VDG + 8255 PPI |
+| 2026-12-10 14:02:01 | [termantula-script](https://crates.io/crates/termantula-script) | 0.3.0 | 0 | Termantula's JavaScript: runs a page's scripts |
+| 2026-12-10 14:03:07 | [mild-notify](https://crates.io/crates/mild-notify) | 0.1.0 | 0 | Notifications for applications: email (Resend, SMTP), WhatsApp and an in-app in… |
+| 2026-12-10 14:04:52 | [sysprims-catalog](https://crates.io/crates/sysprims-catalog) | 0.6.0 | 0 | Process reference data (contract: process-catalog/v0): signals, exit codes and… |
+| 2026-12-10 14:04:53 | [mild-pay](https://crates.io/crates/mild-pay) | 0.1.0 | 0 | Payments for Indonesian apps: Midtrans and Xendit checkouts, cashier payments,… |
+| 2026-12-10 14:06:17 | [yc-sdk-devtools](https://crates.io/crates/yc-sdk-devtools) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: devtools |
+| 2026-12-10 14:07:21 | [queen-laravel-rust](https://crates.io/crates/queen-laravel-rust) | 0.1.0 | 0 | QueenMQ queue driver for Laravel Rust |
+| 2026-12-10 14:07:54 | [rsbinder-broker](https://crates.io/crates/rsbinder-broker) | 0.1.0 | 0 | A user-space stand-in for the binder driver (Experimental): the frames an rsbin… |
+| 2026-12-10 14:07:57 | [uv-sigstore](https://crates.io/crates/uv-sigstore) | 0.0.0 | 0 | Placeholder release for uv-sigstore |
+| 2026-12-10 14:08:26 | [velt-cli](https://crates.io/crates/velt-cli) | 0.2.0 | 0 | Velt CLI – new, add, dev, docs, devtools, MCP server for AI agents, bundle (mac… |
+| 2026-12-10 14:08:51 | [polito-api](https://crates.io/crates/polito-api) | 0.2.0 | 0 | API bindings for the polito students API. |
+| 2026-12-10 14:11:11 | [polito-client](https://crates.io/crates/polito-client) | 0.2.0 | 0 | Unofficial async Rust SDK for the Politecnico di Torino students API. |
+| 2026-12-10 14:11:13 | [emu198x-runtime-acorn-atom](https://crates.io/crates/emu198x-runtime-acorn-atom) | 0.53.3 | 0 | Acorn Atom family metadata and headless runtime wrapper |
+| 2026-12-10 14:14:34 | [rush-search](https://crates.io/crates/rush-search) | 0.1.0 | 0 | Keyless multi-engine search, fetch and document reading MCP server |
+| 2026-12-10 14:15:43 | [subway-cli](https://crates.io/crates/subway-cli) | 0.1.0 | 0 | NYC Subway arrivals and service alerts in your terminal |
+| 2026-12-10 14:15:58 | [laravel-rust-openapi](https://crates.io/crates/laravel-rust-openapi) | 0.0.1 | 0 | Code-first OpenAPI 3.1 and Swagger UI for Laravel for Rust, generated from type… |
+| 2026-12-10 14:16:25 | [yc-sdk-datatransfer](https://crates.io/crates/yc-sdk-datatransfer) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: datatransfer |
+| 2026-12-10 14:17:48 | [lynx-wasm](https://crates.io/crates/lynx-wasm) | 0.1.0 | 0 | WAMR Fast-Interp runtime implementing lynx_renderer::Handler for dynamic Wasm p… |
+| 2026-12-10 14:19:04 | [velt-ui](https://crates.io/crates/velt-ui) | 0.2.0 | 0 | Velt UI: element tree, flex layout, springs, events, widgets, theme, inspector |
+| 2026-12-10 14:20:43 | [resplix-wal-rs](https://crates.io/crates/resplix-wal-rs) | 0.1.0 | 0 | A segmented binary Write-Ahead Log for Rust storage engines, CDC pipelines, and… |
+| 2026-12-10 14:21:25 | [emu198x-common-nintendo-game-boy](https://crates.io/crates/emu198x-common-nintendo-game-boy) | 0.53.3 | 0 | Shared Game Boy-family hardware building blocks |
 
 ## Data source
 
