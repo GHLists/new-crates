@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T14:22:05.056736Z,lizo,0.0.1,0,0,https://github.com/janitochvvll2311/lizo,Name reservation for the Lizo layout engine (implementation lands in 0.1.0)
+2026-12-10T14:22:51.260649Z,specbreak,0.1.0,0,0,https://github.com/david-engelmann/specbreak,"A jailbreak for formal specifications: pay a rival model to ship a wrong Rust program with a genuine kernel-checked proof, and price the break."
+2026-12-10T14:25:05.973887Z,agalma,0.1.0,0,0,https://github.com/posit-dev/agalma,"Theming vocabulary and theme structures for data visualization: lengths, palettes, element cascades, and a YAML theme format."
+2026-12-10T14:25:43.973665Z,yawn-bits-derive,0.2.0,0,0,https://github.com/yawn-rs/yawn,The derive of yawn-bits
+2026-12-10T14:25:45.202125Z,yawn-split,0.2.0,0,0,https://github.com/yawn-rs/yawn,Splits a linked wasm module into a main module and lazily loaded route modules
+2026-12-10T14:25:46.411375Z,yawn-bits,0.2.0,0,0,https://github.com/yawn-rs/yawn,"Yawn's binary wire format: positional, bounded, versioned by a type hash"
+2026-12-10T14:25:50.30555Z,borax-core,0.1.0,0,0,https://github.com/Kinubi/borax,"Consensus rules for the Borax proof-of-stake chain: transactions, blocks, state transition and fork choice. no_std + alloc."
+2026-12-10T14:26:20.64385Z,borax-network,0.1.0,0,0,https://github.com/Kinubi/borax,"Wire protocol and network transports (libp2p, iroh, and a small embedded libp2p-compatible stack) for Borax nodes."
+2026-12-10T14:26:24.892095Z,tauri-plugin-tukagu,0.2.0,0,0,https://github.com/bukdu-group/tukagu-tauri,"Tauri 2 plugin for Tukagu desktop licensing, activation, and EULA acceptance"
+2026-12-10T14:26:32.009998Z,borax-node,0.1.0,0,0,https://github.com/Kinubi/borax,"Transport- and storage-agnostic node engine for the Borax proof-of-stake chain: sync, mempool, block production and fork handling. no_std + alloc."
+2026-12-10T14:26:33.590218Z,yc-sdk-datacatalog,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: datacatalog
+2026-12-10T14:28:17.957718Z,sabr,0.1.0,0,0,https://github.com/AghastyGD/gunda,Sans-IO client for YouTube's SABR streaming protocol and its UMP framing
+2026-12-10T14:28:23.252716Z,rules-chess,0.1.0,0,0,https://github.com/mwo-dk/bragd,"The rules of chess and its Variants: chess960, shatranj, chaturanga, king of the hill, racing kings and Seirawan. The authority for legal moves in Bragd."
+2026-12-10T14:28:26.792435Z,rules-draughts,0.1.0,0,0,https://github.com/mwo-dk/bragd,Draughts and checkers. International 10x10 first; the 8x8 Variants fall out as flag combinations.
+2026-12-10T14:28:30.246068Z,rules-go,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Go on 9x9, 13x13 and 19x19, with groups, liberties, ko and scoring."
+2026-12-10T14:28:33.767814Z,rules-shogi,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Shogi. Captured pieces change sides and come back, which no other Game family here does."
+2026-12-10T14:28:37.392672Z,rules-xiangqi,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Xiangqi and janggi: the river, the palaces and the cannon."
+2026-12-10T14:29:14.635168Z,velt-kit,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt Kit – optionale shadcn/ui-Komponenten: Toasts, Menüs, Combobox, Datepicker, Sheets, Tree, Pagination u. v. m."
+2026-12-10T14:30:20.241212Z,tachyon_server,0.2.0,0,0,https://github.com/TachyonConcepts/TachyonConcept,"HTTP/1.1 server on io_uring: one ring per core, stable Rust, nothing left on the table. Linux, x86-64 with AVX2."
+2026-12-10T14:30:46.411274Z,tauri-plugin-update-flow,0.1.0,0,0,https://github.com/abdell1999/tauri-update-flow,Update flow for Tauri v2 desktop apps: exit gate and release helpers.
+2026-12-10T14:31:33.322899Z,lizo-layout,0.0.1,0,0,https://github.com/janitochvvll2311/lizo-layout,Name reservation for the Lizo layout engine (implementation lands in 0.1.0)
+2026-12-10T14:31:33.540196Z,emu198x-machine-nintendo-game-boy,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Fixed Dmg Game Boy execution board
+2026-12-10T14:33:27.556057Z,tamdae-system-cleaner,0.1.1,0,0,https://github.com/yerasuu/System-Cleaner,"Recursive Linux system cleanup: package caches, build artifacts, editor caches, containers and logs, with a dry-run mode"
+2026-12-10T14:34:29.824269Z,rcrom,0.6.5,0,0,https://github.com/elpapimango/retroclawd-tools,"Inspect and fix Mega Drive, PC Engine, NES and Super Nintendo ROM images (retroclawd tools)"
+2026-12-10T14:36:41.72689Z,yc-sdk-connectionmanager,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: connectionmanager
+2026-12-10T14:37:58.766689Z,spline-approx,0.2.1,0,0,https://github.com/AlfredWeirich/ferro-spline-approx,B-spline approximations
+2026-12-10T14:38:11.458073Z,gpui-kinetic,0.1.0,0,0,https://github.com/Fly-onlyone/gpui-kinetic,"Springs, entrances and stagger for GPUI, with a global motion speed factor"
+2026-12-10T14:38:29.778274Z,bragd-gamefiles,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Readers for board-game files (PGN, SCID, ChessBase, Polyglot books, SGF, KIF and CSA, xiangqi DhtmlXQ, PDN, bridge PBN), a games table and a position index with its opening tree. Each reads from any…"
+2026-12-10T14:39:09.857884Z,mild-auth,0.1.0,0,0,https://github.com/CodeWithRiyan/mild-auth,"Authentication and authorization for axum apps: sign-in, organizations, roles, permissions, tokens and API keys, stored in SQLite or PostgreSQL"
+2026-12-10T14:40:00.470861Z,shorguard,0.1.0,0,0,https://github.com/auwalrg8/shorguard,"Classify Bitcoin outputs by public-key exposure using the draft BIP-362 levels (offline-first, no network access)."
+2026-12-10T14:40:24.071185Z,velt-shell,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt shell: native window, event loop, frame pacing, headless snapshots"
+2026-12-10T14:41:40.982594Z,emu198x-machine-nintendo-game-boy-advance,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Fixed Agb Game Boy execution board
+2026-12-10T14:42:18.746149Z,vxl-trials,0.1.0,0,0,https://github.com/tyleo/tyt,The voxel-modeling trial harness behind vxl's dev commands.
+2026-12-10T14:43:00.991427Z,tyt-release,0.1.0,0,0,https://github.com/tyleo/tyt,Releases the named tyt workspace crates and only the workspace crates they need.
+2026-12-10T14:43:19.830802Z,tyt-dev,0.1.0,0,0,https://github.com/tyleo/tyt,"The commands for working on the tyt repository: scaffolding, releases, git hooks, and the vxl trials."
+2026-12-10T14:45:48.630519Z,yc-sdk-cloudrouter,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: cloudrouter
+2026-12-10T14:47:53.198609Z,cartesius,0.2.1,0,0,,"A plotting library for Rust, providing a simple grid layout for various 2D and interactive 3D charts."
+2026-12-10T14:49:39.394988Z,clash-royale-api-rust,0.1.0,0,0,https://github.com/AndreVarandas/clash-royale-api-rust,"An unofficial async Rust client for the official Clash Royale API, designed for humans and AI agents."
+2026-12-10T14:51:00.884695Z,velt-testing,0.2.0,0,0,https://github.com/velt-rs/velt,"UI tests for Velt apps with plain `cargo test`: headless TestApp, clicks, keys, assertions, tree and image snapshots"
+2026-12-10T14:51:14.50411Z,chromarotor_rust,0.0.1,0,0,,An experimental RGB rotor cipher for learning purposes.
+2026-12-10T14:51:47.696159Z,emu198x-machine-nintendo-game-boy-color,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Fixed Cgb Game Boy execution board
+2026-12-10T14:54:17.344449Z,speedyspec-wp-list-tables-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's classic admin list tables as a contract: the screen entry, isolated main query, columns, rows, views and pagination the admin answers use."
+2026-12-10T14:54:18.976262Z,speedyspec-wp-dashboard-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's classic dashboard as contracts: the dashboard setup and meta boxes, community events, feeds and the browser and PHP happy checks."
+2026-12-10T14:54:20.61948Z,speedyspec-wp-comments-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's comments as contracts: comment reads, comment writes and the comment template functions the admin routes use."
+2026-12-10T14:54:22.139967Z,speedyspec-wp-links-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,WordPress's link manager as contracts: bookmark reads and bookmark writes the admin routes use.
+2026-12-10T14:55:57.274492Z,yc-sdk-cloudapps,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: cloudapps
+2026-12-10T14:58:01.593543Z,kisya_edbt_derive,0.2.0,0,0,https://github.com/kisya-games/kisya_edbt,Derive macros for kisya_edbt
+2026-12-10T15:01:10.635484Z,velt,0.2.0,0,0,https://github.com/velt-rs/velt,"Velt – a GPU-native desktop UI framework in pure Rust. No WebView, no JS, 120+ FPS."
+2026-12-10T15:01:55.629782Z,emu198x-machine-nintendo-game-boy-pocket,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Fixed Mgb Game Boy execution board
+2026-12-10T15:04:57.137418Z,stratum-local,0.3.0,0,0,https://git.mutatrum.com/mutatrum/stratum-local-rs,Zero-allocation no_std implementation of the Stratum Local mining protocol
+2026-12-10T15:05:12.601471Z,barkus-core,0.1.0,0,0,https://github.com/DataDog/barkus,"Core grammar IR, fixed-width decision tape codec, and structure-aware mutation engine for Barkus"
+2026-12-10T15:05:31.8358Z,barkus-parser-common,0.1.0,0,0,https://github.com/DataDog/barkus,Shared tokenization and IR-building utilities for Barkus grammar frontends
+2026-12-10T15:05:50.662009Z,barkus-ebnf,0.1.0,0,0,https://github.com/DataDog/barkus,EBNF grammar frontend for Barkus
+2026-12-10T15:06:05.465581Z,yc-sdk-cic,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: cic
+2026-12-10T15:08:51.191959Z,bcs60,0.1.0,0,0,https://github.com/dsr2812/balanced38-bcs,Exact base-60 rationals with the honesty bit (BALANCED38 number-system family).
+2026-12-10T15:12:02.517394Z,emu198x-machine-nintendo-super-game-boy,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Fixed Sgb Game Boy execution board
+2026-12-10T15:15:43.998777Z,windows-kill,4.0.0-beta.8,0,0,https://github.com/ElyDotDev/windows-kill,"Send Ctrl+C, Ctrl+Break, close and other signals to Windows processes, one process or a whole tree, then wait for them to exit or end them."
+2026-12-10T15:16:13.421399Z,yc-sdk-cdn,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: cdn
+2026-12-10T15:18:57.146775Z,miautar,0.1.0,0,0,https://github.com/juicerq/Miautar,Deterministic cat avatars from any name
