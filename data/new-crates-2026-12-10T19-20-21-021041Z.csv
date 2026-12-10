@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T18:21:39.955261Z,rivio-ktls,0.1.1,0,0,https://github.com/rakai93/rivio,TLS via rustls with kTLS (kernel TLS) offload using rivio
+2026-12-10T18:21:49.344191Z,rivio-macros,0.1.1,0,0,https://github.com/rakai93/rivio,Procedural macros for rivio
+2026-12-10T18:21:57.569336Z,statengine-persist-postgres,0.0.1,0,0,https://github.com/hushink/statengine,PostgreSQL-backed snapshot persister for statengine
+2026-12-10T18:22:04.560543Z,dji-psdk-sys,0.1.0,0,0,https://github.com/Garbaz/dji-psdk-rs,"Raw FFI bindings to the DJI Payload SDK (PSDK), generated with bindgen"
+2026-12-10T18:22:05.14031Z,zink_pdf,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"PDF output for Zink's drawing lists, with selectable text"
+2026-12-10T18:22:06.998957Z,statengine-persist-redb,0.0.1,0,0,https://github.com/hushink/statengine,redb-backed snapshot persister for statengine
+2026-12-10T18:22:07.411544Z,dji-psdk,0.1.0,0,0,https://github.com/Garbaz/dji-psdk-rs,A safe Rust API for the DJI Payload SDK (PSDK)
+2026-12-10T18:22:09.841593Z,dji-psdk-telemetry,0.1.0,0,0,https://github.com/Garbaz/dji-psdk-rs,"Aircraft telemetry for the DJI Payload SDK (PSDK), on dji-psdk"
+2026-12-10T18:23:18.546727Z,emu198x-machine-commodore-c64c-pal,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Fixed commodore-c64c-pal configuration owner
+2026-12-10T18:26:20.299531Z,evocaslab-tierline,0.1.3,0,0,https://github.com/evocaslab/tierline,"tierline: check a repo's development-flow tiers, budgets and gate wiring"
+2026-12-10T18:26:43.830942Z,epcis-client,0.3.0,0,0,https://github.com/MATANGAresearch/epcis-sdk,"Transport-agnostic GS1 EPCIS 2.0 Capture, Query, and Standing Subscription protocol client."
+2026-12-10T18:31:04.031242Z,migraft,0.1.0,0,0,https://github.com/conao3/rust-migraft,Offline DDL-to-migration SQL generator with static lock/hazard checks and a Lean 4 verified diff core
+2026-12-10T18:32:44.626965Z,zink_text,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Text for Zink's figures, laid out by typst into drawing lists"
+2026-12-10T18:33:27.75048Z,emu198x-machine-commodore-c128-ntsc,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Fixed commodore-c128-ntsc configuration owner
+2026-12-10T18:37:40.421198Z,laracrust-meta-testing,0.1.0,0,0,https://github.com/Laracrust/MetaTesting,Testing helpers for Laravel Rust package authors.
+2026-12-10T18:37:43.945999Z,laracrust-meta-model,0.1.0,0,0,https://github.com/Laracrust/MetaModel,Let developers customize the migrations of your Laravel Rust package.
+2026-12-10T18:39:20.040929Z,laracrust-populate,0.1.0,0,0,https://github.com/Laracrust/Populate,Populate your database with supercharged seeders made of steps in Laravel Rust.
+2026-12-10T18:39:23.842902Z,rfp-requirements,0.3.0,0,0,https://github.com/gchaitanyabharath9/rfp-requirements,"Extract requirements from RFPs: finds shall/must obligation sentences in plain-text or Markdown files, with exact line and byte citations."
+2026-12-10T18:39:35.642154Z,laracrust-alerts,0.1.0,0,0,https://github.com/Laracrust/Alerts,Set multiple alerts from your backend and render them in the frontend in Laravel Rust.
+2026-12-10T18:40:30.722397Z,twig-rs-markdown,0.2.0,0,0,https://github.com/renickbuettner/twig-rs,Optional CommonMark and GFM Markdown extension for twig-rs
+2026-12-10T18:41:00.218143Z,twig-intl,0.2.0,0,0,https://github.com/renickbuettner/twig-rs,Optional zero-dependency internationalization extension for twig-rs: a subset of twig/intl-extra with CLDR data for 33 languages
+2026-12-10T18:41:20.149141Z,laracrust-turnstile,0.1.0,0,0,https://github.com/Laracrust/Turnstile,"Use Cloudflare Turnstile, the no-CAPTCHA, in your Laravel Rust application."
+2026-12-10T18:41:48.916735Z,statengine-persist-redis,0.0.1,0,0,https://github.com/hushink/statengine,Redis-backed snapshot persister for statengine
+2026-12-10T18:41:54.220961Z,statengine-scxml,0.0.1,0,0,https://github.com/hushink/statengine,"SCXML, Mermaid, and DOT export for statengine charts"
+2026-12-10T18:42:41.886484Z,rivio-rayon,0.1.1,0,0,https://github.com/rakai93/rivio,Rayon threadpool integration for offloading CPU-bound work in a rivio runtime
+2026-12-10T18:42:51.108141Z,runway-cli,0.2.0,0,0,https://github.com/runway-db/runway,The runway command: database migrations ordered by a dependency graph
+2026-12-10T18:42:58.074427Z,rivio-service,0.1.1,0,0,https://github.com/rakai93/rivio,Composable service and middleware framework for rivio applications
+2026-12-10T18:43:25.940836Z,zink_figure,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Figures: panels, marks, axes, legends and layout, drawn into Zink's drawing lists"
+2026-12-10T18:43:36.374279Z,emu198x-machine-commodore-c128-pal,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Fixed commodore-c128-pal configuration owner
+2026-12-10T18:44:45.309344Z,saint,0.0.1,0,0,https://github.com/stmonty/saint,A framework for asynchronous reinforcement learning
+2026-12-10T18:45:29.371187Z,rivio-uring,0.1.1,0,0,https://github.com/rakai93/rivio,Safe abstraction over io_uring with callback-oriented operation lifecycle
+2026-12-10T18:46:26.547551Z,nibkeep-merge,0.3.0,0,0,https://github.com/nibkeep/nibkeep,"Three-way merges of text by lines, then words, and line diffs, for NibKeep"
+2026-12-10T18:48:13.804691Z,quip-external-session,0.1.0,0,0,https://github.com/sam0x17/quip,"Claude Code session and Codex rollout file formats, discovery and bounded scans"
+2026-12-10T18:48:15.610597Z,quip-secrets,0.1.0,0,0,https://github.com/sam0x17/quip,Known-value and token-shape secret redaction shared by Quip's client and daemon
+2026-12-10T18:48:20.317187Z,quip-types,0.1.0,0,0,https://github.com/sam0x17/quip,Shared protocol and journal types for the Quip coding agent
+2026-12-10T18:48:26.366766Z,quip-external-config,0.1.0,0,0,https://github.com/sam0x17/quip,"Resolves what the user's Claude Code and Codex configuration selects, without reading credentials"
+2026-12-10T18:48:33.060582Z,quip-models,0.1.0,0,0,https://github.com/sam0x17/quip,"Model transports, catalogs and backend adapters for the Quip coding agent"
+2026-12-10T18:48:38.865041Z,larpfm,0.1.0,0,0,https://github.com/mikahatdichlieb/larpfm,"Terminal radio that streams YouTube audio through mpv, with an audio-reactive ASCII background"
+2026-12-10T18:49:45.235423Z,countless-core,0.2.0,0,0,https://github.com/juaquicar/countless,"Exact configuration counting for feature models: UVL parser, CNF encoder and a d-DNNF knowledge compiler"
+2026-12-10T18:50:17.548777Z,cargo-countless,0.1.0,0,0,https://github.com/juaquicar/cargo-countless,"Count, sample and check the feature combinations of a Rust crate exactly, and find the constraints its Cargo.toml does not declare"
+2026-12-10T18:54:00.315368Z,emu198x-runtime-commodore-c64,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Commodore 64 and C128 family runtime over concrete board owners
+2026-12-10T18:54:05.677823Z,zink_spec,0.1.0,0,0,https://github.com/dashdeckers/polaroid,The plot spec: figures of Zink drawn from the rows of a Polars frame
+2026-12-10T18:54:51.883534Z,yc-sdk-dataproc,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: dataproc
+2026-12-10T18:54:53.689424Z,yc-sdk-containerregistry,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: containerregistry
+2026-12-10T18:54:55.474977Z,yc-sdk-compute,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: compute
+2026-12-10T18:55:07.007345Z,quip-store,0.1.0,0,0,https://github.com/sam0x17/quip,SQLite session journal and projections for the Quip coding agent
+2026-12-10T18:55:17.163808Z,lokyr-vt-core,0.1.0,0,0,https://github.com/sephiroth74/lokyr,"Terminal emulation core: escape-sequence parser, terminal state and paged grid"
+2026-12-10T18:55:57.911641Z,yc-sdk-cloudregistry,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: cloudregistry
+2026-12-10T18:57:50.435688Z,containerization-freebsd-protocol,0.1.0,0,0,https://github.com/goetic/containerization-freebsd,"The framed, multiplexed protocol between containerization-freebsd and its FreeBSD guest agent."
+2026-12-10T18:57:52.663662Z,containerization-freebsd,0.1.0,0,0,https://github.com/goetic/containerization-freebsd,"FreeBSD virtual machines on macOS, through Apple's Virtualization framework."
+2026-12-10T19:01:59.017361Z,statengine-serde,0.0.1,0,0,https://github.com/hushink/statengine,Serde support and file persistence for statengine
+2026-12-10T19:02:03.688101Z,statengine-test,0.0.1,0,0,https://github.com/hushink/statengine,Test harness and scenario plans for statengine
+2026-12-10T19:03:02.598894Z,nthwise,0.1.1,0,0,https://github.com/cvanelteren/nthwise,"High-speed multivariate information theory in Rust and Python across discrete, Gaussian, KNN, neural, and mixed estimators, including PID, ePID, and Information Impact."
+2026-12-10T19:03:32.434188Z,kickmix-sys,0.1.0+1.0.0,0,0,https://github.com/aqora-io/kickmix-rs,"Raw bindings to kickmix, Qualtran's simulator for reversible circuits with phases and measurements, with its C++ source bundled"
+2026-12-10T19:03:34.786639Z,kickmix,0.1.0,0,0,https://github.com/aqora-io/kickmix-rs,"Load, cost and simulate kickmix circuits: reversible logic, phase gates and measurement-based uncomputation"
+2026-12-10T19:03:36.665145Z,kickmix-fuzz,0.1.0,0,0,https://github.com/aqora-io/kickmix-rs,"A fuzz loop that checks kickmix circuits against a verifier: sampled inputs, outputs, phases, clean scratch and executed-operation counts"
+2026-12-10T19:04:05.478757Z,aws-advanced-rust-wrapper-core,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,Core plugin chain and dialect infrastructure for the AWS Advanced Rust Driver Wrapper
+2026-12-10T19:04:07.77847Z,aws-advanced-rust-wrapper-deadpool-internal-pooling,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,Deadpool-backed connection provider for the AWS Advanced Rust Driver Wrapper
+2026-12-10T19:04:09.278712Z,aws-advanced-rust-wrapper-sqlx-mysql,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,AWS Advanced Rust Driver Wrapper for sqlx-mysql
+2026-12-10T19:04:09.759351Z,aws-advanced-rust-wrapper-sqlx-postgres,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,AWS Advanced Rust Driver Wrapper for sqlx-postgres
+2026-12-10T19:04:10.561907Z,aws-advanced-rust-wrapper-tokio-postgres,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,AWS Advanced Rust Driver Wrapper for tokio-postgres
+2026-12-10T19:04:12.08771Z,emu198x-common-nintendo-snes,0.53.3,0,0,https://github.com/emu198x/nintendo-snes,"Super NES / Super Famicom: the 5A22's 65C816, DMA/HDMA and I/O, the S-PPU pair, the S-SMP sound module and the cartridge boards, on the master clock"
+2026-12-10T19:04:42.2725Z,polaroid_core,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"The core of polaroid: a document, a registry and kernels in, Polars plans and faults out."
+2026-12-10T19:04:54.492695Z,quip-tools,0.1.0,0,0,https://github.com/sam0x17/quip,"Native tools, MCP client and extension SDK for the Quip coding agent"
+2026-12-10T19:06:05.318925Z,yc-sdk-clouddesktop,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: clouddesktop
+2026-12-10T19:14:07.854583Z,ironbgp-credentials,0.1.0,0,0,https://github.com/dbrucknr/ironbgp,"Validated, redacting credential types shared by the ironbgp daemon and client"
+2026-12-10T19:14:57.658548Z,quip-agent,0.1.0,0,0,https://github.com/sam0x17/quip,"Turn execution, context reconstruction, compaction and goals for the Quip coding agent"
+2026-12-10T19:15:17.639173Z,polaroid_trust,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"The user directory, the plugins directories of a pipeline file, and the libraries allowed."
+2026-12-10T19:16:12.629182Z,yc-sdk-certificatemanager,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: certificatemanager
+2026-12-10T19:16:44.536189Z,bitrouter-protocol,1.0.0-beta.3,0,0,https://github.com/bitrouter/bitrouter,Embeddable model protocol conversion and streaming codecs
+2026-12-10T19:16:55.589108Z,ollama-router,0.3.0,0,0,https://github.com/gchaitanyabharath9/ollama-router,"Ollama router: picks a local Ollama model per task by rules, with fallback models and retries. Rust library and CLI."
+2026-12-10T19:18:07.729371Z,aft-lsp-install,0.72.0,0,0,https://github.com/cortexkit/aft,Managed language server installation for Agent Foundational Toolkit
+2026-12-10T19:19:06.875664Z,naos-cli,0.0.0,0,0,https://github.com/oberon-systems/naos,"Terminal client for naos: start Runs, work in their console and merge their changes"
+2026-12-10T19:19:36.965598Z,senna,0.1.1,0,0,https://github.com/jeffujioka/senna,Encode images as 24-bit colour ANSI art and show them as a shell-startup banner
