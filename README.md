@@ -8,82 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 11:19 UTC
+## Latest list — 2026-12-10 12:20 UTC
 
-New crates published between 2026-12-10 10:18 UTC and 2026-12-10 11:19 UTC.
+New crates published between 2026-12-10 11:19 UTC and 2026-12-10 12:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T11-19-24-511154Z.csv)
+[Full CSV](data/new-crates-2026-12-10T12-20-24-873529Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 10:19:29 | [emu198x-machine-philips-vg-8235-00](https://crates.io/crates/emu198x-machine-philips-vg-8235-00) | 0.53.3 | 0 | Fixed Philips VG-8235/00 MSX board |
-| 2026-12-10 10:19:38 | [tx-rs](https://crates.io/crates/tx-rs) | 0.1.1 | 0 | Search Claude Code session transcripts |
-| 2026-12-10 10:20:49 | [zxcvbn-tsrs-lang-th](https://crates.io/crates/zxcvbn-tsrs-lang-th) | 0.2.0 | 0 | The Thai dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 10:20:51 | [zxcvbn-tsrs-lang-tr](https://crates.io/crates/zxcvbn-tsrs-lang-tr) | 0.2.0 | 0 | The Turkish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 10:21:46 | [bald-output-debug-relocs](https://crates.io/crates/bald-output-debug-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 10:21:58 | [bald-output-patch-validate](https://crates.io/crates/bald-output-patch-validate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 10:23:25 | [lns-image-contract](https://crates.io/crates/lns-image-contract) | 0.4.0 | 0 | The types and ports of an OCI image store: the registry a pull reads, the index… |
-| 2026-12-10 10:23:28 | [lns-image-cache](https://crates.io/crates/lns-image-cache) | 0.4.0 | 0 | A node's image cache for Kubernetes pods: pulls each image by digest one time t… |
-| 2026-12-10 10:26:04 | [glassloom](https://crates.io/crates/glassloom) | 0.1.0 | 0 | Liquid Glass surfaces and controls for native Rust apps built with GPUI |
-| 2026-12-10 10:29:36 | [emu198x-machine-sony-hb-10](https://crates.io/crates/emu198x-machine-sony-hb-10) | 0.53.3 | 0 | Fixed Sony HB-10 MSX board |
-| 2026-12-10 10:30:12 | [bald-pe-resources](https://crates.io/crates/bald-pe-resources) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 10:32:32 | [zxcvbn-tsrs-lang-zh](https://crates.io/crates/zxcvbn-tsrs-lang-zh) | 0.2.0 | 0 | The Chinese (Simplified) dictionaries and translations of zxcvbn-ts for zxcvbn-… |
-| 2026-12-10 10:32:41 | [ifc-lite-ifcx-kernel](https://crates.io/crates/ifc-lite-ifcx-kernel) | 33.0.0 | 0 | ifcx-param Kernel over ifc-lite-geometry |
-| 2026-12-10 10:33:45 | [rf-a-core](https://crates.io/crates/rf-a-core) | 0.1.0 | 0 | Core library for Rusted Firmware-A, a reference implementation of Arm EL3 runti… |
-| 2026-12-10 10:33:57 | [rf-a-build](https://crates.io/crates/rf-a-build) | 0.1.0 | 0 | RF-A build script helpers |
-| 2026-12-10 10:35:43 | [gribjump-sys](https://crates.io/crates/gribjump-sys) | 0.14.0 | 0 | C++ bindings to ECMWF gribjump library using cxx |
-| 2026-12-10 10:35:44 | [gribjump](https://crates.io/crates/gribjump) | 0.14.0 | 0 | Safe Rust wrapper for ECMWF gribjump library |
-| 2026-12-10 10:36:31 | [linear-code](https://crates.io/crates/linear-code) | 0.1.0 | 0 | Linear code representations, capability interfaces, and generic coordinate oper… |
-| 2026-12-10 10:38:27 | [graey_todo](https://crates.io/crates/graey_todo) | 0.1.0 | 0 | A simple todo application built with rust |
-| 2026-12-10 10:39:07 | [nethernet](https://crates.io/crates/nethernet) | 0.1.1 | 0 | Sans-io NetherNet: the WebRTC-based transport with LAN discovery and HTTP signa… |
-| 2026-12-10 10:39:09 | [bevy-nethernet](https://crates.io/crates/bevy-nethernet) | 0.1.1 | 0 | NetherNet client and server plugins for Bevy, built on a sans-io core |
-| 2026-12-10 10:39:11 | [nethernet-tokio](https://crates.io/crates/nethernet-tokio) | 0.1.1 | 0 | Tokio NetherNet client and server, built on a sans-io core |
-| 2026-12-10 10:39:44 | [emu198x-machine-sony-hb-10p](https://crates.io/crates/emu198x-machine-sony-hb-10p) | 0.53.3 | 0 | Fixed Sony HB-10P MSX board |
-| 2026-12-10 10:39:50 | [opcs](https://crates.io/crates/opcs) | 0.1.0 | 0 | OPCS-4 (OPCS Classification of Interventions and Procedures): code parsing, cha… |
-| 2026-12-10 10:40:04 | [bald-relink-lazy-capture](https://crates.io/crates/bald-relink-lazy-capture) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 10:40:10 | [rooq-core](https://crates.io/crates/rooq-core) | 0.1.0 | 0 | Rooq runtime: PgType, entity metadata, typed DSL, DslContext and records |
-| 2026-12-10 10:40:12 | [rooq-entity](https://crates.io/crates/rooq-entity) | 0.1.0 | 0 | Rooq entity-first proc macros: #[derive(Entity)], #[derive(PgEnum)], schema! |
-| 2026-12-10 10:40:15 | [rooq-schema](https://crates.io/crates/rooq-schema) | 0.1.0 | 0 | Rooq schema model: entity → model builder, DDL renderer, catalog introspector,… |
-| 2026-12-10 10:40:19 | [rooq-migrate](https://crates.io/crates/rooq-migrate) | 0.1.0 | 0 | Rooq migrations: shadow-database diffs, migration files, safety lints and the r… |
-| 2026-12-10 10:40:22 | [rooq](https://crates.io/crates/rooq) | 0.1.0 | 0 | Entity-first PostgreSQL toolkit: typed DSL, records and generated SQL migration… |
-| 2026-12-10 10:40:46 | [spurdb](https://crates.io/crates/spurdb) | 0.1.0 | 0 | An open-source database on object storage for AI agents |
-| 2026-12-10 10:40:54 | [mewxi](https://crates.io/crates/mewxi) | 1.8.2 | 0 | MCP server + TUI for real-time coding-agent usage stats |
-| 2026-12-10 10:41:58 | [libscions](https://crates.io/crates/libscions) | 0.1.1 | 0 | Library to help you mount/graft between namespaces with ease! |
-| 2026-12-10 10:42:01 | [persistant-tokio-postgres](https://crates.io/crates/persistant-tokio-postgres) | 0.0.0 | 0 | Name reserved for persistant-tokio-postgres, part of the PersistAnt project; fi… |
-| 2026-12-10 10:42:02 | [scions-cli](https://crates.io/crates/scions-cli) | 0.1.1 | 0 | Mount/graft between namespaces with ease! |
-| 2026-12-10 10:43:03 | [key-equation-engine](https://crates.io/crates/key-equation-engine) | 0.1.0 | 0 | Bounded-distance Reed-Solomon / BCH decoding via the key equation: syndromes, B… |
-| 2026-12-10 10:49:52 | [emu198x-machine-sony-hb-f1](https://crates.io/crates/emu198x-machine-sony-hb-f1) | 0.53.3 | 0 | Fixed Sony HB-F1 MSX board |
-| 2026-12-10 10:50:00 | [bald-relink-reuse](https://crates.io/crates/bald-relink-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 10:52:00 | [morpho-http](https://crates.io/crates/morpho-http) | 0.1.0-alpha.1 | 0 | Morpho's HTTP client: reqwest on the I/O thread, awaited on the UI thread |
-| 2026-12-10 10:52:03 | [morpho-android](https://crates.io/crates/morpho-android) | 0.1.0-alpha.1 | 0 | Morpho's Android host: the Rust half of the activity, with its Kotlin half in a… |
-| 2026-12-10 10:52:05 | [morpho-ios](https://crates.io/crates/morpho-ios) | 0.1.0-alpha.1 | 0 | Morpho's iOS host in Rust (objc2), with the Swift app template in ios/ |
-| 2026-12-10 10:53:41 | [boxide-proto](https://crates.io/crates/boxide-proto) | 0.1.6 | 0 | Generated Rust types for the RBEP v1 (Remote Box Exec Protocol) wire schema |
-| 2026-12-10 10:53:45 | [boxide-exec](https://crates.io/crates/boxide-exec) | 0.1.6 | 0 | Cross-platform PTY and pipe process host with replay, detach, and capacity limi… |
-| 2026-12-10 10:53:46 | [boxide-fs](https://crates.io/crates/boxide-fs) | 0.1.6 | 0 | Cross-platform host filesystem engine, root confinement, and Linux FUSE3 client… |
-| 2026-12-10 10:53:47 | [boxide-rbep](https://crates.io/crates/boxide-rbep) | 0.1.6 | 0 | RBEP v1 framed flow-controlled session multiplexer |
-| 2026-12-10 10:53:58 | [morpho-desktop](https://crates.io/crates/morpho-desktop) | 0.1.0-alpha.1 | 0 | A desktop window to preview Morpho apps on Windows, macOS and Linux |
-| 2026-12-10 10:56:55 | [knar_python](https://crates.io/crates/knar_python) | 0.0.0 | 0 | The Python parser and AST knar uses: re-exports of pinned ruff crates, plus hel… |
-| 2026-12-10 10:56:57 | [knar_diagnostics](https://crates.io/crates/knar_diagnostics) | 0.0.0 | 0 | Diagnostics, fixes and edits for knar. |
-| 2026-12-10 10:57:00 | [knar_linter](https://crates.io/crates/knar_linter) | 0.0.0 | 0 | The knar checker, rule registry, rules and fixes. |
-| 2026-12-10 10:57:03 | [knar_workspace](https://crates.io/crates/knar_workspace) | 0.0.0 | 0 | Configuration loading and file discovery for knar. |
-| 2026-12-10 10:58:08 | [apkg-build](https://crates.io/crates/apkg-build) | 0.1.0 | 0 | Build AzusaOS packages from recipes (.sh scripts or build.toml) inside a nixvm… |
-| 2026-12-10 10:59:59 | [emu198x-machine-toshiba-hx-10](https://crates.io/crates/emu198x-machine-toshiba-hx-10) | 0.53.3 | 0 | Fixed Toshiba HX-10 MSX board |
-| 2026-12-10 11:02:43 | [goodgosh-ad-margin](https://crates.io/crates/goodgosh-ad-margin) | 0.1.0 | 0 | Return-adjusted break-even CPA and profit targets for ecommerce |
-| 2026-12-10 11:03:58 | [morpho-ui](https://crates.io/crates/morpho-ui) | 0.1.0-alpha.1 | 0 | Morpho, a Rust UI framework for Android and iOS drawn with Skia: the one crate… |
-| 2026-12-10 11:05:04 | [zylon-core](https://crates.io/crates/zylon-core) | 1.0.0 | 0 | Core storage primitives for the ZylonDB embedded document database |
-| 2026-12-10 11:06:00 | [hasard-am2302](https://crates.io/crates/hasard-am2302) | 0.9.0 | 0 | Async no_std AM2302 (DHT22) driver for Hasard RISC-V or Embassy ARM. |
-| 2026-12-10 11:07:14 | [odc-sys](https://crates.io/crates/odc-sys) | 1.6.3 | 0 | C++ bindings to ECMWF odc (ODB-2 encoder/decoder) library using cxx |
-| 2026-12-10 11:07:16 | [odc](https://crates.io/crates/odc) | 1.6.3 | 0 | Safe Rust wrapper for ECMWF's odc (ODB-2 encoder/decoder) library |
-| 2026-12-10 11:09:44 | [hasard-gl5528](https://crates.io/crates/hasard-gl5528) | 0.2.2 | 0 | Async no_std GL5528 photoresistor driver for riscv targets with the hasard asyn… |
-| 2026-12-10 11:10:08 | [emu198x-machine-yamaha-cx5m](https://crates.io/crates/emu198x-machine-yamaha-cx5m) | 0.53.3 | 0 | Fixed Yamaha CX5M MSX board |
-| 2026-12-10 11:10:27 | [emu198x-runtime-msx](https://crates.io/crates/emu198x-runtime-msx) | 0.53.3 | 0 | Named MSX1/MSX2 board profiles and shared headless runtime |
-| 2026-12-10 11:12:15 | [relay-common](https://crates.io/crates/relay-common) | 0.1.0 | 0 | Shared types and utilities for relay-chat |
-| 2026-12-10 11:12:16 | [hasard-gy-bmi160](https://crates.io/crates/hasard-gy-bmi160) | 0.5.0 | 0 | Async no_std I2C driver for the Bosch BMI160 IMU, designed for the Hasard ecosy… |
-| 2026-12-10 11:16:29 | [relay-chat](https://crates.io/crates/relay-chat) | 0.1.0 | 0 | A simple minimalistic TUI chat interface |
-| 2026-12-10 11:17:17 | [molang](https://crates.io/crates/molang) | 1.0.0 | 0 | A pure-Rust compiler and bytecode VM for Molang, the expression language of Min… |
-| 2026-12-10 11:18:10 | [zigbee2mqtt-rs-protocol](https://crates.io/crates/zigbee2mqtt-rs-protocol) | 0.1.0 | 0 | Zigbee wire formats (ZCL, ZDO, OTA), shared types and JavaScript semantics of z… |
-| 2026-12-10 11:18:12 | [zigbee2mqtt-rs-model](https://crates.io/crates/zigbee2mqtt-rs-model) | 0.1.0 | 0 | zigbee-herdsman's database.db records and the shared helpers of zigbee2mqtt-rs |
-| 2026-12-10 11:18:14 | [zigbee2mqtt-rs-adapter](https://crates.io/crates/zigbee2mqtt-rs-adapter) | 0.1.0 | 0 | Coordinator adapters of zigbee2mqtt-rs: EmberZNet (EZSP) and Z-Stack (ZNP), bro… |
+| 2026-12-10 11:20:37 | [emu198x-common-atari-2600](https://crates.io/crates/emu198x-common-atari-2600) | 0.53.3 | 0 | Shared original atari-2600 wiring and state |
+| 2026-12-10 11:21:50 | [zigbee2mqtt-rs-devices](https://crates.io/crates/zigbee2mqtt-rs-devices) | 0.1.0 | 0 | Device definitions and converters of zigbee2mqtt-rs: zigbee-herdsman-converters… |
+| 2026-12-10 11:21:52 | [zigbee2mqtt-rs-zigbee](https://crates.io/crates/zigbee2mqtt-rs-zigbee) | 0.1.0 | 0 | The Zigbee core of zigbee2mqtt-rs (zigbee-herdsman's part): device database, in… |
+| 2026-12-10 11:21:56 | [bald-output-reservation](https://crates.io/crates/bald-output-reservation) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 11:24:28 | [suf2](https://crates.io/crates/suf2) | 0.1.0 | 0 | Portable, heap-free SUF2 receiver library: block sessions, manifest verificatio… |
+| 2026-12-10 11:24:53 | [hasard-hall-analog](https://crates.io/crates/hasard-hall-analog) | 0.6.0 | 0 | Async no_std driver for OPEN-SMART linear Hall-effect sensor (RP235x) in the Ha… |
+| 2026-12-10 11:24:54 | [alpha2-host-media](https://crates.io/crates/alpha2-host-media) | 0.0.0 | 0 | FFmpeg-free media decoding, encoding, still, probing, recovery, remote reading,… |
+| 2026-12-10 11:24:56 | [alpha2-host-pipeline](https://crates.io/crates/alpha2-host-pipeline) | 0.0.0 | 0 | Engine-coupled host pipeline logic for native alpha2 hosts: decode cursors, aud… |
+| 2026-12-10 11:25:00 | [alpha2-host-plugins](https://crates.io/crates/alpha2-host-plugins) | 0.0.0 | 0 | Extractor plugin runtime for native alpha2 hosts: wasmtime sandbox, native plat… |
+| 2026-12-10 11:25:02 | [alpha2-host-protocol](https://crates.io/crates/alpha2-host-protocol) | 0.0.0 | 0 | Wire framing, runtime effect requests, and protocol request parsing shared by n… |
+| 2026-12-10 11:26:16 | [ninox-ui-shared](https://crates.io/crates/ninox-ui-shared) | 1.1.1 | 0 | Framework-agnostic session/lifecycle logic shared by ninox-gui and ninox-tui. |
+| 2026-12-10 11:26:55 | [ElasticEmailInbox](https://crates.io/crates/ElasticEmailInbox) | 1.0.0 | 0 | Official Rust SDK for the Elastic Email Inbox API v1 |
+| 2026-12-10 11:27:29 | [ninox-overview](https://crates.io/crates/ninox-overview) | 1.1.1 | 0 | Shared graph/tree/state data model for the fleet-overview screen (TUI + GUI). |
+| 2026-12-10 11:29:02 | [constrained-draw](https://crates.io/crates/constrained-draw) | 0.1.0 | 0 | Weighted drawing over a validated bucket DAG with declarative constraints and e… |
+| 2026-12-10 11:30:38 | [hasard-hcsr04](https://crates.io/crates/hasard-hcsr04) | 0.2.0 | 0 | Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hasar… |
+| 2026-12-10 11:30:45 | [emu198x-machine-atari-2600](https://crates.io/crates/emu198x-machine-atari-2600) | 0.53.3 | 0 | Fixed Atari 2600 Ntsc board |
+| 2026-12-10 11:36:37 | [ninox-gui](https://crates.io/crates/ninox-gui) | 1.1.1 | 0 | Ninox native desktop app: GPU-accelerated Rust/Iced UI for the Ninox orchestrat… |
+| 2026-12-10 11:36:39 | [hasard-hcsr505](https://crates.io/crates/hasard-hcsr505) | 0.3.0 | 0 | Minimal async no_std driver for the HC-SR505 PIR sensor for riscv targets with… |
+| 2026-12-10 11:38:03 | [ninox-tui](https://crates.io/crates/ninox-tui) | 1.1.1 | 0 | Ninox terminal app: ratatui TUI for the Ninox orchestrator engine. |
+| 2026-12-10 11:39:34 | [zigbee2mqtt-rs-app](https://crates.io/crates/zigbee2mqtt-rs-app) | 0.1.0 | 0 | The application of zigbee2mqtt-rs (zigbee2mqtt's part below its API): settings,… |
+| 2026-12-10 11:40:45 | [hasard-ky023-joystick](https://crates.io/crates/hasard-ky023-joystick) | 0.2.0 | 0 | Async no_std KY-023 joystick driver for Rp Riscv ( Hasard async project ), with… |
+| 2026-12-10 11:40:53 | [emu198x-machine-atari-2600-pal](https://crates.io/crates/emu198x-machine-atari-2600-pal) | 0.53.3 | 0 | Fixed Atari 2600 Pal board |
+| 2026-12-10 11:41:21 | [zigbee2mqtt-rs-api](https://crates.io/crates/zigbee2mqtt-rs-api) | 0.1.0 | 0 | The zigbee2mqtt API of zigbee2mqtt-rs: the bridge/* requests, device and group… |
+| 2026-12-10 11:42:49 | [ecmwf-mir-sys](https://crates.io/crates/ecmwf-mir-sys) | 1.30.2 | 0 | C++ bindings to ECMWF mir (Meteorological Interpolation and Regridding) package |
+| 2026-12-10 11:43:14 | [bald-reloc-recovery](https://crates.io/crates/bald-reloc-recovery) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 11:43:36 | [bald-debug-compress](https://crates.io/crates/bald-debug-compress) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 11:43:47 | [bald-elf-archive-reuse](https://crates.io/crates/bald-elf-archive-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 11:44:02 | [bald-elf-incr-geometry](https://crates.io/crates/bald-elf-incr-geometry) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 11:45:06 | [oxblade-filters](https://crates.io/crates/oxblade-filters) | 0.1.0 | 0 | Rust port of conedevelopment/blade-filters: pipe filters inside Blade echoes, s… |
+| 2026-12-10 11:45:38 | [bemtvi-ropey](https://crates.io/crates/bemtvi-ropey) | 2.0.0-beta.2 | 0 | A fast and robust text rope for Rust (fork of Ropey 2) |
+| 2026-12-10 11:49:33 | [hasard-l9110-motor](https://crates.io/crates/hasard-l9110-motor) | 0.2.0 | 0 | A no_std asynchronous L9110 H-bridge motor driver for Riscv targets , with supp… |
+| 2026-12-10 11:50:07 | [bald-elf-incr-loader](https://crates.io/crates/bald-elf-incr-loader) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 11:51:14 | [emu198x-runtime-atari-2600](https://crates.io/crates/emu198x-runtime-atari-2600) | 0.53.3 | 0 | Atari 2600 family metadata and headless runtime wrapper around emu198x-machine-… |
+| 2026-12-10 11:51:24 | [hasard-max4466](https://crates.io/crates/hasard-max4466) | 0.2.0 | 0 | Async no_std driver for the MAX4466 sensor, based on hasard. |
+| 2026-12-10 11:52:46 | [hasard-mcycle](https://crates.io/crates/hasard-mcycle) | 0.1.0 | 0 | Minimal no_std clock cycle counter (mcycle CSR) for the Hasard RISC-V cores of… |
+| 2026-12-10 11:55:30 | [rolldown_cache_store](https://crates.io/crates/rolldown_cache_store) | 1.5.0 | 0 | On-disk store for the persistent scan cache of Rolldown |
+| 2026-12-10 11:55:38 | [opcs-cli](https://crates.io/crates/opcs-cli) | 0.1.0 | 0 | Command-line tool for OPCS-4: parse and check procedure codes, list chapters an… |
+| 2026-12-10 11:56:24 | [nightside-discovery](https://crates.io/crates/nightside-discovery) | 0.4.0-rc.1 | 0 | Nightside discovery: key addresses, name addresses, the _nightside DNS TXT reco… |
+| 2026-12-10 11:56:27 | [atlassian-dc-extractor](https://crates.io/crates/atlassian-dc-extractor) | 0.1.0 | 0 | Extracts session credentials for Atlassian Data Center apps (e.g. Confluence-ba… |
+| 2026-12-10 11:57:12 | [zigbee2mqtt-rs-transport](https://crates.io/crates/zigbee2mqtt-rs-transport) | 0.1.0 | 0 | The transports of zigbee2mqtt-rs: MQTT (rumqttc, TLS with rustls) and the front… |
+| 2026-12-10 12:01:23 | [emu198x-common-atari-5200](https://crates.io/crates/emu198x-common-atari-5200) | 0.53.3 | 0 | Shared Atari 5200 SuperSystem wiring — 6502 'Sally' + ANTIC + GTIA + POKEY |
+| 2026-12-10 12:02:38 | [hasard-piezo](https://crates.io/crates/hasard-piezo) | 0.3.0 | 0 | Async no_std piezoelectric vibration sensor driver for the riscv targets with t… |
+| 2026-12-10 12:09:19 | [credentials-one](https://crates.io/crates/credentials-one) | 1.0.7 | 0 | Official zero-knowledge Rust SDK for Credentials.one (/api/v1) |
+| 2026-12-10 12:11:30 | [emu198x-machine-atari-5200-ca018087](https://crates.io/crates/emu198x-machine-atari-5200-ca018087) | 0.53.3 | 0 | Atari 5200 CA018087 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY |
+| 2026-12-10 12:11:46 | [hasard-pwm-buzzer](https://crates.io/crates/hasard-pwm-buzzer) | 0.2.0 | 0 | Asynchronous RISC-V driver for passive piezo buzzers using hardware PWM. |
+| 2026-12-10 12:15:10 | [tests-decide](https://crates.io/crates/tests-decide) | 0.2.0 | 0 | Prove your rewrite behaves exactly like the original. Black-box, byte for byte. |
+| 2026-12-10 12:18:23 | [miaodesgin-gpui](https://crates.io/crates/miaodesgin-gpui) | 0.1.0 | 0 | Native MiaoDesgin components for GPUI applications. |
+| 2026-12-10 12:19:46 | [rolldown_plugin_source_phase_wasm](https://crates.io/crates/rolldown_plugin_source_phase_wasm) | 0.0.0 | 0 | Rolldown builtin plugin for source phase imports of WebAssembly modules |
+| 2026-12-10 12:20:00 | [bald-pe-extract-queue](https://crates.io/crates/bald-pe-extract-queue) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T11:20:37.361452Z,emu198x-common-atari-2600,0.53.3,0,0,https://github.com/emu198x/atari-2600,Shared original atari-2600 wiring and state
+2026-12-10T11:21:50.061358Z,zigbee2mqtt-rs-devices,0.1.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,Device definitions and converters of zigbee2mqtt-rs: zigbee-herdsman-converters ported to Rust and Rhai scripts
+2026-12-10T11:21:52.536015Z,zigbee2mqtt-rs-zigbee,0.1.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,"The Zigbee core of zigbee2mqtt-rs (zigbee-herdsman's part): device database, interview, configure, requests, incoming frames and their converters, groups, timers"
+2026-12-10T11:21:56.916508Z,bald-output-reservation,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T11:24:28.377139Z,suf2,0.1.0,0,0,https://github.com/djwinter29-oss/suf2,"Portable, heap-free SUF2 receiver library: block sessions, manifest verification, region hashing and a virtual FAT16 drive"
+2026-12-10T11:24:53.974308Z,hasard-hall-analog,0.6.0,0,0,https://github.com/jorgeandrecastro/hasard-hall-analog,Async no_std driver for OPEN-SMART linear Hall-effect sensor (RP235x) in the Hasard RISC-V ecosystem.
+2026-12-10T11:24:54.046944Z,alpha2-host-media,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"FFmpeg-free media decoding, encoding, still, probing, recovery, remote reading, and audio host logic shared by native alpha2 hosts. Placeholder; the first release is 0.11.0."
+2026-12-10T11:24:56.945377Z,alpha2-host-pipeline,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"Engine-coupled host pipeline logic for native alpha2 hosts: decode cursors, audio windows, providers, project audio mixing, extraction, preview audio, and export orchestration. Placeholder; the first…"
+2026-12-10T11:25:00.128133Z,alpha2-host-plugins,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"Extractor plugin runtime for native alpha2 hosts: wasmtime sandbox, native platform loader, and worker process isolation. Placeholder; the first release is 0.11.0."
+2026-12-10T11:25:02.370968Z,alpha2-host-protocol,0.0.0,0,0,https://github.com/alpha2-sh/alpha2,"Wire framing, runtime effect requests, and protocol request parsing shared by native alpha2 hosts. Placeholder; the first release is 0.11.0."
+2026-12-10T11:26:16.926778Z,ninox-ui-shared,1.1.1,0,0,https://github.com/Made-by-Moonlight/ninox,Framework-agnostic session/lifecycle logic shared by ninox-gui and ninox-tui.
+2026-12-10T11:26:55.846196Z,ElasticEmailInbox,1.0.0,0,0,https://github.com/ElasticEmail/elasticemail-inbox-rust,Official Rust SDK for the Elastic Email Inbox API v1
+2026-12-10T11:27:29.863965Z,ninox-overview,1.1.1,0,0,https://github.com/Made-by-Moonlight/ninox,Shared graph/tree/state data model for the fleet-overview screen (TUI + GUI).
+2026-12-10T11:29:02.801911Z,constrained-draw,0.1.0,0,0,https://github.com/hexadecimal233/constrained-draw,Weighted drawing over a validated bucket DAG with declarative constraints and exact probability queries
+2026-12-10T11:30:38.103062Z,hasard-hcsr04,0.2.0,0,0,https://github.com/jorgeandrecastro/hasard-hcsr04,"Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hasard."
+2026-12-10T11:30:45.170807Z,emu198x-machine-atari-2600,0.53.3,0,0,https://github.com/emu198x/atari-2600,Fixed Atari 2600 Ntsc board
+2026-12-10T11:36:37.63059Z,ninox-gui,1.1.1,0,0,https://github.com/Made-by-Moonlight/ninox,Ninox native desktop app: GPU-accelerated Rust/Iced UI for the Ninox orchestrator engine.
+2026-12-10T11:36:39.117687Z,hasard-hcsr505,0.3.0,0,0,https://github.com/jorgeandrecastro/hasard-hcsr505,Minimal async no_std driver for the HC-SR505 PIR sensor for riscv targets with the hasard async porject .
+2026-12-10T11:38:03.950113Z,ninox-tui,1.1.1,0,0,https://github.com/Made-by-Moonlight/ninox,Ninox terminal app: ratatui TUI for the Ninox orchestrator engine.
+2026-12-10T11:39:34.07176Z,zigbee2mqtt-rs-app,0.1.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,"The application of zigbee2mqtt-rs (zigbee2mqtt's part below its API): settings, names, options, device and group state, persistence, extensions"
+2026-12-10T11:40:45.793871Z,hasard-ky023-joystick,0.2.0,0,0,https://github.com/jorgeandrecastro/hasard-ky023-joystick,"Async no_std KY-023 joystick driver for Rp Riscv ( Hasard async project ), with optional upstream Embassy support."
+2026-12-10T11:40:53.614835Z,emu198x-machine-atari-2600-pal,0.53.3,0,0,https://github.com/emu198x/atari-2600,Fixed Atari 2600 Pal board
+2026-12-10T11:41:21.157848Z,zigbee2mqtt-rs-api,0.1.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,"The zigbee2mqtt API of zigbee2mqtt-rs: the bridge/* requests, device and group topics, Home Assistant discovery and the transport independent message bus"
+2026-12-10T11:42:49.138109Z,ecmwf-mir-sys,1.30.2,0,0,https://github.com/ecmwf/mir,C++ bindings to ECMWF mir (Meteorological Interpolation and Regridding) package
+2026-12-10T11:43:14.041942Z,bald-reloc-recovery,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T11:43:36.302017Z,bald-debug-compress,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T11:43:47.207586Z,bald-elf-archive-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T11:44:02.018729Z,bald-elf-incr-geometry,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T11:45:06.714532Z,oxblade-filters,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-filters,"Rust port of conedevelopment/blade-filters: pipe filters inside Blade echoes, such as {{ $name | upper }}, with built-in and custom filters, for oxblade. Community package, not affiliated with Larave…"
+2026-12-10T11:45:38.980593Z,bemtvi-ropey,2.0.0-beta.2,0,0,https://github.com/bemtvi/ropey,A fast and robust text rope for Rust (fork of Ropey 2)
+2026-12-10T11:49:33.626868Z,hasard-l9110-motor,0.2.0,0,0,https://github.com/jorgeandrecastro/hasard-l9110-motor,"A no_std asynchronous L9110 H-bridge motor driver for Riscv targets , with support for RP2040 and RP2350 targets , embassy compatible."
+2026-12-10T11:50:07.663114Z,bald-elf-incr-loader,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T11:51:14.251953Z,emu198x-runtime-atari-2600,0.53.3,0,0,https://github.com/emu198x/atari-2600,Atari 2600 family metadata and headless runtime wrapper around emu198x-machine-atari-2600
+2026-12-10T11:51:24.098395Z,hasard-max4466,0.2.0,0,0,https://github.com/yourname/hasard-max4466,"Async no_std driver for the MAX4466 sensor, based on hasard."
+2026-12-10T11:52:46.443308Z,hasard-mcycle,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-mcycle,Minimal no_std clock cycle counter (mcycle CSR) for the Hasard RISC-V cores of the RP2350
+2026-12-10T11:55:30.649525Z,rolldown_cache_store,1.5.0,0,0,https://github.com/rolldown/rolldown,On-disk store for the persistent scan cache of Rolldown
+2026-12-10T11:55:38.920119Z,opcs-cli,0.1.0,0,0,https://github.com/opcs-rust/opcs-rust,"Command-line tool for OPCS-4: parse and check procedure codes, list chapters and standards, and query your own release file."
+2026-12-10T11:56:24.439358Z,nightside-discovery,0.4.0-rc.1,0,0,https://github.com/starside-io/nightside,"Nightside discovery: key addresses, name addresses, the _nightside DNS TXT record and DNS over HTTPS messages, with the trust checks. No I/O, no_std."
+2026-12-10T11:56:27.714393Z,atlassian-dc-extractor,0.1.0,0,0,,Extracts session credentials for Atlassian Data Center apps (e.g. Confluence-based Docupedia) from a browser session state captured by session-capture.
+2026-12-10T11:57:12.456536Z,zigbee2mqtt-rs-transport,0.1.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,"The transports of zigbee2mqtt-rs: MQTT (rumqttc, TLS with rustls) and the frontend WebSocket API with the static web UI"
+2026-12-10T12:01:23.359556Z,emu198x-common-atari-5200,0.53.3,0,0,https://github.com/emu198x/atari-5200,Shared Atari 5200 SuperSystem wiring — 6502 'Sally' + ANTIC + GTIA + POKEY
+2026-12-10T12:02:38.687634Z,hasard-piezo,0.3.0,0,0,https://github.com/jorgeandrecastro/hasard-piezo,Async no_std piezoelectric vibration sensor driver for the riscv targets with the hasard async project.
+2026-12-10T12:09:19.884193Z,credentials-one,1.0.7,0,0,https://github.com/credentials-one/credentials,Official zero-knowledge Rust SDK for Credentials.one (/api/v1)
+2026-12-10T12:11:30.834457Z,emu198x-machine-atari-5200-ca018087,0.53.3,0,0,https://github.com/emu198x/atari-5200,Atari 5200 CA018087 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY
+2026-12-10T12:11:46.498637Z,hasard-pwm-buzzer,0.2.0,0,0,https://github.com/jorgeandrecastro/hasard-pwm-buzzer,Asynchronous RISC-V driver for passive piezo buzzers using hardware PWM.
+2026-12-10T12:15:10.180964Z,tests-decide,0.2.0,0,0,https://github.com/Ybucaille/tests-decide,"Prove your rewrite behaves exactly like the original. Black-box, byte for byte."
+2026-12-10T12:18:23.944828Z,miaodesgin-gpui,0.1.0,0,0,https://github.com/KkSss999/MiaoDesgin-gpui,Native MiaoDesgin components for GPUI applications.
+2026-12-10T12:19:46.933402Z,rolldown_plugin_source_phase_wasm,0.0.0,0,0,https://github.com/rolldown/rolldown,Rolldown builtin plugin for source phase imports of WebAssembly modules
+2026-12-10T12:20:00.324522Z,bald-pe-extract-queue,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
