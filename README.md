@@ -8,75 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 20:20 UTC
+## Latest list — 2026-12-10 21:21 UTC
 
-New crates published between 2026-12-10 19:20 UTC and 2026-12-10 20:20 UTC.
+New crates published between 2026-12-10 20:20 UTC and 2026-12-10 21:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T20-20-17-939604Z.csv)
+[Full CSV](data/new-crates-2026-12-10T21-21-36-677792Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 19:22:42 | [evocaslab-needs](https://crates.io/crates/evocaslab-needs) | 0.1.2 | 0 | needs: check this machine against a repo's needs.yaml, lint it, render its READ… |
-| 2026-12-10 19:24:55 | [quip-runtime](https://crates.io/crates/quip-runtime) | 0.1.0 | 0 | Daemon, local client transport and managed inference engines for the Quip codin… |
-| 2026-12-10 19:25:53 | [polaroid_plugin](https://crates.io/crates/polaroid_plugin) | 0.1.0 | 0 | The helper of a kernel library: a kernel, the library's description, and the bo… |
-| 2026-12-10 19:26:21 | [yc-sdk-billing](https://crates.io/crates/yc-sdk-billing) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: billing |
-| 2026-12-10 19:26:30 | [aws-advanced-rust-wrapper-deadpool-sqlx-mysql](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-sqlx-mysql) | 1.0.0 | 0 | Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrap… |
-| 2026-12-10 19:26:34 | [oxblade-breadcrumbs](https://crates.io/crates/oxblade-breadcrumbs) | 0.1.0 | 0 | Rust port of diglactic/laravel-breadcrumbs: breadcrumb trails for Laravel for R… |
-| 2026-12-10 19:27:36 | [aws-advanced-rust-wrapper-deadpool-sqlx-postgres](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-sqlx-postgres) | 1.0.0 | 0 | Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrap… |
-| 2026-12-10 19:28:36 | [aws-advanced-rust-wrapper-deadpool-tokio-postgres](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-tokio-postgres) | 1.0.0 | 0 | Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrap… |
-| 2026-12-10 19:30:18 | [factorized-noise](https://crates.io/crates/factorized-noise) | 0.1.0 | 0 | Factorized Gradient Noise (FGN): lattice gradient noise with linear-time evalua… |
-| 2026-12-10 19:31:21 | [edmorbox](https://crates.io/crates/edmorbox) | 0.1.0 | 0 | Experimental authenticated public-key encryption between Ed25519 key pairs, usi… |
-| 2026-12-10 19:31:44 | [statengine-tokio](https://crates.io/crates/statengine-tokio) | 0.0.1 | 0 | Tokio adapters for statengine |
-| 2026-12-10 19:31:48 | [statengine-typestate](https://crates.io/crates/statengine-typestate) | 0.0.1 | 0 | Typestate facade for statengine runtime machines |
-| 2026-12-10 19:31:54 | [statengine](https://crates.io/crates/statengine) | 0.0.1 | 0 | Single-crate facade for the statengine state machine library |
-| 2026-12-10 19:32:00 | [hasard-aht10](https://crates.io/crates/hasard-aht10) | 0.1.1 | 0 | Async no_std AHT10 temperature and humidity driver for RISC-V (Hasard) or Embas… |
-| 2026-12-10 19:32:00 | [danmaku-kit](https://crates.io/crates/danmaku-kit) | 0.1.0 | 0 | 可供桌面与服务端复用的弹幕事件模型与 Bilibili 协议解析 |
-| 2026-12-10 19:32:24 | [ucumber](https://crates.io/crates/ucumber) | 0.1.0 | 0 | Units of the Unified Code for Units of Measure, parsed by a published grammar. |
-| 2026-12-10 19:32:24 | [katana-render-mathjax](https://crates.io/crates/katana-render-mathjax) | 0.4.26 | 0 | KatanA MathJax rendering engine. |
-| 2026-12-10 19:33:56 | [hyprrust-bar](https://crates.io/crates/hyprrust-bar) | 0.2.0 | 0 | A small, resource-conscious Wayland status bar for Hyprland |
-| 2026-12-10 19:34:19 | [topnet-core](https://crates.io/crates/topnet-core) | 0.1.0 | 0 | The topnet estate model: schema, validation, provider traits and the compiler t… |
-| 2026-12-10 19:34:23 | [topnet-secrets](https://crates.io/crates/topnet-secrets) | 0.1.0 | 0 | Secret resolvers for topnet: 1Password through the op CLI, and an in-memory fak… |
-| 2026-12-10 19:34:25 | [topnet-providers](https://crates.io/crates/topnet-providers) | 0.1.0 | 0 | Transports and ingress appliers for topnet: run commands and write files on hos… |
-| 2026-12-10 19:34:34 | [topnet](https://crates.io/crates/topnet) | 0.1.0 | 0 | Declare services, routes and private edges once; render and apply them to your… |
-| 2026-12-10 19:34:56 | [quip-tui](https://crates.io/crates/quip-tui) | 0.1.0 | 0 | Terminal interface for the Quip coding agent |
-| 2026-12-10 19:36:29 | [yc-sdk-baremetal](https://crates.io/crates/yc-sdk-baremetal) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: baremetal |
-| 2026-12-10 19:36:33 | [polaroid_run](https://crates.io/crates/polaroid_run) | 0.1.0 | 0 | Running a checked pipeline: the only code that writes, replaces or deletes a pi… |
-| 2026-12-10 19:39:17 | [glowberry](https://crates.io/crates/glowberry) | 0.0.0 | 0 | Glowberry, a low-RAM Minecraft Java Edition server written in Rust. This releas… |
-| 2026-12-10 19:41:00 | [emu198x-machine-nintendo-snes-ntsc](https://crates.io/crates/emu198x-machine-nintendo-snes-ntsc) | 0.53.3 | 0 | Fixed NTSC Super NES regional configuration |
-| 2026-12-10 19:41:05 | [emu198x-machine-nintendo-snes-pal](https://crates.io/crates/emu198x-machine-nintendo-snes-pal) | 0.53.3 | 0 | Fixed PAL Super NES regional configuration |
-| 2026-12-10 19:41:23 | [emu198x-runtime-nintendo-snes](https://crates.io/crates/emu198x-runtime-nintendo-snes) | 0.53.3 | 0 | Super NES / Super Famicom machine profiles, runtime, snapshot, input and query… |
-| 2026-12-10 19:41:32 | [emu198x-common-sega-sg-1000](https://crates.io/crates/emu198x-common-sega-sg-1000) | 0.53.3 | 0 | Sega SG-1000 machine wiring — Z80 + TMS9918A + SN76489A |
-| 2026-12-10 19:41:38 | [unsaid-core](https://crates.io/crates/unsaid-core) | 0.1.0 | 0 | Unsaid core: types, strict encoding, normalization, KDF, transcript, Schnorr pr… |
-| 2026-12-10 19:41:38 | [unsaid-opaque](https://crates.io/crates/unsaid-opaque) | 0.1.0 | 0 | Unsaid OPAQUE mode: a thin wrapper around opaque-ke. |
-| 2026-12-10 19:41:40 | [unsaid-server](https://crates.io/crates/unsaid-server) | 0.1.0 | 0 | Unsaid server state machine and storage/rate-limit/clock traits. |
-| 2026-12-10 19:44:57 | [quip-cli](https://crates.io/crates/quip-cli) | 0.1.0 | 0 | A local coding agent with daemon-owned chats, persistent goals and coordinated… |
-| 2026-12-10 19:45:10 | [meridian-config-derive](https://crates.io/crates/meridian-config-derive) | 0.1.0 | 0 | Derives what each key of a Meridian settings group holds, says and allows |
-| 2026-12-10 19:45:11 | [meridian-dirs](https://crates.io/crates/meridian-dirs) | 0.1.0 | 0 | The user's and the system's base directories, as the XDG base directory specifi… |
-| 2026-12-10 19:45:12 | [meridian-motion](https://crates.io/crates/meridian-motion) | 0.1.0 | 0 | The springs everything in Meridian moves on |
-| 2026-12-10 19:45:12 | [meridian-network](https://crates.io/crates/meridian-network) | 0.1.0 | 0 | Whether the network reaches beyond this machine, from the kernel's routing table |
-| 2026-12-10 19:45:13 | [meridian-pipewire](https://crates.io/crates/meridian-pipewire) | 0.1.0 | 0 | Shared PipeWire card model, pod, and F32LE audio stream helpers |
-| 2026-12-10 19:46:36 | [yc-sdk-audittrails](https://crates.io/crates/yc-sdk-audittrails) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: audittrails |
-| 2026-12-10 19:47:14 | [polaroid_builtins](https://crates.io/crates/polaroid_builtins) | 0.1.0 | 0 | The built-ins polaroid ships with: its blocks, the methods of an expression, Py… |
-| 2026-12-10 19:49:50 | [ironbgp-client](https://crates.io/crates/ironbgp-client) | 0.2.0 | 0 | gRPC client library for the ironbgp BGP daemon management API |
-| 2026-12-10 19:51:25 | [graphe](https://crates.io/crates/graphe) | 0.1.0 | 0 | Marquee-flavoured markdown: markdown source in, a rich event stream and a style… |
-| 2026-12-10 19:51:40 | [emu198x-machine-sega-sg-1000-ii-ntsc](https://crates.io/crates/emu198x-machine-sega-sg-1000-ii-ntsc) | 0.53.3 | 0 | Fixed sega-sg-1000-ii-ntsc board configuration |
-| 2026-12-10 19:55:52 | [yc-sdk-mdb](https://crates.io/crates/yc-sdk-mdb) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: mdb |
-| 2026-12-10 19:56:14 | [intellect-macros](https://crates.io/crates/intellect-macros) | 0.0.5 | 0 | The #[tool] attribute of the intellect crate. |
-| 2026-12-10 19:57:58 | [polaroid_chain](https://crates.io/crates/polaroid_chain) | 0.1.0 | 0 | An expression as a chain of calls: read, written on one line, and changed call… |
-| 2026-12-10 19:58:03 | [polaroid_edit](https://crates.io/crates/polaroid_edit) | 0.1.0 | 0 | Edits of a pipeline file as data: one enum, made whole on a copy of the file or… |
-| 2026-12-10 20:01:25 | [sbpl](https://crates.io/crates/sbpl) | 0.1.1 | 0 | Lossless lexer, CST, operation model and linter for Apple Sandbox Profile Langu… |
-| 2026-12-10 20:01:28 | [sbpl-cli](https://crates.io/crates/sbpl-cli) | 0.1.1 | 0 | Command-line interface for the sbpl toolkit |
-| 2026-12-10 20:01:46 | [emu198x-machine-sega-sg-1000-ntsc](https://crates.io/crates/emu198x-machine-sega-sg-1000-ntsc) | 0.53.3 | 0 | Fixed sega-sg-1000-ntsc board configuration |
-| 2026-12-10 20:02:55 | [borer-cli](https://crates.io/crates/borer-cli) | 0.7.0 | 0 | Trojan / Hysteria 2 proxy client and server built on borer-core |
-| 2026-12-10 20:05:59 | [yc-sdk-logging](https://crates.io/crates/yc-sdk-logging) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: logging |
-| 2026-12-10 20:07:24 | [kdx-formats](https://crates.io/crates/kdx-formats) | 0.0.0 | 0 | Placeholder for the kdx project, a Rust implementation of the Haxial KDX protoc… |
-| 2026-12-10 20:08:45 | [polaroid_form](https://crates.io/crates/polaroid_form) | 0.1.0 | 0 | A form as data, made from a schema and a value; and how a number is read and wr… |
-| 2026-12-10 20:10:36 | [android-tools-mcp](https://crates.io/crates/android-tools-mcp) | 1.0.4 | 0 | MCP server exposing android-tools checks to AI agents |
-| 2026-12-10 20:11:52 | [emu198x-machine-sega-sg-1000-pal](https://crates.io/crates/emu198x-machine-sega-sg-1000-pal) | 0.53.3 | 0 | Fixed sega-sg-1000-pal board configuration |
-| 2026-12-10 20:12:21 | [hybrid-search](https://crates.io/crates/hybrid-search) | 0.3.0 | 0 | Hybrid search in pure Rust: BM25 keyword search and cosine vector search fused… |
-| 2026-12-10 20:16:07 | [yc-sdk-loadtesting](https://crates.io/crates/yc-sdk-loadtesting) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: loadtesting |
-| 2026-12-10 20:17:44 | [armour-dyn](https://crates.io/crates/armour-dyn) | 0.1.0 | 0 | Validated runtime schemas, ordered keys, and Rapira value codecs |
-| 2026-12-10 20:19:25 | [polaroid_session](https://crates.io/crates/polaroid_session) | 0.1.0 | 0 | The editor's session: the rows of the file's kept frames, kept between edits wh… |
+| 2026-12-10 20:20:24 | [nestrs-nest-macros](https://crates.io/crates/nestrs-nest-macros) | 0.1.0 | 0 | Proc macros for Nest-style nestrs decorators. |
+| 2026-12-10 20:20:25 | [nestrs-common](https://crates.io/crates/nestrs-common) | 0.1.0 | 0 | Native Rust port of NestJS common v12.6.3 |
+| 2026-12-10 20:22:14 | [emu198x-runtime-sega-sg-1000](https://crates.io/crates/emu198x-runtime-sega-sg-1000) | 0.53.3 | 0 | Sega SG-1000 family metadata and headless runtime wrapper |
+| 2026-12-10 20:23:39 | [ore-governance-api](https://crates.io/crates/ore-governance-api) | 0.1.0 | 0 | Program IDs, PDAs, account layouts and instruction builders for the ORE governa… |
+| 2026-12-10 20:24:33 | [zendo](https://crates.io/crates/zendo) | 0.0.1 | 0 | Open Zen browser profiles, and URLs in a chosen profile, from any launcher |
+| 2026-12-10 20:26:14 | [yc-sdk-spark](https://crates.io/crates/yc-sdk-spark) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: spark |
+| 2026-12-10 20:30:03 | [polaroid_library](https://crates.io/crates/polaroid_library) | 0.1.0 | 0 | Finds plugins, decides by the rule of trust which load, loads them, and calls t… |
+| 2026-12-10 20:30:04 | [nestrs-nest-ai](https://crates.io/crates/nestrs-nest-ai) | 0.1.0 | 0 | Rig-backed model providers, generation and embeddings for Nest Rust |
+| 2026-12-10 20:30:05 | [nestrs-nest-mcp](https://crates.io/crates/nestrs-nest-mcp) | 0.1.0 | 0 | Model Context Protocol servers for Nest Rust |
+| 2026-12-10 20:30:38 | [rhema-sandbox-bwrap](https://crates.io/crates/rhema-sandbox-bwrap) | 0.6.0 | 0 | Bubblewrap sandbox backend for the rhema `Sandbox` seam: the local process fami… |
+| 2026-12-10 20:32:25 | [emu198x-common-commodore-vic-20](https://crates.io/crates/emu198x-common-commodore-vic-20) | 0.53.3 | 0 | Commodore VIC-20 (1981) — 6502 + MOS VIC-I (6560/6561) + character/screen RAM |
+| 2026-12-10 20:32:29 | [rhema-embedding](https://crates.io/crates/rhema-embedding) | 0.6.0 | 0 | The embedding seam: model id, role, errors, and the trait every provider implem… |
+| 2026-12-10 20:32:42 | [rhema-embedding-openai](https://crates.io/crates/rhema-embedding-openai) | 0.6.0 | 0 | The OpenAI embeddings shape for the rhema EmbeddingProvider seam: one adapter f… |
+| 2026-12-10 20:32:51 | [rhema-memory-semantic](https://crates.io/crates/rhema-memory-semantic) | 0.6.0 | 0 | Semantic recall for rhema-memory: a vector index, a ranker, and a query bridge |
+| 2026-12-10 20:33:31 | [iii-sdk-macros](https://crates.io/crates/iii-sdk-macros) | 0.27.1-alpha.2 | 0 | The macros of iii-sdk: #[iii_sdk::function]. Use them through iii-sdk. |
+| 2026-12-10 20:36:23 | [yc-sdk-trino](https://crates.io/crates/yc-sdk-trino) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: trino |
+| 2026-12-10 20:36:42 | [meridian-canvas](https://crates.io/crates/meridian-canvas) | 0.1.0 | 0 | The nodes of a meridian-canvas-v1 surface, their edits and the tree they make |
+| 2026-12-10 20:36:42 | [meridian-files](https://crates.io/crates/meridian-files) | 0.1.0 | 0 | Files on the user's side: following changes to them and the trash, as the freed… |
+| 2026-12-10 20:36:42 | [meridian-protocols](https://crates.io/crates/meridian-protocols) | 0.1.0 | 0 | Meridian's Wayland protocols, as client code and as server code |
+| 2026-12-10 20:36:43 | [meridian-text](https://crates.io/crates/meridian-text) | 0.1.0 | 0 | Text shaped and laid out into glyph runs, with the session's fonts |
+| 2026-12-10 20:36:43 | [meridian-vulkan](https://crates.io/crates/meridian-vulkan) | 0.1.0 | 0 | The GPU through Vulkan, as the compositor and the recorder draw and copy on it |
+| 2026-12-10 20:37:53 | [cli2web](https://crates.io/crates/cli2web) | 0.1.1 | 0 | Convert CLI/TUI tools into zero-server GitHub Pages browser demos powered by un… |
+| 2026-12-10 20:40:42 | [polaroid_utils](https://crates.io/crates/polaroid_utils) | 0.1.0 | 0 | Kernels over list columns, as a Rust library and as one Polars loads: statistic… |
+| 2026-12-10 20:42:26 | [hasard-lm75a](https://crates.io/crates/hasard-lm75a) | 0.1.0 | 0 | Async no_std LM75A temperature sensor driver for RISC-V (Hasard) or Embassy on… |
+| 2026-12-10 20:42:34 | [emu198x-machine-commodore-vic-20-ntsc](https://crates.io/crates/emu198x-machine-commodore-vic-20-ntsc) | 0.53.3 | 0 | Commodore VIC-20 NTSC motherboard |
+| 2026-12-10 20:42:44 | [waterui-preview-host](https://crates.io/crates/waterui-preview-host) | 0.0.0 | 0 | The preview host `water preview` runs on every backend: image, scenario and vid… |
+| 2026-12-10 20:46:32 | [yc-sdk-serverless](https://crates.io/crates/yc-sdk-serverless) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: serverless |
+| 2026-12-10 20:47:23 | [usagi-runtime](https://crates.io/crates/usagi-runtime) | 0.7.0 | 0 | Unreal Engine 2 runtime: classes and objects from packages, their properties, d… |
+| 2026-12-10 20:48:27 | [usagi-compiler](https://crates.io/crates/usagi-compiler) | 0.7.0 | 0 | An UnrealScript compiler: UnrealScript source to packages, as UCC compiles them |
+| 2026-12-10 20:48:38 | [usagi-config](https://crates.io/crates/usagi-config) | 0.7.0 | 0 | Configuration files (usagi.toml) for usagi, the Unreal Engine 2 UnrealScript to… |
+| 2026-12-10 20:48:54 | [usagi-lsp](https://crates.io/crates/usagi-lsp) | 0.7.0 | 0 | Language server for Unreal Engine 2 UnrealScript, run by `usagi lsp` |
+| 2026-12-10 20:49:12 | [mcp-client-stdio](https://crates.io/crates/mcp-client-stdio) | 0.3.0 | 0 | MCP (Model Context Protocol) client for stdio servers: a small blocking Rust li… |
+| 2026-12-10 20:49:45 | [the-librarian](https://crates.io/crates/the-librarian) | 1.6.0 | 0 | Manage AI agent skills, slash commands and rules across CLIs with version and d… |
+| 2026-12-10 20:51:22 | [polaroid_work](https://crates.io/crates/polaroid_work) | 0.1.0 | 0 | A worker of a pipeline: what a window asks, the answers, their bytes, and the c… |
+| 2026-12-10 20:52:39 | [emu198x-machine-commodore-vic-20-pal](https://crates.io/crates/emu198x-machine-commodore-vic-20-pal) | 0.53.3 | 0 | Commodore VIC-20 PAL motherboard |
+| 2026-12-10 20:55:18 | [poe-data](https://crates.io/crates/poe-data) | 0.1.0 | 0 | Game data from Awakened PoE Trade, embedded with hash indexes |
+| 2026-12-10 20:55:18 | [rpt-hypr](https://crates.io/crates/rpt-hypr) | 0.1.0 | 0 | Hyprland IPC, global shortcuts, input and clipboard |
+| 2026-12-10 20:55:19 | [poe-parser](https://crates.io/crates/poe-parser) | 0.1.0 | 0 | Port of the Awakened PoE Trade item parser |
+| 2026-12-10 20:55:21 | [poe-trade](https://crates.io/crates/poe-trade) | 0.1.0 | 0 | Trade filters, queries, rate limiting and price sources |
+| 2026-12-10 20:55:23 | [rust-poe-trade](https://crates.io/crates/rust-poe-trade) | 0.1.0 | 0 | Check the price of a Path of Exile item in one keystroke, on Linux with Hyprland |
+| 2026-12-10 20:56:40 | [yc-sdk-metastore](https://crates.io/crates/yc-sdk-metastore) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: metastore |
+| 2026-12-10 20:59:09 | [nestrs-bull-macros](https://crates.io/crates/nestrs-bull-macros) | 0.1.0 | 0 | Proc macros for nestrs-bull decorators. |
+| 2026-12-10 20:59:10 | [nestrs-cache-manager-macros](https://crates.io/crates/nestrs-cache-manager-macros) | 0.1.0 | 0 | Proc macros for nestrs-cache-manager decorators. |
+| 2026-12-10 20:59:11 | [nestrs-cqrs-macros](https://crates.io/crates/nestrs-cqrs-macros) | 0.1.0 | 0 | Proc macros for nestrs-cqrs decorators. |
+| 2026-12-10 20:59:12 | [nestrs-event-emitter-macros](https://crates.io/crates/nestrs-event-emitter-macros) | 0.1.0 | 0 | Proc macros for nestrs-event-emitter decorators. |
+| 2026-12-10 20:59:15 | [nestrs-schedule-macros](https://crates.io/crates/nestrs-schedule-macros) | 0.1.0 | 0 | Proc macros for nestrs-schedule decorators. |
+| 2026-12-10 21:02:04 | [polaroid_plot](https://crates.io/crates/polaroid_plot) | 0.1.0 | 0 | Plots: the block `plot`, whose args are a plot spec and which adds a column of… |
+| 2026-12-10 21:02:59 | [emu198x-runtime-commodore-vic-20](https://crates.io/crates/emu198x-runtime-commodore-vic-20) | 0.53.3 | 0 | Commodore VIC-20 family metadata and headless runtime wrapper |
+| 2026-12-10 21:05:47 | [yc-sdk-iot](https://crates.io/crates/yc-sdk-iot) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: iot |
+| 2026-12-10 21:05:58 | [nestrs-i18n](https://crates.io/crates/nestrs-i18n) | 0.1.0 | 0 | Fluent translations and request locale resolution for Nest Rust |
+| 2026-12-10 21:11:46 | [glowberry-plugin](https://crates.io/crates/glowberry-plugin) | 0.0.0 | 0 | Guest API for Glowberry WebAssembly plugins. This release only reserves the nam… |
+| 2026-12-10 21:12:06 | [nestrs-platform-hyper](https://crates.io/crates/nestrs-platform-hyper) | 0.1.0 | 0 | Native Hyper HTTP platform for the Rust port of NestJS v12.6.3 |
+| 2026-12-10 21:13:08 | [emu198x-common-commodore-pet](https://crates.io/crates/emu198x-common-commodore-pet) | 0.53.3 | 0 | Commodore PET (1977/79) — 6502 + 6845 CRTC + 6520 PIA + 6522 VIA |
+| 2026-12-10 21:15:37 | [applyverbalautopsy](https://crates.io/crates/applyverbalautopsy) | 0.0.1 | 0 | AVA (apply verbal autopsy): accuracy measures for verbal autopsy cause-of-death… |
+| 2026-12-10 21:15:55 | [yc-sdk-airflow](https://crates.io/crates/yc-sdk-airflow) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: airflow |
+| 2026-12-10 21:17:22 | [keetanetwork-mobile](https://crates.io/crates/keetanetwork-mobile) | 0.1.0 | 0 | Wallet key operations for the KeetaNet mobile native module |
+| 2026-12-10 21:17:59 | [x12-edifact-parser](https://crates.io/crates/x12-edifact-parser) | 0.3.0 | 0 | X12 and EDIFACT parser: a borrowing tokenizer (returns slices of your input) fo… |
 
 ## Data source
 

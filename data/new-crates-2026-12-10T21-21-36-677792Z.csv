@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T20:20:24.144147Z,nestrs-nest-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for Nest-style nestrs decorators.
+2026-12-10T20:20:25.871741Z,nestrs-common,0.1.0,0,0,https://github.com/nestrs/nest,Native Rust port of NestJS common v12.6.3
+2026-12-10T20:22:14.008612Z,emu198x-runtime-sega-sg-1000,0.53.3,0,0,https://github.com/emu198x/sega-sg-1000,Sega SG-1000 family metadata and headless runtime wrapper
+2026-12-10T20:23:39.52958Z,ore-governance-api,0.1.0,0,0,https://github.com/regolith-labs/ore-governance,"Program IDs, PDAs, account layouts and instruction builders for the ORE governance programs"
+2026-12-10T20:24:33.706926Z,zendo,0.0.1,0,0,https://github.com/pkitazos/zendo,"Open Zen browser profiles, and URLs in a chosen profile, from any launcher"
+2026-12-10T20:26:14.876533Z,yc-sdk-spark,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: spark
+2026-12-10T20:30:03.780581Z,polaroid_library,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Finds plugins, decides by the rule of trust which load, loads them, and calls their kernels."
+2026-12-10T20:30:04.909988Z,nestrs-nest-ai,0.1.0,0,0,https://github.com/nestrs/nest,"Rig-backed model providers, generation and embeddings for Nest Rust"
+2026-12-10T20:30:05.387799Z,nestrs-nest-mcp,0.1.0,0,0,https://github.com/nestrs/nest,Model Context Protocol servers for Nest Rust
+2026-12-10T20:30:38.789596Z,rhema-sandbox-bwrap,0.6.0,0,0,https://github.com/vhaudiquet/rhema,"Bubblewrap sandbox backend for the rhema `Sandbox` seam: the local process family wrapped in mount, pid, and network namespaces"
+2026-12-10T20:32:25.856646Z,emu198x-common-commodore-vic-20,0.53.3,0,0,https://github.com/emu198x/commodore-vic-20,Commodore VIC-20 (1981) — 6502 + MOS VIC-I (6560/6561) + character/screen RAM
+2026-12-10T20:32:29.062485Z,rhema-embedding,0.6.0,0,0,https://github.com/vhaudiquet/rhema,"The embedding seam: model id, role, errors, and the trait every provider implements"
+2026-12-10T20:32:42.030512Z,rhema-embedding-openai,0.6.0,0,0,https://github.com/vhaudiquet/rhema,The OpenAI embeddings shape for the rhema EmbeddingProvider seam: one adapter for every gateway that speaks it
+2026-12-10T20:32:51.827442Z,rhema-memory-semantic,0.6.0,0,0,https://github.com/vhaudiquet/rhema,"Semantic recall for rhema-memory: a vector index, a ranker, and a query bridge"
+2026-12-10T20:33:31.034803Z,iii-sdk-macros,0.27.1-alpha.2,0,0,https://github.com/iii-hq/iii,The macros of iii-sdk: #[iii_sdk::function]. Use them through iii-sdk.
+2026-12-10T20:36:23.235673Z,yc-sdk-trino,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: trino
+2026-12-10T20:36:42.198761Z,meridian-canvas,0.1.0,0,0,https://github.com/meridian-de/meridian,"The nodes of a meridian-canvas-v1 surface, their edits and the tree they make"
+2026-12-10T20:36:42.576951Z,meridian-files,0.1.0,0,0,https://github.com/meridian-de/meridian,"Files on the user's side: following changes to them and the trash, as the freedesktop specifications have it"
+2026-12-10T20:36:42.918781Z,meridian-protocols,0.1.0,0,0,https://github.com/meridian-de/meridian,"Meridian's Wayland protocols, as client code and as server code"
+2026-12-10T20:36:43.324673Z,meridian-text,0.1.0,0,0,https://github.com/meridian-de/meridian,"Text shaped and laid out into glyph runs, with the session's fonts"
+2026-12-10T20:36:43.821294Z,meridian-vulkan,0.1.0,0,0,https://github.com/meridian-de/meridian,"The GPU through Vulkan, as the compositor and the recorder draw and copy on it"
+2026-12-10T20:37:53.068683Z,cli2web,0.1.1,0,0,https://github.com/conao3/rust-cli2web,Convert CLI/TUI tools into zero-server GitHub Pages browser demos powered by unkernel (Linux on WebAssembly)
+2026-12-10T20:40:42.561328Z,polaroid_utils,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Kernels over list columns, as a Rust library and as one Polars loads: statistics, signals, runs."
+2026-12-10T20:42:26.358598Z,hasard-lm75a,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-lm75a,Async no_std LM75A temperature sensor driver for RISC-V (Hasard) or Embassy on ARM.
+2026-12-10T20:42:34.091054Z,emu198x-machine-commodore-vic-20-ntsc,0.53.3,0,0,https://github.com/emu198x/commodore-vic-20,Commodore VIC-20 NTSC motherboard
+2026-12-10T20:42:44.752357Z,waterui-preview-host,0.0.0,0,0,https://github.com/water-rs/waterui,"The preview host `water preview` runs on every backend: image, scenario and video runs driven through a backend's offscreen session"
+2026-12-10T20:46:32.137581Z,yc-sdk-serverless,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: serverless
+2026-12-10T20:47:23.633619Z,usagi-runtime,0.7.0,0,0,https://github.com/DarklightGames/usagi,"Unreal Engine 2 runtime: classes and objects from packages, their properties, defaults and values"
+2026-12-10T20:48:27.751324Z,usagi-compiler,0.7.0,0,0,https://github.com/DarklightGames/usagi,"An UnrealScript compiler: UnrealScript source to packages, as UCC compiles them"
+2026-12-10T20:48:38.430763Z,usagi-config,0.7.0,0,0,https://github.com/DarklightGames/usagi,"Configuration files (usagi.toml) for usagi, the Unreal Engine 2 UnrealScript tools"
+2026-12-10T20:48:54.39616Z,usagi-lsp,0.7.0,0,0,https://github.com/DarklightGames/usagi,"Language server for Unreal Engine 2 UnrealScript, run by `usagi lsp`"
+2026-12-10T20:49:12.429169Z,mcp-client-stdio,0.3.0,0,0,https://github.com/gchaitanyabharath9/mcp-client-stdio,"MCP (Model Context Protocol) client for stdio servers: a small blocking Rust library and CLI that spawns a server, negotiates a protocol version, and calls tools, resources and prompts."
+2026-12-10T20:49:45.946988Z,the-librarian,1.6.0,0,0,https://github.com/techguysServers/the-librarian,"Manage AI agent skills, slash commands and rules across CLIs with version and drift visibility"
+2026-12-10T20:51:22.859109Z,polaroid_work,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"A worker of a pipeline: what a window asks, the answers, their bytes, and the child process."
+2026-12-10T20:52:39.909035Z,emu198x-machine-commodore-vic-20-pal,0.53.3,0,0,https://github.com/emu198x/commodore-vic-20,Commodore VIC-20 PAL motherboard
+2026-12-10T20:55:18.222209Z,poe-data,0.1.0,0,0,https://github.com/djaiss/rust-poe-trade,"Game data from Awakened PoE Trade, embedded with hash indexes"
+2026-12-10T20:55:18.783Z,rpt-hypr,0.1.0,0,0,https://github.com/djaiss/rust-poe-trade,"Hyprland IPC, global shortcuts, input and clipboard"
+2026-12-10T20:55:19.721565Z,poe-parser,0.1.0,0,0,https://github.com/djaiss/rust-poe-trade,Port of the Awakened PoE Trade item parser
+2026-12-10T20:55:21.3523Z,poe-trade,0.1.0,0,0,https://github.com/djaiss/rust-poe-trade,"Trade filters, queries, rate limiting and price sources"
+2026-12-10T20:55:23.030096Z,rust-poe-trade,0.1.0,0,0,https://github.com/djaiss/rust-poe-trade,"Check the price of a Path of Exile item in one keystroke, on Linux with Hyprland"
+2026-12-10T20:56:40.459585Z,yc-sdk-metastore,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: metastore
+2026-12-10T20:59:09.675342Z,nestrs-bull-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-bull decorators.
+2026-12-10T20:59:10.212672Z,nestrs-cache-manager-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-cache-manager decorators.
+2026-12-10T20:59:11.471042Z,nestrs-cqrs-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-cqrs decorators.
+2026-12-10T20:59:12.408025Z,nestrs-event-emitter-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-event-emitter decorators.
+2026-12-10T20:59:15.414035Z,nestrs-schedule-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-schedule decorators.
+2026-12-10T21:02:04.811214Z,polaroid_plot,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Plots: the block `plot`, whose args are a plot spec and which adds a column of pictures."
+2026-12-10T21:02:59.464469Z,emu198x-runtime-commodore-vic-20,0.53.3,0,0,https://github.com/emu198x/commodore-vic-20,Commodore VIC-20 family metadata and headless runtime wrapper
+2026-12-10T21:05:47.74031Z,yc-sdk-iot,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: iot
+2026-12-10T21:05:58.397063Z,nestrs-i18n,0.1.0,0,0,https://github.com/nestrs/nest,Fluent translations and request locale resolution for Nest Rust
+2026-12-10T21:11:46.539924Z,glowberry-plugin,0.0.0,0,0,https://github.com/glowberry-mc/glowberry,Guest API for Glowberry WebAssembly plugins. This release only reserves the name.
+2026-12-10T21:12:06.906803Z,nestrs-platform-hyper,0.1.0,0,0,https://github.com/nestrs/nest,Native Hyper HTTP platform for the Rust port of NestJS v12.6.3
+2026-12-10T21:13:08.472425Z,emu198x-common-commodore-pet,0.53.3,0,0,https://github.com/emu198x/commodore-pet,Commodore PET (1977/79) — 6502 + 6845 CRTC + 6520 PIA + 6522 VIA
+2026-12-10T21:15:37.279742Z,applyverbalautopsy,0.0.1,0,0,https://github.com/verbalautopsy/applyverbalautopsy,"AVA (apply verbal autopsy): accuracy measures for verbal autopsy cause-of-death methods (CSMF accuracy, chance-corrected concordance). The full program follows at verbalautopsy.org."
+2026-12-10T21:15:55.173445Z,yc-sdk-airflow,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: airflow
+2026-12-10T21:17:22.441119Z,keetanetwork-mobile,0.1.0,0,0,https://github.com/KeetaNetwork/node-rs,Wallet key operations for the KeetaNet mobile native module
+2026-12-10T21:17:59.220015Z,x12-edifact-parser,0.3.0,0,0,https://github.com/gchaitanyabharath9/x12-edifact-parser,"X12 and EDIFACT parser: a borrowing tokenizer (returns slices of your input) for ANSI X12 and UN/EDIFACT interchanges, with delimiter detection, envelope checks and a streaming reader."
