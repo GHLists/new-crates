@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T06:20:06.43437Z,bald-resolve-extract-worklist,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T06:23:14.478546Z,hiprc,0.1.0,0,0,https://github.com/RESTGroup/hiprc,Rust HIP/ROCm FFI bindings and safe wrappers
+2026-12-10T06:24:24.463559Z,bloklake,0.1.0,1,1,https://github.com/bloklake/bloklake-rust,"Bloklake API client: typed queries, Apache Arrow transport, JSON rows."
+2026-12-10T06:25:59.236938Z,cortexa-aws-verifiedpermissions,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS VERIFIEDPERMISSIONS service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T06:29:46.622912Z,katana-render-drawio-assets,0.4.26,0,0,,Embedded Draw.io runtime and device-library assets for the KatanA renderer.
+2026-12-10T06:29:54.132508Z,diffo-core,0.1.0,0,0,https://github.com/pae-labs/Diffo,"Core protocol, worker supervisor, classifier, shrinker, and harness checks for Diffo"
+2026-12-10T06:29:55.755416Z,diffo-fuzz,0.1.0,0,0,https://github.com/pae-labs/Diffo,LibAFL coverage-guided fuzzing integration for Diffo
+2026-12-10T06:29:57.116579Z,diffo-cli,0.1.0,0,0,https://github.com/pae-labs/Diffo,Command-line tool for differential testing of executable Lean 4 models against original programs
+2026-12-10T06:29:59.932832Z,bald-resolve-group-libraries,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T06:33:00.023237Z,proctor-cli,0.1.0,0,0,https://github.com/AlexanderNZ/proctor,Programming rules as deterministic checks for code that coding agents and people write
+2026-12-10T06:33:07.006248Z,gotg-client,0.1.0,0,0,https://github.com/kanutocd/gotg,Shared client setup and session APIs for Game of the Generals.
+2026-12-10T06:33:59.398672Z,gotg-server,0.1.0,0,0,https://github.com/kanutocd/gotg,Authoritative multiplayer server for Game of the Generals.
+2026-12-10T06:34:38.978295Z,gotg-tui,0.1.0,0,0,https://github.com/kanutocd/gotg,Terminal interface for Game of the Generals.
+2026-12-10T06:35:58.824545Z,cortexa-aws-voice-id,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS VOICE-ID service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T06:40:06.91579Z,bald-bb-jumps,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T06:41:04.022327Z,ip-insight-rs,0.1.0,0,0,https://github.com/kroxiksut/ip-insight-rs,IP address information from online providers and local databases
+2026-12-10T06:49:08.630256Z,laravel-table,0.1.0,0,0,https://github.com/cole-robertson/inertia-table,Open-source full-featured Inertia data table backend for Laravel in Rust (pairs with inertia-table-react)
+2026-12-10T06:49:59.334517Z,bald-input-cache-patch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T06:50:37.686368Z,gotg-assets,0.1.0,0,0,https://github.com/kanutocd/gotg,Shared piece artwork assets for Game of the Generals clients.
+2026-12-10T06:51:36.686432Z,hyperii-hes,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Wire Encoding System (HES-Compact, HES-Aligned Zero-Copy, HES-Deterministic, HES-Text & 64B SoA Columns)"
+2026-12-10T06:52:10.276956Z,hyperii-crypto,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Cryptographic Identity (HGEI v3), Tree-KES, FROST Checkpoints, X-Wing Combiner, MAHE Bao Merkle Proofs, VM-GenID Ratchet & HCAP Capabilities"
+2026-12-10T06:52:40.082912Z,gotg-desktop,0.1.0,0,0,https://github.com/kanutocd/gotg,Desktop interface for Game of the Generals.
+2026-12-10T06:52:47.196133Z,hyperii-hnx,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Native Exchange Transport (16B Short Header, Per-Path PN Spaces, 4-Pool CPCP, FLIP Fencing, Dual-Clock & HCache)"
+2026-12-10T06:53:18.330654Z,hyperii-xdp,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Hardware Acceleration & Kernel-Bypass Offload Engine (eBPF/XDP Filter, AF_XDP Zero-Copy UMEM Rings & Line-Rate Steering)"
+2026-12-10T06:53:53.28975Z,hyperii-hds-hnr,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Discovery & Native Routing (Signed Locators, BLE 5.4 PAwR, RFC 5780 NAT Matrix, 1 KiB DRR Relay & GP-GFR Mesh)"
+2026-12-10T06:54:58.165043Z,movoa-video,0.1.0,0,0,https://gitlab.com/sweaterswo/movoa-sdks,Zero-dependency Rust shot spec and request payload builder for Movoa (AI video generator with native sound)
+2026-12-10T06:56:06.240063Z,gotg-web,0.1.0,0,0,https://github.com/kanutocd/gotg,WebAssembly bindings for Game of the Generals.
+2026-12-10T06:56:23.832062Z,stak-option,0.12.36,0,0,https://github.com/raviqqe/stak,Command line option parser for Stak Scheme
+2026-12-10T07:03:21.978537Z,lru-policy,0.1.0,0,0,https://github.com/WyattAu/lru-policy,"Synchronous, allocation-free-per-operation LRU eviction policy: intrusive doubly-linked list over a slab, O(1) touch/evict, no_std + alloc"
+2026-12-10T07:04:46.591965Z,hyperii-hcs,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Contract System (HCS v3 EBNF Parser, Linter, Differ, Multi-Target Compiler, BADP Pipelining & AI Taint Governance)"
+2026-12-10T07:07:29.294817Z,canaryfield,0.62.0,0,0,https://github.com/david-engelmann/canaryfield,It plants real seeded defects into a codebase on a schedule and keeps score of which gates catch each one and which wave it through.
+2026-12-10T07:07:43.607771Z,unpopped-autodiff,0.0.0,0,0,https://github.com/EvansLaboratories/Unpopped,"Name reserved for unpopped-autodiff, part of the Unpopped project; first real release is coming."
+2026-12-10T07:08:52.245215Z,boltz-notification,0.1.0,0,0,https://github.com/boltz-one/rust,"Multi-channel notifications: one Notification, pluggable Channels (signed webhook, SMTP email, in-app inbox on memory or Postgres, realtime push), `{name}` templates with a localization hook, idempot…"
+2026-12-10T07:09:05.957638Z,jadx-rs-java,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Java runtime semantics (strings, collections, I/O, exceptions) shared by the jadx-rs crates. Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:09:10.598118Z,jadx-rs-input-api,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Input plugin API (port of jadx-input-api). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:09:13.328727Z,jadx-rs-zip,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"ZIP reader (port of jadx-zip). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:09:15.916012Z,jadx-rs-app-commons,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Config and cache directory lookup (port of jadx-app-commons). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:09:27.945822Z,jadx-rs-core,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"The decompiler core (port of jadx-core). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:11:54.905386Z,hyperii-ffi,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Safe C-ABI (hyperii_v3.h), Lock-Free Atomic Slab Buffer (hyperii_arc_buf_t), 3-Arg N-API Finalizer & Sans-IO Connection Engine"
+2026-12-10T07:12:15.266356Z,core-math-src,0.1.0-alpha.1+2a0cf1c8,0,0,https://github.com/juntyr/core-math-port,"Source files for CORE-MATH, which provides correctly-rounded math functions"
+2026-12-10T07:12:37.007865Z,core-math-rust,0.1.0-alpha.1,0,0,https://github.com/juntyr/core-math-port,"Human-written automatic Rust port of CORE-MATH, providing correctly-rounded math functions"
+2026-12-10T07:14:58.798064Z,qrcode-ai-gs1,0.13.0,0,0,https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust,"GS1 element strings and GS1 Digital Link URIs: parse, validate against the GS1 Barcode Syntax Dictionary, convert both ways, offline"
+2026-12-10T07:16:47.289081Z,bald-input-cache-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T07:17:02.614337Z,bald-output-apply-routing,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T07:17:09.48819Z,moreinlaw-calendar-sync,0.1.0,0,0,https://github.com/MoreInLaw/MoreInLaw-Calendar-Sync,Reads a law firm's existing calendar into every MoreInLaw instance as busy blocks.
