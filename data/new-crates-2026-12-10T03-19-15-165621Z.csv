@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T02:23:49.02576Z,zxcvbn-tsrs-lang-da-dk,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Danish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:23:51.674912Z,zxcvbn-tsrs-lang-de,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The German dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:24:26.481332Z,jeffersongoncalves-laravel-rust-umami,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-umami,"Umami Analytics script for Laravel for Rust, configured from the database"
+2026-12-10T02:26:58.29958Z,margarine,0.1.0,0,0,https://github.com/imazen/zenmetrics,Fast row-streamed Butteraugli-lineage perceptual image quality metric with JXL-RDO planar/XYB ingress
+2026-12-10T02:30:05.755057Z,bald-reloc-scan-riscv64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T02:31:04.574864Z,golf_sw_features,0.2.0,0,0,https://github.com/designonce/DesignOnce,Reads the feature tree of SolidWorks part files into data.
+2026-12-10T02:31:46.433986Z,golf_core,0.2.0,0,0,https://github.com/designonce/DesignOnce,"The core of the golf CAD kernel: NURBS, curves and surfaces, the boundary representation, intersections and meshes."
+2026-12-10T02:32:17.08781Z,muta_engine,0.2.5,0,0,https://github.com/tuan3w/muta,"Fast Python mutation testing engine: AST operators, parallel runner, incremental cache."
+2026-12-10T02:32:29.278752Z,muta_cli,0.2.5,0,0,https://github.com/tuan3w/muta,CLI for muta: fast Python mutation testing.
+2026-12-10T02:33:54.691823Z,zxcvbn-tsrs-lang-es-es,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The European Spanish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:34:22.73776Z,jeffersongoncalves-laravel-rust-amplitude,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-amplitude,"Amplitude browser SDK for Laravel for Rust, configured from the database"
+2026-12-10T02:36:05.751327Z,katana-render-contract,0.1.0,0,0,https://github.com/HiroyukiFuruno/katana-render-contract,Shared Rust rendering contracts for KatanA renderers
+2026-12-10T02:37:57.984981Z,blindgate,0.23.0,0,0,https://github.com/david-engelmann/blindgate,It traces what a gate actually opened while it ran and diffs that against the surface the gate claims to certify.
+2026-12-10T02:40:01.849722Z,bald-reloc-scan-s390x,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T02:40:58.766926Z,intellect,0.0.1,0,0,https://github.com/BenjaminLucier/intellect,"A minimal, pluggable skeleton for building agentic applications in Rust."
+2026-12-10T02:42:20.945846Z,golf_inspect,0.2.0,0,0,https://github.com/designonce/DesignOnce,"Properties and estimated measurements of placed geometry, for the golf CAD kernel."
+2026-12-10T02:42:52.099142Z,reinforcement,0.0.2,0,0,https://github.com/BenjaminLucier/reinforcement,Reinforcement learning for Rust.
+2026-12-10T02:43:57.375818Z,zxcvbn-tsrs-lang-fa,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Persian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:44:22.451689Z,jeffersongoncalves-laravel-rust-cloudflare-web-analytics,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-cloudflare-web-analytics,"Cloudflare Web Analytics beacon for Laravel for Rust, configured from the database"
+2026-12-10T02:46:40.381435Z,skir-rpc,0.1.0,0,0,https://github.com/gepheum/skir,HTTP/2 and HTTP/1.1 streaming RPC server and client for Skir
+2026-12-10T02:50:03.584021Z,bald-reloc-scan-sh4,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T02:52:31.375638Z,loccle,0.1.0,0,0,https://github.com/digitalmedika/loccle,Rust-based AI agent SDK modeled after the Cline SDK harness
+2026-12-10T02:52:31.765744Z,golf_sketch,0.2.0,0,0,https://github.com/designonce/DesignOnce,"2D sketches for the golf CAD kernel: curves on a plane or a surface, joined into wires and regions."
+2026-12-10T02:53:41.448347Z,pintaildb-common,0.1.0,0,0,https://github.com/pintaildb/pintaildb,"Core types, vectors and data chunks of PintailDB"
+2026-12-10T02:53:44.559169Z,pintaildb-extension-abi,0.1.0,0,0,https://github.com/pintaildb/pintaildb,"The C ABI between PintailDB and its loadable extensions: repr(C) structs, version constants, the C header"
+2026-12-10T02:53:46.903627Z,pintaildb-extension,0.1.0,0,0,https://github.com/pintaildb/pintaildb,"The SDK of PintailDB's loadable extensions: safe traits over the extension ABI, and export_extension!"
+2026-12-10T02:53:50.96634Z,pintaildb-parser,0.1.0,0,0,https://github.com/pintaildb/pintaildb,The SQL parser of PintailDB
+2026-12-10T02:53:56.62581Z,pintaildb-tpch,0.1.0,0,0,https://github.com/pintaildb/pintaildb,"TPC-H data generator, queries and answers for PintailDB"
+2026-12-10T02:54:00.719572Z,zxcvbn-tsrs-lang-fi,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Finnish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:54:10.300622Z,badbatch,0.2.0,0,0,https://github.com/david-engelmann/badbatch,"Walks a batch of stamped artifacts and lists everything downstream of the bad one, so a poisoned prompt or a broken model version can be recalled like a product recall."
+2026-12-10T02:54:13.730085Z,letria,1.0.1,0,0,https://github.com/UniverLab/letria,Self-contained LaTeX to PDF compiler CLI
+2026-12-10T02:54:25.10203Z,jeffersongoncalves-laravel-rust-simple-analytics,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-simple-analytics,"Simple Analytics script for Laravel for Rust, configured from the database"
+2026-12-10T03:00:04.460062Z,skelly-ble,0.1.1,0,0,https://github.com/FTRST/skelly-ble,"BLE + A2DP control for the SVI 12 ft Animated Skelly: hold the link, attest the audio route, speak, and move the servos."
+2026-12-10T03:00:07.451125Z,bald-reloc-scan-sparc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T03:00:15.735484Z,katana-render-support,0.1.0,0,0,https://github.com/HiroyukiFuruno/katana-render-support,"Shared resource loading, output handling, and test support for KatanA renderers"
+2026-12-10T03:01:06.403701Z,oxispec-core,0.1.0,0,0,https://github.com/alexrgb/oxispec,"Core model, parser and checks for OxiSpec"
+2026-12-10T03:01:38.195555Z,oxispec,0.1.0,0,0,https://github.com/alexrgb/oxispec,"OxiSpec command line: linked specs, ADRs and checks for humans and agents"
+2026-12-10T03:01:59.002748Z,oxispec-embed,0.1.0,0,0,https://github.com/alexrgb/oxispec,"Makes the vectors for OxiSpec search: reads JSON lines of texts, asks a model, writes JSON lines of vectors"
+2026-12-10T03:02:48.593517Z,golf_surfacing,0.2.0,0,0,https://github.com/designonce/DesignOnce,"Surfaces through curves for the golf CAD kernel: lofts, sweeps and blends between planes."
+2026-12-10T03:02:56.615277Z,tracing-actix-web-opentelemetry,0.0.0,0,0,,Temporary reservation for this crate name.
+2026-12-10T03:04:03.62007Z,zxcvbn-tsrs-lang-fr,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The French dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T03:04:16.415385Z,pintaildb-tpcds,0.1.0,0,0,https://github.com/pintaildb/pintaildb,"TPC-DS data generator (dsdgen), schema, queries and answers for PintailDB"
+2026-12-10T03:04:20.606661Z,jeffersongoncalves-laravel-rust-pirsch,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-pirsch,"Pirsch Analytics script for Laravel for Rust, configured from the database"
+2026-12-10T03:10:06.656691Z,bald-resolve-bind-undefined,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T03:10:55.937985Z,assetkit,0.0.0,0,0,,Placeholder.
+2026-12-10T03:10:58.150899Z,pacts,0.0.0,0,0,,Placeholder.
+2026-12-10T03:11:00.176108Z,cosigner,0.0.0,0,0,,Placeholder.
+2026-12-10T03:13:06.986554Z,golf_transfer,0.2.0,0,0,https://github.com/designonce/DesignOnce,"The golf CAD kernel's transfer files: parts and assemblies with exact geometry and a mesh of each face, in a versioned MessagePack format."
+2026-12-10T03:14:25.410102Z,jeffersongoncalves-laravel-rust-goatcounter,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-goatcounter,"GoatCounter script for Laravel for Rust, configured from the database"
+2026-12-10T03:14:35.896495Z,pintaildb-httpfs,0.1.0,0,0,https://github.com/pintaildb/pintaildb,HTTP(S) and S3 file systems for PintailDB
+2026-12-10T03:14:43.884558Z,femr-material,0.6.0,0,0,https://github.com/ml-rust/femr,"Element-independent material-point constitutive models: J2 elastoplasticity, Neo-Hookean/Mooney-Rivlin/Ogden hyperelasticity, orthotropic elasticity, Tsai-Wu failure, and Goodman fatigue"
+2026-12-10T03:14:45.216905Z,pintaildb-core,0.1.0,0,0,https://github.com/pintaildb/pintaildb,"The PintailDB engine: catalog, functions, binder, planner, optimizer, storage and execution"
+2026-12-10T03:15:49.065244Z,cvvdp,0.1.0,0,0,https://github.com/imazen/zenmetrics,Pure-Rust CPU port of ColorVideoVDP (still-image and video) with archmage SIMD and ZenPsyAPI support
+2026-12-10T03:17:26.094337Z,mylittlechart-app-render-context,0.5.667,0,0,https://github.com/mylittlequant/mylittlechart,"ChartCtx, a chart-aware wrapper over any borrowed uzor render context (the render hub's window context)."
