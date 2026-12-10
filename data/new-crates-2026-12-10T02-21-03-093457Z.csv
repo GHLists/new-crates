@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T01:20:05.159411Z,bald-reloc-scan-eh-x86-64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T01:20:18.32529Z,nornir-reyra-build,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"The reyra build of a program: the forks manifest and the fork stamp, the std patches and patch tool, the forks' cargo config and lock check, the build environment, the toolchain pin and the reyra lin…"
+2026-12-10T01:20:21.637839Z,nornir-mimir-gar-view,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"The typed view of X.gar and X.filter.gar: every column a slice found by handles made from the schema's own table list (nornir-mimir-gar), after one open (each file mapped once and hashed from its map…"
+2026-12-10T01:20:26.400001Z,nornir-mimir-rules,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"Heimdall's filter rules as kleene Datalog over X.gar: the rules as typed Rust values, run on kleene's engine, every row with its proof; X.gar read as kleene relations in place, the runner switch betw…"
+2026-12-10T01:20:42.64916Z,nornir-mimir-xgar,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"X.gar on disk: the executor's graph tables written as graph-ar through the one definition of the tables (nornir-mimir-gar), with tab, back_sha and the root, and read back from the mapped files with e…"
+2026-12-10T01:20:45.637675Z,nornir-reyra-set,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"The reyra set of a program, one library for `cargo xtask reyra-set` and `cargo heimdall filter`: the build on the reyra fork with the program's lock resolved on a copy, `cargo mimir make` (mimir-bin)…"
+2026-12-10T01:24:22.807268Z,jeffersongoncalves-laravel-rust-metrics-matomo,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-metrics-matomo,"Matomo Reporting API client for Laravel for Rust, credentials stored in the database"
+2026-12-10T01:25:17.301063Z,nativeview-progress-skia,0.1.0,0,0,https://github.com/nativeview/nativeview,Skia SkiaTableSystem leaf adapter painting determinate and indeterminate nv.progress bars natively with zero hot-path allocations.
+2026-12-10T01:27:04.167558Z,ifpdf-pdfa,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF/A (ISO 19005-1, -2, -3, level B): checking by a set of ifpdf-conform rules and conversion"
+2026-12-10T01:28:10.083788Z,almanac-core,0.1.0,0,0,https://github.com/david-engelmann/almanac-ai,"Core library for almanac, the drift gate for agent discovery catalogs. Catalog model, generation rules, baseline format and drift logic, free of network and filesystem code."
+2026-12-10T01:28:33.480321Z,miralib,0.1.0,0,0,,"Build apps for MIRA glasses: drawing, input, head tracking and phone messaging for WebAssembly apps."
+2026-12-10T01:28:51.463245Z,nightlatch,0.4.0,0,0,https://github.com/david-engelmann/nightlatch,"A secrets broker for agents, where a credential is enrolled once and tools redeem scoped, expiring capability tokens so the real key never touches the agent process, with the store encrypted on disk…"
+2026-12-10T01:28:55.438442Z,cargo-mira,0.1.0,0,0,,"Builds, packages and checks apps for MIRA glasses: cargo mira new, setup, build, check."
+2026-12-10T01:28:59.948568Z,almanac-cli,0.1.0,0,0,https://github.com/david-engelmann/almanac-ai,"Command line interface for almanac, the drift gate for agent discovery catalogs."
+2026-12-10T01:29:04.437172Z,mayflybox,0.4.0,0,0,https://github.com/david-engelmann/mayflybox,"Runs one command in a disposable directory with a scrubbed environment and the network off by default, mirrors the command's exit code, and deletes the directory when the command ends."
+2026-12-10T01:30:08.029676Z,bald-reloc-scan-i386,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T01:34:23.567172Z,jeffersongoncalves-laravel-rust-metrics-plausible,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible,"Plausible Stats API v2 client for Laravel for Rust, credentials stored in the database"
+2026-12-10T01:35:18.662788Z,nativeview-segmented-control-skia,0.1.0,0,0,https://github.com/nativeview/nativeview,Skia SkiaTableSystem leaf adapter painting standalone nv.segmented_control controls natively with zero hot-path allocations.
+2026-12-10T01:37:25.018699Z,ifpdf-transform,0.3.0,0,0,https://github.com/fisyuk/if-pdf,In-place document transformations: colour conversion to the CMYK of the print condition
+2026-12-10T01:39:59.831892Z,unheard,0.2.0,0,0,https://github.com/david-engelmann/unheard,"Scores standing agent instructions by observed obedience across recorded runs, citing every followed, ignored, or misread tool call by tape digest and sequence, never by guesswork."
+2026-12-10T01:40:04.316832Z,bald-reloc-scan-loongarch64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T01:42:07.342438Z,football-model,0.1.0,0,0,https://github.com/jjvn84/football-model,"Models for football tournaments: teams, matches, groups, tables and configurable ranking criteria"
+2026-12-10T01:44:24.651099Z,jeffersongoncalves-laravel-rust-metrics-posthog,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-metrics-posthog,"PostHog web analytics via HogQL for Laravel for Rust, credentials stored in the database"
+2026-12-10T01:45:19.365876Z,nativeview-select-skia,0.1.0,0,0,https://github.com/nativeview/nativeview,Skia SkiaTableSystem leaf adapter painting standalone nv.select controls natively with zero hot-path allocations.
+2026-12-10T01:46:26.843634Z,onrecord,0.1.0,0,0,https://github.com/david-engelmann/onrecord,"Cross-session memory where nothing is stored as a bare fact: every memory is a claim on the record, carrying who asserted it, when, the evidence behind it, and the chain of claims it superseded."
+2026-12-10T01:47:07.062161Z,ccvcslib,0.7.1,0,0,https://github.com/codedaptive/ccvcslib,"The Code Chi VCS library: the version-control questions a tool asks, answered with git."
+2026-12-10T01:47:46.513109Z,ifpdf,0.3.0,0,0,https://github.com/fisyuk/if-pdf,The engine command line `ifpdf`: its own subcommands and a mode compatible with the Ghostscript command line
+2026-12-10T01:49:38.955053Z,golf_simulation_system,0.1.0,0,0,https://github.com/designonce/DesignOnce,"Compiled system models with checked units: signals, states, clocks, events and lumped physical networks, run natively."
+2026-12-10T01:49:46.533841Z,golf_slotmap,0.2.0,0,0,https://github.com/designonce/DesignOnce,"Maps that give a typed key for each value they store, and maps from those keys to more values. Used by the golf CAD kernel."
+2026-12-10T01:50:04.103011Z,golf_spaces,0.2.0,0,0,https://github.com/designonce/DesignOnce,"Points, vectors, rotations and isometries, typed by the space they are in, for the golf CAD kernel."
+2026-12-10T01:50:06.940147Z,bald-reloc-scan-m68k,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T01:50:08.977195Z,golf_step,0.2.0,0,0,https://github.com/designonce/DesignOnce,Reads and writes STEP physical files (ISO 10303-21) as generic entities.
+2026-12-10T01:50:19.8709Z,golf_xt,0.2.0,0,0,https://github.com/designonce/DesignOnce,"Reads Parasolid XT transmit files, text and binary, into generic nodes described by the file's schema."
+2026-12-10T01:50:23.564319Z,arkanalyzer-parser,0.1.0-beta.1,0,0,https://github.com/SMAT-Lab/ArkAnalyzer,ArkTS/TypeScript parser subset used by ArkAnalyzer
+2026-12-10T01:50:31.545015Z,arkanalyzer-core,0.1.0-beta.1,0,0,https://github.com/SMAT-Lab/ArkAnalyzer,"ArkAnalyzer analysis engine: scene, model, IR, CFG, inference and printers"
+2026-12-10T01:50:36.390854Z,arkanalyzer,0.1.0-beta.1,0,0,https://github.com/SMAT-Lab/ArkAnalyzer,"Static analysis library for ArkTS/TypeScript with Scene, model, IR and CFG"
+2026-12-10T01:54:24.29585Z,jeffersongoncalves-laravel-rust-mixpanel,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-mixpanel,"Mixpanel tracking snippet for Laravel for Rust, configured from the database"
+2026-12-10T01:55:43.411456Z,nativeview-share,0.1.0,0,0,https://github.com/nativeview/nativeview,Standalone opt-in NV native OS share sheet capability module (NV_MOD_SHARE_SERVICE_ID = 0x001E)
+2026-12-10T02:00:04.955605Z,qc-ring,0.1.0,0,0,https://github.com/QSPARC-Labs/qc-ring,Allocation-free multiplication in GF(2)[x]/(x^r - 1) for quasi-cyclic codes
+2026-12-10T02:00:27.677281Z,golf_bvh,0.2.0,0,0,https://github.com/designonce/DesignOnce,"A bounding volume hierarchy over axis-aligned boxes in one to three dimensions, for the golf CAD kernel."
+2026-12-10T02:04:25.120422Z,jeffersongoncalves-laravel-rust-pixel,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-pixel,"Meta Pixel tracking code for Laravel for Rust, configured from the database"
+2026-12-10T02:05:02.045273Z,oxblade-directives,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-directives,"Rust port of appstract/laravel-blade-directives: handy extra Blade directives for oxblade and Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-10T02:05:26.507653Z,nativeview-slider-skia,0.1.0,0,0,https://github.com/nativeview/nativeview,Skia SkiaTableSystem leaf adapter painting standalone nv.slider controls natively with zero hot-path allocations.
+2026-12-10T02:08:42.326629Z,wp-condition,0.1.0,0,0,https://github.com/wp-labs/wp-motor,Generic condition parser and expression AST helpers over orion_exp
+2026-12-10T02:08:48.263243Z,wp-sink-filter,0.1.0,0,0,https://github.com/wp-labs/wp-motor,Sink record filter: compile and evaluate $field predicates over DataRecord
+2026-12-10T02:10:38.222614Z,golf_xt_extract,0.2.0,0,0,https://github.com/designonce/DesignOnce,Finds and decompresses the Parasolid XT streams stored inside SolidWorks files.
+2026-12-10T02:12:10.195176Z,oxvox,1.2.0,0,0,https://github.com/hacmorgan/oxvox,"Performant operations on array & pointcloud data, written in Rust"
+2026-12-10T02:14:25.418336Z,jeffersongoncalves-laravel-rust-plausible,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-plausible,"Plausible Analytics script for Laravel for Rust, configured from the database"
+2026-12-10T02:16:13.565484Z,bald-reloc-scan-ppc32,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T02:16:27.117173Z,bald-reloc-scan-ppc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T02:19:42.615469Z,zxcvbn-tsrs,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,"A Rust port of zxcvbn-ts, the maintained rewrite of Dropbox's zxcvbn password strength estimator."
+2026-12-10T02:19:46.579547Z,zxcvbn-tsrs-lang-ar,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Arabic dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:19:49.295806Z,zxcvbn-tsrs-lang-cs,0.1.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Czech dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T02:19:59.48612Z,bald-input-cache-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T02:20:54.88938Z,golf_facets,0.2.0,0,0,https://github.com/designonce/DesignOnce,"Triangle mesh bodies for the golf CAD kernel: measurements, distances, STL and OBJ files, Booleans and convex hulls."
