@@ -8,85 +8,82 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 10:18 UTC
+## Latest list — 2026-12-10 11:19 UTC
 
-New crates published between 2026-12-10 09:19 UTC and 2026-12-10 10:18 UTC.
+New crates published between 2026-12-10 10:18 UTC and 2026-12-10 11:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T10-18-34-773636Z.csv)
+[Full CSV](data/new-crates-2026-12-10T11-19-24-511154Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 09:20:07 | [bald-output-apply-merge](https://crates.io/crates/bald-output-apply-merge) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 09:21:29 | [adars_derive](https://crates.io/crates/adars_derive) | 0.1.1 | 0 | Procedural macros for the adars crate: contracts, Discrete and BitField derives… |
-| 2026-12-10 09:21:30 | [zxcvbn-tsrs-lang-it](https://crates.io/crates/zxcvbn-tsrs-lang-it) | 0.2.0 | 0 | The Italian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 09:21:31 | [adars](https://crates.io/crates/adars) | 0.1.1 | 0 | Ada's best ideas for Rust: ranged, modular, decimal and distinct types, discret… |
-| 2026-12-10 09:21:54 | [r-color-palettes](https://crates.io/crates/r-color-palettes) | 0.1.0 | 0 | All ~2900 color palettes from the R ecosystem (paletteer / r-color-palettes), w… |
-| 2026-12-10 09:22:00 | [emu198x-common-acorn-cassette](https://crates.io/crates/emu198x-common-acorn-cassette) | 0.53.3 | 0 | Shared Kansas-City cassette waveform and demodulator for Acorn machines (BBC Mi… |
-| 2026-12-10 09:22:39 | [analytics-kit](https://crates.io/crates/analytics-kit) | 0.1.0 | 0 | Portfolio analytics: drawdown (max-DD, underwater, recovery), HHI concentration… |
-| 2026-12-10 09:23:12 | [luroa-ffmpeg](https://crates.io/crates/luroa-ffmpeg) | 0.1.0 | 0 | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
-| 2026-12-10 09:25:24 | [opengrid-connector-postgres](https://crates.io/crates/opengrid-connector-postgres) | 1.0.0-rc.1 | 0 | PostgreSQL as a connector for opengrid-server |
-| 2026-12-10 09:25:57 | [glassloom-scheduler](https://crates.io/crates/glassloom-scheduler) | 0.1.0 | 0 | Glassloom Linux preview of Zed scheduler |
-| 2026-12-10 09:30:09 | [bald-output-apply-x86-64](https://crates.io/crates/bald-output-apply-x86-64) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 09:30:26 | [proxy-links-converter](https://crates.io/crates/proxy-links-converter) | 0.1.1 | 0 | Convert proxy links from and to xray-core and sing-box configurations |
-| 2026-12-10 09:30:35 | [timeform-tz](https://crates.io/crates/timeform-tz) | 0.0.1 | 0 | timeform-tz: UTC offsets of time zones at a point in time (name reservation; im… |
-| 2026-12-10 09:32:24 | [ran-plugin-xcode](https://crates.io/crates/ran-plugin-xcode) | 0.0.2 | 0 | Incremental macOS Xcode build and TCC-safe app reload plugin for ran |
-| 2026-12-10 09:33:46 | [zxcvbn-tsrs-lang-ja](https://crates.io/crates/zxcvbn-tsrs-lang-ja) | 0.2.0 | 0 | The Japanese dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 09:33:48 | [zxcvbn-tsrs-lang-ko](https://crates.io/crates/zxcvbn-tsrs-lang-ko) | 0.2.0 | 0 | The Korean dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 09:35:05 | [lingxia-vello-gpu](https://crates.io/crates/lingxia-vello-gpu) | 0.5.0 | 0 | Vello GPU 0.5 on wgpu 31, for LingXia until Vello GPU moves to wgpu 31. |
-| 2026-12-10 09:35:57 | [glassloom-sum-tree](https://crates.io/crates/glassloom-sum-tree) | 0.1.0 | 0 | Glassloom Linux preview of Zed sum_tree |
-| 2026-12-10 09:36:38 | [sp-api-rust](https://crates.io/crates/sp-api-rust) | 0.2.1 | 0 | Config-driven dynamic CRUD, envelope, tenancy, and built-in API modules for Lar… |
-| 2026-12-10 09:38:06 | [dyn-bigint](https://crates.io/crates/dyn-bigint) | 0.5.1 | 0 | A lightweight arbitrary-precision integer library for Rust. |
-| 2026-12-10 09:38:11 | [hao-macros](https://crates.io/crates/hao-macros) | 0.0.1 | 0 | Procedural macros for authoring .NET IL with hao (managed_body!, dotnet_class!,… |
-| 2026-12-10 09:40:02 | [bald-output-build](https://crates.io/crates/bald-output-build) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 09:43:32 | [mcsup-domain](https://crates.io/crates/mcsup-domain) | 0.1.0 | 0 | Domain models and rules for MCSUP |
-| 2026-12-10 09:43:44 | [emu198x-common-msx](https://crates.io/crates/emu198x-common-msx) | 0.53.3 | 0 | Shared MSX slot, video, sound, PPI and Z80 wiring for concrete board owners |
-| 2026-12-10 09:43:51 | [emu198x-machine-mitsubishi-ml-f80](https://crates.io/crates/emu198x-machine-mitsubishi-ml-f80) | 0.53.3 | 0 | Fixed Mitsubishi ML-F80 MSX board |
-| 2026-12-10 09:44:25 | [mcsup-auth](https://crates.io/crates/mcsup-auth) | 0.1.0 | 0 | Authentication, authorization, and credential storage for MCSUP |
-| 2026-12-10 09:44:58 | [mcsup-port](https://crates.io/crates/mcsup-port) | 0.1.0 | 0 | Capability traits and cross-layer contracts for MCSUP |
-| 2026-12-10 09:45:30 | [zxcvbn-tsrs-lang-ku](https://crates.io/crates/zxcvbn-tsrs-lang-ku) | 0.2.0 | 0 | The Kurdish (Kurmanjî dialect) dictionaries and translations of zxcvbn-ts for z… |
-| 2026-12-10 09:45:32 | [zxcvbn-tsrs-lang-nl-be](https://crates.io/crates/zxcvbn-tsrs-lang-nl-be) | 0.2.0 | 0 | The Dutch Belgian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 09:45:44 | [mcsup-protocol](https://crates.io/crates/mcsup-protocol) | 0.1.0 | 0 | Machine interface protocols and CLI JSON contracts for MCSUP |
-| 2026-12-10 09:45:57 | [glassloom-refineable](https://crates.io/crates/glassloom-refineable) | 0.1.0 | 0 | Glassloom Linux preview of Zed refineable |
-| 2026-12-10 09:46:15 | [mcsup-file](https://crates.io/crates/mcsup-file) | 0.1.0 | 0 | Filesystem and file transfer implementations for MCSUP |
-| 2026-12-10 09:46:57 | [sp-jwt-rust](https://crates.io/crates/sp-jwt-rust) | 0.1.0 | 0 | JWT auth, rotating refresh tokens, API keys and OAuth server mode for Laravel R… |
-| 2026-12-10 09:47:53 | [slabvolt](https://crates.io/crates/slabvolt) | 0.0.1 | 0 | Slabvolt: an ESP32 circuit simulator that runs unmodified firmware on a SPICE-g… |
-| 2026-12-10 09:47:54 | [slabvolt-core](https://crates.io/crates/slabvolt-core) | 0.0.1 | 0 | Core types for Slabvolt, an ESP32 circuit simulator with a SPICE-grade analog s… |
-| 2026-12-10 09:50:03 | [bald-output-content-tables](https://crates.io/crates/bald-output-content-tables) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 09:51:40 | [ecflow-sys](https://crates.io/crates/ecflow-sys) | 5.19.0 | 0 | FFI bindings to the ECMWF ecFlow client C++ library |
-| 2026-12-10 09:51:41 | [ecflow](https://crates.io/crates/ecflow) | 5.19.0 | 0 | Safe Rust client for ECMWF's ecFlow workflow manager |
-| 2026-12-10 09:52:16 | [mediascrape](https://crates.io/crates/mediascrape) | 0.1.0 | 0 | Media metadata scraping toolkit: pluggable providers, per-field merge, Kodi NFO… |
-| 2026-12-10 09:54:00 | [emu198x-machine-mitsubishi-ml-fx1](https://crates.io/crates/emu198x-machine-mitsubishi-ml-fx1) | 0.53.3 | 0 | Fixed Mitsubishi ML-FX1 MSX board |
-| 2026-12-10 09:56:01 | [glassloom-gpui](https://crates.io/crates/glassloom-gpui) | 0.1.0 | 0 | Glassloom Linux preview of Zed gpui |
-| 2026-12-10 09:56:59 | [zxcvbn-tsrs-lang-pl](https://crates.io/crates/zxcvbn-tsrs-lang-pl) | 0.2.0 | 0 | The Polish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 09:57:01 | [zxcvbn-tsrs-lang-pt-br](https://crates.io/crates/zxcvbn-tsrs-lang-pt-br) | 0.2.0 | 0 | The Brazilian portuguese dictionaries and translations of zxcvbn-ts for zxcvbn-… |
-| 2026-12-10 10:00:51 | [descale](https://crates.io/crates/descale) | 0.1.0 | 0 | Share Rust build artifacts across git worktrees and AI coding agents with copy-… |
-| 2026-12-10 10:01:03 | [kshift](https://crates.io/crates/kshift) | 0.3.1 | 0 | Switch Kubernetes contexts in isolated shell sessions |
-| 2026-12-10 10:03:22 | [sendhiiv](https://crates.io/crates/sendhiiv) | 0.1.0 | 0 | Official Rust SDK for Sendhiiv: send transactional email and SMS, verify one-ti… |
-| 2026-12-10 10:04:07 | [emu198x-machine-panasonic-fs-a1](https://crates.io/crates/emu198x-machine-panasonic-fs-a1) | 0.53.3 | 0 | Fixed Panasonic FS-A1 MSX board |
-| 2026-12-10 10:04:21 | [ucum-rust](https://crates.io/crates/ucum-rust) | 0.1.1 | 0 | Unified Code for Units of Measure (UCUM): parse, validate, canonicalize, and co… |
-| 2026-12-10 10:05:18 | [flake-du](https://crates.io/crates/flake-du) | 0.3.0 | 0 | disk usage of a nix flake's inputs, as a tree |
-| 2026-12-10 10:06:04 | [glassloom-gpui-wgpu](https://crates.io/crates/glassloom-gpui-wgpu) | 0.1.0 | 0 | Glassloom Linux preview of Zed gpui_wgpu |
-| 2026-12-10 10:08:41 | [hyserver](https://crates.io/crates/hyserver) | 0.3.0 | 0 | Configurable Tokio HTTP server with explicit accept-loop control and optional R… |
-| 2026-12-10 10:09:22 | [zxcvbn-tsrs-lang-ro](https://crates.io/crates/zxcvbn-tsrs-lang-ro) | 0.2.0 | 0 | The Romanian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 10:09:24 | [zxcvbn-tsrs-lang-ru](https://crates.io/crates/zxcvbn-tsrs-lang-ru) | 0.2.0 | 0 | The Russian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
-| 2026-12-10 10:09:39 | [wininfo](https://crates.io/crates/wininfo) | 0.2.0 | 0 | Which window is active, on Linux and the BSDs (KDE, wlroots, GNOME, X11) |
-| 2026-12-10 10:09:48 | [wininfo-cli](https://crates.io/crates/wininfo-cli) | 0.2.0 | 0 | The active window, and the program in front, on any desktop |
-| 2026-12-10 10:10:27 | [bald-pe-auto-import-aliases](https://crates.io/crates/bald-pe-auto-import-aliases) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 10:11:25 | [khmer](https://crates.io/crates/khmer) | 0.1.0 | 0 | Khmer text tools: normalize, check, fold and confusable skeletons (UTN #61) |
-| 2026-12-10 10:13:42 | [morpho-macros](https://crates.io/crates/morpho-macros) | 0.1.0-alpha.1 | 0 | Procedural macros of Morpho: #[component] |
-| 2026-12-10 10:13:44 | [morpho-core](https://crates.io/crates/morpho-core) | 0.1.0-alpha.1 | 0 | The core of Morpho, a Rust UI framework for Android and iOS: reactive state, vi… |
-| 2026-12-10 10:13:46 | [morpho-io](https://crates.io/crates/morpho-io) | 0.1.0-alpha.1 | 0 | Morpho's I/O thread: background(..) and background_stream(..) on a Tokio runtime |
-| 2026-12-10 10:13:46 | [morpho-skia](https://crates.io/crates/morpho-skia) | 0.1.0-alpha.1 | 0 | Morpho's renderer: draws Morpho display lists with Skia |
-| 2026-12-10 10:13:46 | [morpho-sqlite](https://crates.io/crates/morpho-sqlite) | 0.1.0-alpha.1 | 0 | SQLite for Morpho apps: one thread per database, calls awaited on the UI thread… |
-| 2026-12-10 10:13:47 | [graviola-quic](https://crates.io/crates/graviola-quic) | 0.4.7 | 0 | Graviola cryptography library fork with QUIC header protection (RFC 9001) |
-| 2026-12-10 10:15:07 | [omp-colandreas](https://crates.io/crates/omp-colandreas) | 0.1.0 | 0 | Native Rust ColAndreas collision and raycasting library for open.mp (omprs) |
-| 2026-12-10 10:15:37 | [khmer-cli](https://crates.io/crates/khmer-cli) | 0.1.0 | 0 | Command-line Khmer text tools: normalize, check, fold and skeleton |
-| 2026-12-10 10:16:00 | [glassloom-gpui-linux](https://crates.io/crates/glassloom-gpui-linux) | 0.1.0 | 0 | Glassloom Linux preview of Zed gpui_linux |
-| 2026-12-10 10:16:29 | [nsh-amplify-core](https://crates.io/crates/nsh-amplify-core) | 0.1.0 | 0 | AWS Amplify Core for Native Shell: amplify_outputs.json v1.x parser, SigV4 sign… |
-| 2026-12-10 10:16:31 | [nsh-amplify-auth](https://crates.io/crates/nsh-amplify-auth) | 0.1.0 | 0 | AWS Amplify Auth for Native Shell: Cognito User Pools USER_SRP_AUTH, Identity P… |
-| 2026-12-10 10:16:33 | [nsh-amplify-data](https://crates.io/crates/nsh-amplify-data) | 0.1.0 | 0 | AWS Amplify Data for Native Shell: AppSync GraphQL HTTPS client and Sans-I/O gr… |
-| 2026-12-10 10:16:35 | [nsh-amplify-events](https://crates.io/crates/nsh-amplify-events) | 0.1.0 | 0 | AWS Amplify Events for Native Shell: Sans-I/O aws-appsync-event-ws pub/sub stat… |
-| 2026-12-10 10:16:37 | [nsh-amplify-storage](https://crates.io/crates/nsh-amplify-storage) | 0.1.0 | 0 | AWS Amplify Storage for Native Shell: Sans-I/O S3 via rusty-s3 0.12 with sign_w… |
+| 2026-12-10 10:19:29 | [emu198x-machine-philips-vg-8235-00](https://crates.io/crates/emu198x-machine-philips-vg-8235-00) | 0.53.3 | 0 | Fixed Philips VG-8235/00 MSX board |
+| 2026-12-10 10:19:38 | [tx-rs](https://crates.io/crates/tx-rs) | 0.1.1 | 0 | Search Claude Code session transcripts |
+| 2026-12-10 10:20:49 | [zxcvbn-tsrs-lang-th](https://crates.io/crates/zxcvbn-tsrs-lang-th) | 0.2.0 | 0 | The Thai dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
+| 2026-12-10 10:20:51 | [zxcvbn-tsrs-lang-tr](https://crates.io/crates/zxcvbn-tsrs-lang-tr) | 0.2.0 | 0 | The Turkish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs. |
+| 2026-12-10 10:21:46 | [bald-output-debug-relocs](https://crates.io/crates/bald-output-debug-relocs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 10:21:58 | [bald-output-patch-validate](https://crates.io/crates/bald-output-patch-validate) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 10:23:25 | [lns-image-contract](https://crates.io/crates/lns-image-contract) | 0.4.0 | 0 | The types and ports of an OCI image store: the registry a pull reads, the index… |
+| 2026-12-10 10:23:28 | [lns-image-cache](https://crates.io/crates/lns-image-cache) | 0.4.0 | 0 | A node's image cache for Kubernetes pods: pulls each image by digest one time t… |
+| 2026-12-10 10:26:04 | [glassloom](https://crates.io/crates/glassloom) | 0.1.0 | 0 | Liquid Glass surfaces and controls for native Rust apps built with GPUI |
+| 2026-12-10 10:29:36 | [emu198x-machine-sony-hb-10](https://crates.io/crates/emu198x-machine-sony-hb-10) | 0.53.3 | 0 | Fixed Sony HB-10 MSX board |
+| 2026-12-10 10:30:12 | [bald-pe-resources](https://crates.io/crates/bald-pe-resources) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 10:32:32 | [zxcvbn-tsrs-lang-zh](https://crates.io/crates/zxcvbn-tsrs-lang-zh) | 0.2.0 | 0 | The Chinese (Simplified) dictionaries and translations of zxcvbn-ts for zxcvbn-… |
+| 2026-12-10 10:32:41 | [ifc-lite-ifcx-kernel](https://crates.io/crates/ifc-lite-ifcx-kernel) | 33.0.0 | 0 | ifcx-param Kernel over ifc-lite-geometry |
+| 2026-12-10 10:33:45 | [rf-a-core](https://crates.io/crates/rf-a-core) | 0.1.0 | 0 | Core library for Rusted Firmware-A, a reference implementation of Arm EL3 runti… |
+| 2026-12-10 10:33:57 | [rf-a-build](https://crates.io/crates/rf-a-build) | 0.1.0 | 0 | RF-A build script helpers |
+| 2026-12-10 10:35:43 | [gribjump-sys](https://crates.io/crates/gribjump-sys) | 0.14.0 | 0 | C++ bindings to ECMWF gribjump library using cxx |
+| 2026-12-10 10:35:44 | [gribjump](https://crates.io/crates/gribjump) | 0.14.0 | 0 | Safe Rust wrapper for ECMWF gribjump library |
+| 2026-12-10 10:36:31 | [linear-code](https://crates.io/crates/linear-code) | 0.1.0 | 0 | Linear code representations, capability interfaces, and generic coordinate oper… |
+| 2026-12-10 10:38:27 | [graey_todo](https://crates.io/crates/graey_todo) | 0.1.0 | 0 | A simple todo application built with rust |
+| 2026-12-10 10:39:07 | [nethernet](https://crates.io/crates/nethernet) | 0.1.1 | 0 | Sans-io NetherNet: the WebRTC-based transport with LAN discovery and HTTP signa… |
+| 2026-12-10 10:39:09 | [bevy-nethernet](https://crates.io/crates/bevy-nethernet) | 0.1.1 | 0 | NetherNet client and server plugins for Bevy, built on a sans-io core |
+| 2026-12-10 10:39:11 | [nethernet-tokio](https://crates.io/crates/nethernet-tokio) | 0.1.1 | 0 | Tokio NetherNet client and server, built on a sans-io core |
+| 2026-12-10 10:39:44 | [emu198x-machine-sony-hb-10p](https://crates.io/crates/emu198x-machine-sony-hb-10p) | 0.53.3 | 0 | Fixed Sony HB-10P MSX board |
+| 2026-12-10 10:39:50 | [opcs](https://crates.io/crates/opcs) | 0.1.0 | 0 | OPCS-4 (OPCS Classification of Interventions and Procedures): code parsing, cha… |
+| 2026-12-10 10:40:04 | [bald-relink-lazy-capture](https://crates.io/crates/bald-relink-lazy-capture) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 10:40:10 | [rooq-core](https://crates.io/crates/rooq-core) | 0.1.0 | 0 | Rooq runtime: PgType, entity metadata, typed DSL, DslContext and records |
+| 2026-12-10 10:40:12 | [rooq-entity](https://crates.io/crates/rooq-entity) | 0.1.0 | 0 | Rooq entity-first proc macros: #[derive(Entity)], #[derive(PgEnum)], schema! |
+| 2026-12-10 10:40:15 | [rooq-schema](https://crates.io/crates/rooq-schema) | 0.1.0 | 0 | Rooq schema model: entity → model builder, DDL renderer, catalog introspector,… |
+| 2026-12-10 10:40:19 | [rooq-migrate](https://crates.io/crates/rooq-migrate) | 0.1.0 | 0 | Rooq migrations: shadow-database diffs, migration files, safety lints and the r… |
+| 2026-12-10 10:40:22 | [rooq](https://crates.io/crates/rooq) | 0.1.0 | 0 | Entity-first PostgreSQL toolkit: typed DSL, records and generated SQL migration… |
+| 2026-12-10 10:40:46 | [spurdb](https://crates.io/crates/spurdb) | 0.1.0 | 0 | An open-source database on object storage for AI agents |
+| 2026-12-10 10:40:54 | [mewxi](https://crates.io/crates/mewxi) | 1.8.2 | 0 | MCP server + TUI for real-time coding-agent usage stats |
+| 2026-12-10 10:41:58 | [libscions](https://crates.io/crates/libscions) | 0.1.1 | 0 | Library to help you mount/graft between namespaces with ease! |
+| 2026-12-10 10:42:01 | [persistant-tokio-postgres](https://crates.io/crates/persistant-tokio-postgres) | 0.0.0 | 0 | Name reserved for persistant-tokio-postgres, part of the PersistAnt project; fi… |
+| 2026-12-10 10:42:02 | [scions-cli](https://crates.io/crates/scions-cli) | 0.1.1 | 0 | Mount/graft between namespaces with ease! |
+| 2026-12-10 10:43:03 | [key-equation-engine](https://crates.io/crates/key-equation-engine) | 0.1.0 | 0 | Bounded-distance Reed-Solomon / BCH decoding via the key equation: syndromes, B… |
+| 2026-12-10 10:49:52 | [emu198x-machine-sony-hb-f1](https://crates.io/crates/emu198x-machine-sony-hb-f1) | 0.53.3 | 0 | Fixed Sony HB-F1 MSX board |
+| 2026-12-10 10:50:00 | [bald-relink-reuse](https://crates.io/crates/bald-relink-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 10:52:00 | [morpho-http](https://crates.io/crates/morpho-http) | 0.1.0-alpha.1 | 0 | Morpho's HTTP client: reqwest on the I/O thread, awaited on the UI thread |
+| 2026-12-10 10:52:03 | [morpho-android](https://crates.io/crates/morpho-android) | 0.1.0-alpha.1 | 0 | Morpho's Android host: the Rust half of the activity, with its Kotlin half in a… |
+| 2026-12-10 10:52:05 | [morpho-ios](https://crates.io/crates/morpho-ios) | 0.1.0-alpha.1 | 0 | Morpho's iOS host in Rust (objc2), with the Swift app template in ios/ |
+| 2026-12-10 10:53:41 | [boxide-proto](https://crates.io/crates/boxide-proto) | 0.1.6 | 0 | Generated Rust types for the RBEP v1 (Remote Box Exec Protocol) wire schema |
+| 2026-12-10 10:53:45 | [boxide-exec](https://crates.io/crates/boxide-exec) | 0.1.6 | 0 | Cross-platform PTY and pipe process host with replay, detach, and capacity limi… |
+| 2026-12-10 10:53:46 | [boxide-fs](https://crates.io/crates/boxide-fs) | 0.1.6 | 0 | Cross-platform host filesystem engine, root confinement, and Linux FUSE3 client… |
+| 2026-12-10 10:53:47 | [boxide-rbep](https://crates.io/crates/boxide-rbep) | 0.1.6 | 0 | RBEP v1 framed flow-controlled session multiplexer |
+| 2026-12-10 10:53:58 | [morpho-desktop](https://crates.io/crates/morpho-desktop) | 0.1.0-alpha.1 | 0 | A desktop window to preview Morpho apps on Windows, macOS and Linux |
+| 2026-12-10 10:56:55 | [knar_python](https://crates.io/crates/knar_python) | 0.0.0 | 0 | The Python parser and AST knar uses: re-exports of pinned ruff crates, plus hel… |
+| 2026-12-10 10:56:57 | [knar_diagnostics](https://crates.io/crates/knar_diagnostics) | 0.0.0 | 0 | Diagnostics, fixes and edits for knar. |
+| 2026-12-10 10:57:00 | [knar_linter](https://crates.io/crates/knar_linter) | 0.0.0 | 0 | The knar checker, rule registry, rules and fixes. |
+| 2026-12-10 10:57:03 | [knar_workspace](https://crates.io/crates/knar_workspace) | 0.0.0 | 0 | Configuration loading and file discovery for knar. |
+| 2026-12-10 10:58:08 | [apkg-build](https://crates.io/crates/apkg-build) | 0.1.0 | 0 | Build AzusaOS packages from recipes (.sh scripts or build.toml) inside a nixvm… |
+| 2026-12-10 10:59:59 | [emu198x-machine-toshiba-hx-10](https://crates.io/crates/emu198x-machine-toshiba-hx-10) | 0.53.3 | 0 | Fixed Toshiba HX-10 MSX board |
+| 2026-12-10 11:02:43 | [goodgosh-ad-margin](https://crates.io/crates/goodgosh-ad-margin) | 0.1.0 | 0 | Return-adjusted break-even CPA and profit targets for ecommerce |
+| 2026-12-10 11:03:58 | [morpho-ui](https://crates.io/crates/morpho-ui) | 0.1.0-alpha.1 | 0 | Morpho, a Rust UI framework for Android and iOS drawn with Skia: the one crate… |
+| 2026-12-10 11:05:04 | [zylon-core](https://crates.io/crates/zylon-core) | 1.0.0 | 0 | Core storage primitives for the ZylonDB embedded document database |
+| 2026-12-10 11:06:00 | [hasard-am2302](https://crates.io/crates/hasard-am2302) | 0.9.0 | 0 | Async no_std AM2302 (DHT22) driver for Hasard RISC-V or Embassy ARM. |
+| 2026-12-10 11:07:14 | [odc-sys](https://crates.io/crates/odc-sys) | 1.6.3 | 0 | C++ bindings to ECMWF odc (ODB-2 encoder/decoder) library using cxx |
+| 2026-12-10 11:07:16 | [odc](https://crates.io/crates/odc) | 1.6.3 | 0 | Safe Rust wrapper for ECMWF's odc (ODB-2 encoder/decoder) library |
+| 2026-12-10 11:09:44 | [hasard-gl5528](https://crates.io/crates/hasard-gl5528) | 0.2.2 | 0 | Async no_std GL5528 photoresistor driver for riscv targets with the hasard asyn… |
+| 2026-12-10 11:10:08 | [emu198x-machine-yamaha-cx5m](https://crates.io/crates/emu198x-machine-yamaha-cx5m) | 0.53.3 | 0 | Fixed Yamaha CX5M MSX board |
+| 2026-12-10 11:10:27 | [emu198x-runtime-msx](https://crates.io/crates/emu198x-runtime-msx) | 0.53.3 | 0 | Named MSX1/MSX2 board profiles and shared headless runtime |
+| 2026-12-10 11:12:15 | [relay-common](https://crates.io/crates/relay-common) | 0.1.0 | 0 | Shared types and utilities for relay-chat |
+| 2026-12-10 11:12:16 | [hasard-gy-bmi160](https://crates.io/crates/hasard-gy-bmi160) | 0.5.0 | 0 | Async no_std I2C driver for the Bosch BMI160 IMU, designed for the Hasard ecosy… |
+| 2026-12-10 11:16:29 | [relay-chat](https://crates.io/crates/relay-chat) | 0.1.0 | 0 | A simple minimalistic TUI chat interface |
+| 2026-12-10 11:17:17 | [molang](https://crates.io/crates/molang) | 1.0.0 | 0 | A pure-Rust compiler and bytecode VM for Molang, the expression language of Min… |
+| 2026-12-10 11:18:10 | [zigbee2mqtt-rs-protocol](https://crates.io/crates/zigbee2mqtt-rs-protocol) | 0.1.0 | 0 | Zigbee wire formats (ZCL, ZDO, OTA), shared types and JavaScript semantics of z… |
+| 2026-12-10 11:18:12 | [zigbee2mqtt-rs-model](https://crates.io/crates/zigbee2mqtt-rs-model) | 0.1.0 | 0 | zigbee-herdsman's database.db records and the shared helpers of zigbee2mqtt-rs |
+| 2026-12-10 11:18:14 | [zigbee2mqtt-rs-adapter](https://crates.io/crates/zigbee2mqtt-rs-adapter) | 0.1.0 | 0 | Coordinator adapters of zigbee2mqtt-rs: EmberZNet (EZSP) and Z-Stack (ZNP), bro… |
 
 ## Data source
 
