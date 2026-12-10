@@ -8,63 +8,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 12:20 UTC
+## Latest list — 2026-12-10 13:18 UTC
 
-New crates published between 2026-12-10 11:19 UTC and 2026-12-10 12:20 UTC.
+New crates published between 2026-12-10 12:20 UTC and 2026-12-10 13:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T12-20-24-873529Z.csv)
+[Full CSV](data/new-crates-2026-12-10T13-18-38-206307Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 11:20:37 | [emu198x-common-atari-2600](https://crates.io/crates/emu198x-common-atari-2600) | 0.53.3 | 0 | Shared original atari-2600 wiring and state |
-| 2026-12-10 11:21:50 | [zigbee2mqtt-rs-devices](https://crates.io/crates/zigbee2mqtt-rs-devices) | 0.1.0 | 0 | Device definitions and converters of zigbee2mqtt-rs: zigbee-herdsman-converters… |
-| 2026-12-10 11:21:52 | [zigbee2mqtt-rs-zigbee](https://crates.io/crates/zigbee2mqtt-rs-zigbee) | 0.1.0 | 0 | The Zigbee core of zigbee2mqtt-rs (zigbee-herdsman's part): device database, in… |
-| 2026-12-10 11:21:56 | [bald-output-reservation](https://crates.io/crates/bald-output-reservation) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 11:24:28 | [suf2](https://crates.io/crates/suf2) | 0.1.0 | 0 | Portable, heap-free SUF2 receiver library: block sessions, manifest verificatio… |
-| 2026-12-10 11:24:53 | [hasard-hall-analog](https://crates.io/crates/hasard-hall-analog) | 0.6.0 | 0 | Async no_std driver for OPEN-SMART linear Hall-effect sensor (RP235x) in the Ha… |
-| 2026-12-10 11:24:54 | [alpha2-host-media](https://crates.io/crates/alpha2-host-media) | 0.0.0 | 0 | FFmpeg-free media decoding, encoding, still, probing, recovery, remote reading,… |
-| 2026-12-10 11:24:56 | [alpha2-host-pipeline](https://crates.io/crates/alpha2-host-pipeline) | 0.0.0 | 0 | Engine-coupled host pipeline logic for native alpha2 hosts: decode cursors, aud… |
-| 2026-12-10 11:25:00 | [alpha2-host-plugins](https://crates.io/crates/alpha2-host-plugins) | 0.0.0 | 0 | Extractor plugin runtime for native alpha2 hosts: wasmtime sandbox, native plat… |
-| 2026-12-10 11:25:02 | [alpha2-host-protocol](https://crates.io/crates/alpha2-host-protocol) | 0.0.0 | 0 | Wire framing, runtime effect requests, and protocol request parsing shared by n… |
-| 2026-12-10 11:26:16 | [ninox-ui-shared](https://crates.io/crates/ninox-ui-shared) | 1.1.1 | 0 | Framework-agnostic session/lifecycle logic shared by ninox-gui and ninox-tui. |
-| 2026-12-10 11:26:55 | [ElasticEmailInbox](https://crates.io/crates/ElasticEmailInbox) | 1.0.0 | 0 | Official Rust SDK for the Elastic Email Inbox API v1 |
-| 2026-12-10 11:27:29 | [ninox-overview](https://crates.io/crates/ninox-overview) | 1.1.1 | 0 | Shared graph/tree/state data model for the fleet-overview screen (TUI + GUI). |
-| 2026-12-10 11:29:02 | [constrained-draw](https://crates.io/crates/constrained-draw) | 0.1.0 | 0 | Weighted drawing over a validated bucket DAG with declarative constraints and e… |
-| 2026-12-10 11:30:38 | [hasard-hcsr04](https://crates.io/crates/hasard-hcsr04) | 0.2.0 | 0 | Async no_std driver for the HC-SR04P ultrasonic distance sensor, based on hasar… |
-| 2026-12-10 11:30:45 | [emu198x-machine-atari-2600](https://crates.io/crates/emu198x-machine-atari-2600) | 0.53.3 | 0 | Fixed Atari 2600 Ntsc board |
-| 2026-12-10 11:36:37 | [ninox-gui](https://crates.io/crates/ninox-gui) | 1.1.1 | 0 | Ninox native desktop app: GPU-accelerated Rust/Iced UI for the Ninox orchestrat… |
-| 2026-12-10 11:36:39 | [hasard-hcsr505](https://crates.io/crates/hasard-hcsr505) | 0.3.0 | 0 | Minimal async no_std driver for the HC-SR505 PIR sensor for riscv targets with… |
-| 2026-12-10 11:38:03 | [ninox-tui](https://crates.io/crates/ninox-tui) | 1.1.1 | 0 | Ninox terminal app: ratatui TUI for the Ninox orchestrator engine. |
-| 2026-12-10 11:39:34 | [zigbee2mqtt-rs-app](https://crates.io/crates/zigbee2mqtt-rs-app) | 0.1.0 | 0 | The application of zigbee2mqtt-rs (zigbee2mqtt's part below its API): settings,… |
-| 2026-12-10 11:40:45 | [hasard-ky023-joystick](https://crates.io/crates/hasard-ky023-joystick) | 0.2.0 | 0 | Async no_std KY-023 joystick driver for Rp Riscv ( Hasard async project ), with… |
-| 2026-12-10 11:40:53 | [emu198x-machine-atari-2600-pal](https://crates.io/crates/emu198x-machine-atari-2600-pal) | 0.53.3 | 0 | Fixed Atari 2600 Pal board |
-| 2026-12-10 11:41:21 | [zigbee2mqtt-rs-api](https://crates.io/crates/zigbee2mqtt-rs-api) | 0.1.0 | 0 | The zigbee2mqtt API of zigbee2mqtt-rs: the bridge/* requests, device and group… |
-| 2026-12-10 11:42:49 | [ecmwf-mir-sys](https://crates.io/crates/ecmwf-mir-sys) | 1.30.2 | 0 | C++ bindings to ECMWF mir (Meteorological Interpolation and Regridding) package |
-| 2026-12-10 11:43:14 | [bald-reloc-recovery](https://crates.io/crates/bald-reloc-recovery) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 11:43:36 | [bald-debug-compress](https://crates.io/crates/bald-debug-compress) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 11:43:47 | [bald-elf-archive-reuse](https://crates.io/crates/bald-elf-archive-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 11:44:02 | [bald-elf-incr-geometry](https://crates.io/crates/bald-elf-incr-geometry) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 11:45:06 | [oxblade-filters](https://crates.io/crates/oxblade-filters) | 0.1.0 | 0 | Rust port of conedevelopment/blade-filters: pipe filters inside Blade echoes, s… |
-| 2026-12-10 11:45:38 | [bemtvi-ropey](https://crates.io/crates/bemtvi-ropey) | 2.0.0-beta.2 | 0 | A fast and robust text rope for Rust (fork of Ropey 2) |
-| 2026-12-10 11:49:33 | [hasard-l9110-motor](https://crates.io/crates/hasard-l9110-motor) | 0.2.0 | 0 | A no_std asynchronous L9110 H-bridge motor driver for Riscv targets , with supp… |
-| 2026-12-10 11:50:07 | [bald-elf-incr-loader](https://crates.io/crates/bald-elf-incr-loader) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 11:51:14 | [emu198x-runtime-atari-2600](https://crates.io/crates/emu198x-runtime-atari-2600) | 0.53.3 | 0 | Atari 2600 family metadata and headless runtime wrapper around emu198x-machine-… |
-| 2026-12-10 11:51:24 | [hasard-max4466](https://crates.io/crates/hasard-max4466) | 0.2.0 | 0 | Async no_std driver for the MAX4466 sensor, based on hasard. |
-| 2026-12-10 11:52:46 | [hasard-mcycle](https://crates.io/crates/hasard-mcycle) | 0.1.0 | 0 | Minimal no_std clock cycle counter (mcycle CSR) for the Hasard RISC-V cores of… |
-| 2026-12-10 11:55:30 | [rolldown_cache_store](https://crates.io/crates/rolldown_cache_store) | 1.5.0 | 0 | On-disk store for the persistent scan cache of Rolldown |
-| 2026-12-10 11:55:38 | [opcs-cli](https://crates.io/crates/opcs-cli) | 0.1.0 | 0 | Command-line tool for OPCS-4: parse and check procedure codes, list chapters an… |
-| 2026-12-10 11:56:24 | [nightside-discovery](https://crates.io/crates/nightside-discovery) | 0.4.0-rc.1 | 0 | Nightside discovery: key addresses, name addresses, the _nightside DNS TXT reco… |
-| 2026-12-10 11:56:27 | [atlassian-dc-extractor](https://crates.io/crates/atlassian-dc-extractor) | 0.1.0 | 0 | Extracts session credentials for Atlassian Data Center apps (e.g. Confluence-ba… |
-| 2026-12-10 11:57:12 | [zigbee2mqtt-rs-transport](https://crates.io/crates/zigbee2mqtt-rs-transport) | 0.1.0 | 0 | The transports of zigbee2mqtt-rs: MQTT (rumqttc, TLS with rustls) and the front… |
-| 2026-12-10 12:01:23 | [emu198x-common-atari-5200](https://crates.io/crates/emu198x-common-atari-5200) | 0.53.3 | 0 | Shared Atari 5200 SuperSystem wiring — 6502 'Sally' + ANTIC + GTIA + POKEY |
-| 2026-12-10 12:02:38 | [hasard-piezo](https://crates.io/crates/hasard-piezo) | 0.3.0 | 0 | Async no_std piezoelectric vibration sensor driver for the riscv targets with t… |
-| 2026-12-10 12:09:19 | [credentials-one](https://crates.io/crates/credentials-one) | 1.0.7 | 0 | Official zero-knowledge Rust SDK for Credentials.one (/api/v1) |
-| 2026-12-10 12:11:30 | [emu198x-machine-atari-5200-ca018087](https://crates.io/crates/emu198x-machine-atari-5200-ca018087) | 0.53.3 | 0 | Atari 5200 CA018087 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY |
-| 2026-12-10 12:11:46 | [hasard-pwm-buzzer](https://crates.io/crates/hasard-pwm-buzzer) | 0.2.0 | 0 | Asynchronous RISC-V driver for passive piezo buzzers using hardware PWM. |
-| 2026-12-10 12:15:10 | [tests-decide](https://crates.io/crates/tests-decide) | 0.2.0 | 0 | Prove your rewrite behaves exactly like the original. Black-box, byte for byte. |
-| 2026-12-10 12:18:23 | [miaodesgin-gpui](https://crates.io/crates/miaodesgin-gpui) | 0.1.0 | 0 | Native MiaoDesgin components for GPUI applications. |
-| 2026-12-10 12:19:46 | [rolldown_plugin_source_phase_wasm](https://crates.io/crates/rolldown_plugin_source_phase_wasm) | 0.0.0 | 0 | Rolldown builtin plugin for source phase imports of WebAssembly modules |
-| 2026-12-10 12:20:00 | [bald-pe-extract-queue](https://crates.io/crates/bald-pe-extract-queue) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 12:22:40 | [nsh-miuix](https://crates.io/crates/nsh-miuix) | 0.1.0 | 0 | A Miuix / HyperOS-style component library for Native Shell (NSH) apps: one Rust… |
+| 2026-12-10 12:25:45 | [yc-sdk](https://crates.io/crates/yc-sdk) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: core runtime |
+| 2026-12-10 12:25:47 | [yc-sdk-quota](https://crates.io/crates/yc-sdk-quota) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: quota |
+| 2026-12-10 12:25:49 | [yc-sdk-reference](https://crates.io/crates/yc-sdk-reference) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: reference |
+| 2026-12-10 12:25:51 | [yc-sdk-ytsaurus](https://crates.io/crates/yc-sdk-ytsaurus) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: ytsaurus |
+| 2026-12-10 12:25:53 | [yc-sdk-speechsense](https://crates.io/crates/yc-sdk-speechsense) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: speechsense |
+| 2026-12-10 12:26:21 | [portfind](https://crates.io/crates/portfind) | 0.1.0 | 0 | Check whether a TCP port is free, find the next free one, and list listening po… |
+| 2026-12-10 12:26:26 | [garmin-connect](https://crates.io/crates/garmin-connect) | 0.5.0 | 0 | Unofficial Rust client for Garmin Connect, ported from the garmin-connect JavaS… |
+| 2026-12-10 12:26:28 | [cidrclash](https://crates.io/crates/cidrclash) | 0.1.0 | 0 | Detect overlapping IPv4 CIDR ranges, for example Docker bridge networks that cl… |
+| 2026-12-10 12:27:36 | [polkit-agentd](https://crates.io/crates/polkit-agentd) | 0.1.0 | 0 | A pluggable polkit authentication agent daemon |
+| 2026-12-10 12:29:37 | [bald-elf-needed](https://crates.io/crates/bald-elf-needed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 12:29:49 | [bald-elf-partial-reuse](https://crates.io/crates/bald-elf-partial-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 12:30:07 | [bald-elf-replace-old](https://crates.io/crates/bald-elf-replace-old) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 12:30:38 | [layerstack](https://crates.io/crates/layerstack) | 0.1.0 | 0 | AOUSD-aligned, no_std-friendly composition kernel (layer stacks, variants, refe… |
+| 2026-12-10 12:31:26 | [pamp](https://crates.io/crates/pamp) | 0.1.0 | 0 | Private Asynchronous Messaging Protocol (PAMP): wire types, key schedule, and r… |
+| 2026-12-10 12:34:24 | [layerstack_schemas](https://crates.io/crates/layerstack_schemas) | 0.1.0 | 0 | Every schema domain OpenUSD ships (usd, usdGeom, usdShade, usdLux, usdSkel, usd… |
+| 2026-12-10 12:35:33 | [layerstack_io](https://crates.io/crates/layerstack_io) | 0.1.0 | 0 | USDA, USDC and USDZ readers and writers, and explicit stage loading, saving and… |
+| 2026-12-10 12:36:02 | [yc-sdk-smartwebsecurity](https://crates.io/crates/yc-sdk-smartwebsecurity) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: smartwebsecurity |
+| 2026-12-10 12:36:13 | [layerstack_mtlx](https://crates.io/crates/layerstack_mtlx) | 0.1.0 | 0 | MaterialX (.mtlx) reader and UsdShade layer translator for layerstack. |
+| 2026-12-10 12:36:41 | [layerstack_optimize](https://crates.io/crates/layerstack_optimize) | 0.1.0 | 0 | Prepare geometry optimization edits for composed USD stages. |
+| 2026-12-10 12:37:17 | [unftp-site-mime-type](https://crates.io/crates/unftp-site-mime-type) | 0.1.0 | 0 | A SITE MIME-TYPE extension for libunftp that detects the likely media type of a… |
+| 2026-12-10 12:40:15 | [bald-elf-replace-others](https://crates.io/crates/bald-elf-replace-others) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 12:41:18 | [maolan-vocal](https://crates.io/crates/maolan-vocal) | 0.0.1 | 0 | Rust-native RVC-style voice conversion library and CLI using Burn |
+| 2026-12-10 12:41:54 | [fathomdb-vector-simd](https://crates.io/crates/fathomdb-vector-simd) | 0.0.0 | 0 | Pure-Rust SIMD Hamming, SQ8, L2, and cosine vector kernels for FathomDB. |
+| 2026-12-10 12:42:00 | [resplix-sentinel-io](https://crates.io/crates/resplix-sentinel-io) | 1.0.0 | 0 | Runtime fault detection and health monitoring for infrastructure applications. |
+| 2026-12-10 12:43:21 | [layerstack_cli](https://crates.io/crates/layerstack_cli) | 0.1.0 | 0 | Inspect, compare and explain USD scenes from the command line. |
+| 2026-12-10 12:44:33 | [tiffin-dlmalloc](https://crates.io/crates/tiffin-dlmalloc) | 0.1.1 | 0 | dlmalloc for Tiffin apps on Xous: a heap that gives free memory back to the ker… |
+| 2026-12-10 12:44:33 | [tiffin-manifest](https://crates.io/crates/tiffin-manifest) | 0.1.1 | 0 | Tiffin app manifest format, app identity and code hash |
+| 2026-12-10 12:44:34 | [cargo-tiffin](https://crates.io/crates/cargo-tiffin) | 0.1.1 | 0 | Create, build, sign and package Tiffin apps |
+| 2026-12-10 12:44:34 | [tiffin-app](https://crates.io/crates/tiffin-app) | 0.1.1 | 0 | Write Tiffin apps for the Dabao: identity, per-app keys, sealed storage and USB… |
+| 2026-12-10 12:45:47 | [compile-regex](https://crates.io/crates/compile-regex) | 0.1.0 | 0 | Compile-time regular expression validation and parsing |
+| 2026-12-10 12:46:04 | [emu198x-machine-atari-5200-ca020108](https://crates.io/crates/emu198x-machine-atari-5200-ca020108) | 0.53.3 | 0 | Atari 5200 CA020108 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY |
+| 2026-12-10 12:46:07 | [emu198x-machine-atari-5200-ca021374](https://crates.io/crates/emu198x-machine-atari-5200-ca021374) | 0.53.3 | 0 | Atari 5200 CA021374 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY |
+| 2026-12-10 12:46:10 | [yc-sdk-smartcaptcha](https://crates.io/crates/yc-sdk-smartcaptcha) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: smartcaptcha |
+| 2026-12-10 12:50:01 | [bald-elf-reuse](https://crates.io/crates/bald-elf-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 12:51:05 | [layerstack_wasm](https://crates.io/crates/layerstack_wasm) | 0.1.0 | 0 | WebAssembly bindings for Layerstack: open, resolve, inspect, explain and edit a… |
+| 2026-12-10 12:52:33 | [stillpost-client](https://crates.io/crates/stillpost-client) | 0.1.0 | 0 | The Rust client library for Stillpost: a complete PAMP client as a library, and… |
+| 2026-12-10 12:56:18 | [yc-sdk-searchapi](https://crates.io/crates/yc-sdk-searchapi) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: searchapi |
+| 2026-12-10 12:56:30 | [laravel-ticketing](https://crates.io/crates/laravel-ticketing) | 0.1.0 | 0 | Ticketing for Laravel Rust: events and ticket types the business defines, reser… |
+| 2026-12-10 12:57:59 | [universal-solver](https://crates.io/crates/universal-solver) | 0.1.0 | 0 | Pure safe Rust sub-second optimization solver for linear and non-linear continu… |
+| 2026-12-10 12:58:13 | [ganymede-bridge](https://crates.io/crates/ganymede-bridge) | 0.1.0 | 0 | JavaScript-to-native bridge for Ganymede |
+| 2026-12-10 12:58:14 | [ganymede-hermes](https://crates.io/crates/ganymede-hermes) | 0.1.0 | 0 | Hermes JavaScript runtime integration for Ganymede |
+| 2026-12-10 12:58:14 | [ganymede-linux](https://crates.io/crates/ganymede-linux) | 0.1.0 | 0 | Linux platform integration for Ganymede |
+| 2026-12-10 12:58:15 | [ganymede-mac](https://crates.io/crates/ganymede-mac) | 0.1.0 | 0 | macOS platform integration for Ganymede |
+| 2026-12-10 12:58:15 | [ganymede-renderer](https://crates.io/crates/ganymede-renderer) | 0.1.0 | 0 | GPUI rendering primitives for Ganymede |
+| 2026-12-10 13:00:00 | [emu198x-runtime-atari-5200](https://crates.io/crates/emu198x-runtime-atari-5200) | 0.53.3 | 0 | Atari 5200 family metadata and headless runtime wrapper |
+| 2026-12-10 13:02:13 | [ripplet-reactive](https://crates.io/crates/ripplet-reactive) | 0.2.0 | 0 | Fine-grained reactive core (signals, memos, effects, owners, context) for Rippl… |
+| 2026-12-10 13:02:20 | [sigver](https://crates.io/crates/sigver) | 1.0.0 | 0 | A crate to allow verification of a function's signature against a contract usin… |
+| 2026-12-10 13:02:25 | [ripplet](https://crates.io/crates/ripplet) | 0.2.0 | 0 | A Solid/React/Next-style application framework for GPUI |
+| 2026-12-10 13:02:48 | [lynx-renderer-sys](https://crates.io/crates/lynx-renderer-sys) | 0.1.0 | 0 | Raw C ABI bindings for Lynx Native Renderer |
+| 2026-12-10 13:02:49 | [stylist-lynx-cssc](https://crates.io/crates/stylist-lynx-cssc) | 0.1.0 | 0 | Experimental Stylist CSS to Lynx ruleList converter |
+| 2026-12-10 13:02:50 | [lynx-css-build](https://crates.io/crates/lynx-css-build) | 0.1.0 | 0 | Build-script support for compiling static Stylist CSS into Lynx fragments |
+| 2026-12-10 13:02:50 | [lynx-renderer](https://crates.io/crates/lynx-renderer) | 0.1.0 | 0 | Safe, zero-shadow-DOM Rust API over the Lynx Native Renderer C ABI |
+| 2026-12-10 13:02:51 | [lynx-dioxus](https://crates.io/crates/lynx-dioxus) | 0.1.0 | 0 | Dioxus VirtualDom renderer backend for LynxEngine |
+| 2026-12-10 13:03:30 | [sigless-program](https://crates.io/crates/sigless-program) | 0.1.0 | 0 | Solana program for sigless wallets, which spend by committing to and then revea… |
+| 2026-12-10 13:03:48 | [sigless](https://crates.io/crates/sigless) | 0.1.0 | 0 | A Solana wallet that spends by committing to and then revealing a hash secret,… |
+| 2026-12-10 13:04:15 | [wiresqueeze](https://crates.io/crates/wiresqueeze) | 0.1.0 | 0 | Lossless compression for JSON and text using JSON Schema or regex constraints |
+| 2026-12-10 13:06:26 | [yc-sdk-quotamanager](https://crates.io/crates/yc-sdk-quotamanager) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: quotamanager |
+| 2026-12-10 13:08:41 | [ganymede-win](https://crates.io/crates/ganymede-win) | 0.1.0 | 0 | Windows platform integration for Ganymede |
+| 2026-12-10 13:10:52 | [speakmux](https://crates.io/crates/speakmux) | 0.0.0 | 0 | Every speech engine, one API. Self-hosted, OpenAI-compatible gateway for speech… |
+| 2026-12-10 13:15:46 | [lynx-host](https://crates.io/crates/lynx-host) | 0.1.0 | 0 | Cross-platform host runtime for lynx-renderer (macOS desktop + Android LynxView) |
+| 2026-12-10 13:15:59 | [trezor-stabby-macros](https://crates.io/crates/trezor-stabby-macros) | 72.2.3-trezor.0 | 0 | the macros that make working with stabby possible, you shouldn't add this crate… |
+| 2026-12-10 13:16:35 | [yc-sdk-oauth](https://crates.io/crates/yc-sdk-oauth) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: oauth |
+| 2026-12-10 13:17:52 | [trezor-stabby-abi](https://crates.io/crates/trezor-stabby-abi) | 72.2.3-trezor.0 | 0 | stabby's core ABI, you shouldn't add this crate to your dependencies, only `sta… |
+| 2026-12-10 13:18:25 | [trezor-stabby](https://crates.io/crates/trezor-stabby) | 72.2.3-trezor.0 | 0 | A Stable ABI for Rust with compact sum-types (Trezor fork, use at your own risk… |
 
 ## Data source
 

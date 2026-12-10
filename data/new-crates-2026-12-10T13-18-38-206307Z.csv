@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T12:22:40.45538Z,nsh-miuix,0.1.0,0,0,https://github.com/ShintoKosei/nsh-miuix,"A Miuix / HyperOS-style component library for Native Shell (NSH) apps: one Rust nshm implementation for TSX and Rust, driven by design tokens."
+2026-12-10T12:25:45.185505Z,yc-sdk,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: core runtime
+2026-12-10T12:25:47.435715Z,yc-sdk-quota,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: quota
+2026-12-10T12:25:49.243927Z,yc-sdk-reference,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: reference
+2026-12-10T12:25:51.369676Z,yc-sdk-ytsaurus,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: ytsaurus
+2026-12-10T12:25:53.456466Z,yc-sdk-speechsense,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: speechsense
+2026-12-10T12:26:21.701172Z,portfind,0.1.0,0,0,,"Check whether a TCP port is free, find the next free one, and list listening ports from /proc/net/tcp. Handy before publishing container ports. No dependencies."
+2026-12-10T12:26:26.310905Z,garmin-connect,0.5.0,0,0,https://github.com/nunenuh/garmin-connect-rs,"Unofficial Rust client for Garmin Connect, ported from the garmin-connect JavaScript library (not affiliated with Garmin)"
+2026-12-10T12:26:28.232435Z,cidrclash,0.1.0,0,0,,"Detect overlapping IPv4 CIDR ranges, for example Docker bridge networks that clash with a VPN or a cloud private network. Exit code 1 on overlap. No dependencies."
+2026-12-10T12:27:36.604809Z,polkit-agentd,0.1.0,0,0,https://github.com/lenitain/polkit-agentd,A pluggable polkit authentication agent daemon
+2026-12-10T12:29:37.012878Z,bald-elf-needed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T12:29:49.54091Z,bald-elf-partial-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T12:30:07.033801Z,bald-elf-replace-old,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T12:30:38.486553Z,layerstack,0.1.0,0,0,https://github.com/forest-rs/layerstack,"AOUSD-aligned, no_std-friendly composition kernel (layer stacks, variants, references, list ops)."
+2026-12-10T12:31:26.315263Z,pamp,0.1.0,0,0,https://github.com/stillpost/protocol,"Private Asynchronous Messaging Protocol (PAMP): wire types, key schedule, and ratchet. No I/O, no async, no networking."
+2026-12-10T12:34:24.465193Z,layerstack_schemas,0.1.0,0,0,https://github.com/forest-rs/layerstack,"Every schema domain OpenUSD ships (usd, usdGeom, usdShade, usdLux, usdSkel, usdPhysics and more) as layerstack schema definitions, generated from OpenUSD's own definitions."
+2026-12-10T12:35:33.152865Z,layerstack_io,0.1.0,0,0,https://github.com/forest-rs/layerstack,"USDA, USDC and USDZ readers and writers, and explicit stage loading, saving and reload, for Layerstack."
+2026-12-10T12:36:02.468744Z,yc-sdk-smartwebsecurity,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: smartwebsecurity
+2026-12-10T12:36:13.888675Z,layerstack_mtlx,0.1.0,0,0,https://github.com/forest-rs/layerstack,MaterialX (.mtlx) reader and UsdShade layer translator for layerstack.
+2026-12-10T12:36:41.622515Z,layerstack_optimize,0.1.0,0,0,https://github.com/forest-rs/layerstack,Prepare geometry optimization edits for composed USD stages.
+2026-12-10T12:37:17.022663Z,unftp-site-mime-type,0.1.0,0,0,https://github.com/hannesdejager/unftp-site-mime-type,A SITE MIME-TYPE extension for libunftp that detects the likely media type of a remote file
+2026-12-10T12:40:15.221839Z,bald-elf-replace-others,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T12:41:18.934964Z,maolan-vocal,0.0.1,0,0,https://github.com/maolan/vocal,Rust-native RVC-style voice conversion library and CLI using Burn
+2026-12-10T12:41:54.027807Z,fathomdb-vector-simd,0.0.0,0,0,https://github.com/fathomadb/fathomdb,"Pure-Rust SIMD Hamming, SQ8, L2, and cosine vector kernels for FathomDB."
+2026-12-10T12:42:00.785853Z,resplix-sentinel-io,1.0.0,0,0,https://github.com/resplix/sentinel-io,Runtime fault detection and health monitoring for infrastructure applications.
+2026-12-10T12:43:21.059009Z,layerstack_cli,0.1.0,0,0,https://github.com/forest-rs/layerstack,"Inspect, compare and explain USD scenes from the command line."
+2026-12-10T12:44:33.544567Z,tiffin-dlmalloc,0.1.1,0,0,https://github.com/0xAkuti/tiffin-sdk,dlmalloc for Tiffin apps on Xous: a heap that gives free memory back to the kernel
+2026-12-10T12:44:33.765093Z,tiffin-manifest,0.1.1,0,0,https://github.com/0xAkuti/tiffin-sdk,"Tiffin app manifest format, app identity and code hash"
+2026-12-10T12:44:34.490642Z,cargo-tiffin,0.1.1,0,0,https://github.com/0xAkuti/tiffin-sdk,"Create, build, sign and package Tiffin apps"
+2026-12-10T12:44:34.748369Z,tiffin-app,0.1.1,0,0,https://github.com/0xAkuti/tiffin-sdk,"Write Tiffin apps for the Dabao: identity, per-app keys, sealed storage and USB frames"
+2026-12-10T12:45:47.479215Z,compile-regex,0.1.0,0,0,https://github.com/slowli/compile-regex,Compile-time regular expression validation and parsing
+2026-12-10T12:46:04.2617Z,emu198x-machine-atari-5200-ca020108,0.53.3,0,0,https://github.com/emu198x/atari-5200,Atari 5200 CA020108 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY
+2026-12-10T12:46:07.462227Z,emu198x-machine-atari-5200-ca021374,0.53.3,0,0,https://github.com/emu198x/atari-5200,Atari 5200 CA021374 fixed NTSC board — 6502 'Sally' + ANTIC + GTIA + POKEY
+2026-12-10T12:46:10.97323Z,yc-sdk-smartcaptcha,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: smartcaptcha
+2026-12-10T12:50:01.614689Z,bald-elf-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T12:51:05.312343Z,layerstack_wasm,0.1.0,0,0,https://github.com/forest-rs/layerstack,"WebAssembly bindings for Layerstack: open, resolve, inspect, explain and edit a stage from JavaScript, with the host supplying asset bytes."
+2026-12-10T12:52:33.789849Z,stillpost-client,0.1.0,0,0,https://github.com/stillpost/client,"The Rust client library for Stillpost: a complete PAMP client as a library, and the first non-GUI reference client for PAMP."
+2026-12-10T12:56:18.728068Z,yc-sdk-searchapi,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: searchapi
+2026-12-10T12:56:30.507474Z,laravel-ticketing,0.1.0,0,0,https://github.com/riseno/laravel-ticketing,"Ticketing for Laravel Rust: events and ticket types the business defines, reserved seats with seat maps, a waiting room for rushes, race-free holds, Stripe checkout, signed QR tickets, check-in, refu…"
+2026-12-10T12:57:59.907449Z,universal-solver,0.1.0,0,0,https://github.com/AlexTuisov/universal-solver,"Pure safe Rust sub-second optimization solver for linear and non-linear continuous, discrete, and mixed problems"
+2026-12-10T12:58:13.474148Z,ganymede-bridge,0.1.0,0,0,https://github.com/Inero/ganymede,JavaScript-to-native bridge for Ganymede
+2026-12-10T12:58:14.182843Z,ganymede-hermes,0.1.0,0,0,https://github.com/Inero/ganymede,Hermes JavaScript runtime integration for Ganymede
+2026-12-10T12:58:14.705601Z,ganymede-linux,0.1.0,0,0,https://github.com/Inero/ganymede,Linux platform integration for Ganymede
+2026-12-10T12:58:15.095748Z,ganymede-mac,0.1.0,0,0,https://github.com/Inero/ganymede,macOS platform integration for Ganymede
+2026-12-10T12:58:15.504541Z,ganymede-renderer,0.1.0,0,0,https://github.com/Inero/ganymede,GPUI rendering primitives for Ganymede
+2026-12-10T13:00:00.398291Z,emu198x-runtime-atari-5200,0.53.3,0,0,https://github.com/emu198x/atari-5200,Atari 5200 family metadata and headless runtime wrapper
+2026-12-10T13:02:13.610622Z,ripplet-reactive,0.2.0,0,0,https://github.com/irah02/ripplet,"Fine-grained reactive core (signals, memos, effects, owners, context) for Ripplet"
+2026-12-10T13:02:20.035424Z,sigver,1.0.0,0,0,https://github.com/PeteEvans/sigver,A crate to allow verification of a function's signature against a contract using attribute macros.
+2026-12-10T13:02:25.12204Z,ripplet,0.2.0,0,0,https://github.com/irah02/ripplet,A Solid/React/Next-style application framework for GPUI
+2026-12-10T13:02:48.835524Z,lynx-renderer-sys,0.1.0,0,0,https://github.com/ykai55/lynx-rust,Raw C ABI bindings for Lynx Native Renderer
+2026-12-10T13:02:49.146332Z,stylist-lynx-cssc,0.1.0,0,0,https://github.com/ykai55/lynx-rust,Experimental Stylist CSS to Lynx ruleList converter
+2026-12-10T13:02:50.085609Z,lynx-css-build,0.1.0,0,0,https://github.com/ykai55/lynx-rust,Build-script support for compiling static Stylist CSS into Lynx fragments
+2026-12-10T13:02:50.270312Z,lynx-renderer,0.1.0,0,0,https://github.com/ykai55/lynx-rust,"Safe, zero-shadow-DOM Rust API over the Lynx Native Renderer C ABI"
+2026-12-10T13:02:51.135423Z,lynx-dioxus,0.1.0,0,0,https://github.com/ykai55/lynx-rust,Dioxus VirtualDom renderer backend for LynxEngine
+2026-12-10T13:03:30.86772Z,sigless-program,0.1.0,0,0,https://github.com/simplysabir/sigless,"Solana program for sigless wallets, which spend by committing to and then revealing a hash secret instead of signing."
+2026-12-10T13:03:48.992924Z,sigless,0.1.0,0,0,https://github.com/simplysabir/sigless,"A Solana wallet that spends by committing to and then revealing a hash secret, with no signature scheme."
+2026-12-10T13:04:15.194814Z,wiresqueeze,0.1.0,0,0,https://github.com/theabbie/wiresqueeze,Lossless compression for JSON and text using JSON Schema or regex constraints
+2026-12-10T13:06:26.960643Z,yc-sdk-quotamanager,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: quotamanager
+2026-12-10T13:08:41.668907Z,ganymede-win,0.1.0,0,0,https://github.com/Inero/ganymede,Windows platform integration for Ganymede
+2026-12-10T13:10:52.855358Z,speakmux,0.0.0,0,0,https://github.com/parekh-akhil/speakmux,"Every speech engine, one API. Self-hosted, OpenAI-compatible gateway for speech-to-text and text-to-speech. Name reserved; development at the repository."
+2026-12-10T13:15:46.314786Z,lynx-host,0.1.0,0,0,https://github.com/ykai55/lynx-rust,Cross-platform host runtime for lynx-renderer (macOS desktop + Android LynxView)
+2026-12-10T13:15:59.572228Z,trezor-stabby-macros,72.2.3-trezor.0,0,0,https://github.com/trezor/stabby,"the macros that make working with stabby possible, you shouldn't add this crate to your dependencies, only `stabby`."
+2026-12-10T13:16:35.331591Z,yc-sdk-oauth,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: oauth
+2026-12-10T13:17:52.113065Z,trezor-stabby-abi,72.2.3-trezor.0,0,0,https://github.com/trezor/stabby,"stabby's core ABI, you shouldn't add this crate to your dependencies, only `stabby`."
+2026-12-10T13:18:25.857931Z,trezor-stabby,72.2.3-trezor.0,0,0,https://github.com/trezor/stabby,"A Stable ABI for Rust with compact sum-types (Trezor fork, use at your own risk)."
