@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T16:21:30.444562Z,lasercraft-model,0.1.0,0,0,https://github.com/ricnewton/lasercraft,"Document model, geometry, text, import and project files"
+2026-12-10T16:21:33.151787Z,lasercraft-plan,0.1.0,0,0,https://github.com/ricnewton/lasercraft,"Processing, vector planning and planar job preparation"
+2026-12-10T16:21:35.960595Z,lasercraft-xtool,0.1.0,0,0,https://github.com/ricnewton/lasercraft,"xTool M1 Ultra protocol, codecs and TLS/WebSocket transport"
+2026-12-10T16:21:38.505758Z,lasercraft-ui-model,0.1.0,0,0,https://github.com/ricnewton/lasercraft,"GPUI-free view models for the editor: the panel registry, the docking layout and panel view models"
+2026-12-10T16:23:32.551816Z,emu198x-runtime-nintendo-nes,0.53.3,0,0,https://github.com/emu198x/nintendo-nes,Nintendo NES family runtime over concrete board owners
+2026-12-10T16:24:08.657613Z,slash,0.2.0,0,0,https://github.com/89jobrien/slash,CLI for the slash-command language
+2026-12-10T16:26:22.481301Z,yc-sdk-vpc,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: vpc
+2026-12-10T16:29:48.848136Z,lasercraft,0.1.0,0,0,https://github.com/ricnewton/lasercraft,"Desktop app for designing and running jobs on xTool laser cutters, with a CLI and MCP server"
+2026-12-10T16:31:04.883455Z,laravel-rust-idempotency,0.1.0,0,0,https://github.com/WendellAdriel/laravel-idempotency,"Safe retries for POST, PUT, and PATCH requests in Laravel for Rust applications."
+2026-12-10T16:31:23.218378Z,re_http,0.46.0,0,0,https://github.com/rerun-io/rerun,Async HTTP client for native and WebAssembly targets.
+2026-12-10T16:33:44.005953Z,emu198x-common-commodore-drive-gcr,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Commodore GCR disk codec and rotation engine shared by the 1541 and 1571 drives
+2026-12-10T16:36:30.78987Z,yc-sdk-ydb,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: ydb
+2026-12-10T16:38:29.291718Z,elephc,0.0.0,0,0,https://github.com/illegalstudio/elephc,A PHP-to-native AOT compiler. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T16:38:32.552643Z,elephc-chopper,0.0.0,0,0,https://github.com/illegalstudio/elephc,Shared PHP scanning and parsing for elephc. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T16:38:35.835408Z,elephc-builtin-contract,0.0.0,0,0,https://github.com/illegalstudio/elephc,Dependency-neutral PHP builtin contracts shared by elephc and Magician. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T16:38:39.082192Z,elephc-generics,0.0.0,0,0,https://github.com/illegalstudio/elephc,"Generic type terms, binding and specialization limits shared by elephc and Magician. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository."
+2026-12-10T16:38:42.307991Z,elephc-reference,0.0.0,0,0,https://github.com/illegalstudio/elephc,Native property reference metadata and validation coordination for elephc. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T16:43:49.699527Z,emu198x-common-commodore-iec,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Shared IEC serial bus line state for Commodore machines and drives
+2026-12-10T16:46:40.122763Z,yc-sdk-video,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: video
+2026-12-10T16:46:45.074225Z,asp-protocol,0.13.0,0,0,https://github.com/Actrium/actrium,Shared Actr Service Provider deployment protocol and artifact checks
+2026-12-10T16:47:18.91756Z,clawnote,0.0.1,0,0,https://github.com/coder-lescob/clawnote,`Clawnote` a safe pronote api written in rust.
+2026-12-10T16:48:23.855241Z,loran-asp,0.13.0,0,0,https://github.com/Actrium/actrium,Actr Service Provider control plane embedded in Loran
+2026-12-10T16:48:56.450248Z,elephc-probe,0.0.0,0,0,https://github.com/illegalstudio/elephc,In-process sampling probe staticlib for elephc-compiled PHP programs. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T16:51:41.03345Z,zorva-core,0.1.0,0,0,https://github.com/OpenHATOS/zorva,"Shared Zorva protocol, device policy, and endpoint protection types"
+2026-12-10T16:52:26.965187Z,zorva-ipc,0.1.0,0,0,https://github.com/OpenHATOS/zorva,Shared IPC types and client for the Zorva device agent
+2026-12-10T16:52:43.539416Z,zorva-server,0.1.0,0,0,https://github.com/OpenHATOS/zorva,Zorva management API and fleet console server
+2026-12-10T16:52:50.011103Z,zorva-relay,0.1.0,0,0,https://github.com/OpenHATOS/zorva,Stateless WireGuard relay and STUN server for Zorva
+2026-12-10T16:52:56.957063Z,zorva-protect,0.1.0,0,0,https://github.com/OpenHATOS/zorva,Endpoint protection engines for the Zorva device agent
+2026-12-10T16:53:57.462541Z,emu198x-common-commodore-iec-drive,0.53.3,0,0,https://github.com/emu198x/commodore-c64,"Shared Commodore IEC drive board: the 6502, two 6522 VIAs and serial glue of the 1541 and 1571"
+2026-12-10T16:54:38.367762Z,x0k-identity-wasm,0.2.1,0,0,https://github.com/0k-dot-computer/x0k-identity,"Public-verb WebAssembly (wasm-bindgen) bindings for x0k-identity: DIDs, PQ signature verification, KERI commitments, hybrid KEM sealing, and explicit-anchor device registry folds"
+2026-12-10T16:55:47.734129Z,yc-sdk-storage,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: storage
+2026-12-10T16:56:46.54677Z,zayat,0.0.1,0,0,https://github.com/zayat-dev/zayat,"Myanmar public data & text tools for developers — NRC, phone, geo, postal codes, numbers, calendar, Burmese text. (Early development)"
+2026-12-10T16:59:11.269394Z,elephc-phar,0.0.0,0,0,https://github.com/illegalstudio/elephc,Pure-Rust PHAR/TAR/ZIP archive bridge for elephc phar:// runtime paths. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T17:00:53.072849Z,zorva-cli,0.1.0,0,0,https://github.com/OpenHATOS/zorva,Command-line interface for Zorva communicating with the local service
+2026-12-10T17:01:06.728302Z,mesh3ll,26.12.10002,0,0,https://github.com/Pengeszikra/mesh3ll,"A modular, 3Draft-capable workspace shell in Rust (early project foundation)"
+2026-12-10T17:01:25.243062Z,lasercraft-simulator,0.1.0,0,0,https://github.com/ricnewton/lasercraft,"Simulator of an xTool M1 Ultra laser for testing Lasercraft without a machine, with a window or headless"
+2026-12-10T17:02:41.218338Z,jtanukison,0.1.0,0,0,https://github.com/danalec/jtanukison,"High-performance no_std + alloc SIMD JSON engine: compact tape, arena DOM, on-demand reader, JSON Pointer/JSONPath, serializer, minifier, and Tesla Valve NDJSON/pack layer"
+2026-12-10T17:03:54.078531Z,laravel-lexicon,0.1.0,0,0,https://github.com/ryangjchandler/laravel-lexicon,"An embedded search engine for Laravel Rust, backed by object storage."
+2026-12-10T17:04:08.282569Z,emu198x-machine-commodore-1581,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Commodore 1581 disk-drive machine substrate
+2026-12-10T17:05:55.591361Z,yc-sdk-resourcemanager,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: resourcemanager
+2026-12-10T17:06:59.893922Z,rustnx-http,0.10.0,0,0,https://github.com/nxigma/rustnx,Built-in HTTP/1 client with W3C traceparent propagation and resilience integration for RustNX
+2026-12-10T17:08:18.764734Z,symtree,0.1.0,0,0,https://github.com/rsbid/symtree,"CatBoost model inference in pure Rust: .cbm or JSON in, f64 out, no C++, no FFI, zero dependencies"
+2026-12-10T17:09:26.06723Z,elephc-pcntl,0.0.0,0,0,https://github.com/illegalstudio/elephc,Target-aware PHP PCNTL bridge and stable C ABI for elephc. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T17:10:44.120581Z,tokenkeeper,0.3.1,0,0,https://github.com/ricnewton/tokenkeeper,"Tray app showing Cursor, GitHub Copilot, Claude Code, ChatGPT Codex and OpenCode Go usage"
+2026-12-10T17:10:57.0711Z,zorva,0.1.0,0,0,https://github.com/OpenHATOS/zorva,Zorva desktop application for device management and endpoint protection
+2026-12-10T17:13:04.373232Z,osmflow-state,0.1.0,0,0,https://github.com/nyurik/osmflow/tree/main/crates/osmflow-state/,"A complete current copy of OpenStreetMap's topology in local files, filled from a PBF file and kept current from replication diffs"
+2026-12-10T17:13:36.642345Z,drawen-sql,0.6.0,0,0,https://github.com/NMogolev/drawen,"Driver-neutral SQL values, records, queries, and table snapshots for Drawen"
+2026-12-10T17:14:04.267356Z,drawen-sql-gluesql,0.6.0,0,0,https://github.com/NMogolev/drawen,In-memory GlueSQL backend for drawen-sql
+2026-12-10T17:14:15.099874Z,emu198x-machine-commodore-1541,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Commodore 1541 disk-drive machine substrate
+2026-12-10T17:16:05.27432Z,yc-sdk-organizationmanager,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: organizationmanager
+2026-12-10T17:19:40.859592Z,elephc-process-context,0.0.0,0,0,https://github.com/illegalstudio/elephc,Shared signal deferral context for Elephc worker callbacks and process creation. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T17:19:53.672423Z,vetted,0.1.0,0,0,https://github.com/elminson/vetted,"FastAPI-style validation, 422 errors and OpenAPI 3.1 for axum, from one type definition"
+2026-12-10T17:20:53.110868Z,zorva-mesh,0.1.0,0,0,https://github.com/OpenHATOS/zorva,"WireGuard, MagicDNS, and relay transport for the Zorva device agent"
