@@ -8,67 +8,83 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 17:20 UTC
+## Latest list — 2026-12-10 18:21 UTC
 
-New crates published between 2026-12-10 16:20 UTC and 2026-12-10 17:20 UTC.
+New crates published between 2026-12-10 17:20 UTC and 2026-12-10 18:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T17-20-53-516159Z.csv)
+[Full CSV](data/new-crates-2026-12-10T18-21-12-557745Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 16:21:30 | [lasercraft-model](https://crates.io/crates/lasercraft-model) | 0.1.0 | 0 | Document model, geometry, text, import and project files |
-| 2026-12-10 16:21:33 | [lasercraft-plan](https://crates.io/crates/lasercraft-plan) | 0.1.0 | 0 | Processing, vector planning and planar job preparation |
-| 2026-12-10 16:21:35 | [lasercraft-xtool](https://crates.io/crates/lasercraft-xtool) | 0.1.0 | 0 | xTool M1 Ultra protocol, codecs and TLS/WebSocket transport |
-| 2026-12-10 16:21:38 | [lasercraft-ui-model](https://crates.io/crates/lasercraft-ui-model) | 0.1.0 | 0 | GPUI-free view models for the editor: the panel registry, the docking layout an… |
-| 2026-12-10 16:23:32 | [emu198x-runtime-nintendo-nes](https://crates.io/crates/emu198x-runtime-nintendo-nes) | 0.53.3 | 0 | Nintendo NES family runtime over concrete board owners |
-| 2026-12-10 16:24:08 | [slash](https://crates.io/crates/slash) | 0.2.0 | 0 | CLI for the slash-command language |
-| 2026-12-10 16:26:22 | [yc-sdk-vpc](https://crates.io/crates/yc-sdk-vpc) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: vpc |
-| 2026-12-10 16:29:48 | [lasercraft](https://crates.io/crates/lasercraft) | 0.1.0 | 0 | Desktop app for designing and running jobs on xTool laser cutters, with a CLI a… |
-| 2026-12-10 16:31:04 | [laravel-rust-idempotency](https://crates.io/crates/laravel-rust-idempotency) | 0.1.0 | 0 | Safe retries for POST, PUT, and PATCH requests in Laravel for Rust applications. |
-| 2026-12-10 16:31:23 | [re_http](https://crates.io/crates/re_http) | 0.46.0 | 0 | Async HTTP client for native and WebAssembly targets. |
-| 2026-12-10 16:33:44 | [emu198x-common-commodore-drive-gcr](https://crates.io/crates/emu198x-common-commodore-drive-gcr) | 0.53.3 | 0 | Commodore GCR disk codec and rotation engine shared by the 1541 and 1571 drives |
-| 2026-12-10 16:36:30 | [yc-sdk-ydb](https://crates.io/crates/yc-sdk-ydb) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: ydb |
-| 2026-12-10 16:38:29 | [elephc](https://crates.io/crates/elephc) | 0.0.0 | 0 | A PHP-to-native AOT compiler. This 0.0.0 release only reserves the name; the fi… |
-| 2026-12-10 16:38:32 | [elephc-chopper](https://crates.io/crates/elephc-chopper) | 0.0.0 | 0 | Shared PHP scanning and parsing for elephc. This 0.0.0 release only reserves th… |
-| 2026-12-10 16:38:35 | [elephc-builtin-contract](https://crates.io/crates/elephc-builtin-contract) | 0.0.0 | 0 | Dependency-neutral PHP builtin contracts shared by elephc and Magician. This 0.… |
-| 2026-12-10 16:38:39 | [elephc-generics](https://crates.io/crates/elephc-generics) | 0.0.0 | 0 | Generic type terms, binding and specialization limits shared by elephc and Magi… |
-| 2026-12-10 16:38:42 | [elephc-reference](https://crates.io/crates/elephc-reference) | 0.0.0 | 0 | Native property reference metadata and validation coordination for elephc. This… |
-| 2026-12-10 16:43:49 | [emu198x-common-commodore-iec](https://crates.io/crates/emu198x-common-commodore-iec) | 0.53.3 | 0 | Shared IEC serial bus line state for Commodore machines and drives |
-| 2026-12-10 16:46:40 | [yc-sdk-video](https://crates.io/crates/yc-sdk-video) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: video |
-| 2026-12-10 16:46:45 | [asp-protocol](https://crates.io/crates/asp-protocol) | 0.13.0 | 0 | Shared Actr Service Provider deployment protocol and artifact checks |
-| 2026-12-10 16:47:18 | [clawnote](https://crates.io/crates/clawnote) | 0.0.1 | 0 | `Clawnote` a safe pronote api written in rust. |
-| 2026-12-10 16:48:23 | [loran-asp](https://crates.io/crates/loran-asp) | 0.13.0 | 0 | Actr Service Provider control plane embedded in Loran |
-| 2026-12-10 16:48:56 | [elephc-probe](https://crates.io/crates/elephc-probe) | 0.0.0 | 0 | In-process sampling probe staticlib for elephc-compiled PHP programs. This 0.0.… |
-| 2026-12-10 16:51:41 | [zorva-core](https://crates.io/crates/zorva-core) | 0.1.0 | 0 | Shared Zorva protocol, device policy, and endpoint protection types |
-| 2026-12-10 16:52:26 | [zorva-ipc](https://crates.io/crates/zorva-ipc) | 0.1.0 | 0 | Shared IPC types and client for the Zorva device agent |
-| 2026-12-10 16:52:43 | [zorva-server](https://crates.io/crates/zorva-server) | 0.1.0 | 0 | Zorva management API and fleet console server |
-| 2026-12-10 16:52:50 | [zorva-relay](https://crates.io/crates/zorva-relay) | 0.1.0 | 0 | Stateless WireGuard relay and STUN server for Zorva |
-| 2026-12-10 16:52:56 | [zorva-protect](https://crates.io/crates/zorva-protect) | 0.1.0 | 0 | Endpoint protection engines for the Zorva device agent |
-| 2026-12-10 16:53:57 | [emu198x-common-commodore-iec-drive](https://crates.io/crates/emu198x-common-commodore-iec-drive) | 0.53.3 | 0 | Shared Commodore IEC drive board: the 6502, two 6522 VIAs and serial glue of th… |
-| 2026-12-10 16:54:38 | [x0k-identity-wasm](https://crates.io/crates/x0k-identity-wasm) | 0.2.1 | 0 | Public-verb WebAssembly (wasm-bindgen) bindings for x0k-identity: DIDs, PQ sign… |
-| 2026-12-10 16:55:47 | [yc-sdk-storage](https://crates.io/crates/yc-sdk-storage) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: storage |
-| 2026-12-10 16:56:46 | [zayat](https://crates.io/crates/zayat) | 0.0.1 | 0 | Myanmar public data & text tools for developers — NRC, phone, geo, postal codes… |
-| 2026-12-10 16:59:11 | [elephc-phar](https://crates.io/crates/elephc-phar) | 0.0.0 | 0 | Pure-Rust PHAR/TAR/ZIP archive bridge for elephc phar:// runtime paths. This 0.… |
-| 2026-12-10 17:00:53 | [zorva-cli](https://crates.io/crates/zorva-cli) | 0.1.0 | 0 | Command-line interface for Zorva communicating with the local service |
-| 2026-12-10 17:01:06 | [mesh3ll](https://crates.io/crates/mesh3ll) | 26.12.10002 | 0 | A modular, 3Draft-capable workspace shell in Rust (early project foundation) |
-| 2026-12-10 17:01:25 | [lasercraft-simulator](https://crates.io/crates/lasercraft-simulator) | 0.1.0 | 0 | Simulator of an xTool M1 Ultra laser for testing Lasercraft without a machine,… |
-| 2026-12-10 17:02:41 | [jtanukison](https://crates.io/crates/jtanukison) | 0.1.0 | 0 | High-performance no_std + alloc SIMD JSON engine: compact tape, arena DOM, on-d… |
-| 2026-12-10 17:03:54 | [laravel-lexicon](https://crates.io/crates/laravel-lexicon) | 0.1.0 | 0 | An embedded search engine for Laravel Rust, backed by object storage. |
-| 2026-12-10 17:04:08 | [emu198x-machine-commodore-1581](https://crates.io/crates/emu198x-machine-commodore-1581) | 0.53.3 | 0 | Commodore 1581 disk-drive machine substrate |
-| 2026-12-10 17:05:55 | [yc-sdk-resourcemanager](https://crates.io/crates/yc-sdk-resourcemanager) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: resourcemanager |
-| 2026-12-10 17:06:59 | [rustnx-http](https://crates.io/crates/rustnx-http) | 0.10.0 | 0 | Built-in HTTP/1 client with W3C traceparent propagation and resilience integrat… |
-| 2026-12-10 17:08:18 | [symtree](https://crates.io/crates/symtree) | 0.1.0 | 0 | CatBoost model inference in pure Rust: .cbm or JSON in, f64 out, no C++, no FFI… |
-| 2026-12-10 17:09:26 | [elephc-pcntl](https://crates.io/crates/elephc-pcntl) | 0.0.0 | 0 | Target-aware PHP PCNTL bridge and stable C ABI for elephc. This 0.0.0 release o… |
-| 2026-12-10 17:10:44 | [tokenkeeper](https://crates.io/crates/tokenkeeper) | 0.3.1 | 0 | Tray app showing Cursor, GitHub Copilot, Claude Code, ChatGPT Codex and OpenCod… |
-| 2026-12-10 17:10:57 | [zorva](https://crates.io/crates/zorva) | 0.1.0 | 0 | Zorva desktop application for device management and endpoint protection |
-| 2026-12-10 17:13:04 | [osmflow-state](https://crates.io/crates/osmflow-state) | 0.1.0 | 0 | A complete current copy of OpenStreetMap's topology in local files, filled from… |
-| 2026-12-10 17:13:36 | [drawen-sql](https://crates.io/crates/drawen-sql) | 0.6.0 | 0 | Driver-neutral SQL values, records, queries, and table snapshots for Drawen |
-| 2026-12-10 17:14:04 | [drawen-sql-gluesql](https://crates.io/crates/drawen-sql-gluesql) | 0.6.0 | 0 | In-memory GlueSQL backend for drawen-sql |
-| 2026-12-10 17:14:15 | [emu198x-machine-commodore-1541](https://crates.io/crates/emu198x-machine-commodore-1541) | 0.53.3 | 0 | Commodore 1541 disk-drive machine substrate |
-| 2026-12-10 17:16:05 | [yc-sdk-organizationmanager](https://crates.io/crates/yc-sdk-organizationmanager) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: organizationmanager |
-| 2026-12-10 17:19:40 | [elephc-process-context](https://crates.io/crates/elephc-process-context) | 0.0.0 | 0 | Shared signal deferral context for Elephc worker callbacks and process creation… |
-| 2026-12-10 17:19:53 | [vetted](https://crates.io/crates/vetted) | 0.1.0 | 0 | FastAPI-style validation, 422 errors and OpenAPI 3.1 for axum, from one type de… |
-| 2026-12-10 17:20:53 | [zorva-mesh](https://crates.io/crates/zorva-mesh) | 0.1.0 | 0 | WireGuard, MagicDNS, and relay transport for the Zorva device agent |
+| 2026-12-10 17:21:58 | [laravel-rust-openapi-macros](https://crates.io/crates/laravel-rust-openapi-macros) | 0.0.3 | 0 | Model macros for Laravel Rust OpenAPI |
+| 2026-12-10 17:22:55 | [statengine-core](https://crates.io/crates/statengine-core) | 0.0.1 | 0 | Core state machine engine for statengine |
+| 2026-12-10 17:23:00 | [statengine-auth](https://crates.io/crates/statengine-auth) | 0.0.1 | 0 | Authorization hooks for statengine |
+| 2026-12-10 17:23:04 | [statengine-compose](https://crates.io/crates/statengine-compose) | 0.0.1 | 0 | Runtime submachine composition for statengine |
+| 2026-12-10 17:23:08 | [statengine-distributed](https://crates.io/crates/statengine-distributed) | 0.0.1 | 0 | Cluster ensemble coordination for statengine |
+| 2026-12-10 17:23:18 | [statengine-journal](https://crates.io/crates/statengine-journal) | 0.0.1 | 0 | Event journal and replay harness for statengine |
+| 2026-12-10 17:24:21 | [emu198x-machine-commodore-1571](https://crates.io/crates/emu198x-machine-commodore-1571) | 0.53.3 | 0 | Commodore 1571 disk-drive machine substrate |
+| 2026-12-10 17:26:14 | [yc-sdk-lockbox](https://crates.io/crates/yc-sdk-lockbox) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: lockbox |
+| 2026-12-10 17:27:35 | [palmdoc-lz77](https://crates.io/crates/palmdoc-lz77) | 0.1.0 | 0 | Rust bindings for the PalmDOC LZ77 codec |
+| 2026-12-10 17:29:55 | [elephc-monitoring-contract](https://crates.io/crates/elephc-monitoring-contract) | 0.0.0 | 0 | Typed monitoring policy and bridge-side event helpers for elephc. This 0.0.0 re… |
+| 2026-12-10 17:30:54 | [zorva-agent](https://crates.io/crates/zorva-agent) | 0.1.0 | 0 | Zorva device agent for local policy, endpoint protection, and management sync |
+| 2026-12-10 17:31:20 | [superaligned](https://crates.io/crates/superaligned) | 0.3.0 | 0 | Rust client for the Superaligned HTTP API |
+| 2026-12-10 17:31:46 | [statengine-macros](https://crates.io/crates/statengine-macros) | 0.0.1 | 0 | Proc macros for statengine chart definitions |
+| 2026-12-10 17:32:12 | [quorumfs-notify](https://crates.io/crates/quorumfs-notify) | 0.2.2 | 0 | Best-effort notifications between quorumfs nodes. |
+| 2026-12-10 17:34:31 | [emu198x-common-commodore-c64](https://crates.io/crates/emu198x-common-commodore-c64) | 0.53.3 | 0 | Shared C64 engine, peripherals, timing and fixed-board binding |
+| 2026-12-10 17:34:55 | [cloaksh](https://crates.io/crates/cloaksh) | 0.1.0 | 0 | Hybrid Linux shell for AI agents on unkernel-rs: real Linux pipes, :cow workspa… |
+| 2026-12-10 17:35:14 | [leanto-rt](https://crates.io/crates/leanto-rt) | 0.0.1 | 0 | Placeholder for the Rust runtime of leanto (Lean 4 to TypeScript, Ruby, Python,… |
+| 2026-12-10 17:36:21 | [yc-sdk-kms](https://crates.io/crates/yc-sdk-kms) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: kms |
+| 2026-12-10 17:36:22 | [tree-sitter-conundrum](https://crates.io/crates/tree-sitter-conundrum) | 0.1.12 | 0 | A Rust powered superset of mdx. |
+| 2026-12-10 17:37:42 | [leanto-runtime](https://crates.io/crates/leanto-runtime) | 0.0.1 | 0 | Placeholder for the Rust runtime of leanto (Lean 4 to TypeScript, Ruby, Python,… |
+| 2026-12-10 17:40:03 | [evocaslab-tierline-core](https://crates.io/crates/evocaslab-tierline-core) | 0.1.2 | 0 | tierline: the rules as pure functions, no IO |
+| 2026-12-10 17:40:38 | [shipr](https://crates.io/crates/shipr) | 0.1.0 | 0 | Merge a stack of merge requests from the bottom up, through a locally installed… |
+| 2026-12-10 17:41:15 | [reifydb-sub-subscription-ephemeral](https://crates.io/crates/reifydb-sub-subscription-ephemeral) | 0.10.6 | 0 | Ephemeral subscription subsystem for ReifyDB |
+| 2026-12-10 17:41:31 | [skimp](https://crates.io/crates/skimp) | 0.3.0 | 0 | SHRINCS hash-based signatures: small stateful signatures with a stateless SLH-D… |
+| 2026-12-10 17:41:44 | [statengine-otel](https://crates.io/crates/statengine-otel) | 0.0.1 | 0 | Tracing, metrics, and health telemetry for statengine |
+| 2026-12-10 17:43:05 | [risk-rs](https://crates.io/crates/risk-rs) | 0.1.0 | 0 | Deterministic, sans-I/O pre-trade and portfolio risk engine for exchanges and t… |
+| 2026-12-10 17:43:08 | [liquidation-rs](https://crates.io/crates/liquidation-rs) | 0.1.0 | 0 | Deterministic, sans-I/O liquidation, insurance fund, and auto-deleveraging (ADL… |
+| 2026-12-10 17:46:06 | [haiyaku](https://crates.io/crates/haiyaku) | 0.2.3 | 0 | Spoiler-safe character events from books, stored in the caller's SQLite database |
+| 2026-12-10 17:46:30 | [yc-sdk-k8s](https://crates.io/crates/yc-sdk-k8s) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: k8s |
+| 2026-12-10 17:47:27 | [shorline-core](https://crates.io/crates/shorline-core) | 0.0.0 | 0 | Placeholder release; the tool is in development. |
+| 2026-12-10 17:47:30 | [shorline-java](https://crates.io/crates/shorline-java) | 0.0.0 | 0 | Placeholder release; the tool is in development. |
+| 2026-12-10 17:47:32 | [shorline-cbom](https://crates.io/crates/shorline-cbom) | 0.0.0 | 0 | Placeholder release; the tool is in development. |
+| 2026-12-10 17:48:41 | [blubber-codegen](https://crates.io/crates/blubber-codegen) | 0.3.1 | 0 | Generate blubber-client TypeScript schemas, canonical blubber-schema.json IR, a… |
+| 2026-12-10 17:50:00 | [zink_fonts](https://crates.io/crates/zink_fonts) | 0.1.0 | 0 | DejaVu Sans, DejaVu Sans Mono and New Computer Modern Math, bundled for Zink's… |
+| 2026-12-10 17:50:04 | [zink_d3](https://crates.io/crates/zink_d3) | 0.1.0 | 0 | d3's scales, ticks, shapes, formats, time, color and interaction as plain Rust… |
+| 2026-12-10 17:50:07 | [zink_series](https://crates.io/crates/zink_series) | 0.1.0 | 0 | Recordings of samples over a clock, and their min/max reduction for drawing |
+| 2026-12-10 17:50:11 | [zink_list](https://crates.io/crates/zink_list) | 0.1.0 | 0 | The drawing list every Zink backend renders, and its lowering to what a backend… |
+| 2026-12-10 17:50:14 | [zink_palette](https://crates.io/crates/zink_palette) | 0.1.0 | 0 | d3's color schemes: categorical palettes and sequential, diverging and cyclical… |
+| 2026-12-10 17:50:24 | [zberg](https://crates.io/crates/zberg) | 0.0.1 | 0 | Reserved name for zberg, a native Rust UI toolkit by Atorline. Work in progress. |
+| 2026-12-10 17:52:29 | [statengine-persist-mongodb](https://crates.io/crates/statengine-persist-mongodb) | 0.0.1 | 0 | MongoDB-backed snapshot persister for statengine |
+| 2026-12-10 17:52:43 | [squelch](https://crates.io/crates/squelch) | 0.1.0 | 0 | Cut the static out of CLI output — TTY-aware TOON/JSON/Markdown formatting, fil… |
+| 2026-12-10 17:53:10 | [zberg-core](https://crates.io/crates/zberg-core) | 0.0.1 | 0 | Reserved name for zberg-core, a native Rust UI toolkit by Atorline. Work in pro… |
+| 2026-12-10 17:53:18 | [zberg-style](https://crates.io/crates/zberg-style) | 0.0.1 | 0 | Reserved name for zberg-style, a native Rust UI toolkit by Atorline. Work in pr… |
+| 2026-12-10 17:53:24 | [zberg-kit](https://crates.io/crates/zberg-kit) | 0.0.1 | 0 | Reserved name for zberg-kit, a native Rust UI toolkit by Atorline. Work in prog… |
+| 2026-12-10 17:53:32 | [zberg-headless](https://crates.io/crates/zberg-headless) | 0.0.1 | 0 | Reserved name for zberg-headless, a native Rust UI toolkit by Atorline. Work in… |
+| 2026-12-10 17:56:38 | [yc-sdk-iam](https://crates.io/crates/yc-sdk-iam) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: iam |
+| 2026-12-10 17:57:12 | [evocaslab-needs-core](https://crates.io/crates/evocaslab-needs-core) | 0.1.1 | 0 | needs: parse, lint and render a repo's needs.yaml (pure, no IO) |
+| 2026-12-10 17:58:15 | [rtci-capture](https://crates.io/crates/rtci-capture) | 0.8.0 | 0 | Device-independent video and screen capture for rtci: synthetic test patterns,… |
+| 2026-12-10 18:00:42 | [rtci-audio](https://crates.io/crates/rtci-audio) | 0.8.0 | 0 | Sans-I/O WebRTC audio pipeline on rtci: PCM frames, resampling, full-duplex AEC… |
+| 2026-12-10 18:00:50 | [zink_svg](https://crates.io/crates/zink_svg) | 0.1.0 | 0 | SVG output for Zink's drawing lists |
+| 2026-12-10 18:01:07 | [rtci-simnet](https://crates.io/crates/rtci-simnet) | 0.8.0 | 0 | Deterministic virtual-time network simulator for WebRTC: NATs, firewalls, Gilbe… |
+| 2026-12-10 18:01:17 | [rtci-whip](https://crates.io/crates/rtci-whip) | 0.8.0 | 0 | WHIP (RFC 9725) and WHEP (draft-ietf-wish-whep) for any HTTP stack: offer/answe… |
+| 2026-12-10 18:01:40 | [rtci-sfu](https://crates.io/crates/rtci-sfu) | 0.8.0 | 0 | Sans-I/O Selective Forwarding Unit (SFU) on rtci: multi-room/multi-publisher ro… |
+| 2026-12-10 18:01:54 | [statengine-persist-mysql](https://crates.io/crates/statengine-persist-mysql) | 0.0.1 | 0 | MySQL-backed snapshot persister for statengine |
+| 2026-12-10 18:02:56 | [sofi-macros](https://crates.io/crates/sofi-macros) | 0.5.0 | 0 | Typed Maud template lowering for Sofi |
+| 2026-12-10 18:02:58 | [emu198x-common-commodore-c128](https://crates.io/crates/emu198x-common-commodore-c128) | 0.53.3 | 0 | Commodore 128 machine: the 8502 and Z80 on one bus, the 8722 MMU, the VIC-IIe a… |
+| 2026-12-10 18:03:02 | [emu198x-machine-commodore-c64-ntsc-breadbin](https://crates.io/crates/emu198x-machine-commodore-c64-ntsc-breadbin) | 0.53.3 | 0 | Fixed commodore-c64-ntsc-breadbin configuration owner |
+| 2026-12-10 18:03:05 | [emu198x-machine-commodore-c64-pal-breadbin](https://crates.io/crates/emu198x-machine-commodore-c64-pal-breadbin) | 0.53.3 | 0 | Fixed commodore-c64-pal-breadbin configuration owner |
+| 2026-12-10 18:05:48 | [yc-sdk-dns](https://crates.io/crates/yc-sdk-dns) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: dns |
+| 2026-12-10 18:07:53 | [ordstate-contingent](https://crates.io/crates/ordstate-contingent) | 1.2.0 | 0 | Deterministic OCO, OTO, Bracket (OTOCO), and native Multi-Leg orchestration lay… |
+| 2026-12-10 18:08:13 | [ordstate-orderbook](https://crates.io/crates/ordstate-orderbook) | 1.2.0 | 0 | Deterministic integration bridge connecting ordstate-core VenueRegistry and ord… |
+| 2026-12-10 18:09:40 | [rhenus](https://crates.io/crates/rhenus) | 1.0.0 | 0 | Graph processing pipelines with efficient memory usage |
+| 2026-12-10 18:11:28 | [zink_raster](https://crates.io/crates/zink_raster) | 0.1.0 | 0 | Pixels and PNG output for Zink's drawing lists, rendered by vello_cpu |
+| 2026-12-10 18:13:11 | [emu198x-machine-commodore-c64c-ntsc](https://crates.io/crates/emu198x-machine-commodore-c64c-ntsc) | 0.53.3 | 0 | Fixed commodore-c64c-ntsc configuration owner |
+| 2026-12-10 18:14:33 | [rivio-codec](https://crates.io/crates/rivio-codec) | 0.1.1 | 0 | Codec framework for zero-copy parsing using rivio |
+| 2026-12-10 18:15:00 | [rivio-dns](https://crates.io/crates/rivio-dns) | 0.1.1 | 0 | Asynchronous DNS resolution using rivio |
+| 2026-12-10 18:15:13 | [rivio-http](https://crates.io/crates/rivio-http) | 0.1.1 | 0 | HTTP/1.1 and HTTP/2 client and server with optional kTLS using rivio |
+| 2026-12-10 18:15:56 | [yc-sdk-datasphere](https://crates.io/crates/yc-sdk-datasphere) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: datasphere |
+| 2026-12-10 18:17:22 | [rivio-kernel-cfg](https://crates.io/crates/rivio-kernel-cfg) | 0.1.1 | 0 | Kernel version detection and cfg flag emission for the rivio ecosystem |
 
 ## Data source
 

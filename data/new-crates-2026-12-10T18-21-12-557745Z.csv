@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T17:21:58.908856Z,laravel-rust-openapi-macros,0.0.3,0,0,https://github.com/g-battaglia/laravel-rust-openapi,Model macros for Laravel Rust OpenAPI
+2026-12-10T17:22:55.686189Z,statengine-core,0.0.1,0,0,https://github.com/hushink/statengine,Core state machine engine for statengine
+2026-12-10T17:23:00.280376Z,statengine-auth,0.0.1,0,0,https://github.com/hushink/statengine,Authorization hooks for statengine
+2026-12-10T17:23:04.299216Z,statengine-compose,0.0.1,0,0,https://github.com/hushink/statengine,Runtime submachine composition for statengine
+2026-12-10T17:23:08.441221Z,statengine-distributed,0.0.1,0,0,https://github.com/hushink/statengine,Cluster ensemble coordination for statengine
+2026-12-10T17:23:18.574595Z,statengine-journal,0.0.1,0,0,https://github.com/hushink/statengine,Event journal and replay harness for statengine
+2026-12-10T17:24:21.85747Z,emu198x-machine-commodore-1571,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Commodore 1571 disk-drive machine substrate
+2026-12-10T17:26:14.001946Z,yc-sdk-lockbox,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: lockbox
+2026-12-10T17:27:35.452222Z,palmdoc-lz77,0.1.0,0,0,https://github.com/dnomd343/palmdoc-lz77.git,Rust bindings for the PalmDOC LZ77 codec
+2026-12-10T17:29:55.139108Z,elephc-monitoring-contract,0.0.0,0,0,https://github.com/illegalstudio/elephc,Typed monitoring policy and bridge-side event helpers for elephc. This 0.0.0 release only reserves the name; the first real release is published from the elephc repository.
+2026-12-10T17:30:54.08852Z,zorva-agent,0.1.0,0,0,https://github.com/OpenHATOS/zorva,"Zorva device agent for local policy, endpoint protection, and management sync"
+2026-12-10T17:31:20.062635Z,superaligned,0.3.0,0,0,https://github.com/superaligned-to/superaligned,Rust client for the Superaligned HTTP API
+2026-12-10T17:31:46.29358Z,statengine-macros,0.0.1,0,0,https://github.com/hushink/statengine,Proc macros for statengine chart definitions
+2026-12-10T17:32:12.357955Z,quorumfs-notify,0.2.2,0,0,https://github.com/prasenjit-net/quorumfs,Best-effort notifications between quorumfs nodes.
+2026-12-10T17:34:31.349326Z,emu198x-common-commodore-c64,0.53.3,0,0,https://github.com/emu198x/commodore-c64,"Shared C64 engine, peripherals, timing and fixed-board binding"
+2026-12-10T17:34:55.864397Z,cloaksh,0.1.0,0,0,https://github.com/conao3/rust-cloaksh,"Hybrid Linux shell for AI agents on unkernel-rs: real Linux pipes, :cow workspaces, fast snapshot undo/fork, and host-bridged commands with zero guest secrets"
+2026-12-10T17:35:14.359474Z,leanto-rt,0.0.1,0,0,https://github.com/jordw/leanto,"Placeholder for the Rust runtime of leanto (Lean 4 to TypeScript, Ruby, Python, Java, Go and Rust); use the git dependency for now"
+2026-12-10T17:36:21.848058Z,yc-sdk-kms,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: kms
+2026-12-10T17:36:22.962272Z,tree-sitter-conundrum,0.1.12,0,0,https://github.com/flusterio,A Rust powered superset of mdx.
+2026-12-10T17:37:42.655856Z,leanto-runtime,0.0.1,0,0,https://github.com/jordw/leanto,"Placeholder for the Rust runtime of leanto (Lean 4 to TypeScript, Ruby, Python, Java, Go and Rust); use the git dependency for now"
+2026-12-10T17:40:03.808255Z,evocaslab-tierline-core,0.1.2,0,0,https://github.com/evocaslab/tierline,"tierline: the rules as pure functions, no IO"
+2026-12-10T17:40:38.599673Z,shipr,0.1.0,0,0,https://github.com/dougcooper/shipr,"Merge a stack of merge requests from the bottom up, through a locally installed command-line tool"
+2026-12-10T17:41:15.132882Z,reifydb-sub-subscription-ephemeral,0.10.6,0,0,https://github.com/reifydb/reifydb,Ephemeral subscription subsystem for ReifyDB
+2026-12-10T17:41:31.258846Z,skimp,0.3.0,0,0,https://git.petal.cafe/mug/skimp,SHRINCS hash-based signatures: small stateful signatures with a stateless SLH-DSA fallback
+2026-12-10T17:41:44.869677Z,statengine-otel,0.0.1,0,0,https://github.com/hushink/statengine,"Tracing, metrics, and health telemetry for statengine"
+2026-12-10T17:43:05.1475Z,risk-rs,0.1.0,0,0,https://github.com/joaquinbejar/risk-rs,"Deterministic, sans-I/O pre-trade and portfolio risk engine for exchanges and trading systems"
+2026-12-10T17:43:08.847052Z,liquidation-rs,0.1.0,0,0,https://github.com/joaquinbejar/liquidation-rs,"Deterministic, sans-I/O liquidation, insurance fund, and auto-deleveraging (ADL) engine for exchanges and trading systems"
+2026-12-10T17:46:06.445695Z,haiyaku,0.2.3,0,0,https://github.com/Davey-Hughes/haiyaku,"Spoiler-safe character events from books, stored in the caller's SQLite database"
+2026-12-10T17:46:30.187808Z,yc-sdk-k8s,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: k8s
+2026-12-10T17:47:27.930338Z,shorline-core,0.0.0,0,0,,Placeholder release; the tool is in development.
+2026-12-10T17:47:30.182985Z,shorline-java,0.0.0,0,0,,Placeholder release; the tool is in development.
+2026-12-10T17:47:32.150831Z,shorline-cbom,0.0.0,0,0,,Placeholder release; the tool is in development.
+2026-12-10T17:48:41.462717Z,blubber-codegen,0.3.1,0,0,https://github.com/moshthepitt/blubber,"Generate blubber-client TypeScript schemas, canonical blubber-schema.json IR, and Codama adapters from Rust #[blubber::schema] definitions."
+2026-12-10T17:50:00.967602Z,zink_fonts,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"DejaVu Sans, DejaVu Sans Mono and New Computer Modern Math, bundled for Zink's figures"
+2026-12-10T17:50:04.844803Z,zink_d3,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"d3's scales, ticks, shapes, formats, time, color and interaction as plain Rust values"
+2026-12-10T17:50:07.799814Z,zink_series,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Recordings of samples over a clock, and their min/max reduction for drawing"
+2026-12-10T17:50:11.135256Z,zink_list,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"The drawing list every Zink backend renders, and its lowering to what a backend draws"
+2026-12-10T17:50:14.248302Z,zink_palette,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"d3's color schemes: categorical palettes and sequential, diverging and cyclical ramps"
+2026-12-10T17:50:24.17313Z,zberg,0.0.1,0,0,https://github.com/atorline/zberg,"Reserved name for zberg, a native Rust UI toolkit by Atorline. Work in progress."
+2026-12-10T17:52:29.159311Z,statengine-persist-mongodb,0.0.1,0,0,https://github.com/hushink/statengine,MongoDB-backed snapshot persister for statengine
+2026-12-10T17:52:43.67679Z,squelch,0.1.0,0,0,https://github.com/TheGreatAxios/squelch,"Cut the static out of CLI output — TTY-aware TOON/JSON/Markdown formatting, filtering, pagination, and --llms/--schema discovery for clap CLIs."
+2026-12-10T17:53:10.743702Z,zberg-core,0.0.1,0,0,https://github.com/atorline/zberg-core,"Reserved name for zberg-core, a native Rust UI toolkit by Atorline. Work in progress."
+2026-12-10T17:53:18.322003Z,zberg-style,0.0.1,0,0,https://github.com/atorline/zberg-style,"Reserved name for zberg-style, a native Rust UI toolkit by Atorline. Work in progress."
+2026-12-10T17:53:24.697475Z,zberg-kit,0.0.1,0,0,https://github.com/atorline/zberg-kit,"Reserved name for zberg-kit, a native Rust UI toolkit by Atorline. Work in progress."
+2026-12-10T17:53:32.127866Z,zberg-headless,0.0.1,0,0,https://github.com/atorline/zberg-headless,"Reserved name for zberg-headless, a native Rust UI toolkit by Atorline. Work in progress."
+2026-12-10T17:56:38.666234Z,yc-sdk-iam,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: iam
+2026-12-10T17:57:12.057162Z,evocaslab-needs-core,0.1.1,0,0,https://github.com/evocaslab/needs,"needs: parse, lint and render a repo's needs.yaml (pure, no IO)"
+2026-12-10T17:58:15.959764Z,rtci-capture,0.8.0,0,0,https://github.com/Brainwires/rtci,"Device-independent video and screen capture for rtci: synthetic test patterns, I420/BGRA/NV12/YUYV/MJPEG pixel conversion, SIMD crop/zoom scaling, camera capture, and cross-platform screen capture"
+2026-12-10T18:00:42.955184Z,rtci-audio,0.8.0,0,0,https://github.com/Brainwires/rtci,"Sans-I/O WebRTC audio pipeline on rtci: PCM frames, resampling, full-duplex AEC3/NS/AGC, jitter buffer, G.711, RFC 4733 DTMF, RFC 6464 VAD, pure-Rust Opus, and opt-in OS audio I/O"
+2026-12-10T18:00:50.239424Z,zink_svg,0.1.0,0,0,https://github.com/dashdeckers/polaroid,SVG output for Zink's drawing lists
+2026-12-10T18:01:07.177306Z,rtci-simnet,0.8.0,0,0,https://github.com/Brainwires/rtci,"Deterministic virtual-time network simulator for WebRTC: NATs, firewalls, Gilbert-Elliott burst loss, L4S ECN-CE AQM, bandwidth schedules, and mid-call interface roaming"
+2026-12-10T18:01:17.244305Z,rtci-whip,0.8.0,0,0,https://github.com/Brainwires/rtci,"WHIP (RFC 9725) and WHEP (draft-ietf-wish-whep) for any HTTP stack: offer/answer over HTTP, trickle ICE and ICE restarts in application/trickle-ice-sdpfrag (RFC 8840), entity-tags, ICE server Link he…"
+2026-12-10T18:01:40.357054Z,rtci-sfu,0.8.0,0,0,https://github.com/Brainwires/rtci,"Sans-I/O Selective Forwarding Unit (SFU) on rtci: multi-room/multi-publisher routing, simulcast/SVC layer switching, VP8/VP9/AV1-DD rewriting, active speaker, BWE allocation, and DirectApi cross-node…"
+2026-12-10T18:01:54.297541Z,statengine-persist-mysql,0.0.1,0,0,https://github.com/hushink/statengine,MySQL-backed snapshot persister for statengine
+2026-12-10T18:02:56.913591Z,sofi-macros,0.5.0,0,0,https://github.com/easymikey/sofi,Typed Maud template lowering for Sofi
+2026-12-10T18:02:58.893199Z,emu198x-common-commodore-c128,0.53.3,0,0,https://github.com/emu198x/commodore-c64,"Commodore 128 machine: the 8502 and Z80 on one bus, the 8722 MMU, the VIC-IIe and the 8563 VDC"
+2026-12-10T18:03:02.520887Z,emu198x-machine-commodore-c64-ntsc-breadbin,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Fixed commodore-c64-ntsc-breadbin configuration owner
+2026-12-10T18:03:05.987145Z,emu198x-machine-commodore-c64-pal-breadbin,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Fixed commodore-c64-pal-breadbin configuration owner
+2026-12-10T18:05:48.13918Z,yc-sdk-dns,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: dns
+2026-12-10T18:07:53.096496Z,ordstate-contingent,1.2.0,0,0,https://github.com/joaquinbejar/ordstate,"Deterministic OCO, OTO, Bracket (OTOCO), and native Multi-Leg orchestration layered above ordstate-core"
+2026-12-10T18:08:13.638488Z,ordstate-orderbook,1.2.0,0,0,https://github.com/joaquinbejar/ordstate,Deterministic integration bridge connecting ordstate-core VenueRegistry and ordstate-contingent (OCO/OTO/Bracket/Multi-Leg) with orderbook-rs
+2026-12-10T18:09:40.954741Z,rhenus,1.0.0,0,0,https://tangled.org/did:plc:5g3cxwbuwetrpan3yised3su,Graph processing pipelines with efficient memory usage
+2026-12-10T18:11:28.175914Z,zink_raster,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Pixels and PNG output for Zink's drawing lists, rendered by vello_cpu"
+2026-12-10T18:13:11.423862Z,emu198x-machine-commodore-c64c-ntsc,0.53.3,0,0,https://github.com/emu198x/commodore-c64,Fixed commodore-c64c-ntsc configuration owner
+2026-12-10T18:14:33.233846Z,rivio-codec,0.1.1,0,0,https://github.com/rakai93/rivio,Codec framework for zero-copy parsing using rivio
+2026-12-10T18:15:00.380067Z,rivio-dns,0.1.1,0,0,https://github.com/rakai93/rivio,Asynchronous DNS resolution using rivio
+2026-12-10T18:15:13.447625Z,rivio-http,0.1.1,0,0,https://github.com/rakai93/rivio,HTTP/1.1 and HTTP/2 client and server with optional kTLS using rivio
+2026-12-10T18:15:56.829867Z,yc-sdk-datasphere,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: datasphere
+2026-12-10T18:17:22.51362Z,rivio-kernel-cfg,0.1.1,0,0,https://github.com/rakai93/rivio,Kernel version detection and cfg flag emission for the rivio ecosystem
