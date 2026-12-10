@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-09T23:23:32.151066Z,ifpdf-render,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"PDF page render to plates: page geometry, fill and clip, colour and spot inks, FreeType text, 8 and 16 bits, refusal with a list of what is not ready and 'draft'"
+2026-12-09T23:24:05.737761Z,verify-archive,0.1.0,0,0,https://github.com/Brutus1066/verify-archive,"Say whether a zip is safe to unpack, including files hidden from normal tools."
+2026-12-09T23:24:23.151497Z,jeffersongoncalves-laravel-rust-mail,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-mail,"Email logging, database templates and delivery tracking for Laravel for Rust: logs, translatable templates with versions, suppressions, SES/SendGrid/Postmark/Mailgun/Resend webhooks, open/click pixel…"
+2026-12-09T23:25:11.096434Z,noct2d,0.1.1,0,0,https://github.com/noctenknight/noct2d,"Headless, pure-Rust 2D vector and logo design engine built for AI agents"
+2026-12-09T23:25:14.499356Z,nativeview-slider,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native slider primitive (nv.slider), SliderEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-09T23:27:40.03958Z,bald-elf-replace-riscv,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T23:27:54.186443Z,bald-elf-replace-symtab,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T23:28:01.815543Z,bald-elf-replace-unwind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T23:29:51.52957Z,sgl-capture,0.17.0,0,0,https://github.com/stevepryde/sgl,Offline fixed-rate video writer for SGL games
+2026-12-09T23:30:04.220753Z,bald-input-cache-fingerprint,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T23:33:50.161681Z,ifpdf-flatten,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Document transparency flattening: detection by ISO 32000-2 Annex Q, neutralising residual keys, page rasters"
+2026-12-09T23:34:21.05708Z,jeffersongoncalves-laravel-rust-settings,0.1.1,0,0,https://github.com/jeffersongoncalves/laravel-rust-settings,"Typed database settings for Laravel for Rust, table-compatible with spatie/laravel-settings"
+2026-12-09T23:35:15.665839Z,nativeview-stepper,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native stepper primitive (nv.stepper), stepped range and wrap helpers, StepperEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-09T23:35:56.400582Z,tafukt,0.0.1,0,0,https://github.com/ayem1412/tafukt,A headless BitTorrent engine with a gRPC API
+2026-12-09T23:40:09.289065Z,bald-input-section-classify,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T23:43:33.275267Z,rustx-native,0.5.3,0,0,https://github.com/AZTRA2022/rustx,"A rustx window drawn by rustx itself: Blitz (Stylo, Taffy, Parley) and Vello, no webview."
+2026-12-09T23:44:03.22696Z,hephaestus-wifi,0.11.0,0,0,https://github.com/open-hephaestus/sdk,Wi-Fi for Hephaestus devices on ESP32 (ESP-IDF): a station that reconnects on its own with backoff and resets the driver when it stays down
+2026-12-09T23:44:08.182349Z,hephaestus-ble,0.11.0,0,0,https://github.com/open-hephaestus/sdk,"Bluetooth Low Energy for Hephaestus: the GATT contract between a board and its gateway (no_std), and the BlueZ bridge that carries the boards for a Linux gateway"
+2026-12-09T23:44:12.892499Z,ifpdf-preview,0.3.0,0,0,https://github.com/fisyuk/if-pdf,Raster preview of a PDF page
+2026-12-09T23:44:15.010357Z,hephaestus-modbus,0.11.0,0,0,https://github.com/open-hephaestus/sdk,"Modbus RTU / TCP for Hephaestus gateways: the protocol, a client, and the runtime that polls the Modbus devices the platform lists behind the gateway"
+2026-12-09T23:44:24.622641Z,jeffersongoncalves-laravel-rust-settings-discord-logger,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger,Manage laravel-rust-discord-logger from the database (shared with the PHP package's settings)
+2026-12-09T23:45:11.217262Z,drawz,0.6.0,0,0,https://github.com/gkurt/drawz,"The drawz drawing engine natively: the cursor grid, the viewport and the ink renderer."
+2026-12-09T23:45:13.858152Z,drawz-canvas,0.6.0,0,0,https://github.com/gkurt/drawz,Canvas 2D semantics on a Skia raster surface.
+2026-12-09T23:45:14.362263Z,nativeview-svg,0.1.0,0,0,https://github.com/nativeview/nativeview,Standalone vector SVG primitive (`nv.svg` / `nv.res.svg_picture`) for Native View Engine
+2026-12-09T23:45:17.453678Z,drawz-pointer,0.6.0,0,0,https://github.com/gkurt/drawz,"drawz's pointers, drawn natively: a dot, a laser, an arrowhead, and the gestures around them."
+2026-12-09T23:45:21.050918Z,drawz-web,0.6.0,0,0,https://github.com/gkurt/drawz,The drawz ink renderer for a web page: crates/draw on the browser's canvas.
+2026-12-09T23:48:54.124973Z,pyrefly_graph,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Graph and calculation utilities for Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T23:48:54.793197Z,pyrefly_python,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Python AST and module utilities for Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T23:48:55.774842Z,pyrefly_build,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Build system integration for Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T23:48:56.396243Z,pyrefly_types,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Pyrefly's internal representation of Python types. Internal to Pyrefly, with no stable API."
+2026-12-09T23:48:57.537287Z,pyrefly_config,0.0.1006000-dev.4,0,0,https://github.com/pyrefly-org/pyrefly,"Configuration handling for Pyrefly. Internal to Pyrefly, with no stable API."
+2026-12-09T23:50:02.216967Z,bald-layout-dyn-got,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-09T23:52:15.630497Z,eeram47x,0.1.0,0,0,https://github.com/liebman/eeram47x-rs,A platform-agnostic driver for the 47L04/47C04/47L16/47C16 I2C serial EERAM
+2026-12-09T23:54:24.494378Z,jeffersongoncalves-laravel-rust-clarity,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-clarity,"Microsoft Clarity tracking script for Laravel for Rust, configured from the database"
+2026-12-09T23:54:29.106Z,ifpdf-separate,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Separation: PDF page plates by ink into a folder of TIFF, PNG or JPEG files and the CMYK composite"
+2026-12-09T23:55:13.564267Z,nativeview-time-picker,0.1.0,0,0,https://github.com/nativeview/nativeview,"Native time picker primitive (nv.time_picker), wall-clock seconds helpers, TimePickerEvent ABI, policy, and layout hook for Native View Engine."
+2026-12-10T00:04:08.335676Z,heliograf-crypto,0.2.0,0,0,https://github.com/gold-silver-copper/heliograf,"Isolated cryptographic primitives for heliograf hybrid post-quantum E2EE DMs: ML-KEM-1024, X25519, HKDF-SHA512, XChaCha20-Poly1305, and zeroizing key wrappers. No I/O, no RPC, no UI."
+2026-12-10T00:04:11.759552Z,heliograf-core,0.2.0,0,0,https://github.com/gold-silver-copper/heliograf,"heliograf's client as a pure state machine: step(State, Input) -> (State, Vec<Effect>)."
+2026-12-10T00:04:12.644508Z,heliograf-vault,0.2.0,0,0,https://github.com/gold-silver-copper/heliograf,Isolated keypair custody and transaction signing for heliograf: keeps secret bytes out of networking and UI crates.
+2026-12-10T00:04:25.339776Z,jeffersongoncalves-laravel-rust-cookie-consent,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-cookie-consent,"Fathom Analytics API client for Laravel for Rust, credentials stored in the database"
+2026-12-10T00:04:44.780594Z,ifpdf-text-paths,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"Text to curves: text shows become glyph outline forms, fonts are released"
+2026-12-10T00:05:13.783137Z,nativeview-icons,0.1.0,0,0,https://github.com/nativeview/nativeview,"Zero-cost Iconify-compatible vector icon definitions, binary NVIP icon packs, and runtime icon registry built on nv.svg"
+2026-12-10T00:10:09.19874Z,childsafe,0.1.0,0,0,https://github.com/serle/forktools,"Fork safety for a library's own state on Linux: a guard that knows it is in a forked child, a wrapper that skips a destructor there, and ForkLock, a lock every fork takes first"
+2026-12-10T00:10:27.678562Z,forkserver,0.1.0,0,0,https://github.com/serle/forktools,A fork server started before main on Linux: clean workers forked on request from a program that runs many threads
+2026-12-10T00:10:54.244332Z,clickless-platform,0.1.3,0,0,https://github.com/smresponsibilities/clickless,"Platform hooks, overlays, and pointer output adapters for Clickless"
+2026-12-10T00:11:21.725022Z,microrti-admin-proto,0.6.0,0,0,https://github.com/microrti/microrti,"The schema of the MicroRTI administration API (protobuf) and its Rust types, written and read as ProtoJSON."
+2026-12-10T00:12:42.03962Z,sleepapi,0.1.0,0,0,https://github.com/givtaj/sleepapi,"Simulate outbound email, SMS and HTTP requests in Rust tests: scripted replies, delays, lost replies and captured sends"
+2026-12-10T00:13:30.314792Z,cerebra-macros,0.1.0,0,0,https://github.com/r2luna/cerebra,Procedural macros for Cerebra; depend on the `cerebra` crate instead
+2026-12-10T00:13:32.259236Z,cerebra,0.1.0,0,0,https://github.com/r2luna/cerebra,"Procedures, actions and queries for Laravel Rust: business logic in small, testable, observable steps"
+2026-12-10T00:13:55.730094Z,worldports-macros,0.2.0,0,0,https://github.com/serle/worldports,The proc macro behind worldports::sites!: a library's table of labelled calls. Use it through worldports (experimental)
+2026-12-10T00:14:06.744703Z,worldports-host,0.2.0,0,0,https://github.com/serle/worldports,"The reference implementation of the worldports contract on Linux 7.0+: Host, its parts over the real system calls, the process clocks and Parts/parts! (experimental)"
+2026-12-10T00:14:16.991464Z,metascrub-core,1.2.0,0,0,https://github.com/joaopedro17/metascrub,The engine of the metascrub command. Internal: its API may change in any release; use the `metascrub` command.
+2026-12-10T00:14:25.959833Z,jeffersongoncalves-laravel-rust-fathom,0.1.0,0,0,https://github.com/jeffersongoncalves/laravel-rust-fathom,"Fathom Analytics script for Laravel for Rust, configured from the database"
+2026-12-10T00:14:37.503832Z,metascrub,1.2.0,0,0,https://github.com/joaopedro17/metascrub,"Remove hidden metadata (location, names, dates, devices) from photos, videos, audio, documents and archives."
+2026-12-10T00:15:02.109315Z,ifpdf-version,0.3.0,0,0,https://github.com/fisyuk/if-pdf,"The PDF version change of a whole document: the census of features above a target, lowering to PDF 1.3-1.6, raising to 2.0"
+2026-12-10T00:15:14.861373Z,nativeview-button-skia,0.1.0,0,0,https://github.com/nativeview/nativeview,Skia leaf of nativeview-button: paints standalone nv.button nodes via SkiaTableSystem.
+2026-12-10T00:18:39.026196Z,ni-installer,0.1.0,0,0,https://github.com/larsbrubaker/NativeInstaller,"A pure-Rust Windows installer engine: one setup exe that installs, upgrades and uninstalls a product, with a wizard or silently, never leaving it half installed."
