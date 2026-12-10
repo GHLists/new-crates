@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T05:19:59.972184Z,bald-output-apply-s390x,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T05:20:30.407472Z,tixel-rs-firmware-emulator,0.0.1,0,0,https://github.com/tixel-co-ltd/tixel-sdk,Device model of the Tixel Gateway and Array Modules for running the client without hardware.
+2026-12-10T05:26:56.114934Z,ronkit,0.1.0,0,0,https://github.com/dave-gray101/ronkit,Engine-free RON parsing and validation helpers
+2026-12-10T05:27:49.992131Z,ronkit-bevy,0.1.0,0,0,https://github.com/dave-gray101/ronkit,Bevy asset loading and hot-reload adapters for ronkit
+2026-12-10T05:29:33.044436Z,confium-cbom,0.10.5,0,0,https://github.com/confium/confium,CycloneDX 1.6 CBOM scanner: cryptographic algorithm inventory for Rust source trees
+2026-12-10T05:29:33.817801Z,tixel-rs-pattern-holo,0.0.1,0,0,https://github.com/tixel-co-ltd/tixel-sdk,Multi-focus hologram optimization (Naive/GS/GSPAT/Greedy) for tixel-rs.
+2026-12-10T05:30:04.631831Z,bald-output-apply-sh4,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T05:31:44.263031Z,cortexa-aws-textract,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TEXTRACT service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:32:01.319457Z,cortexa-aws-timestream-influxdb,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TIMESTREAM-INFLUXDB service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:32:11.953929Z,cortexa-aws-timestream-query,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TIMESTREAM-QUERY service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:32:22.892044Z,cortexa-aws-timestream-write,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TIMESTREAM-WRITE service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:32:37.40866Z,cortexa-aws-transcribe,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TRANSCRIBE service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:35:46.994825Z,cortexa-aws-transcribe-streaming,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TRANSCRIBE-STREAMING service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:38:29.494801Z,golf_simulation_physics,0.1.0,0,0,https://github.com/designonce/DesignOnce,"Assembly access checks and simulations of jointed mechanisms for golf designs, with Rapier."
+2026-12-10T05:38:48.478265Z,golf_simulation_internal,0.1.0,0,0,https://github.com/designonce/DesignOnce,The code behind the golf_simulation crate; depend on golf_simulation instead.
+2026-12-10T05:38:53.497285Z,golf_simulation,0.1.0,0,0,https://github.com/designonce/DesignOnce,Engineering tests for golf designs: assembly access checks and simulations of jointed mechanisms.
+2026-12-10T05:40:02.801533Z,bald-output-apply-x86-64-errors,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T05:41:27.21122Z,tixel-rs-pattern-holo-wgpu,0.0.1,0,0,https://github.com/tixel-co-ltd/tixel-sdk,wgpu-based LinAlgBackend for tixel-rs-pattern-holo.
+2026-12-10T05:46:16.370012Z,cortexa-aws-transfer,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TRANSFER service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:49:07.66853Z,tixel-rs-emulator,0.0.1,0,0,https://github.com/tixel-co-ltd/tixel-sdk,Hardware-free emulator for Tixel: records what the devices would emit and computes the ultrasound sound field offline.
+2026-12-10T05:50:06.916107Z,bald-ppc64-calls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T05:50:48.713044Z,lingxia-taffy,0.16.0,0,0,https://github.com/LingXia-Dev/taffy,"Taffy, a flexible UI layout library, with the layout fixes LingXia depends on"
+2026-12-10T05:51:33.470446Z,nanasmuda-laravel,0.1.0,0,0,https://github.com/sarvamel/nanasmuda-laravel-rust,"Coupons and discounts for Laravel for Rust applications: fixed and percentage discounts with windows, limits, and redemption tracking."
+2026-12-10T05:55:57.552289Z,cortexa-aws-translate,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TRANSLATE service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T05:58:39.382328Z,stillgate,0.28.0,0,0,https://github.com/david-engelmann/stillgate,Reconcile required status checks and repository rulesets against what CI actually ran
+2026-12-10T05:59:59.963294Z,injekt2,0.8.0,0,0,https://github.com/ParallelCodigo/injekt2,"A library that writes to a .dat file as key, value in binary format"
+2026-12-10T06:00:08.711234Z,bald-reloc-scan-x86-64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T06:02:41.667278Z,gotg-core,0.1.0,0,0,,Rules engine and domain model for Game of the Generals.
+2026-12-10T06:05:43.545324Z,ostensible,0.26.0,0,0,https://github.com/david-engelmann/ostensible,"It mutates the code under a test and the test's own assertions, and any test no mutation can turn red is named decorative."
+2026-12-10T06:05:56.768241Z,cortexa-aws-trustedadvisor,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS TRUSTEDADVISOR service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T06:10:00.832872Z,bald-resolve-extract-unordered,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T06:12:05.181754Z,nsh-webgpu,0.1.0,0,0,https://github.com/SuperNSH/webgpu,WebGPU for Native Shell (NSH) apps: a port of react-native-webgpu on wgpu.
+2026-12-10T06:12:39.595828Z,gotg-protocol,0.1.0,0,0,,Versioned protocol types for Game of the Generals clients and server.
+2026-12-10T06:16:02.136141Z,cortexa-aws-uxc,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS UXC service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T06:16:14.555447Z,nsh-skia-bindings,0.157.0,0,0,https://github.com/SuperNSH/skia,"rust-skia's skia-bindings 0.157.0 for nsh-skia, with Skia's HarfBuzz and libwebp symbols renamed on Linux"

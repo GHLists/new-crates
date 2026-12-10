@@ -8,59 +8,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 05:19 UTC
+## Latest list — 2026-12-10 06:19 UTC
 
-New crates published between 2026-12-10 04:20 UTC and 2026-12-10 05:19 UTC.
+New crates published between 2026-12-10 05:19 UTC and 2026-12-10 06:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T05-19-18-61795Z.csv)
+[Full CSV](data/new-crates-2026-12-10T06-19-47-000718Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 04:27:08 | [golf_features](https://crates.io/crates/golf_features) | 0.2.0 | 0 | Finds features of a part from its faces and edges, including what a machine wou… |
-| 2026-12-10 04:27:43 | [pintaildb-inet](https://crates.io/crates/pintaildb-inet) | 0.1.0 | 0 | The INET type and html_escape/html_unescape for PintailDB |
-| 2026-12-10 04:29:07 | [anchorwatch-core](https://crates.io/crates/anchorwatch-core) | 0.1.1 | 0 | Core library for anchorwatch, the deterministic upkeep engine for OKF v0.3 know… |
-| 2026-12-10 04:29:48 | [anchorwatch-cli](https://crates.io/crates/anchorwatch-cli) | 0.1.1 | 0 | Command line interface for anchorwatch, the deterministic upkeep engine for OKF… |
-| 2026-12-10 04:30:06 | [bald-layout-dyn-info](https://crates.io/crates/bald-layout-dyn-info) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 04:33:09 | [benchy-dev](https://crates.io/crates/benchy-dev) | 1.0.0 | 0 | Zero-dependency micro-benchmark, git worktree comparator, performance bisector,… |
-| 2026-12-10 04:33:52 | [paperproof-core](https://crates.io/crates/paperproof-core) | 0.2.0 | 0 | Deterministic verification engine for agent work reports. Standard library only. |
-| 2026-12-10 04:34:00 | [paperproof](https://crates.io/crates/paperproof) | 0.2.0 | 0 | Deterministic verifier for agent work reports. Recomputes claims offline from a… |
-| 2026-12-10 04:35:59 | [conga](https://crates.io/crates/conga) | 0.0.1 | 0 | Linewise display rendering for small devices: display lists, streaming image de… |
-| 2026-12-10 04:38:20 | [golf_modelling_api](https://crates.io/crates/golf_modelling_api) | 0.2.0 | 0 | The modelling API of the golf CAD kernel: parts built from sketches and primiti… |
-| 2026-12-10 04:38:59 | [pintaildb-iceberg](https://crates.io/crates/pintaildb-iceberg) | 0.1.0 | 0 | iceberg_scan and the Iceberg metadata functions for PintailDB |
-| 2026-12-10 04:40:00 | [tracon-proto](https://crates.io/crates/tracon-proto) | 0.73.0 | 0 | tracon mesh wire contract: node identity, sealed frames, relay auth, channel ke… |
-| 2026-12-10 04:40:01 | [bald-layout-dyn-plt](https://crates.io/crates/bald-layout-dyn-plt) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 04:40:23 | [tracon-sync](https://crates.io/crates/tracon-sync) | 0.73.0 | 0 | Record sync shared by the node and the hub: schema, HLC, changesets, last-write… |
-| 2026-12-10 04:40:31 | [tracon-acp](https://crates.io/crates/tracon-acp) | 0.73.0 | 0 | The JSON-RPC contract between the tracon node and its stdio harnesses: shared t… |
-| 2026-12-10 04:40:42 | [tracon-attest](https://crates.io/crates/tracon-attest) | 0.73.0 | 0 | Verifies a GitHub release artifact's build provenance with a pinned gh, for the… |
-| 2026-12-10 04:41:00 | [tracon-sandbox](https://crates.io/crates/tracon-sandbox) | 0.73.0 | 0 | The in-sandbox supervisor that dials its node over one pinned TLS connection, a… |
-| 2026-12-10 04:41:09 | [ferrocad_geom_wasm_host](https://crates.io/crates/ferrocad_geom_wasm_host) | 0.1.7 | 0 | Backend-neutral Wasmtime component host for FerroCAD's geometry seam |
-| 2026-12-10 04:44:26 | [rusty-hiccups-core](https://crates.io/crates/rusty-hiccups-core) | 0.0.1 | 0 | Core sparse 4-kernel HiCCUPS chromatin loop calling library for Micro-C, RCMC,… |
-| 2026-12-10 04:44:27 | [rusty-hiccups](https://crates.io/crates/rusty-hiccups) | 0.0.1 | 0 | Pure-Rust, CPU-only, ultra-fast, low-memory chromatin loop caller for Micro-C,… |
-| 2026-12-10 04:46:49 | [jpeg-xs](https://crates.io/crates/jpeg-xs) | 0.1.0 | 0 | JPEG XS encoder and decoder in safe Rust, built on SVT-JPEG-XS |
-| 2026-12-10 04:48:39 | [golf_internal](https://crates.io/crates/golf_internal) | 0.2.0 | 0 | The code behind the golf CAD kernel; depend on the golf crate instead. |
-| 2026-12-10 04:49:22 | [pintaildb-excel](https://crates.io/crates/pintaildb-excel) | 0.1.0 | 0 | read_xlsx and COPY TO xlsx for PintailDB |
-| 2026-12-10 04:50:04 | [bald-layout-relax-loongarch64](https://crates.io/crates/bald-layout-relax-loongarch64) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 04:53:11 | [gii-bevy-protocol](https://crates.io/crates/gii-bevy-protocol) | 0.1.0 | 0 | Bounded protocol records for the Gii Bevy game-side probe |
-| 2026-12-10 04:53:21 | [glory-native-io](https://crates.io/crates/glory-native-io) | 0.11.0 | 0 | Shared bounded native OS clipboard, file, and permission drivers for Glory hosts |
-| 2026-12-10 04:53:34 | [gii-bevy-probe-server](https://crates.io/crates/gii-bevy-probe-server) | 0.1.0 | 0 | Loopback JSON-RPC server for the Gii Bevy game-side probe |
-| 2026-12-10 04:55:56 | [gii-bevy-probe](https://crates.io/crates/gii-bevy-probe) | 0.1.0 | 0 | Game-side Bevy plugin for bounded Gii scene observation and reload |
-| 2026-12-10 04:56:34 | [oxblade-cache](https://crates.io/crates/oxblade-cache) | 0.1.0 | 0 | Rust port of ryangjchandler/blade-cache-directive: cache chunks of a Blade temp… |
-| 2026-12-10 04:57:28 | [mcoimg-rs](https://crates.io/crates/mcoimg-rs) | 0.1.0 | 0 | Decoder for MCOimg v3 (im3:) compressed image messages used by MeshCore |
-| 2026-12-10 04:59:08 | [cargo-unkernel](https://crates.io/crates/cargo-unkernel) | 0.1.0 | 0 | Cargo runner to execute aarch64 Linux binaries and tests inside a real Linux 7.… |
-| 2026-12-10 04:59:47 | [pintaildb-main](https://crates.io/crates/pintaildb-main) | 0.1.0 | 0 | The PintailDB client layer: Database, Connection and ClientContext, settings, E… |
-| 2026-12-10 04:59:59 | [bald-output-apply-inspection](https://crates.io/crates/bald-output-apply-inspection) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 05:02:30 | [cruxia](https://crates.io/crates/cruxia) | 0.0.1 | 0 | Reserved name held by Cruxia-Labs. Contains no implementation. |
-| 2026-12-10 05:08:07 | [tixel-protocol](https://crates.io/crates/tixel-protocol) | 0.0.1 | 0 | Wire protocol definitions shared by the Tixel client library and the Gateway /… |
-| 2026-12-10 05:08:09 | [tixel-rs-core](https://crates.io/crates/tixel-rs-core) | 0.0.1 | 0 | Core types shared across the Tixel SDK crates. |
-| 2026-12-10 05:08:11 | [tixel-rs](https://crates.io/crates/tixel-rs) | 0.0.1 | 0 | Client library for the Tixel distributed ultrasound phased array. |
-| 2026-12-10 05:08:12 | [tixel-rs-modulation](https://crates.io/crates/tixel-rs-modulation) | 0.0.1 | 0 | Amplitude-modulation waveform utilities for tixel-rs (sine, smoothing, etc.). |
-| 2026-12-10 05:08:12 | [tixel-rs-pattern](https://crates.io/crates/tixel-rs-pattern) | 0.0.1 | 0 | Emission-pattern computation utilities for tixel-rs (focus, bessel beam, etc.). |
-| 2026-12-10 05:10:05 | [bald-output-apply-m68k](https://crates.io/crates/bald-output-apply-m68k) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-10 05:10:08 | [pintaildb](https://crates.io/crates/pintaildb) | 0.1.0 | 0 | An embedded analytical SQL database engine in Rust |
-| 2026-12-10 05:10:51 | [tracon-agent](https://crates.io/crates/tracon-agent) | 0.73.0 | 0 | Tracon's own harness: a model loop for models other than Claude, run inside the… |
-| 2026-12-10 05:11:23 | [tracon-hub](https://crates.io/crates/tracon-hub) | 0.73.0 | 0 | tracon hub: the always-on relay that routes sealed frames between nodes, keyed… |
-| 2026-12-10 05:13:55 | [laracrust-two-factor](https://crates.io/crates/laracrust-two-factor) | 0.1.0 | 0 | On-premises Two-Factor Authentication (TOTP) for Laravel Rust. |
-| 2026-12-10 05:15:08 | [tracon](https://crates.io/crates/tracon) | 0.73.0 | 0 | Personal agent orchestration node: supervises harnesses, enforces the gate, ser… |
+| 2026-12-10 05:19:59 | [bald-output-apply-s390x](https://crates.io/crates/bald-output-apply-s390x) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 05:20:30 | [tixel-rs-firmware-emulator](https://crates.io/crates/tixel-rs-firmware-emulator) | 0.0.1 | 0 | Device model of the Tixel Gateway and Array Modules for running the client with… |
+| 2026-12-10 05:26:56 | [ronkit](https://crates.io/crates/ronkit) | 0.1.0 | 0 | Engine-free RON parsing and validation helpers |
+| 2026-12-10 05:27:49 | [ronkit-bevy](https://crates.io/crates/ronkit-bevy) | 0.1.0 | 0 | Bevy asset loading and hot-reload adapters for ronkit |
+| 2026-12-10 05:29:33 | [confium-cbom](https://crates.io/crates/confium-cbom) | 0.10.5 | 0 | CycloneDX 1.6 CBOM scanner: cryptographic algorithm inventory for Rust source t… |
+| 2026-12-10 05:29:33 | [tixel-rs-pattern-holo](https://crates.io/crates/tixel-rs-pattern-holo) | 0.0.1 | 0 | Multi-focus hologram optimization (Naive/GS/GSPAT/Greedy) for tixel-rs. |
+| 2026-12-10 05:30:04 | [bald-output-apply-sh4](https://crates.io/crates/bald-output-apply-sh4) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 05:31:44 | [cortexa-aws-textract](https://crates.io/crates/cortexa-aws-textract) | 0.1.0 | 0 | AWS TEXTRACT service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-10 05:32:01 | [cortexa-aws-timestream-influxdb](https://crates.io/crates/cortexa-aws-timestream-influxdb) | 0.1.0 | 0 | AWS TIMESTREAM-INFLUXDB service client and resource abstractions for cortexa-ru… |
+| 2026-12-10 05:32:11 | [cortexa-aws-timestream-query](https://crates.io/crates/cortexa-aws-timestream-query) | 0.1.0 | 0 | AWS TIMESTREAM-QUERY service client and resource abstractions for cortexa-rust-… |
+| 2026-12-10 05:32:22 | [cortexa-aws-timestream-write](https://crates.io/crates/cortexa-aws-timestream-write) | 0.1.0 | 0 | AWS TIMESTREAM-WRITE service client and resource abstractions for cortexa-rust-… |
+| 2026-12-10 05:32:37 | [cortexa-aws-transcribe](https://crates.io/crates/cortexa-aws-transcribe) | 0.1.0 | 0 | AWS TRANSCRIBE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-10 05:35:46 | [cortexa-aws-transcribe-streaming](https://crates.io/crates/cortexa-aws-transcribe-streaming) | 0.1.0 | 0 | AWS TRANSCRIBE-STREAMING service client and resource abstractions for cortexa-r… |
+| 2026-12-10 05:38:29 | [golf_simulation_physics](https://crates.io/crates/golf_simulation_physics) | 0.1.0 | 0 | Assembly access checks and simulations of jointed mechanisms for golf designs,… |
+| 2026-12-10 05:38:48 | [golf_simulation_internal](https://crates.io/crates/golf_simulation_internal) | 0.1.0 | 0 | The code behind the golf_simulation crate; depend on golf_simulation instead. |
+| 2026-12-10 05:38:53 | [golf_simulation](https://crates.io/crates/golf_simulation) | 0.1.0 | 0 | Engineering tests for golf designs: assembly access checks and simulations of j… |
+| 2026-12-10 05:40:02 | [bald-output-apply-x86-64-errors](https://crates.io/crates/bald-output-apply-x86-64-errors) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 05:41:27 | [tixel-rs-pattern-holo-wgpu](https://crates.io/crates/tixel-rs-pattern-holo-wgpu) | 0.0.1 | 0 | wgpu-based LinAlgBackend for tixel-rs-pattern-holo. |
+| 2026-12-10 05:46:16 | [cortexa-aws-transfer](https://crates.io/crates/cortexa-aws-transfer) | 0.1.0 | 0 | AWS TRANSFER service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-10 05:49:07 | [tixel-rs-emulator](https://crates.io/crates/tixel-rs-emulator) | 0.0.1 | 0 | Hardware-free emulator for Tixel: records what the devices would emit and compu… |
+| 2026-12-10 05:50:06 | [bald-ppc64-calls](https://crates.io/crates/bald-ppc64-calls) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 05:50:48 | [lingxia-taffy](https://crates.io/crates/lingxia-taffy) | 0.16.0 | 0 | Taffy, a flexible UI layout library, with the layout fixes LingXia depends on |
+| 2026-12-10 05:51:33 | [nanasmuda-laravel](https://crates.io/crates/nanasmuda-laravel) | 0.1.0 | 0 | Coupons and discounts for Laravel for Rust applications: fixed and percentage d… |
+| 2026-12-10 05:55:57 | [cortexa-aws-translate](https://crates.io/crates/cortexa-aws-translate) | 0.1.0 | 0 | AWS TRANSLATE service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-10 05:58:39 | [stillgate](https://crates.io/crates/stillgate) | 0.28.0 | 0 | Reconcile required status checks and repository rulesets against what CI actual… |
+| 2026-12-10 05:59:59 | [injekt2](https://crates.io/crates/injekt2) | 0.8.0 | 0 | A library that writes to a .dat file as key, value in binary format |
+| 2026-12-10 06:00:08 | [bald-reloc-scan-x86-64](https://crates.io/crates/bald-reloc-scan-x86-64) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 06:02:41 | [gotg-core](https://crates.io/crates/gotg-core) | 0.1.0 | 0 | Rules engine and domain model for Game of the Generals. |
+| 2026-12-10 06:05:43 | [ostensible](https://crates.io/crates/ostensible) | 0.26.0 | 0 | It mutates the code under a test and the test's own assertions, and any test no… |
+| 2026-12-10 06:05:56 | [cortexa-aws-trustedadvisor](https://crates.io/crates/cortexa-aws-trustedadvisor) | 0.1.0 | 0 | AWS TRUSTEDADVISOR service client and resource abstractions for cortexa-rust-aw… |
+| 2026-12-10 06:10:00 | [bald-resolve-extract-unordered](https://crates.io/crates/bald-resolve-extract-unordered) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 06:12:05 | [nsh-webgpu](https://crates.io/crates/nsh-webgpu) | 0.1.0 | 0 | WebGPU for Native Shell (NSH) apps: a port of react-native-webgpu on wgpu. |
+| 2026-12-10 06:12:39 | [gotg-protocol](https://crates.io/crates/gotg-protocol) | 0.1.0 | 0 | Versioned protocol types for Game of the Generals clients and server. |
+| 2026-12-10 06:16:02 | [cortexa-aws-uxc](https://crates.io/crates/cortexa-aws-uxc) | 0.1.0 | 0 | AWS UXC service client and resource abstractions for cortexa-rust-aws. |
+| 2026-12-10 06:16:14 | [nsh-skia-bindings](https://crates.io/crates/nsh-skia-bindings) | 0.157.0 | 0 | rust-skia's skia-bindings 0.157.0 for nsh-skia, with Skia's HarfBuzz and libweb… |
 
 ## Data source
 
