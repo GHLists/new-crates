@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T19:22:42.300752Z,evocaslab-needs,0.1.2,0,0,https://github.com/evocaslab/needs,"needs: check this machine against a repo's needs.yaml, lint it, render its README table, compare CI"
+2026-12-10T19:24:55.260114Z,quip-runtime,0.1.0,0,0,https://github.com/sam0x17/quip,"Daemon, local client transport and managed inference engines for the Quip coding agent"
+2026-12-10T19:25:53.683953Z,polaroid_plugin,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"The helper of a kernel library: a kernel, the library's description, and the boundary to Polars."
+2026-12-10T19:26:21.067402Z,yc-sdk-billing,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: billing
+2026-12-10T19:26:30.12077Z,aws-advanced-rust-wrapper-deadpool-sqlx-mysql,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrapper sqlx-mysql connection
+2026-12-10T19:26:34.735815Z,oxblade-breadcrumbs,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-breadcrumbs,"Rust port of diglactic/laravel-breadcrumbs: breadcrumb trails for Laravel for Rust, with bundled templates rendered by oxblade. Community package, not affiliated with Laravel."
+2026-12-10T19:27:36.758342Z,aws-advanced-rust-wrapper-deadpool-sqlx-postgres,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrapper sqlx-postgres connection
+2026-12-10T19:28:36.2007Z,aws-advanced-rust-wrapper-deadpool-tokio-postgres,1.0.0,0,0,https://github.com/aws/aws-advanced-rust-driver-wrapper,Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrapper tokio-postgres client
+2026-12-10T19:30:18.528197Z,factorized-noise,0.1.0,0,0,https://github.com/menshikovs/factorized-noise,"Factorized Gradient Noise (FGN): lattice gradient noise with linear-time evaluation, analytical gradients and incremental coordinate updates in any dimension"
+2026-12-10T19:31:21.162324Z,edmorbox,0.1.0,0,0,https://github.com/bamboolabs-foundation/edmorbox,"Experimental authenticated public-key encryption between Ed25519 key pairs, using MORUS-1280-128 and BLAKE3"
+2026-12-10T19:31:44.435111Z,statengine-tokio,0.0.1,0,0,https://github.com/hushink/statengine,Tokio adapters for statengine
+2026-12-10T19:31:48.53314Z,statengine-typestate,0.0.1,0,0,https://github.com/hushink/statengine,Typestate facade for statengine runtime machines
+2026-12-10T19:31:54.520963Z,statengine,0.0.1,0,0,https://github.com/hushink/statengine,Single-crate facade for the statengine state machine library
+2026-12-10T19:32:00.346616Z,hasard-aht10,0.1.1,0,0,https://github.com/jorgeandrecastro/hasard-aht10,Async no_std AHT10 temperature and humidity driver for RISC-V (Hasard) or Embassy on ARM.
+2026-12-10T19:32:00.43464Z,danmaku-kit,0.1.0,0,0,https://github.com/sfqy211/DanmakuKit,可供桌面与服务端复用的弹幕事件模型与 Bilibili 协议解析
+2026-12-10T19:32:24.195364Z,ucumber,0.1.0,0,0,https://github.com/LucaCappelletti94/ucumber,"Units of the Unified Code for Units of Measure, parsed by a published grammar."
+2026-12-10T19:32:24.305973Z,katana-render-mathjax,0.4.26,0,0,https://github.com/HiroyukiFuruno/katana-render-mathjax,KatanA MathJax rendering engine.
+2026-12-10T19:33:56.114166Z,hyprrust-bar,0.2.0,0,0,https://github.com/enderrust/hyprrust,"A small, resource-conscious Wayland status bar for Hyprland"
+2026-12-10T19:34:19.767257Z,topnet-core,0.1.0,0,0,https://github.com/clxrityy/topnetio,"The topnet estate model: schema, validation, provider traits and the compiler to Docker Compose and tunnel config."
+2026-12-10T19:34:23.253912Z,topnet-secrets,0.1.0,0,0,https://github.com/clxrityy/topnetio,"Secret resolvers for topnet: 1Password through the op CLI, and an in-memory fake."
+2026-12-10T19:34:25.067006Z,topnet-providers,0.1.0,0,0,https://github.com/clxrityy/topnetio,Transports and ingress appliers for topnet: run commands and write files on hosts.
+2026-12-10T19:34:34.828406Z,topnet,0.1.0,0,0,https://github.com/clxrityy/topnetio,"Declare services, routes and private edges once; render and apply them to your VPS as Docker Compose behind a Cloudflare Tunnel."
+2026-12-10T19:34:56.681816Z,quip-tui,0.1.0,0,0,https://github.com/sam0x17/quip,Terminal interface for the Quip coding agent
+2026-12-10T19:36:29.223926Z,yc-sdk-baremetal,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: baremetal
+2026-12-10T19:36:33.658315Z,polaroid_run,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Running a checked pipeline: the only code that writes, replaces or deletes a pipeline's output."
+2026-12-10T19:39:17.771104Z,glowberry,0.0.0,0,0,https://github.com/glowberry-mc/glowberry,"Glowberry, a low-RAM Minecraft Java Edition server written in Rust. This release only reserves the name."
+2026-12-10T19:41:00.67868Z,emu198x-machine-nintendo-snes-ntsc,0.53.3,0,0,https://github.com/emu198x/nintendo-snes,Fixed NTSC Super NES regional configuration
+2026-12-10T19:41:05.263403Z,emu198x-machine-nintendo-snes-pal,0.53.3,0,0,https://github.com/emu198x/nintendo-snes,Fixed PAL Super NES regional configuration
+2026-12-10T19:41:23.660005Z,emu198x-runtime-nintendo-snes,0.53.3,0,0,https://github.com/emu198x/nintendo-snes,"Super NES / Super Famicom machine profiles, runtime, snapshot, input and query surface"
+2026-12-10T19:41:32.333316Z,emu198x-common-sega-sg-1000,0.53.3,0,0,https://github.com/emu198x/sega-sg-1000,Sega SG-1000 machine wiring — Z80 + TMS9918A + SN76489A
+2026-12-10T19:41:38.230036Z,unsaid-core,0.1.0,0,0,https://github.com/AryaSingh22/Unsaid,"Unsaid core: types, strict encoding, normalization, KDF, transcript, Schnorr prove/verify."
+2026-12-10T19:41:38.743484Z,unsaid-opaque,0.1.0,0,0,https://github.com/AryaSingh22/Unsaid,Unsaid OPAQUE mode: a thin wrapper around opaque-ke.
+2026-12-10T19:41:40.693045Z,unsaid-server,0.1.0,0,0,https://github.com/AryaSingh22/Unsaid,Unsaid server state machine and storage/rate-limit/clock traits.
+2026-12-10T19:44:57.921895Z,quip-cli,0.1.0,0,0,https://github.com/sam0x17/quip,"A local coding agent with daemon-owned chats, persistent goals and coordinated subagents"
+2026-12-10T19:45:10.931149Z,meridian-config-derive,0.1.0,0,0,https://github.com/meridian-de/meridian,"Derives what each key of a Meridian settings group holds, says and allows"
+2026-12-10T19:45:11.598178Z,meridian-dirs,0.1.0,0,0,https://github.com/meridian-de/meridian,"The user's and the system's base directories, as the XDG base directory specification names them"
+2026-12-10T19:45:12.304634Z,meridian-motion,0.1.0,0,0,https://github.com/meridian-de/meridian,The springs everything in Meridian moves on
+2026-12-10T19:45:12.695971Z,meridian-network,0.1.0,0,0,https://github.com/meridian-de/meridian,"Whether the network reaches beyond this machine, from the kernel's routing table"
+2026-12-10T19:45:13.122801Z,meridian-pipewire,0.1.0,0,0,https://github.com/meridian-de/meridian,"Shared PipeWire card model, pod, and F32LE audio stream helpers"
+2026-12-10T19:46:36.711771Z,yc-sdk-audittrails,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: audittrails
+2026-12-10T19:47:14.863329Z,polaroid_builtins,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"The built-ins polaroid ships with: its blocks, the methods of an expression, Python's defaults."
+2026-12-10T19:49:50.086429Z,ironbgp-client,0.2.0,0,0,https://github.com/dbrucknr/ironbgp,gRPC client library for the ironbgp BGP daemon management API
+2026-12-10T19:51:25.000874Z,graphe,0.1.0,0,0,https://github.com/posit-dev/graphe,"Marquee-flavoured markdown: markdown source in, a rich event stream and a style-cascaded document model out. Renderer-free."
+2026-12-10T19:51:40.33182Z,emu198x-machine-sega-sg-1000-ii-ntsc,0.53.3,0,0,https://github.com/emu198x/sega-sg-1000,Fixed sega-sg-1000-ii-ntsc board configuration
+2026-12-10T19:55:52.443669Z,yc-sdk-mdb,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: mdb
+2026-12-10T19:56:14.03821Z,intellect-macros,0.0.5,0,0,https://github.com/BenjaminLucier/intellect,The #[tool] attribute of the intellect crate.
+2026-12-10T19:57:58.300818Z,polaroid_chain,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"An expression as a chain of calls: read, written on one line, and changed call by call."
+2026-12-10T19:58:03.485411Z,polaroid_edit,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"Edits of a pipeline file as data: one enum, made whole on a copy of the file or not at all."
+2026-12-10T20:01:25.372131Z,sbpl,0.1.1,0,0,https://github.com/barafael/sbpl,"Lossless lexer, CST, operation model and linter for Apple Sandbox Profile Language"
+2026-12-10T20:01:28.545089Z,sbpl-cli,0.1.1,0,0,https://github.com/barafael/sbpl,Command-line interface for the sbpl toolkit
+2026-12-10T20:01:46.349342Z,emu198x-machine-sega-sg-1000-ntsc,0.53.3,0,0,https://github.com/emu198x/sega-sg-1000,Fixed sega-sg-1000-ntsc board configuration
+2026-12-10T20:02:55.319746Z,borer-cli,0.7.0,0,0,https://github.com/borerxp/borer-cli,Trojan / Hysteria 2 proxy client and server built on borer-core
+2026-12-10T20:05:59.554934Z,yc-sdk-logging,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: logging
+2026-12-10T20:07:24.415327Z,kdx-formats,0.0.0,0,0,https://github.com/scottanderson/kdx,"Placeholder for the kdx project, a Rust implementation of the Haxial KDX protocol; not yet usable"
+2026-12-10T20:08:45.664222Z,polaroid_form,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"A form as data, made from a schema and a value; and how a number is read and written."
+2026-12-10T20:10:36.220097Z,android-tools-mcp,1.0.4,0,0,https://github.com/YoannDev90/android-tools,MCP server exposing android-tools checks to AI agents
+2026-12-10T20:11:52.22805Z,emu198x-machine-sega-sg-1000-pal,0.53.3,0,0,https://github.com/emu198x/sega-sg-1000,Fixed sega-sg-1000-pal board configuration
+2026-12-10T20:12:21.537451Z,hybrid-search,0.3.0,0,0,https://github.com/gchaitanyabharath9/hybrid-search,"Hybrid search in pure Rust: BM25 keyword search and cosine vector search fused with Reciprocal Rank Fusion (RRF), in memory and per tenant."
+2026-12-10T20:16:07.190525Z,yc-sdk-loadtesting,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: loadtesting
+2026-12-10T20:17:44.059596Z,armour-dyn,0.1.0,0,0,,"Validated runtime schemas, ordered keys, and Rapira value codecs"
+2026-12-10T20:19:25.118134Z,polaroid_session,0.1.0,0,0,https://github.com/dashdeckers/polaroid,"The editor's session: the rows of the file's kept frames, kept between edits while current."

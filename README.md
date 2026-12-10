@@ -8,88 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 19:20 UTC
+## Latest list — 2026-12-10 20:20 UTC
 
-New crates published between 2026-12-10 18:21 UTC and 2026-12-10 19:20 UTC.
+New crates published between 2026-12-10 19:20 UTC and 2026-12-10 20:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T19-20-21-021041Z.csv)
+[Full CSV](data/new-crates-2026-12-10T20-20-17-939604Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 18:21:39 | [rivio-ktls](https://crates.io/crates/rivio-ktls) | 0.1.1 | 0 | TLS via rustls with kTLS (kernel TLS) offload using rivio |
-| 2026-12-10 18:21:49 | [rivio-macros](https://crates.io/crates/rivio-macros) | 0.1.1 | 0 | Procedural macros for rivio |
-| 2026-12-10 18:21:57 | [statengine-persist-postgres](https://crates.io/crates/statengine-persist-postgres) | 0.0.1 | 0 | PostgreSQL-backed snapshot persister for statengine |
-| 2026-12-10 18:22:04 | [dji-psdk-sys](https://crates.io/crates/dji-psdk-sys) | 0.1.0 | 0 | Raw FFI bindings to the DJI Payload SDK (PSDK), generated with bindgen |
-| 2026-12-10 18:22:05 | [zink_pdf](https://crates.io/crates/zink_pdf) | 0.1.0 | 0 | PDF output for Zink's drawing lists, with selectable text |
-| 2026-12-10 18:22:06 | [statengine-persist-redb](https://crates.io/crates/statengine-persist-redb) | 0.0.1 | 0 | redb-backed snapshot persister for statengine |
-| 2026-12-10 18:22:07 | [dji-psdk](https://crates.io/crates/dji-psdk) | 0.1.0 | 0 | A safe Rust API for the DJI Payload SDK (PSDK) |
-| 2026-12-10 18:22:09 | [dji-psdk-telemetry](https://crates.io/crates/dji-psdk-telemetry) | 0.1.0 | 0 | Aircraft telemetry for the DJI Payload SDK (PSDK), on dji-psdk |
-| 2026-12-10 18:23:18 | [emu198x-machine-commodore-c64c-pal](https://crates.io/crates/emu198x-machine-commodore-c64c-pal) | 0.53.3 | 0 | Fixed commodore-c64c-pal configuration owner |
-| 2026-12-10 18:26:20 | [evocaslab-tierline](https://crates.io/crates/evocaslab-tierline) | 0.1.3 | 0 | tierline: check a repo's development-flow tiers, budgets and gate wiring |
-| 2026-12-10 18:26:43 | [epcis-client](https://crates.io/crates/epcis-client) | 0.3.0 | 0 | Transport-agnostic GS1 EPCIS 2.0 Capture, Query, and Standing Subscription prot… |
-| 2026-12-10 18:31:04 | [migraft](https://crates.io/crates/migraft) | 0.1.0 | 0 | Offline DDL-to-migration SQL generator with static lock/hazard checks and a Lea… |
-| 2026-12-10 18:32:44 | [zink_text](https://crates.io/crates/zink_text) | 0.1.0 | 0 | Text for Zink's figures, laid out by typst into drawing lists |
-| 2026-12-10 18:33:27 | [emu198x-machine-commodore-c128-ntsc](https://crates.io/crates/emu198x-machine-commodore-c128-ntsc) | 0.53.3 | 0 | Fixed commodore-c128-ntsc configuration owner |
-| 2026-12-10 18:37:40 | [laracrust-meta-testing](https://crates.io/crates/laracrust-meta-testing) | 0.1.0 | 0 | Testing helpers for Laravel Rust package authors. |
-| 2026-12-10 18:37:43 | [laracrust-meta-model](https://crates.io/crates/laracrust-meta-model) | 0.1.0 | 0 | Let developers customize the migrations of your Laravel Rust package. |
-| 2026-12-10 18:39:20 | [laracrust-populate](https://crates.io/crates/laracrust-populate) | 0.1.0 | 0 | Populate your database with supercharged seeders made of steps in Laravel Rust. |
-| 2026-12-10 18:39:23 | [rfp-requirements](https://crates.io/crates/rfp-requirements) | 0.3.0 | 0 | Extract requirements from RFPs: finds shall/must obligation sentences in plain-… |
-| 2026-12-10 18:39:35 | [laracrust-alerts](https://crates.io/crates/laracrust-alerts) | 0.1.0 | 0 | Set multiple alerts from your backend and render them in the frontend in Larave… |
-| 2026-12-10 18:40:30 | [twig-rs-markdown](https://crates.io/crates/twig-rs-markdown) | 0.2.0 | 0 | Optional CommonMark and GFM Markdown extension for twig-rs |
-| 2026-12-10 18:41:00 | [twig-intl](https://crates.io/crates/twig-intl) | 0.2.0 | 0 | Optional zero-dependency internationalization extension for twig-rs: a subset o… |
-| 2026-12-10 18:41:20 | [laracrust-turnstile](https://crates.io/crates/laracrust-turnstile) | 0.1.0 | 0 | Use Cloudflare Turnstile, the no-CAPTCHA, in your Laravel Rust application. |
-| 2026-12-10 18:41:48 | [statengine-persist-redis](https://crates.io/crates/statengine-persist-redis) | 0.0.1 | 0 | Redis-backed snapshot persister for statengine |
-| 2026-12-10 18:41:54 | [statengine-scxml](https://crates.io/crates/statengine-scxml) | 0.0.1 | 0 | SCXML, Mermaid, and DOT export for statengine charts |
-| 2026-12-10 18:42:41 | [rivio-rayon](https://crates.io/crates/rivio-rayon) | 0.1.1 | 0 | Rayon threadpool integration for offloading CPU-bound work in a rivio runtime |
-| 2026-12-10 18:42:51 | [runway-cli](https://crates.io/crates/runway-cli) | 0.2.0 | 0 | The runway command: database migrations ordered by a dependency graph |
-| 2026-12-10 18:42:58 | [rivio-service](https://crates.io/crates/rivio-service) | 0.1.1 | 0 | Composable service and middleware framework for rivio applications |
-| 2026-12-10 18:43:25 | [zink_figure](https://crates.io/crates/zink_figure) | 0.1.0 | 0 | Figures: panels, marks, axes, legends and layout, drawn into Zink's drawing lis… |
-| 2026-12-10 18:43:36 | [emu198x-machine-commodore-c128-pal](https://crates.io/crates/emu198x-machine-commodore-c128-pal) | 0.53.3 | 0 | Fixed commodore-c128-pal configuration owner |
-| 2026-12-10 18:44:45 | [saint](https://crates.io/crates/saint) | 0.0.1 | 0 | A framework for asynchronous reinforcement learning |
-| 2026-12-10 18:45:29 | [rivio-uring](https://crates.io/crates/rivio-uring) | 0.1.1 | 0 | Safe abstraction over io_uring with callback-oriented operation lifecycle |
-| 2026-12-10 18:46:26 | [nibkeep-merge](https://crates.io/crates/nibkeep-merge) | 0.3.0 | 0 | Three-way merges of text by lines, then words, and line diffs, for NibKeep |
-| 2026-12-10 18:48:13 | [quip-external-session](https://crates.io/crates/quip-external-session) | 0.1.0 | 0 | Claude Code session and Codex rollout file formats, discovery and bounded scans |
-| 2026-12-10 18:48:15 | [quip-secrets](https://crates.io/crates/quip-secrets) | 0.1.0 | 0 | Known-value and token-shape secret redaction shared by Quip's client and daemon |
-| 2026-12-10 18:48:20 | [quip-types](https://crates.io/crates/quip-types) | 0.1.0 | 0 | Shared protocol and journal types for the Quip coding agent |
-| 2026-12-10 18:48:26 | [quip-external-config](https://crates.io/crates/quip-external-config) | 0.1.0 | 0 | Resolves what the user's Claude Code and Codex configuration selects, without r… |
-| 2026-12-10 18:48:33 | [quip-models](https://crates.io/crates/quip-models) | 0.1.0 | 0 | Model transports, catalogs and backend adapters for the Quip coding agent |
-| 2026-12-10 18:48:38 | [larpfm](https://crates.io/crates/larpfm) | 0.1.0 | 0 | Terminal radio that streams YouTube audio through mpv, with an audio-reactive A… |
-| 2026-12-10 18:49:45 | [countless-core](https://crates.io/crates/countless-core) | 0.2.0 | 0 | Exact configuration counting for feature models: UVL parser, CNF encoder and a… |
-| 2026-12-10 18:50:17 | [cargo-countless](https://crates.io/crates/cargo-countless) | 0.1.0 | 0 | Count, sample and check the feature combinations of a Rust crate exactly, and f… |
-| 2026-12-10 18:54:00 | [emu198x-runtime-commodore-c64](https://crates.io/crates/emu198x-runtime-commodore-c64) | 0.53.3 | 0 | Commodore 64 and C128 family runtime over concrete board owners |
-| 2026-12-10 18:54:05 | [zink_spec](https://crates.io/crates/zink_spec) | 0.1.0 | 0 | The plot spec: figures of Zink drawn from the rows of a Polars frame |
-| 2026-12-10 18:54:51 | [yc-sdk-dataproc](https://crates.io/crates/yc-sdk-dataproc) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: dataproc |
-| 2026-12-10 18:54:53 | [yc-sdk-containerregistry](https://crates.io/crates/yc-sdk-containerregistry) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: containerregistry |
-| 2026-12-10 18:54:55 | [yc-sdk-compute](https://crates.io/crates/yc-sdk-compute) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: compute |
-| 2026-12-10 18:55:07 | [quip-store](https://crates.io/crates/quip-store) | 0.1.0 | 0 | SQLite session journal and projections for the Quip coding agent |
-| 2026-12-10 18:55:17 | [lokyr-vt-core](https://crates.io/crates/lokyr-vt-core) | 0.1.0 | 0 | Terminal emulation core: escape-sequence parser, terminal state and paged grid |
-| 2026-12-10 18:55:57 | [yc-sdk-cloudregistry](https://crates.io/crates/yc-sdk-cloudregistry) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: cloudregistry |
-| 2026-12-10 18:57:50 | [containerization-freebsd-protocol](https://crates.io/crates/containerization-freebsd-protocol) | 0.1.0 | 0 | The framed, multiplexed protocol between containerization-freebsd and its FreeB… |
-| 2026-12-10 18:57:52 | [containerization-freebsd](https://crates.io/crates/containerization-freebsd) | 0.1.0 | 0 | FreeBSD virtual machines on macOS, through Apple's Virtualization framework. |
-| 2026-12-10 19:01:59 | [statengine-serde](https://crates.io/crates/statengine-serde) | 0.0.1 | 0 | Serde support and file persistence for statengine |
-| 2026-12-10 19:02:03 | [statengine-test](https://crates.io/crates/statengine-test) | 0.0.1 | 0 | Test harness and scenario plans for statengine |
-| 2026-12-10 19:03:02 | [nthwise](https://crates.io/crates/nthwise) | 0.1.1 | 0 | High-speed multivariate information theory in Rust and Python across discrete,… |
-| 2026-12-10 19:03:32 | [kickmix-sys](https://crates.io/crates/kickmix-sys) | 0.1.0+1.0.0 | 0 | Raw bindings to kickmix, Qualtran's simulator for reversible circuits with phas… |
-| 2026-12-10 19:03:34 | [kickmix](https://crates.io/crates/kickmix) | 0.1.0 | 0 | Load, cost and simulate kickmix circuits: reversible logic, phase gates and mea… |
-| 2026-12-10 19:03:36 | [kickmix-fuzz](https://crates.io/crates/kickmix-fuzz) | 0.1.0 | 0 | A fuzz loop that checks kickmix circuits against a verifier: sampled inputs, ou… |
-| 2026-12-10 19:04:05 | [aws-advanced-rust-wrapper-core](https://crates.io/crates/aws-advanced-rust-wrapper-core) | 1.0.0 | 0 | Core plugin chain and dialect infrastructure for the AWS Advanced Rust Driver W… |
-| 2026-12-10 19:04:07 | [aws-advanced-rust-wrapper-deadpool-internal-pooling](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-internal-pooling) | 1.0.0 | 0 | Deadpool-backed connection provider for the AWS Advanced Rust Driver Wrapper |
-| 2026-12-10 19:04:09 | [aws-advanced-rust-wrapper-sqlx-mysql](https://crates.io/crates/aws-advanced-rust-wrapper-sqlx-mysql) | 1.0.0 | 0 | AWS Advanced Rust Driver Wrapper for sqlx-mysql |
-| 2026-12-10 19:04:09 | [aws-advanced-rust-wrapper-sqlx-postgres](https://crates.io/crates/aws-advanced-rust-wrapper-sqlx-postgres) | 1.0.0 | 0 | AWS Advanced Rust Driver Wrapper for sqlx-postgres |
-| 2026-12-10 19:04:10 | [aws-advanced-rust-wrapper-tokio-postgres](https://crates.io/crates/aws-advanced-rust-wrapper-tokio-postgres) | 1.0.0 | 0 | AWS Advanced Rust Driver Wrapper for tokio-postgres |
-| 2026-12-10 19:04:12 | [emu198x-common-nintendo-snes](https://crates.io/crates/emu198x-common-nintendo-snes) | 0.53.3 | 0 | Super NES / Super Famicom: the 5A22's 65C816, DMA/HDMA and I/O, the S-PPU pair,… |
-| 2026-12-10 19:04:42 | [polaroid_core](https://crates.io/crates/polaroid_core) | 0.1.0 | 0 | The core of polaroid: a document, a registry and kernels in, Polars plans and f… |
-| 2026-12-10 19:04:54 | [quip-tools](https://crates.io/crates/quip-tools) | 0.1.0 | 0 | Native tools, MCP client and extension SDK for the Quip coding agent |
-| 2026-12-10 19:06:05 | [yc-sdk-clouddesktop](https://crates.io/crates/yc-sdk-clouddesktop) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: clouddesktop |
-| 2026-12-10 19:14:07 | [ironbgp-credentials](https://crates.io/crates/ironbgp-credentials) | 0.1.0 | 0 | Validated, redacting credential types shared by the ironbgp daemon and client |
-| 2026-12-10 19:14:57 | [quip-agent](https://crates.io/crates/quip-agent) | 0.1.0 | 0 | Turn execution, context reconstruction, compaction and goals for the Quip codin… |
-| 2026-12-10 19:15:17 | [polaroid_trust](https://crates.io/crates/polaroid_trust) | 0.1.0 | 0 | The user directory, the plugins directories of a pipeline file, and the librari… |
-| 2026-12-10 19:16:12 | [yc-sdk-certificatemanager](https://crates.io/crates/yc-sdk-certificatemanager) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: certificatemanager |
-| 2026-12-10 19:16:44 | [bitrouter-protocol](https://crates.io/crates/bitrouter-protocol) | 1.0.0-beta.3 | 0 | Embeddable model protocol conversion and streaming codecs |
-| 2026-12-10 19:16:55 | [ollama-router](https://crates.io/crates/ollama-router) | 0.3.0 | 0 | Ollama router: picks a local Ollama model per task by rules, with fallback mode… |
-| 2026-12-10 19:18:07 | [aft-lsp-install](https://crates.io/crates/aft-lsp-install) | 0.72.0 | 0 | Managed language server installation for Agent Foundational Toolkit |
-| 2026-12-10 19:19:06 | [naos-cli](https://crates.io/crates/naos-cli) | 0.0.0 | 0 | Terminal client for naos: start Runs, work in their console and merge their cha… |
-| 2026-12-10 19:19:36 | [senna](https://crates.io/crates/senna) | 0.1.1 | 0 | Encode images as 24-bit colour ANSI art and show them as a shell-startup banner |
+| 2026-12-10 19:22:42 | [evocaslab-needs](https://crates.io/crates/evocaslab-needs) | 0.1.2 | 0 | needs: check this machine against a repo's needs.yaml, lint it, render its READ… |
+| 2026-12-10 19:24:55 | [quip-runtime](https://crates.io/crates/quip-runtime) | 0.1.0 | 0 | Daemon, local client transport and managed inference engines for the Quip codin… |
+| 2026-12-10 19:25:53 | [polaroid_plugin](https://crates.io/crates/polaroid_plugin) | 0.1.0 | 0 | The helper of a kernel library: a kernel, the library's description, and the bo… |
+| 2026-12-10 19:26:21 | [yc-sdk-billing](https://crates.io/crates/yc-sdk-billing) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: billing |
+| 2026-12-10 19:26:30 | [aws-advanced-rust-wrapper-deadpool-sqlx-mysql](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-sqlx-mysql) | 1.0.0 | 0 | Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrap… |
+| 2026-12-10 19:26:34 | [oxblade-breadcrumbs](https://crates.io/crates/oxblade-breadcrumbs) | 0.1.0 | 0 | Rust port of diglactic/laravel-breadcrumbs: breadcrumb trails for Laravel for R… |
+| 2026-12-10 19:27:36 | [aws-advanced-rust-wrapper-deadpool-sqlx-postgres](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-sqlx-postgres) | 1.0.0 | 0 | Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrap… |
+| 2026-12-10 19:28:36 | [aws-advanced-rust-wrapper-deadpool-tokio-postgres](https://crates.io/crates/aws-advanced-rust-wrapper-deadpool-tokio-postgres) | 1.0.0 | 0 | Deadpool-managed external connection pool for the AWS Advanced Rust Driver Wrap… |
+| 2026-12-10 19:30:18 | [factorized-noise](https://crates.io/crates/factorized-noise) | 0.1.0 | 0 | Factorized Gradient Noise (FGN): lattice gradient noise with linear-time evalua… |
+| 2026-12-10 19:31:21 | [edmorbox](https://crates.io/crates/edmorbox) | 0.1.0 | 0 | Experimental authenticated public-key encryption between Ed25519 key pairs, usi… |
+| 2026-12-10 19:31:44 | [statengine-tokio](https://crates.io/crates/statengine-tokio) | 0.0.1 | 0 | Tokio adapters for statengine |
+| 2026-12-10 19:31:48 | [statengine-typestate](https://crates.io/crates/statengine-typestate) | 0.0.1 | 0 | Typestate facade for statengine runtime machines |
+| 2026-12-10 19:31:54 | [statengine](https://crates.io/crates/statengine) | 0.0.1 | 0 | Single-crate facade for the statengine state machine library |
+| 2026-12-10 19:32:00 | [hasard-aht10](https://crates.io/crates/hasard-aht10) | 0.1.1 | 0 | Async no_std AHT10 temperature and humidity driver for RISC-V (Hasard) or Embas… |
+| 2026-12-10 19:32:00 | [danmaku-kit](https://crates.io/crates/danmaku-kit) | 0.1.0 | 0 | 可供桌面与服务端复用的弹幕事件模型与 Bilibili 协议解析 |
+| 2026-12-10 19:32:24 | [ucumber](https://crates.io/crates/ucumber) | 0.1.0 | 0 | Units of the Unified Code for Units of Measure, parsed by a published grammar. |
+| 2026-12-10 19:32:24 | [katana-render-mathjax](https://crates.io/crates/katana-render-mathjax) | 0.4.26 | 0 | KatanA MathJax rendering engine. |
+| 2026-12-10 19:33:56 | [hyprrust-bar](https://crates.io/crates/hyprrust-bar) | 0.2.0 | 0 | A small, resource-conscious Wayland status bar for Hyprland |
+| 2026-12-10 19:34:19 | [topnet-core](https://crates.io/crates/topnet-core) | 0.1.0 | 0 | The topnet estate model: schema, validation, provider traits and the compiler t… |
+| 2026-12-10 19:34:23 | [topnet-secrets](https://crates.io/crates/topnet-secrets) | 0.1.0 | 0 | Secret resolvers for topnet: 1Password through the op CLI, and an in-memory fak… |
+| 2026-12-10 19:34:25 | [topnet-providers](https://crates.io/crates/topnet-providers) | 0.1.0 | 0 | Transports and ingress appliers for topnet: run commands and write files on hos… |
+| 2026-12-10 19:34:34 | [topnet](https://crates.io/crates/topnet) | 0.1.0 | 0 | Declare services, routes and private edges once; render and apply them to your… |
+| 2026-12-10 19:34:56 | [quip-tui](https://crates.io/crates/quip-tui) | 0.1.0 | 0 | Terminal interface for the Quip coding agent |
+| 2026-12-10 19:36:29 | [yc-sdk-baremetal](https://crates.io/crates/yc-sdk-baremetal) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: baremetal |
+| 2026-12-10 19:36:33 | [polaroid_run](https://crates.io/crates/polaroid_run) | 0.1.0 | 0 | Running a checked pipeline: the only code that writes, replaces or deletes a pi… |
+| 2026-12-10 19:39:17 | [glowberry](https://crates.io/crates/glowberry) | 0.0.0 | 0 | Glowberry, a low-RAM Minecraft Java Edition server written in Rust. This releas… |
+| 2026-12-10 19:41:00 | [emu198x-machine-nintendo-snes-ntsc](https://crates.io/crates/emu198x-machine-nintendo-snes-ntsc) | 0.53.3 | 0 | Fixed NTSC Super NES regional configuration |
+| 2026-12-10 19:41:05 | [emu198x-machine-nintendo-snes-pal](https://crates.io/crates/emu198x-machine-nintendo-snes-pal) | 0.53.3 | 0 | Fixed PAL Super NES regional configuration |
+| 2026-12-10 19:41:23 | [emu198x-runtime-nintendo-snes](https://crates.io/crates/emu198x-runtime-nintendo-snes) | 0.53.3 | 0 | Super NES / Super Famicom machine profiles, runtime, snapshot, input and query… |
+| 2026-12-10 19:41:32 | [emu198x-common-sega-sg-1000](https://crates.io/crates/emu198x-common-sega-sg-1000) | 0.53.3 | 0 | Sega SG-1000 machine wiring — Z80 + TMS9918A + SN76489A |
+| 2026-12-10 19:41:38 | [unsaid-core](https://crates.io/crates/unsaid-core) | 0.1.0 | 0 | Unsaid core: types, strict encoding, normalization, KDF, transcript, Schnorr pr… |
+| 2026-12-10 19:41:38 | [unsaid-opaque](https://crates.io/crates/unsaid-opaque) | 0.1.0 | 0 | Unsaid OPAQUE mode: a thin wrapper around opaque-ke. |
+| 2026-12-10 19:41:40 | [unsaid-server](https://crates.io/crates/unsaid-server) | 0.1.0 | 0 | Unsaid server state machine and storage/rate-limit/clock traits. |
+| 2026-12-10 19:44:57 | [quip-cli](https://crates.io/crates/quip-cli) | 0.1.0 | 0 | A local coding agent with daemon-owned chats, persistent goals and coordinated… |
+| 2026-12-10 19:45:10 | [meridian-config-derive](https://crates.io/crates/meridian-config-derive) | 0.1.0 | 0 | Derives what each key of a Meridian settings group holds, says and allows |
+| 2026-12-10 19:45:11 | [meridian-dirs](https://crates.io/crates/meridian-dirs) | 0.1.0 | 0 | The user's and the system's base directories, as the XDG base directory specifi… |
+| 2026-12-10 19:45:12 | [meridian-motion](https://crates.io/crates/meridian-motion) | 0.1.0 | 0 | The springs everything in Meridian moves on |
+| 2026-12-10 19:45:12 | [meridian-network](https://crates.io/crates/meridian-network) | 0.1.0 | 0 | Whether the network reaches beyond this machine, from the kernel's routing table |
+| 2026-12-10 19:45:13 | [meridian-pipewire](https://crates.io/crates/meridian-pipewire) | 0.1.0 | 0 | Shared PipeWire card model, pod, and F32LE audio stream helpers |
+| 2026-12-10 19:46:36 | [yc-sdk-audittrails](https://crates.io/crates/yc-sdk-audittrails) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: audittrails |
+| 2026-12-10 19:47:14 | [polaroid_builtins](https://crates.io/crates/polaroid_builtins) | 0.1.0 | 0 | The built-ins polaroid ships with: its blocks, the methods of an expression, Py… |
+| 2026-12-10 19:49:50 | [ironbgp-client](https://crates.io/crates/ironbgp-client) | 0.2.0 | 0 | gRPC client library for the ironbgp BGP daemon management API |
+| 2026-12-10 19:51:25 | [graphe](https://crates.io/crates/graphe) | 0.1.0 | 0 | Marquee-flavoured markdown: markdown source in, a rich event stream and a style… |
+| 2026-12-10 19:51:40 | [emu198x-machine-sega-sg-1000-ii-ntsc](https://crates.io/crates/emu198x-machine-sega-sg-1000-ii-ntsc) | 0.53.3 | 0 | Fixed sega-sg-1000-ii-ntsc board configuration |
+| 2026-12-10 19:55:52 | [yc-sdk-mdb](https://crates.io/crates/yc-sdk-mdb) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: mdb |
+| 2026-12-10 19:56:14 | [intellect-macros](https://crates.io/crates/intellect-macros) | 0.0.5 | 0 | The #[tool] attribute of the intellect crate. |
+| 2026-12-10 19:57:58 | [polaroid_chain](https://crates.io/crates/polaroid_chain) | 0.1.0 | 0 | An expression as a chain of calls: read, written on one line, and changed call… |
+| 2026-12-10 19:58:03 | [polaroid_edit](https://crates.io/crates/polaroid_edit) | 0.1.0 | 0 | Edits of a pipeline file as data: one enum, made whole on a copy of the file or… |
+| 2026-12-10 20:01:25 | [sbpl](https://crates.io/crates/sbpl) | 0.1.1 | 0 | Lossless lexer, CST, operation model and linter for Apple Sandbox Profile Langu… |
+| 2026-12-10 20:01:28 | [sbpl-cli](https://crates.io/crates/sbpl-cli) | 0.1.1 | 0 | Command-line interface for the sbpl toolkit |
+| 2026-12-10 20:01:46 | [emu198x-machine-sega-sg-1000-ntsc](https://crates.io/crates/emu198x-machine-sega-sg-1000-ntsc) | 0.53.3 | 0 | Fixed sega-sg-1000-ntsc board configuration |
+| 2026-12-10 20:02:55 | [borer-cli](https://crates.io/crates/borer-cli) | 0.7.0 | 0 | Trojan / Hysteria 2 proxy client and server built on borer-core |
+| 2026-12-10 20:05:59 | [yc-sdk-logging](https://crates.io/crates/yc-sdk-logging) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: logging |
+| 2026-12-10 20:07:24 | [kdx-formats](https://crates.io/crates/kdx-formats) | 0.0.0 | 0 | Placeholder for the kdx project, a Rust implementation of the Haxial KDX protoc… |
+| 2026-12-10 20:08:45 | [polaroid_form](https://crates.io/crates/polaroid_form) | 0.1.0 | 0 | A form as data, made from a schema and a value; and how a number is read and wr… |
+| 2026-12-10 20:10:36 | [android-tools-mcp](https://crates.io/crates/android-tools-mcp) | 1.0.4 | 0 | MCP server exposing android-tools checks to AI agents |
+| 2026-12-10 20:11:52 | [emu198x-machine-sega-sg-1000-pal](https://crates.io/crates/emu198x-machine-sega-sg-1000-pal) | 0.53.3 | 0 | Fixed sega-sg-1000-pal board configuration |
+| 2026-12-10 20:12:21 | [hybrid-search](https://crates.io/crates/hybrid-search) | 0.3.0 | 0 | Hybrid search in pure Rust: BM25 keyword search and cosine vector search fused… |
+| 2026-12-10 20:16:07 | [yc-sdk-loadtesting](https://crates.io/crates/yc-sdk-loadtesting) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: loadtesting |
+| 2026-12-10 20:17:44 | [armour-dyn](https://crates.io/crates/armour-dyn) | 0.1.0 | 0 | Validated runtime schemas, ordered keys, and Rapira value codecs |
+| 2026-12-10 20:19:25 | [polaroid_session](https://crates.io/crates/polaroid_session) | 0.1.0 | 0 | The editor's session: the rows of the file's kept frames, kept between edits wh… |
 
 ## Data source
 
