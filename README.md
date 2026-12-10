@@ -8,73 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 15:20 UTC
+## Latest list — 2026-12-10 16:20 UTC
 
-New crates published between 2026-12-10 14:21 UTC and 2026-12-10 15:20 UTC.
+New crates published between 2026-12-10 15:20 UTC and 2026-12-10 16:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T15-20-59-265388Z.csv)
+[Full CSV](data/new-crates-2026-12-10T16-20-17-540246Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-10 14:22:05 | [lizo](https://crates.io/crates/lizo) | 0.0.1 | 0 | Name reservation for the Lizo layout engine (implementation lands in 0.1.0) |
-| 2026-12-10 14:22:51 | [specbreak](https://crates.io/crates/specbreak) | 0.1.0 | 0 | A jailbreak for formal specifications: pay a rival model to ship a wrong Rust p… |
-| 2026-12-10 14:25:05 | [agalma](https://crates.io/crates/agalma) | 0.1.0 | 0 | Theming vocabulary and theme structures for data visualization: lengths, palett… |
-| 2026-12-10 14:25:43 | [yawn-bits-derive](https://crates.io/crates/yawn-bits-derive) | 0.2.0 | 0 | The derive of yawn-bits |
-| 2026-12-10 14:25:45 | [yawn-split](https://crates.io/crates/yawn-split) | 0.2.0 | 0 | Splits a linked wasm module into a main module and lazily loaded route modules |
-| 2026-12-10 14:25:46 | [yawn-bits](https://crates.io/crates/yawn-bits) | 0.2.0 | 0 | Yawn's binary wire format: positional, bounded, versioned by a type hash |
-| 2026-12-10 14:25:50 | [borax-core](https://crates.io/crates/borax-core) | 0.1.0 | 0 | Consensus rules for the Borax proof-of-stake chain: transactions, blocks, state… |
-| 2026-12-10 14:26:20 | [borax-network](https://crates.io/crates/borax-network) | 0.1.0 | 0 | Wire protocol and network transports (libp2p, iroh, and a small embedded libp2p… |
-| 2026-12-10 14:26:24 | [tauri-plugin-tukagu](https://crates.io/crates/tauri-plugin-tukagu) | 0.2.0 | 0 | Tauri 2 plugin for Tukagu desktop licensing, activation, and EULA acceptance |
-| 2026-12-10 14:26:32 | [borax-node](https://crates.io/crates/borax-node) | 0.1.0 | 0 | Transport- and storage-agnostic node engine for the Borax proof-of-stake chain:… |
-| 2026-12-10 14:26:33 | [yc-sdk-datacatalog](https://crates.io/crates/yc-sdk-datacatalog) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: datacatalog |
-| 2026-12-10 14:28:17 | [sabr](https://crates.io/crates/sabr) | 0.1.0 | 0 | Sans-IO client for YouTube's SABR streaming protocol and its UMP framing |
-| 2026-12-10 14:28:23 | [rules-chess](https://crates.io/crates/rules-chess) | 0.1.0 | 0 | The rules of chess and its Variants: chess960, shatranj, chaturanga, king of th… |
-| 2026-12-10 14:28:26 | [rules-draughts](https://crates.io/crates/rules-draughts) | 0.1.0 | 0 | Draughts and checkers. International 10x10 first; the 8x8 Variants fall out as… |
-| 2026-12-10 14:28:30 | [rules-go](https://crates.io/crates/rules-go) | 0.1.0 | 0 | Go on 9x9, 13x13 and 19x19, with groups, liberties, ko and scoring. |
-| 2026-12-10 14:28:33 | [rules-shogi](https://crates.io/crates/rules-shogi) | 0.1.0 | 0 | Shogi. Captured pieces change sides and come back, which no other Game family h… |
-| 2026-12-10 14:28:37 | [rules-xiangqi](https://crates.io/crates/rules-xiangqi) | 0.1.0 | 0 | Xiangqi and janggi: the river, the palaces and the cannon. |
-| 2026-12-10 14:29:14 | [velt-kit](https://crates.io/crates/velt-kit) | 0.2.0 | 0 | Velt Kit – optionale shadcn/ui-Komponenten: Toasts, Menüs, Combobox, Datepicker… |
-| 2026-12-10 14:30:20 | [tachyon_server](https://crates.io/crates/tachyon_server) | 0.2.0 | 0 | HTTP/1.1 server on io_uring: one ring per core, stable Rust, nothing left on th… |
-| 2026-12-10 14:30:46 | [tauri-plugin-update-flow](https://crates.io/crates/tauri-plugin-update-flow) | 0.1.0 | 0 | Update flow for Tauri v2 desktop apps: exit gate and release helpers. |
-| 2026-12-10 14:31:33 | [lizo-layout](https://crates.io/crates/lizo-layout) | 0.0.1 | 0 | Name reservation for the Lizo layout engine (implementation lands in 0.1.0) |
-| 2026-12-10 14:31:33 | [emu198x-machine-nintendo-game-boy](https://crates.io/crates/emu198x-machine-nintendo-game-boy) | 0.53.3 | 0 | Fixed Dmg Game Boy execution board |
-| 2026-12-10 14:33:27 | [tamdae-system-cleaner](https://crates.io/crates/tamdae-system-cleaner) | 0.1.1 | 0 | Recursive Linux system cleanup: package caches, build artifacts, editor caches,… |
-| 2026-12-10 14:34:29 | [rcrom](https://crates.io/crates/rcrom) | 0.6.5 | 0 | Inspect and fix Mega Drive, PC Engine, NES and Super Nintendo ROM images (retro… |
-| 2026-12-10 14:36:41 | [yc-sdk-connectionmanager](https://crates.io/crates/yc-sdk-connectionmanager) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: connectionmanager |
-| 2026-12-10 14:37:58 | [spline-approx](https://crates.io/crates/spline-approx) | 0.2.1 | 0 | B-spline approximations |
-| 2026-12-10 14:38:11 | [gpui-kinetic](https://crates.io/crates/gpui-kinetic) | 0.1.0 | 0 | Springs, entrances and stagger for GPUI, with a global motion speed factor |
-| 2026-12-10 14:38:29 | [bragd-gamefiles](https://crates.io/crates/bragd-gamefiles) | 0.1.0 | 0 | Readers for board-game files (PGN, SCID, ChessBase, Polyglot books, SGF, KIF an… |
-| 2026-12-10 14:39:09 | [mild-auth](https://crates.io/crates/mild-auth) | 0.1.0 | 0 | Authentication and authorization for axum apps: sign-in, organizations, roles,… |
-| 2026-12-10 14:40:00 | [shorguard](https://crates.io/crates/shorguard) | 0.1.0 | 0 | Classify Bitcoin outputs by public-key exposure using the draft BIP-362 levels… |
-| 2026-12-10 14:40:24 | [velt-shell](https://crates.io/crates/velt-shell) | 0.2.0 | 0 | Velt shell: native window, event loop, frame pacing, headless snapshots |
-| 2026-12-10 14:41:40 | [emu198x-machine-nintendo-game-boy-advance](https://crates.io/crates/emu198x-machine-nintendo-game-boy-advance) | 0.53.3 | 0 | Fixed Agb Game Boy execution board |
-| 2026-12-10 14:42:18 | [vxl-trials](https://crates.io/crates/vxl-trials) | 0.1.0 | 0 | The voxel-modeling trial harness behind vxl's dev commands. |
-| 2026-12-10 14:43:00 | [tyt-release](https://crates.io/crates/tyt-release) | 0.1.0 | 0 | Releases the named tyt workspace crates and only the workspace crates they need. |
-| 2026-12-10 14:43:19 | [tyt-dev](https://crates.io/crates/tyt-dev) | 0.1.0 | 0 | The commands for working on the tyt repository: scaffolding, releases, git hook… |
-| 2026-12-10 14:45:48 | [yc-sdk-cloudrouter](https://crates.io/crates/yc-sdk-cloudrouter) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: cloudrouter |
-| 2026-12-10 14:47:53 | [cartesius](https://crates.io/crates/cartesius) | 0.2.1 | 0 | A plotting library for Rust, providing a simple grid layout for various 2D and… |
-| 2026-12-10 14:49:39 | [clash-royale-api-rust](https://crates.io/crates/clash-royale-api-rust) | 0.1.0 | 0 | An unofficial async Rust client for the official Clash Royale API, designed for… |
-| 2026-12-10 14:51:00 | [velt-testing](https://crates.io/crates/velt-testing) | 0.2.0 | 0 | UI tests for Velt apps with plain `cargo test`: headless TestApp, clicks, keys,… |
-| 2026-12-10 14:51:14 | [chromarotor_rust](https://crates.io/crates/chromarotor_rust) | 0.0.1 | 0 | An experimental RGB rotor cipher for learning purposes. |
-| 2026-12-10 14:51:47 | [emu198x-machine-nintendo-game-boy-color](https://crates.io/crates/emu198x-machine-nintendo-game-boy-color) | 0.53.3 | 0 | Fixed Cgb Game Boy execution board |
-| 2026-12-10 14:54:17 | [speedyspec-wp-list-tables-contracts](https://crates.io/crates/speedyspec-wp-list-tables-contracts) | 0.1.0 | 0 | WordPress's classic admin list tables as a contract: the screen entry, isolated… |
-| 2026-12-10 14:54:18 | [speedyspec-wp-dashboard-contracts](https://crates.io/crates/speedyspec-wp-dashboard-contracts) | 0.1.0 | 0 | WordPress's classic dashboard as contracts: the dashboard setup and meta boxes,… |
-| 2026-12-10 14:54:20 | [speedyspec-wp-comments-contracts](https://crates.io/crates/speedyspec-wp-comments-contracts) | 0.1.0 | 0 | WordPress's comments as contracts: comment reads, comment writes and the commen… |
-| 2026-12-10 14:54:22 | [speedyspec-wp-links-contracts](https://crates.io/crates/speedyspec-wp-links-contracts) | 0.1.0 | 0 | WordPress's link manager as contracts: bookmark reads and bookmark writes the a… |
-| 2026-12-10 14:55:57 | [yc-sdk-cloudapps](https://crates.io/crates/yc-sdk-cloudapps) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: cloudapps |
-| 2026-12-10 14:58:01 | [kisya_edbt_derive](https://crates.io/crates/kisya_edbt_derive) | 0.2.0 | 0 | Derive macros for kisya_edbt |
-| 2026-12-10 15:01:10 | [velt](https://crates.io/crates/velt) | 0.2.0 | 0 | Velt – a GPU-native desktop UI framework in pure Rust. No WebView, no JS, 120+… |
-| 2026-12-10 15:01:55 | [emu198x-machine-nintendo-game-boy-pocket](https://crates.io/crates/emu198x-machine-nintendo-game-boy-pocket) | 0.53.3 | 0 | Fixed Mgb Game Boy execution board |
-| 2026-12-10 15:04:57 | [stratum-local](https://crates.io/crates/stratum-local) | 0.3.0 | 0 | Zero-allocation no_std implementation of the Stratum Local mining protocol |
-| 2026-12-10 15:05:12 | [barkus-core](https://crates.io/crates/barkus-core) | 0.1.0 | 0 | Core grammar IR, fixed-width decision tape codec, and structure-aware mutation… |
-| 2026-12-10 15:05:31 | [barkus-parser-common](https://crates.io/crates/barkus-parser-common) | 0.1.0 | 0 | Shared tokenization and IR-building utilities for Barkus grammar frontends |
-| 2026-12-10 15:05:50 | [barkus-ebnf](https://crates.io/crates/barkus-ebnf) | 0.1.0 | 0 | EBNF grammar frontend for Barkus |
-| 2026-12-10 15:06:05 | [yc-sdk-cic](https://crates.io/crates/yc-sdk-cic) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: cic |
-| 2026-12-10 15:08:51 | [bcs60](https://crates.io/crates/bcs60) | 0.1.0 | 0 | Exact base-60 rationals with the honesty bit (BALANCED38 number-system family). |
-| 2026-12-10 15:12:02 | [emu198x-machine-nintendo-super-game-boy](https://crates.io/crates/emu198x-machine-nintendo-super-game-boy) | 0.53.3 | 0 | Fixed Sgb Game Boy execution board |
-| 2026-12-10 15:15:43 | [windows-kill](https://crates.io/crates/windows-kill) | 4.0.0-beta.8 | 0 | Send Ctrl+C, Ctrl+Break, close and other signals to Windows processes, one proc… |
-| 2026-12-10 15:16:13 | [yc-sdk-cdn](https://crates.io/crates/yc-sdk-cdn) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: cdn |
-| 2026-12-10 15:18:57 | [miautar](https://crates.io/crates/miautar) | 0.1.0 | 0 | Deterministic cat avatars from any name |
+| 2026-12-10 15:22:09 | [emu198x-machine-nintendo-super-game-boy-2](https://crates.io/crates/emu198x-machine-nintendo-super-game-boy-2) | 0.53.3 | 0 | Fixed Sgb2 Game Boy execution board |
+| 2026-12-10 15:26:21 | [yc-sdk-backup](https://crates.io/crates/yc-sdk-backup) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: backup |
+| 2026-12-10 15:32:24 | [binbun-mcp](https://crates.io/crates/binbun-mcp) | 0.2.0 | 0 | A code-mode MCP server for an agent: Python run in a persistent interpreter and… |
+| 2026-12-10 15:32:27 | [emu198x-runtime-nintendo-game-boy](https://crates.io/crates/emu198x-runtime-nintendo-game-boy) | 0.53.3 | 0 | Nintendo Game Boy family runtime over concrete board owners |
+| 2026-12-10 15:32:42 | [binbun-debugger](https://crates.io/crates/binbun-debugger) | 0.2.0 | 0 | binbun's debugger: programs run under gdbserver through GDB's Remote Serial Pro… |
+| 2026-12-10 15:33:18 | [wirebench-unkernel](https://crates.io/crates/wirebench-unkernel) | 0.1.1 | 0 | Patched unkernel-rs runtime (Linux 7.x on WebAssembly via Wasmtime) with NetDev… |
+| 2026-12-10 15:33:39 | [wirebench](https://crates.io/crates/wirebench) | 0.1.1 | 0 | Test unmodified Rust network binaries across real Linux 7.x micro-VMs with prog… |
+| 2026-12-10 15:33:54 | [cargo-wirebench](https://crates.io/crates/cargo-wirebench) | 0.1.1 | 0 | Cargo subcommand and test lab utilities for wirebench (real Linux 7.x network f… |
+| 2026-12-10 15:35:53 | [cpui-desktop](https://crates.io/crates/cpui-desktop) | 0.2.1 | 0 | What a desktop program gets from the system, for CPUI applications: keeping to… |
+| 2026-12-10 15:36:17 | [hs-utils](https://crates.io/crates/hs-utils) | 0.47.0 | 0 | Shared foundation for Rust backend services: config loading, Postgres, actix-we… |
+| 2026-12-10 15:36:30 | [yc-sdk-apploadbalancer](https://crates.io/crates/yc-sdk-apploadbalancer) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: apploadbalancer |
+| 2026-12-10 15:36:54 | [fyrqo-macros](https://crates.io/crates/fyrqo-macros) | 0.7.1 | 0 | Macros for Fyrqo: #[fyrqo::export] makes a Rust function callable from TypeScri… |
+| 2026-12-10 15:36:58 | [fyrqo](https://crates.io/crates/fyrqo) | 0.7.1 | 0 | Fyrqo for Rust: routing, loaders, actions, API routes and server rendering, on… |
+| 2026-12-10 15:37:01 | [fyrqo-server](https://crates.io/crates/fyrqo-server) | 0.7.1 | 0 | Fyrqo Server for Rust: runs a Fyrqo app (or any fetch handler) natively with st… |
+| 2026-12-10 15:37:03 | [fyrqo-worker](https://crates.io/crates/fyrqo-worker) | 0.7.1 | 0 | Runs a Fyrqo app (pages, API, realtime over SSE) as a Cloudflare Rust Worker: p… |
+| 2026-12-10 15:37:06 | [fyrqo-tauri](https://crates.io/crates/fyrqo-tauri) | 0.7.1 | 0 | Serves a Fyrqo app inside a Tauri 2 app: a custom-protocol responder and an in-… |
+| 2026-12-10 15:41:06 | [workgroup](https://crates.io/crates/workgroup) | 0.1.0 | 0 | Shared workgroup configuration and scratch memory for WESL compute shaders |
+| 2026-12-10 15:42:38 | [emu198x-nintendo-nes-cartridge](https://crates.io/crates/emu198x-nintendo-nes-cartridge) | 0.53.3 | 0 | NES cartridge boards: the mapper trait, the supported mapper boards and loading… |
+| 2026-12-10 15:46:38 | [yc-sdk-maintenance](https://crates.io/crates/yc-sdk-maintenance) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: maintenance |
+| 2026-12-10 15:50:47 | [eling](https://crates.io/crates/eling) | 0.6.1 | 0 | Local-first, low-infra high-recall AI memory engine and Antigravity plugin |
+| 2026-12-10 15:52:51 | [emu198x-common-nintendo-nes](https://crates.io/crates/emu198x-common-nintendo-nes) | 0.53.3 | 0 | Shared NES machine wiring — master-clock-driven tick loop, PPU every dot, CPU e… |
+| 2026-12-10 15:53:03 | [harn](https://crates.io/crates/harn) | 2.3.0 | 0 | Ultra-light coding agent: one shell tool, editable context and a meter by defau… |
+| 2026-12-10 15:55:46 | [yc-sdk-ai](https://crates.io/crates/yc-sdk-ai) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: ai |
+| 2026-12-10 15:56:11 | [cute-rs](https://crates.io/crates/cute-rs) | 0.1.0 | 0 | A CuTe-style GPU kernel DSL for Rust: layout algebra, tensors, copy/MMA atoms,… |
+| 2026-12-10 15:56:50 | [dotdot-bridge](https://crates.io/crates/dotdot-bridge) | 0.1.1 | 0 | Turn a 2nd-gen Amazon Echo Dot (postmarketOS/Nura) into a Wi-Fi voice satellite… |
+| 2026-12-10 16:00:10 | [meson-build](https://crates.io/crates/meson-build) | 0.1.0 | 0 | A build dependency for running the Meson build tool to compile a native library. |
+| 2026-12-10 16:00:22 | [katana-svg-engine](https://crates.io/crates/katana-svg-engine) | 0.4.26 | 0 | SVG parsing, font selection, and rasterization for KatanA. |
+| 2026-12-10 16:00:41 | [katana-diagram-bridge](https://crates.io/crates/katana-diagram-bridge) | 0.1.0 | 0 | KatanA V8, SVG, geometry, and font bindings for diagram renderers. |
+| 2026-12-10 16:02:03 | [rori-mc](https://crates.io/crates/rori-mc) | 0.4.0 | 0 | A highly multithreaded tool for deleting inactive chunks or regions in Minecraf… |
+| 2026-12-10 16:03:01 | [emu198x-machine-nintendo-nes-ntsc](https://crates.io/crates/emu198x-machine-nintendo-nes-ntsc) | 0.53.3 | 0 | Fixed Nintendo NES NTSC board over shared wiring |
+| 2026-12-10 16:06:05 | [yc-sdk-adviser](https://crates.io/crates/yc-sdk-adviser) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: adviser |
+| 2026-12-10 16:07:06 | [bm25-index](https://crates.io/crates/bm25-index) | 0.1.0 | 0 | A persistent, CJK-aware BM25 index for Rust |
+| 2026-12-10 16:07:18 | [auric-code-snippet-build](https://crates.io/crates/auric-code-snippet-build) | 0.8.5 | 0 | Codegen for the Code Snippet addon for the Ember-inspired Auric SPA framework |
+| 2026-12-10 16:07:28 | [auric-code-snippet](https://crates.io/crates/auric-code-snippet) | 0.8.5 | 0 | Code snippet addon for the Ember-inspired Auric SPA framework |
+| 2026-12-10 16:07:57 | [netlatch-ip](https://crates.io/crates/netlatch-ip) | 0.1.0 | 0 | Deterministic IANA special-purpose IPv4/IPv6 and CIDR SSRF classification (no_s… |
+| 2026-12-10 16:08:20 | [rex-rs](https://crates.io/crates/rex-rs) | 0.1.0 | 0 | A client for the Rex server API: typed methods and events, terminal streams, fi… |
+| 2026-12-10 16:08:29 | [netlatch](https://crates.io/crates/netlatch) | 0.1.0 | 0 | Fail-closed SSRF protection, strict HTTP(S) URL parsing, and DNS-pinned TCP/HTT… |
+| 2026-12-10 16:08:34 | [jsonlatch](https://crates.io/crates/jsonlatch) | 0.1.0 | 0 | Strict RFC 8259 JSON parser, zero-DOM SWAR JsonTape, and RFC 8785 JCS canonical… |
+| 2026-12-10 16:08:37 | [latticelatch](https://crates.io/crates/latticelatch) | 0.1.0 | 0 | Fail-closed monotonic policy lattice evaluator with structured diagnostics (no_… |
+| 2026-12-10 16:10:04 | [ratewise](https://crates.io/crates/ratewise) | 0.1.0 | 0 | A polite HTTP client for Rust: per-host rate limits that wait instead of failin… |
+| 2026-12-10 16:12:47 | [robokassa](https://crates.io/crates/robokassa) | 0.1.0 | 0 | Typed Rust SDK for Robokassa payments and notifications |
+| 2026-12-10 16:12:54 | [subwatch](https://crates.io/crates/subwatch) | 0.1.0 | 0 | Get told once when a new subdomain of a domain you watch appears in Certificate… |
+| 2026-12-10 16:13:07 | [emu198x-machine-nintendo-nes-pal](https://crates.io/crates/emu198x-machine-nintendo-nes-pal) | 0.53.3 | 0 | Fixed Nintendo NES PAL board over shared wiring |
+| 2026-12-10 16:14:03 | [walzer](https://crates.io/crates/walzer) | 0.1.0 | 0 | Sample-accurate renderer for Walzer scores, with a C ABI and an optional Firewh… |
+| 2026-12-10 16:14:09 | [oxblade-string](https://crates.io/crates/oxblade-string) | 0.1.1 | 0 | Rust port of wpb/string-blade-compiler: render Blade templates held in strings… |
+| 2026-12-10 16:14:11 | [conan-kademlia](https://crates.io/crates/conan-kademlia) | 2.2.1 | 0 | Conan Library for Partitioning |
+| 2026-12-10 16:14:44 | [nelroot](https://crates.io/crates/nelroot) | 0.1.1 | 0 | Independent Linux execution and virtualization engine |
+| 2026-12-10 16:16:13 | [yc-sdk-access](https://crates.io/crates/yc-sdk-access) | 0.1.0-rc.0 | 0 | Yandex Cloud SDK for Rust: access |
+| 2026-12-10 16:16:49 | [re_tls](https://crates.io/crates/re_tls) | 0.46.0 | 0 | Installs the default TLS crypto provider for Rerun processes |
+| 2026-12-10 16:17:25 | [re_tcp](https://crates.io/crates/re_tcp) | 0.46.0 | 0 | Helpers for TCP servers. |
+| 2026-12-10 16:18:46 | [lasercraft-gpui-linux](https://crates.io/crates/lasercraft-gpui-linux) | 0.3.8 | 0 | Lasercraft's patched fork of gpui-pre-linux (Zed's `gpui_linux` crate, gpui-pre… |
 
 ## Data source
 

@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T15:22:09.336808Z,emu198x-machine-nintendo-super-game-boy-2,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Fixed Sgb2 Game Boy execution board
+2026-12-10T15:26:21.446773Z,yc-sdk-backup,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: backup
+2026-12-10T15:32:24.989921Z,binbun-mcp,0.2.0,0,0,https://github.com/dmaivel/binbun,"A code-mode MCP server for an agent: Python run in a persistent interpreter and its API described, as `binbun mcp` serves binbun's."
+2026-12-10T15:32:27.175819Z,emu198x-runtime-nintendo-game-boy,0.53.3,0,0,https://github.com/emu198x/nintendo-game-boy,Nintendo Game Boy family runtime over concrete board owners
+2026-12-10T15:32:42.789704Z,binbun-debugger,0.2.0,0,0,https://github.com/dmaivel/binbun,"binbun's debugger: programs run under gdbserver through GDB's Remote Serial Protocol, their stops, registers and memory."
+2026-12-10T15:33:18.457038Z,wirebench-unkernel,0.1.1,0,0,https://github.com/conao3/rust-wirebench,Patched unkernel-rs runtime (Linux 7.x on WebAssembly via Wasmtime) with NetDeviceFactory and RamSnapshot::restore_with_config hooks for wirebench
+2026-12-10T15:33:39.301566Z,wirebench,0.1.1,0,0,https://github.com/conao3/rust-wirebench,"Test unmodified Rust network binaries across real Linux 7.x micro-VMs with programmable L2 fault injection inside cargo test (no sudo, no Docker)"
+2026-12-10T15:33:54.891691Z,cargo-wirebench,0.1.1,0,0,https://github.com/conao3/rust-wirebench,Cargo subcommand and test lab utilities for wirebench (real Linux 7.x network fault-injection lab inside cargo test)
+2026-12-10T15:35:53.602357Z,cpui-desktop,0.2.1,0,0,https://github.com/DEEIX-AI/cpui,"What a desktop program gets from the system, for CPUI applications: keeping to one running instance, and handing a second launch's arguments to the first."
+2026-12-10T15:36:17.337738Z,hs-utils,0.47.0,0,0,https://github.com/Hikari-Systems/hs-utils-rs,"Shared foundation for Rust backend services: config loading, Postgres, actix-web/axum servers and middleware, login sessions, OpenTelemetry traces and metrics, traced HTTP client."
+2026-12-10T15:36:30.004572Z,yc-sdk-apploadbalancer,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: apploadbalancer
+2026-12-10T15:36:54.013446Z,fyrqo-macros,0.7.1,0,0,https://github.com/fyrqo/fyrqo,"Macros for Fyrqo: #[fyrqo::export] makes a Rust function callable from TypeScript (Node-API, Wasm) and from compiled TS."
+2026-12-10T15:36:58.204086Z,fyrqo,0.7.1,0,0,https://github.com/fyrqo/fyrqo,"Fyrqo for Rust: routing, loaders, actions, API routes and server rendering, on any WinterTC-style host."
+2026-12-10T15:37:01.891967Z,fyrqo-server,0.7.1,0,0,https://github.com/fyrqo/fyrqo,"Fyrqo Server for Rust: runs a Fyrqo app (or any fetch handler) natively with static files, compression, limits, proxy support, health checks, logs and graceful shutdown."
+2026-12-10T15:37:03.410877Z,fyrqo-worker,0.7.1,0,0,https://github.com/fyrqo/fyrqo,"Runs a Fyrqo app (pages, API, realtime over SSE) as a Cloudflare Rust Worker: pure Wasm, no JS rendering."
+2026-12-10T15:37:06.776975Z,fyrqo-tauri,0.7.1,0,0,https://github.com/fyrqo/fyrqo,"Serves a Fyrqo app inside a Tauri 2 app: a custom-protocol responder and an in-process realtime bridge (no network, works offline)."
+2026-12-10T15:41:06.94985Z,workgroup,0.1.0,0,0,https://github.com/phayes/workgroup,Shared workgroup configuration and scratch memory for WESL compute shaders
+2026-12-10T15:42:38.497484Z,emu198x-nintendo-nes-cartridge,0.53.3,0,0,https://github.com/emu198x/nintendo-nes,"NES cartridge boards: the mapper trait, the supported mapper boards and loading them from an iNES / NES 2.0 file."
+2026-12-10T15:46:38.024615Z,yc-sdk-maintenance,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: maintenance
+2026-12-10T15:50:47.535372Z,eling,0.6.1,0,0,https://github.com/withabdul/eling,"Local-first, low-infra high-recall AI memory engine and Antigravity plugin"
+2026-12-10T15:52:51.632842Z,emu198x-common-nintendo-nes,0.53.3,0,0,https://github.com/emu198x/nintendo-nes,"Shared NES machine wiring — master-clock-driven tick loop, PPU every dot, CPU every 3rd dot. Ties the 2A03 CPU, 2C02 PPU, and cartridge mapper together with internal RAM, OAMDMA, and controller I/O."
+2026-12-10T15:53:03.070326Z,harn,2.3.0,0,0,https://github.com/maxgfr/harn,"Ultra-light coding agent: one shell tool, editable context and a meter by default, four tools on request, with compatible models, a ChatGPT plan or the official Claude Code CLI"
+2026-12-10T15:55:46.079763Z,yc-sdk-ai,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: ai
+2026-12-10T15:56:11.568935Z,cute-rs,0.1.0,0,0,https://github.com/HenryStewartCode/cute-rs,"A CuTe-style GPU kernel DSL for Rust: layout algebra, tensors, copy/MMA atoms, MLIR/PTX code generation and a checking CPU simulator."
+2026-12-10T15:56:50.039617Z,dotdot-bridge,0.1.1,0,0,https://github.com/buddyh/dotdot,Turn a 2nd-gen Amazon Echo Dot (postmarketOS/Nura) into a Wi-Fi voice satellite for ChatGPT Dot or any open voice AI stack
+2026-12-10T16:00:10.991114Z,meson-build,0.1.0,0,0,https://github.com/LeadRDRK/meson-build,A build dependency for running the Meson build tool to compile a native library.
+2026-12-10T16:00:22.491559Z,katana-svg-engine,0.4.26,0,0,https://github.com/HiroyukiFuruno/katana-svg-engine,"SVG parsing, font selection, and rasterization for KatanA."
+2026-12-10T16:00:41.236972Z,katana-diagram-bridge,0.1.0,0,0,https://github.com/HiroyukiFuruno/katana-svg-engine,"KatanA V8, SVG, geometry, and font bindings for diagram renderers."
+2026-12-10T16:02:03.262317Z,rori-mc,0.4.0,0,0,https://github.com/qtchaos/rori,"A highly multithreaded tool for deleting inactive chunks or regions in Minecraft worlds, focusing on performance and efficiency, designed to be used for large-scale world management."
+2026-12-10T16:03:01.57796Z,emu198x-machine-nintendo-nes-ntsc,0.53.3,0,0,https://github.com/emu198x/nintendo-nes,Fixed Nintendo NES NTSC board over shared wiring
+2026-12-10T16:06:05.921429Z,yc-sdk-adviser,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: adviser
+2026-12-10T16:07:06.662948Z,bm25-index,0.1.0,0,0,https://github.com/atliliw/bm25-index,"A persistent, CJK-aware BM25 index for Rust"
+2026-12-10T16:07:18.758166Z,auric-code-snippet-build,0.8.5,0,0,https://gitlab.com/megalithic-llc/auric-spa/auric.git,Codegen for the Code Snippet addon for the Ember-inspired Auric SPA framework
+2026-12-10T16:07:28.18584Z,auric-code-snippet,0.8.5,0,0,https://gitlab.com/megalithic-llc/auric-spa/auric.git,Code snippet addon for the Ember-inspired Auric SPA framework
+2026-12-10T16:07:57.62285Z,netlatch-ip,0.1.0,0,0,https://github.com/sektronium/netlatch,"Deterministic IANA special-purpose IPv4/IPv6 and CIDR SSRF classification (no_std, zero dependencies, Kani-verified)"
+2026-12-10T16:08:20.014766Z,rex-rs,0.1.0,0,0,https://github.com/captjt/rex-rs,"A client for the Rex server API: typed methods and events, terminal streams, file transfers and tunnels"
+2026-12-10T16:08:29.284988Z,netlatch,0.1.0,0,0,https://github.com/sektronium/netlatch,"Fail-closed SSRF protection, strict HTTP(S) URL parsing, and DNS-pinned TCP/HTTP resolution (anti-TOCTOU, zero async)"
+2026-12-10T16:08:34.417646Z,jsonlatch,0.1.0,0,0,https://github.com/sektronium/jsonlatch,"Strict RFC 8259 JSON parser, zero-DOM SWAR JsonTape, and RFC 8785 JCS canonicalization (0 unsafe, Kani-verified SWAR)"
+2026-12-10T16:08:37.483255Z,latticelatch,0.1.0,0,0,https://github.com/sektronium/latticelatch,"Fail-closed monotonic policy lattice evaluator with structured diagnostics (no_std, 0 deps, 0 unsafe, Kani-verified)"
+2026-12-10T16:10:04.789965Z,ratewise,0.1.0,0,0,https://github.com/webdomain0126/ratewise,"A polite HTTP client for Rust: per-host rate limits that wait instead of failing, Retry-After aware retries, and adaptive speed"
+2026-12-10T16:12:47.708986Z,robokassa,0.1.0,0,0,https://github.com/robokassa/sdk-rust,Typed Rust SDK for Robokassa payments and notifications
+2026-12-10T16:12:54.051751Z,subwatch,0.1.0,0,0,https://github.com/Brutus1066/subwatch,Get told once when a new subdomain of a domain you watch appears in Certificate Transparency logs.
+2026-12-10T16:13:07.776374Z,emu198x-machine-nintendo-nes-pal,0.53.3,0,0,https://github.com/emu198x/nintendo-nes,Fixed Nintendo NES PAL board over shared wiring
+2026-12-10T16:14:03.939435Z,walzer,0.1.0,0,0,https://github.com/DominikScholz/walzer,"Sample-accurate renderer for Walzer scores, with a C ABI and an optional Firewheel node"
+2026-12-10T16:14:09.049552Z,oxblade-string,0.1.1,0,0,https://github.com/bowerbird-si/oxblade-string,Rust port of wpb/string-blade-compiler: render Blade templates held in strings and in model fields (flynsarmy/db-blade-compiler) with oxblade.
+2026-12-10T16:14:11.647068Z,conan-kademlia,2.2.1,0,0,https://github.com/grishmadev/conan,Conan Library for Partitioning
+2026-12-10T16:14:44.621455Z,nelroot,0.1.1,0,0,https://github.com/Reaccionador2Jeje/NELRoot,Independent Linux execution and virtualization engine
+2026-12-10T16:16:13.96077Z,yc-sdk-access,0.1.0-rc.0,0,0,https://github.com/yc-sdk/rust,Yandex Cloud SDK for Rust: access
+2026-12-10T16:16:49.522732Z,re_tls,0.46.0,0,0,https://github.com/rerun-io/rerun,Installs the default TLS crypto provider for Rerun processes
+2026-12-10T16:17:25.580116Z,re_tcp,0.46.0,0,0,https://github.com/rerun-io/rerun,Helpers for TCP servers.
+2026-12-10T16:18:46.568084Z,lasercraft-gpui-linux,0.3.8,0,0,https://github.com/ricnewton/gpui-pre-linux,"Lasercraft's patched fork of gpui-pre-linux (Zed's `gpui_linux` crate, gpui-pre snapshot of zed@279fe07): verified clipboard transport, worker ceiling, XInput2 FP16.16 fix"
