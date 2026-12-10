@@ -1,0 +1,84 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T21:22:49.651045Z,nestrs-store-kit,0.1.0,0,0,https://github.com/nestrs/nest,"PostgreSQL and MySQL transactions, migrations and CLI for Nest Rust stores"
+2026-12-10T21:23:16.949522Z,emu198x-machine-commodore-pet-2001-320008,0.53.3,0,0,https://github.com/emu198x/commodore-pet,Original Commodore PET 2001 8 KiB assembly-320008 owner
+2026-12-10T21:23:47.061644Z,bise,0.1.0,0,0,https://github.com/Hyphonical/Bise,"Local, offline semantic search for images and video. Pure-Rust single binary on the Burn Flex backend."
+2026-12-10T21:28:22.220355Z,meridian-config,0.1.0,0,0,https://github.com/meridian-de/meridian,"Meridian's settings as TOML files: typed groups, locked writes, watching"
+2026-12-10T21:28:22.820271Z,meridian-i18n,0.1.0,0,0,https://github.com/meridian-de/meridian,Fluent message catalogs with POSIX locale lookup and English fallback
+2026-12-10T21:28:22.828623Z,cpcat,1.1.0,0,0,https://github.com/romishalom/cpcat,CopyCat: copy file contents to the clipboard from the terminal or the file manager
+2026-12-10T21:28:23.683569Z,meridian-icons,0.1.0,0,0,https://github.com/meridian-de/meridian,"Icons found in the session's icon theme, and the widgets' own drawn for Meridian"
+2026-12-10T21:28:24.193161Z,meridian-time,0.1.0,0,0,https://github.com/meridian-de/meridian,Dates and times as the session's locale writes them
+2026-12-10T21:28:24.911709Z,meridian-video,0.1.0,0,0,https://github.com/meridian-de/meridian,Frames of the Meridian compositor converted and encoded on the GPU through Vulkan Video
+2026-12-10T21:29:17.772725Z,duckdb-mtree,0.1.1,0,0,https://github.com/ctsrc/duckdb-mtree,Load an mtree(8) report losslessly into a DuckDB database
+2026-12-10T21:31:03.2668Z,glowberry-mod-api,0.0.0,0,0,https://github.com/glowberry-mc/glowberry,API for compiled Glowberry mods. This release only reserves the name.
+2026-12-10T21:31:55.155067Z,oxblade-capture,0.1.0,0,0,https://github.com/bowerbird-si/oxblade-capture,"Rust port of ryangjchandler/blade-capture-directive: `@capture` and `@endcapture` for oxblade, inline partials that a template stores in a variable and calls later with arguments. Community package,…"
+2026-12-10T21:32:06.32302Z,bald-input-cache-store,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:32:24.755038Z,bald-input-expansion-group,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:32:34.227057Z,bald-input-libsearch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:32:45.232498Z,bald-input-probe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:32:56.822996Z,bald-layout-builtin-step,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:33:24.03055Z,emu198x-machine-commodore-pet-2001n-32k,0.53.3,0,0,https://github.com/emu198x/commodore-pet,Fixed Commodore PET 2001n-32k board owner
+2026-12-10T21:33:32.321046Z,nestrs-nest-outbox,0.1.0,0,0,https://github.com/nestrs/nest,Reusable transactional outbox on PostgreSQL and MySQL
+2026-12-10T21:34:43.05744Z,aimer_accessibility,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_accessibility, a part of the Aimer UI framework."
+2026-12-10T21:34:46.835051Z,aimer_alloc,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_alloc, a part of the Aimer UI framework."
+2026-12-10T21:34:49.969435Z,aimer_color,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_color, a part of the Aimer UI framework."
+2026-12-10T21:34:53.081637Z,aimer_data_view,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Platform-neutral collection, table, and tree data-view models for Aimer"
+2026-12-10T21:34:57.444599Z,aimer_device,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_device, a part of the Aimer UI framework."
+2026-12-10T21:35:48.465547Z,wlk-abi,0.0.1,0,0,https://github.com/wasmerio/wasmer,"Guest-visible WASIX ABI: constants, errno values, flags and struct layouts"
+2026-12-10T21:35:49.17485Z,wlk-pages,0.0.1,0,0,https://github.com/wasmerio/wasmer,Host memory objects that several WASIX processes map at once
+2026-12-10T21:35:50.062599Z,wlk-host,0.0.1,0,0,https://github.com/wasmerio/wasmer,Host services required by the WASIX kernel
+2026-12-10T21:35:50.552438Z,wlk-wait,0.0.1,0,0,https://github.com/wasmerio/wasmer,"WASIX kernel readiness: poll masks, wait queues and poll tables"
+2026-12-10T21:35:51.24812Z,wlk-stdio-web,0.0.1,0,0,https://github.com/wasmerio/wasmer,Bounded browser stdio adapters for WASIX
+2026-12-10T21:38:56.551772Z,coral-spec,0.1.0-alpha.0,0,0,https://github.com/uw-syfi/coral,Implementation-independent specification and core domain types for Coral verified LLM serving
+2026-12-10T21:38:58.671598Z,coral-runtime,0.1.0-alpha.0,0,0,https://github.com/uw-syfi/coral,Composable verified runtime building blocks for Coral LLM serving engines
+2026-12-10T21:38:59.562757Z,coral-tcb,0.1.0-alpha.0,0,0,https://github.com/uw-syfi/coral,Audited HTTP and accelerator FFI trusted computing base (TCB) shells for Coral
+2026-12-10T21:39:00.483144Z,coral-serve,0.1.0-alpha.0,0,0,https://github.com/uw-syfi/coral,Reference extensible verified LLM serving engine built on Coral
+2026-12-10T21:39:02.902743Z,cargo-coral,0.1.0-alpha.0,0,0,https://github.com/uw-syfi/coral,Cargo subcommand for verifying and linting Coral verified LLM serving engines
+2026-12-10T21:40:08.854966Z,bald-layout-dyn-scan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:43:01.468207Z,aimer_ffi_utils,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_ffi_utils, a part of the Aimer UI framework."
+2026-12-10T21:43:31.342948Z,emu198x-machine-commodore-pet-4032,0.53.3,0,0,https://github.com/emu198x/commodore-pet,Fixed Commodore PET 4032 board owner
+2026-12-10T21:43:53.267978Z,nestrs-nest-idempotency,0.1.0,0,0,https://github.com/nestrs/nest,"HTTP, RPC and GraphQL idempotency with fenced storage for Nest Rust"
+2026-12-10T21:44:11.678555Z,wlk-syscalls,0.0.1,0,0,https://github.com/wasmerio/wasmer,"WASIX syscall trait, request types and layering"
+2026-12-10T21:45:22.297104Z,hasard-apds9960,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-apds9960,"Async no_std APDS-9960 gesture, proximity and color sensor driver for RISC-V (Hasard) or Embassy on ARM."
+2026-12-10T21:46:57.494291Z,rustolonia-nskia-sys,12.2.4,0,0,https://github.com/Devolutions/rustolonia,"NSkia's raw Rust bindings of Skia, with the static libnskia of the Rustolonia release, vendored for the Rustolonia core's Skia renderer"
+2026-12-10T21:47:02.677142Z,rustolonia-theme,12.2.4,0,0,https://github.com/Devolutions/rustolonia,"Theming for rustolonia-core: themes built from XAML resource dictionaries, control themes and styles, and the system accent palette"
+2026-12-10T21:47:04.346938Z,rustolonia-theme-fluent,12.2.4,0,0,https://github.com/Devolutions/rustolonia,"Avalonia's Fluent theme for rustolonia-core, loaded from Avalonia's own XAML"
+2026-12-10T21:47:04.6445Z,rustolonia-theme-simple,12.2.4,0,0,https://github.com/Devolutions/rustolonia,"Avalonia's Simple theme for rustolonia-core, loaded from Avalonia's own XAML"
+2026-12-10T21:48:55.052524Z,workos-workload-identity-gcp,0.1.0,0,0,https://github.com/workos/workos-rust,GCP metadata server identity token provider for WorkOS workload identity federation
+2026-12-10T21:50:09.844427Z,bald-layout-script-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T21:53:01.154308Z,aimer_form,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_form, a part of the Aimer UI framework."
+2026-12-10T21:53:01.843617Z,wlk-policy,0.0.1,0,0,https://github.com/wasmerio/wasmer,Placeholder for the WASIX syscall filtering layer; not implemented yet
+2026-12-10T21:53:37.372532Z,emu198x-machine-commodore-pet-8032,0.53.3,0,0,https://github.com/emu198x/commodore-pet,Fixed Commodore PET 8032 board owner
+2026-12-10T21:56:21.718976Z,bem-core,0.1.0,0,0,https://github.com/anilozdev/bem,Bit-exact deterministic core arithmetic: FMA contracts and fixed-topology reductions
+2026-12-10T21:56:54.468156Z,bem-elem,0.1.0,0,0,https://github.com/anilozdev/bem,Self-contained correctly-rounded transcendental functions (no host libm)
+2026-12-10T21:57:27.959408Z,bem-ffi,0.1.0,0,0,https://github.com/anilozdev/bem,C-ABI bridge for the BitExact-Math deterministic kernel
+2026-12-10T21:57:59.889968Z,bem-audit,0.1.0,0,0,https://github.com/anilozdev/bem,Static analyzer flagging non-deterministic floating-point patterns in Python sources
+2026-12-10T21:58:32.723986Z,bem-cli,0.1.0,0,0,https://github.com/anilozdev/bem,ULP diff reporter and adversarial vector generator
+2026-12-10T21:59:16.878048Z,workos-workload-identity-aws,0.1.0,0,0,https://github.com/workos/workos-rust,AWS STS identity token provider for WorkOS workload identity federation
+2026-12-10T22:00:03.407399Z,bald-layout-sequence,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T22:01:24.947576Z,nestrs-p2-adapters,0.1.0,0,0,https://github.com/nestrs/nest,"Core modules for the existing Nest Rust ORM, GraphQL and search integrations"
+2026-12-10T22:02:30.674042Z,wlk-record,0.0.1,0,0,https://github.com/wasmerio/wasmer,Placeholder for the WASIX syscall record and replay layer; not implemented yet
+2026-12-10T22:02:47.291975Z,workos-workload-identity-github-actions,0.1.0,0,0,https://github.com/workos/workos-rust,GitHub Actions identity token provider for WorkOS workload identity federation
+2026-12-10T22:03:03.63891Z,aimer_i18n,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Deterministic, platform-neutral localization contracts for Aimer"
+2026-12-10T22:03:34.812081Z,laravel-kafka-rs-macros,0.1.0,0,0,https://github.com/laravel-kafka/rust,The procedural macros of laravel-kafka-rs.
+2026-12-10T22:03:37.255692Z,laravel-kafka-rs,0.1.0,0,0,https://github.com/laravel-kafka/rust,Produce and consume Kafka messages in Laravel for Rust applications.
+2026-12-10T22:03:41.169892Z,lockwire-ai-ann-index,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:03:47.88084Z,lockwire-ai-cli,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:03:54.583807Z,lockwire-ai-demo,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:03:57.506732Z,emu198x-runtime-commodore-pet,0.53.3,0,0,https://github.com/emu198x/commodore-pet,Commodore PET family metadata and headless runtime wrapper
+2026-12-10T22:04:01.394273Z,lockwire-ai-demo-ca-acme-host,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:04:07.95832Z,lockwire-ai-demo-first-run,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:06:01.611912Z,cargo-laravel-mcp,0.1.0,0,0,https://github.com/KroderDev/laravel-mcp-kit,Source-first MCP scaffolding for Laravel Rust with shared bootstrap and independently scalable MCP processes
+2026-12-10T22:12:53.182624Z,bithead,0.0.1,0,0,https://github.com/valerio-vaccaro/bithead,"Bitcoin block-header sync over the P2P protocol, with a CLI and a desktop GUI"
+2026-12-10T22:13:03.955045Z,aimer_macro,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_macro, a part of the Aimer UI framework."
+2026-12-10T22:13:54.360317Z,wlk-trace,0.0.1,0,0,https://github.com/wasmerio/wasmer,WASIX syscall tracing layer
+2026-12-10T22:14:01.840015Z,lpcodec,0.1.0,0,0,https://github.com/OlliNiemitalo/LPCodec,"Formally verified, FPU-free multi-dimensional linear-predictive array chunk codec (LPCodec1)"
+2026-12-10T22:14:07.180452Z,emu198x-common-atari-800xl,0.53.3,0,0,https://github.com/emu198x/atari-800xl,Shared original Atari XL/XE wiring and state
+2026-12-10T22:14:14.862337Z,lockwire-ai-demo-hero-app,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T22:14:24.679982Z,nestrs-authentication,0.1.0,0,0,https://github.com/nestrs/nest,"Nest Rust password verification, bearer authentication and rotating refresh tokens"
+2026-12-10T22:15:06.535932Z,lpcodec-zarrs,0.1.0,0,0,https://github.com/OlliNiemitalo/LPCodec,Zarr v3 (zarrs) ArrayToBytes and sub-chunk partial-decode codec adapter for LPCodec1
+2026-12-10T22:19:23.306899Z,bald-pdb-incremental-servers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T22:20:03.608357Z,meridian-accent,0.1.0,0,0,https://github.com/meridian-de/meridian,"The accent color, as the compositor, the shell, the portal and Settings resolve it"
+2026-12-10T22:20:04.276319Z,meridian-desktop,0.1.0,0,0,https://github.com/meridian-de/meridian,"Desktop entries, file types, default apps and launching, as the freedesktop specifications have them"
+2026-12-10T22:20:04.817824Z,meridian-device,0.1.0,0,0,https://github.com/meridian-de/meridian,The kind of device Meridian runs on
+2026-12-10T22:20:05.127808Z,meridian-loop,0.1.0,0,0,https://github.com/meridian-de/meridian,"The main loop of a Meridian session service, and how it answers on D-Bus"
+2026-12-10T22:20:07.774113Z,meridian-picture,0.1.0,0,0,https://github.com/meridian-de/meridian,Pictures read from files by Meridian's sandboxed picture loader
