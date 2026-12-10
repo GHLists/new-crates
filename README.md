@@ -8,71 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 00:18 UTC
+## Latest list — 2026-12-10 01:19 UTC
 
-New crates published between 2026-12-09 23:19 UTC and 2026-12-10 00:18 UTC.
+New crates published between 2026-12-10 00:18 UTC and 2026-12-10 01:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-10T00-18-56-211386Z.csv)
+[Full CSV](data/new-crates-2026-12-10T01-19-30-173412Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-09 23:23:32 | [ifpdf-render](https://crates.io/crates/ifpdf-render) | 0.3.0 | 0 | PDF page render to plates: page geometry, fill and clip, colour and spot inks,… |
-| 2026-12-09 23:24:05 | [verify-archive](https://crates.io/crates/verify-archive) | 0.1.0 | 0 | Say whether a zip is safe to unpack, including files hidden from normal tools. |
-| 2026-12-09 23:24:23 | [jeffersongoncalves-laravel-rust-mail](https://crates.io/crates/jeffersongoncalves-laravel-rust-mail) | 0.1.0 | 0 | Email logging, database templates and delivery tracking for Laravel for Rust: l… |
-| 2026-12-09 23:25:11 | [noct2d](https://crates.io/crates/noct2d) | 0.1.1 | 0 | Headless, pure-Rust 2D vector and logo design engine built for AI agents |
-| 2026-12-09 23:25:14 | [nativeview-slider](https://crates.io/crates/nativeview-slider) | 0.1.0 | 0 | Native slider primitive (nv.slider), SliderEvent ABI, policy, and layout hook f… |
-| 2026-12-09 23:27:40 | [bald-elf-replace-riscv](https://crates.io/crates/bald-elf-replace-riscv) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 23:27:54 | [bald-elf-replace-symtab](https://crates.io/crates/bald-elf-replace-symtab) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 23:28:01 | [bald-elf-replace-unwind](https://crates.io/crates/bald-elf-replace-unwind) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 23:29:51 | [sgl-capture](https://crates.io/crates/sgl-capture) | 0.17.0 | 0 | Offline fixed-rate video writer for SGL games |
-| 2026-12-09 23:30:04 | [bald-input-cache-fingerprint](https://crates.io/crates/bald-input-cache-fingerprint) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 23:33:50 | [ifpdf-flatten](https://crates.io/crates/ifpdf-flatten) | 0.3.0 | 0 | Document transparency flattening: detection by ISO 32000-2 Annex Q, neutralisin… |
-| 2026-12-09 23:34:21 | [jeffersongoncalves-laravel-rust-settings](https://crates.io/crates/jeffersongoncalves-laravel-rust-settings) | 0.1.1 | 0 | Typed database settings for Laravel for Rust, table-compatible with spatie/lara… |
-| 2026-12-09 23:35:15 | [nativeview-stepper](https://crates.io/crates/nativeview-stepper) | 0.1.0 | 0 | Native stepper primitive (nv.stepper), stepped range and wrap helpers, StepperE… |
-| 2026-12-09 23:35:56 | [tafukt](https://crates.io/crates/tafukt) | 0.0.1 | 0 | A headless BitTorrent engine with a gRPC API |
-| 2026-12-09 23:40:09 | [bald-input-section-classify](https://crates.io/crates/bald-input-section-classify) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 23:43:33 | [rustx-native](https://crates.io/crates/rustx-native) | 0.5.3 | 0 | A rustx window drawn by rustx itself: Blitz (Stylo, Taffy, Parley) and Vello, n… |
-| 2026-12-09 23:44:03 | [hephaestus-wifi](https://crates.io/crates/hephaestus-wifi) | 0.11.0 | 0 | Wi-Fi for Hephaestus devices on ESP32 (ESP-IDF): a station that reconnects on i… |
-| 2026-12-09 23:44:08 | [hephaestus-ble](https://crates.io/crates/hephaestus-ble) | 0.11.0 | 0 | Bluetooth Low Energy for Hephaestus: the GATT contract between a board and its… |
-| 2026-12-09 23:44:12 | [ifpdf-preview](https://crates.io/crates/ifpdf-preview) | 0.3.0 | 0 | Raster preview of a PDF page |
-| 2026-12-09 23:44:15 | [hephaestus-modbus](https://crates.io/crates/hephaestus-modbus) | 0.11.0 | 0 | Modbus RTU / TCP for Hephaestus gateways: the protocol, a client, and the runti… |
-| 2026-12-09 23:44:24 | [jeffersongoncalves-laravel-rust-settings-discord-logger](https://crates.io/crates/jeffersongoncalves-laravel-rust-settings-discord-logger) | 0.1.0 | 0 | Manage laravel-rust-discord-logger from the database (shared with the PHP packa… |
-| 2026-12-09 23:45:11 | [drawz](https://crates.io/crates/drawz) | 0.6.0 | 0 | The drawz drawing engine natively: the cursor grid, the viewport and the ink re… |
-| 2026-12-09 23:45:13 | [drawz-canvas](https://crates.io/crates/drawz-canvas) | 0.6.0 | 0 | Canvas 2D semantics on a Skia raster surface. |
-| 2026-12-09 23:45:14 | [nativeview-svg](https://crates.io/crates/nativeview-svg) | 0.1.0 | 0 | Standalone vector SVG primitive (`nv.svg` / `nv.res.svg_picture`) for Native Vi… |
-| 2026-12-09 23:45:17 | [drawz-pointer](https://crates.io/crates/drawz-pointer) | 0.6.0 | 0 | drawz's pointers, drawn natively: a dot, a laser, an arrowhead, and the gesture… |
-| 2026-12-09 23:45:21 | [drawz-web](https://crates.io/crates/drawz-web) | 0.6.0 | 0 | The drawz ink renderer for a web page: crates/draw on the browser's canvas. |
-| 2026-12-09 23:48:54 | [pyrefly_graph](https://crates.io/crates/pyrefly_graph) | 0.0.1006000-dev.4 | 0 | Graph and calculation utilities for Pyrefly. Internal to Pyrefly, with no stabl… |
-| 2026-12-09 23:48:54 | [pyrefly_python](https://crates.io/crates/pyrefly_python) | 0.0.1006000-dev.4 | 0 | Python AST and module utilities for Pyrefly. Internal to Pyrefly, with no stabl… |
-| 2026-12-09 23:48:55 | [pyrefly_build](https://crates.io/crates/pyrefly_build) | 0.0.1006000-dev.4 | 0 | Build system integration for Pyrefly. Internal to Pyrefly, with no stable API. |
-| 2026-12-09 23:48:56 | [pyrefly_types](https://crates.io/crates/pyrefly_types) | 0.0.1006000-dev.4 | 0 | Pyrefly's internal representation of Python types. Internal to Pyrefly, with no… |
-| 2026-12-09 23:48:57 | [pyrefly_config](https://crates.io/crates/pyrefly_config) | 0.0.1006000-dev.4 | 0 | Configuration handling for Pyrefly. Internal to Pyrefly, with no stable API. |
-| 2026-12-09 23:50:02 | [bald-layout-dyn-got](https://crates.io/crates/bald-layout-dyn-got) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-09 23:52:15 | [eeram47x](https://crates.io/crates/eeram47x) | 0.1.0 | 0 | A platform-agnostic driver for the 47L04/47C04/47L16/47C16 I2C serial EERAM |
-| 2026-12-09 23:54:24 | [jeffersongoncalves-laravel-rust-clarity](https://crates.io/crates/jeffersongoncalves-laravel-rust-clarity) | 0.1.0 | 0 | Microsoft Clarity tracking script for Laravel for Rust, configured from the dat… |
-| 2026-12-09 23:54:29 | [ifpdf-separate](https://crates.io/crates/ifpdf-separate) | 0.3.0 | 0 | Separation: PDF page plates by ink into a folder of TIFF, PNG or JPEG files and… |
-| 2026-12-09 23:55:13 | [nativeview-time-picker](https://crates.io/crates/nativeview-time-picker) | 0.1.0 | 0 | Native time picker primitive (nv.time_picker), wall-clock seconds helpers, Time… |
-| 2026-12-10 00:04:08 | [heliograf-crypto](https://crates.io/crates/heliograf-crypto) | 0.2.0 | 0 | Isolated cryptographic primitives for heliograf hybrid post-quantum E2EE DMs: M… |
-| 2026-12-10 00:04:11 | [heliograf-core](https://crates.io/crates/heliograf-core) | 0.2.0 | 0 | heliograf's client as a pure state machine: step(State, Input) -> (State, Vec<E… |
-| 2026-12-10 00:04:12 | [heliograf-vault](https://crates.io/crates/heliograf-vault) | 0.2.0 | 0 | Isolated keypair custody and transaction signing for heliograf: keeps secret by… |
-| 2026-12-10 00:04:25 | [jeffersongoncalves-laravel-rust-cookie-consent](https://crates.io/crates/jeffersongoncalves-laravel-rust-cookie-consent) | 0.1.0 | 0 | Fathom Analytics API client for Laravel for Rust, credentials stored in the dat… |
-| 2026-12-10 00:04:44 | [ifpdf-text-paths](https://crates.io/crates/ifpdf-text-paths) | 0.3.0 | 0 | Text to curves: text shows become glyph outline forms, fonts are released |
-| 2026-12-10 00:05:13 | [nativeview-icons](https://crates.io/crates/nativeview-icons) | 0.1.0 | 0 | Zero-cost Iconify-compatible vector icon definitions, binary NVIP icon packs, a… |
-| 2026-12-10 00:10:09 | [childsafe](https://crates.io/crates/childsafe) | 0.1.0 | 0 | Fork safety for a library's own state on Linux: a guard that knows it is in a f… |
-| 2026-12-10 00:10:27 | [forkserver](https://crates.io/crates/forkserver) | 0.1.0 | 0 | A fork server started before main on Linux: clean workers forked on request fro… |
-| 2026-12-10 00:10:54 | [clickless-platform](https://crates.io/crates/clickless-platform) | 0.1.3 | 0 | Platform hooks, overlays, and pointer output adapters for Clickless |
-| 2026-12-10 00:11:21 | [microrti-admin-proto](https://crates.io/crates/microrti-admin-proto) | 0.6.0 | 0 | The schema of the MicroRTI administration API (protobuf) and its Rust types, wr… |
-| 2026-12-10 00:12:42 | [sleepapi](https://crates.io/crates/sleepapi) | 0.1.0 | 0 | Simulate outbound email, SMS and HTTP requests in Rust tests: scripted replies,… |
-| 2026-12-10 00:13:30 | [cerebra-macros](https://crates.io/crates/cerebra-macros) | 0.1.0 | 0 | Procedural macros for Cerebra; depend on the `cerebra` crate instead |
-| 2026-12-10 00:13:32 | [cerebra](https://crates.io/crates/cerebra) | 0.1.0 | 0 | Procedures, actions and queries for Laravel Rust: business logic in small, test… |
-| 2026-12-10 00:13:55 | [worldports-macros](https://crates.io/crates/worldports-macros) | 0.2.0 | 0 | The proc macro behind worldports::sites!: a library's table of labelled calls.… |
-| 2026-12-10 00:14:06 | [worldports-host](https://crates.io/crates/worldports-host) | 0.2.0 | 0 | The reference implementation of the worldports contract on Linux 7.0+: Host, it… |
-| 2026-12-10 00:14:16 | [metascrub-core](https://crates.io/crates/metascrub-core) | 1.2.0 | 0 | The engine of the metascrub command. Internal: its API may change in any releas… |
-| 2026-12-10 00:14:25 | [jeffersongoncalves-laravel-rust-fathom](https://crates.io/crates/jeffersongoncalves-laravel-rust-fathom) | 0.1.0 | 0 | Fathom Analytics script for Laravel for Rust, configured from the database |
-| 2026-12-10 00:14:37 | [metascrub](https://crates.io/crates/metascrub) | 1.2.0 | 0 | Remove hidden metadata (location, names, dates, devices) from photos, videos, a… |
-| 2026-12-10 00:15:02 | [ifpdf-version](https://crates.io/crates/ifpdf-version) | 0.3.0 | 0 | The PDF version change of a whole document: the census of features above a targ… |
-| 2026-12-10 00:15:14 | [nativeview-button-skia](https://crates.io/crates/nativeview-button-skia) | 0.1.0 | 0 | Skia leaf of nativeview-button: paints standalone nv.button nodes via SkiaTable… |
-| 2026-12-10 00:18:39 | [ni-installer](https://crates.io/crates/ni-installer) | 0.1.0 | 0 | A pure-Rust Windows installer engine: one setup exe that installs, upgrades and… |
+| 2026-12-10 00:24:20 | [jeffersongoncalves-laravel-rust-hotjar](https://crates.io/crates/jeffersongoncalves-laravel-rust-hotjar) | 0.1.0 | 0 | Hotjar tracking script for Laravel for Rust, configured from the database |
+| 2026-12-10 00:24:41 | [codewhale-workflow-py](https://crates.io/crates/codewhale-workflow-py) | 0.10.5 | 0 | Dynamic Workflow runtime: pure-Rust sandboxed Monty Python scripts that dispatc… |
+| 2026-12-10 00:25:16 | [ifpdf-xmp](https://crates.io/crates/ifpdf-xmp) | 0.3.0 | 0 | XMP (ISO 16684-1): packet decoding, linear pre-check, parsing, property model w… |
+| 2026-12-10 00:25:18 | [nativeview-canvas-skia](https://crates.io/crates/nativeview-canvas-skia) | 0.1.0 | 0 | Skia SkiaTableSystem leaf adapter for nv.canvas drawing direct DirectCanvasRegi… |
+| 2026-12-10 00:25:30 | [steps_core](https://crates.io/crates/steps_core) | 2.0.2 | 0 | Core simulation library for STEPS |
+| 2026-12-10 00:25:32 | [steps_cli](https://crates.io/crates/steps_cli) | 2.0.2 | 0 | CLI for STEPS (Serially Transferred Evolving Population Simulator) |
+| 2026-12-10 00:29:24 | [bald-layout-import-flags](https://crates.io/crates/bald-layout-import-flags) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 00:29:34 | [bald-output-apply-types](https://crates.io/crates/bald-output-apply-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 00:29:44 | [bald-pauth-data](https://crates.io/crates/bald-pauth-data) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 00:29:52 | [bald-relative-report](https://crates.io/crates/bald-relative-report) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 00:34:22 | [jeffersongoncalves-laravel-rust-gtag](https://crates.io/crates/jeffersongoncalves-laravel-rust-gtag) | 0.1.0 | 0 | Google tag (gtag.js) for Laravel for Rust, configured from the database |
+| 2026-12-10 00:35:29 | [jutsu-core](https://crates.io/crates/jutsu-core) | 3.1.2 | 0 | Rust core for the jutsu template engine (a fork of Jinja2): lexer, parser and t… |
+| 2026-12-10 00:35:33 | [ifpdf-info](https://crates.io/crates/ifpdf-info) | 0.3.0 | 0 | PDF information without rendering: pages and boxes, inks, drawing spaces, trans… |
+| 2026-12-10 00:35:43 | [nativeview-checkbox-skia](https://crates.io/crates/nativeview-checkbox-skia) | 0.1.0 | 0 | Skia SkiaTableSystem leaf adapter painting standalone nv.checkbox tri-state che… |
+| 2026-12-10 00:39:47 | [script-pacing-kit](https://crates.io/crates/script-pacing-kit) | 0.1.0 | 0 | Zero-dependency library for long-form video script timing, WPM narration durati… |
+| 2026-12-10 00:40:10 | [bald-relink-lazy-layout](https://crates.io/crates/bald-relink-lazy-layout) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 00:41:56 | [rune-grammar](https://crates.io/crates/rune-grammar) | 0.1.0 | 0 | Rune compact-stream grammar: one key-set spec drives the parser, writer, valida… |
+| 2026-12-10 00:42:27 | [code-runes](https://crates.io/crates/code-runes) | 0.1.0 | 0 | Coding runes for agents: batch read-only code lookups in one call, over a CLI a… |
+| 2026-12-10 00:42:42 | [railroad-diagrams](https://crates.io/crates/railroad-diagrams) | 4.0.0 | 0 | Generate SVG and Unicode/ASCII text railroad syntax diagrams, like on JSON.org. |
+| 2026-12-10 00:44:24 | [jeffersongoncalves-laravel-rust-gtm](https://crates.io/crates/jeffersongoncalves-laravel-rust-gtm) | 0.1.0 | 0 | Google Tag Manager snippets for Laravel for Rust, configured from the database |
+| 2026-12-10 00:45:01 | [ot-pcap-processor](https://crates.io/crates/ot-pcap-processor) | 0.2.0 | 0 | Passive BACnet/IP and Modbus/TCP packet capture processor |
+| 2026-12-10 00:45:20 | [nativeview-color-picker-skia](https://crates.io/crates/nativeview-color-picker-skia) | 0.1.0 | 0 | Skia SkiaTableSystem leaf adapter painting standalone nv.color_picker swatches… |
+| 2026-12-10 00:45:50 | [ifpdf-conform](https://crates.io/crates/ifpdf-conform) | 0.3.0 | 0 | Checking PDF against a standard and keeping conformance (PDF/X, PDF/A): rules,… |
+| 2026-12-10 00:47:55 | [rupm](https://crates.io/crates/rupm) | 0.1.0 | 0 | Package manager for Lean (lake), C/C++ (conan / CMake FetchContent) and Cloudfl… |
+| 2026-12-10 00:48:14 | [infinite_props](https://crates.io/crates/infinite_props) | 1.1.0 | 0 | The Infinite Props runtime for Rust, without an engine: load compiled .iprop pr… |
+| 2026-12-10 00:50:07 | [bald-reloc-scan-aarch64](https://crates.io/crates/bald-reloc-scan-aarch64) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 00:54:23 | [jeffersongoncalves-laravel-rust-matomo](https://crates.io/crates/jeffersongoncalves-laravel-rust-matomo) | 0.1.0 | 0 | Matomo tracking code for Laravel for Rust, configured from the database |
+| 2026-12-10 00:55:22 | [nativeview-date-picker-skia](https://crates.io/crates/nativeview-date-picker-skia) | 0.1.0 | 0 | Skia SkiaTableSystem leaf adapter painting standalone nv.date_picker controls n… |
+| 2026-12-10 00:55:43 | [verdant-plants](https://crates.io/crates/verdant-plants) | 0.1.0 | 0 | Procedural plant generator: grass, flowers, bushes, trees, conifers, palms and… |
+| 2026-12-10 00:55:45 | [verdant-plants-bevy](https://crates.io/crates/verdant-plants-bevy) | 0.1.0 | 0 | Bevy meshes, images, a wind-animated material and a voxel brick renderer for ve… |
+| 2026-12-10 00:55:47 | [verdant-plants-editor](https://crates.io/crates/verdant-plants-editor) | 0.1.0 | 0 | Viewer, editor, command line and MCP server for verdant-plants |
+| 2026-12-10 00:56:01 | [noopi](https://crates.io/crates/noopi) | 0.1.0 | 0 | Pi, the coding agent, with a nushell tool in the place of bash |
+| 2026-12-10 00:56:08 | [ifpdf-inks](https://crates.io/crates/ifpdf-inks) | 0.3.0 | 0 | Native PDF ink manager: list of inks, replacing a spot ink with process, walk a… |
+| 2026-12-10 00:57:25 | [ram-cli](https://crates.io/crates/ram-cli) | 0.4.0 | 0 | See which app is eating your memory, as it happens |
+| 2026-12-10 01:04:20 | [jeffersongoncalves-laravel-rust-metrics-fathom](https://crates.io/crates/jeffersongoncalves-laravel-rust-metrics-fathom) | 0.1.0 | 0 | Fathom Analytics API client for Laravel for Rust, credentials stored in the dat… |
+| 2026-12-10 01:05:19 | [nativeview-icons-macros](https://crates.io/crates/nativeview-icons-macros) | 0.1.0 | 0 | Zero-cost compile-time icon!() and icon_pack!() proc-macros for nativeview-icons |
+| 2026-12-10 01:06:25 | [ifpdf-output-intent](https://crates.io/crates/ifpdf-output-intent) | 0.3.0 | 0 | Editing of output intents: set, replace or remove an output intent (output cond… |
+| 2026-12-10 01:09:44 | [bald-pe-extract-resume](https://crates.io/crates/bald-pe-extract-resume) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-10 01:10:48 | [nfctap-core](https://crates.io/crates/nfctap-core) | 0.1.0 | 0 | no_std protocol encoder/decoder and typed card abstractions for JIS X 6319-4 (F… |
+| 2026-12-10 01:11:04 | [nfctap-pcsc](https://crates.io/crates/nfctap-pcsc) | 0.1.0 | 0 | PC/SC transport, reader watcher, and CCID transparent session handling for nfct… |
+| 2026-12-10 01:11:17 | [nfctap](https://crates.io/crates/nfctap) | 0.1.0 | 0 | Cross-platform Rust library for NFC and contactless smart cards (JIS X 6319-4 /… |
+| 2026-12-10 01:12:04 | [human_face](https://crates.io/crates/human_face) | 0.2.0 | 0 | Eye, eyelash and eyebrow textures for bevy_human, drawn at run time by embedded… |
+| 2026-12-10 01:12:26 | [cadmpeg-codec-solidcraft](https://crates.io/crates/cadmpeg-codec-solidcraft) | 0.7.2 | 0 | Inspect and decode SolidCraft .sc and .solidcraft designs. |
+| 2026-12-10 01:13:54 | [scadar-drivers](https://crates.io/crates/scadar-drivers) | 0.13.0 | 0 | Field-device drivers for scadar: Modbus TCP, OPC UA client and a simulator |
+| 2026-12-10 01:14:23 | [jeffersongoncalves-laravel-rust-metrics-ga4](https://crates.io/crates/jeffersongoncalves-laravel-rust-metrics-ga4) | 0.1.0 | 0 | Google Analytics 4 Data API client for Laravel for Rust, service account stored… |
+| 2026-12-10 01:15:18 | [nativeview-image-skia](https://crates.io/crates/nativeview-image-skia) | 0.1.0 | 0 | Skia direct-paint leaf adapter for nv.image: per-presenter GPU SlabLru image ca… |
+| 2026-12-10 01:16:44 | [ifpdf-pdfx](https://crates.io/crates/ifpdf-pdfx) | 0.3.0 | 0 | PDF/X checking by ISO 15930 (parts 1, 3, 4, 6, 7): parts, claims, the table of… |
+| 2026-12-10 01:17:13 | [bald-reloc-scan-arm](https://crates.io/crates/bald-reloc-scan-arm) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
