@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T07:19:41.727526Z,jadx-rs-dex-input,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"DEX and APK input plugin (port of jadx-dex-input). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:20:07.160736Z,bald-pauth-relr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T07:22:08.308649Z,hyperii-bridge,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Bidirectional Legacy Gateways (REST/OpenAPI, GraphQL, gRPC, SOAP, WebSocket, Webhooks, MCP & A2A)"
+2026-12-10T07:22:50.984708Z,persistant-redis,0.0.0,0,0,https://github.com/ciresnave/PersistAnt,"Name reserved for persistant-redis, part of the PersistAnt project; first real release is coming."
+2026-12-10T07:25:28.071146Z,axum-contract-codegen,0.2.0,0,0,https://github.com/paveg/axum-contract,TypeScript types and a typed fetch client from an axum-contract contract
+2026-12-10T07:28:37.460089Z,bedside,0.2.0,0,0,https://github.com/theontho/bedside,"A top-style system monitor with history for Linux, macOS and Windows: a daemon with a columnar time-series store, a TUI, a fleet view and a read-only API"
+2026-12-10T07:29:45.991244Z,jadx-rs-java-input,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Java .class and .jar input plugin (port of jadx-java-input). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:30:09.636764Z,bald-elf-archive-patch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T07:30:28.24988Z,http2-vendit,0.5.20,0,0,https://github.com/jay-l-e-e/http2,An HTTP/2 client and server that encodes headers as Chrome does
+2026-12-10T07:30:31.696126Z,hyper-vendit,1.6.0,0,0,https://github.com/jay-l-e-e/hyper,"A protective and efficient HTTP library for all, whose HTTP/1 client writes header names as the caller spells them"
+2026-12-10T07:32:34.128151Z,hyperii-wasm,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 WebAssembly In-Browser Micro-Kernel & Edge Agent Execution Sandbox (wasm32, X-Wing KEM, ChaCha20-Poly1305, HES Zero-Copy & Tainted Guard)"
+2026-12-10T07:33:50.734278Z,nativeview-virtual-list,0.1.0,0,0,https://github.com/nativeview/nativeview,"Sans-IO virtualization core for large lists: fixed-point Fenwick sizing, pluggable layouts, UX-first scroll anchoring, recycling pools, and sticky headers."
+2026-12-10T07:34:52.464537Z,cortexa-aws-vpc-lattice,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS VPC-LATTICE service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:35:14.617642Z,cortexa-aws-waf,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WAF service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:35:38.247035Z,cortexa-aws-waf-regional,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WAF-REGIONAL service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:36:00.797431Z,cortexa-aws-wafv2,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WAFV2 service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:36:11.812027Z,avenue,0.1.0,0,0,https://codeberg.org/wreedb/avenue,A better path
+2026-12-10T07:36:17.87308Z,dbmcp-env,0.24.0,0,0,https://github.com/haymon-ai/dbmcp,"Env files, ${} substitution, and the process env stacked above them"
+2026-12-10T07:36:21.185098Z,dbmcp-ner,0.24.0,0,0,https://github.com/haymon-ai/dbmcp,Named entity recognition for dbmcp
+2026-12-10T07:36:24.578369Z,dbmcp-shutdown,0.24.0,0,0,https://github.com/haymon-ai/dbmcp,Shutdown signal for dbmcp
+2026-12-10T07:36:28.112505Z,cortexa-aws-wellarchitected,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WELLARCHITECTED service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:36:29.226085Z,silktab,2.0.0,0,0,https://github.com/Forest-Isle/silktab,"SilkTab — Ultra-fast, low-memory Rust CDP browser runtime for AI agents. Raw CDP, 4-tier adaptive engine router, zero-mutation AXTree + Diff, persistent daemon, MCP/HTTP/CLI/REPL, API distillation &…"
+2026-12-10T07:36:46.091458Z,cortexa-aws-wickr,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WICKR service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:38:55.530661Z,vize_oxc_formatter_core,0.0.0,0,0,https://github.com/ubugeeei-prod/vize,Name reservation for Vize; real versions are published by the Vize release workflow.
+2026-12-10T07:38:58.558215Z,vize_oxc_formatter,0.0.0,0,0,https://github.com/ubugeeei-prod/vize,Name reservation for Vize; real versions are published by the Vize release workflow.
+2026-12-10T07:39:00.262766Z,vize_incremental,0.0.0,0,0,https://github.com/ubugeeei-prod/vize,Name reservation for Vize; real versions are published by the Vize release workflow.
+2026-12-10T07:39:49.22202Z,jadx-rs-analysis,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Code analysis helpers (port of jadx-analysis). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:40:02.850572Z,bald-fast-relink-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T07:40:38.245665Z,nsh-skia-safe,0.157.1,0,0,https://github.com/SuperNSH/skia,"rust-skia's skia-safe 0.157.0 for nsh-skia, on nsh-skia-bindings"
+2026-12-10T07:41:32.551901Z,bkhim-laravel-geolocation,0.2.0,0,0,https://github.com/bkhim/laravel-geolocation-rust,Laravel geolocation with suspicious-login detection for Laravel Rust
+2026-12-10T07:42:47.982468Z,nsh-skia,0.1.1,0,0,https://github.com/SuperNSH/skia,Skia for Native Shell (NSH) apps: the react-native-skia API on skia-safe.
+2026-12-10T07:43:00.588428Z,hyperii-sim,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"HyperII v3 Seeded Deterministic Simulation Test Runner (FoundationDB-style Network, Loss, NAT, VM-Rollback & Partition Simulator)"
+2026-12-10T07:43:19.120465Z,nativeview-stepper-skia,0.1.0,0,0,https://github.com/nativeview/nativeview,Skia SkiaTableSystem leaf adapter painting standalone nv.stepper controls natively with zero hot-path allocations.
+2026-12-10T07:43:58.218432Z,storage-size-estimator,0.1.0,0,0,https://github.com/dentiny/storage-size-estimator,"Get the size of directories, either for filesystem or object storage."
+2026-12-10T07:45:06.431717Z,dwan-git,0.1.0,0,0,https://github.com/0Wansahh/dwan-git,"An AI-powered Git assistant CLI for smarter commits, code reviews, and PR workflows"
+2026-12-10T07:46:16.349479Z,cortexa-aws-wisdom,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WISDOM service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:47:38.974312Z,quepaxa-multi,0.0.1,0,0,https://github.com/dyxushuai/quepaxa,Multi-group Sans-IO QuePaxa coordinator (placeholder for crates.io trusted publishing setup; 0.1.0 imminent)
+2026-12-10T07:48:15.582965Z,bkhim-laravel-turnstile,0.1.0,0,0,https://github.com/bkhim/laravel-turnstile-rust,"Cloudflare Turnstile for Laravel Rust: hostname and action checks, a friendly result object, a validation rule, and the widget markup."
+2026-12-10T07:49:54.148777Z,jadx-rs-rename-mappings,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Rename mappings plugin: Tiny, Enigma, SRG, ProGuard and other formats (port of jadx-rename-mappings). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T07:50:05.905288Z,bald-input-cache-manifest,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T07:53:34.006009Z,hyperii-cli,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"Unified HyperII v3 Developer Toolchain CLI (contract lint/compile, verify-vectors, bench, bridge, sim)"
+2026-12-10T07:54:52.389006Z,freeimagetovideo-shot,0.1.0,0,0,https://gitlab.com/senthillai/freeimagetovideo-sdks,"Shot pacing, camera-axis validation, and Streamable HTTP MCP payload helpers for Free Image to Video."
+2026-12-10T07:56:00.971135Z,cortexa-aws-workdocs,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKDOCS service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T07:59:58.625554Z,jadx-rs-kotlin-metadata,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Kotlin metadata plugin (port of jadx-kotlin-metadata). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T08:00:10.233638Z,bald-input-cache-prepare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T08:01:52.820653Z,clione_image,0.1.12,0,0,https://github.com/kazanefu/clione,RON serialization for Clione terminal image assets and atlases
+2026-12-10T08:02:44.567874Z,clione_aa_editor,0.1.12,0,0,https://github.com/kazanefu/clione,Terminal ASCII art editor for Clione ImageSource assets
+2026-12-10T08:03:58.491041Z,hyperii,3.0.0-rc.1,0,0,https://github.com/hyperii-protocol/hyperii,"Unified facade for HyperII v3.0: identity-first, post-quantum (X-Wing), zero-copy (HES-Aligned), capability-secured, and AI-safe binary application transport"
+2026-12-10T08:06:00.786266Z,cortexa-aws-workmail,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKMAIL service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T08:09:51.709833Z,parallax-pipeline-core,0.13.0,0,0,https://github.com/p13marc/parallax,"The OS-free half of Parallax: formats, metadata, bitstream parsers, wire schemas and presentation maths. Builds for wasm32."
+2026-12-10T08:10:00.114246Z,bald-input-cache-refresh,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T08:10:02.091812Z,jadx-rs-kotlin-source-debug-extension,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"Kotlin SourceDebugExtension plugin (port of jadx-kotlin-source-debug-extension). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
+2026-12-10T08:13:55.722564Z,nilk-web3,0.0.12,0,0,https://github.com/Nilk-Framework/nilk,"Web3 for Nilk apps: chain and account ids, wallets, connectors, sessions and hooks."
+2026-12-10T08:13:57.27267Z,nilk-evm,0.0.12,0,0,https://github.com/Nilk-Framework/nilk,"EVM chains for Nilk apps: RPC, balances, ERC-20 and transactions sent through nilk-web3 wallets."
+2026-12-10T08:13:57.809352Z,nilk-solana,0.0.12,0,0,https://github.com/Nilk-Framework/nilk,"Solana for Nilk apps: RPC, SOL and SPL balances, and transactions sent through nilk-web3 wallets."
+2026-12-10T08:13:58.133453Z,nilk-stellar,0.0.12,0,0,https://github.com/Nilk-Framework/nilk,"Stellar for Nilk apps: Horizon, balances, payments and trustlines signed through nilk-web3 wallets."
+2026-12-10T08:13:58.450765Z,nilk-walletconnect,0.0.12,0,0,https://github.com/Nilk-Framework/nilk,WalletConnect for Nilk apps: a nilk-web3 connector over Reown's native SDKs.
+2026-12-10T08:15:01.033042Z,karung-laravel,0.1.0,0,0,https://github.com/sarvamel/karung-laravel-rust,"Stock levels, movements, and reservations for Laravel for Rust: a ledger per SKU and location with safe concurrent holds."
+2026-12-10T08:15:52.313925Z,cortexa-aws-workmailmessageflow,0.1.0,0,0,https://gitlab.com/cortexa/rust-crates/cortexa-rust-aws,AWS WORKMAILMESSAGEFLOW service client and resource abstractions for cortexa-rust-aws.
+2026-12-10T08:16:42.660683Z,extract-error,0.1.0,0,0,,Shared error type for the entraid-token-extractor workspace crates.
+2026-12-10T08:16:53.823572Z,session-capture,0.1.0,0,0,,Drives a browser login via WebDriver (downloading geckodriver on demand) and captures the resulting cookies/localStorage session state.
+2026-12-10T08:17:04.22022Z,keychain-token-store,0.1.0,0,0,,Generic cross-platform OS keychain storage for arbitrary serde-serializable token bundles.
+2026-12-10T08:17:13.744667Z,entraid-extractor,0.1.0,0,0,,Extracts Microsoft Entra ID (Azure AD) / Microsoft Teams access and refresh tokens from an MSAL browser session state captured by session-capture.
+2026-12-10T08:18:25.682134Z,zycode-pi-core,1.5.0,0,0,https://github.com/zy1233/zycode,"pi-rust agent loop: messages, events, tools, and the two-level loop (port of pi_agent_core)"
+2026-12-10T08:18:26.303535Z,zycode-pi-protocol,1.5.0,0,0,https://github.com/zy1233/zycode,"Canonical zycode protocol types, RM-1 SessionStateSnapshot, RM-2/RM-3 contracts, and RM-7 home-dir resolver"
+2026-12-10T08:18:27.217222Z,zycode-pi-harness,1.5.0,0,0,https://github.com/zy1233/zycode,pi-rust sessions: JSONL v3 storage compatible with pi v3 and pi-python
+2026-12-10T08:18:27.735204Z,zycode-pi-llm,1.5.0,0,0,https://github.com/zy1233/zycode,pi-rust stream functions: mock and OpenAI-format streaming
+2026-12-10T08:18:28.049475Z,zycode-pi-safety,1.5.0,0,0,https://github.com/zy1233/zycode,pi-rust Auto mode: the fixed rules and the model step that judge a tool call before it runs
+2026-12-10T08:19:55.873534Z,structured-jades,0.34.0,0,0,https://github.com/structured-world/signature-primitives,JAdES baseline signatures with original-byte binding and explicit resource accounting
+2026-12-10T08:19:56.975393Z,mailsfit,0.1.0,0,0,https://github.com/mails-fit/mailsfit-rust,"Official mails.fit SDK: async Rust client for the email verification API, bulk email list cleaning, email finder, SPF/DKIM/DMARC and blacklist checks"
+2026-12-10T08:20:05.781113Z,bald-input-load,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T08:20:06.142827Z,jadx-rs-xapk-input,0.1.2,0,0,https://github.com/cbxss/jadx-rs,"XAPK input plugin (port of jadx-xapk-input). Internal part of jadx-rs, a Rust port of the jadx decompiler; no stable API"
