@@ -1,0 +1,72 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T09:20:07.123315Z,bald-output-apply-merge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T09:21:29.274572Z,adars_derive,0.1.1,0,0,https://github.com/xmonader/adars,"Procedural macros for the adars crate: contracts, Discrete and BitField derives, #[layout] and distinct!."
+2026-12-10T09:21:30.321096Z,zxcvbn-tsrs-lang-it,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Italian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T09:21:31.548682Z,adars,0.1.1,0,0,https://github.com/xmonader/adars,"Ada's best ideas for Rust: ranged, modular, decimal and distinct types, discrete-indexed arrays, contracts provable with Kani, representation clauses, protected objects and rendezvous."
+2026-12-10T09:21:54.60093Z,r-color-palettes,0.1.0,0,0,,"All ~2900 color palettes from the R ecosystem (paletteer / r-color-palettes), with R-exact interpolation"
+2026-12-10T09:22:00.738869Z,emu198x-common-acorn-cassette,0.53.3,0,0,https://github.com/emu198x/acorn-cassette,"Shared Kansas-City cassette waveform and demodulator for Acorn machines (BBC Micro, Electron)"
+2026-12-10T09:22:39.741087Z,analytics-kit,0.1.0,0,0,https://github.com/WyattAu/analytics-kit,"Portfolio analytics: drawdown (max-DD, underwater, recovery), HHI concentration, and the growing quant math core — golden-fixture validated, no_std core"
+2026-12-10T09:23:12.640516Z,luroa-ffmpeg,0.1.0,0,0,https://gitlab.com/senthillai/luroa-sdks,"Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work. Zero-dependency Rust FFmpeg command bui…"
+2026-12-10T09:25:24.085912Z,opengrid-connector-postgres,1.0.0-rc.1,0,0,https://github.com/casoon/opengrid,PostgreSQL as a connector for opengrid-server
+2026-12-10T09:25:57.927842Z,glassloom-scheduler,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed scheduler
+2026-12-10T09:30:09.683476Z,bald-output-apply-x86-64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T09:30:26.065837Z,proxy-links-converter,0.1.1,0,0,,Convert proxy links from and to xray-core and sing-box configurations
+2026-12-10T09:30:35.409382Z,timeform-tz,0.0.1,0,0,https://github.com/kawaz/timeform-rs,timeform-tz: UTC offsets of time zones at a point in time (name reservation; implementation in progress)
+2026-12-10T09:32:24.973013Z,ran-plugin-xcode,0.0.2,0,0,https://github.com/nora-release/Ran,Incremental macOS Xcode build and TCC-safe app reload plugin for ran
+2026-12-10T09:33:46.162705Z,zxcvbn-tsrs-lang-ja,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Japanese dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T09:33:48.275609Z,zxcvbn-tsrs-lang-ko,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Korean dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T09:35:05.968727Z,lingxia-vello-gpu,0.5.0,0,0,https://github.com/LingXia-Dev/vello,"Vello GPU 0.5 on wgpu 31, for LingXia until Vello GPU moves to wgpu 31."
+2026-12-10T09:35:57.997653Z,glassloom-sum-tree,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed sum_tree
+2026-12-10T09:36:38.328392Z,sp-api-rust,0.2.1,0,0,,"Config-driven dynamic CRUD, envelope, tenancy, and built-in API modules for Laravel Rust."
+2026-12-10T09:38:06.841396Z,dyn-bigint,0.5.1,0,0,https://github.com/rust-dyn/dyn-bigint,A lightweight arbitrary-precision integer library for Rust.
+2026-12-10T09:38:11.378131Z,hao-macros,0.0.1,0,0,https://github.com/pigeonhands/hao,"Procedural macros for authoring .NET IL with hao (managed_body!, dotnet_class!, callchain!)"
+2026-12-10T09:40:02.228189Z,bald-output-build,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T09:43:32.22834Z,mcsup-domain,0.1.0,0,0,https://github.com/xjuunn/mcsup,Domain models and rules for MCSUP
+2026-12-10T09:43:44.263137Z,emu198x-common-msx,0.53.3,0,0,https://github.com/emu198x/msx,"Shared MSX slot, video, sound, PPI and Z80 wiring for concrete board owners"
+2026-12-10T09:43:51.052897Z,emu198x-machine-mitsubishi-ml-f80,0.53.3,0,0,https://github.com/emu198x/msx,Fixed Mitsubishi ML-F80 MSX board
+2026-12-10T09:44:25.58705Z,mcsup-auth,0.1.0,0,0,https://github.com/xjuunn/mcsup,"Authentication, authorization, and credential storage for MCSUP"
+2026-12-10T09:44:58.110479Z,mcsup-port,0.1.0,0,0,https://github.com/xjuunn/mcsup,Capability traits and cross-layer contracts for MCSUP
+2026-12-10T09:45:30.295772Z,zxcvbn-tsrs-lang-ku,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Kurdish (Kurmanjî dialect) dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T09:45:32.27613Z,zxcvbn-tsrs-lang-nl-be,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Dutch Belgian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T09:45:44.004478Z,mcsup-protocol,0.1.0,0,0,https://github.com/xjuunn/mcsup,Machine interface protocols and CLI JSON contracts for MCSUP
+2026-12-10T09:45:57.592527Z,glassloom-refineable,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed refineable
+2026-12-10T09:46:15.680859Z,mcsup-file,0.1.0,0,0,https://github.com/xjuunn/mcsup,Filesystem and file transfer implementations for MCSUP
+2026-12-10T09:46:57.289265Z,sp-jwt-rust,0.1.0,0,0,,"JWT auth, rotating refresh tokens, API keys and OAuth server mode for Laravel Rust."
+2026-12-10T09:47:53.021159Z,slabvolt,0.0.1,0,0,https://github.com/sjnorval/Ohmforge,"Slabvolt: an ESP32 circuit simulator that runs unmodified firmware on a SPICE-grade analog solver, with BOM tracking (formerly Ohmforge). Early release; the code is moving here."
+2026-12-10T09:47:54.969888Z,slabvolt-core,0.0.1,0,0,https://github.com/sjnorval/Ohmforge,"Core types for Slabvolt, an ESP32 circuit simulator with a SPICE-grade analog solver (formerly Ohmforge). Early release; the code is moving here."
+2026-12-10T09:50:03.493454Z,bald-output-content-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T09:51:40.069901Z,ecflow-sys,5.19.0,0,0,https://github.com/ecmwf/ecflow,FFI bindings to the ECMWF ecFlow client C++ library
+2026-12-10T09:51:41.788219Z,ecflow,5.19.0,0,0,https://github.com/ecmwf/ecflow,Safe Rust client for ECMWF's ecFlow workflow manager
+2026-12-10T09:52:16.507696Z,mediascrape,0.1.0,0,0,https://github.com/lib-x/mediascrape,"Media metadata scraping toolkit: pluggable providers, per-field merge, Kodi NFO output"
+2026-12-10T09:54:00.041374Z,emu198x-machine-mitsubishi-ml-fx1,0.53.3,0,0,https://github.com/emu198x/msx,Fixed Mitsubishi ML-FX1 MSX board
+2026-12-10T09:56:01.674856Z,glassloom-gpui,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed gpui
+2026-12-10T09:56:59.368643Z,zxcvbn-tsrs-lang-pl,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Polish dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T09:57:01.880086Z,zxcvbn-tsrs-lang-pt-br,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Brazilian portuguese dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T10:00:51.292669Z,descale,0.1.0,0,0,https://github.com/Niox1337/descale,"Share Rust build artifacts across git worktrees and AI coding agents with copy-on-write, sweep stale target/ data and spot dependency bloat."
+2026-12-10T10:01:03.973504Z,kshift,0.3.1,0,0,https://github.com/optical4eye/kshift,Switch Kubernetes contexts in isolated shell sessions
+2026-12-10T10:03:22.287102Z,sendhiiv,0.1.0,0,0,https://github.com/Sendhiiv/sendhiiv-rust,"Official Rust SDK for Sendhiiv: send transactional email and SMS, verify one-time codes, and manage suppressions."
+2026-12-10T10:04:07.856589Z,emu198x-machine-panasonic-fs-a1,0.53.3,0,0,https://github.com/emu198x/msx,Fixed Panasonic FS-A1 MSX board
+2026-12-10T10:04:21.919897Z,ucum-rust,0.1.1,0,0,https://github.com/ucum-rust/ucum-rust,"Unified Code for Units of Measure (UCUM): parse, validate, canonicalize, and convert unit expressions, including special and arbitrary units. Zero dependencies; embeds the unmodified official ucum-es…"
+2026-12-10T10:05:18.002332Z,flake-du,0.3.0,0,0,https://code.kmein.de/flake-du,"disk usage of a nix flake's inputs, as a tree"
+2026-12-10T10:06:04.012433Z,glassloom-gpui-wgpu,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed gpui_wgpu
+2026-12-10T10:08:41.95673Z,hyserver,0.3.0,0,0,https://github.com/EAimTY/hyserver,Configurable Tokio HTTP server with explicit accept-loop control and optional Rustls support
+2026-12-10T10:09:22.021006Z,zxcvbn-tsrs-lang-ro,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Romanian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T10:09:24.529188Z,zxcvbn-tsrs-lang-ru,0.2.0,0,0,https://github.com/Vyryn/zxcvbn-tsrs,The Russian dictionaries and translations of zxcvbn-ts for zxcvbn-tsrs.
+2026-12-10T10:09:39.286984Z,wininfo,0.2.0,0,0,https://github.com/Cycatz/wininfo,"Which window is active, on Linux and the BSDs (KDE, wlroots, GNOME, X11)"
+2026-12-10T10:09:48.608661Z,wininfo-cli,0.2.0,0,0,https://github.com/Cycatz/wininfo,"The active window, and the program in front, on any desktop"
+2026-12-10T10:10:27.428633Z,bald-pe-auto-import-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T10:11:25.918534Z,khmer,0.1.0,0,0,https://github.com/tangheng05/khmer-rs,"Khmer text tools: normalize, check, fold and confusable skeletons (UTN #61)"
+2026-12-10T10:13:42.548706Z,morpho-macros,0.1.0-alpha.1,0,0,https://github.com/Eel2000/Morpho,Procedural macros of Morpho: #[component]
+2026-12-10T10:13:44.202159Z,morpho-core,0.1.0-alpha.1,0,0,https://github.com/Eel2000/Morpho,"The core of Morpho, a Rust UI framework for Android and iOS: reactive state, views, layout, input and text editing"
+2026-12-10T10:13:46.103589Z,morpho-io,0.1.0-alpha.1,0,0,https://github.com/Eel2000/Morpho,Morpho's I/O thread: background(..) and background_stream(..) on a Tokio runtime
+2026-12-10T10:13:46.27637Z,morpho-skia,0.1.0-alpha.1,0,0,https://github.com/Eel2000/Morpho,Morpho's renderer: draws Morpho display lists with Skia
+2026-12-10T10:13:46.500348Z,morpho-sqlite,0.1.0-alpha.1,0,0,https://github.com/Eel2000/Morpho,"SQLite for Morpho apps: one thread per database, calls awaited on the UI thread, numbered migrations, live queries"
+2026-12-10T10:13:47.763Z,graviola-quic,0.4.7,0,0,https://github.com/3tieto/graviola/,Graviola cryptography library fork with QUIC header protection (RFC 9001)
+2026-12-10T10:15:07.163963Z,omp-colandreas,0.1.0,0,0,https://github.com/Sreyas-Sreelal/colandreas-rs,Native Rust ColAndreas collision and raycasting library for open.mp (omprs)
+2026-12-10T10:15:37.895397Z,khmer-cli,0.1.0,0,0,https://github.com/tangheng05/khmer-rs,"Command-line Khmer text tools: normalize, check, fold and skeleton"
+2026-12-10T10:16:00.769697Z,glassloom-gpui-linux,0.1.0,0,0,https://github.com/cloakyard/glassloom,Glassloom Linux preview of Zed gpui_linux
+2026-12-10T10:16:29.814821Z,nsh-amplify-core,0.1.0,0,0,https://github.com/SuperNSH/amplify,"AWS Amplify Core for Native Shell: amplify_outputs.json v1.x parser, SigV4 signer, EventBus, PureHost/NativeHost, and transport"
+2026-12-10T10:16:31.941004Z,nsh-amplify-auth,0.1.0,0,0,https://github.com/SuperNSH/amplify,"AWS Amplify Auth for Native Shell: Cognito User Pools USER_SRP_AUTH, Identity Pools Guest/IAM credentials, and currentUser signal"
+2026-12-10T10:16:33.945039Z,nsh-amplify-data,0.1.0,0,0,https://github.com/SuperNSH/amplify,AWS Amplify Data for Native Shell: AppSync GraphQL HTTPS client and Sans-I/O graphql-ws Real-Time subscription state machine
+2026-12-10T10:16:35.911219Z,nsh-amplify-events,0.1.0,0,0,https://github.com/SuperNSH/amplify,AWS Amplify Events for Native Shell: Sans-I/O aws-appsync-event-ws pub/sub state machine and HTTP /event publisher
+2026-12-10T10:16:37.769588Z,nsh-amplify-storage,0.1.0,0,0,https://github.com/SuperNSH/amplify,AWS Amplify Storage for Native Shell: Sans-I/O S3 via rusty-s3 0.12 with sign_with_time and Gen 2 paths
