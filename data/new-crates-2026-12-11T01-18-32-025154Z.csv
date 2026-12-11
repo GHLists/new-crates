@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T00:19:19.546086Z,nestrs-sea-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-sea entity decorators.
+2026-12-11T00:19:42.446399Z,emu198x-machine-sega-master-system-2-ntsc,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystem2Ntsc board
+2026-12-11T00:20:05.014701Z,bald-script-eval-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T00:23:47.943256Z,emptyhand-eval,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's model profiles and tool-call conformance suite, run through the real agent loop"
+2026-12-11T00:24:16.127903Z,emptyhand-control,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's session controller, MCP client and ACP server"
+2026-12-11T00:25:55.246085Z,lockwire-ai-marketplace-server,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T00:26:19.200065Z,depclaim,0.1.1,0,0,https://github.com/Brutus1066/depclaim,"Which of your dependency names could someone else claim on npm, PyPI, RubyGems or Packagist? Finds dependency confusion risks."
+2026-12-11T00:27:37.443203Z,origincloud-objectstorage,0.108.0,0,0,https://github.com/origincloudhq/sdk-rust,"The Origin Cloud objectstorage API: buckets: the containers of S3-compatible object storage, which S3 clients address by the bucket's name alone."
+2026-12-11T00:29:17.68128Z,emptyhand-tui,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's interactive terminal session: the full screen, the input, pickers and the conversation's renderer"
+2026-12-11T00:29:28.33208Z,nestrs-testing,0.1.0,0,0,https://github.com/nestrs/nest,Native Rust port of NestJS testing v12.6.3
+2026-12-11T00:29:50.154664Z,emu198x-machine-sega-master-system-2-pal,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystem2Pal board
+2026-12-11T00:30:05.715839Z,bald-toolchain-proof,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T00:30:35.856394Z,emptyhand-server,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,Emptyhand's local web server: the sessions of this machine in a browser and the desktop app
+2026-12-11T00:31:19.596844Z,laravel-rust-locales-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-locales,"Rust port of laravel-lang/locales, laravel-lang/locale-list and laravel-lang/native-locale-names: the Locale enum, the names of every Laravel-Lang locale in every locale, and the service that lists a…"
+2026-12-11T00:31:23.421604Z,laravel-rust-locales,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-locales,"Rust port of laravel-lang/locales, laravel-lang/locale-list and laravel-lang/native-locale-names: available, installed and protected locales, locale aliases, and native and localized locale names for…"
+2026-12-11T00:32:09.609895Z,madrix,1.0.1,0,0,https://github.com/Alimadcorp/madrix-tui,a terminal game where you have to type characters before they touch the bottom edge of the screen
+2026-12-11T00:34:53.707761Z,numerical-relativity,0.1.0,0,0,https://github.com/ncnielsen/tensor,"Numerical relativity: Z4c and Maxwell evolution on 3D grids, linear gravity, constraint-solving initial data, gravitational-wave and angular-momentum measurements"
+2026-12-11T00:34:54.688575Z,numerical-relativity-tensor,0.1.0,0,0,https://github.com/ncnielsen/tensor,"Tensor algebra and curvature for numerical relativity: Christoffel, Riemann, Ricci, Einstein, covariant derivatives; finite-difference derivatives on stable Rust, Enzyme autodiff with the `autodiff`…"
+2026-12-11T00:34:56.828738Z,numerical-relativity-gpu,0.1.0,0,0,https://github.com/ncnielsen/tensor,"CUDA backend for the numerical-relativity solver: in-core, low-storage and out-of-core evolution, bit for bit equal to the CPU code"
+2026-12-11T00:34:59.581154Z,numerical-relativity-pump,0.1.0,0,0,https://github.com/ncnielsen/tensor,"Light-pump experiments in numerical relativity: pump protocols, run files, nonlinear and linear runners with checkpoints"
+2026-12-11T00:35:01.787938Z,nr-run,0.1.0,0,0,https://github.com/ncnielsen/tensor,"Command-line runner for numerical-relativity simulations: TOML run files, resumable queues, checks and format conversion"
+2026-12-11T00:36:02.48479Z,lockwire-ai-marketplace-webui,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T00:37:35.247842Z,snoul-ltx,0.1.0,0,0,https://github.com/snoul-tech/snoul,"Read, write and compact LTX v3 files, the replica format Litestream writes."
+2026-12-11T00:37:37.412039Z,snoul-vfs,0.1.0,0,0,https://github.com/snoul-tech/snoul,"SQLite file layer for Snoul that records the pages each commit changes, with back ends for browser storage (OPFS), disk and memory."
+2026-12-11T00:37:39.557612Z,snoul-store,0.1.0,0,0,https://github.com/snoul-tech/snoul,"SQLite access for Snoul: the shared, writer-only and device stores, system tables and migrations."
+2026-12-11T00:37:43.24613Z,snoul-rules,0.1.0,0,0,https://github.com/snoul-tech/snoul,"Parser, SQL compiler and record evaluator for Snoul's access-rule language."
+2026-12-11T00:37:44.294365Z,snoul-sync,0.1.0,0,0,https://github.com/snoul-tech/snoul,"Litestream-compatible LTX sync for Snoul: push, pull, follow, hand-off, compaction and retention."
+2026-12-11T00:39:36.628596Z,nestrs-throttler-macros,0.1.0,0,0,https://github.com/nestrs/nest,Proc macros for nestrs-throttler decorators.
+2026-12-11T00:39:57.666875Z,emu198x-machine-sega-master-system-japan,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystemJapan board
+2026-12-11T00:40:06.118822Z,bald-wasm-load-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T00:43:15.332276Z,tri-sync,0.1.0,0,0,https://github.com/iamsamyiok/tri-sync,"Three-way sync decision: compare base/local/remote states to decide Upload, Download, Conflict or None — the core of any last-write-wins sync engine"
+2026-12-11T00:43:48.624778Z,emptyhand-runtime,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's headless agent loop alone, a static binary for benchmark task containers"
+2026-12-11T00:46:10.140374Z,lockwire-ai-mcp-aggregator,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T00:49:59.526677Z,emptyhand-cli,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,Emptyhand: an agent harness that leaves the decisions to the model (a Rust port of Microsoft's Freehand)
+2026-12-11T00:50:03.740577Z,emu198x-machine-sega-master-system-pal,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystemPal board
+2026-12-11T00:50:09.96669Z,bald-wasm-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T00:51:27.714398Z,nestrs-p1-adapters,0.1.0,0,0,https://github.com/nestrs/nest,Nest Core registrations for existing Rust ecosystem crates
+2026-12-11T00:53:34.807021Z,universal_serial_bus_host,0.1.0,0,0,https://github.com/partsfoundry/universal_serial_bus_host,"The host side of USB chapter 9 as pure computation: descriptors, the configuration walk, setup packets, device states and enumeration of any device, with boot keyboard, boot mouse, hub, mass storage,…"
+2026-12-11T00:53:44.64629Z,device_tree_blob,0.1.0,0,0,https://github.com/partsfoundry/device_tree_blob,"A flattened device tree parser: bytes in, memory regions, register regions and property values out, with every offset checked"
+2026-12-11T00:53:47.913239Z,jh7110_clock_and_reset,0.1.0,0,0,https://github.com/partsfoundry/jh7110_clock_and_reset,"StarFive JH7110 clock and reset generator logic: register offsets, bring-up plans and both device trees' bindings"
+2026-12-11T00:56:17.475346Z,lockwire-ai-mcp-server,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:00:10.989999Z,bald-elf-incr-cet-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T01:00:21.232584Z,emu198x-runtime-sega-master-system-class,0.53.3,0,0,https://github.com/emu198x/sega-master-system,"Shared runtime, query, snapshot and input surface for the Sega Master System class of machines"
+2026-12-11T01:00:28.142081Z,emu198x-runtime-sega-game-gear,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Sega Game Gear machine profiles and runtime constructors
+2026-12-11T01:01:35.250818Z,nestrs-websockets,0.1.0,0,0,https://github.com/nestrs/nest,Native NestJS v12.6.3 WebSocket gateways
+2026-12-11T01:01:51.402626Z,jhcs-core,0.1.0,0,0,https://github.com/GeovaneEstanislau/jhcs-rs,Core abstraction layer for Jinn Heterogeneous Compute Service (JHCS)
+2026-12-11T01:02:10.025761Z,jhcs-backend-cpu,0.1.0,0,0,https://github.com/GeovaneEstanislau/jhcs-rs,Scalar reference backend for JHCS (baseline execution and numerical verification)
+2026-12-11T01:02:34.76157Z,jhcs-backend-simd,0.1.0,0,0,https://github.com/GeovaneEstanislau/jhcs-rs,Runtime-dispatched x86 SIMD backend for JHCS with a scalar fallback
+2026-12-11T01:03:32.013878Z,sigvyr,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:03:33.22072Z,sigvyr-cli,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:03:33.784582Z,sigvyr-cms,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:03:34.821067Z,sigvyr-core,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:03:35.842752Z,sigvyr-crypto,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:06:24.827748Z,lockwire-ai-prov,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:06:25.344853Z,sigvyr-mcp,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:10:04.072936Z,bald-elf-lto-relink,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T01:10:36.909134Z,emu198x-runtime-sega-master-system,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Sega Master System machine profiles and runtime constructors
+2026-12-11T01:11:48.263867Z,nestrs-platform-socket-io,0.1.0,0,0,https://github.com/nestrs/nest,Socket.IO platform adapter for the Rust port of NestJS
+2026-12-11T01:15:37.172352Z,sigvyr-openbao,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:16:22.584244Z,diavasi-adapter-object,0.16.0,0,0,https://github.com/diavasis/diavasi,S3 and local-file reference sources for Diavasi
+2026-12-11T01:16:32.156267Z,lockwire-ai-prov-attribution,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:18:12.675287Z,crash-report,0.1.0,0,0,https://github.com/larsbrubaker/crash-report-rust,"Panic reports for desktop Rust apps: saved on the crash, sent on the next start with the user's consent, symbolicated by the server."
