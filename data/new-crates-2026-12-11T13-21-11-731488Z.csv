@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T12:18:43.701205Z,bald-input-parse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:18:52.100107Z,bald-input-shared,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:20:08.245167Z,bald-pe-section-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:20:29.820252Z,columnite,0.0.0,0,0,https://github.com/columnite/columnite,"Columnite, a single-node HTAP database in Rust. Pre-alpha and under active development; this release is not usable yet."
+2026-12-11T12:21:42.258824Z,chessdb-exec,0.3.0,0,0,https://github.com/forceply/chessdb,Optional reusable native execution algorithms for ChessDB.
+2026-12-11T12:21:44.876857Z,chessdb-conformance,0.3.0,0,0,https://github.com/forceply/chessdb,Independent golden fixtures and conformance checks for ChessDB drivers.
+2026-12-11T12:24:27.049749Z,vogls-utils,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Data structures shared by the crates of the Vogls Verilog simulator
+2026-12-11T12:24:27.646333Z,vogls-world,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,The interface between Vogls Verilog simulations and the outside world
+2026-12-11T12:24:29.565676Z,vogls-bits,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Two- and four-valued bit-vector arithmetic for the Vogls Verilog simulator
+2026-12-11T12:24:31.67978Z,vogls-ir,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,The intermediate representation and optimizer of the Vogls Verilog simulator
+2026-12-11T12:24:33.696976Z,vogls-codegen,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Shared code generation and register allocation for the Vogls Verilog simulator
+2026-12-11T12:25:49.476604Z,citadel_media,0.15.0,0,0,https://github.com/Avarok-Cybersecurity/Citadel-Protocol,"Codec-agnostic media framing, reassembly and jitter buffering for the citadel protocol (pure, no I/O)"
+2026-12-11T12:25:49.994873Z,citadel_phrase,0.15.0,0,0,https://github.com/Avarok-Cybersecurity/Citadel-Protocol,The Citadel recovery phrase: 24 words of the BIP-39 English list encoding a 32-byte seed with a SHA3 check
+2026-12-11T12:25:54.757144Z,citadel_negotiation,0.15.0,0,0,https://github.com/Avarok-Cybersecurity/Citadel-Protocol,"A pure, glare-safe negotiator for in-session settings between two Citadel peers"
+2026-12-11T12:25:55.645601Z,citadel_link,0.15.0,0,0,https://github.com/Avarok-Cybersecurity/Citadel-Protocol,"The pure core of the Citadel RobustConnectionManager: link typestates, the heal state machine, the settings decision and the undelivered-payload outbox"
+2026-12-11T12:27:04.162409Z,makegov-tango-derive,0.5.1,0,0,https://github.com/makegov/tango-rust,The tolerant Deserialize derive behind makegov-tango's typed records
+2026-12-11T12:28:49.640179Z,ribwork,0.0.1,0,0,https://github.com/ribwork/ribwork,Self-hosted headless platform (work in progress)
+2026-12-11T12:28:53.747538Z,aimer_decoration,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_decoration, a part of the Aimer UI framework."
+2026-12-11T12:29:10.612268Z,blindenv,0.0.1,0,0,https://github.com/blindenv/blindenv,Zero-plaintext secret/token injection proxy and macOS Keychain CLI runner for AI agents
+2026-12-11T12:29:38.718013Z,aimer_frame_stats,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_frame_stats, a part of the Aimer UI framework."
+2026-12-11T12:29:49.071106Z,ts-to-rust,0.1.0,0,0,https://github.com/ChristopherVR/ts-to-rust,"Compiles a typed subset of TypeScript to dependency-free, safe Rust source"
+2026-12-11T12:30:05.37005Z,bald-layout-bin-merge-scan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:32:19.893851Z,wavecraft-qc-core,4.0.10,0,0,https://github.com/yangdw2024/WaveCraft,"WaveCraft quantum chemistry wavefunction core: Gaussian .fchk/.wfn/.cube parser, f64 Marching Cubes, ESP/RDG evaluators, and Multiwfn process bridge."
+2026-12-11T12:32:54.437587Z,loomgate-core,2.1.1,0,0,https://github.com/yangdw2024/LoomGate,"Tauri-embeddable AI Gateway kernel: Lossless Canonical IR, Zero-Buffer SSE FSM, Sticky P2C Router, 4-Tier Governance, SQLite WAL Trajectory Store, and Atomic CLI Takeover."
+2026-12-11T12:36:45.857488Z,rasterizeddb_asm,0.1.0,0,0,https://github.com/milen-denev/rasterizeddb,"RasterizedDB's lowest-level kernels: small, specialised loops over column cells, written with vector instructions and held to a plain reference."
+2026-12-11T12:40:11.105988Z,bald-output-dyn-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:46:26.598567Z,wavecraft-app,4.0.10,0,0,https://github.com/yangdw2024/WaveCraft,"WaveCraft Axum HTTP + WebGL backend serving f64 wavefunction iso-surfaces, BWR ESP maps, and Multiwfn 3.8 analysis."
+2026-12-11T12:46:27.091648Z,mcp-rust-json-schema,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,JSON Schema generation and argument validation for MCP services
+2026-12-11T12:46:28.796273Z,mcp-rust-macros,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,"Attribute macros for declaring MCP tools, resources, and prompts"
+2026-12-11T12:46:30.868548Z,mcp-rust-core,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,"Protocol types, dispatch, and session handling for the Rust MCP SDK"
+2026-12-11T12:46:32.771704Z,mcp-rust-http,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,Streamable HTTP transport for Rust MCP servers
+2026-12-11T12:46:34.695883Z,mcp-rust-server,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,Server runtime and stdio transport for the Rust MCP SDK
+2026-12-11T12:47:01.552389Z,tessela-observability-jsonl,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Bounded asynchronous JSONL exporter for sanitized agent observability events
+2026-12-11T12:47:19.308017Z,tessela-observability-metrics,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Bounded low-cardinality metrics aggregation for typed agent events
+2026-12-11T12:47:37.039986Z,tessela-observability-otlp,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Bounded OTLP/HTTP JSON encoding for completed agent spans
+2026-12-11T12:47:57.057391Z,tessela-policy,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Política de rotas, JWT e selagem de credenciais do Tessela"
+2026-12-11T12:48:18.141472Z,tessela-runtime,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Deterministic model/tool execution loop for framework agents
+2026-12-11T12:48:44.369494Z,aimer_gesture,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_gesture, a part of the Aimer UI framework."
+2026-12-11T12:50:03.95004Z,bald-layout-builtin-segments,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:53:16.623405Z,aimer_provider,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_provider, a part of the Aimer UI framework."
+2026-12-11T12:53:30.130312Z,aimer_style,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_style, a part of the Aimer UI framework."
+2026-12-11T12:54:52.20383Z,kiseri,0.0.0,0,0,https://github.com/riipandi/kiseri,A dialect-aware SQL query builder for Rust
+2026-12-11T12:54:52.75662Z,kiseri-cli,0.0.0,0,0,https://github.com/riipandi/kiseri,"Command-line tool for kiseri: migrations, seeds, and one-off queries"
+2026-12-11T12:54:53.260814Z,kiseri-postgres,0.0.0,0,0,https://github.com/riipandi/kiseri,PostgreSQL dialect for the kiseri SQL query builder
+2026-12-11T12:54:53.843608Z,kiseri-sqlite,0.0.0,0,0,https://github.com/riipandi/kiseri,SQLite dialect for the kiseri SQL query builder
+2026-12-11T12:54:54.323474Z,kiseri-turso,0.0.0,0,0,https://github.com/riipandi/kiseri,Turso dialect for the kiseri SQL query builder
+2026-12-11T12:55:05.422125Z,aimer_flex,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_flex, a part of the Aimer UI framework."
+2026-12-11T12:55:18.995726Z,ferlie,0.8.0,0,0,https://github.com/t7spotter/ferlie,A mouse-friendly terminal text editor
+2026-12-11T13:00:07.84179Z,bald-layout-script-defaults,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T13:00:14.331385Z,crypto-kat,0.1.0,0,0,https://github.com/chainsoftware/crypto-kat,Provider-agnostic Known Answer Test (KAT/CAST) startup self-test building block for FIPS 140-3 style cryptographic modules. Zero runtime dependencies.
+2026-12-11T13:00:52.746428Z,upload-server,0.1.0,0,0,https://github.com/ZocketZero/upload-server,A simple HTTP file upload server written in Rust using actix-web.
+2026-12-11T13:07:40.038642Z,aimer_container,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_container, a part of the Aimer UI framework."
+2026-12-11T13:07:48.221032Z,mcp-sdk-rust,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,Rust SDK for Model Context Protocol servers over stdio and HTTP
+2026-12-11T13:07:58.559646Z,paros-consensus,0.2.0,0,0,https://github.com/PierreZ/paros,"Sans-IO Multi-Paxos state machine core: no I/O, no clock, no randomness, zero dependencies"
+2026-12-11T13:08:04.333299Z,paros-controller,0.2.0,0,0,https://github.com/PierreZ/paros,The journal controller of paros: a pure function that reads the feedback of the deployments of one Paxos journal and decides at most one order to heal it
+2026-12-11T13:09:02.70933Z,mcp-rust-actix-web,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,actix-web host adapter for Rust MCP services
+2026-12-11T13:09:09.46644Z,rustprisma-schema,0.1.0,0,0,,"Prisma-inspired schema parser and validator for RustPrisma, providing lexical analysis, parsing, AST representation, and detailed validation diagnostics."
+2026-12-11T13:09:27.008364Z,chipai,0.23.1,0,0,https://github.com/XopoIII/chipai,"Proxy and scoped DNS for AI CLIs and sites blocked by region: Antigravity (agy), Gemini, ChatGPT, Claude, Copilot, Grok"
+2026-12-11T13:10:28.426061Z,rustprisma-generator,0.1.0,0,0,,"Deterministic Rust code generator for RustPrisma, transforming validated Prisma-inspired schemas into type-safe database models and query interfaces."
+2026-12-11T13:10:46.925463Z,rust-prisma,0.1.0,0,0,https://github.com/loseex/rust-prisma,"A schema-first Rust ORM with a Prisma-inspired DSL, PostgreSQL support, type-safe queries, and deterministic code generation."
+2026-12-11T13:12:27.477591Z,stream-agents,0.1.0,0,0,https://github.com/GetStream/stream-agents-rust,Server-side Rust SDK for Stream's agents backend
+2026-12-11T13:12:50.743598Z,tagwake,0.1.0,0,0,,Deploy a pinned Git commit over SSH and tag the release after verification.
+2026-12-11T13:15:05.61499Z,mcp-rust-poem,0.1.0,0,0,https://github.com/iDigimon/mcp-sdk-rust,poem host adapter for Rust MCP services
+2026-12-11T13:15:21.665637Z,aimer_grid,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_grid, a part of the Aimer UI framework."
+2026-12-11T13:20:39.346243Z,vogls-frontend,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Diagnostics and symbol tables for the Vogls Verilog simulator
+2026-12-11T13:20:39.627656Z,vogls-runtime,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Event scheduling and runtime services for the Vogls Verilog simulator
+2026-12-11T13:20:41.274616Z,vogls-codegen-clif,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,The Cranelift JIT backend of the Vogls Verilog simulator
+2026-12-11T13:20:42.081909Z,vogls-sdf,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Standard Delay Format (SDF) parser for the Vogls Verilog simulator
+2026-12-11T13:20:42.404868Z,vogls-vcd,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Value Change Dump (VCD) output for the Vogls Verilog simulator
