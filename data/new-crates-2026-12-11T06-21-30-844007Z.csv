@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T05:19:30.674147Z,gpui-platform-macos-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,The macOS platform backend for GPUI
+2026-12-11T05:19:37.68074Z,lockwire-mailproxy-owner-auth,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T05:21:04.558689Z,gpui-platform-web-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,The web platform backend for GPUI
+2026-12-11T05:22:00.862012Z,yiji-bazi-core,0.1.0,0,0,https://github.com/yiji-labs/yiji-bazi,"Deterministic Chinese Sexagenary (Ganzhi) calendar and BaZi (Four Pillars) calculation engine with global True Solar Time, luck cycles, relation graphs, symbolic stars, and reverse Ganzhi date search."
+2026-12-11T05:22:37.580758Z,gpui-renderer-d3d11-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,A Direct3D 11 renderer for GPUI
+2026-12-11T05:23:09.34623Z,aimer_cupid_font,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Font parsing, shaping, fallback and glyph rasterization for the Cupid rendering engine"
+2026-12-11T05:24:10.387663Z,gpui-platform-windows-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,The Windows platform backend for GPUI
+2026-12-11T05:24:26.557859Z,emu198x-runtime-sinclair-zx-spectrum,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Sinclair ZX Spectrum family runtime over concrete board owners
+2026-12-11T05:26:06.652779Z,firstbytefast,1.0.0,0,0,https://github.com/firstbytefast/rust-sdk,"Rust client for FirstByte: telephony, media streaming, and realtime tracks over QUIC."
+2026-12-11T05:29:44.940019Z,lockwire-mailproxy-package,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T05:29:49.675932Z,laravel-rust-country-names-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-country-names,"Rust port of laravel-lang/native-country-names: the country of every Laravel-Lang locale, with its native name and its name in every other locale, without a framework. Community package, not affiliat…"
+2026-12-11T05:29:52.839995Z,laravel-rust-country-names,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-country-names,"Rust port of laravel-lang/native-country-names: the country of every Laravel-Lang locale, named in its own language and in every other locale, for Laravel for Rust and for programs without a framewor…"
+2026-12-11T05:33:03.573792Z,aimer_directx,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The native Direct3D 12 backend for the Cupid rendering engine
+2026-12-11T05:35:22.373168Z,excavate-rs,0.1.0,0,0,https://github.com/omnizip/excavate-rs,Rust port of excavate — recursive nested-archive extraction
+2026-12-11T05:38:12.812325Z,cabriolet-py,0.1.0,0,0,https://github.com/omnizip/cabriolet-rs,PyO3 binding: the cabriolet CAB reader as a native Python extension
+2026-12-11T05:38:37.825749Z,cabriolet-wasm,0.1.0,0,0,https://github.com/omnizip/cabriolet-rs,wasm-bindgen binding: the cabriolet CAB reader for JS/TS
+2026-12-11T05:39:52.400463Z,lockwire-mailproxy-portholder,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T05:40:20.586377Z,excavate-py,0.1.0,0,0,https://github.com/omnizip/excavate-rs,PyO3 binding: the excavate archive extraction as a native Python extension
+2026-12-11T05:40:26.073999Z,excavate-wasm,0.1.0,0,0,https://github.com/omnizip/excavate-rs,wasm-bindgen binding: the excavate archive extraction for JS/TS
+2026-12-11T05:45:12.969368Z,sorta-next-rsx,0.0.1,0,0,https://github.com/christopher-caldwell/sorta-next,The rsx! and maud! macros of sorta-next: a fork of hypertext-macros 0.12.1 with component builders and clearer errors.
+2026-12-11T05:45:15.69196Z,sorta-next-macros,0.0.1,0,0,https://github.com/christopher-caldwell/sorta-next,"The #[component] attribute of sorta-next: functions as rsx! tags with checked, optional props."
+2026-12-11T05:45:18.47621Z,sorta-next-build,0.0.1,0,0,https://github.com/christopher-caldwell/sorta-next,"The build.rs half of sorta-next: the router from src/app, the hashed stylesheet and client scripts."
+2026-12-11T05:45:23.8009Z,sorta-next,0.0.1,0,0,https://github.com/christopher-caldwell/sorta-next,"A small file-routed HTML framework on axum: pages, layouts, checked rsx! components, forms as handlers, static export."
+2026-12-11T05:45:30.781696Z,chik-rue-clvk,0.12.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,Converts CLVK values to and from their textual representation.
+2026-12-11T05:45:47.680844Z,chik-rue-types,0.12.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,A type system for the Rue programming language.
+2026-12-11T05:45:58.098904Z,chik-rue-lir,0.12.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,Provides a low-level intermediate representation that compiles to CLVK.
+2026-12-11T05:46:15.333745Z,chik-rue-hir,0.12.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,Provides a high-level intermediate representation of the Rue programming language.
+2026-12-11T05:46:29.315749Z,chik-rue-lint,0.12.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,"Lints for the Rue programming language, which run as passes after compilation."
+2026-12-11T05:50:00.06058Z,lockwire-mailproxy-ports,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T05:50:57.260155Z,parallax-style,0.8.0,0,0,https://github.com/xuckless/parallax,"CSS- and Tailwind-like styling and motion for Parallax apps: style transitions, shared-element morphs (layout ids), inline variants, stagger, keyframes, scroll-driven timelines and tailwindcss-animat…"
+2026-12-11T05:53:22.024538Z,chik-rue-compiler,0.12.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,A compiler for the Rue programming language.
+2026-12-11T05:57:42.025323Z,atomic-config,1.0.0,0,0,https://github.com/LeHuman/atomic-config,"A robust, versioned, and atomic TOML configuration manager"
+2026-12-11T05:58:10.394061Z,bald-args-pe-conflicts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T05:59:34.181051Z,coros,0.6.0,0,0,https://github.com/nunenuh/coros-rs,Unofficial Rust client for COROS Training Hub (not affiliated with COROS)
+2026-12-11T06:00:07.331409Z,lockwire-mailproxy-provision,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T06:02:50.988717Z,pylon-cpp-sys,0.1.0,0,0,https://github.com/JSB-Unscarred/pylon-cpp-rs,Raw bindings to a C shim over the Basler pylon C++ SDK
+2026-12-11T06:03:51.350708Z,mimo-pet,0.1.0,0,0,https://github.com/thaleoo/mimo,"A little terminal companion made of expressive eyes: lo-fi music, focus time, games and breaks"
+2026-12-11T06:04:38.257234Z,viso-ui,0.1.0,0,0,https://github.com/visoui/viso,"The retained UI runtime of Viso: nodes, state, layout, input and semantics."
+2026-12-11T06:05:03.497819Z,viso-view,0.1.0,0,0,https://github.com/visoui/viso,The runtime of a compiled Viso view.
+2026-12-11T06:05:07.101138Z,pylon-cpp-rs,0.1.0,0,0,https://github.com/JSB-Unscarred/pylon-cpp-rs,Safe Rust bindings for the Basler pylon C++ SDK
+2026-12-11T06:05:25.148319Z,viso-widgets,0.1.0,0,0,https://github.com/visoui/viso,The official Viso widget kit.
+2026-12-11T06:05:38.926357Z,viso,0.1.0,0,0,https://github.com/visoui/viso,"Rust-native, GPU-first, cross-platform application framework."
+2026-12-11T06:06:14.152974Z,chik-sdk-daemon,0.39.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,Chik daemon websocket client with RPC support via ChikRpcClient trait.
+2026-12-11T06:10:14.500014Z,lockwire-mailproxy-repo-rules,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T06:13:15.718717Z,bald-elf-replace-kept-loaded,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T06:18:48.12615Z,lairport-device,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"The device for Lairport apps: an install ID, the model, the battery, the flashlight, and the app's settings page."
+2026-12-11T06:19:05.574787Z,chik-sdk-cli,0.39.0,0,0,https://github.com/Chik-Network/chik-wallet-sdk,Command line tools powered by the Chik Wallet SDK.
+2026-12-11T06:20:19.510124Z,cache-padded-slice,0.1.0,0,0,https://github.com/vigna/cache-padded-slice-rs,"Cache-line-aligned slices padded to whole cache lines, to avoid false sharing"
+2026-12-11T06:20:22.046892Z,lockwire-mcp-server,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
