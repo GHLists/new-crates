@@ -8,49 +8,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 11:18 UTC
+## Latest list — 2026-12-11 12:18 UTC
 
-New crates published between 2026-12-11 10:18 UTC and 2026-12-11 11:18 UTC.
+New crates published between 2026-12-11 11:18 UTC and 2026-12-11 12:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T11-18-34-132478Z.csv)
+[Full CSV](data/new-crates-2026-12-11T12-18-41-379834Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 10:20:14 | [bald-macho-dyld](https://crates.io/crates/bald-macho-dyld) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 10:20:31 | [dg-ui](https://crates.io/crates/dg-ui) | 0.2.0 | 0 | The UI that Directive Games' GPUI desktop apps share: their colour themes and t… |
-| 2026-12-11 10:26:51 | [mcp-lazy-gateway](https://crates.io/crates/mcp-lazy-gateway) | 0.1.0 | 0 | Stdio MCP gateway that reaches child MCP servers on demand with a tiny constant… |
-| 2026-12-11 10:28:04 | [viso-project](https://crates.io/crates/viso-project) | 0.1.0 | 0 | Project discovery, configuration and build identity for the Viso tooling. |
-| 2026-12-11 10:30:11 | [bald-output-apply-ppc32](https://crates.io/crates/bald-output-apply-ppc32) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 10:32:22 | [aimer_text_pipeline](https://crates.io/crates/aimer_text_pipeline) | 26.0.0-alpha | 0 | Glyph atlas and text render pipeline for the Cupid rendering engine |
-| 2026-12-11 10:32:40 | [aimer_scene](https://crates.io/crates/aimer_scene) | 26.0.0-alpha | 0 | Backend-independent draw lists, render tree, compositor and frame packets for t… |
-| 2026-12-11 10:33:14 | [aimer_cupid](https://crates.io/crates/aimer_cupid) | 26.0.0-alpha | 0 | A rendering engine that optimized for the ui framework |
-| 2026-12-11 10:33:23 | [aimer_canvas](https://crates.io/crates/aimer_canvas) | 26.0.0-alpha | 0 | aimer_canvas, a part of the Aimer UI framework. |
-| 2026-12-11 10:38:17 | [viso-package](https://crates.io/crates/viso-package) | 0.1.0 | 0 | App packaging for the Viso tooling. |
-| 2026-12-11 10:43:03 | [throng-arena](https://crates.io/crates/throng-arena) | 0.4.0 | 0 | Adversarial co-evolution for throng: red scenarios, blue defenses, a determinis… |
-| 2026-12-11 10:43:15 | [aimer_element](https://crates.io/crates/aimer_element) | 26.0.0-alpha | 0 | aimer_element, a part of the Aimer UI framework. |
-| 2026-12-11 10:48:44 | [viso-tooling](https://crates.io/crates/viso-tooling) | 0.1.0 | 0 | The services the Viso tools share. |
-| 2026-12-11 10:50:14 | [rusthand-runtime](https://crates.io/crates/rusthand-runtime) | 0.0.0 | 0 | Early placeholder for the agent loop of rusthand, a Rust port of Freehand. Not… |
-| 2026-12-11 10:50:18 | [rusthand](https://crates.io/crates/rusthand) | 0.0.0 | 0 | Early placeholder for rusthand, a Rust port of the Freehand agent harness. Not… |
-| 2026-12-11 10:56:38 | [wda-core](https://crates.io/crates/wda-core) | 0.1.0 | 0 | Windows desktop automation core: input, capture, windows, OCR and image matching |
-| 2026-12-11 10:59:03 | [aimer_widget_core](https://crates.io/crates/aimer_widget_core) | 26.0.0-alpha | 0 | aimer_widget_core, a part of the Aimer UI framework. |
-| 2026-12-11 10:59:14 | [viso-cli](https://crates.io/crates/viso-cli) | 0.1.0 | 0 | The viso command-line tool: create, run, check, test and package Viso apps. |
-| 2026-12-11 11:01:47 | [miasma1024](https://crates.io/crates/miasma1024) | 0.1.0 | 0 | Original high-performance ARX block cipher Miasma1024 (1024-bit block, 1024-bit… |
-| 2026-12-11 11:02:05 | [crisol-dialogs](https://crates.io/crates/crisol-dialogs) | 1.17.0 | 0 | Native file and message dialogs for egui/winit apps that never block the event… |
-| 2026-12-11 11:03:06 | [aimer_arrlist](https://crates.io/crates/aimer_arrlist) | 26.0.0-alpha | 0 | aimer_arrlist, a part of the Aimer UI framework. |
-| 2026-12-11 11:06:08 | [kus-markdown](https://crates.io/crates/kus-markdown) | 0.1.0 | 0 | Zero-cost markdown generation with type-safe validated strings |
-| 2026-12-11 11:07:09 | [tessela-approval-action](https://crates.io/crates/tessela-approval-action) | 1.0.0 | 0 | Versioned structural preparation of public action previews |
-| 2026-12-11 11:07:16 | [tessela-channels](https://crates.io/crates/tessela-channels) | 1.0.0 | 0 | Inbound webhook demand verification primitives |
-| 2026-12-11 11:07:26 | [tessela-content-boundary](https://crates.io/crates/tessela-content-boundary) | 1.0.0 | 0 | Safe boundary types for untrusted agent context content |
-| 2026-12-11 11:07:56 | [tessela-contract-conformance](https://crates.io/crates/tessela-contract-conformance) | 1.0.0 | 0 | Checagens de conformidade dos contratos JSON públicos do Tessela |
-| 2026-12-11 11:08:03 | [tessela-costs](https://crates.io/crates/tessela-costs) | 1.0.0 | 0 | Deterministic fixed-point cost estimates from reported model token usage |
-| 2026-12-11 11:08:31 | [myth_gaussian](https://crates.io/crates/myth_gaussian) | 0.4.0 | 0 | Experimental Gaussian package and stream schemas for the Myth engine. |
-| 2026-12-11 11:08:31 | [myth_gizmos](https://crates.io/crates/myth_gizmos) | 0.4.0 | 0 | Platform-independent helper geometry and transactional 3D manipulation for Myth… |
-| 2026-12-11 11:08:33 | [myth_project](https://crates.io/crates/myth_project) | 0.4.0 | 0 | Portable project manifests and persistent scene catalogs for Myth. |
-| 2026-12-11 11:08:34 | [myth_terrain](https://crates.io/crates/myth_terrain) | 0.4.0 | 0 | CPU terrain asset schema, codecs, validation, and geometry for Myth. |
-| 2026-12-11 11:08:49 | [myth_scene_io](https://crates.io/crates/myth_scene_io) | 0.4.0 | 0 | Versioned authoring documents and scene persistence for Myth. |
-| 2026-12-11 11:09:26 | [viso-woff2](https://crates.io/crates/viso-woff2) | 0.1.0 | 0 | Minimal WOFF2 to sfnt font decompressor for VISO |
-| 2026-12-11 11:13:14 | [aimer_async_builder](https://crates.io/crates/aimer_async_builder) | 26.0.0-alpha | 0 | aimer_async_builder, a part of the Aimer UI framework. |
-| 2026-12-11 11:14:38 | [tauri-plugin-notch](https://crates.io/crates/tauri-plugin-notch) | 0.1.0 | 0 | Dynamic notch notifications for Tauri 2 on macOS |
+| 2026-12-11 11:23:14 | [aimer_focusable](https://crates.io/crates/aimer_focusable) | 26.0.0-alpha | 0 | aimer_focusable, a part of the Aimer UI framework. |
+| 2026-12-11 11:24:52 | [filament-laravel](https://crates.io/crates/filament-laravel) | 0.1.0-alpha.1 | 0 | Filament for Laravel. Under development; not ready for use. |
+| 2026-12-11 11:29:18 | [signal-ssg-core](https://crates.io/crates/signal-ssg-core) | 1.2.2 | 0 | Canonical immutable site model, identities, queries, and core diagnostics for S… |
+| 2026-12-11 11:29:34 | [signal-ssg-markdown](https://crates.io/crates/signal-ssg-markdown) | 1.2.2 | 0 | Markdown and front-matter parsing with owned derived representation for Signal… |
+| 2026-12-11 11:29:55 | [signal-ssg-render](https://crates.io/crates/signal-ssg-render) | 1.2.2 | 0 | Renderer abstraction and MiniJinja implementation for Signal SSG |
+| 2026-12-11 11:29:58 | [signal-ssg-generators](https://crates.io/crates/signal-ssg-generators) | 1.2.2 | 0 | Generator abstractions and projections for Signal SSG |
+| 2026-12-11 11:30:07 | [signal-ssg](https://crates.io/crates/signal-ssg) | 1.2.2 | 0 | CLI, configuration loading, and build orchestration for Signal SSG |
+| 2026-12-11 11:30:22 | [kubectl-nodes](https://crates.io/crates/kubectl-nodes) | 0.1.0 | 0 | A kubectl plugin that inventories classic and DRA resources on Kubernetes nodes |
+| 2026-12-11 11:31:38 | [mycelium-db](https://crates.io/crates/mycelium-db) | 0.1.0 | 0 | Byte-level D4/E8 codec and portable format core for Mycelium |
+| 2026-12-11 11:32:21 | [ephetron](https://crates.io/crates/ephetron) | 0.1.0-alpha.1 | 0 | High-precision ephemeris library: planetary positions, time scales, ayanamsas,… |
+| 2026-12-11 11:33:15 | [aimer_widget](https://crates.io/crates/aimer_widget) | 26.0.0-alpha | 0 | aimer_widget, a part of the Aimer UI framework. |
+| 2026-12-11 11:35:08 | [frittura-ssh-hub](https://crates.io/crates/frittura-ssh-hub) | 0.1.2 | 0 | SSH lobby that proxies to frittura terminal games. |
+| 2026-12-11 11:36:40 | [osc-data](https://crates.io/crates/osc-data) | 0.4.0 | 0 | Multimodal data tools and speech audio, annotation, storage, and evaluation |
+| 2026-12-11 11:43:11 | [aimer_animation](https://crates.io/crates/aimer_animation) | 26.0.0-alpha | 0 | aimer_animation, a part of the Aimer UI framework. |
+| 2026-12-11 11:46:24 | [deps-macros](https://crates.io/crates/deps-macros) | 0.1.0 | 0 | The `#[deps]` attribute of the deps crate, and the proc macros behind its `Stat… |
+| 2026-12-11 11:46:27 | [targa-wording](https://crates.io/crates/targa-wording) | 0.1.0 | 0 | Find the wording of scams and abuse in messages and profiles (investment, job,… |
+| 2026-12-11 11:46:32 | [targa-payments](https://crates.io/crates/targa-payments) | 0.1.0 | 0 | Find payment details in messages and profiles: crypto addresses checked by chec… |
+| 2026-12-11 11:52:39 | [ioc-protocol](https://crates.io/crates/ioc-protocol) | 0.1.0 | 0 | What the cognition protocol libraries share: the message format and the state s… |
+| 2026-12-11 11:54:14 | [hasard-vl53l0x](https://crates.io/crates/hasard-vl53l0x) | 0.1.0 | 0 | Async no_std VL53L0X time-of-flight distance sensor driver (TOF200C module) for… |
+| 2026-12-11 11:54:18 | [tup](https://crates.io/crates/tup) | 0.2.6 | 0 | Keep personal Rust tools synced across machines |
+| 2026-12-11 11:54:29 | [ioc-accord](https://crates.io/crates/ioc-accord) | 0.1.0 | 0 | ACCORD protocol library. |
+| 2026-12-11 11:54:47 | [mirui-live](https://crates.io/crates/mirui-live) | 0.61.1 | 0 | Transport-agnostic live hot-reload and bidirectional mirror protocol for mirui… |
+| 2026-12-11 11:55:07 | [ioc-concord](https://crates.io/crates/ioc-concord) | 0.3.0 | 0 | CONCORD protocol library. |
+| 2026-12-11 11:56:48 | [aimer_custom_paint](https://crates.io/crates/aimer_custom_paint) | 26.0.0-alpha | 0 | A widget that hands a box of the layout to application painting code |
+| 2026-12-11 11:56:53 | [tessela-egress](https://crates.io/crates/tessela-egress) | 1.0.0 | 0 | Endpoint and DNS address validation for outbound connections |
+| 2026-12-11 11:57:24 | [tessela-observability](https://crates.io/crates/tessela-observability) | 1.0.0 | 0 | Small process-local structured observability primitives |
+| 2026-12-11 11:57:59 | [tessela-run-queue](https://crates.io/crates/tessela-run-queue) | 1.0.0 | 0 | Fila de execuções do tessela-server com backends plugáveis: memória, Redis Stre… |
+| 2026-12-11 11:58:27 | [tessela-storage](https://crates.io/crates/tessela-storage) | 1.0.0 | 0 | SQLite local persistence foundation for framework agents |
+| 2026-12-11 11:58:50 | [tessela-workflows](https://crates.io/crates/tessela-workflows) | 1.0.0 | 0 | In-memory DAG execution for correlated agent workflows |
+| 2026-12-11 12:02:45 | [font-subset-cli](https://crates.io/crates/font-subset-cli) | 0.2.0 | 0 | OpenType font subsetting CLI |
+| 2026-12-11 12:06:46 | [solidafy-ingest-proto](https://crates.io/crates/solidafy-ingest-proto) | 1.0.0 | 0 | The solidafy.ingest.v1 protocol: IngestService and the options a client puts on… |
+| 2026-12-11 12:07:14 | [solidafy-ingest](https://crates.io/crates/solidafy-ingest) | 1.0.0 | 0 | Send events to the Solidafy ingest service: batching, compression, idempotent r… |
+| 2026-12-11 12:11:46 | [evolveos-core-contracts](https://crates.io/crates/evolveos-core-contracts) | 0.2.1 | 0 | Frozen domain contracts for evolve-os: typed errors, integer micro-USD accounti… |
+| 2026-12-11 12:13:30 | [evolveos-ledger-sqlite](https://crates.io/crates/evolveos-ledger-sqlite) | 0.2.1 | 0 | SQLite WAL ledger for evolve-os: append-only events, atomic two-phase budget re… |
+| 2026-12-11 12:13:56 | [evolveos-llm-router](https://crates.io/crates/evolveos-llm-router) | 0.2.1 | 0 | Budget-guarded tiered (Fast/Strong) OpenAI-compatible LLM client for evolve-os… |
+| 2026-12-11 12:14:03 | [evolveos-node-runtime](https://crates.io/crates/evolveos-node-runtime) | 0.2.1 | 0 | Two-stage isolated local execution node for evolve-os: SEARCH/REPLACE patching,… |
+| 2026-12-11 12:14:18 | [laravel-mailers](https://crates.io/crates/laravel-mailers) | 0.1.0 | 0 | Mandrill, Mailjet, MailerSend and Mailtrap mail transports for Laravel Rust, ov… |
+| 2026-12-11 12:14:44 | [evolve-os](https://crates.io/crates/evolve-os) | 0.2.1 | 0 | Local self-evolving code loop: multi-island MAP-Elites search driven by budget-… |
+| 2026-12-11 12:16:23 | [citadel-wtransport-proto](https://crates.io/crates/citadel-wtransport-proto) | 0.7.2 | 0 | Temporary fork of wtransport-proto 0.7.2 (WebTransport over HTTP/3) with fixes… |
+| 2026-12-11 12:16:24 | [citadel-wtransport](https://crates.io/crates/citadel-wtransport) | 0.7.2 | 0 | Temporary fork of wtransport 0.7.2 (WebTransport over HTTP/3) with fixes not ye… |
+| 2026-12-11 12:16:29 | [bald-pe-incr-provider-facts](https://crates.io/crates/bald-pe-incr-provider-facts) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 12:17:07 | [bald-pe-write-plan](https://crates.io/crates/bald-pe-write-plan) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 12:18:28 | [bald-input-format](https://crates.io/crates/bald-input-format) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

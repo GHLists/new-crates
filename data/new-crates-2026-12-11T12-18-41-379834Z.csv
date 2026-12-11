@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T11:23:14.410899Z,aimer_focusable,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_focusable, a part of the Aimer UI framework."
+2026-12-11T11:24:52.115568Z,filament-laravel,0.1.0-alpha.1,0,0,https://github.com/filamentphp/filament,Filament for Laravel. Under development; not ready for use.
+2026-12-11T11:29:18.925964Z,signal-ssg-core,1.2.2,0,0,https://github.com/whepper/signal-ssg,"Canonical immutable site model, identities, queries, and core diagnostics for Signal SSG"
+2026-12-11T11:29:34.224857Z,signal-ssg-markdown,1.2.2,0,0,https://github.com/whepper/signal-ssg,Markdown and front-matter parsing with owned derived representation for Signal SSG (Comrak boundary)
+2026-12-11T11:29:55.243062Z,signal-ssg-render,1.2.2,0,0,https://github.com/whepper/signal-ssg,Renderer abstraction and MiniJinja implementation for Signal SSG
+2026-12-11T11:29:58.091197Z,signal-ssg-generators,1.2.2,0,0,https://github.com/whepper/signal-ssg,Generator abstractions and projections for Signal SSG
+2026-12-11T11:30:07.965989Z,signal-ssg,1.2.2,0,0,https://github.com/whepper/signal-ssg,"CLI, configuration loading, and build orchestration for Signal SSG"
+2026-12-11T11:30:22.187714Z,kubectl-nodes,0.1.0,0,0,https://github.com/rkubectl/kubectl-nodes-rs,A kubectl plugin that inventories classic and DRA resources on Kubernetes nodes
+2026-12-11T11:31:38.967059Z,mycelium-db,0.1.0,0,0,https://github.com/dhaupin/mycelium,Byte-level D4/E8 codec and portable format core for Mycelium
+2026-12-11T11:32:21.506145Z,ephetron,0.1.0-alpha.1,0,0,https://github.com/ephetron/ephetron,"High-precision ephemeris library: planetary positions, time scales, ayanamsas, houses and rise/set, built on NASA JPL ephemerides."
+2026-12-11T11:33:15.415002Z,aimer_widget,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_widget, a part of the Aimer UI framework."
+2026-12-11T11:35:08.546731Z,frittura-ssh-hub,0.1.2,0,0,https://github.com/ricott1/frittura-ssh,SSH lobby that proxies to frittura terminal games.
+2026-12-11T11:36:40.258022Z,osc-data,0.4.0,0,0,https://github.com/di-osc/osc-data,"Multimodal data tools and speech audio, annotation, storage, and evaluation"
+2026-12-11T11:43:11.932961Z,aimer_animation,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_animation, a part of the Aimer UI framework."
+2026-12-11T11:46:24.937288Z,deps-macros,0.1.0,0,0,https://github.com/yasuo-ozu/deps,"The `#[deps]` attribute of the deps crate, and the proc macros behind its `Static!` and `Nat!`."
+2026-12-11T11:46:27.434696Z,targa-wording,0.1.0,0,0,https://github.com/targaxyz/targa-wording-rs,"Find the wording of scams and abuse in messages and profiles (investment, job, romance, giveaway, marketplace, impersonation, phishing, adult, account sales, extortion) by weighing signal families, i…"
+2026-12-11T11:46:32.60774Z,targa-payments,0.1.0,0,0,https://github.com/targaxyz/targa-payments-rs,"Find payment details in messages and profiles: crypto addresses checked by checksum (BTC, EVM, TRON, TON, SOL, LTC, DOGE, XRP), recovery phrases, payment handles and links, gift-card requests, IBANs,…"
+2026-12-11T11:52:39.249785Z,ioc-protocol,0.1.0,0,0,https://github.com/ioc-project/cognition-protocols,What the cognition protocol libraries share: the message format and the state storage.
+2026-12-11T11:54:14.285432Z,hasard-vl53l0x,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-vl53l0x,Async no_std VL53L0X time-of-flight distance sensor driver (TOF200C module) for RISC-V (Hasard) or Embassy on ARM.
+2026-12-11T11:54:18.409658Z,tup,0.2.6,0,0,https://github.com/cesarferreira/tup,Keep personal Rust tools synced across machines
+2026-12-11T11:54:29.478273Z,ioc-accord,0.1.0,0,0,https://github.com/ioc-project/cognition-protocols,ACCORD protocol library.
+2026-12-11T11:54:47.639026Z,mirui-live,0.61.1,0,0,https://github.com/W-Mai/mirui,Transport-agnostic live hot-reload and bidirectional mirror protocol for mirui & mirvm
+2026-12-11T11:55:07.396213Z,ioc-concord,0.3.0,0,0,https://github.com/ioc-project/cognition-protocols,CONCORD protocol library.
+2026-12-11T11:56:48.416647Z,aimer_custom_paint,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,A widget that hands a box of the layout to application painting code
+2026-12-11T11:56:53.04686Z,tessela-egress,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Endpoint and DNS address validation for outbound connections
+2026-12-11T11:57:24.530329Z,tessela-observability,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Small process-local structured observability primitives
+2026-12-11T11:57:59.035824Z,tessela-run-queue,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Fila de execuções do tessela-server com backends plugáveis: memória, Redis Streams e RabbitMQ"
+2026-12-11T11:58:27.262462Z,tessela-storage,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,SQLite local persistence foundation for framework agents
+2026-12-11T11:58:50.20202Z,tessela-workflows,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,In-memory DAG execution for correlated agent workflows
+2026-12-11T12:02:45.767131Z,font-subset-cli,0.2.0,0,0,https://github.com/slowli/font-tools,OpenType font subsetting CLI
+2026-12-11T12:06:46.247195Z,solidafy-ingest-proto,1.0.0,0,0,https://github.com/solidafy/cdk,The solidafy.ingest.v1 protocol: IngestService and the options a client puts on its own messages
+2026-12-11T12:07:14.798546Z,solidafy-ingest,1.0.0,0,0,https://github.com/solidafy/cdk,"Send events to the Solidafy ingest service: batching, compression, idempotent retries"
+2026-12-11T12:11:46.700015Z,evolveos-core-contracts,0.2.1,0,0,https://github.com/yangdw2024/evolve-os,"Frozen domain contracts for evolve-os: typed errors, integer micro-USD accounting, verifier marks and core traits."
+2026-12-11T12:13:30.370046Z,evolveos-ledger-sqlite,0.2.1,0,0,https://github.com/yangdw2024/evolve-os,"SQLite WAL ledger for evolve-os: append-only events, atomic two-phase budget reservations, holdout-isolated marks and MAP-Elites islands."
+2026-12-11T12:13:56.876598Z,evolveos-llm-router,0.2.1,0,0,https://github.com/yangdw2024/evolve-os,Budget-guarded tiered (Fast/Strong) OpenAI-compatible LLM client for evolve-os with reserve/settle/release accounting.
+2026-12-11T12:14:03.286153Z,evolveos-node-runtime,0.2.1,0,0,https://github.com/yangdw2024/evolve-os,"Two-stage isolated local execution node for evolve-os: SEARCH/REPLACE patching, hard wall-clock limits, read-only verifier stage."
+2026-12-11T12:14:18.401774Z,laravel-mailers,0.1.0,0,0,https://github.com/riseno/laravel-mailers,"Mandrill, Mailjet, MailerSend and Mailtrap mail transports for Laravel Rust, over each service's HTTPS API: metadata, categories, tracking and templates through the framework's message API, and verif…"
+2026-12-11T12:14:44.468485Z,evolve-os,0.2.1,0,0,https://github.com/yangdw2024/evolve-os,"Local self-evolving code loop: multi-island MAP-Elites search driven by budget-guarded LLMs, sandboxed evaluation and holdout-gated rollback."
+2026-12-11T12:16:23.207784Z,citadel-wtransport-proto,0.7.2,0,0,https://github.com/Avarok-Cybersecurity/wtransport,Temporary fork of wtransport-proto 0.7.2 (WebTransport over HTTP/3) with fixes not yet released upstream
+2026-12-11T12:16:24.844814Z,citadel-wtransport,0.7.2,0,0,https://github.com/Avarok-Cybersecurity/wtransport,Temporary fork of wtransport 0.7.2 (WebTransport over HTTP/3) with fixes not yet released upstream
+2026-12-11T12:16:29.552641Z,bald-pe-incr-provider-facts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:17:07.453411Z,bald-pe-write-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T12:18:28.389865Z,bald-input-format,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
