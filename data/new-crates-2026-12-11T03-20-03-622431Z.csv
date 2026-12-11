@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T02:21:37.803726Z,emu198x-machine-scorpion-zs256,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"Scorpion ZS-256 machine — Z80, Scorpion ULA (no contention), 256K paged RAM, 4 ROMs, AY chip, Beta disk"
+2026-12-11T02:22:42.059038Z,targa-finding,0.1.0,0,0,https://github.com/targaxyz/targa-rs,"The one result type shared by the Targa tools against spam, scams and abuse: what was found, where, how sure, and why."
+2026-12-11T02:23:03.490431Z,aimer_cupid_gpu,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The GPU backend contract and shared shader sources for the Cupid rendering engine
+2026-12-11T02:26:58.447836Z,opendiads-bytecode,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,The OpenDIADS bytecode contract's Rust face: constants and the .hex image codec.
+2026-12-11T02:27:30.532945Z,lockwire-ai-prov-weighting,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T02:27:45.901428Z,opendiads-rte-sys,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,"Generated raw FFI over the OpenDIADS runtime core header, plus the C89 build."
+2026-12-11T02:28:22.465494Z,mcsup-transport,0.1.0,0,0,https://github.com/xjuunn/mcsup,Remote TLS transport and frame I/O for MCSUP
+2026-12-11T02:31:47.373644Z,emu198x-machine-timex-tc2048,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"Timex TC2048 — 48K Spectrum-compatible with the SCLD chip (8 video modes, full I/O decode)"
+2026-12-11T02:31:53.333334Z,img2asc,0.5.1,0,0,https://github.com/sunless2day/img2asc,turn images into unicode block-character art
+2026-12-11T02:33:03.841018Z,aimer_events,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_events, a part of the Aimer UI framework."
+2026-12-11T02:33:44.635879Z,targa-unmask,0.2.0,0,0,https://github.com/targaxyz/targa-unmask-rs,"Undo the text tricks that hide words from spam filters: zero-width characters, spaced-out letters, fullwidth and emoji letters, mixed alphabets, leetspeak."
+2026-12-11T02:33:50.602781Z,targa-lookalike,0.3.0,0,0,https://github.com/targaxyz/targa-lookalike-rs,"Detect fake staff, copycat usernames and look-alike domains: Unicode confusables, homoglyphs and mixed scripts (UTS #39)."
+2026-12-11T02:33:58.919896Z,targa-links,0.2.0,0,0,https://github.com/targaxyz/targa-links-rs,"Finds every link in a message on any platform, including hidden and disguised ones (hxxp, example[.]com, spaced out, fullwidth), and says which app it leads to: WhatsApp, Telegram, Discord, Signal an…"
+2026-12-11T02:34:03.123171Z,targa-contacts,0.1.0,0,0,https://github.com/targaxyz/targa-contacts-rs,"Find attempts to move a conversation off a platform: phone numbers written as digits, words or spaced out, spelled-out emails, messenger handles and invitations, in five languages."
+2026-12-11T02:34:06.859159Z,targa-qr,0.1.0,0,0,https://github.com/targaxyz/targa-qr-rs,"Read the QR codes in avatars and posted images, so a platform can check the links and contact details they carry. Image preparation for hard codes, and limits that make it safe on untrusted uploads."
+2026-12-11T02:35:14.329175Z,k7,0.1.0,0,0,https://github.com/cesarferreira/k7,Record terminal GIFs and videos from tape scripts
+2026-12-11T02:37:37.897648Z,lockwire-ai-storage,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T02:41:01.626915Z,trailchart,0.1.1,0,0,https://github.com/signaes/trailchart,"A board where agents, not people, do the work"
+2026-12-11T02:41:57.417555Z,emu198x-machine-sinclair-zx-spectrum-128k,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,ZX Spectrum 128K machine — thin wrapper over the 128K-class core
+2026-12-11T02:43:03.306481Z,aimer_rubick,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_rubick, a part of the Aimer UI framework."
+2026-12-11T02:43:43.727851Z,bovin,0.1.0,0,0,https://github.com/irevoire/bovin,Byte-Ordered VarINts: encode uint on fewer bytes while maintaining their ordering
+2026-12-11T02:44:52.83077Z,opendiads-rte,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,Safe Rust wrapper over the OpenDIADS C89 runtime core.
+2026-12-11T02:45:40.318108Z,opendiads-st,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,"The OpenDIADS Structured Text front end: lexer, parser, AST and lowering."
+2026-12-11T02:46:30.279293Z,opendiads-diag,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,"OpenDIADS diagnostics: the D35 ring drain, the .odiag format and CSV export."
+2026-12-11T02:47:18.37768Z,opendiads-sim,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,The OpenDIADS simulator persona and the pure-Rust reference interpreter.
+2026-12-11T02:47:32.289225Z,snoul-core,0.1.0,0,0,https://github.com/snoul-tech/snoul,"The Snoul engine: collections, records, auth, files, realtime and the change log. Takes a request and returns a response."
+2026-12-11T02:47:45.412361Z,lockwire-ai-training,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T02:47:58.293261Z,snoul-web,0.1.0,0,0,https://github.com/snoul-tech/snoul,"Browser host for the Snoul engine: worker entry point, message protocol and tab coordination."
+2026-12-11T02:48:06.609792Z,opendiads-cli,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,The OpenDIADS toolchain front door: build and run verbs over project.yaml.
+2026-12-11T02:48:27.936866Z,snoul-server,0.1.0,0,0,https://github.com/snoul-tech/snoul,"Native host for one Snoul database: HTTP API, realtime, mail, jobs and MCP."
+2026-12-11T02:48:55.807728Z,opendiads-dap-adapter,0.1.0,0,0,https://github.com/chengxuewen/OpenDIADS,A DAP control plane over the OpenDIADS runtime core.
+2026-12-11T02:49:06.76835Z,snoul-hub,0.1.0,0,0,https://github.com/snoul-tech/snoul,"Snoul Hub: runs many Snoul apps side by side, each in its own database, opened on demand. First, sync for a builder's devices."
+2026-12-11T02:52:07.093424Z,emu198x-machine-sinclair-zx-spectrum-issue1,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue1 board owner with RAM population profiles
+2026-12-11T02:52:39.786189Z,plughost-device,0.3.2,0,0,https://github.com/emulette/plughost,MIDI input and output devices timed to an application's audio callback
+2026-12-11T02:53:03.224575Z,aimer_text_buffer,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"A rope text buffer: edits, undo and queries that cost what they touch, not the size of the text"
+2026-12-11T02:53:26.841252Z,snoul-cli,0.1.0,0,0,https://github.com/snoul-tech/snoul,"The snoul command-line tool: pull, restore, check, serve, hub and deploy."
+2026-12-11T02:55:21.80471Z,viso-glyph-a8,0.1.0,0,0,https://github.com/visoui/viso,"Exact A8 glyph coverage for Viso, rasterized or baked."
+2026-12-11T02:55:54.15745Z,viso-macros,0.1.0,0,0,https://github.com/visoui/viso,Derives and compile-time code generation for Viso.
+2026-12-11T02:56:06.800855Z,viso-gpu,0.1.0,0,0,https://github.com/visoui/viso,"A small, statically specialized GPU RHI for Viso: Metal, Vulkan, D3D12, WebGPU and GLES."
+2026-12-11T02:56:25.690354Z,errare-derive,0.0.1-prerelease,0,0,https://github.com/nrc/errare,Derive macros for the Errare crate
+2026-12-11T02:56:28.721321Z,errare,0.0.1-prerelease,0,0,https://github.com/nrc/errare,Library crate for defining and using errors
+2026-12-11T02:56:40.80437Z,snoul,0.1.0,0,0,https://github.com/snoul-tech/snoul,"A backend that runs in a browser tab: one SQLite file, access rules, auth, files and realtime, synced as a Litestream replica."
+2026-12-11T02:56:41.131307Z,viso-text,0.1.0,0,0,https://github.com/visoui/viso,"The text and font runtime of Viso: shaping, BiDi, line layout and glyph rasterization."
+2026-12-11T02:57:04.605181Z,viso-dev-protocol,0.1.0,0,0,https://github.com/visoui/viso,The development link between the viso CLI and a running Viso app.
+2026-12-11T02:57:53.698701Z,lockwire-build,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T03:00:20.645355Z,mcsup-service,0.1.0,0,0,https://github.com/xjuunn/mcsup,Business orchestration for MCSUP
+2026-12-11T03:00:38.182252Z,mcsup-backend,0.1.0,0,0,https://github.com/xjuunn/mcsup,Local and remote execution backends for MCSUP
+2026-12-11T03:00:48.684717Z,mcsup-plugin,0.1.0,0,0,https://github.com/xjuunn/mcsup,"Plugin host runtime for MCSUP: process, endpoint, frames, sessions"
+2026-12-11T03:01:10.022732Z,qtn-zk,0.5.0,0,0,https://github.com/quantumtrust-network/qtn,"QuantumTrust Network (qtn-zk): Plonky3 Goldilocks + Poseidon2 Zero-Knowledge STARK circuits (ReshareDealAir, ReshareAccAir, SignDisputeAir, VetKdCiphertextAir, FinalityAggregateAir) and FIPS 203 ML-K…"
+2026-12-11T03:01:13.349Z,qtn-core,0.5.0,0,0,https://github.com/quantumtrust-network/qtn,"QuantumTrust Network (qtn-core) Devnet Prototype: Self-Sustaining PoS-BFT Post-Quantum PKI Public Blockchain, Dual-Root CQRP MTC, Threshold ML-DSA-65 CA, ZK-Bound PQ-vetKD, ACME v2 (ML-DSA-65 + ES256…"
+2026-12-11T03:01:16.139767Z,qtn-cli,0.5.0,0,0,https://github.com/quantumtrust-network/qtn,"Zero-dependency user, developer, and operator CLI for QuantumTrust Network (keygen, vanity AccountId miner, COSE_Sign1 transactions, PQ-ICCSA, MTC, PQ-vetKD, and offline verification)"
+2026-12-11T03:01:17.551095Z,qtn-mpc,0.5.0,0,0,https://github.com/quantumtrust-network/qtn,"QuantumTrust Network (qtn-mpc): Pure-Rust arXiv:2601.20917 Profile P2 zero-hardware-trust dealerless DKG, Shamir + edaBits offline Nonce MPC (mod 2*gamma1 & oblivious HighBits), and private MPC rejec…"
+2026-12-11T03:01:21.014312Z,qtn-node,0.5.0,0,0,https://github.com/quantumtrust-network/qtn,"QuantumTrust Network multi-host BFT stack on Commonware (Simplex ML-DSA-65, PQ-hybrid P2P, QMDB/MMR, isolated validator/signer/gateway binaries & deterministic chaos simulator)"
+2026-12-11T03:02:16.445507Z,emu198x-machine-sinclair-zx-spectrum-issue2,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue2 board owner with RAM population profiles
+2026-12-11T03:03:04.282449Z,aimer_venus,26.0.0-alpha,0,0,https://github.com/Cottons29/aimer,"Aimer's UI-thread async runtime: frame-aligned, non-Send task scheduling with an offload pool for blocking work"
+2026-12-11T03:07:00.210022Z,viso-dsl,0.1.0,0,0,https://github.com/visoui/viso,The Viso .vs UI/DSL compiler.
+2026-12-11T03:07:25.75463Z,nexaccess-atspi-connection,0.1.0,0,0,https://github.com/thirawat27/nexaccess,"Connect to AT-SPI2, receive its events and reach applications directly, on zbus 6; fork of atspi-connection."
+2026-12-11T03:08:00.883879Z,lockwire-cli,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T03:11:28.10224Z,mcsup,0.1.0,0,0,https://github.com/xjuunn/mcsup,Professional-grade Minecraft server infrastructure management platform
+2026-12-11T03:12:26.021759Z,emu198x-machine-sinclair-zx-spectrum-issue3,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue3 board owner with RAM population profiles
+2026-12-11T03:13:03.542327Z,aimer_file_picker,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Aimer's file picker: the operating system's own open dialog, as a future"
+2026-12-11T03:13:13.871196Z,proxsh,0.1.1,0,0,https://github.com/StoicDreams/Terminal,"Proxy Terminal: a cross-platform shell with built-in commands, a language people already know, and a translator from PowerShell"
+2026-12-11T03:15:22.471348Z,viso-ui-macros,0.1.0,0,0,https://github.com/visoui/viso,"The ui!, component! and view! macros of Viso."
+2026-12-11T03:18:08.469784Z,lockwire-crypto-fips,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.

@@ -8,69 +8,78 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 02:18 UTC
+## Latest list — 2026-12-11 03:20 UTC
 
-New crates published between 2026-12-11 01:18 UTC and 2026-12-11 02:18 UTC.
+New crates published between 2026-12-11 02:18 UTC and 2026-12-11 03:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T02-18-59-269819Z.csv)
+[Full CSV](data/new-crates-2026-12-11T03-20-03-622431Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 01:18:41 | [cyt-tool-compressor](https://crates.io/crates/cyt-tool-compressor) | 0.1.0 | 0 | Standalone SDK to compress MCP tool payloads on LLM API requests |
-| 2026-12-11 01:20:06 | [bald-elf-replace-localized](https://crates.io/crates/bald-elf-replace-localized) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 01:20:47 | [emu198x-common-sinclair-zx-spectrum](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum) | 0.53.3 | 0 | Shared Spectrum-family hardware building blocks |
-| 2026-12-11 01:21:59 | [nestrs-platform-ws](https://crates.io/crates/nestrs-platform-ws) | 0.1.0 | 0 | Raw WebSocket platform adapter for the Rust port of NestJS |
-| 2026-12-11 01:25:39 | [fwid](https://crates.io/crates/fwid) | 0.2.0 | 0 | A random identifier with time-series sortability |
-| 2026-12-11 01:25:41 | [sigvyr-gui](https://crates.io/crates/sigvyr-gui) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:26:39 | [lockwire-ai-prov-context](https://crates.io/crates/lockwire-ai-prov-context) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:29:01 | [bveats-rs](https://crates.io/crates/bveats-rs) | 1.0.0-beta.1 | 0 | Bve trainsim 5 ATS plugin helper for Rust |
-| 2026-12-11 01:29:37 | [aimer_attribute](https://crates.io/crates/aimer_attribute) | 26.0.0-alpha | 0 | aimer_attribute, a part of the Aimer UI framework. |
-| 2026-12-11 01:29:44 | [aimer_cupid_svg](https://crates.io/crates/aimer_cupid_svg) | 26.0.0-alpha | 0 | SVG parsing, scene types and path tessellation for the Cupid rendering engine |
-| 2026-12-11 01:29:51 | [aimer_daemon](https://crates.io/crates/aimer_daemon) | 26.0.0-alpha | 0 | A lightweight background process for Aimer: tray icon, timers, graceful quit an… |
-| 2026-12-11 01:29:56 | [aimer_haptics](https://crates.io/crates/aimer_haptics) | 26.0.0-alpha | 0 | aimer_haptics, a part of the Aimer UI framework. |
-| 2026-12-11 01:30:02 | [bald-fast-relink-cache](https://crates.io/crates/bald-fast-relink-cache) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 01:30:02 | [aimer_live_activity](https://crates.io/crates/aimer_live_activity) | 26.0.0-alpha | 0 | aimer_live_activity, a part of the Aimer UI framework. |
-| 2026-12-11 01:30:55 | [emu198x-common-sinclair-zx-spectrum-128k-class](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum-128k-class) | 0.53.3 | 0 | Shared composition for 128K-class Spectrum variants (128K, +2) |
-| 2026-12-11 01:35:29 | [sigvyr-pades](https://crates.io/crates/sigvyr-pades) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:36:46 | [lockwire-ai-prov-core](https://crates.io/crates/lockwire-ai-prov-core) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:40:10 | [bald-fast-relink-commit](https://crates.io/crates/bald-fast-relink-commit) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 01:41:04 | [emu198x-common-sinclair-zx-spectrum-48k-class](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum-48k-class) | 0.53.3 | 0 | Shared composition for 48K-class Spectrum variants (16K, 48K, Spectrum+) |
-| 2026-12-11 01:46:13 | [sigvyr-piv](https://crates.io/crates/sigvyr-piv) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:46:54 | [lockwire-ai-prov-e2-cadence](https://crates.io/crates/lockwire-ai-prov-e2-cadence) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:49:16 | [aimer_primitives](https://crates.io/crates/aimer_primitives) | 26.0.0-alpha | 0 | Geometry, color and id primitives shared by the Cupid scene and pipeline crates |
-| 2026-12-11 01:49:23 | [aimer_simd](https://crates.io/crates/aimer_simd) | 26.0.0-alpha | 0 | aimer_simd, a part of the Aimer UI framework. |
-| 2026-12-11 01:50:06 | [bald-gc-pre](https://crates.io/crates/bald-gc-pre) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 01:51:12 | [emu198x-common-sinclair-zx-spectrum-amstrad-class](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum-amstrad-class) | 0.53.3 | 0 | Shared composition for Amstrad-built Spectrum variants (+2A, +2B, +3) |
-| 2026-12-11 01:52:01 | [graphlink-router](https://crates.io/crates/graphlink-router) | 0.1.30 | 0 | graphlink-router: a transparent router for GraphLink: fronts the namespace a cl… |
-| 2026-12-11 01:55:25 | [sigvyr-pkcs11](https://crates.io/crates/sigvyr-pkcs11) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:56:53 | [aimer_tls](https://crates.io/crates/aimer_tls) | 26.0.0-alpha | 0 | A thread_local! replacement that spends one OS TLS key per thread on every targ… |
-| 2026-12-11 01:57:02 | [lockwire-ai-prov-e3-decoder](https://crates.io/crates/lockwire-ai-prov-e3-decoder) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:59:59 | [bald-icf-initial](https://crates.io/crates/bald-icf-initial) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 02:00:48 | [laravel-tenantkit](https://crates.io/crates/laravel-tenantkit) | 0.1.0 | 0 | Database-per-tenant multi-tenancy for Laravel Rust applications: tenant identif… |
-| 2026-12-11 02:00:57 | [grit-rs-core](https://crates.io/crates/grit-rs-core) | 2.6.1 | 0 | Core domain of grit-rs: multitree model, SQLite store, app logic, i18n, text/gr… |
-| 2026-12-11 02:01:17 | [grit-rs-cli](https://crates.io/crates/grit-rs-cli) | 2.6.1 | 0 | CLI plugins of grit-rs (commands implemented against grit-rs-core). |
-| 2026-12-11 02:01:21 | [emu198x-common-timex-2068](https://crates.io/crates/emu198x-common-timex-2068) | 0.53.3 | 0 | Shared wiring for fixed Timex TC2068 and TS2068 boards |
-| 2026-12-11 02:01:41 | [grit-rs-tui](https://crates.io/crates/grit-rs-tui) | 2.6.1 | 0 | Interactive TUI of grit-rs, as a UI plugin of grit-rs-core. |
-| 2026-12-11 02:03:02 | [aimer_audio](https://crates.io/crates/aimer_audio) | 26.0.0-alpha | 0 | aimer_audio, a part of the Aimer UI framework. |
-| 2026-12-11 02:05:00 | [resplix-backup-relay](https://crates.io/crates/resplix-backup-relay) | 0.1.0 | 0 | Bounded, crash-resumable backup transport for database restore workers |
-| 2026-12-11 02:05:39 | [sigvyr-ssh](https://crates.io/crates/sigvyr-ssh) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 02:05:57 | [mcsup-java](https://crates.io/crates/mcsup-java) | 0.1.0 | 0 | Java runtime discovery and selection for MCSUP |
-| 2026-12-11 02:07:09 | [lockwire-ai-prov-e4-cross-attention](https://crates.io/crates/lockwire-ai-prov-e4-cross-attention) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 02:07:16 | [lockwire-ai-prov-ui](https://crates.io/crates/lockwire-ai-prov-ui) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 02:10:18 | [bald-pe-incr-placed](https://crates.io/crates/bald-pe-incr-placed) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 02:11:29 | [emu198x-machine-pentagon-128](https://crates.io/crates/emu198x-machine-pentagon-128) | 0.53.3 | 0 | Pentagon 128 machine — Z80, Pentagon ULA (no contention), 128K paged RAM, AY ch… |
-| 2026-12-11 02:11:41 | [takhrij-core](https://crates.io/crates/takhrij-core) | 1.0.1 | 0 | Cross-lingual deterministic verification engine for Quranic verses, 14,956 Sahi… |
-| 2026-12-11 02:12:08 | [takhrij-cli](https://crates.io/crates/takhrij-cli) | 1.0.1 | 0 | CLI diagnostic linter, SARIF 2.1.0 scanner, and stdio MCP server for takhrij sa… |
-| 2026-12-11 02:13:04 | [aimer_clipboard](https://crates.io/crates/aimer_clipboard) | 26.0.0-alpha | 0 | aimer_clipboard, a part of the Aimer UI framework. |
-| 2026-12-11 02:15:52 | [sigvyr-macros](https://crates.io/crates/sigvyr-macros) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 02:17:00 | [mcsup-provider](https://crates.io/crates/mcsup-provider) | 0.1.0 | 0 | External API, download, and third-party resource adapters for MCSUP |
-| 2026-12-11 02:17:16 | [nyxel-pixel](https://crates.io/crates/nyxel-pixel) | 0.8.0 | 0 | Pixel art for nyxel: drawing on images texel by texel, and the image tools of a… |
-| 2026-12-11 02:17:18 | [mcsup-storage](https://crates.io/crates/mcsup-storage) | 0.1.0 | 0 | Metadata and local storage for MCSUP |
-| 2026-12-11 02:17:23 | [lockwire-ai-prov-verify](https://crates.io/crates/lockwire-ai-prov-verify) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 02:17:29 | [mcsup-backup](https://crates.io/crates/mcsup-backup) | 0.1.0 | 0 | Backup, content-addressed storage, and snapshots for MCSUP |
-| 2026-12-11 02:17:43 | [mcsup-modkit](https://crates.io/crates/mcsup-modkit) | 0.1.0 | 0 | Mod and modpack management for MCSUP |
-| 2026-12-11 02:18:01 | [mcsup-runtime](https://crates.io/crates/mcsup-runtime) | 0.1.0 | 0 | Minecraft process and JVM runtime management for MCSUP |
-| 2026-12-11 02:18:40 | [webdossier](https://crates.io/crates/webdossier) | 0.1.0 | 0 | Everything about a website in one command: DNS, email security, TLS, headers, c… |
+| 2026-12-11 02:21:37 | [emu198x-machine-scorpion-zs256](https://crates.io/crates/emu198x-machine-scorpion-zs256) | 0.53.3 | 0 | Scorpion ZS-256 machine — Z80, Scorpion ULA (no contention), 256K paged RAM, 4… |
+| 2026-12-11 02:22:42 | [targa-finding](https://crates.io/crates/targa-finding) | 0.1.0 | 0 | The one result type shared by the Targa tools against spam, scams and abuse: wh… |
+| 2026-12-11 02:23:03 | [aimer_cupid_gpu](https://crates.io/crates/aimer_cupid_gpu) | 26.0.0-alpha | 0 | The GPU backend contract and shared shader sources for the Cupid rendering engi… |
+| 2026-12-11 02:26:58 | [opendiads-bytecode](https://crates.io/crates/opendiads-bytecode) | 0.1.0 | 0 | The OpenDIADS bytecode contract's Rust face: constants and the .hex image codec. |
+| 2026-12-11 02:27:30 | [lockwire-ai-prov-weighting](https://crates.io/crates/lockwire-ai-prov-weighting) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 02:27:45 | [opendiads-rte-sys](https://crates.io/crates/opendiads-rte-sys) | 0.1.0 | 0 | Generated raw FFI over the OpenDIADS runtime core header, plus the C89 build. |
+| 2026-12-11 02:28:22 | [mcsup-transport](https://crates.io/crates/mcsup-transport) | 0.1.0 | 0 | Remote TLS transport and frame I/O for MCSUP |
+| 2026-12-11 02:31:47 | [emu198x-machine-timex-tc2048](https://crates.io/crates/emu198x-machine-timex-tc2048) | 0.53.3 | 0 | Timex TC2048 — 48K Spectrum-compatible with the SCLD chip (8 video modes, full… |
+| 2026-12-11 02:31:53 | [img2asc](https://crates.io/crates/img2asc) | 0.5.1 | 0 | turn images into unicode block-character art |
+| 2026-12-11 02:33:03 | [aimer_events](https://crates.io/crates/aimer_events) | 26.0.0-alpha | 0 | aimer_events, a part of the Aimer UI framework. |
+| 2026-12-11 02:33:44 | [targa-unmask](https://crates.io/crates/targa-unmask) | 0.2.0 | 0 | Undo the text tricks that hide words from spam filters: zero-width characters,… |
+| 2026-12-11 02:33:50 | [targa-lookalike](https://crates.io/crates/targa-lookalike) | 0.3.0 | 0 | Detect fake staff, copycat usernames and look-alike domains: Unicode confusable… |
+| 2026-12-11 02:33:58 | [targa-links](https://crates.io/crates/targa-links) | 0.2.0 | 0 | Finds every link in a message on any platform, including hidden and disguised o… |
+| 2026-12-11 02:34:03 | [targa-contacts](https://crates.io/crates/targa-contacts) | 0.1.0 | 0 | Find attempts to move a conversation off a platform: phone numbers written as d… |
+| 2026-12-11 02:34:06 | [targa-qr](https://crates.io/crates/targa-qr) | 0.1.0 | 0 | Read the QR codes in avatars and posted images, so a platform can check the lin… |
+| 2026-12-11 02:35:14 | [k7](https://crates.io/crates/k7) | 0.1.0 | 0 | Record terminal GIFs and videos from tape scripts |
+| 2026-12-11 02:37:37 | [lockwire-ai-storage](https://crates.io/crates/lockwire-ai-storage) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 02:41:01 | [trailchart](https://crates.io/crates/trailchart) | 0.1.1 | 0 | A board where agents, not people, do the work |
+| 2026-12-11 02:41:57 | [emu198x-machine-sinclair-zx-spectrum-128k](https://crates.io/crates/emu198x-machine-sinclair-zx-spectrum-128k) | 0.53.3 | 0 | ZX Spectrum 128K machine — thin wrapper over the 128K-class core |
+| 2026-12-11 02:43:03 | [aimer_rubick](https://crates.io/crates/aimer_rubick) | 26.0.0-alpha | 0 | aimer_rubick, a part of the Aimer UI framework. |
+| 2026-12-11 02:43:43 | [bovin](https://crates.io/crates/bovin) | 0.1.0 | 0 | Byte-Ordered VarINts: encode uint on fewer bytes while maintaining their orderi… |
+| 2026-12-11 02:44:52 | [opendiads-rte](https://crates.io/crates/opendiads-rte) | 0.1.0 | 0 | Safe Rust wrapper over the OpenDIADS C89 runtime core. |
+| 2026-12-11 02:45:40 | [opendiads-st](https://crates.io/crates/opendiads-st) | 0.1.0 | 0 | The OpenDIADS Structured Text front end: lexer, parser, AST and lowering. |
+| 2026-12-11 02:46:30 | [opendiads-diag](https://crates.io/crates/opendiads-diag) | 0.1.0 | 0 | OpenDIADS diagnostics: the D35 ring drain, the .odiag format and CSV export. |
+| 2026-12-11 02:47:18 | [opendiads-sim](https://crates.io/crates/opendiads-sim) | 0.1.0 | 0 | The OpenDIADS simulator persona and the pure-Rust reference interpreter. |
+| 2026-12-11 02:47:32 | [snoul-core](https://crates.io/crates/snoul-core) | 0.1.0 | 0 | The Snoul engine: collections, records, auth, files, realtime and the change lo… |
+| 2026-12-11 02:47:45 | [lockwire-ai-training](https://crates.io/crates/lockwire-ai-training) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 02:47:58 | [snoul-web](https://crates.io/crates/snoul-web) | 0.1.0 | 0 | Browser host for the Snoul engine: worker entry point, message protocol and tab… |
+| 2026-12-11 02:48:06 | [opendiads-cli](https://crates.io/crates/opendiads-cli) | 0.1.0 | 0 | The OpenDIADS toolchain front door: build and run verbs over project.yaml. |
+| 2026-12-11 02:48:27 | [snoul-server](https://crates.io/crates/snoul-server) | 0.1.0 | 0 | Native host for one Snoul database: HTTP API, realtime, mail, jobs and MCP. |
+| 2026-12-11 02:48:55 | [opendiads-dap-adapter](https://crates.io/crates/opendiads-dap-adapter) | 0.1.0 | 0 | A DAP control plane over the OpenDIADS runtime core. |
+| 2026-12-11 02:49:06 | [snoul-hub](https://crates.io/crates/snoul-hub) | 0.1.0 | 0 | Snoul Hub: runs many Snoul apps side by side, each in its own database, opened… |
+| 2026-12-11 02:52:07 | [emu198x-machine-sinclair-zx-spectrum-issue1](https://crates.io/crates/emu198x-machine-sinclair-zx-spectrum-issue1) | 0.53.3 | 0 | Fixed Sinclair ZX Spectrum issue1 board owner with RAM population profiles |
+| 2026-12-11 02:52:39 | [plughost-device](https://crates.io/crates/plughost-device) | 0.3.2 | 0 | MIDI input and output devices timed to an application's audio callback |
+| 2026-12-11 02:53:03 | [aimer_text_buffer](https://crates.io/crates/aimer_text_buffer) | 26.0.0-alpha | 0 | A rope text buffer: edits, undo and queries that cost what they touch, not the… |
+| 2026-12-11 02:53:26 | [snoul-cli](https://crates.io/crates/snoul-cli) | 0.1.0 | 0 | The snoul command-line tool: pull, restore, check, serve, hub and deploy. |
+| 2026-12-11 02:55:21 | [viso-glyph-a8](https://crates.io/crates/viso-glyph-a8) | 0.1.0 | 0 | Exact A8 glyph coverage for Viso, rasterized or baked. |
+| 2026-12-11 02:55:54 | [viso-macros](https://crates.io/crates/viso-macros) | 0.1.0 | 0 | Derives and compile-time code generation for Viso. |
+| 2026-12-11 02:56:06 | [viso-gpu](https://crates.io/crates/viso-gpu) | 0.1.0 | 0 | A small, statically specialized GPU RHI for Viso: Metal, Vulkan, D3D12, WebGPU… |
+| 2026-12-11 02:56:25 | [errare-derive](https://crates.io/crates/errare-derive) | 0.0.1-prerelease | 0 | Derive macros for the Errare crate |
+| 2026-12-11 02:56:28 | [errare](https://crates.io/crates/errare) | 0.0.1-prerelease | 0 | Library crate for defining and using errors |
+| 2026-12-11 02:56:40 | [snoul](https://crates.io/crates/snoul) | 0.1.0 | 0 | A backend that runs in a browser tab: one SQLite file, access rules, auth, file… |
+| 2026-12-11 02:56:41 | [viso-text](https://crates.io/crates/viso-text) | 0.1.0 | 0 | The text and font runtime of Viso: shaping, BiDi, line layout and glyph rasteri… |
+| 2026-12-11 02:57:04 | [viso-dev-protocol](https://crates.io/crates/viso-dev-protocol) | 0.1.0 | 0 | The development link between the viso CLI and a running Viso app. |
+| 2026-12-11 02:57:53 | [lockwire-build](https://crates.io/crates/lockwire-build) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 03:00:20 | [mcsup-service](https://crates.io/crates/mcsup-service) | 0.1.0 | 0 | Business orchestration for MCSUP |
+| 2026-12-11 03:00:38 | [mcsup-backend](https://crates.io/crates/mcsup-backend) | 0.1.0 | 0 | Local and remote execution backends for MCSUP |
+| 2026-12-11 03:00:48 | [mcsup-plugin](https://crates.io/crates/mcsup-plugin) | 0.1.0 | 0 | Plugin host runtime for MCSUP: process, endpoint, frames, sessions |
+| 2026-12-11 03:01:10 | [qtn-zk](https://crates.io/crates/qtn-zk) | 0.5.0 | 0 | QuantumTrust Network (qtn-zk): Plonky3 Goldilocks + Poseidon2 Zero-Knowledge ST… |
+| 2026-12-11 03:01:13 | [qtn-core](https://crates.io/crates/qtn-core) | 0.5.0 | 0 | QuantumTrust Network (qtn-core) Devnet Prototype: Self-Sustaining PoS-BFT Post-… |
+| 2026-12-11 03:01:16 | [qtn-cli](https://crates.io/crates/qtn-cli) | 0.5.0 | 0 | Zero-dependency user, developer, and operator CLI for QuantumTrust Network (key… |
+| 2026-12-11 03:01:17 | [qtn-mpc](https://crates.io/crates/qtn-mpc) | 0.5.0 | 0 | QuantumTrust Network (qtn-mpc): Pure-Rust arXiv:2601.20917 Profile P2 zero-hard… |
+| 2026-12-11 03:01:21 | [qtn-node](https://crates.io/crates/qtn-node) | 0.5.0 | 0 | QuantumTrust Network multi-host BFT stack on Commonware (Simplex ML-DSA-65, PQ-… |
+| 2026-12-11 03:02:16 | [emu198x-machine-sinclair-zx-spectrum-issue2](https://crates.io/crates/emu198x-machine-sinclair-zx-spectrum-issue2) | 0.53.3 | 0 | Fixed Sinclair ZX Spectrum issue2 board owner with RAM population profiles |
+| 2026-12-11 03:03:04 | [aimer_venus](https://crates.io/crates/aimer_venus) | 26.0.0-alpha | 0 | Aimer's UI-thread async runtime: frame-aligned, non-Send task scheduling with a… |
+| 2026-12-11 03:07:00 | [viso-dsl](https://crates.io/crates/viso-dsl) | 0.1.0 | 0 | The Viso .vs UI/DSL compiler. |
+| 2026-12-11 03:07:25 | [nexaccess-atspi-connection](https://crates.io/crates/nexaccess-atspi-connection) | 0.1.0 | 0 | Connect to AT-SPI2, receive its events and reach applications directly, on zbus… |
+| 2026-12-11 03:08:00 | [lockwire-cli](https://crates.io/crates/lockwire-cli) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 03:11:28 | [mcsup](https://crates.io/crates/mcsup) | 0.1.0 | 0 | Professional-grade Minecraft server infrastructure management platform |
+| 2026-12-11 03:12:26 | [emu198x-machine-sinclair-zx-spectrum-issue3](https://crates.io/crates/emu198x-machine-sinclair-zx-spectrum-issue3) | 0.53.3 | 0 | Fixed Sinclair ZX Spectrum issue3 board owner with RAM population profiles |
+| 2026-12-11 03:13:03 | [aimer_file_picker](https://crates.io/crates/aimer_file_picker) | 26.0.0-alpha | 0 | Aimer's file picker: the operating system's own open dialog, as a future |
+| 2026-12-11 03:13:13 | [proxsh](https://crates.io/crates/proxsh) | 0.1.1 | 0 | Proxy Terminal: a cross-platform shell with built-in commands, a language peopl… |
+| 2026-12-11 03:15:22 | [viso-ui-macros](https://crates.io/crates/viso-ui-macros) | 0.1.0 | 0 | The ui!, component! and view! macros of Viso. |
+| 2026-12-11 03:18:08 | [lockwire-crypto-fips](https://crates.io/crates/lockwire-crypto-fips) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
 
 ## Data source
 
