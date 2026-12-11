@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T09:20:05.376733Z,tree-sitter-owl-fn,1.5.1,0,0,https://github.com/janekx21/owl-ms-language-server,owl-functional grammar for the tree-sitter parsing library
+2026-12-11T09:21:40.67432Z,wasmer-webgpu,0.800.0-alpha.1,0,0,https://github.com/wasmerio/webgpu,WebGPU (webgpu.h) for WASIX guests running on the Wasmer WebAssembly runtime
+2026-12-11T09:23:52.172563Z,unitrisat-cadical,0.1.0,0,0,https://github.com/rlauff/UniTriSat-rust,"Safe wrapper over the vendored, patched CaDiCaL 2.2.1 SAT solver (implementation crate of unitrisat)"
+2026-12-11T09:23:53.492831Z,unitrisat-cdd,0.1.0,0,0,https://github.com/rlauff/UniTriSat-rust,Safe wrapper over the vendored cddlib 0.94n: exact LPs with GMP rationals (implementation crate of unitrisat)
+2026-12-11T09:23:54.532552Z,unitrisat-picosat,0.1.0,0,0,https://github.com/rlauff/UniTriSat-rust,Safe wrapper over the vendored PicoSAT 965 SAT solver (implementation crate of unitrisat)
+2026-12-11T09:23:57.459373Z,unitrisat-core,0.1.0,0,0,https://github.com/rlauff/UniTriSat-rust,"Exact pipeline stages (lattice points, intersections, CNF, regularity, flagness) behind unitrisat"
+2026-12-11T09:24:02.127782Z,unitrisat-gpu,0.1.0,0,0,https://github.com/rlauff/UniTriSat-rust,Exact CUDA simplex-intersection search with automatic CPU fallback (implementation crate of unitrisat)
+2026-12-11T09:24:30.311508Z,trace-context-fine,0.1.0,0,0,https://github.com/veeg/trace-context-fine,"W3C Trace Context: traceparent and tracestate values for HTTP, gRPC and messaging, with precise parse errors"
+2026-12-11T09:26:21.214595Z,viso-game-server,0.1.0,0,0,https://github.com/visoui/viso,"UDP transports, a dedicated server and a relay for Viso game sessions."
+2026-12-11T09:31:54.40124Z,aimer_effect_pipeline,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Application-defined shader effects for the Cupid rendering engine
+2026-12-11T09:32:07.572393Z,aimer_focus,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_focus, a part of the Aimer UI framework."
+2026-12-11T09:32:13.829387Z,aimer_image_picker,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Aimer's image picker: the photo library on mobile, an image-filtered open dialog elsewhere"
+2026-12-11T09:32:21.721266Z,aimer_image_pipeline,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Textured-quad image render pipeline for the Cupid rendering engine
+2026-12-11T09:32:26.554293Z,aimer_rect_pipeline,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Instanced rounded-rectangle render pipeline for the Cupid rendering engine
+2026-12-11T09:33:02.380992Z,aimer_svg_pipeline,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,SVG mesh render pipeline for the Cupid rendering engine
+2026-12-11T09:34:28.728942Z,simee-a11y,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"The accessibility tree: the observe wire format, Android uiautomator and iOS AX readers, actions, watch triggers and iOS automation mode."
+2026-12-11T09:34:32.454306Z,simee-emu-proto,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"The emulator side's protocols and formats: the vehicle HAL, gRPC, the guest clock, trace segments, frame traces, the adb wire protocol and guest memory reports."
+2026-12-11T09:34:34.05131Z,simee-prototype,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"Prototype specs: the shared contract validator (limits, capability gates, precise JSON-path errors), the revision store, the patch protocol with its conflict answers, and per-prototype event buffers."
+2026-12-11T09:34:35.399885Z,simee-trace,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"Trace and profile formats: Perfetto, simpleperf and ART traces, heap dumps, Android memory reports, AttributeGraph and xctrace exports, gfxinfo frames, launchd profiles and Swift symbols."
+2026-12-11T09:34:36.158369Z,unitrisat,0.1.0,0,0,https://github.com/rlauff/UniTriSat-rust,"Exact SAT-based search for unimodular, regular, flag and quadratic triangulations of lattice polytopes"
+2026-12-11T09:34:42.853544Z,simee-apple-tooling,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"simee's Apple tooling and Xcode host logic: the Xcode in use, the tooling inventory and check, guided setup, runtime staging, iOS cleanup and goldens."
+2026-12-11T09:36:32.456219Z,viso-game-vehicles,0.1.0,0,0,https://github.com/visoui/viso,A vehicles kit for Viso games: roads and self-driving cars.
+2026-12-11T09:39:00.141347Z,tafrigh-tinyasr-runtime,0.6.0,0,0,https://github.com/ieasybooks/tafrigh-rs,"Pinned, unchanged TinyASR speech recognition library for tafrigh's TinyASR backend."
+2026-12-11T09:40:09.319758Z,tree-sitter-turtle,1.5.1,0,0,https://github.com/GordianDziwis/tree-sitter-turtle,turtle grammar for the tree-sitter parsing library
+2026-12-11T09:43:10.842066Z,aimer_wgpu,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The wgpu backend for the Cupid rendering engine
+2026-12-11T09:43:24.514894Z,tafrigh-tinyasr,0.6.0,0,0,https://github.com/ieasybooks/tafrigh-rs,Local TinyASR Arabic recognition for tafrigh on the CPU.
+2026-12-11T09:45:03.776126Z,simee-body,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"simee's 3D device bodies and scenes: the body table and meshes, the scene and its frame, hinges, finishes, the environment and the brand mark."
+2026-12-11T09:46:43.942736Z,viso-game-weather,0.1.0,0,0,https://github.com/visoui/viso,"A weather kit for Viso games: rain, snow, fog and wind."
+2026-12-11T09:51:52.870786Z,simee-plan,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"Spec documents read from YAML with line and column errors: AutoMobile plans mapped to API calls, the agent gym's task files, and the differential-testing matrix, tree, pixel and report diffs."
+2026-12-11T09:52:03.746101Z,ais-aauth,0.5.0,0,0,https://github.com/alpininsight/ais-aauth-rs,"AAuth for Rust: RFC 9421 HTTP message signatures with Signature-Key (Ed25519, ES256) and AAuth agent, auth and person token validation (draft-hardt-oauth-aauth-protocol-11)"
+2026-12-11T09:53:12.487855Z,aimer_material_pipeline,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Backdrop blur, glass and gradient material pipeline for the Cupid rendering engine"
+2026-12-11T09:54:18.54838Z,bald-macho-tbd-cache,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T09:57:01.98471Z,krymp-core,0.0.1,0,0,https://github.com/mklab-se/krymp,Core types and configuration for krymp
+2026-12-11T09:57:03.396033Z,viso-xr,0.1.0,0,0,https://github.com/visoui/viso,OpenXR headset support for Viso.
+2026-12-11T09:57:12.676656Z,bald-pe-lto-selection,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T09:57:36.835173Z,difflatch,0.0.1,0,0,https://github.com/Difflatch/difflatch,"Deterministic Rust + tree-sitter PR gate for AI-generated code (test-tampering, authz guard weakening, boundary rules)"
+2026-12-11T09:58:09.340207Z,krymp,0.0.1,0,0,https://github.com/mklab-se/krymp,"Convert, scale down and shrink images (PNG, JPG, HEIC)"
+2026-12-11T09:59:12.618522Z,bald-macho-input,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T09:59:21.80709Z,bald-macho-atoms,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T09:59:30.069165Z,bald-macho-eh-prune,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T10:00:55.456498Z,bald-output-apply-aarch64-site,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T10:05:47.924929Z,simee-recording,0.5.0,0,0,https://github.com/auto-mobile-oss/simee,"Recordings on disk and their playback: the manifest and store, tracks, the player's transport and timeline, and the WebM and fragmented-MP4 readers and writers."
+2026-12-11T10:07:39.24828Z,viso-pdf,0.1.0,0,0,https://github.com/visoui/viso,"PDF documents of Viso views: laid out on pages, drawn as vectors, text as embedded outlines"
+2026-12-11T10:08:06.080791Z,termchess,0.1.0,0,0,https://github.com/SachinyadavAug20/term-chess-rust,Keyboard-first offline terminal chess in pure Rust with 16x16 pixel art and built-in engine
+2026-12-11T10:10:09.645032Z,bald-output-apply-loongarch64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T10:10:41.311132Z,heedguard,0.0.0,0,0,https://github.com/heedguard,Name reserved for HeedGuard. Not released yet; contains no code.
+2026-12-11T10:16:22.008128Z,cmdo,0.1.0,0,0,https://github.com/simplysabir/cmdo,Run a command and copy it with its output to the clipboard
+2026-12-11T10:17:53.487495Z,viso-webview,0.1.0,0,0,https://github.com/visoui/viso,A browser for Viso apps: the platform's web view shown over a node

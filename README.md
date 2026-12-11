@@ -8,58 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:19 UTC
+## Latest list — 2026-12-11 10:18 UTC
 
-New crates published between 2026-12-11 08:18 UTC and 2026-12-11 09:19 UTC.
+New crates published between 2026-12-11 09:19 UTC and 2026-12-11 10:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T09-19-06-390444Z.csv)
+[Full CSV](data/new-crates-2026-12-11T10-18-59-386414Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 08:20:44 | [sparring-core](https://crates.io/crates/sparring-core) | 0.0.1 | 0 | Engine behind sparring: scripted protocol sessions to test network clients agai… |
-| 2026-12-11 08:20:49 | [sparring](https://crates.io/crates/sparring) | 0.0.1 | 0 | A sparring partner for network clients: script a protocol session in YAML and t… |
-| 2026-12-11 08:21:05 | [Xlog-rust](https://crates.io/crates/Xlog-rust) | 0.1.0 | 0 | ROS2-style frequency-controlled logging macros (ONCE, SKIPFIRST, THROTTLE, SKIP… |
-| 2026-12-11 08:21:48 | [wasix-dylink](https://crates.io/crates/wasix-dylink) | 0.800.0-alpha.1 | 0 | Side-module loading and linking for WASIX |
-| 2026-12-11 08:21:50 | [lockwire-turn-client](https://crates.io/crates/lockwire-turn-client) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 08:22:28 | [igaming-tools](https://crates.io/crates/igaming-tools) | 0.1.0 | 0 | Blocking client for the iGaming Tools REST API: online slot specs, studios, reg… |
-| 2026-12-11 08:23:10 | [hispark-media](https://crates.io/crates/hispark-media) | 0.1.0-alpha.2 | 0 | OV5640 camera, audio services and media buffers for HiSpark applications |
-| 2026-12-11 08:23:35 | [d1v-daemon](https://crates.io/crates/d1v-daemon) | 0.1.50 | 0 | The d1v local daemon: runs coding-agent sessions behind a Unix socket. Internal… |
-| 2026-12-11 08:24:46 | [viso-terminal](https://crates.io/crates/viso-terminal) | 0.1.0 | 0 | A terminal emulator widget for Viso. |
-| 2026-12-11 08:25:59 | [helios-mesh-build](https://crates.io/crates/helios-mesh-build) | 0.1.6 | 0 | Build-script helper that links Helios Mesh RP2040 firmware binaries. |
-| 2026-12-11 08:26:19 | [ravasta](https://crates.io/crates/ravasta) | 0.1.0 | 0 | Blocking Rust client for the Ravasta email API |
-| 2026-12-11 08:27:37 | [stencil-print-calibration](https://crates.io/crates/stencil-print-calibration) | 0.1.0 | 0 | Calculate a corrected stencil print size from a measured calibration ruler. |
-| 2026-12-11 08:31:48 | [wasix-load](https://crates.io/crates/wasix-load) | 0.800.0-alpha.1 | 0 | Module loading for WASIX: identity, cache keys, the module cache, the compile s… |
-| 2026-12-11 08:31:57 | [lockwire-turn-server](https://crates.io/crates/lockwire-turn-server) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 08:35:03 | [viso-editors](https://crates.io/crates/viso-editors) | 0.1.0 | 0 | Structured value and rich text editors for Viso. |
-| 2026-12-11 08:35:21 | [d1v-chrome](https://crates.io/crates/d1v-chrome) | 0.1.50 | 0 | Bridge between the D1V Chrome extension (native messaging) and the d1v local da… |
-| 2026-12-11 08:35:40 | [hanafubuki-agent-extension-types](https://crates.io/crates/hanafubuki-agent-extension-types) | 0.21.0 | 0 | Serializable user actions and reports shared by Agent plugins and their clients |
-| 2026-12-11 08:35:53 | [hanafubuki-agent-ui-host](https://crates.io/crates/hanafubuki-agent-ui-host) | 0.21.0 | 0 | Kardia host for trusted terminal UI commands |
-| 2026-12-11 08:35:56 | [nsh-browsers](https://crates.io/crates/nsh-browsers) | 0.1.0 | 0 | Cross-platform installed browser enumeration and URL launching for Native Shell… |
-| 2026-12-11 08:36:27 | [simplequeues](https://crates.io/crates/simplequeues) | 0.1.0 | 0 | Ergonomic lock-free queues: wait-free SPSC ring buffer (rtrb) and bounded MPMC… |
-| 2026-12-11 08:37:20 | [e-server](https://crates.io/crates/e-server) | 2.1.0 | 0 | Native agent backend host for e |
-| 2026-12-11 08:37:22 | [e-agent](https://crates.io/crates/e-agent) | 2.1.0 | 0 | Terminal application for native coding agents |
-| 2026-12-11 08:38:59 | [osu-parse](https://crates.io/crates/osu-parse) | 0.2.8 | 0 | Shared osu! file parsers: .osu beatmaps, .osb storyboards, .osr replays (line-a… |
-| 2026-12-11 08:39:22 | [osu_replay_judge](https://crates.io/crates/osu_replay_judge) | 0.3.5 | 0 | osu!standard replay judge: a Rust reimplementation of osu!lazer judgement, per-… |
-| 2026-12-11 08:41:48 | [wasix-v1-adapter](https://crates.io/crates/wasix-v1-adapter) | 0.800.0-alpha.1 | 0 | The WASIX v1 guest ABI, served by the WASIX v2 kernel |
-| 2026-12-11 08:42:04 | [lockwire-wallet](https://crates.io/crates/lockwire-wallet) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 08:42:08 | [rmcp-router-macros](https://crates.io/crates/rmcp-router-macros) | 0.2.0 | 0 | Ergonomic procedural macros (#[tool_fn] and tool!) for rmcp-router. |
-| 2026-12-11 08:43:08 | [jsonrpc-proto](https://crates.io/crates/jsonrpc-proto) | 0.0.0 | 0 | Sans-I/O building blocks for JSON-RPC 2.0 clients: error codes and their classe… |
-| 2026-12-11 08:43:26 | [rmcp-router](https://crates.io/crates/rmcp-router) | 0.2.0 | 0 | Axum-style hierarchical namespace routing, scoped state, exposure control, and… |
-| 2026-12-11 08:43:27 | [fulmar-jsonrpc](https://crates.io/crates/fulmar-jsonrpc) | 0.0.0 | 0 | JSON-RPC 2.0 for fulmar's async drivers, built on jsonrpc-proto. |
-| 2026-12-11 08:45:24 | [viso-game-brains](https://crates.io/crates/viso-game-brains) | 0.1.0 | 0 | Character AI for Viso games: utility-scored behaviors. |
-| 2026-12-11 08:51:33 | [trusty-summarizer](https://crates.io/crates/trusty-summarizer) | 0.2.0 | 0 | Fast, low-inference file summarizer and classifier with line-range outlines. |
-| 2026-12-11 08:51:47 | [wasmer-media](https://crates.io/crates/wasmer-media) | 0.800.0-alpha.1 | 0 | Audio and video host imports for WASIX guests |
-| 2026-12-11 08:55:38 | [viso-game-multibody](https://crates.io/crates/viso-game-multibody) | 0.1.0 | 0 | Articulated multibody dynamics for Viso games. |
-| 2026-12-11 09:01:14 | [sheath-cli](https://crates.io/crates/sheath-cli) | 0.2.0 | 0 | Tool for running commands with encrypted environment profiles |
-| 2026-12-11 09:01:45 | [wasix-runtime](https://crates.io/crates/wasix-runtime) | 0.800.0-alpha.1 | 0 | Embedding facade that assembles and boots a WASIX machine |
-| 2026-12-11 09:05:56 | [viso-game-rigid](https://crates.io/crates/viso-game-rigid) | 0.1.0 | 0 | Rigid-body physics for Viso games, backed by Box3D. |
-| 2026-12-11 09:06:07 | [lidgren](https://crates.io/crates/lidgren) | 0.1.0-alpha.1 | 0 | Clean-room Lidgren.Network Gen3 UDP transport (Sans-I/O + optional Tokio adapte… |
-| 2026-12-11 09:09:38 | [whatsapp-cloud](https://crates.io/crates/whatsapp-cloud) | 0.1.0 | 0 | A typed client for Meta's WhatsApp Cloud API: messages, templates, media, webho… |
-| 2026-12-11 09:09:42 | [laravel-whatsapp-cloud](https://crates.io/crates/laravel-whatsapp-cloud) | 0.1.0 | 0 | Laravel for Rust integration for Meta's WhatsApp Cloud API: named connections,… |
-| 2026-12-11 09:11:45 | [wasmer-gui](https://crates.io/crates/wasmer-gui) | 0.800.0-alpha.1 | 0 | Windows, input, text entry and the clipboard for WASIX guests running on the Wa… |
-| 2026-12-11 09:14:04 | [macos-tcc](https://crates.io/crates/macos-tcc) | 0.1.2 | 0 | Preflight and request macOS TCC permissions. |
-| 2026-12-11 09:16:01 | [glassmere-widgets](https://crates.io/crates/glassmere-widgets) | 0.2.0 | 0 | The built-in widgets of glassmere, as methods on its Ui through the UiWidgets t… |
-| 2026-12-11 09:16:08 | [viso-game-race](https://crates.io/crates/viso-game-race) | 0.1.0 | 0 | A race kit for Viso games: tracks, gates, laps and standings. |
+| 2026-12-11 09:20:05 | [tree-sitter-owl-fn](https://crates.io/crates/tree-sitter-owl-fn) | 1.5.1 | 0 | owl-functional grammar for the tree-sitter parsing library |
+| 2026-12-11 09:21:40 | [wasmer-webgpu](https://crates.io/crates/wasmer-webgpu) | 0.800.0-alpha.1 | 0 | WebGPU (webgpu.h) for WASIX guests running on the Wasmer WebAssembly runtime |
+| 2026-12-11 09:23:52 | [unitrisat-cadical](https://crates.io/crates/unitrisat-cadical) | 0.1.0 | 0 | Safe wrapper over the vendored, patched CaDiCaL 2.2.1 SAT solver (implementatio… |
+| 2026-12-11 09:23:53 | [unitrisat-cdd](https://crates.io/crates/unitrisat-cdd) | 0.1.0 | 0 | Safe wrapper over the vendored cddlib 0.94n: exact LPs with GMP rationals (impl… |
+| 2026-12-11 09:23:54 | [unitrisat-picosat](https://crates.io/crates/unitrisat-picosat) | 0.1.0 | 0 | Safe wrapper over the vendored PicoSAT 965 SAT solver (implementation crate of… |
+| 2026-12-11 09:23:57 | [unitrisat-core](https://crates.io/crates/unitrisat-core) | 0.1.0 | 0 | Exact pipeline stages (lattice points, intersections, CNF, regularity, flagness… |
+| 2026-12-11 09:24:02 | [unitrisat-gpu](https://crates.io/crates/unitrisat-gpu) | 0.1.0 | 0 | Exact CUDA simplex-intersection search with automatic CPU fallback (implementat… |
+| 2026-12-11 09:24:30 | [trace-context-fine](https://crates.io/crates/trace-context-fine) | 0.1.0 | 0 | W3C Trace Context: traceparent and tracestate values for HTTP, gRPC and messagi… |
+| 2026-12-11 09:26:21 | [viso-game-server](https://crates.io/crates/viso-game-server) | 0.1.0 | 0 | UDP transports, a dedicated server and a relay for Viso game sessions. |
+| 2026-12-11 09:31:54 | [aimer_effect_pipeline](https://crates.io/crates/aimer_effect_pipeline) | 26.0.0-alpha | 0 | Application-defined shader effects for the Cupid rendering engine |
+| 2026-12-11 09:32:07 | [aimer_focus](https://crates.io/crates/aimer_focus) | 26.0.0-alpha | 0 | aimer_focus, a part of the Aimer UI framework. |
+| 2026-12-11 09:32:13 | [aimer_image_picker](https://crates.io/crates/aimer_image_picker) | 26.0.0-alpha | 0 | Aimer's image picker: the photo library on mobile, an image-filtered open dialo… |
+| 2026-12-11 09:32:21 | [aimer_image_pipeline](https://crates.io/crates/aimer_image_pipeline) | 26.0.0-alpha | 0 | Textured-quad image render pipeline for the Cupid rendering engine |
+| 2026-12-11 09:32:26 | [aimer_rect_pipeline](https://crates.io/crates/aimer_rect_pipeline) | 26.0.0-alpha | 0 | Instanced rounded-rectangle render pipeline for the Cupid rendering engine |
+| 2026-12-11 09:33:02 | [aimer_svg_pipeline](https://crates.io/crates/aimer_svg_pipeline) | 26.0.0-alpha | 0 | SVG mesh render pipeline for the Cupid rendering engine |
+| 2026-12-11 09:34:28 | [simee-a11y](https://crates.io/crates/simee-a11y) | 0.5.0 | 0 | The accessibility tree: the observe wire format, Android uiautomator and iOS AX… |
+| 2026-12-11 09:34:32 | [simee-emu-proto](https://crates.io/crates/simee-emu-proto) | 0.5.0 | 0 | The emulator side's protocols and formats: the vehicle HAL, gRPC, the guest clo… |
+| 2026-12-11 09:34:34 | [simee-prototype](https://crates.io/crates/simee-prototype) | 0.5.0 | 0 | Prototype specs: the shared contract validator (limits, capability gates, preci… |
+| 2026-12-11 09:34:35 | [simee-trace](https://crates.io/crates/simee-trace) | 0.5.0 | 0 | Trace and profile formats: Perfetto, simpleperf and ART traces, heap dumps, And… |
+| 2026-12-11 09:34:36 | [unitrisat](https://crates.io/crates/unitrisat) | 0.1.0 | 0 | Exact SAT-based search for unimodular, regular, flag and quadratic triangulatio… |
+| 2026-12-11 09:34:42 | [simee-apple-tooling](https://crates.io/crates/simee-apple-tooling) | 0.5.0 | 0 | simee's Apple tooling and Xcode host logic: the Xcode in use, the tooling inven… |
+| 2026-12-11 09:36:32 | [viso-game-vehicles](https://crates.io/crates/viso-game-vehicles) | 0.1.0 | 0 | A vehicles kit for Viso games: roads and self-driving cars. |
+| 2026-12-11 09:39:00 | [tafrigh-tinyasr-runtime](https://crates.io/crates/tafrigh-tinyasr-runtime) | 0.6.0 | 0 | Pinned, unchanged TinyASR speech recognition library for tafrigh's TinyASR back… |
+| 2026-12-11 09:40:09 | [tree-sitter-turtle](https://crates.io/crates/tree-sitter-turtle) | 1.5.1 | 0 | turtle grammar for the tree-sitter parsing library |
+| 2026-12-11 09:43:10 | [aimer_wgpu](https://crates.io/crates/aimer_wgpu) | 26.0.0-alpha | 0 | The wgpu backend for the Cupid rendering engine |
+| 2026-12-11 09:43:24 | [tafrigh-tinyasr](https://crates.io/crates/tafrigh-tinyasr) | 0.6.0 | 0 | Local TinyASR Arabic recognition for tafrigh on the CPU. |
+| 2026-12-11 09:45:03 | [simee-body](https://crates.io/crates/simee-body) | 0.5.0 | 0 | simee's 3D device bodies and scenes: the body table and meshes, the scene and i… |
+| 2026-12-11 09:46:43 | [viso-game-weather](https://crates.io/crates/viso-game-weather) | 0.1.0 | 0 | A weather kit for Viso games: rain, snow, fog and wind. |
+| 2026-12-11 09:51:52 | [simee-plan](https://crates.io/crates/simee-plan) | 0.5.0 | 0 | Spec documents read from YAML with line and column errors: AutoMobile plans map… |
+| 2026-12-11 09:52:03 | [ais-aauth](https://crates.io/crates/ais-aauth) | 0.5.0 | 0 | AAuth for Rust: RFC 9421 HTTP message signatures with Signature-Key (Ed25519, E… |
+| 2026-12-11 09:53:12 | [aimer_material_pipeline](https://crates.io/crates/aimer_material_pipeline) | 26.0.0-alpha | 0 | Backdrop blur, glass and gradient material pipeline for the Cupid rendering eng… |
+| 2026-12-11 09:54:18 | [bald-macho-tbd-cache](https://crates.io/crates/bald-macho-tbd-cache) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 09:57:01 | [krymp-core](https://crates.io/crates/krymp-core) | 0.0.1 | 0 | Core types and configuration for krymp |
+| 2026-12-11 09:57:03 | [viso-xr](https://crates.io/crates/viso-xr) | 0.1.0 | 0 | OpenXR headset support for Viso. |
+| 2026-12-11 09:57:12 | [bald-pe-lto-selection](https://crates.io/crates/bald-pe-lto-selection) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 09:57:36 | [difflatch](https://crates.io/crates/difflatch) | 0.0.1 | 0 | Deterministic Rust + tree-sitter PR gate for AI-generated code (test-tampering,… |
+| 2026-12-11 09:58:09 | [krymp](https://crates.io/crates/krymp) | 0.0.1 | 0 | Convert, scale down and shrink images (PNG, JPG, HEIC) |
+| 2026-12-11 09:59:12 | [bald-macho-input](https://crates.io/crates/bald-macho-input) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 09:59:21 | [bald-macho-atoms](https://crates.io/crates/bald-macho-atoms) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 09:59:30 | [bald-macho-eh-prune](https://crates.io/crates/bald-macho-eh-prune) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 10:00:55 | [bald-output-apply-aarch64-site](https://crates.io/crates/bald-output-apply-aarch64-site) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 10:05:47 | [simee-recording](https://crates.io/crates/simee-recording) | 0.5.0 | 0 | Recordings on disk and their playback: the manifest and store, tracks, the play… |
+| 2026-12-11 10:07:39 | [viso-pdf](https://crates.io/crates/viso-pdf) | 0.1.0 | 0 | PDF documents of Viso views: laid out on pages, drawn as vectors, text as embed… |
+| 2026-12-11 10:08:06 | [termchess](https://crates.io/crates/termchess) | 0.1.0 | 0 | Keyboard-first offline terminal chess in pure Rust with 16x16 pixel art and bui… |
+| 2026-12-11 10:10:09 | [bald-output-apply-loongarch64](https://crates.io/crates/bald-output-apply-loongarch64) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 10:10:41 | [heedguard](https://crates.io/crates/heedguard) | 0.0.0 | 0 | Name reserved for HeedGuard. Not released yet; contains no code. |
+| 2026-12-11 10:16:22 | [cmdo](https://crates.io/crates/cmdo) | 0.1.0 | 0 | Run a command and copy it with its output to the clipboard |
+| 2026-12-11 10:17:53 | [viso-webview](https://crates.io/crates/viso-webview) | 0.1.0 | 0 | A browser for Viso apps: the platform's web view shown over a node |
 
 ## Data source
 
