@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T19:21:32.324721Z,ferrivue,0.0.1,0,0,https://github.com/svenreimer/ferrivue,Product identifiers of the Ferrivue Linux desktop environment
+2026-12-11T19:21:55.917561Z,viso-ble,0.1.0,0,0,https://github.com/visoui/viso-ext,Rust abstractions for accessing native Bluetooth Low Energy (BLE/GATT) across platforms.
+2026-12-11T19:25:04.89987Z,utilnet,0.1.0,0,0,https://github.com/hupe1980/utilnet,"A network model for utilities in any sector: connections with how they are known, inferred from the drawing per kind of object, cables in ducts in trenches, tracing to the source and the consumers be…"
+2026-12-11T19:26:21.746544Z,verdikt-core,1.0.0,0,0,https://github.com/Stiven-Gjekaj/Verdikt,The engine of Verdikt: it finds file conflicts between game mods.
+2026-12-11T19:26:29.630492Z,tastir-core,0.1.0,0,0,https://github.com/iSltanX/tastir,"Typography and layout core of Tastir: measure ink from font outlines, check a page against a declared contract, and plan a type and geometry system from intent. Arabic is an acceptance criterion."
+2026-12-11T19:26:31.67113Z,tastir-conformance,0.1.0,0,0,https://github.com/iSltanX/tastir,"The Tastir conformance-suite protocol over tastir-core: one JSON Lines request in, one response out, fonts as bytes."
+2026-12-11T19:26:33.400818Z,tastir-surface,0.1.0,0,0,https://github.com/iSltanX/tastir,"The tools behind every Tastir interface (validate, check, verify, plan, measure, measure-text), with their output-size budget, so that every interface answers alike."
+2026-12-11T19:26:34.976029Z,tastir-cli,0.1.0,0,0,https://github.com/iSltanX/tastir,"The `tastir` command line: measure an HTML page, check it against a declared contract, repair and verify it, plan from intent, and serve it all over MCP."
+2026-12-11T19:26:48.962317Z,verdikt,1.0.0,0,0,https://github.com/Stiven-Gjekaj/Verdikt,Find file conflicts between game mods before you load them.
+2026-12-11T19:27:16.050936Z,bald-elf-replace-routes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T19:27:17.160423Z,seaworthy,1.0.0,0,0,https://github.com/xangelix/seaworthy,"The seaworthy packaging tool: verifies built launchers and per-CPU cores against a seaworthy.toml, lays out install trees, builds reproducible deb, rpm and pacman packages, tarballs, zips, MSIs, macO…"
+2026-12-11T19:27:52.150962Z,rust-debugbar,0.2.0,0,0,https://github.com/samsurijal/rush-debugbar,"Request inspection middleware, toolbar and dashboard for Axum applications"
+2026-12-11T19:29:27.000736Z,chronos-proto,0.1.0,0,0,https://github.com/stavris8894/chronos,"Shared Protobuf wire contracts (event envelopes, snapshots, outbox) for Chronos."
+2026-12-11T19:29:43.985435Z,chronos-core,0.1.0,0,0,https://github.com/stavris8894/chronos,"Core Event Sourcing, CQRS, Compaction, Projection, and Outbox traits for Chronos."
+2026-12-11T19:30:13.902418Z,chronos-store-pg,0.1.0,0,0,https://github.com/stavris8894/chronos,"PostgreSQL Write DB Event Store, Transactional Outbox, Safe Compaction, and Dedicated Read DB #2 adapters for Chronos"
+2026-12-11T19:30:52.172792Z,chronos-broker-kafka,0.1.0,0,0,https://github.com/stavris8894/chronos,"Kafka / Redpanda CloudEvents v1.0 producer, consumer group worker, and DLQ transport for Chronos"
+2026-12-11T19:31:02.641479Z,chronos-grpc,0.1.0,0,0,https://github.com/stavris8894/chronos,"tonic gRPC server/client interceptors, Metadata propagation, and ChronosError-to-Status mapping"
+2026-12-11T19:32:11.343279Z,viso-brightness,0.1.0,0,0,https://github.com/visoui/viso-ext,"The screen's brightness across platforms: the system's level, a level of the app's own, change notices, and keeping the screen awake."
+2026-12-11T19:33:48.788647Z,latens,0.0.1,0,0,https://github.com/axellettieri/latens,Privacy-oriented P2P file sharing network (work in progress)
+2026-12-11T19:34:12.496089Z,isolyn,0.1.0,0,0,https://github.com/aamirabid-org/isolyn,"A lightweight, policy-driven execution engine for short-lived WebAssembly and isolated Linux workloads"
+2026-12-11T19:34:27.553891Z,bald-pe-gnu-reach,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T19:40:00.725232Z,bald-args-threads,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T19:41:13.088102Z,qw-emu,0.1.19,0,0,https://github.com/dyber-pqc/QuantaWatch,"Firmware emulation for QuantaWatch: virtual twins of UEFI platforms and embedded-Linux devices on QuantaVirt QEMU (Secure Boot policy probing, DXE driver protocol tracing, live TLS/SSH measurement)"
+2026-12-11T19:42:02.040821Z,chronos-saga,0.1.0,0,0,https://github.com/stavris8894/chronos,"Event-sourced stateful Saga orchestrator with forward steps, per-step timeouts, crash recovery, and reverse-order compensation"
+2026-12-11T19:42:23.801665Z,viso-calendar,0.1.0,0,0,https://github.com/visoui/viso-ext,"Calendars and reminders for Viso apps: read, add, change and remove the user's events and reminders (EventKit, CalendarContract)"
+2026-12-11T19:46:46.042176Z,rustprisma-cli,0.1.0,0,0,,"Command-line interface for RustPrisma, providing schema validation and deterministic Rust code generation from Prisma-inspired schema files."
+2026-12-11T19:50:02.027319Z,bald-background-drop,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T19:52:34.610551Z,viso-local-notification,0.1.0,0,0,https://github.com/visoui/viso-ext,"Local notifications for Viso apps on each platform's own API: show, replace and withdraw them, and ask the user's leave"
+2026-12-11T19:52:52.088689Z,kemvyra-core,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,"Core types, errors, algorithm identifiers and configuration for KEMVYRA"
+2026-12-11T19:53:05.602551Z,assaytrum,0.0.1-alpha.0,0,0,https://github.com/photom/assaytrum,"Email sender authentication: SPF, DKIM, DKIM2 and DMARC, with a trace that explains every step"
+2026-12-11T19:59:16.040804Z,kemvyra-kem,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,"ML-KEM-768, X25519 and hybrid key establishment for KEMVYRA"
+2026-12-11T19:59:40.187689Z,church-clock,0.8.0,0,0,https://github.com/sorinirimies/church,"The one Clock trait of the church crates: monotonic milliseconds, passed in, never read behind your back (no_std, no dependencies)"
+2026-12-11T20:00:04.783731Z,bald-pe-driver-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T20:00:11.363866Z,church-sim,0.8.0,0,0,https://github.com/sorinirimies/church,"A deterministic simulation of church-actor's delivery core: a virtual clock and a network that loses, repeats, delays, reorders and partitions, from one seed"
+2026-12-11T20:00:16.041757Z,kemvyra-signatures,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,ML-DSA-65 (FIPS 204) signatures for KEMVYRA
+2026-12-11T20:01:10.694558Z,kemvyra-keystore,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,Versioned key files with optional Argon2id + AES-256-GCM protection for KEMVYRA
+2026-12-11T20:01:45.316825Z,baukit-flags,0.0.1,0,0,https://github.com/PatrickKoss/baukit,Name reservation for baukit-flags. Real releases start at 0.43.0; use those.
+2026-12-11T20:02:06.97217Z,kemvyra-encryption,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,Authenticated .kvy envelope encryption and streaming for KEMVYRA
+2026-12-11T20:02:28.755118Z,baukit-sim,0.0.1,0,0,https://github.com/PatrickKoss/baukit,Name reservation for baukit-sim. Real releases start at 0.43.0; use those.
+2026-12-11T20:02:49.461034Z,viso-call,0.1.0,0,0,https://github.com/visoui/viso-ext,"The system's call integration for Viso apps: calls ringing and shown as the phone's own, on CallKit, Telecom and notifications"
+2026-12-11T20:03:04.073653Z,kemvyra-ffi,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,"C ABI for KEMVYRA: ML-KEM, ML-DSA, authenticated envelope encryption"
+2026-12-11T20:03:40.31684Z,mosa-ui-macros,0.1.0-beta.1,0,0,https://gitee.com/openkylin/mosa,Compile Mosa function components and RSX views
+2026-12-11T20:06:41.069747Z,appcompat,0.1.0,0,0,https://github.com/caylash/appcompat-rs,Parse and correlate the Windows ShimCache (AppCompatCache) and Amcache.hve execution artifacts
+2026-12-11T20:08:09.514804Z,millpond,0.1.0,0,0,https://github.com/gulitsky/millpond,"An opinionated SQLite setup over sqlx: role-appropriate pools, declarative schema migration, and WAL maintenance"
+2026-12-11T20:09:22.027672Z,libudp-dtls,0.1.0,0,0,https://github.com/libudp/libdtls,A series of tools for libudp to assist in DTLS layer
+2026-12-11T20:10:09.659691Z,bald-args-last-wins,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T20:13:00.170807Z,viso-camera,0.1.0,0,0,https://github.com/visoui/viso-ext,"Cameras for Viso apps: live pictures from each platform's capture API, shown by CameraView"
+2026-12-11T20:15:43.553413Z,cloudpayments,0.1.0,0,0,https://github.com/gulitsky/cloudpayments,"Клиент API CloudPayments: ссылки на оплату, подписки, проверка подписи уведомлений"
+2026-12-11T20:15:44.98675Z,ironrdp-rdpear,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Authentication redirection dynamic channel framing and codecs as described in MS-RDPEAR
+2026-12-11T20:15:52.435653Z,ironrdp-rdpepnp,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Plug and Play device redirection dynamic channel client as described in MS-RDPEPNP
+2026-12-11T20:16:02.037407Z,ironrdp-rdpetxt,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Text input dynamic channel client and server as described in MS-RDPETXT
+2026-12-11T20:16:10.168885Z,ironrdp-gfxredir,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"RemoteApp graphics redirection dynamic channel, which presents windows from shared memory"
+2026-12-11T20:16:24.285322Z,ironrdp-assistance,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Remote Assistance channels and invitations as described in MS-RA, MS-RAI and MS-RDPEMC"
+2026-12-11T20:16:24.99814Z,laymark,0.1.1,0,0,https://github.com/erratumxyz/laymark,Recover the storage layout of an EVM contract from its runtime bytecode. Builds on evmole.
+2026-12-11T20:17:01.349236Z,latrust-ml-dsa,0.1.0,0,0,https://github.com/codx-dev/latrust,ML-KEM-768 experimental implementation.
+2026-12-11T20:17:11.487015Z,latrust-ml-kem,0.1.0,0,0,https://github.com/codx-dev/latrust,ML-DSA experimental implementation (TODO).
