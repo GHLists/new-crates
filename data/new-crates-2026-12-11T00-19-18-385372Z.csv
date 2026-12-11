@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-10T23:21:58.237894Z,wlk-vnet,0.0.1,0,0,https://github.com/wasmerio/wasmer,Socket-level networking for WASIX
+2026-12-10T23:22:05.379014Z,snot-protocol,0.2.0,0,0,https://gitlab.com/ark-bitcoin/cosignerd,"Wire types and signing rules of SNOT, Sign No Outpoint Twice"
+2026-12-10T23:22:06.794905Z,snot-swagger-ui,0.2.0,0,0,https://gitlab.com/ark-bitcoin/cosignerd,Swagger UI for the SNOT daemons
+2026-12-10T23:22:09.501316Z,snot-cosignerd,0.2.0,0,0,https://gitlab.com/ark-bitcoin/cosignerd,SNOT cosigner daemon
+2026-12-10T23:22:10.442984Z,snot-cosignerd-client,0.2.0,0,0,https://gitlab.com/ark-bitcoin/cosignerd,Generated REST client for the SNOT cosigner daemon
+2026-12-10T23:22:11.377546Z,snot-registry,0.2.0,0,0,https://gitlab.com/ark-bitcoin/cosignerd,Registry of SNOT cosigners
+2026-12-10T23:23:03.654463Z,aimer_tray,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_tray, a part of the Aimer UI framework."
+2026-12-10T23:25:04.601791Z,lockwire-ai-demo-smoke,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T23:25:35.280246Z,bald-output-renamed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T23:26:41.148459Z,snot-registry-client,0.2.0,0,0,https://gitlab.com/ark-bitcoin/cosignerd,Generated REST client for the SNOT cosigner registry
+2026-12-10T23:27:34.453841Z,oxium,0.0.1,0,0,,An agent-native HTTP server with native HTTP/3 support. Early development: no server functionality yet.
+2026-12-10T23:27:36.299515Z,oxion,0.0.1,0,0,,An agent-native HTTP server with native HTTP/3 support. Early development: no server functionality yet.
+2026-12-10T23:28:12.776784Z,nestrs-nest-resilience,0.1.0,0,0,https://github.com/nestrs/nest,"Async retry, timeout, bulkhead, and circuit breaker policies for Nest Rust"
+2026-12-10T23:28:18.724757Z,sqlload-auth,0.0.0,0,0,https://github.com/sqlstack-io/sqlload,Sign-in for SQLLoad (placeholder)
+2026-12-10T23:28:33.343959Z,groma,0.0.0,0,0,https://github.com/CramBL/groma,"Config-driven pull request analysis, labeling and summary comments"
+2026-12-10T23:28:46.083015Z,emu198x-machine-sega-game-gear,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega GameGear board
+2026-12-10T23:31:41.298411Z,solite,0.2.0,0,0,https://github.com/only-cliches/solite,"Embeddable, GPU-accelerated UI for games and native apps: SolidJS reactivity + real HTML/CSS, rendered with Blitz on wgpu."
+2026-12-10T23:32:16.689926Z,bald-output-retain,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T23:32:28.867024Z,bald-pe-incr-source-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T23:33:08.883357Z,wlk-kernel,0.0.1,0,0,https://github.com/wasmerio/wasmer,WASIX kernel
+2026-12-10T23:34:09.070644Z,sifr-serve,0.0.0,0,0,https://github.com/Sifr-Dev/barehttp,"Zero-dependency static file HTTP/1.1 server with MIME types, traversal protection and conditional requests"
+2026-12-10T23:34:12.48095Z,sifr-inflate,0.0.0,0,0,https://github.com/Sifr-Dev/huffstream,"Zero-dependency DEFLATE and gzip decompressor with stored, fixed and dynamic Huffman blocks and CRC-32 verification"
+2026-12-10T23:34:19.065701Z,obverse,0.1.0,0,0,https://github.com/Sifr-Dev/Obverse,Linux-first build-script cache-contract verifier for Cargo
+2026-12-10T23:35:12.073142Z,lockwire-ai-demo-standards-host,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T23:38:22.194859Z,emptyhand-alloc,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's allocator seam: the global allocator chosen once, in its binaries"
+2026-12-10T23:38:33.520319Z,nestrs-nest-storage,0.1.0,0,0,https://github.com/nestrs/nest,Named local and S3 object stores for Nest Rust
+2026-12-10T23:39:00.822804Z,emu198x-machine-sega-mark-iii,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MarkIII board
+2026-12-10T23:39:00.993807Z,emptyhand-api,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,Emptyhand's shared types: what every model provider and the agent loop agree on
+2026-12-10T23:39:53.973695Z,eclipse-verify,0.1.1,0,0,https://github.com/Dustin-Ray/eclipse-rs,"ECLIPSE signature verification, the prime-degree variant of PRISM on the SQIsign round-3 primes (no_std, zero allocation, pure Rust)"
+2026-12-10T23:40:02.2808Z,bald-pe-lto-support,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T23:40:11.024251Z,emptyhand-providers,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's model providers: OpenAI Responses, Chat Completions and Anthropic Messages over HTTP and server-sent events"
+2026-12-10T23:41:26.790331Z,emptyhand-core,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"The Emptyhand agent loop: Freehand's runtime remade in Rust (one bash tool, a short prompt, a transcript the model edits)"
+2026-12-10T23:42:48.78484Z,jsdelta,0.1.0,0,0,https://github.com/Brutus1066/jsdelta,"Watch a website's JavaScript and get told once about each new API endpoint, even when its bundles are renamed on every deploy."
+2026-12-10T23:43:16.486767Z,emptyhand-session,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's sessions: where they live, their config, import and export, hooks, snapshots and training-row export"
+2026-12-10T23:44:04.016145Z,wlk-checkpoint,0.0.1,0,0,https://github.com/wasmerio/wasmer,Placeholder for WASIX kernel checkpoint and restore; not implemented yet
+2026-12-10T23:45:19.321706Z,lockwire-ai-demo-update-host,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T23:48:48.789088Z,nestrs-nest-webhooks,0.1.0,0,0,https://github.com/nestrs/nest,Signed webhook delivery and inbox deduplication for Nest Rust
+2026-12-10T23:49:08.780521Z,laravel-currency,0.1.0,0,0,https://github.com/riseno/laravel-currency,"Currencies, money and exchange rates for Laravel Rust: an exact Money type in integer minor units, model columns, JSON, validation, locale formatting, stored exchange rates refreshed safely across se…"
+2026-12-10T23:49:23.868242Z,emu198x-machine-sega-master-system,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystemNtsc board
+2026-12-10T23:50:08.7029Z,bald-relink-artifact,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-10T23:51:53.147134Z,emptyhand-store,0.1.0,0,0,https://github.com/Remade-With-Rust/emptyhand,"Emptyhand's record of truth: every session's state, entry by entry, encrypted at rest"
+2026-12-10T23:52:49.841684Z,wlk-vnet-host,0.0.1,0,0,https://github.com/wasmerio/wasmer,Host-socket network backend for WASIX
+2026-12-10T23:53:50.140227Z,axp-studio,0.2.0-beta.1,0,0,https://github.com/ml-rust/axp,"Domain-free assistant runtime for AXP desktop studios: activity bus, LLM client, meta-tools, and agent harness"
+2026-12-10T23:55:31.459817Z,lockwire-ai-demo-zone-t,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-10T23:58:22.712609Z,smysl-bench,1.22.0,0,0,https://github.com/vulogov/smysl,"smysl's benchmark workloads and runner (RFC SMYSL-11): seeded stores, the ledger step, rates per stage"
+2026-12-10T23:58:59.440885Z,nestrs-nest-workflows,0.1.0,0,0,https://github.com/nestrs/nest,Durable PostgreSQL workflow journal and workers for Nest Rust
+2026-12-10T23:59:29.43606Z,emu198x-machine-sega-master-system-1-ntsc,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystem1Ntsc board
+2026-12-11T00:00:26.429702Z,bald-relink-frontier,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T00:02:12.486094Z,wlk-vnet-switch,0.0.1,0,0,https://github.com/wasmerio/wasmer,Socket-level virtual switch connecting WASIX machines
+2026-12-11T00:05:38.847239Z,lockwire-ai-embedding,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T00:09:11.453277Z,nestrs-observe,0.1.0,0,0,https://github.com/nestrs/nest,OpenTelemetry HTTP tracing and OTLP exporter for Nest Rust
+2026-12-11T00:09:36.136397Z,emu198x-machine-sega-master-system-1-pal,0.53.3,0,0,https://github.com/emu198x/sega-master-system,Fixed Sega MasterSystem1Pal board
+2026-12-11T00:10:04.327333Z,bald-relink-state-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T00:14:21.407146Z,wlk-vnet-web,0.0.1,0,0,https://github.com/wasmerio/wasmer,Browser relay network backend for WASIX
+2026-12-11T00:15:33.447961Z,aethel-hsm,0.2.0,0,0,https://github.com/0x307/aethel-hsm,"100% Post-Quantum PKCS#11 v3.2 hardware HSM signer (FIPS 204 ML-DSA-44/65/87 via CKM_ML_DSA) with fail-closed token presence, pinned-key signature verification, and OS PIN-file permission guards"
+2026-12-11T00:15:46.074304Z,lockwire-ai-marketplace,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T00:17:00.574182Z,aethel-tls,0.2.0,0,0,https://github.com/0x307/aethel-tls,"Strict post-quantum / hybrid TLS 1.3 mTLS client runtime (rustls + aws-lc-rs, X25519MLKEM768 + ML-DSA-65), atomic client-cert hot-reloading, and key-permission policy guards for NATS & service meshes"
