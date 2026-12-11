@@ -8,76 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 01:18 UTC
+## Latest list — 2026-12-11 02:18 UTC
 
-New crates published between 2026-12-11 00:19 UTC and 2026-12-11 01:18 UTC.
+New crates published between 2026-12-11 01:18 UTC and 2026-12-11 02:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T01-18-32-025154Z.csv)
+[Full CSV](data/new-crates-2026-12-11T02-18-59-269819Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 00:19:19 | [nestrs-sea-macros](https://crates.io/crates/nestrs-sea-macros) | 0.1.0 | 0 | Proc macros for nestrs-sea entity decorators. |
-| 2026-12-11 00:19:42 | [emu198x-machine-sega-master-system-2-ntsc](https://crates.io/crates/emu198x-machine-sega-master-system-2-ntsc) | 0.53.3 | 0 | Fixed Sega MasterSystem2Ntsc board |
-| 2026-12-11 00:20:05 | [bald-script-eval-reuse](https://crates.io/crates/bald-script-eval-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 00:23:47 | [emptyhand-eval](https://crates.io/crates/emptyhand-eval) | 0.1.0 | 0 | Emptyhand's model profiles and tool-call conformance suite, run through the rea… |
-| 2026-12-11 00:24:16 | [emptyhand-control](https://crates.io/crates/emptyhand-control) | 0.1.0 | 0 | Emptyhand's session controller, MCP client and ACP server |
-| 2026-12-11 00:25:55 | [lockwire-ai-marketplace-server](https://crates.io/crates/lockwire-ai-marketplace-server) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 00:26:19 | [depclaim](https://crates.io/crates/depclaim) | 0.1.1 | 0 | Which of your dependency names could someone else claim on npm, PyPI, RubyGems… |
-| 2026-12-11 00:27:37 | [origincloud-objectstorage](https://crates.io/crates/origincloud-objectstorage) | 0.108.0 | 0 | The Origin Cloud objectstorage API: buckets: the containers of S3-compatible ob… |
-| 2026-12-11 00:29:17 | [emptyhand-tui](https://crates.io/crates/emptyhand-tui) | 0.1.0 | 0 | Emptyhand's interactive terminal session: the full screen, the input, pickers a… |
-| 2026-12-11 00:29:28 | [nestrs-testing](https://crates.io/crates/nestrs-testing) | 0.1.0 | 0 | Native Rust port of NestJS testing v12.6.3 |
-| 2026-12-11 00:29:50 | [emu198x-machine-sega-master-system-2-pal](https://crates.io/crates/emu198x-machine-sega-master-system-2-pal) | 0.53.3 | 0 | Fixed Sega MasterSystem2Pal board |
-| 2026-12-11 00:30:05 | [bald-toolchain-proof](https://crates.io/crates/bald-toolchain-proof) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 00:30:35 | [emptyhand-server](https://crates.io/crates/emptyhand-server) | 0.1.0 | 0 | Emptyhand's local web server: the sessions of this machine in a browser and the… |
-| 2026-12-11 00:31:19 | [laravel-rust-locales-core](https://crates.io/crates/laravel-rust-locales-core) | 0.1.0 | 0 | Rust port of laravel-lang/locales, laravel-lang/locale-list and laravel-lang/na… |
-| 2026-12-11 00:31:23 | [laravel-rust-locales](https://crates.io/crates/laravel-rust-locales) | 0.1.0 | 0 | Rust port of laravel-lang/locales, laravel-lang/locale-list and laravel-lang/na… |
-| 2026-12-11 00:32:09 | [madrix](https://crates.io/crates/madrix) | 1.0.1 | 0 | a terminal game where you have to type characters before they touch the bottom… |
-| 2026-12-11 00:34:53 | [numerical-relativity](https://crates.io/crates/numerical-relativity) | 0.1.0 | 0 | Numerical relativity: Z4c and Maxwell evolution on 3D grids, linear gravity, co… |
-| 2026-12-11 00:34:54 | [numerical-relativity-tensor](https://crates.io/crates/numerical-relativity-tensor) | 0.1.0 | 0 | Tensor algebra and curvature for numerical relativity: Christoffel, Riemann, Ri… |
-| 2026-12-11 00:34:56 | [numerical-relativity-gpu](https://crates.io/crates/numerical-relativity-gpu) | 0.1.0 | 0 | CUDA backend for the numerical-relativity solver: in-core, low-storage and out-… |
-| 2026-12-11 00:34:59 | [numerical-relativity-pump](https://crates.io/crates/numerical-relativity-pump) | 0.1.0 | 0 | Light-pump experiments in numerical relativity: pump protocols, run files, nonl… |
-| 2026-12-11 00:35:01 | [nr-run](https://crates.io/crates/nr-run) | 0.1.0 | 0 | Command-line runner for numerical-relativity simulations: TOML run files, resum… |
-| 2026-12-11 00:36:02 | [lockwire-ai-marketplace-webui](https://crates.io/crates/lockwire-ai-marketplace-webui) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 00:37:35 | [snoul-ltx](https://crates.io/crates/snoul-ltx) | 0.1.0 | 0 | Read, write and compact LTX v3 files, the replica format Litestream writes. |
-| 2026-12-11 00:37:37 | [snoul-vfs](https://crates.io/crates/snoul-vfs) | 0.1.0 | 0 | SQLite file layer for Snoul that records the pages each commit changes, with ba… |
-| 2026-12-11 00:37:39 | [snoul-store](https://crates.io/crates/snoul-store) | 0.1.0 | 0 | SQLite access for Snoul: the shared, writer-only and device stores, system tabl… |
-| 2026-12-11 00:37:43 | [snoul-rules](https://crates.io/crates/snoul-rules) | 0.1.0 | 0 | Parser, SQL compiler and record evaluator for Snoul's access-rule language. |
-| 2026-12-11 00:37:44 | [snoul-sync](https://crates.io/crates/snoul-sync) | 0.1.0 | 0 | Litestream-compatible LTX sync for Snoul: push, pull, follow, hand-off, compact… |
-| 2026-12-11 00:39:36 | [nestrs-throttler-macros](https://crates.io/crates/nestrs-throttler-macros) | 0.1.0 | 0 | Proc macros for nestrs-throttler decorators. |
-| 2026-12-11 00:39:57 | [emu198x-machine-sega-master-system-japan](https://crates.io/crates/emu198x-machine-sega-master-system-japan) | 0.53.3 | 0 | Fixed Sega MasterSystemJapan board |
-| 2026-12-11 00:40:06 | [bald-wasm-load-order](https://crates.io/crates/bald-wasm-load-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 00:43:15 | [tri-sync](https://crates.io/crates/tri-sync) | 0.1.0 | 0 | Three-way sync decision: compare base/local/remote states to decide Upload, Dow… |
-| 2026-12-11 00:43:48 | [emptyhand-runtime](https://crates.io/crates/emptyhand-runtime) | 0.1.0 | 0 | Emptyhand's headless agent loop alone, a static binary for benchmark task conta… |
-| 2026-12-11 00:46:10 | [lockwire-ai-mcp-aggregator](https://crates.io/crates/lockwire-ai-mcp-aggregator) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 00:49:59 | [emptyhand-cli](https://crates.io/crates/emptyhand-cli) | 0.1.0 | 0 | Emptyhand: an agent harness that leaves the decisions to the model (a Rust port… |
-| 2026-12-11 00:50:03 | [emu198x-machine-sega-master-system-pal](https://crates.io/crates/emu198x-machine-sega-master-system-pal) | 0.53.3 | 0 | Fixed Sega MasterSystemPal board |
-| 2026-12-11 00:50:09 | [bald-wasm-options](https://crates.io/crates/bald-wasm-options) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 00:51:27 | [nestrs-p1-adapters](https://crates.io/crates/nestrs-p1-adapters) | 0.1.0 | 0 | Nest Core registrations for existing Rust ecosystem crates |
-| 2026-12-11 00:53:34 | [universal_serial_bus_host](https://crates.io/crates/universal_serial_bus_host) | 0.1.0 | 0 | The host side of USB chapter 9 as pure computation: descriptors, the configurat… |
-| 2026-12-11 00:53:44 | [device_tree_blob](https://crates.io/crates/device_tree_blob) | 0.1.0 | 0 | A flattened device tree parser: bytes in, memory regions, register regions and… |
-| 2026-12-11 00:53:47 | [jh7110_clock_and_reset](https://crates.io/crates/jh7110_clock_and_reset) | 0.1.0 | 0 | StarFive JH7110 clock and reset generator logic: register offsets, bring-up pla… |
-| 2026-12-11 00:56:17 | [lockwire-ai-mcp-server](https://crates.io/crates/lockwire-ai-mcp-server) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:00:10 | [bald-elf-incr-cet-state](https://crates.io/crates/bald-elf-incr-cet-state) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 01:00:21 | [emu198x-runtime-sega-master-system-class](https://crates.io/crates/emu198x-runtime-sega-master-system-class) | 0.53.3 | 0 | Shared runtime, query, snapshot and input surface for the Sega Master System cl… |
-| 2026-12-11 01:00:28 | [emu198x-runtime-sega-game-gear](https://crates.io/crates/emu198x-runtime-sega-game-gear) | 0.53.3 | 0 | Sega Game Gear machine profiles and runtime constructors |
-| 2026-12-11 01:01:35 | [nestrs-websockets](https://crates.io/crates/nestrs-websockets) | 0.1.0 | 0 | Native NestJS v12.6.3 WebSocket gateways |
-| 2026-12-11 01:01:51 | [jhcs-core](https://crates.io/crates/jhcs-core) | 0.1.0 | 0 | Core abstraction layer for Jinn Heterogeneous Compute Service (JHCS) |
-| 2026-12-11 01:02:10 | [jhcs-backend-cpu](https://crates.io/crates/jhcs-backend-cpu) | 0.1.0 | 0 | Scalar reference backend for JHCS (baseline execution and numerical verificatio… |
-| 2026-12-11 01:02:34 | [jhcs-backend-simd](https://crates.io/crates/jhcs-backend-simd) | 0.1.0 | 0 | Runtime-dispatched x86 SIMD backend for JHCS with a scalar fallback |
-| 2026-12-11 01:03:32 | [sigvyr](https://crates.io/crates/sigvyr) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:03:33 | [sigvyr-cli](https://crates.io/crates/sigvyr-cli) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:03:33 | [sigvyr-cms](https://crates.io/crates/sigvyr-cms) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:03:34 | [sigvyr-core](https://crates.io/crates/sigvyr-core) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:03:35 | [sigvyr-crypto](https://crates.io/crates/sigvyr-crypto) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:06:24 | [lockwire-ai-prov](https://crates.io/crates/lockwire-ai-prov) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:06:25 | [sigvyr-mcp](https://crates.io/crates/sigvyr-mcp) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:10:04 | [bald-elf-lto-relink](https://crates.io/crates/bald-elf-lto-relink) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 01:10:36 | [emu198x-runtime-sega-master-system](https://crates.io/crates/emu198x-runtime-sega-master-system) | 0.53.3 | 0 | Sega Master System machine profiles and runtime constructors |
-| 2026-12-11 01:11:48 | [nestrs-platform-socket-io](https://crates.io/crates/nestrs-platform-socket-io) | 0.1.0 | 0 | Socket.IO platform adapter for the Rust port of NestJS |
-| 2026-12-11 01:15:37 | [sigvyr-openbao](https://crates.io/crates/sigvyr-openbao) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
-| 2026-12-11 01:16:22 | [diavasi-adapter-object](https://crates.io/crates/diavasi-adapter-object) | 0.16.0 | 0 | S3 and local-file reference sources for Diavasi |
-| 2026-12-11 01:16:32 | [lockwire-ai-prov-attribution](https://crates.io/crates/lockwire-ai-prov-attribution) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 01:18:12 | [crash-report](https://crates.io/crates/crash-report) | 0.1.0 | 0 | Panic reports for desktop Rust apps: saved on the crash, sent on the next start… |
+| 2026-12-11 01:18:41 | [cyt-tool-compressor](https://crates.io/crates/cyt-tool-compressor) | 0.1.0 | 0 | Standalone SDK to compress MCP tool payloads on LLM API requests |
+| 2026-12-11 01:20:06 | [bald-elf-replace-localized](https://crates.io/crates/bald-elf-replace-localized) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 01:20:47 | [emu198x-common-sinclair-zx-spectrum](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum) | 0.53.3 | 0 | Shared Spectrum-family hardware building blocks |
+| 2026-12-11 01:21:59 | [nestrs-platform-ws](https://crates.io/crates/nestrs-platform-ws) | 0.1.0 | 0 | Raw WebSocket platform adapter for the Rust port of NestJS |
+| 2026-12-11 01:25:39 | [fwid](https://crates.io/crates/fwid) | 0.2.0 | 0 | A random identifier with time-series sortability |
+| 2026-12-11 01:25:41 | [sigvyr-gui](https://crates.io/crates/sigvyr-gui) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
+| 2026-12-11 01:26:39 | [lockwire-ai-prov-context](https://crates.io/crates/lockwire-ai-prov-context) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 01:29:01 | [bveats-rs](https://crates.io/crates/bveats-rs) | 1.0.0-beta.1 | 0 | Bve trainsim 5 ATS plugin helper for Rust |
+| 2026-12-11 01:29:37 | [aimer_attribute](https://crates.io/crates/aimer_attribute) | 26.0.0-alpha | 0 | aimer_attribute, a part of the Aimer UI framework. |
+| 2026-12-11 01:29:44 | [aimer_cupid_svg](https://crates.io/crates/aimer_cupid_svg) | 26.0.0-alpha | 0 | SVG parsing, scene types and path tessellation for the Cupid rendering engine |
+| 2026-12-11 01:29:51 | [aimer_daemon](https://crates.io/crates/aimer_daemon) | 26.0.0-alpha | 0 | A lightweight background process for Aimer: tray icon, timers, graceful quit an… |
+| 2026-12-11 01:29:56 | [aimer_haptics](https://crates.io/crates/aimer_haptics) | 26.0.0-alpha | 0 | aimer_haptics, a part of the Aimer UI framework. |
+| 2026-12-11 01:30:02 | [bald-fast-relink-cache](https://crates.io/crates/bald-fast-relink-cache) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 01:30:02 | [aimer_live_activity](https://crates.io/crates/aimer_live_activity) | 26.0.0-alpha | 0 | aimer_live_activity, a part of the Aimer UI framework. |
+| 2026-12-11 01:30:55 | [emu198x-common-sinclair-zx-spectrum-128k-class](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum-128k-class) | 0.53.3 | 0 | Shared composition for 128K-class Spectrum variants (128K, +2) |
+| 2026-12-11 01:35:29 | [sigvyr-pades](https://crates.io/crates/sigvyr-pades) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
+| 2026-12-11 01:36:46 | [lockwire-ai-prov-core](https://crates.io/crates/lockwire-ai-prov-core) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 01:40:10 | [bald-fast-relink-commit](https://crates.io/crates/bald-fast-relink-commit) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 01:41:04 | [emu198x-common-sinclair-zx-spectrum-48k-class](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum-48k-class) | 0.53.3 | 0 | Shared composition for 48K-class Spectrum variants (16K, 48K, Spectrum+) |
+| 2026-12-11 01:46:13 | [sigvyr-piv](https://crates.io/crates/sigvyr-piv) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
+| 2026-12-11 01:46:54 | [lockwire-ai-prov-e2-cadence](https://crates.io/crates/lockwire-ai-prov-e2-cadence) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 01:49:16 | [aimer_primitives](https://crates.io/crates/aimer_primitives) | 26.0.0-alpha | 0 | Geometry, color and id primitives shared by the Cupid scene and pipeline crates |
+| 2026-12-11 01:49:23 | [aimer_simd](https://crates.io/crates/aimer_simd) | 26.0.0-alpha | 0 | aimer_simd, a part of the Aimer UI framework. |
+| 2026-12-11 01:50:06 | [bald-gc-pre](https://crates.io/crates/bald-gc-pre) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 01:51:12 | [emu198x-common-sinclair-zx-spectrum-amstrad-class](https://crates.io/crates/emu198x-common-sinclair-zx-spectrum-amstrad-class) | 0.53.3 | 0 | Shared composition for Amstrad-built Spectrum variants (+2A, +2B, +3) |
+| 2026-12-11 01:52:01 | [graphlink-router](https://crates.io/crates/graphlink-router) | 0.1.30 | 0 | graphlink-router: a transparent router for GraphLink: fronts the namespace a cl… |
+| 2026-12-11 01:55:25 | [sigvyr-pkcs11](https://crates.io/crates/sigvyr-pkcs11) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
+| 2026-12-11 01:56:53 | [aimer_tls](https://crates.io/crates/aimer_tls) | 26.0.0-alpha | 0 | A thread_local! replacement that spends one OS TLS key per thread on every targ… |
+| 2026-12-11 01:57:02 | [lockwire-ai-prov-e3-decoder](https://crates.io/crates/lockwire-ai-prov-e3-decoder) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 01:59:59 | [bald-icf-initial](https://crates.io/crates/bald-icf-initial) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 02:00:48 | [laravel-tenantkit](https://crates.io/crates/laravel-tenantkit) | 0.1.0 | 0 | Database-per-tenant multi-tenancy for Laravel Rust applications: tenant identif… |
+| 2026-12-11 02:00:57 | [grit-rs-core](https://crates.io/crates/grit-rs-core) | 2.6.1 | 0 | Core domain of grit-rs: multitree model, SQLite store, app logic, i18n, text/gr… |
+| 2026-12-11 02:01:17 | [grit-rs-cli](https://crates.io/crates/grit-rs-cli) | 2.6.1 | 0 | CLI plugins of grit-rs (commands implemented against grit-rs-core). |
+| 2026-12-11 02:01:21 | [emu198x-common-timex-2068](https://crates.io/crates/emu198x-common-timex-2068) | 0.53.3 | 0 | Shared wiring for fixed Timex TC2068 and TS2068 boards |
+| 2026-12-11 02:01:41 | [grit-rs-tui](https://crates.io/crates/grit-rs-tui) | 2.6.1 | 0 | Interactive TUI of grit-rs, as a UI plugin of grit-rs-core. |
+| 2026-12-11 02:03:02 | [aimer_audio](https://crates.io/crates/aimer_audio) | 26.0.0-alpha | 0 | aimer_audio, a part of the Aimer UI framework. |
+| 2026-12-11 02:05:00 | [resplix-backup-relay](https://crates.io/crates/resplix-backup-relay) | 0.1.0 | 0 | Bounded, crash-resumable backup transport for database restore workers |
+| 2026-12-11 02:05:39 | [sigvyr-ssh](https://crates.io/crates/sigvyr-ssh) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
+| 2026-12-11 02:05:57 | [mcsup-java](https://crates.io/crates/mcsup-java) | 0.1.0 | 0 | Java runtime discovery and selection for MCSUP |
+| 2026-12-11 02:07:09 | [lockwire-ai-prov-e4-cross-attention](https://crates.io/crates/lockwire-ai-prov-e4-cross-attention) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 02:07:16 | [lockwire-ai-prov-ui](https://crates.io/crates/lockwire-ai-prov-ui) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 02:10:18 | [bald-pe-incr-placed](https://crates.io/crates/bald-pe-incr-placed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 02:11:29 | [emu198x-machine-pentagon-128](https://crates.io/crates/emu198x-machine-pentagon-128) | 0.53.3 | 0 | Pentagon 128 machine — Z80, Pentagon ULA (no contention), 128K paged RAM, AY ch… |
+| 2026-12-11 02:11:41 | [takhrij-core](https://crates.io/crates/takhrij-core) | 1.0.1 | 0 | Cross-lingual deterministic verification engine for Quranic verses, 14,956 Sahi… |
+| 2026-12-11 02:12:08 | [takhrij-cli](https://crates.io/crates/takhrij-cli) | 1.0.1 | 0 | CLI diagnostic linter, SARIF 2.1.0 scanner, and stdio MCP server for takhrij sa… |
+| 2026-12-11 02:13:04 | [aimer_clipboard](https://crates.io/crates/aimer_clipboard) | 26.0.0-alpha | 0 | aimer_clipboard, a part of the Aimer UI framework. |
+| 2026-12-11 02:15:52 | [sigvyr-macros](https://crates.io/crates/sigvyr-macros) | 0.0.1 | 0 | Universal cryptographic signing and verification. |
+| 2026-12-11 02:17:00 | [mcsup-provider](https://crates.io/crates/mcsup-provider) | 0.1.0 | 0 | External API, download, and third-party resource adapters for MCSUP |
+| 2026-12-11 02:17:16 | [nyxel-pixel](https://crates.io/crates/nyxel-pixel) | 0.8.0 | 0 | Pixel art for nyxel: drawing on images texel by texel, and the image tools of a… |
+| 2026-12-11 02:17:18 | [mcsup-storage](https://crates.io/crates/mcsup-storage) | 0.1.0 | 0 | Metadata and local storage for MCSUP |
+| 2026-12-11 02:17:23 | [lockwire-ai-prov-verify](https://crates.io/crates/lockwire-ai-prov-verify) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 02:17:29 | [mcsup-backup](https://crates.io/crates/mcsup-backup) | 0.1.0 | 0 | Backup, content-addressed storage, and snapshots for MCSUP |
+| 2026-12-11 02:17:43 | [mcsup-modkit](https://crates.io/crates/mcsup-modkit) | 0.1.0 | 0 | Mod and modpack management for MCSUP |
+| 2026-12-11 02:18:01 | [mcsup-runtime](https://crates.io/crates/mcsup-runtime) | 0.1.0 | 0 | Minecraft process and JVM runtime management for MCSUP |
+| 2026-12-11 02:18:40 | [webdossier](https://crates.io/crates/webdossier) | 0.1.0 | 0 | Everything about a website in one command: DNS, email security, TLS, headers, c… |
 
 ## Data source
 

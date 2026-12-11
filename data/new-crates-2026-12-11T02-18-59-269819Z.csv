@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T01:18:41.955932Z,cyt-tool-compressor,0.1.0,0,0,https://github.com/qdrddr/cyt-tool-compressor,Standalone SDK to compress MCP tool payloads on LLM API requests
+2026-12-11T01:20:06.311081Z,bald-elf-replace-localized,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T01:20:47.648021Z,emu198x-common-sinclair-zx-spectrum,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Shared Spectrum-family hardware building blocks
+2026-12-11T01:21:59.580764Z,nestrs-platform-ws,0.1.0,0,0,https://github.com/nestrs/nest,Raw WebSocket platform adapter for the Rust port of NestJS
+2026-12-11T01:25:39.991266Z,fwid,0.2.0,0,0,https://github.com/nercone-dev/fwid,A random identifier with time-series sortability
+2026-12-11T01:25:41.599409Z,sigvyr-gui,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:26:39.441635Z,lockwire-ai-prov-context,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:29:01.95908Z,bveats-rs,1.0.0-beta.1,0,0,https://github.com/akashiyaki01c/bveats-rs,Bve trainsim 5 ATS plugin helper for Rust
+2026-12-11T01:29:37.610904Z,aimer_attribute,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_attribute, a part of the Aimer UI framework."
+2026-12-11T01:29:44.523908Z,aimer_cupid_svg,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"SVG parsing, scene types and path tessellation for the Cupid rendering engine"
+2026-12-11T01:29:51.662105Z,aimer_daemon,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"A lightweight background process for Aimer: tray icon, timers, graceful quit and autostart, without a window or renderer"
+2026-12-11T01:29:56.897652Z,aimer_haptics,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_haptics, a part of the Aimer UI framework."
+2026-12-11T01:30:02.012226Z,bald-fast-relink-cache,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T01:30:02.542265Z,aimer_live_activity,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_live_activity, a part of the Aimer UI framework."
+2026-12-11T01:30:55.272721Z,emu198x-common-sinclair-zx-spectrum-128k-class,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"Shared composition for 128K-class Spectrum variants (128K, +2)"
+2026-12-11T01:35:29.824742Z,sigvyr-pades,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:36:46.810238Z,lockwire-ai-prov-core,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:40:10.210503Z,bald-fast-relink-commit,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T01:41:04.762119Z,emu198x-common-sinclair-zx-spectrum-48k-class,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"Shared composition for 48K-class Spectrum variants (16K, 48K, Spectrum+)"
+2026-12-11T01:46:13.536063Z,sigvyr-piv,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:46:54.548568Z,lockwire-ai-prov-e2-cadence,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:49:16.300095Z,aimer_primitives,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Geometry, color and id primitives shared by the Cupid scene and pipeline crates"
+2026-12-11T01:49:23.622969Z,aimer_simd,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_simd, a part of the Aimer UI framework."
+2026-12-11T01:50:06.940397Z,bald-gc-pre,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T01:51:12.772298Z,emu198x-common-sinclair-zx-spectrum-amstrad-class,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"Shared composition for Amstrad-built Spectrum variants (+2A, +2B, +3)"
+2026-12-11T01:52:01.300522Z,graphlink-router,0.1.30,0,0,https://github.com/chedim/graphlink,"graphlink-router: a transparent router for GraphLink: fronts the namespace a client seeks (protocol v3 `seek`) and forwards to the owner, directly or through another router"
+2026-12-11T01:55:25.480282Z,sigvyr-pkcs11,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T01:56:53.614844Z,aimer_tls,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,A thread_local! replacement that spends one OS TLS key per thread on every target
+2026-12-11T01:57:02.045929Z,lockwire-ai-prov-e3-decoder,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T01:59:59.854353Z,bald-icf-initial,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T02:00:48.498172Z,laravel-tenantkit,0.1.0,0,0,https://github.com/Pukar777/laravel-tenantkit,"Database-per-tenant multi-tenancy for Laravel Rust applications: tenant identification by host, explicit tenant scope, provisioning and tenant migrations. Early release: PostgreSQL and SQLite only."
+2026-12-11T02:00:57.749347Z,grit-rs-core,2.6.1,0,0,https://github.com/Ciriol/grit-rs,"Core domain of grit-rs: multitree model, SQLite store, app logic, i18n, text/graph output, iCal."
+2026-12-11T02:01:17.755129Z,grit-rs-cli,2.6.1,0,0,https://github.com/Ciriol/grit-rs,CLI plugins of grit-rs (commands implemented against grit-rs-core).
+2026-12-11T02:01:21.301392Z,emu198x-common-timex-2068,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Shared wiring for fixed Timex TC2068 and TS2068 boards
+2026-12-11T02:01:41.679958Z,grit-rs-tui,2.6.1,0,0,https://github.com/Ciriol/grit-rs,"Interactive TUI of grit-rs, as a UI plugin of grit-rs-core."
+2026-12-11T02:03:02.972699Z,aimer_audio,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_audio, a part of the Aimer UI framework."
+2026-12-11T02:05:00.64537Z,resplix-backup-relay,0.1.0,0,0,https://github.com/resplix/wal-rs,"Bounded, crash-resumable backup transport for database restore workers"
+2026-12-11T02:05:39.416798Z,sigvyr-ssh,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T02:05:57.308186Z,mcsup-java,0.1.0,0,0,https://github.com/xjuunn/mcsup,Java runtime discovery and selection for MCSUP
+2026-12-11T02:07:09.169187Z,lockwire-ai-prov-e4-cross-attention,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T02:07:16.297715Z,lockwire-ai-prov-ui,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T02:10:18.099965Z,bald-pe-incr-placed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T02:11:29.647467Z,emu198x-machine-pentagon-128,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"Pentagon 128 machine — Z80, Pentagon ULA (no contention), 128K paged RAM, AY chip, Beta disk"
+2026-12-11T02:11:41.629329Z,takhrij-core,1.0.1,0,0,https://github.com/codercor/takhrij,"Cross-lingual deterministic verification engine for Quranic verses, 14,956 Sahih hadiths, Ma'thur duas, Hadith citations, and Open Mawdu'at advisories."
+2026-12-11T02:12:08.302087Z,takhrij-cli,1.0.1,0,0,https://github.com/codercor/takhrij,"CLI diagnostic linter, SARIF 2.1.0 scanner, and stdio MCP server for takhrij sacred-text & Mawdu'at verification."
+2026-12-11T02:13:04.183757Z,aimer_clipboard,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_clipboard, a part of the Aimer UI framework."
+2026-12-11T02:15:52.952963Z,sigvyr-macros,0.0.1,0,0,https://github.com/Ozy-Viking/sigvyr,Universal cryptographic signing and verification.
+2026-12-11T02:17:00.433228Z,mcsup-provider,0.1.0,0,0,https://github.com/xjuunn/mcsup,"External API, download, and third-party resource adapters for MCSUP"
+2026-12-11T02:17:16.858632Z,nyxel-pixel,0.8.0,0,0,https://github.com/elawbek/nyxel,"Pixel art for nyxel: drawing on images texel by texel, and the image tools of agents as data"
+2026-12-11T02:17:18.73926Z,mcsup-storage,0.1.0,0,0,https://github.com/xjuunn/mcsup,Metadata and local storage for MCSUP
+2026-12-11T02:17:23.456764Z,lockwire-ai-prov-verify,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T02:17:29.587494Z,mcsup-backup,0.1.0,0,0,https://github.com/xjuunn/mcsup,"Backup, content-addressed storage, and snapshots for MCSUP"
+2026-12-11T02:17:43.455564Z,mcsup-modkit,0.1.0,0,0,https://github.com/xjuunn/mcsup,Mod and modpack management for MCSUP
+2026-12-11T02:18:01.055339Z,mcsup-runtime,0.1.0,0,0,https://github.com/xjuunn/mcsup,Minecraft process and JVM runtime management for MCSUP
+2026-12-11T02:18:40.593751Z,webdossier,0.1.0,0,0,https://github.com/Brutus1066/webdossier,"Everything about a website in one command: DNS, email security, TLS, headers, cookies, CORS, exposed files, domain registration and more. No API keys."
