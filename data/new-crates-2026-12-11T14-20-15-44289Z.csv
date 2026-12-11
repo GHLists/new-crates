@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T13:23:11.235792Z,aimer_platform,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_platform, a part of the Aimer UI framework."
+2026-12-11T13:23:54.411241Z,aerolith-codec,0.1.0,0,0,https://github.com/hanar3/aerolith,Aeron Archive SBE codecs and recording frame layouts
+2026-12-11T13:24:08.813935Z,aerolith-archive,0.1.0,0,0,https://github.com/hanar3/aerolith,"Native Rust Aeron Archive service, client, and embedded storage"
+2026-12-11T13:25:37.251057Z,bald-elf-replace-live,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T13:26:43.288777Z,cala-units,0.38.0,0,0,https://github.com/GaloyMoney/cala,"Money and currency types for cala, with arithmetic proved correct by Creusot"
+2026-12-11T13:26:45.961809Z,cala-ledger-core,0.38.0,0,0,https://github.com/GaloyMoney/cala,"Double-entry and balance rules for cala, proved correct by Creusot"
+2026-12-11T13:32:13.425801Z,robit-feishu,0.13.0,0,0,https://github.com/leexgone/robit,Feishu/Lark Bot platform frontend for the robit agent.
+2026-12-11T13:33:10.227972Z,aimer_range,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Platform-neutral slider and range-slider controls for Aimer
+2026-12-11T13:33:12.172334Z,kiseri-libsql,0.0.0,0,0,https://github.com/riipandi/kiseri,"libSQL dialect for the kiseri SQL query builder, for remote Turso Cloud databases"
+2026-12-11T13:33:12.669764Z,kiseri-macros,0.0.0,0,0,https://github.com/riipandi/kiseri,Procedural macros for the kiseri SQL query builder
+2026-12-11T13:35:17.039516Z,kiso,0.0.0,0,0,,Work in progress
+2026-12-11T13:35:20.465634Z,akiba_macros,0.0.0,0,0,,Work in progress
+2026-12-11T13:35:23.09137Z,akiba_test,0.0.0,0,0,,Work in progress
+2026-12-11T13:35:25.539588Z,avum_macros,0.0.0,0,0,,Work in progress
+2026-12-11T13:35:29.058367Z,avum_test,0.0.0,0,0,,Work in progress
+2026-12-11T13:35:57.653199Z,soar-recipe,0.0.0,0,0,https://github.com/pkgforge/soar,"Package recipes for soar, written in stav"
+2026-12-11T13:37:47.587165Z,typetube,4.0.0,0,0,https://github.com/playeon/TypeTube-Rs,Official pure-Rust async SDK for TypeTube: fast media & music extraction across 18 platforms.
+2026-12-11T13:39:52.322697Z,tessela-scheduler,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Cron calculation and local durable occurrence claims for agent schedules
+2026-12-11T13:40:13.799701Z,tessela-storage-contract,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Typed, injectable per-project storage contracts; no backend implementation"
+2026-12-11T13:40:29.439617Z,tessela-channel-adapters,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Opt-in Slack, Telegram, Discord, Teams and WhatsApp channel adapters with verified intake and pinned replies"
+2026-12-11T13:40:37.119008Z,bald-output-apply-ppc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T13:40:52.426254Z,bald-output-apply-riscv64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T13:40:55.523084Z,tessela-connections,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Restricted MCP Streamable HTTP client for framework agents
+2026-12-11T13:41:01.118554Z,bald-output-apply-sparc64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T13:41:19.662218Z,tessela-container-tools,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Explicit-policy container execution tool for tessela-runtime
+2026-12-11T13:41:39.054455Z,tessela-delegation,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Explicitly configured in-process subagent tool for framework agents
+2026-12-11T13:41:41.176687Z,ubl21dian,0.1.0,0,0,https://github.com/Ryunosukee/ubl21dian-rs,"Core for Colombian DIAN UBL 2.1 electronic invoicing, XAdES-EPES XML signing, and SOAP WS-Security web services."
+2026-12-11T13:43:11.612198Z,aimer_screen,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_screen, a part of the Aimer UI framework."
+2026-12-11T13:45:12.766923Z,assetforge-mcp,0.1.0,0,0,https://github.com/ncholis/assetforge-mcp,"Inspect, validate and optimize 3D assets (.glb, .gltf, .obj) from the CLI or as an MCP server. No Blender, no GPU."
+2026-12-11T13:45:23.954959Z,realnative-pdf,0.1.0-alpha.12,0,0,https://github.com/ovvyx/realnative,"RealNative module: a PDF viewer view (PDFKit on iOS, PDFium on Android) with pages, zoom, links, the outline, search and passwords."
+2026-12-11T13:48:56.506655Z,agent-mem,0.0.2,0,0,https://github.com/kazakan/mem,"Shared project memory for AI agents: decisions, conventions, gotchas and facts in one local SQLite file, searched by a light CLI"
+2026-12-11T13:50:12.759538Z,bald-layout-script-output,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T13:53:03.029103Z,rusty_phoenix_generator,3.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/code-generator/RustyPhoenixGenerator,Create Rust crates from parametrized template files
+2026-12-11T13:53:21.805871Z,alsoran,0.1.1,0,0,https://github.com/rkv0id/alsoran,"The run side of alsoran, a very light experiment tracker: local file first, sent in the background."
+2026-12-11T13:54:47.707056Z,sqlws-laws,0.5.0,0,0,https://github.com/iankressin/sql-verifier,Law definitions for the sqlws SQL verifier: each law as violation queries and as a plain check over rows.
+2026-12-11T13:57:15.839067Z,spacehound,1.1.0,0,0,https://github.com/mattiapocci/spacehound,"Find what's eating your disk: indexed web UI (treemap, instant search, cleanup) in a single binary"
+2026-12-11T13:59:23.038254Z,pg-testdb,0.1.0,0,0,https://github.com/spotpilot/pg-testdb,"Throwaway PostgreSQL databases for tests, in a cluster of the test process's own"
+2026-12-11T14:00:01.908484Z,sff-eeprom,0.1.0,0,0,https://github.com/joshtgl/sff-eeprom,"Decodes pluggable transceiver EEPROMs (SFF-8472 SFP, SFF-8636 QSFP): identity, digital diagnostics and threshold alarms"
+2026-12-11T14:00:06.200912Z,bald-output-prepare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T14:05:32.002831Z,orderable,0.1.0,0,0,https://github.com/coderscantina/orderable-rust,"Exact integer order pricing with tax policies, discounts and refunds, plus pure payment lifecycle state machines"
+2026-12-11T14:05:37.880523Z,orderable-provider,0.1.0,0,0,https://github.com/coderscantina/orderable-rust,"Payment provider trait for orderable adapters: start, confirm, capture, void, refund, lookup and webhook verification"
+2026-12-11T14:05:43.361323Z,orderable-stripe,0.1.0,0,0,https://github.com/coderscantina/orderable-rust,"Stripe PaymentIntents adapter for orderable: start, confirm, capture, void, refund, lookup and signed webhooks"
+2026-12-11T14:05:47.546567Z,orderable-paypal,0.1.0,0,0,https://github.com/coderscantina/orderable-rust,"PayPal Orders v2 adapter for orderable: start, confirm, capture, void, refund, lookup and webhook verification"
+2026-12-11T14:05:53.280201Z,orderable-mpay24,0.1.0,0,0,https://github.com/coderscantina/orderable-rust,mPAY24 card payments for orderable over the SOAP ETP interface v1.5
+2026-12-11T14:06:57.401791Z,aimer_svg,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Retained SVG parsing and widgets for Aimer
+2026-12-11T14:07:05.736284Z,aimer_assets,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_assets, a part of the Aimer UI framework."
+2026-12-11T14:07:41.944245Z,bitnet-tryte,0.7.0,0,0,https://github.com/Blobicue/bitnet-tryte,"Zero-dependency pure-Rust 1.58-bit BitNet & universal GGUF (I2_S/TQ1_0/TQ2_0/Q4_K/Q6_K/Q5_0/Q4_0/Q8_0) LLM engine: ARM64 NEON/x86_64 AVX2/WASM simd128, WebGPU WGSL, batched prefill, Q8 KV cache, brow…"
+2026-12-11T14:08:37.505033Z,dnads,1.3.0,0,0,https://github.com/hohphu8/dnads,Embedded analytics engine for evolving and branching high-dimensional data (zero external dependencies)
+2026-12-11T14:08:59.945367Z,avum_telemetry,0.0.0,0,0,,Work in progress
+2026-12-11T14:09:03.036035Z,avum_telemetry_aggregator,0.0.0,0,0,,Work in progress
+2026-12-11T14:09:06.085568Z,avum_telemetry_collector,0.0.0,0,0,,Work in progress
+2026-12-11T14:09:09.164465Z,thrdr,0.1.0,0,0,https://github.com/NeuralNine/thrdr,A local TUI session finder and organizer for coding agents
+2026-12-11T14:10:28.952964Z,capsid-core,0.1.0-alpha.3,0,0,https://github.com/tinrab/capsid,"Macros, errors, and small utilities that every Capsid crate shares, the guest programs included."
+2026-12-11T14:10:37.931104Z,capsid-durable-sqlite,0.1.0-alpha.3,0,0,https://github.com/tinrab/capsid,"The SQLite database of one Capsid durable in a guest: write-ahead log capture of each commit's pages, the runtime's hidden tables, and limits."
+2026-12-11T14:10:46.461125Z,capsid-issuer,0.1.0-alpha.3,0,0,https://github.com/tinrab/capsid,Database credentials that a Capsid controller creates for one attempt and revokes when it ends.
+2026-12-11T14:11:18.676117Z,capsid-dataset,0.1.0-alpha.3,0,0,https://github.com/tinrab/capsid,"Versioned datasets that Capsid keeps by content, copies between hosts, and mounts into sandboxes."
+2026-12-11T14:11:19.648386Z,capsid-durable-storage,0.1.0-alpha.3,0,0,https://github.com/tinrab/capsid,"Keeps the storage of Capsid durables on workers: each object's database file, written from the pages of its commits and replicated to a majority of a shard's workers."
+2026-12-11T14:11:50.452337Z,bindex-pruned,0.1.13,0,0,https://github.com/optout21/bindex-rs,Pruned-node fork of Bitcoin indexing library in Rust
+2026-12-11T14:11:56.420885Z,orderable-laravel,0.1.0,0,0,https://github.com/coderscantina/orderable-rust,"Laravel Rust integration for orderable: checkout sessions on the database, provider webhook and return routes, an effect outbox, reconciliation and expiry jobs"
+2026-12-11T14:13:09.021598Z,aimer_capture,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Turns what an Aimer app draws into an image: the window, or the content of a widget"
+2026-12-11T14:13:41.735847Z,cumulus-primitives-spec-messaging-protocol,0.0.0,0,0,,Reserved by Parity while we work on an official release
+2026-12-11T14:15:35.541351Z,passkey-verify,0.0.0,0,0,https://github.com/bizarc/passkey-verify,"Verifies WebAuthn passkey registrations and sign-ins for a relying party, in pure Rust."
+2026-12-11T14:16:02.634157Z,dznx-dipper,0.0.1,0,0,https://github.com/dznx-labs/dipper,"Lightweight, high-performance metadata and data extraction CLI engine by DZNX"
+2026-12-11T14:19:09.533402Z,climbing-grades,0.1.0,0,0,https://github.com/JonasBurkhard/climbing-grades,Rock climbing grades conversion utility
+2026-12-11T14:19:40.394085Z,capsid-edge,0.1.0-alpha.3,0,0,https://github.com/tinrab/capsid,"The HTTP entrance of Capsid, with host names, TLS, API keys, and routing to replicas."
