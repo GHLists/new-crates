@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T16:19:24.230641Z,bald-input-splice,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T16:22:48.313913Z,limebase-turso-sqlite,0.9.0-limebase.1,0,0,https://github.com/lilienblum/turso,SQLite frontend for Turso
+2026-12-11T16:23:13.271404Z,aimer_picker,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_picker, a part of the Aimer UI framework."
+2026-12-11T16:24:42.863291Z,miwake-core,26.12.109,0,0,https://github.com/owayo/miwake,"Core image type, pixel formats, buffers, SIMD dispatch and thread pool for miwake"
+2026-12-11T16:24:48.105211Z,miwake-ops,26.12.109,0,0,https://github.com/owayo/miwake,"Image operations for miwake: geometry, pixel formats, tone curves and drawing"
+2026-12-11T16:24:52.336716Z,miwake-codec,26.12.109,0,0,https://github.com/owayo/miwake,"Pure Rust image decoding and encoding (PNG, JPEG, WebP, BMP) for miwake"
+2026-12-11T16:24:55.178945Z,miwake-match,26.12.109,0,0,https://github.com/owayo/miwake,Full-search-equivalent template matching with pruning bounds for miwake
+2026-12-11T16:25:03.273126Z,miwake-nn,26.12.109,0,0,https://github.com/owayo/miwake,Pure Rust inference for .mwk models (OCR text recognition) for miwake
+2026-12-11T16:27:08.3855Z,chanx-warp,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Mount chanx consumers and AsyncAPI docs as warp filters
+2026-12-11T16:30:20.102815Z,midad-lsp,0.9.1,0,0,https://gitlab.com/midadlang/midad,"A language server for midad: the diagnostics `midad check` computes, published in the editor"
+2026-12-11T16:31:10.620435Z,langchainx-diagnostics,0.4.6,0,0,https://github.com/89jobrien/langchainx,Shared diagnostic contracts for langchainx
+2026-12-11T16:33:35.712173Z,tokpack-core,0.3.0,0,0,https://github.com/sandy-sachin7/tokpack,"Block-indexed, token-native lossless compression codec (rANS + Bigram-LZ) for LLM datasets"
+2026-12-11T16:34:17.985248Z,bmsrs-bmson,0.0.6,0,0,https://github.com/brightmeows/bmsrs,"BMS/BMSON format parsing, processing and playback toolkit"
+2026-12-11T16:35:17.244986Z,compost-macros,1.0.1,0,0,,Macros of compost-ui.
+2026-12-11T16:35:24.116267Z,miwake-ocr,26.12.109,0,0,https://github.com/owayo/miwake,"Text recognition (OCR) for miwake: line layout, line inputs and CTC decoding on top of miwake-nn"
+2026-12-11T16:35:42.509976Z,compost-android-activity,0.6.2,0,0,https://github.com/tessera-ui/tessera-android-activity,Glue for building Rust applications on Android with NativeActivity or GameActivity
+2026-12-11T16:35:58.021444Z,compost-accesskit-android,0.9.2,0,0,https://github.com/tessera-ui/tessera-accesskit,AccessKit UI accessibility infrastructure: Android adapter
+2026-12-11T16:36:09.869638Z,compost-accesskit-ios,0.2.3,0,0,https://github.com/tessera-ui/tessera-accesskit,AccessKit UI accessibility infrastructure: iOS adapter
+2026-12-11T16:36:10.634766Z,compost-winit,0.31.0,0,0,https://github.com/tessera-ui/tessera-winit,Cross-platform window creation library.
+2026-12-11T16:37:24.528408Z,chanx-poem,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Mount chanx consumers and AsyncAPI docs on a poem route
+2026-12-11T16:38:09.87537Z,aimer_text_selection,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_text_selection, a part of the Aimer UI framework."
+2026-12-11T16:43:06.275632Z,aimer_text,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_text, a part of the Aimer UI framework."
+2026-12-11T16:43:16.270777Z,langchainx-core,0.4.6,0,0,https://github.com/89jobrien/langchainx,"Core schemas, traits, and types for langchainx"
+2026-12-11T16:43:40.239988Z,langchainx-output-parsers,0.4.6,0,0,https://github.com/89jobrien/langchainx,Output parsers for langchainx
+2026-12-11T16:44:46.220941Z,netcrab-tui,0.3.0,0,0,https://github.com/WBilly-dev/NetCrab,Network analyzer and security auditor for the terminal
+2026-12-11T16:45:32.939941Z,compost-accesskit-winit,0.34.3,0,0,https://github.com/tessera-ui/tessera-accesskit,AccessKit UI accessibility infrastructure: winit adapter
+2026-12-11T16:45:39.658706Z,miwake,26.12.109,0,0,https://github.com/owayo/miwake,Fast template matching and ImageMagick-style image processing in pure Rust
+2026-12-11T16:46:28.839294Z,sklz,1.0.0,0,0,https://github.com/Aeron/sklz,Standalone CLI for managing agent skills.
+2026-12-11T16:46:41.980165Z,adocbook-html,0.2.0,0,0,https://github.com/mcpride/adocbook,"HTML renderer for adocBook, a fork of mdbook-html with AsciiDoc support"
+2026-12-11T16:46:45.143759Z,adocbook,0.2.0,0,0,https://github.com/mcpride/adocbook,"Creates a book from AsciiDoc and Markdown files, based on mdBook"
+2026-12-11T16:47:47.330177Z,chanx-salvo,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Mount chanx consumers and AsyncAPI docs on a salvo router
+2026-12-11T16:52:15.126273Z,slice-newtypes,0.1.0,0,0,https://git.nonsensical.dev/nonsensicaldev/slice-newtypes.git,easily create DST/heapallocated slice pairs
+2026-12-11T16:52:21.05911Z,tessela-improvement-preview,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Read-only, in-memory behavioral comparisons for project-bound drafts"
+2026-12-11T16:53:12.261824Z,aimer_feedback,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_feedback, a part of the Aimer UI framework."
+2026-12-11T16:53:23.097755Z,tessela-server-app,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Binário HTTP do Tessela com storage PostgreSQL e sandbox
+2026-12-11T16:53:30.675321Z,prowl-mcp,2.0.0,0,0,https://github.com/RedFoxxo/prowl,"Token-lean browser MCP server: test local apps freely, browse other sites only after the user allows them"
+2026-12-11T16:53:53.367318Z,apl-protocol-core,0.22.0,0,0,https://github.com/evidentum-io/apl-core,Pure verification library for APL Protocol v1.0 (Anchored Parallax Log) — reference APL-on-ATL profile
+2026-12-11T16:54:02.511329Z,apl-ai-eval,2.0.0,0,0,https://github.com/evidentum-io/apl-core,AI-Eval vertical profile for APL Protocol (reference implementation of APL/AI-Eval v1.0)
+2026-12-11T16:54:46.922726Z,laravel-rust-fcm-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-fcm,"Rust port of laravel-notification-channels/fcm: the Firebase Cloud Messaging message builder and HTTP v1 client, without a framework. Community package, not affiliated with Laravel."
+2026-12-11T16:54:50.489224Z,laravel-rust-fcm,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-fcm,"Rust port of laravel-notification-channels/fcm: Firebase Cloud Messaging push notifications, with a message builder and two notification channels that send through FCM HTTP v1 and report failed token…"
+2026-12-11T16:55:27.332325Z,compost-ui,0.1.0,0,0,,"A fast, GPU-first Rust UI framework that is declarative and reactive."
+2026-12-11T16:55:42.024761Z,langchainx-embedding,0.4.6,0,0,https://github.com/89jobrien/langchainx,Embedding backends for langchainx
+2026-12-11T16:56:03.50458Z,miwake-cli,26.12.109,0,0,https://github.com/owayo/miwake,Command line interface for miwake
+2026-12-11T16:57:52.898658Z,pb-mapper-network-hints,0.18.1,0,0,https://github.com/acking-you/pb-mapper,"Process-shared hints that this machine's network addresses changed, which pb-mapper's tunnels wait on"
+2026-12-11T16:58:15.547786Z,chanx-rocket,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Mount chanx consumers and AsyncAPI docs on a Rocket instance
+2026-12-11T16:58:56.046617Z,pb-mapper-desktop-sps,0.18.1,0,0,https://github.com/acking-you/pb-mapper,"H.264 and H.265 sequence parameter sets for pb-mapper's remote desktop: read, rewritten to rule out reordering, and cropped to the picture shown"
+2026-12-11T16:59:25.772956Z,pb-mapper-desktop-platform,0.18.1,0,0,https://github.com/acking-you/pb-mapper,"The seam between pb-mapper's remote desktop host and an operating system: the platform traits, backend failures, the display-mode journal and the capture thread's wait"
+2026-12-11T16:59:29.917637Z,pb-mapper-desktop-mac,0.18.1,0,0,https://github.com/acking-you/pb-mapper,"The macOS platform of pb-mapper's remote desktop host: ScreenCaptureKit and VideoToolbox, CGEvent input, the pointer, display modes and the Keychain"
+2026-12-11T16:59:33.815259Z,pb-mapper-desktop-android,0.18.1,0,0,https://github.com/acking-you/pb-mapper,The Android platform of pb-mapper's remote desktop host: a phone shared through the app's screen-share and accessibility services
+2026-12-11T17:02:01.561389Z,what-a-look,0.0.0,0,0,https://github.com/Aziks0/what-a-look,OIDC trusted publishing setup crate
+2026-12-11T17:03:10.432077Z,aimer_indicator,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"A sliding selection indicator, with a liquid glass lens style, for Aimer"
+2026-12-11T17:05:24.903027Z,compost-ui-foundation,0.1.0,0,0,,Foundation primitives and shared UI building blocks for compost-ui.
+2026-12-11T17:07:36.036178Z,langchainx-llm,0.4.6,0,0,https://github.com/89jobrien/langchainx,LLM backends and traits for langchainx
+2026-12-11T17:08:18.384327Z,mikrotik-gate,0.0.0,0,0,https://github.com/rjorgensen123/mikrotik-gate,"Reserved name for a Rust client that reads configuration and state from MikroTik RouterOS v6 and v7, behind a default-deny policy filter. Version 0.0.0 contains no functionality."
+2026-12-11T17:08:21.606011Z,chanx-hyper,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,"Serve chanx consumers and AsyncAPI docs on hyper, without a web framework"
+2026-12-11T17:10:45.434022Z,dprint-plugin-asciidoc,0.0.1,0,0,https://github.com/dprint/dprint-plugin-asciidoc,AsciiDoc formatter for dprint.
+2026-12-11T17:13:13.608676Z,aimer_input,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_input, a part of the Aimer UI framework."
+2026-12-11T17:15:07.146831Z,konto-events,0.8.0,0,0,https://github.com/hupe1980/konto,"The de.konto.* CloudEvents catalogue: event types, schema URIs and data classification (no_std, no dependencies), typed payloads, the envelope through cloudevents-kit, and JSON Schemas."
+2026-12-11T17:15:16.234118Z,konto-service,0.8.0,0,0,https://github.com/hupe1980/konto,"Build a konto-compatible service on axum and SQLite or PostgreSQL: migrations, RFC 9457 problems, configuration with _FILE secrets, Standard Webhooks signing and verification, an inbox, a transaction…"
+2026-12-11T17:15:22.929611Z,compost-ui-build,0.1.0,0,0,,Build-time utilities for Compost projects
+2026-12-11T17:16:42.886539Z,gridnd,0.1.0,0,0,https://github.com/martinelli/gridnd,N-dimensional Cartesian and Hierarchical grid library in Rust
+2026-12-11T17:18:27.200123Z,chanx-client,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,"A typed WebSocket client for chanx servers: requests, pushed frames and topics on tokio"
+2026-12-11T17:18:50.528379Z,ras-jwt-core,0.1.0,0,0,https://github.com/JedimEmO/rust-api-stack,"Asymmetric JWT signing, JWKS publishing and JWKS-based validation with the algorithm pinned per key"
+2026-12-11T17:19:01.093452Z,langchainx-memory,0.4.6,0,0,https://github.com/89jobrien/langchainx,Memory implementations for langchainx
+2026-12-11T17:19:40.55607Z,gadk-guard,0.5.60,0,0,https://github.com/sirhco/gadk-rust,"Rollout guards for gadk prompt registries: compare a prompt rollout with its label on calls, feedback, cost, latency and eval scores, then advance, abort or wait"
