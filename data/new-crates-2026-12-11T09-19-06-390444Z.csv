@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T08:20:44.495408Z,sparring-core,0.0.1,0,0,https://github.com/cauabernardino/sparring,Engine behind sparring: scripted protocol sessions to test network clients against.
+2026-12-11T08:20:49.014716Z,sparring,0.0.1,0,0,https://github.com/cauabernardino/sparring,A sparring partner for network clients: script a protocol session in YAML and test your client against it in CI.
+2026-12-11T08:21:05.532046Z,Xlog-rust,0.1.0,0,0,https://github.com/phil-skillwon/Xlog-rust.git,"ROS2-style frequency-controlled logging macros (ONCE, SKIPFIRST, THROTTLE, SKIPFIRST_THROTTLE) and log4rs initialization wrappers."
+2026-12-11T08:21:48.363871Z,wasix-dylink,0.800.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,Side-module loading and linking for WASIX
+2026-12-11T08:21:50.103327Z,lockwire-turn-client,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T08:22:28.04318Z,igaming-tools,0.1.0,0,0,https://github.com/igamingtools/igaming-tools-rs,"Blocking client for the iGaming Tools REST API: online slot specs, studios, regulators and industry news as JSON"
+2026-12-11T08:23:10.323301Z,hispark-media,0.1.0-alpha.2,0,0,,"OV5640 camera, audio services and media buffers for HiSpark applications"
+2026-12-11T08:23:35.819297Z,d1v-daemon,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"The d1v local daemon: runs coding-agent sessions behind a Unix socket. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:24:46.660073Z,viso-terminal,0.1.0,0,0,https://github.com/visoui/viso,A terminal emulator widget for Viso.
+2026-12-11T08:25:59.891986Z,helios-mesh-build,0.1.6,0,0,https://github.com/stokker-technologies/helios-mesh,Build-script helper that links Helios Mesh RP2040 firmware binaries.
+2026-12-11T08:26:19.927175Z,ravasta,0.1.0,0,0,https://github.com/ravasta-mail/ravasta-rust,Blocking Rust client for the Ravasta email API
+2026-12-11T08:27:37.455336Z,stencil-print-calibration,0.1.0,0,0,https://github.com/airobushotpot/stencil-print-calibration,Calculate a corrected stencil print size from a measured calibration ruler.
+2026-12-11T08:31:48.297555Z,wasix-load,0.800.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,"Module loading for WASIX: identity, cache keys, the module cache, the compile seam"
+2026-12-11T08:31:57.387859Z,lockwire-turn-server,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T08:35:03.438732Z,viso-editors,0.1.0,0,0,https://github.com/visoui/viso,Structured value and rich text editors for Viso.
+2026-12-11T08:35:21.423419Z,d1v-chrome,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"Bridge between the D1V Chrome extension (native messaging) and the d1v local daemon. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:35:40.501704Z,hanafubuki-agent-extension-types,0.21.0,0,0,https://github.com/licyk/hanafubuki-agent,Serializable user actions and reports shared by Agent plugins and their clients
+2026-12-11T08:35:53.923103Z,hanafubuki-agent-ui-host,0.21.0,0,0,https://github.com/licyk/hanafubuki-agent,Kardia host for trusted terminal UI commands
+2026-12-11T08:35:56.674707Z,nsh-browsers,0.1.0,0,0,https://github.com/AkaraChen/nsh-browsers,Cross-platform installed browser enumeration and URL launching for Native Shell apps in Rust and TSX
+2026-12-11T08:36:27.538697Z,simplequeues,0.1.0,0,0,https://github.com/stewhook/simplequeues,Ergonomic lock-free queues: wait-free SPSC ring buffer (rtrb) and bounded MPMC queue (crossbeam) behind one consistent Producer/Consumer API
+2026-12-11T08:37:20.208732Z,e-server,2.1.0,0,0,https://github.com/gloridifice/e,Native agent backend host for e
+2026-12-11T08:37:22.328426Z,e-agent,2.1.0,0,0,https://github.com/gloridifice/e,Terminal application for native coding agents
+2026-12-11T08:38:59.067944Z,osu-parse,0.2.8,0,0,https://github.com/Ohdmire/osu-parse,"Shared osu! file parsers: .osu beatmaps, .osb storyboards, .osr replays (line-accurate ports of osu!lazer decoders)"
+2026-12-11T08:39:22.21849Z,osu_replay_judge,0.3.5,0,0,https://github.com/Ohdmire/osu-replay-judge,"osu!standard replay judge: a Rust reimplementation of osu!lazer judgement, per-event exact (score/combo/accuracy/unstable rate)"
+2026-12-11T08:41:48.848366Z,wasix-v1-adapter,0.800.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,"The WASIX v1 guest ABI, served by the WASIX v2 kernel"
+2026-12-11T08:42:04.503945Z,lockwire-wallet,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T08:42:08.368599Z,rmcp-router-macros,0.2.0,0,0,https://github.com/driftcell/rmcp-router,Ergonomic procedural macros (#[tool_fn] and tool!) for rmcp-router.
+2026-12-11T08:43:08.539205Z,jsonrpc-proto,0.0.0,0,0,https://github.com/al8n/fulmar,"Sans-I/O building blocks for JSON-RPC 2.0 clients: error codes and their classes, outbound request ids, and the method trait that types a call. no_std."
+2026-12-11T08:43:26.154608Z,rmcp-router,0.2.0,0,0,https://github.com/driftcell/rmcp-router,"Axum-style hierarchical namespace routing, scoped state, exposure control, and optional built-in Code Mode for rmcp."
+2026-12-11T08:43:27.644538Z,fulmar-jsonrpc,0.0.0,0,0,https://github.com/al8n/fulmar,"JSON-RPC 2.0 for fulmar's async drivers, built on jsonrpc-proto."
+2026-12-11T08:45:24.931454Z,viso-game-brains,0.1.0,0,0,https://github.com/visoui/viso,Character AI for Viso games: utility-scored behaviors.
+2026-12-11T08:51:33.506941Z,trusty-summarizer,0.2.0,0,0,https://github.com/bobmatnyc/trusty-tools,"Fast, low-inference file summarizer and classifier with line-range outlines."
+2026-12-11T08:51:47.246862Z,wasmer-media,0.800.0-alpha.1,0,0,https://github.com/wasmerio/media,Audio and video host imports for WASIX guests
+2026-12-11T08:55:38.551739Z,viso-game-multibody,0.1.0,0,0,https://github.com/visoui/viso,Articulated multibody dynamics for Viso games.
+2026-12-11T09:01:14.380422Z,sheath-cli,0.2.0,0,0,https://github.com/hashbangcore/sheath,Tool for running commands with encrypted environment profiles
+2026-12-11T09:01:45.817843Z,wasix-runtime,0.800.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,Embedding facade that assembles and boots a WASIX machine
+2026-12-11T09:05:56.192791Z,viso-game-rigid,0.1.0,0,0,https://github.com/visoui/viso,"Rigid-body physics for Viso games, backed by Box3D."
+2026-12-11T09:06:07.48188Z,lidgren,0.1.0-alpha.1,0,0,https://github.com/mitron01/valleyd,Clean-room Lidgren.Network Gen3 UDP transport (Sans-I/O + optional Tokio adapter) in pure Rust.
+2026-12-11T09:09:38.18984Z,whatsapp-cloud,0.1.0,0,0,https://github.com/kerustudio/whatsapp-cloud-api-rs,"A typed client for Meta's WhatsApp Cloud API: messages, templates, media, webhooks and every other part of the WhatsApp Business Platform."
+2026-12-11T09:09:42.513248Z,laravel-whatsapp-cloud,0.1.0,0,0,https://github.com/kerustudio/whatsapp-cloud-api-rs,"Laravel for Rust integration for Meta's WhatsApp Cloud API: named connections, injected clients, webhooks, routing, conversations and notifications."
+2026-12-11T09:11:45.316879Z,wasmer-gui,0.800.0-alpha.1,0,0,https://github.com/wasmerio/gui,"Windows, input, text entry and the clipboard for WASIX guests running on the Wasmer WebAssembly runtime"
+2026-12-11T09:14:04.456665Z,macos-tcc,0.1.2,0,0,https://github.com/bevry-vibes/macos-tcc,Preflight and request macOS TCC permissions.
+2026-12-11T09:16:01.118173Z,glassmere-widgets,0.2.0,0,0,https://github.com/glassmere/glassmere,"The built-in widgets of glassmere, as methods on its Ui through the UiWidgets trait."
+2026-12-11T09:16:08.186231Z,viso-game-race,0.1.0,0,0,https://github.com/visoui/viso,"A race kit for Viso games: tracks, gates, laps and standings."
