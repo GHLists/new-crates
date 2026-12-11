@@ -8,104 +8,112 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 15:18 UTC
+## Latest list — 2026-12-11 16:18 UTC
 
-New crates published between 2026-12-11 14:20 UTC and 2026-12-11 15:18 UTC.
+New crates published between 2026-12-11 15:18 UTC and 2026-12-11 16:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T15-18-44-522006Z.csv)
+[Full CSV](data/new-crates-2026-12-11T16-18-33-762713Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 14:22:36 | [lacodda-toast](https://crates.io/crates/lacodda-toast) | 0.1.0 | 0 | Desktop notifications for command-line programs: under the program's own name a… |
-| 2026-12-11 14:23:16 | [ferroflow](https://crates.io/crates/ferroflow) | 0.0.1 | 0 | High-performance training and inference for reinforcement learning agents in Ru… |
-| 2026-12-11 14:23:19 | [aimer_lucide](https://crates.io/crates/aimer_lucide) | 26.0.0-alpha | 0 | Embedded Lucide icons for Aimer SVG widgets |
-| 2026-12-11 14:23:44 | [tessela-evals](https://crates.io/crates/tessela-evals) | 1.0.0 | 0 | Deterministic evaluation primitives for tessela-runtime |
-| 2026-12-11 14:24:13 | [tessela-memory](https://crates.io/crates/tessela-memory) | 1.0.0 | 0 | Memória limitada por escopo com SQLite FTS5 e PostgreSQL tsvector |
-| 2026-12-11 14:24:29 | [tessela-observability-otlp-http](https://crates.io/crates/tessela-observability-otlp-http) | 1.0.0 | 0 | Opt-in bounded OTLP HTTP JSON transport |
-| 2026-12-11 14:24:50 | [tessela-openapi-connection](https://crates.io/crates/tessela-openapi-connection) | 1.0.0 | 0 | Fail-closed read-only OpenAPI operation adapter |
-| 2026-12-11 14:26:08 | [avum_telemetry_convert](https://crates.io/crates/avum_telemetry_convert) | 0.0.0 | 0 | Work in progress |
-| 2026-12-11 14:26:11 | [avum_telemetry_core](https://crates.io/crates/avum_telemetry_core) | 0.0.0 | 0 | Work in progress |
-| 2026-12-11 14:27:05 | [brusty-format](https://crates.io/crates/brusty-format) | 0.1.0 | 0 | Parser and writer for Bruno 4 OpenCollection YAML collections (used by Brusty) |
-| 2026-12-11 14:27:07 | [brusty-engine](https://crates.io/crates/brusty-engine) | 0.1.0 | 0 | HTTP engine, auth, variables and secrets for Brusty |
-| 2026-12-11 14:27:09 | [brusty-script](https://crates.io/crates/brusty-script) | 0.1.0 | 0 | QuickJS script runtime mirroring Bruno safe mode, for Brusty |
-| 2026-12-11 14:27:11 | [brusty-runner](https://crates.io/crates/brusty-runner) | 0.1.0 | 0 | Collection runner and reporters for Brusty |
-| 2026-12-11 14:27:13 | [brusty-gui](https://crates.io/crates/brusty-gui) | 0.1.0 | 0 | egui desktop GUI for Brusty |
-| 2026-12-11 14:28:38 | [listen-fire-module-component](https://crates.io/crates/listen-fire-module-component) | 0.1.0 | 0 | Runs a listen-fire module built as a WebAssembly component (WASI 0.3) in proces… |
-| 2026-12-11 14:30:32 | [binned](https://crates.io/crates/binned) | 0.1.0-unstable.1 | 0 | DP-learned and power-of-2 binned numeric compression with 4-way interleaved bit… |
-| 2026-12-11 14:32:35 | [pentola](https://crates.io/crates/pentola) | 2.0.0 | 0 | Operations on signed distance fields on brodo's sparse volumes: Booleans, offse… |
-| 2026-12-11 14:33:12 | [aimer_persist](https://crates.io/crates/aimer_persist) | 26.0.0-alpha | 0 | Aimer's unified persistence layer: platform data locations, typed preferences,… |
-| 2026-12-11 14:33:14 | [ferroflow-core](https://crates.io/crates/ferroflow-core) | 0.0.1 | 0 | Core traits for FerroFlow: environments, agents, devices. Under active developm… |
-| 2026-12-11 14:37:26 | [bald-undefined-references](https://crates.io/crates/bald-undefined-references) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 14:38:25 | [fluxome](https://crates.io/crates/fluxome) | 0.1.1 | 0 | Constraint-based metabolic modeling (FBA and friends) on the feasible LP/MILP s… |
-| 2026-12-11 14:39:06 | [bald-layout-dyn-inputs](https://crates.io/crates/bald-layout-dyn-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 14:39:16 | [bald-layout-dyn-options](https://crates.io/crates/bald-layout-dyn-options) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 14:39:59 | [avum_telemetry_cts2](https://crates.io/crates/avum_telemetry_cts2) | 0.0.0 | 0 | Work in progress |
-| 2026-12-11 14:40:07 | [bald-output-gdb-rust](https://crates.io/crates/bald-output-gdb-rust) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 14:40:12 | [vp9-src](https://crates.io/crates/vp9-src) | 0.1.0+libvpx-1.16.0 | 0 | Source of libvpx and logic to build it with only the 8-bit VP9 codec |
-| 2026-12-11 14:40:22 | [brusty](https://crates.io/crates/brusty) | 0.1.0 | 0 | A fast, Bruno-compatible API client: a bru-run-compatible CLI and a native GUI |
-| 2026-12-11 14:40:35 | [vp9-sys](https://crates.io/crates/vp9-sys) | 0.1.0+libvpx-1.16.0 | 0 | Raw bindings to libvpx for VP9 |
-| 2026-12-11 14:43:15 | [ferroflow-envs](https://crates.io/crates/ferroflow-envs) | 0.0.1 | 0 | Environments for FerroFlow: analytic and MuJoCo simulators. Under active develo… |
-| 2026-12-11 14:43:51 | [aimer_profiling](https://crates.io/crates/aimer_profiling) | 26.0.0-alpha | 0 | aimer_profiling, a part of the Aimer UI framework. |
-| 2026-12-11 14:45:19 | [laravel-workos](https://crates.io/crates/laravel-workos) | 0.1.0 | 0 | WorkOS for Laravel Rust: AuthKit sign-in and sessions, SSO, Directory Sync, ver… |
-| 2026-12-11 14:47:36 | [manifatura-testing](https://crates.io/crates/manifatura-testing) | 0.12.0 | 0 | Test helpers for manifatura: a scripted provider, a failing store, an in-memory… |
-| 2026-12-11 14:48:00 | [pvec-capabilities](https://crates.io/crates/pvec-capabilities) | 0.1.0 | 0 | The PVec capability registry: stable ids, versions, ISO constructs and reader n… |
-| 2026-12-11 14:48:00 | [pvec-numeric](https://crates.io/crates/pvec-numeric) | 0.1.0 | 0 | The single numeric policy for PVec: tolerances, degeneracy rules and limits |
-| 2026-12-11 14:48:01 | [pvec-geometry](https://crates.io/crates/pvec-geometry) | 0.1.0 | 0 | The source-neutral PVec curve model: validated curves, exact evaluation, bounds… |
-| 2026-12-11 14:48:03 | [pvec-entity](https://crates.io/crates/pvec-entity) | 0.1.0 | 0 | The file-local stable EntityId and the dense table that resolves an id to its b… |
-| 2026-12-11 14:48:04 | [pvec-codec](https://crates.io/crates/pvec-codec) | 0.1.0 | 0 | Semantic geometry codecs: PVec curves to the type-batched block payload of ADR… |
-| 2026-12-11 14:48:40 | [drawtui-core](https://crates.io/crates/drawtui-core) | 0.1.0 | 0 | Converts draw.io diagrams into terminal drawings: decoding, layout and the Scen… |
-| 2026-12-11 14:48:43 | [drawtui-png](https://crates.io/crates/drawtui-png) | 0.1.0 | 0 | Renders drawtui grids as PNG images, in a bundled monospace font. |
-| 2026-12-11 14:48:44 | [drawtui-ratatui](https://crates.io/crates/drawtui-ratatui) | 0.1.0 | 0 | ratatui widget for drawtui scenes, with scrolling and hit-testing. |
-| 2026-12-11 14:48:46 | [drawtui](https://crates.io/crates/drawtui) | 0.1.0 | 0 | Render draw.io diagrams in the terminal. Not made or endorsed by draw.io Ltd. |
-| 2026-12-11 14:49:05 | [gh-live](https://crates.io/crates/gh-live) | 0.3.0 | 0 | GitHub webhook events (PRs, issues, comments, reviews, CI, pushes) live as JSON… |
-| 2026-12-11 14:50:08 | [bald-layout-dyn-refs](https://crates.io/crates/bald-layout-dyn-refs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 14:50:20 | [fluxome-cli](https://crates.io/crates/fluxome-cli) | 0.1.1 | 0 | Command-line front end for fluxome |
-| 2026-12-11 14:51:58 | [laravel-calendar](https://crates.io/crates/laravel-calendar) | 0.1.0 | 0 | Calendars for Laravel Rust: iCalendar feeds people subscribe to, private signed… |
-| 2026-12-11 14:53:26 | [aimer_render](https://crates.io/crates/aimer_render) | 26.0.0-alpha | 0 | aimer_render, a part of the Aimer UI framework. |
-| 2026-12-11 14:53:26 | [gate-policy](https://crates.io/crates/gate-policy) | 0.1.0 | 0 | Composable no_std boolean gate arenas and deterministic typed selection policie… |
-| 2026-12-11 14:53:47 | [pvec-components](https://crates.io/crates/pvec-components) | 0.1.0 | 0 | Independent component streams: layer, line style, text, hatch, provenance, each… |
-| 2026-12-11 14:54:03 | [vogls-bytecode](https://crates.io/crates/vogls-bytecode) | 0.1.0-alpha.1 | 0 | The bytecode virtual machine backend of the Vogls Verilog simulator |
-| 2026-12-11 14:54:04 | [vogls-verilog](https://crates.io/crates/vogls-verilog) | 0.1.0-alpha.1 | 0 | Verilog parser and elaborator of the Vogls Verilog simulator |
-| 2026-12-11 14:54:06 | [vogls](https://crates.io/crates/vogls) | 0.1.0-alpha.1 | 0 | A full-timing Verilog simulator for side-channel analysis, interactive and gate… |
-| 2026-12-11 14:54:08 | [vogls-cli](https://crates.io/crates/vogls-cli) | 0.1.0-alpha.1 | 0 | Command-line interface of the Vogls Verilog simulator |
-| 2026-12-11 14:54:08 | [vogls-trace](https://crates.io/crates/vogls-trace) | 0.1.0-alpha.1 | 0 | Power and switching-activity tracing plugins for the Vogls Verilog simulator |
-| 2026-12-11 14:54:41 | [ferroflow-algos](https://crates.io/crates/ferroflow-algos) | 0.0.1 | 0 | Algorithms for FerroFlow: PPO, SAC, FPO, FPO++. Under active development. |
-| 2026-12-11 14:55:11 | [avum_telemetry_log](https://crates.io/crates/avum_telemetry_log) | 0.0.0 | 0 | Work in progress |
-| 2026-12-11 14:55:17 | [avum_telemetry_trace_export](https://crates.io/crates/avum_telemetry_trace_export) | 0.0.0 | 0 | Work in progress |
-| 2026-12-11 14:56:48 | [arithlib](https://crates.io/crates/arithlib) | 0.1.2 | 0 | A lightweight arithmetic expression parser and evaluator. |
-| 2026-12-11 14:57:17 | [laravel-mqtt](https://crates.io/crates/laravel-mqtt) | 0.1.0 | 0 | Publish and subscribe to MQTT topics from Laravel Rust. |
-| 2026-12-11 14:59:21 | [ahi-tools-hdl](https://crates.io/crates/ahi-tools-hdl) | 0.1.0 | 0 | Pure HDL waveform (VCD), netlist/CDC, register map (SVD/YAML/JSON), timing repo… |
-| 2026-12-11 14:59:26 | [ahi-ip](https://crates.io/crates/ahi-ip) | 0.1.0 | 0 | Deterministic, offline-first Verilog and SystemVerilog IP core manager (manifes… |
-| 2026-12-11 14:59:29 | [ahi-tools-ip](https://crates.io/crates/ahi-tools-ip) | 0.1.0 | 0 | Bounded read-only LLM harness-tool wrapper over ahi-ip for ahi |
-| 2026-12-11 14:59:31 | [ahi-tools-signal](https://crates.io/crates/ahi-tools-signal) | 0.1.0 | 0 | Pure DSP, fixed-point, waveform/IQ capture, and comms framing inspection primit… |
-| 2026-12-11 15:00:03 | [bald-layout-script-early](https://crates.io/crates/bald-layout-script-early) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 15:01:15 | [bevel](https://crates.io/crates/bevel) | 0.0.1 | 0 | A cross-platform (desktop + WASM) GUI library for building apps that look and f… |
-| 2026-12-11 15:03:15 | [aimer_prendre](https://crates.io/crates/aimer_prendre) | 26.0.0-alpha | 0 | aimer_prendre, a part of the Aimer UI framework. |
-| 2026-12-11 15:03:33 | [ferroflow-runtime](https://crates.io/crates/ferroflow-runtime) | 0.0.1 | 0 | Inference runtime for FerroFlow policies. Under active development. |
-| 2026-12-11 15:04:35 | [ltem](https://crates.io/crates/ltem) | 0.1.0 | 0 | LTEM (LLM-friendly Table-Enhanced Markdown): Markdown pipe tables with merged c… |
-| 2026-12-11 15:05:01 | [pvec-container](https://crates.io/crates/pvec-container) | 0.1.0 | 0 | The PVec container: header, manifest, blocks, block directory and the determini… |
-| 2026-12-11 15:05:25 | [ltem-cli](https://crates.io/crates/ltem-cli) | 0.1.0 | 0 | Command-line tool for LTEM tables: parse, render, validate, format, convert fro… |
-| 2026-12-11 15:05:35 | [pulldown-cmark-ltem](https://crates.io/crates/pulldown-cmark-ltem) | 0.1.0 | 0 | LTEM tables (merged cells, multi-row headers) for pulldown-cmark |
-| 2026-12-11 15:05:57 | [comrak-ltem](https://crates.io/crates/comrak-ltem) | 0.1.0 | 0 | LTEM tables (merged cells, multi-row headers) for comrak |
-| 2026-12-11 15:06:08 | [mdbook-ltem](https://crates.io/crates/mdbook-ltem) | 0.1.0 | 0 | mdBook preprocessor for LTEM tables: merged cells and multi-row headers |
-| 2026-12-11 15:09:53 | [hotpack](https://crates.io/crates/hotpack) | 0.0.1 | 0 | Register-LUT tiered bit-packing codec with zero-decode compressed-domain query… |
-| 2026-12-11 15:10:26 | [partis-derive](https://crates.io/crates/partis-derive) | 0.1.0 | 0 | Derive macro for partis; use the `partis` crate instead |
-| 2026-12-11 15:10:28 | [partis](https://crates.io/crates/partis) | 0.1.0 | 0 | Derive all-optional mirrors of your structs, then complete them with checked er… |
-| 2026-12-11 15:11:56 | [bi38](https://crates.io/crates/bi38) | 0.1.0 | 0 | Zero-free bijective base-38 names (BALANCED38 number-system family). |
-| 2026-12-11 15:12:01 | [dialogue-tui](https://crates.io/crates/dialogue-tui) | 0.1.0 | 0 | A modern, mouse-friendly TUI dialog for shell scripts |
-| 2026-12-11 15:13:01 | [rscue-core](https://crates.io/crates/rscue-core) | 0.18.0 | 0 | Core traits, arenas, interning, diagnostics, numerics, VFS, and ValueView for r… |
-| 2026-12-11 15:13:03 | [rscue-export](https://crates.io/crates/rscue-export) | 0.18.0 | 0 | Streaming JSON, YAML 1.2, canonical CUE, and text exporters over ValueView for… |
-| 2026-12-11 15:13:04 | [rscue-parser](https://crates.io/crates/rscue-parser) | 0.18.0 | 0 | Zero-copy CUE lexer, arena-allocated AST, visitor traits, and spec parser for r… |
-| 2026-12-11 15:13:05 | [rscue-stdlib](https://crates.io/crates/rscue-stdlib) | 0.18.0 | 0 | CUE universe builtins and standard library packages for rscue |
-| 2026-12-11 15:13:08 | [rscue-hir](https://crates.io/crates/rscue-hir) | 0.18.0 | 0 | Lexical, package, and universe scope resolution and arena HIR compiler for rscue |
-| 2026-12-11 15:13:35 | [aimer_image](https://crates.io/crates/aimer_image) | 26.0.0-alpha | 0 | The Image widget and the image cache: file, asset, network and in-memory images |
-| 2026-12-11 15:16:10 | [pvec-stream](https://crates.io/crates/pvec-stream) | 0.1.0 | 0 | Viewport streaming over a PVec container: the spatial directory over source-spa… |
-| 2026-12-11 15:16:17 | [tessela-providers](https://crates.io/crates/tessela-providers) | 1.0.0 | 0 | Providers OpenAI, Anthropic e compatíveis para o runtime Tessela |
-| 2026-12-11 15:16:45 | [tessela-sqlite-journal](https://crates.io/crates/tessela-sqlite-journal) | 1.0.0 | 0 | Fail-closed SQLite adapter for the runtime's closed journal events |
-| 2026-12-11 15:17:14 | [tessela-storage-postgres](https://crates.io/crates/tessela-storage-postgres) | 1.0.0 | 0 | Consumer-owned PostgreSQL adapter for the framework storage contract |
-| 2026-12-11 15:17:38 | [tessela-storage-sqlite](https://crates.io/crates/tessela-storage-sqlite) | 1.0.0 | 0 | Explicitly initialized, project-scoped SQLite adapter for agent storage contract |
-| 2026-12-11 15:18:03 | [tessela-tools](https://crates.io/crates/tessela-tools) | 1.0.0 | 0 | Restricted HTTP tool executor for framework agents |
-| 2026-12-11 15:18:35 | [opavs](https://crates.io/crates/opavs) | 0.0.1 | 0 | Orient-Plan-Act-Verify-Ship phase discipline CLI: phase gating, PreToolUse guar… |
+| 2026-12-11 15:19:33 | [celo-threshold-bls](https://crates.io/crates/celo-threshold-bls) | 0.3.0-beta.1 | 0 | Threshold BLS signatures over BLS12-377, with blind signing |
+| 2026-12-11 15:19:43 | [oidc-session-core](https://crates.io/crates/oidc-session-core) | 0.8.0 | 0 | Core types for OIDC session caching: the AuthCache trait, AuthSession and Error… |
+| 2026-12-11 15:19:46 | [oidc-session-moka-cache](https://crates.io/crates/oidc-session-moka-cache) | 0.8.0 | 0 | In-process Moka L1 cache for OIDC sessions, optionally in front of any other Au… |
+| 2026-12-11 15:19:46 | [oidc-session-redis-cache](https://crates.io/crates/oidc-session-redis-cache) | 0.8.0 | 0 | Redis cache for OIDC sessions and PKCE verifiers (AuthCache implementation) for… |
+| 2026-12-11 15:19:48 | [oidc-session-hiqlite-cache](https://crates.io/crates/oidc-session-hiqlite-cache) | 0.8.0 | 0 | Hiqlite (Raft-replicated SQLite) cache for OIDC sessions and PKCE verifiers (Au… |
+| 2026-12-11 15:19:49 | [oidc-session-sqlx-cache](https://crates.io/crates/oidc-session-sqlx-cache) | 0.8.0 | 0 | SQL cache (PostgreSQL, MySQL, SQLite via sqlx) for OIDC sessions and PKCE verif… |
+| 2026-12-11 15:20:52 | [evidra-core](https://crates.io/crates/evidra-core) | 0.1.0 | 0 | Domain model and ports for Evidra operational evidence |
+| 2026-12-11 15:20:58 | [evidra-store](https://crates.io/crates/evidra-store) | 0.1.0 | 0 | Local persistence adapters for Evidra |
+| 2026-12-11 15:21:03 | [evidra-adapters](https://crates.io/crates/evidra-adapters) | 0.1.0 | 0 | Operational evidence source adapters for Evidra |
+| 2026-12-11 15:21:06 | [cargo-memory-layout](https://crates.io/crates/cargo-memory-layout) | 0.2.0-alpha.1 | 0 | Experimental compiler-backed memory analyzer and source-to-source optimizer for… |
+| 2026-12-11 15:21:09 | [evidra](https://crates.io/crates/evidra) | 0.1.0 | 0 | Command-line interface for Evidra |
+| 2026-12-11 15:21:11 | [notedex](https://crates.io/crates/notedex) | 0.2.0 | 0 | A fast, parallel CLI that indexes markdown notes in SQLite and converts them to… |
+| 2026-12-11 15:23:12 | [aimer_space](https://crates.io/crates/aimer_space) | 26.0.0-alpha | 0 | aimer_space, a part of the Aimer UI framework. |
+| 2026-12-11 15:23:43 | [rslm-providers](https://crates.io/crates/rslm-providers) | 0.1.0 | 0 | Provider trait and OpenAI/Anthropic implementations for rslm |
+| 2026-12-11 15:24:40 | [avum_telemetry_macros](https://crates.io/crates/avum_telemetry_macros) | 0.0.0 | 0 | Work in progress |
+| 2026-12-11 15:24:42 | [avum_telemetry_metrics](https://crates.io/crates/avum_telemetry_metrics) | 0.0.0 | 0 | Work in progress |
+| 2026-12-11 15:25:39 | [rscue-loader](https://crates.io/crates/rscue-loader) | 0.18.0 | 0 | CUE module discovery, ancestor inheritance, build filtering, and OCI registry l… |
+| 2026-12-11 15:26:43 | [bald-resolve-dso-lookups](https://crates.io/crates/bald-resolve-dso-lookups) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 15:27:16 | [pvec-facade](https://crates.io/crates/pvec-facade) | 0.1.0 | 0 | The PVec facade: the semantic reader and writer surface, with the container enc… |
+| 2026-12-11 15:33:54 | [rslm-store](https://crates.io/crates/rslm-store) | 0.1.0 | 0 | Session and cell storage for rslm (SQLite backend) |
+| 2026-12-11 15:34:34 | [trexa](https://crates.io/crates/trexa) | 0.2.0 | 0 | A no_std doubly linked list with stable generational handles. |
+| 2026-12-11 15:35:14 | [pg_dumpster](https://crates.io/crates/pg_dumpster) | 0.1.1 | 0 | Inspect and extract data from PostgreSQL custom-format dumps (pg_dump -Fc), loc… |
+| 2026-12-11 15:35:37 | [oxmap-mcp](https://crates.io/crates/oxmap-mcp) | 0.1.0 | 0 | AST repo maps, code skeletons, and symbol lookup for AI coding agents. Single-b… |
+| 2026-12-11 15:36:02 | [rscue-evaluator](https://crates.io/crates/rscue-evaluator) | 0.18.0 | 0 | High-performance demand-driven CUE lattice evaluator and unification engine for… |
+| 2026-12-11 15:36:08 | [rocketeers-laravel-rust](https://crates.io/crates/rocketeers-laravel-rust) | 0.1.1 | 0 | Rocketeers integration for Laravel for Rust: error reporting, outgoing request… |
+| 2026-12-11 15:36:17 | [bald-layout-script-imports](https://crates.io/crates/bald-layout-script-imports) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 15:36:29 | [bald-layout-script-replay](https://crates.io/crates/bald-layout-script-replay) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 15:37:38 | [merkle-accumulators](https://crates.io/crates/merkle-accumulators) | 0.1.0 | 0 | Append-only Merkle accumulators: the Merkle Mountain Belt, in which the newest… |
+| 2026-12-11 15:38:04 | [galactus-kernels](https://crates.io/crates/galactus-kernels) | 0.1.1 | 0 | Pure Rust kernels for the Galactus data pipeline |
+| 2026-12-11 15:38:48 | [galactus-core](https://crates.io/crates/galactus-core) | 0.1.1 | 0 | Arrow and Parquet stages for the Galactus data pipeline |
+| 2026-12-11 15:39:20 | [galactus-cli](https://crates.io/crates/galactus-cli) | 0.1.1 | 0 | Standalone Galactus data pipeline commands |
+| 2026-12-11 15:40:02 | [bald-macho-icf-types](https://crates.io/crates/bald-macho-icf-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 15:41:10 | [laravel-scim](https://crates.io/crates/laravel-scim) | 0.1.0 | 0 | A SCIM 2.0 server for Laravel Rust: Okta, Microsoft Entra ID, Google Workspace,… |
+| 2026-12-11 15:43:30 | [rslm-core](https://crates.io/crates/rslm-core) | 0.1.0 | 0 | RLM loop and Rhai environment for recursive language model inference |
+| 2026-12-11 15:44:50 | [odra-casper-signing](https://crates.io/crates/odra-casper-signing) | 2.12.0 | 0 | Collects the signatures of a Casper transaction made on several machines (multi… |
+| 2026-12-11 15:45:11 | [gituppa](https://crates.io/crates/gituppa) | 0.1.0 | 0 | Your GitHub pull requests, grouped by what to do next, in your terminal |
+| 2026-12-11 15:45:21 | [odra-storage-reader](https://crates.io/crates/odra-storage-reader) | 2.12.0 | 0 | Reads the storage of a deployed Odra contract from a frontend, without calling… |
+| 2026-12-11 15:45:29 | [lya](https://crates.io/crates/lya) | 0.1.0 | 0 | Minimal conversation message types for the lya AI harness |
+| 2026-12-11 15:46:31 | [rscue-cli](https://crates.io/crates/rscue-cli) | 0.18.0 | 0 | High-performance Rust CUE evaluator, exporter, and validator CLI (rscue) |
+| 2026-12-11 15:46:45 | [octotask-core](https://crates.io/crates/octotask-core) | 0.2.0 | 0 | Internal crate of the octok command, with no stable API: install the octotask c… |
+| 2026-12-11 15:46:58 | [octotask](https://crates.io/crates/octotask) | 0.2.0 | 0 | Run the same git operation on every repository of a project |
+| 2026-12-11 15:48:23 | [age-of-slop-core](https://crates.io/crates/age-of-slop-core) | 0.2.0 | 0 | Deterministic, no_std simulation for Age of Slop |
+| 2026-12-11 15:48:25 | [age-of-slop-net](https://crates.io/crates/age-of-slop-net) | 0.2.0 | 0 | LAN and internet room discovery and lockstep networking for Age of Slop |
+| 2026-12-11 15:48:27 | [age-of-slop-session](https://crates.io/crates/age-of-slop-session) | 0.2.0 | 0 | Shared multiplayer session driver for the Age of Slop desktop and terminal clie… |
+| 2026-12-11 15:48:30 | [age-of-slop](https://crates.io/crates/age-of-slop) | 0.2.0 | 0 | Terminal client for Age of Slop, a deterministic multiplayer strategy game |
+| 2026-12-11 15:48:30 | [prawnwire](https://crates.io/crates/prawnwire) | 0.1.0 | 0 | The official Rust client for the Prawnwire email API: send mail, run agent mail… |
+| 2026-12-11 15:48:32 | [age-of-slop-ui](https://crates.io/crates/age-of-slop-ui) | 0.2.0 | 0 | Native desktop client for the Age of Slop multiplayer strategy game |
+| 2026-12-11 15:50:11 | [bald-macho-incr-data](https://crates.io/crates/bald-macho-incr-data) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 15:50:42 | [jaeb-persistence](https://crates.io/crates/jaeb-persistence) | 0.8.0 | 0 | Database transaction adapters for jaeb's transactional events (use through jaeb… |
+| 2026-12-11 15:50:43 | [hot-ui-macros](https://crates.io/crates/hot-ui-macros) | 0.1.0 | 0 | Procedural macros for hot-ui: #[hot_ui], #[derive(HotValue)], #[derive(HotActio… |
+| 2026-12-11 15:50:46 | [hot-ui](https://crates.io/crates/hot-ui) | 0.1.0 | 0 | Hot-reloadable Rust UI functions for GPUI apps: edit a #[hot_ui] view and see i… |
+| 2026-12-11 15:51:24 | [aimer_window](https://crates.io/crates/aimer_window) | 26.0.0-alpha | 0 | aimer_window, a part of the Aimer UI framework. |
+| 2026-12-11 15:51:32 | [aimer_lottie](https://crates.io/crates/aimer_lottie) | 26.0.0-alpha | 0 | Lottie vector animation playback for Aimer |
+| 2026-12-11 15:53:04 | [aimer_modal](https://crates.io/crates/aimer_modal) | 26.0.0-alpha | 0 | aimer_modal, a part of the Aimer UI framework. |
+| 2026-12-11 15:53:30 | [rslm-harness](https://crates.io/crates/rslm-harness) | 0.1.0 | 0 | Test harness and provider testing for rslm |
+| 2026-12-11 15:53:35 | [origin-license](https://crates.io/crates/origin-license) | 0.5.0 | 0 | Licensing for Origin applications: license key, signed offline license document… |
+| 2026-12-11 15:55:02 | [nucode-boards](https://crates.io/crates/nucode-boards) | 0.1.0 | 0 | Declarative, validated definitions of NUCODE products (MCU modules, dev kits, a… |
+| 2026-12-11 15:55:21 | [nucode-core](https://crates.io/crates/nucode-core) | 0.1.0 | 0 | HAL-independent building blocks for NUCODE boards: LEDs and buttons over embedd… |
+| 2026-12-11 15:55:38 | [nucode-macros](https://crates.io/crates/nucode-macros) | 0.1.0 | 0 | Procedural macros for the nucode SDK (#[nucode::main]) |
+| 2026-12-11 15:55:47 | [oxsweep](https://crates.io/crates/oxsweep) | 0.1.0 | 0 | Blazing-fast Rust TUI disk explorer, build artifact sweeper, and dev cache clea… |
+| 2026-12-11 15:56:31 | [nucode](https://crates.io/crates/nucode) | 0.1.0 | 0 | Arduino-style, ownership-safe Rust SDK for NUCODE boards, built on Embassy |
+| 2026-12-11 15:56:34 | [cargo-nucode](https://crates.io/crates/cargo-nucode) | 0.1.0 | 0 | Cargo subcommand to create, build, flash and debug Rust firmware for NUCODE boa… |
+| 2026-12-11 15:57:48 | [patina_usb_hid](https://crates.io/crates/patina_usb_hid) | 0.1.0 | 0 | USB HID driver that produces the HidIo protocol as a Patina component. |
+| 2026-12-11 16:00:02 | [bald-macho-live-state](https://crates.io/crates/bald-macho-live-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 16:00:20 | [tessela-observability-otlp-export](https://crates.io/crates/tessela-observability-otlp-export) | 1.0.0 | 0 | Opt-in bounded bridge from typed observability events to OTLP export |
+| 2026-12-11 16:00:45 | [tessela-workflow-storage](https://crates.io/crates/tessela-workflow-storage) | 1.0.0 | 0 | Estado durável de workflows sobre o contrato de storage do Tessela |
+| 2026-12-11 16:02:13 | [tessela](https://crates.io/crates/tessela) | 1.0.0 | 0 | Tessela — agentes de IA em Markdown, com CLI, runtime e servidor HTTP |
+| 2026-12-11 16:02:57 | [tessela-improvement](https://crates.io/crates/tessela-improvement) | 1.0.0 | 0 | Governed improvement proposal primitives and SQLite draft store |
+| 2026-12-11 16:03:11 | [aimer_router](https://crates.io/crates/aimer_router) | 26.0.0-alpha | 0 | aimer_router, a part of the Aimer UI framework. |
+| 2026-12-11 16:03:20 | [tessela-snapshot-registry](https://crates.io/crates/tessela-snapshot-registry) | 1.0.0 | 0 | Registro de snapshots de projeto sobre o contrato de storage do Tessela |
+| 2026-12-11 16:03:35 | [rslm](https://crates.io/crates/rslm) | 0.1.0 | 0 | Recursive Language Model inference CLI — Rhai-scripted engine |
+| 2026-12-11 16:03:50 | [louis-typeset](https://crates.io/crates/louis-typeset) | 0.1.0 | 0 | Typeset XML into paged braille with louis-rs and braille CSS |
+| 2026-12-11 16:04:14 | [avum_telemetry_test](https://crates.io/crates/avum_telemetry_test) | 0.0.0 | 0 | Work in progress |
+| 2026-12-11 16:04:17 | [avum_telemetry_trace_decode](https://crates.io/crates/avum_telemetry_trace_decode) | 0.0.0 | 0 | Work in progress |
+| 2026-12-11 16:04:20 | [avum_telemetry_tracing](https://crates.io/crates/avum_telemetry_tracing) | 0.0.0 | 0 | Work in progress |
+| 2026-12-11 16:05:01 | [nquant_main](https://crates.io/crates/nquant_main) | 1.3.8 | 0 | Color quantization library in Rust |
+| 2026-12-11 16:05:04 | [nquant_rs](https://crates.io/crates/nquant_rs) | 1.3.8 | 0 | Color quantization library and console utility in Rust |
+| 2026-12-11 16:05:39 | [chanx-protocol](https://crates.io/crates/chanx-protocol) | 0.1.0 | 0 | The chanx wire protocol: envelope, actions, problem details, topic patterns, gr… |
+| 2026-12-11 16:05:49 | [chanx-layers](https://crates.io/crates/chanx-layers) | 0.1.0 | 0 | Channel layer for chanx: named channels, groups and fan-out across processes, w… |
+| 2026-12-11 16:05:53 | [chanx-macros](https://crates.io/crates/chanx-macros) | 0.1.0 | 0 | Procedural macros for chanx: derive(Message), #[consumer] and #[topic] |
+| 2026-12-11 16:06:06 | [chanx](https://crates.io/crates/chanx) | 0.1.0 | 0 | Typed WebSocket consumers, topics, channel layers and AsyncAPI docs: the chanx… |
+| 2026-12-11 16:06:17 | [chanx-axum](https://crates.io/crates/chanx-axum) | 0.1.0 | 0 | Mount chanx consumers and AsyncAPI docs on an axum router |
+| 2026-12-11 16:06:55 | [vorma-contract](https://crates.io/crates/vorma-contract) | 0.86.0-pre.14 | 0 | Shared URL-path wire codec, protocol constants, and build, declaration, and HTT… |
+| 2026-12-11 16:08:03 | [bruce-id](https://crates.io/crates/bruce-id) | 0.1.0 | 0 | Bruce IDs: allocated 130-bit identifiers with sortable text forms, Timestamped,… |
+| 2026-12-11 16:09:40 | [ra-laravel-rust](https://crates.io/crates/ra-laravel-rust) | 1.0.0 | 0 | RadiantAbyss stack for Laravel Rust: RA JSON responses, PHP-style input, rows a… |
+| 2026-12-11 16:10:59 | [yute-core](https://crates.io/crates/yute-core) | 0.1.1 | 0 | Core engine for yute: InnerTube TV client, OAuth, parser, playback tracking, qu… |
+| 2026-12-11 16:11:05 | [yute](https://crates.io/crates/yute) | 0.1.1 | 0 | Keyboard-first YouTube terminal client with personalized feeds, terminal thumbn… |
+| 2026-12-11 16:13:09 | [aimer_ctxmenu](https://crates.io/crates/aimer_ctxmenu) | 26.0.0-alpha | 0 | aimer_ctxmenu, a part of the Aimer UI framework. |
+| 2026-12-11 16:13:28 | [devloop-components](https://crates.io/crates/devloop-components) | 0.2.0 | 0 | Shared domain models, ports, and services for devloop |
+| 2026-12-11 16:13:54 | [limebase-turso-macros](https://crates.io/crates/limebase-turso-macros) | 0.9.0-limebase.1 | 0 | The Limbo database library |
+| 2026-12-11 16:14:01 | [limebase-turso-ext](https://crates.io/crates/limebase-turso-ext) | 0.9.0-limebase.1 | 0 | Limbo extensions core |
+| 2026-12-11 16:14:10 | [limebase-turso-ast](https://crates.io/crates/limebase-turso-ast) | 0.9.0-limebase.1 | 0 | The Turso SQL abstract syntax tree |
+| 2026-12-11 16:14:19 | [limebase-turso-parser](https://crates.io/crates/limebase-turso-parser) | 0.9.0-limebase.1 | 0 | The Turso parser library |
+| 2026-12-11 16:14:24 | [limebase-turso-sdk-kit-macros](https://crates.io/crates/limebase-turso-sdk-kit-macros) | 0.9.0-limebase.1 | 0 | Turso SDK kit macros |
+| 2026-12-11 16:15:34 | [laracrust-two-factor](https://crates.io/crates/laracrust-two-factor) | 0.1.0 | 0 | On-premises Two-Factor Authentication (TOTP) for Laravel Rust. |
+| 2026-12-11 16:15:55 | [laravel-invoices](https://crates.io/crates/laravel-invoices) | 0.1.0 | 0 | Invoices for Laravel Rust: gap-free numbering across servers, line items with d… |
+| 2026-12-11 16:16:28 | [oisigma-drawdown](https://crates.io/crates/oisigma-drawdown) | 0.1.0 | 0 | Descriptive drawdown episode distribution, depth percentiles, time-under-water… |
+| 2026-12-11 16:16:50 | [chanx-actix](https://crates.io/crates/chanx-actix) | 0.1.0 | 0 | Mount chanx consumers and AsyncAPI docs on an actix-web app |
 
 ## Data source
 

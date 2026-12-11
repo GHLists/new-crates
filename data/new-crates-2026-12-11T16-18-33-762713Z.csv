@@ -1,0 +1,99 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T15:19:33.116911Z,celo-threshold-bls,0.3.0-beta.1,0,0,https://github.com/celo-org/celo-threshold-bls-rs,"Threshold BLS signatures over BLS12-377, with blind signing"
+2026-12-11T15:19:43.716182Z,oidc-session-core,0.8.0,0,0,https://github.com/RedSoftwareSystems/axum-oidc-client,"Core types for OIDC session caching: the AuthCache trait, AuthSession and Error, shared by axum-oidc-client and its cache backends"
+2026-12-11T15:19:46.300621Z,oidc-session-moka-cache,0.8.0,0,0,https://github.com/RedSoftwareSystems/axum-oidc-client,"In-process Moka L1 cache for OIDC sessions, optionally in front of any other AuthCache (two-tier), for axum-oidc-client"
+2026-12-11T15:19:46.695157Z,oidc-session-redis-cache,0.8.0,0,0,https://github.com/RedSoftwareSystems/axum-oidc-client,Redis cache for OIDC sessions and PKCE verifiers (AuthCache implementation) for axum-oidc-client
+2026-12-11T15:19:48.812555Z,oidc-session-hiqlite-cache,0.8.0,0,0,https://github.com/RedSoftwareSystems/axum-oidc-client,Hiqlite (Raft-replicated SQLite) cache for OIDC sessions and PKCE verifiers (AuthCache implementation) for axum-oidc-client
+2026-12-11T15:19:49.480465Z,oidc-session-sqlx-cache,0.8.0,0,0,https://github.com/RedSoftwareSystems/axum-oidc-client,"SQL cache (PostgreSQL, MySQL, SQLite via sqlx) for OIDC sessions and PKCE verifiers (AuthCache implementation) for axum-oidc-client"
+2026-12-11T15:20:52.39106Z,evidra-core,0.1.0,0,0,,Domain model and ports for Evidra operational evidence
+2026-12-11T15:20:58.839998Z,evidra-store,0.1.0,0,0,,Local persistence adapters for Evidra
+2026-12-11T15:21:03.647862Z,evidra-adapters,0.1.0,0,0,,Operational evidence source adapters for Evidra
+2026-12-11T15:21:06.170308Z,cargo-memory-layout,0.2.0-alpha.1,0,0,https://github.com/Olyaham/cargo-memory-layout,"Experimental compiler-backed memory analyzer and source-to-source optimizer for Rust: layout inventory, budgets, verified optimization candidates"
+2026-12-11T15:21:09.318244Z,evidra,0.1.0,0,0,,Command-line interface for Evidra
+2026-12-11T15:21:11.088505Z,notedex,0.2.0,0,0,,"A fast, parallel CLI that indexes markdown notes in SQLite and converts them to HTML or PDF with pandoc"
+2026-12-11T15:23:12.936337Z,aimer_space,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_space, a part of the Aimer UI framework."
+2026-12-11T15:23:43.259386Z,rslm-providers,0.1.0,0,0,,Provider trait and OpenAI/Anthropic implementations for rslm
+2026-12-11T15:24:40.096617Z,avum_telemetry_macros,0.0.0,0,0,,Work in progress
+2026-12-11T15:24:42.68617Z,avum_telemetry_metrics,0.0.0,0,0,,Work in progress
+2026-12-11T15:25:39.037164Z,rscue-loader,0.18.0,0,0,https://github.com/rawkode/rscue,"CUE module discovery, ancestor inheritance, build filtering, and OCI registry loader for rscue"
+2026-12-11T15:26:43.393412Z,bald-resolve-dso-lookups,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T15:27:16.072939Z,pvec-facade,0.1.0,0,0,https://github.com/libviprs/pvec,"The PVec facade: the semantic reader and writer surface, with the container encoding kept out of sight"
+2026-12-11T15:33:54.668771Z,rslm-store,0.1.0,0,0,,Session and cell storage for rslm (SQLite backend)
+2026-12-11T15:34:34.17539Z,trexa,0.2.0,0,0,https://github.com/veynu/trexa,A no_std doubly linked list with stable generational handles.
+2026-12-11T15:35:14.906313Z,pg_dumpster,0.1.1,0,0,https://github.com/NickCrews/pg_dumpster,"Inspect and extract data from PostgreSQL custom-format dumps (pg_dump -Fc), locally or over HTTP"
+2026-12-11T15:35:37.577929Z,oxmap-mcp,0.1.0,0,0,https://github.com/ncholis/oxmap-mcp,"AST repo maps, code skeletons, and symbol lookup for AI coding agents. Single-binary CLI and MCP stdio server built on tree-sitter and PageRank."
+2026-12-11T15:36:02.128287Z,rscue-evaluator,0.18.0,0,0,https://github.com/rawkode/rscue,High-performance demand-driven CUE lattice evaluator and unification engine for rscue
+2026-12-11T15:36:08.470429Z,rocketeers-laravel-rust,0.1.1,0,0,https://github.com/rocketeers-app/laravel-rust,"Rocketeers integration for Laravel for Rust: error reporting, outgoing request recording and the Rocketeers agent."
+2026-12-11T15:36:17.151161Z,bald-layout-script-imports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T15:36:29.870732Z,bald-layout-script-replay,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T15:37:38.641933Z,merkle-accumulators,0.1.0,0,0,https://github.com/heueristik/merkle-accumulators,"Append-only Merkle accumulators: the Merkle Mountain Belt, in which the newest leaves have short membership paths, and a growing-depth Merkle tree"
+2026-12-11T15:38:04.512916Z,galactus-kernels,0.1.1,0,0,https://github.com/2SpaceMasterRace/galactus,Pure Rust kernels for the Galactus data pipeline
+2026-12-11T15:38:48.153288Z,galactus-core,0.1.1,0,0,https://github.com/2SpaceMasterRace/galactus,Arrow and Parquet stages for the Galactus data pipeline
+2026-12-11T15:39:20.891482Z,galactus-cli,0.1.1,0,0,https://github.com/2SpaceMasterRace/galactus,Standalone Galactus data pipeline commands
+2026-12-11T15:40:02.986647Z,bald-macho-icf-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T15:41:10.943989Z,laravel-scim,0.1.0,0,0,https://github.com/riseno/laravel-scim,"A SCIM 2.0 server for Laravel Rust: Okta, Microsoft Entra ID, Google Workspace, OneLogin and JumpCloud provision users and groups into laravel-organization's organizations, each through its own token."
+2026-12-11T15:43:30.679248Z,rslm-core,0.1.0,0,0,,RLM loop and Rhai environment for recursive language model inference
+2026-12-11T15:44:50.496001Z,odra-casper-signing,2.12.0,0,0,https://github.com/odradev/odra,Collects the signatures of a Casper transaction made on several machines (multisig).
+2026-12-11T15:45:11.571008Z,gituppa,0.1.0,0,0,https://github.com/thijskok/gituppa,"Your GitHub pull requests, grouped by what to do next, in your terminal"
+2026-12-11T15:45:21.66364Z,odra-storage-reader,2.12.0,0,0,https://github.com/odradev/odra,"Reads the storage of a deployed Odra contract from a frontend, without calling it."
+2026-12-11T15:45:29.000319Z,lya,0.1.0,0,0,,Minimal conversation message types for the lya AI harness
+2026-12-11T15:46:31.614996Z,rscue-cli,0.18.0,0,0,https://github.com/rawkode/rscue,"High-performance Rust CUE evaluator, exporter, and validator CLI (rscue)"
+2026-12-11T15:46:45.561021Z,octotask-core,0.2.0,0,0,https://github.com/whiitex/octotask,"Internal crate of the octok command, with no stable API: install the octotask crate"
+2026-12-11T15:46:58.298047Z,octotask,0.2.0,0,0,https://github.com/whiitex/octotask,Run the same git operation on every repository of a project
+2026-12-11T15:48:23.790096Z,age-of-slop-core,0.2.0,0,0,https://github.com/sssemil/age-of-slop,"Deterministic, no_std simulation for Age of Slop"
+2026-12-11T15:48:25.743317Z,age-of-slop-net,0.2.0,0,0,https://github.com/sssemil/age-of-slop,LAN and internet room discovery and lockstep networking for Age of Slop
+2026-12-11T15:48:27.597226Z,age-of-slop-session,0.2.0,0,0,https://github.com/sssemil/age-of-slop,Shared multiplayer session driver for the Age of Slop desktop and terminal clients
+2026-12-11T15:48:30.072091Z,age-of-slop,0.2.0,0,0,https://github.com/sssemil/age-of-slop,"Terminal client for Age of Slop, a deterministic multiplayer strategy game"
+2026-12-11T15:48:30.483398Z,prawnwire,0.1.0,0,0,https://github.com/prawnwire/prawnwire-rust,"The official Rust client for the Prawnwire email API: send mail, run agent mailboxes, verify webhooks."
+2026-12-11T15:48:32.724243Z,age-of-slop-ui,0.2.0,0,0,https://github.com/sssemil/age-of-slop,Native desktop client for the Age of Slop multiplayer strategy game
+2026-12-11T15:50:11.45805Z,bald-macho-incr-data,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T15:50:42.611984Z,jaeb-persistence,0.8.0,0,0,https://github.com/LinkeTh/jaeb,Database transaction adapters for jaeb's transactional events (use through jaeb's `sqlx` feature)
+2026-12-11T15:50:43.974455Z,hot-ui-macros,0.1.0,0,0,https://github.com/Jccorzo/hot-ui,"Procedural macros for hot-ui: #[hot_ui], #[derive(HotValue)], #[derive(HotAction)], #[derive(HotWidget)], bind_gpui! and bind_gpui_kit!."
+2026-12-11T15:50:46.735086Z,hot-ui,0.1.0,0,0,https://github.com/Jccorzo/hot-ui,Hot-reloadable Rust UI functions for GPUI apps: edit a #[hot_ui] view and see it repaint without recompiling. Bring your own GPUI.
+2026-12-11T15:51:24.351565Z,aimer_window,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_window, a part of the Aimer UI framework."
+2026-12-11T15:51:32.789087Z,aimer_lottie,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Lottie vector animation playback for Aimer
+2026-12-11T15:53:04.133334Z,aimer_modal,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_modal, a part of the Aimer UI framework."
+2026-12-11T15:53:30.433509Z,rslm-harness,0.1.0,0,0,,Test harness and provider testing for rslm
+2026-12-11T15:53:35.609329Z,origin-license,0.5.0,0,0,https://github.com/casoon/origin,"Licensing for Origin applications: license key, signed offline license document, trial and restricted mode, against a fixed license server protocol."
+2026-12-11T15:55:02.973661Z,nucode-boards,0.1.0,0,0,https://github.com/lmwmason/nucode-rs,"Declarative, validated definitions of NUCODE products (MCU modules, dev kits, accessories)"
+2026-12-11T15:55:21.339085Z,nucode-core,0.1.0,0,0,https://github.com/lmwmason/nucode-rs,HAL-independent building blocks for NUCODE boards: LEDs and buttons over embedded-hal 1.x
+2026-12-11T15:55:38.728072Z,nucode-macros,0.1.0,0,0,https://github.com/lmwmason/nucode-rs,Procedural macros for the nucode SDK (#[nucode::main])
+2026-12-11T15:55:47.942744Z,oxsweep,0.1.0,0,0,https://github.com/ncholis/oxsweep,"Blazing-fast Rust TUI disk explorer, build artifact sweeper, and dev cache cleaner"
+2026-12-11T15:56:31.498618Z,nucode,0.1.0,0,0,https://github.com/lmwmason/nucode-rs,"Arduino-style, ownership-safe Rust SDK for NUCODE boards, built on Embassy"
+2026-12-11T15:56:34.823315Z,cargo-nucode,0.1.0,0,0,https://github.com/lmwmason/nucode-rs,"Cargo subcommand to create, build, flash and debug Rust firmware for NUCODE boards"
+2026-12-11T15:57:48.767844Z,patina_usb_hid,0.1.0,0,0,https://github.com/OpenDevicePartnership/patina-components,USB HID driver that produces the HidIo protocol as a Patina component.
+2026-12-11T16:00:02.26712Z,bald-macho-live-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T16:00:20.327983Z,tessela-observability-otlp-export,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Opt-in bounded bridge from typed observability events to OTLP export
+2026-12-11T16:00:45.47897Z,tessela-workflow-storage,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Estado durável de workflows sobre o contrato de storage do Tessela
+2026-12-11T16:02:13.848274Z,tessela,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Tessela — agentes de IA em Markdown, com CLI, runtime e servidor HTTP"
+2026-12-11T16:02:57.755776Z,tessela-improvement,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Governed improvement proposal primitives and SQLite draft store
+2026-12-11T16:03:11.980471Z,aimer_router,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_router, a part of the Aimer UI framework."
+2026-12-11T16:03:20.753363Z,tessela-snapshot-registry,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Registro de snapshots de projeto sobre o contrato de storage do Tessela
+2026-12-11T16:03:35.108486Z,rslm,0.1.0,0,0,,Recursive Language Model inference CLI — Rhai-scripted engine
+2026-12-11T16:03:50.765119Z,louis-typeset,0.1.0,0,0,https://github.com/liblouis/louis-typeset,Typeset XML into paged braille with louis-rs and braille CSS
+2026-12-11T16:04:14.017048Z,avum_telemetry_test,0.0.0,0,0,,Work in progress
+2026-12-11T16:04:17.684374Z,avum_telemetry_trace_decode,0.0.0,0,0,,Work in progress
+2026-12-11T16:04:20.86129Z,avum_telemetry_tracing,0.0.0,0,0,,Work in progress
+2026-12-11T16:05:01.248824Z,nquant_main,1.3.8,0,0,https://github.com/mcychan/nquant_rs,Color quantization library in Rust
+2026-12-11T16:05:04.303868Z,nquant_rs,1.3.8,0,0,https://github.com/mcychan/nquant_rs,Color quantization library and console utility in Rust
+2026-12-11T16:05:39.285886Z,chanx-protocol,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,"The chanx wire protocol: envelope, actions, problem details, topic patterns, group names and key casing"
+2026-12-11T16:05:49.441042Z,chanx-layers,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,"Channel layer for chanx: named channels, groups and fan-out across processes, wire-compatible with channels_redis"
+2026-12-11T16:05:53.593858Z,chanx-macros,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,"Procedural macros for chanx: derive(Message), #[consumer] and #[topic]"
+2026-12-11T16:06:06.073738Z,chanx,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,"Typed WebSocket consumers, topics, channel layers and AsyncAPI docs: the chanx protocol for Rust"
+2026-12-11T16:06:17.887141Z,chanx-axum,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Mount chanx consumers and AsyncAPI docs on an axum router
+2026-12-11T16:06:55.537877Z,vorma-contract,0.86.0-pre.14,0,0,https://github.com/samueljcook/osh,"Shared URL-path wire codec, protocol constants, and build, declaration, and HTTP/JSON wire types for Vorma crates."
+2026-12-11T16:08:03.348716Z,bruce-id,0.1.0,0,0,https://github.com/bruceskingle/bruce-id,"Bruce IDs: allocated 130-bit identifiers with sortable text forms, Timestamped, Compound and Hash IDs"
+2026-12-11T16:09:40.561605Z,ra-laravel-rust,1.0.0,0,0,https://github.com/radiantabyss/laravel-rust,"RadiantAbyss stack for Laravel Rust: RA JSON responses, PHP-style input, rows as JSON, JWT auth with teams and roles, Mailgun mail."
+2026-12-11T16:10:59.09269Z,yute-core,0.1.1,0,0,https://github.com/kmanisk/yute,"Core engine for yute: InnerTube TV client, OAuth, parser, playback tracking, queue, and mpv controller"
+2026-12-11T16:11:05.376222Z,yute,0.1.1,0,0,https://github.com/kmanisk/yute,"Keyboard-first YouTube terminal client with personalized feeds, terminal thumbnails, and MPV playback"
+2026-12-11T16:13:09.635776Z,aimer_ctxmenu,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_ctxmenu, a part of the Aimer UI framework."
+2026-12-11T16:13:28.922243Z,devloop-components,0.2.0,0,0,,"Shared domain models, ports, and services for devloop"
+2026-12-11T16:13:54.437723Z,limebase-turso-macros,0.9.0-limebase.1,0,0,https://github.com/lilienblum/turso,The Limbo database library
+2026-12-11T16:14:01.881307Z,limebase-turso-ext,0.9.0-limebase.1,0,0,https://github.com/lilienblum/turso,Limbo extensions core
+2026-12-11T16:14:10.642043Z,limebase-turso-ast,0.9.0-limebase.1,0,0,https://github.com/lilienblum/turso,The Turso SQL abstract syntax tree
+2026-12-11T16:14:19.051093Z,limebase-turso-parser,0.9.0-limebase.1,0,0,https://github.com/lilienblum/turso,The Turso parser library
+2026-12-11T16:14:24.143175Z,limebase-turso-sdk-kit-macros,0.9.0-limebase.1,0,0,https://github.com/lilienblum/turso,Turso SDK kit macros
+2026-12-11T16:15:34.182082Z,laracrust-two-factor,0.1.0,0,0,https://github.com/Laracrust/TwoFactor,On-premises Two-Factor Authentication (TOTP) for Laravel Rust.
+2026-12-11T16:15:55.03238Z,laravel-invoices,0.1.0,0,0,https://github.com/riseno/laravel-invoices,"Invoices for Laravel Rust: gap-free numbering across servers, line items with discounts and taxes, totals per rate, credit notes, and HTML and PDF output that never changes after issue, on laravel-cu…"
+2026-12-11T16:16:28.187359Z,oisigma-drawdown,0.1.0,0,0,,"Descriptive drawdown episode distribution, depth percentiles, time-under-water statistics, and severity histogram (Rust companion to Drawdown Severity Histogram [oisigma] on TradingView)."
+2026-12-11T16:16:50.939719Z,chanx-actix,0.1.0,0,0,https://github.com/chanx-dev/chanx-rs,Mount chanx consumers and AsyncAPI docs on an actix-web app
