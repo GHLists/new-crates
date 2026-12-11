@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T20:24:23.927715Z,capy-api,0.1.0,0,0,https://github.com/labcoder/capy-ai,Async HTTP and SSE client for the Capy public API
+2026-12-11T20:31:57.217811Z,bald-resolve-run,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T20:32:01.922928Z,bald-driver-option-bounds,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T20:32:09.016713Z,krishiv-client,0.1.0,0,0,https://github.com/KrishivAI/krishiv-cli,"Client for the Krishiv platform API: device login, token storage and typed requests"
+2026-12-11T20:32:14.630338Z,cargo-interact,0.0.1,0,0,,Name squatted for future use: a planned `cargo interact` subcommand that imports the current workspace into an interactive evcxr REPL.
+2026-12-11T20:32:17.522091Z,klavo,0.1.0,0,0,https://github.com/rustware/klavo,"Team secrets in your repo, encrypted with SOPS and unlocked by your password manager's SSH agent"
+2026-12-11T20:34:30.478983Z,kemvyra,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,"Post-quantum cryptography toolkit: ML-KEM, hybrid X25519+ML-KEM, ML-DSA signatures and authenticated .kvy file encryption"
+2026-12-11T20:34:41.756212Z,kemvyra-cli,0.1.0,0,0,https://github.com/Ghourchiani/KEMVYRA,Command-line interface for the KEMVYRA post-quantum cryptography toolkit
+2026-12-11T20:36:41.526709Z,owp,0.0.0-a.1,0,0,https://codeberg.org/parrrate/owp,double-ended ordered streams
+2026-12-11T20:38:59.062784Z,spotpath,0.1.0,0,0,https://github.com/keygenqt/spotpath,Fast file lookup by partial path via OS indexes with a fallback walk.
+2026-12-11T20:40:07.200791Z,rogue-unit,0.1.0,0,0,https://github.com/anonrig/rogue-unit,"SIMD UTF-8 / UTF-16 validation and String.prototype.toWellFormed, zero-copy when the input is already well-formed"
+2026-12-11T20:43:43.176786Z,mizzentop,0.0.0,0,0,,Placeholder. This name is reserved for a project under development.
+2026-12-11T20:44:08.272706Z,bald-pe-msvc-dirs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T20:47:35.684689Z,wtmp,0.1.0,0,0,https://github.com/carun/wtmp,Login history for Linux: a pure Rust wtmpdb client with a terminal dashboard
+2026-12-11T20:49:51.538623Z,vak,0.4.0,0,0,https://github.com/muzammil5539/Verifiable-Agent-Kernel-VAK-,"Verifiable Agent Kernel: policy-checked, audit-logged, receipted tool calls for AI agents"
+2026-12-11T20:51:00.809001Z,bald-args-gnu-clusters,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T20:51:24.811455Z,vak-cli,0.4.0,0,0,https://github.com/muzammil5539/Verifiable-Agent-Kernel-VAK-,"The vak command: check and run agent tool calls through the Verifiable Agent Kernel, verify audit logs and receipts, and serve MCP"
+2026-12-11T20:51:38.185779Z,bootstat,0.1.0,0,0,https://github.com/caylash/bootstat-rs,"Read Windows boot history, status and events from bootstat.dat"
+2026-12-11T20:53:22.345224Z,uv-secret,0.0.0,0,0,https://github.com/astral-sh/uv,Placeholder release for uv-secret
+2026-12-11T20:54:15.258541Z,laravel-rust-telegram-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-telegram,"Rust port of laravel-notification-channels/telegram: framework-free Telegram Bot API message builders, keyboards, chunking, multipart uploads and HTTP client. Community package, not affiliated with L…"
+2026-12-11T20:54:18.255583Z,laravel-rust-telegram,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-telegram,"Rust port of laravel-notification-channels/telegram: Telegram Bot API notification channel with fluent message builders, keyboards, chunking, media uploads and getUpdates. Community package, not affi…"
+2026-12-11T20:56:29.18247Z,datev,0.0.1,0,0,https://github.com/hupe1980/datev,"The DATEV format for Rust: EXTF booking batches (Buchungsstapel) written and read exactly, for German bookkeeping handovers"
+2026-12-11T20:56:30.006406Z,ironrdp-server-session,0.1.0,0,0,https://github.com/Devolutions/IronRDP,State machines to drive an RDP server session
+2026-12-11T21:00:02.97742Z,bald-input-fingerprint-branches,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T21:00:53.828188Z,phoenixcodemeta,3.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/code-generator/PhoenixCodeMeta,codemeta.json generator from pixi.toml
+2026-12-11T21:01:06.558259Z,esh-version,0.2.0,0,0,https://github.com/lambdanature/esh,"Version strings with the git commit hash, dirty state and commit date, for esh shells."
+2026-12-11T21:05:03.062441Z,ai-boost,0.1.0,0,0,https://github.com/lenorix/ai-boost,Give coding open agent ecosystem context for your app
+2026-12-11T21:07:30.127981Z,resinite,0.0.1,0,0,,Placeholder to reserve the name resinite.
+2026-12-11T21:11:31.295794Z,moru-net,0.1.0,0,0,https://github.com/nanticj/moru-net,"Rust library for network servers, clients and daemons: REST / WebSocket, TCP / UDP, plus decimal and time primitives."
+2026-12-11T21:11:34.753373Z,moru-quant,0.1.0,0,0,https://github.com/nanticj/moru-quant,"Rust library for quantitative finance and derivatives valuation: option pricing, implied volatility, Greeks, yield curves, and finite-difference / Monte Carlo engines."
+2026-12-11T21:13:17.030984Z,oxium-protocol,0.1.0,0,0,https://github.com/mstieblov/oxium,Low-level multiplexed binary wire protocol and contiguous FlatUiNode arena for Oxium
+2026-12-11T21:13:36.10208Z,oxium-adb,0.1.0,0,0,https://github.com/mstieblov/oxium,"Pure-Rust async ADB transport (TCP 5037), device discovery, reverse tunnels, and app_process daemon bootstrap"
+2026-12-11T21:13:42.802706Z,nexusq-inventory,4.2.0,0,0,https://github.com/lecodev-26/nexus-q,Classical-cryptography inventory and discovery for NEXUS-Q migration planning
+2026-12-11T21:13:53.394846Z,oxium-ios,0.1.0,0,0,https://github.com/mstieblov/oxium,"iOS Simulator (simctl) & physical device (devicectl) lifecycle, keychain CA injection, and XCTest daemon transport"
+2026-12-11T21:14:42.886585Z,oxium-netmock,0.1.0,0,0,https://github.com/mstieblov/oxium,Embedded Rust MITM HTTP/HTTPS proxy and WireMock-compatible stubbing engine for Oxium
+2026-12-11T21:15:05.322929Z,oxium-recorder,0.1.0,0,0,https://github.com/mstieblov/oxium,Causal monotonic timeline merger correlating UI touch events with MITM traffic into pytest specs and WireMock stubs
+2026-12-11T21:16:24.249537Z,bald-input-generation-note,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.

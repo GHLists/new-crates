@@ -8,70 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:20 UTC
+## Latest list — 2026-12-11 21:19 UTC
 
-New crates published between 2026-12-11 19:18 UTC and 2026-12-11 20:20 UTC.
+New crates published between 2026-12-11 20:20 UTC and 2026-12-11 21:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T20-20-19-630944Z.csv)
+[Full CSV](data/new-crates-2026-12-11T21-19-13-249014Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 19:21:32 | [ferrivue](https://crates.io/crates/ferrivue) | 0.0.1 | 0 | Product identifiers of the Ferrivue Linux desktop environment |
-| 2026-12-11 19:21:55 | [viso-ble](https://crates.io/crates/viso-ble) | 0.1.0 | 0 | Rust abstractions for accessing native Bluetooth Low Energy (BLE/GATT) across p… |
-| 2026-12-11 19:25:04 | [utilnet](https://crates.io/crates/utilnet) | 0.1.0 | 0 | A network model for utilities in any sector: connections with how they are know… |
-| 2026-12-11 19:26:21 | [verdikt-core](https://crates.io/crates/verdikt-core) | 1.0.0 | 0 | The engine of Verdikt: it finds file conflicts between game mods. |
-| 2026-12-11 19:26:29 | [tastir-core](https://crates.io/crates/tastir-core) | 0.1.0 | 0 | Typography and layout core of Tastir: measure ink from font outlines, check a p… |
-| 2026-12-11 19:26:31 | [tastir-conformance](https://crates.io/crates/tastir-conformance) | 0.1.0 | 0 | The Tastir conformance-suite protocol over tastir-core: one JSON Lines request… |
-| 2026-12-11 19:26:33 | [tastir-surface](https://crates.io/crates/tastir-surface) | 0.1.0 | 0 | The tools behind every Tastir interface (validate, check, verify, plan, measure… |
-| 2026-12-11 19:26:34 | [tastir-cli](https://crates.io/crates/tastir-cli) | 0.1.0 | 0 | The `tastir` command line: measure an HTML page, check it against a declared co… |
-| 2026-12-11 19:26:48 | [verdikt](https://crates.io/crates/verdikt) | 1.0.0 | 0 | Find file conflicts between game mods before you load them. |
-| 2026-12-11 19:27:16 | [bald-elf-replace-routes](https://crates.io/crates/bald-elf-replace-routes) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 19:27:17 | [seaworthy](https://crates.io/crates/seaworthy) | 1.0.0 | 0 | The seaworthy packaging tool: verifies built launchers and per-CPU cores agains… |
-| 2026-12-11 19:27:52 | [rust-debugbar](https://crates.io/crates/rust-debugbar) | 0.2.0 | 0 | Request inspection middleware, toolbar and dashboard for Axum applications |
-| 2026-12-11 19:29:27 | [chronos-proto](https://crates.io/crates/chronos-proto) | 0.1.0 | 0 | Shared Protobuf wire contracts (event envelopes, snapshots, outbox) for Chronos. |
-| 2026-12-11 19:29:43 | [chronos-core](https://crates.io/crates/chronos-core) | 0.1.0 | 0 | Core Event Sourcing, CQRS, Compaction, Projection, and Outbox traits for Chrono… |
-| 2026-12-11 19:30:13 | [chronos-store-pg](https://crates.io/crates/chronos-store-pg) | 0.1.0 | 0 | PostgreSQL Write DB Event Store, Transactional Outbox, Safe Compaction, and Ded… |
-| 2026-12-11 19:30:52 | [chronos-broker-kafka](https://crates.io/crates/chronos-broker-kafka) | 0.1.0 | 0 | Kafka / Redpanda CloudEvents v1.0 producer, consumer group worker, and DLQ tran… |
-| 2026-12-11 19:31:02 | [chronos-grpc](https://crates.io/crates/chronos-grpc) | 0.1.0 | 0 | tonic gRPC server/client interceptors, Metadata propagation, and ChronosError-t… |
-| 2026-12-11 19:32:11 | [viso-brightness](https://crates.io/crates/viso-brightness) | 0.1.0 | 0 | The screen's brightness across platforms: the system's level, a level of the ap… |
-| 2026-12-11 19:33:48 | [latens](https://crates.io/crates/latens) | 0.0.1 | 0 | Privacy-oriented P2P file sharing network (work in progress) |
-| 2026-12-11 19:34:12 | [isolyn](https://crates.io/crates/isolyn) | 0.1.0 | 0 | A lightweight, policy-driven execution engine for short-lived WebAssembly and i… |
-| 2026-12-11 19:34:27 | [bald-pe-gnu-reach](https://crates.io/crates/bald-pe-gnu-reach) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 19:40:00 | [bald-args-threads](https://crates.io/crates/bald-args-threads) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 19:41:13 | [qw-emu](https://crates.io/crates/qw-emu) | 0.1.19 | 0 | Firmware emulation for QuantaWatch: virtual twins of UEFI platforms and embedde… |
-| 2026-12-11 19:42:02 | [chronos-saga](https://crates.io/crates/chronos-saga) | 0.1.0 | 0 | Event-sourced stateful Saga orchestrator with forward steps, per-step timeouts,… |
-| 2026-12-11 19:42:23 | [viso-calendar](https://crates.io/crates/viso-calendar) | 0.1.0 | 0 | Calendars and reminders for Viso apps: read, add, change and remove the user's… |
-| 2026-12-11 19:46:46 | [rustprisma-cli](https://crates.io/crates/rustprisma-cli) | 0.1.0 | 0 | Command-line interface for RustPrisma, providing schema validation and determin… |
-| 2026-12-11 19:50:02 | [bald-background-drop](https://crates.io/crates/bald-background-drop) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 19:52:34 | [viso-local-notification](https://crates.io/crates/viso-local-notification) | 0.1.0 | 0 | Local notifications for Viso apps on each platform's own API: show, replace and… |
-| 2026-12-11 19:52:52 | [kemvyra-core](https://crates.io/crates/kemvyra-core) | 0.1.0 | 0 | Core types, errors, algorithm identifiers and configuration for KEMVYRA |
-| 2026-12-11 19:53:05 | [assaytrum](https://crates.io/crates/assaytrum) | 0.0.1-alpha.0 | 0 | Email sender authentication: SPF, DKIM, DKIM2 and DMARC, with a trace that expl… |
-| 2026-12-11 19:59:16 | [kemvyra-kem](https://crates.io/crates/kemvyra-kem) | 0.1.0 | 0 | ML-KEM-768, X25519 and hybrid key establishment for KEMVYRA |
-| 2026-12-11 19:59:40 | [church-clock](https://crates.io/crates/church-clock) | 0.8.0 | 0 | The one Clock trait of the church crates: monotonic milliseconds, passed in, ne… |
-| 2026-12-11 20:00:04 | [bald-pe-driver-types](https://crates.io/crates/bald-pe-driver-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 20:00:11 | [church-sim](https://crates.io/crates/church-sim) | 0.8.0 | 0 | A deterministic simulation of church-actor's delivery core: a virtual clock and… |
-| 2026-12-11 20:00:16 | [kemvyra-signatures](https://crates.io/crates/kemvyra-signatures) | 0.1.0 | 0 | ML-DSA-65 (FIPS 204) signatures for KEMVYRA |
-| 2026-12-11 20:01:10 | [kemvyra-keystore](https://crates.io/crates/kemvyra-keystore) | 0.1.0 | 0 | Versioned key files with optional Argon2id + AES-256-GCM protection for KEMVYRA |
-| 2026-12-11 20:01:45 | [baukit-flags](https://crates.io/crates/baukit-flags) | 0.0.1 | 0 | Name reservation for baukit-flags. Real releases start at 0.43.0; use those. |
-| 2026-12-11 20:02:06 | [kemvyra-encryption](https://crates.io/crates/kemvyra-encryption) | 0.1.0 | 0 | Authenticated .kvy envelope encryption and streaming for KEMVYRA |
-| 2026-12-11 20:02:28 | [baukit-sim](https://crates.io/crates/baukit-sim) | 0.0.1 | 0 | Name reservation for baukit-sim. Real releases start at 0.43.0; use those. |
-| 2026-12-11 20:02:49 | [viso-call](https://crates.io/crates/viso-call) | 0.1.0 | 0 | The system's call integration for Viso apps: calls ringing and shown as the pho… |
-| 2026-12-11 20:03:04 | [kemvyra-ffi](https://crates.io/crates/kemvyra-ffi) | 0.1.0 | 0 | C ABI for KEMVYRA: ML-KEM, ML-DSA, authenticated envelope encryption |
-| 2026-12-11 20:03:40 | [mosa-ui-macros](https://crates.io/crates/mosa-ui-macros) | 0.1.0-beta.1 | 0 | Compile Mosa function components and RSX views |
-| 2026-12-11 20:06:41 | [appcompat](https://crates.io/crates/appcompat) | 0.1.0 | 0 | Parse and correlate the Windows ShimCache (AppCompatCache) and Amcache.hve exec… |
-| 2026-12-11 20:08:09 | [millpond](https://crates.io/crates/millpond) | 0.1.0 | 0 | An opinionated SQLite setup over sqlx: role-appropriate pools, declarative sche… |
-| 2026-12-11 20:09:22 | [libudp-dtls](https://crates.io/crates/libudp-dtls) | 0.1.0 | 0 | A series of tools for libudp to assist in DTLS layer |
-| 2026-12-11 20:10:09 | [bald-args-last-wins](https://crates.io/crates/bald-args-last-wins) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 20:13:00 | [viso-camera](https://crates.io/crates/viso-camera) | 0.1.0 | 0 | Cameras for Viso apps: live pictures from each platform's capture API, shown by… |
-| 2026-12-11 20:15:43 | [cloudpayments](https://crates.io/crates/cloudpayments) | 0.1.0 | 0 | Клиент API CloudPayments: ссылки на оплату, подписки, проверка подписи уведомле… |
-| 2026-12-11 20:15:44 | [ironrdp-rdpear](https://crates.io/crates/ironrdp-rdpear) | 0.1.0 | 0 | Authentication redirection dynamic channel framing and codecs as described in M… |
-| 2026-12-11 20:15:52 | [ironrdp-rdpepnp](https://crates.io/crates/ironrdp-rdpepnp) | 0.1.0 | 0 | Plug and Play device redirection dynamic channel client as described in MS-RDPE… |
-| 2026-12-11 20:16:02 | [ironrdp-rdpetxt](https://crates.io/crates/ironrdp-rdpetxt) | 0.1.0 | 0 | Text input dynamic channel client and server as described in MS-RDPETXT |
-| 2026-12-11 20:16:10 | [ironrdp-gfxredir](https://crates.io/crates/ironrdp-gfxredir) | 0.1.0 | 0 | RemoteApp graphics redirection dynamic channel, which presents windows from sha… |
-| 2026-12-11 20:16:24 | [ironrdp-assistance](https://crates.io/crates/ironrdp-assistance) | 0.1.0 | 0 | Remote Assistance channels and invitations as described in MS-RA, MS-RAI and MS… |
-| 2026-12-11 20:16:24 | [laymark](https://crates.io/crates/laymark) | 0.1.1 | 0 | Recover the storage layout of an EVM contract from its runtime bytecode. Builds… |
-| 2026-12-11 20:17:01 | [latrust-ml-dsa](https://crates.io/crates/latrust-ml-dsa) | 0.1.0 | 0 | ML-KEM-768 experimental implementation. |
-| 2026-12-11 20:17:11 | [latrust-ml-kem](https://crates.io/crates/latrust-ml-kem) | 0.1.0 | 0 | ML-DSA experimental implementation (TODO). |
+| 2026-12-11 20:24:23 | [capy-api](https://crates.io/crates/capy-api) | 0.1.0 | 0 | Async HTTP and SSE client for the Capy public API |
+| 2026-12-11 20:31:57 | [bald-resolve-run](https://crates.io/crates/bald-resolve-run) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 20:32:01 | [bald-driver-option-bounds](https://crates.io/crates/bald-driver-option-bounds) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 20:32:09 | [krishiv-client](https://crates.io/crates/krishiv-client) | 0.1.0 | 0 | Client for the Krishiv platform API: device login, token storage and typed requ… |
+| 2026-12-11 20:32:14 | [cargo-interact](https://crates.io/crates/cargo-interact) | 0.0.1 | 0 | Name squatted for future use: a planned `cargo interact` subcommand that import… |
+| 2026-12-11 20:32:17 | [klavo](https://crates.io/crates/klavo) | 0.1.0 | 0 | Team secrets in your repo, encrypted with SOPS and unlocked by your password ma… |
+| 2026-12-11 20:34:30 | [kemvyra](https://crates.io/crates/kemvyra) | 0.1.0 | 0 | Post-quantum cryptography toolkit: ML-KEM, hybrid X25519+ML-KEM, ML-DSA signatu… |
+| 2026-12-11 20:34:41 | [kemvyra-cli](https://crates.io/crates/kemvyra-cli) | 0.1.0 | 0 | Command-line interface for the KEMVYRA post-quantum cryptography toolkit |
+| 2026-12-11 20:36:41 | [owp](https://crates.io/crates/owp) | 0.0.0-a.1 | 0 | double-ended ordered streams |
+| 2026-12-11 20:38:59 | [spotpath](https://crates.io/crates/spotpath) | 0.1.0 | 0 | Fast file lookup by partial path via OS indexes with a fallback walk. |
+| 2026-12-11 20:40:07 | [rogue-unit](https://crates.io/crates/rogue-unit) | 0.1.0 | 0 | SIMD UTF-8 / UTF-16 validation and String.prototype.toWellFormed, zero-copy whe… |
+| 2026-12-11 20:43:43 | [mizzentop](https://crates.io/crates/mizzentop) | 0.0.0 | 0 | Placeholder. This name is reserved for a project under development. |
+| 2026-12-11 20:44:08 | [bald-pe-msvc-dirs](https://crates.io/crates/bald-pe-msvc-dirs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 20:47:35 | [wtmp](https://crates.io/crates/wtmp) | 0.1.0 | 0 | Login history for Linux: a pure Rust wtmpdb client with a terminal dashboard |
+| 2026-12-11 20:49:51 | [vak](https://crates.io/crates/vak) | 0.4.0 | 0 | Verifiable Agent Kernel: policy-checked, audit-logged, receipted tool calls for… |
+| 2026-12-11 20:51:00 | [bald-args-gnu-clusters](https://crates.io/crates/bald-args-gnu-clusters) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 20:51:24 | [vak-cli](https://crates.io/crates/vak-cli) | 0.4.0 | 0 | The vak command: check and run agent tool calls through the Verifiable Agent Ke… |
+| 2026-12-11 20:51:38 | [bootstat](https://crates.io/crates/bootstat) | 0.1.0 | 0 | Read Windows boot history, status and events from bootstat.dat |
+| 2026-12-11 20:53:22 | [uv-secret](https://crates.io/crates/uv-secret) | 0.0.0 | 0 | Placeholder release for uv-secret |
+| 2026-12-11 20:54:15 | [laravel-rust-telegram-core](https://crates.io/crates/laravel-rust-telegram-core) | 0.1.0 | 0 | Rust port of laravel-notification-channels/telegram: framework-free Telegram Bo… |
+| 2026-12-11 20:54:18 | [laravel-rust-telegram](https://crates.io/crates/laravel-rust-telegram) | 0.1.0 | 0 | Rust port of laravel-notification-channels/telegram: Telegram Bot API notificat… |
+| 2026-12-11 20:56:29 | [datev](https://crates.io/crates/datev) | 0.0.1 | 0 | The DATEV format for Rust: EXTF booking batches (Buchungsstapel) written and re… |
+| 2026-12-11 20:56:30 | [ironrdp-server-session](https://crates.io/crates/ironrdp-server-session) | 0.1.0 | 0 | State machines to drive an RDP server session |
+| 2026-12-11 21:00:02 | [bald-input-fingerprint-branches](https://crates.io/crates/bald-input-fingerprint-branches) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 21:00:53 | [phoenixcodemeta](https://crates.io/crates/phoenixcodemeta) | 3.0.0 | 0 | codemeta.json generator from pixi.toml |
+| 2026-12-11 21:01:06 | [esh-version](https://crates.io/crates/esh-version) | 0.2.0 | 0 | Version strings with the git commit hash, dirty state and commit date, for esh… |
+| 2026-12-11 21:05:03 | [ai-boost](https://crates.io/crates/ai-boost) | 0.1.0 | 0 | Give coding open agent ecosystem context for your app |
+| 2026-12-11 21:07:30 | [resinite](https://crates.io/crates/resinite) | 0.0.1 | 0 | Placeholder to reserve the name resinite. |
+| 2026-12-11 21:11:31 | [moru-net](https://crates.io/crates/moru-net) | 0.1.0 | 0 | Rust library for network servers, clients and daemons: REST / WebSocket, TCP /… |
+| 2026-12-11 21:11:34 | [moru-quant](https://crates.io/crates/moru-quant) | 0.1.0 | 0 | Rust library for quantitative finance and derivatives valuation: option pricing… |
+| 2026-12-11 21:13:17 | [oxium-protocol](https://crates.io/crates/oxium-protocol) | 0.1.0 | 0 | Low-level multiplexed binary wire protocol and contiguous FlatUiNode arena for… |
+| 2026-12-11 21:13:36 | [oxium-adb](https://crates.io/crates/oxium-adb) | 0.1.0 | 0 | Pure-Rust async ADB transport (TCP 5037), device discovery, reverse tunnels, an… |
+| 2026-12-11 21:13:42 | [nexusq-inventory](https://crates.io/crates/nexusq-inventory) | 4.2.0 | 0 | Classical-cryptography inventory and discovery for NEXUS-Q migration planning |
+| 2026-12-11 21:13:53 | [oxium-ios](https://crates.io/crates/oxium-ios) | 0.1.0 | 0 | iOS Simulator (simctl) & physical device (devicectl) lifecycle, keychain CA inj… |
+| 2026-12-11 21:14:42 | [oxium-netmock](https://crates.io/crates/oxium-netmock) | 0.1.0 | 0 | Embedded Rust MITM HTTP/HTTPS proxy and WireMock-compatible stubbing engine for… |
+| 2026-12-11 21:15:05 | [oxium-recorder](https://crates.io/crates/oxium-recorder) | 0.1.0 | 0 | Causal monotonic timeline merger correlating UI touch events with MITM traffic… |
+| 2026-12-11 21:16:24 | [bald-input-generation-note](https://crates.io/crates/bald-input-generation-note) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
