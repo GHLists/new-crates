@@ -8,52 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 07:19 UTC
+## Latest list — 2026-12-11 08:18 UTC
 
-New crates published between 2026-12-11 06:21 UTC and 2026-12-11 07:19 UTC.
+New crates published between 2026-12-11 07:19 UTC and 2026-12-11 08:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T07-19-45-440559Z.csv)
+[Full CSV](data/new-crates-2026-12-11T08-18-49-707328Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 06:22:12 | [iris-api](https://crates.io/crates/iris-api) | 0.0.1 | 0 | Wire protocol and manifest types for Iris Wasm plugins (protocol 2). |
-| 2026-12-11 06:22:13 | [iris-plugin-sdk](https://crates.io/crates/iris-plugin-sdk) | 0.0.1 | 0 | Guest SDK for writing Iris media player plugins in Rust, compiled to WebAssembl… |
-| 2026-12-11 06:23:23 | [kus-xml-str](https://crates.io/crates/kus-xml-str) | 0.1.0 | 0 | XML string validation for no_std Rust |
-| 2026-12-11 06:23:37 | [kus-xml-document](https://crates.io/crates/kus-xml-document) | 0.1.0 | 0 | Zero-copy XML document writer |
-| 2026-12-11 06:24:04 | [kus-xml-builder](https://crates.io/crates/kus-xml-builder) | 0.1.0 | 0 | Allocation-free fluent XML document builder |
-| 2026-12-11 06:24:23 | [agent-os-protocol-bridge](https://crates.io/crates/agent-os-protocol-bridge) | 3.5.0 | 0 | Minimal Rust governance bridge implementing Agent OS Open Protocol v1.0 & v1.1… |
-| 2026-12-11 06:24:56 | [ann-search-simd](https://crates.io/crates/ann-search-simd) | 0.15.0 | 0 | Runtime-dispatched SIMD distance kernels (scalar, SSE, AVX2, AVX-512, NEON) fro… |
-| 2026-12-11 06:25:41 | [ann-search-core](https://crates.io/crates/ann-search-core) | 0.15.0 | 0 | Shared foundation of ann-search-rs: numeric traits, errors, input conversion, k… |
-| 2026-12-11 06:25:59 | [ann-search-synthetic](https://crates.io/crates/ann-search-synthetic) | 0.15.0 | 0 | Synthetic dataset generators with realistic single-cell structure, used by the… |
-| 2026-12-11 06:26:05 | [ann-search-cpu](https://crates.io/crates/ann-search-cpu) | 0.15.0 | 0 | CPU vector-search indices from ann-search-rs: exhaustive, HNSW, IVF, SOAR, NN-D… |
-| 2026-12-11 06:26:49 | [skill-induction](https://crates.io/crates/skill-induction) | 0.1.1 | 0 | Find recurring friction in local agent transcripts |
-| 2026-12-11 06:29:00 | [ann-search-gpu](https://crates.io/crates/ann-search-gpu) | 0.15.0 | 0 | GPU vector-search indices from ann-search-rs on CubeCL + wgpu (Metal, Vulkan, D… |
-| 2026-12-11 06:29:12 | [nano_banana_3](https://crates.io/crates/nano_banana_3) | 0.1.0 | 0 | Prompt toolkit and website link helper for Nano Banana 3, an AI image generator… |
-| 2026-12-11 06:29:26 | [rustsupport](https://crates.io/crates/rustsupport) | 0.1.0 | 0 | 封装rust常用方法、工具，便于项目复用 |
-| 2026-12-11 06:29:50 | [ann-search-mlx](https://crates.io/crates/ann-search-mlx) | 0.15.0 | 0 | Experimental MLX backend for ann-search-rs (Apple Silicon only, via mlx-c): exh… |
-| 2026-12-11 06:30:29 | [lockwire-mesh-android](https://crates.io/crates/lockwire-mesh-android) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 06:34:14 | [pd-engine-sys](https://crates.io/crates/pd-engine-sys) | 0.1.0 | 0 | Pinned upstream Pure Data sources and raw embedding bindings |
-| 2026-12-11 06:34:35 | [pd-runtime](https://crates.io/crates/pd-runtime) | 0.1.0 | 0 | Pure Data patch model, live editing, and optional native/browser playback |
-| 2026-12-11 06:35:05 | [gpui-pd](https://crates.io/crates/gpui-pd) | 0.1.0 | 0 | GPUI Kit editor for the reusable Pure Data runtime |
-| 2026-12-11 06:38:59 | [scp-objectives](https://crates.io/crates/scp-objectives) | 2.0.0 | 0 | SCP objectives (SPEC 21): types, a typed client, the provider interface and an… |
-| 2026-12-11 06:39:53 | [ann-search-quantised](https://crates.io/crates/ann-search-quantised) | 0.15.0 | 0 | Compressed vector-search indices from ann-search-rs: BF16, SQ8, ZoomSQ8, PQ, OP… |
-| 2026-12-11 06:40:36 | [lockwire-mesh-app](https://crates.io/crates/lockwire-mesh-app) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 06:44:54 | [laravel-datatables-rust](https://crates.io/crates/laravel-datatables-rust) | 0.1.0 | 0 | DataTables server-side responses for Laravel Rust |
-| 2026-12-11 06:50:44 | [lockwire-mesh-app-ffi](https://crates.io/crates/lockwire-mesh-app-ffi) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 06:58:43 | [qshelf-os-api](https://crates.io/crates/qshelf-os-api) | 0.5.6 | 0 | OS-neutral types shared by qshelf's per-OS crates |
-| 2026-12-11 06:58:52 | [qshelf-os-unix](https://crates.io/crates/qshelf-os-unix) | 0.5.6 | 0 | Unix (Linux/macOS) filesystem primitives for qshelf |
-| 2026-12-11 06:59:01 | [qshelf-os-windows](https://crates.io/crates/qshelf-os-windows) | 0.5.6 | 0 | Windows filesystem primitives for qshelf |
-| 2026-12-11 07:00:51 | [lockwire-mesh-control](https://crates.io/crates/lockwire-mesh-control) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 07:03:00 | [oxmcp-nfs3-server](https://crates.io/crates/oxmcp-nfs3-server) | 0.11.1 | 0 | OxMCP fork of the nfs3_server NFSv3 server crate (BSD-3-Clause, see MODIFICATIO… |
-| 2026-12-11 07:03:52 | [oxmcp-vfs](https://crates.io/crates/oxmcp-vfs) | 0.4.1 | 0 | Read-only filesystem semantics for MCP servers |
-| 2026-12-11 07:03:55 | [oxmcp-ioctl](https://crates.io/crates/oxmcp-ioctl) | 0.4.1 | 0 | Tool invocation bridge shared by the oxmcp adapters |
-| 2026-12-11 07:03:57 | [oxmcp-tool](https://crates.io/crates/oxmcp-tool) | 0.4.1 | 0 | Common command helpers for MCP filesystems |
-| 2026-12-11 07:03:59 | [oxmcp](https://crates.io/crates/oxmcp) | 0.4.1 | 0 | Mount MCP servers as a folder on Linux, macOS and Windows |
-| 2026-12-11 07:06:05 | [denoise-rs](https://crates.io/crates/denoise-rs) | 0.3.0 | 0 | Real-time speech denoising with DeepFilterNet3 and Hush |
-| 2026-12-11 07:09:23 | [sentori](https://crates.io/crates/sentori) | 0.1.0 | 0 | Report errors, panics and per-route request summaries from Rust services to a S… |
-| 2026-12-11 07:09:53 | [bald-libm](https://crates.io/crates/bald-libm) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 07:10:58 | [lockwire-mesh-daemon](https://crates.io/crates/lockwire-mesh-daemon) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
-| 2026-12-11 07:12:32 | [viso-game](https://crates.io/crates/viso-game) | 0.1.0 | 0 | The Viso Game Profile runtime: fixed-step clock, scheduler and native schema. |
+| 2026-12-11 07:21:04 | [visionlint-svg-core](https://crates.io/crates/visionlint-svg-core) | 0.1.0 | 0 | SVG collection for VisionLint — parses a vector design into the LayoutTree IR w… |
+| 2026-12-11 07:21:05 | [lockwire-mesh-embedded](https://crates.io/crates/lockwire-mesh-embedded) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 07:22:46 | [viso-game-view](https://crates.io/crates/viso-game-view) | 0.1.0 | 0 | The Viso game runtime on a view: game sessions, viewport, 3D world and audio. |
+| 2026-12-11 07:27:48 | [sakanacode-sdk](https://crates.io/crates/sakanacode-sdk) | 0.1.0 | 0 | placeholder for the friends of sea. |
+| 2026-12-11 07:31:13 | [lockwire-mesh-gtk](https://crates.io/crates/lockwire-mesh-gtk) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 07:33:08 | [viso-lsp](https://crates.io/crates/viso-lsp) | 0.1.0 | 0 | The formatter and language server for Viso .vs files. |
+| 2026-12-11 07:36:22 | [bald-priced-inputs](https://crates.io/crates/bald-priced-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 07:41:20 | [lockwire-mesh-handshake-trial](https://crates.io/crates/lockwire-mesh-handshake-trial) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 07:43:25 | [viso-charts](https://crates.io/crates/viso-charts) | 0.1.0 | 0 | Charts for Viso: line, area, bar, scatter, candlestick, pie, radar and more. |
+| 2026-12-11 07:51:27 | [lockwire-session-table](https://crates.io/crates/lockwire-session-table) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 07:52:06 | [kmipkit-probe](https://crates.io/crates/kmipkit-probe) | 0.1.0 | 0 | Measures what a KMIP server needs beyond the standard, setting by setting, writ… |
+| 2026-12-11 07:53:41 | [viso-latex](https://crates.io/crates/viso-latex) | 0.1.0 | 0 | LaTeX math layout and drawing for Viso. |
+| 2026-12-11 07:56:04 | [shipyard-me-id](https://crates.io/crates/shipyard-me-id) | 0.1.0 | 0 | ME ID for CosmWasm on ME Network: check that a wallet belongs to a real, verifi… |
+| 2026-12-11 07:57:50 | [leapp-rt](https://crates.io/crates/leapp-rt) | 0.1.0 | 0 | LEAPP bundle inspection and synchronous native or Triton execution |
+| 2026-12-11 07:58:13 | [l3arn](https://crates.io/crates/l3arn) | 0.1.0 | 0 | A lightweight machine learning library written in Rust |
+| 2026-12-11 07:58:27 | [parallax-pipeline-media](https://crates.io/crates/parallax-pipeline-media) | 0.14.0 | 0 | The bytes-to-bytes half of Parallax: pixel and sample conversion, scaling, resa… |
+| 2026-12-11 08:00:36 | [d1v-proto](https://crates.io/crates/d1v-proto) | 0.1.50 | 0 | Wire protocol shared by the d1v local daemon and its clients. Internal crate of… |
+| 2026-12-11 08:00:52 | [d1v-core](https://crates.io/crates/d1v-core) | 0.1.50 | 0 | Interfaces shared by the parts of the d1v local daemon. Internal crate of d1v-c… |
+| 2026-12-11 08:01:14 | [d1v-store](https://crates.io/crates/d1v-store) | 0.1.50 | 0 | SQLite implementation of the d1v local daemon's durable state. Internal crate o… |
+| 2026-12-11 08:01:20 | [d1v-tasks](https://crates.io/crates/d1v-tasks) | 0.1.50 | 0 | Task supervisor of the d1v local daemon: every long-running process and virtual… |
+| 2026-12-11 08:01:35 | [lockwire-stun](https://crates.io/crates/lockwire-stun) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 08:01:36 | [d1v-tools](https://crates.io/crates/d1v-tools) | 0.1.50 | 0 | Built-in tools, the permission engine and the macOS sandbox of the d1v local da… |
+| 2026-12-11 08:03:32 | [pss-lexer](https://crates.io/crates/pss-lexer) | 0.0.1 | 0 | PSS 3.1 lexer and syntax kinds |
+| 2026-12-11 08:04:13 | [viso-map](https://crates.io/crates/viso-map) | 0.1.0 | 0 | A vector map view for Viso. |
+| 2026-12-11 08:05:01 | [otaru-context-macros](https://crates.io/crates/otaru-context-macros) | 0.3.0 | 0 | Dialect-independent context attribute for Rust functions |
+| 2026-12-11 08:05:16 | [otaru-context-dsl](https://crates.io/crates/otaru-context-dsl) | 0.3.0 | 0 | Context syntax, calls and capture analysis for Otaru DSLs |
+| 2026-12-11 08:06:40 | [geodb](https://crates.io/crates/geodb) | 0.2.7 | 0 | Comprehensive geographical information |
+| 2026-12-11 08:10:30 | [d1v-agent](https://crates.io/crates/d1v-agent) | 0.1.50 | 0 | Turn loop, OpenAI-compatible model client, compaction and subagents of the d1v… |
+| 2026-12-11 08:11:42 | [lockwire-time](https://crates.io/crates/lockwire-time) | 0.0.0 | 0 | Reserved for the LockWire framework (https://lockwire.org). Not yet released; t… |
+| 2026-12-11 08:11:48 | [keri-tel](https://crates.io/crates/keri-tel) | 0.1.0 | 0 | KERI transaction event logs: accepting registry and credential events anchored… |
+| 2026-12-11 08:13:02 | [asnoryn-macros](https://crates.io/crates/asnoryn-macros) | 0.2.2 | 0 | Attribute macros for the Asnoryn SDK: #[remember] and #[forget] for caching |
+| 2026-12-11 08:13:52 | [invoke-cli](https://crates.io/crates/invoke-cli) | 0.2.0 | 0 | Script manager for storing and running reusable scripts |
+| 2026-12-11 08:14:30 | [viso-code-editor](https://crates.io/crates/viso-code-editor) | 0.1.0 | 0 | A code editor widget for Viso. |
+| 2026-12-11 08:15:22 | [plimsoll-client](https://crates.io/crates/plimsoll-client) | 0.33.0 | 0 | A Rust client for plimsoll that checks every run record against the request sen… |
+| 2026-12-11 08:16:27 | [wasmer-extension](https://crates.io/crates/wasmer-extension) | 8.0.0-alpha.1 | 0 | Instance extensions: host bindings that extend whatever instantiates a WebAssem… |
+| 2026-12-11 08:16:27 | [wasmer-gui-surface](https://crates.io/crates/wasmer-gui-surface) | 0.800.0-alpha.1 | 0 | Presentation targets shared by Wasmer GUI and renderer adapters |
+| 2026-12-11 08:16:28 | [wasmer-module-cache](https://crates.io/crates/wasmer-module-cache) | 8.0.0-alpha.1 | 0 | Layered, asynchronous module cache for the Wasmer runtime |
+| 2026-12-11 08:16:29 | [wasix-exec](https://crates.io/crates/wasix-exec) | 0.800.0-alpha.1 | 0 | Runs WASIX tasks on the wasm engine |
+| 2026-12-11 08:16:30 | [wasmer-c-api-imports-extension](https://crates.io/crates/wasmer-c-api-imports-extension) | 8.0.0-alpha.1 | 0 | Instance extension for host-provided WebAssembly C API imports |
 
 ## Data source
 

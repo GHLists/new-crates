@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T07:21:04.209294Z,visionlint-svg-core,0.1.0,0,0,https://github.com/visionlint-dev/visionlint,SVG collection for VisionLint — parses a vector design into the LayoutTree IR with usvg
+2026-12-11T07:21:05.789859Z,lockwire-mesh-embedded,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T07:22:46.744648Z,viso-game-view,0.1.0,0,0,https://github.com/visoui/viso,"The Viso game runtime on a view: game sessions, viewport, 3D world and audio."
+2026-12-11T07:27:48.5756Z,sakanacode-sdk,0.1.0,0,0,,placeholder for the friends of sea.
+2026-12-11T07:31:13.177419Z,lockwire-mesh-gtk,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T07:33:08.920359Z,viso-lsp,0.1.0,0,0,https://github.com/visoui/viso,The formatter and language server for Viso .vs files.
+2026-12-11T07:36:22.118636Z,bald-priced-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T07:41:20.477264Z,lockwire-mesh-handshake-trial,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T07:43:25.981416Z,viso-charts,0.1.0,0,0,https://github.com/visoui/viso,"Charts for Viso: line, area, bar, scatter, candlestick, pie, radar and more."
+2026-12-11T07:51:27.816781Z,lockwire-session-table,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T07:52:06.783909Z,kmipkit-probe,0.1.0,0,0,https://github.com/NeverWe1come/KMIPKit,"Measures what a KMIP server needs beyond the standard, setting by setting, writes its KMIPKit profile, and leaves nothing of its own on the server."
+2026-12-11T07:53:41.294469Z,viso-latex,0.1.0,0,0,https://github.com/visoui/viso,LaTeX math layout and drawing for Viso.
+2026-12-11T07:56:04.143815Z,shipyard-me-id,0.1.0,0,0,https://github.com/Chibey-max/Shipyard,"ME ID for CosmWasm on ME Network: check that a wallet belongs to a real, verified person in one call."
+2026-12-11T07:57:50.500355Z,leapp-rt,0.1.0,0,0,https://github.com/nvidia-isaac/leapp,LEAPP bundle inspection and synchronous native or Triton execution
+2026-12-11T07:58:13.72931Z,l3arn,0.1.0,0,0,https://github.com/MallikarjunShankar/l3arn,A lightweight machine learning library written in Rust
+2026-12-11T07:58:27.302094Z,parallax-pipeline-media,0.14.0,0,0,https://github.com/p13marc/parallax,"The bytes-to-bytes half of Parallax: pixel and sample conversion, scaling, resampling, MPEG-TS and MP4 parsing and writing, and KLV, with no operating system and no runtime. Builds for wasm32."
+2026-12-11T08:00:36.853146Z,d1v-proto,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"Wire protocol shared by the d1v local daemon and its clients. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:00:52.650406Z,d1v-core,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"Interfaces shared by the parts of the d1v local daemon. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:01:14.382749Z,d1v-store,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"SQLite implementation of the d1v local daemon's durable state. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:01:20.543109Z,d1v-tasks,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"Task supervisor of the d1v local daemon: every long-running process and virtual task. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:01:35.137622Z,lockwire-stun,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T08:01:36.61713Z,d1v-tools,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"Built-in tools, the permission engine and the macOS sandbox of the d1v local daemon. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:03:32.944242Z,pss-lexer,0.0.1,0,0,https://github.com/hm-aemy/pss,PSS 3.1 lexer and syntax kinds
+2026-12-11T08:04:13.670956Z,viso-map,0.1.0,0,0,https://github.com/visoui/viso,A vector map view for Viso.
+2026-12-11T08:05:01.700887Z,otaru-context-macros,0.3.0,0,0,https://github.com/rclongloaf/otaru,Dialect-independent context attribute for Rust functions
+2026-12-11T08:05:16.231259Z,otaru-context-dsl,0.3.0,0,0,https://github.com/rclongloaf/otaru,"Context syntax, calls and capture analysis for Otaru DSLs"
+2026-12-11T08:06:40.670598Z,geodb,0.2.7,0,0,https://github.com/chensoft/geodb,Comprehensive geographical information
+2026-12-11T08:10:30.243299Z,d1v-agent,0.1.50,0,0,https://github.com/d1vai/d1v-cli,"Turn loop, OpenAI-compatible model client, compaction and subagents of the d1v local daemon. Internal crate of d1v-cli, no stability guarantees."
+2026-12-11T08:11:42.637765Z,lockwire-time,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T08:11:48.360029Z,keri-tel,0.1.0,0,0,https://github.com/AABelkhiria/keri-kel,KERI transaction event logs: accepting registry and credential events anchored in an issuer's key event log
+2026-12-11T08:13:02.464193Z,asnoryn-macros,0.2.2,0,0,https://github.com/asnur/asnoryn,Attribute macros for the Asnoryn SDK: #[remember] and #[forget] for caching
+2026-12-11T08:13:52.271824Z,invoke-cli,0.2.0,0,0,https://github.com/hashbangcore/invoke,Script manager for storing and running reusable scripts
+2026-12-11T08:14:30.788851Z,viso-code-editor,0.1.0,0,0,https://github.com/visoui/viso,A code editor widget for Viso.
+2026-12-11T08:15:22.012555Z,plimsoll-client,0.33.0,0,0,https://github.com/plimsollmark/plimsoll,A Rust client for plimsoll that checks every run record against the request sent and the answer received
+2026-12-11T08:16:27.755104Z,wasmer-extension,8.0.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,Instance extensions: host bindings that extend whatever instantiates a WebAssembly module
+2026-12-11T08:16:27.978822Z,wasmer-gui-surface,0.800.0-alpha.1,0,0,https://github.com/wasmerio/gui,Presentation targets shared by Wasmer GUI and renderer adapters
+2026-12-11T08:16:28.425943Z,wasmer-module-cache,8.0.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,"Layered, asynchronous module cache for the Wasmer runtime"
+2026-12-11T08:16:29.774502Z,wasix-exec,0.800.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,Runs WASIX tasks on the wasm engine
+2026-12-11T08:16:30.465674Z,wasmer-c-api-imports-extension,8.0.0-alpha.1,0,0,https://github.com/wasmerio/wasmer,Instance extension for host-provided WebAssembly C API imports
