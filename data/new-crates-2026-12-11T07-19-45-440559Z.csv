@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T06:22:12.239593Z,iris-api,0.0.1,0,0,https://github.com/Alpenl/iris,Wire protocol and manifest types for Iris Wasm plugins (protocol 2).
+2026-12-11T06:22:13.462417Z,iris-plugin-sdk,0.0.1,0,0,https://github.com/Alpenl/iris,"Guest SDK for writing Iris media player plugins in Rust, compiled to WebAssembly."
+2026-12-11T06:23:23.246113Z,kus-xml-str,0.1.0,0,0,https://github.com/Vildanio/kus-xml,XML string validation for no_std Rust
+2026-12-11T06:23:37.244961Z,kus-xml-document,0.1.0,0,0,https://github.com/Vildanio/kus-xml,Zero-copy XML document writer
+2026-12-11T06:24:04.037399Z,kus-xml-builder,0.1.0,0,0,https://github.com/Vildanio/kus-xml,Allocation-free fluent XML document builder
+2026-12-11T06:24:23.424161Z,agent-os-protocol-bridge,3.5.0,0,0,https://github.com/ronnikc/agent-os-protocol,"Minimal Rust governance bridge implementing Agent OS Open Protocol v1.0 & v1.1 canonical JSON, Ed25519 DecisionReceipts, DelegationChains, spend-cap refusals, and offline audit bundles."
+2026-12-11T06:24:56.51999Z,ann-search-simd,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"Runtime-dispatched SIMD distance kernels (scalar, SSE, AVX2, AVX-512, NEON) from ann-search-rs. Depends on wide and num-traits only."
+2026-12-11T06:25:41.410555Z,ann-search-core,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"Shared foundation of ann-search-rs: numeric traits, errors, input conversion, k-means, GEMM, heaps, graph helpers and the parallel query drivers."
+2026-12-11T06:25:59.960615Z,ann-search-synthetic,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"Synthetic dataset generators with realistic single-cell structure, used by the ann-search-rs benchmarks."
+2026-12-11T06:26:05.91257Z,ann-search-cpu,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"CPU vector-search indices from ann-search-rs: exhaustive, HNSW, IVF, SOAR, NN-Descent, Vamana, NSG, PiPNN, RNN-Descent, Annoy, k-d forest, ball tree, kMkNN and LSH."
+2026-12-11T06:26:49.934661Z,skill-induction,0.1.1,0,0,https://github.com/jongleberry/skill-induction,Find recurring friction in local agent transcripts
+2026-12-11T06:29:00.795748Z,ann-search-gpu,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"GPU vector-search indices from ann-search-rs on CubeCL + wgpu (Metal, Vulkan, DX12): exhaustive, IVF, NN-Descent, CAGRA search, clustered NN-Descent and k-means."
+2026-12-11T06:29:12.535827Z,nano_banana_3,0.1.0,0,0,,"Prompt toolkit and website link helper for Nano Banana 3, an AI image generator and photo editor (https://nanobanana3-ai.org/)"
+2026-12-11T06:29:26.435974Z,rustsupport,0.1.0,0,0,https://github.com/jellycheng/rustsupport,封装rust常用方法、工具，便于项目复用
+2026-12-11T06:29:50.784859Z,ann-search-mlx,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"Experimental MLX backend for ann-search-rs (Apple Silicon only, via mlx-c): exhaustive, IVF, NN-Descent, CAGRA search, clustered NN-Descent and k-means."
+2026-12-11T06:30:29.540152Z,lockwire-mesh-android,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T06:34:14.714471Z,pd-engine-sys,0.1.0,0,0,https://github.com/davehorner/gpui-pd,Pinned upstream Pure Data sources and raw embedding bindings
+2026-12-11T06:34:35.488584Z,pd-runtime,0.1.0,0,0,https://github.com/davehorner/gpui-pd,"Pure Data patch model, live editing, and optional native/browser playback"
+2026-12-11T06:35:05.290207Z,gpui-pd,0.1.0,0,0,https://github.com/davehorner/gpui-pd,GPUI Kit editor for the reusable Pure Data runtime
+2026-12-11T06:38:59.455878Z,scp-objectives,2.0.0,0,0,https://github.com/scphq/scp,"SCP objectives (SPEC 21): types, a typed client, the provider interface and an HTTP provider"
+2026-12-11T06:39:53.075993Z,ann-search-quantised,0.15.0,0,0,https://github.com/bixverse/ann-search-rs,"Compressed vector-search indices from ann-search-rs: BF16, SQ8, ZoomSQ8, PQ, OPQ, SOAR-PQ, binary, RaBitQ, SAQ, TurboQuant and the quantised graphs."
+2026-12-11T06:40:36.953603Z,lockwire-mesh-app,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T06:44:54.010214Z,laravel-datatables-rust,0.1.0,0,0,https://github.com/yajra/laravel-datatables-rust,DataTables server-side responses for Laravel Rust
+2026-12-11T06:50:44.387636Z,lockwire-mesh-app-ffi,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T06:58:43.739644Z,qshelf-os-api,0.5.6,0,0,https://github.com/michelabboud/qshelf,OS-neutral types shared by qshelf's per-OS crates
+2026-12-11T06:58:52.115501Z,qshelf-os-unix,0.5.6,0,0,https://github.com/michelabboud/qshelf,Unix (Linux/macOS) filesystem primitives for qshelf
+2026-12-11T06:59:01.346203Z,qshelf-os-windows,0.5.6,0,0,https://github.com/michelabboud/qshelf,Windows filesystem primitives for qshelf
+2026-12-11T07:00:51.411505Z,lockwire-mesh-control,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T07:03:00.328181Z,oxmcp-nfs3-server,0.11.1,0,0,https://github.com/anatolykoptev/oxmcp,"OxMCP fork of the nfs3_server NFSv3 server crate (BSD-3-Clause, see MODIFICATIONS.md)"
+2026-12-11T07:03:52.812139Z,oxmcp-vfs,0.4.1,0,0,https://github.com/anatolykoptev/oxmcp,Read-only filesystem semantics for MCP servers
+2026-12-11T07:03:55.077794Z,oxmcp-ioctl,0.4.1,0,0,https://github.com/anatolykoptev/oxmcp,Tool invocation bridge shared by the oxmcp adapters
+2026-12-11T07:03:57.205758Z,oxmcp-tool,0.4.1,0,0,https://github.com/anatolykoptev/oxmcp,Common command helpers for MCP filesystems
+2026-12-11T07:03:59.140506Z,oxmcp,0.4.1,0,0,https://github.com/anatolykoptev/oxmcp,"Mount MCP servers as a folder on Linux, macOS and Windows"
+2026-12-11T07:06:05.880158Z,denoise-rs,0.3.0,0,0,https://github.com/di-osc/Denoise.rs,Real-time speech denoising with DeepFilterNet3 and Hush
+2026-12-11T07:09:23.043813Z,sentori,0.1.0,0,0,https://github.com/goliajp/sentori-selfhosted,"Report errors, panics and per-route request summaries from Rust services to a Sentori server."
+2026-12-11T07:09:53.149937Z,bald-libm,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T07:10:58.50605Z,lockwire-mesh-daemon,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T07:12:32.269098Z,viso-game,0.1.0,0,0,https://github.com/visoui/viso,"The Viso Game Profile runtime: fixed-step clock, scheduler and native schema."
