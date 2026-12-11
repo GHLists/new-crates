@@ -1,0 +1,31 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T22:19:59.973279Z,bald-pe-incr-symbol-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T22:22:13.388551Z,gridplan-core,0.1.0,0,0,,"The calculation behind gridplan: futures of a street with heat pumps, cars and solar, judged by full power flows. Pure: no files, no clock, builds for WebAssembly"
+2026-12-11T22:22:42.308963Z,xtop-cli,0.1.2,0,0,https://github.com/xtop-cli/xtop,"A modern, cross-platform TUI system monitor written in Rust"
+2026-12-11T22:26:18.343317Z,ork,0.1.0,0,0,https://github.com/asherp/ork,Oracle-mint on CDK: a Cashu mint that issues fully backed claims on Bitcoin difficulty changes over epoch spans and publishes signed resolutions
+2026-12-11T22:30:04.423145Z,bald-pe-incr-weak-frontier,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T22:31:10.83509Z,lexicon-engine,0.6.0,0,0,https://github.com/ryangjchandler/laravel-lexicon,The Lexicon search engine: full-text and semantic indexes kept in memory and stored on object storage.
+2026-12-11T22:32:50.677742Z,heap_master,0.1.0,0,0,https://github.com/Alaric006/heap_master,Framework for executing recursive functions on the heap to provide stack-safety
+2026-12-11T22:33:41.468772Z,knust-cli,0.4.0,0,0,https://github.com/dphi/knust,"Command line tool to discover KNX/IP gateways and read, write or monitor group addresses"
+2026-12-11T22:38:52.057929Z,ldlt-mines,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-mines,Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning
+2026-12-11T22:40:07.222222Z,bald-pe-resolve-target,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T22:44:35.417475Z,smartwire,0.2.13,0,0,https://github.com/smart-associates/smartwire,"Smart Associates pure-Rust driver for IBM Netezza (NPS): the NPS wire protocol over a plain TcpStream, with no ODBC and no C libraries. Tested on NPS 7.2 and NPS 11.2."
+2026-12-11T22:50:00.80929Z,bald-pe-symbol-declarations,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T22:52:56.750202Z,ldlt-chess,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-chess,"Deterministic no_std chess state machine, move generator, and minimax search"
+2026-12-11T22:52:56.788403Z,ldlt-checkers,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-checkers,Deterministic no_std English Draughts state machine and minimax engine
+2026-12-11T23:00:09.143899Z,bald-pe-write-exports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T23:01:23.602167Z,avenue-mod-api,0.0.1,0,0,https://github.com/avenue-4/avenue,"The API an Avenue 4 code mod is written against: the hooks, events, hosts, commands, Parts, attachments and the wire encoding"
+2026-12-11T23:01:27.46117Z,avenue-dbpf,0.0.1,0,0,https://github.com/avenue-4/avenue,"OS-free DBPF archive reader and writer with RefPack (QFS) compression, for Avenue 4 and its wasm32 mods"
+2026-12-11T23:02:48.951882Z,carbon-scm-cli,1.0.0,0,0,https://github.com/100monkeys-ai/carbon-cli,The open-source command-line client for Carbon SCM: every command is a call against the record.
+2026-12-11T23:04:33.73291Z,ggv-model,0.9.3,0,0,https://github.com/DylanCosto/ggv,Core genomic types shared by every GGV crate (no I/O)
+2026-12-11T23:04:35.381445Z,ggv-io,0.9.3,0,0,https://github.com/DylanCosto/ggv,File access for GGV: indexed BAM and FASTA through pasta
+2026-12-11T23:04:36.904431Z,ggv-annot,0.9.3,0,0,https://github.com/DylanCosto/ggv,"Gene annotations for GGV: GTF, GFF3 and BED (plain or gzipped) with interval and name indexes"
+2026-12-11T23:04:37.443196Z,ggv-query,0.9.3,0,0,https://github.com/DylanCosto/ggv,"Structured answers about alignments (pileups, summaries) with no rendering"
+2026-12-11T23:04:38.473988Z,ggv-layout,0.9.3,0,0,https://github.com/DylanCosto/ggv,"Turns alignments into drawable data: decoded reads, packed rows, binned coverage"
+2026-12-11T23:05:45.36177Z,ggv-render,0.9.3,0,0,https://github.com/DylanCosto/ggv,"Draws GGV views: a backend-neutral scene, rasterized to PNG or written as SVG"
+2026-12-11T23:06:05.869558Z,sealix,0.1.0,0,0,https://github.com/matveyson/sealix,"Your AI agent needs your code, not your credentials. Secrets encrypted in place, config readable, 100% local."
+2026-12-11T23:10:05.815596Z,bald-pe-write-headers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T23:12:16.65636Z,timberfs-client,0.0.0,0,0,https://github.com/torstei/timberfs,"Write log entries to a timberfs socket intake or pipe, with a tracing layer"
+2026-12-11T23:14:54.899518Z,ldlt-fiveseven,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-fiveseven,"Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks"
+2026-12-11T23:15:45.226415Z,ggv-cli,0.9.3,0,0,https://github.com/DylanCosto/ggv,"ggv: query, render and review alignments from the command line, and serve them to AI agents (MCP)"
+2026-12-11T23:17:07.893309Z,retox,0.2.0,0,0,https://github.com/dolfin-team/retox,"Forward-chaining N3 rule reasoner over RDF graphs, with stratification, proofs and SPARQL over the inferred dataset"
