@@ -8,51 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 21:19 UTC
+## Latest list — 2026-12-11 22:19 UTC
 
-New crates published between 2026-12-11 20:20 UTC and 2026-12-11 21:19 UTC.
+New crates published between 2026-12-11 21:19 UTC and 2026-12-11 22:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T21-19-13-249014Z.csv)
+[Full CSV](data/new-crates-2026-12-11T22-19-56-250235Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 20:24:23 | [capy-api](https://crates.io/crates/capy-api) | 0.1.0 | 0 | Async HTTP and SSE client for the Capy public API |
-| 2026-12-11 20:31:57 | [bald-resolve-run](https://crates.io/crates/bald-resolve-run) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 20:32:01 | [bald-driver-option-bounds](https://crates.io/crates/bald-driver-option-bounds) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 20:32:09 | [krishiv-client](https://crates.io/crates/krishiv-client) | 0.1.0 | 0 | Client for the Krishiv platform API: device login, token storage and typed requ… |
-| 2026-12-11 20:32:14 | [cargo-interact](https://crates.io/crates/cargo-interact) | 0.0.1 | 0 | Name squatted for future use: a planned `cargo interact` subcommand that import… |
-| 2026-12-11 20:32:17 | [klavo](https://crates.io/crates/klavo) | 0.1.0 | 0 | Team secrets in your repo, encrypted with SOPS and unlocked by your password ma… |
-| 2026-12-11 20:34:30 | [kemvyra](https://crates.io/crates/kemvyra) | 0.1.0 | 0 | Post-quantum cryptography toolkit: ML-KEM, hybrid X25519+ML-KEM, ML-DSA signatu… |
-| 2026-12-11 20:34:41 | [kemvyra-cli](https://crates.io/crates/kemvyra-cli) | 0.1.0 | 0 | Command-line interface for the KEMVYRA post-quantum cryptography toolkit |
-| 2026-12-11 20:36:41 | [owp](https://crates.io/crates/owp) | 0.0.0-a.1 | 0 | double-ended ordered streams |
-| 2026-12-11 20:38:59 | [spotpath](https://crates.io/crates/spotpath) | 0.1.0 | 0 | Fast file lookup by partial path via OS indexes with a fallback walk. |
-| 2026-12-11 20:40:07 | [rogue-unit](https://crates.io/crates/rogue-unit) | 0.1.0 | 0 | SIMD UTF-8 / UTF-16 validation and String.prototype.toWellFormed, zero-copy whe… |
-| 2026-12-11 20:43:43 | [mizzentop](https://crates.io/crates/mizzentop) | 0.0.0 | 0 | Placeholder. This name is reserved for a project under development. |
-| 2026-12-11 20:44:08 | [bald-pe-msvc-dirs](https://crates.io/crates/bald-pe-msvc-dirs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 20:47:35 | [wtmp](https://crates.io/crates/wtmp) | 0.1.0 | 0 | Login history for Linux: a pure Rust wtmpdb client with a terminal dashboard |
-| 2026-12-11 20:49:51 | [vak](https://crates.io/crates/vak) | 0.4.0 | 0 | Verifiable Agent Kernel: policy-checked, audit-logged, receipted tool calls for… |
-| 2026-12-11 20:51:00 | [bald-args-gnu-clusters](https://crates.io/crates/bald-args-gnu-clusters) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 20:51:24 | [vak-cli](https://crates.io/crates/vak-cli) | 0.4.0 | 0 | The vak command: check and run agent tool calls through the Verifiable Agent Ke… |
-| 2026-12-11 20:51:38 | [bootstat](https://crates.io/crates/bootstat) | 0.1.0 | 0 | Read Windows boot history, status and events from bootstat.dat |
-| 2026-12-11 20:53:22 | [uv-secret](https://crates.io/crates/uv-secret) | 0.0.0 | 0 | Placeholder release for uv-secret |
-| 2026-12-11 20:54:15 | [laravel-rust-telegram-core](https://crates.io/crates/laravel-rust-telegram-core) | 0.1.0 | 0 | Rust port of laravel-notification-channels/telegram: framework-free Telegram Bo… |
-| 2026-12-11 20:54:18 | [laravel-rust-telegram](https://crates.io/crates/laravel-rust-telegram) | 0.1.0 | 0 | Rust port of laravel-notification-channels/telegram: Telegram Bot API notificat… |
-| 2026-12-11 20:56:29 | [datev](https://crates.io/crates/datev) | 0.0.1 | 0 | The DATEV format for Rust: EXTF booking batches (Buchungsstapel) written and re… |
-| 2026-12-11 20:56:30 | [ironrdp-server-session](https://crates.io/crates/ironrdp-server-session) | 0.1.0 | 0 | State machines to drive an RDP server session |
-| 2026-12-11 21:00:02 | [bald-input-fingerprint-branches](https://crates.io/crates/bald-input-fingerprint-branches) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 21:00:53 | [phoenixcodemeta](https://crates.io/crates/phoenixcodemeta) | 3.0.0 | 0 | codemeta.json generator from pixi.toml |
-| 2026-12-11 21:01:06 | [esh-version](https://crates.io/crates/esh-version) | 0.2.0 | 0 | Version strings with the git commit hash, dirty state and commit date, for esh… |
-| 2026-12-11 21:05:03 | [ai-boost](https://crates.io/crates/ai-boost) | 0.1.0 | 0 | Give coding open agent ecosystem context for your app |
-| 2026-12-11 21:07:30 | [resinite](https://crates.io/crates/resinite) | 0.0.1 | 0 | Placeholder to reserve the name resinite. |
-| 2026-12-11 21:11:31 | [moru-net](https://crates.io/crates/moru-net) | 0.1.0 | 0 | Rust library for network servers, clients and daemons: REST / WebSocket, TCP /… |
-| 2026-12-11 21:11:34 | [moru-quant](https://crates.io/crates/moru-quant) | 0.1.0 | 0 | Rust library for quantitative finance and derivatives valuation: option pricing… |
-| 2026-12-11 21:13:17 | [oxium-protocol](https://crates.io/crates/oxium-protocol) | 0.1.0 | 0 | Low-level multiplexed binary wire protocol and contiguous FlatUiNode arena for… |
-| 2026-12-11 21:13:36 | [oxium-adb](https://crates.io/crates/oxium-adb) | 0.1.0 | 0 | Pure-Rust async ADB transport (TCP 5037), device discovery, reverse tunnels, an… |
-| 2026-12-11 21:13:42 | [nexusq-inventory](https://crates.io/crates/nexusq-inventory) | 4.2.0 | 0 | Classical-cryptography inventory and discovery for NEXUS-Q migration planning |
-| 2026-12-11 21:13:53 | [oxium-ios](https://crates.io/crates/oxium-ios) | 0.1.0 | 0 | iOS Simulator (simctl) & physical device (devicectl) lifecycle, keychain CA inj… |
-| 2026-12-11 21:14:42 | [oxium-netmock](https://crates.io/crates/oxium-netmock) | 0.1.0 | 0 | Embedded Rust MITM HTTP/HTTPS proxy and WireMock-compatible stubbing engine for… |
-| 2026-12-11 21:15:05 | [oxium-recorder](https://crates.io/crates/oxium-recorder) | 0.1.0 | 0 | Causal monotonic timeline merger correlating UI touch events with MITM traffic… |
-| 2026-12-11 21:16:24 | [bald-input-generation-note](https://crates.io/crates/bald-input-generation-note) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 21:21:07 | [mysvg](https://crates.io/crates/mysvg) | 1.0.0 | 0 | Biblioteca open-source e multiplataforma para vetorização de imagens raster em… |
+| 2026-12-11 21:21:31 | [mysvg-cli](https://crates.io/crates/mysvg-cli) | 1.0.0 | 0 | CLI do Vector: converte imagens raster em SVG a partir do terminal |
+| 2026-12-11 21:22:19 | [cargo-zen](https://crates.io/crates/cargo-zen) | 0.1.0 | 0 | Unified Rust quality gate, AST anti-slop linter, auto-fixer, and engineering gu… |
+| 2026-12-11 21:26:12 | [bald-args-coff-error-limit](https://crates.io/crates/bald-args-coff-error-limit) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 21:26:27 | [rdfs-hierarchy](https://crates.io/crates/rdfs-hierarchy) | 0.2.0 | 0 | DAG-based rdfs:subClassOf / rdfs:subPropertyOf index with cached transitive clo… |
+| 2026-12-11 21:29:33 | [oxium-reporter](https://crates.io/crates/oxium-reporter) | 0.1.0 | 0 | Enterprise flight-recorder ring buffer and multi-format reporters (HTML Trace V… |
+| 2026-12-11 21:30:46 | [dvdoc](https://crates.io/crates/dvdoc) | 0.1.2 | 0 | A simple cli documentation program that utilizes the documentation you already… |
+| 2026-12-11 21:34:31 | [dolfin-ir](https://crates.io/crates/dolfin-ir) | 0.2.0 | 0 | Dolfin IR data types shared by the Dolfin compiler and its runtimes (serde only… |
+| 2026-12-11 21:37:07 | [radiance-id](https://crates.io/crates/radiance-id) | 0.1.0 | 0 | Sign in with Radiance ID (OpenID Connect: authorization code + PKCE) and verify… |
+| 2026-12-11 21:37:11 | [radiance-flow](https://crates.io/crates/radiance-flow) | 0.1.0 | 0 | Radiance Flow over Connect JSON: dispatch jobs and batches, publish events, run… |
+| 2026-12-11 21:37:15 | [radiance-hub](https://crates.io/crates/radiance-hub) | 0.1.0 | 0 | Radiance Hub live lines: sign tickets for browsers and apps, and push events to… |
+| 2026-12-11 21:37:18 | [radiance-board](https://crates.io/crates/radiance-board) | 0.1.0 | 0 | Radiance Board REST API client: projects, boards, cards, comments, checklists,… |
+| 2026-12-11 21:38:59 | [glossary-ir](https://crates.io/crates/glossary-ir) | 0.2.0 | 0 | Serde IR types for the Dolfin glossary pipeline and import interfaces |
+| 2026-12-11 21:40:15 | [oxium-core](https://crates.io/crates/oxium-core) | 0.1.0 | 0 | Oxium deterministic mobile session supervisor, action coordinator, config loade… |
+| 2026-12-11 21:40:39 | [bald-elf-replace-pads](https://crates.io/crates/bald-elf-replace-pads) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 21:40:41 | [hydrogen-market-messages](https://crates.io/crates/hydrogen-market-messages) | 0.54.0 | 0 | Reader for German hydrogen market messages, covering BALANCING and BALANCINGGRO… |
+| 2026-12-11 21:40:42 | [dolfin-locks](https://crates.io/crates/dolfin-locks) | 0.2.0 | 0 | On-disk import locks (.dolfin/imports/<slug>/): read, match, load. Native only. |
+| 2026-12-11 21:41:26 | [rupple_c_codegen](https://crates.io/crates/rupple_c_codegen) | 0.1.0 | 0 | C code generator of the rupple language |
+| 2026-12-11 21:41:55 | [pqc-certs](https://crates.io/crates/pqc-certs) | 0.2.0 | 0 | 100% Post-Quantum Native Certificates, Dual-Signed Validator Rosters, Fail-Clos… |
+| 2026-12-11 21:47:22 | [thegan](https://crates.io/crates/thegan) | 0.9.0 | 0 | A minimal local CLI and Telegram agent in Rust. Own agent loop, few dependencie… |
+| 2026-12-11 21:50:50 | [oxium-mcp](https://crates.io/crates/oxium-mcp) | 0.1.0 | 0 | Model Context Protocol (MCP) server enabling AI agents to inspect mobile UI are… |
+| 2026-12-11 21:51:59 | [bald-pe-guid-policy](https://crates.io/crates/bald-pe-guid-policy) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 21:52:12 | [bald-pe-icf-candidates](https://crates.io/crates/bald-pe-icf-candidates) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 21:53:03 | [errwise](https://crates.io/crates/errwise) | 0.6.0 | 0 | LLM review of error handling and reliability, gated by a rule file you accept |
+| 2026-12-11 21:53:09 | [ldlt-npu](https://crates.io/crates/ldlt-npu) | 0.1.0 | 0 | Deterministic no_std simulation of a weight-stationary systolic NPU |
+| 2026-12-11 21:53:35 | [warpspec-abi](https://crates.io/crates/warpspec-abi) | 0.4.0 | 0 | Shared no_std ABI constants, packed encodings, fault/stop types, and codegen co… |
+| 2026-12-11 21:54:14 | [warpspec-sema](https://crates.io/crates/warpspec-sema) | 0.4.0 | 0 | Shared TLA+ semantic resolution, TLC config override precedence, UniqueString i… |
+| 2026-12-11 21:54:23 | [warpspec-gpu](https://crates.io/crates/warpspec-gpu) | 0.4.0 | 0 | Shared platform-independent GPU host orchestration for warpspec's CUDA and Meta… |
+| 2026-12-11 21:54:31 | [warpspec-value](https://crates.io/crates/warpspec-value) | 0.4.0 | 0 | Canonical TLC TLA+ value representation, ordering, equality, membership, lazy s… |
+| 2026-12-11 21:54:44 | [sorka](https://crates.io/crates/sorka) | 1.0.0 | 0 | Sorka by Shipmate: single-binary Rust cryptographic capability membrane for AI… |
+| 2026-12-11 21:54:54 | [clex-core](https://crates.io/crates/clex-core) | 0.1.0 | 0 | Clipboard synchronization state machine for Clex |
+| 2026-12-11 21:54:57 | [clex-sync](https://crates.io/crates/clex-sync) | 0.1.0 | 0 | Encrypted peer-to-peer clipboard and file synchronization over the local network |
+| 2026-12-11 21:56:48 | [vetro-core](https://crates.io/crates/vetro-core) | 0.1.0 | 0 | The pure part of vetro: springs, shapes, lens optics and the numbers of the loo… |
+| 2026-12-11 22:00:11 | [bald-pe-icf-refine](https://crates.io/crates/bald-pe-icf-refine) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 22:01:54 | [oxium-cli](https://crates.io/crates/oxium-cli) | 0.1.0 | 0 | Single static CLI binary for Oxium mobile automation, CI execution, WireMock ve… |
+| 2026-12-11 22:03:45 | [polarstrike-agentic](https://crates.io/crates/polarstrike-agentic) | 1.0.0 | 0 | A security-first agentic AI framework for Rust: sans-IO reasoning sessions, pro… |
+| 2026-12-11 22:10:08 | [bald-pe-incr-state-codec](https://crates.io/crates/bald-pe-incr-state-codec) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 22:12:27 | [oxium-sdk](https://crates.io/crates/oxium-sdk) | 0.1.0 | 0 | Official Rust SDK umbrella crate for Oxium deterministic mobile UI & MITM WireM… |
+| 2026-12-11 22:14:40 | [argvio-tower](https://crates.io/crates/argvio-tower) | 0.1.1 | 0 | tower layer for the argvio telemetry SDK: records the operations a long-running… |
+| 2026-12-11 22:17:08 | [aluminum-lib](https://crates.io/crates/aluminum-lib) | 0.1.0 | 0 | a very small lib to simplify your life |
+| 2026-12-11 22:19:01 | [ldlt-ttt](https://crates.io/crates/ldlt-ttt) | 0.1.0 | 0 | Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing… |
 
 ## Data source
 

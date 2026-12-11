@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T21:21:07.960659Z,mysvg,1.0.0,0,0,,Biblioteca open-source e multiplataforma para vetorização de imagens raster em SVG
+2026-12-11T21:21:31.402111Z,mysvg-cli,1.0.0,0,0,,CLI do Vector: converte imagens raster em SVG a partir do terminal
+2026-12-11T21:22:19.350264Z,cargo-zen,0.1.0,0,0,https://github.com/Arasple/cargo-zen,"Unified Rust quality gate, AST anti-slop linter, auto-fixer, and engineering guide."
+2026-12-11T21:26:12.631327Z,bald-args-coff-error-limit,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T21:26:27.645547Z,rdfs-hierarchy,0.2.0,0,0,https://github.com/dolfin-team/rdfs-hierarchy,DAG-based rdfs:subClassOf / rdfs:subPropertyOf index with cached transitive closure
+2026-12-11T21:29:33.243789Z,oxium-reporter,0.1.0,0,0,https://github.com/mstieblov/oxium,"Enterprise flight-recorder ring buffer and multi-format reporters (HTML Trace Viewer, JUnit XML, Perfetto, HAR 1.2, GitHub Actions)"
+2026-12-11T21:30:46.518477Z,dvdoc,0.1.2,0,0,https://github.com/mward25/dvdocs,A simple cli documentation program that utilizes the documentation you already have
+2026-12-11T21:34:31.816686Z,dolfin-ir,0.2.0,0,0,https://github.com/dolfin-team/dolfin-ir,"Dolfin IR data types shared by the Dolfin compiler and its runtimes (serde only, wasm-safe)"
+2026-12-11T21:37:07.001261Z,radiance-id,0.1.0,0,0,https://github.com/Radiance-Philippines/radiance-sdk,Sign in with Radiance ID (OpenID Connect: authorization code + PKCE) and verify its ID tokens
+2026-12-11T21:37:11.417908Z,radiance-flow,0.1.0,0,0,https://github.com/Radiance-Philippines/radiance-sdk,"Radiance Flow over Connect JSON: dispatch jobs and batches, publish events, run Flow's signed HTTPS jobs"
+2026-12-11T21:37:15.098142Z,radiance-hub,0.1.0,0,0,https://github.com/Radiance-Philippines/radiance-sdk,"Radiance Hub live lines: sign tickets for browsers and apps, and push events to the hub"
+2026-12-11T21:37:18.414284Z,radiance-board,0.1.0,0,0,https://github.com/Radiance-Philippines/radiance-sdk,"Radiance Board REST API client: projects, boards, cards, comments, checklists, attachments, reviews"
+2026-12-11T21:38:59.285127Z,glossary-ir,0.2.0,0,0,https://github.com/dolfin-team/glossary-ir,Serde IR types for the Dolfin glossary pipeline and import interfaces
+2026-12-11T21:40:15.53861Z,oxium-core,0.1.0,0,0,https://github.com/mstieblov/oxium,"Oxium deterministic mobile session supervisor, action coordinator, config loader, and virtual loopback device"
+2026-12-11T21:40:39.472586Z,bald-elf-replace-pads,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T21:40:41.541019Z,hydrogen-market-messages,0.54.0,0,0,https://github.com/hupe1980/mako,"Reader for German hydrogen market messages, covering BALANCING and BALANCINGGROUPLIST v0.9"
+2026-12-11T21:40:42.975236Z,dolfin-locks,0.2.0,0,0,https://github.com/dolfin-team/dolfin-locks,"On-disk import locks (.dolfin/imports/<slug>/): read, match, load. Native only."
+2026-12-11T21:41:26.616797Z,rupple_c_codegen,0.1.0,0,0,https://github.com/thecybro/rupple,C code generator of the rupple language
+2026-12-11T21:41:55.185853Z,pqc-certs,0.2.0,0,0,https://github.com/0x307/pqc-certs,"100% Post-Quantum Native Certificates, Dual-Signed Validator Rosters, Fail-Closed Revocation, and RFC 9881 / RFC 9909 X.509 & PKCS#8 Bridge (ML-DSA / SLH-DSA / FN-DSA / ML-KEM)"
+2026-12-11T21:47:22.942627Z,thegan,0.9.0,0,0,https://github.com/klauslochmann/thegan,"A minimal local CLI and Telegram agent in Rust. Own agent loop, few dependencies, systemd for background work."
+2026-12-11T21:50:50.422679Z,oxium-mcp,0.1.0,0,0,https://github.com/mstieblov/oxium,"Model Context Protocol (MCP) server enabling AI agents to inspect mobile UI arenas, intercept/stub MITM APIs, and author verified Oxium specs"
+2026-12-11T21:51:59.76418Z,bald-pe-guid-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T21:52:12.893112Z,bald-pe-icf-candidates,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T21:53:03.227741Z,errwise,0.6.0,0,0,https://github.com/klauslochmann/errwise,"LLM review of error handling and reliability, gated by a rule file you accept"
+2026-12-11T21:53:09.458234Z,ldlt-npu,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-npu,Deterministic no_std simulation of a weight-stationary systolic NPU
+2026-12-11T21:53:35.849125Z,warpspec-abi,0.4.0,0,0,https://github.com/praveenperera/warpspec,"Shared no_std ABI constants, packed encodings, fault/stop types, and codegen constant emitters for warpspec"
+2026-12-11T21:54:14.434554Z,warpspec-sema,0.4.0,0,0,https://github.com/praveenperera/warpspec,"Shared TLA+ semantic resolution, TLC config override precedence, UniqueString interning, and module shadowing checks"
+2026-12-11T21:54:23.929983Z,warpspec-gpu,0.4.0,0,0,https://github.com/praveenperera/warpspec,Shared platform-independent GPU host orchestration for warpspec's CUDA and Metal backends
+2026-12-11T21:54:31.881537Z,warpspec-value,0.4.0,0,0,https://github.com/praveenperera/warpspec,"Canonical TLC TLA+ value representation, ordering, equality, membership, lazy sets, and budgeted value construction"
+2026-12-11T21:54:44.313876Z,sorka,1.0.0,0,0,https://github.com/Shipmate-agency/sorka,"Sorka by Shipmate: single-binary Rust cryptographic capability membrane for AI agents, MCP tool chains, and ambient-credential runtimes"
+2026-12-11T21:54:54.153756Z,clex-core,0.1.0,0,0,https://github.com/DDre4m3r/clex,Clipboard synchronization state machine for Clex
+2026-12-11T21:54:57.151584Z,clex-sync,0.1.0,0,0,https://github.com/DDre4m3r/clex,Encrypted peer-to-peer clipboard and file synchronization over the local network
+2026-12-11T21:56:48.149444Z,vetro-core,0.1.0,0,0,https://github.com/tuttarealstep/vetro,"The pure part of vetro: springs, shapes, lens optics and the numbers of the look. No GPUI."
+2026-12-11T22:00:11.250607Z,bald-pe-icf-refine,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T22:01:54.043597Z,oxium-cli,0.1.0,0,0,https://github.com/mstieblov/oxium,"Single static CLI binary for Oxium mobile automation, CI execution, WireMock verification, and causal recording"
+2026-12-11T22:03:45.859284Z,polarstrike-agentic,1.0.0,0,0,https://github.com/PolarStrike-OpenSource/polarstrike-agentic,"A security-first agentic AI framework for Rust: sans-IO reasoning sessions, provenance-typed prompts, schema-validated actions, allow-listed typed tools, hard budgets, and durable step records."
+2026-12-11T22:10:08.020494Z,bald-pe-incr-state-codec,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T22:12:27.311543Z,oxium-sdk,0.1.0,0,0,https://github.com/mstieblov/oxium,"Official Rust SDK umbrella crate for Oxium deterministic mobile UI & MITM WireMock automation (Android, iOS, React Native)"
+2026-12-11T22:14:40.889488Z,argvio-tower,0.1.1,0,0,https://github.com/getargvio/argvio-rs,"tower layer for the argvio telemetry SDK: records the operations a long-running server handles (axum routes, tonic methods)"
+2026-12-11T22:17:08.989849Z,aluminum-lib,0.1.0,0,0,,a very small lib to simplify your life
+2026-12-11T22:19:01.248748Z,ldlt-ttt,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-ttt,Deterministic no_std best-of-N tic-tac-toe state machine with a self-describing contract
