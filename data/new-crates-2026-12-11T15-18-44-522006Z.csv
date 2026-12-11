@@ -1,0 +1,91 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T14:22:36.49399Z,lacodda-toast,0.1.0,0,0,https://github.com/lacodda/kasl.git,"Desktop notifications for command-line programs: under the program's own name and icon, with buttons that work after it has exited"
+2026-12-11T14:23:16.433376Z,ferroflow,0.0.1,0,0,https://github.com/dzungphieuluuky/ferroflow,High-performance training and inference for reinforcement learning agents in Rust. Under active development.
+2026-12-11T14:23:19.132488Z,aimer_lucide,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Embedded Lucide icons for Aimer SVG widgets
+2026-12-11T14:23:44.689174Z,tessela-evals,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Deterministic evaluation primitives for tessela-runtime
+2026-12-11T14:24:13.73539Z,tessela-memory,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Memória limitada por escopo com SQLite FTS5 e PostgreSQL tsvector
+2026-12-11T14:24:29.454212Z,tessela-observability-otlp-http,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Opt-in bounded OTLP HTTP JSON transport
+2026-12-11T14:24:50.655653Z,tessela-openapi-connection,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Fail-closed read-only OpenAPI operation adapter
+2026-12-11T14:26:08.631525Z,avum_telemetry_convert,0.0.0,0,0,,Work in progress
+2026-12-11T14:26:11.583466Z,avum_telemetry_core,0.0.0,0,0,,Work in progress
+2026-12-11T14:27:05.569912Z,brusty-format,0.1.0,0,0,https://github.com/hanmuk-oh/brusty,Parser and writer for Bruno 4 OpenCollection YAML collections (used by Brusty)
+2026-12-11T14:27:07.605788Z,brusty-engine,0.1.0,0,0,https://github.com/hanmuk-oh/brusty,"HTTP engine, auth, variables and secrets for Brusty"
+2026-12-11T14:27:09.695345Z,brusty-script,0.1.0,0,0,https://github.com/hanmuk-oh/brusty,"QuickJS script runtime mirroring Bruno safe mode, for Brusty"
+2026-12-11T14:27:11.653205Z,brusty-runner,0.1.0,0,0,https://github.com/hanmuk-oh/brusty,Collection runner and reporters for Brusty
+2026-12-11T14:27:13.54958Z,brusty-gui,0.1.0,0,0,https://github.com/hanmuk-oh/brusty,egui desktop GUI for Brusty
+2026-12-11T14:28:38.785017Z,listen-fire-module-component,0.1.0,0,0,https://github.com/listen-fire/listen-fire,"Runs a listen-fire module built as a WebAssembly component (WASI 0.3) in process, reaching only the hosts it may"
+2026-12-11T14:30:32.029556Z,binned,0.1.0-unstable.1,0,0,https://github.com/spiraldb/binned,DP-learned and power-of-2 binned numeric compression with 4-way interleaved bitpacking
+2026-12-11T14:32:35.436731Z,pentola,2.0.0,0,0,https://github.com/akahmys/brodo,"Operations on signed distance fields on brodo's sparse volumes: Booleans, offsets, meshing, mass properties, topology analysis and morphology"
+2026-12-11T14:33:12.122118Z,aimer_persist,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Aimer's unified persistence layer: platform data locations, typed preferences, versioned documents, and persisted provider state"
+2026-12-11T14:33:14.762076Z,ferroflow-core,0.0.1,0,0,https://github.com/dzungphieuluuky/ferroflow,"Core traits for FerroFlow: environments, agents, devices. Under active development."
+2026-12-11T14:37:26.983582Z,bald-undefined-references,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T14:38:25.265913Z,fluxome,0.1.1,0,0,https://github.com/cgaray/fluxome,Constraint-based metabolic modeling (FBA and friends) on the feasible LP/MILP solver
+2026-12-11T14:39:06.396851Z,bald-layout-dyn-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T14:39:16.535492Z,bald-layout-dyn-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T14:39:59.452615Z,avum_telemetry_cts2,0.0.0,0,0,,Work in progress
+2026-12-11T14:40:07.294056Z,bald-output-gdb-rust,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T14:40:12.078177Z,vp9-src,0.1.0+libvpx-1.16.0,0,0,https://github.com/zetier/libvpx-sys,Source of libvpx and logic to build it with only the 8-bit VP9 codec
+2026-12-11T14:40:22.336891Z,brusty,0.1.0,0,0,https://github.com/hanmuk-oh/brusty,"A fast, Bruno-compatible API client: a bru-run-compatible CLI and a native GUI"
+2026-12-11T14:40:35.28542Z,vp9-sys,0.1.0+libvpx-1.16.0,0,0,https://github.com/zetier/libvpx-sys,Raw bindings to libvpx for VP9
+2026-12-11T14:43:15.383848Z,ferroflow-envs,0.0.1,0,0,https://github.com/dzungphieuluuky/ferroflow,Environments for FerroFlow: analytic and MuJoCo simulators. Under active development.
+2026-12-11T14:43:51.04193Z,aimer_profiling,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_profiling, a part of the Aimer UI framework."
+2026-12-11T14:45:19.798158Z,laravel-workos,0.1.0,0,0,https://github.com/riseno/laravel-workos,"WorkOS for Laravel Rust: AuthKit sign-in and sessions, SSO, Directory Sync, verified and queued webhooks, the Admin Portal, a fake for tests, and laravel-organization's organizations kept in sync."
+2026-12-11T14:47:36.232992Z,manifatura-testing,0.12.0,0,0,https://github.com/onatm/manifatura,"Test helpers for manifatura: a scripted provider, a failing store, an in-memory env, and conformance checks for envs and stores."
+2026-12-11T14:48:00.219194Z,pvec-capabilities,0.1.0,0,0,https://github.com/libviprs/pvec,"The PVec capability registry: stable ids, versions, ISO constructs and reader negotiation, as data"
+2026-12-11T14:48:00.689136Z,pvec-numeric,0.1.0,0,0,https://github.com/libviprs/pvec,"The single numeric policy for PVec: tolerances, degeneracy rules and limits"
+2026-12-11T14:48:01.694658Z,pvec-geometry,0.1.0,0,0,https://github.com/libviprs/pvec,"The source-neutral PVec curve model: validated curves, exact evaluation, bounds and affine transforms"
+2026-12-11T14:48:03.196941Z,pvec-entity,0.1.0,0,0,https://github.com/libviprs/pvec,The file-local stable EntityId and the dense table that resolves an id to its bounds
+2026-12-11T14:48:04.781014Z,pvec-codec,0.1.0,0,0,https://github.com/libviprs/pvec,Semantic geometry codecs: PVec curves to the type-batched block payload of ADR 0004 and back
+2026-12-11T14:48:40.983565Z,drawtui-core,0.1.0,0,0,https://github.com/GameboyColor32/drawtui,"Converts draw.io diagrams into terminal drawings: decoding, layout and the Scene. Not made or endorsed by draw.io Ltd."
+2026-12-11T14:48:43.631768Z,drawtui-png,0.1.0,0,0,https://github.com/GameboyColor32/drawtui,"Renders drawtui grids as PNG images, in a bundled monospace font."
+2026-12-11T14:48:44.441594Z,drawtui-ratatui,0.1.0,0,0,https://github.com/GameboyColor32/drawtui,"ratatui widget for drawtui scenes, with scrolling and hit-testing."
+2026-12-11T14:48:46.407541Z,drawtui,0.1.0,0,0,https://github.com/GameboyColor32/drawtui,Render draw.io diagrams in the terminal. Not made or endorsed by draw.io Ltd.
+2026-12-11T14:49:05.239659Z,gh-live,0.3.0,0,0,https://github.com/snomiao/gh-live,"GitHub webhook events (PRs, issues, comments, reviews, CI, pushes) live as JSON lines, for agents and scripts. Formerly ghwh."
+2026-12-11T14:50:08.174024Z,bald-layout-dyn-refs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T14:50:20.942057Z,fluxome-cli,0.1.1,0,0,https://github.com/cgaray/fluxome,Command-line front end for fluxome
+2026-12-11T14:51:58.804099Z,laravel-calendar,0.1.0,0,0,https://github.com/riseno/laravel-calendar,"Calendars for Laravel Rust: iCalendar feeds people subscribe to, private signed feed links, email invites with updates and cancellations that Gmail and Outlook can accept, and add-to-calendar links f…"
+2026-12-11T14:53:26.544817Z,aimer_render,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_render, a part of the Aimer UI framework."
+2026-12-11T14:53:26.817964Z,gate-policy,0.1.0,0,0,https://github.com/LairdWT/gate-policy,Composable no_std boolean gate arenas and deterministic typed selection policies.
+2026-12-11T14:53:47.319817Z,pvec-components,0.1.0,0,0,https://github.com/libviprs/pvec,"Independent component streams: layer, line style, text, hatch, provenance, each skippable and each referring to entities by EntityId"
+2026-12-11T14:54:03.231497Z,vogls-bytecode,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,The bytecode virtual machine backend of the Vogls Verilog simulator
+2026-12-11T14:54:04.214167Z,vogls-verilog,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Verilog parser and elaborator of the Vogls Verilog simulator
+2026-12-11T14:54:06.204648Z,vogls,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,"A full-timing Verilog simulator for side-channel analysis, interactive and gate-level simulation"
+2026-12-11T14:54:08.366775Z,vogls-cli,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Command-line interface of the Vogls Verilog simulator
+2026-12-11T14:54:08.642907Z,vogls-trace,0.1.0-alpha.1,0,0,https://github.com/coastalwhite/vogls,Power and switching-activity tracing plugins for the Vogls Verilog simulator
+2026-12-11T14:54:41.472163Z,ferroflow-algos,0.0.1,0,0,https://github.com/dzungphieuluuky/ferroflow,"Algorithms for FerroFlow: PPO, SAC, FPO, FPO++. Under active development."
+2026-12-11T14:55:11.832301Z,avum_telemetry_log,0.0.0,0,0,,Work in progress
+2026-12-11T14:55:17.661407Z,avum_telemetry_trace_export,0.0.0,0,0,,Work in progress
+2026-12-11T14:56:48.595693Z,arithlib,0.1.2,0,0,https://github.com/havinaccount/arithlib,A lightweight arithmetic expression parser and evaluator.
+2026-12-11T14:57:17.174413Z,laravel-mqtt,0.1.0,0,0,https://github.com/y0f/laravel-mqtt,Publish and subscribe to MQTT topics from Laravel Rust.
+2026-12-11T14:59:21.234732Z,ahi-tools-hdl,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Pure HDL waveform (VCD), netlist/CDC, register map (SVD/YAML/JSON), timing report, and SystemVerilog unit inspection primitives for ahi"
+2026-12-11T14:59:26.543002Z,ahi-ip,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Deterministic, offline-first Verilog and SystemVerilog IP core manager (manifest, DAG resolver, SV namespace guard, SHA-256 lockfile, and build filelist emitter) for ahi"
+2026-12-11T14:59:29.656559Z,ahi-tools-ip,0.1.0,0,0,https://github.com/ahi-sh/ahi,Bounded read-only LLM harness-tool wrapper over ahi-ip for ahi
+2026-12-11T14:59:31.896673Z,ahi-tools-signal,0.1.0,0,0,https://github.com/ahi-sh/ahi,"Pure DSP, fixed-point, waveform/IQ capture, and comms framing inspection primitives for ahi"
+2026-12-11T15:00:03.053394Z,bald-layout-script-early,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T15:01:15.369271Z,bevel,0.0.1,0,0,https://github.com/sorokya/bevel,A cross-platform (desktop + WASM) GUI library for building apps that look and feel like classic 2002-era Win32 applications
+2026-12-11T15:03:15.122755Z,aimer_prendre,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_prendre, a part of the Aimer UI framework."
+2026-12-11T15:03:33.059442Z,ferroflow-runtime,0.0.1,0,0,https://github.com/dzungphieuluuky/ferroflow,Inference runtime for FerroFlow policies. Under active development.
+2026-12-11T15:04:35.527355Z,ltem,0.1.0,0,0,https://github.com/hugman/ltem,LTEM (LLM-friendly Table-Enhanced Markdown): Markdown pipe tables with merged cells and multi-row headers
+2026-12-11T15:05:01.984807Z,pvec-container,0.1.0,0,0,https://github.com/libviprs/pvec,"The PVec container: header, manifest, blocks, block directory and the deterministic writer"
+2026-12-11T15:05:25.63697Z,ltem-cli,0.1.0,0,0,https://github.com/hugman/ltem,"Command-line tool for LTEM tables: parse, render, validate, format, convert from HTML"
+2026-12-11T15:05:35.185264Z,pulldown-cmark-ltem,0.1.0,0,0,https://github.com/hugman/ltem,"LTEM tables (merged cells, multi-row headers) for pulldown-cmark"
+2026-12-11T15:05:57.892076Z,comrak-ltem,0.1.0,0,0,https://github.com/hugman/ltem,"LTEM tables (merged cells, multi-row headers) for comrak"
+2026-12-11T15:06:08.205842Z,mdbook-ltem,0.1.0,0,0,https://github.com/hugman/ltem,mdBook preprocessor for LTEM tables: merged cells and multi-row headers
+2026-12-11T15:09:53.800391Z,hotpack,0.0.1,0,0,https://github.com/spiraldb/hotpack,Register-LUT tiered bit-packing codec with zero-decode compressed-domain query execution
+2026-12-11T15:10:26.628026Z,partis-derive,0.1.0,0,0,https://gitlab.com/tsluis/partis,Derive macro for partis; use the `partis` crate instead
+2026-12-11T15:10:28.537963Z,partis,0.1.0,0,0,https://gitlab.com/tsluis/partis,"Derive all-optional mirrors of your structs, then complete them with checked error reporting"
+2026-12-11T15:11:56.372583Z,bi38,0.1.0,0,0,https://github.com/dsr2812/balanced38-bi38,Zero-free bijective base-38 names (BALANCED38 number-system family).
+2026-12-11T15:12:01.522656Z,dialogue-tui,0.1.0,0,0,https://github.com/nasyt233/dialogue,"A modern, mouse-friendly TUI dialog for shell scripts"
+2026-12-11T15:13:01.311251Z,rscue-core,0.18.0,0,0,https://github.com/rawkode/rscue,"Core traits, arenas, interning, diagnostics, numerics, VFS, and ValueView for rscue"
+2026-12-11T15:13:03.80334Z,rscue-export,0.18.0,0,0,https://github.com/rawkode/rscue,"Streaming JSON, YAML 1.2, canonical CUE, and text exporters over ValueView for rscue"
+2026-12-11T15:13:04.5423Z,rscue-parser,0.18.0,0,0,https://github.com/rawkode/rscue,"Zero-copy CUE lexer, arena-allocated AST, visitor traits, and spec parser for rscue"
+2026-12-11T15:13:05.442831Z,rscue-stdlib,0.18.0,0,0,https://github.com/rawkode/rscue,CUE universe builtins and standard library packages for rscue
+2026-12-11T15:13:08.138259Z,rscue-hir,0.18.0,0,0,https://github.com/rawkode/rscue,"Lexical, package, and universe scope resolution and arena HIR compiler for rscue"
+2026-12-11T15:13:35.372201Z,aimer_image,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"The Image widget and the image cache: file, asset, network and in-memory images"
+2026-12-11T15:16:10.365473Z,pvec-stream,0.1.0,0,0,https://github.com/libviprs/pvec,Viewport streaming over a PVec container: the spatial directory over source-space bounds
+2026-12-11T15:16:17.813779Z,tessela-providers,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Providers OpenAI, Anthropic e compatíveis para o runtime Tessela"
+2026-12-11T15:16:45.621042Z,tessela-sqlite-journal,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Fail-closed SQLite adapter for the runtime's closed journal events
+2026-12-11T15:17:14.391475Z,tessela-storage-postgres,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Consumer-owned PostgreSQL adapter for the framework storage contract
+2026-12-11T15:17:38.471637Z,tessela-storage-sqlite,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,"Explicitly initialized, project-scoped SQLite adapter for agent storage contract"
+2026-12-11T15:18:03.144112Z,tessela-tools,1.0.0,0,0,https://origin.cursor.com/walder-pinheiro/framework-agents,Restricted HTTP tool executor for framework agents
+2026-12-11T15:18:35.94868Z,opavs,0.0.1,0,0,,"Orient-Plan-Act-Verify-Ship phase discipline CLI: phase gating, PreToolUse guard, and task-graph engine"
