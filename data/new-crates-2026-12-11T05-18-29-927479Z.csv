@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T04:18:53.854529Z,lockwire-mailproxy-app-core,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T04:23:03.544652Z,aimer_storage,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_storage, a part of the Aimer UI framework."
+2026-12-11T04:23:20.133101Z,emu198x-machine-sinclair-zx-spectrum-plus2,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Sinclair-branded Amstrad-built grey ZX Spectrum +2 — thin wrapper over the 128K-class core
+2026-12-11T04:26:12.356699Z,nestrs-crud-macros,0.1.0,0,0,https://github.com/nestrust/nest,Decorator-style macros for nestrs-crud.
+2026-12-11T04:26:58.571349Z,gpui-platform-apple-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,"Metal rendering, task dispatch and system services shared by GPUI's Apple backends"
+2026-12-11T04:27:19.265172Z,mcpgear-core,0.3.2,0,0,https://github.com/PermissionLabs/mcpgear,"Core configuration, policy, 3-way merge, secret scrubbing, and lockfile verification for mcpgear"
+2026-12-11T04:27:29.700503Z,mcpgear-transports,0.3.2,0,0,https://github.com/PermissionLabs/mcpgear,"Stdio, Streamable HTTP, and Tailnet Dev Gateway MCP transports for mcpgear"
+2026-12-11T04:28:32.01819Z,gpui-platform-ios-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,The iOS platform backend for GPUI
+2026-12-11T04:29:01.022846Z,lockwire-mailproxy-app-ffi,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T04:31:13.203494Z,nestrs-crud-mongodb,0.1.0,0,0,https://github.com/nestrust/nest,Nestrs CRUD request support for MongoDB collections
+2026-12-11T04:31:38.604447Z,gpui-renderer-wgpu-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,A wgpu renderer for GPUI
+2026-12-11T04:33:04.230436Z,aimer_utils,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_utils, a part of the Aimer UI framework."
+2026-12-11T04:33:28.765973Z,emu198x-machine-sinclair-zx-spectrum-plus2a,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,ZX Spectrum +2A — thin wrapper over the Amstrad-class core
+2026-12-11T04:39:08.409851Z,lockwire-mailproxy-cli,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T04:40:22.742603Z,sigexit,0.1.0,0,0,,"Explain process exit codes such as 137, 143, 139, 126 and 127: which signal ended the process and what usually causes it in Docker containers. No dependencies."
+2026-12-11T04:40:45.6702Z,ulimitn,0.1.0,0,0,,"Show the open file descriptor limit (soft and hard) of the current process or of a running process, and count how many descriptors it has open. No dependencies."
+2026-12-11T04:41:08.272659Z,logsize,0.1.0,0,0,,"Find the largest log files under a directory, such as Docker's /var/lib/docker/containers/*/*-json.log, and flag files above a size threshold. Exit code 1 when any file is too big. No dependencies."
+2026-12-11T04:41:29.851361Z,backupage,0.1.0,0,0,,"Check how old the newest backup file in a directory is and fail when it is older than a limit, so stale or missing backups get noticed. No dependencies."
+2026-12-11T04:42:39.38469Z,mcpgear-auth,0.3.2,0,0,https://github.com/PermissionLabs/mcpgear,"Secret brokers, OAuth 2.1 PKCE engine, and native OS human-presence gating for mcpgear"
+2026-12-11T04:42:48.194502Z,mcpgear-agent-adapters,0.3.2,0,0,https://github.com/PermissionLabs/mcpgear,"Modular agent config adapters, Mode B skills, SDK codegen, and safe importer for mcpgear"
+2026-12-11T04:43:04.591887Z,aimer_vault,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Aimer's secure storage: credentials and tokens kept in the platform's secret store (Keychain), never in plain files"
+2026-12-11T04:43:15.761566Z,mcpgear-daemon,0.3.2,0,0,https://github.com/PermissionLabs/mcpgear,"Local UDS daemon, circuit-breaking native proxy, and policy-enforced dispatcher for mcpgear"
+2026-12-11T04:43:18.578273Z,ScienceEngine,0.1.11,0,0,https://github.com/ScienceModEngine/ScienceEngine,"The mod SDK for SCIENCE!, a mod loader for Abiotic Factor"
+2026-12-11T04:43:22.884966Z,sciencify,0.1.11,0,0,https://github.com/ScienceModEngine/ScienceEngine,"Build tool for SCIENCE! mods for Abiotic Factor: new projects, builds, asset bundles, .scimod packages and library type files"
+2026-12-11T04:43:38.556089Z,emu198x-machine-sinclair-zx-spectrum-plus2b,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,ZX Spectrum +2B — thin wrapper over the Amstrad-class core
+2026-12-11T04:43:45.81835Z,mcpgear,0.3.2,0,0,https://github.com/PermissionLabs/mcpgear,"Ultra-lightweight Rust MCP switchgear unifying Claude Code, Codex CLI, and Antigravity"
+2026-12-11T04:49:15.672736Z,lockwire-mailproxy-config,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T04:53:04.546461Z,aimer_vulkan,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The native Vulkan backend for the Cupid rendering engine
+2026-12-11T04:53:46.578726Z,emu198x-machine-sinclair-zx-spectrum-plus3,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,"ZX Spectrum +3 — thin wrapper over the Amstrad-class core, with built-in 3"" floppy drive"
+2026-12-11T04:55:23.772004Z,forge-app-derive,1.2.0,0,0,https://github.com/Pheem49/FORGE,Optional #[derive(TsSchema)] procedural macro for FORGE TypeScript command bindings.
+2026-12-11T04:55:29.372332Z,dg-update,0.1.0,0,0,https://github.com/directivegames/dg-app-kit,"Self-update for desktop apps from their GitHub releases: Inno Setup on Windows, disk images on macOS, install.sh tarballs on Linux."
+2026-12-11T04:55:42.610959Z,dg-dist,0.1.0,0,0,https://github.com/directivegames/dg-app-kit,"`cargo xtask dist` for desktop apps: release build, staging, Inno Setup installer, signed and notarized macOS disk image, Linux tarball, third-party notices."
+2026-12-11T04:56:09.866927Z,pasejo-admin,2026.12.11,0,0,https://github.com/metio/pasejo,"Sans-I/O management operations on a pasejo organization's membership log: checked, unsigned changes and the bytes to sign"
+2026-12-11T04:56:28.99499Z,npu,0.1.0,0,0,https://github.com/kvark/npu,Neural Processor Unit
+2026-12-11T04:59:22.915229Z,lockwire-mailproxy-credential,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T05:03:03.352571Z,aimer_webgl,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The browser WebGL2 backend for the Cupid rendering engine
+2026-12-11T05:03:17.345013Z,ffs-nodelike,0.2.0,0,0,https://github.com/mgree/ffs,a library offering a generic interface to semi-structured data (like JSON and YAML).
+2026-12-11T05:03:20.103675Z,ffs-pack,0.2.0,0,0,https://github.com/mgree/ffs,turn filesystem trees into semi-structured data (like JSON)
+2026-12-11T05:03:20.474223Z,ffs-unpack,0.2.0,0,0,https://github.com/mgree/ffs,"unpack semi-structured data (like JSON) into filesystem trees, letting you work with modern formats using your familiar shell tools."
+2026-12-11T05:03:39.287443Z,cabriolet,0.1.0,0,0,https://github.com/omnizip/cabriolet-rs,"Rust port of cabriolet — Microsoft CAB (none/MSZIP/LZX/Quantum/LZSS), CHM, HLP, LIT, KWAJ, SZDD, OAB, InstallShield"
+2026-12-11T05:03:55.124343Z,emu198x-machine-timex-tc2068,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Timex TC2068 PAL board
+2026-12-11T05:03:58.904093Z,gtreader,0.1.0,0,0,https://github.com/CarterCole/gtreader,"Fast parallel reader for VCF/BCF genotypes: GT decoded to compact allele codes, with sample subsetting and tabix/CSI region queries"
+2026-12-11T05:04:01.306975Z,genobits,0.1.0,0,0,https://github.com/CarterCole/genobits,"Genotypes as packed bit-planes: a small file format and word-parallel IBS, kinship and Mendel checks"
+2026-12-11T05:04:04.602207Z,rimpute,0.1.0,0,0,https://github.com/CarterCole/rimpute,"Genotype phasing and imputation along the lines of Beagle 5: VCF/BCF in, Beagle-style imputed VCF out"
+2026-12-11T05:05:09.989483Z,mercury-log-masking,4.12.33,0,0,https://github.com/Accenture/mercury,Elective log filter for Mercury: wraps the engine's logger and applies the rules of a log-masking.yaml file to a line before it is written - a best effort that an installation extends or replaces
+2026-12-11T05:09:30.522558Z,lockwire-mailproxy-oauth,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T05:13:00.705188Z,smtop,0.1.0-alpha.3,0,0,https://github.com/abhiksark/smtop,"Terminal monitor for NVIDIA datacenter GPUs, built on DCGM profiling counters"
+2026-12-11T05:13:02.799207Z,aimer_webgpu,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The browser WebGPU backend for the Cupid rendering engine
+2026-12-11T05:14:02.926549Z,emu198x-machine-timex-ts2068,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Timex TS2068 NTSC board
+2026-12-11T05:16:47.140452Z,gpui-platform-linux-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,"The Linux platform backend for GPUI, supporting Wayland and X11"
