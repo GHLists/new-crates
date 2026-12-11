@@ -1,0 +1,37 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T03:22:22.469961Z,agent-run-registry,0.4.0,0,0,https://github.com/illusion-tech/agent-run-tracker,"Canonical harness and model IDs of AI coding agent runs, with their registration rules and strict lookup."
+2026-12-11T03:22:33.032474Z,emu198x-machine-sinclair-zx-spectrum-issue3b,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue3b board owner with RAM population profiles
+2026-12-11T03:23:03.234193Z,aimer_metal,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The native Metal backend for the Cupid rendering engine
+2026-12-11T03:24:05.258023Z,viso-render,0.1.0,0,0,https://github.com/visoui/viso,"Paint primitives, batching and the render graph of Viso."
+2026-12-11T03:28:15.67986Z,lockwire-demo-update-client,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T03:29:37.001621Z,boltz-vault,1.0.0,0,0,https://github.com/boltz-one/rust,Universal declarative secret management and generic secretless execution infrastructure
+2026-12-11T03:32:41.967315Z,emu198x-machine-sinclair-zx-spectrum-issue4a,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue4a board owner with RAM population profiles
+2026-12-11T03:33:04.140173Z,aimer_opengl,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,The direct OpenGL backend for the Cupid rendering engine
+2026-12-11T03:38:23.274254Z,lockwire-key-transparency,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T03:39:05.331906Z,laravel-capabilities,0.13.1,0,0,https://github.com/rawphp/laravel-capabilities-rust,Capability registry and the v1 capability API for Laravel for Rust apps.
+2026-12-11T03:42:48.538342Z,emu198x-machine-sinclair-zx-spectrum-issue4b,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue4b board owner with RAM population profiles
+2026-12-11T03:43:03.248236Z,aimer_passkey,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"Aimer's passkeys: WebAuthn ceremonies through the operating system's own provider (AuthenticationServices, Credential Manager, Windows Hello)"
+2026-12-11T03:48:30.859213Z,lockwire-key-transparency-client,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T03:49:49.601108Z,molblin,0.1.0,0,0,https://github.com/molblin/molblin,"Pure-Rust, WASM-portable cheminformatics library: SMILES/SMARTS, MOL/SDF/RXN, 2D layout, CIP stereo, standardization, descriptors, alerts, fingerprints, clustering, and SVG/PNG depiction"
+2026-12-11T03:49:52.151662Z,molblin-cli,0.1.0,0,0,https://github.com/molblin/molblin,Streaming cheminformatics CLI and built-in MCP server powered by molblin
+2026-12-11T03:52:55.909444Z,emu198x-machine-sinclair-zx-spectrum-issue5-6c001e6,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue5-6c001e6 board owner with RAM population profiles
+2026-12-11T03:53:02.905149Z,aimer_pipeline_core,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,Types shared by the Cupid render pipeline crates
+2026-12-11T03:53:26.39219Z,targa-profile,0.1.0,0,0,https://github.com/targaxyz/targa-profile-rs,"Check user profiles for spam, scams and abuse: contacts and links parked in names and bios, disguised text, look-alikes of protected names, scam wording in five languages, QR codes in avatars."
+2026-12-11T03:56:22.415904Z,patina_uefi_hid,0.2.0,0,0,https://github.com/OpenDevicePartnership/patina-components,UEFI HID (Human Interface Device) support as a Patina component.
+2026-12-11T03:58:37.962231Z,lockwire-key-transparency-server,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T03:59:37.001155Z,targa,0.1.0,0,0,https://github.com/targaxyz/targa-rs,"The Targa toolkit against spam, scams and abuse in one dependency: disguised text, off-platform contacts, hidden links, look-alike names, QR codes and scam profiles, for chat apps, dating apps, job b…"
+2026-12-11T04:03:03.621565Z,aimer_shortcut,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_shortcut, a part of the Aimer UI framework."
+2026-12-11T04:03:04.492698Z,emu198x-machine-sinclair-zx-spectrum-issue5-6c001e7,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue5-6c001e7 board owner with RAM population profiles
+2026-12-11T04:03:44.243757Z,huawei-cloud-api-definitions-CodeArtsModeling,0.1.20261210,0,0,https://github.com/mingyang91/huawei-cloud-api-definitions,"Huawei Cloud API definitions, generated from OpenAPI spec"
+2026-12-11T04:08:22.43096Z,inzibat,0.1.0,0,0,https://github.com/lynicis/inzibat-rs,A lightweight HTTP mock server for microservices testing and development
+2026-12-11T04:08:32.455623Z,st2110,0.1.0,0,0,https://github.com/ignition-is-go/st2110-rs,"Standards-level SMPTE ST 2110 timing, video, shaping, and backend contracts"
+2026-12-11T04:08:36.39443Z,st2110-linux,0.1.0,0,0,https://github.com/ignition-is-go/st2110-rs,Raw Linux backend for the st2110 crate
+2026-12-11T04:08:45.753322Z,lockwire-mailproxy-app,0.0.0,0,0,https://github.com/lockwire-org/placeholder,Reserved for the LockWire framework (https://lockwire.org). Not yet released; this placeholder holds the name.
+2026-12-11T04:09:56.129485Z,pulse-color,0.1.0,0,0,https://github.com/ignition-is-go/pulse-color,"Application-independent CPU color science, OCIO processors, and optional GPU shader generation"
+2026-12-11T04:10:10.424021Z,bench-metrics-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,"Criterion measurements beyond wall time, such as hardware counters and allocations"
+2026-12-11T04:11:41.293312Z,vivac-team-core,0.24.0,0,0,https://github.com/JAAvila-Of/vivac,"Shared team protocol of vivac: identifiers, signed request formats, registry and transport frames"
+2026-12-11T04:12:46.020259Z,vivac-team-client,0.24.0,0,0,https://github.com/JAAvila-Of/vivac,Client side of the vivac team transport: pinned TLS 1.3 and the session state machine
+2026-12-11T04:13:03.956452Z,aimer_std,26.0.0-alpha,0,0,https://github.com/aimer-rs/aimer,"aimer_std, a part of the Aimer UI framework."
+2026-12-11T04:13:11.840531Z,emu198x-machine-sinclair-zx-spectrum-issue6a,0.53.3,0,0,https://github.com/emu198x/sinclair-zx-spectrum,Fixed Sinclair ZX Spectrum issue6a board owner with RAM population profiles
+2026-12-11T04:14:43.265068Z,repost,0.1.0,0,0,https://github.com/repost-rs/repost,A small publishing network with paywalls and first-touch referrals
+2026-12-11T04:16:43.585828Z,gpui-scheduler-gpui-unofficial,2.3.0,0,0,https://github.com/gpui-archipelago/gpui-unofficial,Task executors and the deterministic test scheduler used by GPUI
