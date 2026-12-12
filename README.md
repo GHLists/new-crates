@@ -8,59 +8,74 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 13:20 UTC
+## Latest list — 2026-12-12 14:18 UTC
 
-New crates published between 2026-12-12 12:19 UTC and 2026-12-12 13:20 UTC.
+New crates published between 2026-12-12 13:20 UTC and 2026-12-12 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T13-20-34-311216Z.csv)
+[Full CSV](data/new-crates-2026-12-12T14-18-31-552198Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 12:21:50 | [hekma-host](https://crates.io/crates/hekma-host) | 0.1.0 | 0 | Hekma long-running Service Host; drives the engine as a supervised, signal-awar… |
-| 2026-12-12 12:24:41 | [malh-skills-cli](https://crates.io/crates/malh-skills-cli) | 0.2.0 | 0 | Declarative agent skill installer (.agents/store/<reponame>/<skill> -> .agents/… |
-| 2026-12-12 12:25:14 | [stunt-core](https://crates.io/crates/stunt-core) | 0.6.0 | 0 | Configuration model for Stunt: roots, references and masking rules |
-| 2026-12-12 12:25:27 | [laravel-rust-mail-css-inliner-core](https://crates.io/crates/laravel-rust-mail-css-inliner-core) | 0.1.0 | 0 | Rust port of fedeisas/laravel-mail-css-inliner: framework-free HTML email CSS i… |
-| 2026-12-12 12:25:30 | [laravel-rust-mail-css-inliner](https://crates.io/crates/laravel-rust-mail-css-inliner) | 0.1.0 | 0 | Rust port of fedeisas/laravel-mail-css-inliner: inline CSS from style blocks an… |
-| 2026-12-12 12:26:52 | [reman-es-core](https://crates.io/crates/reman-es-core) | 0.1.0 | 0 | The traits of an ecosystem: package discovery, versioning and task defaults, wi… |
-| 2026-12-12 12:26:53 | [reman-host-core](https://crates.io/crates/reman-host-core) | 0.1.0 | 0 | The trait of a host publishing releases, and a host in memory for tests |
-| 2026-12-12 12:26:53 | [reman-vcs-core](https://crates.io/crates/reman-vcs-core) | 0.1.0 | 0 | The trait of version control, and version control in memory for tests |
-| 2026-12-12 12:29:21 | [hotpot-tui](https://crates.io/crates/hotpot-tui) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
-| 2026-12-12 12:29:44 | [typst-lens](https://crates.io/crates/typst-lens) | 0.1.0 | 0 | Deterministic layout preflight linter for Typst documents |
-| 2026-12-12 12:31:23 | [reman-es-dotnet](https://crates.io/crates/reman-es-dotnet) | 0.1.0 | 0 | .NET ecosystem: folders of MSBuild projects as packages, their versions, folder… |
-| 2026-12-12 12:32:20 | [cadmpeg-codec-xt](https://crates.io/crates/cadmpeg-codec-xt) | 0.7.5 | 0 | Decode and write standalone Parasolid transmit files (.x_b). |
-| 2026-12-12 12:33:44 | [cedulon-verify](https://crates.io/crates/cedulon-verify) | 0.1.0 | 0 | Independent verifiers for Cedulon spend receipts, epoch checkpoints and hybrid-… |
-| 2026-12-12 12:35:13 | [stunt-subset](https://crates.io/crates/stunt-subset) | 0.6.0 | 0 | Referentially complete, masked database subsets for Stunt |
-| 2026-12-12 12:38:28 | [spottor](https://crates.io/crates/spottor) | 0.1.0 | 0 | Keeps a software spec in a controlled language beside the code, checks it, and… |
-| 2026-12-12 12:39:36 | [hotpot-sim](https://crates.io/crates/hotpot-sim) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
-| 2026-12-12 12:41:40 | [reman-es-rust](https://crates.io/crates/reman-es-rust) | 0.1.0 | 0 | The Rust ecosystem: Cargo.toml packages, their versions, references through .ca… |
-| 2026-12-12 12:43:27 | [alacer-editor](https://crates.io/crates/alacer-editor) | 0.1.0 | 0 | Host-agnostic text editor kernel: buffer, selection, grapheme motion, vim sessi… |
-| 2026-12-12 12:45:16 | [stunt-cert](https://crates.io/crates/stunt-cert) | 0.6.0 | 0 | Proof certificate for Stunt copies: integrity, leaks, unmasked personal data, k… |
-| 2026-12-12 12:47:52 | [reallyme-mcp-kit](https://crates.io/crates/reallyme-mcp-kit) | 0.5.3 | 0 | Streamable HTTP transport for Model Context Protocol endpoints |
-| 2026-12-12 12:47:55 | [lcs-core](https://crates.io/crates/lcs-core) | 0.3.0 | 0 | Canonical course schedule intermediate representation for LibCourseSchedule |
-| 2026-12-12 12:47:57 | [lcs-codec-classisland](https://crates.io/crates/lcs-codec-classisland) | 0.3.0 | 0 | LibCourseSchedule classisland codec |
-| 2026-12-12 12:47:58 | [lcs-codec-classwidgets](https://crates.io/crates/lcs-codec-classwidgets) | 0.3.0 | 0 | LibCourseSchedule classwidgets codec |
-| 2026-12-12 12:47:59 | [lcs-codec-cses](https://crates.io/crates/lcs-codec-cses) | 0.3.0 | 0 | LibCourseSchedule cses codec |
-| 2026-12-12 12:48:01 | [lcs-codec-ics](https://crates.io/crates/lcs-codec-ics) | 0.3.0 | 0 | LibCourseSchedule ics codec |
-| 2026-12-12 12:51:03 | [diving-model](https://crates.io/crates/diving-model) | 0.14.0 | 0 | Pure, wasm32-compatible data models, diffing, recommendations, and Markdown ren… |
-| 2026-12-12 12:51:18 | [reman-es-typescript](https://crates.io/crates/reman-es-typescript) | 0.1.0 | 0 | The TypeScript ecosystem: package.json packages, their versions and the default… |
-| 2026-12-12 12:52:28 | [huemn](https://crates.io/crates/huemn) | 0.1.0 | 0 | Async Rust client for the Huemn face detection, comparison and collection searc… |
-| 2026-12-12 12:55:18 | [alacer-highlight](https://crates.io/crates/alacer-highlight) | 0.1.0 | 0 | Syntax highlighting by byte range, with syntect and optional tree-sitter engines |
-| 2026-12-12 12:55:36 | [stunt-cli](https://crates.io/crates/stunt-cli) | 0.6.0 | 0 | Stunt: production-shaped data, without production data |
-| 2026-12-12 12:58:14 | [lcs-codec-nexio](https://crates.io/crates/lcs-codec-nexio) | 0.3.0 | 0 | LibCourseSchedule nexio codec |
-| 2026-12-12 13:01:05 | [tanzanite-cargo](https://crates.io/crates/tanzanite-cargo) | 0.1.0 | 0 | Cargo workspace discovery, binary selection, and builds for Tanzanite |
-| 2026-12-12 13:01:06 | [tanzanite-core](https://crates.io/crates/tanzanite-core) | 0.1.0 | 0 | Resource models, endpoints, and session types for Tanzanite |
-| 2026-12-12 13:01:08 | [tanzanite-cli](https://crates.io/crates/tanzanite-cli) | 0.1.0 | 0 | Run a Tanzanite AppHost, inspect local services, and stream their logs |
-| 2026-12-12 13:01:09 | [tanzanite-dcp](https://crates.io/crates/tanzanite-dcp) | 0.1.0 | 0 | Microsoft Developer Control Plane client and session management for Tanzanite |
-| 2026-12-12 13:01:10 | [tanzanite-apphost](https://crates.io/crates/tanzanite-apphost) | 0.1.0 | 0 | Rust SDK for defining and running local processes and containers in a Tanzanite… |
-| 2026-12-12 13:01:13 | [ironside](https://crates.io/crates/ironside) | 0.0.1 | 0 | Ironside UI framework — Rust-first cross-platform UI (name reservation) |
-| 2026-12-12 13:01:20 | [reman-host-github](https://crates.io/crates/reman-host-github) | 0.1.0 | 0 | GitHub releases, through octocrab |
-| 2026-12-12 13:02:24 | [xeps3d](https://crates.io/crates/xeps3d) | 0.1.0 | 0 | xeps3D — 依赖 xeps 的极简 3D 扩展：软件光栅 + 场景图 + 相机 + 碰撞 |
-| 2026-12-12 13:06:34 | [diving-ui](https://crates.io/crates/diving-ui) | 0.14.0 | 0 | Unified Native Shell (NSH) UI library for Diving Desktop, Web, and TUI. |
-| 2026-12-12 13:08:19 | [lcs-codec-shiguang](https://crates.io/crates/lcs-codec-shiguang) | 0.3.0 | 0 | LibCourseSchedule shiguang codec |
-| 2026-12-12 13:11:17 | [tanzanite-rust](https://crates.io/crates/tanzanite-rust) | 0.1.0 | 0 | Build and run Rust services from Cargo projects in a Tanzanite AppHost |
-| 2026-12-12 13:11:33 | [reman-pm-core](https://crates.io/crates/reman-pm-core) | 0.1.0 | 0 | The traits of a package manager: workspaces, lock files, registry versions and… |
-| 2026-12-12 13:18:23 | [lcs-codec-hyperschedule](https://crates.io/crates/lcs-codec-hyperschedule) | 0.3.0 | 0 | LibCourseSchedule hyperschedule codec |
-| 2026-12-12 13:18:53 | [pqtandem](https://crates.io/crates/pqtandem) | 0.2.0 | 0 | Catalog post-quantum algorithms and test signature and KEM interoperability wit… |
+| 2026-12-12 13:21:28 | [reman-core](https://crates.io/crates/reman-core) | 0.1.0 | 0 | Release manager of a repository: projects, versions, change files, changelogs,… |
+| 2026-12-12 13:21:37 | [rpmalloc-rs](https://crates.io/crates/rpmalloc-rs) | 0.1.0 | 0 | A no_std Rust port of rpmalloc, a lock free thread caching memory allocator, wi… |
+| 2026-12-12 13:22:27 | [holobiont](https://crates.io/crates/holobiont) | 0.0.0 | 0 | A self-hosted workspace where AI agents and humans work as one team (name reser… |
+| 2026-12-12 13:26:10 | [ezstat](https://crates.io/crates/ezstat) | 0.1.0 | 0 | Tiny client for EzStat (https://ezstat.dev): record counts and values, read sta… |
+| 2026-12-12 13:28:30 | [lcs-codec-wakeup](https://crates.io/crates/lcs-codec-wakeup) | 0.3.0 | 0 | LibCourseSchedule wakeup codec |
+| 2026-12-12 13:29:26 | [pqsee](https://crates.io/crates/pqsee) | 0.2.0 | 0 | Measure post-quantum cryptography adoption in packet captures, live network tra… |
+| 2026-12-12 13:29:50 | [uncopy-core](https://crates.io/crates/uncopy-core) | 0.6.0-alpha.3 | 0 | Read-only media deduplication, visual excerpt matching and timeline comparison |
+| 2026-12-12 13:30:17 | [uncopy](https://crates.io/crates/uncopy) | 0.6.0-alpha.3 | 0 | Find duplicate media files, re-encoded videos and shared footage |
+| 2026-12-12 13:31:16 | [reman-pm-cargo](https://crates.io/crates/reman-pm-cargo) | 0.1.0 | 0 | Cargo: workspaces, Cargo.lock, crates.io versions and cargo update |
+| 2026-12-12 13:31:41 | [aicoder-approval](https://crates.io/crates/aicoder-approval) | 0.1.0 | 0 | Verify phone-signed approvals relayed by AICoder (aicoder-relay-v1) and publish… |
+| 2026-12-12 13:33:42 | [banlite](https://crates.io/crates/banlite) | 0.1.0 | 0 | Géocodeur et géocodeur inverse pour la Base Adresse Nationale (BAN), compatible… |
+| 2026-12-12 13:34:43 | [mauvewyrm](https://crates.io/crates/mauvewyrm) | 0.1.0 | 0 | Cross-platform client for the Redragon K681 keyboard: key mapping, macros, RGB/… |
+| 2026-12-12 13:35:11 | [mulciber-app](https://crates.io/crates/mulciber-app) | 0.1.0 | 0 | Window, graphics and fixed-step application lifecycle for Mulciber games |
+| 2026-12-12 13:36:15 | [eayui-core](https://crates.io/crates/eayui-core) | 0.13.1 | 0 | Pure Rust GPU-accelerated UI engine (wgpu 5-mode WGSL SDF, taffy Flexbox, cosmi… |
+| 2026-12-12 13:36:17 | [eayui-macros](https://crates.io/crates/eayui-macros) | 0.13.1 | 0 | Flutter-style `ui!` declarative widget macro for eayui. |
+| 2026-12-12 13:36:20 | [eayui-components](https://crates.io/crates/eayui-components) | 0.13.1 | 0 | 106 Pure Rust GPU UI components and industrial monochrome design system built o… |
+| 2026-12-12 13:38:31 | [lcs-codec-starlink](https://crates.io/crates/lcs-codec-starlink) | 0.3.0 | 0 | LibCourseSchedule starlink codec |
+| 2026-12-12 13:39:26 | [ksef-rs](https://crates.io/crates/ksef-rs) | 1.0.0 | 0 | Async Rust client for KSeF 2.0 - the Polish National e-Invoice System (Krajowy… |
+| 2026-12-12 13:41:11 | [reman-pm-dotnet](https://crates.io/crates/reman-pm-dotnet) | 0.1.0 | 0 | The dotnet CLI: workspaces of MSBuild projects and local tools |
+| 2026-12-12 13:41:44 | [tanzanite](https://crates.io/crates/tanzanite) | 0.2.0 | 0 | Build Tanzanite application models and extend them with new resources |
+| 2026-12-12 13:41:47 | [tanzanite-host](https://crates.io/crates/tanzanite-host) | 0.2.0 | 0 | Run local processes and containers with the Tanzanite Host and Microsoft DCP |
+| 2026-12-12 13:41:47 | [tanzanite-javascript](https://crates.io/crates/tanzanite-javascript) | 0.2.0 | 0 | Run Node.js apps and package scripts in a Tanzanite Host |
+| 2026-12-12 13:41:51 | [bezel-gpui-bench-metrics](https://crates.io/crates/bezel-gpui-bench-metrics) | 0.4.0+gpui.cb5490 | 0 | Criterion measurements beyond wall time, such as hardware counters and allocati… |
+| 2026-12-12 13:41:59 | [bezel-gpui-derive-refineable](https://crates.io/crates/bezel-gpui-derive-refineable) | 0.4.0+gpui.cb5490 | 0 | A derive macro for creating refinement types in Rust |
+| 2026-12-12 13:42:11 | [bezel-gpui-http-client](https://crates.io/crates/bezel-gpui-http-client) | 0.4.0+gpui.cb5490 | 0 | A HTTP client library for Zed and GPUI |
+| 2026-12-12 13:42:31 | [bezel-gpui-scheduler](https://crates.io/crates/bezel-gpui-scheduler) | 0.4.0+gpui.cb5490 | 0 | Task executors and the deterministic test scheduler used by GPUI |
+| 2026-12-12 13:42:48 | [bezel-gpui-sum-tree](https://crates.io/crates/bezel-gpui-sum-tree) | 0.4.0+gpui.cb5490 | 0 | A sum tree data structure, a concurrency-friendly B-tree |
+| 2026-12-12 13:45:39 | [bald-wasm-definition-cache](https://crates.io/crates/bald-wasm-definition-cache) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 13:45:49 | [bald-wasm-variants](https://crates.io/crates/bald-wasm-variants) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 13:47:58 | [ewe_apple_observer_sources](https://crates.io/crates/ewe_apple_observer_sources) | 0.1.0 | 0 | Canonical Swift sources for Apple test observers. |
+| 2026-12-12 13:48:23 | [foundation_gcp_kms_types](https://crates.io/crates/foundation_gcp_kms_types) | 0.0.1 | 0 | Generated Google Cloud Key Management Service API types |
+| 2026-12-12 13:48:40 | [lcs-codec-classtable](https://crates.io/crates/lcs-codec-classtable) | 0.3.0 | 0 | LibCourseSchedule classtable codec |
+| 2026-12-12 13:48:53 | [foundation_sandbox_release](https://crates.io/crates/foundation_sandbox_release) | 0.1.0 | 0 | Release catalog types for sandbox guests and kernels |
+| 2026-12-12 13:50:15 | [refmd-plugin-sdk](https://crates.io/crates/refmd-plugin-sdk) | 0.1.0 | 0 | Rust SDK for writing RefMD Micro-WASI WebAssembly plugins |
+| 2026-12-12 13:50:28 | [bald-lto-comdat](https://crates.io/crates/bald-lto-comdat) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 13:50:40 | [bald-test-support-eh-frame](https://crates.io/crates/bald-test-support-eh-frame) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 13:51:11 | [reman-pm-npm](https://crates.io/crates/reman-pm-npm) | 0.1.0 | 0 | npm: package.json workspaces, package-lock.json versions and package scripts |
+| 2026-12-12 13:51:18 | [tanzanite-python](https://crates.io/crates/tanzanite-python) | 0.2.0 | 0 | Run Python scripts and modules in a Tanzanite Host |
+| 2026-12-12 13:52:22 | [bald-layout-bin-merge-grouped](https://crates.io/crates/bald-layout-bin-merge-grouped) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 13:53:01 | [rustcanvas-sheet](https://crates.io/crates/rustcanvas-sheet) | 0.1.0 | 0 | Bottom sheets with detents, drag to dismiss and a second sheet stacked or float… |
+| 2026-12-12 13:53:22 | [gguard](https://crates.io/crates/gguard) | 0.0.0 | 0 | GlobiGuard Agent (gguard). Name reserved; the first release is in preparation. |
+| 2026-12-12 13:54:31 | [bald-layout-segments](https://crates.io/crates/bald-layout-segments) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 13:58:42 | [lcs-codec-bandclass](https://crates.io/crates/lcs-codec-bandclass) | 0.3.0 | 0 | LibCourseSchedule bandclass codec |
+| 2026-12-12 13:59:11 | [unfold-core](https://crates.io/crates/unfold-core) | 0.1.0 | 0 | Unfold arbitrage-free probability distributions, forwards, and pricing manifold… |
+| 2026-12-12 14:00:04 | [bald-layout-script-phdr](https://crates.io/crates/bald-layout-script-phdr) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 14:00:23 | [bezel-gpui-refineable](https://crates.io/crates/bezel-gpui-refineable) | 0.4.0+gpui.cb5490 | 0 | A macro for creating 'refinement' types that can be used to partially initializ… |
+| 2026-12-12 14:01:10 | [opentide-spec](https://crates.io/crates/opentide-spec) | 1.3.0 | 0 | opentide engine component: the ghost specifications and lemmas opentide's Verus… |
+| 2026-12-12 14:01:15 | [reman-pm-pnpm](https://crates.io/crates/reman-pm-pnpm) | 0.1.0 | 0 | pnpm: workspaces, pnpm-lock.yaml and package scripts |
+| 2026-12-12 14:01:16 | [tanzanite-pnpm](https://crates.io/crates/tanzanite-pnpm) | 0.2.0 | 0 | Run pnpm workspace scripts and commands in a Tanzanite Host |
+| 2026-12-12 14:02:42 | [bezel-gpui-platform-apple](https://crates.io/crates/bezel-gpui-platform-apple) | 0.4.0+gpui.cb5490 | 0 | Metal rendering, task dispatch and system services shared by GPUI's Apple backe… |
+| 2026-12-12 14:02:55 | [panoptes-dash-protocol](https://crates.io/crates/panoptes-dash-protocol) | 0.1.0 | 0 | Protocol types and 3rd-party plugin SDK for the Panoptes multi-agent CLI sessio… |
+| 2026-12-12 14:03:29 | [panoptes-dash-core](https://crates.io/crates/panoptes-dash-core) | 0.1.0 | 0 | Core multi-agent session monitoring engine, adapters, plugin host, and terminal… |
+| 2026-12-12 14:04:00 | [panoptes-dash-providers](https://crates.io/crates/panoptes-dash-providers) | 0.1.0 | 0 | Built-in coding agent providers for Panoptes |
+| 2026-12-12 14:04:43 | [panoptes-dash](https://crates.io/crates/panoptes-dash) | 0.1.0 | 0 | Panoptes — real-time multi-agent CLI session monitoring dashboard |
+| 2026-12-12 14:08:48 | [lcs-codec-varclass](https://crates.io/crates/lcs-codec-varclass) | 0.3.0 | 0 | LibCourseSchedule varclass codec |
+| 2026-12-12 14:09:59 | [bald-bumpalloc-classes](https://crates.io/crates/bald-bumpalloc-classes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 14:10:02 | [bezel-gpui-renderer-d3d11](https://crates.io/crates/bezel-gpui-renderer-d3d11) | 0.4.0+gpui.cb5490 | 0 | A Direct3D 11 renderer for GPUI |
+| 2026-12-12 14:11:12 | [reman-test-support](https://crates.io/crates/reman-test-support) | 0.1.0 | 0 | Repositories in temporary folders, with version control and a host in memory, f… |
+| 2026-12-12 14:11:17 | [tanzanite-bun](https://crates.io/crates/tanzanite-bun) | 0.2.0 | 0 | Run Bun scripts and executables in a Tanzanite Host |
+| 2026-12-12 14:12:52 | [briny-env](https://crates.io/crates/briny-env) | 0.1.0 | 0 | Primitive build-time environment management. |
 
 ## Data source
 

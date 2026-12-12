@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T13:21:28.002018Z,reman-core,0.1.0,0,0,https://github.com/ayecue/reman,"Release manager of a repository: projects, versions, change files, changelogs, releases, lints and tests"
+2026-12-12T13:21:37.570501Z,rpmalloc-rs,0.1.0,0,0,https://github.com/equalent/rpmalloc-rs,"A no_std Rust port of rpmalloc, a lock free thread caching memory allocator, with pluggable memory backends"
+2026-12-12T13:22:27.424302Z,holobiont,0.0.0,0,0,https://github.com/hohseyuh/holobiont,A self-hosted workspace where AI agents and humans work as one team (name reserved; under development)
+2026-12-12T13:26:10.981408Z,ezstat,0.1.0,0,0,https://github.com/clira-dev/ezstat-rs,"Tiny client for EzStat (https://ezstat.dev): record counts and values, read stats. StatHat-compatible metrics."
+2026-12-12T13:28:30.445877Z,lcs-codec-wakeup,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule wakeup codec
+2026-12-12T13:29:26.528472Z,pqsee,0.2.0,0,0,https://github.com/ncsa/pqsee,"Measure post-quantum cryptography adoption in packet captures, live network traffic, and Zeek logs"
+2026-12-12T13:29:50.797678Z,uncopy-core,0.6.0-alpha.3,0,0,https://github.com/uberfap/uncopy,"Read-only media deduplication, visual excerpt matching and timeline comparison"
+2026-12-12T13:30:17.51985Z,uncopy,0.6.0-alpha.3,0,0,https://github.com/uberfap/uncopy,"Find duplicate media files, re-encoded videos and shared footage"
+2026-12-12T13:31:16.774762Z,reman-pm-cargo,0.1.0,0,0,https://github.com/ayecue/reman,"Cargo: workspaces, Cargo.lock, crates.io versions and cargo update"
+2026-12-12T13:31:41.857025Z,aicoder-approval,0.1.0,0,0,https://github.com/bkywksj/aicoder-approval,Verify phone-signed approvals relayed by AICoder (aicoder-relay-v1) and publish the local relay registry file
+2026-12-12T13:33:42.365969Z,banlite,0.1.0,0,0,https://github.com/DoFabien/banlite,"Géocodeur et géocodeur inverse pour la Base Adresse Nationale (BAN), compatible avec l'API d'addok. Fast geocoder for French addresses."
+2026-12-12T13:34:43.22502Z,mauvewyrm,0.1.0,0,0,https://forgejo.lan/youssefadly237/mauvewyrm,"Cross-platform client for the Redragon K681 keyboard: key mapping, macros, RGB/effects and music-reactive lighting"
+2026-12-12T13:35:11.523476Z,mulciber-app,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Window, graphics and fixed-step application lifecycle for Mulciber games"
+2026-12-12T13:36:15.562135Z,eayui-core,0.13.1,0,0,https://github.com/Eay-Core/eayui,"Pure Rust GPU-accelerated UI engine (wgpu 5-mode WGSL SDF, taffy Flexbox, cosmic-text) for native desktop and WebAssembly."
+2026-12-12T13:36:17.267155Z,eayui-macros,0.13.1,0,0,https://github.com/Eay-Core/eayui,Flutter-style `ui!` declarative widget macro for eayui.
+2026-12-12T13:36:20.067083Z,eayui-components,0.13.1,0,0,https://github.com/Eay-Core/eayui,106 Pure Rust GPU UI components and industrial monochrome design system built on eayui-core.
+2026-12-12T13:38:31.912713Z,lcs-codec-starlink,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule starlink codec
+2026-12-12T13:39:26.493422Z,ksef-rs,1.0.0,0,0,https://github.com/bieli/ksef-rs,Async Rust client for KSeF 2.0 - the Polish National e-Invoice System (Krajowy System e-Faktur) run by the Ministry of Finance
+2026-12-12T13:41:11.981845Z,reman-pm-dotnet,0.1.0,0,0,https://github.com/ayecue/reman,The dotnet CLI: workspaces of MSBuild projects and local tools
+2026-12-12T13:41:44.399485Z,tanzanite,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Build Tanzanite application models and extend them with new resources
+2026-12-12T13:41:47.29336Z,tanzanite-host,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run local processes and containers with the Tanzanite Host and Microsoft DCP
+2026-12-12T13:41:47.730402Z,tanzanite-javascript,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run Node.js apps and package scripts in a Tanzanite Host
+2026-12-12T13:41:51.338975Z,bezel-gpui-bench-metrics,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,"Criterion measurements beyond wall time, such as hardware counters and allocations"
+2026-12-12T13:41:59.968648Z,bezel-gpui-derive-refineable,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,A derive macro for creating refinement types in Rust
+2026-12-12T13:42:11.147091Z,bezel-gpui-http-client,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,A HTTP client library for Zed and GPUI
+2026-12-12T13:42:31.234197Z,bezel-gpui-scheduler,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,Task executors and the deterministic test scheduler used by GPUI
+2026-12-12T13:42:48.437009Z,bezel-gpui-sum-tree,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,"A sum tree data structure, a concurrency-friendly B-tree"
+2026-12-12T13:45:39.978345Z,bald-wasm-definition-cache,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T13:45:49.802923Z,bald-wasm-variants,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T13:47:58.448585Z,ewe_apple_observer_sources,0.1.0,0,0,https://github.com/ewe-studios/ewe_platform,Canonical Swift sources for Apple test observers.
+2026-12-12T13:48:23.496653Z,foundation_gcp_kms_types,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Generated Google Cloud Key Management Service API types
+2026-12-12T13:48:40.441728Z,lcs-codec-classtable,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule classtable codec
+2026-12-12T13:48:53.671658Z,foundation_sandbox_release,0.1.0,0,0,https://github.com/ewe-studios/ewe_platform,Release catalog types for sandbox guests and kernels
+2026-12-12T13:50:15.67907Z,refmd-plugin-sdk,0.1.0,0,0,https://github.com/refmdio/refmd,Rust SDK for writing RefMD Micro-WASI WebAssembly plugins
+2026-12-12T13:50:28.465019Z,bald-lto-comdat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T13:50:40.229754Z,bald-test-support-eh-frame,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T13:51:11.891373Z,reman-pm-npm,0.1.0,0,0,https://github.com/ayecue/reman,"npm: package.json workspaces, package-lock.json versions and package scripts"
+2026-12-12T13:51:18.526944Z,tanzanite-python,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run Python scripts and modules in a Tanzanite Host
+2026-12-12T13:52:22.17994Z,bald-layout-bin-merge-grouped,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T13:53:01.267795Z,rustcanvas-sheet,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-sheet,"Bottom sheets with detents, drag to dismiss and a second sheet stacked or floating over the first, for rustcanvas apps"
+2026-12-12T13:53:22.621656Z,gguard,0.0.0,0,0,,GlobiGuard Agent (gguard). Name reserved; the first release is in preparation.
+2026-12-12T13:54:31.674161Z,bald-layout-segments,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T13:58:42.300377Z,lcs-codec-bandclass,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule bandclass codec
+2026-12-12T13:59:11.55472Z,unfold-core,0.1.0,0,0,https://github.com/everett-labs/unfold,"Unfold arbitrage-free probability distributions, forwards, and pricing manifolds from raw option bid/ask quotes."
+2026-12-12T14:00:04.862526Z,bald-layout-script-phdr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T14:00:23.456741Z,bezel-gpui-refineable,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,A macro for creating 'refinement' types that can be used to partially initialize or mutate a complex struct
+2026-12-12T14:01:10.933644Z,opentide-spec,1.3.0,0,0,https://github.com/opentidehq/opentide,"opentide engine component: the ghost specifications and lemmas opentide's Verus proofs share (UTF-8 and UTF-16 lengths, splices, sorted spans); a normal build erases them. Internal: depend on the ope…"
+2026-12-12T14:01:15.041348Z,reman-pm-pnpm,0.1.0,0,0,https://github.com/ayecue/reman,"pnpm: workspaces, pnpm-lock.yaml and package scripts"
+2026-12-12T14:01:16.049275Z,tanzanite-pnpm,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run pnpm workspace scripts and commands in a Tanzanite Host
+2026-12-12T14:02:42.538112Z,bezel-gpui-platform-apple,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,"Metal rendering, task dispatch and system services shared by GPUI's Apple backends"
+2026-12-12T14:02:55.239507Z,panoptes-dash-protocol,0.1.0,0,0,https://github.com/benmoriceau/panoptes,Protocol types and 3rd-party plugin SDK for the Panoptes multi-agent CLI session dashboard
+2026-12-12T14:03:29.348291Z,panoptes-dash-core,0.1.0,0,0,https://github.com/benmoriceau/panoptes,"Core multi-agent session monitoring engine, adapters, plugin host, and terminal integration for Panoptes"
+2026-12-12T14:04:00.444153Z,panoptes-dash-providers,0.1.0,0,0,https://github.com/benmoriceau/panoptes,Built-in coding agent providers for Panoptes
+2026-12-12T14:04:43.921975Z,panoptes-dash,0.1.0,0,0,https://github.com/benmoriceau/panoptes,Panoptes — real-time multi-agent CLI session monitoring dashboard
+2026-12-12T14:08:48.865427Z,lcs-codec-varclass,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule varclass codec
+2026-12-12T14:09:59.85735Z,bald-bumpalloc-classes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T14:10:02.339701Z,bezel-gpui-renderer-d3d11,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,A Direct3D 11 renderer for GPUI
+2026-12-12T14:11:12.533864Z,reman-test-support,0.1.0,0,0,https://github.com/ayecue/reman,"Repositories in temporary folders, with version control and a host in memory, for reman's tests"
+2026-12-12T14:11:17.626628Z,tanzanite-bun,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run Bun scripts and executables in a Tanzanite Host
+2026-12-12T14:12:52.900374Z,briny-env,0.1.0,0,0,https://github.com/bobbothe2nd/briny-env,Primitive build-time environment management.
