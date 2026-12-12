@@ -8,51 +8,59 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 11:18 UTC
+## Latest list — 2026-12-12 12:19 UTC
 
-New crates published between 2026-12-12 10:22 UTC and 2026-12-12 11:18 UTC.
+New crates published between 2026-12-12 11:18 UTC and 2026-12-12 12:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T11-18-31-855026Z.csv)
+[Full CSV](data/new-crates-2026-12-12T12-19-46-680576Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 10:23:28 | [tabellica](https://crates.io/crates/tabellica) | 0.4.0 | 0 | Tabellica: a desktop editor for tabular data with SQL |
-| 2026-12-12 10:26:55 | [trend-term](https://crates.io/crates/trend-term) | 0.1.0 | 0 | Optional terminal session for TRend: raw mode, the alternate screen, size and r… |
-| 2026-12-12 10:29:06 | [rolling-plz-core](https://crates.io/crates/rolling-plz-core) | 0.1.0 | 0 | Release planning for rolling-plz, a release-plz fork that shares one version se… |
-| 2026-12-12 10:29:08 | [rolling-plz](https://crates.io/crates/rolling-plz) | 0.1.0 | 0 | A release-plz fork for Rust workspaces: share one version sequence and publish… |
-| 2026-12-12 10:30:40 | [entype-macros](https://crates.io/crates/entype-macros) | 0.1.0 | 0 | The `#[entype]` attribute of the entype crate, and the proc macros behind its `… |
-| 2026-12-12 10:30:43 | [entype](https://crates.io/crates/entype) | 0.1.0 | 0 | Numbers known at compile time, at run time, or either: type-level base-eight na… |
-| 2026-12-12 10:31:29 | [typecast-binary-layout-ts](https://crates.io/crates/typecast-binary-layout-ts) | 0.1.0 | 0 | TypeScript code generation of typecast's binary-layout codecs for typedef decla… |
-| 2026-12-12 10:33:37 | [wind-acme](https://crates.io/crates/wind-acme) | 0.2.1 | 0 | ACME certificate management for wind |
-| 2026-12-12 10:33:38 | [wind-geodata](https://crates.io/crates/wind-geodata) | 0.2.1 | 0 | GeoSite/GeoIP data loader with rkyv zero-copy mmap support |
-| 2026-12-12 10:33:39 | [wind-rule](https://crates.io/crates/wind-rule) | 0.2.1 | 0 | Metacubex-style routing rule types, parsing and matching for wind (leaf crate;… |
-| 2026-12-12 10:33:39 | [wind-sniff](https://crates.io/crates/wind-sniff) | 0.2.1 | 0 | TLS ClientHello inspection and policy for proxied TCP streams |
-| 2026-12-12 10:33:42 | [wind-acl](https://crates.io/crates/wind-acl) | 0.2.1 | 0 | nftables-shaped intermediate representation and ACL routing engine for wind (se… |
-| 2026-12-12 10:37:53 | [rudof_microdata](https://crates.io/crates/rudof_microdata) | 0.3.48 | 0 | Extracts RDF from HTML microdata, following the W3C Microdata to RDF specificat… |
-| 2026-12-12 10:38:09 | [rudof_rdfa](https://crates.io/crates/rudof_rdfa) | 0.3.48 | 0 | Extracts RDF from RDFa in HTML documents, following RDFa Core 1.1 and HTML+RDFa… |
-| 2026-12-12 10:39:13 | [trend-media](https://crates.io/crates/trend-media) | 0.1.0 | 0 | Application-neutral media presentation primitives for TRend |
-| 2026-12-12 10:39:16 | [rudof_jsonld](https://crates.io/crates/rudof_jsonld) | 0.3.48 | 0 | Extracts RDF from the JSON-LD script elements of HTML documents, following the… |
-| 2026-12-12 10:39:59 | [wind-base](https://crates.io/crates/wind-base) | 0.2.1 | 0 | Direct, tunnel, load-balancing and loopback transports for Wind |
-| 2026-12-12 10:41:37 | [typecast-binary-ts](https://crates.io/crates/typecast-binary-ts) | 0.1.0 | 0 | TypeScript code generator of typecast's binary codec (typecast-binary) for type… |
-| 2026-12-12 10:41:44 | [docspec-xml](https://crates.io/crates/docspec-xml) | 2.0.0-rc.2 | 0 | XML error and decoding helpers shared by the DocSpec readers for XML-based form… |
-| 2026-12-12 10:45:06 | [duckdb-util](https://crates.io/crates/duckdb-util) | 0.1.0 | 0 | Zero-dependency, connection-agnostic DuckDB SQL and configuration utilities |
-| 2026-12-12 10:46:43 | [trend-ui](https://crates.io/crates/trend-ui) | 0.1.0 | 0 | Optional interface kit for TRend: layout, a theme, and widgets (lists, tables,… |
-| 2026-12-12 10:47:35 | [light-fw-css](https://crates.io/crates/light-fw-css) | 0.22.0 | 0 | Разбор CSS-подмножества для Light (селекторы, декларации, специфичность) |
-| 2026-12-12 10:49:12 | [canontree](https://crates.io/crates/canontree) | 0.1.0 | 0 | Turn scoped Markdown business contracts into a CI-verified state graph, stdio M… |
-| 2026-12-12 10:49:16 | [light-fw-icons](https://crates.io/crates/light-fw-icons) | 0.22.0 | 0 | Light FW Icons: <icon name="..." /> — 1001 монохромная иконка (SIL OFL 1.1 / CC… |
-| 2026-12-12 10:50:00 | [wind-dns](https://crates.io/crates/wind-dns) | 0.2.1 | 0 | DNS resolver for the wind proxy framework |
-| 2026-12-12 10:51:22 | [janusboot-core](https://crates.io/crates/janusboot-core) | 0.1.0 | 0 | Compose Linux systems for several CPU architectures and write them to one boota… |
-| 2026-12-12 10:51:26 | [duplex-ts](https://crates.io/crates/duplex-ts) | 0.1.0 | 0 | TypeScript protocol bindings with binary codecs, client and provider channels,… |
-| 2026-12-12 10:52:16 | [janusboot-helper](https://crates.io/crates/janusboot-helper) | 0.1.0 | 0 | Privileged helper that runs janus build steps for the janus GUI so the GUI itse… |
-| 2026-12-12 10:58:02 | [imagia](https://crates.io/crates/imagia) | 0.2.0 | 0 | Pure-Rust image decoding and encoding in one crate: every format behind its own… |
-| 2026-12-12 10:58:55 | [imagia-cli](https://crates.io/crates/imagia-cli) | 0.2.0 | 0 | Command line front end of imagia: convert, inspect, export to every format, rou… |
-| 2026-12-12 10:59:58 | [wind-naive](https://crates.io/crates/wind-naive) | 0.2.1 | 0 | Cronet-backed NaiveProxy outbound and UDP-over-TCP framing for Wind |
-| 2026-12-12 11:01:17 | [typecast-json-ts](https://crates.io/crates/typecast-json-ts) | 0.1.0 | 0 | TypeScript code generator of typecast's JSON codec (typecast-json) for typedef… |
-| 2026-12-12 11:09:33 | [trend-ui-media](https://crates.io/crates/trend-ui-media) | 0.1.0 | 0 | Thumbnails and render zones for trend-ui: pictures loaded in the background and… |
-| 2026-12-12 11:10:00 | [wind-quic](https://crates.io/crates/wind-quic) | 0.2.1 | 0 | Backend-agnostic QUIC abstraction unifying quinn and quiche for the wind proxy… |
-| 2026-12-12 11:11:35 | [typeport-generator-core](https://crates.io/crates/typeport-generator-core) | 0.1.0 | 0 | The language-independent part of typeport's code generation: the language trait… |
-| 2026-12-12 11:13:22 | [mlx-rt-chat](https://crates.io/crates/mlx-rt-chat) | 0.1.1 | 0 | Chat for an inference engine: a checkpoint's tokenizer and chat template render… |
-| 2026-12-12 11:13:25 | [mlx-rt-models](https://crates.io/crates/mlx-rt-models) | 0.1.1 | 0 | Language models on mlx-rt (Qwen3.5, Gemma 4 with its vision tower), one cargo f… |
+| 2026-12-12 11:19:58 | [wind-hysteria2](https://crates.io/crates/wind-hysteria2) | 0.2.1 | 0 | Hysteria 2 client outbound for Wind |
+| 2026-12-12 11:21:08 | [typeport-generator-cs](https://crates.io/crates/typeport-generator-cs) | 0.1.0 | 0 | The C# language of typeport's code generation: schema files with their codecs a… |
+| 2026-12-12 11:25:35 | [vtop2](https://crates.io/crates/vtop2) | 0.1.7 | 0 | Graphical activity monitor for the terminal, inspired by vtop |
+| 2026-12-12 11:28:40 | [product-os-code-fixer](https://crates.io/crates/product-os-code-fixer) | 0.0.1 | 0 | CLI to scan Rust crates for stubs and code-quality findings; report or suggest… |
+| 2026-12-12 11:31:35 | [typeport-generator-rs](https://crates.io/crates/typeport-generator-rs) | 0.1.0 | 0 | The Rust language of typeport's code generation: one module file per schema or… |
+| 2026-12-12 11:33:10 | [csv-cleaner-lite](https://crates.io/crates/csv-cleaner-lite) | 0.1.0 | 0 | Free lite CSV cleaner CLI: trims cells, drops empty rows, dedupes rows (free ti… |
+| 2026-12-12 11:34:44 | [mock-oidc-provider](https://crates.io/crates/mock-oidc-provider) | 0.1.1 | 0 | Stateless mock OpenID Connect provider for tests (TEST ONLY) |
+| 2026-12-12 11:38:25 | [orono-tiny](https://crates.io/crates/orono-tiny) | 0.1.1 | 0 | Independent Rust crate implementation of Orono Tiny Japanese vertical/horizonta… |
+| 2026-12-12 11:41:09 | [typeport-generator-ts](https://crates.io/crates/typeport-generator-ts) | 0.1.0 | 0 | The TypeScript language of typeport's code generation: schema modules with thei… |
+| 2026-12-12 11:41:19 | [deadwood4rust-core](https://crates.io/crates/deadwood4rust-core) | 0.0.1 | 0 | The judgement behind cargo-deadwood4rust: which public functions of a Rust work… |
+| 2026-12-12 11:41:22 | [cargo-deadwood4rust](https://crates.io/crates/cargo-deadwood4rust) | 0.0.1 | 0 | A cargo subcommand that finds the deadwood in a Rust workspace: public function… |
+| 2026-12-12 11:47:45 | [asof-contract](https://crates.io/crates/asof-contract) | 0.4.0 | 0 | Test effective-dated rules and retroactive changes in CI |
+| 2026-12-12 11:48:50 | [blastmap-core](https://crates.io/crates/blastmap-core) | 0.1.0 | 0 | Data model, provider catalogue, classification and blast-radius analysis for bl… |
+| 2026-12-12 11:49:58 | [blastmap-collect](https://crates.io/crates/blastmap-collect) | 0.1.0 | 0 | Network measurement for blastmap: DNS over HTTPS, IP-to-AS lookup and TLS issue… |
+| 2026-12-12 11:50:09 | [wordtrail-core](https://crates.io/crates/wordtrail-core) | 0.1.0 | 0 | Etymology relations from Wiktionary (wiktextract) entries: template parsing, te… |
+| 2026-12-12 11:50:32 | [blastmap](https://crates.io/crates/blastmap) | 0.1.0 | 0 | Measure which DNS, CDN, hosting and certificate providers the web depends on, a… |
+| 2026-12-12 11:51:30 | [typeport-cli](https://crates.io/crates/typeport-cli) | 0.1.0 | 0 | The `typeport` command, which records the versions of schema and protocol model… |
+| 2026-12-12 11:57:08 | [ala-arc](https://crates.io/crates/ala-arc) | 0.1.4 | 0 | A value lent to a fixed number of listeners, dropped when the last gives its sh… |
+| 2026-12-12 11:59:34 | [janusboot](https://crates.io/crates/janusboot) | 0.1.0 | 0 | Command-line tool (installs as `janus`) that builds one bootable medium for amd… |
+| 2026-12-12 12:00:17 | [wordtrail-store](https://crates.io/crates/wordtrail-store) | 0.1.0 | 0 | Builds and queries the wordtrail etymology graph in SQLite |
+| 2026-12-12 12:00:50 | [tui-aria](https://crates.io/crates/tui-aria) | 0.1.0 | 0 | Screen-reader accessibility for ratatui apps: labels, accessible widgets, and a… |
+| 2026-12-12 12:03:27 | [noctua-design-fonts](https://crates.io/crates/noctua-design-fonts) | 0.4.0 | 0 | The typefaces the Noctua design system's stylesheet asks for: the Latin faces,… |
+| 2026-12-12 12:03:41 | [noctua-design-fonts-jp](https://crates.io/crates/noctua-design-fonts-jp) | 0.4.0 | 0 | Noto Sans JP for the Noctua design system, cut into slices by unicode-range, em… |
+| 2026-12-12 12:03:56 | [noctua-design-fonts-kr](https://crates.io/crates/noctua-design-fonts-kr) | 0.4.0 | 0 | Noto Sans KR for the Noctua design system, cut into slices by unicode-range, em… |
+| 2026-12-12 12:04:03 | [mcp-reaper-core](https://crates.io/crates/mcp-reaper-core) | 0.1.0 | 0 | Zero-leak cross-platform Stdio MCP process supervisor, orphan reaper, and conne… |
+| 2026-12-12 12:04:09 | [noctua-design-fonts-sc](https://crates.io/crates/noctua-design-fonts-sc) | 0.4.0 | 0 | Noto Sans SC for the Noctua design system, cut into slices by unicode-range, em… |
+| 2026-12-12 12:04:11 | [portche](https://crates.io/crates/portche) | 0.1.0 | 0 | A Rust WebRTC and RTP media transport stack (RTP, RTCP, ICE, STUN, TURN, DTLS,… |
+| 2026-12-12 12:05:15 | [wordtrail](https://crates.io/crates/wordtrail) | 0.1.0 | 0 | Trace where words come from: a living etymology graph built from Wiktionary |
+| 2026-12-12 12:07:50 | [duckdb-cli-wrapper](https://crates.io/crates/duckdb-cli-wrapper) | 0.1.0 | 0 | Managed Rust session wrapper around an installed DuckDB CLI binary. |
+| 2026-12-12 12:07:51 | [duckdb-objclient](https://crates.io/crates/duckdb-objclient) | 0.1.0 | 0 | DuckDB Quack remote client library and CLI for duckdb-objserver. |
+| 2026-12-12 12:07:53 | [duckdb-objserver](https://crates.io/crates/duckdb-objserver) | 0.1.0 | 0 | Single-pod Kubernetes DuckDB server backed by duckdb_object_storage and quack. |
+| 2026-12-12 12:12:21 | [malh-mcp-cli](https://crates.io/crates/malh-mcp-cli) | 0.2.0 | 0 | Declarative MCP server manager (mcp-cli.toml) across coding-agent clients with… |
+| 2026-12-12 12:13:17 | [mulciber-record](https://crates.io/crates/mulciber-record) | 0.1.0 | 0 | Stepped and real-time video recording of game frames and audio through FFmpeg |
+| 2026-12-12 12:15:12 | [stunt-mask](https://crates.io/crates/stunt-mask) | 0.6.0 | 0 | Deterministic, format-preserving masking for Stunt |
+| 2026-12-12 12:15:14 | [review-loop](https://crates.io/crates/review-loop) | 0.0.0 | 0 | Work through the findings of AI review bots on pull requests (placeholder, firs… |
+| 2026-12-12 12:15:35 | [thermo-physics](https://crates.io/crates/thermo-physics) | 3.9.0 | 0 | Zero-dependency physical units, semiconductor physics, PDN/cooling, and hardwar… |
+| 2026-12-12 12:15:38 | [thermo-sim](https://crates.io/crates/thermo-sim) | 3.9.0 | 0 | Zero-dependency hardware-security, TVLA/CPA/SCA trace audit, multi-chiplet LLM,… |
+| 2026-12-12 12:15:40 | [thermo-formal](https://crates.io/crates/thermo-formal) | 3.9.0 | 0 | Zero-dependency Multi-PDK glitch-extended probing verifier (5nm/Sky130/IHP/ASAP… |
+| 2026-12-12 12:15:42 | [thermo-cli](https://crates.io/crates/thermo-cli) | 3.9.0 | 0 | Zero-dependency CLI for thermo_sim Multi-PDK glitch probing, VCD/oscilloscope T… |
+| 2026-12-12 12:15:44 | [hotpot](https://crates.io/crates/hotpot) | 0.0.0 | 0 | Placeholder for hotpot, a private peer-to-peer file sharing tool for groups. In… |
+| 2026-12-12 12:17:46 | [rustcanvas-motion](https://crates.io/crates/rustcanvas-motion) | 0.1.0 | 0 | Springs, easing curves and timed tweens as pure functions of a millisecond cloc… |
+| 2026-12-12 12:18:49 | [hotpot-core](https://crates.io/crates/hotpot-core) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
+| 2026-12-12 12:18:55 | [hotpot-wire](https://crates.io/crates/hotpot-wire) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
+| 2026-12-12 12:19:00 | [hotpot-api](https://crates.io/crates/hotpot-api) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
+| 2026-12-12 12:19:05 | [hotpot-engine](https://crates.io/crates/hotpot-engine) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
 
 ## Data source
 
