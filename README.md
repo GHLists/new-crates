@@ -8,67 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 10:22 UTC
+## Latest list — 2026-12-12 11:18 UTC
 
-New crates published between 2026-12-12 09:19 UTC and 2026-12-12 10:22 UTC.
+New crates published between 2026-12-12 10:22 UTC and 2026-12-12 11:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T10-22-26-490723Z.csv)
+[Full CSV](data/new-crates-2026-12-12T11-18-31-855026Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 09:21:00 | [roger-mcp](https://crates.io/crates/roger-mcp) | 0.1.0 | 0 | MCP server adapter for Roger-Wilco over stdio and loopback Streamable HTTP |
-| 2026-12-12 09:21:22 | [hydrolysis-glass](https://crates.io/crates/hydrolysis-glass) | 0.1.0 | 0 | Glass material widget theme for WaterUI Hydrolysis |
-| 2026-12-12 09:21:37 | [duplex-driver-web](https://crates.io/crates/duplex-driver-web) | 0.1.0 | 0 | Browser duplex-core driver over postMessage, with worker and relayed MessagePor… |
-| 2026-12-12 09:21:48 | [wind-tokio-quiche](https://crates.io/crates/wind-tokio-quiche) | 0.23.0-1 | 0 | Wind fork of tokio-quiche. Asynchronous wrapper around quiche |
-| 2026-12-12 09:22:24 | [emls-didwebvh](https://crates.io/crates/emls-didwebvh) | 0.1.0 | 0 | The did:webvh MLS credential (draft-atwood-mls-didwebvh-credential-01) for emls… |
-| 2026-12-12 09:22:50 | [winwatch-core](https://crates.io/crates/winwatch-core) | 0.1.1 | 0 | Core types, storage, parsing, disk growth, and protected-path rules for WinWatch |
-| 2026-12-12 09:23:57 | [winwatch-collector](https://crates.io/crates/winwatch-collector) | 0.1.1 | 0 | Windows download detection and disk timeline collector for WinWatch |
-| 2026-12-12 09:24:08 | [ohos-usb-manager-binding](https://crates.io/crates/ohos-usb-manager-binding) | 0.1.0 | 0 | Safe Rust bindings for the OpenHarmony USB Manager C API |
-| 2026-12-12 09:25:24 | [lodestone-resp](https://crates.io/crates/lodestone-resp) | 0.0.51 | 0 | Bounded RESP2/RESP3 compatibility adapter for Lodestone searchable state |
-| 2026-12-12 09:25:54 | [winwatch-desktop](https://crates.io/crates/winwatch-desktop) | 0.1.1 | 0 | Desktop UI and Tauri backend for WinWatch |
-| 2026-12-12 09:31:20 | [roger-wilco](https://crates.io/crates/roger-wilco) | 0.1.0 | 0 | Peer-to-peer Mail, content-addressed blobs, replicated groups, and single-winne… |
-| 2026-12-12 09:31:22 | [duplex-driver-websocket](https://crates.io/crates/duplex-driver-websocket) | 0.1.0 | 0 | Tokio WebSocket provider for duplex-core, with one transport per connection and… |
-| 2026-12-12 09:32:28 | [emls-semiprivate](https://crates.io/crates/emls-semiprivate) | 0.1.0 | 0 | SemiPrivateMessage wire format for emls (draft-mahy-mls-semiprivatemessage-08),… |
-| 2026-12-12 09:35:33 | [rustmon](https://crates.io/crates/rustmon) | 0.1.1 | 0 | Restart development processes when their source files change — a Rust rewrite o… |
-| 2026-12-12 09:37:24 | [trolldeploy-core](https://crates.io/crates/trolldeploy-core) | 0.3.1 | 0 | Core library for batch-installing the TrollStore helper on iOS devices over USB |
-| 2026-12-12 09:41:27 | [bald-pe-incr-memo](https://crates.io/crates/bald-pe-incr-memo) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 09:41:34 | [typecast-json-rs](https://crates.io/crates/typecast-json-rs) | 0.1.0 | 0 | Rust code generator of typecast's JSON codec for typedef declarations |
-| 2026-12-12 09:42:24 | [emls-zero-trust](https://crates.io/crates/emls-zero-trust) | 0.1.0 | 0 | Serverless zero-trust services for emls groups: commit-reveal and public key ru… |
-| 2026-12-12 09:42:35 | [trolldeploy-cli](https://crates.io/crates/trolldeploy-cli) | 0.3.1 | 0 | Command-line batch installer for the TrollStore helper on iOS devices |
-| 2026-12-12 09:45:29 | [bald-pe-incr-suffix-order](https://crates.io/crates/bald-pe-incr-suffix-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 09:47:23 | [ala-task-macros](https://crates.io/crates/ala-task-macros) | 0.1.3 | 0 | The macro of ala-task: #[task]. Use it through ala-task or ala. |
-| 2026-12-12 09:47:28 | [ala-task](https://crates.io/crates/ala-task) | 0.1.3 | 0 | A task: a short-lived graph that takes one message in and gives one message or… |
-| 2026-12-12 09:48:17 | [trolldeploy-gui](https://crates.io/crates/trolldeploy-gui) | 0.3.1 | 0 | Desktop GUI for installing the TrollStore helper on iOS devices |
-| 2026-12-12 09:48:28 | [irsync-proto](https://crates.io/crates/irsync-proto) | 0.1.0-beta.9 | 0 | The messages irsync's two ends send each other, and the content-defined chunkin… |
-| 2026-12-12 09:48:30 | [irsync-engine](https://crates.io/crates/irsync-engine) | 0.1.0-beta.9 | 0 | The irsync sync engine: sessions, network, planning, files and config |
-| 2026-12-12 09:48:31 | [pbwalk](https://crates.io/crates/pbwalk) | 0.1.0-beta.9 | 0 | Shows where the bytes go in a protobuf capture, field by field |
-| 2026-12-12 09:48:34 | [irsync-client](https://crates.io/crates/irsync-client) | 0.1.0-beta.9 | 0 | Starts the irsync engine as a client: connects to a server and runs a sync |
-| 2026-12-12 09:48:35 | [irsync-daemon](https://crates.io/crates/irsync-daemon) | 0.1.0-beta.9 | 0 | Starts the irsync engine as a server: the daemon, its access rules and server-s… |
-| 2026-12-12 09:51:38 | [typecast-termbase-rs](https://crates.io/crates/typecast-termbase-rs) | 0.1.0 | 0 | Rust code generator of typecast's termbase codec (typecast-termbase) for typede… |
-| 2026-12-12 09:56:09 | [lmacro](https://crates.io/crates/lmacro) | 0.1.2 | 0 | This is a silly little macro crate |
-| 2026-12-12 09:59:09 | [trend](https://crates.io/crates/trend) | 0.1.0 | 0 | Small, dependency-free terminal rendering core |
-| 2026-12-12 10:00:17 | [trend-text](https://crates.io/crates/trend-text) | 0.1.0 | 0 | Optional dependency-free scaled text for TRend: a built-in pixel font and a Tru… |
-| 2026-12-12 10:00:30 | [trend-3d](https://crates.io/crates/trend-3d) | 0.1.0 | 0 | Optional dependency-free software 3D for TRend: glTF, GLB, OBJ, STL and PLY loa… |
-| 2026-12-12 10:00:39 | [trend-image](https://crates.io/crates/trend-image) | 0.1.0 | 0 | Optional bounded image decoders for TRend |
-| 2026-12-12 10:00:47 | [trend-animation](https://crates.io/crates/trend-animation) | 0.1.0 | 0 | Optional bounded animated-image decoders for TRend |
-| 2026-12-12 10:01:41 | [typecast-module-rs](https://crates.io/crates/typecast-module-rs) | 0.1.0 | 0 | The Rust module of one schema major: typedef declarations with the selected typ… |
-| 2026-12-12 10:01:42 | [docspec-zip](https://crates.io/crates/docspec-zip) | 2.0.0-rc.2 | 0 | ZIP container access shared by the DocSpec readers for ZIP-based formats |
-| 2026-12-12 10:01:47 | [docspec-odt-reader](https://crates.io/crates/docspec-odt-reader) | 2.0.0-rc.2 | 0 | ODT to DocSpec event stream reader |
-| 2026-12-12 10:07:03 | [fiqhboard](https://crates.io/crates/fiqhboard) | 0.0.5 | 0 | Comparative fiqh of the four Sunni schools: one question per row, each school i… |
-| 2026-12-12 10:07:51 | [faintly](https://crates.io/crates/faintly) | 1.0.0 | 0 | A fast, lightweight command-line client for Faintly |
-| 2026-12-12 10:08:32 | [faintly-mcp](https://crates.io/crates/faintly-mcp) | 1.0.0 | 0 | A stdio MCP server for the Faintly paste service |
-| 2026-12-12 10:10:03 | [trend-video](https://crates.io/crates/trend-video) | 0.1.0 | 0 | Optional bounded video decoders for TRend |
-| 2026-12-12 10:10:35 | [helixlang](https://crates.io/crates/helixlang) | 0.1.0 | 0 | A small declarative figure language: DSL to IR to SVG, with real math typesetti… |
-| 2026-12-12 10:11:21 | [typedef-ts](https://crates.io/crates/typedef-ts) | 0.1.0 | 0 | TypeScript declarations of typedef types: classes, enums and constants with def… |
-| 2026-12-12 10:16:27 | [lowui](https://crates.io/crates/lowui) | 0.2.0 | 0 | Tiny-RAM native GUI for Rust: CPU-drawn widgets, OS-composited glass, no GPU dr… |
-| 2026-12-12 10:17:55 | [kosmeo-fixed](https://crates.io/crates/kosmeo-fixed) | 0.3.0 | 0 | Fixed-point math for kosmeo: the integer primitives the CPU and the GPU share,… |
-| 2026-12-12 10:18:21 | [cauchy-x86](https://crates.io/crates/cauchy-x86) | 0.1.0 | 0 | Pure-Rust userspace x86-64 architectural state, decoder, and execution engine |
-| 2026-12-12 10:19:36 | [cauchy-linux](https://crates.io/crates/cauchy-linux) | 0.1.0 | 0 | Userspace deterministic Linux x86-64 execution state, CoW memory, VFS, ELF64 lo… |
-| 2026-12-12 10:20:12 | [tabellica-core](https://crates.io/crates/tabellica-core) | 0.4.0 | 0 | Domain logic of Tabellica: workspace, ingest, engine, edit, SQL, and persist |
-| 2026-12-12 10:20:18 | [cauchy-sim](https://crates.io/crates/cauchy-sim) | 0.1.0 | 0 | Multi-node deterministic distributed cluster simulator, multiverse fault hunter… |
-| 2026-12-12 10:20:31 | [cauchy-cli](https://crates.io/crates/cauchy-cli) | 0.1.0 | 0 | Deterministic simulation testing, multiverse fault hunting, and counterfactual… |
-| 2026-12-12 10:21:48 | [typecast-ts](https://crates.io/crates/typecast-ts) | 0.1.0 | 0 | Codec-neutral parts of typecast's TypeScript code generators for typedef declar… |
-| 2026-12-12 10:22:18 | [tabellica-mcp](https://crates.io/crates/tabellica-mcp) | 0.4.0 | 0 | Tabellica MCP server (stdio) |
+| 2026-12-12 10:23:28 | [tabellica](https://crates.io/crates/tabellica) | 0.4.0 | 0 | Tabellica: a desktop editor for tabular data with SQL |
+| 2026-12-12 10:26:55 | [trend-term](https://crates.io/crates/trend-term) | 0.1.0 | 0 | Optional terminal session for TRend: raw mode, the alternate screen, size and r… |
+| 2026-12-12 10:29:06 | [rolling-plz-core](https://crates.io/crates/rolling-plz-core) | 0.1.0 | 0 | Release planning for rolling-plz, a release-plz fork that shares one version se… |
+| 2026-12-12 10:29:08 | [rolling-plz](https://crates.io/crates/rolling-plz) | 0.1.0 | 0 | A release-plz fork for Rust workspaces: share one version sequence and publish… |
+| 2026-12-12 10:30:40 | [entype-macros](https://crates.io/crates/entype-macros) | 0.1.0 | 0 | The `#[entype]` attribute of the entype crate, and the proc macros behind its `… |
+| 2026-12-12 10:30:43 | [entype](https://crates.io/crates/entype) | 0.1.0 | 0 | Numbers known at compile time, at run time, or either: type-level base-eight na… |
+| 2026-12-12 10:31:29 | [typecast-binary-layout-ts](https://crates.io/crates/typecast-binary-layout-ts) | 0.1.0 | 0 | TypeScript code generation of typecast's binary-layout codecs for typedef decla… |
+| 2026-12-12 10:33:37 | [wind-acme](https://crates.io/crates/wind-acme) | 0.2.1 | 0 | ACME certificate management for wind |
+| 2026-12-12 10:33:38 | [wind-geodata](https://crates.io/crates/wind-geodata) | 0.2.1 | 0 | GeoSite/GeoIP data loader with rkyv zero-copy mmap support |
+| 2026-12-12 10:33:39 | [wind-rule](https://crates.io/crates/wind-rule) | 0.2.1 | 0 | Metacubex-style routing rule types, parsing and matching for wind (leaf crate;… |
+| 2026-12-12 10:33:39 | [wind-sniff](https://crates.io/crates/wind-sniff) | 0.2.1 | 0 | TLS ClientHello inspection and policy for proxied TCP streams |
+| 2026-12-12 10:33:42 | [wind-acl](https://crates.io/crates/wind-acl) | 0.2.1 | 0 | nftables-shaped intermediate representation and ACL routing engine for wind (se… |
+| 2026-12-12 10:37:53 | [rudof_microdata](https://crates.io/crates/rudof_microdata) | 0.3.48 | 0 | Extracts RDF from HTML microdata, following the W3C Microdata to RDF specificat… |
+| 2026-12-12 10:38:09 | [rudof_rdfa](https://crates.io/crates/rudof_rdfa) | 0.3.48 | 0 | Extracts RDF from RDFa in HTML documents, following RDFa Core 1.1 and HTML+RDFa… |
+| 2026-12-12 10:39:13 | [trend-media](https://crates.io/crates/trend-media) | 0.1.0 | 0 | Application-neutral media presentation primitives for TRend |
+| 2026-12-12 10:39:16 | [rudof_jsonld](https://crates.io/crates/rudof_jsonld) | 0.3.48 | 0 | Extracts RDF from the JSON-LD script elements of HTML documents, following the… |
+| 2026-12-12 10:39:59 | [wind-base](https://crates.io/crates/wind-base) | 0.2.1 | 0 | Direct, tunnel, load-balancing and loopback transports for Wind |
+| 2026-12-12 10:41:37 | [typecast-binary-ts](https://crates.io/crates/typecast-binary-ts) | 0.1.0 | 0 | TypeScript code generator of typecast's binary codec (typecast-binary) for type… |
+| 2026-12-12 10:41:44 | [docspec-xml](https://crates.io/crates/docspec-xml) | 2.0.0-rc.2 | 0 | XML error and decoding helpers shared by the DocSpec readers for XML-based form… |
+| 2026-12-12 10:45:06 | [duckdb-util](https://crates.io/crates/duckdb-util) | 0.1.0 | 0 | Zero-dependency, connection-agnostic DuckDB SQL and configuration utilities |
+| 2026-12-12 10:46:43 | [trend-ui](https://crates.io/crates/trend-ui) | 0.1.0 | 0 | Optional interface kit for TRend: layout, a theme, and widgets (lists, tables,… |
+| 2026-12-12 10:47:35 | [light-fw-css](https://crates.io/crates/light-fw-css) | 0.22.0 | 0 | Разбор CSS-подмножества для Light (селекторы, декларации, специфичность) |
+| 2026-12-12 10:49:12 | [canontree](https://crates.io/crates/canontree) | 0.1.0 | 0 | Turn scoped Markdown business contracts into a CI-verified state graph, stdio M… |
+| 2026-12-12 10:49:16 | [light-fw-icons](https://crates.io/crates/light-fw-icons) | 0.22.0 | 0 | Light FW Icons: <icon name="..." /> — 1001 монохромная иконка (SIL OFL 1.1 / CC… |
+| 2026-12-12 10:50:00 | [wind-dns](https://crates.io/crates/wind-dns) | 0.2.1 | 0 | DNS resolver for the wind proxy framework |
+| 2026-12-12 10:51:22 | [janusboot-core](https://crates.io/crates/janusboot-core) | 0.1.0 | 0 | Compose Linux systems for several CPU architectures and write them to one boota… |
+| 2026-12-12 10:51:26 | [duplex-ts](https://crates.io/crates/duplex-ts) | 0.1.0 | 0 | TypeScript protocol bindings with binary codecs, client and provider channels,… |
+| 2026-12-12 10:52:16 | [janusboot-helper](https://crates.io/crates/janusboot-helper) | 0.1.0 | 0 | Privileged helper that runs janus build steps for the janus GUI so the GUI itse… |
+| 2026-12-12 10:58:02 | [imagia](https://crates.io/crates/imagia) | 0.2.0 | 0 | Pure-Rust image decoding and encoding in one crate: every format behind its own… |
+| 2026-12-12 10:58:55 | [imagia-cli](https://crates.io/crates/imagia-cli) | 0.2.0 | 0 | Command line front end of imagia: convert, inspect, export to every format, rou… |
+| 2026-12-12 10:59:58 | [wind-naive](https://crates.io/crates/wind-naive) | 0.2.1 | 0 | Cronet-backed NaiveProxy outbound and UDP-over-TCP framing for Wind |
+| 2026-12-12 11:01:17 | [typecast-json-ts](https://crates.io/crates/typecast-json-ts) | 0.1.0 | 0 | TypeScript code generator of typecast's JSON codec (typecast-json) for typedef… |
+| 2026-12-12 11:09:33 | [trend-ui-media](https://crates.io/crates/trend-ui-media) | 0.1.0 | 0 | Thumbnails and render zones for trend-ui: pictures loaded in the background and… |
+| 2026-12-12 11:10:00 | [wind-quic](https://crates.io/crates/wind-quic) | 0.2.1 | 0 | Backend-agnostic QUIC abstraction unifying quinn and quiche for the wind proxy… |
+| 2026-12-12 11:11:35 | [typeport-generator-core](https://crates.io/crates/typeport-generator-core) | 0.1.0 | 0 | The language-independent part of typeport's code generation: the language trait… |
+| 2026-12-12 11:13:22 | [mlx-rt-chat](https://crates.io/crates/mlx-rt-chat) | 0.1.1 | 0 | Chat for an inference engine: a checkpoint's tokenizer and chat template render… |
+| 2026-12-12 11:13:25 | [mlx-rt-models](https://crates.io/crates/mlx-rt-models) | 0.1.1 | 0 | Language models on mlx-rt (Qwen3.5, Gemma 4 with its vision tower), one cargo f… |
 
 ## Data source
 

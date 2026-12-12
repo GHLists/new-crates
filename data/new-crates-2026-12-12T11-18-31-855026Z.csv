@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T10:23:28.447229Z,tabellica,0.4.0,0,0,https://github.com/a-miyashita/tabellica,Tabellica: a desktop editor for tabular data with SQL
+2026-12-12T10:26:55.478236Z,trend-term,0.1.0,0,0,https://github.com/Toast-Knight/TRend,"Optional terminal session for TRend: raw mode, the alternate screen, size and resize, keyboard and mouse events, and timed frame writes"
+2026-12-12T10:29:06.079144Z,rolling-plz-core,0.1.0,0,0,https://github.com/rektide/rolling-plz,"Release planning for rolling-plz, a release-plz fork that shares one version sequence across a group of crates"
+2026-12-12T10:29:08.234842Z,rolling-plz,0.1.0,0,0,https://github.com/rektide/rolling-plz,A release-plz fork for Rust workspaces: share one version sequence and publish only affected crates
+2026-12-12T10:30:40.434465Z,entype-macros,0.1.0,0,0,https://github.com/yasuo-ozu/entype,"The `#[entype]` attribute of the entype crate, and the proc macros behind its `Static!` and `Nat!`."
+2026-12-12T10:30:43.539407Z,entype,0.1.0,0,0,https://github.com/yasuo-ozu/entype,"Numbers known at compile time, at run time, or either: type-level base-eight naturals, labeled run-time numbers, and the storage they select."
+2026-12-12T10:31:29.777718Z,typecast-binary-layout-ts,0.1.0,0,0,https://github.com/ayecue/typeport,"TypeScript code generation of typecast's binary-layout codecs for typedef declarations, generic over their reader, writer and flag units"
+2026-12-12T10:33:37.947378Z,wind-acme,0.2.1,0,0,https://github.com/rust-proxy/wind,ACME certificate management for wind
+2026-12-12T10:33:38.504744Z,wind-geodata,0.2.1,0,0,https://github.com/rust-proxy/wind,GeoSite/GeoIP data loader with rkyv zero-copy mmap support
+2026-12-12T10:33:39.033838Z,wind-rule,0.2.1,0,0,https://github.com/rust-proxy/wind,"Metacubex-style routing rule types, parsing and matching for wind (leaf crate; no wind dependencies)"
+2026-12-12T10:33:39.784236Z,wind-sniff,0.2.1,0,0,https://github.com/rust-proxy/wind,TLS ClientHello inspection and policy for proxied TCP streams
+2026-12-12T10:33:42.987448Z,wind-acl,0.2.1,0,0,https://github.com/rust-proxy/wind,nftables-shaped intermediate representation and ACL routing engine for wind (see https://rust-proxy.github.io/wind/en/design/acl-ir/)
+2026-12-12T10:37:53.338968Z,rudof_microdata,0.3.48,0,0,https://github.com/rudof-project/rudof,"Extracts RDF from HTML microdata, following the W3C Microdata to RDF specification."
+2026-12-12T10:38:09.580484Z,rudof_rdfa,0.3.48,0,0,https://github.com/rudof-project/rudof,"Extracts RDF from RDFa in HTML documents, following RDFa Core 1.1 and HTML+RDFa 1.1."
+2026-12-12T10:39:13.369496Z,trend-media,0.1.0,0,0,https://github.com/Toast-Knight/TRend,Application-neutral media presentation primitives for TRend
+2026-12-12T10:39:16.851081Z,rudof_jsonld,0.3.48,0,0,https://github.com/rudof-project/rudof,"Extracts RDF from the JSON-LD script elements of HTML documents, following the HTML content algorithms of JSON-LD 1.1."
+2026-12-12T10:39:59.832389Z,wind-base,0.2.1,0,0,https://github.com/rust-proxy/wind,"Direct, tunnel, load-balancing and loopback transports for Wind"
+2026-12-12T10:41:37.575008Z,typecast-binary-ts,0.1.0,0,0,https://github.com/ayecue/typeport,TypeScript code generator of typecast's binary codec (typecast-binary) for typedef declarations
+2026-12-12T10:41:44.937326Z,docspec-xml,2.0.0-rc.2,0,0,https://github.com/docspec/docspec,XML error and decoding helpers shared by the DocSpec readers for XML-based formats
+2026-12-12T10:45:06.478248Z,duckdb-util,0.1.0,0,0,https://github.com/dentiny/duckdb-util-rs,"Zero-dependency, connection-agnostic DuckDB SQL and configuration utilities"
+2026-12-12T10:46:43.644207Z,trend-ui,0.1.0,0,0,https://github.com/Toast-Knight/TRend,"Optional interface kit for TRend: layout, a theme, and widgets (lists, tables, trees, text fields, menus, dialogs, charts) that share the screen with live pictures"
+2026-12-12T10:47:35.050911Z,light-fw-css,0.22.0,0,0,https://github.com/gifoff/light,"Разбор CSS-подмножества для Light (селекторы, декларации, специфичность)"
+2026-12-12T10:49:12.009153Z,canontree,0.1.0,0,0,https://github.com/RoTorEx/canontree,"Turn scoped Markdown business contracts into a CI-verified state graph, stdio MCP server, and interactive screen map for AI coding agents."
+2026-12-12T10:49:16.506134Z,light-fw-icons,0.22.0,0,0,https://github.com/gifoff/light,"Light FW Icons: <icon name=""..."" /> — 1001 монохромная иконка (SIL OFL 1.1 / CC BY 4.0), отдельный плагин (0.22.0)"
+2026-12-12T10:50:00.316444Z,wind-dns,0.2.1,0,0,https://github.com/rust-proxy/wind,DNS resolver for the wind proxy framework
+2026-12-12T10:51:22.039706Z,janusboot-core,0.1.0,0,0,https://github.com/Mearman/janus,"Compose Linux systems for several CPU architectures and write them to one bootable ISO, disk image or device."
+2026-12-12T10:51:26.660544Z,duplex-ts,0.1.0,0,0,https://github.com/ayecue/typeport,"TypeScript protocol bindings with binary codecs, client and provider channels, routers, and migrations"
+2026-12-12T10:52:16.594358Z,janusboot-helper,0.1.0,0,0,https://github.com/Mearman/janus,Privileged helper that runs janus build steps for the janus GUI so the GUI itself never needs root.
+2026-12-12T10:58:02.005106Z,imagia,0.2.0,0,0,https://github.com/qarmin/imagia,"Pure-Rust image decoding and encoding in one crate: every format behind its own feature, SIMD where it pays off, no C/C++ dependencies"
+2026-12-12T10:58:55.617691Z,imagia-cli,0.2.0,0,0,https://github.com/qarmin/imagia,"Command line front end of imagia: convert, inspect, export to every format, round-trip check and a portable benchmark"
+2026-12-12T10:59:58.68767Z,wind-naive,0.2.1,0,0,https://github.com/rust-proxy/wind,Cronet-backed NaiveProxy outbound and UDP-over-TCP framing for Wind
+2026-12-12T11:01:17.558352Z,typecast-json-ts,0.1.0,0,0,https://github.com/ayecue/typeport,TypeScript code generator of typecast's JSON codec (typecast-json) for typedef declarations
+2026-12-12T11:09:33.627992Z,trend-ui-media,0.1.0,0,0,https://github.com/Toast-Knight/TRend,"Thumbnails and render zones for trend-ui: pictures loaded in the background and kept ready, and areas that show an image, a 3D model, an animation or a video and handle their own mouse"
+2026-12-12T11:10:00.086481Z,wind-quic,0.2.1,0,0,https://github.com/rust-proxy/wind,Backend-agnostic QUIC abstraction unifying quinn and quiche for the wind proxy framework
+2026-12-12T11:11:35.34572Z,typeport-generator-core,0.1.0,0,0,https://github.com/ayecue/typeport,"The language-independent part of typeport's code generation: the language traits, typeport.toml targets, loading schema and protocol folders, and writing only changed files"
+2026-12-12T11:13:22.097724Z,mlx-rt-chat,0.1.1,0,0,https://github.com/Keith-CY/mlx-rt,"Chat for an inference engine: a checkpoint's tokenizer and chat template rendered as Hugging Face transformers renders it, a chat request's messages to its prompt, and generated tokens to text with s…"
+2026-12-12T11:13:25.787682Z,mlx-rt-models,0.1.1,0,0,https://github.com/Keith-CY/mlx-rt,"Language models on mlx-rt (Qwen3.5, Gemma 4 with its vision tower), one cargo feature each, and a registry by model_type that other crates add architectures to"
