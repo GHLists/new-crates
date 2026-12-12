@@ -1,0 +1,95 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T14:18:52.411083Z,lcs-codec-electron,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule electron codec
+2026-12-12T14:19:05.883278Z,bezel-gpui-renderer-wgpu,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,A wgpu renderer for GPUI
+2026-12-12T14:19:59.693854Z,bald-output-prepare-ranges,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T14:21:10.68826Z,reman-vcs-git,0.1.0,0,0,https://github.com/ayecue/reman,"Version control with git, through gix"
+2026-12-12T14:21:19.298394Z,tanzanite-turbo,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run Turborepo builds and development servers in a Tanzanite Host
+2026-12-12T14:22:57.967289Z,fzpm,0.6.1,0,0,https://github.com/j-stechmann/fzpm,"An instant, automation-friendly fzf frontend for any package manager"
+2026-12-12T14:23:31.243171Z,capr,0.1.0,0,0,https://github.com/kryptic-sh/capr,"Terminal capability detection (Unicode or ASCII glyphs, colour depth) with a width-preserving ASCII fallback"
+2026-12-12T14:24:13.460722Z,grain-build,0.1.0,0,0,https://github.com/suneettipirneni/grain,Incremental build tracking for Grain documentation
+2026-12-12T14:24:17.306889Z,grain-model,0.1.0,0,0,https://github.com/suneettipirneni/grain,Portable API documentation model for Grain
+2026-12-12T14:24:27.976113Z,grain-core,0.1.0,0,0,https://github.com/suneettipirneni/grain,"Parse, link, and review Grain API models"
+2026-12-12T14:24:31.841934Z,grain-extension,0.1.0,0,0,https://github.com/suneettipirneni/grain,Language extension protocol for Grain API extractors
+2026-12-12T14:24:38.247669Z,grain-extractor-python,0.1.0,0,0,https://github.com/suneettipirneni/grain,Extract Python APIs into the Grain documentation model
+2026-12-12T14:26:19.533777Z,mjooln,0.1.0,0,0,https://github.com/mjooln/rust,Official Rust implementation of Python package
+2026-12-12T14:26:56.456903Z,mlirs-macro,0.1.0,0,0,https://github.com/MoleSir/mlirs,Procedural macros for mlirs
+2026-12-12T14:27:16.148246Z,mlirs,0.1.0,0,0,https://github.com/MoleSir/mlirs,"A small, educational MLIR-like IR framework in Rust"
+2026-12-12T14:27:59.205376Z,ifcnext,0.1.0,0,0,https://github.com/chuongmep/ifc-next,Fast IFC (STEP) parser and geometry kernel in pure Rust
+2026-12-12T14:29:00.228075Z,lcs-online,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,Optional network share-code resolver for LibCourseSchedule
+2026-12-12T14:29:28.47711Z,hc-tls-provider,1.5.1,0,0,https://github.com/riya-amemiya/happy-cracking,"Pure Rust rustls CryptoProvider with AES-GCM, ChaCha20-Poly1305, X25519, P-256, P-384, ECDSA, Ed25519, and RSA written for happy-cracking"
+2026-12-12T14:29:59.827835Z,bald-par,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T14:30:01.597807Z,barium-lib,0.1.1,0,0,,A simple and complete integration of Freebuff api with ads support
+2026-12-12T14:30:31.219644Z,munus-kernel,0.0.1,0,0,https://github.com/raufer/munus,"The kernel: the specification's nouns, and how the kernel is asked and what it asks back."
+2026-12-12T14:30:32.384333Z,munus-kit,0.0.1,0,0,https://github.com/raufer/munus,"The kit: journeys of an agent fleet's use, each run through a driver under injected faults, mapped to the invariants it holds, and the scoreboard of what came."
+2026-12-12T14:30:35.579087Z,munus-client,0.1.0-alpha.1,0,0,https://github.com/raufer/munus,"The client of munus: it speaks the wire over HTTP to a munus server, an act, a signal, a read or a wait at a time."
+2026-12-12T14:30:36.237224Z,munus-store,0.0.1,0,0,https://github.com/raufer/munus,"The store's port: what the plane asks of a store, call by call in its groups, and the anchor kept outside what a backup restores."
+2026-12-12T14:30:38.47403Z,munus-cli,0.0.1,0,0,https://github.com/raufer/munus,"The command tree that speaks the wire: its leaves, the reading of a line, the one renderer and the one writer."
+2026-12-12T14:31:05.943843Z,dukupalembang-laravel,0.1.0,0,0,https://github.com/sarvamel/dukupalembang-laravel-rust,"Money, tax, and rounding primitives for Laravel for Rust."
+2026-12-12T14:31:14.126151Z,sawomatang-laravel,0.1.0,0,0,https://github.com/sarvamel/sawomatang-laravel-rust,"Units, dimensions, and conversion factors for Laravel for Rust."
+2026-12-12T14:31:23.765583Z,salakbali-laravel,0.1.0,0,0,https://github.com/sarvamel/salakbali-laravel-rust,Contacts and contact kinds for Laravel for Rust.
+2026-12-12T14:31:23.8937Z,tanzanite-yarn,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Run Yarn scripts and workspace commands in a Tanzanite Host
+2026-12-12T14:31:27.891218Z,reman-worker-protocol,0.1.0,0,0,https://github.com/ayecue/reman,"The duplex protocol between reman and its workers, and its conversions to and from reman's types"
+2026-12-12T14:31:35.570415Z,jambubiji-laravel,0.1.0,0,0,https://github.com/sarvamel/jambubiji-laravel-rust,"A low-level quantity ledger for Laravel for Rust: opaque item and location balances, an append-only movement log, and time-interval capacity claims."
+2026-12-12T14:31:40.846878Z,shed-tools,0.2.5,0,0,https://gitlab.com/guyjrt/shed,One list of MCP servers and CLIs for every agent: its types and the .agents/tools.toml parser.
+2026-12-12T14:33:09.783111Z,cad-pose,0.1.0,0,0,https://github.com/el-j/cad-pose,"Pure-Rust 3D CAD model-based 6DoF pose tracking: EPnP, O(N) Distance Transform, and Huber-weighted SE(3) Edge-ICP with zero C/C++ dependencies"
+2026-12-12T14:33:37.109283Z,nanasmadu-laravel,0.1.0,0,0,https://github.com/sarvamel/nanasmadu-laravel-rust,"Items, products, variants, modifiers, and prices for Laravel for Rust."
+2026-12-12T14:35:14.914545Z,simplicity-core,0.1.0,0,0,https://github.com/KyrylR/rust4simplicity,Dependency-free Simplicity interpreter and jets verified in Lean 4
+2026-12-12T14:35:24.098007Z,rust4simplicity,0.10.0,0,0,https://github.com/KyrylR/rust4simplicity,"Build, encode and execute Simplicity programs with a verified Rust interpreter"
+2026-12-12T14:35:27.181911Z,grain-resolver,0.1.0,0,0,https://github.com/suneettipirneni/grain,Resolve package dependency graphs for Grain API documentation
+2026-12-12T14:36:37.012305Z,pwiso,0.1.0,0,0,https://github.com/kazakan/pwiso,"Run several copies of a Windows program side by side, each with its own drive letters and COM ports, as ordinary windows on the same desktop."
+2026-12-12T14:37:35.489396Z,toy-heaan-ckks,0.2.0,0,0,https://github.com/oiwn/toy-heaan-ckks,"Experimental, educational Rust framework for CKKS (HEAAN) homomorphic encryption, up to bootstrapping, with a formally verified arithmetic core"
+2026-12-12T14:38:03.218926Z,munus-store-suite,0.0.1,0,0,https://github.com/raufer/munus,"The storage suite: a function for each clause of what a store must give, which each store's tests run, and the wrapper that injects faults at the port's edge."
+2026-12-12T14:39:10.697344Z,lcs-codecs,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule umbrella registry and public API
+2026-12-12T14:39:46.108903Z,trishul-smi,0.1.1,0,0,https://github.com/tosumitdhaka/trishul-smi-rust,"Pure-Rust SMIv1/SMIv2 MIB compiler, validator, and linter emitting JSON IR Schema 1.1"
+2026-12-12T14:40:00.244421Z,bald-reloc-scan-x86-64-classes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T14:40:05.360325Z,pisangambon-laravel,0.1.0,0,0,https://github.com/sarvamel/pisangambon-laravel-rust,"Recipes, recipe lines, and ingredient requirement explosion for Laravel for Rust."
+2026-12-12T14:40:21.871173Z,tsmi,0.1.1,0,0,https://github.com/tosumitdhaka/trishul-smi-rust,Library alias crate re-exporting trishul-smi
+2026-12-12T14:41:09.996373Z,reman-worker,0.1.0,0,0,https://github.com/ayecue/reman,A reman worker: serves in-process ecosystems and package managers to reman over standard input and output
+2026-12-12T14:41:40.453546Z,bern-agent,0.6.0,0,0,https://github.com/AimesSoft/Bern,Optional in-process assistant for a Bern application's command catalog
+2026-12-12T14:42:12.893561Z,rasterkv,0.1.0,0,0,https://github.com/wayslog/raster,RasterKV: a Rust implementation of the FASTER key-value store following the FASTER C++ contract
+2026-12-12T14:42:14.005674Z,vahi-buf,0.1.0-beta.1,0,0,https://github.com/skyious/vahi-buf,Bounded buffers and parsing primitives for safe untrusted-input handling in no_std and std contexts
+2026-12-12T14:42:19.88237Z,reav,0.1.0,0,0,,A read-only code browser for the terminal
+2026-12-12T14:44:28.76822Z,jeruknipis-laravel,0.1.0,0,0,https://github.com/sarvamel/jeruknipis-laravel-rust,"Outlets, registers, shifts, and cash counts for Laravel for Rust."
+2026-12-12T14:48:02.881673Z,munus-anchor-file,0.0.1,0,0,https://github.com/raufer/munus,"The anchor as a file: the store port's anchor kept in one file outside what a backup of the store restores, written whole and never in place."
+2026-12-12T14:48:56.01834Z,grain-extractor-rust,0.1.0,0,0,https://github.com/suneettipirneni/grain,Extract Rust APIs into the Grain documentation model
+2026-12-12T14:49:19.07363Z,lcs-ffi,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,C ABI for LibCourseSchedule
+2026-12-12T14:49:59.645967Z,bald-path-exchange,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T14:51:15.39081Z,reman-worker-client,0.1.0,0,0,https://github.com/ayecue/reman,reman's side of its workers: ecosystems and package managers served by worker programs over standard input and output
+2026-12-12T14:52:15.589621Z,rustcanvas-alert,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-alert,System alerts (SwiftUI and Android AlertDialog) and drawn dialog cards for rustcanvas apps
+2026-12-12T14:54:10.092265Z,tanukijson,0.3.0,0,0,https://github.com/danalec/tanukijson,"High-performance multi-core SIMD JSON engine: compact tape, arena DOM, on-demand reader, JSON Pointer/JSONPath, serializer, minifier, Tesla Valve prefilter, and Venturi columnar engine"
+2026-12-12T14:54:13.342223Z,markisaungu-laravel,0.1.0,0,0,https://github.com/sarvamel/markisaungu-laravel-rust,"Members, tiers, and loyalty points for Laravel for Rust."
+2026-12-12T14:55:09.757699Z,grain-extractor-typescript,0.1.0,0,0,https://github.com/suneettipirneni/grain,Extract TypeScript APIs into the Grain documentation model
+2026-12-12T14:58:02.925436Z,munus-anchor-object,0.0.1,0,0,https://github.com/raufer/munus,"The anchor as an object: the store port's anchor kept in one object of an object store, written whole by a conditional write."
+2026-12-12T14:59:25.010097Z,lcs-python,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,Python bindings for LibCourseSchedule
+2026-12-12T14:59:59.70383Z,bald-pe-manifest-merge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T15:00:36.514626Z,boltz-agents-standalone,0.1.0,0,0,https://github.com/boltz-one/rust,"Run one boltz-agents bot as a self-contained binary: agent.yaml manifest, embedded capsule, headless host"
+2026-12-12T15:01:09.050526Z,reman-cli,0.1.0,0,0,https://github.com/ayecue/reman,"reman's command line, with the ecosystems, package managers, version control and host of its features"
+2026-12-12T15:01:11.784556Z,rozsda,0.1.2,0,0,https://github.com/SziluChannel/rozsda,"Írj Rust programokat magyarul. A Hungarian Rust proc-macro, based on jozsefsallai/rozsda."
+2026-12-12T15:03:34.914404Z,vtty_simd,0.3.0-beta.0,0,0,https://github.com/pindash-io/vtty,SWAR and SIMD byte scanning and UTF-8 transcoding.
+2026-12-12T15:04:37.975268Z,manggagedong-laravel,0.1.0,0,0,https://github.com/sarvamel/manggagedong-laravel-rust,"Kitchen prep batches, fulfillments, and waste for Laravel for Rust."
+2026-12-12T15:05:14.19449Z,grain-registry,0.1.0,0,0,https://github.com/suneettipirneni/grain,Fetch and extract published packages for Grain documentation
+2026-12-12T15:05:44.016507Z,ceg-jcs,0.1.0,0,0,https://github.com/Jest-Test-Team/web3.0-sec,RFC 8785 JSON Canonicalization Scheme (JCS) for deterministic hashing and signing
+2026-12-12T15:05:54.56307Z,ceg-types,0.1.0,0,0,https://github.com/Jest-Test-Team/web3.0-sec,"Shared, schema-backed data types for ChainEvidence Guard"
+2026-12-12T15:05:59.590066Z,ceg-wasm-abi,0.1.0,0,0,https://github.com/Jest-Test-Team/web3.0-sec,"JSON-in/JSON-out WebAssembly ABI shared by ChainEvidence Guard bindings (Go via wazero, Node via WebAssembly)"
+2026-12-12T15:06:07.788901Z,ceg-signing,0.1.0,0,0,https://github.com/Jest-Test-Team/web3.0-sec,"Crypto-agile evidence and manifest signing: Ed25519, ECDSA P-256 and ML-DSA (FIPS 204) hybrid signatures with domain separation, key IDs and trust policies"
+2026-12-12T15:06:10.784808Z,bezel-gpui-platform-ios,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,The iOS platform backend for GPUI
+2026-12-12T15:06:14.208073Z,rtci-c,0.8.3,0,0,https://github.com/Brainwires/rtci,C11 and C++ FFI bindings for the rtci sans-I/O WebRTC engine
+2026-12-12T15:06:14.935714Z,ceg-evidence,0.1.0,0,0,https://github.com/Jest-Test-Team/web3.0-sec,"Verifiable blockchain evidence bundles: Merkle-Patricia inclusion proofs, provenance, chain of custody, signatures and CASE/UCO export"
+2026-12-12T15:06:27.955277Z,bezel-gpui-platform-linux,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,"The Linux platform backend for GPUI, supporting Wayland and X11"
+2026-12-12T15:06:46.963778Z,bezel-gpui-platform-macos,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,The macOS platform backend for GPUI
+2026-12-12T15:07:04.239196Z,bezel-gpui-platform-web,0.4.0+gpui.cb5490,0,0,https://github.com/crabtalk/gpui,The web platform backend for GPUI
+2026-12-12T15:08:02.789015Z,munus-store-embedded,0.0.1,0,0,https://github.com/raufer/munus,"The embedded store: the store's port kept in SQLite, the one crate that reaches it."
+2026-12-12T15:10:04.776097Z,bald-input-archive-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T15:13:29.676514Z,vexil_lexer,1.0.0,0,0,https://github.com/l4rp7/vexil,Certified 1-token BPE lexicon scanner for Vexil (.vxl)
+2026-12-12T15:13:38.062272Z,vexil_ast,1.0.0,0,0,https://github.com/l4rp7/vexil,Typed AST and Split-Hash Content-Addressed Hashing for Vexil (.vxl)
+2026-12-12T15:13:46.662153Z,vexil_ir,1.0.0,0,0,https://github.com/l4rp7/vexil,Vexil SSA IR & Bit-Exact 1.58-bit Ternary JEPA-IR + Fixed-Point GBDT Compiler Decision Policy
+2026-12-12T15:13:55.623718Z,vexil_codegen_c,1.0.0,0,0,https://github.com/l4rp7/vexil,Modular C23/C11 native codegen backend for Vexil (.vxl)
+2026-12-12T15:14:04.367589Z,vexil_codegen_wasm,1.0.0,0,0,https://github.com/l4rp7/vexil,Direct pure-Rust WebAssembly 2.0 binary emitter for Vexil (.vxl)
+2026-12-12T15:14:26.878333Z,lecibangkok-laravel,0.1.0,0,0,https://github.com/sarvamel/lecibangkok-laravel-rust,"Orders, order lines, payments, refunds, and discounts for Laravel for Rust."
+2026-12-12T15:15:03.97118Z,grain-content,0.1.0,0,0,https://github.com/suneettipirneni/grain,Markdown content and metadata for Grain documentation
+2026-12-12T15:16:28.678932Z,ipcprims-transport,0.2.7,0,0,https://github.com/3leaps/ipcprims,"Cross-platform IPC transport abstraction (UDS, named pipes)"
+2026-12-12T15:16:58.574373Z,ceg-evidence-verifier,0.1.0,0,0,https://github.com/Jest-Test-Team/web3.0-sec,"Offline verifier for ChainEvidence Guard evidence bundles: inclusion proofs, trusted anchors, signatures, custody chain and RFC 3161 timestamps"
+2026-12-12T15:17:40.202783Z,ipcprims-frame,0.2.7,0,0,https://github.com/3leaps/ipcprims,Length-prefixed message framing with channel multiplexing for IPC
+2026-12-12T15:17:52.753756Z,ipcprims-schema,0.2.7,0,0,https://github.com/3leaps/ipcprims,Optional JSON Schema validation at the IPC transport boundary
+2026-12-12T15:18:03.414124Z,munus-store-postgres,0.0.1,0,0,https://github.com/raufer/munus,"The store on Postgres: the store's port kept in a schema of a database it is given, the one crate that reaches Postgres."
+2026-12-12T15:18:03.822374Z,ipcprims-peer,0.2.7,0,0,https://github.com/3leaps/ipcprims,High-level peer connection management for IPC
