@@ -1,0 +1,88 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T18:21:20.109019Z,orion-scan-core,0.1.0,0,0,https://github.com/profm0r14rty/orion,"Core scanning, risk, and export library for Orion."
+2026-12-12T18:22:25.690456Z,orion-scan,0.1.0,0,0,https://github.com/profm0r14rty/orion,Command-line interface for Orion.
+2026-12-12T18:22:42.452505Z,wsrs,0.1.0,0,0,https://github.com/cnzakii/wsrs,Sans-I/O WebSocket (RFC 6455) library
+2026-12-12T18:24:30.423252Z,kyloo-auth,0.1.0,0,0,https://github.com/KylooOrganization/Kyloo-OAuth,"SDK de Kyloo Accounts para productos en Rust: verificación de tokens, paso de conexión y eventos."
+2026-12-12T18:25:13.82692Z,nodedb-srid,0.7.0,0,0,https://github.com/NodeDB-Lab/nodedb,"Spatial reference system identifiers for NodeDB: SRID codes, CRS names and the resolver trait"
+2026-12-12T18:25:16.161508Z,nodedb-crs,0.7.0,0,0,https://github.com/NodeDB-Lab/nodedb,"Coordinate reference systems for NodeDB: EPSG registry, PROJ-string parsing, projections and datum shifts"
+2026-12-12T18:25:24.554535Z,nodedb-raster,0.7.0,0,0,https://github.com/NodeDB-Lab/nodedb,Sans-IO raster decoding (GeoTIFF/COG) for NodeDB array bulk loads
+2026-12-12T18:25:37.684867Z,nodedb-raster-load,0.7.0,0,0,https://github.com/NodeDB-Lab/nodedb,"Raster-to-array load planning for NodeDB: band mapping, grid alignment, nodata and pixel rows"
+2026-12-12T18:26:22.856407Z,rcmg-game,0.1.0,0,0,https://github.com/yszhao91/rcmg,RCMG 游戏领域数学与几何适配
+2026-12-12T18:27:03.897277Z,saolakit,0.1.0,0,0,https://github.com/saolabs/saola-native,"Runtime for native Saola desktop apps: GTK 4 on Linux, WinUI 3 on Windows, driven by code that rust-saoc generates from .sao views"
+2026-12-12T18:27:29.619622Z,pearl-keys-playground,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-keys-playground,Try pearl's vim and emacs keys in a live terminal
+2026-12-12T18:27:35.020433Z,igel-urc,0.1.0,0,0,https://github.com/iglsh/urc,URC (Ultra Rust Compiler): a native Rust compiler for the Igel build system
+2026-12-12T18:28:22.247139Z,mlkit-rs,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,"Pure-Rust classical machine learning toolkit: Pipelines, ColumnTransformer, Preprocessing, GridSearchCV, and Native Gradient Boosting"
+2026-12-12T18:28:25.217377Z,rappel,0.1.0,0,0,https://github.com/matagus/rappel,Rappel: a minimal GTK app to search your coding agent's sessions and read the model's replies
+2026-12-12T18:29:59.168328Z,render-bridge,0.1.0,0,0,https://github.com/Sol1de/render-bridge,Dear ImGui overlay drawn inside OpenGL or Vulkan applications on Windows x64 by hooking frame presentation
+2026-12-12T18:32:39.702653Z,fleetperch-core,0.3.0,0,0,https://github.com/MohammadNaimDahee/realtime-agent-monitor,"Core of FleetPerch: normalized agent event schema, SQLite store, redaction and attention rules."
+2026-12-12T18:32:58.432988Z,fleetperch-adapters,0.3.0,0,0,https://github.com/MohammadNaimDahee/realtime-agent-monitor,FleetPerch adapters: turn each AI coding agent's logs and hooks into normalized events.
+2026-12-12T18:34:28.11588Z,fleetperch,0.3.0,0,0,https://github.com/MohammadNaimDahee/realtime-agent-monitor,"FleetPerch: open-source, local-first real-time monitor and dashboard for AI coding agents: Claude Code, Codex, OpenCode, GitHub Copilot."
+2026-12-12T18:35:11.843486Z,flowui,0.0.1-alpha.0,0,0,,A desktop UI library for GPUI in development. This prerelease has no public API.
+2026-12-12T18:36:17.809344Z,rcmg-physics,0.1.0,0,0,https://github.com/yszhao91/rcmg,RCMG 自有物理仿真内核 - 刚体动力学、碰撞形状与约束求解
+2026-12-12T18:36:18.567208Z,stak-compress,0.0.0,0,0,https://github.com/raviqqe/stak,Compression for Stak Scheme
+2026-12-12T18:37:04.391611Z,anydb_frame,0.1.0,0,0,https://atomgit.com/anydb/anydb,Adaptive LZ4 compression frame with CRC32 integrity
+2026-12-12T18:37:09.034781Z,anydb_fts_core,0.1.0,0,0,https://atomgit.com/anydb/anydb,Multilingual full-text segmentation and query kernel powered by mcut and lexf
+2026-12-12T18:37:13.576894Z,anydb_int,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Checked fixed-width integer arithmetic, decimal text and binary codecs for anydb"
+2026-12-12T18:37:21.142642Z,anydb_base,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Shared identifiers, key ranges, numeric values, datum and batch primitives for anydb"
+2026-12-12T18:37:24.305832Z,pearl-core,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The task queue: a persistent, editable tree of work the runner drains."
+2026-12-12T18:37:28.824981Z,anydb_engine_spi,0.1.0,0,0,https://atomgit.com/anydb/anydb,Protocol-agnostic static-dispatch SPI traits shared across all anydb engines
+2026-12-12T18:37:29.225543Z,igel-common,2027.1.0-rc.1,0,0,,"Shared types, errors, and utilities for the Igel build system"
+2026-12-12T18:37:43.78285Z,globi,0.0.0,0,0,,GlobiGuard Agent. Name reserved; the first release is in preparation.
+2026-12-12T18:37:52.207355Z,globiguard,0.0.0,0,0,,GlobiGuard Agent. Name reserved; the first release is in preparation.
+2026-12-12T18:39:00.543312Z,rbcop-ruby-prism,1.9.0,0,0,https://github.com/costajohnt/rbcop,ruby-prism with the changes rbcop needs. Not a general-purpose copy: use ruby-prism
+2026-12-12T18:39:06.058549Z,rbcop-rubydex,0.4.1,0,0,https://github.com/costajohnt/rbcop,"The Rust core of the rubydex gem, as rbcop uses it. Not a general-purpose copy: use rubydex"
+2026-12-12T18:39:12.799007Z,rbcop,0.4.0,0,0,https://github.com/costajohnt/rbcop,"RuboCop reimplemented in Rust, aiming for byte-identical output"
+2026-12-12T18:42:53.481939Z,chifit,0.2.0,0,0,https://github.com/AlfredWeirich/chifit,"Zero-cost, stack-allocated non-linear least squares curve fitting (Levenberg-Marquardt) with optional weighted least squares and covariance statistics."
+2026-12-12T18:44:19.801534Z,deco-core,0.2.0,0,0,https://github.com/ajdnik/deco-core,"Bühlmann ZH-L16 decompression model with Gradient Factors. no_std, allocation-free, panic-free."
+2026-12-12T18:45:47.005212Z,anydb_kv_proto,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Checked-in pure-Rust prost messages and gRPC paths for TiKV 9, PD 9 and TiCDC"
+2026-12-12T18:46:18.756681Z,rcmg-surface,0.1.0,0,0,https://github.com/yszhao91/rcmg,曲面数学 - NURBS 曲面、细分曲面、隐式曲面
+2026-12-12T18:46:57.783027Z,kumosql-facts,0.3.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Shared fact model for KumoSQL-Rust: scoped row predicates, uniqueness, non-nullness, inclusion and functional dependencies with explicit SQL semantics, stable fact identity and an auditable derivatio…"
+2026-12-12T18:47:05.186649Z,kumosql-checks,0.3.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Zero-row BigQuery violation SQL, standalone check scripts and Dataform assertions generated from kumosql-facts, with exact NULL, scope and multiplicity semantics; text only, nothing is executed"
+2026-12-12T18:47:05.572036Z,kumosql-contracts,0.3.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Standalone warehouse contracts for KumoSQL-Rust: a versioned framework-neutral JSON manifest and Rust builders that load into the shared fact model with evidence, and a bridge that hands only admitte…"
+2026-12-12T18:47:09.467994Z,kumosql-cli,0.3.0,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"The kumosql command: offline, deterministic JSON reports on Dataform projects, Malloy models, Malloy serving and profile containment, a thin front end over the KumoSQL-Rust libraries"
+2026-12-12T18:47:19.930345Z,pearl-log,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,The log and fold-as-projection: history that resumes.
+2026-12-12T18:47:29.383364Z,igel-manifest,2027.1.0-rc.1,0,0,,Cargo.toml and Igel.toml manifest parser for the Igel build system
+2026-12-12T18:50:14.984126Z,tapid-advisories,0.0.1,0,0,https://github.com/LimeTip/tapid,Offline matching of public OSV advisory snapshots against exact package versions
+2026-12-12T18:50:28.523286Z,tapid-security-provider,0.0.0,0,0,https://github.com/LimeTip/tapid,Placeholder reserving the name for Tapid's security evidence provider. Use 0.0.1 or later.
+2026-12-12T18:51:02.139139Z,lobo-macros,0.1.0,0,0,https://github.com/aglis-lab/lobo,"Procedural macros (`ui!`, `#[derive(Widget)]`, `#[derive(Model)]`) for Lobo."
+2026-12-12T18:51:03.069254Z,lobo-renderer,0.1.0,0,0,https://github.com/aglis-lab/lobo,"Backend-agnostic drawing trait, retained display-list scene, frame codec, and shared text shaping for Lobo."
+2026-12-12T18:51:06.602116Z,lobo-core,0.1.0,0,0,https://github.com/aglis-lab/lobo,"Headless declarative widget tree, reactive signals, layout, Material 3 widgets, accessibility semantics, and host-driven Engine for Lobo."
+2026-12-12T18:51:07.405757Z,lobo-renderer-cpu,0.1.0,0,0,https://github.com/aglis-lab/lobo,CPU vector & text rasterizer backend for Lobo built on vello_cpu and parley.
+2026-12-12T18:51:07.995718Z,lobo-renderer-gpu,0.1.0,0,0,https://github.com/aglis-lab/lobo,"GPU vector, image, and text renderer backend for Lobo built on wgpu and parley."
+2026-12-12T18:51:34.175811Z,pipeline-processing-macros,0.1.0,0,0,https://github.com/skivsoft/pipeline-processing-rs,Attribute macros for pipeline-processing
+2026-12-12T18:54:29.28397Z,pq-lattice-rs,0.2.0,0,0,https://github.com/l4rp7/pq-lattice-rs,"Zero-dependency pure-Rust AVX2 post-quantum cryptography crate implementing NIST FIPS 202, FIPS 203 ML-KEM-768, FIPS 204 ML-DSA-65, and integer-only FN-DSA/Falcon-512 with official NIST ACVP KAT veri…"
+2026-12-12T18:54:38.574096Z,vexil_parser,1.0.0,0,0,https://github.com/l4rp7/vexil,"Strict LL(1) + Pratt parser, GBNF/Lark exporter, canonical/--wire formatter, and human decompiler for Vexil"
+2026-12-12T18:54:47.718751Z,vexil_typeck,1.0.0,0,0,https://github.com/l4rp7/vexil,"Type checker, Zero-'a Ownership & Algebraic Effect Checker, Causal Error Graph, and Speculative Patch Engine"
+2026-12-12T18:54:56.853887Z,vexil_verify,1.0.0,0,0,https://github.com/l4rp7/vexil,Tier-1 Static Interval Prover & Tier-3 Shrinking Property Fuzzer for Vexil contracts
+2026-12-12T18:55:05.610627Z,vexil_lsp,1.0.0,0,0,https://github.com/l4rp7/vexil,vexild — Vexil's AI-First Language Server Protocol (LSP 3.17) daemon
+2026-12-12T18:55:49.985911Z,anydb_grpc,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Single-core HTTP/2 h2c gRPC engine for TiKV, PD and TiCDC on hio"
+2026-12-12T18:56:26.419177Z,rcmg-topo,0.1.0,0,0,https://github.com/yszhao91/rcmg,拓扑结构 - B-Rep、边界表示、欧拉操作
+2026-12-12T18:57:25.169175Z,pearl-provider,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,One provider interface over an OpenAI-compatible wire; DeepSeek first.
+2026-12-12T18:57:28.603209Z,igel-graph,2027.1.0-rc.1,0,0,,"Dependency graph, topological sort, and critical path computation for Igel"
+2026-12-12T18:58:02.084252Z,libhermes-sys,0.0.0,0,0,https://github.com/rust-hermes/rusty_hermes,Reserved for rusty_hermes
+2026-12-12T18:58:03.862789Z,rusty_hermes_macros,0.0.0,0,0,https://github.com/rust-hermes/rusty_hermes,Reserved for rusty_hermes
+2026-12-12T18:58:20.067001Z,bald-elf-replace-image-dynamic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T19:00:12.363718Z,bald-input-cache-merge-scan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T19:00:41.727206Z,because-macros,0.1.0,0,0,https://github.com/udoprog/because,"Errors that know what failed, and why. This crate contains the procedural macros."
+2026-12-12T19:00:45.62897Z,because,0.1.0,0,0,https://github.com/udoprog/because,"Errors that know what failed, and why."
+2026-12-12T19:01:49.683961Z,lobo-ui,0.1.0,0,0,https://github.com/aglis-lab/lobo,"Flutter-inspired declarative Rust UI framework with reactive signals, retained rendering, Material 3 widgets, and cross-platform desktop/web/mobile runners."
+2026-12-12T19:01:52.59365Z,bald-reloc-jump-sites,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T19:03:02.447052Z,lumora-fx,0.1.0,0,0,https://github.com/Almanakh/lumora-fx,"Soft shadows, glow and materials for iced — from the Lumora DAW"
+2026-12-12T19:04:19.561719Z,bald-resolve-group-prepared,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T19:05:49.86281Z,anydb_net,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Protocol-agnostic per-core TCP/UDS listeners, TLS/ALPN/SNI and million-connection idle dehydration pool over hio"
+2026-12-12T19:05:55.884762Z,arcauth,0.1.0,0,0,https://github.com/calebbuffa/arc,Transport-independent ArcGIS authentication
+2026-12-12T19:06:22.757827Z,rcmg-algo,0.1.0,0,0,https://github.com/yszhao91/rcmg,复合几何与点云计算：网格布尔、圆角、PCA和局部配准
+2026-12-12T19:07:16.378182Z,bald-reloc-scan-ppc64-calls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T19:07:18.968882Z,pearl-tools,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The agent's hands: read, edit, write, and a sandboxed shell."
+2026-12-12T19:07:28.747596Z,igel-fingerprint,2027.1.0-rc.1,0,0,,Content-hash based dirty detection for the Igel build system
+2026-12-12T19:10:52.211043Z,pipeline-processing,0.1.0,0,0,https://github.com/skivsoft/pipeline-processing-rs,Dependency-ordered registered processing pipelines
+2026-12-12T19:12:29.678987Z,laravel-rust-page-speed-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-page-speed,"Rust port of renatomarinho/laravel-page-speed: framework-free HTML optimization transforms and API middleware primitives. Community package, not affiliated with Laravel."
+2026-12-12T19:12:33.018281Z,laravel-rust-page-speed,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-page-speed,"Rust port of renatomarinho/laravel-page-speed: HTML optimization and API performance middleware for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-12T19:12:33.495815Z,xsd-datatypes,0.1.0-alpha.1,0,0,https://github.com/legra-ai/xsd-datatypes,Checked XML Schema datatype lexical mappings and exact values
+2026-12-12T19:13:12.291176Z,trasse,0.0.1,0,0,,"An open GIS for utility networks, electricity and fibre first: where it lies, what it is connected to, since when, and how we know"
+2026-12-12T19:15:53.414686Z,anydb_pg_err,0.1.0,0,0,https://atomgit.com/anydb/anydb,"PostgreSQL 19 SQLSTATE catalogue, canonical error constructors and type OID map"
+2026-12-12T19:16:07.675911Z,strsimd,0.0.0,0,0,,Temporary reservation for this crate name.
+2026-12-12T19:17:27.088264Z,pearl-runner,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The loop that moves the queue: dispatch, call, drain steering, persist."
+2026-12-12T19:17:28.428176Z,igel-compiler,2027.1.0-rc.1,0,0,,Direct rustc invocation and build script runner for the Igel build system
+2026-12-12T19:18:12.274532Z,av-gpu-client,0.7.0-alpha2,0,0,https://github.com/ChillFish8/av-denoise,Shared Vulkan and Metal compute client for av-denoise and related video tools
+2026-12-12T19:21:52.745566Z,byteclear,0.0.1,0,0,https://github.com/byteclear/byteclear,Check packages against a shared registry of security reviews before installing them

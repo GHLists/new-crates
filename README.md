@@ -8,84 +8,101 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 18:21 UTC
+## Latest list — 2026-12-12 19:22 UTC
 
-New crates published between 2026-12-12 17:19 UTC and 2026-12-12 18:21 UTC.
+New crates published between 2026-12-12 18:21 UTC and 2026-12-12 19:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T18-21-10-813895Z.csv)
+[Full CSV](data/new-crates-2026-12-12T19-22-25-808436Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 17:21:19 | [zup-archive](https://crates.io/crates/zup-archive) | 0.1.0 | 0 | Read and write .zup archives: the content-deduplicated, dictionary-compressed a… |
-| 2026-12-12 17:24:42 | [kernite-dense](https://crates.io/crates/kernite-dense) | 0.10.0 | 0 | Dense products of tokens each alone on NVIDIA GPUs, the same bit for bit of any… |
-| 2026-12-12 17:26:19 | [rcmg-collision](https://crates.io/crates/rcmg-collision) | 0.1.0 | 0 | RCMG 通用碰撞检测算法 |
-| 2026-12-12 17:28:56 | [playnote](https://crates.io/crates/playnote) | 0.1.0 | 0 | Extract melody from audio files and transcribe to jianpu (numbered notation) |
-| 2026-12-12 17:29:28 | [ull-lis2dw12](https://crates.io/crates/ull-lis2dw12) | 0.1.0 | 0 | no_std embedded-hal-async 1.0 I2C driver for the ST LIS2DW12 accelerometer |
-| 2026-12-12 17:29:32 | [ull-max17048](https://crates.io/crates/ull-max17048) | 0.1.0 | 0 | no_std embedded-hal-async 1.0 I2C driver for Maxim MAX17048 single-cell fuel ga… |
-| 2026-12-12 17:36:19 | [rcmg-optim](https://crates.io/crates/rcmg-optim) | 0.1.0 | 0 | 优化算法 - 非线性优化、方程求解、曲线拟合 |
-| 2026-12-12 17:36:47 | [devsh](https://crates.io/crates/devsh) | 0.1.0 | 0 | Devsh is a customizable, developer-friendly command-line shell written in Rust. |
-| 2026-12-12 17:37:08 | [appdist](https://crates.io/crates/appdist) | 0.1.0 | 0 | appdist |
-| 2026-12-12 17:39:24 | [ull-max30101](https://crates.io/crates/ull-max30101) | 0.1.0 | 0 | no_std embedded-hal-async 1.0 I2C driver for the Maxim MAX30101 pulse oximeter… |
-| 2026-12-12 17:39:58 | [upgrade_self](https://crates.io/crates/upgrade_self) | 0.1.0 | 0 | upgrade_self |
-| 2026-12-12 17:43:13 | [hadronz](https://crates.io/crates/hadronz) | 0.0.1 | 0 | Particle physics, CERN and the LHC: event generator, accelerator chain and Higg… |
-| 2026-12-12 17:45:48 | [upgrade_meta](https://crates.io/crates/upgrade_meta) | 0.1.0 | 0 | Release archive metadata and mirror URL rendering for self-upgrade |
-| 2026-12-12 17:46:21 | [rcmg-constraints](https://crates.io/crates/rcmg-constraints) | 0.1.0 | 0 | Constraint system for RCMG (geometric, kinematic, contact constraints) |
-| 2026-12-12 17:48:02 | [post-envelope](https://crates.io/crates/post-envelope) | 0.2.0 | 0 | post: post-quantum envelope encryption (spec v0.2). Pre-1.0; do not protect rea… |
-| 2026-12-12 17:48:04 | [post-cli](https://crates.io/crates/post-cli) | 0.2.0 | 0 | post: the command-line tool and upgrade runner for post, post-quantum envelope… |
-| 2026-12-12 17:50:42 | [bluetape-rs-serialization](https://crates.io/crates/bluetape-rs-serialization) | 0.5.1 | 0 | Rust-native serialization contracts for bluetape-rs. |
-| 2026-12-12 17:53:52 | [bookinfo](https://crates.io/crates/bookinfo) | 1.0.0 | 0 | Client for a free book API: books, authors, series and ISBNs |
-| 2026-12-12 17:54:09 | [typecast-termbase-greyscript](https://crates.io/crates/typecast-termbase-greyscript) | 0.1.1 | 0 | GreyScript encoders and decoders of typecast's termbase codec for typedef union… |
-| 2026-12-12 17:54:15 | [monitorio](https://crates.io/crates/monitorio) | 3.2.0 | 0 | Official Rust SDK for Monitor.io: job monitoring, error tracking, telemetry pin… |
-| 2026-12-12 17:54:34 | [mlkit-core](https://crates.io/crates/mlkit-core) | 1.0.1 | 0 | Core traits, errors, schema-aware tabular types, and versioned artifact I/O for… |
-| 2026-12-12 17:54:34 | [mlkit-derive](https://crates.io/crates/mlkit-derive) | 1.0.1 | 0 | Derive macros for mlkit-rs: #[derive(ParamSpace)] typed hyperparameter grids an… |
-| 2026-12-12 17:54:35 | [mlkit-ensemble](https://crates.io/crates/mlkit-ensemble) | 1.0.1 | 0 | Pure-Rust linear models, decision trees, random forest, gradient boosting, and… |
-| 2026-12-12 17:54:35 | [mlkit-preprocessing](https://crates.io/crates/mlkit-preprocessing) | 1.0.1 | 0 | Scalers, imputers, encoders, and feature selectors for mlkit-rs |
-| 2026-12-12 17:54:36 | [mlkit-model-selection](https://crates.io/crates/mlkit-model-selection) | 1.0.1 | 0 | Cross-validation, metrics, grid / randomized / halving search, RFECV, and permu… |
-| 2026-12-12 17:55:20 | [urc-span](https://crates.io/crates/urc-span) | 0.1.0 | 0 | Source files, spans, interned symbols and diagnostics for urc |
-| 2026-12-12 17:55:24 | [urc-syntax](https://crates.io/crates/urc-syntax) | 0.1.0 | 0 | Lexer, syntax tree and parser for urc |
-| 2026-12-12 17:55:31 | [urc-resolve](https://crates.io/crates/urc-resolve) | 0.1.0 | 0 | Module loading, cfg, macro expansion and name resolution for urc |
-| 2026-12-12 17:55:35 | [urc-hir](https://crates.io/crates/urc-hir) | 0.1.0 | 0 | The high-level IR of urc: lowered, desugared, names resolved |
-| 2026-12-12 17:55:41 | [urc-ty](https://crates.io/crates/urc-ty) | 0.1.0 | 0 | Types, trait solving and type checking for urc |
-| 2026-12-12 17:56:18 | [rcmg-curve](https://crates.io/crates/rcmg-curve) | 0.1.0 | 0 | 曲线数学 - 贝塞尔、B 样条、NURBS |
-| 2026-12-12 17:57:33 | [urc-mir](https://crates.io/crates/urc-mir) | 0.1.0 | 0 | MIR, layouts and monomorphization for urc |
-| 2026-12-12 17:57:47 | [algoritmz](https://crates.io/crates/algoritmz) | 0.0.1 | 0 | Learn algorithms by watching them run: the 26 lessons of the algoritmz desktop… |
-| 2026-12-12 17:58:24 | [bald-pe-driver-lto-roots](https://crates.io/crates/bald-pe-driver-lto-roots) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 17:58:53 | [ull-sht3x](https://crates.io/crates/ull-sht3x) | 0.1.0 | 0 | no_std embedded-hal-async 1.0 I2C driver for Sensirion SHT3x-DIS humidity and t… |
-| 2026-12-12 18:01:00 | [bytesize-parser](https://crates.io/crates/bytesize-parser) | 0.0.0 | 0 | Temporary reservation for this crate name. |
-| 2026-12-12 18:01:22 | [tee-signer](https://crates.io/crates/tee-signer) | 0.1.0 | 0 | tee-signer trusted core: PSBT classification, mandate (policy) engine, canonica… |
-| 2026-12-12 18:02:32 | [runi-toml](https://crates.io/crates/runi-toml) | 0.1.0 | 0 | A strict TOML v1.0.0 reader: the document as values, with the line and column o… |
-| 2026-12-12 18:02:37 | [runi-tree](https://crates.io/crates/runi-tree) | 0.1.0 | 0 | Subtree sums, maxima and top-k over a hierarchy, kept current as single nodes c… |
-| 2026-12-12 18:03:25 | [runi-barn-opensearch](https://crates.io/crates/runi-barn-opensearch) | 0.1.1 | 0 | Index a Barn table's change feed into OpenSearch through the _bulk API: idempot… |
-| 2026-12-12 18:03:33 | [runi-barn-otel](https://crates.io/crates/runi-barn-otel) | 0.1.1 | 0 | OpenTelemetry traces and metrics for Barn: a Store wrapper counting and timing… |
-| 2026-12-12 18:04:12 | [duplex-test-support](https://crates.io/crates/duplex-test-support) | 0.1.1 | 0 | Test helpers for duplex: an in-memory driver, a manual clock and scheduler, a f… |
-| 2026-12-12 18:04:35 | [phonekit](https://crates.io/crates/phonekit) | 0.1.0 | 0 | Termux phone toolkit: tailnet status page, photo watcher, location and gallery… |
-| 2026-12-12 18:04:36 | [phonekit-mac](https://crates.io/crates/phonekit-mac) | 0.1.0 | 0 | macOS companion for phonekit: doctor, tunnel supervisor, thumbnail pre-generati… |
-| 2026-12-12 18:04:37 | [waraqa](https://crates.io/crates/waraqa) | 0.1.0 | 0 | Fast, offline Arabic OCR for modern and classical (turath) printed books on CPU… |
-| 2026-12-12 18:04:53 | [waraqa-cli](https://crates.io/crates/waraqa-cli) | 0.1.0 | 0 | Fast, offline Arabic OCR for modern and classical (turath) printed books on CPU. |
-| 2026-12-12 18:05:42 | [laravel-tenantry-macros](https://crates.io/crates/laravel-tenantry-macros) | 0.3.0 | 0 | Internal to laravel-tenantry, and not for direct use: the attributes of tenant… |
-| 2026-12-12 18:06:17 | [rcmg-robot](https://crates.io/crates/rcmg-robot) | 0.1.0 | 0 | RCMG 机器人运动学与控制算法 |
-| 2026-12-12 18:07:28 | [hyprlift](https://crates.io/crates/hyprlift) | 0.1.0 | 0 | Bounded, function-local optimization for urc's direct native backend |
-| 2026-12-12 18:07:40 | [mlkit-pipeline](https://crates.io/crates/mlkit-pipeline) | 1.0.1 | 0 | Composable static and dynamic ML pipelines and mixed-type ColumnTransformer for… |
-| 2026-12-12 18:07:53 | [torquez](https://crates.io/crates/torquez) | 0.0.1 | 0 | torquez engine model in Rust: four-stroke cycle and full-load torque/power curv… |
-| 2026-12-12 18:08:11 | [typeport-generator-greyscript](https://crates.io/crates/typeport-generator-greyscript) | 0.1.1 | 0 | The GreyScript language of typeport's code generation: the termbase encoders an… |
-| 2026-12-12 18:15:34 | [cloakdb](https://crates.io/crates/cloakdb) | 0.8.1 | 0 | Policy-driven database masking, subsetting and audit reports for test environme… |
-| 2026-12-12 18:15:49 | [vinex](https://crates.io/crates/vinex) | 0.1.0-alpha.1 | 0 | Plain-text reactive calculations that humans and LLMs can read, write and trust |
-| 2026-12-12 18:16:18 | [rcmg-ffi](https://crates.io/crates/rcmg-ffi) | 0.1.0 | 0 | 外部语言绑定 - C/Python/JavaScript FFI |
-| 2026-12-12 18:16:46 | [kuickklust](https://crates.io/crates/kuickklust) | 0.1.0 | 0 | Fast reference-free clustering and consensus calling for long-read 16S rRNA amp… |
-| 2026-12-12 18:16:58 | [gridoxide-cli](https://crates.io/crates/gridoxide-cli) | 0.7.0 | 0 | gridox: the gridoxide command line — power flow, state estimation, short circui… |
-| 2026-12-12 18:17:09 | [roll-core](https://crates.io/crates/roll-core) | 0.1.0 | 0 | Dice-expression parsing, rolling and probability for tabletop RPGs (no_std, the… |
-| 2026-12-12 18:17:11 | [pearl-gwt-macros](https://crates.io/crates/pearl-gwt-macros) | 0.1.0 | 0 | The `gwt!` macro: a story named by its own Given-When-Then clauses. |
-| 2026-12-12 18:17:27 | [pearl-gwt](https://crates.io/crates/pearl-gwt) | 0.1.0 | 0 | Stories in Given-When-Then clauses, with their side effects in a room. |
-| 2026-12-12 18:17:29 | [urc-codegen](https://crates.io/crates/urc-codegen) | 0.1.0 | 0 | Machine code generation for urc: x86-64 from MIR, ELF objects, linking |
-| 2026-12-12 18:17:38 | [pearl-text](https://crates.io/crates/pearl-text) | 0.1.0 | 0 | The text a human edits -- characters, a caret, and the words an editor speaks |
-| 2026-12-12 18:17:48 | [mlkit-adapters](https://crates.io/crates/mlkit-adapters) | 1.0.1 | 0 | Optional linfa, Arrow, Polars, and Perpetual adapters for mlkit-rs |
-| 2026-12-12 18:17:53 | [dtective](https://crates.io/crates/dtective) | 0.1.0 | 0 | Devicetree tools |
-| 2026-12-12 18:17:54 | [pearl-vim](https://crates.io/crates/pearl-vim) | 0.1.0 | 0 | Vim's modal text-editing keys as a state machine, with tables the host can rewr… |
-| 2026-12-12 18:18:07 | [pearl-emacs](https://crates.io/crates/pearl-emacs) | 0.1.0 | 0 | Emacs's text-editing keys as a state machine, with a table the host can rewrite |
-| 2026-12-12 18:19:23 | [yarn-native](https://crates.io/crates/yarn-native) | 0.1.0 | 0 | Native YARN client foundations for Rust |
-| 2026-12-12 18:19:25 | [atlas-monkey](https://crates.io/crates/atlas-monkey) | 0.1.0 | 0 | One ops-console theme, dark and light, as feature-gated CSS, JS and tokens: run… |
-| 2026-12-12 18:20:31 | [portway-core](https://crates.io/crates/portway-core) | 0.7.1 | 0 | Embeddable compression-first HTTP forwarding and receiving |
-| 2026-12-12 18:20:34 | [portway](https://crates.io/crates/portway) | 0.7.1 | 0 | A compression-first HTTP forwarder for LLM agents: with a cooperating receiver,… |
+| 2026-12-12 18:21:20 | [orion-scan-core](https://crates.io/crates/orion-scan-core) | 0.1.0 | 0 | Core scanning, risk, and export library for Orion. |
+| 2026-12-12 18:22:25 | [orion-scan](https://crates.io/crates/orion-scan) | 0.1.0 | 0 | Command-line interface for Orion. |
+| 2026-12-12 18:22:42 | [wsrs](https://crates.io/crates/wsrs) | 0.1.0 | 0 | Sans-I/O WebSocket (RFC 6455) library |
+| 2026-12-12 18:24:30 | [kyloo-auth](https://crates.io/crates/kyloo-auth) | 0.1.0 | 0 | SDK de Kyloo Accounts para productos en Rust: verificación de tokens, paso de c… |
+| 2026-12-12 18:25:13 | [nodedb-srid](https://crates.io/crates/nodedb-srid) | 0.7.0 | 0 | Spatial reference system identifiers for NodeDB: SRID codes, CRS names and the… |
+| 2026-12-12 18:25:16 | [nodedb-crs](https://crates.io/crates/nodedb-crs) | 0.7.0 | 0 | Coordinate reference systems for NodeDB: EPSG registry, PROJ-string parsing, pr… |
+| 2026-12-12 18:25:24 | [nodedb-raster](https://crates.io/crates/nodedb-raster) | 0.7.0 | 0 | Sans-IO raster decoding (GeoTIFF/COG) for NodeDB array bulk loads |
+| 2026-12-12 18:25:37 | [nodedb-raster-load](https://crates.io/crates/nodedb-raster-load) | 0.7.0 | 0 | Raster-to-array load planning for NodeDB: band mapping, grid alignment, nodata… |
+| 2026-12-12 18:26:22 | [rcmg-game](https://crates.io/crates/rcmg-game) | 0.1.0 | 0 | RCMG 游戏领域数学与几何适配 |
+| 2026-12-12 18:27:03 | [saolakit](https://crates.io/crates/saolakit) | 0.1.0 | 0 | Runtime for native Saola desktop apps: GTK 4 on Linux, WinUI 3 on Windows, driv… |
+| 2026-12-12 18:27:29 | [pearl-keys-playground](https://crates.io/crates/pearl-keys-playground) | 0.1.0 | 0 | Try pearl's vim and emacs keys in a live terminal |
+| 2026-12-12 18:27:35 | [igel-urc](https://crates.io/crates/igel-urc) | 0.1.0 | 0 | URC (Ultra Rust Compiler): a native Rust compiler for the Igel build system |
+| 2026-12-12 18:28:22 | [mlkit-rs](https://crates.io/crates/mlkit-rs) | 1.0.1 | 0 | Pure-Rust classical machine learning toolkit: Pipelines, ColumnTransformer, Pre… |
+| 2026-12-12 18:28:25 | [rappel](https://crates.io/crates/rappel) | 0.1.0 | 0 | Rappel: a minimal GTK app to search your coding agent's sessions and read the m… |
+| 2026-12-12 18:29:59 | [render-bridge](https://crates.io/crates/render-bridge) | 0.1.0 | 0 | Dear ImGui overlay drawn inside OpenGL or Vulkan applications on Windows x64 by… |
+| 2026-12-12 18:32:39 | [fleetperch-core](https://crates.io/crates/fleetperch-core) | 0.3.0 | 0 | Core of FleetPerch: normalized agent event schema, SQLite store, redaction and… |
+| 2026-12-12 18:32:58 | [fleetperch-adapters](https://crates.io/crates/fleetperch-adapters) | 0.3.0 | 0 | FleetPerch adapters: turn each AI coding agent's logs and hooks into normalized… |
+| 2026-12-12 18:34:28 | [fleetperch](https://crates.io/crates/fleetperch) | 0.3.0 | 0 | FleetPerch: open-source, local-first real-time monitor and dashboard for AI cod… |
+| 2026-12-12 18:35:11 | [flowui](https://crates.io/crates/flowui) | 0.0.1-alpha.0 | 0 | A desktop UI library for GPUI in development. This prerelease has no public API. |
+| 2026-12-12 18:36:17 | [rcmg-physics](https://crates.io/crates/rcmg-physics) | 0.1.0 | 0 | RCMG 自有物理仿真内核 - 刚体动力学、碰撞形状与约束求解 |
+| 2026-12-12 18:36:18 | [stak-compress](https://crates.io/crates/stak-compress) | 0.0.0 | 0 | Compression for Stak Scheme |
+| 2026-12-12 18:37:04 | [anydb_frame](https://crates.io/crates/anydb_frame) | 0.1.0 | 0 | Adaptive LZ4 compression frame with CRC32 integrity |
+| 2026-12-12 18:37:09 | [anydb_fts_core](https://crates.io/crates/anydb_fts_core) | 0.1.0 | 0 | Multilingual full-text segmentation and query kernel powered by mcut and lexf |
+| 2026-12-12 18:37:13 | [anydb_int](https://crates.io/crates/anydb_int) | 0.1.0 | 0 | Checked fixed-width integer arithmetic, decimal text and binary codecs for anydb |
+| 2026-12-12 18:37:21 | [anydb_base](https://crates.io/crates/anydb_base) | 0.1.0 | 0 | Shared identifiers, key ranges, numeric values, datum and batch primitives for… |
+| 2026-12-12 18:37:24 | [pearl-core](https://crates.io/crates/pearl-core) | 0.1.0 | 0 | The task queue: a persistent, editable tree of work the runner drains. |
+| 2026-12-12 18:37:28 | [anydb_engine_spi](https://crates.io/crates/anydb_engine_spi) | 0.1.0 | 0 | Protocol-agnostic static-dispatch SPI traits shared across all anydb engines |
+| 2026-12-12 18:37:29 | [igel-common](https://crates.io/crates/igel-common) | 2027.1.0-rc.1 | 0 | Shared types, errors, and utilities for the Igel build system |
+| 2026-12-12 18:37:43 | [globi](https://crates.io/crates/globi) | 0.0.0 | 0 | GlobiGuard Agent. Name reserved; the first release is in preparation. |
+| 2026-12-12 18:37:52 | [globiguard](https://crates.io/crates/globiguard) | 0.0.0 | 0 | GlobiGuard Agent. Name reserved; the first release is in preparation. |
+| 2026-12-12 18:39:00 | [rbcop-ruby-prism](https://crates.io/crates/rbcop-ruby-prism) | 1.9.0 | 0 | ruby-prism with the changes rbcop needs. Not a general-purpose copy: use ruby-p… |
+| 2026-12-12 18:39:06 | [rbcop-rubydex](https://crates.io/crates/rbcop-rubydex) | 0.4.1 | 0 | The Rust core of the rubydex gem, as rbcop uses it. Not a general-purpose copy:… |
+| 2026-12-12 18:39:12 | [rbcop](https://crates.io/crates/rbcop) | 0.4.0 | 0 | RuboCop reimplemented in Rust, aiming for byte-identical output |
+| 2026-12-12 18:42:53 | [chifit](https://crates.io/crates/chifit) | 0.2.0 | 0 | Zero-cost, stack-allocated non-linear least squares curve fitting (Levenberg-Ma… |
+| 2026-12-12 18:44:19 | [deco-core](https://crates.io/crates/deco-core) | 0.2.0 | 0 | Bühlmann ZH-L16 decompression model with Gradient Factors. no_std, allocation-f… |
+| 2026-12-12 18:45:47 | [anydb_kv_proto](https://crates.io/crates/anydb_kv_proto) | 0.1.0 | 0 | Checked-in pure-Rust prost messages and gRPC paths for TiKV 9, PD 9 and TiCDC |
+| 2026-12-12 18:46:18 | [rcmg-surface](https://crates.io/crates/rcmg-surface) | 0.1.0 | 0 | 曲面数学 - NURBS 曲面、细分曲面、隐式曲面 |
+| 2026-12-12 18:46:57 | [kumosql-facts](https://crates.io/crates/kumosql-facts) | 0.3.0 | 0 | Shared fact model for KumoSQL-Rust: scoped row predicates, uniqueness, non-null… |
+| 2026-12-12 18:47:05 | [kumosql-checks](https://crates.io/crates/kumosql-checks) | 0.3.0 | 0 | Zero-row BigQuery violation SQL, standalone check scripts and Dataform assertio… |
+| 2026-12-12 18:47:05 | [kumosql-contracts](https://crates.io/crates/kumosql-contracts) | 0.3.0 | 0 | Standalone warehouse contracts for KumoSQL-Rust: a versioned framework-neutral… |
+| 2026-12-12 18:47:09 | [kumosql-cli](https://crates.io/crates/kumosql-cli) | 0.3.0 | 0 | The kumosql command: offline, deterministic JSON reports on Dataform projects,… |
+| 2026-12-12 18:47:19 | [pearl-log](https://crates.io/crates/pearl-log) | 0.1.0 | 0 | The log and fold-as-projection: history that resumes. |
+| 2026-12-12 18:47:29 | [igel-manifest](https://crates.io/crates/igel-manifest) | 2027.1.0-rc.1 | 0 | Cargo.toml and Igel.toml manifest parser for the Igel build system |
+| 2026-12-12 18:50:14 | [tapid-advisories](https://crates.io/crates/tapid-advisories) | 0.0.1 | 0 | Offline matching of public OSV advisory snapshots against exact package versions |
+| 2026-12-12 18:50:28 | [tapid-security-provider](https://crates.io/crates/tapid-security-provider) | 0.0.0 | 0 | Placeholder reserving the name for Tapid's security evidence provider. Use 0.0.… |
+| 2026-12-12 18:51:02 | [lobo-macros](https://crates.io/crates/lobo-macros) | 0.1.0 | 0 | Procedural macros (`ui!`, `#[derive(Widget)]`, `#[derive(Model)]`) for Lobo. |
+| 2026-12-12 18:51:03 | [lobo-renderer](https://crates.io/crates/lobo-renderer) | 0.1.0 | 0 | Backend-agnostic drawing trait, retained display-list scene, frame codec, and s… |
+| 2026-12-12 18:51:06 | [lobo-core](https://crates.io/crates/lobo-core) | 0.1.0 | 0 | Headless declarative widget tree, reactive signals, layout, Material 3 widgets,… |
+| 2026-12-12 18:51:07 | [lobo-renderer-cpu](https://crates.io/crates/lobo-renderer-cpu) | 0.1.0 | 0 | CPU vector & text rasterizer backend for Lobo built on vello_cpu and parley. |
+| 2026-12-12 18:51:07 | [lobo-renderer-gpu](https://crates.io/crates/lobo-renderer-gpu) | 0.1.0 | 0 | GPU vector, image, and text renderer backend for Lobo built on wgpu and parley. |
+| 2026-12-12 18:51:34 | [pipeline-processing-macros](https://crates.io/crates/pipeline-processing-macros) | 0.1.0 | 0 | Attribute macros for pipeline-processing |
+| 2026-12-12 18:54:29 | [pq-lattice-rs](https://crates.io/crates/pq-lattice-rs) | 0.2.0 | 0 | Zero-dependency pure-Rust AVX2 post-quantum cryptography crate implementing NIS… |
+| 2026-12-12 18:54:38 | [vexil_parser](https://crates.io/crates/vexil_parser) | 1.0.0 | 0 | Strict LL(1) + Pratt parser, GBNF/Lark exporter, canonical/--wire formatter, an… |
+| 2026-12-12 18:54:47 | [vexil_typeck](https://crates.io/crates/vexil_typeck) | 1.0.0 | 0 | Type checker, Zero-'a Ownership & Algebraic Effect Checker, Causal Error Graph,… |
+| 2026-12-12 18:54:56 | [vexil_verify](https://crates.io/crates/vexil_verify) | 1.0.0 | 0 | Tier-1 Static Interval Prover & Tier-3 Shrinking Property Fuzzer for Vexil cont… |
+| 2026-12-12 18:55:05 | [vexil_lsp](https://crates.io/crates/vexil_lsp) | 1.0.0 | 0 | vexild — Vexil's AI-First Language Server Protocol (LSP 3.17) daemon |
+| 2026-12-12 18:55:49 | [anydb_grpc](https://crates.io/crates/anydb_grpc) | 0.1.0 | 0 | Single-core HTTP/2 h2c gRPC engine for TiKV, PD and TiCDC on hio |
+| 2026-12-12 18:56:26 | [rcmg-topo](https://crates.io/crates/rcmg-topo) | 0.1.0 | 0 | 拓扑结构 - B-Rep、边界表示、欧拉操作 |
+| 2026-12-12 18:57:25 | [pearl-provider](https://crates.io/crates/pearl-provider) | 0.1.0 | 0 | One provider interface over an OpenAI-compatible wire; DeepSeek first. |
+| 2026-12-12 18:57:28 | [igel-graph](https://crates.io/crates/igel-graph) | 2027.1.0-rc.1 | 0 | Dependency graph, topological sort, and critical path computation for Igel |
+| 2026-12-12 18:58:02 | [libhermes-sys](https://crates.io/crates/libhermes-sys) | 0.0.0 | 0 | Reserved for rusty_hermes |
+| 2026-12-12 18:58:03 | [rusty_hermes_macros](https://crates.io/crates/rusty_hermes_macros) | 0.0.0 | 0 | Reserved for rusty_hermes |
+| 2026-12-12 18:58:20 | [bald-elf-replace-image-dynamic](https://crates.io/crates/bald-elf-replace-image-dynamic) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 19:00:12 | [bald-input-cache-merge-scan](https://crates.io/crates/bald-input-cache-merge-scan) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 19:00:41 | [because-macros](https://crates.io/crates/because-macros) | 0.1.0 | 0 | Errors that know what failed, and why. This crate contains the procedural macro… |
+| 2026-12-12 19:00:45 | [because](https://crates.io/crates/because) | 0.1.0 | 0 | Errors that know what failed, and why. |
+| 2026-12-12 19:01:49 | [lobo-ui](https://crates.io/crates/lobo-ui) | 0.1.0 | 0 | Flutter-inspired declarative Rust UI framework with reactive signals, retained… |
+| 2026-12-12 19:01:52 | [bald-reloc-jump-sites](https://crates.io/crates/bald-reloc-jump-sites) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 19:03:02 | [lumora-fx](https://crates.io/crates/lumora-fx) | 0.1.0 | 0 | Soft shadows, glow and materials for iced — from the Lumora DAW |
+| 2026-12-12 19:04:19 | [bald-resolve-group-prepared](https://crates.io/crates/bald-resolve-group-prepared) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 19:05:49 | [anydb_net](https://crates.io/crates/anydb_net) | 0.1.0 | 0 | Protocol-agnostic per-core TCP/UDS listeners, TLS/ALPN/SNI and million-connecti… |
+| 2026-12-12 19:05:55 | [arcauth](https://crates.io/crates/arcauth) | 0.1.0 | 0 | Transport-independent ArcGIS authentication |
+| 2026-12-12 19:06:22 | [rcmg-algo](https://crates.io/crates/rcmg-algo) | 0.1.0 | 0 | 复合几何与点云计算：网格布尔、圆角、PCA和局部配准 |
+| 2026-12-12 19:07:16 | [bald-reloc-scan-ppc64-calls](https://crates.io/crates/bald-reloc-scan-ppc64-calls) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 19:07:18 | [pearl-tools](https://crates.io/crates/pearl-tools) | 0.1.0 | 0 | The agent's hands: read, edit, write, and a sandboxed shell. |
+| 2026-12-12 19:07:28 | [igel-fingerprint](https://crates.io/crates/igel-fingerprint) | 2027.1.0-rc.1 | 0 | Content-hash based dirty detection for the Igel build system |
+| 2026-12-12 19:10:52 | [pipeline-processing](https://crates.io/crates/pipeline-processing) | 0.1.0 | 0 | Dependency-ordered registered processing pipelines |
+| 2026-12-12 19:12:29 | [laravel-rust-page-speed-core](https://crates.io/crates/laravel-rust-page-speed-core) | 0.1.0 | 0 | Rust port of renatomarinho/laravel-page-speed: framework-free HTML optimization… |
+| 2026-12-12 19:12:33 | [laravel-rust-page-speed](https://crates.io/crates/laravel-rust-page-speed) | 0.1.0 | 0 | Rust port of renatomarinho/laravel-page-speed: HTML optimization and API perfor… |
+| 2026-12-12 19:12:33 | [xsd-datatypes](https://crates.io/crates/xsd-datatypes) | 0.1.0-alpha.1 | 0 | Checked XML Schema datatype lexical mappings and exact values |
+| 2026-12-12 19:13:12 | [trasse](https://crates.io/crates/trasse) | 0.0.1 | 0 | An open GIS for utility networks, electricity and fibre first: where it lies, w… |
+| 2026-12-12 19:15:53 | [anydb_pg_err](https://crates.io/crates/anydb_pg_err) | 0.1.0 | 0 | PostgreSQL 19 SQLSTATE catalogue, canonical error constructors and type OID map |
+| 2026-12-12 19:16:07 | [strsimd](https://crates.io/crates/strsimd) | 0.0.0 | 0 | Temporary reservation for this crate name. |
+| 2026-12-12 19:17:27 | [pearl-runner](https://crates.io/crates/pearl-runner) | 0.1.0 | 0 | The loop that moves the queue: dispatch, call, drain steering, persist. |
+| 2026-12-12 19:17:28 | [igel-compiler](https://crates.io/crates/igel-compiler) | 2027.1.0-rc.1 | 0 | Direct rustc invocation and build script runner for the Igel build system |
+| 2026-12-12 19:18:12 | [av-gpu-client](https://crates.io/crates/av-gpu-client) | 0.7.0-alpha2 | 0 | Shared Vulkan and Metal compute client for av-denoise and related video tools |
+| 2026-12-12 19:21:52 | [byteclear](https://crates.io/crates/byteclear) | 0.0.1 | 0 | Check packages against a shared registry of security reviews before installing… |
 
 ## Data source
 
