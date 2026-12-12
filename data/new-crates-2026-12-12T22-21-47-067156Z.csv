@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T21:24:08.960158Z,mac-app-updater,0.1.0,0,0,https://github.com/eugene-tea/mac-app-updater,"Self-update for a Mac app released on GitHub as a signed, notarized disk image"
+2026-12-12T21:25:50.919987Z,mpath-pubip,0.1.0,0,0,https://atomgit.com/net3/mpath,"Dual-stack public IPv4/IPv6 discovery via raced STUN, DoH, BitTorrent IPv6 Mainline DHT cold-start, and OS network event monitoring."
+2026-12-12T21:26:21.607834Z,bald-elf-replace-plan-definitions,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:27:09.093492Z,svlang-sdk-sys,0.10.0,0,0,https://github.com/mayurkubavat/svlang,"Raw C11 FFI bindings to libsvlang_sdk_c (ABI v1.2, Apache Arrow C Data Interface, C Plugin SPI)"
+2026-12-12T21:27:19.425306Z,svlang-sdk,0.10.0,0,0,https://github.com/mayurkubavat/svlang,Safe Rust bindings over the frozen svlang-sdk C11 ABI v1.2 (SV + RTL + Analysis + UPF + SystemC + Arrow + Plugins)
+2026-12-12T21:29:20.781032Z,bald-input-cache-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:29:57.030688Z,modkit,0.1.0,0,0,https://github.com/ztripez/modkit,"Compose Rust applications from plugins with typed services, ordered extensions, and no dependencies"
+2026-12-12T21:34:14.536141Z,qg-core,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,"Core models, configuration, stable fingerprints and redaction for QuantumGuard."
+2026-12-12T21:34:34.778678Z,qg-discovery,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,"Ignore-aware, bounded repository discovery for QuantumGuard."
+2026-12-12T21:34:48.951629Z,ysa-sol-utils,0.1.0,0,0,https://github.com/ysaxyz/ysa-sol-utils,Small Solana command-line utilities
+2026-12-12T21:34:50.086917Z,qg-parser,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,Tree-sitter language parsing for QuantumGuard cryptographic scanners.
+2026-12-12T21:35:03.998825Z,qg-policy,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,Versioned post-quantum policy evaluation for QuantumGuard.
+2026-12-12T21:35:19.73331Z,qg-report,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,"JSON, SARIF, CycloneDX CBOM and offline HTML reports for QuantumGuard."
+2026-12-12T21:35:49.013981Z,mpath-punch,0.1.0,0,0,https://atomgit.com/net3/mpath,"Runtime-agnostic NAT traversal coordination, punch strategy traits, backoff, and zero-fd handoff for mpath."
+2026-12-12T21:38:09.961672Z,bald-layout-dyn-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:40:50.436847Z,ghostdrive,0.1.0,0,0,https://github.com/mturacode/ghostdrive,Share a folder peer-to-peer and mount it elsewhere as a read-only drive that fetches verified blocks on demand
+2026-12-12T21:41:09.082824Z,jeffers,0.1.0,0,0,https://github.com/binwalk-ng/jeffers,Cross-platform JFFS2 filesystem extraction tool
+2026-12-12T21:41:23.289695Z,qg-scanner,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,Cryptographic asset detection and normalization for QuantumGuard.
+2026-12-12T21:45:50.563283Z,mpath-hio,0.1.0,0,0,https://atomgit.com/net3/mpath,"Zero-copy UDP/TCP carriers, slab pool, mux and shard driver over the hio runtime for mpath."
+2026-12-12T21:46:05.96607Z,tensa,0.0.1,0,0,https://github.com/tyrchen/tensa,"Unified Rust inference stack for LLM, speech and generative models on Metal and CUDA (early placeholder; code is being consolidated)."
+2026-12-12T21:46:08.071431Z,tensa-core,0.0.1,0,0,https://github.com/tyrchen/tensa,"Core tensor, dtype and shared abstractions for the tensa inference stack (early placeholder)."
+2026-12-12T21:46:10.015374Z,tensa-metal,0.0.1,0,0,https://github.com/tyrchen/tensa,"Apple Metal runtime (buffers, encoders, kernels, weight loading) for the tensa inference stack (early placeholder)."
+2026-12-12T21:46:11.155033Z,tieline,0.1.0,0,0,https://github.com/midnattsol/tieline,"Fast, capability-scoped, delta-aware local NDJSON IPC protocol for tools and AI agent harnesses."
+2026-12-12T21:46:11.423176Z,tensa-cuda,0.0.1,0,0,https://github.com/tyrchen/tensa,NVIDIA CUDA runtime for the tensa inference stack (early placeholder).
+2026-12-12T21:48:23.066829Z,bald-layout-dyn-weak,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:51:35.681826Z,qg-ai,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,Optional BYOK AI provider adapters for QuantumGuard advice.
+2026-12-12T21:54:42.159952Z,decaf448-ffi,0.1.0,0,0,https://github.com/cyphernet-labs/decaf448.zig,Low-level FFI bindings to the freestanding Zig libdecaf448 C library (RFC 9496 Decaf448)
+2026-12-12T21:54:58.366417Z,decaf448,0.1.0,0,0,https://github.com/cyphernet-labs/decaf448.zig,"RFC 9496 Decaf448 prime-order elliptic curve group, scalar arithmetic, key derivation, and homomorphic additive tweaking"
+2026-12-12T21:55:27.217732Z,backpressure,0.1.0-rc1,0,0,https://github.com/joshuadavidthomas/backpressure,Anti-slop code quality backpressure for coding agents across any language
+2026-12-12T21:55:51.227602Z,mpath-boot,0.1.0,0,0,https://atomgit.com/net3/mpath,"Dual-stack 4-lane NAT traversal, STUN reflection, TCP simultaneous open, and obfuscated bootstrap helpers for mpath."
+2026-12-12T21:56:16.272956Z,laravel-rust-clamav-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-clamav,"Rust port of sunspikes/clamav-validator: framework-free ClamAV (clamd) protocol client and scan result types. Community package, not affiliated with Laravel."
+2026-12-12T21:56:19.483618Z,laravel-rust-clamav,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-clamav,"Rust port of sunspikes/clamav-validator: ClamAV virus scan validation for uploads. Community package, not affiliated with Laravel."
+2026-12-12T22:01:59.852269Z,qg-cli,0.1.0,0,0,https://github.com/yablokolabs/quantumguard,QuantumGuard command-line scanner for post-quantum cryptography.
+2026-12-12T22:04:09.415402Z,bald-layout-bin-section-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T22:05:50.263545Z,mpath-ssh,0.1.0,0,0,https://atomgit.com/net3/mpath,Pure-Rust hio async SSHv2 client and control-plane channel for mpath.
+2026-12-12T22:07:05.181363Z,portchime,0.1.0-alpha.1,0,0,https://github.com/portchime/portchime,A command-line utility for creating and validating local TCP service definitions
+2026-12-12T22:13:03.509798Z,bald-layout-dyn-scan-noload,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T22:15:09.587311Z,bald-hash-slots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T22:15:53.413002Z,bbb,0.1.0,0,0,https://atomgit.com/net3/mpath,Cross-platform multipath weak-network SSH-bootstrapped terminal and command runner over mpath and hio.
+2026-12-12T22:21:14.254888Z,unicodekruti,0.1.0,0,0,https://github.com/doc-jawwad/unicodekruti-rust,Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com

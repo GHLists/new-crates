@@ -8,54 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 21:20 UTC
+## Latest list — 2026-12-12 22:21 UTC
 
-New crates published between 2026-12-12 20:18 UTC and 2026-12-12 21:20 UTC.
+New crates published between 2026-12-12 21:20 UTC and 2026-12-12 22:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T21-20-06-522195Z.csv)
+[Full CSV](data/new-crates-2026-12-12T22-21-47-067156Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 20:19:19 | [aeroscore](https://crates.io/crates/aeroscore) | 0.0.0 | 0 | Algorithms for Glider Pilots |
-| 2026-12-12 20:25:39 | [rknit-api](https://crates.io/crates/rknit-api) | 0.0.1 | 0 | What ReadKnit's parts are written to: the content IR, the contract a source and… |
-| 2026-12-12 20:25:42 | [flatshift](https://crates.io/crates/flatshift) | 0.0.1 | 0 | flatshift command line tool (coming soon, see https://flatshift.dev) |
-| 2026-12-12 20:25:42 | [rknit-plugins](https://crates.io/crates/rknit-plugins) | 0.0.1 | 0 | ReadKnit's own export formats, each a plugin: EPUB, Markdown, JSONL, embedding… |
-| 2026-12-12 20:25:44 | [rknit-sources](https://crates.io/crates/rknit-sources) | 0.0.1 | 0 | What ReadKnit reads into its IR, each a source: the web, its pages and their im… |
-| 2026-12-12 20:25:47 | [readknit](https://crates.io/crates/readknit) | 0.0.0 | 0 | The library that stores the IR, and runs reads and renders |
-| 2026-12-12 20:25:51 | [rknit](https://crates.io/crates/rknit) | 0.0.2 | 0 | ReadKnit on the command line, and for assistants and a browser's extension: the… |
-| 2026-12-12 20:25:51 | [mpath-ctl](https://crates.io/crates/mpath-ctl) | 0.1.0 | 0 | Decoupled control-plane bootstrap and signaling channel traits for mpath. |
-| 2026-12-12 20:25:52 | [forga](https://crates.io/crates/forga) | 0.0.1 | 0 | Ultrafast, graph-based organellar genome assembler written in Rust |
-| 2026-12-12 20:28:50 | [hasard-rp-hc05](https://crates.io/crates/hasard-rp-hc05) | 0.3.0 | 0 | Async no_std HC-05 Bluetooth UART driver for RP235x Hasard RISC-V cores. |
-| 2026-12-12 20:33:56 | [loris-core](https://crates.io/crates/loris-core) | 0.1.0 | 0 | Core zero-BAM single-pass RNA-seq genomic profiling, variant calling, fusion de… |
-| 2026-12-12 20:35:40 | [buchfink](https://crates.io/crates/buchfink) | 0.1.0 | 0 | A Rust library for reading and writing DATEV, ISO 20022 CAMT and hledger files. |
-| 2026-12-12 20:35:46 | [loris](https://crates.io/crates/loris) | 0.1.0 | 0 | Single-pass, zero-BAM genomic profiling directly from bulk RNA-seq FASTQs: vari… |
-| 2026-12-12 20:35:52 | [mpath-link](https://crates.io/crates/mpath-link) | 0.1.0 | 0 | Runtime-free datagram/stream link traits, async zero-copy OwnedBuf, and address… |
-| 2026-12-12 20:35:57 | [rknit-core](https://crates.io/crates/rknit-core) | 0.0.1 | 0 | The library that stores the IR, and runs reads and renders |
-| 2026-12-12 20:45:52 | [mpath-core](https://crates.io/crates/mpath-core) | 0.1.0 | 0 | Standalone sans-I/O multipath multi-carrier ARQ protocol state machine. |
-| 2026-12-12 20:54:52 | [exact_distance](https://crates.io/crates/exact_distance) | 0.1.0 | 0 | Exact comparison of planar distances for f64 points |
-| 2026-12-12 20:55:52 | [mpath-nat](https://crates.io/crates/mpath-nat) | 0.1.0 | 0 | Sans-I/O 9-state NAT classifier and RFC 5389 STUN binding codec. |
-| 2026-12-12 20:58:00 | [ksef-for-geeks](https://crates.io/crates/ksef-for-geeks) | 1.0.1 | 0 | KSeF For Geeks - a terminal client for KSeF 2.0, the Polish National e-Invoice… |
-| 2026-12-12 20:58:30 | [kleene-cubecl](https://crates.io/crates/kleene-cubecl) | 0.6.0 | 0 | The kleene-sparse backend on GPUs through CubeCL (wgpu: Vulkan, Metal, DX12). |
-| 2026-12-12 20:58:57 | [wg-proto](https://crates.io/crates/wg-proto) | 0.1.0 | 0 | no_std WireGuard wire protocol implementation for embedded devices |
-| 2026-12-12 20:59:16 | [wg-smoltcp](https://crates.io/crates/wg-smoltcp) | 0.1.0 | 0 | no_std smoltcp Device adapter for wg-proto |
-| 2026-12-12 21:00:03 | [littlefriend](https://crates.io/crates/littlefriend) | 0.1.0 | 0 | Privacy-first Little Friend analytics for desktop apps, CLIs and Rust services |
-| 2026-12-12 21:00:36 | [bald-output-retain-sparse](https://crates.io/crates/bald-output-retain-sparse) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 21:00:45 | [graft-lang](https://crates.io/crates/graft-lang) | 0.1.0 | 0 | A canonical program form for agents, with a thin view for people |
-| 2026-12-12 21:03:11 | [bald-args-pe-lld](https://crates.io/crates/bald-args-pe-lld) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 21:04:02 | [reyra-link](https://crates.io/crates/reyra-link) | 0.1.0 | 0 | The reyra link in two passes: the linker a reyra program names, which gives ori… |
-| 2026-12-12 21:05:55 | [mpath-doh](https://crates.io/crates/mpath-doh) | 0.1.0 | 0 | hio-based multi-source RFC 8484 DoH resolver with bootstrap IP pinning, hedged… |
-| 2026-12-12 21:05:55 | [dicto](https://crates.io/crates/dicto) | 0.8.0 | 0 | Write web apps the way you'd describe them – a tiny, friendly language that com… |
-| 2026-12-12 21:07:08 | [ruststack-frontmatter](https://crates.io/crates/ruststack-frontmatter) | 0.2.0 | 0 | Minimal no_std frontmatter parser for Rust-Super-Skills documents |
-| 2026-12-12 21:07:10 | [usid](https://crates.io/crates/usid) | 0.1.0 | 0 | USID (Unique Sorted ID): short, time-sortable, URL-safe unique IDs in base62 (2… |
-| 2026-12-12 21:07:38 | [ruststack](https://crates.io/crates/ruststack) | 0.2.0 | 0 | Knowledge pipeline CLI for Rust-Super-Skills |
-| 2026-12-12 21:09:44 | [forvalte](https://crates.io/crates/forvalte) | 1.0.0 | 0 | Forvalte billing: offline license verification, purchase flow and webhook verif… |
-| 2026-12-12 21:13:15 | [schedlock-core](https://crates.io/crates/schedlock-core) | 0.1.0 | 0 | Scheduling, leases, retry policies and the in-memory store for schedlock |
-| 2026-12-12 21:13:41 | [cryptokit](https://crates.io/crates/cryptokit) | 0.1.0 | 0 | Cryptographic primitives in Rust: no third-party dependency, no unsafe, no_std… |
-| 2026-12-12 21:15:21 | [bald-layout-assign-reloc-globals](https://crates.io/crates/bald-layout-assign-reloc-globals) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 21:15:26 | [schedlock-mariadb](https://crates.io/crates/schedlock-mariadb) | 0.1.0 | 0 | SQLx mariadb job store for schedlock |
-| 2026-12-12 21:15:27 | [schedlock-postgres](https://crates.io/crates/schedlock-postgres) | 0.1.0 | 0 | SQLx postgres job store for schedlock |
-| 2026-12-12 21:15:30 | [schedlock](https://crates.io/crates/schedlock) | 0.1.0 | 0 | Async Rust job scheduler with renewable leases and optional SQL stores |
-| 2026-12-12 21:15:54 | [mpath-obfs](https://crates.io/crates/mpath-obfs) | 0.1.0 | 0 | Zero-copy ihash packet obfuscation and O(1) session demultiplexing for mpath. |
+| 2026-12-12 21:24:08 | [mac-app-updater](https://crates.io/crates/mac-app-updater) | 0.1.0 | 0 | Self-update for a Mac app released on GitHub as a signed, notarized disk image |
+| 2026-12-12 21:25:50 | [mpath-pubip](https://crates.io/crates/mpath-pubip) | 0.1.0 | 0 | Dual-stack public IPv4/IPv6 discovery via raced STUN, DoH, BitTorrent IPv6 Main… |
+| 2026-12-12 21:26:21 | [bald-elf-replace-plan-definitions](https://crates.io/crates/bald-elf-replace-plan-definitions) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:27:09 | [svlang-sdk-sys](https://crates.io/crates/svlang-sdk-sys) | 0.10.0 | 0 | Raw C11 FFI bindings to libsvlang_sdk_c (ABI v1.2, Apache Arrow C Data Interfac… |
+| 2026-12-12 21:27:19 | [svlang-sdk](https://crates.io/crates/svlang-sdk) | 0.10.0 | 0 | Safe Rust bindings over the frozen svlang-sdk C11 ABI v1.2 (SV + RTL + Analysis… |
+| 2026-12-12 21:29:20 | [bald-input-cache-records](https://crates.io/crates/bald-input-cache-records) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:29:57 | [modkit](https://crates.io/crates/modkit) | 0.1.0 | 0 | Compose Rust applications from plugins with typed services, ordered extensions,… |
+| 2026-12-12 21:34:14 | [qg-core](https://crates.io/crates/qg-core) | 0.1.0 | 0 | Core models, configuration, stable fingerprints and redaction for QuantumGuard. |
+| 2026-12-12 21:34:34 | [qg-discovery](https://crates.io/crates/qg-discovery) | 0.1.0 | 0 | Ignore-aware, bounded repository discovery for QuantumGuard. |
+| 2026-12-12 21:34:48 | [ysa-sol-utils](https://crates.io/crates/ysa-sol-utils) | 0.1.0 | 0 | Small Solana command-line utilities |
+| 2026-12-12 21:34:50 | [qg-parser](https://crates.io/crates/qg-parser) | 0.1.0 | 0 | Tree-sitter language parsing for QuantumGuard cryptographic scanners. |
+| 2026-12-12 21:35:03 | [qg-policy](https://crates.io/crates/qg-policy) | 0.1.0 | 0 | Versioned post-quantum policy evaluation for QuantumGuard. |
+| 2026-12-12 21:35:19 | [qg-report](https://crates.io/crates/qg-report) | 0.1.0 | 0 | JSON, SARIF, CycloneDX CBOM and offline HTML reports for QuantumGuard. |
+| 2026-12-12 21:35:49 | [mpath-punch](https://crates.io/crates/mpath-punch) | 0.1.0 | 0 | Runtime-agnostic NAT traversal coordination, punch strategy traits, backoff, an… |
+| 2026-12-12 21:38:09 | [bald-layout-dyn-aliases](https://crates.io/crates/bald-layout-dyn-aliases) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:40:50 | [ghostdrive](https://crates.io/crates/ghostdrive) | 0.1.0 | 0 | Share a folder peer-to-peer and mount it elsewhere as a read-only drive that fe… |
+| 2026-12-12 21:41:09 | [jeffers](https://crates.io/crates/jeffers) | 0.1.0 | 0 | Cross-platform JFFS2 filesystem extraction tool |
+| 2026-12-12 21:41:23 | [qg-scanner](https://crates.io/crates/qg-scanner) | 0.1.0 | 0 | Cryptographic asset detection and normalization for QuantumGuard. |
+| 2026-12-12 21:45:50 | [mpath-hio](https://crates.io/crates/mpath-hio) | 0.1.0 | 0 | Zero-copy UDP/TCP carriers, slab pool, mux and shard driver over the hio runtim… |
+| 2026-12-12 21:46:05 | [tensa](https://crates.io/crates/tensa) | 0.0.1 | 0 | Unified Rust inference stack for LLM, speech and generative models on Metal and… |
+| 2026-12-12 21:46:08 | [tensa-core](https://crates.io/crates/tensa-core) | 0.0.1 | 0 | Core tensor, dtype and shared abstractions for the tensa inference stack (early… |
+| 2026-12-12 21:46:10 | [tensa-metal](https://crates.io/crates/tensa-metal) | 0.0.1 | 0 | Apple Metal runtime (buffers, encoders, kernels, weight loading) for the tensa… |
+| 2026-12-12 21:46:11 | [tieline](https://crates.io/crates/tieline) | 0.1.0 | 0 | Fast, capability-scoped, delta-aware local NDJSON IPC protocol for tools and AI… |
+| 2026-12-12 21:46:11 | [tensa-cuda](https://crates.io/crates/tensa-cuda) | 0.0.1 | 0 | NVIDIA CUDA runtime for the tensa inference stack (early placeholder). |
+| 2026-12-12 21:48:23 | [bald-layout-dyn-weak](https://crates.io/crates/bald-layout-dyn-weak) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:51:35 | [qg-ai](https://crates.io/crates/qg-ai) | 0.1.0 | 0 | Optional BYOK AI provider adapters for QuantumGuard advice. |
+| 2026-12-12 21:54:42 | [decaf448-ffi](https://crates.io/crates/decaf448-ffi) | 0.1.0 | 0 | Low-level FFI bindings to the freestanding Zig libdecaf448 C library (RFC 9496… |
+| 2026-12-12 21:54:58 | [decaf448](https://crates.io/crates/decaf448) | 0.1.0 | 0 | RFC 9496 Decaf448 prime-order elliptic curve group, scalar arithmetic, key deri… |
+| 2026-12-12 21:55:27 | [backpressure](https://crates.io/crates/backpressure) | 0.1.0-rc1 | 0 | Anti-slop code quality backpressure for coding agents across any language |
+| 2026-12-12 21:55:51 | [mpath-boot](https://crates.io/crates/mpath-boot) | 0.1.0 | 0 | Dual-stack 4-lane NAT traversal, STUN reflection, TCP simultaneous open, and ob… |
+| 2026-12-12 21:56:16 | [laravel-rust-clamav-core](https://crates.io/crates/laravel-rust-clamav-core) | 0.1.0 | 0 | Rust port of sunspikes/clamav-validator: framework-free ClamAV (clamd) protocol… |
+| 2026-12-12 21:56:19 | [laravel-rust-clamav](https://crates.io/crates/laravel-rust-clamav) | 0.1.0 | 0 | Rust port of sunspikes/clamav-validator: ClamAV virus scan validation for uploa… |
+| 2026-12-12 22:01:59 | [qg-cli](https://crates.io/crates/qg-cli) | 0.1.0 | 0 | QuantumGuard command-line scanner for post-quantum cryptography. |
+| 2026-12-12 22:04:09 | [bald-layout-bin-section-order](https://crates.io/crates/bald-layout-bin-section-order) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 22:05:50 | [mpath-ssh](https://crates.io/crates/mpath-ssh) | 0.1.0 | 0 | Pure-Rust hio async SSHv2 client and control-plane channel for mpath. |
+| 2026-12-12 22:07:05 | [portchime](https://crates.io/crates/portchime) | 0.1.0-alpha.1 | 0 | A command-line utility for creating and validating local TCP service definitions |
+| 2026-12-12 22:13:03 | [bald-layout-dyn-scan-noload](https://crates.io/crates/bald-layout-dyn-scan-noload) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 22:15:09 | [bald-hash-slots](https://crates.io/crates/bald-hash-slots) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 22:15:53 | [bbb](https://crates.io/crates/bbb) | 0.1.0 | 0 | Cross-platform multipath weak-network SSH-bootstrapped terminal and command run… |
+| 2026-12-12 22:21:14 | [unicodekruti](https://crates.io/crates/unicodekruti) | 0.1.0 | 0 | Convert Hindi text between Unicode and KrutiDev 010. Free online converter at u… |
 
 ## Data source
 
