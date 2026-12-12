@@ -8,44 +8,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 23:18 UTC
+## Latest list — 2026-12-12 00:19 UTC
 
-New crates published between 2026-12-11 22:19 UTC and 2026-12-11 23:18 UTC.
+New crates published between 2026-12-11 23:18 UTC and 2026-12-12 00:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-11T23-18-31-830935Z.csv)
+[Full CSV](data/new-crates-2026-12-12T00-19-49-349013Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-11 22:19:59 | [bald-pe-incr-symbol-policy](https://crates.io/crates/bald-pe-incr-symbol-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 22:22:13 | [gridplan-core](https://crates.io/crates/gridplan-core) | 0.1.0 | 0 | The calculation behind gridplan: futures of a street with heat pumps, cars and… |
-| 2026-12-11 22:22:42 | [xtop-cli](https://crates.io/crates/xtop-cli) | 0.1.2 | 0 | A modern, cross-platform TUI system monitor written in Rust |
-| 2026-12-11 22:26:18 | [ork](https://crates.io/crates/ork) | 0.1.0 | 0 | Oracle-mint on CDK: a Cashu mint that issues fully backed claims on Bitcoin dif… |
-| 2026-12-11 22:30:04 | [bald-pe-incr-weak-frontier](https://crates.io/crates/bald-pe-incr-weak-frontier) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 22:31:10 | [lexicon-engine](https://crates.io/crates/lexicon-engine) | 0.6.0 | 0 | The Lexicon search engine: full-text and semantic indexes kept in memory and st… |
-| 2026-12-11 22:32:50 | [heap_master](https://crates.io/crates/heap_master) | 0.1.0 | 0 | Framework for executing recursive functions on the heap to provide stack-safety |
-| 2026-12-11 22:33:41 | [knust-cli](https://crates.io/crates/knust-cli) | 0.4.0 | 0 | Command line tool to discover KNX/IP gateways and read, write or monitor group… |
-| 2026-12-11 22:38:52 | [ldlt-mines](https://crates.io/crates/ldlt-mines) | 0.1.0 | 0 | Deterministic no_std 8x8 Minesweeper state machine for reinforcement learning |
-| 2026-12-11 22:40:07 | [bald-pe-resolve-target](https://crates.io/crates/bald-pe-resolve-target) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 22:44:35 | [smartwire](https://crates.io/crates/smartwire) | 0.2.13 | 0 | Smart Associates pure-Rust driver for IBM Netezza (NPS): the NPS wire protocol… |
-| 2026-12-11 22:50:00 | [bald-pe-symbol-declarations](https://crates.io/crates/bald-pe-symbol-declarations) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 22:52:56 | [ldlt-chess](https://crates.io/crates/ldlt-chess) | 0.1.0 | 0 | Deterministic no_std chess state machine, move generator, and minimax search |
-| 2026-12-11 22:52:56 | [ldlt-checkers](https://crates.io/crates/ldlt-checkers) | 0.1.0 | 0 | Deterministic no_std English Draughts state machine and minimax engine |
-| 2026-12-11 23:00:09 | [bald-pe-write-exports](https://crates.io/crates/bald-pe-write-exports) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 23:01:23 | [avenue-mod-api](https://crates.io/crates/avenue-mod-api) | 0.0.1 | 0 | The API an Avenue 4 code mod is written against: the hooks, events, hosts, comm… |
-| 2026-12-11 23:01:27 | [avenue-dbpf](https://crates.io/crates/avenue-dbpf) | 0.0.1 | 0 | OS-free DBPF archive reader and writer with RefPack (QFS) compression, for Aven… |
-| 2026-12-11 23:02:48 | [carbon-scm-cli](https://crates.io/crates/carbon-scm-cli) | 1.0.0 | 0 | The open-source command-line client for Carbon SCM: every command is a call aga… |
-| 2026-12-11 23:04:33 | [ggv-model](https://crates.io/crates/ggv-model) | 0.9.3 | 0 | Core genomic types shared by every GGV crate (no I/O) |
-| 2026-12-11 23:04:35 | [ggv-io](https://crates.io/crates/ggv-io) | 0.9.3 | 0 | File access for GGV: indexed BAM and FASTA through pasta |
-| 2026-12-11 23:04:36 | [ggv-annot](https://crates.io/crates/ggv-annot) | 0.9.3 | 0 | Gene annotations for GGV: GTF, GFF3 and BED (plain or gzipped) with interval an… |
-| 2026-12-11 23:04:37 | [ggv-query](https://crates.io/crates/ggv-query) | 0.9.3 | 0 | Structured answers about alignments (pileups, summaries) with no rendering |
-| 2026-12-11 23:04:38 | [ggv-layout](https://crates.io/crates/ggv-layout) | 0.9.3 | 0 | Turns alignments into drawable data: decoded reads, packed rows, binned coverage |
-| 2026-12-11 23:05:45 | [ggv-render](https://crates.io/crates/ggv-render) | 0.9.3 | 0 | Draws GGV views: a backend-neutral scene, rasterized to PNG or written as SVG |
-| 2026-12-11 23:06:05 | [sealix](https://crates.io/crates/sealix) | 0.1.0 | 0 | Your AI agent needs your code, not your credentials. Secrets encrypted in place… |
-| 2026-12-11 23:10:05 | [bald-pe-write-headers](https://crates.io/crates/bald-pe-write-headers) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-11 23:12:16 | [timberfs-client](https://crates.io/crates/timberfs-client) | 0.0.0 | 0 | Write log entries to a timberfs socket intake or pipe, with a tracing layer |
-| 2026-12-11 23:14:54 | [ldlt-fiveseven](https://crates.io/crates/ldlt-fiveseven) | 0.1.0 | 0 | Deterministic no_std 5x7 bitmap font, metrics, and smooth coverage masks |
-| 2026-12-11 23:15:45 | [ggv-cli](https://crates.io/crates/ggv-cli) | 0.9.3 | 0 | ggv: query, render and review alignments from the command line, and serve them… |
-| 2026-12-11 23:17:07 | [retox](https://crates.io/crates/retox) | 0.2.0 | 0 | Forward-chaining N3 rule reasoner over RDF graphs, with stratification, proofs… |
+| 2026-12-11 23:20:10 | [bald-pe-write-reloc](https://crates.io/crates/bald-pe-write-reloc) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 23:22:02 | [opal-fw](https://crates.io/crates/opal-fw) | 0.0.0 | 0 | A Rust Multimedia Framework |
+| 2026-12-11 23:24:23 | [takujou-shared](https://crates.io/crates/takujou-shared) | 0.1.1 | 0 | Shared Takujou libraries, including the native Windows D3D12 renderer |
+| 2026-12-11 23:26:25 | [ggv](https://crates.io/crates/ggv) | 0.9.4 | 0 | Graphic Genome Viewer, a desktop viewer and command-line tool for local genomic… |
+| 2026-12-11 23:27:49 | [fuzztally](https://crates.io/crates/fuzztally) | 0.1.0 | 0 | A web content-discovery fuzzer that accounts for every word: each one ends up f… |
+| 2026-12-11 23:30:01 | [bald-script-object-values](https://crates.io/crates/bald-script-object-values) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 23:34:47 | [laravel-rust-discord-core](https://crates.io/crates/laravel-rust-discord-core) | 0.1.0 | 0 | Rust port of laravel-notification-channels/discord: framework-free Discord Bot… |
+| 2026-12-11 23:34:50 | [laravel-rust-discord](https://crates.io/crates/laravel-rust-discord) | 0.1.0 | 0 | Rust port of laravel-notification-channels/discord: Discord Bot API notificatio… |
+| 2026-12-11 23:37:50 | [gridplan-events](https://crates.io/crates/gridplan-events) | 0.1.1 | 0 | The events of gridplan: the answer of a street changed or no longer stands. Typ… |
+| 2026-12-11 23:37:52 | [gridplan-service](https://crates.io/crates/gridplan-service) | 0.1.1 | 0 | What a service beside gridplan needs: access, secrets, probes and metrics, refu… |
+| 2026-12-11 23:40:06 | [bald-wasm-archive](https://crates.io/crates/bald-wasm-archive) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 23:45:10 | [zgx-usvg](https://crates.io/crates/zgx-usvg) | 0.51.0 | 0 | An SVG simplification library (zgx's fork: vector-effect non-scaling-stroke, a… |
+| 2026-12-11 23:45:15 | [zgx-resvg](https://crates.io/crates/zgx-resvg) | 0.51.0 | 0 | An SVG rendering library (zgx's fork: vector-effect non-scaling-stroke) |
+| 2026-12-11 23:46:13 | [ldlt-umpire](https://crates.io/crates/ldlt-umpire) | 0.1.0 | 0 | Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events |
+| 2026-12-11 23:46:16 | [ldlt-bym](https://crates.io/crates/ldlt-bym) | 0.1.0 | 0 | Deterministic no_std Byte-Y-Mice maze-chase engine |
+| 2026-12-11 23:46:20 | [ldlt-color-cube](https://crates.io/crates/ldlt-color-cube) | 0.1.0 | 0 | Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL su… |
+| 2026-12-11 23:47:31 | [nano_banana_3_ai](https://crates.io/crates/nano_banana_3_ai) | 0.1.0 | 0 | Brief builder and website link helper for Nano Banana 3, a free AI image genera… |
+| 2026-12-11 23:50:08 | [bald-wasm-args](https://crates.io/crates/bald-wasm-args) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-11 23:52:28 | [digitalrust-core](https://crates.io/crates/digitalrust-core) | 0.1.0 | 0 | Portable DigitalRust contracts: identifiers, descriptors, operations, action ke… |
+| 2026-12-11 23:52:33 | [digitalrust-view](https://crates.io/crates/digitalrust-view) | 0.1.0 | 0 | Diagram views of model elements: occurrences that refer to model elements by IR… |
+| 2026-12-11 23:52:48 | [dionysus-visualization](https://crates.io/crates/dionysus-visualization) | 0.1.0 | 0 | Dionysus renderer-independent diagram data and interaction algorithms: graphs,… |
+| 2026-12-11 23:55:20 | [lumen-vector-wire](https://crates.io/crates/lumen-vector-wire) | 0.1.0-preview.6 | 0 | The wire format of a Lumen vector drawing frame (Track 0 type 0x86): types, a s… |
+| 2026-12-11 23:58:59 | [ldlt-theseus](https://crates.io/crates/ldlt-theseus) | 0.1.0 | 0 | Deterministic no_std state machine for Claude Shannon's maze-solving mouse, The… |
+| 2026-12-12 00:00:13 | [bald-wasm-dwarf](https://crates.io/crates/bald-wasm-dwarf) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 00:04:32 | [wave-optics](https://crates.io/crates/wave-optics) | 0.0.0 | 0 | Scalar wave propagation of sampled complex fields: Fresnel, Fraunhofer and angu… |
+| 2026-12-12 00:04:35 | [phase-retrieval](https://crates.io/crates/phase-retrieval) | 0.0.0 | 0 | Phase retrieval: recover complex signals from magnitude-only measurements with… |
+| 2026-12-12 00:10:02 | [bald-wasm-features](https://crates.io/crates/bald-wasm-features) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 00:14:35 | [mmhm](https://crates.io/crates/mmhm) | 0.1.0 | 0 | Minimal profile-HMM search: fast pure-Rust nhmmer/hmmsearch-style searches with… |
+| 2026-12-12 00:16:54 | [codeint-lang-csharp](https://crates.io/crates/codeint-lang-csharp) | 0.11.0 | 0 | Built-in C# Language plugin for codeint |
+| 2026-12-12 00:18:45 | [ldlt-arm-core](https://crates.io/crates/ldlt-arm-core) | 0.1.0 | 0 | Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU |
+| 2026-12-12 00:18:49 | [ldlt-arm9p](https://crates.io/crates/ldlt-arm9p) | 0.1.0 | 0 | Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam |
+| 2026-12-12 00:19:14 | [ldlt-arm-devs](https://crates.io/crates/ldlt-arm-devs) | 0.1.0 | 0 | Deterministic no_std Versatile Express machine and devices for an A32 core |
 
 ## Data source
 

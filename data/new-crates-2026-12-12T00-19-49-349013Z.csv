@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-11T23:20:10.823982Z,bald-pe-write-reloc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T23:22:02.534738Z,opal-fw,0.0.0,0,0,,A Rust Multimedia Framework
+2026-12-11T23:24:23.662697Z,takujou-shared,0.1.1,0,0,https://github.com/Eatgrapes/takujou-shared,"Shared Takujou libraries, including the native Windows D3D12 renderer"
+2026-12-11T23:26:25.750209Z,ggv,0.9.4,0,0,https://github.com/DylanCosto/ggv,"Graphic Genome Viewer, a desktop viewer and command-line tool for local genomic data"
+2026-12-11T23:27:49.181474Z,fuzztally,0.1.0,0,0,https://github.com/Brutus1066/fuzztally,"A web content-discovery fuzzer that accounts for every word: each one ends up found, not found, or listed as unfinished."
+2026-12-11T23:30:01.583479Z,bald-script-object-values,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T23:34:47.484304Z,laravel-rust-discord-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-discord,"Rust port of laravel-notification-channels/discord: framework-free Discord Bot API message builder, REST client, DM channel resolution, and gateway identify protocol. Community package, not affiliate…"
+2026-12-11T23:34:50.557044Z,laravel-rust-discord,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-discord,"Rust port of laravel-notification-channels/discord: Discord Bot API notification channel with message builder, DM channel resolution, and gateway setup command. Community package, not affiliated with…"
+2026-12-11T23:37:50.104966Z,gridplan-events,0.1.1,0,0,https://github.com/hupe1980/gridplan,"The events of gridplan: the answer of a street changed or no longer stands. Types, JSON Schemas and a CloudEvents envelope"
+2026-12-11T23:37:52.664347Z,gridplan-service,0.1.1,0,0,https://github.com/hupe1980/gridplan,"What a service beside gridplan needs: access, secrets, probes and metrics, refusals, a journal of events, MCP and a clean stop"
+2026-12-11T23:40:06.649377Z,bald-wasm-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T23:45:10.4666Z,zgx-usvg,0.51.0,0,0,https://github.com/zeronsh/zgx,"An SVG simplification library (zgx's fork: vector-effect non-scaling-stroke, a host's viewport)"
+2026-12-11T23:45:15.293149Z,zgx-resvg,0.51.0,0,0,https://github.com/zeronsh/zgx,An SVG rendering library (zgx's fork: vector-effect non-scaling-stroke)
+2026-12-11T23:46:13.434882Z,ldlt-umpire,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-umpire,"Deterministic no_std UMPIRE RPS-0 authority: rules, AI, replay, canonical events"
+2026-12-11T23:46:16.901976Z,ldlt-bym,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-bym,Deterministic no_std Byte-Y-Mice maze-chase engine
+2026-12-11T23:46:20.414022Z,ldlt-color-cube,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-color-cube,Deterministic no_std 3x3 colour-cube state machine with 18 face turns and RL surfaces
+2026-12-11T23:47:31.855519Z,nano_banana_3_ai,0.1.0,0,0,,"Brief builder and website link helper for Nano Banana 3, a free AI image generator and photo editor (https://nanobanana-3.me/)"
+2026-12-11T23:50:08.353261Z,bald-wasm-args,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-11T23:52:28.519698Z,digitalrust-core,0.1.0,0,0,https://github.com/DafrionTech/DigitalRust,"Portable DigitalRust contracts: identifiers, descriptors, operations, action keys, rules, validation"
+2026-12-11T23:52:33.13976Z,digitalrust-view,0.1.0,0,0,https://github.com/DafrionTech/DigitalRust,"Diagram views of model elements: occurrences that refer to model elements by IRI, their geometry, presentation, definition and view state, and a layered layout (ADR-023)"
+2026-12-11T23:52:48.849449Z,dionysus-visualization,0.1.0,0,0,https://github.com/DafrionTech/DigitalRust,"Dionysus renderer-independent diagram data and interaction algorithms: graphs, layout, hit-testing, selection, zoom and pan, and the diagram catalogue as display lists"
+2026-12-11T23:55:20.521659Z,lumen-vector-wire,0.1.0-preview.6,0,0,https://github.com/moonbase2090/lumen,"The wire format of a Lumen vector drawing frame (Track 0 type 0x86): types, a strict decoder and an encoder, with no dependencies"
+2026-12-11T23:58:59.363976Z,ldlt-theseus,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-theseus,"Deterministic no_std state machine for Claude Shannon's maze-solving mouse, Theseus"
+2026-12-12T00:00:13.287558Z,bald-wasm-dwarf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T00:04:32.750837Z,wave-optics,0.0.0,0,0,,"Scalar wave propagation of sampled complex fields: Fresnel, Fraunhofer and angular spectrum diffraction with exact adjoints"
+2026-12-12T00:04:35.087848Z,phase-retrieval,0.0.0,0,0,,"Phase retrieval: recover complex signals from magnitude-only measurements with Gerchberg-Saxton, error reduction, HIO and Wirtinger Flow"
+2026-12-12T00:10:02.097268Z,bald-wasm-features,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T00:14:35.479333Z,mmhm,0.1.0,0,0,https://github.com/ARU-life-sciences/mmhm,Minimal profile-HMM search: fast pure-Rust nhmmer/hmmsearch-style searches with HMMER-compatible models and output
+2026-12-12T00:16:54.910372Z,codeint-lang-csharp,0.11.0,0,0,https://github.com/avidianity/codeint,Built-in C# Language plugin for codeint
+2026-12-12T00:18:45.850739Z,ldlt-arm-core,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-arm-core,"Deterministic no_std A32 CPU core with Bus/Host seams, CP15, and MMU"
+2026-12-12T00:18:49.570087Z,ldlt-arm9p,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-arm9p,Deterministic no_std 9P2000.u protocol engine with a synchronous HostFs seam
+2026-12-12T00:19:14.851084Z,ldlt-arm-devs,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-arm-devs,Deterministic no_std Versatile Express machine and devices for an A32 core
