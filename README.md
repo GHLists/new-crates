@@ -8,39 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 06:20 UTC
+## Latest list — 2026-12-12 07:22 UTC
 
-New crates published between 2026-12-12 05:19 UTC and 2026-12-12 06:20 UTC.
+New crates published between 2026-12-12 06:20 UTC and 2026-12-12 07:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T06-20-48-08124Z.csv)
+[Full CSV](data/new-crates-2026-12-12T07-22-02-280278Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 05:21:43 | [amm-core](https://crates.io/crates/amm-core) | 0.1.0 | 0 | Bit-exact AMM invariant math for EVM DEXs: FullMath mulDiv and Uniswap v2 amoun… |
-| 2026-12-12 05:22:23 | [sql-kit](https://crates.io/crates/sql-kit) | 0.1.0 | 0 | Estate SQL protocol core: dependency-free PostgreSQL v3 frontend/backend wire c… |
-| 2026-12-12 05:22:31 | [typecast-stream](https://crates.io/crates/typecast-stream) | 0.1.0 | 0 | Records of byte streams for typecast codecs: incremental reads, shared buffers,… |
-| 2026-12-12 05:28:10 | [estate-http-kit](https://crates.io/crates/estate-http-kit) | 0.1.0 | 0 | Estate HTTP/1.1 protocol core: incremental request parsing, response serializat… |
-| 2026-12-12 05:29:49 | [freehand-rs](https://crates.io/crates/freehand-rs) | 0.4.0 | 0 | Freehand-style minimal agent harness in Rust: one bash tool, model-managed cont… |
-| 2026-12-12 05:32:26 | [typedef-schema-history](https://crates.io/crates/typedef-schema-history) | 0.1.0 | 0 | Version history folders, records and generated notes of typedef definitions |
-| 2026-12-12 05:39:40 | [nsh-ui-sdk](https://crates.io/crates/nsh-ui-sdk) | 0.11.0 | 0 | Headless UI parts, interaction behaviors and a semantic agent bridge for Native… |
-| 2026-12-12 05:42:38 | [typedef-schema](https://crates.io/crates/typedef-schema) | 0.1.0 | 0 | Versions, migration pairing and commit workflow of typedef definitions |
-| 2026-12-12 05:52:34 | [typecast-binary-layout](https://crates.io/crates/typecast-binary-layout) | 0.1.0 | 0 | Binary layout of typedef types for the code generators: flag bits in units of a… |
-| 2026-12-12 05:58:47 | [stuva](https://crates.io/crates/stuva) | 0.0.2 | 0 | Install prebuilt release archives into your home directory, and keep track of t… |
-| 2026-12-12 06:01:50 | [duplex-protocol](https://crates.io/crates/duplex-protocol) | 0.1.0 | 0 | Parser, validator, version tracker, and generation planner for duplex protocol… |
-| 2026-12-12 06:04:16 | [riplh](https://crates.io/crates/riplh) | 0.2.6 | 0 | Zero-Chrome Lighthouse and axe-core SSR auditor written in Rust |
-| 2026-12-12 06:06:25 | [cobalt-rt](https://crates.io/crates/cobalt-rt) | 0.1.0 | 0 | A lightweight, zero-dependency single-threaded async runtime in Rust. |
-| 2026-12-12 06:11:55 | [typecast-termbase](https://crates.io/crates/typecast-termbase) | 0.1.0 | 0 | Text encoding of typedef values for channels that carry only printable text: de… |
-| 2026-12-12 06:12:42 | [laravel-tenantry-database-url](https://crates.io/crates/laravel-tenantry-database-url) | 0.2.0 | 0 | Internal to laravel-tenantry, and not for direct use: the URL of a tenant's dat… |
-| 2026-12-12 06:12:42 | [laravel-tenantry-guard](https://crates.io/crates/laravel-tenantry-guard) | 0.2.0 | 0 | Internal to laravel-tenantry, and not for direct use: the SQL check that stops… |
-| 2026-12-12 06:12:43 | [laravel-tenantry-host](https://crates.io/crates/laravel-tenantry-host) | 0.2.0 | 0 | Internal to laravel-tenantry, and not for direct use: the host of a request, an… |
-| 2026-12-12 06:12:47 | [parallax-inlay-code-generator](https://crates.io/crates/parallax-inlay-code-generator) | 0.9.0 | 0 | Generates the Rust, Swift and Kotlin ends of a Parallax inlay kind from its TOM… |
-| 2026-12-12 06:14:31 | [hugeicons-gpui](https://crates.io/crates/hugeicons-gpui) | 0.0.1 | 0 | Selectively embedded Hugeicons for GPUI and GPUI Fast |
-| 2026-12-12 06:14:46 | [parallax-passkeys](https://crates.io/crates/parallax-passkeys) | 0.9.0 | 0 | Passkeys in a Parallax app: create one, sign in with one, with the OS's own she… |
-| 2026-12-12 06:15:01 | [parallax-system](https://crates.io/crates/parallax-system) | 0.9.0 | 0 | Native OS UI for Parallax apps: alerts, action sheets, popup, context and app m… |
-| 2026-12-12 06:15:11 | [parallax-looks](https://crates.io/crates/parallax-looks) | 0.9.0 | 0 | OS looks for Parallax apps: Matter, liquid27, laptop-liquid27, Doors11 and Donu… |
-| 2026-12-12 06:15:15 | [quosep-openqasm3-layer](https://crates.io/crates/quosep-openqasm3-layer) | 0.1.2 | 0 | Bidirectional OpenQASM 3 and Quosep QCI adapter |
-| 2026-12-12 06:15:16 | [parallax-inlay](https://crates.io/crates/parallax-inlay) | 0.9.0 | 0 | Inlays: real OS views (switches, maps, video, glass bars) inside a Parallax app… |
-| 2026-12-12 06:19:59 | [parallax-inlay-pay-button](https://crates.io/crates/parallax-inlay-pay-button) | 0.9.0 | 0 | Apple Pay and Google Pay buttons in a Parallax app. |
+| 2026-12-12 06:21:38 | [typecast-termbase-layout](https://crates.io/crates/typecast-termbase-layout) | 0.1.0 | 0 | Termbase layout of typedef types for the code generators: each struct and varia… |
+| 2026-12-12 06:22:16 | [bar-store-kit](https://crates.io/crates/bar-store-kit) | 0.1.0 | 0 | Versioned, validated storage for time series: OHLCV bars and ticks inside the e… |
+| 2026-12-12 06:22:22 | [laravel-rust-belgian-postcodes-core](https://crates.io/crates/laravel-rust-belgian-postcodes-core) | 0.1.0 | 0 | Rust port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities,… |
+| 2026-12-12 06:22:25 | [laravel-rust-belgian-postcodes](https://crates.io/crates/laravel-rust-belgian-postcodes) | 0.1.0 | 0 | Rust port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities,… |
+| 2026-12-12 06:25:49 | [agentpools-acp-engine](https://crates.io/crates/agentpools-acp-engine) | 0.1.11 | 0 | acp-engine sidecar adapter for agentpools |
+| 2026-12-12 06:30:00 | [parallax-inlay-web-view](https://crates.io/crates/parallax-inlay-web-view) | 0.9.0 | 0 | A web page in a Parallax app: WKWebView, Android's WebView, WebView2, WPE WebKi… |
+| 2026-12-12 06:31:49 | [typedef-commands](https://crates.io/crates/typedef-commands) | 0.1.0 | 0 | The history commands of typedef definitions (status, commit, lock, check, show… |
+| 2026-12-12 06:35:44 | [ntru-plus](https://crates.io/crates/ntru-plus) | 0.1.0 | 0 | Pure Rust implementation of the NTRU+ post-quantum key encapsulation mechanism… |
+| 2026-12-12 06:36:45 | [init-tracing-rs](https://crates.io/crates/init-tracing-rs) | 0.1.0 | 0 | Initialize a process-wide tracing subscriber with configurable log output and o… |
+| 2026-12-12 06:36:53 | [run-script-rs](https://crates.io/crates/run-script-rs) | 0.1.0 | 0 | Run a shell script asynchronously and collect its process output |
+| 2026-12-12 06:39:59 | [parallax-inlay-video](https://crates.io/crates/parallax-inlay-video) | 0.9.0 | 0 | Video in a Parallax app: AVPlayer, Media3, Media Foundation, GStreamer. |
+| 2026-12-12 06:41:41 | [typedef-cs](https://crates.io/crates/typedef-cs) | 0.1.0 | 0 | C# declarations of typedef types: classes, enums and constants with their prope… |
+| 2026-12-12 06:49:59 | [parallax-inlay-pdf](https://crates.io/crates/parallax-inlay-pdf) | 0.9.0 | 0 | PDF pages in a Parallax app: PDFKit, Android's PdfRenderer, PDFium. |
+| 2026-12-12 06:51:46 | [typecast-cs](https://crates.io/crates/typecast-cs) | 0.1.0 | 0 | Codec-neutral parts of typecast's C# code generators for typedef declarations:… |
+| 2026-12-12 06:53:23 | [trueup-core](https://crates.io/crates/trueup-core) | 0.8.0 | 0 | Engine-neutral value model, comparison profiles and canonical digests for trueup |
+| 2026-12-12 06:53:53 | [trueup-plan](https://crates.io/crates/trueup-plan) | 0.8.0 | 0 | Foreign-key aware, guarded and reversible synchronisation plans for trueup |
+| 2026-12-12 06:54:04 | [trueup-sql](https://crates.io/crates/trueup-sql) | 0.8.0 | 0 | SQL dialects for trueup: quoting, cast-explicit literals and guarded DML |
+| 2026-12-12 06:56:25 | [cx-query](https://crates.io/crates/cx-query) | 0.1.0 | 0 | Typed data queries with shared fetches, caching, and refresh, modeled on TanSta… |
+| 2026-12-12 06:56:28 | [cx-query-gpui](https://crates.io/crates/cx-query-gpui) | 0.1.0 | 0 | Read cx-query queries in GPUI views and redraw when results change |
+| 2026-12-12 06:57:27 | [lakeview](https://crates.io/crates/lakeview) | 0.1.0 | 0 | Rust SDK for the Lakeview video API: uploads, playback, live streams, exports a… |
+| 2026-12-12 06:57:51 | [bdk_shrincs](https://crates.io/crates/bdk_shrincs) | 0.1.0 | 0 | SHRINCS: a compact hash-based post-quantum signature scheme (draft BIP), for bd… |
+| 2026-12-12 06:58:33 | [trueup-connect](https://crates.io/crates/trueup-connect) | 0.8.0 | 0 | Engine adapters for trueup: catalog introspection, snapshot scans, guarded exec… |
+| 2026-12-12 06:59:34 | [trueup-engine](https://crates.io/crates/trueup-engine) | 0.8.0 | 0 | trueup orchestration: table matching, streaming merge-join diff, plan building… |
+| 2026-12-12 06:59:59 | [parallax-inlay-map](https://crates.io/crates/parallax-inlay-map) | 0.9.0 | 0 | Maps in a Parallax app: MapKit, Google Maps, MapLibre. |
+| 2026-12-12 07:00:08 | [trueup-cli](https://crates.io/crates/trueup-cli) | 0.8.0 | 0 | trueup: diff two databases across engines and close the gap with a guarded, rev… |
+| 2026-12-12 07:00:11 | [peko](https://crates.io/crates/peko) | 0.1.0 | 0 | Image loading with typed sources, processing, and memory and disk caches, model… |
+| 2026-12-12 07:00:13 | [peko-gpui](https://crates.io/crates/peko-gpui) | 0.1.0 | 0 | A GPUI image element backed by a peko pipeline |
+| 2026-12-12 07:00:27 | [elf-mn1-sdk](https://crates.io/crates/elf-mn1-sdk) | 0.1.0 | 0 | USB control, calibration and eye tracking for the Sony ELF-MN1 Spatial Reality… |
+| 2026-12-12 07:00:55 | [oxeon-host](https://crates.io/crates/oxeon-host) | 0.0.15 | 0 | The host interface of Oxeon modules: every function a module may import, its si… |
+| 2026-12-12 07:01:46 | [typecast-binary-layout-cs](https://crates.io/crates/typecast-binary-layout-cs) | 0.1.0 | 0 | C# code generation shared by typecast's binary-layout codecs (binary, termbase)… |
+| 2026-12-12 07:02:18 | [quosep-qshrink](https://crates.io/crates/quosep-qshrink) | 0.4.5 | 0 | Failure-preserving quantum circuit shrinking for Quosep |
+| 2026-12-12 07:02:54 | [spark-sql-conformance](https://crates.io/crates/spark-sql-conformance) | 0.1.0 | 0 | Spark SQL reference queries, input tables and typed results for engine tests |
+| 2026-12-12 07:02:57 | [oxeon-game](https://crates.io/crates/oxeon-game) | 0.0.15 | 0 | Runs games written in Oxeon: Bevy's 2D engine with the mods' plugin, for `oxeon… |
+| 2026-12-12 07:08:24 | [quosep-qopt](https://crates.io/crates/quosep-qopt) | 0.4.3 | 0 | Proof-aware quantum circuit optimization proposals for Quosep |
+| 2026-12-12 07:08:32 | [laravel-oracle-rust](https://crates.io/crates/laravel-oracle-rust) | 0.1.0 | 0 | Oracle database access and query building for Laravel for Rust |
+| 2026-12-12 07:09:15 | [shadcn-dioxus-schema](https://crates.io/crates/shadcn-dioxus-schema) | 0.1.0 | 0 | Schema types and validation for shadcn-dioxus registry and configuration. |
+| 2026-12-12 07:09:37 | [shadcn-dioxus-primitives](https://crates.io/crates/shadcn-dioxus-primitives) | 0.1.0 | 0 | Headless Dioxus primitives for shadcn-dioxus (message-scroller, questionnaire) |
+| 2026-12-12 07:09:48 | [hashcover](https://crates.io/crates/hashcover) | 0.1.0 | 0 | Hashcover signing primitives: BIP 360 P2MR addresses with an ECC and an OP_CHEC… |
+| 2026-12-12 07:09:59 | [parallax-inlay-controls](https://crates.io/crates/parallax-inlay-controls) | 0.9.0 | 0 | The OS's own controls in a Parallax app: switch, slider, stepper, segmented con… |
+| 2026-12-12 07:11:45 | [typecast-binary-cs](https://crates.io/crates/typecast-binary-cs) | 0.1.0 | 0 | C# code generator of typecast's binary codec (Typeport.Typecast.Binary) for typ… |
+| 2026-12-12 07:14:29 | [quosep-qplanner](https://crates.io/crates/quosep-qplanner) | 0.3.0 | 0 | Deterministic execution planning for Quosep |
+| 2026-12-12 07:16:59 | [shadcn-dioxus-registry](https://crates.io/crates/shadcn-dioxus-registry) | 0.1.0 | 0 | Component registry sources for shadcn-dioxus. |
+| 2026-12-12 07:19:59 | [parallax-inlay-camera](https://crates.io/crates/parallax-inlay-camera) | 0.9.0 | 0 | The camera in a Parallax app: preview, photos and code scanning. |
+| 2026-12-12 07:21:40 | [duplex-cs](https://crates.io/crates/duplex-cs) | 0.1.0 | 0 | C# protocol bindings with binary codecs, protocol metadata, notification router… |
 
 ## Data source
 

@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T06:21:38.019575Z,typecast-termbase-layout,0.1.0,0,0,https://github.com/ayecue/typeport,"Termbase layout of typedef types for the code generators: each struct and variant as its number text, its texts and its unit lists, with variant and member numbers"
+2026-12-12T06:22:16.036859Z,bar-store-kit,0.1.0,0,0,https://github.com/WyattAu/bar-store-kit,"Versioned, validated storage for time series: OHLCV bars and ticks inside the estate.data envelope (append-only JSONL)"
+2026-12-12T06:22:22.902504Z,laravel-rust-belgian-postcodes-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-belgian-postcodes,"Rust port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities, provinces and regions, without a framework. Community package, not affiliated with Laravel."
+2026-12-12T06:22:25.873209Z,laravel-rust-belgian-postcodes,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-belgian-postcodes,"Rust port of optiosteam/belgian-region-zip: Belgian postcodes, municipalities, provinces and regions, for Laravel for Rust and for programs without a framework. Community package, not affiliated with…"
+2026-12-12T06:25:49.110903Z,agentpools-acp-engine,0.1.11,0,0,https://github.com/yitom486/agentpools,acp-engine sidecar adapter for agentpools
+2026-12-12T06:30:00.317912Z,parallax-inlay-web-view,0.9.0,0,0,https://github.com/xuckless/parallax,"A web page in a Parallax app: WKWebView, Android's WebView, WebView2, WPE WebKit."
+2026-12-12T06:31:49.301957Z,typedef-commands,0.1.0,0,0,https://github.com/ayecue/typeport,"The history commands of typedef definitions (status, commit, lock, check, show and diff), which the `typeport` command runs"
+2026-12-12T06:35:44.973734Z,ntru-plus,0.1.0,0,0,https://github.com/p14jeffwest/kpqc-rs,Pure Rust implementation of the NTRU+ post-quantum key encapsulation mechanism (KpqC)
+2026-12-12T06:36:45.745361Z,init-tracing-rs,0.1.0,0,0,https://github.com/TerakomariGandesblood/my-crates,Initialize a process-wide tracing subscriber with configurable log output and optional OpenTelemetry export
+2026-12-12T06:36:53.124494Z,run-script-rs,0.1.0,0,0,https://github.com/TerakomariGandesblood/my-crates,Run a shell script asynchronously and collect its process output
+2026-12-12T06:39:59.974305Z,parallax-inlay-video,0.9.0,0,0,https://github.com/xuckless/parallax,"Video in a Parallax app: AVPlayer, Media3, Media Foundation, GStreamer."
+2026-12-12T06:41:41.479236Z,typedef-cs,0.1.0,0,0,https://github.com/ayecue/typeport,"C# declarations of typedef types: classes, enums and constants with their properties, defaults and type metadata, to which codecs such as typecast's binary codec add their members"
+2026-12-12T06:49:59.910562Z,parallax-inlay-pdf,0.9.0,0,0,https://github.com/xuckless/parallax,"PDF pages in a Parallax app: PDFKit, Android's PdfRenderer, PDFium."
+2026-12-12T06:51:46.555008Z,typecast-cs,0.1.0,0,0,https://github.com/ayecue/typeport,Codec-neutral parts of typecast's C# code generators for typedef declarations: requirement arguments and patterns
+2026-12-12T06:53:23.498251Z,trueup-core,0.8.0,0,0,https://github.com/onerkoray/trueup,"Engine-neutral value model, comparison profiles and canonical digests for trueup"
+2026-12-12T06:53:53.91403Z,trueup-plan,0.8.0,0,0,https://github.com/onerkoray/trueup,"Foreign-key aware, guarded and reversible synchronisation plans for trueup"
+2026-12-12T06:54:04.637772Z,trueup-sql,0.8.0,0,0,https://github.com/onerkoray/trueup,"SQL dialects for trueup: quoting, cast-explicit literals and guarded DML"
+2026-12-12T06:56:25.396469Z,cx-query,0.1.0,0,0,https://github.com/ryohey/cx-query,"Typed data queries with shared fetches, caching, and refresh, modeled on TanStack Query"
+2026-12-12T06:56:28.317991Z,cx-query-gpui,0.1.0,0,0,https://github.com/ryohey/cx-query,Read cx-query queries in GPUI views and redraw when results change
+2026-12-12T06:57:27.858766Z,lakeview,0.1.0,0,0,https://github.com/withlakeview/lakeview-rust-sdk,"Rust SDK for the Lakeview video API: uploads, playback, live streams, exports and webhooks."
+2026-12-12T06:57:51.876788Z,bdk_shrincs,0.1.0,0,0,https://github.com/cryptoquick/bdk-dev,"SHRINCS: a compact hash-based post-quantum signature scheme (draft BIP), for bdk_wallet"
+2026-12-12T06:58:33.905585Z,trueup-connect,0.8.0,0,0,https://github.com/onerkoray/trueup,"Engine adapters for trueup: catalog introspection, snapshot scans, guarded execution"
+2026-12-12T06:59:34.95963Z,trueup-engine,0.8.0,0,0,https://github.com/onerkoray/trueup,"trueup orchestration: table matching, streaming merge-join diff, plan building and apply"
+2026-12-12T06:59:59.525763Z,parallax-inlay-map,0.9.0,0,0,https://github.com/xuckless/parallax,"Maps in a Parallax app: MapKit, Google Maps, MapLibre."
+2026-12-12T07:00:08.047841Z,trueup-cli,0.8.0,0,0,https://github.com/onerkoray/trueup,"trueup: diff two databases across engines and close the gap with a guarded, reversible plan"
+2026-12-12T07:00:11.57621Z,peko,0.1.0,0,0,https://github.com/ryohey/peko,"Image loading with typed sources, processing, and memory and disk caches, modeled on Kingfisher, SDWebImage, and Nuke"
+2026-12-12T07:00:13.938734Z,peko-gpui,0.1.0,0,0,https://github.com/ryohey/peko,A GPUI image element backed by a peko pipeline
+2026-12-12T07:00:27.491772Z,elf-mn1-sdk,0.1.0,0,0,https://github.com/r1cebank/elf-mn1-sdk,"USB control, calibration and eye tracking for the Sony ELF-MN1 Spatial Reality Display"
+2026-12-12T07:00:55.061055Z,oxeon-host,0.0.15,0,0,https://github.com/kcuwashere/oxeon,"The host interface of Oxeon modules: every function a module may import, its signature, and what allows it."
+2026-12-12T07:01:46.272773Z,typecast-binary-layout-cs,0.1.0,0,0,https://github.com/ayecue/typeport,"C# code generation shared by typecast's binary-layout codecs (binary, termbase) for typedef declarations, generic over their reader, writer and flag units"
+2026-12-12T07:02:18.839071Z,quosep-qshrink,0.4.5,0,0,https://github.com/quosep/qshrink,Failure-preserving quantum circuit shrinking for Quosep
+2026-12-12T07:02:54.030117Z,spark-sql-conformance,0.1.0,0,0,https://github.com/mag1cfrog/spark-sql-conformance,"Spark SQL reference queries, input tables and typed results for engine tests"
+2026-12-12T07:02:57.282989Z,oxeon-game,0.0.15,0,0,https://github.com/kcuwashere/oxeon,"Runs games written in Oxeon: Bevy's 2D engine with the mods' plugin, for `oxeon run` on a package with `[game]`."
+2026-12-12T07:08:24.138562Z,quosep-qopt,0.4.3,0,0,https://github.com/quosep/qopt,Proof-aware quantum circuit optimization proposals for Quosep
+2026-12-12T07:08:32.377469Z,laravel-oracle-rust,0.1.0,0,0,https://github.com/yajra/laravel-oracle-rust,Oracle database access and query building for Laravel for Rust
+2026-12-12T07:09:15.152686Z,shadcn-dioxus-schema,0.1.0,0,0,https://github.com/spanlane/shadcn-dioxus,Schema types and validation for shadcn-dioxus registry and configuration.
+2026-12-12T07:09:37.954591Z,shadcn-dioxus-primitives,0.1.0,0,0,https://github.com/spanlane/shadcn-dioxus,"Headless Dioxus primitives for shadcn-dioxus (message-scroller, questionnaire)"
+2026-12-12T07:09:48.977217Z,hashcover,0.1.0,0,0,https://github.com/cryptoquick/rust-hashcover,Hashcover signing primitives: BIP 360 P2MR addresses with an ECC and an OP_CHECKSHRINCS spending path.
+2026-12-12T07:09:59.85719Z,parallax-inlay-controls,0.9.0,0,0,https://github.com/xuckless/parallax,"The OS's own controls in a Parallax app: switch, slider, stepper, segmented control, button, menu button, date picker, colour well."
+2026-12-12T07:11:45.759272Z,typecast-binary-cs,0.1.0,0,0,https://github.com/ayecue/typeport,C# code generator of typecast's binary codec (Typeport.Typecast.Binary) for typedef declarations
+2026-12-12T07:14:29.876305Z,quosep-qplanner,0.3.0,0,0,https://github.com/quosep/qplanner,Deterministic execution planning for Quosep
+2026-12-12T07:16:59.856088Z,shadcn-dioxus-registry,0.1.0,0,0,https://github.com/spanlane/shadcn-dioxus,Component registry sources for shadcn-dioxus.
+2026-12-12T07:19:59.422942Z,parallax-inlay-camera,0.9.0,0,0,https://github.com/xuckless/parallax,"The camera in a Parallax app: preview, photos and code scanning."
+2026-12-12T07:21:40.161049Z,duplex-cs,0.1.0,0,0,https://github.com/ayecue/typeport,"C# protocol bindings with binary codecs, protocol metadata, notification routers, and provider channels"
