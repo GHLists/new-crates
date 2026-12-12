@@ -8,79 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 20:18 UTC
+## Latest list — 2026-12-12 21:20 UTC
 
-New crates published between 2026-12-12 19:22 UTC and 2026-12-12 20:18 UTC.
+New crates published between 2026-12-12 20:18 UTC and 2026-12-12 21:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T20-18-55-683961Z.csv)
+[Full CSV](data/new-crates-2026-12-12T21-20-06-522195Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 19:23:41 | [operation-contract-macros](https://crates.io/crates/operation-contract-macros) | 0.2.0 | 0 | One service declaration for tarpc and operation-contract projections |
-| 2026-12-12 19:23:43 | [operation-contract](https://crates.io/crates/operation-contract) | 0.2.0 | 0 | Offline operation contracts projected from one tarpc service declaration |
-| 2026-12-12 19:23:44 | [operation-contract-clap](https://crates.io/crates/operation-contract-clap) | 0.1.0 | 0 | Clap commands and pending invocations from operation-contract CLI projections |
-| 2026-12-12 19:25:04 | [cargo-keep](https://crates.io/crates/cargo-keep) | 1.0.0 | 0 | Clean Cargo target directories and free disk space without a full cargo clean:… |
-| 2026-12-12 19:25:52 | [anydb_pg_proto](https://crates.io/crates/anydb_pg_proto) | 0.1.0 | 0 | PostgreSQL v3 wire protocol, SCRAM-SHA-256 authentication and Datum codecs |
-| 2026-12-12 19:25:53 | [wazuh-rs](https://crates.io/crates/wazuh-rs) | 0.1.0 | 0 | Async Wazuh client for agent management and security operations |
-| 2026-12-12 19:27:29 | [igel-cas](https://crates.io/crates/igel-cas) | 2027.1.0-rc.1 | 0 | Content-addressable artifact store for the Igel build system |
-| 2026-12-12 19:27:31 | [stm32-xspi-nor](https://crates.io/crates/stm32-xspi-nor) | 0.1.0 | 0 | embedded-storage NOR flash driver for STM32 QUADSPI and OCTOSPI |
-| 2026-12-12 19:31:19 | [koshr-verify](https://crates.io/crates/koshr-verify) | 0.2.0 | 0 | koshr: commit and tag signature verification against identities bound in Sigillr |
-| 2026-12-12 19:35:52 | [anydb_pg_net](https://crates.io/crates/anydb_pg_net) | 0.1.0 | 0 | Per-core PostgreSQL TCP/UDS listeners, TLS upgrade and framing over hio |
-| 2026-12-12 19:37:15 | [rivet-store](https://crates.io/crates/rivet-store) | 0.4.0-rc.3 | 0 | Ring-backed In-memory Versioned Event Table: a key-value and event store with a… |
-| 2026-12-12 19:37:24 | [everfetch](https://crates.io/crates/everfetch) | 0.1.0-alpha.1 | 0 | Read Everfetch pricing, estimate browser tab-time costs and compute exact time… |
-| 2026-12-12 19:37:29 | [igel-registry](https://crates.io/crates/igel-registry) | 2027.1.0-rc.1 | 0 | crates.io sparse index client, crate downloader, and extraction cache for Igel |
-| 2026-12-12 19:37:41 | [whatsapp-for-laravel-rust](https://crates.io/crates/whatsapp-for-laravel-rust) | 0.5.0 | 0 | An expressive, type-safe, and Laravel-native integration for the WhatsApp Cloud… |
-| 2026-12-12 19:41:09 | [risk-core](https://crates.io/crates/risk-core) | 0.5.0 | 0 | Deterministic, sans-I/O integer pre-trade and transactional admission risk core |
-| 2026-12-12 19:41:13 | [risk-analytics](https://crates.io/crates/risk-analytics) | 0.5.0 | 0 | Deterministic, pinned-libm quantitative covariance, VaR/ES, EVT, and sizing ana… |
-| 2026-12-12 19:41:19 | [risk-portfolio](https://crates.io/crates/risk-portfolio) | 0.5.0 | 0 | Deterministic Decimal portfolio Greeks, stress testing, and margin-rs oracle ad… |
-| 2026-12-12 19:41:19 | [liquidation-core](https://crates.io/crates/liquidation-core) | 0.5.0 | 0 | Deterministic, sans-I/O core math, health, pricing, closeout, waterfall, and AD… |
-| 2026-12-12 19:41:26 | [liquidation-backstop](https://crates.io/crates/liquidation-backstop) | 0.5.0 | 0 | Deterministic insurance fund, residual waterfall, CCP default waterfall, and Du… |
-| 2026-12-12 19:41:48 | [rcmg-cad](https://crates.io/crates/rcmg-cad) | 0.1.0 | 0 | CAD 建模适配层 - 特征操作、工程测量、文件 IO |
-| 2026-12-12 19:44:50 | [adapton-rs](https://crates.io/crates/adapton-rs) | 0.1.0 | 0 | Adapton as a Rust library: named cells and thunks, demanded computation graphs,… |
-| 2026-12-12 19:45:46 | [cobol-lexer](https://crates.io/crates/cobol-lexer) | 0.3.0 | 0 | Deterministic lexical analyzer for COBOL 85 source code, part of the cobol-ecos… |
-| 2026-12-12 19:46:32 | [ull-esp-core](https://crates.io/crates/ull-esp-core) | 0.1.0 | 0 | Hardware-free OTA, settings, setup-portal, fleet, and HTTP logic for ull-esp-rs |
-| 2026-12-12 19:46:54 | [ull-esp-platform](https://crates.io/crates/ull-esp-platform) | 0.1.0 | 0 | Reusable ESP32/C3/C6/S3 platform mechanics (runtime, Wi-Fi, flash, OTA, fleet,… |
-| 2026-12-12 19:47:08 | [ull-esp-board-c3-supermini](https://crates.io/crates/ull-esp-board-c3-supermini) | 0.1.0 | 0 | ESP32-C3 SuperMini board support package built on ull-esp-platform |
-| 2026-12-12 19:47:12 | [ull-esp-board-s3-devkitc](https://crates.io/crates/ull-esp-board-s3-devkitc) | 0.1.0 | 0 | ESP32-S3-DevKitC-1 board support package built on ull-esp-platform |
-| 2026-12-12 19:47:15 | [ull-esp-board-pocket](https://crates.io/crates/ull-esp-board-pocket) | 0.1.0 | 0 | ull-pocket (ESP32-C6) board support package built on ull-esp-platform |
-| 2026-12-12 19:47:30 | [igel-resolver](https://crates.io/crates/igel-resolver) | 2027.1.0-rc.1 | 0 | High-speed SemVer dependency resolver, dynamic feature unifier, and binary/Carg… |
-| 2026-12-12 19:47:31 | [cobol-parser](https://crates.io/crates/cobol-parser) | 0.3.0 | 0 | Deterministic AST parser for COBOL 85 source code, part of the cobol-ecosystem. |
-| 2026-12-12 19:48:01 | [anydb_cli](https://crates.io/crates/anydb_cli) | 0.1.0 | 0 | anydb interactive shell and multi-tenant operations CLI |
-| 2026-12-12 19:48:08 | [dr-strange-replay](https://crates.io/crates/dr-strange-replay) | 3.0.0 | 0 | Agent runs recorded as a content-addressed conversation tree: record, replay, c… |
-| 2026-12-12 19:48:47 | [ull-esp-board-devkit-v1](https://crates.io/crates/ull-esp-board-devkit-v1) | 0.1.0 | 0 | ESP32 DevKit V1 board support package built on ull-esp-platform |
-| 2026-12-12 19:49:05 | [liquidation-analytics](https://crates.io/crates/liquidation-analytics) | 0.5.0 | 0 | Deterministic Almgren-Chriss execution scheduling and reflexive liquidation cas… |
-| 2026-12-12 19:49:16 | [cobol-analyzer](https://crates.io/crates/cobol-analyzer) | 0.3.0 | 0 | Semantic analyzer for COBOL 85 AST — builds symbol table, CFG, DFG, and depende… |
-| 2026-12-12 19:49:53 | [bald-args-remap](https://crates.io/crates/bald-args-remap) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 19:50:42 | [laravel-browser](https://crates.io/crates/laravel-browser) | 0.1.0 | 0 | Browser testing for Laravel Rust. Write end-to-end tests that run in real Chrom… |
-| 2026-12-12 19:51:39 | [vizia_baseview](https://crates.io/crates/vizia_baseview) | 0.5.0 | 0 | Baseview backend for vizia |
-| 2026-12-12 19:51:56 | [fabric_regex](https://crates.io/crates/fabric_regex) | 0.1.0 | 0 | Fabric's own regular expressions: a backtracking matcher reading .NET's or Onig… |
-| 2026-12-12 19:52:33 | [rcmg-autonomous](https://crates.io/crates/rcmg-autonomous) | 0.1.0 | 0 | Autonomous driving algorithms for RCMG |
-| 2026-12-12 19:53:15 | [rcmg](https://crates.io/crates/rcmg) | 0.1.0 | 0 | Rust Common Math & Geometry - 可组合的数学、几何与领域算法库 |
-| 2026-12-12 19:54:03 | [fabric_yaml](https://crates.io/crates/fabric_yaml) | 0.1.1 | 0 | Fabric's own YAML 1.2 reader: values with their lines, every scalar style, anch… |
-| 2026-12-12 19:55:50 | [mpath-codec](https://crates.io/crates/mpath-codec) | 0.1.0 | 0 | Minimal hand-written binary codec for the mpath multipath transport stack. |
-| 2026-12-12 19:56:13 | [tesseroxide](https://crates.io/crates/tesseroxide) | 0.1.0 | 0 | Pure-Rust port of the Tesseract 5 OCR engine (LSTM): Tesseract-compatible CLI,… |
-| 2026-12-12 19:57:13 | [fabric_highlight](https://crates.io/crates/fabric_highlight) | 0.1.1 | 0 | Syntax highlighting made in-house: Sublime Text syntax definitions run by its o… |
-| 2026-12-12 19:57:29 | [igel-scheduler](https://crates.io/crates/igel-scheduler) | 2027.1.0-rc.1 | 0 | Parallel build task scheduler with DAG-based execution and rmeta pipelining |
-| 2026-12-12 20:00:21 | [fabric_syntaxes](https://crates.io/crates/fabric_syntaxes) | 0.1.1 | 0 | The syntaxes Fabric Highlight bundles (bat's, with their licences), compiled ah… |
-| 2026-12-12 20:01:10 | [fenriir](https://crates.io/crates/fenriir) | 1.0.0 | 0 | A library to read and write Wolf RPG Editor games back. |
-| 2026-12-12 20:02:09 | [llm-discovery-client](https://crates.io/crates/llm-discovery-client) | 0.1.0 | 0 | Chat, tools, structured output and embeddings for LLM servers found by llm-disc… |
-| 2026-12-12 20:04:09 | [bald-input-staged-transcode](https://crates.io/crates/bald-input-staged-transcode) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 20:04:22 | [bald-layout-dyn-history](https://crates.io/crates/bald-layout-dyn-history) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 20:05:53 | [bbb-term](https://crates.io/crates/bbb-term) | 0.1.0 | 0 | Sans-I/O VT500 terminal emulator, SSP state synchronization, and adaptive input… |
-| 2026-12-12 20:06:26 | [bald-relink-strategy-inputs](https://crates.io/crates/bald-relink-strategy-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 20:07:09 | [bald-resolve-extract-demand-interest](https://crates.io/crates/bald-resolve-extract-demand-interest) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 20:07:36 | [igel](https://crates.io/crates/igel) | 2027.1.0-rc.1 | 0 | A fast build system and package manager for Rust, compatible with Cargo projects |
-| 2026-12-12 20:09:52 | [vexil_repl](https://crates.io/crates/vexil_repl) | 1.0.0 | 0 | Vexil Interactive REPL & Live Self-Repair Oracle (zero-dependency pure Rust) |
-| 2026-12-12 20:10:03 | [vexil_pkg](https://crates.io/crates/vexil_pkg) | 1.0.0 | 0 | Multi-file import module bundler and deterministic FNV-1a lockfile engine for V… |
-| 2026-12-12 20:10:14 | [vexil_ui](https://crates.io/crates/vexil_ui) | 1.0.0 | 0 | VLM-Native Spatial UI Layout Compiler & 3-Viewport Render-Diff Oracle for Vexil… |
-| 2026-12-12 20:10:25 | [sidecar-proto](https://crates.io/crates/sidecar-proto) | 0.2.0 | 0 | Shared IPC control types and 20-byte binary PCM/viseme frame codec for the Eido… |
-| 2026-12-12 20:10:36 | [vexil_cli](https://crates.io/crates/vexil_cli) | 1.0.0 | 0 | Vexil (.vxl) AI-native compiler CLI, zero-dep MCP server, REPL, multi-file bund… |
-| 2026-12-12 20:12:23 | [reliakit-chunk](https://crates.io/crates/reliakit-chunk) | 0.1.0 | 0 | Content-defined chunking (FastCDC 2020) with validated configuration, a streami… |
-| 2026-12-12 20:13:50 | [xwing-hpke](https://crates.io/crates/xwing-hpke) | 0.1.0 | 0 | Post-quantum hybrid encryption: X-Wing (X25519 + ML-KEM-768) in HPKE (RFC 9180)… |
-| 2026-12-12 20:14:07 | [xwing-hpke-cli](https://crates.io/crates/xwing-hpke-cli) | 0.1.0 | 0 | Command line tool for xwing-hpke: post-quantum hybrid encryption with X-Wing (X… |
-| 2026-12-12 20:15:52 | [mpath-cc](https://crates.io/crates/mpath-cc) | 0.1.0 | 0 | Lock-free path-local congestion control algorithms (BBRv3/Vivace, LEDBAT++, CUB… |
-| 2026-12-12 20:16:04 | [rusty-commander](https://crates.io/crates/rusty-commander) | 1.9.0 | 0 | Two-panel Linux terminal workspace: files, archives, durable jobs, systemd, Doc… |
-| 2026-12-12 20:16:44 | [bald-wasm-signature-variants](https://crates.io/crates/bald-wasm-signature-variants) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 20:19:19 | [aeroscore](https://crates.io/crates/aeroscore) | 0.0.0 | 0 | Algorithms for Glider Pilots |
+| 2026-12-12 20:25:39 | [rknit-api](https://crates.io/crates/rknit-api) | 0.0.1 | 0 | What ReadKnit's parts are written to: the content IR, the contract a source and… |
+| 2026-12-12 20:25:42 | [flatshift](https://crates.io/crates/flatshift) | 0.0.1 | 0 | flatshift command line tool (coming soon, see https://flatshift.dev) |
+| 2026-12-12 20:25:42 | [rknit-plugins](https://crates.io/crates/rknit-plugins) | 0.0.1 | 0 | ReadKnit's own export formats, each a plugin: EPUB, Markdown, JSONL, embedding… |
+| 2026-12-12 20:25:44 | [rknit-sources](https://crates.io/crates/rknit-sources) | 0.0.1 | 0 | What ReadKnit reads into its IR, each a source: the web, its pages and their im… |
+| 2026-12-12 20:25:47 | [readknit](https://crates.io/crates/readknit) | 0.0.0 | 0 | The library that stores the IR, and runs reads and renders |
+| 2026-12-12 20:25:51 | [rknit](https://crates.io/crates/rknit) | 0.0.2 | 0 | ReadKnit on the command line, and for assistants and a browser's extension: the… |
+| 2026-12-12 20:25:51 | [mpath-ctl](https://crates.io/crates/mpath-ctl) | 0.1.0 | 0 | Decoupled control-plane bootstrap and signaling channel traits for mpath. |
+| 2026-12-12 20:25:52 | [forga](https://crates.io/crates/forga) | 0.0.1 | 0 | Ultrafast, graph-based organellar genome assembler written in Rust |
+| 2026-12-12 20:28:50 | [hasard-rp-hc05](https://crates.io/crates/hasard-rp-hc05) | 0.3.0 | 0 | Async no_std HC-05 Bluetooth UART driver for RP235x Hasard RISC-V cores. |
+| 2026-12-12 20:33:56 | [loris-core](https://crates.io/crates/loris-core) | 0.1.0 | 0 | Core zero-BAM single-pass RNA-seq genomic profiling, variant calling, fusion de… |
+| 2026-12-12 20:35:40 | [buchfink](https://crates.io/crates/buchfink) | 0.1.0 | 0 | A Rust library for reading and writing DATEV, ISO 20022 CAMT and hledger files. |
+| 2026-12-12 20:35:46 | [loris](https://crates.io/crates/loris) | 0.1.0 | 0 | Single-pass, zero-BAM genomic profiling directly from bulk RNA-seq FASTQs: vari… |
+| 2026-12-12 20:35:52 | [mpath-link](https://crates.io/crates/mpath-link) | 0.1.0 | 0 | Runtime-free datagram/stream link traits, async zero-copy OwnedBuf, and address… |
+| 2026-12-12 20:35:57 | [rknit-core](https://crates.io/crates/rknit-core) | 0.0.1 | 0 | The library that stores the IR, and runs reads and renders |
+| 2026-12-12 20:45:52 | [mpath-core](https://crates.io/crates/mpath-core) | 0.1.0 | 0 | Standalone sans-I/O multipath multi-carrier ARQ protocol state machine. |
+| 2026-12-12 20:54:52 | [exact_distance](https://crates.io/crates/exact_distance) | 0.1.0 | 0 | Exact comparison of planar distances for f64 points |
+| 2026-12-12 20:55:52 | [mpath-nat](https://crates.io/crates/mpath-nat) | 0.1.0 | 0 | Sans-I/O 9-state NAT classifier and RFC 5389 STUN binding codec. |
+| 2026-12-12 20:58:00 | [ksef-for-geeks](https://crates.io/crates/ksef-for-geeks) | 1.0.1 | 0 | KSeF For Geeks - a terminal client for KSeF 2.0, the Polish National e-Invoice… |
+| 2026-12-12 20:58:30 | [kleene-cubecl](https://crates.io/crates/kleene-cubecl) | 0.6.0 | 0 | The kleene-sparse backend on GPUs through CubeCL (wgpu: Vulkan, Metal, DX12). |
+| 2026-12-12 20:58:57 | [wg-proto](https://crates.io/crates/wg-proto) | 0.1.0 | 0 | no_std WireGuard wire protocol implementation for embedded devices |
+| 2026-12-12 20:59:16 | [wg-smoltcp](https://crates.io/crates/wg-smoltcp) | 0.1.0 | 0 | no_std smoltcp Device adapter for wg-proto |
+| 2026-12-12 21:00:03 | [littlefriend](https://crates.io/crates/littlefriend) | 0.1.0 | 0 | Privacy-first Little Friend analytics for desktop apps, CLIs and Rust services |
+| 2026-12-12 21:00:36 | [bald-output-retain-sparse](https://crates.io/crates/bald-output-retain-sparse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:00:45 | [graft-lang](https://crates.io/crates/graft-lang) | 0.1.0 | 0 | A canonical program form for agents, with a thin view for people |
+| 2026-12-12 21:03:11 | [bald-args-pe-lld](https://crates.io/crates/bald-args-pe-lld) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:04:02 | [reyra-link](https://crates.io/crates/reyra-link) | 0.1.0 | 0 | The reyra link in two passes: the linker a reyra program names, which gives ori… |
+| 2026-12-12 21:05:55 | [mpath-doh](https://crates.io/crates/mpath-doh) | 0.1.0 | 0 | hio-based multi-source RFC 8484 DoH resolver with bootstrap IP pinning, hedged… |
+| 2026-12-12 21:05:55 | [dicto](https://crates.io/crates/dicto) | 0.8.0 | 0 | Write web apps the way you'd describe them – a tiny, friendly language that com… |
+| 2026-12-12 21:07:08 | [ruststack-frontmatter](https://crates.io/crates/ruststack-frontmatter) | 0.2.0 | 0 | Minimal no_std frontmatter parser for Rust-Super-Skills documents |
+| 2026-12-12 21:07:10 | [usid](https://crates.io/crates/usid) | 0.1.0 | 0 | USID (Unique Sorted ID): short, time-sortable, URL-safe unique IDs in base62 (2… |
+| 2026-12-12 21:07:38 | [ruststack](https://crates.io/crates/ruststack) | 0.2.0 | 0 | Knowledge pipeline CLI for Rust-Super-Skills |
+| 2026-12-12 21:09:44 | [forvalte](https://crates.io/crates/forvalte) | 1.0.0 | 0 | Forvalte billing: offline license verification, purchase flow and webhook verif… |
+| 2026-12-12 21:13:15 | [schedlock-core](https://crates.io/crates/schedlock-core) | 0.1.0 | 0 | Scheduling, leases, retry policies and the in-memory store for schedlock |
+| 2026-12-12 21:13:41 | [cryptokit](https://crates.io/crates/cryptokit) | 0.1.0 | 0 | Cryptographic primitives in Rust: no third-party dependency, no unsafe, no_std… |
+| 2026-12-12 21:15:21 | [bald-layout-assign-reloc-globals](https://crates.io/crates/bald-layout-assign-reloc-globals) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 21:15:26 | [schedlock-mariadb](https://crates.io/crates/schedlock-mariadb) | 0.1.0 | 0 | SQLx mariadb job store for schedlock |
+| 2026-12-12 21:15:27 | [schedlock-postgres](https://crates.io/crates/schedlock-postgres) | 0.1.0 | 0 | SQLx postgres job store for schedlock |
+| 2026-12-12 21:15:30 | [schedlock](https://crates.io/crates/schedlock) | 0.1.0 | 0 | Async Rust job scheduler with renewable leases and optional SQL stores |
+| 2026-12-12 21:15:54 | [mpath-obfs](https://crates.io/crates/mpath-obfs) | 0.1.0 | 0 | Zero-copy ihash packet obfuscation and O(1) session demultiplexing for mpath. |
 
 ## Data source
 

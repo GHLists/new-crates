@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T20:19:19.263358Z,aeroscore,0.0.0,0,0,https://github.com/glide-rs/aeroscore-rs,Algorithms for Glider Pilots
+2026-12-12T20:25:39.119309Z,rknit-api,0.0.1,0,0,https://github.com/ReadKnit/rknit,"What ReadKnit's parts are written to: the content IR, the contract a source and a renderer meet, and the plugin contract"
+2026-12-12T20:25:42.223082Z,flatshift,0.0.1,0,0,https://github.com/flatshift-dev/flatshift,"flatshift command line tool (coming soon, see https://flatshift.dev)"
+2026-12-12T20:25:42.968975Z,rknit-plugins,0.0.1,0,0,https://github.com/ReadKnit/rknit,"ReadKnit's own export formats, each a plugin: EPUB, Markdown, JSONL, embedding chunks, Obsidian, TextPack, Logseq, Roam, Notion and a single HTML file"
+2026-12-12T20:25:44.495598Z,rknit-sources,0.0.1,0,0,https://github.com/ReadKnit/rknit,"What ReadKnit reads into its IR, each a source: the web, its pages and their images"
+2026-12-12T20:25:47.896246Z,readknit,0.0.0,0,0,https://github.com/ReadKnit/rknit,"The library that stores the IR, and runs reads and renders"
+2026-12-12T20:25:51.357194Z,rknit,0.0.2,0,0,https://github.com/ReadKnit/rknit,"ReadKnit on the command line, and for assistants and a browser's extension: the `rknit` program, whose `rknit mcp` is a Model Context Protocol server and `rknit browser-host` a native messaging host"
+2026-12-12T20:25:51.814944Z,mpath-ctl,0.1.0,0,0,https://atomgit.com/net3/mpath,Decoupled control-plane bootstrap and signaling channel traits for mpath.
+2026-12-12T20:25:52.318061Z,forga,0.0.1,0,0,https://github.com/habibr/forga,"Ultrafast, graph-based organellar genome assembler written in Rust"
+2026-12-12T20:28:50.847044Z,hasard-rp-hc05,0.3.0,0,0,https://github.com/jorgeandrecastro/hasard-rp-hc05,Async no_std HC-05 Bluetooth UART driver for RP235x Hasard RISC-V cores.
+2026-12-12T20:33:56.87895Z,loris-core,0.1.0,0,0,https://github.com/koensci/loris,"Core zero-BAM single-pass RNA-seq genomic profiling, variant calling, fusion detection, cell-line fingerprinting, ASE, CNV/cnLOH, and microbial screening engine for Loris"
+2026-12-12T20:35:40.506747Z,buchfink,0.1.0,0,0,https://github.com/mbr/buchfink,"A Rust library for reading and writing DATEV, ISO 20022 CAMT and hledger files."
+2026-12-12T20:35:46.733427Z,loris,0.1.0,0,0,https://github.com/koensci/loris,"Single-pass, zero-BAM genomic profiling directly from bulk RNA-seq FASTQs: variants, fusions, ASE, CNV/cnLOH, cis-ASTS, cell-line fingerprinting, and microbial/viral QC"
+2026-12-12T20:35:52.477542Z,mpath-link,0.1.0,0,0,https://atomgit.com/net3/mpath,"Runtime-free datagram/stream link traits, async zero-copy OwnedBuf, and address types for mpath."
+2026-12-12T20:35:57.817826Z,rknit-core,0.0.1,0,0,https://github.com/ReadKnit/rknit,"The library that stores the IR, and runs reads and renders"
+2026-12-12T20:45:52.366087Z,mpath-core,0.1.0,0,0,https://atomgit.com/net3/mpath,Standalone sans-I/O multipath multi-carrier ARQ protocol state machine.
+2026-12-12T20:54:52.694901Z,exact_distance,0.1.0,0,0,https://github.com/ibeastmanish/exact-distance,Exact comparison of planar distances for f64 points
+2026-12-12T20:55:52.068656Z,mpath-nat,0.1.0,0,0,https://atomgit.com/net3/mpath,Sans-I/O 9-state NAT classifier and RFC 5389 STUN binding codec.
+2026-12-12T20:58:00.46149Z,ksef-for-geeks,1.0.1,0,0,https://github.com/bieli/ksef-for-geeks,"KSeF For Geeks - a terminal client for KSeF 2.0, the Polish National e-Invoice System"
+2026-12-12T20:58:30.071388Z,kleene-cubecl,0.6.0,0,0,https://git.gunnar.rs/nordisk/kleene,"The kleene-sparse backend on GPUs through CubeCL (wgpu: Vulkan, Metal, DX12)."
+2026-12-12T20:58:57.739333Z,wg-proto,0.1.0,0,0,https://github.com/umi-eng/wg-rs,no_std WireGuard wire protocol implementation for embedded devices
+2026-12-12T20:59:16.427389Z,wg-smoltcp,0.1.0,0,0,https://github.com/umi-eng/wg-rs,no_std smoltcp Device adapter for wg-proto
+2026-12-12T21:00:03.09693Z,littlefriend,0.1.0,0,0,https://github.com/ZVN-DEV/littlefriend,"Privacy-first Little Friend analytics for desktop apps, CLIs and Rust services"
+2026-12-12T21:00:36.296681Z,bald-output-retain-sparse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:00:45.626658Z,graft-lang,0.1.0,0,0,https://github.com/yablokolabs/graft,"A canonical program form for agents, with a thin view for people"
+2026-12-12T21:03:11.535951Z,bald-args-pe-lld,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:04:02.923095Z,reyra-link,0.1.0,0,0,https://git.gunnar.rs/nordisk/reyra,"The reyra link in two passes: the linker a reyra program names, which gives origin's start-up seals their image-relative constants."
+2026-12-12T21:05:55.181333Z,mpath-doh,0.1.0,0,0,https://atomgit.com/net3/mpath,"hio-based multi-source RFC 8484 DoH resolver with bootstrap IP pinning, hedged racing, and DNS poisoning filtering."
+2026-12-12T21:05:55.977488Z,dicto,0.8.0,0,0,https://github.com/Gerylla/dicto-rs,"Write web apps the way you'd describe them – a tiny, friendly language that compiles to a single HTML file."
+2026-12-12T21:07:08.981677Z,ruststack-frontmatter,0.2.0,0,0,https://github.com/enerBydev/Rust-Super-Skills,Minimal no_std frontmatter parser for Rust-Super-Skills documents
+2026-12-12T21:07:10.057319Z,usid,0.1.0,0,0,https://github.com/me-you/usid,"USID (Unique Sorted ID): short, time-sortable, URL-safe unique IDs in base62 (20/24/26 chars). Library and CLI."
+2026-12-12T21:07:38.733686Z,ruststack,0.2.0,0,0,https://github.com/enerBydev/Rust-Super-Skills,Knowledge pipeline CLI for Rust-Super-Skills
+2026-12-12T21:09:44.230718Z,forvalte,1.0.0,0,0,https://github.com/ingreio/forvalte-rust,"Forvalte billing: offline license verification, purchase flow and webhook verification"
+2026-12-12T21:13:15.781445Z,schedlock-core,0.1.0,0,0,https://github.com/thuva4/schedlock,"Scheduling, leases, retry policies and the in-memory store for schedlock"
+2026-12-12T21:13:41.022812Z,cryptokit,0.1.0,0,0,https://github.com/b1tninja-labs/cryptokit,"Cryptographic primitives in Rust: no third-party dependency, no unsafe, no_std with alloc."
+2026-12-12T21:15:21.518983Z,bald-layout-assign-reloc-globals,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T21:15:26.769565Z,schedlock-mariadb,0.1.0,0,0,https://github.com/thuva4/schedlock,SQLx mariadb job store for schedlock
+2026-12-12T21:15:27.910823Z,schedlock-postgres,0.1.0,0,0,https://github.com/thuva4/schedlock,SQLx postgres job store for schedlock
+2026-12-12T21:15:30.311606Z,schedlock,0.1.0,0,0,https://github.com/thuva4/schedlock,Async Rust job scheduler with renewable leases and optional SQL stores
+2026-12-12T21:15:54.778314Z,mpath-obfs,0.1.0,0,0,https://atomgit.com/net3/mpath,Zero-copy ihash packet obfuscation and O(1) session demultiplexing for mpath.
