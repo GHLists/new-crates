@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T16:19:20.700858Z,not,0.1.0,0,0,https://github.com/Avaray/not,"Sound notifications for AI agents: short notification sounds for progress updates, with CLI playback, a sound daemon, and a TUI composer."
+2026-12-12T16:21:12.237524Z,paradiso-proto,0.1.0-alpha.1,0,0,https://github.com/TheChaseFiore/paradiso,"AES67 wire formats: RTP, linear PCM, SDP, SAP and PTPv2 messages. No I/O."
+2026-12-12T16:21:14.131493Z,paradiso,0.1.0-alpha.1,0,0,https://github.com/TheChaseFiore/paradiso,"AES67 audio over IP: PTP-locked sending and receiving, with stream discovery."
+2026-12-12T16:21:16.20836Z,paradiso-cli,0.1.0-alpha.1,0,0,https://github.com/TheChaseFiore/paradiso,"Command-line tools for AES67: discover, check the clock, receive and send."
+2026-12-12T16:21:27.726423Z,aes70-model,0.1.0-alpha.1,0,0,https://github.com/TheChaseFiore/primo-mobile,"AES70 (OCA) object model: the standard's data types and class ID tables. no_std, no dependencies."
+2026-12-12T16:24:56.042898Z,rustcanvas-notifications,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-notifications,Local notifications (UNUserNotificationCenter and Android AlarmManager) for rustcanvas apps
+2026-12-12T16:25:37.010593Z,minigreplearn,0.1.0,0,0,,Test
+2026-12-12T16:25:53.506685Z,hio_srv,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Thread-per-core HTTP/1.1, HTTP/2 and HTTP/3 server for hio: zero-copy request parsing, generic routing, middleware layers, streaming responses and graceful shutdown"
+2026-12-12T16:26:18.239808Z,rcmg-tensor,0.1.0,0,0,https://github.com/yszhao91/rcmg,张量计算 - N 维数组、广播、归约
+2026-12-12T16:26:23.036798Z,vta-key-roles,0.1.0,0,0,https://github.com/OpenVTC/verifiable-trust-infrastructure,"Key roles for the VTA's durable identities: method profiles, the eligibility gate, the role model and preview plans"
+2026-12-12T16:26:27.067879Z,dmat,0.1.0,0,0,https://github.com/sebastian-wong0412/dmat,A command-line tool for measuring the time between today and a given date.
+2026-12-12T16:27:22.142702Z,bald-pdb-type-giant,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T16:28:09.903772Z,bald-pe-resources-read,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T16:28:22.887588Z,bald-pe-write-validate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T16:32:23.36978Z,bald-pe-driver-lld-options,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T16:32:50.347563Z,uvi-build,0.1.0,0,0,https://github.com/yuzmh/uvi,Build-time MCU selection checks for the uvi embedded framework
+2026-12-12T16:33:22.401871Z,uvi-hal,0.1.0,0,0,https://github.com/yuzmh/uvi,"Low-level, zero-cost AVR register layer for uvi"
+2026-12-12T16:33:25.162102Z,uvi-macros,0.1.0,0,0,https://github.com/yuzmh/uvi,Procedural macros for the uvi embedded framework
+2026-12-12T16:33:29.477463Z,uvi-core,0.1.0,0,0,https://github.com/yuzmh/uvi,Portable high-level API for the uvi embedded framework
+2026-12-12T16:33:37.138463Z,uvi,0.1.0,0,0,https://github.com/yuzmh/uvi,"A minimal, direct and fast embedded Rust framework"
+2026-12-12T16:33:45.971931Z,hwal,0.1.0,0,0,,Coming soon
+2026-12-12T16:33:53.233022Z,hadrians_wal,0.1.0,0,0,,Coming soon
+2026-12-12T16:35:54.926891Z,hio_srv_mw,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Generic HTTP middleware for hio_srv: trusted client IP, CORS, body limit and request timing without RPC dependencies"
+2026-12-12T16:36:22.904503Z,rcmg-calculus,0.1.0,0,0,https://github.com/yszhao91/rcmg,微积分运算 - 数值微分、积分、ODE/PDE 求解
+2026-12-12T16:37:37.080857Z,assetstudio-core,0.1.0,0,0,https://github.com/StarHeartHunt/AssetStudioRust,Pure-Rust Unity and Tuanjie binary asset parser and AssetsManager (native + WebAssembly)
+2026-12-12T16:37:38.756141Z,assetstudio-export,0.1.0,0,0,https://github.com/StarHeartHunt/AssetStudioRust,"Pure-Rust Unity asset decoders, preview builders, and exporters (Texture2D, Sprite, AudioClip, Mesh/FBX/GLB, Shader/Naga, Live2D)"
+2026-12-12T16:37:40.693834Z,assetstudio-cli,0.1.0,0,0,https://github.com/StarHeartHunt/AssetStudioRust,"Fast pure-Rust CLI for exploring, dumping, and exporting Unity and Tuanjie game assets"
+2026-12-12T16:38:58.024214Z,nvg-cli,0.1.0,0,0,https://github.com/aiadam36/NostrVanityGen,Nostr vanity public key generator
+2026-12-12T16:40:57.534368Z,proxy-import-model,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Format-independent normalized models for proxy and VPN imports
+2026-12-12T16:41:01.846727Z,proxy-import-mobile-decryptors,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Isolated local decoders for selected encrypted mobile tunnel export formats
+2026-12-12T16:41:06.687207Z,parcel-tasks,0.1.0,0,0,https://gitlab.com/rotty/cargo-parcel.git,Implement distribution-centered xtasks easily
+2026-12-12T16:41:09.665171Z,proxy-import-report,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Shared safe diagnostics and import reports
+2026-12-12T16:42:46.962647Z,proxy-import-api,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Public contracts for independent proxy configuration importers
+2026-12-12T16:45:50.83173Z,hio_api_core,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Thread-local icode RPC kernel for hio: batched PUT calls, out-of-order streaming frames, write-head barriers and per-request extractor caching"
+2026-12-12T16:46:30.216511Z,rcmg-mesh,0.1.0,0,0,https://github.com/yszhao91/rcmg,网格处理 - 半边结构、细分、简化、平滑
+2026-12-12T16:51:04.304115Z,north-ai,0.0.0,0,0,https://github.com/china-qijizhifeng/north-sdk,Placeholder: reserved name for the Beipo AI (North) SDK library. Not usable yet; the real release will follow.
+2026-12-12T16:51:06.245815Z,north-ai-cli,0.0.0,0,0,https://github.com/china-qijizhifeng/north-sdk,Placeholder: reserved name for the Beipo AI (North) SDK command-line tool. Not usable yet; the real release will follow.
+2026-12-12T16:52:02.263288Z,bald-output-io-files,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T16:53:20.102315Z,stormedo,0.1.0,0,0,https://github.com/stormedo/sdk,"Async Stormedo client for durable HTTP requests, schedules and signed deliveries"
+2026-12-12T16:54:44.089875Z,azsh,0.1.0,0,0,https://github.com/AzusaOS/azsh,"A bash-compatible shell in pure Rust, libc-free with fullrust, resolving commands through apkg's /pkg/main"
+2026-12-12T16:56:21.522126Z,rcmg-spatial,0.1.0,0,0,https://github.com/yszhao91/rcmg,RCMG 空间索引、划分与查询
+2026-12-12T16:59:30.477524Z,liveloom-contract,0.1.0,0,0,https://github.com/sfqy211/LiveLoom-Web,LiveLoom 归档上传协议：Recorder 与云端服务共用的批次契约
+2026-12-12T17:00:34.520129Z,hio_api_captcha,0.1.0,0,0,https://atomgit.com/net3/hio.git,Captcha retry token extractor for hio_api_core: the `c` header encoded as unpadded base64url
+2026-12-12T17:02:17.262134Z,ratatui-shader,0.1.0,0,0,https://github.com/programmersd21/ratatui-shader,offscreen wgpu wgsl fragment shader widget for ratatui using 60 fps true-color half-blocks
+2026-12-12T17:03:50.211662Z,keygraft-cli,0.2.0,0,0,https://github.com/beardthelion/keygraft,"CLI for keygraft post-quantum did:key binding, pre-rotation, recovery, and verification"
+2026-12-12T17:03:52.303364Z,keygraft-witness,0.2.0,0,0,https://github.com/beardthelion/keygraft,Reference post-quantum witness for keygraft pre-break anchoring
+2026-12-12T17:06:34.901499Z,rcmg-ai,0.1.0,0,0,https://github.com/yszhao91/rcmg,可微计算与神经几何；通用点云由rcmg-algo负责
+2026-12-12T17:07:21.306449Z,hio_api_cookie,0.1.0,0,0,https://atomgit.com/net3/hio.git,Device cookie middleware and DeviceId extractor for hio_api_core: fixed-width base64url identity with embedded issue day
+2026-12-12T17:07:42.849031Z,dashpost,0.1.0,0,0,https://github.com/Hexagon/dashpost,"Versioned dashboard publishing for humans and AI agents: immutable versions, scoped API keys and rootcard login behind nginx"
+2026-12-12T17:08:05.257926Z,bald-pe-extract-weak,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T17:08:10.7898Z,ull-gc9a01,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,"no_std embedded-hal-async 1.0 GC9A01 driver for 1.28 inch 240x240 round TFT modules, with optional embedded-graphics-core support"
+2026-12-12T17:08:14.456035Z,ull-ssd1306,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 SSD1306 display driver with optional embedded-graphics-core support
+2026-12-12T17:08:17.77256Z,ull-ssd1681,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,"no_std embedded-hal-async 1.0 SSD1681 e-paper driver for the Good Display GDEY0154D67 (200x200 black/white), with optional embedded-graphics-core support"
+2026-12-12T17:08:21.307519Z,ull-sht4x,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 I2C driver for Sensirion SHT4x humidity and temperature sensors
+2026-12-12T17:08:25.695519Z,ull-bmp580,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 I2C driver for Bosch BMP580 pressure and temperature sensors
+2026-12-12T17:12:28.965687Z,kolli,0.1.0,0,0,https://github.com/udoprog/kolli.git,Read and write software packages.
+2026-12-12T17:15:49.905536Z,hio_restart,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Zero-downtime listener restart for hio: eBPF SK_REUSEPORT routing, SCM_RIGHTS handover and systemd sd_notify"
+2026-12-12T17:16:19.090655Z,rcmg-bim,0.1.0,0,0,https://github.com/yszhao91/rcmg,BIM (Building Information Modeling) support for RCMG
+2026-12-12T17:18:58.404769Z,ofdbox-folio-markdown,0.0.2,0,0,https://github.com/ofdbox/ofdbox-folio,Markdown to Flow IR adapter for OFDBox Folio.
