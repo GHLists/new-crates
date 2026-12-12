@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T08:19:08.560583Z,pbcap,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,Writes and reads length-delimited protobuf capture files
+2026-12-12T08:19:44.664295Z,latchberry,1.0.0,0,0,,"Official Rust SDK for Latchberry software licensing: activate, validate, signed offline leases."
+2026-12-12T08:21:40.799806Z,typecast-binary-rs,0.1.0,0,0,https://github.com/ayecue/typeport,Rust code generator of typecast's binary codec (typecast-binary) for typedef declarations
+2026-12-12T08:22:24.13734Z,emls-driver,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"Runtime-agnostic driver that persists emls state through a caller-supplied store, no_std"
+2026-12-12T08:24:36.114313Z,daemonic_contract,1.0.0,0,0,,Daemonic composition/repair contract algebra
+2026-12-12T08:28:28.287294Z,daemonic_error_lattice,1.0.0,0,0,,Daemonic error lattice: concrete Error tree + leaf failures
+2026-12-12T08:31:09.417189Z,bootvine-service-manager,0.4.0,0,0,https://codeberg.org/wvhulle/bootvine,"The ServiceManager trait that bootvine's init system crates implement, with the install, health and error types it shares"
+2026-12-12T08:31:22.718839Z,bootvine-openrc,0.3.0,0,0,https://codeberg.org/wvhulle/bootvine,The OpenRC side of bootvine: service state changes under /run/openrc turned into the boot tree
+2026-12-12T08:31:48.631557Z,duplex-rs,0.1.0,0,0,https://github.com/ayecue/typeport,"Rust protocol bindings with binary codecs, routers, channels and migrations, as `typeport generate rs` writes them"
+2026-12-12T08:31:51.090908Z,bootvine-systemd,0.3.0,0,0,https://codeberg.org/wvhulle/bootvine,"The systemd side of bootvine: the job feed over systemd's private socket, journal lines, the password agent and the switch to the real root"
+2026-12-12T08:32:24.399072Z,emls-extensions,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"mls-extensions-11 for emls: components, app_data_dictionary, AppDataUpdate, AppEphemeral, safe AAD, last-resort KeyPackages; no_std"
+2026-12-12T08:40:25.570208Z,nicole,0.6.0,0,0,https://github.com/Ideogenesis-AI/Nicole,Nicole: a symmetry-aware tensor library
+2026-12-12T08:40:28.777223Z,bedside-proto,0.3.0,0,0,https://github.com/theontho/bedside,"The bedside system monitor's wire protocol: frames, request and answer codecs, history query results, info and capability keys, token handshake messages"
+2026-12-12T08:40:32.935877Z,bedside-client,0.3.0,0,0,https://github.com/theontho/bedside,"A client for the bedside system monitor's daemon: connect over its local socket or pipe, or over TCP with a token, and read live samples, history and host info"
+2026-12-12T08:41:14.556423Z,relaysky,0.2.0,0,0,,"RelaySky from the command line: a station's feeds, alerts, clips, reports, webhooks and players over its API"
+2026-12-12T08:41:32.421732Z,duplex-core,0.1.0,0,0,https://github.com/ayecue/typeport,"Typed messages between the client and the provider of a protocol over any transport, in batches of binary frames, with an open/close handshake and health checks"
+2026-12-12T08:42:27.718095Z,emls-ratchet-tree-options,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"Ratchet tree delivery options and PartialGroupInfo for emls (draft-ietf-mls-ratchet-tree-options-02), no_std"
+2026-12-12T08:50:32.812652Z,llmlint-test,0.1.0,0,0,https://github.com/nickderobertis/llmlint,Test llmlint rules against registered commits.
+2026-12-12T08:50:55.195859Z,ggstatsplot-rs,0.5.0,0,0,,ggplot-rs based plots with statistical details — a Rust port of R's {ggstatsplot}
+2026-12-12T08:50:55.275828Z,do-context-shield-detector-entropy,0.3.0,0,0,https://github.com/d-oit/do-context-shield,Entropy-based detector plugin (unrecognized credential shapes with context heuristics) for do-context-shield
+2026-12-12T08:51:40.616039Z,duplex-driver-http,0.1.0,0,0,https://github.com/ayecue/typeport,"Tokio HTTP provider for duplex-core with long polling, server-sent events, and streaming binary responses"
+2026-12-12T08:51:51.776283Z,lterm,0.1.1,0,0,https://github.com/jpeckenpaugh/lterm,Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 framebuffer rasterizer
+2026-12-12T08:52:23.856406Z,emls-targeted,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"Targeted messages for emls (draft-ietf-mls-targeted-messages-02), no_std"
+2026-12-12T08:52:44.432548Z,tmolus,0.0.1,0,0,https://github.com/kittchy/tmolus,Meeting 音声の書き起こしと話者分離を評価する計算の本体
+2026-12-12T08:52:54.214317Z,tmolus-cli,0.0.1,0,0,https://github.com/kittchy/tmolus,tmolus の command line
+2026-12-12T08:53:28.311314Z,pure-bigint-internal,1.150.0,0,0,https://github.com/rust-pure/pure-bigint-internal,Precomputed lookup tables and backend routines for `pure-bigint`.
+2026-12-12T08:54:40.018961Z,pure-bigint,0.5.2,0,0,https://github.com/rust-pure/pure-bigint,Big integer implementation for Rust
+2026-12-12T08:56:15.656549Z,grout4rust-rules,0.2.0,0,0,https://github.com/umbgtt10/stern4rust,"grout4rust's rules, technology-free: the design of a Rust workspace -- how a dependency comes in, and what a type lets out"
+2026-12-12T08:56:17.027136Z,shuck4rust-rules,0.2.0,0,0,https://github.com/umbgtt10/stern4rust,"shuck4rust's rules, technology-free: the tests of a Rust workspace and their reach -- how each test is written, and what calls each public item"
+2026-12-12T08:56:18.17879Z,stern4rust-rules,0.29.0,0,0,https://github.com/umbgtt10/stern4rust,"stern4rust's rules, technology-free: the shape and the style of a Rust workspace -- its layout, its manifests, its headers, how its source reads"
+2026-12-12T08:59:47.130884Z,ohos-scsi-peripheral-sys,0.1.0,0,0,,OpenHarmony's scsi peripheral sys binding for rust
+2026-12-12T08:59:51.944961Z,ohos-scsi-peripheral-binding,0.1.0,0,0,,Safe Rust bindings for OpenHarmony SCSI Peripheral DDK
+2026-12-12T08:59:56.309506Z,ohos-usb-ddk-sys,0.1.0,0,0,,OpenHarmony's usb ddk sys binding for rust
+2026-12-12T09:00:00.552291Z,ohos-usb-ddk-binding,0.1.0,0,0,,Safe Rust bindings for OpenHarmony USB DDK
+2026-12-12T09:00:05.209531Z,ohos-usb-manager-sys,0.1.0,0,0,,OpenHarmony's usb manager sys binding for rust
+2026-12-12T09:01:38.224571Z,duplex-driver-memory,0.1.0,0,0,https://github.com/ayecue/typeport,"In-memory duplex-core transport pairs for same-thread peers, with unchanged batch delivery and scheduler-driven tasks, timers, and time"
+2026-12-12T09:02:27.17844Z,emls-tree-health,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"Ratchet-tree health measures for emls: resolution sizes, commit costs, unmerged leaves, which member's update helps most, and leaf key ages; no_std"
+2026-12-12T09:03:54.466259Z,daemonic_core,1.0.0,0,0,,DaemonicCore: composition root binding clock + observer + anchor
+2026-12-12T09:04:55.152712Z,naui-markdown,0.21.0,0,0,https://github.com/mokuichi147/naui,"Markdown shown with naui's native widgets: labels with rich text for paragraphs, stacks and grids for blocks"
+2026-12-12T09:05:33.454506Z,naui-webview,0.21.0,0,0,https://github.com/mokuichi147/naui,"A web view for naui: WKWebView, WebKitGTK, WebView2 and an iframe placed among naui's widgets through NativeHost"
+2026-12-12T09:05:37.816311Z,naui-code-editor,0.21.0,0,0,https://github.com/mokuichi147/naui,"A code editor for naui: NSTextView, GtkSourceView, a WinUI 3 TextBox and a textarea placed among naui's widgets through NativeHost, with syntax highlighting on macOS, Linux and Windows"
+2026-12-12T09:06:25.739662Z,naui-wgpu,0.21.0,0,0,https://github.com/mokuichi147/naui,"A wgpu drawing surface for naui, placed among native widgets through NativeHost on macOS, Linux, Windows and the Web"
+2026-12-12T09:07:31.151395Z,laravel-rust-graphiql-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-graphiql,"Rust port of mll-lab/laravel-graphiql: framework-free GraphiQL HTML renderer, Subresource Integrity hashes, CSP nonce and URL validation. Community package, not affiliated with Laravel."
+2026-12-12T09:07:34.267486Z,laravel-rust-graphiql,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-graphiql,"Rust port of mll-lab/laravel-graphiql: GraphiQL IDE routes, HTML renderer with SRI and CSP nonces, configuration and asset downloader. Community package, not affiliated with Laravel."
+2026-12-12T09:09:13.754432Z,awazira-pdf-sys,1.1.0,0,0,https://github.com/torck-io/awazira-pdf-rust,Raw bindings to the C API of Awazira.PDF and the low layer of the safe crate
+2026-12-12T09:09:16.27216Z,awazira-pdf,1.1.0,0,0,https://github.com/torck-io/awazira-pdf-rust,"Safe Rust bindings to Awazira.PDF: document builder, AXT templates, text extraction, forms, editing and assembling documents, PDF/A, PDF/UA, e-invoices, encryption and signatures"
+2026-12-12T09:09:20.442597Z,wind-quinn-proto,0.1.0-0ebaf7e.1,0,0,https://github.com/Tipuch/quinn,Wind fork of quinn-proto. State machine for the QUIC transport protocol
+2026-12-12T09:09:21.995407Z,wind-quinn-udp,0.1.0-0ebaf7e.1,0,0,https://github.com/Tipuch/quinn,Wind fork of quinn-udp. UDP sockets with ECN information for the QUIC transport protocol
+2026-12-12T09:09:24.40676Z,wind-quinn,0.1.0-0ebaf7e.1,0,0,https://github.com/Tipuch/quinn,Wind fork of quinn. Versatile QUIC transport protocol implementation
+2026-12-12T09:09:42.296739Z,wind-vest_lib,0.2.4-1,0,0,https://github.com/Itsusinn/vest,Wind fork of vest_lib. Verified parser and serializer combinators in Verus
+2026-12-12T09:09:57.30276Z,wqx,0.1.0,0,0,https://github.com/dualys/wqx.git,Workflow Query eXtended
+2026-12-12T09:10:20.241377Z,wind-datagram-socket,0.8.1-1,0,0,https://github.com/rust-proxy/quiche,Wind fork of datagram-socket. Utilities for working with datagram sockets
+2026-12-12T09:10:47.856765Z,wind-quiche,0.30.1-1,0,0,https://github.com/rust-proxy/quiche,Wind fork of quiche. 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3
+2026-12-12T09:11:22.121961Z,hyphos-protocol,0.1.7,0,0,https://github.com/stokker-technologies/hyphos,Versioned wire protocol shared by Hyphos firmware and host software.
+2026-12-12T09:11:30.44699Z,hyphos-core,0.1.7,0,0,https://github.com/stokker-technologies/hyphos,Node chassis shared by every Hyphos firmware image.
+2026-12-12T09:11:33.656895Z,duplex-driver-stream,0.1.0,0,0,https://github.com/ayecue/typeport,"Tokio duplex-core drivers for byte streams (standard input and output, TCP, custom streams) and spawned-channel ports"
+2026-12-12T09:11:39.881669Z,hyphos,0.1.7,0,0,https://github.com/stokker-technologies/hyphos,Rust facade for discovering and controlling Hyphos LoRa nodes from hosts and firmware.
+2026-12-12T09:11:41.770554Z,hyphos-build,0.1.7,0,0,https://github.com/stokker-technologies/hyphos,Build-script helper that links Hyphos RP2040 firmware binaries.
+2026-12-12T09:12:24.841476Z,emls-x509,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"The x509 MLS credential (RFC 9420 §5.3) for emls: binding, successors and a caller-supplied chain verifier, no_std"
+2026-12-12T09:13:24.953945Z,winnow-syn,0.1.0,0,0,https://github.com/lu-zero/winnow-syn,"Rust syntax parsers for derive macros, built on winnow"
+2026-12-12T09:13:36.743791Z,roger-wire,0.1.0,0,0,https://github.com/JangMan-J/roger-wilco,"Canonical JSON, hybrid logical clocks, FastCDC chunking, split manifests, and framing for Roger-Wilco"
+2026-12-12T09:13:51.89422Z,roger-crypto,0.1.0,0,0,https://github.com/JangMan-J/roger-wilco,"Strict Ed25519 verification, forward-committed key chains, SPAKE2 pairing, and signing inputs for Roger-Wilco"
+2026-12-12T09:13:59.410214Z,wilco,0.1.0,0,0,https://github.com/JangMan-J/roger-wilco,"Peer daemon library for Roger-Wilco: QUIC peer links, embedded redb store, blob store, routing, and local peer.sock IPC"
+2026-12-12T09:14:31.442327Z,roger-client,0.1.0,0,0,https://github.com/JangMan-J/roger-wilco,"Pure Rust client library for Roger-Wilco: signing, verification, local redb custody, and push streams over peer.sock"
+2026-12-12T09:14:38.502838Z,roger-wilco-cli,0.1.0,0,0,https://github.com/JangMan-J/roger-wilco,Operator and participant CLI library for Roger-Wilco
+2026-12-12T09:16:58.638263Z,do-context-shield-detector-decode,0.3.0,0,0,https://github.com/d-oit/do-context-shield,Decode-then-detect detector plugin (Base64/hex/percent-encoded secrets) for do-context-shield

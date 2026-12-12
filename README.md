@@ -8,78 +8,80 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 08:18 UTC
+## Latest list — 2026-12-12 09:19 UTC
 
-New crates published between 2026-12-12 07:22 UTC and 2026-12-12 08:18 UTC.
+New crates published between 2026-12-12 08:18 UTC and 2026-12-12 09:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T08-18-29-785813Z.csv)
+[Full CSV](data/new-crates-2026-12-12T09-19-15-463563Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 07:23:56 | [cpui-test](https://crates.io/crates/cpui-test) | 0.3.0 | 0 | Tests for CPUI interfaces: drive an app without a window, find widgets by role… |
-| 2026-12-12 07:28:28 | [motes](https://crates.io/crates/motes) | 2.2.1 | 0 | Agent-based modelling: one primitive for agents and environment, in any number… |
-| 2026-12-12 07:29:20 | [shadcn-dioxus-cli](https://crates.io/crates/shadcn-dioxus-cli) | 0.1.0 | 0 | CLI for installing and managing shadcn-dioxus components. |
-| 2026-12-12 07:30:00 | [parallax-inlay-app-bars](https://crates.io/crates/parallax-inlay-app-bars) | 0.9.0 | 0 | The OS's own chrome over a Parallax app: a glass tab bar, toolbars and a floati… |
-| 2026-12-12 07:31:24 | [motes-cli](https://crates.io/crates/motes-cli) | 2.2.1 | 0 | The motes command line: run the shipped scenario models and the search and sens… |
-| 2026-12-12 07:31:41 | [typecast-json-cs](https://crates.io/crates/typecast-json-cs) | 0.1.0 | 0 | C# code generator of typecast's JSON codec for typedef declarations |
-| 2026-12-12 07:36:01 | [klaw](https://crates.io/crates/klaw) | 0.4.0 | 0 | An exhaustive model checker for pure Rust state machines |
-| 2026-12-12 07:37:40 | [decal-syntax](https://crates.io/crates/decal-syntax) | 0.8.0 | 0 | Syntax tree and parser for the Decal DSL |
-| 2026-12-12 07:40:30 | [filegen](https://crates.io/crates/filegen) | 0.1.0-beta.9 | 0 | Generates reproducible test trees of files and directories, and changes them ov… |
-| 2026-12-12 07:40:30 | [irsync-glob](https://crates.io/crates/irsync-glob) | 0.1.0-beta.9 | 0 | The wildcard matcher behind irsync's --exclude and --include patterns: a glob o… |
-| 2026-12-12 07:40:31 | [irsync-man](https://crates.io/crates/irsync-man) | 0.1.0-beta.9 | 0 | The manual pages of irsync and fileset, shown by `irsync man` and `fileset man` |
-| 2026-12-12 07:40:32 | [irsync-platform](https://crates.io/crates/irsync-platform) | 0.1.0-beta.9 | 0 | The operating system calls irsync makes, for Unix and Windows |
-| 2026-12-12 07:40:33 | [irsync-tui](https://crates.io/crates/irsync-tui) | 0.1.0-beta.9 | 0 | Full-screen terminal interface for irsync (not written yet; see issue #365) |
-| 2026-12-12 07:42:15 | [typecast-termbase-cs](https://crates.io/crates/typecast-termbase-cs) | 0.1.0 | 0 | C# code generator of typecast's termbase codec (Typeport.Typecast.Termbase) for… |
-| 2026-12-12 07:45:03 | [symtree-cli](https://crates.io/crates/symtree-cli) | 0.2.0 | 0 | Command-line interface for symtree: predict, inspect, hash and bench CatBoost m… |
-| 2026-12-12 07:50:03 | [kat0-nex0-core](https://crates.io/crates/kat0-nex0-core) | 0.1.0 | 0 | Pure domain types, validated configuration, policies, and traits for kat0-nex0. |
-| 2026-12-12 07:50:14 | [kat0-nex0-store](https://crates.io/crates/kat0-nex0-store) | 0.1.0 | 0 | Local SQLite WAL + FTS5 persistence for kat0-nex0 sessions, checkpoints, and is… |
-| 2026-12-12 07:50:21 | [kat0-nex0-context](https://crates.io/crates/kat0-nex0-context) | 0.1.0 | 0 | Context Optimization Engine: incremental delta selection, blake3 deduplication,… |
-| 2026-12-12 07:50:41 | [kat0-nex0-mcp](https://crates.io/crates/kat0-nex0-mcp) | 0.1.0 | 0 | Centralized local MCP Manager: isolated credentials, strictly local STDIO/loopb… |
-| 2026-12-12 07:50:56 | [kat0-nex0-runtimes](https://crates.io/crates/kat0-nex0-runtimes) | 0.1.0 | 0 | Native Runtime Manager: safe subprocess probing, version discovery, and Unix pr… |
-| 2026-12-12 07:51:36 | [vaelx-flow-core](https://crates.io/crates/vaelx-flow-core) | 0.0.0-alpha.1 | 0 | Engine-neutral canonical domain IR, DAG/matrix planner, closed predicate evalua… |
-| 2026-12-12 07:51:44 | [vaelx-flow-policy](https://crates.io/crates/vaelx-flow-policy) | 0.0.0-alpha.1 | 0 | Capability enforcement, network egress policy, secret redaction, path confineme… |
-| 2026-12-12 07:51:51 | [vaelx-flow-config](https://crates.io/crates/vaelx-flow-config) | 0.0.0-alpha.1 | 0 | Unified root + .vael/* discovery, YAML/TOML/JSON/JSONC/dotenv parsers, strict l… |
-| 2026-12-12 07:51:56 | [typedef-rs](https://crates.io/crates/typedef-rs) | 0.1.0 | 0 | Rust declarations of typedef types: structs, enums and constants with defaults,… |
-| 2026-12-12 07:52:18 | [vaelx-flow-tasks](https://crates.io/crates/vaelx-flow-tasks) | 0.0.0-alpha.1 | 0 | Engine-neutral vael:tasks, vael:hearth, and vael:flow HostModule plugins built… |
-| 2026-12-12 07:52:23 | [vaelx-vaults](https://crates.io/crates/vaelx-vaults) | 0.0.0-alpha.1 | 0 | Engine-neutral vael:vaults HostModule plugin and VaultHostBridge built strictly… |
-| 2026-12-12 07:53:05 | [repose-cli](https://crates.io/crates/repose-cli) | 0.1.0 | 0 | Create a Repose robot application with a simulated SO-ARM100 or a hardware brid… |
-| 2026-12-12 07:53:23 | [kat0-nex0-acp](https://crates.io/crates/kat0-nex0-acp) | 0.1.0 | 0 | Frontend Agent Client Protocol (ACP) stdio server for Zed and compatible editor… |
-| 2026-12-12 07:55:09 | [vaelx-ospm](https://crates.io/crates/vaelx-ospm) | 0.0.0-alpha.1 | 0 | Engine-neutral vael:tools and vael:ospm HostModules built strictly on vaeljs-mo… |
-| 2026-12-12 07:58:26 | [laravel-rust-social](https://crates.io/crates/laravel-rust-social) | 0.1.0 | 0 | Additional social login providers (GitLab, Discord, LINE, ...) for Laravel for… |
-| 2026-12-12 08:00:39 | [stern4rust-cli](https://crates.io/crates/stern4rust-cli) | 0.28.1 | 0 | The shell cargo-stern4rust, cargo-grout4rust and cargo-shuck4rust share: their… |
-| 2026-12-12 08:00:41 | [cargo-grout4rust](https://crates.io/crates/cargo-grout4rust) | 0.1.1 | 0 | Cargo subcommand that fails the build when a Rust workspace breaks a design rul… |
-| 2026-12-12 08:00:42 | [cargo-shuck4rust](https://crates.io/crates/cargo-shuck4rust) | 0.1.1 | 0 | Cargo subcommand that fails the build when a Rust workspace's tests break a hou… |
-| 2026-12-12 08:01:46 | [typecast-rs](https://crates.io/crates/typecast-rs) | 0.1.0 | 0 | Codec-neutral parts of typecast's Rust code generators for typedef declarations |
-| 2026-12-12 08:02:12 | [tenkei](https://crates.io/crates/tenkei) | 0.1.0 | 0 | Replay Quint traces and check application observations in Rust and WebAssembly |
-| 2026-12-12 08:03:08 | [laravel-rust-coda-core](https://crates.io/crates/laravel-rust-coda-core) | 0.1.0 | 0 | Rust port of codelicious/php-coda-parser: framework-free Belgian CODA parsing.… |
-| 2026-12-12 08:03:11 | [laravel-rust-coda](https://crates.io/crates/laravel-rust-coda) | 0.1.0 | 0 | Rust port of codelicious/php-coda-parser: parse Belgian CODA bank statement fil… |
-| 2026-12-12 08:03:38 | [daemonic_anchor](https://crates.io/crates/daemonic_anchor) | 1.0.0 | 0 | Daemonic anchor lattice: topology + domain anchors, axiom-derived hash substrate |
-| 2026-12-12 08:03:52 | [daemonic_glass](https://crates.io/crates/daemonic_glass) | 1.0.0 | 0 | Glass<GLASS> observation core: Severity, Observation, Glass trait |
-| 2026-12-12 08:04:05 | [daemonic_syscall](https://crates.io/crates/daemonic_syscall) | 1.0.0 | 0 | DaemonicSystemCall: Linux x86_64 syscalls via inline asm, no libc |
-| 2026-12-12 08:04:20 | [daemonic_hasher](https://crates.io/crates/daemonic_hasher) | 1.0.0 | 0 | DaemonicHasher: axiom-derived, Glass-observed hashing |
-| 2026-12-12 08:04:30 | [daemonic_clock](https://crates.io/crates/daemonic_clock) | 1.0.0 | 0 | DaemonicClock: temporal substrate |
-| 2026-12-12 08:04:56 | [fileset](https://crates.io/crates/fileset) | 0.1.0-beta.9 | 0 | Records a file tree in a manifest and compares trees, to check what a sync copi… |
-| 2026-12-12 08:04:57 | [irsync-stress](https://crates.io/crates/irsync-stress) | 0.1.0-beta.9 | 0 | Stress tests irsync by running it against a daemon under load and checking the… |
-| 2026-12-12 08:05:09 | [vaelx-lsp](https://crates.io/crates/vaelx-lsp) | 0.0.0-alpha.1 | 0 | Shared framed-stdio JS/TS language server with an injected Vael declaration cat… |
-| 2026-12-12 08:05:31 | [email-headers](https://crates.io/crates/email-headers) | 0.1.0 | 0 | What an email's header block says: raw 8-bit charsets, List-Unsubscribe, Authen… |
-| 2026-12-12 08:05:36 | [email-crypto](https://crates.io/crates/email-crypto) | 0.1.0 | 0 | OpenPGP and S/MIME for email, and the Verified Mark Certificate check behind BI… |
-| 2026-12-12 08:05:40 | [email-sanitize](https://crates.io/crates/email-sanitize) | 0.1.0 | 0 | Untrusted email HTML made safe to show: an allowlist sanitizer on ammonia, a CS… |
-| 2026-12-12 08:05:43 | [email-quote](https://crates.io/crates/email-quote) | 0.1.0 | 0 | Where the quoted tail of an email reply starts, in plain text and in HTML, and… |
-| 2026-12-12 08:05:47 | [bimi](https://crates.io/crates/bimi) | 0.1.0 | 0 | Brand Indicators for Message Identification: the BIMI DNS record, and the rule… |
-| 2026-12-12 08:08:53 | [daemonic_observer](https://crates.io/crates/daemonic_observer) | 1.0.0 | 0 | DaemonicObserver: observation-emitting side of Glass |
-| 2026-12-12 08:10:05 | [laravel-rust-notify](https://crates.io/crates/laravel-rust-notify) | 0.1.2 | 0 | Additional notification channels (Discord, LINE, Telegram, ...) for Laravel for… |
-| 2026-12-12 08:11:15 | [kat0-nex0](https://crates.io/crates/kat0-nex0) | 0.1.0 | 0 | Session-centric multi-agent orchestrator CLI and ACP server for Zed and compati… |
-| 2026-12-12 08:11:37 | [typecast-binary-layout-rs](https://crates.io/crates/typecast-binary-layout-rs) | 0.1.0 | 0 | Rust code generation shared by typecast's binary-layout codecs (binary, termbas… |
-| 2026-12-12 08:12:09 | [esp-wireguard](https://crates.io/crates/esp-wireguard) | 0.1.0 | 0 | WireGuard tunnel implementation for ESP-IDF and embedded Rust |
-| 2026-12-12 08:13:19 | [irsync-telemetry](https://crates.io/crates/irsync-telemetry) | 0.1.0-beta.9 | 0 | Records where irsync's time and bytes go: per-session meters, span timings and… |
-| 2026-12-12 08:14:29 | [zia-list-lint](https://crates.io/crates/zia-list-lint) | 0.1.0 | 0 | Lint plain-text domain/URL allow and block lists: finds duplicates, invalid ent… |
-| 2026-12-12 08:15:10 | [vaelx-flow-runtime](https://crates.io/crates/vaelx-flow-runtime) | 0.0.0-alpha.1 | 0 | Shared local and runner execution engine, layered env resolver, output streamin… |
-| 2026-12-12 08:15:45 | [emls-codec-derive](https://crates.io/crates/emls-codec-derive) | 0.1.0 | 0 | Derive macros for emls-codec's Encode and Decode |
-| 2026-12-12 08:15:47 | [emls-codec](https://crates.io/crates/emls-codec) | 0.1.0 | 0 | TLS presentation language codec for MLS (RFC 9420 section 2.1), no_std |
-| 2026-12-12 08:15:48 | [emls-crypto](https://crates.io/crates/emls-crypto) | 0.1.0 | 0 | Crypto provider traits for the emls MLS implementation, no_std |
-| 2026-12-12 08:15:50 | [emls-crypto-rustcrypto](https://crates.io/crates/emls-crypto-rustcrypto) | 0.1.0 | 0 | RustCrypto backend for the emls MLS implementation, no_std |
-| 2026-12-12 08:15:52 | [emls](https://crates.io/crates/emls) | 0.1.0 | 0 | Sans-IO MLS (RFC 9420) protocol core, no_std |
-| 2026-12-12 08:17:56 | [ggside-rs](https://crates.io/crates/ggside-rs) | 0.1.0 | 0 | Marginal side panels (histogram, density, boxplot) for ggplot-rs plots — a Rust… |
+| 2026-12-12 08:19:08 | [pbcap](https://crates.io/crates/pbcap) | 0.1.0-beta.9 | 0 | Writes and reads length-delimited protobuf capture files |
+| 2026-12-12 08:19:44 | [latchberry](https://crates.io/crates/latchberry) | 1.0.0 | 0 | Official Rust SDK for Latchberry software licensing: activate, validate, signed… |
+| 2026-12-12 08:21:40 | [typecast-binary-rs](https://crates.io/crates/typecast-binary-rs) | 0.1.0 | 0 | Rust code generator of typecast's binary codec (typecast-binary) for typedef de… |
+| 2026-12-12 08:22:24 | [emls-driver](https://crates.io/crates/emls-driver) | 0.1.0 | 0 | Runtime-agnostic driver that persists emls state through a caller-supplied stor… |
+| 2026-12-12 08:24:36 | [daemonic_contract](https://crates.io/crates/daemonic_contract) | 1.0.0 | 0 | Daemonic composition/repair contract algebra |
+| 2026-12-12 08:28:28 | [daemonic_error_lattice](https://crates.io/crates/daemonic_error_lattice) | 1.0.0 | 0 | Daemonic error lattice: concrete Error tree + leaf failures |
+| 2026-12-12 08:31:09 | [bootvine-service-manager](https://crates.io/crates/bootvine-service-manager) | 0.4.0 | 0 | The ServiceManager trait that bootvine's init system crates implement, with the… |
+| 2026-12-12 08:31:22 | [bootvine-openrc](https://crates.io/crates/bootvine-openrc) | 0.3.0 | 0 | The OpenRC side of bootvine: service state changes under /run/openrc turned int… |
+| 2026-12-12 08:31:48 | [duplex-rs](https://crates.io/crates/duplex-rs) | 0.1.0 | 0 | Rust protocol bindings with binary codecs, routers, channels and migrations, as… |
+| 2026-12-12 08:31:51 | [bootvine-systemd](https://crates.io/crates/bootvine-systemd) | 0.3.0 | 0 | The systemd side of bootvine: the job feed over systemd's private socket, journ… |
+| 2026-12-12 08:32:24 | [emls-extensions](https://crates.io/crates/emls-extensions) | 0.1.0 | 0 | mls-extensions-11 for emls: components, app_data_dictionary, AppDataUpdate, App… |
+| 2026-12-12 08:40:25 | [nicole](https://crates.io/crates/nicole) | 0.6.0 | 0 | Nicole: a symmetry-aware tensor library |
+| 2026-12-12 08:40:28 | [bedside-proto](https://crates.io/crates/bedside-proto) | 0.3.0 | 0 | The bedside system monitor's wire protocol: frames, request and answer codecs,… |
+| 2026-12-12 08:40:32 | [bedside-client](https://crates.io/crates/bedside-client) | 0.3.0 | 0 | A client for the bedside system monitor's daemon: connect over its local socket… |
+| 2026-12-12 08:41:14 | [relaysky](https://crates.io/crates/relaysky) | 0.2.0 | 0 | RelaySky from the command line: a station's feeds, alerts, clips, reports, webh… |
+| 2026-12-12 08:41:32 | [duplex-core](https://crates.io/crates/duplex-core) | 0.1.0 | 0 | Typed messages between the client and the provider of a protocol over any trans… |
+| 2026-12-12 08:42:27 | [emls-ratchet-tree-options](https://crates.io/crates/emls-ratchet-tree-options) | 0.1.0 | 0 | Ratchet tree delivery options and PartialGroupInfo for emls (draft-ietf-mls-rat… |
+| 2026-12-12 08:50:32 | [llmlint-test](https://crates.io/crates/llmlint-test) | 0.1.0 | 0 | Test llmlint rules against registered commits. |
+| 2026-12-12 08:50:55 | [ggstatsplot-rs](https://crates.io/crates/ggstatsplot-rs) | 0.5.0 | 0 | ggplot-rs based plots with statistical details — a Rust port of R's {ggstatsplo… |
+| 2026-12-12 08:50:55 | [do-context-shield-detector-entropy](https://crates.io/crates/do-context-shield-detector-entropy) | 0.3.0 | 0 | Entropy-based detector plugin (unrecognized credential shapes with context heur… |
+| 2026-12-12 08:51:40 | [duplex-driver-http](https://crates.io/crates/duplex-driver-http) | 0.1.0 | 0 | Tokio HTTP provider for duplex-core with long polling, server-sent events, and… |
+| 2026-12-12 08:51:51 | [lterm](https://crates.io/crates/lterm) | 0.1.1 | 0 | Lodolite Terminal (lterm) — #![no_std] VT100/ANSI serial console and rgba8888 f… |
+| 2026-12-12 08:52:23 | [emls-targeted](https://crates.io/crates/emls-targeted) | 0.1.0 | 0 | Targeted messages for emls (draft-ietf-mls-targeted-messages-02), no_std |
+| 2026-12-12 08:52:44 | [tmolus](https://crates.io/crates/tmolus) | 0.0.1 | 0 | Meeting 音声の書き起こしと話者分離を評価する計算の本体 |
+| 2026-12-12 08:52:54 | [tmolus-cli](https://crates.io/crates/tmolus-cli) | 0.0.1 | 0 | tmolus の command line |
+| 2026-12-12 08:53:28 | [pure-bigint-internal](https://crates.io/crates/pure-bigint-internal) | 1.150.0 | 0 | Precomputed lookup tables and backend routines for `pure-bigint`. |
+| 2026-12-12 08:54:40 | [pure-bigint](https://crates.io/crates/pure-bigint) | 0.5.2 | 0 | Big integer implementation for Rust |
+| 2026-12-12 08:56:15 | [grout4rust-rules](https://crates.io/crates/grout4rust-rules) | 0.2.0 | 0 | grout4rust's rules, technology-free: the design of a Rust workspace -- how a de… |
+| 2026-12-12 08:56:17 | [shuck4rust-rules](https://crates.io/crates/shuck4rust-rules) | 0.2.0 | 0 | shuck4rust's rules, technology-free: the tests of a Rust workspace and their re… |
+| 2026-12-12 08:56:18 | [stern4rust-rules](https://crates.io/crates/stern4rust-rules) | 0.29.0 | 0 | stern4rust's rules, technology-free: the shape and the style of a Rust workspac… |
+| 2026-12-12 08:59:47 | [ohos-scsi-peripheral-sys](https://crates.io/crates/ohos-scsi-peripheral-sys) | 0.1.0 | 0 | OpenHarmony's scsi peripheral sys binding for rust |
+| 2026-12-12 08:59:51 | [ohos-scsi-peripheral-binding](https://crates.io/crates/ohos-scsi-peripheral-binding) | 0.1.0 | 0 | Safe Rust bindings for OpenHarmony SCSI Peripheral DDK |
+| 2026-12-12 08:59:56 | [ohos-usb-ddk-sys](https://crates.io/crates/ohos-usb-ddk-sys) | 0.1.0 | 0 | OpenHarmony's usb ddk sys binding for rust |
+| 2026-12-12 09:00:00 | [ohos-usb-ddk-binding](https://crates.io/crates/ohos-usb-ddk-binding) | 0.1.0 | 0 | Safe Rust bindings for OpenHarmony USB DDK |
+| 2026-12-12 09:00:05 | [ohos-usb-manager-sys](https://crates.io/crates/ohos-usb-manager-sys) | 0.1.0 | 0 | OpenHarmony's usb manager sys binding for rust |
+| 2026-12-12 09:01:38 | [duplex-driver-memory](https://crates.io/crates/duplex-driver-memory) | 0.1.0 | 0 | In-memory duplex-core transport pairs for same-thread peers, with unchanged bat… |
+| 2026-12-12 09:02:27 | [emls-tree-health](https://crates.io/crates/emls-tree-health) | 0.1.0 | 0 | Ratchet-tree health measures for emls: resolution sizes, commit costs, unmerged… |
+| 2026-12-12 09:03:54 | [daemonic_core](https://crates.io/crates/daemonic_core) | 1.0.0 | 0 | DaemonicCore: composition root binding clock + observer + anchor |
+| 2026-12-12 09:04:55 | [naui-markdown](https://crates.io/crates/naui-markdown) | 0.21.0 | 0 | Markdown shown with naui's native widgets: labels with rich text for paragraphs… |
+| 2026-12-12 09:05:33 | [naui-webview](https://crates.io/crates/naui-webview) | 0.21.0 | 0 | A web view for naui: WKWebView, WebKitGTK, WebView2 and an iframe placed among… |
+| 2026-12-12 09:05:37 | [naui-code-editor](https://crates.io/crates/naui-code-editor) | 0.21.0 | 0 | A code editor for naui: NSTextView, GtkSourceView, a WinUI 3 TextBox and a text… |
+| 2026-12-12 09:06:25 | [naui-wgpu](https://crates.io/crates/naui-wgpu) | 0.21.0 | 0 | A wgpu drawing surface for naui, placed among native widgets through NativeHost… |
+| 2026-12-12 09:07:31 | [laravel-rust-graphiql-core](https://crates.io/crates/laravel-rust-graphiql-core) | 0.1.0 | 0 | Rust port of mll-lab/laravel-graphiql: framework-free GraphiQL HTML renderer, S… |
+| 2026-12-12 09:07:34 | [laravel-rust-graphiql](https://crates.io/crates/laravel-rust-graphiql) | 0.1.0 | 0 | Rust port of mll-lab/laravel-graphiql: GraphiQL IDE routes, HTML renderer with… |
+| 2026-12-12 09:09:13 | [awazira-pdf-sys](https://crates.io/crates/awazira-pdf-sys) | 1.1.0 | 0 | Raw bindings to the C API of Awazira.PDF and the low layer of the safe crate |
+| 2026-12-12 09:09:16 | [awazira-pdf](https://crates.io/crates/awazira-pdf) | 1.1.0 | 0 | Safe Rust bindings to Awazira.PDF: document builder, AXT templates, text extrac… |
+| 2026-12-12 09:09:20 | [wind-quinn-proto](https://crates.io/crates/wind-quinn-proto) | 0.1.0-0ebaf7e.1 | 0 | Wind fork of quinn-proto. State machine for the QUIC transport protocol |
+| 2026-12-12 09:09:21 | [wind-quinn-udp](https://crates.io/crates/wind-quinn-udp) | 0.1.0-0ebaf7e.1 | 0 | Wind fork of quinn-udp. UDP sockets with ECN information for the QUIC transport… |
+| 2026-12-12 09:09:24 | [wind-quinn](https://crates.io/crates/wind-quinn) | 0.1.0-0ebaf7e.1 | 0 | Wind fork of quinn. Versatile QUIC transport protocol implementation |
+| 2026-12-12 09:09:42 | [wind-vest_lib](https://crates.io/crates/wind-vest_lib) | 0.2.4-1 | 0 | Wind fork of vest_lib. Verified parser and serializer combinators in Verus |
+| 2026-12-12 09:09:57 | [wqx](https://crates.io/crates/wqx) | 0.1.0 | 0 | Workflow Query eXtended |
+| 2026-12-12 09:10:20 | [wind-datagram-socket](https://crates.io/crates/wind-datagram-socket) | 0.8.1-1 | 0 | Wind fork of datagram-socket. Utilities for working with datagram sockets |
+| 2026-12-12 09:10:47 | [wind-quiche](https://crates.io/crates/wind-quiche) | 0.30.1-1 | 0 | Wind fork of quiche. 🥧 Savoury implementation of the QUIC transport protocol an… |
+| 2026-12-12 09:11:22 | [hyphos-protocol](https://crates.io/crates/hyphos-protocol) | 0.1.7 | 0 | Versioned wire protocol shared by Hyphos firmware and host software. |
+| 2026-12-12 09:11:30 | [hyphos-core](https://crates.io/crates/hyphos-core) | 0.1.7 | 0 | Node chassis shared by every Hyphos firmware image. |
+| 2026-12-12 09:11:33 | [duplex-driver-stream](https://crates.io/crates/duplex-driver-stream) | 0.1.0 | 0 | Tokio duplex-core drivers for byte streams (standard input and output, TCP, cus… |
+| 2026-12-12 09:11:39 | [hyphos](https://crates.io/crates/hyphos) | 0.1.7 | 0 | Rust facade for discovering and controlling Hyphos LoRa nodes from hosts and fi… |
+| 2026-12-12 09:11:41 | [hyphos-build](https://crates.io/crates/hyphos-build) | 0.1.7 | 0 | Build-script helper that links Hyphos RP2040 firmware binaries. |
+| 2026-12-12 09:12:24 | [emls-x509](https://crates.io/crates/emls-x509) | 0.1.0 | 0 | The x509 MLS credential (RFC 9420 §5.3) for emls: binding, successors and a cal… |
+| 2026-12-12 09:13:24 | [winnow-syn](https://crates.io/crates/winnow-syn) | 0.1.0 | 0 | Rust syntax parsers for derive macros, built on winnow |
+| 2026-12-12 09:13:36 | [roger-wire](https://crates.io/crates/roger-wire) | 0.1.0 | 0 | Canonical JSON, hybrid logical clocks, FastCDC chunking, split manifests, and f… |
+| 2026-12-12 09:13:51 | [roger-crypto](https://crates.io/crates/roger-crypto) | 0.1.0 | 0 | Strict Ed25519 verification, forward-committed key chains, SPAKE2 pairing, and… |
+| 2026-12-12 09:13:59 | [wilco](https://crates.io/crates/wilco) | 0.1.0 | 0 | Peer daemon library for Roger-Wilco: QUIC peer links, embedded redb store, blob… |
+| 2026-12-12 09:14:31 | [roger-client](https://crates.io/crates/roger-client) | 0.1.0 | 0 | Pure Rust client library for Roger-Wilco: signing, verification, local redb cus… |
+| 2026-12-12 09:14:38 | [roger-wilco-cli](https://crates.io/crates/roger-wilco-cli) | 0.1.0 | 0 | Operator and participant CLI library for Roger-Wilco |
+| 2026-12-12 09:16:58 | [do-context-shield-detector-decode](https://crates.io/crates/do-context-shield-detector-decode) | 0.3.0 | 0 | Decode-then-detect detector plugin (Base64/hex/percent-encoded secrets) for do-… |
 
 ## Data source
 
