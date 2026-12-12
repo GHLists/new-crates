@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T04:19:22.330627Z,noetl-wasm-host,0.2.0,0,0,https://github.com/noetl/cli,"NoETL WASM plug-in host: wasmtime with fuel, deadline and memory limits, a compile cache, and deny-by-default capability imports"
+2026-12-12T04:20:55.428334Z,electuary-xsl,0.1.2,0,0,https://github.com/Letdown2491/electuary,"Scruple data formats, hashing and signing for wallets, with no node dependencies"
+2026-12-12T04:20:57.152004Z,electuary-protocol,0.1.2,0,0,https://github.com/Letdown2491/electuary,Message formats of the Electuary protocol v1
+2026-12-12T04:20:58.644433Z,electuary-client,0.1.2,0,0,https://github.com/Letdown2491/electuary,"Private wallet client library for Scruple: header sync, filter matching and transaction building"
+2026-12-12T04:20:59.2859Z,electuary-server,0.1.2,0,0,https://github.com/Letdown2491/electuary,"Wallet server for Scruple that never learns a wallet's addresses: serves block filters, blocks and a shared live stream"
+2026-12-12T04:20:59.626709Z,electuary-wallet,0.1.2,0,0,https://github.com/Letdown2491/electuary,Reference command-line Scruple wallet built on electuary-client
+2026-12-12T04:27:13.160739Z,quosep-qci,0.4.1,0,0,https://github.com/quosep/qci,Quosep Circuit Intermediate Representation
+2026-12-12T04:28:38.059132Z,quosep-qproof-catalog,0.3.0,0,0,https://github.com/quosep/qproof,Rust catalog of Lean-checked Quosep QProof rules
+2026-12-12T04:29:35.671355Z,laravel-rust-recaptcha-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-recaptcha,"Rust port of anhskohbo/no-captcha and josiasmontag/laravel-recaptchav3: framework-free core verifiers, siteverify client, strict parser and safe HTML helpers. Community package, not affiliated with L…"
+2026-12-12T04:29:38.483525Z,laravel-rust-recaptcha,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-recaptcha,"Rust port of anhskohbo/no-captcha and josiasmontag/laravel-recaptchav3: Google reCAPTCHA v2 and v3 verification, validation rules, view helpers and testing fake. Community package, not affiliated wit…"
+2026-12-12T04:30:52.88987Z,quosep-qdb,0.2.0,0,0,https://github.com/quosep/qdb,"Persistence layer for Quosep experiments, results, history, artifacts, and reports"
+2026-12-12T04:30:53.991314Z,egui-headless,0.38.0,0,0,https://github.com/naragod/egui-headless,Run an egui app off screen and let an AI agent drive it and read its screen as text
+2026-12-12T04:31:16.156851Z,rsg4ometry,0.1.1,0,0,https://github.com/rsg4ometry/rsg4ometry,"Geant4 geometry and GDML in pure Rust: read, check, convert (FLUKA, MCNP, STEP, ROOT, STL) and export detector geometry. A port of pyg4ometry."
+2026-12-12T04:31:22.807255Z,egui-headless-mcp,0.38.0,0,0,https://github.com/naragod/egui-headless,"MCP server that lets an AI agent start, drive, and read egui apps running off screen"
+2026-12-12T04:32:08.287602Z,quosep-qexperiment,0.2.0,0,0,https://github.com/quosep/qexperiment,Reproducible experiment models and analysis primitives for Quosep
+2026-12-12T04:34:25.900283Z,ldlt-gpu-protocol,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-gpu,Frozen command stream for the arm-rs GPU appliance (syscall 400)
+2026-12-12T04:34:30.229082Z,ldlt-gles,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-gpu,"Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite workloads (no_std, zero production dependencies)"
+2026-12-12T04:34:35.630032Z,ldlt-gpu-device,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-gpu,Deterministic no_std GPU device for the arm-rs syscall-400 reference scene
+2026-12-12T04:36:05.637565Z,bootwatch,0.1.0,0,0,https://github.com/Brutus1066/bootwatch,"What starts automatically on this computer, and what is new since last time? Lists every startup entry with its file, hash and signer, saves a baseline and shows changes. Windows and Linux. Read-only."
+2026-12-12T04:38:50.513643Z,quosep-qsim,0.4.0,0,0,https://github.com/quosep/qsim,CPU quantum simulation backends for Quosep
+2026-12-12T04:38:54.801612Z,xqw,0.1.0,0,0,https://github.com/hackia/xqw,eXtended Quality Workflow
+2026-12-12T04:39:15.951645Z,quosep-qcec,0.2.0,0,0,https://github.com/quosep/qcec,Independent equivalence checking for Quosep quantum circuits
+2026-12-12T04:39:22.532896Z,revault_migrate_v5,0.1.0,0,0,https://github.com/onepub-dev/reVault,Isolated migration exporter for reVault archive/container format 5
+2026-12-12T04:50:43.812763Z,duplex-scheduler,0.1.0,0,0,https://github.com/ayecue/typeport,"Monotonic clocks, asynchronous sleeps, deferred callbacks, and timers for Tokio, browsers, and manual test runtimes"
+2026-12-12T04:50:44.801947Z,duplex-tokio,0.1.0,0,0,https://github.com/ayecue/typeport,"Shared Tokio utilities for duplex-core drivers, including worker-thread hubs, accept retries, read backpressure, and random IDs"
+2026-12-12T04:50:45.458894Z,typedef-core,0.1.0,0,0,https://github.com/ayecue/typeport,"Runtime of code generated from typedef types: tag tables, byte and fixed-width values, and the validation of bounds, lengths and patterns"
+2026-12-12T04:50:45.841529Z,typedef-schema-definition,0.1.0,0,0,https://github.com/ayecue/typeport,"Parser, model and checks of typedef's `.schema` definition language"
+2026-12-12T04:50:49.073558Z,typecast-core,0.1.0,0,0,https://github.com/ayecue/typeport,"The contracts of typecast's codecs: encoding traits, record envelopes of byte streams and their errors"
+2026-12-12T04:53:30.548728Z,atlantis,0.1.0,0,0,,"A real-time ocean renderer with spectral waves, breaking crests and seamless loops"
+2026-12-12T04:54:14.150194Z,dir-metadata,0.4.0,0,0,https://github.com/dentiny/dir-metadata,"Get metadata (size, file count, timestamps) of directories, either for filesystem or object storage."
+2026-12-12T04:54:28.341354Z,lumoxtools,1.0.1,0,0,https://github.com/lumoxtools/lumoxtools,LumoxTools 混合型应用服务端接入 SDK（Rust）
+2026-12-12T05:00:37.592414Z,littlecore-littlefs-core,0.1.0,0,0,https://github.com/siska-tech/littlecore-littlefs,"Fixed-memory, no_std LittleFS v2 reader and optional writer in pure Rust"
+2026-12-12T05:00:57.493303Z,cosmium-client,0.7.4,0,0,https://github.com/maulanasdqn/cosmium,Rust client for the Cosmium stealth browser server
+2026-12-12T05:01:18.323509Z,littlecore-littlefs-embassy,0.1.0,0,0,https://github.com/siska-tech/littlecore-littlefs,Fixed-capacity LittleFS service and serial NOR adapters for Embassy
+2026-12-12T05:02:03.217963Z,bluth_assets,0.6.0,0,0,https://github.com/jasonrm/bluth,"Content-hashed static assets, bundled Datastar JS, and encre-css build helper for Bluth"
+2026-12-12T05:02:05.831889Z,bluth_ui,0.6.0,0,0,https://github.com/jasonrm/bluth,Optional typed UI controls and Datastar shell components for Bluth
+2026-12-12T05:03:41.671843Z,typecast-binary,0.1.0,0,0,https://github.com/ayecue/typeport,"Binary encoding of typedef values: positional fields after their flags, varints, and borrowed reads"
+2026-12-12T05:05:33.599095Z,pockit,0.0.0,0,0,,"A pocket for your terminal: pocket a thought, prompt, link or file in two seconds; paste it into an agent later. First release coming soon."
+2026-12-12T05:11:42.61759Z,typecast-json,0.1.0,0,0,https://github.com/ayecue/typeport,"JSON encoding of typedef values: camelCase fields, reads that report the path, line and column of a failure"
+2026-12-12T05:14:40.305683Z,puy-stub,0.1.0,0,0,https://github.com/puy-lang/puy,The Puy stub: unpacks and starts the runtime of an executable `puy build --compress` made
+2026-12-12T05:15:47.955785Z,imgkit,0.1.0,0,0,https://github.com/TheGreatAxios/imgkit,"SIMD image optimizer and web icon, PWA, and OpenGraph asset kit generator."
+2026-12-12T05:16:36.59807Z,puy-runtime,0.1.0,0,0,https://github.com/puy-lang/puy,The Puy runtime without the compiler: runs the bytecode `puy build` attaches to it

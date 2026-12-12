@@ -8,69 +8,56 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 04:18 UTC
+## Latest list — 2026-12-12 05:19 UTC
 
-New crates published between 2026-12-12 03:18 UTC and 2026-12-12 04:18 UTC.
+New crates published between 2026-12-12 04:18 UTC and 2026-12-12 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T04-18-33-870465Z.csv)
+[Full CSV](data/new-crates-2026-12-12T05-19-12-89762Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 03:18:37 | [aerocred-holder](https://crates.io/crates/aerocred-holder) | 0.1.1 | 0 | Holder-side helpers for aerocred: inspect a stored SD-JWT VC and build a presen… |
-| 2026-12-12 03:21:29 | [birdokulo-tui](https://crates.io/crates/birdokulo-tui) | 0.0.0 | 0 | The terminal interface of birdokulo. Placeholder – the first release follows fr… |
-| 2026-12-12 03:22:53 | [shuyi-crew-plan](https://crates.io/crates/shuyi-crew-plan) | 0.0.0 | 0 | Reserved for Shuyi Crew, which runs many agent sessions on one repository's tic… |
-| 2026-12-12 03:22:57 | [shuyi-crew](https://crates.io/crates/shuyi-crew) | 0.0.0 | 0 | Reserved for Shuyi Crew, which runs many agent sessions on one repository's tic… |
-| 2026-12-12 03:24:52 | [product-os-vm](https://crates.io/crates/product-os-vm) | 0.0.1 | 0 | Isolated Linux workloads routed through Product OS Relay. |
-| 2026-12-12 03:24:54 | [isent](https://crates.io/crates/isent) | 1.0.0 | 0 | The official Rust SDK for the isent email API. |
-| 2026-12-12 03:28:08 | [product-os-relay](https://crates.io/crates/product-os-relay) | 0.0.1 | 0 | Policy, gateway, and protocol contracts for the Product OS relay. |
-| 2026-12-12 03:28:17 | [duckdb-session-wrapper](https://crates.io/crates/duckdb-session-wrapper) | 0.1.0 | 0 | A thin, general-purpose session wrapper around duckdb-rs |
-| 2026-12-12 03:29:03 | [widar](https://crates.io/crates/widar) | 1.0.0 | 0 | The widar API from Rust: mark files with an invisible watermark and a signed C2… |
-| 2026-12-12 03:30:23 | [oka](https://crates.io/crates/oka) | 0.1.0 | 0 | Oka is a L1 and L2 caching library for Rust async applications |
-| 2026-12-12 03:30:50 | [product-os-relay-client](https://crates.io/crates/product-os-relay-client) | 0.0.1 | 0 | Native Product OS Relay client core. |
-| 2026-12-12 03:31:34 | [birdokulo-map-format](https://crates.io/crates/birdokulo-map-format) | 0.0.0 | 0 | The tile format of the birdokulo map engine: GPU-ready vertex and index buffers… |
-| 2026-12-12 03:33:03 | [patchproof](https://crates.io/crates/patchproof) | 0.1.0 | 0 | Is this Windows PC missing security updates? Compares its exact build with Micr… |
-| 2026-12-12 03:34:58 | [nsh-ui-behaviors](https://crates.io/crates/nsh-ui-behaviors) | 0.10.0 | 0 | Pure-Rust headless UI state machines and interaction behaviors for nsh-ui-sdk |
-| 2026-12-12 03:35:04 | [nsh-ui-agent](https://crates.io/crates/nsh-ui-agent) | 0.10.0 | 0 | Pure-Rust semantic Agent Bridge implementing the nsh-agent/0.3 protocol. |
-| 2026-12-12 03:35:31 | [nsh-ui-nsh](https://crates.io/crates/nsh-ui-nsh) | 0.10.0 | 0 | Native Shell (nsh-core 0.9.0) integration for nsh-ui-sdk: 15 composable Headles… |
-| 2026-12-12 03:35:41 | [nsh-agent-mcp](https://crates.io/crates/nsh-agent-mcp) | 0.10.0 | 0 | Universal MCP stdio-to-Unix-socket bridge for nsh-agent/0.3 desktop and mobile… |
-| 2026-12-12 03:36:52 | [iceyee_kit](https://crates.io/crates/iceyee_kit) | 14.0.0 | 0 | . |
-| 2026-12-12 03:39:21 | [littlecore-pow5](https://crates.io/crates/littlecore-pow5) | 0.1.0 | 0 | Allocation-free, compressed cached powers for binary64 decimal conversion |
-| 2026-12-12 03:39:41 | [littlecore-bitmap](https://crates.io/crates/littlecore-bitmap) | 0.1.0 | 0 | Fixed-capacity bitmaps backed by caller-owned storage |
-| 2026-12-12 03:39:48 | [nsstress](https://crates.io/crates/nsstress) | 0.1.1 | 0 | Namespace stress test |
-| 2026-12-12 03:39:50 | [littlecore-float](https://crates.io/crates/littlecore-float) | 0.1.0 | 0 | Allocation-free IEEE 754 decimal parsing and formatting |
-| 2026-12-12 03:39:58 | [littlecore-handle](https://crates.io/crates/littlecore-handle) | 0.1.0 | 0 | Owner-checked generational handles for fixed-capacity resources |
-| 2026-12-12 03:41:40 | [birdokulo-map](https://crates.io/crates/birdokulo-map) | 0.0.0 | 0 | The birdokulo map engine: draws birdokulo map tiles on the GPU (wgpu) – native,… |
-| 2026-12-12 03:42:02 | [ferris-luanti-proto](https://crates.io/crates/ferris-luanti-proto) | 0.1.0-rc.1 | 0 | Wire types and codecs for the Luanti protocol, with no I/O |
-| 2026-12-12 03:42:08 | [ferris-luanti-render](https://crates.io/crates/ferris-luanti-render) | 0.1.0-rc.1 | 0 | Pictures of what a ferris-luanti client sees, drawn on the processor |
-| 2026-12-12 03:42:34 | [ferris-luanti-session](https://crates.io/crates/ferris-luanti-session) | 0.1.0-rc.1 | 0 | Session state, networking, world and pathfinder for a Luanti client |
-| 2026-12-12 03:42:57 | [ferris-luanti-storage](https://crates.io/crates/ferris-luanti-storage) | 0.1.0-rc.1 | 0 | Long-term memory of the Luanti world and inventories |
-| 2026-12-12 03:43:01 | [ferris-luanti](https://crates.io/crates/ferris-luanti) | 0.1.0-rc.1 | 0 | A Luanti client protocol library |
-| 2026-12-12 03:44:47 | [rig-vad](https://crates.io/crates/rig-vad) | 0.48.0-rc.1 | 0 | Local Silero ONNX voice activity detection for Rig live sessions. |
-| 2026-12-12 03:45:18 | [rig-webrtc](https://crates.io/crates/rig-webrtc) | 0.48.0-rc.1 | 0 | A WebRTC peer connection as Rig links: a data channel of text messages and an a… |
-| 2026-12-12 03:51:46 | [birdokulo-map-prep](https://crates.io/crates/birdokulo-map-prep) | 0.0.0 | 0 | Turns OpenStreetMap extracts into tiles of the birdokulo map engine, and serves… |
-| 2026-12-12 03:52:13 | [lastdb_api](https://crates.io/crates/lastdb_api) | 1.0.0 | 0 | The only definition of the LastDB wire format: every app-socket and owner-socke… |
-| 2026-12-12 03:53:19 | [ferris-luanti-bindings](https://crates.io/crates/ferris-luanti-bindings) | 0.1.0-rc.1 | 0 | What ferris-luanti's bindings for other languages share |
-| 2026-12-12 03:53:49 | [product-os-web-analytics](https://crates.io/crates/product-os-web-analytics) | 0.0.1 | 0 | Provider-neutral analytics events, validation, and delivery adapters for Produc… |
-| 2026-12-12 03:54:49 | [rig-db-sessions](https://crates.io/crates/rig-db-sessions) | 0.48.0-rc.1 | 0 | An optional rig-harness plugin: the agent's sessions kept in a SQLite file or a… |
-| 2026-12-12 03:55:37 | [urxp](https://crates.io/crates/urxp) | 0.0.1 | 0 | [WIP] A transport-agnostic protocol for universal remote access and computing. |
-| 2026-12-12 03:55:47 | [rig-devlog](https://crates.io/crates/rig-devlog) | 0.48.0-rc.1 | 0 | Cross-session devlog, task checklist, and uncommitted WIP persistence under a G… |
-| 2026-12-12 03:56:05 | [rivet-procedures](https://crates.io/crates/rivet-procedures) | 0.2.0 | 0 | Procedural macros for Rivet. |
-| 2026-12-12 03:56:06 | [rivet-rpc](https://crates.io/crates/rivet-rpc) | 0.2.0 | 0 | Typed RPC layer for Rivet. |
-| 2026-12-12 03:56:06 | [rivet-clipboard](https://crates.io/crates/rivet-clipboard) | 0.2.0 | 0 | Clipboard capability for Rivet. |
-| 2026-12-12 03:56:07 | [rivet-codegen](https://crates.io/crates/rivet-codegen) | 0.2.0 | 0 | Code generation for Rivet RPC bindings. |
-| 2026-12-12 03:56:07 | [rivet-tauri](https://crates.io/crates/rivet-tauri) | 0.2.0 | 0 | Tauri runtime integration for Rivet. |
-| 2026-12-12 03:56:08 | [rig-hidden-desktop-wayland](https://crates.io/crates/rig-hidden-desktop-wayland) | 0.48.0-rc.1 | 0 | An optional Linux rig-harness plugin that runs and drives GUI applications and… |
-| 2026-12-12 03:57:00 | [kfind-data](https://crates.io/crates/kfind-data) | 2.0.0 | 0 | Korean morphology search: kfind-data |
-| 2026-12-12 03:57:02 | [kfind-morph](https://crates.io/crates/kfind-morph) | 2.0.0 | 0 | Korean morphology search: kfind-morph |
-| 2026-12-12 03:57:04 | [kfind-query](https://crates.io/crates/kfind-query) | 2.0.0 | 0 | Korean morphology search: kfind-query |
-| 2026-12-12 03:57:06 | [kfind-matcher](https://crates.io/crates/kfind-matcher) | 2.0.0 | 0 | Korean morphology search: kfind-matcher |
-| 2026-12-12 03:57:09 | [kfind](https://crates.io/crates/kfind) | 2.0.0 | 0 | Fast Korean lemma and inflection search for files, CLI, Rust, and WebAssembly |
-| 2026-12-12 03:58:15 | [rig-js-codemode](https://crates.io/crates/rig-js-codemode) | 0.48.0-rc.1 | 0 | JavaScript code mode plugin for rig-ecs agents in the browser: a `run_js` tool… |
-| 2026-12-12 04:00:08 | [rig-rust-codemode](https://crates.io/crates/rig-rust-codemode) | 0.48.0-rc.1 | 0 | Rust code mode for Rig agents: build and run native Rust programs that call Rig… |
-| 2026-12-12 04:04:35 | [ferris-luanti-client](https://crates.io/crates/ferris-luanti-client) | 0.1.0-rc.1 | 0 | A viewer showing what a ferris-luanti bot sees |
-| 2026-12-12 04:10:05 | [kfind-search](https://crates.io/crates/kfind-search) | 2.0.0 | 0 | Korean morphology search: kfind-search |
-| 2026-12-12 04:10:07 | [kfind-cli](https://crates.io/crates/kfind-cli) | 2.0.0 | 0 | Korean morphology search: kfind-cli |
-| 2026-12-12 04:14:43 | [ferris-luanti-ipc](https://crates.io/crates/ferris-luanti-ipc) | 0.1.0-rc.1 | 0 | JSON over stdio access to ferris-luanti, for other languages |
+| 2026-12-12 04:19:22 | [noetl-wasm-host](https://crates.io/crates/noetl-wasm-host) | 0.2.0 | 0 | NoETL WASM plug-in host: wasmtime with fuel, deadline and memory limits, a comp… |
+| 2026-12-12 04:20:55 | [electuary-xsl](https://crates.io/crates/electuary-xsl) | 0.1.2 | 0 | Scruple data formats, hashing and signing for wallets, with no node dependencies |
+| 2026-12-12 04:20:57 | [electuary-protocol](https://crates.io/crates/electuary-protocol) | 0.1.2 | 0 | Message formats of the Electuary protocol v1 |
+| 2026-12-12 04:20:58 | [electuary-client](https://crates.io/crates/electuary-client) | 0.1.2 | 0 | Private wallet client library for Scruple: header sync, filter matching and tra… |
+| 2026-12-12 04:20:59 | [electuary-server](https://crates.io/crates/electuary-server) | 0.1.2 | 0 | Wallet server for Scruple that never learns a wallet's addresses: serves block… |
+| 2026-12-12 04:20:59 | [electuary-wallet](https://crates.io/crates/electuary-wallet) | 0.1.2 | 0 | Reference command-line Scruple wallet built on electuary-client |
+| 2026-12-12 04:27:13 | [quosep-qci](https://crates.io/crates/quosep-qci) | 0.4.1 | 0 | Quosep Circuit Intermediate Representation |
+| 2026-12-12 04:28:38 | [quosep-qproof-catalog](https://crates.io/crates/quosep-qproof-catalog) | 0.3.0 | 0 | Rust catalog of Lean-checked Quosep QProof rules |
+| 2026-12-12 04:29:35 | [laravel-rust-recaptcha-core](https://crates.io/crates/laravel-rust-recaptcha-core) | 0.1.0 | 0 | Rust port of anhskohbo/no-captcha and josiasmontag/laravel-recaptchav3: framewo… |
+| 2026-12-12 04:29:38 | [laravel-rust-recaptcha](https://crates.io/crates/laravel-rust-recaptcha) | 0.1.0 | 0 | Rust port of anhskohbo/no-captcha and josiasmontag/laravel-recaptchav3: Google… |
+| 2026-12-12 04:30:52 | [quosep-qdb](https://crates.io/crates/quosep-qdb) | 0.2.0 | 0 | Persistence layer for Quosep experiments, results, history, artifacts, and repo… |
+| 2026-12-12 04:30:53 | [egui-headless](https://crates.io/crates/egui-headless) | 0.38.0 | 0 | Run an egui app off screen and let an AI agent drive it and read its screen as… |
+| 2026-12-12 04:31:16 | [rsg4ometry](https://crates.io/crates/rsg4ometry) | 0.1.1 | 0 | Geant4 geometry and GDML in pure Rust: read, check, convert (FLUKA, MCNP, STEP,… |
+| 2026-12-12 04:31:22 | [egui-headless-mcp](https://crates.io/crates/egui-headless-mcp) | 0.38.0 | 0 | MCP server that lets an AI agent start, drive, and read egui apps running off s… |
+| 2026-12-12 04:32:08 | [quosep-qexperiment](https://crates.io/crates/quosep-qexperiment) | 0.2.0 | 0 | Reproducible experiment models and analysis primitives for Quosep |
+| 2026-12-12 04:34:25 | [ldlt-gpu-protocol](https://crates.io/crates/ldlt-gpu-protocol) | 0.1.0 | 0 | Frozen command stream for the arm-rs GPU appliance (syscall 400) |
+| 2026-12-12 04:34:30 | [ldlt-gles](https://crates.io/crates/ldlt-gles) | 0.1.0 | 0 | Deterministic software OpenGL ES 3.0-style 2D capability profile for Lodolite w… |
+| 2026-12-12 04:34:35 | [ldlt-gpu-device](https://crates.io/crates/ldlt-gpu-device) | 0.1.0 | 0 | Deterministic no_std GPU device for the arm-rs syscall-400 reference scene |
+| 2026-12-12 04:36:05 | [bootwatch](https://crates.io/crates/bootwatch) | 0.1.0 | 0 | What starts automatically on this computer, and what is new since last time? Li… |
+| 2026-12-12 04:38:50 | [quosep-qsim](https://crates.io/crates/quosep-qsim) | 0.4.0 | 0 | CPU quantum simulation backends for Quosep |
+| 2026-12-12 04:38:54 | [xqw](https://crates.io/crates/xqw) | 0.1.0 | 0 | eXtended Quality Workflow |
+| 2026-12-12 04:39:15 | [quosep-qcec](https://crates.io/crates/quosep-qcec) | 0.2.0 | 0 | Independent equivalence checking for Quosep quantum circuits |
+| 2026-12-12 04:39:22 | [revault_migrate_v5](https://crates.io/crates/revault_migrate_v5) | 0.1.0 | 0 | Isolated migration exporter for reVault archive/container format 5 |
+| 2026-12-12 04:50:43 | [duplex-scheduler](https://crates.io/crates/duplex-scheduler) | 0.1.0 | 0 | Monotonic clocks, asynchronous sleeps, deferred callbacks, and timers for Tokio… |
+| 2026-12-12 04:50:44 | [duplex-tokio](https://crates.io/crates/duplex-tokio) | 0.1.0 | 0 | Shared Tokio utilities for duplex-core drivers, including worker-thread hubs, a… |
+| 2026-12-12 04:50:45 | [typedef-core](https://crates.io/crates/typedef-core) | 0.1.0 | 0 | Runtime of code generated from typedef types: tag tables, byte and fixed-width… |
+| 2026-12-12 04:50:45 | [typedef-schema-definition](https://crates.io/crates/typedef-schema-definition) | 0.1.0 | 0 | Parser, model and checks of typedef's `.schema` definition language |
+| 2026-12-12 04:50:49 | [typecast-core](https://crates.io/crates/typecast-core) | 0.1.0 | 0 | The contracts of typecast's codecs: encoding traits, record envelopes of byte s… |
+| 2026-12-12 04:53:30 | [atlantis](https://crates.io/crates/atlantis) | 0.1.0 | 0 | A real-time ocean renderer with spectral waves, breaking crests and seamless lo… |
+| 2026-12-12 04:54:14 | [dir-metadata](https://crates.io/crates/dir-metadata) | 0.4.0 | 0 | Get metadata (size, file count, timestamps) of directories, either for filesyst… |
+| 2026-12-12 04:54:28 | [lumoxtools](https://crates.io/crates/lumoxtools) | 1.0.1 | 0 | LumoxTools 混合型应用服务端接入 SDK（Rust） |
+| 2026-12-12 05:00:37 | [littlecore-littlefs-core](https://crates.io/crates/littlecore-littlefs-core) | 0.1.0 | 0 | Fixed-memory, no_std LittleFS v2 reader and optional writer in pure Rust |
+| 2026-12-12 05:00:57 | [cosmium-client](https://crates.io/crates/cosmium-client) | 0.7.4 | 0 | Rust client for the Cosmium stealth browser server |
+| 2026-12-12 05:01:18 | [littlecore-littlefs-embassy](https://crates.io/crates/littlecore-littlefs-embassy) | 0.1.0 | 0 | Fixed-capacity LittleFS service and serial NOR adapters for Embassy |
+| 2026-12-12 05:02:03 | [bluth_assets](https://crates.io/crates/bluth_assets) | 0.6.0 | 0 | Content-hashed static assets, bundled Datastar JS, and encre-css build helper f… |
+| 2026-12-12 05:02:05 | [bluth_ui](https://crates.io/crates/bluth_ui) | 0.6.0 | 0 | Optional typed UI controls and Datastar shell components for Bluth |
+| 2026-12-12 05:03:41 | [typecast-binary](https://crates.io/crates/typecast-binary) | 0.1.0 | 0 | Binary encoding of typedef values: positional fields after their flags, varints… |
+| 2026-12-12 05:05:33 | [pockit](https://crates.io/crates/pockit) | 0.0.0 | 0 | A pocket for your terminal: pocket a thought, prompt, link or file in two secon… |
+| 2026-12-12 05:11:42 | [typecast-json](https://crates.io/crates/typecast-json) | 0.1.0 | 0 | JSON encoding of typedef values: camelCase fields, reads that report the path,… |
+| 2026-12-12 05:14:40 | [puy-stub](https://crates.io/crates/puy-stub) | 0.1.0 | 0 | The Puy stub: unpacks and starts the runtime of an executable `puy build --comp… |
+| 2026-12-12 05:15:47 | [imgkit](https://crates.io/crates/imgkit) | 0.1.0 | 0 | SIMD image optimizer and web icon, PWA, and OpenGraph asset kit generator. |
+| 2026-12-12 05:16:36 | [puy-runtime](https://crates.io/crates/puy-runtime) | 0.1.0 | 0 | The Puy runtime without the compiler: runs the bytecode `puy build` attaches to… |
 
 ## Data source
 
