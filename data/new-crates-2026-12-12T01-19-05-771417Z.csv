@@ -1,0 +1,14 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T00:20:06.225179Z,bald-wasm-lto,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T00:30:05.922558Z,bald-wasm-metadata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T00:37:01.283767Z,mdbook-madman,0.1.0,0,0,https://github.com/topiary/mdbook-madman,An mdBook renderer for manpages
+2026-12-12T00:40:06.734133Z,bald-wasm-parse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T00:41:31.330286Z,mmom,0.1.0,0,0,https://github.com/ARU-life-sciences/mmom,"My minimal organelle mapper: DNA shared between the nuclear, mitochondrial and plastid genomes of one assembly."
+2026-12-12T00:42:18.917301Z,nativeapi_gpui,0.6.3,0,0,https://github.com/libnativeapi/nativeapi,"GPUI integration for nativeapi: native windows behind GPUI windows, conversions, event bridging and drag areas."
+2026-12-12T00:47:05.543442Z,ldlt-sql,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-sql,Deterministic no_std zero-dependency read-only SQLite 3 query engine
+2026-12-12T00:49:59.818398Z,bald-wasm-resolution,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:00:07.923853Z,bald-wasm-segments,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:02:26.94639Z,purepath,0.1.0,0,0,https://gitlab.com/bonzini/purepath-rs,Path handling with the semantics of Python's pathlib
+2026-12-12T01:03:38.472341Z,plim,0.5.1,0,0,https://github.com/pglockner/plim,"Play Local Inline Music — a minimal, single-purpose command-line audio player"
+2026-12-12T01:10:02.087057Z,bald-driver-reports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:15:10.85244Z,nonpoison,1.0.0,0,0,https://github.com/Purpzie/nonpoison,Non-poisoning synchronization primitives
