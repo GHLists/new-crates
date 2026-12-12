@@ -8,108 +8,92 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 15:19 UTC
+## Latest list — 2026-12-12 16:18 UTC
 
-New crates published between 2026-12-12 14:18 UTC and 2026-12-12 15:19 UTC.
+New crates published between 2026-12-12 15:19 UTC and 2026-12-12 16:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T15-19-26-98845Z.csv)
+[Full CSV](data/new-crates-2026-12-12T16-18-40-740741Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 14:18:52 | [lcs-codec-electron](https://crates.io/crates/lcs-codec-electron) | 0.3.0 | 0 | LibCourseSchedule electron codec |
-| 2026-12-12 14:19:05 | [bezel-gpui-renderer-wgpu](https://crates.io/crates/bezel-gpui-renderer-wgpu) | 0.4.0+gpui.cb5490 | 0 | A wgpu renderer for GPUI |
-| 2026-12-12 14:19:59 | [bald-output-prepare-ranges](https://crates.io/crates/bald-output-prepare-ranges) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 14:21:10 | [reman-vcs-git](https://crates.io/crates/reman-vcs-git) | 0.1.0 | 0 | Version control with git, through gix |
-| 2026-12-12 14:21:19 | [tanzanite-turbo](https://crates.io/crates/tanzanite-turbo) | 0.2.0 | 0 | Run Turborepo builds and development servers in a Tanzanite Host |
-| 2026-12-12 14:22:57 | [fzpm](https://crates.io/crates/fzpm) | 0.6.1 | 0 | An instant, automation-friendly fzf frontend for any package manager |
-| 2026-12-12 14:23:31 | [capr](https://crates.io/crates/capr) | 0.1.0 | 0 | Terminal capability detection (Unicode or ASCII glyphs, colour depth) with a wi… |
-| 2026-12-12 14:24:13 | [grain-build](https://crates.io/crates/grain-build) | 0.1.0 | 0 | Incremental build tracking for Grain documentation |
-| 2026-12-12 14:24:17 | [grain-model](https://crates.io/crates/grain-model) | 0.1.0 | 0 | Portable API documentation model for Grain |
-| 2026-12-12 14:24:27 | [grain-core](https://crates.io/crates/grain-core) | 0.1.0 | 0 | Parse, link, and review Grain API models |
-| 2026-12-12 14:24:31 | [grain-extension](https://crates.io/crates/grain-extension) | 0.1.0 | 0 | Language extension protocol for Grain API extractors |
-| 2026-12-12 14:24:38 | [grain-extractor-python](https://crates.io/crates/grain-extractor-python) | 0.1.0 | 0 | Extract Python APIs into the Grain documentation model |
-| 2026-12-12 14:26:19 | [mjooln](https://crates.io/crates/mjooln) | 0.1.0 | 0 | Official Rust implementation of Python package |
-| 2026-12-12 14:26:56 | [mlirs-macro](https://crates.io/crates/mlirs-macro) | 0.1.0 | 0 | Procedural macros for mlirs |
-| 2026-12-12 14:27:16 | [mlirs](https://crates.io/crates/mlirs) | 0.1.0 | 0 | A small, educational MLIR-like IR framework in Rust |
-| 2026-12-12 14:27:59 | [ifcnext](https://crates.io/crates/ifcnext) | 0.1.0 | 0 | Fast IFC (STEP) parser and geometry kernel in pure Rust |
-| 2026-12-12 14:29:00 | [lcs-online](https://crates.io/crates/lcs-online) | 0.3.0 | 0 | Optional network share-code resolver for LibCourseSchedule |
-| 2026-12-12 14:29:28 | [hc-tls-provider](https://crates.io/crates/hc-tls-provider) | 1.5.1 | 0 | Pure Rust rustls CryptoProvider with AES-GCM, ChaCha20-Poly1305, X25519, P-256,… |
-| 2026-12-12 14:29:59 | [bald-par](https://crates.io/crates/bald-par) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 14:30:01 | [barium-lib](https://crates.io/crates/barium-lib) | 0.1.1 | 0 | A simple and complete integration of Freebuff api with ads support |
-| 2026-12-12 14:30:31 | [munus-kernel](https://crates.io/crates/munus-kernel) | 0.0.1 | 0 | The kernel: the specification's nouns, and how the kernel is asked and what it… |
-| 2026-12-12 14:30:32 | [munus-kit](https://crates.io/crates/munus-kit) | 0.0.1 | 0 | The kit: journeys of an agent fleet's use, each run through a driver under inje… |
-| 2026-12-12 14:30:35 | [munus-client](https://crates.io/crates/munus-client) | 0.1.0-alpha.1 | 0 | The client of munus: it speaks the wire over HTTP to a munus server, an act, a… |
-| 2026-12-12 14:30:36 | [munus-store](https://crates.io/crates/munus-store) | 0.0.1 | 0 | The store's port: what the plane asks of a store, call by call in its groups, a… |
-| 2026-12-12 14:30:38 | [munus-cli](https://crates.io/crates/munus-cli) | 0.0.1 | 0 | The command tree that speaks the wire: its leaves, the reading of a line, the o… |
-| 2026-12-12 14:31:05 | [dukupalembang-laravel](https://crates.io/crates/dukupalembang-laravel) | 0.1.0 | 0 | Money, tax, and rounding primitives for Laravel for Rust. |
-| 2026-12-12 14:31:14 | [sawomatang-laravel](https://crates.io/crates/sawomatang-laravel) | 0.1.0 | 0 | Units, dimensions, and conversion factors for Laravel for Rust. |
-| 2026-12-12 14:31:23 | [salakbali-laravel](https://crates.io/crates/salakbali-laravel) | 0.1.0 | 0 | Contacts and contact kinds for Laravel for Rust. |
-| 2026-12-12 14:31:23 | [tanzanite-yarn](https://crates.io/crates/tanzanite-yarn) | 0.2.0 | 0 | Run Yarn scripts and workspace commands in a Tanzanite Host |
-| 2026-12-12 14:31:27 | [reman-worker-protocol](https://crates.io/crates/reman-worker-protocol) | 0.1.0 | 0 | The duplex protocol between reman and its workers, and its conversions to and f… |
-| 2026-12-12 14:31:35 | [jambubiji-laravel](https://crates.io/crates/jambubiji-laravel) | 0.1.0 | 0 | A low-level quantity ledger for Laravel for Rust: opaque item and location bala… |
-| 2026-12-12 14:31:40 | [shed-tools](https://crates.io/crates/shed-tools) | 0.2.5 | 0 | One list of MCP servers and CLIs for every agent: its types and the .agents/too… |
-| 2026-12-12 14:33:09 | [cad-pose](https://crates.io/crates/cad-pose) | 0.1.0 | 0 | Pure-Rust 3D CAD model-based 6DoF pose tracking: EPnP, O(N) Distance Transform,… |
-| 2026-12-12 14:33:37 | [nanasmadu-laravel](https://crates.io/crates/nanasmadu-laravel) | 0.1.0 | 0 | Items, products, variants, modifiers, and prices for Laravel for Rust. |
-| 2026-12-12 14:35:14 | [simplicity-core](https://crates.io/crates/simplicity-core) | 0.1.0 | 0 | Dependency-free Simplicity interpreter and jets verified in Lean 4 |
-| 2026-12-12 14:35:24 | [rust4simplicity](https://crates.io/crates/rust4simplicity) | 0.10.0 | 0 | Build, encode and execute Simplicity programs with a verified Rust interpreter |
-| 2026-12-12 14:35:27 | [grain-resolver](https://crates.io/crates/grain-resolver) | 0.1.0 | 0 | Resolve package dependency graphs for Grain API documentation |
-| 2026-12-12 14:36:37 | [pwiso](https://crates.io/crates/pwiso) | 0.1.0 | 0 | Run several copies of a Windows program side by side, each with its own drive l… |
-| 2026-12-12 14:37:35 | [toy-heaan-ckks](https://crates.io/crates/toy-heaan-ckks) | 0.2.0 | 0 | Experimental, educational Rust framework for CKKS (HEAAN) homomorphic encryptio… |
-| 2026-12-12 14:38:03 | [munus-store-suite](https://crates.io/crates/munus-store-suite) | 0.0.1 | 0 | The storage suite: a function for each clause of what a store must give, which… |
-| 2026-12-12 14:39:10 | [lcs-codecs](https://crates.io/crates/lcs-codecs) | 0.3.0 | 0 | LibCourseSchedule umbrella registry and public API |
-| 2026-12-12 14:39:46 | [trishul-smi](https://crates.io/crates/trishul-smi) | 0.1.1 | 0 | Pure-Rust SMIv1/SMIv2 MIB compiler, validator, and linter emitting JSON IR Sche… |
-| 2026-12-12 14:40:00 | [bald-reloc-scan-x86-64-classes](https://crates.io/crates/bald-reloc-scan-x86-64-classes) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 14:40:05 | [pisangambon-laravel](https://crates.io/crates/pisangambon-laravel) | 0.1.0 | 0 | Recipes, recipe lines, and ingredient requirement explosion for Laravel for Rus… |
-| 2026-12-12 14:40:21 | [tsmi](https://crates.io/crates/tsmi) | 0.1.1 | 0 | Library alias crate re-exporting trishul-smi |
-| 2026-12-12 14:41:09 | [reman-worker](https://crates.io/crates/reman-worker) | 0.1.0 | 0 | A reman worker: serves in-process ecosystems and package managers to reman over… |
-| 2026-12-12 14:41:40 | [bern-agent](https://crates.io/crates/bern-agent) | 0.6.0 | 0 | Optional in-process assistant for a Bern application's command catalog |
-| 2026-12-12 14:42:12 | [rasterkv](https://crates.io/crates/rasterkv) | 0.1.0 | 0 | RasterKV: a Rust implementation of the FASTER key-value store following the FAS… |
-| 2026-12-12 14:42:14 | [vahi-buf](https://crates.io/crates/vahi-buf) | 0.1.0-beta.1 | 0 | Bounded buffers and parsing primitives for safe untrusted-input handling in no_… |
-| 2026-12-12 14:42:19 | [reav](https://crates.io/crates/reav) | 0.1.0 | 0 | A read-only code browser for the terminal |
-| 2026-12-12 14:44:28 | [jeruknipis-laravel](https://crates.io/crates/jeruknipis-laravel) | 0.1.0 | 0 | Outlets, registers, shifts, and cash counts for Laravel for Rust. |
-| 2026-12-12 14:48:02 | [munus-anchor-file](https://crates.io/crates/munus-anchor-file) | 0.0.1 | 0 | The anchor as a file: the store port's anchor kept in one file outside what a b… |
-| 2026-12-12 14:48:56 | [grain-extractor-rust](https://crates.io/crates/grain-extractor-rust) | 0.1.0 | 0 | Extract Rust APIs into the Grain documentation model |
-| 2026-12-12 14:49:19 | [lcs-ffi](https://crates.io/crates/lcs-ffi) | 0.3.0 | 0 | C ABI for LibCourseSchedule |
-| 2026-12-12 14:49:59 | [bald-path-exchange](https://crates.io/crates/bald-path-exchange) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 14:51:15 | [reman-worker-client](https://crates.io/crates/reman-worker-client) | 0.1.0 | 0 | reman's side of its workers: ecosystems and package managers served by worker p… |
-| 2026-12-12 14:52:15 | [rustcanvas-alert](https://crates.io/crates/rustcanvas-alert) | 0.1.0 | 0 | System alerts (SwiftUI and Android AlertDialog) and drawn dialog cards for rust… |
-| 2026-12-12 14:54:10 | [tanukijson](https://crates.io/crates/tanukijson) | 0.3.0 | 0 | High-performance multi-core SIMD JSON engine: compact tape, arena DOM, on-deman… |
-| 2026-12-12 14:54:13 | [markisaungu-laravel](https://crates.io/crates/markisaungu-laravel) | 0.1.0 | 0 | Members, tiers, and loyalty points for Laravel for Rust. |
-| 2026-12-12 14:55:09 | [grain-extractor-typescript](https://crates.io/crates/grain-extractor-typescript) | 0.1.0 | 0 | Extract TypeScript APIs into the Grain documentation model |
-| 2026-12-12 14:58:02 | [munus-anchor-object](https://crates.io/crates/munus-anchor-object) | 0.0.1 | 0 | The anchor as an object: the store port's anchor kept in one object of an objec… |
-| 2026-12-12 14:59:25 | [lcs-python](https://crates.io/crates/lcs-python) | 0.3.0 | 0 | Python bindings for LibCourseSchedule |
-| 2026-12-12 14:59:59 | [bald-pe-manifest-merge](https://crates.io/crates/bald-pe-manifest-merge) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 15:00:36 | [boltz-agents-standalone](https://crates.io/crates/boltz-agents-standalone) | 0.1.0 | 0 | Run one boltz-agents bot as a self-contained binary: agent.yaml manifest, embed… |
-| 2026-12-12 15:01:09 | [reman-cli](https://crates.io/crates/reman-cli) | 0.1.0 | 0 | reman's command line, with the ecosystems, package managers, version control an… |
-| 2026-12-12 15:01:11 | [rozsda](https://crates.io/crates/rozsda) | 0.1.2 | 0 | Írj Rust programokat magyarul. A Hungarian Rust proc-macro, based on jozsefsall… |
-| 2026-12-12 15:03:34 | [vtty_simd](https://crates.io/crates/vtty_simd) | 0.3.0-beta.0 | 0 | SWAR and SIMD byte scanning and UTF-8 transcoding. |
-| 2026-12-12 15:04:37 | [manggagedong-laravel](https://crates.io/crates/manggagedong-laravel) | 0.1.0 | 0 | Kitchen prep batches, fulfillments, and waste for Laravel for Rust. |
-| 2026-12-12 15:05:14 | [grain-registry](https://crates.io/crates/grain-registry) | 0.1.0 | 0 | Fetch and extract published packages for Grain documentation |
-| 2026-12-12 15:05:44 | [ceg-jcs](https://crates.io/crates/ceg-jcs) | 0.1.0 | 0 | RFC 8785 JSON Canonicalization Scheme (JCS) for deterministic hashing and signi… |
-| 2026-12-12 15:05:54 | [ceg-types](https://crates.io/crates/ceg-types) | 0.1.0 | 0 | Shared, schema-backed data types for ChainEvidence Guard |
-| 2026-12-12 15:05:59 | [ceg-wasm-abi](https://crates.io/crates/ceg-wasm-abi) | 0.1.0 | 0 | JSON-in/JSON-out WebAssembly ABI shared by ChainEvidence Guard bindings (Go via… |
-| 2026-12-12 15:06:07 | [ceg-signing](https://crates.io/crates/ceg-signing) | 0.1.0 | 0 | Crypto-agile evidence and manifest signing: Ed25519, ECDSA P-256 and ML-DSA (FI… |
-| 2026-12-12 15:06:10 | [bezel-gpui-platform-ios](https://crates.io/crates/bezel-gpui-platform-ios) | 0.4.0+gpui.cb5490 | 0 | The iOS platform backend for GPUI |
-| 2026-12-12 15:06:14 | [rtci-c](https://crates.io/crates/rtci-c) | 0.8.3 | 0 | C11 and C++ FFI bindings for the rtci sans-I/O WebRTC engine |
-| 2026-12-12 15:06:14 | [ceg-evidence](https://crates.io/crates/ceg-evidence) | 0.1.0 | 0 | Verifiable blockchain evidence bundles: Merkle-Patricia inclusion proofs, prove… |
-| 2026-12-12 15:06:27 | [bezel-gpui-platform-linux](https://crates.io/crates/bezel-gpui-platform-linux) | 0.4.0+gpui.cb5490 | 0 | The Linux platform backend for GPUI, supporting Wayland and X11 |
-| 2026-12-12 15:06:46 | [bezel-gpui-platform-macos](https://crates.io/crates/bezel-gpui-platform-macos) | 0.4.0+gpui.cb5490 | 0 | The macOS platform backend for GPUI |
-| 2026-12-12 15:07:04 | [bezel-gpui-platform-web](https://crates.io/crates/bezel-gpui-platform-web) | 0.4.0+gpui.cb5490 | 0 | The web platform backend for GPUI |
-| 2026-12-12 15:08:02 | [munus-store-embedded](https://crates.io/crates/munus-store-embedded) | 0.0.1 | 0 | The embedded store: the store's port kept in SQLite, the one crate that reaches… |
-| 2026-12-12 15:10:04 | [bald-input-archive-index](https://crates.io/crates/bald-input-archive-index) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 15:13:29 | [vexil_lexer](https://crates.io/crates/vexil_lexer) | 1.0.0 | 0 | Certified 1-token BPE lexicon scanner for Vexil (.vxl) |
-| 2026-12-12 15:13:38 | [vexil_ast](https://crates.io/crates/vexil_ast) | 1.0.0 | 0 | Typed AST and Split-Hash Content-Addressed Hashing for Vexil (.vxl) |
-| 2026-12-12 15:13:46 | [vexil_ir](https://crates.io/crates/vexil_ir) | 1.0.0 | 0 | Vexil SSA IR & Bit-Exact 1.58-bit Ternary JEPA-IR + Fixed-Point GBDT Compiler D… |
-| 2026-12-12 15:13:55 | [vexil_codegen_c](https://crates.io/crates/vexil_codegen_c) | 1.0.0 | 0 | Modular C23/C11 native codegen backend for Vexil (.vxl) |
-| 2026-12-12 15:14:04 | [vexil_codegen_wasm](https://crates.io/crates/vexil_codegen_wasm) | 1.0.0 | 0 | Direct pure-Rust WebAssembly 2.0 binary emitter for Vexil (.vxl) |
-| 2026-12-12 15:14:26 | [lecibangkok-laravel](https://crates.io/crates/lecibangkok-laravel) | 0.1.0 | 0 | Orders, order lines, payments, refunds, and discounts for Laravel for Rust. |
-| 2026-12-12 15:15:03 | [grain-content](https://crates.io/crates/grain-content) | 0.1.0 | 0 | Markdown content and metadata for Grain documentation |
-| 2026-12-12 15:16:28 | [ipcprims-transport](https://crates.io/crates/ipcprims-transport) | 0.2.7 | 0 | Cross-platform IPC transport abstraction (UDS, named pipes) |
-| 2026-12-12 15:16:58 | [ceg-evidence-verifier](https://crates.io/crates/ceg-evidence-verifier) | 0.1.0 | 0 | Offline verifier for ChainEvidence Guard evidence bundles: inclusion proofs, tr… |
-| 2026-12-12 15:17:40 | [ipcprims-frame](https://crates.io/crates/ipcprims-frame) | 0.2.7 | 0 | Length-prefixed message framing with channel multiplexing for IPC |
-| 2026-12-12 15:17:52 | [ipcprims-schema](https://crates.io/crates/ipcprims-schema) | 0.2.7 | 0 | Optional JSON Schema validation at the IPC transport boundary |
-| 2026-12-12 15:18:03 | [munus-store-postgres](https://crates.io/crates/munus-store-postgres) | 0.0.1 | 0 | The store on Postgres: the store's port kept in a schema of a database it is gi… |
-| 2026-12-12 15:18:03 | [ipcprims-peer](https://crates.io/crates/ipcprims-peer) | 0.2.7 | 0 | High-level peer connection management for IPC |
+| 2026-12-12 15:19:59 | [bald-input-page-discard](https://crates.io/crates/bald-input-page-discard) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 15:22:09 | [berkelium-lib](https://crates.io/crates/berkelium-lib) | 0.1.1 | 0 | a simple tools picker |
+| 2026-12-12 15:22:41 | [uplink-core](https://crates.io/crates/uplink-core) | 0.1.1 | 0 | The Uplink protocol in Rust: identity, the relay's hub, spaces and their chat,… |
+| 2026-12-12 15:22:47 | [corin-sandbox](https://crates.io/crates/corin-sandbox) | 1.4.0 | 0 | Native sandbox backends for managed Corin processes |
+| 2026-12-12 15:23:45 | [vietpii](https://crates.io/crates/vietpii) | 0.1.0-rc.2 | 0 | Detect and redact Vietnamese personal data (PII) in text: rule-based recognizer… |
+| 2026-12-12 15:23:46 | [vietpii-cli](https://crates.io/crates/vietpii-cli) | 0.1.0-rc.2 | 0 | Command-line tool to detect and redact Vietnamese personal data (PII). Reads st… |
+| 2026-12-12 15:23:47 | [vietpii-llm](https://crates.io/crates/vietpii-llm) | 0.1.0-rc.2 | 0 | Optional PII source for vietpii that queries a locally running LLM (loopback on… |
+| 2026-12-12 15:23:57 | [uplink-cli](https://crates.io/crates/uplink-cli) | 0.1.1 | 0 | uplink: make a space for your platform (its global chat, say) and run it from t… |
+| 2026-12-12 15:24:14 | [bezel-gpui-platform-windows](https://crates.io/crates/bezel-gpui-platform-windows) | 0.4.0+gpui.cb5490 | 0 | The Windows platform backend for GPUI |
+| 2026-12-12 15:24:27 | [sirsakratu-laravel](https://crates.io/crates/sirsakratu-laravel) | 0.1.0 | 0 | Purchase orders, receipts, bills, and supplier payments for Laravel for Rust. |
+| 2026-12-12 15:24:27 | [localecheck](https://crates.io/crates/localecheck) | 0.5.0 | 0 | Check that i18n JSON locale files all have the same keys |
+| 2026-12-12 15:24:44 | [unwipe](https://crates.io/crates/unwipe) | 0.1.3 | 0 | Sub-second atomic undo and database branching for local files, SQLite, and Post… |
+| 2026-12-12 15:25:34 | [grain-site](https://crates.io/crates/grain-site) | 0.1.1 | 0 | Generate static documentation sites from Grain models and Markdown |
+| 2026-12-12 15:27:12 | [ceg-intent](https://crates.io/crates/ceg-intent) | 0.1.0 | 0 | Transaction intent verification: EIP-712 hashing and validation, ERC-7730 clear… |
+| 2026-12-12 15:27:14 | [americium](https://crates.io/crates/americium) | 0.1.0 | 0 | a simple abstrction layer on top of rspotify and librespot |
+| 2026-12-12 15:28:04 | [munus-machine](https://crates.io/crates/munus-machine) | 0.0.1 | 0 | The machine: what admits an act and makes a read through a store, deciding noth… |
+| 2026-12-12 15:28:20 | [lsid-downscaler](https://crates.io/crates/lsid-downscaler) | 0.1.0 | 0 | High-quality image downscaling using co-occurrence-guided kernel filtering (LSI… |
+| 2026-12-12 15:30:27 | [ipcprims](https://crates.io/crates/ipcprims) | 0.2.7 | 0 | Reliable inter-process communication with permissive licensing |
+| 2026-12-12 15:31:44 | [vws](https://crates.io/crates/vws) | 0.1.0 | 0 | Instant copy-on-write Git worktrees with dependencies already installed, on APF… |
+| 2026-12-12 15:32:22 | [httpgres-client](https://crates.io/crates/httpgres-client) | 0.1.0 | 0 | Official async HTTPgres HTTP SQL client |
+| 2026-12-12 15:33:17 | [bald-macho-driver-selection](https://crates.io/crates/bald-macho-driver-selection) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 15:34:17 | [npro-qr](https://crates.io/crates/npro-qr) | 0.0.3 | 0 | A QR code encoder for npro: bytes to a symbol, and the symbol as SVG, no_std an… |
+| 2026-12-12 15:34:22 | [npro-smtp](https://crates.io/crates/npro-smtp) | 0.0.3 | 0 | A mail submission client for npro: SMTP with STARTTLS and AUTH, and the message… |
+| 2026-12-12 15:34:32 | [npro-auth](https://crates.io/crates/npro-auth) | 0.0.3 | 0 | An oauth2 authorization server for npro: accounts, logins, codes and the sessio… |
+| 2026-12-12 15:34:34 | [skald-ipc](https://crates.io/crates/skald-ipc) | 0.1.0 | 0 | Fast, capability-scoped, delta-aware local NDJSON IPC protocol for tools and AI… |
+| 2026-12-12 15:35:29 | [janusboot-gui](https://crates.io/crates/janusboot-gui) | 0.1.0 | 0 | Desktop GUI for building janus multi-architecture bootable media. |
+| 2026-12-12 15:35:38 | [grain-cli](https://crates.io/crates/grain-cli) | 0.2.0 | 0 | Extract, link, and review portable API documentation with Grain |
+| 2026-12-12 15:36:09 | [rcmg-dxf](https://crates.io/crates/rcmg-dxf) | 0.1.0 | 0 | RCMG DXF 组码编解码独立分发；源自 storytold/cadcraft 固定 revision，保留原算法 |
+| 2026-12-12 15:36:12 | [hio_api_gen](https://crates.io/crates/hio_api_gen) | 0.1.0 | 0 | Zero-macro Rust API scanner and generator: stable RPC function ids, server disp… |
+| 2026-12-12 15:36:21 | [hio_cert_trait](https://crates.io/crates/hio_cert_trait) | 0.1.0 | 0 | Certificate loader contract for hio: scope-aware bundles, expiry fingerprints a… |
+| 2026-12-12 15:36:42 | [hio_quic_dcid](https://crates.io/crates/hio_quic_dcid) | 0.1.0 | 0 | QUIC destination connection ID routing layout shared by the userspace stack and… |
+| 2026-12-12 15:36:58 | [irsync-telemetry-sinks](https://crates.io/crates/irsync-telemetry-sinks) | 0.1.0-beta.9 | 0 | Where irsync's logs, metrics and traces go: logging setup, Prometheus, OpenTele… |
+| 2026-12-12 15:37:01 | [irsync-cli](https://crates.io/crates/irsync-cli) | 0.1.0-beta.9 | 0 | irsync's command line: arguments, output, progress, and pairing and setup over… |
+| 2026-12-12 15:37:04 | [irsync-multicall](https://crates.io/crates/irsync-multicall) | 0.1.0-beta.9 | 0 | irsync, fileset, pbwalk and filegen in one binary, picked by the name it runs u… |
+| 2026-12-12 15:37:21 | [hio_http_base](https://crates.io/crates/hio_http_base) | 0.1.0 | 0 | Shared HTTP byte grammar for hio: RFC 9110 tokens, RFC 7541 Huffman coding and… |
+| 2026-12-12 15:37:23 | [ceg-policy](https://crates.io/crates/ceg-policy) | 0.1.0 | 0 | Travel Rule policy engine: IVMS101 validation, jurisdiction thresholds, pre-tra… |
+| 2026-12-12 15:38:06 | [munus-api-http](https://crates.io/crates/munus-api-http) | 0.0.1 | 0 | The HTTP API of munus: the routes of its version 1 over a machine, who calls, t… |
+| 2026-12-12 15:39:07 | [hio_http1](https://crates.io/crates/hio_http1) | 0.1.0 | 0 | Shared HTTP/1.1 byte-level framing for hio: field grammar, read window and chun… |
+| 2026-12-12 15:39:53 | [irsync](https://crates.io/crates/irsync) | 0.1.0-beta.9 | 0 | Fast file sync over flaky networks: the irsync program |
+| 2026-12-12 15:39:55 | [irsync-netstress](https://crates.io/crates/irsync-netstress) | 0.1.0-beta.9 | 0 | Runs irsync through a fault-injecting network and checks that the result is rig… |
+| 2026-12-12 15:40:56 | [appwrite-console-unofficial](https://crates.io/crates/appwrite-console-unofficial) | 0.1.0 | 0 | Unofficial Rust client for the Appwrite Console API, generated from the 2.8.x s… |
+| 2026-12-12 15:42:41 | [rcmg-simd](https://crates.io/crates/rcmg-simd) | 0.1.0 | 0 | RCMG 跨平台 SIMD 与标量回退基础类型 |
+| 2026-12-12 15:42:43 | [rcmg-traits](https://crates.io/crates/rcmg-traits) | 0.1.0 | 0 | RCMG 通用数学与几何能力接口 |
+| 2026-12-12 15:42:47 | [rcmg-core](https://crates.io/crates/rcmg-core) | 0.1.0 | 0 | RCMG 核心数学类型（Vec2/3/4, Mat3/4, Quat） |
+| 2026-12-12 15:42:48 | [rcmg-scalar](https://crates.io/crates/rcmg-scalar) | 0.1.0 | 0 | RCMG 标量、容差、区间与认证数值基础 |
+| 2026-12-12 15:45:09 | [grain-server](https://crates.io/crates/grain-server) | 0.1.1 | 0 | Serve generated Grain API artifacts with Axum |
+| 2026-12-12 15:45:10 | [bytesize-rate](https://crates.io/crates/bytesize-rate) | 0.0.0 | 0 | Temporary reservation for this crate name. |
+| 2026-12-12 15:45:16 | [bytesize-macros](https://crates.io/crates/bytesize-macros) | 0.0.0 | 0 | Temporary reservation for this crate name. |
+| 2026-12-12 15:45:25 | [bald-output-notes](https://crates.io/crates/bald-output-notes) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 15:45:53 | [hio_h2](https://crates.io/crates/hio_h2) | 0.1.0 | 0 | HTTP/2 wire primitives for hio: RFC 7541 HPACK, RFC 9113 frame framing and a si… |
+| 2026-12-12 15:49:59 | [bald-arm-exidx-walk](https://crates.io/crates/bald-arm-exidx-walk) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 15:50:19 | [rcmg-geometry](https://crates.io/crates/rcmg-geometry) | 0.1.0 | 0 | 通用二维与三维几何类型、认证谓词、距离及 checked 查询算法 |
+| 2026-12-12 15:51:23 | [authgate](https://crates.io/crates/authgate) | 0.1.0 | 0 | Pluggable authentication and role-based access control (RBAC) with Ed25519-sign… |
+| 2026-12-12 15:51:37 | [keygate](https://crates.io/crates/keygate) | 0.1.0 | 0 | Software licensing with an offline root of trust: signed licence tokens, a mana… |
+| 2026-12-12 15:54:40 | [nextssl](https://crates.io/crates/nextssl) | 0.0.2 | 0 | NextSSL (Next Superset Security Library): open archive of cryptographic algorit… |
+| 2026-12-12 15:56:19 | [rcmg-gpu](https://crates.io/crates/rcmg-gpu) | 0.1.0 | 0 | GPU 计算抽象层 - CUDA/CANN/WGPU 统一接口 |
+| 2026-12-12 15:57:29 | [ifcnext-core](https://crates.io/crates/ifcnext-core) | 0.2.0 | 0 | The core of ifcnext: fast IFC (STEP) reader, queries and geometry kernel in pur… |
+| 2026-12-12 15:57:31 | [ifcnext-write](https://crates.io/crates/ifcnext-write) | 0.2.0 | 0 | Streaming IFC4 / IFC2X3 STEP writer fed by host geometry (meshes, extrusions) |
+| 2026-12-12 15:57:38 | [ifcnext-clash](https://crates.io/crates/ifcnext-clash) | 0.2.0 | 0 | Clash detection for IFC models: hard, clearance and duplicate tests with Navisw… |
+| 2026-12-12 15:57:42 | [ifcnext-edit](https://crates.io/crates/ifcnext-edit) | 0.2.0 | 0 | Edit existing IFC files: a copy-on-write overlay on the memory-mapped original… |
+| 2026-12-12 15:57:52 | [ifcnext-ops](https://crates.io/crates/ifcnext-ops) | 0.2.0 | 0 | The ifcnext operation set shared by the C ABI, the HTTP API and the MCP server |
+| 2026-12-12 15:59:35 | [ifcnext-cli](https://crates.io/crates/ifcnext-cli) | 0.2.0 | 0 | Native command line for ifcnext (info, validate, query, tree, props, convert, w… |
+| 2026-12-12 16:01:01 | [laravel-rust-userstamps-core](https://crates.io/crates/laravel-rust-userstamps-core) | 0.1.0 | 0 | Rust port of wildside/userstamps: framework-free stamping rules for created_by,… |
+| 2026-12-12 16:01:05 | [laravel-rust-userstamps](https://crates.io/crates/laravel-rust-userstamps) | 0.1.0 | 0 | Rust port of wildside/userstamps: automatically maintain created_by, updated_by… |
+| 2026-12-12 16:05:29 | [hio_cert](https://crates.io/crates/hio_cert) | 0.1.0 | 0 | Single-core dynamic certificate cache for hio: lazy SNI loading, singleflight,… |
+| 2026-12-12 16:06:10 | [hio_quic](https://crates.io/crates/hio_quic) | 0.1.0 | 0 | Thread-per-core QUIC transport for hio: RFC 9000/9001/9002 from scratch, TLS 1.… |
+| 2026-12-12 16:06:27 | [rcmg-linalg](https://crates.io/crates/rcmg-linalg) | 0.1.0 | 0 | RCMG 线性代数与矩阵分解 |
+| 2026-12-12 16:06:38 | [phpharden](https://crates.io/crates/phpharden) | 0.1.0 | 0 | How well is PHP set up on this server? Reads php.ini, the scan folder and PHP-F… |
+| 2026-12-12 16:09:10 | [cw32l010-rs-pac](https://crates.io/crates/cw32l010-rs-pac) | 0.1.0 | 0 | Peripheral access crate for the WHXY CW32L010, generated from the vendor SVD wi… |
+| 2026-12-12 16:10:47 | [cw32l010-rs](https://crates.io/crates/cw32l010-rs) | 0.1.0 | 0 | HAL for the WHXY CW32L010 (Cortex-M0+, 64 KiB Flash / 4 KiB SRAM) |
+| 2026-12-12 16:12:05 | [tracklink](https://crates.io/crates/tracklink) | 0.1.0 | 0 | Trackable links and install attribution with a funnel analytics API |
+| 2026-12-12 16:15:54 | [grft-hash](https://crates.io/crates/grft-hash) | 0.1.1 | 0 | Object IDs and SHA-1/SHA-256 hashing for grft. |
+| 2026-12-12 16:16:16 | [rcmg-stats](https://crates.io/crates/rcmg-stats) | 0.1.0 | 0 | 统计计算 - 概率分布、Monte Carlo估计与确定性低差异采样 |
+| 2026-12-12 16:16:21 | [grft-config](https://crates.io/crates/grft-config) | 0.1.1 | 0 | git's config file syntax for grft. |
+| 2026-12-12 16:16:41 | [zvidlib-ac3-decoder](https://crates.io/crates/zvidlib-ac3-decoder) | 0.5.967 | 0 | Pure-Rust AC-3 (Dolby Digital) decoder for zvidlib |
+| 2026-12-12 16:16:49 | [grft-repo](https://crates.io/crates/grft-repo) | 0.1.1 | 0 | Finding and opening a git repository for grft: discovery and the repository for… |
+| 2026-12-12 16:17:44 | [grft-command](https://crates.io/crates/grft-command) | 0.1.1 | 0 | git's commands for grft: argv in, output and an exit code out. |
+| 2026-12-12 16:18:31 | [hio_h3](https://crates.io/crates/hio_h3) | 0.1.0 | 0 | HTTP/3 and QPACK for hio: RFC 9114 frames and streams, RFC 9204 static and dyna… |
 
 ## Data source
 
