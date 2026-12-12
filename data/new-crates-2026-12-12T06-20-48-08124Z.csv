@@ -1,0 +1,26 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T05:21:43.233554Z,amm-core,0.1.0,0,0,https://github.com/WyattAu/amm-core,"Bit-exact AMM invariant math for EVM DEXs: FullMath mulDiv and Uniswap v2 amountOut, differentially tested against on-chain swap results"
+2026-12-12T05:22:23.33621Z,sql-kit,0.1.0,0,0,https://github.com/WyattAu/sql-kit,Estate SQL protocol core: dependency-free PostgreSQL v3 frontend/backend wire codec
+2026-12-12T05:22:31.816363Z,typecast-stream,0.1.0,0,0,https://github.com/ayecue/typeport,"Records of byte streams for typecast codecs: incremental reads, shared buffers, outbound records and chunk assembly"
+2026-12-12T05:28:10.903401Z,estate-http-kit,0.1.0,0,0,https://github.com/WyattAu/http-kit,"Estate HTTP/1.1 protocol core: incremental request parsing, response serialization, and a runtime-agnostic router"
+2026-12-12T05:29:49.405775Z,freehand-rs,0.4.0,0,0,https://github.com/iamsamyiok/freehand-rs,"Freehand-style minimal agent harness in Rust: one bash tool, model-managed context"
+2026-12-12T05:32:26.450977Z,typedef-schema-history,0.1.0,0,0,https://github.com/ayecue/typeport,"Version history folders, records and generated notes of typedef definitions"
+2026-12-12T05:39:40.457621Z,nsh-ui-sdk,0.11.0,0,0,https://github.com/realmorrisliu/nsh-ui-sdk,"Headless UI parts, interaction behaviors and a semantic agent bridge for Native Shell apps."
+2026-12-12T05:42:38.297778Z,typedef-schema,0.1.0,0,0,https://github.com/ayecue/typeport,"Versions, migration pairing and commit workflow of typedef definitions"
+2026-12-12T05:52:34.556098Z,typecast-binary-layout,0.1.0,0,0,https://github.com/ayecue/typeport,"Binary layout of typedef types for the code generators: flag bits in units of a codec's flag width, field blocks by minor version, variant and member numbers"
+2026-12-12T05:58:47.505766Z,stuva,0.0.2,0,0,https://github.com/udoprog/stuva,"Install prebuilt release archives into your home directory, and keep track of them"
+2026-12-12T06:01:50.960857Z,duplex-protocol,0.1.0,0,0,https://github.com/ayecue/typeport,"Parser, validator, version tracker, and generation planner for duplex protocol definitions"
+2026-12-12T06:04:16.871979Z,riplh,0.2.6,0,0,https://github.com/harlan-zw/riplh,Zero-Chrome Lighthouse and axe-core SSR auditor written in Rust
+2026-12-12T06:06:25.978102Z,cobalt-rt,0.1.0,0,0,https://github.com/Cobalt-Labs/mini-async-rt,"A lightweight, zero-dependency single-threaded async runtime in Rust."
+2026-12-12T06:11:55.957808Z,typecast-termbase,0.1.0,0,0,https://github.com/ayecue/typeport,"Text encoding of typedef values for channels that carry only printable text: decimal numbers separated by commas, concatenated strings, unit lists in 15-bit characters"
+2026-12-12T06:12:42.564315Z,laravel-tenantry-database-url,0.2.0,0,0,https://github.com/redhaven-rs/laravel-tenantry,"Internal to laravel-tenantry, and not for direct use: the URL of a tenant's database, from the URL of another."
+2026-12-12T06:12:42.89591Z,laravel-tenantry-guard,0.2.0,0,0,https://github.com/redhaven-rs/laravel-tenantry,"Internal to laravel-tenantry, and not for direct use: the SQL check that stops a statement on a tenant table that doesn't filter on the tenant."
+2026-12-12T06:12:43.070927Z,laravel-tenantry-host,0.2.0,0,0,https://github.com/redhaven-rs/laravel-tenantry,"Internal to laravel-tenantry, and not for direct use: the host of a request, and the domains that serve tenants or the application."
+2026-12-12T06:12:47.686014Z,parallax-inlay-code-generator,0.9.0,0,0,https://github.com/xuckless/parallax,"Generates the Rust, Swift and Kotlin ends of a Parallax inlay kind from its TOML spec (the library behind cargo parallax inlays)."
+2026-12-12T06:14:31.24932Z,hugeicons-gpui,0.0.1,0,0,https://github.com/Lay523/gpui-hugeicons,Selectively embedded Hugeicons for GPUI and GPUI Fast
+2026-12-12T06:14:46.915078Z,parallax-passkeys,0.9.0,0,0,https://github.com/xuckless/parallax,"Passkeys in a Parallax app: create one, sign in with one, with the OS's own sheet and WebAuthn's JSON."
+2026-12-12T06:15:01.406398Z,parallax-system,0.9.0,0,0,https://github.com/xuckless/parallax,"Native OS UI for Parallax apps: alerts, action sheets, popup, context and app menus, date, file, image and colour pickers, share; Parallax widgets where the OS has none."
+2026-12-12T06:15:11.238441Z,parallax-looks,0.9.0,0,0,https://github.com/xuckless/parallax,"OS looks for Parallax apps: Matter, liquid27, laptop-liquid27, Doors11 and Donux, each a theme (data) over parallax-widgets."
+2026-12-12T06:15:15.278075Z,quosep-openqasm3-layer,0.1.2,0,0,https://github.com/quosep/openqasm3-layer,Bidirectional OpenQASM 3 and Quosep QCI adapter
+2026-12-12T06:15:16.341033Z,parallax-inlay,0.9.0,0,0,https://github.com/xuckless/parallax,"Inlays: real OS views (switches, maps, video, glass bars) inside a Parallax app, pooled, batched and cut to any shape."
+2026-12-12T06:19:59.174472Z,parallax-inlay-pay-button,0.9.0,0,0,https://github.com/xuckless/parallax,Apple Pay and Google Pay buttons in a Parallax app.
