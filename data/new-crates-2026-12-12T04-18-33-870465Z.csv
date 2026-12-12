@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T03:18:37.513532Z,aerocred-holder,0.1.1,0,0,https://github.com/SokolySystems/aerocred,Holder-side helpers for aerocred: inspect a stored SD-JWT VC and build a presentation with an external signer
+2026-12-12T03:21:29.034164Z,birdokulo-tui,0.0.0,0,0,https://github.com/birdokulo/birdokulo,The terminal interface of birdokulo. Placeholder – the first release follows from the repository.
+2026-12-12T03:22:53.200068Z,shuyi-crew-plan,0.0.0,0,0,https://github.com/ibasho-corp/shuyi-crew,"Reserved for Shuyi Crew, which runs many agent sessions on one repository's tickets at once. Nothing here yet: the first release will replace this placeholder."
+2026-12-12T03:22:57.145334Z,shuyi-crew,0.0.0,0,0,https://github.com/ibasho-corp/shuyi-crew,"Reserved for Shuyi Crew, which runs many agent sessions on one repository's tickets at once. Nothing here yet: the first release will replace this placeholder."
+2026-12-12T03:24:52.970437Z,product-os-vm,0.0.1,0,0,https://github.com/eremyjay/product-os,Isolated Linux workloads routed through Product OS Relay.
+2026-12-12T03:24:54.763312Z,isent,1.0.0,0,0,https://github.com/isent-dev/isent-rust,The official Rust SDK for the isent email API.
+2026-12-12T03:28:08.224311Z,product-os-relay,0.0.1,0,0,https://github.com/eremyjay/product-os,"Policy, gateway, and protocol contracts for the Product OS relay."
+2026-12-12T03:28:17.986922Z,duckdb-session-wrapper,0.1.0,0,0,https://github.com/dentiny/duckdb-session-wrapper,"A thin, general-purpose session wrapper around duckdb-rs"
+2026-12-12T03:29:03.248887Z,widar,1.0.0,0,0,https://github.com/Bynn-Intelligence/widar-rust,"The widar API from Rust: mark files with an invisible watermark and a signed C2PA credential, verify them, and do everything else the console does."
+2026-12-12T03:30:23.207742Z,oka,0.1.0,0,0,https://github.com/ararog/oka,Oka is a L1 and L2 caching library for Rust async applications
+2026-12-12T03:30:50.098636Z,product-os-relay-client,0.0.1,0,0,https://github.com/eremyjay/product-os,Native Product OS Relay client core.
+2026-12-12T03:31:34.698789Z,birdokulo-map-format,0.0.0,0,0,https://github.com/birdokulo/birdokulo,The tile format of the birdokulo map engine: GPU-ready vertex and index buffers per tile. Placeholder – the first release follows from the repository.
+2026-12-12T03:33:03.612816Z,patchproof,0.1.0,0,0,https://github.com/Brutus1066/patchproof,"Is this Windows PC missing security updates? Compares its exact build with Microsoft's own fix data, CVE by CVE, and says up to date, behind or unknown. Read-only."
+2026-12-12T03:34:58.108149Z,nsh-ui-behaviors,0.10.0,0,0,https://github.com/realmorrisliu/nsh-ui-sdk,Pure-Rust headless UI state machines and interaction behaviors for nsh-ui-sdk
+2026-12-12T03:35:04.599025Z,nsh-ui-agent,0.10.0,0,0,https://github.com/realmorrisliu/nsh-ui-sdk,Pure-Rust semantic Agent Bridge implementing the nsh-agent/0.3 protocol.
+2026-12-12T03:35:31.443038Z,nsh-ui-nsh,0.10.0,0,0,https://github.com/realmorrisliu/nsh-ui-sdk,"Native Shell (nsh-core 0.9.0) integration for nsh-ui-sdk: 15 composable Headless Parts, ambient PartsStore/AgentRegistry, lazy use_revealed_scope, and fail-closed confirmToken IPC."
+2026-12-12T03:35:41.325385Z,nsh-agent-mcp,0.10.0,0,0,https://github.com/realmorrisliu/nsh-ui-sdk,Universal MCP stdio-to-Unix-socket bridge for nsh-agent/0.3 desktop and mobile apps.
+2026-12-12T03:36:52.298729Z,iceyee_kit,14.0.0,0,0,https://github.com/iceyee/rust_iceyee/tree/main/iceyee_kit/,.
+2026-12-12T03:39:21.378774Z,littlecore-pow5,0.1.0,0,0,https://github.com/siska-tech/littlecore,"Allocation-free, compressed cached powers for binary64 decimal conversion"
+2026-12-12T03:39:41.23985Z,littlecore-bitmap,0.1.0,0,0,https://github.com/siska-tech/littlecore,Fixed-capacity bitmaps backed by caller-owned storage
+2026-12-12T03:39:48.243741Z,nsstress,0.1.1,0,0,https://git.kernel.org/pub/scm/linux/kernel/git/jarkko/nsstress.git,Namespace stress test
+2026-12-12T03:39:50.427403Z,littlecore-float,0.1.0,0,0,https://github.com/siska-tech/littlecore,Allocation-free IEEE 754 decimal parsing and formatting
+2026-12-12T03:39:58.476777Z,littlecore-handle,0.1.0,0,0,https://github.com/siska-tech/littlecore,Owner-checked generational handles for fixed-capacity resources
+2026-12-12T03:41:40.204694Z,birdokulo-map,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"The birdokulo map engine: draws birdokulo map tiles on the GPU (wgpu) – native, via FFI, and on the web via WASM. Placeholder – the first release follows from the repository."
+2026-12-12T03:42:02.485159Z,ferris-luanti-proto,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,"Wire types and codecs for the Luanti protocol, with no I/O"
+2026-12-12T03:42:08.732975Z,ferris-luanti-render,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,"Pictures of what a ferris-luanti client sees, drawn on the processor"
+2026-12-12T03:42:34.882585Z,ferris-luanti-session,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,"Session state, networking, world and pathfinder for a Luanti client"
+2026-12-12T03:42:57.181534Z,ferris-luanti-storage,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,Long-term memory of the Luanti world and inventories
+2026-12-12T03:43:01.281997Z,ferris-luanti,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,A Luanti client protocol library
+2026-12-12T03:44:47.740997Z,rig-vad,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,Local Silero ONNX voice activity detection for Rig live sessions.
+2026-12-12T03:45:18.700809Z,rig-webrtc,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,A WebRTC peer connection as Rig links: a data channel of text messages and an audio track each way.
+2026-12-12T03:51:46.848168Z,birdokulo-map-prep,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"Turns OpenStreetMap extracts into tiles of the birdokulo map engine, and serves them. Placeholder – the first release follows from the repository."
+2026-12-12T03:52:13.555692Z,lastdb_api,1.0.0,0,0,https://github.com/EdgeVector/lastdb,"The only definition of the LastDB wire format: every app-socket and owner-socket route, request, reply and error, the app manifest, and the launch environment. No I/O."
+2026-12-12T03:53:19.820937Z,ferris-luanti-bindings,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,What ferris-luanti's bindings for other languages share
+2026-12-12T03:53:49.262943Z,product-os-web-analytics,0.0.1,0,0,https://github.com/eremyjay/product-os,"Provider-neutral analytics events, validation, and delivery adapters for Product OS."
+2026-12-12T03:54:49.924809Z,rig-db-sessions,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,An optional rig-harness plugin: the agent's sessions kept in a SQLite file or a Postgres database.
+2026-12-12T03:55:37.586951Z,urxp,0.0.1,0,0,https://github.com/foctal/urxp,[WIP] A transport-agnostic protocol for universal remote access and computing.
+2026-12-12T03:55:47.656659Z,rig-devlog,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,"Cross-session devlog, task checklist, and uncommitted WIP persistence under a Git ref for Rig coding agents."
+2026-12-12T03:56:05.45814Z,rivet-procedures,0.2.0,0,0,,Procedural macros for Rivet.
+2026-12-12T03:56:06.017603Z,rivet-rpc,0.2.0,0,0,,Typed RPC layer for Rivet.
+2026-12-12T03:56:06.967964Z,rivet-clipboard,0.2.0,0,0,,Clipboard capability for Rivet.
+2026-12-12T03:56:07.457832Z,rivet-codegen,0.2.0,0,0,,Code generation for Rivet RPC bindings.
+2026-12-12T03:56:07.898776Z,rivet-tauri,0.2.0,0,0,,Tauri runtime integration for Rivet.
+2026-12-12T03:56:08.675782Z,rig-hidden-desktop-wayland,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,An optional Linux rig-harness plugin that runs and drives GUI applications and browsers on an isolated headless Wayland desktop.
+2026-12-12T03:57:00.160526Z,kfind-data,2.0.0,0,0,https://github.com/kfind-project/kfind,Korean morphology search: kfind-data
+2026-12-12T03:57:02.306155Z,kfind-morph,2.0.0,0,0,https://github.com/kfind-project/kfind,Korean morphology search: kfind-morph
+2026-12-12T03:57:04.430147Z,kfind-query,2.0.0,0,0,https://github.com/kfind-project/kfind,Korean morphology search: kfind-query
+2026-12-12T03:57:06.665291Z,kfind-matcher,2.0.0,0,0,https://github.com/kfind-project/kfind,Korean morphology search: kfind-matcher
+2026-12-12T03:57:09.1139Z,kfind,2.0.0,0,0,https://github.com/kfind-project/kfind,"Fast Korean lemma and inflection search for files, CLI, Rust, and WebAssembly"
+2026-12-12T03:58:15.386456Z,rig-js-codemode,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,"JavaScript code mode plugin for rig-ecs agents in the browser: a `run_js` tool whose program runs in a sandboxed iframe's worker and calls the agent's tools, with every limit enforced by the host."
+2026-12-12T04:00:08.072164Z,rig-rust-codemode,0.48.0-rc.1,0,0,https://github.com/0xPlaygrounds/rig,Rust code mode for Rig agents: build and run native Rust programs that call Rig tools.
+2026-12-12T04:04:35.36691Z,ferris-luanti-client,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,A viewer showing what a ferris-luanti bot sees
+2026-12-12T04:10:05.768999Z,kfind-search,2.0.0,0,0,https://github.com/kfind-project/kfind,Korean morphology search: kfind-search
+2026-12-12T04:10:07.472078Z,kfind-cli,2.0.0,0,0,https://github.com/kfind-project/kfind,Korean morphology search: kfind-cli
+2026-12-12T04:14:43.825286Z,ferris-luanti-ipc,0.1.0-rc.1,0,0,https://github.com/ApolloX939/ferris-luanti,"JSON over stdio access to ferris-luanti, for other languages"
