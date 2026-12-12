@@ -1,0 +1,24 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T22:25:54.545528Z,msync,0.1.0,0,0,https://atomgit.com/net3/mpath,High-speed incremental multipath directory sync engine and rsync-like CLI over hio and SSH.
+2026-12-12T22:29:22.340833Z,opcon-macros,0.3.0,0,0,https://github.com/reyamira/operation-contract,Service declaration macro for OpCon and tarpc
+2026-12-12T22:29:25.684459Z,opcon,0.3.0,0,0,https://github.com/reyamira/operation-contract,"Rust operation contracts for MCP tools, CLI commands, TypeScript types, and validated tarpc requests"
+2026-12-12T22:30:15.221044Z,musterbook,0.1.0,0,0,https://github.com/shipyard-media/musterbook,"Durable memory, skills and routines as plain Markdown, with a rebuildable SQLite FTS5 index and an MCP server."
+2026-12-12T22:30:17.614521Z,vantage-object-store,0.1.0,0,0,https://github.com/romaninsh/vantage,"S3-compatible object store client for Vantage framework: list, head, stream, copy, delete, presign, and a bucket prefix as a Vista table"
+2026-12-12T22:34:36.208141Z,cryptography-rustls,0.9.1,0,0,https://github.com/darrelllong/cryptography,"A rustls CryptoProvider built on cryptography-rs: TLS 1.3 with X25519MLKEM768, Ed25519 and ML-DSA."
+2026-12-12T22:35:10.181674Z,meridian-media,0.2.0,0,0,https://github.com/meridian-de/meridian,"Video and audio decode, encode, container demuxing, HTTP/HLS streaming, and subtitles for Meridian"
+2026-12-12T22:38:10.664883Z,prax-redb,0.15.0,0,0,https://github.com/quinnjr/prax,redb embedded key-value store driver for Prax ORM
+2026-12-12T22:42:32.700751Z,simplicity2lean,0.1.0,0,0,https://github.com/KyrylR/simplicity2lean,Minimal Lean 4 translation-validation extractor and contract-verification toolkit for Simplicity
+2026-12-12T22:49:39.488362Z,t-viz,0.9.0-beta.1,0,0,https://github.com/p-viz/t-viz,"GPU-accelerated terminal audio visualizer supporting MilkDrop, Shadertoy, ISF 2.0, and native WGSL presets."
+2026-12-12T22:51:28.451684Z,hwp-parser,0.1.0,0,0,https://github.com/CIDXZ/hwp-parser,"Fast HWP 5.0 (Hangul Word Processor) parser and HTML renderer, in Rust and WebAssembly"
+2026-12-12T22:52:51.276548Z,num-stats,0.1.0,0,0,,"Probability distributions (normal, Student t, chi-squared, Fisher F) with quantiles, hypothesis-test p-values, and deterministic bootstrap resampling; table-value oracles and documented precision"
+2026-12-12T22:53:55.616301Z,vaeljs-quickjs-sys,0.0.0-alpha.0,0,0,https://github.com/neotales/vaeljs-quickjs,Raw bindings to NeoTales-patched QuickJS-NG 0.18.0; MIT fork of DelSkayn/rquickjs-sys 0.15.0 (65683b3)
+2026-12-12T22:54:10.43309Z,vaeljs-rquickjs-core,0.0.0-alpha.0,0,0,https://github.com/neotales/vaeljs-quickjs,Safe bindings to NeoTales-patched QuickJS-NG 0.18.0; MIT fork of DelSkayn/rquickjs-core 0.15.0 (65683b3)
+2026-12-12T22:58:59.65655Z,samplerlib,0.1.0,0,0,https://github.com/xilefmusics/samplelib,"A real-time audio sampler with metronome, tracks, cues, and tonic pads"
+2026-12-12T23:09:06.261333Z,supertilde,0.0.1,0,0,,SuperTilde: a DAW where every song is a Python file. In early beta at supertilde.com
+2026-12-12T23:09:48.736954Z,shadcn-core,0.1.0,0,0,https://github.com/spanlane/shadcn-dioxus,"Host-agnostic, #![no_std] design tokens, OKLCH themes, preset codec, component variants, data-slot constants, and Lucide SVG descriptors for shadcn."
+2026-12-12T23:10:52.885225Z,gpui-webos,0.1.0,0,0,https://github.com/sundermann/gpui-webos,Native GPUI platform for LG webOS TV using SDL-webOS and OpenGL ES
+2026-12-12T23:12:03.724633Z,rhapsode,0.1.0,0,0,https://github.com/almanaculum/wills,"Replicated text, multi-value registers and observed sets over Minerva"
+2026-12-12T23:12:52.770167Z,rs-ulong2real,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-ulong2real,Convert little-endian u64 ulongs to f32 reals
+2026-12-12T23:17:12.910319Z,ush512,0.1.0,0,0,https://github.com/me-you/ush512,"USH-512 (USH, Unified Scalable Hash): a 512-bit hash function extending the BLAKE3 structure to 64-bit words, with SIMD backends (AVX-512/AVX2/NEON). Base62 (86 chars) or base16 output. Library and C…"
+2026-12-12T23:17:47.612637Z,voxalign,0.1.0,0,0,https://github.com/AxonPod/voxalign,"CTC forced alignment of text to speech audio, built on Burn"
+2026-12-12T23:17:49.553799Z,voxalign-cli,0.1.0,0,0,https://github.com/AxonPod/voxalign,Command-line tools for CTC forced alignment (voxalign)
