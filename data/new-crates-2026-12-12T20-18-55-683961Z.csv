@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T19:23:41.395023Z,operation-contract-macros,0.2.0,0,0,https://github.com/reyamira/operation-contract,One service declaration for tarpc and operation-contract projections
+2026-12-12T19:23:43.084423Z,operation-contract,0.2.0,0,0,https://github.com/reyamira/operation-contract,Offline operation contracts projected from one tarpc service declaration
+2026-12-12T19:23:44.750441Z,operation-contract-clap,0.1.0,0,0,https://github.com/reyamira/operation-contract,Clap commands and pending invocations from operation-contract CLI projections
+2026-12-12T19:25:04.638932Z,cargo-keep,1.0.0,0,0,https://github.com/security-union/cargo-keep,"Clean Cargo target directories and free disk space without a full cargo clean: keeps the newest builds of each crate, removes the superseded ones."
+2026-12-12T19:25:52.937504Z,anydb_pg_proto,0.1.0,0,0,https://atomgit.com/anydb/anydb,"PostgreSQL v3 wire protocol, SCRAM-SHA-256 authentication and Datum codecs"
+2026-12-12T19:25:53.970456Z,wazuh-rs,0.1.0,0,0,https://github.com/nestyy1337/wazuh-rs,Async Wazuh client for agent management and security operations
+2026-12-12T19:27:29.1822Z,igel-cas,2027.1.0-rc.1,0,0,,Content-addressable artifact store for the Igel build system
+2026-12-12T19:27:31.907622Z,stm32-xspi-nor,0.1.0,0,0,https://github.com/kaidokert/stm32-xspi-nor-rs,embedded-storage NOR flash driver for STM32 QUADSPI and OCTOSPI
+2026-12-12T19:31:19.684115Z,koshr-verify,0.2.0,0,0,https://github.com/startr-trade/koshr,koshr: commit and tag signature verification against identities bound in Sigillr
+2026-12-12T19:35:52.666104Z,anydb_pg_net,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Per-core PostgreSQL TCP/UDS listeners, TLS upgrade and framing over hio"
+2026-12-12T19:37:15.10106Z,rivet-store,0.4.0-rc.3,0,0,https://github.com/HPCL-IO/RIVET,Ring-backed In-memory Versioned Event Table: a key-value and event store with a Redis-compatible server
+2026-12-12T19:37:24.370343Z,everfetch,0.1.0-alpha.1,0,0,,"Read Everfetch pricing, estimate browser tab-time costs and compute exact time budgets in micro-USD."
+2026-12-12T19:37:29.867796Z,igel-registry,2027.1.0-rc.1,0,0,,"crates.io sparse index client, crate downloader, and extraction cache for Igel"
+2026-12-12T19:37:41.580396Z,whatsapp-for-laravel-rust,0.5.0,0,0,https://github.com/5antiago/whatsapp-for-laravel-rust,"An expressive, type-safe, and Laravel-native integration for the WhatsApp Cloud API. Built for Rust, designed for Laravel."
+2026-12-12T19:41:09.402573Z,risk-core,0.5.0,0,0,https://github.com/joaquinbejar/risk-rs,"Deterministic, sans-I/O integer pre-trade and transactional admission risk core"
+2026-12-12T19:41:13.014968Z,risk-analytics,0.5.0,0,0,https://github.com/joaquinbejar/risk-rs,"Deterministic, pinned-libm quantitative covariance, VaR/ES, EVT, and sizing analytics"
+2026-12-12T19:41:19.272457Z,risk-portfolio,0.5.0,0,0,https://github.com/joaquinbejar/risk-rs,"Deterministic Decimal portfolio Greeks, stress testing, and margin-rs oracle adapter"
+2026-12-12T19:41:19.680649Z,liquidation-core,0.5.0,0,0,https://github.com/joaquinbejar/liquidation-rs,"Deterministic, sans-I/O core math, health, pricing, closeout, waterfall, and ADL engine"
+2026-12-12T19:41:26.273667Z,liquidation-backstop,0.5.0,0,0,https://github.com/joaquinbejar/liquidation-rs,"Deterministic insurance fund, residual waterfall, CCP default waterfall, and Dutch auction engine"
+2026-12-12T19:41:48.689036Z,rcmg-cad,0.1.0,0,0,https://github.com/yszhao91/rcmg,CAD 建模适配层 - 特征操作、工程测量、文件 IO
+2026-12-12T19:44:50.992256Z,adapton-rs,0.1.0,0,0,https://github.com/Adapton/adapton-rs,"Adapton as a Rust library: named cells and thunks, demanded computation graphs, change propagation, with the patterns of Fumola's Adapton primitives"
+2026-12-12T19:45:46.970889Z,cobol-lexer,0.3.0,0,0,https://github.com/rabbittrix/cobol-ecosystem,"Deterministic lexical analyzer for COBOL 85 source code, part of the cobol-ecosystem."
+2026-12-12T19:46:32.245531Z,ull-esp-core,0.1.0,0,0,https://github.com/ullnorse/ull-esp-rs,"Hardware-free OTA, settings, setup-portal, fleet, and HTTP logic for ull-esp-rs"
+2026-12-12T19:46:54.637195Z,ull-esp-platform,0.1.0,0,0,https://github.com/ullnorse/ull-esp-rs,"Reusable ESP32/C3/C6/S3 platform mechanics (runtime, Wi-Fi, flash, OTA, fleet, setup) for Embassy"
+2026-12-12T19:47:08.874292Z,ull-esp-board-c3-supermini,0.1.0,0,0,https://github.com/ullnorse/ull-esp-rs,ESP32-C3 SuperMini board support package built on ull-esp-platform
+2026-12-12T19:47:12.302687Z,ull-esp-board-s3-devkitc,0.1.0,0,0,https://github.com/ullnorse/ull-esp-rs,ESP32-S3-DevKitC-1 board support package built on ull-esp-platform
+2026-12-12T19:47:15.823282Z,ull-esp-board-pocket,0.1.0,0,0,https://github.com/ullnorse/ull-esp-rs,ull-pocket (ESP32-C6) board support package built on ull-esp-platform
+2026-12-12T19:47:30.90161Z,igel-resolver,2027.1.0-rc.1,0,0,,"High-speed SemVer dependency resolver, dynamic feature unifier, and binary/Cargo lockfile manager for Igel"
+2026-12-12T19:47:31.369442Z,cobol-parser,0.3.0,0,0,https://github.com/rabbittrix/cobol-ecosystem,"Deterministic AST parser for COBOL 85 source code, part of the cobol-ecosystem."
+2026-12-12T19:48:01.399224Z,anydb_cli,0.1.0,0,0,https://atomgit.com/anydb/anydb,anydb interactive shell and multi-tenant operations CLI
+2026-12-12T19:48:08.467292Z,dr-strange-replay,3.0.0,0,0,https://github.com/wangyingsm/dr-strange,"Agent runs recorded as a content-addressed conversation tree: record, replay, compare (ROADMAP §19)"
+2026-12-12T19:48:47.058228Z,ull-esp-board-devkit-v1,0.1.0,0,0,https://github.com/ullnorse/ull-esp-rs,ESP32 DevKit V1 board support package built on ull-esp-platform
+2026-12-12T19:49:05.897987Z,liquidation-analytics,0.5.0,0,0,https://github.com/joaquinbejar/liquidation-rs,Deterministic Almgren-Chriss execution scheduling and reflexive liquidation cascade simulation
+2026-12-12T19:49:16.63433Z,cobol-analyzer,0.3.0,0,0,https://github.com/rabbittrix/cobol-ecosystem,"Semantic analyzer for COBOL 85 AST — builds symbol table, CFG, DFG, and dependency graph for banking modernization."
+2026-12-12T19:49:53.521405Z,bald-args-remap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T19:50:42.428298Z,laravel-browser,0.1.0,0,0,https://github.com/jackbayliss/laravel-browser,"Browser testing for Laravel Rust. Write end-to-end tests that run in real Chrome and read like plain English, with no setup."
+2026-12-12T19:51:39.494883Z,vizia_baseview,0.5.0,0,0,https://github.com/vizia/vizia,Baseview backend for vizia
+2026-12-12T19:51:56.047593Z,fabric_regex,0.1.0,0,0,https://github.com/Wyrdloom/FabricRegex,"Fabric's own regular expressions: a backtracking matcher reading .NET's or Oniguruma's syntax, with lookaround, backreferences and a step budget."
+2026-12-12T19:52:33.336754Z,rcmg-autonomous,0.1.0,0,0,https://github.com/yszhao91/rcmg,Autonomous driving algorithms for RCMG
+2026-12-12T19:53:15.834876Z,rcmg,0.1.0,0,0,https://github.com/yszhao91/rcmg,Rust Common Math & Geometry - 可组合的数学、几何与领域算法库
+2026-12-12T19:54:03.096915Z,fabric_yaml,0.1.1,0,0,https://github.com/Wyrdloom/FabricYaml,"Fabric's own YAML 1.2 reader: values with their lines, every scalar style, anchors and aliases within limits."
+2026-12-12T19:55:50.740065Z,mpath-codec,0.1.0,0,0,https://atomgit.com/net3/mpath,Minimal hand-written binary codec for the mpath multipath transport stack.
+2026-12-12T19:56:13.636301Z,tesseroxide,0.1.0,0,0,https://github.com/cafercangundogdu/tesseroxide,"Pure-Rust port of the Tesseract 5 OCR engine (LSTM): Tesseract-compatible CLI, page layout, image readers and renderers, verified against Tesseract output"
+2026-12-12T19:57:13.383394Z,fabric_highlight,0.1.1,0,0,https://github.com/Wyrdloom/FabricHighlighter,"Syntax highlighting made in-house: Sublime Text syntax definitions run by its own engine, for Fabric apps."
+2026-12-12T19:57:29.943873Z,igel-scheduler,2027.1.0-rc.1,0,0,,Parallel build task scheduler with DAG-based execution and rmeta pipelining
+2026-12-12T20:00:21.189924Z,fabric_syntaxes,0.1.1,0,0,https://github.com/Wyrdloom/FabricSyntax,"The syntaxes Fabric Highlight bundles (bat's, with their licences), compiled ahead for Fabric apps."
+2026-12-12T20:01:10.372268Z,fenriir,1.0.0,0,0,https://github.com/RPG-Maker-Translation-Tools/fenriir,A library to read and write Wolf RPG Editor games back.
+2026-12-12T20:02:09.028976Z,llm-discovery-client,0.1.0,0,0,https://github.com/hassounah/llm-discovery,"Chat, tools, structured output and embeddings for LLM servers found by llm-discovery, through one typed client"
+2026-12-12T20:04:09.973557Z,bald-input-staged-transcode,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T20:04:22.877595Z,bald-layout-dyn-history,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T20:05:53.670933Z,bbb-term,0.1.0,0,0,https://atomgit.com/net3/mpath,"Sans-I/O VT500 terminal emulator, SSP state synchronization, and adaptive input prediction engine."
+2026-12-12T20:06:26.117882Z,bald-relink-strategy-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T20:07:09.171839Z,bald-resolve-extract-demand-interest,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T20:07:36.77455Z,igel,2027.1.0-rc.1,0,0,https://github.com/iglsh/igel,"A fast build system and package manager for Rust, compatible with Cargo projects"
+2026-12-12T20:09:52.317512Z,vexil_repl,1.0.0,0,0,https://github.com/l4rp7/vexil,Vexil Interactive REPL & Live Self-Repair Oracle (zero-dependency pure Rust)
+2026-12-12T20:10:03.599366Z,vexil_pkg,1.0.0,0,0,https://github.com/l4rp7/vexil,Multi-file import module bundler and deterministic FNV-1a lockfile engine for Vexil (.vxl)
+2026-12-12T20:10:14.618904Z,vexil_ui,1.0.0,0,0,https://github.com/l4rp7/vexil,VLM-Native Spatial UI Layout Compiler & 3-Viewport Render-Diff Oracle for Vexil (.vxl)
+2026-12-12T20:10:25.547681Z,sidecar-proto,0.2.0,0,0,https://github.com/l4rp7/eidolyn,Shared IPC control types and 20-byte binary PCM/viseme frame codec for the Eidolyn local AI NPC sidecar
+2026-12-12T20:10:36.639079Z,vexil_cli,1.0.0,0,0,https://github.com/l4rp7/vexil,"Vexil (.vxl) AI-native compiler CLI, zero-dep MCP server, REPL, multi-file bundler & self-repair JSON oracle"
+2026-12-12T20:12:23.45918Z,reliakit-chunk,0.1.0,0,0,https://github.com/satyakwok/reliakit,"Content-defined chunking (FastCDC 2020) with validated configuration, a streaming chunker without allocation, and permanent cut points. no_std and zero-dependency."
+2026-12-12T20:13:50.443367Z,xwing-hpke,0.1.0,0,0,https://github.com/0xV8/xwing-hpke,"Post-quantum hybrid encryption: X-Wing (X25519 + ML-KEM-768) in HPKE (RFC 9180): envelopes, key rotation, field encryption and an encrypted HTTP protocol. Source-available."
+2026-12-12T20:14:07.505465Z,xwing-hpke-cli,0.1.0,0,0,https://github.com/0xV8/xwing-hpke,Command line tool for xwing-hpke: post-quantum hybrid encryption with X-Wing (X25519 + ML-KEM-768) in HPKE (RFC 9180). Source-available.
+2026-12-12T20:15:52.65992Z,mpath-cc,0.1.0,0,0,https://atomgit.com/net3/mpath,"Lock-free path-local congestion control algorithms (BBRv3/Vivace, LEDBAT++, CUBIC, Fixed) and shared core state."
+2026-12-12T20:16:04.856874Z,rusty-commander,1.9.0,0,0,https://github.com/DrakTheDude/rusty-commander,"Two-panel Linux terminal workspace: files, archives, durable jobs, systemd, Docker, Kubernetes, network, AMD/NVIDIA telemetry, and MCP-enabled LLM agent"
+2026-12-12T20:16:44.732834Z,bald-wasm-signature-variants,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
