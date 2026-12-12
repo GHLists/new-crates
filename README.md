@@ -8,42 +8,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 02:20 UTC
+## Latest list — 2026-12-12 03:18 UTC
 
-New crates published between 2026-12-12 01:19 UTC and 2026-12-12 02:20 UTC.
+New crates published between 2026-12-12 02:20 UTC and 2026-12-12 03:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T02-20-33-632935Z.csv)
+[Full CSV](data/new-crates-2026-12-12T03-18-31-42473Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 01:22:45 | [giap](https://crates.io/crates/giap) | 0.1.0 | 0 | Giáp: a post-quantum, leak-resistant VPN in Rust (placeholder, work in progress) |
-| 2026-12-12 01:23:02 | [wc-api](https://crates.io/crates/wc-api) | 0.4.0 | 0 | Client library for warecache |
-| 2026-12-12 01:35:49 | [bald-elf-incr-endbr-codec](https://crates.io/crates/bald-elf-incr-endbr-codec) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 01:36:05 | [bald-elf-replace-valid](https://crates.io/crates/bald-elf-replace-valid) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 01:40:03 | [bald-fast-relink-probe](https://crates.io/crates/bald-fast-relink-probe) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 01:41:29 | [durer](https://crates.io/crates/durer) | 0.1.0 | 0 | Core Ring-0 protocol, Ed25519 dual-witness verification, and RFC-6962 BLAKE3 Me… |
-| 2026-12-12 01:41:57 | [durer-commitd](https://crates.io/crates/durer-commitd) | 0.1.0 | 0 | Immutable Ring-0 commit supervisor and transactional vLLM weight-sync daemon fo… |
-| 2026-12-12 01:42:04 | [durer-sandbox](https://crates.io/crates/durer-sandbox) | 0.1.0 | 0 | Fail-closed Ring-0 confinement runner (Landlock ABI >=4, seccomp-bpf, cgroups v… |
-| 2026-12-12 01:45:14 | [laravel-rust-config-validator-core](https://crates.io/crates/laravel-rust-config-validator-core) | 0.1.0 | 0 | Rust port of ashallendesign/laravel-config-validator: framework-free config rul… |
-| 2026-12-12 01:45:17 | [laravel-rust-config-validator](https://crates.io/crates/laravel-rust-config-validator) | 0.1.0 | 0 | Rust port of ashallendesign/laravel-config-validator: validate application conf… |
-| 2026-12-12 01:48:57 | [kiekin](https://crates.io/crates/kiekin) | 0.1.0 | 0 | Terminal file viewer with preview, editor, bookmarks and history |
-| 2026-12-12 01:50:16 | [bald-gc-start-stop](https://crates.io/crates/bald-gc-start-stop) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 01:57:37 | [exifkit](https://crates.io/crates/exifkit) | 0.1.0 | 0 | Read, edit and write Exif metadata in JPEG, TIFF, PNG, WebP, HEIF/AVIF and JPEG… |
-| 2026-12-12 01:58:26 | [techseq](https://crates.io/crates/techseq) | 0.1.0 | 0 | TechSeq is a library for sequence analyzing tasks, especially for time series a… |
-| 2026-12-12 02:00:00 | [bald-gc-state](https://crates.io/crates/bald-gc-state) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 02:02:05 | [ala-macro-tokens](https://crates.io/crates/ala-macro-tokens) | 0.1.2 | 0 | The token reader of à la's macros. Not for programs: use ala-graph or ala. |
-| 2026-12-12 02:08:00 | [langchainx](https://crates.io/crates/langchainx) | 0.4.6 | 0 | LangChain for Rust - langchainx fork with typed errors and e2e test suite |
-| 2026-12-12 02:10:10 | [bald-gc-unwind](https://crates.io/crates/bald-gc-unwind) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-12 02:12:21 | [mycel-crypto](https://crates.io/crates/mycel-crypto) | 0.1.0 | 0 | Mycel cryptographic primitives: thin wrappers over vetted crates (Ed25519, HPKE… |
-| 2026-12-12 02:12:49 | [mjpeg-vision](https://crates.io/crates/mjpeg-vision) | 0.1.0 | 0 | Motion detection and vision on Motion JPEG without decoding pixels: no_std, no… |
-| 2026-12-12 02:12:51 | [mycel-rules-abi](https://crates.io/crates/mycel-rules-abi) | 0.1.0 | 0 | Shared no_std ABI types between the Mycel rules host (mycel-rules) and wasm gue… |
-| 2026-12-12 02:13:27 | [mycel-rules](https://crates.io/crates/mycel-rules) | 0.1.0 | 0 | L4 rules runtime: deterministic, fuel-metered execution of wasm rules bundles. |
-| 2026-12-12 02:13:42 | [mycel-trust](https://crates.io/crates/mycel-trust) | 0.1.0 | 0 | Mycel trust layer: Spaces as DAGs of signed membership ops, resolved determinis… |
-| 2026-12-12 02:14:07 | [gpuviewer-ipc](https://crates.io/crates/gpuviewer-ipc) | 0.3.0 | 0 | The local, per-user tray<->window contract shared by gpuviewer-tray and gpuview… |
-| 2026-12-12 02:14:24 | [mycel-sync](https://crates.io/crates/mycel-sync) | 0.1.0 | 0 | Mycel data and sync: signed, encrypted envelopes materialized into Automerge Do… |
-| 2026-12-12 02:15:29 | [gpuviewer-gui](https://crates.io/crates/gpuviewer-gui) | 0.3.0 | 0 | gpuviewer desktop app — the GPU task manager that remembers: live dashboard, ti… |
-| 2026-12-12 02:15:44 | [gpuviewer-tray](https://crates.io/crates/gpuviewer-tray) | 0.3.0 | 0 | gpuviewer in the system tray: keeps recording GPU history after every window is… |
-| 2026-12-12 02:20:06 | [bald-icf-refine](https://crates.io/crates/bald-icf-refine) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 02:30:06 | [bald-input-expansion-units](https://crates.io/crates/bald-input-expansion-units) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 02:30:42 | [gpui_dockspace](https://crates.io/crates/gpui_dockspace) | 0.4.0 | 0 | Official GPUI 0.3 adapter for dockspace (zero-bloat pure GPUI docking, floating… |
+| 2026-12-12 02:38:01 | [dprint-plugin-dlang](https://crates.io/crates/dprint-plugin-dlang) | 0.1.0 | 0 | D formatter for dprint. |
+| 2026-12-12 02:40:06 | [bald-input-materialize](https://crates.io/crates/bald-input-materialize) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 02:43:23 | [cocoa-ui](https://crates.io/crates/cocoa-ui) | 0.0.0 | 0 | A safe, idiomatic Rust API over AppKit and UIKit, built on objc2 |
+| 2026-12-12 02:50:01 | [bald-layout-bin-script](https://crates.io/crates/bald-layout-bin-script) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 02:52:35 | [mycel-kit-chat](https://crates.io/crates/mycel-kit-chat) | 0.1.0 | 0 | Mycel chat kit: the messaging data model and its deterministic reducer |
+| 2026-12-12 02:53:35 | [scriber](https://crates.io/crates/scriber) | 0.17.0 | 0 | Reusable library for indexing and querying local coding-agent sessions across 2… |
+| 2026-12-12 02:53:54 | [post-yaps](https://crates.io/crates/post-yaps) | 0.1.0 | 0 | Social media API for AI agents and developers: schedule and publish posts to Ti… |
+| 2026-12-12 02:54:04 | [scriber-cli](https://crates.io/crates/scriber-cli) | 0.17.0 | 0 | Query, search, and analyze agent coding sessions from the command line |
+| 2026-12-12 02:54:59 | [tauri-plugin-polar-license](https://crates.io/crates/tauri-plugin-polar-license) | 0.1.0 | 0 | Polar.sh license keys for Tauri v2 apps: one-time activation, offline-safe laun… |
+| 2026-12-12 03:00:00 | [bald-layout-default-queries](https://crates.io/crates/bald-layout-default-queries) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 03:05:11 | [birdokulo](https://crates.io/crates/birdokulo) | 0.0.0 | 0 | Free, self-hosted geocoding – official address data and OpenStreetMap, in Rust.… |
+| 2026-12-12 03:05:14 | [birdokulo-core](https://crates.io/crates/birdokulo-core) | 0.0.0 | 0 | The domain of birdokulo: its types and rules, without I/O. Placeholder – the fi… |
+| 2026-12-12 03:05:16 | [birdokulo-store](https://crates.io/crates/birdokulo-store) | 0.0.0 | 0 | Where the data of birdokulo lives. Placeholder – the first release follows from… |
+| 2026-12-12 03:05:17 | [birdokulo-sources](https://crates.io/crates/birdokulo-sources) | 0.0.0 | 0 | The source modules of birdokulo: official house coordinates and OpenStreetMap i… |
+| 2026-12-12 03:05:18 | [birdokulo-service](https://crates.io/crates/birdokulo-service) | 0.0.0 | 0 | The service layer of birdokulo: every command and query, the one layer the inte… |
+| 2026-12-12 03:08:54 | [egui_rell](https://crates.io/crates/egui_rell) | 0.1.0 | 0 | XAML-like declarative element layout for egui |
+| 2026-12-12 03:10:15 | [bald-layout-insert-projection](https://crates.io/crates/bald-layout-insert-projection) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-12 03:11:23 | [birdokulo-http](https://crates.io/crates/birdokulo-http) | 0.0.0 | 0 | The open API of birdokulo: HTTP and JSON, described in OpenAPI, and the embedde… |
 
 ## Data source
 

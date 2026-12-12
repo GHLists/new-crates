@@ -1,0 +1,21 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T02:30:06.902265Z,bald-input-expansion-units,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T02:30:42.584551Z,gpui_dockspace,0.4.0,0,0,https://github.com/Latias94/dockspace,"Official GPUI 0.3 adapter for dockspace (zero-bloat pure GPUI docking, floating frames, and native multiview)"
+2026-12-12T02:38:01.979682Z,dprint-plugin-dlang,0.1.0,0,0,https://github.com/dprint/dprint-plugin-dlang,D formatter for dprint.
+2026-12-12T02:40:06.107167Z,bald-input-materialize,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T02:43:23.851124Z,cocoa-ui,0.0.0,0,0,https://github.com/water-rs/waterui,"A safe, idiomatic Rust API over AppKit and UIKit, built on objc2"
+2026-12-12T02:50:01.340369Z,bald-layout-bin-script,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T02:52:35.74574Z,mycel-kit-chat,0.1.0,0,0,https://github.com/atullal/mycel,Mycel chat kit: the messaging data model and its deterministic reducer
+2026-12-12T02:53:35.973171Z,scriber,0.17.0,0,0,https://github.com/utensils/scriber,Reusable library for indexing and querying local coding-agent sessions across 21 harnesses
+2026-12-12T02:53:54.215837Z,post-yaps,0.1.0,0,0,https://github.com/richawo/post-yaps,"Social media API for AI agents and developers: schedule and publish posts to TikTok, Instagram, LinkedIn, X (Twitter), YouTube, Facebook, Pinterest, Bluesky, Mastodon, Discord and Telegram. Rust SDK…"
+2026-12-12T02:54:04.236334Z,scriber-cli,0.17.0,0,0,https://github.com/utensils/scriber,"Query, search, and analyze agent coding sessions from the command line"
+2026-12-12T02:54:59.792657Z,tauri-plugin-polar-license,0.1.0,0,0,https://github.com/schwwaaa/floe,"Polar.sh license keys for Tauri v2 apps: one-time activation, offline-safe launch checks, self-service release and automatic recovery."
+2026-12-12T03:00:00.761533Z,bald-layout-default-queries,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T03:05:11.502521Z,birdokulo,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"Free, self-hosted geocoding – official address data and OpenStreetMap, in Rust. Placeholder – the first release follows from the repository."
+2026-12-12T03:05:14.251056Z,birdokulo-core,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"The domain of birdokulo: its types and rules, without I/O. Placeholder – the first release follows from the repository."
+2026-12-12T03:05:16.019078Z,birdokulo-store,0.0.0,0,0,https://github.com/birdokulo/birdokulo,Where the data of birdokulo lives. Placeholder – the first release follows from the repository.
+2026-12-12T03:05:17.355671Z,birdokulo-sources,0.0.0,0,0,https://github.com/birdokulo/birdokulo,The source modules of birdokulo: official house coordinates and OpenStreetMap into the intermediate format. Placeholder – the first release follows from the repository.
+2026-12-12T03:05:18.706559Z,birdokulo-service,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"The service layer of birdokulo: every command and query, the one layer the interfaces use. Placeholder – the first release follows from the repository."
+2026-12-12T03:08:54.028253Z,egui_rell,0.1.0,0,0,https://github.com/kannagi0303/egui_rell,XAML-like declarative element layout for egui
+2026-12-12T03:10:15.069529Z,bald-layout-insert-projection,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T03:11:23.473423Z,birdokulo-http,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"The open API of birdokulo: HTTP and JSON, described in OpenAPI, and the embedded web app. Placeholder – the first release follows from the repository."
