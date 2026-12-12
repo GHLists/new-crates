@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T17:21:19.311115Z,zup-archive,0.1.0,0,0,,"Read and write .zup archives: the content-deduplicated, dictionary-compressed archive format from embassy-rs/docserver, with a zip-like API"
+2026-12-12T17:24:42.310166Z,kernite-dense,0.10.0,0,0,https://github.com/fxeqxmulfx/kernite,"Dense products of tokens each alone on NVIDIA GPUs, the same bit for bit of any count of tokens, and the exact most likely token of a vocabulary head, which reads only the rows that may hold it"
+2026-12-12T17:26:19.560137Z,rcmg-collision,0.1.0,0,0,https://github.com/yszhao91/rcmg,RCMG 通用碰撞检测算法
+2026-12-12T17:28:56.944755Z,playnote,0.1.0,0,0,https://github.com/yingkitw/playnote,Extract melody from audio files and transcribe to jianpu (numbered notation)
+2026-12-12T17:29:28.585274Z,ull-lis2dw12,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 I2C driver for the ST LIS2DW12 accelerometer
+2026-12-12T17:29:32.972103Z,ull-max17048,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 I2C driver for Maxim MAX17048 single-cell fuel gauges
+2026-12-12T17:36:19.536885Z,rcmg-optim,0.1.0,0,0,https://github.com/yszhao91/rcmg,优化算法 - 非线性优化、方程求解、曲线拟合
+2026-12-12T17:36:47.400743Z,devsh,0.1.0,0,0,https://github.com/nexmentorg/devsh,"Devsh is a customizable, developer-friendly command-line shell written in Rust."
+2026-12-12T17:37:08.851493Z,appdist,0.1.0,0,0,https://atomgit.com/i18n-site/rs,appdist
+2026-12-12T17:39:24.733256Z,ull-max30101,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 I2C driver for the Maxim MAX30101 pulse oximeter and heart-rate sensor
+2026-12-12T17:39:58.914804Z,upgrade_self,0.1.0,0,0,https://atomgit.com/i18n-site/rs,upgrade_self
+2026-12-12T17:43:13.501165Z,hadronz,0.0.1,0,0,https://github.com/bayramkotan/hadronz,"Particle physics, CERN and the LHC: event generator, accelerator chain and Higgs pseudo-data (core of the hadronz app)"
+2026-12-12T17:45:48.69664Z,upgrade_meta,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Release archive metadata and mirror URL rendering for self-upgrade
+2026-12-12T17:46:21.158381Z,rcmg-constraints,0.1.0,0,0,https://github.com/yszhao91/rcmg,"Constraint system for RCMG (geometric, kinematic, contact constraints)"
+2026-12-12T17:48:02.562749Z,post-envelope,0.2.0,0,0,https://github.com/codeheadsystems/post,post: post-quantum envelope encryption (spec v0.2). Pre-1.0; do not protect real data.
+2026-12-12T17:48:04.291641Z,post-cli,0.2.0,0,0,https://github.com/codeheadsystems/post,"post: the command-line tool and upgrade runner for post, post-quantum envelope encryption (spec 0.2). Pre-1.0; do not protect real data."
+2026-12-12T17:50:42.216773Z,bluetape-rs-serialization,0.5.1,0,0,https://github.com/bluetape4k/bluetape-rs,Rust-native serialization contracts for bluetape-rs.
+2026-12-12T17:53:52.969354Z,bookinfo,1.0.0,0,0,https://github.com/tn3w/bookinfo,"Client for a free book API: books, authors, series and ISBNs"
+2026-12-12T17:54:09.207344Z,typecast-termbase-greyscript,0.1.1,0,0,https://github.com/ayecue/typeport,"GreyScript encoders and decoders of typecast's termbase codec for typedef unions, and the GreyScript termbase runtime"
+2026-12-12T17:54:15.245917Z,monitorio,3.2.0,0,0,https://github.com/cronitorio/cronitor-rust,"Official Rust SDK for Monitor.io: job monitoring, error tracking, telemetry pings and monitor configuration"
+2026-12-12T17:54:34.312516Z,mlkit-core,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,"Core traits, errors, schema-aware tabular types, and versioned artifact I/O for mlkit-rs"
+2026-12-12T17:54:34.668143Z,mlkit-derive,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,Derive macros for mlkit-rs: #[derive(ParamSpace)] typed hyperparameter grids and search spaces
+2026-12-12T17:54:35.42363Z,mlkit-ensemble,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,"Pure-Rust linear models, decision trees, random forest, gradient boosting, and histogram gradient boosting for mlkit-rs"
+2026-12-12T17:54:35.675267Z,mlkit-preprocessing,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,"Scalers, imputers, encoders, and feature selectors for mlkit-rs"
+2026-12-12T17:54:36.441843Z,mlkit-model-selection,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,"Cross-validation, metrics, grid / randomized / halving search, RFECV, and permutation importance for mlkit-rs"
+2026-12-12T17:55:20.85434Z,urc-span,0.1.0,0,0,https://github.com/iglsh/urc,"Source files, spans, interned symbols and diagnostics for urc"
+2026-12-12T17:55:24.177128Z,urc-syntax,0.1.0,0,0,https://github.com/iglsh/urc,"Lexer, syntax tree and parser for urc"
+2026-12-12T17:55:31.323619Z,urc-resolve,0.1.0,0,0,https://github.com/iglsh/urc,"Module loading, cfg, macro expansion and name resolution for urc"
+2026-12-12T17:55:35.836555Z,urc-hir,0.1.0,0,0,https://github.com/iglsh/urc,"The high-level IR of urc: lowered, desugared, names resolved"
+2026-12-12T17:55:41.344775Z,urc-ty,0.1.0,0,0,https://github.com/iglsh/urc,"Types, trait solving and type checking for urc"
+2026-12-12T17:56:18.19993Z,rcmg-curve,0.1.0,0,0,https://github.com/yszhao91/rcmg,曲线数学 - 贝塞尔、B 样条、NURBS
+2026-12-12T17:57:33.072623Z,urc-mir,0.1.0,0,0,https://github.com/iglsh/urc,"MIR, layouts and monomorphization for urc"
+2026-12-12T17:57:47.127856Z,algoritmz,0.0.1,0,0,https://github.com/bayramkotan/algoritmz,"Learn algorithms by watching them run: the 26 lessons of the algoritmz desktop app (sorting, searching, data structures, graphs, dynamic programming, recursion) with identical results, as a library a…"
+2026-12-12T17:58:24.399863Z,bald-pe-driver-lto-roots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T17:58:53.594533Z,ull-sht3x,0.1.0,0,0,https://github.com/ullnorse/ull-drivers-rs,no_std embedded-hal-async 1.0 I2C driver for Sensirion SHT3x-DIS humidity and temperature sensors
+2026-12-12T18:01:00.557636Z,bytesize-parser,0.0.0,0,0,,Temporary reservation for this crate name.
+2026-12-12T18:01:22.882663Z,tee-signer,0.1.0,0,0,https://github.com/postcryptum-research/tee-signer,"tee-signer trusted core: PSBT classification, mandate (policy) engine, canonical encodings, receipts — no_std, pure, host-testable"
+2026-12-12T18:02:32.226211Z,runi-toml,0.1.0,0,0,https://github.com/org-runink/barn,"A strict TOML v1.0.0 reader: the document as values, with the line and column of every problem, std only."
+2026-12-12T18:02:37.827837Z,runi-tree,0.1.0,0,0,https://github.com/org-runink/barn,"Subtree sums, maxima and top-k over a hierarchy, kept current as single nodes change, std only."
+2026-12-12T18:03:25.827154Z,runi-barn-opensearch,0.1.1,0,0,https://github.com/org-runink/barn,"Index a Barn table's change feed into OpenSearch through the _bulk API: idempotent replays, partial-failure reports, retry with backoff."
+2026-12-12T18:03:33.885576Z,runi-barn-otel,0.1.1,0,0,https://github.com/org-runink/barn,"OpenTelemetry traces and metrics for Barn: a Store wrapper counting and timing every object-store call and every lost commit race, plus table-operation spans."
+2026-12-12T18:04:12.313623Z,duplex-test-support,0.1.1,0,0,https://github.com/ayecue/typeport,"Test helpers for duplex: an in-memory driver, a manual clock and scheduler, a frame codec, generated-file checks and the fixture protocols"
+2026-12-12T18:04:35.17245Z,phonekit,0.1.0,0,0,https://github.com/89jobrien/phonekit,"Termux phone toolkit: tailnet status page, photo watcher, location and gallery server for Android"
+2026-12-12T18:04:36.882193Z,phonekit-mac,0.1.0,0,0,https://github.com/89jobrien/phonekit,"macOS companion for phonekit: doctor, tunnel supervisor, thumbnail pre-generation, deploy/smoke/check"
+2026-12-12T18:04:37.816726Z,waraqa,0.1.0,0,0,https://github.com/ieasybooks/waraqa-rs,"Fast, offline Arabic OCR for modern and classical (turath) printed books on CPU via ONNX Runtime."
+2026-12-12T18:04:53.539155Z,waraqa-cli,0.1.0,0,0,https://github.com/ieasybooks/waraqa-rs,"Fast, offline Arabic OCR for modern and classical (turath) printed books on CPU."
+2026-12-12T18:05:42.658273Z,laravel-tenantry-macros,0.3.0,0,0,https://github.com/redhaven-rs/laravel-tenantry,"Internal to laravel-tenantry, and not for direct use: the attributes of tenant models, `#[tenant_model]` and `#[hooks]`."
+2026-12-12T18:06:17.502822Z,rcmg-robot,0.1.0,0,0,https://github.com/yszhao91/rcmg,RCMG 机器人运动学与控制算法
+2026-12-12T18:07:28.045438Z,hyprlift,0.1.0,0,0,https://github.com/iglsh/urc,"Bounded, function-local optimization for urc's direct native backend"
+2026-12-12T18:07:40.180395Z,mlkit-pipeline,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,Composable static and dynamic ML pipelines and mixed-type ColumnTransformer for mlkit-rs
+2026-12-12T18:07:53.632833Z,torquez,0.0.1,0,0,https://github.com/bayramkotan/torquez,torquez engine model in Rust: four-stroke cycle and full-load torque/power curves (the full desktop app is on PyPI: pip install torquez)
+2026-12-12T18:08:11.959064Z,typeport-generator-greyscript,0.1.1,0,0,https://github.com/ayecue/typeport,The GreyScript language of typeport's code generation: the termbase encoders and decoders of schema unions
+2026-12-12T18:15:34.593342Z,cloakdb,0.8.1,0,0,https://github.com/onerkoray/cloakdb,"Policy-driven database masking, subsetting and audit reports for test environments"
+2026-12-12T18:15:49.63651Z,vinex,0.1.0-alpha.1,0,0,https://github.com/vinexhq/vinex,"Plain-text reactive calculations that humans and LLMs can read, write and trust"
+2026-12-12T18:16:18.864033Z,rcmg-ffi,0.1.0,0,0,https://github.com/yszhao91/rcmg,外部语言绑定 - C/Python/JavaScript FFI
+2026-12-12T18:16:46.116086Z,kuickklust,0.1.0,0,0,https://github.com/mauricebarrett/kuickklust,Fast reference-free clustering and consensus calling for long-read 16S rRNA amplicon data
+2026-12-12T18:16:58.775242Z,gridoxide-cli,0.7.0,0,0,https://github.com/m-mirz/gridoxide,"gridox: the gridoxide command line — power flow, state estimation, short circuit, OPF, security analysis and RAO"
+2026-12-12T18:17:09.631672Z,roll-core,0.1.0,0,0,https://github.com/volnuttz/roll,"Dice-expression parsing, rolling and probability for tabletop RPGs (no_std, the library behind rollcli)"
+2026-12-12T18:17:11.641282Z,pearl-gwt-macros,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-gwt,The `gwt!` macro: a story named by its own Given-When-Then clauses.
+2026-12-12T18:17:27.731737Z,pearl-gwt,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-gwt,"Stories in Given-When-Then clauses, with their side effects in a room."
+2026-12-12T18:17:29.75742Z,urc-codegen,0.1.0,0,0,https://github.com/iglsh/urc,"Machine code generation for urc: x86-64 from MIR, ELF objects, linking"
+2026-12-12T18:17:38.231958Z,pearl-text,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-text,"The text a human edits -- characters, a caret, and the words an editor speaks"
+2026-12-12T18:17:48.653Z,mlkit-adapters,1.0.1,0,0,https://github.com/Leon24k/mlkit-rs,"Optional linfa, Arrow, Polars, and Perpetual adapters for mlkit-rs"
+2026-12-12T18:17:53.21409Z,dtective,0.1.0,0,0,https://github.com/arifbalik/dtective,Devicetree tools
+2026-12-12T18:17:54.285522Z,pearl-vim,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-vim,"Vim's modal text-editing keys as a state machine, with tables the host can rewrite"
+2026-12-12T18:18:07.499834Z,pearl-emacs,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-emacs,"Emacs's text-editing keys as a state machine, with a table the host can rewrite"
+2026-12-12T18:19:23.06585Z,yarn-native,0.1.0,0,0,https://github.com/Kimahriman/hdfs-native,Native YARN client foundations for Rust
+2026-12-12T18:19:25.037611Z,atlas-monkey,0.1.0,0,0,,"One ops-console theme, dark and light, as feature-gated CSS, JS and tokens: runtime assets only"
+2026-12-12T18:20:31.494393Z,portway-core,0.7.1,0,0,https://github.com/rath/portway,Embeddable compression-first HTTP forwarding and receiving
+2026-12-12T18:20:34.7661Z,portway,0.7.1,0,0,https://github.com/rath/portway,"A compression-first HTTP forwarder for LLM agents: with a cooperating receiver, each turn uploads only what changed"
