@@ -1,0 +1,29 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T01:22:45.842229Z,giap,0.1.0,0,0,https://github.com/mauphuong/giap,"Giáp: a post-quantum, leak-resistant VPN in Rust (placeholder, work in progress)"
+2026-12-12T01:23:02.47056Z,wc-api,0.4.0,0,0,https://gitlab.slant.tech/open-source/warecache/wc-api,Client library for warecache
+2026-12-12T01:35:49.5352Z,bald-elf-incr-endbr-codec,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:36:05.476837Z,bald-elf-replace-valid,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:40:03.149399Z,bald-fast-relink-probe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:41:29.953131Z,durer,0.1.0,0,0,https://github.com/david-engelmann/durer,"Core Ring-0 protocol, Ed25519 dual-witness verification, and RFC-6962 BLAKE3 Merkle ledger for Dürer RSI"
+2026-12-12T01:41:57.790515Z,durer-commitd,0.1.0,0,0,https://github.com/david-engelmann/durer,Immutable Ring-0 commit supervisor and transactional vLLM weight-sync daemon for Dürer RSI
+2026-12-12T01:42:04.170531Z,durer-sandbox,0.1.0,0,0,https://github.com/david-engelmann/durer,"Fail-closed Ring-0 confinement runner (Landlock ABI >=4, seccomp-bpf, cgroups v2, bwrap/Firecracker)"
+2026-12-12T01:45:14.178594Z,laravel-rust-config-validator-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-config-validator,"Rust port of ashallendesign/laravel-config-validator: framework-free config ruleset builder and validator. Community package, not affiliated with Laravel."
+2026-12-12T01:45:17.629689Z,laravel-rust-config-validator,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-config-validator,"Rust port of ashallendesign/laravel-config-validator: validate application configuration at boot or via config:validate. Community package, not affiliated with Laravel."
+2026-12-12T01:48:57.171802Z,kiekin,0.1.0,0,0,https://github.com/javaLux/kiekin,"Terminal file viewer with preview, editor, bookmarks and history"
+2026-12-12T01:50:16.901783Z,bald-gc-start-stop,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T01:57:37.665573Z,exifkit,0.1.0,0,0,https://github.com/martsokha/exifkit,"Read, edit and write Exif metadata in JPEG, TIFF, PNG, WebP, HEIF/AVIF and JPEG XL, and read it from Canon CR3."
+2026-12-12T01:58:26.481435Z,techseq,0.1.0,0,0,https://github.com/h-alice/techseq,"TechSeq is a library for sequence analyzing tasks, especially for time series and technical analysis."
+2026-12-12T02:00:00.325451Z,bald-gc-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T02:02:05.64515Z,ala-macro-tokens,0.1.2,0,0,https://tangled.org/beeauvin.com/ala,The token reader of à la's macros. Not for programs: use ala-graph or ala.
+2026-12-12T02:08:00.235043Z,langchainx,0.4.6,0,0,https://github.com/89jobrien/langchainx,LangChain for Rust - langchainx fork with typed errors and e2e test suite
+2026-12-12T02:10:10.870499Z,bald-gc-unwind,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-12T02:12:21.110316Z,mycel-crypto,0.1.0,0,0,https://github.com/atullal/mycel,"Mycel cryptographic primitives: thin wrappers over vetted crates (Ed25519, HPKE, XChaCha20-Poly1305, BLAKE3)"
+2026-12-12T02:12:49.767227Z,mjpeg-vision,0.1.0,0,0,https://github.com/sunsided/mjpeg-vision,"Motion detection and vision on Motion JPEG without decoding pixels: no_std, no heap, integers only. Reads the DCT coefficients a camera already computed"
+2026-12-12T02:12:51.326876Z,mycel-rules-abi,0.1.0,0,0,https://github.com/atullal/mycel,Shared no_std ABI types between the Mycel rules host (mycel-rules) and wasm guests.
+2026-12-12T02:13:27.976078Z,mycel-rules,0.1.0,0,0,https://github.com/atullal/mycel,"L4 rules runtime: deterministic, fuel-metered execution of wasm rules bundles."
+2026-12-12T02:13:42.410494Z,mycel-trust,0.1.0,0,0,https://github.com/atullal/mycel,"Mycel trust layer: Spaces as DAGs of signed membership ops, resolved deterministically"
+2026-12-12T02:14:07.822248Z,gpuviewer-ipc,0.3.0,0,0,https://github.com/singhpratech/gpuviewer,"The local, per-user tray<->window contract shared by gpuviewer-tray and gpuviewer-gui: endpoint and lock naming, the private state directory, peer/owner checks, the hello handshake"
+2026-12-12T02:14:24.116332Z,mycel-sync,0.1.0,0,0,https://github.com/atullal/mycel,"Mycel data and sync: signed, encrypted envelopes materialized into Automerge Docs and Feeds"
+2026-12-12T02:15:29.341148Z,gpuviewer-gui,0.3.0,0,0,https://github.com/singhpratech/gpuviewer,"gpuviewer desktop app — the GPU task manager that remembers: live dashboard, timeline, replay and per-process records"
+2026-12-12T02:15:44.751245Z,gpuviewer-tray,0.3.0,0,0,https://github.com/singhpratech/gpuviewer,gpuviewer in the system tray: keeps recording GPU history after every window is closed
+2026-12-12T02:20:06.11729Z,bald-icf-refine,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
