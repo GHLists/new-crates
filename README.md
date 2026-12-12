@@ -8,59 +8,59 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:19 UTC
+## Latest list — 2026-12-12 13:20 UTC
 
-New crates published between 2026-12-12 11:18 UTC and 2026-12-12 12:19 UTC.
+New crates published between 2026-12-12 12:19 UTC and 2026-12-12 13:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-12T12-19-46-680576Z.csv)
+[Full CSV](data/new-crates-2026-12-12T13-20-34-311216Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-12 11:19:58 | [wind-hysteria2](https://crates.io/crates/wind-hysteria2) | 0.2.1 | 0 | Hysteria 2 client outbound for Wind |
-| 2026-12-12 11:21:08 | [typeport-generator-cs](https://crates.io/crates/typeport-generator-cs) | 0.1.0 | 0 | The C# language of typeport's code generation: schema files with their codecs a… |
-| 2026-12-12 11:25:35 | [vtop2](https://crates.io/crates/vtop2) | 0.1.7 | 0 | Graphical activity monitor for the terminal, inspired by vtop |
-| 2026-12-12 11:28:40 | [product-os-code-fixer](https://crates.io/crates/product-os-code-fixer) | 0.0.1 | 0 | CLI to scan Rust crates for stubs and code-quality findings; report or suggest… |
-| 2026-12-12 11:31:35 | [typeport-generator-rs](https://crates.io/crates/typeport-generator-rs) | 0.1.0 | 0 | The Rust language of typeport's code generation: one module file per schema or… |
-| 2026-12-12 11:33:10 | [csv-cleaner-lite](https://crates.io/crates/csv-cleaner-lite) | 0.1.0 | 0 | Free lite CSV cleaner CLI: trims cells, drops empty rows, dedupes rows (free ti… |
-| 2026-12-12 11:34:44 | [mock-oidc-provider](https://crates.io/crates/mock-oidc-provider) | 0.1.1 | 0 | Stateless mock OpenID Connect provider for tests (TEST ONLY) |
-| 2026-12-12 11:38:25 | [orono-tiny](https://crates.io/crates/orono-tiny) | 0.1.1 | 0 | Independent Rust crate implementation of Orono Tiny Japanese vertical/horizonta… |
-| 2026-12-12 11:41:09 | [typeport-generator-ts](https://crates.io/crates/typeport-generator-ts) | 0.1.0 | 0 | The TypeScript language of typeport's code generation: schema modules with thei… |
-| 2026-12-12 11:41:19 | [deadwood4rust-core](https://crates.io/crates/deadwood4rust-core) | 0.0.1 | 0 | The judgement behind cargo-deadwood4rust: which public functions of a Rust work… |
-| 2026-12-12 11:41:22 | [cargo-deadwood4rust](https://crates.io/crates/cargo-deadwood4rust) | 0.0.1 | 0 | A cargo subcommand that finds the deadwood in a Rust workspace: public function… |
-| 2026-12-12 11:47:45 | [asof-contract](https://crates.io/crates/asof-contract) | 0.4.0 | 0 | Test effective-dated rules and retroactive changes in CI |
-| 2026-12-12 11:48:50 | [blastmap-core](https://crates.io/crates/blastmap-core) | 0.1.0 | 0 | Data model, provider catalogue, classification and blast-radius analysis for bl… |
-| 2026-12-12 11:49:58 | [blastmap-collect](https://crates.io/crates/blastmap-collect) | 0.1.0 | 0 | Network measurement for blastmap: DNS over HTTPS, IP-to-AS lookup and TLS issue… |
-| 2026-12-12 11:50:09 | [wordtrail-core](https://crates.io/crates/wordtrail-core) | 0.1.0 | 0 | Etymology relations from Wiktionary (wiktextract) entries: template parsing, te… |
-| 2026-12-12 11:50:32 | [blastmap](https://crates.io/crates/blastmap) | 0.1.0 | 0 | Measure which DNS, CDN, hosting and certificate providers the web depends on, a… |
-| 2026-12-12 11:51:30 | [typeport-cli](https://crates.io/crates/typeport-cli) | 0.1.0 | 0 | The `typeport` command, which records the versions of schema and protocol model… |
-| 2026-12-12 11:57:08 | [ala-arc](https://crates.io/crates/ala-arc) | 0.1.4 | 0 | A value lent to a fixed number of listeners, dropped when the last gives its sh… |
-| 2026-12-12 11:59:34 | [janusboot](https://crates.io/crates/janusboot) | 0.1.0 | 0 | Command-line tool (installs as `janus`) that builds one bootable medium for amd… |
-| 2026-12-12 12:00:17 | [wordtrail-store](https://crates.io/crates/wordtrail-store) | 0.1.0 | 0 | Builds and queries the wordtrail etymology graph in SQLite |
-| 2026-12-12 12:00:50 | [tui-aria](https://crates.io/crates/tui-aria) | 0.1.0 | 0 | Screen-reader accessibility for ratatui apps: labels, accessible widgets, and a… |
-| 2026-12-12 12:03:27 | [noctua-design-fonts](https://crates.io/crates/noctua-design-fonts) | 0.4.0 | 0 | The typefaces the Noctua design system's stylesheet asks for: the Latin faces,… |
-| 2026-12-12 12:03:41 | [noctua-design-fonts-jp](https://crates.io/crates/noctua-design-fonts-jp) | 0.4.0 | 0 | Noto Sans JP for the Noctua design system, cut into slices by unicode-range, em… |
-| 2026-12-12 12:03:56 | [noctua-design-fonts-kr](https://crates.io/crates/noctua-design-fonts-kr) | 0.4.0 | 0 | Noto Sans KR for the Noctua design system, cut into slices by unicode-range, em… |
-| 2026-12-12 12:04:03 | [mcp-reaper-core](https://crates.io/crates/mcp-reaper-core) | 0.1.0 | 0 | Zero-leak cross-platform Stdio MCP process supervisor, orphan reaper, and conne… |
-| 2026-12-12 12:04:09 | [noctua-design-fonts-sc](https://crates.io/crates/noctua-design-fonts-sc) | 0.4.0 | 0 | Noto Sans SC for the Noctua design system, cut into slices by unicode-range, em… |
-| 2026-12-12 12:04:11 | [portche](https://crates.io/crates/portche) | 0.1.0 | 0 | A Rust WebRTC and RTP media transport stack (RTP, RTCP, ICE, STUN, TURN, DTLS,… |
-| 2026-12-12 12:05:15 | [wordtrail](https://crates.io/crates/wordtrail) | 0.1.0 | 0 | Trace where words come from: a living etymology graph built from Wiktionary |
-| 2026-12-12 12:07:50 | [duckdb-cli-wrapper](https://crates.io/crates/duckdb-cli-wrapper) | 0.1.0 | 0 | Managed Rust session wrapper around an installed DuckDB CLI binary. |
-| 2026-12-12 12:07:51 | [duckdb-objclient](https://crates.io/crates/duckdb-objclient) | 0.1.0 | 0 | DuckDB Quack remote client library and CLI for duckdb-objserver. |
-| 2026-12-12 12:07:53 | [duckdb-objserver](https://crates.io/crates/duckdb-objserver) | 0.1.0 | 0 | Single-pod Kubernetes DuckDB server backed by duckdb_object_storage and quack. |
-| 2026-12-12 12:12:21 | [malh-mcp-cli](https://crates.io/crates/malh-mcp-cli) | 0.2.0 | 0 | Declarative MCP server manager (mcp-cli.toml) across coding-agent clients with… |
-| 2026-12-12 12:13:17 | [mulciber-record](https://crates.io/crates/mulciber-record) | 0.1.0 | 0 | Stepped and real-time video recording of game frames and audio through FFmpeg |
-| 2026-12-12 12:15:12 | [stunt-mask](https://crates.io/crates/stunt-mask) | 0.6.0 | 0 | Deterministic, format-preserving masking for Stunt |
-| 2026-12-12 12:15:14 | [review-loop](https://crates.io/crates/review-loop) | 0.0.0 | 0 | Work through the findings of AI review bots on pull requests (placeholder, firs… |
-| 2026-12-12 12:15:35 | [thermo-physics](https://crates.io/crates/thermo-physics) | 3.9.0 | 0 | Zero-dependency physical units, semiconductor physics, PDN/cooling, and hardwar… |
-| 2026-12-12 12:15:38 | [thermo-sim](https://crates.io/crates/thermo-sim) | 3.9.0 | 0 | Zero-dependency hardware-security, TVLA/CPA/SCA trace audit, multi-chiplet LLM,… |
-| 2026-12-12 12:15:40 | [thermo-formal](https://crates.io/crates/thermo-formal) | 3.9.0 | 0 | Zero-dependency Multi-PDK glitch-extended probing verifier (5nm/Sky130/IHP/ASAP… |
-| 2026-12-12 12:15:42 | [thermo-cli](https://crates.io/crates/thermo-cli) | 3.9.0 | 0 | Zero-dependency CLI for thermo_sim Multi-PDK glitch probing, VCD/oscilloscope T… |
-| 2026-12-12 12:15:44 | [hotpot](https://crates.io/crates/hotpot) | 0.0.0 | 0 | Placeholder for hotpot, a private peer-to-peer file sharing tool for groups. In… |
-| 2026-12-12 12:17:46 | [rustcanvas-motion](https://crates.io/crates/rustcanvas-motion) | 0.1.0 | 0 | Springs, easing curves and timed tweens as pure functions of a millisecond cloc… |
-| 2026-12-12 12:18:49 | [hotpot-core](https://crates.io/crates/hotpot-core) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
-| 2026-12-12 12:18:55 | [hotpot-wire](https://crates.io/crates/hotpot-wire) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
-| 2026-12-12 12:19:00 | [hotpot-api](https://crates.io/crates/hotpot-api) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
-| 2026-12-12 12:19:05 | [hotpot-engine](https://crates.io/crates/hotpot-engine) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
+| 2026-12-12 12:21:50 | [hekma-host](https://crates.io/crates/hekma-host) | 0.1.0 | 0 | Hekma long-running Service Host; drives the engine as a supervised, signal-awar… |
+| 2026-12-12 12:24:41 | [malh-skills-cli](https://crates.io/crates/malh-skills-cli) | 0.2.0 | 0 | Declarative agent skill installer (.agents/store/<reponame>/<skill> -> .agents/… |
+| 2026-12-12 12:25:14 | [stunt-core](https://crates.io/crates/stunt-core) | 0.6.0 | 0 | Configuration model for Stunt: roots, references and masking rules |
+| 2026-12-12 12:25:27 | [laravel-rust-mail-css-inliner-core](https://crates.io/crates/laravel-rust-mail-css-inliner-core) | 0.1.0 | 0 | Rust port of fedeisas/laravel-mail-css-inliner: framework-free HTML email CSS i… |
+| 2026-12-12 12:25:30 | [laravel-rust-mail-css-inliner](https://crates.io/crates/laravel-rust-mail-css-inliner) | 0.1.0 | 0 | Rust port of fedeisas/laravel-mail-css-inliner: inline CSS from style blocks an… |
+| 2026-12-12 12:26:52 | [reman-es-core](https://crates.io/crates/reman-es-core) | 0.1.0 | 0 | The traits of an ecosystem: package discovery, versioning and task defaults, wi… |
+| 2026-12-12 12:26:53 | [reman-host-core](https://crates.io/crates/reman-host-core) | 0.1.0 | 0 | The trait of a host publishing releases, and a host in memory for tests |
+| 2026-12-12 12:26:53 | [reman-vcs-core](https://crates.io/crates/reman-vcs-core) | 0.1.0 | 0 | The trait of version control, and version control in memory for tests |
+| 2026-12-12 12:29:21 | [hotpot-tui](https://crates.io/crates/hotpot-tui) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
+| 2026-12-12 12:29:44 | [typst-lens](https://crates.io/crates/typst-lens) | 0.1.0 | 0 | Deterministic layout preflight linter for Typst documents |
+| 2026-12-12 12:31:23 | [reman-es-dotnet](https://crates.io/crates/reman-es-dotnet) | 0.1.0 | 0 | .NET ecosystem: folders of MSBuild projects as packages, their versions, folder… |
+| 2026-12-12 12:32:20 | [cadmpeg-codec-xt](https://crates.io/crates/cadmpeg-codec-xt) | 0.7.5 | 0 | Decode and write standalone Parasolid transmit files (.x_b). |
+| 2026-12-12 12:33:44 | [cedulon-verify](https://crates.io/crates/cedulon-verify) | 0.1.0 | 0 | Independent verifiers for Cedulon spend receipts, epoch checkpoints and hybrid-… |
+| 2026-12-12 12:35:13 | [stunt-subset](https://crates.io/crates/stunt-subset) | 0.6.0 | 0 | Referentially complete, masked database subsets for Stunt |
+| 2026-12-12 12:38:28 | [spottor](https://crates.io/crates/spottor) | 0.1.0 | 0 | Keeps a software spec in a controlled language beside the code, checks it, and… |
+| 2026-12-12 12:39:36 | [hotpot-sim](https://crates.io/crates/hotpot-sim) | 0.0.0 | 0 | Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for… |
+| 2026-12-12 12:41:40 | [reman-es-rust](https://crates.io/crates/reman-es-rust) | 0.1.0 | 0 | The Rust ecosystem: Cargo.toml packages, their versions, references through .ca… |
+| 2026-12-12 12:43:27 | [alacer-editor](https://crates.io/crates/alacer-editor) | 0.1.0 | 0 | Host-agnostic text editor kernel: buffer, selection, grapheme motion, vim sessi… |
+| 2026-12-12 12:45:16 | [stunt-cert](https://crates.io/crates/stunt-cert) | 0.6.0 | 0 | Proof certificate for Stunt copies: integrity, leaks, unmasked personal data, k… |
+| 2026-12-12 12:47:52 | [reallyme-mcp-kit](https://crates.io/crates/reallyme-mcp-kit) | 0.5.3 | 0 | Streamable HTTP transport for Model Context Protocol endpoints |
+| 2026-12-12 12:47:55 | [lcs-core](https://crates.io/crates/lcs-core) | 0.3.0 | 0 | Canonical course schedule intermediate representation for LibCourseSchedule |
+| 2026-12-12 12:47:57 | [lcs-codec-classisland](https://crates.io/crates/lcs-codec-classisland) | 0.3.0 | 0 | LibCourseSchedule classisland codec |
+| 2026-12-12 12:47:58 | [lcs-codec-classwidgets](https://crates.io/crates/lcs-codec-classwidgets) | 0.3.0 | 0 | LibCourseSchedule classwidgets codec |
+| 2026-12-12 12:47:59 | [lcs-codec-cses](https://crates.io/crates/lcs-codec-cses) | 0.3.0 | 0 | LibCourseSchedule cses codec |
+| 2026-12-12 12:48:01 | [lcs-codec-ics](https://crates.io/crates/lcs-codec-ics) | 0.3.0 | 0 | LibCourseSchedule ics codec |
+| 2026-12-12 12:51:03 | [diving-model](https://crates.io/crates/diving-model) | 0.14.0 | 0 | Pure, wasm32-compatible data models, diffing, recommendations, and Markdown ren… |
+| 2026-12-12 12:51:18 | [reman-es-typescript](https://crates.io/crates/reman-es-typescript) | 0.1.0 | 0 | The TypeScript ecosystem: package.json packages, their versions and the default… |
+| 2026-12-12 12:52:28 | [huemn](https://crates.io/crates/huemn) | 0.1.0 | 0 | Async Rust client for the Huemn face detection, comparison and collection searc… |
+| 2026-12-12 12:55:18 | [alacer-highlight](https://crates.io/crates/alacer-highlight) | 0.1.0 | 0 | Syntax highlighting by byte range, with syntect and optional tree-sitter engines |
+| 2026-12-12 12:55:36 | [stunt-cli](https://crates.io/crates/stunt-cli) | 0.6.0 | 0 | Stunt: production-shaped data, without production data |
+| 2026-12-12 12:58:14 | [lcs-codec-nexio](https://crates.io/crates/lcs-codec-nexio) | 0.3.0 | 0 | LibCourseSchedule nexio codec |
+| 2026-12-12 13:01:05 | [tanzanite-cargo](https://crates.io/crates/tanzanite-cargo) | 0.1.0 | 0 | Cargo workspace discovery, binary selection, and builds for Tanzanite |
+| 2026-12-12 13:01:06 | [tanzanite-core](https://crates.io/crates/tanzanite-core) | 0.1.0 | 0 | Resource models, endpoints, and session types for Tanzanite |
+| 2026-12-12 13:01:08 | [tanzanite-cli](https://crates.io/crates/tanzanite-cli) | 0.1.0 | 0 | Run a Tanzanite AppHost, inspect local services, and stream their logs |
+| 2026-12-12 13:01:09 | [tanzanite-dcp](https://crates.io/crates/tanzanite-dcp) | 0.1.0 | 0 | Microsoft Developer Control Plane client and session management for Tanzanite |
+| 2026-12-12 13:01:10 | [tanzanite-apphost](https://crates.io/crates/tanzanite-apphost) | 0.1.0 | 0 | Rust SDK for defining and running local processes and containers in a Tanzanite… |
+| 2026-12-12 13:01:13 | [ironside](https://crates.io/crates/ironside) | 0.0.1 | 0 | Ironside UI framework — Rust-first cross-platform UI (name reservation) |
+| 2026-12-12 13:01:20 | [reman-host-github](https://crates.io/crates/reman-host-github) | 0.1.0 | 0 | GitHub releases, through octocrab |
+| 2026-12-12 13:02:24 | [xeps3d](https://crates.io/crates/xeps3d) | 0.1.0 | 0 | xeps3D — 依赖 xeps 的极简 3D 扩展：软件光栅 + 场景图 + 相机 + 碰撞 |
+| 2026-12-12 13:06:34 | [diving-ui](https://crates.io/crates/diving-ui) | 0.14.0 | 0 | Unified Native Shell (NSH) UI library for Diving Desktop, Web, and TUI. |
+| 2026-12-12 13:08:19 | [lcs-codec-shiguang](https://crates.io/crates/lcs-codec-shiguang) | 0.3.0 | 0 | LibCourseSchedule shiguang codec |
+| 2026-12-12 13:11:17 | [tanzanite-rust](https://crates.io/crates/tanzanite-rust) | 0.1.0 | 0 | Build and run Rust services from Cargo projects in a Tanzanite AppHost |
+| 2026-12-12 13:11:33 | [reman-pm-core](https://crates.io/crates/reman-pm-core) | 0.1.0 | 0 | The traits of a package manager: workspaces, lock files, registry versions and… |
+| 2026-12-12 13:18:23 | [lcs-codec-hyperschedule](https://crates.io/crates/lcs-codec-hyperschedule) | 0.3.0 | 0 | LibCourseSchedule hyperschedule codec |
+| 2026-12-12 13:18:53 | [pqtandem](https://crates.io/crates/pqtandem) | 0.2.0 | 0 | Catalog post-quantum algorithms and test signature and KEM interoperability wit… |
 
 ## Data source
 

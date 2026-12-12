@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T12:21:50.611468Z,hekma-host,0.1.0,0,0,https://github.com/Ktesio/hekma,"Hekma long-running Service Host; drives the engine as a supervised, signal-aware service"
+2026-12-12T12:24:41.502715Z,malh-skills-cli,0.2.0,0,0,https://github.com/malh/skills-cli,Declarative agent skill installer (.agents/store/<reponame>/<skill> -> .agents/skills) with interactive TUI and optional mise integration
+2026-12-12T12:25:14.224292Z,stunt-core,0.6.0,0,0,https://github.com/onerkoray/stuntdb,"Configuration model for Stunt: roots, references and masking rules"
+2026-12-12T12:25:27.551481Z,laravel-rust-mail-css-inliner-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-mail-css-inliner,"Rust port of fedeisas/laravel-mail-css-inliner: framework-free HTML email CSS inliner core. Community package, not affiliated with Laravel."
+2026-12-12T12:25:30.497225Z,laravel-rust-mail-css-inliner,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-mail-css-inliner,"Rust port of fedeisas/laravel-mail-css-inliner: inline CSS from style blocks and stylesheets into HTML emails for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-12T12:26:52.740417Z,reman-es-core,0.1.0,0,0,https://github.com/ayecue/reman,"The traits of an ecosystem: package discovery, versioning and task defaults, with the package model"
+2026-12-12T12:26:53.320316Z,reman-host-core,0.1.0,0,0,https://github.com/ayecue/reman,"The trait of a host publishing releases, and a host in memory for tests"
+2026-12-12T12:26:53.663738Z,reman-vcs-core,0.1.0,0,0,https://github.com/ayecue/reman,"The trait of version control, and version control in memory for tests"
+2026-12-12T12:29:21.410558Z,hotpot-tui,0.0.0,0,0,,"Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for groups. In development; nothing to use here yet."
+2026-12-12T12:29:44.511865Z,typst-lens,0.1.0,0,0,https://github.com/juvenile454/typst-lens,Deterministic layout preflight linter for Typst documents
+2026-12-12T12:31:23.72994Z,reman-es-dotnet,0.1.0,0,0,https://github.com/ayecue/reman,".NET ecosystem: folders of MSBuild projects as packages, their versions, folder properties and the default tasks"
+2026-12-12T12:32:20.549854Z,cadmpeg-codec-xt,0.7.5,0,0,https://github.com/cadmpeg/cadmpeg,Decode and write standalone Parasolid transmit files (.x_b).
+2026-12-12T12:33:44.312693Z,cedulon-verify,0.1.0,0,0,https://github.com/dogrucanemek-alt/cedulon-verifiers,"Independent verifiers for Cedulon spend receipts, epoch checkpoints and hybrid-signed spend receipts."
+2026-12-12T12:35:13.753127Z,stunt-subset,0.6.0,0,0,https://github.com/onerkoray/stuntdb,"Referentially complete, masked database subsets for Stunt"
+2026-12-12T12:38:28.088157Z,spottor,0.1.0,0,0,https://github.com/nikessel/spottor,"Keeps a software spec in a controlled language beside the code, checks it, and anchors each requirement to the code and tests that carry it out."
+2026-12-12T12:39:36.819052Z,hotpot-sim,0.0.0,0,0,,"Placeholder for a part of hotpot, a private peer-to-peer file sharing tool for groups. In development; nothing to use here yet."
+2026-12-12T12:41:40.384163Z,reman-es-rust,0.1.0,0,0,https://github.com/ayecue/reman,"The Rust ecosystem: Cargo.toml packages, their versions, references through .cargo/config.toml variables and Rust's default tasks"
+2026-12-12T12:43:27.539576Z,alacer-editor,0.1.0,0,0,https://github.com/beyondlex/alacer,"Host-agnostic text editor kernel: buffer, selection, grapheme motion, vim session and highlight spans"
+2026-12-12T12:45:16.842562Z,stunt-cert,0.6.0,0,0,https://github.com/onerkoray/stuntdb,"Proof certificate for Stunt copies: integrity, leaks, unmasked personal data, k-anonymity, formats, drift"
+2026-12-12T12:47:52.24552Z,reallyme-mcp-kit,0.5.3,0,0,https://github.com/reallyme/platform,Streamable HTTP transport for Model Context Protocol endpoints
+2026-12-12T12:47:55.578523Z,lcs-core,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,Canonical course schedule intermediate representation for LibCourseSchedule
+2026-12-12T12:47:57.702625Z,lcs-codec-classisland,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule classisland codec
+2026-12-12T12:47:58.48635Z,lcs-codec-classwidgets,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule classwidgets codec
+2026-12-12T12:47:59.741423Z,lcs-codec-cses,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule cses codec
+2026-12-12T12:48:01.021384Z,lcs-codec-ics,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule ics codec
+2026-12-12T12:51:03.244279Z,diving-model,0.14.0,0,0,https://github.com/vicanso/diving-rs,"Pure, wasm32-compatible data models, diffing, recommendations, and Markdown rendering for diving-rs."
+2026-12-12T12:51:18.802702Z,reman-es-typescript,0.1.0,0,0,https://github.com/ayecue/reman,"The TypeScript ecosystem: package.json packages, their versions and the default package scripts"
+2026-12-12T12:52:28.076722Z,huemn,0.1.0,0,0,,"Async Rust client for the Huemn face detection, comparison and collection search API."
+2026-12-12T12:55:18.322793Z,alacer-highlight,0.1.0,0,0,https://github.com/beyondlex/alacer,"Syntax highlighting by byte range, with syntect and optional tree-sitter engines"
+2026-12-12T12:55:36.366458Z,stunt-cli,0.6.0,0,0,https://github.com/onerkoray/stuntdb,"Stunt: production-shaped data, without production data"
+2026-12-12T12:58:14.692998Z,lcs-codec-nexio,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule nexio codec
+2026-12-12T13:01:05.136605Z,tanzanite-cargo,0.1.0,0,0,https://github.com/Kayuse88/Tanzanite,"Cargo workspace discovery, binary selection, and builds for Tanzanite"
+2026-12-12T13:01:06.225268Z,tanzanite-core,0.1.0,0,0,https://github.com/Kayuse88/Tanzanite,"Resource models, endpoints, and session types for Tanzanite"
+2026-12-12T13:01:08.414708Z,tanzanite-cli,0.1.0,0,0,https://github.com/Kayuse88/Tanzanite,"Run a Tanzanite AppHost, inspect local services, and stream their logs"
+2026-12-12T13:01:09.364359Z,tanzanite-dcp,0.1.0,0,0,https://github.com/Kayuse88/Tanzanite,Microsoft Developer Control Plane client and session management for Tanzanite
+2026-12-12T13:01:10.971032Z,tanzanite-apphost,0.1.0,0,0,https://github.com/Kayuse88/Tanzanite,Rust SDK for defining and running local processes and containers in a Tanzanite AppHost
+2026-12-12T13:01:13.753232Z,ironside,0.0.1,0,0,https://github.com/ferrum-rs/ferrum,Ironside UI framework — Rust-first cross-platform UI (name reservation)
+2026-12-12T13:01:20.046723Z,reman-host-github,0.1.0,0,0,https://github.com/ayecue/reman,"GitHub releases, through octocrab"
+2026-12-12T13:02:24.777765Z,xeps3d,0.1.0,0,0,https://github.com/xpes/xeps3d,xeps3D — 依赖 xeps 的极简 3D 扩展：软件光栅 + 场景图 + 相机 + 碰撞
+2026-12-12T13:06:34.273633Z,diving-ui,0.14.0,0,0,https://github.com/vicanso/diving-rs,"Unified Native Shell (NSH) UI library for Diving Desktop, Web, and TUI."
+2026-12-12T13:08:19.951452Z,lcs-codec-shiguang,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule shiguang codec
+2026-12-12T13:11:17.78216Z,tanzanite-rust,0.1.0,0,0,https://github.com/Kayuse88/Tanzanite,Build and run Rust services from Cargo projects in a Tanzanite AppHost
+2026-12-12T13:11:33.469801Z,reman-pm-core,0.1.0,0,0,https://github.com/ayecue/reman,"The traits of a package manager: workspaces, lock files, registry versions and commands"
+2026-12-12T13:18:23.581921Z,lcs-codec-hyperschedule,0.3.0,0,0,https://github.com/DeepslateQAQ/LibCourseSchedule,LibCourseSchedule hyperschedule codec
+2026-12-12T13:18:53.79314Z,pqtandem,0.2.0,0,0,https://github.com/gorkematte/pqtandem,Catalog post-quantum algorithms and test signature and KEM interoperability with installed providers
