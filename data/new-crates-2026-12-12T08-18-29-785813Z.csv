@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T07:23:56.995286Z,cpui-test,0.3.0,0,0,https://github.com/DEEIX-AI/cpui,"Tests for CPUI interfaces: drive an app without a window, find widgets by role and name, and compare what it draws with reference images."
+2026-12-12T07:28:28.190843Z,motes,2.2.1,0,0,https://github.com/Mearman/motes,"Agent-based modelling: one primitive for agents and environment, in any number of dimensions, deterministic to the last bit on every platform."
+2026-12-12T07:29:20.722497Z,shadcn-dioxus-cli,0.1.0,0,0,https://github.com/spanlane/shadcn-dioxus,CLI for installing and managing shadcn-dioxus components.
+2026-12-12T07:30:00.197905Z,parallax-inlay-app-bars,0.9.0,0,0,https://github.com/xuckless/parallax,"The OS's own chrome over a Parallax app: a glass tab bar, toolbars and a floating button."
+2026-12-12T07:31:24.441339Z,motes-cli,2.2.1,0,0,https://github.com/Mearman/motes,"The motes command line: run the shipped scenario models and the search and sensitivity algorithms, deterministically and shardable."
+2026-12-12T07:31:41.671214Z,typecast-json-cs,0.1.0,0,0,https://github.com/ayecue/typeport,C# code generator of typecast's JSON codec for typedef declarations
+2026-12-12T07:36:01.490393Z,klaw,0.4.0,0,0,https://github.com/kixel-ai/klaw,An exhaustive model checker for pure Rust state machines
+2026-12-12T07:37:40.201712Z,decal-syntax,0.8.0,0,0,https://github.com/zignis/decal,Syntax tree and parser for the Decal DSL
+2026-12-12T07:40:30.247875Z,filegen,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,"Generates reproducible test trees of files and directories, and changes them over time"
+2026-12-12T07:40:30.901918Z,irsync-glob,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,The wildcard matcher behind irsync's --exclude and --include patterns: a glob over raw bytes
+2026-12-12T07:40:31.802486Z,irsync-man,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,"The manual pages of irsync and fileset, shown by `irsync man` and `fileset man`"
+2026-12-12T07:40:32.807649Z,irsync-platform,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,"The operating system calls irsync makes, for Unix and Windows"
+2026-12-12T07:40:33.597295Z,irsync-tui,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,Full-screen terminal interface for irsync (not written yet; see issue #365)
+2026-12-12T07:42:15.541738Z,typecast-termbase-cs,0.1.0,0,0,https://github.com/ayecue/typeport,C# code generator of typecast's termbase codec (Typeport.Typecast.Termbase) for typedef declarations
+2026-12-12T07:45:03.020427Z,symtree-cli,0.2.0,0,0,https://github.com/rsbid/symtree,"Command-line interface for symtree: predict, inspect, hash and bench CatBoost models"
+2026-12-12T07:50:03.758284Z,kat0-nex0-core,0.1.0,0,0,,"Pure domain types, validated configuration, policies, and traits for kat0-nex0."
+2026-12-12T07:50:14.516504Z,kat0-nex0-store,0.1.0,0,0,,"Local SQLite WAL + FTS5 persistence for kat0-nex0 sessions, checkpoints, and isolated workspace policies."
+2026-12-12T07:50:21.396118Z,kat0-nex0-context,0.1.0,0,0,,"Context Optimization Engine: incremental delta selection, blake3 deduplication, and safe handoff assembly."
+2026-12-12T07:50:41.423732Z,kat0-nex0-mcp,0.1.0,0,0,,"Centralized local MCP Manager: isolated credentials, strictly local STDIO/loopback clients, hardened local broker, and tool policy evaluation."
+2026-12-12T07:50:56.896506Z,kat0-nex0-runtimes,0.1.0,0,0,,"Native Runtime Manager: safe subprocess probing, version discovery, and Unix process-group isolation."
+2026-12-12T07:51:36.944322Z,vaelx-flow-core,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,"Engine-neutral canonical domain IR, DAG/matrix planner, closed predicate evaluator, workflow logging command parser, and VAEL_* contract"
+2026-12-12T07:51:44.10255Z,vaelx-flow-policy,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,"Capability enforcement, network egress policy, secret redaction, path confinement, and machine trust store"
+2026-12-12T07:51:51.481312Z,vaelx-flow-config,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,"Unified root + .vael/* discovery, YAML/TOML/JSON/JSONC/dotenv parsers, strict lexical composition, and static export"
+2026-12-12T07:51:56.325835Z,typedef-rs,0.1.0,0,0,https://github.com/ayecue/typeport,"Rust declarations of typedef types: structs, enums and constants with defaults, validation and tag tables, to which codecs such as typecast's binary codec add their implementations"
+2026-12-12T07:52:18.789397Z,vaelx-flow-tasks,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,"Engine-neutral vael:tasks, vael:hearth, and vael:flow HostModule plugins built strictly on vaeljs-module-policy"
+2026-12-12T07:52:23.793431Z,vaelx-vaults,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,Engine-neutral vael:vaults HostModule plugin and VaultHostBridge built strictly on vaeljs-module-policy
+2026-12-12T07:53:05.893068Z,repose-cli,0.1.0,0,0,https://github.com/ReposeRobotics/repose,Create a Repose robot application with a simulated SO-ARM100 or a hardware bridge
+2026-12-12T07:53:23.925323Z,kat0-nex0-acp,0.1.0,0,0,,Frontend Agent Client Protocol (ACP) stdio server for Zed and compatible editors.
+2026-12-12T07:55:09.210011Z,vaelx-ospm,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,Engine-neutral vael:tools and vael:ospm HostModules built strictly on vaeljs-module-policy
+2026-12-12T07:58:26.02451Z,laravel-rust-social,0.1.0,0,0,https://github.com/invokable/laravel-rust-social,"Additional social login providers (GitLab, Discord, LINE, ...) for Laravel for Rust."
+2026-12-12T08:00:39.463548Z,stern4rust-cli,0.28.1,0,0,https://github.com/umbgtt10/stern4rust,"The shell cargo-stern4rust, cargo-grout4rust and cargo-shuck4rust share: their arguments, their entry point over a tool, TOML configuration, JSON reports and the real file system"
+2026-12-12T08:00:41.536569Z,cargo-grout4rust,0.1.1,0,0,https://github.com/umbgtt10/stern4rust,"Cargo subcommand that fails the build when a Rust workspace breaks a design rule, such as a dependency not injected through the one constructor"
+2026-12-12T08:00:42.253486Z,cargo-shuck4rust,0.1.1,0,0,https://github.com/umbgtt10/stern4rust,"Cargo subcommand that fails the build when a Rust workspace's tests break a house rule, such as arrange-act-assert or a public item no test calls"
+2026-12-12T08:01:46.332296Z,typecast-rs,0.1.0,0,0,https://github.com/ayecue/typeport,Codec-neutral parts of typecast's Rust code generators for typedef declarations
+2026-12-12T08:02:12.780404Z,tenkei,0.1.0,0,0,https://github.com/bokuweb/tenkei,Replay Quint traces and check application observations in Rust and WebAssembly
+2026-12-12T08:03:08.39398Z,laravel-rust-coda-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-coda,"Rust port of codelicious/php-coda-parser: framework-free Belgian CODA parsing. Community package, not affiliated with Laravel."
+2026-12-12T08:03:11.368249Z,laravel-rust-coda,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-coda,"Rust port of codelicious/php-coda-parser: parse Belgian CODA bank statement files. Community package, not affiliated with Laravel."
+2026-12-12T08:03:38.151521Z,daemonic_anchor,1.0.0,0,0,,"Daemonic anchor lattice: topology + domain anchors, axiom-derived hash substrate"
+2026-12-12T08:03:52.180473Z,daemonic_glass,1.0.0,0,0,,"Glass<GLASS> observation core: Severity, Observation, Glass trait"
+2026-12-12T08:04:05.764895Z,daemonic_syscall,1.0.0,0,0,,"DaemonicSystemCall: Linux x86_64 syscalls via inline asm, no libc"
+2026-12-12T08:04:20.604466Z,daemonic_hasher,1.0.0,0,0,,"DaemonicHasher: axiom-derived, Glass-observed hashing"
+2026-12-12T08:04:30.577051Z,daemonic_clock,1.0.0,0,0,,DaemonicClock: temporal substrate
+2026-12-12T08:04:56.493865Z,fileset,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,"Records a file tree in a manifest and compares trees, to check what a sync copied"
+2026-12-12T08:04:57.782467Z,irsync-stress,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,Stress tests irsync by running it against a daemon under load and checking the copy
+2026-12-12T08:05:09.509701Z,vaelx-lsp,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,Shared framed-stdio JS/TS language server with an injected Vael declaration catalog
+2026-12-12T08:05:31.859582Z,email-headers,0.1.0,0,0,https://github.com/Bardo-DE/email-rs,"What an email's header block says: raw 8-bit charsets, List-Unsubscribe, Authentication-Results, read-receipt requests, mailto: links and Date. No I/O, with limits on what it reads."
+2026-12-12T08:05:36.518014Z,email-crypto,0.1.0,0,0,https://github.com/Bardo-DE/email-rs,"OpenPGP and S/MIME for email, and the Verified Mark Certificate check behind BIMI logos, as pure bytes-in, values-out code."
+2026-12-12T08:05:40.501305Z,email-sanitize,0.1.0,0,0,https://github.com/Bardo-DE/email-rs,"Untrusted email HTML made safe to show: an allowlist sanitizer on ammonia, a CSS scrub that removes everything that fetches or runs, and limits on what it reads. No I/O."
+2026-12-12T08:05:43.828253Z,email-quote,0.1.0,0,0,https://github.com/Bardo-DE/email-rs,"Where the quoted tail of an email reply starts, in plain text and in HTML, and the line that introduces it (""On Monday, Ada wrote:"") in the languages of its word list. No I/O, no runtime dependencies."
+2026-12-12T08:05:47.04299Z,bimi,0.1.0,0,0,https://github.com/Bardo-DE/email-rs,"Brand Indicators for Message Identification: the BIMI DNS record, and the rule that says whether a message may show its sender's logo. No I/O."
+2026-12-12T08:08:53.674925Z,daemonic_observer,1.0.0,0,0,,DaemonicObserver: observation-emitting side of Glass
+2026-12-12T08:10:05.468342Z,laravel-rust-notify,0.1.2,0,0,https://github.com/invokable/laravel-rust-notifications,"Additional notification channels (Discord, LINE, Telegram, ...) for Laravel for Rust."
+2026-12-12T08:11:15.876784Z,kat0-nex0,0.1.0,0,0,,Session-centric multi-agent orchestrator CLI and ACP server for Zed and compatible clients.
+2026-12-12T08:11:37.024579Z,typecast-binary-layout-rs,0.1.0,0,0,https://github.com/ayecue/typeport,"Rust code generation shared by typecast's binary-layout codecs (binary, termbase) for typedef declarations, generic over their reader, writer and flag units"
+2026-12-12T08:12:09.697765Z,esp-wireguard,0.1.0,0,0,https://github.com/gnpaone/esp_wireguard-rs,WireGuard tunnel implementation for ESP-IDF and embedded Rust
+2026-12-12T08:13:19.561504Z,irsync-telemetry,0.1.0-beta.9,0,0,https://github.com/irsync-dev/irsync,"Records where irsync's time and bytes go: per-session meters, span timings and process usage"
+2026-12-12T08:14:29.180226Z,zia-list-lint,0.1.0,0,0,https://github.com/cybersealin/zia-list-lint,"Lint plain-text domain/URL allow and block lists: finds duplicates, invalid entries and redundant subdomains before you import them into a secure web gateway"
+2026-12-12T08:15:10.757179Z,vaelx-flow-runtime,0.0.0-alpha.1,0,0,https://github.com/neotales/vaelflow,"Shared local and runner execution engine, layered env resolver, output streaming, project loader, and JS engine abstraction"
+2026-12-12T08:15:45.489534Z,emls-codec-derive,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,Derive macros for emls-codec's Encode and Decode
+2026-12-12T08:15:47.107815Z,emls-codec,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"TLS presentation language codec for MLS (RFC 9420 section 2.1), no_std"
+2026-12-12T08:15:48.841732Z,emls-crypto,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"Crypto provider traits for the emls MLS implementation, no_std"
+2026-12-12T08:15:50.685277Z,emls-crypto-rustcrypto,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"RustCrypto backend for the emls MLS implementation, no_std"
+2026-12-12T08:15:52.530135Z,emls,0.1.0,0,0,https://github.com/MarkAtwood/crate-emls,"Sans-IO MLS (RFC 9420) protocol core, no_std"
+2026-12-12T08:17:56.288328Z,ggside-rs,0.1.0,0,0,,"Marginal side panels (histogram, density, boxplot) for ggplot-rs plots — a Rust take on R's {ggside}"
