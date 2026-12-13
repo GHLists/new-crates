@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T08:22:39.8237Z,outsy-model,0.1.0,0,0,https://github.com/nky001/outsy,"Shared identifiers, signed policy document and stable error codes for Outsy"
+2026-12-13T08:22:56.96926Z,starstash,0.2.1,0,0,https://github.com/rockstarsunlimited/starstash,"Park idle values in a snapshot store to free their memory, then rehydrate them on the next read."
+2026-12-13T08:23:02.006422Z,starwatch,0.2.1,0,0,https://github.com/rockstarsunlimited/starwatch,"Wait for child-process exit with kqueue on macOS/BSD, WaitForMultipleObjects on Windows, and non-reaping waitid polling elsewhere."
+2026-12-13T08:23:40.357284Z,outsy-trust,0.1.0,0,0,https://github.com/nky001/outsy,"Device identity, tenant CA, policy signatures and invites for Outsy"
+2026-12-13T08:24:23.878022Z,outsy-policy,0.1.0,0,0,https://github.com/nky001/outsy,"Policy validation, compilation and authorization decisions for Outsy"
+2026-12-13T08:25:22.909492Z,outsy-transport,0.1.0,0,0,https://github.com/nky001/outsy,Hybrid post-quantum QUIC datagram transport (X25519MLKEM768) for Outsy
+2026-12-13T08:25:32.450126Z,eqn-poly,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Polynomial rings for eqn: arithmetic, gcd, resultants, factorization over Z, Q and finite fields, and solvers."
+2026-12-13T08:26:03.904637Z,outsy-discovery,0.1.0,0,0,https://github.com/nky001/outsy,Site-qualified scoped DNS and service discovery for Outsy
+2026-12-13T08:26:19.860762Z,outsy-net,0.1.0,0,0,https://github.com/nky001/outsy,"Per-packet enforcement engine, alias translation and flow tracking for Outsy"
+2026-12-13T08:28:36.574593Z,astra-skill,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Skill capability package protocol for the astra agent runtime: SKILL.md main entry, optional skill.yaml manifest, loader and keyword resolver"
+2026-12-13T08:30:23.349399Z,itor,0.0.1,0,0,,itor by Clavitor: a coding agent harness. First release coming.
+2026-12-13T08:34:55.660071Z,outsy-platform,0.1.0,0,0,https://github.com/nky001/outsy,"Typed host-networking plan and idempotent Linux applier (routes, nftables, TUN) for Outsy"
+2026-12-13T08:35:45.621936Z,eqn-diffgeom,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Experimental: manifolds, charts, differential forms and the exterior derivative for eqn."
+2026-12-13T08:38:27.567227Z,nsh-flow,0.1.0,0,0,https://github.com/brilliantnz/nsh-flow,A flow/graph canvas library for NSH apps: one Rust implementation for TSX and Rust apps.
+2026-12-13T08:39:33.424079Z,astra-permission,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Permission layer for the astra agent runtime: static policy decisions, host approval bridge and path containment"
+2026-12-13T08:39:34.278802Z,agy-session-selector,0.1.0,0,0,https://github.com/widehyo1/agy-session-selector,"TUI utilities for indexing, selecting, and replaying local Antigravity CLI (agy) session transcripts."
+2026-12-13T08:44:27.693362Z,outsy-helper,0.1.0,0,0,https://github.com/nky001/outsy,Narrow privileged helper that applies Outsy host-networking plans on Linux
+2026-12-13T08:45:52.120003Z,eqn,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Computer algebra with algebraic structures as types: exact arithmetic, polynomials, factorization and equation solving. One dependency for every eqn crate."
+2026-12-13T08:46:03.477061Z,rust-cassandra-connector,0.1.1,0,0,https://github.com/maksim-zakharov/rust-cassandra-connector,Rust client for Lite-Invest Cassandra (Prop) trading API: REST + SignalR WebSockets (not Apache Cassandra)
+2026-12-13T08:46:27.028066Z,libjs-sys,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Static native dependencies for Ladybird's Rust LibJS API
+2026-12-13T08:47:55.541355Z,cotter-client,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,"Client half of a cotter application: attach, detach, reattach, and request dispatch"
+2026-12-13T08:48:01.376454Z,cotter-core,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,Runtime-agnostic session vocabulary shared by the server and client halves of a cotter application
+2026-12-13T08:48:09.276696Z,cotter-server,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,"Server half of a cotter application: listening transport, session registry, session lifetime"
+2026-12-13T08:48:09.523012Z,zwc-config,0.2.0,0,0,,Configuration management for ZWC framework with TOML support
+2026-12-13T08:49:10.111348Z,zwc-database,0.2.0,0,0,,"Type-safe database abstraction layer with SQLite, PostgreSQL, and MySQL support"
+2026-12-13T08:49:40.206268Z,zwc-auth,0.2.0,0,0,,Session-based authentication system with in-memory storage and cookie management
+2026-12-13T08:49:46.106003Z,diffcheck,0.0.1,0,0,,"Universal multi-party differential, metamorphic, and reference-model verification framework."
+2026-12-13T08:50:08.167705Z,zwc-templates,0.2.0,0,0,,Template engine integration for ZWC with Handlebars support
+2026-12-13T08:50:32.77706Z,zwc-middleware,0.2.0,0,0,,Production-ready middleware stack for Axum-based applications
+2026-12-13T08:50:33.412663Z,astra-generation,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Image and video generation protocol for the astra agent runtime: typed requests, generation outputs as asset references and the GenerationProvider trait (submit/status/result/cancel)"
+2026-12-13T08:51:26.985425Z,bald-layout-assign-section-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T08:54:11.679974Z,outsy-node,0.1.0,0,0,https://github.com/nky001/outsy,"Node configuration, durable state and local IPC protocol for Outsy"
+2026-12-13T08:55:52.966419Z,rbump,0.1.5,0,0,,企业级版本管理工具（独立 Rust 实现），支持单包和 monorepo 场景
+2026-12-13T08:56:27.655789Z,bald-balanced-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T08:58:21.788085Z,cotter,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,Framework for terminal applications split into a long-lived local server and attachable CLI or TUI clients
+2026-12-13T08:58:52.859981Z,inlinecc,0.1.0,0,0,https://github.com/richox/inlinecc-rs,"Runtime C code generation with seamless Rust interoperability and no external toolchain dependency, built on cranelift"
+2026-12-13T08:59:08.611938Z,bald-layout-assign-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T08:59:17.378473Z,bald-layout-bin-chunks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:00:31.030555Z,small-mrz-rs,0.1.0,0,0,https://github.com/ManmohanMehra/small-mrz-rs,"Lightweight CPU-first MRZ (TD1/TD2/TD3) detection, CRNN+CTC recognition, and ICAO 9303 validation using ONNX Runtime and Axum."
+2026-12-13T09:01:33.670511Z,astra-task,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Unified async task runtime for Astra: bounded task lifecycle across backends (local/shell/mcp/generation)
+2026-12-13T09:01:41.404506Z,bald-output-dyn-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:01:51.329009Z,zwc-extensions,0.2.0,0,0,,Plugin system and extension framework for ZWC applications
+2026-12-13T09:05:01.053268Z,outsy,0.1.0,0,0,https://github.com/nky001/outsy,"Reach one device on another network, not the whole network. Self-hosted, with access that expires by itself"
+2026-12-13T09:06:32.529623Z,astra-tools,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Tool system for the astra agent runtime: AgentTool trait, registry, tool context and built-in filesystem/shell/network/document/skill tools"
+2026-12-13T09:09:24.229284Z,zwc-server,0.2.0,0,0,,High-performance HTTP server with WebSocket support and health monitoring
+2026-12-13T09:10:27.734893Z,bald-input-parse-object-only,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:15:24.587724Z,outsy-control,0.1.0,0,0,https://github.com/nky001/outsy,Self-hosted Outsy coordinator: invite enrollment and policy delivery
+2026-12-13T09:17:41.848342Z,eay-codemap,0.18.0,0,0,https://github.com/Eay-Core/eay-core,Multi-language symbol and import extractor for Project Cortex
+2026-12-13T09:17:46.977926Z,astra-mcp,0.1.0,0,0,https://github.com/astra-praxis/astra-core,MCP capability provider for Astra: connect external MCP servers and adapt their tools into AgentTool (protocol layer via rmcp)
