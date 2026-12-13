@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T05:23:45.92501Z,rustcanvas-swipe-row,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-swipe-row,"Swipe to delete, complete or reveal a button on list rows, for rustcanvas apps"
+2026-12-13T05:24:04.448197Z,zhiyilink,0.2.2,0,0,https://github.com/Kai-Li-Solo-Dev/Zhiyilink,"Type-checker for Specs — deterministic, zero-LLM Spec <-> Code drift checker"
+2026-12-13T05:25:17.466924Z,orr_dlss,0.0.1,0,0,https://github.com/pavlov-net/orr,"DLSS ray reconstruction, super resolution, DLAA and frame generation through NVIDIA NGX on Vulkan."
+2026-12-13T05:27:02.905061Z,tex-packer-layout,0.4.0,0,0,https://github.com/Latias94/tex-packer,Zero-dependency no_std 2D rectangle layout kernel and dynamic GPU-friendly atlas allocators.
+2026-12-13T05:27:10.921173Z,spss-language-server,0.1.0,0,0,https://github.com/ThomasThelen/spss-language-server,A language server for SPSS command syntax
+2026-12-13T05:27:31.292138Z,tex-packer-pipeline,0.4.0,0,0,https://github.com/Latias94/tex-packer,"Declarative atlas.toml asset build pipeline with BLAKE3 caching, incremental UV stability, and PNG/WebP/KTX2 publishing"
+2026-12-13T05:28:57.312089Z,laravel-rust-automation,0.1.0,0,0,https://github.com/mzet97/laravel-rust-automation,"Open-source (MIT) automation, workflow execution, integration, and AI agent orchestration platform built on Laravel for Rust."
+2026-12-13T05:29:17.425393Z,viso-secure-storage,0.1.0,0,0,https://github.com/visoui/viso-ext,"Small secrets (tokens, passwords, keys) in each OS's credential store, scoped to the app"
+2026-12-13T05:30:28.69318Z,squirreel,0.1.0,0,0,https://github.com/Athreyas/Squirreel,"Squirreel: stash every Apple TV purchase on your own NAS or disk through the TV app, with a web dashboard"
+2026-12-13T05:31:01.843908Z,syntaxstat,0.1.0,0,0,https://github.com/jesseschalken/syntaxstat,A Git diff driver that reports the number of syntax tokens added and removed
+2026-12-13T05:31:17.133038Z,glottis,1.0.53,0,0,https://github.com/rommix0/glottis-tts,A no_std formant text-to-speech synthesizer for English
+2026-12-13T05:32:35.850877Z,cotter-proto,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,Wire types exchanged between a cotter server and its clients
+2026-12-13T05:32:42.406934Z,cotter-transport,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,Local transport plumbing for cotter servers and clients
+2026-12-13T05:32:51.296673Z,cotter-transport-unix,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,Unix domain socket transport for cotter servers and clients
+2026-12-13T05:32:54.272779Z,cotter-transport-named-pipe,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,Windows named-pipe transport for cotter servers and clients
+2026-12-13T05:32:57.983627Z,cotter-transport-local,0.1.0-alpha.1,0,0,https://github.com/smohekey/cotter,The local cotter transport for the current target
+2026-12-13T05:36:04.456262Z,orr_egui,0.0.1,0,0,https://github.com/pavlov-net/orr,Draws egui meshes into the orr UI layer.
+2026-12-13T05:38:08.763838Z,whereaway,0.0.0,0,0,,Reserved. Nothing here yet.
+2026-12-13T05:38:20.835401Z,tree-sitter-plumlang,1.0.2,0,0,https://github.com/plumlang/tree-sitter-plum,Tree-sitter grammar for Plumlang
+2026-12-13T05:39:26.948084Z,viso-sensors,0.1.0,0,0,https://github.com/visoui/viso-ext,"Rust abstractions for accessing native motion sensors (accelerometer, gyroscope, magnetometer, barometer) and the ambient light sensor across platforms."
+2026-12-13T05:41:42.599557Z,tree-sitter-ds2,0.1.0,0,0,https://github.com/ThomasThelen/tree-sitter-sas-lang,DS2 grammar for tree-sitter
+2026-12-13T05:41:45.090997Z,tree-sitter-casl,0.1.0,0,0,https://github.com/ThomasThelen/tree-sitter-sas-lang,CASL grammar for tree-sitter
+2026-12-13T05:41:52.231916Z,tree-sitter-sas-lang,0.1.0,0,0,https://github.com/ThomasThelen/tree-sitter-sas-lang,SAS grammar for tree-sitter
+2026-12-13T05:43:02.076558Z,blocks-desktop,3.2.0,0,0,https://github.com/jirathip-dev/blocks,The blocks desktop renderer: draws a screen into an egui Ui
+2026-12-13T05:46:44.638284Z,orr_gpui,0.0.1,0,0,https://github.com/pavlov-net/orr,GPUI scene painter for orr.
+2026-12-13T05:48:12.742774Z,volt-cli-sdk,0.2.5,0,0,https://github.com/volt-oss/sdk,Official Rust wrapper for the Volt CLI
+2026-12-13T05:48:28.489696Z,hep-xsec-data,0.3.0,0,0,https://github.com/derekgrove/hep-xsec,"Immutable, versioned physics reference packs with per-source provenance and licensing embedded for hep-xsec"
+2026-12-13T05:48:44.912349Z,hep-xsec,0.3.0,0,0,https://github.com/derekgrove/hep-xsec,"Offline-first, typed particle physics cross-section lookup, validation, interpolation, and deterministic lockfile engine"
+2026-12-13T05:49:36.196039Z,viso-share,0.1.0,0,0,https://github.com/visoui/viso-ext,Rust abstractions for showing native system share sheets on multiple platforms
+2026-12-13T05:49:47.536936Z,bald-layout-bin-hinted,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T05:50:24.302036Z,webcrawl,0.1.0,0,0,https://github.com/brainfish-ai/webcrawl,"Official Rust SDK for Webcrawl (search, scrape, parse, map, crawl, extract)"
+2026-12-13T05:57:39.259202Z,md_curation,0.1.0,0,0,https://github.com/sanskrit-coders/md_curation,"Markdown curation toolkit: frontmatter, sections, details blocks, footnotes, includes, OCR cleanup, and library transforms."
+2026-12-13T05:58:02.652635Z,orr_metalfx,0.0.1,0,0,https://github.com/pavlov-net/orr,MetalFX denoised and temporal upscaling and frame interpolation on orr's Metal backend.
+2026-12-13T05:58:26.738939Z,azalea-codec-macros,0.17.0+mc26.4,0,0,https://github.com/azalea-rs/azalea,Macros used internally by azalea-codec.
+2026-12-13T05:58:35.356194Z,wind-rustls,0.23.48-1,0,0,https://github.com/rust-proxy/wind,Wind fork of rustls. Rustls is a modern TLS library written in Rust.
+2026-12-13T05:59:20.629954Z,wind-rustls-platform-verifier,0.7.0-1,0,0,https://github.com/rust-proxy/wind,Wind fork of rustls-platform-verifier. rustls-platform-verifier supports verifying TLS certificates in rustls with the operating system verifier
+2026-12-13T05:59:42.296338Z,azalea-codec,0.17.0+mc26.4,0,0,https://github.com/azalea-rs/azalea,Serialization/deserialization of Minecraft data structures.
+2026-12-13T05:59:49.558767Z,viso-sqlite,0.1.0,0,0,https://github.com/visoui/viso-ext,"A local SQLite database for Viso apps: one connection per file on a thread of its own, migrations by user_version, typed rows and transactions (rusqlite)"
+2026-12-13T05:59:54.456296Z,silvan-schema,0.4.0,0,0,https://github.com/gantro/silvan,"Shared types for Silvan templates, CSS, layout geometry and display lists"
+2026-12-13T05:59:55.225282Z,silvan-text,0.4.0,0,0,https://github.com/gantro/silvan,"Font fallback, shaping, paragraph layout and glyph rendering for Silvan"
+2026-12-13T05:59:55.478567Z,silvan-vector,0.4.0,0,0,https://github.com/gantro/silvan,"Path geometry, SVG preparation and Slug encoding for Silvan"
+2026-12-13T05:59:56.712373Z,silvan-compiler,0.4.0,0,0,https://github.com/gantro/silvan,"HTML template, CSS and SVG compilation for Silvan"
+2026-12-13T05:59:57.117823Z,silvan-core,0.4.0,0,0,https://github.com/gantro/silvan,"Retained documents, signals, layout, controls and events for Silvan"
+2026-12-13T06:00:07.825907Z,bald-resolve-extract-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T06:00:25.907229Z,azalea-registry-builtin,0.17.0+mc26.4,0,0,https://github.com/azalea-rs/azalea,A subset of azalea-registry that only contains the base builtin registries.
+2026-12-13T06:01:38.669935Z,azalea-physics-collision,0.17.0+mc26.4,0,0,https://github.com/azalea-rs/azalea,Some primitive types from `azalea-physics`.
+2026-12-13T06:02:08.342605Z,bald-output-content-validate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T06:02:20.758441Z,bald-resolve-extract-speculate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T06:02:28.780315Z,bald-resolve-extract-walks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T06:03:28.44928Z,aes70-controller,0.1.0-alpha.3,0,0,https://github.com/TheChaseFiore/primo-mobile,"AES70 controller side: a networking-free connection core that sends commands to one device, matches its answers and takes its notifications, typed proxies for every class, generic access by class tab…"
+2026-12-13T06:04:42.268159Z,ignit_physics,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,Backend-agnostic physics foundation for Ignit
+2026-12-13T06:04:43.189081Z,ignit_serialization,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,Document format detection and serialization for Ignit
+2026-12-13T06:04:48.800801Z,ignit_editor,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,"Editor shell for Ignit: panels, selection, properties, and snapshot undo/redo"
+2026-12-13T06:06:08.185997Z,devs-you-mcp,0.1.2,0,0,https://github.com/doudou0801/devs-you-mcp,"Official Model Context Protocol (MCP) SDK & documentation crate for devs.you — real-world AI coding benchmarks, developer tool reviews, and cloud billing tips."
+2026-12-13T06:08:21.012197Z,bald-resolve-extract-drain,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T06:08:50.067448Z,orr_pack,0.0.1,0,0,https://github.com/pavlov-net/orr,"Cooked asset archives for orr: container, asset formats and CPU readers."
+2026-12-13T06:09:57.806221Z,viso-updater,0.1.0,0,0,https://github.com/visoui/viso-ext,"Self-updates for Viso desktop apps: a signed feed checked, its package downloaded and verified, and the app replaced where it is installed"
+2026-12-13T06:10:17.845954Z,silvan-wgpu,0.4.0,0,0,https://github.com/gantro/silvan,"GPU rendering, compositing and offscreen output for Silvan"
+2026-12-13T06:10:26.863007Z,bald-macho-dylib-stamp,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T06:11:09.024229Z,trytebox-cpu,0.4.2,0,0,https://github.com/Blobicue/trytebox,"Clean-room zero-dependency RV64GC CPU, IEEE-754 softfloat, and sparse COW MMU for trytebox"
+2026-12-13T06:11:09.562442Z,trytebox-fs,0.4.2,0,0,https://github.com/Blobicue/trytebox,"Clean-room zero-dependency layered COW VFS, SHA-256 Merkle receipts, and gzip/tar/cpio loader for trytebox"
+2026-12-13T06:11:10.247169Z,trytebox-kern,0.4.2,0,0,https://github.com/Blobicue/trytebox,Clean-room zero-dependency pure-Rust RV64GC Linux-ABI kernel and ExecReceipt engine for trytebox
+2026-12-13T06:11:11.842182Z,trytebox,0.4.2,0,0,https://github.com/Blobicue/trytebox,"Zero-crate air-gapped RV64GC Linux sandbox CLI, multi-core Best-of-N MCP server & deterministic ExecReceipt verifier"
+2026-12-13T06:14:46.152011Z,ignit_physics_2d,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,"2D physics backend for Ignit, built on Rapier 2D"
+2026-12-13T06:14:54.23095Z,rustcanvas-wheel,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-wheel,"Picker wheel (a drum of rows) with drag, flick and tap, for rustcanvas apps"
+2026-12-13T06:16:27.3954Z,ignit_physics_3d,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,"3D physics backend for Ignit, built on Rapier 3D"
+2026-12-13T06:16:28.563293Z,ignit_ui_editor,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,WYSIWYG editor for Ignit UI documents
+2026-12-13T06:17:53.849366Z,ignit_scene_editor,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,Scene document editor for Ignit procedural scenes
+2026-12-13T06:20:14.219295Z,devpossible-ton,0.2.0-alpha.1,0,0,https://github.com/DevPossible/devpossible-ton,"Native TON document parsing, formatting, serialization and schema validation"
+2026-12-13T06:20:33.448187Z,silvan-macros,0.4.0,0,0,https://github.com/gantro/silvan,"Procedural macros for Silvan components, HTML templates, CSS and SVG"
