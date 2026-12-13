@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T06:21:24.90765Z,orr_cook,0.0.1,0,0,https://github.com/pavlov-net/orr,"Asset cook for orr: importers, processing and the archive tools."
+2026-12-13T06:21:26.408311Z,orr_scene,0.0.1,0,0,https://github.com/pavlov-net/orr,"Scenes for orr: GPU scene tables, per-frame uploads, views and the frame skeleton."
+2026-12-13T06:22:07.59222Z,sorane-mark,0.1.0,0,0,https://github.com/sorane-dev/mark,Rust Markdown rendering with Sorane extensions and structured data previews
+2026-12-13T06:23:18.458301Z,rust-ctrader-connector,0.1.0,0,0,https://github.com/maksim-zakharov/rust-ctrader-connector,Rust client for cTrader Open API (Protobuf over TLS TCP / WSS + REST OAuth)
+2026-12-13T06:24:50.196195Z,pickat,0.0.0,0,0,https://github.com/raviqqe/pickat,"Pickat, the broker"
+2026-12-13T06:24:52.388187Z,pickat-core,0.0.0,0,0,https://github.com/raviqqe/pickat,The core library for Pickat
+2026-12-13T06:24:54.448789Z,pickat-agent,0.0.0,0,0,https://github.com/raviqqe/pickat,The agent for Pickat
+2026-12-13T06:24:56.271574Z,pickat-ally,0.0.0,0,0,https://github.com/raviqqe/pickat,An ally of Pickat
+2026-12-13T06:25:38.186787Z,pinleaf-core,0.2.4,0,0,https://github.com/zhanxw/pinleaf,"Core coordinate transforms, multi-view freeze-and-branch trail graph, scroll portals, and ISO-32000 annotation models for Pinleaf."
+2026-12-13T06:25:40.115651Z,pinleaf-engine,0.2.4,0,0,https://github.com/zhanxw/pinleaf,"Pure-Rust PDF rendering, two-column text extraction, regex search, heuristic smart jump, Auto-TOC, and SyncTeX engine for Pinleaf."
+2026-12-13T06:25:41.753375Z,pinleaf-annot,0.2.4,0,0,https://github.com/zhanxw/pinleaf,Pure-Rust ISO-32000 PDF annotation (/Annots) loader and incremental writer with appearance streams for Pinleaf.
+2026-12-13T06:25:43.560305Z,pinleaf,0.2.4,0,0,https://github.com/zhanxw/pinleaf,"Fast, pure-Rust, GPU-accelerated multi-view PDF reader with Freeze-and-Branch reading trails, Scroll Portals, ISO-32000 annotations, and SyncTeX."
+2026-12-13T06:26:26.227638Z,ignit_editor_app,1.8.0,0,0,https://gitlab.com/ignit-gfx/Ignit,Unified Ignit editor application shell for UI and scene documents
+2026-12-13T06:26:52.298307Z,phieng-math,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,Math utilities for physics engine
+2026-12-13T06:28:25.067949Z,phieng-collision,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,Collision detection for physics engine
+2026-12-13T06:29:57.753074Z,phieng-broadphase,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,Broad phase collision detection for physics engine
+2026-12-13T06:30:51.406412Z,silvan-winit,0.4.0,0,0,https://github.com/gantro/silvan,"Native desktop windows, input and accessibility integration for Silvan"
+2026-12-13T06:31:30.177246Z,phieng-electromagnetics,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,Electrostatics and electrodynamics for the PhiEng physics engine
+2026-12-13T06:32:47.931578Z,ferros3,0.1.0,0,0,https://github.com/mysamimi/ferros3,"A high-performance, minimalist S3-compatible proxy written in Rust."
+2026-12-13T06:32:48.914208Z,orr_lighting,0.0.1,0,0,https://github.com/pavlov-net/orr,"Light transport for orr: the real-time OpenPBR BSDF, light selection and presampled light tiles, the baked environment and its importance sampling, media, directional light discs."
+2026-12-13T06:33:02.878763Z,phieng-quantum,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,Quantum mechanics for physics engine
+2026-12-13T06:36:45.878656Z,pumpfun-trade,1.0.0,0,0,,"Rust client and CLI for a Pump.fun trading API: Lightning (server-signed) and Local (unsigned transaction) buys and sells, with simulation by default."
+2026-12-13T06:39:45.968924Z,reyamira-terma,0.7.0,0,0,https://github.com/reyamira/terma,"Terminal workspaces, automation, and testing for AI agents, with a CLI and MCP server"
+2026-12-13T06:41:07.843807Z,silvan,0.4.0,0,0,https://github.com/gantro/silvan,"A retained-mode desktop GUI toolkit with compiled HTML and CSS, reactive signals and GPU rendering"
+2026-12-13T06:43:40.760848Z,orr_window,0.0.1,0,0,https://github.com/pavlov-net/orr,"What a window's OS reports for orr: the display's HDR state, luminance and refresh."
+2026-12-13T06:44:46.293302Z,sorane-okfc,0.1.0,0,0,https://github.com/sorane-dev/okfc,"Read, inspect and search SQLite-backed Open Knowledge Format containers"
+2026-12-13T06:44:46.553405Z,phieng-dynamics,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,Rigid body dynamics and constraint solver
+2026-12-13T06:47:21.964736Z,husb311,0.1.0,0,0,https://github.com/IvanLi-CN/husb311-rs,no_std Hynetek HUSB311 USB Type-C Power Delivery TCPC driver
+2026-12-13T06:48:14.696355Z,sorane-font,0.1.0,0,0,https://github.com/sorane-dev/font,Generate page-specific WOFF2 webfonts with ruby and Unicode variation sequence coverage
+2026-12-13T06:54:09.378822Z,orr_output,0.0.1,0,0,https://github.com/pavlov-net/orr,"Display output for orr: exposure, tonemapping, display targets and presentation."
+2026-12-13T06:57:24.395234Z,phieng,0.5.0,0,0,https://github.com/MuhammadOmarAnsari/phi_eng,High performance physics engine for 2D and 3D games
+2026-12-13T06:59:29.183287Z,hpx-http2,3.0.0,0,0,https://github.com/longcipher/hpx,HTTP/2 client and server (vendored fork of hyperium/h2 with fingerprint extensions)
+2026-12-13T06:59:31.498811Z,bald-resolve-extract-held,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:02:06.291596Z,bald-elf-replace-budget,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:04:42.209164Z,orr,0.0.1,0,0,https://github.com/pavlov-net/orr,"A ray-tracing-first, deferred renderer: scenes, the frame and its fixed order."
+2026-12-13T07:07:22.728323Z,first_kyurious_crate,0.1.0,0,0,,just following the rust book...
+2026-12-13T07:09:44.111975Z,rust-assay,0.1.0,0,0,https://github.com/CanonFlow-Assay/RustAssay,A deterministic syntax checker for a small functional Rust profile
+2026-12-13T07:11:06.704834Z,weavon-alloc,0.3.1,0,0,https://github.com/weavon/weavon,The counting global allocator of the weavon program
+2026-12-13T07:11:14.156314Z,weavon-scene,0.3.1,0,0,https://github.com/weavon/weavon,Format-neutral layout model of a Weavon source document
+2026-12-13T07:11:15.847668Z,weavon-align,0.3.1,0,0,https://github.com/weavon/weavon,Links a filtered Weavon document to the layout model of its source
+2026-12-13T07:12:45.757221Z,piccat,0.0.0,0,0,https://github.com/raviqqe/pickat,"Piccat, the broker"
+2026-12-13T07:12:47.970374Z,piccat-core,0.0.0,0,0,https://github.com/raviqqe/pickat,The core library for Piccat
+2026-12-13T07:12:50.014802Z,piccat-agent,0.0.0,0,0,https://github.com/raviqqe/pickat,The agent for Piccat
+2026-12-13T07:12:52.016168Z,piccat-ally,0.0.0,0,0,https://github.com/raviqqe/pickat,An ally of Piccat
+2026-12-13T07:13:04.430372Z,rbrix,0.1.0,0,0,https://github.com/jpeckenpaugh/arm-rs-livive-net,Lodolite Brix — Rust Brix ARM state machine and Linux runner
+2026-12-13T07:14:18.086391Z,cst816d,0.1.0,0,0,https://github.com/IvanLi-CN/cst816d-rs,no_std CST816D self-capacitance touch controller driver for embedded-hal
+2026-12-13T07:15:05.652171Z,orr_animation,0.0.1,0,0,https://github.com/pavlov-net/orr,"Skeletal animation playback on orr: clips, crossfades, pose pools and the pose kernel."

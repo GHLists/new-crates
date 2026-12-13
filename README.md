@@ -8,84 +8,61 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 06:20 UTC
+## Latest list — 2026-12-13 07:18 UTC
 
-New crates published between 2026-12-13 05:19 UTC and 2026-12-13 06:20 UTC.
+New crates published between 2026-12-13 06:20 UTC and 2026-12-13 07:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T06-20-56-151344Z.csv)
+[Full CSV](data/new-crates-2026-12-13T07-18-54-613098Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 05:23:45 | [rustcanvas-swipe-row](https://crates.io/crates/rustcanvas-swipe-row) | 0.1.0 | 0 | Swipe to delete, complete or reveal a button on list rows, for rustcanvas apps |
-| 2026-12-13 05:24:04 | [zhiyilink](https://crates.io/crates/zhiyilink) | 0.2.2 | 0 | Type-checker for Specs — deterministic, zero-LLM Spec <-> Code drift checker |
-| 2026-12-13 05:25:17 | [orr_dlss](https://crates.io/crates/orr_dlss) | 0.0.1 | 0 | DLSS ray reconstruction, super resolution, DLAA and frame generation through NV… |
-| 2026-12-13 05:27:02 | [tex-packer-layout](https://crates.io/crates/tex-packer-layout) | 0.4.0 | 0 | Zero-dependency no_std 2D rectangle layout kernel and dynamic GPU-friendly atla… |
-| 2026-12-13 05:27:10 | [spss-language-server](https://crates.io/crates/spss-language-server) | 0.1.0 | 0 | A language server for SPSS command syntax |
-| 2026-12-13 05:27:31 | [tex-packer-pipeline](https://crates.io/crates/tex-packer-pipeline) | 0.4.0 | 0 | Declarative atlas.toml asset build pipeline with BLAKE3 caching, incremental UV… |
-| 2026-12-13 05:28:57 | [laravel-rust-automation](https://crates.io/crates/laravel-rust-automation) | 0.1.0 | 0 | Open-source (MIT) automation, workflow execution, integration, and AI agent orc… |
-| 2026-12-13 05:29:17 | [viso-secure-storage](https://crates.io/crates/viso-secure-storage) | 0.1.0 | 0 | Small secrets (tokens, passwords, keys) in each OS's credential store, scoped t… |
-| 2026-12-13 05:30:28 | [squirreel](https://crates.io/crates/squirreel) | 0.1.0 | 0 | Squirreel: stash every Apple TV purchase on your own NAS or disk through the TV… |
-| 2026-12-13 05:31:01 | [syntaxstat](https://crates.io/crates/syntaxstat) | 0.1.0 | 0 | A Git diff driver that reports the number of syntax tokens added and removed |
-| 2026-12-13 05:31:17 | [glottis](https://crates.io/crates/glottis) | 1.0.53 | 0 | A no_std formant text-to-speech synthesizer for English |
-| 2026-12-13 05:32:35 | [cotter-proto](https://crates.io/crates/cotter-proto) | 0.1.0-alpha.1 | 0 | Wire types exchanged between a cotter server and its clients |
-| 2026-12-13 05:32:42 | [cotter-transport](https://crates.io/crates/cotter-transport) | 0.1.0-alpha.1 | 0 | Local transport plumbing for cotter servers and clients |
-| 2026-12-13 05:32:51 | [cotter-transport-unix](https://crates.io/crates/cotter-transport-unix) | 0.1.0-alpha.1 | 0 | Unix domain socket transport for cotter servers and clients |
-| 2026-12-13 05:32:54 | [cotter-transport-named-pipe](https://crates.io/crates/cotter-transport-named-pipe) | 0.1.0-alpha.1 | 0 | Windows named-pipe transport for cotter servers and clients |
-| 2026-12-13 05:32:57 | [cotter-transport-local](https://crates.io/crates/cotter-transport-local) | 0.1.0-alpha.1 | 0 | The local cotter transport for the current target |
-| 2026-12-13 05:36:04 | [orr_egui](https://crates.io/crates/orr_egui) | 0.0.1 | 0 | Draws egui meshes into the orr UI layer. |
-| 2026-12-13 05:38:08 | [whereaway](https://crates.io/crates/whereaway) | 0.0.0 | 0 | Reserved. Nothing here yet. |
-| 2026-12-13 05:38:20 | [tree-sitter-plumlang](https://crates.io/crates/tree-sitter-plumlang) | 1.0.2 | 0 | Tree-sitter grammar for Plumlang |
-| 2026-12-13 05:39:26 | [viso-sensors](https://crates.io/crates/viso-sensors) | 0.1.0 | 0 | Rust abstractions for accessing native motion sensors (accelerometer, gyroscope… |
-| 2026-12-13 05:41:42 | [tree-sitter-ds2](https://crates.io/crates/tree-sitter-ds2) | 0.1.0 | 0 | DS2 grammar for tree-sitter |
-| 2026-12-13 05:41:45 | [tree-sitter-casl](https://crates.io/crates/tree-sitter-casl) | 0.1.0 | 0 | CASL grammar for tree-sitter |
-| 2026-12-13 05:41:52 | [tree-sitter-sas-lang](https://crates.io/crates/tree-sitter-sas-lang) | 0.1.0 | 0 | SAS grammar for tree-sitter |
-| 2026-12-13 05:43:02 | [blocks-desktop](https://crates.io/crates/blocks-desktop) | 3.2.0 | 0 | The blocks desktop renderer: draws a screen into an egui Ui |
-| 2026-12-13 05:46:44 | [orr_gpui](https://crates.io/crates/orr_gpui) | 0.0.1 | 0 | GPUI scene painter for orr. |
-| 2026-12-13 05:48:12 | [volt-cli-sdk](https://crates.io/crates/volt-cli-sdk) | 0.2.5 | 0 | Official Rust wrapper for the Volt CLI |
-| 2026-12-13 05:48:28 | [hep-xsec-data](https://crates.io/crates/hep-xsec-data) | 0.3.0 | 0 | Immutable, versioned physics reference packs with per-source provenance and lic… |
-| 2026-12-13 05:48:44 | [hep-xsec](https://crates.io/crates/hep-xsec) | 0.3.0 | 0 | Offline-first, typed particle physics cross-section lookup, validation, interpo… |
-| 2026-12-13 05:49:36 | [viso-share](https://crates.io/crates/viso-share) | 0.1.0 | 0 | Rust abstractions for showing native system share sheets on multiple platforms |
-| 2026-12-13 05:49:47 | [bald-layout-bin-hinted](https://crates.io/crates/bald-layout-bin-hinted) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 05:50:24 | [webcrawl](https://crates.io/crates/webcrawl) | 0.1.0 | 0 | Official Rust SDK for Webcrawl (search, scrape, parse, map, crawl, extract) |
-| 2026-12-13 05:57:39 | [md_curation](https://crates.io/crates/md_curation) | 0.1.0 | 0 | Markdown curation toolkit: frontmatter, sections, details blocks, footnotes, in… |
-| 2026-12-13 05:58:02 | [orr_metalfx](https://crates.io/crates/orr_metalfx) | 0.0.1 | 0 | MetalFX denoised and temporal upscaling and frame interpolation on orr's Metal… |
-| 2026-12-13 05:58:26 | [azalea-codec-macros](https://crates.io/crates/azalea-codec-macros) | 0.17.0+mc26.4 | 0 | Macros used internally by azalea-codec. |
-| 2026-12-13 05:58:35 | [wind-rustls](https://crates.io/crates/wind-rustls) | 0.23.48-1 | 0 | Wind fork of rustls. Rustls is a modern TLS library written in Rust. |
-| 2026-12-13 05:59:20 | [wind-rustls-platform-verifier](https://crates.io/crates/wind-rustls-platform-verifier) | 0.7.0-1 | 0 | Wind fork of rustls-platform-verifier. rustls-platform-verifier supports verify… |
-| 2026-12-13 05:59:42 | [azalea-codec](https://crates.io/crates/azalea-codec) | 0.17.0+mc26.4 | 0 | Serialization/deserialization of Minecraft data structures. |
-| 2026-12-13 05:59:49 | [viso-sqlite](https://crates.io/crates/viso-sqlite) | 0.1.0 | 0 | A local SQLite database for Viso apps: one connection per file on a thread of i… |
-| 2026-12-13 05:59:54 | [silvan-schema](https://crates.io/crates/silvan-schema) | 0.4.0 | 0 | Shared types for Silvan templates, CSS, layout geometry and display lists |
-| 2026-12-13 05:59:55 | [silvan-text](https://crates.io/crates/silvan-text) | 0.4.0 | 0 | Font fallback, shaping, paragraph layout and glyph rendering for Silvan |
-| 2026-12-13 05:59:55 | [silvan-vector](https://crates.io/crates/silvan-vector) | 0.4.0 | 0 | Path geometry, SVG preparation and Slug encoding for Silvan |
-| 2026-12-13 05:59:56 | [silvan-compiler](https://crates.io/crates/silvan-compiler) | 0.4.0 | 0 | HTML template, CSS and SVG compilation for Silvan |
-| 2026-12-13 05:59:57 | [silvan-core](https://crates.io/crates/silvan-core) | 0.4.0 | 0 | Retained documents, signals, layout, controls and events for Silvan |
-| 2026-12-13 06:00:07 | [bald-resolve-extract-symbols](https://crates.io/crates/bald-resolve-extract-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 06:00:25 | [azalea-registry-builtin](https://crates.io/crates/azalea-registry-builtin) | 0.17.0+mc26.4 | 0 | A subset of azalea-registry that only contains the base builtin registries. |
-| 2026-12-13 06:01:38 | [azalea-physics-collision](https://crates.io/crates/azalea-physics-collision) | 0.17.0+mc26.4 | 0 | Some primitive types from `azalea-physics`. |
-| 2026-12-13 06:02:08 | [bald-output-content-validate](https://crates.io/crates/bald-output-content-validate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 06:02:20 | [bald-resolve-extract-speculate](https://crates.io/crates/bald-resolve-extract-speculate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 06:02:28 | [bald-resolve-extract-walks](https://crates.io/crates/bald-resolve-extract-walks) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 06:03:28 | [aes70-controller](https://crates.io/crates/aes70-controller) | 0.1.0-alpha.3 | 0 | AES70 controller side: a networking-free connection core that sends commands to… |
-| 2026-12-13 06:04:42 | [ignit_physics](https://crates.io/crates/ignit_physics) | 1.8.0 | 0 | Backend-agnostic physics foundation for Ignit |
-| 2026-12-13 06:04:43 | [ignit_serialization](https://crates.io/crates/ignit_serialization) | 1.8.0 | 0 | Document format detection and serialization for Ignit |
-| 2026-12-13 06:04:48 | [ignit_editor](https://crates.io/crates/ignit_editor) | 1.8.0 | 0 | Editor shell for Ignit: panels, selection, properties, and snapshot undo/redo |
-| 2026-12-13 06:06:08 | [devs-you-mcp](https://crates.io/crates/devs-you-mcp) | 0.1.2 | 0 | Official Model Context Protocol (MCP) SDK & documentation crate for devs.you —… |
-| 2026-12-13 06:08:21 | [bald-resolve-extract-drain](https://crates.io/crates/bald-resolve-extract-drain) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 06:08:50 | [orr_pack](https://crates.io/crates/orr_pack) | 0.0.1 | 0 | Cooked asset archives for orr: container, asset formats and CPU readers. |
-| 2026-12-13 06:09:57 | [viso-updater](https://crates.io/crates/viso-updater) | 0.1.0 | 0 | Self-updates for Viso desktop apps: a signed feed checked, its package download… |
-| 2026-12-13 06:10:17 | [silvan-wgpu](https://crates.io/crates/silvan-wgpu) | 0.4.0 | 0 | GPU rendering, compositing and offscreen output for Silvan |
-| 2026-12-13 06:10:26 | [bald-macho-dylib-stamp](https://crates.io/crates/bald-macho-dylib-stamp) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 06:11:09 | [trytebox-cpu](https://crates.io/crates/trytebox-cpu) | 0.4.2 | 0 | Clean-room zero-dependency RV64GC CPU, IEEE-754 softfloat, and sparse COW MMU f… |
-| 2026-12-13 06:11:09 | [trytebox-fs](https://crates.io/crates/trytebox-fs) | 0.4.2 | 0 | Clean-room zero-dependency layered COW VFS, SHA-256 Merkle receipts, and gzip/t… |
-| 2026-12-13 06:11:10 | [trytebox-kern](https://crates.io/crates/trytebox-kern) | 0.4.2 | 0 | Clean-room zero-dependency pure-Rust RV64GC Linux-ABI kernel and ExecReceipt en… |
-| 2026-12-13 06:11:11 | [trytebox](https://crates.io/crates/trytebox) | 0.4.2 | 0 | Zero-crate air-gapped RV64GC Linux sandbox CLI, multi-core Best-of-N MCP server… |
-| 2026-12-13 06:14:46 | [ignit_physics_2d](https://crates.io/crates/ignit_physics_2d) | 1.8.0 | 0 | 2D physics backend for Ignit, built on Rapier 2D |
-| 2026-12-13 06:14:54 | [rustcanvas-wheel](https://crates.io/crates/rustcanvas-wheel) | 0.1.0 | 0 | Picker wheel (a drum of rows) with drag, flick and tap, for rustcanvas apps |
-| 2026-12-13 06:16:27 | [ignit_physics_3d](https://crates.io/crates/ignit_physics_3d) | 1.8.0 | 0 | 3D physics backend for Ignit, built on Rapier 3D |
-| 2026-12-13 06:16:28 | [ignit_ui_editor](https://crates.io/crates/ignit_ui_editor) | 1.8.0 | 0 | WYSIWYG editor for Ignit UI documents |
-| 2026-12-13 06:17:53 | [ignit_scene_editor](https://crates.io/crates/ignit_scene_editor) | 1.8.0 | 0 | Scene document editor for Ignit procedural scenes |
-| 2026-12-13 06:20:14 | [devpossible-ton](https://crates.io/crates/devpossible-ton) | 0.2.0-alpha.1 | 0 | Native TON document parsing, formatting, serialization and schema validation |
-| 2026-12-13 06:20:33 | [silvan-macros](https://crates.io/crates/silvan-macros) | 0.4.0 | 0 | Procedural macros for Silvan components, HTML templates, CSS and SVG |
+| 2026-12-13 06:21:24 | [orr_cook](https://crates.io/crates/orr_cook) | 0.0.1 | 0 | Asset cook for orr: importers, processing and the archive tools. |
+| 2026-12-13 06:21:26 | [orr_scene](https://crates.io/crates/orr_scene) | 0.0.1 | 0 | Scenes for orr: GPU scene tables, per-frame uploads, views and the frame skelet… |
+| 2026-12-13 06:22:07 | [sorane-mark](https://crates.io/crates/sorane-mark) | 0.1.0 | 0 | Rust Markdown rendering with Sorane extensions and structured data previews |
+| 2026-12-13 06:23:18 | [rust-ctrader-connector](https://crates.io/crates/rust-ctrader-connector) | 0.1.0 | 0 | Rust client for cTrader Open API (Protobuf over TLS TCP / WSS + REST OAuth) |
+| 2026-12-13 06:24:50 | [pickat](https://crates.io/crates/pickat) | 0.0.0 | 0 | Pickat, the broker |
+| 2026-12-13 06:24:52 | [pickat-core](https://crates.io/crates/pickat-core) | 0.0.0 | 0 | The core library for Pickat |
+| 2026-12-13 06:24:54 | [pickat-agent](https://crates.io/crates/pickat-agent) | 0.0.0 | 0 | The agent for Pickat |
+| 2026-12-13 06:24:56 | [pickat-ally](https://crates.io/crates/pickat-ally) | 0.0.0 | 0 | An ally of Pickat |
+| 2026-12-13 06:25:38 | [pinleaf-core](https://crates.io/crates/pinleaf-core) | 0.2.4 | 0 | Core coordinate transforms, multi-view freeze-and-branch trail graph, scroll po… |
+| 2026-12-13 06:25:40 | [pinleaf-engine](https://crates.io/crates/pinleaf-engine) | 0.2.4 | 0 | Pure-Rust PDF rendering, two-column text extraction, regex search, heuristic sm… |
+| 2026-12-13 06:25:41 | [pinleaf-annot](https://crates.io/crates/pinleaf-annot) | 0.2.4 | 0 | Pure-Rust ISO-32000 PDF annotation (/Annots) loader and incremental writer with… |
+| 2026-12-13 06:25:43 | [pinleaf](https://crates.io/crates/pinleaf) | 0.2.4 | 0 | Fast, pure-Rust, GPU-accelerated multi-view PDF reader with Freeze-and-Branch r… |
+| 2026-12-13 06:26:26 | [ignit_editor_app](https://crates.io/crates/ignit_editor_app) | 1.8.0 | 0 | Unified Ignit editor application shell for UI and scene documents |
+| 2026-12-13 06:26:52 | [phieng-math](https://crates.io/crates/phieng-math) | 0.5.0 | 0 | Math utilities for physics engine |
+| 2026-12-13 06:28:25 | [phieng-collision](https://crates.io/crates/phieng-collision) | 0.5.0 | 0 | Collision detection for physics engine |
+| 2026-12-13 06:29:57 | [phieng-broadphase](https://crates.io/crates/phieng-broadphase) | 0.5.0 | 0 | Broad phase collision detection for physics engine |
+| 2026-12-13 06:30:51 | [silvan-winit](https://crates.io/crates/silvan-winit) | 0.4.0 | 0 | Native desktop windows, input and accessibility integration for Silvan |
+| 2026-12-13 06:31:30 | [phieng-electromagnetics](https://crates.io/crates/phieng-electromagnetics) | 0.5.0 | 0 | Electrostatics and electrodynamics for the PhiEng physics engine |
+| 2026-12-13 06:32:47 | [ferros3](https://crates.io/crates/ferros3) | 0.1.0 | 0 | A high-performance, minimalist S3-compatible proxy written in Rust. |
+| 2026-12-13 06:32:48 | [orr_lighting](https://crates.io/crates/orr_lighting) | 0.0.1 | 0 | Light transport for orr: the real-time OpenPBR BSDF, light selection and presam… |
+| 2026-12-13 06:33:02 | [phieng-quantum](https://crates.io/crates/phieng-quantum) | 0.5.0 | 0 | Quantum mechanics for physics engine |
+| 2026-12-13 06:36:45 | [pumpfun-trade](https://crates.io/crates/pumpfun-trade) | 1.0.0 | 0 | Rust client and CLI for a Pump.fun trading API: Lightning (server-signed) and L… |
+| 2026-12-13 06:39:45 | [reyamira-terma](https://crates.io/crates/reyamira-terma) | 0.7.0 | 0 | Terminal workspaces, automation, and testing for AI agents, with a CLI and MCP… |
+| 2026-12-13 06:41:07 | [silvan](https://crates.io/crates/silvan) | 0.4.0 | 0 | A retained-mode desktop GUI toolkit with compiled HTML and CSS, reactive signal… |
+| 2026-12-13 06:43:40 | [orr_window](https://crates.io/crates/orr_window) | 0.0.1 | 0 | What a window's OS reports for orr: the display's HDR state, luminance and refr… |
+| 2026-12-13 06:44:46 | [sorane-okfc](https://crates.io/crates/sorane-okfc) | 0.1.0 | 0 | Read, inspect and search SQLite-backed Open Knowledge Format containers |
+| 2026-12-13 06:44:46 | [phieng-dynamics](https://crates.io/crates/phieng-dynamics) | 0.5.0 | 0 | Rigid body dynamics and constraint solver |
+| 2026-12-13 06:47:21 | [husb311](https://crates.io/crates/husb311) | 0.1.0 | 0 | no_std Hynetek HUSB311 USB Type-C Power Delivery TCPC driver |
+| 2026-12-13 06:48:14 | [sorane-font](https://crates.io/crates/sorane-font) | 0.1.0 | 0 | Generate page-specific WOFF2 webfonts with ruby and Unicode variation sequence… |
+| 2026-12-13 06:54:09 | [orr_output](https://crates.io/crates/orr_output) | 0.0.1 | 0 | Display output for orr: exposure, tonemapping, display targets and presentation. |
+| 2026-12-13 06:57:24 | [phieng](https://crates.io/crates/phieng) | 0.5.0 | 0 | High performance physics engine for 2D and 3D games |
+| 2026-12-13 06:59:29 | [hpx-http2](https://crates.io/crates/hpx-http2) | 3.0.0 | 0 | HTTP/2 client and server (vendored fork of hyperium/h2 with fingerprint extensi… |
+| 2026-12-13 06:59:31 | [bald-resolve-extract-held](https://crates.io/crates/bald-resolve-extract-held) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 07:02:06 | [bald-elf-replace-budget](https://crates.io/crates/bald-elf-replace-budget) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 07:04:42 | [orr](https://crates.io/crates/orr) | 0.0.1 | 0 | A ray-tracing-first, deferred renderer: scenes, the frame and its fixed order. |
+| 2026-12-13 07:07:22 | [first_kyurious_crate](https://crates.io/crates/first_kyurious_crate) | 0.1.0 | 0 | just following the rust book... |
+| 2026-12-13 07:09:44 | [rust-assay](https://crates.io/crates/rust-assay) | 0.1.0 | 0 | A deterministic syntax checker for a small functional Rust profile |
+| 2026-12-13 07:11:06 | [weavon-alloc](https://crates.io/crates/weavon-alloc) | 0.3.1 | 0 | The counting global allocator of the weavon program |
+| 2026-12-13 07:11:14 | [weavon-scene](https://crates.io/crates/weavon-scene) | 0.3.1 | 0 | Format-neutral layout model of a Weavon source document |
+| 2026-12-13 07:11:15 | [weavon-align](https://crates.io/crates/weavon-align) | 0.3.1 | 0 | Links a filtered Weavon document to the layout model of its source |
+| 2026-12-13 07:12:45 | [piccat](https://crates.io/crates/piccat) | 0.0.0 | 0 | Piccat, the broker |
+| 2026-12-13 07:12:47 | [piccat-core](https://crates.io/crates/piccat-core) | 0.0.0 | 0 | The core library for Piccat |
+| 2026-12-13 07:12:50 | [piccat-agent](https://crates.io/crates/piccat-agent) | 0.0.0 | 0 | The agent for Piccat |
+| 2026-12-13 07:12:52 | [piccat-ally](https://crates.io/crates/piccat-ally) | 0.0.0 | 0 | An ally of Piccat |
+| 2026-12-13 07:13:04 | [rbrix](https://crates.io/crates/rbrix) | 0.1.0 | 0 | Lodolite Brix — Rust Brix ARM state machine and Linux runner |
+| 2026-12-13 07:14:18 | [cst816d](https://crates.io/crates/cst816d) | 0.1.0 | 0 | no_std CST816D self-capacitance touch controller driver for embedded-hal |
+| 2026-12-13 07:15:05 | [orr_animation](https://crates.io/crates/orr_animation) | 0.0.1 | 0 | Skeletal animation playback on orr: clips, crossfades, pose pools and the pose… |
 
 ## Data source
 
