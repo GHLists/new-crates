@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T13:20:54.674879Z,astra-agent,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Astra Agent Runtime core: model adapters, agent loop, tool system, permission policy and artifact model"
+2026-12-13T13:23:04.518451Z,neco-numeric-op,0.3.0,0,0,https://github.com/barineco/neco-algebra,"certified numeric operation trait, representation profiles, orthogonal outcomes, and error verification connected to neco-quotient certificates"
+2026-12-13T13:23:22.883439Z,simcache,0.0.1,0,0,https://github.com/simcache/simcache,Semantic caching library (early development placeholder)
+2026-12-13T13:23:40.643529Z,hrcom,0.1.0,0,0,https://github.com/Akheke/cli-gadget-gifts,It acts as a spokesperson for your computer
+2026-12-13T13:24:26.648554Z,cingulate-grant,0.1.0,0,0,https://github.com/cortexkit/cingulate,Canonical grant payloads and deterministic grant cards
+2026-12-13T13:30:49.021952Z,haplak-config,0.1.0,0,0,https://github.com/fadedbee/haplak,"Haplak's cluster configs: each node's config file for a local or deployed cluster, shared by apps and the creator (serde only)"
+2026-12-13T13:31:03.985703Z,oxshogi,0.1.0,0,0,https://github.com/Rioh1118/oxshogi,"Shogi game records and rules: KIF / KI2 / CSA / JKF / SFEN / USEN readers and writers, a branching record tree, move notation, and legal moves, repetition and impasse"
+2026-12-13T13:31:06.435692Z,oxshogi-book,0.1.0,0,0,https://github.com/Rioh1118/oxshogi,YaneuraOu opening books (text .db and binary .ybb) read from and written to a given reader or writer
+2026-12-13T13:31:07.230041Z,oxshogi-usi,0.1.0,0,0,https://github.com/Rioh1118/oxshogi,"USI engine messages and a state machine for one engine, without processes, I/O or clocks"
+2026-12-13T13:31:19.00209Z,verilang-core,0.1.0,0,0,https://github.com/Theoistic/Veri,"Veri: numbers, syntax, checker, interpreter, search, prove, algebra, calculus, numerical estimation and the host interface"
+2026-12-13T13:31:21.228694Z,verilang-cli,0.1.0,0,0,https://github.com/Theoistic/Veri,Veri: the veri command-line tool
+2026-12-13T13:31:25.293749Z,haplak-consensus,0.1.0,0,0,https://github.com/fadedbee/haplak,QuePaxa consensus (SOSP 2023) replicating an append-only log of strings
+2026-12-13T13:31:42.657254Z,haplak-db-macros,0.1.0,0,0,https://github.com/fadedbee/haplak,#[haplak_db::model] for haplak-db
+2026-12-13T13:32:03.952114Z,haplak-message,0.1.0,0,0,https://github.com/fadedbee/haplak,"A translatable message: a catalogue key and its arguments, shared by haplak-db and haplak-view"
+2026-12-13T13:32:21.384992Z,haplak-view-macros,0.1.0,0,0,https://github.com/fadedbee/haplak,#[derive(Template)] for haplak-view: compiles HEEx-like template files
+2026-12-13T13:33:01.852561Z,image_editor_ai,0.1.0,0,0,,"Edit instruction builder and website link helper for Image Editor AI, a free AI image editor that edits images with a text prompt (https://imageeditor-ai.com/)"
+2026-12-13T13:39:50.547531Z,wasm-fmt-wit,0.0.0,0,0,https://github.com/wasm-fmt/bridge,WIT definitions for wasm-fmt (wip)
+2026-12-13T13:40:30.068106Z,wasm-fmt-component,0.0.0,0,0,https://github.com/wasm-fmt/bridge,WebAssembly component builder for wasm-fmt (wip)
+2026-12-13T13:40:38.097051Z,haplak-tls,0.1.0,0,0,https://github.com/fadedbee/haplak,"TLS for webservers embedding a QuePaxa node: each node gets its own Let's Encrypt (ACME) certificate, validated by DNS-01 through the cluster's own DNS"
+2026-12-13T13:41:26.723498Z,anydb_cdc,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Ordered TiCDC change stream, ResolvedTs batching, PD safe points and anti-loop replication filtering"
+2026-12-13T13:43:28.415374Z,anydb_catalog,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Unlimited u64 catalog namespace, Mode A/B layout, sharded ids and per-core metadata cache"
+2026-12-13T13:45:30.7784Z,anydb_autoid,0.1.0,0,0,https://atomgit.com/anydb/anydb,Adaptive zero-waste auto-increment windows and bounded per-core caches
+2026-12-13T13:45:44.385835Z,tencent-cloud-cvm,0.1.1,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud CVM (Cloud Virtual Machine) Rust SDK
+2026-12-13T13:45:46.305876Z,tencent-cloud-kms,0.1.1,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud KMS Rust SDK
+2026-12-13T13:45:49.670858Z,tencent-cloud-lighthouse,0.1.1,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud Lighthouse (轻量应用服务器) Rust SDK
+2026-12-13T13:45:54.854307Z,tencent-cloud-teo,0.1.1,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud EdgeOne (TEO) Rust SDK
+2026-12-13T13:45:56.807145Z,tencent-cloud-tke,0.1.1,0,0,https://github.com/jefferywang/tencent-cloud-sdk,Tencent Cloud TKE (容器服务) Rust SDK
+2026-12-13T13:46:13.411356Z,mires-marker-abi,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,Zero-dependency shared wire format for js!{} blocks and #[js_extern] descriptors in mires
+2026-12-13T13:46:18.681585Z,mires-config,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,Shared zero-heavy-dependency configuration types and toolchain helpers for mires
+2026-12-13T13:46:24.055593Z,mires-bindgen,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,Pure-Rust TypeScript .d.ts to mires js_bindings! / #[js_interface] generator
+2026-12-13T13:46:34.941923Z,mires-react-macro,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,Procedural macros (`rsx!` and `#[component]`) for building React 19 applications in Rust with mires
+2026-12-13T13:46:44.734885Z,mires-macro,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,"Procedural macros for js!{}, js_bindings!, #[js_export], #[js_opaque], #[js_interface], and #[derive(ToJs, FromJs)] in mires"
+2026-12-13T13:47:21.866033Z,anydb_copr,0.1.0,0,0,https://atomgit.com/anydb/anydb,ExprIr to TiPB coprocessor expression compiler for anydb
+2026-12-13T13:47:44.026976Z,dope-fiber-gen,0.79.0,0,0,https://github.com/dope-rs/dope,Procedural macros for dope
+2026-12-13T13:49:52.019705Z,anydb_index,0.1.0,0,0,https://atomgit.com/anydb/anydb,"TiKV-aligned secondary, clustered, partial, expression and HNSW vector indexes with online backfill"
+2026-12-13T13:50:05.200199Z,ttwright-core,0.7.0,0,0,https://github.com/JorisJonkers-dev/ttwright-rs,"The TTW and MPI installer library: MPI packages, manifests, checks, asset operations, archives, resume."
+2026-12-13T13:50:27.011314Z,nv-scene,0.1.0,0,0,https://github.com/JorisJonkers-dev/nv-rs,"Scene capture for nv-rs: the place file (versioned TOML subset) and the request the engine reads at start (docs/fork/SCENE.md). Pure: no engine, no game data"
+2026-12-13T13:50:30.602718Z,ttwright-cli,0.7.0,0,0,https://github.com/JorisJonkers-dev/ttwright-rs,"The ttwright command: install, inspect and verify MPI packages, with JSON result and event Contracts."
+2026-12-13T13:52:10.444618Z,anydb_mariadb_repl,0.1.0,0,0,https://atomgit.com/anydb/anydb,MariaDB 13 binlog v4 and GTID replication over TiKV CDC
+2026-12-13T13:53:24.339337Z,rong_intl_tz,0.9.0,0,0,https://github.com/LingXia-Dev/Rong,"Time zones for rong_intl; internal, use the standard Intl through rong's intl feature"
+2026-12-13T13:54:06.780231Z,lodwright-assets,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,BSA v104 archive reader and the loose-over-archive resolver of lodwright.
+2026-12-13T13:54:17.93873Z,lodwright-contract,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,"The documents lodwright prints for its callers (plan v1, result v1, events), their JSON Schemas and digests."
+2026-12-13T13:54:21.370284Z,lodwright-core,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,"Clean-room core of lodwright: format readers and writers, heightfield and raster math."
+2026-12-13T13:55:06.584155Z,haplak-view,0.1.0,0,0,https://github.com/fadedbee/haplak,"A Phoenix LiveView server in Rust, for the unmodified LiveView JavaScript client"
+2026-12-13T13:57:41.718811Z,anydb_partition,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Declarative partition routing, streaming scans and pruning on TiKV 9"
+2026-12-13T14:00:38.509662Z,mires-build,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,Cargo build.rs helper for embedding Mires-compiled Rust-to-JavaScript crates
+2026-12-13T14:00:39.691972Z,op-sdk-rust-shared,1.0.1,0,0,https://github.com/tuxmonteiro/op-sdk-rust,"Shared types, errors and wire helpers for op-sdk-rust"
+2026-12-13T14:01:19.047218Z,op-sdk-rust-bridge,1.0.1,0,0,https://github.com/tuxmonteiro/op-sdk-rust,Embedded-CPython bridge to the vendored 1Password Python SDK
+2026-12-13T14:03:03.199287Z,mockingcrab,0.1.0,0,0,https://github.com/Vanshika-Rana/mockingcrab,"A fake REST API from one JSON file. One command, no Node, no Docker."
+2026-12-13T14:07:27.99666Z,anydb_plan,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Dialect-generic SQL binder, four-level namespace and TiKV 9 cost-based optimizer"
+2026-12-13T14:08:04.247746Z,fault-harness,0.1.0,0,0,https://github.com/resplix/fault-harness,Deterministic crash and recovery campaigns for infrastructure workers.
+2026-12-13T14:08:43.712525Z,binforge,0.1.0-alpha.4,0,0,,"Binary database engine in Rust with schema-based struct mode, compression, encryption, and zero-copy mmap reads."
+2026-12-13T14:08:58.931932Z,lodwright-dds,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,"DDS writing with legacy headers, resize, mip chains and BC1, BC3 and BC5 encoding, with a decoder for tests."
+2026-12-13T14:10:33.09526Z,mcp-policyproxy,0.1.0,0,0,https://github.com/Eszetael/mcp-policyproxy,"A fail-closed local MCP policy proxy with tool pinning, DLP and taint control"
+2026-12-13T14:11:41.738269Z,allspark_macros,0.1.0,0,0,https://github.com/oxidized-js/xenos,Procedural macros for the Allspark runtime.
+2026-12-13T14:12:30.444502Z,allspark,0.1.0,0,0,https://github.com/oxidized-js/xenos,"A lightweight, thread-per-core async runtime built on mio with zero-allocation wakers, timers, TCP/UDP networking, and TLS"
+2026-12-13T14:14:58.364195Z,scrappling-rs,0.1.0,0,0,,"A lightweight web scraper with CSS selectors, plus an optional terminal UI"
+2026-12-13T14:15:22.662027Z,rong_intl,0.9.0,0,0,https://github.com/LingXia-Dev/Rong,ECMA-402 Intl for RongJS engines that have none; use it through rong's intl feature
+2026-12-13T14:15:49.912811Z,rong_quickjs_jit,0.9.0,0,0,https://github.com/LingXia-Dev/Rong,"Cranelift baseline JIT compiler for RongJS on QuickJS; internal to rong_quickjs, use rong::quickjs::jit"
+2026-12-13T14:16:18.201139Z,rong_jsvm_sys,0.9.0,0,0,https://github.com/LingXia-Dev/Rong,JSVM FFI bindings for RongJS
+2026-12-13T14:17:03.970007Z,rong_jsvm,0.9.0,0,0,https://github.com/LingXia-Dev/Rong,JSVM backend for RongJS
+2026-12-13T14:18:26.417935Z,anydb_gen,0.1.0,0,0,https://atomgit.com/anydb/anydb,Dialect-aware SQL writer and PostgreSQL-compatible EXPLAIN (TIKV) renderer
+2026-12-13T14:19:37.995831Z,lodwright-nif,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,"Clean-room generic reader and writer for the NIF 20.2.0.7 container, with typed shape blocks."
+2026-12-13T14:20:07.356043Z,vfa-engine,0.1.0,0,0,https://github.com/VincentChuWaiChow/vanguard-frontier-agentic,"Presentation-free engine (catalog, policy, federation, persistence, reports) behind the Vanguard Frontier Agentic terminal and desktop clients"
