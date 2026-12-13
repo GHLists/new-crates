@@ -1,0 +1,28 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T10:24:02.477759Z,abmseed-core,0.1.0,0,0,https://github.com/kent-tokyo/abmseed,Deterministic primitives for agent-based simulations
+2026-12-13T10:24:05.164651Z,abmseed,0.1.0,0,0,https://github.com/kent-tokyo/abmseed,Reproducible agent-based simulation models and experiments
+2026-12-13T10:24:12.576458Z,abmseed-models,0.1.0,0,0,https://github.com/kent-tokyo/abmseed,Built-in agent-based models for abmseed
+2026-12-13T10:24:14.72233Z,abmseed-games,0.1.0,0,0,https://github.com/kent-tokyo/abmseed,Seeded repeated two-player games and round robin tournaments
+2026-12-13T10:26:25.936753Z,shbtc-halo2-wallet,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin variant A: wallet scanning, recovery, note selection and transfer construction (docs/PROFILE-A.md)"
+2026-12-13T10:36:36.750979Z,tamil-morph,0.4.0,0,0,https://github.com/abishtakan/tamil-toolkit,"Literary Tamil morphology, lemmatization, and case analysis"
+2026-12-13T10:37:19.196597Z,shbtc-vesta-ecc,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,halo2_gadgets' ECC chip ported from Pallas points in an Fp circuit to Vesta points in an Fq circuit (docs/REPLAY-PROOF-A.md 3.3)
+2026-12-13T10:39:59.593957Z,rustcanvas-chrome,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-chrome,"iOS-style screen chrome for rustcanvas apps: navigation bars, large title, glass tab bar, parallax list"
+2026-12-13T10:41:07.355504Z,xhist,0.1.0,0,0,https://github.com/AsakuraMizu/xhist,Search and inspect coding agent history across applications
+2026-12-13T10:46:34.691405Z,libev-haproxy,0.1.0,0,0,https://github.com/libev/libhaproxy,A collection of HAPROXY extensions for libev that make use with load balancers easier
+2026-12-13T10:47:08.775853Z,lance-compression-estimation,0.1.0,0,0,https://github.com/dentiny/lance-compression-inspector,Probing and encoding-aware optimization estimates for Lance files
+2026-12-13T10:52:45.453119Z,ofac-geofence,0.1.0,0,0,,"IP geofence for OFAC comprehensively sanctioned jurisdictions: Iran, North Korea, Cuba bundled (RIR stats, IPv4+IPv6, zero deps); Crimea and so-called DNR/LNR via the region feed at https://tensorust…"
+2026-12-13T10:55:00.889486Z,blog-server,0.1.0,0,0,https://github.com/TerakomariGandesblood/my-crates,File upload and download server
+2026-12-13T10:55:21.380005Z,mini-file-server,0.1.0,0,0,https://github.com/TerakomariGandesblood/my-crates,File upload and download server
+2026-12-13T10:57:50.648521Z,shbtc-halo2-replay,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin variant A: the accumulated replay proof (docs/REPLAY-PROOF-A.md) — the recursive verifier circuits over the Pasta cycle, the batch relation, the step prover and the decider"
+2026-12-13T10:57:51.258561Z,shbtc-wallet,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin: wallet scanning, recovery and transfer construction"
+2026-12-13T11:02:52.922006Z,emailit-laravel,0.1.0,0,0,https://github.com/emailit/emailit-laravel-rust,Laravel for Rust integration for the Emailit Email API
+2026-12-13T11:05:42.066516Z,shbtc-halo2-cli,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin variant A: the family's commands behind the `sb` binary (profile, wallets, mint, send, sync, scan)"
+2026-12-13T11:12:03.710003Z,laravel-tia-rs,0.1.0,0,0,https://github.com/jfatr/laravel-tia-rs,Test impact analysis for Laravel for Rust suites: run only the tests whose covered code changed
+2026-12-13T11:13:14.112106Z,wpa_core,33.0.0,0,0,https://github.com/reanimus/wpa_core,A no_std WPA/WPA2/WPA3-Personal and OWE supplicant that follows upstream Fuchsia releases
+2026-12-13T11:13:47.977818Z,josef,0.1.0,0,0,https://github.com/gahag/josef,Idiomatic Rust implementation for JOSE/JWS/JWE/JWT
+2026-12-13T11:14:00.60548Z,laravel-rewards,0.1.0,0,0,https://github.com/riseno/laravel-rewards,"Loyalty points for Laravel Rust: an append-only ledger that stays exact across servers, earning rules, FIFO expiry, refunds that take points back, tiers with perks, and a rewards catalog that never o…"
+2026-12-13T11:16:36.448773Z,shbtc-indexer,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin: deterministic replay of transfer envelopes from the Bitcoin chain
+2026-12-13T11:16:43.717235Z,laravel-browser-rs,0.1.0,0,0,https://github.com/jfatr/laravel-browser-rs,Browser tests for Laravel for Rust that drive a separate frontend against the test's own application
+2026-12-13T11:19:05.840081Z,lx-aura-webclap,0.18.0,0,0,https://github.com/LX-Audiolabs/aura,AURA WebCLAP — openDAW page↔plugin frame codec and panel assets
+2026-12-13T11:19:20.062639Z,tailgeo,0.1.0,0,0,https://github.com/89jobrien/tailnet-tools,"Location fixes, GPX/OwnTracks parsing, trip odometer, geofences, and slippy-tile math for tailnet tools"
+2026-12-13T11:19:21.91529Z,tailconfig,0.1.0,0,0,https://github.com/89jobrien/tailnet-tools,Tiny key=value config and form parsing for tailnet tools

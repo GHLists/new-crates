@@ -8,52 +8,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 10:19 UTC
+## Latest list — 2026-12-13 11:19 UTC
 
-New crates published between 2026-12-13 09:18 UTC and 2026-12-13 10:19 UTC.
+New crates published between 2026-12-13 10:19 UTC and 2026-12-13 11:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T10-19-26-930367Z.csv)
+[Full CSV](data/new-crates-2026-12-13T11-19-42-9813Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 09:18:44 | [eay-gateway-core](https://crates.io/crates/eay-gateway-core) | 0.18.0 | 0 | Provider routing, accounts, translators and storage behind eay-gateway |
-| 2026-12-13 09:19:12 | [shbtc-common](https://crates.io/crates/shbtc-common) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: family-agnostic code shared by the paper implementation and i… |
-| 2026-12-13 09:19:13 | [shbtc-halo2-proofs](https://crates.io/crates/shbtc-halo2-proofs) | 0.1.0-pre.1 | 0 | halo2_proofs 0.3.5 with read-only accessors made public and an earlier proof's… |
-| 2026-12-13 09:19:14 | [shbtc-primitives](https://crates.io/crates/shbtc-primitives) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: field, curve, Poseidon and encoding primitives |
-| 2026-12-13 09:19:18 | [shbtc-core](https://crates.io/crates/shbtc-core) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: keys, addresses, notes, envelopes and the note tree |
-| 2026-12-13 09:19:19 | [shbtc-halo2-gadgets](https://crates.io/crates/shbtc-halo2-gadgets) | 0.1.0-pre.1 | 0 | halo2_gadgets 0.5.0 unchanged but for its halo2_proofs, which is shbtc-halo2-pr… |
-| 2026-12-13 09:19:36 | [matchalatte-laravel](https://crates.io/crates/matchalatte-laravel) | 0.1.0 | 0 | Cafe backend orchestration that wires every package into usable use cases. |
-| 2026-12-13 09:20:05 | [zwc-sdk](https://crates.io/crates/zwc-sdk) | 0.2.0 | 0 | High-level SDK for building ZWC applications with minimal boilerplate |
-| 2026-12-13 09:20:10 | [eay-gateway](https://crates.io/crates/eay-gateway) | 0.18.0 | 0 | Local OpenAI-compatible AI gateway: one endpoint for your AI subscriptions and… |
-| 2026-12-13 09:20:15 | [bald-input-largest-first](https://crates.io/crates/bald-input-largest-first) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:23:55 | [schnorr448-ffi](https://crates.io/crates/schnorr448-ffi) | 0.1.0 | 0 | Raw Rust FFI bindings for libschnorr448 and libdecaf448. |
-| 2026-12-13 09:24:03 | [schnorr448](https://crates.io/crates/schnorr448) | 0.1.0 | 0 | Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation,… |
-| 2026-12-13 09:25:26 | [outsy-relay](https://crates.io/crates/outsy-relay) | 0.1.0 | 0 | Self-hosted Outsy relay forwarding opaque encrypted datagrams |
-| 2026-12-13 09:28:47 | [astra-runtime](https://crates.io/crates/astra-runtime) | 0.1.0 | 0 | Core runtime of the astra agent: agent loop (run), long-lived session (thread)… |
-| 2026-12-13 09:29:40 | [zwc](https://crates.io/crates/zwc) | 0.2.0 | 0 | Batteries-included web framework for Rust |
-| 2026-12-13 09:30:24 | [bald-layout-assign-finish](https://crates.io/crates/bald-layout-assign-finish) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:31:48 | [const-args](https://crates.io/crates/const-args) | 0.0.1 | 0 | A no_std, allocation-free argument parser with static argument specifications |
-| 2026-12-13 09:32:50 | [sinqtt](https://crates.io/crates/sinqtt) | 1.2.0 | 0 | MQTT to InfluxDB v3 bridge with flexible JSONPath transformation |
-| 2026-12-13 09:33:18 | [outsyd](https://crates.io/crates/outsyd) | 0.1.0 | 0 | Unprivileged Outsy node daemon: sessions, enforcement, scoped DNS |
-| 2026-12-13 09:38:58 | [laravel-wechat](https://crates.io/crates/laravel-wechat) | 0.1.0 | 0 | WeChat integration for Laravel Rust: Official Account and Mini Program APIs, wi… |
-| 2026-12-13 09:40:12 | [shbtc-circuit](https://crates.io/crates/shbtc-circuit) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: the transfer relation as R1CS and its Groth16 proofs |
-| 2026-12-13 09:40:13 | [shbtc-halo2-primitives](https://crates.io/crates/shbtc-halo2-primitives) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the Pasta field, Pallas curve, Poseidon and encodin… |
-| 2026-12-13 09:40:45 | [zwc-cli](https://crates.io/crates/zwc-cli) | 0.2.2 | 0 | Command-line interface library for ZWC framework |
-| 2026-12-13 09:42:20 | [bald-link-lto-fat](https://crates.io/crates/bald-link-lto-fat) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:45:50 | [hotstage](https://crates.io/crates/hotstage) | 0.0.1 | 0 | Run GitHub Actions workflows locally with high fidelity. Early development. |
-| 2026-12-13 09:46:30 | [shbtc-ceremony](https://crates.io/crates/shbtc-ceremony) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: multi-party Groth16 parameter generation (powers of tau and c… |
-| 2026-12-13 09:49:17 | [xml-sec-xades](https://crates.io/crates/xml-sec-xades) | 0.1.0 | 0 | Validate, create, augment and renew XAdES baseline signatures with xml-sec |
-| 2026-12-13 09:50:08 | [bald-pe-driver-inputs](https://crates.io/crates/bald-pe-driver-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:50:29 | [zurix](https://crates.io/crates/zurix) | 0.2.3 | 0 | CLI tool for ZWC framework - project scaffolding and development workflow |
-| 2026-12-13 09:52:02 | [rudof_rl](https://crates.io/crates/rudof_rl) | 0.3.49 | 0 | SPARQL 1.2 RL (SPARQL Rule Language) parser and inference engine for rudof |
-| 2026-12-13 09:56:30 | [shbtc-halo2-core](https://crates.io/crates/shbtc-halo2-core) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: keys, addresses, notes, encryption, leaves, nullifi… |
-| 2026-12-13 10:00:08 | [bald-pe-driver-search](https://crates.io/crates/bald-pe-driver-search) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 10:02:27 | [manfil-prebuilt](https://crates.io/crates/manfil-prebuilt) | 0.1.0 | 0 | Used to place the pre-built assets of manfil (https://github.com/takebox/manfil… |
-| 2026-12-13 10:05:25 | [rsalloc-core](https://crates.io/crates/rsalloc-core) | 0.1.0 | 0 | Implementation crate for the Rust port of mimalloc v3.7.2. Use rsalloc for the… |
-| 2026-12-13 10:05:28 | [rsalloc](https://crates.io/crates/rsalloc) | 0.1.0 | 0 | A Rust port of mimalloc v3.7.2 with a global allocator, thread-owned heaps and… |
-| 2026-12-13 10:06:30 | [shbtc-halo2-circuit](https://crates.io/crates/shbtc-halo2-circuit) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the transfer relation in Halo 2 over Pasta (docs/PR… |
-| 2026-12-13 10:10:23 | [bald-elf-replace-resolve-kept](https://crates.io/crates/bald-elf-replace-resolve-kept) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 10:16:36 | [shbtc-halo2-indexer](https://crates.io/crates/shbtc-halo2-indexer) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: deterministic replay of family-A envelopes from the… |
+| 2026-12-13 10:24:02 | [abmseed-core](https://crates.io/crates/abmseed-core) | 0.1.0 | 0 | Deterministic primitives for agent-based simulations |
+| 2026-12-13 10:24:05 | [abmseed](https://crates.io/crates/abmseed) | 0.1.0 | 0 | Reproducible agent-based simulation models and experiments |
+| 2026-12-13 10:24:12 | [abmseed-models](https://crates.io/crates/abmseed-models) | 0.1.0 | 0 | Built-in agent-based models for abmseed |
+| 2026-12-13 10:24:14 | [abmseed-games](https://crates.io/crates/abmseed-games) | 0.1.0 | 0 | Seeded repeated two-player games and round robin tournaments |
+| 2026-12-13 10:26:25 | [shbtc-halo2-wallet](https://crates.io/crates/shbtc-halo2-wallet) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: wallet scanning, recovery, note selection and trans… |
+| 2026-12-13 10:36:36 | [tamil-morph](https://crates.io/crates/tamil-morph) | 0.4.0 | 0 | Literary Tamil morphology, lemmatization, and case analysis |
+| 2026-12-13 10:37:19 | [shbtc-vesta-ecc](https://crates.io/crates/shbtc-vesta-ecc) | 0.1.0-pre.1 | 0 | halo2_gadgets' ECC chip ported from Pallas points in an Fp circuit to Vesta poi… |
+| 2026-12-13 10:39:59 | [rustcanvas-chrome](https://crates.io/crates/rustcanvas-chrome) | 0.1.0 | 0 | iOS-style screen chrome for rustcanvas apps: navigation bars, large title, glas… |
+| 2026-12-13 10:41:07 | [xhist](https://crates.io/crates/xhist) | 0.1.0 | 0 | Search and inspect coding agent history across applications |
+| 2026-12-13 10:46:34 | [libev-haproxy](https://crates.io/crates/libev-haproxy) | 0.1.0 | 0 | A collection of HAPROXY extensions for libev that make use with load balancers… |
+| 2026-12-13 10:47:08 | [lance-compression-estimation](https://crates.io/crates/lance-compression-estimation) | 0.1.0 | 0 | Probing and encoding-aware optimization estimates for Lance files |
+| 2026-12-13 10:52:45 | [ofac-geofence](https://crates.io/crates/ofac-geofence) | 0.1.0 | 0 | IP geofence for OFAC comprehensively sanctioned jurisdictions: Iran, North Kore… |
+| 2026-12-13 10:55:00 | [blog-server](https://crates.io/crates/blog-server) | 0.1.0 | 0 | File upload and download server |
+| 2026-12-13 10:55:21 | [mini-file-server](https://crates.io/crates/mini-file-server) | 0.1.0 | 0 | File upload and download server |
+| 2026-12-13 10:57:50 | [shbtc-halo2-replay](https://crates.io/crates/shbtc-halo2-replay) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the accumulated replay proof (docs/REPLAY-PROOF-A.m… |
+| 2026-12-13 10:57:51 | [shbtc-wallet](https://crates.io/crates/shbtc-wallet) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: wallet scanning, recovery and transfer construction |
+| 2026-12-13 11:02:52 | [emailit-laravel](https://crates.io/crates/emailit-laravel) | 0.1.0 | 0 | Laravel for Rust integration for the Emailit Email API |
+| 2026-12-13 11:05:42 | [shbtc-halo2-cli](https://crates.io/crates/shbtc-halo2-cli) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the family's commands behind the `sb` binary (profi… |
+| 2026-12-13 11:12:03 | [laravel-tia-rs](https://crates.io/crates/laravel-tia-rs) | 0.1.0 | 0 | Test impact analysis for Laravel for Rust suites: run only the tests whose cove… |
+| 2026-12-13 11:13:14 | [wpa_core](https://crates.io/crates/wpa_core) | 33.0.0 | 0 | A no_std WPA/WPA2/WPA3-Personal and OWE supplicant that follows upstream Fuchsi… |
+| 2026-12-13 11:13:47 | [josef](https://crates.io/crates/josef) | 0.1.0 | 0 | Idiomatic Rust implementation for JOSE/JWS/JWE/JWT |
+| 2026-12-13 11:14:00 | [laravel-rewards](https://crates.io/crates/laravel-rewards) | 0.1.0 | 0 | Loyalty points for Laravel Rust: an append-only ledger that stays exact across… |
+| 2026-12-13 11:16:36 | [shbtc-indexer](https://crates.io/crates/shbtc-indexer) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: deterministic replay of transfer envelopes from the Bitcoin c… |
+| 2026-12-13 11:16:43 | [laravel-browser-rs](https://crates.io/crates/laravel-browser-rs) | 0.1.0 | 0 | Browser tests for Laravel for Rust that drive a separate frontend against the t… |
+| 2026-12-13 11:19:05 | [lx-aura-webclap](https://crates.io/crates/lx-aura-webclap) | 0.18.0 | 0 | AURA WebCLAP — openDAW page↔plugin frame codec and panel assets |
+| 2026-12-13 11:19:20 | [tailgeo](https://crates.io/crates/tailgeo) | 0.1.0 | 0 | Location fixes, GPX/OwnTracks parsing, trip odometer, geofences, and slippy-til… |
+| 2026-12-13 11:19:21 | [tailconfig](https://crates.io/crates/tailconfig) | 0.1.0 | 0 | Tiny key=value config and form parsing for tailnet tools |
 
 ## Data source
 
