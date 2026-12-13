@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T22:25:07.777944Z,pled-harness-memory,1.2.0,0,0,https://github.com/tridtsatx/pled,"Shared (global) and per-project agent memory: SQLite + FTS5 store, dedupe, ranked recall, prompt index"
+2026-12-13T22:26:33.832895Z,aio-rs-shell,0.7.2,0,0,https://github.com/riagentic/aio-rs,"aio-rs's desktop host: the app's view tree in Rust, drawn by the shared Electron runtime"
+2026-12-13T22:27:33.160058Z,switchy_network,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Deterministic simulated network with partitions, latency, loss and node crashes"
+2026-12-13T22:29:32.757019Z,taracea,0.0.1,0,0,https://github.com/taracea/taracea,"A cross-platform UI framework for systems tools: one Rust core, terminal, desktop and web hosts."
+2026-12-13T22:30:10.316062Z,kotofetch,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T22:30:35.82685Z,wattch-mcp,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,Local MCP stdio adapter for Wattch acquisition and trace artifacts
+2026-12-13T22:32:02.123004Z,quadraui-text,0.1.0,0,0,https://github.com/JDonaghy/quadraui,"Backend-agnostic TextBuffer / Edit / Pos / Range / Selections / Key / Effect seam shared by quadraui's editor layers (vim engine, VS Code keymap, editor core)"
+2026-12-13T22:32:11.149456Z,quadraui-edit,0.1.0,0,0,https://github.com/JDonaghy/quadraui,VS Code-style editing engine for quadraui's editor layers: EditEngine/HostContext on top of quadraui-text's buffer/selection/key/effect seam
+2026-12-13T22:32:20.69043Z,quadraui-vim,0.1.0,0,0,https://github.com/JDonaghy/quadraui,"Vim modal-editing engine for quadraui's editor layers: VimEngine/Mode/HostContext on top of quadraui-text's buffer/selection/effect seam, plus ported Vim-pattern regex translation and digraph lookup"
+2026-12-13T22:32:36.683986Z,quadraui-syntax,0.1.0,0,0,https://github.com/JDonaghy/quadraui,"Tree-sitter syntax highlighting for quadraui's editor layers: incremental reparse driven by quadraui-text Edits, per-line highlight spans named by theme scope"
+2026-12-13T22:32:45.417034Z,quadraui-editor,0.1.0,0,0,https://github.com/JDonaghy/quadraui,"UI-free editor document model for quadraui: rope buffer, linear/tree undo storage, range marks and optional syntax attachment"
+2026-12-13T22:35:08.324142Z,pled-harness-import,1.2.0,0,0,https://github.com/tridtsatx/pled,Discovery and normalization of MCP servers and skills from other coding agents
+2026-12-13T22:35:45.166625Z,arbitra,0.1.1,0,0,https://github.com/inaiat/arbitra,"Calibrate your coding agent to your standards — fast, standalone Rust CLI and MCP server for learned code preferences."
+2026-12-13T22:35:55.154411Z,finder_cli,0.1.0,0,0,https://github.com/shashvathsrivatsa/finder_cli,Finder in the command line
+2026-12-13T22:36:54.532114Z,aio-rs-cli,0.7.2,0,0,https://github.com/riagentic/aio-rs,"ax, the aio-rs command: make, run, test and ship aio-rs apps"
+2026-12-13T22:37:32.865311Z,simvar_explore,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,Model checking for simvar: exhaustive and random-walk state space exploration
+2026-12-13T22:40:10.120889Z,kyanos,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T22:40:24.027686Z,midad-c-shared,0.10.0,0,0,https://gitlab.com/midadlang/midad,The C sources the midad packages share: the database VFS and the document store driver
+2026-12-13T22:42:35.014228Z,frostshot,0.1.0,0,0,https://github.com/Mohamedajab/frostshot,"Turn code and ANSI terminal output into crisp SVG, PNG and WebP images, entirely offline"
+2026-12-13T22:44:41.89904Z,golden-vess,0.0.0,0,0,https://github.com/0xMiden/golden-dkg,Placeholder crate for a Golden DKG project
+2026-12-13T22:45:09.145018Z,pled-harness-store,1.2.0,0,0,https://github.com/tridtsatx/pled,"SQLite persistence: sessions, messages, agents, tasks, plans, usage, FTS search"
+2026-12-13T22:47:00.842606Z,bloom-fs-store-derive,1.0.0,0,0,https://github.com/Bloom-FS/bloom,"derive(Record) for bloom-fs-store, the storage layer of the Bloom branchable file system (internal crate)."
+2026-12-13T22:47:30.909522Z,bloom-fs-store,1.0.0,0,0,https://github.com/Bloom-FS/bloom,"The storage layer of the Bloom branchable file system on PostgreSQL: record vocabulary, model registry (Avro schemas, fingerprints, generations), the Store trait and its PG implementation."
+2026-12-13T22:47:33.20122Z,simvar_observer,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Events, telemetry and replay control for observing simvar simulations"
+2026-12-13T22:47:40.232733Z,bloom-fs-core,1.0.0,0,0,https://github.com/Bloom-FS/bloom,"File system semantics of the Bloom branchable file system over its PostgreSQL store: layers, branches, commits, three-way and line merges, locks."
+2026-12-13T22:48:52.8243Z,bloom-fs-server,1.0.0,0,0,https://github.com/Bloom-FS/bloom,"The Bloom server (bloom-server, bloom-mint): a branchable network file system over gRPC, metadata in PostgreSQL, file contents in S3 or a local directory."
+2026-12-13T22:49:01.579855Z,bloom-fs-fuse-backend,1.0.0,0,0,https://github.com/cloud-hypervisor/fuse-backend-rs,"Bloom's modified fork of fuse-backend-rs 0.12.1 (FUSE server library, /dev/fuse transport only): blocking SETLKW reaches the filesystem, and a mount can leave out default_permissions. Used by the blo…"
+2026-12-13T22:51:08.907803Z,aint-scenario-practice-engine,0.1.0,0,0,https://github.com/doc-jawwad/aint-scenario-practice-engine,AINT Conversation Practice Toolkit - general wellbeing conversation practice prompts. Not therapy or medical advice.
+2026-12-13T22:52:31.534645Z,mcapitr,0.1.0,0,0,https://github.com/Rynix01/mcapitr-minecraft-server-status-rust,"Official Rust client for the MCAPI.TR Minecraft Server Status API (Java, Bedrock RakNet/NetherNet, Minecraft 26.4, Query, Forge mods, banners & widgets)."
+2026-12-13T22:55:08.270758Z,pled-harness-net,1.2.0,0,0,https://github.com/tridtsatx/pled,"Networking for pled-harness: proxies, encrypted DNS, HTTP/2 fallback and pre-warming"
+2026-12-13T22:57:33.789527Z,simvar_ratatui,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"simvar's terminal display: a progress gauge per simulation run, from observer events"
+2026-12-13T23:00:46.782016Z,freya-platform-simulator-plugin,0.6.0-alpha.5,0,0,https://github.com/marc2332/freya,Simulate touch input and platform-specific UI behavior in Freya.
+2026-12-13T23:02:05.341991Z,bald-elf-needed-paths,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T23:05:08.981374Z,pled-harness-exec,1.2.0,0,0,https://github.com/tridtsatx/pled,"Background task manager: processes, output spool, head/tail buffer, progress parsers, stall watchdog"
+2026-12-13T23:07:32.701894Z,switchy_digest,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,Switchy message digests: SHA-256 with hardware acceleration and a portable fallback
+2026-12-13T23:08:13.198834Z,sandcastle-core,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,"Core records, operations and provider traits of Sandcastle"
+2026-12-13T23:08:33.321071Z,sandcastle-gcp,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,Google Cloud adapter of Sandcastle
+2026-12-13T23:08:52.546412Z,sandcastle-github,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,GitHub App client of Sandcastle
+2026-12-13T23:08:59.595373Z,sandcastle-iac,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,OpenTofu and Terraform runner of Sandcastle
+2026-12-13T23:09:27.537044Z,sandcastle-local,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,Docker host adapter of Sandcastle
+2026-12-13T23:12:45.607209Z,fibre_crypt,0.1.0,0,0,https://github.com/excsn/fibre,"Hybrid post-quantum cryptography on ring and libcrux. Signing: Ed25519 beside ML-DSA-65, both of which must verify. Sealing: X25519 beside ML-KEM-768, both of which an opener needs."
+2026-12-13T23:13:10.639452Z,fibre_http_core,0.7.0,0,0,https://github.com/excsn/fibre,"What fibre_http's client and fibre_http_server share: engine types, non-blocking transports, the hybrid wait and HTTP/2 and HTTP/3 codec pieces."
+2026-12-13T23:13:35.109536Z,fibre_http_server,0.7.0,0,0,https://github.com/excsn/fibre,"HTTP/1.1, HTTP/2 and HTTP/3 server on sans-I/O engines, with post-quantum TLS through fibre_tls and the connection's SNI and certificate names handed to every request."
+2026-12-13T23:15:10.632351Z,pled-harness-risk,1.2.0,0,0,https://github.com/tridtsatx/pled,Deterministic shell command risk classification (blast radius tiers)
+2026-12-13T23:15:14.062347Z,xion,0.1.0,0,0,https://github.com/xenic-ai/xion,An experimental programming language whose compiler is an LLM
+2026-12-13T23:15:29.923275Z,sandcastle-server,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,"REST, MCP and GitHub delivery server of Sandcastle"
+2026-12-13T23:18:21.316606Z,switchy_connect,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Connect to hosts by identity over any transport, switching routes without breaking streams"
