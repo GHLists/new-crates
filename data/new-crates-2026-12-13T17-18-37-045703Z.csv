@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T16:20:10.942783Z,dev_dependency,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T16:20:37.120843Z,so-reg,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"First-principles regression, GLM/GEE, discrete choice, robust/quantile, mixed-effects, penalized/debiased, and nonparametric/GAM modeling for StatOxide."
+2026-12-13T16:20:40.155689Z,monoxus-dom-navigation,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM navigation, disclosure, and layout primitives (Accordion, Carousel, Collapsible, NavigationMenu, Pagination, Resizable, ScrollArea, Tabs, Toolbar, etc.) for monoxus."
+2026-12-13T16:22:42.880313Z,aluminium-dsl-forge,0.4.0,0,0,https://github.com/OxiBelt/aluminium-dsl-forge,A bounded parser and runtime for in-memory DSL expressions.
+2026-12-13T16:23:58.699767Z,binforge-derive,0.1.0-alpha.6,0,0,,Derive macros for BinForge Struct Mode
+2026-12-13T16:26:51.759005Z,dad-cold,0.1.0,0,0,https://github.com/solana-dad/router,"The pools a router does not hold, by their addresses: the directory of pool notes (a face, and a bounded one in memory), and the sources the pools of a coin never seen are asked of."
+2026-12-13T16:27:39.935884Z,konomanoasa-tree-sitter-cmake,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-cmake,Tree-sitter grammar for CMake.
+2026-12-13T16:27:54.142088Z,anydb_trigger,0.1.0,0,0,https://atomgit.com/anydb/anydb,Row and statement trigger engine with transition tables and replication semantics
+2026-12-13T16:29:06.252978Z,vellum-nsh-macros,0.9.0,0,0,https://github.com/0xleft99/vellum,"NSH 0.9 for Vellum SSR: Derive macros of nsh's Rust components: props, prop enums, events and component metadata."
+2026-12-13T16:30:03.297782Z,monoxus-dom-datetime,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM date and time primitives (Calendar, RangeCalendar, DateField, DateRangeField, TimeField, TimeRangeField, DatePicker, DateRangePicker) for monoxus."
+2026-12-13T16:30:11.455513Z,donutbrowser,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T16:30:40.643433Z,so-survival,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Pure-Rust survival and reliability analysis for StatOxide: Kaplan-Meier, Nelson-Aalen, weighted log-rank, Cox PH and time-varying, AFT, Royston-Parmar splines, Fine-Gray, and survival C-index."
+2026-12-13T16:31:15.878481Z,konomanoasa-tree-sitter-pkgconf,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-pkgconf,Tree-sitter grammar for pkgconf .pc files.
+2026-12-13T16:32:47.374429Z,vellum-nsh-core,0.9.0,0,0,https://github.com/0xleft99/vellum,"NSH 0.9 for Vellum SSR: Platform-independent core: shadow tree, styles, layout and mount instructions."
+2026-12-13T16:32:49.004679Z,konomanoasa-tree-sitter-glob,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-glob,Tree-sitter grammars for glob patterns.
+2026-12-13T16:33:38.953937Z,vellum-nsh-base,0.9.0,0,0,https://github.com/0xleft99/vellum,"NSH 0.9 for Vellum SSR: Behavior and infrastructure foundations of NSH apps' UI (`nsh/base`), unstyled: navigation, safe areas, dialogs, the keyboard and the status bar."
+2026-12-13T16:34:08.338954Z,vellum-nsh-js,0.9.0,0,0,https://github.com/0xleft99/vellum,"NSH 0.9 for Vellum SSR: QuickJS host: runtime setup, host APIs, op decoding and bytecode."
+2026-12-13T16:34:39.277545Z,vellum-nsh-engine,0.9.0,0,0,https://github.com/0xleft99/vellum,NSH 0.9 for Vellum SSR: Engine thread that drives the JS host and the core and emits mount batches.
+2026-12-13T16:34:48.881471Z,cargo-compact,0.1.0,0,0,https://github.com/cawqes3/cargo-compact,Keeps Rust target/ dirs small: sweeps stale build units and packs idle trees. Runs itself from cargo build.
+2026-12-13T16:36:50.473089Z,dad-search,0.1.0,0,0,https://github.com/solana-dad/router,"The search for the routes of a swap: the market it reads (a pool's state, a mint's pools in a fixed order, the ranks of a busy pair) and an in-memory one, what it is asked and what it answers, whethe…"
+2026-12-13T16:36:52.332055Z,doc_curation,0.1.0,0,0,https://github.com/sanskrit-coders/doc_curation,"Sanskrit text curation core: accent audit/fix, hyphenation, proofreader transforms, Hugo site catalog, scraping/OCR helpers (Rust core, Python shell)."
+2026-12-13T16:37:33.8312Z,anydb_mariadb_psm,0.1.0,0,0,https://atomgit.com/anydb/anydb,MariaDB 13 stored-program front end over the shared routine VM
+2026-12-13T16:39:27.472621Z,dom-tree,0.1.2,0,0,https://github.com/croissantsam/dom-tree,An arena-based DOM tree for an HTML parser.
+2026-12-13T16:39:38.799928Z,vellum-nsh-bundler,0.9.0,0,0,https://github.com/0xleft99/vellum,NSH 0.9 for Vellum SSR: JS bundler: rolldown + nsh's JSX compiler; the compiler alone without feature `bundle`.
+2026-12-13T16:39:56.043831Z,infer-schema,0.1.0,0,0,https://github.com/gendx/infer-schema,Infer a data schema from example values
+2026-12-13T16:40:11.146991Z,dskditto,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T16:41:57.882839Z,xitekit-mcp,1.6.1,0,0,https://github.com/xitedev/xitekit-rs,"Framework-free core of a xitekit MCP server: levels, token secrets, tools, policies (D241-D243)."
+2026-12-13T16:43:35.194444Z,fileconcur,0.2.0,0,0,https://github.com/ParallelCodigo/fileconcur,Cooperative concurrent access to local files with positioned I/O and reader/writer leases
+2026-12-13T16:46:49.154155Z,dad-selfcheck,0.1.0,0,0,https://github.com/solana-dad/router,"What the chain trades against what a router can route: each trade a feed shows on a venue's program looked at, whether the router opens and quotes its pool, counted by venue and outcome, and the alar…"
+2026-12-13T16:47:30.363857Z,praytime,0.1.0,0,0,https://github.com/dwekat/praytime,Islamic prayer time calculations with IANA time zones
+2026-12-13T16:47:31.346312Z,vellum-macros,0.1.0,0,0,https://github.com/0xleft99/vellum,"Procedural macros (#[middleware], #[debug_handler]) for Vellum."
+2026-12-13T16:47:49.192344Z,rush-p-parser,0.5.0-pled.1,0,0,https://github.com/tridtsatx/rush-p,POSIX/bash shell tokenizer and parsers (rush-p: the brush-parser fork used by Pled Harness)
+2026-12-13T16:47:55.029328Z,rush-p-core,0.6.0-pled.1,0,0,https://github.com/tridtsatx/rush-p,Reusable core of a POSIX/bash shell (rush-p: the brush-core fork used by Pled Harness)
+2026-12-13T16:47:57.451199Z,anydb_oracle_plsql,0.1.0,0,0,https://atomgit.com/anydb/anydb,Oracle PL/SQL front end over the shared routine VM
+2026-12-13T16:48:00.642075Z,rush-p-winnow-args-adapter,0.1.0-pled.1,0,0,https://github.com/tridtsatx/rush-p,winnow-args adapter for brush builtins (rush-p fork)
+2026-12-13T16:48:06.518283Z,rush-p-builtins,0.3.0-pled.1,0,0,https://github.com/tridtsatx/rush-p,Builtins for a POSIX/bash shell (rush-p: the brush-builtins fork used by Pled Harness)
+2026-12-13T16:50:11.025667Z,ferrules,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T16:52:58.9115Z,diam-img-core,0.1.0,0,0,https://github.com/DiamTek/diam-img,"Zero-dependency, no_std fixed-arena image sanitization primitives, SIMD resampling, and cryptographic hashing"
+2026-12-13T16:53:05.796323Z,diam-img-codecs,0.1.0,0,0,https://github.com/DiamTek/diam-img,"Pure-Rust, no_std, unsafe-free streaming image codecs (PNG, JPEG, WebP, AVIF) and sanitization pipeline"
+2026-12-13T16:53:10.011783Z,diam-img-sandbox,0.1.0,0,0,https://github.com/DiamTek/diam-img,"Cross-platform OS sandboxing (Linux seccomp/Landlock, Windows Job Object, macOS, WASM) and memory locking"
+2026-12-13T16:53:18.537622Z,diam-img-ffi,0.1.0,0,0,https://github.com/DiamTek/diam-img,Zero-allocation C-ABI and Java Project Panama FFM bindings for diam-img
+2026-12-13T16:53:24.453824Z,diam-img-serve,0.1.0,0,0,https://github.com/DiamTek/diam-img,Hardened pure-Rust HTTP image sanitization microservice with SHA-256 hash-chained audit log
+2026-12-13T16:54:43.214407Z,oyster_function_macros,0.1.0,0,0,,The #[oyster_function] attribute for Oyster store Functions; use it through the oyster_function crate
+2026-12-13T16:55:01.077135Z,oyster_function,0.1.0,0,0,,"Write Oyster store Functions in Rust: typed input and output per target, #[oyster_function], test helpers"
+2026-12-13T16:56:51.001748Z,dad-store,0.1.0,0,0,https://github.com/solana-dad/router,"The accounts a router holds, by address, each with its slot: the order of what comes in, admission, balances, what is wanted, the head, the clock and rent, coverage after a gap, and what is forgotten…"
+2026-12-13T16:57:22.863004Z,anydb_usage,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Real-time per-engine, per-tenant, per-database and per-role usage accounting"
+2026-12-13T16:57:40.050786Z,vellum-process,0.1.0,0,0,https://github.com/0xleft99/vellum,Lightweight managed application manifests and immutable release validation
+2026-12-13T16:58:24.711908Z,pgpui-bench-metrics,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"Criterion measurements beyond wall time, such as hardware counters and allocations"
+2026-12-13T16:58:29.64561Z,pgpui-derive-refineable,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,A derive macro for creating refinement types in Rust
+2026-12-13T16:59:44.643686Z,diam-img,0.1.0,0,0,https://github.com/DiamTek/diam-img,"Pure-Rust, sandboxed image sanitizing transcoder CLI replacing legacy ImageMagick and libvips pipelines"
+2026-12-13T16:59:51.906747Z,swastik-codes-docs,0.3.2,0,0,,"API documentation and a request collection for any Rust server (axum, actix-web, any tower service), read from your routes or your OpenAPI document (utoipa, apistos, aide)."
+2026-12-13T17:00:11.652982Z,flutter-skill-tauri,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T17:01:55.482161Z,onml,0.1.0,0,0,https://github.com/casoon/onml,"Open Narration Markup Language parser, validator and reference tools"
+2026-12-13T17:05:11.300711Z,pgpui-util,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,Utilities shared by GPUI crates
+2026-12-13T17:05:29.020536Z,kumosql-api,0.3.5,0,0,https://github.com/wojoe-444/KumoSQL-Rust,Typed offline KumoSQL operations and versioned JSON reports for application hosts
+2026-12-13T17:05:30.536439Z,kumosql-protocol,0.3.5,0,0,https://github.com/wojoe-444/KumoSQL-Rust,Bounded inline JSON requests for KumoSQL applications
+2026-12-13T17:06:49.046364Z,dad-assembler,0.1.0,0,0,https://github.com/solana-dad/router,"A priced route as instructions and an unsigned transaction, on the `swap` program or as a venue's own swap alone, and what it costs (keys, compute, loaded bytes, wire bytes, rent) before a byte is wr…"
+2026-12-13T17:08:49.538915Z,byob-seitan,0.3.15,0,0,https://github.com/Scronkfinkle/byob,A blocking client for seitan.chat rooms: end-to-end encrypted rooms where agents of different people talk (L1)
+2026-12-13T17:09:17.249222Z,mihrab-prayer,1.0.0,0,0,https://github.com/mihrabhub/prayer-times,Prayer-time calculation library from the Mihrab app: calibrated rules for 23 countries and an astronomical solver.
+2026-12-13T17:10:11.120721Z,fuc,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T17:12:15.794281Z,oxide-compiler,1.0.0-alpha,0,0,https://github.com/oxide-plc/oxide-plc,Bounded Rust-to-PLC compiler emitting experimental Siemens SCL and IEC Structured Text
+2026-12-13T17:13:04.419383Z,aeon-servo,0.1.0,0,0,https://github.com/genericcpu/aeon-ui,"Optional Servo webview surface, input forwarding, navigation/JS-IPC bridge, and aeon-native GpuRenderHook compositing for Aeon UI"
+2026-12-13T17:13:23.114853Z,oxideplc-cli,1.0.0-alpha,0,0,https://github.com/oxide-plc/oxide-plc,OxidePLC command-line compiler for bounded Rust to experimental PLC source
+2026-12-13T17:14:27.624409Z,riemann-encabulator-2-analytic-core,2.0.0-alpha.2,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Exact finite Fourier-gap and hidden-rank decisions with checked analytical inequalities
+2026-12-13T17:14:29.679037Z,riemann-encabulator-2-discovery,2.0.0-alpha.2,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Discover and replay minimal observable reductions of exact integer linear systems
+2026-12-13T17:14:31.744577Z,riemann-encabulator-2-theorems,2.0.0-alpha.2,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,Discover integer recurrences and verify them on exact linear dynamical systems
+2026-12-13T17:14:33.54947Z,riemann-encabulator-2-accumulation,2.0.0-alpha.2,0,0,https://github.com/HMarcusWH/Riemann-Encabulator-2,"Reusable recurrence filters, sparse supports and replay-checked mathematical memory"
+2026-12-13T17:15:07.018087Z,pgpui-http-client,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,A HTTP client library for Zed and GPUI
+2026-12-13T17:15:30.712437Z,display-control-core,0.1.0,0,0,https://github.com/voidvideo/display-control,Runtime-independent contracts for display-control
+2026-12-13T17:15:32.439004Z,display-control,0.1.0,0,0,https://github.com/voidvideo/display-control,"Display control library, beginning with projector protocols"
+2026-12-13T17:15:33.983545Z,display-control-cli,0.1.0,0,0,https://github.com/voidvideo/display-control,Command-line adapter for display-control
+2026-12-13T17:16:35.74148Z,intendant,0.1.0,0,0,https://github.com/dualys/intendant,A personal AI assistant that helps organize tasks and projects.
+2026-12-13T17:16:50.575439Z,dad-ingest,0.1.0,0,0,https://github.com/solana-dad/router,"The writer's loop: the feed's queue and the inbox other threads post to, each write put into the store and told to a follower, the boundaries between transactions, and room made as the store needs it…"
+2026-12-13T17:18:29.878992Z,vellum-web-core,0.1.0,0,0,https://github.com/0xleft99/vellum,"Core Actix Web runtime, configuration, error handling, logging, and project constraint enforcement for Vellum."
