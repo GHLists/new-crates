@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T00:19:30.111597Z,wavegraph-symphonia-bundle-flac,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust FLAC demuxer and decoder (a part of project Symphonia).
+2026-12-13T00:22:33.112283Z,quote-send,1.0.47,0,0,https://github.com/dtolnay/quote,Quasi-quoting macro quote!(...)
+2026-12-13T00:22:40.100437Z,lyra-ir,0.1.0,0,0,https://github.com/hakaioffsec/lyra,"LLVM-based code obfuscator for Rust, C and C++"
+2026-12-13T00:25:50.221244Z,anydb_oracle_parser,0.1.0,0,0,https://atomgit.com/anydb/anydb,Oracle SQL front end over the shared dialect and IR
+2026-12-13T00:25:55.783221Z,heapr,0.1.0,0,0,https://github.com/kryptic-sh/heapr,"GPU memory sub-allocator core: TLSF ranges over backend-owned blocks, no GPU API in it"
+2026-12-13T00:26:23.601451Z,syn-send,3.0.9,0,0,https://github.com/dtolnay/syn,Parser for Rust source code
+2026-12-13T00:29:39.509755Z,wavegraph-symphonia-bundle-mp3,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,"Pure Rust MP1, MP2, and MP3 demuxer and decoder (a part of project Symphonia)."
+2026-12-13T00:31:15.222183Z,family-sip-calld,0.1.0,0,0,https://github.com/jatinvaira/sip-ru,"Control plane for the Family SIP platform: Argon2 auth, PJSIP realtime provisioning, ARI/CDR tracking, and AMI policy sync"
+2026-12-13T00:33:57.186359Z,morrow-core,1.0.0,0,0,https://github.com/morrow-lang/morrow,"Core sans-I/O types, diagnostics, limits, and deterministic cost formulas for Morrow"
+2026-12-13T00:33:59.936389Z,morrow-bytecode,1.0.0,0,0,https://github.com/morrow-lang/morrow,"MRBC bytecode format, instruction ISA, verifier, and disassembler for Morrow"
+2026-12-13T00:34:02.449057Z,morrow-syntax,1.0.0,0,0,https://github.com/morrow-lang/morrow,"Lexer, parser, AST, and canonical formatter for Morrow"
+2026-12-13T00:34:04.827505Z,morrow-std,1.0.0,0,0,https://github.com/morrow-lang/morrow,Pure deterministic standard library modules bundled as Morrow source
+2026-12-13T00:34:08.298784Z,morrow-vm,1.0.0,0,0,https://github.com/morrow-lang/morrow,"Pure deterministic, fuel- and memory-bounded stack VM for Morrow"
+2026-12-13T00:34:26.662333Z,exeat-core,0.1.0,0,0,https://github.com/shipyard-media/exeat,"Policy engine, decisions, and audit types for the exeat sandbox"
+2026-12-13T00:34:39.823377Z,exeat-daemon,0.1.0,0,0,https://github.com/shipyard-media/exeat,"Proxy, approval broker, audit log, and container lifecycle"
+2026-12-13T00:34:46.418137Z,exeat-cli,0.1.0,0,0,https://github.com/shipyard-media/exeat,Command line for the exeat sandbox
+2026-12-13T00:35:51.087165Z,anydb_parser,0.1.0,0,0,https://atomgit.com/anydb/anydb,"PostgreSQL 19 lexer, AST arena and DML/DDL parser"
+2026-12-13T00:39:48.734016Z,wavegraph-symphonia-codec-aac,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust AAC decoder (a part of project Symphonia).
+2026-12-13T00:41:42.720784Z,num-timeseries,0.1.0,0,0,,"Time-series estimators with property-tested accuracy: ACF/PACF (Durbin-Levinson), Hurst exponent (R/S), GARCH(1,1) maximum likelihood, Engle-Granger cointegration, scalar Kalman filter"
+2026-12-13T00:44:08.379248Z,rintr-bundle,0.1.0,0,0,,Bundled standard library sources for rintr
+2026-12-13T00:44:11.309936Z,rintr,0.1.0,0,0,,A Rust interpreter
+2026-12-13T00:44:15.536906Z,ym-opn,0.1.0,0,0,https://github.com/JidouGhost-TL/ym-opn-rs,"Pure Rust, zero-dependency, no_std model of the Yamaha YM2203 (OPN) and YM2608 (OPNA) sound chips: 4-operator FM synthesis, SSG, timers, and ADPCM-A/B"
+2026-12-13T00:44:17.201162Z,pc98-sound86,0.1.0,0,0,https://github.com/JidouGhost-TL/pc98-sound86-rs,"Pure Rust, zero-dependency, no_std model of the NEC PC-9801-86 Sound Board (ID/unlock, 32 KiB 16-bit stereo PCM FIFO, volume mixer) and motherboard 8253 PIT beeper"
+2026-12-13T00:44:19.141604Z,pc98-video,0.1.0,0,0,https://github.com/JidouGhost-TL/pc98-video-rs,"Pure Rust, zero-dependency, no_std model of NEC PC-98 video silicon: uPD7220 GDC, 4-plane VRAM, GRCG, EGC, Analog 16-color & PEGC 256-color palettes, and 640x400 RGBA compositor"
+2026-12-13T00:44:21.013918Z,mpu401,0.1.0,0,0,https://github.com/JidouGhost-TL/mpu401-rs,"Pure Rust, zero-dependency, no_std model of the Roland MPU-401 / NEC MPU-PC98II MIDI interface controller (UART & Intelligent modes) with a zero-alloc MIDI byte-stream parser"
+2026-12-13T00:44:22.665797Z,pc98-busmouse,0.1.0,0,0,https://github.com/JidouGhost-TL/pc98-busmouse-rs,"Pure Rust, zero-dependency, no_std model of the NEC PC-98 bus mouse interface (Intel i8255A PPI at 0x7FD9..0x7FDF, 0xBFDB IRQ timer) and INT 33h mouse driver state machine"
+2026-12-13T00:44:29.671402Z,morrow-compiler,1.0.0,0,0,https://github.com/morrow-lang/morrow,"Static resolver, typechecker, exhaustiveness checker, and MRBC bytecode emitter for Morrow"
+2026-12-13T00:45:49.028619Z,anydb_sql_vm,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Shared procedural control-flow, cursor and exception virtual machine for PL/pgSQL, MariaDB PSM and Oracle PL/SQL"
+2026-12-13T00:46:28.27773Z,i8251a,0.1.0,0,0,https://github.com/JidouGhost-TL/i8251a-rs,"Pure Rust, zero-dependency, no_std model of the Intel i8251A USART, PC-98 i8253 PIT channel 2 baud rate generator, and PC-98 INT 19h buffered RS-232C layer"
+2026-12-13T00:49:58.117017Z,wavegraph-symphonia-codec-alac,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust ALAC decoder (a part of project Symphonia).
+2026-12-13T00:54:22.539291Z,morrow-project,1.0.0,0,0,https://github.com/morrow-lang/morrow,Zero-dependency morrow.toml manifest parser and workspace discovery
+2026-12-13T00:55:18.934157Z,lumen-engine-media,0.8.0-beta.0,0,0,https://github.com/lumiscia/lumen-oss,Media timing rules shared by Lumen's native and browser readers.
+2026-12-13T00:55:51.479993Z,anydb_plpgsql,0.1.0,0,0,https://atomgit.com/anydb/anydb,"PL/pgSQL compiler, interpreter and exception subtransactions for PostgreSQL 19"
+2026-12-13T00:57:48.762489Z,wavegraph-symphonia-format-ogg,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust OGG demuxer (a part of project Symphonia).
+2026-12-13T01:04:45.258013Z,aes70-ocp1,0.1.0-alpha.2,0,0,https://github.com/TheChaseFiore/primo-mobile,"AES70 OCP.1 wire protocol: PDU framing, message codecs and data type encoding. no_std."
+2026-12-13T01:04:46.611542Z,rubricator-data-1,0.0.0,0,0,https://github.com/eseifert/rubricator,"Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follow)"
+2026-12-13T01:04:47.377907Z,aes70-device,0.1.0-alpha.2,0,0,https://github.com/TheChaseFiore/primo-mobile,"AES70 device side: a networking-free device core (object tree, sessions, subscriptions, locks, keep-alives) with ready-made blocks, managers and controls, one trait per model class, and a tokio TCP a…"
+2026-12-13T01:04:47.421393Z,morrow-lang,1.0.0,0,0,https://github.com/morrow-lang/morrow,"Embeddable, statically typed, deterministic, sandboxed scripting language"
+2026-12-13T01:04:47.957863Z,rubricator-data-2,0.0.0,0,0,https://github.com/eseifert/rubricator,"Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follow)"
+2026-12-13T01:04:50.405448Z,rubricator-data-3,0.0.0,0,0,https://github.com/eseifert/rubricator,"Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follow)"
+2026-12-13T01:04:52.573768Z,rubricator-data-4,0.0.0,0,0,https://github.com/eseifert/rubricator,"Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follow)"
+2026-12-13T01:04:54.775197Z,rubricator-data-5,0.0.0,0,0,https://github.com/eseifert/rubricator,"Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follow)"
+2026-12-13T01:05:50.392894Z,anydb_tuple,0.1.0,0,0,https://atomgit.com/anydb/anydb,"TiKV row v2, comparable datum, vector and logical key codecs"
+2026-12-13T01:06:01.818142Z,auda,1.0.0,0,0,https://gitlab.com/ArcaneOrb/auda,A helper program for my dotfiles (https://gitlab.com/ArcaneOrb/arcanes-dotfiles)
+2026-12-13T01:06:44.495369Z,async-xpty,1.0.0,0,0,https://github.com/khiops/async-xpty,Cross-platform async PTY for tokio
+2026-12-13T01:07:44.99914Z,rusted-zstd,0.1.0,0,0,https://github.com/Dfam-consortium/bpaf-format,"Zstandard compression and decompression in Rust, with no C code"
+2026-12-13T01:07:58.328081Z,wavegraph-symphonia-codec-vorbis,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust Vorbis decoder (a part of project Symphonia).
+2026-12-13T01:08:06.759366Z,bpaf-format,1.0.0,0,0,https://github.com/Dfam-consortium/bpaf-format,"Reader and writer for BPAF (Binary Pairwise Alignment Format), versions 0 and 1 (draft)"
+2026-12-13T01:08:28.744944Z,keybinds0,0.3.0,0,0,https://git.canary.moe/Canary/keybinds-rs,"Platform&Framework-agnostic key binding (keyboard shortcut) dispatcher, parser, and generator written in Safe Rust."
+2026-12-13T01:10:05.906462Z,rubricator-data-6,0.0.0,0,0,https://github.com/eseifert/rubricator,"Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follow)"
+2026-12-13T01:14:48.412746Z,morrow-lsp,1.0.0,0,0,https://github.com/morrow-lang/morrow,Zero-dependency Language Server Protocol implementation for Morrow
+2026-12-13T01:15:44.477007Z,polarion-script,0.5.0,0,0,https://github.com/KevinGliewe/Polarion-rs,Python scripts (Pydantic Monty) calling the polarion-commands catalog from a worker process; used by polarion-cli and polarion-mcp
+2026-12-13T01:15:50.15762Z,anydb_expr,0.1.0,0,0,https://atomgit.com/anydb/anydb,Shared scalar expression kernel for single-row and columnar evaluation
+2026-12-13T01:18:06.303879Z,wavegraph-symphonia-format-caf,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust CAF demuxer (a part of project Symphonia).
