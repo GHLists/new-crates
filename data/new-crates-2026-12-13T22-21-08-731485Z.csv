@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T21:20:11.480081Z,gws-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:22:14.94312Z,rigor-distill,1.0.0,0,0,https://github.com/moritz-wundke/rigor,"Repair-trace miner, false-positive oracle, and Wasm rule-pack emitter for Rigor"
+2026-12-13T21:22:21.080441Z,pussy,0.0.1,0,0,https://github.com/BenjaminLucier/pussy,"A toy cat in Rust that looks before it leaps: exact in a pipe, and on a terminal it shows the escape sequences and invisible Unicode cat would pass through"
+2026-12-13T21:24:21.998281Z,rigor-proxy,1.0.0,0,0,https://github.com/moritz-wundke/rigor,Transparent OpenAI/Anthropic HTTP/SSE Hold-and-Verify proxy for Rigor
+2026-12-13T21:24:50.616565Z,rigor-cli,1.0.0,0,0,https://github.com/moritz-wundke/rigor,"CLI, Hold-and-Verify proxy, MCP stdio server, and cross-agent hook runner for Rigor"
+2026-12-13T21:25:02.033167Z,postcard-schema-legacy,1.0.0-rc.5,0,0,https://github.com/jamesmunns/postcard,"Keys and schemas of older postcard-schema versions, for talking to older peers"
+2026-12-13T21:25:06.548879Z,pled-harness-scan,1.2.0,0,0,https://github.com/tridtsatx/pled,"Deterministic scanner for text that enters the model's context as data (skills, recalled memory)"
+2026-12-13T21:25:13.359448Z,postcard-schema-table,1.0.0-rc.5,0,0,https://github.com/jamesmunns/postcard,"Flat, interned schema tables for sending postcard-schema schemas over the wire"
+2026-12-13T21:27:57.799864Z,rextap,0.1.0,0,0,https://github.com/klethron-app/rextap,"Typed Rust client for Rex server, session and block events and client actions over Unix sockets and Windows named pipes"
+2026-12-13T21:28:06.06166Z,rustral-cli,0.1.1,0,0,https://github.com/BrownJesus69/rustral-network,The rustral command line tool for training and serving small language models
+2026-12-13T21:29:41.26163Z,pytest-oxide,0.1.0,0,0,https://github.com/MikaStiebitz/pytest-oxide,"A fast, pytest-compatible test runner: parallel real pytest workers, affected-only runs, coverage, and an MCP server for coding agents"
+2026-12-13T21:30:02.664492Z,bmux_toml,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"TOML parsing, writing and format-preserving editing for BMUX"
+2026-12-13T21:30:09.299394Z,bmux_config_composition,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"Deterministic, bounded configuration capture and composition primitives"
+2026-12-13T21:30:10.704334Z,hapless,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:35:07.831868Z,pled-harness-symbols,1.2.0,0,0,https://github.com/tridtsatx/pled,"Tree-sitter symbol extraction: language detection, per-language queries, outline of functions/classes/methods"
+2026-12-13T21:40:11.035512Z,heimdall-rs,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:40:22.406119Z,dioxus-cell-info,0.1.0,0,0,https://github.com/darixsamani/dioxus-cell-info,"Dioxus 0.7 plugin to read cellular network information (2G/3G/4G/5G cells, SIMs, signal, GPS) on Android - a Rust port of flutter_cell_info."
+2026-12-13T21:41:09.731895Z,switchy_regex,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,Switchy regular expressions: regex 1.x syntax and match semantics in linear time
+2026-12-13T21:41:17.96806Z,switchy_log,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Switchy logging: leveled, structured events and spans, filters and formatted sinks"
+2026-12-13T21:41:24.294379Z,switchy_simulation,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Per-run simulation context, seed and portable PRNG shared by switchy simulators"
+2026-12-13T21:43:33.778704Z,switchy_macro_toolkit,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Token trees, parsing helpers and code templates for switchy's procedural macros, built on proc_macro alone"
+2026-12-13T21:45:08.395715Z,pled-harness-sys,1.2.0,0,0,https://github.com/tridtsatx/pled,OS shims: portable shutdown signals and owner-only files for Unix and Windows
+2026-12-13T21:45:14.836331Z,aio-rs-macros,0.7.2,0,0,https://github.com/riagentic/aio-rs,The #[cell] and #[methods] macros of aio-rs
+2026-12-13T21:45:23.072516Z,aio-rs-hotpatch,0.7.2,0,0,https://github.com/riagentic/aio-rs,aio-rs's hot-patch runtime: `ax dev` loads a patch library into the running app and its hot functions call the new code
+2026-12-13T21:45:27.299462Z,aio-rs-air-rsx,0.7.2,0,0,https://github.com/riagentic/aio-rs,air's rsx! reader and expansion: what the macros of aio-rs-air-macro and ax's hot reload and lint share
+2026-12-13T21:45:30.321411Z,aio-rs-air-macro,0.7.2,0,0,https://github.com/riagentic/aio-rs,"air's rsx!, #[component] and #[derive(Props)]: the macros over aio-rs-air-rsx"
+2026-12-13T21:45:33.672721Z,aio-rs-air,0.7.2,0,0,https://github.com/riagentic/aio-rs,"air: aio-rs's fine-grained renderer (views run once, holes follow signals)"
+2026-12-13T21:46:21.691033Z,totem-sigil,0.1.0,0,0,https://github.com/totemkeys/sigil,Cryptographically strong password and token generator for Totem and AI agents.
+2026-12-13T21:47:33.494504Z,switchy_error_derive,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"Derive Display, std::error::Error and From for error types from messages declared on their variants"
+2026-12-13T21:50:04.56687Z,jsort,0.1.0,0,0,https://github.com/just-another-node/jsort,A collection of sorting algorithms.
+2026-12-13T21:50:11.086268Z,helgrind,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:50:40.213181Z,griphos,0.4.1,0,0,https://github.com/bsgip/griphos,Modelling and power flow solving for electricity networks.
+2026-12-13T21:51:21.326553Z,tpl3k-core,0.2.0,0,0,https://github.com/pa-decarvalho/templator3000,"The core of tpl3k: renders templates and plans the updates, without I/O."
+2026-12-13T21:51:38.558478Z,tpl3k,0.2.0,0,0,https://github.com/pa-decarvalho/templator3000,Generates projects from templates and keeps them up to date.
+2026-12-13T21:52:59.997576Z,sight-cli,0.1.2,0,0,https://github.com/G9Pedro/sight,Rust CLI for 3D reconstruction and measurement from images and video
+2026-12-13T21:54:09.814322Z,trend-gpu,1.0.0,0,0,https://github.com/Toast-Knight/TRend,"Optional graphics card drawing for TRend: encoding, picture fitting and 3D on the GPU, matching the CPU's results"
+2026-12-13T21:55:07.598753Z,pled-harness-telemetry-wire,1.2.0,0,0,https://github.com/tridtsatx/pled,The anonymous telemetry report (opt-in): one schema for the pled-harness daemon that sends it and the relay that stores it
+2026-12-13T21:55:30.953566Z,estate-engine-core,0.1.0,0,0,https://github.com/WyattAu/engine-core,"Estate IO engine contract: Engine trait, completion tokens, registered-buffer pool, IO vectors. Platform-neutral."
+2026-12-13T21:55:45.277037Z,aio-rs-config,0.7.2,0,0,https://github.com/riagentic/aio-rs,"aio.toml's types and checks, shared by the app and aio::config!()"
+2026-12-13T21:57:33.157664Z,switchy_thread,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,Threads and blocking synchronization with a deterministic simulator backend
+2026-12-13T22:00:11.346678Z,helixdb,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T22:00:32.458428Z,so-bayes,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Pure-Rust probabilistic programming for StatOxide: dynamic NUTS, HMC, slice, Metropolis, ADVI, Pathfinder, Laplace, adaptive-tempering SMC, and ArviZ diagnostics (R-hat, ESS, PSIS-LOO, WAIC)."
+2026-12-13T22:01:04.461961Z,so-panel,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Panel econometrics (HDFE, RE, Dynamic Panel GMM), instrumental variables (2SLS/LIML/GMM/CUE), equation systems (SUR/3SLS/Fama-MacBeth), and quasi-experimental DiD, SDID, and RDD for StatOxide."
+2026-12-13T22:01:29.119182Z,so-learners,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Pure-Rust nuisance learners, CART trees, Honest Random Forests, Generalized Random Forests (Causal, Quantile, IV), and 256-bin Histogram GBDT for StatOxide."
+2026-12-13T22:01:49.264794Z,so-multivar,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Pure-Rust multivariate analysis for StatOxide: PCA/PPCA/SparsePCA, EFA, CCA, lavaan-style SEM, MANOVA, LDA/QDA, GMM, shrinkage/glasso covariance, elliptical/vine copulas, and GEV/GPD extreme value."
+2026-12-13T22:02:12.781653Z,so-causal,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Pure-Rust causal inference for StatOxide: SCM/ADMG identification (Shpitser-Pearl ID), DoWhy refuters, sensitivity, IPW/AIPW/TMLE/matching, DoubleML, CATE learners, and optimal PolicyTree."
+2026-12-13T22:03:14.442296Z,thnkit-core,0.1.0,0,0,https://github.com/thnkit/thnkit,"Core engine for thnkit: outline tree, transclusion, and the Storage/Presentation contracts"
+2026-12-13T22:03:16.935231Z,thnkit-storage-json,0.1.0,0,0,https://github.com/thnkit/thnkit,JSON persistence driver for thnkit
+2026-12-13T22:03:17.225796Z,thnkit-tui,0.1.0,0,0,https://github.com/thnkit/thnkit,"Terminal presentation layer for thnkit, built on Ratatui"
+2026-12-13T22:03:18.900592Z,thnkit,0.1.0,0,0,https://github.com/thnkit/thnkit,"A fast, keyboard-first outliner for the terminal"
+2026-12-13T22:05:07.014654Z,pled-harness-types,1.2.0,0,0,https://github.com/tridtsatx/pled,"Pure data contracts shared by every pled-harness crate: ids, messages, protocol, state DTOs, config"
+2026-12-13T22:05:50.814554Z,tcif,0.0.0,0,0,https://github.com/gdt050579/tcif,TCIF - Terminal Cell Image Format: a compact binary format for character-cell images (work in progress)
+2026-12-13T22:05:56.450906Z,aio-rs-config-macro,0.7.2,0,0,https://github.com/riagentic/aio-rs,"aio::config!(): the app's aio.toml, parsed and checked as it builds"
+2026-12-13T22:07:32.476983Z,switchy_http_wire,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,Switchy transport-agnostic HTTP/1.1 and WebSocket wire protocol
+2026-12-13T22:08:34.754924Z,strave,0.3.0,0,0,https://github.com/Stravegg/sdk,"The official Rust SDK for the Strave API: Rainbow Six Siege tournaments, matches, and esports data."
+2026-12-13T22:09:27.202872Z,wattch-core,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,Domain primitives and validation for the wattch energy-measurement system
+2026-12-13T22:09:32.177266Z,wattch-protocol,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,Versioned wire frames and messages for wattch daemons and clients
+2026-12-13T22:09:41.387463Z,wattch-daemon,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,Shared Unix-socket serving runtime for wattch daemons
+2026-12-13T22:09:49.910444Z,wattch-testd,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,Deterministic test daemon serving scripted scenarios over the wattch protocol
+2026-12-13T22:09:59.172083Z,wattch-powerd,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,"Privileged energy acquisition daemon for Linux RAPL, NVIDIA NVML, and Apple powermetrics"
+2026-12-13T22:10:10.964049Z,impactor,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T22:10:21.295494Z,libiot-lutron-radiora3-rrproc3,0.1.0,0,0,https://github.com/jeffmo/libiot,Async Rust client for the Lutron RadioRA 3 RR-PROC3 processor's local LEAP protocol
+2026-12-13T22:11:24.417034Z,libiot-lutron-radiora3-rrproc3-cli,0.1.0,0,0,https://github.com/jeffmo/libiot,Command-line interface for the Lutron RadioRA 3 RR-PROC3 processor
+2026-12-13T22:11:58.681743Z,rmc-sdk,1.0.1,0,0,https://github.com/RaytolfasMC/SDK,"Stable, engine-agnostic plugin SDK for Noncity, Melon MC, and Pumpkin MC"
+2026-12-13T22:15:07.863597Z,pled-harness-skills,1.2.0,0,0,https://github.com/tridtsatx/pled,Markdown skills loader and registry for pled-harness
+2026-12-13T22:16:18.437817Z,aio-rs,0.7.2,0,0,https://github.com/riagentic/aio-rs,"aio-rs core: cells, the event log, replay and time travel"
+2026-12-13T22:17:33.445511Z,switchy_rustls,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,Switchy async TLS streams: rustls over switchy_async I/O
+2026-12-13T22:20:11.159027Z,jte,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T22:20:19.099467Z,wattch-cli,0.5.1,0,0,https://github.com/chakib-belgaid/wattch,Command-line client for capturing and inspecting wattch energy runs
