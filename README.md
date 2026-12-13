@@ -8,69 +8,76 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 20:18 UTC
+## Latest list — 2026-12-13 21:18 UTC
 
-New crates published between 2026-12-13 19:18 UTC and 2026-12-13 20:18 UTC.
+New crates published between 2026-12-13 20:18 UTC and 2026-12-13 21:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T20-18-32-67649Z.csv)
+[Full CSV](data/new-crates-2026-12-13T21-18-33-550652Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 19:21:52 | [aes70-net](https://crates.io/crates/aes70-net) | 0.1.0-alpha.5 | 0 | AES70 over the network with tokio: serves an aes70-device over TCP or any byte… |
-| 2026-12-13 19:22:09 | [patina-spare](https://crates.io/crates/patina-spare) | 0.5.0 | 0 | If this disk died now, what would you lose: the state of Time Machine and, per… |
-| 2026-12-13 19:23:57 | [shared-compute-daemon](https://crates.io/crates/shared-compute-daemon) | 1.0.0 | 0 | shared-compute node daemon and local API server |
-| 2026-12-13 19:25:10 | [pgpui-platform-ios](https://crates.io/crates/pgpui-platform-ios) | 0.3.0-pled.1 | 0 | The iOS platform backend for GPUI |
-| 2026-12-13 19:26:21 | [anydb_diff_tier1](https://crates.io/crates/anydb_diff_tier1) | 0.1.0 | 0 | PostgreSQL 19.0 Differential Oracle Tier-1 and Self-Diff Verification Suite |
-| 2026-12-13 19:26:42 | [voxrender-bench-adb](https://crates.io/crates/voxrender-bench-adb) | 0.1.0 | 0 | Times the voxrender bench's Quest app over adb with the headset off the face. |
-| 2026-12-13 19:26:50 | [dad-venue-meteora-dbc](https://crates.io/crates/dad-venue-meteora-dbc) | 0.1.0 | 0 | Meteora DBC as a protocol module: a launch curve's pool and config accounts, it… |
-| 2026-12-13 19:27:31 | [or](https://crates.io/crates/or) | 0.1.0 | 0 | Bounded modal logic over finite labelled transition systems |
-| 2026-12-13 19:30:51 | [wavegraph-dj](https://crates.io/crates/wavegraph-dj) | 0.2.0 | 0 | A two-deck WaveGraph desktop audio player and mixer |
-| 2026-12-13 19:31:34 | [vxl-dev](https://crates.io/crates/vxl-dev) | 0.1.0 | 0 | The commands for working on vxl: the voxel-modeling trials and the Quest bench'… |
-| 2026-12-13 19:33:58 | [shared-compute-mcp](https://crates.io/crates/shared-compute-mcp) | 1.0.0 | 0 | shared-compute MCP server over stdio |
-| 2026-12-13 19:34:35 | [zest-ui-derive](https://crates.io/crates/zest-ui-derive) | 0.2.0 | 0 | Derive Inspect for Rust structs in the Zest UI library |
-| 2026-12-13 19:35:09 | [pgpui-platform-android](https://crates.io/crates/pgpui-platform-android) | 0.3.0-pled.1 | 0 | The Android platform backend for GPUI: GameActivity, wgpu rendering, touch inpu… |
-| 2026-12-13 19:36:20 | [anydb_srv](https://crates.io/crates/anydb_srv) | 0.1.0 | 0 | anydb per-core shared-nothing server daemon |
-| 2026-12-13 19:36:49 | [dad-venue-meteora-dlmm](https://crates.io/crates/dad-venue-meteora-dlmm) | 0.1.0 | 0 | Meteora DLMM as a protocol module: its pair, its bin arrays and their bitmaps,… |
-| 2026-12-13 19:36:55 | [vetflow-core](https://crates.io/crates/vetflow-core) | 0.0.0 | 0 | Durable, verifiable task orchestration: graph, executor and store. |
-| 2026-12-13 19:36:57 | [vetflow](https://crates.io/crates/vetflow) | 0.0.0 | 0 | Durable, verifiable task orchestration. Rust core, Python API, no server. |
-| 2026-12-13 19:36:58 | [vetflow-cli](https://crates.io/crates/vetflow-cli) | 0.0.0 | 0 | The vetflow command: inspect, evaluate and control runs. |
-| 2026-12-13 19:37:13 | [wyn](https://crates.io/crates/wyn) | 0.0.1 | 0 | This crate is reserved for the vv engine project |
-| 2026-12-13 19:38:31 | [eorm](https://crates.io/crates/eorm) | 0.0.0 | 0 | External ORM compatible with any languages and any database |
-| 2026-12-13 19:42:36 | [zeroclaw-i18n](https://crates.io/crates/zeroclaw-i18n) | 0.9.1 | 0 | Fluent locale table, CLI/tool catalog loading, and localization helpers for Zer… |
-| 2026-12-13 19:43:00 | [zeroclaw-observability](https://crates.io/crates/zeroclaw-observability) | 0.9.1 | 0 | Agent observability: observer traits, event bus, Prometheus/OTel/log backends,… |
-| 2026-12-13 19:43:52 | [zeroclaw-security](https://crates.io/crates/zeroclaw-security) | 0.9.1 | 0 | Security subsystem for ZeroClaw: OS sandboxes, audit logging, inbound authentic… |
-| 2026-12-13 19:43:55 | [shared-compute](https://crates.io/crates/shared-compute) | 1.0.0 | 0 | Mesh daemon and CLI that lets coding agents message each other and run jobs on… |
-| 2026-12-13 19:43:59 | [zeroclaw-service](https://crates.io/crates/zeroclaw-service) | 0.9.1 | 0 | OS service management for ZeroClaw: systemd, launchd, OpenRC, and Windows Task… |
-| 2026-12-13 19:44:23 | [zeroclaw-tunnel](https://crates.io/crates/zeroclaw-tunnel) | 0.9.1 | 0 | Tunnel providers for ZeroClaw: Cloudflare, Tailscale, ngrok, Pinggy, OpenVPN, a… |
-| 2026-12-13 19:45:17 | [pgpui-platform-web](https://crates.io/crates/pgpui-platform-web) | 0.3.0-pled.1 | 0 | The web platform backend for GPUI |
-| 2026-12-13 19:46:15 | [anydb_verify_e2e](https://crates.io/crates/anydb_verify_e2e) | 0.1.0 | 0 | Allocation gate, soak, chaos, and live E2E verification suite for anydb |
-| 2026-12-13 19:46:49 | [dad-venue-moonit](https://crates.io/crates/dad-venue-moonit) | 0.1.0 | 0 | Moonit as a protocol module: a launch curve per coin at an address derived from… |
-| 2026-12-13 19:47:19 | [app-banner](https://crates.io/crates/app-banner) | 0.1.0 | 0 | Zero-dependency startup banner for Rust CLI applications |
-| 2026-12-13 19:48:07 | [at_types](https://crates.io/crates/at_types) | 0.1.0 | 0 | Types for the AT Protocol |
-| 2026-12-13 19:49:22 | [at_lex](https://crates.io/crates/at_lex) | 0.1.0 | 0 | Ergonomic client traits and types for AT Protocol Lexicon endpoints |
-| 2026-12-13 19:49:36 | [at_client](https://crates.io/crates/at_client) | 0.1.0 | 0 | An ergonomic synchronous client for AT Protocol API endpoints |
-| 2026-12-13 19:50:44 | [rinnd-core](https://crates.io/crates/rinnd-core) | 0.5.2-alpha.1 | 0 | High-performance NN-Descent algorithm for approximate k-nearest neighbor search |
-| 2026-12-13 19:50:45 | [rinnd-simd](https://crates.io/crates/rinnd-simd) | 0.5.2-alpha.1 | 0 | SIMD distance kernels for rinnd |
-| 2026-12-13 19:55:10 | [pgpui-platform-linux](https://crates.io/crates/pgpui-platform-linux) | 0.3.0-pled.1 | 0 | The Linux platform backend for GPUI, supporting Wayland and X11 |
-| 2026-12-13 19:56:50 | [dad-venue-orca-whirlpool](https://crates.io/crates/dad-venue-orca-whirlpool) | 0.1.0 | 0 | Orca Whirlpool as a protocol module: its accounts, its scale from a tick to a p… |
-| 2026-12-13 19:59:43 | [ommascore-core](https://crates.io/crates/ommascore-core) | 0.2.0 | 0 | OmmaScore: the check-result/1 record, health, verdict policy and bands (pure, n… |
-| 2026-12-13 19:59:45 | [ommascore](https://crates.io/crates/ommascore) | 0.2.0 | 0 | ommascore: the command line (verdict, schema) |
-| 2026-12-13 19:59:46 | [ommascore-sarif](https://crates.io/crates/ommascore-sarif) | 0.2.0 | 0 | Turn a SARIF 2.1.0 log into OmmaScore check-result/1 records |
-| 2026-12-13 20:05:14 | [pgpui-platform](https://crates.io/crates/pgpui-platform) | 0.3.0-pled.1 | 0 | Selects the GPUI platform backend for the current target |
-| 2026-12-13 20:06:18 | [modkit-tools](https://crates.io/crates/modkit-tools) | 0.3.0 | 0 | Generate Rust plugins and exchange local OCI layouts for Modkit hosts |
-| 2026-12-13 20:06:49 | [dad-venue-pumpswap](https://crates.io/crates/dad-venue-pumpswap) | 0.1.0 | 0 | PumpSwap as a protocol module: its accounts, what a swap pays, its instructions… |
-| 2026-12-13 20:06:51 | [modtk-wit](https://crates.io/crates/modtk-wit) | 0.1.0 | 0 | WIT packages of modtk: the core package and the domain capabilities |
-| 2026-12-13 20:07:31 | [nigiri](https://crates.io/crates/nigiri) | 0.1.0 | 0 | Implements WASI for wasmtime components without an async runtime |
-| 2026-12-13 20:08:36 | [dotenv-stripout](https://crates.io/crates/dotenv-stripout) | 0.9.0 | 0 | A git filter that strips the values from committed .env files |
-| 2026-12-13 20:08:52 | [nyayapatra-converter-core](https://crates.io/crates/nyayapatra-converter-core) | 0.1.0 | 0 | Preeti <-> Unicode Nepali text converter, plus a simple preview .docx converter |
-| 2026-12-13 20:10:03 | [bald-macho-arm](https://crates.io/crates/bald-macho-arm) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 20:11:28 | [modtk](https://crates.io/crates/modtk) | 0.1.0 | 0 | Engine-agnostic runtime for sandboxed WebAssembly mods on wasmtime |
-| 2026-12-13 20:12:12 | [modtk-guest](https://crates.io/crates/modtk-guest) | 0.1.0 | 0 | Guest SDK for writing modtk mods in Rust |
-| 2026-12-13 20:13:32 | [arca-rs](https://crates.io/crates/arca-rs) | 0.1.0 | 0 | Typed async Rust SDK for Argentina's ARCA (formerly AFIP) web services |
-| 2026-12-13 20:15:42 | [mokki](https://crates.io/crates/mokki) | 0.0.1-prerelease | 0 | A TUI tool for analyzing tracing output |
-| 2026-12-13 20:16:22 | [leo-agent](https://crates.io/crates/leo-agent) | 0.10.0 | 0 | Agents for leo-rs: `:ask PROMPT` sends a prompt, with outline text, to an agent… |
-| 2026-12-13 20:16:23 | [leo-scripting](https://crates.io/crates/leo-scripting) | 0.10.0 | 0 | Rhai scripts for leo-rs: `:script NAME` runs a bundled or user script against t… |
-| 2026-12-13 20:16:51 | [dad-venue-raydium-clmm](https://crates.io/crates/dad-venue-raydium-clmm) | 0.1.0 | 0 | Raydium CLMM as a protocol module: its accounts, the walk of a swap across its… |
+| 2026-12-13 20:21:05 | [tonka-core](https://crates.io/crates/tonka-core) | 0.1.0-rc.1 | 0 | Library behind the tonka CLI: items directory, anchor scanner, IDs, lint rules… |
+| 2026-12-13 20:21:52 | [tonka](https://crates.io/crates/tonka) | 0.1.0-rc.1 | 0 | Track work with TODOs and Git. |
+| 2026-12-13 20:24:54 | [ldlt-brix-core](https://crates.io/crates/ldlt-brix-core) | 0.1.0 | 0 | Minimum no_std contract for deterministic Lodolite Brix computational appliances |
+| 2026-12-13 20:25:11 | [ldlt-kiln](https://crates.io/crates/ldlt-kiln) | 0.1.0 | 0 | Reproducible build, packaging, simulation and verification toolchain for Lodoli… |
+| 2026-12-13 20:26:48 | [boreah-macros](https://crates.io/crates/boreah-macros) | 0.5.0 | 0 | Register layout generation for Boreah |
+| 2026-12-13 20:26:50 | [boreah](https://crates.io/crates/boreah) | 0.5.0 | 0 | Byte-oriented register block emulation helper |
+| 2026-12-13 20:26:52 | [dad-venue-raydium-cpmm](https://crates.io/crates/dad-venue-raydium-cpmm) | 0.1.0 | 0 | Raydium CPMM as a protocol module: its pool and fee-config accounts, what a swa… |
+| 2026-12-13 20:26:59 | [libdeflate-gdeflate-sys](https://crates.io/crates/libdeflate-gdeflate-sys) | 0.1.0+8ba9502fb30d2… | 0 | Raw Rust bindings to the GDeflate codec in NVIDIA's libdeflate fork, built from… |
+| 2026-12-13 20:27:07 | [openpbr-bsdf-src](https://crates.io/crates/openpbr-bsdf-src) | 0.1.0+c91aad1d1ce16… | 0 | Adobe's OpenPBR BSDF reference (openpbr-bsdf): its headers and lookup tables, f… |
+| 2026-12-13 20:27:10 | [kesto-mcp](https://crates.io/crates/kesto-mcp) | 0.26.0 | 0 | Servidor MCP de Kesto: deja a un agente leer el estado de las copias y lanzar u… |
+| 2026-12-13 20:31:58 | [pled-harness-coreutils](https://crates.io/crates/pled-harness-coreutils) | 1.2.0 | 0 | In-process, no-fork implementations of common text utilities (wc, sort, sed, jq… |
+| 2026-12-13 20:32:05 | [pled-harness-i18n](https://crates.io/crates/pled-harness-i18n) | 1.2.0 | 0 | Fluent messages for every frontend: embedded en/ru, user locale files, live lan… |
+| 2026-12-13 20:34:41 | [prollm](https://crates.io/crates/prollm) | 0.2.0 | 0 | Prompt OpenAI, Claude and compatible models from your terminal, with profiles |
+| 2026-12-13 20:35:06 | [pled-harness-image](https://crates.io/crates/pled-harness-image) | 1.2.0 | 0 | Terminal image rendering (kitty placeholders, sixel, iTerm2, half blocks), prot… |
+| 2026-12-13 20:36:50 | [dad-venue-raydium-launchlab](https://crates.io/crates/dad-venue-raydium-launchlab) | 0.1.0 | 0 | Raydium LaunchLab as a protocol module: a launch curve's pool, global and platf… |
+| 2026-12-13 20:37:40 | [seikika-core](https://crates.io/crates/seikika-core) | 0.1.0 | 0 | Offline verification of OpenClauseSpec requirements, measurements and signed ev… |
+| 2026-12-13 20:38:02 | [seikika-verify](https://crates.io/crates/seikika-verify) | 0.1.0 | 0 | Measure and verify OpenClauseSpec requirements against local or signed evidence |
+| 2026-12-13 20:38:17 | [pizza](https://crates.io/crates/pizza) | 0.1.1 | 0 | Order pizza from your terminal |
+| 2026-12-13 20:39:19 | [serde_validate_with_new](https://crates.io/crates/serde_validate_with_new) | 0.1.0 | 0 | Validate structs deserialized by serde by passing them to the new method |
+| 2026-12-13 20:42:39 | [ramage-core](https://crates.io/crates/ramage-core) | 0.1.0 | 0 | Bevy-free core of ramage: Yarn Spinner compatible rich text markup parser, mark… |
+| 2026-12-13 20:42:41 | [ramage-bevy](https://crates.io/crates/ramage-bevy) | 0.1.0 | 0 | Data-driven rich text for Bevy UI: hoverable terms, inline icons, fonts and sty… |
+| 2026-12-13 20:42:42 | [ramage-cli](https://crates.io/crates/ramage-cli) | 0.1.0 | 0 | Validation tool for ramage assets and localized strings (Fluent files, Yarn Spi… |
+| 2026-12-13 20:42:44 | [ramage-fluent](https://crates.io/crates/ramage-fluent) | 0.1.0 | 0 | Fluent localization for ramage rich text. |
+| 2026-12-13 20:42:44 | [ramage-yarn](https://crates.io/crates/ramage-yarn) | 0.1.0 | 0 | Yarn Spinner line conversion and dialogue language for ramage rich text. |
+| 2026-12-13 20:42:50 | [rigor-core](https://crates.io/crates/rigor-core) | 1.0.0 | 0 | Core domain types, configuration, directive parsing, and closed-loop execution… |
+| 2026-12-13 20:43:22 | [rigor-rule-vm-guest](https://crates.io/crates/rigor-rule-vm-guest) | 1.0.0 | 0 | Declarative rule-pack manifest evaluator and Extism Wasm guest runtime for Rigor |
+| 2026-12-13 20:43:48 | [rigor-telemetry](https://crates.io/crates/rigor-telemetry) | 1.0.0 | 0 | SQLite WAL telemetry store, adaptive micro-hints, and DPO/SFT dataset exporter… |
+| 2026-12-13 20:43:59 | [a2ui-leptos](https://crates.io/crates/a2ui-leptos) | 0.5.1 | 0 | Leptos renderer for A2UI v1.0 surfaces driven by a2ui-runtime. |
+| 2026-12-13 20:45:07 | [pled-harness-ipc](https://crates.io/crates/pled-harness-ipc) | 1.2.0 | 0 | Local sockets for pled-harness: Unix domain sockets on Unix, named pipes on Win… |
+| 2026-12-13 20:45:53 | [rigor-validators](https://crates.io/crates/rigor-validators) | 1.0.0 | 0 | Deterministic validators (JSON Schema, Tree-sitter AST, SQL, Rhai, Wasm, and bu… |
+| 2026-12-13 20:46:24 | [rigor-providers](https://crates.io/crates/rigor-providers) | 1.0.0 | 0 | Multi-provider LLM adapters and BYOK credential resolution for Rigor |
+| 2026-12-13 20:46:50 | [dad-venue-raydium-v4](https://crates.io/crates/dad-venue-raydium-v4) | 0.1.0 | 0 | Raydium AMM v4 as a protocol module: its pool account, what a swap pays on the… |
+| 2026-12-13 20:52:29 | [autumn-devtools-core](https://crates.io/crates/autumn-devtools-core) | 0.12.0 | 0 | Protocol types, ring buffer, redaction, localhost guard and request join for Au… |
+| 2026-12-13 20:52:31 | [autumn-sketch](https://crates.io/crates/autumn-sketch) | 0.12.0 | 0 | Fixed-memory stream sketches for Autumn apps: top keys, distinct counts, percen… |
+| 2026-12-13 20:52:32 | [autumn-ui](https://crates.io/crates/autumn-ui) | 0.12.0 | 0 | Markup, design tokens and theme for Autumn apps, as pure functions that build i… |
+| 2026-12-13 20:55:08 | [pled-harness-outline](https://crates.io/crates/pled-harness-outline) | 1.2.0 | 0 | Structural outlines of source files (signatures kept, bodies elided) via tree-s… |
+| 2026-12-13 20:56:50 | [dad-venue-byreal](https://crates.io/crates/dad-venue-byreal) | 0.1.0 | 0 | Byreal as a protocol module: its program, its declaration, and what its build r… |
+| 2026-12-13 21:01:38 | [dockpost-model](https://crates.io/crates/dockpost-model) | 0.1.0 | 0 | The provider-neutral mail model every Dockpost provider maps to |
+| 2026-12-13 21:01:41 | [dockpost-jmap](https://crates.io/crates/dockpost-jmap) | 0.1.0 | 0 | Sans-IO JMAP client: session discovery, request building and response parsing f… |
+| 2026-12-13 21:02:11 | [sltools](https://crates.io/crates/sltools) | 0.2.1 | 0 | A general-purpose Rust utility library. |
+| 2026-12-13 21:05:06 | [pled-harness-relay-wire](https://crates.io/crates/pled-harness-relay-wire) | 1.2.0 | 0 | Host-link frames and close codes of the pled-harness relay (docs/remote-relay.m… |
+| 2026-12-13 21:06:00 | [tyro](https://crates.io/crates/tyro) | 0.2.0 | 0 | A simple Typst-like raw-text outputter. |
+| 2026-12-13 21:06:49 | [dad-modules](https://crates.io/crates/dad-modules) | 0.1.0 | 0 | The public protocol modules of the repository, in one list a build starts its r… |
+| 2026-12-13 21:07:53 | [itu-rf](https://crates.io/crates/itu-rf) | 0.1.0 | 0 | Radio propagation and radio-noise models from the ITU-R P-series Recommendation… |
+| 2026-12-13 21:08:03 | [mouklib](https://crates.io/crates/mouklib) | 0.1.0 | 0 | Algorithmically optimal native Rust data structures, streaming statistical sket… |
+| 2026-12-13 21:09:25 | [acton-llm](https://crates.io/crates/acton-llm) | 0.1.0 | 0 | Streaming and non-streaming clients for Anthropic, OpenAI-compatible providers… |
+| 2026-12-13 21:09:30 | [acton-inference-accounting](https://crates.io/crates/acton-inference-accounting) | 0.1.0 | 0 | Token pricing, spend limits and budget decisions for model inference |
+| 2026-12-13 21:09:33 | [acton-audit](https://crates.io/crates/acton-audit) | 0.1.0 | 0 | Tamper-evident hash chains and redaction for application audit trails |
+| 2026-12-13 21:09:36 | [acton-sandbox](https://crates.io/crates/acton-sandbox) | 0.1.0 | 0 | Subprocess isolation, resource limits and optional Linux hardening for Rust too… |
+| 2026-12-13 21:09:39 | [acton-mcp](https://crates.io/crates/acton-mcp) | 0.1.0 | 0 | MCP client connections over stdio and streamable HTTP with transport validation |
+| 2026-12-13 21:10:08 | [gdelt-cli](https://crates.io/crates/gdelt-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-13 21:11:17 | [gh-sql](https://crates.io/crates/gh-sql) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-13 21:11:48 | [dev-looper](https://crates.io/crates/dev-looper) | 0.0.0 | 0 | A lightweight developer toolbox |
+| 2026-12-13 21:12:25 | [git-adr](https://crates.io/crates/git-adr) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-13 21:13:32 | [gitquarry](https://crates.io/crates/gitquarry) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-13 21:14:40 | [gruyere](https://crates.io/crates/gruyere) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-13 21:15:07 | [pled-harness-rules](https://crates.io/crates/pled-harness-rules) | 1.2.0 | 0 | Code-style guard rules: rule files, built-in Rust/TypeScript/Python/Java/Go pac… |
+| 2026-12-13 21:16:55 | [rustral-model](https://crates.io/crates/rustral-model) | 0.1.0 | 0 | RMSNorm, RoPE+YaRN, GQA attention, MoE and LoRA causal language model built on… |
+| 2026-12-13 21:16:56 | [rustral-tokenizer](https://crates.io/crates/rustral-tokenizer) | 0.1.0 | 0 | Byte-level BPE tokenizer training, loading and chat templates for Rustral |
+| 2026-12-13 21:16:59 | [rustral-data](https://crates.io/crates/rustral-data) | 0.1.0 | 0 | JSONL indexing and pretrain/SFT/DPO datasets with safe label masking |
+| 2026-12-13 21:17:01 | [rustral-serve](https://crates.io/crates/rustral-serve) | 0.1.0 | 0 | OpenAI-compatible axum server with streaming tool-call parsing |
+| 2026-12-13 21:17:03 | [rustral-train](https://crates.io/crates/rustral-train) | 0.1.0 | 0 | Pretrain, SFT, LoRA, DPO, distill and GRPO trainers with checkpointing |
 
 ## Data source
 
