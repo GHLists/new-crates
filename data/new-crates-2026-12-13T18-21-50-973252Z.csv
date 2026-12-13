@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T17:19:18.138603Z,vellum-page,0.1.0,0,0,https://github.com/0xleft99/vellum,"Page Bridge for Vellum: once-only HTML output, fragment navigation, version negotiation, and Server Actions."
+2026-12-13T17:20:00.267687Z,giochi-engine,0.5.6,0,0,https://github.com/xtrempkch-droid/GIOCHI-ENGINE-3D,GIOCHI-ENGINE core: a C-shaped 2D game engine built on SDL2
+2026-12-13T17:20:10.695716Z,fxor,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T17:20:19.446353Z,giochi-engine-3d,0.5.6,0,0,https://github.com/xtrempkch-droid/GIOCHI-ENGINE-3D,"GIOCHI-ENGINE 3D: OpenGL ES 2.0 renderer over EGL, parallel to the 2D engine"
+2026-12-13T17:20:44.323531Z,ariki,0.3.0,0,0,https://github.com/ariki-tools/ariki,"Keep code quality at its best while AI agents write it: tiered quality gates, guardrails and observability for Claude Code, Codex, Antigravity, Cursor and git"
+2026-12-13T17:21:54.10654Z,velr-parser-linux-aarch64,0.2.70,0,0,https://github.com/velr-ai/velr-rust-driver,Velr native parser and Rust standard library for Linux aarch64
+2026-12-13T17:21:56.966484Z,velr-parser-linux-x86_64,0.2.70,0,0,https://github.com/velr-ai/velr-rust-driver,Velr native parser and Rust standard library for Linux x86_64
+2026-12-13T17:21:59.734518Z,velr-parser-macos-aarch64,0.2.70,0,0,https://github.com/velr-ai/velr-rust-driver,Velr native parser and Rust standard library for macOS aarch64
+2026-12-13T17:22:02.641758Z,velr-parser-macos-x86_64,0.2.70,0,0,https://github.com/velr-ai/velr-rust-driver,Velr native parser and Rust standard library for macOS x86_64
+2026-12-13T17:22:05.777097Z,velr-parser-windows-x86_64,0.2.70,0,0,https://github.com/velr-ai/velr-rust-driver,Velr native parser and Rust standard library for Windows x86_64 MSVC
+2026-12-13T17:25:06.747045Z,pgpui-macros,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,Macros used by gpui
+2026-12-13T17:26:49.653123Z,dad-api,0.1.0,0,0,https://github.com/solana-dad/router,"The router's wire as data: every request and answer shape of its paths, the lenient readers they are read with, the one list of codes with their statuses and words, and the dialect sentences are writ…"
+2026-12-13T17:28:08.995498Z,vellum-typegen,0.1.0,0,0,https://github.com/0xleft99/vellum,Automatic Rust-to-TypeScript declaration aggregator (ts-rs) for Vellum NSH pages and actions.
+2026-12-13T17:30:10.239693Z,fzf-zsh,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T17:30:23.855806Z,konomanoasa-tree-sitter-elisp,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-elisp,Tree-sitter grammar for Emacs Lisp.
+2026-12-13T17:30:30.931937Z,anydb_mariadb_sysview,0.1.0,0,0,https://atomgit.com/anydb/anydb,"MariaDB 13 information_schema, mysql and performance_schema classification"
+2026-12-13T17:31:35.004328Z,rightkit-feedback,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Shared feedback transport: endpoint configuration, message and optional contact validation, a per-submission id, the diagnostics archive, and the 202 report id, with diagnostic-upload failures report…"
+2026-12-13T17:32:39.931153Z,anydb_mariadb_server,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Per-core MariaDB 13 session, authentication and replication dispatch"
+2026-12-13T17:32:54.057095Z,opensend,1.0.0,0,0,https://github.com/opensendhq/opensend,"The Rust SDK of OpenSend: send and receive email, and manage broadcasts, contacts, templates, automations and webhooks."
+2026-12-13T17:34:01.26666Z,anydb_oracle_sysview,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Oracle ALL_, DBA_ and USER_ virtual system catalog classification"
+2026-12-13T17:34:26.237406Z,wavegraph-envelopes,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,Sample-clocked ADSR and multistage linear envelopes for WaveGraph
+2026-12-13T17:34:45.575317Z,wavegraph-rbox,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,Streaming rekordbox ANLZ readers and writers for desktop and embedded Rust
+2026-12-13T17:34:57.176192Z,sd-core,0.1.0,0,0,https://github.com/CamTosh/cdiff,"Semantic model, matching and JSON schema for cdiff"
+2026-12-13T17:35:02.556369Z,wavegraph-sequencer,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,"Allocation-free clip playback, transport and arrangements for WaveGraph"
+2026-12-13T17:35:06.511562Z,pgpui-scheduler,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,Task executors and the deterministic test scheduler used by GPUI
+2026-12-13T17:35:34.713262Z,sd-lang,0.1.0,0,0,https://github.com/CamTosh/cdiff,"Tree-sitter language adapters for cdiff: TypeScript/JavaScript/TSX, Python, Go, Rust, PHP, C, C++, Zig, Java, C#, Swift, Ruby and Bash"
+2026-12-13T17:36:03.398157Z,sd-git,0.1.0,0,0,https://github.com/CamTosh/cdiff,Git object access and revision handling for cdiff
+2026-12-13T17:36:04.845048Z,anydb_oracle_server,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Per-core Oracle TNS session, authentication and static module registration"
+2026-12-13T17:36:35.645653Z,sd-engine,0.1.0,0,0,https://github.com/CamTosh/cdiff,Shared orchestration engine for cdiff
+2026-12-13T17:36:51.969651Z,dad-index,0.1.0,0,0,https://github.com/solana-dad/router,"The pools a router follows, each published write by write as one state of one moment, and the graph of their mints: the follower of the writer's loop and the market a search reads, held equal to a mo…"
+2026-12-13T17:37:03.585916Z,sd-format,0.1.0,0,0,https://github.com/CamTosh/cdiff,"JSON, TOON and text output formatters for cdiff"
+2026-12-13T17:37:19.289006Z,vellum-db,0.1.0,0,0,https://github.com/0xleft99/vellum,"Thin SeaORM 2.0 integration layer for Vellum (Db extractor, find_or_404, paginate_vellum, ModelPath, transactions, and safe error mapping)."
+2026-12-13T17:43:52.499699Z,wavegraph-instrument,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,Statically linked instruments and playable faceplates for WaveGraph hosts
+2026-12-13T17:44:13.809746Z,wavegraph-media,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,Progressive audio loading and clip analysis for WaveGraph
+2026-12-13T17:45:06.628896Z,pgpui-shared-string,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"An immutable, cheaply cloneable string type used by GPUI"
+2026-12-13T17:45:21.568004Z,concordec,0.0.1,0,0,https://github.com/Eriskii/Concorde,Concorde: a GPU-first Rust compiler. The first release is coming soon.
+2026-12-13T17:45:22.341102Z,cdiff,0.1.0,0,0,https://github.com/CamTosh/cdiff,"Semantic diff for TypeScript/JavaScript/TSX, Python, Go, Rust, PHP, C, C++, Zig, Java, C#, Swift, Ruby and Bash"
+2026-12-13T17:46:20.10283Z,patina-contain,0.1.1,0,0,https://github.com/7ucardie/Contain,"The one app of the Patina suite that acts: pause, end or quarantine what you do not trust, and block an address, each behind a dialog, in a journal with Undo"
+2026-12-13T17:46:50.020372Z,dad-router,0.1.0,0,0,https://github.com/solana-dad/router,"The router as a library: the modules of a build registered, the threads that follow a feed into the store and the index, readiness over stable codes, the settings of one file with environment overrid…"
+2026-12-13T17:47:21.264613Z,anydb_runtime,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Protocol-neutral per-core cluster runtime: keyspaces, catalog, tenants, usage, CDC, GC and safe points"
+2026-12-13T17:51:52.864051Z,wavegraph-patterns,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,Factory MIDI pattern banks for WaveGraph instruments
+2026-12-13T17:55:07.883868Z,pgpui-sum-tree,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"A sum tree data structure, a concurrency-friendly B-tree"
+2026-12-13T17:55:16.31625Z,clipdird,0.0.1,0,0,https://github.com/hashworks/clipdird,Wayland clipboard manager daemon
+2026-12-13T17:55:26.8987Z,cdiff-api,0.1.0,0,0,https://github.com/CamTosh/cdiff,HTTP API for cdiff
+2026-12-13T17:55:57.33028Z,wavegraph-controller,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,Allocation-free external controller protocols for WaveGraph
+2026-12-13T17:56:43.411443Z,anydb_pg_engine,0.1.0,0,0,https://atomgit.com/anydb/anydb,"PostgreSQL 19 embedded engine: catalog, sessions, DDL, DML, replication, routines and tier-2 state"
+2026-12-13T17:56:50.88914Z,dad-service,0.1.0,0,0,https://github.com/solana-dad/router,"The router as a service: the feed and the node the settings name, the router started on them, /health, /ready and /metrics on two ports, a stop on SIGTERM or SIGINT, and the log, one JSON line a reco…"
+2026-12-13T17:57:02.167514Z,shared-compute-proto,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute wire types, local API types, signing, capability matching and framing"
+2026-12-13T17:57:04.525806Z,shared-compute-config,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute config file, paths, identity and peers"
+2026-12-13T17:57:07.324824Z,shared-compute-agents,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute agent adapters: sessions, whoami, hooks"
+2026-12-13T17:57:08.244791Z,shared-compute-caps,1.0.0,0,0,https://github.com/MattFor/shared-compute,shared-compute capability probes and load sampling
+2026-12-13T17:57:09.049466Z,shared-compute-store,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute durable queues: inbox, outbox, seen ids, job records"
+2026-12-13T17:59:50.350672Z,sark-task,0.42.0,0,0,https://github.com/dope-rs/sark,Fiber task storage and stream slots for Sark
+2026-12-13T18:00:08.237021Z,sark-dual,0.42.0,0,0,https://github.com/dope-rs/sark,Serve HTTP and HTTP/3 on paired TCP and UDP listeners
+2026-12-13T18:02:29.123604Z,build-commit,0.1.0,0,0,https://github.com/padamson/build-commit,Name the git commit in a CLI's --version for every build but the release
+2026-12-13T18:03:57.540872Z,shared-compute-transport,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute link transports: ssh, tcp, unix, exec, memory"
+2026-12-13T18:05:07.148902Z,pgpui-xkbcommon,0.8.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"Rust bindings and wrappers for libxkbcommon, loading the C libraries at run time (patched copy of xkbcommon 0.8.0)"
+2026-12-13T18:05:23.426544Z,cdiff-mcp,0.1.0,0,0,https://github.com/CamTosh/cdiff,MCP stdio server for cdiff
+2026-12-13T18:06:09.117766Z,anydb_valkey_proto,0.1.0,0,0,https://atomgit.com/anydb/anydb,Valkey 9 RESP2/RESP3 wire frame codec
+2026-12-13T18:06:14.144551Z,tensrun,0.1.0,0,0,https://github.com/goldnode/tensrun,"Run AI models on your own machine: chat in the terminal, answer scripts, or serve the OpenAI-compatible API."
+2026-12-13T18:06:52.384618Z,dad-source-replay,0.1.0,0,0,https://github.com/solana-dad/router,"A provider played from a recording: a feed and a reader that answer as it did, the faults a test asks of them, and the recording's format, named by its hash. Files, no network."
+2026-12-13T18:13:56.604888Z,shared-compute-jobs,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute jobs: placement, manifests, workspaces, executor, artefacts"
+2026-12-13T18:15:07.108798Z,pgpui-refineable,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,A macro for creating 'refinement' types that can be used to partially initialize or mutate a complex struct
+2026-12-13T18:16:14.670433Z,anydb_valkey_lua,0.1.0,0,0,https://atomgit.com/anydb/anydb,Pure Rust zero-C Lua 5.1 bytecode runtime for Valkey scripts
+2026-12-13T18:16:49.842765Z,dad-venue-archer,0.1.0,0,0,https://github.com/solana-dad/router,"The Archer module: a batch-auction order book of maker books, quoted from the resting levels and proved against the program."
+2026-12-13T18:17:02.3615Z,m-parser,0.2.0,0,0,https://github.com/retepmwita/m-parser,Parser for Safaricom M-Pesa full PDF statements.
