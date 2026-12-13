@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-12T23:24:28.604983Z,gitworkshop-previews,0.1.0,0,0,https://gitworkshop.dev/danconwaydev.com/gitworkshop-previews,"Link previews for GitWorkshop sites: answers preview fetchers with a page's own title, description and image, read from Nostr relays"
+2026-12-12T23:31:25.941121Z,garmincli,0.1.0,0,0,https://github.com/josep-audenis/garmin-cli,Unofficial command-line tool for your own Garmin Connect data. Not affiliated with Garmin.
+2026-12-12T23:33:15.581545Z,capability_table,0.1.0,0,0,https://github.com/partsfoundry/capability_table,"A table, sized at creation, of unforgeable capabilities with rights that only narrow, proven with Kani"
+2026-12-12T23:33:29.427501Z,anydb_plugin_spi,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Zero-cycle PostgreSQL extension SPI, manifest, operator/function registry and GUC/SQL host traits"
+2026-12-12T23:33:36.990883Z,anydb_pg_abi,0.1.0,0,0,https://atomgit.com/anydb/anydb,"PostgreSQL 19 C-ABI dynamic extension host (fmgr V1, palloc/MemoryContext, ereport sigsetjmp, varlena, ArrayType, GUC, SRF, SPI, .control/.sql)"
+2026-12-12T23:33:44.843232Z,anydb_sql_dialect,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Zero-cost compile-time SQL dialect policy traits for PostgreSQL, MariaDB and Oracle"
+2026-12-12T23:33:52.628233Z,anydb_mariadb_err,0.1.0,0,0,https://atomgit.com/anydb/anydb,MariaDB 13 native errno and SQLSTATE diagnostics
+2026-12-12T23:34:00.311096Z,anydb_mariadb_proto,0.1.0,0,0,https://atomgit.com/anydb/anydb,MariaDB 13 wire-protocol framing primitives
+2026-12-12T23:35:49.51276Z,anydb_oracle_err,0.1.0,0,0,https://atomgit.com/anydb/anydb,Oracle (IvorySQL semantics + TNS Thin) ORA- diagnostics
+2026-12-12T23:38:04.608012Z,r_engine_ai,0.4.3,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Game AI contract for r_engine: typed world facts, registered executors, approach dispatch, deterministic decision journal, RON profiles and save codecs"
+2026-12-12T23:41:35.112601Z,glkit,0.3.0,0,0,https://github.com/gecube/glkit-rs,Building blocks for linters and bots that review GitLab merge requests
+2026-12-12T23:42:18.050303Z,nanami,0.1.0,0,0,,Minimalist MPD client
+2026-12-12T23:44:11.670571Z,crisol-sciform,1.0.0,0,0,https://github.com/jigonzalez930209/crisol,"3D coordinates and geometry optimization for Crisol molecules, powered by sci-form."
+2026-12-12T23:45:50.549737Z,anydb_oracle_proto,0.1.0,0,0,https://atomgit.com/anydb/anydb,Oracle TNS Thin packet framing primitives
+2026-12-12T23:49:38.547252Z,gfshare-core,0.1.0,0,0,https://github.com/bladepoint6969/gfshare-rs/,"A Rust implementation of Shamir's Secret Sharing Scheme, input/output compatible with libgfshare"
+2026-12-12T23:49:40.232789Z,gfshare,0.1.0,0,0,https://github.com/bladepoint6969/gfshare-rs/,"An implementation of Shamir's Secret sharing, compatible with libgfshare's `gfsplit` and `gfcombine`"
+2026-12-12T23:50:28.834145Z,solidus416-asm,0.1.0,0,0,https://github.com/aeeravsar/solidus416,x86-64 BMI2+ADX+AVX2 scalar assembly field and curve arithmetic for Solidus416
+2026-12-12T23:50:33.750072Z,solidus416-ifma,0.1.0,0,0,https://github.com/aeeravsar/solidus416,AVX-512 IFMA field and curve arithmetic for Solidus416
+2026-12-12T23:50:36.205951Z,ravendb-client-derive,6.2.0-alpha.1,0,0,https://github.com/JoshClose/ravendb-rust-client,Derive macros for ravendb-client (unofficial RavenDB client)
+2026-12-12T23:50:38.000434Z,ravendb-client,6.2.0-alpha.1,0,0,https://github.com/JoshClose/ravendb-rust-client,"Unofficial Rust client for RavenDB, ported from the official C# client"
+2026-12-12T23:50:39.831812Z,ravendb-embedded,6.2.0-alpha.1,0,0,https://github.com/JoshClose/ravendb-rust-client,Download and run a local RavenDB server for ravendb-client (unofficial)
+2026-12-12T23:50:40.209827Z,ravendb-test-driver,6.2.0-alpha.1,0,0,https://github.com/JoshClose/ravendb-rust-client,Run RavenDB test servers and per-test databases for ravendb-client (unofficial)
+2026-12-12T23:50:43.795275Z,liquidus416,0.1.0,0,0,https://github.com/aeeravsar/solidus416,No-std arithmetic for the Liquidus416 twisted Edwards curve
+2026-12-12T23:51:14.35664Z,solidus416,0.1.0,0,0,https://github.com/aeeravsar/solidus416,"Solidus416 with X416, Decaf prime-order group, and SolSig416 signatures"
+2026-12-12T23:51:38.877528Z,hotline-tunnel,0.0.0,0,0,https://github.com/scottanderson/hotline,"Placeholder for the hotline-rs project, a Rust implementation of the Hotline protocol; not yet usable"
+2026-12-12T23:53:01.845436Z,repoguard,0.1.0,0,0,https://github.com/ProstoAndriuha/repoguard,"Fast Rust CLI & GitHub Action for PR and repository security, GitHub Actions supply-chain hardening, secret scanning, and anti-AI-slop hygiene."
+2026-12-12T23:53:09.08263Z,mcpscope,0.1.0,0,0,https://github.com/ProstoAndriuha/mcpscope,"Local-first TUI & CLI debugger for MCP servers and AI agents — real-time JSON-RPC/SSE traffic inspection, token/cost tracking, leak detection, and request replay."
+2026-12-12T23:54:02.775031Z,rngr,0.1.0,0,0,https://github.com/kryptic-sh/rngr,Tiny dependency-free seeded pseudo-random generators for tests and sampling
+2026-12-12T23:55:12.31939Z,dotvault-cli,0.1.0,0,0,https://github.com/ProstoAndriuha/dotvault,"Local Git-style encrypted manager & synchronizer for .env, SSH configs, dotfiles, and AI-agent profiles (Claude Code, Cursor, Codex, MCP) powered by age."
+2026-12-12T23:55:33.074852Z,patpat-derive,0.0.0-a.0,0,0,https://codeberg.org/parrrate/patpat,regex-based parsing and formatting
+2026-12-12T23:55:57.814651Z,psuctl,0.7.51,0,0,https://github.com/blessia-blessini/psuctl,CLI and library to remote control Korad KA3005P and compatible bench power supplies (drop-in fork of ka3005p)
+2026-12-12T23:56:10.782373Z,patpat,0.0.0-a.0,0,0,https://codeberg.org/parrrate/patpat,regex-based parsing and formatting
+2026-12-12T23:56:46.112488Z,lye,0.1.0+1.4.371,0,0,https://tangled.org/lye-rs.tngl.sh/lye,Vulkan bindings for Rust
+2026-12-12T23:57:17.444454Z,lye-window,0.1.0,0,0,https://tangled.org/lye-rs.tngl.sh/lye,Interop library between lye and raw-window-handle
+2026-12-12T23:59:07.970904Z,omnicontext,0.1.0,0,0,https://github.com/mchael158/omnicontext,"Cooperative execution scopes with cancellation, deadlines, budgets, and AES-256-GCM envelopes"
+2026-12-13T00:02:48.497392Z,ttsort,0.1.0,0,0,https://github.com/sortforge/ttsort,"Fast, formally verified constant-time SIMD sort"
+2026-12-13T00:04:28.442741Z,taskmem-scalar,2.0.0,0,0,https://github.com/lucasacoutinho/taskmem,"Zero-dependency scalar decision kernels for TaskMem, formally verified with Anneal"
+2026-12-13T00:04:39.922485Z,taskmem-core,2.0.0,0,0,https://github.com/lucasacoutinho/taskmem,"Core evidence, dyadic summary, arena, profile, demand, and shift-register algorithms for TaskMem, verified with Verus"
+2026-12-13T00:05:21.167058Z,taskmem,2.0.0,0,0,https://github.com/lucasacoutinho/taskmem,"Local source-preserving, multiscale memory for coding agents"
+2026-12-13T00:05:49.516875Z,anydb_sql_ir,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Engine-neutral SQL intermediate representation shared by the PostgreSQL, MariaDB and Oracle front ends"
+2026-12-13T00:10:44.922671Z,wavegraph-symphonia-core,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,"Project Symphonia shared structs, traits, and features."
+2026-12-13T00:10:47.160552Z,wavegraph-symphonia-codec-adpcm,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust ADPCM audio decoder (a part of project Symphonia).
+2026-12-13T00:10:47.6918Z,wavegraph-symphonia-codec-pcm,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust PCM audio decoder (a part of project Symphonia).
+2026-12-13T00:10:48.365705Z,wavegraph-symphonia-common,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Project Symphonia utilities for codecs and formats.
+2026-12-13T00:10:49.111358Z,wavegraph-symphonia-metadata,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Project Symphonia multimedia tag and metadata readers.
+2026-12-13T00:14:31.977223Z,qumtls,0.1.0,0,0,https://github.com/vaderyang/qumtls,TLS 1.3 client and server with a rustls-shaped API and X25519MLKEM768 hybrid key exchange
+2026-12-13T00:15:49.855085Z,anydb_mariadb_parser,0.1.0,0,0,https://atomgit.com/anydb/anydb,MariaDB 13 SQL front end over the shared dialect and IR
+2026-12-13T00:18:01.608321Z,proc-macro2-send,1.0.107,0,0,https://github.com/dtolnay/proc-macro2,A substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case.
