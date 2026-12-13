@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T14:23:44.911025Z,podcast-opml,0.1.0,0,0,https://github.com/attila-lin/podcast-opml,"Safe OPML 2.0 and extended podcast migration parser/writer preserving episode progress, played states, folders, and vendor attributes"
+2026-12-13T14:26:00.016135Z,vox-fs,0.1.0,0,0,https://github.com/SEU_USUARIO/vox,Cross-language file system library
+2026-12-13T14:27:50.50991Z,anydb_pg_gen,0.1.0,0,0,https://atomgit.com/anydb/anydb,PostgreSQL 19 AST deparser and pg_get_* definition renderer
+2026-12-13T14:29:00.222035Z,esjson-core,0.1.0,0,0,https://github.com/eseifert/esjson,Memory-safe JSON parser/serializer core of esjson (no unsafe code)
+2026-12-13T14:29:02.954195Z,esjson-capi,0.1.0,0,0,https://github.com/eseifert/esjson,C ABI of esjson (libesjson) and the host-object bridge used by the Python ctypes binding
+2026-12-13T14:30:09.448244Z,amplihack,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T14:30:57.692214Z,cargo-mires,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,Cargo driver and toolchain manager for the Mires Rust-to-JavaScript compiler
+2026-12-13T14:31:07.982596Z,mires,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,User-facing facade crate for compiling Rust directly to JavaScript ES modules with mires
+2026-12-13T14:31:16.935865Z,mires-web,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,"Curated, zero-unsafe browser Web API bindings (DOM, Events, Fetch, Storage, Timers, History, Canvas 2D) for mires"
+2026-12-13T14:31:17.311537Z,antfly,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T14:31:39.478406Z,lodwright-gen,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,Library entry point of lodwright: generates the LOD files of a worldspace into an output folder.
+2026-12-13T14:32:25.384679Z,anyzig,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T14:32:28.30397Z,raxima,0.0.1,0,0,https://github.com/omaggvin/raxima,"Raxima is a translated fork of Maxima, the storied Computer Algebra System."
+2026-12-13T14:33:33.428494Z,aspect-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T14:34:41.774933Z,audionoise,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T14:36:43.748525Z,dad-budget,0.1.0,0,0,https://github.com/solana-dad/router,"One ledger of the bytes a process holds, by part: their bounds under a memory limit, evictions, refusals and the report. No I/O."
+2026-12-13T14:36:46.771042Z,dad-cells,0.1.0,0,0,https://github.com/solana-dad/router,"A cell readers load without waiting while one writer replaces its value, and a slab of places that never move. No I/O."
+2026-12-13T14:36:49.994237Z,dad-decode,0.1.0,0,0,https://github.com/solana-dad/router,"A transaction as the chain ran it, read into exact records: calls, transfers, balance changes, events, and what each protocol's decoder writes. No I/O."
+2026-12-13T14:36:53.569563Z,dad-metrics,0.1.0,0,0,https://github.com/solana-dad/router,"Counters, gauges and histograms in families of a closed label set, updated with no lock, and the text format a metrics scrape reads. No I/O."
+2026-12-13T14:36:56.798361Z,dad-num,0.1.0,0,0,https://github.com/solana-dad/router,"A 256-bit integer with an exact division, and a·b/d on u128 operands, rounded the way a program rounds. no_std, zero dependencies."
+2026-12-13T14:37:16.269377Z,anydb_plugin,0.1.0,0,0,https://atomgit.com/anydb/anydb,Built-in pure-Rust PostgreSQL extensions plus native C-ABI discovery switch
+2026-12-13T14:40:52.159613Z,x448decaf-ffi,0.1.0,0,0,https://github.com/cyphernet-labs/x448decaf,Low-level FFI bindings to the freestanding Zig libx448decaf C library (X448-Decaf / x448decaf-v1)
+2026-12-13T14:41:09.483354Z,x448decaf,0.1.0,0,0,https://github.com/cyphernet-labs/x448decaf,X448-Decaf (x448decaf-v1) prime-order Elliptic Curve Diffie-Hellman key exchange over RFC 9496 Decaf448 and SHAKE256
+2026-12-13T14:45:39.475275Z,tanzanite-cli,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,"Run a Tanzanite Host, inspect local services, and stream their logs"
+2026-12-13T14:45:40.650354Z,tanzanite-rust,0.2.0,0,0,https://github.com/Kayuse88/Tanzanite,Build and run Rust services from Cargo projects in a Tanzanite Host
+2026-12-13T14:45:42.998144Z,pesh,0.1.0,0,0,https://gitlab.com/celestifyx/pesh,A POSIX shell implementation written in Rust
+2026-12-13T14:46:50.218901Z,dad-wire,0.1.0,0,0,https://github.com/solana-dad/router,"Wire, errors, config layout and describe() of the `swap` Solana program. no_std, zero dependencies."
+2026-12-13T14:47:48.403971Z,anydb_store,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Row v2 table store, Mode A scoping, pessimistic/optimistic transaction router and SAVEPOINT overlays"
+2026-12-13T14:50:03.554359Z,haplak-db,0.1.0,0,0,https://github.com/fadedbee/haplak,"A clustered, Rust-native database: transactions are decided by haplak-consensus's replicated log, so every node holds the same contents"
+2026-12-13T14:50:16.948661Z,haplak-mux,0.1.0,0,0,https://github.com/fadedbee/haplak,"Many clustered Haplak apps on one host: owns ports 443, 80 and 53, and forwards each connection or query to the right app node by TLS SNI, HTTP Host or DNS name, decrypting nothing"
+2026-12-13T14:50:24.032536Z,neverempty,0.1.1,0,0,https://github.com/iamkotovsky/neverempty,"Non-empty slice and Vec types that deref to the standard ones, with no_std support"
+2026-12-13T14:50:24.671805Z,haplak-cli,0.1.0,0,0,https://github.com/fadedbee/haplak,"Haplak's creator: `haplak new` writes a new app, with the script that runs it on this machine"
+2026-12-13T14:50:47.272162Z,haplak-mail,0.1.0,0,0,https://github.com/fadedbee/haplak,"Email for apps on haplak-db: an outbox of rows, each email sent by one node of the cluster, over SMTP"
+2026-12-13T14:51:04.834751Z,haplak-export,0.1.0,0,0,https://github.com/fadedbee/haplak,"Exports a haplak-db database as MariaDB SQL, PostgreSQL SQL or JSON (snapshots, changes since a slot, and a live stream), and imports JSON backups"
+2026-12-13T14:51:09.173063Z,lodwright-plugin-meta,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,"Plugin header summaries (masters, master and light flags) read with the esplugin crate."
+2026-12-13T14:51:25.523993Z,lodwright-api,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,"Library API of lodwright: LOD generation called in process, with progress, cancel and copyable errors."
+2026-12-13T14:51:32.35477Z,haplak-auth,0.1.0,0,0,https://github.com/fadedbee/haplak,"Users for apps on haplak-db and haplak-view: registering, logging in and out, and pages only a logged-in user may see"
+2026-12-13T14:52:58.819846Z,yasl,0.1.0,0,0,https://github.com/HazelClove/yasl,Yet Another Settings Language parser for Rust
+2026-12-13T14:54:20.044299Z,tickstep,0.3.0,0,0,https://github.com/janegil-staff/tickstep-rs,"Deterministic simulation core for lockstep games: fixed-point math, trig and 2D vectors, seeded RNG, state hashing and a lockstep scheduler, with optional WASM bindings."
+2026-12-13T14:54:57.128258Z,ripht-app,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,PHP application discovery and immutable project metadata for Ripht
+2026-12-13T14:55:00.173404Z,ripht-runtime-manifest,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,Provider-neutral PHP runtime identity and static-link manifest validation
+2026-12-13T14:55:08.748845Z,ripht-build,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,Reproducible PHP runtime construction for Ripht
+2026-12-13T14:55:11.802963Z,ripht-php-protocol,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,"Versioned wire contract shared by Ripht hosts and PHP workers. Internal to Ripht, with no stability promise."
+2026-12-13T14:55:27.764215Z,fief,0.0.0,0,0,,A web framework for Rust oriented around Domain Driven Design.
+2026-12-13T14:55:31.644113Z,ripht-php-worker,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,"PHP request/response projection and worker loop for Ripht. Internal to Ripht, with no stability promise."
+2026-12-13T14:56:51.538521Z,dad-venue,0.1.0,0,0,https://github.com/solana-dad/router,"The contract a protocol module meets: identity, discovery, decode, quote, leg and on-chain row. No I/O."
+2026-12-13T14:58:33.684655Z,anydb_exec,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Vectorized pull executor, TiKV DAG bridge, spill manager and PostgreSQL 19 query operators"
+2026-12-13T14:58:43.823192Z,bmk-core,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"BIP 362 output public key exposure classification: levels, evidence extraction and chain facts. No I/O, no network."
+2026-12-13T14:58:47.014604Z,bmk-inputs,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"The inputs of a BIP 362 exposure scan: output descriptors, extended public keys, address lists, wallet descriptor exports and off-chain disclosure declarations; private keys and recovery phrases are…"
+2026-12-13T14:58:50.218523Z,bmk-scan,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"Exposure scan: matches derived scripts with chain facts, classifies each unspent output under BIP 362 and builds the JSON report and its PDF. No I/O, no network."
+2026-12-13T14:58:53.160827Z,bmk-plan,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"Migration planner of the btc-migration-kit: which outputs move, in what order, to which fresh hash-committed destinations, at what fee, and what each plan links. No I/O."
+2026-12-13T14:58:57.141754Z,bmk-psbt,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"PSBT handling for the btc-migration-kit: write version 0 by default, read versions 0 and 2, convert between them for the signer in use, and keep unknown fields."
+2026-12-13T15:01:26.991282Z,officium,0.0.0,0,0,https://github.com/CodeCraft-Studio-HQ/agentic-officium,Officium: departments of AI agents with human-approved autonomy. Early placeholder; see the repository.
+2026-12-13T15:01:57.497831Z,vlitz-sdk,0.1.0,0,0,,"Client SDK for the Vlitz game platform: one persistent WebSocket, player sessions, economy, store, leaderboards and telemetry."
+2026-12-13T15:02:13.158995Z,agentic-officium,0.0.0,0,0,https://github.com/CodeCraft-Studio-HQ/agentic-officium,Officium: departments of AI agents with human-approved autonomy. Early placeholder; see the repository.
+2026-12-13T15:03:11.183791Z,lodwright-cli,0.23.0,0,0,https://github.com/JorisJonkers-dev/lodwright-rs,Command line of lodwright.
+2026-12-13T15:03:42.693628Z,haplak,0.1.0,0,0,https://github.com/fadedbee/haplak,"Haplak (Highly Available, Pragmatic Live App Kit): fault-tolerant web apps in one Rust binary, with live pages, a replicated database and consensus"
+2026-12-13T15:05:56.664479Z,ripht-host,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,PHP-first HTTP host and worker-pool runtime for embedded PHP applications
+2026-12-13T15:06:20.826492Z,mtc-works,0.1.3-rc1,0,0,https://github.com/rjorgensen123/merkle-works,"Release candidate, not ready for production. The Rust building block for Merkle Tree Certificates (draft-ietf-plants-merkle-tree-certs-09): tree proofs, MTCProof and cosignatures for TLS, with the cr…"
+2026-12-13T15:06:49.891403Z,dad-verify,0.1.0,0,0,https://github.com/solana-dad/router,"A program's executable read out of the account the chain keeps it in and named by its SHA-256, and each venue held to the builds its module was proved on: unverified in the slot a program is written,…"
+2026-12-13T15:07:51.635159Z,anydb_fts,0.1.0,0,0,https://atomgit.com/anydb/anydb,Stateless sharded GIN full-text search over TiKV-compatible index keys
+2026-12-13T15:09:06.671334Z,whatwg-url-parser,0.1.0,0,0,https://github.com/croissantsam/whatwg-url-parser,A WHATWG URL parser with relative resolution.
+2026-12-13T15:09:12.75242Z,bmk-transport,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"PSBT transport for the btc-migration-kit: files, base64 and hex text, animated UR (psbt and crypto-psbt) and BBQr QR codes, with every decoder bounded before it allocates."
+2026-12-13T15:09:55.842142Z,aya-tool,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:10:46.251026Z,nilk-mcp,0.0.13,0,0,https://github.com/Nilk-Framework/nilk,"MCP client for Nilk apps: connect to MCP servers, list tools and call them."
+2026-12-13T15:10:48.589755Z,nilk-embedded-wallet,0.0.13,0,0,https://github.com/Nilk-Framework/nilk,"An experimental, opt-in wallet whose keys live on the device, as a nilk-web3 connector."
+2026-12-13T15:10:51.229884Z,nilk-solana-mwa,0.0.13,0,0,https://github.com/Nilk-Framework/nilk,Solana Mobile Wallet Adapter for Nilk apps: a nilk-web3 connector for Solana wallets on Android.
+2026-12-13T15:10:53.605293Z,astra-cli,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Thin terminal host for Astra Agent Runtime
+2026-12-13T15:11:03.492526Z,bluebuild,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:12:10.967347Z,cargo-clap,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:13:18.617162Z,ccf-deadlines,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:15:25.430138Z,business-calendar,0.1.0,0,0,https://github.com/FreeSideNomad/business-calendar,"Business-day calendars, holiday sets, joint calendars, and financial date adjustment"
+2026-12-13T15:16:15.455878Z,ripht-php-ast,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,Typed PHP source intelligence for Ripht
+2026-12-13T15:16:44.553891Z,openrsxl-native,0.1.0-alpha.2,0,0,https://github.com/ParallelCodigo/openrsxl-native,Experimental native Rust spreadsheet API inspired by openpyxl
+2026-12-13T15:16:51.959062Z,dad-frame,0.1.0,0,0,https://github.com/solana-dad/router,"The envelope of a pool frame: which pool, where in the chain, what changed, with each venue's state, fees and closure typed by its own module. JSON on the wire."
+2026-12-13T15:18:23.646753Z,anydb_ddl,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Sharded online DDL, multi-engine GC, materialized-view refresh and flashback on TiKV 9"
+2026-12-13T15:19:26.960467Z,bmk-finalize,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"Signatures in, transaction out, for the btc-migration-kit: each signature received is verified against a sighash recomputed from the plan, multisig included, then the finalized transaction is held to…"
+2026-12-13T15:20:01.757919Z,qnative,1.12.0,0,0,https://github.com/quantag/qnative-releases,"Quantum functions for Rust: run quantum circuits, find molecular ground states with VQE, evolve quantum systems in time, and solve yes/no optimization problems with QAOA, on an exact simulator on thi…"
+2026-12-13T15:20:10.597865Z,clap-validator,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:20:43.041951Z,knave-ui,0.0.1,0,0,https://github.com/knave-de/knave-ui,"Renderer-independent retained UI scene toolkit, CSS theming, and interaction primitives for Knave"
+2026-12-13T15:20:48.000639Z,knave-renderer,0.0.1,0,0,https://github.com/knave-de/knave-ui,wgpu-backed 2D renderer and text engine for Knave UI display lists
