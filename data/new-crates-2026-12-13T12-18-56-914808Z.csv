@@ -1,0 +1,24 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T11:20:04.12743Z,tailtelemetry,0.1.0,0,0,https://github.com/89jobrien/tailnet-tools,"Battery/uptime telemetry domain logic: parsing, alerts, duty cycling, and sparkline rendering"
+2026-12-13T11:20:22.350438Z,rustcanvas-toast,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-toast,"A toast for rustcanvas apps: a small message that slides in from the top, stays, and leaves"
+2026-12-13T11:23:22.786516Z,codexec-js,0.1.0,0,0,https://github.com/hibuka-labs/codexec-js,Embedded QuickJS code-cell backend: a resident JavaScript interpreter behind one tool
+2026-12-13T11:26:02.549063Z,shbtc,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin command-line wallet and indexer
+2026-12-13T11:27:58.863707Z,onerom,0.7.1,0,0,https://github.com/piersfinlayson/one-rom,Command line interface to manage One ROM - the most flexible retro ROM replacement
+2026-12-13T11:31:15.450244Z,nautilus-aperiodic,0.0.0,0,0,https://github.com/nautechsystems/nautilus_trader,Official NautilusTrader Aperiodic adapter crate bootstrap
+2026-12-13T11:36:00.126402Z,shbtc-cli,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin command-line wallet and indexer
+2026-12-13T11:36:30.230589Z,rust-metatrader-connector,0.1.2,0,0,https://github.com/maksim-zakharov/rust-metatrader-connector,Rust client for MetaTrader 5 Web Terminal (binary WSS); broker host is provided by the caller
+2026-12-13T11:37:57.927383Z,modkit-native,0.2.0,0,0,https://github.com/ztripez/modkit,Discover local manifests and load trusted native extensions for Modkit
+2026-12-13T11:44:13.828048Z,laravel-swagger,0.1.0,0,0,https://github.com/hms5232/laravel-swagger-rs,Serve your OpenAPI JSON or YAML files with Swagger UI and Swagger Editor in Laravel Rust.
+2026-12-13T11:46:17.085868Z,liquidity,0.1.0,0,0,https://github.com/Libra-Msh-October/liquidity.git,"Apple-style Liquid Glass rendering engine for wgpu: refraction, frost, rim light, liquid merging, springs."
+2026-12-13T11:47:51.499941Z,kubectl-nodes-lib,0.4.0,0,0,https://github.com/rkubectl/kubectl-nodes-rs,A kubectl plugin that inventories classic and DRA resources on Kubernetes nodes
+2026-12-13T11:48:22.639522Z,ts_chart,0.1.1,0,0,https://github.com/logirom/ts-chart-gtk,A time-series charting widget for GTK4.
+2026-12-13T11:49:31.87045Z,dra-print,1.0.0,0,0,,"Exact-size vector printing on Windows, Mac and Linux, with typesetting, page layout, PDF/A-2b output and print previews."
+2026-12-13T11:50:36.432313Z,rustage,1.0.0,0,0,,"Local Linux tray monitor for AI agent quotas, usage and resets"
+2026-12-13T11:53:24.950007Z,blackhash,0.1.0-beta.2,0,0,https://github.com/OxiBelt/blackhash,Scores untrusted text for malformed content and escape attempts using SIMD fingerprinting
+2026-12-13T11:54:54.102828Z,nice-plug-vizia,0.5.0,0,0,,An adapter to use VIZIA GUIs with nice-plug
+2026-12-13T11:58:44.591297Z,pearl-money,0.2.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"What a house says is left, and what a token bill is worth."
+2026-12-13T12:06:45.000603Z,vizia_assets,0.5.0,0,0,https://github.com/fazibear/vizia_assets,Build-time asset loader for Vizia applications
+2026-12-13T12:16:52.468334Z,ferrook-core,0.1.0,0,0,https://github.com/ferrook/ferrook,Board representation and move generation for the Ferrook chess engine
+2026-12-13T12:16:55.968054Z,ferrook,0.1.0,0,0,https://github.com/ferrook/ferrook,A UCI chess engine written in Rust
+2026-12-13T12:17:02.561046Z,nsh-design,0.2.5,0,0,https://github.com/aimpact-inc/nsh-design,"Controls, themes, typography and icons for Native Shell (NSH) apps in TSX"
+2026-12-13T12:17:11.998182Z,dev-ui,0.4.5,0,0,https://github.com/aimpact-inc/nsh-dev-ui,"Diagrams, diff review, whiteboard and developer components for Native Shell (NSH) apps in TSX"

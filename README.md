@@ -8,41 +8,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 11:19 UTC
+## Latest list — 2026-12-13 12:18 UTC
 
-New crates published between 2026-12-13 10:19 UTC and 2026-12-13 11:19 UTC.
+New crates published between 2026-12-13 11:19 UTC and 2026-12-13 12:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T11-19-42-9813Z.csv)
+[Full CSV](data/new-crates-2026-12-13T12-18-56-914808Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 10:24:02 | [abmseed-core](https://crates.io/crates/abmseed-core) | 0.1.0 | 0 | Deterministic primitives for agent-based simulations |
-| 2026-12-13 10:24:05 | [abmseed](https://crates.io/crates/abmseed) | 0.1.0 | 0 | Reproducible agent-based simulation models and experiments |
-| 2026-12-13 10:24:12 | [abmseed-models](https://crates.io/crates/abmseed-models) | 0.1.0 | 0 | Built-in agent-based models for abmseed |
-| 2026-12-13 10:24:14 | [abmseed-games](https://crates.io/crates/abmseed-games) | 0.1.0 | 0 | Seeded repeated two-player games and round robin tournaments |
-| 2026-12-13 10:26:25 | [shbtc-halo2-wallet](https://crates.io/crates/shbtc-halo2-wallet) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: wallet scanning, recovery, note selection and trans… |
-| 2026-12-13 10:36:36 | [tamil-morph](https://crates.io/crates/tamil-morph) | 0.4.0 | 0 | Literary Tamil morphology, lemmatization, and case analysis |
-| 2026-12-13 10:37:19 | [shbtc-vesta-ecc](https://crates.io/crates/shbtc-vesta-ecc) | 0.1.0-pre.1 | 0 | halo2_gadgets' ECC chip ported from Pallas points in an Fp circuit to Vesta poi… |
-| 2026-12-13 10:39:59 | [rustcanvas-chrome](https://crates.io/crates/rustcanvas-chrome) | 0.1.0 | 0 | iOS-style screen chrome for rustcanvas apps: navigation bars, large title, glas… |
-| 2026-12-13 10:41:07 | [xhist](https://crates.io/crates/xhist) | 0.1.0 | 0 | Search and inspect coding agent history across applications |
-| 2026-12-13 10:46:34 | [libev-haproxy](https://crates.io/crates/libev-haproxy) | 0.1.0 | 0 | A collection of HAPROXY extensions for libev that make use with load balancers… |
-| 2026-12-13 10:47:08 | [lance-compression-estimation](https://crates.io/crates/lance-compression-estimation) | 0.1.0 | 0 | Probing and encoding-aware optimization estimates for Lance files |
-| 2026-12-13 10:52:45 | [ofac-geofence](https://crates.io/crates/ofac-geofence) | 0.1.0 | 0 | IP geofence for OFAC comprehensively sanctioned jurisdictions: Iran, North Kore… |
-| 2026-12-13 10:55:00 | [blog-server](https://crates.io/crates/blog-server) | 0.1.0 | 0 | File upload and download server |
-| 2026-12-13 10:55:21 | [mini-file-server](https://crates.io/crates/mini-file-server) | 0.1.0 | 0 | File upload and download server |
-| 2026-12-13 10:57:50 | [shbtc-halo2-replay](https://crates.io/crates/shbtc-halo2-replay) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the accumulated replay proof (docs/REPLAY-PROOF-A.m… |
-| 2026-12-13 10:57:51 | [shbtc-wallet](https://crates.io/crates/shbtc-wallet) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: wallet scanning, recovery and transfer construction |
-| 2026-12-13 11:02:52 | [emailit-laravel](https://crates.io/crates/emailit-laravel) | 0.1.0 | 0 | Laravel for Rust integration for the Emailit Email API |
-| 2026-12-13 11:05:42 | [shbtc-halo2-cli](https://crates.io/crates/shbtc-halo2-cli) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the family's commands behind the `sb` binary (profi… |
-| 2026-12-13 11:12:03 | [laravel-tia-rs](https://crates.io/crates/laravel-tia-rs) | 0.1.0 | 0 | Test impact analysis for Laravel for Rust suites: run only the tests whose cove… |
-| 2026-12-13 11:13:14 | [wpa_core](https://crates.io/crates/wpa_core) | 33.0.0 | 0 | A no_std WPA/WPA2/WPA3-Personal and OWE supplicant that follows upstream Fuchsi… |
-| 2026-12-13 11:13:47 | [josef](https://crates.io/crates/josef) | 0.1.0 | 0 | Idiomatic Rust implementation for JOSE/JWS/JWE/JWT |
-| 2026-12-13 11:14:00 | [laravel-rewards](https://crates.io/crates/laravel-rewards) | 0.1.0 | 0 | Loyalty points for Laravel Rust: an append-only ledger that stays exact across… |
-| 2026-12-13 11:16:36 | [shbtc-indexer](https://crates.io/crates/shbtc-indexer) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: deterministic replay of transfer envelopes from the Bitcoin c… |
-| 2026-12-13 11:16:43 | [laravel-browser-rs](https://crates.io/crates/laravel-browser-rs) | 0.1.0 | 0 | Browser tests for Laravel for Rust that drive a separate frontend against the t… |
-| 2026-12-13 11:19:05 | [lx-aura-webclap](https://crates.io/crates/lx-aura-webclap) | 0.18.0 | 0 | AURA WebCLAP — openDAW page↔plugin frame codec and panel assets |
-| 2026-12-13 11:19:20 | [tailgeo](https://crates.io/crates/tailgeo) | 0.1.0 | 0 | Location fixes, GPX/OwnTracks parsing, trip odometer, geofences, and slippy-til… |
-| 2026-12-13 11:19:21 | [tailconfig](https://crates.io/crates/tailconfig) | 0.1.0 | 0 | Tiny key=value config and form parsing for tailnet tools |
+| 2026-12-13 11:20:04 | [tailtelemetry](https://crates.io/crates/tailtelemetry) | 0.1.0 | 0 | Battery/uptime telemetry domain logic: parsing, alerts, duty cycling, and spark… |
+| 2026-12-13 11:20:22 | [rustcanvas-toast](https://crates.io/crates/rustcanvas-toast) | 0.1.0 | 0 | A toast for rustcanvas apps: a small message that slides in from the top, stays… |
+| 2026-12-13 11:23:22 | [codexec-js](https://crates.io/crates/codexec-js) | 0.1.0 | 0 | Embedded QuickJS code-cell backend: a resident JavaScript interpreter behind on… |
+| 2026-12-13 11:26:02 | [shbtc](https://crates.io/crates/shbtc) | 0.1.0-pre.1 | 0 | Shielded Bitcoin command-line wallet and indexer |
+| 2026-12-13 11:27:58 | [onerom](https://crates.io/crates/onerom) | 0.7.1 | 0 | Command line interface to manage One ROM - the most flexible retro ROM replacem… |
+| 2026-12-13 11:31:15 | [nautilus-aperiodic](https://crates.io/crates/nautilus-aperiodic) | 0.0.0 | 0 | Official NautilusTrader Aperiodic adapter crate bootstrap |
+| 2026-12-13 11:36:00 | [shbtc-cli](https://crates.io/crates/shbtc-cli) | 0.1.0-pre.1 | 0 | Shielded Bitcoin command-line wallet and indexer |
+| 2026-12-13 11:36:30 | [rust-metatrader-connector](https://crates.io/crates/rust-metatrader-connector) | 0.1.2 | 0 | Rust client for MetaTrader 5 Web Terminal (binary WSS); broker host is provided… |
+| 2026-12-13 11:37:57 | [modkit-native](https://crates.io/crates/modkit-native) | 0.2.0 | 0 | Discover local manifests and load trusted native extensions for Modkit |
+| 2026-12-13 11:44:13 | [laravel-swagger](https://crates.io/crates/laravel-swagger) | 0.1.0 | 0 | Serve your OpenAPI JSON or YAML files with Swagger UI and Swagger Editor in Lar… |
+| 2026-12-13 11:46:17 | [liquidity](https://crates.io/crates/liquidity) | 0.1.0 | 0 | Apple-style Liquid Glass rendering engine for wgpu: refraction, frost, rim ligh… |
+| 2026-12-13 11:47:51 | [kubectl-nodes-lib](https://crates.io/crates/kubectl-nodes-lib) | 0.4.0 | 0 | A kubectl plugin that inventories classic and DRA resources on Kubernetes nodes |
+| 2026-12-13 11:48:22 | [ts_chart](https://crates.io/crates/ts_chart) | 0.1.1 | 0 | A time-series charting widget for GTK4. |
+| 2026-12-13 11:49:31 | [dra-print](https://crates.io/crates/dra-print) | 1.0.0 | 0 | Exact-size vector printing on Windows, Mac and Linux, with typesetting, page la… |
+| 2026-12-13 11:50:36 | [rustage](https://crates.io/crates/rustage) | 1.0.0 | 0 | Local Linux tray monitor for AI agent quotas, usage and resets |
+| 2026-12-13 11:53:24 | [blackhash](https://crates.io/crates/blackhash) | 0.1.0-beta.2 | 0 | Scores untrusted text for malformed content and escape attempts using SIMD fing… |
+| 2026-12-13 11:54:54 | [nice-plug-vizia](https://crates.io/crates/nice-plug-vizia) | 0.5.0 | 0 | An adapter to use VIZIA GUIs with nice-plug |
+| 2026-12-13 11:58:44 | [pearl-money](https://crates.io/crates/pearl-money) | 0.2.0 | 0 | What a house says is left, and what a token bill is worth. |
+| 2026-12-13 12:06:45 | [vizia_assets](https://crates.io/crates/vizia_assets) | 0.5.0 | 0 | Build-time asset loader for Vizia applications |
+| 2026-12-13 12:16:52 | [ferrook-core](https://crates.io/crates/ferrook-core) | 0.1.0 | 0 | Board representation and move generation for the Ferrook chess engine |
+| 2026-12-13 12:16:55 | [ferrook](https://crates.io/crates/ferrook) | 0.1.0 | 0 | A UCI chess engine written in Rust |
+| 2026-12-13 12:17:02 | [nsh-design](https://crates.io/crates/nsh-design) | 0.2.5 | 0 | Controls, themes, typography and icons for Native Shell (NSH) apps in TSX |
+| 2026-12-13 12:17:11 | [dev-ui](https://crates.io/crates/dev-ui) | 0.4.5 | 0 | Diagrams, diff review, whiteboard and developer components for Native Shell (NS… |
 
 ## Data source
 
