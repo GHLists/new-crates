@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T07:20:33.453854Z,qwenling,0.2.0,0,0,https://github.com/mikan-919/qwenling,Inference engine for Qwen4-35B-A3B (Strata packs + GGUF PLE + DFly2 speculative decoding) on NVIDIA GPUs
+2026-12-13T07:23:58.350826Z,pgz,0.1.0,0,0,,Inspect PGZ LiDAR recording indexes and locate scans by timestamp
+2026-12-13T07:24:08.15012Z,eqn-macros,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Derive macros for eqn-core: Set, BinaryOperator and the Associative and Commutative law markers."
+2026-12-13T07:24:08.782738Z,eqn-parser,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Lexer and Pratt parser for the eqn expression language, producing an AST that eqn types read with FromAst."
+2026-12-13T07:24:09.488567Z,eqn-core,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Core of eqn: sets, binary operators, law markers, expressions, rewriters, quotients and solvers, with exact N and Z."
+2026-12-13T07:24:11.142964Z,eqn-algebra,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Monoids, groups, rings, fields and modules as types for eqn, with law-driven rewriters, group solvers and F_p."
+2026-12-13T07:24:12.854957Z,eqn-analysis,0.1.0,0,0,https://github.com/jannabiforever/eqn,"Experimental: elementary functions (exp, log, sin, cos) and symbolic differentiation for eqn."
+2026-12-13T07:25:25.013409Z,orr_atmosphere,0.0.1,0,0,https://github.com/pavlov-net/orr,"Planetary sky and atmosphere for orr: spectral LUT passes, the atmosphere data block and an f64 reference integrator."
+2026-12-13T07:30:03.573612Z,hl-replay,0.1.1,0,0,https://github.com/justinalick/hl-replay,"Execution simulator for Hyperliquid's L4 order book: in-batch ordering, exact queue position, simulated fills"
+2026-12-13T07:30:15.614681Z,flightzen-core,0.2.0,0,0,https://github.com/kaalZ-aerospace/flightzen,"Spacecraft packet dictionaries as code: dictionary model, CCSDS parsers, bit codec and lint. no_std + alloc, zero dependencies."
+2026-12-13T07:30:39.514054Z,flightzen,0.2.0,0,0,https://github.com/kaalZ-aerospace/flightzen,FlightZen: spacecraft packet dictionaries as code. Lint and decode CCSDS packets against a .flightzen dictionary.
+2026-12-13T07:38:14.889872Z,sidecar-world,0.2.0,0,0,https://github.com/l4rp7/eidolyn,"Declarative world_pack loader, boolean spoiler-gate evaluator, and speech-first GBNF grammar compiler for Eidolyn"
+2026-12-13T07:38:15.601971Z,sidecar-voice,0.2.0,0,0,https://github.com/l4rp7/eidolyn,"Clause-stream splitter, Apache-2.0 Misaki-style G2P, Kokoro-82M voice blender, and 40fps ARKit 52/2D viseme mapper for Eidolyn"
+2026-12-13T07:38:55.596577Z,sidecar-memory,0.2.0,0,0,https://github.com/l4rp7/eidolyn,"5W episodic memory, RRF hybrid retrieval, ACT-R decay, 50m/15m spatial prefetch, and 1450-token prompt assembler for Eidolyn"
+2026-12-13T07:39:47.014459Z,sidecar-daemon,0.2.0,0,0,https://github.com/l4rp7/eidolyn,"Single-binary Eidolyn local AI NPC sidecar daemon orchestrating Gemma 4 E2B, 5W episodic memory, Kokoro-82M voices, and WebSocket IPC"
+2026-12-13T07:45:46.335419Z,cherry-engine,0.0.2,0,0,https://github.com/taquangtrung/cherry,"The engine of Cherry, an embeddable text editor: the Vim grammar where you navigate and Emacs editing where you type, or strict Vim, Emacs, or desktop keys, painted by whatever toolkit hosts it."
+2026-12-13T07:45:49.460895Z,cherry-misty,0.0.2,0,0,https://github.com/taquangtrung/cherry,"Cherry Editor on the misty GUI framework: misty's keys resolved by Cherry's keymap, and Cherry's text editor as a misty widget."
+2026-12-13T07:47:30.040099Z,bald-layout-script-regions,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:47:38.322686Z,bald-layout-script-relro,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:52:30.444743Z,bald-arm-mapping,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:53:33.530306Z,masked-mem,0.1.0,0,0,,"In-memory XOR-masked secret storage with OsRng one-time pads, constant-time equality, and automatic zeroization on drop."
+2026-12-13T07:53:36.687005Z,ed25519-license,0.1.0,0,0,,"Offline-verifiable Ed25519 software licensing, cross-platform hardware binding (HWID), monotonic clock-rollback guard, and signed OTA verification."
+2026-12-13T07:53:39.720996Z,sealed-queue,0.1.0,0,0,,"Encrypted offline store-and-forward message queue backed by Argon2id, XChaCha20-Poly1305, atomic vault writes, and exponential backoff."
+2026-12-13T07:53:41.764732Z,egui-particle-sphere,0.1.0,0,0,,"Interactive 3D Fibonacci particle sphere widget for egui with radial sonar shockwaves, cyber glyph projection, and inertial drag/zoom."
+2026-12-13T07:53:59.972478Z,cortexkit-fleet-records,0.1.0,0,0,https://github.com/cortexkit/commons,"Signed fleet permission records, verification, and effective permissions."
+2026-12-13T07:55:36.742946Z,bald-layout-builtin-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:56:28.027795Z,bald-layout-script-body-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:58:26.500058Z,primejpeg,0.1.0,0,0,https://github.com/alam00000/PrimeJPEG,JPEG 2000 and HTJ2K codec
+2026-12-13T07:58:30.08807Z,bald-layout-script-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T07:58:47.306863Z,primejpeg-capi,0.1.0,0,0,https://github.com/alam00000/PrimeJPEG,C API for PrimeJPEG
+2026-12-13T07:58:52.486468Z,primejpeg-cli,0.1.0,0,0,https://github.com/alam00000/PrimeJPEG,Command line tool for PrimeJPEG
+2026-12-13T07:58:58.94398Z,primejpeg-openjp2,0.1.0,0,0,https://github.com/alam00000/PrimeJPEG,OpenJPEG 2.5 compatible C library (libopenjp2) backed by PrimeJPEG
+2026-12-13T08:00:06.34471Z,market-os,0.1.0,0,0,https://github.com/Acceleratorer/Autonomous-Market-OS,Rust-first AI Engineering demo CLI for Autonomous Market OS
+2026-12-13T08:00:10.819189Z,bald-layout-symbol-range,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T08:00:51.831702Z,astra-error,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Unified error type shared by the astra agent runtime crates
+2026-12-13T08:01:03.608709Z,astra-events,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Event protocol (Envelope/RunEvent) for the astra agent runtime - the single contract between runtime and hosts
+2026-12-13T08:01:09.19572Z,astra-local,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Centralized bilingual copy pack (TextPack) for the astra agent runtime: English default with the historical Chinese locale preserved
+2026-12-13T08:01:25.26999Z,astra-memory,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"User-owned, locally encrypted long-term AI memory for the Astra ecosystem: incremental session compression, provenance-tracked memories and relation-based recall"
+2026-12-13T08:01:35.170968Z,astra-process,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Process runtime capability for the astra agent runtime: program resolution under GUI-launched hosts, structured spawn errors and a unified process launcher"
+2026-12-13T08:06:37.477011Z,rustygrad-rs,0.2.0,0,0,https://github.com/uvar-apps/rustygrad,"Lazy tensors, automatic differentiation and JIT compilation in Rust with CPU, CUDA and ROCm backends"
+2026-12-13T08:10:02.869225Z,bald-layout-script-segments,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T08:12:50.171191Z,crucible-rules,1.0.0,0,0,https://github.com/cruciblerust/crucible,"Crucible's rules, shared by its PHP and Rust sides: outcomes, history, orders, sizes, exit codes and the event envelope"
+2026-12-13T08:12:52.731722Z,crucible-events,1.0.0,0,0,https://github.com/cruciblerust/crucible,"Crucible's live event stream, shared by its PHP and Rust sides: one JSON object per line, written and read"
+2026-12-13T08:12:55.327963Z,crucible-php,1.0.0,0,0,https://github.com/cruciblerust/crucible,"Crucible's PHP side: its own PHP runner, built in, for a project's .crucible.md, Pest-style and PHPUnit-style tests"
+2026-12-13T08:12:56.312857Z,crucible-report,1.0.0,0,0,https://github.com/cruciblerust/crucible,"Crucible's reports and readers, shared by its PHP and Rust sides: JUnit, SARIF, TeamCity, TestDox, Open Test Reporting, coverage formats and plugins"
+2026-12-13T08:12:58.794068Z,crucible-rust,1.0.0,0,0,https://github.com/cruciblerust/crucible,"Crucible's Rust side: the loop around a Cargo project's tests, framework analysis and one report"
+2026-12-13T08:14:48.972232Z,spatial-id-derive,0.1.1,0,0,https://github.com/AirBee-Project/spatial-id,Derive macros for the spatial-id crate
+2026-12-13T08:15:49.208235Z,hpx-mcp,3.0.0,0,0,https://github.com/longcipher/hpx,Model Context Protocol server for hpx-browser
+2026-12-13T08:17:27.141955Z,laravel-rust-inertia-forms,0.0.1,0,0,https://github.com/eramitgupta/laravel-rust-inertia-forms,"Server-driven Inertia forms for Laravel for Rust: field builders, validation, visibility rules, wizards and remote search, rendered by the @erag/inertia-forms Vue, React and Svelte packages"
+2026-12-13T08:17:40.340711Z,astra-model,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Model abstraction layer for the astra agent runtime: ModelBackend trait, chat messages, deltas, tool call types and OpenAI-compatible SSE adapter"
+2026-12-13T08:18:15.36958Z,rustcanvas-list,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-list,"Inset grouped list (section header, card, row, separator) and toggle switch for rustcanvas apps"
+2026-12-13T08:18:41.541387Z,operis,0.1.0,0,0,https://github.com/geminik23/operis,"A Rust SDK for tracking and coordinating work across people, software, and AI agents."
