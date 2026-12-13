@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T15:20:53.148766Z,knave-app,0.0.1,0,0,https://github.com/knave-de/knave-ui,Standalone winit and wgpu window host for Knave UI applications
+2026-12-13T15:22:06.921228Z,paradiso-card-layout,0.1.0-alpha.2,0,0,https://github.com/TheChaseFiore/paradiso,Shared-memory layout of the Paradiso virtual sound card
+2026-12-13T15:22:07.239537Z,nmax-core,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,"nmax's core: the claim object model, its validation, the run plan and the verdict."
+2026-12-13T15:22:09.448127Z,nmax-html,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,"An HTML page's visible text, for nmax's source-claim quote checks."
+2026-12-13T15:22:10.94334Z,paradiso-card,0.1.0-alpha.2,0,0,https://github.com/TheChaseFiore/paradiso,Library for the program that owns the Paradiso virtual sound card
+2026-12-13T15:22:11.539443Z,nmax-fetch,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,HTTP fetching for nmax's source-claim quote checks.
+2026-12-13T15:22:13.609241Z,nmax-source,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,"Source claims for nmax: the claim's repo from git, URL rules, and quote matching."
+2026-12-13T15:22:15.566465Z,nmax-macros,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,"nmax's macros: #[nmax::claim], #[nmax::stand_in], #[nmax::perturbation] and more."
+2026-12-13T15:22:19.408611Z,rstu_diagnostics,0.0.22,0,0,https://github.com/joppi588/rstutils,Shared diagnostics types for rstu.
+2026-12-13T15:26:33.109088Z,ripht-terminal,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,Backend-neutral terminal capabilities and restoration for Ripht
+2026-12-13T15:26:48.798402Z,dad-source,0.1.0,0,0,https://github.com/solana-dad/router,"The seam to a Solana data provider: the events a feed pushes, what a reader answers, a provider's abilities, the subscription, and the pacer's arithmetic. No I/O."
+2026-12-13T15:27:47.354044Z,cleansys-fleet,0.27.1,0,0,https://github.com/sorinirimies/cleansys,"CleanSys fleet: scan and clean all your machines from one place — an agent per machine (an actor), any number of controllers, over MQTT, frames signed with a shared key"
+2026-12-13T15:28:15.581071Z,anydb_oracle_repl,0.1.0,0,0,https://atomgit.com/anydb/anydb,Oracle SCN logical replication over TiKV CDC
+2026-12-13T15:29:44.503961Z,bmk-custody,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"Custodian mode of the btc-migration-kit: a policy signed by a quorum of its approvers and held to each plan before its PSBTs and before broadcast, BIP 340 approvals, and an append-only audit log whos…"
+2026-12-13T15:30:03.66027Z,mires-react,0.1.0-alpha.0,0,0,https://github.com/GoldStrikeArch/mires,"Ergonomic, zero-unsafe React 19 bindings, hooks, SSR, `rsx!`, and `#[component]` for mires"
+2026-12-13T15:30:11.713154Z,clibrowser,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:33:45.820692Z,nmax,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,"Claims about the outside systems your tests rely on, declared in test code and checked."
+2026-12-13T15:35:10.2695Z,vigia-hayro-font,0.6.0,0,0,https://github.com/breferrari/vigia,"hayro-font 0.6.0 with the patches vigia ships, until upstream releases them. Use hayro-font instead."
+2026-12-13T15:36:51.992286Z,dad-source-jsonrpc,0.1.0,0,0,https://github.com/solana-dad/router,"Any Solana JSON-RPC endpoint as a reader: accounts with the slot of their own call, a block's written keys, a program's accounts by their bytes, the blockhash and priority fees, every call spaced by…"
+2026-12-13T15:36:58.160485Z,ripht,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,Public facade for embedded PHP execution and serving
+2026-12-13T15:38:19.565462Z,anydb_pg_repl,0.1.0,0,0,https://atomgit.com/anydb/anydb,PostgreSQL 19 bidirectional logical replication over TiKV CDC
+2026-12-13T15:39:02.477256Z,bmk-ops,0.1.1,0,0,https://github.com/btcmigrationkit/btc-migration-kit,"The operations of the migration kit on values in memory (scan, plan, PSBTs, finalization, the check after, the custodian's check), shared by the bmk command and the local API so that both give the sa…"
+2026-12-13T15:39:09.5538Z,dua-trash,0.1.0,0,0,https://github.com/Byron/dua-cli,Move filesystem entries to the system trash
+2026-12-13T15:40:11.45351Z,clorox,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:41:57.407123Z,fabric_syntax,0.1.3,0,0,https://github.com/Wyrdloom/FabricSyntax,"The syntaxes Fabric Highlighter bundles (bat's, with their licences), compiled ahead for Fabric apps."
+2026-12-13T15:44:15.554519Z,nullius-maximus,0.6.0,0,0,https://github.com/techycorp/nullius-maximus,The nmax command-line tool: checks the claims your tests make about outside systems.
+2026-12-13T15:46:49.773809Z,dad-source-yellowstone,0.1.0,0,0,https://github.com/solana-dad/router,"Any Yellowstone gRPC endpoint as a feed: one subscription fitted to what the provider takes, sessions that end when silent and come back, gaps from detaches and missing parents, abilities read from t…"
+2026-12-13T15:47:18.625738Z,ripht-console,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,"Themed terminal rendering, content model, and prompts for Ripht-built tools"
+2026-12-13T15:47:45.194996Z,injekt-admin,0.2.0,0,0,https://github.com/ParallelCodigo/injekt-admin,Desktop database administration for Injekt2
+2026-12-13T15:48:32.470773Z,anydb_pg_server,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Per-core PostgreSQL 19 session state machine, SCRAM authentication and replication dispatch"
+2026-12-13T15:50:10.781915Z,crate,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T15:55:33.005511Z,astra-daemon,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Headless HTTP/SSE/WS daemon: runs Astra sessions 24/7 on a Linux server and serves the existing mobile app
+2026-12-13T15:56:50.349669Z,dad-token,0.1.0,0,0,https://github.com/solana-dad/router,"SPL Token and Token-2022 for swap modules: mint and account layouts, the transfer fee, the associated token account, rent. No I/O."
+2026-12-13T15:57:19.587562Z,formscreen,0.1.0,0,0,,Spam scoring and US restricted-parties screening for form submissions (Tensorust Forms core)
+2026-12-13T15:57:54.465561Z,anydb_tenant,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Multi-tenant sys-plane metadata, multi-protocol credentials and O(1) login/cap plane"
+2026-12-13T15:57:58.316868Z,ripht-cli,0.4.0-beta.3,0,0,https://github.com/riphtstack/ripht,Installed command for Ripht PHP applications
+2026-12-13T15:59:06.219774Z,zhiyimail-core,0.1.0,0,0,https://github.com/Kai-Li-Solo-Dev/Zhiyimail,Fail-closed deterministic Rust email hard-protection core for humans and AI agents
+2026-12-13T15:59:47.824733Z,neomail,0.1.0,0,0,https://github.com/lukgra/neomail,"A fast, keyboard-driven terminal IMAP email client"
+2026-12-13T16:00:10.7268Z,czkawka,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T16:01:25.58277Z,agent-runner-server,0.1.0,0,0,https://github.com/geminik23/agent-runner-server,"Run local coding agents as durable, asynchronous jobs over REST and MCP."
+2026-12-13T16:02:33.51193Z,store-facade-contract,0.2.29,0,0,https://github.com/legra-ai/store-facade,The capability contract suite every store-facade binding runs against its own stores
+2026-12-13T16:02:35.11777Z,monoxus-dom-foundation,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM foundation, browser runtime, overlay coordination, agent surface, and visually-hidden primitives for monoxus."
+2026-12-13T16:02:56.190015Z,monoxus-dom-overlays-core,0.1.0,0,0,https://github.com/spanlane/monoxus,"Core DOM overlay primitives (Dialog, AlertDialog, Popover) for monoxus."
+2026-12-13T16:03:02.414133Z,store-facade-sparql-http,0.2.29,0,0,https://github.com/legra-ai/store-facade,Store Facade binding for remote SPARQL query endpoints
+2026-12-13T16:03:11.078261Z,triptych-sdk-core,0.1.0,0,0,https://github.com/triptych-fi/sdk,"Triptych's contract math in Rust: health checks, share and interest math, liquidations, lens searches. Bit-exact with the Solidity code."
+2026-12-13T16:03:14.016123Z,triptych-sdk-flows,0.1.0,0,0,https://github.com/triptych-fi/sdk,"The numbers behind a Triptych transaction: how much to swap, borrow, repay and redeem, the minimums each step carries, ranges and approvals."
+2026-12-13T16:03:16.845031Z,triptych-sdk-metrics,0.1.0,0,0,https://github.com/triptych-fi/sdk,"The numbers an app shows about Triptych markets and positions: values, profit, rates, yields, rewards, payoff curves, liquidity charts and totals."
+2026-12-13T16:03:49.432366Z,monoxus-dom-overlays,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM overlay primitives (Toast, Drawer, Tooltip, HoverCard) for monoxus."
+2026-12-13T16:04:06.608114Z,mangofetch-cli-common,0.8.2,0,0,https://github.com/julesklord/mangofetch,"Shared CLI command runner, themes, reporter, and output formatters for MangoFetch frontends"
+2026-12-13T16:04:31.790631Z,monoxus-dom-select,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM selection primitives (Select, Combobox) for monoxus."
+2026-12-13T16:05:07.192305Z,monoxus-dom-forms,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM form primitives (Button, Checkbox, Field, Label, PinInput, RadioGroup, RatingGroup, Slider, Switch, Toggle, ToggleGroup) for monoxus."
+2026-12-13T16:06:50.615993Z,dad-tx,0.1.0,0,0,https://github.com/solana-dad/router,"A swap's transaction around the venue's instruction: token and system instructions, the compute and loaded-bytes budgets, the rent it costs, the unsigned v0 and v1 wires, a client's quote checked, an…"
+2026-12-13T16:08:23.724811Z,anydb_sysview,0.1.0,0,0,https://atomgit.com/anydb/anydb,Streaming PostgreSQL 19 pg_catalog and information_schema virtual views
+2026-12-13T16:08:28.463279Z,rama-quic-proto,0.5.0,0,0,https://github.com/plabayo/rama,"QUIC wire types, codec and profiles for rama"
+2026-12-13T16:08:32.298001Z,store-facade-oxigraph,0.2.29,0,0,https://github.com/legra-ai/store-facade,"A store-facade binding that answers queries from an embedded Oxigraph store, in memory or on disk"
+2026-12-13T16:08:45.423807Z,store-facade,0.2.29,0,0,https://github.com/legra-ai/store-facade,Embedded runtime for querying logical stores
+2026-12-13T16:10:10.29769Z,derive-args,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T16:14:14.575438Z,pretty-ms-rs,0.1.0,0,0,https://github.com/Mohamedajab/pretty-ms-rs,"Turn milliseconds into readable time: a Rust library and CLI for logs, timers, and build output"
+2026-12-13T16:14:30.5248Z,so-special,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Audited pure-Rust special functions, tail-accurate inverses, quadrature, and FFT primitives for StatOxide."
+2026-12-13T16:15:57.135374Z,so-autodiff,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,First-principles forward-mode dual/hyper-dual numbers and compiled static reverse-mode autodiff graph for StatOxide.
+2026-12-13T16:16:18.940975Z,monoxus-dom-menus,0.1.0,0,0,https://github.com/spanlane/monoxus,"DOM menu primitives (Menu, Command, Menubar, ContextMenu, DropdownMenu) for monoxus."
+2026-12-13T16:16:26.163487Z,so-formula,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"First-principles Wilkinson-Rogers formula compiler, categorical contrasts, spline bases, and stateful design matrix materializer for StatOxide."
+2026-12-13T16:16:46.426583Z,so-optim,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"Pure-Rust numerical optimization kernel for StatOxide: 1D root/min, L-BFGS-B, Trust-Region Newton-CG, Levenberg-Marquardt, IRLS, ElasticNet CD, FISTA, and Mehrotra IPM LP/QP."
+2026-12-13T16:16:51.383934Z,dad-venue-pumpfun,0.1.0,0,0,https://github.com/solana-dad/router,"Pump.fun's bonding curve as a protocol module: its accounts, what a trade pays, its instructions, and the row it needs in the swap program's config."
+2026-12-13T16:17:13.510822Z,so-dist,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,"First-principles continuous, discrete, and multivariate probability distributions, unconstrained parameter bijectors, and differentiable AD log-density primitives for StatOxide."
+2026-12-13T16:18:21.588896Z,anydb_pg_binder,0.1.0,0,0,https://atomgit.com/anydb/anydb,PostgreSQL 19 AST semantic binder over the shared plan IR
+2026-12-13T16:18:47.745853Z,veracrypt-expand,0.1.0,0,0,https://github.com/HollowPhobos/veracrypt-expand,Expand VeraCrypt file containers on Linux
