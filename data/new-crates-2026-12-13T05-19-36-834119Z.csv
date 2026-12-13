@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T04:23:18.256892Z,admob-tauri,0.3.1,0,0,https://github.com/org-408/admob-tauri,Google AdMob for Tauri 2 on iOS and Android: a port of @capacitor-community/admob
+2026-12-13T04:27:28.92837Z,first-test-say-hello,0.1.1,0,0,,This is say hello libarry
+2026-12-13T04:28:19.66578Z,axp-env-agent,0.7.0,0,0,https://github.com/ml-rust/axp,Container PID-1 agent and control protocol for AXP execution environments
+2026-12-13T04:28:20.965706Z,viso-network,0.1.0,0,0,https://github.com/visoui/viso-ext,"Rust abstractions for reading the connected Wi-Fi network's name, addresses, and gateway across platforms"
+2026-12-13T04:28:27.276251Z,vedi,2.16.1,0,0,https://github.com/dlh/vedi,"Fast pager for reading, selecting and copying text with the keyboard or mouse"
+2026-12-13T04:28:31.000042Z,axp-env-oci,0.7.0,0,0,https://github.com/ml-rust/axp,Rootless Podman OCI execution environment provider for AXP
+2026-12-13T04:29:14.712038Z,gddb-vram,0.1.0,0,0,https://github.com/nyyhao/gddb-vram-rs,"Zero-dependency GPU VRAM texture budget, sprite sheet UV grid, and Steam net revenue math for game developers (GameDevDB)"
+2026-12-13T04:33:20.398588Z,rmgr,0.1.0,0,0,https://github.com/hopskipnfall/rmgr-rs,"Reader and writer for RMG-K's .rmgr replay file format (container v5-v7, smash64 family v1-v7)"
+2026-12-13T04:34:51.330257Z,infer-xai,0.1.0,0,0,https://github.com/xJonathanLEI/infer,Provider-native inference for xAI
+2026-12-13T04:38:28.140347Z,viso-open,0.1.0,0,0,https://github.com/visoui/viso-ext,Rust abstractions for opening URIs on multiple platforms
+2026-12-13T04:42:36.492415Z,resvg-rebind-sys,0.0.1,0,0,https://github.com/HighOrderLogic/resvg-rebind,Rust bindings for resvg
+2026-12-13T04:42:39.345799Z,resvg-rebind,0.0.1,0,0,https://github.com/HighOrderLogic/resvg-rebind,Rust bindings for resvg
+2026-12-13T04:48:37.926891Z,viso-print,0.1.0,0,0,https://github.com/visoui/viso-ext,Print a PDF document through the operating system's own print dialog on every platform
+2026-12-13T04:57:32.362906Z,kawauso-sdk,0.1.0,0,0,https://github.com/kawausosdk/kawauso-rust,Official Rust SDK for the Kawauso non-custodial privacy payment and routing API.
+2026-12-13T04:58:19.238114Z,infer-zai,0.1.0,0,0,https://github.com/xJonathanLEI/infer,Provider-native inference for Z.ai
+2026-12-13T04:58:48.919523Z,viso-push,0.1.0,0,0,https://github.com/visoui/viso-ext,"Push notifications for Viso apps: the device's push token and the messages pushed to it, on APNs, FCM and Web Push"
+2026-12-13T05:01:57.121285Z,leafnn-rt,0.1.0,0,0,https://github.com/leafkvm/leafnn,Runtime for Rockchip RKNPU models (RKNN v0x1004 containers) on the rknpu driver
+2026-12-13T05:01:57.82131Z,leafnn-types,0.1.0,0,0,https://github.com/leafkvm/leafnn,"Types shared by the leafnn crates and their users: OCR results and settings, model manifests"
+2026-12-13T05:01:58.685729Z,leafnn-ppocr,0.1.0,0,0,https://github.com/leafkvm/leafnn,PP-OCR text detection and recognition on the RKNPU
+2026-12-13T05:02:00.322Z,leafnn,0.1.0,0,0,https://github.com/leafkvm/leafnn,Command line for running and inspecting models on the Rockchip NPU
+2026-12-13T05:05:48.364171Z,orr_io,0.0.1,0,0,https://github.com/pavlov-net/orr,"File reads for orr: aligned buffers, shared file handles, positioned reads and a completion ring."
+2026-12-13T05:05:49.0608Z,orr_math,0.0.1,0,0,https://github.com/pavlov-net/orr,"CPU-side vector, matrix and quaternion types for orr, re-exported from glam."
+2026-12-13T05:05:49.401567Z,orr_memory,0.0.1,0,0,https://github.com/pavlov-net/orr,"GPU memory for orr: Vulkan Memory Allocator pools, Metal heap pools, transient arenas and an offset allocator."
+2026-12-13T05:05:50.174913Z,orr_color,0.0.1,0,0,https://github.com/pavlov-net/orr,"Color for orr: primaries, RGB and XYZ matrices, the CIE 1931 color matching functions and illuminant D65, luminance and transfer functions, in Rust and Slang."
+2026-12-13T05:05:51.862078Z,orr_shaders,0.0.1,0,0,https://github.com/pavlov-net/orr,"Slang shaders for orr: GPU ABI types, compiled shader modules and the build-script compiler driver."
+2026-12-13T05:06:36.330003Z,nr-farm,0.5.0,0,0,https://github.com/ncnielsen/tensor,"A run farm: hands independent runs (code from a git repository) to the machines that are free, over SSH, and brings the results back; Linux and Windows workers, checkpoint migration"
+2026-12-13T05:08:55.454528Z,viso-pty,0.1.0,0,0,https://github.com/visoui/viso-ext,"A pseudo-terminal and the child process on it, for terminal views"
+2026-12-13T05:13:33.644157Z,lietuvos-sventes,1.0.0,0,0,https://github.com/ello-lithuania/lietuvos-sventes,"Lithuanian public holidays (nedarbo dienos), memorial days and moveable feasts: dates for any year, working day checks. No dependencies."
+2026-12-13T05:13:50.05342Z,orr_gpu,0.0.1,0,0,https://github.com/pavlov-net/orr,"Pointer-based GPU interface for orr: GPU memory, a texture heap, root pointers, stage barriers."
+2026-12-13T05:14:55.474638Z,shuyi-ecs,0.0.0,0,0,https://github.com/ibasho-corp/shuyi-engine,Reserved for Shuyi Engine's opt-in ECS module; no code yet
+2026-12-13T05:18:11.236533Z,fiscalclock-cli,0.4.0-rc.2,0,0,https://github.com/Karthik-beta/fiscalclock,"Command-line interface for fiscalclock: run any operation on a fiscal calendar definition and export its date dimension as CSV, Parquet or SQL"
+2026-12-13T05:19:08.36381Z,viso-scanner,0.1.0,0,0,https://github.com/visoui/viso-ext,"Barcode and QR code scanning for Viso apps: codes read from the camera's pictures or from an image, their format, text and corners"

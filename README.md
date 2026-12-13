@@ -8,61 +8,46 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 04:18 UTC
+## Latest list — 2026-12-13 05:19 UTC
 
-New crates published between 2026-12-13 03:18 UTC and 2026-12-13 04:18 UTC.
+New crates published between 2026-12-13 04:18 UTC and 2026-12-13 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T04-18-36-703613Z.csv)
+[Full CSV](data/new-crates-2026-12-13T05-19-36-834119Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 03:19:29 | [infer-google](https://crates.io/crates/infer-google) | 0.1.0 | 0 | Provider-native inference for Google Gemini |
-| 2026-12-13 03:20:35 | [iddqd-btree](https://crates.io/crates/iddqd-btree) | 0.1.0 | 0 | A fork of the standard library's BTreeMap with external comparators, used by id… |
-| 2026-12-13 03:21:36 | [crest-engine](https://crates.io/crates/crest-engine) | 0.1.0 | 0 | Deterministic headless grid-tactics simulation. v0 makes no backward-compatibil… |
-| 2026-12-13 03:22:19 | [vector-mldsa44](https://crates.io/crates/vector-mldsa44) | 0.0.0 | 0 | vector-mldsa44 |
-| 2026-12-13 03:22:54 | [scam](https://crates.io/crates/scam) | 0.1.0 | 0 | A compile-time Lisp for Rust with programmable S-expression rewriting |
-| 2026-12-13 03:25:40 | [release-plan](https://crates.io/crates/release-plan) | 0.1.0 | 0 | Decides what a push, tag or pull request would release, before anything builds. |
-| 2026-12-13 03:25:46 | [ci-verdict](https://crates.io/crates/ci-verdict) | 0.1.0 | 0 | Decides which CI checks a change needs, and whether they all passed. |
-| 2026-12-13 03:27:06 | [lock-rules](https://crates.io/crates/lock-rules) | 0.2.0 | 0 | Shows what a change did to Cargo.lock, and fails on the parts that need a perso… |
-| 2026-12-13 03:27:11 | [viso-rtc](https://crates.io/crates/viso-rtc) | 0.1.0 | 0 | WebRTC calls for Viso apps: peer connections with data channels, over a network… |
-| 2026-12-13 03:27:16 | [repo-rules](https://crates.io/crates/repo-rules) | 0.1.0 | 0 | Checks a repository's written rules without compiling anything. |
-| 2026-12-13 03:28:03 | [one-unit](https://crates.io/crates/one-unit) | 0.1.0 | 0 | Runs one test, or lints one crate, and says whether it passed. |
-| 2026-12-13 03:30:56 | [vector-mayo2](https://crates.io/crates/vector-mayo2) | 0.0.0 | 0 | vector-mayo2 |
-| 2026-12-13 03:34:11 | [remotesync-net](https://crates.io/crates/remotesync-net) | 0.1.0 | 0 | RemoteSync transport: device identity, tuned QUIC/TCP for LAN and host:port, ir… |
-| 2026-12-13 03:34:31 | [remotesync-coord](https://crates.io/crates/remotesync-coord) | 0.1.0 | 0 | RemoteSync coordination protocol: wire types, device endorsements, and the clie… |
-| 2026-12-13 03:37:14 | [remotesync-core](https://crates.io/crates/remotesync-core) | 0.1.0 | 0 | RemoteSync engine: discovery, pairing, rsync-style sync, chat, QUIC/TCP transpo… |
-| 2026-12-13 03:37:32 | [viso-livekit](https://crates.io/crates/viso-livekit) | 0.1.0 | 0 | LiveKit rooms for Viso apps: group calls and live streams through a LiveKit ser… |
-| 2026-12-13 03:40:14 | [infer-cloudflare](https://crates.io/crates/infer-cloudflare) | 0.1.0 | 0 | Provider-native inference for Cloudflare Workers AI |
-| 2026-12-13 03:40:45 | [vector-winternitz](https://crates.io/crates/vector-winternitz) | 0.0.0 | 0 | vector-winternitz |
-| 2026-12-13 03:44:55 | [pxlv](https://crates.io/crates/pxlv) | 0.14.1 | 0 | Fast image viewer for directory trees (for Wayland and X11) |
-| 2026-12-13 03:45:11 | [skippy-onnx-protobuf](https://crates.io/crates/skippy-onnx-protobuf) | 0.80.16 | 0 | ONNX protocol buffers messages: Skippy's pinned fork of onnx-protobuf 0.2.3 |
-| 2026-12-13 03:45:22 | [skippy-onnx](https://crates.io/crates/skippy-onnx) | 0.80.16 | 0 | ONNX inference and task adapters for Skippy |
-| 2026-12-13 03:47:39 | [viso-map-nav](https://crates.io/crates/viso-map-nav) | 0.1.0 | 0 | Offline place search, routing, turn-by-turn navigation and elevation profiles f… |
-| 2026-12-13 03:50:40 | [vector-xmss](https://crates.io/crates/vector-xmss) | 0.0.0 | 0 | vector-xmss |
-| 2026-12-13 03:50:41 | [oxscad](https://crates.io/crates/oxscad) | 0.0.1 | 0 | Parametric CAD in Rust built on the OpenSCAD language, with a browser GUI. Earl… |
-| 2026-12-13 03:51:12 | [dirclude-core](https://crates.io/crates/dirclude-core) | 0.1.0 | 0 | dirclude main code |
-| 2026-12-13 03:51:14 | [dirclude-macro](https://crates.io/crates/dirclude-macro) | 0.1.0 | 0 | Macro of dirclude |
-| 2026-12-13 03:51:53 | [sanscript](https://crates.io/crates/sanscript) | 0.1.0 | 0 | Rust port of indic-transliteration's sanscript: transliteration between Harvard… |
-| 2026-12-13 03:51:58 | [tree-sitter-spss](https://crates.io/crates/tree-sitter-spss) | 0.1.0 | 0 | SPSS command syntax grammar for tree-sitter |
-| 2026-12-13 03:52:12 | [html5lib-parser](https://crates.io/crates/html5lib-parser) | 0.1.2 | 0 | An HTML5 tokenizer and tree builder that writes into a tree sink. |
-| 2026-12-13 03:52:14 | [grahachara](https://crates.io/crates/grahachara) | 0.1.0 | 0 | Rust ephemeris over compact packed JPL DE430/DE441 kernels (Sun..Saturn): body… |
-| 2026-12-13 03:54:32 | [olang-ext-macros](https://crates.io/crates/olang-ext-macros) | 1.1.2 | 0 | The attributes olang-ext re-exports: #[olang_ext::module] and #[olang_ext::obje… |
-| 2026-12-13 03:54:34 | [olang-ext](https://crates.io/crates/olang-ext) | 1.1.2 | 0 | Write olang modules in Rust: the extension API olang builds into a project's ow… |
-| 2026-12-13 03:54:36 | [olang-image](https://crates.io/crates/olang-image) | 1.1.2 | 0 | image for olang: open, resize, crop and save PNG and JPEG images. A Rust extens… |
-| 2026-12-13 03:55:12 | [jyotishar](https://crates.io/crates/jyotishar) | 0.1.0 | 0 | Pañcāṅga (Vedic calendar) computations in Rust: ephemeris, tithi/nakṣatra/yoga/… |
-| 2026-12-13 03:57:26 | [natsuzora-core](https://crates.io/crates/natsuzora-core) | 0.7.0-rc.1 | 0 | Verus-verified core of the Natsuzora renderer |
-| 2026-12-13 03:57:50 | [viso-tiles](https://crates.io/crates/viso-tiles) | 0.1.0 | 0 | Map tiles for Viso apps: PMTiles and MBTiles archives on disk or over HTTP, XYZ… |
-| 2026-12-13 03:57:58 | [bazhen](https://crates.io/crates/bazhen) | 0.0.1 | 0 | Bazhen is a local daemon that keeps your AI coding agents' terminals alive and… |
-| 2026-12-13 03:59:55 | [affinidi-time](https://crates.io/crates/affinidi-time) | 0.1.0 | 0 | RFC 3339 timestamps at crate boundaries using only std types (SystemTime, Durat… |
-| 2026-12-13 04:00:41 | [rfc5228_sieve](https://crates.io/crates/rfc5228_sieve) | 0.1.0 | 0 | Zero-unsafe RFC 5228 Sieve email filtering parser, AST, compiler, and interpret… |
-| 2026-12-13 04:08:03 | [viso-map-build](https://crates.io/crates/viso-map-build) | 0.1.0 | 0 | Builds Viso map data from OpenStreetMap: vector tiles in PMTiles, a place searc… |
-| 2026-12-13 04:10:20 | [infer-llama-cpp](https://crates.io/crates/infer-llama-cpp) | 0.1.0 | 0 | Provider-native inference for llama.cpp's llama-server |
-| 2026-12-13 04:13:07 | [curation_utils](https://crates.io/crates/curation_utils) | 0.1.0 | 0 | Miscellaneous curation scripts: file helpers, bad-char cleanup, storage-name tr… |
-| 2026-12-13 04:13:10 | [wefto](https://crates.io/crates/wefto) | 0.0.0 | 0 | Reserved name for Wefto. Not released yet. |
-| 2026-12-13 04:14:48 | [redis-streams-macros](https://crates.io/crates/redis-streams-macros) | 0.1.0 | 0 | Derive macro for redis-streams-om: generates a manager struct from #[derive(Str… |
-| 2026-12-13 04:15:21 | [redis-streams-om](https://crates.io/crates/redis-streams-om) | 0.1.0 | 0 | Lightweight object mapping for Redis Streams: derive a struct, get publish, rea… |
-| 2026-12-13 04:16:30 | [upscrape](https://crates.io/crates/upscrape) | 0.1.0 | 0 | Official Rust SDK for Upscrape — real-time web scraping APIs for 80+ commerce,… |
-| 2026-12-13 04:18:10 | [viso-midi](https://crates.io/crates/viso-midi) | 0.1.0 | 0 | MIDI ports: list, open, receive and send, on the platform's own MIDI service |
+| 2026-12-13 04:23:18 | [admob-tauri](https://crates.io/crates/admob-tauri) | 0.3.1 | 0 | Google AdMob for Tauri 2 on iOS and Android: a port of @capacitor-community/adm… |
+| 2026-12-13 04:27:28 | [first-test-say-hello](https://crates.io/crates/first-test-say-hello) | 0.1.1 | 0 | This is say hello libarry |
+| 2026-12-13 04:28:19 | [axp-env-agent](https://crates.io/crates/axp-env-agent) | 0.7.0 | 0 | Container PID-1 agent and control protocol for AXP execution environments |
+| 2026-12-13 04:28:20 | [viso-network](https://crates.io/crates/viso-network) | 0.1.0 | 0 | Rust abstractions for reading the connected Wi-Fi network's name, addresses, an… |
+| 2026-12-13 04:28:27 | [vedi](https://crates.io/crates/vedi) | 2.16.1 | 0 | Fast pager for reading, selecting and copying text with the keyboard or mouse |
+| 2026-12-13 04:28:31 | [axp-env-oci](https://crates.io/crates/axp-env-oci) | 0.7.0 | 0 | Rootless Podman OCI execution environment provider for AXP |
+| 2026-12-13 04:29:14 | [gddb-vram](https://crates.io/crates/gddb-vram) | 0.1.0 | 0 | Zero-dependency GPU VRAM texture budget, sprite sheet UV grid, and Steam net re… |
+| 2026-12-13 04:33:20 | [rmgr](https://crates.io/crates/rmgr) | 0.1.0 | 0 | Reader and writer for RMG-K's .rmgr replay file format (container v5-v7, smash6… |
+| 2026-12-13 04:34:51 | [infer-xai](https://crates.io/crates/infer-xai) | 0.1.0 | 0 | Provider-native inference for xAI |
+| 2026-12-13 04:38:28 | [viso-open](https://crates.io/crates/viso-open) | 0.1.0 | 0 | Rust abstractions for opening URIs on multiple platforms |
+| 2026-12-13 04:42:36 | [resvg-rebind-sys](https://crates.io/crates/resvg-rebind-sys) | 0.0.1 | 0 | Rust bindings for resvg |
+| 2026-12-13 04:42:39 | [resvg-rebind](https://crates.io/crates/resvg-rebind) | 0.0.1 | 0 | Rust bindings for resvg |
+| 2026-12-13 04:48:37 | [viso-print](https://crates.io/crates/viso-print) | 0.1.0 | 0 | Print a PDF document through the operating system's own print dialog on every p… |
+| 2026-12-13 04:57:32 | [kawauso-sdk](https://crates.io/crates/kawauso-sdk) | 0.1.0 | 0 | Official Rust SDK for the Kawauso non-custodial privacy payment and routing API. |
+| 2026-12-13 04:58:19 | [infer-zai](https://crates.io/crates/infer-zai) | 0.1.0 | 0 | Provider-native inference for Z.ai |
+| 2026-12-13 04:58:48 | [viso-push](https://crates.io/crates/viso-push) | 0.1.0 | 0 | Push notifications for Viso apps: the device's push token and the messages push… |
+| 2026-12-13 05:01:57 | [leafnn-rt](https://crates.io/crates/leafnn-rt) | 0.1.0 | 0 | Runtime for Rockchip RKNPU models (RKNN v0x1004 containers) on the rknpu driver |
+| 2026-12-13 05:01:57 | [leafnn-types](https://crates.io/crates/leafnn-types) | 0.1.0 | 0 | Types shared by the leafnn crates and their users: OCR results and settings, mo… |
+| 2026-12-13 05:01:58 | [leafnn-ppocr](https://crates.io/crates/leafnn-ppocr) | 0.1.0 | 0 | PP-OCR text detection and recognition on the RKNPU |
+| 2026-12-13 05:02:00 | [leafnn](https://crates.io/crates/leafnn) | 0.1.0 | 0 | Command line for running and inspecting models on the Rockchip NPU |
+| 2026-12-13 05:05:48 | [orr_io](https://crates.io/crates/orr_io) | 0.0.1 | 0 | File reads for orr: aligned buffers, shared file handles, positioned reads and… |
+| 2026-12-13 05:05:49 | [orr_math](https://crates.io/crates/orr_math) | 0.0.1 | 0 | CPU-side vector, matrix and quaternion types for orr, re-exported from glam. |
+| 2026-12-13 05:05:49 | [orr_memory](https://crates.io/crates/orr_memory) | 0.0.1 | 0 | GPU memory for orr: Vulkan Memory Allocator pools, Metal heap pools, transient… |
+| 2026-12-13 05:05:50 | [orr_color](https://crates.io/crates/orr_color) | 0.0.1 | 0 | Color for orr: primaries, RGB and XYZ matrices, the CIE 1931 color matching fun… |
+| 2026-12-13 05:05:51 | [orr_shaders](https://crates.io/crates/orr_shaders) | 0.0.1 | 0 | Slang shaders for orr: GPU ABI types, compiled shader modules and the build-scr… |
+| 2026-12-13 05:06:36 | [nr-farm](https://crates.io/crates/nr-farm) | 0.5.0 | 0 | A run farm: hands independent runs (code from a git repository) to the machines… |
+| 2026-12-13 05:08:55 | [viso-pty](https://crates.io/crates/viso-pty) | 0.1.0 | 0 | A pseudo-terminal and the child process on it, for terminal views |
+| 2026-12-13 05:13:33 | [lietuvos-sventes](https://crates.io/crates/lietuvos-sventes) | 1.0.0 | 0 | Lithuanian public holidays (nedarbo dienos), memorial days and moveable feasts:… |
+| 2026-12-13 05:13:50 | [orr_gpu](https://crates.io/crates/orr_gpu) | 0.0.1 | 0 | Pointer-based GPU interface for orr: GPU memory, a texture heap, root pointers,… |
+| 2026-12-13 05:14:55 | [shuyi-ecs](https://crates.io/crates/shuyi-ecs) | 0.0.0 | 0 | Reserved for Shuyi Engine's opt-in ECS module; no code yet |
+| 2026-12-13 05:18:11 | [fiscalclock-cli](https://crates.io/crates/fiscalclock-cli) | 0.4.0-rc.2 | 0 | Command-line interface for fiscalclock: run any operation on a fiscal calendar… |
+| 2026-12-13 05:19:08 | [viso-scanner](https://crates.io/crates/viso-scanner) | 0.1.0 | 0 | Barcode and QR code scanning for Viso apps: codes read from the camera's pictur… |
 
 ## Data source
 
