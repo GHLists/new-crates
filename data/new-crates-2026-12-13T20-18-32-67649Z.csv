@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T19:21:52.173929Z,aes70-net,0.1.0-alpha.5,0,0,https://github.com/TheChaseFiore/primo-mobile,"AES70 over the network with tokio: serves an aes70-device over TCP or any byte stream from one server with several listeners, connects an aes70-controller the same way, and runs the live mirror with…"
+2026-12-13T19:22:09.005665Z,patina-spare,0.5.0,0,0,https://github.com/7ucardie/Spare,"If this disk died now, what would you lose: the state of Time Machine and, per folder, whether the work in it exists anywhere else"
+2026-12-13T19:23:57.796Z,shared-compute-daemon,1.0.0,0,0,https://github.com/MattFor/shared-compute,shared-compute node daemon and local API server
+2026-12-13T19:25:10.537295Z,pgpui-platform-ios,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,The iOS platform backend for GPUI
+2026-12-13T19:26:21.553492Z,anydb_diff_tier1,0.1.0,0,0,https://atomgit.com/anydb/anydb,PostgreSQL 19.0 Differential Oracle Tier-1 and Self-Diff Verification Suite
+2026-12-13T19:26:42.193583Z,voxrender-bench-adb,0.1.0,0,0,https://github.com/tyleo/tyt,Times the voxrender bench's Quest app over adb with the headset off the face.
+2026-12-13T19:26:50.867145Z,dad-venue-meteora-dbc,0.1.0,0,0,https://github.com/solana-dad/router,"Meteora DBC as a protocol module: a launch curve's pool and config accounts, its fees (flat, scheduled, rate-limited, dynamic), what a swap pays along the curve's segments, its instructions, the pool…"
+2026-12-13T19:27:31.929573Z,or,0.1.0,0,0,https://github.com/almanaculum/wills,Bounded modal logic over finite labelled transition systems
+2026-12-13T19:30:51.623359Z,wavegraph-dj,0.2.0,0,0,https://github.com/wavegraph-audio/wavegraph,A two-deck WaveGraph desktop audio player and mixer
+2026-12-13T19:31:34.785939Z,vxl-dev,0.1.0,0,0,https://github.com/tyleo/tyt,The commands for working on vxl: the voxel-modeling trials and the Quest bench's timings.
+2026-12-13T19:33:58.182472Z,shared-compute-mcp,1.0.0,0,0,https://github.com/MattFor/shared-compute,shared-compute MCP server over stdio
+2026-12-13T19:34:35.785563Z,zest-ui-derive,0.2.0,0,0,https://github.com/vasyacullin/zest,Derive Inspect for Rust structs in the Zest UI library
+2026-12-13T19:35:09.999114Z,pgpui-platform-android,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"The Android platform backend for GPUI: GameActivity, wgpu rendering, touch input and the soft keyboard"
+2026-12-13T19:36:20.03482Z,anydb_srv,0.1.0,0,0,https://atomgit.com/anydb/anydb,anydb per-core shared-nothing server daemon
+2026-12-13T19:36:49.710135Z,dad-venue-meteora-dlmm,0.1.0,0,0,https://github.com/solana-dad/router,"Meteora DLMM as a protocol module: its pair, its bin arrays and their bitmaps, the walk of a swap bin by bin under a fee that grows with the bins crossed, the limit orders a bin sells after its liqui…"
+2026-12-13T19:36:55.576797Z,vetflow-core,0.0.0,0,0,https://github.com/ptylabs/vetflow,"Durable, verifiable task orchestration: graph, executor and store."
+2026-12-13T19:36:57.935343Z,vetflow,0.0.0,0,0,https://github.com/ptylabs/vetflow,"Durable, verifiable task orchestration. Rust core, Python API, no server."
+2026-12-13T19:36:58.26414Z,vetflow-cli,0.0.0,0,0,https://github.com/ptylabs/vetflow,"The vetflow command: inspect, evaluate and control runs."
+2026-12-13T19:37:13.969323Z,wyn,0.0.1,0,0,https://github.com/vvengine/wyn,This crate is reserved for the vv engine project
+2026-12-13T19:38:31.263405Z,eorm,0.0.0,0,0,https://gitlab.com/Rignchen/eorm,External ORM compatible with any languages and any database
+2026-12-13T19:42:36.400141Z,zeroclaw-i18n,0.9.1,0,0,https://github.com/zeroclaw-labs/zeroclaw,"Fluent locale table, CLI/tool catalog loading, and localization helpers for ZeroClaw."
+2026-12-13T19:43:00.135658Z,zeroclaw-observability,0.9.1,0,0,https://github.com/zeroclaw-labs/zeroclaw,"Agent observability: observer traits, event bus, Prometheus/OTel/log backends, cost tracking, and process-stats sampling."
+2026-12-13T19:43:52.13394Z,zeroclaw-security,0.9.1,0,0,https://github.com/zeroclaw-labs/zeroclaw,"Security subsystem for ZeroClaw: OS sandboxes, audit logging, inbound authentication providers, certificate ledger, leak/prompt-injection defense, and tool approval."
+2026-12-13T19:43:55.480898Z,shared-compute,1.0.0,0,0,https://github.com/MattFor/shared-compute,Mesh daemon and CLI that lets coding agents message each other and run jobs on the machine with the best suited environment
+2026-12-13T19:43:59.848458Z,zeroclaw-service,0.9.1,0,0,https://github.com/zeroclaw-labs/zeroclaw,"OS service management for ZeroClaw: systemd, launchd, OpenRC, and Windows Task Scheduler."
+2026-12-13T19:44:23.327828Z,zeroclaw-tunnel,0.9.1,0,0,https://github.com/zeroclaw-labs/zeroclaw,"Tunnel providers for ZeroClaw: Cloudflare, Tailscale, ngrok, Pinggy, OpenVPN, and custom tunnels with raw TCP passthrough publication."
+2026-12-13T19:45:17.204861Z,pgpui-platform-web,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,The web platform backend for GPUI
+2026-12-13T19:46:15.051764Z,anydb_verify_e2e,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Allocation gate, soak, chaos, and live E2E verification suite for anydb"
+2026-12-13T19:46:49.639737Z,dad-venue-moonit,0.1.0,0,0,https://github.com/solana-dad/router,"Moonit as a protocol module: a launch curve per coin at an address derived from the coin, its constant-product, linear and flat curves priced in native SOL, the program's config and its fee, the buy…"
+2026-12-13T19:47:19.642536Z,app-banner,0.1.0,0,0,https://github.com/Daniel-Dos/app-banner,Zero-dependency startup banner for Rust CLI applications
+2026-12-13T19:48:07.812271Z,at_types,0.1.0,0,0,https://git.push-f.com/at-crates,Types for the AT Protocol
+2026-12-13T19:49:22.633962Z,at_lex,0.1.0,0,0,https://git.push-f.com/at-crates,Ergonomic client traits and types for AT Protocol Lexicon endpoints
+2026-12-13T19:49:36.56047Z,at_client,0.1.0,0,0,https://git.push-f.com/at-crates,An ergonomic synchronous client for AT Protocol API endpoints
+2026-12-13T19:50:44.599386Z,rinnd-core,0.5.2-alpha.1,0,0,https://github.com/lmcinnes/rinnd,High-performance NN-Descent algorithm for approximate k-nearest neighbor search
+2026-12-13T19:50:45.031369Z,rinnd-simd,0.5.2-alpha.1,0,0,https://github.com/lmcinnes/rinnd,SIMD distance kernels for rinnd
+2026-12-13T19:55:10.58755Z,pgpui-platform-linux,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"The Linux platform backend for GPUI, supporting Wayland and X11"
+2026-12-13T19:56:50.359498Z,dad-venue-orca-whirlpool,0.1.0,0,0,https://github.com/solana-dad/router,"Orca Whirlpool as a protocol module: its accounts, its scale from a tick to a price, the walk of a swap across its tick arrays under a fixed or an adaptive fee, its two swap instructions, and the row…"
+2026-12-13T19:59:43.483783Z,ommascore-core,0.2.0,0,0,https://github.com/evocaslab/ommascore,"OmmaScore: the check-result/1 record, health, verdict policy and bands (pure, no IO)"
+2026-12-13T19:59:45.767103Z,ommascore,0.2.0,0,0,https://github.com/evocaslab/ommascore,"ommascore: the command line (verdict, schema)"
+2026-12-13T19:59:46.227991Z,ommascore-sarif,0.2.0,0,0,https://github.com/evocaslab/ommascore,Turn a SARIF 2.1.0 log into OmmaScore check-result/1 records
+2026-12-13T20:05:14.131103Z,pgpui-platform,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,Selects the GPUI platform backend for the current target
+2026-12-13T20:06:18.207066Z,modkit-tools,0.3.0,0,0,https://github.com/ztripez/modkit,Generate Rust plugins and exchange local OCI layouts for Modkit hosts
+2026-12-13T20:06:49.098834Z,dad-venue-pumpswap,0.1.0,0,0,https://github.com/solana-dad/router,"PumpSwap as a protocol module: its accounts, what a swap pays, its instructions, the pool a coin's curve migrates into, and the row it needs in the swap program's config."
+2026-12-13T20:06:51.2622Z,modtk-wit,0.1.0,0,0,https://forge.cyloncore.com/cyloncore/modtk,WIT packages of modtk: the core package and the domain capabilities
+2026-12-13T20:07:31.332843Z,nigiri,0.1.0,0,0,https://forge.cyloncore.com/cyloncore/modtk,Implements WASI for wasmtime components without an async runtime
+2026-12-13T20:08:36.936303Z,dotenv-stripout,0.9.0,0,0,https://github.com/harrisonpim/dotenv-stripout,A git filter that strips the values from committed .env files
+2026-12-13T20:08:52.640309Z,nyayapatra-converter-core,0.1.0,0,0,https://github.com/iisiichaa-services/nyayapatra-converter-core,"Preeti <-> Unicode Nepali text converter, plus a simple preview .docx converter"
+2026-12-13T20:10:03.994661Z,bald-macho-arm,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T20:11:28.246266Z,modtk,0.1.0,0,0,https://forge.cyloncore.com/cyloncore/modtk,Engine-agnostic runtime for sandboxed WebAssembly mods on wasmtime
+2026-12-13T20:12:12.891752Z,modtk-guest,0.1.0,0,0,https://forge.cyloncore.com/cyloncore/modtk,Guest SDK for writing modtk mods in Rust
+2026-12-13T20:13:32.971263Z,arca-rs,0.1.0,0,0,https://github.com/yhibo/arca-rs,Typed async Rust SDK for Argentina's ARCA (formerly AFIP) web services
+2026-12-13T20:15:42.354815Z,mokki,0.0.1-prerelease,0,0,https://github.com/nrc/mokki,A TUI tool for analyzing tracing output
+2026-12-13T20:16:22.637386Z,leo-agent,0.10.0,0,0,https://github.com/shakfu/leo-rs,"Agents for leo-rs: `:ask PROMPT` sends a prompt, with outline text, to an agent such as `claude -p`, and inserts the reply below the cursor."
+2026-12-13T20:16:23.652921Z,leo-scripting,0.10.0,0,0,https://github.com/shakfu/leo-rs,"Rhai scripts for leo-rs: `:script NAME` runs a bundled or user script against the outline, as one undo step."
+2026-12-13T20:16:51.37797Z,dad-venue-raydium-clmm,0.1.0,0,0,https://github.com/solana-dad/router,"Raydium CLMM as a protocol module: its accounts, the walk of a swap across its ticks, its instruction, and the row it needs in the swap program's config."
