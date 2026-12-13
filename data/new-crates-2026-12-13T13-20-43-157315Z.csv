@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T12:19:37.303239Z,codcel-vba-engine,0.2.0,0,0,https://github.com/codcel-io/codcel-vba-engine,"VBA runtime semantics (Variant arithmetic, coercion, comparison, VBA built-ins) for VBA functions Codcel converts to Rust."
+2026-12-13T12:19:56.772826Z,reallyme-mdoc-reader-core,0.1.0,1,1,https://github.com/reallyme/rmdoc,Bounded ISO/IEC 18013-5 mdoc models and CBOR parsing for mobile document readers.
+2026-12-13T12:19:58.92718Z,reallyme-mdoc-reader-crypto,0.1.0,1,1,https://github.com/reallyme/rmdoc,"Cryptographic provider adapters for mdoc readers, including COSE, digests and key agreement."
+2026-12-13T12:20:01.250226Z,reallyme-mdoc-reader-trust,0.1.0,1,1,https://github.com/reallyme/rmdoc,"X.509 issuer and reader certificate policy, validity and revocation adapters for ISO mdoc readers."
+2026-12-13T12:20:03.657333Z,reallyme-mdoc-reader-verifier,0.1.0,1,1,https://github.com/reallyme/rmdoc,Issuer and device authentication and exact-byte verification for ISO mdoc readers.
+2026-12-13T12:20:05.456075Z,reallyme-mdoc-reader-proto,0.1.0,1,1,https://github.com/reallyme/rmdoc,Generated Protobuf messages for the ReallyMe mdoc reader SDK.
+2026-12-13T12:22:31.437919Z,uniji,0.0.1,0,0,https://github.com/non-identifie/uniji,Placeholder for Uniji's command line: prints how to install Uniji. The real crate replaces it.
+2026-12-13T12:26:14.61846Z,astra-memory-provider,0.1.0,0,0,https://github.com/astra-praxis/astra-core,Thin adapter implementing astra-core's frozen MemoryProvider on top of the astra-memory engine
+2026-12-13T12:26:26.320488Z,astra-relay,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Relay transport client, mobile wire protocol DTOs and UI entry projection shared by the desktop host and the cloud daemon"
+2026-12-13T12:26:54.426537Z,astra-store-sqlite,0.1.0,0,0,https://github.com/astra-praxis/astra-core,SQLite implementation of the astra ThreadStore trait (Phase 3.3)
+2026-12-13T12:27:04.990392Z,astra-workspace,0.1.0,1,1,https://github.com/astra-praxis/astra-core,Workspace snapshot providers for the astra checkpoint runtime (Phase 11.4)
+2026-12-13T12:27:34.197564Z,astra-config,0.1.0,1,1,https://github.com/astra-praxis/astra-core,"User configuration layer for the astra agent runtime (config.toml v2, single source of truth)"
+2026-12-13T12:28:20.23849Z,reallyme-mdoc-reader-mdl,0.1.0,0,0,https://github.com/reallyme/rmdoc,"ISO mobile driving licence (mDL) attributes, driving privileges and reader policy for AAMVA, US REAL ID and European profiles."
+2026-12-13T12:28:22.122719Z,schimmer,0.1.0,0,0,https://github.com/axiomata-labs/Schimmer,"A GUI library on GPUI: slabs floating over the desktop, two themes, motion and the parts of a full app"
+2026-12-13T12:32:54.49677Z,reallyme-mdoc-reader-proximity,0.1.0,0,0,https://github.com/reallyme/rmdoc,ISO/IEC 18013-5 mdoc proximity sessions and reader-side BLE and NFC transport parameters.
+2026-12-13T12:34:24.440479Z,rustcanvas-calendar,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-calendar,"Device calendar, .ics feeds, Google and Microsoft calendars for rustcanvas apps"
+2026-12-13T12:40:13.248106Z,dwg-dnssec-signer,0.1.1,0,0,https://github.com/davidgroves/dwg-dnssec-signer,Memory-bounded DNSSEC zone signer for very large zones
+2026-12-13T12:40:30.059177Z,netlink-packet-core-ng,0.25.0,0,0,https://github.com/tun2proxy/netlink-ng,netlink packet types
+2026-12-13T12:40:46.003985Z,netlink-packet-audit-ng,0.25.0,0,0,https://github.com/tun2proxy/netlink-ng,netlink packet types
+2026-12-13T12:41:55.460796Z,loot-rs,0.12.0,0,0,https://github.com/JorisJonkers-dev/loot-rs,Read-only evaluator of LOOT masterlist rules over a Fallout: New Vegas load order.
+2026-12-13T12:42:33.299446Z,rexpress,0.6.2,0,0,https://github.com/savchenko-igor/rexpress,Lightweight multithreaded HTTP/1.1 and WebSocket server on mio in the Express style
+2026-12-13T12:42:54.784771Z,reallyme-mdoc-reader-proto-codec,0.1.0,0,0,https://github.com/reallyme/rmdoc,Protobuf request validation and CBOR encoding for the ReallyMe mdoc reader SDK.
+2026-12-13T12:45:09.539417Z,bea-rest-client,0.1.0-alpha.2,0,0,https://github.com/MN-company/whatsapp-copilot,Async server-side SDK for the Bea REST Gateway v1 alpha
+2026-12-13T12:47:07.938008Z,nsh-gen-ui,0.2.0,0,0,https://github.com/aimpact-inc/gen-ui,A2UI v1.0 generative UI renderer and catalogs for Native Shell (NSH) apps in TSX
+2026-12-13T12:52:54.600666Z,reallyme-mdoc-reader,0.1.0,0,0,https://github.com/reallyme/rmdoc,"Rust reader and verifier for ISO/IEC 18013-5 mobile documents (mdoc) and mobile driving licences (mDL), with AAMVA and European profile support."
+2026-12-13T12:55:26.343764Z,netlink-sys-ng,0.25.0,0,0,https://github.com/tun2proxy/netlink-ng,"netlink sockets, with optional integration with tokio"
+2026-12-13T12:55:38.233562Z,guinea-gpui,0.38.0,0,0,https://github.com/guinea-rs/guinea,"guinea on gpui: scoped features, reducers and routing inside native gpui entities"
+2026-12-13T12:55:59.827839Z,netlink-packet-route-ng,0.25.0,0,0,https://github.com/tun2proxy/netlink-ng,netlink packet types
+2026-12-13T12:56:21.569508Z,netlink-proto-ng,0.25.0,0,0,https://github.com/tun2proxy/netlink-ng,async netlink protocol
+2026-12-13T12:56:45.183851Z,netfact-protocol,0.0.1,0,0,,"Protobuf contracts and a Rust gRPC SDK for Netfact ingestion, queries, snapshots, and agent management."
+2026-12-13T12:56:55.789659Z,rtnetlink-ng,0.25.0,0,0,https://github.com/tun2proxy/netlink-ng,manipulate linux networking resources via netlink
+2026-12-13T13:01:25.22535Z,zest-ui,0.1.0,0,0,https://github.com/vasyacullin/zest,"Hybrid Rust UI with immediate widgets, retained layout and wgpu rendering"
+2026-12-13T13:01:57.079804Z,rust-vantage-connector,0.1.0,0,0,https://github.com/maksim-zakharov/rust-vantage-connector,Rust client for Vantage Web Trading (Hytech/VAU signed REST + public WSS)
+2026-12-13T13:02:55.408554Z,reallyme-mdoc-reader-ffi,0.1.0,0,0,https://github.com/reallyme/rmdoc,"Native Protobuf entry points for the ReallyMe mdoc reader, with C, Swift and Kotlin bindings."
+2026-12-13T13:03:39.124618Z,atm-freehand-adapter,0.9.1,0,0,https://github.com/damelLP/agent-tmux-manager,How atm starts Freehand and talks to it over the Agent Client Protocol
+2026-12-13T13:05:54.84373Z,ttwright-contract,0.7.0,0,0,https://github.com/JorisJonkers-dev/ttwright-rs,"The documents ttwright prints for its callers: the result and event Contracts, error codes, the handshake and their JSON Schemas."
+2026-12-13T13:09:29.880022Z,loop-core,0.1.1,0,0,https://github.com/isaac10334/loop,"Portable, I/O-free micro-kernel primitives for Loop (identities, OCap host state, document CAS policy, strict JSON and semantic surface validation)"
+2026-12-13T13:09:33.127808Z,loop-captp,0.1.1,0,0,https://github.com/isaac10334/loop,WIT-first CapTP / Level-3 Capability-RPC state machine for Loop over polymorph:iroh/endpoint (wasm32-clean)
+2026-12-13T13:10:10.045031Z,tui-dialogs,0.1.0,0,0,https://github.com/sorinirimies/tui-dialog,"Modal dialog widgets (alert, confirm, input, choice) for Ratatui TUI applications"
+2026-12-13T13:10:28.261598Z,splash-common,0.2.0,0,0,https://github.com/svamrish/Splash2D,"Common animation, event, and mathematical primitives for the Splash engine"
+2026-12-13T13:10:29.954133Z,splash2d-core,0.2.0,0,0,https://github.com/svamrish/Splash2D,Core 2D rendering and animation engine for Splash2D
+2026-12-13T13:10:31.572194Z,splash2d-charts,0.2.0,0,0,https://github.com/svamrish/Splash2D,"Native-compatible, high-performance 2D charting engine for Splash"
+2026-12-13T13:10:31.903745Z,splash2d-gpu,0.2.0,0,0,https://github.com/svamrish/Splash2D,WebGPU hardware-accelerated rendering backend for Splash2D
+2026-12-13T13:11:30.761962Z,mysql-collations,0.1.0,0,0,https://github.com/hinohi/mysql-collations,"MySQL utf8mb4 collations (utf8mb4_bin, utf8mb4_general_ci, utf8mb4_unicode_ci, utf8mb4_0900_ai_ci) for Rust strings"
+2026-12-13T13:14:08.120029Z,merkle-works,0.1.0-rc2,0,0,https://github.com/rjorgensen123/merkle-works,"Release candidate, not ready for production. The Rust building block for Merkle Tree Certificates (draft-ietf-plants-merkle-tree-certs-09): tree proofs, MTCProof and cosignatures for TLS, with the cr…"
+2026-12-13T13:16:20.123899Z,enoiko,0.0.0-reserved,0,0,https://github.com/Enoiko/enoiko,Name reservation for Enoiko — self-hosted cloud storage written in Rust. A fork of OxiCloud.
+2026-12-13T13:17:45.488325Z,acl-codec,0.1.0,0,0,,Safe Rust encoding and decoding of skeletal animation tracks with Animation Compression Library
+2026-12-13T13:18:17.645867Z,clarypt-code,0.2.1,0,0,https://github.com/Implemit/clarypt,"Clarypt code scanning: cryptography used in source code and dependency manifests, read and never run"
