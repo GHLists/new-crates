@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T03:19:29.169634Z,infer-google,0.1.0,0,0,https://github.com/xJonathanLEI/infer,Provider-native inference for Google Gemini
+2026-12-13T03:20:35.090022Z,iddqd-btree,0.1.0,0,0,https://github.com/oxidecomputer/iddqd,"A fork of the standard library's BTreeMap with external comparators, used by iddqd."
+2026-12-13T03:21:36.35796Z,crest-engine,0.1.0,0,0,https://github.com/Pupique/crest-engine,Deterministic headless grid-tactics simulation. v0 makes no backward-compatibility guarantees; breaking changes may be introduced at any time before v1.
+2026-12-13T03:22:19.719914Z,vector-mldsa44,0.0.0,0,0,,vector-mldsa44
+2026-12-13T03:22:54.774515Z,scam,0.1.0,0,0,https://github.com/gold-silver-copper/scam,A compile-time Lisp for Rust with programmable S-expression rewriting
+2026-12-13T03:25:40.360984Z,release-plan,0.1.0,0,0,https://github.com/kaeawc/release-plan,"Decides what a push, tag or pull request would release, before anything builds."
+2026-12-13T03:25:46.309131Z,ci-verdict,0.1.0,0,0,https://github.com/kaeawc/ci-verdict,"Decides which CI checks a change needs, and whether they all passed."
+2026-12-13T03:27:06.832186Z,lock-rules,0.2.0,0,0,https://github.com/kaeawc/lock-rules,"Shows what a change did to Cargo.lock, and fails on the parts that need a person."
+2026-12-13T03:27:11.486781Z,viso-rtc,0.1.0,0,0,https://github.com/visoui/viso-ext,"WebRTC calls for Viso apps: peer connections with data channels, over a network thread of the crate's own, or the browser's RTCPeerConnection"
+2026-12-13T03:27:16.799507Z,repo-rules,0.1.0,0,0,https://github.com/kaeawc/repo-rules,Checks a repository's written rules without compiling anything.
+2026-12-13T03:28:03.218306Z,one-unit,0.1.0,0,0,https://github.com/kaeawc/one-unit,"Runs one test, or lints one crate, and says whether it passed."
+2026-12-13T03:30:56.142063Z,vector-mayo2,0.0.0,0,0,,vector-mayo2
+2026-12-13T03:34:11.360219Z,remotesync-net,0.1.0,0,0,https://github.com/sunipkm/remotesync,"RemoteSync transport: device identity, tuned QUIC/TCP for LAN and host:port, iroh (hole punching + relay) for everything else"
+2026-12-13T03:34:31.091492Z,remotesync-coord,0.1.0,0,0,https://github.com/sunipkm/remotesync,"RemoteSync coordination protocol: wire types, device endorsements, and the client"
+2026-12-13T03:37:14.014786Z,remotesync-core,0.1.0,0,0,https://github.com/sunipkm/remotesync,"RemoteSync engine: discovery, pairing, rsync-style sync, chat, QUIC/TCP transport, CLI"
+2026-12-13T03:37:32.624199Z,viso-livekit,0.1.0,0,0,https://github.com/visoui/viso-ext,"LiveKit rooms for Viso apps: group calls and live streams through a LiveKit server, over viso-rtc's own WebRTC"
+2026-12-13T03:40:14.413844Z,infer-cloudflare,0.1.0,0,0,https://github.com/xJonathanLEI/infer,Provider-native inference for Cloudflare Workers AI
+2026-12-13T03:40:45.191298Z,vector-winternitz,0.0.0,0,0,,vector-winternitz
+2026-12-13T03:44:55.169363Z,pxlv,0.14.1,0,0,https://github.com/cpulvermacher/pxlv,Fast image viewer for directory trees (for Wayland and X11)
+2026-12-13T03:45:11.525012Z,skippy-onnx-protobuf,0.80.16,0,0,https://github.com/Mesh-LLM/skippy,ONNX protocol buffers messages: Skippy's pinned fork of onnx-protobuf 0.2.3
+2026-12-13T03:45:22.149092Z,skippy-onnx,0.80.16,0,0,https://github.com/Mesh-LLM/skippy,ONNX inference and task adapters for Skippy
+2026-12-13T03:47:39.112387Z,viso-map-nav,0.1.0,0,0,https://github.com/visoui/viso-ext,"Offline place search, routing, turn-by-turn navigation and elevation profiles for Viso map apps"
+2026-12-13T03:50:40.46323Z,vector-xmss,0.0.0,0,0,,vector-xmss
+2026-12-13T03:50:41.428958Z,oxscad,0.0.1,0,0,,"Parametric CAD in Rust built on the OpenSCAD language, with a browser GUI. Early development."
+2026-12-13T03:51:12.227119Z,dirclude-core,0.1.0,0,0,https://github.com/MeowKotuk606/dirclude,dirclude main code
+2026-12-13T03:51:14.088914Z,dirclude-macro,0.1.0,0,0,https://github.com/MeowKotuk606/dirclude,Macro of dirclude
+2026-12-13T03:51:53.253903Z,sanscript,0.1.0,0,0,https://github.com/indic-transliteration/sanscript.rust,"Rust port of indic-transliteration's sanscript: transliteration between Harvard-Kyoto, ISO 15919, IAST and Devanagari (and other Indic scripts), byte-compatible with the Python package."
+2026-12-13T03:51:58.728511Z,tree-sitter-spss,0.1.0,0,0,https://github.com/ThomasThelen/tree-sitter-spss,SPSS command syntax grammar for tree-sitter
+2026-12-13T03:52:12.576588Z,html5lib-parser,0.1.2,0,0,https://github.com/croissantsam/html5lib-parser,An HTML5 tokenizer and tree builder that writes into a tree sink.
+2026-12-13T03:52:14.405391Z,grahachara,0.1.0,0,0,https://github.com/jyotisham/grahachAra,"Rust ephemeris over compact packed JPL DE430/DE441 kernels (Sun..Saturn): body positions, rise/set, phenomena, eclipses. Companion to the grahachAra Python package in this repo."
+2026-12-13T03:54:32.268362Z,olang-ext-macros,1.1.2,0,0,https://github.com/ooyeku/olang,The attributes olang-ext re-exports: #[olang_ext::module] and #[olang_ext::object].
+2026-12-13T03:54:34.673759Z,olang-ext,1.1.2,0,0,https://github.com/ooyeku/olang,Write olang modules in Rust: the extension API olang builds into a project's own olang.
+2026-12-13T03:54:36.196712Z,olang-image,1.1.2,0,0,https://github.com/ooyeku/olang,"image for olang: open, resize, crop and save PNG and JPEG images. A Rust extension (olang-ext); list it in olang.toml's [extensions]."
+2026-12-13T03:55:12.383367Z,jyotishar,0.1.0,0,0,https://github.com/jyotisham/jyotishar,"Pañcāṅga (Vedic calendar) computations in Rust: ephemeris, tithi/nakṣatra/yoga/karaṇa/rāśi spans and daily sunrise-day angas. Port of jyotisham/jyotisha."
+2026-12-13T03:57:26.280552Z,natsuzora-core,0.7.0-rc.1,0,0,https://github.com/takahashim/natsuzora,Verus-verified core of the Natsuzora renderer
+2026-12-13T03:57:50.636568Z,viso-tiles,0.1.0,0,0,https://github.com/visoui/viso-ext,"Map tiles for Viso apps: PMTiles and MBTiles archives on disk or over HTTP, XYZ sources with a disk cache, TileJSON and offline region downloads"
+2026-12-13T03:57:58.799687Z,bazhen,0.0.1,0,0,https://github.com/inkless/bazhen,Bazhen is a local daemon that keeps your AI coding agents' terminals alive and runs them as one fleet.
+2026-12-13T03:59:55.806573Z,affinidi-time,0.1.0,0,0,https://github.com/affinidi/affinidi-tdk-rs,"RFC 3339 timestamps at crate boundaries using only std types (SystemTime, Duration)"
+2026-12-13T04:00:41.070813Z,rfc5228_sieve,0.1.0,0,0,https://github.com/sieve-rfc5228/rfc5228_sieve,"Zero-unsafe RFC 5228 Sieve email filtering parser, AST, compiler, and interpreter"
+2026-12-13T04:08:03.740468Z,viso-map-build,0.1.0,0,0,https://github.com/visoui/viso-ext,"Builds Viso map data from OpenStreetMap: vector tiles in PMTiles, a place search index and a routing graph"
+2026-12-13T04:10:20.2155Z,infer-llama-cpp,0.1.0,0,0,https://github.com/xJonathanLEI/infer,Provider-native inference for llama.cpp's llama-server
+2026-12-13T04:13:07.627191Z,curation_utils,0.1.0,0,0,https://github.com/sanskrit-coders/curation_utils,"Miscellaneous curation scripts: file helpers, bad-char cleanup, storage-name transliteration, directory trees."
+2026-12-13T04:13:10.430181Z,wefto,0.0.0,0,0,,Reserved name for Wefto. Not released yet.
+2026-12-13T04:14:48.846576Z,redis-streams-macros,0.1.0,0,0,https://github.com/fpena2/redis-streams-om,Derive macro for redis-streams-om: generates a manager struct from #[derive(StreamModel)].
+2026-12-13T04:15:21.630484Z,redis-streams-om,0.1.0,0,0,https://github.com/fpena2/redis-streams-om,"Lightweight object mapping for Redis Streams: derive a struct, get publish, read, ack, retries, a dead-letter queue, and crash recovery."
+2026-12-13T04:16:30.1492Z,upscrape,0.1.0,0,0,https://github.com/Upscrape/upscrape-rs,"Official Rust SDK for Upscrape — real-time web scraping APIs for 80+ commerce, grocery, social, travel, and maps platforms."
+2026-12-13T04:18:10.188157Z,viso-midi,0.1.0,0,0,https://github.com/visoui/viso-ext,"MIDI ports: list, open, receive and send, on the platform's own MIDI service"
