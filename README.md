@@ -8,68 +8,44 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 01:18 UTC
+## Latest list — 2026-12-13 02:21 UTC
 
-New crates published between 2026-12-13 00:18 UTC and 2026-12-13 01:18 UTC.
+New crates published between 2026-12-13 01:18 UTC and 2026-12-13 02:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T01-18-29-340347Z.csv)
+[Full CSV](data/new-crates-2026-12-13T02-21-57-733225Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 00:19:30 | [wavegraph-symphonia-bundle-flac](https://crates.io/crates/wavegraph-symphonia-bundle-flac) | 0.6.0 | 0 | Pure Rust FLAC demuxer and decoder (a part of project Symphonia). |
-| 2026-12-13 00:22:33 | [quote-send](https://crates.io/crates/quote-send) | 1.0.47 | 0 | Quasi-quoting macro quote!(...) |
-| 2026-12-13 00:22:40 | [lyra-ir](https://crates.io/crates/lyra-ir) | 0.1.0 | 0 | LLVM-based code obfuscator for Rust, C and C++ |
-| 2026-12-13 00:25:50 | [anydb_oracle_parser](https://crates.io/crates/anydb_oracle_parser) | 0.1.0 | 0 | Oracle SQL front end over the shared dialect and IR |
-| 2026-12-13 00:25:55 | [heapr](https://crates.io/crates/heapr) | 0.1.0 | 0 | GPU memory sub-allocator core: TLSF ranges over backend-owned blocks, no GPU AP… |
-| 2026-12-13 00:26:23 | [syn-send](https://crates.io/crates/syn-send) | 3.0.9 | 0 | Parser for Rust source code |
-| 2026-12-13 00:29:39 | [wavegraph-symphonia-bundle-mp3](https://crates.io/crates/wavegraph-symphonia-bundle-mp3) | 0.6.0 | 0 | Pure Rust MP1, MP2, and MP3 demuxer and decoder (a part of project Symphonia). |
-| 2026-12-13 00:31:15 | [family-sip-calld](https://crates.io/crates/family-sip-calld) | 0.1.0 | 0 | Control plane for the Family SIP platform: Argon2 auth, PJSIP realtime provisio… |
-| 2026-12-13 00:33:57 | [morrow-core](https://crates.io/crates/morrow-core) | 1.0.0 | 0 | Core sans-I/O types, diagnostics, limits, and deterministic cost formulas for M… |
-| 2026-12-13 00:33:59 | [morrow-bytecode](https://crates.io/crates/morrow-bytecode) | 1.0.0 | 0 | MRBC bytecode format, instruction ISA, verifier, and disassembler for Morrow |
-| 2026-12-13 00:34:02 | [morrow-syntax](https://crates.io/crates/morrow-syntax) | 1.0.0 | 0 | Lexer, parser, AST, and canonical formatter for Morrow |
-| 2026-12-13 00:34:04 | [morrow-std](https://crates.io/crates/morrow-std) | 1.0.0 | 0 | Pure deterministic standard library modules bundled as Morrow source |
-| 2026-12-13 00:34:08 | [morrow-vm](https://crates.io/crates/morrow-vm) | 1.0.0 | 0 | Pure deterministic, fuel- and memory-bounded stack VM for Morrow |
-| 2026-12-13 00:34:26 | [exeat-core](https://crates.io/crates/exeat-core) | 0.1.0 | 0 | Policy engine, decisions, and audit types for the exeat sandbox |
-| 2026-12-13 00:34:39 | [exeat-daemon](https://crates.io/crates/exeat-daemon) | 0.1.0 | 0 | Proxy, approval broker, audit log, and container lifecycle |
-| 2026-12-13 00:34:46 | [exeat-cli](https://crates.io/crates/exeat-cli) | 0.1.0 | 0 | Command line for the exeat sandbox |
-| 2026-12-13 00:35:51 | [anydb_parser](https://crates.io/crates/anydb_parser) | 0.1.0 | 0 | PostgreSQL 19 lexer, AST arena and DML/DDL parser |
-| 2026-12-13 00:39:48 | [wavegraph-symphonia-codec-aac](https://crates.io/crates/wavegraph-symphonia-codec-aac) | 0.6.0 | 0 | Pure Rust AAC decoder (a part of project Symphonia). |
-| 2026-12-13 00:41:42 | [num-timeseries](https://crates.io/crates/num-timeseries) | 0.1.0 | 0 | Time-series estimators with property-tested accuracy: ACF/PACF (Durbin-Levinson… |
-| 2026-12-13 00:44:08 | [rintr-bundle](https://crates.io/crates/rintr-bundle) | 0.1.0 | 0 | Bundled standard library sources for rintr |
-| 2026-12-13 00:44:11 | [rintr](https://crates.io/crates/rintr) | 0.1.0 | 0 | A Rust interpreter |
-| 2026-12-13 00:44:15 | [ym-opn](https://crates.io/crates/ym-opn) | 0.1.0 | 0 | Pure Rust, zero-dependency, no_std model of the Yamaha YM2203 (OPN) and YM2608… |
-| 2026-12-13 00:44:17 | [pc98-sound86](https://crates.io/crates/pc98-sound86) | 0.1.0 | 0 | Pure Rust, zero-dependency, no_std model of the NEC PC-9801-86 Sound Board (ID/… |
-| 2026-12-13 00:44:19 | [pc98-video](https://crates.io/crates/pc98-video) | 0.1.0 | 0 | Pure Rust, zero-dependency, no_std model of NEC PC-98 video silicon: uPD7220 GD… |
-| 2026-12-13 00:44:21 | [mpu401](https://crates.io/crates/mpu401) | 0.1.0 | 0 | Pure Rust, zero-dependency, no_std model of the Roland MPU-401 / NEC MPU-PC98II… |
-| 2026-12-13 00:44:22 | [pc98-busmouse](https://crates.io/crates/pc98-busmouse) | 0.1.0 | 0 | Pure Rust, zero-dependency, no_std model of the NEC PC-98 bus mouse interface (… |
-| 2026-12-13 00:44:29 | [morrow-compiler](https://crates.io/crates/morrow-compiler) | 1.0.0 | 0 | Static resolver, typechecker, exhaustiveness checker, and MRBC bytecode emitter… |
-| 2026-12-13 00:45:49 | [anydb_sql_vm](https://crates.io/crates/anydb_sql_vm) | 0.1.0 | 0 | Shared procedural control-flow, cursor and exception virtual machine for PL/pgS… |
-| 2026-12-13 00:46:28 | [i8251a](https://crates.io/crates/i8251a) | 0.1.0 | 0 | Pure Rust, zero-dependency, no_std model of the Intel i8251A USART, PC-98 i8253… |
-| 2026-12-13 00:49:58 | [wavegraph-symphonia-codec-alac](https://crates.io/crates/wavegraph-symphonia-codec-alac) | 0.6.0 | 0 | Pure Rust ALAC decoder (a part of project Symphonia). |
-| 2026-12-13 00:54:22 | [morrow-project](https://crates.io/crates/morrow-project) | 1.0.0 | 0 | Zero-dependency morrow.toml manifest parser and workspace discovery |
-| 2026-12-13 00:55:18 | [lumen-engine-media](https://crates.io/crates/lumen-engine-media) | 0.8.0-beta.0 | 0 | Media timing rules shared by Lumen's native and browser readers. |
-| 2026-12-13 00:55:51 | [anydb_plpgsql](https://crates.io/crates/anydb_plpgsql) | 0.1.0 | 0 | PL/pgSQL compiler, interpreter and exception subtransactions for PostgreSQL 19 |
-| 2026-12-13 00:57:48 | [wavegraph-symphonia-format-ogg](https://crates.io/crates/wavegraph-symphonia-format-ogg) | 0.6.0 | 0 | Pure Rust OGG demuxer (a part of project Symphonia). |
-| 2026-12-13 01:04:45 | [aes70-ocp1](https://crates.io/crates/aes70-ocp1) | 0.1.0-alpha.2 | 0 | AES70 OCP.1 wire protocol: PDU framing, message codecs and data type encoding.… |
-| 2026-12-13 01:04:46 | [rubricator-data-1](https://crates.io/crates/rubricator-data-1) | 0.0.0 | 0 | Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follo… |
-| 2026-12-13 01:04:47 | [aes70-device](https://crates.io/crates/aes70-device) | 0.1.0-alpha.2 | 0 | AES70 device side: a networking-free device core (object tree, sessions, subscr… |
-| 2026-12-13 01:04:47 | [morrow-lang](https://crates.io/crates/morrow-lang) | 1.0.0 | 0 | Embeddable, statically typed, deterministic, sandboxed scripting language |
-| 2026-12-13 01:04:47 | [rubricator-data-2](https://crates.io/crates/rubricator-data-2) | 0.0.0 | 0 | Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follo… |
-| 2026-12-13 01:04:50 | [rubricator-data-3](https://crates.io/crates/rubricator-data-3) | 0.0.0 | 0 | Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follo… |
-| 2026-12-13 01:04:52 | [rubricator-data-4](https://crates.io/crates/rubricator-data-4) | 0.0.0 | 0 | Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follo… |
-| 2026-12-13 01:04:54 | [rubricator-data-5](https://crates.io/crates/rubricator-data-5) | 0.0.0 | 0 | Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follo… |
-| 2026-12-13 01:05:50 | [anydb_tuple](https://crates.io/crates/anydb_tuple) | 0.1.0 | 0 | TiKV row v2, comparable datum, vector and logical key codecs |
-| 2026-12-13 01:06:01 | [auda](https://crates.io/crates/auda) | 1.0.0 | 0 | A helper program for my dotfiles (https://gitlab.com/ArcaneOrb/arcanes-dotfiles) |
-| 2026-12-13 01:06:44 | [async-xpty](https://crates.io/crates/async-xpty) | 1.0.0 | 0 | Cross-platform async PTY for tokio |
-| 2026-12-13 01:07:44 | [rusted-zstd](https://crates.io/crates/rusted-zstd) | 0.1.0 | 0 | Zstandard compression and decompression in Rust, with no C code |
-| 2026-12-13 01:07:58 | [wavegraph-symphonia-codec-vorbis](https://crates.io/crates/wavegraph-symphonia-codec-vorbis) | 0.6.0 | 0 | Pure Rust Vorbis decoder (a part of project Symphonia). |
-| 2026-12-13 01:08:06 | [bpaf-format](https://crates.io/crates/bpaf-format) | 1.0.0 | 0 | Reader and writer for BPAF (Binary Pairwise Alignment Format), versions 0 and 1… |
-| 2026-12-13 01:08:28 | [keybinds0](https://crates.io/crates/keybinds0) | 0.3.0 | 0 | Platform&Framework-agnostic key binding (keyboard shortcut) dispatcher, parser,… |
-| 2026-12-13 01:10:05 | [rubricator-data-6](https://crates.io/crates/rubricator-data-6) | 0.0.0 | 0 | Data of rubricator's lexers (placeholder; the first release, 0.5.0, is to follo… |
-| 2026-12-13 01:14:48 | [morrow-lsp](https://crates.io/crates/morrow-lsp) | 1.0.0 | 0 | Zero-dependency Language Server Protocol implementation for Morrow |
-| 2026-12-13 01:15:44 | [polarion-script](https://crates.io/crates/polarion-script) | 0.5.0 | 0 | Python scripts (Pydantic Monty) calling the polarion-commands catalog from a wo… |
-| 2026-12-13 01:15:50 | [anydb_expr](https://crates.io/crates/anydb_expr) | 0.1.0 | 0 | Shared scalar expression kernel for single-row and columnar evaluation |
-| 2026-12-13 01:18:06 | [wavegraph-symphonia-format-caf](https://crates.io/crates/wavegraph-symphonia-format-caf) | 0.6.0 | 0 | Pure Rust CAF demuxer (a part of project Symphonia). |
+| 2026-12-13 01:23:30 | [rsg4ometry-wasm](https://crates.io/crates/rsg4ometry-wasm) | 0.1.3 | 0 | WebAssembly bindings of rsg4ometry (Geant4 geometry and GDML) for JavaScript, b… |
+| 2026-12-13 01:24:08 | [morrow-lang-cli](https://crates.io/crates/morrow-lang-cli) | 1.0.0 | 0 | CLI runner, checker, formatter, profiler, bindgen, LSP, DAP, and interface gene… |
+| 2026-12-13 01:24:33 | [domaindrift](https://crates.io/crates/domaindrift) | 0.1.0 | 0 | Watch your own domains and see what changed: DNS records, SPF/DMARC/MTA-STS, th… |
+| 2026-12-13 01:25:50 | [anydb_kv](https://crates.io/crates/anydb_kv) | 0.1.0 | 0 | Single-core TiKV 9 client: API v2 keyspaces, PD TSO, Percolator transactions, c… |
+| 2026-12-13 01:28:15 | [wavegraph-symphonia-format-isomp4](https://crates.io/crates/wavegraph-symphonia-format-isomp4) | 0.6.0 | 0 | Pure Rust ISO/MP4 demuxer (a part of project Symphonia). |
+| 2026-12-13 01:29:36 | [consteval](https://crates.io/crates/consteval) | 1.0.0 | 0 | Values guaranteed to be evaluated at compile time, wherever they are used |
+| 2026-12-13 01:32:55 | [linqr-macros](https://crates.io/crates/linqr-macros) | 0.1.0-rc.1 | 0 | Derives and expression capture macros for the LinqR query engine. |
+| 2026-12-13 01:32:57 | [linqr](https://crates.io/crates/linqr) | 0.1.0-rc.1 | 0 | A native query engine for Rust. Write typed queries over collections and reuse… |
+| 2026-12-13 01:32:59 | [linqr-relational-macros](https://crates.io/crates/linqr-relational-macros) | 0.1.0-rc.1 | 0 | Table and column mapping attributes for LinqR relational adapters. |
+| 2026-12-13 01:33:01 | [linqr-storage](https://crates.io/crates/linqr-storage) | 0.1.0-rc.1 | 0 | Translate LinqR plans into reusable physical templates for database adapters. |
+| 2026-12-13 01:33:04 | [linqr-relational](https://crates.io/crates/linqr-relational) | 0.1.0-rc.1 | 0 | Compile LinqR plans into SQL and share table mapping, query preparation and par… |
+| 2026-12-13 01:33:06 | [linqr-sqlite](https://crates.io/crates/linqr-sqlite) | 0.1.0-rc.1 | 0 | Run LinqR queries on managed SQLite databases with bundled rusqlite. |
+| 2026-12-13 01:37:00 | [jellyflow-gpui-kit](https://crates.io/crates/jellyflow-gpui-kit) | 0.9.0 | 0 | Unstyled canvas adapter for Jellyflow and GPUI Kit |
+| 2026-12-13 01:38:23 | [wavegraph-symphonia-format-mkv](https://crates.io/crates/wavegraph-symphonia-format-mkv) | 0.6.0 | 0 | Pure Rust MKV/WebM demuxer (a part of project Symphonia). |
+| 2026-12-13 01:41:11 | [viso-connectivity](https://crates.io/crates/viso-connectivity) | 0.1.0 | 0 | Rust abstractions for querying network connection types and watching connectivi… |
+| 2026-12-13 01:41:16 | [viso-dir](https://crates.io/crates/viso-dir) | 0.1.0 | 0 | Standard directories on every platform: config, cache, data, documents, downloa… |
+| 2026-12-13 01:41:27 | [viso-net](https://crates.io/crates/viso-net) | 0.1.0 | 0 | HTTP and WebSocket over each platform's own network stack, and WebTransport, fo… |
+| 2026-12-13 01:41:53 | [unftp-auth-ldap](https://crates.io/crates/unftp-auth-ldap) | 0.1.0 | 0 | LDAP authentication and user-detail lookup for libunftp |
+| 2026-12-13 01:48:32 | [wavegraph-symphonia-format-riff](https://crates.io/crates/wavegraph-symphonia-format-riff) | 0.6.0 | 0 | Pure Rust RIFF demuxer (a part of project Symphonia). |
+| 2026-12-13 01:50:27 | [lenscore](https://crates.io/crates/lenscore) | 0.1.1 | 0 | Renderer-agnostic, no_std core protocol, target descriptors, animated bounds, a… |
+| 2026-12-13 01:50:47 | [moirai-stream](https://crates.io/crates/moirai-stream) | 0.12.0 | 0 | Allocation-free fallible state transitions over iterators and asynchronous stre… |
+| 2026-12-13 01:51:24 | [lens-hub](https://crates.io/crates/lens-hub) | 0.1.1 | 0 | Localhost HTTP/SSE hub daemon, CLI, and stdio MCP server for SpanLane Lens UI a… |
+| 2026-12-13 01:55:41 | [assetc-mips](https://crates.io/crates/assetc-mips) | 0.8.1 | 0 | The mip generation of assetc: box-filtered mip chains in linear light, alpha co… |
+| 2026-12-13 01:55:45 | [assetc-mesh](https://crates.io/crates/assetc-mesh) | 0.8.1 | 0 | The mesh processing of assetc: distance maps of posed models, the shortest way… |
+| 2026-12-13 01:58:45 | [wavegraph-symphonia](https://crates.io/crates/wavegraph-symphonia) | 0.6.0 | 0 | WaveGraph fork of the Symphonia media demuxing and audio decoding library. |
+| 2026-12-13 01:58:52 | [rustcanvas-share-file](https://crates.io/crates/rustcanvas-share-file) | 0.1.0 | 0 | Share a file through the system share sheet (UIActivityViewController and Andro… |
+| 2026-12-13 02:01:50 | [pearl-tui](https://crates.io/crates/pearl-tui) | 0.1.0 | 0 | The flow surface: a single-focus flat view over the task tree. |
+| 2026-12-13 02:02:50 | [pearl-agent](https://crates.io/crates/pearl-agent) | 0.1.0 | 0 | PEARL --- a queue-centric agent development environment. |
+| 2026-12-13 02:04:41 | [particert](https://crates.io/crates/particert) | 0.1.0 | 0 | Particle size from SEM/TEM images with a full, reproducible uncertainty budget |
+| 2026-12-13 02:19:41 | [reallyme-single-use](https://crates.io/crates/reallyme-single-use) | 0.9.0 | 0 | Single-use, expiring, server-issued value store for replay and nonce protection. |
 
 ## Data source
 

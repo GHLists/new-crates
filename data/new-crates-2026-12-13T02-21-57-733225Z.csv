@@ -1,0 +1,31 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T01:23:30.774438Z,rsg4ometry-wasm,0.1.3,0,0,https://github.com/rsg4ometry/rsg4ometry,"WebAssembly bindings of rsg4ometry (Geant4 geometry and GDML) for JavaScript, built with wasm-pack."
+2026-12-13T01:24:08.550195Z,morrow-lang-cli,1.0.0,0,0,https://github.com/morrow-lang/morrow,"CLI runner, checker, formatter, profiler, bindgen, LSP, DAP, and interface generator for Morrow"
+2026-12-13T01:24:33.891446Z,domaindrift,0.1.0,0,0,https://github.com/Brutus1066/domaindrift,"Watch your own domains and see what changed: DNS records, SPF/DMARC/MTA-STS, the TLS certificate and redirects, compared with a baseline you accept. Read-only."
+2026-12-13T01:25:50.507794Z,anydb_kv,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Single-core TiKV 9 client: API v2 keyspaces, PD TSO, Percolator transactions, coprocessor and CDC"
+2026-12-13T01:28:15.340532Z,wavegraph-symphonia-format-isomp4,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust ISO/MP4 demuxer (a part of project Symphonia).
+2026-12-13T01:29:36.756454Z,consteval,1.0.0,0,0,https://github.com/mbj/mrs/tree/main/consteval,"Values guaranteed to be evaluated at compile time, wherever they are used"
+2026-12-13T01:32:55.101713Z,linqr-macros,0.1.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Derives and expression capture macros for the LinqR query engine.
+2026-12-13T01:32:57.524986Z,linqr,0.1.0-rc.1,0,0,https://github.com/sylin-org/LinqR,A native query engine for Rust. Write typed queries over collections and reuse them with database and stream adapters.
+2026-12-13T01:32:59.708808Z,linqr-relational-macros,0.1.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Table and column mapping attributes for LinqR relational adapters.
+2026-12-13T01:33:01.894805Z,linqr-storage,0.1.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Translate LinqR plans into reusable physical templates for database adapters.
+2026-12-13T01:33:04.135917Z,linqr-relational,0.1.0-rc.1,0,0,https://github.com/sylin-org/LinqR,"Compile LinqR plans into SQL and share table mapping, query preparation and parameter binding across relational adapters."
+2026-12-13T01:33:06.409551Z,linqr-sqlite,0.1.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Run LinqR queries on managed SQLite databases with bundled rusqlite.
+2026-12-13T01:37:00.148491Z,jellyflow-gpui-kit,0.9.0,0,0,https://github.com/Latias94/jellyflow,Unstyled canvas adapter for Jellyflow and GPUI Kit
+2026-12-13T01:38:23.267352Z,wavegraph-symphonia-format-mkv,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust MKV/WebM demuxer (a part of project Symphonia).
+2026-12-13T01:41:11.851542Z,viso-connectivity,0.1.0,0,0,https://github.com/visoui/viso-ext,Rust abstractions for querying network connection types and watching connectivity changes across platforms
+2026-12-13T01:41:16.525926Z,viso-dir,0.1.0,0,0,https://github.com/visoui/viso-ext,"Standard directories on every platform: config, cache, data, documents, downloads… through XDG on Linux, Known Folders on Windows, the standard directories on macOS and iOS, and the app's own on Andr…"
+2026-12-13T01:41:27.588818Z,viso-net,0.1.0,0,0,https://github.com/visoui/viso-ext,"HTTP and WebSocket over each platform's own network stack, and WebTransport, for Viso apps: an easy client with interceptors, JSON and ASUN bodies"
+2026-12-13T01:41:53.898973Z,unftp-auth-ldap,0.1.0,0,0,https://github.com/hannesdejager/unftp-auth-ldap,LDAP authentication and user-detail lookup for libunftp
+2026-12-13T01:48:32.056399Z,wavegraph-symphonia-format-riff,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,Pure Rust RIFF demuxer (a part of project Symphonia).
+2026-12-13T01:50:27.551868Z,lenscore,0.1.1,0,0,https://github.com/spanlane/lenscore,"Renderer-agnostic, no_std core protocol, target descriptors, animated bounds, and annotation state machine for SpanLane Lens."
+2026-12-13T01:50:47.804566Z,moirai-stream,0.12.0,0,0,https://github.com/ryancinsight/Moirai,Allocation-free fallible state transitions over iterators and asynchronous streams
+2026-12-13T01:51:24.907572Z,lens-hub,0.1.1,0,0,https://github.com/spanlane/lensoxus,"Localhost HTTP/SSE hub daemon, CLI, and stdio MCP server for SpanLane Lens UI annotations."
+2026-12-13T01:55:41.739739Z,assetc-mips,0.8.1,0,0,https://github.com/qbart/assetc,"The mip generation of assetc: box-filtered mip chains in linear light, alpha coverage for alpha-tested cutouts (per texel or bilinear), and 16-bit single-channel chains"
+2026-12-13T01:55:45.096509Z,assetc-mesh,0.8.1,0,0,https://github.com/qbart/assetc,"The mesh processing of assetc: distance maps of posed models, the shortest way over the surface (geodesic, bridging parts that do not touch) or a straight line, rasterized into texture channels over…"
+2026-12-13T01:58:45.962031Z,wavegraph-symphonia,0.6.0,0,0,https://github.com/wavegraph-audio/symphonia,WaveGraph fork of the Symphonia media demuxing and audio decoding library.
+2026-12-13T01:58:52.812109Z,rustcanvas-share-file,0.1.0,0,0,https://github.com/trmquang93/rustcanvas-share-file,Share a file through the system share sheet (UIActivityViewController and Android ACTION_SEND) from rustcanvas apps
+2026-12-13T02:01:50.347897Z,pearl-tui,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,The flow surface: a single-focus flat view over the task tree.
+2026-12-13T02:02:50.365853Z,pearl-agent,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-agent,PEARL --- a queue-centric agent development environment.
+2026-12-13T02:04:41.203798Z,particert,0.1.0,0,0,https://github.com/sircalch/particert,"Particle size from SEM/TEM images with a full, reproducible uncertainty budget"
+2026-12-13T02:19:41.205407Z,reallyme-single-use,0.9.0,0,0,https://github.com/reallyme/ssi,"Single-use, expiring, server-issued value store for replay and nonce protection."
