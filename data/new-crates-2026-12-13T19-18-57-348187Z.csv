@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T18:22:44.461611Z,loomcli-core,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:22:54.076081Z,loomcli-derive,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:22:57.159698Z,loomcli-plugins,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:23:00.043635Z,loomcli-validators,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:23:02.728271Z,loomcli-testing,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:23:57.499379Z,shared-compute-stash,1.0.0,0,0,https://github.com/MattFor/shared-compute,shared-compute stash: move files to a node with free space and back
+2026-12-13T18:24:43.677876Z,congressional-core,0.1.0,0,0,https://github.com/ofrighil/congressional,"Sans-IO core for the Congress.gov API: typed endpoints, wire types, pagination, retry, and pacing"
+2026-12-13T18:24:45.608851Z,congressional,0.1.0,0,0,https://github.com/ofrighil/congressional,Congress.gov API client: a blocking HTTP client and a domain model on top of congressional-core
+2026-12-13T18:24:47.538752Z,congressional-cache,0.1.0,0,0,https://github.com/ofrighil/congressional,SQLite cache and offline mode for the congressional Congress.gov client
+2026-12-13T18:24:47.904989Z,congressional-report,0.1.0,0,0,https://github.com/ofrighil/congressional,"PDF reports from Congress.gov data, rendered with Typst"
+2026-12-13T18:24:48.963035Z,congressional-cli,0.1.0,0,0,https://github.com/ofrighil/congressional,"Command-line tool for the Congress.gov API: a local cache, member lookup, and PDF member reports"
+2026-12-13T18:25:11.71449Z,pgpui,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,GPU-accelerated UI framework: Pled's fork of Zed's GPUI
+2026-12-13T18:25:33.475522Z,aw-sdk-macros,0.1.0,0,0,https://github.com/prettysmartdev/aw,"Procedural macros of aw-sdk: #[aw::hook], #[aw::tools] and the Settings and Config derives."
+2026-12-13T18:25:45.052594Z,aw-sdk,0.1.0,0,0,https://github.com/prettysmartdev/aw,"Write aw hooks: one trait per hook kind, typed config, state and logging over the aw WIT contracts."
+2026-12-13T18:25:50.342983Z,aw-provider-anthropic,0.1.0,0,0,https://github.com/prettysmartdev/aw,"A client for the Anthropic Messages API, for aw model hooks."
+2026-12-13T18:25:52.408118Z,aw-provider-openai,0.1.0,0,0,https://github.com/prettysmartdev/aw,"A client for OpenAI-compatible chat completions APIs, for aw model hooks."
+2026-12-13T18:26:14.131003Z,anydb_valkey_store,0.1.0,0,0,https://atomgit.com/anydb/anydb,Valkey 9 versioned container metadata and storage keys
+2026-12-13T18:26:50.334516Z,dad-venue-deriverse,0.1.0,0,0,https://github.com/solana-dad/router,"The Deriverse module: a hybrid order book and pool, quoted as the program fills a swap."
+2026-12-13T18:27:26.872791Z,vellum-unit,0.1.0,0,0,https://github.com/0xleft99/vellum,"Hot-updatable unit runtime (vellum.unit.v1): UDS HTTP/1.1 data plane, 5-point handshake verification, signed auth passthrough, session delta writeback, runtime split/inline toggle, temporary hotfix,…"
+2026-12-13T18:27:40.222536Z,vellum-supervisor,0.1.0,0,0,https://github.com/0xleft99/vellum,Independent application process supervisor and streaming HTTP gateway
+2026-12-13T18:28:26.53842Z,vellum-human,0.1.0,0,0,https://github.com/0xleft99/vellum,Optional adaptive human verification with bounded WASM challenges and atomic proof consumption
+2026-12-13T18:29:05.219069Z,vellum-contrib-ui,0.1.0,0,0,https://github.com/0xleft99/vellum,Optional Native Shell UI components for Vellum
+2026-12-13T18:29:13.236271Z,vellum-client,0.1.0,0,0,https://github.com/0xleft99/vellum,"Opt-in HTTPS form transport, without browser emulation or native SDK downloads"
+2026-12-13T18:29:33.015919Z,redirector,0.1.0,0,0,https://github.com/neilg63/redirector,"Site and domain migration redirects: sends visitors of a retired site to the best matching URL on the sites that replace it, using feeds of real pages plus configurable rules"
+2026-12-13T18:33:22.299784Z,loomcli-style,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:33:23.468274Z,gpui-tailwind-macros,0.2.1,0,0,https://github.com/minseokk77/gpui-tailwind,Zero-overhead compile-time Tailwind CSS tw!() and tw_validate!() proc-macros for GPUI
+2026-12-13T18:33:49.50944Z,gpui-tailwind,0.2.1,0,0,https://github.com/minseokk77/gpui-tailwind,"Pure Rust Tailwind CSS utilities, CSS Grid, interactive/responsive/dark prefixes, animations, pseudo-elements, Win32 Gaussian backdrop-blur, and compile-time tw!() macro for GPUI"
+2026-12-13T18:33:57.114151Z,shared-compute-notes,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute mesh notes: short facts agents save, kept on every own machine"
+2026-12-13T18:34:10.233667Z,jj-bolt,0.1.0,0,0,https://github.com/servil-software-factory/jj-bolt,"jj-bolt: transparent, zero-friction BLAKE3 integrity for Jujutsu (jj), wire-compatible with git-bolt (Pre-1.0 Candidate)"
+2026-12-13T18:35:08.716464Z,pgpui-renderer-d3d11,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,A Direct3D 11 renderer for GPUI
+2026-12-13T18:35:13.831105Z,relu-review,0.19.0,0,0,https://github.com/regit/relu,tig-like terminal git history reviewer with Claude built in
+2026-12-13T18:35:45.44603Z,versioned-json,0.1.1,0,0,https://github.com/pasblin/versioned-json-rs,"Lifecycle toolkit for versioned JSON documents: version detection, migrations, field deprecations, version retirement and pluggable validators."
+2026-12-13T18:36:00.145459Z,anydb_valkey_json,0.1.0,0,0,https://atomgit.com/anydb/anydb,Valkey 9 JSON.* documents over binary JSONB storage
+2026-12-13T18:36:50.865078Z,dad-venue-fluxbeam,0.1.0,0,0,https://github.com/solana-dad/router,"The FluxBeam module: constant-product pools of two vaults on FluxBeam's token-swap program, Token-2022 mints and their transfer fees included."
+2026-12-13T18:37:24.500122Z,vellum-ssr,0.1.0,0,0,https://github.com/0xleft99/vellum,"Authentic NSH server-side HTML/CSS rendering engine for Vellum supporting SSR+Hydration, SSG, ISR, and Streaming SSR+Islands."
+2026-12-13T18:43:28.690329Z,loomcli-prompts,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:43:59.310551Z,shared-compute-workspace,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute workspaces: one project's folder on several own machines, told or mirrored"
+2026-12-13T18:45:06.53475Z,vindex,0.2.0,0,0,https://github.com/srir84/vector-index-rust,"Self-tuning embedded vector search index with quantized SIMD traversal, OOD/MIPS query links, and recall-targeted search"
+2026-12-13T18:45:11.901073Z,pgpui-platform-apple,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,"Metal rendering, task dispatch and system services shared by GPUI's Apple backends"
+2026-12-13T18:45:45.412839Z,southstar-boa-icu-provider,1.0.13,0,0,https://github.com/nordstjernen-web/southstar-browser,Southstar's fork of boa_icu_provider: ICU4X data provider for the Boa JavaScript engine.
+2026-12-13T18:46:03.627821Z,laravel-mfa,0.1.0,0,0,https://github.com/riseno/laravel-mfa,"Multi-factor sign-in for Laravel Rust: TOTP with a QR code, recovery codes, email codes and passkeys, with a policy, step-up and remembered devices"
+2026-12-13T18:46:08.366143Z,anydb_valkey_queue,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Valkey 9 list, stream and blocking-queue wake router"
+2026-12-13T18:46:50.798418Z,dad-venue-heaven,0.1.0,0,0,https://github.com/solana-dad/router,"Heaven as a protocol module: its pool, config and price-feed accounts, what a swap pays on the pool's two reserves at the fees its market cap in dollars chooses, counted as the program counts it, its…"
+2026-12-13T18:47:21.254016Z,vellum-web,0.1.0,0,0,https://github.com/0xleft99/vellum,"Vellum — Modern, lightweight Rust Web full-stack framework (Actix Web + Tokio + Longbridge NSH Web)."
+2026-12-13T18:51:09.405658Z,lambox-proto,0.1.0,0,0,https://github.com/bnusunny/lambox,"Wire types, error codes and version constants for the lambox-init protocol"
+2026-12-13T18:51:11.285626Z,lambox,0.1.0,0,0,https://github.com/bnusunny/lambox,Rust SDK for AWS Lambda MicroVMs: control plane and the lambox-init daemon client
+2026-12-13T18:52:57.438675Z,vaultic-sdk,0.1.0,0,0,https://github.com/vaultic-dev/vaultic-sdks,"Official Vaultic runtime SDK for Rust: fetch secrets by name, cache in memory, refresh live, authenticate keylessly via workload identity."
+2026-12-13T18:53:33.56141Z,loomcli-mcp,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T18:53:55.651437Z,shared-compute-tunnel,1.0.0,0,0,https://github.com/MattFor/shared-compute,shared-compute tunnels: TCP connections carried across the mesh
+2026-12-13T18:53:57.164861Z,starpipe,0.1.0,0,0,https://github.com/rockstarsunlimited/starpipe,Two-mode child-process pipe draining and cancellable stdout capture without blocking on descendant pipe holders.
+2026-12-13T18:54:48.597327Z,velr-ontology,0.1.0,0,0,,Validate graph ontologies and apply reviewed schema rules to Velr
+2026-12-13T18:55:09.508295Z,pgpui-renderer-wgpu,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,A wgpu renderer for GPUI
+2026-12-13T18:55:47.656035Z,protocol-teltonika,0.1.2,0,0,https://github.com/ChikovMF/protocol-teltonika,Decoder for Teltonika AVL packets
+2026-12-13T18:56:16.385897Z,anydb_valkey_repl,0.1.0,0,0,https://atomgit.com/anydb/anydb,Valkey 9 PSYNC2 and AOF replication over TiKV CDC
+2026-12-13T18:56:50.753612Z,dad-venue-manifest,0.1.0,0,0,https://github.com/solana-dad/router,"The Manifest module: an order book quoted by walking the resting orders, rounded as the program rounds."
+2026-12-13T18:57:06.036436Z,xvcd-rs,0.1.0,0,0,https://github.com/Rubusch/xvcd-rs,"Xilinx Virtual Cable (XVC) daemon in pure Rust for FTDI MPSSE JTAG adapters (FT2232H, FT4232H) - serve a remote JTAG chain over TCP to Vivado or xsdb."
+2026-12-13T18:57:18.142308Z,vellum-web-cli,0.1.0,0,0,https://github.com/0xleft99/vellum,"Vellum CLI: project constraint verifier, UI component installer, and build assistant."
+2026-12-13T18:57:30.454164Z,cdl-inspect,0.1.0,0,0,https://github.com/ACE-IoT-Solutions/ace-cdl-explorer,"Read-only CDL model inspection, catalog and browser WASM without execution or building simulation"
+2026-12-13T19:00:01.594457Z,tend-backup,0.1.0,0,0,https://github.com/barisgit/tend,"Personal macOS backups (restic), rebuildable-clutter cleanup and repository upkeep"
+2026-12-13T19:03:40.18207Z,loomcli,0.0.0,0,0,https://github.com/dbtlr/loomcli,Placeholder that reserves this name for the Rust implementation of Loom CLI. It holds no code yet.
+2026-12-13T19:03:58.249667Z,shared-compute-mesh,1.0.0,0,0,https://github.com/MattFor/shared-compute,"shared-compute mesh: links, handshake, routing, gossip, delivery"
+2026-12-13T19:04:11.525504Z,matui-client,0.1.0,0,0,,A Helix-flavoured Matrix terminal client
+2026-12-13T19:05:12.777549Z,pgpui-platform-windows,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,The Windows platform backend for GPUI
+2026-12-13T19:06:08.456798Z,anydb_valkey_search,0.1.0,0,0,https://atomgit.com/anydb/anydb,Valkey 9 FT.* stateless full-text and vector search over TiKV
+2026-12-13T19:06:49.909452Z,dad-venue-meteora-damm-v1,0.1.0,0,0,https://github.com/solana-dad/router,"Meteora DAMM v1 as a protocol module: a pool of two shares of Meteora's vaults, priced on what those shares are worth at the clock, on a constant product or a stable curve, its swap instruction, the…"
+2026-12-13T19:08:25.077855Z,patina-redline,0.4.0,0,0,https://github.com/7ucardie/Redline,"See what every process on your Mac is and what it is doing: CPU, memory, disk, network, open files, threads and stacks"
+2026-12-13T19:10:42.877387Z,tokenchange-cli,0.1.0,0,0,https://github.com/tokenchange-io/tokenchange-cli,Command-line interface for TokenChange
+2026-12-13T19:11:27.104322Z,patina-scout,0.2.0,0,0,https://github.com/7ucardie/Scout,"Threat hunting for your Mac: what stands out across processes, startup items and connections, and Follow for what you do not trust"
+2026-12-13T19:11:41.739098Z,patina-lookout,0.2.0,0,0,https://github.com/7ucardie/Lookout,"Your other computers and clusters next to your Mac: processes, disks and findings over ssh, and Kubernetes (EKS, AKS, GKE) over kubectl, read only, many at once"
+2026-12-13T19:13:28.179181Z,patina-relay,0.4.0,0,0,https://github.com/7ucardie/Relay,"See every network connection and listening port on your Mac, per process, with host names"
+2026-12-13T19:14:07.643282Z,shared-compute-client,1.0.0,0,0,https://github.com/MattFor/shared-compute,shared-compute local API client
+2026-12-13T19:15:10.222858Z,pgpui-platform-macos,0.3.0-pled.1,0,0,https://github.com/tridtsatx/pgpui,The macOS platform backend for GPUI
+2026-12-13T19:16:18.135535Z,anydb_valkey_server,0.1.0,0,0,https://atomgit.com/anydb/anydb,"Per-core Valkey 9 session, authentication and RESP dispatch"
+2026-12-13T19:16:20.411269Z,voxrender-bench-config,0.1.0,0,0,https://github.com/tyleo/tyt,The profiles and stands the voxrender bench apps read from their `.voxbenchconfig` layers.
+2026-12-13T19:16:32.782548Z,patina-ignition,0.4.0,0,0,https://github.com/7ucardie/Ignition,"See everything that starts by itself on your Mac: launch agents and daemons, login items, cron jobs, hooks and extensions"
+2026-12-13T19:16:49.532684Z,dad-venue-meteora-damm-v2,0.1.0,0,0,https://github.com/solana-dad/router,"Meteora DAMM v2 as a protocol module: its pool account, its fees (flat, scheduled, dynamic), what a swap pays on its tracked reserves, its instruction, and the row it needs in the swap program's conf…"
