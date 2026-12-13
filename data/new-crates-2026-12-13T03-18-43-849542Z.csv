@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T02:25:09.905781Z,hanafubuki-agent-plugin-trajectory,0.22.0,0,0,https://github.com/licyk/hanafubuki-agent,Read-only session trajectories and request context analysis for the Agent
+2026-12-13T02:35:05.926985Z,viso-crash,0.1.0,0,0,https://github.com/visoui/viso-ext,"Crash reports for Viso apps: panics and native crashes written as reports and minidumps, sent at the next launch"
+2026-12-13T02:35:10.778031Z,viso-device,0.1.0,0,0,https://github.com/visoui/viso-ext,Rust abstractions for reading device and OS information across platforms
+2026-12-13T02:35:21.564339Z,viso-file-picker,0.1.0,0,0,https://github.com/visoui/viso-ext,"Native file and media pickers on every platform, each on the OS's own API"
+2026-12-13T02:35:27.3375Z,viso-geolocator,0.1.0,0,0,https://github.com/visoui/viso-ext,"The device's location for Viso apps on each platform's own service: one fix, a watch that follows the device, and the user's leave"
+2026-12-13T02:35:31.791783Z,viso-hotkey,0.1.0,0,0,https://github.com/visoui/viso-ext,"Global hotkeys for Viso apps: a key the app hears whatever program has the keyboard, on macOS, Windows, X11 and the Wayland portal"
+2026-12-13T02:36:20.380332Z,pet-alert,0.1.2,0,0,https://forgejo.shylockhg.me/shylock/pet,Shared request and response types for pet alerts
+2026-12-13T02:43:04.303535Z,ftern-connect,0.1.2,0,0,https://github.com/arsalanpardesi/ftern,"Host-only ERP and accounting connectors for ftern: extract immutable snapshots, map, tie out and load into the ledger."
+2026-12-13T02:44:55.751337Z,ironside-reactivity,0.2.0,0,0,https://github.com/yundu-ai/ironside,独立响应式基础设施
+2026-12-13T02:45:23.040755Z,russet,0.1.0-rc.1,0,0,https://github.com/chambaz/russet,Route-first static publishing for Laravel Rust
+2026-12-13T02:46:03.186875Z,ironside-types,0.2.0,0,0,https://github.com/yundu-ai/ironside,基础类型、ID、错误与通用值
+2026-12-13T02:46:04.977834Z,ironside-component,0.2.0,0,0,https://github.com/yundu-ai/ironside,组件定义、属性与组合协议
+2026-12-13T02:46:06.171744Z,ironside-widget,0.2.0,0,0,https://github.com/yundu-ai/ironside,Widget Tree 与节点模型
+2026-12-13T02:46:09.164945Z,ironside-runtime,0.2.0,0,0,https://github.com/yundu-ai/ironside,UI Runtime 协调
+2026-12-13T02:46:28.082451Z,viso-home-widget,0.1.0,0,0,https://github.com/visoui/viso-ext,"Home-screen widgets and Live Activities for Viso apps: what the app's widget shows and when, with no Swift or Kotlin of the app's own (WidgetKit, ActivityKit, AppWidgetProvider)"
+2026-12-13T02:51:22.271909Z,ala-process-macros,0.2.0,0,0,https://tangled.org/beeauvin.com/ala,The macro of ala-process: #[process]. Use it through ala-process.
+2026-12-13T02:51:33.418597Z,ala-process,0.2.0,0,0,https://tangled.org/beeauvin.com/ala,A long-lived graph of tasks that takes and gives events over state it keeps.
+2026-12-13T02:52:00.254827Z,jennydb-core,0.1.0,0,0,https://github.com/graphuofm/JennyDB,"JennyDB object model: canonical encoding, hashing, chunking, compression, JSON splitting. No IO."
+2026-12-13T02:52:16.163928Z,infer-openai,0.1.0,0,0,https://github.com/xJonathanLEI/infer,Provider-native inference for OpenAI
+2026-12-13T02:54:00.550514Z,tensserve,0.1.0,0,0,https://github.com/tenslib/tensserve,An OpenAI-compatible model server as a library: a small HTTP server over a tenslib session.
+2026-12-13T02:56:41.199216Z,viso-iap,0.1.0,0,0,https://github.com/visoui/viso-ext,"In-app purchases for Viso apps: products, purchases, transactions, restores and subscription status, on the App Store (StoreKit 2) and Google Play (Play Billing)"
+2026-12-13T02:58:33.435033Z,vector-interface,0.0.0,0,0,,vector-interface
+2026-12-13T02:59:10.52581Z,vector-signer,0.0.0,0,0,,vector-signer
+2026-12-13T02:59:44.853894Z,vector-testing,0.0.0,0,0,,vector-testing
+2026-12-13T02:59:59.781795Z,rune-sparkle,0.1.0,0,0,https://github.com/adrum/rune-sparkle,"Self-updates for desktop apps on Windows, Linux and macOS, from Sparkle and WinSparkle appcasts"
+2026-12-13T03:00:10.973379Z,rune-sparkle-cli,0.1.0,0,0,https://github.com/adrum/rune-sparkle,"Generate keys, sign updates and build Sparkle-compatible appcasts for every platform"
+2026-12-13T03:00:16.192454Z,vector-ed25519,0.0.0,0,0,,vector-ed25519
+2026-12-13T03:00:38.526744Z,vector-eip191,0.0.0,0,0,,vector-eip191
+2026-12-13T03:01:59.388329Z,vector-secp256k1,0.0.0,0,0,,vector-secp256k1
+2026-12-13T03:04:43.129814Z,libperm,0.1.0,0,0,https://github.com/oorabona/libperm,Read-only inspection of native file and directory permissions
+2026-12-13T03:06:48.603989Z,viso-screen-capture,0.1.0,0,0,https://github.com/visoui/viso-ext,Screen capture for Viso apps: a display or a window as a stream of BGRA frames
+2026-12-13T03:07:49.129738Z,neotales-gotmpl-sprig,0.1.0,0,0,https://github.com/neotales/rs-gotmpl,Fallible integration bridge between neotales-gotmpl and neotales-sprig
+2026-12-13T03:09:41.076774Z,nexaccess-macos,0.4.0,0,0,https://github.com/thirawat27/nexaccess,"macOS (NSAccessibility) adapter for AccessKit programs, with more of NSAccessibility than accesskit_macos"
+2026-12-13T03:09:47.088824Z,afterq-core,0.1.0,0,0,https://github.com/samkerrcode/afterq,"AfterQ L0: primitive traits, algorithm registry, secret types and errors (experimental, unaudited)"
+2026-12-13T03:09:49.003893Z,afterq-backend-rustcrypto,0.1.0,0,0,https://github.com/samkerrcode/afterq,"AfterQ L0 backend built on the pure-Rust RustCrypto crates (experimental, unaudited)"
+2026-12-13T03:09:50.845528Z,afterq,0.1.0,0,0,https://github.com/samkerrcode/afterq,"Post-quantum envelope encryption with key lifecycle management (experimental, unaudited)"
+2026-12-13T03:09:52.670209Z,afterq-cli,0.1.0,0,0,https://github.com/samkerrcode/afterq,"The afterq command-line tool: keygen, seal, open, inspect (experimental, unaudited)"
+2026-12-13T03:10:24.323224Z,formatkit-asset-map,0.2.4,0,0,https://github.com/JidouGhost-TL/formatkit,Canonical formatkit.asset-map.v1 declarative asset-map schema and structural validator
+2026-12-13T03:11:48.481415Z,vector-falcon512,0.0.0,0,0,,vector-falcon512
+2026-12-13T03:16:51.978336Z,paradiso-audio,0.1.0-alpha.2,0,0,https://github.com/TheChaseFiore/paradiso,Sound devices for Paradiso: plays and captures AES67 audio with cpal.
+2026-12-13T03:16:58.78799Z,viso-video,0.1.0,0,0,https://github.com/visoui/viso-ext,"Frame-accurate video decode and encode for Viso apps, through each platform's hardware codecs"

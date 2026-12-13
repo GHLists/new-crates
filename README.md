@@ -8,44 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 02:21 UTC
+## Latest list — 2026-12-13 03:18 UTC
 
-New crates published between 2026-12-13 01:18 UTC and 2026-12-13 02:21 UTC.
+New crates published between 2026-12-13 02:21 UTC and 2026-12-13 03:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T02-21-57-733225Z.csv)
+[Full CSV](data/new-crates-2026-12-13T03-18-43-849542Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 01:23:30 | [rsg4ometry-wasm](https://crates.io/crates/rsg4ometry-wasm) | 0.1.3 | 0 | WebAssembly bindings of rsg4ometry (Geant4 geometry and GDML) for JavaScript, b… |
-| 2026-12-13 01:24:08 | [morrow-lang-cli](https://crates.io/crates/morrow-lang-cli) | 1.0.0 | 0 | CLI runner, checker, formatter, profiler, bindgen, LSP, DAP, and interface gene… |
-| 2026-12-13 01:24:33 | [domaindrift](https://crates.io/crates/domaindrift) | 0.1.0 | 0 | Watch your own domains and see what changed: DNS records, SPF/DMARC/MTA-STS, th… |
-| 2026-12-13 01:25:50 | [anydb_kv](https://crates.io/crates/anydb_kv) | 0.1.0 | 0 | Single-core TiKV 9 client: API v2 keyspaces, PD TSO, Percolator transactions, c… |
-| 2026-12-13 01:28:15 | [wavegraph-symphonia-format-isomp4](https://crates.io/crates/wavegraph-symphonia-format-isomp4) | 0.6.0 | 0 | Pure Rust ISO/MP4 demuxer (a part of project Symphonia). |
-| 2026-12-13 01:29:36 | [consteval](https://crates.io/crates/consteval) | 1.0.0 | 0 | Values guaranteed to be evaluated at compile time, wherever they are used |
-| 2026-12-13 01:32:55 | [linqr-macros](https://crates.io/crates/linqr-macros) | 0.1.0-rc.1 | 0 | Derives and expression capture macros for the LinqR query engine. |
-| 2026-12-13 01:32:57 | [linqr](https://crates.io/crates/linqr) | 0.1.0-rc.1 | 0 | A native query engine for Rust. Write typed queries over collections and reuse… |
-| 2026-12-13 01:32:59 | [linqr-relational-macros](https://crates.io/crates/linqr-relational-macros) | 0.1.0-rc.1 | 0 | Table and column mapping attributes for LinqR relational adapters. |
-| 2026-12-13 01:33:01 | [linqr-storage](https://crates.io/crates/linqr-storage) | 0.1.0-rc.1 | 0 | Translate LinqR plans into reusable physical templates for database adapters. |
-| 2026-12-13 01:33:04 | [linqr-relational](https://crates.io/crates/linqr-relational) | 0.1.0-rc.1 | 0 | Compile LinqR plans into SQL and share table mapping, query preparation and par… |
-| 2026-12-13 01:33:06 | [linqr-sqlite](https://crates.io/crates/linqr-sqlite) | 0.1.0-rc.1 | 0 | Run LinqR queries on managed SQLite databases with bundled rusqlite. |
-| 2026-12-13 01:37:00 | [jellyflow-gpui-kit](https://crates.io/crates/jellyflow-gpui-kit) | 0.9.0 | 0 | Unstyled canvas adapter for Jellyflow and GPUI Kit |
-| 2026-12-13 01:38:23 | [wavegraph-symphonia-format-mkv](https://crates.io/crates/wavegraph-symphonia-format-mkv) | 0.6.0 | 0 | Pure Rust MKV/WebM demuxer (a part of project Symphonia). |
-| 2026-12-13 01:41:11 | [viso-connectivity](https://crates.io/crates/viso-connectivity) | 0.1.0 | 0 | Rust abstractions for querying network connection types and watching connectivi… |
-| 2026-12-13 01:41:16 | [viso-dir](https://crates.io/crates/viso-dir) | 0.1.0 | 0 | Standard directories on every platform: config, cache, data, documents, downloa… |
-| 2026-12-13 01:41:27 | [viso-net](https://crates.io/crates/viso-net) | 0.1.0 | 0 | HTTP and WebSocket over each platform's own network stack, and WebTransport, fo… |
-| 2026-12-13 01:41:53 | [unftp-auth-ldap](https://crates.io/crates/unftp-auth-ldap) | 0.1.0 | 0 | LDAP authentication and user-detail lookup for libunftp |
-| 2026-12-13 01:48:32 | [wavegraph-symphonia-format-riff](https://crates.io/crates/wavegraph-symphonia-format-riff) | 0.6.0 | 0 | Pure Rust RIFF demuxer (a part of project Symphonia). |
-| 2026-12-13 01:50:27 | [lenscore](https://crates.io/crates/lenscore) | 0.1.1 | 0 | Renderer-agnostic, no_std core protocol, target descriptors, animated bounds, a… |
-| 2026-12-13 01:50:47 | [moirai-stream](https://crates.io/crates/moirai-stream) | 0.12.0 | 0 | Allocation-free fallible state transitions over iterators and asynchronous stre… |
-| 2026-12-13 01:51:24 | [lens-hub](https://crates.io/crates/lens-hub) | 0.1.1 | 0 | Localhost HTTP/SSE hub daemon, CLI, and stdio MCP server for SpanLane Lens UI a… |
-| 2026-12-13 01:55:41 | [assetc-mips](https://crates.io/crates/assetc-mips) | 0.8.1 | 0 | The mip generation of assetc: box-filtered mip chains in linear light, alpha co… |
-| 2026-12-13 01:55:45 | [assetc-mesh](https://crates.io/crates/assetc-mesh) | 0.8.1 | 0 | The mesh processing of assetc: distance maps of posed models, the shortest way… |
-| 2026-12-13 01:58:45 | [wavegraph-symphonia](https://crates.io/crates/wavegraph-symphonia) | 0.6.0 | 0 | WaveGraph fork of the Symphonia media demuxing and audio decoding library. |
-| 2026-12-13 01:58:52 | [rustcanvas-share-file](https://crates.io/crates/rustcanvas-share-file) | 0.1.0 | 0 | Share a file through the system share sheet (UIActivityViewController and Andro… |
-| 2026-12-13 02:01:50 | [pearl-tui](https://crates.io/crates/pearl-tui) | 0.1.0 | 0 | The flow surface: a single-focus flat view over the task tree. |
-| 2026-12-13 02:02:50 | [pearl-agent](https://crates.io/crates/pearl-agent) | 0.1.0 | 0 | PEARL --- a queue-centric agent development environment. |
-| 2026-12-13 02:04:41 | [particert](https://crates.io/crates/particert) | 0.1.0 | 0 | Particle size from SEM/TEM images with a full, reproducible uncertainty budget |
-| 2026-12-13 02:19:41 | [reallyme-single-use](https://crates.io/crates/reallyme-single-use) | 0.9.0 | 0 | Single-use, expiring, server-issued value store for replay and nonce protection. |
+| 2026-12-13 02:25:09 | [hanafubuki-agent-plugin-trajectory](https://crates.io/crates/hanafubuki-agent-plugin-trajectory) | 0.22.0 | 0 | Read-only session trajectories and request context analysis for the Agent |
+| 2026-12-13 02:35:05 | [viso-crash](https://crates.io/crates/viso-crash) | 0.1.0 | 0 | Crash reports for Viso apps: panics and native crashes written as reports and m… |
+| 2026-12-13 02:35:10 | [viso-device](https://crates.io/crates/viso-device) | 0.1.0 | 0 | Rust abstractions for reading device and OS information across platforms |
+| 2026-12-13 02:35:21 | [viso-file-picker](https://crates.io/crates/viso-file-picker) | 0.1.0 | 0 | Native file and media pickers on every platform, each on the OS's own API |
+| 2026-12-13 02:35:27 | [viso-geolocator](https://crates.io/crates/viso-geolocator) | 0.1.0 | 0 | The device's location for Viso apps on each platform's own service: one fix, a… |
+| 2026-12-13 02:35:31 | [viso-hotkey](https://crates.io/crates/viso-hotkey) | 0.1.0 | 0 | Global hotkeys for Viso apps: a key the app hears whatever program has the keyb… |
+| 2026-12-13 02:36:20 | [pet-alert](https://crates.io/crates/pet-alert) | 0.1.2 | 0 | Shared request and response types for pet alerts |
+| 2026-12-13 02:43:04 | [ftern-connect](https://crates.io/crates/ftern-connect) | 0.1.2 | 0 | Host-only ERP and accounting connectors for ftern: extract immutable snapshots,… |
+| 2026-12-13 02:44:55 | [ironside-reactivity](https://crates.io/crates/ironside-reactivity) | 0.2.0 | 0 | 独立响应式基础设施 |
+| 2026-12-13 02:45:23 | [russet](https://crates.io/crates/russet) | 0.1.0-rc.1 | 0 | Route-first static publishing for Laravel Rust |
+| 2026-12-13 02:46:03 | [ironside-types](https://crates.io/crates/ironside-types) | 0.2.0 | 0 | 基础类型、ID、错误与通用值 |
+| 2026-12-13 02:46:04 | [ironside-component](https://crates.io/crates/ironside-component) | 0.2.0 | 0 | 组件定义、属性与组合协议 |
+| 2026-12-13 02:46:06 | [ironside-widget](https://crates.io/crates/ironside-widget) | 0.2.0 | 0 | Widget Tree 与节点模型 |
+| 2026-12-13 02:46:09 | [ironside-runtime](https://crates.io/crates/ironside-runtime) | 0.2.0 | 0 | UI Runtime 协调 |
+| 2026-12-13 02:46:28 | [viso-home-widget](https://crates.io/crates/viso-home-widget) | 0.1.0 | 0 | Home-screen widgets and Live Activities for Viso apps: what the app's widget sh… |
+| 2026-12-13 02:51:22 | [ala-process-macros](https://crates.io/crates/ala-process-macros) | 0.2.0 | 0 | The macro of ala-process: #[process]. Use it through ala-process. |
+| 2026-12-13 02:51:33 | [ala-process](https://crates.io/crates/ala-process) | 0.2.0 | 0 | A long-lived graph of tasks that takes and gives events over state it keeps. |
+| 2026-12-13 02:52:00 | [jennydb-core](https://crates.io/crates/jennydb-core) | 0.1.0 | 0 | JennyDB object model: canonical encoding, hashing, chunking, compression, JSON… |
+| 2026-12-13 02:52:16 | [infer-openai](https://crates.io/crates/infer-openai) | 0.1.0 | 0 | Provider-native inference for OpenAI |
+| 2026-12-13 02:54:00 | [tensserve](https://crates.io/crates/tensserve) | 0.1.0 | 0 | An OpenAI-compatible model server as a library: a small HTTP server over a tens… |
+| 2026-12-13 02:56:41 | [viso-iap](https://crates.io/crates/viso-iap) | 0.1.0 | 0 | In-app purchases for Viso apps: products, purchases, transactions, restores and… |
+| 2026-12-13 02:58:33 | [vector-interface](https://crates.io/crates/vector-interface) | 0.0.0 | 0 | vector-interface |
+| 2026-12-13 02:59:10 | [vector-signer](https://crates.io/crates/vector-signer) | 0.0.0 | 0 | vector-signer |
+| 2026-12-13 02:59:44 | [vector-testing](https://crates.io/crates/vector-testing) | 0.0.0 | 0 | vector-testing |
+| 2026-12-13 02:59:59 | [rune-sparkle](https://crates.io/crates/rune-sparkle) | 0.1.0 | 0 | Self-updates for desktop apps on Windows, Linux and macOS, from Sparkle and Win… |
+| 2026-12-13 03:00:10 | [rune-sparkle-cli](https://crates.io/crates/rune-sparkle-cli) | 0.1.0 | 0 | Generate keys, sign updates and build Sparkle-compatible appcasts for every pla… |
+| 2026-12-13 03:00:16 | [vector-ed25519](https://crates.io/crates/vector-ed25519) | 0.0.0 | 0 | vector-ed25519 |
+| 2026-12-13 03:00:38 | [vector-eip191](https://crates.io/crates/vector-eip191) | 0.0.0 | 0 | vector-eip191 |
+| 2026-12-13 03:01:59 | [vector-secp256k1](https://crates.io/crates/vector-secp256k1) | 0.0.0 | 0 | vector-secp256k1 |
+| 2026-12-13 03:04:43 | [libperm](https://crates.io/crates/libperm) | 0.1.0 | 0 | Read-only inspection of native file and directory permissions |
+| 2026-12-13 03:06:48 | [viso-screen-capture](https://crates.io/crates/viso-screen-capture) | 0.1.0 | 0 | Screen capture for Viso apps: a display or a window as a stream of BGRA frames |
+| 2026-12-13 03:07:49 | [neotales-gotmpl-sprig](https://crates.io/crates/neotales-gotmpl-sprig) | 0.1.0 | 0 | Fallible integration bridge between neotales-gotmpl and neotales-sprig |
+| 2026-12-13 03:09:41 | [nexaccess-macos](https://crates.io/crates/nexaccess-macos) | 0.4.0 | 0 | macOS (NSAccessibility) adapter for AccessKit programs, with more of NSAccessib… |
+| 2026-12-13 03:09:47 | [afterq-core](https://crates.io/crates/afterq-core) | 0.1.0 | 0 | AfterQ L0: primitive traits, algorithm registry, secret types and errors (exper… |
+| 2026-12-13 03:09:49 | [afterq-backend-rustcrypto](https://crates.io/crates/afterq-backend-rustcrypto) | 0.1.0 | 0 | AfterQ L0 backend built on the pure-Rust RustCrypto crates (experimental, unaud… |
+| 2026-12-13 03:09:50 | [afterq](https://crates.io/crates/afterq) | 0.1.0 | 0 | Post-quantum envelope encryption with key lifecycle management (experimental, u… |
+| 2026-12-13 03:09:52 | [afterq-cli](https://crates.io/crates/afterq-cli) | 0.1.0 | 0 | The afterq command-line tool: keygen, seal, open, inspect (experimental, unaudi… |
+| 2026-12-13 03:10:24 | [formatkit-asset-map](https://crates.io/crates/formatkit-asset-map) | 0.2.4 | 0 | Canonical formatkit.asset-map.v1 declarative asset-map schema and structural va… |
+| 2026-12-13 03:11:48 | [vector-falcon512](https://crates.io/crates/vector-falcon512) | 0.0.0 | 0 | vector-falcon512 |
+| 2026-12-13 03:16:51 | [paradiso-audio](https://crates.io/crates/paradiso-audio) | 0.1.0-alpha.2 | 0 | Sound devices for Paradiso: plays and captures AES67 audio with cpal. |
+| 2026-12-13 03:16:58 | [viso-video](https://crates.io/crates/viso-video) | 0.1.0 | 0 | Frame-accurate video decode and encode for Viso apps, through each platform's h… |
 
 ## Data source
 
