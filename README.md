@@ -8,63 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 09:18 UTC
+## Latest list — 2026-12-13 10:19 UTC
 
-New crates published between 2026-12-13 08:20 UTC and 2026-12-13 09:18 UTC.
+New crates published between 2026-12-13 09:18 UTC and 2026-12-13 10:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-13T09-18-31-555934Z.csv)
+[Full CSV](data/new-crates-2026-12-13T10-19-26-930367Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-13 08:22:39 | [outsy-model](https://crates.io/crates/outsy-model) | 0.1.0 | 0 | Shared identifiers, signed policy document and stable error codes for Outsy |
-| 2026-12-13 08:22:56 | [starstash](https://crates.io/crates/starstash) | 0.2.1 | 0 | Park idle values in a snapshot store to free their memory, then rehydrate them… |
-| 2026-12-13 08:23:02 | [starwatch](https://crates.io/crates/starwatch) | 0.2.1 | 0 | Wait for child-process exit with kqueue on macOS/BSD, WaitForMultipleObjects on… |
-| 2026-12-13 08:23:40 | [outsy-trust](https://crates.io/crates/outsy-trust) | 0.1.0 | 0 | Device identity, tenant CA, policy signatures and invites for Outsy |
-| 2026-12-13 08:24:23 | [outsy-policy](https://crates.io/crates/outsy-policy) | 0.1.0 | 0 | Policy validation, compilation and authorization decisions for Outsy |
-| 2026-12-13 08:25:22 | [outsy-transport](https://crates.io/crates/outsy-transport) | 0.1.0 | 0 | Hybrid post-quantum QUIC datagram transport (X25519MLKEM768) for Outsy |
-| 2026-12-13 08:25:32 | [eqn-poly](https://crates.io/crates/eqn-poly) | 0.1.0 | 0 | Polynomial rings for eqn: arithmetic, gcd, resultants, factorization over Z, Q… |
-| 2026-12-13 08:26:03 | [outsy-discovery](https://crates.io/crates/outsy-discovery) | 0.1.0 | 0 | Site-qualified scoped DNS and service discovery for Outsy |
-| 2026-12-13 08:26:19 | [outsy-net](https://crates.io/crates/outsy-net) | 0.1.0 | 0 | Per-packet enforcement engine, alias translation and flow tracking for Outsy |
-| 2026-12-13 08:28:36 | [astra-skill](https://crates.io/crates/astra-skill) | 0.1.0 | 0 | Skill capability package protocol for the astra agent runtime: SKILL.md main en… |
-| 2026-12-13 08:30:23 | [itor](https://crates.io/crates/itor) | 0.0.1 | 0 | itor by Clavitor: a coding agent harness. First release coming. |
-| 2026-12-13 08:34:55 | [outsy-platform](https://crates.io/crates/outsy-platform) | 0.1.0 | 0 | Typed host-networking plan and idempotent Linux applier (routes, nftables, TUN)… |
-| 2026-12-13 08:35:45 | [eqn-diffgeom](https://crates.io/crates/eqn-diffgeom) | 0.1.0 | 0 | Experimental: manifolds, charts, differential forms and the exterior derivative… |
-| 2026-12-13 08:38:27 | [nsh-flow](https://crates.io/crates/nsh-flow) | 0.1.0 | 0 | A flow/graph canvas library for NSH apps: one Rust implementation for TSX and R… |
-| 2026-12-13 08:39:33 | [astra-permission](https://crates.io/crates/astra-permission) | 0.1.0 | 0 | Permission layer for the astra agent runtime: static policy decisions, host app… |
-| 2026-12-13 08:39:34 | [agy-session-selector](https://crates.io/crates/agy-session-selector) | 0.1.0 | 0 | TUI utilities for indexing, selecting, and replaying local Antigravity CLI (agy… |
-| 2026-12-13 08:44:27 | [outsy-helper](https://crates.io/crates/outsy-helper) | 0.1.0 | 0 | Narrow privileged helper that applies Outsy host-networking plans on Linux |
-| 2026-12-13 08:45:52 | [eqn](https://crates.io/crates/eqn) | 0.1.0 | 0 | Computer algebra with algebraic structures as types: exact arithmetic, polynomi… |
-| 2026-12-13 08:46:03 | [rust-cassandra-connector](https://crates.io/crates/rust-cassandra-connector) | 0.1.1 | 0 | Rust client for Lite-Invest Cassandra (Prop) trading API: REST + SignalR WebSoc… |
-| 2026-12-13 08:46:27 | [libjs-sys](https://crates.io/crates/libjs-sys) | 0.1.0 | 0 | Static native dependencies for Ladybird's Rust LibJS API |
-| 2026-12-13 08:47:55 | [cotter-client](https://crates.io/crates/cotter-client) | 0.1.0-alpha.1 | 0 | Client half of a cotter application: attach, detach, reattach, and request disp… |
-| 2026-12-13 08:48:01 | [cotter-core](https://crates.io/crates/cotter-core) | 0.1.0-alpha.1 | 0 | Runtime-agnostic session vocabulary shared by the server and client halves of a… |
-| 2026-12-13 08:48:09 | [cotter-server](https://crates.io/crates/cotter-server) | 0.1.0-alpha.1 | 0 | Server half of a cotter application: listening transport, session registry, ses… |
-| 2026-12-13 08:48:09 | [zwc-config](https://crates.io/crates/zwc-config) | 0.2.0 | 0 | Configuration management for ZWC framework with TOML support |
-| 2026-12-13 08:49:10 | [zwc-database](https://crates.io/crates/zwc-database) | 0.2.0 | 0 | Type-safe database abstraction layer with SQLite, PostgreSQL, and MySQL support |
-| 2026-12-13 08:49:40 | [zwc-auth](https://crates.io/crates/zwc-auth) | 0.2.0 | 0 | Session-based authentication system with in-memory storage and cookie management |
-| 2026-12-13 08:49:46 | [diffcheck](https://crates.io/crates/diffcheck) | 0.0.1 | 0 | Universal multi-party differential, metamorphic, and reference-model verificati… |
-| 2026-12-13 08:50:08 | [zwc-templates](https://crates.io/crates/zwc-templates) | 0.2.0 | 0 | Template engine integration for ZWC with Handlebars support |
-| 2026-12-13 08:50:32 | [zwc-middleware](https://crates.io/crates/zwc-middleware) | 0.2.0 | 0 | Production-ready middleware stack for Axum-based applications |
-| 2026-12-13 08:50:33 | [astra-generation](https://crates.io/crates/astra-generation) | 0.1.0 | 0 | Image and video generation protocol for the astra agent runtime: typed requests… |
-| 2026-12-13 08:51:26 | [bald-layout-assign-section-order](https://crates.io/crates/bald-layout-assign-section-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 08:54:11 | [outsy-node](https://crates.io/crates/outsy-node) | 0.1.0 | 0 | Node configuration, durable state and local IPC protocol for Outsy |
-| 2026-12-13 08:55:52 | [rbump](https://crates.io/crates/rbump) | 0.1.5 | 0 | 企业级版本管理工具（独立 Rust 实现），支持单包和 monorepo 场景 |
-| 2026-12-13 08:56:27 | [bald-balanced-order](https://crates.io/crates/bald-balanced-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 08:58:21 | [cotter](https://crates.io/crates/cotter) | 0.1.0-alpha.1 | 0 | Framework for terminal applications split into a long-lived local server and at… |
-| 2026-12-13 08:58:52 | [inlinecc](https://crates.io/crates/inlinecc) | 0.1.0 | 0 | Runtime C code generation with seamless Rust interoperability and no external t… |
-| 2026-12-13 08:59:08 | [bald-layout-assign-symbols](https://crates.io/crates/bald-layout-assign-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 08:59:17 | [bald-layout-bin-chunks](https://crates.io/crates/bald-layout-bin-chunks) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:00:31 | [small-mrz-rs](https://crates.io/crates/small-mrz-rs) | 0.1.0 | 0 | Lightweight CPU-first MRZ (TD1/TD2/TD3) detection, CRNN+CTC recognition, and IC… |
-| 2026-12-13 09:01:33 | [astra-task](https://crates.io/crates/astra-task) | 0.1.0 | 0 | Unified async task runtime for Astra: bounded task lifecycle across backends (l… |
-| 2026-12-13 09:01:41 | [bald-output-dyn-symbols](https://crates.io/crates/bald-output-dyn-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:01:51 | [zwc-extensions](https://crates.io/crates/zwc-extensions) | 0.2.0 | 0 | Plugin system and extension framework for ZWC applications |
-| 2026-12-13 09:05:01 | [outsy](https://crates.io/crates/outsy) | 0.1.0 | 0 | Reach one device on another network, not the whole network. Self-hosted, with a… |
-| 2026-12-13 09:06:32 | [astra-tools](https://crates.io/crates/astra-tools) | 0.1.0 | 0 | Tool system for the astra agent runtime: AgentTool trait, registry, tool contex… |
-| 2026-12-13 09:09:24 | [zwc-server](https://crates.io/crates/zwc-server) | 0.2.0 | 0 | High-performance HTTP server with WebSocket support and health monitoring |
-| 2026-12-13 09:10:27 | [bald-input-parse-object-only](https://crates.io/crates/bald-input-parse-object-only) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-13 09:15:24 | [outsy-control](https://crates.io/crates/outsy-control) | 0.1.0 | 0 | Self-hosted Outsy coordinator: invite enrollment and policy delivery |
-| 2026-12-13 09:17:41 | [eay-codemap](https://crates.io/crates/eay-codemap) | 0.18.0 | 0 | Multi-language symbol and import extractor for Project Cortex |
-| 2026-12-13 09:17:46 | [astra-mcp](https://crates.io/crates/astra-mcp) | 0.1.0 | 0 | MCP capability provider for Astra: connect external MCP servers and adapt their… |
+| 2026-12-13 09:18:44 | [eay-gateway-core](https://crates.io/crates/eay-gateway-core) | 0.18.0 | 0 | Provider routing, accounts, translators and storage behind eay-gateway |
+| 2026-12-13 09:19:12 | [shbtc-common](https://crates.io/crates/shbtc-common) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: family-agnostic code shared by the paper implementation and i… |
+| 2026-12-13 09:19:13 | [shbtc-halo2-proofs](https://crates.io/crates/shbtc-halo2-proofs) | 0.1.0-pre.1 | 0 | halo2_proofs 0.3.5 with read-only accessors made public and an earlier proof's… |
+| 2026-12-13 09:19:14 | [shbtc-primitives](https://crates.io/crates/shbtc-primitives) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: field, curve, Poseidon and encoding primitives |
+| 2026-12-13 09:19:18 | [shbtc-core](https://crates.io/crates/shbtc-core) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: keys, addresses, notes, envelopes and the note tree |
+| 2026-12-13 09:19:19 | [shbtc-halo2-gadgets](https://crates.io/crates/shbtc-halo2-gadgets) | 0.1.0-pre.1 | 0 | halo2_gadgets 0.5.0 unchanged but for its halo2_proofs, which is shbtc-halo2-pr… |
+| 2026-12-13 09:19:36 | [matchalatte-laravel](https://crates.io/crates/matchalatte-laravel) | 0.1.0 | 0 | Cafe backend orchestration that wires every package into usable use cases. |
+| 2026-12-13 09:20:05 | [zwc-sdk](https://crates.io/crates/zwc-sdk) | 0.2.0 | 0 | High-level SDK for building ZWC applications with minimal boilerplate |
+| 2026-12-13 09:20:10 | [eay-gateway](https://crates.io/crates/eay-gateway) | 0.18.0 | 0 | Local OpenAI-compatible AI gateway: one endpoint for your AI subscriptions and… |
+| 2026-12-13 09:20:15 | [bald-input-largest-first](https://crates.io/crates/bald-input-largest-first) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 09:23:55 | [schnorr448-ffi](https://crates.io/crates/schnorr448-ffi) | 0.1.0 | 0 | Raw Rust FFI bindings for libschnorr448 and libdecaf448. |
+| 2026-12-13 09:24:03 | [schnorr448](https://crates.io/crates/schnorr448) | 0.1.0 | 0 | Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation,… |
+| 2026-12-13 09:25:26 | [outsy-relay](https://crates.io/crates/outsy-relay) | 0.1.0 | 0 | Self-hosted Outsy relay forwarding opaque encrypted datagrams |
+| 2026-12-13 09:28:47 | [astra-runtime](https://crates.io/crates/astra-runtime) | 0.1.0 | 0 | Core runtime of the astra agent: agent loop (run), long-lived session (thread)… |
+| 2026-12-13 09:29:40 | [zwc](https://crates.io/crates/zwc) | 0.2.0 | 0 | Batteries-included web framework for Rust |
+| 2026-12-13 09:30:24 | [bald-layout-assign-finish](https://crates.io/crates/bald-layout-assign-finish) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 09:31:48 | [const-args](https://crates.io/crates/const-args) | 0.0.1 | 0 | A no_std, allocation-free argument parser with static argument specifications |
+| 2026-12-13 09:32:50 | [sinqtt](https://crates.io/crates/sinqtt) | 1.2.0 | 0 | MQTT to InfluxDB v3 bridge with flexible JSONPath transformation |
+| 2026-12-13 09:33:18 | [outsyd](https://crates.io/crates/outsyd) | 0.1.0 | 0 | Unprivileged Outsy node daemon: sessions, enforcement, scoped DNS |
+| 2026-12-13 09:38:58 | [laravel-wechat](https://crates.io/crates/laravel-wechat) | 0.1.0 | 0 | WeChat integration for Laravel Rust: Official Account and Mini Program APIs, wi… |
+| 2026-12-13 09:40:12 | [shbtc-circuit](https://crates.io/crates/shbtc-circuit) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: the transfer relation as R1CS and its Groth16 proofs |
+| 2026-12-13 09:40:13 | [shbtc-halo2-primitives](https://crates.io/crates/shbtc-halo2-primitives) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the Pasta field, Pallas curve, Poseidon and encodin… |
+| 2026-12-13 09:40:45 | [zwc-cli](https://crates.io/crates/zwc-cli) | 0.2.2 | 0 | Command-line interface library for ZWC framework |
+| 2026-12-13 09:42:20 | [bald-link-lto-fat](https://crates.io/crates/bald-link-lto-fat) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 09:45:50 | [hotstage](https://crates.io/crates/hotstage) | 0.0.1 | 0 | Run GitHub Actions workflows locally with high fidelity. Early development. |
+| 2026-12-13 09:46:30 | [shbtc-ceremony](https://crates.io/crates/shbtc-ceremony) | 0.1.0-pre.1 | 0 | Shielded Bitcoin: multi-party Groth16 parameter generation (powers of tau and c… |
+| 2026-12-13 09:49:17 | [xml-sec-xades](https://crates.io/crates/xml-sec-xades) | 0.1.0 | 0 | Validate, create, augment and renew XAdES baseline signatures with xml-sec |
+| 2026-12-13 09:50:08 | [bald-pe-driver-inputs](https://crates.io/crates/bald-pe-driver-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 09:50:29 | [zurix](https://crates.io/crates/zurix) | 0.2.3 | 0 | CLI tool for ZWC framework - project scaffolding and development workflow |
+| 2026-12-13 09:52:02 | [rudof_rl](https://crates.io/crates/rudof_rl) | 0.3.49 | 0 | SPARQL 1.2 RL (SPARQL Rule Language) parser and inference engine for rudof |
+| 2026-12-13 09:56:30 | [shbtc-halo2-core](https://crates.io/crates/shbtc-halo2-core) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: keys, addresses, notes, encryption, leaves, nullifi… |
+| 2026-12-13 10:00:08 | [bald-pe-driver-search](https://crates.io/crates/bald-pe-driver-search) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 10:02:27 | [manfil-prebuilt](https://crates.io/crates/manfil-prebuilt) | 0.1.0 | 0 | Used to place the pre-built assets of manfil (https://github.com/takebox/manfil… |
+| 2026-12-13 10:05:25 | [rsalloc-core](https://crates.io/crates/rsalloc-core) | 0.1.0 | 0 | Implementation crate for the Rust port of mimalloc v3.7.2. Use rsalloc for the… |
+| 2026-12-13 10:05:28 | [rsalloc](https://crates.io/crates/rsalloc) | 0.1.0 | 0 | A Rust port of mimalloc v3.7.2 with a global allocator, thread-owned heaps and… |
+| 2026-12-13 10:06:30 | [shbtc-halo2-circuit](https://crates.io/crates/shbtc-halo2-circuit) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: the transfer relation in Halo 2 over Pasta (docs/PR… |
+| 2026-12-13 10:10:23 | [bald-elf-replace-resolve-kept](https://crates.io/crates/bald-elf-replace-resolve-kept) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-13 10:16:36 | [shbtc-halo2-indexer](https://crates.io/crates/shbtc-halo2-indexer) | 0.1.0-pre.1 | 0 | Shielded Bitcoin variant A: deterministic replay of family-A envelopes from the… |
 
 ## Data source
 

@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T09:18:44.122615Z,eay-gateway-core,0.18.0,0,0,https://github.com/Eay-Core/eay-core,"Provider routing, accounts, translators and storage behind eay-gateway"
+2026-12-13T09:19:12.795701Z,shbtc-common,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin: family-agnostic code shared by the paper implementation and its variants (chain sources, carriers, publication, funding, HTLC, fee authorizations, HTTP, file encryption)"
+2026-12-13T09:19:13.756078Z,shbtc-halo2-proofs,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"halo2_proofs 0.3.5 with read-only accessors made public and an earlier proof's claim opened inside a later proof, for shielded-bitcoin's variant A (CHANGES.md); the library is still halo2_proofs"
+2026-12-13T09:19:14.854012Z,shbtc-primitives,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin: field, curve, Poseidon and encoding primitives"
+2026-12-13T09:19:18.240743Z,shbtc-core,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin: keys, addresses, notes, envelopes and the note tree"
+2026-12-13T09:19:19.594309Z,shbtc-halo2-gadgets,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"halo2_gadgets 0.5.0 unchanged but for its halo2_proofs, which is shbtc-halo2-proofs (shielded-bitcoin's); the library is still halo2_gadgets"
+2026-12-13T09:19:36.452246Z,matchalatte-laravel,0.1.0,0,0,https://github.com/sarvamel/matchalatte-laravel-rust,Cafe backend orchestration that wires every package into usable use cases.
+2026-12-13T09:20:05.775306Z,zwc-sdk,0.2.0,0,0,,High-level SDK for building ZWC applications with minimal boilerplate
+2026-12-13T09:20:10.048293Z,eay-gateway,0.18.0,0,0,https://github.com/Eay-Core/eay-core,Local OpenAI-compatible AI gateway: one endpoint for your AI subscriptions and API keys
+2026-12-13T09:20:15.461161Z,bald-input-largest-first,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:23:55.085763Z,schnorr448-ffi,0.1.0,0,0,https://github.com/BP-WG/schnorr448,Raw Rust FFI bindings for libschnorr448 and libdecaf448.
+2026-12-13T09:24:03.316796Z,schnorr448,0.1.0,0,0,https://github.com/BP-WG/schnorr448,"Hedged deterministic SHA-256 Schnorr signatures, HMAC-SHA256 BIP-32 derivation, and MuSig2* (BIP-0327) multi-signatures over Decaf448 (RFC 9496)."
+2026-12-13T09:25:26.878555Z,outsy-relay,0.1.0,0,0,https://github.com/nky001/outsy,Self-hosted Outsy relay forwarding opaque encrypted datagrams
+2026-12-13T09:28:47.996938Z,astra-runtime,0.1.0,0,0,https://github.com/astra-praxis/astra-core,"Core runtime of the astra agent: agent loop (run), long-lived session (thread) and re-exports of the layer crates"
+2026-12-13T09:29:40.183996Z,zwc,0.2.0,0,0,,Batteries-included web framework for Rust
+2026-12-13T09:30:24.138367Z,bald-layout-assign-finish,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:31:48.550227Z,const-args,0.0.1,0,0,https://github.com/ypsitau/const-args,"A no_std, allocation-free argument parser with static argument specifications"
+2026-12-13T09:32:50.623298Z,sinqtt,1.2.0,0,0,https://github.com/hardwario/sinqtt,MQTT to InfluxDB v3 bridge with flexible JSONPath transformation
+2026-12-13T09:33:18.54183Z,outsyd,0.1.0,0,0,https://github.com/nky001/outsy,"Unprivileged Outsy node daemon: sessions, enforcement, scoped DNS"
+2026-12-13T09:38:58.525098Z,laravel-wechat,0.1.0,0,0,https://github.com/vochina/laravel-wechat,"WeChat integration for Laravel Rust: Official Account and Mini Program APIs, with Laravel-style configuration, routing and token caching."
+2026-12-13T09:40:12.695022Z,shbtc-circuit,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin: the transfer relation as R1CS and its Groth16 proofs
+2026-12-13T09:40:13.493089Z,shbtc-halo2-primitives,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin variant A: the Pasta field, Pallas curve, Poseidon and encodings of docs/PROFILE-A.md"
+2026-12-13T09:40:45.695079Z,zwc-cli,0.2.2,0,0,,Command-line interface library for ZWC framework
+2026-12-13T09:42:20.901379Z,bald-link-lto-fat,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:45:50.220089Z,hotstage,0.0.1,0,0,https://github.com/hotstage/hotstage,Run GitHub Actions workflows locally with high fidelity. Early development.
+2026-12-13T09:46:30.167639Z,shbtc-ceremony,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin: multi-party Groth16 parameter generation (powers of tau and circuit-specific phase)
+2026-12-13T09:49:17.950952Z,xml-sec-xades,0.1.0,0,0,https://github.com/structured-world/xml-sec,"Validate, create, augment and renew XAdES baseline signatures with xml-sec"
+2026-12-13T09:50:08.645391Z,bald-pe-driver-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T09:50:29.71723Z,zurix,0.2.3,0,0,,CLI tool for ZWC framework - project scaffolding and development workflow
+2026-12-13T09:52:02.518686Z,rudof_rl,0.3.49,0,0,https://github.com/rudof-project/rudof,SPARQL 1.2 RL (SPARQL Rule Language) parser and inference engine for rudof
+2026-12-13T09:56:30.559824Z,shbtc-halo2-core,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,"Shielded Bitcoin variant A: keys, addresses, notes, encryption, leaves, nullifiers, envelope codec and the note tree of docs/PROFILE-A.md"
+2026-12-13T10:00:08.189828Z,bald-pe-driver-search,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T10:02:27.818094Z,manfil-prebuilt,0.1.0,0,0,https://github.com/takebox/prebuilt,Used to place the pre-built assets of manfil (https://github.com/takebox/manfil).
+2026-12-13T10:05:25.116799Z,rsalloc-core,0.1.0,0,0,https://github.com/wallix/rsalloc,Implementation crate for the Rust port of mimalloc v3.7.2. Use rsalloc for the safe Rust API.
+2026-12-13T10:05:28.666423Z,rsalloc,0.1.0,0,0,https://github.com/wallix/rsalloc,"A Rust port of mimalloc v3.7.2 with a global allocator, thread-owned heaps and optional Allocator trait support."
+2026-12-13T10:06:30.964683Z,shbtc-halo2-circuit,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin variant A: the transfer relation in Halo 2 over Pasta (docs/PROFILE-A.md §8)
+2026-12-13T10:10:23.541164Z,bald-elf-replace-resolve-kept,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T10:16:36.852113Z,shbtc-halo2-indexer,0.1.0-pre.1,0,0,https://github.com/77ph/shielded-bitcoin,Shielded Bitcoin variant A: deterministic replay of family-A envelopes from the Bitcoin chain (docs/PROFILE-A.md §9–§11)
