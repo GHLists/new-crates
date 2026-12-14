@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-13T23:25:12.369256Z,pled-harness-render,1.2.0,0,0,https://github.com/tridtsatx/pled,"Markdown to ratatui lines, grapheme wrapping, diff rendering, render cache"
+2026-12-13T23:27:14.889315Z,sandcastle-cli,0.1.2-dev,0,0,https://github.com/umum-ai/sandcastle,Throwaway staging environments for changes across several GitHub repositories
+2026-12-13T23:27:29.698141Z,leal,0.0.33,0,0,https://github.com/lealhq/leal-rust-sdk,Rust client for the Leal loyalty API.
+2026-12-13T23:27:33.745743Z,switchy_share_relay,0.6.0,0,0,https://github.com/MoosicBox/MoosicBox,"A public relay for links to apps on machines that dial it, from your own code"
+2026-12-13T23:35:09.297595Z,pled-harness-remote,1.2.0,0,0,https://github.com/tridtsatx/pled,"Remote control: end-to-end encrypted (Noise) device sessions through a relay, pairing, host and device sides"
+2026-12-13T23:40:06.125943Z,nanocode-djs-libm,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The math functions djs-core uses: libm 0.2.16 (D3174), pow from musl, and V8's fdlibm (src/base/ieee754.cc) for exp, log, trig, hyperbolic, cbrt, atan2 and hypot so Math rounds as V8 does."
+2026-12-13T23:40:20.961252Z,nanocode-sys,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The one Nanocode crate with unsafe code: owned atomic pointers, a lock-free Arc swap, fixed-capacity inline vectors and system calls"
+2026-12-13T23:40:43.616752Z,nanocode-types-core,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Shared SDK values and event wire contracts independent of event channels
+2026-12-13T23:40:59.852501Z,nanocode-tool-contracts,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Shared tool invocation traits, contexts and errors without schema derivation or macros"
+2026-12-13T23:41:13.594315Z,nanocode-agent-types,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Agent model, usage and error values independent of agent lifecycle and event channels"
+2026-12-13T23:41:14.053948Z,bloom-fs,1.0.0,0,0,https://github.com/Bloom-FS/bloom,"The Bloom client: the `bloom` command (mount a branchable network file system through FUSE, branch, commit, merge) and its gRPC client library."
+2026-12-13T23:45:09.297078Z,pled-harness-update,1.2.0,0,0,https://github.com/tridtsatx/pled,"Release detection and self-update for pled-harness: listing, 24 h gate, verified atomic binary replacement"
+2026-12-13T23:47:16.442377Z,pb-mapper-desktop-activity,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"Short-lived, content-free agent activity for shared pb-mapper desktops"
+2026-12-13T23:47:26.632763Z,pb-mapper-desktop-cursors,0.20.0,0,0,https://github.com/acking-you/pb-mapper,A transparent operator cursor layer for pb-mapper desktop and computer SDKs
+2026-12-13T23:47:34.327487Z,pb-mapper-desktop-operators,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"Device control limits, participant pointers and input coordination for pb-mapper"
+2026-12-13T23:47:40.346702Z,pb-mapper-desktop-access,0.20.0,0,0,https://github.com/acking-you/pb-mapper,Host-issued viewing and control grants shared by desktop and computer use
+2026-12-13T23:47:48.491769Z,pb-mapper-desktop-still,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"Bounded, on-demand screen capture for pb-mapper's desktop host"
+2026-12-13T23:48:04.719167Z,nanocode-digest,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"SHA-1, SHA-2, BLAKE3 and XXH64 digests"
+2026-12-13T23:51:15.601526Z,bald-macho-incremental-fits,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-13T23:55:10.168129Z,pled-harness-plugin,1.2.0,0,0,https://github.com/tridtsatx/pled,pled-harness: plugin host (Lua and WASM) for the pled-harness coding agent
+2026-12-13T23:57:07.283724Z,nanocode-io,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Async read, write, buffered read and seek traits, their extension futures and copy utilities"
+2026-12-13T23:57:38.555854Z,starlight-editor,0.1.2,0,0,https://github.com/xgabrielmartin/starlighteditor,"A mature intuitive terminal text editor built in rust + ratatui that aims to be somewhere between nano and vim, full mouse support, menus, animated starry backgrounds and 900 themes."
+2026-12-13T23:57:49.313053Z,matrix-editor,0.1.0,0,0,https://github.com/xgabrielmartin/matrixeditor,"A mature intuitive terminal text editor built in rust + ratatui that aims to be somewhere between nano and vim, full mouse support, menus, a digital rain background and 900 themes."
+2026-12-13T23:58:55.749062Z,portos,0.1.0,0,0,https://github.com/portpowered/portos-rs,"Port OS REST client: generated models, operations and capability messages, with retries, auth and pagination."
+2026-12-13T23:59:01.470724Z,pb-mapper-computer-proto,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"What pb-mapper's computer-use host and agent say to each other: requests, replies, key chords, geometry and the pbc1 invitation; no I/O"
+2026-12-14T00:05:07.973211Z,pled-harness-vcs,1.2.0,0,0,https://github.com/tridtsatx/pled,"Read-only git history for the VCS submenu: log parsing, lane layout, commit show/diff via the exec layer"
+2026-12-14T00:06:03.707657Z,day-piece-gpu-surface,0.0.1,0,0,https://github.com/daybrite/day-piece-gpu-surface,"Part of Day, which builds native apps from one Rust codebase. This placeholder holds the name until the first release."
+2026-12-14T00:06:05.853622Z,day-piece-gpu-surface-wgpu,0.0.1,0,0,https://github.com/daybrite/day-piece-gpu-surface,"Part of Day, which builds native apps from one Rust codebase. This placeholder holds the name until the first release."
+2026-12-14T00:07:24.285496Z,nanocode-executor,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Nanocode's runtime: a task executor, a reactor over epoll and kqueue, timers, a blocking pool, and nonblocking sockets that work under any executor"
+2026-12-14T00:09:17.294482Z,pb-mapper-computer-backend,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"The seam between pb-mapper's computer-use host and an OS: the native backend trait, what it reports, and screenshot sizing"
+2026-12-14T00:11:51.296118Z,norte-types,0.1.0,0,0,https://github.com/JeanVydes/Norte,Shared types for Norte model capabilities and wire deviations
+2026-12-14T00:13:47.847326Z,norte-mistral,0.1.0,0,0,https://github.com/JeanVydes/Norte,"Native file jobs, classification and moderation on Mistral-compatible wires"
+2026-12-14T00:13:59.341672Z,norte-otel,0.1.0,0,0,https://github.com/JeanVydes/Norte,Optional OpenTelemetry instrumentation for Norte: GenAI and HTTP spans and metrics over the existing ports
+2026-12-14T00:14:08.239921Z,sentisense,0.1.0,0,0,https://github.com/SentiSenseApp/sentisense-rust,"Official Rust SDK for the SentiSense market intelligence API: stock sentiment, insider and congressional trades, 13F holdings, options, analyst ratings and earnings."
+2026-12-14T00:15:00.541088Z,norte-voyage,0.1.0,0,0,https://github.com/JeanVydes/Norte,Voyage-compatible reranking and native file batches
+2026-12-14T00:15:09.501932Z,pled-harness-telemetry,1.2.0,0,0,https://github.com/tridtsatx/pled,"Opt-in anonymous telemetry for the pled-harness daemon: counters, the report, the sender and the crash hook"
+2026-12-14T00:17:40.430222Z,norte-bedrock,0.1.0,0,0,https://github.com/JeanVydes/Norte,"Amazon Bedrock client: Converse and ConverseStream with AWS EventStream framing, SigV4 and reasoning continuity"
+2026-12-14T00:17:43.598136Z,nanocode-platform,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Rust host interfaces for portable Nanocode execution
+2026-12-14T00:17:50.061957Z,norte-elevenlabs,0.1.0,0,0,https://github.com/JeanVydes/Norte,Native sound effects and music generation over Norte HTTP
+2026-12-14T00:18:01.114127Z,arb-build,0.0.0,0,0,https://github.com/shenghaiyang/arb-rs,Generate Rust code from ARB (Application Resource Bundle) localization files.
+2026-12-14T00:19:33.232845Z,pb-mapper-computer-shell,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"The work side of pb-mapper's computer-use host: commands, background jobs and files, each command's processes killed whole"
