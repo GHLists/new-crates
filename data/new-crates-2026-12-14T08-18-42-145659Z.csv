@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T07:20:25.334815Z,magpiedb-tantivy,0.2.0,0,0,https://github.com/magpiedb/magpie,Tantivy 0.27.0 with the small changes that Magpie needs. For Magpie only: use the crate `tantivy` for your own work.
+2026-12-14T07:20:59.962802Z,moa_rt_ldr_macros,0.10.0,0,0,https://gitee.com/smoana/moana,moana 启动加载器运行时过程宏
+2026-12-14T07:21:34.647971Z,moa_cpucap,0.10.0,0,0,https://gitee.com/smoana/moana,Moana 镜像的 CPU 能力配置
+2026-12-14T07:21:51.602018Z,moa_boot,0.10.0,0,0,https://gitee.com/smoana/moana,Moana 共享启动类型与交接协议
+2026-12-14T07:22:01.838333Z,moalinker_ldr,0.10.0,0,0,https://gitee.com/smoana/moana,Moana 裸机加载器 ELF 链接支持
+2026-12-14T07:22:18.195371Z,moana_ldr,0.10.0,0,0,https://gitee.com/smoana/moana,moana 启动加载器
+2026-12-14T07:24:54.00078Z,colorful-projection,0.4.2,0,0,https://github.com/flyingrobots/colorful-language,"The single build_document front door: parse, annotate, and classify a colorful-core producer's output into the canonical colorful.syntax/v1 DocumentAnalysis."
+2026-12-14T07:26:12.337116Z,moatargets,0.10.0,0,0,https://gitee.com/smoana/moana,Moana 部署目标目录、配置校验与构建计划
+2026-12-14T07:27:06.70521Z,mf2-rs,1.0.0,0,0,https://github.com/brentlapierre/mf2-rs,"A parser and formatter for Unicode MessageFormat 2, with numbers, currencies, dates and plural rules from ICU4X"
+2026-12-14T07:30:11.770742Z,noseyparker-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T07:30:21.759572Z,liquidation-ffi,0.6.0,0,0,https://github.com/joaquinbejar/liquidation-rs,Stable C11 ABI (0.1) bindings for liquidation-core and liquidation-backstop
+2026-12-14T07:30:54.840743Z,risk-ffi,0.6.0,0,0,https://github.com/joaquinbejar/risk-rs,Stable C11 ABI (0.1) bindings for risk-core deterministic integer risk engine
+2026-12-14T07:32:09.774069Z,hibira-laravel-rust,0.1.0-preview.1,0,0,https://github.com/hibira-io/laravel-rust,"Hibira for Laravel Rust (Preview): chat stored in your own database, with Hibira carrying only realtime hints"
+2026-12-14T07:36:14.194881Z,moaqemu,0.10.0,0,0,https://gitee.com/smoana/moana,Moana 目标的 QEMU 运行配置与参数生成
+2026-12-14T07:40:10.934453Z,ntucool,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T07:41:52.293998Z,island-core,0.2.0,0,0,,"Geometry, the open/closed state machine and spring animations for a Dynamic-Island-style overlay."
+2026-12-14T07:42:01.956873Z,island-win,0.2.0,0,0,,"A Dynamic-Island-style overlay for Windows 11, drawn by the Windows compositor."
+2026-12-14T07:45:12.311249Z,bald-layout-bin-ordering,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T07:45:26.638077Z,bald-layout-script-walk,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T07:46:11.671503Z,moaterm,0.10.0,0,0,https://gitee.com/smoana/moana,宿主工具共用的终端展示与子进程执行
+2026-12-14T07:47:31.801304Z,pcapkit,0.1.0,0,0,https://github.com/b1tninja-labs/pcapkit,"Sans-I/O reader and writer for pcap and pcapng capture files, with hostile-input-safe IPv4, IPv6, UDP and TCP decoding."
+2026-12-14T07:47:45.532719Z,pcapkit-cli,0.1.0,0,0,https://github.com/b1tninja-labs/pcapkit,"Command-line tool to inspect, list and convert pcap and pcapng capture files."
+2026-12-14T07:50:10.620446Z,opensrc-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T07:52:15.376461Z,foundation_ext4_view,1.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Read ext4 filesystems with signed inode timestamps
+2026-12-14T07:55:23.271848Z,foundation_diskimage,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Build Linux disk images from ordered archive layers
+2026-12-14T07:56:18.724067Z,ryft-kernels,0.0.1,0,0,https://github.com/eaplatanios/ryft,"Portable kernel authoring, verification, and interpretation for Ryft."
+2026-12-14T07:56:21.105834Z,ryft-xla,0.0.1,0,0,https://github.com/eaplatanios/ryft,XLA backend for the Ryft library.
+2026-12-14T07:57:12.601254Z,bald-reloc-scan-dispatch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:00:10.759879Z,otree,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T08:06:05.291906Z,pc-mcp-metal,1.2.0,0,0,https://github.com/IRedDragonICY/pc-mcp,"Isolated bare-metal Linux epoll/eventfd reactor, AVX2 simdjson scanner, openat2 SafeDir, and mmap kernels for pc-mcp"
+2026-12-14T08:06:22.357026Z,pc-mcp-core,1.2.0,0,0,https://github.com/IRedDragonICY/pc-mcp,"Zero-runtime HTTP/1.1 server, config, zero-trust policy, atomic JSON state store, and live audit logger for pc-mcp"
+2026-12-14T08:06:40.855615Z,pc-mcp-auth,1.2.0,0,0,https://github.com/IRedDragonICY/pc-mcp,"OAuth 2.1, PKCE S256, Dynamic Client Registration, 2-minute pairing codes, bearer cache, and Fail2Ban for pc-mcp"
+2026-12-14T08:06:58.026233Z,pc-mcp-workspace,1.2.0,0,0,https://github.com/IRedDragonICY/pc-mcp,"Zero-trust confined workspace filesystem, secret guard, AVX2 trigram search, batch replace, and patching for pc-mcp"
+2026-12-14T08:07:15.460181Z,pc-mcp-exec,1.2.0,0,0,https://github.com/IRedDragonICY/pc-mcp,"Zero-trust command execution, hardened git wrapper, Python runner, and bounded background job registry for pc-mcp"
+2026-12-14T08:10:11.316156Z,oxicloud,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T08:10:26.274136Z,rat38,0.1.1,0,0,https://github.com/dsr2812/balanced38-rat38,Wide exact rationals over native balanced base-38 integers.
+2026-12-14T08:10:31.474348Z,gpui-el,0.1.0,0,0,https://github.com/aidyou/gpui-el,Native Rust GPUI components inspired by Element Plus and adapted for desktop use
+2026-12-14T08:14:08.595838Z,bald-layout-assign-symtab-extras,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:14:21.363563Z,bald-layout-assign-values,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:14:29.093457Z,bald-layout-local-value,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:16:13.274501Z,bald-layout-assign-locals,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:16:21.719172Z,openpaxos-types,0.1.0,0,0,https://github.com/jlon/OpenPaxos,"OpenPaxos public types, traits and quorum sets"
+2026-12-14T08:16:24.823366Z,bald-layout-assign-records,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:16:24.978179Z,openpaxos-engine,0.1.0,0,0,https://github.com/jlon/OpenPaxos,Zero-I/O pure Multi-Paxos decision engine for deterministic testing and simulation
+2026-12-14T08:16:26.041329Z,openpaxos-memstore,0.1.0,0,0,https://github.com/jlon/OpenPaxos,OpenPaxos in-memory reference LogStore and StateMachine. Copy this to start your own.
+2026-12-14T08:16:27.321821Z,openpaxos-walstore,0.1.0,0,0,https://github.com/jlon/OpenPaxos,OpenPaxos crash-safe persistent disk WAL LogStore with CRC32 framing and atomic compaction
+2026-12-14T08:16:31.507197Z,openpaxos-core,0.1.0,0,0,https://github.com/jlon/OpenPaxos,"OpenPaxos runtime: single-task event loop, IO workers, replication"
