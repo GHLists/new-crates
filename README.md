@@ -8,72 +8,84 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 09:20 UTC
+## Latest list — 2026-12-14 10:21 UTC
 
-New crates published between 2026-12-14 08:18 UTC and 2026-12-14 09:20 UTC.
+New crates published between 2026-12-14 09:20 UTC and 2026-12-14 10:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T09-20-50-815659Z.csv)
+[Full CSV](data/new-crates-2026-12-14T10-21-48-788971Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 08:20:02 | [bald-layout-bin-active-set](https://crates.io/crates/bald-layout-bin-active-set) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:20:10 | [oxwm](https://crates.io/crates/oxwm) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 08:21:15 | [pc-mcp-computer](https://crates.io/crates/pc-mcp-computer) | 1.2.0 | 0 | Linux Computer Use bridge: Wayland/X11 detection, zero-trust guards, AT-SPI2 UI… |
-| 2026-12-14 08:23:47 | [jev-review](https://crates.io/crates/jev-review) | 0.2.0 | 0 | Score a Markdown article with Jev (TypeSafe System One) in one API call |
-| 2026-12-14 08:27:11 | [rinx_pyconf](https://crates.io/crates/rinx_pyconf) | 0.2.0 | 0 | A static reader of the literal settings in a Python module, used by rinx for Sp… |
-| 2026-12-14 08:27:24 | [openpaxos-runtime](https://crates.io/crates/openpaxos-runtime) | 0.1.0 | 0 | OpenPaxos facade: one struct to start a node, write, read and change membership |
-| 2026-12-14 08:27:38 | [rinx_lsp](https://crates.io/crates/rinx_lsp) | 0.2.0 | 0 | The language server of rinx, served by `rinx lsp`. Internal to rinx; no stabili… |
-| 2026-12-14 08:28:43 | [bp-engine](https://crates.io/crates/bp-engine) | 0.1.0 | 0 | Belief propagation: binary and non-binary soft-decision message-passing decoder… |
-| 2026-12-14 08:30:11 | [peaclock](https://crates.io/crates/peaclock) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 08:30:21 | [bald-layout-bin-classify](https://crates.io/crates/bald-layout-bin-classify) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:37:16 | [openpaxos-multi](https://crates.io/crates/openpaxos-multi) | 0.1.0 | 0 | OpenPaxos Multi-Paxos-Group host: sharded pollers, cross-group WAL batching, mu… |
-| 2026-12-14 08:38:21 | [warpin-ai-platform-api](https://crates.io/crates/warpin-ai-platform-api) | 0.2.13 | 0 | Unified stateless AI platform API clients (OpenAI-compatible LLM, Alibaba Cloud… |
-| 2026-12-14 08:40:10 | [perforator](https://crates.io/crates/perforator) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 08:40:21 | [bald-output-content-gate](https://crates.io/crates/bald-output-content-gate) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:43:27 | [abri-core](https://crates.io/crates/abri-core) | 0.1.0 | 0 | Foundation of break-survivable cryptography: canonical encoding, labels, dual-c… |
-| 2026-12-14 08:43:29 | [abri-envelope](https://crates.io/crates/abri-envelope) | 0.1.0 | 0 | Weave, ratchet, cascade AEAD, record envelopes and stream sessions for break-su… |
-| 2026-12-14 08:43:30 | [abri-sig](https://crates.io/crates/abri-sig) | 0.1.0 | 0 | Signatures of break-survivable cryptography: ML-DSA, ECDSA P-384, SLH-DSA and o… |
-| 2026-12-14 08:43:31 | [abri-strands](https://crates.io/crates/abri-strands) | 0.1.0 | 0 | Key-establishment strands of break-survivable cryptography: ML-KEM with a twin… |
-| 2026-12-14 08:43:32 | [abri-canary](https://crates.io/crates/abri-canary) | 0.1.0 | 0 | Canaries of break-survivable cryptography: keyless curve and SLH-DSA keys, cros… |
-| 2026-12-14 08:47:05 | [openpaxos-testing](https://crates.io/crates/openpaxos-testing) | 0.1.0 | 0 | Reusable contract test suites and a deterministic simulator for OpenPaxos |
-| 2026-12-14 08:49:17 | [crate-seal](https://crates.io/crates/crate-seal) | 0.1.0 | 0 | Seal a directory into one password-protected binary file, then unseal it back. |
-| 2026-12-14 08:50:10 | [perry-typescript](https://crates.io/crates/perry-typescript) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 08:50:22 | [bald-elf-replace-transfer](https://crates.io/crates/bald-elf-replace-transfer) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:52:30 | [lamelle-jpeg](https://crates.io/crates/lamelle-jpeg) | 0.1.0 | 0 | Pure-Rust JPEG decoder, byte-exact with libjpeg-turbo, for whole-slide image ti… |
-| 2026-12-14 08:57:15 | [openpaxos](https://crates.io/crates/openpaxos) | 0.1.0 | 0 | OpenPaxos: a Paxos consensus toolkit. Bring your own storage, state machine and… |
-| 2026-12-14 08:58:56 | [buslet](https://crates.io/crates/buslet) | 0.5.2 | 0 | Local SQLite message and task bus for multiple coding-agent CLIs |
-| 2026-12-14 08:59:55 | [gnx-sdk](https://crates.io/crates/gnx-sdk) | 0.0.0 | 0 | Reserved for the gnx project: tools and libraries that make agents more effecti… |
-| 2026-12-14 09:00:10 | [bald-input-errors](https://crates.io/crates/bald-input-errors) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 09:00:11 | [pixcli](https://crates.io/crates/pixcli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 09:00:28 | [lamelle-zstd](https://crates.io/crates/lamelle-zstd) | 0.1.0 | 0 | Pure-Rust zstd decoder, byte-exact with libzstd, for whole-slide image tiles |
-| 2026-12-14 09:01:24 | [abri-kel](https://crates.io/crates/abri-kel) | 0.1.0 | 0 | Key event log of break-survivable cryptography: inception, delegation, primary… |
-| 2026-12-14 09:03:03 | [lamelle-jxr](https://crates.io/crates/lamelle-jxr) | 0.1.0 | 0 | Pure-Rust JPEG XR decoder for whole-slide image tiles, derived from jxr 0.5.3 |
-| 2026-12-14 09:05:48 | [axp-env-vm](https://crates.io/crates/axp-env-vm) | 0.8.0 | 0 | Shared host-side VM environment infrastructure for AXP (RFC 0008) |
-| 2026-12-14 09:05:53 | [axp-env-vz](https://crates.io/crates/axp-env-vz) | 0.8.0 | 0 | macOS Virtualization.framework (vz) execution environment provider for AXP (RFC… |
-| 2026-12-14 09:05:55 | [axp-env-hcs](https://crates.io/crates/axp-env-hcs) | 0.8.0 | 0 | Windows Host Compute Service (HCS) VM execution environment provider for AXP (R… |
-| 2026-12-14 09:06:36 | [lamelle-j2k](https://crates.io/crates/lamelle-j2k) | 0.1.0 | 0 | Pure-Rust JPEG 2000 decoder for whole-slide image tiles, derived from j2k 0.15.0 |
-| 2026-12-14 09:10:10 | [polymarket-cli](https://crates.io/crates/polymarket-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 09:10:11 | [bald-veneer-calls](https://crates.io/crates/bald-veneer-calls) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 09:11:04 | [ironside-core](https://crates.io/crates/ironside-core) | 0.3.1 | 0 | Ironside 核心协议与纯数据模型（types / geometry / style / component / widget / scene / ren… |
-| 2026-12-14 09:11:06 | [ironside-engine](https://crates.io/crates/ironside-engine) | 0.3.1 | 0 | Ironside 核心引擎（响应式 Runtime、Taffy 布局、Hit Test、SceneBuilder 与内存渲染器） |
-| 2026-12-14 09:11:07 | [ironside-platform](https://crates.io/crates/ironside-platform) | 0.3.1 | 0 | 平台 Host、Window、Surface 与 Native View Island 协议 |
-| 2026-12-14 09:11:07 | [ironside-render-gpu](https://crates.io/crates/ironside-render-gpu) | 0.3.1 | 0 | 基于 wgpu 与 cosmic-text 的 GPU 自绘渲染后端 |
-| 2026-12-14 09:11:08 | [ironside-render-terminal](https://crates.io/crates/ironside-render-terminal) | 0.3.1 | 0 | Ironside 独立 Terminal Cell Renderer |
-| 2026-12-14 09:12:30 | [abri-ops](https://crates.io/crates/abri-ops) | 0.1.0 | 0 | Lifecycle operations of break-survivable cryptography: census ledger, re-wrap,… |
-| 2026-12-14 09:14:52 | [dirclude](https://crates.io/crates/dirclude) | 0.1.0 | 0 | Macro for embedding folders into binary with compression and minification at co… |
-| 2026-12-14 09:15:21 | [shutpc](https://crates.io/crates/shutpc) | 0.3.2 | 0 | Schedule shutdown, reboot, sleep, hibernate or keep-awake (caffeine mode) from… |
-| 2026-12-14 09:16:22 | [rust-boot-macros](https://crates.io/crates/rust-boot-macros) | 0.1.0 | 0 | Proc macros: #[component], #[controller], #[transactional], #[config], #[rust_b… |
-| 2026-12-14 09:16:39 | [rust-boot-core](https://crates.io/crates/rust-boot-core) | 0.1.0 | 0 | Application context, compile-time component registry, lifecycle, request-contex… |
-| 2026-12-14 09:17:08 | [gatel-cgi-protocol](https://crates.io/crates/gatel-cgi-protocol) | 0.2.0 | 0 | Bounded CGI and FastCGI wire contracts without runtime or process dependencies |
-| 2026-12-14 09:17:11 | [rust-boot-observability](https://crates.io/crates/rust-boot-observability) | 0.1.0 | 0 | Tracing/logging/OTel integration and correlation-id attachment. |
-| 2026-12-14 09:17:13 | [gatel-model](https://crates.io/crates/gatel-model) | 0.2.0 | 0 | Format-neutral configuration values, diagnostics and identities for Gatel |
-| 2026-12-14 09:17:18 | [gatel-kdl](https://crates.io/crates/gatel-kdl) | 0.2.0 | 0 | The KDL file frontend for Gatel: text to format-neutral snapshot |
-| 2026-12-14 09:17:23 | [gatel-macros](https://crates.io/crates/gatel-macros) | 0.2.0 | 0 | Derive macros that turn Rust structs into strict Gatel configuration decoders |
-| 2026-12-14 09:17:27 | [gatel-observe](https://crates.io/crates/gatel-observe) | 0.2.0 | 0 | Gatel's metrics and health: bounded instruments, resolved once and handed out c… |
-| 2026-12-14 09:17:28 | [rust-boot-actuator](https://crates.io/crates/rust-boot-actuator) | 0.1.0 | 0 | Operational endpoints (health/metrics/info/env/components), a thin layer over o… |
-| 2026-12-14 09:17:47 | [rust-boot-http-client](https://crates.io/crates/rust-boot-http-client) | 0.1.0 | 0 | Outbound HTTP client with context propagation (reqwest wrapper). |
-| 2026-12-14 09:20:10 | [programmer-calculator](https://crates.io/crates/programmer-calculator) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 09:20:19 | [bald-elf-replace-tables](https://crates.io/crates/bald-elf-replace-tables) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 09:23:35 | [abri-policy](https://crates.io/crates/abri-policy) | 0.1.0 | 0 | Signed, forward-only algorithm policy for break-survivable cryptography: regist… |
+| 2026-12-14 09:23:42 | [abri](https://crates.io/crates/abri) | 0.1.0 | 0 | Plug-and-play facade of Abri: identities, record sealing, stream sessions, paym… |
+| 2026-12-14 09:24:00 | [pc-mcp-server](https://crates.io/crates/pc-mcp-server) | 1.2.1 | 0 | Streamable HTTP + stdio MCP server, pre-serialized schema cache, and fail-close… |
+| 2026-12-14 09:24:27 | [pc-mcp](https://crates.io/crates/pc-mcp) | 1.2.1 | 0 | Zero-runtime bare-metal Rust MCP bridge & Linux computer-use server (2 MB, no t… |
+| 2026-12-14 09:28:51 | [bytra-build](https://crates.io/crates/bytra-build) | 0.1.0 | 0 | Compiles a TOML patch file into Rust constants from a build script, for the byt… |
+| 2026-12-14 09:28:56 | [bytra](https://crates.io/crates/bytra) | 0.1.0 | 0 | Applies static patches to Mach-O binaries: the runtime of the bytra patching to… |
+| 2026-12-14 09:30:10 | [quic-multistream](https://crates.io/crates/quic-multistream) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 09:30:24 | [bald-layout-debug-unwrap](https://crates.io/crates/bald-layout-debug-unwrap) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 09:32:00 | [rust-boot-autoconfigure](https://crates.io/crates/rust-boot-autoconfigure) | 0.1.0 | 0 | Compile-time auto-configuration: conditional/feature wiring, starter definition… |
+| 2026-12-14 09:34:49 | [abri-ffi](https://crates.io/crates/abri-ffi) | 0.1.0 | 0 | C ABI of Abri: opaque handles, Rust-owned zeroized buffers and an int status on… |
+| 2026-12-14 09:34:51 | [greppp](https://crates.io/crates/greppp) | 0.3.0 | 0 | grep with an index: same output as ripgrep, 10-100x faster on big repos |
+| 2026-12-14 09:35:54 | [prefix-pivot-sort](https://crates.io/crates/prefix-pivot-sort) | 1.0.0 | 0 | Prefix Pivot Sort: an adaptive, in-place, unstable sort (quick sort with a sort… |
+| 2026-12-14 09:37:43 | [quanttide-consult](https://crates.io/crates/quanttide-consult) | 0.1.0-alpha.1 | 0 | 咨询管理领域 Rust 语言工具包 |
+| 2026-12-14 09:37:44 | [rust-boot-data](https://crates.io/crates/rust-boot-data) | 0.1.0 | 0 | Data-access trait boundary (pool + executor/tx), TxState guard, repository trai… |
+| 2026-12-14 09:38:15 | [pidgin-protocol](https://crates.io/crates/pidgin-protocol) | 0.2.0 | 0 | A compact agent handoff protocol runtime — parse, validate, resolve, and expand… |
+| 2026-12-14 09:39:21 | [ptechstack-core](https://crates.io/crates/ptechstack-core) | 1.6.0 | 0 | Core domain types, Universal Skill Format, Task Contracts, and token estimation… |
+| 2026-12-14 09:39:56 | [ptechstack-policy](https://crates.io/crates/ptechstack-policy) | 1.6.0 | 0 | Hard safety guardrails, read-only enforcement, and 5-role RBAC engine for Ptech… |
+| 2026-12-14 09:40:10 | [repo-radar](https://crates.io/crates/repo-radar) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 09:40:27 | [bald-layout-veneer-view](https://crates.io/crates/bald-layout-veneer-view) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 09:40:28 | [ptechstack-registry](https://crates.io/crates/ptechstack-registry) | 1.6.0 | 0 | Multi-registry loader, SKILL.md parser, monolithic rule importer, pack signing,… |
+| 2026-12-14 09:40:55 | [ptechstack-workflow](https://crates.io/crates/ptechstack-workflow) | 1.6.0 | 0 | Task lifecycle state machine, cross-AI handoff packets, token budget analyzer,… |
+| 2026-12-14 09:41:23 | [ptechstack-adapters](https://crates.io/crates/ptechstack-adapters) | 1.6.0 | 0 | Progressive Disclosure compilers for 7 built-in AI coding platforms plus plugga… |
+| 2026-12-14 09:45:58 | [abri-cli](https://crates.io/crates/abri-cli) | 0.1.0 | 0 | Command-line tool of Abri: keys, sealing, re-wrap, signatures, inspection, poli… |
+| 2026-12-14 09:47:01 | [letmeaccess](https://crates.io/crates/letmeaccess) | 0.1.1 | 0 | Lightweight YAML-configured SSH bastion gateway with a local Unix-socket contro… |
+| 2026-12-14 09:47:06 | [alwith-native-abi](https://crates.io/crates/alwith-native-abi) | 0.6.0 | 0 | The export side of the ALwith native ABI: the C symbols, JSON transport, coded… |
+| 2026-12-14 09:48:15 | [yfinance-ir-rs](https://crates.io/crates/yfinance-ir-rs) | 0.1.0 | 0 | Async Rust client for Iranian financial markets, with a yfinance-rs-shaped API. |
+| 2026-12-14 09:48:51 | [alwith-enterprise](https://crates.io/crates/alwith-enterprise) | 0.6.8 | 0 | ALwith enterprise gateway client: typed calls into the private enterprise libra… |
+| 2026-12-14 09:48:57 | [rust-boot-data-seaorm](https://crates.io/crates/rust-boot-data-seaorm) | 0.1.0 | 0 | SeaORM integration (default data stack) implementing the data boundary. |
+| 2026-12-14 09:50:11 | [repo-radar-cli](https://crates.io/crates/repo-radar-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 09:50:16 | [bald-veneer-boundaries](https://crates.io/crates/bald-veneer-boundaries) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 09:50:19 | [helly](https://crates.io/crates/helly) | 0.2.0 | 0 | Bounded certificates for finite compatibility constraints |
+| 2026-12-14 09:52:12 | [ptechstack-mcp](https://crates.io/crates/ptechstack-mcp) | 1.6.0 | 0 | Pure-Rust dual-transport (stdio + HTTP) Model Context Protocol (MCP) JSON-RPC 2… |
+| 2026-12-14 09:55:06 | [ab-wots](https://crates.io/crates/ab-wots) | 0.1.0 | 0 | Generic high-performance WOTS+ and WOTS+C hash-based one-time signatures |
+| 2026-12-14 09:55:53 | [spark-macros](https://crates.io/crates/spark-macros) | 0.1.0 | 0 | Procedural macros for Spark: commands callable from server JavaScript |
+| 2026-12-14 09:56:01 | [spark-router](https://crates.io/crates/spark-router) | 0.1.0 | 0 | Route matching for Spark: typed parameters, priorities and resolution plans |
+| 2026-12-14 09:56:01 | [pure-proj-core](https://crates.io/crates/pure-proj-core) | 0.1.0 | 0 | Shared raster geometry, tile math and GeoTIFF keys without a CRS engine |
+| 2026-12-14 09:56:03 | [blosc-decode](https://crates.io/crates/blosc-decode) | 0.1.0 | 0 | Pure-Rust, safe Blosc 1.x decoder (blosclz, lz4, zlib, zstd) with shuffle/bitsh… |
+| 2026-12-14 09:56:07 | [isoline](https://crates.io/crates/isoline) | 0.1.0 | 0 | Watertight marching-squares contours, nested isobands, GDAL-style polygonize, a… |
+| 2026-12-14 09:56:10 | [zarr-virtual](https://crates.io/crates/zarr-virtual) | 0.1.0 | 0 | Pure-Rust, sans-IO, WASM-ready read-only Icechunk v1/v2 and Kerchunk v1 virtual… |
+| 2026-12-14 09:56:13 | [rastermath](https://crates.io/crates/rastermath) | 0.1.0 | 0 | Raster band-math expression parser, SIMD bytecode VM, focal ops, and a stable w… |
+| 2026-12-14 09:56:29 | [fc-spec](https://crates.io/crates/fc-spec) | 0.1.5 | 0 | Framework-neutral vocabulary and behaviour shared by the future-css Rust render… |
+| 2026-12-14 09:56:52 | [spark-transport](https://crates.io/crates/spark-transport) | 0.1.0 | 0 | HTTP/1, HTTP/2 and HTTP/3 transport and server lifecycle for Spark |
+| 2026-12-14 09:57:30 | [future-css-gpui](https://crates.io/crates/future-css-gpui) | 0.1.0 | 0 | future-css components for gpui, kept in parity with fc-dioxus |
+| 2026-12-14 09:58:03 | [rust-boot-data-sqlx](https://crates.io/crates/rust-boot-data-sqlx) | 0.1.0 | 0 | sqlx integration over the owned-Tx data boundary (full starter parity). |
+| 2026-12-14 09:58:56 | [pure-proj-sensor](https://crates.io/crates/pure-proj-sensor) | 0.1.0 | 0 | Affine, GCP and RPC00B primitives for raster georeferencing |
+| 2026-12-14 09:58:58 | [spark-runtime](https://crates.io/crates/spark-runtime) | 0.1.0 | 0 | Embedded V8 runtime and isolate pool for Spark |
+| 2026-12-14 09:59:12 | [spark-kv](https://crates.io/crates/spark-kv) | 0.1.0 | 0 | Key-value storage for Spark: Redis shared by every instance, or memory for one |
+| 2026-12-14 10:00:10 | [rust-ether-converter](https://crates.io/crates/rust-ether-converter) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 10:00:18 | [bald-output-gdb-reuse](https://crates.io/crates/bald-output-gdb-reuse) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 10:01:02 | [oxideplc-macros](https://crates.io/crates/oxideplc-macros) | 1.0.0-alpha.2 | 0 | Trusted native annotations for OxidePLC function blocks and logical models |
+| 2026-12-14 10:01:08 | [oxideplc](https://crates.io/crates/oxideplc) | 1.0.0-alpha.2 | 0 | Native annotations and explicit in-memory PLC lifecycle, task, timer and counte… |
+| 2026-12-14 10:01:27 | [cargo-oxideplc](https://crates.io/crates/cargo-oxideplc) | 1.0.0-alpha.2 | 0 | Cargo project scaffolding and offline Rust-to-PLC compiler integration |
+| 2026-12-14 10:01:58 | [spark-build](https://crates.io/crates/spark-build) | 0.1.0 | 0 | Build-time code generation for Spark applications with native Rust routes |
+| 2026-12-14 10:02:11 | [stonetread-core](https://crates.io/crates/stonetread-core) | 0.1.0 | 0 | StoneTread's shared vocabulary: identifiers, messages, the agent definition, an… |
+| 2026-12-14 10:02:11 | [stonetread-macros](https://crates.io/crates/stonetread-macros) | 0.1.0 | 0 | StoneTread's attribute macros. Applications use them through the `stonetread` c… |
+| 2026-12-14 10:02:12 | [stonetread-model-provider](https://crates.io/crates/stonetread-model-provider) | 0.1.0 | 0 | Model providers for StoneTread: any OpenAI-compatible chat completions API, wit… |
+| 2026-12-14 10:02:13 | [stonetread-store](https://crates.io/crates/stonetread-store) | 0.1.0 | 0 | StoneTread's store: threads, runs, messages, questions and events, in memory or… |
+| 2026-12-14 10:02:14 | [stonetread-engine](https://crates.io/crates/stonetread-engine) | 0.1.0 | 0 | StoneTread's run lifecycle: queueing, ownership, writes, pacing, observers. |
+| 2026-12-14 10:03:00 | [ptechstack-eval](https://crates.io/crates/ptechstack-eval) | 1.6.0 | 0 | 4-dimension Evaluation Benchmark engine (token efficiency, evidence, policy hyg… |
+| 2026-12-14 10:07:49 | [rust-boot-messaging](https://crates.io/crates/rust-boot-messaging) | 0.1.0 | 0 | ContextCarrier message-header binding + a dummy loopback transport (no broker i… |
+| 2026-12-14 10:08:19 | [pure-proj](https://crates.io/crates/pure-proj) | 0.1.0 | 0 | Pure-Rust CRS engine: 4,000+ EPSG codes, WKT/PROJJSON, closed-form projections,… |
+| 2026-12-14 10:10:09 | [bald-pe-selection-facts](https://crates.io/crates/bald-pe-selection-facts) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 10:10:11 | [rust-gdb](https://crates.io/crates/rust-gdb) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 10:12:27 | [stonetread-agui](https://crates.io/crates/stonetread-agui) | 0.1.0 | 0 | StoneTread's output part: AG-UI requests read, internal events translated, ever… |
+| 2026-12-14 10:14:16 | [ptechstack-cli](https://crates.io/crates/ptechstack-cli) | 1.6.0 | 0 | Cut ~88.6% of always-on AI input token bloat and sync Agent Skills, workflows,… |
+| 2026-12-14 10:14:38 | [tauri-plugin-webview-fabric](https://crates.io/crates/tauri-plugin-webview-fabric) | 0.1.0 | 0 | Manage shared child webviews across Tauri windows |
+| 2026-12-14 10:17:56 | [rust-boot-web](https://crates.io/crates/rust-boot-web) | 0.1.0 | 0 | axum + tower integration (server): routing, extractors, middleware, error mappi… |
+| 2026-12-14 10:19:24 | [cmaps](https://crates.io/crates/cmaps) | 0.1.0 | 0 | 211 built-in colormaps, zero-allocation 256-entry LUTs, and rio-color style col… |
+| 2026-12-14 10:20:10 | [rust-lldb](https://crates.io/crates/rust-lldb) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 10:21:20 | [bald-pe-driver-entry](https://crates.io/crates/bald-pe-driver-entry) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 

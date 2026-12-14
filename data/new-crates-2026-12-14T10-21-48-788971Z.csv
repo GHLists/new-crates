@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T09:23:35.430063Z,abri-policy,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Signed, forward-only algorithm policy for break-survivable cryptography: registry, floors, profiles, intents, advisories, stale-policy rules and a safe-action detector."
+2026-12-14T09:23:42.878459Z,abri,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Plug-and-play facade of Abri: identities, record sealing, stream sessions, payment switch re-wrap, field-level sealing, blind indexes, password storage and backups."
+2026-12-14T09:24:00.219077Z,pc-mcp-server,1.2.1,0,0,https://github.com/IRedDragonICY/pc-mcp,"Streamable HTTP + stdio MCP server, pre-serialized schema cache, and fail-closed tool dispatcher for pc-mcp"
+2026-12-14T09:24:27.017109Z,pc-mcp,1.2.1,0,0,https://github.com/IRedDragonICY/pc-mcp,"Zero-runtime bare-metal Rust MCP bridge & Linux computer-use server (2 MB, no tokio/axum, Codex-style multi-connector TUI) for Gemini, ChatGPT, Codex & Claude"
+2026-12-14T09:28:51.69038Z,bytra-build,0.1.0,0,0,https://github.com/Fly-elf/bytra,"Compiles a TOML patch file into Rust constants from a build script, for the bytra Mach-O patching toolkit"
+2026-12-14T09:28:56.731254Z,bytra,0.1.0,0,0,https://github.com/Fly-elf/bytra,Applies static patches to Mach-O binaries: the runtime of the bytra patching toolkit
+2026-12-14T09:30:10.966916Z,quic-multistream,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T09:30:24.964014Z,bald-layout-debug-unwrap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T09:32:00.332459Z,rust-boot-autoconfigure,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Compile-time auto-configuration: conditional/feature wiring, starter definitions."
+2026-12-14T09:34:49.284937Z,abri-ffi,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"C ABI of Abri: opaque handles, Rust-owned zeroized buffers and an int status on every call."
+2026-12-14T09:34:51.540962Z,greppp,0.3.0,0,0,https://github.com/PoZorKino/greppp,"grep with an index: same output as ripgrep, 10-100x faster on big repos"
+2026-12-14T09:35:54.820805Z,prefix-pivot-sort,1.0.0,0,0,https://github.com/meysam-khadivi/prefix-pivot-sort,"Prefix Pivot Sort: an adaptive, in-place, unstable sort (quick sort with a sorted-prefix pivot, run detection and galloping merges)"
+2026-12-14T09:37:43.902493Z,quanttide-consult,0.1.0-alpha.1,0,0,https://github.com/quanttide/quanttide-consult-toolkit,咨询管理领域 Rust 语言工具包
+2026-12-14T09:37:44.101407Z,rust-boot-data,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Data-access trait boundary (pool + executor/tx), TxState guard, repository traits."
+2026-12-14T09:38:15.306258Z,pidgin-protocol,0.2.0,0,0,https://github.com/manojpisini/pidgin,"A compact agent handoff protocol runtime — parse, validate, resolve, and expand Pidgin packets"
+2026-12-14T09:39:21.673007Z,ptechstack-core,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,"Core domain types, Universal Skill Format, Task Contracts, and token estimation for Ptechstack."
+2026-12-14T09:39:56.375923Z,ptechstack-policy,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,"Hard safety guardrails, read-only enforcement, and 5-role RBAC engine for Ptechstack AI workflows."
+2026-12-14T09:40:10.604164Z,repo-radar,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T09:40:27.595366Z,bald-layout-veneer-view,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T09:40:28.162913Z,ptechstack-registry,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,"Multi-registry loader, SKILL.md parser, monolithic rule importer, pack signing, and open marketplace index for Ptechstack."
+2026-12-14T09:40:55.64567Z,ptechstack-workflow,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,"Task lifecycle state machine, cross-AI handoff packets, token budget analyzer, Git worktrees, and OTel telemetry for Ptechstack."
+2026-12-14T09:41:23.837046Z,ptechstack-adapters,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,Progressive Disclosure compilers for 7 built-in AI coding platforms plus pluggable declarative custom YAML adapters.
+2026-12-14T09:45:58.426397Z,abri-cli,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Command-line tool of Abri: keys, sealing, re-wrap, signatures, inspection, policy, self-test and benchmarks."
+2026-12-14T09:47:01.215789Z,letmeaccess,0.1.1,0,0,https://github.com/OXeu/letmeaccess,Lightweight YAML-configured SSH bastion gateway with a local Unix-socket control CLI
+2026-12-14T09:47:06.115263Z,alwith-native-abi,0.6.0,0,0,https://github.com/ALwith-ai/alwith-modules,"The export side of the ALwith native ABI: the C symbols, JSON transport, coded errors and contract handshake a native module library answers to alwith-native-client"
+2026-12-14T09:48:15.745853Z,yfinance-ir-rs,0.1.0,0,0,https://github.com/alyreza/yfinance-ir-rs,"Async Rust client for Iranian financial markets, with a yfinance-rs-shaped API."
+2026-12-14T09:48:51.139996Z,alwith-enterprise,0.6.8,0,0,https://github.com/ALwith-ai/alwith-enterprise-gateway,"ALwith enterprise gateway client: typed calls into the private enterprise library, the Codex adapter's view of its connections, and the request admission applications share"
+2026-12-14T09:48:57.412238Z,rust-boot-data-seaorm,0.1.0,0,0,https://github.com/rust-boot/rust-boot,SeaORM integration (default data stack) implementing the data boundary.
+2026-12-14T09:50:11.294974Z,repo-radar-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T09:50:16.153791Z,bald-veneer-boundaries,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T09:50:19.111291Z,helly,0.2.0,0,0,https://github.com/LupumLabs/lupum,Bounded certificates for finite compatibility constraints
+2026-12-14T09:52:12.467312Z,ptechstack-mcp,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,Pure-Rust dual-transport (stdio + HTTP) Model Context Protocol (MCP) JSON-RPC 2.0 server with 8 tools for Ptechstack.
+2026-12-14T09:55:06.945278Z,ab-wots,0.1.0,0,0,https://github.com/nazar-pc/abundance,Generic high-performance WOTS+ and WOTS+C hash-based one-time signatures
+2026-12-14T09:55:53.554629Z,spark-macros,0.1.0,0,0,https://github.com/jaldisdev/spark,Procedural macros for Spark: commands callable from server JavaScript
+2026-12-14T09:56:01.177695Z,spark-router,0.1.0,0,0,https://github.com/jaldisdev/spark,"Route matching for Spark: typed parameters, priorities and resolution plans"
+2026-12-14T09:56:01.585357Z,pure-proj-core,0.1.0,0,0,https://github.com/moradology/pure-proj,"Shared raster geometry, tile math and GeoTIFF keys without a CRS engine"
+2026-12-14T09:56:03.818426Z,blosc-decode,0.1.0,0,0,https://github.com/moradology/blosc-decode,"Pure-Rust, safe Blosc 1.x decoder (blosclz, lz4, zlib, zstd) with shuffle/bitshuffle; WASM-friendly"
+2026-12-14T09:56:07.204315Z,isoline,0.1.0,0,0,https://github.com/moradology/isoline,"Watertight marching-squares contours, nested isobands, GDAL-style polygonize, and direct Mapbox Vector Tile encoding from raster grids. Pure Rust, WASM-ready."
+2026-12-14T09:56:10.354084Z,zarr-virtual,0.1.0,0,0,https://github.com/moradology/zarr-virtual,"Pure-Rust, sans-IO, WASM-ready read-only Icechunk v1/v2 and Kerchunk v1 virtual Zarr stores"
+2026-12-14T09:56:13.552318Z,rastermath,0.1.0,0,0,https://github.com/moradology/rastermath,"Raster band-math expression parser, SIMD bytecode VM, focal ops, and a stable wire-opcode IR for GPU backends"
+2026-12-14T09:56:29.746291Z,fc-spec,0.1.5,0,0,https://github.com/rexlunae/fc-dioxus,Framework-neutral vocabulary and behaviour shared by the future-css Rust renderers
+2026-12-14T09:56:52.240909Z,spark-transport,0.1.0,0,0,https://github.com/jaldisdev/spark,"HTTP/1, HTTP/2 and HTTP/3 transport and server lifecycle for Spark"
+2026-12-14T09:57:30.950946Z,future-css-gpui,0.1.0,0,0,https://github.com/rexlunae/fc-dioxus,"future-css components for gpui, kept in parity with fc-dioxus"
+2026-12-14T09:58:03.077775Z,rust-boot-data-sqlx,0.1.0,0,0,https://github.com/rust-boot/rust-boot,sqlx integration over the owned-Tx data boundary (full starter parity).
+2026-12-14T09:58:56.632425Z,pure-proj-sensor,0.1.0,0,0,https://github.com/moradology/pure-proj,"Affine, GCP and RPC00B primitives for raster georeferencing"
+2026-12-14T09:58:58.56392Z,spark-runtime,0.1.0,0,0,https://github.com/jaldisdev/spark,Embedded V8 runtime and isolate pool for Spark
+2026-12-14T09:59:12.195059Z,spark-kv,0.1.0,0,0,https://github.com/jaldisdev/spark,"Key-value storage for Spark: Redis shared by every instance, or memory for one"
+2026-12-14T10:00:10.261769Z,rust-ether-converter,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T10:00:18.561622Z,bald-output-gdb-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T10:01:02.79203Z,oxideplc-macros,1.0.0-alpha.2,0,0,https://github.com/oxide-plc/oxide-plc,Trusted native annotations for OxidePLC function blocks and logical models
+2026-12-14T10:01:08.832416Z,oxideplc,1.0.0-alpha.2,0,0,https://github.com/oxide-plc/oxide-plc,"Native annotations and explicit in-memory PLC lifecycle, task, timer and counter models"
+2026-12-14T10:01:27.223416Z,cargo-oxideplc,1.0.0-alpha.2,0,0,https://github.com/oxide-plc/oxide-plc,Cargo project scaffolding and offline Rust-to-PLC compiler integration
+2026-12-14T10:01:58.013971Z,spark-build,0.1.0,0,0,https://github.com/jaldisdev/spark,Build-time code generation for Spark applications with native Rust routes
+2026-12-14T10:02:11.100008Z,stonetread-core,0.1.0,0,0,https://github.com/budeul-ai/stonetread,"StoneTread's shared vocabulary: identifiers, messages, the agent definition, and the traits the engine meets the store, the output part and the model providers at."
+2026-12-14T10:02:11.723962Z,stonetread-macros,0.1.0,0,0,https://github.com/budeul-ai/stonetread,StoneTread's attribute macros. Applications use them through the `stonetread` crate.
+2026-12-14T10:02:12.706663Z,stonetread-model-provider,0.1.0,0,0,https://github.com/budeul-ai/stonetread,"Model providers for StoneTread: any OpenAI-compatible chat completions API, with Qwen Cloud ready to use."
+2026-12-14T10:02:13.477392Z,stonetread-store,0.1.0,0,0,https://github.com/budeul-ai/stonetread,"StoneTread's store: threads, runs, messages, questions and events, in memory or in MySQL."
+2026-12-14T10:02:14.610883Z,stonetread-engine,0.1.0,0,0,https://github.com/budeul-ai/stonetread,"StoneTread's run lifecycle: queueing, ownership, writes, pacing, observers."
+2026-12-14T10:03:00.128924Z,ptechstack-eval,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,"4-dimension Evaluation Benchmark engine (token efficiency, evidence, policy hygiene, cross-AI parity) for Ptechstack."
+2026-12-14T10:07:49.278285Z,rust-boot-messaging,0.1.0,0,0,https://github.com/rust-boot/rust-boot,ContextCarrier message-header binding + a dummy loopback transport (no broker in v1).
+2026-12-14T10:08:19.940114Z,pure-proj,0.1.0,0,0,https://github.com/moradology/pure-proj,"Pure-Rust CRS engine: 4,000+ EPSG codes, WKT/PROJJSON, closed-form projections, geodesics, Helmert shifts, RPC and GCP sensor models. No libproj, no unsafe, WASM-ready."
+2026-12-14T10:10:09.708112Z,bald-pe-selection-facts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T10:10:11.085896Z,rust-gdb,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T10:12:27.661419Z,stonetread-agui,0.1.0,0,0,https://github.com/budeul-ai/stonetread,"StoneTread's output part: AG-UI requests read, internal events translated, every thread's stored event log delivered to its subscribers."
+2026-12-14T10:14:16.707569Z,ptechstack-cli,1.6.0,0,0,https://github.com/TranNhatPhi/ptechstack,"Cut ~88.6% of always-on AI input token bloat and sync Agent Skills, workflows, MCP & safety policies across 7+ AI coding platforms."
+2026-12-14T10:14:38.356997Z,tauri-plugin-webview-fabric,0.1.0,0,0,https://github.com/mchao123/tauri-plugin-webview-fabric,Manage shared child webviews across Tauri windows
+2026-12-14T10:17:56.501987Z,rust-boot-web,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"axum + tower integration (server): routing, extractors, middleware, error mapping, ContextLayer."
+2026-12-14T10:19:24.702755Z,cmaps,0.1.0,0,0,https://github.com/moradology/cmaps,"211 built-in colormaps, zero-allocation 256-entry LUTs, and rio-color style color formulas"
+2026-12-14T10:20:10.585222Z,rust-lldb,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T10:21:20.013288Z,bald-pe-driver-entry,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
