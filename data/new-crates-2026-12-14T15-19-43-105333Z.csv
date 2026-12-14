@@ -1,0 +1,84 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T14:19:10.445881Z,rollover-analysis,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,System model and rule engine for Rollover
+2026-12-14T14:19:41.388158Z,smg-worker,0.1.0,0,0,https://github.com/smg-project/smg,"Worker wire types, settings and optional runtime for SMG"
+2026-12-14T14:19:59.867425Z,phoenixcliparser,1.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/config/phoenixcliparser,CLI parser that creates and register a file containing the CLI description for documentation purposes
+2026-12-14T14:20:01.069955Z,bald-macho-dylib-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T14:20:10.437583Z,yuku,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T14:20:24.533678Z,derec-postgres-sqlx,1.0.0-alpha.5,0,0,https://github.com/derecalliance/lib-derec,"Postgres implementations of the DeRec protocol stores, built on sqlx."
+2026-12-14T14:20:58.245979Z,gpui-storybook-cli,0.12.0,0,0,https://github.com/stayhydated/gpui-storybook,Drive a GPUI Storybook application over its MCP stdio interface
+2026-12-14T14:21:24.836623Z,jazmin,0.0.0,0,0,https://github.com/SmithSoft-Studios/JAZMIN,"Name held for the Rust library of JAZMIN, a compact, indexed, optionally encrypted tabular file format. Nothing to use yet."
+2026-12-14T14:27:12.677917Z,ayyceedee,0.1.0,0,0,https://github.com/ScriptSmith/ayyceedee,"cd into the scratch, artifact and state directories of your coding agents' sessions"
+2026-12-14T14:27:35.919999Z,miniwire,0.1.0,0,0,https://github.com/pzarczynski/miniwire,"Sans-I/O no_std wire-protocol pipeline for embedded streams & datagrams: pluggable framing, checksums, headers, and codecs (COBS, CRC, Postcard)"
+2026-12-14T14:28:22.672267Z,hio_compress,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Zero-dyn HTTP content-coding contract for hio: RFC 9110 Accept-Encoding negotiation plus Zstandard, Brotli and gzip codecs"
+2026-12-14T14:29:20.216777Z,rollover-report,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Report rendering for Rollover: JSON, HTML, text"
+2026-12-14T14:30:11.043383Z,zapret2,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T14:30:11.770968Z,bald-macho-icf-candidates,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T14:30:46.603956Z,laravel-rust-short-url-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-short-url,"Rust port of ashallendesign/short-url: framework-free short URL validation, key generation, query forwarding, and visit tracking core. Community package, not affiliated with Laravel."
+2026-12-14T14:30:49.426463Z,laravel-rust-short-url,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-short-url,"Rust port of ashallendesign/short-url: short URLs with database storage, redirects, visit tracking, and query forwarding. Community package, not affiliated with Laravel."
+2026-12-14T14:33:26.665397Z,laravel-rust-money-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-money,"Rust port of akaunting/laravel-money: framework-free exact decimal money value objects, currencies, allocation and formatting. Community package, not affiliated with Laravel."
+2026-12-14T14:33:30.284677Z,laravel-rust-money,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-money,"Rust port of akaunting/laravel-money: exact decimal money value objects, currencies, allocation, formatting, casts and Blade helpers. Community package, not affiliated with Laravel."
+2026-12-14T14:35:09.196311Z,bmux_unicode_segmentation,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,Unicode extended grapheme segmentation for bmux
+2026-12-14T14:35:14.050953Z,bmux_cell_geometry,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,Shared Unicode terminal cell geometry for bmux
+2026-12-14T14:35:20.627393Z,bmux_color,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,Terminal-independent color values and perceptual color math for bmux
+2026-12-14T14:35:25.888737Z,bmux_deflate,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"DEFLATE, zlib and gzip compression with CRC-32 and Adler-32 for BMUX"
+2026-12-14T14:37:26.259795Z,nomd-common,0.1.0-alpha.5,0,0,https://github.com/ctron/nomd,Shared API types and configuration for nomd
+2026-12-14T14:37:32.261807Z,bmux_gif,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"GIF decoding, compositing and compact animation encoding with no dependencies"
+2026-12-14T14:38:46.877834Z,smg-service-discovery,0.1.0,0,0,https://github.com/smg-project/smg,"Worker discovery for SMG: the Kubernetes, file, Slurm and Consul providers and their reconciler, behind a host trait"
+2026-12-14T14:39:30.301828Z,nomd-entity,0.1.0-alpha.5,0,0,https://github.com/ctron/nomd,SeaORM database entities for nomd
+2026-12-14T14:39:50.429181Z,rollover,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Find 2036/2038 time bombs in firmware you cannot rebuild: scans firmware images, root file systems and ELF binaries for 32-bit time problems"
+2026-12-14T14:40:11.111266Z,zsh-history,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T14:40:12.930955Z,bald-macho-incr-image,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T14:41:33.830018Z,nomd-migration,0.1.0-alpha.5,0,0,https://github.com/ctron/nomd,Database migrations for nomd
+2026-12-14T14:43:46.770839Z,colorocket,2.0.1,0,0,https://github.com/prtmax/colorocket,"Dual Native/WASM Rust SDK for libcolorocket & colorocket_wasm (ICC color management, print halftoning, codecs, sublimation, and thermal rgb2cmy)"
+2026-12-14T14:44:09.406761Z,nomd-frontend,0.1.0-alpha.5,0,0,https://github.com/ctron/nomd,Web frontend for nomd
+2026-12-14T14:45:57.139399Z,laravel-rust-polar,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-polar,"Polar.sh REST checkout and customer-portal client, verified webhooks, and configurable subscription mapping for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T14:46:05.055527Z,hyperlynx,0.1.1,0,0,https://github.com/wecamo-io/gpupcb/tree/main/crates/hyperlynx,Crate for parsing HyperLynx files
+2026-12-14T14:46:26.809759Z,nomd-server,0.1.0-alpha.5,0,0,https://github.com/ctron/nomd,HTTP API and web application server for nomd
+2026-12-14T14:47:32.366069Z,bmux_named_pipe,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,Windows named pipes private to the current user
+2026-12-14T14:48:37.33052Z,nomd,0.1.0-alpha.5,0,0,https://github.com/ctron/nomd,Personal work desk with linked AI coding sessions
+2026-12-14T14:49:29.105027Z,goichi-redis,0.0.1,0,0,https://github.com/goichi-dev/goichi-rs,"Redis stores for goichi: rate limits, sessions, cache, idempotency keys and pub/sub, shared with goichi (Go)"
+2026-12-14T14:50:08.783649Z,bald-macho-incr-import-strength,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T14:51:20.646779Z,smg-grand-central,0.1.0,0,0,https://github.com/smg-project/smg,"Grand Central: the routing engine (a bounded view, a typed decision, a lifecycle, a filter, score and pick framework under one versioned spec) and the standalone controller's store, election, replica…"
+2026-12-14T14:51:25.89122Z,identicons,0.2.0-alpha.2,0,0,https://github.com/ekkolon/identicons,"Deterministic, GitHub-inspired binary identicons"
+2026-12-14T14:51:28.310678Z,identicons-cli,0.2.0-alpha.2,0,0,https://github.com/ekkolon/identicons,"Generate deterministic identicons from numeric IDs, text, or files"
+2026-12-14T14:55:29.915481Z,dyn-rt-uri,2.0.0,0,0,https://github.com/rogonion/dyn-rt,dyn-rt uri module (ADR 0002/0007): a general-purpose RFC 3986 (STD 66) URI parser — parse an absolute URI or relative reference into a tree and render it back canonically (section 5.3 recomposition).…
+2026-12-14T14:55:36.874292Z,dyn-rt-comrak-markdown,2.0.0,0,0,https://github.com/rogonion/dyn-rt,"dyn-rt comrak-markdown module: markdown as a mutable tree AST — the domain IS comrak's (AstNode arena tree / NodeValue; deliberate ADR 0002 exception), with our ports on top: MarkdownParser (parse/re…"
+2026-12-14T14:55:44.359719Z,dyn-rt-jsonpath,2.0.0,0,0,https://github.com/rogonion/dyn-rt,"dyn-rt jsonpath module: JSONPath AST (domain), parse use cases (application), regex tokenizer (adapters). Usable independently."
+2026-12-14T14:55:59.124879Z,dyn-rt-uri-matcher,2.0.0,0,0,https://github.com/rogonion/dyn-rt,"dyn-rt uri-matcher module: a general-purpose URI PATTERN matching engine (zenoh-style key expressions over RFC 3986 URIs) — patterns like ""mailto:*@gmail.com"", ""dynrt://**"", ""dynrt://h/{config,invoke…"
+2026-12-14T14:57:19.405405Z,pg-boss-rs,0.1.0,0,0,https://github.com/delamux/pg-boss-rs,"A PostgreSQL job queue for Rust, inspired by pg-boss and database-compatible with pg-boss 12.42"
+2026-12-14T14:57:32.782537Z,bmux_socket_path,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,Unix socket addresses for socket paths of any length
+2026-12-14T14:58:11.728267Z,dyn-rt-jupyter-protocol,2.0.0,0,0,https://github.com/rogonion/dyn-rt,"dyn-rt jupyter-protocol module (ADR 0018): Jupyter Messaging Protocol 5.4 wire types (channel/header/envelope/message), the nbformat v4 notebook as a pure-JSON EntityMap tree with a NotebookCodec por…"
+2026-12-14T14:58:29.294583Z,pg_log_proto,1.0.0,0,0,https://github.com/pgexperts/pg_log_streamer,"Wire format shared by pg_log_streamer and its receiver: LogEntry, Severity, and versioned batch framing."
+2026-12-14T14:58:31.220837Z,pg_log_receiver,1.0.0,0,0,https://github.com/pgexperts/pg_log_streamer,"Standalone QUIC server that receives, decodes, and writes PostgreSQL log records streamed by pg_log_streamer."
+2026-12-14T14:58:31.827379Z,pg_log_streamer,1.0.0,0,0,https://github.com/pgexperts/pg_log_streamer,"PostgreSQL extension that streams server log records over QUIC to a remote receiver, without blocking backends."
+2026-12-14T15:00:03.849832Z,bald-macho-load-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T15:02:52.408861Z,tt-stack,0.1.1,0,0,https://github.com/rix0rrr/tt,A terminal UI for git that shows a stack of pull request branches as one timeline and does the stack operations for you
+2026-12-14T15:03:54.218328Z,dyn-rt-jupyter-server,2.0.0,0,0,https://github.com/rogonion/dyn-rt,"dyn-rt jupyter-server module (ADR 0019): the default composed jupyter server — sync ports (KernelBackend/KernelProvisioner/KernelManager/ContentsService/SessionManager + channel bus) in the domain, d…"
+2026-12-14T15:06:45.143471Z,geolith-seam,0.0.1,0,0,,"Geolith Seam: OpenStreetMap and Overture as analysis-ready GeoParquet, with licence, manifest and checksum per file"
+2026-12-14T15:07:32.256987Z,bmux_presentation_scene,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"Neutral retained presentation contract for bmux: paint vocabulary, scenes, placement and typed interaction"
+2026-12-14T15:08:18.853993Z,atlas-casefold,26.1.0-a,0,0,https://github.com/05Narwhal/atlas-casefold,"The case-insensitive name fold of Linux casefold folders (ext4 and F2FS, Unicode 12.1): canonical decomposition, full case folding, default ignorables removed."
+2026-12-14T15:08:25.263809Z,atlas-dsstore,26.1.0-a,0,0,https://github.com/05Narwhal/atlas-dsstore,"Read and write the macOS Finder .DS_Store file: its buddy allocator and B-tree, every record kept, and the Trash put-back records."
+2026-12-14T15:08:43.760144Z,atlas-picker,26.1.0-a,0,0,https://github.com/05Narwhal/atlas-picker,"Show Disk Atlas as your app's open, save and folder dialog on Windows, macOS and Linux, with the system dialog as the fallback."
+2026-12-14T15:08:45.54524Z,kenqe,0.0.1,0,0,https://github.com/kenqe/arch,Within your ken.
+2026-12-14T15:08:55.295435Z,atlas-affs,26.1.0-a,0,0,https://github.com/05Narwhal/atlas-affs,"Read and write Amiga OFS and FFS volumes (ADF floppies and HDF hard disk images): hash-table folders, extension blocks, bitmaps, international mode and long names."
+2026-12-14T15:09:05.119167Z,atlas-archive,26.1.0-a,0,0,https://github.com/05Narwhal/atlas-archive,"Read-only parsers for cpio, ar, CAB, LHA and StuffIt archives, with their decompressors, in safe Rust."
+2026-12-14T15:10:04.260103Z,opo-engine,0.1.0,0,0,https://github.com/opo-format/opo-rs,"The OPO engine for applications: load objects, evaluate them, get exact NURBS geometry, drawing symbols, wall joins and openings"
+2026-12-14T15:10:07.990738Z,opo-build,0.1.0,0,0,https://github.com/opo-format/opo-rs,Bake fallback geometry and pack or unpack .opo packages
+2026-12-14T15:10:09.699494Z,bald-macho-loh,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T15:10:17.124843Z,opo-render,0.1.0,0,0,https://github.com/opo-format/opo-rs,"SVG plans and 3D previews of OPO objects, hatched from their own materials"
+2026-12-14T15:10:27.171911Z,opo-source,0.1.0,0,0,https://github.com/opo-format/opo-rs,"Read, compile and export the YAML sources of OPO objects (proposal 0002)"
+2026-12-14T15:10:30.589153Z,opo-ifc,0.1.0,0,0,https://github.com/opo-format/opo-rs,"Write OPO scenes as IFC 4.3 (STEP) files: walls, openings and the objects in them, with exact solids"
+2026-12-14T15:10:40.472722Z,opo-cli,0.1.0,0,0,https://github.com/opo-format/opo-rs,"The opo command: check, build, pack and render OPO objects"
+2026-12-14T15:10:42.914832Z,nltk-resf-infra,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-0 infrastructure, security sandboxing, codecs, and downloader primitives for nltk-resf"
+2026-12-14T15:10:47.174552Z,brok-sync,0.28.1,0,0,https://github.com/brokspace/brok,Manifest-driven synchronization of Brokspace index snapshots through S3-compatible object storage
+2026-12-14T15:10:50.839008Z,nltk-resf-core,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-1 core NLP data structures, grammars, probability distributions, and logic for nltk-resf"
+2026-12-14T15:10:59.7934Z,nltk-resf-text,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-2 tokenization, Punkt sentence segmentation, stemming, metrics, and collocations for nltk-resf"
+2026-12-14T15:11:01.537597Z,laravel-pushover,0.1.0,0,0,https://github.com/francofgp/laravel-pushover-rust,Pushover notifications for Laravel for Rust: a port of laravel-notification-channels/pushover.
+2026-12-14T15:11:09.053632Z,nltk-resf-corpus,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-3 corpus readers, pure-Rust encodings, WordNet, and lexical resource loaders for nltk-resf"
+2026-12-14T15:11:22.266613Z,nltk-resf-nlp,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-4 statistical NLP algorithms: classification, clustering, language models, tagging, VADER, and MT for nltk-resf"
+2026-12-14T15:12:16.5169Z,dyn-rt-md-directive,2.0.0,0,0,https://github.com/rogonion/dyn-rt,"dyn-rt md-directive module (ADR 0018/0019, rewritten): the generic markdown-directive machinery. A directive is a fenced code block whose info string is `<format> <absolute-URI>` (spaced) or `<format…"
+2026-12-14T15:15:28.791477Z,ratematch,0.1.0,0,0,https://github.com/nanithefkuc/ratematch,"Coordinate maps: code-to-transmitted-block index schedules, interleavers, forward gather, and reverse fibre accumulation"
+2026-12-14T15:16:23.646572Z,nltk-resf-parse,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-5 chunking, CFG/PCFG/feature chart parsing, dependency parsing, CCG, and TGrep2 for nltk-resf"
+2026-12-14T15:17:06.992396Z,gguf_inspector,0.1.0,0,0,https://github.com/sazalo101/gguf_inspector,"Fast GGUF model header, tensor, and RAM estimator library with CLI and PyO3 Python bindings"
+2026-12-14T15:17:23.869093Z,kaskade,1.2.1,0,0,https://github.com/ynb-apt/kaskade,"Tor with hand-picked entry, middle and exit countries: terminal UI with a world map, optional WireGuard VPN (Mullvad/Proton), bridges, HTTP proxy and any program over Tor"
+2026-12-14T15:17:33.197752Z,bmux_raster,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,Bounded raster decoding and pixel operations for BMUX

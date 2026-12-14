@@ -8,83 +8,97 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 14:18 UTC
+## Latest list — 2026-12-14 15:19 UTC
 
-New crates published between 2026-12-14 13:18 UTC and 2026-12-14 14:18 UTC.
+New crates published between 2026-12-14 14:18 UTC and 2026-12-14 15:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T14-18-46-754285Z.csv)
+[Full CSV](data/new-crates-2026-12-14T15-19-43-105333Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 13:20:03 | [em_js](https://crates.io/crates/em_js) | 0.1.0 | 0 | Emscripten's EM_JS and EM_ASYNC_JS macros for Rust. |
-| 2026-12-14 13:20:08 | [bald-lto-resolution](https://crates.io/crates/bald-lto-resolution) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 13:20:11 | [treepp](https://crates.io/crates/treepp) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 13:20:12 | [em_js_build](https://crates.io/crates/em_js_build) | 0.1.0 | 0 | Build script helpers for em_js. |
-| 2026-12-14 13:24:32 | [parpar-backend](https://crates.io/crates/parpar-backend) | 0.7.3 | 0 | Shared backend contracts (types/traits) for ParPar compute backends |
-| 2026-12-14 13:24:35 | [parpar-gf16](https://crates.io/crates/parpar-gf16) | 0.7.3 | 0 | Native Rust GF(2^16) framework and kernels for ParPar |
-| 2026-12-14 13:24:35 | [parpar-hasher](https://crates.io/crates/parpar-hasher) | 0.7.3 | 0 | Native Rust hashing for ParPar (MD5 x2 input hasher, multi-buffer MD5 output ha… |
-| 2026-12-14 13:24:37 | [parpar-ocl](https://crates.io/crates/parpar-ocl) | 0.7.3 | 0 | Minimal OpenCL FFI bindings for ParPar (dlopen-based, optional) |
-| 2026-12-14 13:24:39 | [parpar](https://crates.io/crates/parpar) | 0.7.3 | 0 | High performance multi-threaded PAR2 creation tool |
-| 2026-12-14 13:27:32 | [bcode_keymap](https://crates.io/crates/bcode_keymap) | 0.0.1-alpha.1 | 0 | Contributor-extensible terminal keybinding registry for bcode |
-| 2026-12-14 13:28:00 | [rollover-model](https://crates.io/crates/rollover-model) | 1.0.0 | 0 | Data types and report schema for Rollover (no I/O) |
-| 2026-12-14 13:28:01 | [rollover-sandbox](https://crates.io/crates/rollover-sandbox) | 1.0.0 | 0 | Sandbox for Rollover's external tools: bubblewrap command builder, limits, watc… |
-| 2026-12-14 13:28:02 | [rollover-elf](https://crates.io/crates/rollover-elf) | 1.0.0 | 0 | ELF fact extraction for Rollover |
-| 2026-12-14 13:28:02 | [rollover-emu](https://crates.io/crates/rollover-emu) | 1.0.0 | 0 | Dynamic confirmation for Rollover: qemu-user runner, clock shim, probes, strace… |
-| 2026-12-14 13:28:03 | [rollover-fs](https://crates.io/crates/rollover-fs) | 1.0.0 | 0 | Safe root-file-system access for Rollover: SafeRoot resolution, walker, file ty… |
-| 2026-12-14 13:28:48 | [mfm-rs](https://crates.io/crates/mfm-rs) | 0.1.0 | 0 | Experimental Rust parser and serializer for Misskey Flavored Markdown with borr… |
-| 2026-12-14 13:29:13 | [remote-id-serial](https://crates.io/crates/remote-id-serial) | 0.1.0 | 0 | Parse and check ANSI/CTA-2063-A drone serial numbers (the serial in a Remote ID… |
-| 2026-12-14 13:30:01 | [bald-macho-call-graph-order](https://crates.io/crates/bald-macho-call-graph-order) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 13:30:10 | [trustunnel](https://crates.io/crates/trustunnel) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 13:30:19 | [opo-feel](https://crates.io/crates/opo-feel) | 0.1.0 | 0 | Evaluator for the FEEL subset used by OPO formulas (spec §4.4) |
-| 2026-12-14 13:30:20 | [opo-ifcx](https://crates.io/crates/opo-ifcx) | 0.1.0 | 0 | Read, write and compose IFCX documents (IFCX alpha) for OPO |
-| 2026-12-14 13:30:20 | [opo-model](https://crates.io/crates/opo-model) | 0.1.0 | 0 | Types for the opo:: attributes of OPO objects (schema 0.1) |
-| 2026-12-14 13:30:22 | [opo-recipe](https://crates.io/crates/opo-recipe) | 0.1.0 | 0 | Geometry kernel that runs OPO recipes (spec §4.5) |
-| 2026-12-14 13:30:23 | [opo-check](https://crates.io/crates/opo-check) | 0.1.0 | 0 | Validate OPO objects: schema, composition, names, evaluation, IFC mapping, bake… |
-| 2026-12-14 13:31:26 | [faa-tfr](https://crates.io/crates/faa-tfr) | 0.1.0 | 0 | Is this point inside an FAA Temporary Flight Restriction right now? Reads the f… |
-| 2026-12-14 13:32:14 | [tensorust](https://crates.io/crates/tensorust) | 0.1.0 | 0 | Official async Rust client for the Tensorust APIs: restricted-party screening f… |
-| 2026-12-14 13:37:32 | [bcode_path_display](https://crates.io/crates/bcode_path_display) | 0.0.1-alpha.1 | 0 | Bounded, working-directory-relative path presentation for Bcode |
-| 2026-12-14 13:38:26 | [rollover-heur](https://crates.io/crates/rollover-heur) | 1.0.0 | 0 | Disassembly heuristics for Rollover (Capstone is confined to this crate) |
-| 2026-12-14 13:39:14 | [cie-mrz](https://crates.io/crates/cie-mrz) | 0.1.0 | 0 | ICAO 9303 MRZ parsing and check digit validation for ID cards, passports and vi… |
-| 2026-12-14 13:39:16 | [cie-emrtd](https://crates.io/crates/cie-emrtd) | 0.1.0 | 0 | Transport-independent ICAO 9303 chip access, CIE NIS and optional signature ver… |
-| 2026-12-14 13:39:18 | [cie-rs](https://crates.io/crates/cie-rs) | 0.1.0 | 0 | Read the Italian electronic identity card (CIE) over NFC or PC/SC |
-| 2026-12-14 13:40:11 | [bald-macho-coalesce](https://crates.io/crates/bald-macho-coalesce) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 13:40:11 | [turboquant-wasm](https://crates.io/crates/turboquant-wasm) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 13:42:42 | [glory-runtime-types](https://crates.io/crates/glory-runtime-types) | 0.13.0 | 0 | Shared runtime identity and profiling for Glory |
-| 2026-12-14 13:42:44 | [iridium-wsl-macros](https://crates.io/crates/iridium-wsl-macros) | 0.2.3 | 0 | Proc macros for the iridium-wsl library |
-| 2026-12-14 13:42:49 | [glory-href](https://crates.io/crates/glory-href) | 0.13.0 | 0 | Shared link target policy for Glory templates and semantic links |
-| 2026-12-14 13:47:32 | [bcode_presentation_policy_models](https://crates.io/crates/bcode_presentation_policy_models) | 0.0.1-alpha.1 | 0 | Renderer-neutral structural presentation facts, properties, and rules for bcode |
-| 2026-12-14 13:48:34 | [iridium-wsl](https://crates.io/crates/iridium-wsl) | 0.2.3 | 0 | A modern Wayland shell library wrapping layer-shika |
-| 2026-12-14 13:48:35 | [rollover-image](https://crates.io/crates/rollover-image) | 1.0.0 | 0 | Firmware image facts for Rollover: kernel banner and configuration, file-system… |
-| 2026-12-14 13:49:18 | [git-org-task](https://crates.io/crates/git-org-task) | 0.2.0 | 0 | Org-mode tickets stored in a git ref, written through Emacs |
-| 2026-12-14 13:49:41 | [typebash](https://crates.io/crates/typebash) | 0.1.0 | 0 | Compile a typed subset of TypeScript to standalone bash scripts |
-| 2026-12-14 13:50:04 | [bald-macho-commands](https://crates.io/crates/bald-macho-commands) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 13:50:11 | [velog-cli](https://crates.io/crates/velog-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 13:57:21 | [observed_otel](https://crates.io/crates/observed_otel) | 0.1.0 | 0 | OpenTelemetry destinations for the observed crate |
-| 2026-12-14 13:57:46 | [morphstate](https://crates.io/crates/morphstate) | 0.1.0 | 0 | Typestate structs whose states hold their data, with generated transitions |
-| 2026-12-14 13:57:52 | [voxalign-gui](https://crates.io/crates/voxalign-gui) | 0.3.0 | 0 | A window to try voxalign: forced alignment of text to speech |
-| 2026-12-14 13:58:45 | [rollover-kb](https://crates.io/crates/rollover-kb) | 1.0.0 | 0 | Knowledge-base loading and validation for Rollover |
-| 2026-12-14 13:59:48 | [laravel-rust-tenants](https://crates.io/crates/laravel-rust-tenants) | 0.1.0 | 0 | Multi-tenancy for Laravel Rust: tenant identification, scoped bootstrappers, da… |
-| 2026-12-14 14:00:08 | [bald-macho-driver-ld64](https://crates.io/crates/bald-macho-driver-ld64) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 14:00:10 | [vidir-rs](https://crates.io/crates/vidir-rs) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 14:00:14 | [laravel-rust-sitemap](https://crates.io/crates/laravel-rust-sitemap) | 0.1.0 | 0 | XML Sitemap and Sitemap Index (Sitemaps 0.9) builder and HTTP responses for Lar… |
-| 2026-12-14 14:02:59 | [vitrina-codegen](https://crates.io/crates/vitrina-codegen) | 0.1.0 | 0 | The vitrina model and its emitters: a model goes in, tokens come out. |
-| 2026-12-14 14:03:25 | [vitrina-grammar](https://crates.io/crates/vitrina-grammar) | 0.1.0 | 0 | The `#[view(...)]` attribute parser, shared by the derive and by other proc-mac… |
-| 2026-12-14 14:03:44 | [vitrina-derive](https://crates.io/crates/vitrina-derive) | 0.1.0 | 0 | The `#[derive(View)]` proc-macro entry point; use it through the `vitrina` crat… |
-| 2026-12-14 14:04:00 | [vitrina](https://crates.io/crates/vitrina) | 0.1.0 | 0 | Accessors, constructors and enum helpers, generated by a derive macro and a cod… |
-| 2026-12-14 14:04:04 | [aplint](https://crates.io/crates/aplint) | 0.1.0 | 0 | An extremely fast Salesforce Apex linter, written in Rust |
-| 2026-12-14 14:04:44 | [hdf5-pure-engine](https://crates.io/crates/hdf5-pure-engine) | 0.0.0 | 0 | Pure-Rust HDF5 file reading, writing, editing, and repacking engine |
-| 2026-12-14 14:04:45 | [hdf5-pure-fs](https://crates.io/crates/hdf5-pure-fs) | 0.0.0 | 0 | Pure-Rust HDF5 filesystem storage, locking, and crash-safe durability |
-| 2026-12-14 14:04:45 | [hdf5-pure-io](https://crates.io/crates/hdf5-pure-io) | 0.0.0 | 0 | Pure-Rust HDF5 portable storage I/O traits, caching, and in-memory backends |
-| 2026-12-14 14:04:46 | [hdf5-pure-mat](https://crates.io/crates/hdf5-pure-mat) | 0.0.0 | 0 | Pure-Rust MATLAB v7.3 (.mat) conventions on top of HDF5 |
-| 2026-12-14 14:05:56 | [konomanoasa-tree-sitter-markdown](https://crates.io/crates/konomanoasa-tree-sitter-markdown) | 0.1.0 | 0 | Tree-sitter grammar for Markdown. |
-| 2026-12-14 14:08:55 | [rollover-unpack](https://crates.io/crates/rollover-unpack) | 1.0.0 | 0 | Firmware image unpacking for Rollover: unblob in the sandbox, chunk report, roo… |
-| 2026-12-14 14:10:01 | [bald-macho-driver-paths](https://crates.io/crates/bald-macho-driver-paths) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 14:10:11 | [yarax](https://crates.io/crates/yarax) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 14:10:24 | [forward-sdk](https://crates.io/crates/forward-sdk) | 26.12.1 | 0 | Rust SDK for the Forward Networks REST API. |
-| 2026-12-14 14:12:29 | [lanfold-platform](https://crates.io/crates/lanfold-platform) | 0.0.1 | 0 | Lanfold platform detection, backend traits and capabilities. |
-| 2026-12-14 14:12:41 | [lanfold-cli](https://crates.io/crates/lanfold-cli) | 0.0.1 | 0 | Lanfold command-line interface (`lanfold`, alias `lf`). |
-| 2026-12-14 14:12:43 | [lanfold](https://crates.io/crates/lanfold) | 0.0.1 | 0 | LuCI-style web control panel for Linux routers, gateways and container hosts, o… |
-| 2026-12-14 14:16:28 | [smg-gateway-api](https://crates.io/crates/smg-gateway-api) | 0.1.0 | 0 | Kubernetes Gateway API and Gateway API Inference Extension support for SMG: res… |
+| 2026-12-14 14:19:10 | [rollover-analysis](https://crates.io/crates/rollover-analysis) | 1.0.0 | 0 | System model and rule engine for Rollover |
+| 2026-12-14 14:19:41 | [smg-worker](https://crates.io/crates/smg-worker) | 0.1.0 | 0 | Worker wire types, settings and optional runtime for SMG |
+| 2026-12-14 14:19:59 | [phoenixcliparser](https://crates.io/crates/phoenixcliparser) | 1.0.0 | 0 | CLI parser that creates and register a file containing the CLI description for… |
+| 2026-12-14 14:20:01 | [bald-macho-dylib-plan](https://crates.io/crates/bald-macho-dylib-plan) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 14:20:10 | [yuku](https://crates.io/crates/yuku) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 14:20:24 | [derec-postgres-sqlx](https://crates.io/crates/derec-postgres-sqlx) | 1.0.0-alpha.5 | 0 | Postgres implementations of the DeRec protocol stores, built on sqlx. |
+| 2026-12-14 14:20:58 | [gpui-storybook-cli](https://crates.io/crates/gpui-storybook-cli) | 0.12.0 | 0 | Drive a GPUI Storybook application over its MCP stdio interface |
+| 2026-12-14 14:21:24 | [jazmin](https://crates.io/crates/jazmin) | 0.0.0 | 0 | Name held for the Rust library of JAZMIN, a compact, indexed, optionally encryp… |
+| 2026-12-14 14:27:12 | [ayyceedee](https://crates.io/crates/ayyceedee) | 0.1.0 | 0 | cd into the scratch, artifact and state directories of your coding agents' sess… |
+| 2026-12-14 14:27:35 | [miniwire](https://crates.io/crates/miniwire) | 0.1.0 | 0 | Sans-I/O no_std wire-protocol pipeline for embedded streams & datagrams: plugga… |
+| 2026-12-14 14:28:22 | [hio_compress](https://crates.io/crates/hio_compress) | 0.1.0 | 0 | Zero-dyn HTTP content-coding contract for hio: RFC 9110 Accept-Encoding negotia… |
+| 2026-12-14 14:29:20 | [rollover-report](https://crates.io/crates/rollover-report) | 1.0.0 | 0 | Report rendering for Rollover: JSON, HTML, text |
+| 2026-12-14 14:30:11 | [zapret2](https://crates.io/crates/zapret2) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 14:30:11 | [bald-macho-icf-candidates](https://crates.io/crates/bald-macho-icf-candidates) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 14:30:46 | [laravel-rust-short-url-core](https://crates.io/crates/laravel-rust-short-url-core) | 0.1.0 | 0 | Rust port of ashallendesign/short-url: framework-free short URL validation, key… |
+| 2026-12-14 14:30:49 | [laravel-rust-short-url](https://crates.io/crates/laravel-rust-short-url) | 0.1.0 | 0 | Rust port of ashallendesign/short-url: short URLs with database storage, redire… |
+| 2026-12-14 14:33:26 | [laravel-rust-money-core](https://crates.io/crates/laravel-rust-money-core) | 0.1.0 | 0 | Rust port of akaunting/laravel-money: framework-free exact decimal money value… |
+| 2026-12-14 14:33:30 | [laravel-rust-money](https://crates.io/crates/laravel-rust-money) | 0.1.0 | 0 | Rust port of akaunting/laravel-money: exact decimal money value objects, curren… |
+| 2026-12-14 14:35:09 | [bmux_unicode_segmentation](https://crates.io/crates/bmux_unicode_segmentation) | 0.0.1-alpha.5 | 0 | Unicode extended grapheme segmentation for bmux |
+| 2026-12-14 14:35:14 | [bmux_cell_geometry](https://crates.io/crates/bmux_cell_geometry) | 0.0.1-alpha.5 | 0 | Shared Unicode terminal cell geometry for bmux |
+| 2026-12-14 14:35:20 | [bmux_color](https://crates.io/crates/bmux_color) | 0.0.1-alpha.5 | 0 | Terminal-independent color values and perceptual color math for bmux |
+| 2026-12-14 14:35:25 | [bmux_deflate](https://crates.io/crates/bmux_deflate) | 0.0.1-alpha.5 | 0 | DEFLATE, zlib and gzip compression with CRC-32 and Adler-32 for BMUX |
+| 2026-12-14 14:37:26 | [nomd-common](https://crates.io/crates/nomd-common) | 0.1.0-alpha.5 | 0 | Shared API types and configuration for nomd |
+| 2026-12-14 14:37:32 | [bmux_gif](https://crates.io/crates/bmux_gif) | 0.0.1-alpha.5 | 0 | GIF decoding, compositing and compact animation encoding with no dependencies |
+| 2026-12-14 14:38:46 | [smg-service-discovery](https://crates.io/crates/smg-service-discovery) | 0.1.0 | 0 | Worker discovery for SMG: the Kubernetes, file, Slurm and Consul providers and… |
+| 2026-12-14 14:39:30 | [nomd-entity](https://crates.io/crates/nomd-entity) | 0.1.0-alpha.5 | 0 | SeaORM database entities for nomd |
+| 2026-12-14 14:39:50 | [rollover](https://crates.io/crates/rollover) | 1.0.0 | 0 | Find 2036/2038 time bombs in firmware you cannot rebuild: scans firmware images… |
+| 2026-12-14 14:40:11 | [zsh-history](https://crates.io/crates/zsh-history) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 14:40:12 | [bald-macho-incr-image](https://crates.io/crates/bald-macho-incr-image) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 14:41:33 | [nomd-migration](https://crates.io/crates/nomd-migration) | 0.1.0-alpha.5 | 0 | Database migrations for nomd |
+| 2026-12-14 14:43:46 | [colorocket](https://crates.io/crates/colorocket) | 2.0.1 | 0 | Dual Native/WASM Rust SDK for libcolorocket & colorocket_wasm (ICC color manage… |
+| 2026-12-14 14:44:09 | [nomd-frontend](https://crates.io/crates/nomd-frontend) | 0.1.0-alpha.5 | 0 | Web frontend for nomd |
+| 2026-12-14 14:45:57 | [laravel-rust-polar](https://crates.io/crates/laravel-rust-polar) | 0.1.0 | 0 | Polar.sh REST checkout and customer-portal client, verified webhooks, and confi… |
+| 2026-12-14 14:46:05 | [hyperlynx](https://crates.io/crates/hyperlynx) | 0.1.1 | 0 | Crate for parsing HyperLynx files |
+| 2026-12-14 14:46:26 | [nomd-server](https://crates.io/crates/nomd-server) | 0.1.0-alpha.5 | 0 | HTTP API and web application server for nomd |
+| 2026-12-14 14:47:32 | [bmux_named_pipe](https://crates.io/crates/bmux_named_pipe) | 0.0.1-alpha.5 | 0 | Windows named pipes private to the current user |
+| 2026-12-14 14:48:37 | [nomd](https://crates.io/crates/nomd) | 0.1.0-alpha.5 | 0 | Personal work desk with linked AI coding sessions |
+| 2026-12-14 14:49:29 | [goichi-redis](https://crates.io/crates/goichi-redis) | 0.0.1 | 0 | Redis stores for goichi: rate limits, sessions, cache, idempotency keys and pub… |
+| 2026-12-14 14:50:08 | [bald-macho-incr-import-strength](https://crates.io/crates/bald-macho-incr-import-strength) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 14:51:20 | [smg-grand-central](https://crates.io/crates/smg-grand-central) | 0.1.0 | 0 | Grand Central: the routing engine (a bounded view, a typed decision, a lifecycl… |
+| 2026-12-14 14:51:25 | [identicons](https://crates.io/crates/identicons) | 0.2.0-alpha.2 | 0 | Deterministic, GitHub-inspired binary identicons |
+| 2026-12-14 14:51:28 | [identicons-cli](https://crates.io/crates/identicons-cli) | 0.2.0-alpha.2 | 0 | Generate deterministic identicons from numeric IDs, text, or files |
+| 2026-12-14 14:55:29 | [dyn-rt-uri](https://crates.io/crates/dyn-rt-uri) | 2.0.0 | 0 | dyn-rt uri module (ADR 0002/0007): a general-purpose RFC 3986 (STD 66) URI pars… |
+| 2026-12-14 14:55:36 | [dyn-rt-comrak-markdown](https://crates.io/crates/dyn-rt-comrak-markdown) | 2.0.0 | 0 | dyn-rt comrak-markdown module: markdown as a mutable tree AST — the domain IS c… |
+| 2026-12-14 14:55:44 | [dyn-rt-jsonpath](https://crates.io/crates/dyn-rt-jsonpath) | 2.0.0 | 0 | dyn-rt jsonpath module: JSONPath AST (domain), parse use cases (application), r… |
+| 2026-12-14 14:55:59 | [dyn-rt-uri-matcher](https://crates.io/crates/dyn-rt-uri-matcher) | 2.0.0 | 0 | dyn-rt uri-matcher module: a general-purpose URI PATTERN matching engine (zenoh… |
+| 2026-12-14 14:57:19 | [pg-boss-rs](https://crates.io/crates/pg-boss-rs) | 0.1.0 | 0 | A PostgreSQL job queue for Rust, inspired by pg-boss and database-compatible wi… |
+| 2026-12-14 14:57:32 | [bmux_socket_path](https://crates.io/crates/bmux_socket_path) | 0.0.1-alpha.5 | 0 | Unix socket addresses for socket paths of any length |
+| 2026-12-14 14:58:11 | [dyn-rt-jupyter-protocol](https://crates.io/crates/dyn-rt-jupyter-protocol) | 2.0.0 | 0 | dyn-rt jupyter-protocol module (ADR 0018): Jupyter Messaging Protocol 5.4 wire… |
+| 2026-12-14 14:58:29 | [pg_log_proto](https://crates.io/crates/pg_log_proto) | 1.0.0 | 0 | Wire format shared by pg_log_streamer and its receiver: LogEntry, Severity, and… |
+| 2026-12-14 14:58:31 | [pg_log_receiver](https://crates.io/crates/pg_log_receiver) | 1.0.0 | 0 | Standalone QUIC server that receives, decodes, and writes PostgreSQL log record… |
+| 2026-12-14 14:58:31 | [pg_log_streamer](https://crates.io/crates/pg_log_streamer) | 1.0.0 | 0 | PostgreSQL extension that streams server log records over QUIC to a remote rece… |
+| 2026-12-14 15:00:03 | [bald-macho-load-types](https://crates.io/crates/bald-macho-load-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 15:02:52 | [tt-stack](https://crates.io/crates/tt-stack) | 0.1.1 | 0 | A terminal UI for git that shows a stack of pull request branches as one timeli… |
+| 2026-12-14 15:03:54 | [dyn-rt-jupyter-server](https://crates.io/crates/dyn-rt-jupyter-server) | 2.0.0 | 0 | dyn-rt jupyter-server module (ADR 0019): the default composed jupyter server —… |
+| 2026-12-14 15:06:45 | [geolith-seam](https://crates.io/crates/geolith-seam) | 0.0.1 | 0 | Geolith Seam: OpenStreetMap and Overture as analysis-ready GeoParquet, with lic… |
+| 2026-12-14 15:07:32 | [bmux_presentation_scene](https://crates.io/crates/bmux_presentation_scene) | 0.0.1-alpha.5 | 0 | Neutral retained presentation contract for bmux: paint vocabulary, scenes, plac… |
+| 2026-12-14 15:08:18 | [atlas-casefold](https://crates.io/crates/atlas-casefold) | 26.1.0-a | 0 | The case-insensitive name fold of Linux casefold folders (ext4 and F2FS, Unicod… |
+| 2026-12-14 15:08:25 | [atlas-dsstore](https://crates.io/crates/atlas-dsstore) | 26.1.0-a | 0 | Read and write the macOS Finder .DS_Store file: its buddy allocator and B-tree,… |
+| 2026-12-14 15:08:43 | [atlas-picker](https://crates.io/crates/atlas-picker) | 26.1.0-a | 0 | Show Disk Atlas as your app's open, save and folder dialog on Windows, macOS an… |
+| 2026-12-14 15:08:45 | [kenqe](https://crates.io/crates/kenqe) | 0.0.1 | 0 | Within your ken. |
+| 2026-12-14 15:08:55 | [atlas-affs](https://crates.io/crates/atlas-affs) | 26.1.0-a | 0 | Read and write Amiga OFS and FFS volumes (ADF floppies and HDF hard disk images… |
+| 2026-12-14 15:09:05 | [atlas-archive](https://crates.io/crates/atlas-archive) | 26.1.0-a | 0 | Read-only parsers for cpio, ar, CAB, LHA and StuffIt archives, with their decom… |
+| 2026-12-14 15:10:04 | [opo-engine](https://crates.io/crates/opo-engine) | 0.1.0 | 0 | The OPO engine for applications: load objects, evaluate them, get exact NURBS g… |
+| 2026-12-14 15:10:07 | [opo-build](https://crates.io/crates/opo-build) | 0.1.0 | 0 | Bake fallback geometry and pack or unpack .opo packages |
+| 2026-12-14 15:10:09 | [bald-macho-loh](https://crates.io/crates/bald-macho-loh) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 15:10:17 | [opo-render](https://crates.io/crates/opo-render) | 0.1.0 | 0 | SVG plans and 3D previews of OPO objects, hatched from their own materials |
+| 2026-12-14 15:10:27 | [opo-source](https://crates.io/crates/opo-source) | 0.1.0 | 0 | Read, compile and export the YAML sources of OPO objects (proposal 0002) |
+| 2026-12-14 15:10:30 | [opo-ifc](https://crates.io/crates/opo-ifc) | 0.1.0 | 0 | Write OPO scenes as IFC 4.3 (STEP) files: walls, openings and the objects in th… |
+| 2026-12-14 15:10:40 | [opo-cli](https://crates.io/crates/opo-cli) | 0.1.0 | 0 | The opo command: check, build, pack and render OPO objects |
+| 2026-12-14 15:10:42 | [nltk-resf-infra](https://crates.io/crates/nltk-resf-infra) | 1.0.0 | 0 | Layer-0 infrastructure, security sandboxing, codecs, and downloader primitives… |
+| 2026-12-14 15:10:47 | [brok-sync](https://crates.io/crates/brok-sync) | 0.28.1 | 0 | Manifest-driven synchronization of Brokspace index snapshots through S3-compati… |
+| 2026-12-14 15:10:50 | [nltk-resf-core](https://crates.io/crates/nltk-resf-core) | 1.0.0 | 0 | Layer-1 core NLP data structures, grammars, probability distributions, and logi… |
+| 2026-12-14 15:10:59 | [nltk-resf-text](https://crates.io/crates/nltk-resf-text) | 1.0.0 | 0 | Layer-2 tokenization, Punkt sentence segmentation, stemming, metrics, and collo… |
+| 2026-12-14 15:11:01 | [laravel-pushover](https://crates.io/crates/laravel-pushover) | 0.1.0 | 0 | Pushover notifications for Laravel for Rust: a port of laravel-notification-cha… |
+| 2026-12-14 15:11:09 | [nltk-resf-corpus](https://crates.io/crates/nltk-resf-corpus) | 1.0.0 | 0 | Layer-3 corpus readers, pure-Rust encodings, WordNet, and lexical resource load… |
+| 2026-12-14 15:11:22 | [nltk-resf-nlp](https://crates.io/crates/nltk-resf-nlp) | 1.0.0 | 0 | Layer-4 statistical NLP algorithms: classification, clustering, language models… |
+| 2026-12-14 15:12:16 | [dyn-rt-md-directive](https://crates.io/crates/dyn-rt-md-directive) | 2.0.0 | 0 | dyn-rt md-directive module (ADR 0018/0019, rewritten): the generic markdown-dir… |
+| 2026-12-14 15:15:28 | [ratematch](https://crates.io/crates/ratematch) | 0.1.0 | 0 | Coordinate maps: code-to-transmitted-block index schedules, interleavers, forwa… |
+| 2026-12-14 15:16:23 | [nltk-resf-parse](https://crates.io/crates/nltk-resf-parse) | 1.0.0 | 0 | Layer-5 chunking, CFG/PCFG/feature chart parsing, dependency parsing, CCG, and… |
+| 2026-12-14 15:17:06 | [gguf_inspector](https://crates.io/crates/gguf_inspector) | 0.1.0 | 0 | Fast GGUF model header, tensor, and RAM estimator library with CLI and PyO3 Pyt… |
+| 2026-12-14 15:17:23 | [kaskade](https://crates.io/crates/kaskade) | 1.2.1 | 0 | Tor with hand-picked entry, middle and exit countries: terminal UI with a world… |
+| 2026-12-14 15:17:33 | [bmux_raster](https://crates.io/crates/bmux_raster) | 0.0.1-alpha.5 | 0 | Bounded raster decoding and pixel operations for BMUX |
 
 ## Data source
 
