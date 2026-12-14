@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T22:20:13.810316Z,bald-lto-common-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T22:27:54.859851Z,ely-nsh-education,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY education components, composed of ely-base."
+2026-12-14T22:30:08.682806Z,bald-lto-extraction-history,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T22:32:19.633148Z,skopos-tui,0.4.0,0,0,https://github.com/DoffuXx/skopos,"TUI viewer for live Claude Code tool calls: readable output, pipelines, JSON, diffs, subagents"
+2026-12-14T22:38:03.888451Z,ely-nsh-energy,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY energy and power components, composed of ely-base."
+2026-12-14T22:39:13.799499Z,pg-client-core,0.2.0,0,0,https://github.com/slipstreamhq/pg-client-core,"Pure-Rust, runtime-agnostic, #![forbid(unsafe_code)] driverless thread-per-core (!Send) PostgreSQL client & per-shard connection pool core with pipelining, cancellation safety, TLS (rustls), and COPY."
+2026-12-14T22:39:26.938326Z,neolint,0.0.0,0,0,https://github.com/okensu/neolint,The gardener for AI-grown code.
+2026-12-14T22:40:09.60205Z,bald-lto-initial-bindings,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T22:40:44.550304Z,slurs,0.1.0,0,0,,Placeholder for a future project
+2026-12-14T22:41:39.368079Z,slums,0.1.0,0,0,,Placeholder for a future project
+2026-12-14T22:47:55.774248Z,ely-nsh-finance,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY finance and trading components, composed of ely-base."
+2026-12-14T22:49:48.806973Z,cobia-sdk-macros,0.1.0,0,0,https://github.com/getcobia/cobia,The macros of the Cobia extension SDK
+2026-12-14T22:49:58.279578Z,cobia-sdk,0.1.0,0,0,https://github.com/getcobia/cobia,Write Cobia extensions in Rust
+2026-12-14T22:50:07.239335Z,pg-client-tokio,0.2.0,0,0,https://github.com/slipstreamhq/pg-client-tokio,"Driverless, thread-per-core (!Send) PostgreSQL client & per-shard connection pool for Tokio LocalSet / LocalRuntime, powered by pg-client-core."
+2026-12-14T22:50:10.235946Z,bald-macho-debug,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T22:50:24.121266Z,cargo-cobia,0.1.0,0,0,https://github.com/getcobia/cobia,"Make, build, try and sign Cobia extensions"
+2026-12-14T22:54:41.46274Z,pci_configuration_space,0.1.0,0,0,https://github.com/partsfoundry/pci_configuration_space,"PCI configuration-space decoding over an access trait: ECAM addressing, bus walks, BAR sizing, capability lists, and the interrupt capabilities"
+2026-12-14T22:56:13.784425Z,taracea-core,0.1.0,0,0,https://github.com/taracea/taracea,"Core semantic tree, events, effects and validation for Taracea."
+2026-12-14T22:56:33.297667Z,taracea-layout,0.1.0,0,0,https://github.com/taracea/taracea,Shared flex layout and per-media snapping for the Taracea cross-platform UI framework.
+2026-12-14T22:57:33.200443Z,taracea-abi,0.1.0,0,0,https://github.com/taracea/taracea,Generated WIT bindings and core conversions for the Taracea app ABI.
+2026-12-14T22:57:44.197604Z,taracea-host-core,0.1.0,0,0,https://github.com/taracea/taracea,Shared command trace and identity diffing for Taracea hosts.
+2026-12-14T22:58:37.310602Z,topcoat-calendar,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-calendar,"Date ranges, presets and comparison periods for Topcoat"
+2026-12-14T22:58:39.46212Z,topcoat-flow,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-flow,Node diagrams and editable workflow canvases for Topcoat
+2026-12-14T22:58:41.553227Z,topcoat-forms,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-forms,Multi-step forms with shared browser and Rust validation
+2026-12-14T22:58:43.354998Z,topcoat-kanban,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-kanban,Project boards with card ordering and work limits
+2026-12-14T22:58:45.268087Z,topcoat-editor,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-editor,Markdown editing with a Rust preview
+2026-12-14T23:00:09.576835Z,topcoat-tree,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-tree,"Searchable, editable trees with drag and drop"
+2026-12-14T23:00:09.704426Z,bald-macho-driver-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T23:00:49.967226Z,taracea-wasm,0.1.0,0,0,https://github.com/taracea/taracea,"Sandboxed wasm component loader for Taracea apps, backed by wasmtime."
+2026-12-14T23:00:53.751892Z,taracea-headless,0.1.0,0,0,https://github.com/taracea/taracea,A deterministic tree host for Taracea tests and conformance.
+2026-12-14T23:02:48.993093Z,laravel-shipping-calculator,0.1.0,0,0,https://github.com/riseno/laravel-shipping-calculator,"Shipping costs for Laravel Rust: your own rates by zone, weight or price, and live carrier quotes from Shippo or your own provider, combined, cached, and falling back to your rates when a carrier is…"
+2026-12-14T23:06:10.839263Z,patina_sbom,0.1.0,0,0,https://github.com/OpenDevicePartnership/patina-components,SBOM ACPI table publication before ExitBootServices.
+2026-12-14T23:10:03.648453Z,topcoat-timeline,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-timeline,Interactive Gantt charts with task dependencies
+2026-12-14T23:10:14.525259Z,bald-macho-dylib-search,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T23:10:50.183596Z,taracea-conformance,0.1.0,0,0,https://github.com/taracea/taracea,"Scripted apps, golden JSON and validation harness for Taracea."
+2026-12-14T23:15:06.869212Z,ci-setup,0.3.3,0,0,https://github.com/tinkworks/ci-setup,"Gets a CI job ready in one step: the code, the pinned Rust toolchain and the dependency cache, at the same time."
+2026-12-14T23:17:30.640888Z,zenav1-aom-dsp,0.1.0,0,0,https://github.com/imazen/zenav1-aom,"Consolidated DSP kernels for the pure-Rust libaom v3.15.3 port: transform, quant, txb, cdef, restore, intra, loopfilter, dist, inter, convolve, recon, dispatch, and the MSAC entropy coder."
+2026-12-14T23:18:09.207634Z,wolfgang,0.1.0,0,0,https://github.com/almanaculum/almanaculum,"Deterministic agent orchestration framework and swarm coordination crate for Marcellus: write-ownership leasing, mailbox framing, and UI projection."
+2026-12-14T23:18:28.431734Z,zenav1-aom-decode,0.1.0,0,0,https://github.com/imazen/zenav1-aom,"Pure-Rust AV1 decoder tested against libaom v3.15.3: tile reconstruction, intra/inter prediction, inverse transform, deblock, CDEF, loop restoration, superres, and film grain."
+2026-12-14T23:18:35.75114Z,zenav1-aom-encode,0.1.0,0,0,https://github.com/imazen/zenav1-aom,"Pure-Rust AV1 encoder tested against libaom v3.15.3: all-intra key-frame and GOOD video encoding with RD partition/mode/transform search, quantization, entropy coding, and bitstream packing."
