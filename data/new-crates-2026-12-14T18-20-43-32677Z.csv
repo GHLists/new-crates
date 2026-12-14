@@ -1,0 +1,92 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T17:20:59.557847Z,erbcc-lang,0.1.0,0,0,https://github.com/Poboking/emuera-lsp,"Emuera ERB language frontend: lexer, logical-line reader, statement parser and word tables (extracted from erbcc-rs)"
+2026-12-14T17:21:35.505584Z,emuera-lsp,0.2.0,0,0,https://github.com/Poboking/emuera-lsp,"High-performance language server for Emuera ERB: compiler-parity diagnostics, completion, hover, navigation, semantic tokens"
+2026-12-14T17:22:43.280068Z,erek-model-rn,0.1.0,0,0,https://github.com/erek-rs/erek,"React Native & Metro bundler lifecycle, TurboModule/NativeModules/JSBridge, and IFDS taint platform model pack for EREK"
+2026-12-14T17:26:11.144872Z,http-semantics,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Version-independent HTTP semantics (RFC 9110): field grammar, media types, content negotiation, dates, Retry-After, safe and idempotent methods, validators, conditional requests, range requests, Acce…"
+2026-12-14T17:26:52.602296Z,autotouch,0.1.0,0,0,https://github.com/Autotouch-AI/autotouch-rust,"Official Rust SDK for the Autotouch AI REST API — manage leads, companies, contact channels, and account authentication."
+2026-12-14T17:26:59.419162Z,rgnutls-async,0.1.1,0,0,,Async TCP TLS streams for rgnutls
+2026-12-14T17:27:31.75071Z,realnative-forms,0.1.0-alpha.13,0,0,https://github.com/ovvyx/realnative,"RealNative module: form controls: switch, checkbox, radio group, segmented control, select (SwiftUI and Jetpack Compose views)."
+2026-12-14T17:27:32.630738Z,bcode_forge_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,"Code forge models (repositories, pull requests) for bcode"
+2026-12-14T17:27:52.385129Z,jactionlint-config,0.0.1,0,0,https://github.com/jdx/jactionlint,"Internal crate of jactionlint: configuration, profiles, rule registry and ignores. No stability promise"
+2026-12-14T17:27:52.882874Z,jactionlint-core,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: findings and Go-compatible formatting. No stability promise
+2026-12-14T17:27:53.299919Z,jactionlint-data,0.0.1,0,0,https://github.com/jdx/jactionlint,"Internal crate of jactionlint: generated data about actions, events and runners. No stability promise"
+2026-12-14T17:27:53.625354Z,jactionlint-dependabot,0.0.1,0,0,https://github.com/jdx/jactionlint,"Internal crate of jactionlint: Dependabot configuration, action metadata and actions.lock. No stability promise"
+2026-12-14T17:27:53.858462Z,jactionlint-fix,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: automatic fixes and the update command. No stability promise
+2026-12-14T17:28:47.308467Z,ironrdp-daemon,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Reusable persistent RDP session daemon support
+2026-12-14T17:29:13.157039Z,radixox-mem,0.7.0,0,0,https://github.com/JoshuaBOUCHAT/radixox,"memcpy, memmove, memset, memcmp and bcmp in Rust for binaries without a libc"
+2026-12-14T17:30:11.111209Z,bald-pe-option-warnings,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T17:34:03.61028Z,crabspec,0.1.0,0,0,https://github.com/Wolg/crabspec,"Generate Axum servers from OpenAPI 3.0/3.1 and TypeSpec specs: routing, typed requests and responses, validation"
+2026-12-14T17:34:36.938305Z,laravel-rust-microsoft-teams-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-microsoft-teams,"Rust port of laravel-notification-channels/microsoft-teams: framework-free Microsoft Teams Adaptive Card builder and incoming webhook client. Community package, not affiliated with Laravel."
+2026-12-14T17:34:39.842849Z,laravel-rust-microsoft-teams,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-microsoft-teams,"Rust port of laravel-notification-channels/microsoft-teams: Microsoft Teams notification channel using Adaptive Cards over incoming webhooks. Community package, not affiliated with Laravel."
+2026-12-14T17:35:03.934546Z,celliary-core,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Signed journal entries and replicated state for Celliary
+2026-12-14T17:36:15.955361Z,celliary-journal,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Durable storage and replication for the Celliary journal
+2026-12-14T17:36:16.639108Z,celliary-manifest,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Application manifest parsing and validation for Celliary
+2026-12-14T17:36:17.476844Z,celliary-obs,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Metrics and observability for Celliary
+2026-12-14T17:36:18.787065Z,celliary-trust,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,"Identity, authentication and key management for Celliary"
+2026-12-14T17:37:00.163663Z,meros-types,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros shared identity, references, type keys, revisions and error contracts"
+2026-12-14T17:37:08.525983Z,meros-provenance,0.1.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros explicit provenance tag semantics
+2026-12-14T17:37:11.994152Z,meros-object,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros object model, type keys registry and object metadata contracts"
+2026-12-14T17:37:15.451147Z,meros-schema,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros schema, roles, multiplicity and algebraic annotation contracts"
+2026-12-14T17:37:17.356775Z,jactionlint-yaml,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: a YAML node tree with the positions and tags of yaml.v4. No stability promise
+2026-12-14T17:37:18.526434Z,meros-scope,0.4.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros scope views, set algebra, reachability and dynamic scope semantics"
+2026-12-14T17:37:32.642803Z,bcode_git_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Portable git repository models for bcode
+2026-12-14T17:38:50.651004Z,worldwerks,0.0.1,0,0,https://github.com/mfelkey/worldwerks,"WorldWerks: an open-source multi-paradigm simulation studio (system dynamics, discrete-event, agent-based, hybrid). Name reserved; first release coming."
+2026-12-14T17:40:02.676024Z,celliary-cell,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Cell controller and scheduling for Celliary
+2026-12-14T17:40:08.411479Z,bald-pe-script-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T17:40:21.424816Z,spock_lint,0.0.0,0,0,https://github.com/leostera/spock,Placeholder reservation for spock_lint (part of the Spock model checker)
+2026-12-14T17:40:26.145537Z,spock_migrate,0.0.0,0,0,https://github.com/leostera/spock,Placeholder reservation for spock_migrate (part of the Spock model checker)
+2026-12-14T17:41:35.498803Z,stride-index-derive,0.1.0,0,0,https://github.com/DmitriyBalmashnov/stride-index,Procedural derive macros for stride-index
+2026-12-14T17:41:52.204178Z,stride-index,0.1.0,0,0,https://github.com/DmitriyBalmashnov/stride-index,"Zero-cost, type-driven mixed-radix multidimensional indexing for Rust structs and enums"
+2026-12-14T17:41:58.06919Z,laravel-rust-webauthn,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-webauthn,"W3C WebAuthn and FIDO2 passkey registration and authentication backed by webauthn-rs for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T17:42:03.349577Z,hddc,0.1.0,0,0,https://github.com/warith-harchaoui/some-scikit-learn-contributions,"High-Dimensional Data Clustering (HDDC): parsimonious Gaussian mixtures for n << p, numerically matched to scikit-mixture and HDclassif"
+2026-12-14T17:42:52.138505Z,h1-proto,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O HTTP/1.1 connection state machine (RFC 9110/9112; no_std, no_alloc capable, panic-free)."
+2026-12-14T17:43:10.710942Z,websocket-proto,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O WebSocket protocol state machines (RFC 6455/7692/8441/9220; no_std, no_alloc capable, panic-free)."
+2026-12-14T17:43:29.845059Z,h2-proto,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O HTTP/2 connection state machine (RFC 9113/7541/8441; no_std, no_alloc capable, panic-free)."
+2026-12-14T17:43:41.812508Z,gfc64,0.1.0,0,0,https://github.com/abevoelker/gfc64/tree/master/rust,"Short, unguessable codes from sequential ids: NIST FF1 format-preserving encryption, a 16 to 64-bit Feistel cipher, and Crockford base32 / base58 / decimal formatting with a check character. Gives th…"
+2026-12-14T17:43:42.14034Z,h3-proto,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O HTTP/3 Extended-CONNECT tunnel state machine (RFC 9114/9204/9220; no_std, no_alloc capable, panic-free)."
+2026-12-14T17:45:04.590822Z,gkv,0.1.1,0,0,https://github.com/Red-CF/gkv,"Read-only TUI bridging Google Cloud projects, GKE clusters and Artifact Registry image versions. Early demo: terminal shell only, data sources land in the next versions."
+2026-12-14T17:45:12.074739Z,prismengine-cli,1.0.0,0,0,https://git.omgrod.me/PrismEngine/cli,"PrismEngine CLI for creating, configuring, and building multi-platform games"
+2026-12-14T17:46:32.183389Z,meros-relation,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros relation instance bindings and validation semantics
+2026-12-14T17:47:21.656782Z,jactionlint-workflow,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: the syntax tree and parser of workflow files. No stability promise
+2026-12-14T17:48:11.005829Z,rqem-core,0.1.0,0,0,https://github.com/jojin1709/rqem,"Guest memory, address-space routing, IRQ routing and vCPU state for RQEM"
+2026-12-14T17:48:17.052204Z,rqem-block,0.1.0,0,0,https://github.com/jojin1709/rqem,"Disk image loading for RQEM: raw and qcow2 (read, write to allocated clusters)"
+2026-12-14T17:48:23.89499Z,rqem-net,0.1.0,0,0,https://github.com/jojin1709/rqem,"RQEM user-mode NAT (SLIRP) network stack: smoltcp gateway 10.0.2.2, DHCP, TCP/UDP proxying over std::net"
+2026-12-14T17:48:58.759463Z,rqem-devices,0.1.0,0,0,https://github.com/jojin1709/rqem,"RQEM devices: 16550 UART, PIT, 8259 PIC, CMOS, PS/2, PCI host bridge, VirtIO queues/blk"
+2026-12-14T17:49:09.03961Z,rqem-tcg,0.1.0,0,0,https://github.com/jojin1709/rqem,"RQEM TCG: modular IR, x86_64 translator skeleton and interpreter/JIT backend traits"
+2026-12-14T17:50:07.590552Z,bald-pe-section-discovery,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T17:50:08.542033Z,celliary-duty,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Agent duties and execution interfaces for Celliary
+2026-12-14T17:50:35.787018Z,ageleia-pm,0.1.0,0,0,https://github.com/guitarino/ageleia-pm,Markdown- and git-driven project management with a validating CLI and pre-commit hook
+2026-12-14T17:52:24.14945Z,formdata-proto,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O multipart/form-data reader (RFC 7578): an incremental event stream over a heap-free multipart framer, under caller-set limits. no_std, no_alloc capable, panic-free."
+2026-12-14T17:52:49.026661Z,jsonrpc-proto,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O building blocks for JSON-RPC 2.0 clients: error codes and their classes, outbound request ids, and the method trait that types a call. no_std."
+2026-12-14T17:54:23.476171Z,obs-sample,0.1.0,0,0,https://github.com/WyattAu/obs-kit,Timestamped observability sample records and fixed-capacity ring views
+2026-12-14T17:54:27.268911Z,obs-window,0.1.0,0,0,https://github.com/WyattAu/obs-kit,Time-bucket aggregation over recorded observability samples
+2026-12-14T17:54:29.834075Z,obs-slo,0.1.0,0,0,https://github.com/WyattAu/obs-kit,"SLI/SLO bookkeeping: error budgets, burn rates, multi-window conditions, dependency ceilings, coverage"
+2026-12-14T17:54:33.101871Z,obs-journey,0.1.0,0,0,https://github.com/WyattAu/obs-kit,"Session and journey spans with dual timestamps: queue/service split, TTFB/TTLB, variance attribution, commit wait"
+2026-12-14T17:54:35.8463Z,obs-queue,0.1.0,0,0,https://github.com/WyattAu/obs-kit,"Queueing decomposition and bounds: queue/service split, Kingman VUT, min-plus delay bound, coordinated-omission correction"
+2026-12-14T17:56:25.505946Z,meros-derivation,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros derivation contract, Lineage records and rule interfaces"
+2026-12-14T17:57:14.430025Z,jactionlint-expr,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: the ${{ }} expression language. No stability promise
+2026-12-14T17:58:42.901974Z,limob-desktop,0.1.0,0,0,,Windows 桌面自动化：Chromium CDP 浏览器控制、窗口、进程与本机 TCP 端口查询
+2026-12-14T18:00:04.341727Z,celliary-net,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Network control and routing for Celliary
+2026-12-14T18:00:07.850612Z,rqem-accel,0.1.0,0,0,https://github.com/jojin1709/rqem,RQEM execution backends: Windows Hypervisor Platform (WHPX) and TCG interpreter fallback
+2026-12-14T18:00:09.710622Z,bald-pe-write-debug,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T18:00:20.073631Z,vexrs-loadtest,0.2.0,0,0,https://github.com/askgui/Vexrs,"Teste de carga orientado à política do Vexrs: usuários virtuais por persona, expectativas do gate e invariantes de segurança sob concorrência"
+2026-12-14T18:01:01.31154Z,sec-graph,0.1.0,0,0,https://github.com/WyattAu/sec-kit,"Security posture graphs: attack paths, blast radius, escalation surfaces, k-core and interdependent percolation cascades over CSR"
+2026-12-14T18:03:17.56505Z,http-origin,0.1.0,0,0,https://github.com/nemynm/http-origin,Parse and compare HTTP and HTTPS origins from Origin and Referer headers without allocations or dependencies.
+2026-12-14T18:04:07.845021Z,polito-api-students,0.2.0,0,0,https://github.com/polito-students-rs/sdk,API bindings for the polito students API.
+2026-12-14T18:04:36.639866Z,banjo,0.1.0,0,0,https://github.com/mini-pylon/banjo,"Fast, extensible TUI Markdown reader with native Rex integration for highlighting, commenting, and dispatching feedback to agent panes"
+2026-12-14T18:05:06.031737Z,polito-api-auth,0.1.0,0,0,https://github.com/polito-students-rs/sdk,API bindings for the polito auth API.
+2026-12-14T18:06:07.202465Z,cohearme,0.1.0,0,0,https://github.com/RobViren/cohearme,"CPU speech to text with Cohere Transcribe 2.0 nano, English, x86-64 AVX2, whole-file and streaming"
+2026-12-14T18:06:25.764339Z,meros-store,0.3.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros store state access and transactional storage contracts
+2026-12-14T18:07:12.49476Z,jactionlint-github,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: the online checks and their GitHub and registry clients. No stability promise
+2026-12-14T18:10:06.945009Z,celliary-ops,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,"Host provisioning, upgrades and alerts for Celliary"
+2026-12-14T18:10:08.756762Z,bald-relink-null,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T18:11:35.164892Z,sec-inventory,0.1.0,0,0,https://github.com/WyattAu/sec-kit,"Entry-point and route inventory, the unauthenticated-entry matrix, and penthera report ingestion for the security posture plane"
+2026-12-14T18:12:19.063754Z,fulmar-trace,0.0.1,0,0,https://github.com/slatetrade/fulmar,Zero-cost tracing shim for the fulmar WebSocket family.
+2026-12-14T18:12:38.833112Z,fulmar-h1,0.0.1,0,0,https://github.com/slatetrade/fulmar,Async HTTP/1.1 client and server driver built over h1-proto.
+2026-12-14T18:16:26.300574Z,meros-query,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros query contract, snapshots, lazy composition and RoleJoin"
+2026-12-14T18:17:12.974585Z,jactionlint-rules,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: the rules. No stability promise
+2026-12-14T18:17:34.089243Z,rqem-ui,0.1.0,0,0,https://github.com/jojin1709/rqem,RQEM native Windows GUI: eframe/egui workstation launcher and live VGA display with PS/2 input forwarding
+2026-12-14T18:18:17.68916Z,rqem-cli,0.1.0,0,0,https://github.com/jojin1709/rqem,RQEM command line driver: rqem run --bios ... --disk ... --accel whpx|tcg
+2026-12-14T18:20:07.333556Z,bald-resolve-extract-members,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T18:20:13.607886Z,celliary-panel,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Administration HTTP API for Celliary
+2026-12-14T18:20:33.240845Z,laravel-rust-openapi-builder,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-openapi-builder,"OpenAPI 3.1 document builder with JSON Schema derivation and Laravel for Rust route introspection. Community package, not affiliated with Laravel."
