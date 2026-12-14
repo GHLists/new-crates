@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T03:21:59.668847Z,cw-app,0.1.0,0,0,https://github.com/constellation-works/satellites,"The one path from a CLI or MCP surface to a program's commands: the context a command runs in, a captured environment, and an append-only audit log."
+2026-12-14T03:22:00.98916Z,cw-sqlite,0.1.0,0,0,https://github.com/constellation-works/satellites,"One private SQLite database for a CLI: a writer or a reader per call, fixed pragmas, one write transaction, append-only migrations."
+2026-12-14T03:22:01.586507Z,cw-cli,0.1.0,0,0,https://github.com/constellation-works/satellites,"What every command line repeats: one terminal decision, a payload-only stdout sink with borderless tables, error rendering with exit codes, logging to stderr and grouped root help."
+2026-12-14T03:22:50.084532Z,grabr,0.0.1,0,0,https://github.com/zcoder-run/rust-grabr,"A Rust library for fetching and synchronizing content from web, cloud, and local sources."
+2026-12-14T03:25:10.152473Z,pled-harness-daemon,1.2.1,0,0,https://github.com/tridtsatx/pled,"Local socket server: hello/attach, request routing to core, event streaming, idle shutdown"
+2026-12-14T03:27:22.340124Z,laravel-rust-livewire-macros,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-livewire,The procedural macros of laravel-rust-livewire: #[livewire::component] and #[derive(Properties)].
+2026-12-14T03:27:25.926001Z,laravel-rust-livewire,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-livewire,"Full-stack components for Laravel for Rust, after Laravel Livewire: Rust structs kept in sync with the browser by the official livewire.js client over Livewire's wire protocol."
+2026-12-14T03:28:22.614732Z,laravel-rust-volt-macros,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-volt,The procedural macro of laravel-rust-volt: volt::component!.
+2026-12-14T03:28:24.910404Z,laravel-rust-volt,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-volt,"Single-definition Livewire components for Laravel for Rust, after Livewire Volt: state, actions, computed values, hooks, rules, and template together in one place."
+2026-12-14T03:28:39.713509Z,withsay-tier0,0.1.0,0,0,https://github.com/withsay-ai/withsay,Trace conversion and declared-claim parsing for withsay
+2026-12-14T03:29:18.719564Z,laravel-rust-breeze,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-breeze,"Laravel Breeze for Laravel for Rust: login, registration, password reset, email verification, and profile scaffolding with React, Vue, HTML, or API stacks."
+2026-12-14T03:30:54.332819Z,laravel-rust-dusk,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-dusk,"Browser testing for Laravel for Rust, after Laravel Dusk: a fluent browser API driven through ChromeDriver, pages, components, login helpers, and the dusk commands."
+2026-12-14T03:35:13.104144Z,pled-harness,1.2.1,0,0,https://github.com/tridtsatx/pled,Pled Harness: a coding agent with a desktop app and headless CLI over one background daemon
+2026-12-14T03:35:45.838658Z,cgraph,0.0.1,0,0,,A SQLite-backed content graph database library for Rust.
+2026-12-14T03:36:06.833455Z,icegauge-spec,0.1.0,0,0,https://github.com/david-engelmann/icegauge,"Conformance check registry, catalog profiles, secret scrubber, and Markdown/JSON/HTML compatibility matrix renderers for icegauge"
+2026-12-14T03:36:37.426737Z,cw-mcp,0.1.0,0,0,https://github.com/constellation-works/satellites,"A stdio Model Context Protocol server over a list of typed, synchronous tools, each running through the same entry point as a program's command line."
+2026-12-14T03:36:44.56147Z,icegauge-vcr,0.1.0,0,0,https://github.com/david-engelmann/icegauge,Token-scrubbing Iceberg REST HTTP recording proxy and deterministic offline replay server
+2026-12-14T03:39:00.474451Z,withsay-trace,0.1.0,0,0,https://github.com/withsay-ai/withsay,Reads agent session traces for withsay
+2026-12-14T03:40:50.014885Z,laravel-rust-unix-domain-sockets,0.3.0,0,0,https://github.com/adrum/laravel-rust-unix-domain-sockets,Serve a Laravel for Rust application on a unix domain socket behind a reverse proxy such as nginx or Caddy.
+2026-12-14T03:43:57.642095Z,pearl-image,0.3.0,0,0,https://github.com/OverbearingPearl/pearl-agent,Multimodal evidence as row-held references and wire-ready image parts.
+2026-12-14T03:44:37.658968Z,qnx-ipc,0.1.0,0,0,https://github.com/ricky122-5/qnx-ipc,"Safe Rust for QNX 8.0 message passing, pulses, timers and resource managers"
+2026-12-14T03:45:17.528313Z,layerstack_bindings,0.1.0,0,0,https://github.com/forest-rs/layerstack,Shared USD value and change representations for Layerstack language bindings.
+2026-12-14T03:45:44.693781Z,cargo-qnx,0.1.0,0,0,https://github.com/ricky122-5/qnx-ipc,"Build, deploy, run and test Rust code on QNX 8.0 targets (QEMU or hardware) with one command"
+2026-12-14T03:45:51.128545Z,teehee-audio,0.4.0,0,0,https://github.com/lsj5031/teehee,Stream Windows system audio to a Mac over UDP
+2026-12-14T03:46:09.825968Z,jf-cli,0.2.0,0,0,https://github.com/lsj5031/jf,Fetch any webpage as clean Markdown via jina.ai Reader - ultra-fast CLI
+2026-12-14T03:48:10.678228Z,icegauge-engines,0.1.0,0,0,https://github.com/david-engelmann/icegauge,"Multi-engine Iceberg REST conformance drivers for iceberg-rust, DataFusion, DuckDB, and PyIceberg"
+2026-12-14T03:49:24.391654Z,withsay-lineage,0.1.0,0,0,https://github.com/withsay-ai/withsay,Claim lineage documents built from the withsay ledger
+2026-12-14T03:50:10.112798Z,papyros,0.0.1,0,0,https://github.com/LukasLow/papyros,"Build documents like Svelte components: Markdown + components + CSS, data in, PDF out."
+2026-12-14T03:50:12.352021Z,papyros-lsp,0.0.1,0,0,https://github.com/LukasLow/papyros,Language Server Protocol (LSP) server for papyros (.ppr) files.
+2026-12-14T03:50:13.224609Z,papyros-wasm,0.0.1,0,0,https://github.com/LukasLow/papyros,"papyros for WebAssembly: files + JSON in, PDF/SVG out."
+2026-12-14T03:50:15.778828Z,papyros-cli,0.0.1,0,0,https://github.com/LukasLow/papyros,CLI for papyros: build PDF/SVG documents from Markdown + components + CSS.
+2026-12-14T03:51:48.125611Z,laravel-rust-telescope,0.3.0,0,0,https://github.com/reusserdesign/laravel-rust-telescope,"A debug assistant for Laravel for Rust, after Laravel Telescope: requests, commands, jobs, scheduled tasks, exceptions, logs, queries, models, events, mail, cache, Redis, views, and outgoing requests…"
+2026-12-14T03:55:58.22945Z,swc_next_minifier_bridge,0.0.0,0,0,https://github.com/swc-project/swc-next,Reserved crate name for the SWC Next JavaScript minifier bridge
+2026-12-14T03:57:51.131884Z,logforth-context-fastrace,0.7.0,0,0,https://github.com/fast/logforth,Fastrace context for Logforth.
+2026-12-14T03:57:56.409307Z,icegauge-cli,0.1.0,0,0,https://github.com/david-engelmann/icegauge,CLI for the icegauge multi-engine Iceberg REST conformance suite and VCR replay server
+2026-12-14T03:59:49.491787Z,withsay-unlearn,0.1.0,0,0,https://github.com/withsay-ai/withsay,"Removes marked content from agent memory files, for withsay"
+2026-12-14T04:05:14.172766Z,heapr-vulkan,0.1.0,0,0,https://github.com/kryptic-sh/heapr,"Vulkan adapter for the heapr GPU memory sub-allocator: memory type selection, device memory blocks and a block-size policy over ash"
+2026-12-14T04:05:50.040432Z,udpipe-resf-infra,1.0.0,0,0,https://github.com/luxiant/udpipe,"Foundational error, Unicode, JSON manifest, binary codec, raw LZMA1, and .udpipe container primitives for udpipe-resf"
+2026-12-14T04:05:52.891988Z,udpipe-resf-core,1.0.0,0,0,https://github.com/luxiant/udpipe,"CoNLL-U sentence model, multi-format I/O, pipeline traits, lemma rules, dataset encoding, and UD evaluator for udpipe-resf"
+2026-12-14T04:05:55.636049Z,udpipe-resf-tokenizer,1.0.0,0,0,https://github.com/luxiant/udpipe,"Pure safe Rust rule and GRU neural tokenizers, multiword splitter, .udpipe tokenizer backend, and detokenizer for udpipe-resf"
+2026-12-14T04:05:57.946247Z,udpipe-resf-neural,1.0.0,0,0,https://github.com/luxiant/udpipe,"Pure safe Rust f32 neural inference engine, Chu-Liu-Edmonds MST decoder, and Native Bundle v1 loader for udpipe-resf"
+2026-12-14T04:06:00.313969Z,udpipe-resf-train,1.0.0,0,0,https://github.com/luxiant/udpipe,Deterministic neural training and offline TensorFlow v2 checkpoint conversion for udpipe-resf
+2026-12-14T04:06:02.520239Z,udpipe-resf,1.0.0,0,0,https://github.com/luxiant/udpipe,"Pure safe Rust implementation of UDPipe 1 and UDPipe 2 for tokenization, tagging, lemmatization, and dependency parsing"
+2026-12-14T04:06:52.362373Z,exfil-config,0.0.2,0,0,https://github.com/rangertaha/exfil,"TOML configuration for exfil, with a built-in default and per-plugin tables"
+2026-12-14T04:06:52.82603Z,exfil-core,0.0.2,0,0,https://github.com/rangertaha/exfil,"Core types shared by the exfil crates: rules, datasets, matches, findings and file metadata"
+2026-12-14T04:06:53.272879Z,exfil-model,0.0.2,0,0,https://github.com/rangertaha/exfil,"Hidden Markov model over filesystem paths, used by exfil to rank what to scan first"
+2026-12-14T04:06:53.94522Z,exfil-report,0.0.2,0,0,https://github.com/rangertaha/exfil,Reporters that render exfil findings in different output formats
+2026-12-14T04:06:54.434357Z,exfil-store,0.0.2,0,0,https://github.com/rangertaha/exfil,"Embedded SQLite store for exfil findings, via SeaORM"
+2026-12-14T04:08:26.905374Z,arbx,0.0.0,0,0,https://github.com/shenghaiyang/arbx,An ARB (Application Resource Bundle) localization implementation for the Rust Language.
+2026-12-14T04:09:03.726483Z,arbx-build,0.0.0,0,0,https://github.com/shenghaiyang/arbx,Generate Rust code from ARB (Application Resource Bundle) localization files.
+2026-12-14T04:09:22.916572Z,ocelia,0.0.0,0,0,https://github.com/visualcommons/ocelia,On-device vision and semantic-search engine for photo libraries. Name reserved; nothing is built yet.
+2026-12-14T04:09:25.584426Z,ocelia-runtime,0.0.0,0,0,https://github.com/visualcommons/ocelia,Runtime for Ocelia: loads released ONNX weights and runs the backbone and heads. Name reserved; nothing is built yet.
+2026-12-14T04:10:15.809589Z,withsay-lineage-view,0.1.0,0,0,https://github.com/withsay-ai/withsay,HTML and SVG viewer for withsay claim lineage
+2026-12-14T04:12:04.389905Z,memfloor,0.1.0,0,0,,"Read /proc/meminfo and fail when available memory or free swap drops below a floor, for cron checks on small servers. No dependencies."
+2026-12-14T04:12:20.738766Z,envdupe,0.1.0,0,0,,"Find duplicate keys, empty values and malformed lines in .env files before a deploy, so the value you set is the value the app gets. No dependencies."
+2026-12-14T04:12:37.51052Z,fqdnok,0.1.0,0,0,,"Validate domain names before putting them in reverse proxy or certificate config: label length, allowed characters, total length and wildcard placement. No dependencies."
+2026-12-14T04:14:30.54233Z,flexdrum-pool,0.1.0,0,0,https://github.com/narrowstacks/flexdrum,"One bounded worker pool for Flexdrum's image kernels, with background priority for work nobody is waiting on"
+2026-12-14T04:14:30.766953Z,flextight-transport,0.1.0,0,0,https://github.com/narrowstacks/flexdrum,"Per-OS SCSI pass-through shim for Flextight scanners (macOS SCSITask, Linux SG_IO, Windows scsiscan)"
+2026-12-14T04:14:31.606733Z,fff-format,0.1.0,0,0,https://github.com/narrowstacks/flexdrum,"Read and write Hasselblad/Imacon FlexColor 3F (FFF) scan files: TIFF/BigTIFF container, previews, FlexColor image settings (XML and binary)"
+2026-12-14T04:14:31.960921Z,flextight,0.1.0,0,0,https://github.com/narrowstacks/flexdrum,"Hasselblad/Imacon Flextight scanner driver (protocol 2: 848, 646, 949, X1, X5), reimplemented from FlexColor 4.8.13"
+2026-12-14T04:14:33.022716Z,flextight-remote,0.1.0,0,0,https://github.com/narrowstacks/flexdrum,"Scanning with a Flextight attached to another machine: the network protocol, the client, LAN discovery and pairing by code"
+2026-12-14T04:16:11.073117Z,udpipe-resf-server,1.0.0,0,0,https://github.com/luxiant/udpipe,Cross-platform multithreaded HTTP/1.1 REST server and client for udpipe-resf
