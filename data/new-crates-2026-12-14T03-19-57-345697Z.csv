@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T02:21:52.166868Z,audio_utils,0.1.0,0,0,https://github.com/sanskrit-coders/audio_utils,"Miscellaneous audio processing scripts (Rust core, Python shell)."
+2026-12-14T02:21:54.583088Z,fief_postgres,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,A PostgreSQL database for Fief's SQL storage.
+2026-12-14T02:23:24.064465Z,confium-bp512,0.10.10,0,0,https://github.com/confium/confium,brainpoolP512r1 (RFC 5639) prime-order elliptic curve for Confium
+2026-12-14T02:24:20.026173Z,orion-ann,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,"Owned build, calibration, search and cache API for Orion ANN"
+2026-12-14T02:24:55.118399Z,zae-tunnel-issuer,0.0.0,0,0,https://github.com/zeroae/zae-tunnel,"A placeholder for zae-tunnel's zae-tunnel-issuer, until its first release: see the repository"
+2026-12-14T02:25:09.743257Z,pled-harness-setup,1.2.0,0,0,https://github.com/tridtsatx/pled,"Shareable pled-harness setup files: format, validation, passphrase encryption and apply"
+2026-12-14T02:27:02.473996Z,pipesql-exec,0.1.0,0,0,https://github.com/david-engelmann/pipesql-rs,Embedded Apache DataFusion and Delta Lake local query runner for Pipe SQL
+2026-12-14T02:28:28.18323Z,audio_curation,0.1.0,0,0,https://github.com/sanskrit-coders/audio_curation,"Audio curation toolkit: podcast RSS generation and audio repo helpers (Rust core, Python shell)."
+2026-12-14T02:31:55.749476Z,fief_sqlite,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,A SQLite database for Fief's SQL storage.
+2026-12-14T02:34:21.098157Z,orion-ann-cli,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,Command-line interface for Orion ANN
+2026-12-14T02:35:11.28578Z,pled-harness-provider,1.2.0,0,0,https://github.com/tridtsatx/pled,"Provider trait, OpenAI-compatible chat completions streaming, model catalog, retries"
+2026-12-14T02:36:59.374525Z,lw-attack,0.1.0,0,0,https://github.com/david-engelmann/lakewatch-local,Offline MITRE ATT&CK Enterprise and MITRE ATLAS coverage analyzer and Navigator layer exporter
+2026-12-14T02:38:54.293827Z,jxl-codec-sys,0.2.0,0,0,https://github.com/mayocream/jxl-codec,"libjxl, the JPEG XL reference library, built from source and linked statically"
+2026-12-14T02:38:57.314901Z,jxl-codec,0.2.0,0,0,https://github.com/mayocream/jxl-codec,JPEG XL encoding and decoding through libjxl
+2026-12-14T02:38:59.851221Z,kvio,0.1.0-rc.1,0,0,https://github.com/nikdeapen/kvio,This library provides a single node transactional key-value store.
+2026-12-14T02:41:55.558925Z,fief_workers,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,Adapters for running Fief applications on Cloudflare Workers.
+2026-12-14T02:43:13.102085Z,rsshogi-xla,0.1.0,0,0,https://github.com/nyoki-mtl/rsshogi-xla,Shogi rules as OpenXLA computation graphs built from Rust
+2026-12-14T02:44:16.193049Z,withsay-core,0.1.0,0,0,https://github.com/withsay-ai/withsay,"Core types for withsay: claims, events, probe records and verdicts"
+2026-12-14T02:44:23.79541Z,withsay-mcp,0.1.0,0,0,https://github.com/withsay-ai/withsay,MCP server support for withsay
+2026-12-14T02:45:09.304223Z,pled-harness-tui,1.2.0,0,0,https://github.com/tridtsatx/pled,"ratatui client: dialog, rail (plan/agents/background/session), agent panel, input, footer"
+2026-12-14T02:46:46.227444Z,withsay-sandbox,0.1.0,0,0,https://github.com/withsay-ai/withsay,Sandboxed command execution for withsay probes
+2026-12-14T02:46:55.298596Z,withsay-extract,0.1.0,0,0,https://github.com/withsay-ai/withsay,"Extracts checkable claims from agent messages, for withsay"
+2026-12-14T02:47:03.394298Z,withsay-hooks,0.1.0,0,0,https://github.com/withsay-ai/withsay,Claude Code and Codex hook payload handling for withsay
+2026-12-14T02:47:11.410776Z,pipesql-cli,0.1.0,0,0,https://github.com/david-engelmann/pipesql-rs,"CLI for compiling, formatting, explaining, and locally executing SQL Pipe Syntax (|>)"
+2026-12-14T02:51:18.787344Z,hidrs,1.0.1,0,0,,"A small, clean USB HID library for Rust: Windows, Linux, macOS and Android"
+2026-12-14T02:53:39.402524Z,shadcn-leptos-cli,0.1.0,0,0,https://github.com/nickwelsh/shadcn-leptos,Install editable shadcn/ui components into Leptos applications
+2026-12-14T02:55:13.022457Z,pled-harness-gui,1.2.0,0,0,https://github.com/tridtsatx/pled,pled-harness desktop GUI on GPUI
+2026-12-14T02:56:57.066556Z,lw-engine,0.1.0,0,0,https://github.com/david-engelmann/lakewatch-local,"Embedded Apache DataFusion detection rule engine, Lakewatch Pipe Syntax compiler, CIDR lookup UDF, and alert correlator"
+2026-12-14T02:57:26.401902Z,withsay-ledger,0.1.0,0,0,https://github.com/withsay-ai/withsay,"Signed, hash-chained receipt ledger for withsay"
+2026-12-14T02:57:55.556395Z,murmur-tui,0.1.0,0,0,https://github.com/Nat1anWasTaken/murmur,"Real-time speech-to-text transcription in your terminal, with speaker labels"
+2026-12-14T03:01:33.147128Z,qleisli-tooling,0.3.2,0,0,https://github.com/MGYamada/Qleisli,Shared Qleisli frontend and native checker client for qlirgo
+2026-12-14T03:05:02.898378Z,lavat,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T03:05:10.337339Z,pled-harness-calibrate,1.2.0,0,0,https://github.com/tridtsatx/pled,pled calibrate: measure a model route's prompt cache and long-context quality
+2026-12-14T03:07:06.12245Z,zerobusd,0.1.0,0,0,https://github.com/david-engelmann/zerobus-local,MinIO-style local ingest daemon wire-compatible with Databricks Zerobus Ingest landing ACID Delta tables.
+2026-12-14T03:07:52.862339Z,withsay-probe,0.1.0,0,0,https://github.com/withsay-ai/withsay,"Probes that check claims against git, tests and GitHub, for withsay"
+2026-12-14T03:08:27.828749Z,ayaml-config,0.0.0,0,0,https://git.zeropier.com/zeropier/ayaml,config crate source and format adapter backed by ayaml.
+2026-12-14T03:08:30.544204Z,qoder_agent_sdk,0.1.0-beta.1,0,0,,Rust client for the local Qoder CLI Agent SDK protocol
+2026-12-14T03:08:37.599474Z,drawboy,0.1.0,0,0,https://github.com/coldsmirk/drawboy,"Embeddable AI-assistant core: the turn engine that owns the tool loop over rig transports, tools and interactions, the versioned transcript with provider-aware replay, compaction and memory, and the…"
+2026-12-14T03:08:39.551643Z,drawboy-host,0.1.0,0,0,https://github.com/coldsmirk/drawboy,"drawboy host runtime: storage ports, the fenced turn lifecycle, and the session, provider, and memory services — independent of any web framework."
+2026-12-14T03:08:40.978753Z,drawboy-axum,0.1.0,0,0,https://github.com/coldsmirk/drawboy,"drawboy's axum adapter: the chat and admin routers (SSE turns, sessions, interactions, provider configuration, memory) over the drawboy-host runtime."
+2026-12-14T03:08:41.518307Z,drawboy-postgres,0.1.0,0,0,https://github.com/coldsmirk/drawboy,"sqlx Postgres adapters for the drawboy-host storage ports: fenced session leases, append-only transcripts, provider configuration, capped memory inserts, usage records, the migrations, and the LISTEN…"
+2026-12-14T03:08:45.185134Z,ayaml-figment,0.0.0,0,0,https://git.zeropier.com/zeropier/ayaml,Figment provider and format adapter backed by ayaml.
+2026-12-14T03:08:47.282859Z,ayaml-cli,0.0.0,0,0,https://git.zeropier.com/zeropier/ayaml,"Safe, DoS-bounded YAML 1.2.2 command-line tool backed by ayaml and ayaml-edit."
+2026-12-14T03:08:49.398476Z,ayaml-lint,0.0.0,0,0,https://git.zeropier.com/zeropier/ayaml,"YAML policy linter, portability and JSON Schema validator, and verified autofixes built on ayaml"
+2026-12-14T03:08:51.591525Z,ayaml-lsp,0.0.0,0,0,https://git.zeropier.com/zeropier/ayaml,"Safe, DoS-bounded YAML 1.2.2 Language Server (LSP 3.17) library and stdio server built on ayaml"
+2026-12-14T03:09:36.438076Z,qodercn_agent_sdk,0.1.0-beta.1,0,0,,Rust client for the local Qoder CLI Agent SDK protocol
+2026-12-14T03:14:35.440107Z,aepic-sys,0.2.0,0,0,https://github.com/ido-bata/aepic,FFI bindings to the local Adobe After Effects SDK (never bundled)
+2026-12-14T03:14:44.790995Z,aepic-build,0.2.0,0,0,https://github.com/ido-bata/aepic,"aepic plugin build pipeline: PiPL resources, .bundle plugin assembly, signing, and install"
+2026-12-14T03:14:56.119104Z,aepic-core,0.2.0,0,0,https://github.com/ido-bata/aepic,Safe AEGP wrappers for aepic plugins
+2026-12-14T03:15:12.286512Z,pled-harness-core,1.2.0,0,0,https://github.com/tridtsatx/pled,"Session and agent runtime: turn loop, injections, permissions, compaction, plan, subagents"
+2026-12-14T03:15:24.401311Z,aepic-panel,0.2.0,0,0,https://github.com/ido-bata/aepic,AEGP panel registration and OS view embedding for aepic plugins
+2026-12-14T03:15:37.4244Z,aepic-cli,0.2.0,0,0,https://github.com/ido-bata/aepic,"aepic CLI: project scaffolding, AE SDK diagnostics, plugin bundling, and test entry points"
+2026-12-14T03:16:47.66315Z,fgraph,0.1.0,0,0,https://github.com/nanithefkuc/fgraph,"Factor graph: finite-field Tanner graphs, deterministic generators, and streaming peeling"
+2026-12-14T03:17:03.879011Z,lw-cli,0.1.0,0,0,https://github.com/david-engelmann/lakewatch-local,"Offline Detection-as-Code CLI runtime (`lakewatch-local`) for Databricks Lakewatch parsers, rules, Sigma compilation, and MITRE coverage"
+2026-12-14T03:18:16.755165Z,withsay-strike,0.1.0,0,0,https://github.com/withsay-ai/withsay,"Plans and applies corrections to unsupported claims, for withsay"
