@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T18:21:42.419311Z,sec-reach,0.1.0,0,0,https://github.com/WyattAu/sec-kit,Advisory-to-surface reachability decision records for the security posture plane
+2026-12-14T18:26:25.75632Z,meros-transaction,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros transaction boundary and cross-module consistency contracts
+2026-12-14T18:27:12.125952Z,jactionlint-runner,0.0.1,0,0,https://github.com/jdx/jactionlint,"Internal crate of jactionlint: the run command, which runs workflow jobs locally. No stability promise"
+2026-12-14T18:30:08.330981Z,celliary-sdk,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Application integration for Celliary
+2026-12-14T18:30:11.74251Z,bald-resolve-extract-onepass,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T18:31:10.943053Z,by-your-leave-dashboard,0.17.0,0,0,https://github.com/mbragagnolo/by-your-leave,"The By Your Leave dashboard: a program of its own that serves the kernel's reads to the owner's browser, on this computer's loopback address only."
+2026-12-14T18:31:46.68391Z,rt-counters,0.1.0,0,0,https://github.com/WyattAu/rt-kit,"Typed monotonic counter readings, deltas with wrap/restart integrity, rates, and snapshot merge"
+2026-12-14T18:36:25.33814Z,meros-codec,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Meros state codec contracts, type registry and persistent identity binding"
+2026-12-14T18:37:13.583205Z,jactionlint-shell,0.0.1,0,0,https://github.com/jdx/jactionlint,Internal crate of jactionlint: analysis of run scripts. No stability promise
+2026-12-14T18:39:56.710243Z,exec-ops,0.1.0,0,0,https://github.com/WyattAu/executor-kit,"Runtime-neutral IO operation futures for exec-core: generic over an OpContext (slab, buffer pool, submission)."
+2026-12-14T18:40:08.659829Z,celliary-secrets,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Secrets management for Celliary
+2026-12-14T18:40:14.018057Z,bald-veneer-moves,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T18:46:26.457621Z,meros-store-memory,0.3.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros default in-memory store backend
+2026-12-14T18:47:16.973785Z,jactionlint,3.0.0-alpha.0,0,0,https://github.com/jdx/jactionlint,A linter for GitHub Actions workflow files and Dependabot configuration
+2026-12-14T18:47:23.825419Z,bc-engines,0.1.14,0,0,https://github.com/kotan-tech/boardcraft-engines,"BoardCraft Engines from the command line: install, update and run chess, shogi, xiangqi, go, draughts and mancala engines"
+2026-12-14T18:47:33.096661Z,laravel-rust-twilio-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-twilio,"Rust port of laravel-notification-channels/twilio: framework-free Twilio SMS, MMS, Content Template, and voice call builders and REST client. Community package, not affiliated with Laravel."
+2026-12-14T18:47:36.206539Z,laravel-rust-twilio,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-twilio,"Rust port of laravel-notification-channels/twilio: Twilio SMS, MMS, Content Template, and voice call notification channel. Community package, not affiliated with Laravel."
+2026-12-14T18:50:02.188529Z,praktor,0.1.0,0,0,https://github.com/agent-grounds/praktor,"One place for the agent harnesses, the accounts they run on, and what each account has left"
+2026-12-14T18:50:11.911544Z,bald-wasm-emit,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T18:50:13.216151Z,celliary-services,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Managed data services for Celliary
+2026-12-14T18:51:55.592229Z,rt-alloc-meter,0.1.0,0,0,https://github.com/WyattAu/rt-kit,"Allocation rate per work unit, live-set snapshots, churn, and size-class cohort tracking over alloc-kit counters"
+2026-12-14T18:55:09.488395Z,schema-seal,0.1.0,0,0,,"Canonical schema lock + Ed25519 seal for enforced, git-committable versioning"
+2026-12-14T18:56:25.815801Z,meros-query-indexed,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros default indexed query implementation
+2026-12-14T18:56:28.659107Z,ino_cli,0.1.0,0,0,https://github.com/MidAutumnMoon/InOri,Schema-first CLI argument parser
+2026-12-14T18:58:53.801434Z,gpui-blueprint,0.1.0,0,0,https://github.com/britesnow/rust-gpui-blueprint,"Blueprint app for building desktop apps with Rust GPUI — layered Bmc/Fmc/State/View architecture, theming, SQLite, and Tokio."
+2026-12-14T19:00:15.137864Z,celliary-agent,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Server agent runtime for Celliary
+2026-12-14T19:00:24.369263Z,bald-wasm-import-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T19:01:40.433162Z,ichnos,0.1.0,0,0,https://github.com/agent-grounds/ichnos,Observed context acquisition for grounded software agents
+2026-12-14T19:01:59.811899Z,rt-proc,0.1.0,0,0,https://github.com/WyattAu/rt-kit,"Typed procfs readers: RSS/PSS, page faults, context switches, swap, and CPU times as runtime counter values"
+2026-12-14T19:02:16.607913Z,brynja-mac-poly1305,0.1.0,0,0,https://github.com/valkyoth/brynja,Portable no_std RFC 8439 one-time Poly1305 authenticator for Brynja
+2026-12-14T19:06:05.976338Z,uncurses-glyph,0.0.10,0,0,https://github.com/aymanbagabas/uncurses,Glyph Protocol registration map for the uncurses terminal rendering library
+2026-12-14T19:06:26.282813Z,meros-derivation-transitive,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros default transitive derivation implementation
+2026-12-14T19:10:10.142364Z,bald-wasm-incr-snapshot,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T19:10:10.911939Z,ripcord,0.1.0,0,0,https://github.com/thesmokinator/ripcord,"Backup CLI for iCloud Photos and iCloud Drive to local/NAS/SMB/NFS folders and S3, with optional age encryption"
+2026-12-14T19:10:15.001684Z,celliary,1.1.0,0,0,https://github.com/HPCL-IO/Celliary,Provision and operate applications on groups of Linux servers
+2026-12-14T19:10:56.848051Z,mire-core,0.8.0,0,0,https://git.kjulh.io/kjuulh/mire,"mire's portable core: domain types, identifiers, routing, options and hints, with no database driver, OS clock or ambient randomness, so it builds for wasm32"
+2026-12-14T19:11:07.363825Z,mirt-core,0.1.0,0,0,https://github.com/Ciriol/mirt,"MIRT (Multitree Is a Recursive Tree): a multitree library with constraints — DAG with no cycles and no diamonds; query, manipulation and validation algorithms grounded in the scientific literature (C…"
+2026-12-14T19:11:13.340389Z,mire-postgres,0.8.0,0,0,https://git.kjulh.io/kjuulh/mire,"mire's PostgreSQL adapter: the schema and, per subsystem, the statements mire runs on PostgreSQL"
+2026-12-14T19:11:30.447772Z,laravel-rust-contacts,0.1.0,0,0,https://github.com/bastianhenneberg/laravel-rust-contacts,"An address book for Laravel for Rust applications: people and organizations with their email addresses, phone numbers and postal addresses."
+2026-12-14T19:12:05.09002Z,rt-perf,0.1.0,0,0,https://github.com/WyattAu/rt-kit,"Kernel and microarchitecture counter readers: pressure stalls, cgroup throttling, softirqs, perf counter values, and derived IPC/MPKI/TMAM"
+2026-12-14T19:13:21.808704Z,brynja-aead-chacha20poly1305,0.1.0,0,0,https://github.com/valkyoth/brynja,Portable no_std RFC 8439 ChaCha20-Poly1305 authenticated encryption
+2026-12-14T19:14:15.405515Z,oxleaf-money,0.1.0-alpha.2,0,0,https://github.com/oxleaf/money,"Exact money for Rust: ISO 4217 currencies, i64 minor units, decimal rates and explicit rounding."
+2026-12-14T19:14:44.256838Z,zberg-layout,0.0.1,0,0,https://github.com/atorline/zberg-layout,"Reserved name for zberg-layout, a native Rust UI toolkit by Atorline. Work in progress."
+2026-12-14T19:15:42.573267Z,crawrad,0.1.0,0,0,https://github.com/ModernRustWorks/crawrad,"The crawrad command: create, check, extract and inline the Markdown notes behind #[note], in any Rust project, without the CrawRAD IDE."
+2026-12-14T19:16:26.781899Z,meros-codec-csr,0.1.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros CSR v1 state codec implementation
+2026-12-14T19:17:57.640417Z,zenictra,0.0.1,0,0,https://github.com/oxyzenQ-systems/zenictra,Name reservation placeholder for zenictra (kernel-level Wayland overlay).
