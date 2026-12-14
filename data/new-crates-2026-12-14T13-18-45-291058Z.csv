@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T12:20:05.899113Z,bald-elf-replace,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:20:10.717878Z,surrealfs,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T12:21:04.83471Z,pirateface-rs,0.2.0,0,0,https://github.com/whit3rabbit/pirateface-rs,"Unofficial Rust port of the Pirate Face CLI: download Hugging Face models over BitTorrent from Pirate Face seeders, with Hugging Face fallback"
+2026-12-14T12:21:32.122509Z,guiwright-adapter-iced,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright Level-2 adapter for iced (architecture §4.6): logical-tree engine, role registry, action routing; harness glue behind the `iced` feature"
+2026-12-14T12:24:39.041464Z,evocaslab-keel,0.6.1,0,0,https://github.com/evocaslab/keel,"evocaslab keel: the service basics: clock, shutdown, tracing init, error body, health"
+2026-12-14T12:25:09.795637Z,evocaslab-auth,0.10.0,0,0,https://github.com/evocaslab/auth,"evocaslab auth primitives: Argon2id passwords, TOTP, WebAuthn, second-factor policy, tokens, recovery codes, throttles, secrets at rest, e-mail"
+2026-12-14T12:25:33.365206Z,evocaslab-anchor,0.3.0,0,0,https://github.com/evocaslab/anchor,"evocaslab anchor: Postgres and sqlx basics: pool, URL, migrations, schema check, test databases"
+2026-12-14T12:26:05.445537Z,situ-core,0.3.4,0,0,https://github.com/weihyo/situ,Platform-independent configuration reconciliation for situ
+2026-12-14T12:26:06.687973Z,situ-pack,0.3.4,0,0,https://github.com/weihyo/situ,Package storage and caching for situ
+2026-12-14T12:26:07.789633Z,situ-pal,0.3.4,0,0,https://github.com/weihyo/situ,Platform-specific filesystem and process operations for situ
+2026-12-14T12:26:08.795537Z,situ-protocol,0.3.4,0,0,https://github.com/weihyo/situ,Protocol types for situ configuration plugins
+2026-12-14T12:26:10.903812Z,situ-lua,0.3.4,0,0,https://github.com/weihyo/situ,Lua runtime for situ configuration plugins
+2026-12-14T12:26:59.170123Z,stanza-resf-models,1.0.0,0,0,https://github.com/luxiant/stanza,"Eleven neural NLP task models, Hugging Face subword tokenizer, and default processor registry for stanza-resf."
+2026-12-14T12:27:24.90398Z,eastronsdmmonitor,0.2.0,0,0,https://github.com/Ogekuri/EastronSDMMonitor,Eastron SDM Monitor
+2026-12-14T12:28:03.227691Z,ago,0.1.1,0,0,https://github.com/dualys/ago,Functions to convert seconds into human-readable 'time ago' strings.
+2026-12-14T12:29:13.453963Z,exchangerate-dev,0.3.0,0,0,,Rust client for the exchangerate.dev currency exchange rate API
+2026-12-14T12:30:08.977818Z,bald-gc-mark,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:30:09.570604Z,goldprice-dev,0.3.0,0,0,,Rust client for the goldprice.dev gold and precious metals price API
+2026-12-14T12:30:11.403236Z,telemt,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T12:31:28.402138Z,dino-markets,1.0.0,0,0,,Rust client for the dino.markets sports odds API
+2026-12-14T12:31:33.093973Z,guiwright-adapter-masonry,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright FrameworkAdapter for Masonry/Xilem: embedded, windowless, AccessKit-tree driven"
+2026-12-14T12:36:54.944166Z,trajectory-store-cli,0.1.0,0,0,https://github.com/dentiny/trajectory-store,CLI for importing agent trajectory directories into a running trajectory-store / duckdb-objserver
+2026-12-14T12:37:06.066082Z,stanza-resf-query,1.0.0,0,0,https://github.com/luxiant/stanza,"Pure-Rust TokensRegex, Semgrex, Ssurgeon, Tregex, Tsurgeon, and UD enhanced dependency engines for stanza-resf."
+2026-12-14T12:37:28.347879Z,rust-for-shardscript,0.2.1,0,0,https://github.com/shardscript-lang/shardscript-on-rust,Safe Rust SDK for authoring ShardScript native shards
+2026-12-14T12:38:31.687999Z,evocaslab-routes,0.2.0,0,0,https://github.com/evocaslab/routes,"evocaslab routes: one registry of named routes for Rust web apps, with a TypeScript twin"
+2026-12-14T12:39:10.53365Z,geoai-core,0.1.0,0,0,https://github.com/opengeos/geoai-rs,Core types for running GeoAI segmentation models on georeferenced rasters
+2026-12-14T12:39:21.812558Z,geoai-candle,0.1.0,0,0,https://github.com/opengeos/geoai-rs,Pure-Rust Candle backend for geoai-rs (MobileSAM and Segment Anything)
+2026-12-14T12:39:29.626983Z,hammer-control-protocol,0.3.4,0,0,https://github.com/HelloWorld-PC/hammer-control-community,Report format shared by the hammer-control agent and dashboards
+2026-12-14T12:39:49.25464Z,laravel-rust-og-image,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-og-image,"Pure-Rust Open Graph SVG and PNG card generator with cached fonts and pluggable templates for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T12:39:53.1082Z,geoai,0.1.0,0,0,https://github.com/opengeos/geoai-rs,Pure-Rust GeoAI inference pipeline built on terrio and Candle
+2026-12-14T12:40:03.53443Z,geoai-cli,0.1.0,0,0,https://github.com/opengeos/geoai-rs,Command-line interface for pure-Rust GeoAI inference
+2026-12-14T12:40:10.833427Z,tesla_auth,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T12:40:23.969089Z,hammer-control-core,0.3.4,0,0,https://github.com/HelloWorld-PC/hammer-control-community,"OS-agnostic core of hammer-control: catalog, version compare, deferral logic"
+2026-12-14T12:41:04.257246Z,hammer-control-macos,0.3.4,0,0,https://github.com/HelloWorld-PC/hammer-control-community,"macOS adapter for hammer-control: signature checks, installs, swiftDialog"
+2026-12-14T12:41:32.686801Z,guiwright-adapter-slint,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright Slint adapter engine (architecture §4.4): testing-backend introspection model, (component,item) id bridge, element-kind role registry, mock_elapsed_time clock plan and the testing build hel…"
+2026-12-14T12:41:44.750134Z,hammer-control-helper,0.3.4,0,0,https://github.com/HelloWorld-PC/hammer-control-community,"Small root helper for hammer-control, run as a LaunchDaemon"
+2026-12-14T12:42:38.527329Z,hammer-control,0.3.4,0,0,https://github.com/HelloWorld-PC/hammer-control-community,"Keep Mac apps up to date from Jamf, with a swiftDialog prompt"
+2026-12-14T12:42:45.095408Z,bald-input,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:42:50.539306Z,situ-plugins,0.3.4,0,0,https://github.com/weihyo/situ,Built-in service and settings plugins for situ
+2026-12-14T12:45:24.96616Z,situ-cli,0.3.4,0,0,https://github.com/weihyo/situ,Cross-platform configuration and runtime state reconciler
+2026-12-14T12:47:05.908316Z,stanza-resf-training,1.0.0,0,0,https://github.com/luxiant/stanza,"Pure-Rust training engine, eleven task trainers, CoNLL-18 and Evalb evaluators, and release tools for stanza-resf."
+2026-12-14T12:50:02.995449Z,bald-layout-bin-merge-dedup,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:50:10.479281Z,text-clipper,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T12:50:12.857916Z,sbx-tools,1.2.0,0,0,https://github.com/ricardodantas/sbx-tools,"Run AI coding agents in Docker Sandboxes with the config you already have, in one command"
+2026-12-14T12:51:35.366892Z,guiwright-bench,1.0.0,0,0,https://github.com/elcoosp/guiwright,Criterion benchmark suites and CI perf-budget guards (architecture §15.7)
+2026-12-14T12:56:48.036345Z,vps-tui,0.1.0,0,0,https://github.com/caiobarbosa-ads/vps-tui,"Terminal dashboard for Linux servers, Docker containers and live logs over SSH, with nothing installed on the servers"
+2026-12-14T12:56:58.748113Z,stanza-resf,1.0.0,0,0,https://github.com/luxiant/stanza,"Pure-Rust implementation of Stanford Stanza with UD pipelines, neural NLP models, query engines, and CLI."
+2026-12-14T12:58:23.582559Z,crawrad-note-format,0.1.0,0,0,https://github.com/ModernRustWorks/crawrad,"The CrawRAD note file: YAML front matter + markdown body, shared by the IDE, the #[note] macro and the CLI"
+2026-12-14T12:58:37.143117Z,crawrad-note,0.1.0,0,0,https://github.com/ModernRustWorks/crawrad,"Turns CrawRAD IDE notes into rustdoc: #[note(""id"")] reads .crawrad/notes/<id>.md"
+2026-12-14T13:00:11.008955Z,tokscale,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T13:00:11.587264Z,bald-layout-dyn-claims,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T13:00:26.66585Z,crymopack,0.4.0,0,0,https://github.com/gicek/crymovault,Immutable encrypted packages with authenticated random access
+2026-12-14T13:00:34.726376Z,bnx,0.1.0,0,0,https://github.com/JangMan-J/bnx,"npx for crates: run crate binaries without installing them globally (prebuilt via cargo-binstall metadata, cached per project)"
+2026-12-14T13:01:19.365443Z,munus-door,0.0.3,0,0,https://github.com/raufer/munus,"The door's port: what the plane asks of what rings a registration's door with a bell, and what it was answered."
+2026-12-14T13:01:20.035939Z,munus-egress,0.0.3,0,0,https://github.com/raufer/munus,"The outbound call to an address that a user registered, guarded against forged addresses: resolved, checked against the host's policy, connected to as checked, never redirected, capped in time and si…"
+2026-12-14T13:01:20.837771Z,munus-identity,0.0.3,0,0,https://github.com/raufer/munus,"The identity seam: what a call presents, and the principal the seam finds it is made by, or why it finds none, with development's own adapter."
+2026-12-14T13:01:21.581018Z,munus-postgres-address,0.0.3,0,0,https://github.com/raufer/munus,"The address of a Postgres database, read one way: its keys decoded, each given once, each one the store reads, and no password in it."
+2026-12-14T13:01:25.154004Z,munus-door-http,0.0.3,0,0,https://github.com/raufer/munus,"The door's adapter over HTTP: a bell rung as a POST of JSON, with the workload's token and the body's digest, through the guarded outbound call."
+2026-12-14T13:01:29.055583Z,nudo-core,0.2.0,0,0,https://github.com/nudo-app/nudo,Shared types and storage of nudo. Internal to nudo and nudod: it has no stable API and no semver promise.
+2026-12-14T13:01:32.465239Z,nudod,0.2.0,0,0,https://github.com/nudo-app/nudo,"nudod, the server of nudo: the one process that writes the SQLite database and serves the HTTP API."
+2026-12-14T13:01:35.921179Z,nudo,0.2.0,0,0,https://github.com/nudo-app/nudo,"nudo, a to-do list that lives where you work: one per repo or directory, from the terminal and for AI agents."
+2026-12-14T13:04:11.486828Z,laravel-rust-validation-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-validation,"Rust port of intervention/validation: framework-free core with 42 standalone validation rules. Community package, not affiliated with Laravel."
+2026-12-14T13:04:14.71601Z,laravel-rust-validation,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-validation,"Rust port of intervention/validation: 42 standalone validation rules for BIC, IBAN, ISBN, EAN/GTIN, colours, semver, ULID, postal codes and more. Community package, not affiliated with Laravel."
+2026-12-14T13:05:56.400873Z,mosa-ui-i18n,0.1.0-beta.3,0,0,,"Translation catalogs, validation and regional formatting for Mosa"
+2026-12-14T13:07:14.371962Z,laravel-discount,0.1.0,0,0,https://github.com/riseno/laravel-discount,"Discount codes and automatic discounts for Laravel Rust: amount or percent off, free shipping and buy X get Y, priced to the cent per line, with usage limits that never overshoot across servers."
+2026-12-14T13:07:52.036869Z,codeint-lang-css,0.13.0,0,0,https://github.com/avidianity/codeint,"Built-in CSS, SCSS, and Less Language plugin for codeint"
+2026-12-14T13:08:12.906236Z,bcode_harness_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Portable versioned managed execution harness contracts
+2026-12-14T13:08:23.238489Z,bcode_page_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,"Portable page identity, source, policy and reference models for bcode"
+2026-12-14T13:08:38.052925Z,munus-identity-oidc,0.0.3,0,0,https://github.com/raufer/munus,"The identity seam over OIDC, by each issuer's keys."
+2026-12-14T13:08:55.930855Z,clione_collision,0.1.15,0,0,https://github.com/kazanefu/clione,Collision detection for Clione game engine
+2026-12-14T13:09:18.555228Z,bcode_confined_fs,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,"Handle-relative, no-follow filesystem access for confining untrusted names"
+2026-12-14T13:09:23.169913Z,bcode_xray_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Portable live diagnostic observation contracts for Bcode
+2026-12-14T13:09:27.54383Z,bcode_xray,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Bounded live diagnostic observation and recording for Bcode
+2026-12-14T13:10:11.073792Z,tree-climb,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T13:10:12.045976Z,bald-layout-dyn-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T13:17:30.163542Z,laravel-rust-feed,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-feed,"RSS 2.0, Atom 1.0, and JSON Feed 1.1 builder and HTTP responses for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T13:17:32.505677Z,bcode_keymap_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Portable keymap action declarations for bcode
