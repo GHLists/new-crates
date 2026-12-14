@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T13:20:03.466028Z,em_js,0.1.0,0,0,https://github.com/LeadRDRK/em_js_rs,Emscripten's EM_JS and EM_ASYNC_JS macros for Rust.
+2026-12-14T13:20:08.905827Z,bald-lto-resolution,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T13:20:11.132917Z,treepp,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T13:20:12.4518Z,em_js_build,0.1.0,0,0,https://github.com/LeadRDRK/em_js_rs,Build script helpers for em_js.
+2026-12-14T13:24:32.881031Z,parpar-backend,0.7.3,0,0,https://github.com/smeinecke/parpar-rs,Shared backend contracts (types/traits) for ParPar compute backends
+2026-12-14T13:24:35.35754Z,parpar-gf16,0.7.3,0,0,https://github.com/smeinecke/parpar-rs,Native Rust GF(2^16) framework and kernels for ParPar
+2026-12-14T13:24:35.727225Z,parpar-hasher,0.7.3,0,0,https://github.com/smeinecke/parpar-rs,"Native Rust hashing for ParPar (MD5 x2 input hasher, multi-buffer MD5 output hasher, CRC32 zero-pad)"
+2026-12-14T13:24:37.37931Z,parpar-ocl,0.7.3,0,0,https://github.com/smeinecke/parpar-rs,"Minimal OpenCL FFI bindings for ParPar (dlopen-based, optional)"
+2026-12-14T13:24:39.766106Z,parpar,0.7.3,0,0,https://github.com/smeinecke/parpar-rs,High performance multi-threaded PAR2 creation tool
+2026-12-14T13:27:32.735933Z,bcode_keymap,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Contributor-extensible terminal keybinding registry for bcode
+2026-12-14T13:28:00.515411Z,rollover-model,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,Data types and report schema for Rollover (no I/O)
+2026-12-14T13:28:01.023533Z,rollover-sandbox,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Sandbox for Rollover's external tools: bubblewrap command builder, limits, watchdog"
+2026-12-14T13:28:02.24038Z,rollover-elf,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,ELF fact extraction for Rollover
+2026-12-14T13:28:02.691942Z,rollover-emu,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Dynamic confirmation for Rollover: qemu-user runner, clock shim, probes, strace parsing, fake NTP server"
+2026-12-14T13:28:03.020206Z,rollover-fs,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Safe root-file-system access for Rollover: SafeRoot resolution, walker, file typing, hashing"
+2026-12-14T13:28:48.843423Z,mfm-rs,0.1.0,0,0,https://github.com/HePudding/mfm-rs,Experimental Rust parser and serializer for Misskey Flavored Markdown with borrowed text and configurable resource limits
+2026-12-14T13:29:13.42401Z,remote-id-serial,0.1.0,0,0,https://github.com/Mattbusel/remote-id-serial,"Parse and check ANSI/CTA-2063-A drone serial numbers (the serial in a Remote ID broadcast) and name the maker behind the manufacturer code, from the FAA Remote ID declarations. no_std, no dependencie…"
+2026-12-14T13:30:01.738731Z,bald-macho-call-graph-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T13:30:10.652767Z,trustunnel,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T13:30:19.981754Z,opo-feel,0.1.0,0,0,https://github.com/opo-format/opo-rs,Evaluator for the FEEL subset used by OPO formulas (spec §4.4)
+2026-12-14T13:30:20.453118Z,opo-ifcx,0.1.0,0,0,https://github.com/opo-format/opo-rs,"Read, write and compose IFCX documents (IFCX alpha) for OPO"
+2026-12-14T13:30:20.924104Z,opo-model,0.1.0,0,0,https://github.com/opo-format/opo-rs,Types for the opo:: attributes of OPO objects (schema 0.1)
+2026-12-14T13:30:22.016225Z,opo-recipe,0.1.0,0,0,https://github.com/opo-format/opo-rs,Geometry kernel that runs OPO recipes (spec §4.5)
+2026-12-14T13:30:23.697888Z,opo-check,0.1.0,0,0,https://github.com/opo-format/opo-rs,"Validate OPO objects: schema, composition, names, evaluation, IFC mapping, baked geometry"
+2026-12-14T13:31:26.808736Z,faa-tfr,0.1.0,0,0,https://github.com/Mattbusel/faa-tfr,"Is this point inside an FAA Temporary Flight Restriction right now? Reads the faa-tfr-geojson feed (every current TFR with altitudes and UTC times) and answers point, altitude and time queries. No HT…"
+2026-12-14T13:32:14.111754Z,tensorust,0.1.0,0,0,https://github.com/Mattbusel/tensorust-rs,"Official async Rust client for the Tensorust APIs: restricted-party screening feed, LLM price feed, UAS airspace and Remote ID analysis, and Tensorust Pro (SBOM Attest, llm-budget, fin-primitives, Co…"
+2026-12-14T13:37:32.821802Z,bcode_path_display,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,"Bounded, working-directory-relative path presentation for Bcode"
+2026-12-14T13:38:26.954578Z,rollover-heur,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,Disassembly heuristics for Rollover (Capstone is confined to this crate)
+2026-12-14T13:39:14.115648Z,cie-mrz,0.1.0,0,0,https://github.com/zyphelabs/cie-rs,"ICAO 9303 MRZ parsing and check digit validation for ID cards, passports and visas"
+2026-12-14T13:39:16.780852Z,cie-emrtd,0.1.0,0,0,https://github.com/zyphelabs/cie-rs,"Transport-independent ICAO 9303 chip access, CIE NIS and optional signature verification"
+2026-12-14T13:39:18.909056Z,cie-rs,0.1.0,0,0,https://github.com/zyphelabs/cie-rs,Read the Italian electronic identity card (CIE) over NFC or PC/SC
+2026-12-14T13:40:11.051162Z,bald-macho-coalesce,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T13:40:11.447096Z,turboquant-wasm,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T13:42:42.591313Z,glory-runtime-types,0.13.0,0,0,https://github.com/glory-rs/glory,Shared runtime identity and profiling for Glory
+2026-12-14T13:42:44.486359Z,iridium-wsl-macros,0.2.3,0,0,https://github.com/xZepyx/iridium,Proc macros for the iridium-wsl library
+2026-12-14T13:42:49.559896Z,glory-href,0.13.0,0,0,https://github.com/glory-rs/glory,Shared link target policy for Glory templates and semantic links
+2026-12-14T13:47:32.338547Z,bcode_presentation_policy_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,"Renderer-neutral structural presentation facts, properties, and rules for bcode"
+2026-12-14T13:48:34.621745Z,iridium-wsl,0.2.3,0,0,https://github.com/xZepyx/iridium,A modern Wayland shell library wrapping layer-shika
+2026-12-14T13:48:35.362753Z,rollover-image,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Firmware image facts for Rollover: kernel banner and configuration, file-system superblocks, TZif, component versions"
+2026-12-14T13:49:18.747951Z,git-org-task,0.2.0,0,0,https://git.do.rayslava.com/rayslava/git-org-task,"Org-mode tickets stored in a git ref, written through Emacs"
+2026-12-14T13:49:41.163587Z,typebash,0.1.0,0,0,https://github.com/KayZedd/typebash,Compile a typed subset of TypeScript to standalone bash scripts
+2026-12-14T13:50:04.323577Z,bald-macho-commands,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T13:50:11.006873Z,velog-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T13:57:21.629522Z,observed_otel,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/observed_otel,OpenTelemetry destinations for the observed crate
+2026-12-14T13:57:46.781413Z,morphstate,0.1.0,0,0,https://github.com/nikessel/morphstate,"Typestate structs whose states hold their data, with generated transitions"
+2026-12-14T13:57:52.469615Z,voxalign-gui,0.3.0,0,0,https://github.com/AxonPod/voxalign,A window to try voxalign: forced alignment of text to speech
+2026-12-14T13:58:45.333473Z,rollover-kb,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,Knowledge-base loading and validation for Rollover
+2026-12-14T13:59:48.809188Z,laravel-rust-tenants,0.1.0,0,0,https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-tenants,"Multi-tenancy for Laravel Rust: tenant identification, scoped bootstrappers, database/schema/RLS/hybrid isolation, provisioning, promotion and tenant-aware CLI."
+2026-12-14T14:00:08.319739Z,bald-macho-driver-ld64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T14:00:10.771829Z,vidir-rs,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T14:00:14.791514Z,laravel-rust-sitemap,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-sitemap,"XML Sitemap and Sitemap Index (Sitemaps 0.9) builder and HTTP responses for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T14:02:59.634023Z,vitrina-codegen,0.1.0,0,0,https://github.com/al8n/vitrina,"The vitrina model and its emitters: a model goes in, tokens come out."
+2026-12-14T14:03:25.507917Z,vitrina-grammar,0.1.0,0,0,https://github.com/al8n/vitrina,"The `#[view(...)]` attribute parser, shared by the derive and by other proc-macros."
+2026-12-14T14:03:44.525805Z,vitrina-derive,0.1.0,0,0,https://github.com/al8n/vitrina,The `#[derive(View)]` proc-macro entry point; use it through the `vitrina` crate.
+2026-12-14T14:04:00.31213Z,vitrina,0.1.0,0,0,https://github.com/al8n/vitrina,"Accessors, constructors and enum helpers, generated by a derive macro and a codegen API: the runtime crate."
+2026-12-14T14:04:04.53013Z,aplint,0.1.0,0,0,https://github.com/mcarvin8/aplint,"An extremely fast Salesforce Apex linter, written in Rust"
+2026-12-14T14:04:44.4765Z,hdf5-pure-engine,0.0.0,0,0,https://github.com/CramBL/hdf5-pure,"Pure-Rust HDF5 file reading, writing, editing, and repacking engine"
+2026-12-14T14:04:45.236344Z,hdf5-pure-fs,0.0.0,0,0,https://github.com/CramBL/hdf5-pure,"Pure-Rust HDF5 filesystem storage, locking, and crash-safe durability"
+2026-12-14T14:04:45.940875Z,hdf5-pure-io,0.0.0,0,0,https://github.com/CramBL/hdf5-pure,"Pure-Rust HDF5 portable storage I/O traits, caching, and in-memory backends"
+2026-12-14T14:04:46.506389Z,hdf5-pure-mat,0.0.0,0,0,https://github.com/CramBL/hdf5-pure,Pure-Rust MATLAB v7.3 (.mat) conventions on top of HDF5
+2026-12-14T14:05:56.35918Z,konomanoasa-tree-sitter-markdown,0.1.0,0,0,https://github.com/konomanoasa/tree-sitter-markdown,Tree-sitter grammar for Markdown.
+2026-12-14T14:08:55.084817Z,rollover-unpack,1.0.0,0,0,https://github.com/jainprateek0603/Rollover,"Firmware image unpacking for Rollover: unblob in the sandbox, chunk report, root-file-system discovery"
+2026-12-14T14:10:01.68929Z,bald-macho-driver-paths,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T14:10:11.002188Z,yarax,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T14:10:24.246806Z,forward-sdk,26.12.1,0,0,https://github.com/forwardnetworks/forward-rust-sdk,Rust SDK for the Forward Networks REST API.
+2026-12-14T14:12:29.68259Z,lanfold-platform,0.0.1,0,0,https://github.com/lanfold/lanfold,"Lanfold platform detection, backend traits and capabilities."
+2026-12-14T14:12:41.445277Z,lanfold-cli,0.0.1,0,0,https://github.com/lanfold/lanfold,"Lanfold command-line interface (`lanfold`, alias `lf`)."
+2026-12-14T14:12:43.164605Z,lanfold,0.0.1,0,0,https://github.com/lanfold/lanfold,"LuCI-style web control panel for Linux routers, gateways and container hosts, on any distro."
+2026-12-14T14:16:28.975832Z,smg-gateway-api,0.1.0,0,0,https://github.com/smg-project/smg,"Kubernetes Gateway API and Gateway API Inference Extension support for SMG: resource types, route compiler and controller"

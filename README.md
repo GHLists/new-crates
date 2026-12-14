@@ -8,91 +8,83 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 13:18 UTC
+## Latest list — 2026-12-14 14:18 UTC
 
-New crates published between 2026-12-14 12:19 UTC and 2026-12-14 13:18 UTC.
+New crates published between 2026-12-14 13:18 UTC and 2026-12-14 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T13-18-45-291058Z.csv)
+[Full CSV](data/new-crates-2026-12-14T14-18-46-754285Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 12:20:05 | [bald-elf-replace](https://crates.io/crates/bald-elf-replace) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 12:20:10 | [surrealfs](https://crates.io/crates/surrealfs) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 12:21:04 | [pirateface-rs](https://crates.io/crates/pirateface-rs) | 0.2.0 | 0 | Unofficial Rust port of the Pirate Face CLI: download Hugging Face models over… |
-| 2026-12-14 12:21:32 | [guiwright-adapter-iced](https://crates.io/crates/guiwright-adapter-iced) | 1.0.0 | 0 | Guiwright Level-2 adapter for iced (architecture §4.6): logical-tree engine, ro… |
-| 2026-12-14 12:24:39 | [evocaslab-keel](https://crates.io/crates/evocaslab-keel) | 0.6.1 | 0 | evocaslab keel: the service basics: clock, shutdown, tracing init, error body,… |
-| 2026-12-14 12:25:09 | [evocaslab-auth](https://crates.io/crates/evocaslab-auth) | 0.10.0 | 0 | evocaslab auth primitives: Argon2id passwords, TOTP, WebAuthn, second-factor po… |
-| 2026-12-14 12:25:33 | [evocaslab-anchor](https://crates.io/crates/evocaslab-anchor) | 0.3.0 | 0 | evocaslab anchor: Postgres and sqlx basics: pool, URL, migrations, schema check… |
-| 2026-12-14 12:26:05 | [situ-core](https://crates.io/crates/situ-core) | 0.3.4 | 0 | Platform-independent configuration reconciliation for situ |
-| 2026-12-14 12:26:06 | [situ-pack](https://crates.io/crates/situ-pack) | 0.3.4 | 0 | Package storage and caching for situ |
-| 2026-12-14 12:26:07 | [situ-pal](https://crates.io/crates/situ-pal) | 0.3.4 | 0 | Platform-specific filesystem and process operations for situ |
-| 2026-12-14 12:26:08 | [situ-protocol](https://crates.io/crates/situ-protocol) | 0.3.4 | 0 | Protocol types for situ configuration plugins |
-| 2026-12-14 12:26:10 | [situ-lua](https://crates.io/crates/situ-lua) | 0.3.4 | 0 | Lua runtime for situ configuration plugins |
-| 2026-12-14 12:26:59 | [stanza-resf-models](https://crates.io/crates/stanza-resf-models) | 1.0.0 | 0 | Eleven neural NLP task models, Hugging Face subword tokenizer, and default proc… |
-| 2026-12-14 12:27:24 | [eastronsdmmonitor](https://crates.io/crates/eastronsdmmonitor) | 0.2.0 | 0 | Eastron SDM Monitor |
-| 2026-12-14 12:28:03 | [ago](https://crates.io/crates/ago) | 0.1.1 | 0 | Functions to convert seconds into human-readable 'time ago' strings. |
-| 2026-12-14 12:29:13 | [exchangerate-dev](https://crates.io/crates/exchangerate-dev) | 0.3.0 | 0 | Rust client for the exchangerate.dev currency exchange rate API |
-| 2026-12-14 12:30:08 | [bald-gc-mark](https://crates.io/crates/bald-gc-mark) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 12:30:09 | [goldprice-dev](https://crates.io/crates/goldprice-dev) | 0.3.0 | 0 | Rust client for the goldprice.dev gold and precious metals price API |
-| 2026-12-14 12:30:11 | [telemt](https://crates.io/crates/telemt) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 12:31:28 | [dino-markets](https://crates.io/crates/dino-markets) | 1.0.0 | 0 | Rust client for the dino.markets sports odds API |
-| 2026-12-14 12:31:33 | [guiwright-adapter-masonry](https://crates.io/crates/guiwright-adapter-masonry) | 1.0.0 | 0 | Guiwright FrameworkAdapter for Masonry/Xilem: embedded, windowless, AccessKit-t… |
-| 2026-12-14 12:36:54 | [trajectory-store-cli](https://crates.io/crates/trajectory-store-cli) | 0.1.0 | 0 | CLI for importing agent trajectory directories into a running trajectory-store… |
-| 2026-12-14 12:37:06 | [stanza-resf-query](https://crates.io/crates/stanza-resf-query) | 1.0.0 | 0 | Pure-Rust TokensRegex, Semgrex, Ssurgeon, Tregex, Tsurgeon, and UD enhanced dep… |
-| 2026-12-14 12:37:28 | [rust-for-shardscript](https://crates.io/crates/rust-for-shardscript) | 0.2.1 | 0 | Safe Rust SDK for authoring ShardScript native shards |
-| 2026-12-14 12:38:31 | [evocaslab-routes](https://crates.io/crates/evocaslab-routes) | 0.2.0 | 0 | evocaslab routes: one registry of named routes for Rust web apps, with a TypeSc… |
-| 2026-12-14 12:39:10 | [geoai-core](https://crates.io/crates/geoai-core) | 0.1.0 | 0 | Core types for running GeoAI segmentation models on georeferenced rasters |
-| 2026-12-14 12:39:21 | [geoai-candle](https://crates.io/crates/geoai-candle) | 0.1.0 | 0 | Pure-Rust Candle backend for geoai-rs (MobileSAM and Segment Anything) |
-| 2026-12-14 12:39:29 | [hammer-control-protocol](https://crates.io/crates/hammer-control-protocol) | 0.3.4 | 0 | Report format shared by the hammer-control agent and dashboards |
-| 2026-12-14 12:39:49 | [laravel-rust-og-image](https://crates.io/crates/laravel-rust-og-image) | 0.1.0 | 0 | Pure-Rust Open Graph SVG and PNG card generator with cached fonts and pluggable… |
-| 2026-12-14 12:39:53 | [geoai](https://crates.io/crates/geoai) | 0.1.0 | 0 | Pure-Rust GeoAI inference pipeline built on terrio and Candle |
-| 2026-12-14 12:40:03 | [geoai-cli](https://crates.io/crates/geoai-cli) | 0.1.0 | 0 | Command-line interface for pure-Rust GeoAI inference |
-| 2026-12-14 12:40:10 | [tesla_auth](https://crates.io/crates/tesla_auth) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 12:40:23 | [hammer-control-core](https://crates.io/crates/hammer-control-core) | 0.3.4 | 0 | OS-agnostic core of hammer-control: catalog, version compare, deferral logic |
-| 2026-12-14 12:41:04 | [hammer-control-macos](https://crates.io/crates/hammer-control-macos) | 0.3.4 | 0 | macOS adapter for hammer-control: signature checks, installs, swiftDialog |
-| 2026-12-14 12:41:32 | [guiwright-adapter-slint](https://crates.io/crates/guiwright-adapter-slint) | 1.0.0 | 0 | Guiwright Slint adapter engine (architecture §4.4): testing-backend introspecti… |
-| 2026-12-14 12:41:44 | [hammer-control-helper](https://crates.io/crates/hammer-control-helper) | 0.3.4 | 0 | Small root helper for hammer-control, run as a LaunchDaemon |
-| 2026-12-14 12:42:38 | [hammer-control](https://crates.io/crates/hammer-control) | 0.3.4 | 0 | Keep Mac apps up to date from Jamf, with a swiftDialog prompt |
-| 2026-12-14 12:42:45 | [bald-input](https://crates.io/crates/bald-input) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 12:42:50 | [situ-plugins](https://crates.io/crates/situ-plugins) | 0.3.4 | 0 | Built-in service and settings plugins for situ |
-| 2026-12-14 12:45:24 | [situ-cli](https://crates.io/crates/situ-cli) | 0.3.4 | 0 | Cross-platform configuration and runtime state reconciler |
-| 2026-12-14 12:47:05 | [stanza-resf-training](https://crates.io/crates/stanza-resf-training) | 1.0.0 | 0 | Pure-Rust training engine, eleven task trainers, CoNLL-18 and Evalb evaluators,… |
-| 2026-12-14 12:50:02 | [bald-layout-bin-merge-dedup](https://crates.io/crates/bald-layout-bin-merge-dedup) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 12:50:10 | [text-clipper](https://crates.io/crates/text-clipper) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 12:50:12 | [sbx-tools](https://crates.io/crates/sbx-tools) | 1.2.0 | 0 | Run AI coding agents in Docker Sandboxes with the config you already have, in o… |
-| 2026-12-14 12:51:35 | [guiwright-bench](https://crates.io/crates/guiwright-bench) | 1.0.0 | 0 | Criterion benchmark suites and CI perf-budget guards (architecture §15.7) |
-| 2026-12-14 12:56:48 | [vps-tui](https://crates.io/crates/vps-tui) | 0.1.0 | 0 | Terminal dashboard for Linux servers, Docker containers and live logs over SSH,… |
-| 2026-12-14 12:56:58 | [stanza-resf](https://crates.io/crates/stanza-resf) | 1.0.0 | 0 | Pure-Rust implementation of Stanford Stanza with UD pipelines, neural NLP model… |
-| 2026-12-14 12:58:23 | [crawrad-note-format](https://crates.io/crates/crawrad-note-format) | 0.1.0 | 0 | The CrawRAD note file: YAML front matter + markdown body, shared by the IDE, th… |
-| 2026-12-14 12:58:37 | [crawrad-note](https://crates.io/crates/crawrad-note) | 0.1.0 | 0 | Turns CrawRAD IDE notes into rustdoc: #[note("id")] reads .crawrad/notes/<id>.md |
-| 2026-12-14 13:00:11 | [tokscale](https://crates.io/crates/tokscale) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 13:00:11 | [bald-layout-dyn-claims](https://crates.io/crates/bald-layout-dyn-claims) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 13:00:26 | [crymopack](https://crates.io/crates/crymopack) | 0.4.0 | 0 | Immutable encrypted packages with authenticated random access |
-| 2026-12-14 13:00:34 | [bnx](https://crates.io/crates/bnx) | 0.1.0 | 0 | npx for crates: run crate binaries without installing them globally (prebuilt v… |
-| 2026-12-14 13:01:19 | [munus-door](https://crates.io/crates/munus-door) | 0.0.3 | 0 | The door's port: what the plane asks of what rings a registration's door with a… |
-| 2026-12-14 13:01:20 | [munus-egress](https://crates.io/crates/munus-egress) | 0.0.3 | 0 | The outbound call to an address that a user registered, guarded against forged… |
-| 2026-12-14 13:01:20 | [munus-identity](https://crates.io/crates/munus-identity) | 0.0.3 | 0 | The identity seam: what a call presents, and the principal the seam finds it is… |
-| 2026-12-14 13:01:21 | [munus-postgres-address](https://crates.io/crates/munus-postgres-address) | 0.0.3 | 0 | The address of a Postgres database, read one way: its keys decoded, each given… |
-| 2026-12-14 13:01:25 | [munus-door-http](https://crates.io/crates/munus-door-http) | 0.0.3 | 0 | The door's adapter over HTTP: a bell rung as a POST of JSON, with the workload'… |
-| 2026-12-14 13:01:29 | [nudo-core](https://crates.io/crates/nudo-core) | 0.2.0 | 0 | Shared types and storage of nudo. Internal to nudo and nudod: it has no stable… |
-| 2026-12-14 13:01:32 | [nudod](https://crates.io/crates/nudod) | 0.2.0 | 0 | nudod, the server of nudo: the one process that writes the SQLite database and… |
-| 2026-12-14 13:01:35 | [nudo](https://crates.io/crates/nudo) | 0.2.0 | 0 | nudo, a to-do list that lives where you work: one per repo or directory, from t… |
-| 2026-12-14 13:04:11 | [laravel-rust-validation-core](https://crates.io/crates/laravel-rust-validation-core) | 0.1.0 | 0 | Rust port of intervention/validation: framework-free core with 42 standalone va… |
-| 2026-12-14 13:04:14 | [laravel-rust-validation](https://crates.io/crates/laravel-rust-validation) | 0.1.0 | 0 | Rust port of intervention/validation: 42 standalone validation rules for BIC, I… |
-| 2026-12-14 13:05:56 | [mosa-ui-i18n](https://crates.io/crates/mosa-ui-i18n) | 0.1.0-beta.3 | 0 | Translation catalogs, validation and regional formatting for Mosa |
-| 2026-12-14 13:07:14 | [laravel-discount](https://crates.io/crates/laravel-discount) | 0.1.0 | 0 | Discount codes and automatic discounts for Laravel Rust: amount or percent off,… |
-| 2026-12-14 13:07:52 | [codeint-lang-css](https://crates.io/crates/codeint-lang-css) | 0.13.0 | 0 | Built-in CSS, SCSS, and Less Language plugin for codeint |
-| 2026-12-14 13:08:12 | [bcode_harness_models](https://crates.io/crates/bcode_harness_models) | 0.0.1-alpha.1 | 0 | Portable versioned managed execution harness contracts |
-| 2026-12-14 13:08:23 | [bcode_page_models](https://crates.io/crates/bcode_page_models) | 0.0.1-alpha.1 | 0 | Portable page identity, source, policy and reference models for bcode |
-| 2026-12-14 13:08:38 | [munus-identity-oidc](https://crates.io/crates/munus-identity-oidc) | 0.0.3 | 0 | The identity seam over OIDC, by each issuer's keys. |
-| 2026-12-14 13:08:55 | [clione_collision](https://crates.io/crates/clione_collision) | 0.1.15 | 0 | Collision detection for Clione game engine |
-| 2026-12-14 13:09:18 | [bcode_confined_fs](https://crates.io/crates/bcode_confined_fs) | 0.0.1-alpha.1 | 0 | Handle-relative, no-follow filesystem access for confining untrusted names |
-| 2026-12-14 13:09:23 | [bcode_xray_models](https://crates.io/crates/bcode_xray_models) | 0.0.1-alpha.1 | 0 | Portable live diagnostic observation contracts for Bcode |
-| 2026-12-14 13:09:27 | [bcode_xray](https://crates.io/crates/bcode_xray) | 0.0.1-alpha.1 | 0 | Bounded live diagnostic observation and recording for Bcode |
-| 2026-12-14 13:10:11 | [tree-climb](https://crates.io/crates/tree-climb) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 13:10:12 | [bald-layout-dyn-sections](https://crates.io/crates/bald-layout-dyn-sections) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 13:17:30 | [laravel-rust-feed](https://crates.io/crates/laravel-rust-feed) | 0.1.0 | 0 | RSS 2.0, Atom 1.0, and JSON Feed 1.1 builder and HTTP responses for Laravel for… |
-| 2026-12-14 13:17:32 | [bcode_keymap_models](https://crates.io/crates/bcode_keymap_models) | 0.0.1-alpha.1 | 0 | Portable keymap action declarations for bcode |
+| 2026-12-14 13:20:03 | [em_js](https://crates.io/crates/em_js) | 0.1.0 | 0 | Emscripten's EM_JS and EM_ASYNC_JS macros for Rust. |
+| 2026-12-14 13:20:08 | [bald-lto-resolution](https://crates.io/crates/bald-lto-resolution) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 13:20:11 | [treepp](https://crates.io/crates/treepp) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 13:20:12 | [em_js_build](https://crates.io/crates/em_js_build) | 0.1.0 | 0 | Build script helpers for em_js. |
+| 2026-12-14 13:24:32 | [parpar-backend](https://crates.io/crates/parpar-backend) | 0.7.3 | 0 | Shared backend contracts (types/traits) for ParPar compute backends |
+| 2026-12-14 13:24:35 | [parpar-gf16](https://crates.io/crates/parpar-gf16) | 0.7.3 | 0 | Native Rust GF(2^16) framework and kernels for ParPar |
+| 2026-12-14 13:24:35 | [parpar-hasher](https://crates.io/crates/parpar-hasher) | 0.7.3 | 0 | Native Rust hashing for ParPar (MD5 x2 input hasher, multi-buffer MD5 output ha… |
+| 2026-12-14 13:24:37 | [parpar-ocl](https://crates.io/crates/parpar-ocl) | 0.7.3 | 0 | Minimal OpenCL FFI bindings for ParPar (dlopen-based, optional) |
+| 2026-12-14 13:24:39 | [parpar](https://crates.io/crates/parpar) | 0.7.3 | 0 | High performance multi-threaded PAR2 creation tool |
+| 2026-12-14 13:27:32 | [bcode_keymap](https://crates.io/crates/bcode_keymap) | 0.0.1-alpha.1 | 0 | Contributor-extensible terminal keybinding registry for bcode |
+| 2026-12-14 13:28:00 | [rollover-model](https://crates.io/crates/rollover-model) | 1.0.0 | 0 | Data types and report schema for Rollover (no I/O) |
+| 2026-12-14 13:28:01 | [rollover-sandbox](https://crates.io/crates/rollover-sandbox) | 1.0.0 | 0 | Sandbox for Rollover's external tools: bubblewrap command builder, limits, watc… |
+| 2026-12-14 13:28:02 | [rollover-elf](https://crates.io/crates/rollover-elf) | 1.0.0 | 0 | ELF fact extraction for Rollover |
+| 2026-12-14 13:28:02 | [rollover-emu](https://crates.io/crates/rollover-emu) | 1.0.0 | 0 | Dynamic confirmation for Rollover: qemu-user runner, clock shim, probes, strace… |
+| 2026-12-14 13:28:03 | [rollover-fs](https://crates.io/crates/rollover-fs) | 1.0.0 | 0 | Safe root-file-system access for Rollover: SafeRoot resolution, walker, file ty… |
+| 2026-12-14 13:28:48 | [mfm-rs](https://crates.io/crates/mfm-rs) | 0.1.0 | 0 | Experimental Rust parser and serializer for Misskey Flavored Markdown with borr… |
+| 2026-12-14 13:29:13 | [remote-id-serial](https://crates.io/crates/remote-id-serial) | 0.1.0 | 0 | Parse and check ANSI/CTA-2063-A drone serial numbers (the serial in a Remote ID… |
+| 2026-12-14 13:30:01 | [bald-macho-call-graph-order](https://crates.io/crates/bald-macho-call-graph-order) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 13:30:10 | [trustunnel](https://crates.io/crates/trustunnel) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 13:30:19 | [opo-feel](https://crates.io/crates/opo-feel) | 0.1.0 | 0 | Evaluator for the FEEL subset used by OPO formulas (spec §4.4) |
+| 2026-12-14 13:30:20 | [opo-ifcx](https://crates.io/crates/opo-ifcx) | 0.1.0 | 0 | Read, write and compose IFCX documents (IFCX alpha) for OPO |
+| 2026-12-14 13:30:20 | [opo-model](https://crates.io/crates/opo-model) | 0.1.0 | 0 | Types for the opo:: attributes of OPO objects (schema 0.1) |
+| 2026-12-14 13:30:22 | [opo-recipe](https://crates.io/crates/opo-recipe) | 0.1.0 | 0 | Geometry kernel that runs OPO recipes (spec §4.5) |
+| 2026-12-14 13:30:23 | [opo-check](https://crates.io/crates/opo-check) | 0.1.0 | 0 | Validate OPO objects: schema, composition, names, evaluation, IFC mapping, bake… |
+| 2026-12-14 13:31:26 | [faa-tfr](https://crates.io/crates/faa-tfr) | 0.1.0 | 0 | Is this point inside an FAA Temporary Flight Restriction right now? Reads the f… |
+| 2026-12-14 13:32:14 | [tensorust](https://crates.io/crates/tensorust) | 0.1.0 | 0 | Official async Rust client for the Tensorust APIs: restricted-party screening f… |
+| 2026-12-14 13:37:32 | [bcode_path_display](https://crates.io/crates/bcode_path_display) | 0.0.1-alpha.1 | 0 | Bounded, working-directory-relative path presentation for Bcode |
+| 2026-12-14 13:38:26 | [rollover-heur](https://crates.io/crates/rollover-heur) | 1.0.0 | 0 | Disassembly heuristics for Rollover (Capstone is confined to this crate) |
+| 2026-12-14 13:39:14 | [cie-mrz](https://crates.io/crates/cie-mrz) | 0.1.0 | 0 | ICAO 9303 MRZ parsing and check digit validation for ID cards, passports and vi… |
+| 2026-12-14 13:39:16 | [cie-emrtd](https://crates.io/crates/cie-emrtd) | 0.1.0 | 0 | Transport-independent ICAO 9303 chip access, CIE NIS and optional signature ver… |
+| 2026-12-14 13:39:18 | [cie-rs](https://crates.io/crates/cie-rs) | 0.1.0 | 0 | Read the Italian electronic identity card (CIE) over NFC or PC/SC |
+| 2026-12-14 13:40:11 | [bald-macho-coalesce](https://crates.io/crates/bald-macho-coalesce) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 13:40:11 | [turboquant-wasm](https://crates.io/crates/turboquant-wasm) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 13:42:42 | [glory-runtime-types](https://crates.io/crates/glory-runtime-types) | 0.13.0 | 0 | Shared runtime identity and profiling for Glory |
+| 2026-12-14 13:42:44 | [iridium-wsl-macros](https://crates.io/crates/iridium-wsl-macros) | 0.2.3 | 0 | Proc macros for the iridium-wsl library |
+| 2026-12-14 13:42:49 | [glory-href](https://crates.io/crates/glory-href) | 0.13.0 | 0 | Shared link target policy for Glory templates and semantic links |
+| 2026-12-14 13:47:32 | [bcode_presentation_policy_models](https://crates.io/crates/bcode_presentation_policy_models) | 0.0.1-alpha.1 | 0 | Renderer-neutral structural presentation facts, properties, and rules for bcode |
+| 2026-12-14 13:48:34 | [iridium-wsl](https://crates.io/crates/iridium-wsl) | 0.2.3 | 0 | A modern Wayland shell library wrapping layer-shika |
+| 2026-12-14 13:48:35 | [rollover-image](https://crates.io/crates/rollover-image) | 1.0.0 | 0 | Firmware image facts for Rollover: kernel banner and configuration, file-system… |
+| 2026-12-14 13:49:18 | [git-org-task](https://crates.io/crates/git-org-task) | 0.2.0 | 0 | Org-mode tickets stored in a git ref, written through Emacs |
+| 2026-12-14 13:49:41 | [typebash](https://crates.io/crates/typebash) | 0.1.0 | 0 | Compile a typed subset of TypeScript to standalone bash scripts |
+| 2026-12-14 13:50:04 | [bald-macho-commands](https://crates.io/crates/bald-macho-commands) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 13:50:11 | [velog-cli](https://crates.io/crates/velog-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 13:57:21 | [observed_otel](https://crates.io/crates/observed_otel) | 0.1.0 | 0 | OpenTelemetry destinations for the observed crate |
+| 2026-12-14 13:57:46 | [morphstate](https://crates.io/crates/morphstate) | 0.1.0 | 0 | Typestate structs whose states hold their data, with generated transitions |
+| 2026-12-14 13:57:52 | [voxalign-gui](https://crates.io/crates/voxalign-gui) | 0.3.0 | 0 | A window to try voxalign: forced alignment of text to speech |
+| 2026-12-14 13:58:45 | [rollover-kb](https://crates.io/crates/rollover-kb) | 1.0.0 | 0 | Knowledge-base loading and validation for Rollover |
+| 2026-12-14 13:59:48 | [laravel-rust-tenants](https://crates.io/crates/laravel-rust-tenants) | 0.1.0 | 0 | Multi-tenancy for Laravel Rust: tenant identification, scoped bootstrappers, da… |
+| 2026-12-14 14:00:08 | [bald-macho-driver-ld64](https://crates.io/crates/bald-macho-driver-ld64) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 14:00:10 | [vidir-rs](https://crates.io/crates/vidir-rs) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 14:00:14 | [laravel-rust-sitemap](https://crates.io/crates/laravel-rust-sitemap) | 0.1.0 | 0 | XML Sitemap and Sitemap Index (Sitemaps 0.9) builder and HTTP responses for Lar… |
+| 2026-12-14 14:02:59 | [vitrina-codegen](https://crates.io/crates/vitrina-codegen) | 0.1.0 | 0 | The vitrina model and its emitters: a model goes in, tokens come out. |
+| 2026-12-14 14:03:25 | [vitrina-grammar](https://crates.io/crates/vitrina-grammar) | 0.1.0 | 0 | The `#[view(...)]` attribute parser, shared by the derive and by other proc-mac… |
+| 2026-12-14 14:03:44 | [vitrina-derive](https://crates.io/crates/vitrina-derive) | 0.1.0 | 0 | The `#[derive(View)]` proc-macro entry point; use it through the `vitrina` crat… |
+| 2026-12-14 14:04:00 | [vitrina](https://crates.io/crates/vitrina) | 0.1.0 | 0 | Accessors, constructors and enum helpers, generated by a derive macro and a cod… |
+| 2026-12-14 14:04:04 | [aplint](https://crates.io/crates/aplint) | 0.1.0 | 0 | An extremely fast Salesforce Apex linter, written in Rust |
+| 2026-12-14 14:04:44 | [hdf5-pure-engine](https://crates.io/crates/hdf5-pure-engine) | 0.0.0 | 0 | Pure-Rust HDF5 file reading, writing, editing, and repacking engine |
+| 2026-12-14 14:04:45 | [hdf5-pure-fs](https://crates.io/crates/hdf5-pure-fs) | 0.0.0 | 0 | Pure-Rust HDF5 filesystem storage, locking, and crash-safe durability |
+| 2026-12-14 14:04:45 | [hdf5-pure-io](https://crates.io/crates/hdf5-pure-io) | 0.0.0 | 0 | Pure-Rust HDF5 portable storage I/O traits, caching, and in-memory backends |
+| 2026-12-14 14:04:46 | [hdf5-pure-mat](https://crates.io/crates/hdf5-pure-mat) | 0.0.0 | 0 | Pure-Rust MATLAB v7.3 (.mat) conventions on top of HDF5 |
+| 2026-12-14 14:05:56 | [konomanoasa-tree-sitter-markdown](https://crates.io/crates/konomanoasa-tree-sitter-markdown) | 0.1.0 | 0 | Tree-sitter grammar for Markdown. |
+| 2026-12-14 14:08:55 | [rollover-unpack](https://crates.io/crates/rollover-unpack) | 1.0.0 | 0 | Firmware image unpacking for Rollover: unblob in the sandbox, chunk report, roo… |
+| 2026-12-14 14:10:01 | [bald-macho-driver-paths](https://crates.io/crates/bald-macho-driver-paths) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 14:10:11 | [yarax](https://crates.io/crates/yarax) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 14:10:24 | [forward-sdk](https://crates.io/crates/forward-sdk) | 26.12.1 | 0 | Rust SDK for the Forward Networks REST API. |
+| 2026-12-14 14:12:29 | [lanfold-platform](https://crates.io/crates/lanfold-platform) | 0.0.1 | 0 | Lanfold platform detection, backend traits and capabilities. |
+| 2026-12-14 14:12:41 | [lanfold-cli](https://crates.io/crates/lanfold-cli) | 0.0.1 | 0 | Lanfold command-line interface (`lanfold`, alias `lf`). |
+| 2026-12-14 14:12:43 | [lanfold](https://crates.io/crates/lanfold) | 0.0.1 | 0 | LuCI-style web control panel for Linux routers, gateways and container hosts, o… |
+| 2026-12-14 14:16:28 | [smg-gateway-api](https://crates.io/crates/smg-gateway-api) | 0.1.0 | 0 | Kubernetes Gateway API and Gateway API Inference Extension support for SMG: res… |
 
 ## Data source
 
