@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T05:22:10.193231Z,exfil-cli,0.0.3,0,0,https://github.com/rangertaha/exfil,"Command-line interface for exfil, an offline DevSecOps tool for static code and systems analysis"
+2026-12-14T05:22:56.579011Z,r_engine_ai_providers,0.5.1,0,0,https://gitea.hsrv.site/mrleo1nid/r_engine,"Pluggable AI-provider subsystem for r_engine: typed chat/image/workflow operations, adapter and connection registry, queued streamed requests over tasks+net"
+2026-12-14T05:22:57.429461Z,message-format-resource-json,0.1.0,0,0,https://github.com/forest-rs/message-format,JSON resource adapters for message-format compiler resource inputs.
+2026-12-14T05:22:58.771582Z,message-format-resource-toml,0.1.0,0,0,https://github.com/forest-rs/message-format,TOML resource adapter for message-format compiler resource inputs.
+2026-12-14T05:23:01.937937Z,message-format-cli,0.1.0,0,0,https://github.com/forest-rs/message-format,CLI for compiling MessageFormat source files into binary catalogs
+2026-12-14T05:23:37.242266Z,verilox-elab,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:24:03.969359Z,tapback-core,0.1.0,0,0,https://github.com/Davey-Hughes/tapback,tapback's library: everything except drawing
+2026-12-14T05:24:05.984816Z,tapback,0.1.0,0,0,https://github.com/Davey-Hughes/tapback,"A terminal iMessage client, on the Mac or over SSH"
+2026-12-14T05:25:17.184601Z,persia,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,"Persia DB, an embedded search database in one file: index documents and blobs, and get ranked results that relax instead of coming back empty."
+2026-12-14T05:25:50.68307Z,monero-pq,0.1.0,0,0,https://github.com/mycomputercrashsalot/PQ-XMR-cryptography,"the post-quantum envelope registry of the monero library ecosystem: six versioned entries from the hybrid x25519+ml-kem-768 start to the four-way combiner that adds hqc, with the universal test-vecto…"
+2026-12-14T05:28:15.066091Z,massive-ta,0.0.4,0,0,https://github.com/rangertaha/massive-mcp,"Technical-analysis indicators in pure Rust, with optional DataFusion SQL window functions"
+2026-12-14T05:28:47.184906Z,moqqy,0.1.0,0,0,https://github.com/dineshadhi/moqqy,"Media over QUIC Transport (draft-ietf-moq-transport-18) in Rust: sans-io core, quinn and quiche backends, WebTransport and raw QUIC"
+2026-12-14T05:31:02.676664Z,persia-cli,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,"persia, the Persia DB command line: inspect, dump, verify, compact and benchmark a database file."
+2026-12-14T05:32:58.149797Z,surfgram-codegen,0.1.3,0,0,https://github.com/surfgram/surfgram,Telegram Bot API code generator used by surfgram
+2026-12-14T05:33:30.897678Z,surfgram-macro-kit,0.1.3,0,0,https://github.com/surfgram/surfgram,Building blocks for surfgram handler and plugin macros
+2026-12-14T05:34:02.908361Z,surfgram-derive,0.1.3,0,0,https://github.com/surfgram/surfgram,Core procedural macros for the surfgram Telegram bot framework
+2026-12-14T05:34:14.398647Z,verilox-hir,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:35:34.352624Z,rooq-types,0.0.1-dev.1,0,0,https://github.com/MRParagMS/rooq,"Rooq types: PgType mapping, PostgreSQL value types, converters, identifiers and errors"
+2026-12-14T05:35:37.959267Z,rooq-dsl,0.0.1-dev.1,0,0,https://github.com/MRParagMS/rooq,"Rooq expression DSL: typed columns, fields, conditions, functions and SQL rendering"
+2026-12-14T05:35:45.814278Z,rooq-exec,0.0.1-dev.1,0,0,https://github.com/MRParagMS/rooq,"Rooq execution: DslContext, SELECT/UPDATE/DELETE statements, records, relation loading and operations"
+2026-12-14T05:36:00.447298Z,rooq-codegen,0.0.1-dev.1,0,0,https://github.com/MRParagMS/rooq,Rooq database-first generator: writes #[derive(Entity)] sources from a PostgreSQL database
+2026-12-14T05:40:00.610428Z,massive-core,0.0.4,0,0,https://github.com/rangertaha/massive-mcp,"Massive flat-file/REST ingest into a Parquet lake, queried with DataFusion"
+2026-12-14T05:40:21.962661Z,lnav,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T05:40:45.096956Z,barding,0.0.0,0,0,,"Barding runs Laravel applications on Ripht, an embedded PHP runtime in Rust. This name is reserved; the first release is in development."
+2026-12-14T05:42:42.729671Z,ftlx,0.0.0,0,0,https://github.com/shenghaiyang/ftlx,A Fluent localization implementation for the Rust Language.
+2026-12-14T05:42:50.301716Z,ftlx-build,0.0.0,0,0,https://github.com/shenghaiyang/ftlx,Generate Rust code from Fluent localization files.
+2026-12-14T05:45:01.61378Z,verilox-span,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:47:19.799441Z,dict_curation,0.1.1,0,0,https://github.com/indic-dict/dict-curation,"Dictionary curation, Babylon/StarDict build, headword expansion, and installer toolkit."
+2026-12-14T05:49:51.385288Z,font_converter,0.1.0,0,0,https://github.com/indic-transliteration/sanscript.rust,"Legacy Indic and Indological font converters (Devanagari, Tamil, Telugu, IAST/LaTeX, OpenType visual reordering), generated from TOML tables."
+2026-12-14T05:51:33.787444Z,massive-mcp,0.0.4,0,0,https://github.com/rangertaha/massive-mcp,MCP server exposing the massive Parquet lake to LLM agents
+2026-12-14T05:54:01.931014Z,lombokdownload-core,0.1.1,0,0,https://github.com/codinglombok/LombokDownload,"Core download engine: multi-segment HTTP acceleration, crash-safe resume, bounded batch queue, rotating text logs, security hardening, and i18n"
+2026-12-14T05:54:16.024831Z,lombokdownload-ffi,0.1.1,0,0,https://github.com/codinglombok/LombokDownload,"C-ABI bindings for LombokDownload (C, C++, Go, C#, Dart, Swift) with a cbindgen-generated header"
+2026-12-14T05:54:27.048754Z,lombokdownload-py,0.1.1,0,0,https://github.com/codinglombok/LombokDownload,Python bindings for LombokDownload via PyO3 + maturin
+2026-12-14T05:54:37.609153Z,lombokdownload-node,0.1.1,0,0,https://github.com/codinglombok/LombokDownload,Node.js / TypeScript bindings for LombokDownload via napi-rs
+2026-12-14T05:54:41.820005Z,lombokdownload-cli,0.1.1,0,0,https://github.com/codinglombok/LombokDownload,"Multi-OS command line interface for LombokDownload: get, batch CSV/TXT, resume, verify"
+2026-12-14T05:55:49.281407Z,verilox-syntax,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:58:50.667553Z,pearl-clipboard,0.3.1,0,0,https://github.com/OverbearingPearl/pearl-agent,"One system clipboard for words and pixels, on each of the three platforms."
+2026-12-14T06:02:16.587887Z,tree-sitter-blyx,0.2.1,0,0,https://github.com/Blyx-Programming-Language/tree-sitter-blyx,Tree-sitter parser for the Blyx programming language
+2026-12-14T06:02:20.544539Z,pngread,0.1.0,0,0,https://github.com/stefc/pngread,Simple read-only PNG decoder library using std and fdeflate
+2026-12-14T06:02:35.639277Z,xbrlkit-contexts,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T06:02:35.90905Z,xbrlkit-receipts,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T06:02:36.15678Z,xbrlkit-report-types,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T06:02:36.411918Z,xbrlkit-stream,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,SAX-style streaming XBRL parser for large filings
+2026-12-14T06:02:36.788761Z,xbrlkit-taxonomy-types,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T06:02:49.699613Z,massive-cli,0.0.4,0,0,https://github.com/rangertaha/massive-mcp,CLI for downloading Massive market data and querying it with DataFusion
+2026-12-14T06:04:31.54768Z,zrsh,0.1.1,0,0,https://github.com/mikan-919/zrsh,Zero-dependency POSIX.1-2024 compliant shell in Rust
+2026-12-14T06:07:16.297096Z,xbrlkit-inline,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T06:11:42.169393Z,surfgram-formatting,0.1.3,0,0,https://github.com/surfgram/surfgram,"Formatting helpers for surfgram: fluent HTML, MarkdownV2 and message entities"
+2026-12-14T06:12:07.783821Z,surfgram-callback-codec-derive,0.1.3,0,0,https://github.com/surfgram/surfgram,Derive macro for surfgram-callback-codec
+2026-12-14T06:12:17.193424Z,commkit-link-can,0.2.0,0,0,https://github.com/commkit-rs/commkit-link-can,Controller Area Network (CAN) implementation for commkit
+2026-12-14T06:12:19.19482Z,commkit-link-uart,0.2.0,0,0,https://github.com/commkit-rs/commkit-link-uart,UART interface abstractions for commkit
+2026-12-14T06:12:21.750929Z,commkit-tp-iso-15765-2,0.2.0,0,0,https://github.com/commkit-rs/commkit-tp-iso-15765-2,ISO-TP transport protocol for commkit CAN-based multi-frame communication
+2026-12-14T06:12:24.001363Z,commkit-tp-cobs,0.2.0,0,0,https://github.com/commkit-rs/commkit-tp-cobs,COBS message transport for commkit
+2026-12-14T06:12:26.11514Z,commkit-diag,0.2.0,0,0,https://github.com/commkit-rs/commkit-diag,Protocol-independent diagnostic message I/O and exchange timing
+2026-12-14T06:13:35.152931Z,surfgram-fsm-derive,0.1.3,0,0,https://github.com/surfgram/surfgram,Derive and attribute macros for surfgram-fsm
+2026-12-14T06:13:57.604039Z,surfgram-middleware-derive,0.1.3,0,0,https://github.com/surfgram/surfgram,Attribute macro for surfgram-middleware
+2026-12-14T06:15:15.555992Z,surfgram-core,0.1.3,0,0,https://github.com/surfgram/surfgram,Core runtime and generated Bot API bindings of the surfgram framework
+2026-12-14T06:16:39.760337Z,metal-auth,0.1.0,0,0,https://github.com/kaiizer777/metal-auth,"A composable, modular authentication library for Rust"
+2026-12-14T06:17:22.032814Z,xbrlkit-profiles,0.1.0-alpha.3,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T06:20:42.97234Z,tc_algo,0.1.0,0,0,https://github.com/TomiCheng/tc_crypto,"Name- and OID-based factories for digests, MACs, ciphers, signers and more, after Bouncy Castle C#'s Org.BouncyCastle.Security."
