@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T15:20:03.705093Z,bald-macho-reloc-target,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T15:20:35.157359Z,atlas-cramfs,26.1.1-a,0,0,https://github.com/05Narwhal/atlas-cramfs,"Read cramfs images (both byte orders, any block size, explicit holes, the padded boot-sector form) and rebuild one with changes."
+2026-12-14T15:24:10.421956Z,atlas-ext,26.1.1-a,0,0,https://github.com/05Narwhal/atlas-ext,"Read ext2, ext3 and ext4 volumes: extents and block maps, htree and casefold folders, inline data, extended attributes, metadata checksums and journal replay."
+2026-12-14T15:25:30.706904Z,surfgram-deeplink,0.1.17,0,0,https://github.com/surfgram/surfgram,Telegram deep link helpers for surfgram bots
+2026-12-14T15:25:42.473243Z,biodivine-lib-sbml-macros,0.1.0,0,0,https://github.com/sybila/biodivine-lib-sbml,"Derive macros of biodivine-lib-sbml (XmlWrapper, SBase)."
+2026-12-14T15:26:41.193292Z,nltk-resf-semantics,1.0.0,0,0,https://github.com/luxiant/nltk,"Layer-6 formal semantics, DRT, Glue Semantics, relation extraction, and first-order theorem provers for nltk-resf"
+2026-12-14T15:27:33.112224Z,bmux_wipe,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"Wipes secret bytes from memory in a way the optimizer cannot remove, for bmux"
+2026-12-14T15:30:06.92344Z,bald-macho-section-renames,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T15:30:39.825852Z,laravel-rust-apn,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-apn,"Apple Push Notification service (APNs) HTTP/2 client with ES256 .p8 JWT signing and token caching for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T15:32:06.070259Z,lutara-core,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,"Backend-independent core types, geometry, styling tokens, vector icons, window chrome contracts, and 2D scene representation for Lutara"
+2026-12-14T15:32:24.220785Z,ncmesh,0.0.1,0,0,https://github.com/norma-core/ncmesh,Peer-to-peer secure sessions and multiplexed streams over direct UDP and relays
+2026-12-14T15:32:35.213765Z,lutara-ui,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,"UI components, flex and custom layout, input dispatch, text editing, semantics, plots, docking, and optional text shaping for Lutara"
+2026-12-14T15:32:43.123698Z,lutara-render-cpu,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,"Software tiny-skia, canvas, and backdrop glass renderer for Lutara"
+2026-12-14T15:33:59.12215Z,lutara-render-gpu,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,"Vulkan GPU quad, optical glass, local accent, and optional 3D viewport renderer for Lutara"
+2026-12-14T15:34:20.949526Z,lutara-editor,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,"Optional professional editor toolkit primitives (timeline, node graph, inspector, hierarchy, gizmos, commands, assets) for Lutara"
+2026-12-14T15:35:21.97508Z,wpnp-cipher,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"WinMX Peer Network obfuscation primitives (not cryptographically secure): key blocks, session stream cipher, cache chain cipher, UDP cipher and token"
+2026-12-14T15:35:28.930183Z,wpnp-proto,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"WinMX Peer Network wire formats: packet framing, secondary-primary messages, search model, peer-cache node records, chat and transfer messages"
+2026-12-14T15:35:32.805038Z,atlas-f2fs,26.1.1-a,0,0,https://github.com/05Narwhal/atlas-f2fs,"Read F2FS volumes (checkpoints, NAT and SIT journals, inline data and dentries, xattrs, compressed clusters) without a driver or a mount."
+2026-12-14T15:35:35.96454Z,wpnp-share,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"Neutral file-sharing parts of the WinMX protocols: share index, file hash, MP3 analysis, rate limits and the direct GET/SEND connection"
+2026-12-14T15:35:42.930101Z,wpnp-net,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"WinMX Peer Network networking: encrypted framed connections, peer-cache client and server, secondary client"
+2026-12-14T15:35:51.009363Z,wpnp-transfer,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"WinMX Peer Network file transfer: upload server and queue, downloader with resume, firewalled (push) transfers"
+2026-12-14T15:36:00.992616Z,biodivine-lib-sbml,0.1.0,0,0,https://github.com/sybila/biodivine-lib-sbml,"Read, edit and validate SBML (Systems Biology Markup Language) documents."
+2026-12-14T15:36:41.246937Z,nltk-resf,1.0.0,0,0,https://github.com/luxiant/nltk,Pure-Rust implementation of the Natural Language Toolkit (NLTK)
+2026-12-14T15:36:56.835754Z,reman-worker-test-support,1.1.0,0,0,https://github.com/ayecue/reman,"Starts a reman worker binary as reman does, for the tests of a worker's program"
+2026-12-14T15:40:06.090831Z,bald-macho-stubs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T15:40:47.59074Z,bmux_arrange,0.0.1-alpha.5,0,0,https://github.com/BSteffaniak/bmux,"Layered arrangement of linked items into columns, with zones, folds and routed connectors"
+2026-12-14T15:42:28.894759Z,wpnp-chat,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"WinMX Peer Network chat channels: channel client, channel host, channel list query"
+2026-12-14T15:42:57.604129Z,gen-ui-core,0.3.0,0,0,https://github.com/aimpact-inc/gen-ui,"UI-free A2UI v1.0 protocol, validation, topology, Data Model, expressions, visibleWhen, ReaderState, and model-text engine"
+2026-12-14T15:43:00.324871Z,runspore-types,0.12.1,0,0,https://github.com/Web-tree/runspore,"Frozen wire contract for Runspore: canonical JSON, digests, identities, model types, and the reducer and store interfaces."
+2026-12-14T15:43:00.3934Z,lutara-platform,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,"Linux desktop window lifecycle, custom chrome, softbuffer CPU presenter, clipboard, and accessibility integration for Lutara"
+2026-12-14T15:43:03.506536Z,runspore-schema,0.12.1,0,0,https://github.com/Web-tree/runspore,"Runspore output schemas: the JSON Schema subset, its checks, and the check of a step's data against it"
+2026-12-14T15:43:05.974815Z,runspore-kernel,0.12.1,0,0,https://github.com/Web-tree/runspore,"Deterministic, import-free graph reducer: state plus one event produces a new state and ordered commands."
+2026-12-14T15:43:12.343939Z,gen-ui-host,0.3.0,0,0,https://github.com/aimpact-inc/gen-ui,"UI-free A2UI v1.0 Host engine: strict admission, host-binding profile, presentations, upgrade projection, and optional report semantics"
+2026-12-14T15:43:20.831039Z,dian,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-packages,"Colombian DIAN electronic invoicing engine: UBL 2.1 documents, CUFE/CUDE/CUNE, XAdES-EPES signature and DIAN web service messages"
+2026-12-14T15:43:21.99021Z,dian-test-credentials,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-packages,"Test-only PKCS#12 keystores and X.509 chains derived from public seeds for DIAN signature tests; the keys are public, never use them in production"
+2026-12-14T15:43:22.715465Z,gen-ui-nsh,0.3.0,0,0,https://github.com/aimpact-inc/gen-ui,"Native Rust NSH 0.9 renderer, standard catalog, external ReaderStateStore, and hybrid TSX leaf catalog for A2UI v1.0"
+2026-12-14T15:43:24.381495Z,dian-payroll,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-packages,"Colombian DIAN electronic payroll support document: NominaIndividual and NominaIndividualDeAjuste XML, CUNE and payroll catalogs"
+2026-12-14T15:43:25.368889Z,dian-signature,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-packages,"XAdES-EPES enveloped signatures, Canonical XML 1.0, Exclusive XML Canonicalization and WS-Security for the Colombian DIAN"
+2026-12-14T15:43:27.70318Z,runspore-build,0.12.1,0,0,https://github.com/Web-tree/runspore,Runspore build: a workflow folder (workflow.dot and settings.json) to the package the kernel runs and its workflow artifact
+2026-12-14T15:43:28.449803Z,dian-pdf,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-packages,"Graphic representation (PDF) of Colombian DIAN electronic documents with apidian's designs, typeset with Typst"
+2026-12-14T15:43:31.703345Z,runspore-wasmtime,0.12.1,0,0,https://github.com/Web-tree/runspore,"Reducer that runs the Runspore kernel component through Wasmtime, one fresh instance per transition."
+2026-12-14T15:46:43.559015Z,nltk-resf-cli,1.0.0,0,0,https://github.com/luxiant/nltk,Command-line interface for downloading NLTK data packages and tokenizing text streams
+2026-12-14T15:47:29.0967Z,patchseal-core,0.1.0,0,0,https://github.com/juvenile454/patchseal,Deterministic host-boundary patch gate library for verifying and safely applying untrusted workspace deltas
+2026-12-14T15:48:03.547651Z,patchseal,0.1.0,0,0,https://github.com/juvenile454/patchseal,Deterministic host-boundary patch gate CLI for auditing and applying untrusted agent sandbox deltas
+2026-12-14T15:48:29.30817Z,const-ipv6-parse,0.1.0,0,0,,Compile-time `Ipv6Addr` parsing.
+2026-12-14T15:48:31.491364Z,bufinput,1.0.0,0,0,https://github.com/ASUKA-LANGLEY-SOHRYU/bufinput,Buffered byte input with lookahead for lexers
+2026-12-14T15:50:03.715762Z,bald-macho-thunks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T15:50:12.051277Z,bcode_feedback_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Portable feedback records and service contracts for Bcode
+2026-12-14T15:50:36.383765Z,tantivy-rrf-search,0.1.0,0,0,https://github.com/sazalo101/hybrid_search,Fast Rust + PyO3 hybrid search engine combining Tantivy BM25 and i8 quantized vectors with RRF
+2026-12-14T15:51:43.644209Z,wpnp-primary,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"WinMX Peer Network primary node: P-links, UDP node exchange, secondary sessions, search flood, relayed transactions"
+2026-12-14T15:53:06.011885Z,lutara,0.1.0-dev.2,0,0,https://github.com/kaivyy/lutara,General-purpose native Rust GUI framework and 2D rendering engine by KaivyLabs
+2026-12-14T15:53:45.466561Z,dian-transmission,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-packages,"Secured SOAP 1.2 messages, response parsing and ZIP packaging for every operation of the Colombian DIAN web service"
+2026-12-14T15:56:23.276847Z,runspore-host,0.12.1,0,0,https://github.com/Web-tree/runspore,Runspore engine: coordinates transitions and runs activities
+2026-12-14T15:57:32.552762Z,bcode_session_bridge_models,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Versioned session bridge protocol models for applications that use Bcode sessions
+2026-12-14T16:00:08.983568Z,bald-macho-why-live,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T16:03:13.829629Z,tabsmith,0.5.0,0,0,https://github.com/NatMartini/Tabsmith,"Compile a gradient-boosted model from XGBoost or LightGBM into your Rust code: no_std, no allocation, XGBoost's margins bit for bit, output bounds at compile time, Kani proofs."
+2026-12-14T16:04:11.148139Z,opennap,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"OpenNap (Napster protocol) for WinMX interoperability: framing and messages, client, server and server links"
+2026-12-14T16:04:48.144307Z,lxi-transport,0.1.0,0,0,https://github.com/Vidpic/lxi-scope,"VXI-11 and HiSLIP transports for SCPI instruments, in pure Rust"
+2026-12-14T16:04:49.797868Z,lxi-scope,0.1.0,0,0,https://github.com/Vidpic/lxi-scope,"Vendor-neutral oscilloscope API over VXI-11 / HiSLIP (R&S, Rigol, Tektronix, Teledyne LeCroy)"
+2026-12-14T16:05:06.075663Z,dian-db,0.1.0,0,0,https://github.com/Ronald-Cifuentes/tax-colombia-db,"MariaDB schema migrations of the apidian-compatible DIAN electronic invoicing system, with a binary that applies them"
+2026-12-14T16:05:36.889047Z,runspore-store-sqlite,0.12.0,0,0,https://github.com/Web-tree/runspore,SQLite adapter for the Runspore store protocol.
+2026-12-14T16:07:26.669628Z,laravel-rust-mjml,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-mjml,"MJML email compiler with mrml and CSS inlining via laravel-rust-mail-css-inliner for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T16:07:32.771869Z,bcode_session_bridge,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Thin client that lets applications built outside Bcode use real Bcode sessions
+2026-12-14T16:08:05.832206Z,karat,0.0.0,0,0,https://github.com/slatetrade/karat,"Exact fixed-point decimals (up to 308 digits) and arbitrary-width integers (Uint, Int, NonZero) with type-level widths and selectable storage, for no_std"
+2026-12-14T16:08:07.205532Z,atlas-littlefs,26.1.1-a,0,0,https://github.com/05Narwhal/atlas-littlefs,"Read and write littlefs 2.0 and 2.1 images: metadata pairs with their commit logs, CTZ skip-lists, inline files and user attributes."
+2026-12-14T16:08:45.345904Z,atlas-qcow2,26.1.1-a,0,0,https://github.com/05Narwhal/atlas-qcow2,"Read and write QEMU qcow2 disk images (versions 2 and 3): backing files, compressed and zero clusters, internal snapshots, allocate-on-write with crash-safe ordering."
+2026-12-14T16:08:56.678898Z,atlas-squashfs,26.1.1-a,0,0,https://github.com/05Narwhal/atlas-squashfs,"Read SquashFS 4 images (gzip, lzma, lzo, xz, lz4, zstd; fragments, xattrs, export table) and rebuild one with changes."
+2026-12-14T16:10:01.500649Z,bald-native-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T16:11:48.494916Z,drop-logging,0.19.8,0,0,https://github.com/Raphtory/raphtory/,Raphtory drop logging helpers
+2026-12-14T16:11:49.406842Z,raphtory-api-macros,0.19.8,0,0,https://github.com/Raphtory/raphtory/,Raphtory API procedural macros
+2026-12-14T16:11:49.6111Z,raphtory-itertools,0.19.8,0,0,https://github.com/Raphtory/raphtory/,Raphtory iterator utilities
+2026-12-14T16:11:52.106708Z,db4-storage,0.19.8,0,0,https://github.com/Raphtory/raphtory/,Raphtory disk storage engine
+2026-12-14T16:11:53.767045Z,db4-graph,0.19.8,0,0,https://github.com/Raphtory/raphtory/,Raphtory graph layer over db4-storage
+2026-12-14T16:13:28.676421Z,wpnp,0.1.0,0,0,https://github.com/M0Rf30/wpnp,"Facade over the wpnp crates: WinMX Peer Network protocol, networking, transfers, chat, primary node and OpenNap behind features"
+2026-12-14T16:16:24.267768Z,runspore,0.12.0,0,0,https://github.com/Web-tree/runspore,"Run durable workflows from your terminal: the spore CLI, with its engine, SQLite store and kernel component in one process"
+2026-12-14T16:17:32.84062Z,bcode_antigravity_harness_plugin,0.0.1-alpha.1,0,0,https://github.com/BSteffaniak/bcode,Managed Antigravity ACP session backend for Bcode
