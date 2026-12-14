@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T08:20:02.29928Z,bald-layout-bin-active-set,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:20:10.849817Z,oxwm,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T08:21:15.48486Z,pc-mcp-computer,1.2.0,0,0,https://github.com/IRedDragonICY/pc-mcp,"Linux Computer Use bridge: Wayland/X11 detection, zero-trust guards, AT-SPI2 UI tree, capture/OCR, and guarded input dispatch for pc-mcp"
+2026-12-14T08:23:47.887027Z,jev-review,0.2.0,0,0,https://github.com/Yeinz0296/jev-review,Score a Markdown article with Jev (TypeSafe System One) in one API call
+2026-12-14T08:27:11.725529Z,rinx_pyconf,0.2.0,0,0,https://github.com/nachstedt/rinx,"A static reader of the literal settings in a Python module, used by rinx for Sphinx's conf.py. Internal to rinx; no stability guarantees."
+2026-12-14T08:27:24.558068Z,openpaxos-runtime,0.1.0,0,0,https://github.com/jlon/OpenPaxos,"OpenPaxos facade: one struct to start a node, write, read and change membership"
+2026-12-14T08:27:38.217487Z,rinx_lsp,0.2.0,0,0,https://github.com/nachstedt/rinx,"The language server of rinx, served by `rinx lsp`. Internal to rinx; no stability guarantees."
+2026-12-14T08:28:43.444785Z,bp-engine,0.1.0,0,0,https://github.com/nanithefkuc/bp-engine,Belief propagation: binary and non-binary soft-decision message-passing decoders over fgraph Tanner graphs
+2026-12-14T08:30:11.18134Z,peaclock,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T08:30:21.900822Z,bald-layout-bin-classify,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:37:16.905109Z,openpaxos-multi,0.1.0,0,0,https://github.com/jlon/OpenPaxos,"OpenPaxos Multi-Paxos-Group host: sharded pollers, cross-group WAL batching, multiplexed transport, and group hibernation"
+2026-12-14T08:38:21.303769Z,warpin-ai-platform-api,0.2.13,0,0,https://github.com/time-origin/warpin-rs-common,"Unified stateless AI platform API clients (OpenAI-compatible LLM, Alibaba Cloud Bailian 2D image, Tencent Cloud Hunyuan 3D) for Warpin applications"
+2026-12-14T08:40:10.763325Z,perforator,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T08:40:21.622102Z,bald-output-content-gate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:43:27.87218Z,abri-core,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Foundation of break-survivable cryptography: canonical encoding, labels, dual-construction primitives, algorithm identities and strand traits."
+2026-12-14T08:43:29.784829Z,abri-envelope,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Weave, ratchet, cascade AEAD, record envelopes and stream sessions for break-survivable cryptography."
+2026-12-14T08:43:30.400152Z,abri-sig,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Signatures of break-survivable cryptography: ML-DSA, ECDSA P-384, SLH-DSA and one-time LMS components, the RFC 10073 operational composite, the three-way authority composite and dual-hash batch signa…"
+2026-12-14T08:43:31.027927Z,abri-strands,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Key-establishment strands of break-survivable cryptography: ML-KEM with a twin engine, salted FrodoKEM, HQC, DHKEM(P-384), an X25519 sentinel and optional Classic McEliece."
+2026-12-14T08:43:32.113103Z,abri-canary,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Canaries of break-survivable cryptography: keyless curve and SLH-DSA keys, cross-family hash targets, destroyed-randomness KEM canaries, claim verification, sentinel ladders and honey records."
+2026-12-14T08:47:05.186885Z,openpaxos-testing,0.1.0,0,0,https://github.com/jlon/OpenPaxos,Reusable contract test suites and a deterministic simulator for OpenPaxos
+2026-12-14T08:49:17.840753Z,crate-seal,0.1.0,0,0,https://github.com/CrateSeal/crate-seal,"Seal a directory into one password-protected binary file, then unseal it back."
+2026-12-14T08:50:10.51752Z,perry-typescript,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T08:50:22.289129Z,bald-elf-replace-transfer,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T08:52:30.905214Z,lamelle-jpeg,0.1.0,0,0,https://github.com/AzAvalon/lamelle-jpeg,"Pure-Rust JPEG decoder, byte-exact with libjpeg-turbo, for whole-slide image tiles"
+2026-12-14T08:57:15.171958Z,openpaxos,0.1.0,0,0,https://github.com/jlon/OpenPaxos,"OpenPaxos: a Paxos consensus toolkit. Bring your own storage, state machine and network."
+2026-12-14T08:58:56.35825Z,buslet,0.5.2,0,0,https://github.com/wusende/buslet,Local SQLite message and task bus for multiple coding-agent CLIs
+2026-12-14T08:59:55.277246Z,gnx-sdk,0.0.0,0,0,https://github.com/mox-labs/gnx,Reserved for the gnx project: tools and libraries that make agents more effective and their work inspectable. No code yet.
+2026-12-14T09:00:10.39327Z,bald-input-errors,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T09:00:11.925028Z,pixcli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T09:00:28.443283Z,lamelle-zstd,0.1.0,0,0,https://github.com/AzAvalon/lamelle-zstd,"Pure-Rust zstd decoder, byte-exact with libzstd, for whole-slide image tiles"
+2026-12-14T09:01:24.847969Z,abri-kel,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Key event log of break-survivable cryptography: inception, delegation, primary and reserve escape events, witnessed checkpoints and lifeboat commitments."
+2026-12-14T09:03:03.867414Z,lamelle-jxr,0.1.0,0,0,https://github.com/AzAvalon/lamelle-jxr,"Pure-Rust JPEG XR decoder for whole-slide image tiles, derived from jxr 0.5.3"
+2026-12-14T09:05:48.841025Z,axp-env-vm,0.8.0,0,0,https://github.com/ml-rust/axp,Shared host-side VM environment infrastructure for AXP (RFC 0008)
+2026-12-14T09:05:53.357651Z,axp-env-vz,0.8.0,0,0,https://github.com/ml-rust/axp,macOS Virtualization.framework (vz) execution environment provider for AXP (RFC 0008)
+2026-12-14T09:05:55.960237Z,axp-env-hcs,0.8.0,0,0,https://github.com/ml-rust/axp,Windows Host Compute Service (HCS) VM execution environment provider for AXP (RFC 0008)
+2026-12-14T09:06:36.160734Z,lamelle-j2k,0.1.0,0,0,https://github.com/AzAvalon/lamelle-j2k,"Pure-Rust JPEG 2000 decoder for whole-slide image tiles, derived from j2k 0.15.0"
+2026-12-14T09:10:10.88925Z,polymarket-cli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T09:10:11.317387Z,bald-veneer-calls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T09:11:04.409967Z,ironside-core,0.3.1,0,0,https://github.com/yundu-ai/ironside,Ironside 核心协议与纯数据模型（types / geometry / style / component / widget / scene / render / text / a11y）
+2026-12-14T09:11:06.576492Z,ironside-engine,0.3.1,0,0,https://github.com/yundu-ai/ironside,Ironside 核心引擎（响应式 Runtime、Taffy 布局、Hit Test、SceneBuilder 与内存渲染器）
+2026-12-14T09:11:07.009147Z,ironside-platform,0.3.1,0,0,https://github.com/yundu-ai/ironside,平台 Host、Window、Surface 与 Native View Island 协议
+2026-12-14T09:11:07.746283Z,ironside-render-gpu,0.3.1,0,0,https://github.com/yundu-ai/ironside,基于 wgpu 与 cosmic-text 的 GPU 自绘渲染后端
+2026-12-14T09:11:08.089663Z,ironside-render-terminal,0.3.1,0,0,https://github.com/yundu-ai/ironside,Ironside 独立 Terminal Cell Renderer
+2026-12-14T09:12:30.802023Z,abri-ops,0.1.0,0,0,https://github.com/bhesaniaaarish/abri,"Lifecycle operations of break-survivable cryptography: census ledger, re-wrap, re-key, authority-signed migration records, dual-hash evidence trees with renewal, and crypto-shredding."
+2026-12-14T09:14:52.903215Z,dirclude,0.1.0,0,0,https://github.com/MeowKotuk606/dirclude,Macro for embedding folders into binary with compression and minification at compile time.
+2026-12-14T09:15:21.179826Z,shutpc,0.3.2,0,0,https://github.com/authoritydmc/shutpc,"Schedule shutdown, reboot, sleep, hibernate or keep-awake (caffeine mode) from the terminal — Linux, macOS and Windows. One command: shutpc 90m"
+2026-12-14T09:16:22.245182Z,rust-boot-macros,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Proc macros: #[component], #[controller], #[transactional], #[config], #[rust_boot_framework::main]."
+2026-12-14T09:16:39.87779Z,rust-boot-core,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Application context, compile-time component registry, lifecycle, request-context propagation."
+2026-12-14T09:17:08.932031Z,gatel-cgi-protocol,0.2.0,0,0,,Bounded CGI and FastCGI wire contracts without runtime or process dependencies
+2026-12-14T09:17:11.072933Z,rust-boot-observability,0.1.0,0,0,https://github.com/rust-boot/rust-boot,Tracing/logging/OTel integration and correlation-id attachment.
+2026-12-14T09:17:13.297533Z,gatel-model,0.2.0,0,0,https://github.com/salvo-rs/gatel,"Format-neutral configuration values, diagnostics and identities for Gatel"
+2026-12-14T09:17:18.846856Z,gatel-kdl,0.2.0,0,0,https://github.com/salvo-rs/gatel,The KDL file frontend for Gatel: text to format-neutral snapshot
+2026-12-14T09:17:23.726133Z,gatel-macros,0.2.0,0,0,https://github.com/salvo-rs/gatel,Derive macros that turn Rust structs into strict Gatel configuration decoders
+2026-12-14T09:17:27.22823Z,gatel-observe,0.2.0,0,0,https://github.com/salvo-rs/gatel,"Gatel's metrics and health: bounded instruments, resolved once and handed out closed"
+2026-12-14T09:17:28.897569Z,rust-boot-actuator,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Operational endpoints (health/metrics/info/env/components), a thin layer over observability."
+2026-12-14T09:17:47.780913Z,rust-boot-http-client,0.1.0,0,0,https://github.com/rust-boot/rust-boot,Outbound HTTP client with context propagation (reqwest wrapper).
+2026-12-14T09:20:10.635224Z,programmer-calculator,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T09:20:19.109423Z,bald-elf-replace-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.

@@ -8,61 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 08:18 UTC
+## Latest list — 2026-12-14 09:20 UTC
 
-New crates published between 2026-12-14 07:20 UTC and 2026-12-14 08:18 UTC.
+New crates published between 2026-12-14 08:18 UTC and 2026-12-14 09:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T08-18-42-145659Z.csv)
+[Full CSV](data/new-crates-2026-12-14T09-20-50-815659Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 07:20:25 | [magpiedb-tantivy](https://crates.io/crates/magpiedb-tantivy) | 0.2.0 | 0 | Tantivy 0.27.0 with the small changes that Magpie needs. For Magpie only: use t… |
-| 2026-12-14 07:20:59 | [moa_rt_ldr_macros](https://crates.io/crates/moa_rt_ldr_macros) | 0.10.0 | 0 | moana 启动加载器运行时过程宏 |
-| 2026-12-14 07:21:34 | [moa_cpucap](https://crates.io/crates/moa_cpucap) | 0.10.0 | 0 | Moana 镜像的 CPU 能力配置 |
-| 2026-12-14 07:21:51 | [moa_boot](https://crates.io/crates/moa_boot) | 0.10.0 | 0 | Moana 共享启动类型与交接协议 |
-| 2026-12-14 07:22:01 | [moalinker_ldr](https://crates.io/crates/moalinker_ldr) | 0.10.0 | 0 | Moana 裸机加载器 ELF 链接支持 |
-| 2026-12-14 07:22:18 | [moana_ldr](https://crates.io/crates/moana_ldr) | 0.10.0 | 0 | moana 启动加载器 |
-| 2026-12-14 07:24:54 | [colorful-projection](https://crates.io/crates/colorful-projection) | 0.4.2 | 0 | The single build_document front door: parse, annotate, and classify a colorful-… |
-| 2026-12-14 07:26:12 | [moatargets](https://crates.io/crates/moatargets) | 0.10.0 | 0 | Moana 部署目标目录、配置校验与构建计划 |
-| 2026-12-14 07:27:06 | [mf2-rs](https://crates.io/crates/mf2-rs) | 1.0.0 | 0 | A parser and formatter for Unicode MessageFormat 2, with numbers, currencies, d… |
-| 2026-12-14 07:30:11 | [noseyparker-cli](https://crates.io/crates/noseyparker-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 07:30:21 | [liquidation-ffi](https://crates.io/crates/liquidation-ffi) | 0.6.0 | 0 | Stable C11 ABI (0.1) bindings for liquidation-core and liquidation-backstop |
-| 2026-12-14 07:30:54 | [risk-ffi](https://crates.io/crates/risk-ffi) | 0.6.0 | 0 | Stable C11 ABI (0.1) bindings for risk-core deterministic integer risk engine |
-| 2026-12-14 07:32:09 | [hibira-laravel-rust](https://crates.io/crates/hibira-laravel-rust) | 0.1.0-preview.1 | 0 | Hibira for Laravel Rust (Preview): chat stored in your own database, with Hibir… |
-| 2026-12-14 07:36:14 | [moaqemu](https://crates.io/crates/moaqemu) | 0.10.0 | 0 | Moana 目标的 QEMU 运行配置与参数生成 |
-| 2026-12-14 07:40:10 | [ntucool](https://crates.io/crates/ntucool) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 07:41:52 | [island-core](https://crates.io/crates/island-core) | 0.2.0 | 0 | Geometry, the open/closed state machine and spring animations for a Dynamic-Isl… |
-| 2026-12-14 07:42:01 | [island-win](https://crates.io/crates/island-win) | 0.2.0 | 0 | A Dynamic-Island-style overlay for Windows 11, drawn by the Windows compositor. |
-| 2026-12-14 07:45:12 | [bald-layout-bin-ordering](https://crates.io/crates/bald-layout-bin-ordering) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 07:45:26 | [bald-layout-script-walk](https://crates.io/crates/bald-layout-script-walk) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 07:46:11 | [moaterm](https://crates.io/crates/moaterm) | 0.10.0 | 0 | 宿主工具共用的终端展示与子进程执行 |
-| 2026-12-14 07:47:31 | [pcapkit](https://crates.io/crates/pcapkit) | 0.1.0 | 0 | Sans-I/O reader and writer for pcap and pcapng capture files, with hostile-inpu… |
-| 2026-12-14 07:47:45 | [pcapkit-cli](https://crates.io/crates/pcapkit-cli) | 0.1.0 | 0 | Command-line tool to inspect, list and convert pcap and pcapng capture files. |
-| 2026-12-14 07:50:10 | [opensrc-cli](https://crates.io/crates/opensrc-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 07:52:15 | [foundation_ext4_view](https://crates.io/crates/foundation_ext4_view) | 1.0.1 | 0 | Read ext4 filesystems with signed inode timestamps |
-| 2026-12-14 07:55:23 | [foundation_diskimage](https://crates.io/crates/foundation_diskimage) | 0.0.1 | 0 | Build Linux disk images from ordered archive layers |
-| 2026-12-14 07:56:18 | [ryft-kernels](https://crates.io/crates/ryft-kernels) | 0.0.1 | 0 | Portable kernel authoring, verification, and interpretation for Ryft. |
-| 2026-12-14 07:56:21 | [ryft-xla](https://crates.io/crates/ryft-xla) | 0.0.1 | 0 | XLA backend for the Ryft library. |
-| 2026-12-14 07:57:12 | [bald-reloc-scan-dispatch](https://crates.io/crates/bald-reloc-scan-dispatch) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:00:10 | [otree](https://crates.io/crates/otree) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 08:06:05 | [pc-mcp-metal](https://crates.io/crates/pc-mcp-metal) | 1.2.0 | 0 | Isolated bare-metal Linux epoll/eventfd reactor, AVX2 simdjson scanner, openat2… |
-| 2026-12-14 08:06:22 | [pc-mcp-core](https://crates.io/crates/pc-mcp-core) | 1.2.0 | 0 | Zero-runtime HTTP/1.1 server, config, zero-trust policy, atomic JSON state stor… |
-| 2026-12-14 08:06:40 | [pc-mcp-auth](https://crates.io/crates/pc-mcp-auth) | 1.2.0 | 0 | OAuth 2.1, PKCE S256, Dynamic Client Registration, 2-minute pairing codes, bear… |
-| 2026-12-14 08:06:58 | [pc-mcp-workspace](https://crates.io/crates/pc-mcp-workspace) | 1.2.0 | 0 | Zero-trust confined workspace filesystem, secret guard, AVX2 trigram search, ba… |
-| 2026-12-14 08:07:15 | [pc-mcp-exec](https://crates.io/crates/pc-mcp-exec) | 1.2.0 | 0 | Zero-trust command execution, hardened git wrapper, Python runner, and bounded… |
-| 2026-12-14 08:10:11 | [oxicloud](https://crates.io/crates/oxicloud) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 08:10:26 | [rat38](https://crates.io/crates/rat38) | 0.1.1 | 0 | Wide exact rationals over native balanced base-38 integers. |
-| 2026-12-14 08:10:31 | [gpui-el](https://crates.io/crates/gpui-el) | 0.1.0 | 0 | Native Rust GPUI components inspired by Element Plus and adapted for desktop use |
-| 2026-12-14 08:14:08 | [bald-layout-assign-symtab-extras](https://crates.io/crates/bald-layout-assign-symtab-extras) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:14:21 | [bald-layout-assign-values](https://crates.io/crates/bald-layout-assign-values) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:14:29 | [bald-layout-local-value](https://crates.io/crates/bald-layout-local-value) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:16:13 | [bald-layout-assign-locals](https://crates.io/crates/bald-layout-assign-locals) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:16:21 | [openpaxos-types](https://crates.io/crates/openpaxos-types) | 0.1.0 | 0 | OpenPaxos public types, traits and quorum sets |
-| 2026-12-14 08:16:24 | [bald-layout-assign-records](https://crates.io/crates/bald-layout-assign-records) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 08:16:24 | [openpaxos-engine](https://crates.io/crates/openpaxos-engine) | 0.1.0 | 0 | Zero-I/O pure Multi-Paxos decision engine for deterministic testing and simulat… |
-| 2026-12-14 08:16:26 | [openpaxos-memstore](https://crates.io/crates/openpaxos-memstore) | 0.1.0 | 0 | OpenPaxos in-memory reference LogStore and StateMachine. Copy this to start you… |
-| 2026-12-14 08:16:27 | [openpaxos-walstore](https://crates.io/crates/openpaxos-walstore) | 0.1.0 | 0 | OpenPaxos crash-safe persistent disk WAL LogStore with CRC32 framing and atomic… |
-| 2026-12-14 08:16:31 | [openpaxos-core](https://crates.io/crates/openpaxos-core) | 0.1.0 | 0 | OpenPaxos runtime: single-task event loop, IO workers, replication |
+| 2026-12-14 08:20:02 | [bald-layout-bin-active-set](https://crates.io/crates/bald-layout-bin-active-set) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 08:20:10 | [oxwm](https://crates.io/crates/oxwm) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 08:21:15 | [pc-mcp-computer](https://crates.io/crates/pc-mcp-computer) | 1.2.0 | 0 | Linux Computer Use bridge: Wayland/X11 detection, zero-trust guards, AT-SPI2 UI… |
+| 2026-12-14 08:23:47 | [jev-review](https://crates.io/crates/jev-review) | 0.2.0 | 0 | Score a Markdown article with Jev (TypeSafe System One) in one API call |
+| 2026-12-14 08:27:11 | [rinx_pyconf](https://crates.io/crates/rinx_pyconf) | 0.2.0 | 0 | A static reader of the literal settings in a Python module, used by rinx for Sp… |
+| 2026-12-14 08:27:24 | [openpaxos-runtime](https://crates.io/crates/openpaxos-runtime) | 0.1.0 | 0 | OpenPaxos facade: one struct to start a node, write, read and change membership |
+| 2026-12-14 08:27:38 | [rinx_lsp](https://crates.io/crates/rinx_lsp) | 0.2.0 | 0 | The language server of rinx, served by `rinx lsp`. Internal to rinx; no stabili… |
+| 2026-12-14 08:28:43 | [bp-engine](https://crates.io/crates/bp-engine) | 0.1.0 | 0 | Belief propagation: binary and non-binary soft-decision message-passing decoder… |
+| 2026-12-14 08:30:11 | [peaclock](https://crates.io/crates/peaclock) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 08:30:21 | [bald-layout-bin-classify](https://crates.io/crates/bald-layout-bin-classify) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 08:37:16 | [openpaxos-multi](https://crates.io/crates/openpaxos-multi) | 0.1.0 | 0 | OpenPaxos Multi-Paxos-Group host: sharded pollers, cross-group WAL batching, mu… |
+| 2026-12-14 08:38:21 | [warpin-ai-platform-api](https://crates.io/crates/warpin-ai-platform-api) | 0.2.13 | 0 | Unified stateless AI platform API clients (OpenAI-compatible LLM, Alibaba Cloud… |
+| 2026-12-14 08:40:10 | [perforator](https://crates.io/crates/perforator) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 08:40:21 | [bald-output-content-gate](https://crates.io/crates/bald-output-content-gate) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 08:43:27 | [abri-core](https://crates.io/crates/abri-core) | 0.1.0 | 0 | Foundation of break-survivable cryptography: canonical encoding, labels, dual-c… |
+| 2026-12-14 08:43:29 | [abri-envelope](https://crates.io/crates/abri-envelope) | 0.1.0 | 0 | Weave, ratchet, cascade AEAD, record envelopes and stream sessions for break-su… |
+| 2026-12-14 08:43:30 | [abri-sig](https://crates.io/crates/abri-sig) | 0.1.0 | 0 | Signatures of break-survivable cryptography: ML-DSA, ECDSA P-384, SLH-DSA and o… |
+| 2026-12-14 08:43:31 | [abri-strands](https://crates.io/crates/abri-strands) | 0.1.0 | 0 | Key-establishment strands of break-survivable cryptography: ML-KEM with a twin… |
+| 2026-12-14 08:43:32 | [abri-canary](https://crates.io/crates/abri-canary) | 0.1.0 | 0 | Canaries of break-survivable cryptography: keyless curve and SLH-DSA keys, cros… |
+| 2026-12-14 08:47:05 | [openpaxos-testing](https://crates.io/crates/openpaxos-testing) | 0.1.0 | 0 | Reusable contract test suites and a deterministic simulator for OpenPaxos |
+| 2026-12-14 08:49:17 | [crate-seal](https://crates.io/crates/crate-seal) | 0.1.0 | 0 | Seal a directory into one password-protected binary file, then unseal it back. |
+| 2026-12-14 08:50:10 | [perry-typescript](https://crates.io/crates/perry-typescript) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 08:50:22 | [bald-elf-replace-transfer](https://crates.io/crates/bald-elf-replace-transfer) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 08:52:30 | [lamelle-jpeg](https://crates.io/crates/lamelle-jpeg) | 0.1.0 | 0 | Pure-Rust JPEG decoder, byte-exact with libjpeg-turbo, for whole-slide image ti… |
+| 2026-12-14 08:57:15 | [openpaxos](https://crates.io/crates/openpaxos) | 0.1.0 | 0 | OpenPaxos: a Paxos consensus toolkit. Bring your own storage, state machine and… |
+| 2026-12-14 08:58:56 | [buslet](https://crates.io/crates/buslet) | 0.5.2 | 0 | Local SQLite message and task bus for multiple coding-agent CLIs |
+| 2026-12-14 08:59:55 | [gnx-sdk](https://crates.io/crates/gnx-sdk) | 0.0.0 | 0 | Reserved for the gnx project: tools and libraries that make agents more effecti… |
+| 2026-12-14 09:00:10 | [bald-input-errors](https://crates.io/crates/bald-input-errors) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 09:00:11 | [pixcli](https://crates.io/crates/pixcli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 09:00:28 | [lamelle-zstd](https://crates.io/crates/lamelle-zstd) | 0.1.0 | 0 | Pure-Rust zstd decoder, byte-exact with libzstd, for whole-slide image tiles |
+| 2026-12-14 09:01:24 | [abri-kel](https://crates.io/crates/abri-kel) | 0.1.0 | 0 | Key event log of break-survivable cryptography: inception, delegation, primary… |
+| 2026-12-14 09:03:03 | [lamelle-jxr](https://crates.io/crates/lamelle-jxr) | 0.1.0 | 0 | Pure-Rust JPEG XR decoder for whole-slide image tiles, derived from jxr 0.5.3 |
+| 2026-12-14 09:05:48 | [axp-env-vm](https://crates.io/crates/axp-env-vm) | 0.8.0 | 0 | Shared host-side VM environment infrastructure for AXP (RFC 0008) |
+| 2026-12-14 09:05:53 | [axp-env-vz](https://crates.io/crates/axp-env-vz) | 0.8.0 | 0 | macOS Virtualization.framework (vz) execution environment provider for AXP (RFC… |
+| 2026-12-14 09:05:55 | [axp-env-hcs](https://crates.io/crates/axp-env-hcs) | 0.8.0 | 0 | Windows Host Compute Service (HCS) VM execution environment provider for AXP (R… |
+| 2026-12-14 09:06:36 | [lamelle-j2k](https://crates.io/crates/lamelle-j2k) | 0.1.0 | 0 | Pure-Rust JPEG 2000 decoder for whole-slide image tiles, derived from j2k 0.15.0 |
+| 2026-12-14 09:10:10 | [polymarket-cli](https://crates.io/crates/polymarket-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 09:10:11 | [bald-veneer-calls](https://crates.io/crates/bald-veneer-calls) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 09:11:04 | [ironside-core](https://crates.io/crates/ironside-core) | 0.3.1 | 0 | Ironside 核心协议与纯数据模型（types / geometry / style / component / widget / scene / ren… |
+| 2026-12-14 09:11:06 | [ironside-engine](https://crates.io/crates/ironside-engine) | 0.3.1 | 0 | Ironside 核心引擎（响应式 Runtime、Taffy 布局、Hit Test、SceneBuilder 与内存渲染器） |
+| 2026-12-14 09:11:07 | [ironside-platform](https://crates.io/crates/ironside-platform) | 0.3.1 | 0 | 平台 Host、Window、Surface 与 Native View Island 协议 |
+| 2026-12-14 09:11:07 | [ironside-render-gpu](https://crates.io/crates/ironside-render-gpu) | 0.3.1 | 0 | 基于 wgpu 与 cosmic-text 的 GPU 自绘渲染后端 |
+| 2026-12-14 09:11:08 | [ironside-render-terminal](https://crates.io/crates/ironside-render-terminal) | 0.3.1 | 0 | Ironside 独立 Terminal Cell Renderer |
+| 2026-12-14 09:12:30 | [abri-ops](https://crates.io/crates/abri-ops) | 0.1.0 | 0 | Lifecycle operations of break-survivable cryptography: census ledger, re-wrap,… |
+| 2026-12-14 09:14:52 | [dirclude](https://crates.io/crates/dirclude) | 0.1.0 | 0 | Macro for embedding folders into binary with compression and minification at co… |
+| 2026-12-14 09:15:21 | [shutpc](https://crates.io/crates/shutpc) | 0.3.2 | 0 | Schedule shutdown, reboot, sleep, hibernate or keep-awake (caffeine mode) from… |
+| 2026-12-14 09:16:22 | [rust-boot-macros](https://crates.io/crates/rust-boot-macros) | 0.1.0 | 0 | Proc macros: #[component], #[controller], #[transactional], #[config], #[rust_b… |
+| 2026-12-14 09:16:39 | [rust-boot-core](https://crates.io/crates/rust-boot-core) | 0.1.0 | 0 | Application context, compile-time component registry, lifecycle, request-contex… |
+| 2026-12-14 09:17:08 | [gatel-cgi-protocol](https://crates.io/crates/gatel-cgi-protocol) | 0.2.0 | 0 | Bounded CGI and FastCGI wire contracts without runtime or process dependencies |
+| 2026-12-14 09:17:11 | [rust-boot-observability](https://crates.io/crates/rust-boot-observability) | 0.1.0 | 0 | Tracing/logging/OTel integration and correlation-id attachment. |
+| 2026-12-14 09:17:13 | [gatel-model](https://crates.io/crates/gatel-model) | 0.2.0 | 0 | Format-neutral configuration values, diagnostics and identities for Gatel |
+| 2026-12-14 09:17:18 | [gatel-kdl](https://crates.io/crates/gatel-kdl) | 0.2.0 | 0 | The KDL file frontend for Gatel: text to format-neutral snapshot |
+| 2026-12-14 09:17:23 | [gatel-macros](https://crates.io/crates/gatel-macros) | 0.2.0 | 0 | Derive macros that turn Rust structs into strict Gatel configuration decoders |
+| 2026-12-14 09:17:27 | [gatel-observe](https://crates.io/crates/gatel-observe) | 0.2.0 | 0 | Gatel's metrics and health: bounded instruments, resolved once and handed out c… |
+| 2026-12-14 09:17:28 | [rust-boot-actuator](https://crates.io/crates/rust-boot-actuator) | 0.1.0 | 0 | Operational endpoints (health/metrics/info/env/components), a thin layer over o… |
+| 2026-12-14 09:17:47 | [rust-boot-http-client](https://crates.io/crates/rust-boot-http-client) | 0.1.0 | 0 | Outbound HTTP client with context propagation (reqwest wrapper). |
+| 2026-12-14 09:20:10 | [programmer-calculator](https://crates.io/crates/programmer-calculator) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 09:20:19 | [bald-elf-replace-tables](https://crates.io/crates/bald-elf-replace-tables) | 1.0.0 | 0 | External use not supported. This will break. |
 
 ## Data source
 
