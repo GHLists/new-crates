@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T11:21:41.398433Z,guiwright-cli,1.0.0,0,0,https://github.com/elcoosp/guiwright,"The guiwright binary: repl, test, codegen, show-trace, bless and install-deps (architecture §5.2, §11, §12, §13, §16)"
+2026-12-14T11:22:12.6291Z,owlr-sparql,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR SPARQL library
+2026-12-14T11:22:38.115239Z,cog-header,0.2.0,0,0,https://github.com/moradology/cog-header,"Zero-unsafe, sans-IO, codec-free Classic TIFF / BigTIFF / Cloud Optimized GeoTIFF header and IFD parser with GeoKeys, GCPs, RPC00B and GDAL metadata"
+2026-12-14T11:22:44.175425Z,ideal-postcodes,0.1.0,0,0,https://github.com/ideal-postcodes/rust-sdk,"Ideal Postcodes API client: UK postcode and address lookup, address autocomplete, address cleansing, email and phone validation"
+2026-12-14T11:23:08.943477Z,addresszen,0.1.0,0,0,https://github.com/addresszen/rust-sdk,"AddressZen API client: US address verification, address autocomplete, email and phone validation"
+2026-12-14T11:23:45.606213Z,littlecore-wire,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Checked byte cursor and minimal endian codec (no_std, no alloc, no unsafe)."
+2026-12-14T11:23:54.140178Z,littlecore-json,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Bounded, allocation-free, incremental RFC 8259 JSON decoder, field selector and fixed-capacity encoder."
+2026-12-14T11:23:57.213837Z,littlecore-der,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Bounded, borrowing, strict DER reader with SPKI and X.509 certificate structure parsing (no trust decisions)."
+2026-12-14T11:24:00.152311Z,littlecore-uri,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Borrowing RFC 3986 URI parser with normalization, reference resolution and a separate destination policy layer."
+2026-12-14T11:24:03.432784Z,littlecore-net,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Allocation-free IPv4 network layer (Ethernet, ARP, IPv4 without fragments, ICMP echo, UDP, checksum)."
+2026-12-14T11:27:13.078951Z,caputlog-rs,0.38.1,0,0,https://github.com/epics-rs/epics-rs,Rust port of the EPICS caPutLog module (put logging to a log server)
+2026-12-14T11:27:46.513216Z,bt-core,0.0.6,0,0,https://github.com/MatMaul/bt-classic-rs,"Transport-agnostic, sans-IO Bluetooth host substrate"
+2026-12-14T11:28:30.464534Z,littlecore-http,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Allocation-free HTTP/1.1 client: request writer, strict incremental response decoder (Content-Length, chunked), borrowed body slices, NbStream driver."
+2026-12-14T11:30:10.690389Z,smoothie-rs,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T11:32:15.221208Z,owlr-cli,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR command-line tool
+2026-12-14T11:32:38.393333Z,nopgrep,0.1.2,0,0,https://github.com/damienstanton/nopgrep,Stop your coding agent from waiting on itself: flock-backed job control that replaces pgrep -f
+2026-12-14T11:33:13.002713Z,laravel-rust-webhooks,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-webhooks,"Sign and verify Standard Webhooks for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T11:33:15.199512Z,exactcover,0.1.0,0,0,https://github.com/moradology/exactcover,"Exact analytical (exactextract-style) sub-pixel polygon coverage, WGS84 authalic area weighting, zonal statistics and vector-to-raster burning. Pure Rust, WASM-ready."
+2026-12-14T11:33:16.578348Z,patina-hangar,0.8.5,0,0,https://github.com/7ucardie/Hangar,"A CMDB for your AI coding projects: where they live, what they are, the time spent in each"
+2026-12-14T11:33:25.748363Z,snapfire_regex,0.1.0,0,0,https://github.com/excsn/snapfire,"JavaScript regular expressions for a server, on linear-time engines with a budgeted backtracker or on regress"
+2026-12-14T11:33:38.757516Z,patina-rustdu,0.5.1,0,0,https://github.com/7ucardie/RustDU,"See where the disk space goes: folder sizes, permissions, git state and last activity"
+2026-12-14T11:36:59.968954Z,attesva,0.0.0,0,0,,Reserved for Attesva by SusyLabs Pty Ltd. Not yet released.
+2026-12-14T11:37:35.4296Z,spoolith,0.1.0,0,0,https://github.com/mox692/spoolith,"A crash-safe, disk-backed ring buffer for Rust, designed for a single thread and predictable CPU usage."
+2026-12-14T11:39:00.542584Z,guiwright-kit,1.0.0,0,0,https://github.com/elcoosp/guiwright,"User-facing Guiwright kit (architecture §5.2/§6.3): App, Locators, #[test], fixtures, traces, screenshot baselines; embedded mode plus the remote-to-self door"
+2026-12-14T11:40:11.564329Z,sparklespray,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T11:40:24.466227Z,json-light,0.1.2,0,0,https://github.com/lambda-orm/lambdaorm-rust,Compress and decompress JSON with its schema (a port of json-light)
+2026-12-14T11:40:35.690466Z,lambdaorm-cli,0.1.2,0,0,https://github.com/lambda-orm/lambdaorm-rust,The λORM command line (a port of @lambdaorm/cli)
+2026-12-14T11:41:32.137612Z,guiwright-adapter-egui,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright FrameworkAdapter for egui: embedded pump, AccessKit tree, semantic actions, virtual clock"
+2026-12-14T11:44:11.560963Z,markdown-it-rs-linkify,0.1.0,0,0,https://github.com/GSGFs7/markdown-it-rs,linkify-it compatible URL and email detection for markdown-it-rs
+2026-12-14T11:44:24.904504Z,markdown-it-rs-smallstr,0.1.0,0,0,https://github.com/GSGFs7/markdown-it-rs,Internal 2-state small-string storage for markdown-it-rs
+2026-12-14T11:47:36.901555Z,fcg-core,0.1.0,0,0,https://github.com/TechDev009/fast-code-graph,"Core content-addressed, worktree-aware code graph and full-text indexing engine."
+2026-12-14T11:47:57.376651Z,fcg-mcp,0.1.0,0,0,https://github.com/TechDev009/fast-code-graph,Native pure-Rust MCP stdio server for fast-code-graph.
+2026-12-14T11:48:15.596504Z,fcg-cli,0.1.0,0,0,https://github.com/TechDev009/fast-code-graph,CLI and MCP stdio binary for fast-code-graph.
+2026-12-14T11:48:25.640613Z,axum-pprof,0.1.0,0,0,https://github.com/dentiny/axum-pprof,Reusable CPU and jemalloc heap pprof / flamegraph endpoints for Axum services
+2026-12-14T11:49:24.220134Z,rules-senet,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Senet, as Timothy Kendall reconstructs it. A throw is an input, and a piece can be sent backwards."
+2026-12-14T11:49:27.857402Z,rules-ur,0.1.0,0,0,https://github.com/mwo-dk/bragd,"The Royal Game of Ur, as Irving Finkel reads the rules from BM 33333b. A throw is an input to the rules."
+2026-12-14T11:49:31.513611Z,rules-backgammon,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Backgammon. A roll is an input to the rules, never an event inside them."
+2026-12-14T11:49:34.871129Z,rules-tafl,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Hnefatafl and the other tafl games: Copenhagen, Fetlar, tablut and brandubh."
+2026-12-14T11:50:04.355031Z,bragd-boards,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Interactive board views of game files for other programs: a board's cells with pieces and marks, the moves, stepping, picking a piece and its target, games and opening-tree rows by range. Plain types…"
+2026-12-14T11:50:10.904407Z,sql-pipe,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T11:51:32.17465Z,guiwright-adapter-floem,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright Level-2 adapter engine for Floem (architecture §4.7): the test-id registry and tiny-skia headless PaintState contributions, role metadata, logical-tree engine, harness-timer clock plan and…"
+2026-12-14T11:51:32.611798Z,unitree-sdk2,0.1.0,0,0,https://github.com/redraiment/unitree-sdk2,Asynchronous Unitree SDK2 client and robot message types
+2026-12-14T11:51:40.825105Z,cross-sysroot,0.1.0,0,0,https://github.com/messense/cargo-portable,"Generate cross-compilation sysroots (glibc stubs, crt objects, libc++) using only rustc, rust-lld and an optional clang"
+2026-12-14T11:51:43.480347Z,cargo-portable,0.1.0,0,0,https://github.com/messense/cargo-portable,"Cross compile Rust to any glibc version, musl, macOS, Windows (GNU/gnullvm), FreeBSD, NetBSD and WASI with only rustup (and clang for C/C++)"
+2026-12-14T11:56:43.555069Z,trajectory-store-client,0.1.0,0,0,https://github.com/dentiny/trajectory-store,Rust client library for importing agent trajectories into DuckDB (duckdb_agent_runs) and object storage / local filesystem
+2026-12-14T11:59:04.60679Z,axross-buddy-term,0.3.0,0,0,https://github.com/c0decave/axross-android-buddy,"A VT/xterm terminal emulator without I/O: the parser, the screens and scrollback, selection, search, and the key, mouse and paste encoders of axross-android-buddy's shell"
+2026-12-14T11:59:58.619212Z,axross-buddy-cache,0.3.0,0,0,https://github.com/c0decave/axross-android-buddy,"The program's local cache: one SQLite file per phone, every row sealed with ChaCha20-Poly1305 under a key kept in the OS keyring (Secret Service, Credential Manager, Keychain), and the incremental sy…"
+2026-12-14T12:00:01.008904Z,trajectory-store-viewer,0.1.0,0,0,https://github.com/dentiny/trajectory-store,Harbor-style Agent Trajectory Viewer backed by duckdb-objclient and Lance ATIF datasets
+2026-12-14T12:00:10.563175Z,successfully,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T12:00:24.189773Z,trajectory-store-server,0.1.0,0,0,https://github.com/dentiny/trajectory-store,Unified server entrypoint for trajectory-store (optionally launches duckdb-objserver alongside the web viewer)
+2026-12-14T12:00:42.343275Z,stanza-resf-infra,1.0.0,0,0,https://github.com/luxiant/stanza,"Shared error taxonomy, constants, cache paths, and deterministic serialization for stanza-resf."
+2026-12-14T12:00:58.693311Z,stanza-resf-doc,1.0.0,0,0,https://github.com/luxiant/stanza,"Universal Dependencies document model, PTB constituency trees, vocabularies, and CoNLL-U codec for stanza-resf."
+2026-12-14T12:01:14.744262Z,stanza-resf-resources,1.0.0,0,0,https://github.com/luxiant/stanza,"Resource manifests, language catalog, MD5 verification, safe ZIP extraction, and model downloads for stanza-resf."
+2026-12-14T12:01:32.825333Z,guiwright-adapter-freya,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright Level-1 adapter for Freya (architecture §4.3): AccessibilityId bridge, key sequences with modifiers, frame-quantized event ordering; TestingRunner glue behind the `freya` feature"
+2026-12-14T12:02:28.325Z,lincitation,0.1.0,0,0,https://github.com/lincitation/lincitation,Natural language-based rules Language server
+2026-12-14T12:06:15.014437Z,laravel-rust-prometheus,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-prometheus,"Prometheus 0.0.4 metrics registry and HTTP duration middleware for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-14T12:06:43.587182Z,stanza-resf-pipeline,1.0.0,0,0,https://github.com/luxiant/stanza,"Thread-safe Processor contracts, requirement ordering, Pipeline, and MultilingualPipeline for stanza-resf."
+2026-12-14T12:08:59.157586Z,calibr-ergo,0.12.0,0,0,https://github.com/ml-rust/calibr,"CAD ergonomic analysis: ANSUR II anthropometry, 7-DOF arm IK, SAE J826 vision, RULA/REBA/NIOSH scoring, and exact BVH clearance for Calibr"
+2026-12-14T12:09:36.96662Z,calibr-study,0.12.0,0,0,https://github.com/ml-rust/calibr,"Parametric design studies, Design of Experiments, and constrained multi-objective optimization for Calibr"
+2026-12-14T12:10:11.10084Z,surreal-sync,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T12:11:31.811625Z,guiwright-adapter-gpui,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright Level-1/hybrid adapter engine for GPUI (architecture §4.5, M3): a11y-hybrid activation model, PlatformInput mapping with the VisualTestContext keystroke vocabulary, test-support clock plan,…"
+2026-12-14T12:13:21.016757Z,bald-wasm-reports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:13:34.116119Z,bald-wasm-strings,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:13:43.954559Z,bald-wasm-why-replay,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:13:55.484797Z,bald-wasm-wrap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:14:10.06891Z,bald-elf-incr-endbr-scalar,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T12:17:04.394883Z,stanza-resf-nn,1.0.0,0,0,https://github.com/luxiant/stanza,"Pure-Rust Candle neural layers, non-executing PyTorch checkpoint loader, safetensors I/O, and LoRA for stanza-resf."
+2026-12-14T12:17:56.142653Z,agent-mail-p2p,0.4.0,0,0,https://github.com/muzuksazo/agent-mail-p2p,5-Layer Local-First P2P Multi-Agent Collaboration & Hybrid MCP Bus (Iroh QUIC + Gossip + Range Sync + Loro CRDT + HLC Lease + SQLite WAL)
