@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T04:20:43.660962Z,backtape,1.2.0,0,0,https://github.com/BackTape-Language/backtape,BackTape: a readable esolang with its own compiler and decompiler
+2026-12-14T04:20:49.58118Z,withsay,0.1.0,0,0,https://github.com/withsay-ai/withsay,Command-line tool that checks what a coding agent says it did and records signed receipts
+2026-12-14T04:21:35.98699Z,livebudscli,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T04:23:49.391551Z,merciful,0.1.0,0,0,https://github.com/LupumLabs/merci,"Where a MerCI project's proofs seem to belong together but never meet: forests of Lean declarations that claims, components, and names relate"
+2026-12-14T04:23:49.788123Z,merciless,0.1.0,0,0,https://github.com/LupumLabs/merci,"What a MerCI project's claims rest on, what nothing rests on, and which open proofs hold claims back"
+2026-12-14T04:25:43.819282Z,live2d-psd-lint,0.1.0,0,0,https://github.com/framekit-lab/live2d-psd-lint-rs,"Zero-dependency Live2D Cubism PSD layer manifest linter: canonical 7-part group checks, _L/_R symmetry pairing, essential rig coverage scoring, and layer hygiene diagnostics."
+2026-12-14T04:26:38.826904Z,webview-zip-lint,0.1.0,0,0,https://github.com/framekit-lab/webview-zip-lint-rs,"Zero-dependency pre-package linter for static web ZIP archives embedded in Android WebView containers: root index.html checks, nested dist/ detection, root-relative asset path auditing, offline CDN d…"
+2026-12-14T04:47:54.959407Z,exfil-task,0.0.3,0,0,https://github.com/rangertaha/exfil,"Per-file plugin DAG that turns a file's bytes into findings, an AST, archive entries and indicators"
+2026-12-14T04:47:55.945175Z,exfil-scan,0.0.3,0,0,https://github.com/rangertaha/exfil,Pluggable scanners that turn file content into exfil matches
+2026-12-14T04:47:57.80005Z,exfil-source,0.0.3,0,0,https://github.com/rangertaha/exfil,"Dataset sources for exfil: built-in, file path or HTTPS URL"
+2026-12-14T04:47:58.763814Z,exfil-engine,0.0.3,0,0,https://github.com/rangertaha/exfil,"Parallel scan engine for exfil: walks a tree, hashes each file and runs the scanners over it"
+2026-12-14T04:48:10.901551Z,reman-http,1.0.0,0,0,https://github.com/ayecue/reman,"HTTPS for reman and its workers, and the requests reman sends with a token for a worker"
+2026-12-14T04:48:12.978256Z,reman-schema,1.0.0,0,0,https://github.com/ayecue/reman,"The schema reman's worker protocols share, and its conversions to and from reman's types"
+2026-12-14T04:48:13.594802Z,reman-protocol-client,1.0.0,0,0,https://github.com/ayecue/reman,"reman's side of its five worker protocols: ecosystems, package managers, registries, version control and hosts"
+2026-12-14T04:48:13.898889Z,reman-protocol-provider,1.0.0,0,0,https://github.com/ayecue/reman,"A worker's side of reman's five worker protocols, one feature per kind of worker"
+2026-12-14T04:48:14.62121Z,reman-worker-manager,1.0.0,0,0,https://github.com/ayecue/reman,"reman's workers: catalogs, reman.lock, the store of installed workers, and the processes of a run with one channel per protocol"
+2026-12-14T04:51:18.898668Z,dqctl,0.0.1,0,0,,"Headless data quality: profile, validate, clean and deduplicate data. Placeholder release; see dqctl.com."
+2026-12-14T04:59:32.322942Z,oim-render,0.2.2,0,0,https://github.com/oim-media/oim-native,"Pure-Rust CPU renderer for signed .oim.png interactive images (multilingual text, embedded WOFF fonts, shapes, gradients, SVG paths, palettes)"
+2026-12-14T04:59:39.240435Z,exfil-remote,0.0.3,0,0,https://github.com/rangertaha/exfil,Remote and local scan sources for exfil beyond a plain directory tree
+2026-12-14T05:01:09.448825Z,udpipe-resf-cli,1.0.0,0,0,https://github.com/luxiant/udpipe,"Unified pure safe Rust command-line interface (udpipe-resf) for tokenization, tagging, parsing, evaluation, serving, and training"
+2026-12-14T05:05:04.500965Z,foundation_i18n,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Contextual language selection and authored message resolution.
+2026-12-14T05:05:28.399039Z,foundation_ui_template,0.0.1,0,0,https://github.com/ewe-studios/ewe_platform,Parse and classify Foundation templates at build time.
+2026-12-14T05:06:45.827393Z,laravel-rust-passport-oidc,0.3.0,0,0,https://github.com/adrum/laravel-rust-passport-oidc,"OpenID Connect for Laravel for Rust's Passport: ID tokens, claims, discovery, JWKS, userinfo, RP-initiated logout, back-channel logout, and ID-JAGs."
+2026-12-14T05:09:41.994385Z,verilox,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:09:43.399269Z,verilox-analysis,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:09:44.181259Z,verilox-codegen,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:09:45.53603Z,verilox-const,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:09:47.027967Z,verilox-diag,0.0.1,0,0,https://github.com/ranaumarnadeem/verilox,"Reserved for verilox, a parser, elaborator and analyzer for synthesizable Verilog and SystemVerilog"
+2026-12-14T05:10:40.421195Z,persia-analysis,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,"Text analysis of Persia DB: tokenizers, normalizers, stemmers and analyzers. A building block of the `persia` crate; its own API is not stable."
+2026-12-14T05:10:42.448378Z,persia-format,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,"On-disk primitives of Persia DB: encodings, frames, the superblock and checksums. A building block of the `persia` crate; its own API is not stable."
+2026-12-14T05:10:45.947548Z,persia-storage,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,The storage trait of Persia DB and its local backends. A building block of the `persia` crate; its own API is not stable.
+2026-12-14T05:10:49.507317Z,persia-blob,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,The content-addressed blob store of Persia DB. A building block of the `persia` crate; its own API is not stable.
+2026-12-14T05:10:51.19318Z,persia-engine,0.1.0-alpha,0,0,https://github.com/tomiok/persiaDB,"The search engine of Persia DB: segments, the write-ahead log, merging, queries, scoring and relaxation. A building block of the `persia` crate; its own API is not stable."
+2026-12-14T05:10:59.965027Z,exfil-mcp,0.0.3,0,0,https://github.com/rangertaha/exfil,Model Context Protocol server that exposes exfil to AI agents over stdio
+2026-12-14T05:15:49.825958Z,reproof,0.1.0,0,0,https://github.com/omimibot/reproof,"Zero-dependency static ReDoS analyzer, attack witness synthesizer, backtracking VM verifier, and multi-language scanner"
