@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T10:22:27.519698Z,touchrail,0.2.0,0,0,https://github.com/Haiko333/touchrail,"Turn the edges of a Linux touchpad into volume, brightness or any-command sliders"
+2026-12-14T10:22:40.265863Z,stonetread-mcp,0.1.0,0,0,https://github.com/budeul-ai/stonetread,McpToolset: the tools of an MCP server over Streamable HTTP as a StoneTread toolset.
+2026-12-14T10:25:09.134854Z,dlccryptlib-cbind,4.0.0,0,0,,"C bindings for the library for working with DLC's with adaptor signatures (Discrete Log Contracts), by Cadena Bitcoin"
+2026-12-14T10:26:38.259892Z,hermes-net-guard,0.5.1,0,0,https://github.com/HermesNet-SemCom/hermes-net,"Cryptographic identity, forward-secret handshake, typestate AEAD, and replay protection for Hermes-Net."
+2026-12-14T10:26:46.195209Z,hermes-net-transport,0.5.1,0,0,https://github.com/HermesNet-SemCom/hermes-net,"Transport hardware abstraction, async UDP driver, and burst-loss channel simulator for Hermes-Net."
+2026-12-14T10:27:02.712249Z,hermes-net-core,0.5.1,0,0,https://github.com/HermesNet-SemCom/hermes-net,"Semantic packet envelope, quantization, Prefix UEP-FEC, AoIS gating, control plane, link telemetry, and HermesPort runtime for Hermes-Net."
+2026-12-14T10:27:13.151173Z,hermes-net,0.5.1,0,0,https://github.com/HermesNet-SemCom/hermes-net,"A lightweight, hot-pluggable semantic networking stack in Rust for distributed multi-agent systems and edge intelligence."
+2026-12-14T10:27:45.186907Z,rust-boot-security,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Authentication (Principal, Authenticator, JWT/JWKS) and bearer extractors (ADR-0013, ADR-0020)."
+2026-12-14T10:29:29.584141Z,spark-framework,0.1.0,0,0,https://github.com/jaldisdev/spark,A React Server Components framework with its server compiled in
+2026-12-14T10:30:00.134116Z,jxlite,0.1.0,0,0,https://github.com/moradology/jxlite,Zero-dependency pure-Rust JPEG-XL Modular lossless and near-lossless encoder
+2026-12-14T10:30:03.623872Z,bald-veneer-pads,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T10:30:11.140049Z,rust-stakeholder,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T10:32:53.306311Z,stonetread,0.1.0,0,0,https://github.com/budeul-ai/stonetread,StoneTread: a Rust agent platform framework.
+2026-12-14T10:38:34.034956Z,rust-boot-test,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Test slicing, partial-context harness, mock seams."
+2026-12-14T10:38:57.22804Z,herb-rewriter,0.0.1,0,0,https://github.com/marcoroth/herb,Rewriters for transforming HTML+ERB AST nodes and formatted strings
+2026-12-14T10:40:10.342254Z,ruview,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T10:40:16.921144Z,bald-wasm-function-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T10:40:23.376064Z,guiwright-core,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Framework-agnostic brain of Guiwright: tree service, selectors, actionability, expect"
+2026-12-14T10:40:25.566574Z,guiwright-macros,1.0.0,0,0,https://github.com/elcoosp/guiwright,Proc macros for Guiwright: #[test] attribute that launches the embedded harness (architecture §5.2 guiwright-kit)
+2026-12-14T10:40:28.283721Z,guiwright-shot,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Screenshot capture codec, YIQ diff and baseline/bless flow for Guiwright (architecture §10)"
+2026-12-14T10:40:30.980936Z,guiwright-inspect,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright inspector (architecture §5.2/§13): interaction → code recorder with the minimal-stable-selector cost model, overlay plans for adapter composition"
+2026-12-14T10:40:33.224142Z,pnjet,0.1.0,0,0,https://github.com/moradology/pnjet,"Fast, bounded PNG encoder and decoder with SIMD row filtering and libdeflater/zlib-rs backends"
+2026-12-14T10:40:35.186303Z,guiwright-proto,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright Protocol (GWP): postcard codec, framing, blob side-channel, UDS transport"
+2026-12-14T10:41:44.30449Z,nsh-icon-wonder,0.2.5,0,0,https://github.com/native-shell/nsh-icon,"Wonder Icons for Native Shell (NSH) apps, drawn by nsh-icon: only the icons an app uses go into its binary and bundle"
+2026-12-14T10:44:47.853363Z,m-parser-cli,0.3.0,0,0,https://github.com/retepmwita/m-parser,Parser for Safaricom M-Pesa full PDF statements.
+2026-12-14T10:47:08.655284Z,rust-boot-framework,0.1.0,0,0,https://github.com/rust-boot/rust-boot,"Umbrella facade for rust-boot: prelude, #[rust_boot_framework::main], feature taxonomy."
+2026-12-14T10:49:17.951222Z,mihoro,0.0.0,0,0,,"mihomo CLI client, no more, no less"
+2026-12-14T10:49:34.232365Z,ldlt-arm-linux,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-arm,Reusable no_std Linux boot layer for the deterministic ldlt-arm A32 stack
+2026-12-14T10:50:10.762077Z,serde-zig,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T10:50:16.93833Z,bald-wasm-incr-fingerprint,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T10:50:29.318892Z,ldlt-arm-linux-wasm,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-arm,wasm32 VExpress machine that boots Linux to a BusyBox shell over a terminal
+2026-12-14T10:51:03.785899Z,deltiff,0.1.0,0,0,https://github.com/moradology/deltiff,"SIMD-accelerated TIFF Predictor 2 and 3 (horizontal differencing, floating-point) plus byte-plane shuffle/unshuffle"
+2026-12-14T10:51:46.454773Z,mink-config,0.1.0,0,0,https://github.com/fierceX/mink,"Mink configuration schema, layered sources and provider catalog"
+2026-12-14T10:54:56.806941Z,mink-dag,0.1.0,0,0,https://github.com/fierceX/mink,Embeddable persistent DAG scheduler with composable subgraphs
+2026-12-14T10:56:00.434702Z,guiwright-trace,1.0.0,0,0,https://github.com/elcoosp/guiwright,"gwtrace/v1 zip trace recorder for Guiwright (architecture §12): bounded SPSC channel -> writer thread, postcard+LZ4 trees, hash-deduped frames"
+2026-12-14T10:56:06.159582Z,guiwright-driver,1.0.0,0,0,https://github.com/elcoosp/guiwright,"In-app host: FrameworkAdapter trait, session, action scheduler, tree service wiring, GWP server"
+2026-12-14T10:56:44.156449Z,axiomata-plugin,0.1.0,0,0,https://github.com/axiomata-labs/Axiomata-Foundation,"Plugins for the Axiomata apps: WebAssembly components fetched from a release, checked, translated once at install and run in wasmtime — fresh for every call, with no rights but those the user granted…"
+2026-12-14T10:57:01.083372Z,biobed,0.1.0,0,0,https://github.com/DorianCoding/biobed,"Typed parsing, validation, editing and serialization of BED (Browser Extensible Data) files, with a panic-free API."
+2026-12-14T10:57:53.302373Z,h3lp,0.1.1,0,0,https://github.com/lambda-orm/lambdaorm-rust,The dynamic value and the helpers shared by expr3 and λORM (a port of h3lp)
+2026-12-14T10:57:59.866699Z,typ3s,0.1.1,0,0,https://github.com/lambda-orm/lambdaorm-rust,"Data types: infer, describe, validate and serialize them (a port of typ3s)"
+2026-12-14T10:58:07.904701Z,expr3,0.1.1,0,0,https://github.com/lambda-orm/lambdaorm-rust,An extensible expression parser and evaluator (a port of 3xpr)
+2026-12-14T10:58:19.448393Z,lambdaorm-base,0.1.1,0,0,https://github.com/lambda-orm/lambdaorm-rust,"λORM base: the schema, views and roles, observability and logger (a port of @lambdaorm/base)"
+2026-12-14T10:58:46.003469Z,lambdaorm,0.1.1,0,0,https://github.com/lambda-orm/lambdaorm-rust,"λORM: queries as expressions over a domain, run on SQL databases, MongoDB, document, key-value and time series stores (a port of @lambdaorm/lib)"
+2026-12-14T11:00:12.411606Z,shipctl,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T11:00:20.142038Z,bald-wasm-incr-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T11:01:02.350978Z,testchimp-cover,0.1.0,0,0,https://github.com/TestChimp/testchimp-rust-cover,Tiny helper that serves the TestChimp cover protocol v1 from a Rust server built with -C instrument-coverage
+2026-12-14T11:01:35.654871Z,tifflzw,0.1.0,0,0,https://github.com/moradology/tifflzw,"Fast, zero-dependency, hostile-input-hardened TIFF LZW decoder in pure Rust"
+2026-12-14T11:01:58.427479Z,owlr,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR Rust library
+2026-12-14T11:02:00.433704Z,owlr-model,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR structural model
+2026-12-14T11:02:02.426366Z,guiwright-conformance,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Conformance checks any FrameworkAdapter can run to earn its tier: dump-driven probes over a real Session (metadata, tree, resolve, strict mode, describe, click, screenshot, clock)"
+2026-12-14T11:02:03.731003Z,owlr-core,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR reasoning core
+2026-12-14T11:02:05.608615Z,owlr-datatypes,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR datatype library
+2026-12-14T11:02:07.450142Z,owlr-rdf,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR RDF readers and writers
+2026-12-14T11:04:22.259618Z,igaming-market-sdk,1.0.0,0,0,https://github.com/2winpower-dev/igaming-rust-sdk,Typed Rust client for the 2WinPower iGaming Market and Game Directory API.
+2026-12-14T11:10:11.462473Z,bald-wasm-reachability,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T11:10:11.495515Z,smag,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-14T11:12:07.126862Z,parqour,0.1.0,0,0,https://github.com/moradology/parqour,"Minimal pure-Rust, sans-IO ranged Apache Parquet reader with GeoParquet bbox pruning; no arrow/parquet/thrift"
+2026-12-14T11:12:09.965387Z,owlr-sql,0.0.0-placeholder.1,0,0,https://github.com/open-metadata/owlr,Temporary placeholder for the OWLR R2RML-to-SQL library
+2026-12-14T11:15:14.994332Z,polymorfa-storage-core,0.1.0,0,0,https://github.com/polymorfa/sdks,Storage schema and merge engine for keeping Polymorfa data in your own database
+2026-12-14T11:15:16.982227Z,polymorfa-sdk,0.1.0,0,0,https://github.com/polymorfa/sdks,Async client for the Polymorfa WhatsApp Messaging and Platform APIs
+2026-12-14T11:15:18.711103Z,polymorfa-storage-indexeddb,0.1.0,0,0,https://github.com/polymorfa/sdks,IndexedDB storage adapter for keeping Polymorfa data in the browser
+2026-12-14T11:16:39.97695Z,tedi_script,0.20.2,0,0,https://github.com/EV-Main/tedi,Starlark a workflow's buckets and a board's views run on their inputs
+2026-12-14T11:16:46.785937Z,tedi_hooks,0.20.2,0,0,https://github.com/EV-Main/tedi,"Workflow hooks for tedi: builtins, and shared libraries over a C ABI"
+2026-12-14T11:16:50.787221Z,frame-capture-video,0.4.0,0,0,https://github.com/stayhydated/frame-capture,Export frame-capture routes and RGBA frames to MP4 video.
+2026-12-14T11:19:08.830284Z,guiwright-viewer,1.0.0,0,0,https://github.com/elcoosp/guiwright,"Guiwright trace viewer (architecture §5.2/§12): reads gwtrace/v1 zip archives, resolves the UI tree at any frame from snapshots + diffs, emits a self-contained trace.html scrubber"
+2026-12-14T11:20:11.318598Z,smolvm,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
