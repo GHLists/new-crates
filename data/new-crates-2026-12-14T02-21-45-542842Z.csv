@@ -1,0 +1,91 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T01:21:31.033151Z,pb-mapper-computer-actions,0.20.0,0,0,https://github.com/acking-you/pb-mapper,Caller-scoped action receipts for the pb-mapper computer-use SDK
+2026-12-14T01:22:57.388701Z,wafertwin-sensors,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M3: sensor data synthesised from the simulation event stream
+2026-12-14T01:23:41.873235Z,oshirase,0.1.0,0,0,https://github.com/nanaios/oshirase,"Windows toast notifications for unpackaged apps, including clicks that relaunch the app"
+2026-12-14T01:23:57.19433Z,xenon_disk,0.5.0,0,0,https://github.com/landaire/acceleration,"Sans-io partition layouts, devkit partition tables and device detection for Xbox 360 disks and memory units"
+2026-12-14T01:24:30.157523Z,opensubdiv-core-sys,0.1.0+3.8.0,0,0,https://github.com/pavlov-net/orr_deps,"The core of Pixar's OpenSubdiv 3.8.0 (its Sdc, Vtr and Far layers), built from source for C++ code in other crates to link."
+2026-12-14T01:25:11.74591Z,pled-harness-disk,1.2.0,0,0,https://github.com/tridtsatx/pled,"What pled-harness occupies on disk: a capped, symlink-safe walk by category, and the safe clean-ups"
+2026-12-14T01:27:36.843832Z,nanocode-durability-core,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Durability store contracts, payloads and deterministic state transitions"
+2026-12-14T01:28:16.54659Z,paradiso-dns,0.1.0-alpha.1,0,0,https://github.com/TheChaseFiore/paradiso,"DNS and multicast DNS messages for DNS-SD discovery (RFC 1035, RFC 6762, RFC 6763). No I/O, no_std with alloc."
+2026-12-14T01:28:44.629838Z,viy-vllm,0.3.1,0,0,https://github.com/gubidonius/viy,"viy's vLLM engine: the vLLM arguments, the pod's boot script and the embedded startup.py"
+2026-12-14T01:30:09.924459Z,zerobus-vcr,0.1.0,0,0,https://github.com/david-engelmann/zerobus-local,"Token-scrubbing HTTP/gRPC VCR recorder, leak auditor, and Databricks conformance replayer."
+2026-12-14T01:31:50.244654Z,pb-mapper-computer-agent,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"The controller side of pb-mapper's computer use: a client of the computer host, the remote desktop as its fallback, text recognition"
+2026-12-14T01:32:45.247106Z,prsh,0.2.1,0,0,https://github.com/mike6942069420/prsh,A shell whose language is Python
+2026-12-14T01:33:03.740939Z,wafertwin-analytics,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M9: KPIs from a SimEvent stream (sim or live)
+2026-12-14T01:34:03.677698Z,xdk_recovery,0.5.0,0,0,https://github.com/landaire/acceleration,Reads Xbox 360 XDK remote recovery packages and plans the files they install
+2026-12-14T01:34:12.762277Z,vi-tokenizer,0.1.0,0,0,https://github.com/mayocream/vi-tokenizer,"Vietnamese word segmentation: a port of pyvi's tokenizer, with its model built in"
+2026-12-14T01:35:03.861613Z,fanfare,0.1.0,0,0,https://github.com/udoprog/fanfare,An opinionated framework for command-line applications that show what they are doing.
+2026-12-14T01:35:12.028481Z,pled-harness-tools,1.2.0,0,0,https://github.com/tridtsatx/pled,"Tool trait, ToolHost, and the built-in tool set (read/write/edit/bash/grep/glob/ls/plan/agent/bg/webfetch/mcp)"
+2026-12-14T01:36:38.242618Z,lw-parser,0.1.0,0,0,https://github.com/david-engelmann/lakewatch-local,"Offline Databricks Lakewatch YAML parser validator, JSONL classifier, observable normalizer, and Parquet writer"
+2026-12-14T01:37:29.920549Z,wirepack,0.1.0,0,0,https://github.com/me-you/wirepack,"WirePack: an adaptive binary serialization format for Web APIs. Schema optional, optimization automatic. Library and CLI."
+2026-12-14T01:38:12.861691Z,nanocode-durability,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Portable durable execution state and stores for Nanocode
+2026-12-14T01:38:22.053322Z,bald-pe-section-gc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T01:38:31.96717Z,bald-pe-section-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T01:38:48.878397Z,bald-pe-section-placement,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T01:39:59.621732Z,bald-pe-section-reuse,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T01:42:08.364231Z,pb-mapper-computer-fleet,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"pb-mapper's computer-use fleet: the computers agents may use, each reached by its invitation through a driver made when an agent first works it"
+2026-12-14T01:42:46.463155Z,wafertwin-layout,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M5: line layout generation and USD scene export
+2026-12-14T01:44:07.376613Z,orion-ann-error,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,Shared structured errors for Orion ANN interfaces
+2026-12-14T01:44:12.65567Z,mercies,0.2.0,0,0,https://github.com/LupumLabs/merci,Static Lean 4 Lake workspace loader and direct-import boundary policy checker
+2026-12-14T01:44:15.349306Z,orion-ann-logger,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,Internal logging support for Orion ANN
+2026-12-14T01:44:16.953857Z,system_update,0.5.0,0,0,https://github.com/landaire/acceleration,Applies Xbox 360 system update packages to a set of system flash files
+2026-12-14T01:44:23.011993Z,orion-ann-vector,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,SIMD distance kernels and padded vector layouts for Orion ANN
+2026-12-14T01:44:30.992477Z,orion-ann-platform,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,"Aligned I/O, block writes and memory support for Orion ANN"
+2026-12-14T01:44:38.583933Z,agent-iphone-mux,0.3.0,0,0,https://github.com/minpeter/agent-iphone,"Pure-Rust, in-process Apple usbmux over USB: a standalone drop-in for the system usbmuxd daemon."
+2026-12-14T01:44:39.279064Z,orion-ann-parlay,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,In-memory ParlayANN graph construction for Orion ANN
+2026-12-14T01:45:09.94197Z,pled-harness-auth,1.2.0,0,0,https://github.com/tridtsatx/pled,OAuth and credential store core for pled-harness
+2026-12-14T01:47:10.386044Z,zerobus-sink,0.1.0,0,0,https://github.com/david-engelmann/zerobus-local,Batched ACID Delta Lake storage sink (delta-rs + object_store) with strict schema enforcement and edge spooling.
+2026-12-14T01:47:46.235697Z,ael,0.3.0-alpha.0,0,0,https://github.com/0xff-ai/ael,"Agentic Engineering Language (AEL) — machine-checked repository intent, architecture, behavior, and reasoning"
+2026-12-14T01:48:08.585123Z,ael-model,0.3.0-alpha.0,0,0,,"KCL-agnostic domain model, typed entities, semantic graph, and static rules for AEL"
+2026-12-14T01:48:21.407152Z,ael-ast,0.3.0-alpha.0,0,0,,"Multilingual Tree-sitter symbol, label, and import extraction for AEL"
+2026-12-14T01:49:23.670007Z,scidvault,0.2.0,0,0,https://github.com/forceply/scidvault,Native read-only SCID (SI3/SI4/SI5) database driver and staged SI4 export for ChessDB
+2026-12-14T01:50:10.187322Z,bald-pe-write-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T01:52:29.92857Z,pb-mapper-computer-mcp,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"The MCP tools of pb-mapper's computer-use agent: their catalogue, structured answers, and JSON-RPC over stdio or any other transport"
+2026-12-14T01:52:30.031946Z,fatxtool,0.5.0,0,0,https://github.com/landaire/acceleration,"Command-line inspector, recovery tool and editor for Xbox 360 FATX volumes"
+2026-12-14T01:52:54.063158Z,wafertwin-parquet,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin: events and sensor readings as Parquet files (ADR 0004)
+2026-12-14T01:54:39.999308Z,orion-ann-diskann,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,Orion ANN fork of DiskANN graph construction and storage
+2026-12-14T01:55:10.666336Z,pled-harness-acp,1.2.0,0,0,https://github.com/tridtsatx/pled,ACP (Agent Client Protocol) adapter for pled-harness
+2026-12-14T01:58:27.454184Z,ael-kcl,0.3.0-alpha.0,0,0,https://github.com/0xff-ai/ael,KCL schema compiler and ontology loader for AEL (Agentic Engineering Language)
+2026-12-14T01:58:30.32633Z,ael-engine,0.3.0-alpha.0,0,0,https://github.com/0xff-ai/ael,"Deterministic verification, diff, and contract engine for AEL (Agentic Engineering Language)"
+2026-12-14T01:58:32.957416Z,ael-cli,0.3.0-alpha.0,0,0,https://github.com/0xff-ai/ael,CLI and daemon for AEL (Agentic Engineering Language)
+2026-12-14T02:00:28.654118Z,mirui-reflow,0.6.0,0,0,https://github.com/W-Mai/reflow,A bilingual Mirui instrument that plays the geometry of a user interface
+2026-12-14T02:00:43.415295Z,batchx,0.5.1,0,0,https://github.com/LuuKhoaHoc/batchx,Transactional probe/edit engine for coding agents (JSON on stdin)
+2026-12-14T02:01:31.76363Z,lw-sigma,0.1.0,0,0,https://github.com/david-engelmann/lakewatch-local,Sigma YAML rule compiler targeting Databricks Lakewatch SQL and Pipe Syntax rules
+2026-12-14T02:01:51.342217Z,ael-wasm,0.3.0-alpha.0,0,0,https://github.com/0xff-ai/ael,WebAssembly bindings for AEL (Agentic Engineering Language)
+2026-12-14T02:02:39.817094Z,xenon_xcp,0.5.0,0,0,https://github.com/landaire/acceleration,"Reader for Xbox 360 content packages (XCP), the Xbox Live Marketplace download format"
+2026-12-14T02:02:57.052992Z,wafertwin-viewer,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M8: scene export for the web viewer
+2026-12-14T02:03:04.339669Z,pb-mapper-computer-gateway,0.20.0,0,0,https://github.com/acking-you/pb-mapper,pb-mapper's computer-use gateway: a fleet of computers served to agents on this machine as MCP (Streamable HTTP) and REST on loopback
+2026-12-14T02:03:21.908582Z,anyrender_imaging,0.0.3,0,0,https://github.com/forest-rs/imaging,Record AnyRender painting commands as Imaging scenes
+2026-12-14T02:03:23.539079Z,imaging_scene_io,0.0.3,0,0,https://github.com/forest-rs/imaging,Portable scene archive I/O for imaging recordings
+2026-12-14T02:03:25.025854Z,imaging_svg,0.0.3,0,0,https://github.com/forest-rs/imaging,Export Imaging scenes as self-contained vector SVG documents
+2026-12-14T02:03:26.155665Z,fief_domain,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,Building blocks for a pure domain layer in Fief.
+2026-12-14T02:03:27.793662Z,fief_app,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,Ports and command execution for the application layer in Fief.
+2026-12-14T02:03:29.563545Z,fief_memory,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,In-memory adapters for Fief.
+2026-12-14T02:03:29.735173Z,fief_sql,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,Stored-state persistence for Fief on SQL databases.
+2026-12-14T02:03:30.692074Z,fief_axum,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,Helpers for serving Fief applications with axum on any runtime.
+2026-12-14T02:03:43.828274Z,imaging_vello_gpu,0.0.4,0,0,https://github.com/forest-rs/imaging,Vello GPU (via wgpu) backend for the imaging command stream.
+2026-12-14T02:03:48.109881Z,imaging_cli,0.0.3,0,0,https://github.com/forest-rs/imaging,Command-line tools for Imaging scenes and SVG drawings
+2026-12-14T02:04:20.181946Z,orion-ann-core,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,Adaptive graph search for approximate nearest neighbors
+2026-12-14T02:05:10.049978Z,pled-harness-remote-client,1.2.0,0,0,https://github.com/tridtsatx/pled,"A pled-harness-client Client over a remote-control link: pair a device, resume it, reconnect through the relay"
+2026-12-14T02:05:51.57031Z,thermo-rs,0.1.0,0,0,https://github.com/worrell-technology/thermo-rs,NASA CEA-motivated thermodynamic properties library
+2026-12-14T02:07:13.999043Z,zerobus-frontends,0.1.0,0,0,https://github.com/david-engelmann/zerobus-local,"gRPC, Arrow Flight, REST/UC, OTLP, Kafka producer, and MQTT v5 protocol frontends for zerobusd."
+2026-12-14T02:11:33.801129Z,ael-testkit,0.3.0-alpha.0,0,0,https://github.com/0xff-ai/ael,Hermetic test utilities and fixtures for AEL (Agentic Engineering Language)
+2026-12-14T02:11:54.159125Z,rusant,0.1.0,0,0,https://github.com/PSeitz/rusant,Lightweight syntax-based Rust LSP for fast code navigation
+2026-12-14T02:11:54.838824Z,fief_d1,0.1.0,0,0,https://tangled.org/maxdeviant.com/fief,A Cloudflare D1 database for Fief's SQL storage.
+2026-12-14T02:12:47.026069Z,xexpansion,0.5.0,0,0,https://github.com/landaire/acceleration,"Xbox 360 hypervisor expansion package (HXPC) builder, signer and verifier"
+2026-12-14T02:12:53.2803Z,wafertwin-cli,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,"wafertwin command line: requirements to production line, simulation, sensor data, KPIs and 3D"
+2026-12-14T02:14:19.822183Z,orion-ann-diagnostics,0.1.0,0,0,https://github.com/ChanchunhouZEON/Orion,"Portable search traces, replay and error reports for Orion ANN"
+2026-12-14T02:14:28.33737Z,cw-base,0.1.0,0,0,https://github.com/constellation-works/satellites,"One error type for a Rust CLI's units, and a clock a test can pin."
+2026-12-14T02:14:28.755389Z,cw-supervise,0.1.0,0,0,https://github.com/constellation-works/satellites,"Run a child process in its own process group with a required deadline, a polite-then-forced stop, a sweep on every exit path and capped output."
+2026-12-14T02:14:29.269488Z,cw-testkit,0.1.0,0,0,https://github.com/constellation-works/satellites,"Test isolation for command-line tools: private temp roots, a child command with a cleared environment, and a golden-file harness."
+2026-12-14T02:14:29.987455Z,cw-fs,0.1.0,0,0,https://github.com/constellation-works/satellites,"Durable, owner-only file access and one advisory lock with a deadline, for a CLI's private data directory."
+2026-12-14T02:14:30.458995Z,cw-git,0.1.0,0,0,https://github.com/constellation-works/satellites,Bounded Git calls and typed object reads for one repository.
+2026-12-14T02:14:54.41151Z,pb-mapper-computer-cli,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"pb-mapper-computer: share a computer with an agent (screenshots, input, accessibility, shell, files, ssh) over pb-mapper, and drive one through MCP"
+2026-12-14T02:15:11.041167Z,pled-harness-app,1.2.0,0,0,https://github.com/tridtsatx/pled,"UI-agnostic client state for pled-harness frontends: event reducers, transcript model, prompts, commands, caches"
+2026-12-14T02:16:58.747068Z,pipesql-core,0.1.0,0,0,https://github.com/david-engelmann/pipesql-rs,"Native Rust lexer, parser, AST, and multi-dialect SQL compiler for Databricks/GoogleSQL Pipe Syntax"
+2026-12-14T02:17:09.07263Z,rcu-bench,0.0.0,0,0,https://github.com/codyps/rcu-bench,Benchmarks comparing Rust RCU-like single-value cells (placeholder)
+2026-12-14T02:18:20.961153Z,xbrlkit-archive-zip,0.1.0-alpha.2,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T02:18:52.471348Z,xbrlkit-calc11,0.1.0-alpha.2,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T02:19:06.37314Z,xbrlkit-conform,0.1.0-alpha.2,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T02:19:20.321406Z,xbrlkit-corpus-fs,0.1.0-alpha.2,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
+2026-12-14T02:19:39.928428Z,xbrlkit-edgar-identity,0.1.0-alpha.2,0,0,https://github.com/EffortlessMetrics/xbrlkit,"XBRL parsing, validation, and analysis toolkit"
