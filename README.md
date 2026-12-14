@@ -8,82 +8,82 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 21:22 UTC
+## Latest list — 2026-12-14 22:19 UTC
 
-New crates published between 2026-12-14 20:19 UTC and 2026-12-14 21:22 UTC.
+New crates published between 2026-12-14 21:22 UTC and 2026-12-14 22:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T21-22-03-607734Z.csv)
+[Full CSV](data/new-crates-2026-12-14T22-19-11-14435Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 20:20:07 | [bald-elf-map](https://crates.io/crates/bald-elf-map) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 20:22:15 | [stitchfmt](https://crates.io/crates/stitchfmt) | 0.1.0 | 0 | A formatter, checker and syntax highlighter for Askama HTML templates |
-| 2026-12-14 20:26:41 | [capsule-evidence-artifact](https://crates.io/crates/capsule-evidence-artifact) | 0.0.6 | 0 | Artifact store for Agent Action Capsules: exact sealed Capsules, Producer Envel… |
-| 2026-12-14 20:27:04 | [capsule-evidence](https://crates.io/crates/capsule-evidence) | 0.0.18 | 0 | Seal, sign, chain and checkpoint Agent Action Capsule records: JCS capsule ids,… |
-| 2026-12-14 20:27:17 | [capsule-evidence-store](https://crates.io/crates/capsule-evidence-store) | 0.0.1 | 0 | Evidence book: records, epistemic types, typed links, retention, disclosure, in… |
-| 2026-12-14 20:28:39 | [linqr-stream](https://crates.io/crates/linqr-stream) | 0.2.0-rc.1 | 0 | Query asynchronous streams and follow rolling and signal-driven answers to Linq… |
-| 2026-12-14 20:30:12 | [bald-elf-replace-capacity](https://crates.io/crates/bald-elf-replace-capacity) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 20:30:45 | [pacn](https://crates.io/crates/pacn) | 0.1.0 | 0 | Lodolite Packing Utility — deterministic no_std DEFLATE, zlib, ZIP, GZIP, LZ4,… |
-| 2026-12-14 20:35:27 | [navcore-ais](https://crates.io/crates/navcore-ais) | 0.5.0 | 0 | Terms the AIS standard, ITU-R M.1371, defines: transponder classes and the name… |
-| 2026-12-14 20:36:24 | [vaeljs-sqlite](https://crates.io/crates/vaeljs-sqlite) | 0.0.0-alpha.17 | 0 | Engine-neutral synchronous SQLite backend for node:sqlite |
-| 2026-12-14 20:36:31 | [vaeljs-ffi](https://crates.io/crates/vaeljs-ffi) | 0.0.0-alpha.17 | 0 | Safe native FFI backend for node:ffi on VaelJS native runtimes |
-| 2026-12-14 20:36:47 | [vaeljs-napi](https://crates.io/crates/vaeljs-napi) | 0.0.0-alpha.17 | 0 | Experimental V8 Node-API bridge for trusted local addons |
-| 2026-12-14 20:38:46 | [linqr-fs](https://crates.io/crates/linqr-fs) | 0.2.0-rc.1 | 0 | Query filesystem entries with LinqR and follow changes to the matching files. |
-| 2026-12-14 20:40:02 | [bald-elf-replace-ctf](https://crates.io/crates/bald-elf-replace-ctf) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 20:46:39 | [libm-rs](https://crates.io/crates/libm-rs) | 0.1.0 | 0 | Pure-Rust no_std math library with Vector Function ABI (_ZGV) SIMD kernels and… |
-| 2026-12-14 20:48:54 | [linqr-cedar](https://crates.io/crates/linqr-cedar) | 0.2.0-rc.1 | 0 | Cedar policy interop for LinqR filter plans. |
-| 2026-12-14 20:49:40 | [jade-wallet](https://crates.io/crates/jade-wallet) | 0.0.1 | 0 | Graphical Bitcoin wallet: BDK sync, Blockstream Jade signing over USB or an emu… |
-| 2026-12-14 20:49:52 | [segmentum](https://crates.io/crates/segmentum) | 0.2.0 | 0 | An embeddable document database in one append-only file: checksummed atomic com… |
-| 2026-12-14 20:50:05 | [segmentum-cli](https://crates.io/crates/segmentum-cli) | 0.2.0 | 0 | Command-line REPL and script runner for the Segmentum document database |
-| 2026-12-14 20:50:10 | [bald-elf-replace-inputs-tables](https://crates.io/crates/bald-elf-replace-inputs-tables) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 20:51:34 | [elodin](https://crates.io/crates/elodin) | 0.0.0 | 0 | Simulation and flight software |
-| 2026-12-14 20:52:07 | [chuzz](https://crates.io/crates/chuzz) | 0.1.50 | 0 | A pure Rust web browser |
-| 2026-12-14 20:53:04 | [cdk-rsx-crypto-lean-sphincs](https://crates.io/crates/cdk-rsx-crypto-lean-sphincs) | 0.1.0 | 0 | Experimental leanSPHINCS signatures for the pinned leanVM parameter set |
-| 2026-12-14 20:53:08 | [cdk-rsx-crypto-lean-xmss](https://crates.io/crates/cdk-rsx-crypto-lean-xmss) | 0.1.0 | 0 | Experimental leanXMSS verification for the pinned leanVM parameter set |
-| 2026-12-14 20:53:11 | [cdk-rsx-crypto-mldsa](https://crates.io/crates/cdk-rsx-crypto-mldsa) | 0.1.0 | 0 | Pure ML-DSA-44 with explicit entropy and bounded public-key preparation |
-| 2026-12-14 20:53:15 | [cdk-rsx-crypto-slhdsa](https://crates.io/crates/cdk-rsx-crypto-slhdsa) | 0.1.0 | 0 | Allocation-free pure SLH-DSA-SHAKE-128s verification and optional signing |
-| 2026-12-14 20:53:19 | [cdk-rsx-crypto-xwing](https://crates.io/crates/cdk-rsx-crypto-xwing) | 0.1.0 | 0 | Experimental X-Wing hybrid KEM, draft-connolly-cfrg-xwing-kem-11 |
-| 2026-12-14 20:54:13 | [spruce-vcs-core](https://crates.io/crates/spruce-vcs-core) | 0.1.0 | 0 | Library behind spruce: task branches, the agent journal and history in plain gi… |
-| 2026-12-14 20:54:15 | [spruce-vcs-merge](https://crates.io/crates/spruce-vcs-merge) | 0.1.0 | 0 | Structural (entity-level) three-way merge of source files for spruce's git merg… |
-| 2026-12-14 20:54:17 | [spruce-vcs-web](https://crates.io/crates/spruce-vcs-web) | 0.1.0 | 0 | The spruce web viewer (spruce serve) |
-| 2026-12-14 20:54:20 | [spruce-vcs](https://crates.io/crates/spruce-vcs) | 0.1.0 | 0 | Branch-as-task version control for agents, on top of plain git |
-| 2026-12-14 20:55:54 | [mulciber-pack](https://crates.io/crates/mulciber-pack) | 0.1.0 | 0 | Deterministic, patch-friendly game asset archives with loose file overrides |
-| 2026-12-14 20:55:57 | [raw-mosaic](https://crates.io/crates/raw-mosaic) | 0.1.0 | 0 | A camera raw file's sensor readout — the mosaic as the camera read it out, with… |
-| 2026-12-14 20:58:12 | [nyayapatra-converter-core](https://crates.io/crates/nyayapatra-converter-core) | 0.1.3 | 0 | Preeti <-> Unicode Nepali text converter, plus a simple preview .docx converter |
-| 2026-12-14 20:59:02 | [linqr-garde](https://crates.io/crates/linqr-garde) | 0.2.0-rc.1 | 0 | Use LinqR policies in Garde validation. |
-| 2026-12-14 21:00:08 | [bald-elf-replace-weak](https://crates.io/crates/bald-elf-replace-weak) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 21:06:29 | [ldlt-numrust](https://crates.io/crates/ldlt-numrust) | 0.1.0 | 0 | no_std port of NumPy's SeedSequence, PCG64, and uint64 bounded integer sampling |
-| 2026-12-14 21:07:34 | [osml-imagery-io](https://crates.io/crates/osml-imagery-io) | 0.0.0 | 0 | Placeholder for the osml-imagery-io geospatial imagery IO crate. Real releases… |
-| 2026-12-14 21:07:35 | [osml-openjpeg-sys](https://crates.io/crates/osml-openjpeg-sys) | 0.0.0 | 0 | Placeholder for osml-openjpeg-sys, an implementation detail of osml-imagery-io.… |
-| 2026-12-14 21:07:36 | [osml-libjpeg-turbo-sys](https://crates.io/crates/osml-libjpeg-turbo-sys) | 0.0.0 | 0 | Placeholder for osml-libjpeg-turbo-sys, an implementation detail of osml-imager… |
-| 2026-12-14 21:07:37 | [osml-libtiff-sys](https://crates.io/crates/osml-libtiff-sys) | 0.0.0 | 0 | Placeholder for osml-libtiff-sys, an implementation detail of osml-imagery-io.… |
-| 2026-12-14 21:07:42 | [mucolor](https://crates.io/crates/mucolor) | 0.1.0 | 0 | Composable RGB colour transforms for CPU and Vulkan shaders |
-| 2026-12-14 21:09:09 | [linqr-wire](https://crates.io/crates/linqr-wire) | 0.2.0-rc.1 | 0 | MCP, agent, and REST dynamic JSON wire queries and Permit-filtered JSON Schemas… |
-| 2026-12-14 21:09:34 | [limpia-pii-core](https://crates.io/crates/limpia-pii-core) | 0.1.0 | 0 | Reusable, dependency-free PII scrubbing engine and rule API for limpia |
-| 2026-12-14 21:09:38 | [limpia-pii-cl](https://crates.io/crates/limpia-pii-cl) | 0.1.0 | 0 | Chilean PII rules (RUT and phone numbers) for limpia |
-| 2026-12-14 21:09:40 | [limpia-pii-br](https://crates.io/crates/limpia-pii-br) | 0.1.0 | 0 | Brazilian PII rules (CPF, CNPJ and phone numbers) for limpia |
-| 2026-12-14 21:10:09 | [bald-elf-replace-writable](https://crates.io/crates/bald-elf-replace-writable) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 21:13:12 | [limpia-pii-ar](https://crates.io/crates/limpia-pii-ar) | 0.1.0 | 0 | Argentine PII rules (CUIT/CUIL, DNI and phone numbers) for limpia |
-| 2026-12-14 21:14:23 | [dreamer-app-model](https://crates.io/crates/dreamer-app-model) | 0.25.0 | 0 | The model of a Dreamer app package: manifest, data, selection, forms, and comma… |
-| 2026-12-14 21:14:43 | [lumivy-cli](https://crates.io/crates/lumivy-cli) | 0.1.0 | 0 | Zero-dependency CLI for Lumivy apps with offline guides, JSON checks and WASM b… |
-| 2026-12-14 21:14:44 | [lumivy-core](https://crates.io/crates/lumivy-core) | 0.1.0 | 0 | Fine-grained reactive signals: effects update only what changed. |
-| 2026-12-14 21:14:45 | [lumivy-macros](https://crates.io/crates/lumivy-macros) | 0.1.0 | 0 | Zero-dependency declarative view! macro for Lumivy. |
-| 2026-12-14 21:14:47 | [lumivy-i18n](https://crates.io/crates/lumivy-i18n) | 0.1.0 | 0 | Locale signal, lookup with fallback, and {name} interpolation for Lumivy. |
-| 2026-12-14 21:14:48 | [lumivy-view](https://crates.io/crates/lumivy-view) | 0.1.0 | 0 | View tree builders and server-side string rendering. |
-| 2026-12-14 21:16:26 | [higen](https://crates.io/crates/higen) | 0.1.0 | 0 | Zero-macro Rust API scanner and generator: stable RPC function ids, server disp… |
-| 2026-12-14 21:16:34 | [hix](https://crates.io/crates/hix) | 0.1.0 | 0 | Thread-local icode RPC kernel for hio: batched PUT calls, out-of-order streamin… |
-| 2026-12-14 21:16:42 | [hix_captcha](https://crates.io/crates/hix_captcha) | 0.1.0 | 0 | Captcha retry token extractor for hix: the `c` header encoded as unpadded base6… |
-| 2026-12-14 21:16:42 | [ws-core](https://crates.io/crates/ws-core) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic sans-IO RFC 6455 WebSocket core: HTTP/1.1 upgrade h… |
-| 2026-12-14 21:16:49 | [hix_cookie](https://crates.io/crates/hix_cookie) | 0.1.0 | 0 | Device cookie middleware and DeviceId extractor for hix: fixed-width base64url… |
-| 2026-12-14 21:16:51 | [pb-mapper-exchange-proto](https://crates.io/crates/pb-mapper-exchange-proto) | 0.21.0 | 0 | Bounded file, chat, clipboard and SSH messages for pb-mapper |
-| 2026-12-14 21:17:16 | [pb-mapper-exchange](https://crates.io/crates/pb-mapper-exchange) | 0.21.0 | 0 | A temporary exchange for pb-mapper controllers and agents |
-| 2026-12-14 21:17:55 | [pb-mapper-computer-elements](https://crates.io/crates/pb-mapper-computer-elements) | 0.21.0 | 0 | Bounded accessibility snapshots shared by pb-mapper's computer-use backends |
-| 2026-12-14 21:17:57 | [patina-suite](https://crates.io/crates/patina-suite) | 0.5.3 | 0 | Eight Mac tools in one window: processes, disk usage, AI coding projects, start… |
-| 2026-12-14 21:18:25 | [raft-fsm](https://crates.io/crates/raft-fsm) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic #![no_std] sans-IO Raft consensus state machine wit… |
-| 2026-12-14 21:19:02 | [swim-gossip](https://crates.io/crates/swim-gossip) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic #![no_std] sans-IO SWIM gossip membership, Hayashib… |
-| 2026-12-14 21:20:02 | [bald-icf-merge-targets](https://crates.io/crates/bald-icf-merge-targets) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 21:20:46 | [grpc-protocol](https://crates.io/crates/grpc-protocol) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic sans-IO gRPC, gRPC-Web, and Server Reflection core:… |
-| 2026-12-14 21:21:14 | [geoai-ort](https://crates.io/crates/geoai-ort) | 0.2.0 | 0 | Optional ONNX Runtime inference backend for geoai-rs (SAM 2/2.1/3, GroundingDIN… |
+| 2026-12-14 21:22:13 | [kerberos-gss](https://crates.io/crates/kerberos-gss) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic Kerberos 5 & RFC 4121/4752 GSSAPI/SASL client (zero… |
+| 2026-12-14 21:22:14 | [geoai-mcp](https://crates.io/crates/geoai-mcp) | 0.2.0 | 0 | Model Context Protocol (MCP) stdio server for pure-Rust GeoAI inference with ca… |
+| 2026-12-14 21:23:33 | [schema-registry-async-core](https://crates.io/crates/schema-registry-async-core) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic Confluent/Redpanda Schema Registry client and Avro/… |
+| 2026-12-14 21:23:55 | [amplify_io](https://crates.io/crates/amplify_io) | 0.1.0 | 0 | I/O adapters, byte counters, stream splitting, and deque cursor helpers |
+| 2026-12-14 21:24:50 | [arena_static](https://crates.io/crates/arena_static) | 1.0.0 | 0 | Fixed-size arena bumb allocator |
+| 2026-12-14 21:25:15 | [lumivy-router](https://crates.io/crates/lumivy-router) | 0.1.0 | 0 | Path-pattern routing with params and query parsing. |
+| 2026-12-14 21:29:07 | [pb-mapper-computer-steps](https://crates.io/crates/pb-mapper-computer-steps) | 0.21.0 | 0 | Bounded, capture-bound sequences for pb-mapper computer use |
+| 2026-12-14 21:30:09 | [kombuse-grindstone](https://crates.io/crates/kombuse-grindstone) | 0.7.0 | 0 | Turns Claude Code, Codex, Antigravity, and Kai session transcripts into a Parqu… |
+| 2026-12-14 21:30:10 | [bald-layout-bin-merge-finish](https://crates.io/crates/bald-layout-bin-merge-finish) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 21:30:27 | [kombuse-grindstone-cli](https://crates.io/crates/kombuse-grindstone-cli) | 0.7.0 | 0 | The grindstone command: scans Claude Code, Codex, Antigravity, and Kai transcri… |
+| 2026-12-14 21:30:49 | [kombuse-grndreport](https://crates.io/crates/kombuse-grndreport) | 0.2.1 | 0 | Reads grindstone datasets with DuckDB: usage reports (text, Markdown for agents… |
+| 2026-12-14 21:34:08 | [latch-disclaim](https://crates.io/crates/latch-disclaim) | 0.1.7 | 0 | Minimal macOS TCC responsibility-disclaiming exec trampoline for latch stdio MC… |
+| 2026-12-14 21:34:09 | [latch-kernel](https://crates.io/crates/latch-kernel) | 0.1.7 | 0 | Pure policy, canonicalization, and lease-verification core for latch |
+| 2026-12-14 21:34:11 | [latch-cli](https://crates.io/crates/latch-cli) | 0.1.7 | 0 | Use credentials. Never hold them. |
+| 2026-12-14 21:34:52 | [tokio-kafka](https://crates.io/crates/tokio-kafka) | 0.1.0 | 0 | Pure-Rust, Send+Sync Tokio Kafka / Redpanda client (transactions, KIP-848, KIP-… |
+| 2026-12-14 21:35:36 | [lumivy-web](https://crates.io/crates/lumivy-web) | 0.1.0 | 0 | WASM DOM renderer: mounts a View with fine-grained updates. |
+| 2026-12-14 21:38:50 | [laravel-rust-automation-sdk](https://crates.io/crates/laravel-rust-automation-sdk) | 0.2.0 | 0 | Framework-agnostic Rust SDK for embedding Laravel Rust Automation workflows, DA… |
+| 2026-12-14 21:39:13 | [aurora-cm](https://crates.io/crates/aurora-cm) | 0.1.0 | 0 | Aurora: lossless context-mixing text compressor (deterministic, integer-only) |
+| 2026-12-14 21:40:07 | [bald-layout-bin-types](https://crates.io/crates/bald-layout-bin-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 21:40:56 | [specctra](https://crates.io/crates/specctra) | 0.1.3 | 0 | Parser and serializer for the Specctra DSN/SES file format used in PCB design. |
+| 2026-12-14 21:44:21 | [sdkgen](https://crates.io/crates/sdkgen) | 0.1.0 | 0 | Runtime library of clients generated by SDKgen |
+| 2026-12-14 21:45:03 | [ossl-aes-gcm](https://crates.io/crates/ossl-aes-gcm) | 0.1.0 | 0 | Safe, streaming AES-GCM on top of OpenSSL EVP (openssl-sys) |
+| 2026-12-14 21:45:03 | [lumivy](https://crates.io/crates/lumivy) | 0.1.0 | 0 | Lumivy: a performance-first Rust web frontend framework. |
+| 2026-12-14 21:46:07 | [laravel-rust-location-core](https://crates.io/crates/laravel-rust-location-core) | 0.1.0 | 0 | Rust port of stevebauman/location: framework-free IP geolocation drivers, fallb… |
+| 2026-12-14 21:46:10 | [laravel-rust-location](https://crates.io/crates/laravel-rust-location) | 0.1.0 | 0 | Rust port of stevebauman/location: IP address geolocation with pluggable driver… |
+| 2026-12-14 21:46:20 | [espresso-coffee-scale-ble](https://crates.io/crates/espresso-coffee-scale-ble) | 0.1.0 | 0 | no_std, zero-dependency codec for the Decent Scale Bluetooth LE protocol, for a… |
+| 2026-12-14 21:48:14 | [kickmix-verifier](https://crates.io/crates/kickmix-verifier) | 0.1.0 | 0 | Write the WebAssembly verifier of a kickmix fuzz job |
+| 2026-12-14 21:48:17 | [microsoft-webui-codegen-rust](https://crates.io/crates/microsoft-webui-codegen-rust) | 0.0.1-reserved | 0 | Temporary name reservation for WebUI's build-time Rust SSR code generator; no f… |
+| 2026-12-14 21:50:10 | [bald-layout-dyn](https://crates.io/crates/bald-layout-dyn) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 21:50:37 | [shusa-cli](https://crates.io/crates/shusa-cli) | 0.0.1 | 0 | Placeholder for shusa, a sandboxed agent loop. Not yet released. |
+| 2026-12-14 21:50:42 | [shusa-core](https://crates.io/crates/shusa-core) | 0.0.1 | 0 | Placeholder for shusa, a sandboxed agent loop. Not yet released. |
+| 2026-12-14 21:50:47 | [shusa-eval](https://crates.io/crates/shusa-eval) | 0.0.1 | 0 | Placeholder for shusa, a sandboxed agent loop. Not yet released. |
+| 2026-12-14 21:50:52 | [shusa-sandbox](https://crates.io/crates/shusa-sandbox) | 0.0.1 | 0 | Placeholder for shusa, a sandboxed agent loop. Not yet released. |
+| 2026-12-14 21:51:31 | [shusa](https://crates.io/crates/shusa) | 0.0.1 | 0 | Placeholder for shusa, a sandboxed agent loop. Not yet released. |
+| 2026-12-14 21:52:00 | [velor-wave](https://crates.io/crates/velor-wave) | 0.1.0 | 0 | Real-time PSRT and MQTT broker for embedded Linux, with a native PSRT client an… |
+| 2026-12-14 21:56:41 | [ely-nsh-base](https://crates.io/crates/ely-nsh-base) | 0.2.1 | 0 | ELY base components 0001-0360: nsh_base behavior with the Orthographic Industri… |
+| 2026-12-14 21:57:11 | [bones-ui](https://crates.io/crates/bones-ui) | 0.1.0 | 0 | Desktop GUI for the bones issue tracker, built with GPUI Kit |
+| 2026-12-14 21:57:49 | [ely-nsh-ui](https://crates.io/crates/ely-nsh-ui) | 0.2.1 | 0 | The ely/ui native module: registers the base components, the themes module and… |
+| 2026-12-14 21:58:06 | [ely-nsh-ai](https://crates.io/crates/ely-nsh-ai) | 0.2.1 | 0 | ELY AI and agent components, composed of ely-base. |
+| 2026-12-14 21:58:23 | [ely-nsh-audio](https://crates.io/crates/ely-nsh-audio) | 0.2.1 | 0 | ELY audio and music production components, composed of ely-base. |
+| 2026-12-14 21:58:41 | [ely-nsh-banking](https://crates.io/crates/ely-nsh-banking) | 0.2.1 | 0 | ELY banking and payments components, composed of ely-base. |
+| 2026-12-14 21:58:59 | [ely-nsh-car](https://crates.io/crates/ely-nsh-car) | 0.2.1 | 0 | ELY car and in-vehicle components, composed of ely-base. |
+| 2026-12-14 22:00:09 | [bald-link-outcome](https://crates.io/crates/bald-link-outcome) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 22:02:15 | [limpia-pii-pe](https://crates.io/crates/limpia-pii-pe) | 0.1.0 | 0 | Peruvian PII rules (RUC, DNI and phone numbers) for limpia |
+| 2026-12-14 22:02:18 | [limpia-pii-co](https://crates.io/crates/limpia-pii-co) | 0.1.0 | 0 | Colombian PII rules (NIT, cédula and phone numbers) for limpia |
+| 2026-12-14 22:02:25 | [limpia](https://crates.io/crates/limpia) | 0.1.1 | 0 | Rust port of limpia: Spanish and Latin American pretraining data curation |
+| 2026-12-14 22:02:34 | [lzcore](https://crates.io/crates/lzcore) | 0.1.0 | 0 | Context-mixing compressor for line-oriented machine text, with a block archive… |
+| 2026-12-14 22:02:39 | [lzcore-logs](https://crates.io/crates/lzcore-logs) | 0.1.0 | 0 | Log line parser, line timestamps and grep over lzcore archives |
+| 2026-12-14 22:02:43 | [lzcore-cli](https://crates.io/crates/lzcore-cli) | 0.1.0 | 0 | Command line tool for lzcore: compress logs, search the compressed archive |
+| 2026-12-14 22:03:12 | [aurora-cm-cli](https://crates.io/crates/aurora-cm-cli) | 0.1.0 | 0 | Command line interface for the Aurora compressor |
+| 2026-12-14 22:03:25 | [filmscan](https://crates.io/crates/filmscan) | 0.2.0 | 0 | Film scan processing: frame detection, negative conversion, infrared dust remov… |
+| 2026-12-14 22:03:26 | [plenka-epson](https://crates.io/crates/plenka-epson) | 0.2.0 | 0 | Open-source driver library for Epson scanners (ESC/I, ESC/I-2) |
+| 2026-12-14 22:03:28 | [plenka-roll](https://crates.io/crates/plenka-roll) | 0.2.0 | 0 | Film rolls for plenka: scanning, conversion and outputs, shared by the command… |
+| 2026-12-14 22:03:30 | [plenka](https://crates.io/crates/plenka) | 0.2.0 | 0 | Film scanning for Epson scanners without SANE: frame detection, infrared cleani… |
+| 2026-12-14 22:03:31 | [plenka-gui](https://crates.io/crates/plenka-gui) | 0.2.0 | 0 | The plenka film scanning and conversion interface (egui) |
+| 2026-12-14 22:06:11 | [numrust](https://crates.io/crates/numrust) | 0.1.0 | 0 | no_std port of NumPy's SeedSequence, PCG64, and uint64 bounded integer sampling |
+| 2026-12-14 22:06:28 | [steptape](https://crates.io/crates/steptape) | 0.1.0 | 0 | Record the inputs of a fixed-step simulation, replay them, and find the step wh… |
+| 2026-12-14 22:07:51 | [name-based-username-generator](https://crates.io/crates/name-based-username-generator) | 0.1.0 | 0 | Generate usernames from people's real names in any culture and script: Malay, C… |
+| 2026-12-14 22:07:56 | [ely-nsh-commerce](https://crates.io/crates/ely-nsh-commerce) | 0.2.1 | 0 | ELY e-commerce and retail components, composed of ely-base. |
+| 2026-12-14 22:10:11 | [bald-lld-common-owners](https://crates.io/crates/bald-lld-common-owners) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 22:10:50 | [sovran_jira](https://crates.io/crates/sovran_jira) | 0.1.0 | 0 | Jira Cloud issues for MCP clients, set up with one command |
+| 2026-12-14 22:12:17 | [terminal-intelligence](https://crates.io/crates/terminal-intelligence) | 0.1.0 | 0 | Track revisioned shell, program, progress and attention signals from terminal e… |
+| 2026-12-14 22:12:35 | [cryptlift](https://crates.io/crates/cryptlift) | 0.1.0 | 0 | File encryption with post-quantum age keys and a passphrase mode: never overwri… |
+| 2026-12-14 22:15:00 | [rgdesc-core](https://crates.io/crates/rgdesc-core) | 0.1.0 | 0 | Pure-Rust differentiable atomistic structural descriptors (SOAP, ACE, pair, Ste… |
+| 2026-12-14 22:15:20 | [rgdesc-conf](https://crates.io/crates/rgdesc-conf) | 0.1.0 | 0 | rgconf Cap'n Proto binary wire bridge for rgdesc. |
+| 2026-12-14 22:15:39 | [rgdesc-capi](https://crates.io/crates/rgdesc-capi) | 0.1.0 | 0 | Stable C ABI, C++20 RAII headers, and pkg-config/cargo-c packaging for rgdesc. |
+| 2026-12-14 22:16:00 | [rgdesc-metatensor](https://crates.io/crates/rgdesc-metatensor) | 0.1.0 | 0 | Optional featomic differential parity oracle and metatensor TensorMap adapter f… |
+| 2026-12-14 22:17:55 | [ely-nsh-devtools](https://crates.io/crates/ely-nsh-devtools) | 0.2.1 | 0 | ELY developer tools components, composed of ely-base. |
 
 ## Data source
 
