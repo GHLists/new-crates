@@ -8,74 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 06:21 UTC
+## Latest list — 2026-12-14 07:20 UTC
 
-New crates published between 2026-12-14 05:20 UTC and 2026-12-14 06:21 UTC.
+New crates published between 2026-12-14 06:21 UTC and 2026-12-14 07:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T06-21-00-936083Z.csv)
+[Full CSV](data/new-crates-2026-12-14T07-20-25-086985Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 05:22:10 | [exfil-cli](https://crates.io/crates/exfil-cli) | 0.0.3 | 0 | Command-line interface for exfil, an offline DevSecOps tool for static code and… |
-| 2026-12-14 05:22:56 | [r_engine_ai_providers](https://crates.io/crates/r_engine_ai_providers) | 0.5.1 | 0 | Pluggable AI-provider subsystem for r_engine: typed chat/image/workflow operati… |
-| 2026-12-14 05:22:57 | [message-format-resource-json](https://crates.io/crates/message-format-resource-json) | 0.1.0 | 0 | JSON resource adapters for message-format compiler resource inputs. |
-| 2026-12-14 05:22:58 | [message-format-resource-toml](https://crates.io/crates/message-format-resource-toml) | 0.1.0 | 0 | TOML resource adapter for message-format compiler resource inputs. |
-| 2026-12-14 05:23:01 | [message-format-cli](https://crates.io/crates/message-format-cli) | 0.1.0 | 0 | CLI for compiling MessageFormat source files into binary catalogs |
-| 2026-12-14 05:23:37 | [verilox-elab](https://crates.io/crates/verilox-elab) | 0.0.1 | 0 | Reserved for verilox, a parser, elaborator and analyzer for synthesizable Veril… |
-| 2026-12-14 05:24:03 | [tapback-core](https://crates.io/crates/tapback-core) | 0.1.0 | 0 | tapback's library: everything except drawing |
-| 2026-12-14 05:24:05 | [tapback](https://crates.io/crates/tapback) | 0.1.0 | 0 | A terminal iMessage client, on the Mac or over SSH |
-| 2026-12-14 05:25:17 | [persia](https://crates.io/crates/persia) | 0.1.0-alpha | 0 | Persia DB, an embedded search database in one file: index documents and blobs,… |
-| 2026-12-14 05:25:50 | [monero-pq](https://crates.io/crates/monero-pq) | 0.1.0 | 0 | the post-quantum envelope registry of the monero library ecosystem: six version… |
-| 2026-12-14 05:28:15 | [massive-ta](https://crates.io/crates/massive-ta) | 0.0.4 | 0 | Technical-analysis indicators in pure Rust, with optional DataFusion SQL window… |
-| 2026-12-14 05:28:47 | [moqqy](https://crates.io/crates/moqqy) | 0.1.0 | 0 | Media over QUIC Transport (draft-ietf-moq-transport-18) in Rust: sans-io core,… |
-| 2026-12-14 05:31:02 | [persia-cli](https://crates.io/crates/persia-cli) | 0.1.0-alpha | 0 | persia, the Persia DB command line: inspect, dump, verify, compact and benchmar… |
-| 2026-12-14 05:32:58 | [surfgram-codegen](https://crates.io/crates/surfgram-codegen) | 0.1.3 | 0 | Telegram Bot API code generator used by surfgram |
-| 2026-12-14 05:33:30 | [surfgram-macro-kit](https://crates.io/crates/surfgram-macro-kit) | 0.1.3 | 0 | Building blocks for surfgram handler and plugin macros |
-| 2026-12-14 05:34:02 | [surfgram-derive](https://crates.io/crates/surfgram-derive) | 0.1.3 | 0 | Core procedural macros for the surfgram Telegram bot framework |
-| 2026-12-14 05:34:14 | [verilox-hir](https://crates.io/crates/verilox-hir) | 0.0.1 | 0 | Reserved for verilox, a parser, elaborator and analyzer for synthesizable Veril… |
-| 2026-12-14 05:35:34 | [rooq-types](https://crates.io/crates/rooq-types) | 0.0.1-dev.1 | 0 | Rooq types: PgType mapping, PostgreSQL value types, converters, identifiers and… |
-| 2026-12-14 05:35:37 | [rooq-dsl](https://crates.io/crates/rooq-dsl) | 0.0.1-dev.1 | 0 | Rooq expression DSL: typed columns, fields, conditions, functions and SQL rende… |
-| 2026-12-14 05:35:45 | [rooq-exec](https://crates.io/crates/rooq-exec) | 0.0.1-dev.1 | 0 | Rooq execution: DslContext, SELECT/UPDATE/DELETE statements, records, relation… |
-| 2026-12-14 05:36:00 | [rooq-codegen](https://crates.io/crates/rooq-codegen) | 0.0.1-dev.1 | 0 | Rooq database-first generator: writes #[derive(Entity)] sources from a PostgreS… |
-| 2026-12-14 05:40:00 | [massive-core](https://crates.io/crates/massive-core) | 0.0.4 | 0 | Massive flat-file/REST ingest into a Parquet lake, queried with DataFusion |
-| 2026-12-14 05:40:21 | [lnav](https://crates.io/crates/lnav) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-14 05:40:45 | [barding](https://crates.io/crates/barding) | 0.0.0 | 0 | Barding runs Laravel applications on Ripht, an embedded PHP runtime in Rust. Th… |
-| 2026-12-14 05:42:42 | [ftlx](https://crates.io/crates/ftlx) | 0.0.0 | 0 | A Fluent localization implementation for the Rust Language. |
-| 2026-12-14 05:42:50 | [ftlx-build](https://crates.io/crates/ftlx-build) | 0.0.0 | 0 | Generate Rust code from Fluent localization files. |
-| 2026-12-14 05:45:01 | [verilox-span](https://crates.io/crates/verilox-span) | 0.0.1 | 0 | Reserved for verilox, a parser, elaborator and analyzer for synthesizable Veril… |
-| 2026-12-14 05:47:19 | [dict_curation](https://crates.io/crates/dict_curation) | 0.1.1 | 0 | Dictionary curation, Babylon/StarDict build, headword expansion, and installer… |
-| 2026-12-14 05:49:51 | [font_converter](https://crates.io/crates/font_converter) | 0.1.0 | 0 | Legacy Indic and Indological font converters (Devanagari, Tamil, Telugu, IAST/L… |
-| 2026-12-14 05:51:33 | [massive-mcp](https://crates.io/crates/massive-mcp) | 0.0.4 | 0 | MCP server exposing the massive Parquet lake to LLM agents |
-| 2026-12-14 05:54:01 | [lombokdownload-core](https://crates.io/crates/lombokdownload-core) | 0.1.1 | 0 | Core download engine: multi-segment HTTP acceleration, crash-safe resume, bound… |
-| 2026-12-14 05:54:16 | [lombokdownload-ffi](https://crates.io/crates/lombokdownload-ffi) | 0.1.1 | 0 | C-ABI bindings for LombokDownload (C, C++, Go, C#, Dart, Swift) with a cbindgen… |
-| 2026-12-14 05:54:27 | [lombokdownload-py](https://crates.io/crates/lombokdownload-py) | 0.1.1 | 0 | Python bindings for LombokDownload via PyO3 + maturin |
-| 2026-12-14 05:54:37 | [lombokdownload-node](https://crates.io/crates/lombokdownload-node) | 0.1.1 | 0 | Node.js / TypeScript bindings for LombokDownload via napi-rs |
-| 2026-12-14 05:54:41 | [lombokdownload-cli](https://crates.io/crates/lombokdownload-cli) | 0.1.1 | 0 | Multi-OS command line interface for LombokDownload: get, batch CSV/TXT, resume,… |
-| 2026-12-14 05:55:49 | [verilox-syntax](https://crates.io/crates/verilox-syntax) | 0.0.1 | 0 | Reserved for verilox, a parser, elaborator and analyzer for synthesizable Veril… |
-| 2026-12-14 05:58:50 | [pearl-clipboard](https://crates.io/crates/pearl-clipboard) | 0.3.1 | 0 | One system clipboard for words and pixels, on each of the three platforms. |
-| 2026-12-14 06:02:16 | [tree-sitter-blyx](https://crates.io/crates/tree-sitter-blyx) | 0.2.1 | 0 | Tree-sitter parser for the Blyx programming language |
-| 2026-12-14 06:02:20 | [pngread](https://crates.io/crates/pngread) | 0.1.0 | 0 | Simple read-only PNG decoder library using std and fdeflate |
-| 2026-12-14 06:02:35 | [xbrlkit-contexts](https://crates.io/crates/xbrlkit-contexts) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
-| 2026-12-14 06:02:35 | [xbrlkit-receipts](https://crates.io/crates/xbrlkit-receipts) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
-| 2026-12-14 06:02:36 | [xbrlkit-report-types](https://crates.io/crates/xbrlkit-report-types) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
-| 2026-12-14 06:02:36 | [xbrlkit-stream](https://crates.io/crates/xbrlkit-stream) | 0.1.0-alpha.3 | 0 | SAX-style streaming XBRL parser for large filings |
-| 2026-12-14 06:02:36 | [xbrlkit-taxonomy-types](https://crates.io/crates/xbrlkit-taxonomy-types) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
-| 2026-12-14 06:02:49 | [massive-cli](https://crates.io/crates/massive-cli) | 0.0.4 | 0 | CLI for downloading Massive market data and querying it with DataFusion |
-| 2026-12-14 06:04:31 | [zrsh](https://crates.io/crates/zrsh) | 0.1.1 | 0 | Zero-dependency POSIX.1-2024 compliant shell in Rust |
-| 2026-12-14 06:07:16 | [xbrlkit-inline](https://crates.io/crates/xbrlkit-inline) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
-| 2026-12-14 06:11:42 | [surfgram-formatting](https://crates.io/crates/surfgram-formatting) | 0.1.3 | 0 | Formatting helpers for surfgram: fluent HTML, MarkdownV2 and message entities |
-| 2026-12-14 06:12:07 | [surfgram-callback-codec-derive](https://crates.io/crates/surfgram-callback-codec-derive) | 0.1.3 | 0 | Derive macro for surfgram-callback-codec |
-| 2026-12-14 06:12:17 | [commkit-link-can](https://crates.io/crates/commkit-link-can) | 0.2.0 | 0 | Controller Area Network (CAN) implementation for commkit |
-| 2026-12-14 06:12:19 | [commkit-link-uart](https://crates.io/crates/commkit-link-uart) | 0.2.0 | 0 | UART interface abstractions for commkit |
-| 2026-12-14 06:12:21 | [commkit-tp-iso-15765-2](https://crates.io/crates/commkit-tp-iso-15765-2) | 0.2.0 | 0 | ISO-TP transport protocol for commkit CAN-based multi-frame communication |
-| 2026-12-14 06:12:24 | [commkit-tp-cobs](https://crates.io/crates/commkit-tp-cobs) | 0.2.0 | 0 | COBS message transport for commkit |
-| 2026-12-14 06:12:26 | [commkit-diag](https://crates.io/crates/commkit-diag) | 0.2.0 | 0 | Protocol-independent diagnostic message I/O and exchange timing |
-| 2026-12-14 06:13:35 | [surfgram-fsm-derive](https://crates.io/crates/surfgram-fsm-derive) | 0.1.3 | 0 | Derive and attribute macros for surfgram-fsm |
-| 2026-12-14 06:13:57 | [surfgram-middleware-derive](https://crates.io/crates/surfgram-middleware-derive) | 0.1.3 | 0 | Attribute macro for surfgram-middleware |
-| 2026-12-14 06:15:15 | [surfgram-core](https://crates.io/crates/surfgram-core) | 0.1.3 | 0 | Core runtime and generated Bot API bindings of the surfgram framework |
-| 2026-12-14 06:16:39 | [metal-auth](https://crates.io/crates/metal-auth) | 0.1.0 | 0 | A composable, modular authentication library for Rust |
-| 2026-12-14 06:17:22 | [xbrlkit-profiles](https://crates.io/crates/xbrlkit-profiles) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
-| 2026-12-14 06:20:42 | [tc_algo](https://crates.io/crates/tc_algo) | 0.1.0 | 0 | Name- and OID-based factories for digests, MACs, ciphers, signers and more, aft… |
+| 2026-12-14 06:24:30 | [commkit-diag-iso-14229-1](https://crates.io/crates/commkit-diag-iso-14229-1) | 0.2.0 | 0 | UDS (ISO 14229-1) diagnostic services layer for commkit |
+| 2026-12-14 06:24:43 | [egpui](https://crates.io/crates/egpui) | 0.1.0 | 0 | EasyUI's components, rebuilt for GPUI |
+| 2026-12-14 06:26:44 | [ringosec](https://crates.io/crates/ringosec) | 0.0.0 | 0 | Reserved for Ringo Security (ringosec.com) |
+| 2026-12-14 06:27:21 | [xbrlkit-taxonomy-loader](https://crates.io/crates/xbrlkit-taxonomy-loader) | 0.1.0-alpha.3 | 0 | XBRL taxonomy loading from XSD and linkbase files |
+| 2026-12-14 06:28:11 | [surfgram-callback-codec](https://crates.io/crates/surfgram-callback-codec) | 0.1.6 | 0 | Typed, compact callback_data codec for Telegram bots: automatic prefixes, versi… |
+| 2026-12-14 06:35:59 | [hyperbox](https://crates.io/crates/hyperbox) | 0.1.0 | 0 | Pure-Rust CPU gradient-boosted decision trees with zero-HPO auto-ensembling, li… |
+| 2026-12-14 06:37:15 | [xbrlkit-validation](https://crates.io/crates/xbrlkit-validation) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
+| 2026-12-14 06:39:37 | [printhor-qfplib](https://crates.io/crates/printhor-qfplib) | 0.1.0 | 0 | Qfplib-M0-full (Mark Owen): fast IEEE 754 float and double arithmetic for the C… |
+| 2026-12-14 06:40:21 | [commkit-diag-iso-14230-3](https://crates.io/crates/commkit-diag-iso-14230-3) | 0.2.0 | 0 | KWP2000 (ISO 14230-3) diagnostic services layer for commkit |
+| 2026-12-14 06:40:24 | [commkit-hal-desktop](https://crates.io/crates/commkit-hal-desktop) | 0.2.0 | 0 | UART and SocketCAN interface commkit implementations for Windows/macOS/Linux |
+| 2026-12-14 06:47:15 | [xbrlkit-rs](https://crates.io/crates/xbrlkit-rs) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
+| 2026-12-14 06:49:02 | [commkit-hal-j2534](https://crates.io/crates/commkit-hal-j2534) | 0.2.0 | 0 | J2534 04.04 and 05.00 CAN device access and enumeration for commkit |
+| 2026-12-14 06:50:22 | [next-web-open-api](https://crates.io/crates/next-web-open-api) | 0.2.4 | 0 | OpenAPI and Swagger documentation support for Next Web |
+| 2026-12-14 06:53:54 | [next-web-resilience](https://crates.io/crates/next-web-resilience) | 0.2.4 | 0 | Resilience patterns for Next Web applications: circuit breaker, rate limiter, b… |
+| 2026-12-14 06:54:58 | [surfgram-fsm](https://crates.io/crates/surfgram-fsm) | 0.1.6 | 0 | Finite-state machines for surfgram: per-user/chat flows, derive macros and stor… |
+| 2026-12-14 06:55:21 | [surfgram-middleware](https://crates.io/crates/surfgram-middleware) | 0.1.6 | 0 | Compile-time middleware plugin for surfgram: inject typed values into handlers… |
+| 2026-12-14 06:55:50 | [surfgram-testing](https://crates.io/crates/surfgram-testing) | 0.1.6 | 0 | Mock transport and test bot for surfgram: queued API responses and recorded cal… |
+| 2026-12-14 06:56:04 | [softmetric](https://crates.io/crates/softmetric) | 0.1.0 | 0 | Finite-alphabet likelihood messages, quantization, channel models, and SIMD met… |
+| 2026-12-14 06:57:44 | [xbrlkit-cli](https://crates.io/crates/xbrlkit-cli) | 0.1.0-alpha.3 | 0 | XBRL parsing, validation, and analysis toolkit |
+| 2026-12-14 06:58:13 | [surfgram](https://crates.io/crates/surfgram) | 0.1.6 | 0 | A Telegram Bot API framework with strict typing and proc-macro based handlers |
+| 2026-12-14 06:58:52 | [commkit-hal-peak-can](https://crates.io/crates/commkit-hal-peak-can) | 0.2.0 | 0 | Windows PEAK CAN device access and enumeration for commkit |
+| 2026-12-14 07:05:23 | [mdsilo](https://crates.io/crates/mdsilo) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 07:07:36 | [logmerge](https://crates.io/crates/logmerge) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 07:08:22 | [digit-to-words-nepali](https://crates.io/crates/digit-to-words-nepali) | 0.1.0 | 0 | A zero-dependency library for converting numbers to words in Nepali and English… |
+| 2026-12-14 07:08:44 | [mirrord](https://crates.io/crates/mirrord) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 07:09:27 | [commkit-hal-stm32f4xx](https://crates.io/crates/commkit-hal-stm32f4xx) | 0.2.0 | 0 | Hardware commkit implementations for the STM32F4xx line of microcontrollers |
+| 2026-12-14 07:09:52 | [mmdr](https://crates.io/crates/mmdr) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 07:11:00 | [modsurfer](https://crates.io/crates/modsurfer) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 07:12:10 | [mozjpeg-cli](https://crates.io/crates/mozjpeg-cli) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
+| 2026-12-14 07:14:10 | [libopus](https://crates.io/crates/libopus) | 0.0.1 | 0 | Planned Rust bindings for libopus. This initial release contains no API. |
+| 2026-12-14 07:14:44 | [gpui-fast-ios](https://crates.io/crates/gpui-fast-ios) | 0.1.23 | 0 | gpui_platform_ios: GPUI with gpui-fast rendering and layout optimizations |
+| 2026-12-14 07:17:51 | [origincloud-kubernetes](https://crates.io/crates/origincloud-kubernetes) | 0.115.0 | 0 | The Origin Cloud kubernetes API: managed Kubernetes: clusters whose control pla… |
+| 2026-12-14 07:20:11 | [mtproto-zig](https://crates.io/crates/mtproto-zig) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
 
 ## Data source
 
