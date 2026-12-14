@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T19:20:02.272628Z,bald-wasm-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T19:21:00.891273Z,speako,0.1.0,0,0,https://github.com/RobViren/speako,"Kokoro-82M text to speech on the CPU, pure Rust, AVX2, with user pronunciation rules"
+2026-12-14T19:21:31.243871Z,ferriq-macros,0.1.0,0,0,https://github.com/glanzz/ferriq,Procedural macros for compile-time gate matrix generation
+2026-12-14T19:21:46.824172Z,ferriq-core,0.1.0,0,0,https://github.com/glanzz/ferriq,Core types and traits for the Ferriq quantum simulator
+2026-12-14T19:21:54.743682Z,ferriq-gates,0.1.0,0,0,https://github.com/glanzz/ferriq,Quantum gate library for Ferriq
+2026-12-14T19:22:03.443029Z,ferriq-state,0.1.0,0,0,https://github.com/glanzz/ferriq,Quantum state representations for Ferriq
+2026-12-14T19:22:14.512339Z,ferriq-compiler,0.1.0,0,0,https://github.com/glanzz/ferriq,Circuit optimization and compilation for Ferriq
+2026-12-14T19:23:30.335131Z,oxleaf-commerce-pricing,0.1.0-alpha.2,0,0,https://github.com/oxleaf/commerce,"Price resolution and rate selection for Oxleaf Commerce, without IO."
+2026-12-14T19:23:32.205249Z,oxleaf-commerce,0.1.0-alpha.2,0,0,https://github.com/oxleaf/commerce,"The Oxleaf Commerce extension: tables, actions, reads and providers."
+2026-12-14T19:25:49.412468Z,covreq-core,0.1.0,0,0,https://github.com/tarolling/covreq,ID grammar and requirements.toml model for covreq requirements traceability
+2026-12-14T19:25:50.246075Z,covreq-macros,0.1.0,0,0,https://github.com/tarolling/covreq,The #[req] attribute behind covreq; depend on covreq instead
+2026-12-14T19:25:52.262973Z,covreq,0.1.0,0,0,https://github.com/tarolling/covreq,Link Rust code and tests to requirements with #[req] and find the gaps
+2026-12-14T19:25:53.097106Z,cargo-covreq,0.1.0,0,0,https://github.com/tarolling/covreq,"cargo covreq: requirement trees, gap reports, and CI checks for Rust code and tests"
+2026-12-14T19:26:00.733728Z,zberg-macros,0.1.0,0,0,https://github.com/atorline/zberg,"Proc macros for Zberg (view! and, later, component)."
+2026-12-14T19:26:26.781018Z,meros-core,0.3.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros official default modular composition and compatibility facade
+2026-12-14T19:28:11.096734Z,actuallytracking,1.0.0,0,0,,"Rust client for the Actually Tracking analytics API: track events, identify users, record revenue and manage groups."
+2026-12-14T19:29:57.1768Z,rtk-mult-agent-core,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,"Shared types, config and wire protocol for rtk_mult_agent"
+2026-12-14T19:29:57.995958Z,rtk-mult-agent-map,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,Compact shared repo map and dependency API maps for rtk_mult_agent
+2026-12-14T19:30:00.995727Z,rtk-mult-agent-daemon,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,"rtk_mult_agent daemon library: local socket server, SQLite ledger and cache store"
+2026-12-14T19:30:02.254199Z,rtk-mult-agent-handoff,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,Subagent handoff report schema and enforcement for rtk_mult_agent
+2026-12-14T19:30:05.151014Z,rtk-mult-agent-hook,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,"Claude Code hook handling for rtk_mult_agent (calls rtk, talks to rmad)"
+2026-12-14T19:30:06.039628Z,portlink,0.3.1,0,0,https://github.com/JayDeeArch/WoTunnel,"Lightweight, multithreaded reverse TCP/UDP port forwarder"
+2026-12-14T19:30:06.381241Z,bald-wasm-patch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T19:34:44.299525Z,rtk-mult-agent-mcp,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,"Stdio MCP server for rtk_mult_agent: repo map, findings board, handoff, recall, budget, cached bulk-read"
+2026-12-14T19:36:13.769784Z,brynja-encoding-asn1,0.1.0,0,0,https://github.com/valkyoth/brynja,"Shared allocation-free ASN.1 identifiers, primitive checks and character repertoires"
+2026-12-14T19:36:25.906787Z,meros-conformance,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros standard conformance suites and reports
+2026-12-14T19:40:12.453938Z,bald-wasm-replace-image,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T19:41:44.672363Z,fulmar-h2,0.0.1,0,0,https://github.com/slatetrade/fulmar,Async HTTP/2 and RFC 8441 Extended-CONNECT driver built over h2-proto.
+2026-12-14T19:43:12.164249Z,rtk-mult-agent-proxy,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,"rtk_mult_agent phase-2 API proxy: real token usage per agent, opt-in tool-result dedup and model routing"
+2026-12-14T19:43:44.089588Z,autounattend,0.1.0,0,0,https://github.com/AzoteLiquide/autounattend,Generates an autounattend.xml answer file for Windows 11 from a list of choices.
+2026-12-14T19:46:25.796199Z,meros,0.2.0,0,0,https://github.com/MCB-SMART-BOY/meros,Meros open modular relational computing facade
+2026-12-14T19:47:18.518395Z,brynja-encoding-ber,0.1.0,0,0,https://github.com/valkyoth/brynja,"Bounded ASN.1 BER decoding, typed encoding and streaming output without allocation"
+2026-12-14T19:48:39.339513Z,fulmar-h3,0.0.1,0,0,https://github.com/slatetrade/fulmar,Async HTTP/3 and RFC 9220 Extended-CONNECT driver built over h3-proto.
+2026-12-14T19:48:58.974055Z,fulmar-jsonrpc,0.0.1,0,0,https://github.com/slatetrade/fulmar,"JSON-RPC 2.0 for fulmar's async drivers, built on jsonrpc-proto."
+2026-12-14T19:49:29.119372Z,rustle-core,0.1.0,0,0,https://github.com/Omkar-Ghongade/Rustle,"Core domain model, traits, and abstractions for the Rustle batch processing framework."
+2026-12-14T19:49:36.377409Z,fulmar-reactor,0.0.1,0,0,https://github.com/slatetrade/fulmar,Runtime-agnostic (tokio + smol) async WebSocket driver (client + server).
+2026-12-14T19:49:39.182682Z,sonicore,1.0.0,0,0,https://github.com/BatuhanGns/Sonicore,"Deterministic Audio Feature Engine — Rust, DSP-based, no machine learning."
+2026-12-14T19:50:11.550427Z,bald-wasm-report-files,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T19:50:14.286983Z,rustle-engine,0.1.0,0,0,https://github.com/Omkar-Ghongade/Rustle,"Async execution engine, in-memory repository, and job launcher for the Rustle batch processing framework."
+2026-12-14T19:50:24.697746Z,rustle-batch,0.1.0,0,0,https://github.com/Omkar-Ghongade/Rustle,"A production-grade, Rust-native batch processing framework inspired by Spring Batch."
+2026-12-14T19:51:15.244203Z,fulmar-compio,0.0.1,0,0,https://github.com/slatetrade/fulmar,"compio-native async WebSocket driver (client + server), thread-per-core."
+2026-12-14T19:51:33.964984Z,fulmar,0.0.1,0,0,https://github.com/slatetrade/fulmar,"Sans-I/O HTTP & WebSocket protocol cores plus pluggable async drivers, behind one umbrella crate."
+2026-12-14T19:52:13.013478Z,no-mistakes-workflow-topology,0.109.139,0,0,https://github.com/jongleberry/no-mistakes,"GitHub Actions workflow graph, structured YAML, and topology analysis for no-mistakes"
+2026-12-14T19:52:14.666786Z,no-mistakes-rules-tsconfig-gate,0.109.139,0,0,https://github.com/jongleberry/no-mistakes,TypeScript project CI and local gate coverage evaluation for no-mistakes
+2026-12-14T19:53:08.048004Z,switchsession,0.1.0,0,0,https://codeberg.org/CreativeC4/Switchsession,Session switcher for CachyOS handhelds using GTK and rash
+2026-12-14T19:53:36.122763Z,rtk-mult-agent,0.2.1,0,0,https://github.com/reinanbr/rtk_mult_agent,"Token-saving layer for many AI coding agents at once, in front of RTK: shared command cache, budgets, repo map, handoff, API proxy"
+2026-12-14T19:57:07.716054Z,irox-pgderive,0.1.0,0,0,https://github.com/spmadden/irox,Derive macros for irox-postgres
+2026-12-14T19:57:29.223884Z,tscall,0.0.3,0,0,https://github.com/FalkZ/tscall,TypeScript functions as CLI commands
+2026-12-14T19:57:31.049075Z,libksec,0.1.0-alpha.1,0,0,https://github.com/aga-luna/LunaOS,"A kernel's security primitives in one auditable crate — user-pointer rules, processor protections, stack defences and confinement. no_std, x86-64. ALPHA: being built and tested."
+2026-12-14T19:58:22.744489Z,brynja-encoding-cer,0.1.0,0,0,https://github.com/valkyoth/brynja,"Bounded ASN.1 Canonical Encoding Rules (CER) decoding, encoding and streaming output without allocation"
+2026-12-14T19:58:57.283101Z,irox-postgres,0.1.0,0,0,https://github.com/spmadden/irox,Postgres wrappers and helpers
+2026-12-14T20:00:06.123673Z,bald-args-parser,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T20:06:38.310408Z,shakenfist-spice-rdp,0.4.0,0,0,https://github.com/shakenfist/ryll,RDP frontend for the ryll SPICE client: serves a SPICE session to stock RDP clients with IronRDP
+2026-12-14T20:09:27.283331Z,brynja-encoding-der,0.1.0,0,0,https://github.com/valkyoth/brynja,"Bounded, allocation-free DER framing and canonical ASN.1 value readers"
+2026-12-14T20:09:36.634737Z,spinstack,0.1.1,0,0,https://github.com/hexbinary/spinstack,"Unofficial client for the Peloton API: workouts, the class library, the Stack and the schedule"
+2026-12-14T20:09:50.064645Z,spinstack-cli,0.1.1,0,0,https://github.com/hexbinary/spinstack,"An agent-friendly command line for the Peloton API, built on spinstack"
+2026-12-14T20:09:53.186361Z,topcoat-grid,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-grid,"Sortable, searchable, paginated tables for Topcoat"
+2026-12-14T20:10:08.511662Z,bald-elf-ctf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T20:12:29.145402Z,allenhark-deshred,0.1.0,0,0,https://github.com/AllenHark-Inc/deshred,"Raw Solana shreds to Jito ShredStream-compatible entry batches: Merkle shred parsing, Reed-Solomon recovery and batch assembly, as a library and a binary"
+2026-12-14T20:18:19.978589Z,scamp,1.0.1,0,0,https://gitlab.com/infradragon/scamp,Generates user-interface color palettes in the sCAM color appearance model
+2026-12-14T20:18:20.209748Z,linqr-store-macros,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,"Relational and storage schema note attributes (#[relational], #[sql]) for linqr-store."
+2026-12-14T20:18:21.895481Z,scamp-cli,1.0.1,0,0,https://gitlab.com/infradragon/scamp,Command-line tool that generates user-interface color palettes
+2026-12-14T20:18:22.312142Z,linqr-store,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,"The storage tier of LinqR: value-free plan lowering, the Db and Dataset handles, and the SQL and document compilers that database adapters share."
+2026-12-14T20:18:26.895914Z,linqr-sqlx,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Run LinqR queries on PostgreSQL and SQLite pools and caller-owned transactions.
+2026-12-14T20:18:29.3548Z,linqr-mongodb,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Execute LinqR queries as MongoDB aggregation pipelines with synchronous and asynchronous drivers.
+2026-12-14T20:18:31.511131Z,linqr-jsondoc,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Evaluate LinqR document pipelines in memory over JSON documents.

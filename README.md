@@ -8,60 +8,80 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 19:19 UTC
+## Latest list — 2026-12-14 20:19 UTC
 
-New crates published between 2026-12-14 18:20 UTC and 2026-12-14 19:19 UTC.
+New crates published between 2026-12-14 19:19 UTC and 2026-12-14 20:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-14T19-19-33-681018Z.csv)
+[Full CSV](data/new-crates-2026-12-14T20-19-21-386453Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-14 18:21:42 | [sec-reach](https://crates.io/crates/sec-reach) | 0.1.0 | 0 | Advisory-to-surface reachability decision records for the security posture plane |
-| 2026-12-14 18:26:25 | [meros-transaction](https://crates.io/crates/meros-transaction) | 0.2.0 | 0 | Meros transaction boundary and cross-module consistency contracts |
-| 2026-12-14 18:27:12 | [jactionlint-runner](https://crates.io/crates/jactionlint-runner) | 0.0.1 | 0 | Internal crate of jactionlint: the run command, which runs workflow jobs locall… |
-| 2026-12-14 18:30:08 | [celliary-sdk](https://crates.io/crates/celliary-sdk) | 1.1.0 | 0 | Application integration for Celliary |
-| 2026-12-14 18:30:11 | [bald-resolve-extract-onepass](https://crates.io/crates/bald-resolve-extract-onepass) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 18:31:10 | [by-your-leave-dashboard](https://crates.io/crates/by-your-leave-dashboard) | 0.17.0 | 0 | The By Your Leave dashboard: a program of its own that serves the kernel's read… |
-| 2026-12-14 18:31:46 | [rt-counters](https://crates.io/crates/rt-counters) | 0.1.0 | 0 | Typed monotonic counter readings, deltas with wrap/restart integrity, rates, an… |
-| 2026-12-14 18:36:25 | [meros-codec](https://crates.io/crates/meros-codec) | 0.2.0 | 0 | Meros state codec contracts, type registry and persistent identity binding |
-| 2026-12-14 18:37:13 | [jactionlint-shell](https://crates.io/crates/jactionlint-shell) | 0.0.1 | 0 | Internal crate of jactionlint: analysis of run scripts. No stability promise |
-| 2026-12-14 18:39:56 | [exec-ops](https://crates.io/crates/exec-ops) | 0.1.0 | 0 | Runtime-neutral IO operation futures for exec-core: generic over an OpContext (… |
-| 2026-12-14 18:40:08 | [celliary-secrets](https://crates.io/crates/celliary-secrets) | 1.1.0 | 0 | Secrets management for Celliary |
-| 2026-12-14 18:40:14 | [bald-veneer-moves](https://crates.io/crates/bald-veneer-moves) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 18:46:26 | [meros-store-memory](https://crates.io/crates/meros-store-memory) | 0.3.0 | 0 | Meros default in-memory store backend |
-| 2026-12-14 18:47:16 | [jactionlint](https://crates.io/crates/jactionlint) | 3.0.0-alpha.0 | 0 | A linter for GitHub Actions workflow files and Dependabot configuration |
-| 2026-12-14 18:47:23 | [bc-engines](https://crates.io/crates/bc-engines) | 0.1.14 | 0 | BoardCraft Engines from the command line: install, update and run chess, shogi,… |
-| 2026-12-14 18:47:33 | [laravel-rust-twilio-core](https://crates.io/crates/laravel-rust-twilio-core) | 0.1.0 | 0 | Rust port of laravel-notification-channels/twilio: framework-free Twilio SMS, M… |
-| 2026-12-14 18:47:36 | [laravel-rust-twilio](https://crates.io/crates/laravel-rust-twilio) | 0.1.0 | 0 | Rust port of laravel-notification-channels/twilio: Twilio SMS, MMS, Content Tem… |
-| 2026-12-14 18:50:02 | [praktor](https://crates.io/crates/praktor) | 0.1.0 | 0 | One place for the agent harnesses, the accounts they run on, and what each acco… |
-| 2026-12-14 18:50:11 | [bald-wasm-emit](https://crates.io/crates/bald-wasm-emit) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 18:50:13 | [celliary-services](https://crates.io/crates/celliary-services) | 1.1.0 | 0 | Managed data services for Celliary |
-| 2026-12-14 18:51:55 | [rt-alloc-meter](https://crates.io/crates/rt-alloc-meter) | 0.1.0 | 0 | Allocation rate per work unit, live-set snapshots, churn, and size-class cohort… |
-| 2026-12-14 18:55:09 | [schema-seal](https://crates.io/crates/schema-seal) | 0.1.0 | 0 | Canonical schema lock + Ed25519 seal for enforced, git-committable versioning |
-| 2026-12-14 18:56:25 | [meros-query-indexed](https://crates.io/crates/meros-query-indexed) | 0.2.0 | 0 | Meros default indexed query implementation |
-| 2026-12-14 18:56:28 | [ino_cli](https://crates.io/crates/ino_cli) | 0.1.0 | 0 | Schema-first CLI argument parser |
-| 2026-12-14 18:58:53 | [gpui-blueprint](https://crates.io/crates/gpui-blueprint) | 0.1.0 | 0 | Blueprint app for building desktop apps with Rust GPUI — layered Bmc/Fmc/State/… |
-| 2026-12-14 19:00:15 | [celliary-agent](https://crates.io/crates/celliary-agent) | 1.1.0 | 0 | Server agent runtime for Celliary |
-| 2026-12-14 19:00:24 | [bald-wasm-import-names](https://crates.io/crates/bald-wasm-import-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 19:01:40 | [ichnos](https://crates.io/crates/ichnos) | 0.1.0 | 0 | Observed context acquisition for grounded software agents |
-| 2026-12-14 19:01:59 | [rt-proc](https://crates.io/crates/rt-proc) | 0.1.0 | 0 | Typed procfs readers: RSS/PSS, page faults, context switches, swap, and CPU tim… |
-| 2026-12-14 19:02:16 | [brynja-mac-poly1305](https://crates.io/crates/brynja-mac-poly1305) | 0.1.0 | 0 | Portable no_std RFC 8439 one-time Poly1305 authenticator for Brynja |
-| 2026-12-14 19:06:05 | [uncurses-glyph](https://crates.io/crates/uncurses-glyph) | 0.0.10 | 0 | Glyph Protocol registration map for the uncurses terminal rendering library |
-| 2026-12-14 19:06:26 | [meros-derivation-transitive](https://crates.io/crates/meros-derivation-transitive) | 0.2.0 | 0 | Meros default transitive derivation implementation |
-| 2026-12-14 19:10:10 | [bald-wasm-incr-snapshot](https://crates.io/crates/bald-wasm-incr-snapshot) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-14 19:10:10 | [ripcord](https://crates.io/crates/ripcord) | 0.1.0 | 0 | Backup CLI for iCloud Photos and iCloud Drive to local/NAS/SMB/NFS folders and… |
-| 2026-12-14 19:10:15 | [celliary](https://crates.io/crates/celliary) | 1.1.0 | 0 | Provision and operate applications on groups of Linux servers |
-| 2026-12-14 19:10:56 | [mire-core](https://crates.io/crates/mire-core) | 0.8.0 | 0 | mire's portable core: domain types, identifiers, routing, options and hints, wi… |
-| 2026-12-14 19:11:07 | [mirt-core](https://crates.io/crates/mirt-core) | 0.1.0 | 0 | MIRT (Multitree Is a Recursive Tree): a multitree library with constraints — DA… |
-| 2026-12-14 19:11:13 | [mire-postgres](https://crates.io/crates/mire-postgres) | 0.8.0 | 0 | mire's PostgreSQL adapter: the schema and, per subsystem, the statements mire r… |
-| 2026-12-14 19:11:30 | [laravel-rust-contacts](https://crates.io/crates/laravel-rust-contacts) | 0.1.0 | 0 | An address book for Laravel for Rust applications: people and organizations wit… |
-| 2026-12-14 19:12:05 | [rt-perf](https://crates.io/crates/rt-perf) | 0.1.0 | 0 | Kernel and microarchitecture counter readers: pressure stalls, cgroup throttlin… |
-| 2026-12-14 19:13:21 | [brynja-aead-chacha20poly1305](https://crates.io/crates/brynja-aead-chacha20poly1305) | 0.1.0 | 0 | Portable no_std RFC 8439 ChaCha20-Poly1305 authenticated encryption |
-| 2026-12-14 19:14:15 | [oxleaf-money](https://crates.io/crates/oxleaf-money) | 0.1.0-alpha.2 | 0 | Exact money for Rust: ISO 4217 currencies, i64 minor units, decimal rates and e… |
-| 2026-12-14 19:14:44 | [zberg-layout](https://crates.io/crates/zberg-layout) | 0.0.1 | 0 | Reserved name for zberg-layout, a native Rust UI toolkit by Atorline. Work in p… |
-| 2026-12-14 19:15:42 | [crawrad](https://crates.io/crates/crawrad) | 0.1.0 | 0 | The crawrad command: create, check, extract and inline the Markdown notes behin… |
-| 2026-12-14 19:16:26 | [meros-codec-csr](https://crates.io/crates/meros-codec-csr) | 0.1.0 | 0 | Meros CSR v1 state codec implementation |
-| 2026-12-14 19:17:57 | [zenictra](https://crates.io/crates/zenictra) | 0.0.1 | 0 | Name reservation placeholder for zenictra (kernel-level Wayland overlay). |
+| 2026-12-14 19:20:02 | [bald-wasm-inputs](https://crates.io/crates/bald-wasm-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 19:21:00 | [speako](https://crates.io/crates/speako) | 0.1.0 | 0 | Kokoro-82M text to speech on the CPU, pure Rust, AVX2, with user pronunciation… |
+| 2026-12-14 19:21:31 | [ferriq-macros](https://crates.io/crates/ferriq-macros) | 0.1.0 | 0 | Procedural macros for compile-time gate matrix generation |
+| 2026-12-14 19:21:46 | [ferriq-core](https://crates.io/crates/ferriq-core) | 0.1.0 | 0 | Core types and traits for the Ferriq quantum simulator |
+| 2026-12-14 19:21:54 | [ferriq-gates](https://crates.io/crates/ferriq-gates) | 0.1.0 | 0 | Quantum gate library for Ferriq |
+| 2026-12-14 19:22:03 | [ferriq-state](https://crates.io/crates/ferriq-state) | 0.1.0 | 0 | Quantum state representations for Ferriq |
+| 2026-12-14 19:22:14 | [ferriq-compiler](https://crates.io/crates/ferriq-compiler) | 0.1.0 | 0 | Circuit optimization and compilation for Ferriq |
+| 2026-12-14 19:23:30 | [oxleaf-commerce-pricing](https://crates.io/crates/oxleaf-commerce-pricing) | 0.1.0-alpha.2 | 0 | Price resolution and rate selection for Oxleaf Commerce, without IO. |
+| 2026-12-14 19:23:32 | [oxleaf-commerce](https://crates.io/crates/oxleaf-commerce) | 0.1.0-alpha.2 | 0 | The Oxleaf Commerce extension: tables, actions, reads and providers. |
+| 2026-12-14 19:25:49 | [covreq-core](https://crates.io/crates/covreq-core) | 0.1.0 | 0 | ID grammar and requirements.toml model for covreq requirements traceability |
+| 2026-12-14 19:25:50 | [covreq-macros](https://crates.io/crates/covreq-macros) | 0.1.0 | 0 | The #[req] attribute behind covreq; depend on covreq instead |
+| 2026-12-14 19:25:52 | [covreq](https://crates.io/crates/covreq) | 0.1.0 | 0 | Link Rust code and tests to requirements with #[req] and find the gaps |
+| 2026-12-14 19:25:53 | [cargo-covreq](https://crates.io/crates/cargo-covreq) | 0.1.0 | 0 | cargo covreq: requirement trees, gap reports, and CI checks for Rust code and t… |
+| 2026-12-14 19:26:00 | [zberg-macros](https://crates.io/crates/zberg-macros) | 0.1.0 | 0 | Proc macros for Zberg (view! and, later, component). |
+| 2026-12-14 19:26:26 | [meros-core](https://crates.io/crates/meros-core) | 0.3.0 | 0 | Meros official default modular composition and compatibility facade |
+| 2026-12-14 19:28:11 | [actuallytracking](https://crates.io/crates/actuallytracking) | 1.0.0 | 0 | Rust client for the Actually Tracking analytics API: track events, identify use… |
+| 2026-12-14 19:29:57 | [rtk-mult-agent-core](https://crates.io/crates/rtk-mult-agent-core) | 0.2.1 | 0 | Shared types, config and wire protocol for rtk_mult_agent |
+| 2026-12-14 19:29:57 | [rtk-mult-agent-map](https://crates.io/crates/rtk-mult-agent-map) | 0.2.1 | 0 | Compact shared repo map and dependency API maps for rtk_mult_agent |
+| 2026-12-14 19:30:00 | [rtk-mult-agent-daemon](https://crates.io/crates/rtk-mult-agent-daemon) | 0.2.1 | 0 | rtk_mult_agent daemon library: local socket server, SQLite ledger and cache sto… |
+| 2026-12-14 19:30:02 | [rtk-mult-agent-handoff](https://crates.io/crates/rtk-mult-agent-handoff) | 0.2.1 | 0 | Subagent handoff report schema and enforcement for rtk_mult_agent |
+| 2026-12-14 19:30:05 | [rtk-mult-agent-hook](https://crates.io/crates/rtk-mult-agent-hook) | 0.2.1 | 0 | Claude Code hook handling for rtk_mult_agent (calls rtk, talks to rmad) |
+| 2026-12-14 19:30:06 | [portlink](https://crates.io/crates/portlink) | 0.3.1 | 0 | Lightweight, multithreaded reverse TCP/UDP port forwarder |
+| 2026-12-14 19:30:06 | [bald-wasm-patch](https://crates.io/crates/bald-wasm-patch) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 19:34:44 | [rtk-mult-agent-mcp](https://crates.io/crates/rtk-mult-agent-mcp) | 0.2.1 | 0 | Stdio MCP server for rtk_mult_agent: repo map, findings board, handoff, recall,… |
+| 2026-12-14 19:36:13 | [brynja-encoding-asn1](https://crates.io/crates/brynja-encoding-asn1) | 0.1.0 | 0 | Shared allocation-free ASN.1 identifiers, primitive checks and character repert… |
+| 2026-12-14 19:36:25 | [meros-conformance](https://crates.io/crates/meros-conformance) | 0.2.0 | 0 | Meros standard conformance suites and reports |
+| 2026-12-14 19:40:12 | [bald-wasm-replace-image](https://crates.io/crates/bald-wasm-replace-image) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 19:41:44 | [fulmar-h2](https://crates.io/crates/fulmar-h2) | 0.0.1 | 0 | Async HTTP/2 and RFC 8441 Extended-CONNECT driver built over h2-proto. |
+| 2026-12-14 19:43:12 | [rtk-mult-agent-proxy](https://crates.io/crates/rtk-mult-agent-proxy) | 0.2.1 | 0 | rtk_mult_agent phase-2 API proxy: real token usage per agent, opt-in tool-resul… |
+| 2026-12-14 19:43:44 | [autounattend](https://crates.io/crates/autounattend) | 0.1.0 | 0 | Generates an autounattend.xml answer file for Windows 11 from a list of choices. |
+| 2026-12-14 19:46:25 | [meros](https://crates.io/crates/meros) | 0.2.0 | 0 | Meros open modular relational computing facade |
+| 2026-12-14 19:47:18 | [brynja-encoding-ber](https://crates.io/crates/brynja-encoding-ber) | 0.1.0 | 0 | Bounded ASN.1 BER decoding, typed encoding and streaming output without allocat… |
+| 2026-12-14 19:48:39 | [fulmar-h3](https://crates.io/crates/fulmar-h3) | 0.0.1 | 0 | Async HTTP/3 and RFC 9220 Extended-CONNECT driver built over h3-proto. |
+| 2026-12-14 19:48:58 | [fulmar-jsonrpc](https://crates.io/crates/fulmar-jsonrpc) | 0.0.1 | 0 | JSON-RPC 2.0 for fulmar's async drivers, built on jsonrpc-proto. |
+| 2026-12-14 19:49:29 | [rustle-core](https://crates.io/crates/rustle-core) | 0.1.0 | 0 | Core domain model, traits, and abstractions for the Rustle batch processing fra… |
+| 2026-12-14 19:49:36 | [fulmar-reactor](https://crates.io/crates/fulmar-reactor) | 0.0.1 | 0 | Runtime-agnostic (tokio + smol) async WebSocket driver (client + server). |
+| 2026-12-14 19:49:39 | [sonicore](https://crates.io/crates/sonicore) | 1.0.0 | 0 | Deterministic Audio Feature Engine — Rust, DSP-based, no machine learning. |
+| 2026-12-14 19:50:11 | [bald-wasm-report-files](https://crates.io/crates/bald-wasm-report-files) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 19:50:14 | [rustle-engine](https://crates.io/crates/rustle-engine) | 0.1.0 | 0 | Async execution engine, in-memory repository, and job launcher for the Rustle b… |
+| 2026-12-14 19:50:24 | [rustle-batch](https://crates.io/crates/rustle-batch) | 0.1.0 | 0 | A production-grade, Rust-native batch processing framework inspired by Spring B… |
+| 2026-12-14 19:51:15 | [fulmar-compio](https://crates.io/crates/fulmar-compio) | 0.0.1 | 0 | compio-native async WebSocket driver (client + server), thread-per-core. |
+| 2026-12-14 19:51:33 | [fulmar](https://crates.io/crates/fulmar) | 0.0.1 | 0 | Sans-I/O HTTP & WebSocket protocol cores plus pluggable async drivers, behind o… |
+| 2026-12-14 19:52:13 | [no-mistakes-workflow-topology](https://crates.io/crates/no-mistakes-workflow-topology) | 0.109.139 | 0 | GitHub Actions workflow graph, structured YAML, and topology analysis for no-mi… |
+| 2026-12-14 19:52:14 | [no-mistakes-rules-tsconfig-gate](https://crates.io/crates/no-mistakes-rules-tsconfig-gate) | 0.109.139 | 0 | TypeScript project CI and local gate coverage evaluation for no-mistakes |
+| 2026-12-14 19:53:08 | [switchsession](https://crates.io/crates/switchsession) | 0.1.0 | 0 | Session switcher for CachyOS handhelds using GTK and rash |
+| 2026-12-14 19:53:36 | [rtk-mult-agent](https://crates.io/crates/rtk-mult-agent) | 0.2.1 | 0 | Token-saving layer for many AI coding agents at once, in front of RTK: shared c… |
+| 2026-12-14 19:57:07 | [irox-pgderive](https://crates.io/crates/irox-pgderive) | 0.1.0 | 0 | Derive macros for irox-postgres |
+| 2026-12-14 19:57:29 | [tscall](https://crates.io/crates/tscall) | 0.0.3 | 0 | TypeScript functions as CLI commands |
+| 2026-12-14 19:57:31 | [libksec](https://crates.io/crates/libksec) | 0.1.0-alpha.1 | 0 | A kernel's security primitives in one auditable crate — user-pointer rules, pro… |
+| 2026-12-14 19:58:22 | [brynja-encoding-cer](https://crates.io/crates/brynja-encoding-cer) | 0.1.0 | 0 | Bounded ASN.1 Canonical Encoding Rules (CER) decoding, encoding and streaming o… |
+| 2026-12-14 19:58:57 | [irox-postgres](https://crates.io/crates/irox-postgres) | 0.1.0 | 0 | Postgres wrappers and helpers |
+| 2026-12-14 20:00:06 | [bald-args-parser](https://crates.io/crates/bald-args-parser) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 20:06:38 | [shakenfist-spice-rdp](https://crates.io/crates/shakenfist-spice-rdp) | 0.4.0 | 0 | RDP frontend for the ryll SPICE client: serves a SPICE session to stock RDP cli… |
+| 2026-12-14 20:09:27 | [brynja-encoding-der](https://crates.io/crates/brynja-encoding-der) | 0.1.0 | 0 | Bounded, allocation-free DER framing and canonical ASN.1 value readers |
+| 2026-12-14 20:09:36 | [spinstack](https://crates.io/crates/spinstack) | 0.1.1 | 0 | Unofficial client for the Peloton API: workouts, the class library, the Stack a… |
+| 2026-12-14 20:09:50 | [spinstack-cli](https://crates.io/crates/spinstack-cli) | 0.1.1 | 0 | An agent-friendly command line for the Peloton API, built on spinstack |
+| 2026-12-14 20:09:53 | [topcoat-grid](https://crates.io/crates/topcoat-grid) | 0.1.0 | 0 | Sortable, searchable, paginated tables for Topcoat |
+| 2026-12-14 20:10:08 | [bald-elf-ctf](https://crates.io/crates/bald-elf-ctf) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-14 20:12:29 | [allenhark-deshred](https://crates.io/crates/allenhark-deshred) | 0.1.0 | 0 | Raw Solana shreds to Jito ShredStream-compatible entry batches: Merkle shred pa… |
+| 2026-12-14 20:18:19 | [scamp](https://crates.io/crates/scamp) | 1.0.1 | 0 | Generates user-interface color palettes in the sCAM color appearance model |
+| 2026-12-14 20:18:20 | [linqr-store-macros](https://crates.io/crates/linqr-store-macros) | 0.2.0-rc.1 | 0 | Relational and storage schema note attributes (#[relational], #[sql]) for linqr… |
+| 2026-12-14 20:18:21 | [scamp-cli](https://crates.io/crates/scamp-cli) | 1.0.1 | 0 | Command-line tool that generates user-interface color palettes |
+| 2026-12-14 20:18:22 | [linqr-store](https://crates.io/crates/linqr-store) | 0.2.0-rc.1 | 0 | The storage tier of LinqR: value-free plan lowering, the Db and Dataset handles… |
+| 2026-12-14 20:18:26 | [linqr-sqlx](https://crates.io/crates/linqr-sqlx) | 0.2.0-rc.1 | 0 | Run LinqR queries on PostgreSQL and SQLite pools and caller-owned transactions. |
+| 2026-12-14 20:18:29 | [linqr-mongodb](https://crates.io/crates/linqr-mongodb) | 0.2.0-rc.1 | 0 | Execute LinqR queries as MongoDB aggregation pipelines with synchronous and asy… |
+| 2026-12-14 20:18:31 | [linqr-jsondoc](https://crates.io/crates/linqr-jsondoc) | 0.2.0-rc.1 | 0 | Evaluate LinqR document pipelines in memory over JSON documents. |
 
 ## Data source
 
