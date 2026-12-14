@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T20:20:07.732182Z,bald-elf-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T20:22:15.798725Z,stitchfmt,0.1.0,0,0,https://github.com/tweedegolf/stitchfmt,"A formatter, checker and syntax highlighter for Askama HTML templates"
+2026-12-14T20:26:41.714028Z,capsule-evidence-artifact,0.0.6,0,0,https://github.com/action-state-group/capsule-evidence,"Artifact store for Agent Action Capsules: exact sealed Capsules, Producer Envelopes and originals with retention and purge, on JSONL, memory, SQLite, MySQL or PostgreSQL."
+2026-12-14T20:27:04.049855Z,capsule-evidence,0.0.18,0,0,https://github.com/action-state-group/capsule-evidence,"Seal, sign, chain and checkpoint Agent Action Capsule records: JCS capsule ids, COSE_Sign1 signed statements, a durable local ledger, and signed log checkpoints."
+2026-12-14T20:27:17.222315Z,capsule-evidence-store,0.0.1,0,0,https://github.com/action-state-group/capsule-evidence,"Evidence book: records, epistemic types, typed links, retention, disclosure, index classes, request answers and reconcile/close over an embedded Checkpointed Local Log -- a Rust implementation of the…"
+2026-12-14T20:28:39.138188Z,linqr-stream,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Query asynchronous streams and follow rolling and signal-driven answers to LinqR questions.
+2026-12-14T20:30:12.775896Z,bald-elf-replace-capacity,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T20:30:45.110069Z,pacn,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-pacn,"Lodolite Packing Utility — deterministic no_std DEFLATE, zlib, ZIP, GZIP, LZ4, Snappy, and RLE codec"
+2026-12-14T20:35:27.571456Z,navcore-ais,0.5.0,0,0,https://gitlab.com/sebastianhaas/nav-core,"Terms the AIS standard, ITU-R M.1371, defines: transponder classes and the names of ship-type codes."
+2026-12-14T20:36:24.338136Z,vaeljs-sqlite,0.0.0-alpha.17,0,0,https://github.com/neotales/vaeljs,Engine-neutral synchronous SQLite backend for node:sqlite
+2026-12-14T20:36:31.669138Z,vaeljs-ffi,0.0.0-alpha.17,0,0,https://github.com/neotales/vaeljs,Safe native FFI backend for node:ffi on VaelJS native runtimes
+2026-12-14T20:36:47.203392Z,vaeljs-napi,0.0.0-alpha.17,0,0,https://github.com/neotales/vaeljs,Experimental V8 Node-API bridge for trusted local addons
+2026-12-14T20:38:46.805515Z,linqr-fs,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Query filesystem entries with LinqR and follow changes to the matching files.
+2026-12-14T20:40:02.040425Z,bald-elf-replace-ctf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T20:46:39.247753Z,libm-rs,0.1.0,0,0,https://github.com/pathscale/ekostd,Pure-Rust no_std math library with Vector Function ABI (_ZGV) SIMD kernels and C/EKO symbol exports
+2026-12-14T20:48:54.705194Z,linqr-cedar,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Cedar policy interop for LinqR filter plans.
+2026-12-14T20:49:40.047123Z,jade-wallet,0.0.1,0,0,https://github.com/valerio-vaccaro/JadeW,"Graphical Bitcoin wallet: BDK sync, Blockstream Jade signing over USB or an emulator on TCP, Esplora broadcast"
+2026-12-14T20:49:52.248927Z,segmentum,0.2.0,0,0,https://github.com/Sadykhzadeh/segmentum-db,"An embeddable document database in one append-only file: checksummed atomic commits, ordered keys and prefix scans, readers that never wait for a writer"
+2026-12-14T20:50:05.004471Z,segmentum-cli,0.2.0,0,0,https://github.com/Sadykhzadeh/segmentum-db,Command-line REPL and script runner for the Segmentum document database
+2026-12-14T20:50:10.51814Z,bald-elf-replace-inputs-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T20:51:34.270064Z,elodin,0.0.0,0,0,,Simulation and flight software
+2026-12-14T20:52:07.861608Z,chuzz,0.1.50,0,0,https://github.com/pathscale/chuzz,A pure Rust web browser
+2026-12-14T20:53:04.77426Z,cdk-rsx-crypto-lean-sphincs,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Experimental leanSPHINCS signatures for the pinned leanVM parameter set
+2026-12-14T20:53:08.082147Z,cdk-rsx-crypto-lean-xmss,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Experimental leanXMSS verification for the pinned leanVM parameter set
+2026-12-14T20:53:11.16102Z,cdk-rsx-crypto-mldsa,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Pure ML-DSA-44 with explicit entropy and bounded public-key preparation
+2026-12-14T20:53:15.152765Z,cdk-rsx-crypto-slhdsa,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,Allocation-free pure SLH-DSA-SHAKE-128s verification and optional signing
+2026-12-14T20:53:19.410694Z,cdk-rsx-crypto-xwing,0.1.0,0,0,https://github.com/3V-Interactive/cdk-rsx,"Experimental X-Wing hybrid KEM, draft-connolly-cfrg-xwing-kem-11"
+2026-12-14T20:54:13.967431Z,spruce-vcs-core,0.1.0,0,0,https://github.com/bobuk/spruce-vcs,"Library behind spruce: task branches, the agent journal and history in plain git refs"
+2026-12-14T20:54:15.058018Z,spruce-vcs-merge,0.1.0,0,0,https://github.com/bobuk/spruce-vcs,Structural (entity-level) three-way merge of source files for spruce's git merge driver
+2026-12-14T20:54:17.473661Z,spruce-vcs-web,0.1.0,0,0,https://github.com/bobuk/spruce-vcs,The spruce web viewer (spruce serve)
+2026-12-14T20:54:20.43562Z,spruce-vcs,0.1.0,0,0,https://github.com/bobuk/spruce-vcs,"Branch-as-task version control for agents, on top of plain git"
+2026-12-14T20:55:54.168Z,mulciber-pack,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Deterministic, patch-friendly game asset archives with loose file overrides"
+2026-12-14T20:55:57.689886Z,raw-mosaic,0.1.0,0,0,https://github.com/Joatin/fits-io,"A camera raw file's sensor readout — the mosaic as the camera read it out, with its pattern, levels and exposure — behind one decoder trait."
+2026-12-14T20:58:12.854521Z,nyayapatra-converter-core,0.1.3,0,0,https://github.com/iisiichaa-services/nyayapatra-converter-core,"Preeti <-> Unicode Nepali text converter, plus a simple preview .docx converter"
+2026-12-14T20:59:02.220865Z,linqr-garde,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,Use LinqR policies in Garde validation.
+2026-12-14T21:00:08.522058Z,bald-elf-replace-weak,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T21:06:29.668344Z,ldlt-numrust,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-numrust,"no_std port of NumPy's SeedSequence, PCG64, and uint64 bounded integer sampling"
+2026-12-14T21:07:34.325279Z,osml-imagery-io,0.0.0,0,0,https://github.com/awslabs/osml-imagery-io,Placeholder for the osml-imagery-io geospatial imagery IO crate. Real releases start at 0.3.0; do not depend on 0.0.0.
+2026-12-14T21:07:35.301585Z,osml-openjpeg-sys,0.0.0,0,0,https://github.com/awslabs/osml-imagery-io,"Placeholder for osml-openjpeg-sys, an implementation detail of osml-imagery-io. Real releases start at 0.3.0; do not depend on 0.0.0."
+2026-12-14T21:07:36.533675Z,osml-libjpeg-turbo-sys,0.0.0,0,0,https://github.com/awslabs/osml-imagery-io,"Placeholder for osml-libjpeg-turbo-sys, an implementation detail of osml-imagery-io. Real releases start at 0.3.0; do not depend on 0.0.0."
+2026-12-14T21:07:37.706756Z,osml-libtiff-sys,0.0.0,0,0,https://github.com/awslabs/osml-imagery-io,"Placeholder for osml-libtiff-sys, an implementation detail of osml-imagery-io. Real releases start at 0.3.0; do not depend on 0.0.0."
+2026-12-14T21:07:42.50477Z,mucolor,0.1.0,0,0,,Composable RGB colour transforms for CPU and Vulkan shaders
+2026-12-14T21:09:09.896721Z,linqr-wire,0.2.0-rc.1,0,0,https://github.com/sylin-org/LinqR,"MCP, agent, and REST dynamic JSON wire queries and Permit-filtered JSON Schemas for LinqR."
+2026-12-14T21:09:34.001607Z,limpia-pii-core,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Reusable, dependency-free PII scrubbing engine and rule API for limpia"
+2026-12-14T21:09:38.621724Z,limpia-pii-cl,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,Chilean PII rules (RUT and phone numbers) for limpia
+2026-12-14T21:09:40.504276Z,limpia-pii-br,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Brazilian PII rules (CPF, CNPJ and phone numbers) for limpia"
+2026-12-14T21:10:09.763492Z,bald-elf-replace-writable,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T21:13:12.82158Z,limpia-pii-ar,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Argentine PII rules (CUIT/CUIL, DNI and phone numbers) for limpia"
+2026-12-14T21:14:23.650789Z,dreamer-app-model,0.25.0,0,0,https://github.com/probablyrobot/dreamer,"The model of a Dreamer app package: manifest, data, selection, forms, and commands, shared by its presentations"
+2026-12-14T21:14:43.826745Z,lumivy-cli,0.1.0,0,0,https://github.com/Nino4you/lumivy,"Zero-dependency CLI for Lumivy apps with offline guides, JSON checks and WASM builds."
+2026-12-14T21:14:44.592397Z,lumivy-core,0.1.0,0,0,https://github.com/Nino4you/lumivy,Fine-grained reactive signals: effects update only what changed.
+2026-12-14T21:14:45.229292Z,lumivy-macros,0.1.0,0,0,https://github.com/Nino4you/lumivy,Zero-dependency declarative view! macro for Lumivy.
+2026-12-14T21:14:47.273774Z,lumivy-i18n,0.1.0,0,0,https://github.com/Nino4you/lumivy,"Locale signal, lookup with fallback, and {name} interpolation for Lumivy."
+2026-12-14T21:14:48.073662Z,lumivy-view,0.1.0,0,0,https://github.com/Nino4you/lumivy,View tree builders and server-side string rendering.
+2026-12-14T21:16:26.91534Z,higen,0.1.0,0,0,https://atomgit.com/net3/hix.git,"Zero-macro Rust API scanner and generator: stable RPC function ids, server dispatchers and icode browser codecs"
+2026-12-14T21:16:34.460589Z,hix,0.1.0,0,0,https://atomgit.com/net3/hix.git,"Thread-local icode RPC kernel for hio: batched PUT calls, out-of-order streaming frames, write-head barriers and per-request extractor caching"
+2026-12-14T21:16:42.008636Z,hix_captcha,0.1.0,0,0,https://atomgit.com/net3/hix.git,Captcha retry token extractor for hix: the `c` header encoded as unpadded base64url
+2026-12-14T21:16:42.042806Z,ws-core,0.1.0,0,0,https://github.com/slipstreamhq/ws-core,"Pure-Rust, runtime-agnostic sans-IO RFC 6455 WebSocket core: HTTP/1.1 upgrade handshake helpers, frame codec, continuation reassembler, Autobahn incremental fail-fast UTF-8 validator, and RFC 6455 cl…"
+2026-12-14T21:16:49.171027Z,hix_cookie,0.1.0,0,0,https://atomgit.com/net3/hix.git,Device cookie middleware and DeviceId extractor for hix: fixed-width base64url identity with embedded issue day
+2026-12-14T21:16:51.963064Z,pb-mapper-exchange-proto,0.21.0,0,0,https://github.com/acking-you/pb-mapper,"Bounded file, chat, clipboard and SSH messages for pb-mapper"
+2026-12-14T21:17:16.338102Z,pb-mapper-exchange,0.21.0,0,0,https://github.com/acking-you/pb-mapper,A temporary exchange for pb-mapper controllers and agents
+2026-12-14T21:17:55.935411Z,pb-mapper-computer-elements,0.21.0,0,0,https://github.com/acking-you/pb-mapper,Bounded accessibility snapshots shared by pb-mapper's computer-use backends
+2026-12-14T21:17:57.847435Z,patina-suite,0.5.3,0,0,https://github.com/7ucardie/Patina,"Eight Mac tools in one window: processes, disk usage, AI coding projects, startup items, backups, network connections, threat hunting and your other computers"
+2026-12-14T21:18:25.988877Z,raft-fsm,0.1.0,0,0,https://github.com/slipstreamhq/raft-core,"Pure-Rust, runtime-agnostic #![no_std] sans-IO Raft consensus state machine with log compaction, InstallSnapshot, and Ongaro §4.1 single-server reconfiguration."
+2026-12-14T21:19:02.647621Z,swim-gossip,0.1.0,0,0,https://github.com/slipstreamhq/swim-core,"Pure-Rust, runtime-agnostic #![no_std] sans-IO SWIM gossip membership, Hayashibara Phi-accrual failure detector, and monotonic NodeEpoch quarantine table."
+2026-12-14T21:20:02.443092Z,bald-icf-merge-targets,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T21:20:46.733132Z,grpc-protocol,0.1.0,0,0,https://github.com/slipstreamhq/grpc-core,"Pure-Rust, runtime-agnostic sans-IO gRPC, gRPC-Web, and Server Reflection core: canonical status codes & rich error details, grpc-timeout parsing, 5-byte length-prefixed framing, pluggable codecs (by…"
+2026-12-14T21:21:14.030782Z,geoai-ort,0.2.0,0,0,https://github.com/opengeos/geoai-rs,"Optional ONNX Runtime inference backend for geoai-rs (SAM 2/2.1/3, GroundingDINO, and Python geoai ONNX sidecar models)"
