@@ -1,0 +1,88 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T00:25:09.500652Z,pled-harness-mcp,1.2.0,0,0,https://github.com/tridtsatx/pled,"MCP client over stdio JSON-RPC: server pool, lazy start, tool listing and calls"
+2026-12-14T00:25:17.059305Z,norte-stability,0.1.0,0,0,https://github.com/JeanVydes/Norte,Native Stability image generation and inpainting over Norte HTTP
+2026-12-14T00:28:05.424692Z,nanocode-sync,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Lock-free coordination primitives for Nanocode crates
+2026-12-14T00:29:08.253853Z,binyl-music,0.1.0,0,0,https://github.com/CfM47/binyl,"Terminal music library that completes, validates and writes correct metadata, replicated across plain folders."
+2026-12-14T00:29:48.761976Z,pb-mapper-computer-mac,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"pb-mapper's computer-use backend for macOS: accessibility, CGEvent input, ScreenCaptureKit screenshots, apps and windows"
+2026-12-14T00:31:01.65773Z,so-r2,0.4.0,0,0,https://github.com/EthanNOV56/StatOxide,Pure-Rust R-to-Rust statistical compiler and oracle verification toolchain for StatOxide with automatic so-autodiff gradient synthesis.
+2026-12-14T00:33:09.726056Z,cinis-http-core,0.1.0,0,0,,HTTP/1.1 core types
+2026-12-14T00:35:08.86428Z,pled-harness-transport,1.2.0,0,0,https://github.com/tridtsatx/pled,"Loop transports: drive official agent CLIs (Claude Code, Antigravity) with pled-harness's own tools and prompt"
+2026-12-14T00:36:06.861667Z,norte-systemone,0.1.0,0,0,https://github.com/JeanVydes/Norte,System One decision snapshots over a host-configured HTTP wire
+2026-12-14T00:37:14.987236Z,nanocode-hedge,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Hedged first-byte request policy, latency estimates and the primary-versus-hedge race"
+2026-12-14T00:37:36.967048Z,cinis-http-parser,0.1.0,0,0,https://github.com/CinisBorn/http-parser,HTTP/1.1 parser
+2026-12-14T00:39:58.836855Z,furet-cli,0.0.1,0,0,https://github.com/clouatre-labs/furet.sh,furet — local-first deterministic code review CLI
+2026-12-14T00:40:05.183455Z,pb-mapper-computer-win,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"pb-mapper's computer-use backend for Windows: UI Automation, SendInput, screenshots, apps and windows"
+2026-12-14T00:41:39.548553Z,wafertwin-core,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,"wafertwin M0: canonical schema, ids, plugin registry and event bus"
+2026-12-14T00:41:40.446577Z,wafertwin-numeric,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,"wafertwin: CPython-compatible numerics (MT19937 random, gamma, round, sum, crc32, repr, json.dumps) and platform-identical libm"
+2026-12-14T00:41:42.140392Z,wafertwin-amhs,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M6: OHT network and routing
+2026-12-14T00:41:43.245565Z,wafertwin-connect,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M10: live sources that bring real fab data in as SimEvents
+2026-12-14T00:41:43.692225Z,wafertwin-equipment,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M3: equipment catalog and reliability sampling
+2026-12-14T00:42:37.652974Z,wafertwin-capacity,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M4: static capacity model -> tool counts per group
+2026-12-14T00:44:31.013886Z,minimappr-core,0.2.1,0,0,https://github.com/winedarksea/MinimapPR,"Sans-IO acoustic localization: GCC-PHAT/SRP-PHAT TDOA, Cartesian TDOA/DOA solver, clock/timeline discipline and Stage-1 detection. Builds for native, wasm32, Android and iOS."
+2026-12-14T00:45:10.338088Z,pled-harness-shell,1.2.0,0,0,https://github.com/tridtsatx/pled,"An embedded bash-compatible shell (rush-p, a brush fork) with the in-process coreutils as builtins, for the bash tool on Windows"
+2026-12-14T00:47:25.459471Z,bald-macho-core,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T00:47:30.53047Z,nanocode-home,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Nanocode home, AGENTS.md instruction and skill resolution"
+2026-12-14T00:48:33.34858Z,bald-native-route,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T00:48:45.665631Z,bald-pe-debug-relocations,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T00:48:59.185691Z,bald-pe-driver-lto,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T00:49:50.817953Z,bald-pe-incr-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T00:50:00.552137Z,bald-pe-range-thunks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T00:50:07.968999Z,ultari,0.0.1,0,0,https://github.com/krisamin/ultari,"Ultari, a post-quantum identity and OpenID Connect server written in Rust"
+2026-12-14T00:50:11.661797Z,ultari-core,0.0.1,0,0,https://github.com/krisamin/ultari,"Core types for Ultari, a post-quantum identity and OpenID Connect server"
+2026-12-14T00:50:15.396932Z,ultari-server,0.0.1,0,0,https://github.com/krisamin/ultari,"Server for Ultari, a post-quantum identity and OpenID Connect server"
+2026-12-14T00:50:21.169501Z,pb-mapper-computer-android,0.20.0,0,0,https://github.com/acking-you/pb-mapper,pb-mapper's computer-use backend for Android: requests planned into the calls the app's accessibility service serves over pb-mapper-android-bridge
+2026-12-14T00:51:55.445192Z,pare-rs,0.0.1,0,0,https://github.com/pare-dev/pare-rs,"Deterministic, zero-config structural hygiene for Rust."
+2026-12-14T00:53:05.998141Z,wafertwin-ingest,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,"wafertwin M1: customer inputs (fabspec-json, SMT2020 workbooks) to canonical objects"
+2026-12-14T00:53:52.630943Z,viy-provider,0.3.0,0,0,https://github.com/gubidonius/viy,viy's seam between the pod commands and a GPU rental provider (RunPod first)
+2026-12-14T00:53:54.208388Z,viy-reply,0.3.0,0,0,https://github.com/gubidonius/viy,viy's subscription routes: the chat's Chat Completions requests answered in-process
+2026-12-14T00:53:55.551414Z,viy-claude,0.3.0,0,0,https://github.com/gubidonius/viy,viy's Claude route: the chat on a Claude subscription through Claude Code run headless
+2026-12-14T00:53:56.099906Z,viy-codex,0.3.0,0,0,https://github.com/gubidonius/viy,viy's ChatGPT route: the chat on a ChatGPT subscription through Codex's app-server
+2026-12-14T00:53:58.24858Z,viy-abliteration,0.3.0,0,0,https://github.com/gubidonius/viy,viy's abliteration.ai route: the chat's Chat Completions requests on a pay-per-use API key
+2026-12-14T00:54:56.667815Z,pled-harness-workspace-hack,0.1.0,0,0,https://github.com/tridtsatx/pled,"Feature unification for the pled-harness workspace, managed by cargo-hakari (an empty stub on crates.io)"
+2026-12-14T00:55:22.012587Z,hyperlark-prebuilt-x86_64-linux-musl,0.1.0-beta.5,0,0,,"The prebuilt Hyperlark parser for x86_64-unknown-linux-musl, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-14T00:55:24.580921Z,hyperlark-prebuilt-aarch64-linux-musl,0.1.0-beta.5,0,0,,"The prebuilt Hyperlark parser for aarch64-unknown-linux-musl, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-14T00:55:26.943925Z,hyperlark-prebuilt-aarch64-macos,0.1.0-beta.5,0,0,,"The prebuilt Hyperlark parser for aarch64-apple-darwin, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-14T00:55:29.340643Z,hyperlark-prebuilt-x86_64-macos,0.1.0-beta.5,0,0,,"The prebuilt Hyperlark parser for x86_64-apple-darwin, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-14T00:55:32.107496Z,hyperlark-prebuilt-x86_64-windows-msvc,0.1.0-beta.5,0,0,,"The prebuilt Hyperlark parser for x86_64-pc-windows-msvc, linked by the `hyperlark` crate. Depend on `hyperlark`, not on this crate."
+2026-12-14T00:57:44.019416Z,nanocode-trace,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Span and event macros, callsites and the global dispatcher for Nanocode"
+2026-12-14T00:58:43.897631Z,viy-engine,0.3.0,0,0,https://github.com/gubidonius/viy,"viy's seam between the pod code and the serving engines (vLLM, Strata)"
+2026-12-14T01:00:10.426779Z,bald-pe-relink-warnings,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T01:00:33.321586Z,alloykit,0.0.1,0,0,https://github.com/leostera/alloykit,AlloyKit post-bundle optimizing compiler framework for TypeScript
+2026-12-14T01:00:36.485549Z,pir-session,0.3.5-rc.2,0,0,https://github.com/Cricle/pir,"pir's conversation storage: the append-only JSONL session tree, its projections, branch/session search, retention, and the context-compaction algorithms built on them"
+2026-12-14T01:00:39.833888Z,alloyc,0.0.1,0,0,https://github.com/leostera/alloykit,AlloyKit native Rust post-bundle optimizing compiler
+2026-12-14T01:00:40.099066Z,pb-mapper-computer-host,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"The computer-use host of pb-mapper: this computer's screenshots, input, accessibility tree, shell and files, served to an agent over pinned TLS through a relay or peer to peer"
+2026-12-14T01:00:45.850508Z,alloyc-cli,0.0.1,0,0,https://github.com/leostera/alloykit,Command-line interface for the AlloyKit optimizing compiler (alloyc)
+2026-12-14T01:00:53.603824Z,alloyc-wasm,0.0.1,0,0,https://github.com/leostera/alloykit,WebAssembly bindings for the AlloyKit optimizing compiler (alloyc)
+2026-12-14T01:01:01.682819Z,alloyc-opt,0.0.1,0,0,https://github.com/leostera/alloykit,Whole-program optimization pipeline for AlloyKit (alloyc)
+2026-12-14T01:02:44.721078Z,rust-motion-bitstream,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,"Bit-level reading and writing for video codecs (Exp-Golomb, RBSP, NAL)"
+2026-12-14T01:02:49.324179Z,rust-motion-hevc,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,Clean-room pure-Rust H.265/HEVC decoder (ITU-T H.265)
+2026-12-14T01:02:55.152198Z,rust-motion-h264dec,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,"Clean-room pure-Rust H.264/AVC decoder (ITU-T H.264): Baseline/Main/High, 4:2:0 8-bit, progressive"
+2026-12-14T01:02:59.427356Z,wafertwin-process,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M2: route analysis
+2026-12-14T01:03:01.126495Z,rust-motion-media-core,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,"Backend-independent media core types, codec traits, color metadata, and error contracts for Rust Motion"
+2026-12-14T01:03:07.434645Z,rust-motion-aacenc,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,"Pure-Rust AAC-LC audio encoder (long blocks, Huffman-coded, mono/stereo with M/S) producing raw MP4-ready access units"
+2026-12-14T01:04:04.970607Z,pir-js-runtime,0.3.5-rc.2,0,0,https://github.com/Cricle/pir,"Embedded QuickJS + Node-compatible JS runtime (Node builtins, embedded shims, module loader)"
+2026-12-14T01:05:09.233881Z,pled-harness-config,1.2.0,0,0,https://github.com/tridtsatx/pled,"XDG paths, TOML config loading, env overrides, file logger"
+2026-12-14T01:07:22.019796Z,rust-motion-media-container,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,Streaming ISO-BMFF / MP4 and native multimedia container muxer for Rust Motion
+2026-12-14T01:07:24.906663Z,xenon_io,0.5.0,0,0,https://github.com/landaire/acceleration,"Sans-io machine, source and integrity-check types shared by the Xbox 360 storage crates"
+2026-12-14T01:07:25.873947Z,gdf,0.5.0,0,0,https://github.com/landaire/acceleration,"Reader for Xbox and Xbox 360 game disc (GDF, also called XDVDFS) images"
+2026-12-14T01:07:27.16537Z,xenon_fatx,0.5.0,0,0,https://github.com/landaire/acceleration,"Sans-io reader, writer and forensic scanner for Xbox 360 FATX volumes"
+2026-12-14T01:07:27.48063Z,xenon_lzx,0.5.0,0,0,https://github.com/landaire/acceleration,"LZX decoder with the frame, reference-window and E8 behavior of the Xbox 360 kernel's LDI decompressor"
+2026-12-14T01:07:28.355499Z,sfcx,0.5.0,0,0,https://github.com/landaire/acceleration,"Sans-io reader for Xbox 360 NAND flash images: logical or raw, boot chain, and file system"
+2026-12-14T01:07:39.948809Z,opensharing-proto,0.1.0,0,0,https://github.com/david-engelmann/opensharing-rs,"OpenSharing v2 and Delta Sharing wire protocol models, validation, lockfile integrity, and VCR secret scrubber"
+2026-12-14T01:08:01.85187Z,nanocode-types,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Shared SDK contracts and event channels with compatible value reexports
+2026-12-14T01:08:12.044243Z,opensharing-server,0.1.0,0,0,https://github.com/david-engelmann/opensharing-rs,Self-hosted Axum OpenSharing v2 and Delta Sharing server backed by shares.toml ACLs and object_store
+2026-12-14T01:08:30.962696Z,opensharing-client,0.1.0,0,0,https://github.com/david-engelmann/opensharing-rs,"Async Rust client for OpenSharing v2 and Delta Sharing with Deletion Vector, Column Mapping, and zero-copy cloud storage support"
+2026-12-14T01:08:44.785996Z,viy-nebius,0.3.0,0,0,https://github.com/gubidonius/viy,Nebius Compute GPU provider for viy
+2026-12-14T01:08:52.266653Z,opensharing-cli,0.1.0,0,0,https://github.com/david-engelmann/opensharing-rs,"Command-line server, Delta Sharing reader, AgentSkill mounter, and VCR capture tool for OpenSharing v2"
+2026-12-14T01:10:56.745398Z,pb-mapper-computer-ocr,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"Text recognition for pb-mapper's computer-use agent: where text is drawn in a picture, and which match a click may take"
+2026-12-14T01:11:14.47391Z,pb-mapper-computer-sessions,0.20.0,0,0,https://github.com/acking-you/pb-mapper,"Passive, bounded observations of computer-use and desktop sessions"
+2026-12-14T01:12:33.475216Z,wafertwin-sim,0.2.0,0,0,https://github.com/YounghyeonPark/wafertwin,wafertwin M7: discrete-event simulation from lot release to ship
+2026-12-14T01:13:30.496398Z,laravel-inventory,0.1.0,0,0,https://github.com/riseno/laravel-inventory,"Products, options, variants and stock for Laravel Rust: holds that never oversell across servers and expire by the database clock, adjustments in an append-only movement log, and stock events through…"
+2026-12-14T01:13:49.136506Z,svod,0.5.0,0,0,https://github.com/landaire/acceleration,Parser for Xbox 360 SVOD (Secure Virtual Optical Disc) package data files
+2026-12-14T01:15:11.310325Z,pled-harness-client,1.2.0,0,0,https://github.com/tridtsatx/pled,"Daemon connection: autospawn, reconnect with backoff, typed request/reply API, event stream"
+2026-12-14T01:17:14.505709Z,nanocode-agent-core,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Backend-independent agent lifecycle, handles and session contracts"
+2026-12-14T01:17:40.887619Z,rust-motion-media-hwaccel,1.2.0,0,0,https://github.com/sjkim1127/rust-motion,Platform hardware-accelerated video codecs (macOS VideoToolbox) for Rust Motion
+2026-12-14T01:18:44.697398Z,viy-strata,0.3.0,0,0,https://github.com/gubidonius/viy,viy's Strata engine: the pod's boot script and helper for serving a GGUF model with Strata
+2026-12-14T01:19:07.308216Z,zerobus-proto,0.1.0,0,0,https://github.com/david-engelmann/zerobus-local,"Wire contracts, official Zerobus v3.3.0 Protobuf definitions, Unity Catalog metadata schemas, and Arrow Flight framing for zerobusd."
+2026-12-14T01:19:09.037565Z,zerobus-auth,0.1.0,0,0,https://github.com/david-engelmann/zerobus-local,"Local OAuth 2.0 JWT token issuer, self-signed TLS/mTLS provisioning, and Unity Catalog RBAC evaluator for zerobusd."
+2026-12-14T01:20:53.796056Z,duplex-driver-process,0.2.0,0,0,https://github.com/ayecue/typeport,"Tokio duplex-core workers over a child process's standard input and output: the host starts the worker, gets its transport, exit status and standard error, and stops it; the worker serves with a rese…"
