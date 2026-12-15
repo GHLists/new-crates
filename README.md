@@ -8,91 +8,100 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:20 UTC
+## Latest list — 2026-12-15 17:21 UTC
 
-New crates published between 2026-12-15 15:21 UTC and 2026-12-15 16:20 UTC.
+New crates published between 2026-12-15 16:20 UTC and 2026-12-15 17:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T16-20-47-282167Z.csv)
+[Full CSV](data/new-crates-2026-12-15T17-21-12-516499Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 15:24:47 | [utopia-schedule](https://crates.io/crates/utopia-schedule) | 0.1.0 | 0 | A scheduler that reconciles schedules from a source of truth and dispatches cro… |
-| 2026-12-15 15:29:37 | [shtml](https://crates.io/crates/shtml) | 0.1.0 | 0 | Rust implementation of HTML Server Side Includes |
-| 2026-12-15 15:30:29 | [bifrost-sasl](https://crates.io/crates/bifrost-sasl) | 0.1.0 | 0 | Shared SASL clients and policy for the bifrost protocol clients |
-| 2026-12-15 15:30:30 | [bifrost-types-macros](https://crates.io/crates/bifrost-types-macros) | 0.1.0 | 0 | Code generation for the bifrost-types Account trait |
-| 2026-12-15 15:30:31 | [fipe-embed](https://crates.io/crates/fipe-embed) | 0.2.3 | 0 | Run results and the data an embedder exchanges |
-| 2026-12-15 15:30:32 | [bifrost-types](https://crates.io/crates/bifrost-types) | 0.1.0 | 0 | Shared Account trait, sync events, and capability types for the bifrost workspa… |
-| 2026-12-15 15:30:35 | [bifrost-mime](https://crates.io/crates/bifrost-mime) | 0.1.0 | 0 | RFC 5322 / MIME parsing, header decoding, body selection and message rendering… |
-| 2026-12-15 15:30:36 | [bifrost-net-core](https://crates.io/crates/bifrost-net-core) | 0.1.0 | 0 | Account plumbing shared by every bifrost protocol client: credentials, OAuth to… |
-| 2026-12-15 15:30:50 | [xmp-policy-core](https://crates.io/crates/xmp-policy-core) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:30:54 | [xmp-policy-engine](https://crates.io/crates/xmp-policy-engine) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:30:57 | [xmp-policy-wasm](https://crates.io/crates/xmp-policy-wasm) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:30:59 | [xmp-shim-host](https://crates.io/crates/xmp-shim-host) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:31:03 | [xmpai-provider-host](https://crates.io/crates/xmpai-provider-host) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:32:44 | [pearl-openai-responses](https://crates.io/crates/pearl-openai-responses) | 0.5.0 | 0 | The OpenAI Responses API wire for pearl-provider. |
-| 2026-12-15 15:32:59 | [pearl-anthropic-messages](https://crates.io/crates/pearl-anthropic-messages) | 0.5.0 | 0 | The Anthropic Messages API wire for pearl-provider. |
-| 2026-12-15 15:33:15 | [pearl-gemini-generate-content](https://crates.io/crates/pearl-gemini-generate-content) | 0.5.0 | 0 | The native Gemini generateContent wire for pearl-provider. |
-| 2026-12-15 15:33:33 | [pearl-protocols](https://crates.io/crates/pearl-protocols) | 0.5.0 | 0 | Selects a concrete model protocol and routes requests through pearl-provider. |
-| 2026-12-15 15:35:25 | [utopia-storage](https://crates.io/crates/utopia-storage) | 0.1.0 | 0 | File storage devices: the local disk and S3-compatible object stores (AWS, Digi… |
-| 2026-12-15 15:36:20 | [embedts-device](https://crates.io/crates/embedts-device) | 0.1.0 | 0 | Allocation-free EmbedTS device services and provider contract |
-| 2026-12-15 15:38:02 | [embedts-ui-rslvgl](https://crates.io/crates/embedts-ui-rslvgl) | 0.1.0 | 0 | EmbedTS ABI 4 view adapter for an existing LVGL instance |
-| 2026-12-15 15:38:09 | [embedts-runtime](https://crates.io/crates/embedts-runtime) | 0.6.0-dev.1 | 0 | Executor-neutral no_std runtime for compiled EmbedTS applications |
-| 2026-12-15 15:38:36 | [vix-data-grid](https://crates.io/crates/vix-data-grid) | 3.2.0 | 0 | One row-and-column grid view for Vix's tables: display-width cell fitting, reme… |
-| 2026-12-15 15:38:40 | [onyx-ml](https://crates.io/crates/onyx-ml) | 0.1.0 | 0 | Run ONNX models in-process: a standard weights store, a model registry, and a s… |
-| 2026-12-15 15:38:43 | [capitalcom-rs](https://crates.io/crates/capitalcom-rs) | 0.1.0 | 0 | Async client for the Capital.com REST and WebSocket trading API |
-| 2026-12-15 15:40:02 | [embedts-builder](https://crates.io/crates/embedts-builder) | 0.6.0-dev.1 | 0 | TypeScript compiler and application packager for embedded hosts |
-| 2026-12-15 15:40:06 | [bifrost-net](https://crates.io/crates/bifrost-net) | 0.1.0 | 0 | Shared HTTP transport for the bifrost HTTP protocol clients (JMAP, Gmail, Graph… |
-| 2026-12-15 15:40:29 | [fipe-format](https://crates.io/crates/fipe-format) | 0.2.3 | 0 | Formatting Fipe source |
-| 2026-12-15 15:41:07 | [xmp-host-filesystem](https://crates.io/crates/xmp-host-filesystem) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:46:44 | [chanchan_macro](https://crates.io/crates/chanchan_macro) | 0.1.1 | 0 | No more hell of messages for inter-thread method invocation. And lighter than A… |
-| 2026-12-15 15:48:03 | [rt_sonic](https://crates.io/crates/rt_sonic) | 0.1.0 | 0 | Real-time tempo and beat tracking from an audio input: BPM, beat phase and beat… |
-| 2026-12-15 15:49:30 | [chanchan](https://crates.io/crates/chanchan) | 0.1.1 | 0 | No more hell of messages for inter-thread method invocation. And lighter than a… |
-| 2026-12-15 15:49:30 | [mathema-fonts](https://crates.io/crates/mathema-fonts) | 0.1.0 | 0 | Compile Mathema's Latin Modern source fonts into immutable renderer tables |
-| 2026-12-15 15:49:44 | [ttyif](https://crates.io/crates/ttyif) | 0.1.0 | 0 | Run a command on a pseudo-terminal iff its own standard output is a terminal. |
-| 2026-12-15 15:50:10 | [mathema](https://crates.io/crates/mathema) | 0.1.0 | 0 | Convert math formulas between LaTeX, MathML, OMML, MTEF, and UnicodeMath via a… |
-| 2026-12-15 15:50:26 | [bifrost-smtp](https://crates.io/crates/bifrost-smtp) | 0.1.0 | 0 | SMTP client for Rust |
-| 2026-12-15 15:50:32 | [fipe-semantic](https://crates.io/crates/fipe-semantic) | 0.2.3 | 0 | Declarations, resolution, types, typing, limits, and inference |
-| 2026-12-15 15:51:12 | [xmp-host-sqlite](https://crates.io/crates/xmp-host-sqlite) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 15:51:51 | [arkond](https://crates.io/crates/arkond) | 1.0.0 | 0 | Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory r… |
-| 2026-12-15 15:52:02 | [arkon](https://crates.io/crates/arkon) | 1.0.0 | 0 | Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory r… |
-| 2026-12-15 15:52:12 | [a-rk-on](https://crates.io/crates/a-rk-on) | 1.0.0 | 0 | Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory r… |
-| 2026-12-15 15:52:23 | [a-rk-0n](https://crates.io/crates/a-rk-0n) | 1.0.0 | 0 | Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory r… |
-| 2026-12-15 15:56:49 | [sockettop](https://crates.io/crates/sockettop) | 1.0.0 | 0 | See every socket on Linux and the program behind it, live in your terminal |
-| 2026-12-15 15:59:12 | [utopia-cache](https://crates.io/crates/utopia-cache) | 0.1.0 | 0 | Key-value caching with expiring entries over memory, files, Redis, Redis Cluste… |
-| 2026-12-15 15:59:26 | [utopia-system](https://crates.io/crates/utopia-system) | 0.1.0 | 0 | Environment variables and machine facts: OS, architecture, CPU, memory, disk, I… |
-| 2026-12-15 16:00:25 | [midwess-hero-macros](https://crates.io/crates/midwess-hero-macros) | 1.6.0 | 0 | Attribute macros for midwess-hero: the process allocator and its memory profile |
-| 2026-12-15 16:00:28 | [fipe-capture](https://crates.io/crates/fipe-capture) | 0.2.3 | 0 | Host requirements of a checked unit |
-| 2026-12-15 16:00:50 | [daf-crypto](https://crates.io/crates/daf-crypto) | 0.3.4 | 0 | ML-KEM/ML-DSA sealed-envelope authority for the Data Access Factory (DAF) |
-| 2026-12-15 16:00:50 | [bifrost-sync](https://crates.io/crates/bifrost-sync) | 0.1.0 | 0 | Sync engine that drives bifrost-types Account implementations: scheduler, backf… |
-| 2026-12-15 16:00:51 | [ergmkit](https://crates.io/crates/ergmkit) | 0.1.0 | 0 | Simulation of ERGMs and separable temporal ERGMs (STERGMs): tergm's time step a… |
-| 2026-12-15 16:01:11 | [phoenixgitlab](https://crates.io/crates/phoenixgitlab) | 3.0.0 | 0 | Creates and configures GitLab projects with the Phoenix CI toolkit's standard s… |
-| 2026-12-15 16:01:16 | [xmp-guest-agent](https://crates.io/crates/xmp-guest-agent) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 16:01:23 | [utopia-http](https://crates.io/crates/utopia-http) | 0.1.0 | 0 | An HTTP framework on hyper: routes, hooks, parameters with validators, requests… |
-| 2026-12-15 16:02:18 | [build-py](https://crates.io/crates/build-py) | 0.1.0 | 0 | A minimal crate that generates Rust code using Python. |
-| 2026-12-15 16:03:29 | [stable-flight-pilot](https://crates.io/crates/stable-flight-pilot) | 0.4.0 | 0 | Companion-computer program for a Stable Flight flight controller: owns its nati… |
-| 2026-12-15 16:03:48 | [lazytarget](https://crates.io/crates/lazytarget) | 0.1.0 | 0 | a minimal tui for running targets without remembering flags |
-| 2026-12-15 16:07:40 | [orkosi](https://crates.io/crates/orkosi) | 0.1.0 | 0 | The official Rust library for the Orkosi API: create products, run tasks, publi… |
-| 2026-12-15 16:09:29 | [pglens](https://crates.io/crates/pglens) | 0.2.0 | 0 | Fast PostgreSQL log analyzer: pgBadger-compatible reports from stderr, csvlog,… |
-| 2026-12-15 16:09:42 | [playdesk-probe](https://crates.io/crates/playdesk-probe) | 0.1.0 | 0 | Lightweight in-app telemetry and semantic driver probe for playdesk (frame timi… |
-| 2026-12-15 16:10:30 | [fipe-host-contract](https://crates.io/crates/fipe-host-contract) | 0.2.3 | 0 | The types a Fipe host provider builds and receives |
-| 2026-12-15 16:10:36 | [playdesk](https://crates.io/crates/playdesk) | 0.1.0 | 0 | Let an AI agent drive and measure desktop apps over SSH, with text instead of s… |
-| 2026-12-15 16:10:57 | [playdesk-hub](https://crates.io/crates/playdesk-hub) | 0.1.0 | 0 | Cross-platform build & device-lab control plane and web dashboard for playdesk |
-| 2026-12-15 16:11:09 | [bifrost-dav-core](https://crates.io/crates/bifrost-dav-core) | 0.1.0 | 0 | Private shared WebDAV layer for the bifrost CalDAV and CardDAV clients |
-| 2026-12-15 16:11:21 | [xmp-desktop](https://crates.io/crates/xmp-desktop) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
-| 2026-12-15 16:12:23 | [utopia-config](https://crates.io/crates/utopia-config) | 0.1.0 | 0 | Typed application configuration: a struct loaded from environment variables and… |
-| 2026-12-15 16:15:22 | [bald-macho-rel-symbols](https://crates.io/crates/bald-macho-rel-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 16:15:55 | [bald-macho-relink-probe](https://crates.io/crates/bald-macho-relink-probe) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 16:16:13 | [bald-macho-symbol-plan](https://crates.io/crates/bald-macho-symbol-plan) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 16:16:24 | [graphitty](https://crates.io/crates/graphitty) | 0.1.1 | 0 | Render framebuffers in a terminal with coloured text, Kitty graphics, or SIXEL. |
-| 2026-12-15 16:16:40 | [bald-macho-write](https://crates.io/crates/bald-macho-write) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 16:18:23 | [async-lattice-core](https://crates.io/crates/async-lattice-core) | 0.2.0 | 0 | Runtime-agnostic async primitives for the Lattice networking stack: executor co… |
-| 2026-12-15 16:18:27 | [async-lattice-platform](https://crates.io/crates/async-lattice-platform) | 0.2.0 | 0 | Platform-neutral readiness contracts for Async Lattice. |
-| 2026-12-15 16:18:33 | [async-lattice-backend-native](https://crates.io/crates/async-lattice-backend-native) | 0.2.0 | 0 | Shared native readiness driver for Async Lattice. |
-| 2026-12-15 16:18:39 | [async-lattice-backend-darwin](https://crates.io/crates/async-lattice-backend-darwin) | 0.2.0 | 0 | Caller-driven native kqueue readiness backend for Async Lattice. |
-| 2026-12-15 16:18:43 | [async-lattice-backend-linux](https://crates.io/crates/async-lattice-backend-linux) | 0.2.0 | 0 | Caller-driven native epoll readiness backend for Async Lattice. |
-| 2026-12-15 16:19:09 | [bald-macho-incr-pull](https://crates.io/crates/bald-macho-incr-pull) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 16:20:01 | [bald-macho-rel-rewrite](https://crates.io/crates/bald-macho-rel-rewrite) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 16:20:29 | [fipe-lowering](https://crates.io/crates/fipe-lowering) | 0.2.3 | 0 | Lowering the typed tree to the checked tree |
+| 2026-12-15 16:20:56 | [ruy](https://crates.io/crates/ruy) | 0.1.0 | 0 | A local terminal coding agent harness |
+| 2026-12-15 16:21:20 | [daf-six](https://crates.io/crates/daf-six) | 0.3.4 | 0 | Thesix-facing cache façade the Data Access Factory exposes to consumers |
+| 2026-12-15 16:21:26 | [xmp-sh](https://crates.io/crates/xmp-sh) | 0.0.1 | 0 | Reserved name for the XMP agent toolkit. This placeholder contains no code. |
+| 2026-12-15 16:21:29 | [bifrost-google](https://crates.io/crates/bifrost-google) | 0.1.0 | 0 | Google Account implementation for bifrost |
+| 2026-12-15 16:22:40 | [bl-linefont](https://crates.io/crates/bl-linefont) | 0.1.0 | 0 | Load TrueType fonts as line segments, with JSON and Rust source export |
+| 2026-12-15 16:23:09 | [utopia-cdn](https://crates.io/crates/utopia-cdn) | 0.1.0 | 0 | CDN cache purges (Cloudflare, Fastly, and a fan-out over several) and certifica… |
+| 2026-12-15 16:23:51 | [palb_py](https://crates.io/crates/palb_py) | 0.1.4 | 0 | A fast and exact method for solving least absolute deviations line problems (Af… |
+| 2026-12-15 16:26:17 | [voice-extractor](https://crates.io/crates/voice-extractor) | 0.3.0 | 0 | Zero-LLM website & copy writing-voice extractor: 17-axis raw NLP stylometry, Tr… |
+| 2026-12-15 16:27:08 | [async-lattice-backend-windows](https://crates.io/crates/async-lattice-backend-windows) | 0.2.0 | 0 | Caller-driven native Winsock readiness backend for Async Lattice. |
+| 2026-12-15 16:29:26 | [teleprompt](https://crates.io/crates/teleprompt) | 0.0.0 | 0 | A scripted demo shell for live terminal demos. Reserved for github.com/douzebis… |
+| 2026-12-15 16:30:07 | [bald-layout-bin-core](https://crates.io/crates/bald-layout-bin-core) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 16:30:29 | [fipe-program](https://crates.io/crates/fipe-program) | 0.2.3 | 0 | Facade over the four Fipe program crates |
+| 2026-12-15 16:31:52 | [bifrost-graph](https://crates.io/crates/bifrost-graph) | 0.1.0 | 0 | Microsoft Graph Account implementation for bifrost |
+| 2026-12-15 16:33:50 | [utopia-dns](https://crates.io/crates/utopia-dns) | 0.1.0 | 0 | DNS messages, zones and zone files, resolvers, a server over UDP, TCP and DNS o… |
+| 2026-12-15 16:35:43 | [backblaze](https://crates.io/crates/backblaze) | 0.1.0 | 0 | Backblaze B2 Cloud Storage SDK for Rust |
+| 2026-12-15 16:36:45 | [nanocode-machine](https://crates.io/crates/nanocode-machine) | 1.0.0 | 0 | Explicit state machines: states with wire names, a table of moves and the SQL t… |
+| 2026-12-15 16:36:58 | [nanocode-zstd](https://crates.io/crates/nanocode-zstd) | 1.0.0 | 0 | Zstandard decoder and encoder |
+| 2026-12-15 16:37:18 | [nanocode-gatelog](https://crates.io/crates/nanocode-gatelog) | 1.0.0 | 0 | Minimum write set durability: gate records, content chunks, the live context in… |
+| 2026-12-15 16:37:33 | [nanocode-audio](https://crates.io/crates/nanocode-audio) | 1.0.0 | 0 | Shared audio duration and token accounting |
+| 2026-12-15 16:37:45 | [nanocode-cell-journal](https://crates.io/crates/nanocode-cell-journal) | 1.0.0 | 0 | Code Mode cell journal entries shared by the cell engine and cell replay |
+| 2026-12-15 16:37:59 | [nanocode-compression](https://crates.io/crates/nanocode-compression) | 1.0.0 | 0 | LZ4 block, DEFLATE, bzip2 and xz codecs for the embedded Python |
+| 2026-12-15 16:38:30 | [iced_nostd_core](https://crates.io/crates/iced_nostd_core) | 0.1.0 | 0 | The essential ideas of iced (no_std fork for embedded targets) |
+| 2026-12-15 16:38:32 | [iced_nostd_graphics](https://crates.io/crates/iced_nostd_graphics) | 0.1.0 | 0 | Backend-agnostic 2D geometry for iced renderers (no_std fork for embedded targe… |
+| 2026-12-15 16:38:33 | [iced_nostd_widget](https://crates.io/crates/iced_nostd_widget) | 0.1.0 | 0 | The built-in widgets for iced (no_std fork for embedded targets) |
+| 2026-12-15 16:38:35 | [iced_nostd_runtime](https://crates.io/crates/iced_nostd_runtime) | 0.1.0 | 0 | A synchronous, renderer-agnostic runtime for iced (no_std fork for embedded tar… |
+| 2026-12-15 16:40:09 | [bald-layout-script-pass](https://crates.io/crates/bald-layout-script-pass) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 16:40:30 | [fipe-vm](https://crates.io/crates/fipe-vm) | 0.2.3 | 0 | The Fipe virtual machine |
+| 2026-12-15 16:40:53 | [maki-core](https://crates.io/crates/maki-core) | 0.0.7 | 0 | Core MAKI engine for parsing, linting, and analyzing FHIR Shorthand (FSH) proje… |
+| 2026-12-15 16:42:13 | [bifrost-jmap](https://crates.io/crates/bifrost-jmap) | 0.1.0 | 0 | JMAP Account implementation for bifrost |
+| 2026-12-15 16:43:20 | [ctm-core](https://crates.io/crates/ctm-core) | 0.0.2 | 0 | The pure core of ctm, an i3-style tiling framework for terminal interfaces: the… |
+| 2026-12-15 16:43:20 | [ctm-data](https://crates.io/crates/ctm-data) | 0.0.2 | 0 | Live data for ctm, an i3-style tiling framework for terminal interfaces: feeds… |
+| 2026-12-15 16:43:20 | [imux-nu](https://crates.io/crates/imux-nu) | 0.0.2 | 0 | Nushell plugin for imux: list, start and drive imux sessions from nu, their pan… |
+| 2026-12-15 16:43:22 | [imux-ctm](https://crates.io/crates/imux-ctm) | 0.0.2 | 0 | ctm, the component tile manager: an i3-style tiling framework for terminal inte… |
+| 2026-12-15 16:43:22 | [imux-kernel](https://crates.io/crates/imux-kernel) | 0.0.2 | 0 | imux's micro-kernel: a message router between a session and its services, in pr… |
+| 2026-12-15 16:44:16 | [ntag-studio](https://crates.io/crates/ntag-studio) | 0.1.0 | 0 | Desktop app to read and program NTAG21x, MIFARE Classic, MIFARE DESFire and NTA… |
+| 2026-12-15 16:44:22 | [utopia-smtp](https://crates.io/crates/utopia-smtp) | 0.1.0 | 0 | An async RFC 5321/5322 SMTP client and MIME message builder with TLS peer-name… |
+| 2026-12-15 16:47:34 | [nanocode-djs-core](https://crates.io/crates/nanocode-djs-core) | 1.0.0 | 0 | Embedded JavaScript VM and bytecode interpreter for Nanocode Code Mode |
+| 2026-12-15 16:50:12 | [bald-output-patch](https://crates.io/crates/bald-output-patch) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 16:50:16 | [hwinfo-core](https://crates.io/crates/hwinfo-core) | 1.0.0 | 0 | Fast, cross-platform hardware and system inspection: CPU, GPU, memory, storage,… |
+| 2026-12-15 16:50:29 | [fipe-check](https://crates.io/crates/fipe-check) | 0.2.3 | 0 | Checking and compiling Fipe programs |
+| 2026-12-15 16:52:36 | [bifrost-caldav](https://crates.io/crates/bifrost-caldav) | 0.1.0 | 0 | CalDAV Account implementation for bifrost |
+| 2026-12-15 16:55:05 | [ctm-widgets](https://crates.io/crates/ctm-widgets) | 0.0.2 | 0 | Widgets for ctm, an i3-style tiling framework for terminal interfaces: lists, f… |
+| 2026-12-15 16:55:43 | [utopia-abuse](https://crates.io/crates/utopia-abuse) | 0.1.0 | 0 | Rate limits: fixed windows, sliding windows and token buckets over Redis, Redis… |
+| 2026-12-15 16:56:10 | [pubsign](https://crates.io/crates/pubsign) | 0.1.0 | 0 | Post-quantum signing for publet and the pub* packages: ML-DSA-87 with external… |
+| 2026-12-15 16:56:55 | [fusor-protocol](https://crates.io/crates/fusor-protocol) | 0.1.0 | 0 | Messages, events and task types shared by Fusor crates |
+| 2026-12-15 16:56:56 | [fusor-config](https://crates.io/crates/fusor-config) | 0.1.0 | 0 | Configuration, instructions and trust settings for Fusor |
+| 2026-12-15 16:56:58 | [fusor-secrets](https://crates.io/crates/fusor-secrets) | 0.1.0 | 0 | Secret detection and redaction for Fusor |
+| 2026-12-15 16:57:00 | [fusor-git](https://crates.io/crates/fusor-git) | 0.1.0 | 0 | Git checkouts and change capture for Fusor tasks |
+| 2026-12-15 16:57:02 | [fusor-policy](https://crates.io/crates/fusor-policy) | 0.1.0 | 0 | Tool permissions and command policies for Fusor |
+| 2026-12-15 16:57:51 | [nanocode-djs-prelude](https://crates.io/crates/nanocode-djs-prelude) | 1.0.0 | 0 | The base snapshot: djs-core's realm with the prelude installed, made by djs-bas… |
+| 2026-12-15 17:00:08 | [bald-pe-driver-load](https://crates.io/crates/bald-pe-driver-load) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 17:00:25 | [eel](https://crates.io/crates/eel) | 0.3.0 | 0 | A small, fast renderer for Mermaid syntax: every Mermaid 13 diagram type to SVG… |
+| 2026-12-15 17:00:30 | [fipe-analysis](https://crates.io/crates/fipe-analysis) | 0.2.3 | 0 | Analysis of Fipe source |
+| 2026-12-15 17:02:57 | [bifrost-carddav](https://crates.io/crates/bifrost-carddav) | 0.1.0 | 0 | CardDAV Account implementation for bifrost |
+| 2026-12-15 17:05:48 | [xplm-oxide-sys](https://crates.io/crates/xplm-oxide-sys) | 0.1.0 | 0 | Low-level bindings for the X-Plane plugin SDK (XPLM 4.4.0), generated by bindge… |
+| 2026-12-15 17:06:00 | [xplm-oxide-macro](https://crates.io/crates/xplm-oxide-macro) | 0.1.0 | 0 | The #[xplm_plugin] attribute macro for xplm-oxide (use it through the xplm-oxid… |
+| 2026-12-15 17:06:20 | [ctm-app](https://crates.io/crates/ctm-app) | 0.0.2 | 0 | The application runner for ctm, an i3-style tiling framework for terminal inter… |
+| 2026-12-15 17:07:10 | [fusor-provider](https://crates.io/crates/fusor-provider) | 0.1.0 | 0 | Model clients, streaming responses and pricing for Fusor |
+| 2026-12-15 17:07:14 | [guarded-memory](https://crates.io/crates/guarded-memory) | 1.0.0 | 0 | Locked memory with guard pages, scoped access and zeroization for keys, bytes,… |
+| 2026-12-15 17:08:08 | [nanocode-djs-embed](https://crates.io/crates/nanocode-djs-embed) | 1.0.0 | 0 | Embed djs in a Rust host: compiled snapshots, typed host functions, async calls… |
+| 2026-12-15 17:08:36 | [fs-apollo](https://crates.io/crates/fs-apollo) | 0.1.0 | 0 | Read Apollo Domain/OS (Aegis, SR10) disk volumes |
+| 2026-12-15 17:08:37 | [fs-dec](https://crates.io/crates/fs-dec) | 0.1.0 | 0 | Read Digital Equipment Corporation disk filesystems: OpenVMS Files-11 ODS-2 / O… |
+| 2026-12-15 17:10:10 | [bald-pe-write-prepare](https://crates.io/crates/bald-pe-write-prepare) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 17:10:12 | [horned-structural](https://crates.io/crates/horned-structural) | 0.1.0 | 0 | A structural OWL reasoner, built on horned-owl. |
+| 2026-12-15 17:10:31 | [fipe-codegen-llvm](https://crates.io/crates/fipe-codegen-llvm) | 0.2.3 | 0 | Fipe's LLVM backend: textual LLVM IR compiled by clang |
+| 2026-12-15 17:11:40 | [xplm-oxide](https://crates.io/crates/xplm-oxide) | 0.1.0 | 0 | Safe Rust wrappers for the X-Plane 12 plugin SDK (XPLM 4.4), with a plugin macr… |
+| 2026-12-15 17:12:52 | [libdd-env](https://crates.io/crates/libdd-env) | 1.0.0 | 0 | Shared environment-variable parsing conventions for libdatadog crates |
+| 2026-12-15 17:13:05 | [libdd-process-utils](https://crates.io/crates/libdd-process-utils) | 1.0.0 | 0 | Process management, thread identification, and timeout utilities for Datadog li… |
+| 2026-12-15 17:13:18 | [libdd-regex](https://crates.io/crates/libdd-regex) | 1.0.0 | 0 | Workspace-wide regex engine facade, switching between the full `regex` crate an… |
+| 2026-12-15 17:13:24 | [bifrost-imap](https://crates.io/crates/bifrost-imap) | 0.1.0 | 0 | IMAP Account implementation for bifrost |
+| 2026-12-15 17:13:30 | [libdd-types](https://crates.io/crates/libdd-types) | 1.0.0 | 0 | Shared foundational types for Datadog libraries: endpoints, tags, FFI-safe erro… |
+| 2026-12-15 17:13:36 | [libdd-weak-waker](https://crates.io/crates/libdd-weak-waker) | 1.0.0 | 0 | Future wrapper that holds the task waker weakly, so dropping an async runtime f… |
+| 2026-12-15 17:13:49 | [libdd-host-identity](https://crates.io/crates/libdd-host-identity) | 1.0.0 | 0 | Host identity detection: container/entity IDs, machine ID, and Azure App Servic… |
+| 2026-12-15 17:14:12 | [tokrim](https://crates.io/crates/tokrim) | 0.5.0 | 0 | Trim noisy gh CLI and curl/wget output for AI coding agents in one fast Rust bi… |
+| 2026-12-15 17:17:18 | [fusor-store](https://crates.io/crates/fusor-store) | 0.1.0 | 0 | Session logs and storage for Fusor |
+| 2026-12-15 17:17:25 | [nanocode-code-mode-engine](https://crates.io/crates/nanocode-code-mode-engine) | 1.0.0 | 0 | JavaScript cell execution for Code Mode on native and WASM hosts |
+| 2026-12-15 17:17:35 | [imux-fleet](https://crates.io/crates/imux-fleet) | 0.0.2 | 0 | A fleet of servers in imux panes, over SSH: shells, commands across tagged node… |
+| 2026-12-15 17:17:36 | [imux-search](https://crates.io/crates/imux-search) | 0.0.2 | 0 | Search imux panes' output by meaning: vectors of what panes show, kept in memor… |
+| 2026-12-15 17:18:08 | [krylite](https://crates.io/crates/krylite) | 0.1.0 | 0 | Embedded no_std Rust database with serializable transactions, write-ahead loggi… |
+| 2026-12-15 17:20:08 | [bald-wasm-archive-resolve](https://crates.io/crates/bald-wasm-archive-resolve) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 17:20:29 | [fipe-library](https://crates.io/crates/fipe-library) | 0.2.3 | 0 | The Fipe library loader |
+| 2026-12-15 17:20:45 | [prolog-terms](https://crates.io/crates/prolog-terms) | 0.1.0 | 0 | Atom table (RCU), tagged heap cells, unification and trail for FerroLog |
+| 2026-12-15 17:20:50 | [prolog-syntax](https://crates.io/crates/prolog-syntax) | 0.1.0 | 0 | Lexer, parser, operator table and ISO Prolog term reader/writer for FerroLog |
+| 2026-12-15 17:20:55 | [prolog-ref](https://crates.io/crates/prolog-ref) | 0.1.0 | 0 | Tree-walking reference interpreter: executable specification of FerroLog's ISO… |
+| 2026-12-15 17:20:59 | [ferrolog-engine](https://crates.io/crates/ferrolog-engine) | 0.1.0 | 0 | WAM-lite engine with OR-parallel pool for FerroLog (library) |
+| 2026-12-15 17:21:04 | [ferrolog](https://crates.io/crates/ferrolog) | 0.1.0 | 0 | FerroLog CLI: run Prolog programs with the WAM-lite engine and the experimental… |
 
 ## Data source
 

@@ -1,0 +1,87 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T16:20:56.431908Z,ruy,0.1.0,0,0,,A local terminal coding agent harness
+2026-12-15T16:21:20.10984Z,daf-six,0.3.4,0,0,https://github.com/Metis-Avionics/theDAF,Thesix-facing cache façade the Data Access Factory exposes to consumers
+2026-12-15T16:21:26.205206Z,xmp-sh,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T16:21:29.87023Z,bifrost-google,0.1.0,0,0,https://github.com/folknor/bifrost,Google Account implementation for bifrost
+2026-12-15T16:22:40.399575Z,bl-linefont,0.1.0,0,0,,"Load TrueType fonts as line segments, with JSON and Rust source export"
+2026-12-15T16:23:09.973578Z,utopia-cdn,0.1.0,0,0,https://github.com/utopia-rs/cdn,"CDN cache purges (Cloudflare, Fastly, and a fan-out over several) and certificate providers (Cloudflare custom hostnames, Fastly domains and TLS subscriptions, and a proxy routing between them)."
+2026-12-15T16:23:51.067405Z,palb_py,0.1.4,0,0,,A fast and exact method for solving least absolute deviations line problems (Affine-linear L1 regression).
+2026-12-15T16:26:17.739366Z,voice-extractor,0.3.0,0,0,https://github.com/quesurifn/voice-extractor,"Zero-LLM website & copy writing-voice extractor: 17-axis raw NLP stylometry, Trust scorer, Mad-Libs editorializer, --prompt exporter, and voice drift linter"
+2026-12-15T16:27:08.954622Z,async-lattice-backend-windows,0.2.0,0,0,https://github.com/F000NKKK/async-lattice,Caller-driven native Winsock readiness backend for Async Lattice.
+2026-12-15T16:29:26.273047Z,teleprompt,0.0.0,0,0,https://github.com/douzebis/teleprompt,A scripted demo shell for live terminal demos. Reserved for github.com/douzebis/teleprompt; its first release comes from there.
+2026-12-15T16:30:07.307881Z,bald-layout-bin-core,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:30:29.659275Z,fipe-program,0.2.3,0,0,https://github.com/ds1sqe/fipe,Facade over the four Fipe program crates
+2026-12-15T16:31:52.57844Z,bifrost-graph,0.1.0,0,0,https://github.com/folknor/bifrost,Microsoft Graph Account implementation for bifrost
+2026-12-15T16:33:50.331842Z,utopia-dns,0.1.0,0,0,https://github.com/utopia-rs/dns,"DNS messages, zones and zone files, resolvers, a server over UDP, TCP and DNS over HTTPS, a client, a recursive lookup and record validators."
+2026-12-15T16:35:43.271681Z,backblaze,0.1.0,0,0,https://github.com/backblaze-labs/b2-sdk-rust,Backblaze B2 Cloud Storage SDK for Rust
+2026-12-15T16:36:45.359712Z,nanocode-machine,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Explicit state machines: states with wire names, a table of moves and the SQL that fences a stored state"
+2026-12-15T16:36:58.176098Z,nanocode-zstd,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Zstandard decoder and encoder
+2026-12-15T16:37:18.893134Z,nanocode-gatelog,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Minimum write set durability: gate records, content chunks, the live context index, the gate writer and its store contract"
+2026-12-15T16:37:33.07672Z,nanocode-audio,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Shared audio duration and token accounting
+2026-12-15T16:37:45.399574Z,nanocode-cell-journal,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Code Mode cell journal entries shared by the cell engine and cell replay
+2026-12-15T16:37:59.940448Z,nanocode-compression,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"LZ4 block, DEFLATE, bzip2 and xz codecs for the embedded Python"
+2026-12-15T16:38:30.279811Z,iced_nostd_core,0.1.0,0,0,https://github.com/andersondanilo/iced-nostd,The essential ideas of iced (no_std fork for embedded targets)
+2026-12-15T16:38:32.100382Z,iced_nostd_graphics,0.1.0,0,0,https://github.com/andersondanilo/iced-nostd,Backend-agnostic 2D geometry for iced renderers (no_std fork for embedded targets)
+2026-12-15T16:38:33.89214Z,iced_nostd_widget,0.1.0,0,0,https://github.com/andersondanilo/iced-nostd,The built-in widgets for iced (no_std fork for embedded targets)
+2026-12-15T16:38:35.542682Z,iced_nostd_runtime,0.1.0,0,0,https://github.com/andersondanilo/iced-nostd,"A synchronous, renderer-agnostic runtime for iced (no_std fork for embedded targets)"
+2026-12-15T16:40:09.861304Z,bald-layout-script-pass,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:40:30.844145Z,fipe-vm,0.2.3,0,0,https://github.com/ds1sqe/fipe,The Fipe virtual machine
+2026-12-15T16:40:53.781282Z,maki-core,0.0.7,0,0,https://github.com/octofhir/maki,"Core MAKI engine for parsing, linting, and analyzing FHIR Shorthand (FSH) projects"
+2026-12-15T16:42:13.88909Z,bifrost-jmap,0.1.0,0,0,https://github.com/folknor/bifrost,JMAP Account implementation for bifrost
+2026-12-15T16:43:20.274189Z,ctm-core,0.0.2,0,0,https://github.com/rangertaha/imux,"The pure core of ctm, an i3-style tiling framework for terminal interfaces: the tree of workspaces, containers and panes and its commands, keys and vim-grammar keymaps, the config in i3's grammar, an…"
+2026-12-15T16:43:20.76918Z,ctm-data,0.0.2,0,0,https://github.com/rangertaha/imux,"Live data for ctm, an i3-style tiling framework for terminal interfaces: feeds paced as their panes are seen, on tokio"
+2026-12-15T16:43:20.999862Z,imux-nu,0.0.2,0,0,https://github.com/rangertaha/imux,"Nushell plugin for imux: list, start and drive imux sessions from nu, their panes, commands, output and events as nu's tables and records"
+2026-12-15T16:43:22.345308Z,imux-ctm,0.0.2,0,0,https://github.com/rangertaha/imux,"ctm, the component tile manager: an i3-style tiling framework for terminal interfaces, with its chrome; a host registers components and ctm places them"
+2026-12-15T16:43:22.830951Z,imux-kernel,0.0.2,0,0,https://github.com/rangertaha/imux,"imux's micro-kernel: a message router between a session and its services, in process or out"
+2026-12-15T16:44:16.416341Z,ntag-studio,0.1.0,0,0,https://github.com/valerio-vaccaro/ntag-studio,"Desktop app to read and program NTAG21x, MIFARE Classic, MIFARE DESFire and NTAG424 DNA tags through libnfc"
+2026-12-15T16:44:22.352929Z,utopia-smtp,0.1.0,0,0,https://github.com/appwrite/appwrite,"An async RFC 5321/5322 SMTP client and MIME message builder with TLS peer-name verification, AUTH PLAIN/LOGIN, and structured refusal classification."
+2026-12-15T16:47:34.705772Z,nanocode-djs-core,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Embedded JavaScript VM and bytecode interpreter for Nanocode Code Mode
+2026-12-15T16:50:12.362172Z,bald-output-patch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:50:16.732933Z,hwinfo-core,1.0.0,0,0,https://github.com/nikolchaa/tauri-plugin-hwinfo,"Fast, cross-platform hardware and system inspection: CPU, GPU, memory, storage, network, displays, batteries, motherboard and OS. The engine behind tauri-plugin-hwinfo."
+2026-12-15T16:50:29.884372Z,fipe-check,0.2.3,0,0,https://github.com/ds1sqe/fipe,Checking and compiling Fipe programs
+2026-12-15T16:52:36.359468Z,bifrost-caldav,0.1.0,0,0,https://github.com/folknor/bifrost,CalDAV Account implementation for bifrost
+2026-12-15T16:55:05.27233Z,ctm-widgets,0.0.2,0,0,https://github.com/rangertaha/imux,"Widgets for ctm, an i3-style tiling framework for terminal interfaces: lists, forms, text, trees, logs, charts, a file browser, feedback and more, drawn in ctm's theme"
+2026-12-15T16:55:43.742728Z,utopia-abuse,0.1.0,0,0,https://github.com/utopia-rs/abuse,"Rate limits: fixed windows, sliding windows and token buckets over Redis, Redis Cluster, pooled connections, document stores and Appwrite tables; reCAPTCHA verification; proof-of-work and password ch…"
+2026-12-15T16:56:10.376132Z,pubsign,0.1.0,0,0,https://github.com/Sustenaut/pubsign,"Post-quantum signing for publet and the pub* packages: ML-DSA-87 with external mu, SHA-384, and a prepare/attach contract for keys held elsewhere."
+2026-12-15T16:56:55.181274Z,fusor-protocol,0.1.0,0,0,https://github.com/ccf/fusor-code,"Messages, events and task types shared by Fusor crates"
+2026-12-15T16:56:56.965Z,fusor-config,0.1.0,0,0,https://github.com/ccf/fusor-code,"Configuration, instructions and trust settings for Fusor"
+2026-12-15T16:56:58.759224Z,fusor-secrets,0.1.0,0,0,https://github.com/ccf/fusor-code,Secret detection and redaction for Fusor
+2026-12-15T16:57:00.8003Z,fusor-git,0.1.0,0,0,https://github.com/ccf/fusor-code,Git checkouts and change capture for Fusor tasks
+2026-12-15T16:57:02.982985Z,fusor-policy,0.1.0,0,0,https://github.com/ccf/fusor-code,Tool permissions and command policies for Fusor
+2026-12-15T16:57:51.366563Z,nanocode-djs-prelude,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The base snapshot: djs-core's realm with the prelude installed, made by djs-base and checked in (D1321)."
+2026-12-15T17:00:08.422707Z,bald-pe-driver-load,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T17:00:25.652711Z,eel,0.3.0,0,0,https://github.com/keonik/eel,"A small, fast renderer for Mermaid syntax: every Mermaid 13 diagram type to SVG, PNG, Excalidraw, draw.io and tldraw. No browser."
+2026-12-15T17:00:30.309643Z,fipe-analysis,0.2.3,0,0,https://github.com/ds1sqe/fipe,Analysis of Fipe source
+2026-12-15T17:02:57.247942Z,bifrost-carddav,0.1.0,0,0,https://github.com/folknor/bifrost,CardDAV Account implementation for bifrost
+2026-12-15T17:05:48.413422Z,xplm-oxide-sys,0.1.0,0,0,https://github.com/inner-marker/xplm-oxide,"Low-level bindings for the X-Plane plugin SDK (XPLM 4.4.0), generated by bindgen; a fork of xplm-sys"
+2026-12-15T17:06:00.703555Z,xplm-oxide-macro,0.1.0,0,0,https://github.com/inner-marker/xplm-oxide,The #[xplm_plugin] attribute macro for xplm-oxide (use it through the xplm-oxide crate)
+2026-12-15T17:06:20.947923Z,ctm-app,0.0.2,0,0,https://github.com/rangertaha/imux,"The application runner for ctm, an i3-style tiling framework for terminal interfaces: the terminal set up and put back on any exit or panic, the loop, the clipboard, signals"
+2026-12-15T17:07:10.994383Z,fusor-provider,0.1.0,0,0,https://github.com/ccf/fusor-code,"Model clients, streaming responses and pricing for Fusor"
+2026-12-15T17:07:14.128542Z,guarded-memory,1.0.0,0,0,https://github.com/sig-id/guarded-memory,"Locked memory with guard pages, scoped access and zeroization for keys, bytes, strings and fixed-layout records"
+2026-12-15T17:08:08.076827Z,nanocode-djs-embed,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Embed djs in a Rust host: compiled snapshots, typed host functions, async calls, budgets."
+2026-12-15T17:08:36.697484Z,fs-apollo,0.1.0,0,0,https://github.com/danifunker/rusty-backup,"Read Apollo Domain/OS (Aegis, SR10) disk volumes"
+2026-12-15T17:08:37.086554Z,fs-dec,0.1.0,0,0,https://github.com/danifunker/rusty-backup,Read Digital Equipment Corporation disk filesystems: OpenVMS Files-11 ODS-2 / ODS-5 and Tru64 AdvFS
+2026-12-15T17:10:10.894121Z,bald-pe-write-prepare,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T17:10:12.427431Z,horned-structural,0.1.0,0,0,https://github.com/phillord/horned-owl,"A structural OWL reasoner, built on horned-owl."
+2026-12-15T17:10:31.63309Z,fipe-codegen-llvm,0.2.3,0,0,https://github.com/ds1sqe/fipe,Fipe's LLVM backend: textual LLVM IR compiled by clang
+2026-12-15T17:11:40.420458Z,xplm-oxide,0.1.0,0,0,https://github.com/inner-marker/xplm-oxide,"Safe Rust wrappers for the X-Plane 12 plugin SDK (XPLM 4.4), with a plugin macro and optional Dear ImGui windows"
+2026-12-15T17:12:52.942163Z,libdd-env,1.0.0,0,0,https://github.com/DataDog/libdatadog/tree/main/libdd-env,Shared environment-variable parsing conventions for libdatadog crates
+2026-12-15T17:13:05.693406Z,libdd-process-utils,1.0.0,0,0,https://github.com/DataDog/libdatadog/tree/main/libdd-process-utils,"Process management, thread identification, and timeout utilities for Datadog libraries"
+2026-12-15T17:13:18.714672Z,libdd-regex,1.0.0,0,0,https://github.com/DataDog/libdatadog/tree/main/libdd-regex,"Workspace-wide regex engine facade, switching between the full `regex` crate and `regex-lite`"
+2026-12-15T17:13:24.717194Z,bifrost-imap,0.1.0,0,0,https://github.com/folknor/bifrost,IMAP Account implementation for bifrost
+2026-12-15T17:13:30.537179Z,libdd-types,1.0.0,0,0,https://github.com/DataDog/libdatadog/tree/main/libdd-types,"Shared foundational types for Datadog libraries: endpoints, tags, FFI-safe error messages, synchronization helpers, multipart encoding, and mutable tracer metadata"
+2026-12-15T17:13:36.38306Z,libdd-weak-waker,1.0.0,0,0,https://github.com/DataDog/libdatadog/tree/main/libdd-weak-waker,"Future wrapper that holds the task waker weakly, so dropping an async runtime frees its resources"
+2026-12-15T17:13:49.349618Z,libdd-host-identity,1.0.0,0,0,https://github.com/DataDog/libdatadog/tree/main/libdd-host-identity,"Host identity detection: container/entity IDs, machine ID, and Azure App Services context"
+2026-12-15T17:14:12.691864Z,tokrim,0.5.0,0,0,https://github.com/devxdh/tokrim,Trim noisy gh CLI and curl/wget output for AI coding agents in one fast Rust binary.
+2026-12-15T17:17:18.136444Z,fusor-store,0.1.0,0,0,https://github.com/ccf/fusor-code,Session logs and storage for Fusor
+2026-12-15T17:17:25.966541Z,nanocode-code-mode-engine,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,JavaScript cell execution for Code Mode on native and WASM hosts
+2026-12-15T17:17:35.724779Z,imux-fleet,0.0.2,0,0,https://github.com/rangertaha/imux,"A fleet of servers in imux panes, over SSH: shells, commands across tagged nodes, remote sessions"
+2026-12-15T17:17:36.183508Z,imux-search,0.0.2,0,0,https://github.com/rangertaha/imux,"Search imux panes' output by meaning: vectors of what panes show, kept in memory, never the text"
+2026-12-15T17:18:08.474378Z,krylite,0.1.0,0,0,,"Embedded no_std Rust database with serializable transactions, write-ahead logging, and SQLite file interchange"
+2026-12-15T17:20:08.436595Z,bald-wasm-archive-resolve,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T17:20:29.705575Z,fipe-library,0.2.3,0,0,https://github.com/ds1sqe/fipe,The Fipe library loader
+2026-12-15T17:20:45.768263Z,prolog-terms,0.1.0,0,0,https://codeberg.org/matteoredaelli/ferroLog,"Atom table (RCU), tagged heap cells, unification and trail for FerroLog"
+2026-12-15T17:20:50.370453Z,prolog-syntax,0.1.0,0,0,https://codeberg.org/matteoredaelli/ferroLog,"Lexer, parser, operator table and ISO Prolog term reader/writer for FerroLog"
+2026-12-15T17:20:55.276686Z,prolog-ref,0.1.0,0,0,https://codeberg.org/matteoredaelli/ferroLog,Tree-walking reference interpreter: executable specification of FerroLog's ISO semantics
+2026-12-15T17:20:59.567819Z,ferrolog-engine,0.1.0,0,0,https://codeberg.org/matteoredaelli/ferroLog,WAM-lite engine with OR-parallel pool for FerroLog (library)
+2026-12-15T17:21:04.909154Z,ferrolog,0.1.0,0,0,https://codeberg.org/matteoredaelli/ferroLog,FerroLog CLI: run Prolog programs with the WAM-lite engine and the experimental OR-parallel pool
