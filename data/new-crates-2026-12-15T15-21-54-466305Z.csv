@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T14:20:01.284266Z,bald-icf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T14:20:01.610564Z,crawlora-truthsocial,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-truthsocial,"Async Rust client for Crawlora's hosted Truth Social API. Access public accounts, posts, group timelines, video, and live-show discovery. Requires a Crawlora API key."
+2026-12-15T14:21:00.87681Z,utopia-circuit-breaker,0.1.0,0,0,https://github.com/utopia-rs/circuit-breaker,"Circuit breakers judged on a rolling failure rate, with half-open probes, state shared through Redis or an in-process table, and telemetry."
+2026-12-15T14:30:04.378779Z,bald-macho-driver-load,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T14:31:36.311618Z,utopia-pools,0.1.0,0,0,https://github.com/utopia-rs/pools,"Fixed-capacity pools of lazily created resources (connections), with bounded waits, recovery, upkeep, groups and telemetry."
+2026-12-15T14:32:19.948899Z,simpsync,0.1.1,0,0,,Generate .simpsync sidecars and plan file updates by reusing local chunks.
+2026-12-15T14:32:36.074514Z,browser-cmd,0.3.0,0,0,https://github.com/elmyx-labs/browser-cmd,"A real Chrome for AI agents, driven from the shell: one binary, a warm daemon, and the page as an accessibility tree with refs"
+2026-12-15T14:35:54.401708Z,crawlora-eventbrite,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-eventbrite,"Async Rust client for Crawlora's hosted Eventbrite API. Access event search, collections, organizers, locations, and local things to do. Requires a Crawlora API key."
+2026-12-15T14:40:04.137366Z,bald-macho-incr-changed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T14:42:22.6282Z,utopia-mongo,0.1.0,0,0,https://github.com/appwrite/appwrite,"MongoDB client: commands, CRUD, indexes, sessions and transactions with causal consistency, on the official driver."
+2026-12-15T14:43:52.898528Z,corrode-core,0.1.1,0,0,https://github.com/djynnius/corrode-3d,"Corrode 3D engine: scene, time, cameras, lights and renderers."
+2026-12-15T14:43:54.907288Z,corrode-film,0.1.1,0,0,https://github.com/djynnius/corrode-3d,"Film layer for Corrode 3D: filmbacks, lenses, shots and the shot grammar."
+2026-12-15T14:43:56.792239Z,corrode-3d,0.1.1,0,0,https://github.com/djynnius/corrode-3d,"A small 3D engine for film previsualisation: scenes, cameras with real lenses, a quick preview renderer and a path tracer, from Rust or JavaScript."
+2026-12-15T14:43:57.149317Z,corrode-cli,0.1.1,0,0,https://github.com/djynnius/corrode-3d,"3D previsualisation for film from the command line: shots, storyboards, animatics and a tool server for agents."
+2026-12-15T14:43:57.657623Z,corrode-view,0.1.1,0,0,https://github.com/djynnius/corrode-3d,"Viewer and player for Corrode 3D on desktop, Android and the web."
+2026-12-15T14:45:22.871184Z,fipe-base,0.2.3,0,0,https://github.com/ds1sqe/fipe,"Tokens, metering, codecs, and artifacts"
+2026-12-15T14:45:30.369323Z,fipe-ast,0.2.3,0,0,https://github.com/ds1sqe/fipe,Syntax tree and documentation
+2026-12-15T14:45:33.553938Z,fipe-hir,0.2.3,0,0,https://github.com/ds1sqe/fipe,The checked tree and its tables
+2026-12-15T14:45:38.025727Z,fipe-lex,0.2.3,0,0,https://github.com/ds1sqe/fipe,Lexical analysis of Fipe source
+2026-12-15T14:45:42.714091Z,fipe-value,0.2.3,0,0,https://github.com/ds1sqe/fipe,Runtime values and their metered type work
+2026-12-15T14:45:52.060202Z,confined_io,0.5.0-beta.2,0,0,https://github.com/rust-amplify/confined,"Byte-confined streaming I/O readers, writers, and bidirectional streams"
+2026-12-15T14:50:01.939028Z,bald-macho-incr-refs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T14:50:29.151436Z,fipe-mir,0.2.3,0,0,https://github.com/ds1sqe/fipe,Mid-level intermediate representation of program bodies
+2026-12-15T14:50:43.267704Z,crawlora-jobs,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-jobs,"Async Rust client for Crawlora's hosted Jobs API. Access job search, posting details and apply links across employer sites, public employment services, and job boards. Requires a Crawlora API key."
+2026-12-15T14:51:53.435578Z,topcoat-databuilder,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-databuilder,Generate repeatable datasets with typed columns and JSON export
+2026-12-15T14:51:55.381508Z,topcoat-query,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-query,Filter and sort local data with a visual query builder
+2026-12-15T14:51:57.474306Z,topcoat-inspector,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-inspector,"Browse nested JSON, search values and copy JSON Pointer paths"
+2026-12-15T14:52:05.68369Z,topcoat-markdown,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-markdown,Render Markdown with a generated outline and downloadable source
+2026-12-15T14:52:07.799499Z,topcoat-slides,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-slides,"Present slides with keyboard controls, speaker notes and fullscreen mode"
+2026-12-15T14:52:50.399993Z,qtcloud-docs-cli,0.1.0-alpha.2,0,0,https://github.com/quanttide/qtcloud-docs,量潮文档工程命令行工具
+2026-12-15T14:53:06.065263Z,utopia-lock,0.1.0,0,0,https://github.com/utopia-rs/lock,"Locks: Redis leases across hosts, in-process mutexes and semaphores, and file locks across processes."
+2026-12-15T14:53:34.831715Z,pacto-core,0.1.0,0,0,https://github.com/edinsonjohender/pacto-lang,"The Pacto language: parser, checker, IR, proof obligations and Rust generation. Pure: no I/O"
+2026-12-15T14:57:22.866302Z,xmpai-sdk,0.0.1,0,0,,XMP agent toolkit SDK for Rust. First release coming.
+2026-12-15T14:57:24.240096Z,xmpai,0.0.1,0,0,,XMP agent toolkit CLI (xmpai). First release coming.
+2026-12-15T14:57:25.151074Z,flambe-tui,0.1.0,0,0,https://github.com/BenLeadbetter/flambe,"Flambé's terminal frontend: ratatui components, each mounted on a reader of its props."
+2026-12-15T14:57:41.591016Z,gretui,0.2.0,0,0,https://github.com/hdmain/gretui,A lightweight Rust TUI framework with incremental ANSI rendering and bounded output for slow connections
+2026-12-15T14:59:38.858667Z,pacto,0.1.0,0,0,https://github.com/edinsonjohender/pacto-lang,"A specification language for code written by AI: you write the contract, a model writes the implementation, a verifier decides"
+2026-12-15T15:00:03.628403Z,topcoat-canvas,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-canvas,"Draw freehand paths and shapes with undo, redo and PNG export"
+2026-12-15T15:00:11.055221Z,bald-macho-link-image,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T15:00:29.54464Z,fipe-parse,0.2.3,0,0,https://github.com/ds1sqe/fipe,Parsing Fipe tokens into a syntax tree
+2026-12-15T15:02:18.383431Z,apimodels,0.1.0,0,0,https://github.com/apimodels/apimodels-rust,"Official Rust SDK for APIMODELS (apimodels.app): Kling 4.5 45s draft-to-1080p, HappyWan, Seedance 2.5, Nano Banana 3 8K RGBA/SVG, Unlimited OCR 2 & 190+ AI models"
+2026-12-15T15:03:25.875021Z,flambe,0.1.0,0,0,https://github.com/BenLeadbetter/flambe,Flambé: an interactive profiling workbench for macOS.
+2026-12-15T15:03:39.942984Z,utopia-clickhouse,0.1.0,0,0,https://github.com/appwrite/appwrite,"Async ClickHouse HTTP client for bulk inserts and reads, built on utopia-client, utopia-dsn, and utopia-query."
+2026-12-15T15:04:37.738393Z,a2ui-engine,0.1.0,0,0,https://pelladrin.com/as/a2ui-engine,"Sans-I/O Rust A2UI v1.0 (and v0.9/v0.8) state, validation, expression, RPC, and reactive PatchBatch engine"
+2026-12-15T15:04:43.863039Z,a2ui-wasm,0.1.0,0,0,https://pelladrin.com/as/a2ui-engine,Zero-glue WebAssembly binding for the a2ui-engine v1.0 reactive state & PatchBatch engine
+2026-12-15T15:10:07.067831Z,bald-macho-patch-saved,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T15:10:28.321399Z,ephtokens,0.1.0,0,0,,Local ephemeral token minter and loopback HTTP proxy backed by the OS Keychain
+2026-12-15T15:10:29.335822Z,fipe-codegen-core,0.2.3,0,0,https://github.com/ds1sqe/fipe,Operand layout shared by the Fipe code generators and native runtime
+2026-12-15T15:14:13.561934Z,utopia-feed,0.1.0,0,0,https://github.com/appwrite/appwrite,"CloudEvents v1.0 pull-based event feeds (http-feeds.org) over Redis Streams, memory, and HTTP, wire-compatible with utopia-php/feed."
+2026-12-15T15:14:23.860142Z,octofhir-hl7v2,0.1.0,0,0,https://github.com/octofhir/hl7v2,Independent HL7 v2 wire tooling for OctoFHIR
+2026-12-15T15:16:17.979938Z,termprims,0.1.0,0,0,https://github.com/3leaps/termprims,"Portable terminal byte-stream interpretation, paste policy checks, bounded output projection, and detached-session replay"
+2026-12-15T15:17:05.592228Z,hashtree-nvpn-exit,0.1.0,0,0,https://git.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/hashtree,"Userspace Nostr VPN paid exit client, Cashu Spilman channels, and IPv4/TCP/UDP/DNS stack over FIPS"
+2026-12-15T15:18:47.293661Z,rust-blocks-cli,0.1.0,0,0,https://github.com/joseph-ruskiewicz/rust-blocks,"Create Topcoat apps and install Rust Blocks components, templates and agent skills"
+2026-12-15T15:20:02.04228Z,bald-macho-rel-debug,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T15:20:30.174119Z,fipe-compile,0.2.3,0,0,https://github.com/ds1sqe/fipe,Compilation from the checked tree to MIR bodies
+2026-12-15T15:20:32.601235Z,formatjs_linter,0.1.0,0,0,https://github.com/formatjs/formatjs,Native Rust linter for FormatJS / react-intl built on OXC AST visitors
+2026-12-15T15:21:32.847482Z,babbel-wasm,0.4.0,0,0,https://github.com/clockworkengineer/babbel,"WebAssembly bindings and browser playground for Babbel polyglot serialization, JSONPath querying, diffing, patching, and schema validation"
