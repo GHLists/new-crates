@@ -8,99 +8,68 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 13:20 UTC
+## Latest list — 2026-12-15 14:18 UTC
 
-New crates published between 2026-12-15 12:21 UTC and 2026-12-15 13:20 UTC.
+New crates published between 2026-12-15 13:20 UTC and 2026-12-15 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T13-20-27-954667Z.csv)
+[Full CSV](data/new-crates-2026-12-15T14-18-53-318035Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 12:23:20 | [konomanoasa-tree-sitter-make](https://crates.io/crates/konomanoasa-tree-sitter-make) | 0.2.0 | 0 | Tree-sitter grammar for GNU make. |
-| 2026-12-15 12:23:31 | [syndicates](https://crates.io/crates/syndicates) | 0.5.0 | 0 | Zero-cost native desktop app studio for curating niche interests and publishing… |
-| 2026-12-15 12:23:43 | [asciify-cli](https://crates.io/crates/asciify-cli) | 0.1.1 | 0 | Render images and videos as ASCII art in the terminal |
-| 2026-12-15 12:26:37 | [model-diff](https://crates.io/crates/model-diff) | 0.14.0 | 0 | Matching and primitive delta between two code models, with normalised keys and… |
-| 2026-12-15 12:26:45 | [model-refactor-ops](https://crates.io/crates/model-refactor-ops) | 0.14.0 | 0 | Refactoring operators for code models: operator trait, catalogue with literatur… |
-| 2026-12-15 12:26:53 | [model-refactor](https://crates.io/crates/model-refactor) | 0.14.0 | 0 | Refactoring detection between two code models: operator catalogue, language pro… |
-| 2026-12-15 12:30:01 | [bald-pressure-stall](https://crates.io/crates/bald-pressure-stall) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 12:30:30 | [rwg-gfx](https://crates.io/crates/rwg-gfx) | 0.1.0 | 0 | Backend-agnostic 2D drawing surface for the rwg engine: the Canvas trait + a re… |
-| 2026-12-15 12:31:11 | [appforge-escpos](https://crates.io/crates/appforge-escpos) | 0.1.0 | 0 | Ergonomic ESC/POS receipt printing: automatic codepage switching for EU/Cyrilli… |
-| 2026-12-15 12:31:15 | [laravel-simplepay](https://crates.io/crates/laravel-simplepay) | 0.1.0 | 0 | OTP SimplePay v2 payments, signed IPN callbacks, refunds and two-step capture f… |
-| 2026-12-15 12:31:21 | [laravel-cib-payment](https://crates.io/crates/laravel-cib-payment) | 0.1.0 | 0 | CIB Bank PayNow Hosted Checkout and Mastercard Gateway REST payments for Rust a… |
-| 2026-12-15 12:31:26 | [laravel-kh-payment](https://crates.io/crates/laravel-kh-payment) | 0.1.0 | 0 | K&H Payment Gateway (K&H Pénzforgalmi Szolgáltató, khpos.hu eAPI v1.0) client f… |
-| 2026-12-15 12:31:33 | [laravel-hu-carriers](https://crates.io/crates/laravel-hu-carriers) | 0.1.0 | 0 | GLS Hungary (MyGLS), MPL (Magyar Posta), Foxpost and Packeta shipping clients f… |
-| 2026-12-15 12:31:36 | [topoqiwu](https://crates.io/crates/topoqiwu) | 0.0.1 | 0 | TopoQiwu — a self-hosted, relational-ontology programming language. Placeholder… |
-| 2026-12-15 12:31:56 | [owlpost](https://crates.io/crates/owlpost) | 0.3.1 | 0 | A post office for AI coding agents on one machine: a mailbox per agent, direct… |
-| 2026-12-15 12:33:49 | [gemini-live-sdk](https://crates.io/crates/gemini-live-sdk) | 0.1.0 | 0 | Async Rust client for the Gemini Live API (BidiGenerateContent) |
-| 2026-12-15 12:35:15 | [crawlora-flightaware](https://crates.io/crates/crawlora-flightaware) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted FlightAware API. Access flight tracking… |
-| 2026-12-15 12:35:23 | [tangled-lexicons](https://crates.io/crates/tangled-lexicons) | 0.0.1 | 0 | Rust types generated from the Tangled lexicons |
-| 2026-12-15 12:35:27 | [tangled-sdk](https://crates.io/crates/tangled-sdk) | 0.0.1 | 0 | Rust SDK for Tangled |
-| 2026-12-15 12:35:35 | [lazydeploy](https://crates.io/crates/lazydeploy) | 0.1.0 | 0 | Local-first deployment operations cockpit for Vercel, Render, Fly.io, and Railw… |
-| 2026-12-15 12:38:15 | [xlsx-intact](https://crates.io/crates/xlsx-intact) | 0.1.0 | 0 | Read, create and edit Excel .xlsx/.xlsm files without losing what you did not t… |
-| 2026-12-15 12:39:05 | [laravel-rust-glide-core](https://crates.io/crates/laravel-rust-glide-core) | 0.1.0 | 0 | Rust port of league/glide: framework-free HTTP image manipulation server, URL s… |
-| 2026-12-15 12:39:09 | [laravel-rust-glide](https://crates.io/crates/laravel-rust-glide) | 0.1.0 | 0 | Rust port of league/glide: on-the-fly HTTP image manipulation server with signe… |
-| 2026-12-15 12:39:51 | [rwg-image](https://crates.io/crates/rwg-image) | 0.1.0 | 0 | Raster image decode: bytes -> rwg-gfx::DecodedImage. WIC on Windows, ImageIO on… |
-| 2026-12-15 12:39:57 | [teeware-test-support](https://crates.io/crates/teeware-test-support) | 0.1.0 | 0 | Test support for teeware: a shell on a remote TEE over SSH, and fixtures record… |
-| 2026-12-15 12:39:58 | [teeware-tss-serde-derive](https://crates.io/crates/teeware-tss-serde-derive) | 0.1.0 | 0 | Derive macros for tss-serde |
-| 2026-12-15 12:40:00 | [teeware-dcap](https://crates.io/crates/teeware-dcap) | 0.1.0 | 0 | Verification of Intel TDX quotes (DCAP) against Intel's collateral |
-| 2026-12-15 12:40:01 | [teeware-tsm-configfs](https://crates.io/crates/teeware-tsm-configfs) | 0.1.0 | 0 | TDX quotes from the Linux kernel's configfs TSM interface |
-| 2026-12-15 12:40:01 | [bald-arm-exidx-relocatable](https://crates.io/crates/bald-arm-exidx-relocatable) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 12:40:01 | [teeware-tss-serde](https://crates.io/crates/teeware-tss-serde) | 0.1.0 | 0 | Serialization of TPM 2.0 structures |
-| 2026-12-15 12:41:09 | [ml-regression](https://crates.io/crates/ml-regression) | 1.2.2 | 0 | Linear regression with one or several inputs, trained with gradient descent, wi… |
-| 2026-12-15 12:43:16 | [send-rs](https://crates.io/crates/send-rs) | 0.13.0 | 0 | A TUI client for WhatsApp and Telegram in one interface |
-| 2026-12-15 12:44:38 | [teeware-pcs-client](https://crates.io/crates/teeware-pcs-client) | 0.1.0 | 0 | Client for Intel's Provisioning Certification Service: the collateral TDX quote… |
-| 2026-12-15 12:46:47 | [mem-materia-core](https://crates.io/crates/mem-materia-core) | 0.1.1 | 0 | Portable byte ownership, buffer ranges, and bounded segmented chains. |
-| 2026-12-15 12:46:50 | [mem-materia-platform](https://crates.io/crates/mem-materia-platform) | 0.1.1 | 0 | Portable contracts and hardware capabilities for initialized aligned storage. |
-| 2026-12-15 12:46:55 | [mem-materia-backend-native](https://crates.io/crates/mem-materia-backend-native) | 0.1.1 | 0 | Native aligned allocations, bounded slab pools and explicit storage reclamation. |
-| 2026-12-15 12:46:59 | [mem-materia](https://crates.io/crates/mem-materia) | 0.1.1 | 0 | Ownership-first memory primitives and optional native storage providers. |
-| 2026-12-15 12:49:56 | [rwg-js-compiler](https://crates.io/crates/rwg-js-compiler) | 0.1.0 | 0 | Build-time JS and JSX compiler for rwg's QuickJS. |
-| 2026-12-15 12:50:47 | [lunarbase-v2-math](https://crates.io/crates/lunarbase-v2-math) | 0.1.0 | 0 | Off-chain CASH/BASE lane quotes and settlement arithmetic |
-| 2026-12-15 12:51:17 | [openapp-taffy](https://crates.io/crates/openapp-taffy) | 0.14.0 | 0 | OpenApp's copy of taffy 0.14.0 with smaller recursive layout frames (OPENAPP_PA… |
-| 2026-12-15 12:51:20 | [openapp-test-worker](https://crates.io/crates/openapp-test-worker) | 0.2.5 | 0 | One std-only worker for thread-affine OpenApp tests (the engine of the umbrella… |
-| 2026-12-15 12:51:23 | [openapp-trace](https://crates.io/crates/openapp-trace) | 0.2.5 | 0 | OpenApp's span, event and subscriber tracing core; its one dependency is `log`,… |
-| 2026-12-15 12:51:27 | [openapp-winit](https://crates.io/crates/openapp-winit) | 0.30.13 | 0 | OpenApp's copy of winit 0.30.13 with a Windows IME cursor fix (OPENAPP_PATCH.md) |
-| 2026-12-15 12:51:52 | [bald-elf-driver-inputs](https://crates.io/crates/bald-elf-driver-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 12:52:13 | [babelea](https://crates.io/crates/babelea) | 0.1.0 | 0 | A deterministic token-space knowledge layer one level above RAG: write-time ato… |
-| 2026-12-15 12:53:46 | [turbomcp-ext-apps](https://crates.io/crates/turbomcp-ext-apps) | 4.0.0-rc.1 | 0 | TurboMCP v4 MCP Apps extension (io.modelcontextprotocol/ui). |
-| 2026-12-15 12:53:47 | [turbomcp-ext-events](https://crates.io/crates/turbomcp-ext-events) | 4.0.0-rc.1 | 0 | TurboMCP v4 Events extension (io.modelcontextprotocol/events). |
-| 2026-12-15 12:53:47 | [turbomcp-ext-skills](https://crates.io/crates/turbomcp-ext-skills) | 4.0.0-rc.1 | 0 | TurboMCP v4 Skills extension (io.modelcontextprotocol/skills). |
-| 2026-12-15 12:54:53 | [wasmnest-app-update](https://crates.io/crates/wasmnest-app-update) | 0.3.0 | 0 | WasmNest 应用更新判定的共享纯逻辑：更新源自证 / GitHub Release 挑选 / 元数据校验 / 下载参数自证（零内部依赖，错误类型归本域） |
-| 2026-12-15 12:57:07 | [otf-2d-engine-draw](https://crates.io/crates/otf-2d-engine-draw) | 0.2.0 | 0 | A stateless drawing API for the 2D-Engine vector graphics engine: drawing steps… |
-| 2026-12-15 12:57:27 | [openapp-civil](https://crates.io/crates/openapp-civil) | 0.2.5 | 0 | The civil date/time family (CalendarDate, Time, DateTime, Weekday) and its one… |
-| 2026-12-15 12:57:28 | [otf-2d-engine-raster](https://crates.io/crates/otf-2d-engine-raster) | 0.2.0 | 0 | Flatten, bin, strip and fine-raster stages for the 2D-Engine vector graphics en… |
-| 2026-12-15 12:57:32 | [wasmnest-relay](https://crates.io/crates/wasmnest-relay) | 0.3.0 | 0 | WasmNest 中继节点：libp2p Circuit Relay v2 服务端（配额 / 指标 / 一键配置 / 一键运行），独立 Linux 守护进程；… |
-| 2026-12-15 12:57:33 | [otf-2d-engine-cache](https://crates.io/crates/otf-2d-engine-cache) | 0.2.0 | 0 | Damage tracking, tile cache and glyph cache for the 2D-Engine vector graphics e… |
-| 2026-12-15 12:57:38 | [otf-2d-engine-cpu](https://crates.io/crates/otf-2d-engine-cpu) | 0.2.0 | 0 | CPU raster backend for the 2D-Engine vector graphics engine. |
-| 2026-12-15 12:58:08 | [wasmnest-base](https://crates.io/crates/wasmnest-base) | 0.3.0 | 0 | WasmNest 共享基础层：错误信封/常量/错误边界/系统信息 DTO/网络配置形状/连接身份/流量过滤责任链/指标形状/服务器状态形状/端口 traits… |
-| 2026-12-15 12:58:24 | [teeware-tss-client](https://crates.io/crates/teeware-tss-client) | 0.1.0 | 0 | TPM 2.0 client: commands, quotes and attestation over a device, TCP or SSH |
-| 2026-12-15 12:59:30 | [rwg-js-macros](https://crates.io/crates/rwg-js-macros) | 0.1.0 | 0 | Compile-time JavaScript inclusion for rwg. |
-| 2026-12-15 13:00:09 | [bald-elf-gc-backrefs](https://crates.io/crates/bald-elf-gc-backrefs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 13:01:30 | [wasmnest-server-link-crypto](https://crates.io/crates/wasmnest-server-link-crypto) | 0.3.0 | 0 | WasmNest 链路加密域：协议字节面（HTTP 信封 / WS 握手 IKM / 二进制帧，内嵌 proto 模块）+ 宿主侧应用策略（off / pre… |
-| 2026-12-15 13:01:35 | [ltr8-unicode-units](https://crates.io/crates/ltr8-unicode-units) | 1.0.0 | 0 | Unicode's units for Rust: count and judge text in code points, UTF-8 octets and… |
-| 2026-12-15 13:01:36 | [wxr](https://crates.io/crates/wxr) | 0.1.0 | 0 | An XR core: what a session is, and nothing about who provides one. |
-| 2026-12-15 13:01:59 | [wasmnest-host-sqlite](https://crates.io/crates/wasmnest-host-sqlite) | 0.3.0 | 0 | WasmNest 主库 / 插件私有库的唯一 SQLite 实现：连接加固 + schema.sql 单一真源 + 幂等迁移（双端宿主共用） |
-| 2026-12-15 13:02:29 | [wasmnest-plugin-archive](https://crates.io/crates/wasmnest-plugin-archive) | 0.3.0 | 0 | WasmNest 插件安装包读取与展开的唯一共享实现：zip 格式安全、条目/体积上限与显性错误（双端宿主共用） |
-| 2026-12-15 13:04:43 | [twinr](https://crates.io/crates/twinr) | 0.1.1 | 0 | An HTTP client for scraping whose TLS, HTTP/2 and HTTP/1.1 bytes match a real b… |
-| 2026-12-15 13:04:46 | [teeware-tss-client-gcp](https://crates.io/crates/teeware-tss-client-gcp) | 0.1.0 | 0 | Google Compute Engine's vTPM for tss-client: its attestation key and certificate |
-| 2026-12-15 13:05:00 | [crawlora-christies](https://crates.io/crates/crawlora-christies) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Christie’s API. Access auction calendar… |
-| 2026-12-15 13:07:30 | [openapp-i18n-macros](https://crates.io/crates/openapp-i18n-macros) | 0.2.5 | 0 | The compile-time-validated `tr!` translation macro for openapp-i18n. Internal t… |
-| 2026-12-15 13:08:07 | [quanttide-course](https://crates.io/crates/quanttide-course) | 0.1.0-alpha.2 | 0 | 课程研发领域 Rust 语言工具包 |
-| 2026-12-15 13:08:16 | [tinim-paint](https://crates.io/crates/tinim-paint) | 0.1.0-alpha.1 | 0 | Backend-agnostic paint list and tessellation for tinim-gui |
-| 2026-12-15 13:08:18 | [tinim-text](https://crates.io/crates/tinim-text) | 0.1.0-alpha.1 | 0 | Text shaping, layout and glyph rasterization for tinim-gui |
-| 2026-12-15 13:08:21 | [tinim-paint-text](https://crates.io/crates/tinim-paint-text) | 0.1.0-alpha.1 | 0 | Glyph atlas and mesh generation for tinim-text on top of tinim-paint |
-| 2026-12-15 13:08:25 | [tinim-gui](https://crates.io/crates/tinim-gui) | 0.1.0-alpha.1 | 0 | Immediate-mode GUI on top of tinim-paint, tinim-text and tinim-paint-text |
-| 2026-12-15 13:08:27 | [tinim-wgpu](https://crates.io/crates/tinim-wgpu) | 0.1.0-alpha.1 | 0 | wgpu renderer for tinim-gui paint data |
-| 2026-12-15 13:08:59 | [rikaigloss](https://crates.io/crates/rikaigloss) | 0.1.12 | 0 | Glossary converter |
-| 2026-12-15 13:09:12 | [rwg-layout](https://crates.io/crates/rwg-layout) | 0.1.0 | 0 | Layout for the rwg engine: taffy adapter for block/flex/grid over the DOM box t… |
-| 2026-12-15 13:10:08 | [bald-elf-link-options](https://crates.io/crates/bald-elf-link-options) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 13:13:42 | [pmoctl](https://crates.io/crates/pmoctl) | 0.1.0 | 0 | Command-line control for PMO keyboards running PMOHUB firmware |
-| 2026-12-15 13:16:49 | [tree-sitter-blood](https://crates.io/crates/tree-sitter-blood) | 0.0.1-alpha.0 | 0 | Tree-sitter grammar for Blood |
-| 2026-12-15 13:17:00 | [laravel-rust-feed-parser-core](https://crates.io/crates/laravel-rust-feed-parser-core) | 0.1.0 | 0 | Rust port of simplepie/simplepie: framework-free fault-tolerant RSS and Atom fe… |
-| 2026-12-15 13:17:04 | [laravel-rust-feed-parser](https://crates.io/crates/laravel-rust-feed-parser) | 0.1.0 | 0 | Rust port of simplepie/simplepie: fault-tolerant RSS and Atom feed parser with… |
-| 2026-12-15 13:17:29 | [openapp-notify-debouncer-full](https://crates.io/crates/openapp-notify-debouncer-full) | 0.7.0 | 0 | OpenApp's copy of notify-debouncer-full 0.7.0, built on openapp-notify (OPENAPP… |
-| 2026-12-15 13:19:25 | [wxr-render](https://crates.io/crates/wxr-render) | 0.1.0 | 0 | The renderer: what happens between a session's frame and a picture. |
-| 2026-12-15 13:20:09 | [rwg-paint](https://crates.io/crates/rwg-paint) | 0.1.0 | 0 | Backend-agnostic box painting for the rwg engine: (computed style + layout) ->… |
-| 2026-12-15 13:20:10 | [bald-elf-replace-demand](https://crates.io/crates/bald-elf-replace-demand) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 13:20:52 | [wxr-openxr](https://crates.io/crates/wxr-openxr) | 0.1.0 | 0 | An OpenXR backend for wxr, rendering with wgpu. |
+| 2026-12-15 13:22:38 | [wxr-webxr](https://crates.io/crates/wxr-webxr) | 0.1.1 | 0 | A WebXR backend for wxr, for the browser. |
+| 2026-12-15 13:23:38 | [tinim-winit](https://crates.io/crates/tinim-winit) | 0.1.0-alpha.1 | 0 | winit input, output and clipboard integration for tinim-gui |
+| 2026-12-15 13:27:28 | [openapp-skia-wgpu](https://crates.io/crates/openapp-skia-wgpu) | 0.158.0 | 0 | OpenApp's copy of rust-skia 0.158 (skia-wgpu), carrying OpenApp's Skia patches;… |
+| 2026-12-15 13:29:52 | [rwg-script](https://crates.io/crates/rwg-script) | 0.1.0 | 0 | QuickJS scripting for the rwg engine (rquickjs). Host-agnostic: DOM access via… |
+| 2026-12-15 13:30:02 | [bald-elf-replace-drops](https://crates.io/crates/bald-elf-replace-drops) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 13:31:49 | [bitrouter-cli](https://crates.io/crates/bitrouter-cli) | 1.0.0-beta.4 | 0 | Composable native gateway API commands for Rust CLI hosts |
+| 2026-12-15 13:31:57 | [declarative_gl](https://crates.io/crates/declarative_gl) | 0.1.0 | 0 | Manage the OpenGL state machine cleanly via intermediate structures |
+| 2026-12-15 13:33:47 | [laravel-rust-openapi-validator-core](https://crates.io/crates/laravel-rust-openapi-validator-core) | 0.1.0 | 0 | Rust port of league/openapi-psr7-validator: framework-free OpenAPI 3.0 and 3.1… |
+| 2026-12-15 13:33:52 | [laravel-rust-openapi-validator](https://crates.io/crates/laravel-rust-openapi-validator) | 0.1.0 | 0 | Rust port of league/openapi-psr7-validator: OpenAPI 3.0 and 3.1 HTTP request an… |
+| 2026-12-15 13:35:07 | [crawlora-coinmarketcap](https://crates.io/crates/crawlora-coinmarketcap) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted CoinMarketCap API. Access cryptocurrenc… |
+| 2026-12-15 13:37:29 | [openapp-async](https://crates.io/crates/openapp-async) | 0.2.5 | 0 | Async runtime seam for OpenApp: the UI-thread executor bridge and spawner adapt… |
+| 2026-12-15 13:37:55 | [blood-language-server](https://crates.io/crates/blood-language-server) | 0.0.1 | 0 | Language server for Blood |
+| 2026-12-15 13:39:29 | [rwg-engine](https://crates.io/crates/rwg-engine) | 0.1.0 | 0 | The rwg engine core: Document (DOM + style + layout + paint), the frame pump, a… |
+| 2026-12-15 13:40:01 | [bald-elf-replace-loads](https://crates.io/crates/bald-elf-replace-loads) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 13:40:07 | [laravel-rust-chunk-upload-core](https://crates.io/crates/laravel-rust-chunk-upload-core) | 0.1.0 | 0 | Rust port of pion/laravel-chunk-upload: framework-free core for resumable and p… |
+| 2026-12-15 13:40:11 | [laravel-rust-chunk-upload](https://crates.io/crates/laravel-rust-chunk-upload) | 0.1.0 | 0 | Rust port of pion/laravel-chunk-upload: resumable and parallel chunked file upl… |
+| 2026-12-15 13:41:21 | [zenraw-parse](https://crates.io/crates/zenraw-parse) | 0.4.0 | 0 | Pure-Rust camera RAW and DNG container, metadata, and bitstream decoder |
+| 2026-12-15 13:41:23 | [zenraw-cameras](https://crates.io/crates/zenraw-cameras) | 0.4.0 | 0 | Camera metadata registry trait, empirical sensor geometry facts, and Adobe DCP… |
+| 2026-12-15 13:41:23 | [zenraw-develop](https://crates.io/crates/zenraw-develop) | 0.4.0 | 0 | Pure-Rust RAW image development pipeline (DNG opcodes, RCD/MLRI demosaic, DNG 1… |
+| 2026-12-15 13:43:35 | [ironside-kernel](https://crates.io/crates/ironside-kernel) | 0.4.0 | 0 | Sans-I/O headless deterministic Agent Kernel for Ironside (semantic tree, actio… |
+| 2026-12-15 13:43:37 | [ironside-protocol](https://crates.io/crates/ironside-protocol) | 0.4.0 | 0 | External protocol adapters for Ironside (JSON Schema Draft 2020-12, JSON-RPC 2.… |
+| 2026-12-15 13:43:56 | [g3-telemetry](https://crates.io/crates/g3-telemetry) | 0.1.0 | 0 | Privacy-safe server telemetry for g3 apps: fixed-shape JSON events, request out… |
+| 2026-12-15 13:49:33 | [rwg-text](https://crates.io/crates/rwg-text) | 0.1.0 | 0 | Text measurement & layout for the rwg engine. Windows backend: DirectWrite (sha… |
+| 2026-12-15 13:49:54 | [crawlora-flightradar24](https://crates.io/crates/crawlora-flightradar24) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Flightradar24 API. Access flight search… |
+| 2026-12-15 13:50:07 | [bald-elf-replace-moves](https://crates.io/crates/bald-elf-replace-moves) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 13:54:11 | [doxite](https://crates.io/crates/doxite) | 0.1.0 | 0 | Static releases page generator for documentation and coverage reports. Unaffili… |
+| 2026-12-15 13:57:49 | [stateset-icp-client](https://crates.io/crates/stateset-icp-client) | 2.6.0 | 0 | Rust SDK for the Intelligent Commerce Protocol (ICP-1.0). Mirrors the API surfa… |
+| 2026-12-15 13:59:16 | [rwg-mac](https://crates.io/crates/rwg-mac) | 0.1.0 | 0 | macOS host for the rwg engine: an AppKit window that renders a Document with Co… |
+| 2026-12-15 14:00:10 | [bald-elf-replace-needed](https://crates.io/crates/bald-elf-replace-needed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 14:00:14 | [alpukatmentega-laravel](https://crates.io/crates/alpukatmentega-laravel) | 0.1.0 | 0 | Generic place/location master data for Laravel for Rust. |
+| 2026-12-15 14:00:17 | [laravel-rust-multi-tenant](https://crates.io/crates/laravel-rust-multi-tenant) | 0.1.0 | 0 | Tenants for Laravel for Rust applications: one PostgreSQL database per tenant,… |
+| 2026-12-15 14:02:06 | [axp-cu-plugin-browser](https://crates.io/crates/axp-cu-plugin-browser) | 0.3.0 | 0 | Optional Chrome DevTools Protocol (CDP) browser automation plugin for axp-cu |
+| 2026-12-15 14:04:52 | [stateset-saga](https://crates.io/crates/stateset-saga) | 2.6.0 | 0 | Persisted saga coordinator for StateSet iCommerce multi-step orchestrations (Po… |
+| 2026-12-15 14:04:53 | [crawlora-dexscreener](https://crates.io/crates/crawlora-dexscreener) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted DEX Screener API. Access decentralized… |
+| 2026-12-15 14:09:21 | [utopia-async-macros](https://crates.io/crates/utopia-async-macros) | 0.1.0 | 0 | The #[utopia_async::main] and #[utopia_async::test] attributes: run an async fu… |
+| 2026-12-15 14:09:25 | [utopia-async](https://crates.io/crates/utopia-async) | 0.1.0 | 0 | Promises, timers and parallel work on an async engine behind one adapter (Tokio… |
+| 2026-12-15 14:09:30 | [utopia-client](https://crates.io/crates/utopia-client) | 0.1.0 | 0 | An async HTTP client over hyper and utopia-async with SSRF destination enforcem… |
+| 2026-12-15 14:09:35 | [utopia-telemetry](https://crates.io/crates/utopia-telemetry) | 0.1.0 | 0 | Metrics instruments (counters, histograms, gauges, observable gauges) over plug… |
+| 2026-12-15 14:09:36 | [rwg-win](https://crates.io/crates/rwg-win) | 0.1.0 | 0 | Windows host for the rwg engine: Win32 window + Direct2D/DirectWrite renderer +… |
+| 2026-12-15 14:09:40 | [utopia-geo](https://crates.io/crates/utopia-geo) | 0.1.0 | 0 | IP geolocation: the country and continent of an address from an embedded DB-IP… |
+| 2026-12-15 14:10:14 | [bald-elf-replace-properties](https://crates.io/crates/bald-elf-replace-properties) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 14:10:19 | [utopia-config-derive](https://crates.io/crates/utopia-config-derive) | 0.1.0 | 0 | #[derive(Config)] for utopia-config, which re-exports it. |
+| 2026-12-15 14:12:17 | [river-uiuatile](https://crates.io/crates/river-uiuatile) | 0.3.0 | 0 | Write your own river layout generator using uiua |
+| 2026-12-15 14:14:22 | [lsf-core](https://crates.io/crates/lsf-core) | 0.4.0 | 0 | The store data of a local Shopify store, and what a storefront and an app share… |
+| 2026-12-15 14:14:23 | [lsf-liquid](https://crates.io/crates/lsf-liquid) | 0.4.0 | 0 | A Liquid template engine that mirrors the semantics of Shopify's reference impl… |
+| 2026-12-15 14:14:26 | [lsf-admin](https://crates.io/crates/lsf-admin) | 0.4.0 | 0 | Local Shopify GraphQL Admin API, OAuth, webhooks, and store sync built on lsf-c… |
+| 2026-12-15 14:14:27 | [lsf-theme](https://crates.io/crates/lsf-theme) | 0.4.0 | 0 | Renders Shopify themes locally from lsf-core's store data: theme loading, Shopi… |
+| 2026-12-15 14:14:57 | [flambe-flat](https://crates.io/crates/flambe-flat) | 0.1.0 | 0 | Flambé's flat maps and sets: sorted contiguous storage, searched by binary sear… |
+| 2026-12-15 14:14:57 | [flambe-walk](https://crates.io/crates/flambe-walk) | 0.1.0 | 0 | Flambé's probe stack walk, as assembly the host copies into the target. |
+| 2026-12-15 14:14:59 | [flambe-acquisition](https://crates.io/crates/flambe-acquisition) | 0.1.0 | 0 | Flambé's acquisition layer: the Backend trait, the capture model, symbolication. |
+| 2026-12-15 14:15:02 | [flambe-app](https://crates.io/crates/flambe-app) | 0.1.0 | 0 | Flambé's application model: the uniflow store, its actions, and acquisition dri… |
+| 2026-12-15 14:15:04 | [flambe-remote](https://crates.io/crates/flambe-remote) | 0.1.0 | 0 | Remote control of a running Flambé: intents in, the model and screen text out,… |
+| 2026-12-15 14:16:36 | [phoenixreplacer](https://crates.io/crates/phoenixreplacer) | 3.0.0 | 0 | File format aware, regex and multiline replace |
 
 ## Data source
 
