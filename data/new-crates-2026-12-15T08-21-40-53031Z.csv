@@ -1,0 +1,103 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T07:20:44.400231Z,kirigami-lsp,0.1.0,0,0,https://github.com/nimble-123/kirigami,The language server of the kirigami linter for ABAP and the CDS family
+2026-12-15T07:20:56.877727Z,aprender-scene-ir,0.76.2,0,0,https://github.com/paiml/aprender,"no_std + alloc Scene IR (libm is the only dependency), AprScene trait, Sovereign Visual Design System OKLab LUTs, OKLCh gamut bisection, and broadcast-safe QA primitives"
+2026-12-15T07:21:05.398531Z,aeon-brochure,0.2.0,0,0,https://github.com/genericcpu/aeon-ui,"Editorial print brochure generator for Aeon UI (HTML, PDF, PNG) using aeon-core tokens/specs and aeon-ui CSS"
+2026-12-15T07:21:46.485046Z,laravel-rust-expression-language-core,0.1.1,0,0,https://github.com/bowerbird-si/laravel-rust-expression-language,"Rust port of symfony/expression-language: framework-free lexer, parser, AST, linter, and bounded evaluator. Community package, not affiliated with Laravel."
+2026-12-15T07:21:47.174744Z,geas,0.0.1,0,0,,"Train and serve robot models (RL policies, VLAs) on one or many Macs. Placeholder for the upcoming Geas project."
+2026-12-15T07:21:50.920268Z,laravel-rust-expression-language,0.1.1,0,0,https://github.com/bowerbird-si/laravel-rust-expression-language,"Rust port of symfony/expression-language: parse, lint and evaluate expressions with bounded execution. Community package, not affiliated with Laravel."
+2026-12-15T07:21:57.356373Z,geas-core,0.0.1,0,0,,"Core library of Geas: robots, tasks, physics environments and checkpoints. Placeholder."
+2026-12-15T07:22:07.858287Z,geas-cli,0.0.1,0,0,,"The geas command-line tool: train, evaluate, export and serve robot models. Placeholder."
+2026-12-15T07:22:17.580792Z,geas-mlx,0.0.1,0,0,,Apple Silicon (MLX) training and inference backend for Geas. Placeholder.
+2026-12-15T07:24:10.807129Z,aprender-bio,0.76.2,0,0,https://github.com/paiml/aprender,"Bioinformatics formats and sequence kernels for aprender (first-party, no C dependency)"
+2026-12-15T07:24:32.047941Z,aprender-simbake,0.76.2,0,0,https://github.com/paiml/aprender,"SIMBAKE base layer (org.paiml.project): FCPXML writer and reader, OPBD1 base digest, blob generator for public fixtures. Native-only."
+2026-12-15T07:25:28.686637Z,karhutla-spread,0.5.0,0,0,https://github.com/kunci115/karhutla,Next-day hotspot spread learned from satellite detections
+2026-12-15T07:26:19.211256Z,geopkg,0.0.1,0,0,https://github.com/hupe1980/geopkg,"GeoPackage in pure Rust: read, write, validate, and sync changesets that geodiff and QGIS understand, without SQLite's C code"
+2026-12-15T07:26:40.233014Z,aprender-pv-grade,0.76.2,0,0,https://github.com/paiml/aprender,"Contract-enforced lab grading shapes, fixtures, and verdict judge for provable-contracts"
+2026-12-15T07:26:53.2555Z,fixt11,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIXT 1.1 session messages and standard header, generated at build time"
+2026-12-15T07:26:55.026738Z,crawlora-tcgplayer,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-tcgplayer,"Async Rust client for Crawlora's hosted TCGplayer API. Access trading-card search, sets, listings, price guides, price history, and sales. Requires a Crawlora API key."
+2026-12-15T07:26:55.641817Z,aprender-train-protocol,0.76.2,0,0,https://github.com/paiml/aprender,"Typed training protocol, cache-padded event payloads, and recipe contract schema constants"
+2026-12-15T07:27:43.537421Z,downbeat-client,0.1.0,0,0,https://github.com/saanuregh/downbeat,"Call a downbeat server's RPC from a Rust service: start tasks and read runs, without the engine."
+2026-12-15T07:27:44.038847Z,downbeat-macros,0.1.0,0,0,https://github.com/saanuregh/downbeat,The #[task] and #[derive(TaskData)] macros for downbeat.
+2026-12-15T07:27:46.041278Z,downbeat,0.1.0,0,0,https://github.com/saanuregh/downbeat,"Schedule, chain, retry and observe tasks written as typed Rust functions, with Postgres as the only dependency."
+2026-12-15T07:28:45.59846Z,onchain-qa-core,0.1.0,0,0,https://github.com/Jest-Test-Team/onchain-qa,"Test inputs and checks for QA of blockchain tracing and KYT tools: TRON address validation, edge-case generation, ledger balance reconstruction."
+2026-12-15T07:28:47.210313Z,onchain-qa,0.1.0,0,0,https://github.com/Jest-Test-Team/onchain-qa,"CLI for QA of blockchain tracing and KYT tools: TRON address edge cases, ledger balance checks, a KYT test oracle."
+2026-12-15T07:29:07.729413Z,crawlora-pinedrama,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-pinedrama,"Async Rust client for Crawlora's hosted PineDrama API. Access short-drama browsing, filters, recent releases, title details, and scenes. Requires a Crawlora API key."
+2026-12-15T07:29:39.960338Z,axp-cu-windows,0.1.0,0,0,https://github.com/ml-rust/axp-cu,Native Windows desktop backend for AXP computer-use
+2026-12-15T07:30:06.448253Z,bald-macho-exports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T07:30:31.82578Z,crawlora-fanaticscollect,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-fanaticscollect,"Async Rust client for Crawlora's hosted Fanatics Collect API. Access collectible auctions and listings, sold items, and Instant Rips packs and releases. Requires a Crawlora API key."
+2026-12-15T07:30:35.604013Z,crawlora-vk,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-vk,"Async Rust client for Crawlora's hosted VK API. Access public groups, profiles, clips, photos, music, podcasts, and marketplace data. Requires a Crawlora API key."
+2026-12-15T07:30:45.977098Z,kirigami-mcp,0.1.0,0,0,https://github.com/nimble-123/kirigami,"The MCP server of the kirigami linter for ABAP and the CDS family, for AI agents"
+2026-12-15T07:31:37.230256Z,crawlora-alt,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-alt,"Async Rust client for Crawlora's hosted Alt API. Access trading card and auction search, listings, sales history, market trends, and top movers. Requires a Crawlora API key."
+2026-12-15T07:31:42.419064Z,crawlora-limitless,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-limitless,"Async Rust client for Crawlora's hosted Limitless TCG API. Access trading-card catalogues, decklists, metagame data, tournament schedules, standings, and statistics. Requires a Crawlora API key."
+2026-12-15T07:33:08.515191Z,phoenixcurl-types,0.0.1,0,0,https://github.com/tidesift/phoenixcurl,Pure no_std wire data models and serde codecs for Phoenix Perpetuals
+2026-12-15T07:33:10.66463Z,phoenixcurl-proto,0.0.1,0,0,https://github.com/tidesift/phoenixcurl,Transport-blind Sans-I/O protocol layer for Phoenix Perpetuals
+2026-12-15T07:33:13.628632Z,phoenixcurl,0.0.1,0,0,https://github.com/tidesift/phoenixcurl,Sans-I/O Rust client family for Phoenix Perpetuals
+2026-12-15T07:33:24.237386Z,seam-mcp-core,0.1.0,0,0,,"Normalized contract IR, tree-sitter extractors, SQLite graph cache, and seam diff engine for seam-mcp"
+2026-12-15T07:33:52.828363Z,astercurl-types,0.0.1,0,0,https://github.com/tidesift/astercurl,Pure no_std wire data models and serde codecs for AsterDEX V3
+2026-12-15T07:33:56.030371Z,astercurl-proto,0.0.1,0,0,https://github.com/tidesift/astercurl,Transport-blind Sans-I/O protocol layer for AsterDEX V3
+2026-12-15T07:33:59.625002Z,seam-mcp,0.1.1,0,0,,Single-binary MCP server + Claude Code plugin detecting cross-boundary wire-contract drift
+2026-12-15T07:34:30.654094Z,laravel-rust-crawler-detect-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-crawler-detect,"Rust port of jaybizzle/crawler-detect: framework-free core for detecting bots, crawlers and spiders from User-Agent and HTTP headers. Community package, not affiliated with Laravel."
+2026-12-15T07:34:35.951763Z,laravel-rust-crawler-detect,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-crawler-detect,"Rust port of jaybizzle/crawler-detect: detect bots, crawlers and spiders from User-Agent and related HTTP headers. Community package, not affiliated with Laravel."
+2026-12-15T07:35:38.519508Z,karhutla-report,0.5.0,0,0,https://github.com/kunci115/karhutla,"Fire history and return periods for one area, as one JSON report"
+2026-12-15T07:37:02.077673Z,fix50,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX50 application messages on the FIXT 1.1 transport, generated at build time"
+2026-12-15T07:37:35.529994Z,crawlora-playstation,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-playstation,"Async Rust client for Crawlora's hosted PlayStation API. Access PlayStation Store search, categories, latest releases, deals, products, and concept reviews. Requires a Crawlora API key."
+2026-12-15T07:38:27.717325Z,axp-cu,0.1.0,0,0,https://github.com/ml-rust/axp-cu,Hybrid computer-use engine built on the Agent Execution Protocol (AXP)
+2026-12-15T07:40:01.434874Z,bald-macho-finish-dyld,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T07:42:25.902144Z,abap-kirigami,0.1.0,0,0,https://github.com/nimble-123/kirigami,"kirigami: a fast linter for ABAP and the CDS family, in the spirit of abaplint"
+2026-12-15T07:45:54.169539Z,karhutla-wasm,0.5.0,0,0,https://github.com/kunci115/karhutla,"The karhutla area report for the browser, as WebAssembly"
+2026-12-15T07:46:02.922157Z,laravel-rust-uri-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-uri,"Rust port of league/uri: RFC 3986/3987 URI parsing, normalisation, resolution, data/file URIs, and RFC 6570 URI templates (framework-free core). Community package, not affiliated with Laravel."
+2026-12-15T07:46:06.494453Z,laravel-rust-uri,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-uri,"Rust port of league/uri: RFC 3986/3987 URI parsing, normalisation, resolution, data/file URIs, and RFC 6570 URI templates. Community package, not affiliated with Laravel."
+2026-12-15T07:46:22.973613Z,wavey-needletail,0.2.0,0,0,https://github.com/wavey-ai/needletail,Product-level orchestration for the Needletail realtime media constellation
+2026-12-15T07:46:28.51589Z,soundkit-image-ops,0.14.0,0,0,https://github.com/wavey-ai/soundkit,"Pure-Rust image processing pipeline, linear-light print/dither FX, and OKLab perceptual palette extraction."
+2026-12-15T07:46:33.348452Z,soundkit-tiff-palette,0.14.0,0,0,https://github.com/wavey-ai/soundkit,Pure-Rust first-page indexed TIFF decoder and premultiplied-to-straight alpha converter.
+2026-12-15T07:46:36.23864Z,gis-ops,0.1.0,0,0,https://github.com/wavey-ai/gis,Pure-Rust GeoJSON/WKT geometry and WGS84 geodesic operations engine
+2026-12-15T07:46:39.028868Z,gis-proj,0.1.0,0,0,https://github.com/wavey-ai/gis,"Pure-Rust geospatial coordinate reference systems and projections (WGS84, Web Mercator, UTM, Albers Equal Area, Lambert Conformal Conic, XYZ/Quadkey tiles)"
+2026-12-15T07:47:03.556391Z,fix50sp1,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX50SP1 application messages on the FIXT 1.1 transport, generated at build time"
+2026-12-15T07:47:29.689625Z,crawlora-snkrdunk,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-snkrdunk,"Async Rust client for Crawlora's hosted SNKRDUNK API. Access sneakers and trading cards, active and used listings, pricing charts, and sales history. Requires a Crawlora API key."
+2026-12-15T07:48:14.530197Z,laravel-rust-slugify-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-slugify,"Rust port of cocur/slugify: framework-free multilingual URL slug generator with language rulesets and custom rules. Community package, not affiliated with Laravel."
+2026-12-15T07:48:30.77349Z,axp-cu-server,0.1.0,0,0,https://github.com/ml-rust/axp-cu,AXP computer-use bridge server for desktop and OSWorld environments
+2026-12-15T07:48:55.835851Z,xynthex-rs,0.1.0,0,0,https://github.com/quantstratum/xynthex-rs,"Official pure-Rust client library for the Xynthex exchange (REST, WebSocket, FIX 4.4, SBE Order Entry, and SBE Market Data)"
+2026-12-15T07:50:11.053089Z,bald-macho-finish-relocate,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T07:52:13.882918Z,laravel-rust-slugify,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-slugify,"Rust port of cocur/slugify: multilingual URL slug generator with language rulesets and custom rules. Community package, not affiliated with Laravel."
+2026-12-15T07:53:37.399509Z,av-web-service-core,0.2.0,0,0,https://github.com/wavey-ai/web-services,"The response and error types web-service handlers return, without the servers"
+2026-12-15T07:56:12.597692Z,karhutla-cli,0.5.0,0,0,https://github.com/kunci115/karhutla,Command-line interface for karhutla
+2026-12-15T07:56:19.107522Z,ostool-core,0.1.0,0,0,https://github.com/drivercraft/ostool,"Hardware resources, board configuration and artifact storage for ostool"
+2026-12-15T07:56:33.556943Z,ostool-service,0.1.0,0,0,https://github.com/drivercraft/ostool,Shared board service API contracts for ostool
+2026-12-15T07:57:16.296456Z,pairhash,0.0.7,0,0,https://github.com/mrigankad/pairhash,"A keyed hash for hash maps with a proven collision bound, built from 64-bit multiplies"
+2026-12-15T07:57:21.495583Z,fix50sp2,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX50SP2 application messages on the FIXT 1.1 transport, generated at build time"
+2026-12-15T07:58:21.161533Z,crawlora-futgg,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-futgg,"Async Rust client for Crawlora's hosted FUT.GG API. Access FC 27 players, managers, prices, evolutions, objectives, and squad-building challenges. Requires a Crawlora API key."
+2026-12-15T08:00:03.883112Z,bald-macho-icf,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T08:03:29.172346Z,simple-starter-aop,0.2.0,0,0,https://github.com/ruofeng611/simple-starter,Method-level AOP plugin for simple-starter: typed aspects with argument/result access and lightweight before/after aspects | simple-starter 方法级 AOP 插件：可访问参数与返回值的强类型切面与轻量 before/after 切面
+2026-12-15T08:03:33.265373Z,rustle-macros,0.2.0,0,0,https://github.com/Omkar-Ghongade/Rustle,Procedural macros for ergonomic tasklets and lifecycle listeners in Rustle.
+2026-12-15T08:03:45.397949Z,av-webrtc,0.2.0,0,0,https://github.com/wavey-ai/web-services,ICE-Lite single-port UDP-muxed WebRTC WHEP datagram edge hub for Wavey media
+2026-12-15T08:03:58.869261Z,rustle-postgres,0.2.0,0,0,https://github.com/Omkar-Ghongade/Rustle,"PostgreSQL JobRepository, TransactionManager, and SQLx migrations for the Rustle batch processing framework."
+2026-12-15T08:05:59.289843Z,sapsan-core,0.1.0,0,0,https://github.com/SanzharKuandyk/sapsan,"Deterministic sans-IO message channels, fragmentation, pacing, and congestion control for Sapsan"
+2026-12-15T08:06:01.306673Z,sapsan-dtls,0.1.0,0,0,https://github.com/SanzharKuandyk/sapsan,Nonblocking UDP + DTLS 1.3 transport and P-256 certificate helpers for Sapsan
+2026-12-15T08:06:02.483248Z,sapsan-steam,0.1.0,0,0,https://github.com/SanzharKuandyk/sapsan,Steam NetworkingSockets P2P transport backend for Sapsan
+2026-12-15T08:06:05.324946Z,sapsan,0.1.0,0,0,https://github.com/SanzharKuandyk/sapsan,Caller-driven secure message-oriented UDP networking with DTLS 1.3 and optional Steam NetworkingSockets
+2026-12-15T08:06:07.188941Z,bucketdb,0.1.0,0,0,https://pyrossh.dev/repos/bucketdb,"A transactional SQL database on object storage (S3, R2, a local directory or memory), embeddable as a library"
+2026-12-15T08:06:11.239746Z,bucketdb-server,0.1.0,0,0,https://pyrossh.dev/repos/bucketdb,"bucketdb's HTTP endpoint: SQL as JSON over HTTP/1.1, and the files of `file` columns"
+2026-12-15T08:06:15.223256Z,bucketdb-cli,0.1.0,0,0,https://pyrossh.dev/repos/bucketdb,"The `bucketdb` command: serve a database over HTTP, run SQL, or open an interactive prompt"
+2026-12-15T08:06:57.32288Z,fix_message,0.1.0,0,0,https://github.com/nappa85/serde_fix,"Any FIX message, from FIX 4.0 to FIX 5.0 SP2: one enum dispatching on BeginString and ApplVerID"
+2026-12-15T08:10:09.71211Z,bald-macho-incr-live,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T08:10:15.288158Z,cortexkit-sandbox,0.1.0,0,0,https://github.com/cortexkit/commons,Profile-based native process confinement for macOS and Linux.
+2026-12-15T08:12:51.150927Z,apex-serialization,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,"Save and load ECS worlds: whole-world snapshots, diffs between them, and prefabs of entity hierarchies."
+2026-12-15T08:13:08.700904Z,apex-hot-reload,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,Hot reload of data files - configs and prefabs - into a running ApexForge ECS world.
+2026-12-15T08:13:27.960382Z,apex-isolated,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,"Isolated ECS worlds, each with its own scheduler, that exchange events over channels."
+2026-12-15T08:13:44.82942Z,apex-scripting,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,Lua 5.4 scripting for ApexForge ECS: systems written in Lua and reloaded without a rebuild.
+2026-12-15T08:13:58.135663Z,apex-ecs,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,"ApexForge ECS: an archetype ECS with entity relations, world snapshots, Lua scripting and isolated worlds - one crate, one prelude."
+2026-12-15T08:14:04.728461Z,record-drm,1.0.0,0,0,https://github.com/wavey-ai/bitneedle,Quantum-safe X-Wing (X25519 + ML-KEM-768) BTD1/BTE1 Tape DRM and BSC1 PNG sidecar carrier for Bitneedle picture records.
+2026-12-15T08:15:08.859632Z,mimirtypes-pm,0.0.1,0,0,https://github.com/norceresearch/mimir-core,Procedural macros behind mimir-core; depend on norce-mimir-core instead
+2026-12-15T08:15:11.632833Z,norce-mimir-core,0.0.1,0,0,https://github.com/norceresearch/mimir-core,Runtime and code generation behind a MIMIR types crate
+2026-12-15T08:15:32.279293Z,virtax-machine,0.1.10,0,0,https://github.com/boxd-sh/virtax,"The virtax machine model's protocol types: machines, disks, networks and points, as the control API carries them"
+2026-12-15T08:15:47.783658Z,virtax-cluster-proto,0.1.10,0,0,https://github.com/boxd-sh/virtax,"The cluster's protocol types alone, for the control API, the client and every SDK: nothing of how a node keeps or agrees the state"
+2026-12-15T08:15:58.207293Z,virtax-control-api,0.1.10,0,0,https://github.com/boxd-sh/virtax,"The control API of virtax: its services and messages, generated from its protocol files"
+2026-12-15T08:16:01.718076Z,iggy_ipc,0.12.1-edge.6,0,0,https://github.com/apache/iggy,"Shared memory link between a local Iggy client and server: names, handshake types, chunk framing and credits. Shared between server and SDK."
+2026-12-15T08:16:16.526406Z,virtax-client,0.1.10,0,0,https://github.com/boxd-sh/virtax,"How a program reaches a virtax cluster's control API: the API's name or a control node's address, the leader, and the proof"
+2026-12-15T08:16:33.522498Z,virtax,0.1.10,0,0,https://github.com/boxd-sh/virtax,"The Rust SDK of virtax's control API: asynchronous, on tokio, with typed ids, builders and failures"
+2026-12-15T08:17:44.802723Z,homma,0.0.2-rc.1,0,0,https://github.com/orgrinrt/homma,"One command for a directory of repositories that belong together. Speaks git and the forge apis itself, no shelling out to a provider cli."
+2026-12-15T08:18:21.438081Z,xenseal,0.0.1,0,0,,XenSeal: hybrid (Ed25519 + ML-DSA-87) per-request service token verification. Placeholder - not released yet.
+2026-12-15T08:19:32.238279Z,laravel-cart,0.1.0,0,0,https://github.com/riseno/laravel-cart,"Shopping carts for Laravel Rust: a guest's cart by session and a user's by login, merged once on login, safe on any number of servers, with stock holds, discount codes and shipping quotes from the sh…"
+2026-12-15T08:20:04.892223Z,bald-macho-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T08:21:08.795318Z,misa77-rs,0.2.0,0,0,https://github.com/rektide/misa77-rs,"Safe Rust compression and decompression for misa77, with streaming decode, optional SIMD and a no_std core."
+2026-12-15T08:21:15.216371Z,misa77-cli,0.2.0,0,0,https://github.com/rektide/misa77-rs,"Compress, decompress, verify and inspect misa77 files and raw streams from the command line."
