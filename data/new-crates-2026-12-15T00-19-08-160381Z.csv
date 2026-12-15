@@ -1,0 +1,85 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-14T23:18:58.178538Z,zenav1-aom,0.1.0,0,0,https://github.com/imazen/zenav1-aom,Pure-Rust AV1 codec tested against libaom v3.15.3. Re-exports the DSP kernels and the feature-gated decoder and encoder.
+2026-12-14T23:19:32.789355Z,prism-visual,0.4.0,0,0,https://github.com/luisfarfan/prism-ui,"Visual quality checks for PRISM UI applications: headless captures, layout and contrast audits, and golden images."
+2026-12-14T23:20:04.191508Z,topcoat-command,0.1.1,0,0,https://github.com/joseph-ruskiewicz/topcoat-command,Searchable command palettes with keyboard shortcuts
+2026-12-14T23:20:10.997238Z,bald-macho-icf-refine,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T23:20:14.471091Z,clickup-rust,0.1.0,0,0,https://github.com/jeffersongoncalves/clickup-rust,"ClickUp from the terminal: read and update tasks, comment, and write Docs."
+2026-12-14T23:21:36.739605Z,taracea-host-tui,0.1.0,0,0,https://github.com/taracea/taracea,"Terminal cell renderer, focus and input for the Taracea cross-platform UI framework."
+2026-12-14T23:26:14.093258Z,tyre-il,0.1.0,0,0,https://gitlab.com/porky11/tyre,"Intermediate Language: shared error types, helpers, and re-exports for the Tyre compiler ecosystem"
+2026-12-14T23:29:36.224267Z,jsonapi-kit,1.0.0,0,0,https://github.com/proxideapp/jsonapi-kit,"JSON:API v1.1 document building, parsing, validation, and relationship resolution"
+2026-12-14T23:30:04.033482Z,topcoat-layout,0.1.1,0,0,https://github.com/joseph-ruskiewicz/topcoat-layout,"Resizable, collapsible and reorderable panels"
+2026-12-14T23:30:10.405323Z,bald-macho-incr-chain-pages,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T23:31:53.207626Z,taracea-host-web,0.1.0,0,0,https://github.com/taracea/taracea,DOM snapshot host for the Taracea cross-platform UI framework.
+2026-12-14T23:32:05.860085Z,nonpoison,1.0.0,0,0,https://github.com/Purpzie/nonpoison,Non-poisoning synchronization primitives
+2026-12-14T23:33:57.813756Z,pavia-contract-derive,0.1.0,0,0,https://github.com/wolfware-labs/pavia,The derive macro for Pavia contract types
+2026-12-14T23:33:58.22822Z,pavia-proto,0.1.0,0,0,https://github.com/wolfware-labs/pavia,"Sans-IO core of the Pavia protocol: frames, stream and session state machines, data-section codecs"
+2026-12-14T23:33:59.202596Z,pavia-contract,0.1.0,0,0,https://github.com/wolfware-labs/pavia,"Pavia contract type system, manifest reading and validation, fingerprint"
+2026-12-14T23:34:00.866653Z,pavia-codec,0.1.0,0,0,https://github.com/wolfware-labs/pavia,Pavia typed codecs: contract values in the cbor and json data-section codecs
+2026-12-14T23:34:01.137835Z,pavia-codegen,0.1.0,0,0,https://github.com/wolfware-labs/pavia,TypeScript client code generation from a Pavia manifest
+2026-12-14T23:35:21.021213Z,tyre-parser,0.1.0,0,0,https://gitlab.com/porky11/tyre,"Shared C-syntax lexer, tokens, token cursor and operator tables for the T and Ty parsers"
+2026-12-14T23:35:48.824505Z,iced-efl,0.1.0,0,0,https://github.com/andersondanilo/iced-efl,"An iced renderer for the Enlightenment Foundation Libraries (EFL), using native EFL widgets"
+2026-12-14T23:38:43.173714Z,connectstack,0.1.0,0,0,https://github.com/hexbinary/connectstack,"Unofficial client for the Garmin Connect API: wellness, activities, FIT files and workouts"
+2026-12-14T23:38:56.151894Z,connectstack-cli,0.1.0,0,0,https://github.com/hexbinary/connectstack,"An agent-friendly command line for the Garmin Connect API, built on connectstack"
+2026-12-14T23:40:03.766468Z,topcoat-upload,0.1.1,0,0,https://github.com/joseph-ruskiewicz/topcoat-upload,Drag and drop uploads with previews and progress
+2026-12-14T23:40:03.873898Z,bald-macho-init-offsets,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T23:42:29.614328Z,taracea-host-web-wasm,0.1.0,0,0,https://github.com/taracea/taracea,WebAssembly component wrapper for the Taracea DOM host.
+2026-12-14T23:44:44.271557Z,igc-autodiff,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,Reverse- and forward-mode automatic differentiation for IronGeometryConverter
+2026-12-14T23:44:59.395316Z,ely-nsh-game,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY game components, composed of ely-base."
+2026-12-14T23:45:16.771246Z,ely-nsh-gov,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY government and city components, composed of ely-base."
+2026-12-14T23:45:32.967045Z,igc-core,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Core identifiers, units, tolerances and differentiable linear algebra for IronGeometryConverter"
+2026-12-14T23:45:33.766315Z,ely-nsh-home,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY smart home components, composed of ely-base."
+2026-12-14T23:45:50.319333Z,ely-nsh-industry,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY industry components, composed of ely-base."
+2026-12-14T23:46:07.473351Z,ely-nsh-logistics,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY logistics and warehousing components, composed of ely-base."
+2026-12-14T23:46:15.729876Z,igc-geom,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Differentiable geometry representations: meshes, point clouds, NURBS, B-rep and scenes"
+2026-12-14T23:47:36.626874Z,igc-ops,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Differentiable geometry processing: repair, smoothing, subdivision, decimation, measurement and optimisation"
+2026-12-14T23:47:53.672684Z,ely-nsh-media,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY content and media components, composed of ely-base."
+2026-12-14T23:48:35.479307Z,tachyscan_compiler,0.1.0,0,0,https://github.com/mathematic-inc/tachyscan,"Host-side compiler for tachyscan: parsing, analysis, backend selection and Rust emission."
+2026-12-14T23:48:37.508521Z,tachyscan_macros,0.1.0,0,0,https://github.com/mathematic-inc/tachyscan,Procedural macros for tachyscan. Use the tachyscan crate.
+2026-12-14T23:48:39.298655Z,tachyscan,0.1.0,0,0,https://github.com/mathematic-inc/tachyscan,"Regular expressions compiled to ordinary Rust at compile time, with the regex 1.x dialect."
+2026-12-14T23:48:46.459742Z,igc-encode,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Differentiable encodings of geometry for machine-learning consumers: surface samples, signed distance fields, occupancy grids"
+2026-12-14T23:49:14.494683Z,limpia-pii-bo,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Bolivian PII rules (CI, NIT and phone numbers) for limpia"
+2026-12-14T23:49:17.262608Z,limpia-pii-ec,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Ecuadorian PII rules (cedula, RUC and phone numbers) for limpia"
+2026-12-14T23:49:19.483069Z,limpia-pii-py,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Paraguayan PII detection rules (CI, RUC, phone) for the limpia PII engine"
+2026-12-14T23:49:22.024073Z,limpia-pii-uy,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Uruguayan PII rules (CI, RUT and phone numbers) for limpia"
+2026-12-14T23:49:24.508104Z,limpia-pii-ve,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Venezuelan PII rules (cédula de identidad, RIF and phone numbers) for limpia"
+2026-12-14T23:49:27.863199Z,pavia-cli,0.1.0,0,0,https://github.com/wolfware-labs/pavia,The pavia command-line tool: TypeScript code generation from a manifest
+2026-12-14T23:49:28.50662Z,pavia-server,0.1.0,0,0,https://github.com/wolfware-labs/pavia,"Pavia server runtime: WebSocket endpoint, session tasks, registries, auth hooks, manifest export"
+2026-12-14T23:50:04.072804Z,topcoat-diff,0.1.1,0,0,https://github.com/joseph-ruskiewicz/topcoat-diff,Side-by-side and unified code comparisons
+2026-12-14T23:50:10.731264Z,bald-macho-layout,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-14T23:52:45.51367Z,taracea-host-desktop,0.1.0,0,0,https://github.com/taracea/taracea,Desktop host: a native shell around the Taracea web renderer.
+2026-12-14T23:53:25.792023Z,django_orm_bridge,0.2.1,0,0,https://github.com/berecik/django_orm_bridge,"Support crate of the Rust models django_orm_bridge generates from Django models: plain and serialisable, SeaORM entities with the feature seaorm"
+2026-12-14T23:54:41.334249Z,oxdock-types,0.52.0-alpha,0,0,https://github.com/jzombie/rust-oxdock,"Leaf DSL value and type vocabulary for OxDock: values, tags, guards, and naming constants with zero parser or runtime deps."
+2026-12-14T23:54:44.405845Z,oxdock-binder,0.52.0-alpha,0,0,https://github.com/jzombie/rust-oxdock,Compile-time binder for OxDock: consumes parser steps and mints sealed bound programs with zero runtime deps.
+2026-12-14T23:54:46.804549Z,oxdock-exec,0.52.0-alpha,0,0,https://github.com/jzombie/rust-oxdock,Bound-only executor for OxDock: runs sealed binder programs with zero parser dep.
+2026-12-14T23:55:15.574311Z,limpia-pii-mx,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Mexican PII rules (CURP, RFC and phone numbers) for limpia"
+2026-12-14T23:57:31.370291Z,swarmtop,0.1.0,0,0,https://github.com/jafreck/swarmtop,"Zero-config, provably offline async Rust btop for AI coding agents (Claude Code, Codex, OpenCode, Copilot CLI)"
+2026-12-14T23:57:55.327179Z,ely-nsh-medical,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY medical and health components, composed of ely-base."
+2026-12-14T23:58:02.31142Z,kilotun-proto,0.1.0,0,0,https://github.com/justin13888/kilotun,"kilotun's hybrid post-quantum key exchange, without I/O: messages, the KDF chain, and the state machines."
+2026-12-14T23:58:04.989623Z,kilotun,0.1.0,0,0,https://github.com/justin13888/kilotun,A hybrid post-quantum key exchange that rotates WireGuard's preshared key.
+2026-12-14T23:58:39.421665Z,rjx-cloud,0.1.0,0,0,https://github.com/RustJX/rjx-cloud,"Command-line client for signing in, deploying RustJX projects and managing releases on RJX Cloud."
+2026-12-14T23:59:06.095827Z,tiny-crypto-c-sys,3.0.0,0,0,https://github.com/mistial-dev/tiny-crypto-c,Raw no_std Rust bindings and native C build for tiny-crypto-c embedded cryptography and smart card protocols
+2026-12-14T23:59:08.494973Z,tiny-crypto-rust,3.0.0,0,0,https://github.com/mistial-dev/tiny-crypto-c,"Safe no_std Rust API for heap-free embedded cryptography, PIV and TWIC credentials, and smart card secure channels"
+2026-12-15T00:00:04.146138Z,topcoat-sheet,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-sheet,Editable spreadsheets with formulas and CSV import and export
+2026-12-15T00:00:05.114347Z,spurfowl-core,0.1.0,0,0,https://github.com/koensci/spurfowl,"Core pure-Rust, single-pass, zero-BAM Whole Exome Sequencing (WES) and targeted DNA panel variant calling, local haplotype assembly, CNV/cnLOH, MSI, TMB, and QC engine for Spurfowl"
+2026-12-15T00:00:10.686653Z,bald-macho-link-synthetics,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T00:00:52.055059Z,spurfowl,0.1.0,0,0,https://github.com/koensci/spurfowl,"Single-pass, zero-BAM genomic profiling directly from WES and targeted DNA panel FASTQs: germline/somatic SNVs, indels, ITDs, allele-specific CNV/cnLOH, MSI, TMB, and sample QC"
+2026-12-15T00:01:35.078507Z,igc-codec,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"DEFLATE, gzip and zlib decoding, a ZIP reader and an XML parser for IronGeometryConverter, ported in-house rather than imported"
+2026-12-15T00:02:10.465711Z,tach,0.1.0,0,0,https://github.com/l1a/tach,"Pure-Rust terminal system monitor with braille wave graphs, mirrored I/O horizons, and animated glow bars"
+2026-12-15T00:02:24.738439Z,ascii-emoji,0.1.0,0,0,https://github.com/avikola/ascii-emoji,Turn emoji and sequences into spinning 2D or 3D ASCII art in the terminal or animated WebP files.
+2026-12-15T00:02:33.893625Z,igc-cad,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Native CAD readers for IronGeometryConverter (IGES, ACIS and the proprietary formats), ported from cadmpeg onto the engine's own B-rep"
+2026-12-15T00:02:41.499957Z,prodantix-cli,0.2.0,0,0,https://github.com/Bomdisoft/bomdisoft,"The Prodantix command line: list, change and evaluate feature flags, export and import them, and generate typed flag keys."
+2026-12-15T00:07:47.328864Z,ah-executor,0.1.0,0,0,https://github.com/ramannanda9/agent-harness,"Tool executor for react-agent-harness: allowlist, timeouts, output caps, and an OS sandbox (Seatbelt, Landlock)"
+2026-12-15T00:07:55.603672Z,ely-nsh-saas,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY SaaS admin components, composed of ely-base."
+2026-12-15T00:10:03.618385Z,topcoat-map,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-map,Interactive maps with clustered geographic markers
+2026-12-15T00:10:10.922717Z,bald-macho-link-util,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T00:11:44.866941Z,arkelt-macros,0.1.0,0,0,https://github.com/arkeltrs/arkelt,"Official procedural macros for Arkelt, providing type-safe configuration and compile-time code generation."
+2026-12-15T00:13:11.724058Z,arkelt,0.1.0,0,0,https://github.com/arkeltrs/arkelt,"A modular, extensible full-stack Rust framework for building maintainable applications with typed dependency injection, clean architecture, and independent frontend and backend capabilities."
+2026-12-15T00:13:45.806963Z,ebraille,0.1.0,0,0,https://github.com/accessware/ebraille,"Reads eBraille 1.0 publications, and checks them against the specification."
+2026-12-15T00:14:39.108031Z,igc-store,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Content-addressed chunk storage, streaming and level-of-detail tiling for IronGeometryConverter"
+2026-12-15T00:17:26.474979Z,arkelt-cli,0.1.0,0,0,https://github.com/arkeltrs/arkelt,"The official CLI for scaffolding, developing, testing, auditing, and deploying Arkelt applications."
+2026-12-15T00:17:55.471027Z,ely-nsh-social,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY social and messaging components, composed of ely-base."
+2026-12-15T00:18:48.5347Z,ikarita-model,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"The map data, its JSON form, the stable names and the types of the reader boundary."
+2026-12-15T00:18:51.597255Z,ikarita-core,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"From the facts of the readers to the map data, the levels, the change, the impact, the places and the pages of the committed map."
+2026-12-15T00:18:52.760398Z,ikarita-exec,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"The only code that starts an outside program, with its time limit and its environment."
+2026-12-15T00:18:54.208615Z,ikarita-reader-go,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"The Go reader: modules, packages, imports and patterns of a Go repository."
+2026-12-15T00:18:55.727535Z,ikarita-reader-rust,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"The Rust reader: crates, modules, relations and patterns of a Rust repository."
