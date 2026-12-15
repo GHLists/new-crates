@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T22:20:59.319248Z,ironcore-subscription-client,0.11.0,0,0,,"The client IronCore Labs products embed to check in with the subscription console: holds a signed lease per product, verifies it offline, and reports usage."
+2026-12-15T22:22:01.242906Z,akart,0.1.0,0,0,https://github.com/acardb/akart,Agents Cart - agent detection and system probes
+2026-12-15T22:22:14.916262Z,openapp-text,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"The OpenApp text subsystem: text models, carets, IME composition, selection and layout. Internal to OpenApp; depend on `openapp`."
+2026-12-15T22:22:28.371614Z,openapp-i18n,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"Internationalization for OpenApp: Fluent messages, ICU4X formatting, locale negotiation and `tr!`. Internal to OpenApp; depend on `openapp`."
+2026-12-15T22:22:38.496125Z,openapp-scene,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"A scene graph for custom 2D graphics in OpenApp, with a pan and zoom scene view widget. Internal to OpenApp; depend on `openapp`."
+2026-12-15T22:23:08.466983Z,openapp-widgets,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,The OpenApp widget library: the concrete controls applications compose. Internal to OpenApp; depend on `openapp`.
+2026-12-15T22:23:22.234102Z,openapp-devtools,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"The OpenApp DevTools window: trace ring buffer, inspection panes and debug overlays. Internal to OpenApp; depend on `openapp`."
+2026-12-15T22:24:00.182829Z,hslint,0.3.1,0,0,https://github.com/rgoomar/hslint,"A fast Rust drop-in replacement for HLint, the Haskell linter"
+2026-12-15T22:27:32.889564Z,openapp,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"A native, general-purpose desktop UI framework for Rust, rendered with Skia on macOS, Windows and Linux."
+2026-12-15T22:31:32.476686Z,pgmig-sql,0.2.0,0,0,https://github.com/tinkworks/pgmig,pgmig's SQL text handling: statement splitting with source positions and `-- pgmig:` directives. No I/O.
+2026-12-15T22:31:38.764922Z,catchlight-project,0.0.0,0,0,https://github.com/hyperlogue/catchlight,Reserves the name for Catchlight; the first release follows
+2026-12-15T22:31:41.106714Z,catchlight-project-file,0.0.0,0,0,https://github.com/hyperlogue/catchlight,Reserves the name for Catchlight; the first release follows
+2026-12-15T22:31:47.566132Z,pgmig-config,0.2.0,0,0,https://github.com/tinkworks/pgmig,"pgmig's project configuration: `pgmig.toml` parsing, environments and `${VAR}` interpolation."
+2026-12-15T22:31:54.374681Z,pgmig-migrate,0.2.0,0,0,https://github.com/tinkworks/pgmig,"pgmig's migration directory: file naming and order, the chained sum file, and the revisions table."
+2026-12-15T22:32:21.066762Z,pgmig-lint,0.2.0,0,0,https://github.com/tinkworks/pgmig,"pgmig's lint engine: rules over the semantic change each migration statement makes, with configuration, suppression and reporters."
+2026-12-15T22:32:49.83581Z,pgmig-ffi,0.2.0,0,0,https://github.com/tinkworks/pgmig,"pgmig over a C ABI: JSON request in, JSON response out, for Go and other language packages."
+2026-12-15T22:33:54.063326Z,reforge-fmtcheck,0.1.0,0,0,,Compare printf placeholders using FreeBSD fmtcheck rules and report the first differing argument in translated messages
+2026-12-15T22:33:57.64962Z,sky-json,0.1.0,0,0,https://github.com/tyleo/tyt,Core types for the Sky Json (.sky.json) and Sky Config Json (.skyconfig.json) formats.
+2026-12-15T22:34:32.431882Z,skygen,0.1.0,0,0,https://github.com/tyleo/tyt,Generates pixel-art skies from Sky Config Json (.skyconfig.json) recipes.
+2026-12-15T22:37:08.010166Z,r3v-voxelizer,0.1.0,0,0,https://github.com/igorosky/r3v-voxelizer,"Turns point clouds into an occupancy voxel map by ray casting, on the CPU or GPU"
+2026-12-15T22:37:11.639081Z,stylo-cli,0.2.0,0,0,https://github.com/taleroangel/stylo,Declarative font manager for Linux and macOS
+2026-12-15T22:37:19.45559Z,r3v-renderer,0.1.0,0,0,https://github.com/igorosky/r3v-renderer,Headless GPU renderer for voxel maps and URDF robots
+2026-12-15T22:39:30.60196Z,oliviadb-observe,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB request tracing and profiling primitives
+2026-12-15T22:39:42.753549Z,oliviadb-core,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB single-node engine: hierarchical path keys, LSM storage with WAL, MVCC versions in the…"
+2026-12-15T22:39:59.587082Z,oliviadb-memory,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB agent memory: remember, recall under a token budget, feedback, consolidate, forget wit…"
+2026-12-15T22:40:07.925367Z,oliviadb-schema,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB schemas and access profiles: the aggregate/profile language, its IR and canonical JSON…"
+2026-12-15T22:40:14.964088Z,oliviadb-shm,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: the shared-memory call slot between a program and the local DL/I server
+2026-12-15T22:41:35.06012Z,guiraffe,0.0.1,0,0,https://github.com/hivemind-ai-core/guiraffe,"GUIraffe: a fast, composable GUI toolkit for Rust built on GPUI. Early release; the full toolkit is coming soon."
+2026-12-15T22:46:08.321688Z,oliviadb-backfill,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: data migrations (versioned, resumable, guarded copies of a field's values)"
+2026-12-15T22:46:23.210804Z,shoya,0.14.0,0,0,https://github.com/Malte-Dzierzon/shoya,A terminal app for AI-assisted English→German light-novel translation (EPUB import + a three-agent LLM pipeline over OpenAI-compatible providers).
+2026-12-15T22:48:36.011868Z,actor-store-pg,0.1.0,0,0,https://github.com/slipstreamhq/actor-store-pg,"Runtime-agnostic PostgreSQL StateStore, EventJournal, TaggedEventStream, SnapshotStore, ProjectionOffsetStore, and ReminderStore for actor-core over pg-client-core."
+2026-12-15T22:49:00.430946Z,reforge-geom-lba,0.1.0,0,0,,"Parse FreeBSD GEOM and gpart sizes or offsets into whole sectors and bytes, checking alignment and overflow"
+2026-12-15T22:51:16.193416Z,directus-testkit,0.1.0,0,0,,"Fault-injection test utilities; path-only dev-dependency, never ships in the API binary."
+2026-12-15T22:52:29.071355Z,pyod-rs,0.1.0,0,0,https://github.com/kishordgupta/pyod-rs,Outlier and anomaly detection in pure Rust: a port of PyOD's detectors with a PyOD-like API
+2026-12-15T22:52:35.003157Z,oliviadb-models,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB built-in CPU models: sentence embedder, personal-data detector, prompt-injection detec…"
+2026-12-15T22:52:51.146645Z,directus-core,0.1.0,0,0,,"Kernel of the Rust Directus migration: exception taxonomy, wire envelopes, shared result types."
+2026-12-15T22:53:56.524199Z,gpui-kit-winui,0.1.0,0,0,https://github.com/EverythingSuckz/gpui-kit-winui,WinUI 3 (Windows 11) design tokens and controls for Longbridge GPUI Kit
+2026-12-15T22:55:00.48968Z,postscribe,0.1.42,0,0,https://github.com/adamlwalker/PDLEngine,Postscribe reads page-description languages and paints them through one graphics model.
+2026-12-15T22:55:07.230049Z,postscribe-cli,0.1.42,0,0,https://github.com/adamlwalker/PDLEngine,Command-line adapter for the Postscribe engine.
+2026-12-15T22:56:04.120575Z,cotter-derive,0.2.0-alpha.1,0,0,https://github.com/smohekey/cotter,Derives for cotter: the application lifecycle bridge
+2026-12-15T22:56:08.47165Z,cotter-codec-derive,0.2.0-alpha.1,0,0,https://github.com/smohekey/cotter,Derive macros for cotter-codec
+2026-12-15T22:56:14.0113Z,cotter-codec,0.2.0-alpha.1,0,0,https://github.com/smohekey/cotter,"Cap'n Proto layout and encoding for plain Rust types, without a schema compiler"
+2026-12-15T22:56:18.457297Z,cotter-rpc-derive,0.2.0-alpha.1,0,0,https://github.com/smohekey/cotter,Derives for cotter-rpc: the `#[rpc]` trait rewrite and error enums
+2026-12-15T22:56:27.897163Z,cotter-rpc,0.2.0-alpha.1,0,0,https://github.com/smohekey/cotter,"Structural RPC over Cap'n Proto for Rust traits, without capnp-rpc"
+2026-12-15T22:58:23.049127Z,xenseal-cli,0.1.0,0,0,https://github.com/XenLook-Inc/xenseal,"Command-line tool for xenseal: post-quantum (ML-DSA-65 + Ed25519, RFC 10073) file signatures"
+2026-12-15T22:59:48.909552Z,niti-internal,0.1.0,0,0,https://github.com/HalsekiRaika/nitinol,"An internal crate of niti, shared by niti and niti-driver; not meant to be used directly"
+2026-12-15T22:59:58.687934Z,niti,0.1.0,0,0,https://github.com/HalsekiRaika/nitinol,Schema lock for nitinol declarations: checks the wire shape of events and snapshots from inside the compiler
+2026-12-15T23:00:13.420162Z,niti-driver,0.1.0,0,0,https://github.com/HalsekiRaika/nitinol,An internal crate of niti: the compiler niti runs on each workspace member; not meant to be used directly
+2026-12-15T23:00:25.234137Z,daf-resilience,0.1.0,0,0,https://github.com/Metis-Avionics/theDAF,Resilience primitives for the Data Access Factory (DAF)
+2026-12-15T23:03:52.891885Z,edeng-normalize,0.1.0-alpha.1,0,0,https://github.com/ZirekHQ/eDeng,Number types and number reading for eDeng
+2026-12-15T23:03:55.067112Z,reforge-netgroup,0.1.0,0,0,,"Parse local FreeBSD netgroup files and expand nested groups into host, user and domain triples without network lookups"
+2026-12-15T23:03:55.12762Z,edeng,0.1.0-alpha.1,0,0,https://github.com/ZirekHQ/eDeng,"Text to phonemes for speech engines, with language rules in plain data files"
+2026-12-15T23:03:56.242131Z,edeng-kmr,0.1.0-alpha.1,0,0,https://github.com/ZirekHQ/eDeng,The Kurmanji language pack for eDeng
+2026-12-15T23:03:56.779145Z,edeng-testkit,0.1.0-alpha.1,0,0,https://github.com/ZirekHQ/eDeng,Runs the examples and golden tests of eDeng language packs
+2026-12-15T23:05:01.11455Z,oliviadb-mcp,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB MCP server (protocol revision 2026-07-28): agent memory tools, path navigation, watches"
+2026-12-15T23:08:29.492031Z,sqlws-lsp,0.7.0,0,0,https://github.com/iankressin/sql-verifier,Language server for SQLWS directives.
+2026-12-15T23:11:03.761344Z,oliviadb-engine-dli,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: DL/I compatibility (DBD/PSB import, calls, PCB, SSA, status codes) over the OliviaDB…"
+2026-12-15T23:15:17.675233Z,lspm,0.3.0-beta,0,0,https://github.com/JuniorBecari10/lspm,"A standalone, cross-platform package manager for LSP and DAP servers, linters, and formatters."
