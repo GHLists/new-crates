@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T18:19:20.374825Z,rump3,0.1.0,0,0,https://github.com/jmg049/rump3,"A pure-Rust MP3 (MPEG audio Layer III) decoder and encoder, with Layer I and II decoding. No FFI, no dependencies."
+2026-12-15T18:23:30.042216Z,hsrcpay-vault-sdk,1.0.0-rc.2,0,0,https://github.com/hsrcpay/vault,"Client for the HSRC Pay vault: tokenization, encryption and audit log, with signed access contexts."
+2026-12-15T18:25:57.970302Z,microcrab-decision-transport,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,"System 1 probability-calibrated decision model transport (OpenAI Decisions, Google Decisions, SystemOne) for MicroCrab"
+2026-12-15T18:27:21.990849Z,nanocode-macro-support,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Token building, quoting and Rust syntax parsing over the proc_macro API for Nanocode's procedural macros"
+2026-12-15T18:29:16.940011Z,bald-wasm-partial-patch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:29:33.044465Z,bald-elf-incr-endbr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:29:48.38301Z,bald-elf-incr-errata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:30:12.220664Z,bald-elf-post,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:30:22.371297Z,bald-output-build-id,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:30:32.986529Z,microsoft-webui-codegen-js,0.0.1-reserved,0,0,https://github.com/microsoft/webui,Temporary name reservation for WebUI's JavaScript SSR code generator; no functionality yet
+2026-12-15T18:30:50.30509Z,bald-pe-directory-merge,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:31:48.557461Z,kervan,0.0.2,0,0,https://github.com/ozziest/kervan,"Kervan: an explicit, composable REST API framework on top of your database schema."
+2026-12-15T18:32:12.300985Z,kervan-cli,0.0.2,0,0,https://github.com/ozziest/kervan,The `kervan` command: schema codegen and route listing for Kervan projects.
+2026-12-15T18:33:55.46584Z,reforge-strverscmp,0.1.0,0,0,,"Sort filenames and byte strings in musl strverscmp order, including numeric runs and leading zeros"
+2026-12-15T18:35:57.806552Z,microcrab-host-native,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,Cross-platform native OS Host implementation for MicroCrab (Unix and Windows)
+2026-12-15T18:36:20.72418Z,jamtis,0.1.0,0,0,,"Implements enote construction, scanning, etc for Jamtis addressing protocol"
+2026-12-15T18:37:28.365526Z,nanocode-tools-macros,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Shared typed-tool procedural macros for Codex and Claude
+2026-12-15T18:37:51.940269Z,actor-core,0.1.0,0,0,https://github.com/slipstreamhq/actor-core,"Pure-Rust, runtime-agnostic #![no_std] + alloc typed actor engine: dual-lane lazy mailboxes, OTP supervision, gen_statem FSMs, entity sharding, event sourcing, streaming pipelines, and deterministic…"
+2026-12-15T18:38:38.336772Z,scfg-rs,0.1.0,0,0,https://git.sr.ht/~parasoled/scfg-rs,"A parser and serialiser for SCFG, with the heredoc extension for multiline parameters"
+2026-12-15T18:39:09.351116Z,getopti,0.1.0,0,0,https://git.sr.ht/~parasoled/getopt-rs,"A POSIX command-line parser with typed options, generated help and helpful errors"
+2026-12-15T18:41:06.842142Z,ruvorbis,0.1.0,0,0,https://github.com/jmg049/ruvorbis,"A pure-Rust Vorbis I audio codec working on packets. No FFI, no_std + alloc, no container code."
+2026-12-15T18:44:38.263923Z,bald-layout-assign-addresses,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:46:07.706426Z,microcrab-session,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,"Embeddable, session-owned AI agent runtime with budgets, policy gates, context epochs, and WASM Component Model execution"
+2026-12-15T18:47:44.158304Z,nanocode-tools,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Shared tool traits, invocation contracts and macros for both harnesses"
+2026-12-15T18:48:16.970562Z,reforge-fflags,0.1.0,0,0,,Parse FreeBSD chflags names into set and clear masks and format file flags in FreeBSD ls order
+2026-12-15T18:50:17.675975Z,bald-pe-image-entry,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T18:53:10.205641Z,pb-mapper-ssh,0.22.0,0,0,https://github.com/acking-you/pb-mapper,OpenSSH profiles bound to active pb-mapper exchanges
+2026-12-15T18:55:31.503609Z,ctxd-cli,0.1.17,0,0,https://github.com/ctxd-dev/ctxd,Cargo installer and launcher for the ctxd local context CLI
+2026-12-15T18:55:56.061924Z,microcrab-storage,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,"Immutable CAS journal history, directory metadata, and usage persistence for MicroCrab (File and SQLite backends)"
+2026-12-15T18:58:22.484979Z,sidedb,0.0.0,0,0,https://github.com/solo-swe/sidedb,A local-first item store synced with Loro CRDTs over git refs (a placeholder: nothing usable yet)
+2026-12-15T19:00:36.540789Z,cello-sdk,0.2.1,0,0,https://github.com/cellodotdev/cello-sdk-rs,"Rust SDK for cello: worker runtime, pipeline manifests and orchestrator client"
+2026-12-15T19:00:38.374174Z,cello-sdk-otel,0.2.1,0,0,https://github.com/cellodotdev/cello-sdk-rs,OpenTelemetry tracing for cello workers
+2026-12-15T19:00:38.767883Z,cello-sdk-prometheus,0.2.1,0,0,https://github.com/cellodotdev/cello-sdk-rs,Prometheus metrics for cello workers
+2026-12-15T19:00:49.970153Z,strands-shell-macros,0.0.0,0,0,https://github.com/strands-agents,Reserved placeholder crate held by the official Strands team to prevent name impersonation. Not yet functional. See https://github.com/strands-agents.
+2026-12-15T19:03:11.524834Z,preset-geometry,0.1.0,0,0,https://github.com/preset-nz/packages,"Geometry for the preset.nz desktop apps: points with columns of attributes, polylines and stroke styles, drawn deterministically on tiny-skia."
+2026-12-15T19:03:46.305543Z,reforge-getcap,0.1.0,0,0,,"Read flags, numbers and escaped byte strings from FreeBSD printcap and other getcap records"
+2026-12-15T19:05:27.674272Z,bald-pe-incr-refs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T19:05:57.868845Z,microcrab-creator,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,"Embedder assembly layer for MicroCrab sessions, recovery, auditing, usage accounting, and auto-naming"
+2026-12-15T19:08:33.795427Z,read-dir-const-macros,0.1.0,0,0,https://github.com/nitn3lav,The procedural macro used by read-dir-const
+2026-12-15T19:08:34.37646Z,nanocode-code-mode,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Backend-generic Code Mode execution and host contracts
+2026-12-15T19:08:34.642214Z,read-dir-const,0.1.0,0,0,https://github.com/nitn3lav,"`std::fs::read_dir`, but as a macro that works in `const` contexts"
+2026-12-15T19:08:46.643248Z,nanocode-bytes,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Cheaply cloned, sliced byte buffers"
+2026-12-15T19:10:07.874973Z,bald-pe-incr-reserve,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T19:11:36.471817Z,solana-programmatic-signer-interface,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's Solana Programmatic Signer interface crate
+2026-12-15T19:11:39.43755Z,solana-programmatic-signer-program,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's Solana Programmatic Signer program crate
+2026-12-15T19:11:40.797533Z,solana-programmatic-signer-client,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's Solana Programmatic Signer client crate
+2026-12-15T19:11:42.961514Z,solana-programmatic-signer-cli,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's Solana Programmatic Signer CLI crate
+2026-12-15T19:12:19.626198Z,praytime-client,0.1.0,0,0,https://github.com/dwekat/praytime,Async server-side Rust client for the hosted PrayTime API
+2026-12-15T19:15:58.755603Z,microcrab-embed,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,FFI-ready narrow embedder layer for MicroCrab with owned-DTO async bridges for Python and TypeScript bindings
+2026-12-15T19:16:48.973473Z,mail-conformance,0.1.1,0,0,https://github.com/planetaryescape/mxr,"Black-box, cross-app email client conformance suite with hostile loopback IMAP/SMTP servers, shadow-state oracles, and multi-app scorecards."
+2026-12-15T19:17:02.471411Z,scirust-core,0.1.0,0,0,https://github.com/lorehaven/sci-rust,"numeric traits and complex numbers, with no dependencies"
+2026-12-15T19:17:03.550846Z,scirust-python-array,0.1.0,0,0,https://github.com/lorehaven/sci-rust,implementation of python list in rust
+2026-12-15T19:17:05.725771Z,scirust-base-array,0.1.0,0,0,https://github.com/lorehaven/sci-rust,base array trait
+2026-12-15T19:17:08.357343Z,scirust-fortran-array,0.1.0,0,0,https://github.com/lorehaven/sci-rust,implementation of fortran array in rust
+2026-12-15T19:17:10.77799Z,scirust-lapack,0.1.0,0,0,https://github.com/lorehaven/sci-rust,reimplementation of lapack functions in rust
+2026-12-15T19:17:49.833819Z,nanocode-tls,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Shared cached native TLS configuration
+2026-12-15T19:18:08.143705Z,ryvet,0.0.1,0,0,https://github.com/mjspeck/ryvet,"Placeholder for ryvet, a Rust framework for building dashboards with AI."
+2026-12-15T19:18:16.187996Z,reforge-inet-net,0.1.0,0,0,,Parse abbreviated and hexadecimal IPv4 network numbers and format compact prefixes using FreeBSD inet_net rules
+2026-12-15T19:18:39.212888Z,claim-next,0.1.0,0,0,https://github.com/quesurifn/claim-next,"Zero-LLM universal claim extractor, normalizer, and verifier in Rust across science, science blogs, politics, law, economics, tech, and prose"
+2026-12-15T19:19:38.690557Z,linkxtr-links,0.1.0,0,0,https://github.com/Linkxtr/linkxtr-links,"Rust headless short links, retargeting pixels & funnel analytics for laravel-rust"
+2026-12-15T19:20:08.119548Z,bald-pe-pdb-synthetic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T19:20:36.070412Z,cleanstack,0.2.0,0,0,https://github.com/fernandomarca/cleanstack,"Clean Architecture & DDD for Laravel Rust: creates projects and grows them with bounded contexts, aggregates, events and pages."
