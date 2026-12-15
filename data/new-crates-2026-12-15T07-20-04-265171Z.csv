@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T06:19:19.199739Z,rwg-rquickjs-sys,0.14.0,1,1,https://github.com/vsrs/rwg,"rquickjs-sys 0.14 with native QuickJS-NG JSX parsing, for rwg"
+2026-12-15T06:19:31.288583Z,rwg-rquickjs,0.14.0,0,0,https://github.com/vsrs/rwg,"rquickjs-core 0.14 over rwg-rquickjs-sys (QuickJS-NG with native JSX), for rwg"
+2026-12-15T06:19:35.25113Z,rwg-accesskit-windows,0.35.2,0,0,https://github.com/vsrs/rwg,"AccessKit's Windows adapter, with access keys and keyboard shortcuts, for rwg"
+2026-12-15T06:19:39.168837Z,rwg-accesskit-macos,0.27.1,1,1,https://github.com/vsrs/rwg,"AccessKit's macOS adapter, safe with KVO on the view, for rwg"
+2026-12-15T06:19:48.055546Z,libnotch,0.1.1,0,0,,Platform-agnostic local CPU dictation inference and cloud text cleanup library
+2026-12-15T06:20:03.93109Z,topcoat-sparkline,0.1.0,1,1,https://github.com/joseph-ruskiewicz/topcoat-sparkline,Draw compact line and area charts with accessible point values
+2026-12-15T06:20:09.157883Z,bald-layout-zero-to-bss,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T06:22:14.695802Z,rwg-clipboard,0.1.0,0,0,https://github.com/vsrs/rwg,"Clipboard access for the rwg engine: a small trait, an in-memory clipboard, and the Windows and macOS system clipboards."
+2026-12-15T06:22:20.510053Z,packld,0.1.3,0,0,https://github.com/Summpot/packld,"A Rust linker driver for static data, DWARF and executable code compression on Linux and Windows"
+2026-12-15T06:22:23.446428Z,cxs-bridge,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Bridge between the Codex Shuttle CLI and remote sessions
+2026-12-15T06:25:25.65928Z,piccat-droid,0.2.4,0,0,https://github.com/raviqqe/piccat,The droid for Piccat
+2026-12-15T06:28:06.457531Z,jxl-encoder-macros,0.4.0,0,0,https://github.com/imazen/jxl-encoder,Proc-macros for jxl-encoder strategy_def! and related declarative gate registries (W44-192).
+2026-12-15T06:29:56.046247Z,rwg-diagnostics,0.1.0,0,0,https://github.com/vsrs/rwg,"Shared, configurable diagnostics for the rwg engine."
+2026-12-15T06:30:10.923121Z,bald-lto-rescan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T06:30:20.431089Z,breadcrumb,0.1.0,0,0,https://github.com/poorvajasathasivam/crumb,Local Git breadcrumbs for picking up interrupted work
+2026-12-15T06:30:25.74347Z,crawlora-livescore,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-livescore,"Async Rust client for Crawlora's hosted LiveScore API. Access live and dated scores, match statistics, competitions, teams, players, search, and news. Requires a Crawlora API key."
+2026-12-15T06:30:30.166188Z,crawlora-netshort,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-netshort,"Async Rust client for Crawlora's hosted NetShort API. Access short-drama discovery, search, genres, labels, rankings, and public title details. Requires a Crawlora API key."
+2026-12-15T06:30:33.434544Z,crawlora-hltv,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-hltv,"Async Rust client for Crawlora's hosted HLTV API. Access Counter-Strike fixtures, results, events, rankings, teams, players, coaches, transfers, and news. Requires a Crawlora API key."
+2026-12-15T06:32:08.92092Z,mediacollector,0.0.1,0,0,https://github.com/smtc2web/mediacollector,"Cross-platform, read-only media session collection for Windows SMTC and Linux MPRIS"
+2026-12-15T06:32:33.305383Z,cxs-probe,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Remote platform probing for Codex Shuttle
+2026-12-15T06:34:32.222596Z,capsaicin,0.0.0,0,0,https://github.com/2AMLogic/capsaicin,A from-scratch circuit simulator in the SPICE problem class. Placeholder release: no functionality yet.
+2026-12-15T06:34:34.582508Z,iapyx,0.0.0,0,0,https://github.com/2AMLogic/iapyx,A from-scratch Verilog and SystemVerilog simulator. Placeholder release: no functionality yet.
+2026-12-15T06:34:43.948915Z,rawcat,0.2.0,0,0,https://github.com/zbw182/rawcat,"Fast, SSH- and tmux-native terminal RAW image viewer for Kitty (Sony ARW, CR3, NEF, DNG, RAF, etc.)."
+2026-12-15T06:35:46.868935Z,base-buffer,0.1.0,0,0,https://github.com/base-rs/base-buffer,Reusable stream buffers and shared bytes for protocols built on Base scheduler capabilities
+2026-12-15T06:38:56.002077Z,regxmllib-cli,0.1.1,0,0,https://github.com/jpwesselink/regxmllib-rs,Java-free RegXML CLI toolchain — drop-in replacement for sandflow/regxmllib
+2026-12-15T06:39:43.613229Z,warm-cache,0.1.0,0,0,https://github.com/kdf-cache-org/warm-cache/,Prebuilt expansion table cache for KDF crates
+2026-12-15T06:40:06.781171Z,bald-lto-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T06:42:29.970508Z,cxs-shim,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Remote shim for Codex Shuttle
+2026-12-15T06:45:44.368201Z,adoctra-host,0.0.9,0,0,https://github.com/avskor/adoctra,"Native host adapters (files, URIs, diagram servers) for the adoctra AsciiDoc toolchain"
+2026-12-15T06:48:43.653651Z,rezanova-bigint,0.1.0,0,0,https://github.com/AhmedAlnasser2000/REZANOVA-CAS-CALCULATOR,"Arbitrary-precision signed integers in safe Rust, with no dependencies and no_std support, and identical results on every platform, WebAssembly included."
+2026-12-15T06:50:10.760805Z,bald-macho-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T06:50:56.007332Z,hexga_telemetry,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-15T06:52:31.908184Z,cxs-cli,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Command-line interface for Codex Shuttle
+2026-12-15T06:54:11.697474Z,laravel-rust-json-schema-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-json-schema,"Rust port of justinrainbow/json-schema: framework-free JSON Schema validator for drafts 3, 4, 6, 7, and 2019-09. Community package, not affiliated with Laravel."
+2026-12-15T06:54:14.428081Z,laravel-rust-json-schema,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-json-schema,"Rust port of justinrainbow/json-schema: JSON Schema validation for drafts 3, 4, 6, 7, and 2019-09 with $ref resolution, format assertions, and type coercion. Community package, not affiliated with La…"
+2026-12-15T06:54:56.61504Z,xtencurl,0.0.1,0,0,https://github.com/tidesift/xtencurl,Sans-I/O Rust client family for Extended (XTEN)
+2026-12-15T06:58:02.285679Z,varcurl-types,0.0.1,0,0,https://github.com/tidesift/varcurl,Data models for Variational (Omni) API
+2026-12-15T06:58:04.726071Z,varcurl-proto,0.0.1,0,0,https://github.com/tidesift/varcurl,Sans-I/O protocol layer for Variational (Omni) API
+2026-12-15T06:58:06.795874Z,varcurl,0.0.1,0,0,https://github.com/tidesift/varcurl,Rust client for Variational (Omni)
+2026-12-15T06:59:58.667581Z,fix_codegen,0.1.0,0,0,https://github.com/nappa85/serde_fix,"Generates typed FIX messages from QuickFIX XML specs, for use in build.rs"
+2026-12-15T06:59:59.936481Z,serde_fix,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX tag=value serde format, schema carried by the types"
+2026-12-15T07:00:01.516208Z,bald-macho-discover,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T07:00:02.13129Z,fix40,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX40, full spec, generated at build time"
+2026-12-15T07:00:02.859351Z,fix41,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX41, full spec, generated at build time"
+2026-12-15T07:00:03.59479Z,fix42,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX42, full spec, generated at build time"
+2026-12-15T07:02:41.283559Z,minirehs-per-pattern,0.1.1,0,0,https://github.com/emo-crab/minirehs-rs,"per_pattern backend of minirehs: per-pattern regex matching, correctness oracle and baseline."
+2026-12-15T07:02:42.829888Z,minirehs-engine,0.1.1,0,0,https://github.com/emo-crab/minirehs-rs,"engine backend of minirehs: Teddy bit-parallel multi-literal prefilter with neighborhood-window verification, plus a scalar Aho-Corasick reference path."
+2026-12-15T07:02:43.296218Z,minirehs-mvs,0.1.1,0,0,https://github.com/emo-crab/minirehs-rs,"mvs backend of minirehs: literal prefilter (Aho-Corasick) with shared regex matcher verification, neighborhood windows, existence fast-path and precise offsets."
+2026-12-15T07:02:44.301296Z,minirehs,0.1.1,0,0,https://github.com/emo-crab/minirehs-rs,Hyperscan-style compile-once/scan-once multi-regex batch matching engine in pure Rust.
+2026-12-15T07:05:58.587046Z,birdsong,0.1.0,0,0,https://github.com/forest-rs/birdsong,"A local CLI for tracking coding agent activity, attention requests and overlapping edits"
+2026-12-15T07:06:57.940491Z,fix43,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX43, full spec, generated at build time"
+2026-12-15T07:10:07.186891Z,bald-macho-driver-dylibs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T07:10:19.005675Z,axp-cu-core,0.1.0,0,0,https://github.com/ml-rust/axp-cu,"Core traits, types, errors, and coherence primitives for AXP computer-use"
+2026-12-15T07:10:22.045404Z,axp-cu-plugin-office,0.1.0,0,0,https://github.com/ml-rust/axp-cu,Optional Office (.xlsx) application plugin for axp-cu
+2026-12-15T07:10:30.370456Z,axp-cu-reactive,0.1.0,0,0,https://github.com/ml-rust/axp-cu,Reactive vision and grid target detection for AXP computer-use
+2026-12-15T07:10:35.308273Z,abap-syntax,0.1.0,0,0,https://github.com/nimble-123/kirigami,"Lossless, error-tolerant lexers and syntax primitives for ABAP and the CDS family (DDLS, DDLX, DCL, BDEF, SRVD), shared by kirigami and origami"
+2026-12-15T07:10:37.032068Z,kirigami-parser,0.1.0,0,0,https://github.com/nimble-123/kirigami,"Error-tolerant parser with a lossless syntax tree (rowan) for ABAP and the CDS family, used by the kirigami linter"
+2026-12-15T07:10:38.549334Z,kirigami-semantic,0.1.0,0,0,https://github.com/nimble-123/kirigami,"Object registry of the kirigami linter: abapGit objects, classes, interfaces and their methods across files"
+2026-12-15T07:10:39.929665Z,kirigami-rules,0.1.0,0,0,https://github.com/nimble-123/kirigami,"The lint rules of kirigami, one file per rule, in the spirit of abaplint"
+2026-12-15T07:10:40.775915Z,axp-cu-osworld,0.1.0,0,0,https://github.com/ml-rust/axp-cu,OSWorld guest VM HTTP backend for AXP computer-use
+2026-12-15T07:10:41.446461Z,kirigami-engine,0.1.0,0,0,https://github.com/nimble-123/kirigami,"The engine of the kirigami linter: configuration, profiles, file selection, rule runs, suppression and reporters"
+2026-12-15T07:10:45.331915Z,axp-cu-linux,0.1.0,0,0,https://github.com/ml-rust/axp-cu,Native Linux X11 and Wayland desktop backend for AXP computer-use
+2026-12-15T07:13:06.311691Z,karhutla-core,0.5.0,0,0,https://github.com/kunci115/karhutla,Core types and geometry for karhutla
+2026-12-15T07:13:11.763059Z,karhutla-io,0.5.0,0,0,https://github.com/kunci115/karhutla,Readers and writers for karhutla
+2026-12-15T07:13:16.933767Z,karhutla-events,0.5.0,0,0,https://github.com/kunci115/karhutla,Fire-event filtering and tracking
+2026-12-15T07:13:21.294272Z,karhutla-hazard,0.5.0,0,0,https://github.com/kunci115/karhutla,Weekly empirical fire hazard from satellite hotspots
+2026-12-15T07:13:27.170973Z,karhutla-validate,0.5.0,0,0,https://github.com/kunci115/karhutla,Compare fire events with reference data
+2026-12-15T07:13:54.315022Z,karhutla-loss,0.5.0,0,0,https://github.com/kunci115/karhutla,"Event loss tables, year loss tables and exceedance curves"
+2026-12-15T07:15:53.516896Z,ra_ap_hir-analysis,0.0.1-alpha.1,0,0,https://github.com/rust-lang/rust-analyzer,"Initial version of ra_ap_hir-analysis, do not use"
+2026-12-15T07:17:00.928552Z,fix44,0.1.0,0,0,https://github.com/nappa85/serde_fix,"FIX 4.4, full spec, generated at build time"
+2026-12-15T07:17:44.44083Z,safe-ratio,0.1.0,0,0,https://github.com/Josen-B/safe-ratio,"Count safe and unsafe lines of Rust code by Cargo package, directory, and repository"
+2026-12-15T07:18:20.223806Z,axp-cu-macos,0.1.0,0,0,https://github.com/ml-rust/axp-cu,Native macOS desktop backend for AXP computer-use
+2026-12-15T07:19:29.44176Z,decidertest,0.1.0,0,0,https://github.com/theogravity/decidertest,"Run only the Rust tests your change can break: crate reach, syn test discovery, a per-test coverage map and Perplexity Decider judgments, as a cargo nextest filter. A variant of jevtest 0.3.1."
+2026-12-15T07:19:45.305068Z,cambist,1.0.0,0,0,https://github.com/david-engelmann/cambist,Unified agent-economics and mechanism-design suite re-exporting all 11 Rust mechanism crates plus the embedded scalepan CRN core and ClearingFloor pipeline
+2026-12-15T07:20:02.976511Z,bald-macho-driver-lto,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
