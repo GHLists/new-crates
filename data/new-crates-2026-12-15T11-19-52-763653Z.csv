@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T10:19:47.593016Z,sparse-default-proc,1.0.0,0,0,https://github.com/RashingPro/sparse_default,Zero-cost partial `Default` implementation
+2026-12-15T10:19:50.612695Z,sparse-default,1.0.0,0,0,https://github.com/RashingPro/sparse_default,Zero-cost partial `Default` implementation
+2026-12-15T10:20:01.236063Z,laravel-rust-vat-core,0.1.1,0,0,https://github.com/bowerbird-si/laravel-rust-vat,"Rust port of ibericode/vat: framework-free EU VAT number validation, VIES verification, EU VAT rates, country helpers, and IP geolocation. Community package, not affiliated with Laravel."
+2026-12-15T10:20:04.10266Z,laravel-rust-vat,0.1.1,0,0,https://github.com/bowerbird-si/laravel-rust-vat,"Rust port of ibericode/vat: EU VAT number validation, VIES verification, EU VAT rates, country helpers, and IP geolocation. Community package, not affiliated with Laravel."
+2026-12-15T10:20:10.779632Z,bald-wasm-image-prefix,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T10:20:23.053812Z,databend-common-ast-visit-derive,0.1.0,0,0,https://github.com/databendlabs/databend/tree/main/src/query/ast/visit_derive,Walk and WalkMut derive macros for databend-common-ast
+2026-12-15T10:21:48.096888Z,laravel-rust-domain-parser-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-domain-parser,"Rust port of jeremykendall/php-domain-parser: framework-free Public Suffix List and IANA root-zone domain parser. Community package, not affiliated with Laravel."
+2026-12-15T10:21:51.437722Z,laravel-rust-domain-parser,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-domain-parser,"Rust port of jeremykendall/php-domain-parser: Public Suffix List and IANA root-zone domain parser. Community package, not affiliated with Laravel."
+2026-12-15T10:21:52.403311Z,prune-cli,0.0.1,0,0,,Prune: deterministic code-hygiene engine (binary: prune). Placeholder release; the full tool is coming soon.
+2026-12-15T10:25:38.030882Z,cgmrs,0.1.0,0,0,https://github.com/claricle/cgm-rs,CGM (ISO/IEC 8632) metafile model: binary-encoding framing and precision machinery
+2026-12-15T10:26:29.686885Z,huiyu-gui,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T10:26:34.842546Z,bc-engine,0.1.16,0,0,https://github.com/kotan-tech/boardcraft-engines,"BoardCraft Engines from the command line: install, update and run chess, shogi, xiangqi, go, draughts and mancala engines"
+2026-12-15T10:27:09.09098Z,claricle-cgm,0.1.0,0,0,https://github.com/claricle/cgm-rs,CGM (ISO/IEC 8632) metafile model: binary-encoding framing and precision machinery
+2026-12-15T10:30:01.974717Z,bald-wasm-image-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T10:30:53.785062Z,claricle-pdf,0.1.0,0,0,https://github.com/claricle/pdf-rs,"PDF document model: parse the byte structure into a typed, walkable model"
+2026-12-15T10:35:58.230981Z,gamecenter-locate,0.1.0,0,0,https://github.com/OpenKorabli/gamecenter-locate,Locate local Wargaming/Lesta/CN360 GameCenter instances and installed games (including Steam).
+2026-12-15T10:39:12.519839Z,ostiumcurl,0.0.1,0,0,https://github.com/tidesift/ostiumcurl,Sans-I/O Rust client family for Ostium
+2026-12-15T10:39:55.217613Z,pacificacurl-types,0.0.1,0,0,https://github.com/tidesift/pacificacurl,Pure no_std wire data models and serde codecs for Pacifica Exchange
+2026-12-15T10:40:02.058422Z,bald-wasm-imports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T10:41:45.211343Z,prolog-pro,0.1.0,0,0,https://codeberg.org/matteoredaelli/pro,A cross-implementation project and source-dependency manager for Prolog
+2026-12-15T10:41:55.069966Z,pacificacurl-proto,0.0.1,0,0,https://github.com/tidesift/pacificacurl,Transport-blind Sans-I/O protocol layer for Pacifica Exchange
+2026-12-15T10:42:15.551022Z,ty-backend_rust,0.1.0,0,0,https://gitlab.com/porky11/tyre,Ty to Rust source code generator
+2026-12-15T10:44:38.19697Z,hive-ratelimit-plugin,0.1.2,0,0,https://github.com/davidweterings/hive-ratelimit-plugin,Field-level GraphQL @rateLimit directives for Hive Router with in-memory and Redis sliding windows
+2026-12-15T10:46:08.424195Z,plaintext-core,0.1.8,0,0,https://github.com/backmeupplz/plaintext,Plaintext password manager: the cryptography and vault format every app shares
+2026-12-15T10:46:09.291384Z,plaintext-host,0.1.8,0,0,https://github.com/backmeupplz/plaintext,Plaintext's native-messaging host and the local channel to the desktop app
+2026-12-15T10:46:10.410022Z,plaintext-client,0.1.8,0,0,https://github.com/backmeupplz/plaintext,"Plaintext password manager: the client that syncs with the server, and the importers"
+2026-12-15T10:46:12.570512Z,plaintext-cli,0.1.8,0,0,https://github.com/backmeupplz/plaintext,Plaintext password manager: command line and MCP server
+2026-12-15T10:46:41.550993Z,pacificacurl,0.0.1,0,0,https://github.com/tidesift/pacificacurl,Sans-I/O Rust client family for Pacifica Exchange
+2026-12-15T10:47:07.970841Z,milk-rs,0.1.0,0,0,https://github.com/bixverse/milk-rs,"Rust port of MILK, recursive greedy radius-cover clustering into a tree"
+2026-12-15T10:49:58.20661Z,bald-elf,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for the Bald ELF linker.
+2026-12-15T10:50:07.901578Z,tradinglookup,0.1.0,0,0,https://github.com/tradinglookup/tradinglookup-rs,"Read-only Rust client for TradingLookup CC BY 4.0 open financial datasets: prop firms, retail CFD loss rates, economic calendar, global market hours, and UK crypto licence tracker."
+2026-12-15T10:50:16.363162Z,vectory-svg,0.1.0,0,0,https://github.com/claricle/vectory-rs,"SVG model, parsing, paths, transforms, and coverage"
+2026-12-15T10:52:16.487611Z,peridot-pjson,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,"Minimal JSON value, parser and writer (ported from Peridot rust/crates/peridot-planner/src/json.rs)."
+2026-12-15T10:52:23.123345Z,peridot-llm,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,"Provider layer: local OpenAI-compatible engines over loopback, Anthropic, OpenAI and Gemini via curl.exe."
+2026-12-15T10:52:28.430365Z,peridot-tools,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,read / write / edit / bash / grep tools and permission modes.
+2026-12-15T10:52:35.303778Z,peridot-agent-core,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,"Agent loop: model, tool calls, permission checks, results, repeat."
+2026-12-15T10:52:40.011859Z,peridot-pmem,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,BM25 project memory index and fact store used by the peridot CLI.
+2026-12-15T10:55:53.055689Z,vectory-vim,0.1.0,0,0,https://github.com/claricle/vectory-rs,"Vector Image Model, capabilities, and coverage ledger"
+2026-12-15T10:57:32.741805Z,archimedes-codes-harness-core,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,"Core platform-neutral Archimedes Codes agent harness: in-process AgentLoop, providers, provider_auth, compaction, events, persistence, and tool traits (desktop + mobile)"
+2026-12-15T10:58:06.443269Z,archimedes-codes-harness-web,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,"Web search, content extraction, SSRF-safe fetch, and web tools for the Archimedes Codes agent harness (desktop + mobile)"
+2026-12-15T10:58:34.170378Z,archimedes-codes-harness-codemode,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,Embedded QuickJS codemode sandbox and decoupled bridge for the Archimedes Codes agent harness (desktop only)
+2026-12-15T10:59:04.225387Z,ferrikit-core,0.5.1,0,0,https://github.com/whispem/ferrikit,"Core abstractions of ferrikit, a Rust reimplementation of scikit-learn."
+2026-12-15T10:59:04.516072Z,archimedes-codes-harness-coding,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,"Coding tools, filesystem/shell sandbox, boundary/policy/permission engine, childproc hygiene, and skills/agents discovery for the Archimedes Codes agent harness (desktop only)"
+2026-12-15T10:59:05.857297Z,ferrikit-numeric,0.5.1,0,0,https://github.com/whispem/ferrikit,Numerical routines shared by ferrikit crates: statistics with the semantics of NumPy and dense linear algebra.
+2026-12-15T10:59:07.656619Z,ferrikit-metrics,0.5.1,0,0,https://github.com/whispem/ferrikit,"Metrics of ferrikit, as sklearn.metrics."
+2026-12-15T10:59:08.473919Z,ferrikit-preprocessing,0.5.1,0,0,https://github.com/whispem/ferrikit,"Preprocessing estimators of ferrikit, as sklearn.preprocessing."
+2026-12-15T10:59:10.587435Z,ferrikit-linear,0.5.1,0,0,https://github.com/whispem/ferrikit,"Linear and baseline estimators of ferrikit: linear_model, svm, kernel_ridge, discriminant_analysis, isotonic, dummy and calibration."
+2026-12-15T10:59:32.476027Z,archimedes-codes-harness-mcp,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,"MCP client (stdio + streamable HTTP transports, OAuth 2.1, server manager, mcp proxy tool) for the Archimedes Codes agent harness (desktop only)"
+2026-12-15T10:59:35.880115Z,claricle-svg,0.1.0,0,0,https://github.com/claricle/vectory-rs,"The claricle SVG model: parse, walk, transform, serialize, and convert to the eikogram Vector Image Model"
+2026-12-15T10:59:58.200858Z,bald-macho,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for the Bald Mach-O linker.
+2026-12-15T11:01:22.807709Z,snapcall-macros,0.1.0,0,0,https://github.com/Leanks-Work/snapcall,Procedural macros for snapcall. Use the snapcall crate instead of depending on this one.
+2026-12-15T11:01:25.018054Z,snapcall,0.1.0,0,0,https://github.com/Leanks-Work/snapcall,"Record real calls to your functions and replay them as regression tests, with zero test code."
+2026-12-15T11:01:27.168132Z,cargo-snapcall,0.1.0,0,0,https://github.com/Leanks-Work/snapcall,"Cargo subcommand to inspect, prune and check the cases recorded by snapcall."
+2026-12-15T11:03:13.827162Z,peridot-cli,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,The `peridot` binary.
+2026-12-15T11:03:19.46104Z,crawlora-crunchyroll,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-crunchyroll,"Async Rust client for Crawlora's hosted Crunchyroll API. Access anime discovery, series, seasons and episodes, release schedules, and music videos. Requires a Crawlora API key."
+2026-12-15T11:04:09.189063Z,ferrikit,0.5.1,0,0,https://github.com/whispem/ferrikit,"scikit-learn reimplemented in Rust, with results checked against scikit-learn 1.9.1. Early stage: see the compatibility matrix."
+2026-12-15T11:04:52.170402Z,archimedes-codes-harness-worker,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,"Out-of-process stdio JSONL Worker runtime, Supervisor manager, subagent orchestration, and full desktop AgentLoop for the Archimedes Codes agent harness (desktop only)"
+2026-12-15T11:07:48.728163Z,lenis,0.1.0,0,0,https://github.com/prxavv/lenis,A Rust native port of Lenis smooth scroll for Dioxus (and possibly other frameworks soon).
+2026-12-15T11:09:58.546011Z,bald-pe,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for the Bald PE linker.
+2026-12-15T11:11:13.159231Z,lastpng-cli,0.0.0-bootstrap,0,0,https://github.com/homm/lastpng,Bootstrap package for configuring trusted publishing of lastpng-cli
+2026-12-15T11:13:23.80847Z,peridot-pmem-mcp,0.1.0,0,0,https://github.com/uncoalesced/PeridotCLI,MCP server exposing peridot project memory (pmem).
+2026-12-15T11:15:01.949178Z,archimedes-codes-harness,0.12.12,0,0,https://github.com/archimedes-codes/archimedes,"Umbrella agent harness crate — re-exports the full desktop coding harness (core, web, coding, codemode, mcp, worker)"
+2026-12-15T11:15:58.813155Z,claricle-png,0.1.0,0,0,https://github.com/claricle/png-rs,"PNG chunk model: parse the chunks of a PNG stream, view the standard chunk types typed, and round-trip the bytes"
+2026-12-15T11:18:11.566314Z,crawlora-mastodon,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-mastodon,"Async Rust client for Crawlora's hosted Mastodon API. Access public profiles and posts, timelines, trends, search, and server directories. Requires a Crawlora API key."
