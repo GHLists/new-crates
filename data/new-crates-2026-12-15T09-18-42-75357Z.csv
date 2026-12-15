@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T08:23:42.414631Z,gis-kml,0.1.0,0,0,https://github.com/wavey-ai/gis,Memory-bounded KML/KMZ XML parser and placemark/folder/overlay inventory
+2026-12-15T08:23:53.297064Z,ceradoc-rs,0.1.0,0,0,https://github.com/ceradoc/ceradoc,Rust core for Ceradoc: executes sealed grammar artifacts against the model-bindings tables (#390)
+2026-12-15T08:24:59.855723Z,claudible,0.1.0-rc.1,0,0,https://github.com/Athreyas/claudible,"Give Claude Code a voice: reads its replies aloud, skips the code, lives in your menu bar."
+2026-12-15T08:25:54.304235Z,crawlora-tradingview,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-tradingview,"Async Rust client for Crawlora's hosted TradingView API. Access market screeners, symbols and price history, economic calendars, options, and news. Requires a Crawlora API key."
+2026-12-15T08:26:49.566433Z,stream-runtime,0.1.0,0,0,https://github.com/saurabhjha443/stream-runtime,"Predictable bounded streaming for Tokio: backpressure, drop-triggered cancellation and structured termination."
+2026-12-15T08:26:53.038222Z,stream-runtime-axum,0.1.0,0,0,https://github.com/saurabhjha443/stream-runtime,Server-Sent Events adapter for stream-runtime on Axum.
+2026-12-15T08:30:10.033454Z,bald-macho-patch-snapshot,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T08:33:48.60129Z,gis-esri-basemaps,0.1.0,0,0,https://github.com/wavey-ai/gis,"ArcGIS / Esri basemap catalog, organization URL validation, and overlay allowlisting"
+2026-12-15T08:35:15.332389Z,doctwill-core,0.1.0,0,0,https://github.com/DocTwill/doctwill,"Document types, extraction limits and source coordinates for DocTwill"
+2026-12-15T08:35:20.819393Z,doctwill-layout,0.1.0,0,0,https://github.com/DocTwill/doctwill,Heading and document layout analysis for DocTwill
+2026-12-15T08:35:22.815213Z,doctwill-renderers,0.1.0,0,0,https://github.com/DocTwill/doctwill,Markdown and HTML table rendering with merged cells for DocTwill
+2026-12-15T08:35:24.605773Z,doctwill-chunking,0.1.0,0,0,https://github.com/DocTwill/doctwill,Source-aware document chunking and contextual passages for DocTwill
+2026-12-15T08:36:18.094152Z,bpf_explorer,0.1.0,0,0,https://github.com/amountainram/bpf_explorer,"Documentation of BPF program types, read from the Linux sources, for humans."
+2026-12-15T08:37:22.175358Z,doctwill-parsers,0.1.0,0,0,https://github.com/DocTwill/doctwill,"Native PDF, Office and structured data parsers for DocTwill"
+2026-12-15T08:40:06.172537Z,bald-macho-rel-support,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T08:43:49.45097Z,gis-esri-style,0.1.0,0,0,https://github.com/wavey-ai/gis,Pure-Rust ArcGIS FeatureServer drawingInfo renderer to MapLibre GL paint and legend translator
+2026-12-15T08:45:34.47713Z,pagesnob,0.1.0,0,0,https://github.com/websnob/websnob,"A headless test browser for websnob apps: fill forms, click buttons, follow redirects and validate HTML without a real browser."
+2026-12-15T08:45:34.898124Z,websnob_build,0.1.0,0,0,https://github.com/websnob/websnob,Build-script helpers for websnob apps.
+2026-12-15T08:45:35.786878Z,websnob_cli,0.1.0,0,0,https://github.com/websnob/websnob,"The websnob command: create, run, migrate, manage secrets for and deploy websnob applications."
+2026-12-15T08:45:36.635901Z,websnob_macros,0.1.0,0,0,https://github.com/websnob/websnob,Procedural macros for the websnob web framework.
+2026-12-15T08:45:39.909433Z,websnob,0.1.0,0,0,https://github.com/websnob/websnob,"A Rust CRUD framework optimized for fast tests: sync handlers, real-database integration tests, minimal JavaScript."
+2026-12-15T08:48:44.230223Z,hipg_proto,0.1.0,0,0,https://atomgit.com/i18n-site/rs,PostgreSQL v3 client framing and SCRAM authentication on hio buffers
+2026-12-15T08:48:57.628992Z,hipg_type,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Binary PostgreSQL types and borrowed values for hio
+2026-12-15T08:49:25.309228Z,doctwill,0.1.0,0,0,https://github.com/DocTwill/doctwill,"Extract documents into Markdown, structured tables and layout-aware chunks"
+2026-12-15T08:50:09.747143Z,bald-macho-write-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T08:50:48.880997Z,qtcloud-consult-cli,0.1.0,0,0,https://github.com/quanttide/qtcloud-consult,量潮咨询云命令行工具
+2026-12-15T08:50:54.826082Z,laravel-rust-json-diff-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-json-diff,"Rust port of swaggest/json-diff: framework-free JSON diff, rearrange, RFC 6902 patch, RFC 7396 merge patch, and RFC 6901 pointer. Community package, not affiliated with Laravel."
+2026-12-15T08:50:58.780989Z,laravel-rust-json-diff,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-json-diff,"Rust port of swaggest/json-diff: JSON diff, rearrange, RFC 6902 patch, RFC 7396 merge patch, and RFC 6901 pointer. Community package, not affiliated with Laravel."
+2026-12-15T08:52:31.76885Z,codync-sandbox,0.1.0,0,0,https://github.com/leepokai/codync-sandbox,"Run a process tree under an OS sandbox: macOS Seatbelt, Linux bubblewrap or Landlock, Windows MXC; writable roots, locked and hidden paths"
+2026-12-15T08:53:40.976743Z,gis-tiles,0.1.0,0,0,https://github.com/wavey-ai/gis,Pure-Rust Mapbox Vector Tiles (MVT v2.1) encoder/decoder and PMTiles v3 archive reader/writer
+2026-12-15T08:56:52.556771Z,avkit,0.1.0,0,0,https://github.com/0xhappyboy/avkit,"A Rust audio/video codec toolkit for parsing, demuxing, and decoding common formats into raw PCM and frames."
+2026-12-15T08:56:57.571336Z,looma,0.1.0,0,0,https://github.com/gsoultan/looma,"A zero-allocation data-parallel runtime: parallel loops, reductions and join with range stealing, nested work stealing and spin-then-park workers."
+2026-12-15T08:58:44.032679Z,laravel-rust-rrule-core,0.1.1,0,0,https://github.com/bowerbird-si/laravel-rust-rrule,"Rust port of rlanvin/php-rrule: framework-free RFC 5545 recurrence rules, recurrence sets, and human-readable formatting. Community package, not affiliated with Laravel."
+2026-12-15T08:58:47.296343Z,laravel-rust-rrule,0.1.1,0,0,https://github.com/bowerbird-si/laravel-rust-rrule,"Rust port of rlanvin/php-rrule: RFC 5545 recurrence rules, recurrence sets, and human-readable formatting. Community package, not affiliated with Laravel."
+2026-12-15T08:59:09.20459Z,fmgrep-watchman,0.3.0,0,0,https://github.com/pepeiborra/fmgrep,"A small synchronous watchman client: tokens, clocks and what changed since"
+2026-12-15T08:59:13.749575Z,fmgrep-vcs,0.3.0,0,0,https://github.com/pepeiborra/fmgrep,"Version-control probing for fmgrep: the git runner, repository layout, settings, index and attributes"
+2026-12-15T08:59:21.615284Z,fmgrep-index,0.3.0,0,0,https://github.com/pepeiborra/fmgrep,"The index of fmgrep: building, loading and searching a sharded FM-index of a tree"
+2026-12-15T09:00:03.76047Z,bald-pe-driver-extract,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T09:01:14.245921Z,doctwill-cli,0.1.0,0,0,https://github.com/DocTwill/doctwill,Convert documents and archives to Markdown or JSON from the command line
+2026-12-15T09:03:41.910148Z,gis-render,0.1.0,0,0,https://github.com/wavey-ai/gis,Pure-Rust headless static map renderer (anti-aliased PNG via tiny-skia and crisp SVG)
+2026-12-15T09:07:29.135501Z,laravel-rust-js-routes-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-js-routes,"Rust port of tightenco/ziggy: framework-free named route filtering, script-safe HTML output, file and TypeScript generation, and the ziggy-js route() helper. Community package, not affiliated with La…"
+2026-12-15T09:07:32.65665Z,laravel-rust-js-routes,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-js-routes,"Rust port of tightenco/ziggy: export named Laravel routes to JavaScript with filtering, @routes Blade output, file and TypeScript generation, and the route() helper. Community package, not affiliated…"
+2026-12-15T09:07:50.951008Z,dtls13,0.1.0,0,0,https://github.com/max3584/dtls13,"DTLS 1.3 (RFC 9147) and DTLS 1.2 (RFC 6347), sans-I/O, with hybrid X25519MLKEM768 key exchange"
+2026-12-15T09:09:40.814593Z,nnf-decoder,0.1.0,0,0,,"Unofficial decoder for the NSE F&O (NNF) multicast broadcast feed, with a pure-Rust LZO1Z decompressor"
+2026-12-15T09:10:10.855023Z,bald-pe-write-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T09:11:18.61094Z,sanggar-core,0.1.0,0,0,https://github.com/kunci115/sanggar,"Domain logic of Sanggar, a local-first studio for narrated vertical films: comics, stories, job queue, estimates. No I/O."
+2026-12-15T09:11:22.375802Z,sanggar-ad,0.1.0,0,0,https://github.com/kunci115/sanggar,"Product-ad logic for Sanggar: shots, compositing and music, with no I/O so it is testable without a model."
+2026-12-15T09:11:26.296653Z,sanggar-models,0.1.0,0,0,https://github.com/kunci115/sanggar,"Which files an AI model needs and how to download and verify them (manifests with sha256), for Sanggar."
+2026-12-15T09:11:33.677759Z,sanggar-media,0.1.0,0,0,https://github.com/kunci115/sanggar,"Reading and writing Sanggar output files: PNG pictures, WAV audio and file metadata."
+2026-12-15T09:11:40.044496Z,sanggar-store,0.1.0,0,0,https://github.com/kunci115/sanggar,SQLite persistence for Sanggar: job queue and studio state.
+2026-12-15T09:13:47.408992Z,gis-wasm,0.1.0,0,0,https://github.com/wavey-ai/gis,"WebAssembly bindings for wavey-ai/gis (geo_ops, projections, KML->GeoJSON, MVT, SVG rendering)"
+2026-12-15T09:16:26.916869Z,payday,0.1.0,0,0,https://github.com/PortalG/payday,A feature expansion crate to help developers get paid.
+2026-12-15T09:17:34.001509Z,omegacommander,0.7.1,0,0,https://github.com/kaytrance/Omega-Commander,Dual-pane desktop file manager
