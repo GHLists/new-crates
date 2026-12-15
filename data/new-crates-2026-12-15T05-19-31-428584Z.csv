@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T04:19:44.280728Z,iconoxus,0.1.0,0,0,https://github.com/spanlane/iconoxus,"Tailwind-free, zero-allocation-fast-path SVG icon renderer for Dioxus 0.8 (Web WASM and Blitz Native), powered by iconcore."
+2026-12-15T04:20:00.052826Z,iconoxus-lucide,0.1.0,0,0,https://github.com/spanlane/iconoxus,"Zero-geometry Dioxus 0.8 component wrappers for Lucide v1.91.0 icons, powered by iconcore-lucide and iconoxus."
+2026-12-15T04:20:06.899661Z,bald-arm-exidx,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T04:21:34.813067Z,cut-planning,0.1.0,0,0,https://github.com/0xdoublesharp/cut-planning,"Plan saw cuts and CNC routes, compare sheet use and machine time, and track reusable offcuts"
+2026-12-15T04:25:29.709608Z,huiyu-gui-render-vello-cpu,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T04:27:19.01888Z,laravel-rust-holidays-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-holidays,"Rust port of azuyalabs/yasumi: framework-free public holidays, movable feasts, filters, and working-day calculations. Community package, not affiliated with Laravel."
+2026-12-15T04:27:23.789711Z,laravel-rust-holidays,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-holidays,"Rust port of azuyalabs/yasumi: public holidays and working-day calculations for countries and sub-regions. Community package, not affiliated with Laravel."
+2026-12-15T04:28:17.830371Z,surfgram-albums,0.1.27,0,0,https://github.com/surfgram/surfgram,Album (media group) collector plugin for surfgram
+2026-12-15T04:28:40.150775Z,surfgram-stream,0.1.27,0,0,https://github.com/surfgram/surfgram,Streaming draft responses plugin for surfgram (Telegram message drafts)
+2026-12-15T04:29:09.044343Z,karats,0.1.0,0,0,https://github.com/dsvictor94/karats,"Money where the currency lives in the type, even when it's only known at runtime"
+2026-12-15T04:30:12.00246Z,bald-eh-dynamic,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T04:35:12.111515Z,yake-next,0.1.0,0,0,https://github.com/quesurifn/yake-next,"HTML-aware, corpus-informed, stopword-free, calibrated [0,1] keyphrase extraction in Rust — a principled improvement over YAKE"
+2026-12-15T04:35:50.942354Z,huiyu-gui-render-wgpu,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,"Huiyu GUI wgpu 渲染后端（GPU 光栅化，经 core 的 feature ""render-wgpu"" / 门面 feature ""wgpu"" 门控；与 tiny-skia 完全隔离的光栅后端）"
+2026-12-15T04:36:09.291743Z,cargo-robot-rust,0.1.0,0,0,https://github.com/carsonetb/robot-rust,CLI helper for robot-rust.
+2026-12-15T04:37:40.533785Z,nak-abi,0.1.0,0,0,https://github.com/nak-labs/nak,"Shared #![no_std] ABI types, binary format, and wire constants for NAK (nak://)."
+2026-12-15T04:37:43.631825Z,nak-ui,0.1.0,0,0,https://github.com/nak-labs/nak,"Immediate-mode #![no_std] UI builder, theme, and components shared by .nak guests and the nak shell."
+2026-12-15T04:37:46.354761Z,nak-pack,0.1.0,0,0,https://github.com/nak-labs/nak,"CLI and library for building, packing, Ed25519-signing, and verifying .nak (rv32im) applications."
+2026-12-15T04:37:47.519547Z,nak-sdk,0.1.0,0,0,https://github.com/nak-labs/nak,"Rust #![no_std] guest SDK for .nak applications (UI, state, routing, and nak:// networking)."
+2026-12-15T04:39:43.031425Z,limpia-pii-cv,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Cabo Verde PII rules (BI, NIF and phone numbers) for limpia"
+2026-12-15T04:39:45.973698Z,limpia-pii-st,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"São Tomé and Príncipe PII rules (BI, NIF and phone numbers) for limpia"
+2026-12-15T04:39:48.70668Z,limpia-pii-tl,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Timor-Leste PII rules (BI, NIF and phone numbers) for limpia"
+2026-12-15T04:40:08.992956Z,bald-elf-common-policy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T04:40:19.722784Z,mifit-exporter,0.1.0,0,0,https://github.com/1zun4/mifit-exporter,Export Mi Fit / Zepp Life scale readings to CSV or JSON from the command line.
+2026-12-15T04:43:11.622529Z,apick-api,1.0.0,0,0,https://github.com/lead788/apick-rust,"APICK Korean data and AI REST API client: 217 services for business, real estate, web data, OCR and document conversion."
+2026-12-15T04:46:48.199421Z,ocrleaf,0.1.0,0,0,https://github.com/mathbook3948/ocrleaf,"Reads the text of printed document images in pure Rust, with no trained model and a small memory bound"
+2026-12-15T04:50:06.627482Z,bald-elf-cross-refs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T04:51:04.027158Z,laravel-rust-secure-headers-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-secure-headers,"Rust port of bepsvpt/secure-headers: framework-free HTTP security headers serializer. Community package, not affiliated with Laravel."
+2026-12-15T04:51:13.394936Z,laravel-rust-secure-headers,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-secure-headers,"Rust port of bepsvpt/secure-headers: HTTP security headers and Laravel middleware. Community package, not affiliated with Laravel."
+2026-12-15T04:53:38.1388Z,nsh-perform,0.2.1,0,0,https://github.com/brynnjustherenow/nsh-perform,"Personal-project supplement to nsh-base: Spinner, SpinnerOverlay, Telegram-style UndoToast, GroupCard, and declarative Dynamic Island / Live Activity components for Native Shell (NSH) apps, in Rust a…"
+2026-12-15T04:54:02.105654Z,moascaffold,0.11.0,0,0,https://gitee.com/smoana/moana,Moana 工程生成及 QEMU 示例运行支持
+2026-12-15T04:58:47.803597Z,jh7110_pci_express,0.1.0,0,0,https://github.com/partsfoundry/jh7110_pci_express,"StarFive JH7110 PCI Express root complex logic: the PLDA XpressRICH bridge, the StarFive glue and the bring-up sequence"
+2026-12-15T05:00:08.091763Z,bald-elf-replace-inputs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T05:01:10.287796Z,laravel-acl,0.1.0,0,0,https://github.com/yajra/laravel-acl-rust,Roles and permissions for Laravel for Rust
+2026-12-15T05:02:23.988073Z,pysad,0.2.0,0,0,https://github.com/selimfirat/pysad,Pure-Rust streaming anomaly detection (zero Python dependency) — native core of PySAD.
+2026-12-15T05:04:59.356848Z,uov-is-pkc,0.1.1,0,0,https://github.com/r3e-network/uov-is-pkc,"UOV-Is-pkc (OV(16,160,64)-pkc) post-quantum signature scheme: key generation, signing and verification, with a C ABI for foreign callers"
+2026-12-15T05:06:28.778803Z,iconcore-tabler,0.1.0,0,0,https://github.com/spanlane/iconcore,Tabler Icons v3.59.0 static SVG icon descriptors for iconcore (#![no_std]).
+2026-12-15T05:06:35.00425Z,iconcore-phosphor,0.1.0,0,0,https://github.com/spanlane/iconcore,Phosphor Icons v2.1.1 static SVG icon descriptors (6 weights) for iconcore (#![no_std]).
+2026-12-15T05:06:39.473256Z,iconcore-remix,0.1.0,0,0,https://github.com/spanlane/iconcore,Remix Icon v4.8.0 static SVG icon descriptors for iconcore (#![no_std]).
+2026-12-15T05:06:46.129095Z,iconcore-hugeicons,0.1.0,0,0,https://github.com/spanlane/iconcore,Hugeicons Core Free v4.5.0 static SVG icon descriptors for iconcore (#![no_std]).
+2026-12-15T05:08:20.221728Z,iconoxus-tabler,0.1.0,0,0,https://github.com/spanlane/iconoxus,"Zero-geometry Dioxus 0.8 component wrappers for Tabler Icons v3.59.0, powered by iconcore-tabler and iconoxus."
+2026-12-15T05:09:48.112627Z,iconoxus-phosphor,0.1.0,0,0,https://github.com/spanlane/iconoxus,"Zero-geometry Dioxus 0.8 component wrappers for Phosphor Icons v2.1.1 (6 weights), powered by iconcore-phosphor and iconoxus."
+2026-12-15T05:10:04.506526Z,bald-elf-section-edits,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T05:10:10.272308Z,xabraw,0.0.6,0,0,https://git.luiz.pro/xabraw/xabraw,"Minimalist agent harness speaking OpenAI-compatible chat completions, built for local endpoints"
+2026-12-15T05:11:56.35785Z,overprint-backplane,0.1.0,0,0,https://github.com/Dirdmaster/overprint,Versioned Silk artwork integration for Backplane with a prebuilt editor and guarded host interface
+2026-12-15T05:13:31.854787Z,topcoat-comments,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-comments,"Anchor discussions to tasks with replies, mentions, reactions and resolution"
+2026-12-15T05:15:45.826276Z,topcoat-presence,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-presence,"Show online teammates, live cursors and editing status"
+2026-12-15T05:16:17.618662Z,topcoat-activity,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-activity,"Group, filter and export a project activity history"
+2026-12-15T05:17:29.194112Z,schlieren-core,0.1.0,0,0,https://github.com/david-engelmann/schlieren,"Zero-copy safetensors weight-diff geometry, GMT-Hybrid symmetry invariants, and Ed25519 MechEval attestations"
+2026-12-15T05:18:20.219818Z,schlieren-report,0.1.0,0,0,https://github.com/david-engelmann/schlieren,Single-file zero-CDN interactive HTML5 Model Diff Card and JSON renderer for schlieren
+2026-12-15T05:18:51.146523Z,schlieren,0.1.0,0,0,https://github.com/david-engelmann/schlieren,"Standalone white-box weight-diff, mechanistic circuit audit, and safety workbench CLI"
