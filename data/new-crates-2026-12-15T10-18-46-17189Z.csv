@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T09:19:51.711078Z,astercurl,0.0.1,0,0,https://github.com/tidesift/astercurl,Sans-I/O Rust client family for AsterDEX V3
+2026-12-15T09:20:04.844983Z,bald-resolve-extract,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T09:22:41.522853Z,terrarium,0.1.0,0,0,https://github.com/udoprog/terrarium,"A filesystem abstraction providing in memory, real, or staged filesystems."
+2026-12-15T09:28:33.674672Z,libpzip,0.1.0,0,0,https://github.com/DelftThreatIntelligenceLab/pzip,"Flow-aware pcap compression: the .pz archive format, its transforms and filtered reads"
+2026-12-15T09:28:35.15861Z,pzip-cli,0.1.0,0,0,https://github.com/DelftThreatIntelligenceLab/pzip,"pzip: flow-aware pcap compressor with filtered reads, built on libpzip"
+2026-12-15T09:29:55.063417Z,merge-yaml,0.1.1,0,0,https://github.com/swq123459/merge-yaml,"Deep merge two YAML documents, with identity based merging of sequences"
+2026-12-15T09:30:04.034623Z,bald-wasm-archive-lto,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T09:31:28.175664Z,qtconsult-cli,0.1.0-alpha.4,0,0,https://github.com/quanttide/qtconsult,量潮咨询命令行工具
+2026-12-15T09:32:31.933897Z,bgpu,0.0.1,0,0,https://github.com/Bloom-Engine/engine,"Bloom GPU: the Bloom engine's own GPU layer (Metal, Vulkan, Direct3D 12, WebGPU) as a standalone crate. Name reserved; the first real release is in progress."
+2026-12-15T09:37:53.456989Z,nadocurl-types,0.0.1,0,0,https://github.com/tidesift/nadocurl,Pure no_std wire data models and serde codecs for Nado Exchange
+2026-12-15T09:37:55.649183Z,nadocurl-proto,0.0.1,0,0,https://github.com/tidesift/nadocurl,Transport-blind Sans-I/O protocol layer for Nado Exchange
+2026-12-15T09:37:57.587146Z,nadocurl,0.0.1,0,0,https://github.com/tidesift/nadocurl,Sans-I/O Rust client family for Nado Exchange
+2026-12-15T09:40:09.278013Z,bald-wasm-finish,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T09:43:51.754206Z,cowsh-fdt,0.4.1,0,0,https://github.com/suhaibbinyounis/cowsh,Pure-Rust ARM64 Flattened Device Tree (FDT) builder for cowsh
+2026-12-15T09:43:52.528728Z,cowsh-hv,0.4.1,0,0,https://github.com/suhaibbinyounis/cowsh,Safe Rust bindings to macOS Hypervisor.framework (ARM64) for cowsh
+2026-12-15T09:43:56.197552Z,cowsh-vmm,0.4.1,0,0,https://github.com/suhaibbinyounis/cowsh,Copy-on-Write ARM64 Linux microVM VMM for Apple Silicon
+2026-12-15T09:43:59.831291Z,cowsh-sdk,0.4.1,0,0,https://github.com/suhaibbinyounis/cowsh,"Embeddable Rust SDK for cowsh Copy-on-Write ARM64 Linux microVMs, pools, Cowfile builds, and matrix runs"
+2026-12-15T09:44:03.143602Z,cowsh,0.4.1,0,0,https://github.com/suhaibbinyounis/cowsh,Sub-2ms Copy-on-Write ARM64 Linux microVM shell for Apple Silicon
+2026-12-15T09:44:45.7883Z,i2c-target,0.1.0,0,0,https://github.com/Georges760/i2c-target-rs,"The target side of an I2C bus: a trait for device models, and an embedded-hal controller to test drivers against them."
+2026-12-15T09:45:33.925193Z,cellix-wire,0.38.0,0,0,https://github.com/quill-27f/cellix,The protocol between a Cellix workspace's server and the windows attached to it
+2026-12-15T09:47:00.571646Z,grvtcurl-types,0.0.1,0,0,https://github.com/tidesift/grvtcurl,Pure no_std wire data models and serde codecs for GRVT Exchange
+2026-12-15T09:47:03.383406Z,grvtcurl-proto,0.0.1,0,0,https://github.com/tidesift/grvtcurl,Transport-blind Sans-I/O protocol layer for GRVT Exchange
+2026-12-15T09:47:06.892381Z,grvtcurl,0.0.1,0,0,https://github.com/tidesift/grvtcurl,Sans-I/O Rust client family for GRVT Exchange
+2026-12-15T09:47:55.349778Z,asterope-catalog,0.2.0,0,0,https://github.com/SpaceEngineerSS/asterope,The star catalog built into Asterope: 8 870 Hipparcos stars to V 6.5 as an .astc file
+2026-12-15T09:50:02.489144Z,bald-wasm-gc-roots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T09:50:25.194333Z,ichnos-kev,0.1.0,0,0,https://github.com/alienx5499/Ichnos,"Streaming, memory-safe reader for QNX 8.0 tracelogger .kev files"
+2026-12-15T09:50:28.546334Z,ichnos-core,0.1.0,0,0,https://github.com/alienx5499/Ichnos,"Thread, sync and latency analysis of QNX tracelogger events: finds priority inversions"
+2026-12-15T09:50:33.752007Z,ichnos-report,0.1.0,0,0,https://github.com/alienx5499/Ichnos,"The report, gate and splash text of ichnos, from a QNX trace summary; no I/O"
+2026-12-15T09:50:37.902097Z,ichnos-cli,0.1.0,0,0,https://github.com/alienx5499/Ichnos,Reports and a CI latency gate for QNX tracelogger traces
+2026-12-15T09:52:10.709445Z,max7314,0.1.0,0,0,https://github.com/Georges760/max7314-rs,"Platform-agnostic Rust driver for the MAX7314 18-port I/O expander with LED intensity control, and a model of the device."
+2026-12-15T09:52:34.121476Z,pixelui-font-zh-hans,0.1.0,0,0,,Optional Simplified Chinese pixel-font data for pixelui
+2026-12-15T09:55:54.818482Z,ty-expand,0.1.0,0,0,https://gitlab.com/porky11/tyre,Import and T header expansion for Ty sources
+2026-12-15T09:57:53.518707Z,fuyao-client,0.1.0,0,0,https://github.com/tutu702/fuyao-client,"Unofficial Rust SDK for the THS (Tonghuashun) Fuyao financial data API: A-share prices, financials, indices and special data"
+2026-12-15T10:00:04.756319Z,bald-wasm-gc-walk,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T10:00:20.389634Z,pixelui,0.1.0,0,0,https://github.com/AllenDang/PixelUI,A CPU-rendered Rust desktop UI toolkit for pixel art tools and AI-generated interfaces
+2026-12-15T10:00:21.421884Z,huiyu-gui-core,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T10:01:56.374267Z,huiyu-gui-platform-desktop,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,HuiYu GUI 桌面平台 backend：winit 阻塞事件循环接缝 + 原生 tokio Executor + Windows DPI 感知声明
+2026-12-15T10:02:52.736979Z,huiyu-gui-platform-android,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,HuiYu GUI Android 平台 backend：winit 阻塞事件循环接缝（with_android_app）+ 原生 tokio Executor + ANativeWindow 直写呈现面
+2026-12-15T10:02:59.550677Z,numers,0.1.0,0,0,https://github.com/partum55/numers,NumPy-style n-dimensional arrays in pure Rust
+2026-12-15T10:05:54.297007Z,huiyu-gui-platform-web,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,HuiYu GUI Web 平台 backend：winit 非阻塞事件循环接缝（spawn_app）+ tokio_with_wasm Executor + WebApp 启动窗口回投
+2026-12-15T10:06:34.243394Z,ostiumcurl-types,0.0.1,0,0,https://github.com/tidesift/ostiumcurl,Pure no_std wire data models and serde codecs for Ostium
+2026-12-15T10:06:36.484133Z,ostiumcurl-proto,0.0.1,0,0,https://github.com/tidesift/ostiumcurl,Transport-blind Sans-I/O protocol layer for Ostium
+2026-12-15T10:08:56.296551Z,anyswap-ffi,1.15.0,0,0,https://github.com/Blockstream/anyswap,"Kotlin and Swift bindings for AnySwap, generated with UniFFI: swaps between Lightning and on-chain Bitcoin or Liquid"
+2026-12-15T10:10:03.97498Z,bald-wasm-image-layout,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T10:10:08.5365Z,linguist-cli,0.2.0,0,0,https://github.com/drshade/linguist,Identify programming languages in files and summarize repositories
+2026-12-15T10:11:21.926683Z,crawlora-steam,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-steam,"Async Rust client for Crawlora's hosted Steam API. Access store catalogue, app details, reviews, charts, community guides, and achievements. Requires a Crawlora API key."
+2026-12-15T10:16:01.314652Z,huiyu-gui-platform-ios,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,HuiYu GUI iOS 平台 backend：winit 事件循环接缝 + Metal(CAMetalLayer) 呈现表面 + 原生 tokio Executor
