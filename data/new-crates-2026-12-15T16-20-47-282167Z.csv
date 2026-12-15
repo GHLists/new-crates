@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T15:24:47.704841Z,utopia-schedule,0.1.0,0,0,https://github.com/appwrite/appwrite,"A scheduler that reconciles schedules from a source of truth and dispatches cron, interval, delayed and fixed-time occurrences without silently skipping a run."
+2026-12-15T15:29:37.947562Z,shtml,0.1.0,0,0,https://codeberg.org/gbargoud/shtml-rs,Rust implementation of HTML Server Side Includes
+2026-12-15T15:30:29.362657Z,bifrost-sasl,0.1.0,0,0,https://github.com/folknor/bifrost,Shared SASL clients and policy for the bifrost protocol clients
+2026-12-15T15:30:30.186353Z,bifrost-types-macros,0.1.0,0,0,https://github.com/folknor/bifrost,Code generation for the bifrost-types Account trait
+2026-12-15T15:30:31.606601Z,fipe-embed,0.2.3,0,0,https://github.com/ds1sqe/fipe,Run results and the data an embedder exchanges
+2026-12-15T15:30:32.735686Z,bifrost-types,0.1.0,0,0,https://github.com/folknor/bifrost,"Shared Account trait, sync events, and capability types for the bifrost workspace"
+2026-12-15T15:30:35.551641Z,bifrost-mime,0.1.0,0,0,https://github.com/folknor/bifrost,"RFC 5322 / MIME parsing, header decoding, body selection and message rendering for the bifrost workspace"
+2026-12-15T15:30:36.460515Z,bifrost-net-core,0.1.0,0,0,https://github.com/folknor/bifrost,"Account plumbing shared by every bifrost protocol client: credentials, OAuth token sources, bandwidth budgets and meters, and the transport error with its account-error projection. No HTTP stack."
+2026-12-15T15:30:50.889496Z,xmp-policy-core,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:30:54.000864Z,xmp-policy-engine,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:30:57.030884Z,xmp-policy-wasm,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:30:59.709494Z,xmp-shim-host,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:31:03.483335Z,xmpai-provider-host,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:32:44.532718Z,pearl-openai-responses,0.5.0,0,0,https://github.com/OverbearingPearl/pearl-provider,The OpenAI Responses API wire for pearl-provider.
+2026-12-15T15:32:59.447228Z,pearl-anthropic-messages,0.5.0,0,0,https://github.com/OverbearingPearl/pearl-provider,The Anthropic Messages API wire for pearl-provider.
+2026-12-15T15:33:15.614745Z,pearl-gemini-generate-content,0.5.0,0,0,https://github.com/OverbearingPearl/pearl-provider,The native Gemini generateContent wire for pearl-provider.
+2026-12-15T15:33:33.723992Z,pearl-protocols,0.5.0,0,0,https://github.com/OverbearingPearl/pearl-provider,Selects a concrete model protocol and routes requests through pearl-provider.
+2026-12-15T15:35:25.767656Z,utopia-storage,0.1.0,0,0,https://github.com/utopia-rs/storage,"File storage devices: the local disk and S3-compatible object stores (AWS, DigitalOcean Spaces, Backblaze, Linode, Wasabi), with chunked uploads, conditional writes, telemetry and upload validators."
+2026-12-15T15:36:20.967921Z,embedts-device,0.1.0,0,0,https://github.com/umbrella22/EmbedTypescript,Allocation-free EmbedTS device services and provider contract
+2026-12-15T15:38:02.640239Z,embedts-ui-rslvgl,0.1.0,0,0,https://github.com/umbrella22/EmbedTypescript,EmbedTS ABI 4 view adapter for an existing LVGL instance
+2026-12-15T15:38:09.144013Z,embedts-runtime,0.6.0-dev.1,0,0,https://github.com/umbrella22/EmbedTypescript,Executor-neutral no_std runtime for compiled EmbedTS applications
+2026-12-15T15:38:36.280261Z,vix-data-grid,3.2.0,0,0,https://github.com/vixide/vix,"One row-and-column grid view for Vix's tables: display-width cell fitting, remembered scroll offsets, sampled column widths and virtual scrolling, drawn over a small trait each grid implements."
+2026-12-15T15:38:40.605061Z,onyx-ml,0.1.0,0,0,https://github.com/kadirtikil/onyx,"Run ONNX models in-process: a standard weights store, a model registry, and a session pool that is safe next to Tokio."
+2026-12-15T15:38:43.673653Z,capitalcom-rs,0.1.0,0,0,https://github.com/strange-dv/capitalcom-rs,Async client for the Capital.com REST and WebSocket trading API
+2026-12-15T15:40:02.518705Z,embedts-builder,0.6.0-dev.1,0,0,https://github.com/umbrella22/EmbedTypescript,TypeScript compiler and application packager for embedded hosts
+2026-12-15T15:40:06.908882Z,bifrost-net,0.1.0,0,0,https://github.com/folknor/bifrost,"Shared HTTP transport for the bifrost HTTP protocol clients (JMAP, Gmail, Graph, CardDAV, CalDAV)"
+2026-12-15T15:40:29.908162Z,fipe-format,0.2.3,0,0,https://github.com/ds1sqe/fipe,Formatting Fipe source
+2026-12-15T15:41:07.690513Z,xmp-host-filesystem,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:46:44.71236Z,chanchan_macro,0.1.1,0,0,,No more hell of messages for inter-thread method invocation. And lighter than Actors.
+2026-12-15T15:48:03.751557Z,rt_sonic,0.1.0,0,0,https://github.com/MF-Room/rt_sonic,"Real-time tempo and beat tracking from an audio input: BPM, beat phase and beat count, for light shows and sequencers that follow the music."
+2026-12-15T15:49:30.568082Z,chanchan,0.1.1,0,0,https://github.com/heipiao233/chanchan,No more hell of messages for inter-thread method invocation. And lighter than actor frameworks.
+2026-12-15T15:49:30.568659Z,mathema-fonts,0.1.0,0,0,https://github.com/DevExzh/mathema,Compile Mathema's Latin Modern source fonts into immutable renderer tables
+2026-12-15T15:49:44.449292Z,ttyif,0.1.0,0,0,https://github.com/d-e-s-o/ttyif.git,Run a command on a pseudo-terminal iff its own standard output is a terminal.
+2026-12-15T15:50:10.164902Z,mathema,0.1.0,0,0,https://github.com/DevExzh/mathema,"Convert math formulas between LaTeX, MathML, OMML, MTEF, and UnicodeMath via a shared AST"
+2026-12-15T15:50:26.855982Z,bifrost-smtp,0.1.0,0,0,https://github.com/folknor/bifrost,SMTP client for Rust
+2026-12-15T15:50:32.376893Z,fipe-semantic,0.2.3,0,0,https://github.com/ds1sqe/fipe,"Declarations, resolution, types, typing, limits, and inference"
+2026-12-15T15:51:12.484783Z,xmp-host-sqlite,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T15:51:51.241515Z,arkond,1.0.0,0,0,https://github.com/a-rk-on/arkon,"Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory recurrent runtime daemon (0 external crates, 0 B KV-cache). Science(Honesty) = Result."
+2026-12-15T15:52:02.143926Z,arkon,1.0.0,0,0,https://github.com/a-rk-on/arkon,"Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory recurrent runtime daemon (0 external crates, 0 B KV-cache). Science(Honesty) = Result."
+2026-12-15T15:52:12.767457Z,a-rk-on,1.0.0,0,0,https://github.com/a-rk-on/arkon,"Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory recurrent runtime daemon (0 external crates, 0 B KV-cache). Science(Honesty) = Result."
+2026-12-15T15:52:23.591485Z,a-rk-0n,1.0.0,0,0,https://github.com/a-rk-on/arkon,"Arkon standalone native Rust + Portable C11 Q14.18 deterministic fixed-memory recurrent runtime daemon (0 external crates, 0 B KV-cache). Science(Honesty) = Result."
+2026-12-15T15:56:49.615227Z,sockettop,1.0.0,0,0,https://github.com/harrisonlake/sockettop,"See every socket on Linux and the program behind it, live in your terminal"
+2026-12-15T15:59:12.328209Z,utopia-cache,0.1.0,0,0,https://github.com/utopia-rs/cache,"Key-value caching with expiring entries over memory, files, Redis, Redis Cluster, Memcached and Hazelcast, with sharding, pooling, circuit breaking and purge-safe versioned writes."
+2026-12-15T15:59:26.678176Z,utopia-system,0.1.0,0,0,https://github.com/utopia-rs/system,"Environment variables and machine facts: OS, architecture, CPU, memory, disk, IO and network."
+2026-12-15T16:00:25.707804Z,midwess-hero-macros,1.6.0,0,0,https://github.com/Midwess/hero,Attribute macros for midwess-hero: the process allocator and its memory profile
+2026-12-15T16:00:28.997475Z,fipe-capture,0.2.3,0,0,https://github.com/ds1sqe/fipe,Host requirements of a checked unit
+2026-12-15T16:00:50.535768Z,daf-crypto,0.3.4,0,0,https://github.com/Metis-Avionics/theDAF,ML-KEM/ML-DSA sealed-envelope authority for the Data Access Factory (DAF)
+2026-12-15T16:00:50.559589Z,bifrost-sync,0.1.0,0,0,https://github.com/folknor/bifrost,"Sync engine that drives bifrost-types Account implementations: scheduler, backfill, push reconciliation, mutation pipeline."
+2026-12-15T16:00:51.015348Z,ergmkit,0.1.0,0,0,https://github.com/EpiModel/ergmkit,Simulation of ERGMs and separable temporal ERGMs (STERGMs): tergm's time step and exact draws from dyad-independent models
+2026-12-15T16:01:11.891618Z,phoenixgitlab,3.0.0,0,0,https://gitlab.in2p3.fr/CTA-LAPP/PHOENIX_LIBS2/citoolkit/PhoenixGitlab,Creates and configures GitLab projects with the Phoenix CI toolkit's standard settings
+2026-12-15T16:01:16.70062Z,xmp-guest-agent,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T16:01:23.622541Z,utopia-http,0.1.0,0,0,https://github.com/utopia-rs/http,"An HTTP framework on hyper: routes, hooks, parameters with validators, requests and responses."
+2026-12-15T16:02:18.107525Z,build-py,0.1.0,0,0,https://github.com/arteniusss/build-py,A minimal crate that generates Rust code using Python.
+2026-12-15T16:03:29.619569Z,stable-flight-pilot,0.4.0,0,0,https://github.com/wboayue/stable-flight,Companion-computer program for a Stable Flight flight controller: owns its native link and hosts the MAVLink ground-station bridge and later mission and planning services
+2026-12-15T16:03:48.419306Z,lazytarget,0.1.0,0,0,,a minimal tui for running targets without remembering flags
+2026-12-15T16:07:40.771863Z,orkosi,0.1.0,0,0,https://github.com/Orkosi/orkosi-rust,"The official Rust library for the Orkosi API: create products, run tasks, publish to social networks and manage ads from your own code."
+2026-12-15T16:09:29.590916Z,pglens,0.2.0,0,0,https://github.com/AusafKhan144/pglens,"Fast PostgreSQL log analyzer: pgBadger-compatible reports from stderr, csvlog, jsonlog, syslog, RDS, Cloud SQL/AlloyDB and PgBouncer logs"
+2026-12-15T16:09:42.122626Z,playdesk-probe,0.1.0,0,0,https://github.com/frakw/playdesk,"Lightweight in-app telemetry and semantic driver probe for playdesk (frame timing, input latency, named actions, custom UI tree)"
+2026-12-15T16:10:30.197616Z,fipe-host-contract,0.2.3,0,0,https://github.com/ds1sqe/fipe,The types a Fipe host provider builds and receives
+2026-12-15T16:10:36.031436Z,playdesk,0.1.0,0,0,https://github.com/frakw/playdesk,"Let an AI agent drive and measure desktop apps over SSH, with text instead of screenshots"
+2026-12-15T16:10:57.081813Z,playdesk-hub,0.1.0,0,0,https://github.com/frakw/playdesk,Cross-platform build & device-lab control plane and web dashboard for playdesk
+2026-12-15T16:11:09.892058Z,bifrost-dav-core,0.1.0,0,0,https://github.com/folknor/bifrost,Private shared WebDAV layer for the bifrost CalDAV and CardDAV clients
+2026-12-15T16:11:21.115062Z,xmp-desktop,0.0.1,0,0,,Reserved name for the XMP agent toolkit. This placeholder contains no code.
+2026-12-15T16:12:23.831749Z,utopia-config,0.1.0,0,0,https://github.com/appwrite/appwrite,"Typed application configuration: a struct loaded from environment variables and YAML files, each field checked by a Utopia validator."
+2026-12-15T16:15:22.816487Z,bald-macho-rel-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:15:55.869773Z,bald-macho-relink-probe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:16:13.624956Z,bald-macho-symbol-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:16:24.628306Z,graphitty,0.1.1,0,0,https://github.com/Elizafox/graphitty,"Render framebuffers in a terminal with coloured text, Kitty graphics, or SIXEL."
+2026-12-15T16:16:40.302349Z,bald-macho-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:18:23.961825Z,async-lattice-core,0.2.0,0,0,https://github.com/F000NKKK/async-lattice,"Runtime-agnostic async primitives for the Lattice networking stack: executor contracts, deadlines, and a fair semaphore with canonical Materia memory primitives."
+2026-12-15T16:18:27.041589Z,async-lattice-platform,0.2.0,0,0,https://github.com/F000NKKK/async-lattice,Platform-neutral readiness contracts for Async Lattice.
+2026-12-15T16:18:33.91727Z,async-lattice-backend-native,0.2.0,0,0,https://github.com/F000NKKK/async-lattice,Shared native readiness driver for Async Lattice.
+2026-12-15T16:18:39.416165Z,async-lattice-backend-darwin,0.2.0,0,0,https://github.com/F000NKKK/async-lattice,Caller-driven native kqueue readiness backend for Async Lattice.
+2026-12-15T16:18:43.723576Z,async-lattice-backend-linux,0.2.0,0,0,https://github.com/F000NKKK/async-lattice,Caller-driven native epoll readiness backend for Async Lattice.
+2026-12-15T16:19:09.028735Z,bald-macho-incr-pull,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:20:01.986366Z,bald-macho-rel-rewrite,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T16:20:29.935771Z,fipe-lowering,0.2.3,0,0,https://github.com/ds1sqe/fipe,Lowering the typed tree to the checked tree
