@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T11:19:57.661685Z,bald-wasm,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for the Bald WebAssembly linker.
+2026-12-15T11:20:26.469853Z,time-travel-simulator,0.1.0,0,0,https://github.com/Cobalt-Labs/deterministic-simulator-and-time-travel-debugger,A lightweight deterministic event simulator with snapshot-based rewind and branching.
+2026-12-15T11:21:36.514955Z,pg-faults,0.1.0,0,0,https://github.com/mnevfel/pg-faults,A PostgreSQL-aware fault-injection proxy for tests: parses wire protocol v3 frames and applies faults by message type.
+2026-12-15T11:22:55.269558Z,oxploit,0.0.0,0,0,,oxploit
+2026-12-15T11:24:10.110535Z,tak-rs,0.1.0,0,0,https://github.com/Shizuku-in/tak-rs,TAK lossless audio codec
+2026-12-15T11:25:54.904938Z,vici,0.3.0,0,0,https://github.com/dbalmain/vici,"A headless vi editing core: modes, motions, operators, text objects, undo and dot-repeat, with no view attached"
+2026-12-15T11:30:02.560236Z,bald-wasm-memory-layout,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T11:30:14.749287Z,maunote,0.2.0,0,0,https://code.maunote.dev,A language for plain-text math worksheets
+2026-12-15T11:31:09.835393Z,s7commplus-rust,0.1.0,0,0,https://github.com/gijzelaerr/s7commplus-rust,"Unofficial client for the Siemens S7CommPlus protocol (S7-1200/S7-1500): TLS, V1 SessionKey, symbolic tags, subscriptions and alarms"
+2026-12-15T11:32:31.814163Z,postscript-core,0.1.0,0,0,https://github.com/claricle/postscript-rs,PostScript tokenizer/parser producing the token/cst stream for the typed Model::Program (parity with the Ruby lexer + ast_builder)
+2026-12-15T11:33:43.239386Z,picobox-abi,0.1.1,0,0,https://github.com/picovm/picobox,"A picoVM for unmodified container images: deterministic, branchable agent environments via kernel–VMM co-design"
+2026-12-15T11:33:43.700555Z,picobox-image,0.1.1,0,0,https://github.com/picovm/picobox,"A picoVM for unmodified container images: deterministic, branchable agent environments via kernel–VMM co-design"
+2026-12-15T11:33:44.359984Z,picobox-vmm,0.1.1,0,0,https://github.com/picovm/picobox,"A picoVM for unmodified container images: deterministic, branchable agent environments via kernel–VMM co-design"
+2026-12-15T11:33:46.015186Z,picobox-runtime,0.1.1,0,0,https://github.com/picovm/picobox,"A picoVM for unmodified container images: deterministic, branchable agent environments via kernel–VMM co-design"
+2026-12-15T11:33:47.903912Z,picobox-oci,0.1.1,0,0,https://github.com/picovm/picobox,"A picoVM for unmodified container images: deterministic, branchable agent environments via kernel–VMM co-design"
+2026-12-15T11:36:46.62805Z,claricle-ps,0.1.0,0,0,https://github.com/claricle/postscript-rs,The claricle PostScript crate: the published face of the postscript-rs engine
+2026-12-15T11:38:08.627798Z,edgecurl-types,0.0.1,0,0,https://github.com/tidesift/edgecurl,Pure no_std wire data models and serde codecs for edgeX V2
+2026-12-15T11:38:10.680886Z,edgecurl-proto,0.0.1,0,0,https://github.com/tidesift/edgecurl,Transport-blind Sans-I/O protocol layer for edgeX V2
+2026-12-15T11:38:12.63238Z,edgecurl,0.0.1,0,0,https://github.com/tidesift/edgecurl,Sans-I/O Rust client family for edgeX V2
+2026-12-15T11:38:24.127981Z,amafloat-core,0.1.0,0,0,https://github.com/AmaLS367/AmaFloat,"Lossless BF16 weight compression: Huffman codec, .amaf container with CRC-32, CPU decoder and GPU weight layout (pure Rust)"
+2026-12-15T11:40:02.744863Z,bald-wasm-memory-values,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T11:44:00.020933Z,laravel-rust-mail-mime-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-mail-mime,"Rust port of zbateson/mail-mime-parser: framework-free streaming MIME email parser and message editor. Community package, not affiliated with Laravel."
+2026-12-15T11:44:02.938265Z,laravel-rust-mail-mime,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-mail-mime,"Rust port of zbateson/mail-mime-parser: streaming MIME email parser and message editor. Community package, not affiliated with Laravel."
+2026-12-15T11:44:55.428993Z,openapp-a11y,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,Accessibility node vocabulary and its AccessKit translation for OpenApp. Internal to OpenApp; depend on `openapp`.
+2026-12-15T11:44:58.002072Z,picobox,0.1.1,0,0,https://github.com/picovm/picobox,"A picoVM for unmodified container images: deterministic, branchable agent environments via kernel–VMM co-design"
+2026-12-15T11:44:58.754448Z,openapp-accesskit-macos,0.26.2,0,0,https://github.com/OpenAppUI/OpenAppUI,OpenApp's copy of accesskit_macos 0.26.2 with geometry and activation fixes (UPSTREAM.md)
+2026-12-15T11:45:01.793995Z,openapp-clock,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,The shared monotonic and wall clock behind OpenApp's semantic deadlines. Internal to OpenApp; depend on `openapp`.
+2026-12-15T11:45:04.861864Z,openapp-env,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,Framework environment settings for OpenApp: one reader and one strict boolean parser. Internal to OpenApp; depend on `openapp`.
+2026-12-15T11:45:09.125032Z,openapp-geo,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"Zero-dependency geometric primitives (Point, Size, Rect, Insets, BoxConstraints, Affine) for OpenApp."
+2026-12-15T11:47:28.892225Z,openapp-model-derive,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"`#[derive(ModelRow)]`, the table-row derive for openapp-model. Internal to OpenApp; depend on `openapp`."
+2026-12-15T11:49:40.352665Z,rstsr-accelerate,0.11.0-alpha.1,0,0,https://github.com/RESTGroup/rstsr,An n-Dimension Rust Tensor Toolkit
+2026-12-15T11:50:00.506267Z,bitfront,0.1.0,0,0,https://github.com/tmokveld/bitfront,"Exact pairwise alignment and approximate search for byte strings, FASTA and FASTQ"
+2026-12-15T11:50:10.547673Z,bald-wasm-partial-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T11:50:22.087355Z,rstsr-cuda,0.11.0-alpha.1,0,0,https://github.com/RESTGroup/rstsr,CUDA backend for RSTSR
+2026-12-15T11:50:36.49466Z,tyre-macro,0.1.0,0,0,https://gitlab.com/porky11/tyre,Macros embedding T and Ty code in Rust source
+2026-12-15T11:51:44.782008Z,rwg-embed-macros,0.1.0,0,0,https://github.com/vsrs/rwg,Prepared-resource derive for rwg using rust-embed.
+2026-12-15T11:51:45.585519Z,rwg-geom,0.1.0,0,0,https://github.com/vsrs/rwg,"Small 2D geometry primitives (Point, Size, Rect, Edges, Affine) shared across rwg crates."
+2026-12-15T11:51:46.406589Z,rwg-immersive,0.1.0,0,0,https://github.com/vsrs/rwg,Windows dark/light app-theme detection for rwg-win's type=system (ADR-0058).
+2026-12-15T11:51:47.095829Z,rwg-resources,0.1.0,0,0,https://github.com/vsrs/rwg,"URL-scheme resource loading for rwg: file://, app://, http(s)://."
+2026-12-15T11:51:47.830365Z,rwg-script-macros,0.1.0,0,0,https://github.com/vsrs/rwg,Native ES module macros for rwg.
+2026-12-15T11:52:17.404393Z,ingame-overlay,0.1.0,0,0,https://github.com/Mumcord/ingame-overlay,"In-game overlay for Linux games: a Vulkan layer and an OpenGL LD_PRELOAD hook that draw an application's overlay inside games, and the local IPC channel that feeds them"
+2026-12-15T11:57:27.783256Z,openapp-notify,8.2.0,0,0,https://github.com/OpenAppUI/OpenAppUI,OpenApp's copy of notify 8.2.0 with macOS kqueue directory-watch fixes (OPENAPP-PATCHES.md)
+2026-12-15T12:00:04.801811Z,bald-wasm-publish,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T12:00:21.390452Z,rwg-value,0.1.0,0,0,https://github.com/vsrs/rwg,Dynamic Value variant used for host<->script interop and behavior calls in the rwg engine.
+2026-12-15T12:02:17.109109Z,laravel-rust-vobject-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-vobject,"Rust port of sabre/vobject: framework-free iCalendar, vCard, jCal/jCard, xCal/xCard parser, validator, converter, recurrence expander, free-busy generator, and iTIP broker. Community package, not aff…"
+2026-12-15T12:02:20.731464Z,laravel-rust-vobject,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-vobject,"Rust port of sabre/vobject: iCalendar, vCard, jCal/jCard, and xCal/xCard parsing, validation, and recurrence expansion for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-15T12:05:15.246929Z,crawlora-gab,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-gab,"Async Rust client for Crawlora's hosted Gab API. Access public profiles, posts, groups, timelines, business listings, and marketplace listings. Requires a Crawlora API key."
+2026-12-15T12:05:34.621573Z,code-census,0.1.2,0,0,,deterministic best-effort classification of code-by-purpose
+2026-12-15T12:05:37.489726Z,code-census-cli,0.1.2,0,0,,deterministic best-effort classification of code-by-purpose
+2026-12-15T12:07:30.733686Z,openapp-skia-bindings,0.158.0,0,0,https://github.com/OpenAppUI/OpenAppUI,"OpenApp's copy of rust-skia 0.158 (skia-bindings), carrying OpenApp's Skia patches; prebuilt Skia comes from the OpenAppUI release"
+2026-12-15T12:08:01.325079Z,shimeji,0.1.0,0,0,https://github.com/GustavoWidman/shimeji,LSH-256 and LSH-512 (KS X 3262) hash functions
+2026-12-15T12:08:30.484947Z,cfish,0.2.0,0,0,https://github.com/performativechud/cfish,ASCII fish roaming your terminal. A tiny cmatrix / pipes.sh cousin.
+2026-12-15T12:08:50.635196Z,rsvp-tui,0.1.2,0,0,https://github.com/performativechud/rsvp-tui,RSVP speed reader with a TUI and CLI
+2026-12-15T12:09:44.280317Z,pearl-openai-chat-completions,0.4.0,0,0,https://github.com/OverbearingPearl/pearl-provider,The OpenAI-compatible chat completions wire for pearl-provider.
+2026-12-15T12:10:06.177101Z,bald-wasm-replace,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T12:10:39.090347Z,rwg-css,0.1.0,0,0,https://github.com/vsrs/rwg,"CSS tokenizer, selector engine, value parser and cascade for the rwg engine."
+2026-12-15T12:13:53.777307Z,twinr-boring-sys,5.6.1,0,0,https://github.com/stophydotdev/twinr,FFI bindings to BoringSSL
+2026-12-15T12:13:54.585367Z,twinr-h2,0.1.0,0,0,https://github.com/stophydotdev/twinr,"HTTP/2 for twinr: frames, HPACK and a client connection whose every byte a persona controls."
+2026-12-15T12:13:55.573742Z,twinr-boring,5.6.1,0,0,https://github.com/stophydotdev/twinr,BoringSSL bindings
+2026-12-15T12:13:57.358619Z,twinr-tokio-boring,5.6.1,0,0,https://github.com/stophydotdev/twinr,An implementation of SSL streams for Tokio backed by BoringSSL
+2026-12-15T12:13:59.207765Z,twinr-tls,0.1.0,0,0,https://github.com/stophydotdev/twinr,TLS for twinr: a BoringSSL connector that sends the ClientHello a persona describes.
+2026-12-15T12:14:48.195543Z,mcp-peek,0.1.0,0,0,https://github.com/polblancoo/mcp-peek,"TUI y librería para ver cuántos tokens, herramientas y costo estimado gastan tus sesiones de Claude Code"
+2026-12-15T12:16:56.65326Z,portal-transfer-sdk,0.1.0,0,0,,Transfer files and directories between Rust applications over existing Aster RPC connections.
+2026-12-15T12:17:04.899511Z,rustxng,0.41.0,0,0,https://github.com/sahenjp/rustxng,SearXNG を Rust で書き直したメタ検索エンジン (AGPL-3.0-or-later)
+2026-12-15T12:18:59.250664Z,oxi-jolt,2.0.1,0,0,https://github.com/pockerhead/oxijolt,"Safe Rust bindings to Jolt Physics 5.7 — re-export of oxijolt for rigid bodies, vehicles, characters and ragdolls"
+2026-12-15T12:19:47.063184Z,pearl-chat,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-chat,Non-interactive communication with a model over a provider protocol.
+2026-12-15T12:19:59.092573Z,dotsync-tui,0.1.0,0,0,https://github.com/polblancoo/dotsync-tui,"TUI para ver y reparar los symlinks de tus dotfiles: enlazados, faltantes, rotos, en conflicto y con cambios sin commitear"
+2026-12-15T12:20:01.799139Z,crawlora-defillama,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-defillama,"Async Rust client for Crawlora's hosted DefiLlama API. Access chain and protocol TVL, fees, decentralized exchanges, stablecoins, token prices, and yield pools. Requires a Crawlora API key."
+2026-12-15T12:20:07.730791Z,bald-wasm-used-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T12:20:09.796108Z,seamdiff,0.1.1,0,0,https://github.com/Neeeek/herdr-seamdiff,"Side-by-side git diff for the terminal: a file tree and two editors joined by curved bands, no filler lines. Runs as a herdr plugin."
+2026-12-15T12:20:14.367427Z,rwg-dom,0.1.0,0,0,https://github.com/vsrs/rwg,"Arena-backed DOM tree, permissive HTML parser, and CSS selector-matching adapter for the rwg engine."
+2026-12-15T12:21:07.313759Z,stophium,0.1.0,0,0,https://github.com/stophydotdev/stophium,Native Chromium automation library and command-line tools.
