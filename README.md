@@ -8,93 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 03:18 UTC
+## Latest list — 2026-12-15 04:19 UTC
 
-New crates published between 2026-12-15 02:21 UTC and 2026-12-15 03:18 UTC.
+New crates published between 2026-12-15 03:18 UTC and 2026-12-15 04:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T03-18-44-096331Z.csv)
+[Full CSV](data/new-crates-2026-12-15T04-19-17-977804Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 02:24:12 | [jeffersongoncalves-clickup-rust](https://crates.io/crates/jeffersongoncalves-clickup-rust) | 0.1.2 | 0 | ClickUp from the terminal: read and update tasks, comment, and write Docs. |
-| 2026-12-15 02:25:47 | [calchem-prop](https://crates.io/crates/calchem-prop) | 0.6.0 | 0 | Population analysis, multipole moments, and electronic property calculators for… |
-| 2026-12-15 02:25:48 | [termask](https://crates.io/crates/termask) | 2.0.0 | 0 | Interactive terminal prompts for Rust |
-| 2026-12-15 02:27:33 | [mail-signs](https://crates.io/crates/mail-signs) | 0.1.0 | 0 | What stands around a value in an email: its line, the words near it, and phrase… |
-| 2026-12-15 02:28:26 | [shipcheck-core](https://crates.io/crates/shipcheck-core) | 0.1.0 | 0 | Fast pre-deployment security, secret, and reliability scanner for AI-generated… |
-| 2026-12-15 02:29:20 | [ravet-audio-file](https://crates.io/crates/ravet-audio-file) | 0.2.0 | 0 | Bounded WAV/AIFF and optional compressed audio streams with prepared handoff |
-| 2026-12-15 02:30:04 | [rust-blocks](https://crates.io/crates/rust-blocks) | 0.1.1 | 0 | Optional Topcoat libraries and an editable component registry for Rust applicat… |
-| 2026-12-15 02:30:05 | [bald-wasm-archive-prefetch](https://crates.io/crates/bald-wasm-archive-prefetch) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 02:30:10 | [mail-judge](https://crates.io/crates/mail-judge) | 0.1.0 | 0 | Sorts an email into messages, notices, newsletters, todos and records. Runs on… |
-| 2026-12-15 02:30:11 | [mail-codes](https://crates.io/crates/mail-codes) | 0.1.0 | 0 | Finds the sign-in code in an email: digits, letters, both, or words with hyphen… |
-| 2026-12-15 02:30:12 | [mail-parcels](https://crates.io/crates/mail-parcels) | 0.1.0 | 0 | Finds the parcel in an email: where it is, its tracking number, its order numbe… |
-| 2026-12-15 02:30:35 | [hc-math](https://crates.io/crates/hc-math) | 1.6.0 | 0 | Number theory, prime factorization, base conversion, RSA, Diffie-Hellman, and e… |
-| 2026-12-15 02:32:00 | [oxipix-core](https://crates.io/crates/oxipix-core) | 0.2.0 | 0 | Shared building blocks of the oxipix image processing crates: BT.601 luminance… |
-| 2026-12-15 02:32:02 | [oxipix-imgproc](https://crates.io/crates/oxipix-imgproc) | 0.2.0 | 0 | Pure-Rust OpenCV-style image processing kernels on 8-bit `image` buffers |
-| 2026-12-15 02:32:03 | [oxipix-vectorize](https://crates.io/crates/oxipix-vectorize) | 0.2.0 | 0 | Raster-to-vector tracing of `image` buffers: Otsu, Moore-neighbour contours, RD… |
-| 2026-12-15 02:32:05 | [oxipix-gpu](https://crates.io/crates/oxipix-gpu) | 0.2.0 | 0 | wgpu convolution, perspective warp and undistortion for `image` buffers, with a… |
-| 2026-12-15 02:32:06 | [oxipix-mosaic](https://crates.io/crates/oxipix-mosaic) | 0.2.0 | 0 | Image registration, perspective unwarping and mosaic and panorama stitching on… |
-| 2026-12-15 02:36:40 | [calchem-tddft](https://crates.io/crates/calchem-tddft) | 0.6.0 | 0 | Linear-response TD-DFT / TDA excited-state eigensolvers and oscillator strength… |
-| 2026-12-15 02:39:26 | [ravet-graph](https://crates.io/crates/ravet-graph) | 0.2.0 | 0 | Explicit prepared acyclic audio routing and processor scheduling |
-| 2026-12-15 02:40:04 | [topcoat-pdf](https://crates.io/crates/topcoat-pdf) | 0.1.0 | 0 | Read, search and annotate PDFs in your browser |
-| 2026-12-15 02:40:08 | [bald-wasm-gc-types](https://crates.io/crates/bald-wasm-gc-types) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 02:40:50 | [hc-cipher](https://crates.io/crates/hc-cipher) | 1.6.0 | 0 | Classic ciphers such as Caesar, Vigenere, Playfair, Hill, ADFGVX, and Enigma wr… |
-| 2026-12-15 02:43:53 | [numrust-core](https://crates.io/crates/numrust-core) | 0.1.0 | 0 | no_std NumPy 2.5.5 dtype, NEP 50 promotion, casting, and scalar conversion core |
-| 2026-12-15 02:43:57 | [numrust-random](https://crates.io/crates/numrust-random) | 0.1.0 | 0 | no_std port of NumPy's SeedSequence and PCG64 bit generator |
-| 2026-12-15 02:44:01 | [numrust-math](https://crates.io/crates/numrust-math) | 0.1.0 | 0 | Deterministic no_std elementary math functions matching NumPy 2.5.5 math ufunc… |
-| 2026-12-15 02:44:06 | [numrust-array](https://crates.io/crates/numrust-array) | 0.1.0 | 0 | no_std NumPy 2.5.5 shape, stride, view, slicing, broadcasting, and assignment s… |
-| 2026-12-15 02:44:11 | [numrust-ufunc](https://crates.io/crates/numrust-ufunc) | 0.1.0 | 0 | no_std NumPy 2.5.5 broadcasting ufuncs, reductions, sorting, unique, and concat… |
-| 2026-12-15 02:44:52 | [laravel-rust-email-validation-core](https://crates.io/crates/laravel-rust-email-validation-core) | 0.1.0 | 0 | Rust port of egulias/email-validator: framework-free RFC email, DNS, and Unicod… |
-| 2026-12-15 02:44:55 | [laravel-rust-email-validation](https://crates.io/crates/laravel-rust-email-validation) | 0.1.0 | 0 | Rust port of egulias/email-validator: RFC email address, DNS, and Unicode spoof… |
-| 2026-12-15 02:47:33 | [calchem-solv](https://crates.io/crates/calchem-solv) | 0.6.0 | 0 | Implicit solvation models (PCM / SMD) for ground and excited states in CalChem. |
-| 2026-12-15 02:49:21 | [ravet-device](https://crates.io/crates/ravet-device) | 0.2.0 | 0 | Explicit standalone audio device adapter for RAVET |
-| 2026-12-15 02:50:03 | [topcoat-image](https://crates.io/crates/topcoat-image) | 0.1.0 | 0 | Crop, rotate, resize and filter images locally |
-| 2026-12-15 02:50:04 | [bald-wasm-image-code](https://crates.io/crates/bald-wasm-image-code) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 02:50:59 | [hc-hash](https://crates.io/crates/hc-hash) | 1.6.0 | 0 | CRC32 and its forgery, MD5, SHA-1, SHA-2, HMAC, hash length extension, hash ide… |
-| 2026-12-15 02:52:52 | [ai-dock](https://crates.io/crates/ai-dock) | 0.1.0 | 0 | Unified Rust AI runtime dock converging ADK, ACP, and headless CLI agents with… |
-| 2026-12-15 02:53:23 | [numrust-fft](https://crates.io/crates/numrust-fft) | 0.1.0 | 0 | no_std NumPy-compatible FFT operations |
-| 2026-12-15 02:54:41 | [huiyu-gui-common](https://crates.io/crates/huiyu-gui-common) | 0.1.0 | 0 | Cross Platform Gui By Rust |
-| 2026-12-15 02:55:21 | [huiyu-gui-ui](https://crates.io/crates/huiyu-gui-ui) | 0.1.0 | 0 | Cross Platform Gui By Rust |
-| 2026-12-15 02:56:06 | [maglia-core](https://crates.io/crates/maglia-core) | 0.1.0 | 0 | maglia wire types, canonical form, and Ed25519 signing (STUDY.md SS2.3) |
-| 2026-12-15 02:56:32 | [huiyu-gui-graphics](https://crates.io/crates/huiyu-gui-graphics) | 0.1.0 | 0 | Cross Platform Gui By Rust |
-| 2026-12-15 02:58:27 | [calchem-grad](https://crates.io/crates/calchem-grad) | 0.6.0 | 0 | Analytical nuclear energy gradients for HF, DFT, and canonical linear-dependenc… |
-| 2026-12-15 02:59:18 | [ravet-instrument](https://crates.io/crates/ravet-instrument) | 0.2.0 | 0 | Portable bounded MIDI/native performance voices, RPN negotiation and reference… |
-| 2026-12-15 03:00:04 | [topcoat-signature](https://crates.io/crates/topcoat-signature) | 0.1.0 | 0 | Draw or type a signature and export SVG or PNG |
-| 2026-12-15 03:00:07 | [qasmkit-common](https://crates.io/crates/qasmkit-common) | 0.1.0-alpha.0 | 0 | Shared source, diagnostic and include types for QasmKit |
-| 2026-12-15 03:00:10 | [bald-wasm-incr-reframe](https://crates.io/crates/bald-wasm-incr-reframe) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 03:00:25 | [qasmkit-ir](https://crates.io/crates/qasmkit-ir) | 0.1.0-alpha.0 | 0 | Quantum circuit intermediate representation and transformations for QasmKit |
-| 2026-12-15 03:00:45 | [qasmkit-qasm2](https://crates.io/crates/qasmkit-qasm2) | 0.1.0-alpha.0 | 0 | OpenQASM 2 parser, semantic analysis and code generation for QasmKit |
-| 2026-12-15 03:00:46 | [jeffersongoncalves-jq-rust](https://crates.io/crates/jeffersongoncalves-jq-rust) | 0.1.1 | 0 | A jq that just works on Windows: single native jq.exe, jq-compatible flags and… |
-| 2026-12-15 03:01:04 | [qasmkit-qasm3](https://crates.io/crates/qasmkit-qasm3) | 0.1.0-alpha.0 | 0 | Standalone OpenQASM 3.0 and 3.1 frontend (lexer, parser, semantic analyzer, emi… |
-| 2026-12-15 03:01:11 | [hc-symmetric](https://crates.io/crates/hc-symmetric) | 1.6.0 | 0 | AES, DES, Triple-DES, RC4, XOR, one-time pad, bit rotation, and padding tools w… |
-| 2026-12-15 03:01:19 | [nsh-antd](https://crates.io/crates/nsh-antd) | 0.1.0 | 0 | Ant Design component library for Native Shell (one Rust nshm, Rust + TSX) |
-| 2026-12-15 03:01:23 | [qasmkit-sim](https://crates.io/crates/qasmkit-sim) | 0.1.0-alpha.0 | 0 | CPU quantum circuit simulation and sampling for QasmKit |
-| 2026-12-15 03:01:43 | [qasmkit](https://crates.io/crates/qasmkit) | 0.1.0-alpha.0 | 0 | Pure-Rust OpenQASM 2 and OpenQASM 3 frontend, circuit IR, and compiler infrastr… |
-| 2026-12-15 03:01:46 | [istmo-vpn](https://crates.io/crates/istmo-vpn) | 0.1.1-alpha.11 | 0 | Mobile VPN and network extension points for the istmo framework: packet tunnel… |
-| 2026-12-15 03:02:50 | [gpux-macros](https://crates.io/crates/gpux-macros) | 0.1.0+wgpu31.0.1 | 0 | gpux implementation detail crate |
-| 2026-12-15 03:02:51 | [gpux-core](https://crates.io/crates/gpux-core) | 0.1.0+wgpu31.0.1 | 0 | gpux implementation detail crate |
-| 2026-12-15 03:02:54 | [gpux](https://crates.io/crates/gpux) | 0.1.0+wgpu31.0.1 | 0 | GPU abstraction library |
-| 2026-12-15 03:03:23 | [numrust-linalg](https://crates.io/crates/numrust-linalg) | 0.1.0 | 0 | no_std NumPy-compatible linear algebra operations |
-| 2026-12-15 03:04:44 | [unanime-kernel](https://crates.io/crates/unanime-kernel) | 0.1.1 | 0 | A deterministic, no_std state machine for leader election, log replication, and… |
-| 2026-12-15 03:04:46 | [unanime-storage](https://crates.io/crates/unanime-storage) | 0.1.1 | 0 | Write-ahead logging, durable replica metadata, and crash recovery for Unanime. |
-| 2026-12-15 03:04:48 | [unanime-net](https://crates.io/crates/unanime-net) | 0.1.1 | 0 | Message encoding, peer queues, and stream I/O for Unanime replicas. |
-| 2026-12-15 03:04:49 | [unanime-core](https://crates.io/crates/unanime-core) | 0.1.1 | 0 | A Raft-based replica driver for Rust services that manage their own storage and… |
-| 2026-12-15 03:04:51 | [unanime](https://crates.io/crates/unanime) | 0.1.1 | 0 | A Raft-based consensus library for Rust. |
-| 2026-12-15 03:05:06 | [fleetop](https://crates.io/crates/fleetop) | 0.1.0 | 0 | Desktop dashboard for monitoring remote Linux hosts and GPUs over SSH |
-| 2026-12-15 03:06:19 | [maglia-mcp-core](https://crates.io/crates/maglia-mcp-core) | 0.1.0 | 0 | Framework-free core for the maglia MCP wrapper: maglia-coord HTTP client, the O… |
-| 2026-12-15 03:07:27 | [qubit-atomic-loom](https://crates.io/crates/qubit-atomic-loom) | 0.19.1 | 0 | Loom-backed model checking wrappers for qubit-atomic |
-| 2026-12-15 03:07:29 | [espforge-ir](https://crates.io/crates/espforge-ir) | 0.9.5 | 0 | a scaffolding++ tool for creating esp32 no_std esphal without the hassle |
-| 2026-12-15 03:07:36 | [tunelint-core](https://crates.io/crates/tunelint-core) | 0.1.0 | 0 | Rule engine behind tunelint, a linter for LLM fine-tuning datasets |
-| 2026-12-15 03:07:38 | [tunelint](https://crates.io/crates/tunelint) | 0.1.0 | 0 | A fast linter for LLM fine-tuning datasets |
-| 2026-12-15 03:07:54 | [laravel-rust-addressing-core](https://crates.io/crates/laravel-rust-addressing-core) | 0.1.0 | 0 | Rust port of galahad/laravel-addressing: international address formats, countri… |
-| 2026-12-15 03:07:59 | [laravel-rust-addressing](https://crates.io/crates/laravel-rust-addressing) | 0.1.0 | 0 | Rust port of galahad/laravel-addressing: international address formats, countri… |
-| 2026-12-15 03:09:18 | [ravet-state](https://crates.io/crates/ravet-state) | 0.2.0 | 0 | Explicit control-thread observable trees, transactions, undo and preset records |
-| 2026-12-15 03:09:20 | [calchem-vib](https://crates.io/crates/calchem-vib) | 0.6.0 | 0 | Hessian evaluation and harmonic vibrational frequency / thermochemistry analysi… |
-| 2026-12-15 03:10:06 | [bald-wasm-load](https://crates.io/crates/bald-wasm-load) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 03:11:23 | [hc-analysis](https://crates.io/crates/hc-analysis) | 1.6.0 | 0 | Encoding identification, entropy, file type, frequency, hex dump, and string ex… |
-| 2026-12-15 03:11:45 | [qasmkit-cli](https://crates.io/crates/qasmkit-cli) | 0.1.0-alpha.0 | 0 | Command-line tools for checking, inspecting, sampling and transforming OpenQASM… |
-| 2026-12-15 03:14:25 | [maglia](https://crates.io/crates/maglia) | 0.1.0 | 0 | maglia - MCP stdio server for the maglia coordination plane (maglia-coord's HTT… |
-| 2026-12-15 03:15:53 | [laravel-rust-jwt-auth-core](https://crates.io/crates/laravel-rust-jwt-auth-core) | 0.1.0 | 0 | Rust port of php-open-source-saver/jwt-auth: framework-free JWT signing, claims… |
-| 2026-12-15 03:15:57 | [laravel-rust-jwt-auth](https://crates.io/crates/laravel-rust-jwt-auth) | 0.1.0 | 0 | Rust port of php-open-source-saver/jwt-auth: JWT authentication guard, token si… |
+| 2026-12-15 03:19:16 | [ravet-preset](https://crates.io/crates/ravet-preset) | 0.2.0 | 0 | Explicit bounded preset-file libraries for RAVET observable state |
+| 2026-12-15 03:20:07 | [bald-wasm-memory-types](https://crates.io/crates/bald-wasm-memory-types) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 03:20:14 | [calchem-opt](https://crates.io/crates/calchem-opt) | 0.6.0 | 0 | Geometry optimization drivers (BFGS / internal coordinates) for CalChem. |
+| 2026-12-15 03:21:36 | [hc-net](https://crates.io/crates/hc-net) | 1.6.0 | 0 | Concurrent HTTP load generation and nmap output parsing and port scanning writt… |
+| 2026-12-15 03:26:29 | [huiyu-gui-macros](https://crates.io/crates/huiyu-gui-macros) | 0.1.0 | 0 | Cross Platform Gui By Rust |
+| 2026-12-15 03:28:35 | [dspkg-pick](https://crates.io/crates/dspkg-pick) | 0.1.0 | 0 | Pick and extract minimal-size Mir Korabley / World of Warships game resource fi… |
+| 2026-12-15 03:29:17 | [ravet-surface](https://crates.io/crates/ravet-surface) | 0.2.0 | 0 | Editors, controls, and visualisation for RAVET |
+| 2026-12-15 03:29:44 | [hc-solve](https://crates.io/crates/hc-solve) | 1.6.0 | 0 | Automatic decoding, operation chaining, and aggressive cipher solving tools wri… |
+| 2026-12-15 03:30:06 | [bald-wasm-output](https://crates.io/crates/bald-wasm-output) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 03:31:08 | [calchem-cli](https://crates.io/crates/calchem-cli) | 0.6.0 | 0 | CalChem native quantum chemistry CLI workstation and Gaussian/ORCA/PySCF driver. |
+| 2026-12-15 03:31:25 | [faker-br](https://crates.io/crates/faker-br) | 0.1.0 | 0 | Dados fictícios brasileiros para testes e seeding: documentos, nomes, contatos… |
+| 2026-12-15 03:37:36 | [limpia-pii-gq](https://crates.io/crates/limpia-pii-gq) | 0.1.0 | 0 | Equatorial Guinea PII rules (DNI, NIF and phone numbers) for limpia |
+| 2026-12-15 03:37:39 | [limpia-pii-ao](https://crates.io/crates/limpia-pii-ao) | 0.1.0 | 0 | Angolan PII rules (BI, NIF and phone numbers) for limpia |
+| 2026-12-15 03:37:41 | [limpia-pii-mz](https://crates.io/crates/limpia-pii-mz) | 0.1.0 | 0 | Mozambican PII rules (BI, NUIT and phone numbers) for limpia |
+| 2026-12-15 03:39:15 | [ravet-metal](https://crates.io/crates/ravet-metal) | 0.2.0 | 0 | Explicit bounded macOS Metal offscreen drawing for RAVET |
+| 2026-12-15 03:39:57 | [surfgram-cache](https://crates.io/crates/surfgram-cache) | 0.1.25 | 0 | In-memory cache plugin for surfgram bots |
+| 2026-12-15 03:40:10 | [bald-wasm-replace-old](https://crates.io/crates/bald-wasm-replace-old) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 03:42:58 | [laravel-rust-impersonate-core](https://crates.io/crates/laravel-rust-impersonate-core) | 0.1.0 | 0 | Rust port of lab404/laravel-impersonate: framework-free core manager, policy ho… |
+| 2026-12-15 03:43:01 | [laravel-rust-impersonate](https://crates.io/crates/laravel-rust-impersonate) | 0.1.0 | 0 | Rust port of lab404/laravel-impersonate: user impersonation with policy hooks,… |
+| 2026-12-15 03:48:26 | [risso](https://crates.io/crates/risso) | 0.0.0 | 0 | Reserved name for Risso Agent, a DeepSeek-native terminal coding agent. Install… |
+| 2026-12-15 03:48:32 | [risso-agent](https://crates.io/crates/risso-agent) | 0.0.0 | 0 | Reserved name for Risso Agent, a DeepSeek-native terminal coding agent. Install… |
+| 2026-12-15 03:49:15 | [ravet-webview](https://crates.io/crates/ravet-webview) | 0.2.0 | 0 | Main-thread native web view binding for RAVET editors: Cocoa/WebKit, Win32/WebV… |
+| 2026-12-15 03:50:05 | [bald-wasm-select](https://crates.io/crates/bald-wasm-select) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 03:51:30 | [limpia-pii-gw](https://crates.io/crates/limpia-pii-gw) | 0.1.0 | 0 | Guinea-Bissau PII rules (BI, NIF and phone numbers) for limpia |
+| 2026-12-15 03:51:54 | [nameprice](https://crates.io/crates/nameprice) | 0.2.0 | 0 | 查一个名字能不能用、能值多少 —— 商标风险、域名注册状态、命名空间占用、18 维评分与结论。SDK 与命令行。 |
+| 2026-12-15 03:52:03 | [lgwks_rag](https://crates.io/crates/lgwks_rag) | 0.1.0 | 0 | On-device hybrid retrieval: SQLite FTS5 BM25 and Model2Vec static embeddings fu… |
+| 2026-12-15 03:52:06 | [lgwks_search](https://crates.io/crates/lgwks_search) | 0.1.0 | 0 | Web search through any pluggable provider behind a shared, identity-free SQLite… |
+| 2026-12-15 03:55:37 | [connectllm-core](https://crates.io/crates/connectllm-core) | 0.1.0 | 0 | Zero-HTTP core IR, error taxonomy, capabilities, and object-safe traits for Con… |
+| 2026-12-15 03:56:14 | [connectllm-engine](https://crates.io/crates/connectllm-engine) | 0.1.0 | 0 | Embeddable zero-hop LLM execution engine with interceptors, hardened transport,… |
+| 2026-12-15 03:56:27 | [connectllm](https://crates.io/crates/connectllm) | 0.1.0 | 0 | One Rust client for hosted and local LLMs: OpenAI, Anthropic, Gemini, Vertex AI… |
+| 2026-12-15 03:57:46 | [connectllm-gateway](https://crates.io/crates/connectllm-gateway) | 0.1.0 | 0 | Hardened single-binary multi-dialect LLM gateway and local developer daemon. |
+| 2026-12-15 03:58:11 | [connectllm-cli](https://crates.io/crates/connectllm-cli) | 0.1.0 | 0 | Developer & ops CLI for ConnectLLM daemon, catalog, VCR cassettes, and SQLite l… |
+| 2026-12-15 03:58:14 | [faultline-protocol](https://crates.io/crates/faultline-protocol) | 0.1.0 | 0 | Event format shared by the Faultline server and its Rust SDK |
+| 2026-12-15 03:58:27 | [faultline-sdk](https://crates.io/crates/faultline-sdk) | 0.1.0 | 0 | Faultline error tracking for Rust applications: panics, errors, breadcrumbs and… |
+| 2026-12-15 03:58:44 | [skydive-cli](https://crates.io/crates/skydive-cli) | 0.1.0 | 0 | Unofficial macOS CLI for Skydive with screenshot verification for AI agents |
+| 2026-12-15 03:59:14 | [ravet-plugin](https://crates.io/crates/ravet-plugin) | 0.2.0 | 0 | Product descriptions, format identities and versioned state for RAVET plug-in e… |
+| 2026-12-15 04:00:12 | [bald-wasm-tables](https://crates.io/crates/bald-wasm-tables) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 04:00:22 | [laravel-rust-ical-core](https://crates.io/crates/laravel-rust-ical-core) | 0.1.0 | 0 | Rust port of eluceo/ical: framework-free RFC 5545 iCalendar domain model and se… |
+| 2026-12-15 04:00:26 | [laravel-rust-ical](https://crates.io/crates/laravel-rust-ical) | 0.1.0 | 0 | Rust port of eluceo/ical: fluent RFC 5545 iCalendar generation for Laravel for… |
+| 2026-12-15 04:06:24 | [molt-rs](https://crates.io/crates/molt-rs) | 0.0.0 | 0 | Molt, an open source runtime for the Rust ecosystem, by OnionAoratos. v0.1 is o… |
+| 2026-12-15 04:10:17 | [bald-args](https://crates.io/crates/bald-args) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 04:13:48 | [actup_api](https://crates.io/crates/actup_api) | 0.0.0 | 0 | API for upgrading GitHub Actions |
+| 2026-12-15 04:13:50 | [actup](https://crates.io/crates/actup) | 0.0.0 | 0 | CLI for upgrading GitHub Actions |
+| 2026-12-15 04:15:41 | [huiyu-gui-render-tiny-skia](https://crates.io/crates/huiyu-gui-render-tiny-skia) | 0.1.0 | 0 | Cross Platform Gui By Rust |
+| 2026-12-15 04:16:49 | [xmoq](https://crates.io/crates/xmoq) | 0.1.0 | 0 | Pure Safe Rust Media over QUIC (moqt-22 + MSF + LOC) protocol library for xiu. |
+| 2026-12-15 04:16:56 | [aeolint](https://crates.io/crates/aeolint) | 0.1.0 | 0 | AEOLint — the all-in-one linter for SEO, AEO (Answer Engine Optimization) and G… |
+| 2026-12-15 04:18:43 | [iconcore](https://crates.io/crates/iconcore) | 0.1.0 | 0 | Framework-neutral #![no_std] SVG icon vector IR and zero-parse path command pri… |
+| 2026-12-15 04:18:58 | [iconcore-lucide](https://crates.io/crates/iconcore-lucide) | 0.1.0 | 0 | Lucide v1.91.0 static SVG icon descriptors for iconcore (#![no_std]). |
 
 ## Data source
 

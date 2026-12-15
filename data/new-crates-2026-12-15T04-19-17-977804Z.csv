@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T03:19:16.064219Z,ravet-preset,0.2.0,0,0,https://github.com/mo0kid/ravet,Explicit bounded preset-file libraries for RAVET observable state
+2026-12-15T03:20:07.566755Z,bald-wasm-memory-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T03:20:14.412558Z,calchem-opt,0.6.0,0,0,https://github.com/yangdw2024/CalChem,Geometry optimization drivers (BFGS / internal coordinates) for CalChem.
+2026-12-15T03:21:36.49487Z,hc-net,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,Concurrent HTTP load generation and nmap output parsing and port scanning written for happy-cracking
+2026-12-15T03:26:29.721613Z,huiyu-gui-macros,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T03:28:35.806816Z,dspkg-pick,0.1.0,0,0,https://github.com/OpenKorabli/dspkg-pick,Pick and extract minimal-size Mir Korabley / World of Warships game resource files directly from remote GameCenter .dspkg archives
+2026-12-15T03:29:17.78584Z,ravet-surface,0.2.0,0,0,https://github.com/mo0kid/ravet,"Editors, controls, and visualisation for RAVET"
+2026-12-15T03:29:44.830884Z,hc-solve,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Automatic decoding, operation chaining, and aggressive cipher solving tools written for happy-cracking"
+2026-12-15T03:30:06.405919Z,bald-wasm-output,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T03:31:08.010872Z,calchem-cli,0.6.0,0,0,https://github.com/yangdw2024/CalChem,CalChem native quantum chemistry CLI workstation and Gaussian/ORCA/PySCF driver.
+2026-12-15T03:31:25.368506Z,faker-br,0.1.0,0,0,https://github.com/Daniel-Dos/faker-br,"Dados fictícios brasileiros para testes e seeding: documentos, nomes, contatos e endereços"
+2026-12-15T03:37:36.226574Z,limpia-pii-gq,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Equatorial Guinea PII rules (DNI, NIF and phone numbers) for limpia"
+2026-12-15T03:37:39.017441Z,limpia-pii-ao,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Angolan PII rules (BI, NIF and phone numbers) for limpia"
+2026-12-15T03:37:41.518832Z,limpia-pii-mz,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Mozambican PII rules (BI, NUIT and phone numbers) for limpia"
+2026-12-15T03:39:15.837564Z,ravet-metal,0.2.0,0,0,https://github.com/mo0kid/ravet,Explicit bounded macOS Metal offscreen drawing for RAVET
+2026-12-15T03:39:57.98484Z,surfgram-cache,0.1.25,0,0,https://github.com/surfgram/surfgram,In-memory cache plugin for surfgram bots
+2026-12-15T03:40:10.53253Z,bald-wasm-replace-old,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T03:42:58.043996Z,laravel-rust-impersonate-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-impersonate,"Rust port of lab404/laravel-impersonate: framework-free core manager, policy hooks, multi-guard session state, remember-cookie preservation, and redirect validation. Community package, not affiliated…"
+2026-12-15T03:43:01.554092Z,laravel-rust-impersonate,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-impersonate,"Rust port of lab404/laravel-impersonate: user impersonation with policy hooks, guard switching, events, routes, and protection middleware. Community package, not affiliated with Laravel."
+2026-12-15T03:48:26.852948Z,risso,0.0.0,0,0,https://github.com/echoVic/risso,"Reserved name for Risso Agent, a DeepSeek-native terminal coding agent. Install it from https://rissoagent.dev."
+2026-12-15T03:48:32.20795Z,risso-agent,0.0.0,0,0,https://github.com/echoVic/risso,"Reserved name for Risso Agent, a DeepSeek-native terminal coding agent. Install it from https://rissoagent.dev."
+2026-12-15T03:49:15.174742Z,ravet-webview,0.2.0,0,0,https://github.com/mo0kid/ravet,"Main-thread native web view binding for RAVET editors: Cocoa/WebKit, Win32/WebView2 and GTK/WebKitGTK"
+2026-12-15T03:50:05.795104Z,bald-wasm-select,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T03:51:30.605812Z,limpia-pii-gw,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Guinea-Bissau PII rules (BI, NIF and phone numbers) for limpia"
+2026-12-15T03:51:54.445985Z,nameprice,0.2.0,0,0,https://github.com/x-cmd/nameprice,查一个名字能不能用、能值多少 —— 商标风险、域名注册状态、命名空间占用、18 维评分与结论。SDK 与命令行。
+2026-12-15T03:52:03.812025Z,lgwks_rag,0.1.0,0,0,https://github.com/Logical-Works-Inc/logicalworks-crates,"On-device hybrid retrieval: SQLite FTS5 BM25 and Model2Vec static embeddings fused by reciprocal rank, with a private profile that reranks locally and syncs only sealed."
+2026-12-15T03:52:06.385661Z,lgwks_search,0.1.0,0,0,https://github.com/Logical-Works-Inc/logicalworks-crates,"Web search through any pluggable provider behind a shared, identity-free SQLite cache, with cited AI answers over any OpenAI-compatible model."
+2026-12-15T03:55:37.578839Z,connectllm-core,0.1.0,0,0,https://github.com/Epistates/connectllm,"Zero-HTTP core IR, error taxonomy, capabilities, and object-safe traits for ConnectLLM."
+2026-12-15T03:56:14.641527Z,connectllm-engine,0.1.0,0,0,https://github.com/Epistates/connectllm,"Embeddable zero-hop LLM execution engine with interceptors, hardened transport, protocol adapters, and VCR replay."
+2026-12-15T03:56:27.409263Z,connectllm,0.1.0,0,0,https://github.com/Epistates/connectllm,"One Rust client for hosted and local LLMs: OpenAI, Anthropic, Gemini, Vertex AI, Bedrock and local runtimes behind one request model."
+2026-12-15T03:57:46.364111Z,connectllm-gateway,0.1.0,0,0,https://github.com/Epistates/connectllm,Hardened single-binary multi-dialect LLM gateway and local developer daemon.
+2026-12-15T03:58:11.045657Z,connectllm-cli,0.1.0,0,0,https://github.com/Epistates/connectllm,"Developer & ops CLI for ConnectLLM daemon, catalog, VCR cassettes, and SQLite ledger."
+2026-12-15T03:58:14.403578Z,faultline-protocol,0.1.0,0,0,,Event format shared by the Faultline server and its Rust SDK
+2026-12-15T03:58:27.123726Z,faultline-sdk,0.1.0,0,0,,"Faultline error tracking for Rust applications: panics, errors, breadcrumbs and sessions"
+2026-12-15T03:58:44.332557Z,skydive-cli,0.1.0,0,0,https://github.com/Wangnov/skydive-cli,Unofficial macOS CLI for Skydive with screenshot verification for AI agents
+2026-12-15T03:59:14.533959Z,ravet-plugin,0.2.0,0,0,https://github.com/mo0kid/ravet,"Product descriptions, format identities and versioned state for RAVET plug-in exports"
+2026-12-15T04:00:12.353992Z,bald-wasm-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T04:00:22.798919Z,laravel-rust-ical-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ical,"Rust port of eluceo/ical: framework-free RFC 5545 iCalendar domain model and serializer. Community package, not affiliated with Laravel."
+2026-12-15T04:00:26.213063Z,laravel-rust-ical,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ical,"Rust port of eluceo/ical: fluent RFC 5545 iCalendar generation for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-15T04:06:24.183516Z,molt-rs,0.0.0,0,0,,"Molt, an open source runtime for the Rust ecosystem, by OnionAoratos. v0.1 is on its way."
+2026-12-15T04:10:17.581229Z,bald-args,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T04:13:48.437609Z,actup_api,0.0.0,0,0,https://github.com/eighty4/actup,API for upgrading GitHub Actions
+2026-12-15T04:13:50.189895Z,actup,0.0.0,0,0,https://github.com/eighty4/actup,CLI for upgrading GitHub Actions
+2026-12-15T04:15:41.106878Z,huiyu-gui-render-tiny-skia,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T04:16:49.214002Z,xmoq,0.1.0,0,0,https://github.com/harlanc/xiu,Pure Safe Rust Media over QUIC (moqt-22 + MSF + LOC) protocol library for xiu.
+2026-12-15T04:16:56.223283Z,aeolint,0.1.0,0,0,https://github.com/aeolint/aeolint,"AEOLint — the all-in-one linter for SEO, AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization). Audit your website for Google, ChatGPT, and Perplexity."
+2026-12-15T04:18:43.830363Z,iconcore,0.1.0,0,0,https://github.com/spanlane/iconcore,Framework-neutral #![no_std] SVG icon vector IR and zero-parse path command primitives.
+2026-12-15T04:18:58.792182Z,iconcore-lucide,0.1.0,0,0,https://github.com/spanlane/iconcore,Lucide v1.91.0 static SVG icon descriptors for iconcore (#![no_std]).
