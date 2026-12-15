@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T02:24:12.043879Z,jeffersongoncalves-clickup-rust,0.1.2,0,0,https://github.com/jeffersongoncalves/clickup-rust,"ClickUp from the terminal: read and update tasks, comment, and write Docs."
+2026-12-15T02:25:47.111766Z,calchem-prop,0.6.0,0,0,https://github.com/yangdw2024/CalChem,"Population analysis, multipole moments, and electronic property calculators for CalChem."
+2026-12-15T02:25:48.350112Z,termask,2.0.0,0,0,,Interactive terminal prompts for Rust
+2026-12-15T02:27:33.76126Z,mail-signs,0.1.0,0,0,https://github.com/planetaryescape/mail-signs,"What stands around a value in an email: its line, the words near it, and phrases in many languages."
+2026-12-15T02:28:26.370572Z,shipcheck-core,0.1.0,0,0,https://github.com/yosefhakim/ShipCheck,"Fast pre-deployment security, secret, and reliability scanner for AI-generated and Vibe-Coded apps"
+2026-12-15T02:29:20.980292Z,ravet-audio-file,0.2.0,0,0,https://github.com/mo0kid/ravet,Bounded WAV/AIFF and optional compressed audio streams with prepared handoff
+2026-12-15T02:30:04.465346Z,rust-blocks,0.1.1,0,0,https://github.com/joseph-ruskiewicz/rust-blocks,Optional Topcoat libraries and an editable component registry for Rust applications
+2026-12-15T02:30:05.606982Z,bald-wasm-archive-prefetch,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T02:30:10.89834Z,mail-judge,0.1.0,0,0,https://github.com/planetaryescape/mail-judge,"Sorts an email into messages, notices, newsletters, todos and records. Runs on the device, with reasons."
+2026-12-15T02:30:11.864522Z,mail-codes,0.1.0,0,0,https://github.com/planetaryescape/mail-codes,"Finds the sign-in code in an email: digits, letters, both, or words with hyphens. Runs on the device."
+2026-12-15T02:30:12.644734Z,mail-parcels,0.1.0,0,0,https://github.com/planetaryescape/mail-parcels,"Finds the parcel in an email: where it is, its tracking number, its order number and its courier. Runs on the device."
+2026-12-15T02:30:35.583084Z,hc-math,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Number theory, prime factorization, base conversion, RSA, Diffie-Hellman, and elliptic curve tools written for happy-cracking"
+2026-12-15T02:32:00.662601Z,oxipix-core,0.2.0,0,0,https://github.com/yasuomaidana/oxipix,Shared building blocks of the oxipix image processing crates: BT.601 luminance and row bands
+2026-12-15T02:32:02.967687Z,oxipix-imgproc,0.2.0,0,0,https://github.com/yasuomaidana/oxipix,Pure-Rust OpenCV-style image processing kernels on 8-bit `image` buffers
+2026-12-15T02:32:03.909161Z,oxipix-vectorize,0.2.0,0,0,https://github.com/yasuomaidana/oxipix,"Raster-to-vector tracing of `image` buffers: Otsu, Moore-neighbour contours, RDP and SVG output"
+2026-12-15T02:32:05.000746Z,oxipix-gpu,0.2.0,0,0,https://github.com/yasuomaidana/oxipix,"wgpu convolution, perspective warp and undistortion for `image` buffers, with a CPU fallback"
+2026-12-15T02:32:06.990152Z,oxipix-mosaic,0.2.0,0,0,https://github.com/yasuomaidana/oxipix,"Image registration, perspective unwarping and mosaic and panorama stitching on `image` buffers"
+2026-12-15T02:36:40.341042Z,calchem-tddft,0.6.0,0,0,https://github.com/yangdw2024/CalChem,Linear-response TD-DFT / TDA excited-state eigensolvers and oscillator strengths for CalChem.
+2026-12-15T02:39:26.031935Z,ravet-graph,0.2.0,0,0,https://github.com/mo0kid/ravet,Explicit prepared acyclic audio routing and processor scheduling
+2026-12-15T02:40:04.531961Z,topcoat-pdf,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-pdf,"Read, search and annotate PDFs in your browser"
+2026-12-15T02:40:08.252762Z,bald-wasm-gc-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T02:40:50.328195Z,hc-cipher,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Classic ciphers such as Caesar, Vigenere, Playfair, Hill, ADFGVX, and Enigma written for happy-cracking"
+2026-12-15T02:43:53.006856Z,numrust-core,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-numrust,"no_std NumPy 2.5.5 dtype, NEP 50 promotion, casting, and scalar conversion core"
+2026-12-15T02:43:57.149691Z,numrust-random,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-numrust,no_std port of NumPy's SeedSequence and PCG64 bit generator
+2026-12-15T02:44:01.917606Z,numrust-math,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-numrust,Deterministic no_std elementary math functions matching NumPy 2.5.5 math ufunc semantics
+2026-12-15T02:44:06.890634Z,numrust-array,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-numrust,"no_std NumPy 2.5.5 shape, stride, view, slicing, broadcasting, and assignment semantics"
+2026-12-15T02:44:11.863699Z,numrust-ufunc,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-numrust,"no_std NumPy 2.5.5 broadcasting ufuncs, reductions, sorting, unique, and concatenate/stack"
+2026-12-15T02:44:52.093064Z,laravel-rust-email-validation-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-email-validation,"Rust port of egulias/email-validator: framework-free RFC email, DNS, and Unicode spoof validation. Community package, not affiliated with Laravel."
+2026-12-15T02:44:55.51321Z,laravel-rust-email-validation,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-email-validation,"Rust port of egulias/email-validator: RFC email address, DNS, and Unicode spoof validation for Laravel for Rust. Community package, not affiliated with Laravel."
+2026-12-15T02:47:33.858684Z,calchem-solv,0.6.0,0,0,https://github.com/yangdw2024/CalChem,Implicit solvation models (PCM / SMD) for ground and excited states in CalChem.
+2026-12-15T02:49:21.33038Z,ravet-device,0.2.0,0,0,https://github.com/mo0kid/ravet,Explicit standalone audio device adapter for RAVET
+2026-12-15T02:50:03.943357Z,topcoat-image,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-image,"Crop, rotate, resize and filter images locally"
+2026-12-15T02:50:04.520599Z,bald-wasm-image-code,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T02:50:59.348352Z,hc-hash,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,"CRC32 and its forgery, MD5, SHA-1, SHA-2, HMAC, hash length extension, hash identification, and JWT analysis and attacks written for happy-cracking"
+2026-12-15T02:52:52.340112Z,ai-dock,0.1.0,0,0,https://github.com/JsonLee12138/ai-dock,"Unified Rust AI runtime dock converging ADK, ACP, and headless CLI agents with isolated task dispatch, local tool detection, and MCP/Skills provisioning."
+2026-12-15T02:53:23.973742Z,numrust-fft,0.1.0,0,0,,no_std NumPy-compatible FFT operations
+2026-12-15T02:54:41.21985Z,huiyu-gui-common,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T02:55:21.980164Z,huiyu-gui-ui,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T02:56:06.365116Z,maglia-core,0.1.0,0,0,https://github.com/qompassai/maglia,"maglia wire types, canonical form, and Ed25519 signing (STUDY.md SS2.3)"
+2026-12-15T02:56:32.753906Z,huiyu-gui-graphics,0.1.0,0,0,https://github.com/nihility23/huiyu-gui.git,Cross Platform Gui By Rust
+2026-12-15T02:58:27.030337Z,calchem-grad,0.6.0,0,0,https://github.com/yangdw2024/CalChem,"Analytical nuclear energy gradients for HF, DFT, and canonical linear-dependence handling in CalChem."
+2026-12-15T02:59:18.249773Z,ravet-instrument,0.2.0,0,0,https://github.com/mo0kid/ravet,"Portable bounded MIDI/native performance voices, RPN negotiation and reference sine synthesis"
+2026-12-15T03:00:04.167687Z,topcoat-signature,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-signature,Draw or type a signature and export SVG or PNG
+2026-12-15T03:00:07.359769Z,qasmkit-common,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,"Shared source, diagnostic and include types for QasmKit"
+2026-12-15T03:00:10.714146Z,bald-wasm-incr-reframe,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T03:00:25.534995Z,qasmkit-ir,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,Quantum circuit intermediate representation and transformations for QasmKit
+2026-12-15T03:00:45.660716Z,qasmkit-qasm2,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,"OpenQASM 2 parser, semantic analysis and code generation for QasmKit"
+2026-12-15T03:00:46.917796Z,jeffersongoncalves-jq-rust,0.1.1,0,0,https://github.com/jeffersongoncalves/jq-rust,"A jq that just works on Windows: single native jq.exe, jq-compatible flags and exit codes, built on the jaq engine."
+2026-12-15T03:01:04.589117Z,qasmkit-qasm3,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,"Standalone OpenQASM 3.0 and 3.1 frontend (lexer, parser, semantic analyzer, emitter, and IR conversion)"
+2026-12-15T03:01:11.387135Z,hc-symmetric,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,"AES, DES, Triple-DES, RC4, XOR, one-time pad, bit rotation, and padding tools written for happy-cracking"
+2026-12-15T03:01:19.202888Z,nsh-antd,0.1.0,0,0,https://github.com/yipanbo/nsh-antd,"Ant Design component library for Native Shell (one Rust nshm, Rust + TSX)"
+2026-12-15T03:01:23.496333Z,qasmkit-sim,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,CPU quantum circuit simulation and sampling for QasmKit
+2026-12-15T03:01:43.111102Z,qasmkit,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,"Pure-Rust OpenQASM 2 and OpenQASM 3 frontend, circuit IR, and compiler infrastructure"
+2026-12-15T03:01:46.784347Z,istmo-vpn,0.1.1-alpha.11,0,0,https://github.com/SergioRibera/istmo,"Mobile VPN and network extension points for the istmo framework: packet tunnel (VpnService / NEPacketTunnelProvider), OS-run IKEv2 VPNs, relays, system DNS settings and flow proxies, one cargo featur…"
+2026-12-15T03:02:50.040887Z,gpux-macros,0.1.0+wgpu31.0.1,0,0,https://github.com/vi-is-ramen/gpux/,gpux implementation detail crate
+2026-12-15T03:02:51.936581Z,gpux-core,0.1.0+wgpu31.0.1,0,0,https://github.com/vi-is-ramen/gpux/,gpux implementation detail crate
+2026-12-15T03:02:54.694467Z,gpux,0.1.0+wgpu31.0.1,0,0,https://github.com/vi-is-ramen/gpux/,GPU abstraction library
+2026-12-15T03:03:23.695221Z,numrust-linalg,0.1.0,0,0,,no_std NumPy-compatible linear algebra operations
+2026-12-15T03:04:44.466042Z,unanime-kernel,0.1.1,0,0,https://github.com/p404/unanime,"A deterministic, no_std state machine for leader election, log replication, and membership changes."
+2026-12-15T03:04:46.364248Z,unanime-storage,0.1.1,0,0,https://github.com/p404/unanime,"Write-ahead logging, durable replica metadata, and crash recovery for Unanime."
+2026-12-15T03:04:48.040786Z,unanime-net,0.1.1,0,0,https://github.com/p404/unanime,"Message encoding, peer queues, and stream I/O for Unanime replicas."
+2026-12-15T03:04:49.653256Z,unanime-core,0.1.1,0,0,https://github.com/p404/unanime,A Raft-based replica driver for Rust services that manage their own storage and networking.
+2026-12-15T03:04:51.373818Z,unanime,0.1.1,0,0,https://github.com/p404/unanime,A Raft-based consensus library for Rust.
+2026-12-15T03:05:06.607927Z,fleetop,0.1.0,0,0,https://github.com/WodenJay/Fleetop,Desktop dashboard for monitoring remote Linux hosts and GPUs over SSH
+2026-12-15T03:06:19.800393Z,maglia-mcp-core,0.1.0,0,0,https://github.com/qompassai/maglia,"Framework-free core for the maglia MCP wrapper: maglia-coord HTTP client, the Owner-approval enrolment gate, credential minting, and the wrapper audit log."
+2026-12-15T03:07:27.552297Z,qubit-atomic-loom,0.19.1,0,0,https://github.com/qubit-ltd/rs-atomic,Loom-backed model checking wrappers for qubit-atomic
+2026-12-15T03:07:29.179136Z,espforge-ir,0.9.5,0,0,https://github.com/mohankumargupta/espforge,a scaffolding++ tool for creating esp32 no_std esphal without the hassle
+2026-12-15T03:07:36.323257Z,tunelint-core,0.1.0,0,0,https://github.com/timofeevilia/tunelint,"Rule engine behind tunelint, a linter for LLM fine-tuning datasets"
+2026-12-15T03:07:38.141998Z,tunelint,0.1.0,0,0,https://github.com/timofeevilia/tunelint,A fast linter for LLM fine-tuning datasets
+2026-12-15T03:07:54.789561Z,laravel-rust-addressing-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-addressing,"Rust port of galahad/laravel-addressing: international address formats, countries, subdivisions, postal-code validation, zones and formatters from commerceguys/addressing, without a framework. Commun…"
+2026-12-15T03:07:59.852515Z,laravel-rust-addressing,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-addressing,"Rust port of galahad/laravel-addressing: international address formats, countries, subdivisions, postal-code validation, zones and formatters. Community package, not affiliated with Laravel."
+2026-12-15T03:09:18.25945Z,ravet-state,0.2.0,0,0,https://github.com/mo0kid/ravet,"Explicit control-thread observable trees, transactions, undo and preset records"
+2026-12-15T03:09:20.401685Z,calchem-vib,0.6.0,0,0,https://github.com/yangdw2024/CalChem,Hessian evaluation and harmonic vibrational frequency / thermochemistry analysis for CalChem.
+2026-12-15T03:10:06.033119Z,bald-wasm-load,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T03:11:23.973186Z,hc-analysis,1.6.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Encoding identification, entropy, file type, frequency, hex dump, and string extraction tools written for happy-cracking"
+2026-12-15T03:11:45.757415Z,qasmkit-cli,0.1.0-alpha.0,0,0,https://github.com/jianjian01/QasmKit,"Command-line tools for checking, inspecting, sampling and transforming OpenQASM 2 and 3 circuits"
+2026-12-15T03:14:25.540491Z,maglia,0.1.0,0,0,https://github.com/qompassai/maglia,"maglia - MCP stdio server for the maglia coordination plane (maglia-coord's HTTP API) on the fleet rmcp pin, modern era only. Enrolment is gated by single-use Owner approval artefacts."
+2026-12-15T03:15:53.091955Z,laravel-rust-jwt-auth-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-jwt-auth,"Rust port of php-open-source-saver/jwt-auth: framework-free JWT signing, claims validation, refresh, blacklisting, and token parsing. Community package, not affiliated with Laravel."
+2026-12-15T03:15:57.65831Z,laravel-rust-jwt-auth,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-jwt-auth,"Rust port of php-open-source-saver/jwt-auth: JWT authentication guard, token signing, refresh, blacklisting, and HTTP parsers. Community package, not affiliated with Laravel."
