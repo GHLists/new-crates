@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T00:19:26.91871Z,quillmark-docx-cli,1.0.0,0,0,https://github.com/birdorbs/quillmark,Typst to Word on the command line: qmdocx writes a Typst file as a .docx that Word edits as its own
+2026-12-15T00:20:03.6509Z,topcoat-notify,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-notify,"Toasts, progress updates and a notification center"
+2026-12-15T00:20:09.306829Z,bald-macho-literal-fold,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T00:24:46.86258Z,forgehammer,1.0.0,0,0,https://github.com/Deeptiman/forgehammer,"Linux DRAM address-mapping, bank XOR discovery, RAS/CAS layout isolation, and TRR hammering tool"
+2026-12-15T00:27:39.632248Z,igc-formats,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"Format detection, import, export and post-processing for IronGeometryConverter"
+2026-12-15T00:27:56.702233Z,ely-nsh-travel,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY travel and map components, composed of ely-base."
+2026-12-15T00:29:43.768835Z,ikarita-reader-wrangler,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,The Wrangler reader: the data stores of a Wrangler file.
+2026-12-15T00:29:50.386972Z,doris-parser,0.1.1,0,0,https://github.com/divinerapier/doris-parser,Dependency-free Apache Doris SQL parser (table driven runtime)
+2026-12-15T00:30:03.949223Z,topcoat-dock,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-dock,Resizable workspaces with draggable tabs and custom panels
+2026-12-15T00:30:09.15831Z,bald-macho-live,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T00:30:38.217554Z,foldercheck,0.1.1,0,0,https://github.com/tupe12334/foldercheck,Fail CI when a folder holds too many files: keep folders small and code colocated
+2026-12-15T00:32:52.984672Z,limpia-pii-gt,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Guatemalan PII rules (DPI/CUI, NIT and phone numbers) for limpia"
+2026-12-15T00:32:55.796081Z,limpia-pii-hn,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Honduran PII rules (DNI, RTN and phone numbers) for limpia"
+2026-12-15T00:32:58.297511Z,limpia-pii-sv,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Salvadoran PII rules (DUI, NIT and phone numbers) for limpia"
+2026-12-15T00:33:41.188135Z,paradiso-card-bridge,0.1.0-alpha.5,0,0,https://github.com/TheChaseFiore/paradiso,"Bridge between a sound card and AES67 streams: any card through its traits, and the Paradiso sound card on macOS"
+2026-12-15T00:36:54.359364Z,laravel-rust-cron-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-cron,"Rust port of dragonmantank/cron-expression: framework-free cron expression parser and schedule evaluator with timezones and DST. Community package, not affiliated with Laravel."
+2026-12-15T00:36:59.504769Z,laravel-rust-cron,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-cron,"Rust port of dragonmantank/cron-expression: parse and validate cron expressions and compute run dates with timezones and DST. Community package, not affiliated with Laravel."
+2026-12-15T00:37:55.279676Z,ely-nsh-video,0.2.1,0,0,https://github.com/ELY-Open-Source/ELY-NSH-Components,"ELY video and film components, composed of ely-base."
+2026-12-15T00:39:54.944731Z,prometheus-kinetics,0.1.0,0,0,https://github.com/ryancinsight/prometheus,"Species mass balance: reaction networks, rate laws, and zero-dimensional kinetics"
+2026-12-15T00:39:57.152624Z,ikarita-share,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"The share format: the API version 1 and the layout of the locked bytes, with the lock as an option."
+2026-12-15T00:40:02.611Z,igc-ontology,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,A machine-readable description of what IronGeometryConverter contains and what can be done to it
+2026-12-15T00:40:04.2571Z,topcoat-filters,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-filters,Nested AND and OR conditions for filtering records
+2026-12-15T00:40:10.424337Z,bald-macho-reloc,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T00:41:41.859681Z,gnome-scanner-core,0.0.3,0,0,https://github.com/jtstogner/gnome-scanner,"Core SANE scanning, image processing, PDF export, and Docling OCR bridge for GNOME Scanner"
+2026-12-15T00:42:02.410989Z,gnome-scanner,0.0.3,0,0,https://github.com/jtstogner/gnome-scanner,"Linux desktop document scanner GUI and CLI with PDF, image, and Docling OCR export"
+2026-12-15T00:42:20.652243Z,apex-macros,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,"Derive macros for ApexForge ECS (Component, Bundle, Scriptable); use them through apex-core and apex-scripting."
+2026-12-15T00:42:21.213707Z,apexforge,0.0.1,0,0,https://github.com/StanislavMal/apex-ecs,Name reserved for the ApexForge project. The ECS is published as `apex-ecs`.
+2026-12-15T00:42:21.660847Z,apexforge-ecs,0.0.1,0,0,https://github.com/StanislavMal/apex-ecs,Name reserved for the ApexForge project. The ECS is published as `apex-ecs`.
+2026-12-15T00:42:24.907704Z,apex-core,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,"Archetype ECS core: world, entities, queries with change detection, resources, events and entity relations."
+2026-12-15T00:42:26.672655Z,apex-scheduler,0.1.0,0,0,https://github.com/StanislavMal/apex-ecs,"Parallel system scheduler for ApexForge ECS: stages, explicit ordering, conflict-free batches from declared access."
+2026-12-15T00:50:04.011567Z,topcoat-tour,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-tour,Accessible page tours with spotlighted targets and step navigation
+2026-12-15T00:50:07.654634Z,bald-macho-unwind-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T00:50:09.503768Z,ikarita-view,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"The view: the HTML, the style and the script of the interactive page, without data."
+2026-12-15T00:52:14.441292Z,limpia-pii-ni,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Nicaraguan PII rules (cédula, RUC and phone numbers) for limpia"
+2026-12-15T00:52:17.218714Z,limpia-pii-cr,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Costa Rican PII rules (cédula, DIMEX and phone numbers) for limpia"
+2026-12-15T00:52:24.642262Z,diverge-provider,1.0.4,0,0,https://github.com/divergenetwork/Diverge,"The reference provider of the Diverge provider protocol — the server half for any provider, and one provider built on it"
+2026-12-15T00:52:33.753243Z,igc-agent,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"The agent-facing world: IronGeometryConverter's ontology, implemented over a live document"
+2026-12-15T00:52:39.419444Z,diverge-daemon,1.0.4,0,0,https://github.com/divergenetwork/Diverge,"The Diverge daemon — the server of the daemon protocol: its records in the Postgres it serves, its accounts and roles, and the judgment of every request"
+2026-12-15T00:54:20.295966Z,igc-cli,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,The `iron` command-line interface to IronGeometryConverter
+2026-12-15T00:54:30.187429Z,diverge-cli,1.0.4,0,0,https://github.com/divergenetwork/Diverge,"The Diverge CLI — the daemon's client as a program: its daemons and accounts from one `cli.yaml`, every request of the daemon's wire from the command line"
+2026-12-15T00:56:12.702895Z,foam-unsch-watch,0.1.0,0,0,https://github.com/RogherNavarro/foam-unsch-watch,Monitor hidráulico TUI ligero en Rust para canales abiertos en OpenFOAM (ESI y Foundation)
+2026-12-15T00:58:10.681105Z,ravet-data,0.2.0,0,0,https://github.com/mo0kid/ravet,Bounded control-thread XML and legacy data compatibility primitives
+2026-12-15T00:58:11.44588Z,ravet-foundation,0.2.0,0,0,https://github.com/mo0kid/ravet,Portable processor contracts and shared audio types for RAVET
+2026-12-15T00:58:12.276879Z,ravet-media,0.2.0,0,0,https://github.com/mo0kid/ravet,Explicit bounded local-video worker services for RAVET
+2026-12-15T00:58:12.84597Z,ravet-osc,0.2.0,0,0,https://github.com/mo0kid/ravet,Explicit bounded OSC packet codecs and worker-thread UDP transport
+2026-12-15T00:58:13.477066Z,ravet-runtime,0.2.0,0,0,https://github.com/mo0kid/ravet,"Explicit control-thread files, HTTP, owned tasks and timers for RAVET"
+2026-12-15T00:59:12.822825Z,ravet-clap,0.2.0,0,0,https://github.com/mo0kid/ravet,Provisional CLAP bridge for portable RAVET effects
+2026-12-15T00:59:24.121174Z,luciola-remote-proto,0.19.0,0,0,https://github.com/kexuejin/luciola,"Pure-Rust remote terminal, HID, and screen streaming protocol and state machines (zero OS dependencies)"
+2026-12-15T00:59:59.942905Z,luciola-remote-pty,0.19.0,0,0,https://github.com/kexuejin/luciola,Cross-platform remote PTY host and client engine for Luciola Remote
+2026-12-15T01:00:04.371945Z,bald-native-process,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T01:00:29.976824Z,ikarita-git,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,"Each call of git, as a typed function."
+2026-12-15T01:00:31.837517Z,luciola-remote-hid,0.19.0,0,0,https://github.com/kexuejin/luciola,"Cross-platform normalized HID input injection (mouse, trackpad, USB HID keys, UTF-8 TextCommit) for Luciola Remote"
+2026-12-15T01:01:06.066288Z,luciola-remote-screen,0.19.0,0,0,https://github.com/kexuejin/luciola,"Cross-platform screen capture, hardware H.264/HEVC encoding pipeline, macOS HiDPI virtual displays, and static-frame throttling for Luciola Remote"
+2026-12-15T01:01:49.793585Z,luciola-remote-web,0.19.0,0,0,https://github.com/kexuejin/luciola,Lightweight single-port TLS + WSS + WebCodecs + xterm.js browser gateway for Luciola Remote
+2026-12-15T01:02:20.866967Z,laravel-rust-zipstream-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-zipstream,"Rust port of stechstudio/laravel-zipstream and maennchen/zipstream-php: framework-free streaming ZIP and ZIP64 archive engine. Community package, not affiliated with Laravel."
+2026-12-15T01:02:24.035145Z,laravel-rust-zipstream,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-zipstream,"Rust port of stechstudio/laravel-zipstream: streaming ZIP and ZIP64 archive downloads. Community package, not affiliated with Laravel."
+2026-12-15T01:02:54.7095Z,limpia-pii-pa,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-limpia-rs,"Panamanian PII rules (cédula, RUC and phone numbers) for limpia"
+2026-12-15T01:02:58.025346Z,liannu,2.0.0,0,0,https://github.com/qiyangfan/liannu,SQL 安全引擎核心库：解析适配、判定规则、行级过滤放行（纯计算，零 IO）
+2026-12-15T01:03:02.417017Z,hexga_diagnostic,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-15T01:03:04.686591Z,hexga_diagnostics,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-15T01:03:07.214176Z,hexga_calendar,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-15T01:03:09.729434Z,hexga_random_core,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-15T01:03:11.999674Z,hexga_profiler,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-15T01:03:53.363949Z,liannu-cli,2.0.0,0,0,https://github.com/qiyangfan/liannu,连弩命令行入口：check / guard / policy / dialects（库函数化，供其他入口复用）
+2026-12-15T01:04:22.80769Z,liannu-python,2.0.0,0,0,https://github.com/qiyangfan/liannu,连弩 Python 绑定：pyo3 扩展模块，只做参数转换与异常映射
+2026-12-15T01:04:53.354294Z,liannu-c,2.0.0,0,0,https://github.com/qiyangfan/liannu,连弩 C 接口：句柄、JSON 进出、七种错误码（唯一含 unsafe 的 crate；不变量见源码注释）
+2026-12-15T01:05:20.612244Z,liannu-server,2.0.0,0,0,https://github.com/qiyangfan/liannu,连弩 HTTP 边车：判定与分析的 HTTP 面（无执行接口；无状态）
+2026-12-15T01:06:00.451274Z,rdf-line-codec,0.0.1,0,0,https://github.com/legra-ai/rdf-line-codec,Streaming N-Triples and N-Quads codec
+2026-12-15T01:06:20.205148Z,topcoat-terminal,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-terminal,Streaming ANSI output and command history for browser terminals
+2026-12-15T01:09:04.290374Z,ikarita,0.1.0-alpha.1,0,0,https://github.com/ikarita-dev/ikarita,The map of your code: an always-current graphic view of the architecture of a Rust or Go repository.
+2026-12-15T01:09:24.247669Z,ravet-embedded,0.2.0,0,0,https://github.com/mo0kid/ravet,Fixed-capacity no_std audio adaptation for embedded RAVET consumers
+2026-12-15T01:10:03.674079Z,topcoat-code,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-code,"Syntax highlighting, line numbers and find and replace for source files"
+2026-12-15T01:10:10.036247Z,bald-output-apply-eh,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T01:11:18.272586Z,luciola-remote,0.19.0,0,0,https://github.com/kexuejin/luciola,"Optional cross-product remote terminal, HID, and low-latency remote desktop engine built on luciola-tunnel"
+2026-12-15T01:12:10.493763Z,igc-ffi,0.1.0,0,0,https://github.com/nervosys/IronGeometryConverter,"The C ABI for IronGeometryConverter: one door, through which every host and plugin drives the engine"
+2026-12-15T01:17:55.441695Z,laravel-rust-csv-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-csv,"Rust port of league/csv: framework-free RFC 4180 streaming CSV reader, writer, Statement queries, BOM/charset handling, and formula-injection escaping. Community package, not affiliated with Laravel."
+2026-12-15T01:17:59.759599Z,laravel-rust-csv,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-csv,"Rust port of league/csv: RFC 4180 streaming CSV reader, writer, Statement queries, header mapping, BOM and charset handling, and formula-injection escaping. Community package, not affiliated with Lar…"
+2026-12-15T01:18:32.689849Z,t-backend_rust,0.1.0,0,0,https://gitlab.com/porky11/tyre,T to unsafe Rust source code generator
