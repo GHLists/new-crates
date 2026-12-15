@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T05:19:45.795133Z,iconoxus-remix,0.1.1,0,0,https://github.com/spanlane/iconoxus,Zero-geometry Dioxus 0.8 component wrappers for Remix Icon v4.8.0 (frozen at v4.8.0 Apache-2.0).
+2026-12-15T05:20:08.191692Z,bald-icf-candidates,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T05:24:12.918472Z,laravel-rust-resend-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-resend,"Rust port of resend/resend-laravel: framework-free Resend API client (resend/resend-php) and Svix webhook signature verification. Community package, not affiliated with Laravel."
+2026-12-15T05:24:15.821466Z,laravel-rust-resend,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-resend,"Rust port of resend/resend-laravel: Resend API client, mail transport, and webhook verification. Community package, not affiliated with Laravel."
+2026-12-15T05:24:30.056644Z,dream-platform,0.4.0,0,0,https://github.com/magi8101/Dream,"Cross-OS platform abstractions, atomic writes, and revocable TrustedCommand execution for the Dream editor core."
+2026-12-15T05:24:50.64726Z,dream-buffer,0.4.0,0,0,https://github.com/magi8101/Dream,"Raw-byte 4 KiB CoW B-tree rope, O(log P) disk-paged PieceTree, encoding-safe editing, and DRMJRN03 crash recovery."
+2026-12-15T05:25:09.645237Z,dream-kernel,0.4.0,0,0,https://github.com/magi8101/Dream,"Embeddable, pure-Rust in-process editor microkernel with generational handles, workspace trust epochs, decorations, and inbox."
+2026-12-15T05:25:28.141488Z,comp-lsp,0.4.0,0,0,https://github.com/magi8101/Dream,"Pure-Rust, trust-gated background Language Server Protocol (LSP) component for the Dream editor microkernel."
+2026-12-15T05:25:51.658429Z,dream-tui,0.4.0,0,0,https://github.com/magi8101/Dream,"Fast, pure-Rust cross-platform terminal editor and folder explorer built on the Dream editor microkernel."
+2026-12-15T05:30:06.458051Z,bald-layout-bin-hosted,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T05:30:15.011354Z,iconoxus-hugeicons,0.1.0,0,0,https://github.com/spanlane/iconoxus,"Zero-geometry Dioxus 0.8 component wrappers for Hugeicons Core Free v4.5.0, powered by iconcore-hugeicons and iconoxus."
+2026-12-15T05:32:51.495353Z,kleene-datafusion,0.7.0,0,0,https://git.gunnar.rs/nordisk/kleene,"kleene's hop and a part's local fixpoint as DataFusion execution operators: Arrow batches of node ids in, reached ids out"
+2026-12-15T05:32:53.557015Z,kleene-vs-graphblas,0.7.0,0,0,https://git.gunnar.rs/nordisk/kleene,"Run kleene's sparse verbs against SuiteSparse:GraphBLAS on your own machine: the same inputs, the same threads, the answers checked equal, a table of times. GraphBLAS is loaded at run time if it is t…"
+2026-12-15T05:33:01.790308Z,kleene-gql,0.7.0,0,0,https://git.gunnar.rs/nordisk/kleene,"GQL (ISO/IEC 39075) read queries lowered onto kleene-plan: MATCH patterns, WHERE, variable-length paths as graph walks, RETURN DISTINCT, LIMIT"
+2026-12-15T05:34:57.828757Z,dream-sdk,0.4.0,0,0,https://github.com/magi8101/Dream,"Unified pure-Rust SDK for the Dream editor core: sync fast-path microkernel, runtime-agnostic async GUI bridge, LSP, and embeddable TUI."
+2026-12-15T05:35:37.709033Z,topcoat-select,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-select,Search grouped options and select one or more tags
+2026-12-15T05:37:07.734498Z,topcoat-datepicker,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-datepicker,Pick a single date or range with local times and presets
+2026-12-15T05:37:34.434539Z,topcoat-color,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-color,"Convert colors, build gradients and measure text contrast"
+2026-12-15T05:38:07.400539Z,nanojs-quickjs,0.1.0,0,0,https://github.com/Jel1ySpot/nanojs,Patched QuickJS-NG engine and low-level bindings for nanojs
+2026-12-15T05:38:09.275674Z,nanojs-wasm,0.1.0,0,0,https://github.com/Jel1ySpot/nanojs,WebAssembly and WASI bindings for the nanojs runtime
+2026-12-15T05:38:12.83617Z,nanojs,0.1.0,0,0,https://github.com/Jel1ySpot/nanojs,A small QuickJS-based JavaScript CLI with an async-io event loop and selected WinterTC/Node APIs
+2026-12-15T05:38:15.634377Z,njx,0.1.0,0,0,https://github.com/Jel1ySpot/nanojs,"Package manager, toolchain manager, and standalone application builder for nanojs"
+2026-12-15T05:40:09.988282Z,bald-layout-errata,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T05:40:10.391055Z,topcoat-auth,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-auth,Build a sign-in and account menu around your identity provider
+2026-12-15T05:40:21.258555Z,g3-payments,0.1.0,0,0,https://github.com/g3techhq/g3-payments,"Purchases, subscriptions, trials and license keys for G3 apps: one entitlement model over Stripe, the App Store, Google Play and signed licenses."
+2026-12-15T05:40:50.403282Z,topcoat-settings,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-settings,Edit grouped preferences and review unsaved changes
+2026-12-15T05:43:29.681681Z,funwall,0.1.1,0,0,https://github.com/yankeguo/funwall,An SSH shell wrapper that stalls AI intrusion agents with mandatory-looking ASCII mini-games while allowing instant human bypass.
+2026-12-15T05:44:32.483588Z,codel-lang,0.1.0,0,0,https://github.com/corintai/Codel,"Codel decision language types, diagnostics and expressions"
+2026-12-15T05:44:39.757539Z,codel-compiler,0.1.0,0,0,https://github.com/corintai/Codel,Compiler and validator for Codel decision policies
+2026-12-15T05:44:46.686827Z,codel-engine,0.1.0,0,0,https://github.com/corintai/Codel,Runtime and replay for Codel decision policies
+2026-12-15T05:44:54.013145Z,codel,0.1.0,0,0,https://github.com/corintai/Codel,Embedded SDK for compiling and executing Codel policies
+2026-12-15T05:44:54.184527Z,warpfabric-core,0.1.0,0,0,https://github.com/Rahulchaube1/warpfabric,"Zero-copy Rust tensor fabric: parallel Safetensors streamer, slab-paged multi-tier KV-cache, GIL-free DataLoader, static 5D VRAM planner, async RL sync buffer, and cluster stall diagnostics."
+2026-12-15T05:45:20.469219Z,warpfabric-cli,0.1.0,0,0,https://github.com/Rahulchaube1/warpfabric,"Fast single-binary CLI for WarpFabric: Zero-OOM 5D planner, Safetensors inspector, hardware cluster doctor, DualPath analyzer & micro-benchmarks."
+2026-12-15T05:46:34.234784Z,hardground-core,0.1.0,0,0,https://github.com/david-engelmann/hardground,"Core VTB v1 task bundles, anti-leakage auditing, Ed25519 signing, AZR/STP curriculum synthesis, and open exporters for hardground"
+2026-12-15T05:49:01.772418Z,batchbox,0.2.0,0,0,https://github.com/Jeecabs/batchbox,"MCP server that runs sandboxed JavaScript scripts to batch, parallelize, and filter tool calls for any MCP coding agent"
+2026-12-15T05:49:15.449083Z,hardground-fuzz,0.1.0,0,0,https://github.com/david-engelmann/hardground,Adversarial anti-hack grader fuzzer and signed Grader Soundness Report generator for hardground
+2026-12-15T05:49:26.438325Z,drypoint-gate,0.1.0,0,0,https://github.com/david-engelmann/drypoint,"Fail-closed Lean 4.36.0 static AST gate, multi-kernel paranoid verifier, Landlock/bwrap sandbox, and Ed25519 witness attestation"
+2026-12-15T05:49:40.956263Z,drypoint,0.1.0,0,0,https://github.com/david-engelmann/drypoint,Lean 4.36.0 proof-carrying ML safety library and paranoid multi-kernel verifier
+2026-12-15T05:49:44.129042Z,lightercurl-types,0.0.1,0,0,https://github.com/tidesift/lightercurl,Pure wire data models for Lighter (ZK rollup CLOB on Ethereum)
+2026-12-15T05:49:46.199144Z,lightercurl-proto,0.0.1,0,0,https://github.com/tidesift/lightercurl,Sans-I/O protocol and signing core for Lighter (ZK rollup CLOB on Ethereum)
+2026-12-15T05:49:48.31116Z,lightercurl,0.0.1,0,0,https://github.com/tidesift/lightercurl,Rust client for Lighter (ZK rollup CLOB on Ethereum)
+2026-12-15T05:50:02.21894Z,bald-layout-retain,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T05:50:03.688116Z,topcoat-onboarding,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-onboarding,"Track setup steps, prerequisites and completion progress"
+2026-12-15T05:50:30.845181Z,xtencurl-types,0.0.1,0,0,https://github.com/tidesift/xtencurl,Pure no_std wire data models and serde codecs for Extended (XTEN)
+2026-12-15T05:50:33.931191Z,xtencurl-proto,0.0.1,0,0,https://github.com/tidesift/xtencurl,Transport-blind Sans-I/O protocol layer for Extended (XTEN)
+2026-12-15T05:51:18.529067Z,dromic-core,0.7.0,0,0,https://github.com/that-github-user/dromic,"Pure-Rust multi-ISA SIMD WGS84 & arbitrary-ellipsoid rhumb line, Karney geodesic, and geospatial geometry core."
+2026-12-15T05:51:19.061331Z,drypoint-cli,0.1.0,0,0,https://github.com/david-engelmann/drypoint,"CLI for drypoint Lean 4.36.0 static gating, paranoid multi-kernel replay, and Ed25519 witness attestations"
+2026-12-15T05:51:38.674362Z,anydb_admin,0.1.0,0,0,https://atomgit.com/anydb/anydb,Manage AnyDB tenant CPU groups and read usage snapshots through Valkey
+2026-12-15T05:57:23.047795Z,hardground-cli,0.1.0,0,0,https://github.com/david-engelmann/hardground,"Unified CLI for hardground VTB v1 task bundles, anti-hack grader fuzzing, AZR/STP curriculum synthesis, and open exporters"
+2026-12-15T05:58:35.757511Z,laravel-rust-jmespath-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-jmespath,"Rust port of mtdowling/jmespath.php: framework-free JMESPath query parser and evaluator. Community package, not affiliated with Laravel."
+2026-12-15T05:58:38.555481Z,laravel-rust-jmespath,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-jmespath,"Rust port of mtdowling/jmespath.php: JMESPath query parser and evaluator for JSON documents. Community package, not affiliated with Laravel."
+2026-12-15T06:00:08.543753Z,bald-layout-settle,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T06:04:03.62943Z,topcoat-heatmap,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-heatmap,Explore values in a labeled heatmap with a shared color scale
+2026-12-15T06:05:32.269469Z,rite-chat,0.36.1,0,0,https://github.com/bobisme/rite,"Chat-oriented coordination for AI coding agents: channels, claims and hooks over an append-only log"
+2026-12-15T06:06:02.605786Z,g3-charts,0.1.0,0,0,https://github.com/g3techhq/g3-charts,"Dioxus charts drawn as SVG from Rust: donut, sunburst, target bars, time-series lines and sparklines."
+2026-12-15T06:07:38.111402Z,rite-ui,0.1.0,0,0,https://github.com/bobisme/rite-ui,"Desktop GUI for rite, the chat log AI coding agents coordinate over, built with GPUI Kit"
+2026-12-15T06:09:47.881709Z,laravel-rust-sepa-xml-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-sepa-xml,"Independent Rust implementation of the behaviour of digitick/sepa-xml: framework-free ISO 20022 SEPA XML generation. Community package, not affiliated with Laravel."
+2026-12-15T06:09:50.534091Z,laravel-rust-sepa-xml,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-sepa-xml,"Independent Rust implementation of the behaviour of digitick/sepa-xml: generate ISO 20022 SEPA XML credit transfer and direct debit files. Community package, not affiliated with Laravel."
+2026-12-15T06:10:03.54216Z,topcoat-gauge,0.1.0,0,0,https://github.com/joseph-ruskiewicz/topcoat-gauge,Compare a live reading against a target and warning threshold
+2026-12-15T06:10:05.475426Z,bald-layout-veneer,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T06:11:11.401385Z,oliviadb-derive,0.5.0,0,0,https://github.com/OliviaDB/oliviadb-rust,Derive macro of the oliviadb crate: `#[derive(Node)]` describes a struct as a type of an OliviaDB schema (code-first schemas)
+2026-12-15T06:11:15.986941Z,unoalloc,0.1.0,0,0,,mliruno 的寄存器分配器：fork 自 regalloc2 0.15.2（Bytecode Alliance），在其上改拆分策略
+2026-12-15T06:11:35.252332Z,cxs-core,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Shared core types and utilities for Codex Shuttle
+2026-12-15T06:11:40.215846Z,cxs-mux,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Stream multiplexing helpers for Codex Shuttle
+2026-12-15T06:11:45.03236Z,cxs-ssh,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,SSH transport for Codex Shuttle remote sessions
+2026-12-15T06:11:46.575592Z,ndk3-build,0.1.0,0,0,https://github.com/tinted-software/cargo-apk3,Utilities for building Android binaries
+2026-12-15T06:11:48.256316Z,cargo-apk3,0.1.0,0,0,https://github.com/tinted-software/cargo-apk3,Helps cargo build APKs
+2026-12-15T06:11:50.259655Z,cxs-install,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,Remote Codex and shim installation for Codex Shuttle
+2026-12-15T06:11:54.658882Z,cxs-sessions,0.3.2,0,0,https://github.com/pengzhendong/codex-shuttle,SQLite-backed session store for Codex Shuttle
+2026-12-15T06:14:52.607469Z,ferriq-sim,0.1.0,0,0,https://github.com/glanzz/ferriq,"State-vector simulator, gradients and VQE/QAOA helpers for Ferriq"
+2026-12-15T06:15:04.538125Z,ferriq-backend,0.1.0,0,0,https://github.com/glanzz/ferriq,Experimental hardware backend abstraction for Ferriq
+2026-12-15T06:15:15.749164Z,ferriq,0.1.0,0,0,https://github.com/glanzz/ferriq,"Exact state-vector quantum simulator in Rust, built for VQE and QAOA"
+2026-12-15T06:17:14.363888Z,hugeicons-gpui,0.0.1,0,0,https://github.com/Lay523/hugeicons-gpui,"Typed Hugeicons SVGs for GPUI and GPUI Fast, with full or selective asset embedding"

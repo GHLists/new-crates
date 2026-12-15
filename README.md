@@ -8,64 +8,87 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 05:19 UTC
+## Latest list — 2026-12-15 06:18 UTC
 
-New crates published between 2026-12-15 04:19 UTC and 2026-12-15 05:19 UTC.
+New crates published between 2026-12-15 05:19 UTC and 2026-12-15 06:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T05-19-31-428584Z.csv)
+[Full CSV](data/new-crates-2026-12-15T06-18-46-068175Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 04:19:44 | [iconoxus](https://crates.io/crates/iconoxus) | 0.1.0 | 0 | Tailwind-free, zero-allocation-fast-path SVG icon renderer for Dioxus 0.8 (Web… |
-| 2026-12-15 04:20:00 | [iconoxus-lucide](https://crates.io/crates/iconoxus-lucide) | 0.1.0 | 0 | Zero-geometry Dioxus 0.8 component wrappers for Lucide v1.91.0 icons, powered b… |
-| 2026-12-15 04:20:06 | [bald-arm-exidx](https://crates.io/crates/bald-arm-exidx) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 04:21:34 | [cut-planning](https://crates.io/crates/cut-planning) | 0.1.0 | 0 | Plan saw cuts and CNC routes, compare sheet use and machine time, and track reu… |
-| 2026-12-15 04:25:29 | [huiyu-gui-render-vello-cpu](https://crates.io/crates/huiyu-gui-render-vello-cpu) | 0.1.0 | 0 | Cross Platform Gui By Rust |
-| 2026-12-15 04:27:19 | [laravel-rust-holidays-core](https://crates.io/crates/laravel-rust-holidays-core) | 0.1.0 | 0 | Rust port of azuyalabs/yasumi: framework-free public holidays, movable feasts,… |
-| 2026-12-15 04:27:23 | [laravel-rust-holidays](https://crates.io/crates/laravel-rust-holidays) | 0.1.0 | 0 | Rust port of azuyalabs/yasumi: public holidays and working-day calculations for… |
-| 2026-12-15 04:28:17 | [surfgram-albums](https://crates.io/crates/surfgram-albums) | 0.1.27 | 0 | Album (media group) collector plugin for surfgram |
-| 2026-12-15 04:28:40 | [surfgram-stream](https://crates.io/crates/surfgram-stream) | 0.1.27 | 0 | Streaming draft responses plugin for surfgram (Telegram message drafts) |
-| 2026-12-15 04:29:09 | [karats](https://crates.io/crates/karats) | 0.1.0 | 0 | Money where the currency lives in the type, even when it's only known at runtime |
-| 2026-12-15 04:30:12 | [bald-eh-dynamic](https://crates.io/crates/bald-eh-dynamic) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 04:35:12 | [yake-next](https://crates.io/crates/yake-next) | 0.1.0 | 0 | HTML-aware, corpus-informed, stopword-free, calibrated [0,1] keyphrase extracti… |
-| 2026-12-15 04:35:50 | [huiyu-gui-render-wgpu](https://crates.io/crates/huiyu-gui-render-wgpu) | 0.1.0 | 0 | Huiyu GUI wgpu 渲染后端（GPU 光栅化，经 core 的 feature "render-wgpu" / 门面 feature "wgpu"… |
-| 2026-12-15 04:36:09 | [cargo-robot-rust](https://crates.io/crates/cargo-robot-rust) | 0.1.0 | 0 | CLI helper for robot-rust. |
-| 2026-12-15 04:37:40 | [nak-abi](https://crates.io/crates/nak-abi) | 0.1.0 | 0 | Shared #![no_std] ABI types, binary format, and wire constants for NAK (nak://). |
-| 2026-12-15 04:37:43 | [nak-ui](https://crates.io/crates/nak-ui) | 0.1.0 | 0 | Immediate-mode #![no_std] UI builder, theme, and components shared by .nak gues… |
-| 2026-12-15 04:37:46 | [nak-pack](https://crates.io/crates/nak-pack) | 0.1.0 | 0 | CLI and library for building, packing, Ed25519-signing, and verifying .nak (rv3… |
-| 2026-12-15 04:37:47 | [nak-sdk](https://crates.io/crates/nak-sdk) | 0.1.0 | 0 | Rust #![no_std] guest SDK for .nak applications (UI, state, routing, and nak://… |
-| 2026-12-15 04:39:43 | [limpia-pii-cv](https://crates.io/crates/limpia-pii-cv) | 0.1.0 | 0 | Cabo Verde PII rules (BI, NIF and phone numbers) for limpia |
-| 2026-12-15 04:39:45 | [limpia-pii-st](https://crates.io/crates/limpia-pii-st) | 0.1.0 | 0 | São Tomé and Príncipe PII rules (BI, NIF and phone numbers) for limpia |
-| 2026-12-15 04:39:48 | [limpia-pii-tl](https://crates.io/crates/limpia-pii-tl) | 0.1.0 | 0 | Timor-Leste PII rules (BI, NIF and phone numbers) for limpia |
-| 2026-12-15 04:40:08 | [bald-elf-common-policy](https://crates.io/crates/bald-elf-common-policy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 04:40:19 | [mifit-exporter](https://crates.io/crates/mifit-exporter) | 0.1.0 | 0 | Export Mi Fit / Zepp Life scale readings to CSV or JSON from the command line. |
-| 2026-12-15 04:43:11 | [apick-api](https://crates.io/crates/apick-api) | 1.0.0 | 0 | APICK Korean data and AI REST API client: 217 services for business, real estat… |
-| 2026-12-15 04:46:48 | [ocrleaf](https://crates.io/crates/ocrleaf) | 0.1.0 | 0 | Reads the text of printed document images in pure Rust, with no trained model a… |
-| 2026-12-15 04:50:06 | [bald-elf-cross-refs](https://crates.io/crates/bald-elf-cross-refs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 04:51:04 | [laravel-rust-secure-headers-core](https://crates.io/crates/laravel-rust-secure-headers-core) | 0.1.0 | 0 | Rust port of bepsvpt/secure-headers: framework-free HTTP security headers seria… |
-| 2026-12-15 04:51:13 | [laravel-rust-secure-headers](https://crates.io/crates/laravel-rust-secure-headers) | 0.1.0 | 0 | Rust port of bepsvpt/secure-headers: HTTP security headers and Laravel middlewa… |
-| 2026-12-15 04:53:38 | [nsh-perform](https://crates.io/crates/nsh-perform) | 0.2.1 | 0 | Personal-project supplement to nsh-base: Spinner, SpinnerOverlay, Telegram-styl… |
-| 2026-12-15 04:54:02 | [moascaffold](https://crates.io/crates/moascaffold) | 0.11.0 | 0 | Moana 工程生成及 QEMU 示例运行支持 |
-| 2026-12-15 04:58:47 | [jh7110_pci_express](https://crates.io/crates/jh7110_pci_express) | 0.1.0 | 0 | StarFive JH7110 PCI Express root complex logic: the PLDA XpressRICH bridge, the… |
-| 2026-12-15 05:00:08 | [bald-elf-replace-inputs](https://crates.io/crates/bald-elf-replace-inputs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 05:01:10 | [laravel-acl](https://crates.io/crates/laravel-acl) | 0.1.0 | 0 | Roles and permissions for Laravel for Rust |
-| 2026-12-15 05:02:23 | [pysad](https://crates.io/crates/pysad) | 0.2.0 | 0 | Pure-Rust streaming anomaly detection (zero Python dependency) — native core of… |
-| 2026-12-15 05:04:59 | [uov-is-pkc](https://crates.io/crates/uov-is-pkc) | 0.1.1 | 0 | UOV-Is-pkc (OV(16,160,64)-pkc) post-quantum signature scheme: key generation, s… |
-| 2026-12-15 05:06:28 | [iconcore-tabler](https://crates.io/crates/iconcore-tabler) | 0.1.0 | 0 | Tabler Icons v3.59.0 static SVG icon descriptors for iconcore (#![no_std]). |
-| 2026-12-15 05:06:35 | [iconcore-phosphor](https://crates.io/crates/iconcore-phosphor) | 0.1.0 | 0 | Phosphor Icons v2.1.1 static SVG icon descriptors (6 weights) for iconcore (#![… |
-| 2026-12-15 05:06:39 | [iconcore-remix](https://crates.io/crates/iconcore-remix) | 0.1.0 | 0 | Remix Icon v4.8.0 static SVG icon descriptors for iconcore (#![no_std]). |
-| 2026-12-15 05:06:46 | [iconcore-hugeicons](https://crates.io/crates/iconcore-hugeicons) | 0.1.0 | 0 | Hugeicons Core Free v4.5.0 static SVG icon descriptors for iconcore (#![no_std]… |
-| 2026-12-15 05:08:20 | [iconoxus-tabler](https://crates.io/crates/iconoxus-tabler) | 0.1.0 | 0 | Zero-geometry Dioxus 0.8 component wrappers for Tabler Icons v3.59.0, powered b… |
-| 2026-12-15 05:09:48 | [iconoxus-phosphor](https://crates.io/crates/iconoxus-phosphor) | 0.1.0 | 0 | Zero-geometry Dioxus 0.8 component wrappers for Phosphor Icons v2.1.1 (6 weight… |
-| 2026-12-15 05:10:04 | [bald-elf-section-edits](https://crates.io/crates/bald-elf-section-edits) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 05:10:10 | [xabraw](https://crates.io/crates/xabraw) | 0.0.6 | 0 | Minimalist agent harness speaking OpenAI-compatible chat completions, built for… |
-| 2026-12-15 05:11:56 | [overprint-backplane](https://crates.io/crates/overprint-backplane) | 0.1.0 | 0 | Versioned Silk artwork integration for Backplane with a prebuilt editor and gua… |
-| 2026-12-15 05:13:31 | [topcoat-comments](https://crates.io/crates/topcoat-comments) | 0.1.0 | 0 | Anchor discussions to tasks with replies, mentions, reactions and resolution |
-| 2026-12-15 05:15:45 | [topcoat-presence](https://crates.io/crates/topcoat-presence) | 0.1.0 | 0 | Show online teammates, live cursors and editing status |
-| 2026-12-15 05:16:17 | [topcoat-activity](https://crates.io/crates/topcoat-activity) | 0.1.0 | 0 | Group, filter and export a project activity history |
-| 2026-12-15 05:17:29 | [schlieren-core](https://crates.io/crates/schlieren-core) | 0.1.0 | 0 | Zero-copy safetensors weight-diff geometry, GMT-Hybrid symmetry invariants, and… |
-| 2026-12-15 05:18:20 | [schlieren-report](https://crates.io/crates/schlieren-report) | 0.1.0 | 0 | Single-file zero-CDN interactive HTML5 Model Diff Card and JSON renderer for sc… |
-| 2026-12-15 05:18:51 | [schlieren](https://crates.io/crates/schlieren) | 0.1.0 | 0 | Standalone white-box weight-diff, mechanistic circuit audit, and safety workben… |
+| 2026-12-15 05:19:45 | [iconoxus-remix](https://crates.io/crates/iconoxus-remix) | 0.1.1 | 0 | Zero-geometry Dioxus 0.8 component wrappers for Remix Icon v4.8.0 (frozen at v4… |
+| 2026-12-15 05:20:08 | [bald-icf-candidates](https://crates.io/crates/bald-icf-candidates) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 05:24:12 | [laravel-rust-resend-core](https://crates.io/crates/laravel-rust-resend-core) | 0.1.0 | 0 | Rust port of resend/resend-laravel: framework-free Resend API client (resend/re… |
+| 2026-12-15 05:24:15 | [laravel-rust-resend](https://crates.io/crates/laravel-rust-resend) | 0.1.0 | 0 | Rust port of resend/resend-laravel: Resend API client, mail transport, and webh… |
+| 2026-12-15 05:24:30 | [dream-platform](https://crates.io/crates/dream-platform) | 0.4.0 | 0 | Cross-OS platform abstractions, atomic writes, and revocable TrustedCommand exe… |
+| 2026-12-15 05:24:50 | [dream-buffer](https://crates.io/crates/dream-buffer) | 0.4.0 | 0 | Raw-byte 4 KiB CoW B-tree rope, O(log P) disk-paged PieceTree, encoding-safe ed… |
+| 2026-12-15 05:25:09 | [dream-kernel](https://crates.io/crates/dream-kernel) | 0.4.0 | 0 | Embeddable, pure-Rust in-process editor microkernel with generational handles,… |
+| 2026-12-15 05:25:28 | [comp-lsp](https://crates.io/crates/comp-lsp) | 0.4.0 | 0 | Pure-Rust, trust-gated background Language Server Protocol (LSP) component for… |
+| 2026-12-15 05:25:51 | [dream-tui](https://crates.io/crates/dream-tui) | 0.4.0 | 0 | Fast, pure-Rust cross-platform terminal editor and folder explorer built on the… |
+| 2026-12-15 05:30:06 | [bald-layout-bin-hosted](https://crates.io/crates/bald-layout-bin-hosted) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 05:30:15 | [iconoxus-hugeicons](https://crates.io/crates/iconoxus-hugeicons) | 0.1.0 | 0 | Zero-geometry Dioxus 0.8 component wrappers for Hugeicons Core Free v4.5.0, pow… |
+| 2026-12-15 05:32:51 | [kleene-datafusion](https://crates.io/crates/kleene-datafusion) | 0.7.0 | 0 | kleene's hop and a part's local fixpoint as DataFusion execution operators: Arr… |
+| 2026-12-15 05:32:53 | [kleene-vs-graphblas](https://crates.io/crates/kleene-vs-graphblas) | 0.7.0 | 0 | Run kleene's sparse verbs against SuiteSparse:GraphBLAS on your own machine: th… |
+| 2026-12-15 05:33:01 | [kleene-gql](https://crates.io/crates/kleene-gql) | 0.7.0 | 0 | GQL (ISO/IEC 39075) read queries lowered onto kleene-plan: MATCH patterns, WHER… |
+| 2026-12-15 05:34:57 | [dream-sdk](https://crates.io/crates/dream-sdk) | 0.4.0 | 0 | Unified pure-Rust SDK for the Dream editor core: sync fast-path microkernel, ru… |
+| 2026-12-15 05:35:37 | [topcoat-select](https://crates.io/crates/topcoat-select) | 0.1.0 | 0 | Search grouped options and select one or more tags |
+| 2026-12-15 05:37:07 | [topcoat-datepicker](https://crates.io/crates/topcoat-datepicker) | 0.1.0 | 0 | Pick a single date or range with local times and presets |
+| 2026-12-15 05:37:34 | [topcoat-color](https://crates.io/crates/topcoat-color) | 0.1.0 | 0 | Convert colors, build gradients and measure text contrast |
+| 2026-12-15 05:38:07 | [nanojs-quickjs](https://crates.io/crates/nanojs-quickjs) | 0.1.0 | 0 | Patched QuickJS-NG engine and low-level bindings for nanojs |
+| 2026-12-15 05:38:09 | [nanojs-wasm](https://crates.io/crates/nanojs-wasm) | 0.1.0 | 0 | WebAssembly and WASI bindings for the nanojs runtime |
+| 2026-12-15 05:38:12 | [nanojs](https://crates.io/crates/nanojs) | 0.1.0 | 0 | A small QuickJS-based JavaScript CLI with an async-io event loop and selected W… |
+| 2026-12-15 05:38:15 | [njx](https://crates.io/crates/njx) | 0.1.0 | 0 | Package manager, toolchain manager, and standalone application builder for nano… |
+| 2026-12-15 05:40:09 | [bald-layout-errata](https://crates.io/crates/bald-layout-errata) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 05:40:10 | [topcoat-auth](https://crates.io/crates/topcoat-auth) | 0.1.0 | 0 | Build a sign-in and account menu around your identity provider |
+| 2026-12-15 05:40:21 | [g3-payments](https://crates.io/crates/g3-payments) | 0.1.0 | 0 | Purchases, subscriptions, trials and license keys for G3 apps: one entitlement… |
+| 2026-12-15 05:40:50 | [topcoat-settings](https://crates.io/crates/topcoat-settings) | 0.1.0 | 0 | Edit grouped preferences and review unsaved changes |
+| 2026-12-15 05:43:29 | [funwall](https://crates.io/crates/funwall) | 0.1.1 | 0 | An SSH shell wrapper that stalls AI intrusion agents with mandatory-looking ASC… |
+| 2026-12-15 05:44:32 | [codel-lang](https://crates.io/crates/codel-lang) | 0.1.0 | 0 | Codel decision language types, diagnostics and expressions |
+| 2026-12-15 05:44:39 | [codel-compiler](https://crates.io/crates/codel-compiler) | 0.1.0 | 0 | Compiler and validator for Codel decision policies |
+| 2026-12-15 05:44:46 | [codel-engine](https://crates.io/crates/codel-engine) | 0.1.0 | 0 | Runtime and replay for Codel decision policies |
+| 2026-12-15 05:44:54 | [codel](https://crates.io/crates/codel) | 0.1.0 | 0 | Embedded SDK for compiling and executing Codel policies |
+| 2026-12-15 05:44:54 | [warpfabric-core](https://crates.io/crates/warpfabric-core) | 0.1.0 | 0 | Zero-copy Rust tensor fabric: parallel Safetensors streamer, slab-paged multi-t… |
+| 2026-12-15 05:45:20 | [warpfabric-cli](https://crates.io/crates/warpfabric-cli) | 0.1.0 | 0 | Fast single-binary CLI for WarpFabric: Zero-OOM 5D planner, Safetensors inspect… |
+| 2026-12-15 05:46:34 | [hardground-core](https://crates.io/crates/hardground-core) | 0.1.0 | 0 | Core VTB v1 task bundles, anti-leakage auditing, Ed25519 signing, AZR/STP curri… |
+| 2026-12-15 05:49:01 | [batchbox](https://crates.io/crates/batchbox) | 0.2.0 | 0 | MCP server that runs sandboxed JavaScript scripts to batch, parallelize, and fi… |
+| 2026-12-15 05:49:15 | [hardground-fuzz](https://crates.io/crates/hardground-fuzz) | 0.1.0 | 0 | Adversarial anti-hack grader fuzzer and signed Grader Soundness Report generato… |
+| 2026-12-15 05:49:26 | [drypoint-gate](https://crates.io/crates/drypoint-gate) | 0.1.0 | 0 | Fail-closed Lean 4.36.0 static AST gate, multi-kernel paranoid verifier, Landlo… |
+| 2026-12-15 05:49:40 | [drypoint](https://crates.io/crates/drypoint) | 0.1.0 | 0 | Lean 4.36.0 proof-carrying ML safety library and paranoid multi-kernel verifier |
+| 2026-12-15 05:49:44 | [lightercurl-types](https://crates.io/crates/lightercurl-types) | 0.0.1 | 0 | Pure wire data models for Lighter (ZK rollup CLOB on Ethereum) |
+| 2026-12-15 05:49:46 | [lightercurl-proto](https://crates.io/crates/lightercurl-proto) | 0.0.1 | 0 | Sans-I/O protocol and signing core for Lighter (ZK rollup CLOB on Ethereum) |
+| 2026-12-15 05:49:48 | [lightercurl](https://crates.io/crates/lightercurl) | 0.0.1 | 0 | Rust client for Lighter (ZK rollup CLOB on Ethereum) |
+| 2026-12-15 05:50:02 | [bald-layout-retain](https://crates.io/crates/bald-layout-retain) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 05:50:03 | [topcoat-onboarding](https://crates.io/crates/topcoat-onboarding) | 0.1.0 | 0 | Track setup steps, prerequisites and completion progress |
+| 2026-12-15 05:50:30 | [xtencurl-types](https://crates.io/crates/xtencurl-types) | 0.0.1 | 0 | Pure no_std wire data models and serde codecs for Extended (XTEN) |
+| 2026-12-15 05:50:33 | [xtencurl-proto](https://crates.io/crates/xtencurl-proto) | 0.0.1 | 0 | Transport-blind Sans-I/O protocol layer for Extended (XTEN) |
+| 2026-12-15 05:51:18 | [dromic-core](https://crates.io/crates/dromic-core) | 0.7.0 | 0 | Pure-Rust multi-ISA SIMD WGS84 & arbitrary-ellipsoid rhumb line, Karney geodesi… |
+| 2026-12-15 05:51:19 | [drypoint-cli](https://crates.io/crates/drypoint-cli) | 0.1.0 | 0 | CLI for drypoint Lean 4.36.0 static gating, paranoid multi-kernel replay, and E… |
+| 2026-12-15 05:51:38 | [anydb_admin](https://crates.io/crates/anydb_admin) | 0.1.0 | 0 | Manage AnyDB tenant CPU groups and read usage snapshots through Valkey |
+| 2026-12-15 05:57:23 | [hardground-cli](https://crates.io/crates/hardground-cli) | 0.1.0 | 0 | Unified CLI for hardground VTB v1 task bundles, anti-hack grader fuzzing, AZR/S… |
+| 2026-12-15 05:58:35 | [laravel-rust-jmespath-core](https://crates.io/crates/laravel-rust-jmespath-core) | 0.1.0 | 0 | Rust port of mtdowling/jmespath.php: framework-free JMESPath query parser and e… |
+| 2026-12-15 05:58:38 | [laravel-rust-jmespath](https://crates.io/crates/laravel-rust-jmespath) | 0.1.0 | 0 | Rust port of mtdowling/jmespath.php: JMESPath query parser and evaluator for JS… |
+| 2026-12-15 06:00:08 | [bald-layout-settle](https://crates.io/crates/bald-layout-settle) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 06:04:03 | [topcoat-heatmap](https://crates.io/crates/topcoat-heatmap) | 0.1.0 | 0 | Explore values in a labeled heatmap with a shared color scale |
+| 2026-12-15 06:05:32 | [rite-chat](https://crates.io/crates/rite-chat) | 0.36.1 | 0 | Chat-oriented coordination for AI coding agents: channels, claims and hooks ove… |
+| 2026-12-15 06:06:02 | [g3-charts](https://crates.io/crates/g3-charts) | 0.1.0 | 0 | Dioxus charts drawn as SVG from Rust: donut, sunburst, target bars, time-series… |
+| 2026-12-15 06:07:38 | [rite-ui](https://crates.io/crates/rite-ui) | 0.1.0 | 0 | Desktop GUI for rite, the chat log AI coding agents coordinate over, built with… |
+| 2026-12-15 06:09:47 | [laravel-rust-sepa-xml-core](https://crates.io/crates/laravel-rust-sepa-xml-core) | 0.1.0 | 0 | Independent Rust implementation of the behaviour of digitick/sepa-xml: framewor… |
+| 2026-12-15 06:09:50 | [laravel-rust-sepa-xml](https://crates.io/crates/laravel-rust-sepa-xml) | 0.1.0 | 0 | Independent Rust implementation of the behaviour of digitick/sepa-xml: generate… |
+| 2026-12-15 06:10:03 | [topcoat-gauge](https://crates.io/crates/topcoat-gauge) | 0.1.0 | 0 | Compare a live reading against a target and warning threshold |
+| 2026-12-15 06:10:05 | [bald-layout-veneer](https://crates.io/crates/bald-layout-veneer) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 06:11:11 | [oliviadb-derive](https://crates.io/crates/oliviadb-derive) | 0.5.0 | 0 | Derive macro of the oliviadb crate: `#[derive(Node)]` describes a struct as a t… |
+| 2026-12-15 06:11:15 | [unoalloc](https://crates.io/crates/unoalloc) | 0.1.0 | 0 | mliruno 的寄存器分配器：fork 自 regalloc2 0.15.2（Bytecode Alliance），在其上改拆分策略 |
+| 2026-12-15 06:11:35 | [cxs-core](https://crates.io/crates/cxs-core) | 0.3.2 | 0 | Shared core types and utilities for Codex Shuttle |
+| 2026-12-15 06:11:40 | [cxs-mux](https://crates.io/crates/cxs-mux) | 0.3.2 | 0 | Stream multiplexing helpers for Codex Shuttle |
+| 2026-12-15 06:11:45 | [cxs-ssh](https://crates.io/crates/cxs-ssh) | 0.3.2 | 0 | SSH transport for Codex Shuttle remote sessions |
+| 2026-12-15 06:11:46 | [ndk3-build](https://crates.io/crates/ndk3-build) | 0.1.0 | 0 | Utilities for building Android binaries |
+| 2026-12-15 06:11:48 | [cargo-apk3](https://crates.io/crates/cargo-apk3) | 0.1.0 | 0 | Helps cargo build APKs |
+| 2026-12-15 06:11:50 | [cxs-install](https://crates.io/crates/cxs-install) | 0.3.2 | 0 | Remote Codex and shim installation for Codex Shuttle |
+| 2026-12-15 06:11:54 | [cxs-sessions](https://crates.io/crates/cxs-sessions) | 0.3.2 | 0 | SQLite-backed session store for Codex Shuttle |
+| 2026-12-15 06:14:52 | [ferriq-sim](https://crates.io/crates/ferriq-sim) | 0.1.0 | 0 | State-vector simulator, gradients and VQE/QAOA helpers for Ferriq |
+| 2026-12-15 06:15:04 | [ferriq-backend](https://crates.io/crates/ferriq-backend) | 0.1.0 | 0 | Experimental hardware backend abstraction for Ferriq |
+| 2026-12-15 06:15:15 | [ferriq](https://crates.io/crates/ferriq) | 0.1.0 | 0 | Exact state-vector quantum simulator in Rust, built for VQE and QAOA |
+| 2026-12-15 06:17:14 | [hugeicons-gpui](https://crates.io/crates/hugeicons-gpui) | 0.0.1 | 0 | Typed Hugeicons SVGs for GPUI and GPUI Fast, with full or selective asset embed… |
 
 ## Data source
 
