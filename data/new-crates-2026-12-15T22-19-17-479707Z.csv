@@ -1,0 +1,29 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T21:19:13.673621Z,pynkie,0.0.0,0,0,https://github.com/dfadler/pynkie,Pynkie: a purely functional TypeScript variant inspired by Haskell. Placeholder release.
+2026-12-15T21:19:51.488101Z,arcgis-geocoder,0.1.0,0,0,https://github.com/ogital-net/arcgis-geocoder,Async Rust client for the ArcGIS World Geocoding Service
+2026-12-15T21:23:17.471562Z,roemer,0.8.2,0,0,https://github.com/ncnielsen/tensor,"Roemer: open-source numerical relativity in Rust (black holes, neutron stars, gravitational waves on CPU and NVIDIA/AMD GPUs). This crate re-exports `numerical-relativity`, Roemer's core."
+2026-12-15T21:27:00.026737Z,leader0-wire,0.9.0,0,0,https://github.com/aperiodic-io/leader0,"Wire protocol, RPC framing, TLS transport, placement, chunking and low-level client shared by leader0-cluster and leader0-client"
+2026-12-15T21:27:02.076042Z,leader0-client,0.9.0,0,0,https://github.com/aperiodic-io/leader0,"Rust SDK for Leader0: producers with dedup keys, readers with cursors valid on every node"
+2026-12-15T21:27:11.753218Z,arbitre-shell,0.0.0,0,0,https://github.com/jdx/jactionlint,"Placeholder for arbitre, the GitHub Actions linter that was called jactionlint. The first real release is v3."
+2026-12-15T21:32:40.048103Z,radicle-carry,0.1.0,0,0,https://github.com/maninak/radicle-carry,"Handy helper automatically pushing, from the Radicle CLI's node, changes you've signed on your carrier nodes, so they reach the network. Helpful when a carrier node, such as Grove on your phone/lapto…"
+2026-12-15T21:34:27.642477Z,reforge-properties,0.1.0,0,0,,Read FreeBSD libutil property files into ordered key-value pairs with nested multiline values and first-match lookup
+2026-12-15T21:34:47.169634Z,bloxwap-hyperliquid,0.14.0,0,0,https://github.com/bloxwap/hyperliquid,Blazing fast native Rust Hyperliquid SDK with full feature parity to @bloxwap/hyperliquid.
+2026-12-15T21:37:11.744685Z,arbitre-runner,0.0.0,0,0,https://github.com/jdx/jactionlint,"Placeholder for arbitre, the GitHub Actions linter that was called jactionlint. The first real release is v3."
+2026-12-15T21:38:53.259829Z,cfork-core,0.1.2,0,0,https://github.com/morris178/clusterfork,Clusterfork's engine: an edit log and the views computed from it
+2026-12-15T21:38:56.300831Z,cfork,0.1.2,0,0,https://github.com/morris178/clusterfork,Clusterfork: many coding agents in one worktree
+2026-12-15T21:48:57.014761Z,reforge-convtime,0.1.0,0,0,,Parse OpenSSH time intervals into whole or fractional seconds and format compact lifetime displays without allocation
+2026-12-15T21:51:08.633987Z,lipan-vt,0.1.0,0,0,https://github.com/tui-lipan/tui-lipan,"Rust VT terminal emulator with Unicode graphemes, styled cells and compact scrollback"
+2026-12-15T21:52:12.817267Z,acart,0.1.0,0,0,https://github.com/acardb/acart,Agents Cart - agent detection and system probes
+2026-12-15T21:57:08.095096Z,webaiprovider,3.0.1,0,0,https://github.com/TahsinCr/webai-provider,Idiomatic Rust SDK and raw C99 FFI bindings backed by libwebaiprovider
+2026-12-15T21:57:26.277564Z,webaiprovider-browser-auth,3.0.1,0,0,https://github.com/TahsinCr/webapi-provider,Optional desktop browser profile and cookie extraction add-on for webaiprovider
+2026-12-15T21:57:42.4285Z,oxidt-icons,0.1.0,0,0,https://github.com/oxidt/oxidt-icons,"113 original SVG icons for Rust, with optional Topcoat and Dioxus bindings"
+2026-12-15T21:59:17.506396Z,polyclops,0.1.0,0,0,https://github.com/Niels-Skovgaard-Jensen/polyclops,Present Typst slides in which GIFs play
+2026-12-15T22:01:04.433893Z,aonyx-rakko-node,0.1.0,0,0,https://github.com/aonyx-ai/rakko,Runs tools for Rakko actions on the Node that the project pins
+2026-12-15T22:02:53.043646Z,ripplet-macros,1.1.0,0,0,https://github.com/irah02/ripplet,"Derive macros for Ripplet (#[derive(Store)], #[derive(Inspect)])"
+2026-12-15T22:03:47.085397Z,lithium-luau,0.1.0,0,0,https://github.com/be0olej/lithium,Lithium compiler and language server for a typed Luau superset
+2026-12-15T22:05:34.316433Z,reforge-sockaddr,0.1.0,0,0,,"Format IPv4 and IPv6 socket addresses with NetBSD sockaddr_snprintf templates, numeric scopes and bounded output"
+2026-12-15T22:10:06.856265Z,sinum,0.5.0,0,0,https://github.com/Siderust/sinum,"Type-safe, dimensionally aware numerical methods for scientific computing in Rust."
+2026-12-15T22:12:35.113807Z,llm-kit,0.1.0,0,0,https://github.com/WyattAu/llm-kit,"Typed LLM provider interface: one transport seam, one normalized event shape, usage accounting (ADR-0038). Fetch adapter behind the `fetch` feature; SSE streaming lands with fetch-kit's response-stre…"
+2026-12-15T22:12:38.633236Z,eval-kit,0.1.0,0,0,https://github.com/WyattAu/eval-kit,"Verifier contracts for agent loops: one Verifier trait, integer-scored verdicts, deterministic summaries (ADR-0038). Golden fixtures land with the conformance-kit wiring."
+2026-12-15T22:16:46.304246Z,topcoat-blocks-cli,0.1.0,0,0,https://github.com/joseph-ruskiewicz/rust-blocks,"Install Rust Blocks components, templates and agent skills"
+2026-12-15T22:18:43.685604Z,reforge-ssh-argv,0.1.0,0,0,,"Split and reassemble OpenSSH configuration arguments with optional comments, quote diagnostics and lossless joining"

@@ -8,74 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 21:18 UTC
+## Latest list — 2026-12-15 22:19 UTC
 
-New crates published between 2026-12-15 20:19 UTC and 2026-12-15 21:18 UTC.
+New crates published between 2026-12-15 21:18 UTC and 2026-12-15 22:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T21-18-53-334269Z.csv)
+[Full CSV](data/new-crates-2026-12-15T22-19-17-479707Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 20:19:19 | [lazaret-gateway](https://crates.io/crates/lazaret-gateway) | 0.1.0 | 0 | The host side of the guest's network, an HTTP proxy that decides each connectio… |
-| 2026-12-15 20:19:27 | [bald-pe-script-synthetic](https://crates.io/crates/bald-pe-script-synthetic) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 20:19:43 | [bald-pe-section-symbols](https://crates.io/crates/bald-pe-section-symbols) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 20:19:47 | [lazaret-init](https://crates.io/crates/lazaret-init) | 0.1.0 | 0 | PID 1 inside the lazaret guest VM. Internal part of lazaret, no stable API. |
-| 2026-12-15 20:19:54 | [bald-pe-symbol-events](https://crates.io/crates/bald-pe-symbol-events) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 20:20:02 | [bald-pe-write-native-imports](https://crates.io/crates/bald-pe-write-native-imports) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 20:20:57 | [lazaret](https://crates.io/crates/lazaret) | 0.1.0 | 0 | A sandbox for coding agents and anything else you would rather not run directly… |
-| 2026-12-15 20:21:36 | [DistanceConverter](https://crates.io/crates/DistanceConverter) | 0.1.1 | 0 | Test project |
-| 2026-12-15 20:23:32 | [avkit_mp3](https://crates.io/crates/avkit_mp3) | 0.1.0 | 0 | MP3 audio decoder for avkit - decode MP3 to raw PCM |
-| 2026-12-15 20:23:50 | [avkit_mp4](https://crates.io/crates/avkit_mp4) | 0.1.0 | 0 | MP4/ISOBMFF container parser for avkit - demux, parse boxes, extract tracks and… |
-| 2026-12-15 20:24:01 | [agentamer](https://crates.io/crates/agentamer) | 0.1.1 | 0 | A Rust library for hosting, supervising and interacting with native AI coding a… |
-| 2026-12-15 20:26:54 | [arbitre-core](https://crates.io/crates/arbitre-core) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:27:05 | [arbitre](https://crates.io/crates/arbitre) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:27:13 | [arbitre-config](https://crates.io/crates/arbitre-config) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:27:22 | [arbitre-expr](https://crates.io/crates/arbitre-expr) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:27:30 | [arbitre-data](https://crates.io/crates/arbitre-data) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:27:38 | [openapp-layout](https://crates.io/crates/openapp-layout) | 0.2.5 | 0 | Layout primitives for OpenApp: Taffy integration and the grid track vocabulary.… |
-| 2026-12-15 20:27:38 | [arbitre-workflow](https://crates.io/crates/arbitre-workflow) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:28:09 | [nanocode-psh-regex](https://crates.io/crates/nanocode-psh-regex) | 1.0.0 | 0 | POSIX regular expressions (ERE and BRE, leftmost-longest, back-references) for… |
-| 2026-12-15 20:29:37 | [newspaper](https://crates.io/crates/newspaper) | 0.1.0 | 0 | News article discovery and extraction: title, authors, publish date, text, imag… |
-| 2026-12-15 20:30:21 | [bald-pe-write-zero-fill](https://crates.io/crates/bald-pe-write-zero-fill) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 20:32:59 | [edi-core](https://crates.io/crates/edi-core) | 0.1.0 | 0 | Zero-backend X12 EDI & HL7 v2 developer syntax parser, structural linter, diff… |
-| 2026-12-15 20:33:04 | [wagefile-core](https://crates.io/crates/wagefile-core) | 0.1.0 | 0 | Zero-network deterministic statutory payroll & pay-data compliance engine (ICES… |
-| 2026-12-15 20:33:08 | [civil-geodesy](https://crates.io/crates/civil-geodesy) | 0.1.0 | 0 | Zero-ambiguity GRS80 SPCS2022 geodesy (LCC1P, 6th-order Gauss-Kruger TM, Hotine… |
-| 2026-12-15 20:33:10 | [landxml-align](https://crates.io/crates/landxml-align) | 0.1.0 | 0 | Deterministic LandXML 1.2 corridor geometry solver: 16-pt Gauss-Legendre clotho… |
-| 2026-12-15 20:34:44 | [reforge-mntopts](https://crates.io/crates/reforge-mntopts) | 0.1.0 | 0 | Interpret NetBSD mount option lists with standard or custom rules and return pr… |
-| 2026-12-15 20:36:31 | [mdns-avcaps](https://crates.io/crates/mdns-avcaps) | 0.1.0-rc.1 | 0 | Encode, decode, and match audio and video capabilities in DNS-SD TXT records. |
-| 2026-12-15 20:37:12 | [arbitre-yaml](https://crates.io/crates/arbitre-yaml) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:37:15 | [nanocode-psh-engine](https://crates.io/crates/nanocode-psh-engine) | 1.0.0 | 0 | The psh interpreter: a synchronous, stepped engine behind a Host trait |
-| 2026-12-15 20:37:33 | [openapp-platform-services](https://crates.io/crates/openapp-platform-services) | 0.2.5 | 0 | Per-OS services for OpenApp: notifications, files, URLs, MIME, single instance,… |
-| 2026-12-15 20:40:28 | [bald-pe-image-layout](https://crates.io/crates/bald-pe-image-layout) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 20:47:11 | [arbitre-dependabot](https://crates.io/crates/arbitre-dependabot) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:48:01 | [openapp-widget](https://crates.io/crates/openapp-widget) | 0.2.5 | 0 | The OpenApp widget runtime: the Widget trait, the widget arena and event, layou… |
-| 2026-12-15 20:48:51 | [reforge-ifmedia](https://crates.io/crates/reforge-ifmedia) | 0.1.0 | 0 | Decode NetBSD network media words and resolve ifconfig aliases. This product in… |
-| 2026-12-15 20:56:07 | [gamma_lake_capi](https://crates.io/crates/gamma_lake_capi) | 0.0.0 | 0 | A library for doing things |
-| 2026-12-15 20:56:18 | [google-cloud-universalledger-v1](https://crates.io/crates/google-cloud-universalledger-v1) | 1.0.0 | 0 | Google Cloud Client Libraries for Rust - Universal Ledger API |
-| 2026-12-15 20:57:11 | [arbitre-fix](https://crates.io/crates/arbitre-fix) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 20:58:15 | [aigrep-core](https://crates.io/crates/aigrep-core) | 1.0.0 | 0 | Core library for aigrep: session model, harness adapters, index, query and secr… |
-| 2026-12-15 20:58:56 | [aigrep](https://crates.io/crates/aigrep) | 1.0.0 | 0 | Search, read and resume past AI coding sessions across multiple AI harnesses |
-| 2026-12-15 20:59:16 | [zilu](https://crates.io/crates/zilu) | 0.1.0 | 0 | zilu - Zig + Luau runtime: sandboxed Luau with Zig std as native plugins. Name… |
-| 2026-12-15 21:01:33 | [contextplay-plan](https://crates.io/crates/contextplay-plan) | 0.1.0 | 0 | Deterministic replay planning and request rendering for ContextPlay |
-| 2026-12-15 21:02:22 | [contextplay](https://crates.io/crates/contextplay) | 0.1.0 | 0 | Local workflow replay, evaluation, and governed release service for AI applicat… |
-| 2026-12-15 21:03:02 | [ext4-inodes](https://crates.io/crates/ext4-inodes) | 0.134.0 | 0 | Reads an ext4 image inode by inode, with every write its journal committed: eac… |
-| 2026-12-15 21:03:44 | [reforge-scaled](https://crates.io/crates/reforge-scaled) | 0.1.0 | 0 | Parse signed byte counts and format compact sizes with OpenBSD scan_scaled and… |
-| 2026-12-15 21:07:11 | [arbitre-github](https://crates.io/crates/arbitre-github) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 21:08:11 | [actor-core-macros](https://crates.io/crates/actor-core-macros) | 0.2.0 | 0 | Procedural macros (#[actor_protocol]) generating typed message enums, Actor dis… |
-| 2026-12-15 21:08:44 | [game-primitives](https://crates.io/crates/game-primitives) | 0.1.0 | 0 | A seeded counter-based generator and an easing vocabulary, pinned by literal ou… |
-| 2026-12-15 21:11:33 | [usb-factory](https://crates.io/crates/usb-factory) | 0.1.0 | 0 | USB stick imaging daemon with a Varlink interface |
-| 2026-12-15 21:12:33 | [gronx](https://crates.io/crates/gronx) | 0.1.0 | 0 | A Rust port of gron: transforms JSON (from a file or stdin) into discrete assig… |
-| 2026-12-15 21:12:42 | [bald-wasm-replace-retire](https://crates.io/crates/bald-wasm-replace-retire) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 21:12:46 | [reckon-core](https://crates.io/crates/reckon-core) | 0.1.0 | 0 | Core types, pricing, cost math and cache for reckon: unsubsidized token-usage c… |
-| 2026-12-15 21:12:48 | [reckon-readers](https://crates.io/crates/reckon-readers) | 0.1.0 | 0 | Session-log readers (Claude Code, Codex, Gemini, Pi, OpenCode, OpenRouter) for… |
-| 2026-12-15 21:12:50 | [reckon-cli](https://crates.io/crates/reckon-cli) | 0.1.0 | 0 | Monthly token usage and unsubsidized USD cost across every AI coding agent on y… |
-| 2026-12-15 21:14:31 | [unscroll](https://crates.io/crates/unscroll) | 0.1.0 | 0 | Block social media websites via the hosts file |
-| 2026-12-15 21:15:16 | [observed_delayed](https://crates.io/crates/observed_delayed) | 0.1.0 | 0 | Allows buffering startup telemetry until event processors are initialized, then… |
-| 2026-12-15 21:15:17 | [observed_tracing](https://crates.io/crates/observed_tracing) | 0.1.0 | 0 | Interoperability layer for observed and tracing |
-| 2026-12-15 21:17:12 | [arbitre-rules](https://crates.io/crates/arbitre-rules) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
-| 2026-12-15 21:18:37 | [musicdex](https://crates.io/crates/musicdex) | 0.1.0 | 0 | Filesystem-first music library importer and index |
-| 2026-12-15 21:18:42 | [reforge-linkaddr](https://crates.io/crates/reforge-linkaddr) | 0.1.0 | 0 | Parse and format FreeBSD link-layer address text with interface names and varia… |
-| 2026-12-15 21:18:48 | [tiraje](https://crates.io/crates/tiraje) | 0.1.0 | 0 | Declarative, deterministic PDF engine (Rust crate + JSON batch CLI): flow repor… |
+| 2026-12-15 21:19:13 | [pynkie](https://crates.io/crates/pynkie) | 0.0.0 | 0 | Pynkie: a purely functional TypeScript variant inspired by Haskell. Placeholder… |
+| 2026-12-15 21:19:51 | [arcgis-geocoder](https://crates.io/crates/arcgis-geocoder) | 0.1.0 | 0 | Async Rust client for the ArcGIS World Geocoding Service |
+| 2026-12-15 21:23:17 | [roemer](https://crates.io/crates/roemer) | 0.8.2 | 0 | Roemer: open-source numerical relativity in Rust (black holes, neutron stars, g… |
+| 2026-12-15 21:27:00 | [leader0-wire](https://crates.io/crates/leader0-wire) | 0.9.0 | 0 | Wire protocol, RPC framing, TLS transport, placement, chunking and low-level cl… |
+| 2026-12-15 21:27:02 | [leader0-client](https://crates.io/crates/leader0-client) | 0.9.0 | 0 | Rust SDK for Leader0: producers with dedup keys, readers with cursors valid on… |
+| 2026-12-15 21:27:11 | [arbitre-shell](https://crates.io/crates/arbitre-shell) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
+| 2026-12-15 21:32:40 | [radicle-carry](https://crates.io/crates/radicle-carry) | 0.1.0 | 0 | Handy helper automatically pushing, from the Radicle CLI's node, changes you've… |
+| 2026-12-15 21:34:27 | [reforge-properties](https://crates.io/crates/reforge-properties) | 0.1.0 | 0 | Read FreeBSD libutil property files into ordered key-value pairs with nested mu… |
+| 2026-12-15 21:34:47 | [bloxwap-hyperliquid](https://crates.io/crates/bloxwap-hyperliquid) | 0.14.0 | 0 | Blazing fast native Rust Hyperliquid SDK with full feature parity to @bloxwap/h… |
+| 2026-12-15 21:37:11 | [arbitre-runner](https://crates.io/crates/arbitre-runner) | 0.0.0 | 0 | Placeholder for arbitre, the GitHub Actions linter that was called jactionlint.… |
+| 2026-12-15 21:38:53 | [cfork-core](https://crates.io/crates/cfork-core) | 0.1.2 | 0 | Clusterfork's engine: an edit log and the views computed from it |
+| 2026-12-15 21:38:56 | [cfork](https://crates.io/crates/cfork) | 0.1.2 | 0 | Clusterfork: many coding agents in one worktree |
+| 2026-12-15 21:48:57 | [reforge-convtime](https://crates.io/crates/reforge-convtime) | 0.1.0 | 0 | Parse OpenSSH time intervals into whole or fractional seconds and format compac… |
+| 2026-12-15 21:51:08 | [lipan-vt](https://crates.io/crates/lipan-vt) | 0.1.0 | 0 | Rust VT terminal emulator with Unicode graphemes, styled cells and compact scro… |
+| 2026-12-15 21:52:12 | [acart](https://crates.io/crates/acart) | 0.1.0 | 0 | Agents Cart - agent detection and system probes |
+| 2026-12-15 21:57:08 | [webaiprovider](https://crates.io/crates/webaiprovider) | 3.0.1 | 0 | Idiomatic Rust SDK and raw C99 FFI bindings backed by libwebaiprovider |
+| 2026-12-15 21:57:26 | [webaiprovider-browser-auth](https://crates.io/crates/webaiprovider-browser-auth) | 3.0.1 | 0 | Optional desktop browser profile and cookie extraction add-on for webaiprovider |
+| 2026-12-15 21:57:42 | [oxidt-icons](https://crates.io/crates/oxidt-icons) | 0.1.0 | 0 | 113 original SVG icons for Rust, with optional Topcoat and Dioxus bindings |
+| 2026-12-15 21:59:17 | [polyclops](https://crates.io/crates/polyclops) | 0.1.0 | 0 | Present Typst slides in which GIFs play |
+| 2026-12-15 22:01:04 | [aonyx-rakko-node](https://crates.io/crates/aonyx-rakko-node) | 0.1.0 | 0 | Runs tools for Rakko actions on the Node that the project pins |
+| 2026-12-15 22:02:53 | [ripplet-macros](https://crates.io/crates/ripplet-macros) | 1.1.0 | 0 | Derive macros for Ripplet (#[derive(Store)], #[derive(Inspect)]) |
+| 2026-12-15 22:03:47 | [lithium-luau](https://crates.io/crates/lithium-luau) | 0.1.0 | 0 | Lithium compiler and language server for a typed Luau superset |
+| 2026-12-15 22:05:34 | [reforge-sockaddr](https://crates.io/crates/reforge-sockaddr) | 0.1.0 | 0 | Format IPv4 and IPv6 socket addresses with NetBSD sockaddr_snprintf templates,… |
+| 2026-12-15 22:10:06 | [sinum](https://crates.io/crates/sinum) | 0.5.0 | 0 | Type-safe, dimensionally aware numerical methods for scientific computing in Ru… |
+| 2026-12-15 22:12:35 | [llm-kit](https://crates.io/crates/llm-kit) | 0.1.0 | 0 | Typed LLM provider interface: one transport seam, one normalized event shape, u… |
+| 2026-12-15 22:12:38 | [eval-kit](https://crates.io/crates/eval-kit) | 0.1.0 | 0 | Verifier contracts for agent loops: one Verifier trait, integer-scored verdicts… |
+| 2026-12-15 22:16:46 | [topcoat-blocks-cli](https://crates.io/crates/topcoat-blocks-cli) | 0.1.0 | 0 | Install Rust Blocks components, templates and agent skills |
+| 2026-12-15 22:18:43 | [reforge-ssh-argv](https://crates.io/crates/reforge-ssh-argv) | 0.1.0 | 0 | Split and reassemble OpenSSH configuration arguments with optional comments, qu… |
 
 ## Data source
 
