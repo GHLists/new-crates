@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T19:21:17.520279Z,scirust-num,0.1.0,0,0,https://github.com/lorehaven/sci-rust,reimplementation of numpy functions in rust
+2026-12-15T19:22:05.784289Z,routine-lang,0.1.0,0,0,https://github.com/tolaniverse/routine,"Compiler and language server for Routine, a small language for background work: supervised routines, per-routine memory, compiler-checked capabilities"
+2026-12-15T19:25:58.034061Z,microcrab,0.6.19,0,0,https://github.com/Ky1eYang/microcrab-core,"Embeddable, auditable AI agent runtime with WASM Component Model guests and dual-channel model transports"
+2026-12-15T19:27:50.595302Z,nanocode-url,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"WHATWG URL parsing, serialization and form encoding"
+2026-12-15T19:29:59.74349Z,bald-pe-archive-offers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T19:31:50.090188Z,lapwing,0.5.0,0,0,https://github.com/wboayue/lapwing,"no_std autopilot core for Lapwing: copter, plane, tailsitter, and quadplane guidance and stabilizers, waypoint navigation, failsafe, autotune, mixers, and the per-tick flight loop"
+2026-12-15T19:31:51.868118Z,lapwing-link,0.5.0,0,0,https://github.com/wboayue/lapwing,"no_std wire protocol between a Lapwing flight controller and a companion computer: messages, framing, and a byte-level link trait"
+2026-12-15T19:31:52.50953Z,lapwing-mavlink,0.5.0,0,0,https://github.com/wboayue/lapwing,MAVLink message builders for the Lapwing flight controller: pure functions from core types to MAVLink payloads
+2026-12-15T19:31:53.256855Z,lapwing-sitl,0.5.0,0,0,https://github.com/wboayue/lapwing,Software-in-the-loop harness for the Lapwing flight controller: real-time runner and commanders
+2026-12-15T19:31:54.41533Z,lapwing-bridge,0.5.0,0,0,https://github.com/wboayue/lapwing,"Companion-computer bridge library between a Lapwing flight controller's native link and MAVLink ground stations, hosted by lapwing-pilot"
+2026-12-15T19:32:03.620044Z,scirust-sci,0.1.0,0,0,https://github.com/lorehaven/sci-rust,reimplementation of scipy functions in rust
+2026-12-15T19:33:35.219823Z,shellscape,0.0.1,0,0,,"Shellscape: a cross-platform, GPU-accelerated terminal emulator (work in progress, name reserved)"
+2026-12-15T19:35:30.934884Z,reforge-ttyent,0.1.0,0,0,,Parse FreeBSD /etc/ttys records and evaluate conditional terminal status offline from supplied device and console information
+2026-12-15T19:37:38.404419Z,esp-agent-ranking,0.9.0,0,0,https://github.com/veeso/esp-agent,"Shared ranking for esp-agent: vector and BM25 indexes, filters, hints, and fusion for bare-metal ESP32 chips"
+2026-12-15T19:38:01.079579Z,nanocode-http,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Provider-neutral HTTP layer contracts, native content coding adapters and an HTTP/1.1 client and server"
+2026-12-15T19:39:18.242883Z,ml-kem-hqc,0.1.0-alpha.1,0,0,https://github.com/QSPARC-Labs/ml-kem-hqc,Hybrid HQC + ML-KEM key exchange for the proposed TLS 1.3 groups HQCKEM192MLKEM768 and HQCKEM256MLKEM1024
+2026-12-15T19:40:07.466226Z,actors-tokio,0.1.0,0,0,https://github.com/slipstreamhq/actors-tokio,"Strongly-typed thread-per-core actor framework for Tokio LocalSet / LocalRuntime, powered by actor-core."
+2026-12-15T19:40:17.040683Z,lapwing-sitl-realflight,0.5.0,0,0,https://github.com/wboayue/lapwing,RealFlight simulator backend for the Lapwing flight controller
+2026-12-15T19:40:18.013558Z,bald-pe-relocation-routing,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T19:41:11.517492Z,openapp-signals,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"Reactive primitives for OpenApp: signals, derived values and effects on a thread-local runtime. Internal to OpenApp; depend on `openapp`."
+2026-12-15T19:41:20.498195Z,openapp-skia-safe,0.158.0,0,0,https://github.com/OpenAppUI/OpenAppUI,"OpenApp's copy of rust-skia 0.158 (skia-safe), carrying OpenApp's Skia patches; prebuilt Skia comes from the OpenAppUI release"
+2026-12-15T19:41:23.262616Z,lrec,0.1.1,0,0,https://github.com/younsabood/lrec-rs,"Read, play and export SVU LREC lecture recordings"
+2026-12-15T19:41:25.522093Z,lumivy-a11y,0.2.1,0,0,https://github.com/Nino4you/lumivy,"Optional headless accessibility state machines (dialog focus trap, tabs, menu, combobox, typeahead) for Lumivy."
+2026-12-15T19:41:26.627822Z,openapp-model,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"Collection models for OpenApp: list, table, tree and grid model traits with change notification. Internal to OpenApp; depend on `openapp`."
+2026-12-15T19:41:30.725715Z,openapp-net,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,HTTP for OpenApp: requests on the framework's threading model behind a pluggable client. Internal to OpenApp; depend on `openapp`.
+2026-12-15T19:41:38.397418Z,openapp-paint,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"The OpenApp paint abstraction, paragraph commands and the Skia raster and GPU backends. Internal to OpenApp; depend on `openapp`."
+2026-12-15T19:47:29.506753Z,openapp-grid,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"The Grid Substrate (Phase 7.7): sparse 2D GridModel + painting-free grid engine (2D virtualization, selection algebra, frozen panes) below openapp-widgets."
+2026-12-15T19:48:04.747467Z,nanocode-tool-provider,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Shared dynamic tool provider contracts
+2026-12-15T19:49:10.323705Z,reforge-fstab,0.1.0,0,0,,"Parse FreeBSD fstab entries offline, decode escaped paths and identify mount or swap records using FreeBSD option order"
+2026-12-15T19:49:41.072209Z,js-engine,0.5.0,0,0,,Embeddable JavaScript engine and command-line runner
+2026-12-15T19:50:29.528333Z,lapwing-sitl-xplane,0.5.0,0,0,https://github.com/wboayue/lapwing,X-Plane simulator backend for the Lapwing flight controller
+2026-12-15T19:57:15.660924Z,nanocode-tool-host,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Portable tool selection and host execution contracts
+2026-12-15T19:57:31.703837Z,openapp-icons,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"The in-house OpenApp icon set: ~109 stroke-style glyphs embedded as SVG source, exposed as parse-once openapp_paint::Icon resources."
+2026-12-15T19:57:47.302068Z,rustle-cli,0.2.0,0,0,https://github.com/Omkar-Ghongade/Rustle,"Operator CLI for inspecting, migrating, stopping, and abandoning Rustle batch jobs."
+2026-12-15T20:00:45.62734Z,lapwing-pilot,0.5.0,0,0,https://github.com/wboayue/lapwing,Companion-computer program for a Lapwing flight controller: owns its native link and hosts the MAVLink ground-station bridge and later mission and planning services
+2026-12-15T20:01:27.512457Z,laravel-orders,0.1.0,0,0,https://github.com/riseno/laravel-orders,"Orders for Laravel Rust: a cart checked out once becomes an order with its lines and totals kept, then paid, fulfilled, cancelled and refunded through one state machine that's safe on any number of s…"
+2026-12-15T20:02:48.524063Z,rustle-sqlite,0.2.0,0,0,https://github.com/Omkar-Ghongade/Rustle,"Embedded SQLite JobRepository, TransactionManager, and SQLx migrations for the Rustle batch processing framework."
+2026-12-15T20:05:20.280315Z,reforge-snprintb,0.1.0,0,0,,"Format numeric flags and multibit fields with NetBSD snprintb descriptors, including named values and byte-limited lines"
+2026-12-15T20:05:43.34678Z,aws-sdk-coda,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS IAM CODA
+2026-12-15T20:05:48.207507Z,aws-sdk-codaaccess,1.0.0,0,0,https://github.com/awslabs/aws-sdk-rust,AWS SDK for AWS IAM CODA Access
+2026-12-15T20:06:27.258382Z,rust-rtb,0.1.0,0,0,https://github.com/MehrazRumman/rust-rtb,OpenRTB 2.5 (Real-Time Bidding) types with serde support and spec validation
+2026-12-15T20:07:34.440016Z,openapp-style,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"The OpenApp styling system: styles, the cascade, computed styles and themes. Internal to OpenApp; depend on `openapp`."
+2026-12-15T20:07:37.147548Z,nanocode-psh-syntax,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The psh parser: lexer, parser, AST with byte spans, printer"
+2026-12-15T20:16:34.003481Z,grad-core,0.5.0,0,0,https://github.com/Gradiated/grad,"Grad model catalog, dataset validation and native training plans"
+2026-12-15T20:16:38.573012Z,grad-runtime,0.5.0,0,0,https://github.com/Gradiated/grad,Grad's versioned Python trainer runtime for the CLI and server
+2026-12-15T20:17:36.910006Z,openapp-platform,0.2.5,0,0,https://github.com/OpenAppUI/OpenAppUI,"OpenApp's OS layer: windows, the event loop, native menus, clipboard, dialogs and IME. Internal to OpenApp; depend on `openapp`."
+2026-12-15T20:17:55.009494Z,lazaret-proto,0.1.0,0,0,https://github.com/dusanx/lazaret,"Messages between the lazaret host and guest. Internal part of lazaret, no stable API."
+2026-12-15T20:18:02.010982Z,nanocode-psh-classify,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Understanding commands: effects and categories from the psh AST
+2026-12-15T20:18:11.229928Z,lintmark,0.1.0,0,0,https://github.com/edward-sf/Lintmark,A security linter for MCP servers' tool definitions
+2026-12-15T20:18:11.627716Z,reforge-strpct,0.1.0,0,0,,"Format ratios of 64-bit counters as exact rounded percentages with NetBSD strpct semantics, without floating point or heap allocation"
+2026-12-15T20:18:32.877656Z,lazaret-sync,0.1.0,0,0,https://github.com/dusanx/lazaret,"Folder sync between the lazaret host and guest. Internal part of lazaret, no stable API."

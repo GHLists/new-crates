@@ -8,76 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 19:20 UTC
+## Latest list — 2026-12-15 20:19 UTC
 
-New crates published between 2026-12-15 18:18 UTC and 2026-12-15 19:20 UTC.
+New crates published between 2026-12-15 19:20 UTC and 2026-12-15 20:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T19-20-36-496041Z.csv)
+[Full CSV](data/new-crates-2026-12-15T20-19-02-640687Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 18:19:20 | [rump3](https://crates.io/crates/rump3) | 0.1.0 | 0 | A pure-Rust MP3 (MPEG audio Layer III) decoder and encoder, with Layer I and II… |
-| 2026-12-15 18:23:30 | [hsrcpay-vault-sdk](https://crates.io/crates/hsrcpay-vault-sdk) | 1.0.0-rc.2 | 0 | Client for the HSRC Pay vault: tokenization, encryption and audit log, with sig… |
-| 2026-12-15 18:25:57 | [microcrab-decision-transport](https://crates.io/crates/microcrab-decision-transport) | 0.6.19 | 0 | System 1 probability-calibrated decision model transport (OpenAI Decisions, Goo… |
-| 2026-12-15 18:27:21 | [nanocode-macro-support](https://crates.io/crates/nanocode-macro-support) | 1.0.0 | 0 | Token building, quoting and Rust syntax parsing over the proc_macro API for Nan… |
-| 2026-12-15 18:29:16 | [bald-wasm-partial-patch](https://crates.io/crates/bald-wasm-partial-patch) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:29:33 | [bald-elf-incr-endbr](https://crates.io/crates/bald-elf-incr-endbr) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:29:48 | [bald-elf-incr-errata](https://crates.io/crates/bald-elf-incr-errata) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:30:12 | [bald-elf-post](https://crates.io/crates/bald-elf-post) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:30:22 | [bald-output-build-id](https://crates.io/crates/bald-output-build-id) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:30:32 | [microsoft-webui-codegen-js](https://crates.io/crates/microsoft-webui-codegen-js) | 0.0.1-reserved | 0 | Temporary name reservation for WebUI's JavaScript SSR code generator; no functi… |
-| 2026-12-15 18:30:50 | [bald-pe-directory-merge](https://crates.io/crates/bald-pe-directory-merge) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:31:48 | [kervan](https://crates.io/crates/kervan) | 0.0.2 | 0 | Kervan: an explicit, composable REST API framework on top of your database sche… |
-| 2026-12-15 18:32:12 | [kervan-cli](https://crates.io/crates/kervan-cli) | 0.0.2 | 0 | The `kervan` command: schema codegen and route listing for Kervan projects. |
-| 2026-12-15 18:33:55 | [reforge-strverscmp](https://crates.io/crates/reforge-strverscmp) | 0.1.0 | 0 | Sort filenames and byte strings in musl strverscmp order, including numeric run… |
-| 2026-12-15 18:35:57 | [microcrab-host-native](https://crates.io/crates/microcrab-host-native) | 0.6.19 | 0 | Cross-platform native OS Host implementation for MicroCrab (Unix and Windows) |
-| 2026-12-15 18:36:20 | [jamtis](https://crates.io/crates/jamtis) | 0.1.0 | 0 | Implements enote construction, scanning, etc for Jamtis addressing protocol |
-| 2026-12-15 18:37:28 | [nanocode-tools-macros](https://crates.io/crates/nanocode-tools-macros) | 1.0.0 | 0 | Shared typed-tool procedural macros for Codex and Claude |
-| 2026-12-15 18:37:51 | [actor-core](https://crates.io/crates/actor-core) | 0.1.0 | 0 | Pure-Rust, runtime-agnostic #![no_std] + alloc typed actor engine: dual-lane la… |
-| 2026-12-15 18:38:38 | [scfg-rs](https://crates.io/crates/scfg-rs) | 0.1.0 | 0 | A parser and serialiser for SCFG, with the heredoc extension for multiline para… |
-| 2026-12-15 18:39:09 | [getopti](https://crates.io/crates/getopti) | 0.1.0 | 0 | A POSIX command-line parser with typed options, generated help and helpful erro… |
-| 2026-12-15 18:41:06 | [ruvorbis](https://crates.io/crates/ruvorbis) | 0.1.0 | 0 | A pure-Rust Vorbis I audio codec working on packets. No FFI, no_std + alloc, no… |
-| 2026-12-15 18:44:38 | [bald-layout-assign-addresses](https://crates.io/crates/bald-layout-assign-addresses) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:46:07 | [microcrab-session](https://crates.io/crates/microcrab-session) | 0.6.19 | 0 | Embeddable, session-owned AI agent runtime with budgets, policy gates, context… |
-| 2026-12-15 18:47:44 | [nanocode-tools](https://crates.io/crates/nanocode-tools) | 1.0.0 | 0 | Shared tool traits, invocation contracts and macros for both harnesses |
-| 2026-12-15 18:48:16 | [reforge-fflags](https://crates.io/crates/reforge-fflags) | 0.1.0 | 0 | Parse FreeBSD chflags names into set and clear masks and format file flags in F… |
-| 2026-12-15 18:50:17 | [bald-pe-image-entry](https://crates.io/crates/bald-pe-image-entry) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 18:53:10 | [pb-mapper-ssh](https://crates.io/crates/pb-mapper-ssh) | 0.22.0 | 0 | OpenSSH profiles bound to active pb-mapper exchanges |
-| 2026-12-15 18:55:31 | [ctxd-cli](https://crates.io/crates/ctxd-cli) | 0.1.17 | 0 | Cargo installer and launcher for the ctxd local context CLI |
-| 2026-12-15 18:55:56 | [microcrab-storage](https://crates.io/crates/microcrab-storage) | 0.6.19 | 0 | Immutable CAS journal history, directory metadata, and usage persistence for Mi… |
-| 2026-12-15 18:58:22 | [sidedb](https://crates.io/crates/sidedb) | 0.0.0 | 0 | A local-first item store synced with Loro CRDTs over git refs (a placeholder: n… |
-| 2026-12-15 19:00:36 | [cello-sdk](https://crates.io/crates/cello-sdk) | 0.2.1 | 0 | Rust SDK for cello: worker runtime, pipeline manifests and orchestrator client |
-| 2026-12-15 19:00:38 | [cello-sdk-otel](https://crates.io/crates/cello-sdk-otel) | 0.2.1 | 0 | OpenTelemetry tracing for cello workers |
-| 2026-12-15 19:00:38 | [cello-sdk-prometheus](https://crates.io/crates/cello-sdk-prometheus) | 0.2.1 | 0 | Prometheus metrics for cello workers |
-| 2026-12-15 19:00:49 | [strands-shell-macros](https://crates.io/crates/strands-shell-macros) | 0.0.0 | 0 | Reserved placeholder crate held by the official Strands team to prevent name im… |
-| 2026-12-15 19:03:11 | [preset-geometry](https://crates.io/crates/preset-geometry) | 0.1.0 | 0 | Geometry for the preset.nz desktop apps: points with columns of attributes, pol… |
-| 2026-12-15 19:03:46 | [reforge-getcap](https://crates.io/crates/reforge-getcap) | 0.1.0 | 0 | Read flags, numbers and escaped byte strings from FreeBSD printcap and other ge… |
-| 2026-12-15 19:05:27 | [bald-pe-incr-refs](https://crates.io/crates/bald-pe-incr-refs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 19:05:57 | [microcrab-creator](https://crates.io/crates/microcrab-creator) | 0.6.19 | 0 | Embedder assembly layer for MicroCrab sessions, recovery, auditing, usage accou… |
-| 2026-12-15 19:08:33 | [read-dir-const-macros](https://crates.io/crates/read-dir-const-macros) | 0.1.0 | 0 | The procedural macro used by read-dir-const |
-| 2026-12-15 19:08:34 | [nanocode-code-mode](https://crates.io/crates/nanocode-code-mode) | 1.0.0 | 0 | Backend-generic Code Mode execution and host contracts |
-| 2026-12-15 19:08:34 | [read-dir-const](https://crates.io/crates/read-dir-const) | 0.1.0 | 0 | `std::fs::read_dir`, but as a macro that works in `const` contexts |
-| 2026-12-15 19:08:46 | [nanocode-bytes](https://crates.io/crates/nanocode-bytes) | 1.0.0 | 0 | Cheaply cloned, sliced byte buffers |
-| 2026-12-15 19:10:07 | [bald-pe-incr-reserve](https://crates.io/crates/bald-pe-incr-reserve) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 19:11:36 | [solana-programmatic-signer-interface](https://crates.io/crates/solana-programmatic-signer-interface) | 0.0.0 | 0 | Reserved package name for Anza's Solana Programmatic Signer interface crate |
-| 2026-12-15 19:11:39 | [solana-programmatic-signer-program](https://crates.io/crates/solana-programmatic-signer-program) | 0.0.0 | 0 | Reserved package name for Anza's Solana Programmatic Signer program crate |
-| 2026-12-15 19:11:40 | [solana-programmatic-signer-client](https://crates.io/crates/solana-programmatic-signer-client) | 0.0.0 | 0 | Reserved package name for Anza's Solana Programmatic Signer client crate |
-| 2026-12-15 19:11:42 | [solana-programmatic-signer-cli](https://crates.io/crates/solana-programmatic-signer-cli) | 0.0.0 | 0 | Reserved package name for Anza's Solana Programmatic Signer CLI crate |
-| 2026-12-15 19:12:19 | [praytime-client](https://crates.io/crates/praytime-client) | 0.1.0 | 0 | Async server-side Rust client for the hosted PrayTime API |
-| 2026-12-15 19:15:58 | [microcrab-embed](https://crates.io/crates/microcrab-embed) | 0.6.19 | 0 | FFI-ready narrow embedder layer for MicroCrab with owned-DTO async bridges for… |
-| 2026-12-15 19:16:48 | [mail-conformance](https://crates.io/crates/mail-conformance) | 0.1.1 | 0 | Black-box, cross-app email client conformance suite with hostile loopback IMAP/… |
-| 2026-12-15 19:17:02 | [scirust-core](https://crates.io/crates/scirust-core) | 0.1.0 | 0 | numeric traits and complex numbers, with no dependencies |
-| 2026-12-15 19:17:03 | [scirust-python-array](https://crates.io/crates/scirust-python-array) | 0.1.0 | 0 | implementation of python list in rust |
-| 2026-12-15 19:17:05 | [scirust-base-array](https://crates.io/crates/scirust-base-array) | 0.1.0 | 0 | base array trait |
-| 2026-12-15 19:17:08 | [scirust-fortran-array](https://crates.io/crates/scirust-fortran-array) | 0.1.0 | 0 | implementation of fortran array in rust |
-| 2026-12-15 19:17:10 | [scirust-lapack](https://crates.io/crates/scirust-lapack) | 0.1.0 | 0 | reimplementation of lapack functions in rust |
-| 2026-12-15 19:17:49 | [nanocode-tls](https://crates.io/crates/nanocode-tls) | 1.0.0 | 0 | Shared cached native TLS configuration |
-| 2026-12-15 19:18:08 | [ryvet](https://crates.io/crates/ryvet) | 0.0.1 | 0 | Placeholder for ryvet, a Rust framework for building dashboards with AI. |
-| 2026-12-15 19:18:16 | [reforge-inet-net](https://crates.io/crates/reforge-inet-net) | 0.1.0 | 0 | Parse abbreviated and hexadecimal IPv4 network numbers and format compact prefi… |
-| 2026-12-15 19:18:39 | [claim-next](https://crates.io/crates/claim-next) | 0.1.0 | 0 | Zero-LLM universal claim extractor, normalizer, and verifier in Rust across sci… |
-| 2026-12-15 19:19:38 | [linkxtr-links](https://crates.io/crates/linkxtr-links) | 0.1.0 | 0 | Rust headless short links, retargeting pixels & funnel analytics for laravel-ru… |
-| 2026-12-15 19:20:08 | [bald-pe-pdb-synthetic](https://crates.io/crates/bald-pe-pdb-synthetic) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-15 19:20:36 | [cleanstack](https://crates.io/crates/cleanstack) | 0.2.0 | 0 | Clean Architecture & DDD for Laravel Rust: creates projects and grows them with… |
+| 2026-12-15 19:21:17 | [scirust-num](https://crates.io/crates/scirust-num) | 0.1.0 | 0 | reimplementation of numpy functions in rust |
+| 2026-12-15 19:22:05 | [routine-lang](https://crates.io/crates/routine-lang) | 0.1.0 | 0 | Compiler and language server for Routine, a small language for background work:… |
+| 2026-12-15 19:25:58 | [microcrab](https://crates.io/crates/microcrab) | 0.6.19 | 0 | Embeddable, auditable AI agent runtime with WASM Component Model guests and dua… |
+| 2026-12-15 19:27:50 | [nanocode-url](https://crates.io/crates/nanocode-url) | 1.0.0 | 0 | WHATWG URL parsing, serialization and form encoding |
+| 2026-12-15 19:29:59 | [bald-pe-archive-offers](https://crates.io/crates/bald-pe-archive-offers) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 19:31:50 | [lapwing](https://crates.io/crates/lapwing) | 0.5.0 | 0 | no_std autopilot core for Lapwing: copter, plane, tailsitter, and quadplane gui… |
+| 2026-12-15 19:31:51 | [lapwing-link](https://crates.io/crates/lapwing-link) | 0.5.0 | 0 | no_std wire protocol between a Lapwing flight controller and a companion comput… |
+| 2026-12-15 19:31:52 | [lapwing-mavlink](https://crates.io/crates/lapwing-mavlink) | 0.5.0 | 0 | MAVLink message builders for the Lapwing flight controller: pure functions from… |
+| 2026-12-15 19:31:53 | [lapwing-sitl](https://crates.io/crates/lapwing-sitl) | 0.5.0 | 0 | Software-in-the-loop harness for the Lapwing flight controller: real-time runne… |
+| 2026-12-15 19:31:54 | [lapwing-bridge](https://crates.io/crates/lapwing-bridge) | 0.5.0 | 0 | Companion-computer bridge library between a Lapwing flight controller's native… |
+| 2026-12-15 19:32:03 | [scirust-sci](https://crates.io/crates/scirust-sci) | 0.1.0 | 0 | reimplementation of scipy functions in rust |
+| 2026-12-15 19:33:35 | [shellscape](https://crates.io/crates/shellscape) | 0.0.1 | 0 | Shellscape: a cross-platform, GPU-accelerated terminal emulator (work in progre… |
+| 2026-12-15 19:35:30 | [reforge-ttyent](https://crates.io/crates/reforge-ttyent) | 0.1.0 | 0 | Parse FreeBSD /etc/ttys records and evaluate conditional terminal status offlin… |
+| 2026-12-15 19:37:38 | [esp-agent-ranking](https://crates.io/crates/esp-agent-ranking) | 0.9.0 | 0 | Shared ranking for esp-agent: vector and BM25 indexes, filters, hints, and fusi… |
+| 2026-12-15 19:38:01 | [nanocode-http](https://crates.io/crates/nanocode-http) | 1.0.0 | 0 | Provider-neutral HTTP layer contracts, native content coding adapters and an HT… |
+| 2026-12-15 19:39:18 | [ml-kem-hqc](https://crates.io/crates/ml-kem-hqc) | 0.1.0-alpha.1 | 0 | Hybrid HQC + ML-KEM key exchange for the proposed TLS 1.3 groups HQCKEM192MLKEM… |
+| 2026-12-15 19:40:07 | [actors-tokio](https://crates.io/crates/actors-tokio) | 0.1.0 | 0 | Strongly-typed thread-per-core actor framework for Tokio LocalSet / LocalRuntim… |
+| 2026-12-15 19:40:17 | [lapwing-sitl-realflight](https://crates.io/crates/lapwing-sitl-realflight) | 0.5.0 | 0 | RealFlight simulator backend for the Lapwing flight controller |
+| 2026-12-15 19:40:18 | [bald-pe-relocation-routing](https://crates.io/crates/bald-pe-relocation-routing) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 19:41:11 | [openapp-signals](https://crates.io/crates/openapp-signals) | 0.2.5 | 0 | Reactive primitives for OpenApp: signals, derived values and effects on a threa… |
+| 2026-12-15 19:41:20 | [openapp-skia-safe](https://crates.io/crates/openapp-skia-safe) | 0.158.0 | 0 | OpenApp's copy of rust-skia 0.158 (skia-safe), carrying OpenApp's Skia patches;… |
+| 2026-12-15 19:41:23 | [lrec](https://crates.io/crates/lrec) | 0.1.1 | 0 | Read, play and export SVU LREC lecture recordings |
+| 2026-12-15 19:41:25 | [lumivy-a11y](https://crates.io/crates/lumivy-a11y) | 0.2.1 | 0 | Optional headless accessibility state machines (dialog focus trap, tabs, menu,… |
+| 2026-12-15 19:41:26 | [openapp-model](https://crates.io/crates/openapp-model) | 0.2.5 | 0 | Collection models for OpenApp: list, table, tree and grid model traits with cha… |
+| 2026-12-15 19:41:30 | [openapp-net](https://crates.io/crates/openapp-net) | 0.2.5 | 0 | HTTP for OpenApp: requests on the framework's threading model behind a pluggabl… |
+| 2026-12-15 19:41:38 | [openapp-paint](https://crates.io/crates/openapp-paint) | 0.2.5 | 0 | The OpenApp paint abstraction, paragraph commands and the Skia raster and GPU b… |
+| 2026-12-15 19:47:29 | [openapp-grid](https://crates.io/crates/openapp-grid) | 0.2.5 | 0 | The Grid Substrate (Phase 7.7): sparse 2D GridModel + painting-free grid engine… |
+| 2026-12-15 19:48:04 | [nanocode-tool-provider](https://crates.io/crates/nanocode-tool-provider) | 1.0.0 | 0 | Shared dynamic tool provider contracts |
+| 2026-12-15 19:49:10 | [reforge-fstab](https://crates.io/crates/reforge-fstab) | 0.1.0 | 0 | Parse FreeBSD fstab entries offline, decode escaped paths and identify mount or… |
+| 2026-12-15 19:49:41 | [js-engine](https://crates.io/crates/js-engine) | 0.5.0 | 0 | Embeddable JavaScript engine and command-line runner |
+| 2026-12-15 19:50:29 | [lapwing-sitl-xplane](https://crates.io/crates/lapwing-sitl-xplane) | 0.5.0 | 0 | X-Plane simulator backend for the Lapwing flight controller |
+| 2026-12-15 19:57:15 | [nanocode-tool-host](https://crates.io/crates/nanocode-tool-host) | 1.0.0 | 0 | Portable tool selection and host execution contracts |
+| 2026-12-15 19:57:31 | [openapp-icons](https://crates.io/crates/openapp-icons) | 0.2.5 | 0 | The in-house OpenApp icon set: ~109 stroke-style glyphs embedded as SVG source,… |
+| 2026-12-15 19:57:47 | [rustle-cli](https://crates.io/crates/rustle-cli) | 0.2.0 | 0 | Operator CLI for inspecting, migrating, stopping, and abandoning Rustle batch j… |
+| 2026-12-15 20:00:45 | [lapwing-pilot](https://crates.io/crates/lapwing-pilot) | 0.5.0 | 0 | Companion-computer program for a Lapwing flight controller: owns its native lin… |
+| 2026-12-15 20:01:27 | [laravel-orders](https://crates.io/crates/laravel-orders) | 0.1.0 | 0 | Orders for Laravel Rust: a cart checked out once becomes an order with its line… |
+| 2026-12-15 20:02:48 | [rustle-sqlite](https://crates.io/crates/rustle-sqlite) | 0.2.0 | 0 | Embedded SQLite JobRepository, TransactionManager, and SQLx migrations for the… |
+| 2026-12-15 20:05:20 | [reforge-snprintb](https://crates.io/crates/reforge-snprintb) | 0.1.0 | 0 | Format numeric flags and multibit fields with NetBSD snprintb descriptors, incl… |
+| 2026-12-15 20:05:43 | [aws-sdk-coda](https://crates.io/crates/aws-sdk-coda) | 1.0.0 | 0 | AWS SDK for AWS IAM CODA |
+| 2026-12-15 20:05:48 | [aws-sdk-codaaccess](https://crates.io/crates/aws-sdk-codaaccess) | 1.0.0 | 0 | AWS SDK for AWS IAM CODA Access |
+| 2026-12-15 20:06:27 | [rust-rtb](https://crates.io/crates/rust-rtb) | 0.1.0 | 0 | OpenRTB 2.5 (Real-Time Bidding) types with serde support and spec validation |
+| 2026-12-15 20:07:34 | [openapp-style](https://crates.io/crates/openapp-style) | 0.2.5 | 0 | The OpenApp styling system: styles, the cascade, computed styles and themes. In… |
+| 2026-12-15 20:07:37 | [nanocode-psh-syntax](https://crates.io/crates/nanocode-psh-syntax) | 1.0.0 | 0 | The psh parser: lexer, parser, AST with byte spans, printer |
+| 2026-12-15 20:16:34 | [grad-core](https://crates.io/crates/grad-core) | 0.5.0 | 0 | Grad model catalog, dataset validation and native training plans |
+| 2026-12-15 20:16:38 | [grad-runtime](https://crates.io/crates/grad-runtime) | 0.5.0 | 0 | Grad's versioned Python trainer runtime for the CLI and server |
+| 2026-12-15 20:17:36 | [openapp-platform](https://crates.io/crates/openapp-platform) | 0.2.5 | 0 | OpenApp's OS layer: windows, the event loop, native menus, clipboard, dialogs a… |
+| 2026-12-15 20:17:55 | [lazaret-proto](https://crates.io/crates/lazaret-proto) | 0.1.0 | 0 | Messages between the lazaret host and guest. Internal part of lazaret, no stabl… |
+| 2026-12-15 20:18:02 | [nanocode-psh-classify](https://crates.io/crates/nanocode-psh-classify) | 1.0.0 | 0 | Understanding commands: effects and categories from the psh AST |
+| 2026-12-15 20:18:11 | [lintmark](https://crates.io/crates/lintmark) | 0.1.0 | 0 | A security linter for MCP servers' tool definitions |
+| 2026-12-15 20:18:11 | [reforge-strpct](https://crates.io/crates/reforge-strpct) | 0.1.0 | 0 | Format ratios of 64-bit counters as exact rounded percentages with NetBSD strpc… |
+| 2026-12-15 20:18:32 | [lazaret-sync](https://crates.io/crates/lazaret-sync) | 0.1.0 | 0 | Folder sync between the lazaret host and guest. Internal part of lazaret, no st… |
 
 ## Data source
 
