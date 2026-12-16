@@ -8,79 +8,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 05:19 UTC
+## Latest list — 2026-12-16 06:20 UTC
 
-New crates published between 2026-12-16 04:19 UTC and 2026-12-16 05:19 UTC.
+New crates published between 2026-12-16 05:19 UTC and 2026-12-16 06:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T05-19-25-156034Z.csv)
+[Full CSV](data/new-crates-2026-12-16T06-20-34-114886Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 04:20:51 | [alfars-strat](https://crates.io/crates/alfars-strat) | 0.6.0 | 0 | Purged walk-forward linear models, causal online experts, signal synthesis, and… |
-| 2026-12-16 04:20:54 | [jepa-od-rs](https://crates.io/crates/jepa-od-rs) | 0.1.0 | 0 | Outlier and anomaly detection with Joint-Embedding Predictive Architectures (JE… |
-| 2026-12-16 04:22:59 | [esftx](https://crates.io/crates/esftx) | 0.1.0 | 0 | Embedded System FTx: heapless streaming FT4/FT8 receiver, encoder and callsign… |
-| 2026-12-16 04:23:13 | [xrack-core](https://crates.io/crates/xrack-core) | 0.14.0 | 0 | Shared value types and shader interfaces for XRack tools and runtime |
-| 2026-12-16 04:23:13 | [xrack-macros](https://crates.io/crates/xrack-macros) | 0.14.0 | 0 | Derive typed ECS components and resources for XRack |
-| 2026-12-16 04:23:15 | [xrack-ecs](https://crates.io/crates/xrack-ecs) | 0.14.0 | 0 | Safe sparse-set entities, queries and simulation schedules for XRack |
-| 2026-12-16 04:23:19 | [xrack-game](https://crates.io/crates/xrack-game) | 0.14.0 | 0 | XRack ECS integration for scene objects, animation and physics |
-| 2026-12-16 04:23:35 | [xrackc-bin-aarch64-apple-darwin-tail](https://crates.io/crates/xrackc-bin-aarch64-apple-darwin-tail) | 0.14.0 | 0 | Additional compressed XRack compiler payload for aarch64-apple-darwin |
-| 2026-12-16 04:24:34 | [istmo-clipboard](https://crates.io/crates/istmo-clipboard) | 0.1.1-alpha.12 | 0 | Clipboard text for the istmo framework, with sensitive copies kept out of clipb… |
-| 2026-12-16 04:28:34 | [source2rust-runtime](https://crates.io/crates/source2rust-runtime) | 0.1.0 | 0 | Task scheduling and panic boundaries for Source2Rust plugins |
-| 2026-12-16 04:28:34 | [source2rust-sys](https://crates.io/crates/source2rust-sys) | 0.1.0 | 0 | Native S2SDK and Steamworks bindings for Source2Rust plugins |
-| 2026-12-16 04:28:36 | [source2rust-sdk](https://crates.io/crates/source2rust-sdk) | 0.1.0 | 0 | Shared APIs for Source2Rust. For CS2 plugins, use source2rust-cs2. |
-| 2026-12-16 04:28:38 | [source2rust-cs2](https://crates.io/crates/source2rust-cs2) | 0.1.0 | 0 | Rust SDK for Counter-Strike 2 server plugins with Source2Rust and Metamod:Source |
-| 2026-12-16 04:28:52 | [reforge-column](https://crates.io/crates/reforge-column) | 0.1.0 | 0 | Arrange text in tab-aligned grids or ragged tables using FreeBSD column rules,… |
-| 2026-12-16 04:29:07 | [variable-api](https://crates.io/crates/variable-api) | 0.2.0 | 0 | The /v1 API's views, one model for the REST handlers and the remote MCP tools |
-| 2026-12-16 04:29:08 | [variable-eval](https://crates.io/crates/variable-eval) | 0.2.0 | 0 | Reference evaluator for Variable v1.1 snapshots (contract C4) |
-| 2026-12-16 04:30:47 | [alfars-warehouse](https://crates.io/crates/alfars-warehouse) | 0.6.0 | 0 | Passive factor and artifact registry with physical research/production isolatio… |
-| 2026-12-16 04:31:34 | [eikopixel](https://crates.io/crates/eikopixel) | 0.1.0 | 0 | Eikogram Pixel Model: format-free raster surface and projection traits |
-| 2026-12-16 04:32:09 | [claricle-dib](https://crates.io/crates/claricle-dib) | 0.1.0 | 0 | Claricle Windows DIB model: header zoo, pixel decode mirroring the Ruby ground… |
-| 2026-12-16 04:32:42 | [nanocode-psh-pattern](https://crates.io/crates/nanocode-psh-pattern) | 1.0.0 | 0 | psh's own Rust-syntax regular expressions: the syntax, matching and errors of t… |
-| 2026-12-16 04:33:16 | [nanocode-psh-utils](https://crates.io/crates/nanocode-psh-utils) | 1.0.0 | 0 | psh's in-process utilities (ARCH.md "psh-utils") |
-| 2026-12-16 04:33:40 | [claricle-emf](https://crates.io/crates/claricle-emf) | 0.1.0 | 0 | Claricle EMF (Enhanced Metafile) model: lossless record parsing and a byte-fait… |
-| 2026-12-16 04:33:47 | [nanocode-shell](https://crates.io/crates/nanocode-shell) | 1.0.0 | 0 | The psh shell and its in-process utilities over a host-supplied filesystem, for… |
-| 2026-12-16 04:34:08 | [nanocode-workspace-fs](https://crates.io/crates/nanocode-workspace-fs) | 1.0.0 | 0 | A versioned virtual workspace: a manifest of content-addressed files changed al… |
-| 2026-12-16 04:34:26 | [variable-client](https://crates.io/crates/variable-client) | 0.2.0 | 0 | Blocking client for the Variable platform API: one transport, one credential ch… |
-| 2026-12-16 04:34:46 | [nanocode-gates](https://crates.io/crates/nanocode-gates) | 1.0.0 | 0 | Minimum write set sessions: one owning writer per session over a GateStore, wit… |
-| 2026-12-16 04:35:21 | [xrackc-bin-aarch64-unknown-linux-gnu-tail](https://crates.io/crates/xrackc-bin-aarch64-unknown-linux-gnu-tail) | 0.14.0 | 0 | Additional compressed XRack compiler payload for aarch64-unknown-linux-gnu |
-| 2026-12-16 04:37:16 | [nanocode-agent-config](https://crates.io/crates/nanocode-agent-config) | 1.0.0 | 0 | Provider and host interfaces for backend-independent agent assembly |
-| 2026-12-16 04:40:00 | [bitcoin-cortex](https://crates.io/crates/bitcoin-cortex) | 0.0.0 | 0 | Bitcoin Cortex: a private bitcoin node. Placeholder; the crates are on the way. |
-| 2026-12-16 04:40:50 | [alfars-lab](https://crates.io/crates/alfars-lab) | 0.6.0 | 0 | Point-in-time quantitative research session, declarative pipeline orchestration… |
-| 2026-12-16 04:43:22 | [variable-ir](https://crates.io/crates/variable-ir) | 0.2.0 | 0 | Serializable intermediate representation of Variable schemas |
-| 2026-12-16 04:44:13 | [reforge-chkder](https://crates.io/crates/reforge-chkder) | 0.1.0 | 0 | Check a rectangular analytic Jacobian against two function evaluations and get… |
-| 2026-12-16 04:47:33 | [nanocode-schema](https://crates.io/crates/nanocode-schema) | 1.0.0 | 0 | Portable JSON Schema validation for Nanocode output contracts |
-| 2026-12-16 04:52:01 | [alfars-distributed](https://crates.io/crates/alfars-distributed) | 0.6.0 | 0 | Single-authority distributed factor mining coordinator, worker runtime, lease m… |
-| 2026-12-16 04:54:04 | [variable-analysis](https://crates.io/crates/variable-analysis) | 0.2.0 | 0 | Region analysis, decision procedure, invariant and rule analysis for Variable t… |
-| 2026-12-16 04:56:17 | [twinch](https://crates.io/crates/twinch) | 0.0.0 | 0 | Hello, world. |
-| 2026-12-16 04:57:21 | [anycontext-sdk](https://crates.io/crates/anycontext-sdk) | 0.17.0 | 0 | Rust SDK for bootstrapping AI-powered CLI tools — config, CLI scaffolding |
-| 2026-12-16 04:57:31 | [anycontext](https://crates.io/crates/anycontext) | 0.17.0 | 0 | Universal agent skill and sub-agent manager with TUI |
-| 2026-12-16 04:57:53 | [reforge-fdjac](https://crates.io/crates/reforge-fdjac) | 0.1.0 | 0 | Estimate dense or banded Jacobians with MINPACK forward differences, grouping i… |
-| 2026-12-16 04:58:05 | [nanocode-board-fold](https://crates.io/crates/nanocode-board-fold) | 1.0.0 | 0 | The board's pure fold: ops, events, phases, access rules and the submit state m… |
-| 2026-12-16 05:01:21 | [alfars-server](https://crates.io/crates/alfars-server) | 0.6.0 | 0 | Hardened Axum HTTP/1.1 control-plane server for alfa.rs quantitative research a… |
-| 2026-12-16 05:03:19 | [kanonic](https://crates.io/crates/kanonic) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 05:03:46 | [variable-runtime](https://crates.io/crates/variable-runtime) | 0.2.0 | 0 | Rust SDK for Variable: type-safe feature flags evaluated locally from signed sn… |
-| 2026-12-16 05:04:14 | [claricle](https://crates.io/crates/claricle) | 0.1.0 | 0 | The claricle hub: one conversion entry point over the format models and the eik… |
-| 2026-12-16 05:07:10 | [nanocode-cost-fold](https://crates.io/crates/nanocode-cost-fold) | 1.0.0 | 0 | Cost attribution as a pure fold: model tokens and dollars plus Hand time per st… |
-| 2026-12-16 05:07:13 | [pearl-sandbox](https://crates.io/crates/pearl-sandbox) | 0.8.0 | 0 | Per-OS confinement for the shell: policy, spawning, and native sandbox primitiv… |
-| 2026-12-16 05:07:39 | [otf-2d-engine-svg](https://crates.io/crates/otf-2d-engine-svg) | 0.3.0 | 0 | Writes 2D-Engine scenes as SVG 1.1: paths, strokes, gradients, clips, layers, i… |
-| 2026-12-16 05:11:09 | [alfars-cli](https://crates.io/crates/alfars-cli) | 0.6.0 | 0 | Command-line tools for Tushare and AkShare market data ingestion, Parquet Hive… |
-| 2026-12-16 05:11:54 | [deluac-core](https://crates.io/crates/deluac-core) | 0.5.0 | 0 | Pure Rust Lua bytecode decoding, encoding, disassembly and static analysis |
-| 2026-12-16 05:11:55 | [deluac-vm](https://crates.io/crates/deluac-vm) | 0.5.0 | 0 | Adapt and load Lua 5.1 bytecode with the bundled mlua runtime |
-| 2026-12-16 05:11:59 | [deluac-decompiler](https://crates.io/crates/deluac-decompiler) | 0.5.0 | 0 | Reconstruct Lua source from 5.1 through 5.5 bytecode |
-| 2026-12-16 05:12:01 | [deluac-cli](https://crates.io/crates/deluac-cli) | 0.5.0 | 0 | Disassemble and decompile Lua 5.1 through 5.5 bytecode with round-trip verifica… |
-| 2026-12-16 05:12:45 | [jits-xslt-tree](https://crates.io/crates/jits-xslt-tree) | 1.0.0 | 0 | Arena-allocated, memory-safe XML tree and parser boundary for JITS-XSLT-Solution |
-| 2026-12-16 05:13:03 | [reforge-join](https://crates.io/crates/reforge-join) | 0.1.0 | 0 | Merge two sorted UTF-8 tables using FreeBSD join rules, preserving the distinct… |
-| 2026-12-16 05:13:07 | [variable-state](https://crates.io/crates/variable-state) | 0.2.0 | 0 | Versioned environment state and typed change transactions for the Variable plat… |
-| 2026-12-16 05:13:20 | [jits-xslt-xpath](https://crates.io/crates/jits-xslt-xpath) | 1.0.0 | 0 | Memory-safe XPath 1.0 parser and evaluator for JITS-XSLT-Solution |
-| 2026-12-16 05:13:58 | [jits-xslt-core](https://crates.io/crates/jits-xslt-core) | 1.0.0 | 0 | Memory-safe XSLT 1.0 compiler and execution engine for JITS-XSLT-Solution |
-| 2026-12-16 05:14:00 | [pmetal-image](https://crates.io/crates/pmetal-image) | 0.9.0 | 0 | Image super-resolution and latent diffusion pipelines on Apple Silicon |
-| 2026-12-16 05:14:03 | [pmetal-video](https://crates.io/crates/pmetal-video) | 0.9.0 | 0 | Native Apple Silicon video generation on MLX: Wan2.2 TI2V-5B, T2V-A14B, and I2V… |
-| 2026-12-16 05:14:07 | [pmetal-music](https://crates.io/crates/pmetal-music) | 0.9.0 | 0 | Text-to-song music generation on Apple Silicon: ACE-Music-V1-Flash looped LM, D… |
-| 2026-12-16 05:14:35 | [jits-xslt-cli](https://crates.io/crates/jits-xslt-cli) | 1.0.0 | 0 | xsltproc-style CLI and static XML/XSLT security scanner for JITS-XSLT-Solution |
-| 2026-12-16 05:14:38 | [jits-xslt-wasm](https://crates.io/crates/jits-xslt-wasm) | 1.0.0 | 0 | WebAssembly XSLTProcessor polyfill front end for JITS-XSLT-Solution |
-| 2026-12-16 05:16:04 | [phonekit-domain](https://crates.io/crates/phonekit-domain) | 0.2.0 | 0 | phonekit domain layer: pure business logic and port traits (no infrastructure d… |
-| 2026-12-16 05:16:14 | [phonekit-infra](https://crates.io/crates/phonekit-infra) | 0.2.0 | 0 | phonekit infrastructure adapters: Termux probes, rsync photo sync, HTTP server,… |
-| 2026-12-16 05:17:15 | [nanocode-partitions](https://crates.io/crates/nanocode-partitions) | 1.0.0 | 0 | Partitioned ownership without a leader: stable partition hashing, rendezvous as… |
+| 2026-12-16 05:23:31 | [variable-policy](https://crates.io/crates/variable-policy) | 0.2.0 | 0 | The variable.policy.toml format, its parser with diagnostics, and the policy ev… |
+| 2026-12-16 05:25:30 | [elearning-parser](https://crates.io/crates/elearning-parser) | 0.1.0 | 0 | Parse and validate SCORM, AICC, cmi5 and xAPI course packages |
+| 2026-12-16 05:26:03 | [incognito](https://crates.io/crates/incognito) | 0.0.1 | 0 | Detect and redact personal data in free text. |
+| 2026-12-16 05:26:07 | [incognito-cli](https://crates.io/crates/incognito-cli) | 0.0.1 | 0 | Redact personal data in text: the incognito command. |
+| 2026-12-16 05:27:29 | [nanocode-turnlog](https://crates.io/crates/nanocode-turnlog) | 1.0.0 | 0 | One append-only turn log: records, the single writer, its fold and the SQL host |
+| 2026-12-16 05:27:58 | [reforge-look](https://crates.io/crates/reforge-look) | 0.1.0 | 0 | Search sorted word lists by prefix and borrow all matching lines without alloca… |
+| 2026-12-16 05:33:02 | [variable-project](https://crates.io/crates/variable-project) | 0.2.0 | 0 | Repo-level operations (config, check, explain, list) shared by the Variable CLI… |
+| 2026-12-16 05:34:21 | [as-wallpaper](https://crates.io/crates/as-wallpaper) | 1.0.0 | 0 | Turn any window into a desktop wallpaper behind the icons, with input, levels a… |
+| 2026-12-16 05:37:48 | [nanocode-board](https://crates.io/crates/nanocode-board) | 1.0.0 | 0 | A task board for agents and people: one append-only log on any turn log host, w… |
+| 2026-12-16 05:38:04 | [gate0](https://crates.io/crates/gate0) | 0.0.1 | 0 | A gate in front of every action: AI scores it, a person approves it when it's r… |
+| 2026-12-16 05:39:00 | [sentrytower-scanner](https://crates.io/crates/sentrytower-scanner) | 1.0.0 | 0 | Single-binary Rust AI code security scanner with read-only sandboxed tools, SAR… |
+| 2026-12-16 05:40:59 | [nsh-scanner](https://crates.io/crates/nsh-scanner) | 0.1.0 | 0 | Live barcode and QR code scanning for Native Shell (NSH) apps, as an nshm: the… |
+| 2026-12-16 05:43:22 | [reforge-cut](https://crates.io/crates/reforge-cut) | 0.1.0 | 0 | Extract byte ranges, whole UTF-8 characters or delimited fields from lines with… |
+| 2026-12-16 05:44:43 | [gate0-core](https://crates.io/crates/gate0-core) | 0.0.1 | 0 | A security gate for sensitive actions that learns from your decisions and keeps… |
+| 2026-12-16 05:44:48 | [gate0-ee](https://crates.io/crates/gate0-ee) | 0.0.1 | 0 | A security gate for sensitive actions that learns from your decisions and keeps… |
+| 2026-12-16 05:44:53 | [gate0-strip](https://crates.io/crates/gate0-strip) | 0.0.1 | 0 | A security gate for sensitive actions that learns from your decisions and keeps… |
+| 2026-12-16 05:48:03 | [nanocode-dispatch](https://crates.io/crates/nanocode-dispatch) | 1.0.0 | 0 | Sans-IO agent dispatcher over the board: spawn, retire and wait plans under mem… |
+| 2026-12-16 05:51:04 | [asp](https://crates.io/crates/asp) | 0.1.0 | 0 | asp |
+| 2026-12-16 05:52:55 | [ry-input](https://crates.io/crates/ry-input) | 0.1.0 | 0 | Input map configurable para Ry-Dit — mapeo de acciones a teclas/ratón/touch |
+| 2026-12-16 05:53:06 | [cortenforge-mj-qhull](https://crates.io/crates/cortenforge-mj-qhull) | 0.1.0 | 0 | Clean-room pure-Rust Apache-2.0 3D Quickhull and convex-hull graph construction… |
+| 2026-12-16 05:53:07 | [cortenforge-mj-types](https://crates.io/crates/cortenforge-mj-types) | 0.1.0 | 0 | Core types, precision aliases, flags, safe dual-ended Arena, and plugin/callbac… |
+| 2026-12-16 05:53:08 | [cortenforge-mj-engine](https://crates.io/crates/cortenforge-mj-engine) | 0.1.0 | 0 | Pure-Rust 4.1+ rigid-body and deformable physics engine (kinematics, smooth dyn… |
+| 2026-12-16 05:53:09 | [cortenforge-mj-batch](https://crates.io/crates/cortenforge-mj-batch) | 0.1.0 | 0 | Pure-Rust 4.1+ batched multi-environment parallel simulation and rollout engine… |
+| 2026-12-16 05:53:10 | [cortenforge-mj-compile](https://crates.io/crates/cortenforge-mj-compile) | 0.1.0 | 0 | Pure-Rust 4.1+ MjSpec model builder, compiler, VFS, MJCF XML reader/writer, URD… |
+| 2026-12-16 05:53:25 | [aksara-jawa-nama](https://crates.io/crates/aksara-jawa-nama) | 1.0.0 | 0 | Ubah nama Latin menjadi Aksara Jawa menurut bunyinya, dengan opsi murda dan swa… |
+| 2026-12-16 05:53:36 | [events-ry](https://crates.io/crates/events-ry) | 0.1.0 | 0 | Input unificado + Text Input + Shell para ry-dit (teclado, mouse, touch, gamepa… |
+| 2026-12-16 05:53:57 | [ainc](https://crates.io/crates/ainc) | 0.1.0 | 0 | ainc |
+| 2026-12-16 05:57:08 | [nanocode-dispatcher](https://crates.io/crates/nanocode-dispatcher) | 1.0.0 | 0 | Runs the board dispatcher: plans over a live board, records and fences spawn in… |
+| 2026-12-16 05:57:32 | [ainb](https://crates.io/crates/ainb) | 0.1.0 | 0 | ainb |
+| 2026-12-16 05:58:18 | [reforge-comm](https://crates.io/crates/reforge-comm) | 0.1.0 | 0 | Compare sorted text line by line with FreeBSD comm rules, retaining both spelli… |
+| 2026-12-16 05:59:42 | [dcmnorm-video](https://crates.io/crates/dcmnorm-video) | 0.31.0 | 0 | Pure-Rust video for dcmnorm: MPEG-2 and H.264 decoding and encoding, HEVC decod… |
+| 2026-12-16 06:00:17 | [anic](https://crates.io/crates/anic) | 0.1.0 | 0 | anic |
+| 2026-12-16 06:01:06 | [anyshot-core](https://crates.io/crates/anyshot-core) | 0.24.0 | 0 | Core orchestration and capture for anyshot |
+| 2026-12-16 06:01:45 | [cortenforge-mj](https://crates.io/crates/cortenforge-mj) | 0.1.0 | 0 | Pure-Rust 4.1+ physics simulator, MjSpec/MJCF/URDF compiler, and batched multi-… |
+| 2026-12-16 06:02:51 | [ry-loader](https://crates.io/crates/ry-loader) | 0.8.3 | 0 | Dynamic module loader for Ry - Hot reload and plugin system |
+| 2026-12-16 06:05:09 | [anyshot](https://crates.io/crates/anyshot) | 0.24.0 | 0 | CLI for anyshot screenshot tool |
+| 2026-12-16 06:07:55 | [nanocode-subagents](https://crates.io/crates/nanocode-subagents) | 1.0.0 | 0 | Composable task-tree subagents for Nanocode |
+| 2026-12-16 06:08:00 | [ry3d-gfx](https://crates.io/crates/ry3d-gfx) | 0.1.1 | 0 | 3D graphics for Ry-Dit — Primitives, Camera3D, Models (GLTF/OBJ), Text 3D |
+| 2026-12-16 06:08:02 | [ry-tilemap](https://crates.io/crates/ry-tilemap) | 0.1.1 | 0 | Ry Tilemap System - Pure Rust implementation |
+| 2026-12-16 06:08:14 | [ry-script](https://crates.io/crates/ry-script) | 0.8.3 | 0 | Ry Script Modules - Load .rydit scripts as dynamic modules |
+| 2026-12-16 06:08:15 | [ry-lexer](https://crates.io/crates/ry-lexer) | 0.1.1 | 0 | Zero-copy lexer with lifetimes for Ry |
+| 2026-12-16 06:13:24 | [reforge-uniq](https://crates.io/crates/reforge-uniq) | 0.1.0 | 0 | Group adjacent matching lines into borrowed runs with FreeBSD uniq field skippi… |
+| 2026-12-16 06:17:24 | [nanocode-agent](https://crates.io/crates/nanocode-agent) | 1.0.0 | 0 | Backend-independent agent orchestration, ownership and SDK builders |
 
 ## Data source
 

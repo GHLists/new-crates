@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T05:23:31.986705Z,variable-policy,0.2.0,0,0,,"The variable.policy.toml format, its parser with diagnostics, and the policy evaluator (pure: no I/O, no clock)"
+2026-12-16T05:25:30.892715Z,elearning-parser,0.1.0,0,0,https://github.com/elearnkit/elearning-parser-rust,"Parse and validate SCORM, AICC, cmi5 and xAPI course packages"
+2026-12-16T05:26:03.699468Z,incognito,0.0.1,0,0,https://github.com/BenjaminLucier/incognito,Detect and redact personal data in free text.
+2026-12-16T05:26:07.444389Z,incognito-cli,0.0.1,0,0,https://github.com/BenjaminLucier/incognito,Redact personal data in text: the incognito command.
+2026-12-16T05:27:29.587475Z,nanocode-turnlog,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"One append-only turn log: records, the single writer, its fold and the SQL host"
+2026-12-16T05:27:58.614523Z,reforge-look,0.1.0,0,0,,"Search sorted word lists by prefix and borrow all matching lines without allocation, using FreeBSD look dictionary and case rules for ASCII."
+2026-12-16T05:33:02.174632Z,variable-project,0.2.0,0,0,,"Repo-level operations (config, check, explain, list) shared by the Variable CLI and MCP server"
+2026-12-16T05:34:21.411797Z,as-wallpaper,1.0.0,0,0,https://github.com/thembalawi/as-wallpaper,"Turn any window into a desktop wallpaper behind the icons, with input, levels and recovery."
+2026-12-16T05:37:48.688255Z,nanocode-board,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"A task board for agents and people: one append-only log on any turn log host, with claims, leases and read cursors"
+2026-12-16T05:38:04.157311Z,gate0,0.0.1,0,0,https://github.com/rafajaw/Gate0,"A gate in front of every action: AI scores it, a person approves it when it's risky, and nothing runs without a signed yes. Placeholder; see the repository."
+2026-12-16T05:39:00.101567Z,sentrytower-scanner,1.0.0,0,0,https://github.com/National-Compute/sentrytower-scanner,"Single-binary Rust AI code security scanner with read-only sandboxed tools, SARIF/HTML reports, and PR diff auditing"
+2026-12-16T05:40:59.884915Z,nsh-scanner,0.1.0,0,0,https://github.com/DOHEX/nsh-scanner,"Live barcode and QR code scanning for Native Shell (NSH) apps, as an nshm: the camera's preview in the layout, codes decoded in Rust."
+2026-12-16T05:43:22.966806Z,reforge-cut,0.1.0,0,0,,"Extract byte ranges, whole UTF-8 characters or delimited fields from lines with FreeBSD cut selection rules."
+2026-12-16T05:44:43.653529Z,gate0-core,0.0.1,0,0,https://github.com/rafajaw/gate0,A security gate for sensitive actions that learns from your decisions and keeps a human in the loop. Placeholder; see the repository.
+2026-12-16T05:44:48.741453Z,gate0-ee,0.0.1,0,0,https://github.com/rafajaw/gate0,A security gate for sensitive actions that learns from your decisions and keeps a human in the loop. Placeholder; see the repository.
+2026-12-16T05:44:53.102059Z,gate0-strip,0.0.1,0,0,https://github.com/rafajaw/gate0,A security gate for sensitive actions that learns from your decisions and keeps a human in the loop. Placeholder; see the repository.
+2026-12-16T05:48:03.816859Z,nanocode-dispatch,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Sans-IO agent dispatcher over the board: spawn, retire and wait plans under member, project and dollar budgets, with spawn intents recorded on the board before any agent starts"
+2026-12-16T05:51:04.585441Z,asp,0.1.0,0,0,https://absock.net/x/asp.git,asp
+2026-12-16T05:52:55.712586Z,ry-input,0.1.0,0,0,https://github.com/lapumlbb18-blip/Ry-dit,Input map configurable para Ry-Dit — mapeo de acciones a teclas/ratón/touch
+2026-12-16T05:53:06.968755Z,cortenforge-mj-qhull,0.1.0,0,0,https://github.com/via-balaena/mujoco,Clean-room pure-Rust Apache-2.0 3D Quickhull and convex-hull graph construction crate.
+2026-12-16T05:53:07.641533Z,cortenforge-mj-types,0.1.0,0,0,https://github.com/via-balaena/mujoco,"Core types, precision aliases, flags, safe dual-ended Arena, and plugin/callback traits for the pure-Rust 4.1+ physics simulation workspace."
+2026-12-16T05:53:08.828577Z,cortenforge-mj-engine,0.1.0,0,0,https://github.com/via-balaena/mujoco,"Pure-Rust 4.1+ rigid-body and deformable physics engine (kinematics, smooth dynamics, collision, SDF, constraints, solvers, sensors, and derivatives)."
+2026-12-16T05:53:09.880987Z,cortenforge-mj-batch,0.1.0,0,0,https://github.com/via-balaena/mujoco,Pure-Rust 4.1+ batched multi-environment parallel simulation and rollout engine (MjBatch).
+2026-12-16T05:53:10.284608Z,cortenforge-mj-compile,0.1.0,0,0,https://github.com/via-balaena/mujoco,"Pure-Rust 4.1+ MjSpec model builder, compiler, VFS, MJCF XML reader/writer, URDF importer, and MJB/MJZ I/O."
+2026-12-16T05:53:25.377576Z,aksara-jawa-nama,1.0.0,0,0,https://github.com/nbkdevs/aksara-jawa-nama,"Ubah nama Latin menjadi Aksara Jawa menurut bunyinya, dengan opsi murda dan swara, pemenggalan suku kata, dan catatan ejaan yang perlu diperiksa. Pustaka dan CLI tanpa dependensi."
+2026-12-16T05:53:36.648158Z,events-ry,0.1.0,0,0,,"Input unificado + Text Input + Shell para ry-dit (teclado, mouse, touch, gamepad, comandos)"
+2026-12-16T05:53:57.61245Z,ainc,0.1.0,0,0,https://absock.net/x/ainc.git,ainc
+2026-12-16T05:57:08.076133Z,nanocode-dispatcher,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Runs the board dispatcher: plans over a live board, records and fences spawn intents, starts agents from a budgeted task brief through a pool, retires idle agents and releases their claims, and sleep…"
+2026-12-16T05:57:32.967911Z,ainb,0.1.0,0,0,https://absock.net/x/ainb.git,ainb
+2026-12-16T05:58:18.519225Z,reforge-comm,0.1.0,0,0,,"Compare sorted text line by line with FreeBSD comm rules, retaining both spellings and source line numbers without allocation."
+2026-12-16T05:59:42.522857Z,dcmnorm-video,0.31.0,0,0,https://github.com/pohcee/dcmnorm,"Pure-Rust video for dcmnorm: MPEG-2 and H.264 decoding and encoding, HEVC decoding, MP4 and QuickTime movies, container readers and colour conversion (no unsafe, no DICOM types)."
+2026-12-16T06:00:17.193558Z,anic,0.1.0,0,0,https://absock.net/x/anic.git,anic
+2026-12-16T06:01:06.684132Z,anyshot-core,0.24.0,0,0,https://github.com/urmzd/anyshot,Core orchestration and capture for anyshot
+2026-12-16T06:01:45.070494Z,cortenforge-mj,0.1.0,0,0,https://github.com/via-balaena/mujoco,"Pure-Rust 4.1+ physics simulator, MjSpec/MJCF/URDF compiler, and batched multi-environment rollout engine."
+2026-12-16T06:02:51.380763Z,ry-loader,0.8.3,0,0,https://github.com/lapumlbb18-blip/Rydit,Dynamic module loader for Ry - Hot reload and plugin system
+2026-12-16T06:05:09.264761Z,anyshot,0.24.0,0,0,https://github.com/urmzd/anyshot,CLI for anyshot screenshot tool
+2026-12-16T06:07:55.418751Z,nanocode-subagents,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Composable task-tree subagents for Nanocode
+2026-12-16T06:08:00.551095Z,ry3d-gfx,0.1.1,0,0,https://github.com/lapumlbb18-blip/Ry-dit,"3D graphics for Ry-Dit — Primitives, Camera3D, Models (GLTF/OBJ), Text 3D"
+2026-12-16T06:08:02.944462Z,ry-tilemap,0.1.1,0,0,,Ry Tilemap System - Pure Rust implementation
+2026-12-16T06:08:14.705822Z,ry-script,0.8.3,0,0,https://github.com/lapumlbb18-blip/Rydit,Ry Script Modules - Load .rydit scripts as dynamic modules
+2026-12-16T06:08:15.073948Z,ry-lexer,0.1.1,0,0,https://github.com/lapumlbb18-blip/Rydit,Zero-copy lexer with lifetimes for Ry
+2026-12-16T06:13:24.447871Z,reforge-uniq,0.1.0,0,0,,"Group adjacent matching lines into borrowed runs with FreeBSD uniq field skipping, character skipping, counting and repeated-line output."
+2026-12-16T06:17:24.836785Z,nanocode-agent,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Backend-independent agent orchestration, ownership and SDK builders"
