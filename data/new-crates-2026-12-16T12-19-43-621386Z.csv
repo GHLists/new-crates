@@ -1,0 +1,89 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T11:19:58.225689Z,bald-macho-patch-proof,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T11:20:00.675445Z,lurq_js,0.83.0,0,0,https://github.com/ivanzaida/lurq,"JavaScript and TypeScript components for lurq, on QuickJS."
+2026-12-16T11:20:01.093101Z,parallax-device-and-network-info,0.10.0,0,0,https://github.com/xuckless/parallax,"What device and OS a Parallax app runs on, the person's languages, and whether the device is online."
+2026-12-16T11:22:53.824783Z,otf-typeset-tree,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Typeset,"The input tree for Typeset: node types, node paths, limits, errors and a strict JSON reader. Pure Rust, no unsafe."
+2026-12-16T11:23:19.399189Z,otf-typeset-style,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Typeset,"Typeset styling: the Tailwind v4 class parser and table, the theme, and computed styles."
+2026-12-16T11:23:26.038001Z,otf-typeset-layout,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Typeset,"Typeset layout: the box tree, and block, inline, flex, grid and table layout of styled trees with real text shaping, and pagination."
+2026-12-16T11:23:51.828906Z,otf-typeset,0.1.0,0,0,https://github.com/Open-Tech-Foundation/Typeset,"Lay out a tree of boxes and text, styled with Tailwind classes, into PDF, SVG and PNG, JPEG, WebP or AVIF images. Pure Rust, no unsafe, built for untrusted input."
+2026-12-16T11:24:31.85741Z,mantelope,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:24:34.049524Z,mantelope_core,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:24:36.466254Z,mantelope_macros,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:24:39.107937Z,mantelope_cli,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:24:41.189252Z,mantelope_render,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:26:24.830455Z,spate-udp,0.1.0,0,0,https://github.com/cherish-ltt/spate,"High-throughput, zero-copy reliable UDP stream transport library inspired by QUIC, built on Tokio"
+2026-12-16T11:29:00.865312Z,moru-types,0.1.0,0,0,https://github.com/nanticj/moru-types,"Rust library for exact values: decimal numbers, rounding, timestamps and civil dates, with no I/O."
+2026-12-16T11:29:26.663506Z,reforge-pchia,0.1.0,0,0,,Integrate piecewise cubic Hermite data over arbitrary or knot-bounded intervals and report extrapolated endpoints without allocation.
+2026-12-16T11:29:59.475809Z,bald-macho-rel,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T11:30:01.218497Z,parallax-device-account-sign-in,0.10.0,0,0,https://github.com/xuckless/parallax,"Sign in with the account the device already has: Apple's sheet on iPhone and Mac, Google's on Android."
+2026-12-16T11:30:30.500133Z,parrot-flume,0.1.0,0,0,https://github.com/parrot-forest/parrot,Flume fork with deferred receiver notifications for Parrot Actor Framework
+2026-12-16T11:31:16.835897Z,parrot-rumqttc,0.1.0,0,0,https://github.com/parrot-forest/parrot,Security-patched rumqttc MQTT client for Parrot Actor Framework
+2026-12-16T11:31:47.113697Z,parrot-api-derive,0.1.0,0,0,https://github.com/parrot-forest/parrot,Procedural derive macros for Parrot Actor Framework messages and actors
+2026-12-16T11:32:17.046377Z,parrot-api,0.1.0,0,0,https://github.com/parrot-forest/parrot,"Unified Actor programming model traits, messages, supervision, and context API for Parrot"
+2026-12-16T11:32:49.099466Z,parrot-config,0.1.0,0,0,https://github.com/parrot-forest/parrot,"Configuration parsing, three-layer merging, and runtime knob validation for Parrot"
+2026-12-16T11:34:54.284818Z,mantelope_ui,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:38:04.293877Z,xynthex-history,1.2.0,0,0,https://github.com/quantstratum/xynthex,"The persistent market history store: bars, index, funding, settlements and instruments across runs (edge crate)."
+2026-12-16T11:38:43.810431Z,bl-metadata,0.0.0,0,0,https://github.com/ArthurHeymans/bl-hal,"Chip metadata (peripherals, pins, interrupts, memory) for Bouffalo Lab BL616/BL618, used by bl-hal's build script. Placeholder; development happens at https://github.com/ArthurHeymans/bl-hal"
+2026-12-16T11:38:49.480047Z,bl-metapac,0.0.0,0,0,https://github.com/ArthurHeymans/bl-hal,"Register access and memory layout for Bouffalo Lab BL616/BL618, generated for bl-hal. Placeholder; development happens at https://github.com/ArthurHeymans/bl-hal"
+2026-12-16T11:38:53.483726Z,bl-hal,0.0.0,0,0,https://github.com/ArthurHeymans/bl-hal,Embassy HAL for Bouffalo Lab BL616/BL618 RISC-V microcontrollers. Placeholder; development happens at https://github.com/ArthurHeymans/bl-hal
+2026-12-16T11:38:59.689171Z,bl-usb-load,0.0.0,0,0,https://github.com/ArthurHeymans/bl-hal,Host CLI and cargo runner that loads and flashes Bouffalo Lab BL616/BL618 over the bl-hal USB bootloader. Placeholder; development happens at https://github.com/ArthurHeymans/bl-hal
+2026-12-16T11:39:58.35397Z,bald-native-runtime,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T11:40:02.21983Z,parallax-desktop-app-updater,0.10.0,0,0,https://github.com/xuckless/parallax,"A desktop Parallax app that updates itself: check, download, verify and install."
+2026-12-16T11:41:14.019521Z,parrot-actor,0.1.0,0,0,https://github.com/parrot-forest/parrot,Parrot Actor Framework: Actix and Thread actor runtimes with a unified facade
+2026-12-16T11:41:20.967026Z,barelab,0.2.0,0,0,https://github.com/jreidinger/barelab,TUI for local x86_64 QEMU VMs as a testbed for bare-metal OS installers (x86_64 only for now)
+2026-12-16T11:41:47.212365Z,eebus-json,0.1.1,0,0,https://github.com/fran1215/eebus-rs,EEBUS JSON representation (SHIP TS chapter 11) for serde types
+2026-12-16T11:41:48.827132Z,eebus-ship,0.1.1,0,0,https://github.com/fran1215/eebus-rs,"Sans-IO implementation of SHIP (Smart Home IP), the EEBUS transport protocol"
+2026-12-16T11:41:49.200997Z,eebus-spine-model,0.1.1,0,0,https://github.com/fran1215/eebus-rs,"EEBUS SPINE data model types, generated from the SPINE XSDs"
+2026-12-16T11:41:50.212956Z,eebus-ship-tokio,0.1.1,0,0,https://github.com/fran1215/eebus-rs,"SHIP transport for tokio: TLS 1.2 (OpenSSL), WebSocket and mDNS around eebus-ship"
+2026-12-16T11:41:50.545763Z,eebus-spine,0.1.1,0,0,https://github.com/fran1215/eebus-rs,"Sans-IO implementation of SPINE, the EEBUS device and data model protocol"
+2026-12-16T11:43:04.277263Z,kinetio-macros,0.1.0,0,0,https://github.com/gsoultan/kinetio,"#[kinetio::main] and #[kinetio::test], written without syn or quote."
+2026-12-16T11:43:05.99269Z,kinetio,0.1.0,0,0,https://github.com/gsoultan/kinetio,"A thread-per-core, io_uring-native, zero-allocation async runtime written from scratch."
+2026-12-16T11:43:13.55423Z,reforge-cobol-year,0.1.0,0,0,,Expand two-digit years in numeric or fixed-width COBOL date fields with an explicit GnuCOBOL century window.
+2026-12-16T11:45:06.85545Z,mantelope_physics,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:49:54.093109Z,pub-ann,0.6.0,0,0,https://github.com/Sustenaut/publet,Read the annotations that bear on the graph without authority in it.
+2026-12-16T11:50:03.471173Z,bald-wasm-image,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T11:50:09.575753Z,parallax-desktop-app-lifecycle,0.10.0,0,0,https://github.com/xuckless/parallax,"A desktop Parallax app's life: one running copy, start at login, windows where you left them, link schemes."
+2026-12-16T11:50:36.918219Z,publet-domain,0.6.0,0,0,https://github.com/Sustenaut/publet,"Domain manifests, generations, deltas, and witnesses."
+2026-12-16T11:50:53.087786Z,hrafnar,0.1.0,0,0,https://github.com/folknor/hrafnar,"Hand a prompt to a fresh, headless AI coding session (Claude Code, Codex, Grok, maki) and print the answer"
+2026-12-16T11:50:56.139005Z,parrot-scheme-rust,0.3.0,0,0,https://github.com/parrot-forest/parrot-scheme-rust,"Embeddable, slice-scheduled R6RS Scheme bytecode VM supporting no_std + alloc"
+2026-12-16T11:50:56.896592Z,publet-eval,0.6.0,0,0,https://github.com/Sustenaut/publet,Deterministic trust propagation and standing computation.
+2026-12-16T11:51:16.558796Z,publet-store,0.6.0,0,0,https://github.com/Sustenaut/publet,"Persistence, declared sets, and garbage collection."
+2026-12-16T11:51:30.519467Z,publet-net,0.6.0,0,0,https://github.com/Sustenaut/publet,HTTP client and server for the retrieval interface.
+2026-12-16T11:52:48.538452Z,eebus-usecases,0.1.1,0,0,https://github.com/fran1215/eebus-rs,"Sans-IO EEBUS use cases (LPC, MPC, ...) on top of the SPINE engine"
+2026-12-16T11:55:15.491851Z,crawlora-mapgenie,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-mapgenie,"Async Rust client for Crawlora's hosted Map Genie API. Access game and map discovery, map data and heatmaps, location search, and checklists. Requires a Crawlora API key."
+2026-12-16T11:55:15.925227Z,danlu-ir,0.1.0,0,0,https://github.com/Honkware/danlu,"Model configuration, GGUF/Safetensors/EXL3 metadata IR, and VRAM placement for danlu"
+2026-12-16T11:55:17.889508Z,danlu-quant,0.1.0,0,0,https://github.com/Honkware/danlu,"Quantization codecs, tokenizer, and runtime-emitted CUDA PTX / Metal MSL kernels for danlu"
+2026-12-16T11:55:18.644645Z,danlu-sched,0.1.0,0,0,https://github.com/Honkware/danlu,Continuous batching scheduler and radix KV prefix tree for danlu
+2026-12-16T11:55:18.994215Z,danlu-verify,0.1.0,0,0,https://github.com/Honkware/danlu,JSON Schema automaton and parity verification helpers for danlu
+2026-12-16T11:55:19.345867Z,mantelope_audio,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T11:55:20.179048Z,danlu-runtime,0.1.0,0,0,https://github.com/Honkware/danlu,"Execution runtime, paged KV cache, and speculative decoding engines for danlu"
+2026-12-16T11:57:01.898211Z,publet-quantity,0.6.0,0,0,https://github.com/Sustenaut/publet,"Check a claim's units, kinds and quantity cells against the claims they cite (Section 5.9), with pubunit."
+2026-12-16T11:57:04.864243Z,sageant-trust,0.4.16,0,0,https://github.com/ThinkersJournal/sageant,"Maps sageant chunks and links onto EpistemologicAnt's evidence graph, refusing evidence that has no source, comes from a removed chunk, is an imported rating, or is a source contradicting itself, and…"
+2026-12-16T11:57:05.217222Z,mandates-contract,0.1.0,0,0,https://github.com/mitos-systems/agent-mandates,Versioned wire types and transition tables for Agent Mandates
+2026-12-16T11:57:07.776287Z,mandates-rules,0.1.0,0,0,https://github.com/mitos-systems/agent-mandates,"Deterministic rules for mandates, negotiation, evidence and effects"
+2026-12-16T11:57:10.420404Z,agent-mandates,0.1.0,0,0,https://github.com/mitos-systems/agent-mandates,"Delegated authority, controlled information exchange and agreement between agents"
+2026-12-16T11:58:09.04218Z,heimdall-sdk,0.1.0,0,0,,Thin preset that points the official Sentry and OpenTelemetry Rust SDKs at Heimdall
+2026-12-16T11:58:21.533458Z,largefile,0.0.1,0,0,https://github.com/peteretelej/largefile,Documentation for the Largefile MCP server. The Rust implementation is in development.
+2026-12-16T11:59:58.597763Z,bald-wasm-partial-plan,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T12:00:01.698Z,parallax-syntax-highlighting,0.10.0,0,0,https://github.com/xuckless/parallax,"Syntax highlighting for a Parallax app: tree-sitter grammars by feature, syntect, and the rope helpers they run on."
+2026-12-16T12:00:45.194554Z,parrot-scheme-host-metadata,0.3.0,0,0,https://github.com/parrot-forest/parrot-scheme-rust,Read-only JSON host library metadata exporter for parrot-scheme-rust (no_std + alloc)
+2026-12-16T12:01:53.686165Z,zacess-contrast-core,0.1.0,0,0,https://github.com/zacesshq/checks,WCAG contrast and colour vision simulation
+2026-12-16T12:01:57.050808Z,zacess-sarif,0.1.0,0,0,https://github.com/zacesshq/checks,Write SARIF 2.1.0 findings for accessibility checks
+2026-12-16T12:01:59.134681Z,zacess-confidence,0.1.0,0,0,https://github.com/zacesshq/checks,Read positioned words and normalise recognition confidence
+2026-12-16T12:02:02.788384Z,zacess-terminal,0.1.0,0,0,https://github.com/zacesshq/checks,Write accessible command line output for terminals and screen readers
+2026-12-16T12:02:05.182648Z,reforge-llvm-glob,0.1.0,0,0,,Compile LLVM-style byte globs for matching symbols or paths with optional bounded brace expansion and byte-exact diagnostics.
+2026-12-16T12:02:06.173689Z,zacess-contrast,0.1.0,0,0,https://github.com/zacesshq/checks,Check the colours in terminal schemes
+2026-12-16T12:02:19.812822Z,eebus-tokio,0.1.1,0,0,https://github.com/fran1215/eebus-rs,An EEBUS node for tokio: SPINE devices talking over SHIP connections
+2026-12-16T12:02:39.184114Z,egui-sdl-core,0.1.0,0,0,https://github.com/mxmgorin/egui-sdl,"SDL-version-independent core of egui-sdl2: input state, rotation, and painter logic"
+2026-12-16T12:05:10.511262Z,marc21-stdnum,0.1.0,0,0,https://github.com/deutsche-nationalbibliothek/marc21-rs,A library for working with various standard numbers that commonly appear in bibliographic metadata or authority records.
+2026-12-16T12:05:31.862151Z,mantelope_net,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T12:06:33.264676Z,danlu,0.1.0,0,0,https://github.com/Honkware/danlu,danlu CLI and OpenAI/Anthropic/Ollama-compatible local LLM server
+2026-12-16T12:07:19.860336Z,zacess-tokengen,0.1.0,0,0,https://github.com/zacesshq/checks,Generate CSS colours with verified text and surface pairs
+2026-12-16T12:09:22.655845Z,mhr-cli,0.1.1,0,0,https://github.com/Teagum/mhr,A modular HR system for people who'd rather talk to a terminal than to HR.
+2026-12-16T12:09:58.355966Z,bald-wasm-replace-relink,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T12:10:02.568403Z,parallax-kit-base,0.10.0,0,0,https://github.com/xuckless/parallax,"GPUI Kit's variable-size virtual list and unstyled table parts, shared by Parallax's data table and its siblings."
+2026-12-16T12:10:46.214535Z,parrot-scheme-rust-cli,0.3.0,0,0,https://github.com/parrot-forest/parrot-scheme-rust,"Command-line runner, REPL, and diagnostic probe for parrot-scheme-rust"
+2026-12-16T12:11:27.072225Z,jinhui-swell,0.1.0,0,0,,"A Tide-inspired async web framework for smol with HTTP/1.1, HTTP/2 and grouped routes"
+2026-12-16T12:14:36.398777Z,reforge-llvm-fpdiff,0.1.0,0,0,,Compare program output byte by byte with LLVM-style absolute and relative tolerances for embedded decimal numbers.
+2026-12-16T12:15:32.552939Z,espforge-pkg,0.9.6,0,0,https://github.com/mohankumargupta/espforge,a scaffolding++ tool for creating esp32 no_std esphal without the hassle
+2026-12-16T12:15:43.405552Z,mantelope_grid,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
