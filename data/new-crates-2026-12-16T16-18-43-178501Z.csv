@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T15:18:57.636688Z,hoppin-db,0.1.1,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: PostgreSQL / MySQL / MariaDB connector (source and destination)
+2026-12-16T15:18:59.178102Z,hoppin-engine,0.1.1,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: execution engine
+2026-12-16T15:18:59.489591Z,hoppin-excel,0.1.1,0,0,https://github.com/kent-tokyo/hoppin,"Hoppin: Excel input (xlsx / xlsm / xlsb / xls / ods, and .xls files that are really HTML, SpreadsheetML 2003 or CSV)"
+2026-12-16T15:19:00.082563Z,hoppin-server,0.1.1,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: local web UI and HTTP API (Axum)
+2026-12-16T15:19:09.674663Z,crenspire-apitoken,0.1.0,0,0,https://github.com/crenspire/laravel-rust-apitoken,"Personal access tokens for Laravel Rust APIs, in the spirit of Laravel Sanctum: hashed tokens, abilities, expiry, and a request guard."
+2026-12-16T15:19:38.145989Z,rightsizer-plugin,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Adapter / PlatformModel / OutcomeSource traits, Native, Unit, Patch and the rightsizer-plugin/1 protocol for rightsizer (plugins.md)."
+2026-12-16T15:19:58.699889Z,mise-pkg-core,0.0.1,0,0,https://github.com/jdx/mise-pkg,Package selection and native build environment types for mise-pkg
+2026-12-16T15:20:00.927296Z,parallax-push-notifications,0.10.0,0,0,https://github.com/xuckless/parallax,"Push notifications for Parallax apps: the device's token, messages that arrive, silent pushes, on APNs, Firebase and UnifiedPush."
+2026-12-16T15:20:06.069557Z,bald-elf-partial-policy,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T15:20:26.917272Z,crenspire-backup,0.1.0,0,0,https://github.com/crenspire/laravel-rust-backup,"Back up a Laravel Rust application's databases and files to storage disks, in the spirit of spatie/laravel-backup."
+2026-12-16T15:20:38.023376Z,rightsizer-k8s,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Kubernetes adapter for rightsizer: manifest extract/render/validate (pure); features webhook (axum + rustls) and cluster (kube-rs watcher, restore, Prometheus importer)."
+2026-12-16T15:21:04.995581Z,dolfin-form-ir,0.2.0,0,0,https://github.com/dolfin-team/dolfin-form-ir,"Form IR for Dolfin: form specs derived from SHACL shapes, read by form runtimes"
+2026-12-16T15:21:47.284227Z,crenspire-billing,0.1.0,0,0,https://github.com/crenspire/laravel-rust-billing,"Subscriptions and one-off payments for Laravel Rust, in the spirit of Laravel Cashier, with Stripe and Razorpay behind one provider-neutral API."
+2026-12-16T15:22:49.86598Z,ramulator,0.1.0,0,0,https://github.com/CMU-SAFARI/ramulator2,"Rust bindings for Ramulator2, a cycle-accurate DRAM simulator."
+2026-12-16T15:24:16.60537Z,zzu-cli,0.1.0,0,0,https://github.com/Illustar0/zzu-cli,An extremely fast CLI for Zhengzhou University.
+2026-12-16T15:24:49.163269Z,crawlora-pricecharting,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-pricecharting,"Async Rust client for Crawlora's hosted PriceCharting API. Access collectible search and details, categories and consoles, price history, and recent movers. Requires a Crawlora API key."
+2026-12-16T15:26:03.207132Z,nisshi-storage-integration-test,0.9.0,0,0,https://github.com/nisshi-io/solace-nisshi,Tests of Nisshi's broker running on top of a storage engine that the caller supplies
+2026-12-16T15:26:04.878742Z,linkxtr-biopage,0.1.0,0,0,https://github.com/Linkxtr/linkxtr-biopage,"Headless branded Link-in-Bio pages with short links, QR codes, retargeting pixels & funnel analytics for Rust & laravel-rust"
+2026-12-16T15:27:36.862991Z,proxy-import-core,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,"Importer registry, detection and dispatch"
+2026-12-16T15:27:43.739968Z,proxy-import-share-link,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Share-link URI parser importer
+2026-12-16T15:27:51.021088Z,proxy-import-structured,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,"Structured sing-box, Xray and SIP008 JSON importers"
+2026-12-16T15:27:51.863695Z,shipfile-core,0.1.0,0,0,https://github.com/jainprateek0603/shipfile,"Spec types, parsing, validation, environment overlay and the resolved Model for Shipfile. Internal crate of the shipfile CLI; no stability guarantees."
+2026-12-16T15:27:53.326372Z,shipfile-plugin,0.1.0,0,0,https://github.com/jainprateek0603/shipfile,Plugin protocol types for Shipfile generator plugins.
+2026-12-16T15:27:56.007715Z,shipfile-cfn,0.1.0,0,0,https://github.com/jainprateek0603/shipfile,Typed CloudFormation resources and intrinsic functions for Shipfile. Internal crate of the shipfile CLI; no stability guarantees.
+2026-12-16T15:27:57.048297Z,proxy-import-mihomo,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Mihomo and Clash YAML importer
+2026-12-16T15:27:57.130402Z,shipfile-local,0.1.0,0,0,https://github.com/jainprateek0603/shipfile,Local Docker Compose runtime for Shipfile. Internal crate of the shipfile CLI; no stability guarantees.
+2026-12-16T15:27:59.973159Z,shipfile-aws,0.1.0,0,0,https://github.com/jainprateek0603/shipfile,"AWS runtime for Shipfile: bootstrap, change-set plans and apply. Internal crate of the shipfile CLI; no stability guarantees."
+2026-12-16T15:28:01.341466Z,shipfile-gen,0.1.0,0,0,https://github.com/jainprateek0603/shipfile,Generator trait and built-in file generators for Shipfile. Internal crate of the shipfile CLI; no stability guarantees.
+2026-12-16T15:28:02.798519Z,proxy-import-openvpn,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,OpenVPN client profile importer
+2026-12-16T15:28:51.054357Z,terraphim_tinyclaw,3.0.0,0,0,https://git.terraphim.cloud/terraphim/terraphim-tinyclaw,"Multi-channel AI assistant for Terraphim - Telegram, Discord, and CLI"
+2026-12-16T15:28:58.140423Z,nyawit-editor-gpui,0.1.0,0,0,https://github.com/nyawit-dev/nyawit-editor-components,Render GPUI native untuk katalog komponen + editor nyawit-editor
+2026-12-16T15:29:57.839863Z,bald-elf-replace-complete,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T15:30:02.415316Z,parallax-background-location,0.10.0,0,0,https://github.com/xuckless/parallax,Follow the person when the app is closed: iPhone's background location and an Android foreground service. Google reviews every app that has it.
+2026-12-16T15:30:36.769538Z,sysprint,4.8.5,0,0,https://github.com/MBKCHEL/SysPrint,A fast and lightweight ASCII system information fetch tool.
+2026-12-16T15:31:39.336903Z,reforge-pg-relpath,0.1.0,0,0,,"Parse and format PostgreSQL 17 relation file paths, including tablespaces, temporary files, forks and segments, without a server."
+2026-12-16T15:31:53.842098Z,rightsizer-slurm,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Slurm adapter for rightsizer: sbatch parsing, #SBATCH text edits, option tables, HMAC tokens, sacct importer, sbatch wrapper."
+2026-12-16T15:32:24.407178Z,systemc-sys,0.2.0,0,0,https://github.com/akkaze/systemc-sys,底层 Rust FFI 绑定：Accellera SystemC C++ 仿真内核（信号、模块、时钟、事件、VCD 追踪、TLM-2.0）
+2026-12-16T15:33:17.788465Z,systemc-rs,0.2.0,0,0,https://github.com/akkaze/systemc-rs,安全的 SystemC 高层封装：模块、信号、时钟、事件、VCD 追踪、TLM-2.0 与仿真控制
+2026-12-16T15:33:29.538841Z,laravel-testing-macros,0.1.0,0,0,https://github.com/jfatr/laravel-testing-rs,Test attribute for laravel-testing-rs
+2026-12-16T15:37:38.598163Z,crawlora-stockx,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-stockx,"Async Rust client for Crawlora's hosted StockX API. Access product search, details, brands, categories, and releases. Requires a Crawlora API key."
+2026-12-16T15:39:58.768092Z,bald-elf-replace-imports-kept,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T15:41:37.597048Z,frm-rs,0.1.1,0,0,https://github.com/f-toolbox/frm,"Fast, safe multi-threaded file remover for Linux"
+2026-12-16T15:41:54.615837Z,laravel-testing-rs,0.1.1,0,0,https://github.com/jfatr/laravel-testing-rs,"Laravel test sessions, Pest migration and a Cargo test runner for PHP and Rust"
+2026-12-16T15:43:53.076761Z,rightsizer-cli,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"rsz: the rightsizer CLI, daemon (plugin protocol server) and plugin discovery."
+2026-12-16T15:46:09.489149Z,reforge-pg-prng,0.1.0,0,0,,Replay PostgreSQL 17 setseed() and uniform random() sequences for doubles and bounded integers without running a database.
+2026-12-16T15:46:10.480555Z,bevel-schemes,0.1.7,0,0,https://github.com/julien-langlois/bevel,"Well-known colour schemes (Tokyo Night, Catppuccin, Nord, Dracula, Gruvbox, Rosé Pine, One Dark, Solarized) as their published base16 palettes: data only, no dependency."
+2026-12-16T15:50:00.772023Z,bald-layout-assign-sections,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T15:51:14.576884Z,irondocuments,2.0.0,0,0,https://github.com/nervosys/IronDocuments,"Read, edit and convert PDF, Word, Excel, PowerPoint, OpenDocument, EPUB, HTML and Markdown for AI agents, as a library, CLI, MCP server or WASM"
+2026-12-16T15:52:21.349008Z,crawlora-yelp,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-yelp,"Async Rust client for Crawlora's hosted Yelp API. Access local business search, business details, reviews, menus, photos, and geocoding. Requires a Crawlora API key."
+2026-12-16T15:54:25.768836Z,tower-session-dbsc,0.1.0,0,0,https://github.com/bizkit-io/tower-session-dbsc,Server side of Device Bound Session Credentials as a tower middleware
+2026-12-16T15:56:50.615717Z,chromatic-hardware,0.4.0,0,0,https://github.com/ChromaticStudios/Chromatic-Hardware-Library,CHL (Chromatic Hardware Library) — pure-Rust hardware monitoring library for Windows 10/11 and Linux
+2026-12-16T15:57:01.762728Z,imcp2-session-api,0.0.1,0,0,https://github.com/dfinity/imcp2,"Candid types, constants and shared rules for the imcp2 session canister, the store imcp2 backends use to share OAuth and Internet Identity sessions."
+2026-12-16T15:57:31.559767Z,magic-mapper-core,0.1.0,0,0,https://github.com/afonsojramos/magic-mapper-webos,Parse LG Magic Remote mappings and route button events without device access
+2026-12-16T15:57:49.277793Z,magic-mapper-webos,0.1.0,0,0,https://github.com/afonsojramos/magic-mapper-webos,Read LG Magic Remote input and execute mapped actions on rooted webOS TVs
+2026-12-16T15:58:08.22572Z,oxitrace-analytics,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,Job analytics sinks for the oxitrace autorouter
+2026-12-16T15:58:09.499194Z,oxitrace-geometry,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,Integer geometry primitives of the oxitrace autorouter
+2026-12-16T15:58:10.64085Z,oxitrace-protocol,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,Daemon protocol and transport of the oxitrace autorouter
+2026-12-16T15:58:13.975087Z,oxitrace-board,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,"Board model, search trees and design rule checks of the oxitrace autorouter"
+2026-12-16T15:58:16.593303Z,oxitrace-viewer,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,Live routing viewer of the oxitrace autorouter
+2026-12-16T16:00:06.408414Z,bald-link-lto-select,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T16:01:39.795199Z,reforge-pg-size,0.1.0,0,0,,Format signed byte counts and parse size strings with PostgreSQL 17's pg_size_pretty(bigint) and pg_size_bytes(text) rules.
+2026-12-16T16:03:37.053187Z,oxitrace-io,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,"Specctra DSN, SES and KiCad readers and writers for oxitrace"
+2026-12-16T16:07:19.809059Z,crawlora-courtyard,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-courtyard,"Async Rust client for Crawlora's hosted Courtyard API. Access collectible marketplace listings, offers, recent sales, vault activity, and price guides. Requires a Crawlora API key."
+2026-12-16T16:08:12.160233Z,formepress-ps,0.1.0,0,0,https://github.com/google/formepress,"Memory-safe PostScript stream cursors, print-container unwrapping, DSC 3.0 parsing, and interpreter foundations"
+2026-12-16T16:08:13.91141Z,formepress-ps2pdf,0.1.0,0,0,https://github.com/google/formepress,"Memory-safe PostScript-to-PDF container inspection, page geometry resolution, and distillation"
+2026-12-16T16:10:00.65324Z,bald-link-lto-summaries,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T16:10:52.645723Z,evbunpack-cli,0.0.4,0,0,https://github.com/vrdons/evbunpack-rs,Command-line binary for evbunpack-rs (Enigma Virtual Box unpacker)
+2026-12-16T16:12:43.320828Z,vied,0.1.0,0,0,https://github.com/rmcnew/vied,A text editor
+2026-12-16T16:13:18.317279Z,rtci-record,1.1.0,0,0,https://github.com/Brainwires/rtci,Server-side A/V synchronized WebM/Matroska and fMP4 muxed recorder with keyframe-aligned segmentation for WebRTC
+2026-12-16T16:13:25.955425Z,rtci-turn-ebpf,1.1.0,0,0,https://github.com/Brainwires/rtci,Linux eBPF XDP and TC kernel fast-path offload for rtci-turn ChannelData relaying
+2026-12-16T16:13:36.185713Z,exponentialcms-client,0.0.1,0,0,https://github.com/se7enxweb/exponentialcms-client-rust,"Client of the Exponential CMS content REST API, generated from the kernel's headless contract (OpenAPI 3.1)"
+2026-12-16T16:14:16.900892Z,oxitrace-router,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,"Autorouter, optimizer and fanout engine of oxitrace"
+2026-12-16T16:14:24.264825Z,reforge-pg-snapshot,0.1.0,0,0,,Read PostgreSQL 17 pg_snapshot text and binary values and check top-level transaction visibility offline.
+2026-12-16T16:15:05.923336Z,rtci-ingest,1.1.0,0,0,https://github.com/Brainwires/rtci,"Pure-Rust sans-I/O RTSP, RTMP, and SRT/MPEG-TS ingest bridge producing WebRTC RTP packets without transcoding"
+2026-12-16T16:16:38.065114Z,mettr,0.1.0,0,0,https://github.com/mettrhq/mettr-rust,"Sends a Rust app's events, errors, payments and subscriptions to mettr, live analytics for websites and SaaS products."
+2026-12-16T16:18:06.10761Z,imgen-cli,0.6.0,0,0,https://github.com/casoon/imgen,"CLI tool to generate images via Replicate, Gemini or Higgsfield"
