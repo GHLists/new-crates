@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T22:18:55.907271Z,mc6801-core,0.2.0,0,0,https://github.com/oxide68/mc6801-core,Motorola 6800/6801/6802/6803/6808 CPU emulator core
+2026-12-16T22:19:56.774489Z,onrush-channels,0.63.1,0,0,https://github.com/onrush-rs/onrush,"rush Channels — a thin JSON-over-WebSocket layer on top of onrush-pubsub, for SPA/mobile/non-browser clients that don't want LiveView's server-rendered HTML."
+2026-12-16T22:19:58.455776Z,bald-layout-relr-plan,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T22:21:20.00465Z,crawlora-wta,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-wta,"Async Rust client for Crawlora's hosted WTA API. Access tennis rankings, tournament schedules and draws, match statistics, and player records. Requires a Crawlora API key."
+2026-12-16T22:23:16.144748Z,mpblaze-base,1.0.0,0,0,https://github.com/aliaksandr-master/mpblazebase,Embedded columnar storage with durable append-only partitions
+2026-12-16T22:24:37.257142Z,jethro,0.2.0,0,0,https://github.com/zhamann/jethro,"Run Claude Code and Codex agents on a schedule on your own computer, sandboxed and reviewed."
+2026-12-16T22:24:39.111156Z,beka,0.4.0,0,0,https://github.com/zhamann/beka,A personal finance command line for AI agents that keeps a household's records in one local SQLite file.
+2026-12-16T22:24:42.40766Z,yehi,0.1.0,0,0,https://github.com/zhamann/yehi,"Fast GPU video rendering from a JSON spec, built for AI agents"
+2026-12-16T22:27:35.060574Z,no-mistakes-dynamodb-engine,0.110.0,0,0,https://github.com/jongleberry/no-mistakes,Static DynamoDB SDK analysis and runtime access budget checking for no-mistakes
+2026-12-16T22:27:36.850792Z,reforge-pg-text-array,0.1.0,0,0,,"Parse and format PostgreSQL text[] fields offline while preserving multidimensional bounds, escapes and SQL nulls."
+2026-12-16T22:27:37.280072Z,no-mistakes-playwright,0.110.0,0,0,https://github.com/jongleberry/no-mistakes,Playwright and Next.js static analyzers and rules for no-mistakes
+2026-12-16T22:27:41.403855Z,tf-manifest,0.0.1,0,0,https://github.com/TreasureFace/treasure-face,Standalone canonical bencode and hybrid BEP-52 manifest primitives.
+2026-12-16T22:28:53.3713Z,tface,0.0.1,0,0,https://github.com/TreasureFace/treasure-face,"TreasureFace CLI for packing, GGUF verification, and parity checks."
+2026-12-16T22:30:04.312356Z,onrush-i18n,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Internationalization for onrush, built on Project Fluent — runtime-loaded .ftl catalogs, locale negotiation, and an axum extractor."
+2026-12-16T22:30:05.806835Z,bald-macho-incr-imports,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T22:36:19.934331Z,crawlora-goodreads,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-goodreads,"Async Rust client for Crawlora's hosted Goodreads API. Access book search, editions, reviews, authors, genres, and curated lists. Requires a Crawlora API key."
+2026-12-16T22:39:58.302786Z,bald-macho-incr-linkedit,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T22:40:11.64747Z,onrush-jobs,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Database-backed background jobs for onrush — Oban-shaped queues, workers, retries, scheduling, and a test harness, on the app's existing database."
+2026-12-16T22:40:49.675144Z,laboro,0.3.0,0,0,https://github.com/kunzaatko/laboro,"Zotero research workflows over MCP, with a semantic index of your library's PDFs"
+2026-12-16T22:48:11.064014Z,reforge-sqlite-rtree-node,0.1.0,0,0,,"Inspect a SQLite R*Tree shadow-table node in place to read tree depth, cell IDs and integer or floating-point bounds."
+2026-12-16T22:48:34.9791Z,fluxen-core,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/motionforge,Internal semantic data model and timeline primitives for Fluxen.
+2026-12-16T22:48:57.026431Z,fluxen-exr-sys,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/motionforge,Internal OpenEXR C++ bridge for Fluxen.
+2026-12-16T22:49:01.517894Z,fluxen-metal-sys,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/motionforge,C ABI bridge to Apple's Metal framework for Fluxen.
+2026-12-16T22:49:06.646542Z,fluxen-science,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/motionforge,Backend-neutral scientific imaging and segmentation primitives for Fluxen.
+2026-12-16T22:49:11.138329Z,fluxen-gpu,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/motionforge,Backend-agnostic GPU abstraction implemented by every Fluxen backend.
+2026-12-16T22:49:58.346851Z,bald-macho-incr-next,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T22:50:18.926484Z,onrush-json,0.63.1,0,0,https://github.com/onrush-rs/onrush,JSON:CRUD API endpoints generated from any rush Resource — an opt-in rush extension crate.
+2026-12-16T22:51:04.585224Z,no-mistakes-rules-testing,0.110.0,0,0,https://github.com/jongleberry/no-mistakes,"Test-framework, Vitest, and coverage rule evaluators for no-mistakes"
+2026-12-16T22:51:14.337126Z,autumn-plugin-mqtt,0.1.0,0,0,https://github.com/madmax983/autumn-plugin-mqtt,"Autumn plugin: an MQTT v5 client — publish, subscribe, and route messages into background handlers."
+2026-12-16T22:51:24.630819Z,crawlora-substack,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-substack,"Async Rust client for Crawlora's hosted Substack API. Access public publications, posts, author profiles, notes, and category leaderboards. Requires a Crawlora API key."
+2026-12-16T22:52:59.492892Z,autumn-plugin-nats,0.1.0,0,0,https://github.com/madmax983/autumn-plugin-nats,"Autumn plugin: NATS messaging (pub/sub, request/reply, JetStream) for Autumn apps."
+2026-12-16T22:56:43.743771Z,uov-signatures,0.9.0,0,0,https://github.com/jedisct1/rust-uov,"UOV (Unbalanced Oil and Vinegar) post-quantum signatures, with NEON, AVX2 and GFNI acceleration"
+2026-12-16T22:59:07.979184Z,fluxen-algorithms,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,Backend-neutral image algorithms and shader assets for Fluxen.
+2026-12-16T22:59:58.354892Z,bald-output,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T23:00:26.384789Z,onrush-live,0.63.1,0,0,https://github.com/onrush-rs/onrush,"rush Live — server-rendered, WebSocket-driven reactive views (a LiveView for Rust)."
+2026-12-16T23:04:57.065422Z,parse_estada_backend_url_txt,1.0.0,0,0,https://gitlab.com/dns2utf8/parse_estada_backend_url_txt,parse backend_url.txt files for hosted environments by estada.ch
+2026-12-16T23:06:21.888004Z,crawlora-justwatch,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-justwatch,"Async Rust client for Crawlora's hosted JustWatch API. Access streaming availability, title discovery, episodes, country-specific offers, and providers. Requires a Crawlora API key."
+2026-12-16T23:07:45.068641Z,reforge-pg-copy-text,0.1.0,0,0,,"Decode and encode PostgreSQL COPY text rows offline with configurable delimiters, backslash escapes and distinct SQL nulls."
+2026-12-16T23:08:56.560019Z,fluxen-wgpu,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,"GPU rendering backend for Fluxen, built on wgpu."
+2026-12-16T23:09:58.53282Z,workbay,0.1.0,0,0,https://github.com/mujudev/workbay,Scaffold and manage multi-repo workspaces for you and your coding agents
+2026-12-16T23:09:59.026208Z,bald-output-rel-plan,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T23:10:33.974512Z,onrush-mcp,0.63.1,0,0,https://github.com/onrush-rs/onrush,"The MCP (Model Context Protocol) core for onrush: JSON-RPC + protocol types, the Mcp server builder, Streamable HTTP transport, and pluggable OAuth."
+2026-12-16T23:11:16.705002Z,rdf-turtle-codec,0.0.1,0,0,https://github.com/legra-ai/rdf-turtle-codec,Streaming Turtle and TriG codec
+2026-12-16T23:11:25.291089Z,owl-functional-codec,0.0.1,0,0,https://github.com/legra-ai/owl-functional-codec,Streaming OWL 2 Functional-Style Syntax codec
+2026-12-16T23:11:36.201706Z,owl-xml-codec,0.0.1,0,0,https://github.com/legra-ai/owl-xml-codec,Streaming OWL 2 XML codec
+2026-12-16T23:11:39.958882Z,rdf-xml-codec,0.0.1,0,0,https://github.com/legra-ai/rdf-xml-codec,Streaming RDF/XML codec
+2026-12-16T23:11:42.576326Z,owl-manchester-codec,0.0.1,0,0,https://github.com/legra-ai/owl-manchester-codec,OWL 2 Manchester Syntax codec
+2026-12-16T23:11:43.661152Z,terminal-engine-remote,0.1.3,0,0,https://github.com/reyamira/terminal-engine,Peer-authenticated remote PTYs and reconnectable terminal replicas over Iroh
+2026-12-16T23:13:35.263499Z,servo-agent-sdk,0.1.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness plugin development kit
+2026-12-16T23:13:54.826318Z,servo-agent-core,0.1.0,0,0,https://github.com/brandonburrus/servo,"Servo agent harness agentic loop, sessions, command runtime, and built-in provider and executor"
+2026-12-16T23:13:59.420352Z,laravel-rust-activity-log,0.1.0,0,0,https://github.com/safal123/laravel-rust-activity-log,"An activity log for Laravel for Rust: record who created, changed, or deleted which record, and log your own events."
+2026-12-16T23:14:06.502515Z,servo-agent-tui,0.1.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness interactive terminal UI built-in plugin
+2026-12-16T23:14:24.077631Z,servo-agent,0.1.0,0,0,https://github.com/brandonburrus/servo,"Agentic AI harness designed for simplicity, transparency, and extensibility"
+2026-12-16T23:15:11.001664Z,axvora-age,0.13.0,0,0,https://github.com/axvora-rs/crypto,"A simple, secure, and modern encryption library."
+2026-12-16T23:15:47.482595Z,owl-profile-validator,0.0.2,0,0,https://github.com/legra-ai/owl-profile-validator,Structural OWL 2 profile violation diagnostics
+2026-12-16T23:16:38.765827Z,bufinput-pattern-core,0.1.0,0,0,https://github.com/ASUKA-LANGLEY-SOHRYU/bufinput,Shared byte-pattern compiler for bufinput
+2026-12-16T23:17:07.265227Z,bufinput-macros,0.1.0,0,0,https://github.com/ASUKA-LANGLEY-SOHRYU/bufinput,Procedural macros for bufinput
+2026-12-16T23:17:48.900459Z,ragpipe,0.5.0,0,0,https://github.com/mfcastellani/ragpipe,Streaming-first RAG pipelines in Rust
+2026-12-16T23:19:58.300107Z,bald-pe-gnu-symbols,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
