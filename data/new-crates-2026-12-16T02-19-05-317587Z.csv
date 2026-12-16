@@ -1,0 +1,32 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T01:20:54.146893Z,reforge-col,0.1.0,0,0,,Reorder reverse and half-line feeds in ASCII manual pages and optionally flatten backspace overstrikes using FreeBSD col rules.
+2026-12-16T01:24:36.419541Z,bald-pe-incr-export-state,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-16T01:27:15.809304Z,oxssh-ssh2,0.1.0,0,0,https://github.com/sirati/oxssh,"Post-quantum SSHv2 transport, SFTP, and helperless UDP-over-TCP proxy jump support for OxSSH"
+2026-12-16T01:34:09.559595Z,reforge-colrm,0.1.0,0,0,,"Remove a range of display columns from fixed-width text using FreeBSD colrm rules for tabs, backspaces and wide characters."
+2026-12-16T01:35:28.246267Z,werkright-core,0.1.0,0,0,https://github.com/werkright/werkright-sync,"Job listing and source registry types shared by the werkright crawler and API, the ingest contract"
+2026-12-16T01:37:45.021731Z,oxssh-ssh3,0.1.0,0,0,https://github.com/sirati/oxssh,HTTP/3-based SSH3 protocol client and server implementation for OxSSH
+2026-12-16T01:37:56.527808Z,iced_nostd_futures,0.2.0,0,0,https://github.com/andersondanilo/iced-nostd,Subscriptions and stream helpers for iced without an executor (no_std fork for embedded targets)
+2026-12-16T01:42:16.417366Z,ytcut,0.5.0,0,0,https://github.com/khoryz666/ytcut,Terminal music player that downloads songs from YouTube and keeps the part you want
+2026-12-16T01:42:53.760272Z,planeter-store-sqlite,0.13.0,0,0,https://github.com/prikk-vcs/planeter,"planeter's SQLite storage engine: every statement, schema step and pragma behind the store and account interfaces; the one crate that names the SQLite driver (RFC 016)."
+2026-12-16T01:45:10.740917Z,console-formats,0.1.0,0,0,https://github.com/mlm-games/console-formats,"Readers for console game formats, organised by platform (gc = GameCube first)"
+2026-12-16T01:47:01.92776Z,rutis-link-e2b,0.1.0,0,0,https://github.com/arcships/rutis-network,Rutis link plugin for E2B-compatible sandboxes over envd stdio streams
+2026-12-16T01:48:30.86865Z,oxssh-transport,0.1.0,0,0,https://github.com/sirati/oxssh,"Unified QuicOxSSH, SSH3, SSHv2, QMUX, and heterogeneous ProxyJump transport engine for OxSSH"
+2026-12-16T01:49:44.72344Z,reforge-reshape,0.1.0,0,0,,"Reshape, transpose and align text fields into fixed or automatically sized tables using FreeBSD rs rules."
+2026-12-16T01:52:58.369581Z,rvoip-testkit,0.5.11,0,0,https://github.com/eisenzopf/rvoip,"Reusable fakes and conformance suites for testing rvoip adapters, media streams and stores"
+2026-12-16T01:53:43.059627Z,placewise-pack,0.2.0,0,0,https://github.com/amolvenkataraman/placewise,placewise packs: reading the pack format through a byte source (no filesystem)
+2026-12-16T01:53:47.21325Z,placewise-engine,0.2.0,0,0,https://github.com/amolvenkataraman/placewise,placewise reverse geocoding: point to place
+2026-12-16T01:53:51.727701Z,placewise-search,0.2.0,0,0,https://github.com/amolvenkataraman/placewise,placewise forward search: name to place
+2026-12-16T01:53:56.012624Z,placewise-store,0.2.0,0,0,https://github.com/amolvenkataraman/placewise,"placewise pack store: verifying and installing packs, with no network code"
+2026-12-16T01:54:25.527479Z,systemctl-ui-core,0.1.0,0,0,https://github.com/rgwood/systemctl-tui,Internal library for systemctl-tui and systemctl-gui. Not a general-purpose systemd wrapper; no API stability guarantees.
+2026-12-16T01:54:32.716715Z,sitinumariah-laravel,0.1.0,0,0,https://github.com/sarvamel/sitinumariah-laravel-rust,Indonesian cardinal number spelling (numariah) for Laravel for Rust: signed integers and finite decimals as words.
+2026-12-16T01:55:02.291757Z,betteroffice-ooxml-pdf,0.7.0,0,0,https://github.com/openooxml/betteroffice,Format-neutral PDF page model and writer API for BetterOffice engines.
+2026-12-16T01:57:47.730824Z,metascrub-text,2.0.0,0,0,https://github.com/joaopedro17/metascrub,The wording of the metascrub command's reports. Internal: its API may change in any release; use the `metascrub` command.
+2026-12-16T01:59:28.504362Z,oxsshd,0.1.0,0,0,https://github.com/sirati/oxssh,"Drop-in SSH server daemon speaking SSHv2, SSH3, and QuicOxSSH with zero-drop restarts and UDP forwarding"
+2026-12-16T02:00:34.394668Z,agent-mobile,0.0.0,0,0,,CLI that lets AI agents drive iOS and Android apps
+2026-12-16T02:00:41.254717Z,pasu-core,0.3.0,0,0,https://github.com/CharmingGroot/pasu,"Guard contracts for AI agents: rule engine, approval, audit and content inspection traits"
+2026-12-16T02:00:42.3896Z,pasu-pii-kr,0.3.0,0,0,https://github.com/CharmingGroot/pasu,한국 개인식별정보(PII)를 탐지해 차단 판정을 내리는 경량 필터. 규칙은 YAML로 관리한다.
+2026-12-16T02:00:44.544497Z,pasu-audit,0.3.0,0,0,https://github.com/CharmingGroot/pasu,"Audit sinks for pasu: JSON Lines, in-memory records and optional OpenTelemetry export"
+2026-12-16T02:00:45.666008Z,pasu-rules,0.3.0,0,0,https://github.com/CharmingGroot/pasu,"YAML rule engine for pasu: first match wins, unmatched events are denied"
+2026-12-16T02:00:46.280474Z,pasu-ui,0.3.0,0,0,https://github.com/CharmingGroot/pasu,Web console for pasu: approve or deny held agent actions and review audit records
+2026-12-16T02:10:16.719735Z,reforge-lam,0.1.0,0,0,,"Join unequal text streams side by side with per-column delimiters, prefixes and byte widths using FreeBSD lam rules."
+2026-12-16T02:16:03.164976Z,daf-agents,0.1.0,0,0,https://github.com/Metis-Avionics/theDAF,"Agentic tool layer over the DAF data-access contract, on rig"

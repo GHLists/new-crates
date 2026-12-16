@@ -8,65 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 01:18 UTC
+## Latest list — 2026-12-16 02:19 UTC
 
-New crates published between 2026-12-16 00:20 UTC and 2026-12-16 01:18 UTC.
+New crates published between 2026-12-16 01:18 UTC and 2026-12-16 02:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T01-18-53-121524Z.csv)
+[Full CSV](data/new-crates-2026-12-16T02-19-05-317587Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 00:24:03 | [oxssh-flaky](https://crates.io/crates/oxssh-flaky) | 0.1.0 | 0 | Adaptive packet-loss detection and redundant UDP/QUIC transmission for flaky li… |
-| 2026-12-16 00:26:05 | [guiraffe-gpui-macros](https://crates.io/crates/guiraffe-gpui-macros) | 0.1.0 | 0 | gpui_macros: GPUI with gpui-fast rendering and layout optimizations. GUIraffe f… |
-| 2026-12-16 00:26:09 | [guiraffe-taffy](https://crates.io/crates/guiraffe-taffy) | 0.1.0 | 0 | A flexible UI layout library. GUIraffe fork of taffy 0.15.1. |
-| 2026-12-16 00:26:13 | [teburu-cli](https://crates.io/crates/teburu-cli) | 0.1.0 | 0 | Command-line interface for the Teburu workbook runtime. |
-| 2026-12-16 00:27:13 | [guiraffe-gpui-core](https://crates.io/crates/guiraffe-gpui-core) | 0.1.0 | 0 | gpui: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of… |
-| 2026-12-16 00:28:04 | [guiraffe-gpui-wgpu](https://crates.io/crates/guiraffe-gpui-wgpu) | 0.1.0 | 0 | gpui_wgpu: GPUI with gpui-fast rendering and layout optimizations. GUIraffe for… |
-| 2026-12-16 00:29:17 | [guiraffe-gpui-linux](https://crates.io/crates/guiraffe-gpui-linux) | 0.1.0 | 0 | gpui_linux: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fo… |
-| 2026-12-16 00:30:32 | [liannu-mapper](https://crates.io/crates/liannu-mapper) | 2.1.0 | 0 | MyBatis mapper XML static extraction for liannu: statements → skeletons → kerne… |
-| 2026-12-16 00:31:58 | [liannu-lsp](https://crates.io/crates/liannu-lsp) | 2.1.0 | 0 | liannu language server: pure protocol core + thin stdio transport (LSP 3.17) |
-| 2026-12-16 00:32:15 | [rucoal](https://crates.io/crates/rucoal) | 0.0.1 | 0 | Collision detection and distance computation library |
-| 2026-12-16 00:32:20 | [ai2pc-core](https://crates.io/crates/ai2pc-core) | 1.0.0 | 0 | Core geometry, visual state inference, perceptual hashing, and color primitives… |
-| 2026-12-16 00:33:04 | [ai2pc-protocol](https://crates.io/crates/ai2pc-protocol) | 1.0.0 | 0 | Canonical AI2PC/3.0 binary/JSON wire codec and generational scene-graph diff en… |
-| 2026-12-16 00:33:55 | [reforge-nsap](https://crates.io/crates/reforge-nsap) | 0.1.0 | 0 | Convert DNS NSAP records between raw bytes and FreeBSD resolver text with check… |
-| 2026-12-16 00:34:26 | [oxssh-multipath](https://crates.io/crates/oxssh-multipath) | 0.1.0 | 0 | Dual-stack IPv4+IPv6 racing, multi-target alias expansion, shared handshake gro… |
-| 2026-12-16 00:34:28 | [guiraffe-gpui-apple](https://crates.io/crates/guiraffe-gpui-apple) | 0.1.0 | 0 | gpui_apple: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fo… |
-| 2026-12-16 00:36:13 | [teburu-wasm](https://crates.io/crates/teburu-wasm) | 0.1.0 | 0 | WebAssembly and TypeScript facade for the Teburu runtime. |
-| 2026-12-16 00:36:33 | [git-reckon](https://crates.io/crates/git-reckon) | 0.1.0 | 0 | Commit and changed-line statistics across many Git repositories, by month or an… |
-| 2026-12-16 00:40:51 | [rowframe](https://crates.io/crates/rowframe) | 0.1.0 | 0 | Low-level PostgreSQL queries with borrowed rows and reusable result buffers |
-| 2026-12-16 00:40:54 | [schema_conform](https://crates.io/crates/schema_conform) | 0.1.0 | 0 | Declarative SQL schema migrations for PostgreSQL, SQLite, and MariaDB |
-| 2026-12-16 00:40:57 | [rowframe_query_macros](https://crates.io/crates/rowframe_query_macros) | 0.1.0 | 0 | Compile-time SQL projections and row decoders for rowframe_query |
-| 2026-12-16 00:40:59 | [rowframe_query](https://crates.io/crates/rowframe_query) | 0.1.0 | 0 | Schema-checked async queries and derived row decoders for rowframe |
-| 2026-12-16 00:43:53 | [httrack-sys](https://crates.io/crates/httrack-sys) | 3.50.5 | 0 | Rust bindings for libhttrack. |
-| 2026-12-16 00:44:53 | [oxssh-mux](https://crates.io/crates/oxssh-mux) | 0.1.0 | 0 | OpenSSH ControlMaster local socket multiplexing for OxSSH |
-| 2026-12-16 00:45:17 | [tinyasr](https://crates.io/crates/tinyasr) | 0.1.0 | 0 | tinyasr is a lightweight speech recognition library and collection of quantized… |
-| 2026-12-16 00:45:49 | [sshpod-agent](https://crates.io/crates/sshpod-agent) | 0.1.0 | 0 | Optional workspace agent for sshpod (observability, Herdr integration, and embe… |
-| 2026-12-16 00:48:14 | [owl-rdf-mapping](https://crates.io/crates/owl-rdf-mapping) | 0.0.1 | 0 | OWL 2 structural axioms and RDF graph mapping |
-| 2026-12-16 00:48:58 | [laravel-rust-debug-bar](https://crates.io/crates/laravel-rust-debug-bar) | 0.1.2 | 0 | A debugbar for Laravel for Rust: queries, cache, timeline, logs, and more for e… |
-| 2026-12-16 00:49:35 | [lipan-pty](https://crates.io/crates/lipan-pty) | 0.1.0 | 0 | Unix pseudoterminals with owned descriptors, resize and child lifecycle control |
-| 2026-12-16 00:50:00 | [lipan-syntax](https://crates.io/crates/lipan-syntax) | 0.1.0 | 0 | Streaming, incremental syntax highlighting for editors, terminals, and Markdown |
-| 2026-12-16 00:50:59 | [ferrotwin](https://crates.io/crates/ferrotwin) | 0.0.0 | 0 | Native Android and iOS apps from Rust: one screen definition, generated Jetpack… |
-| 2026-12-16 00:51:29 | [stubbing](https://crates.io/crates/stubbing) | 0.1.0 | 0 | Place generated machine code into memory: executable arenas, live code patching… |
-| 2026-12-16 00:51:33 | [reforge-sourceid](https://crates.io/crates/reforge-sourceid) | 0.1.0 | 0 | Find embedded SCCS, RCS and Subversion version strings in source or binary data… |
-| 2026-12-16 00:51:43 | [native](https://crates.io/crates/native) | 0.1.0 | 0 | Call native library functions with signatures chosen at runtime, like Python's… |
-| 2026-12-16 00:52:06 | [guiraffe-gpui-macos](https://crates.io/crates/guiraffe-gpui-macos) | 0.1.0 | 0 | gpui_macos: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fo… |
-| 2026-12-16 00:52:32 | [guiraffe-gpui-windows](https://crates.io/crates/guiraffe-gpui-windows) | 0.1.0 | 0 | gpui_windows: GPUI with gpui-fast rendering and layout optimizations. GUIraffe… |
-| 2026-12-16 00:55:32 | [oxssh-platform](https://crates.io/crates/oxssh-platform) | 0.1.0 | 0 | Cross-platform PTY, TUN/TAP, privilege separation, and OS wrappers for OxSSH |
-| 2026-12-16 00:55:56 | [rusttomo](https://crates.io/crates/rusttomo) | 0.0.1 | 0 | RustTomo: pure-Rust cryo-electron tomography and subtomogram averaging toolkit |
-| 2026-12-16 01:00:29 | [tamperlog-server](https://crates.io/crates/tamperlog-server) | 0.1.0 | 0 | HTTP server for tamperlog: append, read, anchor, verify and export tamper-evide… |
-| 2026-12-16 01:03:07 | [lorebook-core](https://crates.io/crates/lorebook-core) | 0.1.0 | 0 | Project memory for coding agents: a SQLite store of records cut into small piec… |
-| 2026-12-16 01:03:19 | [lorebook](https://crates.io/crates/lorebook) | 0.1.0 | 0 | lb: project memory for coding agents |
-| 2026-12-16 01:03:25 | [guiraffe-gpui-platform](https://crates.io/crates/guiraffe-gpui-platform) | 0.1.0 | 0 | gpui_platform: GPUI with gpui-fast rendering and layout optimizations. GUIraffe… |
-| 2026-12-16 01:03:54 | [reforge-asa](https://crates.io/crates/reforge-asa) | 0.1.0 | 0 | Translate Fortran ASA carriage controls into line breaks, page breaks and overp… |
-| 2026-12-16 01:05:45 | [batonlabs-stun](https://crates.io/crates/batonlabs-stun) | 0.1.0 | 0 | Zero-copy STUN message parsing and encoding (RFC 8489) |
-| 2026-12-16 01:05:47 | [batonlabs-turn](https://crates.io/crates/batonlabs-turn) | 0.1.0 | 0 | TURN protocol types and logic (RFC 8656), built on batonlabs-stun |
-| 2026-12-16 01:05:56 | [oxssh-shell](https://crates.io/crates/oxssh-shell) | 0.1.0 | 0 | Opt-in Bash/Zsh local readline emulation, server-side PTY prober, trusted shell… |
-| 2026-12-16 01:07:16 | [iced_embedded_graphics](https://crates.io/crates/iced_embedded_graphics) | 0.1.0 | 0 | An embedded-graphics renderer for iced-nostd (no_std iced for microcontrollers) |
-| 2026-12-16 01:08:13 | [inlean-numeric](https://crates.io/crates/inlean-numeric) | 0.2.1 | 0 | Big-integer types of other crates as Lean's Nat, Int and BitVec in inlean |
-| 2026-12-16 01:11:46 | [mac48](https://crates.io/crates/mac48) | 0.1.0 | 0 | Parse and format 48-bit MAC addresses (EUI-48). |
-| 2026-12-16 01:14:11 | [guiraffe-mermaid-renderer](https://crates.io/crates/guiraffe-mermaid-renderer) | 0.1.0 | 0 | Fast Mermaid diagram renderer in pure Rust - 23 diagram types, 100-1400x faster… |
-| 2026-12-16 01:14:43 | [gefe](https://crates.io/crates/gefe) | 0.0.0 | 0 | Algorithm and programming on genotype and fenotype (phenotype). |
-| 2026-12-16 01:16:29 | [oxssh-session](https://crates.io/crates/oxssh-session) | 0.1.0 | 0 | Persistent detached PTY session holder and reconnect buffer for OxSSH |
+| 2026-12-16 01:20:54 | [reforge-col](https://crates.io/crates/reforge-col) | 0.1.0 | 0 | Reorder reverse and half-line feeds in ASCII manual pages and optionally flatte… |
+| 2026-12-16 01:24:36 | [bald-pe-incr-export-state](https://crates.io/crates/bald-pe-incr-export-state) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-16 01:27:15 | [oxssh-ssh2](https://crates.io/crates/oxssh-ssh2) | 0.1.0 | 0 | Post-quantum SSHv2 transport, SFTP, and helperless UDP-over-TCP proxy jump supp… |
+| 2026-12-16 01:34:09 | [reforge-colrm](https://crates.io/crates/reforge-colrm) | 0.1.0 | 0 | Remove a range of display columns from fixed-width text using FreeBSD colrm rul… |
+| 2026-12-16 01:35:28 | [werkright-core](https://crates.io/crates/werkright-core) | 0.1.0 | 0 | Job listing and source registry types shared by the werkright crawler and API,… |
+| 2026-12-16 01:37:45 | [oxssh-ssh3](https://crates.io/crates/oxssh-ssh3) | 0.1.0 | 0 | HTTP/3-based SSH3 protocol client and server implementation for OxSSH |
+| 2026-12-16 01:37:56 | [iced_nostd_futures](https://crates.io/crates/iced_nostd_futures) | 0.2.0 | 0 | Subscriptions and stream helpers for iced without an executor (no_std fork for… |
+| 2026-12-16 01:42:16 | [ytcut](https://crates.io/crates/ytcut) | 0.5.0 | 0 | Terminal music player that downloads songs from YouTube and keeps the part you… |
+| 2026-12-16 01:42:53 | [planeter-store-sqlite](https://crates.io/crates/planeter-store-sqlite) | 0.13.0 | 0 | planeter's SQLite storage engine: every statement, schema step and pragma behin… |
+| 2026-12-16 01:45:10 | [console-formats](https://crates.io/crates/console-formats) | 0.1.0 | 0 | Readers for console game formats, organised by platform (gc = GameCube first) |
+| 2026-12-16 01:47:01 | [rutis-link-e2b](https://crates.io/crates/rutis-link-e2b) | 0.1.0 | 0 | Rutis link plugin for E2B-compatible sandboxes over envd stdio streams |
+| 2026-12-16 01:48:30 | [oxssh-transport](https://crates.io/crates/oxssh-transport) | 0.1.0 | 0 | Unified QuicOxSSH, SSH3, SSHv2, QMUX, and heterogeneous ProxyJump transport eng… |
+| 2026-12-16 01:49:44 | [reforge-reshape](https://crates.io/crates/reforge-reshape) | 0.1.0 | 0 | Reshape, transpose and align text fields into fixed or automatically sized tabl… |
+| 2026-12-16 01:52:58 | [rvoip-testkit](https://crates.io/crates/rvoip-testkit) | 0.5.11 | 0 | Reusable fakes and conformance suites for testing rvoip adapters, media streams… |
+| 2026-12-16 01:53:43 | [placewise-pack](https://crates.io/crates/placewise-pack) | 0.2.0 | 0 | placewise packs: reading the pack format through a byte source (no filesystem) |
+| 2026-12-16 01:53:47 | [placewise-engine](https://crates.io/crates/placewise-engine) | 0.2.0 | 0 | placewise reverse geocoding: point to place |
+| 2026-12-16 01:53:51 | [placewise-search](https://crates.io/crates/placewise-search) | 0.2.0 | 0 | placewise forward search: name to place |
+| 2026-12-16 01:53:56 | [placewise-store](https://crates.io/crates/placewise-store) | 0.2.0 | 0 | placewise pack store: verifying and installing packs, with no network code |
+| 2026-12-16 01:54:25 | [systemctl-ui-core](https://crates.io/crates/systemctl-ui-core) | 0.1.0 | 0 | Internal library for systemctl-tui and systemctl-gui. Not a general-purpose sys… |
+| 2026-12-16 01:54:32 | [sitinumariah-laravel](https://crates.io/crates/sitinumariah-laravel) | 0.1.0 | 0 | Indonesian cardinal number spelling (numariah) for Laravel for Rust: signed int… |
+| 2026-12-16 01:55:02 | [betteroffice-ooxml-pdf](https://crates.io/crates/betteroffice-ooxml-pdf) | 0.7.0 | 0 | Format-neutral PDF page model and writer API for BetterOffice engines. |
+| 2026-12-16 01:57:47 | [metascrub-text](https://crates.io/crates/metascrub-text) | 2.0.0 | 0 | The wording of the metascrub command's reports. Internal: its API may change in… |
+| 2026-12-16 01:59:28 | [oxsshd](https://crates.io/crates/oxsshd) | 0.1.0 | 0 | Drop-in SSH server daemon speaking SSHv2, SSH3, and QuicOxSSH with zero-drop re… |
+| 2026-12-16 02:00:34 | [agent-mobile](https://crates.io/crates/agent-mobile) | 0.0.0 | 0 | CLI that lets AI agents drive iOS and Android apps |
+| 2026-12-16 02:00:41 | [pasu-core](https://crates.io/crates/pasu-core) | 0.3.0 | 0 | Guard contracts for AI agents: rule engine, approval, audit and content inspect… |
+| 2026-12-16 02:00:42 | [pasu-pii-kr](https://crates.io/crates/pasu-pii-kr) | 0.3.0 | 0 | 한국 개인식별정보(PII)를 탐지해 차단 판정을 내리는 경량 필터. 규칙은 YAML로 관리한다. |
+| 2026-12-16 02:00:44 | [pasu-audit](https://crates.io/crates/pasu-audit) | 0.3.0 | 0 | Audit sinks for pasu: JSON Lines, in-memory records and optional OpenTelemetry… |
+| 2026-12-16 02:00:45 | [pasu-rules](https://crates.io/crates/pasu-rules) | 0.3.0 | 0 | YAML rule engine for pasu: first match wins, unmatched events are denied |
+| 2026-12-16 02:00:46 | [pasu-ui](https://crates.io/crates/pasu-ui) | 0.3.0 | 0 | Web console for pasu: approve or deny held agent actions and review audit recor… |
+| 2026-12-16 02:10:16 | [reforge-lam](https://crates.io/crates/reforge-lam) | 0.1.0 | 0 | Join unequal text streams side by side with per-column delimiters, prefixes and… |
+| 2026-12-16 02:16:03 | [daf-agents](https://crates.io/crates/daf-agents) | 0.1.0 | 0 | Agentic tool layer over the DAF data-access contract, on rig |
 
 ## Data source
 
