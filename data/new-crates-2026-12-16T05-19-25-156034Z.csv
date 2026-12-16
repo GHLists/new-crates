@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T04:20:51.211181Z,alfars-strat,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Purged walk-forward linear models, causal online experts, signal synthesis, and LightGBM C-API modeling for alfa.rs."
+2026-12-16T04:20:54.850165Z,jepa-od-rs,0.1.0,0,0,https://github.com/kishordgupta/jepa-od-rs,Outlier and anomaly detection with Joint-Embedding Predictive Architectures (JEPA) for time series and tabular data: a port of jepa-od
+2026-12-16T04:22:59.457811Z,esftx,0.1.0,0,0,https://github.com/bg7nzl/esftx,"Embedded System FTx: heapless streaming FT4/FT8 receiver, encoder and callsign hashing"
+2026-12-16T04:23:13.369542Z,xrack-core,0.14.0,0,0,https://github.com/smallsunsun1/xrack,Shared value types and shader interfaces for XRack tools and runtime
+2026-12-16T04:23:13.779767Z,xrack-macros,0.14.0,0,0,https://github.com/smallsunsun1/xrack,Derive typed ECS components and resources for XRack
+2026-12-16T04:23:15.565571Z,xrack-ecs,0.14.0,0,0,https://github.com/smallsunsun1/xrack,"Safe sparse-set entities, queries and simulation schedules for XRack"
+2026-12-16T04:23:19.426083Z,xrack-game,0.14.0,0,0,https://github.com/smallsunsun1/xrack,"XRack ECS integration for scene objects, animation and physics"
+2026-12-16T04:23:35.219356Z,xrackc-bin-aarch64-apple-darwin-tail,0.14.0,0,0,https://github.com/smallsunsun1/xrack,Additional compressed XRack compiler payload for aarch64-apple-darwin
+2026-12-16T04:24:34.897966Z,istmo-clipboard,0.1.1-alpha.12,0,0,https://github.com/SergioRibera/istmo,"Clipboard text for the istmo framework, with sensitive copies kept out of clipboard history, sync and previews, and an optional clear after a timeout."
+2026-12-16T04:28:34.082084Z,source2rust-runtime,0.1.0,0,0,https://github.com/Delfram99/source2rust,Task scheduling and panic boundaries for Source2Rust plugins
+2026-12-16T04:28:34.721894Z,source2rust-sys,0.1.0,0,0,https://github.com/Delfram99/source2rust,Native S2SDK and Steamworks bindings for Source2Rust plugins
+2026-12-16T04:28:36.398728Z,source2rust-sdk,0.1.0,0,0,https://github.com/Delfram99/source2rust,"Shared APIs for Source2Rust. For CS2 plugins, use source2rust-cs2."
+2026-12-16T04:28:38.136519Z,source2rust-cs2,0.1.0,0,0,https://github.com/Delfram99/source2rust,Rust SDK for Counter-Strike 2 server plugins with Source2Rust and Metamod:Source
+2026-12-16T04:28:52.213535Z,reforge-column,0.1.0,0,0,,"Arrange text in tab-aligned grids or ragged tables using FreeBSD column rules, with byte ranges for skipped input."
+2026-12-16T04:29:07.874523Z,variable-api,0.2.0,0,0,,"The /v1 API's views, one model for the REST handlers and the remote MCP tools"
+2026-12-16T04:29:08.492712Z,variable-eval,0.2.0,0,0,,Reference evaluator for Variable v1.1 snapshots (contract C4)
+2026-12-16T04:30:47.266193Z,alfars-warehouse,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,Passive factor and artifact registry with physical research/production isolation and Parquet indexing for alfa.rs.
+2026-12-16T04:31:34.569522Z,eikopixel,0.1.0,0,0,https://github.com/claricle/emf,Eikogram Pixel Model: format-free raster surface and projection traits
+2026-12-16T04:32:09.83106Z,claricle-dib,0.1.0,0,0,https://github.com/claricle/emf,"Claricle Windows DIB model: header zoo, pixel decode mirroring the Ruby ground truth, and serializer"
+2026-12-16T04:32:42.191813Z,nanocode-psh-pattern,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"psh's own Rust-syntax regular expressions: the syntax, matching and errors of the regex crate (ARCH.md ""psh-utils"")"
+2026-12-16T04:33:16.250553Z,nanocode-psh-utils,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"psh's in-process utilities (ARCH.md ""psh-utils"")"
+2026-12-16T04:33:40.384205Z,claricle-emf,0.1.0,0,0,https://github.com/claricle/emf,Claricle EMF (Enhanced Metafile) model: lossless record parsing and a byte-faithful serializer
+2026-12-16T04:33:47.354863Z,nanocode-shell,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The psh shell and its in-process utilities over a host-supplied filesystem, for hosts without an operating system"
+2026-12-16T04:34:08.261455Z,nanocode-workspace-fs,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"A versioned virtual workspace: a manifest of content-addressed files changed all-or-nothing, its stores and the shell filesystem over it"
+2026-12-16T04:34:26.427506Z,variable-client,0.2.0,0,0,,"Blocking client for the Variable platform API: one transport, one credential chain, sessions and OAuth"
+2026-12-16T04:34:46.140611Z,nanocode-gates,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Minimum write set sessions: one owning writer per session over a GateStore, with uncertain-append resolution, fencing, reconciliation of open effects and compaction"
+2026-12-16T04:35:21.830162Z,xrackc-bin-aarch64-unknown-linux-gnu-tail,0.14.0,0,0,https://github.com/smallsunsun1/xrack,Additional compressed XRack compiler payload for aarch64-unknown-linux-gnu
+2026-12-16T04:37:16.966782Z,nanocode-agent-config,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Provider and host interfaces for backend-independent agent assembly
+2026-12-16T04:40:00.788732Z,bitcoin-cortex,0.0.0,0,0,https://github.com/payjoin/cortex,Bitcoin Cortex: a private bitcoin node. Placeholder; the crates are on the way.
+2026-12-16T04:40:50.87636Z,alfars-lab,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Point-in-time quantitative research session, declarative pipeline orchestration, truncation audits, and factor board for alfa.rs."
+2026-12-16T04:43:22.527105Z,variable-ir,0.2.0,0,0,,Serializable intermediate representation of Variable schemas
+2026-12-16T04:44:13.794798Z,reforge-chkder,0.1.0,0,0,,Check a rectangular analytic Jacobian against two function evaluations and get one MINPACK consistency score per residual.
+2026-12-16T04:47:33.168064Z,nanocode-schema,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Portable JSON Schema validation for Nanocode output contracts
+2026-12-16T04:52:01.473582Z,alfars-distributed,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Single-authority distributed factor mining coordinator, worker runtime, lease management, and replayable audit log for alfa.rs."
+2026-12-16T04:54:04.552893Z,variable-analysis,0.2.0,0,0,,"Region analysis, decision procedure, invariant and rule analysis for Variable targeting state"
+2026-12-16T04:56:17.881089Z,twinch,0.0.0,0,0,,"Hello, world."
+2026-12-16T04:57:21.767975Z,anycontext-sdk,0.17.0,0,0,https://github.com/urmzd/anycontext,"Rust SDK for bootstrapping AI-powered CLI tools — config, CLI scaffolding"
+2026-12-16T04:57:31.954284Z,anycontext,0.17.0,0,0,https://github.com/urmzd/anycontext,Universal agent skill and sub-agent manager with TUI
+2026-12-16T04:57:53.003353Z,reforge-fdjac,0.1.0,0,0,,"Estimate dense or banded Jacobians with MINPACK forward differences, grouping independent columns to reduce function evaluations."
+2026-12-16T04:58:05.169807Z,nanocode-board-fold,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The board's pure fold: ops, events, phases, access rules and the submit state machine, with no I/O"
+2026-12-16T05:01:21.997695Z,alfars-server,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,Hardened Axum HTTP/1.1 control-plane server for alfa.rs quantitative research and governance workflows.
+2026-12-16T05:03:19.852597Z,kanonic,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T05:03:46.741206Z,variable-runtime,0.2.0,0,0,,Rust SDK for Variable: type-safe feature flags evaluated locally from signed snapshots
+2026-12-16T05:04:14.974865Z,claricle,0.1.0,0,0,https://github.com/claricle/vectory,The claricle hub: one conversion entry point over the format models and the eikogram super-model
+2026-12-16T05:07:10.570795Z,nanocode-cost-fold,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Cost attribution as a pure fold: model tokens and dollars plus Hand time per step, rolled up by agent, turn, board task and commit"
+2026-12-16T05:07:13.731528Z,pearl-sandbox,0.8.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"Per-OS confinement for the shell: policy, spawning, and native sandbox primitives."
+2026-12-16T05:07:39.011732Z,otf-2d-engine-svg,0.3.0,0,0,https://github.com/Open-Tech-Foundation/2D-Engine,"Writes 2D-Engine scenes as SVG 1.1: paths, strokes, gradients, clips, layers, images and text as outlines. Deterministic and safe output."
+2026-12-16T05:11:09.15942Z,alfars-cli,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Command-line tools for Tushare and AkShare market data ingestion, Parquet Hive migration, config bootstrap, and cluster control in alfa.rs."
+2026-12-16T05:11:54.18521Z,deluac-core,0.5.0,0,0,https://github.com/Jx3Cloud/deluac,"Pure Rust Lua bytecode decoding, encoding, disassembly and static analysis"
+2026-12-16T05:11:55.799776Z,deluac-vm,0.5.0,0,0,https://github.com/Jx3Cloud/deluac,Adapt and load Lua 5.1 bytecode with the bundled mlua runtime
+2026-12-16T05:11:59.55706Z,deluac-decompiler,0.5.0,0,0,https://github.com/Jx3Cloud/deluac,Reconstruct Lua source from 5.1 through 5.5 bytecode
+2026-12-16T05:12:01.927131Z,deluac-cli,0.5.0,0,0,https://github.com/Jx3Cloud/deluac,Disassemble and decompile Lua 5.1 through 5.5 bytecode with round-trip verification
+2026-12-16T05:12:45.504524Z,jits-xslt-tree,1.0.0,0,0,https://github.com/Justinwold88/JITS-XSLT-Solution,"Arena-allocated, memory-safe XML tree and parser boundary for JITS-XSLT-Solution"
+2026-12-16T05:13:03.33732Z,reforge-join,0.1.0,0,0,,"Merge two sorted UTF-8 tables using FreeBSD join rules, preserving the distinction between empty and missing fields."
+2026-12-16T05:13:07.302392Z,variable-state,0.2.0,0,0,,"Versioned environment state and typed change transactions for the Variable platform (pure: no I/O, no clock)"
+2026-12-16T05:13:20.646493Z,jits-xslt-xpath,1.0.0,0,0,https://github.com/Justinwold88/JITS-XSLT-Solution,Memory-safe XPath 1.0 parser and evaluator for JITS-XSLT-Solution
+2026-12-16T05:13:58.170715Z,jits-xslt-core,1.0.0,0,0,https://github.com/Justinwold88/JITS-XSLT-Solution,Memory-safe XSLT 1.0 compiler and execution engine for JITS-XSLT-Solution
+2026-12-16T05:14:00.686584Z,pmetal-image,0.9.0,0,0,https://github.com/epistates/pmetal,Image super-resolution and latent diffusion pipelines on Apple Silicon
+2026-12-16T05:14:03.920744Z,pmetal-video,0.9.0,0,0,https://github.com/epistates/pmetal,"Native Apple Silicon video generation on MLX: Wan2.2 TI2V-5B, T2V-A14B, and I2V-A14B pipelines"
+2026-12-16T05:14:07.712736Z,pmetal-music,0.9.0,0,0,https://github.com/epistates/pmetal,"Text-to-song music generation on Apple Silicon: ACE-Music-V1-Flash looped LM, DSpark drafter, bidirectional GDN DiT, and 48 kHz spectral decoder"
+2026-12-16T05:14:35.308146Z,jits-xslt-cli,1.0.0,0,0,https://github.com/Justinwold88/JITS-XSLT-Solution,xsltproc-style CLI and static XML/XSLT security scanner for JITS-XSLT-Solution
+2026-12-16T05:14:38.854189Z,jits-xslt-wasm,1.0.0,0,0,https://github.com/Justinwold88/JITS-XSLT-Solution,WebAssembly XSLTProcessor polyfill front end for JITS-XSLT-Solution
+2026-12-16T05:16:04.761891Z,phonekit-domain,0.2.0,0,0,https://github.com/89jobrien/phonekit,phonekit domain layer: pure business logic and port traits (no infrastructure dependencies)
+2026-12-16T05:16:14.477129Z,phonekit-infra,0.2.0,0,0,https://github.com/89jobrien/phonekit,"phonekit infrastructure adapters: Termux probes, rsync photo sync, HTTP server, tile store, config persistence"
+2026-12-16T05:17:15.962817Z,nanocode-partitions,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Partitioned ownership without a leader: stable partition hashing, rendezvous assignment over live nodes, fenced per-partition lease rows, and keyed lease rows"
