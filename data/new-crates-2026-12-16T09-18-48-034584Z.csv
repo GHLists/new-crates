@@ -1,0 +1,33 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T08:24:45.200405Z,pulse-dex,1.0.1,0,0,https://github.com/deemoun/pulse-dex,"Parallel Android DEX and Smali assembly, disassembly and class browsing in APKs"
+2026-12-16T08:26:31.315607Z,dotrig-cli,1.0.0,0,0,https://github.com/alexander-efremov/rig,Zero-config local orchestrator for .NET microservices
+2026-12-16T08:27:25.242287Z,nanocode-backend-antigravity-client,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Gemini generateContent wire format, SSE streaming, retries and context caching for the Antigravity backend"
+2026-12-16T08:30:32.194241Z,reforge-hexdump-format,0.1.0,0,0,,"Parse FreeBSD hexdump format files into block sizes, repetition counts and typed fields without reading binary data."
+2026-12-16T08:32:07.160992Z,vizier-bus-nats,0.18.2,0,0,https://github.com/vizier-lab/vizier,"The NATS backend of the Fleet bus: messaging over NATS core, leases and shared state over NATS KV"
+2026-12-16T08:32:07.627227Z,vizier-bus-vizier,0.18.2,0,0,https://github.com/vizier-lab/vizier,"Vizier's own Fleet bus: the in-process bus served over TCP to the nodes of a cluster, with no broker to run"
+2026-12-16T08:32:15.382615Z,vizier-grpc,0.18.2,0,0,https://github.com/vizier-lab/vizier,"Vizier's typed gRPC API: one rpc per REST operation, served over core's application services"
+2026-12-16T08:33:30.254018Z,yoke-fsm,0.1.0,0,0,https://github.com/fastyoke/yoke-fsm,"Durable FSM workflow engine for Rust: JSON-defined state machines, sandboxed JSONLogic guards, an append-only event ledger, optimistic concurrency, and a transactional outbox. In-memory or SQLite."
+2026-12-16T08:35:32.239136Z,pimlint,0.1.0,0,0,https://github.com/muelli/pimlint,"Lint vCard and iCalendar exports for data a server will drop, refuse or misread"
+2026-12-16T08:37:34.37992Z,nanocode-backend-antigravity-tools,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Antigravity engine tools: read_file, write_file, edit_file, run_command, manage_task, schedule and ask_question with agy's schemas and output formats"
+2026-12-16T08:43:41.819192Z,reforge-strfile,0.1.0,0,0,,Build FreeBSD fortune .dat indexes with 64-bit offsets from a byte slice or stream of chunks in source order.
+2026-12-16T08:45:27.121495Z,cascata-derive,0.1.0,0,0,https://github.com/0xmuro/cascata,Derive macro for cascata's extract API: #[derive(FromElement)] generates HTML-extraction logic from #[select(...)] field attributes.
+2026-12-16T08:45:28.837693Z,cascata,0.1.0,0,0,https://github.com/0xmuro/cascata,"Adaptive escalation web-fetching: TLS-impersonating HTTP first, heavier tiers only when a site actually needs them."
+2026-12-16T08:45:30.762398Z,cascata-browse,0.1.0,0,0,https://github.com/0xmuro/cascata,"Generic CLI around cascata's persistent-profile browser session: sign in once, then read cookie metadata or run a script on a page."
+2026-12-16T08:45:35.338182Z,fspy,0.0.0,0,0,https://github.com/voidzero-dev/vite-task,Run a command and capture all the paths it tries to access.
+2026-12-16T08:47:21.896671Z,ace-id,0.2.6,0,0,https://github.com/tab-gl/aid-sdk,Official Rust SDK for Ace ID (OpenID Connect Authorization Code + PKCE).
+2026-12-16T08:48:01.475594Z,nanocode-backend-antigravity,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Antigravity (agy 1.5.13) engine harness for nanocode: pinned prompts, Gemini requests, per-turn reminders and compaction"
+2026-12-16T08:49:32.782344Z,modeling-core,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-modeling,"Core modeling identities, values and structural validation."
+2026-12-16T08:50:21.7294Z,expect-rust,0.1.0,0,0,https://github.com/netpresslabs/expect-rust,"Small, dependency-free, Gomega-style matchers for Rust tests: expect(&x).to(equal(y))"
+2026-12-16T08:52:18.79856Z,zune-gif,0.5.0,0,0,https://github.com/etemesi254/zune-image/tree/dev/crates/zune-gif,"A fast GIF decoder and encoder, with animation support"
+2026-12-16T08:58:09.719746Z,nanocode-credential-pool,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,A sticky credential pool that rotates across members on throttles and rejected logins
+2026-12-16T08:58:46.079652Z,reforge-qrfac,0.1.0,0,0,,Factor square or tall matrices with optional column pivoting and form full Q from MINPACK's packed Householder vectors.
+2026-12-16T09:00:21.40809Z,terraphim-protocol-core,3.0.0,0,0,https://git.terraphim.cloud/terraphim/agent-communication-protocol,"Terraphim agent communication protocol — core envelope, identity, message types"
+2026-12-16T09:00:30.731103Z,terraphim_platform_runtime,3.0.0,0,0,https://github.com/terraphim/terraphim-ai,L1 vocabulary types and traits for the Terraphim agentic execution platform
+2026-12-16T09:00:34.776252Z,terraphim_sooth,3.0.0,0,0,,Deterministic port of the Sooth predictor (Jason Hutchens) -- a Markov-chain based symbol predictor used by MegaHAL-style chatbots.
+2026-12-16T09:00:38.695843Z,terraphim_store_core,3.0.0,0,0,https://git.terraphim.cloud/terraphim/terraphim-config-persistence,"no_std core of the Terraphim plain-file store: keys, file names and the checksummed record format"
+2026-12-16T09:03:16.243242Z,arcmax,0.2.0,0,0,https://github.com/liminalism/arcmax,"Pure Rust FreeArc and classic ARC archive library and CLI with compression, extraction, encryption, recovery records, and specialized data filters."
+2026-12-16T09:07:23.991715Z,nanocode-backend-claude-client,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Typed Anthropic Messages protocol, authentication and streaming transport"
+2026-12-16T09:09:37.569246Z,quasar,0.0.0,0,0,https://github.com/blueshift-gg/quasar,"Zero-copy, zero-allocation Solana program framework"
+2026-12-16T09:14:16.564721Z,openwatch,0.1.0-alpha.2,0,0,https://github.com/respanai/openwatch,"Pure Rust SDK for OpenWatch (Span-03 v3 protocol, VP9 framing, keyframe replay buffer, filters, events, timeline)."
+2026-12-16T09:15:38.638234Z,reforge-lmpar,0.1.0,0,0,,Choose a Levenberg-Marquardt damping parameter and solve one scaled trust-region step from a pivoted QR factor using MINPACK LMPAR.
+2026-12-16T09:17:39.714305Z,nanocode-backend-claude-tools,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Claude tool definitions and handlers independent of the Messages client and agent driver
