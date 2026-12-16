@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T14:25:18.626215Z,openbrowse,0.1.3,0,0,https://github.com/vortex-303/openbrowse,"OpenBrowse — a browser engine and MCP server for coding agents: drive real Chrome, inspect pages, compare designs, debug with console/network/perf."
+2026-12-16T14:26:44.604665Z,lgwks_runtime,0.1.0,0,0,https://github.com/Logical-Works-Inc/logicalworks-crates,"Resilient workflow orchestration & durable execution on one ECS world: script! flows with bounded fan-out, deadlines, retry budgets, sagas, and agent plan admission."
+2026-12-16T14:26:50.948011Z,lgwks_gpu,0.1.0,0,0,https://github.com/Logical-Works-Inc/logicalworks-crates,"A GPU-rendered window for the estate: open it, draw a scene, read frame timings, with typed errors and a headless-safe backend check, on GPUI."
+2026-12-16T14:29:58.308417Z,bald-macho-link,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T14:30:02.246532Z,parallax-location,0.10.0,0,0,https://github.com/xuckless/parallax,"Where the device is: once, or as it moves while the app is open, on phones, Mac, Windows and Linux."
+2026-12-16T14:31:12.559243Z,re_direct_fetch,0.47.0,0,0,https://github.com/rerun-io/rerun,Fetch RRD chunks straight from object storage with HTTP range requests
+2026-12-16T14:33:57.839376Z,reforge-llvm-integer,0.1.0,0,0,,"Parse integer options and numeric prefixes in byte slices with LLVM 19.1.7 StringRef radix, range and cursor rules."
+2026-12-16T14:37:32.588006Z,gfy-core,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-gfy,"Dependency-free no_std knowledge-graph engine with resolution, clustering, queries, and binary/JSON codecs"
+2026-12-16T14:37:41.58828Z,gfy-parse,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-gfy,Tree-sitter AST extractors and multi-language parsers for gfy knowledge graphs
+2026-12-16T14:37:48.860257Z,gfy,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-gfy,"Deterministic knowledge-graph CLI for codebases, with GitHub snapshot builds and queries"
+2026-12-16T14:38:01.521655Z,defiance,0.2.1,0,0,https://github.com/defiancelab/defiance,"The Rust framework for agentic finance. Research, simulate, validate, and trade perpetuals, prediction markets, and LPs from one codebase."
+2026-12-16T14:38:17.689332Z,meridian-config-protocol,0.1.0,0,0,https://github.com/ooiai/meridian,"Wire types for Meridian configuration snapshots, contracts and instance reports"
+2026-12-16T14:38:19.873444Z,meridian-config-client,0.1.0,0,0,https://github.com/ooiai/meridian,"Async Rust client for Meridian configuration snapshots, live updates and instance reports"
+2026-12-16T14:38:31.698984Z,mise-nix,0.0.1,0,0,https://github.com/jdx/mise-nix,Nix binary cache utilities for mise-nix
+2026-12-16T14:39:47.91378Z,crawlora-xbox,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-xbox,"Async Rust client for Crawlora's hosted Xbox API. Access Xbox Store search and browsing, collections, game details, and reviews. Requires a Crawlora API key."
+2026-12-16T14:39:58.244571Z,bald-macho-patch,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T14:40:00.882747Z,parallax-live-activities,0.10.0,0,0,https://github.com/xuckless/parallax,"Live Activities for Parallax apps: the lock screen, the Dynamic Island and Android's ongoing notifications, described in Rust."
+2026-12-16T14:41:16.939232Z,re_relay_server,0.47.0,0,0,https://github.com/rerun-io/rerun,"The Rerun Relay server: buffers log data from SDKs, and relays it to Viewers."
+2026-12-16T14:42:15.00487Z,re_relay_client,0.47.0,0,0,https://github.com/rerun-io/rerun,Client for the Rerun Relay server (`re_relay_server`).
+2026-12-16T14:44:59.333911Z,reforge-fts3-porter,0.1.0,0,0,,"Inspect SQLite FTS3 and FTS4 Porter search terms, positions and source byte ranges without a database or heap allocation."
+2026-12-16T14:45:40.671278Z,saola-tauri,0.1.0,0,0,https://github.com/saolabs/saola-tauri,"Tauri commands that keep Saola login tokens in the OS keychain (Keychain, Credential Manager, Secret Service, Android Keystore)"
+2026-12-16T14:46:29.020501Z,and,0.0.0,0,0,,wip
+2026-12-16T14:46:35.392155Z,fmv-core,0.1.0,0,0,https://github.com/Sqrilizz/fmv,Shared copy engine for fmv and fcp
+2026-12-16T14:46:43.163862Z,fcp-rs,0.1.0,0,0,https://github.com/Sqrilizz/fmv,Fast multi-threaded file copier for Linux
+2026-12-16T14:49:58.15399Z,bald-output-header-layout,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T14:50:02.07489Z,parallax-home-screen-widgets,0.10.0,0,0,https://github.com/xuckless/parallax,"Home-screen widgets for Parallax apps: the app's surfaces on the iPhone's and Android's home screens, described in Rust."
+2026-12-16T14:51:33.755141Z,drongo-index,0.1.0,0,0,https://github.com/koensci/drongo,"Whole-genome memory-mapped .didx v1 minimizer index, 2-bit genome store, TSS/blacklist/CNV-bin/STR metadata, and low-RAM partitioned builder for Drongo"
+2026-12-16T14:52:03.699555Z,stayin,0.4.1,0,0,https://github.com/tux86/stayin,Keep your credentials alive: a terminal dashboard that renews sessions before they expire.
+2026-12-16T14:52:04.042721Z,drongo-align,0.1.0,0,0,https://github.com/koensci/drongo,"Single-pass paired-end chromatin aligner (Wave-0 adapter/poly-G/dovetail trim, minimizer seeding, 2-bit XOR + Kogge-Stone banded Gotoh, MAPQ, 256-way sharded dedup) for Drongo"
+2026-12-16T14:52:38.715426Z,drongo-core,0.1.0,0,0,https://github.com/koensci/drongo,"Core zero-BAM chromatin profiling engine (fragments, bedGraph, BigWig, FRiP/QC, spike-in/microbial/vector screen, fingerprinting, sex dosage, 18-locus STR, DNA CNV/ecDNA, variants, WASP ASCA/ASB) for…"
+2026-12-16T14:52:57.593082Z,drongo,0.1.0,0,0,https://github.com/koensci/drongo,"Pure-Rust, zero-BAM, single-pass genomic profiler and sample authenticator for ATAC-seq, CUT&RUN, CUT&Tag, ChIP-seq, and low-pass DNA"
+2026-12-16T14:53:49.634667Z,unitsml-rs,0.1.0,0,0,https://github.com/unitsml/unitsml-rs,Exact UnitsML quantity algebra over resolved unit operands
+2026-12-16T14:54:51.848596Z,crawlora-metacritic,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-metacritic,"Async Rust client for Crawlora's hosted Metacritic API. Access game, movie, and TV browsing, title details, and critic and user reviews. Requires a Crawlora API key."
+2026-12-16T14:55:16.798666Z,hugeicons-gpui,0.0.1,0,0,https://github.com/NedRoe/hugeicons-gpui,"Typed Hugeicons SVGs for GPUI and GPUI Fast, with full or selective asset embedding"
+2026-12-16T14:59:52.724203Z,reforge-fossil-delta-parse,0.1.0,0,0,,"Inspect SQLite RBU and Fossil binary deltas as borrowed instructions with byte offsets and copy statistics, without the source file."
+2026-12-16T14:59:58.44754Z,bald-output-rel-metadata,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T15:00:03.328823Z,parallax-diff-viewer,0.10.0,0,0,https://github.com/xuckless/parallax,"A diff viewer for a Parallax app: a read-only, virtualized unified or split patch view with syntax highlighting, folding, selection, annotations and merge-conflict resolution."
+2026-12-16T15:07:20.367876Z,rightsizer-core,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Pure, synchronous core of rightsizer: data model, units, grids, normalization, cost model, constraints, decision rule, breaker and policy logic."
+2026-12-16T15:07:42.868923Z,rightsizer-features,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Input metadata readers (bounded range reads), code tokens, context digest and feature buckets for rightsizer (SPEC §9)."
+2026-12-16T15:07:47.571557Z,rightsizer-estimators,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Estimator trait and built-in estimators (rules-sized, history-peak, prior, gbt), remote client and chains for rightsizer (SPEC §6)."
+2026-12-16T15:08:02.911693Z,rightsizer-history,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"HistoryStore trait and backends (object store, sqlite, postgres) for rightsizer (SPEC §8)."
+2026-12-16T15:08:19.22055Z,rightsizer-engine,0.1.0-rc.1,0,0,https://github.com/unionai-oss/rightsizer,"Orchestration for rightsizer: config, context building, estimator chain, memo, single-flight, budgets, mode/breaker resolution, decision logging, outcome ingestion."
+2026-12-16T15:09:58.740826Z,bald-wasm-partial-emit,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T15:10:01.454026Z,crawlora-boxofficemojo,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-boxofficemojo,"Async Rust client for Crawlora's hosted Box Office Mojo API. Access box office grosses, release calendars, weekend and annual charts, titles, franchises, brands, genres, and showdowns. Requires a Cra…"
+2026-12-16T15:10:12.594245Z,parallax-code-editor,0.10.0,0,0,https://github.com/xuckless/parallax,"A code editor for a Parallax app: a rope buffer, line wrapping and folding, selections, undo, search, completions and syntax highlighting."
+2026-12-16T15:12:42.261281Z,terraphim_mcp,3.0.0,0,0,https://github.com/terraphim/terraphim-ai,"The MCP edge of Terraphim: an rmcp server over a terraphim_tools registry, and an rmcp client that imports external MCP tools into one"
+2026-12-16T15:13:23.086229Z,dolfin-shacl,0.2.0,0,0,https://github.com/dolfin-team/dolfin-shacl,SHACL Core + SHACL-AF validation over oxrdf graphs and retox reasoning datasets
+2026-12-16T15:14:08.236404Z,reforge-llvm-width,0.1.0,0,0,,Measure UTF-8 byte strings with LLVM 19.1.7 diagnostic column rules and locate the first non-printable character or encoding error.
+2026-12-16T15:14:17.467706Z,nyawit-editor-core,0.1.0,0,0,https://github.com/nyawit-dev/nyawit-editor-components,"Rope buffer, selection, transaksi, dan undo/redo untuk nyawit-editor"
+2026-12-16T15:14:30.118207Z,nyawit-editor-theme,0.1.0,0,0,https://github.com/nyawit-dev/nyawit-editor-components,Token tema dan tema Hutan Malam untuk nyawit-editor
+2026-12-16T15:14:43.203173Z,nyawit-editor-highlight,0.1.0,0,0,https://github.com/nyawit-dev/nyawit-editor-components,Highlight sintaksis tree-sitter dan fallback tokenizer untuk nyawit-editor
+2026-12-16T15:14:56.095123Z,nyawit-components,0.1.0,0,0,https://github.com/nyawit-dev/nyawit-editor-components,"Katalog komponen UI Nyawit (clean-room, tema Hutan)"
+2026-12-16T15:15:09.238892Z,nyawit-editor,0.1.0,0,0,https://github.com/nyawit-dev/nyawit-editor-components,"Facade EditorState, actions, dan keymap untuk komponen nyawit-editor"
+2026-12-16T15:15:34.050665Z,mise-pkg,0.0.1,0,0,https://github.com/jdx/mise-pkg,Native package management for mise
+2026-12-16T15:16:06.853677Z,meridias-beacon-macros,0.1.0,0,0,https://github.com/ILDaviz/meridias-beacon,"Procedural macros for meridias-beacon, an SDL-first GraphQL server framework for Laravel Rust."
+2026-12-16T15:16:34.055012Z,crenspire-activitylog,0.1.0,0,0,https://github.com/crenspire/laravel-rust-activitylog,"Log what the users of a Laravel Rust application do: manual activities, model events, batches, and cleanup."
+2026-12-16T15:17:12.335228Z,meridias-beacon,0.1.0,0,0,https://github.com/ILDaviz/meridias-beacon,"An SDL-first GraphQL server framework for Laravel Rust, inspired by nuwave/lighthouse."
+2026-12-16T15:17:51.78337Z,crenspire-admin,0.1.0,0,0,https://github.com/crenspire/laravel-rust-admin,"A lightweight, server-rendered admin panel for Laravel Rust applications"
