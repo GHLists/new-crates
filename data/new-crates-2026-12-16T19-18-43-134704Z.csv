@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T18:22:19.991328Z,commonware-cryptography-crc,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/crc,Compute CRC-32C checksums.
+2026-12-16T18:22:21.975672Z,crawlora-skyscanner,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-skyscanner,"Async Rust client for Crawlora's hosted Skyscanner API. Access flight and hotel search, flight status, price calendars, car hire, and market settings. Requires a Crawlora API key."
+2026-12-16T18:22:33.535699Z,vercel-sandbox,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Sandbox SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:22:35.425214Z,vercel-oidc,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel OIDC SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:22:37.141055Z,vercel-cache,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Runtime Cache SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:22:39.028373Z,vercel-drives,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Drives SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:22:40.76806Z,vercel-flags,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Flags SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:23:00.526765Z,vermod,0.1.0,0,0,https://github.com/querygraph/vermod,Rust runtime and typed boundary for verified Lean modules
+2026-12-16T18:23:21.861564Z,vermod-build,0.1.0,0,0,https://github.com/querygraph/vermod,Build verified Rust and OxCaml libraries from Lean contracts with slean and LeanOx
+2026-12-16T18:27:27.993312Z,reforge-pg-catalog-vector,0.1.0,0,0,,Read and write PostgreSQL int2vector and oidvector catalog fields as text or binary without a database connection.
+2026-12-16T18:27:38.279468Z,hypixel_api_wrapper,0.1.0,0,0,https://github.com/Nissyaniss/hypixel_api_wrapper,A simple Hypixel Public API wrapper. NOT FINISHED IF YOU WANT ANYTHING DO AN ISSUE OR A PR I WILL SEE
+2026-12-16T18:29:45.745661Z,magic-mapper-runtime,0.1.0,0,0,https://github.com/afonsojramos/magic-mapper-webos,Manage Magic Mapper on rooted LG webOS TVs from a launcher or controller
+2026-12-16T18:29:58.761125Z,bald-link-lto,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T18:32:20.132669Z,commonware-cryptography-faest,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/faest,"Generate FAEST v3.0 keys, sign deterministically, and verify signatures."
+2026-12-16T18:33:29.763033Z,ironvcs,4.0.0,0,0,https://github.com/nervosys/Lit,IronVCS - The agentic-first distributed version control system. A complete Git replacement designed for AI agents first and humans second. Formerly Lit; the `lit` command remains as an alias.
+2026-12-16T18:36:20.122267Z,katana-render-html,0.4.26,0,0,https://github.com/HiroyukiFuruno/katana-render-html,KatanA HTML rendering and browser sessions.
+2026-12-16T18:36:33.543113Z,plurimath-facade,0.1.0,0,0,https://github.com/plurimath/plurimath-rs,Parse formulas into the Plurimath common model and render them through source-backed writers
+2026-12-16T18:36:49.103103Z,plurimath-numeric,0.1.0,0,0,https://github.com/plurimath/plurimath-rs,"Canonical numeric, quantity, and GUM JSON evaluator"
+2026-12-16T18:37:03.691268Z,plurimath-gpu,0.1.0,0,0,https://github.com/plurimath/plurimath-rs,GPU backend arithmetic representation choice and numerical guards (CPU-testable layer)
+2026-12-16T18:37:19.75444Z,crawlora-depop,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-depop,"Async Rust client for Crawlora's hosted Depop API. Access fashion listing and seller search, product and seller details, categories, and facets. Requires a Crawlora API key."
+2026-12-16T18:39:58.541939Z,bald-macho-incr-slots,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T18:42:02.354825Z,mise-pkg-store,0.0.1,0,0,https://github.com/jdx/mise-pkg,Verify signed Nix binary cache closures and materialize private store objects
+2026-12-16T18:42:04.816256Z,lamhix,0.0.0,0,0,,Coming soon.
+2026-12-16T18:42:05.044931Z,mise-pkg-relocate,0.0.1,0,0,https://github.com/jdx/mise-pkg,Relocate verified Nix closures into private package prefixes
+2026-12-16T18:42:07.803904Z,mise-pkg-index,0.0.1,0,0,https://github.com/jdx/mise-pkg,"Signed, content-addressed package resolution indexes for mise"
+2026-12-16T18:42:10.181581Z,mise-pkg-nix-runtime,0.0.1,0,0,https://github.com/jdx/mise-pkg,Offline evaluation of locked local flakes with a trusted Nix executable
+2026-12-16T18:42:13.15563Z,mise-pkg-nix-eval,0.0.1,0,0,https://github.com/jdx/mise-pkg,Independent evaluator for a pure subset of the Nix language
+2026-12-16T18:42:20.032497Z,commonware-cryptography-wots-c,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/wots-c,"Optimized hash-generic WOTS+C one-time, chained, and consensus Merkle-tree signatures."
+2026-12-16T18:42:59.685074Z,lightfield-client,0.1.0,0,0,https://github.com/lexsf/lightfield-client,Independent asynchronous Rust client for the Lightfield CRM API
+2026-12-16T18:44:26.503004Z,numerical-relativity-cluster,0.9.0,0,0,https://github.com/ncnielsen/roemer,"Roemer's cluster (the library of `roemer cluster`; cargo install roemer): hands independent runs (code from a git repository) to the machines that are free, over SSH, and brings the results back; Lin…"
+2026-12-16T18:46:25.58882Z,is-it-slop-model,0.0.0,0,0,https://github.com/SamBroomy/is-it-slop,Reserved name for the is-it-slop model crate
+2026-12-16T18:46:28.223224Z,is-it-slop-cli,0.0.0,0,0,https://github.com/SamBroomy/is-it-slop,Reserved name for the is-it-slop CLI crate
+2026-12-16T18:47:02.10501Z,mise-pkg-nix-build,0.0.1,0,0,https://github.com/jdx/mise-pkg,Private execution of trusted Nix derivations with staged inputs
+2026-12-16T18:47:31.539028Z,vercel-functions,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Functions SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:47:33.203002Z,vercel-queue,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Queues SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:47:46.062749Z,reforge-pg-partition,0.1.0,0,0,,"Calculate PostgreSQL 17 hash partition remainders offline for single and composite keys, including NULLs."
+2026-12-16T18:49:58.080211Z,bald-output-image-edits,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T18:50:16.213413Z,stk2fasta,0.1.0,0,0,https://github.com/kyclark/stk2fasta,"Split Stockholm multiple sequence alignments (e.g., Dfam seeds) into FASTA"
+2026-12-16T18:52:19.871233Z,commonware-stream-wots-c,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/stream/wots-c,Authenticate ordered streams with WOTS+C signatures.
+2026-12-16T18:52:24.001842Z,crawlora-grailed,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-grailed,"Async Rust client for Crawlora's hosted Grailed API. Access active and sold fashion listings, designers, seller details, and categories. Requires a Crawlora API key."
+2026-12-16T18:52:35.501336Z,vercel-workflow,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Workflow SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T18:56:30.868677Z,holeinone,0.1.0,0,0,https://github.com/mightsleep/holeinone,"O(1) offset sub-allocator for GPU heaps and arenas: sizes binned as small floats (16 classes per power of two), a two-level bitmap, neighbour links for coalescing. Fork of offset-allocator with the r…"
+2026-12-16T18:57:02.221322Z,mise-pkg-brew,0.0.1,0,0,https://github.com/jdx/mise-pkg,Private Homebrew bottle planning for mise-pkg
+2026-12-16T18:57:23.491569Z,artemis-dataloader,0.1.0-alpha.1,0,0,https://github.com/artemis-hq/graphql,"Runtime-agnostic GraphQL DataLoader with batching, deduplication, caching, and explicit dispatch"
+2026-12-16T18:57:23.984744Z,artemis-parser,0.1.0-alpha.1,0,0,https://github.com/artemis-hq/graphql,"Dependency-free GraphQL lexer, recursive-descent parser, AST, and printer"
+2026-12-16T18:57:24.977644Z,artemis-core,0.1.0-alpha.1,0,0,https://github.com/artemis-hq/graphql,"GraphQL type system, schema validation, document validation, introspection, and async execution engine"
+2026-12-16T18:57:25.50011Z,artemis-macros-impl,0.1.0-alpha.1,0,0,https://github.com/artemis-hq/graphql,Shared proc_macro2 expansion logic for Artemis proc-macro crates (used by artemis-schema-first and artemis-code-first-macros); lockstep implementation detail
+2026-12-16T18:57:26.490788Z,artemis-code-first-macros,0.1.0-alpha.1,0,0,https://github.com/artemis-hq/graphql,"Proc macros for artemis-code-first (#[object], Union, Interface); an implementation detail re-exported by artemis-code-first"
+2026-12-16T18:58:53.970362Z,arty_mio,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/arty_mio,Mio I/O integration for the Arty runtime.
+2026-12-16T18:59:59.256636Z,bald-output-rel-tables,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T19:02:38.461281Z,vercel-connect,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Connect SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T19:02:57.321496Z,byte-baker-core,0.1.0,0,0,https://github.com/craftwork4498/byte-baker,"Byte Baker engine: values, operations, recipe DSL and executor"
+2026-12-16T19:03:00.182495Z,byte-baker,0.1.0,0,0,https://github.com/craftwork4498/byte-baker,"Byte Baker: a CyberChef-style data workbench. `bb` runs recipes over files and stdin, like a typed grep/sed/awk/jq"
+2026-12-16T19:03:00.836051Z,byte-baker-macros,0.1.0,0,0,https://github.com/craftwork4498/byte-baker,"Compile Byte Baker recipes into Rust programs, validated at compile time"
+2026-12-16T19:03:10.419443Z,opn2,0.2.0,0,0,https://github.com/TusanHomichi/opn2,A dependency-free Rust emulator of the Yamaha YM2612 and YM3438 FM synthesizers
+2026-12-16T19:03:14.694033Z,sn76489,0.2.0,0,0,https://github.com/TusanHomichi/sn76489,"A dependency-free, no_std Rust emulator of the TI SN76489 and Sega VDP/Game Gear PSG sound chips"
+2026-12-16T19:03:18.668434Z,s-apu,0.2.0,0,0,https://github.com/TusanHomichi/s-apu,"A clean-room, dependency-free, no_std Rust emulator of the SNES Sony S-SMP (SPC700) and S-DSP audio subsystem"
+2026-12-16T19:06:53.960525Z,redraw,0.0.0,0,0,,"Hello, world."
+2026-12-16T19:07:03.69576Z,mise-pkg-conda,0.0.1,0,0,https://github.com/jdx/mise-pkg,Offline Conda group resolution for mise-pkg
+2026-12-16T19:07:17.269351Z,crawlora-poshmark,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-poshmark,"Async Rust client for Crawlora's hosted Poshmark API. Access fashion listing search, listing details, categories, and public closets. Requires a Crawlora API key."
+2026-12-16T19:07:35.58291Z,reforge-pg-trgm,0.1.0,0,0,,"Compute PostgreSQL pg_trgm text, word and strict word similarity offline using C-locale word boundaries."
+2026-12-16T19:08:05.523655Z,artemis-federation,0.1.0-alpha.1,0,0,https://github.com/artemis-hq/graphql,"Apollo Federation v2 subgraph support for Artemis: @link, federation directives, _service and _entities"
+2026-12-16T19:09:58.171229Z,bald-pe-auto-import-loader,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T19:10:10.758801Z,ryskv12,0.1.0,0,0,,Test Rust package
+2026-12-16T19:12:41.270169Z,vercel-passport,0.0.0,0,0,https://github.com/vercel/vercel-rs,"Reserved for the Vercel Passport SDK for Rust, part of vercel-rs. No usable release yet."
+2026-12-16T19:15:18.219527Z,frostwire-i2p,0.1.1,0,0,https://github.com/frostwire/frostwire-i2p,"An embeddable I2P router in Rust: NTCP2, ECIES tunnels, garlic routing, streaming and a SAM v3 bridge, ported from the Java I2P router for FrostWire"
+2026-12-16T19:15:54.888234Z,tree-sitter-zap,0.1.0,0,0,https://github.com/filiptibell/tree-sitter-zap,Zap grammar for tree-sitter
+2026-12-16T19:17:01.835932Z,mise-pkg-env,0.0.1,0,0,https://github.com/jdx/mise-pkg,Scoped native dependency discovery and build flags for mise
+2026-12-16T19:17:24.763388Z,typesec-wasm,1.0.0,0,0,https://github.com/querygraph/typesec,WASM bindings for Typesec: policy-gated tool calls for JS/TS agents
+2026-12-16T19:18:12.234681Z,gpui-native-macros,0.2.0,0,0,https://github.com/namecallfilter/gpui-native,"The attribute macro of gpui-native, which apps take through the gpui-native crate."
