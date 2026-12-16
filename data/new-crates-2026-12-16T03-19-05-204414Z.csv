@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T02:23:22.558531Z,agent-framework-code,0.18.0,0,0,https://github.com/codehalwell/agent-framework-rs,"Code intelligence for agent-framework-rs: a host-supplied interface for symbols, references, dependencies, diagnostics and semantic search, with tools for agents"
+2026-12-16T02:25:13.871238Z,barnacle_core,0.1.1,0,0,https://github.com/rusty-crab-labs/barnacle,"Pure CI test, coverage, and workflow timing parsers and data models for barnacle"
+2026-12-16T02:25:31.788064Z,barnacle_cli,0.1.1,0,0,https://github.com/rusty-crab-labs/barnacle,"CLI for barnacle CI test, coverage, and workflow timing summaries"
+2026-12-16T02:28:38.388775Z,reforge-ul,0.1.0,0,0,,Decode ASCII manual-page overstrikes into styled cells or FreeBSD ul indicator lines without terminal setup.
+2026-12-16T02:29:27.058652Z,tempori,0.1.0,0,0,https://github.com/velortechnologies/tempori,Velor Tempori SDK
+2026-12-16T02:30:48.080762Z,oxssh,0.1.0,0,0,https://github.com/sirati/oxssh,"Drop-in SSH client speaking SSHv2, SSH3, and QuicOxSSH with UDP forwarding and heterogeneous ProxyJump"
+2026-12-16T02:30:56.198792Z,terminal-engine-glyphon,0.1.0,0,0,https://github.com/reyamira/terminal-engine,"Fast, simple 2D text rendering for wgpu"
+2026-12-16T02:30:56.486826Z,terminal-engine-render-interop,0.1.0,0,0,https://github.com/reyamira/terminal-engine,Linux Vulkan DMA-BUF transport for WGPU
+2026-12-16T02:30:56.757552Z,terminal-engine-vt-sys,0.1.0,0,0,https://github.com/reyamira/terminal-engine,"Raw FFI bindings for libghostty-vt, the Ghostty terminal emulation library"
+2026-12-16T02:30:58.098402Z,terminal-engine-vt,0.1.0,0,0,https://github.com/reyamira/terminal-engine,"Safe Rust API for libghostty-vt, the Ghostty terminal emulation library"
+2026-12-16T02:31:00.083652Z,terminal-engine,0.1.0,0,0,https://github.com/reyamira/terminal-engine,"Ghostty terminal sessions, process transport, independent views and terminal intelligence"
+2026-12-16T02:31:44.293152Z,phi-pii-redact,0.6.0,0,0,https://github.com/ctrimm/phi-redact-sdk,"PII/PHI redaction SDK: deterministic rules layer + optional ONNX neural layer, with anonymize operators, allow/deny lists, custom recognizers, and per-label thresholds with a needs-review mode."
+2026-12-16T02:32:49.328432Z,agent-framework-router,0.18.0,0,0,https://github.com/codehalwell/agent-framework-rs,"Model routing for agent-framework-rs: policy filters, pins, ranked candidates, bounded exploration and an explainable selection record"
+2026-12-16T02:32:53.000334Z,agent-framework-sandbox,0.18.0,0,0,https://github.com/codehalwell/agent-framework-rs,"Execution boundaries for agent-framework-rs: owned agent processes, their helpers, and a shutdown that leaves none behind"
+2026-12-16T02:33:03.850438Z,agent-framework-acp,0.18.0,0,0,https://github.com/codehalwell/agent-framework-rs,"Agent Client Protocol (ACP) client for agent-framework-rs: run signed-in coding agents (Codex, Claude Code, Copilot, Gemini, Antigravity) with host-decided permissions and owned processes"
+2026-12-16T02:33:16.444262Z,terminal-engine-operations,0.1.0,0,0,https://github.com/reyamira/terminal-engine,Reusable host-executed terminal operation contracts with CLI and MCP adapters
+2026-12-16T02:33:36.831111Z,agent-framework-learning,0.18.0,0,0,https://github.com/codehalwell/agent-framework-rs,"Feedback for agent-framework-rs routing: verification results and ratings kept apart, deduplicated and scoped, with versioned, reversible model guidance"
+2026-12-16T02:35:38.443719Z,marshal-infinitary,0.69.0,0,0,https://github.com/ignition-is-go/marshal,"Puts the Infinitary first mate on Marshal: a service that turns live peer messages into infinitary-axi say, and a stdio MCP server for answering them."
+2026-12-16T02:36:39.473963Z,pasu-inspect-pii-kr,0.3.0,0,0,https://github.com/CharmingGroot/pasu,Use pasu-pii-kr as a pasu Inspector
+2026-12-16T02:36:40.159825Z,pasu-inspect-presidio,0.3.0,0,0,https://github.com/CharmingGroot/pasu,"Read Microsoft Presidio recognizer YAML as a pasu Inspector, reporting what does not survive the conversion"
+2026-12-16T02:36:42.483444Z,pasu-proxy,0.3.0,0,0,https://github.com/CharmingGroot/pasu,"LLM API guard: checks proposed tool calls as a reverse proxy, Envoy ext_proc server or LiteLLM guardrail"
+2026-12-16T02:42:22.138927Z,clad_,0.4.1,0,0,https://github.com/pepa65/clad,"Declarative server configuration management — faster than Ansible, smarter than scripts"
+2026-12-16T02:42:49.282179Z,reforge-soelim,0.1.0,0,0,,Expand nested .so includes in roff sources into a single byte stream using FreeBSD soelim rules and caller-provided documents.
+2026-12-16T02:48:48.24731Z,hc-ucd,1.7.0,0,0,https://github.com/riya-amemiya/happy-cracking,Unicode character data and code point sets for the regex engines of happy-cracking
+2026-12-16T02:48:55.220061Z,ultrafine-vec,0.0.1,0,0,https://github.com/mhcurylo/ultrafine,Certified INT16-reference exact top-k INT8 vector retrieval engine with integer interval bounds and mmap fallback
+2026-12-16T02:49:23.853825Z,rig-ultrafine,0.0.1,0,0,https://github.com/mhcurylo/ultrafine,Rig VectorStoreIndex and InsertDocuments integration for ultrafine-vec
+2026-12-16T02:51:01.360867Z,daily-core-sys,0.27.0,0,0,https://github.com/daily-co/daily-core-sdk,"Raw FFI bindings to Daily Core, the native library of the Daily Core SDK"
+2026-12-16T02:51:03.136554Z,daily-rs,0.1.0,0,0,https://github.com/daily-co/daily-core-sdk,Rust client for Daily built on top of the Daily Core SDK
+2026-12-16T02:57:24.137491Z,alfars-core,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Platform-agnostic temporal, calendar, codec, digest identity, and build provenance primitives for alfa.rs."
+2026-12-16T02:57:30.172891Z,alfars-finmath,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Pure-Rust scalar quantitative finance math solvers for options, implied volatility, bonds, and Merton DD."
+2026-12-16T02:57:44.097278Z,alfars-contracts,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Pure cross-layer financial domain contracts, market data views, and governance schemas for alfa.rs."
+2026-12-16T02:57:53.413731Z,alfars-persistence,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Crash-safe atomic filesystem writes, content-addressed storage, checkpoints, LZ4 compression, and hash-chained WALs for alfa.rs."
+2026-12-16T02:58:09.916761Z,alfars-audit,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"WAL-backed governance audit engine, hash-chained factor decisions, promotion verification, and post-trade reconciliation for alfa.rs."
+2026-12-16T02:59:49.471655Z,reforge-lassq,0.1.0,0,0,,Accumulate a scaled sum of squares from iterators or strided slices to compute vector and matrix norms with LAPACK SLASSQ and DLASSQ scaling.
+2026-12-16T03:00:40.857938Z,alfars-data,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Read-only point-in-time columnar market data plane over Arrow, Parquet Hive lakes, AkShare, and ClickHouse for alfa.rs."
+2026-12-16T03:03:02.538695Z,meridian-drives,0.4.0,0,0,https://github.com/meridian-de/meridian,"External and removable UDisks2 volumes: discovery, classification, mounting, safe removal, and busy-process inspection"
+2026-12-16T03:09:03.037741Z,tokenprobe-core,0.1.0,0,0,https://github.com/ynishi/tokenprobe,"Core (SDK) of tokenprobe: Trace what agent work cost to what it produced, with every number carrying its evidence"
+2026-12-16T03:09:06.173762Z,tokenprobe,0.1.0,0,0,https://github.com/ynishi/tokenprobe,"Trace what agent work cost to what it produced, with every number carrying its evidence"
+2026-12-16T03:10:21.387667Z,repame-web-game,0.1.0,0,0,https://github.com/mlm-games/repame-web-game,"The shared shell for repame web-portal games: platform ads/cloud host, UI styling, joystick, synth SFX"
+2026-12-16T03:10:35.359791Z,alfars-diag,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Factor diagnostics, Rank IC, HAC, BH/BY-FDR, DSR, CSCV-PBO overfitting tests, and tearsheet analytics for alfa.rs."
+2026-12-16T03:11:32.849696Z,erk-scan,0.1.0,0,0,https://github.com/tinkworks/erk,"Finds secrets in text and redacts them, with a report that never holds a secret. No I/O, no async."
+2026-12-16T03:11:34.777115Z,erk-store,0.1.0,0,0,https://github.com/tinkworks/erk,"Stores keyed hashes of known secrets: add, remove and list labels, never a secret in clear. No async."
+2026-12-16T03:12:59.878826Z,lanceotron-rs,0.1.0,0,0,https://github.com/koensci/lanceotron-rs,High-performance pure-Rust implementation of LanceOtron chromatin peak calling with Apple Metal GPU and Accelerate AMX backends
+2026-12-16T03:15:25.285326Z,reforge-tabs,0.1.0,0,0,,"Expand tabs or compress spaces in ASCII text with FreeBSD expand and unexpand rules for backspaces, indentation and custom tab stops."

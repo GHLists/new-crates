@@ -8,45 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 02:19 UTC
+## Latest list — 2026-12-16 03:19 UTC
 
-New crates published between 2026-12-16 01:18 UTC and 2026-12-16 02:19 UTC.
+New crates published between 2026-12-16 02:19 UTC and 2026-12-16 03:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T02-19-05-317587Z.csv)
+[Full CSV](data/new-crates-2026-12-16T03-19-05-204414Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 01:20:54 | [reforge-col](https://crates.io/crates/reforge-col) | 0.1.0 | 0 | Reorder reverse and half-line feeds in ASCII manual pages and optionally flatte… |
-| 2026-12-16 01:24:36 | [bald-pe-incr-export-state](https://crates.io/crates/bald-pe-incr-export-state) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-16 01:27:15 | [oxssh-ssh2](https://crates.io/crates/oxssh-ssh2) | 0.1.0 | 0 | Post-quantum SSHv2 transport, SFTP, and helperless UDP-over-TCP proxy jump supp… |
-| 2026-12-16 01:34:09 | [reforge-colrm](https://crates.io/crates/reforge-colrm) | 0.1.0 | 0 | Remove a range of display columns from fixed-width text using FreeBSD colrm rul… |
-| 2026-12-16 01:35:28 | [werkright-core](https://crates.io/crates/werkright-core) | 0.1.0 | 0 | Job listing and source registry types shared by the werkright crawler and API,… |
-| 2026-12-16 01:37:45 | [oxssh-ssh3](https://crates.io/crates/oxssh-ssh3) | 0.1.0 | 0 | HTTP/3-based SSH3 protocol client and server implementation for OxSSH |
-| 2026-12-16 01:37:56 | [iced_nostd_futures](https://crates.io/crates/iced_nostd_futures) | 0.2.0 | 0 | Subscriptions and stream helpers for iced without an executor (no_std fork for… |
-| 2026-12-16 01:42:16 | [ytcut](https://crates.io/crates/ytcut) | 0.5.0 | 0 | Terminal music player that downloads songs from YouTube and keeps the part you… |
-| 2026-12-16 01:42:53 | [planeter-store-sqlite](https://crates.io/crates/planeter-store-sqlite) | 0.13.0 | 0 | planeter's SQLite storage engine: every statement, schema step and pragma behin… |
-| 2026-12-16 01:45:10 | [console-formats](https://crates.io/crates/console-formats) | 0.1.0 | 0 | Readers for console game formats, organised by platform (gc = GameCube first) |
-| 2026-12-16 01:47:01 | [rutis-link-e2b](https://crates.io/crates/rutis-link-e2b) | 0.1.0 | 0 | Rutis link plugin for E2B-compatible sandboxes over envd stdio streams |
-| 2026-12-16 01:48:30 | [oxssh-transport](https://crates.io/crates/oxssh-transport) | 0.1.0 | 0 | Unified QuicOxSSH, SSH3, SSHv2, QMUX, and heterogeneous ProxyJump transport eng… |
-| 2026-12-16 01:49:44 | [reforge-reshape](https://crates.io/crates/reforge-reshape) | 0.1.0 | 0 | Reshape, transpose and align text fields into fixed or automatically sized tabl… |
-| 2026-12-16 01:52:58 | [rvoip-testkit](https://crates.io/crates/rvoip-testkit) | 0.5.11 | 0 | Reusable fakes and conformance suites for testing rvoip adapters, media streams… |
-| 2026-12-16 01:53:43 | [placewise-pack](https://crates.io/crates/placewise-pack) | 0.2.0 | 0 | placewise packs: reading the pack format through a byte source (no filesystem) |
-| 2026-12-16 01:53:47 | [placewise-engine](https://crates.io/crates/placewise-engine) | 0.2.0 | 0 | placewise reverse geocoding: point to place |
-| 2026-12-16 01:53:51 | [placewise-search](https://crates.io/crates/placewise-search) | 0.2.0 | 0 | placewise forward search: name to place |
-| 2026-12-16 01:53:56 | [placewise-store](https://crates.io/crates/placewise-store) | 0.2.0 | 0 | placewise pack store: verifying and installing packs, with no network code |
-| 2026-12-16 01:54:25 | [systemctl-ui-core](https://crates.io/crates/systemctl-ui-core) | 0.1.0 | 0 | Internal library for systemctl-tui and systemctl-gui. Not a general-purpose sys… |
-| 2026-12-16 01:54:32 | [sitinumariah-laravel](https://crates.io/crates/sitinumariah-laravel) | 0.1.0 | 0 | Indonesian cardinal number spelling (numariah) for Laravel for Rust: signed int… |
-| 2026-12-16 01:55:02 | [betteroffice-ooxml-pdf](https://crates.io/crates/betteroffice-ooxml-pdf) | 0.7.0 | 0 | Format-neutral PDF page model and writer API for BetterOffice engines. |
-| 2026-12-16 01:57:47 | [metascrub-text](https://crates.io/crates/metascrub-text) | 2.0.0 | 0 | The wording of the metascrub command's reports. Internal: its API may change in… |
-| 2026-12-16 01:59:28 | [oxsshd](https://crates.io/crates/oxsshd) | 0.1.0 | 0 | Drop-in SSH server daemon speaking SSHv2, SSH3, and QuicOxSSH with zero-drop re… |
-| 2026-12-16 02:00:34 | [agent-mobile](https://crates.io/crates/agent-mobile) | 0.0.0 | 0 | CLI that lets AI agents drive iOS and Android apps |
-| 2026-12-16 02:00:41 | [pasu-core](https://crates.io/crates/pasu-core) | 0.3.0 | 0 | Guard contracts for AI agents: rule engine, approval, audit and content inspect… |
-| 2026-12-16 02:00:42 | [pasu-pii-kr](https://crates.io/crates/pasu-pii-kr) | 0.3.0 | 0 | 한국 개인식별정보(PII)를 탐지해 차단 판정을 내리는 경량 필터. 규칙은 YAML로 관리한다. |
-| 2026-12-16 02:00:44 | [pasu-audit](https://crates.io/crates/pasu-audit) | 0.3.0 | 0 | Audit sinks for pasu: JSON Lines, in-memory records and optional OpenTelemetry… |
-| 2026-12-16 02:00:45 | [pasu-rules](https://crates.io/crates/pasu-rules) | 0.3.0 | 0 | YAML rule engine for pasu: first match wins, unmatched events are denied |
-| 2026-12-16 02:00:46 | [pasu-ui](https://crates.io/crates/pasu-ui) | 0.3.0 | 0 | Web console for pasu: approve or deny held agent actions and review audit recor… |
-| 2026-12-16 02:10:16 | [reforge-lam](https://crates.io/crates/reforge-lam) | 0.1.0 | 0 | Join unequal text streams side by side with per-column delimiters, prefixes and… |
-| 2026-12-16 02:16:03 | [daf-agents](https://crates.io/crates/daf-agents) | 0.1.0 | 0 | Agentic tool layer over the DAF data-access contract, on rig |
+| 2026-12-16 02:23:22 | [agent-framework-code](https://crates.io/crates/agent-framework-code) | 0.18.0 | 0 | Code intelligence for agent-framework-rs: a host-supplied interface for symbols… |
+| 2026-12-16 02:25:13 | [barnacle_core](https://crates.io/crates/barnacle_core) | 0.1.1 | 0 | Pure CI test, coverage, and workflow timing parsers and data models for barnacle |
+| 2026-12-16 02:25:31 | [barnacle_cli](https://crates.io/crates/barnacle_cli) | 0.1.1 | 0 | CLI for barnacle CI test, coverage, and workflow timing summaries |
+| 2026-12-16 02:28:38 | [reforge-ul](https://crates.io/crates/reforge-ul) | 0.1.0 | 0 | Decode ASCII manual-page overstrikes into styled cells or FreeBSD ul indicator… |
+| 2026-12-16 02:29:27 | [tempori](https://crates.io/crates/tempori) | 0.1.0 | 0 | Velor Tempori SDK |
+| 2026-12-16 02:30:48 | [oxssh](https://crates.io/crates/oxssh) | 0.1.0 | 0 | Drop-in SSH client speaking SSHv2, SSH3, and QuicOxSSH with UDP forwarding and… |
+| 2026-12-16 02:30:56 | [terminal-engine-glyphon](https://crates.io/crates/terminal-engine-glyphon) | 0.1.0 | 0 | Fast, simple 2D text rendering for wgpu |
+| 2026-12-16 02:30:56 | [terminal-engine-render-interop](https://crates.io/crates/terminal-engine-render-interop) | 0.1.0 | 0 | Linux Vulkan DMA-BUF transport for WGPU |
+| 2026-12-16 02:30:56 | [terminal-engine-vt-sys](https://crates.io/crates/terminal-engine-vt-sys) | 0.1.0 | 0 | Raw FFI bindings for libghostty-vt, the Ghostty terminal emulation library |
+| 2026-12-16 02:30:58 | [terminal-engine-vt](https://crates.io/crates/terminal-engine-vt) | 0.1.0 | 0 | Safe Rust API for libghostty-vt, the Ghostty terminal emulation library |
+| 2026-12-16 02:31:00 | [terminal-engine](https://crates.io/crates/terminal-engine) | 0.1.0 | 0 | Ghostty terminal sessions, process transport, independent views and terminal in… |
+| 2026-12-16 02:31:44 | [phi-pii-redact](https://crates.io/crates/phi-pii-redact) | 0.6.0 | 0 | PII/PHI redaction SDK: deterministic rules layer + optional ONNX neural layer,… |
+| 2026-12-16 02:32:49 | [agent-framework-router](https://crates.io/crates/agent-framework-router) | 0.18.0 | 0 | Model routing for agent-framework-rs: policy filters, pins, ranked candidates,… |
+| 2026-12-16 02:32:53 | [agent-framework-sandbox](https://crates.io/crates/agent-framework-sandbox) | 0.18.0 | 0 | Execution boundaries for agent-framework-rs: owned agent processes, their helpe… |
+| 2026-12-16 02:33:03 | [agent-framework-acp](https://crates.io/crates/agent-framework-acp) | 0.18.0 | 0 | Agent Client Protocol (ACP) client for agent-framework-rs: run signed-in coding… |
+| 2026-12-16 02:33:16 | [terminal-engine-operations](https://crates.io/crates/terminal-engine-operations) | 0.1.0 | 0 | Reusable host-executed terminal operation contracts with CLI and MCP adapters |
+| 2026-12-16 02:33:36 | [agent-framework-learning](https://crates.io/crates/agent-framework-learning) | 0.18.0 | 0 | Feedback for agent-framework-rs routing: verification results and ratings kept… |
+| 2026-12-16 02:35:38 | [marshal-infinitary](https://crates.io/crates/marshal-infinitary) | 0.69.0 | 0 | Puts the Infinitary first mate on Marshal: a service that turns live peer messa… |
+| 2026-12-16 02:36:39 | [pasu-inspect-pii-kr](https://crates.io/crates/pasu-inspect-pii-kr) | 0.3.0 | 0 | Use pasu-pii-kr as a pasu Inspector |
+| 2026-12-16 02:36:40 | [pasu-inspect-presidio](https://crates.io/crates/pasu-inspect-presidio) | 0.3.0 | 0 | Read Microsoft Presidio recognizer YAML as a pasu Inspector, reporting what doe… |
+| 2026-12-16 02:36:42 | [pasu-proxy](https://crates.io/crates/pasu-proxy) | 0.3.0 | 0 | LLM API guard: checks proposed tool calls as a reverse proxy, Envoy ext_proc se… |
+| 2026-12-16 02:42:22 | [clad_](https://crates.io/crates/clad_) | 0.4.1 | 0 | Declarative server configuration management — faster than Ansible, smarter than… |
+| 2026-12-16 02:42:49 | [reforge-soelim](https://crates.io/crates/reforge-soelim) | 0.1.0 | 0 | Expand nested .so includes in roff sources into a single byte stream using Free… |
+| 2026-12-16 02:48:48 | [hc-ucd](https://crates.io/crates/hc-ucd) | 1.7.0 | 0 | Unicode character data and code point sets for the regex engines of happy-crack… |
+| 2026-12-16 02:48:55 | [ultrafine-vec](https://crates.io/crates/ultrafine-vec) | 0.0.1 | 0 | Certified INT16-reference exact top-k INT8 vector retrieval engine with integer… |
+| 2026-12-16 02:49:23 | [rig-ultrafine](https://crates.io/crates/rig-ultrafine) | 0.0.1 | 0 | Rig VectorStoreIndex and InsertDocuments integration for ultrafine-vec |
+| 2026-12-16 02:51:01 | [daily-core-sys](https://crates.io/crates/daily-core-sys) | 0.27.0 | 0 | Raw FFI bindings to Daily Core, the native library of the Daily Core SDK |
+| 2026-12-16 02:51:03 | [daily-rs](https://crates.io/crates/daily-rs) | 0.1.0 | 0 | Rust client for Daily built on top of the Daily Core SDK |
+| 2026-12-16 02:57:24 | [alfars-core](https://crates.io/crates/alfars-core) | 0.6.0 | 0 | Platform-agnostic temporal, calendar, codec, digest identity, and build provena… |
+| 2026-12-16 02:57:30 | [alfars-finmath](https://crates.io/crates/alfars-finmath) | 0.6.0 | 0 | Pure-Rust scalar quantitative finance math solvers for options, implied volatil… |
+| 2026-12-16 02:57:44 | [alfars-contracts](https://crates.io/crates/alfars-contracts) | 0.6.0 | 0 | Pure cross-layer financial domain contracts, market data views, and governance… |
+| 2026-12-16 02:57:53 | [alfars-persistence](https://crates.io/crates/alfars-persistence) | 0.6.0 | 0 | Crash-safe atomic filesystem writes, content-addressed storage, checkpoints, LZ… |
+| 2026-12-16 02:58:09 | [alfars-audit](https://crates.io/crates/alfars-audit) | 0.6.0 | 0 | WAL-backed governance audit engine, hash-chained factor decisions, promotion ve… |
+| 2026-12-16 02:59:49 | [reforge-lassq](https://crates.io/crates/reforge-lassq) | 0.1.0 | 0 | Accumulate a scaled sum of squares from iterators or strided slices to compute… |
+| 2026-12-16 03:00:40 | [alfars-data](https://crates.io/crates/alfars-data) | 0.6.0 | 0 | Read-only point-in-time columnar market data plane over Arrow, Parquet Hive lak… |
+| 2026-12-16 03:03:02 | [meridian-drives](https://crates.io/crates/meridian-drives) | 0.4.0 | 0 | External and removable UDisks2 volumes: discovery, classification, mounting, sa… |
+| 2026-12-16 03:09:03 | [tokenprobe-core](https://crates.io/crates/tokenprobe-core) | 0.1.0 | 0 | Core (SDK) of tokenprobe: Trace what agent work cost to what it produced, with… |
+| 2026-12-16 03:09:06 | [tokenprobe](https://crates.io/crates/tokenprobe) | 0.1.0 | 0 | Trace what agent work cost to what it produced, with every number carrying its… |
+| 2026-12-16 03:10:21 | [repame-web-game](https://crates.io/crates/repame-web-game) | 0.1.0 | 0 | The shared shell for repame web-portal games: platform ads/cloud host, UI styli… |
+| 2026-12-16 03:10:35 | [alfars-diag](https://crates.io/crates/alfars-diag) | 0.6.0 | 0 | Factor diagnostics, Rank IC, HAC, BH/BY-FDR, DSR, CSCV-PBO overfitting tests, a… |
+| 2026-12-16 03:11:32 | [erk-scan](https://crates.io/crates/erk-scan) | 0.1.0 | 0 | Finds secrets in text and redacts them, with a report that never holds a secret… |
+| 2026-12-16 03:11:34 | [erk-store](https://crates.io/crates/erk-store) | 0.1.0 | 0 | Stores keyed hashes of known secrets: add, remove and list labels, never a secr… |
+| 2026-12-16 03:12:59 | [lanceotron-rs](https://crates.io/crates/lanceotron-rs) | 0.1.0 | 0 | High-performance pure-Rust implementation of LanceOtron chromatin peak calling… |
+| 2026-12-16 03:15:25 | [reforge-tabs](https://crates.io/crates/reforge-tabs) | 0.1.0 | 0 | Expand tabs or compress spaces in ASCII text with FreeBSD expand and unexpand r… |
 
 ## Data source
 
