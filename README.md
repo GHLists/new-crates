@@ -8,63 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 10:22 UTC
+## Latest list — 2026-12-16 11:18 UTC
 
-New crates published between 2026-12-16 09:18 UTC and 2026-12-16 10:22 UTC.
+New crates published between 2026-12-16 10:22 UTC and 2026-12-16 11:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T10-22-14-109478Z.csv)
+[Full CSV](data/new-crates-2026-12-16T11-18-44-941528Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 09:19:16 | [bald-macho-indirect-slots](https://crates.io/crates/bald-macho-indirect-slots) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-16 09:19:19 | [bald-elf-replace-verified](https://crates.io/crates/bald-elf-replace-verified) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:19:22 | [bald-elf-replace-churn](https://crates.io/crates/bald-elf-replace-churn) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:19:25 | [bald-relink-lazy-patch](https://crates.io/crates/bald-relink-lazy-patch) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:19:28 | [bald-elf-replace-missing](https://crates.io/crates/bald-elf-replace-missing) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:19:58 | [bald-macho-finish-emit](https://crates.io/crates/bald-macho-finish-emit) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:23:30 | [agent-board-sqlite](https://crates.io/crates/agent-board-sqlite) | 0.1.0 | 0 | SQLite connection, transaction and runtime support for agent-board |
-| 2026-12-16 09:23:32 | [agent-board](https://crates.io/crates/agent-board) | 0.1.0 | 0 | Local message passing, durable inboxes and atomic resource leases for cooperati… |
-| 2026-12-16 09:26:10 | [crawlora-threads](https://crates.io/crates/crawlora-threads) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Threads API. Access public post details… |
-| 2026-12-16 09:27:33 | [nanocode-backend-claude](https://crates.io/crates/nanocode-backend-claude) | 1.0.0 | 0 | Claude backend: agent driver, prompts, tools and durability over the Messages c… |
-| 2026-12-16 09:29:08 | [humane-rust](https://crates.io/crates/humane-rust) | 0.1.0 | 0 | File sizes the way macOS Finder shows them, and relative dates in Rails ActionV… |
-| 2026-12-16 09:29:57 | [bald-macho-incr-churn](https://crates.io/crates/bald-macho-incr-churn) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:31:49 | [reforge-units](https://crates.io/crates/reforge-units) | 0.1.0 | 0 | Read a FreeBSD units(1) definitions file, reduce compound measurements and conv… |
-| 2026-12-16 09:35:04 | [zcars](https://crates.io/crates/zcars) | 0.1.0 | 0 | Unofficial Zalo personal account client for Rust, a port of zca-js |
-| 2026-12-16 09:35:05 | [agent-board-cli](https://crates.io/crates/agent-board-cli) | 0.1.0 | 0 | Set up a local agent board in a Cargo project and coordinate workers from the t… |
-| 2026-12-16 09:39:57 | [bald-macho-incr-place](https://crates.io/crates/bald-macho-incr-place) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:41:19 | [crawlora-chromewebstore](https://crates.io/crates/crawlora-chromewebstore) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Chrome Web Store API. Access extension… |
-| 2026-12-16 09:43:05 | [nanocode-backend-codex-client](https://crates.io/crates/nanocode-backend-codex-client) | 1.0.0 | 0 | Codex backend Responses protocol, authentication and transport client |
-| 2026-12-16 09:43:11 | [terraphim-protocol-engine-events](https://crates.io/crates/terraphim-protocol-engine-events) | 3.0.0 | 0 | Protocol-neutral EngineEvent payload contract for TACP |
-| 2026-12-16 09:43:15 | [terraphim_store](https://crates.io/crates/terraphim_store) | 3.0.0 | 0 | Terraphim plain-file store: one checksummed file per key, atomic replace, no lo… |
-| 2026-12-16 09:43:20 | [terraphim_yaml](https://crates.io/crates/terraphim_yaml) | 3.0.0 | 0 | YAML for Terraphim: serde_yaml 0.9 semantics over the saphyr parser, without un… |
-| 2026-12-16 09:46:39 | [reforge-calendar-events](https://crates.io/crates/reforge-calendar-events) | 0.1.0 | 0 | Compute FreeBSD calendar(1) new moons, full moons, equinoxes and solstices for… |
-| 2026-12-16 09:47:32 | [modeling-metamodel](https://crates.io/crates/modeling-metamodel) | 0.0.1 | 0 | Modeling profiles, semantic validation and document operations. |
-| 2026-12-16 09:48:06 | [nanocode-backend-codex](https://crates.io/crates/nanocode-backend-codex) | 1.0.0 | 0 | Codex backend: agent driver, tools and durability over the Responses client |
-| 2026-12-16 09:49:58 | [bald-macho-incr-record](https://crates.io/crates/bald-macho-incr-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 09:50:00 | [molecularrag](https://crates.io/crates/molecularrag) | 0.1.0 | 0 | Minimal client for the MolecularRAG API: turn a PDF or EPUB into Markdown. |
-| 2026-12-16 09:50:14 | [phosphor-host](https://crates.io/crates/phosphor-host) | 0.3.107 | 0 | CLAP and VST3 plugin hosting for the Phosphor DAW |
-| 2026-12-16 09:52:18 | [rolly-tracing](https://crates.io/crates/rolly-tracing) | 1.0.0 | 0 | tracing layer for rolly: spans and events as OTLP traces and logs. |
-| 2026-12-16 09:56:09 | [crawlora-target](https://crates.io/crates/crawlora-target) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Target API. Access product search and d… |
-| 2026-12-16 09:57:09 | [nanocode-backend-pi-tools](https://crates.io/crates/nanocode-backend-pi-tools) | 1.0.0 | 0 | Pi 1.8.0 coding tools: read, bash, edit, and write with exact Pi schemas, trunc… |
-| 2026-12-16 09:58:49 | [reforge-jot](https://crates.io/crates/reforge-jot) | 0.1.0 | 0 | Generate numeric sequences with FreeBSD jot(1) rules for omitted arguments, des… |
-| 2026-12-16 09:59:57 | [bald-macho-prepare](https://crates.io/crates/bald-macho-prepare) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 10:01:55 | [parallax-push-sender](https://crates.io/crates/parallax-push-sender) | 0.10.0 | 0 | Send push notifications from your server to Parallax apps: APNs, FCM v1, Web Pu… |
-| 2026-12-16 10:04:18 | [parallax-web-sign-in](https://crates.io/crates/parallax-web-sign-in) | 0.10.0 | 0 | Sign in through the OS's own browser, and OAuth's code exchange with PKCE, in a… |
-| 2026-12-16 10:04:25 | [parallax-voice-assistant-actions](https://crates.io/crates/parallax-voice-assistant-actions) | 0.10.0 | 0 | Siri and Shortcuts: the app's actions offered as App Shortcuts, so a person can… |
-| 2026-12-16 10:04:31 | [parallax-tray-icon](https://crates.io/crates/parallax-tray-icon) | 0.10.0 | 0 | A tray icon in a Parallax app: an icon, a menu, a small window beside it, and s… |
-| 2026-12-16 10:04:35 | [parallax-system-search](https://crates.io/crates/parallax-system-search) | 0.10.0 | 0 | The system's search: put what the app has in Spotlight, and hear which result t… |
-| 2026-12-16 10:07:30 | [nanocode-backend-pi](https://crates.io/crates/nanocode-backend-pi) | 1.0.0 | 0 | Pi 1.8.0 coding agent backend for nanocode supporting both Anthropic Messages (… |
-| 2026-12-16 10:09:57 | [bald-wasm-incr](https://crates.io/crates/bald-wasm-incr) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 10:10:00 | [parallax-store-review](https://crates.io/crates/parallax-store-review) | 0.10.0 | 0 | Ask the person for a rating with the store's own prompt, on the App Store and G… |
-| 2026-12-16 10:11:10 | [crawlora-pinterest](https://crates.io/crates/crawlora-pinterest) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Pinterest API. Access search, pins, boa… |
-| 2026-12-16 10:11:22 | [format198x-acorn-bbc-micro-bas](https://crates.io/crates/format198x-acorn-bbc-micro-bas) | 0.1.0 | 0 | BBC BASIC II — tokenise numbered text listings into stored program bytes, and l… |
-| 2026-12-16 10:14:11 | [reforge-locatedb](https://crates.io/crates/reforge-locatedb) | 0.1.0 | 0 | Read and write FreeBSD locate databases as raw path bytes with prefix compressi… |
-| 2026-12-16 10:15:54 | [terraphim_engine_events](https://crates.io/crates/terraphim_engine_events) | 3.0.0 | 0 | Shared TACP EngineEvent vocabulary for Terraphim surfaces (Desktop P1 contract… |
-| 2026-12-16 10:17:41 | [nanocode-log-query](https://crates.io/crates/nanocode-log-query) | 1.0.0 | 0 | Read-only SQL and full-text query contracts, multitenant hooks, schema, and pro… |
-| 2026-12-16 10:19:37 | [datumesh-pycache](https://crates.io/crates/datumesh-pycache) | 0.1.0 | 0 | A checked cache of the compiled Python sandbox component for datumesh-local. |
-| 2026-12-16 10:20:00 | [bald-link-lto-plugin](https://crates.io/crates/bald-link-lto-plugin) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 10:20:03 | [parallax-screen-control](https://crates.io/crates/parallax-screen-control) | 0.10.0 | 0 | Lock the screen's rotation, hide the window from screenshots and keep the scree… |
-| 2026-12-16 10:21:53 | [aonyx-rakko-require-changesets](https://crates.io/crates/aonyx-rakko-require-changesets) | 0.1.0 | 0 | A Rakko action that fails a pull request that changes a release unit of Otto wi… |
+| 2026-12-16 10:26:15 | [crawlora-comc](https://crates.io/crates/crawlora-comc) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted COMC API. Access trading-card categorie… |
+| 2026-12-16 10:26:43 | [calabi-client](https://crates.io/crates/calabi-client) | 0.1.1 | 0 | Rust client for the Calabi exchange: REST, WebSocket and transaction signing |
+| 2026-12-16 10:27:58 | [nanocode-log-query-runtime](https://crates.io/crates/nanocode-log-query-runtime) | 1.0.0 | 0 | Turnkey read-only SQL tools and incremental turn-log projector over Nanocode tu… |
+| 2026-12-16 10:28:52 | [terraphim_megahal](https://crates.io/crates/terraphim_megahal) | 3.0.0 | 0 | Faithful Rust port of MegaHAL (Jason Hutchens' second-order Markov chatterbot),… |
+| 2026-12-16 10:30:01 | [parallax-receive-shared-content](https://crates.io/crates/parallax-receive-shared-content) | 0.10.0 | 0 | Your app in the share sheet: text, links, pictures and files other apps share a… |
+| 2026-12-16 10:30:01 | [bald-macho-finish](https://crates.io/crates/bald-macho-finish) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 10:30:55 | [reforge-pchcm](https://crates.io/crates/reforge-pchcm) | 0.1.0 | 0 | Check cubic Hermite curves for monotonicity from supplied values and derivative… |
+| 2026-12-16 10:31:42 | [publet-lint](https://crates.io/crates/publet-lint) | 0.6.0 | 0 | Structural authoring tests for a publet's content (Section 5.7). |
+| 2026-12-16 10:31:46 | [pub-canon](https://crates.io/crates/pub-canon) | 0.6.0 | 0 | Validate canonical CBOR on stdin; emit it unchanged or name the violated rule. |
+| 2026-12-16 10:31:46 | [pub-cid](https://crates.io/crates/pub-cid) | 0.6.0 | 0 | Emit the content identifier of an object read on stdin. |
+| 2026-12-16 10:31:47 | [pub-code-tree](https://crates.io/crates/pub-code-tree) | 0.6.0 | 0 | Parse a Rust source file into a content-addressed tree: every item, and every i… |
+| 2026-12-16 10:31:48 | [pub-merkle](https://crates.io/crates/pub-merkle) | 0.6.0 | 0 | Compute membership and log roots. |
+| 2026-12-16 10:33:50 | [underneath-macros](https://crates.io/crates/underneath-macros) | 0.1.0 | 0 | The #[main] and #[test] attributes of Underneath, a networking library for Rust… |
+| 2026-12-16 10:33:53 | [underneath](https://crates.io/crates/underneath) | 0.1.0 | 0 | A networking library for Rust in which every connection is anonymous by default… |
+| 2026-12-16 10:38:11 | [nanocode-scope](https://crates.io/crates/nanocode-scope) | 1.0.0 | 0 | Resident scopes: a scope's folded state owned by its lease holder for the whole… |
+| 2026-12-16 10:38:47 | [publet-graph](https://crates.io/crates/publet-graph) | 0.6.0 | 0 | Edges, lineage, dependency closures, and equivalence classes. |
+| 2026-12-16 10:39:57 | [bald-macho-incr-clear](https://crates.io/crates/bald-macho-incr-clear) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 10:40:01 | [parallax-print](https://crates.io/crates/parallax-print) | 0.10.0 | 0 | Print a PDF with the OS's own print dialog, on phones and Mac. |
+| 2026-12-16 10:40:39 | [capabilities-manifest](https://crates.io/crates/capabilities-manifest) | 0.1.0 | 0 | Adds behavior-only capability names and the service version to a utoipa OpenAPI… |
+| 2026-12-16 10:41:20 | [crawlora-goldin](https://crates.io/crates/crawlora-goldin) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Goldin API. Access collectible auctions… |
+| 2026-12-16 10:43:11 | [leaf-router](https://crates.io/crates/leaf-router) | 0.1.0 | 0 | A file-based router for CPUI |
+| 2026-12-16 10:43:43 | [reforge-pchbs](https://crates.io/crates/reforge-pchbs) | 0.1.0 | 0 | Convert piecewise cubic Hermite values and derivatives to B-spline knots and co… |
+| 2026-12-16 10:46:50 | [caddyrust](https://crates.io/crates/caddyrust) | 0.1.0 | 0 | Pure Rust library for reading, writing and displaying DWG and DXF drawings. |
+| 2026-12-16 10:47:23 | [nanocode-store-sqlite](https://crates.io/crates/nanocode-store-sqlite) | 1.0.0 | 0 | Native SQLite `Sql` host on an owning worker thread, the one-call native gate l… |
+| 2026-12-16 10:48:22 | [hoppin-encoding](https://crates.io/crates/hoppin-encoding) | 0.1.0 | 0 | Hoppin: multilingual text and character encodings |
+| 2026-12-16 10:48:23 | [hoppin-csv](https://crates.io/crates/hoppin-csv) | 0.1.0 | 0 | Hoppin: CSV / text file processing |
+| 2026-12-16 10:49:58 | [bald-macho-incr-exports](https://crates.io/crates/bald-macho-incr-exports) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 10:50:01 | [parallax-long-running-tasks](https://crates.io/crates/parallax-long-running-tasks) | 0.10.0 | 0 | A job the person started that goes on when the app is closed, with progress sho… |
+| 2026-12-16 10:52:00 | [aurora-toolkit-core](https://crates.io/crates/aurora-toolkit-core) | 0.1.0 | 0 | Aurora Toolkit 核心工具库：定长二进制位图 BitMap 与基于 rust_decimal 的高精度 f64 运算 |
+| 2026-12-16 10:54:08 | [mohammed-math-utils](https://crates.io/crates/mohammed-math-utils) | 0.1.0 | 0 | A simple utility library for math operations |
+| 2026-12-16 10:56:11 | [crawlora-chewy](https://crates.io/crates/crawlora-chewy) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Chewy API. Access pet product search an… |
+| 2026-12-16 10:56:33 | [terraphim_ui_core](https://crates.io/crates/terraphim_ui_core) | 3.0.0 | 0 | DOM-free behaviour core for the Terraphim UI SDK: the token value model, edits… |
+| 2026-12-16 10:57:05 | [nanocode](https://crates.io/crates/nanocode) | 1.0.0 | 0 | Public composition and builders for the Nanocode Rust agent crates |
+| 2026-12-16 10:59:16 | [leaf-router-build](https://crates.io/crates/leaf-router-build) | 0.1.0 | 0 | Build-time route scanner and code generator for leaf-router |
+| 2026-12-16 10:59:39 | [leaf-router-cpui](https://crates.io/crates/leaf-router-cpui) | 0.1.0 | 0 | CPUI adapter for leaf-router |
+| 2026-12-16 10:59:42 | [cargo-leaf](https://crates.io/crates/cargo-leaf) | 0.1.0 | 0 | CLI for scaffolding and inspecting leaf-router projects |
+| 2026-12-16 10:59:58 | [bald-macho-incr-import-declarations](https://crates.io/crates/bald-macho-incr-import-declarations) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 11:00:02 | [parallax-in-app-purchases](https://crates.io/crates/parallax-in-app-purchases) | 0.10.0 | 0 | In-app purchases: products, buy, what the person owns and when it changes, on t… |
+| 2026-12-16 11:01:09 | [reforge-wigner3j](https://crates.io/crates/reforge-wigner3j) | 0.1.0 | 0 | Generate a full sequence of Wigner 3j symbols by varying j1 or m2 with SLATEC's… |
+| 2026-12-16 11:04:38 | [cgp-handler-extra](https://crates.io/crates/cgp-handler-extra) | 0.11.0 | 0 | Reusable handler extensions for Context-Generic Programming. |
+| 2026-12-16 11:04:43 | [cgp-concurrency-runtime](https://crates.io/crates/cgp-concurrency-runtime) | 0.11.0 | 0 | Portable task lifecycle contracts for CGP concurrency. |
+| 2026-12-16 11:04:47 | [cgp-concurrency-macros](https://crates.io/crates/cgp-concurrency-macros) | 0.11.0 | 0 | Compile Hypershell graph definitions for cgp-concurrency. |
+| 2026-12-16 11:04:52 | [cgp-concurrency-tokio](https://crates.io/crates/cgp-concurrency-tokio) | 0.11.0 | 0 | Tokio runtime provider for CGP concurrency components. |
+| 2026-12-16 11:04:57 | [cgp-concurrency-smol](https://crates.io/crates/cgp-concurrency-smol) | 0.11.0 | 0 | Smol runtime provider for CGP concurrency components. |
+| 2026-12-16 11:08:50 | [terraphim_memory](https://crates.io/crates/terraphim_memory) | 3.0.0 | 0 | Terraphim agent memory and learnings as a library: capture, knowledge-graph ret… |
+| 2026-12-16 11:09:58 | [bald-macho-incr-thunks](https://crates.io/crates/bald-macho-incr-thunks) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 11:10:01 | [parallax-global-keyboard-shortcuts](https://crates.io/crates/parallax-global-keyboard-shortcuts) | 0.10.0 | 0 | Keyboard shortcuts that work while another app is in front, in a Parallax app. |
+| 2026-12-16 11:14:46 | [cgp-concurrency](https://crates.io/crates/cgp-concurrency) | 0.11.0 | 0 | Runtime-neutral concurrency components for Context-Generic Programming. |
+| 2026-12-16 11:15:17 | [innoge-laravel-rclone](https://crates.io/crates/innoge-laravel-rclone) | 1.0.0 | 0 | Sync, copy and move files between Laravel Rust disks with rclone |
+| 2026-12-16 11:16:27 | [reforge-pr](https://crates.io/crates/reforge-pr) | 0.1.0 | 0 | Arrange lines of bytes into paginated columns with FreeBSD pr-style spacing, nu… |
+| 2026-12-16 11:16:53 | [sys_monitor](https://crates.io/crates/sys_monitor) | 0.3.0 | 0 | Real-time CPU, Memory, Network & Top-Processes system monitor built with iced a… |
+| 2026-12-16 11:17:49 | [lurq_js_macros](https://crates.io/crates/lurq_js_macros) | 0.1.0 | 0 | The derives and attributes of lurq_js: Rust data, functions, objects and classe… |
 
 ## Data source
 

@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T10:26:15.453989Z,crawlora-comc,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-comc,"Async Rust client for Crawlora's hosted COMC API. Access trading-card categories, listing details, and search. Requires a Crawlora API key."
+2026-12-16T10:26:43.975723Z,calabi-client,0.1.1,0,0,https://github.com/calabixyz/clients,"Rust client for the Calabi exchange: REST, WebSocket and transaction signing"
+2026-12-16T10:27:58.547285Z,nanocode-log-query-runtime,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Turnkey read-only SQL tools and incremental turn-log projector over Nanocode turn logs
+2026-12-16T10:28:52.621622Z,terraphim_megahal,3.0.0,0,0,,"Faithful Rust port of MegaHAL (Jason Hutchens' second-order Markov chatterbot), built on terraphim_sooth."
+2026-12-16T10:30:01.03925Z,parallax-receive-shared-content,0.10.0,0,0,https://github.com/xuckless/parallax,"Your app in the share sheet: text, links, pictures and files other apps share arrive as AppOpened, on iPhone and Android."
+2026-12-16T10:30:01.394426Z,bald-macho-finish,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T10:30:55.067307Z,reforge-pchcm,0.1.0,0,0,,"Check cubic Hermite curves for monotonicity from supplied values and derivatives, including per-interval and near-boundary classifications."
+2026-12-16T10:31:42.974563Z,publet-lint,0.6.0,0,0,https://github.com/Sustenaut/publet,Structural authoring tests for a publet's content (Section 5.7).
+2026-12-16T10:31:46.057676Z,pub-canon,0.6.0,0,0,https://github.com/Sustenaut/publet,Validate canonical CBOR on stdin; emit it unchanged or name the violated rule.
+2026-12-16T10:31:46.779013Z,pub-cid,0.6.0,0,0,https://github.com/Sustenaut/publet,Emit the content identifier of an object read on stdin.
+2026-12-16T10:31:47.54503Z,pub-code-tree,0.6.0,0,0,https://github.com/Sustenaut/publet,"Parse a Rust source file into a content-addressed tree: every item, and every item nested inside it, gets its own CID."
+2026-12-16T10:31:48.324786Z,pub-merkle,0.6.0,0,0,https://github.com/Sustenaut/publet,Compute membership and log roots.
+2026-12-16T10:33:50.851154Z,underneath-macros,0.1.0,0,0,https://github.com/veiledproject/underneath,"The #[main] and #[test] attributes of Underneath, a networking library for Rust in which every connection is anonymous by default. They run async code on its runtime."
+2026-12-16T10:33:53.002734Z,underneath,0.1.0,0,0,https://github.com/veiledproject/underneath,"A networking library for Rust in which every connection is anonymous by default. Nothing to install, no proxy to configure, no server of your own to run."
+2026-12-16T10:38:11.192712Z,nanocode-scope,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Resident scopes: a scope's folded state owned by its lease holder for the whole lease, group-committed commands, content-addressed checkpoints and routing to the holder"
+2026-12-16T10:38:47.202512Z,publet-graph,0.6.0,0,0,https://github.com/Sustenaut/publet,"Edges, lineage, dependency closures, and equivalence classes."
+2026-12-16T10:39:57.569489Z,bald-macho-incr-clear,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T10:40:01.683995Z,parallax-print,0.10.0,0,0,https://github.com/xuckless/parallax,"Print a PDF with the OS's own print dialog, on phones and Mac."
+2026-12-16T10:40:39.621419Z,capabilities-manifest,0.1.0,0,0,https://github.com/fideslayer/capabilities,Adds behavior-only capability names and the service version to a utoipa OpenAPI document
+2026-12-16T10:41:20.589233Z,crawlora-goldin,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-goldin,"Async Rust client for Crawlora's hosted Goldin API. Access collectible auctions, listing details, categories, search, and suggestions. Requires a Crawlora API key."
+2026-12-16T10:43:11.777876Z,leaf-router,0.1.0,0,0,https://github.com/Alaric-senpai/leaf-router,A file-based router for CPUI
+2026-12-16T10:43:43.758803Z,reforge-pchbs,0.1.0,0,0,,Convert piecewise cubic Hermite values and derivatives to B-spline knots and coefficients with SLATEC endpoint and knot reuse rules.
+2026-12-16T10:46:50.535514Z,caddyrust,0.1.0,0,0,https://github.com/manu14357/caddyrust,"Pure Rust library for reading, writing and displaying DWG and DXF drawings."
+2026-12-16T10:47:23.127819Z,nanocode-store-sqlite,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Native SQLite `Sql` host on an owning worker thread, the one-call native gate log over it, the home gate store and its JSONL dump"
+2026-12-16T10:48:22.973388Z,hoppin-encoding,0.1.0,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: multilingual text and character encodings
+2026-12-16T10:48:23.840658Z,hoppin-csv,0.1.0,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: CSV / text file processing
+2026-12-16T10:49:58.191029Z,bald-macho-incr-exports,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T10:50:01.747828Z,parallax-long-running-tasks,0.10.0,0,0,https://github.com/xuckless/parallax,"A job the person started that goes on when the app is closed, with progress shown by the OS: iOS 26's continued processing and Android's foreground service."
+2026-12-16T10:52:00.575651Z,aurora-toolkit-core,0.1.0,0,0,https://cnb.cool/yanzhongkun/rust-toolkit,Aurora Toolkit 核心工具库：定长二进制位图 BitMap 与基于 rust_decimal 的高精度 f64 运算
+2026-12-16T10:54:08.907329Z,mohammed-math-utils,0.1.0,0,0,https://github.com/Mohammed-m-salah/my_utils,A simple utility library for math operations
+2026-12-16T10:56:11.284005Z,crawlora-chewy,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-chewy,"Async Rust client for Crawlora's hosted Chewy API. Access pet product search and details, brands, categories, facets, inventory, variants, identifiers, reviews, and questions. Requires a Crawlora API…"
+2026-12-16T10:56:33.942449Z,terraphim_ui_core,3.0.0,0,0,https://github.com/terraphim/terraphim-ai,"DOM-free behaviour core for the Terraphim UI SDK: the token value model, edits over it, the [@label](type:value) codec, knowledge-graph detection and the auto-pin policy"
+2026-12-16T10:57:05.031141Z,nanocode,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Public composition and builders for the Nanocode Rust agent crates
+2026-12-16T10:59:16.392165Z,leaf-router-build,0.1.0,0,0,https://github.com/Alaric-senpai/leaf-router,Build-time route scanner and code generator for leaf-router
+2026-12-16T10:59:39.425143Z,leaf-router-cpui,0.1.0,0,0,https://github.com/Alaric-senpai/leaf-router,CPUI adapter for leaf-router
+2026-12-16T10:59:42.208054Z,cargo-leaf,0.1.0,0,0,https://github.com/Alaric-senpai/leaf-router,CLI for scaffolding and inspecting leaf-router projects
+2026-12-16T10:59:58.229186Z,bald-macho-incr-import-declarations,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T11:00:02.568414Z,parallax-in-app-purchases,0.10.0,0,0,https://github.com/xuckless/parallax,"In-app purchases: products, buy, what the person owns and when it changes, on the App Store and Google Play."
+2026-12-16T11:01:09.34137Z,reforge-wigner3j,0.1.0,0,0,,Generate a full sequence of Wigner 3j symbols by varying j1 or m2 with SLATEC's scaled forward and backward recurrences.
+2026-12-16T11:04:38.755217Z,cgp-handler-extra,0.11.0,0,0,https://github.com/anrim/cgp-concurrency,Reusable handler extensions for Context-Generic Programming.
+2026-12-16T11:04:43.231885Z,cgp-concurrency-runtime,0.11.0,0,0,https://github.com/anrim/cgp-concurrency,Portable task lifecycle contracts for CGP concurrency.
+2026-12-16T11:04:47.792517Z,cgp-concurrency-macros,0.11.0,0,0,https://github.com/anrim/cgp-concurrency,Compile Hypershell graph definitions for cgp-concurrency.
+2026-12-16T11:04:52.565496Z,cgp-concurrency-tokio,0.11.0,0,0,https://github.com/anrim/cgp-concurrency,Tokio runtime provider for CGP concurrency components.
+2026-12-16T11:04:57.279204Z,cgp-concurrency-smol,0.11.0,0,0,https://github.com/anrim/cgp-concurrency,Smol runtime provider for CGP concurrency components.
+2026-12-16T11:08:50.600105Z,terraphim_memory,3.0.0,0,0,https://git.terraphim.cloud/terraphim/terraphim-clients,"Terraphim agent memory and learnings as a library: capture, knowledge-graph retrieval, corrections and trust-levelled shared learnings over the terraphim-agent on-disk store"
+2026-12-16T11:09:58.24395Z,bald-macho-incr-thunks,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T11:10:01.429503Z,parallax-global-keyboard-shortcuts,0.10.0,0,0,https://github.com/xuckless/parallax,"Keyboard shortcuts that work while another app is in front, in a Parallax app."
+2026-12-16T11:14:46.280262Z,cgp-concurrency,0.11.0,0,0,https://github.com/anrim/cgp-concurrency,Runtime-neutral concurrency components for Context-Generic Programming.
+2026-12-16T11:15:17.191224Z,innoge-laravel-rclone,1.0.0,0,0,https://github.com/InnoGE/laravel-rclone-rust,"Sync, copy and move files between Laravel Rust disks with rclone"
+2026-12-16T11:16:27.308738Z,reforge-pr,0.1.0,0,0,,"Arrange lines of bytes into paginated columns with FreeBSD pr-style spacing, numbering and final-page layout."
+2026-12-16T11:16:53.758208Z,sys_monitor,0.3.0,0,0,https://github.com/AlfredWeirich/SysMonitor,"Real-time CPU, Memory, Network & Top-Processes system monitor built with iced and cartesius"
+2026-12-16T11:17:49.767369Z,lurq_js_macros,0.1.0,0,0,https://github.com/ivanzaida/lurq,"The derives and attributes of lurq_js: Rust data, functions, objects and classes given to JavaScript."
