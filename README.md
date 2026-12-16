@@ -8,92 +8,87 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 13:18 UTC
+## Latest list — 2026-12-16 14:22 UTC
 
-New crates published between 2026-12-16 12:19 UTC and 2026-12-16 13:18 UTC.
+New crates published between 2026-12-16 13:18 UTC and 2026-12-16 14:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T13-18-42-506586Z.csv)
+[Full CSV](data/new-crates-2026-12-16T14-22-52-872396Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 12:20:00 | [bald-elf-diagnostics](https://crates.io/crates/bald-elf-diagnostics) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 12:20:01 | [parallax-charts](https://crates.io/crates/parallax-charts) | 0.10.0 | 1 | Charts for a Parallax app: line, area, bar, pie, radar, candlestick and sankey,… |
-| 2026-12-16 12:21:11 | [parrot-remote](https://crates.io/crates/parrot-remote) | 0.1.0 | 0 | Parrot remote layer: Wire 1.0 framing, TCP/QUIC/MQTT transports, +datum S-expr… |
-| 2026-12-16 12:21:26 | [windig](https://crates.io/crates/windig) | 0.1.10 | 0 | A modern, colorful and complete 'dig' for Windows (and Linux/macOS): UDP/TCP/Do… |
-| 2026-12-16 12:24:36 | [year-month](https://crates.io/crates/year-month) | 0.3.1 | 1 | A year-month type that does not include a day, with ISO 8601 formatting and fis… |
-| 2026-12-16 12:25:55 | [mantelope_text](https://crates.io/crates/mantelope_text) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
-| 2026-12-16 12:28:53 | [reforge-llvm-argv](https://crates.io/crates/reforge-llvm-argv) | 0.1.0 | 0 | Split compiler arguments and configuration bytes using LLVM's GNU and Windows q… |
-| 2026-12-16 12:29:57 | [bald-elf-finish-post-resolution](https://crates.io/crates/bald-elf-finish-post-resolution) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 12:30:02 | [parallax-biometric-unlock](https://crates.io/crates/parallax-biometric-unlock) | 0.10.0 | 0 | Ask the person to prove it is them with face, finger or the device's code, on p… |
-| 2026-12-16 12:30:45 | [parrot-wasm](https://crates.io/crates/parrot-wasm) | 0.1.0 | 0 | Parrot WebAssembly component runtime with Wasmtime, WIT parrot:component@0.1.0,… |
-| 2026-12-16 12:31:38 | [wavey-rt-core](https://crates.io/crates/wavey-rt-core) | 0.1.1 | 0 | Sans-I/O broadcast-grade real-time video transport core (frame-native, SIMD sli… |
-| 2026-12-16 12:31:44 | [wavey-rt-mio](https://crates.io/crates/wavey-rt-mio) | 0.1.1 | 0 | Non-blocking Mio UDP engine for wavey-rt (batching, multipath, Feistel slab, in… |
-| 2026-12-16 12:31:51 | [wavey-rt](https://crates.io/crates/wavey-rt) | 0.1.1 | 0 | Real-time broadcast and mesh media transport runtime, broadcaster, and Rust cli… |
-| 2026-12-16 12:36:07 | [mantelope_tables](https://crates.io/crates/mantelope_tables) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
-| 2026-12-16 12:37:36 | [laravel-harmony](https://crates.io/crates/laravel-harmony) | 0.1.0 | 0 | Share one login session between Laravel PHP, Rust and Go |
-| 2026-12-16 12:39:05 | [infrasonic-lactea-abi](https://crates.io/crates/infrasonic-lactea-abi) | 0.2.3 | 0 | Frozen cross-crate contract for lactea: MilkDrop 2 shader constants, binding la… |
-| 2026-12-16 12:39:05 | [infrasonic-lactea-eel](https://crates.io/crates/infrasonic-lactea-eel) | 0.2.3 | 0 | ns-eel2 / projectm-eval compatible expression language (MilkDrop per-frame/per-… |
-| 2026-12-16 12:39:06 | [infrasonic-lactea-jpeg](https://crates.io/crates/infrasonic-lactea-jpeg) | 0.2.3 | 0 | Baseline/progressive JPEG decoder that reproduces stb_image's output byte for b… |
-| 2026-12-16 12:39:06 | [infrasonic-lactea-preset](https://crates.io/crates/infrasonic-lactea-preset) | 0.2.3 | 0 | MilkDrop .milk / .milk2 preset parser with MilkDrop 2/3 semantics and defaults.… |
-| 2026-12-16 12:39:08 | [infrasonic-lactea-audio](https://crates.io/crates/infrasonic-lactea-audio) | 0.2.3 | 0 | MilkDrop 2 audio analysis: FFT, bass/mid/treb, attenuated values, waveform/spec… |
-| 2026-12-16 12:39:58 | [bald-elf-finish-resolution](https://crates.io/crates/bald-elf-finish-resolution) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 12:40:00 | [parallax-background-tasks](https://crates.io/crates/parallax-background-tasks) | 0.10.0 | 0 | Work the OS runs while the app is closed: a refresh, an overnight job. Wakes th… |
-| 2026-12-16 12:40:45 | [parrot-abi](https://crates.io/crates/parrot-abi) | 0.1.0 | 0 | Parrot native dylib component ABI: repr(C) boundary contract and trusted load/u… |
-| 2026-12-16 12:45:55 | [reforge-wigner6j](https://crates.io/crates/reforge-wigner6j) | 0.1.0 | 0 | Compute Wigner 6j symbols for every allowed j1 in a single scaled recurrence, w… |
-| 2026-12-16 12:46:20 | [mantelope_inventory](https://crates.io/crates/mantelope_inventory) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
-| 2026-12-16 12:49:58 | [bald-elf-replace-again](https://crates.io/crates/bald-elf-replace-again) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 12:49:59 | [raum](https://crates.io/crates/raum) | 0.0.0 | 0 | Robust Algorithms for Understanding and Modelling of 3D space |
-| 2026-12-16 12:50:01 | [parallax-permissions](https://crates.io/crates/parallax-permissions) | 0.10.0 | 0 | The one answer to "may the app" every service crate gives, and a way to open th… |
-| 2026-12-16 12:50:47 | [parrot-cpp-tls](https://crates.io/crates/parrot-cpp-tls) | 0.1.0 | 0 | C ABI / TLS bridge library for Parrot C++ Lite remote interoperability |
-| 2026-12-16 12:51:35 | [simplicity-unchained-jet-abi](https://crates.io/crates/simplicity-unchained-jet-abi) | 0.2.1 | 0 | Interface for native plugins that add custom jets to Simplicity Unchained polic… |
-| 2026-12-16 12:51:38 | [simplicity-unchained-core](https://crates.io/crates/simplicity-unchained-core) | 0.2.1 | 0 | Loads and runs custom Simplicity jets from native plugins |
-| 2026-12-16 12:51:40 | [simplicity-unchained-policy](https://crates.io/crates/simplicity-unchained-policy) | 0.2.1 | 0 | Contracts, policy evaluation and transaction checks of the bitcoin-native and l… |
-| 2026-12-16 12:51:41 | [simplicity-unchained-client](https://crates.io/crates/simplicity-unchained-client) | 0.2.1 | 0 | Adds Simplicity Unchained policies to BDK wallets, and to Liquid |
-| 2026-12-16 12:51:46 | [nono-host](https://crates.io/crates/nono-host) | 0.84.0 | 0 | Host side of a split nono supervisor: serves policy and decides for guests over… |
-| 2026-12-16 12:53:58 | [speculor-abi](https://crates.io/crates/speculor-abi) | 0.1.0 | 0 | Speculor's plugin ABI: the declarations of plugin.h |
-| 2026-12-16 12:54:02 | [speculor-gpu](https://crates.io/crates/speculor-gpu) | 0.1.0 | 0 | The engine's GPUs: Vulkan devices made with ash, which the host lends to plugins |
-| 2026-12-16 12:54:05 | [speculor-mpp](https://crates.io/crates/speculor-mpp) | 0.1.0 | 0 | Rockchip's MPP video decoder, loaded at run time |
-| 2026-12-16 12:54:08 | [speculor-plugin-macros](https://crates.io/crates/speculor-plugin-macros) | 0.1.0 | 0 | The macros of speculor-plugin: #[export], and the Params, Choice and Record der… |
-| 2026-12-16 12:54:13 | [speculor-ffmpeg](https://crates.io/crates/speculor-ffmpeg) | 0.1.0 | 0 | FFmpeg 9.1's libraries, loaded at run time |
-| 2026-12-16 12:54:34 | [vetis-matchers](https://crates.io/crates/vetis-matchers) | 0.1.0 | 0 | Very Tiny Server Static Files support |
-| 2026-12-16 12:56:33 | [mantelope_economy](https://crates.io/crates/mantelope_economy) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
-| 2026-12-16 12:58:11 | [reforge-llvm-version-tuple](https://crates.io/crates/reforge-llvm-version-tuple) | 0.1.0 | 0 | Parse, compare and display one to four numeric version components with LLVM Ver… |
-| 2026-12-16 13:00:00 | [bald-elf-replace-demand-order](https://crates.io/crates/bald-elf-replace-demand-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 13:00:06 | [parallax-app-storage](https://crates.io/crates/parallax-app-storage) | 0.10.0 | 0 | Settings, the right folders and secrets for a Parallax app, as files and the OS… |
-| 2026-12-16 13:00:26 | [eayui-icons](https://crates.io/crates/eayui-icons) | 0.17.0 | 0 | 1,064+ pure Rust GPU SDF rounded-line icons across 47 categories built on eayui… |
-| 2026-12-16 13:00:49 | [parrot-app](https://crates.io/crates/parrot-app) | 0.1.0 | 0 | Parrot declarative application host: AppManifest, CloudProxy WAL delivery, and… |
-| 2026-12-16 13:01:47 | [kanonic-load](https://crates.io/crates/kanonic-load) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:01:50 | [kanonic-tags](https://crates.io/crates/kanonic-tags) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:01:54 | [kanonic-tree](https://crates.io/crates/kanonic-tree) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:01:58 | [kanonic-machine](https://crates.io/crates/kanonic-machine) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:02:01 | [kanonic-commit](https://crates.io/crates/kanonic-commit) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:03:12 | [rages](https://crates.io/crates/rages) | 0.2.0 | 0 | Encrypt whole files with 'age' and structured secrets |
-| 2026-12-16 13:03:20 | [spiral-contract-axum](https://crates.io/crates/spiral-contract-axum) | 0.0.0 | 0 | Axum request and response handling for service contracts (placeholder) |
-| 2026-12-16 13:03:51 | [kanonic-fixture](https://crates.io/crates/kanonic-fixture) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:03:55 | [wormation-plugin-sdk](https://crates.io/crates/wormation-plugin-sdk) | 0.1.0 | 0 | Wormation plugin WIT contract and optional WASM guest bindings |
-| 2026-12-16 13:04:24 | [speculor-host](https://crates.io/crates/speculor-host) | 0.1.0 | 0 | The engine's side of the plugin boundary: loads a plugin and calls it under the… |
-| 2026-12-16 13:05:13 | [strokepack](https://crates.io/crates/strokepack) | 0.1.2 | 0 | Signed, encrypted, post-quantum over-the-air updates that a device can check of… |
-| 2026-12-16 13:05:42 | [strokepack-sfi](https://crates.io/crates/strokepack-sfi) | 0.1.2 | 0 | Private word search that works offline and forgives spelling mistakes. Builds,… |
-| 2026-12-16 13:06:42 | [graphrt-wasm-guest](https://crates.io/crates/graphrt-wasm-guest) | 0.1.0 | 0 | Guest SDK for writing graphrt WebAssembly plugins in Rust. |
-| 2026-12-16 13:06:45 | [mantelope_incremental](https://crates.io/crates/mantelope_incremental) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
-| 2026-12-16 13:07:36 | [infrasonic-lactea-hlsl](https://crates.io/crates/infrasonic-lactea-hlsl) | 0.2.3 | 0 | MilkDrop HLSL (ps_2/ps_3 dialect + include.fx) to WGSL translator. The fork of… |
-| 2026-12-16 13:07:37 | [infrasonic-lactea-render](https://crates.io/crates/infrasonic-lactea-render) | 0.2.3 | 0 | wgpu backend reproducing the MilkDrop 2 frame pipeline; host-provided device, r… |
-| 2026-12-16 13:09:19 | [anoomark-zpl](https://crates.io/crates/anoomark-zpl) | 0.1.0 | 0 | ZPL II parser, linter and SVG preview renderer: check and preview Zebra-style l… |
-| 2026-12-16 13:09:58 | [bald-elf-replace-imports](https://crates.io/crates/bald-elf-replace-imports) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 13:10:01 | [parallax-app-icon](https://crates.io/crates/parallax-app-icon) | 0.10.0 | 0 | What the app's icon can do: long-press actions, a badge number, and progress on… |
-| 2026-12-16 13:11:08 | [parrot-node](https://crates.io/crates/parrot-node) | 0.1.0 | 0 | Parrot standalone node runtime combining actor facade, thread engine, remote TC… |
-| 2026-12-16 13:13:50 | [kanonic-dispute](https://crates.io/crates/kanonic-dispute) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
-| 2026-12-16 13:14:00 | [spatie-laravel-mobile-pass](https://crates.io/crates/spatie-laravel-mobile-pass) | 0.1.0 | 0 | Generate mobile passes for iOS and Android |
-| 2026-12-16 13:14:04 | [rustorb-ifr](https://crates.io/crates/rustorb-ifr) | 0.10.0 | 0 | Read-only CORBA Interface Repository for rustorb |
-| 2026-12-16 13:14:18 | [reforge-llvm-path](https://crates.io/crates/reforge-llvm-path) | 0.1.0 | 0 | Normalize and remap source paths as LLVM does, with explicit POSIX and Windows… |
-| 2026-12-16 13:14:18 | [speculor-plugin](https://crates.io/crates/speculor-plugin) | 0.1.0 | 0 | Writing a Speculor plugin in Rust: what it declares, its instance, and the spc_… |
-| 2026-12-16 13:14:20 | [terraphim_tools](https://crates.io/crates/terraphim_tools) | 3.0.0 | 0 | One tool registry (ToolSpec, Tool, ToolRegistry) shared by Terraphim's MCP, ACP… |
-| 2026-12-16 13:15:08 | [hookwall](https://crates.io/crates/hookwall) | 0.1.0 | 0 | A <5MB, zero-dependency Rust real-time security firewall for AI coding agents. |
-| 2026-12-16 13:15:08 | [fantastic-team](https://crates.io/crates/fantastic-team) | 0.0.0 | 0 | fantastic team — reserved |
-| 2026-12-16 13:15:22 | [airsik](https://crates.io/crates/airsik) | 0.1.0 | 0 | Reads and changes the settings of SiK telemetry radios: 3DR, Holybro and RFD900… |
-| 2026-12-16 13:16:57 | [mantelope_gpu](https://crates.io/crates/mantelope_gpu) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
-| 2026-12-16 13:17:00 | [ferrosonic-tui](https://crates.io/crates/ferrosonic-tui) | 0.8.0 | 0 | A terminal-based Subsonic music client with bit-perfect audio playback |
-| 2026-12-16 13:18:40 | [infrasonic-lactea](https://crates.io/crates/infrasonic-lactea) | 0.2.3 | 0 | MilkDrop engine: preset + expressions + audio + shaders driving lactea-render.… |
+| 2026-12-16 13:18:46 | [remotebrowser](https://crates.io/crates/remotebrowser) | 0.1.0 | 0 | Rust client for the Remote Browser REST API |
+| 2026-12-16 13:19:58 | [bald-elf-replace-population](https://crates.io/crates/bald-elf-replace-population) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 13:20:01 | [parallax-os-surfaces](https://crates.io/crates/parallax-os-surfaces) | 0.10.0 | 0 | What Parallax's Live Activities and home-screen widgets share: surfaces describ… |
+| 2026-12-16 13:22:10 | [publet-cli](https://crates.io/crates/publet-cli) | 0.6.0 | 0 | The `pub` command: local-first reading, composing, and proposing. |
+| 2026-12-16 13:22:59 | [publet-settle](https://crates.io/crates/publet-settle) | 0.6.0 | 0 | Settlement traits and a null implementation. |
+| 2026-12-16 13:23:50 | [kanonic-api](https://crates.io/crates/kanonic-api) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
+| 2026-12-16 13:24:19 | [speculor-domains](https://crates.io/crates/speculor-domains) | 0.1.0 | 0 | Contracts between the plugins of one problem area: the records their tables car… |
+| 2026-12-16 13:24:53 | [astlynx](https://crates.io/crates/astlynx) | 0.2.1 | 0 | Local multi-worktree code intelligence and effect traces |
+| 2026-12-16 13:25:10 | [pub-cat](https://crates.io/crates/pub-cat) | 0.6.0 | 0 | Emit objects by identifier from a store. |
+| 2026-12-16 13:25:58 | [pub-cite](https://crates.io/crates/pub-cite) | 0.6.0 | 0 | Check that a document's citations resolve (Section 8). |
+| 2026-12-16 13:26:29 | [pub-closure](https://crates.io/crates/pub-closure) | 0.6.0 | 0 | Graph query over a store of objects. |
+| 2026-12-16 13:26:57 | [pub-delta](https://crates.io/crates/pub-delta) | 0.6.0 | 0 | Apply generation records to a membership and verify the result. |
+| 2026-12-16 13:27:09 | [rialo-feature-set](https://crates.io/crates/rialo-feature-set) | 0.28.0 | 0 | The block feature space of the system, its feature mappings, and the feature se… |
+| 2026-12-16 13:27:10 | [mantelope_viewer](https://crates.io/crates/mantelope_viewer) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
+| 2026-12-16 13:28:12 | [xlsx-intact-derive](https://crates.io/crates/xlsx-intact-derive) | 0.2.0 | 0 | The derive macro for xlsx_intact::Row: Excel table rows as Rust structs. Use it… |
+| 2026-12-16 13:28:27 | [jadeview](https://crates.io/crates/jadeview) | 0.1.0 | 0 | Rust SDK for building Windows desktop apps with JadeView and WebView2 |
+| 2026-12-16 13:29:45 | [infrasonic-lactea-host](https://crates.io/crates/infrasonic-lactea-host) | 0.2.3 | 0 | Host-side helpers shared by the lactea binaries and the C API: directory textur… |
+| 2026-12-16 13:29:52 | [reforge-sqlite-pattern](https://crates.io/crates/reforge-sqlite-pattern) | 0.1.0 | 0 | Match UTF-8 text with SQLite GLOB and LIKE rules, including Unicode escape char… |
+| 2026-12-16 13:29:58 | [bald-elf-replace-relay](https://crates.io/crates/bald-elf-replace-relay) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 13:30:00 | [parallax-media-keys](https://crates.io/crates/parallax-media-keys) | 0.10.0 | 0 | Play, pause, next and what is playing, on the lock screen, the media overlay an… |
+| 2026-12-16 13:30:34 | [forward-sdk](https://crates.io/crates/forward-sdk) | 26.12.2 | 0 | Rust SDK for the Forward Networks REST API. |
+| 2026-12-16 13:32:08 | [distrohop](https://crates.io/crates/distrohop) | 0.1.0 | 0 | Distro hop without reinstalling. |
+| 2026-12-16 13:33:50 | [kanonic-gpu](https://crates.io/crates/kanonic-gpu) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
+| 2026-12-16 13:34:18 | [speculor-plugin-gpu](https://crates.io/crates/speculor-plugin-gpu) | 0.1.0 | 0 | A plugin's side of the GPU its host lends: buffers, compute pipelines and the c… |
+| 2026-12-16 13:34:25 | [geiserx_ts_netns](https://crates.io/crates/geiserx_ts_netns) | 0.68.0 | 0 | underlay socket bypass (SO_MARK on Linux, IP_BOUND_IF on macOS) |
+| 2026-12-16 13:36:07 | [throng-economy](https://crates.io/crates/throng-economy) | 0.5.14 | 0 | throng Economic Node: a realized-earnings ledger, opportunity discovery and a h… |
+| 2026-12-16 13:36:08 | [throng-swarmnet](https://crates.io/crates/throng-swarmnet) | 0.5.14 | 0 | throng swarm network: Noise XX links with per-node keys, signed enrollment, tas… |
+| 2026-12-16 13:36:10 | [throng-router](https://crates.io/crates/throng-router) | 0.5.14 | 0 | throng swarm coordinator for OpenWrt routers: plans jobs with a model, schedule… |
+| 2026-12-16 13:36:35 | [pub-divergence](https://crates.io/crates/pub-divergence) | 0.6.0 | 0 | Graph query over a store of objects. |
+| 2026-12-16 13:37:23 | [mantelope_engine](https://crates.io/crates/mantelope_engine) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
+| 2026-12-16 13:37:49 | [kh-lang-core](https://crates.io/crates/kh-lang-core) | 0.3.0 | 0 | Zero-dependency Khmer text segmentation: words, grapheme clusters, sentences, d… |
+| 2026-12-16 13:39:58 | [bald-fast-relink](https://crates.io/crates/bald-fast-relink) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 13:40:02 | [ascua](https://crates.io/crates/ascua) | 0.0.0 | 0 | Ascua Browser: a lightweight web browser shell written in Rust with swappable e… |
+| 2026-12-16 13:40:14 | [parallax-dock-panels](https://crates.io/crates/parallax-dock-panels) | 0.10.0 | 0 | Dockable panels for a Parallax app: tab groups, side and bottom docks, drag to… |
+| 2026-12-16 13:40:21 | [forcepad](https://crates.io/crates/forcepad) | 0.1.0 | 0 | Touchpad gestures for Rust applications, from native events or raw contact fram… |
+| 2026-12-16 13:40:33 | [guictl](https://crates.io/crates/guictl) | 0.6.0 | 0 | Control a desktop GUI from the command line, for AI agents. |
+| 2026-12-16 13:41:10 | [sfs-reader](https://crates.io/crates/sfs-reader) | 0.1.1 | 0 | Decodes binary SmartFoxServer 2X SFSObject data into Rust types |
+| 2026-12-16 13:42:10 | [xlsx-intact](https://crates.io/crates/xlsx-intact) | 0.2.0 | 0 | Read, create and edit Excel .xlsx/.xlsm files without losing what you did not t… |
+| 2026-12-16 13:43:50 | [kanonic-lutgen](https://crates.io/crates/kanonic-lutgen) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
+| 2026-12-16 13:44:20 | [speculor-testing](https://crates.io/crates/speculor-testing) | 0.1.0 | 0 | Tests a plugin as the engine runs it: the conformance checks every plugin passe… |
+| 2026-12-16 13:44:54 | [reforge-covar](https://crates.io/crates/reforge-covar) | 0.1.0 | 0 | Recover an unscaled least-squares covariance matrix and numerical rank from a p… |
+| 2026-12-16 13:44:55 | [webai-provider](https://crates.io/crates/webai-provider) | 3.0.1 | 0 | Idiomatic Rust SDK and raw C99 FFI bindings backed by libwebaiprovider |
+| 2026-12-16 13:45:39 | [webai-provider-browser-auth](https://crates.io/crates/webai-provider-browser-auth) | 3.0.1 | 0 | Optional desktop browser profile and cookie extraction add-on for webai-provider |
+| 2026-12-16 13:47:16 | [gogs](https://crates.io/crates/gogs) | 0.1.1 | 0 | Command-line client for Gogs, in the spirit of gh for GitHub. |
+| 2026-12-16 13:47:36 | [mantelope_bench](https://crates.io/crates/mantelope_bench) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
+| 2026-12-16 13:49:23 | [utopia-mqtt](https://crates.io/crates/utopia-mqtt) | 0.1.0 | 0 | MQTT 3.1.1 and 5 packets, subscriptions and transport-independent broker dispat… |
+| 2026-12-16 13:49:58 | [bald-layout-bin](https://crates.io/crates/bald-layout-bin) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 13:50:06 | [parallax-data-table](https://crates.io/crates/parallax-data-table) | 0.10.0 | 0 | A data table for a Parallax app: virtualized rows and columns, sorting, resizin… |
+| 2026-12-16 13:53:31 | [cathedral](https://crates.io/crates/cathedral) | 0.0.1 | 0 | Durable files, no-follow filesystem calls, password encryption, Styx tokens, ca… |
+| 2026-12-16 13:53:49 | [kanonic-tokenizer](https://crates.io/crates/kanonic-tokenizer) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
+| 2026-12-16 13:54:21 | [speculor-draw](https://crates.io/crates/speculor-draw) | 0.1.0 | 0 | What a plugin draws on its frames: shapes, text and images written once into a… |
+| 2026-12-16 13:55:27 | [moxml](https://crates.io/crates/moxml) | 0.1.8 | 0 | The moxml XML processing model — Rust implementation (model + harmonization lay… |
+| 2026-12-16 13:57:48 | [mantelope_testrun](https://crates.io/crates/mantelope_testrun) | 0.0.0 | 0 | Name reserved for the Mantelope 2D game engine. This release holds no code. |
+| 2026-12-16 13:58:06 | [send-rs](https://crates.io/crates/send-rs) | 0.13.0 | 0 | A TUI client for WhatsApp and Telegram in one interface |
+| 2026-12-16 13:59:58 | [bald-layout-script-relocatable](https://crates.io/crates/bald-layout-script-relocatable) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 14:00:00 | [parallax-command-palette](https://crates.io/crates/parallax-command-palette) | 0.10.0 | 0 | A command palette for a Parallax app: a search field over a filtered list of co… |
+| 2026-12-16 14:00:36 | [reforge-llvm-ir-escape](https://crates.io/crates/reforge-llvm-ir-escape) | 0.1.0 | 0 | Format LLVM IR identifiers and escape or decode arbitrary byte strings using LL… |
+| 2026-12-16 14:01:16 | [utopia-messaging](https://crates.io/crates/utopia-messaging) | 0.1.0 | 0 | Async SMS, push and chat delivery with per-recipient outcomes. |
+| 2026-12-16 14:03:51 | [kanonic-cli](https://crates.io/crates/kanonic-cli) | 0.0.1 | 0 | Deterministic, verifiable inference for frontier AI models. Placeholder; see th… |
+| 2026-12-16 14:04:20 | [ydentifi](https://crates.io/crates/ydentifi) | 0.2.0 | 0 | Client for the Ydentifi relying-party API |
+| 2026-12-16 14:05:20 | [unitsdb-rs](https://crates.io/crates/unitsdb-rs) | 0.1.0 | 0 | Source-pinned UnitsDB register and lookup tables |
+| 2026-12-16 14:06:13 | [so-infer](https://crates.io/crates/so-infer) | 0.5.0 | 0 | Composable three-paradigm statistical inference kernel (multi-stage HC0/CR0/HAC… |
+| 2026-12-16 14:07:08 | [apollosim-rope](https://crates.io/crates/apollosim-rope) | 0.1.0 | 0 | Assembly and loading of the AGC core rope for apollosim |
+| 2026-12-16 14:07:10 | [apollosim-agc](https://crates.io/crates/apollosim-agc) | 0.1.0 | 0 | Apollo Guidance Computer interface and implementations for apollosim |
+| 2026-12-16 14:07:12 | [apollosim-sim](https://crates.io/crates/apollosim-sim) | 0.1.0 | 0 | Flight dynamics, environment and scenarios of apollosim (no I/O) |
+| 2026-12-16 14:07:14 | [apollosim-tui](https://crates.io/crates/apollosim-tui) | 0.1.0 | 0 | Terminal front-end of apollosim: layout, widgets, theme and input |
+| 2026-12-16 14:07:16 | [apollosim](https://crates.io/crates/apollosim) | 0.1.0 | 0 | A graphical terminal simulator of the Apollo missions, built around the Apollo… |
+| 2026-12-16 14:09:59 | [bald-link-lto-generated](https://crates.io/crates/bald-link-lto-generated) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 14:10:08 | [parallax-rich-text](https://crates.io/crates/parallax-rich-text) | 0.10.0 | 0 | Rich text for a Parallax app: Markdown and HTML drawn as selectable, streaming… |
+| 2026-12-16 14:14:53 | [reforge-sqlite-base85](https://crates.io/crates/reforge-sqlite-base85) | 0.1.0 | 0 | Stream binary data to and from SQLite's Base85 text format with 80-column wrapp… |
+| 2026-12-16 14:18:01 | [completype-store](https://crates.io/crates/completype-store) | 0.3.0 | 0 | Versioned, serverless storage of immutable segment files on local disk, S3, GCS… |
+| 2026-12-16 14:19:58 | [bald-macho-incr-tables](https://crates.io/crates/bald-macho-incr-tables) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 14:19:59 | [parallax-notifications](https://crates.io/crates/parallax-notifications) | 0.10.0 | 0 | Notifications for Parallax apps: show, schedule, buttons, reply and the badge c… |
 
 ## Data source
 

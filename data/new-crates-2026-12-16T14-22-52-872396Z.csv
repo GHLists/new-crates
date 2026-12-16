@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T13:18:46.091413Z,remotebrowser,0.1.0,0,0,https://github.com/remotebrowser/sdk-rust,Rust client for the Remote Browser REST API
+2026-12-16T13:19:58.371491Z,bald-elf-replace-population,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T13:20:01.494755Z,parallax-os-surfaces,0.10.0,0,0,https://github.com/xuckless/parallax,"What Parallax's Live Activities and home-screen widgets share: surfaces described in Rust, drawn by the OS outside the app."
+2026-12-16T13:22:10.896741Z,publet-cli,0.6.0,0,0,https://github.com/Sustenaut/publet,"The `pub` command: local-first reading, composing, and proposing."
+2026-12-16T13:22:59.022555Z,publet-settle,0.6.0,0,0,https://github.com/Sustenaut/publet,Settlement traits and a null implementation.
+2026-12-16T13:23:50.614416Z,kanonic-api,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:24:19.190706Z,speculor-domains,0.1.0,0,0,,Contracts between the plugins of one problem area: the records their tables carry
+2026-12-16T13:24:53.602942Z,astlynx,0.2.1,0,0,https://github.com/qisoft/astlynx,Local multi-worktree code intelligence and effect traces
+2026-12-16T13:25:10.70419Z,pub-cat,0.6.0,0,0,https://github.com/Sustenaut/publet,Emit objects by identifier from a store.
+2026-12-16T13:25:58.751508Z,pub-cite,0.6.0,0,0,https://github.com/Sustenaut/publet,Check that a document's citations resolve (Section 8).
+2026-12-16T13:26:29.966021Z,pub-closure,0.6.0,0,0,https://github.com/Sustenaut/publet,Graph query over a store of objects.
+2026-12-16T13:26:57.159438Z,pub-delta,0.6.0,0,0,https://github.com/Sustenaut/publet,Apply generation records to a membership and verify the result.
+2026-12-16T13:27:09.416466Z,rialo-feature-set,0.28.0,0,0,https://github.com/SubzeroLabs/rialo,"The block feature space of the system, its feature mappings, and the feature set: a versioned record of which features are enabled, with its bound, written once and instantiated per feature-set versi…"
+2026-12-16T13:27:10.871095Z,mantelope_viewer,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T13:28:12.383211Z,xlsx-intact-derive,0.2.0,0,0,https://github.com/senolbasyigit/xlsx-intact,The derive macro for xlsx_intact::Row: Excel table rows as Rust structs. Use it through the xlsx-intact crate.
+2026-12-16T13:28:27.607736Z,jadeview,0.1.0,0,0,https://github.com/JadeViewDocs/jadeview-rust,Rust SDK for building Windows desktop apps with JadeView and WebView2
+2026-12-16T13:29:45.488429Z,infrasonic-lactea-host,0.2.3,0,0,https://github.com/FionaPreroll/lactea,"Host-side helpers shared by the lactea binaries and the C API: directory texture provider, image decoding, headless GPU setup, WAV reading. The fork of Lactea that infrasonic uses."
+2026-12-16T13:29:52.069317Z,reforge-sqlite-pattern,0.1.0,0,0,,"Match UTF-8 text with SQLite GLOB and LIKE rules, including Unicode escape characters and SQLite 3.46.1 match codes."
+2026-12-16T13:29:58.412183Z,bald-elf-replace-relay,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T13:30:00.07713Z,parallax-media-keys,0.10.0,0,0,https://github.com/xuckless/parallax,"Play, pause, next and what is playing, on the lock screen, the media overlay and the keyboard's media keys."
+2026-12-16T13:30:34.994842Z,forward-sdk,26.12.2,0,0,https://github.com/forwardnetworks/forward-rust-sdk,Rust SDK for the Forward Networks REST API.
+2026-12-16T13:32:08.445733Z,distrohop,0.1.0,0,0,https://github.com/y0sif/distrohop,Distro hop without reinstalling.
+2026-12-16T13:33:50.701283Z,kanonic-gpu,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:34:18.550824Z,speculor-plugin-gpu,0.1.0,0,0,,"A plugin's side of the GPU its host lends: buffers, compute pipelines and the commands of record_gpu, with ash"
+2026-12-16T13:34:25.917813Z,geiserx_ts_netns,0.68.0,0,0,https://github.com/GeiserX/tailscale-rs,"underlay socket bypass (SO_MARK on Linux, IP_BOUND_IF on macOS)"
+2026-12-16T13:36:07.723733Z,throng-economy,0.5.14,0,0,https://github.com/Mattbusel/throng,"throng Economic Node: a realized-earnings ledger, opportunity discovery and a hard policy engine for an always-on revenue node (OpenWrt or any host)."
+2026-12-16T13:36:08.807969Z,throng-swarmnet,0.5.14,0,0,https://github.com/Mattbusel/throng,"throng swarm network: Noise XX links with per-node keys, signed enrollment, tasks and results, mDNS discovery, SSRF guard."
+2026-12-16T13:36:10.381069Z,throng-router,0.5.14,0,0,https://github.com/Mattbusel/throng,"throng swarm coordinator for OpenWrt routers: plans jobs with a model, schedules them, dispatches tasks to workers over Noise links, accepts only engine-verified results."
+2026-12-16T13:36:35.155691Z,pub-divergence,0.6.0,0,0,https://github.com/Sustenaut/publet,Graph query over a store of objects.
+2026-12-16T13:37:23.688978Z,mantelope_engine,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T13:37:49.649753Z,kh-lang-core,0.3.0,0,0,https://github.com/BunhourLong/kh-lang,"Zero-dependency Khmer text segmentation: words, grapheme clusters, sentences, digit conversion."
+2026-12-16T13:39:58.392152Z,bald-fast-relink,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T13:40:02.264244Z,ascua,0.0.0,0,0,https://github.com/ascua-browser/ascua,"Ascua Browser: a lightweight web browser shell written in Rust with swappable engines (WebView2, Servo). Work in progress; this release reserves the name."
+2026-12-16T13:40:14.695263Z,parallax-dock-panels,0.10.0,0,0,https://github.com/xuckless/parallax,"Dockable panels for a Parallax app: tab groups, side and bottom docks, drag to rearrange, zoom and a saved layout, in one look."
+2026-12-16T13:40:21.216407Z,forcepad,0.1.0,0,0,https://github.com/sepcnt/forcepad,"Touchpad gestures for Rust applications, from native events or raw contact frames"
+2026-12-16T13:40:33.280062Z,guictl,0.6.0,0,0,https://github.com/RaresBaa/guictl,"Control a desktop GUI from the command line, for AI agents."
+2026-12-16T13:41:10.093928Z,sfs-reader,0.1.1,0,0,https://github.com/kaanoz1/sfs-reader,Decodes binary SmartFoxServer 2X SFSObject data into Rust types
+2026-12-16T13:42:10.53984Z,xlsx-intact,0.2.0,0,0,https://github.com/senolbasyigit/xlsx-intact,"Read, create and edit Excel .xlsx/.xlsm files without losing what you did not touch: untouched parts, VBA macros, charts and pivot tables are kept byte for byte."
+2026-12-16T13:43:50.544943Z,kanonic-lutgen,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:44:20.628766Z,speculor-testing,0.1.0,0,0,,"Tests a plugin as the engine runs it: the conformance checks every plugin passes, and a node whose host keeps what the plugin asks of it"
+2026-12-16T13:44:54.593132Z,reforge-covar,0.1.0,0,0,,Recover an unscaled least-squares covariance matrix and numerical rank from a pivoted QR factor using MINPACK COVAR.
+2026-12-16T13:44:55.398847Z,webai-provider,3.0.1,0,0,https://github.com/TahsinCr/webai-provider,Idiomatic Rust SDK and raw C99 FFI bindings backed by libwebaiprovider
+2026-12-16T13:45:39.471665Z,webai-provider-browser-auth,3.0.1,0,0,https://github.com/TahsinCr/webai-provider,Optional desktop browser profile and cookie extraction add-on for webai-provider
+2026-12-16T13:47:16.770779Z,gogs,0.1.1,0,0,https://git.kilork.org/gogs/cli,"Command-line client for Gogs, in the spirit of gh for GitHub."
+2026-12-16T13:47:36.289464Z,mantelope_bench,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T13:49:23.11239Z,utopia-mqtt,0.1.0,0,0,https://github.com/appwrite/appwrite,"MQTT 3.1.1 and 5 packets, subscriptions and transport-independent broker dispatch."
+2026-12-16T13:49:58.249827Z,bald-layout-bin,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T13:50:06.038716Z,parallax-data-table,0.10.0,0,0,https://github.com/xuckless/parallax,"A data table for a Parallax app: virtualized rows and columns, sorting, resizing, frozen columns, row and cell selection."
+2026-12-16T13:53:31.571548Z,cathedral,0.0.1,0,0,,"Durable files, no-follow filesystem calls, password encryption, Styx tokens, caches, process runners, listeners, telnet, logging and axum layers"
+2026-12-16T13:53:49.941492Z,kanonic-tokenizer,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:54:21.504379Z,speculor-draw,0.1.0,0,0,,"What a plugin draws on its frames: shapes, text and images written once into a list, drawn on the CPU or in a compute shader on the GPU"
+2026-12-16T13:55:27.276151Z,moxml,0.1.8,0,0,https://github.com/lutaml/moxml-rs,The moxml XML processing model — Rust implementation (model + harmonization layer over leptris-rs)
+2026-12-16T13:57:48.748693Z,mantelope_testrun,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T13:58:06.622384Z,send-rs,0.13.0,0,0,https://github.com/pedromarquetti/send-rs,A TUI client for WhatsApp and Telegram in one interface
+2026-12-16T13:59:58.265155Z,bald-layout-script-relocatable,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T14:00:00.608061Z,parallax-command-palette,0.10.0,0,0,https://github.com/xuckless/parallax,"A command palette for a Parallax app: a search field over a filtered list of commands, with groups, key binding hints and keyboard navigation."
+2026-12-16T14:00:36.118846Z,reforge-llvm-ir-escape,0.1.0,0,0,,Format LLVM IR identifiers and escape or decode arbitrary byte strings using LLVM 19.1.7 rules without allocating.
+2026-12-16T14:01:16.324833Z,utopia-messaging,0.1.0,0,0,https://github.com/appwrite/appwrite,"Async SMS, push and chat delivery with per-recipient outcomes."
+2026-12-16T14:03:51.788053Z,kanonic-cli,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T14:04:20.051892Z,ydentifi,0.2.0,0,0,https://github.com/ydentifi/rust,Client for the Ydentifi relying-party API
+2026-12-16T14:05:20.882693Z,unitsdb-rs,0.1.0,0,0,https://github.com/unitsml/unitsdb-rs,Source-pinned UnitsDB register and lookup tables
+2026-12-16T14:06:13.690102Z,so-infer,0.5.0,0,0,https://github.com/EthanNOV56/StatOxide,"Composable three-paradigm statistical inference kernel (multi-stage HC0/CR0/HAC/Driscoll-Kraay, paired ResamplingPlan BCa, joint Bayesian PosteriorEstimate, and structured EvidenceReport) for StatOxi…"
+2026-12-16T14:07:08.44334Z,apollosim-rope,0.1.0,0,0,https://github.com/jjmartres/apollosim,Assembly and loading of the AGC core rope for apollosim
+2026-12-16T14:07:10.526036Z,apollosim-agc,0.1.0,0,0,https://github.com/jjmartres/apollosim,Apollo Guidance Computer interface and implementations for apollosim
+2026-12-16T14:07:12.198624Z,apollosim-sim,0.1.0,0,0,https://github.com/jjmartres/apollosim,"Flight dynamics, environment and scenarios of apollosim (no I/O)"
+2026-12-16T14:07:14.12294Z,apollosim-tui,0.1.0,0,0,https://github.com/jjmartres/apollosim,"Terminal front-end of apollosim: layout, widgets, theme and input"
+2026-12-16T14:07:16.063362Z,apollosim,0.1.0,0,0,https://github.com/jjmartres/apollosim,"A graphical terminal simulator of the Apollo missions, built around the Apollo Guidance Computer"
+2026-12-16T14:09:59.928667Z,bald-link-lto-generated,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T14:10:08.074361Z,parallax-rich-text,0.10.0,0,0,https://github.com/xuckless/parallax,"Rich text for a Parallax app: Markdown and HTML drawn as selectable, streaming text with tables, code blocks, task lists and images."
+2026-12-16T14:14:53.179562Z,reforge-sqlite-base85,0.1.0,0,0,,Stream binary data to and from SQLite's Base85 text format with 80-column wrapping and no heap allocation.
+2026-12-16T14:18:01.710087Z,completype-store,0.3.0,0,0,https://github.com/sayef/completype,"Versioned, serverless storage of immutable segment files on local disk, S3, GCS or Azure, shared by completype and completype-fts"
+2026-12-16T14:19:58.255458Z,bald-macho-incr-tables,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T14:19:59.615388Z,parallax-notifications,0.10.0,0,0,https://github.com/xuckless/parallax,"Notifications for Parallax apps: show, schedule, buttons, reply and the badge count, on every target that has them."
