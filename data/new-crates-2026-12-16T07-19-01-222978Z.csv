@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T06:20:46.854218Z,asin,0.1.0,0,0,https://absock.net/x/asin.git,asin
+2026-12-16T06:22:00.920993Z,asys,0.1.0,0,0,https://absock.net/x/asys.git,asys
+2026-12-16T06:23:01.047562Z,cpui-icon,0.3.0,0,0,https://github.com/ohos-rs/cpui-icon,"Tree-shaken Lucide icons, custom SVG vectors, and raster image icon component for CPUI."
+2026-12-16T06:23:15.994276Z,magilingua,0.2.0,0,0,https://github.com/magitech-ai/magilingua,"An agent-native programming language: capability effects, contracts, and checked budgets as language semantics"
+2026-12-16T06:27:34.718077Z,nanocode-computer-repl,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"The Sky-compatible cua_repl tools over an MCP computer provider, and the browser extension host"
+2026-12-16T06:29:47.878025Z,reforge-dogleg,0.1.0,0,0,,Compute a scaled MINPACK dogleg trust-region step directly from a packed QR factor and projected right-hand side.
+2026-12-16T06:30:01.161546Z,irontelemetry,0.1.0,0,0,https://github.com/nervosys/IronTelemetry,"Opt-out usage telemetry for the NERVOSYS apps: OTLP/JSON traces, per-install registration and two-tier device data."
+2026-12-16T06:33:21.858449Z,cloud139,5.0.0,0,0,https://github.com/Cnotech/cloud139,Rust client for China Mobile Cloud Drive
+2026-12-16T06:34:24.319033Z,cloud139-cli,5.0.0,0,0,https://github.com/Cnotech/cloud139,Command-line client for China Mobile Cloud Drive
+2026-12-16T06:34:47.714995Z,dbmcp-app,0.25.0,0,0,https://github.com/haymon-ai/dbmcp,Application builder and lifecycle for dbmcp
+2026-12-16T06:34:50.130929Z,dbmcp-mcp,0.25.0,0,0,https://github.com/haymon-ai/dbmcp,MCP adapter for dbmcp
+2026-12-16T06:34:53.681527Z,dbmcp-source,0.25.0,0,0,https://github.com/haymon-ai/dbmcp,Types every dbmcp source shares
+2026-12-16T06:34:56.920588Z,dbmcp-sql-error,0.25.0,0,0,https://github.com/haymon-ai/dbmcp,Value-free SQL error types for dbmcp
+2026-12-16T06:37:47.676949Z,nanocode-mcp,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Portable Model Context Protocol client contracts, session engine, SSE parsing and OAuth helpers"
+2026-12-16T06:43:06.551395Z,reforge-r1updt,0.1.0,0,0,,Update a packed triangular or lower trapezoidal factor after a rank-one change and reuse the MINPACK rotations on other matrices.
+2026-12-16T06:45:59.554176Z,cargo-berth,0.1.0,0,0,https://github.com/shuruheel/cargo-berth,"Bounded build-dir slot pool, CoW seeding, and surgical artifact GC for multi-worktree Cargo & AI coding agents"
+2026-12-16T06:48:03.047011Z,nanocode-mcp-http,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Streamable HTTP transport and native OAuth flows for the Nanocode MCP client
+2026-12-16T06:53:28.610269Z,arca-rs-documents,0.2.0,0,0,https://github.com/yhibo/arca-rs,Offline invoice data and verification QR payloads for Argentina's ARCA (formerly AFIP)
+2026-12-16T06:54:05.276286Z,clipkit,0.1.0,0,0,https://github.com/weihyo/clipkit,"Read, write and watch the system clipboard on macOS, Windows, X11 and Wayland."
+2026-12-16T06:55:29.252784Z,doc-ratio,0.1.0,0,0,https://github.com/Josen-B/doc-ratio,"Measure Rust documentation coverage by Cargo package, group, and overall scope"
+2026-12-16T06:55:33.318054Z,arca-rs-pdf,0.2.0,0,0,https://github.com/yhibo/arca-rs,Offline A4 and thermal PDF receipts for ARCA documents with a verifiable QR code
+2026-12-16T06:57:10.278467Z,nanocode-mcp-events,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Durable MCP 2026-07-28 tasks and events drivers, state stores, sinks and SQL adapter"
+2026-12-16T06:57:39.708731Z,reforge-rwupdt,0.1.0,0,0,,Append a least-squares observation in place and return its residual component and Givens rotations using MINPACK QR row updates.
+2026-12-16T07:00:22.866569Z,relate-codec-markdown,1.7.0,0,0,https://github.com/relatedb/relate,The markdown vault folder codec (frontmatter notes as a graph) for the Relate graph database
+2026-12-16T07:00:38.086454Z,gulla,0.1.0,0,0,https://github.com/Cruxia-Labs,Open Apple Silicon compute primitives and Virtual-FP64 TwoSum library.
+2026-12-16T07:00:41.723941Z,gula,0.1.0,0,0,https://github.com/Cruxia-Labs,Compact 4-letter Apple Silicon compute toolkit and Virtual-FP64 TwoSum library.
+2026-12-16T07:00:45.198369Z,metalcloud,0.1.0,0,0,https://github.com/Cruxia-Labs,Apple Silicon datacenter ring AllReduce planner and volatile memory zeroization core.
+2026-12-16T07:00:48.720561Z,gulla-fp64,0.1.0,0,0,https://github.com/Cruxia-Labs,Pure-Rust no_std IEEE-754 f32 Knuth TwoSum and Dekker TwoProd Virtual-FP64 crate.
+2026-12-16T07:00:52.494869Z,metalcloud-verify,0.1.0,0,0,https://github.com/Cruxia-Labs,Zero-dependency no_std SHA-256 and constant-time receipt verification core.
+2026-12-16T07:02:18.345853Z,arca-rs-invoicing,0.2.0,0,0,https://github.com/yhibo/arca-rs,"Offline drafts, exact tax totals and typed WSFEv1, MTXCA, export and tourism requests for Argentina's ARCA"
+2026-12-16T07:02:34.332258Z,arca-rs-registry,0.2.0,0,0,https://github.com/yhibo/arca-rs,Typed taxpayer registry lookups and offline matching for Argentina's ARCA
+2026-12-16T07:02:46.940893Z,arca-rs-checks,0.2.0,0,0,https://github.com/yhibo/arca-rs,"Validate and reconcile Argentine ARCA WSCDC voucher checks for CAE, CAEA and CAI"
+2026-12-16T07:03:42.743913Z,arca-rs-workflows,0.2.0,0,0,https://github.com/yhibo/arca-rs,Local checks and typed recovery queries for Argentine ARCA sector services
+2026-12-16T07:07:22.342357Z,nanocode-process,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Reusable native process and PTY execution
+2026-12-16T07:07:36.741419Z,pearl-terminal,0.1.0,0,0,https://github.com/OverbearingPearl/pearl-terminal,"The terminal lease the pearl screens share: probe, guard, and an event-driven runtime."
+2026-12-16T07:09:50.979118Z,xlsynth-bx-stdlib,0.92.0,0,0,https://github.com/xlsynth/xlsynth-crate,"The BX standard library: reusable hardware blocks, DSLX functions, and formal verification helpers"
+2026-12-16T07:13:29.72723Z,gs-engine,0.2.0,0,0,https://github.com/nanithefkuc/gs-engine,Generic-field genus-zero Guruswami-Sudan and Kotter-Vardy algebraic list-decoding engine
+2026-12-16T07:13:55.668717Z,arca-rs-cli,0.2.0,0,0,https://github.com/yhibo/arca-rs,"ARCA en tu terminal · Facturación, padrón, homologación y herramientas para desarrolladores"
+2026-12-16T07:15:58.444463Z,reforge-numval-c,0.1.0,0,0,,Validate a fixed-width ASCII amount with GnuCOBOL 3.2 NUMVAL-C rules and return an exact decimal or the first error position.
+2026-12-16T07:16:13.614547Z,tautology,0.0.1,0,0,https://github.com/BenjaminLucier/tautology,The tautology.dev CLI.
+2026-12-16T07:17:40.106249Z,nanocode-mcp-tools,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"MCP tool discovery, catalog, Streamable HTTP and native process adapters"
