@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T12:20:00.20632Z,bald-elf-diagnostics,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T12:20:01.434692Z,parallax-charts,0.10.0,1,1,https://github.com/xuckless/parallax,"Charts for a Parallax app: line, area, bar, pie, radar, candlestick and sankey, read from the theme."
+2026-12-16T12:21:11.789185Z,parrot-remote,0.1.0,0,0,https://github.com/parrot-forest/parrot,"Parrot remote layer: Wire 1.0 framing, TCP/QUIC/MQTT transports, +datum S-expr codec, and federation routing"
+2026-12-16T12:21:26.851415Z,windig,0.1.10,0,0,https://github.com/cumulus13/windig,"A modern, colorful and complete 'dig' for Windows (and Linux/macOS): UDP/TCP/DoT/DoH, DNSSEC records, +trace, JSON output."
+2026-12-16T12:24:36.823721Z,year-month,0.3.1,1,1,https://github.com/kuroyasu67/year-month,"A year-month type that does not include a day, with ISO 8601 formatting and fiscal year support"
+2026-12-16T12:25:55.139181Z,mantelope_text,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T12:28:53.840166Z,reforge-llvm-argv,0.1.0,0,0,,"Split compiler arguments and configuration bytes using LLVM's GNU and Windows quoting rules, with optional line markers."
+2026-12-16T12:29:57.937254Z,bald-elf-finish-post-resolution,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T12:30:02.068673Z,parallax-biometric-unlock,0.10.0,0,0,https://github.com/xuckless/parallax,"Ask the person to prove it is them with face, finger or the device's code, on phones, Mac and Windows."
+2026-12-16T12:30:45.541839Z,parrot-wasm,0.1.0,0,0,https://github.com/parrot-forest/parrot,"Parrot WebAssembly component runtime with Wasmtime, WIT parrot:component@0.1.0, and fuel/epoch sandbox"
+2026-12-16T12:31:38.464931Z,wavey-rt-core,0.1.1,0,0,https://github.com/wavey-ai/wavey-rt,"Sans-I/O broadcast-grade real-time video transport core (frame-native, SIMD sliding-window RLNC FEC + coded ARQ, 1-RTT crypto, multipath)"
+2026-12-16T12:31:44.459408Z,wavey-rt-mio,0.1.1,0,0,https://github.com/wavey-ai/wavey-rt,"Non-blocking Mio UDP engine for wavey-rt (batching, multipath, Feistel slab, indexed timers)"
+2026-12-16T12:31:51.715179Z,wavey-rt,0.1.1,0,0,https://github.com/wavey-ai/wavey-rt,"Real-time broadcast and mesh media transport runtime, broadcaster, and Rust client SDK (MIT)"
+2026-12-16T12:36:07.845715Z,mantelope_tables,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T12:37:36.945469Z,laravel-harmony,0.1.0,0,0,https://github.com/outafrica/laravel-harmony,"Share one login session between Laravel PHP, Rust and Go"
+2026-12-16T12:39:05.206089Z,infrasonic-lactea-abi,0.2.3,0,0,https://github.com/FionaPreroll/lactea,"Frozen cross-crate contract for lactea: MilkDrop 2 shader constants, binding layout, vertex format, dump layout. The fork of Lactea that infrasonic uses."
+2026-12-16T12:39:05.810562Z,infrasonic-lactea-eel,0.2.3,0,0,https://github.com/FionaPreroll/lactea,ns-eel2 / projectm-eval compatible expression language (MilkDrop per-frame/per-vertex code). The fork of Lactea that infrasonic uses.
+2026-12-16T12:39:06.41484Z,infrasonic-lactea-jpeg,0.2.3,0,0,https://github.com/FionaPreroll/lactea,Baseline/progressive JPEG decoder that reproduces stb_image's output byte for byte (the decoder projectM loads user textures with). The fork of Lactea that infrasonic uses.
+2026-12-16T12:39:06.843512Z,infrasonic-lactea-preset,0.2.3,0,0,https://github.com/FionaPreroll/lactea,MilkDrop .milk / .milk2 preset parser with MilkDrop 2/3 semantics and defaults. The fork of Lactea that infrasonic uses.
+2026-12-16T12:39:08.041054Z,infrasonic-lactea-audio,0.2.3,0,0,https://github.com/FionaPreroll/lactea,"MilkDrop 2 audio analysis: FFT, bass/mid/treb, attenuated values, waveform/spectrum buffers. The fork of Lactea that infrasonic uses."
+2026-12-16T12:39:58.443619Z,bald-elf-finish-resolution,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T12:40:00.636394Z,parallax-background-tasks,0.10.0,0,0,https://github.com/xuckless/parallax,"Work the OS runs while the app is closed: a refresh, an overnight job. Wakes the app's Rust side with no window."
+2026-12-16T12:40:45.01845Z,parrot-abi,0.1.0,0,0,https://github.com/parrot-forest/parrot,Parrot native dylib component ABI: repr(C) boundary contract and trusted load/unload protocol
+2026-12-16T12:45:55.281979Z,reforge-wigner6j,0.1.0,0,0,,"Compute Wigner 6j symbols for every allowed j1 in a single scaled recurrence, with single or double precision and a caller-provided buffer."
+2026-12-16T12:46:20.677725Z,mantelope_inventory,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T12:49:58.77148Z,bald-elf-replace-again,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T12:49:59.247352Z,raum,0.0.0,0,0,https://github.com/hubernikus/raum,Robust Algorithms for Understanding and Modelling of 3D space
+2026-12-16T12:50:01.220857Z,parallax-permissions,0.10.0,0,0,https://github.com/xuckless/parallax,"The one answer to ""may the app"" every service crate gives, and a way to open the app's settings page."
+2026-12-16T12:50:47.560383Z,parrot-cpp-tls,0.1.0,0,0,https://github.com/parrot-forest/parrot,C ABI / TLS bridge library for Parrot C++ Lite remote interoperability
+2026-12-16T12:51:35.61145Z,simplicity-unchained-jet-abi,0.2.1,0,0,https://github.com/BlockstreamResearch/simplicity-unchained,Interface for native plugins that add custom jets to Simplicity Unchained policies
+2026-12-16T12:51:38.154596Z,simplicity-unchained-core,0.2.1,0,0,https://github.com/BlockstreamResearch/simplicity-unchained,Loads and runs custom Simplicity jets from native plugins
+2026-12-16T12:51:40.358427Z,simplicity-unchained-policy,0.2.1,0,0,https://github.com/BlockstreamResearch/simplicity-unchained,"Contracts, policy evaluation and transaction checks of the bitcoin-native and liquid-native profiles"
+2026-12-16T12:51:41.841248Z,simplicity-unchained-client,0.2.1,0,0,https://github.com/BlockstreamResearch/simplicity-unchained,"Adds Simplicity Unchained policies to BDK wallets, and to Liquid"
+2026-12-16T12:51:46.950057Z,nono-host,0.84.0,0,0,https://github.com/nolabs-ai/nono,Host side of a split nono supervisor: serves policy and decides for guests over vsock
+2026-12-16T12:53:58.177016Z,speculor-abi,0.1.0,0,0,,Speculor's plugin ABI: the declarations of plugin.h
+2026-12-16T12:54:02.230635Z,speculor-gpu,0.1.0,0,0,,"The engine's GPUs: Vulkan devices made with ash, which the host lends to plugins"
+2026-12-16T12:54:05.314715Z,speculor-mpp,0.1.0,0,0,,"Rockchip's MPP video decoder, loaded at run time"
+2026-12-16T12:54:08.596546Z,speculor-plugin-macros,0.1.0,0,0,,"The macros of speculor-plugin: #[export], and the Params, Choice and Record derives"
+2026-12-16T12:54:13.306925Z,speculor-ffmpeg,0.1.0,0,0,,"FFmpeg 9.1's libraries, loaded at run time"
+2026-12-16T12:54:34.079299Z,vetis-matchers,0.1.0,0,0,https://github.com/vetis-server/vetis-static,Very Tiny Server Static Files support
+2026-12-16T12:56:33.351768Z,mantelope_economy,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T12:58:11.37511Z,reforge-llvm-version-tuple,0.1.0,0,0,,"Parse, compare and display one to four numeric version components with LLVM VersionTuple semantics, including optional overflow checks."
+2026-12-16T13:00:00.896899Z,bald-elf-replace-demand-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T13:00:06.554359Z,parallax-app-storage,0.10.0,0,0,https://github.com/xuckless/parallax,"Settings, the right folders and secrets for a Parallax app, as files and the OS's keychain."
+2026-12-16T13:00:26.362655Z,eayui-icons,0.17.0,0,0,https://github.com/Eay-Core/eayui,"1,064+ pure Rust GPU SDF rounded-line icons across 47 categories built on eayui-core."
+2026-12-16T13:00:49.436929Z,parrot-app,0.1.0,0,0,https://github.com/parrot-forest/parrot,"Parrot declarative application host: AppManifest, CloudProxy WAL delivery, and Wasm/dylib assembly"
+2026-12-16T13:01:47.141092Z,kanonic-load,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:01:50.902733Z,kanonic-tags,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:01:54.777854Z,kanonic-tree,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:01:58.602592Z,kanonic-machine,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:02:01.838476Z,kanonic-commit,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:03:12.522533Z,rages,0.2.0,0,0,https://github.com/pepa65/rages,Encrypt whole files with 'age' and structured secrets
+2026-12-16T13:03:20.991033Z,spiral-contract-axum,0.0.0,0,0,https://github.com/spiraldb/spiraldb,Axum request and response handling for service contracts (placeholder)
+2026-12-16T13:03:51.067669Z,kanonic-fixture,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:03:55.021322Z,wormation-plugin-sdk,0.1.0,0,0,https://github.com/wormation/plugin-sdk,Wormation plugin WIT contract and optional WASM guest bindings
+2026-12-16T13:04:24.644769Z,speculor-host,0.1.0,0,0,,The engine's side of the plugin boundary: loads a plugin and calls it under the fault guard
+2026-12-16T13:05:13.619106Z,strokepack,0.1.2,0,0,https://github.com/steleios-tech/strokepack,"Signed, encrypted, post-quantum over-the-air updates that a device can check offline"
+2026-12-16T13:05:42.636649Z,strokepack-sfi,0.1.2,0,0,https://github.com/steleios-tech/strokepack,"Private word search that works offline and forgives spelling mistakes. Builds, opens and searches encrypted word indexes (SFI v3)"
+2026-12-16T13:06:42.352557Z,graphrt-wasm-guest,0.1.0,0,0,https://github.com/Graphrt/graphrt,Guest SDK for writing graphrt WebAssembly plugins in Rust.
+2026-12-16T13:06:45.050115Z,mantelope_incremental,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T13:07:36.781054Z,infrasonic-lactea-hlsl,0.2.3,0,0,https://github.com/FionaPreroll/lactea,MilkDrop HLSL (ps_2/ps_3 dialect + include.fx) to WGSL translator. The fork of Lactea that infrasonic uses.
+2026-12-16T13:07:37.078716Z,infrasonic-lactea-render,0.2.3,0,0,https://github.com/FionaPreroll/lactea,"wgpu backend reproducing the MilkDrop 2 frame pipeline; host-provided device, renders into any texture. The fork of Lactea that infrasonic uses."
+2026-12-16T13:09:19.126379Z,anoomark-zpl,0.1.0,0,0,https://github.com/anoo-ai/anoomark,"ZPL II parser, linter and SVG preview renderer: check and preview Zebra-style label code without a printer."
+2026-12-16T13:09:58.753918Z,bald-elf-replace-imports,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T13:10:01.2744Z,parallax-app-icon,0.10.0,0,0,https://github.com/xuckless/parallax,"What the app's icon can do: long-press actions, a badge number, and progress on the taskbar or Dock."
+2026-12-16T13:11:08.13032Z,parrot-node,0.1.0,0,0,https://github.com/parrot-forest/parrot,"Parrot standalone node runtime combining actor facade, thread engine, remote TCP/QUIC, and directory services"
+2026-12-16T13:13:50.364698Z,kanonic-dispute,0.0.1,0,0,https://github.com/rafajaw/kanonic,"Deterministic, verifiable inference for frontier AI models. Placeholder; see the repository."
+2026-12-16T13:14:00.471773Z,spatie-laravel-mobile-pass,0.1.0,0,0,https://github.com/spatie/laravel-mobile-pass-rust,Generate mobile passes for iOS and Android
+2026-12-16T13:14:04.092875Z,rustorb-ifr,0.10.0,0,0,https://github.com/rustorb/rustorb,Read-only CORBA Interface Repository for rustorb
+2026-12-16T13:14:18.459703Z,reforge-llvm-path,0.1.0,0,0,,"Normalize and remap source paths as LLVM does, with explicit POSIX and Windows styles for raw byte paths on any host."
+2026-12-16T13:14:18.635835Z,speculor-plugin,0.1.0,0,0,,"Writing a Speculor plugin in Rust: what it declares, its instance, and the spc_plugin it exports"
+2026-12-16T13:14:20.002588Z,terraphim_tools,3.0.0,0,0,https://github.com/terraphim/terraphim-ai,"One tool registry (ToolSpec, Tool, ToolRegistry) shared by Terraphim's MCP, ACP and TACP hosts"
+2026-12-16T13:15:08.042436Z,hookwall,0.1.0,0,0,https://github.com/joey-zhou/hookwall,"A <5MB, zero-dependency Rust real-time security firewall for AI coding agents."
+2026-12-16T13:15:08.571502Z,fantastic-team,0.0.0,0,0,,fantastic team — reserved
+2026-12-16T13:15:22.73288Z,airsik,0.1.0,0,0,https://gitlab.com/hb9fxx/airsik,"Reads and changes the settings of SiK telemetry radios: 3DR, Holybro and RFD900 radios and their clones."
+2026-12-16T13:16:57.949355Z,mantelope_gpu,0.0.0,0,0,,Name reserved for the Mantelope 2D game engine. This release holds no code.
+2026-12-16T13:17:00.582415Z,ferrosonic-tui,0.8.0,0,0,https://github.com/jaidaken/ferrosonic,A terminal-based Subsonic music client with bit-perfect audio playback
+2026-12-16T13:18:40.951666Z,infrasonic-lactea,0.2.3,0,0,https://github.com/FionaPreroll/lactea,MilkDrop engine: preset + expressions + audio + shaders driving lactea-render. Embeddable into any wgpu host. The fork of Lactea that infrasonic uses.
