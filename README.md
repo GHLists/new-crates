@@ -8,72 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 23:19 UTC
+## Latest list — 2026-12-16 00:20 UTC
 
-New crates published between 2026-12-15 22:19 UTC and 2026-12-15 23:19 UTC.
+New crates published between 2026-12-15 23:19 UTC and 2026-12-16 00:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-15T23-19-15-687236Z.csv)
+[Full CSV](data/new-crates-2026-12-16T00-20-52-977676Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-15 22:20:59 | [ironcore-subscription-client](https://crates.io/crates/ironcore-subscription-client) | 0.11.0 | 0 | The client IronCore Labs products embed to check in with the subscription conso… |
-| 2026-12-15 22:22:01 | [akart](https://crates.io/crates/akart) | 0.1.0 | 0 | Agents Cart - agent detection and system probes |
-| 2026-12-15 22:22:14 | [openapp-text](https://crates.io/crates/openapp-text) | 0.2.5 | 0 | The OpenApp text subsystem: text models, carets, IME composition, selection and… |
-| 2026-12-15 22:22:28 | [openapp-i18n](https://crates.io/crates/openapp-i18n) | 0.2.5 | 0 | Internationalization for OpenApp: Fluent messages, ICU4X formatting, locale neg… |
-| 2026-12-15 22:22:38 | [openapp-scene](https://crates.io/crates/openapp-scene) | 0.2.5 | 0 | A scene graph for custom 2D graphics in OpenApp, with a pan and zoom scene view… |
-| 2026-12-15 22:23:08 | [openapp-widgets](https://crates.io/crates/openapp-widgets) | 0.2.5 | 0 | The OpenApp widget library: the concrete controls applications compose. Interna… |
-| 2026-12-15 22:23:22 | [openapp-devtools](https://crates.io/crates/openapp-devtools) | 0.2.5 | 0 | The OpenApp DevTools window: trace ring buffer, inspection panes and debug over… |
-| 2026-12-15 22:24:00 | [hslint](https://crates.io/crates/hslint) | 0.3.1 | 0 | A fast Rust drop-in replacement for HLint, the Haskell linter |
-| 2026-12-15 22:27:32 | [openapp](https://crates.io/crates/openapp) | 0.2.5 | 0 | A native, general-purpose desktop UI framework for Rust, rendered with Skia on… |
-| 2026-12-15 22:31:32 | [pgmig-sql](https://crates.io/crates/pgmig-sql) | 0.2.0 | 0 | pgmig's SQL text handling: statement splitting with source positions and `-- pg… |
-| 2026-12-15 22:31:38 | [catchlight-project](https://crates.io/crates/catchlight-project) | 0.0.0 | 0 | Reserves the name for Catchlight; the first release follows |
-| 2026-12-15 22:31:41 | [catchlight-project-file](https://crates.io/crates/catchlight-project-file) | 0.0.0 | 0 | Reserves the name for Catchlight; the first release follows |
-| 2026-12-15 22:31:47 | [pgmig-config](https://crates.io/crates/pgmig-config) | 0.2.0 | 0 | pgmig's project configuration: `pgmig.toml` parsing, environments and `${VAR}`… |
-| 2026-12-15 22:31:54 | [pgmig-migrate](https://crates.io/crates/pgmig-migrate) | 0.2.0 | 0 | pgmig's migration directory: file naming and order, the chained sum file, and t… |
-| 2026-12-15 22:32:21 | [pgmig-lint](https://crates.io/crates/pgmig-lint) | 0.2.0 | 0 | pgmig's lint engine: rules over the semantic change each migration statement ma… |
-| 2026-12-15 22:32:49 | [pgmig-ffi](https://crates.io/crates/pgmig-ffi) | 0.2.0 | 0 | pgmig over a C ABI: JSON request in, JSON response out, for Go and other langua… |
-| 2026-12-15 22:33:54 | [reforge-fmtcheck](https://crates.io/crates/reforge-fmtcheck) | 0.1.0 | 0 | Compare printf placeholders using FreeBSD fmtcheck rules and report the first d… |
-| 2026-12-15 22:33:57 | [sky-json](https://crates.io/crates/sky-json) | 0.1.0 | 0 | Core types for the Sky Json (.sky.json) and Sky Config Json (.skyconfig.json) f… |
-| 2026-12-15 22:34:32 | [skygen](https://crates.io/crates/skygen) | 0.1.0 | 0 | Generates pixel-art skies from Sky Config Json (.skyconfig.json) recipes. |
-| 2026-12-15 22:37:08 | [r3v-voxelizer](https://crates.io/crates/r3v-voxelizer) | 0.1.0 | 0 | Turns point clouds into an occupancy voxel map by ray casting, on the CPU or GPU |
-| 2026-12-15 22:37:11 | [stylo-cli](https://crates.io/crates/stylo-cli) | 0.2.0 | 0 | Declarative font manager for Linux and macOS |
-| 2026-12-15 22:37:19 | [r3v-renderer](https://crates.io/crates/r3v-renderer) | 0.1.0 | 0 | Headless GPU renderer for voxel maps and URDF robots |
-| 2026-12-15 22:39:30 | [oliviadb-observe](https://crates.io/crates/oliviadb-observe) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:39:42 | [oliviadb-core](https://crates.io/crates/oliviadb-core) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:39:59 | [oliviadb-memory](https://crates.io/crates/oliviadb-memory) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:40:07 | [oliviadb-schema](https://crates.io/crates/oliviadb-schema) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:40:14 | [oliviadb-shm](https://crates.io/crates/oliviadb-shm) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:41:35 | [guiraffe](https://crates.io/crates/guiraffe) | 0.0.1 | 0 | GUIraffe: a fast, composable GUI toolkit for Rust built on GPUI. Early release;… |
-| 2026-12-15 22:46:08 | [oliviadb-backfill](https://crates.io/crates/oliviadb-backfill) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:46:23 | [shoya](https://crates.io/crates/shoya) | 0.14.0 | 0 | A terminal app for AI-assisted English→German light-novel translation (EPUB imp… |
-| 2026-12-15 22:48:36 | [actor-store-pg](https://crates.io/crates/actor-store-pg) | 0.1.0 | 0 | Runtime-agnostic PostgreSQL StateStore, EventJournal, TaggedEventStream, Snapsh… |
-| 2026-12-15 22:49:00 | [reforge-geom-lba](https://crates.io/crates/reforge-geom-lba) | 0.1.0 | 0 | Parse FreeBSD GEOM and gpart sizes or offsets into whole sectors and bytes, che… |
-| 2026-12-15 22:51:16 | [directus-testkit](https://crates.io/crates/directus-testkit) | 0.1.0 | 0 | Fault-injection test utilities; path-only dev-dependency, never ships in the AP… |
-| 2026-12-15 22:52:29 | [pyod-rs](https://crates.io/crates/pyod-rs) | 0.1.0 | 0 | Outlier and anomaly detection in pure Rust: a port of PyOD's detectors with a P… |
-| 2026-12-15 22:52:35 | [oliviadb-models](https://crates.io/crates/oliviadb-models) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 22:52:51 | [directus-core](https://crates.io/crates/directus-core) | 0.1.0 | 0 | Kernel of the Rust Directus migration: exception taxonomy, wire envelopes, shar… |
-| 2026-12-15 22:53:56 | [gpui-kit-winui](https://crates.io/crates/gpui-kit-winui) | 0.1.0 | 0 | WinUI 3 (Windows 11) design tokens and controls for Longbridge GPUI Kit |
-| 2026-12-15 22:55:00 | [postscribe](https://crates.io/crates/postscribe) | 0.1.42 | 0 | Postscribe reads page-description languages and paints them through one graphic… |
-| 2026-12-15 22:55:07 | [postscribe-cli](https://crates.io/crates/postscribe-cli) | 0.1.42 | 0 | Command-line adapter for the Postscribe engine. |
-| 2026-12-15 22:56:04 | [cotter-derive](https://crates.io/crates/cotter-derive) | 0.2.0-alpha.1 | 0 | Derives for cotter: the application lifecycle bridge |
-| 2026-12-15 22:56:08 | [cotter-codec-derive](https://crates.io/crates/cotter-codec-derive) | 0.2.0-alpha.1 | 0 | Derive macros for cotter-codec |
-| 2026-12-15 22:56:14 | [cotter-codec](https://crates.io/crates/cotter-codec) | 0.2.0-alpha.1 | 0 | Cap'n Proto layout and encoding for plain Rust types, without a schema compiler |
-| 2026-12-15 22:56:18 | [cotter-rpc-derive](https://crates.io/crates/cotter-rpc-derive) | 0.2.0-alpha.1 | 0 | Derives for cotter-rpc: the `#[rpc]` trait rewrite and error enums |
-| 2026-12-15 22:56:27 | [cotter-rpc](https://crates.io/crates/cotter-rpc) | 0.2.0-alpha.1 | 0 | Structural RPC over Cap'n Proto for Rust traits, without capnp-rpc |
-| 2026-12-15 22:58:23 | [xenseal-cli](https://crates.io/crates/xenseal-cli) | 0.1.0 | 0 | Command-line tool for xenseal: post-quantum (ML-DSA-65 + Ed25519, RFC 10073) fi… |
-| 2026-12-15 22:59:48 | [niti-internal](https://crates.io/crates/niti-internal) | 0.1.0 | 0 | An internal crate of niti, shared by niti and niti-driver; not meant to be used… |
-| 2026-12-15 22:59:58 | [niti](https://crates.io/crates/niti) | 0.1.0 | 0 | Schema lock for nitinol declarations: checks the wire shape of events and snaps… |
-| 2026-12-15 23:00:13 | [niti-driver](https://crates.io/crates/niti-driver) | 0.1.0 | 0 | An internal crate of niti: the compiler niti runs on each workspace member; not… |
-| 2026-12-15 23:00:25 | [daf-resilience](https://crates.io/crates/daf-resilience) | 0.1.0 | 0 | Resilience primitives for the Data Access Factory (DAF) |
-| 2026-12-15 23:03:52 | [edeng-normalize](https://crates.io/crates/edeng-normalize) | 0.1.0-alpha.1 | 0 | Number types and number reading for eDeng |
-| 2026-12-15 23:03:55 | [reforge-netgroup](https://crates.io/crates/reforge-netgroup) | 0.1.0 | 0 | Parse local FreeBSD netgroup files and expand nested groups into host, user and… |
-| 2026-12-15 23:03:55 | [edeng](https://crates.io/crates/edeng) | 0.1.0-alpha.1 | 0 | Text to phonemes for speech engines, with language rules in plain data files |
-| 2026-12-15 23:03:56 | [edeng-kmr](https://crates.io/crates/edeng-kmr) | 0.1.0-alpha.1 | 0 | The Kurmanji language pack for eDeng |
-| 2026-12-15 23:03:56 | [edeng-testkit](https://crates.io/crates/edeng-testkit) | 0.1.0-alpha.1 | 0 | Runs the examples and golden tests of eDeng language packs |
-| 2026-12-15 23:05:01 | [oliviadb-mcp](https://crates.io/crates/oliviadb-mcp) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 23:08:29 | [sqlws-lsp](https://crates.io/crates/sqlws-lsp) | 0.7.0 | 0 | Language server for SQLWS directives. |
-| 2026-12-15 23:11:03 | [oliviadb-engine-dli](https://crates.io/crates/oliviadb-engine-dli) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
-| 2026-12-15 23:15:17 | [lspm](https://crates.io/crates/lspm) | 0.3.0-beta | 0 | A standalone, cross-platform package manager for LSP and DAP servers, linters,… |
+| 2026-12-15 23:19:20 | [reforge-pathmatch](https://crates.io/crates/reforge-pathmatch) | 0.1.0 | 0 | Match archive entry names against libarchive-style inclusion and exclusion patt… |
+| 2026-12-15 23:19:44 | [pasu-events](https://crates.io/crates/pasu-events) | 0.3.0 | 0 | Versioned observations and bounded execution attribution for pasu |
+| 2026-12-15 23:22:02 | [teburu-core](https://crates.io/crates/teburu-core) | 0.1.0 | 0 | Core domain types, values, errors, dates, addresses, limits, diagnostics, and w… |
+| 2026-12-15 23:22:09 | [teburu-formula](https://crates.io/crates/teburu-formula) | 0.1.0 | 0 | Excel formula lexer, parser, AST, canonical printer, and reference translation… |
+| 2026-12-15 23:22:16 | [teburu-graph](https://crates.io/crates/teburu-graph) | 0.1.0 | 0 | Deterministic property graph projection and traversal for Teburu workbooks. |
+| 2026-12-15 23:22:22 | [teburu-calc](https://crates.io/crates/teburu-calc) | 0.1.0 | 0 | Dependency scheduling, evaluation, coercions, and the function ABI for Teburu. |
+| 2026-12-15 23:22:28 | [oliviadb-dli-serve](https://crates.io/crates/oliviadb-dli-serve) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
+| 2026-12-15 23:22:29 | [teburu-functions](https://crates.io/crates/teburu-functions) | 0.1.0 | 0 | Built-in Excel worksheet functions for Teburu. |
+| 2026-12-15 23:23:45 | [bald-elf-replace-counters](https://crates.io/crates/bald-elf-replace-counters) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-15 23:26:12 | [terrapipe](https://crates.io/crates/terrapipe) | 0.0.1 | 0 | Visual spatial ETL built on terrio (early development) |
+| 2026-12-15 23:26:13 | [teburu-runtime](https://crates.io/crates/teburu-runtime) | 0.1.0 | 0 | Workbook runtime bindings, inputs, capability requests, validation, and diagnos… |
+| 2026-12-15 23:27:43 | [rationd](https://crates.io/crates/rationd) | 0.1.0 | 0 | Lightweight job queue and resource scheduler |
+| 2026-12-15 23:29:19 | [skytale-mcp](https://crates.io/crates/skytale-mcp) | 0.0.11 | 0 | Skytale MCP server: search your dependencies for known vulnerabilities, every s… |
+| 2026-12-15 23:31:11 | [powerio-water](https://crates.io/crates/powerio-water) | 0.12.6 | 0 | Water distribution network model with a lossless EPANET .inp reader and writer… |
+| 2026-12-15 23:33:52 | [oliviadb-dli-view](https://crates.io/crates/oliviadb-dli-view) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
+| 2026-12-15 23:35:17 | [reforge-linkresolver](https://crates.io/crates/reforge-linkresolver) | 0.1.0 | 0 | Plan which hard-linked archive entries carry file data or refer to another name… |
+| 2026-12-15 23:36:13 | [teburu-vba](https://crates.io/crates/teburu-vba) | 0.1.0 | 0 | Sandboxed VBA interpreter, object bridge, forms, events, and host capabilities… |
+| 2026-12-15 23:38:21 | [lipan-match](https://crates.io/crates/lipan-match) | 0.1.0 | 0 | Fuzzy text matching with character highlights, smart case and accent folding |
+| 2026-12-15 23:44:26 | [magic_fields](https://crates.io/crates/magic_fields) | 0.1.0 | 0 | Typed custom fields over PostgreSQL: the fields the users of your app add to it… |
+| 2026-12-15 23:44:43 | [magic_certifications](https://crates.io/crates/magic_certifications) | 0.1.0 | 0 | Certification courses for the people who use your app, kept in your PostgreSQL… |
+| 2026-12-15 23:45:28 | [oliviadb-ops](https://crates.io/crates/oliviadb-ops) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
+| 2026-12-15 23:45:32 | [laravel-elasticsearch](https://crates.io/crates/laravel-elasticsearch) | 0.1.0 | 0 | Elasticsearch for Laravel Rust: named connections from your .env, indices, docu… |
+| 2026-12-15 23:46:13 | [teburu-wire](https://crates.io/crates/teburu-wire) | 0.1.0 | 0 | Canonical JSON/NDJSON bundle codecs and versioned wire schemas for Teburu. |
+| 2026-12-15 23:47:38 | [bikeshedder](https://crates.io/crates/bikeshedder) | 0.1.0 | 0 | Fast native code review app for GitHub pull requests and GitLab merge requests |
+| 2026-12-15 23:48:04 | [remoteconf](https://crates.io/crates/remoteconf) | 0.0.1 | 0 | Typed remote configuration on an object store |
+| 2026-12-15 23:49:05 | [reforge-packdev](https://crates.io/crates/reforge-packdev) | 0.1.0 | 0 | Pack and unpack device numbers for 15 historical Unix formats used by libarchiv… |
+| 2026-12-15 23:51:16 | [oliviadb-sql](https://crates.io/crates/oliviadb-sql) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
+| 2026-12-15 23:51:20 | [slashbuilder-message-kit](https://crates.io/crates/slashbuilder-message-kit) | 0.2.0 | 0 | Local IPC base for Rust: AF_UNIX SOCK_SEQPACKET router, T/R/D + RError message… |
+| 2026-12-15 23:52:29 | [directus-xtest](https://crates.io/crates/directus-xtest) | 0.1.0 | 0 | Conformance harness: golden capture, shadow-diff and negative-case suites again… |
+| 2026-12-15 23:56:13 | [teburu-ooxml](https://crates.io/crates/teburu-ooxml) | 0.1.0 | 0 | Lossless OOXML/OPC package reading, surgical patching, and emission for Teburu. |
+| 2026-12-16 00:01:32 | [r-host](https://crates.io/crates/r-host) | 0.1.0 | 0 | A static file server with LAN sharing and local port inspection |
+| 2026-12-16 00:02:07 | [oxssh-core](https://crates.io/crates/oxssh-core) | 0.1.0 | 0 | Core types, errors, and lock-free primitives for OxSSH |
+| 2026-12-16 00:02:19 | [oxssh-config](https://crates.io/crates/oxssh-config) | 0.1.0 | 0 | OpenSSH-compatible client and server configuration parser for OxSSH |
+| 2026-12-16 00:02:26 | [oxssh-proto](https://crates.io/crates/oxssh-proto) | 0.1.0 | 0 | Wire protocol framing and message definitions for QuicOxSSH |
+| 2026-12-16 00:02:33 | [oxssh-term](https://crates.io/crates/oxssh-term) | 0.1.0 | 0 | Double-sided terminal screen diffing, motion detection, and predictive local ec… |
+| 2026-12-16 00:02:49 | [oxssh-udpmux](https://crates.io/crates/oxssh-udpmux) | 0.1.0 | 0 | UDP datagram multiplexer over parallel TCP streams for OxSSH proxy jumping |
+| 2026-12-16 00:03:28 | [oliviadb-server](https://crates.io/crates/oliviadb-server) | 0.5.2 | 0 | Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Ru… |
+| 2026-12-16 00:03:48 | [reforge-pwscan](https://crates.io/crates/reforge-pwscan) | 0.1.0 | 0 | Parse FreeBSD passwd and master.passwd records into borrowed fields while prese… |
+| 2026-12-16 00:06:13 | [teburu-testkit](https://crates.io/crates/teburu-testkit) | 0.1.0 | 0 | Test helpers, synthetic fixture builders, and conformance harnesses for Teburu. |
+| 2026-12-16 00:08:42 | [ascii-annotated](https://crates.io/crates/ascii-annotated) | 0.1.0 | 0 | Parser and 3-target compiler (HTML, GFM, A2UI v1.0) for Ascii Annotated (.a2) |
+| 2026-12-16 00:08:53 | [ascii-annotated-wasm](https://crates.io/crates/ascii-annotated-wasm) | 0.1.0 | 0 | WebAssembly bindings for the Ascii Annotated (.a2) parser and 3-target compiler |
+| 2026-12-16 00:10:51 | [pathchorus](https://crates.io/crates/pathchorus) | 0.1.1 | 0 | Infer directory moves from file inventories and flag ambiguous relinks |
+| 2026-12-16 00:13:37 | [oxssh-crypto](https://crates.io/crates/oxssh-crypto) | 0.1.0 | 0 | Post-quantum TLS, SSH key authentication, and replay-safe 0-RTT challenge crypt… |
+| 2026-12-16 00:14:32 | [wtr-builder](https://crates.io/crates/wtr-builder) | 26.12.15 | 0 | Rikaitan-compatible dictionaries from wikitionary data |
+| 2026-12-16 00:15:18 | [oliviadb-embedded](https://crates.io/crates/oliviadb-embedded) | 0.5.2 | 0 | OliviaDB native aggregates in the test's own process: the server's handlers on… |
+| 2026-12-16 00:15:44 | [stagepeak](https://crates.io/crates/stagepeak) | 0.1.0 | 0 | Predict peak disk space and the first shortfall per volume in staged workflows |
+| 2026-12-16 00:15:48 | [tamperlog](https://crates.io/crates/tamperlog) | 0.1.0 | 0 | Postgres-native, honest tamper-evident audit log: hash chains, keyed epochs, ti… |
+| 2026-12-16 00:15:55 | [kapsl-pack-manifest](https://crates.io/crates/kapsl-pack-manifest) | 0.1.0 | 0 | Kapsl backend pack manifest and signed backend index (backend contract v1) |
+| 2026-12-16 00:16:13 | [teburu](https://crates.io/crates/teburu) | 0.1.0 | 0 | Primary Rust facade for Teburu: lossless OOXML, graph, calculation, runtime, VB… |
+| 2026-12-16 00:19:17 | [menumatch](https://crates.io/crates/menumatch) | 0.1.0 | 0 | Assign distinct menu mnemonics with maximum coverage and explain unavoidable co… |
+| 2026-12-16 00:19:24 | [reforge-envsplit](https://crates.io/crates/reforge-envsplit) | 0.1.0 | 0 | Split FreeBSD env -S shebang arguments with explicit variable lookup, preservin… |
+| 2026-12-16 00:19:27 | [lanpad](https://crates.io/crates/lanpad) | 0.0.0 | 0 | Use a Mac keyboard and trackpad on a Windows computer |
 
 ## Data source
 

@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-15T23:19:20.304833Z,reforge-pathmatch,0.1.0,0,0,,Match archive entry names against libarchive-style inclusion and exclusion patterns without filesystem access
+2026-12-15T23:19:44.729726Z,pasu-events,0.3.0,0,0,https://github.com/CharmingGroot/pasu,Versioned observations and bounded execution attribution for pasu
+2026-12-15T23:22:02.99552Z,teburu-core,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Core domain types, values, errors, dates, addresses, limits, diagnostics, and workbook model for Teburu."
+2026-12-15T23:22:09.645156Z,teburu-formula,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Excel formula lexer, parser, AST, canonical printer, and reference translation for Teburu."
+2026-12-15T23:22:16.076955Z,teburu-graph,0.1.0,0,0,https://github.com/icepuma/teburu-dev,Deterministic property graph projection and traversal for Teburu workbooks.
+2026-12-15T23:22:22.519182Z,teburu-calc,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Dependency scheduling, evaluation, coercions, and the function ABI for Teburu."
+2026-12-15T23:22:28.82903Z,oliviadb-dli-serve,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: the DL/I engine of a server: programs of many clients on one DL/I system, program iso…"
+2026-12-15T23:22:29.29893Z,teburu-functions,0.1.0,0,0,https://github.com/icepuma/teburu-dev,Built-in Excel worksheet functions for Teburu.
+2026-12-15T23:23:45.780026Z,bald-elf-replace-counters,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-15T23:26:12.830321Z,terrapipe,0.0.1,0,0,https://github.com/terrapipe/terrapipe,Visual spatial ETL built on terrio (early development)
+2026-12-15T23:26:13.06976Z,teburu-runtime,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Workbook runtime bindings, inputs, capability requests, validation, and diagnostics for Teburu."
+2026-12-15T23:27:43.928731Z,rationd,0.1.0,0,0,https://github.com/jzluo/rationd,Lightweight job queue and resource scheduler
+2026-12-15T23:29:19.475978Z,skytale-mcp,0.0.11,0,0,,"Skytale MCP server: search your dependencies for known vulnerabilities, every search encrypted."
+2026-12-15T23:31:11.383151Z,powerio-water,0.12.6,0,0,https://github.com/eigenergy/powerio,Water distribution network model with a lossless EPANET .inp reader and writer and an SI hydraulic view for solvers.
+2026-12-15T23:33:52.203257Z,oliviadb-dli-view,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: DL/I databases as operational data for agents and SQL (agent PSBs, field layouts, sem…"
+2026-12-15T23:35:17.972122Z,reforge-linkresolver,0.1.0,0,0,,"Plan which hard-linked archive entries carry file data or refer to another name using libarchive's tar, mtree and cpio rules"
+2026-12-15T23:36:13.080668Z,teburu-vba,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Sandboxed VBA interpreter, object bridge, forms, events, and host capabilities for Teburu."
+2026-12-15T23:38:21.011506Z,lipan-match,0.1.0,0,0,https://github.com/tui-lipan/lipan-match,"Fuzzy text matching with character highlights, smart case and accent folding"
+2026-12-15T23:44:26.937997Z,magic_fields,0.1.0,0,0,https://github.com/rsansores/magic_fields,"Typed custom fields over PostgreSQL: the fields the users of your app add to its records, each value in a column of its own type — checked against its definition, indexed, filtered and sorted like an…"
+2026-12-15T23:44:43.185978Z,magic_certifications,0.1.0,0,0,https://github.com/rsansores/magic_certifications,"Certification courses for the people who use your app, kept in your PostgreSQL database: a syllabus of video lessons and quizzes, published version by version, and served from your own handlers"
+2026-12-15T23:45:28.493681Z,oliviadb-ops,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: operations utilities (integrity check, online backup and restore, text extract and lo…"
+2026-12-15T23:45:32.512102Z,laravel-elasticsearch,0.1.0,0,0,https://github.com/laravel-rust/crates,"Elasticsearch for Laravel Rust: named connections from your .env, indices, documents, searches and bulk writes with one facade, console commands for indices and aliases, and your application's log sh…"
+2026-12-15T23:46:13.100967Z,teburu-wire,0.1.0,0,0,https://github.com/icepuma/teburu-dev,Canonical JSON/NDJSON bundle codecs and versioned wire schemas for Teburu.
+2026-12-15T23:47:38.340817Z,bikeshedder,0.1.0,0,0,https://github.com/jsalvet/bikeshedder,Fast native code review app for GitHub pull requests and GitLab merge requests
+2026-12-15T23:48:04.321939Z,remoteconf,0.0.1,0,0,https://github.com/dixence/remoteconf,Typed remote configuration on an object store
+2026-12-15T23:49:05.088239Z,reforge-packdev,0.1.0,0,0,,Pack and unpack device numbers for 15 historical Unix formats used by libarchive's mtree reader
+2026-12-15T23:51:16.794783Z,oliviadb-sql,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB: the SQL projection, read-only tables over the replica's hierarchical databases served…"
+2026-12-15T23:51:20.54745Z,slashbuilder-message-kit,0.2.0,0,0,https://github.com/slash-builder/message-kit,"Local IPC base for Rust: AF_UNIX SOCK_SEQPACKET router, T/R/D + RError message grammar, and the canonical protobuf message envelope"
+2026-12-15T23:52:29.295227Z,directus-xtest,0.1.0,0,0,,"Conformance harness: golden capture, shadow-diff and negative-case suites against the live Node reference (docs/PARITY_HARNESS.md)."
+2026-12-15T23:56:13.108938Z,teburu-ooxml,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Lossless OOXML/OPC package reading, surgical patching, and emission for Teburu."
+2026-12-16T00:01:32.091361Z,r-host,0.1.0,0,0,https://github.com/Zakii360/r-host,A static file server with LAN sharing and local port inspection
+2026-12-16T00:02:07.096809Z,oxssh-core,0.1.0,0,0,https://github.com/sirati/oxssh,"Core types, errors, and lock-free primitives for OxSSH"
+2026-12-16T00:02:19.198751Z,oxssh-config,0.1.0,0,0,https://github.com/sirati/oxssh,OpenSSH-compatible client and server configuration parser for OxSSH
+2026-12-16T00:02:26.455813Z,oxssh-proto,0.1.0,0,0,https://github.com/sirati/oxssh,Wire protocol framing and message definitions for QuicOxSSH
+2026-12-16T00:02:33.861668Z,oxssh-term,0.1.0,0,0,https://github.com/sirati/oxssh,"Double-sided terminal screen diffing, motion detection, and predictive local echo for OxSSH"
+2026-12-16T00:02:49.824818Z,oxssh-udpmux,0.1.0,0,0,https://github.com/sirati/oxssh,UDP datagram multiplexer over parallel TCP streams for OxSSH proxy jumping
+2026-12-16T00:03:28.36466Z,oliviadb-server,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"Internal crate of OliviaDB; no stability guarantee. Use `oliviadb-embedded` (Rust) or a client library. OliviaDB network API: agent memory and layer-1 reads over HTTPS (REST/JSON, server-sent events)…"
+2026-12-16T00:03:48.52267Z,reforge-pwscan,0.1.0,0,0,,Parse FreeBSD passwd and master.passwd records into borrowed fields while preserving missing IDs and field presence
+2026-12-16T00:06:13.10592Z,teburu-testkit,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Test helpers, synthetic fixture builders, and conformance harnesses for Teburu."
+2026-12-16T00:08:42.200814Z,ascii-annotated,0.1.0,0,0,https://pelladrin.com/as/a2/core,"Parser and 3-target compiler (HTML, GFM, A2UI v1.0) for Ascii Annotated (.a2)"
+2026-12-16T00:08:53.875925Z,ascii-annotated-wasm,0.1.0,0,0,https://pelladrin.com/as/a2/core,WebAssembly bindings for the Ascii Annotated (.a2) parser and 3-target compiler
+2026-12-16T00:10:51.976301Z,pathchorus,0.1.1,0,0,https://github.com/sklzygit/pathchorus,Infer directory moves from file inventories and flag ambiguous relinks
+2026-12-16T00:13:37.47316Z,oxssh-crypto,0.1.0,0,0,https://github.com/sirati/oxssh,"Post-quantum TLS, SSH key authentication, and replay-safe 0-RTT challenge crypto for OxSSH"
+2026-12-16T00:14:32.539553Z,wtr-builder,26.12.15,0,0,https://github.com/Ajatt-Tools/wiktionary-to-rikaitan,Rikaitan-compatible dictionaries from wikitionary data
+2026-12-16T00:15:18.676637Z,oliviadb-embedded,0.5.2,0,0,https://github.com/OliviaDB/oliviadb,"OliviaDB native aggregates in the test's own process: the server's handlers on a temporary directory, no socket and no container, with per-test tenants and an NDJSON fixture loader. For tests of a Ru…"
+2026-12-16T00:15:44.461652Z,stagepeak,0.1.0,0,0,https://github.com/sklzygit/stagepeak,Predict peak disk space and the first shortfall per volume in staged workflows
+2026-12-16T00:15:48.927111Z,tamperlog,0.1.0,0,0,https://github.com/satyakwok/tamperlog,"Postgres-native, honest tamper-evident audit log: hash chains, keyed epochs, tip anchors, offline verification."
+2026-12-16T00:15:55.181388Z,kapsl-pack-manifest,0.1.0,0,0,https://github.com/kapsl-runtime/kapsl-sdk,Kapsl backend pack manifest and signed backend index (backend contract v1)
+2026-12-16T00:16:13.170545Z,teburu,0.1.0,0,0,https://github.com/icepuma/teburu-dev,"Primary Rust facade for Teburu: lossless OOXML, graph, calculation, runtime, VBA, and bundle export/import."
+2026-12-16T00:19:17.104794Z,menumatch,0.1.0,0,0,https://github.com/sklzygit/menumatch,Assign distinct menu mnemonics with maximum coverage and explain unavoidable conflicts
+2026-12-16T00:19:24.563092Z,reforge-envsplit,0.1.0,0,0,,"Split FreeBSD env -S shebang arguments with explicit variable lookup, preserving quoted empty arguments and raw bytes"
+2026-12-16T00:19:27.528634Z,lanpad,0.0.0,0,0,https://github.com/victor-software-house/lanpad,Use a Mac keyboard and trackpad on a Windows computer
