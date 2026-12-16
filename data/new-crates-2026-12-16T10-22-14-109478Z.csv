@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T09:19:16.020209Z,bald-macho-indirect-slots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-16T09:19:19.478991Z,bald-elf-replace-verified,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:19:22.626111Z,bald-elf-replace-churn,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:19:25.773479Z,bald-relink-lazy-patch,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:19:28.916415Z,bald-elf-replace-missing,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:19:58.069122Z,bald-macho-finish-emit,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:23:30.055592Z,agent-board-sqlite,0.1.0,0,0,https://github.com/tyler274/hunt-os,"SQLite connection, transaction and runtime support for agent-board"
+2026-12-16T09:23:32.068717Z,agent-board,0.1.0,0,0,https://github.com/tyler274/hunt-os,"Local message passing, durable inboxes and atomic resource leases for cooperating agents"
+2026-12-16T09:26:10.050542Z,crawlora-threads,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-threads,"Async Rust client for Crawlora's hosted Threads API. Access public post details, replies, profiles and activity, and post and topic search. Requires a Crawlora API key."
+2026-12-16T09:27:33.579733Z,nanocode-backend-claude,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Claude backend: agent driver, prompts, tools and durability over the Messages client"
+2026-12-16T09:29:08.345603Z,humane-rust,0.1.0,0,0,https://github.com/netpresslabs/humane-rust,"File sizes the way macOS Finder shows them, and relative dates in Rails ActionView's wording"
+2026-12-16T09:29:57.980228Z,bald-macho-incr-churn,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:31:49.834651Z,reforge-units,0.1.0,0,0,,"Read a FreeBSD units(1) definitions file, reduce compound measurements and convert quantities including temperature offsets."
+2026-12-16T09:35:04.509867Z,zcars,0.1.0,0,0,,"Unofficial Zalo personal account client for Rust, a port of zca-js"
+2026-12-16T09:35:05.092411Z,agent-board-cli,0.1.0,0,0,https://github.com/tyler274/hunt-os,Set up a local agent board in a Cargo project and coordinate workers from the terminal
+2026-12-16T09:39:57.999271Z,bald-macho-incr-place,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:41:19.692926Z,crawlora-chromewebstore,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-chromewebstore,"Async Rust client for Crawlora's hosted Chrome Web Store API. Access extension and theme search, charts, categories and collections, item details, developers, reviews, permissions, and privacy disclo…"
+2026-12-16T09:43:05.211564Z,nanocode-backend-codex-client,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Codex backend Responses protocol, authentication and transport client"
+2026-12-16T09:43:11.10685Z,terraphim-protocol-engine-events,3.0.0,0,0,https://git.terraphim.cloud/terraphim/agent-communication-protocol,Protocol-neutral EngineEvent payload contract for TACP
+2026-12-16T09:43:15.572426Z,terraphim_store,3.0.0,0,0,https://git.terraphim.cloud/terraphim/terraphim-config-persistence,"Terraphim plain-file store: one checksummed file per key, atomic replace, no locks"
+2026-12-16T09:43:20.165883Z,terraphim_yaml,3.0.0,0,0,https://git.terraphim.cloud/terraphim/terraphim-core,"YAML for Terraphim: serde_yaml 0.9 semantics over the saphyr parser, without unsafe code"
+2026-12-16T09:46:39.394993Z,reforge-calendar-events,0.1.0,0,0,,"Compute FreeBSD calendar(1) new moons, full moons, equinoxes and solstices for a fixed UTC offset and identify which reminders it selects."
+2026-12-16T09:47:32.775329Z,modeling-metamodel,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-modeling,"Modeling profiles, semantic validation and document operations."
+2026-12-16T09:48:06.800746Z,nanocode-backend-codex,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Codex backend: agent driver, tools and durability over the Responses client"
+2026-12-16T09:49:58.13912Z,bald-macho-incr-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T09:50:00.925586Z,molecularrag,0.1.0,0,0,,Minimal client for the MolecularRAG API: turn a PDF or EPUB into Markdown.
+2026-12-16T09:50:14.567025Z,phosphor-host,0.3.107,0,0,https://github.com/joshjetson/phosphor,CLAP and VST3 plugin hosting for the Phosphor DAW
+2026-12-16T09:52:18.105158Z,rolly-tracing,1.0.0,0,0,https://github.com/vectorian-rs/rolly,tracing layer for rolly: spans and events as OTLP traces and logs.
+2026-12-16T09:56:09.251168Z,crawlora-target,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-target,"Async Rust client for Crawlora's hosted Target API. Access product search and details, categories, filters, customer questions and reviews, and store discovery. Requires a Crawlora API key."
+2026-12-16T09:57:09.626641Z,nanocode-backend-pi-tools,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Pi 1.8.0 coding tools: read, bash, edit, and write with exact Pi schemas, truncation, and error formatting"
+2026-12-16T09:58:49.555228Z,reforge-jot,0.1.0,0,0,,"Generate numeric sequences with FreeBSD jot(1) rules for omitted arguments, descending ranges, count limits and infinite streams."
+2026-12-16T09:59:57.998305Z,bald-macho-prepare,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T10:01:55.521791Z,parallax-push-sender,0.10.0,0,0,https://github.com/xuckless/parallax,"Send push notifications from your server to Parallax apps: APNs, FCM v1, Web Push (VAPID), WNS and UnifiedPush, one payload shape. Not a UI crate."
+2026-12-16T10:04:18.271638Z,parallax-web-sign-in,0.10.0,0,0,https://github.com/xuckless/parallax,"Sign in through the OS's own browser, and OAuth's code exchange with PKCE, in a Parallax app."
+2026-12-16T10:04:25.359239Z,parallax-voice-assistant-actions,0.10.0,0,0,https://github.com/xuckless/parallax,"Siri and Shortcuts: the app's actions offered as App Shortcuts, so a person can say them."
+2026-12-16T10:04:31.207088Z,parallax-tray-icon,0.10.0,0,0,https://github.com/xuckless/parallax,"A tray icon in a Parallax app: an icon, a menu, a small window beside it, and staying open with no window."
+2026-12-16T10:04:35.608255Z,parallax-system-search,0.10.0,0,0,https://github.com/xuckless/parallax,"The system's search: put what the app has in Spotlight, and hear which result the person tapped."
+2026-12-16T10:07:30.008695Z,nanocode-backend-pi,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,Pi 1.8.0 coding agent backend for nanocode supporting both Anthropic Messages (Claude) and OpenAI Responses (GPT-6.2)
+2026-12-16T10:09:57.984819Z,bald-wasm-incr,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T10:10:00.974456Z,parallax-store-review,0.10.0,0,0,https://github.com/xuckless/parallax,"Ask the person for a rating with the store's own prompt, on the App Store and Google Play."
+2026-12-16T10:11:10.489375Z,crawlora-pinterest,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-pinterest,"Async Rust client for Crawlora's hosted Pinterest API. Access search, pins, boards, ideas, categories, and public user profiles. Requires a Crawlora API key."
+2026-12-16T10:11:22.864739Z,format198x-acorn-bbc-micro-bas,0.1.0,0,0,https://github.com/format198x/format198x,"BBC BASIC II — tokenise numbered text listings into stored program bytes, and list them as the BBC Micro does."
+2026-12-16T10:14:11.954772Z,reforge-locatedb,0.1.0,0,0,,"Read and write FreeBSD locate databases as raw path bytes with prefix compression and bigram codes, without heap allocation."
+2026-12-16T10:15:54.539863Z,terraphim_engine_events,3.0.0,0,0,https://github.com/terraphim/terraphim-ai,"Shared TACP EngineEvent vocabulary for Terraphim surfaces (Desktop P1 contract freeze), including the evo.* evolution lifecycle family (TACP spec section 5.1)"
+2026-12-16T10:17:41.78623Z,nanocode-log-query,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Read-only SQL and full-text query contracts, multitenant hooks, schema, and projection fold over Nanocode turn logs"
+2026-12-16T10:19:37.780756Z,datumesh-pycache,0.1.0,0,0,https://github.com/datumesh-com/datumesh-local,A checked cache of the compiled Python sandbox component for datumesh-local.
+2026-12-16T10:20:00.902652Z,bald-link-lto-plugin,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T10:20:03.664723Z,parallax-screen-control,0.10.0,0,0,https://github.com/xuckless/parallax,"Lock the screen's rotation, hide the window from screenshots and keep the screen on, on phones and desktops."
+2026-12-16T10:21:53.757935Z,aonyx-rakko-require-changesets,0.1.0,0,0,https://github.com/aonyx-ai/rakko,A Rakko action that fails a pull request that changes a release unit of Otto without a changeset
