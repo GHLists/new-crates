@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T17:19:35.435987Z,ruvex,0.1.0-alpha.1,0,0,https://github.com/zz-ai-creator/Ruvex,A bounded parser for a subset of JavaScript expressions from the Ruvex engine project
+2026-12-16T17:19:58.330944Z,bald-output-rel-policy,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T17:22:26.266454Z,crawlora-espn,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-espn,"Async Rust client for Crawlora's hosted ESPN API. Access scores, standings, schedules, rosters, player statistics, and sports news. Requires a Crawlora API key."
+2026-12-16T17:26:20.127458Z,pub-settle,0.6.0,0,0,https://github.com/Sustenaut/publet,"Read a bounty, report the prohibitions, and settle against a ledger (Section 12)."
+2026-12-16T17:30:05.067079Z,bald-pe-incr-model,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T17:31:28.650206Z,vaylux,0.1.0-alpha.1,0,0,https://github.com/zz-ai-creator/Vaymuu-UI,Avatar initials and deterministic Fluent UI palette selection for Vaylux
+2026-12-16T17:36:19.743619Z,pub-sign,0.6.0,0,0,https://github.com/Sustenaut/publet,Create and verify detached signatures over an object.
+2026-12-16T17:36:54.318173Z,endfio,0.1.0,0,0,https://github.com/Mikolaj-A-Kowalski/endfio,Rust I/O library for ENDF-6 nuclear data files
+2026-12-16T17:37:18.160663Z,crawlora-reverb,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-reverb,"Async Rust client for Crawlora's hosted Reverb API. Access musical instrument listings, categories, shops, and price guides. Requires a Crawlora API key."
+2026-12-16T17:39:59.450206Z,bald-pe-incr-ordered-merges,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T17:41:40.954038Z,aureole-media,0.0.1-beta.6,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的音视频播放引擎：本地与网络播放、音画同步、画中画与设备输出，可扩展文件读取、解码器和媒体源（试验性）
+2026-12-16T17:46:16.295551Z,signal-turn,0.2.1,0,0,https://github.com/revdfdev/signal-turn,Lightweight WebSocket WebRTC signaling server with ephemeral coturn TURN credentials
+2026-12-16T17:46:21.886639Z,pub-store,0.6.0,0,0,https://github.com/Sustenaut/publet,"Manage a store: declare sets, collect garbage, scan integrity."
+2026-12-16T17:46:52.771302Z,magicmtn-sdk,0.1.0,0,0,https://github.com/useMagicMtn/provider-sdk,Public provider traits and wire protocol for MagicMtn
+2026-12-16T17:46:54.01124Z,s10,0.1.0,0,0,,Process orchestrator and build runner for simulation and development workflows
+2026-12-16T17:46:54.69637Z,magicmtn-provider-framework,0.1.0,0,0,https://github.com/useMagicMtn/provider-sdk,Persistent RPC runner and optional installation host for MagicMtn providers
+2026-12-16T17:47:00.300501Z,reforge-pg-ident,0.1.0,0,0,,"Split PostgreSQL qualified names into unquoted components with PostgreSQL 17 parse_ident rules, offline."
+2026-12-16T17:50:04.498808Z,bald-wasm-partial,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T17:52:48.148024Z,crawlora-twitch,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-twitch,"Async Rust client for Crawlora's hosted Twitch API. Access channel profiles, categories, live streams, clips, videos, and schedules. Requires a Crawlora API key."
+2026-12-16T17:56:18.928592Z,pub-sync,0.6.0,0,0,https://github.com/Sustenaut/publet,Synchronize a domain from a peer by delta.
+2026-12-16T17:57:48.436068Z,commonware-cryptography-sha2,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/sha2,SHA-256 and SHA-512 hashing and batched block compression with commonware-simd.
+2026-12-16T17:57:59.903566Z,commonware-cryptography-blake3,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/blake3,BLAKE3 cryptographic hash function built on commonware-simd.
+2026-12-16T17:58:01.191407Z,commonware-cryptography-aes,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/aes,"Constant-time AES (FIPS 197) and Rijndael-192/256 encryption, with x86 and Arm acceleration via commonware-simd."
+2026-12-16T17:58:03.194546Z,commonware-cryptography-ml-kem,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/ml-kem,"Generate ML-KEM (FIPS 203) keys, encapsulate, and decapsulate shared secrets."
+2026-12-16T17:58:05.202806Z,commonware-cryptography-ml-dsa,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/ml-dsa,"Generate ML-DSA (FIPS 204) keys, sign deterministically, and verify signatures."
+2026-12-16T18:00:01.541341Z,bald-elf-partial-align,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T18:00:10.869526Z,nysh,0.1.0,0,0,https://github.com/nyverune/nysh,"SSH identity manager for GitHub, built for the terminal with Nyrui."
+2026-12-16T18:00:54.763345Z,async-dataloader-ml,0.1.0,0,0,https://github.com/sirati/async-dataloader-pyrs,"Bounded asynchronous preparation pool, Rust data-loader interface, declarative batch/param DSL, bridge IPC, optional remote streaming transports (QUIC/mTLS-TCP/SHM), CPU executor, and PyO3 bindings."
+2026-12-16T18:02:20.130999Z,commonware-cryptography-slh-dsa,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/slh-dsa,"Generate SLH-DSA (FIPS 205 + BLAKE3) keys, sign deterministically, and verify signatures."
+2026-12-16T18:03:19.652477Z,cloudflare-skip,1.0.1,0,0,https://github.com/tn3w/cloudflare-skip,"Skip Cloudflare challenges: solve once in headless Chrome, reuse cf_clearance with reqwest."
+2026-12-16T18:06:18.43618Z,nixmode,0.1.0,0,0,https://github.com/zaeku/nixmode,Code Mode for Nix: query current nixpkgs data with a short JavaScript program
+2026-12-16T18:06:21.576545Z,pub-term,0.6.0,0,0,https://github.com/Sustenaut/publet,Resolve a term to the publets defining it (Section 9.1).
+2026-12-16T18:06:26.525355Z,defiance-ai,0.2.1,0,0,https://github.com/defiancelab/defiance-ai,"The Rust framework for agentic finance. Research, simulate, validate, and trade perpetuals, prediction markets, and LPs from one codebase."
+2026-12-16T18:07:25.310135Z,crawlora-letterboxd,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-letterboxd,"Async Rust client for Crawlora's hosted Letterboxd API. Access film discovery, ratings and reviews, public member activity, lists, and people. Requires a Crawlora API key."
+2026-12-16T18:08:22.216098Z,reforge-pg-guc,0.1.0,0,0,,Parse PostgreSQL integer settings into pg_settings base units and reproduce their generic SHOW formatting offline.
+2026-12-16T18:08:40.918655Z,autumn-harvest-wasm,0.12.0,0,0,https://github.com/autumn-foundation/autumn-harvest,"The wasmtime sandbox of autumn-harvest: deny-all guests with fuel, memory and wall-clock bounds, and journaled host calls"
+2026-12-16T18:09:58.274402Z,bald-elf-replace-relink,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T18:09:59.789919Z,proofcard,0.1.0,0,0,https://github.com/Mattbusel/proofcard,"Turn a verified result into something you can show: one proof record rendered as a social card, a README badge, Markdown and terminal output, with the artifact hash and a reproduce command on every o…"
+2026-12-16T18:10:32.158874Z,mml-rs,0.1.0,0,0,https://github.com/plurimath/mml-rs,Generated MathML v3 and v4 models and native XML codecs
+2026-12-16T18:11:04.472317Z,sloplint-grammar-nim,0.2.0,0,0,https://github.com/gosuda/sloplint,"Nim parser for tree-sitter, vendored for sloplint"
+2026-12-16T18:11:50.820268Z,plurimath-json,0.1.0,0,0,https://github.com/plurimath/plurimath-rs,Bounded source-compatible JSON request transport
+2026-12-16T18:12:20.037153Z,commonware-cryptography-fn-dsa,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/fn-dsa,"Generate FN-DSA (Falcon) keys, sign deterministically with integer-only arithmetic, and verify signatures."
+2026-12-16T18:16:18.965162Z,pub-verify,0.6.0,0,0,https://github.com/Sustenaut/publet,"Verify objects: canonical form, header, and identifier."
+2026-12-16T18:19:59.018696Z,bald-layout-assign-link-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T18:20:21.012221Z,terracrab-derive,0.1.0,0,0,https://github.com/Lur1an/terracrab,"Derive macros for terracrab, Terraform providers in Rust"
+2026-12-16T18:20:22.434488Z,terracrab,0.1.0,0,0,https://github.com/Lur1an/terracrab,"Terraform providers in Rust, speaking Terraform's plugin protocol (v6) directly"
