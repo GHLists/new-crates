@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T16:19:59.619666Z,bald-macho-incr-body,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T16:22:28.626887Z,crawlora-cbssports,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-cbssports,"Async Rust client for Crawlora's hosted CBS Sports API. Access sports news, headlines, sections, articles, and authors. Requires a Crawlora API key."
+2026-12-16T16:26:47.20864Z,pub-edges,0.6.0,0,0,https://github.com/Sustenaut/publet,Graph query over a store of objects.
+2026-12-16T16:28:05.950661Z,descoped-llm-client,0.1.0,0,0,https://github.com/descoped/llm-client,"Direct, zero-framework, standalone LLM client library (Rust North Star)."
+2026-12-16T16:29:10.208683Z,reforge-pg-tid,0.1.0,0,0,,"Parse, encode and compare PostgreSQL 17 tid values and step through ctid range bounds without a database connection."
+2026-12-16T16:29:13.816136Z,oxitrace-scheduler,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,Job scheduling and board sessions of the oxitrace autorouter
+2026-12-16T16:29:59.369281Z,bald-macho-incr-objc,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T16:30:21.56249Z,pub-eval,0.6.0,0,0,https://github.com/Sustenaut/publet,Evaluate standing under a declared viewpoint.
+2026-12-16T16:31:48.188373Z,pub-index,0.6.0,0,0,https://github.com/Sustenaut/publet,"Resolve a subject under a declared policy, reproducibly."
+2026-12-16T16:32:38.330516Z,a64box,0.8.0,0,0,https://github.com/jgarzik/a64box,Full-system AArch64 emulator for x86-64-v3 Linux hosts
+2026-12-16T16:33:24.642479Z,oxitrace,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,"Fast PCB autorouter library, a Rust port of Freerouting"
+2026-12-16T16:34:38.132877Z,pub-lineage,0.6.0,0,0,https://github.com/Sustenaut/publet,Graph query over a store of objects.
+2026-12-16T16:34:53.459495Z,reviewers,0.1.0,0,0,https://github.com/rscluster/reviewers,Document health checks: detects internal flaws in documents and doc formats
+2026-12-16T16:35:52.260181Z,pub-lint,0.6.0,0,0,https://github.com/Sustenaut/publet,Report structural authoring findings for a publet (Section 5.7).
+2026-12-16T16:37:21.871562Z,crawlora-fiverr,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-fiverr,"Async Rust client for Crawlora's hosted Fiverr API. Access freelance gig search, gig details, and public seller profiles. Requires a Crawlora API key."
+2026-12-16T16:37:41.984851Z,pub-person,0.6.0,0,0,https://github.com/Sustenaut/publet,Report carried personhood schemes and check the uniqueness bound (Section 10.3).
+2026-12-16T16:40:05.340268Z,bald-macho-write-signed,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T16:43:44.764096Z,oxitrace-daemon,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,Job daemon of the oxitrace autorouter
+2026-12-16T16:46:26.659453Z,supabase-client-ssr,0.8.0,0,0,https://github.com/Brainwires/rust-supabase-client,"Cookie-based SSR authentication, 4 KB chunking, PKCE callbacks, and web framework integrations for supabase-client-sdk"
+2026-12-16T16:46:31.042794Z,lutaml-rs,0.1.0,0,0,https://github.com/lutaml/lutaml-rs,Portable LML contracts and Rust generation interfaces
+2026-12-16T16:47:24.312161Z,plurimath-amath,0.1.0,0,0,,Shared-PARG asciimath raw parser for Rust
+2026-12-16T16:48:27.912581Z,cipherbird-engine-linux-arm64,2.0.3,0,0,https://github.com/Crdzbird/CipherBird,"The compiled CipherBird engine for Linux arm64 (glibc), used by the cipherbird crate. Depend on cipherbird instead."
+2026-12-16T16:48:30.52776Z,cipherbird-engine-linux-x64,2.0.3,0,0,https://github.com/Crdzbird/CipherBird,"The compiled CipherBird engine for Linux x64 (glibc), used by the cipherbird crate. Depend on cipherbird instead."
+2026-12-16T16:48:32.707148Z,cipherbird-engine-macos-arm64,2.0.3,0,0,https://github.com/Crdzbird/CipherBird,"The compiled CipherBird engine for macOS on Apple silicon, used by the cipherbird crate. Depend on cipherbird instead."
+2026-12-16T16:48:34.460012Z,latexmath,0.1.0,0,0,,Shared-PARG latex raw parser for Rust
+2026-12-16T16:48:35.582682Z,cipherbird-engine-macos-x64,2.0.3,0,0,https://github.com/Crdzbird/CipherBird,"The compiled CipherBird engine for macOS on Intel, used by the cipherbird crate. Depend on cipherbird instead."
+2026-12-16T16:48:37.828595Z,cipherbird-engine-windows-x64,2.0.3,0,0,https://github.com/Crdzbird/CipherBird,"The compiled CipherBird engine for Windows x64, used by the cipherbird crate. Depend on cipherbird instead."
+2026-12-16T16:49:30.03849Z,plurimath-umath,0.1.0,0,0,,Shared-PARG unicode raw parser for Rust
+2026-12-16T16:49:58.170246Z,bald-output-content,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T16:50:30.570377Z,asciiunits,0.1.0,0,0,https://github.com/unitsml/asciiunits-rs,Shared-PARG AsciiUnits raw parser for Rust
+2026-12-16T16:52:22.668357Z,crawlora-apple-maps,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-apple-maps,"Async Rust client for Crawlora's hosted Apple Maps API. Access place search and lookup, geocoding, directions, transit, and curated guides. Requires a Crawlora API key."
+2026-12-16T16:53:46.341867Z,omml-rs,0.1.0,0,0,https://github.com/plurimath/omml-rs,Generated native OMML models and XML codecs
+2026-12-16T16:54:15.225684Z,oxitrace-api,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,REST API for the oxitrace autorouter daemon
+2026-12-16T16:55:34.205238Z,commonware-cryptography-keccak,2026.11.0,0,0,https://github.com/commonwarexyz/monorepo/tree/main/cryptography/keccak,"SHA-3, SHAKE and Keccak-f[1600] on commonware-simd."
+2026-12-16T16:55:55.274662Z,sashite-sanki-readings-wasm,0.1.0,0,0,https://github.com/sashite/sanki-readings-wasm.rs,"The readings of a sanki position the Kernel ABI does not give — the form the kernel writes it in, the check of either side, the static legality of a composed position — for sashite.sanki.kernel/2, as…"
+2026-12-16T16:57:00.752093Z,pub-proof,0.6.0,0,0,https://github.com/Sustenaut/publet,"Produce and verify inclusion, absence, and consistency proofs."
+2026-12-16T16:58:09.31851Z,pub-serve,0.6.0,0,0,https://github.com/Sustenaut/publet,Serve a store over the retrieval interface.
+2026-12-16T16:58:48.93842Z,cipherbird,2.0.3,0,0,https://github.com/Crdzbird/CipherBird,"CipherBird for Rust over its C ABI: SHA-256, Argon2id, HKDF, AEAD (XChaCha20-Poly1305, AES-256-GCM, key-committing), Ed25519, the hybrid post-quantum KEM and signature, MolecularVault and composable…"
+2026-12-16T16:59:58.792112Z,bald-output-endbr,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T17:00:05.229765Z,build-py,0.1.0,0,0,https://github.com/arteniusss/build-py,A minimal crate that generates Rust code using Python.
+2026-12-16T17:02:46.586014Z,oxitrace-mcp,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,MCP server that exposes the oxitrace autorouter to agents
+2026-12-16T17:02:54.481532Z,actionable-error,0.1.0,0,0,https://github.com/funkode-io/actionable-error,"An error that says what its caller can do about it, and what a developer needs to debug it"
+2026-12-16T17:05:47.616941Z,tano-host,0.21.0,0,0,,"Minimal Tano workbench desktop and mobile host runtime (windows, tray, watchdog, printing, capture, IPC registry, app data, credentials, updater)"
+2026-12-16T17:06:19.129952Z,pub-ls,0.6.0,0,0,https://github.com/Sustenaut/publet,Graph query over a store of objects.
+2026-12-16T17:07:18.575464Z,laneshift,0.4.1,0,0,https://github.com/dply-io/laneshift,"Serve Laravel routes from Rust: shared sessions, cache, locks and queue"
+2026-12-16T17:07:27.905392Z,crawlora-googlepatents,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-googlepatents,"Async Rust client for Crawlora's hosted Google Patents API. Access patent search, detail records, classification, citations, and similar patents. Requires a Crawlora API key."
+2026-12-16T17:09:33.437839Z,lupi,0.1.1,0,0,https://github.com/LupumLabs/lupum,Terminal monitor and control client for lupum
+2026-12-16T17:09:59.490762Z,bald-output-rel-copy,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T17:14:10.284213Z,oxitrace-cli,0.1.0,0,0,https://github.com/pleahmacaka/oxitrace,"oxt, a fast Freerouting-compatible PCB autorouter"
+2026-12-16T17:15:35.055952Z,anoomark-gs1,0.1.0,0,0,https://github.com/anoo-ai/anoomark,"GS1 identifiers, element strings and GS1 Digital Link URIs: build, parse and validate GTIN, SSCC, batch, serial and expiry data for GS1 barcodes and QR codes."
+2026-12-16T17:16:20.278412Z,pub-migrate,0.6.0,0,0,https://github.com/Sustenaut/publet,One-shot: migrate a v1 object directory to the claim.* type names.
