@@ -8,84 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 19:18 UTC
+## Latest list — 2026-12-16 20:19 UTC
 
-New crates published between 2026-12-16 18:22 UTC and 2026-12-16 19:18 UTC.
+New crates published between 2026-12-16 19:18 UTC and 2026-12-16 20:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T19-18-43-134704Z.csv)
+[Full CSV](data/new-crates-2026-12-16T20-19-36-959764Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 18:22:19 | [commonware-cryptography-crc](https://crates.io/crates/commonware-cryptography-crc) | 0.0.1 | 0 | Compute CRC-32C checksums. |
-| 2026-12-16 18:22:21 | [crawlora-skyscanner](https://crates.io/crates/crawlora-skyscanner) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Skyscanner API. Access flight and hotel… |
-| 2026-12-16 18:22:33 | [vercel-sandbox](https://crates.io/crates/vercel-sandbox) | 0.0.0 | 0 | Reserved for the Vercel Sandbox SDK for Rust, part of vercel-rs. No usable rele… |
-| 2026-12-16 18:22:35 | [vercel-oidc](https://crates.io/crates/vercel-oidc) | 0.0.0 | 0 | Reserved for the Vercel OIDC SDK for Rust, part of vercel-rs. No usable release… |
-| 2026-12-16 18:22:37 | [vercel-cache](https://crates.io/crates/vercel-cache) | 0.0.0 | 0 | Reserved for the Vercel Runtime Cache SDK for Rust, part of vercel-rs. No usabl… |
-| 2026-12-16 18:22:39 | [vercel-drives](https://crates.io/crates/vercel-drives) | 0.0.0 | 0 | Reserved for the Vercel Drives SDK for Rust, part of vercel-rs. No usable relea… |
-| 2026-12-16 18:22:40 | [vercel-flags](https://crates.io/crates/vercel-flags) | 0.0.0 | 0 | Reserved for the Vercel Flags SDK for Rust, part of vercel-rs. No usable releas… |
-| 2026-12-16 18:23:00 | [vermod](https://crates.io/crates/vermod) | 0.1.0 | 0 | Rust runtime and typed boundary for verified Lean modules |
-| 2026-12-16 18:23:21 | [vermod-build](https://crates.io/crates/vermod-build) | 0.1.0 | 0 | Build verified Rust and OxCaml libraries from Lean contracts with slean and Lea… |
-| 2026-12-16 18:27:27 | [reforge-pg-catalog-vector](https://crates.io/crates/reforge-pg-catalog-vector) | 0.1.0 | 0 | Read and write PostgreSQL int2vector and oidvector catalog fields as text or bi… |
-| 2026-12-16 18:27:38 | [hypixel_api_wrapper](https://crates.io/crates/hypixel_api_wrapper) | 0.1.0 | 0 | A simple Hypixel Public API wrapper. NOT FINISHED IF YOU WANT ANYTHING DO AN IS… |
-| 2026-12-16 18:29:45 | [magic-mapper-runtime](https://crates.io/crates/magic-mapper-runtime) | 0.1.0 | 0 | Manage Magic Mapper on rooted LG webOS TVs from a launcher or controller |
-| 2026-12-16 18:29:58 | [bald-link-lto](https://crates.io/crates/bald-link-lto) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 18:32:20 | [commonware-cryptography-faest](https://crates.io/crates/commonware-cryptography-faest) | 0.0.1 | 0 | Generate FAEST v3.0 keys, sign deterministically, and verify signatures. |
-| 2026-12-16 18:33:29 | [ironvcs](https://crates.io/crates/ironvcs) | 4.0.0 | 0 | IronVCS - The agentic-first distributed version control system. A complete Git… |
-| 2026-12-16 18:36:20 | [katana-render-html](https://crates.io/crates/katana-render-html) | 0.4.26 | 0 | KatanA HTML rendering and browser sessions. |
-| 2026-12-16 18:36:33 | [plurimath-facade](https://crates.io/crates/plurimath-facade) | 0.1.0 | 0 | Parse formulas into the Plurimath common model and render them through source-b… |
-| 2026-12-16 18:36:49 | [plurimath-numeric](https://crates.io/crates/plurimath-numeric) | 0.1.0 | 0 | Canonical numeric, quantity, and GUM JSON evaluator |
-| 2026-12-16 18:37:03 | [plurimath-gpu](https://crates.io/crates/plurimath-gpu) | 0.1.0 | 0 | GPU backend arithmetic representation choice and numerical guards (CPU-testable… |
-| 2026-12-16 18:37:19 | [crawlora-depop](https://crates.io/crates/crawlora-depop) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Depop API. Access fashion listing and s… |
-| 2026-12-16 18:39:58 | [bald-macho-incr-slots](https://crates.io/crates/bald-macho-incr-slots) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 18:42:02 | [mise-pkg-store](https://crates.io/crates/mise-pkg-store) | 0.0.1 | 0 | Verify signed Nix binary cache closures and materialize private store objects |
-| 2026-12-16 18:42:04 | [lamhix](https://crates.io/crates/lamhix) | 0.0.0 | 0 | Coming soon. |
-| 2026-12-16 18:42:05 | [mise-pkg-relocate](https://crates.io/crates/mise-pkg-relocate) | 0.0.1 | 0 | Relocate verified Nix closures into private package prefixes |
-| 2026-12-16 18:42:07 | [mise-pkg-index](https://crates.io/crates/mise-pkg-index) | 0.0.1 | 0 | Signed, content-addressed package resolution indexes for mise |
-| 2026-12-16 18:42:10 | [mise-pkg-nix-runtime](https://crates.io/crates/mise-pkg-nix-runtime) | 0.0.1 | 0 | Offline evaluation of locked local flakes with a trusted Nix executable |
-| 2026-12-16 18:42:13 | [mise-pkg-nix-eval](https://crates.io/crates/mise-pkg-nix-eval) | 0.0.1 | 0 | Independent evaluator for a pure subset of the Nix language |
-| 2026-12-16 18:42:20 | [commonware-cryptography-wots-c](https://crates.io/crates/commonware-cryptography-wots-c) | 0.0.1 | 0 | Optimized hash-generic WOTS+C one-time, chained, and consensus Merkle-tree sign… |
-| 2026-12-16 18:42:59 | [lightfield-client](https://crates.io/crates/lightfield-client) | 0.1.0 | 0 | Independent asynchronous Rust client for the Lightfield CRM API |
-| 2026-12-16 18:44:26 | [numerical-relativity-cluster](https://crates.io/crates/numerical-relativity-cluster) | 0.9.0 | 0 | Roemer's cluster (the library of `roemer cluster`; cargo install roemer): hands… |
-| 2026-12-16 18:46:25 | [is-it-slop-model](https://crates.io/crates/is-it-slop-model) | 0.0.0 | 0 | Reserved name for the is-it-slop model crate |
-| 2026-12-16 18:46:28 | [is-it-slop-cli](https://crates.io/crates/is-it-slop-cli) | 0.0.0 | 0 | Reserved name for the is-it-slop CLI crate |
-| 2026-12-16 18:47:02 | [mise-pkg-nix-build](https://crates.io/crates/mise-pkg-nix-build) | 0.0.1 | 0 | Private execution of trusted Nix derivations with staged inputs |
-| 2026-12-16 18:47:31 | [vercel-functions](https://crates.io/crates/vercel-functions) | 0.0.0 | 0 | Reserved for the Vercel Functions SDK for Rust, part of vercel-rs. No usable re… |
-| 2026-12-16 18:47:33 | [vercel-queue](https://crates.io/crates/vercel-queue) | 0.0.0 | 0 | Reserved for the Vercel Queues SDK for Rust, part of vercel-rs. No usable relea… |
-| 2026-12-16 18:47:46 | [reforge-pg-partition](https://crates.io/crates/reforge-pg-partition) | 0.1.0 | 0 | Calculate PostgreSQL 17 hash partition remainders offline for single and compos… |
-| 2026-12-16 18:49:58 | [bald-output-image-edits](https://crates.io/crates/bald-output-image-edits) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 18:50:16 | [stk2fasta](https://crates.io/crates/stk2fasta) | 0.1.0 | 0 | Split Stockholm multiple sequence alignments (e.g., Dfam seeds) into FASTA |
-| 2026-12-16 18:52:19 | [commonware-stream-wots-c](https://crates.io/crates/commonware-stream-wots-c) | 0.0.1 | 0 | Authenticate ordered streams with WOTS+C signatures. |
-| 2026-12-16 18:52:24 | [crawlora-grailed](https://crates.io/crates/crawlora-grailed) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Grailed API. Access active and sold fas… |
-| 2026-12-16 18:52:35 | [vercel-workflow](https://crates.io/crates/vercel-workflow) | 0.0.0 | 0 | Reserved for the Vercel Workflow SDK for Rust, part of vercel-rs. No usable rel… |
-| 2026-12-16 18:56:30 | [holeinone](https://crates.io/crates/holeinone) | 0.1.0 | 0 | O(1) offset sub-allocator for GPU heaps and arenas: sizes binned as small float… |
-| 2026-12-16 18:57:02 | [mise-pkg-brew](https://crates.io/crates/mise-pkg-brew) | 0.0.1 | 0 | Private Homebrew bottle planning for mise-pkg |
-| 2026-12-16 18:57:23 | [artemis-dataloader](https://crates.io/crates/artemis-dataloader) | 0.1.0-alpha.1 | 0 | Runtime-agnostic GraphQL DataLoader with batching, deduplication, caching, and… |
-| 2026-12-16 18:57:23 | [artemis-parser](https://crates.io/crates/artemis-parser) | 0.1.0-alpha.1 | 0 | Dependency-free GraphQL lexer, recursive-descent parser, AST, and printer |
-| 2026-12-16 18:57:24 | [artemis-core](https://crates.io/crates/artemis-core) | 0.1.0-alpha.1 | 0 | GraphQL type system, schema validation, document validation, introspection, and… |
-| 2026-12-16 18:57:25 | [artemis-macros-impl](https://crates.io/crates/artemis-macros-impl) | 0.1.0-alpha.1 | 0 | Shared proc_macro2 expansion logic for Artemis proc-macro crates (used by artem… |
-| 2026-12-16 18:57:26 | [artemis-code-first-macros](https://crates.io/crates/artemis-code-first-macros) | 0.1.0-alpha.1 | 0 | Proc macros for artemis-code-first (#[object], Union, Interface); an implementa… |
-| 2026-12-16 18:58:53 | [arty_mio](https://crates.io/crates/arty_mio) | 0.1.0 | 0 | Mio I/O integration for the Arty runtime. |
-| 2026-12-16 18:59:59 | [bald-output-rel-tables](https://crates.io/crates/bald-output-rel-tables) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 19:02:38 | [vercel-connect](https://crates.io/crates/vercel-connect) | 0.0.0 | 0 | Reserved for the Vercel Connect SDK for Rust, part of vercel-rs. No usable rele… |
-| 2026-12-16 19:02:57 | [byte-baker-core](https://crates.io/crates/byte-baker-core) | 0.1.0 | 0 | Byte Baker engine: values, operations, recipe DSL and executor |
-| 2026-12-16 19:03:00 | [byte-baker](https://crates.io/crates/byte-baker) | 0.1.0 | 0 | Byte Baker: a CyberChef-style data workbench. `bb` runs recipes over files and… |
-| 2026-12-16 19:03:00 | [byte-baker-macros](https://crates.io/crates/byte-baker-macros) | 0.1.0 | 0 | Compile Byte Baker recipes into Rust programs, validated at compile time |
-| 2026-12-16 19:03:10 | [opn2](https://crates.io/crates/opn2) | 0.2.0 | 0 | A dependency-free Rust emulator of the Yamaha YM2612 and YM3438 FM synthesizers |
-| 2026-12-16 19:03:14 | [sn76489](https://crates.io/crates/sn76489) | 0.2.0 | 0 | A dependency-free, no_std Rust emulator of the TI SN76489 and Sega VDP/Game Gea… |
-| 2026-12-16 19:03:18 | [s-apu](https://crates.io/crates/s-apu) | 0.2.0 | 0 | A clean-room, dependency-free, no_std Rust emulator of the SNES Sony S-SMP (SPC… |
-| 2026-12-16 19:06:53 | [redraw](https://crates.io/crates/redraw) | 0.0.0 | 0 | Hello, world. |
-| 2026-12-16 19:07:03 | [mise-pkg-conda](https://crates.io/crates/mise-pkg-conda) | 0.0.1 | 0 | Offline Conda group resolution for mise-pkg |
-| 2026-12-16 19:07:17 | [crawlora-poshmark](https://crates.io/crates/crawlora-poshmark) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Poshmark API. Access fashion listing se… |
-| 2026-12-16 19:07:35 | [reforge-pg-trgm](https://crates.io/crates/reforge-pg-trgm) | 0.1.0 | 0 | Compute PostgreSQL pg_trgm text, word and strict word similarity offline using… |
-| 2026-12-16 19:08:05 | [artemis-federation](https://crates.io/crates/artemis-federation) | 0.1.0-alpha.1 | 0 | Apollo Federation v2 subgraph support for Artemis: @link, federation directives… |
-| 2026-12-16 19:09:58 | [bald-pe-auto-import-loader](https://crates.io/crates/bald-pe-auto-import-loader) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 19:10:10 | [ryskv12](https://crates.io/crates/ryskv12) | 0.1.0 | 0 | Test Rust package |
-| 2026-12-16 19:12:41 | [vercel-passport](https://crates.io/crates/vercel-passport) | 0.0.0 | 0 | Reserved for the Vercel Passport SDK for Rust, part of vercel-rs. No usable rel… |
-| 2026-12-16 19:15:18 | [frostwire-i2p](https://crates.io/crates/frostwire-i2p) | 0.1.1 | 0 | An embeddable I2P router in Rust: NTCP2, ECIES tunnels, garlic routing, streami… |
-| 2026-12-16 19:15:54 | [tree-sitter-zap](https://crates.io/crates/tree-sitter-zap) | 0.1.0 | 0 | Zap grammar for tree-sitter |
-| 2026-12-16 19:17:01 | [mise-pkg-env](https://crates.io/crates/mise-pkg-env) | 0.0.1 | 0 | Scoped native dependency discovery and build flags for mise |
-| 2026-12-16 19:17:24 | [typesec-wasm](https://crates.io/crates/typesec-wasm) | 1.0.0 | 0 | WASM bindings for Typesec: policy-gated tool calls for JS/TS agents |
-| 2026-12-16 19:18:12 | [gpui-native-macros](https://crates.io/crates/gpui-native-macros) | 0.2.0 | 0 | The attribute macro of gpui-native, which apps take through the gpui-native cra… |
+| 2026-12-16 19:18:43 | [artemis-server](https://crates.io/crates/artemis-server) | 0.1.0-alpha.1 | 0 | Shared GraphQL server runtime for Artemis: schema loading, resolver registratio… |
+| 2026-12-16 19:20:04 | [bald-pe-image-metadata](https://crates.io/crates/bald-pe-image-metadata) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 19:22:21 | [crawlora-walmart](https://crates.io/crates/crawlora-walmart) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Walmart API. Access product search, pro… |
+| 2026-12-16 19:22:44 | [vercel-schedules](https://crates.io/crates/vercel-schedules) | 0.0.0 | 0 | Reserved for the Vercel Schedules SDK for Rust, part of vercel-rs. No usable re… |
+| 2026-12-16 19:27:20 | [appimage-integrate](https://crates.io/crates/appimage-integrate) | 0.1.1 | 0 | Integrate AppImage v2 applications into the desktop menu |
+| 2026-12-16 19:28:30 | [reforge-sqlite-spellfix](https://crates.io/crates/reforge-sqlite-spellfix) | 0.1.0 | 0 | Generate SQLite spellfix1 phonetic keys and weighted edit distances to rank ASC… |
+| 2026-12-16 19:29:19 | [artemis-schema-first](https://crates.io/crates/artemis-schema-first) | 0.1.0-alpha.1 | 0 | Schema-first proc macros for artemis-server: #[resolvers] / #[resolver] / #[que… |
+| 2026-12-16 19:29:59 | [bald-pe-incr-boundary-proof](https://crates.io/crates/bald-pe-incr-boundary-proof) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 19:30:52 | [medium](https://crates.io/crates/medium) | 0.1.0 | 0 | Nix worker protocol server and client in pure Rust |
+| 2026-12-16 19:31:51 | [toolkit-vr](https://crates.io/crates/toolkit-vr) | 1.0.0 | 0 | SteamVR / OpenVR 向け腕時計型オーバーレイクレート（物理タッチ・腕時計ジェスチャー・複数アプリ競合回避対応） |
+| 2026-12-16 19:35:52 | [vaelget-core](https://crates.io/crates/vaelget-core) | 0.0.0-alpha.0 | 0 | Shared cross-platform contracts, identities, target triples, checksums, and pat… |
+| 2026-12-16 19:37:33 | [crawlora-web](https://crates.io/crates/crawlora-web) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Web Retrieval API. Access web search, p… |
+| 2026-12-16 19:38:14 | [vaelget-config](https://crates.io/crates/vaelget-config) | 0.0.0-alpha.0 | 0 | Strict configuration validation, Neoenv tool profile parsing, and cross-platfor… |
+| 2026-12-16 19:38:20 | [vaelget-manifest](https://crates.io/crates/vaelget-manifest) | 0.0.0-alpha.0 | 0 | Cross-platform Vaelget package manifest, metapackage, external source, and Inst… |
+| 2026-12-16 19:38:24 | [vaelget-state](https://crates.io/crates/vaelget-state) | 0.0.0-alpha.0 | 0 | Strict SQLite state store for sources, exact pins, bundle plans, and installed… |
+| 2026-12-16 19:38:29 | [vaelget-ospm](https://crates.io/crates/vaelget-ospm) | 0.0.0-alpha.0 | 0 | Universal OS package manager integration powered by rs-ospm and extended cross-… |
+| 2026-12-16 19:39:55 | [artemis-code-first](https://crates.io/crates/artemis-code-first) | 0.1.0-alpha.1 | 0 | Code-first GraphQL schema construction for Artemis: derive objects, inputs, enu… |
+| 2026-12-16 19:39:59 | [bald-pe-incr-common](https://crates.io/crates/bald-pe-incr-common) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 19:45:11 | [logbox](https://crates.io/crates/logbox) | 0.0.1 | 0 | Opinionated convenience methods for `tracing` |
+| 2026-12-16 19:46:23 | [vaelget-env](https://crates.io/crates/vaelget-env) | 0.0.0-alpha.0 | 0 | Managed environment resolution and diff-only activation for Vaelget embedders |
+| 2026-12-16 19:47:38 | [reforge-sqlite-geopoly](https://crates.io/crates/reforge-sqlite-geopoly) | 0.1.0 | 0 | Read SQLite Geopoly BLOBs in place to inspect vertices, bounds, signed area and… |
+| 2026-12-16 19:49:59 | [bald-pe-incr-gaps](https://crates.io/crates/bald-pe-incr-gaps) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 19:50:01 | [pntos-api](https://crates.io/crates/pntos-api) | 1.0.0 | 0 | The pntOS plugin API as safe Rust traits. no_std with alloc. |
+| 2026-12-16 19:50:04 | [pntos-abi](https://crates.io/crates/pntos-abi) | 1.0.0 | 0 | The pntOS C ABI for Rust plugins and hosts: export a plugin, load one, convert… |
+| 2026-12-16 19:50:06 | [pntos](https://crates.io/crates/pntos) | 1.0.0 | 0 | Write pntOS plugins in Rust. |
+| 2026-12-16 19:50:07 | [pntosd](https://crates.io/crates/pntosd) | 1.0.0 | 0 | pntOS runtime. |
+| 2026-12-16 19:50:29 | [artemis-codegenerator](https://crates.io/crates/artemis-codegenerator) | 0.1.0-alpha.1 | 0 | Build-script code generation for artemis-server: Rust types, resolver traits (a… |
+| 2026-12-16 19:51:09 | [fenek](https://crates.io/crates/fenek) | 0.1.0 | 0 | Offline replay and integrity checking of public FENEK recorded-run artifacts |
+| 2026-12-16 19:52:46 | [crawlora-datasets](https://crates.io/crates/crawlora-datasets) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Datasets API. Access dataset catalogues… |
+| 2026-12-16 19:55:58 | [vaelget-vpkg](https://crates.io/crates/vaelget-vpkg) | 0.0.0-alpha.0 | 0 | Deterministic .vpkg package format builder, inspector, and checksum-verified ex… |
+| 2026-12-16 19:59:58 | [bald-pe-incr-names](https://crates.io/crates/bald-pe-incr-names) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 20:01:09 | [artemis-axum](https://crates.io/crates/artemis-axum) | 0.1.0-alpha.1 | 0 | GraphQL transports for Artemis on axum: GraphQL-over-HTTP (POST and GET, applic… |
+| 2026-12-16 20:06:01 | [aes70-web](https://crates.io/crates/aes70-web) | 0.1.0-alpha.6 | 0 | AES70 in the browser: a networking-free, clock-free session over aes70-controll… |
+| 2026-12-16 20:06:32 | [crawlora-kalshi](https://crates.io/crates/crawlora-kalshi) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Kalshi API. Access public prediction ma… |
+| 2026-12-16 20:07:06 | [vaelget-script](https://crates.io/crates/vaelget-script) | 0.0.0-alpha.0 | 0 | Constrained QuickJS (vaeljs-lite-core) installer script runtime for Vaelget |
+| 2026-12-16 20:07:15 | [reforge-pg-lquery](https://crates.io/crates/reforge-pg-lquery) | 0.1.0 | 0 | Filter hierarchical paths offline with PostgreSQL ltree and lquery matching rul… |
+| 2026-12-16 20:10:02 | [bald-pe-incr-ordered-record](https://crates.io/crates/bald-pe-incr-ordered-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 20:10:30 | [argument-next](https://crates.io/crates/argument-next) | 0.1.0 | 0 | Zero-LLM pure-Rust argumentation mining, PDTB 3.0 discourse-graph parser, premi… |
+| 2026-12-16 20:13:13 | [bomscan-core](https://crates.io/crates/bomscan-core) | 0.3.6 | 0 | Core library for bomscan — SBOM parsing, vulnerability matching, and license ch… |
+| 2026-12-16 20:13:29 | [bomscan](https://crates.io/crates/bomscan) | 0.3.6 | 0 | CLI for bomscan — SBOM vulnerability scanner and license checker for embedded/I… |
+| 2026-12-16 20:15:55 | [valmatik-tape](https://crates.io/crates/valmatik-tape) | 1.1.1 | 0 | ValMatik v1.1.0 (by Can Matik): 4-tier SIMD (AVX-512BW/AVX2/NEON/WASM128) XML/J… |
+| 2026-12-16 20:16:29 | [valmatik-xsd](https://crates.io/crates/valmatik-xsd) | 1.1.1 | 0 | ValMatik v1.1.0 (by Can Matik): 100% safe Rust (#![forbid(unsafe_code)]) zero-R… |
+| 2026-12-16 20:16:54 | [tracking](https://crates.io/crates/tracking) | 0.0.0 | 0 | Placeholder for the tracking crates, which report what a program is doing as a… |
+| 2026-12-16 20:16:56 | [tracking-core](https://crates.io/crates/tracking-core) | 0.0.0 | 0 | Placeholder for the tracking crates, which report what a program is doing as a… |
+| 2026-12-16 20:16:58 | [tracking-macros](https://crates.io/crates/tracking-macros) | 0.0.0 | 0 | Placeholder for the tracking crates, which report what a program is doing as a… |
+| 2026-12-16 20:16:59 | [tracking-term](https://crates.io/crates/tracking-term) | 0.0.0 | 0 | Placeholder for the tracking crates, which report what a program is doing as a… |
+| 2026-12-16 20:17:01 | [tracking-jsonl](https://crates.io/crates/tracking-jsonl) | 0.0.0 | 0 | Placeholder for the tracking crates, which report what a program is doing as a… |
+| 2026-12-16 20:17:05 | [valmatik-rules](https://crates.io/crates/valmatik-rules) | 1.1.1 | 0 | ValMatik v1.1.0 (by Can Matik): 100% safe Rust (#![forbid(unsafe_code)]) 16-byt… |
+| 2026-12-16 20:17:43 | [valmatik](https://crates.io/crates/valmatik) | 1.1.1 | 0 | ValMatik v1.1.0 Community Edition (by Can Matik): Zero-dependency Rust 2024 & W… |
+| 2026-12-16 20:17:57 | [kiseri-mysql](https://crates.io/crates/kiseri-mysql) | 0.0.0 | 0 | MySQL support for the Kiseri SQL query builder (planned for v0.3.0; this placeh… |
+| 2026-12-16 20:17:59 | [kiseri-mariadb](https://crates.io/crates/kiseri-mariadb) | 0.0.0 | 0 | MariaDB support for the Kiseri SQL query builder (planned for v0.3.0; this plac… |
+| 2026-12-16 20:18:01 | [vaelget-registry](https://crates.io/crates/vaelget-registry) | 0.0.0-alpha.0 | 0 | Static-hostable .vpkg and cross-platform manifest registry with metapackage res… |
+| 2026-12-16 20:18:02 | [kiseri-duckdb](https://crates.io/crates/kiseri-duckdb) | 0.0.0 | 0 | DuckDB support for the Kiseri SQL query builder (planned for v0.4.0; this place… |
+| 2026-12-16 20:18:05 | [kiseri-mssql](https://crates.io/crates/kiseri-mssql) | 0.0.0 | 0 | MSSQL (Microsoft SQL Server) support for the Kiseri SQL query builder (planned… |
+| 2026-12-16 20:18:08 | [kiseri-clickhouse](https://crates.io/crates/kiseri-clickhouse) | 0.0.0 | 0 | ClickHouse support for the Kiseri SQL query builder (planned for v0.6.0; this p… |
+| 2026-12-16 20:19:12 | [rpichecksum-core](https://crates.io/crates/rpichecksum-core) | 0.1.4 | 0 | CRC32C with incremental updates and runtime Arm CRC and SSE4.2 dispatch |
+| 2026-12-16 20:19:29 | [rpichecksum-cli](https://crates.io/crates/rpichecksum-cli) | 0.1.4 | 0 | CRC32C checksums and file manifests with runtime hardware detection |
 
 ## Data source
 
