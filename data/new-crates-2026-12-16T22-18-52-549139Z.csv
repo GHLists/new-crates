@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T21:19:58.106775Z,bald-pe-unresolved,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T21:20:57.171444Z,braille-kit,0.1.0,0,0,https://github.com/accessware/braille-kit,"liblouis tables, braille ASCII, and the reading of BRF, PEF, BES, and BARD braille files, without a braille translator."
+2026-12-16T21:21:19.789393Z,crawlora-cricinfo,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-cricinfo,"Async Rust client for Crawlora's hosted ESPNcricinfo API. Access cricket scores, match commentary, calendars, teams, and records. Requires a Crawlora API key."
+2026-12-16T21:21:46.897569Z,textura,1.0.2,0,0,https://github.com/fabian-becker/textura,"Seeded, tileable PBR textures from small material programs"
+2026-12-16T21:27:09.972702Z,reforge-sds-args,0.1.0,0,0,,Split and quote Redis CLI argument lines as binary-safe byte strings using Redis 7.2.4 SDS rules.
+2026-12-16T21:29:11.441734Z,onrush-core,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Core types (errors, config, environment) shared across the rush framework."
+2026-12-16T21:29:13.722548Z,onrush-macros,0.63.1,0,0,https://github.com/onrush-rs/onrush,Procedural macros for rush — #[derive(Resource)] (single-source-of-truth resources).
+2026-12-16T21:29:15.616804Z,onrush-pubsub,0.63.1,0,0,https://github.com/onrush-rs/onrush,In-process topic-based pub/sub for rush channels and live views.
+2026-12-16T21:29:17.398583Z,lanpad-protocol,0.0.1,0,0,https://github.com/victor-software-house/lanpad,"Message format, binary codec, and pure focus machine for lanpad"
+2026-12-16T21:29:17.575786Z,onrush-cluster,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Distributed pub/sub clustering for onrush, over iroh."
+2026-12-16T21:29:20.013253Z,onrush-orm,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Ash-inspired declarative data layer for rush: resources, changesets, validations — on top of Toasty."
+2026-12-16T21:29:23.175917Z,lanpad-session,0.0.1,0,0,https://github.com/victor-software-house/lanpad,QUIC session transport with pinned keys for lanpad
+2026-12-16T21:30:00.023183Z,bald-wasm-frontend,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T21:35:21.050588Z,hitcheck,0.1.0,0,0,,基于 Tantivy 的文档可检索性检测 CLI —— 只测词面命中，不测排名、不测语义
+2026-12-16T21:36:19.191803Z,crawlora-pgatour,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-pgatour,"Async Rust client for Crawlora's hosted PGA TOUR API. Access tournament schedules, leaderboards, player statistics, records, and scorecards. Requires a Crawlora API key."
+2026-12-16T21:37:03.884376Z,rp2a03,0.1.0,0,0,https://github.com/TusanHomichi/rp2a03,"A clean-room, dependency-free, no_std Rust emulator of the NES/Famicom Ricoh RP2A03/RP2A07 APU, 6502 NSF/NSFE player, and all 6 Famicom expansion audio chips"
+2026-12-16T21:38:16.164832Z,fogline-core,0.1.0,0,0,https://github.com/MafdyADaoud/fogline,Pure scoring model and domain types for Fogline: who understands which parts of a codebase.
+2026-12-16T21:38:17.937497Z,fogline-git,0.1.0,0,0,https://github.com/MafdyADaoud/fogline,"Git history mining: per-commit stats, Git AI notes and Co-authored-by trailers for AI attribution."
+2026-12-16T21:38:18.299798Z,fogline-parse,0.1.0,0,0,https://github.com/MafdyADaoud/fogline,"Tree-sitter parsing: module boundaries, symbols and fan-in across languages."
+2026-12-16T21:38:18.543617Z,fogline-store,0.1.0,0,0,https://github.com/MafdyADaoud/fogline,"Local SQLite storage for Fogline scans, with privacy-checked score queries."
+2026-12-16T21:38:19.636938Z,fogline,0.1.0,0,0,https://github.com/MafdyADaoud/fogline,The fogline command line: see who on your team understands which parts of your codebase.
+2026-12-16T21:38:29.100827Z,heap_master_macro,0.1.0,0,0,https://github.com/Alaric006/heap_master,Macro helpers for heap_master crate
+2026-12-16T21:39:15.304814Z,au-casa-competency-standards,0.1.0,0,0,https://github.com/Open-Aviation-Solutions/au-casa-competency-standards,"CASA's Part 61 MOS units of competency and sample syllabuses, read into JSON with a stable id for each item, and built into Rust statics."
+2026-12-16T21:39:27.027281Z,onrush-presence,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Distributed presence tracking for onrush, on top of its pub/sub."
+2026-12-16T21:39:58.200591Z,bald-elf-driver-state,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T21:42:29.088978Z,mothership-hangar,0.1.0,0,0,https://github.com/seuros/mothership,"Pooled docking links to an HTTP bay (shuttlebay): idle-thread checkout, queueing and worker recycling"
+2026-12-16T21:44:06.134529Z,tati-macros,0.1.1,0,0,https://github.com/kritrim-intel/tati,Procedural macros for tati (#[tool]). Use them through the tati crate with the `macros` feature.
+2026-12-16T21:44:18.285778Z,tati,0.1.1,0,0,https://github.com/kritrim-intel/tati,"TaTi is a lightweight, local-first Rust library for building AI agents with models, tools, and memory."
+2026-12-16T21:46:52.384729Z,solana-typed-signature,0.0.0,0,0,,Solana typed signatures
+2026-12-16T21:47:38.579487Z,solana-ml-dsa-keypair,0.0.0,0,0,,Solana MLDSA keypair
+2026-12-16T21:49:11.61613Z,panes-femtovg,0.1.0,0,0,https://github.com/jostled-org/panes,Draw panels and overlays from panes layouts on a FemtoVG canvas
+2026-12-16T21:49:27.05878Z,reforge-listpack,0.1.0,0,0,,Validate a Redis listpack and iterate over its integers and borrowed byte strings in either direction without allocating.
+2026-12-16T21:49:34.23436Z,onrush-view,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Escaped-by-default HTML views, layouts, form and htmx helpers for rush."
+2026-12-16T21:49:57.957634Z,bald-elf-relink,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T21:51:24.260532Z,crawlora-sportskeeda,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-sportskeeda,"Async Rust client for Crawlora's hosted Sportskeeda API. Access sports news, league schedules and standings, player profiles, and game wikis. Requires a Crawlora API key."
+2026-12-16T21:53:32.393676Z,forge-relay,0.4.0,0,0,https://github.com/dandush03/forge,"A durable public HTTP queue server on forge-jobs: each configured route verifies its requests, acknowledges only after a durable Postgres enqueue, and forwards the exact bytes and allow-listed header…"
+2026-12-16T21:55:23.543317Z,origello,0.1.0-alpha.1,0,0,,"Origello's server SDK: send events, identify people and record payments from a Rust server"
+2026-12-16T21:59:37.211755Z,streamredact,0.2.0,0,0,,Redact sensitive bytes across stream chunks and check requests before dispatch
+2026-12-16T21:59:42.093684Z,onrush-web,0.63.1,0,0,https://github.com/onrush-rs/onrush,"The HTTP layer of rush: router, controllers, signed sessions, CSRF, flash, and content-negotiated errors — on axum."
+2026-12-16T21:59:55.146152Z,bald-macho-flat-imports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-16T22:02:54.320511Z,sideqwest,0.1.0,0,0,https://github.com/yesdisown/sideqwest,Discord quest spoofer CLI
+2026-12-16T22:03:30.187871Z,simple-text-decode,0.1.0,0,0,https://github.com/rokkhonorg/cambia,Convenient wrapper around chardet to return decoded text in a more accessible way
+2026-12-16T22:03:32.106332Z,cambia-core,0.2.1,0,0,https://github.com/rokkhonorg/cambia,"Logchecker for compact disc ripper logs (EAC, XLD, whipper and more)"
+2026-12-16T22:06:24.940435Z,crawlora-motogp,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-motogp,"Async Rust client for Crawlora's hosted MotoGP API. Access seasons, riders, race events, session classifications, and championship standings. Requires a Crawlora API key."
+2026-12-16T22:07:35.708507Z,reforge-pg-macaddr8,0.1.0,0,0,,Normalize six- and eight-byte MAC addresses for PostgreSQL macaddr8 columns and check casts back to macaddr without a database.
+2026-12-16T22:08:08.590394Z,occura,0.1.0-alpha.1,0,0,https://github.com/chaptersix/occura,Proleptic Gregorian calendar utilities for deterministic scheduling and recurrence computation
+2026-12-16T22:08:10.160987Z,training-shared-kernel,0.1.0,0,0,https://github.com/Open-Aviation-Solutions/training-shared-kernel,"The models of a pilot's competency-based training, and the interface through which a licensing authority supplies its rules."
+2026-12-16T22:09:49.364015Z,onrush-admin,0.63.1,0,0,https://github.com/onrush-rs/onrush,"A writable, dev-gated HTML admin for any rush Resource, acting as an explicit actor — an opt-in rush extension crate."
+2026-12-16T22:09:59.218904Z,bald-layout-assign,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T22:16:41.969192Z,cloud-cli,1.0.0,0,0,https://github.com/ChipsiCheetos/cloud-cli,TUI client for personal cloud storage on s3-cloud
+2026-12-16T22:17:50.912403Z,vcs,0.0.1,0,0,https://github.com/BenjaminLucier/vcs,A local content-addressable version control system: core model and storage.
+2026-12-16T22:17:54.714881Z,vcs-cli,0.0.1,0,0,https://github.com/BenjaminLucier/vcs,The `vcs` command: a local content-addressable version control system.
