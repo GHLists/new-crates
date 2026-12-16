@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T03:20:40.730873Z,alfars-portfolio,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Multi-sleeve portfolio blending, mark-to-market valuation, deadzone filtering, and lot-rounded rebalance planning for alfa.rs."
+2026-12-16T03:27:02.927133Z,fin-ui-catalog,0.6.0,0,0,https://github.com/aimpact-inc/fin-ui,"fin-ui's finance catalog for gen-ui's native renderer (gen-ui-nsh), in Rust"
+2026-12-16T03:28:16.347789Z,reforge-fold,0.1.0,0,0,,"Wrap text into borrowed lines with FreeBSD fold rules for tabs, backspaces and UTF-8 byte counts, distinguishing inserted breaks from original newlines."
+2026-12-16T03:30:35.720632Z,alfars-risk,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Covariance shrinkage, EWMA, spectral PSD conditioning, and cross-sectional style risk models for alfa.rs."
+2026-12-16T03:36:19.067415Z,eikogram,0.1.0,0,0,https://github.com/claricle/vectory,The Eikogram Drawing Model: the format-neutral vector drawing super-model
+2026-12-16T03:39:28.794584Z,roger-acp,0.1.10,0,0,https://github.com/JangMan-J/roger-wilco,Local ACP agent and client face over the home Roger peer
+2026-12-16T03:40:42.909104Z,alfars-book,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Single-sleeve portfolio optimizer with Clarabel conic QP, exact KKT, Spinu ERC, and constraint projection for alfa.rs."
+2026-12-16T03:42:46.984533Z,reforge-paste,0.1.0,0,0,,"Merge UTF-8 lines side by side or serially using FreeBSD paste rules, shared input cursors and cycling delimiters."
+2026-12-16T03:42:49.012885Z,cargo-source2rust,0.1.0,0,0,https://github.com/Delfram99/source2rust,Cargo subcommand for creating Counter-Strike 2 server plugins with Source2Rust
+2026-12-16T03:42:49.381592Z,source2rust-abi,0.1.0,0,0,https://github.com/Delfram99/source2rust,C ABI contracts for Source2Rust native plugins
+2026-12-16T03:42:50.033529Z,source2rust-keyvalues-serde,0.0.1,0,0,https://github.com/Delfram99/source2rust,Source2Rust fork of keyvalues-serde with lossless finite f64 support
+2026-12-16T03:42:50.341492Z,source2rust-macros,0.1.0,0,0,https://github.com/Delfram99/source2rust,Procedural macros for Source2Rust plugins
+2026-12-16T03:42:51.266137Z,source2rust-host,0.1.0,0,0,https://github.com/Delfram99/source2rust,Rust bindings to the Source2Rust host interfaces
+2026-12-16T03:43:59.27585Z,axp-cu-plugin-voice,0.4.0,0,0,https://github.com/ml-rust/axp-cu,"Optional Voice (audio inspect, resample, STT, TTS, VAD) plugin for axp-cu"
+2026-12-16T03:44:31.324243Z,sync-agent-cli,1.0.0,0,0,https://github.com/0Itsuki0/SyncAgentSession,Sync session history between multiple agents to switch from one agent to another without losing the current conversation.
+2026-12-16T03:48:06.754213Z,nyrui-core,0.1.0,0,0,https://github.com/nyverune/nyrui,"Core runtime, reconciliation arena, reactivity, and layout contracts for Nyrui"
+2026-12-16T03:48:11.012714Z,nyrui-cli,0.1.0,0,0,https://github.com/nyverune/nyrui,"Headless CLI adapter, CliAction contracts, and dynamic clap command builder for Nyrui"
+2026-12-16T03:48:12.786291Z,transmission-cli-extra,0.1.0,0,0,https://github.com/fleetingbytes/transmission-cli-extra/,Implements the missing features in transmission-cli
+2026-12-16T03:48:13.195772Z,nyrui-widgets,0.1.0,0,0,https://github.com/nyverune/nyrui,Standard primitive and composite interactive TUI widgets for Nyrui
+2026-12-16T03:48:19.442244Z,nyrui-macros,0.1.0,0,0,https://github.com/nyverune/nyrui,Procedural macros for the Nyrui declarative TUI framework
+2026-12-16T03:48:23.236664Z,nyrui,0.1.0,0,0,https://github.com/nyverune/nyrui,Declarative TUI and dual-interface (TUI + CLI) application framework for Rust
+2026-12-16T03:50:38.447193Z,alfars-executor,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"T+1 settlement, NAV compounding, intraday snapshot and FIFO MBO matching, and optional CUDA backtest execution for alfa.rs."
+2026-12-16T03:51:06.950072Z,rtflow-capture,0.8.0,0,0,https://github.com/varphone/rtflow,Local camera (V4L2) and microphone (ALSA) capture sources for rtflow
+2026-12-16T03:58:46.693155Z,reforge-nl,0.1.0,0,0,,"Number lines in UTF-8 text with FreeBSD nl rules for logical page sections, blank-line groups and fixed-width fields."
+2026-12-16T03:59:07.144315Z,jbig2enc-ffi,0.1.0,0,0,https://github.com/liminalism/exprim,Stable C ABI (jbig2rs.h) for the jbig2enc-rust JBIG2 encoder and decoder
+2026-12-16T03:59:12.668641Z,exprim-color,0.5.0,0,0,https://github.com/liminalism/exprim,"Pure-Rust CIE colorimetry, bounded ICC v2/v4 parsing, and native stage-compiled color management"
+2026-12-16T03:59:28.358514Z,accession,0.0.0,0,0,https://github.com/Aehmlo/accession,"Placeholder for accession, which files folders and drives into an archive of BagIt bags; no functionality yet"
+2026-12-16T04:00:03.525354Z,exprim-core,0.5.0,0,0,https://github.com/liminalism/exprim,"Core PDF parsing, text extraction, rendering, and office printing engine for exprim"
+2026-12-16T04:00:16.513683Z,exprim-ink,0.5.0,0,0,https://github.com/liminalism/exprim,"Press round trips, bounded gamut search, TAC/GCR ink tables, ICC DeviceLink export, and CGATS measurement verification"
+2026-12-16T04:00:39.275923Z,exprim-prepress,0.5.0,0,0,https://github.com/liminalism/exprim,"PDF colour inventory, print preflight, soft proofing, and bounded native plate separation"
+2026-12-16T04:00:46.045708Z,alfars-expr,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,"Checked multi-frequency expression compiler, cross-factor CSE DAG evaluator, and Alpha158/101/191 factor catalog for alfa.rs."
+2026-12-16T04:05:40.037254Z,exprim-ffi,0.5.0,0,0,https://github.com/liminalism/exprim,"Audited C ABI for exprim print inspection, preflight, proofing, and plate rendering"
+2026-12-16T04:06:41.975853Z,cherrystore-sdk,0.1.0,0,0,https://github.com/lib-x/cherrystore-sdk,"Device-bound VouchKit license verification, activation, renewal and revocation for CherryStore"
+2026-12-16T04:07:00.678407Z,page-reader,0.1.0,0,0,https://github.com/iyulab/page-reader,"The page-reader script bundle, embedded for hosts that inject it into web views."
+2026-12-16T04:07:44.226143Z,variable-clock,0.2.0,0,0,,"The one injectable clock for Variable: Unix milliseconds, system and fake clocks, and (with `calendar`) dates and weekly windows"
+2026-12-16T04:07:44.779718Z,variable-diag,0.2.0,0,0,,"Structured diagnostics, stable diagnostic codes, and exit codes for the Variable toolchain"
+2026-12-16T04:07:45.22928Z,variable-mcp,0.2.0,0,0,,"Model Context Protocol (2026-07-28, stateless) server for Variable: JSON-RPC framing, tool and resource registries, stdio and Streamable HTTP transports"
+2026-12-16T04:07:45.730258Z,variable-refs,0.2.0,0,0,,"Finds reads of generated flag accessors in TypeScript, Python and Rust sources (tree-sitter)"
+2026-12-16T04:07:46.117413Z,variable-stats,0.2.0,0,0,,"Pure statistics for Variable verdicts: confidence sequences, fixed-horizon tests, CUPED, SRM, BH, power, HyperLogLog, and the verdict vocabulary"
+2026-12-16T04:08:43.558026Z,gnomon-ai,0.0.0,0,0,https://github.com/workandthrive-ai/gnomon-ai,"Placeholder, the first release is coming. A bi-temporal knowledge graph for agentic AI systems, stored in plain Postgres."
+2026-12-16T04:08:45.345047Z,gnomon-ai-server,0.0.0,0,0,https://github.com/workandthrive-ai/gnomon-ai,"Placeholder, the first release is coming. The gnomon server: HTTP API, MCP and queue worker for the gnomon-ai knowledge graph."
+2026-12-16T04:10:44.965149Z,alfars-mine,0.6.0,0,0,https://github.com/EthanNOV56/alfa.rs,Deterministic genetic programming and LLM-assisted alpha factor mining engine with grammar checks for alfa.rs.
+2026-12-16T04:14:28.679591Z,reforge-tsort,0.1.0,0,0,,Order dependency pairs using FreeBSD tsort traversal rules and return cycle reports alongside the complete node order.
+2026-12-16T04:17:18.434529Z,choreograph,0.0.1,0,0,https://github.com/BenjaminLucier/choreograph,"Typed, in-process async workflow orchestration on tokio."
