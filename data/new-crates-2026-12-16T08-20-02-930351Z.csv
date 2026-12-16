@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T07:23:54.622031Z,arca-rs-postgres,0.2.0,0,0,https://github.com/yhibo/arca-rs,PostgreSQL storage for encrypted ARCA WSAA tickets shared across Rust services
+2026-12-16T07:25:11.495195Z,omnifile,0.0.1,0,0,https://github.com/rayanmorel381-beep/Omnifile,Multi-format parsing and conversion with optional source-code grammars
+2026-12-16T07:27:04.010938Z,hoppin-core,0.0.3,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: shared data model
+2026-12-16T07:27:05.797256Z,hoppin-snowflake,0.0.3,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: Snowflake connector
+2026-12-16T07:27:07.432424Z,hoppin,0.0.3,0,0,https://github.com/kent-tokyo/hoppin,Hoppin: lightweight ETL for Excel/CSV to Snowflake (command line)
+2026-12-16T07:27:56.845016Z,playgrid,0.2.0,0,0,,"Raw Rust FFI bindings for Playgrid, the C library: game math, random numbers, grids, pathfinding, collision and game loops."
+2026-12-16T07:27:59.933421Z,nanocode-computer,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Computer use for agents: one computer tool over macOS accessibility, Linux AT-SPI, cua-driver and MCP providers, plus the Sky-compatible cua_repl tools and browser extension host"
+2026-12-16T07:29:06.61404Z,reforge-qrsolv,0.1.0,0,0,,Solve diagonally regularized least squares from an existing pivoted QR factor and recover the triangular factor of the augmented system.
+2026-12-16T07:30:50.042059Z,gpui-native-wire,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,The binary protocol between the gpui-native engine and its host.
+2026-12-16T07:30:51.798553Z,gpui-native-layout,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,"The main-thread layout tree of gpui-native: wire batches in, view frames out."
+2026-12-16T07:30:53.584229Z,gpui-native-core,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,"The engine of gpui-native, which apps take through the gpui-native crate."
+2026-12-16T07:30:55.498275Z,gpui-native-components,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,Material 3 Expressive components for gpui-native apps.
+2026-12-16T07:30:55.984831Z,gpui-native-preview,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,"Draws a gpui-native app's screen as an SVG on a desktop, without Android."
+2026-12-16T07:32:32.725984Z,logaris,0.0.1,0,0,https://github.com/rayanmorel381-beep/loggaris,Loggaris is a structured logging primitives workflows and tools.
+2026-12-16T07:32:34.757266Z,pearl-context,0.9.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"Context compression and prefix-cache policy, independent of the log and the loop."
+2026-12-16T07:32:38.5583Z,pearl-runtime,0.9.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"Shared handles, lane coordination and worker lifecycle for PEARL."
+2026-12-16T07:33:56.622553Z,arca-rs-sqlx,0.2.0,0,0,https://github.com/yhibo/arca-rs,PostgreSQL WSAA ticket adapter for applications using SQLx
+2026-12-16T07:33:57.921082Z,facecore,0.3.4,0,0,https://github.com/hasandotprayoga/face-core,"YuNet + SFace face detection and 1:1 verification in pure Rust (tract), matching OpenCV's pipeline. Models are not included."
+2026-12-16T07:36:48.175873Z,gpui-native-video,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,A gpui-native plugin that plays a video with Media3's ExoPlayer and shows it in Android views.
+2026-12-16T07:37:04.602042Z,nanocode-websocket,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,RFC 6455 WebSocket client and server over Tokio
+2026-12-16T07:40:11.991602Z,openemr-auth,0.1.1,0,0,https://github.com/openemr-rust/openemr-rust,Password hashing compatible with OpenEMR's AuthHash (AC4.20 onward).
+2026-12-16T07:40:12.489129Z,openemr-core,0.1.1,0,0,https://github.com/openemr-rust/openemr-rust,"OpenEMR domain types and rules, with no I/O."
+2026-12-16T07:40:13.138129Z,openemr-schema,0.1.1,0,0,https://github.com/openemr-rust/openemr-rust,Generates PostgreSQL 19 DDL from OpenEMR's MySQL database.sql (SC2).
+2026-12-16T07:40:17.44365Z,openemr-db,0.1.1,0,0,https://github.com/openemr-rust/openemr-rust,"PostgreSQL 19 access for openemr-rust: connection checks, migrations, repositories."
+2026-12-16T07:40:20.208624Z,openemr-migrate,0.1.1,0,0,https://github.com/openemr-rust/openemr-rust,"Copies an OpenEMR 8.6.0 MySQL database into PostgreSQL 19, and verifies the copy (spec/migration, MG3)."
+2026-12-16T07:40:54.752163Z,gulla-arrow,0.1.0,0,0,https://github.com/Cruxia-Labs,16 KiB Apple Silicon Unified-Memory page alignment and compensated Arrow columnar reductions.
+2026-12-16T07:40:58.640695Z,gulla-array,0.1.0,0,0,https://github.com/Cruxia-Labs,Zero-copy Unified-Memory slice reductions and compensated f32 dot products.
+2026-12-16T07:41:02.400128Z,metalcloud-fabric,0.1.0,0,0,https://github.com/Cruxia-Labs,Multi-node Apple Silicon Thunderbolt 5 and RoCE ring AllReduce collective planner.
+2026-12-16T07:44:15.179944Z,reforge-apply,0.1.0,0,0,,Preview FreeBSD apply argument groups and numbered substitutions as byte strings without running a shell.
+2026-12-16T07:46:31.772808Z,openemr-server,0.1.1,0,0,https://github.com/openemr-rust/openemr-rust,"The openemr-rust HTTP service, on Axum and Axa."
+2026-12-16T07:46:42.08165Z,bm13xx-model,0.6.0,0,0,https://github.com/GPTechinno/bm13xx-rs,"Model of a chain of Bitmain BM13xx Bitcoin mining ASICs, for emulators and driver tests"
+2026-12-16T07:46:48.531002Z,gpui-native-webview,0.1.0,0,0,https://github.com/namecallfilter/gpui-native,A gpui-native plugin that shows a web page in an Android WebView.
+2026-12-16T07:47:12.886475Z,tyrosine-server,0.10.0,0,0,https://github.com/opossalite/tyrosine,Local server that lets programs in any language use the Tyrosine NEAT library.
+2026-12-16T07:47:35.591985Z,nanocode-tool-runtime,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Host tool registration, workspace execution, MCP and remote adapters"
+2026-12-16T07:50:05.463822Z,hostwell,0.2.0,0,0,,"Raw Rust FFI bindings for Hostwell, the C library: logging, configuration, events, task scheduling and caching for servers and apps."
+2026-12-16T07:50:06.287154Z,bald-thread-reservoir,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-16T07:54:50.70676Z,fluent-icons,0.1.0-alpha.1,0,0,https://github.com/ignito-dev/gpui-fluent-ui,"Every Fluent System Icon, 22,143 SVGs in every size and style, packed into the binary and named by Rust constants. The opt-in full icon set of gpui-fluent-ui."
+2026-12-16T07:55:47.619722Z,Clivaris,0.1.0,0,0,,"Documentation preview of Clivaris, a Rust toolkit for interactive terminal applications"
+2026-12-16T07:58:02.233149Z,nanocode-agent-host,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Native agent defaults, durable process routing and runner lifecycle adapters"
+2026-12-16T07:58:12.150441Z,fluent-tokens,0.1.0-alpha.1,0,0,https://github.com/ignito-dev/gpui-fluent-ui,The Fluent 2 design tokens as Rust values for GPUI. The token layer of gpui-fluent-ui.
+2026-12-16T07:58:21.613441Z,reforge-number,0.1.0,0,0,,Spell decimal strings in English with FreeBSD number(6) grouping and exact fractional place names through 65 places.
+2026-12-16T07:58:23.024037Z,fluent-assets,0.1.0-alpha.1,0,0,https://github.com/ignito-dev/gpui-fluent-ui,"The Inter, Selawik and JetBrains Mono typefaces and a subset of the Fluent System Icons, embedded for GPUI. The assets of gpui-fluent-ui."
+2026-12-16T07:58:37.230001Z,fluent-theme,0.1.0-alpha.1,0,0,https://github.com/ignito-dev/gpui-fluent-ui,"The Fluent 2 theme for GPUI: light, dark and high-contrast appearances and a swappable brand ramp. The theme of gpui-fluent-ui."
+2026-12-16T08:00:11.087017Z,fluent-components,0.1.0-alpha.1,0,0,https://github.com/ignito-dev/gpui-fluent-ui,"Fluent 2 styled components for GPUI, on the gpui-base behaviour layer. The components of gpui-fluent-ui."
+2026-12-16T08:01:28.837051Z,mcpflight,0.1.0,0,0,https://github.com/VasisthaVed/mcpflight,"Observability for MCP: capture, measure, and replay Model Context Protocol traffic between AI agents and their tools"
+2026-12-16T08:01:49.685924Z,lipan-diff,0.1.0,0,0,https://github.com/tui-lipan/lipan-diff,"Bounded-memory text and token diffs, incremental edits and unified patches"
+2026-12-16T08:05:01.660792Z,gpui-fluent-ui,0.1.0-alpha.1,0,0,https://github.com/ignito-dev/gpui-fluent-ui,"Fluent 2 components for GPUI desktop applications: GPUI, its behaviour layer, the Fluent theme and the components, as one dependency."
+2026-12-16T08:05:51.004102Z,qtcloud-think-cli,0.1.0-alpha.3,0,0,https://github.com/quanttide/qtcloud-think,量潮思考云命令行工具
+2026-12-16T08:07:06.839516Z,nanocode-google-auth,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Google Cloud access tokens from Application Default Credentials: user, service account, impersonated and workload identity credentials, the metadata server and the gcloud CLI"
+2026-12-16T08:07:38.239927Z,tsxui,0.0.0,0,0,,UI framework
+2026-12-16T08:13:45.078468Z,reforge-fmt,0.1.0,0,0,,"Reflow ASCII paragraphs with FreeBSD fmt line selection, indentation, mail header handling and sentence spacing."
+2026-12-16T08:17:12.424022Z,nanocode-tempo,1.0.0,0,0,https://github.com/nanocodexyz/nanocode,"Tempo primitives without dependencies: keccak, secp256k1 and P-256 ECDSA, RLP, ABI and Tempo transactions"

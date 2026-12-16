@@ -8,55 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 07:19 UTC
+## Latest list — 2026-12-16 08:20 UTC
 
-New crates published between 2026-12-16 06:20 UTC and 2026-12-16 07:19 UTC.
+New crates published between 2026-12-16 07:19 UTC and 2026-12-16 08:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T07-19-01-222978Z.csv)
+[Full CSV](data/new-crates-2026-12-16T08-20-02-930351Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 06:20:46 | [asin](https://crates.io/crates/asin) | 0.1.0 | 0 | asin |
-| 2026-12-16 06:22:00 | [asys](https://crates.io/crates/asys) | 0.1.0 | 0 | asys |
-| 2026-12-16 06:23:01 | [cpui-icon](https://crates.io/crates/cpui-icon) | 0.3.0 | 0 | Tree-shaken Lucide icons, custom SVG vectors, and raster image icon component f… |
-| 2026-12-16 06:23:15 | [magilingua](https://crates.io/crates/magilingua) | 0.2.0 | 0 | An agent-native programming language: capability effects, contracts, and checke… |
-| 2026-12-16 06:27:34 | [nanocode-computer-repl](https://crates.io/crates/nanocode-computer-repl) | 1.0.0 | 0 | The Sky-compatible cua_repl tools over an MCP computer provider, and the browse… |
-| 2026-12-16 06:29:47 | [reforge-dogleg](https://crates.io/crates/reforge-dogleg) | 0.1.0 | 0 | Compute a scaled MINPACK dogleg trust-region step directly from a packed QR fac… |
-| 2026-12-16 06:30:01 | [irontelemetry](https://crates.io/crates/irontelemetry) | 0.1.0 | 0 | Opt-out usage telemetry for the NERVOSYS apps: OTLP/JSON traces, per-install re… |
-| 2026-12-16 06:33:21 | [cloud139](https://crates.io/crates/cloud139) | 5.0.0 | 0 | Rust client for China Mobile Cloud Drive |
-| 2026-12-16 06:34:24 | [cloud139-cli](https://crates.io/crates/cloud139-cli) | 5.0.0 | 0 | Command-line client for China Mobile Cloud Drive |
-| 2026-12-16 06:34:47 | [dbmcp-app](https://crates.io/crates/dbmcp-app) | 0.25.0 | 0 | Application builder and lifecycle for dbmcp |
-| 2026-12-16 06:34:50 | [dbmcp-mcp](https://crates.io/crates/dbmcp-mcp) | 0.25.0 | 0 | MCP adapter for dbmcp |
-| 2026-12-16 06:34:53 | [dbmcp-source](https://crates.io/crates/dbmcp-source) | 0.25.0 | 0 | Types every dbmcp source shares |
-| 2026-12-16 06:34:56 | [dbmcp-sql-error](https://crates.io/crates/dbmcp-sql-error) | 0.25.0 | 0 | Value-free SQL error types for dbmcp |
-| 2026-12-16 06:37:47 | [nanocode-mcp](https://crates.io/crates/nanocode-mcp) | 1.0.0 | 0 | Portable Model Context Protocol client contracts, session engine, SSE parsing a… |
-| 2026-12-16 06:43:06 | [reforge-r1updt](https://crates.io/crates/reforge-r1updt) | 0.1.0 | 0 | Update a packed triangular or lower trapezoidal factor after a rank-one change… |
-| 2026-12-16 06:45:59 | [cargo-berth](https://crates.io/crates/cargo-berth) | 0.1.0 | 0 | Bounded build-dir slot pool, CoW seeding, and surgical artifact GC for multi-wo… |
-| 2026-12-16 06:48:03 | [nanocode-mcp-http](https://crates.io/crates/nanocode-mcp-http) | 1.0.0 | 0 | Streamable HTTP transport and native OAuth flows for the Nanocode MCP client |
-| 2026-12-16 06:53:28 | [arca-rs-documents](https://crates.io/crates/arca-rs-documents) | 0.2.0 | 0 | Offline invoice data and verification QR payloads for Argentina's ARCA (formerl… |
-| 2026-12-16 06:54:05 | [clipkit](https://crates.io/crates/clipkit) | 0.1.0 | 0 | Read, write and watch the system clipboard on macOS, Windows, X11 and Wayland. |
-| 2026-12-16 06:55:29 | [doc-ratio](https://crates.io/crates/doc-ratio) | 0.1.0 | 0 | Measure Rust documentation coverage by Cargo package, group, and overall scope |
-| 2026-12-16 06:55:33 | [arca-rs-pdf](https://crates.io/crates/arca-rs-pdf) | 0.2.0 | 0 | Offline A4 and thermal PDF receipts for ARCA documents with a verifiable QR code |
-| 2026-12-16 06:57:10 | [nanocode-mcp-events](https://crates.io/crates/nanocode-mcp-events) | 1.0.0 | 0 | Durable MCP 2026-07-28 tasks and events drivers, state stores, sinks and SQL ad… |
-| 2026-12-16 06:57:39 | [reforge-rwupdt](https://crates.io/crates/reforge-rwupdt) | 0.1.0 | 0 | Append a least-squares observation in place and return its residual component a… |
-| 2026-12-16 07:00:22 | [relate-codec-markdown](https://crates.io/crates/relate-codec-markdown) | 1.7.0 | 0 | The markdown vault folder codec (frontmatter notes as a graph) for the Relate g… |
-| 2026-12-16 07:00:38 | [gulla](https://crates.io/crates/gulla) | 0.1.0 | 0 | Open Apple Silicon compute primitives and Virtual-FP64 TwoSum library. |
-| 2026-12-16 07:00:41 | [gula](https://crates.io/crates/gula) | 0.1.0 | 0 | Compact 4-letter Apple Silicon compute toolkit and Virtual-FP64 TwoSum library. |
-| 2026-12-16 07:00:45 | [metalcloud](https://crates.io/crates/metalcloud) | 0.1.0 | 0 | Apple Silicon datacenter ring AllReduce planner and volatile memory zeroization… |
-| 2026-12-16 07:00:48 | [gulla-fp64](https://crates.io/crates/gulla-fp64) | 0.1.0 | 0 | Pure-Rust no_std IEEE-754 f32 Knuth TwoSum and Dekker TwoProd Virtual-FP64 crat… |
-| 2026-12-16 07:00:52 | [metalcloud-verify](https://crates.io/crates/metalcloud-verify) | 0.1.0 | 0 | Zero-dependency no_std SHA-256 and constant-time receipt verification core. |
-| 2026-12-16 07:02:18 | [arca-rs-invoicing](https://crates.io/crates/arca-rs-invoicing) | 0.2.0 | 0 | Offline drafts, exact tax totals and typed WSFEv1, MTXCA, export and tourism re… |
-| 2026-12-16 07:02:34 | [arca-rs-registry](https://crates.io/crates/arca-rs-registry) | 0.2.0 | 0 | Typed taxpayer registry lookups and offline matching for Argentina's ARCA |
-| 2026-12-16 07:02:46 | [arca-rs-checks](https://crates.io/crates/arca-rs-checks) | 0.2.0 | 0 | Validate and reconcile Argentine ARCA WSCDC voucher checks for CAE, CAEA and CAI |
-| 2026-12-16 07:03:42 | [arca-rs-workflows](https://crates.io/crates/arca-rs-workflows) | 0.2.0 | 0 | Local checks and typed recovery queries for Argentine ARCA sector services |
-| 2026-12-16 07:07:22 | [nanocode-process](https://crates.io/crates/nanocode-process) | 1.0.0 | 0 | Reusable native process and PTY execution |
-| 2026-12-16 07:07:36 | [pearl-terminal](https://crates.io/crates/pearl-terminal) | 0.1.0 | 0 | The terminal lease the pearl screens share: probe, guard, and an event-driven r… |
-| 2026-12-16 07:09:50 | [xlsynth-bx-stdlib](https://crates.io/crates/xlsynth-bx-stdlib) | 0.92.0 | 0 | The BX standard library: reusable hardware blocks, DSLX functions, and formal v… |
-| 2026-12-16 07:13:29 | [gs-engine](https://crates.io/crates/gs-engine) | 0.2.0 | 0 | Generic-field genus-zero Guruswami-Sudan and Kotter-Vardy algebraic list-decodi… |
-| 2026-12-16 07:13:55 | [arca-rs-cli](https://crates.io/crates/arca-rs-cli) | 0.2.0 | 0 | ARCA en tu terminal · Facturación, padrón, homologación y herramientas para des… |
-| 2026-12-16 07:15:58 | [reforge-numval-c](https://crates.io/crates/reforge-numval-c) | 0.1.0 | 0 | Validate a fixed-width ASCII amount with GnuCOBOL 3.2 NUMVAL-C rules and return… |
-| 2026-12-16 07:16:13 | [tautology](https://crates.io/crates/tautology) | 0.0.1 | 0 | The tautology.dev CLI. |
-| 2026-12-16 07:17:40 | [nanocode-mcp-tools](https://crates.io/crates/nanocode-mcp-tools) | 1.0.0 | 0 | MCP tool discovery, catalog, Streamable HTTP and native process adapters |
+| 2026-12-16 07:23:54 | [arca-rs-postgres](https://crates.io/crates/arca-rs-postgres) | 0.2.0 | 0 | PostgreSQL storage for encrypted ARCA WSAA tickets shared across Rust services |
+| 2026-12-16 07:25:11 | [omnifile](https://crates.io/crates/omnifile) | 0.0.1 | 0 | Multi-format parsing and conversion with optional source-code grammars |
+| 2026-12-16 07:27:04 | [hoppin-core](https://crates.io/crates/hoppin-core) | 0.0.3 | 0 | Hoppin: shared data model |
+| 2026-12-16 07:27:05 | [hoppin-snowflake](https://crates.io/crates/hoppin-snowflake) | 0.0.3 | 0 | Hoppin: Snowflake connector |
+| 2026-12-16 07:27:07 | [hoppin](https://crates.io/crates/hoppin) | 0.0.3 | 0 | Hoppin: lightweight ETL for Excel/CSV to Snowflake (command line) |
+| 2026-12-16 07:27:56 | [playgrid](https://crates.io/crates/playgrid) | 0.2.0 | 0 | Raw Rust FFI bindings for Playgrid, the C library: game math, random numbers, g… |
+| 2026-12-16 07:27:59 | [nanocode-computer](https://crates.io/crates/nanocode-computer) | 1.0.0 | 0 | Computer use for agents: one computer tool over macOS accessibility, Linux AT-S… |
+| 2026-12-16 07:29:06 | [reforge-qrsolv](https://crates.io/crates/reforge-qrsolv) | 0.1.0 | 0 | Solve diagonally regularized least squares from an existing pivoted QR factor a… |
+| 2026-12-16 07:30:50 | [gpui-native-wire](https://crates.io/crates/gpui-native-wire) | 0.1.0 | 0 | The binary protocol between the gpui-native engine and its host. |
+| 2026-12-16 07:30:51 | [gpui-native-layout](https://crates.io/crates/gpui-native-layout) | 0.1.0 | 0 | The main-thread layout tree of gpui-native: wire batches in, view frames out. |
+| 2026-12-16 07:30:53 | [gpui-native-core](https://crates.io/crates/gpui-native-core) | 0.1.0 | 0 | The engine of gpui-native, which apps take through the gpui-native crate. |
+| 2026-12-16 07:30:55 | [gpui-native-components](https://crates.io/crates/gpui-native-components) | 0.1.0 | 0 | Material 3 Expressive components for gpui-native apps. |
+| 2026-12-16 07:30:55 | [gpui-native-preview](https://crates.io/crates/gpui-native-preview) | 0.1.0 | 0 | Draws a gpui-native app's screen as an SVG on a desktop, without Android. |
+| 2026-12-16 07:32:32 | [logaris](https://crates.io/crates/logaris) | 0.0.1 | 0 | Loggaris is a structured logging primitives workflows and tools. |
+| 2026-12-16 07:32:34 | [pearl-context](https://crates.io/crates/pearl-context) | 0.9.0 | 0 | Context compression and prefix-cache policy, independent of the log and the loo… |
+| 2026-12-16 07:32:38 | [pearl-runtime](https://crates.io/crates/pearl-runtime) | 0.9.0 | 0 | Shared handles, lane coordination and worker lifecycle for PEARL. |
+| 2026-12-16 07:33:56 | [arca-rs-sqlx](https://crates.io/crates/arca-rs-sqlx) | 0.2.0 | 0 | PostgreSQL WSAA ticket adapter for applications using SQLx |
+| 2026-12-16 07:33:57 | [facecore](https://crates.io/crates/facecore) | 0.3.4 | 0 | YuNet + SFace face detection and 1:1 verification in pure Rust (tract), matchin… |
+| 2026-12-16 07:36:48 | [gpui-native-video](https://crates.io/crates/gpui-native-video) | 0.1.0 | 0 | A gpui-native plugin that plays a video with Media3's ExoPlayer and shows it in… |
+| 2026-12-16 07:37:04 | [nanocode-websocket](https://crates.io/crates/nanocode-websocket) | 1.0.0 | 0 | RFC 6455 WebSocket client and server over Tokio |
+| 2026-12-16 07:40:11 | [openemr-auth](https://crates.io/crates/openemr-auth) | 0.1.1 | 0 | Password hashing compatible with OpenEMR's AuthHash (AC4.20 onward). |
+| 2026-12-16 07:40:12 | [openemr-core](https://crates.io/crates/openemr-core) | 0.1.1 | 0 | OpenEMR domain types and rules, with no I/O. |
+| 2026-12-16 07:40:13 | [openemr-schema](https://crates.io/crates/openemr-schema) | 0.1.1 | 0 | Generates PostgreSQL 19 DDL from OpenEMR's MySQL database.sql (SC2). |
+| 2026-12-16 07:40:17 | [openemr-db](https://crates.io/crates/openemr-db) | 0.1.1 | 0 | PostgreSQL 19 access for openemr-rust: connection checks, migrations, repositor… |
+| 2026-12-16 07:40:20 | [openemr-migrate](https://crates.io/crates/openemr-migrate) | 0.1.1 | 0 | Copies an OpenEMR 8.6.0 MySQL database into PostgreSQL 19, and verifies the cop… |
+| 2026-12-16 07:40:54 | [gulla-arrow](https://crates.io/crates/gulla-arrow) | 0.1.0 | 0 | 16 KiB Apple Silicon Unified-Memory page alignment and compensated Arrow column… |
+| 2026-12-16 07:40:58 | [gulla-array](https://crates.io/crates/gulla-array) | 0.1.0 | 0 | Zero-copy Unified-Memory slice reductions and compensated f32 dot products. |
+| 2026-12-16 07:41:02 | [metalcloud-fabric](https://crates.io/crates/metalcloud-fabric) | 0.1.0 | 0 | Multi-node Apple Silicon Thunderbolt 5 and RoCE ring AllReduce collective plann… |
+| 2026-12-16 07:44:15 | [reforge-apply](https://crates.io/crates/reforge-apply) | 0.1.0 | 0 | Preview FreeBSD apply argument groups and numbered substitutions as byte string… |
+| 2026-12-16 07:46:31 | [openemr-server](https://crates.io/crates/openemr-server) | 0.1.1 | 0 | The openemr-rust HTTP service, on Axum and Axa. |
+| 2026-12-16 07:46:42 | [bm13xx-model](https://crates.io/crates/bm13xx-model) | 0.6.0 | 0 | Model of a chain of Bitmain BM13xx Bitcoin mining ASICs, for emulators and driv… |
+| 2026-12-16 07:46:48 | [gpui-native-webview](https://crates.io/crates/gpui-native-webview) | 0.1.0 | 0 | A gpui-native plugin that shows a web page in an Android WebView. |
+| 2026-12-16 07:47:12 | [tyrosine-server](https://crates.io/crates/tyrosine-server) | 0.10.0 | 0 | Local server that lets programs in any language use the Tyrosine NEAT library. |
+| 2026-12-16 07:47:35 | [nanocode-tool-runtime](https://crates.io/crates/nanocode-tool-runtime) | 1.0.0 | 0 | Host tool registration, workspace execution, MCP and remote adapters |
+| 2026-12-16 07:50:05 | [hostwell](https://crates.io/crates/hostwell) | 0.2.0 | 0 | Raw Rust FFI bindings for Hostwell, the C library: logging, configuration, even… |
+| 2026-12-16 07:50:06 | [bald-thread-reservoir](https://crates.io/crates/bald-thread-reservoir) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-16 07:54:50 | [fluent-icons](https://crates.io/crates/fluent-icons) | 0.1.0-alpha.1 | 0 | Every Fluent System Icon, 22,143 SVGs in every size and style, packed into the… |
+| 2026-12-16 07:55:47 | [Clivaris](https://crates.io/crates/Clivaris) | 0.1.0 | 0 | Documentation preview of Clivaris, a Rust toolkit for interactive terminal appl… |
+| 2026-12-16 07:58:02 | [nanocode-agent-host](https://crates.io/crates/nanocode-agent-host) | 1.0.0 | 0 | Native agent defaults, durable process routing and runner lifecycle adapters |
+| 2026-12-16 07:58:12 | [fluent-tokens](https://crates.io/crates/fluent-tokens) | 0.1.0-alpha.1 | 0 | The Fluent 2 design tokens as Rust values for GPUI. The token layer of gpui-flu… |
+| 2026-12-16 07:58:21 | [reforge-number](https://crates.io/crates/reforge-number) | 0.1.0 | 0 | Spell decimal strings in English with FreeBSD number(6) grouping and exact frac… |
+| 2026-12-16 07:58:23 | [fluent-assets](https://crates.io/crates/fluent-assets) | 0.1.0-alpha.1 | 0 | The Inter, Selawik and JetBrains Mono typefaces and a subset of the Fluent Syst… |
+| 2026-12-16 07:58:37 | [fluent-theme](https://crates.io/crates/fluent-theme) | 0.1.0-alpha.1 | 0 | The Fluent 2 theme for GPUI: light, dark and high-contrast appearances and a sw… |
+| 2026-12-16 08:00:11 | [fluent-components](https://crates.io/crates/fluent-components) | 0.1.0-alpha.1 | 0 | Fluent 2 styled components for GPUI, on the gpui-base behaviour layer. The comp… |
+| 2026-12-16 08:01:28 | [mcpflight](https://crates.io/crates/mcpflight) | 0.1.0 | 0 | Observability for MCP: capture, measure, and replay Model Context Protocol traf… |
+| 2026-12-16 08:01:49 | [lipan-diff](https://crates.io/crates/lipan-diff) | 0.1.0 | 0 | Bounded-memory text and token diffs, incremental edits and unified patches |
+| 2026-12-16 08:05:01 | [gpui-fluent-ui](https://crates.io/crates/gpui-fluent-ui) | 0.1.0-alpha.1 | 0 | Fluent 2 components for GPUI desktop applications: GPUI, its behaviour layer, t… |
+| 2026-12-16 08:05:51 | [qtcloud-think-cli](https://crates.io/crates/qtcloud-think-cli) | 0.1.0-alpha.3 | 0 | 量潮思考云命令行工具 |
+| 2026-12-16 08:07:06 | [nanocode-google-auth](https://crates.io/crates/nanocode-google-auth) | 1.0.0 | 0 | Google Cloud access tokens from Application Default Credentials: user, service… |
+| 2026-12-16 08:07:38 | [tsxui](https://crates.io/crates/tsxui) | 0.0.0 | 0 | UI framework |
+| 2026-12-16 08:13:45 | [reforge-fmt](https://crates.io/crates/reforge-fmt) | 0.1.0 | 0 | Reflow ASCII paragraphs with FreeBSD fmt line selection, indentation, mail head… |
+| 2026-12-16 08:17:12 | [nanocode-tempo](https://crates.io/crates/nanocode-tempo) | 1.0.0 | 0 | Tempo primitives without dependencies: keccak, secp256k1 and P-256 ECDSA, RLP,… |
 
 ## Data source
 
