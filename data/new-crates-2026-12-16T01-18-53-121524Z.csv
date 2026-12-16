@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T00:24:03.661471Z,oxssh-flaky,0.1.0,0,0,https://github.com/sirati/oxssh,Adaptive packet-loss detection and redundant UDP/QUIC transmission for flaky links in OxSSH
+2026-12-16T00:26:05.207358Z,guiraffe-gpui-macros,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_macros: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-macros 0.1.15 with the gpui-pre-macros facade path rewrite.
+2026-12-16T00:26:09.115705Z,guiraffe-taffy,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,A flexible UI layout library. GUIraffe fork of taffy 0.15.1.
+2026-12-16T00:26:13.065851Z,teburu-cli,0.1.0,0,0,https://github.com/icepuma/teburu-dev,Command-line interface for the Teburu workbook runtime.
+2026-12-16T00:27:13.361141Z,guiraffe-gpui-core,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast 0.1.15.
+2026-12-16T00:28:04.854516Z,guiraffe-gpui-wgpu,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_wgpu: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-wgpu 0.1.15.
+2026-12-16T00:29:17.007917Z,guiraffe-gpui-linux,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_linux: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-linux 0.1.15.
+2026-12-16T00:30:32.234656Z,liannu-mapper,2.1.0,0,0,https://github.com/qiyangfan/liannu,"MyBatis mapper XML static extraction for liannu: statements → skeletons → kernel checks, with byte-level position mapping"
+2026-12-16T00:31:58.954992Z,liannu-lsp,2.1.0,0,0,https://github.com/qiyangfan/liannu,liannu language server: pure protocol core + thin stdio transport (LSP 3.17)
+2026-12-16T00:32:15.654338Z,rucoal,0.0.1,0,0,https://github.com/hubernikus/rucoal,Collision detection and distance computation library
+2026-12-16T00:32:20.059177Z,ai2pc-core,1.0.0,0,0,https://github.com/fy2ne/AI2PC,"Core geometry, visual state inference, perceptual hashing, and color primitives for AI2PC (formerly VACT)."
+2026-12-16T00:33:04.526988Z,ai2pc-protocol,1.0.0,0,0,https://github.com/fy2ne/AI2PC,Canonical AI2PC/3.0 binary/JSON wire codec and generational scene-graph diff engine (formerly VACT).
+2026-12-16T00:33:55.14177Z,reforge-nsap,0.1.0,0,0,,Convert DNS NSAP records between raw bytes and FreeBSD resolver text with checked and buffer-limited APIs
+2026-12-16T00:34:26.972361Z,oxssh-multipath,0.1.0,0,0,https://github.com/sirati/oxssh,"Dual-stack IPv4+IPv6 racing, multi-target alias expansion, shared handshake group bonding, and adaptive split-tunneling multipath scheduler (zero locks)"
+2026-12-16T00:34:28.247681Z,guiraffe-gpui-apple,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_apple: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-apple 0.1.15.
+2026-12-16T00:36:13.114273Z,teburu-wasm,0.1.0,0,0,https://github.com/icepuma/teburu-dev,WebAssembly and TypeScript facade for the Teburu runtime.
+2026-12-16T00:36:33.512088Z,git-reckon,0.1.0,0,0,https://github.com/bobisme/git-reckon,"Commit and changed-line statistics across many Git repositories, by month or any date range"
+2026-12-16T00:40:51.841504Z,rowframe,0.1.0,0,0,https://github.com/h-i-v-e/rowframe,Low-level PostgreSQL queries with borrowed rows and reusable result buffers
+2026-12-16T00:40:54.540458Z,schema_conform,0.1.0,0,0,https://github.com/h-i-v-e/rowframe,"Declarative SQL schema migrations for PostgreSQL, SQLite, and MariaDB"
+2026-12-16T00:40:57.682873Z,rowframe_query_macros,0.1.0,0,0,https://github.com/h-i-v-e/rowframe,Compile-time SQL projections and row decoders for rowframe_query
+2026-12-16T00:40:59.940947Z,rowframe_query,0.1.0,0,0,https://github.com/h-i-v-e/rowframe,Schema-checked async queries and derived row decoders for rowframe
+2026-12-16T00:43:53.088677Z,httrack-sys,3.50.5,0,0,https://github.com/mward25/httrack-sys,Rust bindings for libhttrack.
+2026-12-16T00:44:53.969622Z,oxssh-mux,0.1.0,0,0,https://github.com/sirati/oxssh,OpenSSH ControlMaster local socket multiplexing for OxSSH
+2026-12-16T00:45:17.31533Z,tinyasr,0.1.0,0,0,https://github.com/dkaraush/tinyasr,"tinyasr is a lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 langu…"
+2026-12-16T00:45:49.559944Z,sshpod-agent,0.1.0,0,0,https://github.com/sshpod/agent,"Optional workspace agent for sshpod (observability, Herdr integration, and embedded OpenSSH stdio fallback)"
+2026-12-16T00:48:14.053621Z,owl-rdf-mapping,0.0.1,0,0,https://github.com/legra-ai/owl-rdf-mapping,OWL 2 structural axioms and RDF graph mapping
+2026-12-16T00:48:58.312316Z,laravel-rust-debug-bar,0.1.2,0,0,https://github.com/safal123/laravel-rust-debug-bar,"A debugbar for Laravel for Rust: queries, cache, timeline, logs, and more for each request in local development."
+2026-12-16T00:49:35.372508Z,lipan-pty,0.1.0,0,0,https://github.com/tui-lipan/lipan-pty,"Unix pseudoterminals with owned descriptors, resize and child lifecycle control"
+2026-12-16T00:50:00.597983Z,lipan-syntax,0.1.0,0,0,https://github.com/tui-lipan/lipan-syntax,"Streaming, incremental syntax highlighting for editors, terminals, and Markdown"
+2026-12-16T00:50:59.763804Z,ferrotwin,0.0.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Native Android and iOS apps from Rust: one screen definition, generated Jetpack Compose and SwiftUI. Name reserved; the framework is published from its repository."
+2026-12-16T00:51:29.786079Z,stubbing,0.1.0,0,0,https://github.com/pigeonhands/stubbing-rs,"Place generated machine code into memory: executable arenas, live code patching, module lookup and a multi-part stub assembler"
+2026-12-16T00:51:33.685762Z,reforge-sourceid,0.1.0,0,0,,"Find embedded SCCS, RCS and Subversion version strings in source or binary data with FreeBSD what and ident matching rules"
+2026-12-16T00:51:43.620132Z,native,0.1.0,0,0,https://github.com/pigeonhands/native-rs,"Call native library functions with signatures chosen at runtime, like Python's ctypes"
+2026-12-16T00:52:06.759859Z,guiraffe-gpui-macos,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_macos: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-macos 0.1.15.
+2026-12-16T00:52:32.269311Z,guiraffe-gpui-windows,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_windows: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-windows 0.1.15.
+2026-12-16T00:55:32.20499Z,oxssh-platform,0.1.0,0,0,https://github.com/sirati/oxssh,"Cross-platform PTY, TUN/TAP, privilege separation, and OS wrappers for OxSSH"
+2026-12-16T00:55:56.287862Z,rusttomo,0.0.1,0,0,https://github.com/Leehow/rusttomo,RustTomo: pure-Rust cryo-electron tomography and subtomogram averaging toolkit
+2026-12-16T01:00:29.208347Z,tamperlog-server,0.1.0,0,0,https://github.com/satyakwok/tamperlog,"HTTP server for tamperlog: append, read, anchor, verify and export tamper-evident audit chains in Postgres."
+2026-12-16T01:03:07.47539Z,lorebook-core,0.1.0,0,0,https://github.com/bobuk/lorebook,"Project memory for coding agents: a SQLite store of records cut into small pieces, with a deterministic text export"
+2026-12-16T01:03:19.504366Z,lorebook,0.1.0,0,0,https://github.com/bobuk/lorebook,lb: project memory for coding agents
+2026-12-16T01:03:25.481437Z,guiraffe-gpui-platform,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,gpui_platform: GPUI with gpui-fast rendering and layout optimizations. GUIraffe fork of gpui-fast-platform 0.1.15.
+2026-12-16T01:03:54.201604Z,reforge-asa,0.1.0,0,0,,"Translate Fortran ASA carriage controls into line breaks, page breaks and overprints. This product includes software developed by Winning Strategies, Inc."
+2026-12-16T01:05:45.375129Z,batonlabs-stun,0.1.0,0,0,https://github.com/batonlabs/turn,Zero-copy STUN message parsing and encoding (RFC 8489)
+2026-12-16T01:05:47.817979Z,batonlabs-turn,0.1.0,0,0,https://github.com/batonlabs/turn,"TURN protocol types and logic (RFC 8656), built on batonlabs-stun"
+2026-12-16T01:05:56.056438Z,oxssh-shell,0.1.0,0,0,https://github.com/sirati/oxssh,"Opt-in Bash/Zsh local readline emulation, server-side PTY prober, trusted shell-hook integration, and nested OxSSH/tmux ANSI extension protocol (zero locks)"
+2026-12-16T01:07:16.892981Z,iced_embedded_graphics,0.1.0,0,0,https://github.com/andersondanilo/iced-embedded-graphics,An embedded-graphics renderer for iced-nostd (no_std iced for microcontrollers)
+2026-12-16T01:08:13.169524Z,inlean-numeric,0.2.1,0,0,https://github.com/shergin/inlean,"Big-integer types of other crates as Lean's Nat, Int and BitVec in inlean"
+2026-12-16T01:11:46.474289Z,mac48,0.1.0,0,0,https://github.com/ogital-net/mac48,Parse and format 48-bit MAC addresses (EUI-48).
+2026-12-16T01:14:11.090856Z,guiraffe-mermaid-renderer,0.1.0,0,0,https://github.com/hivemind-ai-core/guiraffe,"Fast Mermaid diagram renderer in pure Rust - 23 diagram types, 100-1400x faster than mermaid-cli. GUIraffe fork of mermaid-rs-renderer 0.3.1."
+2026-12-16T01:14:43.816587Z,gefe,0.0.0,0,0,,Algorithm and programming on genotype and fenotype (phenotype).
+2026-12-16T01:16:29.652216Z,oxssh-session,0.1.0,0,0,https://github.com/sirati/oxssh,Persistent detached PTY session holder and reconnect buffer for OxSSH
