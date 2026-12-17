@@ -1,0 +1,20 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T20:21:32.220418Z,hwpleaf,0.1.0,0,0,https://github.com/mathbook3948/hwpleaf,"Reads HWP and HWPX documents into Markdown: fast, light, and safe on untrusted files"
+2026-12-17T20:22:35.540898Z,cosplay-agent,0.0.1,0,0,https://github.com/gibbz00/cosplay,Common items shared between cosplay client and server crates.
+2026-12-17T20:29:18.494638Z,exograph,0.1.0,0,0,https://github.com/bigthonk/exograph,"MCP-first, code-aware memory engine: a Markdown vault and git mirrors as truth, a disposable index beside them."
+2026-12-17T20:33:55.772864Z,agent-reader,0.1.0,0,0,https://github.com/mightybyte/agent-reader,"See what is in a file before it costs you the whole file: labelled items with line and byte offsets for 27 file formats, including Haskell, Rust, Python, TypeScript/JavaScript, Java, C/C++, C#, Go, K…"
+2026-12-17T20:34:15.756246Z,oito2_ui,0.4.0,0,0,https://github.com/oito2/oito2_ui,"OITO2 UI design tokens, widget texts (en, pt-BR) and password word lists as Rust constants."
+2026-12-17T20:36:26.551957Z,cosplay-client-core,0.0.1,0,0,https://github.com/gibbz00/cosplay,Cosplay client runtime and base object handles.
+2026-12-17T20:36:57.262521Z,quildoc,0.1.2,0,0,https://github.com/Glegorio/QUILDOC,"Modular Rust library for reading, manipulating, creating, and converting office documents"
+2026-12-17T20:37:46.373521Z,humanlog,0.3.0,0,0,https://github.com/Lut99/humanlog-rs,A simple logger for the [log](https://https://docs.rs/log/latest/log/) crate that aims to have a simple user mode and a comprehensive debug mode.
+2026-12-17T20:39:30.599824Z,termtext,0.0.0,0,0,https://github.com/groening/termtext,Formats terminal text as bold and/or green with ANSI escape sequences
+2026-12-17T20:39:47.664488Z,luaward,0.1.1,0,0,,Blocking and asynchronous Rust clients for Luaward API v3
+2026-12-17T20:42:46.862014Z,cosplay-client-wayland,0.0.1,0,0,https://github.com/gibbz00/cosplay,Cosplay client handles for the core Wayland protocol.
+2026-12-17T20:43:00.551302Z,ferrisma-simd,0.0.0,0,0,https://github.com/sebastian-software/ferrisma,Checked unaligned SIMD load/store helpers and cached raw CPU feature snapshots for Ferrisma (0.0.0 placeholder)
+2026-12-17T20:46:16.90013Z,mussformat,0.1.0,0,0,https://github.com/mussformat/muss,"The muss music format: read, check and print a work, its hashes, the song algebra and the notes in ticks"
+2026-12-17T20:54:28.680114Z,cosplay-protocols-xdg-shell,0.0.1,0,0,https://github.com/gibbz00/cosplay,cosplay-scanner generated crate for the XDG Shell Wayland protocol.
+2026-12-17T21:04:13.80485Z,cosplay-client-xdg-shell,0.0.1,0,0,https://github.com/gibbz00/cosplay,Cosplay client handles for the XDG Shell Wayland protocol.
+2026-12-17T21:13:22.224041Z,stagelinq,0.2.0,0,0,https://github.com/benedikt-weyer/stagelinq,"StageLinQ, the network protocol of Denon DJ / Engine DJ units: find units, read their decks, mixer, StateMap and BeatInfo"
+2026-12-17T21:14:51.060017Z,regatta,0.1.0,0,0,https://github.com/sarvesh4396/regatta,"A fast, single-binary workspace for many git repos, built for humans and coding agents alike"
+2026-12-17T21:17:05.27856Z,ferracotta_core,0.1.0,0,0,https://github.com/BobertNeek/Ferracotta,"Engine-agnostic Rust creature creator core: smooth-min SDF Surface Nets meshing, procedural IK, 5-stage blueprints, and rigged glTF/GLB export"
+2026-12-17T21:22:03.514805Z,bevy_ferracotta,0.1.0,0,0,https://github.com/BobertNeek/Ferracotta,"Spore-style 3D creature creator and runtime plugin for Bevy — procedural SDF meshes, fur shells, IK animation, rigged glTF, and embeddable editor"
