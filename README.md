@@ -8,104 +8,68 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 08:21 UTC
+## Latest list — 2026-12-17 09:20 UTC
 
-New crates published between 2026-12-17 07:22 UTC and 2026-12-17 08:21 UTC.
+New crates published between 2026-12-17 08:21 UTC and 2026-12-17 09:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T08-21-37-070345Z.csv)
+[Full CSV](data/new-crates-2026-12-17T09-20-53-433147Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 07:24:45 | [sidedb-cli](https://crates.io/crates/sidedb-cli) | 0.0.0 | 0 | The command-line tool for sidedb (a placeholder: nothing usable yet) |
-| 2026-12-17 07:25:41 | [kyubi-tui](https://crates.io/crates/kyubi-tui) | 0.1.0 | 0 | Name reservation for kyubi-tui, the planned renamed form of the existing mas-tu… |
-| 2026-12-17 07:25:53 | [shadowbook-recorder](https://crates.io/crates/shadowbook-recorder) | 0.1.0 | 0 | Shadowbook's Flight Recorder: an append-only session log and deterministic repl… |
-| 2026-12-17 07:26:51 | [difftrail](https://crates.io/crates/difftrail) | 0.4.0 | 0 | A live, scrubbable timeline of every change your AI coding partner makes |
-| 2026-12-17 07:27:12 | [egui-termux-x11-previewer](https://crates.io/crates/egui-termux-x11-previewer) | 0.1.0 | 0 | The library to make termux X11 preview your Egui app with a single fn call. |
-| 2026-12-17 07:27:30 | [reforge-fc-charset](https://crates.io/crates/reforge-fc-charset) | 0.1.0 | 0 | Parse and format Fontconfig charset ranges, combine font coverage and find miss… |
-| 2026-12-17 07:28:11 | [simbiguity-render](https://crates.io/crates/simbiguity-render) | 0.4.0 | 0 | Zero-dependency, no_std, renderer-agnostic 3D for simbiguity: meshes, materials… |
-| 2026-12-17 07:28:39 | [kullama-tunnel](https://crates.io/crates/kullama-tunnel) | 0.1.0 | 0 | Remote access for kullama: Cloudflared default tunnel, built-in pure-Rust priva… |
-| 2026-12-17 07:29:13 | [kullama-core](https://crates.io/crates/kullama-core) | 0.1.0 | 0 | Core inference traits, GGUF auto-discovery, GPU hardware detection, and lazy VR… |
-| 2026-12-17 07:29:20 | [plexus-pages](https://crates.io/crates/plexus-pages) | 0.1.0-rc.1 | 0 | Serve a frontend's build beside a Plexus service: a table of files from any sou… |
-| 2026-12-17 07:29:49 | [kullama-server](https://crates.io/crates/kullama-server) | 0.1.0 | 0 | Axum HTTP daemon for kullama (OpenAI, Anthropic, Ollama APIs + embedded Phone P… |
-| 2026-12-17 07:29:58 | [bald-pe-incr-weak-placement](https://crates.io/crates/bald-pe-incr-weak-placement) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 07:30:14 | [arch_index](https://crates.io/crates/arch_index) | 0.0.1 | 0 | Typed indices, tables and bit sets for BotArch. |
-| 2026-12-17 07:30:15 | [arch_macros](https://crates.io/crates/arch_macros) | 0.0.1 | 0 | Procedural macros for BotArch queries, execution control and memory accounting. |
-| 2026-12-17 07:30:18 | [arch_data_structures](https://crates.io/crates/arch_data_structures) | 0.0.1 | 0 | Shared data structures and memory accounting for BotArch. |
-| 2026-12-17 07:30:19 | [arch_graph](https://crates.io/crates/arch_graph) | 0.0.1 | 0 | Directed graph storage and algorithms for BotArch. |
-| 2026-12-17 07:30:21 | [arch_arena](https://crates.io/crates/arch_arena) | 0.0.1 | 0 | Memory arenas with typed allocation and budget tracking for BotArch. |
-| 2026-12-17 07:30:23 | [kullama](https://crates.io/crates/kullama) | 0.1.0 | 0 | Pure-Rust local LLM & audio runtime CLI (OpenAI, Anthropic, Ollama, Whisper, Pi… |
-| 2026-12-17 07:30:31 | [frit-winit](https://crates.io/crates/frit-winit) | 0.1.0 | 0 | The cross-platform desktop backend of the frit GUI library, on winit |
-| 2026-12-17 07:30:33 | [crawlora-seatgeek](https://crates.io/crates/crawlora-seatgeek) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted SeatGeek API. Access event search, perf… |
-| 2026-12-17 07:31:28 | [arch_errors](https://crates.io/crates/arch_errors) | 0.0.1 | 0 | Structured diagnostics and error reporting for BotArch. |
-| 2026-12-17 07:31:52 | [options-for-rust-laravel](https://crates.io/crates/options-for-rust-laravel) | 0.1.0 | 0 | Typed global and per-model options for Laravel Rust: owner-scoped settings with… |
-| 2026-12-17 07:32:45 | [miden-node-code-registry](https://crates.io/crates/miden-node-code-registry) | 1.0.0-alpha.1 | 0 | In-memory registry of public Miden procedures |
-| 2026-12-17 07:34:16 | [shadowbook-server](https://crates.io/crates/shadowbook-server) | 0.1.0 | 0 | Shadowbook's Hyperliquid-compatible HTTP and websocket paper exchange server |
-| 2026-12-17 07:35:41 | [kyubi-eval](https://crates.io/crates/kyubi-eval) | 0.1.0 | 0 | Name reservation for kyubi-eval, the planned renamed form of the existing mas-e… |
-| 2026-12-17 07:35:59 | [tolmach-fix](https://crates.io/crates/tolmach-fix) | 0.1.0 | 0 | FIX tag=value codec: zero-copy messages, streaming framer, tolerant of venue di… |
-| 2026-12-17 07:36:00 | [tolmach-model](https://crates.io/crates/tolmach-model) | 0.1.0 | 0 | Venue-neutral trading types: quotes, books, orders, executions, order tracking |
-| 2026-12-17 07:36:01 | [tolmach-session](https://crates.io/crates/tolmach-session) | 0.1.0 | 0 | FIX session layer as a sans-IO state machine, with trading schedules |
-| 2026-12-17 07:36:03 | [tolmach-venue](https://crates.io/crates/tolmach-venue) | 0.1.0 | 0 | The tolmach venue plugin contract and shared adapter helpers |
-| 2026-12-17 07:36:05 | [tolmach-engine](https://crates.io/crates/tolmach-engine) | 0.1.0 | 0 | tolmach runtime: session drivers, quote fan-out hub, replica coordination |
-| 2026-12-17 07:38:23 | [simbiguity-circuits-view](https://crates.io/crates/simbiguity-circuits-view) | 0.4.0 | 0 | A 3D view of a simbiguity circuit: component models, wire tubes, current partic… |
-| 2026-12-17 07:38:51 | [tolmach-venue-binance](https://crates.io/crates/tolmach-venue-binance) | 0.1.0 | 0 | Binance Spot FIX venue plugin for tolmach |
-| 2026-12-17 07:39:13 | [plexus-proto-web](https://crates.io/crates/plexus-proto-web) | 0.1.0-rc.1 | 0 | plexus-proto for a browser page: the frame codec behind plain wasm exports, num… |
-| 2026-12-17 07:39:58 | [bald-elf-finish](https://crates.io/crates/bald-elf-finish) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 07:40:01 | [reforge-gst-segment](https://crates.io/crates/reforge-gst-segment) | 0.1.0 | 0 | Clip media buffers and convert timestamps between positions, running time and s… |
-| 2026-12-17 07:40:22 | [loose-version](https://crates.io/crates/loose-version) | 0.1.0 | 0 | Compare loose, non-semver version strings the way tool vendors actually write t… |
-| 2026-12-17 07:40:26 | [plain-sha256](https://crates.io/crates/plain-sha256) | 0.1.0 | 0 | SHA-256 (FIPS 180-4) in safe Rust with no dependencies: no_std, no alloc requir… |
-| 2026-12-17 07:40:29 | [json-like-python](https://crates.io/crates/json-like-python) | 0.1.0 | 0 | JSON that reads and writes byte for byte like Python's json module: key order k… |
-| 2026-12-17 07:41:13 | [arch_session](https://crates.io/crates/arch_session) | 0.0.1 | 0 | Configuration, cancellation and resource management for BotArch analysis sessio… |
-| 2026-12-17 07:41:35 | [frit-wayland](https://crates.io/crates/frit-wayland) | 0.1.0 | 0 | The native Wayland backend of the frit GUI library, with popups past the window… |
-| 2026-12-17 07:41:41 | [ryuk-core](https://crates.io/crates/ryuk-core) | 0.1.0 | 0 | Pure observation, scheduler, and statistics domain types. Zero I/O. |
-| 2026-12-17 07:42:20 | [ryuk-collect](https://crates.io/crates/ryuk-collect) | 0.1.0 | 0 | Linux collectors for ryuk: procfs sampling, eBPF wake-ups, and event sources. |
-| 2026-12-17 07:42:42 | [crypto-for-rust-laravel](https://crates.io/crates/crypto-for-rust-laravel) | 0.1.0 | 0 | Strict, PHP-compatible crypto building blocks for Laravel Rust: codecs, HMAC, H… |
-| 2026-12-17 07:43:07 | [ryuk-storage](https://crates.io/crates/ryuk-storage) | 0.1.0 | 0 | ryuk persistent history: chunked observations, retention, crash-safe reads. |
-| 2026-12-17 07:44:20 | [ryuk-analysis](https://crates.io/crates/ryuk-analysis) | 0.1.0 | 0 | ryuk historical calculations over persisted observations. |
-| 2026-12-17 07:44:30 | [shadowbook-tui](https://crates.io/crates/shadowbook-tui) | 0.1.0 | 0 | Shadowbook's terminal scope: scrub through a recorded paper-trading session |
-| 2026-12-17 07:45:17 | [ryuk-runtime](https://crates.io/crates/ryuk-runtime) | 0.1.0 | 0 | ryuk session lifecycle: kernel-multiplexed sampling, bounded ingest, lifecycle… |
-| 2026-12-17 07:45:31 | [crawlora-stubhub](https://crates.io/crates/crawlora-stubhub) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted StubHub API. Access ticketed event sear… |
-| 2026-12-17 07:46:14 | [ryuk-tui](https://crates.io/crates/ryuk-tui) | 0.1.0 | 0 | ryuk's optional interactive ledger view: stored history plus live sessions. |
-| 2026-12-17 07:48:37 | [simbiguity-physics-view](https://crates.io/crates/simbiguity-physics-view) | 0.4.0 | 0 | Turns simbiguity-physics state into a simbiguity-render Scene. |
-| 2026-12-17 07:49:27 | [tolmach-venue-lmax](https://crates.io/crates/tolmach-venue-lmax) | 0.1.0 | 0 | LMAX Global FIX venue plugin for tolmach |
-| 2026-12-17 07:49:58 | [bald-macho-lib](https://crates.io/crates/bald-macho-lib) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 07:51:12 | [arch_storage](https://crates.io/crates/arch_storage) | 0.0.1 | 0 | Temporary storage and checksummed records for BotArch. |
-| 2026-12-17 07:51:56 | [reforge-gst-colorimetry](https://crates.io/crates/reforge-gst-colorimetry) | 0.1.0 | 0 | Parse and format GStreamer video colorimetry strings and map them to and from I… |
-| 2026-12-17 07:52:48 | [ryuk-profiler](https://crates.io/crates/ryuk-profiler) | 0.1.0 | 0 | ryuk binary: usage-rs CLI derives, settings, subcommand dispatch. |
-| 2026-12-17 07:53:39 | [plexus-audit](https://crates.io/crates/plexus-audit) | 0.1.0-rc.1 | 0 | Durable receipts for calls to versioned Plexus services |
-| 2026-12-17 07:54:07 | [media-library-for-rust-laravel](https://crates.io/crates/media-library-for-rust-laravel) | 0.1.0 | 0 | Media library for Laravel Rust: media buckets on any model, global media, image… |
-| 2026-12-17 07:54:08 | [rightloop](https://crates.io/crates/rightloop) | 0.0.0 | 0 | An open-source core for AI apps that act on outside data. |
-| 2026-12-17 07:54:46 | [shadowbook-mcp](https://crates.io/crates/shadowbook-mcp) | 0.1.0 | 0 | Model Context Protocol server that lets an LLM agent paper-trade on Shadowbook |
-| 2026-12-17 07:58:46 | [simbiguity-plot](https://crates.io/crates/simbiguity-plot) | 0.4.0 | 0 | Time-series charts and 2D plotting compiled to simbiguity-render draw commands. |
-| 2026-12-17 07:59:13 | [plexus-flags](https://crates.io/crates/plexus-flags) | 0.1.0-rc.1 | 0 | Feature gates scoped to callers and sessions on a Plexus host |
-| 2026-12-17 07:59:58 | [bald-pe-incr-weak-state](https://crates.io/crates/bald-pe-incr-weak-state) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 08:00:13 | [tolmach](https://crates.io/crates/tolmach) | 0.1.0 | 0 | FIX connectivity for trading platforms: codec, sans-IO sessions, venue plugins,… |
-| 2026-12-17 08:00:58 | [arch_syntax](https://crates.io/crates/arch_syntax) | 0.0.1 | 0 | Serializable Rust syntax and conditional compilation data types for BotArch. |
-| 2026-12-17 08:04:22 | [enums-for-rust-laravel-macros](https://crates.io/crates/enums-for-rust-laravel-macros) | 0.1.0 | 0 | The `#[derive(Helpers)]` macro for enums-for-rust-laravel. Use that crate, not… |
-| 2026-12-17 08:05:01 | [reforge-pulse-channelmap](https://crates.io/crates/reforge-pulse-channelmap) | 0.1.0 | 0 | Parse, format and generate PulseAudio channel maps with ordered speaker positio… |
-| 2026-12-17 08:05:11 | [shadowbook](https://crates.io/crates/shadowbook) | 0.1.0 | 0 | Local paper exchange that mirrors Hyperliquid mainnet live: real SDKs, fake mon… |
-| 2026-12-17 08:08:36 | [re-like-python](https://crates.io/crates/re-like-python) | 0.1.0 | 0 | Regular expressions that match like Python's re module: same syntax, same group… |
-| 2026-12-17 08:08:58 | [simbiguity-reference](https://crates.io/crates/simbiguity-reference) | 0.4.0 | 0 | Zero-dependency, no_std perceptual image comparison (FLIP), CPU live shading, a… |
-| 2026-12-17 08:09:13 | [plexus-quota](https://crates.io/crates/plexus-quota) | 0.1.0-rc.1 | 0 | Track allowances across versions of a service on a Plexus host |
-| 2026-12-17 08:09:58 | [bald-pe-relink-artifact](https://crates.io/crates/bald-pe-relink-artifact) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 08:10:02 | [cloak-reqwest](https://crates.io/crates/cloak-reqwest) | 0.1.0 | 0 | A reqwest client that sends each new connection through a VPN tunnel picked by… |
-| 2026-12-17 08:10:05 | [cloak-curl](https://crates.io/crates/cloak-curl) | 0.1.0 | 0 | curl, but every connection goes out through a rotating VPN tunnel |
-| 2026-12-17 08:10:06 | [cloak-tunnel](https://crates.io/crates/cloak-tunnel) | 0.1.0 | 0 | Run any program with all its connections going through rotating VPN tunnels; al… |
-| 2026-12-17 08:10:56 | [arch_middle](https://crates.io/crates/arch_middle) | 0.0.1 | 0 | Core analysis data types, query declarations and session context for BotArch. |
-| 2026-12-17 08:11:02 | [tolmach-coord-k8s](https://crates.io/crates/tolmach-coord-k8s) | 0.1.0 | 0 | Kubernetes Lease coordinator for tolmach replicas |
-| 2026-12-17 08:12:24 | [geas-gpu](https://crates.io/crates/geas-gpu) | 0.1.0 | 0 | Geas Apple GPU physics: MuJoCo-compatible rigid-body stages as generated Metal… |
-| 2026-12-17 08:12:25 | [http-resume-headers](https://crates.io/crates/http-resume-headers) | 0.1.0 | 0 | Zero-dependency parsers for the HTTP headers a resumable download depends on: C… |
-| 2026-12-17 08:12:34 | [win-safe-filename](https://crates.io/crates/win-safe-filename) | 0.1.0 | 0 | Turn untrusted names into file names Windows accepts (reserved device names, fo… |
-| 2026-12-17 08:12:43 | [mark-of-the-web](https://crates.io/crates/mark-of-the-web) | 0.1.0 | 0 | Read and write the Windows Mark-of-the-Web (Zone.Identifier alternate data stre… |
-| 2026-12-17 08:13:00 | [evil-http-server](https://crates.io/crates/evil-http-server) | 0.1.0 | 0 | A deliberately misbehaving HTTP/1.1 server for testing download clients: ignore… |
-| 2026-12-17 08:14:24 | [simd-bridge](https://crates.io/crates/simd-bridge) | 0.1.0-alpha.1 | 0 | A portable and ergonomic SIMD acceleration library for Rust. |
-| 2026-12-17 08:15:11 | [enums-for-rust-laravel](https://crates.io/crates/enums-for-rust-laravel) | 0.1.0 | 0 | Label, option, lookup and presentation helpers for Rust enums in Laravel Rust a… |
-| 2026-12-17 08:18:05 | [simbiguity-thermal](https://crates.io/crates/simbiguity-thermal) | 0.4.0 | 0 | A deterministic heat engine: objects and rooms as thermal masses joined by cond… |
-| 2026-12-17 08:18:18 | [panier](https://crates.io/crates/panier) | 0.1.1 | 0 | An outbound HTTP/HTTPS proxy server that filters and validates requests to exte… |
-| 2026-12-17 08:18:21 | [reforge-pulse-proplist](https://crates.io/crates/reforge-pulse-proplist) | 0.1.0 | 0 | Parse, merge and format PulseAudio property lists for PULSE_PROP and PULSE_PROP… |
-| 2026-12-17 08:19:12 | [plexus-routing](https://crates.io/crates/plexus-routing) | 0.1.0-rc.1 | 0 | Select the service version that handles a Plexus call |
-| 2026-12-17 08:19:58 | [bald-elf-driver](https://crates.io/crates/bald-elf-driver) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 08:20:54 | [fsrescue](https://crates.io/crates/fsrescue) | 0.1.0 | 0 | Read-only FAT12/16/32, exFAT and NTFS parsing for data recovery: tolerates unre… |
-| 2026-12-17 08:21:07 | [arch_incremental](https://crates.io/crates/arch_incremental) | 0.0.1 | 0 | Change detection and validation of cached analysis results for BotArch. |
+| 2026-12-17 08:21:37 | [tolmach-store-pg](https://crates.io/crates/tolmach-store-pg) | 0.2.0 | 0 | Postgres order store for tolmach: orders survive failover, idempotency enforced… |
+| 2026-12-17 08:26:03 | [trading-analytics-for-rust-laravel](https://crates.io/crates/trading-analytics-for-rust-laravel) | 0.1.0 | 0 | Trading performance analytics for Laravel Rust: P&L, returns, streaks, drawdown… |
+| 2026-12-17 08:28:13 | [simbiguity-turbid](https://crates.io/crates/simbiguity-turbid) | 0.4.0 | 0 | Light transport in turbid media: diffusion theory, seeded Monte Carlo photon tr… |
+| 2026-12-17 08:29:12 | [plexus-sandbox](https://crates.io/crates/plexus-sandbox) | 0.1.0-rc.1 | 0 | Linux execution policy for a versioned Plexus service |
+| 2026-12-17 08:29:59 | [bald-pe-driver-relink-commit](https://crates.io/crates/bald-pe-driver-relink-commit) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 08:30:11 | [regery-cli](https://crates.io/crates/regery-cli) | 0.1.0 | 0 | Unofficial Regery domain and DNS management CLI client |
+| 2026-12-17 08:30:29 | [reforge-cups-options](https://crates.io/crates/reforge-cups-options) | 0.1.0 | 0 | Parse and combine CUPS lp -o print options, including flags, quoted values and… |
+| 2026-12-17 08:30:54 | [mcp-blocking](https://crates.io/crates/mcp-blocking) | 0.1.0 | 0 | Tiny blocking (no async) MCP stdio server transport: auto-detects Content-Lengt… |
+| 2026-12-17 08:31:31 | [arch_passes](https://crates.io/crates/arch_passes) | 0.0.1 | 0 | Analysis passes for Cargo dependencies and Rust source metrics in BotArch. |
+| 2026-12-17 08:32:25 | [tolmach-server](https://crates.io/crates/tolmach-server) | 0.2.0 | 0 | tolmach gateway: FIX sessions in, normalised quotes out over WebSocket |
+| 2026-12-17 08:34:25 | [himail](https://crates.io/crates/himail) | 0.1.0 | 0 | An asynchronous email protocol suite (RFC5322/MIME + SMTP/POP3/IMAP) built on h… |
+| 2026-12-17 08:37:12 | [sentinel-for-rust-laravel](https://crates.io/crates/sentinel-for-rust-laravel) | 0.1.0 | 0 | Tamper-evident models, an append-only ledger with checkpoints, rotating key rin… |
+| 2026-12-17 08:38:15 | [birthdays](https://crates.io/crates/birthdays) | 0.1.0 | 0 | Shows upcoming and recent birthdays from a plain text file in the terminal |
+| 2026-12-17 08:38:21 | [simbiguity-waves](https://crates.io/crates/simbiguity-waves) | 0.4.0 | 0 | A deterministic wave engine: vibrating strings, air columns in pipes and a 2D r… |
+| 2026-12-17 08:39:13 | [plexus-telemetry](https://crates.io/crates/plexus-telemetry) | 0.1.0-rc.1 | 0 | Collect resource and traffic counters for each version of a Plexus service |
+| 2026-12-17 08:39:58 | [bald-pe-incr-files](https://crates.io/crates/bald-pe-incr-files) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 08:40:53 | [mcp-config-finder](https://crates.io/crates/mcp-config-finder) | 0.1.0 | 0 | Find MCP server configs of Claude Desktop, Claude Code, Cursor, Jan and Anythin… |
+| 2026-12-17 08:41:24 | [arch_query_impl](https://crates.io/crates/arch_query_impl) | 0.0.1 | 0 | Query scheduling, evaluation and caching for BotArch. |
+| 2026-12-17 08:42:18 | [reforge-pwg-media](https://crates.io/crates/reforge-pwg-media) | 0.1.0 | 0 | Match IPP paper dimensions to the CUPS media catalog and translate standard PWG… |
+| 2026-12-17 08:46:33 | [mogit-git](https://crates.io/crates/mogit-git) | 0.1.0 | 0 | Typed non-interactive single-repository Git CLI wrapper for mogit |
+| 2026-12-17 08:48:29 | [simbiguity-weather](https://crates.io/crates/simbiguity-weather) | 0.4.0 | 0 | The weather outside through a day: cloud cover, rain, wind and gusts, temperatu… |
+| 2026-12-17 08:49:14 | [plexus-sessions](https://crates.io/crates/plexus-sessions) | 0.1.0-rc.1 | 0 | A session store: mint, resolve and end a signed-in session, kept by a hash of i… |
+| 2026-12-17 08:49:58 | [bald-pe-incr-root-record](https://crates.io/crates/bald-pe-incr-root-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 08:50:01 | [safe-fetch-for-rust-laravel](https://crates.io/crates/safe-fetch-for-rust-laravel) | 0.1.0 | 0 | SSRF protection for Laravel Rust's HTTP client: strict URL canonicalising, priv… |
+| 2026-12-17 08:51:07 | [opening-hours-for-rust-laravel](https://crates.io/crates/opening-hours-for-rust-laravel) | 0.1.0 | 0 | Opening hours, exceptions, DST-exact open/close queries and bookable slots for… |
+| 2026-12-17 08:51:13 | [arch_interface](https://crates.io/crates/arch_interface) | 0.0.1 | 0 | Analysis planning and execution over immutable workspace snapshots for BotArch. |
+| 2026-12-17 08:53:31 | [ssrgt](https://crates.io/crates/ssrgt) | 0.1.0 | 0 | Pure-Rust SSR-region panel-kernel genotyping pipeline |
+| 2026-12-17 08:53:46 | [reforge-pixman-region](https://crates.io/crates/reforge-pixman-region) | 0.1.0 | 0 | Compute exact redraw and clipping regions with Pixman-compatible 32-bit rectang… |
+| 2026-12-17 08:54:48 | [rgsafemath-core](https://crates.io/crates/rgsafemath-core) | 0.5.2 | 0 | SOTA certified compensated summation, SIMD EFT, Ozaki Scheme II GEMM/Gram, Soll… |
+| 2026-12-17 08:55:13 | [rgsafemath-capi](https://crates.io/crates/rgsafemath-capi) | 0.5.2 | 0 | Stable C11 ABI, C++20 headers, Fortran iso_c_binding target, and pkg-config/car… |
+| 2026-12-17 08:58:37 | [simbiguity-wildfire](https://crates.io/crates/simbiguity-wildfire) | 0.4.0 | 0 | Deterministic surface wildfire spread engine: Rothermel (1972) spread rates for… |
+| 2026-12-17 08:59:14 | [plexus-permissions](https://crates.io/crates/plexus-permissions) | 0.1.0-rc.1 | 0 | Native Plexus permission requests and resource grants |
+| 2026-12-17 08:59:58 | [bald-elf-frontend](https://crates.io/crates/bald-elf-frontend) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 09:00:53 | [arch_semantic](https://crates.io/crates/arch_semantic) | 0.0.1 | 0 | Extraction of syntax and semantic facts from Rust source code for BotArch. |
+| 2026-12-17 09:04:18 | [notifications-for-rust-laravel](https://crates.io/crates/notifications-for-rust-laravel) | 0.1.0 | 0 | Typed notifications for Laravel Rust: an inbox, mail de-duplication, quiet hour… |
+| 2026-12-17 09:04:41 | [boxpi](https://crates.io/crates/boxpi) | 0.2.0 | 0 | policy compiler + launcher for bubblewrap sandboxes |
+| 2026-12-17 09:07:31 | [openui-nsh](https://crates.io/crates/openui-nsh) | 0.1.0 | 0 | Native Shell (NSH) renderer for OpenUI Lang: streaming generative UI without a… |
+| 2026-12-17 09:07:33 | [age_](https://crates.io/crates/age_) | 0.14.0 | 0 | A simple, secure, and modern encryption library |
+| 2026-12-17 09:08:24 | [reforge-ft-outline](https://crates.io/crates/reforge-ft-outline) | 0.1.0 | 0 | Convert raw glyph points, tags and contour ends into integer line and Bézier pa… |
+| 2026-12-17 09:08:46 | [simbiguity-wind](https://crates.io/crates/simbiguity-wind) | 0.4.0 | 0 | 3D mass-consistent wind field over terrain: logarithmic boundary layer, Sherman… |
+| 2026-12-17 09:09:16 | [plexus-agent](https://crates.io/crates/plexus-agent) | 0.1.0-rc.1 | 0 | A native Plexus activation for attached ACP agents |
+| 2026-12-17 09:09:58 | [bald-pe-incr-budget](https://crates.io/crates/bald-pe-incr-budget) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 09:11:51 | [arch_cargo](https://crates.io/crates/arch_cargo) | 0.0.1 | 0 | Cargo workspace discovery, metadata collection and source loading for BotArch. |
+| 2026-12-17 09:13:09 | [rust-fs-exfat](https://crates.io/crates/rust-fs-exfat) | 0.4.0 | 0 | exFAT filesystem driver: strict reader, writer and read-only salvage |
+| 2026-12-17 09:13:25 | [eleganchart-core](https://crates.io/crates/eleganchart-core) | 0.2.0 | 0 | Browser-pure Rust layout and editorial SVG/HTML engine for eleganchart |
+| 2026-12-17 09:14:14 | [eleganchart-formal](https://crates.io/crates/eleganchart-formal) | 0.2.0 | 0 | TLA+ (everystate) and Lean 4 formal verification runners and report generators… |
+| 2026-12-17 09:14:41 | [win11-service-tui](https://crates.io/crates/win11-service-tui) | 1.0.0 | 0 | A lightweight TUI to view and manage services in Windows 11 |
+| 2026-12-17 09:14:56 | [eleganchart-cli](https://crates.io/crates/eleganchart-cli) | 0.2.0 | 0 | Native CLI for eleganchart |
+| 2026-12-17 09:15:28 | [velme-runtime-core](https://crates.io/crates/velme-runtime-core) | 0.5.0-alpha.1 | 0 | Velme: portable build orchestration and artifact codecs |
+| 2026-12-17 09:15:56 | [metrics-for-rust-laravel](https://crates.io/crates/metrics-for-rust-laravel) | 0.1.0 | 0 | Dashboard metrics for Laravel Rust: value, trend, progress and partition metric… |
+| 2026-12-17 09:18:45 | [reforge-x11-polygon](https://crates.io/crates/reforge-x11-polygon) | 0.1.0 | 0 | Rasterize integer polygons into horizontal pixel spans and test point membershi… |
+| 2026-12-17 09:18:53 | [simbiguity](https://crates.io/crates/simbiguity) | 0.4.0 | 0 | An open source simulation engine by The Ambiguity Project: simulation, animatio… |
+| 2026-12-17 09:19:14 | [plexus-signin](https://crates.io/crates/plexus-signin) | 0.1.0-rc.1 | 0 | A sign-in page as axum routes: a flow against an identity backend, then a sessi… |
+| 2026-12-17 09:19:58 | [bald-pe-relink-input](https://crates.io/crates/bald-pe-relink-input) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
 
 ## Data source
 

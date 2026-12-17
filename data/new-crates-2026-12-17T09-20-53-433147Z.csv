@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T08:21:37.233246Z,tolmach-store-pg,0.2.0,0,0,https://github.com/gecube/tolmach,"Postgres order store for tolmach: orders survive failover, idempotency enforced by the database"
+2026-12-17T08:26:03.863444Z,trading-analytics-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/trading-analytics-for-rust-laravel,"Trading performance analytics for Laravel Rust: P&L, returns, streaks, drawdown, Sharpe and Sortino, exact to the last digit."
+2026-12-17T08:28:13.232662Z,simbiguity-turbid,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Light transport in turbid media: diffusion theory, seeded Monte Carlo photon tracing, modified Beer-Lambert fNIRS spectroscopy, and cited biological chromophore spectra."
+2026-12-17T08:29:12.49664Z,plexus-sandbox,0.1.0-rc.1,0,0,,Linux execution policy for a versioned Plexus service
+2026-12-17T08:29:59.838161Z,bald-pe-driver-relink-commit,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T08:30:11.793613Z,regery-cli,0.1.0,0,0,https://gitlab.com/wykwit/regery-cli,Unofficial Regery domain and DNS management CLI client
+2026-12-17T08:30:29.833737Z,reforge-cups-options,0.1.0,0,0,,"Parse and combine CUPS lp -o print options, including flags, quoted values and nested IPP collections, without libcups."
+2026-12-17T08:30:54.775722Z,mcp-blocking,0.1.0,0,0,https://github.com/RiasJ1Dar/mcp-blocking,Tiny blocking (no async) MCP stdio server transport: auto-detects Content-Length or newline-delimited JSON framing per request
+2026-12-17T08:31:31.854706Z,arch_passes,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Analysis passes for Cargo dependencies and Rust source metrics in BotArch.
+2026-12-17T08:32:25.636275Z,tolmach-server,0.2.0,0,0,https://github.com/gecube/tolmach,"tolmach gateway: FIX sessions in, normalised quotes out over WebSocket"
+2026-12-17T08:34:25.796555Z,himail,0.1.0,0,0,https://gitcode.com/hunting/himail,An asynchronous email protocol suite (RFC5322/MIME + SMTP/POP3/IMAP) built on hifd and hiasync
+2026-12-17T08:37:12.311466Z,sentinel-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/sentinel-for-rust-laravel,"Tamper-evident models, an append-only ledger with checkpoints, rotating key rings, RFC 9421 HTTP message signatures, idempotency keys and nonces for Laravel Rust."
+2026-12-17T08:38:15.750753Z,birthdays,0.1.0,0,0,https://github.com/roblillack/birthdays,Shows upcoming and recent birthdays from a plain text file in the terminal
+2026-12-17T08:38:21.932251Z,simbiguity-waves,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic wave engine: vibrating strings, air columns in pipes and a 2D ripple tank, with audio out."
+2026-12-17T08:39:13.810381Z,plexus-telemetry,0.1.0-rc.1,0,0,,Collect resource and traffic counters for each version of a Plexus service
+2026-12-17T08:39:58.040275Z,bald-pe-incr-files,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T08:40:53.959604Z,mcp-config-finder,0.1.0,0,0,https://github.com/RiasJ1Dar/mcp-config-finder,"Find MCP server configs of Claude Desktop, Claude Code, Cursor, Jan and AnythingLLM and parse their server entries (secrets redacted in Debug)"
+2026-12-17T08:41:24.292727Z,arch_query_impl,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Query scheduling, evaluation and caching for BotArch."
+2026-12-17T08:42:18.546134Z,reforge-pwg-media,0.1.0,0,0,,"Match IPP paper dimensions to the CUPS media catalog and translate standard PWG, legacy and PPD names in pure Rust."
+2026-12-17T08:46:33.501854Z,mogit-git,0.1.0,0,0,https://github.com/BppleMan/mogit,Typed non-interactive single-repository Git CLI wrapper for mogit
+2026-12-17T08:48:29.085128Z,simbiguity-weather,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"The weather outside through a day: cloud cover, rain, wind and gusts, temperature and humidity, deterministic from a seed or scripted."
+2026-12-17T08:49:14.422363Z,plexus-sessions,0.1.0-rc.1,0,0,,"A session store: mint, resolve and end a signed-in session, kept by a hash of its token, with an optional ceiling, an optional journal and a signal that it ended. No HTTP, no provider, no runtime."
+2026-12-17T08:49:58.715419Z,bald-pe-incr-root-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T08:50:01.021408Z,safe-fetch-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/safe-fetch-for-rust-laravel,"SSRF protection for Laravel Rust's HTTP client: strict URL canonicalising, private and cloud-metadata address blocking, DNS pinning, re-vetted redirects and a validation rule."
+2026-12-17T08:51:07.390381Z,opening-hours-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/opening-hours-for-rust-laravel,"Opening hours, exceptions, DST-exact open/close queries and bookable slots for Laravel Rust."
+2026-12-17T08:51:13.59806Z,arch_interface,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Analysis planning and execution over immutable workspace snapshots for BotArch.
+2026-12-17T08:53:31.925926Z,ssrgt,0.1.0,0,0,,Pure-Rust SSR-region panel-kernel genotyping pipeline
+2026-12-17T08:53:46.8103Z,reforge-pixman-region,0.1.0,0,0,,"Compute exact redraw and clipping regions with Pixman-compatible 32-bit rectangle bands, set operations and coverage tests in pure Rust."
+2026-12-17T08:54:48.693465Z,rgsafemath-core,0.5.2,0,0,https://github.com/OmniPotentRPC/rgsafemath,"SOTA certified compensated summation, SIMD EFT, Ozaki Scheme II GEMM/Gram, Sollya elementary reductions, and directed-rounding enclosures."
+2026-12-17T08:55:13.380015Z,rgsafemath-capi,0.5.2,0,0,https://github.com/OmniPotentRPC/rgsafemath,"Stable C11 ABI, C++20 headers, Fortran iso_c_binding target, and pkg-config/cargo-c packaging for rgsafemath."
+2026-12-17T08:58:37.244795Z,simbiguity-wildfire,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Deterministic surface wildfire spread engine: Rothermel (1972) spread rates for Anderson 13 and Scott & Burgan 40 fuel models, Anderson (1983) elliptical expansion, Finney (2002) minimum-travel-time…"
+2026-12-17T08:59:14.52215Z,plexus-permissions,0.1.0-rc.1,0,0,,Native Plexus permission requests and resource grants
+2026-12-17T08:59:58.000942Z,bald-elf-frontend,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T09:00:53.056471Z,arch_semantic,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Extraction of syntax and semantic facts from Rust source code for BotArch.
+2026-12-17T09:04:18.262979Z,notifications-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/notifications-for-rust-laravel,"Typed notifications for Laravel Rust: an inbox, mail de-duplication, quiet hours, digests, reminders and per-user preferences."
+2026-12-17T09:04:41.498158Z,boxpi,0.2.0,0,0,https://github.com/pppkin/boxpi,policy compiler + launcher for bubblewrap sandboxes
+2026-12-17T09:07:31.855182Z,openui-nsh,0.1.0,0,0,https://github.com/Aniket-508/openui-nsh,Native Shell (NSH) renderer for OpenUI Lang: streaming generative UI without a webview
+2026-12-17T09:07:33.914709Z,age_,0.14.0,0,0,https://github.com/pepa65/rage,"A simple, secure, and modern encryption library"
+2026-12-17T09:08:24.292439Z,reforge-ft-outline,0.1.0,0,0,,"Convert raw glyph points, tags and contour ends into integer line and Bézier path commands with FreeType-compatible rounding in pure Rust."
+2026-12-17T09:08:46.479008Z,simbiguity-wind,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"3D mass-consistent wind field over terrain: logarithmic boundary layer, Sherman variational projection over hills, aerodynamic roughness, and Kaimal frozen turbulence."
+2026-12-17T09:09:16.573193Z,plexus-agent,0.1.0-rc.1,0,0,,A native Plexus activation for attached ACP agents
+2026-12-17T09:09:58.161536Z,bald-pe-incr-budget,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T09:11:51.152396Z,arch_cargo,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Cargo workspace discovery, metadata collection and source loading for BotArch."
+2026-12-17T09:13:09.505418Z,rust-fs-exfat,0.4.0,0,0,https://github.com/antimatter-studios/rust-fs-exfat,"exFAT filesystem driver: strict reader, writer and read-only salvage"
+2026-12-17T09:13:25.227131Z,eleganchart-core,0.2.0,0,0,https://github.com/samhvw8/eleganchart,Browser-pure Rust layout and editorial SVG/HTML engine for eleganchart
+2026-12-17T09:14:14.3675Z,eleganchart-formal,0.2.0,0,0,https://github.com/samhvw8/eleganchart,TLA+ (everystate) and Lean 4 formal verification runners and report generators for eleganchart
+2026-12-17T09:14:41.653119Z,win11-service-tui,1.0.0,0,0,https://github.com/Ended0fTime/win11-service-tui,A lightweight TUI to view and manage services in Windows 11
+2026-12-17T09:14:56.239057Z,eleganchart-cli,0.2.0,0,0,https://github.com/samhvw8/eleganchart,Native CLI for eleganchart
+2026-12-17T09:15:28.180149Z,velme-runtime-core,0.5.0-alpha.1,0,0,https://github.com/velme-lang/velme,Velme: portable build orchestration and artifact codecs
+2026-12-17T09:15:56.810778Z,metrics-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/metrics-for-rust-laravel,"Dashboard metrics for Laravel Rust: value, trend, progress and partition metrics from any query, with date ranges, reporting timezones, caching and JSON envelopes."
+2026-12-17T09:18:45.049582Z,reforge-x11-polygon,0.1.0,0,0,,Rasterize integer polygons into horizontal pixel spans and test point membership with X11 even-odd and winding fill rules in pure Rust.
+2026-12-17T09:18:53.513647Z,simbiguity,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"An open source simulation engine by The Ambiguity Project: simulation, animation and 3D rendering for education."
+2026-12-17T09:19:14.701864Z,plexus-signin,0.1.0-rc.1,0,0,,"A sign-in page as axum routes: a flow against an identity backend, then a session the application begins and a cookie no script can read."
+2026-12-17T09:19:58.062421Z,bald-pe-relink-input,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
