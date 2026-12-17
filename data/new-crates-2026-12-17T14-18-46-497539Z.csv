@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T13:23:35.943445Z,curiva-libarchive-zlib,0.0.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of zlib 1.3.1 (deflate, inflate, crc32, adler32), zero dependencies."
+2026-12-17T13:23:40.469204Z,curiva-libarchive-bzip2,0.0.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of bzip2/libbzip2 1.0.8 (compress, decompress, streaming API), zero dependencies."
+2026-12-17T13:23:45.910002Z,curiva-libarchive-zstd,0.0.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of libzstd 1.5.5 (decoder and encoder), zero dependencies."
+2026-12-17T13:23:51.074115Z,curiva-libarchive-lzma,0.0.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of xz-utils/liblzma 5.4.5 (LZMA1/LZMA2/.lzma/.xz, BCJ and delta filters), zero dependencies."
+2026-12-17T13:26:47.614547Z,forms-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/forms-for-rust-laravel,"Dynamic forms for Laravel Rust: groups, fields, conditional visibility, stored validation rules, drafts, file uploads and approval reviews."
+2026-12-17T13:27:55.571917Z,crenspire-debugbar,0.2.0,0,0,https://github.com/crenspire/laravel-rust-debugbar,"A debug toolbar for Laravel Rust pages: messages, timeline, queries, errors, request, session, user, views, mail, cache, outgoing HTTP, jobs, and Inertia."
+2026-12-17T13:28:17.287841Z,crenspire-excel,0.2.0,0,0,https://github.com/crenspire/laravel-rust-excel,"Streaming XLSX, CSV, and TSV exports and validated imports for Laravel Rust applications."
+2026-12-17T13:29:20.635819Z,crenspire-honeypot,0.2.0,0,0,https://github.com/crenspire/laravel-rust-honeypot,"Spam protection for Laravel Rust forms: a hidden honeypot field with a randomized name and an encrypted timestamp, checked by a middleware."
+2026-12-17T13:29:28.691139Z,crenspire-impersonate,0.2.0,0,0,https://github.com/crenspire/laravel-rust-impersonate,"User impersonation for Laravel Rust: log in as another user and back, with abilities, a TTL, protected routes, a banner view, and events."
+2026-12-17T13:29:40.828959Z,crenspire-insight,0.2.0,0,0,https://github.com/crenspire/laravel-rust-insight,"A lightweight debug dashboard for Laravel Rust: requests, queries, errors, logs, jobs, mail, cache, and outgoing HTTP, grouped per request."
+2026-12-17T13:29:57.804241Z,bald-native-dispatch,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T13:32:09.346012Z,reforge-ffmpeg-pixloss,0.1.0,0,0,,"Predict FFmpeg pixel format conversion losses and choose the best output format from a list, without native libraries."
+2026-12-17T13:34:18.986428Z,curiva-libarchive-lz4,0.0.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of lz4 1.9.4 (block, HC, frame, xxhash32), zero dependencies."
+2026-12-17T13:35:04.407811Z,auric-ui-leptos,0.8.6,0,0,https://gitlab.com/megalithic-llc/auric-spa/auric.git,Leptos UI for the Ember-inspired Auric SPA framework
+2026-12-17T13:35:06.146608Z,auric-ui-yew,0.8.6,0,0,https://gitlab.com/megalithic-llc/auric-spa/auric.git,Yew UI for the Ember-inspired Auric SPA framework
+2026-12-17T13:37:34.497898Z,translatable-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/translatable-for-rust-laravel,"Translatable for Laravel Rust: locale-map JSON columns with a fallback chain, locale validation, translation status, per-locale query conditions and search, and per-locale slugs through the sluggable…"
+2026-12-17T13:38:22.104678Z,tags-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/tags-for-rust-laravel,"Typed tags for Laravel Rust: per-locale names and slugs, trees, scopes, merges and a JSON API."
+2026-12-17T13:39:57.702828Z,bald-pe-lib,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T13:41:01.434761Z,crenspire-medialibrary,0.2.0,0,0,https://github.com/crenspire/laravel-rust-medialibrary,"Attach files to any model of a Laravel Rust application, with collections and queued image conversions."
+2026-12-17T13:43:32.833107Z,reforge-pg-tsquery,0.1.0,0,0,,Read and write PostgreSQL binary tsquery fields and display full-text search expressions offline.
+2026-12-17T13:44:00.59059Z,rs-libyaml,0.1.0,0,0,https://github.com/Curiva-Inc/libyaml-rs,"Rust port of libyaml 0.2.5: YAML 1.1 reader, scanner, parser, emitter, loader and dumper."
+2026-12-17T13:45:13.152808Z,safemosaic,0.1.0,0,0,https://github.com/KrabsWong/safemosaic-rs,Anti-depix mosaic engine core with boundary-only background reconstruction and CSPRNG gibberish text
+2026-12-17T13:45:35.676776Z,safemosaic-cli,0.1.0,0,0,https://github.com/KrabsWong/safemosaic-rs,Command-line interface and demo generator for safemosaic
+2026-12-17T13:46:29.159764Z,moleculer-rs-core,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Core of moleculer-rs: broker, services, registry and transit."
+2026-12-17T13:46:30.566232Z,moleculer-rs-macros,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,Procedural macros for moleculer-rs.
+2026-12-17T13:46:31.563473Z,moleculer-rs-cacher-redis,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,Redis cacher for moleculer-rs.
+2026-12-17T13:46:32.823012Z,moleculer-rs-discoverer-etcd,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,etcd3 discoverer for moleculer-rs: nodes find each other through etcd keys.
+2026-12-17T13:46:33.339398Z,moleculer-rs-metrics-prometheus,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,Prometheus metrics reporter for moleculer-rs.
+2026-12-17T13:47:47.779458Z,camu-tui,0.1.1,0,0,https://github.com/DeathSurfing/Camu-TUI,Interactive TUI to apply and parent-approve MyCamu gate passes across a date range
+2026-12-17T13:49:15.051217Z,credits-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/credits-for-rust-laravel,"Credits and wallet balances for Laravel Rust: an append-only int64 ledger with named buckets, row-locked overdraft guards, holds, periodic resets, money buckets and nested budgets."
+2026-12-17T13:49:58.420022Z,bald-lib,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T13:51:21.114782Z,crenspire-pdf,0.2.0,0,0,https://github.com/crenspire/laravel-rust-pdf,"Generate PDFs from views in Laravel Rust applications, with headless Chrome, Gotenberg, or a fake for tests."
+2026-12-17T13:51:44.578205Z,audio_samples_plotting,0.1.0,0,0,https://github.com/jmg049/audio_samples_plotting,"Interactive Plotly plots of audio_samples audio: waveforms, spectrograms, spectra, Lissajous plots, feature matrices and overlays, as self-contained HTML."
+2026-12-17T13:54:21.755691Z,smb-rs-dtyp-derive,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,Derive macros for smb-rs-dtyp and related smb-rs crates
+2026-12-17T13:54:23.987508Z,smb-rs-msg-derive,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,Derive macros for smb-rs-msg
+2026-12-17T13:54:26.226058Z,smb-rs-dtyp,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,Common data types for `smb-rs`
+2026-12-17T13:54:28.567681Z,smb-rs-fscc,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,FSCC (File System Control Codes) implementations for `smb-rs`
+2026-12-17T13:54:30.980301Z,smb-rs-rpc,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,MS-RPC implementations for `smb-rs`
+2026-12-17T13:54:39.640592Z,rs-bzip2,1.0.8,0,0,https://github.com/Curiva-Inc/bzip2-rs,"Rust port of libbz2 1.0.8 (compress, decompress, bzlib low- and high-level API), byte-identical to the C original."
+2026-12-17T13:55:22.231323Z,cargo-flamegraph,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-17T13:57:12.200914Z,moleculer-rs-metrics-reporters,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Console, CSV, StatsD and Datadog metrics reporters for moleculer-rs."
+2026-12-17T13:58:27.907558Z,supabase-client-codegen,0.9.0,0,0,https://github.com/Brainwires/rust-supabase-client,Schema introspection and typed Rust code generator (cargo-supabase gen types) for Supabase
+2026-12-17T13:59:58.269481Z,bald-macho-incr-gone,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T14:00:16.633623Z,coupons-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/coupons-for-rust-laravel,"Discount coupons for Laravel Rust: fixed, percentage and free-shipping codes with row-locked redemption limits, per-redeemer caps, minimum spends and exact money math."
+2026-12-17T14:01:38.616786Z,better-clone,0.1.2,0,0,https://github.com/d3nzus/better-clone,Git clone with blueprint-driven dev environment setup
+2026-12-17T14:01:40.792411Z,crenspire-permission,0.2.0,0,0,https://github.com/crenspire/laravel-rust-permission,"Roles and permissions for Laravel Rust: roles, direct permissions, wildcards, a super admin role, policy abilities, route middleware, and query scopes."
+2026-12-17T14:01:54.716671Z,kevt,0.0.1,0,0,https://github.com/ixvako/kevt,"Supervised, cross-platform update engine with probation and automatic rollback. Placeholder release: in design, nothing usable yet."
+2026-12-17T14:05:17.298671Z,rs-libarchive-zlib,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of zlib 1.3.1 (deflate, inflate, crc32, adler32), zero dependencies."
+2026-12-17T14:07:39.761624Z,moleculer-rs-otel,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,OpenTelemetry bridge for moleculer-rs tracing.
+2026-12-17T14:09:58.262183Z,bald-wasm-import-witness,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T14:11:06.99046Z,reports-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/reports-for-rust-laravel,"Content reports for Laravel Rust models: guarded status lifecycle, duplicate prevention, threshold events, pruning and multi-moderator sign-off."
+2026-12-17T14:11:55.737045Z,crenspire-querybuilder,0.2.0,0,0,https://github.com/crenspire/laravel-rust-querybuilder,"Build Laravel Rust model queries from a request's query string: allow-listed filters, sorts, includes, sparse fieldsets, and pagination."
+2026-12-17T14:12:06.195924Z,rfrp-client,0.1.0,0,0,https://github.com/HuChengSheng/rfrp,Embed an rfrp client in a Tokio application
+2026-12-17T14:12:08.379451Z,rfrp-server,0.1.0,0,0,https://github.com/HuChengSheng/rfrp,Embed an rfrp gateway in a Tokio application
+2026-12-17T14:15:41.42374Z,quality,0.0.0,0,0,https://github.com/santi020k/quality,A placeholder. Install a later version of quality.
+2026-12-17T14:15:44.590249Z,quality-cli,0.0.0,0,0,https://github.com/santi020k/quality,A placeholder. Install a later version of quality-cli.
+2026-12-17T14:15:53.946471Z,rs-libarchive-bzip2,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of bzip2/libbzip2 1.0.8 (compress, decompress, streaming API), zero dependencies."
+2026-12-17T14:17:15.213163Z,moleculer-rs-tracing-exporters,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Zipkin, NewRelic and Datadog tracing exporters for moleculer-rs."
