@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T05:19:58.298981Z,bald-macho-driver,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T05:21:31.657909Z,hoppin-hop,0.4.0,0,0,https://github.com/kent-tokyo/hoppin,"Hoppin: Apache Hop (.hpl / .hwf) compatibility: read Hop pipelines, workflows and projects, migration reports"
+2026-12-17T05:23:46.031898Z,hbss,0.0.1,0,0,https://github.com/RustCrypto/signatures,Pure Rust building blocks for hash-based signature schemes
+2026-12-17T05:25:22.746477Z,refdesk-mcp,0.1.0,0,0,https://github.com/Bijay-Shre-stha/refdesk,Read-only MCP server for RefDesk.
+2026-12-17T05:26:18.319337Z,reforge-audio-layout,0.1.0,0,0,,"Compute FFmpeg audio buffer sizes and plane offsets, locate PCM samples and fill frame ranges with silence in safe Rust."
+2026-12-17T05:26:27.535947Z,spacy-resf,1.0.0,0,0,https://github.com/luxiant/spacy,"Pure safe Rust implementation of spaCy for tokenization, rule matching, neural NLP pipelines, training, and visualization"
+2026-12-17T05:27:58.495586Z,agentscope-extensions-a2ui,0.4.0,0,0,https://github.com/Endlessworld/agentscope-rust,"AgentScope Rust - A2UI v1.0 protocol extension (envelope, catalog, validation)"
+2026-12-17T05:28:13.891617Z,simbiguity-puzzle,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Deterministic puzzle levels, goal checking against any Simulation, and snapshot-based undo/redo."
+2026-12-17T05:29:58.28626Z,bald-pe-incr-place,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T05:30:34.036673Z,crawlora-serebii,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-serebii,"Async Rust client for Crawlora's hosted Serebii API. Access Pokédex entries, moves, abilities, items, and Pokémon GO events and guides. Requires a Crawlora API key."
+2026-12-17T05:35:10.508084Z,refdesk,0.1.0,0,0,https://github.com/Bijay-Shre-stha/refdesk,Local docs search for AI coding assistants: crawl documentation sites into a local index and serve them through a read-only MCP server.
+2026-12-17T05:36:22.242792Z,ctverify,0.0.1,0,0,https://github.com/RustCrypto/ctverify,Cargo subcommand for constant-time verification of Rust code with BINSEC
+2026-12-17T05:36:29.914174Z,spacy-resf-udpipe,1.0.0,0,0,https://github.com/luxiant/spacy,UDPipe DocTokenizer adapter crate backed by udpipe-resf for spacy-resf pipelines
+2026-12-17T05:36:48.869279Z,froot,0.1.0,0,0,https://github.com/denehoffman/froot,"Read and write CERN ROOT files, TTrees, RNTuples, and histograms in Rust"
+2026-12-17T05:38:13.406719Z,reforge-bounded-ratio,0.1.0,0,0,,"Fit a ratio into a shared numerator and denominator limit and report whether the result is exact, with FFmpeg-compatible rounding."
+2026-12-17T05:38:25.093295Z,simbiguity-circuits-puzzle,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,Playable DC circuit puzzle levels built on simbiguity-circuits and simbiguity-puzzle.
+2026-12-17T05:39:39.075146Z,laravel-address,0.1.0,0,0,https://github.com/yajra/laravel-address-rust,Philippine address lookup and PSGC seeding for Laravel for Rust
+2026-12-17T05:39:58.282871Z,bald-pe-incr-pseudo-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T05:42:18.727373Z,toshi-web-extract,0.1.0,0,0,https://github.com/toshicloud/web-extract,"Pure-Rust, #![forbid(unsafe_code)] HTML5-to-Markdown extractor, Readability planner, and invisible-Unicode sanitizer"
+2026-12-17T05:42:21.9666Z,toshi-shguard,0.1.0,0,0,https://github.com/toshicloud/shguard,"Pure-Rust, #![forbid(unsafe_code)] tree-sitter Bash AST read-only analyzer and command risk planner"
+2026-12-17T05:42:25.033117Z,toshi-json-schema,0.1.0,0,0,https://github.com/toshicloud/json-schema,"Pure-Rust bounded JSON Schema 2020-12 validator, LLM tool-schema compactor, and x-secret redactor"
+2026-12-17T05:42:29.055527Z,toshi-code-search,0.1.0,0,0,https://github.com/toshicloud/code-search,"Pure-Rust, #![forbid(unsafe_code)] zero-FS incremental AST, call-graph, trigram, SCIP, and immutable-shard code search engine"
+2026-12-17T05:45:31.769544Z,crawlora-psa,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-psa,"Async Rust client for Crawlora's hosted PSA API. Access certification, population reports, card prices, checklists, autographs, bats, and tickets. Requires a Crawlora API key."
+2026-12-17T05:46:32.29865Z,spacy-resf-stanza,1.0.0,0,0,https://github.com/luxiant/spacy,Stanford Stanza DocTokenizer adapter crate backed by stanza-resf for spacy-resf pipelines
+2026-12-17T05:48:31.31969Z,simbiguity-quakes,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Earthquake fault mechanics and seismic waves: single spring-block stick-slip, Olami-Feder-Christensen (OFC) cellular fault self-organized criticality, Burridge-Knopoff velocity-weakening block chains…"
+2026-12-17T05:49:27.813965Z,reforge-glib-escape,0.1.0,0,0,,Escape and unescape bytes in GLib's octal string format with allocation-free iterators and configurable byte exceptions.
+2026-12-17T05:49:59.066146Z,bald-elf-header-symbols,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T05:51:49.265042Z,kyubi,0.1.0,0,0,,Kyubi
+2026-12-17T05:52:02.007335Z,kyubi-core,0.1.0,0,0,,Kyubi
+2026-12-17T05:52:10.499312Z,kyubi-mcp,0.1.0,0,0,,Kyubi
+2026-12-17T05:52:19.74407Z,kyubi-store,0.1.0,0,0,,Kyubi
+2026-12-17T05:52:56.141682Z,kyubi-auth,0.1.0,0,0,,Kyubi
+2026-12-17T05:54:46.043565Z,toshi-pty-holder,0.1.0,0,0,https://github.com/toshicloud/term,Standalone per-PTY holder process owning an authoritative toshi-vt terminal instance over a private Unix socket
+2026-12-17T05:55:16.815262Z,toshi-egress-proxy,0.1.0,0,0,https://github.com/toshicloud/egress-proxy,"Pure-Rust SSRF-hardened HTTP/CONNECT/TLS-terminating egress proxy with domain allowlists, header credential brokering, and streaming secret redaction"
+2026-12-17T05:56:29.832434Z,spacy-resf-layout,1.0.0,0,0,https://github.com/luxiant/spacy,Document layout preprocessing crate backed by docling for spacy-resf pipelines
+2026-12-17T05:58:40.556902Z,simbiguity-rivers,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"2D shallow-water river and flood engine with Audusse hydrostatic reconstruction, HLL fluxes, Manning friction, and wetting and drying."
+2026-12-17T05:59:34.59948Z,ewf-rust,0.0.0,0,0,https://git.hibas.dev/FGraph/EWF-Rust,Pure-Rust reader and writer for EWF (E01) forensic disk images
+2026-12-17T05:59:58.319705Z,bald-macho-frontend,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T06:00:30.175198Z,kyubi-type,0.1.0,0,0,,"Name reservation for kyubi-type, the planned renamed form of the existing mas-type crate; placeholder only, no functionality."
+2026-12-17T06:00:31.879982Z,crawlora-pokedata,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-pokedata,"Async Rust client for Crawlora's hosted PokeData API. Access trading card and sealed product catalogs, sales history, statistics, and public portfolios. Requires a Crawlora API key."
+2026-12-17T06:00:59.095102Z,fulow-worker,1.4.0,0,0,https://github.com/Milvasoft/fulow,"Worker SDK for Fulow, the distributed job scheduler: run Fulow jobs in Rust."
+2026-12-17T06:02:14.061299Z,ecociel-agent-harness,0.1.0,0,0,https://github.com/ecociel/agent-harness-rs,"Agent harness with a durable journal and pure fold, next and hooks"
+2026-12-17T06:02:43.49393Z,reforge-pango-tabs,0.1.0,0,0,,"Parse and write GTK tab stop settings with Pango units, pixel positions, alignment and decimal point characters."
+2026-12-17T06:05:17.332525Z,weiz-sdk-cf,0.1.0,0,0,,Cloudflare Workers Rust SDK with feature-gated modules (direct Turso HTTP client and more)
+2026-12-17T06:05:40.286486Z,kyubi-router,0.1.0,0,0,,"Name reservation for kyubi-router, the planned renamed form of the existing mas-router crate; placeholder only, no functionality."
+2026-12-17T06:06:33.237663Z,spacy-resf-experimental,1.0.0,0,0,https://github.com/luxiant/spacy,"Experimental NLP components (character tokenizers, SpanFinder, structural span suggesters, Biaffine parser, and coreference resolution) for spacy-resf"
+2026-12-17T06:07:30.36608Z,arma3-wiki-model,0.1.0,0,0,,Data model and wiki parser for the arma3-wiki crate
+2026-12-17T06:08:47.430726Z,simbiguity-signals,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Signal processing foundation: sampling and aliasing, RBJ biquad and zero-phase filters, Welch power spectra, trial epoching and averaging, cross-correlation, coherence, phase locking, and robust scal…"
+2026-12-17T06:10:01.055652Z,bald-pe-incr-directories,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T06:13:03.493387Z,plexus-ir-json,0.1.0-rc.1,0,0,https://github.com/hypermemetic-ai/plexus-ir,"The IR: what an activation is, as data. Read, written and hashed."
+2026-12-17T06:14:04.961501Z,plexus-gen,0.1.0-rc.1,0,0,https://github.com/hypermemetic-ai/plexus-gen,"An activation's TypeScript client and its WIT, written from its IR."
+2026-12-17T06:14:13.945153Z,plexus-proto,0.1.0-rc.1,0,0,https://github.com/hypermemetic-ai/plexus-proto,"What travels between Plexus services: the frame, and its bytes."
+2026-12-17T06:15:11.61747Z,frostwire,0.1.1,0,0,https://github.com/frostwire/frostwire,"FrostWire for the command line and for AI agents: search, BitTorrent downloads, magnets, torrent creation, video and audio downloads, VPN detection and I2P, as the `fw` command"
+2026-12-17T06:15:26.368234Z,reforge-pango-attributes,0.1.0,0,0,,"Parse Pango span attributes for font style, weight, variant and stretch into numeric values without linking to Pango."
+2026-12-17T06:15:32.155093Z,crawlora-mtggoldfish,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-mtggoldfish,"Async Rust client for Crawlora's hosted MTGGoldfish API. Access Magic card prices, deck search, tournament results, and format metagames. Requires a Crawlora API key."
+2026-12-17T06:15:41.492918Z,kyubi-context,0.1.0,0,0,,"Name reservation for kyubi-context, the planned renamed form of the existing mas-context crate; placeholder only, no functionality."
+2026-12-17T06:16:32.026925Z,spacy-resf-transformers,1.0.0,0,0,https://github.com/luxiant/spacy,"Transformer encoders, subword alignment, fine-tuning, and Hugging Face classification pipes backed by candle for spacy-resf"
+2026-12-17T06:18:41.926796Z,xdnaioctl,0.1.0,0,0,,auto generated amdxdna ioctl bindings.
+2026-12-17T06:18:55.638995Z,simbiguity-rhythms,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic coupled-oscillator and neural-rhythm engine: Kuramoto phase networks, two-oscillator Adler locking and beating, Wilson-Cowan excitatory-inhibitory populations, and the Jansen-Rit cort…"
