@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T09:21:41.361933Z,arch_report,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Generation and validation of JSON and SARIF reports for BotArch.
+2026-12-17T09:24:50.658479Z,pulse-project,1.0.0,0,0,https://github.com/ignition-is-go/pulse-platform,Shared Pulse project domain for Myko
+2026-12-17T09:24:59.868571Z,pulse-tags,1.0.0,0,0,https://github.com/ignition-is-go/pulse-platform,Shared Pulse tags domain for Myko
+2026-12-17T09:29:13.037249Z,plexus-transport-mls,0.1.0-rc.1,0,0,https://github.com/hypermemetic-ai/plexus-transport,"Wire profile of the Plexus MLS agent transport: bounded v1 records, deterministic CBOR for signed intents, strict decoding"
+2026-12-17T09:29:58.016041Z,bald-elf-lib,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T09:30:12.112629Z,oisigma-vol-sizer,0.1.0,0,0,,Descriptive volatility position ceiling calculator with implied vs. actual historical breach-rate calibration (Rust companion to Volatility Position Sizer with Breach Rate [oisigma] on TradingView).
+2026-12-17T09:30:49.978809Z,messages-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/messages-for-rust-laravel,"Messages between your models for Laravel Rust: direct and group threads, roles, read receipts, unread counts, attachments, broadcasting and pruning."
+2026-12-17T09:31:58.279144Z,reforge-jpeg-quality,0.1.0,0,0,,Find every libjpeg quality setting that exactly reproduces JPEG quantization tables and scale standard or custom tables without decoding pixels.
+2026-12-17T09:32:07.589824Z,mauve,0.0.0,0,0,https://codeberg.org/mauve-rs/mauve,A batteries-included GraphQL framework
+2026-12-17T09:32:35.180001Z,arch_ui,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Terminal rendering of analysis results and diagnostics for BotArch.
+2026-12-17T09:33:01.745441Z,imports-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/imports-for-rust-laravel,"CSV and XLSX imports for Laravel Rust: templates, column mapping, a validated preview, background commits and undo."
+2026-12-17T09:34:20.271897Z,kyberlib-simd,0.0.26,0,0,https://github.com/sebastienrousseau/kyberlib,"SIMD kernels (AVX2, NEON) for kyberlib: all of kyberlib's unsafe code, behind a safe API that kyberlib checks against its scalar code."
+2026-12-17T09:39:15.904353Z,plexus-mls-endpoint,0.1.0-rc.1,0,0,,Destination group OpenMLS endpoint for the Plexus MLS transport
+2026-12-17T09:39:37.529385Z,waistline,0.1.0,0,0,https://github.com/LucaCappelletti94/waistline,"Clone, PartialEq, PartialOrd, Ord and Debug derives without #[inline], so a large non-generic type's impls are compiled once"
+2026-12-17T09:40:00.065721Z,bald-pe-incr-live-users,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T09:41:48.84156Z,arch_driver,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Command-line configuration, analysis execution and output handling for BotArch."
+2026-12-17T09:42:32.960515Z,reforge-xcvt,0.1.0,0,0,,"Compute X11 display timings and format Modeline entries with libxcvt-compatible rounding, interlacing and reduced blanking in pure Rust."
+2026-12-17T09:44:27.815139Z,query-builder-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/query-builder-for-rust-laravel,"Allow-listed filtering and sorting from the query string for Laravel Rust: a client-chosen operator wire (`not:`, `contains:`, `gte:`), value shapes, nullable sentinels, relation and JSON filters, an…"
+2026-12-17T09:44:35.910249Z,cargo-slim,0.1.2,0,0,https://github.com/binh-dev-k2/cargo-slim,Automatic global Cargo target directory cache manager and rustc-wrapper
+2026-12-17T09:44:43.434424Z,ironside-widget-macros,0.5.0,0,0,https://github.com/yundu-ai/ironside,Procedural macros for declarative UI construction in ironside-widget
+2026-12-17T09:49:13.107789Z,plexus-mls-entropy,0.1.0-rc.1,0,0,,OS and optional smart card entropy for native Plexus MLS endpoints
+2026-12-17T09:49:31.796081Z,marlene-macros,0.1.6,0,0,https://github.com/Aisuko/marlene,Proc macros for marlene: async functions as tools and skills.
+2026-12-17T09:49:59.051789Z,bald-pe-incr-expand,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T09:50:02.748144Z,numkeys,1.1.0,0,0,https://github.com/bitnob/numkeys,NumKeys protocol crate
+2026-12-17T09:50:08.197008Z,zidren-router,0.3.0,0,0,https://github.com/zidren-lab/zidren,Route matching for Zidren applications
+2026-12-17T09:50:08.479564Z,zidren-runtime,0.3.0,0,0,https://github.com/zidren-lab/zidren,Rendering and browser runtime for Zidren components
+2026-12-17T09:50:10.282129Z,zidren-compiler,0.3.0,0,0,https://github.com/zidren-lab/zidren,Template and expression compiler for Zidren
+2026-12-17T09:50:10.554999Z,zidren-server,0.3.0,0,0,https://github.com/zidren-lab/zidren,HTTP server for Zidren applications
+2026-12-17T09:50:11.488333Z,numkeys-core,1.1.0,0,0,https://github.com/bitnob/numkeys,NumKeys protocol crate
+2026-12-17T09:50:12.453593Z,zidren-actions,0.3.0,0,0,https://github.com/zidren-lab/zidren,"Server actions, authentication and background jobs for Zidren"
+2026-12-17T09:50:16.932711Z,numkeys-types,1.1.0,0,0,https://github.com/bitnob/numkeys,NumKeys protocol crate
+2026-12-17T09:50:21.762418Z,numkeys-crypto,1.1.0,0,0,https://github.com/bitnob/numkeys,NumKeys protocol crate
+2026-12-17T09:50:27.043336Z,numkeys-client,1.1.0,0,0,https://github.com/bitnob/numkeys,NumKeys protocol crate
+2026-12-17T09:52:06.303886Z,bot-arch,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Static analysis of Rust project architecture, dependencies and code risks."
+2026-12-17T09:55:22.151482Z,reforge-pci-filter,0.1.0,0,0,,"Parse lspci slot and ID selectors and match PCI records offline, including class digit wildcards and programming interface codes."
+2026-12-17T09:56:13.688305Z,two-factor-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/two-factor-for-rust-laravel,"Native RFC 6238 TOTP two-factor authentication for Laravel Rust: encrypted secrets, single-use recovery codes and replay protection, wire-compatible with two-factor-for-laravel."
+2026-12-17T09:57:15.690053Z,broadcast-cpix,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,"DASH-IF CPIX 2.3 (ETSI TS 103 799) content protection key exchange: typed document model, bounded XML reader, canonical writer and AES-256-CBC/HMAC-SHA512 content-key decryption."
+2026-12-17T09:59:14.393768Z,plexus-versions,0.1.0-rc.1,0,0,,"The record a Plexus service keeps of what it serves: versions by content hash, one append-only log, pins, releases and channels"
+2026-12-17T09:59:22.941814Z,sound_rs,0.9.5,0,0,https://github.com/Neksand/sound_rs,"Fast Rust audio for Python — play, stream, decode, record, edit and write MP3, FLAC, WAV, M4A and Opus without ffmpeg. PyO3 bindings (Python package on PyPI)."
+2026-12-17T09:59:57.202821Z,mauve-cli,0.0.0,0,0,https://codeberg.org/mauve-rs/mauve,A CLI tool for the Mauve framework
+2026-12-17T10:00:17.979933Z,zidren-core,0.3.0,0,0,https://github.com/zidren-lab/zidren,Project loading and application builds for the Zidren framework
+2026-12-17T10:00:23.24833Z,supersocket-macros,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,Procedural macros for supersocket-rs: attribute-based command discovery.
+2026-12-17T10:00:29.803649Z,supersocket-proto,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,Protocol layer of supersocket-rs: pipeline filters that cut byte streams into packages.
+2026-12-17T10:00:38.46535Z,supersocket-connection,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,"Connection layer of supersocket-rs, shared by the server and the client: package reading and batched sending."
+2026-12-17T10:00:49.35938Z,supersocket-client,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,"Client side of supersocket-rs: EasyClient with connector chains for TCP, TLS and proxies."
+2026-12-17T10:01:29.953272Z,supersocket-server,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,"Server side of supersocket-rs: sessions, commands, middleware, TLS and configuration on tokio."
+2026-12-17T10:02:51.667405Z,fincast-core,0.2.21,0,0,https://github.com/adaschevici/fincast,"Pure, WASM-safe core of fincast: models, pipeline traits, naming, tagging, manifests"
+2026-12-17T10:02:56.935064Z,fincast-audio,0.2.21,0,0,https://github.com/adaschevici/fincast,"Audio probing, transcoding and tagged MP3 writing for fincast"
+2026-12-17T10:03:02.255868Z,fincast-capture,0.2.21,0,0,https://github.com/adaschevici/fincast,"Real-time recording for fincast: the sound of one program, written to a WAV file"
+2026-12-17T10:03:35.436554Z,fincast-sources,0.2.21,0,0,https://github.com/adaschevici/fincast,Native source resolvers for fincast (podcasts first; YouTube and LinkedIn later)
+2026-12-17T10:03:37.775053Z,fincast-ytdlp,0.2.21,0,0,https://github.com/adaschevici/fincast,fincast backend that runs the user's yt-dlp (native targets only)
+2026-12-17T10:05:38.031584Z,macos-permission-guide,0.1.0,0,0,https://github.com/ahonn/macos-permission-guide,Guides the user through a macOS privacy grant with a tray that follows System Settings.
+2026-12-17T10:07:08.303167Z,reforge-drm-in-formats,0.1.0,0,0,,"Parse Linux DRM IN_FORMATS blobs and iterate pixel formats and modifiers in source order, preserving duplicates and rejecting malformed tables."
+2026-12-17T10:07:27.493605Z,refresh-tokens-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/refresh-tokens-for-rust-laravel,"Opaque, rotating refresh tokens and device sessions for Laravel Rust: hashed at rest, atomic anti-double-spend rotation, family revocation on reuse."
+2026-12-17T10:08:09.57984Z,hwpulse,0.2.0,0,0,https://github.com/hey-isaac/hwpulse,"Linux terminal monitor for CPU and GPU health, processes, memory, disk I/O and network traffic"
+2026-12-17T10:08:10.466578Z,mauve-orm,0.0.0,0,0,https://codeberg.org/mauve-rs/mauve,An ORM for the Mauve framework
+2026-12-17T10:09:15.525058Z,plexus-releases,0.1.0-rc.1,0,0,,"A new version of an activation arrives in a running Plexus application as an executable, is checked against the one it replaces, and takes its place"
+2026-12-17T10:10:17.715664Z,zidren-lsp,0.3.0,0,0,https://github.com/zidren-lab/zidren,Language server for Zidren components
+2026-12-17T10:10:42.03393Z,supersocket-http,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,"HTTP/1.1 for supersocket-rs: a request pipeline filter, responses, keep-alive and Server-Sent Events."
+2026-12-17T10:15:01.633795Z,fincast,0.2.21,0,0,https://github.com/adaschevici/fincast,"fincast command line: podcasts, YouTube and LinkedIn to ordered MP3 folders for a Shokz OpenSwim Pro"
+2026-12-17T10:17:16.098788Z,duskmoon-icons,2.7.0,0,0,https://github.com/duskmoon-dev/duskmoon-web,Original Duskmoon UI and brand icons rendered as native Yew SVG nodes.
+2026-12-17T10:18:19.219737Z,passkeys-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/passkeys-for-rust-laravel,"Passkeys (WebAuthn) for Laravel Rust: registration and sign-in ceremonies, packed and Apple attestation with a trust ladder, single-use challenges and forward-only sign counters."
+2026-12-17T10:18:41.87033Z,mauve-macros,0.0.0,0,0,https://codeberg.org/mauve-rs/mauve,Procedural macros for the Mauve framework
