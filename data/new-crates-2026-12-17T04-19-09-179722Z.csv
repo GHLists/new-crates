@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T03:24:21.935499Z,hao-mono-unity,0.0.1,0,0,,Typed bindings to a Mono (Unity) game's runtime for native mods
+2026-12-17T03:25:46.546333Z,seedcrust-seismic,0.1.2,0,0,https://github.com/kroniz-utab/seedcrust-sdk,Facade for SeedCrust seismic waveform tooling: miniSEED codec and SeedLink protocol
+2026-12-17T03:26:10.34073Z,reforge-keyfile-list,0.1.0,0,0,,"Read and write GLib-style string lists in desktop entries, MIME associations and icon themes, preserving escaped separators and empty items."
+2026-12-17T03:28:54.978716Z,simbiguity-locomotion,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic legged-locomotion engine: inverted-pendulum walking, spring-loaded inverted pendulum (SLIP) running, coupled central pattern generators (CPGs), Froude-number gait switching, and two-l…"
+2026-12-17T03:29:58.281501Z,bald-pe-script-placement,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T03:31:19.551715Z,hostbuf,0.1.0,0,0,https://github.com/tensor4all/hostbuf-rs,Owned host buffers and reusable CPU scratch
+2026-12-17T03:35:46.976831Z,win2sl-codec,0.1.0,0,0,https://github.com/kroniz-utab/win2sl,"Clean-room pure-Rust WIN/WIN32 waveform codec, UDP wire framing, Channel Table parser, and UTC/leap-second calendar"
+2026-12-17T03:36:18.985868Z,xur-macros,0.1.15,0,0,https://github.com/pigeonhands/xur,Procedural macros for authoring Xur macro expanders (xur_quote!)
+2026-12-17T03:38:36.876421Z,reforge-locale-variants,0.1.0,0,0,,Iterate POSIX locale fallbacks in GLib order and select localized key file entries without heap allocation.
+2026-12-17T03:39:04.63808Z,simbiguity-materials,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"One cited catalog of real materials for simbiguity: how oak, brick, brass or wool look, slide, hold heat and soak up sound, with a source for every number."
+2026-12-17T03:39:58.286809Z,bald-elf-finish-relocatable,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T03:42:23.739524Z,ltr8-unicode-identifier,1.1.0,0,0,https://github.com/ltr8-io/ltr8-unicode-identifier-rust,"Unicode identifiers and their security for Rust: UAX #31 profiles, UAX #15 normalization forms, and UTS #39 skeletons and restriction levels"
+2026-12-17T03:45:47.514072Z,win2sl-ingest,0.1.0,0,0,https://github.com/kroniz-utab/win2sl,"Reusable async real-time WIN UDP ingestion, resend tracking, jitter reordering, and miniSEED packetization engine"
+2026-12-17T03:46:09.336747Z,bkpsdm-ui-kit,0.1.0,0,0,https://github.com/bkpsdmkrw/bkpsdm-ui-kit,"Helper Rust untuk BKPSDM UI Kit pada Laravel Rust + Inertia (Svelte 5): ikon SVG bersama, dark mode SSR via cookie, flash toast, dan shared props Inertia."
+2026-12-17T03:48:14.762478Z,simbiguity-audio,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Room acoustics and spatial audio computed from the room: Sabine and Eyring reverberation, sound through walls and doorways, distance, and impulse responses."
+2026-12-17T03:49:57.686488Z,bald-elf-prepare,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T03:50:44.071511Z,reforge-gio-attributes,0.1.0,0,0,,Parse GIO file attribute requests and identify which metadata keys or namespaces a file provider should return.
+2026-12-17T03:55:03.238812Z,crawlora-trustpilot,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-trustpilot,"Async Rust client for Crawlora's hosted Trustpilot API. Access business discovery, review summaries, reviews, and category rankings. Requires a Crawlora API key."
+2026-12-17T03:55:48.225876Z,win2sl-export,0.1.0,0,0,https://github.com/kroniz-utab/win2sl,"Reusable pure-sync SDS Archive writer, miniSEED v2/v3 batch exporter, FDSN StationXML 1.2 emitter, and WIN/WIN32 inspector"
+2026-12-17T03:57:13.021917Z,imux-mesh,0.0.4,0,0,https://github.com/rangertaha/imux,"imux sessions on many machines, over libp2p: peers allowed by key, roles checked by the node that owns the panes, every request audited"
+2026-12-17T03:57:17.059479Z,imux,0.0.4,0,0,https://github.com/rangertaha/imux,An i3-style tiling terminal multiplexer built on ctm
+2026-12-17T03:58:04.165018Z,holoio-swarm,0.4.0,0,0,https://github.com/staccDOTsol/holoio,"HoloIO Swarm expert SDK: holo expert add/status/pull with real local LoRA training, evaluation and generation"
+2026-12-17T03:58:18.314983Z,commkit-diag-sae-j1979,0.2.0,0,0,https://github.com/commkit-rs/commkit-diag-sae-j1979,OBD-II (SAE J1979) diagnostic services layer for commkit
+2026-12-17T03:58:23.833447Z,simbiguity-moisture,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic moisture transport engine: capillary sorptivity, nonlinear Richards diffusion, Magnus evaporation, and advected solute staining (coffee rings) in porous sheets."
+2026-12-17T03:59:57.705659Z,bald-layout-shape,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T04:00:59.942901Z,ltr8-uuid,1.0.0,0,0,https://github.com/ltr8-io/ltr8-uuid-rust,"UUIDs (RFC 9562) for Rust: read a UUID strictly, and answer its variant, version and time"
+2026-12-17T04:02:56.300843Z,reforge-icon-names,0.1.0,0,0,,"Generate GIO icon lookup names in priority order, including symbolic alternatives and optional hyphen-based fallbacks."
+2026-12-17T04:05:35.233318Z,ltr8-number,1.0.0,0,0,https://github.com/ltr8-io/ltr8-number-rust,Reads a number's text in full to its form and its exact value: RFC 8259 and wider forms
+2026-12-17T04:05:48.26509Z,win2sl,0.1.0,0,0,https://github.com/kroniz-utab/win2sl,"Facade for the WIN-to-SeedLink toolchain: WIN codec, UDP ingestion and SDS/miniSEED export"
+2026-12-17T04:05:53.165022Z,ltr8-internet,1.0.0,0,0,https://github.com/ltr8-io/ltr8-internet-rust,"Network identifiers for Rust: URIs and IRIs, IP addresses, CIDR networks, EUIs, host names and mailboxes"
+2026-12-17T04:06:15.744Z,ltr8-datetime,1.0.0,0,0,https://github.com/ltr8-io/ltr8-datetime-rust,"Dates, times and durations for Rust: read and write RFC 3339 and the durations cut from its Appendix A"
+2026-12-17T04:06:29.400178Z,ltr8-jsonpointer,1.0.0,0,0,https://github.com/ltr8-io/ltr8-jsonpointer-rust,JSON Pointer (RFC 6901) for Rust: read and write a JSON Pointer or its URI fragment
+2026-12-17T04:08:33.626756Z,simbiguity-morphogenesis,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Turing reaction-diffusion coat patterns: Gray-Scott, Schnakenberg and Gierer-Meinhardt kinetics on periodic planes, cylinders, tapering tails and growing domains, paired with linear-stability dispers…"
+2026-12-17T04:09:34.732895Z,ltr8-iregex,1.1.0,0,0,https://github.com/ltr8-io/ltr8-iregex-rust,I-Regexp (RFC 9485) for Rust: parse a pattern and match whole strings in linear time
+2026-12-17T04:09:44.998078Z,brainstem-daemon,0.3.0,0,0,https://github.com/Limen-Neural/brainstem-daemon,"Headless spiking-neural-network runtime: inference, telemetry, and optional ZeroMQ I/O"
+2026-12-17T04:09:58.320332Z,bald-macho-incr,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T04:13:33.981673Z,lyco-codex,0.1.0,0,0,https://github.com/lilyco-42/lyco-codex-desktop,Checkpointed coding sessions for Linux and Android Termux
+2026-12-17T04:15:52.035152Z,reforge-filename-uri,0.1.0,0,0,,"Convert Unix filename bytes to GLib-style file URIs and back while preserving hostnames, repeated slashes and non-UTF-8 paths."
+2026-12-17T04:18:43.650126Z,simbiguity-neurons,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic excitable-cell engine: leaky integrate-and-fire, Hodgkin-Huxley squid axon with Q10 temperature dependence, passive and active compartmental cables, myelinated saltatory conduction, a…"

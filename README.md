@@ -8,63 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 03:22 UTC
+## Latest list — 2026-12-17 04:19 UTC
 
-New crates published between 2026-12-17 02:23 UTC and 2026-12-17 03:22 UTC.
+New crates published between 2026-12-17 03:22 UTC and 2026-12-17 04:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T03-22-36-468855Z.csv)
+[Full CSV](data/new-crates-2026-12-17T04-19-09-179722Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 02:24:54 | [ollin](https://crates.io/crates/ollin) | 0.0.1 | 0 | Ollin: open PLC programming platform (IDE, runtime, simulator, vPLC, HMI). Name… |
-| 2026-12-17 02:27:52 | [libwebp-rs](https://crates.io/crates/libwebp-rs) | 0.1.1 | 0 | A Rust port of libwebp (WebP codec), checked bit-for-bit against the original C… |
-| 2026-12-17 02:28:55 | [simbiguity-hurricanes](https://crates.io/crates/simbiguity-hurricanes) | 0.4.0 | 0 | Hurricanes: Coriolis, gradient-wind balance, the Holland eyewall, potential int… |
-| 2026-12-17 02:30:00 | [bald-pe-incr-place-aliases](https://crates.io/crates/bald-pe-incr-place-aliases) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 02:38:17 | [hc-args](https://crates.io/crates/hc-args) | 1.8.0 | 0 | Command line parser driven by a static option table, with clap compatible error… |
-| 2026-12-17 02:38:18 | [hc-digest](https://crates.io/crates/hc-digest) | 1.8.0 | 0 | MD4 and MD5 written for happy-cracking, with SHA-1, SHA-256, SHA-384, and SHA-5… |
-| 2026-12-17 02:38:19 | [hc-noise](https://crates.io/crates/hc-noise) | 1.8.0 | 0 | ChaCha20, Poly1305, ChaCha20-Poly1305, BLAKE2s, X25519, Edwards25519 points, an… |
-| 2026-12-17 02:38:22 | [hc-find](https://crates.io/crates/hc-find) | 1.8.0 | 0 | find expressions and fd 10.4.2 command lines on a parallel walk, behind hfd and… |
-| 2026-12-17 02:39:03 | [simbiguity-ice](https://crates.io/crates/simbiguity-ice) | 0.4.0 | 0 | Floating lake and sea ice covers: freshwater 4 °C density maximum and autumn tu… |
-| 2026-12-17 02:39:30 | [fastyoke-rules](https://crates.io/crates/fastyoke-rules) | 0.1.0 | 0 | The Yoke ruleset: one executable lint catalogue for Yoke apps and FSM workflow… |
-| 2026-12-17 02:39:58 | [bald-pe-incr-same-copy](https://crates.io/crates/bald-pe-incr-same-copy) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 02:40:14 | [fastyoke-lang](https://crates.io/crates/fastyoke-lang) | 0.1.0 | 0 | The Yoke language: a small, closed DSL for business apps (entities, workflows,… |
-| 2026-12-17 02:40:52 | [lance-sampler](https://crates.io/crates/lance-sampler) | 0.1.0 | 0 | Stream uniform random samples without replacement from Lance dataset snapshots |
-| 2026-12-17 02:40:53 | [lance-sampler-cli](https://crates.io/crates/lance-sampler-cli) | 0.1.0 | 0 | Sample rows from a Lance snapshot into a new local dataset |
-| 2026-12-17 02:48:12 | [simbiguity-lava](https://crates.io/crates/simbiguity-lava) | 0.4.0 | 0 | Cooling Bingham gravity-current lava flow over terrain: depth-averaged Jeffreys… |
-| 2026-12-17 02:49:58 | [bald-pe-incr-sections](https://crates.io/crates/bald-pe-incr-sections) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 02:51:50 | [datumilo](https://crates.io/crates/datumilo) | 0.0.1 | 0 | Annotation dataset toolkit in Rust. |
-| 2026-12-17 02:52:27 | [reforge-ffmpeg-duration](https://crates.io/crates/reforge-ffmpeg-duration) | 0.1.0 | 0 | Parse FFmpeg seek offsets and clip durations into signed microseconds using exa… |
-| 2026-12-17 02:53:29 | [gob-version](https://crates.io/crates/gob-version) | 0.533.8 | 0 | The one owner of version-literal parsing, comparison and prose scanning for the… |
-| 2026-12-17 02:53:40 | [dynamic-systems](https://crates.io/crates/dynamic-systems) | 0.1.0 | 0 | Simulation of dynamic systems in Rust – early version with an explicit Euler so… |
-| 2026-12-17 02:54:05 | [gob-ticket-standing](https://crates.io/crates/gob-ticket-standing) | 0.533.8 | 0 | Read-only standing (open or closed) of tickets from the event-sourced frob ledg… |
-| 2026-12-17 02:55:35 | [crust-config](https://crates.io/crates/crust-config) | 0.1.0 | 0 | Layered TOML/env configuration loader for CrustComP plugins and hosts |
-| 2026-12-17 02:56:04 | [crust-ipc](https://crates.io/crates/crust-ipc) | 0.1.0 | 0 | Shared-memory ring buffer, mmap IPC transport, and TLS framing between CrustCom… |
-| 2026-12-17 02:56:39 | [crust-inventory](https://crates.io/crates/crust-inventory) | 0.1.0 | 0 | Seismic station response inventory: StationXML, SC3ML and dataless SEED parsing… |
-| 2026-12-17 02:57:13 | [crust-plugin-sdk](https://crates.io/crates/crust-plugin-sdk) | 0.1.0 | 0 | CrustComP plugin SDK: lifecycle, scope, events and host communication |
-| 2026-12-17 02:57:42 | [crustcomp-sdk](https://crates.io/crates/crustcomp-sdk) | 0.1.0 | 0 | Facade for the CrustComP plugin SDK: config, IPC, inventory and plugin lifecycl… |
-| 2026-12-17 02:58:08 | [ezdlg](https://crates.io/crates/ezdlg) | 0.1.0 | 0 | Easy dialogs and simple user input |
-| 2026-12-17 02:58:22 | [simbiguity-learn](https://crates.io/crates/simbiguity-learn) | 0.4.0 | 0 | Small, deterministic learning machines: least squares, ridge, logistic regressi… |
-| 2026-12-17 02:59:14 | [vicerpf-core](https://crates.io/crates/vicerpf-core) | 0.4.0 | 0 | Read, name, verify and rebuild GTA VI RPF9 archives (keys come from the user's… |
-| 2026-12-17 02:59:27 | [ek](https://crates.io/crates/ek) | 0.0.1 | 0 | Plants a self-improving harness (the seed) in a repository and runs its loops. |
-| 2026-12-17 03:00:01 | [bald-pe-incr-selection](https://crates.io/crates/bald-pe-incr-selection) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 03:02:49 | [reforge-frame-filename](https://crates.io/crates/reforge-frame-filename) | 0.1.0 | 0 | Expand FFmpeg image sequence patterns into byte filenames with signed frame num… |
-| 2026-12-17 03:04:32 | [dad-venue-dlmm-pro](https://crates.io/crates/dad-venue-dlmm-pro) | 0.1.0 | 0 | Meteora DLMM Pro as a protocol module: its pool, its tick arrays and their bitm… |
-| 2026-12-17 03:04:33 | [dad-venue-juplend](https://crates.io/crates/dad-venue-juplend) | 0.1.0 | 0 | JupLend as a protocol module: a pool whose reserves are its position in a lendi… |
-| 2026-12-17 03:04:52 | [dad-venue-pancakeswap](https://crates.io/crates/dad-venue-pancakeswap) | 0.1.0 | 0 | PancakeSwap as a protocol module: its program, its declaration, and what its bu… |
-| 2026-12-17 03:05:00 | [edge-tts](https://crates.io/crates/edge-tts) | 0.1.1 | 0 | Text to speech with the online text-to-speech service of Microsoft Edge, withou… |
-| 2026-12-17 03:06:20 | [crust-mseed](https://crates.io/crates/crust-mseed) | 0.1.2 | 0 | Pure-Rust, zero-unsafe miniSEED v2/v3 codec, canonical SourceId, and leap-secon… |
-| 2026-12-17 03:08:34 | [simbiguity-life](https://crates.io/crates/simbiguity-life) | 0.4.0 | 0 | A deterministic ecological and Mendelian genetics engine: Lotka–Volterra predat… |
-| 2026-12-17 03:08:52 | [smtlex](https://crates.io/crates/smtlex) | 0.1.1 | 0 | Reads SMT-LIB 2.6 text into S-expressions without recursion |
-| 2026-12-17 03:09:54 | [mini-mcpd](https://crates.io/crates/mini-mcpd) | 0.10.27 | 0 | Single-binary safe Rust remote Computer-Use and Signed-In Chrome MCP server (1-… |
-| 2026-12-17 03:09:58 | [bald-pe-incr-weak-users](https://crates.io/crates/bald-pe-incr-weak-users) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 03:10:28 | [runmat-geometry-wasm-host](https://crates.io/crates/runmat-geometry-wasm-host) | 0.7.5 | 0 | OCCT geometry host for CompileCAD and RunPhysics in WebAssembly: exact CAD impo… |
-| 2026-12-17 03:13:05 | [day-piece-pdf](https://crates.io/crates/day-piece-pdf) | 0.0.1 | 0 | Part of Day, which builds native apps from one Rust codebase. This placeholder… |
-| 2026-12-17 03:14:35 | [reforge-bus-path](https://crates.io/crates/reforge-bus-path) | 0.1.0 | 0 | Convert byte identifiers to systemd-style D-Bus object paths and back, with opt… |
-| 2026-12-17 03:15:46 | [crust-slink-proto](https://crates.io/crates/crust-slink-proto) | 0.1.2 | 0 | Pure-Rust, zero-unsafe SeedLink v3.1 and FDSN SeedLink v4.0 wire protocol codec… |
-| 2026-12-17 03:18:45 | [simbiguity-lightning](https://crates.io/crates/simbiguity-lightning) | 0.4.0 | 0 | 2D and 3D dielectric breakdown model (DBM) for lightning bolts, Lichtenberg fig… |
-| 2026-12-17 03:19:57 | [bald-pe-incremental](https://crates.io/crates/bald-pe-incremental) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 03:22:26 | [tidecurl-utils](https://crates.io/crates/tidecurl-utils) | 0.0.1 | 0 | Shared no_std Sans-I/O protocol utilities for the TideSift *curl client family |
-| 2026-12-17 03:22:28 | [tidecurl](https://crates.io/crates/tidecurl) | 0.0.1 | 0 | Umbrella Rust SDK for the TideSift *curl perpetual DEX client family |
+| 2026-12-17 03:24:21 | [hao-mono-unity](https://crates.io/crates/hao-mono-unity) | 0.0.1 | 0 | Typed bindings to a Mono (Unity) game's runtime for native mods |
+| 2026-12-17 03:25:46 | [seedcrust-seismic](https://crates.io/crates/seedcrust-seismic) | 0.1.2 | 0 | Facade for SeedCrust seismic waveform tooling: miniSEED codec and SeedLink prot… |
+| 2026-12-17 03:26:10 | [reforge-keyfile-list](https://crates.io/crates/reforge-keyfile-list) | 0.1.0 | 0 | Read and write GLib-style string lists in desktop entries, MIME associations an… |
+| 2026-12-17 03:28:54 | [simbiguity-locomotion](https://crates.io/crates/simbiguity-locomotion) | 0.4.0 | 0 | A deterministic legged-locomotion engine: inverted-pendulum walking, spring-loa… |
+| 2026-12-17 03:29:58 | [bald-pe-script-placement](https://crates.io/crates/bald-pe-script-placement) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-17 03:31:19 | [hostbuf](https://crates.io/crates/hostbuf) | 0.1.0 | 0 | Owned host buffers and reusable CPU scratch |
+| 2026-12-17 03:35:46 | [win2sl-codec](https://crates.io/crates/win2sl-codec) | 0.1.0 | 0 | Clean-room pure-Rust WIN/WIN32 waveform codec, UDP wire framing, Channel Table… |
+| 2026-12-17 03:36:18 | [xur-macros](https://crates.io/crates/xur-macros) | 0.1.15 | 0 | Procedural macros for authoring Xur macro expanders (xur_quote!) |
+| 2026-12-17 03:38:36 | [reforge-locale-variants](https://crates.io/crates/reforge-locale-variants) | 0.1.0 | 0 | Iterate POSIX locale fallbacks in GLib order and select localized key file entr… |
+| 2026-12-17 03:39:04 | [simbiguity-materials](https://crates.io/crates/simbiguity-materials) | 0.4.0 | 0 | One cited catalog of real materials for simbiguity: how oak, brick, brass or wo… |
+| 2026-12-17 03:39:58 | [bald-elf-finish-relocatable](https://crates.io/crates/bald-elf-finish-relocatable) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 03:42:23 | [ltr8-unicode-identifier](https://crates.io/crates/ltr8-unicode-identifier) | 1.1.0 | 0 | Unicode identifiers and their security for Rust: UAX #31 profiles, UAX #15 norm… |
+| 2026-12-17 03:45:47 | [win2sl-ingest](https://crates.io/crates/win2sl-ingest) | 0.1.0 | 0 | Reusable async real-time WIN UDP ingestion, resend tracking, jitter reordering,… |
+| 2026-12-17 03:46:09 | [bkpsdm-ui-kit](https://crates.io/crates/bkpsdm-ui-kit) | 0.1.0 | 0 | Helper Rust untuk BKPSDM UI Kit pada Laravel Rust + Inertia (Svelte 5): ikon SV… |
+| 2026-12-17 03:48:14 | [simbiguity-audio](https://crates.io/crates/simbiguity-audio) | 0.4.0 | 0 | Room acoustics and spatial audio computed from the room: Sabine and Eyring reve… |
+| 2026-12-17 03:49:57 | [bald-elf-prepare](https://crates.io/crates/bald-elf-prepare) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 03:50:44 | [reforge-gio-attributes](https://crates.io/crates/reforge-gio-attributes) | 0.1.0 | 0 | Parse GIO file attribute requests and identify which metadata keys or namespace… |
+| 2026-12-17 03:55:03 | [crawlora-trustpilot](https://crates.io/crates/crawlora-trustpilot) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Trustpilot API. Access business discove… |
+| 2026-12-17 03:55:48 | [win2sl-export](https://crates.io/crates/win2sl-export) | 0.1.0 | 0 | Reusable pure-sync SDS Archive writer, miniSEED v2/v3 batch exporter, FDSN Stat… |
+| 2026-12-17 03:57:13 | [imux-mesh](https://crates.io/crates/imux-mesh) | 0.0.4 | 0 | imux sessions on many machines, over libp2p: peers allowed by key, roles checke… |
+| 2026-12-17 03:57:17 | [imux](https://crates.io/crates/imux) | 0.0.4 | 0 | An i3-style tiling terminal multiplexer built on ctm |
+| 2026-12-17 03:58:04 | [holoio-swarm](https://crates.io/crates/holoio-swarm) | 0.4.0 | 0 | HoloIO Swarm expert SDK: holo expert add/status/pull with real local LoRA train… |
+| 2026-12-17 03:58:18 | [commkit-diag-sae-j1979](https://crates.io/crates/commkit-diag-sae-j1979) | 0.2.0 | 0 | OBD-II (SAE J1979) diagnostic services layer for commkit |
+| 2026-12-17 03:58:23 | [simbiguity-moisture](https://crates.io/crates/simbiguity-moisture) | 0.4.0 | 0 | A deterministic moisture transport engine: capillary sorptivity, nonlinear Rich… |
+| 2026-12-17 03:59:57 | [bald-layout-shape](https://crates.io/crates/bald-layout-shape) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 04:00:59 | [ltr8-uuid](https://crates.io/crates/ltr8-uuid) | 1.0.0 | 0 | UUIDs (RFC 9562) for Rust: read a UUID strictly, and answer its variant, versio… |
+| 2026-12-17 04:02:56 | [reforge-icon-names](https://crates.io/crates/reforge-icon-names) | 0.1.0 | 0 | Generate GIO icon lookup names in priority order, including symbolic alternativ… |
+| 2026-12-17 04:05:35 | [ltr8-number](https://crates.io/crates/ltr8-number) | 1.0.0 | 0 | Reads a number's text in full to its form and its exact value: RFC 8259 and wid… |
+| 2026-12-17 04:05:48 | [win2sl](https://crates.io/crates/win2sl) | 0.1.0 | 0 | Facade for the WIN-to-SeedLink toolchain: WIN codec, UDP ingestion and SDS/mini… |
+| 2026-12-17 04:05:53 | [ltr8-internet](https://crates.io/crates/ltr8-internet) | 1.0.0 | 0 | Network identifiers for Rust: URIs and IRIs, IP addresses, CIDR networks, EUIs,… |
+| 2026-12-17 04:06:15 | [ltr8-datetime](https://crates.io/crates/ltr8-datetime) | 1.0.0 | 0 | Dates, times and durations for Rust: read and write RFC 3339 and the durations… |
+| 2026-12-17 04:06:29 | [ltr8-jsonpointer](https://crates.io/crates/ltr8-jsonpointer) | 1.0.0 | 0 | JSON Pointer (RFC 6901) for Rust: read and write a JSON Pointer or its URI frag… |
+| 2026-12-17 04:08:33 | [simbiguity-morphogenesis](https://crates.io/crates/simbiguity-morphogenesis) | 0.4.0 | 0 | Turing reaction-diffusion coat patterns: Gray-Scott, Schnakenberg and Gierer-Me… |
+| 2026-12-17 04:09:34 | [ltr8-iregex](https://crates.io/crates/ltr8-iregex) | 1.1.0 | 0 | I-Regexp (RFC 9485) for Rust: parse a pattern and match whole strings in linear… |
+| 2026-12-17 04:09:44 | [brainstem-daemon](https://crates.io/crates/brainstem-daemon) | 0.3.0 | 0 | Headless spiking-neural-network runtime: inference, telemetry, and optional Zer… |
+| 2026-12-17 04:09:58 | [bald-macho-incr](https://crates.io/crates/bald-macho-incr) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 04:13:33 | [lyco-codex](https://crates.io/crates/lyco-codex) | 0.1.0 | 0 | Checkpointed coding sessions for Linux and Android Termux |
+| 2026-12-17 04:15:52 | [reforge-filename-uri](https://crates.io/crates/reforge-filename-uri) | 0.1.0 | 0 | Convert Unix filename bytes to GLib-style file URIs and back while preserving h… |
+| 2026-12-17 04:18:43 | [simbiguity-neurons](https://crates.io/crates/simbiguity-neurons) | 0.4.0 | 0 | A deterministic excitable-cell engine: leaky integrate-and-fire, Hodgkin-Huxley… |
 
 ## Data source
 
