@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T02:24:54.67884Z,ollin,0.0.1,0,0,https://github.com/alexrdrzn/ollin,"Ollin: open PLC programming platform (IDE, runtime, simulator, vPLC, HMI). Name reserved; crates are under active development."
+2026-12-17T02:27:52.239926Z,libwebp-rs,0.1.1,0,0,https://github.com/Curiva-Inc/libwebp-rs,"A Rust port of libwebp (WebP codec), checked bit-for-bit against the original C library."
+2026-12-17T02:28:55.128778Z,simbiguity-hurricanes,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Hurricanes: Coriolis, gradient-wind balance, the Holland eyewall, potential intensity, landfall decay and storm surge over a 3D ocean"
+2026-12-17T02:30:00.741837Z,bald-pe-incr-place-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T02:38:17.218852Z,hc-args,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Command line parser driven by a static option table, with clap compatible errors, help, and shell completions, behind hfd"
+2026-12-17T02:38:18.057758Z,hc-digest,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"MD4 and MD5 written for happy-cracking, with SHA-1, SHA-256, SHA-384, and SHA-512 around the compression functions of the sha1 and sha2 crates, behind one trait"
+2026-12-17T02:38:19.164849Z,hc-noise,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"ChaCha20, Poly1305, ChaCha20-Poly1305, BLAKE2s, X25519, Edwards25519 points, and the Noise XX handshake written for happy-cracking"
+2026-12-17T02:38:22.739068Z,hc-find,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"find expressions and fd 10.4.2 command lines on a parallel walk, behind hfd and hfind"
+2026-12-17T02:39:03.973783Z,simbiguity-ice,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Floating lake and sea ice covers: freshwater 4 °C density maximum and autumn turnover, UNESCO EOS-80 seawater freezing and brine rejection, Stefan/Anderson/Lebedev ice growth with snow insulation and…"
+2026-12-17T02:39:30.539314Z,fastyoke-rules,0.1.0,0,0,https://github.com/fastyoke/fastyoke-rules,"The Yoke ruleset: one executable lint catalogue for Yoke apps and FSM workflow schemas, evaluated identically by every editor, CLI and server."
+2026-12-17T02:39:58.187398Z,bald-pe-incr-same-copy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T02:40:14.767324Z,fastyoke-lang,0.1.0,0,0,https://github.com/fastyoke/fastyoke-lang,"The Yoke language: a small, closed DSL for business apps (entities, workflows, pages, rules). Lossless parser, compiler to YokeDoc JSON, decompiler, formatting-preserving printer and editor."
+2026-12-17T02:40:52.765235Z,lance-sampler,0.1.0,0,0,https://github.com/dentiny/lance-sampler,Stream uniform random samples without replacement from Lance dataset snapshots
+2026-12-17T02:40:53.653897Z,lance-sampler-cli,0.1.0,0,0,https://github.com/dentiny/lance-sampler,Sample rows from a Lance snapshot into a new local dataset
+2026-12-17T02:48:12.229951Z,simbiguity-lava,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Cooling Bingham gravity-current lava flow over terrain: depth-averaged Jeffreys/Bingham viscous flow with yield stress, Giordano et al. (2008) temperature-dependent viscosity, crystal suspension stif…"
+2026-12-17T02:49:58.225054Z,bald-pe-incr-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T02:51:50.606203Z,datumilo,0.0.1,0,0,https://github.com/owlhyxxn/datumilo,Annotation dataset toolkit in Rust.
+2026-12-17T02:52:27.295404Z,reforge-ffmpeg-duration,0.1.0,0,0,,Parse FFmpeg seek offsets and clip durations into signed microseconds using exact integer arithmetic.
+2026-12-17T02:53:29.052207Z,gob-version,0.533.8,0,0,https://github.com/lognd/frob,"The one owner of version-literal parsing, comparison and prose scanning for the frob/grimble/crunk goblins."
+2026-12-17T02:53:40.455257Z,dynamic-systems,0.1.0,0,0,,Simulation of dynamic systems in Rust – early version with an explicit Euler solver
+2026-12-17T02:54:05.613708Z,gob-ticket-standing,0.533.8,0,0,https://github.com/lognd/frob,"Read-only standing (open or closed) of tickets from the event-sourced frob ledger branch, by git object access, for products that may not depend on frob."
+2026-12-17T02:55:35.230137Z,crust-config,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,Layered TOML/env configuration loader for CrustComP plugins and hosts
+2026-12-17T02:56:04.969993Z,crust-ipc,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"Shared-memory ring buffer, mmap IPC transport, and TLS framing between CrustComP host and plugins"
+2026-12-17T02:56:39.257633Z,crust-inventory,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"Seismic station response inventory: StationXML, SC3ML and dataless SEED parsing with mmap-backed reader"
+2026-12-17T02:57:13.833493Z,crust-plugin-sdk,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"CrustComP plugin SDK: lifecycle, scope, events and host communication"
+2026-12-17T02:57:42.593582Z,crustcomp-sdk,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"Facade for the CrustComP plugin SDK: config, IPC, inventory and plugin lifecycle re-exports"
+2026-12-17T02:58:08.548582Z,ezdlg,0.1.0,0,0,https://github.com/tpglitch/ezdlg,Easy dialogs and simple user input
+2026-12-17T02:58:22.778902Z,simbiguity-learn,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Small, deterministic learning machines: least squares, ridge, logistic regression, linear and attentive probes, k-means++, residual vector quantisation, PCA, masked reconstruction, two-layer MLP, cro…"
+2026-12-17T02:59:14.985976Z,vicerpf-core,0.4.0,0,0,https://github.com/0x000NULL/vicerpf,"Read, name, verify and rebuild GTA VI RPF9 archives (keys come from the user's own executable)"
+2026-12-17T02:59:27.492864Z,ek,0.0.1,0,0,https://github.com/pahbloo/ek,Plants a self-improving harness (the seed) in a repository and runs its loops.
+2026-12-17T03:00:01.839958Z,bald-pe-incr-selection,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T03:02:49.878666Z,reforge-frame-filename,0.1.0,0,0,,"Expand FFmpeg image sequence patterns into byte filenames with signed frame numbers, zero padding and literal percent signs."
+2026-12-17T03:04:32.530028Z,dad-venue-dlmm-pro,0.1.0,0,0,https://github.com/solana-dad/router,"Meteora DLMM Pro as a protocol module: its pool, its tick arrays and their bitmaps, the walk of a swap tick by tick over liquidity and limit orders, its base and dynamic fees, and its swap instructio…"
+2026-12-17T03:04:33.31273Z,dad-venue-juplend,0.1.0,0,0,https://github.com/solana-dad/router,"JupLend as a protocol module: a pool whose reserves are its position in a lending market, what it supplied and what it owes there, its range around a center price, its swaps both ways, and the limits…"
+2026-12-17T03:04:52.028278Z,dad-venue-pancakeswap,0.1.0,0,0,https://github.com/solana-dad/router,"PancakeSwap as a protocol module: its program, its declaration, and what its build reads differently from the program it is built from."
+2026-12-17T03:05:00.783401Z,edge-tts,0.1.1,0,0,https://github.com/andresayac/edge-tts-rust,"Text to speech with the online text-to-speech service of Microsoft Edge, without Edge, Windows or an API key."
+2026-12-17T03:06:20.274161Z,crust-mseed,0.1.2,0,0,https://github.com/kroniz-utab/seedcrust-sdk,"Pure-Rust, zero-unsafe miniSEED v2/v3 codec, canonical SourceId, and leap-second-aware NsTime"
+2026-12-17T03:08:34.723622Z,simbiguity-life,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic ecological and Mendelian genetics engine: Lotka–Volterra predator–prey cycles, a three-species logistic garden food chain with extinction thresholds, exact Punnett-square ratios, seed…"
+2026-12-17T03:08:52.011557Z,smtlex,0.1.1,0,0,https://github.com/tmokenc/smtlex,Reads SMT-LIB 2.6 text into S-expressions without recursion
+2026-12-17T03:09:54.673212Z,mini-mcpd,0.10.27,0,0,https://github.com/joenayer/computer-use-mini,Single-binary safe Rust remote Computer-Use and Signed-In Chrome MCP server (1-URL zero-step connect)
+2026-12-17T03:09:58.279113Z,bald-pe-incr-weak-users,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T03:10:28.762548Z,runmat-geometry-wasm-host,0.7.5,0,0,https://github.com/runmat-org/runmat,"OCCT geometry host for CompileCAD and RunPhysics in WebAssembly: exact CAD import, study meshing and the CAD runtime"
+2026-12-17T03:13:05.803762Z,day-piece-pdf,0.0.1,0,0,https://github.com/daybrite/day-piece-pdf,"Part of Day, which builds native apps from one Rust codebase. This placeholder holds the name until the first release."
+2026-12-17T03:14:35.41284Z,reforge-bus-path,0.1.0,0,0,,"Convert byte identifiers to systemd-style D-Bus object paths and back, with optional canonical spelling checks."
+2026-12-17T03:15:46.862277Z,crust-slink-proto,0.1.2,0,0,https://github.com/kroniz-utab/seedcrust-sdk,"Pure-Rust, zero-unsafe SeedLink v3.1 and FDSN SeedLink v4.0 wire protocol codec and state machines"
+2026-12-17T03:18:45.51879Z,simbiguity-lightning,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"2D and 3D dielectric breakdown model (DBM) for lightning bolts, Lichtenberg figures, strike-point selection, rolling-sphere protection, and thunder timing."
+2026-12-17T03:19:57.700743Z,bald-pe-incremental,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T03:22:26.547891Z,tidecurl-utils,0.0.1,0,0,https://github.com/tidesift/tidecurl,Shared no_std Sans-I/O protocol utilities for the TideSift *curl client family
+2026-12-17T03:22:28.675035Z,tidecurl,0.0.1,0,0,https://github.com/tidesift/tidecurl,Umbrella Rust SDK for the TideSift *curl perpetual DEX client family
