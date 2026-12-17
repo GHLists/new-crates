@@ -1,0 +1,91 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T07:24:45.065421Z,sidedb-cli,0.0.0,0,0,https://github.com/solo-swe/sidedb,The command-line tool for sidedb (a placeholder: nothing usable yet)
+2026-12-17T07:25:41.586885Z,kyubi-tui,0.1.0,0,0,,"Name reservation for kyubi-tui, the planned renamed form of the existing mas-tui crate; placeholder only, no functionality."
+2026-12-17T07:25:53.293899Z,shadowbook-recorder,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,Shadowbook's Flight Recorder: an append-only session log and deterministic replay
+2026-12-17T07:26:51.816903Z,difftrail,0.4.0,0,0,https://github.com/DesertWolf/difftrail,"A live, scrubbable timeline of every change your AI coding partner makes"
+2026-12-17T07:27:12.813732Z,egui-termux-x11-previewer,0.1.0,0,0,https://github.com/kitsay/egui-termux-x11-previewer,The library to make termux X11 preview your Egui app with a single fn call.
+2026-12-17T07:27:30.291341Z,reforge-fc-charset,0.1.0,0,0,,"Parse and format Fontconfig charset ranges, combine font coverage and find missing Unicode code points without native libraries."
+2026-12-17T07:28:11.556682Z,simbiguity-render,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Zero-dependency, no_std, renderer-agnostic 3D for simbiguity: meshes, materials, lights, an orbit camera and picking rays, compiled into a flat draw-command buffer any backend can replay."
+2026-12-17T07:28:39.353573Z,kullama-tunnel,0.1.0,0,0,https://github.com/aikuos/kullama,"Remote access for kullama: Cloudflared default tunnel, built-in pure-Rust private relay tunnel, LAN pairing, bearer tokens, and terminal QR codes"
+2026-12-17T07:29:13.765096Z,kullama-core,0.1.0,0,0,https://github.com/aikuos/kullama,"Core inference traits, GGUF auto-discovery, GPU hardware detection, and lazy VRAM manager for kullama"
+2026-12-17T07:29:20.504269Z,plexus-pages,0.1.0-rc.1,0,0,,"Serve a frontend's build beside a Plexus service: a table of files from any source, under a content policy and a host list, with the application's routes calling the service as the request's caller."
+2026-12-17T07:29:49.073258Z,kullama-server,0.1.0,0,0,https://github.com/aikuos/kullama,"Axum HTTP daemon for kullama (OpenAI, Anthropic, Ollama APIs + embedded Phone PWA + auth)"
+2026-12-17T07:29:58.151476Z,bald-pe-incr-weak-placement,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T07:30:14.99394Z,arch_index,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Typed indices, tables and bit sets for BotArch."
+2026-12-17T07:30:15.460901Z,arch_macros,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Procedural macros for BotArch queries, execution control and memory accounting."
+2026-12-17T07:30:18.649491Z,arch_data_structures,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Shared data structures and memory accounting for BotArch.
+2026-12-17T07:30:19.194534Z,arch_graph,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Directed graph storage and algorithms for BotArch.
+2026-12-17T07:30:21.691533Z,arch_arena,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Memory arenas with typed allocation and budget tracking for BotArch.
+2026-12-17T07:30:23.573816Z,kullama,0.1.0,0,0,https://github.com/aikuos/kullama,"Pure-Rust local LLM & audio runtime CLI (OpenAI, Anthropic, Ollama, Whisper, Piper + Cloudflare/private relay tunnel)"
+2026-12-17T07:30:31.886122Z,frit-winit,0.1.0,0,0,https://github.com/plish-plash/frit,"The cross-platform desktop backend of the frit GUI library, on winit"
+2026-12-17T07:30:33.594745Z,crawlora-seatgeek,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-seatgeek,"Async Rust client for Crawlora's hosted SeatGeek API. Access event search, performers, venues, taxonomies, and nearby event listings. Requires a Crawlora API key."
+2026-12-17T07:31:28.832733Z,arch_errors,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Structured diagnostics and error reporting for BotArch.
+2026-12-17T07:31:52.899002Z,options-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/options-for-rust-laravel,"Typed global and per-model options for Laravel Rust: owner-scoped settings with PHP-compatible casts, encryption, two-level caching, groups, observers, authorization and import/export."
+2026-12-17T07:32:45.914407Z,miden-node-code-registry,1.0.0-alpha.1,0,0,https://github.com/0xMiden/node,In-memory registry of public Miden procedures
+2026-12-17T07:34:16.493075Z,shadowbook-server,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,Shadowbook's Hyperliquid-compatible HTTP and websocket paper exchange server
+2026-12-17T07:35:41.078982Z,kyubi-eval,0.1.0,0,0,,"Name reservation for kyubi-eval, the planned renamed form of the existing mas-eval crate; placeholder only, no functionality."
+2026-12-17T07:35:59.603713Z,tolmach-fix,0.1.0,0,0,https://github.com/gecube/tolmach,"FIX tag=value codec: zero-copy messages, streaming framer, tolerant of venue dialects"
+2026-12-17T07:36:00.023017Z,tolmach-model,0.1.0,0,0,https://github.com/gecube/tolmach,"Venue-neutral trading types: quotes, books, orders, executions, order tracking"
+2026-12-17T07:36:01.753655Z,tolmach-session,0.1.0,0,0,https://github.com/gecube/tolmach,"FIX session layer as a sans-IO state machine, with trading schedules"
+2026-12-17T07:36:03.894409Z,tolmach-venue,0.1.0,0,0,https://github.com/gecube/tolmach,The tolmach venue plugin contract and shared adapter helpers
+2026-12-17T07:36:05.953009Z,tolmach-engine,0.1.0,0,0,https://github.com/gecube/tolmach,"tolmach runtime: session drivers, quote fan-out hub, replica coordination"
+2026-12-17T07:38:23.419017Z,simbiguity-circuits-view,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A 3D view of a simbiguity circuit: component models, wire tubes, current particles and bulb glow, all driven by the solved circuit."
+2026-12-17T07:38:51.659345Z,tolmach-venue-binance,0.1.0,0,0,https://github.com/gecube/tolmach,Binance Spot FIX venue plugin for tolmach
+2026-12-17T07:39:13.398153Z,plexus-proto-web,0.1.0-rc.1,0,0,,"plexus-proto for a browser page: the frame codec behind plain wasm exports, numbers and byte ranges across the boundary."
+2026-12-17T07:39:58.137546Z,bald-elf-finish,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T07:40:01.213339Z,reforge-gst-segment,0.1.0,0,0,,"Clip media buffers and convert timestamps between positions, running time and stream time for bounded GStreamer segments in pure Rust."
+2026-12-17T07:40:22.478299Z,loose-version,0.1.0,0,0,https://github.com/RiasJ1Dar/loose-version,"Compare loose, non-semver version strings the way tool vendors actually write them: 25.0.5.0 == 25.0.5, v1.139.0 == 1.139.0, +build breaks ties. No dependencies."
+2026-12-17T07:40:26.044024Z,plain-sha256,0.1.0,0,0,https://github.com/RiasJ1Dar/plain-sha256,"SHA-256 (FIPS 180-4) in safe Rust with no dependencies: no_std, no alloc required, streaming, and a hex digest without a String."
+2026-12-17T07:40:29.964029Z,json-like-python,0.1.0,0,0,https://github.com/RiasJ1Dar/json-like-python,"JSON that reads and writes byte for byte like Python's json module: key order kept, big integers exact, json.dumps output for any indent, ensure_ascii, sort_keys and separators. No dependencies."
+2026-12-17T07:41:13.432182Z,arch_session,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Configuration, cancellation and resource management for BotArch analysis sessions."
+2026-12-17T07:41:35.888214Z,frit-wayland,0.1.0,0,0,https://github.com/plish-plash/frit,"The native Wayland backend of the frit GUI library, with popups past the window and layer-shell surfaces"
+2026-12-17T07:41:41.278987Z,ryuk-core,0.1.0,0,0,https://github.com/bethropolis/ryuk,"Pure observation, scheduler, and statistics domain types. Zero I/O."
+2026-12-17T07:42:20.412291Z,ryuk-collect,0.1.0,0,0,https://github.com/bethropolis/ryuk,"Linux collectors for ryuk: procfs sampling, eBPF wake-ups, and event sources."
+2026-12-17T07:42:42.073274Z,crypto-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/crypto-for-rust-laravel,"Strict, PHP-compatible crypto building blocks for Laravel Rust: codecs, HMAC, HKDF, AES-256-GCM, JWS/JWK, X.509, COSE/CBOR, TOTP."
+2026-12-17T07:43:07.677483Z,ryuk-storage,0.1.0,0,0,https://github.com/bethropolis/ryuk,"ryuk persistent history: chunked observations, retention, crash-safe reads."
+2026-12-17T07:44:20.46202Z,ryuk-analysis,0.1.0,0,0,https://github.com/bethropolis/ryuk,ryuk historical calculations over persisted observations.
+2026-12-17T07:44:30.843547Z,shadowbook-tui,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,Shadowbook's terminal scope: scrub through a recorded paper-trading session
+2026-12-17T07:45:17.191182Z,ryuk-runtime,0.1.0,0,0,https://github.com/bethropolis/ryuk,"ryuk session lifecycle: kernel-multiplexed sampling, bounded ingest, lifecycle events."
+2026-12-17T07:45:31.370952Z,crawlora-stubhub,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-stubhub,"Async Rust client for Crawlora's hosted StubHub API. Access ticketed event search, category browse, trending events, and venue and performer schedules. Requires a Crawlora API key."
+2026-12-17T07:46:14.527612Z,ryuk-tui,0.1.0,0,0,https://github.com/bethropolis/ryuk,ryuk's optional interactive ledger view: stored history plus live sessions.
+2026-12-17T07:48:37.197011Z,simbiguity-physics-view,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,Turns simbiguity-physics state into a simbiguity-render Scene.
+2026-12-17T07:49:27.692062Z,tolmach-venue-lmax,0.1.0,0,0,https://github.com/gecube/tolmach,LMAX Global FIX venue plugin for tolmach
+2026-12-17T07:49:58.077765Z,bald-macho-lib,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T07:51:12.431212Z,arch_storage,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Temporary storage and checksummed records for BotArch.
+2026-12-17T07:51:56.360312Z,reforge-gst-colorimetry,0.1.0,0,0,,"Parse and format GStreamer video colorimetry strings and map them to and from ISO color codes used in MP4, without native dependencies."
+2026-12-17T07:52:48.097619Z,ryuk-profiler,0.1.0,0,0,https://github.com/bethropolis/ryuk,"ryuk binary: usage-rs CLI derives, settings, subcommand dispatch."
+2026-12-17T07:53:39.362104Z,plexus-audit,0.1.0-rc.1,0,0,,Durable receipts for calls to versioned Plexus services
+2026-12-17T07:54:07.439066Z,media-library-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/media-library-for-rust-laravel,"Media library for Laravel Rust: media buckets on any model, global media, image variants, placeholders, multi-disk storage with deduplication, drafts, direct uploads and guarded remote URLs."
+2026-12-17T07:54:08.58242Z,rightloop,0.0.0,0,0,https://github.com/singh-pk/rightloop,An open-source core for AI apps that act on outside data.
+2026-12-17T07:54:46.69487Z,shadowbook-mcp,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,Model Context Protocol server that lets an LLM agent paper-trade on Shadowbook
+2026-12-17T07:58:46.318702Z,simbiguity-plot,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,Time-series charts and 2D plotting compiled to simbiguity-render draw commands.
+2026-12-17T07:59:13.017226Z,plexus-flags,0.1.0-rc.1,0,0,,Feature gates scoped to callers and sessions on a Plexus host
+2026-12-17T07:59:58.043631Z,bald-pe-incr-weak-state,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T08:00:13.829834Z,tolmach,0.1.0,0,0,https://github.com/gecube/tolmach,"FIX connectivity for trading platforms: codec, sans-IO sessions, venue plugins, runtime"
+2026-12-17T08:00:58.495347Z,arch_syntax,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Serializable Rust syntax and conditional compilation data types for BotArch.
+2026-12-17T08:04:22.409858Z,enums-for-rust-laravel-macros,0.1.0,0,0,https://github.com/roundly-consulting/enums-for-rust-laravel,"The `#[derive(Helpers)]` macro for enums-for-rust-laravel. Use that crate, not this one."
+2026-12-17T08:05:01.780943Z,reforge-pulse-channelmap,0.1.0,0,0,,"Parse, format and generate PulseAudio channel maps with ordered speaker positions, layout names and mixer capabilities in pure Rust."
+2026-12-17T08:05:11.883116Z,shadowbook,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,"Local paper exchange that mirrors Hyperliquid mainnet live: real SDKs, fake money, MCP server for LLM agents"
+2026-12-17T08:08:36.311159Z,re-like-python,0.1.0,0,0,https://github.com/RiasJ1Dar/re-like-python,"Regular expressions that match like Python's re module: same syntax, same groups, same \d \w \s, no exponential blowup, no dependencies"
+2026-12-17T08:08:58.332059Z,simbiguity-reference,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Zero-dependency, no_std perceptual image comparison (FLIP), CPU live shading, and path-traced reference rendering for simbiguity."
+2026-12-17T08:09:13.267346Z,plexus-quota,0.1.0-rc.1,0,0,,Track allowances across versions of a service on a Plexus host
+2026-12-17T08:09:58.084695Z,bald-pe-relink-artifact,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T08:10:02.003017Z,cloak-reqwest,0.1.0,0,0,https://github.com/super-msv/cloak-rs,A reqwest client that sends each new connection through a VPN tunnel picked by a pluggable strategy
+2026-12-17T08:10:05.172987Z,cloak-curl,0.1.0,0,0,https://github.com/super-msv/cloak-rs,"curl, but every connection goes out through a rotating VPN tunnel"
+2026-12-17T08:10:06.803585Z,cloak-tunnel,0.1.0,0,0,https://github.com/super-msv/cloak-rs,Run any program with all its connections going through rotating VPN tunnels; also a SOCKS5 proxy and an SSH ProxyCommand
+2026-12-17T08:10:56.775368Z,arch_middle,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,"Core analysis data types, query declarations and session context for BotArch."
+2026-12-17T08:11:02.828196Z,tolmach-coord-k8s,0.1.0,0,0,https://github.com/gecube/tolmach,Kubernetes Lease coordinator for tolmach replicas
+2026-12-17T08:12:24.660244Z,geas-gpu,0.1.0,0,0,https://github.com/armature-ai-labs/geas,"Geas Apple GPU physics: MuJoCo-compatible rigid-body stages as generated Metal kernels, one SIMD group per world"
+2026-12-17T08:12:25.442268Z,http-resume-headers,0.1.0,0,0,https://github.com/RiasJ1Dar/http-resume-headers,"Zero-dependency parsers for the HTTP headers a resumable download depends on: Content-Disposition (RFC 6266/5987), Content-Range, ETag/If-Range, Accept-Ranges"
+2026-12-17T08:12:34.28292Z,win-safe-filename,0.1.0,0,0,https://github.com/RiasJ1Dar/win-safe-filename,"Turn untrusted names into file names Windows accepts (reserved device names, forbidden characters, trailing dots, length) on any OS, plus long-path and unique-path helpers"
+2026-12-17T08:12:43.019348Z,mark-of-the-web,0.1.0,0,0,https://github.com/RiasJ1Dar/mark-of-the-web,"Read and write the Windows Mark-of-the-Web (Zone.Identifier alternate data stream: ZoneId, ReferrerUrl, HostUrl); the format parser works on every OS"
+2026-12-17T08:13:00.192232Z,evil-http-server,0.1.0,0,0,https://github.com/RiasJ1Dar/evil-http-server,"A deliberately misbehaving HTTP/1.1 server for testing download clients: ignores Range, drops connections mid-body, changes ETag, lies in Content-Length, gzip, throttling, redirects, auth, nasty Cont…"
+2026-12-17T08:14:24.874761Z,simd-bridge,0.1.0-alpha.1,0,0,https://github.com/simd-bridge/simd-bridge,A portable and ergonomic SIMD acceleration library for Rust.
+2026-12-17T08:15:11.336068Z,enums-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/enums-for-rust-laravel,"Label, option, lookup and presentation helpers for Rust enums in Laravel Rust apps, with labels translated in en and sk."
+2026-12-17T08:18:05.444905Z,simbiguity-thermal,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic heat engine: objects and rooms as thermal masses joined by conduction, convection and radiation, the thermal twin of an RC circuit."
+2026-12-17T08:18:18.797795Z,panier,0.1.1,0,0,https://github.com/zunda-inc/panier,An outbound HTTP/HTTPS proxy server that filters and validates requests to external URLs.
+2026-12-17T08:18:21.433132Z,reforge-pulse-proplist,0.1.0,0,0,,"Parse, merge and format PulseAudio property lists for PULSE_PROP and PULSE_PROP_OVERRIDE, preserving binary values and insertion order."
+2026-12-17T08:19:12.7533Z,plexus-routing,0.1.0-rc.1,0,0,,Select the service version that handles a Plexus call
+2026-12-17T08:19:58.015418Z,bald-elf-driver,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T08:20:54.66282Z,fsrescue,0.1.0,0,0,https://github.com/RiasJ1Dar/fsrescue,"Read-only FAT12/16/32, exFAT and NTFS parsing for data recovery: tolerates unreadable sectors, lists and recovers deleted files, resolves NTFS runlists and LZNT1 compression"
+2026-12-17T08:21:07.460757Z,arch_incremental,0.0.1,0,0,https://gitcode.com/xuanwu/bot-arch,Change detection and validation of cached analysis results for BotArch.
