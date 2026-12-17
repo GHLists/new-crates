@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T18:22:42.635119Z,pqc-pki,0.2.0,0,0,https://github.com/0x307/pqc-pki,"Post-quantum X.509v3 and PKCS#8 private PKI provisioning (RFC 9881 ML-DSA-65 & RFC 9909 SLH-DSA-SHAKE-192s / SLH-DSA-SHA2-192s) for OpenSSL 4, Go 1.27, and Rustls"
+2026-12-17T18:25:05.782387Z,kira-intervals,0.1.0,0,0,https://github.com/ARyaskov/kira-intervals,"Genomic interval arithmetic, queries, and persistent indexes"
+2026-12-17T18:25:28.382421Z,rupirate-query-builder,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Allow-listed filter, sort, include, and fields query parameters turned into model queries, for Laravel Rust."
+2026-12-17T18:27:14.268434Z,wasserstein,0.1.5,0,0,https://github.com/nishaq503/wasserstein,This crate provides an implementation of the Wasserstein Distance metric on multi-dimensional probability distributions.
+2026-12-17T18:27:19.981838Z,sparklemotion,0.1.1,0,0,https://github.com/greysquirr3l/sparklemotion,Render desktop UI with GPUI from an html! macro or from standards-based HTML and CSS documents.
+2026-12-17T18:27:25.531046Z,wasserstein-ffi,0.1.1,0,0,https://github.com/nishaq503/wasserstein,"C ABI bindings for the wasserstein core crate, for Julia, R, MATLAB, WASM, and C/C++ consumers."
+2026-12-17T18:27:38.756694Z,hasard-flame,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-flame,"Async no_std driver for LM393 IR flame sensor modules (digital and analog outputs), for RISC-V (Hasard) or Embassy on ARM."
+2026-12-17T18:29:27.043718Z,reforge-dpkg-statoverride,0.1.0,0,0,,Read Debian dpkg statoverride files offline and look up ownership and octal permission overrides by path.
+2026-12-17T18:31:20.035224Z,cGit,0.0.6,0,0,https://github.com/arklnd/cGit,"A terminal Git client in the spirit of GitHub Desktop and Sourcetree, built with Ratatui"
+2026-12-17T18:35:01.512608Z,env-vault,0.1.1,0,0,https://github.com/eprislac/env-vault,"A local, encrypted secrets manager for macOS"
+2026-12-17T18:36:25.565198Z,sqlws-macros,0.10.0,0,0,https://github.com/iankressin/sql-verifier,Compile-time table and column keys from a sqlws schema.toml.
+2026-12-17T18:37:33.916103Z,cx-erase-derive,0.1.0,0,0,https://github.com/cxhq/crypto,Derive Erase for structs and enums with cx-erase.
+2026-12-17T18:37:34.196992Z,authr_core,0.1.0,0,0,https://github.com/joatloa/authr,Core infrastructure and plugin APIs for Authr.
+2026-12-17T18:37:34.586214Z,rupirate-sluggable,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Unique URL slugs generated from model fields on save, for Laravel Rust."
+2026-12-17T18:37:42.791208Z,authr_oauth,0.1.0,0,0,https://github.com/joatloa/authr,OAuth 2.0 and OpenID Connect clients and provider abstractions for Authr.
+2026-12-17T18:38:06.271309Z,cx-erase,0.1.0,0,0,https://github.com/cxhq/crypto,Explicit and drop-based erasure of secrets in no_std Rust.
+2026-12-17T18:39:43.000367Z,sqlws-rs,0.10.0,0,0,https://github.com/iankressin/sql-verifier,Verify PostgreSQL queries and Rust query builders against bounded SQL laws.
+2026-12-17T18:39:50.236459Z,pqc-stark,0.1.0,0,0,https://github.com/0x307/pqc-stark,Plonky3 STARK authorization proofs and ML-KEM sealed records (research candidate)
+2026-12-17T18:40:33.907461Z,hostlister,0.2.0,0,0,https://github.com/TheLustreCollective/hostlister,"Parses a hostlist expression such as node[1-10] into host names, and folds host names back into an expression"
+2026-12-17T18:45:05.705252Z,qriskit,0.1.0,0,0,https://github.com/hasandotprayoga/qriskit,"Parse, validate, edit and render QRIS (Indonesian EMV merchant-presented QR) payloads. Zero-copy parser, EMVCo MPM v1.1 checks plus QRIS conventions, static to dynamic with amount and fees."
+2026-12-17T18:45:40.563358Z,pqc-tls,0.2.0,0,0,https://github.com/0x307/pqc-tls,"Strict post-quantum / hybrid TLS 1.3 mTLS client runtime (rustls + aws-lc-rs, X25519MLKEM768 + ML-DSA-65), atomic client-cert hot-reloading, and key-permission policy guards for NATS & service meshes"
+2026-12-17T18:45:40.785999Z,org-lint,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Org-mode lint rule engine with byte spans, severities, diagnostics, and quick fixes."
+2026-12-17T18:45:44.963668Z,org-exec,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Org-mode literate execution, #+RESULTS splicing, and deterministic noweb tangling."
+2026-12-17T18:45:48.94907Z,org-serve,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Local HTTP server, file watcher, RFC 5545 calendar feeds, and HTML preview for Org-mode workspaces."
+2026-12-17T18:46:45.650359Z,trousseau,0.1.0,0,0,https://github.com/vnyb/trousseau,"Encrypts secrets before an application stores them, with key rotation and bound contexts"
+2026-12-17T18:47:04.631367Z,psanim,0.3.0,0,0,https://github.com/PSCatLabs/psanim,"Programmable animation in PostScript: an engine that renders any moment of a PostScript movie, on the PSCat interpreter"
+2026-12-17T18:47:06.585844Z,psanim-cli,0.3.0,0,0,https://github.com/PSCatLabs/psanim,"The psanim command-line tool: preview, check and render PostScript animations"
+2026-12-17T18:47:12.4866Z,tempora,0.1.0,0,0,https://github.com/mskvarc/tempora,ISO 8601 and XSD duration types with exact decimal components
+2026-12-17T18:49:10.550876Z,rupirate-smtp,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"SMTP mail transport for Laravel Rust: STARTTLS and implicit TLS, AUTH PLAIN/LOGIN/CRAM-MD5/XOAUTH2, connection reuse, through the framework mail driver extension point."
+2026-12-17T18:49:44.256204Z,org-lsp,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,Synchronous JSON-RPC 2.0 Language Server Protocol server for Org-mode.
+2026-12-17T18:52:35.727427Z,authr_plugins,0.1.0,0,0,https://github.com/joatloa/authr,"Authentication plugin for Authr: email/password, social sign-in, sessions and account management on MySQL, PostgreSQL or SQLite."
+2026-12-17T18:53:27.469503Z,authr,0.1.0,0,0,https://github.com/joatloa/authr,"Plugin-based authentication for Rust: email/password, OAuth 2.0 / OpenID Connect, sessions and account management on top of Uniroute and SQLx."
+2026-12-17T18:54:38.487436Z,erand-sentinel,0.2.0,0,0,https://github.com/0x307/erand-sentinel,"Pure post-quantum NATS edge tunnel terminator: FIPS 203 ML-KEM-768 + NIST SP 800-227 KMAC256 + ChaCha20-Poly1305 transport, dual ML-DSA-65 + SLH-DSA-SHAKE-192f signed VFS3 forward-secret offers, vsa2…"
+2026-12-17T18:57:43.130715Z,scratee-core,0.1.0,0,0,https://github.com/scrapydev20/scratee,"Deterministic, zero-AI technical term extraction (CVE and standard IDs, error codes, symbols, identifiers, acronyms) with exact UTF-8 byte spans."
+2026-12-17T18:57:59.19354Z,scratee-log,0.1.0,0,0,https://github.com/scrapydev20/scratee,"CI/CD and platform log adapter for scratee-core: strips ANSI codes, timestamps and IDs, unwraps NDJSON, and extracts ranked error codes with line numbers."
+2026-12-17T18:58:28.55768Z,scratee-pdf,0.1.0,0,0,https://github.com/scrapydev20/scratee,"PDF adapter for scratee-core: page-scoped technical term extraction from PDF text layers, with a pure-Rust parser."
+2026-12-17T18:58:58.115323Z,scratee,0.1.0,0,0,https://github.com/scrapydev20/scratee,"Deterministic CLI for technical term extraction from CI build logs, Markdown and PDF files, with exact UTF-8 byte spans and JSON output."
+2026-12-17T18:59:41.047486Z,rupirate-socialite-providers,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Extra social-login drivers for Laravel Rust (Discord, GitLab, LinkedIn, Spotify, Twitch, Bitbucket), feature-gated, through the framework Driver trait. A port of SocialiteProviders."
+2026-12-17T18:59:53.062895Z,scratee-mcp,0.1.0,0,0,https://github.com/scrapydev20/scratee,Local Model Context Protocol (stdio) server that gives AI coding agents scratee's deterministic technical term extraction.
+2026-12-17T19:01:25.830221Z,servo-agent-plugin-sandbox,0.3.0,0,0,https://github.com/brandonburrus/servo,Host-process sandbox executors
+2026-12-17T19:01:56.170112Z,reproit-record,0.1.0,0,0,https://github.com/ReproIt/reproit-cli,"Repro It capture schema, call keys, answers, control messages, and validation."
+2026-12-17T19:02:19.511373Z,reproit-capsule,0.1.0,0,0,https://github.com/ReproIt/reproit-cli,"Repro It record-time redaction, RPIT1 sealing, and capture metadata, shared by the engine and the wasm32 edge recorder."
+2026-12-17T19:02:41.667036Z,reproit,0.1.0,0,0,https://github.com/ReproIt/reproit-cli,"Repro It shim for Rust: tower layer, op context, clock, random, and UUID helpers, plus in-process edge capture for Cloudflare Workers."
+2026-12-17T19:03:21.496446Z,witan-trust,0.1.0,0,0,https://github.com/0x307/witan-trust,Dual-signed post-quantum roster and peer admission over erand-nats ACLs and pqc-certs rosters
+2026-12-17T19:05:46.270857Z,mc68xx-bus,0.1.0,0,0,https://github.com/oxide68/mc68xx-bus,"Configurable 64 KiB memory map, ROM banking, and MMIO bus for Motorola 68xx emulators"
+2026-12-17T19:06:59.602973Z,diego-cli,0.6.0,0,0,https://github.com/JangMan-J/Diego,"Fast static recovery, call-graph/xref/vtable analysis, release diffing, and targeted headless Ghidra decompilation for stripped Go, Rust, and C++ binaries"
+2026-12-17T19:07:37.887629Z,erand-stream,0.1.0,0,0,https://github.com/0x307/erand-stream,Bounded verified-chunk archive and sync over post-quantum mutual TLS
+2026-12-17T19:10:07.473605Z,rupirate-sortable,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Ordered models for Laravel Rust: an order column, move up/down/to position, scoped ordering, and a reorder API."
+2026-12-17T19:10:27.251908Z,breaktest-db,0.2.0,0,0,https://github.com/Breaking-IT/breaktest-db,Embedded and standalone storage for performance tests and monitoring
+2026-12-17T19:13:20.034078Z,typed-ask,0.1.0,0,0,https://github.com/Trusted-Autonomy/typed-ask,"A narrow, bounded-question decision primitive: ask(question, context, schema) -> {result, confidence}, with pluggable backends. Synchronous, minimal dependencies, optional local-model backend."
+2026-12-17T19:17:34.222762Z,org-rs,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Command-line Org-mode toolchain: formatting, linting, agendas, clocking, capture, export, serving, and LSP."
+2026-12-17T19:19:36.553255Z,xpath,0.1.0,0,0,https://github.com/softwarity/xpath,"A complete, spec-conformant XPath 1.0 evaluator over roxmltree"
+2026-12-17T19:20:32.895366Z,rupirate-tags,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Typed, ordered tags for any model in Laravel Rust: attach, detach, sync, and query by tag."
