@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T10:18:54.330989Z,reforge-alsa-db,0.1.0,0,0,,"Convert ALSA mixer steps to and from hundredths of a decibel using saved TLV data, including mute, segmented ranges and directional rounding."
+2026-12-17T10:19:00.847449Z,jwt-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/jwt-for-rust-laravel,"RS256 user tokens, HS256 service tokens, request guards, a jti denylist and a recording fake for Laravel Rust, wire-compatible with jwt-for-laravel."
+2026-12-17T10:19:15.20519Z,plexus-ui,0.1.0-rc.1,0,0,,"The service of Plexus UI 2: page elements kept by hash, compiled in process, and every open page told what to show"
+2026-12-17T10:20:16.786638Z,zidren,0.3.0,0,0,https://github.com/zidren-lab/zidren,Full-stack Rust web framework with single-file components and live reload
+2026-12-17T10:20:43.075077Z,supersocket-kcp,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,Reliable KCP streams over UDP for supersocket-rs.
+2026-12-17T10:22:32.38088Z,zigbee2mqtt-rs-znp,0.4.3,0,0,https://github.com/founek2/zigbee2mqtt-rs,"Texas Instruments Z-Stack ZNP (Monitor and Test API) frames and an async client, Z-Stack 3.x (zigbee2mqtt-rs fork of zigbee-znp)"
+2026-12-17T10:24:45.267762Z,tmux-batch,0.1.0,0,0,https://github.com/elfenomenokim/tmux-batch,A command-line tool and library that runs several tmux commands in one tmux exec and returns each command's result
+2026-12-17T10:25:06.505535Z,ruse-static-build,0.2.2,0,0,https://github.com/specta-rs/ruse,Build-script helper for embedding Ruse static assets
+2026-12-17T10:26:03.755837Z,ruse-static,0.2.2,0,0,https://github.com/specta-rs/ruse,Static asset serving for Ruse
+2026-12-17T10:27:55.208322Z,pamm_lib,1.0.0,0,0,https://github.com/Perondas/pamm,"The core library of pamm, an Arma 3 mod manager."
+2026-12-17T10:28:04.508194Z,gitlab-groups,0.1.0,0,0,https://github.com/benjilegnard/gg,CLI/TUI to manage a local checkout of GitLab group trees
+2026-12-17T10:29:15.927209Z,plexus-web,0.1.0-rc.1,0,0,,"A browser's way in to a Plexus service, wired: the gate, sessions, the credential kinds named, the sign-in page and the pages shell from one builder. The only package that names more than one of them."
+2026-12-17T10:29:22.574269Z,reforge-alsa-chmap,0.1.0,0,0,,Parse ALSA PCM channel maps into ordered speaker positions and format them with phase inversion and driver-specific channel IDs.
+2026-12-17T10:30:06.577003Z,attributes-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/attributes-for-rust-laravel,"Typed key/value attributes on any Laravel Rust model: definitions, validation, uniqueness, encryption, query filters and history."
+2026-12-17T10:30:12.774529Z,teeware-nvidia-verifier,0.2.1,0,0,https://github.com/ferranbt/teeware,Verification of the attestation evidence of an NVIDIA GPU against NVIDIA's certificates and reference manifests
+2026-12-17T10:30:26.778892Z,ala-shared,0.3.1,0,0,https://tangled.org/beeauvin.com/ala,"What à la's crates share: names, bit sets and counters. Not for programs: use ala."
+2026-12-17T10:30:36.921046Z,ala-task-shape,0.3.1,0,0,https://tangled.org/beeauvin.com/ala,"A task of à la's as plain data, and the check that it is one. Not for programs: use ala."
+2026-12-17T10:30:46.325119Z,teeware-nvidia-client,0.2.1,0,0,https://github.com/ferranbt/teeware,Client for NVIDIA's attestation services: the reference values and the revocation status GPU attestations are verified against
+2026-12-17T10:30:46.705919Z,supersocket-quic,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,Multiplexed QUIC streams over UDP for supersocket-rs.
+2026-12-17T10:30:54.263627Z,teeware-nvml,0.2.1,0,0,https://github.com/ferranbt/teeware,"Evidence of an NVIDIA GPU, taken through the driver's management library"
+2026-12-17T10:30:57.86403Z,teeware-sev-snp,0.2.1,0,0,https://github.com/ferranbt/teeware,Verification of AMD SEV-SNP attestation reports against AMD's certificates
+2026-12-17T10:31:04.900574Z,teeware-kds-client,0.2.1,0,0,https://github.com/ferranbt/teeware,Client for AMD's Key Distribution Service: the certificates SEV-SNP reports are verified with
+2026-12-17T10:31:19.365627Z,bald-lto-libcalls,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T10:31:30.530577Z,cap-potentia-core,0.1.0,0,0,https://github.com/F000NKKK/cap-potentia,Portable capability contracts
+2026-12-17T10:31:30.816079Z,e-frontend,0.2.0,0,0,https://github.com/gloridifice/e,Shared semantic highlighting and keyboard bindings for e frontends
+2026-12-17T10:31:42.805186Z,cap-potentia,0.1.0,0,0,https://github.com/F000NKKK/cap-potentia,Portable capability contracts for Rust
+2026-12-17T10:33:53.773704Z,ikarita-jsonc,0.1.0-alpha.5,0,0,https://github.com/ikarita-dev/ikarita,"The parser of JSON and JSONC of the readers: comments, a trailing comma, the line of each key, and no recursion."
+2026-12-17T10:33:56.795409Z,ikarita-reader-js,0.1.0-alpha.5,0,0,https://github.com/ikarita-dev/ikarita,"The TypeScript and JavaScript reader: the Apps, their folders and files, and the imports of a repository."
+2026-12-17T10:35:18.979063Z,teeware-attested-tls,0.2.1,0,0,https://github.com/ferranbt/teeware,"TLS whose certificate carries the evidence of the TEE that holds its key, checked in the handshake"
+2026-12-17T10:35:20.617937Z,xur-types,0.1.16,0,0,https://github.com/pigeonhands/xur,"Static type inference for the Xur language, shared by the language server and type checker"
+2026-12-17T10:35:30.469465Z,xur-lsp,0.1.16,0,0,https://github.com/pigeonhands/xur,Language server for the Xur language
+2026-12-17T10:38:48.276722Z,unfocus,0.0.0,0,0,https://github.com/abhiksark/unfocus,"Placeholder for Unfocus, a local-first break and reflection app. The app is published here from its next stable release."
+2026-12-17T10:40:03.065699Z,bald-macho-parent-umbrella,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T10:40:18.329117Z,bald-wasm-reloc-decode,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-17T10:40:42.355701Z,supersocket-udp,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,"UDP for supersocket-rs: datagrams become sessions, keyed by their sender."
+2026-12-17T10:40:56.1098Z,itocore,0.1.0,0,0,https://github.com/denfren/ito,"Shared vocabulary of the ito format crates (hclito, jsonito, tomlito, yamlito): paths, typed keys, error building blocks, comment slots, edit fragments and the edit commit check"
+2026-12-17T10:40:59.048763Z,reviews-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/reviews-for-rust-laravel,"Ratings and reviews for Laravel Rust models: moderation, owner responses, helpful votes, cached aggregates and photos."
+2026-12-17T10:41:00.332008Z,dotenvito,0.1.0,0,0,https://github.com/denfren/ito,"A dotenv parser with an explicit dialect, a lossless editor and an opt-in variable resolver"
+2026-12-17T10:41:07.137785Z,hclito,0.1.0,0,0,https://github.com/denfren/ito,"HCL (native syntax) parser, value model and lossless concrete-syntax-tree editor"
+2026-12-17T10:41:11.513425Z,jsonito,0.1.0,0,0,https://github.com/denfren/ito,"JSON parser and lossless concrete-syntax-tree editor: byte-for-byte round-trip, comments kept, edits that always leave valid JSON."
+2026-12-17T10:41:16.340534Z,tomlito,0.1.0,0,0,https://github.com/denfren/ito,"A TOML 1.1 parser, value model and lossless editor that keeps comments and formatting"
+2026-12-17T10:41:21.198824Z,reforge-ipp-datetime,0.1.0,0,0,,"Convert 11-byte IPP printer timestamps to Unix seconds and back in UTC, preserving original offsets and tenths when decoding."
+2026-12-17T10:45:39.253433Z,yamlito,0.1.0,0,0,https://github.com/denfren/ito,"A YAML 1.2 parser, value model and lossless editor that keeps comments and formatting"
+2026-12-17T10:50:43.409801Z,supersocket-websocket,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,WebSocket (RFC 6455) server and client for supersocket-rs.
+2026-12-17T10:51:24.633151Z,teeware-attested-tls-proxy,0.2.1,0,0,https://github.com/ferranbt/teeware,"A tunnel to a TEE: any client on one side, any server on the other, attested TLS between"
+2026-12-17T10:51:36.301522Z,connections-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/connections-for-rust-laravel,"Connections between Laravel Rust models: permissions with wildcards, invitations, blocking, expiry, soft deletes and a per-request permission cache."
+2026-12-17T10:53:59.342329Z,reforge-flac-cuesheet,0.1.0,0,0,,Check embedded FLAC cue sheets against libFLAC rules for general audio or CD-DA and locate the first violation by byte offset.
+2026-12-17T10:55:11.09628Z,unicorns-ui,0.6.1,0,0,https://github.com/Ajustor/unicorns-ui,"The look shared by the Unicorns apps: palette, egui style, title bar, tabs, widgets"
+2026-12-17T10:56:01.777239Z,teeware-measure,0.2.1,0,0,https://github.com/ferranbt/teeware,"The measurements of a boot: replays a firmware event log into PCR and RTMR values, and predicts what a firmware will measure"
+2026-12-17T11:00:45.131979Z,supersocket,0.1.0-preview.1,0,0,https://github.com/interface95/supersocket-rs,"A socket server framework for Rust with pipeline filters, sessions, commands and middleware, inspired by SuperSocket."
+2026-12-17T11:02:17.205043Z,approvals-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/approvals-for-rust-laravel,"Approvals for Laravel Rust models: multi-approver rounds, staged pipelines, quorum and weighted rules, delegation and single-use confirmations."
+2026-12-17T11:03:13.390735Z,lyric-captions,1.0.0,0,0,,Line-level LRC parser with millisecond correction and binary-search playback lookup
+2026-12-17T11:05:15.318055Z,tenon-lang,0.1.0,0,0,https://github.com/tenon-pl/tenon,"Tenon, a general-purpose functional language: its reader, type checker, interpreter and the API through which libraries register; its standard library is tenon-std"
+2026-12-17T11:05:18.815607Z,tenon-std,0.1.0,0,0,https://github.com/tenon-pl/tenon,"The standard library of the Tenon language, and the tenon command that runs programs with it"
+2026-12-17T11:05:21.892335Z,tenon-rust,0.1.0,0,0,https://github.com/tenon-pl/tenon,"Compiles checked Tenon programs to Rust source, for build scripts and the tenonc command"
+2026-12-17T11:05:24.848502Z,tenon-py,0.1.0,0,0,https://github.com/tenon-pl/tenon,"Python bindings of the Tenon language (pyo3), for the module tenon and hosts' own modules"
+2026-12-17T11:05:42.836017Z,ito,0.9.0,0,0,https://github.com/denfren/ito,A Lua script runner with a small standard library for inspecting and generating config files
+2026-12-17T11:05:47.201099Z,laravel-rust-waha-sdk,0.1.0,0,0,https://github.com/chengkangzai/laravel-rust-waha-sdk,WAHA (WhatsApp HTTP API) for Laravel Rust: a typed client for every WAHA endpoint and a WhatsApp notification channel.
+2026-12-17T11:06:05.800083Z,reforge-tiff-ycbcr,0.1.0,0,0,,"Convert 8-bit TIFF YCbCr pixels to RGB with libtiff rounding, custom luma coefficients and per-channel black and white levels."
+2026-12-17T11:06:36.612325Z,emu198x-gtk-window,0.61.0,0,0,https://github.com/emu198x/platform,The GTK4 window process the Linux machine binaries open their window in
+2026-12-17T11:09:29.316504Z,rsandbox-sys,0.1.1,0,0,https://github.com/rsh1k/rSandBox,"Raw Linux system calls for rSandBox, one per function, with the table of their numbers from the kernel's own"
+2026-12-17T11:09:45.893933Z,rsandbox,0.1.1,0,0,https://github.com/rsh1k/rSandBox,"Cells for Linux: a program or an AI-agent tool call run natively, holding only what was granted"
+2026-12-17T11:12:27.998376Z,kinegraph,0.0.1,0,0,https://github.com/multistable/kinegraph,"Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; nothing is released yet."
+2026-12-17T11:12:29.773557Z,kinegraph-cli,0.0.1,0,0,https://github.com/multistable/kinegraph,"Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; nothing is released yet."
+2026-12-17T11:12:31.489887Z,kinegraph-sdk,0.0.1,0,0,https://github.com/multistable/kinegraph,"Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; nothing is released yet."
+2026-12-17T11:12:55.057065Z,alerts-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/alerts-for-rust-laravel,"Health checks, alerts with flap gates and escalation, silences and a health endpoint for Laravel Rust."
+2026-12-17T11:13:44.813689Z,teeware-tss-client-azure,0.2.1,0,0,https://github.com/ferranbt/teeware,Azure's vTPM for tss-client: its attestation key and certificate
+2026-12-17T11:16:17.459262Z,switch2,0.1.0,0,0,https://github.com/switch-to/switch,Switch Claude Code between API providers; keys stay vault-encrypted
+2026-12-17T11:16:53.432236Z,nrgize,0.4.0,0,0,https://github.com/inou/nrgize-rs,"Energize — a Rhai-scripted deployment toolkit: SSH orchestration, directory releases and optional health-gated container rollouts"
