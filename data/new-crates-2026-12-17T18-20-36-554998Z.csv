@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T17:21:06.35226Z,tensorun-datasets,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun datasets: build training data from files, git and the Hugging Face hub (chat templates, tokenizers, Parquet, near-duplicates, secret scan)"
+2026-12-17T17:23:43.138566Z,rupirate-nestedset,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Nested-set trees for Laravel Rust models: ancestors, descendants, and siblings by range query, transactional moves, and integrity check and repair. A port of kalnoy/nestedset."
+2026-12-17T17:27:39.880234Z,embedded-lie-fixed,0.1.0,0,0,https://github.com/jorgeandrecastro/embedded-lie-fixed,"SO(2)/SE(2)/SO(3)/SE(3) rigid-body transforms in Q16.16 fixed-point for no_std robots and drones, no FPU needed"
+2026-12-17T17:28:14.45363Z,reforge-sysctl-key,0.1.0,0,0,,Normalize systemd sysctl.d keys and match component prefixes while preserving dots in interface names.
+2026-12-17T17:29:03.645136Z,lyxvo-ai-uuid,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"UUIDs for Lyxvo.ai: parsing, formatting, random v4 and time-ordered v7 (RFC 9562)"
+2026-12-17T17:29:24.553119Z,rustx-blitz-paint,0.3.0-beta.7,0,0,https://github.com/AZTRA2022/rustx,Paint a Blitz Document using anyrender (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T17:30:16.480265Z,hr-runtime,0.1.0,0,0,https://github.com/domenukk/hr-lang,Native runtime library and C-ABI support functions for compiled HR-Lang binaries
+2026-12-17T17:30:20.10387Z,libhr_common,0.1.0,0,0,https://github.com/domenukk/hr-lang,"Shared no_std system call, IPC, and capability definitions for HR-OS kernel and userspace"
+2026-12-17T17:30:49.270436Z,saklasak,0.3.1,0,0,https://github.com/yusufaktepe/saklasak,Clipboard history manager for X11 and Wayland with a SQLite-backed daemon
+2026-12-17T17:30:56.720781Z,hr-lang,0.1.0,0,0,https://github.com/domenukk/hr-lang,"HR-Lang (""Human Rust"") — a statically-typed, borrow-checked systems programming language for the agentic era with legible syntax and native speed"
+2026-12-17T17:31:28.200353Z,hr-embed,0.1.0,0,0,https://github.com/domenukk/hr-lang,"Embed HR-Lang in Rust applications with a typed value bridge, execution engine, and host FFI"
+2026-12-17T17:31:53.159881Z,tensorun-accel,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun hardware decisions: hints and estimates, placement, precision, memory guard verdicts, out-of-memory policy, loss scale"
+2026-12-17T17:32:04.590638Z,hr-macros,0.1.0,0,0,https://github.com/domenukk/hr-lang,Compile-time validated procedural macros for embedding HR-Lang code in Rust
+2026-12-17T17:32:13.834307Z,rustx-blitz-shell,0.3.0-beta.7,0,0,https://github.com/AZTRA2022/rustx,Blitz application shell (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T17:32:26.32333Z,deidb-core,0.1.0,0,0,https://git.marvideo.fr/IdeeDeMerde/deidb,"Core storage, types, encoding, and engine primitives for DeiDB"
+2026-12-17T17:32:29.285142Z,deidb-derive,0.1.0,0,0,https://git.marvideo.fr/IdeeDeMerde/deidb,Derive macros for DeiDB
+2026-12-17T17:32:34.898998Z,deidb,0.1.0,0,0,https://git.marvideo.fr/IdeeDeMerde/deidb,DeiDB SDK
+2026-12-17T17:32:42.31427Z,deidb-cli,0.1.0,0,0,https://git.marvideo.fr/IdeeDeMerde/deidb,CLI and REPL for DeiDB
+2026-12-17T17:34:08.974149Z,rupirate-newsletter,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Mailing-list management for Laravel Rust: Mailchimp, MailerLite, Brevo, and Mailcoach as feature-gated drivers of one package, with subscribe, double opt-in, tags, and unsubscribe behind one API. Fai…"
+2026-12-17T17:34:15.381319Z,pdvim,0.2.32,0,0,https://github.com/djmbritt/pdvim,"A minimal, keyboard-driven PDF reader"
+2026-12-17T17:38:14.064288Z,lyxvo-ai-log,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"Structured logging for Lyxvo.ai: levels, per-target filters, text and JSON lines"
+2026-12-17T17:41:03.472369Z,slopio-ws,0.1.0,0,0,https://github.com/slopio/slopio-ws,"WebSocket (RFC 6455) for the slopio io_uring runtime, over plain TCP or kernel TLS (kTLS)"
+2026-12-17T17:41:13.39534Z,rupirate-passkeys,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Passkeys (WebAuthn) for Laravel Rust: registration and passwordless authentication ceremonies, credential management, and clone detection, composing with the framework session guard. A port of larave…"
+2026-12-17T17:42:08.427341Z,reforge-systemd-exit,0.1.0,0,0,,"Look up systemd exit status names and classes by code, or parse a status name or number into a byte."
+2026-12-17T17:42:31.943601Z,tensorun-peft,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun adapters: LoRA adapter files in the Hugging Face PEFT format (config, name mapping, safetensors read and write)"
+2026-12-17T17:43:19.507331Z,tensorun-littlebit2,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Sub-1-bit LLM weights by latent factorization (LittleBit and LittleBit-2): bit budget, Dual-SVID and Joint-ITQ init, binary layer, packed TLB2 format, training maths. Clean-room from the papers"
+2026-12-17T17:44:27.151554Z,rusty_wires_pq,0.2.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,The post-quantum key agreement behind rusty_wires' pre-shared keys: ML-KEM-1024 beside P-384
+2026-12-17T17:46:43.949753Z,khl-235,0.1.0,0,0,,KHL latest scores CLI tool with YLE teletext 235 aesthetics
+2026-12-17T17:47:57.116994Z,html-snap,0.1.0,0,0,https://github.com/heroesofcode/html-snap,"Visual snapshot tests for HTML pages, on desktop and mobile"
+2026-12-17T17:49:37.207617Z,oxbulk-core,0.1.0,0,0,https://github.com/sirati/quinn-bulk,"Pure sans-IO adaptive bulk file transfer state machine, BBRv2-style loss-tolerant pacer, and pure-safe GF(2^8) reactive MDS codec"
+2026-12-17T17:49:38.15125Z,quinn-flaky,0.1.0,0,0,https://github.com/sirati/quinn-bulk,Adaptive packet-loss detection and redundant UDP/QUIC transmission for Quinn
+2026-12-17T17:49:40.437924Z,quinn-bulk,0.1.0,0,0,https://github.com/sirati/quinn-bulk,Standalone loss-resilient high-BDP bulk file transfer driver and BBRv2-style congestion controller for quinn
+2026-12-17T17:52:41.881441Z,rupirate-phone,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"libphonenumber-grade phone number parsing, validation, and formatting (E.164, national, international) with a validation rule and model cast helpers, for Laravel Rust. A port of propaganistas/laravel…"
+2026-12-17T17:53:30.095451Z,docxee,0.1.0,0,0,https://github.com/annexflow/docxee,"Lossless editing of DOCX files: change what the edit touches, keep every other byte"
+2026-12-17T17:53:45.284544Z,reforge-run-parts,0.1.0,0,0,,Preview Debian run-parts file selection and directory overrides from metadata without executing scripts.
+2026-12-17T17:57:24.414164Z,runtimeconditions-common-integrations,0.1.0,0,0,https://github.com/runtimeconditions/extensions,"The everyday services most workloads depend on: web APIs, email, databases and caches. A Condition says what the workload needs, so the platform knows what to provide."
+2026-12-17T17:57:26.677177Z,runtimeconditions-env-configuration,0.1.0,0,0,https://github.com/runtimeconditions/extensions,"Tells the platform which environment variables a workload reads to reach its APIs, mail servers, databases and caches. The platform fills them in, so addresses and secrets never live in the code."
+2026-12-17T18:00:17.981494Z,oxssh-rich,0.2.0,0,0,https://github.com/sirati/oxssh,"Generic Nix-agnostic OxAppTransport v1 local IPC protocol, ordered SPLICE reassembler, and bounded disk spool"
+2026-12-17T18:01:11.739622Z,dbt-lower-runtime,1.0.0,0,0,https://github.com/sdf-labs/dbt-lower,Lightweight runtime support for Rust tree-lowering code generated by dbt-lower.
+2026-12-17T18:01:57.790243Z,dbt-lower,1.0.0,0,0,https://github.com/sdf-labs/dbt-lower,Declarative tree-lowering compiler from dbt-antlr CSTs to dbt-asdl ASTs.
+2026-12-17T18:02:51.118328Z,knowledge-architect-orchestration,0.0.0,0,0,https://github.com/teoboutin/knowledge-architect,"Placeholder of a crate of knowledge-architect, published at its next release"
+2026-12-17T18:03:18.474933Z,rupirate-pulse,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Application performance dashboard for Laravel Rust: slow routes, queries, and jobs, exceptions, usage, queue depths, and server snapshot, aggregated in bounded storage behind a token gate. A port of…"
+2026-12-17T18:04:28.43543Z,lyxvo-agentic,0.1.0,0,0,https://github.com/lyxvoai/lyxvo-agentic-rust,"Lyxvo Agentic in your terminal: an AI agent that reads, edits and runs your project with your Lyxvo account. By PT LYXVO DIGITAL TEKNOLOGI."
+2026-12-17T18:06:09.860181Z,reforge-dpkg-conffiles,0.1.0,0,0,,"Parse and format Debian dpkg status Conffiles entries, preserving spaces in paths, hash tokens and upgrade flags."
+2026-12-17T18:08:37.890928Z,asept,0.1.0,0,0,https://github.com/mertakinstd/asept,Multi-ecosystem dependency and supply-chain control plane
+2026-12-17T18:09:10.822625Z,confwhich,0.1.0,0,0,https://github.com/cy83rc0llect0r/confwhich,"Show which configuration files a command looked for, which exist, and which it opened"
+2026-12-17T18:09:35.212009Z,vmafx-sys,0.1.0,0,0,https://github.com/vidiko/vmafx,Raw FFI bindings to libvmaf (VMAFX fork)
+2026-12-17T18:09:36.95004Z,vmafx,0.1.0,0,0,https://github.com/vidiko/vmafx,"Safe, idiomatic Rust bindings to libvmaf (VMAFX fork) — Phase 1 scaffold (ADR-0929)"
+2026-12-17T18:10:58.944417Z,org-syntax,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Zero-dependency lossless Org-mode CST parser, lexer, inline parser, and line index."
+2026-12-17T18:11:01.502245Z,org-model,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Typed Org-mode semantic model: heading trees, manifests, link graph, bibliography, and agenda math."
+2026-12-17T18:11:02.252462Z,org-ts,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,Tree-sitter external scanners for Org and Org-inline backed by org-syntax.
+2026-12-17T18:11:04.373952Z,org-edit,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,"Pure lossless Org-mode formatting, tree edits, capture/refile, clocking, and link refactoring."
+2026-12-17T18:11:05.11973Z,org-export,0.8.0,0,0,https://tangled.org/sntx.space/orgmode,Zero-dependency Org-mode to HTML exporter with safe escaping and workspace link resolution.
+2026-12-17T18:12:59.130222Z,giong-gateway,1.6.23,0,0,https://github.com/giong-run/Giong,"An OpenAI- and Anthropic-compatible gateway for local model engines (llama.cpp, Ollama, MLX, vLLM, SGLang) on the giong runtime"
+2026-12-17T18:15:04.173016Z,rupirate-push-notifications,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Push notifications for Laravel Rust: FCM, APNs, and Web Push (VAPID) as feature-gated drivers of one package, with a framework notification channel and subscription management. Fail-closed, credentia…"
+2026-12-17T18:17:18.893765Z,witan-store,0.1.0,0,0,https://github.com/0x307/witan-store,Atomic checkpoint and ordered key-value store with memory and SQLite backends
+2026-12-17T18:17:24.954501Z,reforge-dpkg-divert,0.1.0,0,0,,Read a Debian dpkg diversions database offline to find diverted paths and the packages or local overrides behind them.
+2026-12-17T18:17:42.362705Z,pqc-qobj,0.2.0,0,0,https://github.com/0x307/pqc-qobj,"QOBJ v1/v2 — 100% Pure Post-Quantum random-access, parallel, streaming block-encrypted object container (ML-KEM-1024 + KMAC256 + XChaCha20-Poly1305 / HW AES-256-GCM + Epoch-KEK + coarse DP buckets +…"
+2026-12-17T18:19:52.198695Z,eightbf-host,0.1.0,0,0,https://github.com/distortionary-labs/8bf-host,Run Photoshop-compatible filter plug-ins (.8bf) from the command line or over HTTP
+2026-12-17T18:20:04.106496Z,pqc-object-store,0.2.0,0,0,https://github.com/0x307/pqc-qobj,"Pure Post-Quantum object_store::ObjectStore decorator & S3-equivalent HTTP/2 gateway over QOBJ v1/v2 (streaming multipart, 1-RTT cold reads, Epoch-KEK, and HW AES-256-GCM / XChaCha20-Poly1305)."
