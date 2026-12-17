@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T12:25:29.435599Z,cube-sudoku-benchmark,1.0.0,0,0,,"Read, validate and analyze 5,000 3D Sudoku puzzles with shared edge and corner cells"
+2026-12-17T12:25:39.600252Z,veilrig-sdk,0.2.0,0,0,https://github.com/Samad126/veilrig,Typed Rust client for the Veilrig API
+2026-12-17T12:28:01.735083Z,hoga,0.0.0,0,0,https://github.com/HyeonTee/hoga,한국 증권사 Open API를 하나의 인터페이스로 다루는 비동기 Rust SDK.
+2026-12-17T12:28:05.145284Z,hoga-core,0.0.0,0,0,https://github.com/HyeonTee/hoga,hoga의 기반 타입. 한국 증권사 Open API SDK hoga의 일부.
+2026-12-17T12:28:07.416856Z,laravel-country-utils,0.1.0,1,1,https://github.com/outafrica/laravel-country-utils,"Countries, phone numbers and money amounts for Laravel Rust, from the same list as Laravel PHP and Go"
+2026-12-17T12:28:08.69941Z,hoga-kis,0.0.0,0,0,https://github.com/HyeonTee/hoga,한국투자증권 Open API 클라이언트. hoga의 일부.
+2026-12-17T12:29:57.804952Z,bald-pe-driver-replace,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T12:30:32.02864Z,purchases-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/purchases-for-rust-laravel,"In-app purchases and subscriptions for Laravel Rust: verified Apple, Google and Stripe notifications, an audited recording pipeline with replay and event dedup, and Stripe billing."
+2026-12-17T12:31:12.031126Z,reforge-pg-unaccent,0.1.0,0,0,,Apply PostgreSQL unaccent dictionaries offline with the bundled 17.12 rules or your own UTF-8 rules file.
+2026-12-17T12:31:19.075514Z,arctic-macros,0.1.0,0,0,https://github.com/wildberries-tech/arctic,Procedural macros for the Arctic asynchronous runtime
+2026-12-17T12:31:22.114785Z,arctic-rt,0.1.0,0,0,https://github.com/wildberries-tech/arctic,An asynchronous Rust runtime for Linux based on io_uring
+2026-12-17T12:32:08.441314Z,tilde-cli,0.0.0,0,0,https://github.com/santi020k/tilde,A placeholder. Install a later version of tilde-cli.
+2026-12-17T12:32:19.189003Z,rstmux,0.2.0,0,0,https://github.com/zigai/rstmux,"A modern, idiomatic Rust library for controlling, inspecting, and automating tmux."
+2026-12-17T12:33:05.980856Z,archrules-core,0.10.0,0,0,https://github.com/AoElite/archrules,The language-neutral core of archrules: rules evaluated over facts that a front end makes
+2026-12-17T12:33:12.294204Z,archrules,0.10.0,0,0,https://github.com/AoElite/archrules,"Architecture tests for Rust: rules about what code may depend on, checked as ordinary tests"
+2026-12-17T12:33:16.241172Z,loopflow-cli,0.1.0,0,0,https://git.weisanju.fun/weisanju/loopflow,loopflow 命令行（server 的薄壳客户端 + 模板解析）
+2026-12-17T12:36:04.894068Z,veilrig,0.2.0,0,0,https://github.com/Samad126/veilrig,"The `veilrig` command-line tool: run tasks, serve the API, MCP server, voice mode"
+2026-12-17T12:37:37.739509Z,tauri-rs-ts-ipc-macros,0.3.0,0,0,,Procedural macros of tauri-rs-ts-ipc
+2026-12-17T12:39:26.785512Z,synth-backend-x86_64,0.92.0,0,0,https://github.com/pulseengine/synth,"x86-64 (SysV AMD64) host-native backend for synth — lane X1 skeleton (VCR-X86-001, #1741)"
+2026-12-17T12:39:58.423001Z,bald-pe-write-link,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T12:41:04.550605Z,waitkit,0.1.0,0,0,https://github.com/omimibot/waitkit,"Ultra-lightweight zero-dependency Linux and Windows CLI for waiting on TCP, HTTP, DNS, file, and command readiness plus health latency checks"
+2026-12-17T12:41:26.770032Z,plausible-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/plausible-for-rust-laravel,"Plausible Analytics for Laravel Rust: the Stats (v1 + v2), Events and Sites APIs with typed results, server-side pageview and model tracking, client-side rate limiting, the tracking script and a test…"
+2026-12-17T12:41:56.665181Z,bash-intent-filter,0.1.0,0,0,https://git.vhaudiquet.fr/vhaudiquet/bash-intent-filter,"Describe bash commands as human-readable read, write, remove, and git intents"
+2026-12-17T12:42:07.327666Z,bash-intent-python,0.1.0,0,0,https://git.vhaudiquet.fr/vhaudiquet/bash-intent-filter,Describe Python script file effects as human-readable intents
+2026-12-17T12:42:20.670185Z,bash-intent-cli,0.1.0,0,0,https://git.vhaudiquet.fr/vhaudiquet/bash-intent-filter,Command-line tool that describes what a bash command would do
+2026-12-17T12:42:57.976572Z,reforge-pg-cube,0.1.0,0,0,,"Read and write PostgreSQL cube binary values and compute overlap, containment and three distances for points and boxes up to 100 dimensions."
+2026-12-17T12:43:10.047995Z,solutionforest-laravel-image,0.3.0,0,0,https://github.com/solutionforest/laravel-image-rust,"Dynamic image manipulation library for Laravel Rust: fluent Laravel-parity API, filters, and signed on-the-fly URL transforms"
+2026-12-17T12:45:02.627861Z,ai-game-for-memory,0.1.0,0,0,https://github.com/kuugakw/ai-game-for-memory,"Local-first, layered memory engine for offline AI applications and games. Pure Rust, plain JSON/JSONL on disk."
+2026-12-17T12:45:24.291656Z,laravel-shop,0.1.0,0,0,https://github.com/riseno/laravel-shop,"An online shop for Laravel Rust apps: one provider for the store crates, and checkout through Stripe Checkout with Stripe Tax, its webhook and refunds."
+2026-12-17T12:45:47.189719Z,chipstream-bevy,0.1.0,0,0,https://github.com/h1romas4/chipstream,Retro sound chip support and VGM playback for Bevy.
+2026-12-17T12:49:06.353646Z,kiln-abi,0.1.2,0,0,https://github.com/the-protobuf-project/kiln,"The contract between kiln and its plugins, and the helpers a kiln plugin in Rust uses"
+2026-12-17T12:49:58.259112Z,bald-pe-driver-finish,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T12:52:27.075996Z,kubernetes-api-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/kubernetes-api-for-rust-laravel,"A Kubernetes API client for Laravel Rust: typed resources, kubeconfig and in-cluster auth, watch, logs, exec, patch, scale, token requests, rate limits and a fake apiserver."
+2026-12-17T12:52:41.830921Z,ripplet-gpui-component,1.3.0,0,0,https://github.com/irah02/ripplet,"Use gpui-component widgets from Ripplet, bound to signals"
+2026-12-17T12:54:25.991475Z,fastembed-core,0.1.0,0,0,https://github.com/qdrant/fastembed-core,"Fast CPU inference engine for BERT-style encoder models, with a fastembed-rs-compatible text API"
+2026-12-17T12:54:29.286181Z,anarchitects-governance-core,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-community,Portable Anarchitects Governance Core
+2026-12-17T12:54:51.909235Z,reforge-pg-intquery,0.1.0,0,0,,"Parse, format and evaluate PostgreSQL intarray query_int filters against integer tags without a database."
+2026-12-17T12:55:08.339892Z,petlium,0.1.0,0,0,https://github.com/bialyjack/petlium-sdk,Blocking client for the Petlium reference API
+2026-12-17T12:56:47.637894Z,curiva-libyaml,0.1.0,0,0,https://github.com/Curiva-Inc/libyaml-rs,"Rust port of libyaml 0.2.5: YAML 1.1 reader, scanner, parser, emitter, loader and dumper."
+2026-12-17T12:57:57.706481Z,curiva-bzip2,1.0.8,0,0,https://github.com/Curiva-Inc/bzip2-rs,"Rust port of libbz2 1.0.8 (compress, decompress, bzlib low- and high-level API), byte-identical to the C original."
+2026-12-17T12:59:33.026881Z,ctfkit,0.1.0,0,0,https://github.com/omimibot/ctfkit,"Ultra-lightweight zero-dependency Linux and Windows CLI toolkit for CTF forensics, file carving, recursive encoding/XOR decoding, UTF-16/flag string hunting, entropy, and hashing"
+2026-12-17T12:59:36.477375Z,rs-zlib,0.1.0,0,0,https://github.com/Curiva-Inc/libpng-rs,"Pure-Rust port of zlib 1.3.1 (deflate, inflate, crc32, adler32), zero dependencies."
+2026-12-17T12:59:48.165984Z,libpng-rs,0.1.0,0,0,https://github.com/Curiva-Inc/libpng-rs,"Pure-Rust port of libpng 1.6.59 (whole library), on top of rs-zlib."
+2026-12-17T12:59:59.24183Z,bald-pe-driver-relink,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T13:01:50.223479Z,forgegentic,0.3.1,0,0,https://github.com/profitgrowinginnovator/forgegentic,Forgegentic Studio and workflow engine
+2026-12-17T13:02:50.337812Z,sample-publish-test-crate,0.1.0,0,0,,Sample Rust crate to test publishing to crates.io
+2026-12-17T13:03:39.11437Z,google-places-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/google-places-for-rust-laravel,"Google Places for Laravel Rust: place search, autocomplete sessions, details, photos, geocoding and route distances through the Places API (New), the Routes API and the Geocoding API, with caching, r…"
+2026-12-17T13:06:42.001486Z,sic-lz,0.1.0,0,0,https://github.com/mpapierski/spice-codecs-rs,"Decoder and encoder for LZ, a lossless image format of the SPICE remote-display protocol, written in a clean room from its specification"
+2026-12-17T13:06:42.264987Z,sic-quic,0.1.0,0,0,https://github.com/mpapierski/spice-codecs-rs,"Decoder and encoder for QUIC, the lossless image format of the SPICE remote-display protocol (not the IETF transport protocol), written in a clean room from its specification"
+2026-12-17T13:06:44.073985Z,sic-glz,0.1.0,0,0,https://github.com/mpapierski/spice-codecs-rs,"Session decoder and in-image encoder for GLZ, a lossless image format of the SPICE remote-display protocol, written in a clean room from its specification"
+2026-12-17T13:07:29.428752Z,reforge-ffmpeg-image,0.1.0,0,0,,"Calculate raw frame sizes, plane offsets, strides and row ranges for 214 FFmpeg pixel formats without native libraries or allocation."
+2026-12-17T13:08:27.958032Z,survey-obstacle-planner,0.5.1,0,0,https://github.com/flavves/survey-obstacle-web,"Obstacle-avoiding UAV/drone survey mission planner (Clipper2 + Visibility Graph + Dijkstra + 2-Opt + auto-optimal angle + GSD + multi-battery) with KML, GeoJSON, QGroundControl .plan, and MAVLink WPL…"
+2026-12-17T13:09:58.248236Z,bald-pe-driver,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T13:14:22.880649Z,html_annotator,0.1.0,0,0,https://github.com/saona-raimundo/html_annotator,"W3C Web Annotations on HTML text: the data model, quote and position selectors, and anchoring"
+2026-12-17T13:15:46.284978Z,git-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/git-for-rust-laravel,"One API for GitHub, GitLab and Bitbucket on Laravel Rust: repositories, pull requests, workflows, GitHub Apps, OAuth, webhooks and a seedable fake."
+2026-12-17T13:19:50.81482Z,reforge-ffmpeg-channels,0.1.0,0,0,,"Parse FFmpeg audio channel layouts into ordered IDs, labels and masks, and format them without native libraries."
+2026-12-17T13:19:58.296414Z,bald-pe-frontend,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T13:20:41.221837Z,kmipkit-agility,1.0.0,0,0,https://github.com/garaguv/KMIPKit,Crypto-agility for KMIPKit: policies kept outside the program say which cryptography is refused and how each key is made.
+2026-12-17T13:21:34.058702Z,owl-dl-strings,0.7.0,0,0,https://github.com/MaastrichtU-IDS/rustdl,XSD regular expressions and string-language automata for rustdl's string datatypes
