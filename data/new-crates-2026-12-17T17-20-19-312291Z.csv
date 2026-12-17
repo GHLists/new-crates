@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T16:22:33.742479Z,oxdoc-ir,0.1.0,0,0,https://github.com/Glegorio/OXDOC,"Format-independent Document IR, styling, diagnostics, and core contracts for oxdoc"
+2026-12-17T16:22:49.433711Z,jam-m2-oracle-proto,0.1.0,0,0,https://github.com/paritytech/jam-m2-conformance,Wire protocol between the JAM M2 conformance harness and its out-of-process reference oracle
+2026-12-17T16:23:05.633974Z,oxdoc-ooxml,0.1.0,0,0,https://github.com/Glegorio/OXDOC,Office Open XML (DOCX and XLSX) reader and writer for oxdoc
+2026-12-17T16:23:40.173802Z,oxdoc-layout,0.1.0,0,0,https://github.com/Glegorio/OXDOC,"Format-independent typography, block layout, and pagination engine for oxdoc"
+2026-12-17T16:23:44.324564Z,tiervec,0.0.0-dev.0,0,0,https://github.com/humemai/tiervec,Vector index that lives inside a host database (placeholder; the first release comes from https://github.com/humemai/tiervec)
+2026-12-17T16:24:18.274657Z,oxdoc-pdf,0.1.0,0,0,https://github.com/Glegorio/OXDOC,PDF emission backend for oxdoc
+2026-12-17T16:24:56.671264Z,oxdoc,0.1.0,0,0,https://github.com/Glegorio/OXDOC,"Modular Rust library for reading, manipulating, creating, and converting office documents"
+2026-12-17T16:26:04.81821Z,events-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/events-for-rust-laravel,"Real-world events for Laravel Rust: venues with near-me search, ticket types priced in Money, RSVPs with a race-free waitlist, QR check-in, invitations, iCalendar feeds and JSON-LD."
+2026-12-17T16:26:11.439319Z,iletki-io,0.2.1,0,0,https://github.com/furkankarli/iletki,"Zero-dependency, GPU-free pure-Rust STL, OBJ, glTF 2.0/GLB and LAS 1.0-1.4 loaders and neutral CAD/BIM streaming sinks for iletki"
+2026-12-17T16:26:31.292767Z,iletki-kit,0.2.1,0,0,https://github.com/furkankarli/iletki,"Optional zero-overhead first-party plugins for iletki: ViewCube, CAD snapping, and SDF annotations"
+2026-12-17T16:26:35.466075Z,iletki-points,0.2.1,0,0,https://github.com/furkankarli/iletki,"High-precision f64 octree 3D point cloud layer, scientific 1D colormaps, Eye-Dome Lighting and 64-bit GPU picking for iletki"
+2026-12-17T16:26:42.2185Z,iletki-pbr,0.2.1,0,0,https://github.com/furkankarli/iletki,"Opt-in Metallic-Roughness PBR, procedural IBL, 3-cascade CSM shadows, AgX/ACES tone mapping and 64-bit picking for iletki"
+2026-12-17T16:28:00.631423Z,aiperf-core,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:28:22.687389Z,LibRover,0.1.0,0,0,,Test library
+2026-12-17T16:28:28.581234Z,laravel-rust-moneyable,0.1.1,0,0,https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-moneyable,"Exact money for Laravel Rust: currencies, locale-aware formatting, rounding, allocation, taxes, discounts and coupons, currency conversion, price breakdowns, carts and ledgers."
+2026-12-17T16:28:44.245189Z,reforge-apt-words,0.1.0,0,0,,Read Debian APT source-list fields and configuration values with APT 3.0.4 quoting and percent-decoding rules.
+2026-12-17T16:28:49.740389Z,aiperf-macros,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:28:55.816315Z,aiperf-workloads,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:29:01.533157Z,aiperf-results,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:29:05.093855Z,lyxvo-ai-html,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"HTML escaping for text and attributes, for Lyxvo.ai server-rendered pages"
+2026-12-17T16:29:06.732937Z,aiperf-engine,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:30:02.959395Z,rupirate-mailbox,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Inbound email for Laravel Rust: receive mail through Mailgun, Postmark, SendGrid, Amazon SES, and Resend webhooks as feature-gated drivers of one package, verify signatures fail-closed, and route by…"
+2026-12-17T16:32:38.31303Z,quildoc-ir,0.1.0,0,0,https://github.com/Glegorio/quildoc,"Format-independent Document IR, styling, diagnostics, and core contracts for quildoc"
+2026-12-17T16:32:45.079655Z,advik,0.1.0,0,0,https://github.com/Advik-B/purrimer-build,"Advik's UI packages for Rust. Enable a feature per package, such as purrimer-slint (the Purrimer design system for Slint)."
+2026-12-17T16:32:49.843416Z,laravel-rust-mcp-guard-macros,0.1.0,0,0,https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-mcp-guard,Attribute macros for laravel-rust-mcp-guard.
+2026-12-17T16:33:38.02825Z,laravel-rust-mcp-guard,0.1.1,0,0,https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-mcp-guard,"MCP server for Laravel Rust apps: tools from your handlers, OAuth 2.1, permission-bound tokens, in-app approval of dangerous actions, safe file transfer and an audit log."
+2026-12-17T16:34:04.914743Z,aiperf-eval,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:34:55.823171Z,spacetimedb-file-store,2.19.0,0,0,,Content-addressed storage for the bytes of SpacetimeDB files
+2026-12-17T16:37:18.683761Z,pgtestkit,0.9.0,0,0,https://github.com/leynos/pg-embed-setup-unpriv,Initializes postgresql_embedded clusters with platform-appropriate setup
+2026-12-17T16:37:28.148802Z,campaigns-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/campaigns-for-rust-laravel,"Bulk email and notification campaigns for Laravel Rust: batched per-recipient delivery, live progress, lifecycle events, contact and model recipients, and in-memory or database storage."
+2026-12-17T16:38:56.953213Z,workflows-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/workflows-for-rust-laravel,"Durable, versioned workflows for Laravel Rust: JSON graphs run step by step on queues, with triggers, conditions, approvals, waits, business-time delays, escalations, retries, dry runs and templates."
+2026-12-17T16:39:13.453983Z,lyxvo-ai-percent,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"Percent-encoding and decoding with configurable byte sets, for Lyxvo.ai"
+2026-12-17T16:40:33.994571Z,rupirate-markdown,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Markdown to safe HTML for Laravel Rust: GitHub-flavored Markdown, heading anchors, front matter, sanitized raw HTML, and a .md view engine."
+2026-12-17T16:40:39.421305Z,reforge-boot-count,0.1.0,0,0,,"Extract boot attempts remaining, attempts made and the original entry name from systemd-boot filenames."
+2026-12-17T16:43:22.421431Z,quildoc-layout,0.1.0,0,0,https://github.com/Glegorio/QUILDOC,"Format-independent typography, block layout, and pagination engine for quildoc"
+2026-12-17T16:44:05.424551Z,aiperf-kube,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:45:31.183225Z,aztracefs,0.1.0,0,0,https://github.com/Liliya2727/aztracefs,"libc-only tracefs helper: private instances, event filters, trace_pipe reader and line parser for Android/Linux"
+2026-12-17T16:45:39.823519Z,egypay,0.1.1,0,0,https://github.com/Eng-Abdelrahman-Mostafa/egypay,"Egyptian payment gateways behind one interface for Laravel Rust: Paymob, Fawry, Kashier, Geidea, PaySky, OPay, Fawaterak and PayTabs, with fail-closed signed webhooks, idempotent transactions, refund…"
+2026-12-17T16:47:07.256978Z,iletki-gpui,0.2.1,0,0,https://github.com/furkankarli/iletki,Asynchronous viewport images and logical picking for GPUI applications using iletki
+2026-12-17T16:48:22.773142Z,lyxvo-ai-form,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,application/x-www-form-urlencoded parsing and serialization for Lyxvo.ai
+2026-12-17T16:50:30.801978Z,tickets-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/tickets-for-rust-laravel,"Helpdesk tickets for Laravel Rust: references, a status lifecycle, custom fields, assignment, due dates, conversations, attachments, guests and a JSON API."
+2026-12-17T16:51:22.709734Z,laravel-rust-subscriptions,0.1.1,0,0,https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-subscriptions,"Subscriptions, plans, features, quotas, trials, entitlements, content gating and renewal billing for Laravel Rust. Polymorphic subscribers: tenants, users, teams, anything."
+2026-12-17T16:52:00.640528Z,reforge-blkid-label,0.1.0,0,0,,Convert filesystem label bytes to udev ID_FS_LABEL and ID_FS_LABEL_ENC strings using libblkid rules.
+2026-12-17T16:52:29.027471Z,rupirate-mcp,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Model Context Protocol servers for Laravel Rust: tools, resources, and prompts over stdio and Streamable HTTP, with per-tool authorization, bounded JSON-RPC, and fail-closed HTTP authentication. A po…"
+2026-12-17T16:53:14.924869Z,laneshift-laravel,0.6.0,0,0,https://github.com/dply-io/laneshift,Read a PHP Laravel app's sessions from a Laravel Rust (laravel/rust) lane
+2026-12-17T16:54:07.053211Z,aiperf-mock-server,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T16:55:03.766693Z,quildoc-ooxml,0.1.0,0,0,https://github.com/Glegorio/QUILDOC,Office Open XML (DOCX and XLSX) reader and writer for quildoc
+2026-12-17T16:56:15.038013Z,axum-socketio-rest,1.0.0,0,0,https://github.com/blackcubeio/axum-socketio-rest,"Blackcube axum bridge: the REST routes declared with SocketRoutes::route served on Socket.IO (socketioxide) through the same axum Router — the same middlewares, the same extractors, the same answers.…"
+2026-12-17T16:57:43.000683Z,tensorun-agent-core,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"The agent loop (model, tool call, run the tool, result, model) with MCP tools, a permission policy and hard budgets: the part chat apps and unattended tasks share"
+2026-12-17T16:57:56.787799Z,tensorun-tasks,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Recurring tasks for an agent: a cron-like schedule, a hard budget and an allowlist of tools per task, a record of every run, run by a small daemon or by hand"
+2026-12-17T16:58:01.925976Z,tensorun-talk,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"The chat client without a screen: finds a model server, keeps conversations, and is one pure state machine that a terminal, a window, a page or a phone only draws"
+2026-12-17T16:58:05.046461Z,lumivy-template,0.4.0,0,0,https://github.com/Nino4you/lumivy,"Internal view! front end of Lumivy (parser, template compiler, code generator), shared by lumivy-macros and lumivy-cli. No stable API."
+2026-12-17T16:58:18.243418Z,vdkim,0.3.0,0,0,https://github.com/chatmail/vdkim,Implementation of the DomainKeys Identified Mail (DKIM) specification
+2026-12-17T16:58:34.351071Z,lyxvo-ai-cookie,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"HTTP cookies for Lyxvo.ai: Cookie parsing, Set-Cookie building and HMAC-signed values"
+2026-12-17T16:58:42.542772Z,tensorun-proto,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun's wire schemas: the protocol buffer files for every machine-to-machine message (fleet today, engine and group services next), their generated types, and the tests that keep the schema compat…"
+2026-12-17T16:58:55.696273Z,tensorun-chat,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Chat templates and tool-call formats as data: turn templates (TOML), a model's own Jinja template, tool formats; shared by training data and serving"
+2026-12-17T16:59:54.2634Z,distributed_game_macros,5.0.0,0,0,https://github.com/patrickleet/distributed,"Authoring derives for distributed_game: Replicated, GameInput, GameEvent, GameRecord, FactCommand"
+2026-12-17T17:01:16.014057Z,distributed_game,5.0.0,0,0,https://github.com/patrickleet/distributed,"Authoritative multiplayer zone runtime for `distributed`: fixed-timestep zones, sequenced inputs, non-blocking durable facts, interest-managed binary replication and an optional WebSocket transport."
+2026-12-17T17:01:31.334018Z,distributed_leaderboard,5.0.0,0,0,https://github.com/patrickleet/distributed,"Sorted-set leaderboards for `distributed`: an idempotent, rebuildable projection target (in memory or Redis) served through GraphQL as an external read source."
+2026-12-17T17:02:53.799925Z,rupirate-model-states,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Typed state machines for Laravel Rust models: allowed transitions, guards, and transition hooks."
+2026-12-17T17:03:02.033848Z,quildoc-pdf,0.1.0,0,0,https://github.com/Glegorio/QUILDOC,PDF emission backend for quildoc
+2026-12-17T17:04:10.419525Z,aiperf-test-support,0.0.0-prerelease.0,0,0,,Reserved crate for upcoming project
+2026-12-17T17:04:32.336499Z,reforge-mount-filter,0.1.0,0,0,,Filter filesystem types and mount options with the findmnt -t and -O matching rules from util-linux.
+2026-12-17T17:08:44.255746Z,lyxvo-ai-json,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"JSON parsing, building and serialization for Lyxvo.ai, strict RFC 8259"
+2026-12-17T17:09:33.69455Z,tensorun-registry,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"The model registry of a project: versions of trained models with lineage, hashes, formats, chat template and tool support, and the draft/tested/serving stages"
+2026-12-17T17:11:19.114718Z,scylla-rs-migrate-macros,0.1.0,0,0,https://github.com/Cymatic-Systems/scylla-rs-migrate,Proc-macro internals for scylla-rs-migrate
+2026-12-17T17:11:27.138931Z,launch-composer-sdk,0.1.0,0,0,https://github.com/staccDOTsol/launch-composer,"Launch Composer SDK: Anchor v2 instruction encoders, PDA seeds, account layouts, embedded IDL for Solana program GW9GbUmt39QZ7spBxMWAESjGcbZmJZccvTQ93gCBpD68"
+2026-12-17T17:13:01.593417Z,scylla-rs-migrate,0.1.0,0,0,https://github.com/Cymatic-Systems/scylla-rs-migrate,Schema migration library for ScyllaDB and Apache Cassandra using Rust migration scripts
+2026-12-17T17:13:17.829167Z,rupirate-money,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Currency-safe money for Laravel Rust: integer minor units, checked arithmetic, allocation, exact exchange rates, formatting, a validation rule, and storage cast helpers. Inspired by akaunting/laravel…"
+2026-12-17T17:13:41.805571Z,cloak-policy,0.2.0,0,0,https://github.com/super-msv/cloak-rs,"Connection rules and DNS blocklists (ads, trackers, GAFAM, …) shared by the cloak tools"
+2026-12-17T17:13:50.06782Z,cloak-netstack,0.2.0,0,0,https://github.com/super-msv/cloak-rs,Userspace TCP/IP stack on a TUN device that hands each connection to a handler (shared by cloak-tunnel and cloak-vpn)
+2026-12-17T17:15:22.978822Z,cloak-vpn,0.2.0,0,0,https://github.com/super-msv/cloak-rs,"A system-wide VPN for Linux that sends each connection through rotating VPN tunnels, with per-host, per-program and per-user rules"
+2026-12-17T17:15:38.875265Z,cloak-cli,0.2.0,0,0,https://github.com/super-msv/cloak-rs,"cloak: one command for rotating-VPN curl, per-program tunnels, a system-wide VPN with ad blocking, and a live monitor"
+2026-12-17T17:18:00.760729Z,reforge-systemd-cpuset,0.1.0,0,0,,"Merge systemd CPU affinity assignments and render CPU lists, compact ranges and hexadecimal masks offline."
+2026-12-17T17:18:51.493231Z,pyrn-win32,0.8.0,0,0,https://github.com/dariuszpanas/pyrn,Windows NTFS file identities and worker job lifetimes for PyRN
+2026-12-17T17:18:53.044376Z,lyxvo-ai-random,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,Random numbers for Lyxvo.ai: OS randomness for tokens and a fast seedable generator
+2026-12-17T17:20:13.901302Z,pg_task_scheduler,0.1.0,0,0,https://github.com/StaringSkyward/pg_task_scheduler,"Embeddable PostgreSQL task queue for Diesel, diesel-async and Tokio"
