@@ -8,73 +8,96 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 06:18 UTC
+## Latest list — 2026-12-17 07:22 UTC
 
-New crates published between 2026-12-17 05:19 UTC and 2026-12-17 06:18 UTC.
+New crates published between 2026-12-17 06:18 UTC and 2026-12-17 07:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T06-18-57-586061Z.csv)
+[Full CSV](data/new-crates-2026-12-17T07-22-47-005074Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 05:19:58 | [bald-macho-driver](https://crates.io/crates/bald-macho-driver) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 05:21:31 | [hoppin-hop](https://crates.io/crates/hoppin-hop) | 0.4.0 | 0 | Hoppin: Apache Hop (.hpl / .hwf) compatibility: read Hop pipelines, workflows a… |
-| 2026-12-17 05:23:46 | [hbss](https://crates.io/crates/hbss) | 0.0.1 | 0 | Pure Rust building blocks for hash-based signature schemes |
-| 2026-12-17 05:25:22 | [refdesk-mcp](https://crates.io/crates/refdesk-mcp) | 0.1.0 | 0 | Read-only MCP server for RefDesk. |
-| 2026-12-17 05:26:18 | [reforge-audio-layout](https://crates.io/crates/reforge-audio-layout) | 0.1.0 | 0 | Compute FFmpeg audio buffer sizes and plane offsets, locate PCM samples and fil… |
-| 2026-12-17 05:26:27 | [spacy-resf](https://crates.io/crates/spacy-resf) | 1.0.0 | 0 | Pure safe Rust implementation of spaCy for tokenization, rule matching, neural… |
-| 2026-12-17 05:27:58 | [agentscope-extensions-a2ui](https://crates.io/crates/agentscope-extensions-a2ui) | 0.4.0 | 0 | AgentScope Rust - A2UI v1.0 protocol extension (envelope, catalog, validation) |
-| 2026-12-17 05:28:13 | [simbiguity-puzzle](https://crates.io/crates/simbiguity-puzzle) | 0.4.0 | 0 | Deterministic puzzle levels, goal checking against any Simulation, and snapshot… |
-| 2026-12-17 05:29:58 | [bald-pe-incr-place](https://crates.io/crates/bald-pe-incr-place) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 05:30:34 | [crawlora-serebii](https://crates.io/crates/crawlora-serebii) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Serebii API. Access Pokédex entries, mo… |
-| 2026-12-17 05:35:10 | [refdesk](https://crates.io/crates/refdesk) | 0.1.0 | 0 | Local docs search for AI coding assistants: crawl documentation sites into a lo… |
-| 2026-12-17 05:36:22 | [ctverify](https://crates.io/crates/ctverify) | 0.0.1 | 0 | Cargo subcommand for constant-time verification of Rust code with BINSEC |
-| 2026-12-17 05:36:29 | [spacy-resf-udpipe](https://crates.io/crates/spacy-resf-udpipe) | 1.0.0 | 0 | UDPipe DocTokenizer adapter crate backed by udpipe-resf for spacy-resf pipelines |
-| 2026-12-17 05:36:48 | [froot](https://crates.io/crates/froot) | 0.1.0 | 0 | Read and write CERN ROOT files, TTrees, RNTuples, and histograms in Rust |
-| 2026-12-17 05:38:13 | [reforge-bounded-ratio](https://crates.io/crates/reforge-bounded-ratio) | 0.1.0 | 0 | Fit a ratio into a shared numerator and denominator limit and report whether th… |
-| 2026-12-17 05:38:25 | [simbiguity-circuits-puzzle](https://crates.io/crates/simbiguity-circuits-puzzle) | 0.4.0 | 0 | Playable DC circuit puzzle levels built on simbiguity-circuits and simbiguity-p… |
-| 2026-12-17 05:39:39 | [laravel-address](https://crates.io/crates/laravel-address) | 0.1.0 | 0 | Philippine address lookup and PSGC seeding for Laravel for Rust |
-| 2026-12-17 05:39:58 | [bald-pe-incr-pseudo-record](https://crates.io/crates/bald-pe-incr-pseudo-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 05:42:18 | [toshi-web-extract](https://crates.io/crates/toshi-web-extract) | 0.1.0 | 0 | Pure-Rust, #![forbid(unsafe_code)] HTML5-to-Markdown extractor, Readability pla… |
-| 2026-12-17 05:42:21 | [toshi-shguard](https://crates.io/crates/toshi-shguard) | 0.1.0 | 0 | Pure-Rust, #![forbid(unsafe_code)] tree-sitter Bash AST read-only analyzer and… |
-| 2026-12-17 05:42:25 | [toshi-json-schema](https://crates.io/crates/toshi-json-schema) | 0.1.0 | 0 | Pure-Rust bounded JSON Schema 2020-12 validator, LLM tool-schema compactor, and… |
-| 2026-12-17 05:42:29 | [toshi-code-search](https://crates.io/crates/toshi-code-search) | 0.1.0 | 0 | Pure-Rust, #![forbid(unsafe_code)] zero-FS incremental AST, call-graph, trigram… |
-| 2026-12-17 05:45:31 | [crawlora-psa](https://crates.io/crates/crawlora-psa) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted PSA API. Access certification, populati… |
-| 2026-12-17 05:46:32 | [spacy-resf-stanza](https://crates.io/crates/spacy-resf-stanza) | 1.0.0 | 0 | Stanford Stanza DocTokenizer adapter crate backed by stanza-resf for spacy-resf… |
-| 2026-12-17 05:48:31 | [simbiguity-quakes](https://crates.io/crates/simbiguity-quakes) | 0.4.0 | 0 | Earthquake fault mechanics and seismic waves: single spring-block stick-slip, O… |
-| 2026-12-17 05:49:27 | [reforge-glib-escape](https://crates.io/crates/reforge-glib-escape) | 0.1.0 | 0 | Escape and unescape bytes in GLib's octal string format with allocation-free it… |
-| 2026-12-17 05:49:59 | [bald-elf-header-symbols](https://crates.io/crates/bald-elf-header-symbols) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 05:51:49 | [kyubi](https://crates.io/crates/kyubi) | 0.1.0 | 0 | Kyubi |
-| 2026-12-17 05:52:02 | [kyubi-core](https://crates.io/crates/kyubi-core) | 0.1.0 | 0 | Kyubi |
-| 2026-12-17 05:52:10 | [kyubi-mcp](https://crates.io/crates/kyubi-mcp) | 0.1.0 | 0 | Kyubi |
-| 2026-12-17 05:52:19 | [kyubi-store](https://crates.io/crates/kyubi-store) | 0.1.0 | 0 | Kyubi |
-| 2026-12-17 05:52:56 | [kyubi-auth](https://crates.io/crates/kyubi-auth) | 0.1.0 | 0 | Kyubi |
-| 2026-12-17 05:54:46 | [toshi-pty-holder](https://crates.io/crates/toshi-pty-holder) | 0.1.0 | 0 | Standalone per-PTY holder process owning an authoritative toshi-vt terminal ins… |
-| 2026-12-17 05:55:16 | [toshi-egress-proxy](https://crates.io/crates/toshi-egress-proxy) | 0.1.0 | 0 | Pure-Rust SSRF-hardened HTTP/CONNECT/TLS-terminating egress proxy with domain a… |
-| 2026-12-17 05:56:29 | [spacy-resf-layout](https://crates.io/crates/spacy-resf-layout) | 1.0.0 | 0 | Document layout preprocessing crate backed by docling for spacy-resf pipelines |
-| 2026-12-17 05:58:40 | [simbiguity-rivers](https://crates.io/crates/simbiguity-rivers) | 0.4.0 | 0 | 2D shallow-water river and flood engine with Audusse hydrostatic reconstruction… |
-| 2026-12-17 05:59:34 | [ewf-rust](https://crates.io/crates/ewf-rust) | 0.0.0 | 0 | Pure-Rust reader and writer for EWF (E01) forensic disk images |
-| 2026-12-17 05:59:58 | [bald-macho-frontend](https://crates.io/crates/bald-macho-frontend) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 06:00:30 | [kyubi-type](https://crates.io/crates/kyubi-type) | 0.1.0 | 0 | Name reservation for kyubi-type, the planned renamed form of the existing mas-t… |
-| 2026-12-17 06:00:31 | [crawlora-pokedata](https://crates.io/crates/crawlora-pokedata) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted PokeData API. Access trading card and s… |
-| 2026-12-17 06:00:59 | [fulow-worker](https://crates.io/crates/fulow-worker) | 1.4.0 | 0 | Worker SDK for Fulow, the distributed job scheduler: run Fulow jobs in Rust. |
-| 2026-12-17 06:02:14 | [ecociel-agent-harness](https://crates.io/crates/ecociel-agent-harness) | 0.1.0 | 0 | Agent harness with a durable journal and pure fold, next and hooks |
-| 2026-12-17 06:02:43 | [reforge-pango-tabs](https://crates.io/crates/reforge-pango-tabs) | 0.1.0 | 0 | Parse and write GTK tab stop settings with Pango units, pixel positions, alignm… |
-| 2026-12-17 06:05:17 | [weiz-sdk-cf](https://crates.io/crates/weiz-sdk-cf) | 0.1.0 | 0 | Cloudflare Workers Rust SDK with feature-gated modules (direct Turso HTTP clien… |
-| 2026-12-17 06:05:40 | [kyubi-router](https://crates.io/crates/kyubi-router) | 0.1.0 | 0 | Name reservation for kyubi-router, the planned renamed form of the existing mas… |
-| 2026-12-17 06:06:33 | [spacy-resf-experimental](https://crates.io/crates/spacy-resf-experimental) | 1.0.0 | 0 | Experimental NLP components (character tokenizers, SpanFinder, structural span… |
-| 2026-12-17 06:07:30 | [arma3-wiki-model](https://crates.io/crates/arma3-wiki-model) | 0.1.0 | 0 | Data model and wiki parser for the arma3-wiki crate |
-| 2026-12-17 06:08:47 | [simbiguity-signals](https://crates.io/crates/simbiguity-signals) | 0.4.0 | 0 | Signal processing foundation: sampling and aliasing, RBJ biquad and zero-phase… |
-| 2026-12-17 06:10:01 | [bald-pe-incr-directories](https://crates.io/crates/bald-pe-incr-directories) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 06:13:03 | [plexus-ir-json](https://crates.io/crates/plexus-ir-json) | 0.1.0-rc.1 | 0 | The IR: what an activation is, as data. Read, written and hashed. |
-| 2026-12-17 06:14:04 | [plexus-gen](https://crates.io/crates/plexus-gen) | 0.1.0-rc.1 | 0 | An activation's TypeScript client and its WIT, written from its IR. |
-| 2026-12-17 06:14:13 | [plexus-proto](https://crates.io/crates/plexus-proto) | 0.1.0-rc.1 | 0 | What travels between Plexus services: the frame, and its bytes. |
-| 2026-12-17 06:15:11 | [frostwire](https://crates.io/crates/frostwire) | 0.1.1 | 0 | FrostWire for the command line and for AI agents: search, BitTorrent downloads,… |
-| 2026-12-17 06:15:26 | [reforge-pango-attributes](https://crates.io/crates/reforge-pango-attributes) | 0.1.0 | 0 | Parse Pango span attributes for font style, weight, variant and stretch into nu… |
-| 2026-12-17 06:15:32 | [crawlora-mtggoldfish](https://crates.io/crates/crawlora-mtggoldfish) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted MTGGoldfish API. Access Magic card pric… |
-| 2026-12-17 06:15:41 | [kyubi-context](https://crates.io/crates/kyubi-context) | 0.1.0 | 0 | Name reservation for kyubi-context, the planned renamed form of the existing ma… |
-| 2026-12-17 06:16:32 | [spacy-resf-transformers](https://crates.io/crates/spacy-resf-transformers) | 1.0.0 | 0 | Transformer encoders, subword alignment, fine-tuning, and Hugging Face classifi… |
-| 2026-12-17 06:18:41 | [xdnaioctl](https://crates.io/crates/xdnaioctl) | 0.1.0 | 0 | auto generated amdxdna ioctl bindings. |
-| 2026-12-17 06:18:55 | [simbiguity-rhythms](https://crates.io/crates/simbiguity-rhythms) | 0.4.0 | 0 | A deterministic coupled-oscillator and neural-rhythm engine: Kuramoto phase net… |
+| 2026-12-17 06:19:57 | [bald-pe-incr-emit](https://crates.io/crates/bald-pe-incr-emit) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 06:20:11 | [chipacabra-core](https://crates.io/crates/chipacabra-core) | 0.1.0 | 0 | UI-agnostic core for chipacabra: scanning, matching and update providers |
+| 2026-12-17 06:20:27 | [chipacabra-cli](https://crates.io/crates/chipacabra-cli) | 0.1.0 | 0 | Command line frontend for chipacabra |
+| 2026-12-17 06:25:41 | [kyubi-tools](https://crates.io/crates/kyubi-tools) | 0.1.0 | 0 | Name reservation for kyubi-tools, the planned renamed form of the existing mas-… |
+| 2026-12-17 06:26:20 | [reforge-fpc-path](https://crates.io/crates/reforge-fpc-path) | 0.1.0 | 0 | Split byte paths and replace file extensions using Free Pascal 3.2.2 Linux SysU… |
+| 2026-12-17 06:26:26 | [spacy-resf-llm](https://crates.io/crates/spacy-resf-llm) | 1.0.0 | 0 | Structured LLM pipeline components (LLMWrapper, minijinja prompt templates, sha… |
+| 2026-12-17 06:28:36 | [rusty_wires_kernels](https://crates.io/crates/rusty_wires_kernels) | 0.1.0 | 0 | ChaCha20 and Poly1305 shaped for packets: the vector code under rusty_wires, wi… |
+| 2026-12-17 06:28:38 | [rusty_wires_tun](https://crates.io/crates/rusty_wires_tun) | 0.1.0 | 0 | The Linux tunnel interface and marked UDP sockets under rusty_wires |
+| 2026-12-17 06:28:41 | [rusty_wires_proto](https://crates.io/crates/rusty_wires_proto) | 0.1.0 | 0 | The WireGuard protocol core in pure Rust: no I/O, no_std, no unsafe |
+| 2026-12-17 06:28:43 | [rusty_wires_engine](https://crates.io/crates/rusty_wires_engine) | 0.1.0 | 0 | WireGuard peers, timers and routing in pure Rust: everything a tunnel decides,… |
+| 2026-12-17 06:28:45 | [rusty_wires_conf](https://crates.io/crates/rusty_wires_conf) | 0.1.0 | 0 | WireGuard's configuration files and control protocol, read and written in pure… |
+| 2026-12-17 06:28:48 | [rusty_wires](https://crates.io/crates/rusty_wires) | 0.1.0 | 0 | A WireGuard tunnel and its tool in pure Rust, in place of wireguard-go and wg |
+| 2026-12-17 06:29:03 | [simbiguity-sky](https://crates.io/crates/simbiguity-sky) | 0.4.0 | 0 | Where the sun is for any date, time and place, how bright and what colour dayli… |
+| 2026-12-17 06:29:34 | [plexus-watch-macros](https://crates.io/crates/plexus-watch-macros) | 0.1.0-rc.1 | 0 | #[watchable]: a read marked #[watch(on = [..])] gains a companion that follows… |
+| 2026-12-17 06:29:42 | [plexus-credentials](https://crates.io/crates/plexus-credentials) | 0.1.0-rc.1 | 0 | Credential kinds: each verifies what a client presents and answers the principa… |
+| 2026-12-17 06:29:58 | [bald-pe-incr-guard](https://crates.io/crates/bald-pe-incr-guard) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 06:30:30 | [plexus-dispatch](https://crates.io/crates/plexus-dispatch) | 0.1.0-rc.1 | 0 | A coding agent started in a virtual terminal on this machine, its screen watche… |
+| 2026-12-17 06:30:30 | [crawlora-openf1](https://crates.io/crates/crawlora-openf1) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted OpenF1 API. Access Formula 1 meetings,… |
+| 2026-12-17 06:30:44 | [plexus-connections](https://crates.io/crates/plexus-connections) | 0.1.0-rc.1 | 0 | Connect, accept, replace and remove services while a Plexus application runs |
+| 2026-12-17 06:32:03 | [shogen](https://crates.io/crates/shogen) | 0.1.0 | 0 | Local-first planning and plan-execution assistant for AI coding agents |
+| 2026-12-17 06:35:14 | [commkit-term](https://crates.io/crates/commkit-term) | 0.2.0 | 0 | Allocation-free terminal parsing and output for commkit |
+| 2026-12-17 06:35:30 | [axe-service](https://crates.io/crates/axe-service) | 0.13.0 | 0 | axe's service layer: the operation registry the HTTP API and the CLI are derive… |
+| 2026-12-17 06:35:41 | [kyubi-runtime](https://crates.io/crates/kyubi-runtime) | 0.1.0 | 0 | Name reservation for kyubi-runtime, the planned renamed form of the existing ma… |
+| 2026-12-17 06:36:41 | [spacy-resf-cli](https://crates.io/crates/spacy-resf-cli) | 1.0.0 | 0 | Pure safe Rust command-line interface (spacy-resf) for config initialization, c… |
+| 2026-12-17 06:38:10 | [simbiguity-snow](https://crates.io/crates/simbiguity-snow) | 0.4.0 | 0 | Snowfall accumulation, snowpack densification, energy-balance melting, frost, a… |
+| 2026-12-17 06:38:31 | [kauthnz-jose](https://crates.io/crates/kauthnz-jose) | 0.1.0 | 0 | JWS, JWK and JWT where the algorithm belongs to the key |
+| 2026-12-17 06:39:15 | [plexus-mcp](https://crates.io/crates/plexus-mcp) | 0.1.0-rc.1 | 0 | Expose native Plexus Layers activations as Model Context Protocol tools |
+| 2026-12-17 06:39:58 | [bald-pe-incr-metadata](https://crates.io/crates/bald-pe-incr-metadata) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 06:40:17 | [reforge-glib-replacement](https://crates.io/crates/reforge-glib-replacement) | 0.1.0 | 0 | Validate GLib regex replacement templates and expand numbered or named captures… |
+| 2026-12-17 06:45:33 | [crawlora-nascar](https://crates.io/crates/crawlora-nascar) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted NASCAR API. Access race schedules, trac… |
+| 2026-12-17 06:45:41 | [kyubi-adapter](https://crates.io/crates/kyubi-adapter) | 0.1.0 | 0 | Name reservation for kyubi-adapter, the planned renamed form of the existing ma… |
+| 2026-12-17 06:46:01 | [lean-rs-host-contract](https://crates.io/crates/lean-rs-host-contract) | 0.17.0 | 0 | Link-free Lean prover shim signatures, fingerprints and request limits. |
+| 2026-12-17 06:46:17 | [lean-rs-host-native](https://crates.io/crates/lean-rs-host-native) | 0.17.0 | 0 | Attested Lean prover imports, native shim calls and worker export contracts. |
+| 2026-12-17 06:47:14 | [crust-logging](https://crates.io/crates/crust-logging) | 0.1.0 | 0 | Shared tracing subscriber initialization and [logging].level extraction for Cru… |
+| 2026-12-17 06:47:26 | [crust-marketplace](https://crates.io/crates/crust-marketplace) | 0.1.0 | 0 | Plugin marketplace manifest, archive verification, signature checking, and depe… |
+| 2026-12-17 06:47:57 | [crust-recordstream](https://crates.io/crates/crust-recordstream) | 0.1.0 | 0 | Reusable async transport-transparent waveform consumer (shm://, slink://, slink… |
+| 2026-12-17 06:48:19 | [crust-auth](https://crates.io/crates/crust-auth) | 0.1.0 | 0 | Pure-Rust zero-unsafe shared authentication library (SHA-256 userpass, RFC 7616… |
+| 2026-12-17 06:48:19 | [simbiguity-stigmergy](https://crates.io/crates/simbiguity-stigmergy) | 0.4.0 | 0 | Ant foraging and Physarum slime-mould transport networks through stigmergy: sha… |
+| 2026-12-17 06:49:13 | [plexus-store-engine](https://crates.io/crates/plexus-store-engine) | 0.1.0-rc.1 | 0 | The one SQLite of a page: plexus:store/sql over rusqlite, its files the host's.… |
+| 2026-12-17 06:49:58 | [bald-pe-incr-pseudo-live](https://crates.io/crates/bald-pe-incr-pseudo-live) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 06:50:56 | [reforge-x11-geometry](https://crates.io/crates/reforge-x11-geometry) | 0.1.0 | 0 | Parse X11 window geometry strings without Xlib, preserving omitted dimensions a… |
+| 2026-12-17 06:53:53 | [astrolabel-core](https://crates.io/crates/astrolabel-core) | 1.0.0 | 0 | Self-locating halftone charts: code, encoder, decoder |
+| 2026-12-17 06:54:18 | [astrolabel](https://crates.io/crates/astrolabel) | 1.0.0 | 0 | Self-locating halftone charts: encode, decode, simulate |
+| 2026-12-17 06:55:41 | [kyubi-guest](https://crates.io/crates/kyubi-guest) | 0.1.0 | 0 | Name reservation for kyubi-guest, the planned renamed form of the existing mas-… |
+| 2026-12-17 06:57:58 | [frit-color](https://crates.io/crates/frit-color) | 0.1.0 | 0 | Linear and gamma-encoded RGBA colors that deserialize from hex strings, integer… |
+| 2026-12-17 06:57:59 | [frit-layout](https://crates.io/crates/frit-layout) | 0.1.0 | 0 | The layout engine of the frit GUI library (internal: use frit) |
+| 2026-12-17 06:58:00 | [frit-asset](https://crates.io/crates/frit-asset) | 0.1.0 | 0 | Asset loading for the frit GUI library (internal: use frit) |
+| 2026-12-17 06:58:00 | [frit-wgpu](https://crates.io/crates/frit-wgpu) | 0.1.0 | 0 | The wgpu helpers of the frit GUI library (internal: use frit) |
+| 2026-12-17 06:58:02 | [frit-theme](https://crates.io/crates/frit-theme) | 0.1.0 | 0 | Themes for the frit GUI library: typed roles, the theme file format, extensions… |
+| 2026-12-17 06:58:26 | [simbiguity-surf](https://crates.io/crates/simbiguity-surf) | 0.4.0 | 0 | Coastal surf-zone hydrodynamics: exact gravity-wave dispersion and shoaling, Sn… |
+| 2026-12-17 06:59:17 | [plexus-watch](https://crates.io/crates/plexus-watch) | 0.1.0-rc.1 | 0 | A read followed: an extension of #[plexus::activation] that serves a read's ans… |
+| 2026-12-17 06:59:57 | [bald-pe-incr-root-patch](https://crates.io/crates/bald-pe-incr-root-patch) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 07:00:32 | [crawlora-spothero](https://crates.io/crates/crawlora-spothero) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted SpotHero API. Access parking facilities… |
+| 2026-12-17 07:04:47 | [reforge-xcursor-bitmap](https://crates.io/crates/reforge-xcursor-bitmap) | 0.1.0 | 0 | Decode X10 and X11 cursor bitmaps from XBM text and reproduce the 32-digit iden… |
+| 2026-12-17 07:04:51 | [kube-oxide](https://crates.io/crates/kube-oxide) | 0.1.0 | 0 | A Rust port of k9s: fast terminal UI for Kubernetes with k9s keybindings, confi… |
+| 2026-12-17 07:05:41 | [kyubi-firecracker](https://crates.io/crates/kyubi-firecracker) | 0.1.0 | 0 | Name reservation for kyubi-firecracker, the planned renamed form of the existin… |
+| 2026-12-17 07:07:36 | [camera-entropy](https://crates.io/crates/camera-entropy) | 0.1.0 | 0 | Camera-sensor true random number generator: shot-noise model, calibration, heal… |
+| 2026-12-17 07:07:46 | [vernam-otp](https://crates.io/crates/vernam-otp) | 0.1.0 | 0 | One-time-pad engine: pad at rest, no-reuse spending, XOR envelopes with a one-t… |
+| 2026-12-17 07:08:35 | [simbiguity-terrain](https://crates.io/crates/simbiguity-terrain) | 0.4.0 | 0 | Deterministic landscape evolution engine: tectonic uplift, Braun-Willett implic… |
+| 2026-12-17 07:08:52 | [frit](https://crates.io/crates/frit) | 0.1.0 | 0 | A retained-mode GUI library that enforces good UI practice: widgets, layout, in… |
+| 2026-12-17 07:09:39 | [plexus-transport-webrtc](https://crates.io/crates/plexus-transport-webrtc) | 0.1.0-rc.1 | 0 | Ordered Plexus links over WebRTC, bound to an authenticated signaling session |
+| 2026-12-17 07:09:57 | [bald-pe-incr-symtab](https://crates.io/crates/bald-pe-incr-symtab) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 07:14:34 | [reforge-fc-weight](https://crates.io/crates/reforge-fc-weight) | 0.1.0 | 0 | Convert fractional and integer font weights between OpenType and Fontconfig sca… |
+| 2026-12-17 07:15:33 | [crawlora-hemmings](https://crates.io/crates/crawlora-hemmings) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Hemmings API. Access collector vehicle… |
+| 2026-12-17 07:15:41 | [kyubi-bin](https://crates.io/crates/kyubi-bin) | 0.1.0 | 0 | Name reservation for kyubi-bin, the planned renamed form of the existing mas-bi… |
+| 2026-12-17 07:17:16 | [shadowbook-core](https://crates.io/crates/shadowbook-core) | 0.1.0 | 0 | Shared domain types of Shadowbook, a local paper exchange that mirrors Hyperliq… |
+| 2026-12-17 07:17:16 | [shadowbook-signing](https://crates.io/crates/shadowbook-signing) | 0.1.0 | 0 | Hyperliquid L1 and user-signed action signatures, as Shadowbook checks them |
+| 2026-12-17 07:17:17 | [shadowbook-engine](https://crates.io/crates/shadowbook-engine) | 0.1.0 | 0 | Deterministic paper-exchange engine of Shadowbook: matching, queue model, margi… |
+| 2026-12-17 07:17:18 | [shadowbook-types](https://crates.io/crates/shadowbook-types) | 0.1.0 | 0 | Hyperliquid wire types (info, exchange, websocket) used by Shadowbook |
+| 2026-12-17 07:17:19 | [shadowbook-feed](https://crates.io/crates/shadowbook-feed) | 0.1.0 | 0 | Hyperliquid's public mainnet market data as a stream of events, for Shadowbook |
+| 2026-12-17 07:18:17 | [testing-for-rust-laravel](https://crates.io/crates/testing-for-rust-laravel) | 0.1.0 | 0 | Test helpers for Laravel Rust packages: a package test app, runtime dependency… |
+| 2026-12-17 07:18:44 | [simbiguity-texture](https://crates.io/crates/simbiguity-texture) | 0.4.0 | 0 | Zero-dependency, no_std procedural textures for simbiguity: tileable seeded noi… |
+| 2026-12-17 07:19:00 | [proxy-import-wireguard](https://crates.io/crates/proxy-import-wireguard) | 1.0.0 | 0 | WireGuard and AmneziaWG configuration importer |
+| 2026-12-17 07:19:12 | [proxy-import-mobile-cleartext](https://crates.io/crates/proxy-import-mobile-cleartext) | 1.0.0 | 0 | NapsternetV, HA Tunnel Plus, HTTP Injector, HTTP Custom, and cleartext mobile t… |
+| 2026-12-17 07:19:13 | [package-toolkit-for-rust-laravel](https://crates.io/crates/package-toolkit-for-rust-laravel) | 0.1.0 | 0 | Building blocks for Laravel Rust packages: translations with en/sk files, the r… |
+| 2026-12-17 07:19:19 | [plexus-gate](https://crates.io/crates/plexus-gate) | 0.1.0-rc.1 | 0 | A browser's door to a Plexus service: an HTTP request upgraded to a WebSocket a… |
+| 2026-12-17 07:19:20 | [frit-app](https://crates.io/crates/frit-app) | 0.1.0 | 0 | The API desktop apps built with the frit GUI library are written against, share… |
+| 2026-12-17 07:19:29 | [proxy-import](https://crates.io/crates/proxy-import) | 1.0.0 | 0 | Feature-selectable facade for reusable proxy and VPN importers |
+| 2026-12-17 07:19:52 | [addresses-for-rust-laravel](https://crates.io/crates/addresses-for-rust-laravel) | 0.1.0 | 0 | Addresses for Laravel Rust models: typed address books, one primary per type, s… |
+| 2026-12-17 07:19:58 | [bald-pe-incr-unwinds](https://crates.io/crates/bald-pe-incr-unwinds) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 07:20:27 | [onboarding-for-rust-laravel](https://crates.io/crates/onboarding-for-rust-laravel) | 0.1.0 | 0 | Define and track multiple onboarding flows for your Laravel Rust application: o… |
+| 2026-12-17 07:21:06 | [likes-for-rust-laravel](https://crates.io/crates/likes-for-rust-laravel) | 0.1.0 | 0 | Likes and reactions for Laravel Rust models: race-safe toggles, one-reaction sw… |
 
 ## Data source
 

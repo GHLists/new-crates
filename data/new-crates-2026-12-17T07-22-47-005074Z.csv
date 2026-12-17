@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T06:19:57.8687Z,bald-pe-incr-emit,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T06:20:11.994324Z,chipacabra-core,0.1.0,0,0,https://github.com/Xopoiii/chipacabra,"UI-agnostic core for chipacabra: scanning, matching and update providers"
+2026-12-17T06:20:27.643552Z,chipacabra-cli,0.1.0,0,0,https://github.com/Xopoiii/chipacabra,Command line frontend for chipacabra
+2026-12-17T06:25:41.070685Z,kyubi-tools,0.1.0,0,0,,"Name reservation for kyubi-tools, the planned renamed form of the existing mas-tools crate; placeholder only, no functionality."
+2026-12-17T06:26:20.190408Z,reforge-fpc-path,0.1.0,0,0,,"Split byte paths and replace file extensions using Free Pascal 3.2.2 Linux SysUtils rules, including mixed separators and UNC shares."
+2026-12-17T06:26:26.722648Z,spacy-resf-llm,1.0.0,0,0,https://github.com/luxiant/spacy,"Structured LLM pipeline components (LLMWrapper, minijinja prompt templates, sharding, cache, and REST/HF/mock/external backends) for spacy-resf"
+2026-12-17T06:28:36.899811Z,rusty_wires_kernels,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,"ChaCha20 and Poly1305 shaped for packets: the vector code under rusty_wires, with portable twins"
+2026-12-17T06:28:38.839509Z,rusty_wires_tun,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,The Linux tunnel interface and marked UDP sockets under rusty_wires
+2026-12-17T06:28:41.168091Z,rusty_wires_proto,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,"The WireGuard protocol core in pure Rust: no I/O, no_std, no unsafe"
+2026-12-17T06:28:43.54022Z,rusty_wires_engine,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,"WireGuard peers, timers and routing in pure Rust: everything a tunnel decides, with no I/O"
+2026-12-17T06:28:45.863791Z,rusty_wires_conf,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,"WireGuard's configuration files and control protocol, read and written in pure Rust"
+2026-12-17T06:28:48.18399Z,rusty_wires,0.1.0,0,0,https://github.com/Remade-With-Rust/rusty_wires,"A WireGuard tunnel and its tool in pure Rust, in place of wireguard-go and wg"
+2026-12-17T06:29:03.172926Z,simbiguity-sky,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Where the sun is for any date, time and place, how bright and what colour daylight is after the atmosphere, and the colour of the clear sky."
+2026-12-17T06:29:34.184477Z,plexus-watch-macros,0.1.0-rc.1,0,0,,"#[watchable]: a read marked #[watch(on = [..])] gains a companion that follows it, written as plain activation code above #[plexus::activation]"
+2026-12-17T06:29:42.085927Z,plexus-credentials,0.1.0-rc.1,0,0,,"Credential kinds: each verifies what a client presents and answers the principal it proves. One feature a kind, none on by default."
+2026-12-17T06:29:58.125461Z,bald-pe-incr-guard,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T06:30:30.208987Z,plexus-dispatch,0.1.0-rc.1,0,0,,"A coding agent started in a virtual terminal on this machine, its screen watched and typed into over Plexus."
+2026-12-17T06:30:30.370608Z,crawlora-openf1,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-openf1,"Async Rust client for Crawlora's hosted OpenF1 API. Access Formula 1 meetings, session results, lap data, telemetry, positions, and team radio. Requires a Crawlora API key."
+2026-12-17T06:30:44.039384Z,plexus-connections,0.1.0-rc.1,0,0,,"Connect, accept, replace and remove services while a Plexus application runs"
+2026-12-17T06:32:03.482834Z,shogen,0.1.0,0,0,https://github.com/sthunter/shogen,Local-first planning and plan-execution assistant for AI coding agents
+2026-12-17T06:35:14.527039Z,commkit-term,0.2.0,0,0,https://github.com/commkit-rs/commkit-term,Allocation-free terminal parsing and output for commkit
+2026-12-17T06:35:30.377886Z,axe-service,0.13.0,0,0,https://github.com/popodidi/axe,"axe's service layer: the operation registry the HTTP API and the CLI are derived from, and the one place their access checks run"
+2026-12-17T06:35:41.518722Z,kyubi-runtime,0.1.0,0,0,,"Name reservation for kyubi-runtime, the planned renamed form of the existing mas-runtime crate; placeholder only, no functionality."
+2026-12-17T06:36:41.424841Z,spacy-resf-cli,1.0.0,0,0,https://github.com/luxiant/spacy,"Pure safe Rust command-line interface (spacy-resf) for config initialization, conversion, training, evaluation, packaging, and model download"
+2026-12-17T06:38:10.805494Z,simbiguity-snow,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Snowfall accumulation, snowpack densification, energy-balance melting, frost, and Stefan's law lake ice growth, zero-dependency and #![no_std]."
+2026-12-17T06:38:31.219352Z,kauthnz-jose,0.1.0,0,0,https://github.com/KAuthNZ/jose,"JWS, JWK and JWT where the algorithm belongs to the key"
+2026-12-17T06:39:15.857037Z,plexus-mcp,0.1.0-rc.1,0,0,,Expose native Plexus Layers activations as Model Context Protocol tools
+2026-12-17T06:39:58.060215Z,bald-pe-incr-metadata,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T06:40:17.881924Z,reforge-glib-replacement,0.1.0,0,0,,"Validate GLib regex replacement templates and expand numbered or named captures, escapes and case changes without linking to GLib."
+2026-12-17T06:45:33.251946Z,crawlora-nascar,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-nascar,"Async Rust client for Crawlora's hosted NASCAR API. Access race schedules, tracks, weekend results, driver standings, and lap data. Requires a Crawlora API key."
+2026-12-17T06:45:41.720683Z,kyubi-adapter,0.1.0,0,0,,"Name reservation for kyubi-adapter, the planned renamed form of the existing mas-adapter crate; placeholder only, no functionality."
+2026-12-17T06:46:01.860611Z,lean-rs-host-contract,0.17.0,0,0,https://github.com/jcreinhold/lean-rs-host,"Link-free Lean prover shim signatures, fingerprints and request limits."
+2026-12-17T06:46:17.62946Z,lean-rs-host-native,0.17.0,0,0,https://github.com/jcreinhold/lean-rs-host,"Attested Lean prover imports, native shim calls and worker export contracts."
+2026-12-17T06:47:14.518957Z,crust-logging,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,Shared tracing subscriber initialization and [logging].level extraction for CrustComP plugins
+2026-12-17T06:47:26.101159Z,crust-marketplace,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"Plugin marketplace manifest, archive verification, signature checking, and dependency resolution for CrustComP"
+2026-12-17T06:47:57.95823Z,crust-recordstream,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"Reusable async transport-transparent waveform consumer (shm://, slink://, slinks://, auto) with OverrunGap backfill and atomic state files"
+2026-12-17T06:48:19.413726Z,crust-auth,0.1.0,0,0,https://github.com/kroniz-utab/crustcomp-sdk,"Pure-Rust zero-unsafe shared authentication library (SHA-256 userpass, RFC 7616 HTTP Digest, JWT/OIDC/JWKS, and stateless HMAC EIDA Auth Bridge)"
+2026-12-17T06:48:19.612788Z,simbiguity-stigmergy,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Ant foraging and Physarum slime-mould transport networks through stigmergy: shared diffusing/evaporating trail fields, Deneubourg double-bridge ant colonies, Jones motorised slime-mould agents, and T…"
+2026-12-17T06:49:13.482306Z,plexus-store-engine,0.1.0-rc.1,0,0,,"The one SQLite of a page: plexus:store/sql over rusqlite, its files the host's. Built once, to wasm, and shared by every activation that stores."
+2026-12-17T06:49:58.129459Z,bald-pe-incr-pseudo-live,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T06:50:56.617157Z,reforge-x11-geometry,0.1.0,0,0,,"Parse X11 window geometry strings without Xlib, preserving omitted dimensions and the edge difference between +0 and -0."
+2026-12-17T06:53:53.622021Z,astrolabel-core,1.0.0,0,0,https://github.com/jeffbreidenbach/astrolabel,"Self-locating halftone charts: code, encoder, decoder"
+2026-12-17T06:54:18.491821Z,astrolabel,1.0.0,0,0,https://github.com/jeffbreidenbach/astrolabel,"Self-locating halftone charts: encode, decode, simulate"
+2026-12-17T06:55:41.539045Z,kyubi-guest,0.1.0,0,0,,"Name reservation for kyubi-guest, the planned renamed form of the existing mas-guest crate; placeholder only, no functionality."
+2026-12-17T06:57:58.450253Z,frit-color,0.1.0,0,0,https://github.com/plish-plash/frit,"Linear and gamma-encoded RGBA colors that deserialize from hex strings, integers or byte arrays, and can be passed to shaders"
+2026-12-17T06:57:59.188887Z,frit-layout,0.1.0,0,0,https://github.com/plish-plash/frit,The layout engine of the frit GUI library (internal: use frit)
+2026-12-17T06:58:00.223278Z,frit-asset,0.1.0,0,0,https://github.com/plish-plash/frit,Asset loading for the frit GUI library (internal: use frit)
+2026-12-17T06:58:00.879818Z,frit-wgpu,0.1.0,0,0,https://github.com/plish-plash/frit,The wgpu helpers of the frit GUI library (internal: use frit)
+2026-12-17T06:58:02.07365Z,frit-theme,0.1.0,0,0,https://github.com/plish-plash/frit,"Themes for the frit GUI library: typed roles, the theme file format, extensions, and built-in light and dark themes"
+2026-12-17T06:58:26.231495Z,simbiguity-surf,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Coastal surf-zone hydrodynamics: exact gravity-wave dispersion and shoaling, Snell refraction, Iribarren breaker classification, McCowan and Battjes–Janssen wave breaking, Longuet-Higgins & Stewart r…"
+2026-12-17T06:59:17.247438Z,plexus-watch,0.1.0-rc.1,0,0,,A read followed: an extension of #[plexus::activation] that serves a read's answer now and again each time it changes
+2026-12-17T06:59:57.538686Z,bald-pe-incr-root-patch,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T07:00:32.585454Z,crawlora-spothero,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-spothero,"Async Rust client for Crawlora's hosted SpotHero API. Access parking facilities, airport listings, event parking, and hourly and monthly searches. Requires a Crawlora API key."
+2026-12-17T07:04:47.028973Z,reforge-xcursor-bitmap,0.1.0,0,0,,Decode X10 and X11 cursor bitmaps from XBM text and reproduce the 32-digit identifier printed by xcursorgen -image.
+2026-12-17T07:04:51.350905Z,kube-oxide,0.1.0,0,0,https://github.com/sahilmgandhi/kube-oxide,"A Rust port of k9s: fast terminal UI for Kubernetes with k9s keybindings, config, and an agent-friendly CLI/MCP surface"
+2026-12-17T07:05:41.000331Z,kyubi-firecracker,0.1.0,0,0,,"Name reservation for kyubi-firecracker, the planned renamed form of the existing mas-firecracker crate; placeholder only, no functionality."
+2026-12-17T07:07:36.661841Z,camera-entropy,0.1.0,0,0,https://github.com/andrewschreiber/camera-entropy,"Camera-sensor true random number generator: shot-noise model, calibration, health tests, Toeplitz extraction (UNAUDITED)"
+2026-12-17T07:07:46.81854Z,vernam-otp,0.1.0,0,0,https://github.com/andrewschreiber/vernam-otp,"One-time-pad engine: pad at rest, no-reuse spending, XOR envelopes with a one-time Poly1305 MAC (UNAUDITED)"
+2026-12-17T07:08:35.796006Z,simbiguity-terrain,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Deterministic landscape evolution engine: tectonic uplift, Braun-Willett implicit stream-power river incision, priority-flood lakes, D8 and multiple-flow-direction accumulation, hillslope diffusion,…"
+2026-12-17T07:08:52.770056Z,frit,0.1.0,0,0,https://github.com/plish-plash/frit,"A retained-mode GUI library that enforces good UI practice: widgets, layout, input, accessibility and rendering on wgpu"
+2026-12-17T07:09:39.232082Z,plexus-transport-webrtc,0.1.0-rc.1,0,0,,"Ordered Plexus links over WebRTC, bound to an authenticated signaling session"
+2026-12-17T07:09:57.483119Z,bald-pe-incr-symtab,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T07:14:34.738677Z,reforge-fc-weight,0.1.0,0,0,,"Convert fractional and integer font weights between OpenType and Fontconfig scales, matching Fontconfig 2.15.0 without native libraries."
+2026-12-17T07:15:33.196921Z,crawlora-hemmings,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-hemmings,"Async Rust client for Crawlora's hosted Hemmings API. Access collector vehicle classifieds, auctions, parts, price guides, dealers, and events. Requires a Crawlora API key."
+2026-12-17T07:15:41.550778Z,kyubi-bin,0.1.0,0,0,,"Name reservation for kyubi-bin, the planned renamed form of the existing mas-bin crate; placeholder only, no functionality."
+2026-12-17T07:17:16.280275Z,shadowbook-core,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,"Shared domain types of Shadowbook, a local paper exchange that mirrors Hyperliquid"
+2026-12-17T07:17:16.666598Z,shadowbook-signing,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,"Hyperliquid L1 and user-signed action signatures, as Shadowbook checks them"
+2026-12-17T07:17:17.918412Z,shadowbook-engine,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,"Deterministic paper-exchange engine of Shadowbook: matching, queue model, margin, funding"
+2026-12-17T07:17:18.45084Z,shadowbook-types,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,"Hyperliquid wire types (info, exchange, websocket) used by Shadowbook"
+2026-12-17T07:17:19.475987Z,shadowbook-feed,0.1.0,0,0,https://github.com/DevSingh05/Shadowbook,"Hyperliquid's public mainnet market data as a stream of events, for Shadowbook"
+2026-12-17T07:18:17.701882Z,testing-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/testing-for-rust-laravel,"Test helpers for Laravel Rust packages: a package test app, runtime dependency policy, golden fixtures, en/sk translation parity, no class names over the wire, and API reach checks."
+2026-12-17T07:18:44.55428Z,simbiguity-texture,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Zero-dependency, no_std procedural textures for simbiguity: tileable seeded noise, normal maps from height maps, and a material library (oak, walnut, floorboards, plaster, damask wallpaper, brass)."
+2026-12-17T07:19:00.766424Z,proxy-import-wireguard,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,WireGuard and AmneziaWG configuration importer
+2026-12-17T07:19:12.615914Z,proxy-import-mobile-cleartext,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,"NapsternetV, HA Tunnel Plus, HTTP Injector, HTTP Custom, and cleartext mobile tunnel importers"
+2026-12-17T07:19:13.491995Z,package-toolkit-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/package-toolkit-for-rust-laravel,"Building blocks for Laravel Rust packages: translations with en/sk files, the request locale, fail-loud config values and secrets."
+2026-12-17T07:19:19.504373Z,plexus-gate,0.1.0-rc.1,0,0,,A browser's door to a Plexus service: an HTTP request upgraded to a WebSocket and served as whoever the application's resolver answers.
+2026-12-17T07:19:20.422885Z,frit-app,0.1.0,0,0,https://github.com/plish-plash/frit,"The API desktop apps built with the frit GUI library are written against, shared by its backends"
+2026-12-17T07:19:29.156265Z,proxy-import,1.0.0,0,0,https://github.com/hosmaznazfar/proxy-importers,Feature-selectable facade for reusable proxy and VPN importers
+2026-12-17T07:19:52.200483Z,addresses-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/addresses-for-rust-laravel,"Addresses for Laravel Rust models: typed address books, one primary per type, soft deletes and country names."
+2026-12-17T07:19:58.110158Z,bald-pe-incr-unwinds,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T07:20:27.754833Z,onboarding-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/onboarding-for-rust-laravel,"Define and track multiple onboarding flows for your Laravel Rust application: ordered steps, progress, sections, dismissals, completion events and a redirecting middleware."
+2026-12-17T07:21:06.583706Z,likes-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/likes-for-rust-laravel,"Likes and reactions for Laravel Rust models: race-safe toggles, one-reaction switching, summaries, ranking and broadcasts."
