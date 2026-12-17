@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T00:19:58.158075Z,bald-wasm-lib,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T00:20:41.730173Z,system-rs,0.1.0,0,0,https://github.com/akkaze/system-rs,SystemC 风格硬件建模接口（预留名称）：当前与 systemc-rs 完全一致，后续支持可选 Rust 内核或 SystemC 内核
+2026-12-17T00:21:27.624928Z,onrush,0.63.1,0,0,https://github.com/onrush-rs/onrush,"rush — a productive, safe, batteries-included web framework for Rust. Rust + Ash, in the shape of Phoenix. This umbrella crate re-exports the whole framework behind one prelude."
+2026-12-17T00:23:20.12201Z,lucille-settings-derive,0.1.0,0,0,,Derive macros for Lucille settings.
+2026-12-17T00:23:32.300527Z,lucille-settings,0.1.0,0,0,,Settings provider for Lucille applications.
+2026-12-17T00:25:26.220291Z,crawlora-shopify,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-shopify,"Async Rust client for Crawlora's hosted Shopify API. Access store metadata, products, collections, pages, and sitemaps. Requires a Crawlora API key."
+2026-12-17T00:26:56.782918Z,lucille-settings-gpui,0.1.0,0,0,,GPUI settings window for Lucille applications.
+2026-12-17T00:27:57.425238Z,reforge-zipmap,0.1.0,0,0,,Validate legacy Redis RDB zipmap hashes and read binary fields and values without copying or allocating.
+2026-12-17T00:28:50.23631Z,simbiguity-chemistry,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic reaction-rate engine: half-lives, Arrhenius temperature dependence and light-dose fading, for ink that browns, paper that scorches and paint that fades."
+2026-12-17T00:29:39.442708Z,dudko-agent,0.1.0,0,0,https://github.com/dudko-dev/agents,A tool-using planning agent (plan -> execute -> replan -> synthesize): the Rust port of the @dudko.dev agent core
+2026-12-17T00:29:59.112401Z,bald-elf-archive-prepare,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T00:31:35.461481Z,onrush-cli,0.63.1,0,0,https://github.com/onrush-rs/onrush,"The `rush` command-line tool: scaffold apps, generate resources, and more."
+2026-12-17T00:33:57.364265Z,klarion-axum,1.0.1,0,0,https://github.com/klarionsh/klarion-axum,Official Klarion Guard Rust and Axum Anti-AI-Agent security SDK.
+2026-12-17T00:36:25.373168Z,pindakaas-minisat,0.1.0,0,0,https://github.com/pindakaashq/pindakaas,build of the MiniSat SAT solver with IPASIR-UP for the pindakaas crate
+2026-12-17T00:38:15.482303Z,plimsoll-macros,0.1.0,0,0,https://github.com/bradwestness/plimsoll,"Procedural macros for Plimsoll VerifiedMark (*.rs.v.md) cores, shells, and Markdown example test generation"
+2026-12-17T00:38:26.496791Z,plimsoll,0.1.0,0,0,https://github.com/bradwestness/plimsoll,Zero-bloat no_std dev/test crate for Plimsoll VerifiedMark (*.rs.v.md) example test generation and deterministic SimHost
+2026-12-17T00:38:36.258696Z,plimsoll-core,0.1.0,0,0,https://github.com/bradwestness/plimsoll,"VerifiedMark (*.rs.v.md) parser, syn capability analyzer, Z3 SMT prover, FSM verifier, and MCP oracle for Plimsoll"
+2026-12-17T00:38:57.816326Z,simbiguity-ciphers,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Classical ciphers: Caesar shift, keyword substitution, Vigenere and frequency analysis."
+2026-12-17T00:39:58.236039Z,bald-elf-provide-facts,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T00:40:23.745818Z,crawlora-etsy,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-etsy,"Async Rust client for Crawlora's hosted Etsy API. Access marketplace listings, shops, product discovery, and reviews. Requires a Crawlora API key."
+2026-12-17T00:43:12.400857Z,kalos,0.1.0,0,0,https://github.com/almanaculum/kalos,"Relayed research briefs to AsciiDoc, HTML, LaTeX, and PDF"
+2026-12-17T00:43:14.690538Z,kalos-display,0.1.0,0,0,https://github.com/almanaculum/kalos,Bounded raster views and host-owned image shaders for Kalos
+2026-12-17T00:47:34.955885Z,reforge-redis-intset,0.1.0,0,0,,"Validate, search and edit Redis intset payloads in caller-provided byte buffers without allocation."
+2026-12-17T00:47:46.831254Z,rdf-jsonld-codec,0.0.1,0,0,https://github.com/legra-ai/rdf-jsonld-codec,Asynchronous JSON-LD dataset codec
+2026-12-17T00:48:08.055399Z,simbiguity-circuits,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A DC circuit engine for education: batteries, resistors, bulbs, switches and wires, solved by Modified Nodal Analysis, with diagnostics a learner can understand."
+2026-12-17T00:49:58.153074Z,bald-elf-replan,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T00:51:48.875292Z,ala-queue,0.3.0,0,0,https://tangled.org/beeauvin.com/ala,"A ring of fixed capacity, made once, that gives back what it takes in the order taken."
+2026-12-17T00:51:53.06459Z,chematic-names-cjk,1.3.8,0,0,https://github.com/kent-tokyo/chematic,"Offline Japanese/Chinese/Korean compound-name dictionary (from Wikidata, CC0) for chematic-resolver"
+2026-12-17T00:51:53.356Z,ala-supervisor-macros,0.3.0,0,0,https://tangled.org/beeauvin.com/ala,"The macros of ala-supervisor: #[supervisor], #[ephemeral] and #[root]. Use them through ala-supervisor or ala."
+2026-12-17T00:52:04.749491Z,ala-supervisor,0.3.0,0,0,https://tangled.org/beeauvin.com/ala,"A fixed tree of processes, trees and sources that answers every event it takes exactly once, starting a child again when it fails."
+2026-12-17T00:52:07.293264Z,ala-runtime,0.3.0,0,0,https://tangled.org/beeauvin.com/ala,"Runs a program's root supervisor on its own threads: one that decides, a pool for work that waits, and a pool for other work, until its root finishes, a tree gives up, or a signal stops it."
+2026-12-17T00:52:15.816718Z,iris-calls,0.1.1,0,0,https://git.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/iris-calls,"Shared pure-P2P Iris Call Protocol (IC04/IC4B/IC4C), SFrame ChaCha20-Poly1305 E2EE, blind forwarding, sharded topology, receiver subscriptions, and sans-IO group call session."
+2026-12-17T00:52:17.163913Z,chematic-resolver,1.3.8,0,0,https://github.com/kent-tokyo/chematic,"Compound identifier resolver for chematic (names in any language, CAS, SMILES, InChIKey) — network is opt-in"
+2026-12-17T00:52:58.376427Z,cargo-plimsoll,0.1.0,0,0,https://github.com/bradwestness/plimsoll,"Cargo subcommand (cargo plimsoll) for VerifiedMark (*.rs.v.md) capability confinement, Z3 formal proofs, and MCP oracle"
+2026-12-17T00:54:39.7008Z,genomics-core,0.1.0,0,0,https://github.com/koensci/genomics-rs,"Pure-Rust low-level genomics primitives: zero-copy mmap containers, 2-bit DNA & 8-wide SWAR minimizers, cache-line blocked Bloom filters, UMI/sharded dedup, Wave-0 adapter trimming, Kogge-Stone bande…"
+2026-12-17T00:55:06.641897Z,genomics-qc,0.1.0,0,0,https://github.com/koensci/genomics-rs,"Assay-agnostic pure-Rust genomics sample QC: DepMap/CCLE cell-line authentication, 2-line BIC mixture deconvolution, truncation-conditioned VerifyBamID contamination MLE, cross-assay kinship, .fpdb v…"
+2026-12-17T00:55:13.786547Z,imux-vt100,0.18.1,0,0,https://github.com/rangertaha/imux,vt100 0.18.1 with the patches imux needs. Use vt100 itself unless you need them.
+2026-12-17T00:55:24.138392Z,genomics-anno,0.1.0,0,0,https://github.com/koensci/genomics-rs,"Zero-copy companion annotation DB reader/builder (100% backwards-compatible with Loris .lann v1 and Spurfowl .sann v1) and zero-FASTA pipelined GENCODE GTF2.2 ORF, HGVS c./p., and 50-nt EJC NMD annot…"
+2026-12-17T00:55:26.490708Z,crawlora-shopee,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-shopee,"Async Rust client for Crawlora's hosted Shopee API. Access regional storefronts, categories, flash sales, shop discovery, and search hints. Requires a Crawlora API key."
+2026-12-17T00:55:50.137136Z,imux-rune,0.14.2,0,0,https://github.com/rangertaha/imux,rune 0.14.2 with the patches imux needs. Use rune itself unless you need them.
+2026-12-17T00:56:05.179245Z,imux-libp2p-stream,0.5.0-alpha,0,0,https://github.com/rangertaha/imux,libp2p-stream 0.5.0-alpha with the patches imux needs. Use libp2p-stream itself unless you need them.
+2026-12-17T00:58:18.637695Z,simbiguity-epidemics,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Epidemic spread on contact networks and populations: deterministic SIR and SEIR compartments, exact Kermack-McKendrick final size and herd immunity threshold, seeded stochastic Gillespie SIR, Erdős-R…"
+2026-12-17T00:59:58.440349Z,bald-layout-build-options,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T01:08:14.798741Z,reforge-ziplist,0.1.0,0,0,,Validate legacy Redis ziplists and read signed integers and borrowed byte strings in both directions with byte offsets.
+2026-12-17T01:08:27.405775Z,simbiguity-evolution,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Evolution & Peppered Moth: Population genetics: Hardy-Weinberg, Wright-Fisher drift, Kimura selection, mutation-selection balance, spatial clines, and peppered moth camouflage"
+2026-12-17T01:09:58.066877Z,bald-macho-incr-sign,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T01:10:34.502571Z,crawlora-shein,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-shein,"Async Rust client for Crawlora's hosted SHEIN API. Access country catalogs, brands, product categories, search, deals, and storefronts. Requires a Crawlora API key."
+2026-12-17T01:12:25.905128Z,arborsum-core,0.1.0,0,0,https://github.com/EthanNOV56/ArborSum,"Zero-dependency L0 primitives for ArborSum: SIMD histograms, streaming quantization/EFB, flat trees, CPU inference, and model codecs"
+2026-12-17T01:12:28.09839Z,arborsum-forest,0.1.0,0,0,https://github.com/EthanNOV56/ArborSum,"Decision tree ensemble algorithms (CART, Random Forest, ExtraTrees, Isolation Forest) for ArborSum"
+2026-12-17T01:12:29.983789Z,arborsum-gbdt,0.1.0,0,0,https://github.com/EthanNOV56/ArborSum,Histogram gradient boosted decision trees for ArborSum
+2026-12-17T01:12:31.30466Z,arborsum-shap,0.1.0,0,0,https://github.com/EthanNOV56/ArborSum,Exact TreeSHAP and Linear TreeSHAP interpretability algorithms for ArborSum
+2026-12-17T01:12:33.424146Z,arborsum,0.1.0,0,0,https://github.com/EthanNOV56/ArborSum,"Pure-Rust, CPU-first tree-model suite facade crate"
+2026-12-17T01:16:41.193591Z,servo-agent-plugin-secrets,0.2.0,0,0,https://github.com/brandonburrus/servo,Keychain-backed secret storage and redaction for the model boundary
+2026-12-17T01:18:38.472982Z,simbiguity-films,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Soap Films and Bubbles: Soap-film drainage to black film, Airy interference colours, catenoid minimal surfaces, Plateau's laws, and 2D von Neumann foam coarsening"
+2026-12-17T01:19:58.124845Z,bald-output-rel,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T01:20:04.61489Z,linearspan,0.0.1,0,0,,"Numerical linear algebra in Rust, starting with the Euclidean norm of real vectors"
