@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T11:19:31.45614Z,symbol_tree,0.8.0,0,0,,"SymbolTree — the Daemonic symbol/primitive floor (intrinsics + migratory merge seed); std, on DE. Full rewrite pending."
+2026-12-17T11:19:49.668933Z,reforge-xrender-color,0.1.0,0,0,,Parse numeric X11 and XRender color strings into premultiplied 16-bit RGBA values without connecting to an X server.
+2026-12-17T11:20:29.197932Z,daemonic_macros,1.0.3,0,0,https://gitlab.com/meph-group/daemonic-macros,"Daemonic proc macros: the derive and attribute macros the DaemonicC compiler fork uses (diagnostics, serialize, hash-stable, type-foldable), on a vendored synstructure."
+2026-12-17T11:21:37.63165Z,bald-pe-incr-ordered,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:21:41.030538Z,bald-pe-incr-pdb,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:21:45.045293Z,bald-pe-incr-pull,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:21:49.099214Z,bald-pe-incr-selection-deps,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:21:53.175006Z,bald-pe-incr-adopt,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:23:38.587706Z,sluggable-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/sluggable-for-rust-laravel,"Sluggable for Laravel Rust: URL slugs on any model, byte-identical to the PHP twin, with locale maps, uniqueness and collision handling, history redirects, route binding, validation and unique indexe…"
+2026-12-17T11:25:36.882779Z,squishdb,0.5.0-alpha.2,0,0,https://github.com/F1nnD3v/squishdb,Single-file embedded SQL database with PAX-v4 columnar pages and lossless per-column compression.
+2026-12-17T11:28:15.133586Z,git-data-store-changeset,0.1.0,0,0,https://github.com/Open-Aviation-Solutions/git-data-store,"The files a save writes and deletes (a changeset), and the patterns that name stored files, for git-data-store and for code that cannot take git or the network."
+2026-12-17T11:28:34.033461Z,git-data-store,0.1.0,0,0,https://github.com/Open-Aviation-Solutions/git-data-store,"An application's data kept in a git repository: a bare copy in a directory, read and changed offline, fetched and pushed over HTTPS."
+2026-12-17T11:28:37.830808Z,reforge-display-matrix,0.1.0,0,0,,"Read rotation from MP4 and FFmpeg display matrices, build fixed-point rotations and flip axes without decoding video."
+2026-12-17T11:29:20.918557Z,munus-listen,0.0.0,0,0,https://github.com/multistable/munus,"The listener that munus's HTTP servers share: its connections, its drain and the calls it holds."
+2026-12-17T11:29:23.355057Z,munus-api-a2a,0.0.0,0,0,https://github.com/multistable/munus,"munus's edge that speaks A2A 1.0: agent cards, sending, tasks, lists and streams."
+2026-12-17T11:29:25.796155Z,munus-a2a,0.0.0,0,0,https://github.com/multistable/munus,munus's connector to an agent that speaks A2A 1.0.
+2026-12-17T11:29:58.160061Z,bald-pe-incr-permissions,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:34:21.509941Z,money-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/money-for-rust-laravel,"Exact, currency-safe money for Laravel Rust: arbitrary-precision amounts, ISO 4217 and custom currencies, en/sk formatting, discounts, tax and ECB exchange rates."
+2026-12-17T11:36:07.980204Z,ota-sign,0.2.0,0,0,https://github.com/RiasJ1Dar/ota-sign,Incremental OTA updates: Ed25519-signed manifest with rollback protection and SHA-512 content-addressed blobs
+2026-12-17T11:36:26.401477Z,desktop-remote-kit,0.2.0,0,0,https://github.com/RiasJ1Dar/desktop-remote-kit,"Tray, Windows autostart, optional Telegram remote and GitHub update check for self-contained desktop apps"
+2026-12-17T11:37:58.708905Z,rustx-taffy,0.16.1,0,0,https://github.com/AZTRA2022/rustx,A flexible UI layout library (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T11:39:58.183853Z,bald-pe-incr-selection-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:40:06.815775Z,rustx-stylo-taffy,0.3.0-beta.7,0,0,https://github.com/AZTRA2022/rustx,Interop crate for the stylo and taffy crates (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T11:41:54.953834Z,ripseek,1.0.0,0,0,https://github.com/vinit-s-shinde/ripseek,"Blazing-fast file, symbol, and Tree-sitter AST search & structural editing CLI for developers and AI agents"
+2026-12-17T11:42:28.65112Z,rustx-blitz-dom,0.3.0-beta.7,0,0,https://github.com/AZTRA2022/rustx,Blitz DOM implementation (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T11:42:31.17797Z,remember-code,0.2.0,0,0,https://github.com/Purujeet-git/Remember-Code,Local-first procedural memory engine and MCP server for AI coding agents powered by sqlite-vec and fastembed
+2026-12-17T11:43:05.147092Z,reforge-ffmpeg-dict,0.1.0,0,0,,"Parse and serialize FFmpeg option dictionaries with quoted values, escaped separators and configurable duplicate-key handling."
+2026-12-17T11:44:52.978967Z,veilrig-core,0.2.0,0,0,,"Core types, traits and safety policy for Veilrig"
+2026-12-17T11:44:56.103502Z,veilrig-models,0.2.0,0,0,,"Model providers for Veilrig: Anthropic, OpenAI-compatible, Gemini, and a scripted mock"
+2026-12-17T11:44:57.255676Z,veilrig-platform,0.2.0,0,0,,OS backends for Veilrig (X11 today; macOS/Windows planned)
+2026-12-17T11:45:00.109353Z,veilrig-agent,0.2.0,0,0,,Real-time agent loop for Veilrig
+2026-12-17T11:45:00.979127Z,veilrig-overlay,0.2.0,0,0,,"Native click-through screen overlay (annotations, status, Stop button) for Veilrig"
+2026-12-17T11:45:14.210343Z,http-client-rate-limits-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/http-client-rate-limits-for-rust-laravel,"Rate limits for outgoing requests made with Laravel Rust's HTTP client: sliding windows, compound limits, server backoff and shared stores."
+2026-12-17T11:46:37.198505Z,rustx-blitz-html,0.3.0-beta.7,0,0,https://github.com/AZTRA2022/rustx,Blitz HTML parser (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T11:47:47.278606Z,rustx-vello-cpu,0.5.0,0,0,https://github.com/AZTRA2022/rustx,"A CPU-based renderer for Vello, optimized for SIMD and multithreaded execution. (fork for rustx: see vendor/README.md in the rustx repository)"
+2026-12-17T11:48:56.118838Z,rustx-anyrender-vello-cpu,0.20.0,0,0,https://github.com/AZTRA2022/rustx,vello_cpu backend for anyrender (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T11:49:58.235596Z,bald-pe-incr,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T11:54:01.774411Z,nasca,0.1.0,0,0,https://github.com/noemaforge/nasca,Generate citation-backed OpenAPI 3.1.0 specifications from source code
+2026-12-17T11:55:17.291633Z,veilrig-mcp,0.2.0,0,0,,"Model Context Protocol server exposing Veilrig's screen, input and agent"
+2026-12-17T11:56:11.761222Z,geolocation-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/geolocation-for-rust-laravel,"Geolocation for Laravel Rust: IP, address and reverse lookups through a provider pipeline, a native MaxMind database reader, distances and distance matrices, and spherical geometry."
+2026-12-17T11:57:52.050373Z,unicode-ranges,0.0.1,0,0,https://github.com/the-type-founders/unicode-ranges-rs,The package provides arithmetic on ranges of Unicode codepoints.
+2026-12-17T11:57:56.692488Z,reforge-pg-xml-name,0.1.0,0,0,,"Map PostgreSQL identifiers to SQL/XML element and attribute names, decode four-digit escapes and check round-trip compatibility."
+2026-12-17T11:59:32.877069Z,dupsweep,0.1.0,0,0,https://github.com/omimibot/dupsweep,"Ultra-lightweight zero-dependency duplicate file finder, safe hardlink/delete deduplicator, and disk usage analyzer for Linux and Windows"
+2026-12-17T11:59:38.169331Z,elm-tla,0.1.0,0,0,https://github.com/Arkham/elm-tla,Check a finite Elm transition function against a TLA+ specification
+2026-12-17T11:59:58.304594Z,bald-pe-incr-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T12:05:11.784956Z,veilrig-voice,0.2.0,0,0,https://github.com/Samad126/veilrig,"Voice input for Veilrig: microphone capture, voice-activity detection, speech-to-text, spoken steering"
+2026-12-17T12:07:14.834928Z,reforge-pg-range-text,0.1.0,0,0,,"Parse and write PostgreSQL range literals while preserving unbounded ends, empty strings and bracket choices before subtype conversion."
+2026-12-17T12:07:21.336018Z,advertisements-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/advertisements-for-rust-laravel,"Ad listings for Laravel Rust: placements, categories, money prices, localized slugs, geo targeting, creatives and impression/click tracking."
+2026-12-17T12:08:23.981845Z,webhooks-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/webhooks-for-rust-laravel,"Signed inbound and outbound webhooks for Laravel Rust: Standard Webhooks and RFC 9421 signatures, retries, SSRF-guarded delivery."
+2026-12-17T12:09:41.422989Z,ruvis,0.1.0-alpha.1,0,0,https://github.com/zz-ai-creator/Ruvis,"Native UI primitives for Ruvis, including pixel geometry and damage tracking for partial redraws"
+2026-12-17T12:09:57.727699Z,bald-pe-incr-narrow,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T12:15:27.269887Z,veilrig-server,0.2.0,0,0,https://github.com/Samad126/veilrig,REST + SSE + WebSocket API server for Veilrig
+2026-12-17T12:16:42.429116Z,loopflow-flow,0.1.0,0,0,https://git.weisanju.fun/weisanju/loopflow,模板解析 / 阶段状态机 / 推进循环（零 IO 的编排内核）
+2026-12-17T12:17:27.693062Z,loopflow-notify,0.1.0,0,0,https://git.weisanju.fun/weisanju/loopflow,阶段通知通道（webhook / 本地命令）
+2026-12-17T12:17:32.55424Z,loopflow-store,0.1.0,0,0,https://git.weisanju.fun/weisanju/loopflow,运行状态与事件/通知的存储层（file / sqlite / postgres + 心跳租约）
+2026-12-17T12:17:37.363797Z,loopflow-contract,0.1.0,0,0,https://git.weisanju.fun/weisanju/loopflow,产物契约、verify 与越界写入守卫
+2026-12-17T12:17:45.662079Z,loopflow-doctor,0.1.0,0,0,https://git.weisanju.fun/weisanju/loopflow,环境自查（API key / d2 / git / 存储连通性 / 通知通道）
+2026-12-17T12:18:31.75082Z,reforge-pg-record-text,0.1.0,0,0,,"Read and write PostgreSQL composite values as text, checking the column count and keeping NULL fields distinct from empty strings."
+2026-12-17T12:19:17.711617Z,requests-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/requests-for-rust-laravel,"Requests from entities with approvals for Laravel Rust: a guarded status lifecycle, approval rounds (rules, stages, workflow presets), reopening, expiry and a sweep."
+2026-12-17T12:19:58.694108Z,bald-pe-write-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.

@@ -8,83 +8,74 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 11:18 UTC
+## Latest list — 2026-12-17 12:22 UTC
 
-New crates published between 2026-12-17 10:18 UTC and 2026-12-17 11:18 UTC.
+New crates published between 2026-12-17 11:18 UTC and 2026-12-17 12:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T11-18-45-218813Z.csv)
+[Full CSV](data/new-crates-2026-12-17T12-22-23-886849Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 10:18:54 | [reforge-alsa-db](https://crates.io/crates/reforge-alsa-db) | 0.1.0 | 0 | Convert ALSA mixer steps to and from hundredths of a decibel using saved TLV da… |
-| 2026-12-17 10:19:00 | [jwt-for-rust-laravel](https://crates.io/crates/jwt-for-rust-laravel) | 0.1.0 | 0 | RS256 user tokens, HS256 service tokens, request guards, a jti denylist and a r… |
-| 2026-12-17 10:19:15 | [plexus-ui](https://crates.io/crates/plexus-ui) | 0.1.0-rc.1 | 0 | The service of Plexus UI 2: page elements kept by hash, compiled in process, an… |
-| 2026-12-17 10:20:16 | [zidren](https://crates.io/crates/zidren) | 0.3.0 | 0 | Full-stack Rust web framework with single-file components and live reload |
-| 2026-12-17 10:20:43 | [supersocket-kcp](https://crates.io/crates/supersocket-kcp) | 0.1.0-preview.1 | 0 | Reliable KCP streams over UDP for supersocket-rs. |
-| 2026-12-17 10:22:32 | [zigbee2mqtt-rs-znp](https://crates.io/crates/zigbee2mqtt-rs-znp) | 0.4.3 | 0 | Texas Instruments Z-Stack ZNP (Monitor and Test API) frames and an async client… |
-| 2026-12-17 10:24:45 | [tmux-batch](https://crates.io/crates/tmux-batch) | 0.1.0 | 0 | A command-line tool and library that runs several tmux commands in one tmux exe… |
-| 2026-12-17 10:25:06 | [ruse-static-build](https://crates.io/crates/ruse-static-build) | 0.2.2 | 0 | Build-script helper for embedding Ruse static assets |
-| 2026-12-17 10:26:03 | [ruse-static](https://crates.io/crates/ruse-static) | 0.2.2 | 0 | Static asset serving for Ruse |
-| 2026-12-17 10:27:55 | [pamm_lib](https://crates.io/crates/pamm_lib) | 1.0.0 | 0 | The core library of pamm, an Arma 3 mod manager. |
-| 2026-12-17 10:28:04 | [gitlab-groups](https://crates.io/crates/gitlab-groups) | 0.1.0 | 0 | CLI/TUI to manage a local checkout of GitLab group trees |
-| 2026-12-17 10:29:15 | [plexus-web](https://crates.io/crates/plexus-web) | 0.1.0-rc.1 | 0 | A browser's way in to a Plexus service, wired: the gate, sessions, the credenti… |
-| 2026-12-17 10:29:22 | [reforge-alsa-chmap](https://crates.io/crates/reforge-alsa-chmap) | 0.1.0 | 0 | Parse ALSA PCM channel maps into ordered speaker positions and format them with… |
-| 2026-12-17 10:30:06 | [attributes-for-rust-laravel](https://crates.io/crates/attributes-for-rust-laravel) | 0.1.0 | 0 | Typed key/value attributes on any Laravel Rust model: definitions, validation,… |
-| 2026-12-17 10:30:12 | [teeware-nvidia-verifier](https://crates.io/crates/teeware-nvidia-verifier) | 0.2.1 | 0 | Verification of the attestation evidence of an NVIDIA GPU against NVIDIA's cert… |
-| 2026-12-17 10:30:26 | [ala-shared](https://crates.io/crates/ala-shared) | 0.3.1 | 0 | What à la's crates share: names, bit sets and counters. Not for programs: use a… |
-| 2026-12-17 10:30:36 | [ala-task-shape](https://crates.io/crates/ala-task-shape) | 0.3.1 | 0 | A task of à la's as plain data, and the check that it is one. Not for programs:… |
-| 2026-12-17 10:30:46 | [teeware-nvidia-client](https://crates.io/crates/teeware-nvidia-client) | 0.2.1 | 0 | Client for NVIDIA's attestation services: the reference values and the revocati… |
-| 2026-12-17 10:30:46 | [supersocket-quic](https://crates.io/crates/supersocket-quic) | 0.1.0-preview.1 | 0 | Multiplexed QUIC streams over UDP for supersocket-rs. |
-| 2026-12-17 10:30:54 | [teeware-nvml](https://crates.io/crates/teeware-nvml) | 0.2.1 | 0 | Evidence of an NVIDIA GPU, taken through the driver's management library |
-| 2026-12-17 10:30:57 | [teeware-sev-snp](https://crates.io/crates/teeware-sev-snp) | 0.2.1 | 0 | Verification of AMD SEV-SNP attestation reports against AMD's certificates |
-| 2026-12-17 10:31:04 | [teeware-kds-client](https://crates.io/crates/teeware-kds-client) | 0.2.1 | 0 | Client for AMD's Key Distribution Service: the certificates SEV-SNP reports are… |
-| 2026-12-17 10:31:19 | [bald-lto-libcalls](https://crates.io/crates/bald-lto-libcalls) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 10:31:30 | [cap-potentia-core](https://crates.io/crates/cap-potentia-core) | 0.1.0 | 0 | Portable capability contracts |
-| 2026-12-17 10:31:30 | [e-frontend](https://crates.io/crates/e-frontend) | 0.2.0 | 0 | Shared semantic highlighting and keyboard bindings for e frontends |
-| 2026-12-17 10:31:42 | [cap-potentia](https://crates.io/crates/cap-potentia) | 0.1.0 | 0 | Portable capability contracts for Rust |
-| 2026-12-17 10:33:53 | [ikarita-jsonc](https://crates.io/crates/ikarita-jsonc) | 0.1.0-alpha.5 | 0 | The parser of JSON and JSONC of the readers: comments, a trailing comma, the li… |
-| 2026-12-17 10:33:56 | [ikarita-reader-js](https://crates.io/crates/ikarita-reader-js) | 0.1.0-alpha.5 | 0 | The TypeScript and JavaScript reader: the Apps, their folders and files, and th… |
-| 2026-12-17 10:35:18 | [teeware-attested-tls](https://crates.io/crates/teeware-attested-tls) | 0.2.1 | 0 | TLS whose certificate carries the evidence of the TEE that holds its key, check… |
-| 2026-12-17 10:35:20 | [xur-types](https://crates.io/crates/xur-types) | 0.1.16 | 0 | Static type inference for the Xur language, shared by the language server and t… |
-| 2026-12-17 10:35:30 | [xur-lsp](https://crates.io/crates/xur-lsp) | 0.1.16 | 0 | Language server for the Xur language |
-| 2026-12-17 10:38:48 | [unfocus](https://crates.io/crates/unfocus) | 0.0.0 | 0 | Placeholder for Unfocus, a local-first break and reflection app. The app is pub… |
-| 2026-12-17 10:40:03 | [bald-macho-parent-umbrella](https://crates.io/crates/bald-macho-parent-umbrella) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 10:40:18 | [bald-wasm-reloc-decode](https://crates.io/crates/bald-wasm-reloc-decode) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-17 10:40:42 | [supersocket-udp](https://crates.io/crates/supersocket-udp) | 0.1.0-preview.1 | 0 | UDP for supersocket-rs: datagrams become sessions, keyed by their sender. |
-| 2026-12-17 10:40:56 | [itocore](https://crates.io/crates/itocore) | 0.1.0 | 0 | Shared vocabulary of the ito format crates (hclito, jsonito, tomlito, yamlito):… |
-| 2026-12-17 10:40:59 | [reviews-for-rust-laravel](https://crates.io/crates/reviews-for-rust-laravel) | 0.1.0 | 0 | Ratings and reviews for Laravel Rust models: moderation, owner responses, helpf… |
-| 2026-12-17 10:41:00 | [dotenvito](https://crates.io/crates/dotenvito) | 0.1.0 | 0 | A dotenv parser with an explicit dialect, a lossless editor and an opt-in varia… |
-| 2026-12-17 10:41:07 | [hclito](https://crates.io/crates/hclito) | 0.1.0 | 0 | HCL (native syntax) parser, value model and lossless concrete-syntax-tree editor |
-| 2026-12-17 10:41:11 | [jsonito](https://crates.io/crates/jsonito) | 0.1.0 | 0 | JSON parser and lossless concrete-syntax-tree editor: byte-for-byte round-trip,… |
-| 2026-12-17 10:41:16 | [tomlito](https://crates.io/crates/tomlito) | 0.1.0 | 0 | A TOML 1.1 parser, value model and lossless editor that keeps comments and form… |
-| 2026-12-17 10:41:21 | [reforge-ipp-datetime](https://crates.io/crates/reforge-ipp-datetime) | 0.1.0 | 0 | Convert 11-byte IPP printer timestamps to Unix seconds and back in UTC, preserv… |
-| 2026-12-17 10:45:39 | [yamlito](https://crates.io/crates/yamlito) | 0.1.0 | 0 | A YAML 1.2 parser, value model and lossless editor that keeps comments and form… |
-| 2026-12-17 10:50:43 | [supersocket-websocket](https://crates.io/crates/supersocket-websocket) | 0.1.0-preview.1 | 0 | WebSocket (RFC 6455) server and client for supersocket-rs. |
-| 2026-12-17 10:51:24 | [teeware-attested-tls-proxy](https://crates.io/crates/teeware-attested-tls-proxy) | 0.2.1 | 0 | A tunnel to a TEE: any client on one side, any server on the other, attested TL… |
-| 2026-12-17 10:51:36 | [connections-for-rust-laravel](https://crates.io/crates/connections-for-rust-laravel) | 0.1.0 | 0 | Connections between Laravel Rust models: permissions with wildcards, invitation… |
-| 2026-12-17 10:53:59 | [reforge-flac-cuesheet](https://crates.io/crates/reforge-flac-cuesheet) | 0.1.0 | 0 | Check embedded FLAC cue sheets against libFLAC rules for general audio or CD-DA… |
-| 2026-12-17 10:55:11 | [unicorns-ui](https://crates.io/crates/unicorns-ui) | 0.6.1 | 0 | The look shared by the Unicorns apps: palette, egui style, title bar, tabs, wid… |
-| 2026-12-17 10:56:01 | [teeware-measure](https://crates.io/crates/teeware-measure) | 0.2.1 | 0 | The measurements of a boot: replays a firmware event log into PCR and RTMR valu… |
-| 2026-12-17 11:00:45 | [supersocket](https://crates.io/crates/supersocket) | 0.1.0-preview.1 | 0 | A socket server framework for Rust with pipeline filters, sessions, commands an… |
-| 2026-12-17 11:02:17 | [approvals-for-rust-laravel](https://crates.io/crates/approvals-for-rust-laravel) | 0.1.0 | 0 | Approvals for Laravel Rust models: multi-approver rounds, staged pipelines, quo… |
-| 2026-12-17 11:03:13 | [lyric-captions](https://crates.io/crates/lyric-captions) | 1.0.0 | 0 | Line-level LRC parser with millisecond correction and binary-search playback lo… |
-| 2026-12-17 11:05:15 | [tenon-lang](https://crates.io/crates/tenon-lang) | 0.1.0 | 0 | Tenon, a general-purpose functional language: its reader, type checker, interpr… |
-| 2026-12-17 11:05:18 | [tenon-std](https://crates.io/crates/tenon-std) | 0.1.0 | 0 | The standard library of the Tenon language, and the tenon command that runs pro… |
-| 2026-12-17 11:05:21 | [tenon-rust](https://crates.io/crates/tenon-rust) | 0.1.0 | 0 | Compiles checked Tenon programs to Rust source, for build scripts and the tenon… |
-| 2026-12-17 11:05:24 | [tenon-py](https://crates.io/crates/tenon-py) | 0.1.0 | 0 | Python bindings of the Tenon language (pyo3), for the module tenon and hosts' o… |
-| 2026-12-17 11:05:42 | [ito](https://crates.io/crates/ito) | 0.9.0 | 0 | A Lua script runner with a small standard library for inspecting and generating… |
-| 2026-12-17 11:05:47 | [laravel-rust-waha-sdk](https://crates.io/crates/laravel-rust-waha-sdk) | 0.1.0 | 0 | WAHA (WhatsApp HTTP API) for Laravel Rust: a typed client for every WAHA endpoi… |
-| 2026-12-17 11:06:05 | [reforge-tiff-ycbcr](https://crates.io/crates/reforge-tiff-ycbcr) | 0.1.0 | 0 | Convert 8-bit TIFF YCbCr pixels to RGB with libtiff rounding, custom luma coeff… |
-| 2026-12-17 11:06:36 | [emu198x-gtk-window](https://crates.io/crates/emu198x-gtk-window) | 0.61.0 | 0 | The GTK4 window process the Linux machine binaries open their window in |
-| 2026-12-17 11:09:29 | [rsandbox-sys](https://crates.io/crates/rsandbox-sys) | 0.1.1 | 0 | Raw Linux system calls for rSandBox, one per function, with the table of their… |
-| 2026-12-17 11:09:45 | [rsandbox](https://crates.io/crates/rsandbox) | 0.1.1 | 0 | Cells for Linux: a program or an AI-agent tool call run natively, holding only… |
-| 2026-12-17 11:12:27 | [kinegraph](https://crates.io/crates/kinegraph) | 0.0.1 | 0 | Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; n… |
-| 2026-12-17 11:12:29 | [kinegraph-cli](https://crates.io/crates/kinegraph-cli) | 0.0.1 | 0 | Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; n… |
-| 2026-12-17 11:12:31 | [kinegraph-sdk](https://crates.io/crates/kinegraph-sdk) | 0.0.1 | 0 | Placeholder for kinegraph, a workflow engine for AI agents. It holds no code; n… |
-| 2026-12-17 11:12:55 | [alerts-for-rust-laravel](https://crates.io/crates/alerts-for-rust-laravel) | 0.1.0 | 0 | Health checks, alerts with flap gates and escalation, silences and a health end… |
-| 2026-12-17 11:13:44 | [teeware-tss-client-azure](https://crates.io/crates/teeware-tss-client-azure) | 0.2.1 | 0 | Azure's vTPM for tss-client: its attestation key and certificate |
-| 2026-12-17 11:16:17 | [switch2](https://crates.io/crates/switch2) | 0.1.0 | 0 | Switch Claude Code between API providers; keys stay vault-encrypted |
-| 2026-12-17 11:16:53 | [nrgize](https://crates.io/crates/nrgize) | 0.4.0 | 0 | Energize — a Rhai-scripted deployment toolkit: SSH orchestration, directory rel… |
+| 2026-12-17 11:19:31 | [symbol_tree](https://crates.io/crates/symbol_tree) | 0.8.0 | 0 | SymbolTree — the Daemonic symbol/primitive floor (intrinsics + migratory merge… |
+| 2026-12-17 11:19:49 | [reforge-xrender-color](https://crates.io/crates/reforge-xrender-color) | 0.1.0 | 0 | Parse numeric X11 and XRender color strings into premultiplied 16-bit RGBA valu… |
+| 2026-12-17 11:20:29 | [daemonic_macros](https://crates.io/crates/daemonic_macros) | 1.0.3 | 0 | Daemonic proc macros: the derive and attribute macros the DaemonicC compiler fo… |
+| 2026-12-17 11:21:37 | [bald-pe-incr-ordered](https://crates.io/crates/bald-pe-incr-ordered) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:21:41 | [bald-pe-incr-pdb](https://crates.io/crates/bald-pe-incr-pdb) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:21:45 | [bald-pe-incr-pull](https://crates.io/crates/bald-pe-incr-pull) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:21:49 | [bald-pe-incr-selection-deps](https://crates.io/crates/bald-pe-incr-selection-deps) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:21:53 | [bald-pe-incr-adopt](https://crates.io/crates/bald-pe-incr-adopt) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:23:38 | [sluggable-for-rust-laravel](https://crates.io/crates/sluggable-for-rust-laravel) | 0.1.0 | 0 | Sluggable for Laravel Rust: URL slugs on any model, byte-identical to the PHP t… |
+| 2026-12-17 11:25:36 | [squishdb](https://crates.io/crates/squishdb) | 0.5.0-alpha.2 | 0 | Single-file embedded SQL database with PAX-v4 columnar pages and lossless per-c… |
+| 2026-12-17 11:28:15 | [git-data-store-changeset](https://crates.io/crates/git-data-store-changeset) | 0.1.0 | 0 | The files a save writes and deletes (a changeset), and the patterns that name s… |
+| 2026-12-17 11:28:34 | [git-data-store](https://crates.io/crates/git-data-store) | 0.1.0 | 0 | An application's data kept in a git repository: a bare copy in a directory, rea… |
+| 2026-12-17 11:28:37 | [reforge-display-matrix](https://crates.io/crates/reforge-display-matrix) | 0.1.0 | 0 | Read rotation from MP4 and FFmpeg display matrices, build fixed-point rotations… |
+| 2026-12-17 11:29:20 | [munus-listen](https://crates.io/crates/munus-listen) | 0.0.0 | 0 | The listener that munus's HTTP servers share: its connections, its drain and th… |
+| 2026-12-17 11:29:23 | [munus-api-a2a](https://crates.io/crates/munus-api-a2a) | 0.0.0 | 0 | munus's edge that speaks A2A 1.0: agent cards, sending, tasks, lists and stream… |
+| 2026-12-17 11:29:25 | [munus-a2a](https://crates.io/crates/munus-a2a) | 0.0.0 | 0 | munus's connector to an agent that speaks A2A 1.0. |
+| 2026-12-17 11:29:58 | [bald-pe-incr-permissions](https://crates.io/crates/bald-pe-incr-permissions) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:34:21 | [money-for-rust-laravel](https://crates.io/crates/money-for-rust-laravel) | 0.1.0 | 0 | Exact, currency-safe money for Laravel Rust: arbitrary-precision amounts, ISO 4… |
+| 2026-12-17 11:36:07 | [ota-sign](https://crates.io/crates/ota-sign) | 0.2.0 | 0 | Incremental OTA updates: Ed25519-signed manifest with rollback protection and S… |
+| 2026-12-17 11:36:26 | [desktop-remote-kit](https://crates.io/crates/desktop-remote-kit) | 0.2.0 | 0 | Tray, Windows autostart, optional Telegram remote and GitHub update check for s… |
+| 2026-12-17 11:37:58 | [rustx-taffy](https://crates.io/crates/rustx-taffy) | 0.16.1 | 0 | A flexible UI layout library (fork for rustx: see vendor/README.md in the rustx… |
+| 2026-12-17 11:39:58 | [bald-pe-incr-selection-order](https://crates.io/crates/bald-pe-incr-selection-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:40:06 | [rustx-stylo-taffy](https://crates.io/crates/rustx-stylo-taffy) | 0.3.0-beta.7 | 0 | Interop crate for the stylo and taffy crates (fork for rustx: see vendor/README… |
+| 2026-12-17 11:41:54 | [ripseek](https://crates.io/crates/ripseek) | 1.0.0 | 0 | Blazing-fast file, symbol, and Tree-sitter AST search & structural editing CLI… |
+| 2026-12-17 11:42:28 | [rustx-blitz-dom](https://crates.io/crates/rustx-blitz-dom) | 0.3.0-beta.7 | 0 | Blitz DOM implementation (fork for rustx: see vendor/README.md in the rustx rep… |
+| 2026-12-17 11:42:31 | [remember-code](https://crates.io/crates/remember-code) | 0.2.0 | 0 | Local-first procedural memory engine and MCP server for AI coding agents powere… |
+| 2026-12-17 11:43:05 | [reforge-ffmpeg-dict](https://crates.io/crates/reforge-ffmpeg-dict) | 0.1.0 | 0 | Parse and serialize FFmpeg option dictionaries with quoted values, escaped sepa… |
+| 2026-12-17 11:44:52 | [veilrig-core](https://crates.io/crates/veilrig-core) | 0.2.0 | 0 | Core types, traits and safety policy for Veilrig |
+| 2026-12-17 11:44:56 | [veilrig-models](https://crates.io/crates/veilrig-models) | 0.2.0 | 0 | Model providers for Veilrig: Anthropic, OpenAI-compatible, Gemini, and a script… |
+| 2026-12-17 11:44:57 | [veilrig-platform](https://crates.io/crates/veilrig-platform) | 0.2.0 | 0 | OS backends for Veilrig (X11 today; macOS/Windows planned) |
+| 2026-12-17 11:45:00 | [veilrig-agent](https://crates.io/crates/veilrig-agent) | 0.2.0 | 0 | Real-time agent loop for Veilrig |
+| 2026-12-17 11:45:00 | [veilrig-overlay](https://crates.io/crates/veilrig-overlay) | 0.2.0 | 0 | Native click-through screen overlay (annotations, status, Stop button) for Veil… |
+| 2026-12-17 11:45:14 | [http-client-rate-limits-for-rust-laravel](https://crates.io/crates/http-client-rate-limits-for-rust-laravel) | 0.1.0 | 0 | Rate limits for outgoing requests made with Laravel Rust's HTTP client: sliding… |
+| 2026-12-17 11:46:37 | [rustx-blitz-html](https://crates.io/crates/rustx-blitz-html) | 0.3.0-beta.7 | 0 | Blitz HTML parser (fork for rustx: see vendor/README.md in the rustx repository) |
+| 2026-12-17 11:47:47 | [rustx-vello-cpu](https://crates.io/crates/rustx-vello-cpu) | 0.5.0 | 0 | A CPU-based renderer for Vello, optimized for SIMD and multithreaded execution.… |
+| 2026-12-17 11:48:56 | [rustx-anyrender-vello-cpu](https://crates.io/crates/rustx-anyrender-vello-cpu) | 0.20.0 | 0 | vello_cpu backend for anyrender (fork for rustx: see vendor/README.md in the ru… |
+| 2026-12-17 11:49:58 | [bald-pe-incr](https://crates.io/crates/bald-pe-incr) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 11:54:01 | [nasca](https://crates.io/crates/nasca) | 0.1.0 | 0 | Generate citation-backed OpenAPI 3.1.0 specifications from source code |
+| 2026-12-17 11:55:17 | [veilrig-mcp](https://crates.io/crates/veilrig-mcp) | 0.2.0 | 0 | Model Context Protocol server exposing Veilrig's screen, input and agent |
+| 2026-12-17 11:56:11 | [geolocation-for-rust-laravel](https://crates.io/crates/geolocation-for-rust-laravel) | 0.1.0 | 0 | Geolocation for Laravel Rust: IP, address and reverse lookups through a provide… |
+| 2026-12-17 11:57:52 | [unicode-ranges](https://crates.io/crates/unicode-ranges) | 0.0.1 | 0 | The package provides arithmetic on ranges of Unicode codepoints. |
+| 2026-12-17 11:57:56 | [reforge-pg-xml-name](https://crates.io/crates/reforge-pg-xml-name) | 0.1.0 | 0 | Map PostgreSQL identifiers to SQL/XML element and attribute names, decode four-… |
+| 2026-12-17 11:59:32 | [dupsweep](https://crates.io/crates/dupsweep) | 0.1.0 | 0 | Ultra-lightweight zero-dependency duplicate file finder, safe hardlink/delete d… |
+| 2026-12-17 11:59:38 | [elm-tla](https://crates.io/crates/elm-tla) | 0.1.0 | 0 | Check a finite Elm transition function against a TLA+ specification |
+| 2026-12-17 11:59:58 | [bald-pe-incr-record](https://crates.io/crates/bald-pe-incr-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 12:05:11 | [veilrig-voice](https://crates.io/crates/veilrig-voice) | 0.2.0 | 0 | Voice input for Veilrig: microphone capture, voice-activity detection, speech-t… |
+| 2026-12-17 12:07:14 | [reforge-pg-range-text](https://crates.io/crates/reforge-pg-range-text) | 0.1.0 | 0 | Parse and write PostgreSQL range literals while preserving unbounded ends, empt… |
+| 2026-12-17 12:07:21 | [advertisements-for-rust-laravel](https://crates.io/crates/advertisements-for-rust-laravel) | 0.1.0 | 0 | Ad listings for Laravel Rust: placements, categories, money prices, localized s… |
+| 2026-12-17 12:08:23 | [webhooks-for-rust-laravel](https://crates.io/crates/webhooks-for-rust-laravel) | 0.1.0 | 0 | Signed inbound and outbound webhooks for Laravel Rust: Standard Webhooks and RF… |
+| 2026-12-17 12:09:41 | [ruvis](https://crates.io/crates/ruvis) | 0.1.0-alpha.1 | 0 | Native UI primitives for Ruvis, including pixel geometry and damage tracking fo… |
+| 2026-12-17 12:09:57 | [bald-pe-incr-narrow](https://crates.io/crates/bald-pe-incr-narrow) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 12:15:27 | [veilrig-server](https://crates.io/crates/veilrig-server) | 0.2.0 | 0 | REST + SSE + WebSocket API server for Veilrig |
+| 2026-12-17 12:16:42 | [loopflow-flow](https://crates.io/crates/loopflow-flow) | 0.1.0 | 0 | 模板解析 / 阶段状态机 / 推进循环（零 IO 的编排内核） |
+| 2026-12-17 12:17:27 | [loopflow-notify](https://crates.io/crates/loopflow-notify) | 0.1.0 | 0 | 阶段通知通道（webhook / 本地命令） |
+| 2026-12-17 12:17:32 | [loopflow-store](https://crates.io/crates/loopflow-store) | 0.1.0 | 0 | 运行状态与事件/通知的存储层（file / sqlite / postgres + 心跳租约） |
+| 2026-12-17 12:17:37 | [loopflow-contract](https://crates.io/crates/loopflow-contract) | 0.1.0 | 0 | 产物契约、verify 与越界写入守卫 |
+| 2026-12-17 12:17:45 | [loopflow-doctor](https://crates.io/crates/loopflow-doctor) | 0.1.0 | 0 | 环境自查（API key / d2 / git / 存储连通性 / 通知通道） |
+| 2026-12-17 12:18:31 | [reforge-pg-record-text](https://crates.io/crates/reforge-pg-record-text) | 0.1.0 | 0 | Read and write PostgreSQL composite values as text, checking the column count a… |
+| 2026-12-17 12:19:17 | [requests-for-rust-laravel](https://crates.io/crates/requests-for-rust-laravel) | 0.1.0 | 0 | Requests from entities with approvals for Laravel Rust: a guarded status lifecy… |
+| 2026-12-17 12:19:58 | [bald-pe-write-record](https://crates.io/crates/bald-pe-write-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
 
 ## Data source
 
