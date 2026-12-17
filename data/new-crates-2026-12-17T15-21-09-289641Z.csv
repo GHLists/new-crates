@@ -1,0 +1,85 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T14:19:58.950237Z,bald-macho-incr-stale,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T14:21:23.173024Z,pareia,0.1.0,0,0,https://git.sr.ht/~ijanc/pareia-me,Sincronizador de documentos fiscais
+2026-12-17T14:21:26.621549Z,pareia-me,0.1.0,0,0,https://git.sr.ht/~ijanc/pareia-me,Sincronizador de documentos fiscais
+2026-12-17T14:22:11.714143Z,crenspire-settings,0.2.0,0,0,https://github.com/crenspire/laravel-rust-settings,"Typed, database-backed settings groups for Laravel Rust, in the spirit of spatie/laravel-settings."
+2026-12-17T14:22:19.842428Z,comments-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/comments-for-rust-laravel,"Threaded, moderated comments for Laravel Rust models: replies, mentions, locks, edit history, likes, reports and attachments."
+2026-12-17T14:23:04.02875Z,plixt,0.0.1,0,0,https://github.com/plixt/plixt,"Plixt: one API for open-weight models, OpenAI Chat Completions and Anthropic Messages formats, prepaid per token"
+2026-12-17T14:23:32.397738Z,pwnerio,0.0.1,0,0,https://github.com/pwnerio/Hugin,"PWNER: the offensive web security toolkit — intercepting proxy, scanner, intruder, repeater and MCP agent in one Rust binary"
+2026-12-17T14:25:46.281124Z,smb-rs-transport,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,SMB Transport implementations for `smb-rs`
+2026-12-17T14:25:48.962797Z,smb-rs-msg,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,SMB Messages and structures for `smb-rs`
+2026-12-17T14:25:51.693535Z,smb-rs,0.14.0,0,0,https://github.com/JayTsu-sh/smb-rs,"Pure Rust SMB client, forked from afiffon/smb-rs"
+2026-12-17T14:26:33.798736Z,rs-zstd,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of libzstd 1.5.5 (decoder and encoder), zero dependencies."
+2026-12-17T14:27:12.66798Z,moleculer-rs-transmit,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,Compression and encryption transporter wrappers for moleculer-rs.
+2026-12-17T14:29:25.317109Z,sparklemotion_macros,0.1.1,0,0,https://github.com/greysquirr3l/sparklemotion,Procedural macros for Sparklemotion: the html! macro.
+2026-12-17T14:29:36.214977Z,wonkka,1.1.0,0,0,https://github.com/senit-labs/wonkka-rust,The official client for the Wonkka API.
+2026-12-17T14:29:58.322102Z,bald-macho-archive-tentative,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T14:30:35.58898Z,solutionforest-laravel-image-rmbg,0.1.0,0,0,https://github.com/solutionforest/laravel-image-rust,ONNX background removal addon for Laravel Image
+2026-12-17T14:32:32.610314Z,crenspire-sitemap,0.2.0,0,0,https://github.com/crenspire/laravel-rust-sitemap,"XML sitemaps for Laravel Rust: build them in code or from your models, split them under a sitemap index, write them to a disk or serve them from a route, and optionally crawl your site."
+2026-12-17T14:33:31.919833Z,certificates-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/certificates-for-rust-laravel,"Issue, track, monitor and renew TLS certificates (Kubernetes cert-manager, ACME, filesystem) for Laravel Rust."
+2026-12-17T14:34:03.540658Z,sigstore-dev-patched,0.15.1,0,0,https://github.com/sigstore/sigstore-rs,An experimental crate to interact with sigstore
+2026-12-17T14:34:10.586798Z,pushpad,0.1.0,0,0,https://github.com/pushpad/pushpad-rust,"Pushpad API client: send web push notifications and manage subscriptions, projects and senders"
+2026-12-17T14:36:16.867846Z,littlecore-rng,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Experimental HMAC_DRBG (SHA-256), health tests and the QualifiedRng type contract."
+2026-12-17T14:36:39.314538Z,cli-otel,0.2.0,0,0,https://github.com/coralogix/cli-otel-rust,Vendor-neutral OpenTelemetry execution spans for command-line applications
+2026-12-17T14:36:59.831275Z,lekhani-neural,1.2.4,0,0,,Micro-Neural Recurrent Predictor for Lekhani Bengali IME
+2026-12-17T14:37:07.765375Z,moleculer-rs-transporter-amqp,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,AMQP 0-9-1 (RabbitMQ) transporter for moleculer-rs.
+2026-12-17T14:37:12.563653Z,rs-lzma,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of xz-utils/liblzma 5.4.5 (LZMA1/LZMA2/.lzma/.xz, BCJ and delta filters), zero dependencies."
+2026-12-17T14:37:14.051007Z,zyntralium,80.8.0-rc.1,0,0,https://github.com/oxyzenQ-systems/zyntralium,Per-app network rate limiter and traffic monitor for Linux. Pure eBPF. Boring and silent.
+2026-12-17T14:38:10.190663Z,glance-guard,0.0.1,0,0,https://github.com/glance-labs/glance-guard,Glance guard. Watches a running agent and stops calls that do not serve what the owner asked for.
+2026-12-17T14:38:25.090059Z,tinycyw43,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Resource-efficient, executor-independent pure Rust host driver core for the Infineon CYW43439."
+2026-12-17T14:39:01.810971Z,tinycyw43-rp,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"PIO gSPI + DMA transport for TinyCYW43 on RP2040 / RP2350 (Pico W, Pico 2 W)."
+2026-12-17T14:39:58.423383Z,bald-macho-incr-weak-stubs,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T14:39:59.829027Z,tinycyw43-embassy-net,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,embassy-net-driver 0.2 Driver over TinyCYW43's Wi-Fi data slots (zero-copy tokens).
+2026-12-17T14:40:34.943524Z,tinyble,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Resource-efficient, controller-independent pure Rust BLE host core over standard HCI."
+2026-12-17T14:41:17.913274Z,tinycyw43-hci,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,Borrowed HCI port over TinyCYW43's Bluetooth slots; implements TinyBLE's Hci trait without copies.
+2026-12-17T14:41:32.696008Z,spikeguard,0.1.0,0,0,https://github.com/Ellops/spikeguard,"Streaming smoothing, sliding RMS and spike detection for sensor data; no_std-ready"
+2026-12-17T14:42:46.335268Z,crenspire-sluggable,0.2.0,0,0,https://github.com/crenspire/laravel-rust-sluggable,"Unique URL slugs for Laravel Rust models: generated from columns on create and update, with separators, maximum lengths, ASCII transliteration, and scoped -2 suffixes."
+2026-12-17T14:43:42.649442Z,phaenna,2.8.1,0,0,https://github.com/abdullah-binmadhi/Phaenna,"Phaenna — High-definition terminal YouTube theatre, discovery crucible, SponsorBlock companion, and analytics engine"
+2026-12-17T14:44:34.652935Z,qr-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/qr-for-rust-laravel,"QR codes for Laravel Rust: a byte-exact ISO/IEC 18004 encoder, SVG rendering, typed payloads and payment QR (EPC/SEPA, PAY by square)."
+2026-12-17T14:47:10.503152Z,moleculer-rs-transporter-amqp10,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,AMQP 1.0 transporter for moleculer-rs.
+2026-12-17T14:47:47.429617Z,tinycyw43-bt-hci,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"bt-hci 0.8 Transport over TinyCYW43's HCI port, so TrouBLE 0.6 can run on the TinyCYW43 driver core."
+2026-12-17T14:47:51.559895Z,rs-lz4,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of lz4 1.9.4 (block, HC, frame, xxhash32), zero dependencies."
+2026-12-17T14:47:58.109081Z,rs-digest,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Pure-Rust port of libarchive's digest, HMAC, PBKDF2, AES and BLAKE2 support, zero dependencies."
+2026-12-17T14:48:38.27598Z,wormx-cli,0.3.0,0,0,https://github.com/strawberyy-coconut/wormx,Command-line tooling for wormx.
+2026-12-17T14:49:58.455794Z,bald-macho-lto-tentative,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T14:53:04.426417Z,crenspire-tags,0.2.0,0,0,https://github.com/crenspire/laravel-rust-tags,"Tags for any Laravel Rust model: a tags table with types and ordering, a polymorphic taggables table, attach/detach/sync by name, and query scopes."
+2026-12-17T14:57:18.805049Z,moleculer-rs-transporter-kafka,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,Kafka transporter for moleculer-rs.
+2026-12-17T14:57:28.387447Z,auth-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/auth-for-rust-laravel,"Authentication for Laravel Rust: password, magic-link, email-OTP and passkey login, two-factor challenges, JWT sessions with rotating refresh tokens, invitations and email verification."
+2026-12-17T14:57:30.283805Z,pnc-json,0.4.2,0,0,https://gitlab.com/ygraf/pnc,JSON output envelope for PNC's --json CLI mode
+2026-12-17T14:58:37.802441Z,contacts-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/contacts-for-rust-laravel,"Contacts for Laravel Rust models: emails, phones, URLs and addresses with one primary per kind, verification codes, vCard export and relationships."
+2026-12-17T14:58:38.092622Z,rs-xml,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,Pure-Rust XML reader/writer covering what libarchive's XAR reader and writer need from expat/libxml2. Zero dependencies.
+2026-12-17T14:58:51.194635Z,anon-zonefile,0.1.0,0,0,https://github.com/davidgroves/anon-zonefile,Strip DNSSEC and deterministically anonymise BIND-style zonefiles for signer load tests
+2026-12-17T14:59:00.82118Z,littlecore-tls,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,Allocation-free TLS 1.3 client state machine over caller-owned buffers (RustCrypto primitives).
+2026-12-17T14:59:22.426899Z,i3bar-hyprland,1.2.1,0,0,https://github.com/Computerdores/i3bar-hyprland,A port of i3bar for Hyprland.
+2026-12-17T14:59:29.777731Z,carcara-macros,1.2.0,0,0,https://github.com/ufmg-smite/carcara,Procedural macros used internally by Carcara. Not meant to be used directly
+2026-12-17T14:59:33.101774Z,carcara,1.2.0,0,0,https://github.com/ufmg-smite/carcara,A proof checker and elaborator for SMT proofs in the Alethe format
+2026-12-17T14:59:59.360136Z,bald-macho-lto-weak,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T15:03:27.132683Z,crenspire-tenancy,0.2.0,0,0,https://github.com/crenspire/laravel-rust-tenancy,"Multi-tenancy for Laravel Rust: tenant identification, single-database and database-per-tenant isolation, tenant-aware cache, storage, jobs, and commands."
+2026-12-17T15:06:11.756381Z,cit,0.1.0,0,0,https://github.com/domenukk/cit,"Cross-platform & no_std W^X + WebAssembly JIT runtime: executable slabs, live branch chaining, signal-safe PC maps, QSBR, CFI, singleflight cache, CostDuel, and frontend SDK"
+2026-12-17T15:06:43.95234Z,ezk-libsrtp,0.1.0,0,0,https://github.com/kbalt/ezk,libsrtp wrapper
+2026-12-17T15:07:27.960199Z,cit-lua,0.1.0,0,0,https://github.com/domenukk/cit,Sandboxed pure-Rust Lua 5.4 runtime with two-tier Cranelift & WebAssembly JIT plus portable IR fallback — zero C Lua dependency
+2026-12-17T15:07:31.608953Z,moleculer-rs-transporter-mqtt,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,MQTT transporter for moleculer-rs.
+2026-12-17T15:07:44.581345Z,reforge-pg-name-pattern,0.1.0,0,0,,Convert psql and pg_dump object name patterns into separate PostgreSQL regular expressions for schema and object names.
+2026-12-17T15:08:11.202432Z,lumen-webview,0.16.1,0,0,https://github.com/TonhoStudios/lumen,Rust client for the Lumen WebView runtime
+2026-12-17T15:09:17.176419Z,rs-charset,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Table-driven charset conversion for the libarchive port (replaces iconv / Win32 code pages), zero dependencies."
+2026-12-17T15:09:21.578063Z,cit-js,0.1.0,0,0,https://github.com/domenukk/cit,Multi-tier native & WebAssembly 2.0 (v128 SIMD128) JIT compiler for the Boa JavaScript engine (boa_engine)
+2026-12-17T15:09:58.228886Z,bald-macho-incr-symtab-stale,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T15:10:39.033385Z,appointments-for-rust-laravel,0.1.0,0,0,https://github.com/roundly-consulting/appointments-for-rust-laravel,"Appointments for Laravel Rust models: a booking builder, time zones, recurrence, conflict prevention, participants, ICS export, approvals and reviews."
+2026-12-17T15:13:44.160618Z,crenspire-translatable,0.2.0,0,0,https://github.com/crenspire/laravel-rust-translatable,"Translatable model attributes for Laravel Rust: JSON columns of one string per locale, the request's locale with fallbacks, JSON path queries, validation rules, and localized JSON."
+2026-12-17T15:14:35.127287Z,tabby-plugin-manifest,1.0.0,0,0,https://github.com/tabby-rs/tabby-rs-plugin-sdk,"plugin.toml, the API catalog, .po translations, the plugin registry and index of Tabby RS plugins, for the SDK's tools"
+2026-12-17T15:14:51.780016Z,tabby-plugin-macros,1.0.0,0,0,https://github.com/tabby-rs/tabby-rs-plugin-sdk,Macros of the Tabby RS plugin SDK: #[plugin] and #[derive(Settings)]
+2026-12-17T15:15:01.816754Z,tabby-plugin,1.0.0,0,0,https://github.com/tabby-rs/tabby-rs-plugin-sdk,"The SDK for Tabby RS plugins: typed host API, async executor, exports chosen from the plugin's methods"
+2026-12-17T15:15:53.534223Z,rupirate-captcha,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Bot-check verification for Laravel Rust: reCAPTCHA, Cloudflare Turnstile, and hCaptcha as feature-gated drivers of one package, with a validation rule and middleware. Fail-closed, secret-safe."
+2026-12-17T15:16:18.800067Z,subreap,0.1.0,0,0,https://github.com/thulite-ai/subreap,"Run a test command as a Linux subreaper and fail it when it leaves a process behind, even one that closed stdin, stdout and stderr."
+2026-12-17T15:16:23.341051Z,toolmark,0.2.0,0,0,https://github.com/thulite-ai/toolmark,"Check named functions in compiler-emitted assembly and in the final linked binary for division instructions, conditional branches and missing wipes, with separate exits for pass, rule failure and ins…"
+2026-12-17T15:16:27.446566Z,skiptrace,0.1.0,0,0,https://github.com/thulite-ai/skiptrace,Find CI path filters that miss observed job inputs
+2026-12-17T15:16:31.583147Z,scopedrift,0.1.0,0,0,https://github.com/thulite-ai/scopedrift,"Zero-dependency deterministic diff engine and rug-pull lockfile verifier for AI agent tool catalogs, MCP tools/list schemas, and capability manifests."
+2026-12-17T15:16:56.068286Z,ephemeral-oracle-client,0.1.0,0,0,https://github.com/magicblock-labs/real-time-pricing-oracle,Dependency-free reader for MagicBlock ephemeral oracle price feeds
+2026-12-17T15:16:59.066106Z,moleculer-rs-transporter-nats,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,NATS transporter for moleculer-rs.
+2026-12-17T15:17:47.211657Z,reforge-gst-reorder,0.1.0,0,0,,"Reorder interleaved PCM audio in place using GStreamer speaker positions or a checked channel map, without native dependencies."
+2026-12-17T15:17:51.901561Z,littlecore-tcp,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,"Allocation-free RFC 9293 TCP state machine over caller-owned buffers, driven by caller-supplied time."
+2026-12-17T15:18:09.927075Z,reactive-data,0.1.0,0,0,https://github.com/Tlaster/reactive-data,"Observable state, caching, bidirectional paging, and shared reads without a runtime dependency"
+2026-12-17T15:18:12.543103Z,littlecore-dns,0.1.0,0,0,https://github.com/siska-tech/littlecore-network,Allocation-free DNS message codec and stub resolver (A records) with strict response matching and rebinding protection.
+2026-12-17T15:18:54.49142Z,tabby-plugin-test,1.0.0,0,0,https://github.com/tabby-rs/tabby-rs-plugin-sdk,Mock host of the Tabby RS plugin SDK: run a plugin's logic with cargo test
+2026-12-17T15:19:58.259037Z,bald-wasm-replace-names,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T15:20:12.136437Z,rs-libarchive,0.1.0,0,0,https://github.com/Curiva-Inc/libarchive-rs,"Rust port of libarchive 3.8.4 (read/write archive framework, formats, filters)."

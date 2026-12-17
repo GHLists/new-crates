@@ -8,72 +8,98 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 14:18 UTC
+## Latest list — 2026-12-17 15:21 UTC
 
-New crates published between 2026-12-17 13:22 UTC and 2026-12-17 14:18 UTC.
+New crates published between 2026-12-17 14:18 UTC and 2026-12-17 15:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T14-18-46-497539Z.csv)
+[Full CSV](data/new-crates-2026-12-17T15-21-09-289641Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 13:23:35 | [curiva-libarchive-zlib](https://crates.io/crates/curiva-libarchive-zlib) | 0.0.0 | 0 | Pure-Rust port of zlib 1.3.1 (deflate, inflate, crc32, adler32), zero dependenc… |
-| 2026-12-17 13:23:40 | [curiva-libarchive-bzip2](https://crates.io/crates/curiva-libarchive-bzip2) | 0.0.0 | 0 | Pure-Rust port of bzip2/libbzip2 1.0.8 (compress, decompress, streaming API), z… |
-| 2026-12-17 13:23:45 | [curiva-libarchive-zstd](https://crates.io/crates/curiva-libarchive-zstd) | 0.0.0 | 0 | Pure-Rust port of libzstd 1.5.5 (decoder and encoder), zero dependencies. |
-| 2026-12-17 13:23:51 | [curiva-libarchive-lzma](https://crates.io/crates/curiva-libarchive-lzma) | 0.0.0 | 0 | Pure-Rust port of xz-utils/liblzma 5.4.5 (LZMA1/LZMA2/.lzma/.xz, BCJ and delta… |
-| 2026-12-17 13:26:47 | [forms-for-rust-laravel](https://crates.io/crates/forms-for-rust-laravel) | 0.1.0 | 0 | Dynamic forms for Laravel Rust: groups, fields, conditional visibility, stored… |
-| 2026-12-17 13:27:55 | [crenspire-debugbar](https://crates.io/crates/crenspire-debugbar) | 0.2.0 | 0 | A debug toolbar for Laravel Rust pages: messages, timeline, queries, errors, re… |
-| 2026-12-17 13:28:17 | [crenspire-excel](https://crates.io/crates/crenspire-excel) | 0.2.0 | 0 | Streaming XLSX, CSV, and TSV exports and validated imports for Laravel Rust app… |
-| 2026-12-17 13:29:20 | [crenspire-honeypot](https://crates.io/crates/crenspire-honeypot) | 0.2.0 | 0 | Spam protection for Laravel Rust forms: a hidden honeypot field with a randomiz… |
-| 2026-12-17 13:29:28 | [crenspire-impersonate](https://crates.io/crates/crenspire-impersonate) | 0.2.0 | 0 | User impersonation for Laravel Rust: log in as another user and back, with abil… |
-| 2026-12-17 13:29:40 | [crenspire-insight](https://crates.io/crates/crenspire-insight) | 0.2.0 | 0 | A lightweight debug dashboard for Laravel Rust: requests, queries, errors, logs… |
-| 2026-12-17 13:29:57 | [bald-native-dispatch](https://crates.io/crates/bald-native-dispatch) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 13:32:09 | [reforge-ffmpeg-pixloss](https://crates.io/crates/reforge-ffmpeg-pixloss) | 0.1.0 | 0 | Predict FFmpeg pixel format conversion losses and choose the best output format… |
-| 2026-12-17 13:34:18 | [curiva-libarchive-lz4](https://crates.io/crates/curiva-libarchive-lz4) | 0.0.0 | 0 | Pure-Rust port of lz4 1.9.4 (block, HC, frame, xxhash32), zero dependencies. |
-| 2026-12-17 13:35:04 | [auric-ui-leptos](https://crates.io/crates/auric-ui-leptos) | 0.8.6 | 0 | Leptos UI for the Ember-inspired Auric SPA framework |
-| 2026-12-17 13:35:06 | [auric-ui-yew](https://crates.io/crates/auric-ui-yew) | 0.8.6 | 0 | Yew UI for the Ember-inspired Auric SPA framework |
-| 2026-12-17 13:37:34 | [translatable-for-rust-laravel](https://crates.io/crates/translatable-for-rust-laravel) | 0.1.0 | 0 | Translatable for Laravel Rust: locale-map JSON columns with a fallback chain, l… |
-| 2026-12-17 13:38:22 | [tags-for-rust-laravel](https://crates.io/crates/tags-for-rust-laravel) | 0.1.0 | 0 | Typed tags for Laravel Rust: per-locale names and slugs, trees, scopes, merges… |
-| 2026-12-17 13:39:57 | [bald-pe-lib](https://crates.io/crates/bald-pe-lib) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 13:41:01 | [crenspire-medialibrary](https://crates.io/crates/crenspire-medialibrary) | 0.2.0 | 0 | Attach files to any model of a Laravel Rust application, with collections and q… |
-| 2026-12-17 13:43:32 | [reforge-pg-tsquery](https://crates.io/crates/reforge-pg-tsquery) | 0.1.0 | 0 | Read and write PostgreSQL binary tsquery fields and display full-text search ex… |
-| 2026-12-17 13:44:00 | [rs-libyaml](https://crates.io/crates/rs-libyaml) | 0.1.0 | 0 | Rust port of libyaml 0.2.5: YAML 1.1 reader, scanner, parser, emitter, loader a… |
-| 2026-12-17 13:45:13 | [safemosaic](https://crates.io/crates/safemosaic) | 0.1.0 | 0 | Anti-depix mosaic engine core with boundary-only background reconstruction and… |
-| 2026-12-17 13:45:35 | [safemosaic-cli](https://crates.io/crates/safemosaic-cli) | 0.1.0 | 0 | Command-line interface and demo generator for safemosaic |
-| 2026-12-17 13:46:29 | [moleculer-rs-core](https://crates.io/crates/moleculer-rs-core) | 0.1.0 | 0 | Core of moleculer-rs: broker, services, registry and transit. |
-| 2026-12-17 13:46:30 | [moleculer-rs-macros](https://crates.io/crates/moleculer-rs-macros) | 0.1.0 | 0 | Procedural macros for moleculer-rs. |
-| 2026-12-17 13:46:31 | [moleculer-rs-cacher-redis](https://crates.io/crates/moleculer-rs-cacher-redis) | 0.1.0 | 0 | Redis cacher for moleculer-rs. |
-| 2026-12-17 13:46:32 | [moleculer-rs-discoverer-etcd](https://crates.io/crates/moleculer-rs-discoverer-etcd) | 0.1.0 | 0 | etcd3 discoverer for moleculer-rs: nodes find each other through etcd keys. |
-| 2026-12-17 13:46:33 | [moleculer-rs-metrics-prometheus](https://crates.io/crates/moleculer-rs-metrics-prometheus) | 0.1.0 | 0 | Prometheus metrics reporter for moleculer-rs. |
-| 2026-12-17 13:47:47 | [camu-tui](https://crates.io/crates/camu-tui) | 0.1.1 | 0 | Interactive TUI to apply and parent-approve MyCamu gate passes across a date ra… |
-| 2026-12-17 13:49:15 | [credits-for-rust-laravel](https://crates.io/crates/credits-for-rust-laravel) | 0.1.0 | 0 | Credits and wallet balances for Laravel Rust: an append-only int64 ledger with… |
-| 2026-12-17 13:49:58 | [bald-lib](https://crates.io/crates/bald-lib) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 13:51:21 | [crenspire-pdf](https://crates.io/crates/crenspire-pdf) | 0.2.0 | 0 | Generate PDFs from views in Laravel Rust applications, with headless Chrome, Go… |
-| 2026-12-17 13:51:44 | [audio_samples_plotting](https://crates.io/crates/audio_samples_plotting) | 0.1.0 | 0 | Interactive Plotly plots of audio_samples audio: waveforms, spectrograms, spect… |
-| 2026-12-17 13:54:21 | [smb-rs-dtyp-derive](https://crates.io/crates/smb-rs-dtyp-derive) | 0.14.0 | 0 | Derive macros for smb-rs-dtyp and related smb-rs crates |
-| 2026-12-17 13:54:23 | [smb-rs-msg-derive](https://crates.io/crates/smb-rs-msg-derive) | 0.14.0 | 0 | Derive macros for smb-rs-msg |
-| 2026-12-17 13:54:26 | [smb-rs-dtyp](https://crates.io/crates/smb-rs-dtyp) | 0.14.0 | 0 | Common data types for `smb-rs` |
-| 2026-12-17 13:54:28 | [smb-rs-fscc](https://crates.io/crates/smb-rs-fscc) | 0.14.0 | 0 | FSCC (File System Control Codes) implementations for `smb-rs` |
-| 2026-12-17 13:54:30 | [smb-rs-rpc](https://crates.io/crates/smb-rs-rpc) | 0.14.0 | 0 | MS-RPC implementations for `smb-rs` |
-| 2026-12-17 13:54:39 | [rs-bzip2](https://crates.io/crates/rs-bzip2) | 1.0.8 | 0 | Rust port of libbz2 1.0.8 (compress, decompress, bzlib low- and high-level API)… |
-| 2026-12-17 13:55:22 | [cargo-flamegraph](https://crates.io/crates/cargo-flamegraph) | 0.0.1 | 0 | Security placeholder reserved by Bloom Security as part of Project Dibs. |
-| 2026-12-17 13:57:12 | [moleculer-rs-metrics-reporters](https://crates.io/crates/moleculer-rs-metrics-reporters) | 0.1.0 | 0 | Console, CSV, StatsD and Datadog metrics reporters for moleculer-rs. |
-| 2026-12-17 13:58:27 | [supabase-client-codegen](https://crates.io/crates/supabase-client-codegen) | 0.9.0 | 0 | Schema introspection and typed Rust code generator (cargo-supabase gen types) f… |
-| 2026-12-17 13:59:58 | [bald-macho-incr-gone](https://crates.io/crates/bald-macho-incr-gone) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 14:00:16 | [coupons-for-rust-laravel](https://crates.io/crates/coupons-for-rust-laravel) | 0.1.0 | 0 | Discount coupons for Laravel Rust: fixed, percentage and free-shipping codes wi… |
-| 2026-12-17 14:01:38 | [better-clone](https://crates.io/crates/better-clone) | 0.1.2 | 0 | Git clone with blueprint-driven dev environment setup |
-| 2026-12-17 14:01:40 | [crenspire-permission](https://crates.io/crates/crenspire-permission) | 0.2.0 | 0 | Roles and permissions for Laravel Rust: roles, direct permissions, wildcards, a… |
-| 2026-12-17 14:01:54 | [kevt](https://crates.io/crates/kevt) | 0.0.1 | 0 | Supervised, cross-platform update engine with probation and automatic rollback.… |
-| 2026-12-17 14:05:17 | [rs-libarchive-zlib](https://crates.io/crates/rs-libarchive-zlib) | 0.1.0 | 0 | Pure-Rust port of zlib 1.3.1 (deflate, inflate, crc32, adler32), zero dependenc… |
-| 2026-12-17 14:07:39 | [moleculer-rs-otel](https://crates.io/crates/moleculer-rs-otel) | 0.1.0 | 0 | OpenTelemetry bridge for moleculer-rs tracing. |
-| 2026-12-17 14:09:58 | [bald-wasm-import-witness](https://crates.io/crates/bald-wasm-import-witness) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-17 14:11:06 | [reports-for-rust-laravel](https://crates.io/crates/reports-for-rust-laravel) | 0.1.0 | 0 | Content reports for Laravel Rust models: guarded status lifecycle, duplicate pr… |
-| 2026-12-17 14:11:55 | [crenspire-querybuilder](https://crates.io/crates/crenspire-querybuilder) | 0.2.0 | 0 | Build Laravel Rust model queries from a request's query string: allow-listed fi… |
-| 2026-12-17 14:12:06 | [rfrp-client](https://crates.io/crates/rfrp-client) | 0.1.0 | 0 | Embed an rfrp client in a Tokio application |
-| 2026-12-17 14:12:08 | [rfrp-server](https://crates.io/crates/rfrp-server) | 0.1.0 | 0 | Embed an rfrp gateway in a Tokio application |
-| 2026-12-17 14:15:41 | [quality](https://crates.io/crates/quality) | 0.0.0 | 0 | A placeholder. Install a later version of quality. |
-| 2026-12-17 14:15:44 | [quality-cli](https://crates.io/crates/quality-cli) | 0.0.0 | 0 | A placeholder. Install a later version of quality-cli. |
-| 2026-12-17 14:15:53 | [rs-libarchive-bzip2](https://crates.io/crates/rs-libarchive-bzip2) | 0.1.0 | 0 | Pure-Rust port of bzip2/libbzip2 1.0.8 (compress, decompress, streaming API), z… |
-| 2026-12-17 14:17:15 | [moleculer-rs-tracing-exporters](https://crates.io/crates/moleculer-rs-tracing-exporters) | 0.1.0 | 0 | Zipkin, NewRelic and Datadog tracing exporters for moleculer-rs. |
+| 2026-12-17 14:19:58 | [bald-macho-incr-stale](https://crates.io/crates/bald-macho-incr-stale) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 14:21:23 | [pareia](https://crates.io/crates/pareia) | 0.1.0 | 0 | Sincronizador de documentos fiscais |
+| 2026-12-17 14:21:26 | [pareia-me](https://crates.io/crates/pareia-me) | 0.1.0 | 0 | Sincronizador de documentos fiscais |
+| 2026-12-17 14:22:11 | [crenspire-settings](https://crates.io/crates/crenspire-settings) | 0.2.0 | 0 | Typed, database-backed settings groups for Laravel Rust, in the spirit of spati… |
+| 2026-12-17 14:22:19 | [comments-for-rust-laravel](https://crates.io/crates/comments-for-rust-laravel) | 0.1.0 | 0 | Threaded, moderated comments for Laravel Rust models: replies, mentions, locks,… |
+| 2026-12-17 14:23:04 | [plixt](https://crates.io/crates/plixt) | 0.0.1 | 0 | Plixt: one API for open-weight models, OpenAI Chat Completions and Anthropic Me… |
+| 2026-12-17 14:23:32 | [pwnerio](https://crates.io/crates/pwnerio) | 0.0.1 | 0 | PWNER: the offensive web security toolkit — intercepting proxy, scanner, intrud… |
+| 2026-12-17 14:25:46 | [smb-rs-transport](https://crates.io/crates/smb-rs-transport) | 0.14.0 | 0 | SMB Transport implementations for `smb-rs` |
+| 2026-12-17 14:25:48 | [smb-rs-msg](https://crates.io/crates/smb-rs-msg) | 0.14.0 | 0 | SMB Messages and structures for `smb-rs` |
+| 2026-12-17 14:25:51 | [smb-rs](https://crates.io/crates/smb-rs) | 0.14.0 | 0 | Pure Rust SMB client, forked from afiffon/smb-rs |
+| 2026-12-17 14:26:33 | [rs-zstd](https://crates.io/crates/rs-zstd) | 0.1.0 | 0 | Pure-Rust port of libzstd 1.5.5 (decoder and encoder), zero dependencies. |
+| 2026-12-17 14:27:12 | [moleculer-rs-transmit](https://crates.io/crates/moleculer-rs-transmit) | 0.1.0 | 0 | Compression and encryption transporter wrappers for moleculer-rs. |
+| 2026-12-17 14:29:25 | [sparklemotion_macros](https://crates.io/crates/sparklemotion_macros) | 0.1.1 | 0 | Procedural macros for Sparklemotion: the html! macro. |
+| 2026-12-17 14:29:36 | [wonkka](https://crates.io/crates/wonkka) | 1.1.0 | 0 | The official client for the Wonkka API. |
+| 2026-12-17 14:29:58 | [bald-macho-archive-tentative](https://crates.io/crates/bald-macho-archive-tentative) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 14:30:35 | [solutionforest-laravel-image-rmbg](https://crates.io/crates/solutionforest-laravel-image-rmbg) | 0.1.0 | 0 | ONNX background removal addon for Laravel Image |
+| 2026-12-17 14:32:32 | [crenspire-sitemap](https://crates.io/crates/crenspire-sitemap) | 0.2.0 | 0 | XML sitemaps for Laravel Rust: build them in code or from your models, split th… |
+| 2026-12-17 14:33:31 | [certificates-for-rust-laravel](https://crates.io/crates/certificates-for-rust-laravel) | 0.1.0 | 0 | Issue, track, monitor and renew TLS certificates (Kubernetes cert-manager, ACME… |
+| 2026-12-17 14:34:03 | [sigstore-dev-patched](https://crates.io/crates/sigstore-dev-patched) | 0.15.1 | 0 | An experimental crate to interact with sigstore |
+| 2026-12-17 14:34:10 | [pushpad](https://crates.io/crates/pushpad) | 0.1.0 | 0 | Pushpad API client: send web push notifications and manage subscriptions, proje… |
+| 2026-12-17 14:36:16 | [littlecore-rng](https://crates.io/crates/littlecore-rng) | 0.1.0 | 0 | Experimental HMAC_DRBG (SHA-256), health tests and the QualifiedRng type contra… |
+| 2026-12-17 14:36:39 | [cli-otel](https://crates.io/crates/cli-otel) | 0.2.0 | 0 | Vendor-neutral OpenTelemetry execution spans for command-line applications |
+| 2026-12-17 14:36:59 | [lekhani-neural](https://crates.io/crates/lekhani-neural) | 1.2.4 | 0 | Micro-Neural Recurrent Predictor for Lekhani Bengali IME |
+| 2026-12-17 14:37:07 | [moleculer-rs-transporter-amqp](https://crates.io/crates/moleculer-rs-transporter-amqp) | 0.1.0 | 0 | AMQP 0-9-1 (RabbitMQ) transporter for moleculer-rs. |
+| 2026-12-17 14:37:12 | [rs-lzma](https://crates.io/crates/rs-lzma) | 0.1.0 | 0 | Pure-Rust port of xz-utils/liblzma 5.4.5 (LZMA1/LZMA2/.lzma/.xz, BCJ and delta… |
+| 2026-12-17 14:37:14 | [zyntralium](https://crates.io/crates/zyntralium) | 80.8.0-rc.1 | 0 | Per-app network rate limiter and traffic monitor for Linux. Pure eBPF. Boring a… |
+| 2026-12-17 14:38:10 | [glance-guard](https://crates.io/crates/glance-guard) | 0.0.1 | 0 | Glance guard. Watches a running agent and stops calls that do not serve what th… |
+| 2026-12-17 14:38:25 | [tinycyw43](https://crates.io/crates/tinycyw43) | 0.1.0 | 0 | Resource-efficient, executor-independent pure Rust host driver core for the Inf… |
+| 2026-12-17 14:39:01 | [tinycyw43-rp](https://crates.io/crates/tinycyw43-rp) | 0.1.0 | 0 | PIO gSPI + DMA transport for TinyCYW43 on RP2040 / RP2350 (Pico W, Pico 2 W). |
+| 2026-12-17 14:39:58 | [bald-macho-incr-weak-stubs](https://crates.io/crates/bald-macho-incr-weak-stubs) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 14:39:59 | [tinycyw43-embassy-net](https://crates.io/crates/tinycyw43-embassy-net) | 0.1.0 | 0 | embassy-net-driver 0.2 Driver over TinyCYW43's Wi-Fi data slots (zero-copy toke… |
+| 2026-12-17 14:40:34 | [tinyble](https://crates.io/crates/tinyble) | 0.1.0 | 0 | Resource-efficient, controller-independent pure Rust BLE host core over standar… |
+| 2026-12-17 14:41:17 | [tinycyw43-hci](https://crates.io/crates/tinycyw43-hci) | 0.1.0 | 0 | Borrowed HCI port over TinyCYW43's Bluetooth slots; implements TinyBLE's Hci tr… |
+| 2026-12-17 14:41:32 | [spikeguard](https://crates.io/crates/spikeguard) | 0.1.0 | 0 | Streaming smoothing, sliding RMS and spike detection for sensor data; no_std-re… |
+| 2026-12-17 14:42:46 | [crenspire-sluggable](https://crates.io/crates/crenspire-sluggable) | 0.2.0 | 0 | Unique URL slugs for Laravel Rust models: generated from columns on create and… |
+| 2026-12-17 14:43:42 | [phaenna](https://crates.io/crates/phaenna) | 2.8.1 | 0 | Phaenna — High-definition terminal YouTube theatre, discovery crucible, Sponsor… |
+| 2026-12-17 14:44:34 | [qr-for-rust-laravel](https://crates.io/crates/qr-for-rust-laravel) | 0.1.0 | 0 | QR codes for Laravel Rust: a byte-exact ISO/IEC 18004 encoder, SVG rendering, t… |
+| 2026-12-17 14:47:10 | [moleculer-rs-transporter-amqp10](https://crates.io/crates/moleculer-rs-transporter-amqp10) | 0.1.0 | 0 | AMQP 1.0 transporter for moleculer-rs. |
+| 2026-12-17 14:47:47 | [tinycyw43-bt-hci](https://crates.io/crates/tinycyw43-bt-hci) | 0.1.0 | 0 | bt-hci 0.8 Transport over TinyCYW43's HCI port, so TrouBLE 0.6 can run on the T… |
+| 2026-12-17 14:47:51 | [rs-lz4](https://crates.io/crates/rs-lz4) | 0.1.0 | 0 | Pure-Rust port of lz4 1.9.4 (block, HC, frame, xxhash32), zero dependencies. |
+| 2026-12-17 14:47:58 | [rs-digest](https://crates.io/crates/rs-digest) | 0.1.0 | 0 | Pure-Rust port of libarchive's digest, HMAC, PBKDF2, AES and BLAKE2 support, ze… |
+| 2026-12-17 14:48:38 | [wormx-cli](https://crates.io/crates/wormx-cli) | 0.3.0 | 0 | Command-line tooling for wormx. |
+| 2026-12-17 14:49:58 | [bald-macho-lto-tentative](https://crates.io/crates/bald-macho-lto-tentative) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 14:53:04 | [crenspire-tags](https://crates.io/crates/crenspire-tags) | 0.2.0 | 0 | Tags for any Laravel Rust model: a tags table with types and ordering, a polymo… |
+| 2026-12-17 14:57:18 | [moleculer-rs-transporter-kafka](https://crates.io/crates/moleculer-rs-transporter-kafka) | 0.1.0 | 0 | Kafka transporter for moleculer-rs. |
+| 2026-12-17 14:57:28 | [auth-for-rust-laravel](https://crates.io/crates/auth-for-rust-laravel) | 0.1.0 | 0 | Authentication for Laravel Rust: password, magic-link, email-OTP and passkey lo… |
+| 2026-12-17 14:57:30 | [pnc-json](https://crates.io/crates/pnc-json) | 0.4.2 | 0 | JSON output envelope for PNC's --json CLI mode |
+| 2026-12-17 14:58:37 | [contacts-for-rust-laravel](https://crates.io/crates/contacts-for-rust-laravel) | 0.1.0 | 0 | Contacts for Laravel Rust models: emails, phones, URLs and addresses with one p… |
+| 2026-12-17 14:58:38 | [rs-xml](https://crates.io/crates/rs-xml) | 0.1.0 | 0 | Pure-Rust XML reader/writer covering what libarchive's XAR reader and writer ne… |
+| 2026-12-17 14:58:51 | [anon-zonefile](https://crates.io/crates/anon-zonefile) | 0.1.0 | 0 | Strip DNSSEC and deterministically anonymise BIND-style zonefiles for signer lo… |
+| 2026-12-17 14:59:00 | [littlecore-tls](https://crates.io/crates/littlecore-tls) | 0.1.0 | 0 | Allocation-free TLS 1.3 client state machine over caller-owned buffers (RustCry… |
+| 2026-12-17 14:59:22 | [i3bar-hyprland](https://crates.io/crates/i3bar-hyprland) | 1.2.1 | 0 | A port of i3bar for Hyprland. |
+| 2026-12-17 14:59:29 | [carcara-macros](https://crates.io/crates/carcara-macros) | 1.2.0 | 0 | Procedural macros used internally by Carcara. Not meant to be used directly |
+| 2026-12-17 14:59:33 | [carcara](https://crates.io/crates/carcara) | 1.2.0 | 0 | A proof checker and elaborator for SMT proofs in the Alethe format |
+| 2026-12-17 14:59:59 | [bald-macho-lto-weak](https://crates.io/crates/bald-macho-lto-weak) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 15:03:27 | [crenspire-tenancy](https://crates.io/crates/crenspire-tenancy) | 0.2.0 | 0 | Multi-tenancy for Laravel Rust: tenant identification, single-database and data… |
+| 2026-12-17 15:06:11 | [cit](https://crates.io/crates/cit) | 0.1.0 | 0 | Cross-platform & no_std W^X + WebAssembly JIT runtime: executable slabs, live b… |
+| 2026-12-17 15:06:43 | [ezk-libsrtp](https://crates.io/crates/ezk-libsrtp) | 0.1.0 | 0 | libsrtp wrapper |
+| 2026-12-17 15:07:27 | [cit-lua](https://crates.io/crates/cit-lua) | 0.1.0 | 0 | Sandboxed pure-Rust Lua 5.4 runtime with two-tier Cranelift & WebAssembly JIT p… |
+| 2026-12-17 15:07:31 | [moleculer-rs-transporter-mqtt](https://crates.io/crates/moleculer-rs-transporter-mqtt) | 0.1.0 | 0 | MQTT transporter for moleculer-rs. |
+| 2026-12-17 15:07:44 | [reforge-pg-name-pattern](https://crates.io/crates/reforge-pg-name-pattern) | 0.1.0 | 0 | Convert psql and pg_dump object name patterns into separate PostgreSQL regular… |
+| 2026-12-17 15:08:11 | [lumen-webview](https://crates.io/crates/lumen-webview) | 0.16.1 | 0 | Rust client for the Lumen WebView runtime |
+| 2026-12-17 15:09:17 | [rs-charset](https://crates.io/crates/rs-charset) | 0.1.0 | 0 | Table-driven charset conversion for the libarchive port (replaces iconv / Win32… |
+| 2026-12-17 15:09:21 | [cit-js](https://crates.io/crates/cit-js) | 0.1.0 | 0 | Multi-tier native & WebAssembly 2.0 (v128 SIMD128) JIT compiler for the Boa Jav… |
+| 2026-12-17 15:09:58 | [bald-macho-incr-symtab-stale](https://crates.io/crates/bald-macho-incr-symtab-stale) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 15:10:39 | [appointments-for-rust-laravel](https://crates.io/crates/appointments-for-rust-laravel) | 0.1.0 | 0 | Appointments for Laravel Rust models: a booking builder, time zones, recurrence… |
+| 2026-12-17 15:13:44 | [crenspire-translatable](https://crates.io/crates/crenspire-translatable) | 0.2.0 | 0 | Translatable model attributes for Laravel Rust: JSON columns of one string per… |
+| 2026-12-17 15:14:35 | [tabby-plugin-manifest](https://crates.io/crates/tabby-plugin-manifest) | 1.0.0 | 0 | plugin.toml, the API catalog, .po translations, the plugin registry and index o… |
+| 2026-12-17 15:14:51 | [tabby-plugin-macros](https://crates.io/crates/tabby-plugin-macros) | 1.0.0 | 0 | Macros of the Tabby RS plugin SDK: #[plugin] and #[derive(Settings)] |
+| 2026-12-17 15:15:01 | [tabby-plugin](https://crates.io/crates/tabby-plugin) | 1.0.0 | 0 | The SDK for Tabby RS plugins: typed host API, async executor, exports chosen fr… |
+| 2026-12-17 15:15:53 | [rupirate-captcha](https://crates.io/crates/rupirate-captcha) | 0.1.0 | 0 | Bot-check verification for Laravel Rust: reCAPTCHA, Cloudflare Turnstile, and h… |
+| 2026-12-17 15:16:18 | [subreap](https://crates.io/crates/subreap) | 0.1.0 | 0 | Run a test command as a Linux subreaper and fail it when it leaves a process be… |
+| 2026-12-17 15:16:23 | [toolmark](https://crates.io/crates/toolmark) | 0.2.0 | 0 | Check named functions in compiler-emitted assembly and in the final linked bina… |
+| 2026-12-17 15:16:27 | [skiptrace](https://crates.io/crates/skiptrace) | 0.1.0 | 0 | Find CI path filters that miss observed job inputs |
+| 2026-12-17 15:16:31 | [scopedrift](https://crates.io/crates/scopedrift) | 0.1.0 | 0 | Zero-dependency deterministic diff engine and rug-pull lockfile verifier for AI… |
+| 2026-12-17 15:16:56 | [ephemeral-oracle-client](https://crates.io/crates/ephemeral-oracle-client) | 0.1.0 | 0 | Dependency-free reader for MagicBlock ephemeral oracle price feeds |
+| 2026-12-17 15:16:59 | [moleculer-rs-transporter-nats](https://crates.io/crates/moleculer-rs-transporter-nats) | 0.1.0 | 0 | NATS transporter for moleculer-rs. |
+| 2026-12-17 15:17:47 | [reforge-gst-reorder](https://crates.io/crates/reforge-gst-reorder) | 0.1.0 | 0 | Reorder interleaved PCM audio in place using GStreamer speaker positions or a c… |
+| 2026-12-17 15:17:51 | [littlecore-tcp](https://crates.io/crates/littlecore-tcp) | 0.1.0 | 0 | Allocation-free RFC 9293 TCP state machine over caller-owned buffers, driven by… |
+| 2026-12-17 15:18:09 | [reactive-data](https://crates.io/crates/reactive-data) | 0.1.0 | 0 | Observable state, caching, bidirectional paging, and shared reads without a run… |
+| 2026-12-17 15:18:12 | [littlecore-dns](https://crates.io/crates/littlecore-dns) | 0.1.0 | 0 | Allocation-free DNS message codec and stub resolver (A records) with strict res… |
+| 2026-12-17 15:18:54 | [tabby-plugin-test](https://crates.io/crates/tabby-plugin-test) | 1.0.0 | 0 | Mock host of the Tabby RS plugin SDK: run a plugin's logic with cargo test |
+| 2026-12-17 15:19:58 | [bald-wasm-replace-names](https://crates.io/crates/bald-wasm-replace-names) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 15:20:12 | [rs-libarchive](https://crates.io/crates/rs-libarchive) | 0.1.0 | 0 | Rust port of libarchive 3.8.4 (read/write archive framework, formats, filters). |
 
 ## Data source
 
