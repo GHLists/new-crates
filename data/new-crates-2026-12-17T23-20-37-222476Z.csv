@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T22:20:19.93344Z,serde-mkl,0.1.0,0,0,https://github.com/mkxl/mkl.git,A data-only configuration language blending YAML and Nix syntax.
+2026-12-17T22:20:21.603604Z,mkl-cli,0.1.0,0,0,https://github.com/mkxl/mkl.git,"CLI parser, validator, and formatter for the MKL configuration language."
+2026-12-17T22:20:27.98472Z,botd-client,0.1.0,0,0,https://github.com/odonckers/botd,"botd's client runtime: connects to a botd server, mirrors its subscriptions and sends commands"
+2026-12-17T22:22:20.579924Z,iati-arrow,0.2.0,0,0,https://github.com/codywallace/iati-crates,"IATI financial, relational and validation data in Arrow batches and optional Parquet files."
+2026-12-17T22:23:01.08154Z,forms-service-sdk,0.0.0,0,0,https://github.com/craft-code-solutions/forms_service_sdk,"A host's client for Craft Code's forms service: fetches, verifies and caches a drawn form's HTML for a server-rendered page. No web framework dependency."
+2026-12-17T22:26:24.520837Z,al-jazair-al-raqm-al-tarifi-al-watani,0.1.1,0,0,https://github.com/publicprojects-io/al-jazair-al-raqm-al-tarifi-al-watani,"Validate the National Identification Number (NIN) of Algeria: format, embedded date and check digit where published."
+2026-12-17T22:26:29.218733Z,al-kuwayt-al-raqm-al-madani,0.1.1,0,0,https://github.com/publicprojects-io/al-kuwayt-al-raqm-al-madani,"Validate the Civil ID Number of Kuwait: format, embedded date and check digit where published."
+2026-12-17T22:26:32.976883Z,al-urdun-al-raqm-al-watani,0.1.1,0,0,https://github.com/publicprojects-io/al-urdun-al-raqm-al-watani,"Validate the National Number of Jordan: format, embedded date and check digit where published."
+2026-12-17T22:26:34.657475Z,iati-bulk,0.2.0,0,0,https://github.com/codywallace/iati-crates,Stream and reconcile IATI bulk archives and cached datasets.
+2026-12-17T22:26:37.111683Z,angola-bilhete-de-identidade,0.1.1,0,0,https://github.com/publicprojects-io/angola-bilhete-de-identidade,"Validate the Identity Card Number (BI) of Angola: format, embedded date and check digit where published."
+2026-12-17T22:26:41.461717Z,azerbaycan-ferdi-identifikasiya-nomresi,0.1.1,0,0,https://github.com/publicprojects-io/azerbaycan-ferdi-identifikasiya-nomresi,"Validate the Personal Identification Number (FIN) of Azerbaijan: format, embedded date and check digit where published."
+2026-12-17T22:28:28.616606Z,craftcode-forms-sdk,0.1.0,0,0,https://github.com/craft-code-solutions/forms_service_sdk,"A host's client for Craft Code's forms service: fetches, verifies and caches a drawn form's HTML for a server-rendered page. No web framework dependency."
+2026-12-17T22:31:44.005591Z,botd-provider-claude,0.1.0,0,0,https://github.com/odonckers/botd,botd provider adapter that drives the Claude Code CLI
+2026-12-17T22:35:05.665447Z,nia,0.0.1,0,0,https://github.com/46ki75/nia,Rust types for Notion block responses and Elmethis JSON Render components
+2026-12-17T22:37:02.888458Z,iati-json,0.2.0,0,0,https://github.com/codywallace/iati-crates,IATI financial and full-model JSON with optional Datastore queries.
+2026-12-17T22:38:53.123774Z,pulse-inspect,1.0.0,0,0,https://github.com/deemoun/pulse-inspect,"Offline APK inspection, ELF disassembly and Flutter, Unity and React Native asset exploration"
+2026-12-17T22:39:13.733759Z,azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi,0.1.1,0,0,https://github.com/publicprojects-io/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi,"Validate the Taxpayer Identification Number (VOEN) of Azerbaijan: format, embedded date and check digit where published."
+2026-12-17T22:39:19.477542Z,perk-test,0.1.0,0,0,https://github.com/nicholas-johnson/perk,"Run Perk browser tests, inspect coverage and drive interactive test sessions from Rust"
+2026-12-17T22:39:50.374842Z,rustytree,0.1.2,0,0,https://github.com/AFaria20s/rtree,"A fast, configurable directory tree viewer that shows child counts"
+2026-12-17T22:42:25.648513Z,pulsar-ui,0.0.0,0,0,https://github.com/pulsar-ui,Pulsar UI engine: a native UI engine with a Rust scene graph and Skia rendering. Placeholder release; the engine is in development.
+2026-12-17T22:42:33.61744Z,pulsar-query,0.0.0,0,0,https://github.com/pulsar-ui,"Sans-IO async query, mutation and infinite-query cache for the Pulsar UI engine. Placeholder release; in development."
+2026-12-17T22:42:58.583307Z,botd-provider-codex,0.1.0,0,0,https://github.com/odonckers/botd,botd provider adapter that drives the Codex app-server
+2026-12-17T22:45:26.643539Z,bharat-ayushman-bharat-health-account-number,0.1.1,0,0,https://github.com/publicprojects-io/bharat-ayushman-bharat-health-account-number,"Validate the Ayushman Bharat Health Account (ABHA) Number of India: format, embedded date and check digit where published."
+2026-12-17T22:45:35.724813Z,pulsar-game,0.0.0,0,0,https://github.com/pulsar-ui,"Game support for the Pulsar UI engine: input, frame loop and rendering for games. Placeholder release; in development."
+2026-12-17T22:47:39.237346Z,iati-crates,0.2.0,0,0,https://github.com/codywallace/iati-crates,"Stream, validate and analyse IATI data with optional FX, Datastore, Bulk and Arrow adapters."
+2026-12-17T22:54:11.223418Z,botd-store,0.1.0,0,0,https://github.com/odonckers/botd,"botd's event log, read models and attachments in one SQLite database"
+2026-12-17T22:55:30.17414Z,nolishido-shell,0.1.0,0,0,https://github.com/nelomr/nolishido,"Neutral Tauri desktop shell library: tray, window state, single instance, logging."
+2026-12-17T22:55:48.905835Z,bharat-permanent-account-number,0.1.1,0,0,https://github.com/publicprojects-io/bharat-permanent-account-number,"Validate the Permanent Account Number (PAN) of India: format, embedded date and check digit where published."
+2026-12-17T22:56:49.008798Z,llmserde-jsonschema,0.1.0,0,0,https://github.com/llmserde/llmserde-jsonschema,JSON Schema generation helpers for llmserde structured outputs
+2026-12-17T22:57:14.957296Z,llmserde-providers,0.1.0,0,0,https://github.com/llmserde/llmserde-providers,Provider adapters and canonical chat transport types for llmserde
+2026-12-17T22:57:38.210404Z,llmserde,0.1.0,0,0,https://github.com/llmserde/llmserde,Parse LLM output into Serde types with explicit acceptance evidence
+2026-12-17T22:57:54.323695Z,llmserde-typed,0.1.0,0,0,https://github.com/llmserde/llmserde-typed,Minimal ergonomic typed parsing API for llmserde
+2026-12-17T22:58:14.942942Z,llmserde-client,0.1.0,0,0,https://github.com/llmserde/llmserde-client,HTTP transport for llmserde: execute canonical chat requests against model providers
+2026-12-17T23:01:01.41824Z,streamforge-librqbit-core,9.1.1,0,0,https://github.com/PacLeonardo97/streamforge,Internal infrastructure component of streamforge-rs. Not intended for standalone use.
+2026-12-17T23:02:37.313511Z,hihash,0.1.0,0,0,https://github.com/stephenberry/hihash,"A very fast, portable, non-cryptographic hasher for hash tables."
+2026-12-17T23:04:27.674592Z,pyrefly_step_slot,0.0.1006000-dev.5,0,0,https://github.com/pyrefly-org/pyrefly,"Lock-free storage for the step data of Pyrefly modules. Internal to Pyrefly, with no stable API."
+2026-12-17T23:06:07.287848Z,kenya-kra-personal-identification-number,0.1.1,0,0,https://github.com/publicprojects-io/kenya-kra-personal-identification-number,"Validate the KRA Personal Identification Number (PIN) of Kenya: format, embedded date and check digit where published."
+2026-12-17T23:06:32.014515Z,hr-frontend,0.1.0,0,0,https://github.com/domenukk/hr-lang,"HR-Lang frontend (lexer, parser, static analysis, MIR, formatter, WASM codegen) — #![no_std] compatible"
+2026-12-17T23:06:48.333307Z,gtfs-rapide,0.0.1,0,0,https://github.com/catenarytransit/gtfs-rapide/,Read GTFS (public transit timetables) files with less memory usage
+2026-12-17T23:07:06.01258Z,llmserde-cli,0.1.0,0,0,https://github.com/llmserde/llmserde-cli,Inspect and parse LLM JSON with explicit acceptance reports
+2026-12-17T23:07:18.108538Z,streamforge-librqbit-dht,9.1.1,0,0,https://github.com/PacLeonardo97/streamforge,Internal infrastructure component of streamforge-rs. Not intended for standalone use.
+2026-12-17T23:07:28.385798Z,hr-codegen-cl,0.1.0,0,0,https://github.com/domenukk/hr-lang,HR-Lang #![no_std] Cranelift native JIT compiler backend for x86_64 and AArch64
+2026-12-17T23:08:06.720573Z,streamforge-librqbit-tracker-comms,9.1.1,0,0,https://github.com/PacLeonardo97/streamforge,Internal infrastructure component of streamforge-rs. Not intended for standalone use.
+2026-12-17T23:08:22.29617Z,hr_wasm,0.1.0,0,0,https://github.com/domenukk/hr-lang,Standalone #![no_std] WebAssembly Cranelift JIT compiler and WASI runtime for HR-Lang and HR-OS
+2026-12-17T23:09:42.714307Z,dj-audio-analysis,0.1.0,0,0,https://github.com/benedikt-weyer/dj-audio,"Analysing tracks for DJ software: beats and downbeats (Beat This!), key (libKeyFinder), structure (mix in, breakdowns, drops, mix out), energy and vocals (Essentia models), waveforms"
+2026-12-17T23:09:43.218446Z,dj-audio-playback,0.1.0,0,0,https://github.com/benedikt-weyer/dj-audio,"Playing tracks for DJ software: a play queue on its own audio thread, seeking, scratching, and Engine DJ's stems files (decrypted with a key the user gives, mixed per stem)"
+2026-12-17T23:09:49.569892Z,cathedral,0.1.0,0,0,,"Durable files, no-follow filesystem calls, password encryption, Styx tokens, caches, process runners, listeners, telnet, logging and axum layers"
+2026-12-17T23:14:20.939125Z,kyrgyzstan-zheke-identifikatsiyalyk-nomer,0.1.1,0,0,https://github.com/publicprojects-io/kyrgyzstan-zheke-identifikatsiyalyk-nomer,"Validate the Personal Identification Number (PIN) of Kyrgyzstan: format, embedded date and check digit where published."
+2026-12-17T23:17:01.419428Z,lyxvo-ai-slug,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"URL slugs for Lyxvo.ai: readable, SEO-friendly paths from titles in any Latin script"
+2026-12-17T23:18:03.867667Z,lyxvo-ai-crc32,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"CRC-32 and CRC-32C checksums for Lyxvo.ai, streaming and table-driven"
+2026-12-17T23:18:36.20989Z,lyxvo-ai-sha1,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,SHA-1 for Lyxvo.ai protocol needs such as the WebSocket handshake and Git object ids
+2026-12-17T23:19:39.195037Z,lyxvo-ai-sitemap,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"XML sitemaps and sitemap indexes for Lyxvo.ai sites, with hreflang alternates"

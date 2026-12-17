@@ -8,67 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 22:19 UTC
+## Latest list — 2026-12-17 23:20 UTC
 
-New crates published between 2026-12-17 21:22 UTC and 2026-12-17 22:19 UTC.
+New crates published between 2026-12-17 22:19 UTC and 2026-12-17 23:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T22-19-40-913883Z.csv)
+[Full CSV](data/new-crates-2026-12-17T23-20-37-222476Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 21:25:02 | [nsh-icons-core](https://crates.io/crates/nsh-icons-core) | 0.1.0 | 0 | Offline icon runtime and NSH module (nshm): publisher collections, SVG document… |
-| 2026-12-17 21:25:14 | [nsh-icons-lucide](https://crates.io/crates/nsh-icons-lucide) | 0.1.0 | 0 | Lucide for NSH: publisher SVG documents and static poses |
-| 2026-12-17 21:25:17 | [nsh-icons-kubai-motion](https://crates.io/crates/nsh-icons-kubai-motion) | 0.1.0 | 0 | Lossless delta-encoded layered animation payloads for nsh-icons-kubai |
-| 2026-12-17 21:25:31 | [nsh-icons-kubai](https://crates.io/crates/nsh-icons-kubai) | 0.1.0 | 0 | Kubai icons for Native Shell (nshm): typed catalog, SVG colors, TSX <KubaiIcon… |
-| 2026-12-17 21:25:42 | [nsh-icons-animateicons](https://crates.io/crates/nsh-icons-animateicons) | 0.1.0 | 0 | AnimateIcons for NSH: publisher SVG documents and static poses |
-| 2026-12-17 21:27:45 | [mta-bus-time](https://crates.io/crates/mta-bus-time) | 0.1.0 | 0 | Rust client library for querying real-time NYC MTA bus arrivals and nearby stops |
-| 2026-12-17 21:27:47 | [mta-bus-time-cli](https://crates.io/crates/mta-bus-time-cli) | 0.1.0 | 0 | CLI tool for finding NYC MTA bus stops and querying real-time bus arrivals |
-| 2026-12-17 21:28:47 | [ferracotta](https://crates.io/crates/ferracotta) | 0.1.0 | 0 | Free Spore-style 3D creature creator and CLI for Rust & Bevy — sculpt SDF bodie… |
-| 2026-12-17 21:33:29 | [talyon-pine](https://crates.io/crates/talyon-pine) | 0.1.1 | 0 | talyon family: deterministic Pine Script v4/v5/v6 compiler, bar-by-bar VM, 50+… |
-| 2026-12-17 21:35:42 | [rfc3339-jiff](https://crates.io/crates/rfc3339-jiff) | 0.2.0 | 0 | Strict RFC 3339 timestamps for jiff |
-| 2026-12-17 21:36:28 | [htoo](https://crates.io/crates/htoo) | 0.0.1 | 0 | A configurable static-site generator |
-| 2026-12-17 21:39:41 | [strix-firewall](https://crates.io/crates/strix-firewall) | 0.1.6 | 0 | Screens package downloads for known malware before they reach your machine |
-| 2026-12-17 21:40:37 | [telorite-dptree](https://crates.io/crates/telorite-dptree) | 0.6.0 | 0 | An asynchronous event dispatch mechanism for Rust |
-| 2026-12-17 21:41:16 | [talyon-core](https://crates.io/crates/talyon-core) | 0.1.1 | 0 | talyon family: multi-broker trading engine, risk ledger, signal channel router,… |
-| 2026-12-17 21:42:22 | [talyon](https://crates.io/crates/talyon) | 0.1.1 | 0 | Unified MIT-licensed Rust multi-asset trading SDK (Pine Script, chart studies,… |
-| 2026-12-17 21:42:49 | [casimir-nfc](https://crates.io/crates/casimir-nfc) | 0.1.0 | 0 | Casimir is a virtual NFC Controller implementing the NFC Forum NCI specificatio… |
-| 2026-12-17 21:43:42 | [differy](https://crates.io/crates/differy) | 0.0.0 | 0 | Diff directory trees via sha256sum (placeholder, see repository). |
-| 2026-12-17 21:43:47 | [elixcee-mcp](https://crates.io/crates/elixcee-mcp) | 0.1.0 | 0 | Model Context Protocol (MCP) server for elixcee: let AI assistants open, read,… |
-| 2026-12-17 21:50:05 | [genomics-qc-cli](https://crates.io/crates/genomics-qc-cli) | 0.1.3 | 0 | Fast, alignment-free, zero-index forensic QC CLI (`genomics-qc`) for raw FASTQ/… |
-| 2026-12-17 21:51:09 | [nsh-icons-tabler](https://crates.io/crates/nsh-icons-tabler) | 0.1.0 | 0 | Tabler Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-17 21:51:12 | [nsh-icons-line-md](https://crates.io/crates/nsh-icons-line-md) | 0.1.0 | 0 | Line MD for NSH: publisher SVG documents and static poses |
-| 2026-12-17 21:54:53 | [fluxen-onnx](https://crates.io/crates/fluxen-onnx) | 0.1.0 | 0 | Optional ONNX inference adapter for Fluxen-owned tensors. |
-| 2026-12-17 21:55:03 | [fluxen-io](https://crates.io/crates/fluxen-io) | 0.1.0 | 0 | Optional video, image-document, and scientific dataset transport for Fluxen. |
-| 2026-12-17 21:55:13 | [fluxen-metal](https://crates.io/crates/fluxen-metal) | 0.1.0 | 0 | Native Metal backend for Fluxen on macOS. |
-| 2026-12-17 21:55:22 | [fluxen-fx](https://crates.io/crates/fluxen-fx) | 0.1.0 | 0 | Effect graph and effect implementations for Fluxen. |
-| 2026-12-17 21:56:16 | [smbcloud-process](https://crates.io/crates/smbcloud-process) | 1.6.0 | 0 | Run external commands as plain data: a spec, a runner, and wrappers that rewrit… |
-| 2026-12-17 21:56:48 | [confidant](https://crates.io/crates/confidant) | 0.0.1 | 0 | Confidant: XRPL-agnostic shielded-pool core (Orchard circuits, commitment tree,… |
-| 2026-12-17 21:56:50 | [confidant-node](https://crates.io/crates/confidant-node) | 0.0.1 | 0 | Confidant verifier node: HTTP over confidant-core's Verifier, with on-ledger de… |
-| 2026-12-17 21:57:24 | [fluxen](https://crates.io/crates/fluxen) | 0.1.0 | 0 | GPU-powered temporal image and video processing library. |
-| 2026-12-17 21:57:34 | [neo4j-rs-bolt](https://crates.io/crates/neo4j-rs-bolt) | 0.1.0 | 0 | Bolt protocol implementation (PackStream, framing, messages) for the neo4j-rs-d… |
-| 2026-12-17 21:57:46 | [neo4j-rs-driver](https://crates.io/crates/neo4j-rs-driver) | 0.1.0 | 0 | A Rust driver for Neo4j |
-| 2026-12-17 21:58:35 | [datahose-hyperliquid-core](https://crates.io/crates/datahose-hyperliquid-core) | 1.0.0 | 0 | Decode the Datahose Hyperliquid L2, L4 and PositionMap streams |
-| 2026-12-17 21:59:13 | [datahose-hyperliquid](https://crates.io/crates/datahose-hyperliquid) | 1.0.0 | 0 | Follow the Datahose Hyperliquid L2, L4 and PositionMap streams, live or from ar… |
-| 2026-12-17 21:59:29 | [datahose-hyperliquid-cli](https://crates.io/crates/datahose-hyperliquid-cli) | 1.0.0 | 0 | The datahose command: check, record, proxy and cache the Datahose Hyperliquid s… |
-| 2026-12-17 22:02:11 | [aither-dap](https://crates.io/crates/aither-dap) | 0.0.0 | 0 | Debug Adapter Protocol client, session state, and agent tool for aither |
-| 2026-12-17 22:06:48 | [iati-codelists](https://crates.io/crates/iati-codelists) | 0.2.0 | 0 | Offline, versioned IATI codelists with multilingual and vocabulary-aware lookup… |
-| 2026-12-17 22:08:04 | [azure_iot_operations_wasm_graph_wit](https://crates.io/crates/azure_iot_operations_wasm_graph_wit) | 1.6.7 | 0 | WIT definitions and procedural macros for Azure IoT Operations WebAssembly grap… |
-| 2026-12-17 22:08:38 | [botd-config](https://crates.io/crates/botd-config) | 0.1.0 | 0 | botd's XDG paths and typed configuration schema |
-| 2026-12-17 22:08:38 | [botd-domain](https://crates.io/crates/botd-domain) | 0.1.0 | 0 | botd's domain types and reducers: identifiers, commands, events and read models |
-| 2026-12-17 22:08:39 | [botd-memory](https://crates.io/crates/botd-memory) | 0.1.0 | 0 | botd's client of Priming and the memory protocol |
-| 2026-12-17 22:08:39 | [botd-protocol](https://crates.io/crates/botd-protocol) | 0.1.0 | 0 | The botd wire protocol: messages, framing and codec |
-| 2026-12-17 22:08:39 | [botd-provider](https://crates.io/crates/botd-provider) | 0.1.0 | 0 | botd's provider adapter interface, shared by every adapter |
-| 2026-12-17 22:09:26 | [iati-validator](https://crates.io/crates/iati-validator) | 0.2.0 | 0 | Inspect published IATI Validator reports and evaluate document and record polic… |
-| 2026-12-17 22:11:14 | [iati-fx](https://crates.io/crates/iati-fx) | 0.2.0 | 0 | Offline exact IATI valuations with optional IMF acquisition. |
-| 2026-12-17 22:12:33 | [iati-schema](https://crates.io/crates/iati-schema) | 0.2.0 | 0 | Versioned typed IATI activity and organisation records and streaming XML valida… |
-| 2026-12-17 22:12:36 | [vectorbeam](https://crates.io/crates/vectorbeam) | 0.1.0 | 0 | Low-latency wireless display and screen-casting protocol in Rust. |
-| 2026-12-17 22:12:47 | [vectorbeam-media](https://crates.io/crates/vectorbeam-media) | 0.1.0 | 0 | Synthetic media capture and codec adapters for VectorBeam. |
-| 2026-12-17 22:12:51 | [swisseph3-sys](https://crates.io/crates/swisseph3-sys) | 3.2.0 | 0 | Raw FFI bindings to the Swiss Ephemeris 3 C library (Astrodienst) |
-| 2026-12-17 22:12:59 | [vectorbeam-net](https://crates.io/crates/vectorbeam-net) | 0.1.0 | 0 | Async TCP/UDP transport and CLI test tools for VectorBeam. |
-| 2026-12-17 22:13:05 | [swisseph3](https://crates.io/crates/swisseph3) | 3.2.0 | 0 | Swiss Ephemeris 3 (Astrodienst): safe Rust API with thread-safe contexts |
-| 2026-12-17 22:13:39 | [mc6821-pia](https://crates.io/crates/mc6821-pia) | 0.1.0 | 0 | Motorola MC6821 / MC6820 Peripheral Interface Adapter (PIA) emulator |
-| 2026-12-17 22:17:28 | [iq-prediction-sdk](https://crates.io/crates/iq-prediction-sdk) | 0.1.0 | 0 | The Rust client of the IQ prediction exchange: its Trading API, Data API and so… |
-| 2026-12-17 22:17:30 | [utm-kruger](https://crates.io/crates/utm-kruger) | 0.1.0 | 0 | Fast, dependency-free WGS84 to UTM conversion with sixth-order Krüger series |
+| 2026-12-17 22:20:19 | [serde-mkl](https://crates.io/crates/serde-mkl) | 0.1.0 | 0 | A data-only configuration language blending YAML and Nix syntax. |
+| 2026-12-17 22:20:21 | [mkl-cli](https://crates.io/crates/mkl-cli) | 0.1.0 | 0 | CLI parser, validator, and formatter for the MKL configuration language. |
+| 2026-12-17 22:20:27 | [botd-client](https://crates.io/crates/botd-client) | 0.1.0 | 0 | botd's client runtime: connects to a botd server, mirrors its subscriptions and… |
+| 2026-12-17 22:22:20 | [iati-arrow](https://crates.io/crates/iati-arrow) | 0.2.0 | 0 | IATI financial, relational and validation data in Arrow batches and optional Pa… |
+| 2026-12-17 22:23:01 | [forms-service-sdk](https://crates.io/crates/forms-service-sdk) | 0.0.0 | 0 | A host's client for Craft Code's forms service: fetches, verifies and caches a… |
+| 2026-12-17 22:26:24 | [al-jazair-al-raqm-al-tarifi-al-watani](https://crates.io/crates/al-jazair-al-raqm-al-tarifi-al-watani) | 0.1.1 | 0 | Validate the National Identification Number (NIN) of Algeria: format, embedded… |
+| 2026-12-17 22:26:29 | [al-kuwayt-al-raqm-al-madani](https://crates.io/crates/al-kuwayt-al-raqm-al-madani) | 0.1.1 | 0 | Validate the Civil ID Number of Kuwait: format, embedded date and check digit w… |
+| 2026-12-17 22:26:32 | [al-urdun-al-raqm-al-watani](https://crates.io/crates/al-urdun-al-raqm-al-watani) | 0.1.1 | 0 | Validate the National Number of Jordan: format, embedded date and check digit w… |
+| 2026-12-17 22:26:34 | [iati-bulk](https://crates.io/crates/iati-bulk) | 0.2.0 | 0 | Stream and reconcile IATI bulk archives and cached datasets. |
+| 2026-12-17 22:26:37 | [angola-bilhete-de-identidade](https://crates.io/crates/angola-bilhete-de-identidade) | 0.1.1 | 0 | Validate the Identity Card Number (BI) of Angola: format, embedded date and che… |
+| 2026-12-17 22:26:41 | [azerbaycan-ferdi-identifikasiya-nomresi](https://crates.io/crates/azerbaycan-ferdi-identifikasiya-nomresi) | 0.1.1 | 0 | Validate the Personal Identification Number (FIN) of Azerbaijan: format, embedd… |
+| 2026-12-17 22:28:28 | [craftcode-forms-sdk](https://crates.io/crates/craftcode-forms-sdk) | 0.1.0 | 0 | A host's client for Craft Code's forms service: fetches, verifies and caches a… |
+| 2026-12-17 22:31:44 | [botd-provider-claude](https://crates.io/crates/botd-provider-claude) | 0.1.0 | 0 | botd provider adapter that drives the Claude Code CLI |
+| 2026-12-17 22:35:05 | [nia](https://crates.io/crates/nia) | 0.0.1 | 0 | Rust types for Notion block responses and Elmethis JSON Render components |
+| 2026-12-17 22:37:02 | [iati-json](https://crates.io/crates/iati-json) | 0.2.0 | 0 | IATI financial and full-model JSON with optional Datastore queries. |
+| 2026-12-17 22:38:53 | [pulse-inspect](https://crates.io/crates/pulse-inspect) | 1.0.0 | 0 | Offline APK inspection, ELF disassembly and Flutter, Unity and React Native ass… |
+| 2026-12-17 22:39:13 | [azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi](https://crates.io/crates/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi) | 0.1.1 | 0 | Validate the Taxpayer Identification Number (VOEN) of Azerbaijan: format, embed… |
+| 2026-12-17 22:39:19 | [perk-test](https://crates.io/crates/perk-test) | 0.1.0 | 0 | Run Perk browser tests, inspect coverage and drive interactive test sessions fr… |
+| 2026-12-17 22:39:50 | [rustytree](https://crates.io/crates/rustytree) | 0.1.2 | 0 | A fast, configurable directory tree viewer that shows child counts |
+| 2026-12-17 22:42:25 | [pulsar-ui](https://crates.io/crates/pulsar-ui) | 0.0.0 | 0 | Pulsar UI engine: a native UI engine with a Rust scene graph and Skia rendering… |
+| 2026-12-17 22:42:33 | [pulsar-query](https://crates.io/crates/pulsar-query) | 0.0.0 | 0 | Sans-IO async query, mutation and infinite-query cache for the Pulsar UI engine… |
+| 2026-12-17 22:42:58 | [botd-provider-codex](https://crates.io/crates/botd-provider-codex) | 0.1.0 | 0 | botd provider adapter that drives the Codex app-server |
+| 2026-12-17 22:45:26 | [bharat-ayushman-bharat-health-account-number](https://crates.io/crates/bharat-ayushman-bharat-health-account-number) | 0.1.1 | 0 | Validate the Ayushman Bharat Health Account (ABHA) Number of India: format, emb… |
+| 2026-12-17 22:45:35 | [pulsar-game](https://crates.io/crates/pulsar-game) | 0.0.0 | 0 | Game support for the Pulsar UI engine: input, frame loop and rendering for game… |
+| 2026-12-17 22:47:39 | [iati-crates](https://crates.io/crates/iati-crates) | 0.2.0 | 0 | Stream, validate and analyse IATI data with optional FX, Datastore, Bulk and Ar… |
+| 2026-12-17 22:54:11 | [botd-store](https://crates.io/crates/botd-store) | 0.1.0 | 0 | botd's event log, read models and attachments in one SQLite database |
+| 2026-12-17 22:55:30 | [nolishido-shell](https://crates.io/crates/nolishido-shell) | 0.1.0 | 0 | Neutral Tauri desktop shell library: tray, window state, single instance, loggi… |
+| 2026-12-17 22:55:48 | [bharat-permanent-account-number](https://crates.io/crates/bharat-permanent-account-number) | 0.1.1 | 0 | Validate the Permanent Account Number (PAN) of India: format, embedded date and… |
+| 2026-12-17 22:56:49 | [llmserde-jsonschema](https://crates.io/crates/llmserde-jsonschema) | 0.1.0 | 0 | JSON Schema generation helpers for llmserde structured outputs |
+| 2026-12-17 22:57:14 | [llmserde-providers](https://crates.io/crates/llmserde-providers) | 0.1.0 | 0 | Provider adapters and canonical chat transport types for llmserde |
+| 2026-12-17 22:57:38 | [llmserde](https://crates.io/crates/llmserde) | 0.1.0 | 0 | Parse LLM output into Serde types with explicit acceptance evidence |
+| 2026-12-17 22:57:54 | [llmserde-typed](https://crates.io/crates/llmserde-typed) | 0.1.0 | 0 | Minimal ergonomic typed parsing API for llmserde |
+| 2026-12-17 22:58:14 | [llmserde-client](https://crates.io/crates/llmserde-client) | 0.1.0 | 0 | HTTP transport for llmserde: execute canonical chat requests against model prov… |
+| 2026-12-17 23:01:01 | [streamforge-librqbit-core](https://crates.io/crates/streamforge-librqbit-core) | 9.1.1 | 0 | Internal infrastructure component of streamforge-rs. Not intended for standalon… |
+| 2026-12-17 23:02:37 | [hihash](https://crates.io/crates/hihash) | 0.1.0 | 0 | A very fast, portable, non-cryptographic hasher for hash tables. |
+| 2026-12-17 23:04:27 | [pyrefly_step_slot](https://crates.io/crates/pyrefly_step_slot) | 0.0.1006000-dev.5 | 0 | Lock-free storage for the step data of Pyrefly modules. Internal to Pyrefly, wi… |
+| 2026-12-17 23:06:07 | [kenya-kra-personal-identification-number](https://crates.io/crates/kenya-kra-personal-identification-number) | 0.1.1 | 0 | Validate the KRA Personal Identification Number (PIN) of Kenya: format, embedde… |
+| 2026-12-17 23:06:32 | [hr-frontend](https://crates.io/crates/hr-frontend) | 0.1.0 | 0 | HR-Lang frontend (lexer, parser, static analysis, MIR, formatter, WASM codegen)… |
+| 2026-12-17 23:06:48 | [gtfs-rapide](https://crates.io/crates/gtfs-rapide) | 0.0.1 | 0 | Read GTFS (public transit timetables) files with less memory usage |
+| 2026-12-17 23:07:06 | [llmserde-cli](https://crates.io/crates/llmserde-cli) | 0.1.0 | 0 | Inspect and parse LLM JSON with explicit acceptance reports |
+| 2026-12-17 23:07:18 | [streamforge-librqbit-dht](https://crates.io/crates/streamforge-librqbit-dht) | 9.1.1 | 0 | Internal infrastructure component of streamforge-rs. Not intended for standalon… |
+| 2026-12-17 23:07:28 | [hr-codegen-cl](https://crates.io/crates/hr-codegen-cl) | 0.1.0 | 0 | HR-Lang #![no_std] Cranelift native JIT compiler backend for x86_64 and AArch64 |
+| 2026-12-17 23:08:06 | [streamforge-librqbit-tracker-comms](https://crates.io/crates/streamforge-librqbit-tracker-comms) | 9.1.1 | 0 | Internal infrastructure component of streamforge-rs. Not intended for standalon… |
+| 2026-12-17 23:08:22 | [hr_wasm](https://crates.io/crates/hr_wasm) | 0.1.0 | 0 | Standalone #![no_std] WebAssembly Cranelift JIT compiler and WASI runtime for H… |
+| 2026-12-17 23:09:42 | [dj-audio-analysis](https://crates.io/crates/dj-audio-analysis) | 0.1.0 | 0 | Analysing tracks for DJ software: beats and downbeats (Beat This!), key (libKey… |
+| 2026-12-17 23:09:43 | [dj-audio-playback](https://crates.io/crates/dj-audio-playback) | 0.1.0 | 0 | Playing tracks for DJ software: a play queue on its own audio thread, seeking,… |
+| 2026-12-17 23:09:49 | [cathedral](https://crates.io/crates/cathedral) | 0.1.0 | 0 | Durable files, no-follow filesystem calls, password encryption, Styx tokens, ca… |
+| 2026-12-17 23:14:20 | [kyrgyzstan-zheke-identifikatsiyalyk-nomer](https://crates.io/crates/kyrgyzstan-zheke-identifikatsiyalyk-nomer) | 0.1.1 | 0 | Validate the Personal Identification Number (PIN) of Kyrgyzstan: format, embedd… |
+| 2026-12-17 23:17:01 | [lyxvo-ai-slug](https://crates.io/crates/lyxvo-ai-slug) | 0.1.0 | 0 | URL slugs for Lyxvo.ai: readable, SEO-friendly paths from titles in any Latin s… |
+| 2026-12-17 23:18:03 | [lyxvo-ai-crc32](https://crates.io/crates/lyxvo-ai-crc32) | 0.1.0 | 0 | CRC-32 and CRC-32C checksums for Lyxvo.ai, streaming and table-driven |
+| 2026-12-17 23:18:36 | [lyxvo-ai-sha1](https://crates.io/crates/lyxvo-ai-sha1) | 0.1.0 | 0 | SHA-1 for Lyxvo.ai protocol needs such as the WebSocket handshake and Git objec… |
+| 2026-12-17 23:19:39 | [lyxvo-ai-sitemap](https://crates.io/crates/lyxvo-ai-sitemap) | 0.1.0 | 0 | XML sitemaps and sitemap indexes for Lyxvo.ai sites, with hreflang alternates |
 
 ## Data source
 
