@@ -8,73 +8,76 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 23:20 UTC
+## Latest list — 2026-12-17 00:19 UTC
 
-New crates published between 2026-12-16 22:18 UTC and 2026-12-16 23:20 UTC.
+New crates published between 2026-12-16 23:20 UTC and 2026-12-17 00:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-16T23-20-28-531842Z.csv)
+[Full CSV](data/new-crates-2026-12-17T00-19-05-131317Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-16 22:18:55 | [mc6801-core](https://crates.io/crates/mc6801-core) | 0.2.0 | 0 | Motorola 6800/6801/6802/6803/6808 CPU emulator core |
-| 2026-12-16 22:19:56 | [onrush-channels](https://crates.io/crates/onrush-channels) | 0.63.1 | 0 | rush Channels — a thin JSON-over-WebSocket layer on top of onrush-pubsub, for S… |
-| 2026-12-16 22:19:58 | [bald-layout-relr-plan](https://crates.io/crates/bald-layout-relr-plan) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 22:21:20 | [crawlora-wta](https://crates.io/crates/crawlora-wta) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted WTA API. Access tennis rankings, tourna… |
-| 2026-12-16 22:23:16 | [mpblaze-base](https://crates.io/crates/mpblaze-base) | 1.0.0 | 0 | Embedded columnar storage with durable append-only partitions |
-| 2026-12-16 22:24:37 | [jethro](https://crates.io/crates/jethro) | 0.2.0 | 0 | Run Claude Code and Codex agents on a schedule on your own computer, sandboxed… |
-| 2026-12-16 22:24:39 | [beka](https://crates.io/crates/beka) | 0.4.0 | 0 | A personal finance command line for AI agents that keeps a household's records… |
-| 2026-12-16 22:24:42 | [yehi](https://crates.io/crates/yehi) | 0.1.0 | 0 | Fast GPU video rendering from a JSON spec, built for AI agents |
-| 2026-12-16 22:27:35 | [no-mistakes-dynamodb-engine](https://crates.io/crates/no-mistakes-dynamodb-engine) | 0.110.0 | 0 | Static DynamoDB SDK analysis and runtime access budget checking for no-mistakes |
-| 2026-12-16 22:27:36 | [reforge-pg-text-array](https://crates.io/crates/reforge-pg-text-array) | 0.1.0 | 0 | Parse and format PostgreSQL text[] fields offline while preserving multidimensi… |
-| 2026-12-16 22:27:37 | [no-mistakes-playwright](https://crates.io/crates/no-mistakes-playwright) | 0.110.0 | 0 | Playwright and Next.js static analyzers and rules for no-mistakes |
-| 2026-12-16 22:27:41 | [tf-manifest](https://crates.io/crates/tf-manifest) | 0.0.1 | 0 | Standalone canonical bencode and hybrid BEP-52 manifest primitives. |
-| 2026-12-16 22:28:53 | [tface](https://crates.io/crates/tface) | 0.0.1 | 0 | TreasureFace CLI for packing, GGUF verification, and parity checks. |
-| 2026-12-16 22:30:04 | [onrush-i18n](https://crates.io/crates/onrush-i18n) | 0.63.1 | 0 | Internationalization for onrush, built on Project Fluent — runtime-loaded .ftl… |
-| 2026-12-16 22:30:05 | [bald-macho-incr-imports](https://crates.io/crates/bald-macho-incr-imports) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 22:36:19 | [crawlora-goodreads](https://crates.io/crates/crawlora-goodreads) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Goodreads API. Access book search, edit… |
-| 2026-12-16 22:39:58 | [bald-macho-incr-linkedit](https://crates.io/crates/bald-macho-incr-linkedit) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 22:40:11 | [onrush-jobs](https://crates.io/crates/onrush-jobs) | 0.63.1 | 0 | Database-backed background jobs for onrush — Oban-shaped queues, workers, retri… |
-| 2026-12-16 22:40:49 | [laboro](https://crates.io/crates/laboro) | 0.3.0 | 0 | Zotero research workflows over MCP, with a semantic index of your library's PDFs |
-| 2026-12-16 22:48:11 | [reforge-sqlite-rtree-node](https://crates.io/crates/reforge-sqlite-rtree-node) | 0.1.0 | 0 | Inspect a SQLite R*Tree shadow-table node in place to read tree depth, cell IDs… |
-| 2026-12-16 22:48:34 | [fluxen-core](https://crates.io/crates/fluxen-core) | 0.1.0 | 0 | Internal semantic data model and timeline primitives for Fluxen. |
-| 2026-12-16 22:48:57 | [fluxen-exr-sys](https://crates.io/crates/fluxen-exr-sys) | 0.1.0 | 0 | Internal OpenEXR C++ bridge for Fluxen. |
-| 2026-12-16 22:49:01 | [fluxen-metal-sys](https://crates.io/crates/fluxen-metal-sys) | 0.1.0 | 0 | C ABI bridge to Apple's Metal framework for Fluxen. |
-| 2026-12-16 22:49:06 | [fluxen-science](https://crates.io/crates/fluxen-science) | 0.1.0 | 0 | Backend-neutral scientific imaging and segmentation primitives for Fluxen. |
-| 2026-12-16 22:49:11 | [fluxen-gpu](https://crates.io/crates/fluxen-gpu) | 0.1.0 | 0 | Backend-agnostic GPU abstraction implemented by every Fluxen backend. |
-| 2026-12-16 22:49:58 | [bald-macho-incr-next](https://crates.io/crates/bald-macho-incr-next) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 22:50:18 | [onrush-json](https://crates.io/crates/onrush-json) | 0.63.1 | 0 | JSON:CRUD API endpoints generated from any rush Resource — an opt-in rush exten… |
-| 2026-12-16 22:51:04 | [no-mistakes-rules-testing](https://crates.io/crates/no-mistakes-rules-testing) | 0.110.0 | 0 | Test-framework, Vitest, and coverage rule evaluators for no-mistakes |
-| 2026-12-16 22:51:14 | [autumn-plugin-mqtt](https://crates.io/crates/autumn-plugin-mqtt) | 0.1.0 | 0 | Autumn plugin: an MQTT v5 client — publish, subscribe, and route messages into… |
-| 2026-12-16 22:51:24 | [crawlora-substack](https://crates.io/crates/crawlora-substack) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Substack API. Access public publication… |
-| 2026-12-16 22:52:59 | [autumn-plugin-nats](https://crates.io/crates/autumn-plugin-nats) | 0.1.0 | 0 | Autumn plugin: NATS messaging (pub/sub, request/reply, JetStream) for Autumn ap… |
-| 2026-12-16 22:56:43 | [uov-signatures](https://crates.io/crates/uov-signatures) | 0.9.0 | 0 | UOV (Unbalanced Oil and Vinegar) post-quantum signatures, with NEON, AVX2 and G… |
-| 2026-12-16 22:59:07 | [fluxen-algorithms](https://crates.io/crates/fluxen-algorithms) | 0.1.0 | 0 | Backend-neutral image algorithms and shader assets for Fluxen. |
-| 2026-12-16 22:59:58 | [bald-output](https://crates.io/crates/bald-output) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 23:00:26 | [onrush-live](https://crates.io/crates/onrush-live) | 0.63.1 | 0 | rush Live — server-rendered, WebSocket-driven reactive views (a LiveView for Ru… |
-| 2026-12-16 23:04:57 | [parse_estada_backend_url_txt](https://crates.io/crates/parse_estada_backend_url_txt) | 1.0.0 | 0 | parse backend_url.txt files for hosted environments by estada.ch |
-| 2026-12-16 23:06:21 | [crawlora-justwatch](https://crates.io/crates/crawlora-justwatch) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted JustWatch API. Access streaming availab… |
-| 2026-12-16 23:07:45 | [reforge-pg-copy-text](https://crates.io/crates/reforge-pg-copy-text) | 0.1.0 | 0 | Decode and encode PostgreSQL COPY text rows offline with configurable delimiter… |
-| 2026-12-16 23:08:56 | [fluxen-wgpu](https://crates.io/crates/fluxen-wgpu) | 0.1.0 | 0 | GPU rendering backend for Fluxen, built on wgpu. |
-| 2026-12-16 23:09:58 | [workbay](https://crates.io/crates/workbay) | 0.1.0 | 0 | Scaffold and manage multi-repo workspaces for you and your coding agents |
-| 2026-12-16 23:09:59 | [bald-output-rel-plan](https://crates.io/crates/bald-output-rel-plan) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-16 23:10:33 | [onrush-mcp](https://crates.io/crates/onrush-mcp) | 0.63.1 | 0 | The MCP (Model Context Protocol) core for onrush: JSON-RPC + protocol types, th… |
-| 2026-12-16 23:11:16 | [rdf-turtle-codec](https://crates.io/crates/rdf-turtle-codec) | 0.0.1 | 0 | Streaming Turtle and TriG codec |
-| 2026-12-16 23:11:25 | [owl-functional-codec](https://crates.io/crates/owl-functional-codec) | 0.0.1 | 0 | Streaming OWL 2 Functional-Style Syntax codec |
-| 2026-12-16 23:11:36 | [owl-xml-codec](https://crates.io/crates/owl-xml-codec) | 0.0.1 | 0 | Streaming OWL 2 XML codec |
-| 2026-12-16 23:11:39 | [rdf-xml-codec](https://crates.io/crates/rdf-xml-codec) | 0.0.1 | 0 | Streaming RDF/XML codec |
-| 2026-12-16 23:11:42 | [owl-manchester-codec](https://crates.io/crates/owl-manchester-codec) | 0.0.1 | 0 | OWL 2 Manchester Syntax codec |
-| 2026-12-16 23:11:43 | [terminal-engine-remote](https://crates.io/crates/terminal-engine-remote) | 0.1.3 | 0 | Peer-authenticated remote PTYs and reconnectable terminal replicas over Iroh |
-| 2026-12-16 23:13:35 | [servo-agent-sdk](https://crates.io/crates/servo-agent-sdk) | 0.1.0 | 0 | Servo agent harness plugin development kit |
-| 2026-12-16 23:13:54 | [servo-agent-core](https://crates.io/crates/servo-agent-core) | 0.1.0 | 0 | Servo agent harness agentic loop, sessions, command runtime, and built-in provi… |
-| 2026-12-16 23:13:59 | [laravel-rust-activity-log](https://crates.io/crates/laravel-rust-activity-log) | 0.1.0 | 0 | An activity log for Laravel for Rust: record who created, changed, or deleted w… |
-| 2026-12-16 23:14:06 | [servo-agent-tui](https://crates.io/crates/servo-agent-tui) | 0.1.0 | 0 | Servo agent harness interactive terminal UI built-in plugin |
-| 2026-12-16 23:14:24 | [servo-agent](https://crates.io/crates/servo-agent) | 0.1.0 | 0 | Agentic AI harness designed for simplicity, transparency, and extensibility |
-| 2026-12-16 23:15:11 | [axvora-age](https://crates.io/crates/axvora-age) | 0.13.0 | 0 | A simple, secure, and modern encryption library. |
-| 2026-12-16 23:15:47 | [owl-profile-validator](https://crates.io/crates/owl-profile-validator) | 0.0.2 | 0 | Structural OWL 2 profile violation diagnostics |
-| 2026-12-16 23:16:38 | [bufinput-pattern-core](https://crates.io/crates/bufinput-pattern-core) | 0.1.0 | 0 | Shared byte-pattern compiler for bufinput |
-| 2026-12-16 23:17:07 | [bufinput-macros](https://crates.io/crates/bufinput-macros) | 0.1.0 | 0 | Procedural macros for bufinput |
-| 2026-12-16 23:17:48 | [ragpipe](https://crates.io/crates/ragpipe) | 0.5.0 | 0 | Streaming-first RAG pipelines in Rust |
-| 2026-12-16 23:19:58 | [bald-pe-gnu-symbols](https://crates.io/crates/bald-pe-gnu-symbols) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 23:20:41 | [onrush-storage-cloud](https://crates.io/crates/onrush-storage-cloud) | 0.63.1 | 0 | Cloud object-storage adapters (S3, GCS, Azure) for the onrush Storage trait, bu… |
+| 2026-12-16 23:21:26 | [crawlora-ticketmaster](https://crates.io/crates/crawlora-ticketmaster) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Ticketmaster API. Access event discover… |
+| 2026-12-16 23:25:06 | [rdf-rdfa-codec](https://crates.io/crates/rdf-rdfa-codec) | 0.0.4 | 0 | Streaming RDFa extraction |
+| 2026-12-16 23:25:52 | [rubricator-cli](https://crates.io/crates/rubricator-cli) | 0.0.0 | 0 | Reserved for rubricator's command-line tool (pygmentize's options, Pygments' le… |
+| 2026-12-16 23:28:03 | [reforge-real48](https://crates.io/crates/reforge-real48) | 0.1.0 | 0 | Read six-byte Turbo Pascal Real48 files and write checked records from f64 with… |
+| 2026-12-16 23:29:57 | [bald-pe-incr-referenced](https://crates.io/crates/bald-pe-incr-referenced) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 23:30:49 | [onrush-introspect](https://crates.io/crates/onrush-introspect) | 0.63.1 | 0 | Framework-introspection MCP server for rush (à la Tidewave): expose schemas, ro… |
+| 2026-12-16 23:32:51 | [grail-core](https://crates.io/crates/grail-core) | 0.2.1 | 0 | Portable temporal state machine for GRAIL (no Git I/O or networking) |
+| 2026-12-16 23:33:05 | [cogzilla-gpu](https://crates.io/crates/cogzilla-gpu) | 0.17.0 | 0 | Optional wgpu (Metal/Vulkan) GPU compute backend for cogzilla |
+| 2026-12-16 23:33:12 | [grail](https://crates.io/crates/grail) | 0.2.1 | 0 | GRAIL native host and CLI |
+| 2026-12-16 23:33:26 | [cogzilla-io](https://crates.io/crates/cogzilla-io) | 0.17.0 | 0 | Async range-read storage backends (HTTP, S3, GCS, Azure, local), request coales… |
+| 2026-12-16 23:33:33 | [cogzilla-zonal](https://crates.io/crates/cogzilla-zonal) | 0.17.0 | 0 | Cogzilla CRS / IFD / GeoJSON adapters over the external exactcover zonal-statis… |
+| 2026-12-16 23:33:53 | [cogzilla-catalog](https://crates.io/crates/cogzilla-catalog) | 0.17.0 | 0 | STAC and mosaic spatial catalog indexing, STAC-GeoParquet querying, and OGC CQL… |
+| 2026-12-16 23:34:05 | [cogzilla-pgstac](https://crates.io/crates/cogzilla-pgstac) | 0.17.0 | 0 | Lightweight async PostgreSQL client for querying pgSTAC spatial catalogs |
+| 2026-12-16 23:35:15 | [ocx-sdk](https://crates.io/crates/ocx-sdk) | 0.1.0 | 0 | Typed Rust client for the ocx CLI: generated commands and reports, plus session… |
+| 2026-12-16 23:36:15 | [sparks](https://crates.io/crates/sparks) | 0.1.0 | 0 | Um programa de linha de comando em Rust que imprime uma saudação. |
+| 2026-12-16 23:36:21 | [crawlora-songkick](https://crates.io/crates/crawlora-songkick) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Songkick API. Access concert discovery,… |
+| 2026-12-16 23:37:00 | [ironav](https://crates.io/crates/ironav) | 0.2.0 | 0 | Audio and video conversion and playback in Rust: CLI, TUI, MCP server, and nati… |
+| 2026-12-16 23:38:29 | [cadproof](https://crates.io/crates/cadproof) | 0.2.1 | 0 | Rust CLI and MCP server for parametric CAD, KiCad PCB layouts, STEP inspection… |
+| 2026-12-16 23:38:47 | [cogzilla-tiler](https://crates.io/crates/cogzilla-tiler) | 0.17.0 | 0 | Core dataset reading, tile rendering, orthorectification, vector extraction, an… |
+| 2026-12-16 23:39:07 | [static-files-poem](https://crates.io/crates/static-files-poem) | 3.1.0 | 0 | Poem endpoint for static-files embedded resources. |
+| 2026-12-16 23:39:20 | [static-files-salvo](https://crates.io/crates/static-files-salvo) | 1.3.0 | 0 | Salvo handler for static-files embedded resources. |
+| 2026-12-16 23:39:33 | [static-files-ntex](https://crates.io/crates/static-files-ntex) | 4.13.0 | 0 | Ntex service for static-files embedded resources. |
+| 2026-12-16 23:39:58 | [bald-pe-incr-state](https://crates.io/crates/bald-pe-incr-state) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 23:40:56 | [onrush-mailer](https://crates.io/crates/onrush-mailer) | 0.63.1 | 0 | Composable email for rush — an `Email` builder plus a pluggable `MailerAdapter`… |
+| 2026-12-16 23:43:38 | [smolqlite](https://crates.io/crates/smolqlite) | 0.1.0 | 0 | smolqlite, statically linked into Rust programs that get SQLite from libsqlite3… |
+| 2026-12-16 23:47:14 | [reforge-fpc-delimited](https://crates.io/crates/reforge-fpc-delimited) | 0.1.0 | 0 | Read and write Free Pascal TStringList DelimitedText and CommaText values as by… |
+| 2026-12-16 23:48:04 | [simbiguity-math](https://crates.io/crates/simbiguity-math) | 0.4.0 | 0 | Zero-dependency, no_std math for simbiguity: vectors, quaternions, matrices, a… |
+| 2026-12-16 23:48:07 | [simbiguity-anim](https://crates.io/crates/simbiguity-anim) | 0.4.0 | 0 | Zero-dependency, no_std animation math for simbiguity: easing curves, tweens, k… |
+| 2026-12-16 23:48:09 | [simbiguity-bioelectric](https://crates.io/crates/simbiguity-bioelectric) | 0.4.0 | 0 | Bioelectric fields: EEG scalp potentials, MEG magnetic fields (Sarvas), ECG lim… |
+| 2026-12-16 23:48:12 | [simbiguity-colour](https://crates.io/crates/simbiguity-colour) | 0.4.0 | 0 | Colour as physics: spectra, standard illuminants and black bodies, the CIE 1931… |
+| 2026-12-16 23:48:15 | [simbiguity-core](https://crates.io/crates/simbiguity-core) | 0.4.0 | 0 | Shared contracts for simbiguity engines: the Simulation trait, snapshots, a fix… |
+| 2026-12-16 23:48:16 | [assay-mail](https://crates.io/crates/assay-mail) | 0.1.0 | 0 | Durable store-and-forward mail between AgentID principals (agents, services, hu… |
+| 2026-12-16 23:48:49 | [cogzilla-api](https://crates.io/crates/cogzilla-api) | 0.17.0 | 0 | TiTiler-compatible HTTP API library for Cogzilla, shared by cogzilla-server, co… |
+| 2026-12-16 23:49:58 | [bald-pe-incremental-proof](https://crates.io/crates/bald-pe-incremental-proof) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-16 23:51:04 | [onrush-test](https://crates.io/crates/onrush-test) | 0.63.1 | 0 | Browser-grade request testing for rush apps — a TestClient with a cookie jar, C… |
+| 2026-12-16 23:51:05 | [sivka](https://crates.io/crates/sivka) | 0.3.0-dev | 0 | Daemon providing a JSON-RPC API to spawn and manage processes |
+| 2026-12-16 23:51:23 | [crawlora-scryfall](https://crates.io/crates/crawlora-scryfall) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted Scryfall API. Access Magic: The Gatheri… |
+| 2026-12-16 23:56:21 | [par-rt-db-core](https://crates.io/crates/par-rt-db-core) | 1.0.0 | 0 | Shared wire types for par-rt-db's server and Rust client |
+| 2026-12-16 23:56:59 | [par-rt-db-client](https://crates.io/crates/par-rt-db-client) | 1.0.0 | 0 | Rust client for par-rt-db (HTTP + reactive WebSocket) |
+| 2026-12-16 23:58:24 | [simbiguity-aeolian](https://crates.io/crates/simbiguity-aeolian) | 0.4.0 | 0 | Wind-blown sand and snow transport: Bagnold threshold friction velocity and cub… |
+| 2026-12-16 23:59:20 | [cogzilla-ml](https://crates.io/crates/cogzilla-ml) | 0.17.0 | 0 | Standalone zero-unsafe Rust GeoAI CLI for raster chip extraction and tensor exp… |
+| 2026-12-16 23:59:59 | [bald-pe-pseudo-reloc](https://crates.io/crates/bald-pe-pseudo-reloc) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 00:00:14 | [stokes-store](https://crates.io/crates/stokes-store) | 0.1.0 | 0 | Audited low-level Unix storage primitives for Atlantic and Stokes: fork-safe ad… |
+| 2026-12-17 00:01:12 | [onrush-webmcp](https://crates.io/crates/onrush-webmcp) | 0.63.1 | 0 | Server-side WebMCP for onrush: describe tools in Rust, validate them against th… |
+| 2026-12-17 00:01:23 | [atlantic](https://crates.io/crates/atlantic) | 0.2.0 | 0 | Autonomous coastal-instrument coordination plane: no_std irreversible-effect de… |
+| 2026-12-17 00:04:20 | [migrant_macros](https://crates.io/crates/migrant_macros) | 1.0.0-rc.6 | 0 | The embed_migrations! macro for migrant_lib |
+| 2026-12-17 00:04:42 | [san-mateo-workers](https://crates.io/crates/san-mateo-workers) | 0.3.0 | 0 | San Mateo in a Cloudflare Worker: a store on Durable Object SQLite, a fetch tra… |
+| 2026-12-17 00:04:43 | [blocks-core](https://crates.io/crates/blocks-core) | 3.4.1 | 0 | The blocks contract: typed UI blocks, row diff and ops, the device stream proto… |
+| 2026-12-17 00:05:08 | [blocks-html](https://crates.io/crates/blocks-html) | 3.4.1 | 0 | The blocks static HTML renderer and the web bundle's embedded JS, CSS and font |
+| 2026-12-17 00:05:16 | [blocks-guard](https://crates.io/crates/blocks-guard) | 3.4.1 | 0 | The blocks guard: the lint, the catalog, the screen model and the test helpers… |
+| 2026-12-17 00:06:23 | [tupl-client](https://crates.io/crates/tupl-client) | 0.1.0 | 0 | Rust client for tupl, a relationship-based access control server |
+| 2026-12-17 00:06:39 | [crawlora-itchio](https://crates.io/crates/crawlora-itchio) | 0.1.0 | 0 | Async Rust client for Crawlora's hosted itch.io API. Access indie games, creato… |
+| 2026-12-17 00:08:32 | [simbiguity-aurora](https://crates.io/crates/simbiguity-aurora) | 0.4.0 | 0 | Polar aurora and magnetospheric curtains: exact magnetic dipole field, symplect… |
+| 2026-12-17 00:08:47 | [cogzilla-server](https://crates.io/crates/cogzilla-server) | 0.17.0 | 0 | High-performance HTTP/2 dynamic COG, Zarr, and STAC tile server powered by cogz… |
+| 2026-12-17 00:09:58 | [bald-pe-write-image](https://crates.io/crates/bald-pe-write-image) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-17 00:11:19 | [onrush-auth](https://crates.io/crates/onrush-auth) | 0.63.1 | 0 | Authentication for rush — password hashing + signed-session login, on top of th… |
+| 2026-12-17 00:11:43 | [nebartva-resource](https://crates.io/crates/nebartva-resource) | 0.0.0 | 0 | Name reserved for Nebartva. No release yet. |
+| 2026-12-17 00:11:48 | [nebartva-client](https://crates.io/crates/nebartva-client) | 0.0.0 | 0 | Name reserved for Nebartva. No release yet. |
+| 2026-12-17 00:12:01 | [reforge-tdatetime](https://crates.io/crates/reforge-tdatetime) | 0.1.0 | 0 | Convert Free Pascal TDateTime numbers and little-endian records to Gregorian da… |
+| 2026-12-17 00:14:21 | [markall-macos](https://crates.io/crates/markall-macos) | 0.1.0 | 0 | Local split-view writing and interactive plots for Apple silicon Macs |
+| 2026-12-17 00:18:40 | [simbiguity-avalanche](https://crates.io/crates/simbiguity-avalanche) | 0.4.0 | 0 | Depth-averaged Voellmy-Salm and Savage-Hutter shallow granular flow over 3D ter… |
 
 ## Data source
 

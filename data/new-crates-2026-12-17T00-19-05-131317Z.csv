@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-16T23:20:41.586764Z,onrush-storage-cloud,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Cloud object-storage adapters (S3, GCS, Azure) for the onrush Storage trait, built on object_store."
+2026-12-16T23:21:26.922306Z,crawlora-ticketmaster,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-ticketmaster,"Async Rust client for Crawlora's hosted Ticketmaster API. Access event discovery, attractions, venues, and city and category event listings. Requires a Crawlora API key."
+2026-12-16T23:25:06.11267Z,rdf-rdfa-codec,0.0.4,0,0,https://github.com/legra-ai/rdf-rdfa-codec,Streaming RDFa extraction
+2026-12-16T23:25:52.056289Z,rubricator-cli,0.0.0,0,0,https://github.com/eseifert/rubricator,"Reserved for rubricator's command-line tool (pygmentize's options, Pygments' lexers compiled to Rust), released with rubricator 0.7"
+2026-12-16T23:28:03.69077Z,reforge-real48,0.1.0,0,0,,Read six-byte Turbo Pascal Real48 files and write checked records from f64 with exact or truncating conversion.
+2026-12-16T23:29:57.574471Z,bald-pe-incr-referenced,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T23:30:49.239441Z,onrush-introspect,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Framework-introspection MCP server for rush (à la Tidewave): expose schemas, routes, logs, metrics, and read-only SQL to AI agents — dev-gated."
+2026-12-16T23:32:51.559077Z,grail-core,0.2.1,0,0,https://github.com/jpeckenpaugh/ldlt-grail,Portable temporal state machine for GRAIL (no Git I/O or networking)
+2026-12-16T23:33:05.948154Z,cogzilla-gpu,0.17.0,0,0,https://github.com/moradology/cogzilla,Optional wgpu (Metal/Vulkan) GPU compute backend for cogzilla
+2026-12-16T23:33:12.904125Z,grail,0.2.1,0,0,https://github.com/jpeckenpaugh/ldlt-grail,GRAIL native host and CLI
+2026-12-16T23:33:26.327341Z,cogzilla-io,0.17.0,0,0,https://github.com/moradology/cogzilla,"Async range-read storage backends (HTTP, S3, GCS, Azure, local), request coalescing, and byte/disk caching"
+2026-12-16T23:33:33.952865Z,cogzilla-zonal,0.17.0,0,0,https://github.com/moradology/cogzilla,"Cogzilla CRS / IFD / GeoJSON adapters over the external exactcover zonal-statistics, histogram, and vector-burn engine"
+2026-12-16T23:33:53.496532Z,cogzilla-catalog,0.17.0,0,0,https://github.com/moradology/cogzilla,"STAC and mosaic spatial catalog indexing, STAC-GeoParquet querying, and OGC CQL2 filtering"
+2026-12-16T23:34:05.104896Z,cogzilla-pgstac,0.17.0,0,0,https://github.com/moradology/cogzilla,Lightweight async PostgreSQL client for querying pgSTAC spatial catalogs
+2026-12-16T23:35:15.245251Z,ocx-sdk,0.1.0,0,0,https://github.com/ocx-sh/ocx-sdk-rust,"Typed Rust client for the ocx CLI: generated commands and reports, plus session, retry and bootstrap helpers."
+2026-12-16T23:36:15.167087Z,sparks,0.1.0,0,0,,Um programa de linha de comando em Rust que imprime uma saudação.
+2026-12-16T23:36:21.308849Z,crawlora-songkick,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-songkick,"Async Rust client for Crawlora's hosted Songkick API. Access concert discovery, artist tour dates and gigographies, venues, and festivals. Requires a Crawlora API key."
+2026-12-16T23:37:00.666002Z,ironav,0.2.0,0,0,https://github.com/nervosys/IronAV,"Audio and video conversion and playback in Rust: CLI, TUI, MCP server, and native/browser GUI."
+2026-12-16T23:38:29.6432Z,cadproof,0.2.1,0,0,https://github.com/aishasalim/cadproof,"Rust CLI and MCP server for parametric CAD, KiCad PCB layouts, STEP inspection and ISO fits. Optional CadQuery enclosure and assembly generation."
+2026-12-16T23:38:47.676929Z,cogzilla-tiler,0.17.0,0,0,https://github.com/moradology/cogzilla,"Core dataset reading, tile rendering, orthorectification, vector extraction, and zonal statistics engine for cogzilla"
+2026-12-16T23:39:07.867941Z,static-files-poem,3.1.0,0,0,https://github.com/kilork/static-files-poem,Poem endpoint for static-files embedded resources.
+2026-12-16T23:39:20.886511Z,static-files-salvo,1.3.0,0,0,https://github.com/kilork/static-files-salvo,Salvo handler for static-files embedded resources.
+2026-12-16T23:39:33.388523Z,static-files-ntex,4.13.0,0,0,https://github.com/kilork/static-files-ntex,Ntex service for static-files embedded resources.
+2026-12-16T23:39:58.429417Z,bald-pe-incr-state,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T23:40:56.804047Z,onrush-mailer,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Composable email for rush — an `Email` builder plus a pluggable `MailerAdapter` seam, with logger/memory/sendmail adapters."
+2026-12-16T23:43:38.714744Z,smolqlite,0.1.0,0,0,https://github.com/atuinsh/smolqlite,"smolqlite, statically linked into Rust programs that get SQLite from libsqlite3-sys"
+2026-12-16T23:47:14.799465Z,reforge-fpc-delimited,0.1.0,0,0,,"Read and write Free Pascal TStringList DelimitedText and CommaText values as byte strings, preserving legacy encodings."
+2026-12-16T23:48:04.529335Z,simbiguity-math,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Zero-dependency, no_std math for simbiguity: vectors, quaternions, matrices, a dense linear solver and deterministic float functions."
+2026-12-16T23:48:07.346893Z,simbiguity-anim,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Zero-dependency, no_std animation math for simbiguity: easing curves, tweens, keyframe tracks, timelines and springs. No renderer; usable anywhere."
+2026-12-16T23:48:09.863099Z,simbiguity-bioelectric,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Bioelectric fields: EEG scalp potentials, MEG magnetic fields (Sarvas), ECG limb leads (Einthoven), and the non-unique inverse problem."
+2026-12-16T23:48:12.524432Z,simbiguity-colour,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Colour as physics: spectra, standard illuminants and black bodies, the CIE 1931 observer, ΔE 2000, measured historical pigments and Kubelka–Munk paint mixing."
+2026-12-16T23:48:15.0946Z,simbiguity-core,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Shared contracts for simbiguity engines: the Simulation trait, snapshots, a fixed-timestep clock, a seeded RNG and a lockstep runner."
+2026-12-16T23:48:16.789386Z,assay-mail,0.1.0,0,0,https://github.com/developerinlondon/assay,"Durable store-and-forward mail between AgentID principals (agents, services, humans) for assay-engine, with zanzibar grants enforced in-process. PG18 + SQLite."
+2026-12-16T23:48:49.188716Z,cogzilla-api,0.17.0,0,0,https://github.com/moradology/cogzilla,"TiTiler-compatible HTTP API library for Cogzilla, shared by cogzilla-server, cogzilla-lambda, and embedders"
+2026-12-16T23:49:58.159115Z,bald-pe-incremental-proof,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-16T23:51:04.672801Z,onrush-test,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Browser-grade request testing for rush apps — a TestClient with a cookie jar, CSRF auto-injection, form submission, and chainable response assertions."
+2026-12-16T23:51:05.268149Z,sivka,0.3.0-dev,0,0,https://github.com/kuznetsss/sivka,Daemon providing a JSON-RPC API to spawn and manage processes
+2026-12-16T23:51:23.527349Z,crawlora-scryfall,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-scryfall,"Async Rust client for Crawlora's hosted Scryfall API. Access Magic: The Gathering cards, sets, rulings, bulk data, and batch card lookup. Requires a Crawlora API key."
+2026-12-16T23:56:21.024036Z,par-rt-db-core,1.0.0,0,0,https://github.com/paulrobello/par-rt-db,Shared wire types for par-rt-db's server and Rust client
+2026-12-16T23:56:59.506333Z,par-rt-db-client,1.0.0,0,0,https://github.com/paulrobello/par-rt-db,Rust client for par-rt-db (HTTP + reactive WebSocket)
+2026-12-16T23:58:24.13505Z,simbiguity-aeolian,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Wind-blown sand and snow transport: Bagnold threshold friction velocity and cube-law saltation flux, Werner cellular slab hopping, 15-degree lee shadow zones, and angle-of-repose avalanching for ripp…"
+2026-12-16T23:59:20.031112Z,cogzilla-ml,0.17.0,0,0,https://github.com/moradology/cogzilla,Standalone zero-unsafe Rust GeoAI CLI for raster chip extraction and tensor export
+2026-12-16T23:59:59.127128Z,bald-pe-pseudo-reloc,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T00:00:14.725036Z,stokes-store,0.1.0,0,0,https://github.com/almanaculum/marcellus,Audited low-level Unix storage primitives for Atlantic and Stokes: fork-safe advisory locks and capability-relative SQLite VFS
+2026-12-17T00:01:12.096173Z,onrush-webmcp,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Server-side WebMCP for onrush: describe tools in Rust, validate them against the spec, and emit the browser bootstrap that registers them with document.modelContext."
+2026-12-17T00:01:23.569184Z,atlantic,0.2.0,0,0,https://github.com/almanaculum/marcellus,"Autonomous coastal-instrument coordination plane: no_std irreversible-effect decision boundary over Minerva, durable journal, and authenticated peer transport"
+2026-12-17T00:04:20.310786Z,migrant_macros,1.0.0-rc.6,0,0,https://github.com/jaemk/migrant,The embed_migrations! macro for migrant_lib
+2026-12-17T00:04:42.930195Z,san-mateo-workers,0.3.0,0,0,https://github.com/autumn-foundation/san-mateo,"San Mateo in a Cloudflare Worker: a store on Durable Object SQLite, a fetch transport and a Worker runtime"
+2026-12-17T00:04:43.863569Z,blocks-core,3.4.1,0,0,https://github.com/jirathip-dev/blocks,"The blocks contract: typed UI blocks, row diff and ops, the device stream protocol and the theme rules"
+2026-12-17T00:05:08.368839Z,blocks-html,3.4.1,0,0,https://github.com/jirathip-dev/blocks,"The blocks static HTML renderer and the web bundle's embedded JS, CSS and font"
+2026-12-17T00:05:16.64572Z,blocks-guard,3.4.1,0,0,https://github.com/jirathip-dev/blocks,"The blocks guard: the lint, the catalog, the screen model and the test helpers over blocks screens"
+2026-12-17T00:06:23.209928Z,tupl-client,0.1.0,0,0,https://github.com/chandanpasunoori/tupl,"Rust client for tupl, a relationship-based access control server"
+2026-12-17T00:06:39.904629Z,crawlora-itchio,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-itchio,"Async Rust client for Crawlora's hosted itch.io API. Access indie games, creators, game jam entries and results, devlogs, and sales. Requires a Crawlora API key."
+2026-12-17T00:08:32.774586Z,simbiguity-aurora,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Polar aurora and magnetospheric curtains: exact magnetic dipole field, symplectic energy-conserving Boris charged-particle pusher, loss-cone pitch-angle trapping, altitude-stratified Chapman spectral…"
+2026-12-17T00:08:47.828869Z,cogzilla-server,0.17.0,0,0,https://github.com/moradology/cogzilla,"High-performance HTTP/2 dynamic COG, Zarr, and STAC tile server powered by cogzilla-api"
+2026-12-17T00:09:58.152562Z,bald-pe-write-image,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T00:11:19.780305Z,onrush-auth,0.63.1,0,0,https://github.com/onrush-rs/onrush,"Authentication for rush — password hashing + signed-session login, on top of the resource layer."
+2026-12-17T00:11:43.975296Z,nebartva-resource,0.0.0,0,0,https://github.com/carlos-sarmiento/nebartva,Name reserved for Nebartva. No release yet.
+2026-12-17T00:11:48.699038Z,nebartva-client,0.0.0,0,0,https://github.com/carlos-sarmiento/nebartva,Name reserved for Nebartva. No release yet.
+2026-12-17T00:12:01.844815Z,reforge-tdatetime,0.1.0,0,0,,Convert Free Pascal TDateTime numbers and little-endian records to Gregorian date and time fields with millisecond precision.
+2026-12-17T00:14:21.263471Z,markall-macos,0.1.0,0,0,https://github.com/rotsl/MarkAll,Local split-view writing and interactive plots for Apple silicon Macs
+2026-12-17T00:18:40.873091Z,simbiguity-avalanche,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Depth-averaged Voellmy-Salm and Savage-Hutter shallow granular flow over 3D terrain: slab fracture release, Coulomb friction, turbulent drag, Rankine active/passive earth pressure, basal snowpack ent…"
