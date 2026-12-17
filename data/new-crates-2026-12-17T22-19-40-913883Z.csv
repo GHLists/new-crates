@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T21:25:02.591219Z,nsh-icons-core,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,"Offline icon runtime and NSH module (nshm): publisher collections, SVG documents, <Icon /> and compact per-icon storage"
+2026-12-17T21:25:14.745217Z,nsh-icons-lucide,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lucide for NSH: publisher SVG documents and static poses
+2026-12-17T21:25:17.568354Z,nsh-icons-kubai-motion,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lossless delta-encoded layered animation payloads for nsh-icons-kubai
+2026-12-17T21:25:31.279762Z,nsh-icons-kubai,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,"Kubai icons for Native Shell (nshm): typed catalog, SVG colors, TSX <KubaiIcon /> and native sampled animation"
+2026-12-17T21:25:42.722953Z,nsh-icons-animateicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,AnimateIcons for NSH: publisher SVG documents and static poses
+2026-12-17T21:27:45.38241Z,mta-bus-time,0.1.0,0,0,https://git.sr.ht/~evpotter/mta_bus_time,Rust client library for querying real-time NYC MTA bus arrivals and nearby stops
+2026-12-17T21:27:47.231565Z,mta-bus-time-cli,0.1.0,0,0,https://git.sr.ht/~evpotter/mta_bus_time,CLI tool for finding NYC MTA bus stops and querying real-time bus arrivals
+2026-12-17T21:28:47.417797Z,ferracotta,0.1.0,0,0,https://github.com/BobertNeek/Ferracotta,"Free Spore-style 3D creature creator and CLI for Rust & Bevy — sculpt SDF bodies, paint coats & fur, animate with IK, and round-trip Blender/glTF"
+2026-12-17T21:33:29.411268Z,talyon-pine,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: deterministic Pine Script v4/v5/v6 compiler, bar-by-bar VM, 50+ TA indicators, and strategy backtester"
+2026-12-17T21:35:42.939233Z,rfc3339-jiff,0.2.0,0,0,https://github.com/nextest-rs/rfc3339-jiff,Strict RFC 3339 timestamps for jiff
+2026-12-17T21:36:28.635683Z,htoo,0.0.1,0,0,https://github.com/phothinmg/htoo,A configurable static-site generator
+2026-12-17T21:39:41.865372Z,strix-firewall,0.1.6,0,0,https://github.com/usestrix/firewall,Screens package downloads for known malware before they reach your machine
+2026-12-17T21:40:37.761384Z,telorite-dptree,0.6.0,0,0,https://github.com/Telorite/dptree,An asynchronous event dispatch mechanism for Rust
+2026-12-17T21:41:16.002539Z,talyon-core,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,"talyon family: multi-broker trading engine, risk ledger, signal channel router, and broker-wire 1.0 execution core"
+2026-12-17T21:42:22.325497Z,talyon,0.1.1,0,0,https://github.com/Jordan-Hall/talyon,"Unified MIT-licensed Rust multi-asset trading SDK (Pine Script, chart studies, orderflow, sizing, propguard, positions, orders, analytics, broker-wire)"
+2026-12-17T21:42:49.060507Z,casimir-nfc,0.1.0,0,0,https://github.com/google/casimir,Casimir is a virtual NFC Controller implementing the NFC Forum NCI specification.
+2026-12-17T21:43:42.641029Z,differy,0.0.0,0,0,https://github.com/mdn/differy,"Diff directory trees via sha256sum (placeholder, see repository)."
+2026-12-17T21:43:47.329412Z,elixcee-mcp,0.1.0,0,0,https://github.com/kent-tokyo/elixcee,"Model Context Protocol (MCP) server for elixcee: let AI assistants open, read, edit, recalculate and save Excel workbooks and run VBA headlessly"
+2026-12-17T21:50:05.738175Z,genomics-qc-cli,0.1.3,0,0,https://github.com/koensci/genomics-rs,"Fast, alignment-free, zero-index forensic QC CLI (`genomics-qc`) for raw FASTQ/FASTA streams: DepMap/CCLE cell-line authentication, 2-line mixture deconvolution, VerifyBamID contamination, assay-awar…"
+2026-12-17T21:51:09.548153Z,nsh-icons-tabler,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Tabler Icons for NSH: publisher SVG documents and static poses
+2026-12-17T21:51:12.681544Z,nsh-icons-line-md,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Line MD for NSH: publisher SVG documents and static poses
+2026-12-17T21:54:53.089489Z,fluxen-onnx,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,Optional ONNX inference adapter for Fluxen-owned tensors.
+2026-12-17T21:55:03.547538Z,fluxen-io,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,"Optional video, image-document, and scientific dataset transport for Fluxen."
+2026-12-17T21:55:13.500462Z,fluxen-metal,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,Native Metal backend for Fluxen on macOS.
+2026-12-17T21:55:22.350678Z,fluxen-fx,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,Effect graph and effect implementations for Fluxen.
+2026-12-17T21:56:16.563762Z,smbcloud-process,1.6.0,0,0,https://github.com/smbcloudXYZ/smbcloud-cli,"Run external commands as plain data: a spec, a runner, and wrappers that rewrite a command before it runs."
+2026-12-17T21:56:48.504328Z,confidant,0.0.1,0,0,https://github.com/postcryptum-research/confidant,"Confidant: XRPL-agnostic shielded-pool core (Orchard circuits, commitment tree, nullifiers, auditor reveal)"
+2026-12-17T21:56:50.45402Z,confidant-node,0.0.1,0,0,https://github.com/postcryptum-research/confidant,"Confidant verifier node: HTTP over confidant-core's Verifier, with on-ledger deposit lookup, idempotent endorse and a startup scanner (rebuild_checked from the pool account's anchor memos)"
+2026-12-17T21:57:24.912231Z,fluxen,0.1.0,0,0,https://codeberg.org/sacrilegewastaken/fluxen,GPU-powered temporal image and video processing library.
+2026-12-17T21:57:34.233153Z,neo4j-rs-bolt,0.1.0,0,0,https://github.com/LackOfMorals/neo4j-rs-driver,"Bolt protocol implementation (PackStream, framing, messages) for the neo4j-rs-driver"
+2026-12-17T21:57:46.215402Z,neo4j-rs-driver,0.1.0,0,0,https://github.com/LackOfMorals/neo4j-rs-driver,A Rust driver for Neo4j
+2026-12-17T21:58:35.925851Z,datahose-hyperliquid-core,1.0.0,0,0,https://github.com/datahose-org/hyperliquid,"Decode the Datahose Hyperliquid L2, L4 and PositionMap streams"
+2026-12-17T21:59:13.028763Z,datahose-hyperliquid,1.0.0,0,0,https://github.com/datahose-org/hyperliquid,"Follow the Datahose Hyperliquid L2, L4 and PositionMap streams, live or from archive files"
+2026-12-17T21:59:29.431673Z,datahose-hyperliquid-cli,1.0.0,0,0,https://github.com/datahose-org/hyperliquid,"The datahose command: check, record, proxy and cache the Datahose Hyperliquid streams"
+2026-12-17T22:02:11.390762Z,aither-dap,0.0.0,0,0,https://github.com/May-Agent/aither,"Debug Adapter Protocol client, session state, and agent tool for aither"
+2026-12-17T22:06:48.757811Z,iati-codelists,0.2.0,0,0,https://github.com/codywallace/iati-crates,"Offline, versioned IATI codelists with multilingual and vocabulary-aware lookups."
+2026-12-17T22:08:04.056028Z,azure_iot_operations_wasm_graph_wit,1.6.7,0,0,https://github.com/Azure/iot-operations-sdks,WIT definitions and procedural macros for Azure IoT Operations WebAssembly graph modules
+2026-12-17T22:08:38.089973Z,botd-config,0.1.0,0,0,https://github.com/odonckers/botd,botd's XDG paths and typed configuration schema
+2026-12-17T22:08:38.574119Z,botd-domain,0.1.0,0,0,https://github.com/odonckers/botd,"botd's domain types and reducers: identifiers, commands, events and read models"
+2026-12-17T22:08:39.495362Z,botd-memory,0.1.0,0,0,https://github.com/odonckers/botd,botd's client of Priming and the memory protocol
+2026-12-17T22:08:39.725369Z,botd-protocol,0.1.0,0,0,https://github.com/odonckers/botd,"The botd wire protocol: messages, framing and codec"
+2026-12-17T22:08:39.87507Z,botd-provider,0.1.0,0,0,https://github.com/odonckers/botd,"botd's provider adapter interface, shared by every adapter"
+2026-12-17T22:09:26.349351Z,iati-validator,0.2.0,0,0,https://github.com/codywallace/iati-crates,Inspect published IATI Validator reports and evaluate document and record policies.
+2026-12-17T22:11:14.72415Z,iati-fx,0.2.0,0,0,https://github.com/codywallace/iati-crates,Offline exact IATI valuations with optional IMF acquisition.
+2026-12-17T22:12:33.995392Z,iati-schema,0.2.0,0,0,https://github.com/codywallace/iati-crates,Versioned typed IATI activity and organisation records and streaming XML validation.
+2026-12-17T22:12:36.680801Z,vectorbeam,0.1.0,0,0,https://github.com/zfgf11/vectorbeam,Low-latency wireless display and screen-casting protocol in Rust.
+2026-12-17T22:12:47.13251Z,vectorbeam-media,0.1.0,0,0,https://github.com/zfgf11/vectorbeam,Synthetic media capture and codec adapters for VectorBeam.
+2026-12-17T22:12:51.910864Z,swisseph3-sys,3.2.0,0,0,https://github.com/aloistr/swisseph3-rust,Raw FFI bindings to the Swiss Ephemeris 3 C library (Astrodienst)
+2026-12-17T22:12:59.208924Z,vectorbeam-net,0.1.0,0,0,https://github.com/zfgf11/vectorbeam,Async TCP/UDP transport and CLI test tools for VectorBeam.
+2026-12-17T22:13:05.91662Z,swisseph3,3.2.0,0,0,https://github.com/aloistr/swisseph3-rust,Swiss Ephemeris 3 (Astrodienst): safe Rust API with thread-safe contexts
+2026-12-17T22:13:39.711112Z,mc6821-pia,0.1.0,0,0,https://github.com/oxide68/mc6821-pia,Motorola MC6821 / MC6820 Peripheral Interface Adapter (PIA) emulator
+2026-12-17T22:17:28.993828Z,iq-prediction-sdk,0.1.0,0,0,,"The Rust client of the IQ prediction exchange: its Trading API, Data API and socket"
+2026-12-17T22:17:30.28588Z,utm-kruger,0.1.0,0,0,https://gitlab.com/rdynamics/utm-kruger,"Fast, dependency-free WGS84 to UTM conversion with sixth-order Krüger series"
