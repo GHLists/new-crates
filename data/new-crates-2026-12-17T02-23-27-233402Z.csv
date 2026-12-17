@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T01:24:56.579422Z,owl-ontology-pool,0.0.1,0,0,https://github.com/legra-ai/owl-ontology-pool,"Shared, deduplicated, evictable OWL ontologies with catalog-based import resolution"
+2026-12-17T01:25:45.019821Z,crawlora-craigslist,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-craigslist,"Async Rust client for Crawlora's hosted Craigslist API. Access classified listings, geographic discovery, category filters, and recent postings. Requires a Crawlora API key."
+2026-12-17T01:28:10.091297Z,reforge-audio-clock,0.1.0,0,0,,Convert audio packet timestamps between time bases while preserving sample durations across coarse input ticks.
+2026-12-17T01:28:47.909943Z,simbiguity-flocks,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic collective motion engine: topological Reynolds boids (starlings, sardines, midges), predator flash-expansion, obstacle and wind responses, and the Vicsek phase-transition model."
+2026-12-17T01:28:53.993894Z,sametra-proto,0.1.1,0,0,https://github.com/lupyd/sametra,"Sametra schema: generated protobuf types, the NIP-01 event model (keys, ids, filters) and the tool table"
+2026-12-17T01:28:55.704464Z,sametra-mcp,0.1.1,0,0,https://github.com/lupyd/sametra,"Connect AI agents to a Sametra node: MCP server (official rmcp SDK; stdio or Streamable HTTP), one-line harness registration, Agent Skill, JSON tool calls"
+2026-12-17T01:28:56.231369Z,sametra-transport,0.1.1,0,0,https://github.com/lupyd/sametra,"Sametra transport: ws:// and wss:// connections, TLS, and the relay wire codec (protobuf frames / NIP-01 JSON)"
+2026-12-17T01:28:57.186107Z,sametra,0.1.1,0,0,https://github.com/lupyd/sametra,"Sametra node: relay, gossip, store, reputation, protobuf API and the embedded web app"
+2026-12-17T01:29:58.497894Z,bald-pe-image-relocations,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T01:32:34.437082Z,bundle-report,0.10.0,0,0,https://github.com/yah-ai/qed,"Owner-attributed size snapshots (size-attribution/v1), history.jsonl, budgets and a self-contained report.html for shipped Rust/wasm artifacts"
+2026-12-17T01:35:32.950954Z,mediamill,0.6.0,0,0,https://github.com/aaaleid/mediamill,A terminal UI for converting and compressing videos and images
+2026-12-17T01:37:12.578614Z,ruse-hyper,0.2.0,0,0,https://github.com/specta-rs/ruse,Hyper adapter for Ruse
+2026-12-17T01:37:16.115831Z,ruse-openapi,0.2.0,0,0,https://github.com/specta-rs/ruse,OpenAPI 3.1 generation for Ruse
+2026-12-17T01:37:17.78009Z,ruse-workers,0.2.0,0,0,https://github.com/specta-rs/ruse,Cloudflare Workers adapter for Ruse
+2026-12-17T01:37:21.383206Z,ruse-client,0.2.0,0,0,https://github.com/specta-rs/ruse,Reqwest client for Ruse
+2026-12-17T01:37:22.605932Z,ruse-tracing,0.2.0,0,0,https://github.com/specta-rs/ruse,Automatic tracing spans for Ruse
+2026-12-17T01:38:43.515959Z,nexplay-agent,0.1.0,0,0,https://github.com/Reaccionador2Jeje/NEXPLAY,Outbound-only Incus host agent for the NEXPLAY cloud gaming platform
+2026-12-17T01:38:57.546334Z,nexplay-cli,0.1.0,0,0,https://github.com/Reaccionador2Jeje/NEXPLAY,Command-line client for the NEXPLAY Linux cloud gaming platform
+2026-12-17T01:39:03.434679Z,simbiguity-fluids,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic stable-fluids solver for smoke, steam and air currents: semi-Lagrangian advection, implicit viscosity, a pressure projection and buoyancy."
+2026-12-17T01:39:59.133011Z,bald-pe-incr-archive,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T01:40:32.241366Z,crawlora-levelsfyi,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-levelsfyi,"Async Rust client for Crawlora's hosted Levels.fyi API. Access salary benchmarks, company levels, job families, and public community threads. Requires a Crawlora API key."
+2026-12-17T01:43:04.070858Z,sunbay-nexus-sdk-rust,1.1.2,0,0,https://github.com/sunbay-developer/sunbay-nexus-sdk-rust,Official Rust SDK for the SUNBAY Nexus payment platform
+2026-12-17T01:45:54.054895Z,undertone,0.2.0,0,0,https://github.com/ChefControl/undertone,"macOS menu bar app that lowers your music while Claude speaks, and while you talk back"
+2026-12-17T01:47:28.82131Z,reforge-ffmpeg-token,0.1.0,0,0,,"Escape and read FFmpeg filtergraph tokens as bytes, preserving quoted separators and returning the unconsumed input."
+2026-12-17T01:48:16.587005Z,simbiguity-geometry,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Zero-dependency, no_std shared geometry for simbiguity: one triangle mesh, bounding boxes, rays, transforms, a BVH, measurements and the .sbmesh decoder, accepted by every engine and the renderer."
+2026-12-17T01:49:58.095488Z,bald-pe-incr-chain-names,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T01:50:53.888972Z,tokenfold-image,0.7.0,0,0,https://github.com/snchimata/tokenfold,Lossless image metadata stripping and optional bounded downscaling for Tokenfold
+2026-12-17T01:51:41.124624Z,emend-calc,0.3.0,0,0,https://github.com/thekeoni1/emend,"Formula calculation for emend: parses a cell's formula, evaluates 52 Excel functions, and recalculates the formulas an edit feeds, writing their cached values."
+2026-12-17T01:52:20.190187Z,tokenfold-proxy,0.7.0,0,0,https://github.com/snchimata/tokenfold,Token-aware HTTP proxy for LLM API requests.
+2026-12-17T01:55:25.927037Z,crawlora-sec,0.1.0,0,0,https://github.com/Crawlora-org/crawlora-sec,"Async Rust client for Crawlora's hosted SEC EDGAR API. Access public filings, company submissions, financial statements, insider transactions, and institutional holdings. Requires a Crawlora API key."
+2026-12-17T01:58:26.319068Z,simbiguity-glaciers,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Shallow-ice glacier dynamics over arbitrary terrain: Glen's flow law (n = 3) with Cuffey & Paterson temperature-dependent rate factor, elevation mass balance around the equilibrium-line altitude (ELA…"
+2026-12-17T01:59:58.161527Z,bald-pe-incr-cold,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T02:01:16.637772Z,uvpq,0.1.0-preview.10,0,0,https://github.com/United-Valuta/uv-pq,"United Valuta PQ (UV-PQ v1): hybrid post-quantum KEM, signatures, envelopes and key rotation. Built on NIST FIPS 203/204/205 (RustCrypto); not yet externally audited."
+2026-12-17T02:01:21.057918Z,uvpq-ffi,0.1.0-preview.10,0,0,https://github.com/United-Valuta/uv-pq,C ABI (and optional JNI) for the UV-PQ v1 Rust core. Not yet externally audited.
+2026-12-17T02:08:11.924139Z,reforge-s12m,0.1.0,0,0,,Read and write FFmpeg S12M frame side data and display packed SMPTE timecodes with field-aware 50/60 fps numbering.
+2026-12-17T02:08:37.151309Z,simbiguity-groundwater,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"Subsurface hydrology and karst speleogenesis: 2D Darcy aquifer flow with wells and springs, Plummer & Busenberg carbonate equilibrium, Dreybrodt-Palmer dissolution kinetics, cubic-law karst conduit b…"
+2026-12-17T02:09:59.248045Z,bald-pe-incr-load-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-17T02:18:46.074093Z,simbiguity-hemodynamics,0.4.0,0,0,https://github.com/jaredcosulich/simbiguity,"A deterministic hemodynamics engine: the canonical fMRI hemodynamic response function, the four-state Balloon-Windkessel model and Otto Frank's arterial windkessel."
+2026-12-17T02:19:58.208946Z,bald-pe-incr-namespace,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
