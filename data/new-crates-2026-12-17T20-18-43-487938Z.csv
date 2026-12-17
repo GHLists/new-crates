@@ -1,0 +1,26 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T19:22:07.258567Z,fallow-io,3.59.0,0,0,https://github.com/fallow-rs/fallow,"Guarded file reads, project paths and atomic writes for fallow"
+2026-12-17T19:23:14.372364Z,cargo-riir,0.5.0,0,0,https://github.com/luckberonne/rewrite-it-in-rust,"Have you considered rewriting it in Rust? Scan any codebase, get a leaf-first migration plan, Rust crate equivalents, parity diffs and an unsafe audit."
+2026-12-17T19:23:50.911394Z,clawmux,0.1.1,0,0,https://github.com/tomalaci/clawmux,"Long-lived Claude Code sessions in tmux: create, resume, restart, message them, and export their memory"
+2026-12-17T19:26:53.936702Z,runtimeconditions-rust-profiler,0.1.0,0,0,https://github.com/runtimeconditions/rust-rc-profiler,Reads Runtime Conditions declarations from a Rust project and writes a RuntimeConditionsProfile
+2026-12-17T19:29:33.696437Z,tree-sitter-objectscript-expr,2.1.0,0,0,https://github.com/intersystems/tree-sitter-objectscript,ObjectScript expression grammar for tree-sitter
+2026-12-17T19:29:40.097236Z,codefind,0.2.1,0,0,https://github.com/juliocesar/codefind,Fast local code and docs search CLI built on tree-sitter and bundled SQLite FTS5
+2026-12-17T19:30:57.948431Z,rupirate-translatable,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Per-locale model attributes stored as JSON, with fallback chains and translated queries, for Laravel Rust."
+2026-12-17T19:40:29.535051Z,validadores-br,0.1.0,0,0,https://github.com/brutilipro-debug/crates-validadores-br,"Validadores e geradores brasileiros em Rust: CPF, CNPJ (inclusive alfanumérico) e PIS/PASEP. Brazilian CPF, CNPJ and PIS validators and generators, with no dependencies."
+2026-12-17T19:41:22.967924Z,rupirate-webhook-client,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Receive webhooks in Laravel Rust: signature verification with secret rotation and replay tolerance, store-then-process with deduplication, and bounded payloads."
+2026-12-17T19:45:45.209554Z,camkit,0.0.1,0,0,https://github.com/JayashTripathy/camkit,"One small command for working with RTSP cameras: check, inspect, watch and record them, or fake one from an MP4 file"
+2026-12-17T19:51:10.130691Z,bpath,0.1.1,0,0,https://github.com/danalec/bpath-rs,"Span-independent, exact bounded multi-source shortest-path engine (2-level bitmap Dial ring + IEEE-754 Base-16/Base-2 Radix Heap + O(|V_B| + |E_B|) generation-stamped sparse queries)"
+2026-12-17T19:51:46.919104Z,rupirate-webhook-server,0.1.0,0,0,https://github.com/SaadMajeed565/rupirate,"Send signed webhooks from Laravel Rust: HMAC-SHA256 signing with timestamps, bounded retries with backoff, SSRF destination policy, and a bounded delivery log."
+2026-12-17T19:59:22.133596Z,cosplay-ancillary,0.0.1,0,0,https://github.com/gibbz00/cosplay,Cosplay sans-io traits for passing file descriptors.
+2026-12-17T19:59:22.37295Z,cosplay-xml,0.0.1,0,0,https://github.com/gibbz00/cosplay,Generator agnostic deserializer of Wayland XML protocol definitions.
+2026-12-17T19:59:53.958292Z,runkon-pool,0.18.0-alpha,0,0,https://github.com/runkon/runkon,"Pools of places with leases and fencing, for limiting how many runs use an agent, simulator or merge lane at once"
+2026-12-17T19:59:58.996456Z,runkon-queue,0.18.0-alpha,0,0,https://github.com/runkon/runkon,"A queue of work items that move through host-defined phases, with parking, holds, fenced claims and waits, for running workflows one item after another"
+2026-12-17T20:00:26.773037Z,rfc9535,0.1.0,0,0,https://github.com/softwarity/rfc9535,"JSONPath (RFC 9535) query engine: the whole standard, compiled once, bounded on untrusted input, over serde_json"
+2026-12-17T20:02:23.226112Z,rustx-wgpu-context,0.11.0,0,0,https://github.com/AZTRA2022/rustx,Context for managing WGPU surfaces (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T20:03:43.227889Z,rustx-anyrender-vello,0.17.0,0,0,https://github.com/AZTRA2022/rustx,Vello backend for anyrender (fork for rustx: see vendor/README.md in the rustx repository)
+2026-12-17T20:07:32.223136Z,cosplay-codec,0.0.1,0,0,https://github.com/gibbz00/cosplay,Cosplay sans-io wire format implementation.
+2026-12-17T20:07:32.756953Z,cosplay-generator,0.0.1,0,0,https://github.com/gibbz00/cosplay,Turn Wayland XML protocol definitions into cosplay-codec implementations.
+2026-12-17T20:07:33.017896Z,cosplay-net,0.0.1,0,0,https://github.com/gibbz00/cosplay,Cosplay unix socket wrappers.
+2026-12-17T20:08:47.823306Z,irox-eieio-api,0.1.0,0,0,https://github.com/spmadden/irox,IROX EIEIO API Traits - A system of abstracting common data-structures behind facades
+2026-12-17T20:10:46.588206Z,taskvoice,0.1.0,0,0,https://github.com/NicolasSchuler/taskwarrior-asr,"Turn speech or typed text into Taskwarrior tasks and findings, filed under the Git repo you're in"
+2026-12-17T20:15:14.689376Z,cosplay-protocols-wayland,0.0.1,0,0,https://github.com/gibbz00/cosplay,cosplay-scanner generated crate for the core Wayland protocol.
