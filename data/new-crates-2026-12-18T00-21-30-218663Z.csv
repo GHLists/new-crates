@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-17T23:21:22.718047Z,nxrt-cuda-version-guard,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Build-time CUDA binding version guard and shared library discovery tables for onnx-runtime/nxrt crates
+2026-12-17T23:21:59.946946Z,nxrt-tracer,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Unified, pure-Rust tracing for the ORT 2.0 runtime: a TraceCollector fan-out architecture (Noop/Memory/File/Composite) exporting Chrome Trace JSON, JSONL, and Perfetto protobuf for Perfetto / chrome:…"
+2026-12-17T23:22:32.532926Z,nxrt-runtime-config,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Typed, process-wide runtime environment configuration for nxrt"
+2026-12-17T23:22:44.594472Z,pier-rs-macros,3.0.0,0,0,https://github.com/Redstone-Circuit-Communication/Pier,Derive macros for the Pier Rust bindings.
+2026-12-17T23:23:26.840541Z,nxrt-ort-sys,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Raw FFI bindings to the ONNX Runtime C API
+2026-12-17T23:23:41.689434Z,lyxvo-ai-toml,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,TOML 1.0 parser for Lyxvo.ai configuration files
+2026-12-17T23:23:56.94815Z,azure_iot_operations_wasm_graph,1.6.7,0,0,https://github.com/Azure/iot-operations-sdks,APIs and operator macros for building WebAssembly graph modules for Azure IoT Operations
+2026-12-17T23:24:04.799149Z,nxrt-einsum-conformance,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Independent deterministic ONNX Einsum conformance corpus and oracle
+2026-12-17T23:24:39.274368Z,libya-al-raqm-al-watani,0.1.1,0,0,https://github.com/publicprojects-io/libya-al-raqm-al-watani,"Validate the National Number of Libya: format, embedded date and check digit where published."
+2026-12-17T23:24:50.614627Z,nxrt-ir,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Graph IR for the ORT 2.0 runtime: types, symbolic shapes, strided layouts, device placement, and a mutable graph model"
+2026-12-17T23:33:48.234133Z,nxrt-cost-model,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Placement cost model for the ORT 2.0 runtime (docs/architecture/ORT2.md §6): machine-specific device/transfer rate profiles that combine with EP-reported kernel structure to estimate cost. Calibrated…
+2026-12-17T23:34:15.423827Z,lyxvo-ai-markdown,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"Markdown to HTML for Lyxvo.ai content sites: safe by default, heading anchors, tables"
+2026-12-17T23:35:00.782645Z,mocambique-numero-unico-de-identificacao-tributaria,0.1.1,0,0,https://github.com/publicprojects-io/mocambique-numero-unico-de-identificacao-tributaria,"Validate the Single Tax Identification Number (NUIT) of Mozambique: format, embedded date and check digit where published."
+2026-12-17T23:35:49.149346Z,warpsync-protocol,0.3.2,0,0,https://github.com/eddiew/warpsync,Wire protocol types and frame encoding shared by the WarpSync server and clients
+2026-12-17T23:35:50.931624Z,warpsync-channels,0.3.2,0,0,https://github.com/eddiew/warpsync,Zero-copy multiplexed binary channels and ephemeral pub/sub rooms for WarpSync
+2026-12-17T23:35:51.251296Z,warpsync-core,0.3.2,0,0,https://github.com/eddiew/warpsync,"Transport-agnostic WarpSync sync engine: op application, the client engine and the server sync hub"
+2026-12-17T23:35:51.61831Z,warpsync-postgres,0.3.2,0,0,https://github.com/eddiew/warpsync,"Postgres change source, capture triggers and snapshot reader for WarpSync"
+2026-12-17T23:35:52.033154Z,warpsync-sqlite,0.3.2,0,0,https://github.com/eddiew/warpsync,"Typed local SQLite store for WarpSync clients, with schema auto-diff, optimistic writes and reactive queries"
+2026-12-17T23:37:05.094888Z,bpath-avx2,0.1.0,0,0,https://github.com/danalec/bpath-rs,"AVX2 + BMI1/BMI2 drop-in variant of bpath: span-independent, exact #![no_std] bounded multi-source shortest-path engine with runtime CPU fallback"
+2026-12-17T23:37:11.261181Z,bpath-avx512,0.1.0,0,0,https://github.com/danalec/bpath-rs,"AVX-512 (F+DQ+VL) + BMI1/BMI2 drop-in variant of bpath: span-independent, exact #![no_std] bounded multi-source shortest-path engine with runtime CPU fallback"
+2026-12-17T23:40:33.051415Z,kalshi-types,0.1.0,0,0,https://github.com/occam-trading/kalshi-types,Production ready Kalshi-native typing library.
+2026-12-17T23:41:23.442129Z,syslumen,0.3.1,0,0,https://github.com/diluviumm/syslumen,Native syscall trace explorer for strace output
+2026-12-17T23:41:35.687053Z,vefr,0.3.0,0,0,https://github.com/vardirhq/vefr,"The web, without the window: a terminal-first web browser."
+2026-12-17T23:43:48.493826Z,nxrt-shape-inference,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Symbolic shape inference for the ORT 2.0 runtime: an extensible, opset-aware per-op registry with symbolic dimension arithmetic and shape-data propagation over nxrt-ir graphs"
+2026-12-17T23:45:20.710954Z,mongol-registriin-dugaar,0.1.1,0,0,https://github.com/publicprojects-io/mongol-registriin-dugaar,"Validate the Civil Registration Number of Mongolia: format, embedded date and check digit where published."
+2026-12-17T23:48:17.767293Z,warpsync-client,0.3.2,0,0,https://github.com/eddiew/warpsync,Async reconnecting WarpSync client that syncs Postgres slices into local SQLite
+2026-12-17T23:50:49.787653Z,usfm_markers,0.7.0,0,0,https://github.com/Freely-Given-org/BibleOrgSys,Lookup tables and helper functions for USFM (Unified Standard Format Markers) Bible markers
+2026-12-17T23:51:32.794297Z,zox,0.1.0,0,0,https://github.com/andweng/zox,A uv-native Python task runner that resolves its plan before running anything
+2026-12-17T23:53:48.612907Z,nxrt-cpuinfo,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,CPU hardware detection via pytorch/cpuinfo FFI bindings
+2026-12-17T23:55:39.436143Z,pilipinas-philsys-card-number,0.1.1,0,0,https://github.com/publicprojects-io/pilipinas-philsys-card-number,"Validate the PhilSys Card Number (PCN) of Philippines: format, embedded date and check digit where published."
+2026-12-17T23:57:32.77422Z,warpsync-yjs,0.3.2,0,0,https://github.com/eddiew/warpsync,High-performance Rust Yjs (yrs) room module for WarpSync with append-only Postgres persistence and compaction
+2026-12-17T23:57:47.88382Z,apolofs_functions,0.1.1,0,0,https://github.com.br,Biblioteca de funcoes de teste
+2026-12-18T00:01:08.645137Z,skrills-setup,0.10.0,0,0,https://github.com/athola/skrills,"Installs, registers and uninstalls skrills for Claude Code, Codex, Copilot and Cursor."
+2026-12-18T00:03:47.375091Z,nxrt-memory-api,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Low-dependency memory mechanism contracts shared by allocators, governors, and execution providers"
+2026-12-18T00:05:59.410539Z,qatar-al-raqm-al-shakhsi,0.1.1,0,0,https://github.com/publicprojects-io/qatar-al-raqm-al-shakhsi,"Validate the Qatar ID Number (QID) of Qatar: format, embedded date and check digit where published."
+2026-12-18T00:07:04.912759Z,warpsync-server,0.3.2,0,0,https://github.com/eddiew/warpsync,WarpSync sync server: streams committed Postgres changes to SQLite clients over WebSockets
+2026-12-18T00:13:49.445984Z,nxrt-loader,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"ONNX protobuf loader for the ORT 2.0 runtime: model parsing, weight mmap, and shape inference into nxrt-ir"
+2026-12-18T00:14:13.644835Z,sakartvelo-piradi-nomeri,0.1.1,0,0,https://github.com/publicprojects-io/sakartvelo-piradi-nomeri,"Validate the Personal Number of Georgia: format, embedded date and check digit where published."

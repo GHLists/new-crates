@@ -8,66 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 23:20 UTC
+## Latest list — 2026-12-18 00:21 UTC
 
-New crates published between 2026-12-17 22:19 UTC and 2026-12-17 23:20 UTC.
+New crates published between 2026-12-17 23:20 UTC and 2026-12-18 00:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-17T23-20-37-222476Z.csv)
+[Full CSV](data/new-crates-2026-12-18T00-21-30-218663Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-17 22:20:19 | [serde-mkl](https://crates.io/crates/serde-mkl) | 0.1.0 | 0 | A data-only configuration language blending YAML and Nix syntax. |
-| 2026-12-17 22:20:21 | [mkl-cli](https://crates.io/crates/mkl-cli) | 0.1.0 | 0 | CLI parser, validator, and formatter for the MKL configuration language. |
-| 2026-12-17 22:20:27 | [botd-client](https://crates.io/crates/botd-client) | 0.1.0 | 0 | botd's client runtime: connects to a botd server, mirrors its subscriptions and… |
-| 2026-12-17 22:22:20 | [iati-arrow](https://crates.io/crates/iati-arrow) | 0.2.0 | 0 | IATI financial, relational and validation data in Arrow batches and optional Pa… |
-| 2026-12-17 22:23:01 | [forms-service-sdk](https://crates.io/crates/forms-service-sdk) | 0.0.0 | 0 | A host's client for Craft Code's forms service: fetches, verifies and caches a… |
-| 2026-12-17 22:26:24 | [al-jazair-al-raqm-al-tarifi-al-watani](https://crates.io/crates/al-jazair-al-raqm-al-tarifi-al-watani) | 0.1.1 | 0 | Validate the National Identification Number (NIN) of Algeria: format, embedded… |
-| 2026-12-17 22:26:29 | [al-kuwayt-al-raqm-al-madani](https://crates.io/crates/al-kuwayt-al-raqm-al-madani) | 0.1.1 | 0 | Validate the Civil ID Number of Kuwait: format, embedded date and check digit w… |
-| 2026-12-17 22:26:32 | [al-urdun-al-raqm-al-watani](https://crates.io/crates/al-urdun-al-raqm-al-watani) | 0.1.1 | 0 | Validate the National Number of Jordan: format, embedded date and check digit w… |
-| 2026-12-17 22:26:34 | [iati-bulk](https://crates.io/crates/iati-bulk) | 0.2.0 | 0 | Stream and reconcile IATI bulk archives and cached datasets. |
-| 2026-12-17 22:26:37 | [angola-bilhete-de-identidade](https://crates.io/crates/angola-bilhete-de-identidade) | 0.1.1 | 0 | Validate the Identity Card Number (BI) of Angola: format, embedded date and che… |
-| 2026-12-17 22:26:41 | [azerbaycan-ferdi-identifikasiya-nomresi](https://crates.io/crates/azerbaycan-ferdi-identifikasiya-nomresi) | 0.1.1 | 0 | Validate the Personal Identification Number (FIN) of Azerbaijan: format, embedd… |
-| 2026-12-17 22:28:28 | [craftcode-forms-sdk](https://crates.io/crates/craftcode-forms-sdk) | 0.1.0 | 0 | A host's client for Craft Code's forms service: fetches, verifies and caches a… |
-| 2026-12-17 22:31:44 | [botd-provider-claude](https://crates.io/crates/botd-provider-claude) | 0.1.0 | 0 | botd provider adapter that drives the Claude Code CLI |
-| 2026-12-17 22:35:05 | [nia](https://crates.io/crates/nia) | 0.0.1 | 0 | Rust types for Notion block responses and Elmethis JSON Render components |
-| 2026-12-17 22:37:02 | [iati-json](https://crates.io/crates/iati-json) | 0.2.0 | 0 | IATI financial and full-model JSON with optional Datastore queries. |
-| 2026-12-17 22:38:53 | [pulse-inspect](https://crates.io/crates/pulse-inspect) | 1.0.0 | 0 | Offline APK inspection, ELF disassembly and Flutter, Unity and React Native ass… |
-| 2026-12-17 22:39:13 | [azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi](https://crates.io/crates/azerbaycan-vergi-odeyicisinin-eynilesdirme-nomresi) | 0.1.1 | 0 | Validate the Taxpayer Identification Number (VOEN) of Azerbaijan: format, embed… |
-| 2026-12-17 22:39:19 | [perk-test](https://crates.io/crates/perk-test) | 0.1.0 | 0 | Run Perk browser tests, inspect coverage and drive interactive test sessions fr… |
-| 2026-12-17 22:39:50 | [rustytree](https://crates.io/crates/rustytree) | 0.1.2 | 0 | A fast, configurable directory tree viewer that shows child counts |
-| 2026-12-17 22:42:25 | [pulsar-ui](https://crates.io/crates/pulsar-ui) | 0.0.0 | 0 | Pulsar UI engine: a native UI engine with a Rust scene graph and Skia rendering… |
-| 2026-12-17 22:42:33 | [pulsar-query](https://crates.io/crates/pulsar-query) | 0.0.0 | 0 | Sans-IO async query, mutation and infinite-query cache for the Pulsar UI engine… |
-| 2026-12-17 22:42:58 | [botd-provider-codex](https://crates.io/crates/botd-provider-codex) | 0.1.0 | 0 | botd provider adapter that drives the Codex app-server |
-| 2026-12-17 22:45:26 | [bharat-ayushman-bharat-health-account-number](https://crates.io/crates/bharat-ayushman-bharat-health-account-number) | 0.1.1 | 0 | Validate the Ayushman Bharat Health Account (ABHA) Number of India: format, emb… |
-| 2026-12-17 22:45:35 | [pulsar-game](https://crates.io/crates/pulsar-game) | 0.0.0 | 0 | Game support for the Pulsar UI engine: input, frame loop and rendering for game… |
-| 2026-12-17 22:47:39 | [iati-crates](https://crates.io/crates/iati-crates) | 0.2.0 | 0 | Stream, validate and analyse IATI data with optional FX, Datastore, Bulk and Ar… |
-| 2026-12-17 22:54:11 | [botd-store](https://crates.io/crates/botd-store) | 0.1.0 | 0 | botd's event log, read models and attachments in one SQLite database |
-| 2026-12-17 22:55:30 | [nolishido-shell](https://crates.io/crates/nolishido-shell) | 0.1.0 | 0 | Neutral Tauri desktop shell library: tray, window state, single instance, loggi… |
-| 2026-12-17 22:55:48 | [bharat-permanent-account-number](https://crates.io/crates/bharat-permanent-account-number) | 0.1.1 | 0 | Validate the Permanent Account Number (PAN) of India: format, embedded date and… |
-| 2026-12-17 22:56:49 | [llmserde-jsonschema](https://crates.io/crates/llmserde-jsonschema) | 0.1.0 | 0 | JSON Schema generation helpers for llmserde structured outputs |
-| 2026-12-17 22:57:14 | [llmserde-providers](https://crates.io/crates/llmserde-providers) | 0.1.0 | 0 | Provider adapters and canonical chat transport types for llmserde |
-| 2026-12-17 22:57:38 | [llmserde](https://crates.io/crates/llmserde) | 0.1.0 | 0 | Parse LLM output into Serde types with explicit acceptance evidence |
-| 2026-12-17 22:57:54 | [llmserde-typed](https://crates.io/crates/llmserde-typed) | 0.1.0 | 0 | Minimal ergonomic typed parsing API for llmserde |
-| 2026-12-17 22:58:14 | [llmserde-client](https://crates.io/crates/llmserde-client) | 0.1.0 | 0 | HTTP transport for llmserde: execute canonical chat requests against model prov… |
-| 2026-12-17 23:01:01 | [streamforge-librqbit-core](https://crates.io/crates/streamforge-librqbit-core) | 9.1.1 | 0 | Internal infrastructure component of streamforge-rs. Not intended for standalon… |
-| 2026-12-17 23:02:37 | [hihash](https://crates.io/crates/hihash) | 0.1.0 | 0 | A very fast, portable, non-cryptographic hasher for hash tables. |
-| 2026-12-17 23:04:27 | [pyrefly_step_slot](https://crates.io/crates/pyrefly_step_slot) | 0.0.1006000-dev.5 | 0 | Lock-free storage for the step data of Pyrefly modules. Internal to Pyrefly, wi… |
-| 2026-12-17 23:06:07 | [kenya-kra-personal-identification-number](https://crates.io/crates/kenya-kra-personal-identification-number) | 0.1.1 | 0 | Validate the KRA Personal Identification Number (PIN) of Kenya: format, embedde… |
-| 2026-12-17 23:06:32 | [hr-frontend](https://crates.io/crates/hr-frontend) | 0.1.0 | 0 | HR-Lang frontend (lexer, parser, static analysis, MIR, formatter, WASM codegen)… |
-| 2026-12-17 23:06:48 | [gtfs-rapide](https://crates.io/crates/gtfs-rapide) | 0.0.1 | 0 | Read GTFS (public transit timetables) files with less memory usage |
-| 2026-12-17 23:07:06 | [llmserde-cli](https://crates.io/crates/llmserde-cli) | 0.1.0 | 0 | Inspect and parse LLM JSON with explicit acceptance reports |
-| 2026-12-17 23:07:18 | [streamforge-librqbit-dht](https://crates.io/crates/streamforge-librqbit-dht) | 9.1.1 | 0 | Internal infrastructure component of streamforge-rs. Not intended for standalon… |
-| 2026-12-17 23:07:28 | [hr-codegen-cl](https://crates.io/crates/hr-codegen-cl) | 0.1.0 | 0 | HR-Lang #![no_std] Cranelift native JIT compiler backend for x86_64 and AArch64 |
-| 2026-12-17 23:08:06 | [streamforge-librqbit-tracker-comms](https://crates.io/crates/streamforge-librqbit-tracker-comms) | 9.1.1 | 0 | Internal infrastructure component of streamforge-rs. Not intended for standalon… |
-| 2026-12-17 23:08:22 | [hr_wasm](https://crates.io/crates/hr_wasm) | 0.1.0 | 0 | Standalone #![no_std] WebAssembly Cranelift JIT compiler and WASI runtime for H… |
-| 2026-12-17 23:09:42 | [dj-audio-analysis](https://crates.io/crates/dj-audio-analysis) | 0.1.0 | 0 | Analysing tracks for DJ software: beats and downbeats (Beat This!), key (libKey… |
-| 2026-12-17 23:09:43 | [dj-audio-playback](https://crates.io/crates/dj-audio-playback) | 0.1.0 | 0 | Playing tracks for DJ software: a play queue on its own audio thread, seeking,… |
-| 2026-12-17 23:09:49 | [cathedral](https://crates.io/crates/cathedral) | 0.1.0 | 0 | Durable files, no-follow filesystem calls, password encryption, Styx tokens, ca… |
-| 2026-12-17 23:14:20 | [kyrgyzstan-zheke-identifikatsiyalyk-nomer](https://crates.io/crates/kyrgyzstan-zheke-identifikatsiyalyk-nomer) | 0.1.1 | 0 | Validate the Personal Identification Number (PIN) of Kyrgyzstan: format, embedd… |
-| 2026-12-17 23:17:01 | [lyxvo-ai-slug](https://crates.io/crates/lyxvo-ai-slug) | 0.1.0 | 0 | URL slugs for Lyxvo.ai: readable, SEO-friendly paths from titles in any Latin s… |
-| 2026-12-17 23:18:03 | [lyxvo-ai-crc32](https://crates.io/crates/lyxvo-ai-crc32) | 0.1.0 | 0 | CRC-32 and CRC-32C checksums for Lyxvo.ai, streaming and table-driven |
-| 2026-12-17 23:18:36 | [lyxvo-ai-sha1](https://crates.io/crates/lyxvo-ai-sha1) | 0.1.0 | 0 | SHA-1 for Lyxvo.ai protocol needs such as the WebSocket handshake and Git objec… |
-| 2026-12-17 23:19:39 | [lyxvo-ai-sitemap](https://crates.io/crates/lyxvo-ai-sitemap) | 0.1.0 | 0 | XML sitemaps and sitemap indexes for Lyxvo.ai sites, with hreflang alternates |
+| 2026-12-17 23:21:22 | [nxrt-cuda-version-guard](https://crates.io/crates/nxrt-cuda-version-guard) | 0.1.0-dev.7 | 0 | Build-time CUDA binding version guard and shared library discovery tables for o… |
+| 2026-12-17 23:21:59 | [nxrt-tracer](https://crates.io/crates/nxrt-tracer) | 0.1.0-dev.7 | 0 | Unified, pure-Rust tracing for the ORT 2.0 runtime: a TraceCollector fan-out ar… |
+| 2026-12-17 23:22:32 | [nxrt-runtime-config](https://crates.io/crates/nxrt-runtime-config) | 0.1.0-dev.7 | 0 | Typed, process-wide runtime environment configuration for nxrt |
+| 2026-12-17 23:22:44 | [pier-rs-macros](https://crates.io/crates/pier-rs-macros) | 3.0.0 | 0 | Derive macros for the Pier Rust bindings. |
+| 2026-12-17 23:23:26 | [nxrt-ort-sys](https://crates.io/crates/nxrt-ort-sys) | 0.1.0-dev.7 | 0 | Raw FFI bindings to the ONNX Runtime C API |
+| 2026-12-17 23:23:41 | [lyxvo-ai-toml](https://crates.io/crates/lyxvo-ai-toml) | 0.1.0 | 0 | TOML 1.0 parser for Lyxvo.ai configuration files |
+| 2026-12-17 23:23:56 | [azure_iot_operations_wasm_graph](https://crates.io/crates/azure_iot_operations_wasm_graph) | 1.6.7 | 0 | APIs and operator macros for building WebAssembly graph modules for Azure IoT O… |
+| 2026-12-17 23:24:04 | [nxrt-einsum-conformance](https://crates.io/crates/nxrt-einsum-conformance) | 0.1.0-dev.7 | 0 | Independent deterministic ONNX Einsum conformance corpus and oracle |
+| 2026-12-17 23:24:39 | [libya-al-raqm-al-watani](https://crates.io/crates/libya-al-raqm-al-watani) | 0.1.1 | 0 | Validate the National Number of Libya: format, embedded date and check digit wh… |
+| 2026-12-17 23:24:50 | [nxrt-ir](https://crates.io/crates/nxrt-ir) | 0.1.0-dev.7 | 0 | Graph IR for the ORT 2.0 runtime: types, symbolic shapes, strided layouts, devi… |
+| 2026-12-17 23:33:48 | [nxrt-cost-model](https://crates.io/crates/nxrt-cost-model) | 0.1.0-dev.7 | 0 | Placement cost model for the ORT 2.0 runtime (docs/architecture/ORT2.md §6): ma… |
+| 2026-12-17 23:34:15 | [lyxvo-ai-markdown](https://crates.io/crates/lyxvo-ai-markdown) | 0.1.0 | 0 | Markdown to HTML for Lyxvo.ai content sites: safe by default, heading anchors,… |
+| 2026-12-17 23:35:00 | [mocambique-numero-unico-de-identificacao-tributaria](https://crates.io/crates/mocambique-numero-unico-de-identificacao-tributaria) | 0.1.1 | 0 | Validate the Single Tax Identification Number (NUIT) of Mozambique: format, emb… |
+| 2026-12-17 23:35:49 | [warpsync-protocol](https://crates.io/crates/warpsync-protocol) | 0.3.2 | 0 | Wire protocol types and frame encoding shared by the WarpSync server and clients |
+| 2026-12-17 23:35:50 | [warpsync-channels](https://crates.io/crates/warpsync-channels) | 0.3.2 | 0 | Zero-copy multiplexed binary channels and ephemeral pub/sub rooms for WarpSync |
+| 2026-12-17 23:35:51 | [warpsync-core](https://crates.io/crates/warpsync-core) | 0.3.2 | 0 | Transport-agnostic WarpSync sync engine: op application, the client engine and… |
+| 2026-12-17 23:35:51 | [warpsync-postgres](https://crates.io/crates/warpsync-postgres) | 0.3.2 | 0 | Postgres change source, capture triggers and snapshot reader for WarpSync |
+| 2026-12-17 23:35:52 | [warpsync-sqlite](https://crates.io/crates/warpsync-sqlite) | 0.3.2 | 0 | Typed local SQLite store for WarpSync clients, with schema auto-diff, optimisti… |
+| 2026-12-17 23:37:05 | [bpath-avx2](https://crates.io/crates/bpath-avx2) | 0.1.0 | 0 | AVX2 + BMI1/BMI2 drop-in variant of bpath: span-independent, exact #![no_std] b… |
+| 2026-12-17 23:37:11 | [bpath-avx512](https://crates.io/crates/bpath-avx512) | 0.1.0 | 0 | AVX-512 (F+DQ+VL) + BMI1/BMI2 drop-in variant of bpath: span-independent, exact… |
+| 2026-12-17 23:40:33 | [kalshi-types](https://crates.io/crates/kalshi-types) | 0.1.0 | 0 | Production ready Kalshi-native typing library. |
+| 2026-12-17 23:41:23 | [syslumen](https://crates.io/crates/syslumen) | 0.3.1 | 0 | Native syscall trace explorer for strace output |
+| 2026-12-17 23:41:35 | [vefr](https://crates.io/crates/vefr) | 0.3.0 | 0 | The web, without the window: a terminal-first web browser. |
+| 2026-12-17 23:43:48 | [nxrt-shape-inference](https://crates.io/crates/nxrt-shape-inference) | 0.1.0-dev.7 | 0 | Symbolic shape inference for the ORT 2.0 runtime: an extensible, opset-aware pe… |
+| 2026-12-17 23:45:20 | [mongol-registriin-dugaar](https://crates.io/crates/mongol-registriin-dugaar) | 0.1.1 | 0 | Validate the Civil Registration Number of Mongolia: format, embedded date and c… |
+| 2026-12-17 23:48:17 | [warpsync-client](https://crates.io/crates/warpsync-client) | 0.3.2 | 0 | Async reconnecting WarpSync client that syncs Postgres slices into local SQLite |
+| 2026-12-17 23:50:49 | [usfm_markers](https://crates.io/crates/usfm_markers) | 0.7.0 | 0 | Lookup tables and helper functions for USFM (Unified Standard Format Markers) B… |
+| 2026-12-17 23:51:32 | [zox](https://crates.io/crates/zox) | 0.1.0 | 0 | A uv-native Python task runner that resolves its plan before running anything |
+| 2026-12-17 23:53:48 | [nxrt-cpuinfo](https://crates.io/crates/nxrt-cpuinfo) | 0.1.0-dev.7 | 0 | CPU hardware detection via pytorch/cpuinfo FFI bindings |
+| 2026-12-17 23:55:39 | [pilipinas-philsys-card-number](https://crates.io/crates/pilipinas-philsys-card-number) | 0.1.1 | 0 | Validate the PhilSys Card Number (PCN) of Philippines: format, embedded date an… |
+| 2026-12-17 23:57:32 | [warpsync-yjs](https://crates.io/crates/warpsync-yjs) | 0.3.2 | 0 | High-performance Rust Yjs (yrs) room module for WarpSync with append-only Postg… |
+| 2026-12-17 23:57:47 | [apolofs_functions](https://crates.io/crates/apolofs_functions) | 0.1.1 | 0 | Biblioteca de funcoes de teste |
+| 2026-12-18 00:01:08 | [skrills-setup](https://crates.io/crates/skrills-setup) | 0.10.0 | 0 | Installs, registers and uninstalls skrills for Claude Code, Codex, Copilot and… |
+| 2026-12-18 00:03:47 | [nxrt-memory-api](https://crates.io/crates/nxrt-memory-api) | 0.1.0-dev.7 | 0 | Low-dependency memory mechanism contracts shared by allocators, governors, and… |
+| 2026-12-18 00:05:59 | [qatar-al-raqm-al-shakhsi](https://crates.io/crates/qatar-al-raqm-al-shakhsi) | 0.1.1 | 0 | Validate the Qatar ID Number (QID) of Qatar: format, embedded date and check di… |
+| 2026-12-18 00:07:04 | [warpsync-server](https://crates.io/crates/warpsync-server) | 0.3.2 | 0 | WarpSync sync server: streams committed Postgres changes to SQLite clients over… |
+| 2026-12-18 00:13:49 | [nxrt-loader](https://crates.io/crates/nxrt-loader) | 0.1.0-dev.7 | 0 | ONNX protobuf loader for the ORT 2.0 runtime: model parsing, weight mmap, and s… |
+| 2026-12-18 00:14:13 | [sakartvelo-piradi-nomeri](https://crates.io/crates/sakartvelo-piradi-nomeri) | 0.1.1 | 0 | Validate the Personal Number of Georgia: format, embedded date and check digit… |
 
 ## Data source
 
