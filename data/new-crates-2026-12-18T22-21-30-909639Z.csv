@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T21:23:04.882515Z,sunstone,0.0.0,0,0,https://github.com/yaspar-org/sunstone,"Placeholder, real release coming"
+2026-12-18T21:23:35.109773Z,ipasir-spec,0.0.0,0,0,https://github.com/yaspar-org/sunstone,"Placeholder, real release coming"
+2026-12-18T21:24:08.884549Z,nsh-icons-icon-park-twotone,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconPark Two Tone for NSH: publisher SVG documents and static poses
+2026-12-18T21:24:44.105451Z,smitebrain-api,1.0.0,0,0,https://github.com/Dat-Boi-Joe/smitebrain-api-rust,Unofficial async Rust client for the SmiteBrain API (SMITE 2 catalogue and ranked Conquest stats)
+2026-12-18T21:25:32.620396Z,reforge-dh-md5sums,0.1.0,0,0,,"Preview which staged Debian files dh_md5sums selects and in what order, accounting for conffiles and exclusions."
+2026-12-18T21:26:56.449689Z,kaien-dokploy-migrator,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Migration tool for moving Dokploy applications to Kaien
+2026-12-18T21:30:08.252824Z,ace-bacnet-client,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet async client: TSM, segmentation, discovery, and service APIs"
+2026-12-18T21:32:03.554249Z,ironrdp-directstream,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Sans-I/O DirectStream (AVD) orchestration codecs, certificate pinning, client session state machine, and DsGfx dynamic channel client"
+2026-12-18T21:32:04.077481Z,ironrdp-mmr,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Azure Virtual Desktop multimedia redirection (MMR) dynamic channel client
+2026-12-18T21:32:04.266376Z,ironrdp-rdpaudio,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Audio endpoint redirection dynamic channel clients (RDPAUDIO_DEVICE_ENUMERATOR, RDPAUDIO_OUTPUT_DATA, RDPAUDIO_INPUT_DATA)"
+2026-12-18T21:32:04.446961Z,ironrdp-rdpev,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Video redirection dynamic channel client as described in MS-RDPEV
+2026-12-18T21:32:04.818812Z,ironrdp-rdpexps,0.1.0,0,0,https://github.com/Devolutions/IronRDP,XPS print virtual channel extension (MS-RDPEXPS) dynamic channel clients and PDU codecs
+2026-12-18T21:34:08.268107Z,nsh-icons-iconito,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Free Food Icons for NSH: publisher SVG documents and static poses
+2026-12-18T21:36:24.215797Z,mulciber-reload,0.1.0,0,0,https://github.com/fairhill1/mulciber,Development hot reload for Mulciber WGSL shaders and material textures
+2026-12-18T21:37:09.686936Z,reforge-dh-gencontrol,0.1.0,0,0,,Preview Debian dh_gencontrol field overrides for binary and automatic debug symbol packages.
+2026-12-18T21:37:24.141929Z,ironrdp-rdptwain,0.1.0,0,0,https://github.com/Devolutions/IronRDP,TWAIN scanner redirection dynamic channel client and PDU codecs
+2026-12-18T21:40:29.947386Z,ace-bacnet-server,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,BACnet server: APDU dispatch and service handlers
+2026-12-18T21:40:39.597017Z,ironmanager-client,0.1.0,0,0,https://github.com/nervosys/Rodeo,"IronManager as a process: runs the `ironmanager` binary and reads its board and event contracts, for Rodeo's CLI, TUI and desktop, Frontier and Interlinked."
+2026-12-18T21:40:47.85235Z,rodeo-telemetry,0.1.0,0,0,https://github.com/nervosys/Rodeo,"What Rodeo, Frontier, Interlinked, IronTerminal and IronWebBrowser add to IronTelemetry: a transport over their own TLS policy, and the one rule for a collector named in the environment."
+2026-12-18T21:40:58.029474Z,rampsend,0.1.0,0,0,https://github.com/rampsend/rampsend,Official Rust client for the Rampsend email API
+2026-12-18T21:43:07.400396Z,atuin-desktop-capture,18.29.0,0,0,https://github.com/atuinsh/atuin,Captures desktop context through accessibility APIs
+2026-12-18T21:44:08.856246Z,nsh-icons-iconoir,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Iconoir for NSH: publisher SVG documents and static poses
+2026-12-18T21:47:02.404482Z,pdf-compose,0.1.0,0,0,https://github.com/maartensson/pdf-compose,A lightweight HTTP router for Hyper
+2026-12-18T21:48:18.478137Z,ironrdp-rdptwain-native,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Local TWAIN data source manager backends for the IronRDP TWAIN redirection client
+2026-12-18T21:49:01.024054Z,reforge-dh-installinit,0.1.0,0,0,,"Preview Debian dh_installinit maintainer script templates, helper dependencies and option conflicts for a SysV service."
+2026-12-18T21:50:12.610539Z,bayleaf-core,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Core spans, diagnostics, exit codes, CLI configuration, and log formatting for bayleaf."
+2026-12-18T21:50:19.862067Z,bayleaf-syntax,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Config-aware lexer, AST, and Dafny 4.11.0 parser for bayleaf."
+2026-12-18T21:50:33.354531Z,bayleaf-resolve,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Name resolution, module exports/refinement, and type checking for bayleaf."
+2026-12-18T21:50:42.757271Z,bayleaf-rewrite,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Post-resolution AST/HIR rewriters (ForallStmt, induction, triggers, match compilation) for bayleaf."
+2026-12-18T21:50:48.828533Z,ace-bacnet-endpoint,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,BACnet endpoint that owns one transport and runs client and server roles through it
+2026-12-18T21:50:51.363172Z,bayleaf-boogie,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Boogie 3.5.5 AST, DafnyPrelude.bpl, and Dafny-to-Boogie lowering for bayleaf."
+2026-12-18T21:52:19.02093Z,interlinked-voice-onnx,1.61.0,0,0,https://github.com/nervosys/Rodeo,"Model registry + cache/download for in-process (ONNX) voice — Parakeet ASR, Kokoro TTS. The ort-based inference engine builds on top."
+2026-12-18T21:52:49.40902Z,rodeo-core,0.3.0,0,0,https://github.com/nervosys/Rodeo,"Shared core for the Rodeo TUI and GUI: one implementation of providers, tools, sessions, and the agent loop behind two interfaces."
+2026-12-18T21:53:09.740091Z,motorsport-track-atlas,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Offline racing-circuit metadata and GPS track matching generated from track-atlas
+2026-12-18T21:53:11.667661Z,motorsport-telemetry-core,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Shared zero-copy model for motorsport telemetry parsers
+2026-12-18T21:53:13.577971Z,aim-telemetry,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Streaming AiM Sports aimd telemetry reader for MP4 recordings
+2026-12-18T21:53:13.831843Z,cosworth-telemetry,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Standalone Rust parser for Pi/Cosworth PDS telemetry
+2026-12-18T21:53:14.052348Z,racelogic-telemetry,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Standalone mmap-backed Rust parser for Racelogic VBOX VBO telemetry
+2026-12-18T21:53:43.875931Z,aetelier-entrepot,0.1.3,0,0,https://github.com/aetelierxyz/aetelier-sdk,"Object-store transport for aetelier collectors: signed S3 access, listing, retrieval, and archive codecs"
+2026-12-18T21:53:48.917947Z,adb-pairqr,1.0.0,0,0,https://github.com/AquilaIrreale/adb-pairqr,"Pair Android devices for Wireless Debugging by QR code, as Android Studio does"
+2026-12-18T21:54:09.863809Z,nsh-icons-iconoven,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconOven for NSH: publisher SVG documents and static poses
+2026-12-18T21:57:40.279169Z,ironrdp-rdsext,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Named pipe, UI Automation notify, monitor configuration, ShellExecute redirection, and RemoteApp auxiliary redirection dynamic channel clients"
+2026-12-18T21:58:31.836812Z,cargo-noalloc,0.0.1,0,0,https://github.com/gmcabrita/cargo-noalloc,Checks that the code reachable from marked functions cannot allocate on the heap
+2026-12-18T22:00:46.463329Z,bayleaf-vc,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Boogie 3.5.5 VCGen, DSA, uses-pruning, VCExpr polymorphic erasure, and SMT-LIB2 emission."
+2026-12-18T22:01:06.090269Z,ace-bacnet-ops,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"UI-free BACnet operations core shared by the bacnet CLI, its TUI and its MCP server"
+2026-12-18T22:01:26.646263Z,reforge-dh-builddeb,0.1.0,0,0,,"Preview Debian dh_builddeb command arguments, debug package warnings and installer archive renames."
+2026-12-18T22:04:08.856662Z,nsh-icons-icons8,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Windows 10 Icons for NSH: publisher SVG documents and static poses
+2026-12-18T22:04:36.839654Z,rootpass,0.0.2,0,0,https://github.com/rootcard/rootpass,End-to-end encrypted password manager unlocked with a rootcard identity (core library)
+2026-12-18T22:05:38.090912Z,musepack-encoder,0.2.0,0,0,https://github.com/whepper/musepack-rs,Safe-Rust Musepack SV8 encoder matching the frozen scalar reference corpus
+2026-12-18T22:05:43.236658Z,musepack-tools,0.2.0,0,0,https://github.com/whepper/musepack-rs,Rust Musepack SV8 container tools (mpccut-equivalent stream surgery)
+2026-12-18T22:06:45.024174Z,motec-telemetry,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Standalone Rust parser for MoTeC LD telemetry
+2026-12-18T22:08:36.274386Z,ironrdp-rdsext-native,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Native backends for the IronRDP named pipe, monitor configuration, ShellExecute redirection, and RemoteApp auxiliary redirection channels"
+2026-12-18T22:08:38.142063Z,tacit-core,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Core domain model, identifiers, frontiers, events, configuration and error types shared by the Tacit sync engine"
+2026-12-18T22:08:48.315366Z,bcs-types,0.0.0,0,0,,"The types every BCS format shares: SHA-256 digests, blob references, times and format versions. This version reserves the name; the crate is not yet usable"
+2026-12-18T22:08:52.791713Z,barn-core,0.0.0,0,0,,"The formats of Barn, the BAML package registry. This version reserves the name; the crate is not yet usable"
+2026-12-18T22:09:08.952168Z,rootpass-server,0.0.1,0,0,https://github.com/rootcard/rootpass,Placeholder for the rootpass sync server (rootpassd). Not usable yet.
+2026-12-18T22:09:11.095373Z,rootpassd,0.0.1,0,0,https://github.com/rootcard/rootpass,Placeholder for the rootpass sync server (rootpassd). Not usable yet.
+2026-12-18T22:09:29.073122Z,llm-discovery-agent-core,0.1.0,0,0,https://github.com/hassounah/llm-discovery,"A typed agent loop for self-hosted LLMs found by llm-discovery: tools, skills, approvals, budgets, context fitting and durable sessions (core crate; depend on `llm-discovery-agent` unless writing an…"
+2026-12-18T22:09:44.333904Z,llm-discovery-agent,0.1.0,0,0,https://github.com/hassounah/llm-discovery,"A typed agent loop for self-hosted LLMs found by llm-discovery: tools, skills, approvals, budgets, context fitting and durable sessions"
+2026-12-18T22:11:03.518998Z,bayleaf-smt,0.1.0,0,0,https://github.com/ontospace/bayleaf,"External Z3 pipe orchestration, warm worker pool, LPT scheduling, and SHA-256 unsat cache."
+2026-12-18T22:11:09.021751Z,sleepy-mcp,0.3.1,0,0,https://github.com/jhammond045/sleepy-mcp,"A tiny stdio MCP proxy that keeps servers asleep until an agent needs them: listings come from a cache, the real server starts on the first request that needs it."
+2026-12-18T22:11:22.138011Z,ace-bacnet-tool,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"The bacnet tool's own layer over bacnet-ops: write safety, command classes and the BBMD survey"
+2026-12-18T22:12:30.253466Z,tacit-crdt,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Loro-based CRDT document model for Tacit: meta-document, per-block documents, frontiers, diffs and snapshots"
+2026-12-18T22:13:38.142235Z,tacit-store,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"SQLite persistence for the Tacit sync engine: DAOs, WAL, atomic snapshot install, optional SQLCipher at-rest encryption"
+2026-12-18T22:14:08.619284Z,nsh-icons-ion,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Ionicons for NSH: publisher SVG documents and static poses
+2026-12-18T22:14:19.321781Z,reforge-dh-script-subst,0.1.0,0,0,,Preview Debian maintainer script token substitution and debhelper snippet ordering from supplied bytes.
+2026-12-18T22:15:04.379262Z,meshoptimizer-nv-sys,0.1.0+2c1831f8f028f0319bb611658e59bcf6bd31ee90,0,0,https://github.com/pavlov-net/orr_deps,"Raw Rust bindings to the edge collapse record of NVIDIA's meshoptimizer fork, built from source."
+2026-12-18T22:15:25.126549Z,tacit-crypto,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Device identity, Ed25519 signatures, hybrid post-quantum Noise handshakes (ML-KEM-768) and session keys for Tacit"
+2026-12-18T22:15:48.13018Z,tacit-transport,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Transport abstraction for Tacit: SyncTransport trait, control messages, frame codec, transport events and path hints"
+2026-12-18T22:17:38.056789Z,voxelvis,0.1.0,0,0,https://github.com/Lordikak/voxelvis,Conservative exterior visibility solver for 3D voxel grids with incremental updates
+2026-12-18T22:17:44.244109Z,throng-powerline,0.5.20,0,0,https://github.com/Mattbusel/throng,"Experimental: household electrical wiring as a communications fabric for distributed throngs. HomePlug AV discovery (open-plc-utils), enrolled nodes over Noise links pinned to the wired interface, di…"
+2026-12-18T22:18:08.787453Z,ironrdp-teamsredir,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Microsoft Teams media optimization dynamic channel clients for Azure Virtual Desktop and Windows 365
+2026-12-18T22:20:47.388225Z,bayleaf-codegen,0.1.0,0,0,https://github.com/ontospace/bayleaf,"Target-neutral DAST lowering and multi-target code generation (rs, js, py, go, cs, java) for bayleaf."
