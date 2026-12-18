@@ -1,0 +1,72 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T19:22:40.97204Z,wxasr-tiny,0.1.0,0,0,https://github.com/brynnjustherenow/wxasr,微信输入法离线 ASR（.xnet 模型）纯 Rust 推理库；wxasr 的 tiny 后端
+2026-12-18T19:25:05.493001Z,cypherhash,0.1.0,0,0,https://github.com/cyphernet-labs/cypherhash,"High-performance, human-auditable pure-Rust cryptographic hash functions"
+2026-12-18T19:25:21.003542Z,maui_platform_android,0.9.1,0,0,https://github.com/maui-rs/maui,Android native window integration for MAUI
+2026-12-18T19:25:42.631013Z,wxasr-provider,0.1.0,0,0,https://github.com/brynnjustherenow/wxasr,wxasr 的跨平台音频采集提供者：麦克风与桌面回环，统一产出 16kHz 单声道 i16 PCM
+2026-12-18T19:25:57.20438Z,ace-bacnet-bip-codec,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,Portable no-std BACnet/IP and BACnet/IPv6 (Annexes J and U) BVLL codec
+2026-12-18T19:25:58.07796Z,ace-bacnet-mstp-codec,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,Portable no-std BACnet MS/TP frame codec
+2026-12-18T19:25:58.759223Z,ace-bacnet-npdu,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"The no-std BACnet network-layer vocabulary (Clause 6): a borrowed NPDU view and encoder, network message types, reject reasons, network priority and NPDU limits"
+2026-12-18T19:25:59.464445Z,ace-bacnet-time,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"The no-std monotonic Instant and Duration, in nanoseconds, that the portable BACnet cores share"
+2026-12-18T19:26:01.559246Z,ace-bacnet-bip-core,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"Portable no-std BACnet/IP behaviour (Annex J): a sans-IO node engine, BBMD tables and broadcast forwarding"
+2026-12-18T19:29:36.201716Z,bharat,0.1.0,0,0,https://github.com/nishujangra/bharat,"Zero-dependency, no_std validation for Indian identifiers (PAN, IFSC)"
+2026-12-18T19:30:06.069618Z,granule-mp3,0.1.0,0,0,https://github.com/djschilling/granule-mp3,"Streaming MP3 encoder for speech and music in safe Rust, with a WAV and PCM command-line tool"
+2026-12-18T19:30:15.713616Z,fire-crab-auth,0.3.0,0,0,https://github.com/mariuz/fire-crab,"Authentication: the conversion of Firebird's src/auth/SecureRemotePassword (SRP-6a, both plugin variants) with the from-scratch SHA-1/SHA-256/bignum primitives, differentially tested against the engi…"
+2026-12-18T19:31:07.602475Z,gguf-asr,0.1.0,0,0,https://github.com/brynnjustherenow/wxasr,"Standalone GGUF speech-to-text inference stack inspired by Hex, reimplemented and extended (engine thread, streaming, diarization, offline fallback)"
+2026-12-18T19:35:19.624633Z,maui_platform_ohos,0.9.1,0,0,https://github.com/maui-rs/maui,OpenHarmony native window integration for MAUI
+2026-12-18T19:35:33.132712Z,spork-run,0.1.0,0,0,https://github.com/spork-run/spork-rust,"Async Rust SDK (rustls, forbid(unsafe_code)) for HTML to PDF, website screenshots, URL to Markdown/JSON, background removal, image transforms, Whisper transcription, and FLUX.2."
+2026-12-18T19:36:21.372538Z,ace-bacnet-mstp-core,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,Portable allocation-bounded BACnet MS/TP master core
+2026-12-18T19:37:30.052823Z,reforge-dh-changelog,0.1.0,0,0,,Predict which upstream changelog Debian dh_installchangelogs selects from staged documentation and source files.
+2026-12-18T19:38:37.203182Z,hodei-iam,0.1.0,0,0,https://github.com/Rubentxu/hodei-authz,"Reusable IAM administration for Hodei: identities, issuer-subject links, groups, memberships and assignments that change real authorization decisions"
+2026-12-18T19:39:59.712045Z,fire-crab-blb,0.3.0,0,0,https://github.com/mariuz/fire-crab,"Blob storage: the conversion of Firebird's src/jrd/blb.cpp on-disk addressing (blh, blob pages, three levels), differentially tested in both directions against the live engine"
+2026-12-18T19:41:22.155248Z,barn,0.0.0,0,0,,"Barn, the BAML package registry. This version reserves the name; the crate is not yet usable"
+2026-12-18T19:41:41.401964Z,wxasr-async,0.1.0,0,0,https://github.com/brynnjustherenow/wxasr,流式 ASR 统一异步层：专用识别线程 + tokio mpsc 事件桥；wxasr-tiny 为首个后端（上下文轮换定稿、中间结果节流）
+2026-12-18T19:45:01.23782Z,verysimpleeditor,0.1.0,0,0,https://github.com/aunixlarper/verysimpleeditor,A minimal terminal text editor inspired by refiloader's built-in editor
+2026-12-18T19:45:19.917587Z,maui_platform_web,0.9.1,0,0,https://github.com/maui-rs/maui,The web platform backend for MAUI
+2026-12-18T19:46:42.633695Z,ace-bacnet-types,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet protocol types, enums, and primitives per ASHRAE 135-2020"
+2026-12-18T19:48:51.325594Z,nsh-icons-griddy-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Griddy Icons for NSH: publisher SVG documents and static poses
+2026-12-18T19:48:54.438608Z,nsh-icons-gridicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Gridicons for NSH: publisher SVG documents and static poses
+2026-12-18T19:48:57.284485Z,nsh-icons-grommet-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Grommet Icons for NSH: publisher SVG documents and static poses
+2026-12-18T19:48:59.778904Z,nsh-icons-guidance,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Guidance for NSH: publisher SVG documents and static poses
+2026-12-18T19:49:03.034728Z,nsh-icons-healthicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Health Icons for NSH: publisher SVG documents and static poses
+2026-12-18T19:49:48.10103Z,dlr,0.1.0,0,0,,"A command-line downloader, simpler than curl, written in 100% Rust"
+2026-12-18T19:49:53.071552Z,reforge-dh-doc-main,0.1.0,0,0,,"Predict Debian debhelper documentation and example directories, including main-package overrides and conflict warnings."
+2026-12-18T19:52:49.348534Z,wxasr,0.1.0,0,0,https://github.com/brynnjustherenow/wxasr,"Offline speech recognition for Rust: streaming ASR over GGUF models (Whisper, Qwen3-ASR, Parakeet) on Vulkan/Metal, with VAD, speaker diarization and the WeChat IME .xnet backend"
+2026-12-18T19:54:08.518962Z,nsh-icons-heroicons-outline,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Heroicons Outline for NSH: publisher SVG documents and static poses
+2026-12-18T19:55:31.122274Z,maui_platform,0.9.1,0,0,https://github.com/maui-rs/maui,Selects the MAUI platform backend for the current target
+2026-12-18T19:56:39.725636Z,saola-ui,0.1.0,0,0,https://github.com/saolabs/saola-ui,"Cross-platform UI component library for Saola (Web SSR+SPA, SwiftUI, Jetpack Compose, GTK 4 / WinUI 3)"
+2026-12-18T19:56:43.672906Z,laravel-momo,0.1.0,0,0,https://github.com/outafrica/laravel-momo,"The fields a mobile money payment needs, and checks for them, for Laravel Rust, with the same answers as Laravel PHP and Go"
+2026-12-18T19:57:03.264736Z,ace-bacnet-encoding,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet ASN.1/BER encoding, APDU and NPDU codecs per ASHRAE 135-2020"
+2026-12-18T19:58:20.593358Z,rpx,1.0.0,0,0,https://github.com/es11225599/rpx,"Run Rust MCP servers from crates.io or a git repository, like npx/bunx for MCP"
+2026-12-18T19:59:32.219417Z,fire-crab-exe,0.3.0,0,0,https://github.com/mariuz/fire-crab,"BLR request execution: the conversion of Firebird's src/jrd/exe.cpp looper and src/jrd/recsrc/ record sources, differentially tested against the engine executing the same stored BLR"
+2026-12-18T20:01:15.658796Z,reforge-dh-maintscript,0.1.0,0,0,,Check Debian maintscript rm_conffile and mv_conffile arguments for debhelper warnings and errors across compat levels 10 to 13.
+2026-12-18T20:02:21.077791Z,lns-fleet-contract,0.138.0,0,0,https://github.com/lensapp/lens-sandbox,The text of the LNS Fleet API contract: its OpenAPI document and its conformance cases with their schemas
+2026-12-18T20:04:08.097418Z,nsh-icons-heroicons-solid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Heroicons Solid for NSH: publisher SVG documents and static poses
+2026-12-18T20:05:13.948262Z,maui_protocol,0.9.1,0,0,https://github.com/maui-rs/maui,Borrowed UI command batches for MAUI
+2026-12-18T20:05:34.519524Z,sqlmetric,0.0.1,0,0,,"SQLMetric: semantic layer and metric SQL engine for warehouses, BI tools, and agents. Under development."
+2026-12-18T20:05:37.239659Z,sqlmetric-cli,0.0.1,0,0,,"Command-line interface and server for SQLMetric, a semantic layer and metric SQL engine. Under development."
+2026-12-18T20:05:52.840803Z,ironrdp-keyboard-layout,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Windows keyboard layouts for RDP servers that turn client scancodes into keys and text
+2026-12-18T20:05:53.417356Z,ironrdp-rdpsec,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Standard RDP Security (PROTOCOL_RDP) crypto engine: key schedule, MAC, RC4 stream"
+2026-12-18T20:05:53.869248Z,ironrdp-srtp,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Sans-I/O SRTP and SRTCP packet protection (RFC 3711, with the AES-GCM profiles of RFC 7714) for IronRDP media transports"
+2026-12-18T20:05:55.087256Z,ironrdp-rdpnano,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Sans-I/O codecs and connection state machine for the Remote Desktop Nano transport stack
+2026-12-18T20:05:55.964559Z,ironrdp-rdpnano-tokio,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Tokio UDP driver for the Remote Desktop Nano transport stack
+2026-12-18T20:07:24.605763Z,ace-bacnet-objects,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet object model: traits, database, and standard object types"
+2026-12-18T20:09:13.386794Z,fire-crab-opt,0.3.0,0,0,https://github.com/mariuz/fire-crab,"The optimizer's access-path selection: the conversion of Firebird's src/jrd/optimizer/, differentially tested against the engine's own PLAN output"
+2026-12-18T20:12:56.224039Z,kaien-config,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Configuration and workload formats for Kaien
+2026-12-18T20:12:57.510583Z,kaien-proxy,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,HTTP reverse proxy and routing for Kaien
+2026-12-18T20:12:58.749217Z,kaien-ui,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Embedded web dashboard for the Kaien deployment controller
+2026-12-18T20:13:01.983897Z,kaien-state,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Persistent state for the Kaien deployment controller
+2026-12-18T20:13:04.300859Z,kaien-agent,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Fleet host agent for Kaien deployments
+2026-12-18T20:13:40.810345Z,reforge-dh-missing,0.1.0,0,0,,Find staged Debian files missing from debhelper installation logs and identify related files with the same basename.
+2026-12-18T20:14:01.694817Z,vcm-rs,0.1.0,0,0,https://github.com/nz366/vcm-rs,"Chromium-based media player library, ported to unsafe Rust from vcm (Chromium //media shaped)"
+2026-12-18T20:14:09.467741Z,nsh-icons-hugeicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Huge Icons for NSH: publisher SVG documents and static poses
+2026-12-18T20:15:20.677918Z,maui_bridge,0.9.1,0,0,https://github.com/maui-rs/maui,Translate external UI updates into MAUI views
+2026-12-18T20:15:21.86024Z,lcb-schemas,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,Offline application schema exports for LibChatBackups
+2026-12-18T20:15:28.299673Z,lcb-storage,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,"Private storage, ZIP and SQLite for LibChatBackups"
+2026-12-18T20:15:35.663394Z,lcb-core,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,"Offline document, edit, conversion and codec interfaces"
+2026-12-18T20:15:43.808967Z,lcb-codec-chatgpt,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,chatgpt personal export reader for LibChatBackups
+2026-12-18T20:15:49.684921Z,lcb-codec-cherry-studio,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,cherry-studio backup codec for LibChatBackups
+2026-12-18T20:16:47.840099Z,kaien-agent-client,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Client for Kaien fleet agents
+2026-12-18T20:17:50.397146Z,ace-bacnet-router-core,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"Portable no-std BACnet router (Clause 6): a sans-IO routing engine over a borrowed NPDU view and writer, network-layer messages, a routing table and route discovery, with B/IP and MS/TP port glue"
+2026-12-18T20:17:51.41873Z,ace-bacnet-sc-codec,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,Portable no-std BACnet/SC (Annex AB) BVLC message codec
+2026-12-18T20:18:38.061581Z,systemone-mcp,0.1.1,0,0,https://github.com/es11225599/systemone-mcp,"stdio MCP server for any System One backend (Ollama nimble/tev/clef, TypeSafe jev, Kev, Laya)."
+2026-12-18T20:18:52.682799Z,fcstat,0.3.0,0,0,https://github.com/mariuz/fire-crab,gstat-like database file inspector built on fire-crab-ods
