@@ -8,94 +8,82 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 03:20 UTC
+## Latest list — 2026-12-18 04:20 UTC
 
-New crates published between 2026-12-18 02:18 UTC and 2026-12-18 03:20 UTC.
+New crates published between 2026-12-18 03:20 UTC and 2026-12-18 04:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-18T03-20-48-1583Z.csv)
+[Full CSV](data/new-crates-2026-12-18T04-20-13-899574Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-18 02:21:16 | [lmod](https://crates.io/crates/lmod) | 0.1.0 | 0 | Core `.lmod` module format and loader data structures. |
-| 2026-12-18 02:21:16 | [rsp-client](https://crates.io/crates/rsp-client) | 0.1.0 | 0 | Hermetic GDB RSP client used by Tyu tests. |
-| 2026-12-18 02:21:16 | [tyu-frontend](https://crates.io/crates/tyu-frontend) | 0.1.0 | 0 | Lexer, parser, spans, and token handling for Tyu source files. |
-| 2026-12-18 02:21:17 | [diag-core](https://crates.io/crates/diag-core) | 0.1.0 | 0 | Diagnostic record schema and decoder helpers. |
-| 2026-12-18 02:21:17 | [lang-symtab-gen](https://crates.io/crates/lang-symtab-gen) | 0.1.0 | 0 | Generate Tyu firmware runtime symbol tables from runtime objects. |
-| 2026-12-18 02:21:45 | [fused-cli](https://crates.io/crates/fused-cli) | 0.0.1 | 0 | Project creation, development, and build commands for Fused. |
-| 2026-12-18 02:21:46 | [fused-devtools](https://crates.io/crates/fused-devtools) | 0.0.1 | 0 | Runtime inspection and debugging tools for Fused applications. |
-| 2026-12-18 02:21:46 | [fused-lsp](https://crates.io/crates/fused-lsp) | 0.0.1 | 0 | Language server for .fused components. |
-| 2026-12-18 02:21:47 | [fused-macros](https://crates.io/crates/fused-macros) | 0.0.1 | 0 | Procedural macros for compiling Fused components. |
-| 2026-12-18 02:23:41 | [rnkit-input](https://crates.io/crates/rnkit-input) | 0.1.0 | 0 | Text fields, switches, sliders and pickers for Rust Native Kit |
-| 2026-12-18 02:24:04 | [nxrt-metadata](https://crates.io/crates/nxrt-metadata) | 0.1.0-dev.7 | 0 | Metadata parsing and validation for generative ONNX models |
-| 2026-12-18 02:25:08 | [tensorun-link](https://crates.io/crates/tensorun-link) | 0.1.0 | 0 | The link between the hub and its agents: topics, quality of service and retaine… |
-| 2026-12-18 02:26:23 | [tensorun-engine](https://crates.io/crates/tensorun-engine) | 0.1.0 | 0 | Tensorun inference engines: one request type, streamed text, usage and cancella… |
-| 2026-12-18 02:27:53 | [thruput-interface-discovery-if](https://crates.io/crates/thruput-interface-discovery-if) | 0.1.85-rc.2 | 0 | InterfaceDiscovery interface-detection standard interface for Thruput smart con… |
-| 2026-12-18 02:27:59 | [thruput-token-metadata-if](https://crates.io/crates/thruput-token-metadata-if) | 0.1.85-rc.2 | 0 | Token metadata (name, symbol, decimals) standard interface for Thruput smart co… |
-| 2026-12-18 02:28:04 | [thruput-token-if](https://crates.io/crates/thruput-token-if) | 0.1.85-rc.2 | 0 | Token standard interface for Thruput smart contracts |
-| 2026-12-18 02:28:09 | [thruput-token-controls-if](https://crates.io/crates/thruput-token-controls-if) | 0.1.85-rc.2 | 0 | Optional issuer controls and holder burns for Thruput Token tokens |
-| 2026-12-18 02:28:15 | [thruput-token-pausable-if](https://crates.io/crates/thruput-token-pausable-if) | 0.1.85-rc.2 | 0 | Token pausable-extension standard interface for Thruput smart contracts |
-| 2026-12-18 02:30:15 | [fused-reactive](https://crates.io/crates/fused-reactive) | 0.0.1 | 0 | Signals, derived values, subscriptions, and reactive lifetimes. |
-| 2026-12-18 02:31:57 | [lxz](https://crates.io/crates/lxz) | 0.1.0 | 0 | Pure Rust xz and LZMA reader for znippy-zoomies: LZMA2 in the xz container, and… |
-| 2026-12-18 02:33:42 | [rnkit-live-protocol](https://crates.io/crates/rnkit-live-protocol) | 0.1.0 | 0 | Messages that carry saved edits to a running Rust Native Kit app |
-| 2026-12-18 02:33:47 | [nxrt-symphonia-mkv](https://crates.io/crates/nxrt-symphonia-mkv) | 0.1.0-dev.7 | 0 | Maintained Symphonia Matroska reader with explicit bounded Opus presentation |
-| 2026-12-18 02:35:25 | [thruput-token-permit-if](https://crates.io/crates/thruput-token-permit-if) | 0.1.85-rc.2 | 0 | Wallet-authorized bounded transfers and signed allowances for Thruput Token tok… |
-| 2026-12-18 02:35:37 | [licanius-engine](https://crates.io/crates/licanius-engine) | 0.12.1 | 0 | Shared validation semantics and diagnostics for Licanius |
-| 2026-12-18 02:35:49 | [licanius-pyo3](https://crates.io/crates/licanius-pyo3) | 0.12.1 | 0 | Shared PyO3 declaration and result binding for Licanius |
-| 2026-12-18 02:36:36 | [mogit-core](https://crates.io/crates/mogit-core) | 0.1.0 | 0 | Core multi-repository Git engine, configuration, and dual-track merge orchestra… |
-| 2026-12-18 02:36:50 | [mogit-tui](https://crates.io/crates/mogit-tui) | 0.1.0 | 0 | Main-screen two-zone terminal UI and interactive prompts for mogit |
-| 2026-12-18 02:37:03 | [mogit-cli](https://crates.io/crates/mogit-cli) | 0.1.0 | 0 | CLI argument parsing, JSON envelope v1 protocol, and command dispatch for mogit |
-| 2026-12-18 02:37:15 | [mogit](https://crates.io/crates/mogit) | 0.1.0 | 0 | Multi-repository Git CLI for interactive terminal workflows and non-interactive… |
-| 2026-12-18 02:37:36 | [tensorun-serve](https://crates.io/crates/tensorun-serve) | 0.1.0 | 0 | Serves models over an OpenAI-style /v1 API (chat, completions, models; SSE stre… |
-| 2026-12-18 02:37:42 | [kovan-notes](https://crates.io/crates/kovan-notes) | 0.0.1 | 0 | KOVAN-NOTES: the notes and library layer of the kovan family: a kovan library o… |
-| 2026-12-18 02:40:06 | [fused-renderer](https://crates.io/crates/fused-renderer) | 0.0.1 | 0 | Drawing commands, text rendering, clipping, and GPU backends. |
-| 2026-12-18 02:40:10 | [reforge-dpkg-alternatives](https://crates.io/crates/reforge-dpkg-alternatives) | 0.1.0 | 0 | Read Debian update-alternatives records offline and find the preferred provider… |
-| 2026-12-18 02:40:20 | [kovan-review](https://crates.io/crates/kovan-review) | 0.0.1 | 0 | KOVAN-REVIEW: the code review and analysis layer of the kovan family: signed re… |
-| 2026-12-18 02:43:09 | [bpath-simd](https://crates.io/crates/bpath-simd) | 0.1.0 | 0 | Adaptive runtime SIMD auto-detecting variant of bpath (AVX-512 -> AVX2 -> SSE2/… |
-| 2026-12-18 02:43:42 | [rnkit-live](https://crates.io/crates/rnkit-live) | 0.1.0 | 0 | Applies saved edits to a running Rust Native Kit app |
-| 2026-12-18 02:43:47 | [nxrt-symphonia-isomp4](https://crates.io/crates/nxrt-symphonia-isomp4) | 0.1.0-dev.7 | 0 | Maintained Symphonia ISO MP4 reader with bounded sample-exact Opus presentation |
-| 2026-12-18 02:45:24 | [thruput-nft-if](https://crates.io/crates/thruput-nft-if) | 0.1.85-rc.2 | 0 | Nft non-fungible token standard interface for Thruput smart contracts |
-| 2026-12-18 02:49:00 | [clawseed-api](https://crates.io/crates/clawseed-api) | 0.7.6 | 0 | Core traits and shared types for ClawSeed |
-| 2026-12-18 02:49:17 | [tensorun-infer](https://crates.io/crates/tensorun-infer) | 0.1.0 | 0 | Tensorun inference as a product of its own: pull GGUF models, serve them over a… |
-| 2026-12-18 02:49:24 | [clawseed-config](https://crates.io/crates/clawseed-config) | 0.7.6 | 0 | Configuration loading and management for ClawSeed |
-| 2026-12-18 02:49:45 | [clawseed-providers](https://crates.io/crates/clawseed-providers) | 0.7.6 | 0 | LLM provider implementations for ClawSeed |
-| 2026-12-18 02:50:06 | [fused-style](https://crates.io/crates/fused-style) | 0.0.1 | 0 | CSS parsing, scoped selectors, cascade, and computed styles. |
-| 2026-12-18 02:50:17 | [clawseed-memory](https://crates.io/crates/clawseed-memory) | 0.7.6 | 0 | Memory storage and retrieval for ClawSeed |
-| 2026-12-18 02:50:37 | [clawseed-tools](https://crates.io/crates/clawseed-tools) | 0.7.6 | 0 | Built-in tool implementations for ClawSeed |
-| 2026-12-18 02:52:02 | [reforge-dpkg-triggers](https://crates.io/crates/reforge-dpkg-triggers) | 0.1.0 | 0 | Parse and validate Debian DEBIAN/triggers files from bytes, preserving directiv… |
-| 2026-12-18 02:53:42 | [rnkit-navigation](https://crates.io/crates/rnkit-navigation) | 0.1.0 | 0 | Tabs, stacks, links and dialogs for Rust Native Kit |
-| 2026-12-18 02:53:47 | [nxrt-symphonia-ogg](https://crates.io/crates/nxrt-symphonia-ogg) | 0.1.0-dev.7 | 0 | Maintained Symphonia Ogg reader with exact Opus packet and initial granule cloc… |
-| 2026-12-18 02:54:56 | [yawn-assets](https://crates.io/crates/yawn-assets) | 0.3.0 | 0 | The asset type and the manifest of hashed file names shared by the Yawn runtime… |
-| 2026-12-18 02:54:58 | [yawn-taint](https://crates.io/crates/yawn-taint) | 0.3.0 | 0 | Lets one crate hold server and client code without cfg: rewrites the wasm build… |
-| 2026-12-18 02:55:26 | [thruput-token-test](https://crates.io/crates/thruput-token-test) | 0.68.0-rc.2 | 0 | Shared Token conformance test suite for Thruput contracts |
-| 2026-12-18 02:59:55 | [oxstyle](https://crates.io/crates/oxstyle) | 0.0.3 | 0 | CSS, SCSS, Sass, and Less linter with stylelint-compatible rules |
-| 2026-12-18 03:00:00 | [tensorun-connect](https://crates.io/crates/tensorun-connect) | 0.1.0 | 0 | Points AI harnesses (pi, Zed, ...) at a Tensorun endpoint: profiles as data, a… |
-| 2026-12-18 03:00:07 | [fused-router](https://crates.io/crates/fused-router) | 0.0.1 | 0 | Navigation, route matching, and reactive route state. |
-| 2026-12-18 03:00:27 | [clawseed-agent](https://crates.io/crates/clawseed-agent) | 0.7.6 | 0 | Agent loop, tool dispatch, cost control, and cron engine for ClawSeed |
-| 2026-12-18 03:03:43 | [rnkit-scheduler](https://crates.io/crates/rnkit-scheduler) | 0.1.0 | 0 | Orders and batches the UI updates of Rust Native Kit |
-| 2026-12-18 03:03:51 | [nxrt-preprocess](https://crates.io/crates/nxrt-preprocess) | 0.1.0-dev.7 | 0 | Native image and audio preprocessing for ONNX generative AI models |
-| 2026-12-18 03:03:58 | [reforge-dpkg-showformat](https://crates.io/crates/reforge-dpkg-showformat) | 0.1.0 | 0 | Parse dpkg-query --showformat templates and render Debian package inventory row… |
-| 2026-12-18 03:05:19 | [commkit-diag-sae-j1939](https://crates.io/crates/commkit-diag-sae-j1939) | 0.3.0 | 0 | SAE J1939 Classic CAN and CAN FD transport and diagnostics for commkit |
-| 2026-12-18 03:05:26 | [thruput-token-native-test](https://crates.io/crates/thruput-token-native-test) | 0.68.0-rc.2 | 0 | Native-execution harness for the Token conformance tests |
-| 2026-12-18 03:06:11 | [seatd-client](https://crates.io/crates/seatd-client) | 0.1.0 | 0 | A pure-Rust client for seatd's seat-management protocol: open a seat, take devi… |
-| 2026-12-18 03:06:34 | [android-text-input](https://crates.io/crates/android-text-input) | 0.1.0 | 0 | Soft-keyboard text input for self-rendered Android apps: the editor side of the… |
-| 2026-12-18 03:06:39 | [cargo-ship-cli](https://crates.io/crates/cargo-ship-cli) | 0.1.0 | 0 | Build, bundle, sign, and distribute Rust applications for every platform |
-| 2026-12-18 03:06:43 | [fontdf](https://crates.io/crates/fontdf) | 0.1.0 | 0 | Pure Rust MSDF/SDF/MTSDF font distance field generator |
-| 2026-12-18 03:10:06 | [fused-ui](https://crates.io/crates/fused-ui) | 0.0.1 | 0 | Reusable widgets built on the public Fused API. |
-| 2026-12-18 03:11:09 | [tensorun-rig](https://crates.io/crates/tensorun-rig) | 0.1.0 | 0 | Tensorun's device layer: read a GPU's sensors, set its power cap and fan, wake… |
-| 2026-12-18 03:11:58 | [clawseed-gateway](https://crates.io/crates/clawseed-gateway) | 0.7.6 | 0 | HTTP/WebSocket gateway for ClawSeed |
-| 2026-12-18 03:13:42 | [rnkit-runtime](https://crates.io/crates/rnkit-runtime) | 0.1.0 | 0 | Mounts Rust Native Kit screens and runs their updates |
-| 2026-12-18 03:13:48 | [nxrt-router](https://crates.io/crates/nxrt-router) | 0.1.0-dev.7 | 0 | Lightweight, session-aware router for nxrt inference clusters |
-| 2026-12-18 03:16:12 | [reforge-dpkg-split](https://crates.io/crates/reforge-dpkg-split) | 0.1.0 | 0 | Inspect Debian dpkg-split archive parts in memory and borrow each payload with… |
-| 2026-12-18 03:18:03 | [mlkem-native-sys](https://crates.io/crates/mlkem-native-sys) | 0.1.0 | 0 | Raw FFI bindings and native build integration for mlkem-native |
-| 2026-12-18 03:18:06 | [mlkem-native](https://crates.io/crates/mlkem-native) | 0.1.0 | 0 | no_std, alloc-free, deterministic Rust binding for mlkem-native, a secure, fast… |
-| 2026-12-18 03:18:34 | [tripline-core](https://crates.io/crates/tripline-core) | 0.1.0 | 0 | Lock keys shared by the tripline macros and cargo-tripline; depend on tripline… |
-| 2026-12-18 03:18:36 | [cargo-tripline](https://crates.io/crates/cargo-tripline) | 0.1.0 | 0 | Cargo subcommand for reviewing Rust Tripline locks |
-| 2026-12-18 03:18:37 | [tripline](https://crates.io/crates/tripline) | 0.1.0 | 0 | Compile-time fingerprints for Rust items and function signatures |
-| 2026-12-18 03:19:49 | [hc-aes](https://crates.io/crates/hc-aes) | 1.8.0 | 0 | AES-128, AES-192, and AES-256 block ciphers in safe Rust written for happy-crac… |
-| 2026-12-18 03:19:50 | [hc-args-derive](https://crates.io/crates/hc-args-derive) | 1.8.0 | 0 | Derive macros that build the static command table of hc-args from an enum, writ… |
-| 2026-12-18 03:19:51 | [hc-bigint](https://crates.io/crates/hc-bigint) | 1.8.0 | 0 | Arbitrary precision unsigned and signed integers with Montgomery modular expone… |
-| 2026-12-18 03:19:52 | [hc-error](https://crates.io/crates/hc-error) | 1.8.0 | 0 | Error type one pointer wide that holds a message or a source error under contex… |
-| 2026-12-18 03:19:52 | [hc-inflate](https://crates.io/crates/hc-inflate) | 1.8.0 | 0 | Decoder of raw DEFLATE and zlib streams with an output limit, without dependenc… |
+| 2026-12-18 03:21:51 | [tensorun-guard](https://crates.io/crates/tensorun-guard) | 0.1.0 | 0 | Tensorun's hardware guard as pure state machines: the thermal ladder, sensor an… |
+| 2026-12-18 03:23:42 | [rnkit-live-syntax](https://crates.io/crates/rnkit-live-syntax) | 0.1.0 | 0 | Finds the edits that Rust Native Kit can apply without a rebuild |
+| 2026-12-18 03:23:47 | [nxrt-comfyui-config](https://crates.io/crates/nxrt-comfyui-config) | 0.1.0-dev.7 | 0 | One-way importer that lowers a ComfyUI API-format workflow JSON into canonical… |
+| 2026-12-18 03:24:26 | [iron-thread-store](https://crates.io/crates/iron-thread-store) | 0.3.1 | 0 | Per-thread values of Iron Engine UI kept behind one operating system key, so An… |
+| 2026-12-18 03:27:19 | [rf-channels](https://crates.io/crates/rf-channels) | 0.1.0 | 0 | RF channel impairments and simulation models (AWGN, multipath fading, Doppler s… |
+| 2026-12-18 03:27:33 | [mddog](https://crates.io/crates/mddog) | 1.17.0 | 0 | Read Markdown in your terminal like it's on GitHub or Obsidian, with big headin… |
+| 2026-12-18 03:28:39 | [reforge-dpkg-selections](https://crates.io/crates/reforge-dpkg-selections) | 0.1.0 | 0 | Read Debian dpkg selection lists offline, inspect package holds and missing pac… |
+| 2026-12-18 03:29:58 | [hc-json](https://crates.io/crates/hc-json) | 1.8.0 | 0 | JSON writer with compact and indented output and JSON reader into a value tree,… |
+| 2026-12-18 03:31:36 | [cargo-velocity](https://crates.io/crates/cargo-velocity) | 0.1.0 | 0 | A Cargo subcommand that speeds up Rust builds with a shared sccache compile cac… |
+| 2026-12-18 03:32:28 | [tensorun-collective](https://crates.io/crates/tensorun-collective) | 0.1.0 | 0 | Collective operations between the workers of one training job over plain TCP: r… |
+| 2026-12-18 03:33:20 | [pearl-host](https://crates.io/crates/pearl-host) | 0.11.0 | 0 | The embedding face of PEARL for scenario hosts: open a log, place a task, run i… |
+| 2026-12-18 03:33:42 | [rnkit-macros](https://crates.io/crates/rnkit-macros) | 0.1.0 | 0 | The #[screen] and #[component] macros of Rust Native Kit |
+| 2026-12-18 03:33:47 | [nxrt-kv](https://crates.io/crates/nxrt-kv) | 0.1.0-dev.7 | 0 | Paged KV cache manager with tiered storage and prefix sharing |
+| 2026-12-18 03:34:03 | [tensorun-hub](https://crates.io/crates/tensorun-hub) | 0.1.0 | 0 | The hub of a Tensorun farm: its database (a Store trait with SQLite and Postgre… |
+| 2026-12-18 03:34:41 | [jwrap](https://crates.io/crates/jwrap) | 0.1.0 | 0 | Wrap Japanese plain text (e-mail etc.) by display width with kinsoku (line-brea… |
+| 2026-12-18 03:36:12 | [twdiw-verify](https://crates.io/crates/twdiw-verify) | 0.1.0 | 0 | Offline verifier for Taiwan Digital Identity Wallet credentials, presentations… |
+| 2026-12-18 03:40:09 | [hc-memchr](https://crates.io/crates/hc-memchr) | 1.8.0 | 0 | Byte search: the first or last place of one, two, or three bytes, the count of… |
+| 2026-12-18 03:41:21 | [simsmb](https://crates.io/crates/simsmb) | 0.1.0 | 0 | Sans-IO SMB 2.0.2–3.1.1 client with NTLMv2, signing and encryption over a calle… |
+| 2026-12-18 03:42:20 | [reforge-apt-paths](https://crates.io/crates/reforge-apt-paths) | 0.1.0 | 0 | Resolve Debian APT file and directory settings from explicit configuration valu… |
+| 2026-12-18 03:43:42 | [rnkit-test](https://crates.io/crates/rnkit-test) | 0.1.0 | 0 | Test Rust Native Kit screens in memory or in the running app |
+| 2026-12-18 03:43:47 | [nxrt-protocol-trace](https://crates.io/crates/nxrt-protocol-trace) | 0.1.0-dev.7 | 0 | Shared protocol-conformance trace envelope and independent replay-checker harne… |
+| 2026-12-18 03:44:43 | [tensorun-dash](https://crates.io/crates/tensorun-dash) | 0.1.0 | 0 | What Tensorun's dashboards are made of: the catalogue of metrics the fleet prod… |
+| 2026-12-18 03:46:34 | [cloak-send](https://crates.io/crates/cloak-send) | 0.4.0 | 0 | Send files end to end encrypted with a short code, through cloak's VPN tunnels |
+| 2026-12-18 03:47:35 | [aio-rs-i18n](https://crates.io/crates/aio-rs-i18n) | 0.8.0 | 0 | aio-rs translations: message catalogs, plurals, numbers and dates |
+| 2026-12-18 03:47:35 | [aio-rs-json](https://crates.io/crates/aio-rs-json) | 0.8.0 | 0 | aio-rs JSON state helpers: filters, patches, merges, canonical hashes and JavaS… |
+| 2026-12-18 03:47:36 | [aio-rs-schema](https://crates.io/crates/aio-rs-schema) | 0.8.0 | 0 | aio-rs JSON Schema patterns, Unicode property tables and SQL table columns |
+| 2026-12-18 03:47:38 | [aio-rs-secrets](https://crates.io/crates/aio-rs-secrets) | 0.8.0 | 0 | aio-rs secret stores: OS keychain, DPAPI, Android Keystore and web passkeys |
+| 2026-12-18 03:47:40 | [aio-rs-hw](https://crates.io/crates/aio-rs-hw) | 0.8.0 | 0 | aio-rs USB devices: list, watch, open and transfer, with fake devices for tests |
+| 2026-12-18 03:49:36 | [inferencewatch-engine](https://crates.io/crates/inferencewatch-engine) | 0.1.1 | 0 | Measurement engine for LLM inference: timing and load generation. No web framew… |
+| 2026-12-18 03:49:47 | [anyway-dns](https://crates.io/crates/anyway-dns) | 0.1.0-beta.2 | 0 | DNS and multicast DNS messages, browser and responder for DNS-SD (RFC 1035, RFC… |
+| 2026-12-18 03:49:51 | [anyway-stream-proto](https://crates.io/crates/anyway-stream-proto) | 0.1.0-beta.3 | 0 | AES67 wire formats: RTP, linear PCM, SDP, SAP and PTPv2 messages. No I/O. |
+| 2026-12-18 03:49:59 | [anyway-stream](https://crates.io/crates/anyway-stream) | 0.1.0-beta.3 | 0 | AES67 audio over IP: PTP-locked sending and receiving, with stream discovery. |
+| 2026-12-18 03:50:07 | [anyway-stream-audio](https://crates.io/crates/anyway-stream-audio) | 0.1.0-beta.3 | 0 | Sound devices for Anyway Stream: plays and captures AES67 audio with cpal. |
+| 2026-12-18 03:50:10 | [anyway-card-layout](https://crates.io/crates/anyway-card-layout) | 0.1.0-alpha.5 | 0 | Shared-memory layout of the Anyway Card |
+| 2026-12-18 03:50:21 | [hc-par](https://crates.io/crates/hc-par) | 1.8.0 | 0 | Parallel searches and maps over index ranges and slices on scoped threads of th… |
+| 2026-12-18 03:50:23 | [inferencewatch-cli](https://crates.io/crates/inferencewatch-cli) | 0.1.1 | 0 | iw: command line interface to the InferenceWatch measurement engine. |
+| 2026-12-18 03:50:32 | [autumn-plugin-carousel](https://crates.io/crates/autumn-plugin-carousel) | 0.1.0 | 0 | An accessible carousel widget pack for Autumn |
+| 2026-12-18 03:50:36 | [autumn-charts-plugin](https://crates.io/crates/autumn-charts-plugin) | 0.1.0 | 0 | Charts v2 widget pack for autumn-web: axes, legends, multi-series, stacked bars… |
+| 2026-12-18 03:50:39 | [autumn-plugin-tree](https://crates.io/crates/autumn-plugin-tree) | 0.1.0 | 0 | Autumn widget pack: an APG tree view and a navigation tree, server-rendered wit… |
+| 2026-12-18 03:53:11 | [hlix-sdk](https://crates.io/crates/hlix-sdk) | 0.1.0 | 0 | The Hlix API for projects, agent teams, and delivery workflows. Protected opera… |
+| 2026-12-18 03:53:20 | [reforge-cron-command](https://crates.io/crates/reforge-cron-command) | 0.1.0 | 0 | Preview the shell command and standard input Debian cron derives from a crontab… |
+| 2026-12-18 03:53:44 | [rnkit-image](https://crates.io/crates/rnkit-image) | 0.1.0 | 0 | Image and icon views for Rust Native Kit |
+| 2026-12-18 03:53:47 | [nxrt-scheduler](https://crates.io/crates/nxrt-scheduler) | 0.1.0-dev.7 | 0 | Continuous batching and preemption scheduler for LLM inference |
+| 2026-12-18 03:55:14 | [anyway-card](https://crates.io/crates/anyway-card) | 0.1.0-alpha.6 | 0 | Library for the program that owns the Anyway Card sound card |
+| 2026-12-18 03:55:22 | [tensorun-methods](https://crates.io/crates/tensorun-methods) | 0.1.0 | 0 | Training methods and objectives as data: what each is for, when to use it, what… |
+| 2026-12-18 03:56:57 | [chronicler](https://crates.io/crates/chronicler) | 0.0.0 | 0 | Write release notes as news fragments, and generate changelogs and release note… |
+| 2026-12-18 04:00:37 | [hc-roots](https://crates.io/crates/hc-roots) | 1.8.0 | 0 | The root certificates that Mozilla trusts for TLS servers, as trust anchors of… |
+| 2026-12-18 04:02:11 | [one-auth](https://crates.io/crates/one-auth) | 0.1.0 | 0 | One authentication standard for web applications: OpenID Connect, trusted proxi… |
+| 2026-12-18 04:02:52 | [nsh-icons-heroicons](https://crates.io/crates/nsh-icons-heroicons) | 0.1.0 | 0 | Heroicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:02:56 | [nsh-icons-simple-icons](https://crates.io/crates/nsh-icons-simple-icons) | 0.1.0 | 0 | Simple Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:03:00 | [nsh-icons-mdi](https://crates.io/crates/nsh-icons-mdi) | 0.1.0 | 0 | Material Design Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:03:03 | [nsh-icons-academicons](https://crates.io/crates/nsh-icons-academicons) | 0.1.0 | 0 | Academicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:03:05 | [nsh-icons-akar-icons](https://crates.io/crates/nsh-icons-akar-icons) | 0.1.0 | 0 | Akar Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:03:42 | [rnkit-vm-bridge](https://crates.io/crates/rnkit-vm-bridge) | 0.1.0 | 0 | Messages between a hot reloaded Rust Native Kit app and its host |
+| 2026-12-18 04:03:49 | [nxrt-regex-automata](https://crates.io/crates/nxrt-regex-automata) | 0.1.0-dev.7 | 0 | Automata construction and matching using regular expressions. |
+| 2026-12-18 04:04:09 | [nsh-icons-andrsrxn](https://crates.io/crates/nsh-icons-andrsrxn) | 0.1.0 | 0 | andrsrxn/icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:04:20 | [azcrate-oci](https://crates.io/crates/azcrate-oci) | 0.1.0 | 0 | Transport-independent OCI Distribution and Azure Container Registry (ACR) proto… |
+| 2026-12-18 04:05:01 | [reforge-logrotate-state](https://crates.io/crates/reforge-logrotate-state) | 0.1.0 | 0 | Read Linux logrotate state files from UTC systems, with byte paths, last rotati… |
+| 2026-12-18 04:05:23 | [anyway-card-bridge](https://crates.io/crates/anyway-card-bridge) | 0.1.0-beta.3 | 0 | Bridge between a sound card and AES67 streams: any card through its traits, and… |
+| 2026-12-18 04:05:28 | [azcrate](https://crates.io/crates/azcrate) | 0.1.0 | 0 | Local Azure Container Registry and OCI compatibility facade built on Azuniverse |
+| 2026-12-18 04:06:06 | [tensorun-presets](https://crates.io/crates/tensorun-presets) | 0.1.0 | 0 | Tensorun presets: the built-in starting points (recipes, data, notes), user and… |
+| 2026-12-18 04:10:00 | [hc-zip](https://crates.io/crates/hc-zip) | 1.8.0 | 0 | Reader of ZIP archives with ZIP64, ZipCrypto, and WinZip AES, which checks a pa… |
+| 2026-12-18 04:13:42 | [rnkit-vm-engine](https://crates.io/crates/rnkit-vm-engine) | 0.1.0 | 0 | The interpreter behind Rust Native Kit hot reload |
+| 2026-12-18 04:13:47 | [nxrt-fancy-regex](https://crates.io/crates/nxrt-fancy-regex) | 0.1.0-dev.7 | 0 | Maintained Fancy Regex matcher with local fuel, scratch limits and cancellation… |
+| 2026-12-18 04:14:08 | [nsh-icons-ant-design](https://crates.io/crates/nsh-icons-ant-design) | 0.1.0 | 0 | Ant Design Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 04:15:47 | [anyway-cli](https://crates.io/crates/anyway-cli) | 0.1.0-beta.3 | 0 | Command-line tools for AES67: discover, check the clock, receive and send. |
+| 2026-12-18 04:16:26 | [reforge-dpkg-retry](https://crates.io/crates/reforge-dpkg-retry) | 0.1.0 | 0 | Parse Debian start-stop-daemon --retry schedules into signal and wait steps, in… |
+| 2026-12-18 04:16:45 | [tensorun-outputs](https://crates.io/crates/tensorun-outputs) | 0.1.0 | 0 | Tensorun outputs: what a model's text means by output kind (palettes, tilemaps,… |
 
 ## Data source
 

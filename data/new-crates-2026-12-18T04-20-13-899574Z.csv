@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T03:21:51.017509Z,tensorun-guard,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun's hardware guard as pure state machines: the thermal ladder, sensor and power sanity, bus health, crash loops, the dead-man switch and the panic reset, exercised against a simulated GPU"
+2026-12-18T03:23:42.823486Z,rnkit-live-syntax,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Finds the edits that Rust Native Kit can apply without a rebuild
+2026-12-18T03:23:47.810012Z,nxrt-comfyui-config,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,One-way importer that lowers a ComfyUI API-format workflow JSON into canonical nxrt workflow inference metadata
+2026-12-18T03:24:26.221788Z,iron-thread-store,0.3.1,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"Per-thread values of Iron Engine UI kept behind one operating system key, so Android's 128-key limit is never reached"
+2026-12-18T03:27:19.652939Z,rf-channels,0.1.0,0,0,https://github.com/tcasaniv/rf-channels-rs,"RF channel impairments and simulation models (AWGN, multipath fading, Doppler shift, phase noise) for SDR"
+2026-12-18T03:27:33.969925Z,mddog,1.17.0,0,0,https://github.com/qu8n/mddog,"Read Markdown in your terminal like it's on GitHub or Obsidian, with big headings, diagrams, and math"
+2026-12-18T03:28:39.822277Z,reforge-dpkg-selections,0.1.0,0,0,,"Read Debian dpkg selection lists offline, inspect package holds and missing packages, and format individual selection rows."
+2026-12-18T03:29:58.835576Z,hc-json,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"JSON writer with compact and indented output and JSON reader into a value tree, without dependencies, written for happy-cracking"
+2026-12-18T03:31:36.14778Z,cargo-velocity,0.1.0,0,0,,A Cargo subcommand that speeds up Rust builds with a shared sccache compile cache and a dev mode that keeps incremental compilation
+2026-12-18T03:32:28.142661Z,tensorun-collective,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Collective operations between the workers of one training job over plain TCP: ring all-reduce and broadcast, authenticated with the group's key, with a deadline so a dead peer is an error that names…"
+2026-12-18T03:33:20.402524Z,pearl-host,0.11.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The embedding face of PEARL for scenario hosts: open a log, place a task, run it, and read a structured outcome."
+2026-12-18T03:33:42.187867Z,rnkit-macros,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,The #[screen] and #[component] macros of Rust Native Kit
+2026-12-18T03:33:47.631209Z,nxrt-kv,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Paged KV cache manager with tiered storage and prefix sharing
+2026-12-18T03:34:03.321569Z,tensorun-hub,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"The hub of a Tensorun farm: its database (a Store trait with SQLite and Postgres through sqlx), and the glue that keeps the coordinator's jobs and leases across a restart"
+2026-12-18T03:34:41.409267Z,jwrap,0.1.0,0,0,https://github.com/miyake13000/jwrap,Wrap Japanese plain text (e-mail etc.) by display width with kinsoku (line-breaking rules) and hanging indent
+2026-12-18T03:36:12.909161Z,twdiw-verify,0.1.0,0,0,https://github.com/Biglup/twdiw-verify,"Offline verifier for Taiwan Digital Identity Wallet credentials, presentations and status lists. Unofficial."
+2026-12-18T03:40:09.550568Z,hc-memchr,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Byte search: the first or last place of one, two, or three bytes, the count of a byte, and a substring finder, written for happy-cracking"
+2026-12-18T03:41:21.964466Z,simsmb,0.1.0,0,0,https://github.com/gicek/simsmb,"Sans-IO SMB 2.0.2–3.1.1 client with NTLMv2, signing and encryption over a caller-provided transport"
+2026-12-18T03:42:20.616427Z,reforge-apt-paths,0.1.0,0,0,,Resolve Debian APT file and directory settings from explicit configuration values without reading the host filesystem.
+2026-12-18T03:43:42.26046Z,rnkit-test,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Test Rust Native Kit screens in memory or in the running app
+2026-12-18T03:43:47.242524Z,nxrt-protocol-trace,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Shared protocol-conformance trace envelope and independent replay-checker harness
+2026-12-18T03:44:43.78208Z,tensorun-dash,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"What Tensorun's dashboards are made of: the catalogue of metrics the fleet produces (host, every core, every GPU, every engine) with their units, ranges, aggregations and chart kinds, and the formatt…"
+2026-12-18T03:46:34.252652Z,cloak-send,0.4.0,0,0,https://github.com/super-msv/cloak-rs,"Send files end to end encrypted with a short code, through cloak's VPN tunnels"
+2026-12-18T03:47:35.542307Z,aio-rs-i18n,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs translations: message catalogs, plurals, numbers and dates"
+2026-12-18T03:47:35.737262Z,aio-rs-json,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs JSON state helpers: filters, patches, merges, canonical hashes and JavaScript numbers"
+2026-12-18T03:47:36.287722Z,aio-rs-schema,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs JSON Schema patterns, Unicode property tables and SQL table columns"
+2026-12-18T03:47:38.695476Z,aio-rs-secrets,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs secret stores: OS keychain, DPAPI, Android Keystore and web passkeys"
+2026-12-18T03:47:40.997619Z,aio-rs-hw,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs USB devices: list, watch, open and transfer, with fake devices for tests"
+2026-12-18T03:49:36.135632Z,inferencewatch-engine,0.1.1,0,0,https://github.com/VarunOjha/inferencewatch,Measurement engine for LLM inference: timing and load generation. No web framework dependency.
+2026-12-18T03:49:47.016451Z,anyway-dns,0.1.0-beta.2,0,0,https://github.com/Anyway-Audio/anyway-stream,"DNS and multicast DNS messages, browser and responder for DNS-SD (RFC 1035, RFC 6762, RFC 6763): no I/O and no_std with alloc by default; the std feature adds a socket driver."
+2026-12-18T03:49:51.697634Z,anyway-stream-proto,0.1.0-beta.3,0,0,https://github.com/Anyway-Audio/anyway-stream,"AES67 wire formats: RTP, linear PCM, SDP, SAP and PTPv2 messages. No I/O."
+2026-12-18T03:49:59.757389Z,anyway-stream,0.1.0-beta.3,0,0,https://github.com/Anyway-Audio/anyway-stream,"AES67 audio over IP: PTP-locked sending and receiving, with stream discovery."
+2026-12-18T03:50:07.819755Z,anyway-stream-audio,0.1.0-beta.3,0,0,https://github.com/Anyway-Audio/anyway-stream,Sound devices for Anyway Stream: plays and captures AES67 audio with cpal.
+2026-12-18T03:50:10.660845Z,anyway-card-layout,0.1.0-alpha.5,0,0,https://github.com/Anyway-Audio/anyway-stream,Shared-memory layout of the Anyway Card
+2026-12-18T03:50:21.958658Z,hc-par,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Parallel searches and maps over index ranges and slices on scoped threads of the standard library, with a process-wide limit of helper threads, without dependencies, written for happy-cracking"
+2026-12-18T03:50:23.158267Z,inferencewatch-cli,0.1.1,0,0,https://github.com/VarunOjha/inferencewatch,iw: command line interface to the InferenceWatch measurement engine.
+2026-12-18T03:50:32.933059Z,autumn-plugin-carousel,0.1.0,0,0,https://github.com/autumn-foundation/autumn-plugin-carousel,An accessible carousel widget pack for Autumn
+2026-12-18T03:50:36.204383Z,autumn-charts-plugin,0.1.0,0,0,https://github.com/autumn-foundation/autumn-plugin-charts,"Charts v2 widget pack for autumn-web: axes, legends, multi-series, stacked bars, area and donut charts as script-free SVG"
+2026-12-18T03:50:39.233718Z,autumn-plugin-tree,0.1.0,0,0,https://github.com/autumn-foundation/autumn-plugin-tree,"Autumn widget pack: an APG tree view and a navigation tree, server-rendered with maud."
+2026-12-18T03:53:11.494344Z,hlix-sdk,0.1.0,0,0,,"The Hlix API for projects, agent teams, and delivery workflows. Protected operations are tenant-scoped. Authenticate with an API key in the `x-api-key` header, or with a browser session established a…"
+2026-12-18T03:53:20.120267Z,reforge-cron-command,0.1.0,0,0,,"Preview the shell command and standard input Debian cron derives from a crontab command field, without running it."
+2026-12-18T03:53:44.29017Z,rnkit-image,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Image and icon views for Rust Native Kit
+2026-12-18T03:53:47.328661Z,nxrt-scheduler,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Continuous batching and preemption scheduler for LLM inference
+2026-12-18T03:55:14.931456Z,anyway-card,0.1.0-alpha.6,0,0,https://github.com/Anyway-Audio/anyway-stream,Library for the program that owns the Anyway Card sound card
+2026-12-18T03:55:22.688577Z,tensorun-methods,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Training methods and objectives as data: what each is for, when to use it, what it needs and costs, and what is verified. Built-in cards, layered user and project overrides, a plain-text renderer"
+2026-12-18T03:56:57.89692Z,chronicler,0.0.0,0,0,https://github.com/fastly/chronicler,"Write release notes as news fragments, and generate changelogs and release notes from them. Placeholder: the first release is coming soon."
+2026-12-18T04:00:37.438078Z,hc-roots,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"The root certificates that Mozilla trusts for TLS servers, as trust anchors of a subject, a public key, and name constraints, written for happy-cracking"
+2026-12-18T04:02:11.528213Z,one-auth,0.1.0,0,0,https://github.com/TWTCloud/one-auth,"One authentication standard for web applications: OpenID Connect, trusted proxies and Cloudflare Access, chosen by configuration"
+2026-12-18T04:02:52.879502Z,nsh-icons-heroicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Heroicons for NSH: publisher SVG documents and static poses
+2026-12-18T04:02:56.834832Z,nsh-icons-simple-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Simple Icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:03:00.067227Z,nsh-icons-mdi,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Design Icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:03:03.289858Z,nsh-icons-academicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Academicons for NSH: publisher SVG documents and static poses
+2026-12-18T04:03:05.717522Z,nsh-icons-akar-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Akar Icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:03:42.343198Z,rnkit-vm-bridge,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Messages between a hot reloaded Rust Native Kit app and its host
+2026-12-18T04:03:49.385656Z,nxrt-regex-automata,0.1.0-dev.7,0,0,https://github.com/rust-lang/regex,Automata construction and matching using regular expressions.
+2026-12-18T04:04:09.346108Z,nsh-icons-andrsrxn,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,andrsrxn/icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:04:20.81683Z,azcrate-oci,0.1.0,0,0,https://github.com/monk-eee/azcrate,Transport-independent OCI Distribution and Azure Container Registry (ACR) protocol contracts for Azcrate
+2026-12-18T04:05:01.458666Z,reforge-logrotate-state,0.1.0,0,0,,"Read Linux logrotate state files from UTC systems, with byte paths, last rotation timestamps and line-specific errors."
+2026-12-18T04:05:23.834072Z,anyway-card-bridge,0.1.0-beta.3,0,0,https://github.com/Anyway-Audio/anyway-stream,"Bridge between a sound card and AES67 streams: any card through its traits, and the Anyway Card on macOS"
+2026-12-18T04:05:28.977096Z,azcrate,0.1.0,0,0,https://github.com/monk-eee/azcrate,Local Azure Container Registry and OCI compatibility facade built on Azuniverse
+2026-12-18T04:06:06.80425Z,tensorun-presets,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun presets: the built-in starting points (recipes, data, notes), user and project presets, and creating a project from one"
+2026-12-18T04:10:00.060436Z,hc-zip,1.8.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Reader of ZIP archives with ZIP64, ZipCrypto, and WinZip AES, which checks a password without decrypting the data, written for happy-cracking"
+2026-12-18T04:13:42.892488Z,rnkit-vm-engine,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,The interpreter behind Rust Native Kit hot reload
+2026-12-18T04:13:47.739246Z,nxrt-fancy-regex,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Maintained Fancy Regex matcher with local fuel, scratch limits and cancellation for contextual tokenizer decoding"
+2026-12-18T04:14:08.474599Z,nsh-icons-ant-design,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Ant Design Icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:15:47.221581Z,anyway-cli,0.1.0-beta.3,0,0,https://github.com/Anyway-Audio/anyway-stream,"Command-line tools for AES67: discover, check the clock, receive and send."
+2026-12-18T04:16:26.098265Z,reforge-dpkg-retry,0.1.0,0,0,,"Parse Debian start-stop-daemon --retry schedules into signal and wait steps, including the repeating suffix, without touching processes."
+2026-12-18T04:16:45.478033Z,tensorun-outputs,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun outputs: what a model's text means by output kind (palettes, tilemaps, sprites, sounds, chiptune, commit messages), with checks that score generated samples and exports other tools read"
