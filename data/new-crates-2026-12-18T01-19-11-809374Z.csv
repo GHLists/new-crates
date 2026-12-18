@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T00:23:15.50958Z,alsoasked,1.0.0,0,0,https://github.com/AlsoAsked/also-asked-rust,Client for the AlsoAsked API: perform searches of Google's People Also Ask questions and verify webhook events
+2026-12-18T00:23:26.484297Z,rnkit-api,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Looks up Rust Native Kit functions and platform APIs for the CLI
+2026-12-18T00:23:28.819765Z,rnkit-asset,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Image paths shared by the Rust Native Kit build tool and UI
+2026-12-18T00:23:32.548895Z,rnkit-layout,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Sizes, spacing and alignment for Rust Native Kit layouts"
+2026-12-18T00:23:35.716057Z,rnkit-core,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Shared ids and small types for the Rust Native Kit crates
+2026-12-18T00:23:39.945324Z,rnkit-lifecycle,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Effects and cleanup for Rust Native Kit components
+2026-12-18T00:23:49.144495Z,nxrt-optimizer,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Device-independent graph→graph optimization passes for the ORT 2.0 runtime: dead-node elimination, bounded constant folding, and op fusion over nxrt-ir"
+2026-12-18T00:24:32.168403Z,senegal-carte-d-identite-biometrique-cedeao,0.1.1,0,0,https://github.com/publicprojects-io/senegal-carte-d-identite-biometrique-cedeao,"Validate the ECOWAS Biometric Identity Card Number of Senegal: format, embedded date and check digit where published."
+2026-12-18T00:25:36.413271Z,trimensional-social,0.0.0,0,0,https://github.com/trimensional-corp/trimensional-sdk,Trimensional.social API client
+2026-12-18T00:31:00.930371Z,domsig-html,0.1.0,0,0,https://github.com/ttoommxx/domsig,Procedural macros for Domsig's HTML-like templates.
+2026-12-18T00:31:36.321773Z,shacore-core,0.1.0,0,0,https://github.com/shacoredevs/shacore,"Shared kernel runtime for shacore: application context, telemetry, error handling, async primitives."
+2026-12-18T00:33:42.202954Z,rnkit-inspect-protocol,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Messages between a running app and Rust Native Kit DevTools
+2026-12-18T00:33:48.525362Z,nxrt-memory-governor,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Tiered memory governance contract: one authority owns the VRAM/RAM/disk budgets and every component that holds bytes leases them, so placement, eviction and offloading can be decided in one place"
+2026-12-18T00:34:51.747801Z,senegal-numero-d-identification-national,0.1.1,0,0,https://github.com/publicprojects-io/senegal-numero-d-identification-national,"Validate the National Identification Number (NIN) of Senegal: format, embedded date and check digit where published."
+2026-12-18T00:36:13.140591Z,domsig,0.5.0,0,0,https://github.com/ttoommxx/domsig,A Rust framework for the web that combines signals with HTML-like DOM templating.
+2026-12-18T00:36:34.955171Z,clickthingy,0.1.0,0,0,https://github.com/clickthingy/clickthingy,"Cross-platform visual desktop automation engine: screen capture, input injection and workflow execution"
+2026-12-18T00:36:37.963542Z,shacore-macro,0.1.0,0,0,https://github.com/shacoredevs/shacore,"Unified proc-macro engine for shacore: #[shacore::api], #[shacore::service]."
+2026-12-18T00:38:49.556861Z,shacore-api,0.1.0,0,0,https://github.com/shacoredevs/shacore,"shacore web services & HTTP engine (Axum/Hyper wrapper, dynamic router, OpenAPI)."
+2026-12-18T00:40:56.199458Z,shacore,0.1.0,0,0,https://github.com/shacoredevs/shacore,"shacore: a Rust-native, secure-by-default backend framework with infrastructure-from-code (facade crate)."
+2026-12-18T00:41:56.693176Z,shacore-cli,0.1.0,0,0,https://github.com/shacoredevs/shacore,"The shacore developer CLI: app create, dev, run, build, sdk, check."
+2026-12-18T00:43:03.387092Z,hmmpack,0.1.0,0,0,https://github.com/Dfam-consortium/hmmpack,"Compact, lossless per-model compression of HMMER3 profile HMM files"
+2026-12-18T00:43:42.358533Z,rnkit-gesture,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Taps, drags, pinches and swipes for Rust Native Kit"
+2026-12-18T00:43:46.851076Z,nxrt-virtual-memory,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Virtually contiguous, physically scattered memory: reserve one address range and map separately-allocated blocks into it, so an operator that requires a flat buffer can read paged storage without a c…"
+2026-12-18T00:44:39.117812Z,gdext-callable,0.1.0,0,0,https://github.com/Mercerenies/gdext-callable,Typed callables in `godot_rust`
+2026-12-18T00:45:10.307581Z,uganda-national-identification-number,0.1.1,0,0,https://github.com/publicprojects-io/uganda-national-identification-number,"Validate the National Identification Number (NIN) of Uganda: format, embedded date and check digit where published."
+2026-12-18T00:47:40.234801Z,hmmlogo-rs,0.1.0,0,0,https://github.com/Dfam-consortium/hmmlogo-rs,"Logos for HMMER3 profile HMMs as JSON, PNG or SVG, from plain or hmmpack-compressed models"
+2026-12-18T00:49:52.170637Z,nusadb-macros,0.1.0,0,0,https://github.com/nusadb/rust,Derive macros for the nusadb driver and the Bensin ORM.
+2026-12-18T00:53:42.251148Z,rnkit-platform,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,What every platform of Rust Native Kit has in common
+2026-12-18T00:53:47.176814Z,nxrt-memory,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Liveness-based activation memory planning for the ORT 2.0 runtime: a pure, deterministic buffer-sharing planner over nxrt-ir that computes the minimal activation arena (peak_bytes) an executor must a…"
+2026-12-18T00:55:29.917676Z,zambia-national-registration-card-number,0.1.1,0,0,https://github.com/publicprojects-io/zambia-national-registration-card-number,"Validate the National Registration Card (NRC) Number of Zambia: format, embedded date and check digit where published."
+2026-12-18T00:56:20.883572Z,bensin,0.1.0,0,0,https://github.com/nusadb/rust,"Bensin: a typed ORM for NusaDB, on the nusadb driver."
+2026-12-18T01:02:15.872711Z,camera-metering,1.0.0,0,0,https://github.com/domenukk/filmic,"Real-time camera and image metering (gpu-compute WGSL + wide f32x8 SIMD): histograms, IRE waveform, OKab vectorscope, RGB parade, Zone V spot meter, focus peaking, false color, and auto white balance."
+2026-12-18T01:02:16.516376Z,cube-lut,1.0.0,0,0,https://github.com/domenukk/filmic,"Adobe/Iridas .cube 3D LUT parser, writer, resampler, and SIMD tetrahedral and Fritsch-Carlson monotone PCHIP interpolation across sRGB, Rec.2020, ACEScct, and Apple Log."
+2026-12-18T01:02:16.973735Z,gainmap-iso,1.0.0,0,0,https://github.com/domenukk/filmic,ISO/TS 21496-1 shoulder-gated HDR gain-map synthesizer (gpu-compute WGSL + wide f32x8 SIMD) and Ultra HDR JPEG / JPEG XL jhgm muxer.
+2026-12-18T01:02:17.956602Z,img-meta,1.0.0,0,0,https://github.com/domenukk/filmic,"Zero-pixel-decode EXIF/TIFF/GPS/timestamp parser, image header dimension sniffer, and container utilities for JPEG, WebP, JPEG XL, PNG, BMP, TIFF/DNG, and MP4."
+2026-12-18T01:02:18.511367Z,lens-optics,1.0.0,0,0,https://github.com/domenukk/filmic,"SIMD optical finishing kernels (axial LoCA defringe, Nyquist moire filter, glass diffusion, veiling-glare dehaze) and Brown-Conrady inscribed-crop solver matched to WGSL shaders."
+2026-12-18T01:03:42.413703Z,rnkit-inspect,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Reports the view tree of a running app to Rust Native Kit DevTools
+2026-12-18T01:03:50.7603Z,nxrt-ep-api,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Execution Provider API for the ORT 2.0 runtime: ExecutionProvider and Kernel traits, OpRegistry, and the ORT graph ABI bridge"
+2026-12-18T01:05:48.508371Z,zimbabwe-national-registration-number,0.1.1,0,0,https://github.com/publicprojects-io/zimbabwe-national-registration-number,"Validate the National Registration Number of Zimbabwe: format, embedded date and check digit where published."
+2026-12-18T01:10:18.395314Z,oslint,0.0.1,0,0,https://github.com/outslept/oslint,"CSS, SCSS, Sass, and Less linter with stylelint-compatible rules"
+2026-12-18T01:12:31.094269Z,gpui-android-macros,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,"The attribute macro of gpui-android, which apps take through the gpui-android crate."
+2026-12-18T01:12:31.479046Z,gpui-android-wire,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,The binary protocol between the gpui-android engine and its host.
+2026-12-18T01:12:32.488453Z,gpui-android-layout,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,"The main-thread layout tree of gpui-android: wire batches in, view frames out."
+2026-12-18T01:12:34.32205Z,gpui-android-core,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,"The engine of gpui-android, which apps take through the gpui-android crate."
+2026-12-18T01:12:36.257724Z,gpui-android-components,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,Material 3 Expressive components for gpui-android apps.
+2026-12-18T01:13:43.484407Z,rnkit-reactive,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,State and dependency tracking for Rust Native Kit
+2026-12-18T01:13:46.715226Z,nxrt-ep-ops,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Shared EP-level private pkg.nxrt._private operator registration and pkg.gguf specialization for native execution providers
+2026-12-18T01:16:47.886118Z,gpui-android,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,"GPUI's API shape for Android, rendered with real Android views."
+2026-12-18T01:16:49.567129Z,shipcheck-cli,0.2.0,0,0,https://github.com/yosefhakim/ShipCheck,"Fast pre-deployment security CLI, interactive HTML report, and SVG badge generator"
+2026-12-18T01:17:48.189107Z,xen-scene,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,"Scene, layout, event and key vocabulary of the XEN UI engine; no window, GPU or file knowledge"
+2026-12-18T01:17:57.892147Z,xen-android-ime,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,Android text-input bridge used by the XEN UI engine; not an application API
+2026-12-18T01:18:21.783451Z,nsh-icons-lucide-animated,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lucide Animated for NSH: publisher SVG documents and static poses
+2026-12-18T01:18:24.69723Z,nsh-icons-heroicons-animated,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Heroicons Animated for NSH: publisher SVG documents and static poses
+2026-12-18T01:18:27.323452Z,nsh-icons-svg-loaders,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,SVG Loaders for NSH: publisher SVG documents and static poses
+2026-12-18T01:18:29.682803Z,nsh-icons-svg-spinners,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,SVG Spinners for NSH: publisher SVG documents and static poses
+2026-12-18T01:18:33.108Z,nsh-icons-meteocons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Meteocons for NSH: publisher SVG documents and static poses
+2026-12-18T01:18:49.549748Z,xen-ui,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,"UI rendering engine: a scene composed per frame, one event path, software, OpenGL ES and Vulkan backends"
