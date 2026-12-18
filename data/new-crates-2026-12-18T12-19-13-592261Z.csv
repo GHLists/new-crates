@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T11:21:51.585507Z,entelechy-gpu,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,GPU backend: emits WGSL from Entelechy IR and runs it as compute dispatches through wgpu
+2026-12-18T11:24:08.124771Z,nsh-icons-emojione-monotone,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Emoji One (Monotone) for NSH: publisher SVG documents and static poses
+2026-12-18T11:26:57.608624Z,firstorder,0.0.1,0,0,https://github.com/multistable/firstorder,"Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet."
+2026-12-18T11:26:59.527533Z,firstorder-cli,0.0.1,0,0,https://github.com/multistable/firstorder,"Placeholder for firstorder, an agent factory. It holds no code; nothing is released yet."
+2026-12-18T11:28:35.457489Z,reforge-uki-entry,0.1.0,0,0,,"Derive systemd boot entry IDs, titles, versions and sort keys from unified kernel image metadata."
+2026-12-18T11:28:56.359345Z,naiad-treemap,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Treemaps for naiad, a port of Mermaid v13's treemap diagram."
+2026-12-18T11:30:14.19589Z,functable-macros,0.2.0,0,0,https://github.com/jabberwocky238/functable,Derive macros for functable (use them through the functable crate)
+2026-12-18T11:30:19.591552Z,functable,0.2.0,0,0,https://github.com/jabberwocky238/functable,"Hand-written vtables, type-list jump tables and keyed function tables (no_std, no dyn, no statics)"
+2026-12-18T11:30:21.249221Z,epahichan,0.1.0,0,0,,"Ask a person to sign a PDF with their own certificate, from your server."
+2026-12-18T11:32:45.741127Z,entelechy-jit,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"JIT backend: compiles Entelechy IR to native code through Cranelift, or to WebAssembly where Entelechy is WebAssembly, and runs it on the CPU"
+2026-12-18T11:34:09.060835Z,nsh-icons-emojione-v1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Emoji One (v1) for NSH: publisher SVG documents and static poses
+2026-12-18T11:34:25.757363Z,filter-repo-core,0.1.0,0,0,https://github.com/Cactusinhand/filter-repo-rs,"In-memory history rewriting, repository analysis and detection for filter-repo-rs"
+2026-12-18T11:39:03.531189Z,const-args-derive,0.0.3,0,0,https://github.com/ypsitau/const-args,Derive macros for const-args
+2026-12-18T11:39:05.681635Z,naiad-treeview,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Tree views for naiad, a Rust port of Mermaid v13."
+2026-12-18T11:40:55.80759Z,reforge-apt-release-window,0.1.0,0,0,,Explain when APT considers repository metadata expired or too far in the future using Release timestamps and policy settings.
+2026-12-18T11:41:33.718312Z,ac-fit,0.5.0,0,0,https://github.com/rebuildup/ac,Resource-fit categories and Rust type candidates for local-first ledger semantics (I-17..I-19)
+2026-12-18T11:43:35.874786Z,rust-inquisitor,0.1.1,0,0,https://github.com/claude-agent-foxvuk/rust-inquisitor,"Aggressive Cargo wrapper: warnings are errors, errors are fatal errors"
+2026-12-18T11:43:36.674325Z,entelechy-kernel,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy Kernel Runtime: prepare, publish, execute, and atomically replace Kernel versions"
+2026-12-18T11:43:57.352497Z,bitcoin-p2mr-network-kind,1.0.0,0,0,https://github.com/rust-bitcoin/rust-bitcoin,Which network we are operating on
+2026-12-18T11:43:59.172132Z,bitcoin-p2mr-crypto,0.4.0,0,0,https://github.com/rust-bitcoin/rust-bitcoin,Crypto support for the rust-bitcoin ecosystem
+2026-12-18T11:44:02.109604Z,bitcoin-p2mr-addresses,0.0.0,0,0,https://github.com/rust-bitcoin/rust-bitcoin,Bitcoin address
+2026-12-18T11:44:03.908776Z,bitcoin-p2mr-pqc,0.33.0-beta-p2mr-pqc.2,0,0,https://github.com/rust-bitcoin/rust-bitcoin/,General purpose library for using and interoperating with Bitcoin. Implements BIP0360
+2026-12-18T11:44:08.956009Z,nsh-icons-energy-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Energy Icons for NSH: publisher SVG documents and static poses
+2026-12-18T11:47:07.522348Z,novafile-seal,0.8.4,0,0,https://github.com/novafile/nova,NOVA sealed values: classified values encrypted in place under a wrapped data key
+2026-12-18T11:47:16.823034Z,crates-io-testing,0.1.0,0,0,,A test crate for verifying upload to and download from crates.io
+2026-12-18T11:47:26.750831Z,neops,0.1.0,0,0,https://github.com/neops-project/neops,"A small, modern take on ps"
+2026-12-18T11:49:14.094028Z,naiad-usecase,0.1.0,0,0,https://github.com/benediktziegler/naiad,Use case diagrams for naiad (a port of @mermaid-js/diagram-usecase).
+2026-12-18T11:51:05.876318Z,icy_sixel_indexed,0.7.0,0,0,https://github.com/benjajaja/icy_sixel,"Temporary fork of icy_sixel that adds IndexedImage: quantize once, encode any sub-region. Use icy_sixel unless you need that."
+2026-12-18T11:52:15.688042Z,nanduti-core,0.1.0,0,0,https://github.com/vzsoares/nanduti,"Store, tmux control client, status and delivery for nanduti"
+2026-12-18T11:52:21.775061Z,nanduti-mcp,0.1.0,0,0,https://github.com/vzsoares/nanduti,The MCP stdio server for nanduti
+2026-12-18T11:52:29.108729Z,nandutid,0.1.0,0,0,https://github.com/vzsoares/nanduti,The nanduti daemon: owns the store and the tmux server
+2026-12-18T11:52:30.368033Z,reforge-apt-candidate,0.1.0,0,0,,"Recompute Debian APT file priorities, version priorities and the candidate version from matched pins offline."
+2026-12-18T11:52:46.891373Z,nanduti-tui,0.1.0,0,0,https://github.com/vzsoares/nanduti,The ratatui session list for nanduti
+2026-12-18T11:52:57.651237Z,nanduti,0.1.0,0,0,https://github.com/vzsoares/nanduti,A tmux manager for coding-agent sessions: a Rust rewrite of agent-manager
+2026-12-18T11:54:08.466346Z,nsh-icons-entypo,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Entypo+ for NSH: publisher SVG documents and static poses
+2026-12-18T11:54:26.767391Z,entelechy-graph,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy Graph Runtime: composes Kernels by KernelID with cached, dirty-tracked evaluation"
+2026-12-18T11:59:23.850537Z,naiad-venn,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Venn diagrams for naiad, a port of Mermaid v13."
+2026-12-18T12:02:20.502871Z,mcp-den,0.1.0,0,0,https://github.com/RedFoxxo/den,"The MCP stdio layer for small hand-written tools-only servers: both protocol eras (initialize and 2026-07-28), cancellation, panic safety"
+2026-12-18T12:04:06.140395Z,fastun,0.1.0,0,0,https://github.com/blueokanna/fastun,"TUN/TAP queues with batched I/O, segmentation offload and no_std support on Linux and Android"
+2026-12-18T12:04:08.997754Z,nsh-icons-entypo-social,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Entypo+ Social for NSH: publisher SVG documents and static poses
+2026-12-18T12:04:34.857419Z,reforge-apt-pdiff-plan,0.1.0,0,0,,Explain when Debian APT uses index patches or falls back to a full download from parsed PDiff metadata.
+2026-12-18T12:08:46.718309Z,entelechy-capsule,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Pure Post-Quantum Entelechy World Capsules (.entc), compiled scene bundles, semantic world hashing, zero-trust policy, attestation codecs, and URI/HTTP-402 parsing"
+2026-12-18T12:09:27.14965Z,seedance3ai,0.1.0,0,0,https://github.com/Jennifer249/seedance3ai,Seedance 3.0 free AI video generator from text and images - https://seedance3ai.video/
+2026-12-18T12:09:31.072371Z,naiad-wardley,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Wardley maps for naiad, a Rust port of Mermaid v13."
+2026-12-18T12:12:30.974662Z,omnicoach-arch,0.0.1,0,0,https://github.com/Kajiih/omnicoach,Compile-time-checked Rust component DAG declaration macros and optional DSL parser for omnicoach
+2026-12-18T12:14:09.082608Z,nsh-icons-eos-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,EOS Icons for NSH: publisher SVG documents and static poses
+2026-12-18T12:14:13.785939Z,exact-slider,0.1.0,0,0,https://github.com/Nick6489/ExactSlider,"Accessible wxDragon slider with exact decimal entry, configurable keyboard steps, and linear or logarithmic mapping"
+2026-12-18T12:15:29.696104Z,freesound-api,0.1.0,0,0,https://github.com/kubanoit-api/freesound-api-rust,"Freesound APIv2 client: search, sounds, packs, users, previews"
+2026-12-18T12:16:30.967653Z,kybos-esp,0.0.0,0,0,,Name reserved for the ESP32 transport of the kybos library. No functionality yet.
+2026-12-18T12:16:31.382482Z,kybos-protocol,0.1.0,0,0,,"BLE message encoding and decoding for GoDice smart dice (no_std). Unofficial, not affiliated with Particula."
+2026-12-18T12:16:32.813853Z,kybos-btleplug,0.1.0,0,0,,"btleplug transport (PC, Raspberry Pi) for GoDice smart dice. Unofficial, not affiliated with Particula."
+2026-12-18T12:16:34.993741Z,kybos,0.1.0,0,0,,Unofficial Rust library for GoDice smart dice. Not affiliated with Particula.
+2026-12-18T12:16:46.794214Z,reforge-apt-compression,0.1.0,0,0,,Preview Debian APT index compression preferences and match them to the files advertised by a repository.
+2026-12-18T12:16:50.829962Z,pushq,1.2.7,0,0,https://github.com/blissfulrays/pushq,"Rust client for pushq, the HTTP push task queue: rate limits, retries, scheduling and signed delivery."
+2026-12-18T12:17:27.385366Z,midad-ejson,0.12.1,0,0,https://gitlab.com/midadlang/midad,"Extended JSON text for the document store, shared by the interpreter and the compiled runtime"
