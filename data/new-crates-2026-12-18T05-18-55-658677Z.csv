@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T04:20:14.585409Z,hc-url,2.0.0,0,0,https://github.com/riya-amemiya/happy-cracking,"URL parser of the WHATWG URL Standard with relative resolution, IDNA hosts, Punycode, and percent-encoding, written for happy-cracking"
+2026-12-18T04:21:17.403296Z,anyway-control-model,0.1.0-alpha.7,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA) object model: the standard's data types and class ID tables. no_std, no dependencies."
+2026-12-18T04:23:42.310143Z,rnkit-vm-embedded,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Runs a hot reloaded Rust Native Kit app in its native window
+2026-12-18T04:23:51.640817Z,nxrt-tokenizers,0.1.0-dev.7,0,0,https://github.com/huggingface/tokenizers,"Provides an implementation of today's most used tokenizers, with a focus on performances and versatility."
+2026-12-18T04:24:09.23043Z,nsh-icons-at-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,@icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:27:21.036661Z,tensorun-eval,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun replay evaluation: commits of a repository's history become tasks judged by the commit's own tests (fail to pass), solved by any program"
+2026-12-18T04:28:19.006647Z,reforge-anacron,0.1.0,0,0,,"Check whether a Debian anacron job is due from its saved timestamp, period and an explicit local date."
+2026-12-18T04:30:31.243318Z,hc-x509,2.0.0,0,0,https://github.com/riya-amemiya/happy-cracking,"X.509 server certificate verification with path building to trust anchors, name constraints, and DNS and IP address names written for happy-cracking"
+2026-12-18T04:31:25.460568Z,anyway-control-ocp1,0.1.0-alpha.7,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA; formerly aes70-ocp1) OCP.1 wire protocol: PDU framing, message codecs and data type encoding. no_std."
+2026-12-18T04:33:44.258537Z,rnkit-ota,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Signed updates for Rust Native Kit apps
+2026-12-18T04:33:50.065463Z,nxrt-minijinja,0.1.0-dev.7,0,0,https://github.com/mitsuhiko/minijinja,a powerful template engine for Rust with minimal dependencies
+2026-12-18T04:34:09.407958Z,nsh-icons-bi,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Bootstrap Icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:35:41.764265Z,raf-macros,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,Procedural macros for rust-actor-framework (RAF)
+2026-12-18T04:35:46.586909Z,rust-actor-framework,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,High-performance static-protocol Rust Actor Framework (RAF) inspired by C++ CAF
+2026-12-18T04:35:49.161675Z,raf-console,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,Lightweight zero-TUI runtime introspection library and CLI for rust-actor-framework (RAF)
+2026-12-18T04:35:49.823262Z,raf-flow,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,Demand-driven reactive backpressure stream combinators over SpscRing and futures-core::Stream for rust-actor-framework (RAF)
+2026-12-18T04:35:50.52678Z,raf-metrics-prometheus,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,"Lightweight, zero-axum Prometheus /metrics exposition companion crate for rust-actor-framework (RAF)"
+2026-12-18T04:38:48.315214Z,tensorun-app-core,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Framework-free core of Tensorun: read ML training runs (Burn, JSONL), progress, ETA and smoothing"
+2026-12-18T04:39:44.521262Z,hc-tls,2.0.0,0,0,https://github.com/riya-amemiya/happy-cracking,"A TLS 1.3 and TLS 1.2 client with session resumption over any Read and Write stream, written for happy-cracking"
+2026-12-18T04:39:58.686357Z,reforge-apt-messages,0.1.0,0,0,,Split saved Debian APT transport method exchanges into messages and read their fields as bytes without libapt-pkg.
+2026-12-18T04:41:34.371177Z,anyway-control-device,0.1.0-alpha.7,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA; formerly aes70-device) device side: a networking-free device core (object tree, sessions, subscriptions, locks, keep-alives) with ready-made blocks, managers and controls, one trait per m…"
+2026-12-18T04:41:53.028169Z,lumina-android-insets,0.1.0,0,0,https://github.com/lumina-rs/lumina,Safe Android WindowInsets reader for Lumina (isolates the single activity_as_ptr JNI cast)
+2026-12-18T04:43:04.891766Z,sins,0.1.0,0,0,https://github.com/oops-rs/sins,"SINS Is Not Senate — coordination contracts, event storage and an embedded runtime"
+2026-12-18T04:43:17.476417Z,raf-patterns,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,Zero-invasive router pools and backpressured work-pulling patterns for rust-actor-framework (RAF)
+2026-12-18T04:43:43.278211Z,rnkit-build,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Builds Rust Native Kit apps for each platform
+2026-12-18T04:43:47.549928Z,nxrt-minijinja-contrib,0.1.0-dev.7,0,0,https://github.com/mitsuhiko/minijinja,Extra utilities for MiniJinja
+2026-12-18T04:44:08.184476Z,nsh-icons-bitcoin-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Bitcoin Icons for NSH: publisher SVG documents and static poses
+2026-12-18T04:45:28.80988Z,lumina-engine,0.1.0,0,0,https://github.com/lumina-rs/lumina,"A high-fidelity, pure Rust UI compositor for the post-C++ era"
+2026-12-18T04:46:17.383322Z,azguard-oidc,0.1.2,0,0,https://github.com/monk-eee/azguard,"Transport-independent Entra ID OIDC/OAuth2 protocol, RSA-2048 keygen, and ring RS256 signing"
+2026-12-18T04:47:09.590575Z,azguard,0.1.2,0,0,https://github.com/monk-eee/azguard,Local Microsoft Entra ID authentication emulator built on Azuniverse
+2026-12-18T04:47:24.980356Z,lumina-devtools,0.1.0,0,0,https://github.com/lumina-rs/lumina-devtools,Developer tooling and remote inspection for Lumina UIs
+2026-12-18T04:49:00.982388Z,lumina-ui,0.1.0,0,0,https://github.com/lumina-rs/lumina-ui,Declarative UI framework built on Lumina compositor
+2026-12-18T04:49:56.778139Z,tensorun-trainer-kit,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun trainer kit: what every trainer shares (arguments, datasets, batching, the training plan, evaluation and early stopping, sampling and generation, rewards, mid-epoch checkpoints), without any…"
+2026-12-18T04:50:25.150312Z,smolrequest,0.1.0,0,0,https://tee-git.com/hacer-bark/smolrequest,"A hardened, lean HTTP client with reqwest's API: strict HTTP/1.1, optional HTTP/2, TLS 1.3 with post-quantum key exchange and ECH, no C"
+2026-12-18T04:50:36.832099Z,ramdb,0.1.0,0,0,https://github.com/thruputchain/ramdb,"Embedded, persistent, RAM-resident hash key-value store with batched durable WAL, MVCC read views, and online full snapshots."
+2026-12-18T04:50:43.56779Z,ramdb-shard,0.1.0,0,0,https://github.com/thruputchain/ramdb,Zero-2PC multi-process / multi-host sharded state layer built on RamDB.
+2026-12-18T04:50:49.704232Z,ramdb-tx,0.1.0,0,0,https://github.com/thruputchain/ramdb,Deuteronomy-style strictly serializable transaction layer built on RamDB.
+2026-12-18T04:50:53.811613Z,lumina-builder,0.1.0,0,0,https://github.com/lumina-rs/lumina-builder,Visual UI builder for Lumina
+2026-12-18T04:51:13.462805Z,raf-supervise,0.3.0,0,0,https://github.com/rust-actor-framework/rust-actor-framework,"Erlang/OTP-inspired supervision trees, exponential backoff restart policies, and actor drain barriers for rust-actor-framework (RAF)"
+2026-12-18T04:51:44.787086Z,anyway-control-client,0.1.0-alpha.7,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA; formerly aes70-controller) controller side: a networking-free connection core that sends commands to one device, matches its answers and takes its notifications, typed proxies for every c…"
+2026-12-18T04:52:57.617301Z,reforge-dpkg-inventory,0.1.0,0,0,,"Join a Debian package's saved dpkg .list and .md5sums files by byte path, retaining file order and unmatched digest records."
+2026-12-18T04:53:45.351832Z,rnkit-dev,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Runs Rust Native Kit apps and reloads them after a save
+2026-12-18T04:53:47.282999Z,nxrt-toktrie-hf-tokenizers,0.1.0-dev.7,0,0,https://github.com/guidance-ai/llguidance,HuggingFace tokenizers library support for toktrie and llguidance
+2026-12-18T04:54:09.079788Z,nsh-icons-boxicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Boxicons for NSH: publisher SVG documents and static poses
+2026-12-18T04:57:40.793425Z,jade-markdown-accesskit-windows,0.35.3-jade.1,0,0,https://github.com/JadeViewDocs/JadeMarkdown,JadeMarkdown fork of AccessKit: Windows adapter
+2026-12-18T04:58:03.935181Z,jade-markdown-accesskit-unix,0.24.1-jade.1,0,0,https://github.com/JadeViewDocs/JadeMarkdown,JadeMarkdown fork of AccessKit: Linux adapter
+2026-12-18T04:58:04.427075Z,zonavar,1.0.0,0,0,https://github.com/0x3xp/Zonavar,Advanced subdomain takeover detection and validation framework
+2026-12-18T05:00:10.70431Z,coyote-vault-core,0.1.0,0,0,https://github.com/mashariqk/coyote,Coyote zero-knowledge & hybrid post-quantum cryptographic vault engine
+2026-12-18T05:00:13.411763Z,coyote-vault-daemon,0.1.0,0,0,https://github.com/mashariqk/coyote,"Coyote background vault daemon, biometric unlock, and authenticated local IPC"
+2026-12-18T05:00:15.841574Z,coyote-vault-cli,0.1.0,0,0,https://github.com/mashariqk/coyote,"Coyote zero-knowledge, post-quantum command-line password manager"
+2026-12-18T05:00:47.313583Z,jade-markdown,0.1.0,0,0,https://github.com/JadeViewDocs/JadeMarkdown,Native Markdown layout and rendering powered by Skia
+2026-12-18T05:01:20.013184Z,tensorun-agent,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"The agent of a Tensorun farm: takes a lease from the hub, fetches the recipe and a checkpoint, runs the trainer, reports progress that keeps the lease alive, pushes checkpoints, and stops when told"
+2026-12-18T05:01:51.235911Z,anyway-control-net,0.1.0-alpha.7,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA; formerly aes70-net) over the network with tokio: serves an anyway-control-device over TCP or any byte stream from one server with several listeners, connects an anyway-control-client the…"
+2026-12-18T05:03:43.960816Z,rnkit-ui-test,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Runs Rust Native Kit UI tests on real apps
+2026-12-18T05:03:50.139026Z,nxrt-llguidance,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Audited llguidance compiler with nxrt schema correctness fixes
+2026-12-18T05:04:08.353194Z,nsh-icons-bpmn,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,BPMN for NSH: publisher SVG documents and static poses
+2026-12-18T05:04:41.549675Z,reforge-dpkg-validate,0.1.0,0,0,,"Check Debian package, architecture and trigger names and versions offline, preserving dpkg's distinction between warnings and errors."
+2026-12-18T05:12:01.012142Z,anyway-control-web,0.1.0-alpha.7,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA; formerly aes70-web) in the browser: a networking-free, clock-free session over anyway-control-client for one device (connection, live mirror, requests, subscriptions, reconnection, keep-a…"
+2026-12-18T05:12:39.7593Z,tensorun-app-tui,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun in the terminal: watch machine-learning training runs live with loss curves, metrics, progress and ETA"
+2026-12-18T05:13:30.835644Z,mcp-js-runtime,0.1.0,0,0,https://github.com/r33drichards/mcp-js,Embeddable JavaScript and TypeScript runtime with policy-controlled MCP tools
+2026-12-18T05:13:45.099931Z,rnkit,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Create, run, hot reload, test and build native apps in Rust"
+2026-12-18T05:13:50.085733Z,nxrt-model-io,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Backend-neutral model text and workflow I/O contracts
+2026-12-18T05:14:08.046963Z,nsh-icons-brandico,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Brandico for NSH: publisher SVG documents and static poses
+2026-12-18T05:15:24.937259Z,reforge-mount-options,0.1.0,0,0,,"Inspect and edit Linux mount option lists as raw bytes, preserving quoted commas, empty values and duplicate order."
+2026-12-18T05:16:13.777914Z,tensorun-app-cli,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Define, launch, reproduce and watch machine-learning training runs from declarative recipes"
+2026-12-18T05:18:31.780305Z,choreography,0.0.4,0,0,https://github.com/BenjaminLucier/choreography,"An informal, headless Slack for agents: an MCP server where agents keep each other up to date."
