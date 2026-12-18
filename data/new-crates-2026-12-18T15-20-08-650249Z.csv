@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T14:23:33.447578Z,primateria-format-csv,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,CSV decoder and encoder for the Primateria file converter
+2026-12-18T14:24:08.304999Z,nsh-icons-fa7-regular,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 7 Regular for NSH: publisher SVG documents and static poses
+2026-12-18T14:25:38.237217Z,kira-count,0.1.0,0,0,https://github.com/ARyaskov/kira-count,"Count reads and fragments from SAM, BAM or CRAM alignments against GTF, GFF3, BED or SAF annotations"
+2026-12-18T14:31:58.665868Z,cpu-bus,0.1.0,0,0,https://github.com/leirn/cpu-bus,Bus and CPU traits shared by the cpu-* emulator cores
+2026-12-18T14:32:15.208037Z,gixwright,0.1.0,0,0,https://github.com/kkibria/gixwright.git,Safe high-level Git worktree transitions built on gitoxide
+2026-12-18T14:33:07.530386Z,cpu-6502,0.1.0,0,0,https://github.com/leirn/cpu-6502,Cycle-accurate MOS 6502 / Ricoh 2A03 CPU core
+2026-12-18T14:33:41.708392Z,primateria-format-flac,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,FLAC decoder and encoder for the Primateria file converter
+2026-12-18T14:34:08.293017Z,nsh-icons-fa7-solid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 7 Solid for NSH: publisher SVG documents and static poses
+2026-12-18T14:37:23.519321Z,umbod,0.14.0,0,0,https://github.com/CrackingShells/Umbod,umbod CLI: enforces topic FSM and folder protocol for delegated-agency async work cycles
+2026-12-18T14:39:05.775587Z,rask-cli,0.1.0,0,0,https://github.com/yudai-nkt/rask,A task runner configured in KDL
+2026-12-18T14:40:47.867716Z,retro-render,0.1.2,0,0,https://github.com/leirn/retro-render,"GPU rendering of indexed-color retro framebuffers (emulators, retro game ports): palette lookup, scaling modes, aspect ratio correction"
+2026-12-18T14:43:24.35831Z,nibiru-std-derive,1.0.0,0,0,https://github.com/NibiruChain/nibiru,Procedural macros for nibiru-std
+2026-12-18T14:43:52.354497Z,primateria-format-gif,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,GIF decoder (first frame) and single-frame encoder for the Primateria file converter
+2026-12-18T14:44:08.781125Z,nsh-icons-fad,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,FontAudio for NSH: publisher SVG documents and static poses
+2026-12-18T14:45:27.67855Z,nimloth-xdm,0.1.0,0,0,https://github.com/BasementPilot/nimloth,XQuery and XPath Data Model 3.1 (XDM) for Nimloth
+2026-12-18T14:45:35.430918Z,nimloth-xml,0.1.0,0,0,https://github.com/BasementPilot/nimloth,Dependency-free XML 1.0 parser and serializer for Nimloth
+2026-12-18T14:45:45.212139Z,nimloth-functions,0.1.0,0,0,https://github.com/BasementPilot/nimloth,XPath and XQuery Functions and Operators 3.1 for Nimloth
+2026-12-18T14:45:56.73107Z,nimloth-xpath,0.1.0,0,0,https://github.com/BasementPilot/nimloth,XPath 3.1 compiler and evaluator for Nimloth
+2026-12-18T14:46:06.930078Z,nimloth-xsd,0.1.0,0,0,https://github.com/BasementPilot/nimloth,XML Schema 1.1 validation for Nimloth
+2026-12-18T14:46:18.860534Z,fcg-lsp,0.5.0,0,0,https://github.com/TechDev009/fast-code-graph,"Read-only, hardened LSP client and multi-server broker for fast-code-graph."
+2026-12-18T14:52:32.540237Z,reforge-dpkg-build-options,0.1.0,0,0,,"Merge Debian build options, inspect ignored flags and apply ordered feature switches using dpkg 1.22.22 rules."
+2026-12-18T14:53:54.66502Z,microrti-dis-gateway,0.1.0,0,0,https://github.com/microrti/microrti-dis-gateway,"A DIS (IEEE 1278.1, versions 6 and 7) to HLA 4 gateway federate for MicroRTI: entities, weapons fire and detonations, radios, translated both ways through the RPR FOM 2.0, without echoes."
+2026-12-18T14:54:00.679761Z,primateria-format-html,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,HTML decoder and encoder for the Primateria file converter
+2026-12-18T14:54:08.252298Z,nsh-icons-famicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Famicons for NSH: publisher SVG documents and static poses
+2026-12-18T14:55:35.347195Z,gpui-kms-mode,0.1.0-experimental,0,0,https://github.com/ignito-dev/gpui-kms,Driver-independent DRM and Vulkan display mode selection
+2026-12-18T14:55:36.289013Z,gpui-kms-renderer,0.1.0-experimental,0,0,https://github.com/ignito-dev/gpui-kms,GPUI 0.3.0 wgpu renderer adapted for caller-provided surfaces in gpui-kms
+2026-12-18T14:55:38.490386Z,gpui-kms,0.1.0-experimental,0,0,https://github.com/ignito-dev/gpui-kms,Fullscreen GPUI applications on Linux DRM/KMS with Vulkan and libinput
+2026-12-18T14:55:52.567115Z,grab_alloc,0.1.0,0,0,https://github.com/ClarityControl/grab-alloc,"A fast, no_std page allocator for x86_64"
+2026-12-18T14:56:39.939269Z,nimloth-xslt,0.1.0,0,0,https://github.com/BasementPilot/nimloth,XSLT 3.0 transformations for Nimloth
+2026-12-18T14:59:17.501925Z,dlm-core,0.3.1,0,0,https://github.com/muhammedbarghou/DLM,"Download engine behind dlm: resumable, segmented HTTP downloads with a queue, a speed limit and SHA-256 checks"
+2026-12-18T14:59:36.972352Z,dlm-cli,0.3.1,0,0,https://github.com/muhammedbarghou/DLM,"dlm, a download manager for Linux: progress bars, resume, parallel segments, a queue and a terminal UI"
+2026-12-18T15:03:54.070703Z,reforge-dpkg-conf,0.1.0,0,0,,"Parse Debian Dpkg::Conf option files, report skipped lines and preview the arguments dpkg-source takes from shared and local options."
+2026-12-18T15:04:08.014411Z,nsh-icons-fe,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Feather Icon for NSH: publisher SVG documents and static poses
+2026-12-18T15:04:08.500909Z,primateria-format-ini,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,INI decoder and encoder for the Primateria file converter
+2026-12-18T15:06:39.317795Z,sap-hdbhelper-rs,1.0.3,0,0,https://github.com/SAP-samples/hana-hdbext-promisfied-example,"Rust helper for SAP HANA — wraps hdbconnect/hdbconnect_async with VCAP_SERVICES environment resolution, SQL execution, and stored procedure support"
+2026-12-18T15:07:06.518648Z,nimloth-xquery,0.1.0,0,0,https://github.com/BasementPilot/nimloth,XQuery 3.1 for Nimloth
+2026-12-18T15:07:22.143665Z,tokito_ui,1.0.0,0,0,https://github.com/TokitoAI/ui,"TokitoUI: accessible, themeable components for egui. The interface library behind Tokito."
+2026-12-18T15:09:08.003131Z,compressllm-core,0.2.0,0,0,https://github.com/epistates/compressllm,Pure synchronous Sans-I/O kernel for CompressLLM vNext
+2026-12-18T15:09:10.427561Z,compressllm-compactors,0.2.0,0,0,https://github.com/epistates/compressllm,"Structure-aware segmenters, BYOC/ML compactors, risk-triggered ECC, prefetch routers, and Tier0Deterministic"
+2026-12-18T15:09:10.929844Z,compressllm-ffi,0.2.0,0,0,https://github.com/epistates/compressllm,"Synchronous JSON bridge, panic-safe C ABI, and Python/TypeScript bindings for the CompressLLM kernel"
+2026-12-18T15:09:11.348801Z,compressllm-store,0.2.0,0,0,https://github.com/epistates/compressllm,"Tenant-keyed CAS, SQLite + FTS5 index, per-blob crypto-shredding, and GC for CompressLLM vNext"
+2026-12-18T15:09:12.672739Z,compressllm-runtime,0.2.0,0,0,https://github.com/epistates/compressllm,"Async runtime driver, BYOC executor, provider KV-cache renderers, audit replay, scopes, and persona presets"
+2026-12-18T15:14:08.304256Z,nsh-icons-feather,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Feather Icons for NSH: publisher SVG documents and static poses
+2026-12-18T15:14:21.019369Z,primateria-format-jpeg,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"JPEG decoder (baseline, extended, progressive) and baseline encoder with 4:4:4, 4:2:2 or 4:2:0 for the Primateria file converter"
+2026-12-18T15:16:38.159759Z,reforge-dpkg-build-plan,0.1.0,0,0,,"Preview dpkg-buildpackage build types, debian/rules targets and dependency check flags from Debian build selectors."
+2026-12-18T15:17:41.530658Z,nimloth,0.1.0,0,0,https://github.com/BasementPilot/nimloth,"A zero-dependency XML processing engine written in pure Rust, targeting XPath 3.1, XSLT 3.0 and XQuery 3.1"
+2026-12-18T15:18:00.650207Z,revault_authenticator,0.1.1,0,0,https://github.com/onepub-dev/reVault,Native FIDO2 Profile authentication for reVault
