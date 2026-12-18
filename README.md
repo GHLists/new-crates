@@ -8,83 +8,77 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 10:21 UTC
+## Latest list — 2026-12-18 11:21 UTC
 
-New crates published between 2026-12-18 09:18 UTC and 2026-12-18 10:21 UTC.
+New crates published between 2026-12-18 10:21 UTC and 2026-12-18 11:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-18T10-21-49-27257Z.csv)
+[Full CSV](data/new-crates-2026-12-18T11-21-09-058242Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-18 09:19:02 | [ferrotwin-whisper](https://crates.io/crates/ferrotwin-whisper) | 0.6.0 | 0 | Speech to text on the phone from Rust: whisper.cpp through whisper-rs, from a g… |
-| 2026-12-18 09:23:50 | [rnkit-web](https://crates.io/crates/rnkit-web) | 0.1.0 | 0 | Browser support for Rust Native Kit |
-| 2026-12-18 09:26:09 | [aio-rs-kit](https://crates.io/crates/aio-rs-kit) | 0.8.0 | 0 | aio-rs kit: the view components built on air and aio-rs core |
-| 2026-12-18 09:27:06 | [naiad-mindmap](https://crates.io/crates/naiad-mindmap) | 0.1.0 | 0 | Mindmaps for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 09:29:29 | [reforge-systemd-timespan](https://crates.io/crates/reforge-systemd-timespan) | 0.1.0 | 0 | Check and normalize systemd time spans offline with microsecond values, infinit… |
-| 2026-12-18 09:33:50 | [rust-native-kit](https://crates.io/crates/rust-native-kit) | 0.1.0 | 0 | Build native apps for iOS, Android, macOS, Windows and the web in Rust |
-| 2026-12-18 09:33:55 | [abyss-wireguard](https://crates.io/crates/abyss-wireguard) | 3.3.0 | 0 | Userspace WireGuard over a connected datagram transport |
-| 2026-12-18 09:35:25 | [fynk](https://crates.io/crates/fynk) | 0.0.0 | 0 | Official Rust SDK for the fynk API (in preparation) |
-| 2026-12-18 09:36:02 | [aio-rs-testing](https://crates.io/crates/aio-rs-testing) | 0.8.0 | 0 | aio-rs test harnesses: in-process cells, UI tests, HTTP and sync servers in a s… |
-| 2026-12-18 09:37:03 | [edgr](https://crates.io/crates/edgr) | 0.1.0 | 0 | A command-line reader for SEC filings and financial statements with source acce… |
-| 2026-12-18 09:37:14 | [naiad-packet](https://crates.io/crates/naiad-packet) | 0.1.0 | 0 | Packet diagrams for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 09:37:23 | [rusty-ppu](https://crates.io/crates/rusty-ppu) | 0.1.0 | 0 | Console-style software PPU: 8x8 tile layers with scrolling, affine Mode 7 layer… |
-| 2026-12-18 09:37:25 | [tgram](https://crates.io/crates/tgram) | 0.1.1 | 0 | An unofficial Telegram CLI for reading conversations and verifying sends from y… |
-| 2026-12-18 09:38:33 | [offspring](https://crates.io/crates/offspring) | 0.1.0 | 0 | Child processes that stay contained, bounded, cancellable, and testable. |
-| 2026-12-18 09:41:10 | [reforge-systemd-conf-files](https://crates.io/crates/reforge-systemd-conf-files) | 0.1.0 | 0 | Resolve systemd configuration file precedence and masks from directory inventor… |
-| 2026-12-18 09:41:38 | [ghast-plugins](https://crates.io/crates/ghast-plugins) | 0.7.0 | 0 | Ready-made plugins for ghast bots (experimental): auto-eat, installed next to t… |
-| 2026-12-18 09:42:08 | [playact2-macros](https://crates.io/crates/playact2-macros) | 0.0.1 | 0 | Procedural macros for playact2 |
-| 2026-12-18 09:42:14 | [playact2](https://crates.io/crates/playact2) | 0.0.1 | 0 | Type-safe behavior tree engine for Rust, inspired by BehaviorTree.CPP |
-| 2026-12-18 09:42:25 | [playact2-config](https://crates.io/crates/playact2-config) | 0.0.1 | 0 | JSON, YAML, TOML, and RON tree definition loaders/writers for playact2 |
-| 2026-12-18 09:42:32 | [playact2-logger](https://crates.io/crates/playact2-logger) | 0.0.1 | 0 | Event loggers (JSONL, stdout, minitrace, .btlog, optional SQLite), replay, and… |
-| 2026-12-18 09:43:05 | [playact2-monitor](https://crates.io/crates/playact2-monitor) | 0.0.1 | 0 | WebSocket + JSON monitoring protocol for playact2: observation, interactive con… |
-| 2026-12-18 09:44:15 | [nsh-icons-cryptocurrency-color](https://crates.io/crates/nsh-icons-cryptocurrency-color) | 0.1.0 | 0 | Cryptocurrency Color Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 09:44:18 | [nsh-icons-cuida](https://crates.io/crates/nsh-icons-cuida) | 0.1.0 | 0 | Cuida Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 09:44:21 | [nsh-icons-dashicons](https://crates.io/crates/nsh-icons-dashicons) | 0.1.0 | 0 | Dashicons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 09:44:24 | [nsh-icons-devicon](https://crates.io/crates/nsh-icons-devicon) | 0.1.0 | 0 | Devicon for NSH: publisher SVG documents and static poses |
-| 2026-12-18 09:44:27 | [nsh-icons-devicon-line](https://crates.io/crates/nsh-icons-devicon-line) | 0.1.0 | 0 | Devicon Line for NSH: publisher SVG documents and static poses |
-| 2026-12-18 09:45:40 | [rconf_core](https://crates.io/crates/rconf_core) | 0.1.0 | 0 | TOML parsing core of rconf: turns a TOML file of env/default/type settings into… |
-| 2026-12-18 09:45:49 | [rconf_derive](https://crates.io/crates/rconf_derive) | 0.1.0 | 0 | Proc macros of rconf: generate typed configuration structs loaded from environm… |
-| 2026-12-18 09:47:22 | [naiad-pie](https://crates.io/crates/naiad-pie) | 0.1.0 | 0 | Pie charts for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 09:47:23 | [kobikom-laravel](https://crates.io/crates/kobikom-laravel) | 0.1.0 | 0 | Kobikom SMS sender and API client for Laravel Rust. |
-| 2026-12-18 09:48:57 | [ferrometrics](https://crates.io/crates/ferrometrics) | 0.1.0 | 0 | Statistical models for Rust whose results match Python statsmodels: linear regr… |
-| 2026-12-18 09:51:19 | [playact2-script](https://crates.io/crates/playact2-script) | 0.0.1 | 0 | Script expression engine and Script nodes for playact2 |
-| 2026-12-18 09:54:08 | [nsh-icons-devicon-original](https://crates.io/crates/nsh-icons-devicon-original) | 0.1.0 | 0 | Devicon Original for NSH: publisher SVG documents and static poses |
-| 2026-12-18 09:54:19 | [reforge-apt-phasing](https://crates.io/crates/reforge-apt-phasing) | 0.1.0 | 0 | Explain APT phased update decisions offline from source versions, machine IDs,… |
-| 2026-12-18 09:54:47 | [psefo](https://crates.io/crates/psefo) | 0.1.0 | 0 | Psefo, a language for verifiable claims: what a sentence states, checked agains… |
-| 2026-12-18 09:55:04 | [psefo-neural](https://crates.io/crates/psefo-neural) | 0.1.0 | 0 | Pure-Rust neuro-symbolic layers around Psefo: claim detection, in-process RLVR… |
-| 2026-12-18 09:55:10 | [psefo-ledger](https://crates.io/crates/psefo-ledger) | 0.1.0 | 0 | Append-only cryptographic claim transparency ledger for Psefo (RFC 6962 Merkle… |
-| 2026-12-18 09:55:47 | [mezon-mmn](https://crates.io/crates/mezon-mmn) | 0.1.0 | 0 | MMN token transfer client for Mezon: ephemeral Ed25519 keys, ZK proofs and JSON… |
-| 2026-12-18 09:55:48 | [mezon-protocol](https://crates.io/crates/mezon-protocol) | 0.1.0 | 0 | Protobuf wire types for the Mezon realtime and REST protocol (generated at buil… |
-| 2026-12-18 09:55:52 | [mezon-sdk](https://crates.io/crates/mezon-sdk) | 0.1.0 | 0 | Async Rust SDK for building bots and apps on the Mezon platform (work in progre… |
-| 2026-12-18 09:57:32 | [naiad-quadrant](https://crates.io/crates/naiad-quadrant) | 0.1.0 | 0 | Quadrant charts for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 10:01:43 | [playact2-xml](https://crates.io/crates/playact2-xml) | 0.0.1 | 0 | BehaviorTree.CPP v4 compatible XML loader and writer for playact2 |
-| 2026-12-18 10:04:08 | [nsh-icons-devicon-plain](https://crates.io/crates/nsh-icons-devicon-plain) | 0.1.0 | 0 | Devicon Plain for NSH: publisher SVG documents and static poses |
-| 2026-12-18 10:04:40 | [entelechy-host](https://crates.io/crates/entelechy-host) | 0.2.0 | 0 | Entelechy Host Core: primitive resources with explicit ownership and budgets |
-| 2026-12-18 10:04:42 | [entelechy-std-packages](https://crates.io/crates/entelechy-std-packages) | 0.2.0 | 0 | Built-in standard atom packages (.entpkg) bundled for zero-config cargo install |
-| 2026-12-18 10:04:47 | [entelechy-abi](https://crates.io/crates/entelechy-abi) | 0.2.0 | 0 | Entelechy Capability ABI: the world a Kernel is allowed to see |
-| 2026-12-18 10:04:48 | [entelechy-formats](https://crates.io/crates/entelechy-formats) | 0.2.0 | 0 | Entelechy file formats: PNG, PPM, WAV and base64, decoded to and encoded from H… |
-| 2026-12-18 10:04:52 | [entelechy-import](https://crates.io/crates/entelechy-import) | 0.2.0 | 0 | The importer: brings models and sounds in as the Host's files, from outside the… |
-| 2026-12-18 10:06:08 | [reforge-systemd-argv](https://crates.io/crates/reforge-systemd-argv) | 0.1.0 | 0 | Preview systemd service argument expansion from an explicit environment and rep… |
-| 2026-12-18 10:06:40 | [libclm](https://crates.io/crates/libclm) | 0.1.0 | 0 | Library for working with Chain Language Models |
-| 2026-12-18 10:07:06 | [tauri-plugin-fission](https://crates.io/crates/tauri-plugin-fission) | 0.1.2 | 0 | Fission analytics for Tauri v2 apps: sessions, lifecycle, custom events and cra… |
-| 2026-12-18 10:07:40 | [naiad-radar](https://crates.io/crates/naiad-radar) | 0.1.0 | 0 | Radar charts for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 10:08:01 | [xlss-core](https://crates.io/crates/xlss-core) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
-| 2026-12-18 10:09:46 | [rconf_env_core](https://crates.io/crates/rconf_env_core) | 0.1.1 | 0 | TOML parsing core of rconf_env: turns a TOML file of env/default/type settings… |
-| 2026-12-18 10:09:55 | [rconf_env_derive](https://crates.io/crates/rconf_env_derive) | 0.1.1 | 0 | Proc macros of rconf_env: generate typed configuration structs loaded from envi… |
-| 2026-12-18 10:10:00 | [rconf_env](https://crates.io/crates/rconf_env) | 0.2.0 | 0 | rconf_env generates typed configuration structs from a TOML file and loads them… |
-| 2026-12-18 10:10:14 | [xlss-dom](https://crates.io/crates/xlss-dom) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
-| 2026-12-18 10:10:33 | [xlss-html](https://crates.io/crates/xlss-html) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
-| 2026-12-18 10:10:50 | [vdiff](https://crates.io/crates/vdiff) | 0.1.0 | 0 | A video diffed against itself: a contact sheet of the frames where the picture… |
-| 2026-12-18 10:11:31 | [xlss-text](https://crates.io/crates/xlss-text) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
-| 2026-12-18 10:14:08 | [nsh-icons-dinkie-icons](https://crates.io/crates/nsh-icons-dinkie-icons) | 0.1.0 | 0 | Dinkie Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 10:14:35 | [supergross-macros](https://crates.io/crates/supergross-macros) | 1.0.0 | 0 | Procedural macros for closures in supergross |
-| 2026-12-18 10:14:38 | [supergross](https://crates.io/crates/supergross) | 1.0.0 | 0 | Fast and general numerical solvers for studying cold-atom systems |
-| 2026-12-18 10:15:40 | [entelechy-ir](https://crates.io/crates/entelechy-ir) | 0.2.0 | 0 | Entelechy IR: typed, SSA-like, backend-neutral Kernel representation |
-| 2026-12-18 10:16:22 | [linux-memory](https://crates.io/crates/linux-memory) | 0.2.0 | 0 | A minimalist and simple library focused on memory management for Linux processe… |
-| 2026-12-18 10:16:44 | [reforge-journald-rate-limit](https://crates.io/crates/reforge-journald-rate-limit) | 0.1.0 | 0 | Replay systemd-journald rate limits offline to predict which messages are suppr… |
-| 2026-12-18 10:17:49 | [naiad-railroad](https://crates.io/crates/naiad-railroad) | 0.1.0 | 0 | Railroad diagrams (railroad, EBNF, ABNF and PEG) for naiad, a port of Mermaid v… |
-| 2026-12-18 10:18:35 | [daychain](https://crates.io/crates/daychain) | 0.1.0 | 0 | A lightweight Roblox toolchain manager |
-| 2026-12-18 10:19:32 | [brepx](https://crates.io/crates/brepx) | 0.1.0 | 0 | A Rust B-Rep geometry kernel with integer-lattice coordinates, offering primiti… |
+| 2026-12-18 10:23:06 | [traceflow-sdk](https://crates.io/crates/traceflow-sdk) | 0.1.0 | 0 | Async Rust client for the Smartness Traceflow audit log, traces, steps and logs |
+| 2026-12-18 10:24:08 | [nsh-icons-doodle-icons](https://crates.io/crates/nsh-icons-doodle-icons) | 0.1.0 | 0 | Oreo Doodle Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 10:26:32 | [entelechy-language](https://crates.io/crates/entelechy-language) | 0.2.0 | 0 | Minimal .ent Kernel language frontend: lexer, parser, AST |
+| 2026-12-18 10:28:07 | [naiad-raster](https://crates.io/crates/naiad-raster) | 0.1.0 | 0 | PNG and JPEG output for naiad, a Rust port of Mermaid v13: draws naiad's SVG wi… |
+| 2026-12-18 10:28:19 | [kmipkit-cli](https://crates.io/crates/kmipkit-cli) | 1.1.0 | 0 | kmipkit: the command line of KMIPKit, for administrators and scripts: keys, env… |
+| 2026-12-18 10:29:34 | [reforge-dpkg-conffile-plan](https://crates.io/crates/reforge-dpkg-conffile-plan) | 0.1.0 | 0 | Preview Debian dpkg conffile prompts and backup actions from three file identit… |
+| 2026-12-18 10:29:39 | [prl_runtime](https://crates.io/crates/prl_runtime) | 0.1.1 | 0 | Runtime library for parsers generated by 'prl' |
+| 2026-12-18 10:30:05 | [prl](https://crates.io/crates/prl) | 0.1.1 | 0 | LL(k) parser generator for Rust |
+| 2026-12-18 10:34:09 | [nsh-icons-duo-icons](https://crates.io/crates/nsh-icons-duo-icons) | 0.1.0 | 0 | Duoicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 10:37:03 | [damirror-state](https://crates.io/crates/damirror-state) | 0.1.0-alpha.1 | 0 | Headless immutable editor state, transactions, facets, and extension engine for… |
+| 2026-12-18 10:37:22 | [damirror-view](https://crates.io/crates/damirror-view) | 0.1.0-alpha.1 | 0 | GPUI view, layout, decorations, and input handling for damirror |
+| 2026-12-18 10:37:27 | [entelechy-compiler](https://crates.io/crates/entelechy-compiler) | 0.2.0 | 0 | Compiles .ent sources into validated Entelechy IR |
+| 2026-12-18 10:37:41 | [damirror-commands](https://crates.io/crates/damirror-commands) | 0.1.0-alpha.1 | 0 | Standard editing commands, default keymaps, and coalescing undo/redo history fo… |
+| 2026-12-18 10:37:57 | [crapy](https://crates.io/crates/crapy) | 0.2.1 | 0 | Check function complexity, structure and test coverage across languages with a… |
+| 2026-12-18 10:37:58 | [damirror-autocomplete](https://crates.io/crates/damirror-autocomplete) | 0.1.0-alpha.1 | 0 | Pluggable autocomplete & slash-command engine for damirror |
+| 2026-12-18 10:38:16 | [damirror-search](https://crates.io/crates/damirror-search) | 0.1.0-alpha.1 | 0 | Official Find & Replace and multi-cursor Select Next Occurrence plugin for dami… |
+| 2026-12-18 10:38:17 | [naiad-requirement](https://crates.io/crates/naiad-requirement) | 0.1.0 | 0 | Requirement diagrams for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 10:40:05 | [xlss-style](https://crates.io/crates/xlss-style) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
+| 2026-12-18 10:40:22 | [engram_dview](https://crates.io/crates/engram_dview) | 0.1.0 | 0 | Graded text-to-SQL memory: retrieve verified reuse, few-shot SQL examples, or a… |
+| 2026-12-18 10:40:23 | [xlss-layout](https://crates.io/crates/xlss-layout) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
+| 2026-12-18 10:40:33 | [xlss-paint](https://crates.io/crates/xlss-paint) | 0.8.0-beta | 0 | A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine)… |
+| 2026-12-18 10:41:06 | [reforge-dpkg-path-filter](https://crates.io/crates/reforge-dpkg-path-filter) | 0.1.0 | 0 | Preview dpkg path exclusions and explain which rule keeps or drops a package en… |
+| 2026-12-18 10:43:13 | [bivrotha](https://crates.io/crates/bivrotha) | 0.3.0 | 0 | Server-side Rust client for sending consent-gated events to Bivrotha. |
+| 2026-12-18 10:43:57 | [anarchitects-modeling-core](https://crates.io/crates/anarchitects-modeling-core) | 0.0.1 | 0 | Core modeling identities, values and structural validation. |
+| 2026-12-18 10:44:08 | [nsh-icons-ei](https://crates.io/crates/nsh-icons-ei) | 0.1.0 | 0 | Evil Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 10:44:40 | [libnothing](https://crates.io/crates/libnothing) | 0.0.0 | 0 | Reserved for the Nothing project's Rust distribution. |
+| 2026-12-18 10:47:19 | [ov02c10](https://crates.io/crates/ov02c10) | 0.1.0 | 0 | no_std async driver for the OmniVision OV02C10 2 MP MIPI-CSI camera sensor, ove… |
+| 2026-12-18 10:47:24 | [esp32p4-isp](https://crates.io/crates/esp32p4-isp) | 0.1.0 | 0 | no_std driver for the ESP32-P4 image signal processor: RAW Bayer to RGB565, whi… |
+| 2026-12-18 10:48:24 | [naiad-sankey](https://crates.io/crates/naiad-sankey) | 0.1.0 | 0 | Sankey diagrams for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 10:48:28 | [entelechy-pq](https://crates.io/crates/entelechy-pq) | 0.2.0 | 0 | Zero-dependency, pure safe-Rust NIST FIPS 202/204/205 post-quantum cryptography… |
+| 2026-12-18 10:48:50 | [damirror](https://crates.io/crates/damirror) | 0.1.0-alpha.1 | 0 | Extensible, CodeMirror-inspired editor component for GPUI |
+| 2026-12-18 10:49:53 | [anarchitects-modeling-metamodel](https://crates.io/crates/anarchitects-modeling-metamodel) | 0.0.1 | 0 | Modeling profiles, semantic validation and document operations. |
+| 2026-12-18 10:54:08 | [nsh-icons-el](https://crates.io/crates/nsh-icons-el) | 0.1.0 | 0 | Elusive Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 10:54:13 | [reforge-systemd-hwaddr](https://crates.io/crates/reforge-systemd-hwaddr) | 0.1.0 | 0 | Parse systemd network match addresses into bytes and normalize Ethernet, Infini… |
+| 2026-12-18 10:56:18 | [most-mod-fetch](https://crates.io/crates/most-mod-fetch) | 0.1.0 | 0 | Direct mod list and file fetcher for Lesta Most Korabli & Most Tanki, bypassing… |
+| 2026-12-18 10:57:25 | [orkes_extension](https://crates.io/crates/orkes_extension) | 0.1.0 | 0 | The API Orkes extensions are built on: the manifest, the export! macro and the… |
+| 2026-12-18 10:58:32 | [naiad-sequence](https://crates.io/crates/naiad-sequence) | 0.1.0 | 0 | Sequence diagrams for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 10:59:34 | [entelechy-rules](https://crates.io/crates/entelechy-rules) | 0.2.0 | 0 | The rules of Kernel execution every backend keeps: invocations, addresses, comb… |
+| 2026-12-18 11:01:12 | [i3-here](https://crates.io/crates/i3-here) | 0.3.1 | 0 | command wrapper utility for i3wm to open windows at the launching terminal |
+| 2026-12-18 11:03:50 | [reforge-systemd-hostname](https://crates.io/crates/reforge-systemd-hostname) | 0.1.0 | 0 | Preview how systemd reads /etc/hostname from a disk image and detect changes to… |
+| 2026-12-18 11:03:50 | [flat-rpc-compiler](https://crates.io/crates/flat-rpc-compiler) | 0.1.0-beta.1 | 0 | FlatBuffers schema compiler for flat-rpc bindings |
+| 2026-12-18 11:03:50 | [flat-rpc-core](https://crates.io/crates/flat-rpc-core) | 0.1.0-beta.1 | 0 | Binary framing for flat-rpc |
+| 2026-12-18 11:03:51 | [flat-rpc-build](https://crates.io/crates/flat-rpc-build) | 0.1.0-beta.1 | 0 | Cargo build script support for flat-rpc bindings |
+| 2026-12-18 11:03:51 | [flat-rpc-cli](https://crates.io/crates/flat-rpc-cli) | 0.1.0-beta.1 | 0 | Command-line generator for flat-rpc Rust and TypeScript bindings |
+| 2026-12-18 11:03:52 | [flat-rpc-server](https://crates.io/crates/flat-rpc-server) | 0.1.0-beta.1 | 0 | Transport-independent unary flat-rpc server |
+| 2026-12-18 11:04:08 | [nsh-icons-emblemicons](https://crates.io/crates/nsh-icons-emblemicons) | 0.1.0 | 0 | Emblemicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 11:04:20 | [galv-core](https://crates.io/crates/galv-core) | 0.1.0 | 0 | Core pass contracts, workspace graph, and telemetry types for Galvanize (galv) |
+| 2026-12-18 11:04:44 | [galv-engine](https://crates.io/crates/galv-engine) | 0.1.0 | 0 | Shared Cargo pipeline runner, linker timing shims, and comparison engine for Ga… |
+| 2026-12-18 11:05:09 | [bitcoin-p2mr-units](https://crates.io/crates/bitcoin-p2mr-units) | 0.8.0 | 0 | Basic Bitcoin numeric units such as amount |
+| 2026-12-18 11:05:11 | [galv-ui](https://crates.io/crates/galv-ui) | 0.1.0 | 0 | Terminal report and live progress views for Galvanize (galv) |
+| 2026-12-18 11:05:14 | [bitcoin-p2mr-primitives](https://crates.io/crates/bitcoin-p2mr-primitives) | 0.33.0-beta-p2mr-pq… | 0 | Primitive types used by the rust-bitcoin ecosystem |
+| 2026-12-18 11:05:47 | [galv-passes](https://crates.io/crates/galv-passes) | 0.1.0 | 0 | Composable Rust build and test optimization passes for Galvanize (galv) |
+| 2026-12-18 11:06:23 | [galv](https://crates.io/crates/galv) | 0.1.0 | 0 | Modular, Cargo-native build, run, and test accelerator for Rust (Galvanize) |
+| 2026-12-18 11:08:41 | [naiad-state](https://crates.io/crates/naiad-state) | 0.1.0 | 0 | State diagrams for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 11:10:20 | [entelechy-cpu](https://crates.io/crates/entelechy-cpu) | 0.2.0 | 0 | CPU backend: executes validated Entelechy IR through the Capability ABI |
+| 2026-12-18 11:11:50 | [flat-rpc-websocket](https://crates.io/crates/flat-rpc-websocket) | 0.1.0-beta.1 | 0 | WebSocket transport for flat-rpc servers |
+| 2026-12-18 11:14:08 | [nsh-icons-emojione](https://crates.io/crates/nsh-icons-emojione) | 0.1.0 | 0 | Emoji One (Colored) for NSH: publisher SVG documents and static poses |
+| 2026-12-18 11:15:50 | [reforge-systemd-specifier](https://crates.io/crates/reforge-systemd-specifier) | 0.1.0 | 0 | Expand systemd percent specifiers from a supplied table, detect unknown keys an… |
+| 2026-12-18 11:18:48 | [naiad-timeline](https://crates.io/crates/naiad-timeline) | 0.1.0 | 0 | Timelines for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 11:19:27 | [curs3d](https://crates.io/crates/curs3d) | 0.1.0 | 0 | Run any command under hostile but realistic conditions and report what broke. |
+| 2026-12-18 11:20:15 | [bitcoin-p2mr-key-expression](https://crates.io/crates/bitcoin-p2mr-key-expression) | 0.1.0 | 0 | Bitcoin key expression and deterministic derivation |
+| 2026-12-18 11:20:18 | [bitcoin-p2mr-taproot-primitives](https://crates.io/crates/bitcoin-p2mr-taproot-primitives) | 0.1.0 | 0 | Taproot stuff destined for bitcoin-primitives |
+| 2026-12-18 11:20:36 | [flat-rpc](https://crates.io/crates/flat-rpc) | 0.1.0-beta.1 | 0 | Rust runtime for flat-rpc with optional WebSocket transport |
 
 ## Data source
 
