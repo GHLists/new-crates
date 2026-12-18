@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T01:19:49.060615Z,xen-kit,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,"Standard components for the XEN UI engine: button, switch, slider, tabs, text field, list, dialog, with an explicit theme"
+2026-12-18T01:19:54.528938Z,xen-vector,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,"SVG reader for the XEN UI engine: the painted outlines of a file as one tintable vector shape; no rasterizer, text or images"
+2026-12-18T01:23:41.85649Z,rnkit-animation,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Springs, curves and transitions for Rust Native Kit"
+2026-12-18T01:23:47.086539Z,nxrt-quantization,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Shared audited quantization tables and scalar codecs for ONNX Runtime
+2026-12-18T01:26:50.943832Z,gpui-android-preview,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,"Draws a gpui-android app's screen as an SVG or a PNG on a desktop, and taps it, without Android."
+2026-12-18T01:27:07.933179Z,numfacts,0.0.2,0,0,https://github.com/mckernant1/numfacts,A tool to get fun facts about numbers!
+2026-12-18T01:27:28.172624Z,daemonic_compiler,3.1.1,0,0,https://gitlab.com/meph-group/daemonic-compiler,"DaemonicC: Daemonic rustc fork (compiler introspection), extracted from the Shade"
+2026-12-18T01:31:02.431092Z,xen-terminal,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,Terminal input component for the XEN UI engine: inline draft and direct key input placed on a character grid; no VT parser or transport
+2026-12-18T01:32:31.632312Z,svg2epilog,0.1.0,0,0,https://github.com/sameer/svg2gcode,Convert SVG file to Epilog mini laser cutter job files
+2026-12-18T01:32:37.34183Z,upsave,0.1.0,0,0,https://github.com/Berack96/upsave,Save system for games with versioned migrations
+2026-12-18T01:32:39.730442Z,upsave-derive,0.1.0,0,0,https://github.com/Berack96/upsave,Derive macros of upsave
+2026-12-18T01:33:41.711976Z,rnkit-style,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Colors, gradients and text styles for Rust Native Kit"
+2026-12-18T01:33:47.185492Z,nxrt-hostmon,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"Foreign-CPU contention on a process's confined core set, for trustworthy benchmarks"
+2026-12-18T01:35:28.296467Z,toshi-code-search-workspace,0.1.1,0,0,https://github.com/toshicloud/code-search,"Workspace search, navigation, and AST outlines over a caller-provided filesystem"
+2026-12-18T01:35:52.210667Z,toshi-code-search-server,0.1.1,0,0,https://github.com/toshicloud/code-search,Warm stdio code search server with disk-backed indexing and prewarming
+2026-12-18T01:36:47.776779Z,gpui-android-video,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,A gpui-android plugin that plays a video with Media3's ExoPlayer and shows it in Android views.
+2026-12-18T01:42:07.276028Z,xen-meter,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,"Frame meter for the XEN UI engine: what the frames of a run cost, as numbers and as a strip an application places"
+2026-12-18T01:43:44.371625Z,rnkit-view,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,The View trait and modifiers of Rust Native Kit
+2026-12-18T01:43:46.981525Z,nxrt-operator-selection,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Shared native execution-provider operator selection catalog
+2026-12-18T01:46:50.035253Z,gpui-android-webview,0.4.2,0,0,https://github.com/namecallfilter/gpui-android,A gpui-android plugin that shows web pages in Android WebViews.
+2026-12-18T01:48:56.419802Z,auto-updater,0.2.9,0,0,https://github.com/mckernant1/auto-updater,Automatically run maintinence scripts on startup
+2026-12-18T01:53:12.89136Z,xen-fonts,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,"Application-owned font discovery, queries and outline fallback for XEN"
+2026-12-18T01:53:44.113352Z,rnkit-components,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,The text and button views of Rust Native Kit
+2026-12-18T01:54:20.84919Z,nxrt-ep-cpu,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,CPU execution provider for the ORT 2.0 runtime
+2026-12-18T01:57:52.810115Z,bobr-config,0.1.14,0,0,https://github.com/aleksey-makarov/bobr,Terminal configuration editor and file generator for Nickel projects.
+2026-12-18T01:59:52.71863Z,fused,0.0.1,0,0,https://github.com/phphackerr/fused,Public facade for the Fused GUI framework.
+2026-12-18T01:59:53.828477Z,fused-compiler,0.0.1,0,0,https://github.com/phphackerr/fused,Parser and Rust code generator for .fused files.
+2026-12-18T01:59:54.643659Z,fused-core,0.0.1,0,0,https://github.com/phphackerr/fused,"Fused runtime for DOM management, event handling, and rendering."
+2026-12-18T02:03:42.273922Z,rnkit-renderer,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,The interface between Rust Native Kit and a platform
+2026-12-18T02:03:47.25618Z,nxrt-eager,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,Eager (single-op) execution engine for the ORT 2.0 runtime: dispatch individual ONNX ops to EP kernels without building a graph (docs/execution/EAGER.md)
+2026-12-18T02:04:17.968493Z,xen-reach,0.1.0-dev.1,0,0,https://github.com/axxa-dev/Xen,A leading-edge selection marker for the XEN component kit
+2026-12-18T02:06:19.662919Z,substratum-lexicons,0.1.8,0,0,https://tangled.org/straiforos.tngl.sh/substratum.cloud,AT Protocol lexicon record types and validators for substratum.cloud
+2026-12-18T02:08:54.996783Z,ltar,0.4.46,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"A tar archive reader and writer (tar 0.4.46 from tar-rs, in znippy-zoomies). It does not handle compression, and it is abstract over all I/O readers and writers."
+2026-12-18T02:11:10.550617Z,tensorun-slim,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun slimming: GGUF quantization levels, size and RAM estimates, a level recommender, a GGUF writer with the k-quants in Rust, and a GGUF header reader"
+2026-12-18T02:11:16.775585Z,tensorun-diffusion,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun diffusion: noise schedules and samplers, pixel-art sprites as image tensors, PNG output and image checks (palette, symmetry, novelty)"
+2026-12-18T02:12:29.870704Z,tensorun-vllm,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,An inference engine in Rust for every GPU: a CPU reference that matches llama.cpp (stage 1) and cubecl GPU kernels in progress; see docs/roadmap/engine/
+2026-12-18T02:12:59.086456Z,tensorun-fleet,0.1.0,0,0,https://github.com/TensorunLabs/tensorun,"Tensorun's fleet logic with no I/O: wire messages and topics, job and lease state machines, the scheduler, presence policy, grading, and a simulated fleet on virtual time"
+2026-12-18T02:13:42.270816Z,rnkit-dispatch,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Wakes the UI thread of a Rust Native Kit app from a worker
+2026-12-18T02:13:47.445972Z,nxrt-cuda-memory,0.1.0-dev.7,0,0,https://github.com/justinchuby/nxrt,"CUDA device memory for the ORT 2.0 runtime: allocators, virtual memory, and governor accounting, separate from operator implementations"
