@@ -8,63 +8,83 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 07:22 UTC
+## Latest list — 2026-12-18 08:18 UTC
 
-New crates published between 2026-12-18 06:21 UTC and 2026-12-18 07:22 UTC.
+New crates published between 2026-12-18 07:22 UTC and 2026-12-18 08:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-18T07-22-05-812006Z.csv)
+[Full CSV](data/new-crates-2026-12-18T08-18-48-655521Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-18 06:23:54 | [cubiomes_rs](https://crates.io/crates/cubiomes_rs) | 0.1.0 | 0 | A Rust port of cubiomes: Minecraft Java Edition biome, terrain, structure and l… |
-| 2026-12-18 06:24:08 | [nsh-icons-catppuccin](https://crates.io/crates/nsh-icons-catppuccin) | 0.1.0 | 0 | Catppuccin Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 06:26:34 | [ferrotwin-cli](https://crates.io/crates/ferrotwin-cli) | 0.6.0 | 0 | ferrotwin: builds an app written in Rust into an Android and an iOS app |
-| 2026-12-18 06:29:06 | [reforge-apt-rred](https://crates.io/crates/reforge-apt-rred) | 0.1.0 | 0 | Apply a decompressed Debian APT PDiff to cached package index bytes using restr… |
-| 2026-12-18 06:29:11 | [img2lv](https://crates.io/crates/img2lv) | 0.0.0 | 0 | Placeholder for setting up OIDC trusted publishing. |
-| 2026-12-18 06:34:08 | [nsh-icons-charm](https://crates.io/crates/nsh-icons-charm) | 0.1.0 | 0 | Charm Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 06:36:47 | [ferrotwin-contacts](https://crates.io/crates/ferrotwin-contacts) | 0.6.0 | 0 | Pick a person from the address book with the platform's own picker |
-| 2026-12-18 06:38:04 | [astrake-license-guard](https://crates.io/crates/astrake-license-guard) | 0.1.0 | 0 | Multi-product RFC 8032 Ed25519 air-gapped license guard with SMBIOS+OS hardware… |
-| 2026-12-18 06:40:52 | [reforge-dpkg-status](https://crates.io/crates/reforge-dpkg-status) | 0.1.0 | 0 | Decode Debian dpkg Status fields and three-byte dpkg-query abbreviations into t… |
-| 2026-12-18 06:44:08 | [nsh-icons-ci](https://crates.io/crates/nsh-icons-ci) | 0.1.0 | 0 | coolicons v4 for NSH: publisher SVG documents and static poses |
-| 2026-12-18 06:44:50 | [yah-fleet-grants](https://crates.io/crates/yah-fleet-grants) | 0.10.0 | 0 | fleet-infra's grants.toml: per-camp path-glob write scopes, admin and expiry, p… |
-| 2026-12-18 06:44:52 | [yah-stripe-wire](https://crates.io/crates/yah-stripe-wire) | 0.10.0 | 0 | Stripe wire primitives shared by yah's own billing (control-plane) and yubaba's… |
-| 2026-12-18 06:47:01 | [ferrotwin-haptics](https://crates.io/crates/ferrotwin-haptics) | 0.6.0 | 0 | The phone's haptics from Rust: a warning tap, an error, an alarm buzz |
-| 2026-12-18 06:51:02 | [reforge-dpkg-events](https://crates.io/crates/reforge-dpkg-events) | 0.1.0 | 0 | Decode dpkg --status-fd progress, state changes, errors and configuration file… |
-| 2026-12-18 06:51:24 | [astrake-tauri-updater](https://crates.io/crates/astrake-tauri-updater) | 0.1.0 | 0 | Reusable Tauri v2 safe-update orchestrator with preflight hooks, database backu… |
-| 2026-12-18 06:54:09 | [nsh-icons-cib](https://crates.io/crates/nsh-icons-cib) | 0.1.0 | 0 | CoreUI Brands for NSH: publisher SVG documents and static poses |
-| 2026-12-18 06:55:10 | [motherbox](https://crates.io/crates/motherbox) | 0.1.1 | 0 | MotherBox: exact integer polyhedron mesh kernel (CSR half-edge) -- lossless sto… |
-| 2026-12-18 06:57:14 | [ferrotwin-http](https://crates.io/crates/ferrotwin-http) | 0.6.0 | 0 | HTTP from Rust, through a Rust client (ureq + rustls) or the platform's (HttpUR… |
-| 2026-12-18 07:03:34 | [ka-passport](https://crates.io/crates/ka-passport) | 0.15.1 | 0 | ka passport: subscription OAuth token sources (Claude Pro/Max) over the OS keyr… |
-| 2026-12-18 07:04:08 | [nsh-icons-cif](https://crates.io/crates/nsh-icons-cif) | 0.1.0 | 0 | CoreUI Flags for NSH: publisher SVG documents and static poses |
-| 2026-12-18 07:04:10 | [naiad-core](https://crates.io/crates/naiad-core) | 0.1.0 | 0 | DOM-free core of naiad, a Rust port of Mermaid v13: preprocessing, text measure… |
-| 2026-12-18 07:04:23 | [naiad-agentflow](https://crates.io/crates/naiad-agentflow) | 0.1.0 | 0 | Agentflow diagrams for naiad (a port of @mermaid-js/diagram-agentflow). |
-| 2026-12-18 07:04:28 | [naiad-architecture](https://crates.io/crates/naiad-architecture) | 0.1.0 | 0 | Architecture diagrams for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 07:04:33 | [naiad-block](https://crates.io/crates/naiad-block) | 0.1.0 | 0 | Block diagrams for naiad (a port of @mermaid-js/diagram-block). |
-| 2026-12-18 07:04:38 | [reforge-systemd-rlimit](https://crates.io/crates/reforge-systemd-rlimit) | 0.1.0 | 0 | Parse systemd Limit directives into numeric soft and hard resource limits and f… |
-| 2026-12-18 07:04:40 | [naiad-c4](https://crates.io/crates/naiad-c4) | 0.1.0 | 0 | C4 diagrams for naiad (a port of @mermaid-js/diagram-c4). |
-| 2026-12-18 07:05:23 | [kinetio-http-build](https://crates.io/crates/kinetio-http-build) | 0.1.0 | 0 | Generate kinetio-http messages and gRPC services from .proto files, in build.rs. |
-| 2026-12-18 07:05:23 | [kinetio-http-compress](https://crates.io/crates/kinetio-http-compress) | 0.1.0 | 0 | From-scratch DEFLATE and gzip (RFC 1951, RFC 1952) for kinetio-http. |
-| 2026-12-18 07:05:23 | [kinetio-http-core](https://crates.io/crates/kinetio-http-core) | 0.1.0 | 0 | HTTP types shared by every kinetio-http crate: method, status, headers, request… |
-| 2026-12-18 07:05:24 | [kinetio-http-json](https://crates.io/crates/kinetio-http-json) | 0.1.0 | 0 | A from-scratch JSON reader and writer for kinetio-http (RFC 8259). |
-| 2026-12-18 07:05:24 | [kinetio-http-macros](https://crates.io/crates/kinetio-http-macros) | 0.1.0 | 0 | Derive macros for kinetio-http, written on proc_macro alone. |
-| 2026-12-18 07:06:10 | [rnkit-apple-sdk](https://crates.io/crates/rnkit-apple-sdk) | 0.1.0 | 0 | Rust bindings for the Apple APIs that the objc2 crates leave out |
-| 2026-12-18 07:06:16 | [rnkit-canvas](https://crates.io/crates/rnkit-canvas) | 0.1.0 | 0 | Vector drawing surface for Rust Native Kit apps |
-| 2026-12-18 07:06:20 | [rnkit-list](https://crates.io/crates/rnkit-list) | 0.1.0 | 0 | Lists and grids for Rust Native Kit that build only what is visible |
-| 2026-12-18 07:06:23 | [rnkit-swift-bindgen](https://crates.io/crates/rnkit-swift-bindgen) | 0.1.0 | 0 | Writes the Swift and Rust code behind rnkit-swift-sdk |
-| 2026-12-18 07:07:28 | [ferrotwin-installer](https://crates.io/crates/ferrotwin-installer) | 0.6.0 | 0 | Install an APK from Rust (an app updating itself): PackageInstaller sessions, s… |
-| 2026-12-18 07:07:35 | [boatswain](https://crates.io/crates/boatswain) | 0.1.0 | 0 | A reusable library for building cargo xtask runners. |
-| 2026-12-18 07:12:36 | [backdrill](https://crates.io/crates/backdrill) | 0.5.0 | 0 | Restore CI for backups: scheduled restore drills with assertions, measured RTO,… |
-| 2026-12-18 07:13:46 | [rnkit-task](https://crates.io/crates/rnkit-task) | 0.1.0 | 0 | Async tasks that end with their screen, for Rust Native Kit |
-| 2026-12-18 07:14:08 | [nsh-icons-cil](https://crates.io/crates/nsh-icons-cil) | 0.1.0 | 0 | CoreUI Free for NSH: publisher SVG documents and static poses |
-| 2026-12-18 07:14:41 | [cad-bridge-core](https://crates.io/crates/cad-bridge-core) | 0.1.0 | 0 | Document DOM, DWG version types and BRMR audit for cad-bridge |
-| 2026-12-18 07:14:48 | [cad-bridge-rs](https://crates.io/crates/cad-bridge-rs) | 0.1.0 | 0 | Reed-Solomon (255,239) and (255,251) codec for DWG system and data pages |
-| 2026-12-18 07:14:48 | [naiad-class](https://crates.io/crates/naiad-class) | 0.1.0 | 0 | Class diagrams for naiad, a Rust port of Mermaid v13. |
-| 2026-12-18 07:14:54 | [cad-bridge-lz77](https://crates.io/crates/cad-bridge-lz77) | 0.1.0 | 0 | LZ77 decompression for DWG R18 (R2004) and R21 (R2007+) sections |
-| 2026-12-18 07:15:02 | [cad-bridge-bits](https://crates.io/crates/cad-bridge-bits) | 0.1.0 | 0 | Bitstream reader and DWG BITCODE codecs (B/BB/BS/BL/BD/DD/MC/MS/H/CMC) |
-| 2026-12-18 07:15:09 | [cad-bridge-dxf](https://crates.io/crates/cad-bridge-dxf) | 0.1.0 | 0 | ASCII DXF writer for the cad-bridge document DOM |
-| 2026-12-18 07:15:31 | [reforge-systemd-fstab](https://crates.io/crates/reforge-systemd-fstab) | 0.1.0 | 0 | Inspect systemd mount and swap flags in an fstab options field and extract repe… |
-| 2026-12-18 07:15:56 | [talos-plugin-testkit](https://crates.io/crates/talos-plugin-testkit) | 0.12.0-preview.2 | 0 | Standalone contract checker for Talos development bundles |
-| 2026-12-18 07:17:42 | [ferrotwin-links](https://crates.io/crates/ferrotwin-links) | 0.6.0 | 0 | Open URLs, dial numbers and start texts with the platform's own apps |
+| 2026-12-18 07:23:49 | [rnkit-windows-sdk](https://crates.io/crates/rnkit-windows-sdk) | 0.1.0 | 0 | Rust bindings for WinUI 3 and the Windows App SDK |
+| 2026-12-18 07:24:08 | [nsh-icons-circle-flags](https://crates.io/crates/nsh-icons-circle-flags) | 0.1.0 | 0 | Circle Flags for NSH: publisher SVG documents and static poses |
+| 2026-12-18 07:24:43 | [cad-bridge-dwg](https://crates.io/crates/cad-bridge-dwg) | 0.1.0 | 0 | DWG physical container and object decoding |
+| 2026-12-18 07:24:55 | [naiad-cynefin](https://crates.io/crates/naiad-cynefin) | 0.1.0 | 0 | Cynefin diagrams for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 07:25:01 | [dartel-base64](https://crates.io/crates/dartel-base64) | 1.0.0 | 0 | Base64 decoding and encoding for the Dartel terminal emulator |
+| 2026-12-18 07:25:01 | [dartel-color](https://crates.io/crates/dartel-color) | 1.0.0 | 0 | Colors and the xterm 256-color palette of the Dartel terminal emulator |
+| 2026-12-18 07:25:02 | [dartel-image](https://crates.io/crates/dartel-image) | 1.0.0 | 0 | RGBA images, animation frames, and scaling for the Dartel terminal emulator |
+| 2026-12-18 07:25:03 | [dartel-inflate](https://crates.io/crates/dartel-inflate) | 1.0.0 | 0 | Deflate and zlib decoding with an output limit for the Dartel terminal emulator |
+| 2026-12-18 07:25:04 | [dartel-pty](https://crates.io/crates/dartel-pty) | 1.0.0 | 0 | PTY allocation and shell spawn for the Dartel terminal emulator |
+| 2026-12-18 07:25:13 | [outsy-qos](https://crates.io/crates/outsy-qos) | 0.2.0 | 0 | Latency-first packet scheduler: traffic classes, deadlines, coalescing and CoDel |
+| 2026-12-18 07:25:28 | [outsy-sdk](https://crates.io/crates/outsy-sdk) | 0.2.0 | 0 | Embed Outsy in an application: authorized streams and low-latency datagram flow… |
+| 2026-12-18 07:25:34 | [outsy-media](https://crates.io/crates/outsy-media) | 0.2.0 | 0 | Real-time audio and video transport over Outsy: fragmentation, forward error co… |
+| 2026-12-18 07:26:28 | [prismqml](https://crates.io/crates/prismqml) | 0.1.0 | 0 | Rust host for the PrismQML Fluent-style QML component library (cxx-qt over the… |
+| 2026-12-18 07:27:39 | [reforge-systemd-cgroup](https://crates.io/crates/reforge-systemd-cgroup) | 0.1.0 | 0 | Extract systemd units, slices, session IDs and owner UIDs from saved Linux cgro… |
+| 2026-12-18 07:27:55 | [ferrotwin-location](https://crates.io/crates/ferrotwin-location) | 0.6.0 | 0 | Where the phone is, from Rust: one fix, or fixes while a screen shows them |
+| 2026-12-18 07:28:34 | [zycode-pi-session](https://crates.io/crates/zycode-pi-session) | 1.7.0 | 0 | pi-rust: the typed session service of zycode (requests, events and the client p… |
+| 2026-12-18 07:31:20 | [azbus-amqp](https://crates.io/crates/azbus-amqp) | 0.1.2 | 0 | Sans-I/O pure-Rust AMQP 1.0 codec, SASL (MSSBCBS/PLAIN/ANONYMOUS), CBS, and Azu… |
+| 2026-12-18 07:31:56 | [radis-core](https://crates.io/crates/radis-core) | 0.1.0 | 0 | Typed, portable HTTP delivery semantics: cache policy, groups, invalidation |
+| 2026-12-18 07:32:01 | [radis-http](https://crates.io/crates/radis-http) | 0.1.0 | 0 | HTTP codec for the RADIS delivery contract (RFC 9111/9213/9875) |
+| 2026-12-18 07:32:05 | [radis-tower](https://crates.io/crates/radis-tower) | 0.1.0 | 0 | Tower layer and response ergonomics for the RADIS delivery contract |
+| 2026-12-18 07:32:10 | [radis-check](https://crates.io/crates/radis-check) | 0.1.0 | 0 | Behavioral conformance runner for the RADIS delivery profile: point it at any e… |
+| 2026-12-18 07:32:38 | [azbus](https://crates.io/crates/azbus) | 0.1.2 | 0 | Local Azure Service Bus emulator (AMQP 1.0, AtomPub, SQL-92, sessions) |
+| 2026-12-18 07:32:44 | [dartel-width](https://crates.io/crates/dartel-width) | 1.0.0 | 0 | Character cell widths for the Dartel terminal emulator |
+| 2026-12-18 07:33:48 | [rnkit-apple](https://crates.io/crates/rnkit-apple) | 0.1.0 | 0 | Code shared by the iOS and macOS sides of Rust Native Kit |
+| 2026-12-18 07:34:08 | [nsh-icons-circum](https://crates.io/crates/nsh-icons-circum) | 0.1.0 | 0 | Circum Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 07:35:04 | [naiad-er](https://crates.io/crates/naiad-er) | 0.1.0 | 0 | Entity relationship diagrams for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 07:35:21 | [cad-bridge-cli](https://crates.io/crates/cad-bridge-cli) | 0.1.0 | 0 | cad-bridge command line tool |
+| 2026-12-18 07:38:09 | [ferrotwin-microphone](https://crates.io/crates/ferrotwin-microphone) | 0.6.0 | 0 | The microphone from Rust: 16 kHz mono PCM frames streamed in, a headset preferr… |
+| 2026-12-18 07:40:31 | [dartel-gif](https://crates.io/crates/dartel-gif) | 1.0.0 | 0 | GIF decoding into RGBA pixels for the Dartel terminal emulator |
+| 2026-12-18 07:42:02 | [reforge-journald-syslog](https://crates.io/crates/reforge-journald-syslog) | 0.1.0 | 0 | Decode a local syslog datagram into systemd journal fields and see when journal… |
+| 2026-12-18 07:42:47 | [libviprs-acadrust](https://crates.io/crates/libviprs-acadrust) | 0.1.0 | 0 | A pure Rust library for reading and writing CAD files in DXF format (ASCII and… |
+| 2026-12-18 07:43:36 | [webcoat-core](https://crates.io/crates/webcoat-core) | 0.1.0 | 0 | webcoat 核心：基于 mirro 反射的请求/响应 DTO、提取器、multipart 与错误模型 |
+| 2026-12-18 07:43:50 | [rnkit-swift-sdk](https://crates.io/crates/rnkit-swift-sdk) | 0.1.0 | 0 | Call Swift-only Apple APIs from Rust |
+| 2026-12-18 07:44:03 | [webcoat-macro](https://crates.io/crates/webcoat-macro) | 0.1.0 | 0 | webcoat 的过程宏：#[error] 错误类型声明 |
+| 2026-12-18 07:44:08 | [nsh-icons-clarity](https://crates.io/crates/nsh-icons-clarity) | 0.1.0 | 0 | Clarity for NSH: publisher SVG documents and static poses |
+| 2026-12-18 07:44:27 | [webcoat](https://crates.io/crates/webcoat) | 0.1.0 | 0 | webcoat 门面：错误声明宏、施加模块与 derive 的统一入口 |
+| 2026-12-18 07:44:54 | [webcoat-mcp](https://crates.io/crates/webcoat-mcp) | 0.1.0 | 0 | 根据 OpenAPI 文档生成 MCP 服务 |
+| 2026-12-18 07:45:19 | [naiad-eventmodeling](https://crates.io/crates/naiad-eventmodeling) | 0.1.0 | 0 | Event models for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 07:46:22 | [servo-agent-plugin-context](https://crates.io/crates/servo-agent-plugin-context) | 0.5.0 | 0 | Servo agent harness model-managed context built-in plugin |
+| 2026-12-18 07:46:24 | [servo-agent-plugin-compaction](https://crates.io/crates/servo-agent-plugin-compaction) | 0.5.0 | 0 | Servo agent harness context compaction built-in plugin |
+| 2026-12-18 07:46:31 | [servo-agent-plugin-context-files](https://crates.io/crates/servo-agent-plugin-context-files) | 0.5.0 | 0 | Repository context files and rule files for the Servo agent prompt |
+| 2026-12-18 07:48:22 | [ferrotwin-notification-listener](https://crates.io/crates/ferrotwin-notification-listener) | 0.6.0 | 0 | Read other apps' notifications from Rust (Android): posts, removals, messages,… |
+| 2026-12-18 07:49:43 | [dartel-jpeg](https://crates.io/crates/dartel-jpeg) | 1.0.0 | 0 | JPEG decoding into RGBA pixels for the Dartel terminal emulator |
+| 2026-12-18 07:50:28 | [gpui-android-material-symbols](https://crates.io/crates/gpui-android-material-symbols) | 0.5.0 | 0 | Google's Material Symbols for gpui-android apps, built into the app's library. |
+| 2026-12-18 07:50:29 | [gpui-android-wasm](https://crates.io/crates/gpui-android-wasm) | 0.5.0 | 0 | Runs a gpui-android app built for wasm32-unknown-unknown on Android, in an inte… |
+| 2026-12-18 07:52:10 | [viir](https://crates.io/crates/viir) | 0.0.0 | 0 | Under development. |
+| 2026-12-18 07:53:51 | [reforge-systemd-bind](https://crates.io/crates/reforge-systemd-bind) | 0.1.0 | 0 | Parse systemd SocketBindAllow and SocketBindDeny values into address families,… |
+| 2026-12-18 07:53:54 | [rnkit-android-sdk](https://crates.io/crates/rnkit-android-sdk) | 0.1.0 | 0 | Rust bindings for the whole public Android SDK |
+| 2026-12-18 07:54:08 | [nsh-icons-codex](https://crates.io/crates/nsh-icons-codex) | 0.1.0 | 0 | CodeX Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 07:55:31 | [naiad-flowchart](https://crates.io/crates/naiad-flowchart) | 0.1.0 | 0 | Flowcharts for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 07:56:29 | [zae-limiter](https://crates.io/crates/zae-limiter) | 0.19.0-alpha.1 | 0 | Distributed token buckets and window quotas with atomic DynamoDB admission |
+| 2026-12-18 07:57:18 | [trail-cli](https://crates.io/crates/trail-cli) | 1.2.2 | 0 | A shared log of where you left off on each project, for you and your AI coding… |
+| 2026-12-18 07:58:36 | [ferrotwin-notifications](https://crates.io/crates/ferrotwin-notifications) | 0.6.0 | 0 | Local notifications, scheduled alerts and an ongoing countdown, from Rust |
+| 2026-12-18 07:59:55 | [dartel-png](https://crates.io/crates/dartel-png) | 1.0.0 | 0 | PNG decoding into RGBA pixels for the Dartel terminal emulator |
+| 2026-12-18 08:03:05 | [kiro-crew](https://crates.io/crates/kiro-crew) | 0.0.0 | 0 | Rust client for the Kiro Crew API (placeholder; preview releases will follow) |
+| 2026-12-18 08:03:46 | [rnkit-android-image](https://crates.io/crates/rnkit-android-image) | 0.1.0 | 0 | Image loading on Android for Rust Native Kit |
+| 2026-12-18 08:04:09 | [nsh-icons-codicon](https://crates.io/crates/nsh-icons-codicon) | 0.1.0 | 0 | VS Code Codicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 08:05:44 | [naiad-gantt](https://crates.io/crates/naiad-gantt) | 0.1.0 | 0 | Gantt charts for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 08:05:45 | [reforge-networkd-online](https://crates.io/crates/reforge-networkd-online) | 0.1.0 | 0 | Explain why systemd-networkd-wait-online would accept or wait for a single link… |
+| 2026-12-18 08:10:07 | [dartel-sixel](https://crates.io/crates/dartel-sixel) | 1.0.0 | 0 | Sixel decoding into RGBA pixels for the Dartel terminal emulator |
+| 2026-12-18 08:10:08 | [chconn](https://crates.io/crates/chconn) | 0.0.0 | 0 | Fast ClickHouse driver for Rust using the native protocol. Placeholder: the fir… |
+| 2026-12-18 08:13:49 | [rnkit-android-libraries](https://crates.io/crates/rnkit-android-libraries) | 0.1.0 | 0 | Rust bindings for AndroidX Core and Material |
+| 2026-12-18 08:14:08 | [nsh-icons-coolicons](https://crates.io/crates/nsh-icons-coolicons) | 0.1.0 | 0 | coolicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 08:15:27 | [infra_bedrock](https://crates.io/crates/infra_bedrock) | 0.1.0 | 0 | Linux-only, low-level infrastructure utilities for SRE problems, in Rust. |
+| 2026-12-18 08:15:57 | [naiad-gitgraph](https://crates.io/crates/naiad-gitgraph) | 0.1.0 | 0 | Git graphs for naiad, a Rust port of Mermaid v13. |
+| 2026-12-18 08:16:51 | [reforge-extension-release](https://crates.io/crates/reforge-extension-release) | 0.1.0 | 0 | Check systemd sysext and confext release metadata against a target host and rep… |
+| 2026-12-18 08:17:39 | [ferrotwin-photos](https://crates.io/crates/ferrotwin-photos) | 0.6.0 | 0 | A photo from the library or the camera, cropped square, with the platform's own… |
+| 2026-12-18 08:17:41 | [ferrotwin-posthog](https://crates.io/crates/ferrotwin-posthog) | 0.6.0 | 0 | Product analytics with PostHog's own SDKs: events, screen views and an identity… |
+| 2026-12-18 08:17:47 | [char_grid_sprite](https://crates.io/crates/char_grid_sprite) | 0.1.0 | 0 | Fast, zero-dependency parser for plaintext character-grid sprite sheets |
 
 ## Data source
 

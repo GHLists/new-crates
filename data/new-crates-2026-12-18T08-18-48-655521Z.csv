@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T07:23:49.562682Z,rnkit-windows-sdk,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Rust bindings for WinUI 3 and the Windows App SDK
+2026-12-18T07:24:08.678831Z,nsh-icons-circle-flags,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Circle Flags for NSH: publisher SVG documents and static poses
+2026-12-18T07:24:43.275957Z,cad-bridge-dwg,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,DWG physical container and object decoding
+2026-12-18T07:24:55.583568Z,naiad-cynefin,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Cynefin diagrams for naiad, a Rust port of Mermaid v13."
+2026-12-18T07:25:01.183634Z,dartel-base64,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Base64 decoding and encoding for the Dartel terminal emulator
+2026-12-18T07:25:01.966506Z,dartel-color,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Colors and the xterm 256-color palette of the Dartel terminal emulator
+2026-12-18T07:25:02.986504Z,dartel-image,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,"RGBA images, animation frames, and scaling for the Dartel terminal emulator"
+2026-12-18T07:25:03.301707Z,dartel-inflate,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Deflate and zlib decoding with an output limit for the Dartel terminal emulator
+2026-12-18T07:25:04.066827Z,dartel-pty,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,PTY allocation and shell spawn for the Dartel terminal emulator
+2026-12-18T07:25:13.757737Z,outsy-qos,0.2.0,0,0,https://github.com/nky001/outsy,"Latency-first packet scheduler: traffic classes, deadlines, coalescing and CoDel"
+2026-12-18T07:25:28.175273Z,outsy-sdk,0.2.0,0,0,https://github.com/nky001/outsy,"Embed Outsy in an application: authorized streams and low-latency datagram flows, no system tunnel"
+2026-12-18T07:25:34.808813Z,outsy-media,0.2.0,0,0,https://github.com/nky001/outsy,"Real-time audio and video transport over Outsy: fragmentation, forward error correction, jitter buffer and bitrate control"
+2026-12-18T07:26:28.874088Z,prismqml,0.1.0,0,0,https://github.com/aki-riko/PrismQML,Rust host for the PrismQML Fluent-style QML component library (cxx-qt over the C++ prism library)
+2026-12-18T07:27:39.463241Z,reforge-systemd-cgroup,0.1.0,0,0,,"Extract systemd units, slices, session IDs and owner UIDs from saved Linux cgroup paths without a running manager."
+2026-12-18T07:27:55.6006Z,ferrotwin-location,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Where the phone is, from Rust: one fix, or fixes while a screen shows them"
+2026-12-18T07:28:34.146463Z,zycode-pi-session,1.7.0,0,0,https://github.com/zy1233/zycode,"pi-rust: the typed session service of zycode (requests, events and the client port)"
+2026-12-18T07:31:20.393373Z,azbus-amqp,0.1.2,0,0,https://github.com/monk-eee/azbus,"Sans-I/O pure-Rust AMQP 1.0 codec, SASL (MSSBCBS/PLAIN/ANONYMOUS), CBS, and Azure Service Bus wire helpers"
+2026-12-18T07:31:56.930451Z,radis-core,0.1.0,0,0,https://github.com/openradis/radis,"Typed, portable HTTP delivery semantics: cache policy, groups, invalidation"
+2026-12-18T07:32:01.290789Z,radis-http,0.1.0,0,0,https://github.com/openradis/radis,HTTP codec for the RADIS delivery contract (RFC 9111/9213/9875)
+2026-12-18T07:32:05.068095Z,radis-tower,0.1.0,0,0,https://github.com/openradis/radis,Tower layer and response ergonomics for the RADIS delivery contract
+2026-12-18T07:32:10.995044Z,radis-check,0.1.0,0,0,https://github.com/openradis/radis-check,"Behavioral conformance runner for the RADIS delivery profile: point it at any edge, get a pass/fail verdict"
+2026-12-18T07:32:38.371903Z,azbus,0.1.2,0,0,https://github.com/monk-eee/azbus,"Local Azure Service Bus emulator (AMQP 1.0, AtomPub, SQL-92, sessions)"
+2026-12-18T07:32:44.198483Z,dartel-width,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Character cell widths for the Dartel terminal emulator
+2026-12-18T07:33:48.338897Z,rnkit-apple,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Code shared by the iOS and macOS sides of Rust Native Kit
+2026-12-18T07:34:08.284402Z,nsh-icons-circum,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Circum Icons for NSH: publisher SVG documents and static poses
+2026-12-18T07:35:04.832461Z,naiad-er,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Entity relationship diagrams for naiad, a Rust port of Mermaid v13."
+2026-12-18T07:35:21.793563Z,cad-bridge-cli,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,cad-bridge command line tool
+2026-12-18T07:38:09.120651Z,ferrotwin-microphone,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"The microphone from Rust: 16 kHz mono PCM frames streamed in, a headset preferred, with a cancel flag"
+2026-12-18T07:40:31.55684Z,dartel-gif,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,GIF decoding into RGBA pixels for the Dartel terminal emulator
+2026-12-18T07:42:02.064342Z,reforge-journald-syslog,0.1.0,0,0,,Decode a local syslog datagram into systemd journal fields and see when journald retains SYSLOG_RAW.
+2026-12-18T07:42:47.088457Z,libviprs-acadrust,0.1.0,0,0,https://github.com/hakanaktt/acadrust,A pure Rust library for reading and writing CAD files in DXF format (ASCII and Binary) and DWG format (Binary).
+2026-12-18T07:43:36.102114Z,webcoat-core,0.1.0,0,0,https://gitee.com/git-lloyd/webcoat,webcoat 核心：基于 mirro 反射的请求/响应 DTO、提取器、multipart 与错误模型
+2026-12-18T07:43:50.280073Z,rnkit-swift-sdk,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Call Swift-only Apple APIs from Rust
+2026-12-18T07:44:03.067021Z,webcoat-macro,0.1.0,0,0,https://gitee.com/git-lloyd/webcoat,webcoat 的过程宏：#[error] 错误类型声明
+2026-12-18T07:44:08.998877Z,nsh-icons-clarity,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Clarity for NSH: publisher SVG documents and static poses
+2026-12-18T07:44:27.937235Z,webcoat,0.1.0,0,0,https://gitee.com/git-lloyd/webcoat,webcoat 门面：错误声明宏、施加模块与 derive 的统一入口
+2026-12-18T07:44:54.787061Z,webcoat-mcp,0.1.0,0,0,https://gitee.com/git-lloyd/webcoat,根据 OpenAPI 文档生成 MCP 服务
+2026-12-18T07:45:19.313535Z,naiad-eventmodeling,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Event models for naiad, a Rust port of Mermaid v13."
+2026-12-18T07:46:22.080408Z,servo-agent-plugin-context,0.5.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness model-managed context built-in plugin
+2026-12-18T07:46:24.806324Z,servo-agent-plugin-compaction,0.5.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness context compaction built-in plugin
+2026-12-18T07:46:31.319037Z,servo-agent-plugin-context-files,0.5.0,0,0,https://github.com/brandonburrus/servo,Repository context files and rule files for the Servo agent prompt
+2026-12-18T07:48:22.638256Z,ferrotwin-notification-listener,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Read other apps' notifications from Rust (Android): posts, removals, messages, Reply and open"
+2026-12-18T07:49:43.063225Z,dartel-jpeg,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,JPEG decoding into RGBA pixels for the Dartel terminal emulator
+2026-12-18T07:50:28.571904Z,gpui-android-material-symbols,0.5.0,0,0,https://github.com/namecallfilter/gpui-android,"Google's Material Symbols for gpui-android apps, built into the app's library."
+2026-12-18T07:50:29.482324Z,gpui-android-wasm,0.5.0,0,0,https://github.com/namecallfilter/gpui-android,"Runs a gpui-android app built for wasm32-unknown-unknown on Android, in an interpreter, and replaces it with a new build while it runs."
+2026-12-18T07:52:10.203983Z,viir,0.0.0,0,0,https://github.com/shanziheng1721/viir,Under development.
+2026-12-18T07:53:51.899847Z,reforge-systemd-bind,0.1.0,0,0,,"Parse systemd SocketBindAllow and SocketBindDeny values into address families, protocols and inclusive port ranges offline."
+2026-12-18T07:53:54.326818Z,rnkit-android-sdk,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Rust bindings for the whole public Android SDK
+2026-12-18T07:54:08.601431Z,nsh-icons-codex,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,CodeX Icons for NSH: publisher SVG documents and static poses
+2026-12-18T07:55:31.741715Z,naiad-flowchart,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Flowcharts for naiad, a Rust port of Mermaid v13."
+2026-12-18T07:56:29.577746Z,zae-limiter,0.19.0-alpha.1,0,0,https://github.com/zeroae/zae-limiter,Distributed token buckets and window quotas with atomic DynamoDB admission
+2026-12-18T07:57:18.886531Z,trail-cli,1.2.2,0,0,https://github.com/KayraBulbul/Trail,"A shared log of where you left off on each project, for you and your AI coding agents"
+2026-12-18T07:58:36.190491Z,ferrotwin-notifications,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Local notifications, scheduled alerts and an ongoing countdown, from Rust"
+2026-12-18T07:59:55.762869Z,dartel-png,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,PNG decoding into RGBA pixels for the Dartel terminal emulator
+2026-12-18T08:03:05.891949Z,kiro-crew,0.0.0,0,0,https://github.com/kirodotdev/KiroCrew,Rust client for the Kiro Crew API (placeholder; preview releases will follow)
+2026-12-18T08:03:46.991543Z,rnkit-android-image,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Image loading on Android for Rust Native Kit
+2026-12-18T08:04:09.129902Z,nsh-icons-codicon,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,VS Code Codicons for NSH: publisher SVG documents and static poses
+2026-12-18T08:05:44.208053Z,naiad-gantt,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Gantt charts for naiad, a Rust port of Mermaid v13."
+2026-12-18T08:05:45.959167Z,reforge-networkd-online,0.1.0,0,0,,Explain why systemd-networkd-wait-online would accept or wait for a single link using a saved network state snapshot.
+2026-12-18T08:10:07.395933Z,dartel-sixel,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Sixel decoding into RGBA pixels for the Dartel terminal emulator
+2026-12-18T08:10:08.21214Z,chconn,0.0.0,0,0,https://github.com/vahid-sohrabloo/chconn-rs,Fast ClickHouse driver for Rust using the native protocol. Placeholder: the first release is in development.
+2026-12-18T08:13:49.823191Z,rnkit-android-libraries,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Rust bindings for AndroidX Core and Material
+2026-12-18T08:14:08.533693Z,nsh-icons-coolicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,coolicons for NSH: publisher SVG documents and static poses
+2026-12-18T08:15:27.621485Z,infra_bedrock,0.1.0,0,0,https://gitlab.com/CYBERNEO/infra_bedrock.git,"Linux-only, low-level infrastructure utilities for SRE problems, in Rust."
+2026-12-18T08:15:57.584259Z,naiad-gitgraph,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Git graphs for naiad, a Rust port of Mermaid v13."
+2026-12-18T08:16:51.225622Z,reforge-extension-release,0.1.0,0,0,,Check systemd sysext and confext release metadata against a target host and report the first compatibility mismatch offline.
+2026-12-18T08:17:39.023384Z,ferrotwin-photos,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"A photo from the library or the camera, cropped square, with the platform's own screens"
+2026-12-18T08:17:41.539034Z,ferrotwin-posthog,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Product analytics with PostHog's own SDKs: events, screen views and an identity, from Rust"
+2026-12-18T08:17:47.561775Z,char_grid_sprite,0.1.0,0,0,https://github.com/Romelium/char_grid_sprite,"Fast, zero-dependency parser for plaintext character-grid sprite sheets"
