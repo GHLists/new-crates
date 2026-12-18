@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T09:19:02.018928Z,ferrotwin-whisper,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Speech to text on the phone from Rust: whisper.cpp through whisper-rs, from a ggml model file"
+2026-12-18T09:23:50.756933Z,rnkit-web,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Browser support for Rust Native Kit
+2026-12-18T09:26:09.098075Z,aio-rs-kit,0.8.0,0,0,https://github.com/riagentic/aio-rs,aio-rs kit: the view components built on air and aio-rs core
+2026-12-18T09:27:06.240929Z,naiad-mindmap,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Mindmaps for naiad, a Rust port of Mermaid v13."
+2026-12-18T09:29:29.687079Z,reforge-systemd-timespan,0.1.0,0,0,,"Check and normalize systemd time spans offline with microsecond values, infinity and systemd-style precision."
+2026-12-18T09:33:50.17965Z,rust-native-kit,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Build native apps for iOS, Android, macOS, Windows and the web in Rust"
+2026-12-18T09:33:55.09404Z,abyss-wireguard,3.3.0,0,0,https://github.com/lexmount/abyss-rs,Userspace WireGuard over a connected datagram transport
+2026-12-18T09:35:25.751216Z,fynk,0.0.0,0,0,https://github.com/fynk-com/fynk-rs,Official Rust SDK for the fynk API (in preparation)
+2026-12-18T09:36:02.588518Z,aio-rs-testing,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs test harnesses: in-process cells, UI tests, HTTP and sync servers in a sandbox"
+2026-12-18T09:37:03.14012Z,edgr,0.1.0,0,0,https://github.com/elfenomenokim/edgr,A command-line reader for SEC filings and financial statements with source accessions.
+2026-12-18T09:37:14.192698Z,naiad-packet,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Packet diagrams for naiad, a Rust port of Mermaid v13."
+2026-12-18T09:37:23.231474Z,rusty-ppu,0.1.0,0,0,https://github.com/tizianojam-a11y/rusty-thing,"Console-style software PPU: 8x8 tile layers with scrolling, affine Mode 7 layers, sprites, RGB565 palette. no_std, no allocation, renders in row bands; optional ESP32-P4 PIE SIMD inner loops."
+2026-12-18T09:37:25.20392Z,tgram,0.1.1,0,0,https://github.com/elfenomenokim/tgram,An unofficial Telegram CLI for reading conversations and verifying sends from your terminal.
+2026-12-18T09:38:33.137987Z,offspring,0.1.0,0,0,https://github.com/microsoft/oxidizer/tree/main/crates/offspring,"Child processes that stay contained, bounded, cancellable, and testable."
+2026-12-18T09:41:10.17095Z,reforge-systemd-conf-files,0.1.0,0,0,,"Resolve systemd configuration file precedence and masks from directory inventories, with a reason for each selection or exclusion."
+2026-12-18T09:41:38.33585Z,ghast-plugins,0.7.0,0,0,https://github.com/Crefax/Ghast,"Ready-made plugins for ghast bots (experimental): auto-eat, installed next to the main task with ghast-ext's plugin API"
+2026-12-18T09:42:08.467008Z,playact2-macros,0.0.1,0,0,https://github.com/hushink/playact2,Procedural macros for playact2
+2026-12-18T09:42:14.153535Z,playact2,0.0.1,0,0,https://github.com/hushink/playact2,"Type-safe behavior tree engine for Rust, inspired by BehaviorTree.CPP"
+2026-12-18T09:42:25.946297Z,playact2-config,0.0.1,0,0,https://github.com/hushink/playact2,"JSON, YAML, TOML, and RON tree definition loaders/writers for playact2"
+2026-12-18T09:42:32.793246Z,playact2-logger,0.0.1,0,0,https://github.com/hushink/playact2,"Event loggers (JSONL, stdout, minitrace, .btlog, optional SQLite), replay, and statistics observer for playact2"
+2026-12-18T09:43:05.718776Z,playact2-monitor,0.0.1,0,0,https://github.com/hushink/playact2,"WebSocket + JSON monitoring protocol for playact2: observation, interactive control, and audit replay"
+2026-12-18T09:44:15.685647Z,nsh-icons-cryptocurrency-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Cryptocurrency Color Icons for NSH: publisher SVG documents and static poses
+2026-12-18T09:44:18.433157Z,nsh-icons-cuida,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Cuida Icons for NSH: publisher SVG documents and static poses
+2026-12-18T09:44:21.152195Z,nsh-icons-dashicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Dashicons for NSH: publisher SVG documents and static poses
+2026-12-18T09:44:24.263839Z,nsh-icons-devicon,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Devicon for NSH: publisher SVG documents and static poses
+2026-12-18T09:44:27.056455Z,nsh-icons-devicon-line,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Devicon Line for NSH: publisher SVG documents and static poses
+2026-12-18T09:45:40.491216Z,rconf_core,0.1.0,0,0,,TOML parsing core of rconf: turns a TOML file of env/default/type settings into a configuration spec
+2026-12-18T09:45:49.781285Z,rconf_derive,0.1.0,0,0,,Proc macros of rconf: generate typed configuration structs loaded from environment variables
+2026-12-18T09:47:22.399093Z,naiad-pie,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Pie charts for naiad, a Rust port of Mermaid v13."
+2026-12-18T09:47:23.311015Z,kobikom-laravel,0.1.0,0,0,https://github.com/tcgunel/kobikom-laravel-rust,Kobikom SMS sender and API client for Laravel Rust.
+2026-12-18T09:48:57.280439Z,ferrometrics,0.1.0,0,0,https://github.com/kzcat/ferrometrics,"Statistical models for Rust whose results match Python statsmodels: linear regression, GLM, logit/probit, ANOVA, diagnostics, ARIMA/SARIMAX and patsy-style formulas"
+2026-12-18T09:51:19.671489Z,playact2-script,0.0.1,0,0,https://github.com/hushink/playact2,Script expression engine and Script nodes for playact2
+2026-12-18T09:54:08.410885Z,nsh-icons-devicon-original,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Devicon Original for NSH: publisher SVG documents and static poses
+2026-12-18T09:54:19.705251Z,reforge-apt-phasing,0.1.0,0,0,,"Explain APT phased update decisions offline from source versions, machine IDs, rollout percentages and policy settings."
+2026-12-18T09:54:47.192665Z,psefo,0.1.0,0,0,https://github.com/psefias/psefo,"Psefo, a language for verifiable claims: what a sentence states, checked against frozen data"
+2026-12-18T09:55:04.037168Z,psefo-neural,0.1.0,0,0,https://github.com/psefias/psefo,"Pure-Rust neuro-symbolic layers around Psefo: claim detection, in-process RLVR autoformalization, and semantic alignment"
+2026-12-18T09:55:10.653329Z,psefo-ledger,0.1.0,0,0,https://github.com/psefias/psefo,Append-only cryptographic claim transparency ledger for Psefo (RFC 6962 Merkle tree + Ed25519 checkpoints + offline receipts)
+2026-12-18T09:55:47.793059Z,mezon-mmn,0.1.0,0,0,https://github.com/phuvinh010701/mezon-sdk-rs,"MMN token transfer client for Mezon: ephemeral Ed25519 keys, ZK proofs and JSON-RPC submission."
+2026-12-18T09:55:48.847986Z,mezon-protocol,0.1.0,0,0,https://github.com/phuvinh010701/mezon-sdk-rs,Protobuf wire types for the Mezon realtime and REST protocol (generated at build time).
+2026-12-18T09:55:52.779929Z,mezon-sdk,0.1.0,0,0,https://github.com/phuvinh010701/mezon-sdk-rs,Async Rust SDK for building bots and apps on the Mezon platform (work in progress).
+2026-12-18T09:57:32.048378Z,naiad-quadrant,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Quadrant charts for naiad, a Rust port of Mermaid v13."
+2026-12-18T10:01:43.722464Z,playact2-xml,0.0.1,0,0,https://github.com/hushink/playact2,BehaviorTree.CPP v4 compatible XML loader and writer for playact2
+2026-12-18T10:04:08.003914Z,nsh-icons-devicon-plain,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Devicon Plain for NSH: publisher SVG documents and static poses
+2026-12-18T10:04:40.18637Z,entelechy-host,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,Entelechy Host Core: primitive resources with explicit ownership and budgets
+2026-12-18T10:04:42.622305Z,entelechy-std-packages,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,Built-in standard atom packages (.entpkg) bundled for zero-config cargo install
+2026-12-18T10:04:47.014789Z,entelechy-abi,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,Entelechy Capability ABI: the world a Kernel is allowed to see
+2026-12-18T10:04:48.246021Z,entelechy-formats,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy file formats: PNG, PPM, WAV and base64, decoded to and encoded from Host Fields"
+2026-12-18T10:04:52.640255Z,entelechy-import,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"The importer: brings models and sounds in as the Host's files, from outside the runtime"
+2026-12-18T10:06:08.904647Z,reforge-systemd-argv,0.1.0,0,0,,Preview systemd service argument expansion from an explicit environment and report unset or invalid variable names.
+2026-12-18T10:06:40.213639Z,libclm,0.1.0,0,0,https://github.com/nonelop/libclm,Library for working with Chain Language Models
+2026-12-18T10:07:06.280204Z,tauri-plugin-fission,0.1.2,0,0,,"Fission analytics for Tauri v2 apps: sessions, lifecycle, custom events and crash counts."
+2026-12-18T10:07:40.271208Z,naiad-radar,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Radar charts for naiad, a Rust port of Mermaid v13."
+2026-12-18T10:08:01.125503Z,xlss-core,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T10:09:46.669479Z,rconf_env_core,0.1.1,0,0,,TOML parsing core of rconf_env: turns a TOML file of env/default/type settings into a configuration spec
+2026-12-18T10:09:55.478451Z,rconf_env_derive,0.1.1,0,0,,Proc macros of rconf_env: generate typed configuration structs loaded from environment variables
+2026-12-18T10:10:00.794709Z,rconf_env,0.2.0,0,0,https://github.com/ouertani/rconf,"rconf_env generates typed configuration structs from a TOML file and loads them from environment variables with defaults. No command-line parsing, no clap."
+2026-12-18T10:10:14.824139Z,xlss-dom,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T10:10:33.690506Z,xlss-html,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T10:10:50.964553Z,vdiff,0.1.0,0,0,https://github.com/oneilltomhq/vdiff,"A video diffed against itself: a contact sheet of the frames where the picture changed, each labelled with its time and its changed regions outlined. Reads any recording ffmpeg can decode."
+2026-12-18T10:11:31.838626Z,xlss-text,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T10:14:08.446556Z,nsh-icons-dinkie-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Dinkie Icons for NSH: publisher SVG documents and static poses
+2026-12-18T10:14:35.201848Z,supergross-macros,1.0.0,0,0,https://github.com/Caprissimo/supergross,Procedural macros for closures in supergross
+2026-12-18T10:14:38.322788Z,supergross,1.0.0,0,0,https://github.com/Caprissimo/supergross,Fast and general numerical solvers for studying cold-atom systems
+2026-12-18T10:15:40.904876Z,entelechy-ir,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy IR: typed, SSA-like, backend-neutral Kernel representation"
+2026-12-18T10:16:22.385671Z,linux-memory,0.2.0,0,0,https://github.com/bruno-sh/linux-memory,A minimalist and simple library focused on memory management for Linux processes.
+2026-12-18T10:16:44.991385Z,reforge-journald-rate-limit,0.1.0,0,0,,Replay systemd-journald rate limits offline to predict which messages are suppressed and when dropped counts are reported.
+2026-12-18T10:17:49.162316Z,naiad-railroad,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Railroad diagrams (railroad, EBNF, ABNF and PEG) for naiad, a port of Mermaid v13."
+2026-12-18T10:18:35.506223Z,daychain,0.1.0,0,0,https://github.com/YOUR_USERNAME/daychain,A lightweight Roblox toolchain manager
+2026-12-18T10:19:32.969555Z,brepx,0.1.0,0,0,https://github.com/0xhappyboy/brepx,"A Rust B-Rep geometry kernel with integer-lattice coordinates, offering primitive construction, basic booleans, exact measurement, tessellation, and STEP export."
