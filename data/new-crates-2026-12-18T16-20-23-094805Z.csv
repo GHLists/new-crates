@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T15:21:45.012339Z,blinkvm,0.1.0,0,0,https://github.com/blink-new/blinkvm,"BlinkVM (blinkvm.dev) Rust client: create sandboxes for AI agents, run commands in them, write and read their files, and delete them over the BlinkVM REST API."
+2026-12-18T15:24:08.270948Z,nsh-icons-file-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,File Icons for NSH: publisher SVG documents and static poses
+2026-12-18T15:24:29.005897Z,primateria-format-json,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,JSON and JSON Lines decoder and encoder for the Primateria file converter
+2026-12-18T15:24:49.530852Z,openchromecast,1.2.1,0,0,https://github.com/yukarikaname/openchromecast,"Google Cast receiver and sender: fling media to a Chromecast or be one, in Rust"
+2026-12-18T15:26:52.522454Z,bloomcast-convert,0.1.0-alpha.6,0,0,https://github.com/duongbinh2k1/bloomcast,"Office → PDF converters for Bloomcast (Converter trait, Gotenberg backend, router)."
+2026-12-18T15:26:53.383594Z,bloomcast-ooxml,0.1.0-alpha.6,0,0,https://github.com/duongbinh2k1/bloomcast,"Low-level, byte-preserving OOXML package reading and writing for Bloomcast."
+2026-12-18T15:26:56.361209Z,bloomcast-core,0.1.0-alpha.6,0,0,https://github.com/duongbinh2k1/bloomcast,"Bloomcast core: fills JSON into DOCX, XLSX and PPTX templates, keeping their formatting (parser, IR, renderer, linter, schema; no I/O)."
+2026-12-18T15:26:57.759699Z,bloomcast-typst,0.1.0-alpha.6,0,0,https://github.com/duongbinh2k1/bloomcast,"Fast PDF path: rendered DOCX → DocModel → Typst → PDF, in process (ADR 0004)."
+2026-12-18T15:27:00.36564Z,bloomcast-cli,0.1.0-alpha.6,0,0,https://github.com/duongbinh2k1/bloomcast,Command-line interface for Bloomcast.
+2026-12-18T15:27:08.275393Z,flat-rpc-client,0.2.0-alpha.1,0,0,https://github.com/GenrikhFetischev/flat-rpc,Transport-independent unary flat-rpc caller
+2026-12-18T15:28:14.17352Z,nimloth-cli,0.1.0,0,0,https://github.com/BasementPilot/nimloth,Command-line interface for Nimloth
+2026-12-18T15:29:12.144367Z,reforge-dpkg-fields,0.1.0,0,0,,"Check Debian control field names and predict dpkg field transfers, including XS-, XB- and XC- destinations and warnings."
+2026-12-18T15:29:20.923337Z,compressllm-mcp,0.2.0,0,0,https://github.com/epistates/compressllm,MCP server and local API proxy for CompressLLM context compaction
+2026-12-18T15:34:08.097638Z,nsh-icons-flag,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Flag Icons for NSH: publisher SVG documents and static poses
+2026-12-18T15:34:38.51893Z,primateria-format-markdown,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,CommonMark Markdown decoder and encoder for the Primateria file converter
+2026-12-18T15:37:41.316968Z,bloomcast-server,0.1.0-alpha.6,0,0,https://github.com/duongbinh2k1/bloomcast,"Bloomcast HTTP server (axum): render Office templates to DOCX, XLSX, PPTX or PDF."
+2026-12-18T15:38:40.264435Z,prima-lp,0.1.0,0,0,https://github.com/oluies/prima,"Restarted PDHG (PDLP) linear programming: presolve, duals, branch-and-bound, mixed precision and a modelling layer"
+2026-12-18T15:42:33.103654Z,reforge-dpkg-changelog-range,0.1.0,0,0,,Select entries from a Debian changelog by version or signed count and report dpkg range adjustments.
+2026-12-18T15:44:08.3731Z,nsh-icons-flagpack,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Flagpack for NSH: publisher SVG documents and static poses
+2026-12-18T15:44:46.900765Z,primateria-format-mp3,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,MP3 (MPEG Layer III) decoder and encoder for the Primateria file converter
+2026-12-18T15:45:52.126175Z,dotnetd,0.0.1-alpha.1,0,0,https://github.com/dotnetd/dotnetd,The .NET-native isolate runtime daemon and CLI.
+2026-12-18T15:51:34.807821Z,noeo,0.0.0,0,0,https://github.com/GrafeoDB/noeo,"A local viewer for AI memory: what your agents know about you, where it came from and how it changed over time."
+2026-12-18T15:51:38.428606Z,brokkr-store-http,0.20.0,0,0,https://github.com/feedback-loop-ai/brokkr,"HTTP+JSON storage backend: a synchronous HttpStore client over EventLog, ProjectionStore and CoordinationStore, and the thin authenticated server that serves any backend of them (decision 0156)."
+2026-12-18T15:53:09.387932Z,reforge-dpkg-substvars,0.1.0,0,0,,"Expand Debian control field templates from debian/substvars and report missing, unused, required or recursive variables."
+2026-12-18T15:54:09.008681Z,nsh-icons-flat-color-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Flat Color Icons for NSH: publisher SVG documents and static poses
+2026-12-18T15:54:58.509318Z,primateria-format-msgpack,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,MessagePack decoder and encoder for the Primateria file converter
+2026-12-18T15:56:52.582008Z,speedyspec-wp-html-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"Contracts for WordPress's HTML API: spans, text replacements, attribute tokens, tokens, stack events, DOCTYPE info, and the decoding, DOCTYPE and notice ports."
+2026-12-18T15:56:54.472379Z,speedyspec-wp-rewrite-contracts,0.1.0,0,0,https://github.com/SpeedySpec/speedyspec-platform,"WordPress's Rewrite API as contracts: the rewrite state, the ports it reads, and the API other seams call."
+2026-12-18T15:57:35.777428Z,anyway-control-discovery,0.1.0-alpha.8,0,0,https://github.com/Anyway-Audio/anyway-control,"AES70 (OCA) discovery over DNS-SD: the rules (service types and their spellings, the TXT record, instance names and their renaming, one record per device across its services, the choice of how to con…"
+2026-12-18T15:58:06.425823Z,stratum-animation,0.1.0-alpha.29,0,0,https://github.com/DreamLab-AI/stratum,"Procedural Braille terminal scenes with a capybara avatar, federation and terrain"
+2026-12-18T15:59:30.473618Z,dysis,0.0.0,0,0,https://github.com/ammartahamohamedy/dysis,"I2P transport for iroh with an embedded emissary router: multi-hop IP privacy with no daemon to run, a leak-audited privacy preset, and post-quantum identity binding."
+2026-12-18T15:59:42.784126Z,tikon,0.0.0,0,0,https://github.com/ammartahamohamedy/tikon,"Release-to-release provenance, rebuild and behaviour records for npm and PyPI packages, observed in Firecracker microVMs and published as PURL-keyed open data."
+2026-12-18T16:01:34.341705Z,pulsar-os,0.0.0,0,0,https://github.com/pulsar-ui,PulsarOS: an open-source console OS with a shell built on the Pulsar UI engine. Placeholder release; in development.
+2026-12-18T16:01:53.161937Z,redhaven-tenantry-database-url,0.12.0,0,0,https://github.com/redhaven-oss/tenantry,"Internal to redhaven-tenantry, and not for direct use: the URL of a tenant's database, from the URL of another."
+2026-12-18T16:01:53.389743Z,redhaven-tenantry-guard,0.12.0,0,0,https://github.com/redhaven-oss/tenantry,"Internal to redhaven-tenantry, and not for direct use: the SQL check that stops a statement on a tenant table that doesn't filter on the tenant."
+2026-12-18T16:01:53.762729Z,redhaven-tenantry-host,0.12.0,0,0,https://github.com/redhaven-oss/tenantry,"Internal to redhaven-tenantry, and not for direct use: the host of a request, and the domains that serve tenants or the application."
+2026-12-18T16:01:54.083694Z,redhaven-tenantry-macros,0.12.0,0,0,https://github.com/redhaven-oss/tenantry,"Internal to redhaven-tenantry, and not for direct use: the attributes of tenant models, `#[tenant_model]` and `#[hooks]`, and `tenant_migrations!`."
+2026-12-18T16:01:55.390039Z,redhaven-tenantry,0.12.0,0,0,https://github.com/redhaven-oss/tenantry,Multi-tenancy for Laravel for Rust.
+2026-12-18T16:04:08.889077Z,nsh-icons-flat-ui,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Flat UI Icons for NSH: publisher SVG documents and static poses
+2026-12-18T16:05:29.037579Z,reforge-dpkg-checksums,0.1.0,0,0,,"Merge Debian .dsc checksum fields by filename, report conflicting sizes or digests, and find missing SHA-256 entries."
+2026-12-18T16:05:36.436785Z,primateria-format-office,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"XLSX, ODS, DOCX, ODT and EPUB decoders and encoders for the Primateria file converter"
+2026-12-18T16:07:35.181092Z,zuno,0.1.0,0,0,https://github.com/webdomain0126/zuno-lang,"Zuno: a small, friendly programming language with exact numbers and clear error messages"
+2026-12-18T16:08:43.533369Z,wormx-juniper-macros,0.1.0,0,0,https://github.com/strawberyy-coconut/wormx-juniper,Procedural macros for wormx-juniper.
+2026-12-18T16:09:34.824167Z,wormx-juniper,0.1.0,0,0,https://github.com/strawberyy-coconut/wormx-juniper,Automatic GraphQL entities for wormx and Juniper.
+2026-12-18T16:09:41.8281Z,metatrader5,0.1.0,0,0,https://github.com/nodalytics/metatrader-terminal,"A client for the MetaTrader 5 terminal's named-pipe protocol, with no Python dependency"
+2026-12-18T16:12:47.098186Z,tupredices-sdk,0.1.0,0,0,,"The Rust client of the TuPredices prediction exchange: its Trading API, Data API and socket"
+2026-12-18T16:14:07.964319Z,nsh-icons-flowbite,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Flowbite Icons for NSH: publisher SVG documents and static poses
+2026-12-18T16:14:47.23723Z,bedrock-ir,0.1.0,0,0,https://github.com/j4crev/bedrock,"Core arena-indexed SSA IR, .brir parser/printer, Braun SSA builder, and strict verifier for Bedrock"
+2026-12-18T16:14:49.103028Z,bedrock-backend,0.1.0,0,0,https://github.com/j4crev/bedrock,Zero-C++-dependency pure-Rust opaque-pointer LLVM IR emitter and clang AOT backend for Bedrock
+2026-12-18T16:14:49.567628Z,bedrock-opt,0.1.0,0,0,https://github.com/j4crev/bedrock,High-to-low IR lowering and optimization passes for Bedrock
+2026-12-18T16:14:50.476785Z,bedrock-sdk,0.1.0,0,0,https://github.com/j4crev/bedrock,Rust SDK for building compiled native languages on Bedrock
+2026-12-18T16:14:52.095623Z,bedrock-capi,0.1.0,0,0,https://github.com/j4crev/bedrock,"Embeddable C99 library (libbedrock) exposing Bedrock's verifier, optimizer, LLVM backend, and C ABI FFI helpers"
+2026-12-18T16:15:59.118557Z,primateria-format-pcx,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,PCX (ZSoft Paintbrush) image decoder and encoder for the Primateria file converter
+2026-12-18T16:17:36.093477Z,reforge-debian-files,0.1.0,0,0,,Check debian/files for malformed or duplicate entries and preview which artifacts dpkg-genchanges and dpkg-genbuildinfo select.

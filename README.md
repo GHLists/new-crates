@@ -8,61 +8,68 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 15:20 UTC
+## Latest list — 2026-12-18 16:20 UTC
 
-New crates published between 2026-12-18 14:19 UTC and 2026-12-18 15:20 UTC.
+New crates published between 2026-12-18 15:20 UTC and 2026-12-18 16:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-18T15-20-08-650249Z.csv)
+[Full CSV](data/new-crates-2026-12-18T16-20-23-094805Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-18 14:23:33 | [primateria-format-csv](https://crates.io/crates/primateria-format-csv) | 0.1.0 | 0 | CSV decoder and encoder for the Primateria file converter |
-| 2026-12-18 14:24:08 | [nsh-icons-fa7-regular](https://crates.io/crates/nsh-icons-fa7-regular) | 0.1.0 | 0 | Font Awesome 7 Regular for NSH: publisher SVG documents and static poses |
-| 2026-12-18 14:25:38 | [kira-count](https://crates.io/crates/kira-count) | 0.1.0 | 0 | Count reads and fragments from SAM, BAM or CRAM alignments against GTF, GFF3, B… |
-| 2026-12-18 14:31:58 | [cpu-bus](https://crates.io/crates/cpu-bus) | 0.1.0 | 0 | Bus and CPU traits shared by the cpu-* emulator cores |
-| 2026-12-18 14:32:15 | [gixwright](https://crates.io/crates/gixwright) | 0.1.0 | 0 | Safe high-level Git worktree transitions built on gitoxide |
-| 2026-12-18 14:33:07 | [cpu-6502](https://crates.io/crates/cpu-6502) | 0.1.0 | 0 | Cycle-accurate MOS 6502 / Ricoh 2A03 CPU core |
-| 2026-12-18 14:33:41 | [primateria-format-flac](https://crates.io/crates/primateria-format-flac) | 0.1.0 | 0 | FLAC decoder and encoder for the Primateria file converter |
-| 2026-12-18 14:34:08 | [nsh-icons-fa7-solid](https://crates.io/crates/nsh-icons-fa7-solid) | 0.1.0 | 0 | Font Awesome 7 Solid for NSH: publisher SVG documents and static poses |
-| 2026-12-18 14:37:23 | [umbod](https://crates.io/crates/umbod) | 0.14.0 | 0 | umbod CLI: enforces topic FSM and folder protocol for delegated-agency async wo… |
-| 2026-12-18 14:39:05 | [rask-cli](https://crates.io/crates/rask-cli) | 0.1.0 | 0 | A task runner configured in KDL |
-| 2026-12-18 14:40:47 | [retro-render](https://crates.io/crates/retro-render) | 0.1.2 | 0 | GPU rendering of indexed-color retro framebuffers (emulators, retro game ports)… |
-| 2026-12-18 14:43:24 | [nibiru-std-derive](https://crates.io/crates/nibiru-std-derive) | 1.0.0 | 0 | Procedural macros for nibiru-std |
-| 2026-12-18 14:43:52 | [primateria-format-gif](https://crates.io/crates/primateria-format-gif) | 0.1.0 | 0 | GIF decoder (first frame) and single-frame encoder for the Primateria file conv… |
-| 2026-12-18 14:44:08 | [nsh-icons-fad](https://crates.io/crates/nsh-icons-fad) | 0.1.0 | 0 | FontAudio for NSH: publisher SVG documents and static poses |
-| 2026-12-18 14:45:27 | [nimloth-xdm](https://crates.io/crates/nimloth-xdm) | 0.1.0 | 0 | XQuery and XPath Data Model 3.1 (XDM) for Nimloth |
-| 2026-12-18 14:45:35 | [nimloth-xml](https://crates.io/crates/nimloth-xml) | 0.1.0 | 0 | Dependency-free XML 1.0 parser and serializer for Nimloth |
-| 2026-12-18 14:45:45 | [nimloth-functions](https://crates.io/crates/nimloth-functions) | 0.1.0 | 0 | XPath and XQuery Functions and Operators 3.1 for Nimloth |
-| 2026-12-18 14:45:56 | [nimloth-xpath](https://crates.io/crates/nimloth-xpath) | 0.1.0 | 0 | XPath 3.1 compiler and evaluator for Nimloth |
-| 2026-12-18 14:46:06 | [nimloth-xsd](https://crates.io/crates/nimloth-xsd) | 0.1.0 | 0 | XML Schema 1.1 validation for Nimloth |
-| 2026-12-18 14:46:18 | [fcg-lsp](https://crates.io/crates/fcg-lsp) | 0.5.0 | 0 | Read-only, hardened LSP client and multi-server broker for fast-code-graph. |
-| 2026-12-18 14:52:32 | [reforge-dpkg-build-options](https://crates.io/crates/reforge-dpkg-build-options) | 0.1.0 | 0 | Merge Debian build options, inspect ignored flags and apply ordered feature swi… |
-| 2026-12-18 14:53:54 | [microrti-dis-gateway](https://crates.io/crates/microrti-dis-gateway) | 0.1.0 | 0 | A DIS (IEEE 1278.1, versions 6 and 7) to HLA 4 gateway federate for MicroRTI: e… |
-| 2026-12-18 14:54:00 | [primateria-format-html](https://crates.io/crates/primateria-format-html) | 0.1.0 | 0 | HTML decoder and encoder for the Primateria file converter |
-| 2026-12-18 14:54:08 | [nsh-icons-famicons](https://crates.io/crates/nsh-icons-famicons) | 0.1.0 | 0 | Famicons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 14:55:35 | [gpui-kms-mode](https://crates.io/crates/gpui-kms-mode) | 0.1.0-experimental | 0 | Driver-independent DRM and Vulkan display mode selection |
-| 2026-12-18 14:55:36 | [gpui-kms-renderer](https://crates.io/crates/gpui-kms-renderer) | 0.1.0-experimental | 0 | GPUI 0.3.0 wgpu renderer adapted for caller-provided surfaces in gpui-kms |
-| 2026-12-18 14:55:38 | [gpui-kms](https://crates.io/crates/gpui-kms) | 0.1.0-experimental | 0 | Fullscreen GPUI applications on Linux DRM/KMS with Vulkan and libinput |
-| 2026-12-18 14:55:52 | [grab_alloc](https://crates.io/crates/grab_alloc) | 0.1.0 | 0 | A fast, no_std page allocator for x86_64 |
-| 2026-12-18 14:56:39 | [nimloth-xslt](https://crates.io/crates/nimloth-xslt) | 0.1.0 | 0 | XSLT 3.0 transformations for Nimloth |
-| 2026-12-18 14:59:17 | [dlm-core](https://crates.io/crates/dlm-core) | 0.3.1 | 0 | Download engine behind dlm: resumable, segmented HTTP downloads with a queue, a… |
-| 2026-12-18 14:59:36 | [dlm-cli](https://crates.io/crates/dlm-cli) | 0.3.1 | 0 | dlm, a download manager for Linux: progress bars, resume, parallel segments, a… |
-| 2026-12-18 15:03:54 | [reforge-dpkg-conf](https://crates.io/crates/reforge-dpkg-conf) | 0.1.0 | 0 | Parse Debian Dpkg::Conf option files, report skipped lines and preview the argu… |
-| 2026-12-18 15:04:08 | [nsh-icons-fe](https://crates.io/crates/nsh-icons-fe) | 0.1.0 | 0 | Feather Icon for NSH: publisher SVG documents and static poses |
-| 2026-12-18 15:04:08 | [primateria-format-ini](https://crates.io/crates/primateria-format-ini) | 0.1.0 | 0 | INI decoder and encoder for the Primateria file converter |
-| 2026-12-18 15:06:39 | [sap-hdbhelper-rs](https://crates.io/crates/sap-hdbhelper-rs) | 1.0.3 | 0 | Rust helper for SAP HANA — wraps hdbconnect/hdbconnect_async with VCAP_SERVICES… |
-| 2026-12-18 15:07:06 | [nimloth-xquery](https://crates.io/crates/nimloth-xquery) | 0.1.0 | 0 | XQuery 3.1 for Nimloth |
-| 2026-12-18 15:07:22 | [tokito_ui](https://crates.io/crates/tokito_ui) | 1.0.0 | 0 | TokitoUI: accessible, themeable components for egui. The interface library behi… |
-| 2026-12-18 15:09:08 | [compressllm-core](https://crates.io/crates/compressllm-core) | 0.2.0 | 0 | Pure synchronous Sans-I/O kernel for CompressLLM vNext |
-| 2026-12-18 15:09:10 | [compressllm-compactors](https://crates.io/crates/compressllm-compactors) | 0.2.0 | 0 | Structure-aware segmenters, BYOC/ML compactors, risk-triggered ECC, prefetch ro… |
-| 2026-12-18 15:09:10 | [compressllm-ffi](https://crates.io/crates/compressllm-ffi) | 0.2.0 | 0 | Synchronous JSON bridge, panic-safe C ABI, and Python/TypeScript bindings for t… |
-| 2026-12-18 15:09:11 | [compressllm-store](https://crates.io/crates/compressllm-store) | 0.2.0 | 0 | Tenant-keyed CAS, SQLite + FTS5 index, per-blob crypto-shredding, and GC for Co… |
-| 2026-12-18 15:09:12 | [compressllm-runtime](https://crates.io/crates/compressllm-runtime) | 0.2.0 | 0 | Async runtime driver, BYOC executor, provider KV-cache renderers, audit replay,… |
-| 2026-12-18 15:14:08 | [nsh-icons-feather](https://crates.io/crates/nsh-icons-feather) | 0.1.0 | 0 | Feather Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 15:14:21 | [primateria-format-jpeg](https://crates.io/crates/primateria-format-jpeg) | 0.1.0 | 0 | JPEG decoder (baseline, extended, progressive) and baseline encoder with 4:4:4,… |
-| 2026-12-18 15:16:38 | [reforge-dpkg-build-plan](https://crates.io/crates/reforge-dpkg-build-plan) | 0.1.0 | 0 | Preview dpkg-buildpackage build types, debian/rules targets and dependency chec… |
-| 2026-12-18 15:17:41 | [nimloth](https://crates.io/crates/nimloth) | 0.1.0 | 0 | A zero-dependency XML processing engine written in pure Rust, targeting XPath 3… |
-| 2026-12-18 15:18:00 | [revault_authenticator](https://crates.io/crates/revault_authenticator) | 0.1.1 | 0 | Native FIDO2 Profile authentication for reVault |
+| 2026-12-18 15:21:45 | [blinkvm](https://crates.io/crates/blinkvm) | 0.1.0 | 0 | BlinkVM (blinkvm.dev) Rust client: create sandboxes for AI agents, run commands… |
+| 2026-12-18 15:24:08 | [nsh-icons-file-icons](https://crates.io/crates/nsh-icons-file-icons) | 0.1.0 | 0 | File Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 15:24:29 | [primateria-format-json](https://crates.io/crates/primateria-format-json) | 0.1.0 | 0 | JSON and JSON Lines decoder and encoder for the Primateria file converter |
+| 2026-12-18 15:24:49 | [openchromecast](https://crates.io/crates/openchromecast) | 1.2.1 | 0 | Google Cast receiver and sender: fling media to a Chromecast or be one, in Rust |
+| 2026-12-18 15:26:52 | [bloomcast-convert](https://crates.io/crates/bloomcast-convert) | 0.1.0-alpha.6 | 0 | Office → PDF converters for Bloomcast (Converter trait, Gotenberg backend, rout… |
+| 2026-12-18 15:26:53 | [bloomcast-ooxml](https://crates.io/crates/bloomcast-ooxml) | 0.1.0-alpha.6 | 0 | Low-level, byte-preserving OOXML package reading and writing for Bloomcast. |
+| 2026-12-18 15:26:56 | [bloomcast-core](https://crates.io/crates/bloomcast-core) | 0.1.0-alpha.6 | 0 | Bloomcast core: fills JSON into DOCX, XLSX and PPTX templates, keeping their fo… |
+| 2026-12-18 15:26:57 | [bloomcast-typst](https://crates.io/crates/bloomcast-typst) | 0.1.0-alpha.6 | 0 | Fast PDF path: rendered DOCX → DocModel → Typst → PDF, in process (ADR 0004). |
+| 2026-12-18 15:27:00 | [bloomcast-cli](https://crates.io/crates/bloomcast-cli) | 0.1.0-alpha.6 | 0 | Command-line interface for Bloomcast. |
+| 2026-12-18 15:27:08 | [flat-rpc-client](https://crates.io/crates/flat-rpc-client) | 0.2.0-alpha.1 | 0 | Transport-independent unary flat-rpc caller |
+| 2026-12-18 15:28:14 | [nimloth-cli](https://crates.io/crates/nimloth-cli) | 0.1.0 | 0 | Command-line interface for Nimloth |
+| 2026-12-18 15:29:12 | [reforge-dpkg-fields](https://crates.io/crates/reforge-dpkg-fields) | 0.1.0 | 0 | Check Debian control field names and predict dpkg field transfers, including XS… |
+| 2026-12-18 15:29:20 | [compressllm-mcp](https://crates.io/crates/compressllm-mcp) | 0.2.0 | 0 | MCP server and local API proxy for CompressLLM context compaction |
+| 2026-12-18 15:34:08 | [nsh-icons-flag](https://crates.io/crates/nsh-icons-flag) | 0.1.0 | 0 | Flag Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 15:34:38 | [primateria-format-markdown](https://crates.io/crates/primateria-format-markdown) | 0.1.0 | 0 | CommonMark Markdown decoder and encoder for the Primateria file converter |
+| 2026-12-18 15:37:41 | [bloomcast-server](https://crates.io/crates/bloomcast-server) | 0.1.0-alpha.6 | 0 | Bloomcast HTTP server (axum): render Office templates to DOCX, XLSX, PPTX or PD… |
+| 2026-12-18 15:38:40 | [prima-lp](https://crates.io/crates/prima-lp) | 0.1.0 | 0 | Restarted PDHG (PDLP) linear programming: presolve, duals, branch-and-bound, mi… |
+| 2026-12-18 15:42:33 | [reforge-dpkg-changelog-range](https://crates.io/crates/reforge-dpkg-changelog-range) | 0.1.0 | 0 | Select entries from a Debian changelog by version or signed count and report dp… |
+| 2026-12-18 15:44:08 | [nsh-icons-flagpack](https://crates.io/crates/nsh-icons-flagpack) | 0.1.0 | 0 | Flagpack for NSH: publisher SVG documents and static poses |
+| 2026-12-18 15:44:46 | [primateria-format-mp3](https://crates.io/crates/primateria-format-mp3) | 0.1.0 | 0 | MP3 (MPEG Layer III) decoder and encoder for the Primateria file converter |
+| 2026-12-18 15:45:52 | [dotnetd](https://crates.io/crates/dotnetd) | 0.0.1-alpha.1 | 0 | The .NET-native isolate runtime daemon and CLI. |
+| 2026-12-18 15:51:34 | [noeo](https://crates.io/crates/noeo) | 0.0.0 | 0 | A local viewer for AI memory: what your agents know about you, where it came fr… |
+| 2026-12-18 15:51:38 | [brokkr-store-http](https://crates.io/crates/brokkr-store-http) | 0.20.0 | 0 | HTTP+JSON storage backend: a synchronous HttpStore client over EventLog, Projec… |
+| 2026-12-18 15:53:09 | [reforge-dpkg-substvars](https://crates.io/crates/reforge-dpkg-substvars) | 0.1.0 | 0 | Expand Debian control field templates from debian/substvars and report missing,… |
+| 2026-12-18 15:54:09 | [nsh-icons-flat-color-icons](https://crates.io/crates/nsh-icons-flat-color-icons) | 0.1.0 | 0 | Flat Color Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 15:54:58 | [primateria-format-msgpack](https://crates.io/crates/primateria-format-msgpack) | 0.1.0 | 0 | MessagePack decoder and encoder for the Primateria file converter |
+| 2026-12-18 15:56:52 | [speedyspec-wp-html-contracts](https://crates.io/crates/speedyspec-wp-html-contracts) | 0.1.0 | 0 | Contracts for WordPress's HTML API: spans, text replacements, attribute tokens,… |
+| 2026-12-18 15:56:54 | [speedyspec-wp-rewrite-contracts](https://crates.io/crates/speedyspec-wp-rewrite-contracts) | 0.1.0 | 0 | WordPress's Rewrite API as contracts: the rewrite state, the ports it reads, an… |
+| 2026-12-18 15:57:35 | [anyway-control-discovery](https://crates.io/crates/anyway-control-discovery) | 0.1.0-alpha.8 | 0 | AES70 (OCA) discovery over DNS-SD: the rules (service types and their spellings… |
+| 2026-12-18 15:58:06 | [stratum-animation](https://crates.io/crates/stratum-animation) | 0.1.0-alpha.29 | 0 | Procedural Braille terminal scenes with a capybara avatar, federation and terra… |
+| 2026-12-18 15:59:30 | [dysis](https://crates.io/crates/dysis) | 0.0.0 | 0 | I2P transport for iroh with an embedded emissary router: multi-hop IP privacy w… |
+| 2026-12-18 15:59:42 | [tikon](https://crates.io/crates/tikon) | 0.0.0 | 0 | Release-to-release provenance, rebuild and behaviour records for npm and PyPI p… |
+| 2026-12-18 16:01:34 | [pulsar-os](https://crates.io/crates/pulsar-os) | 0.0.0 | 0 | PulsarOS: an open-source console OS with a shell built on the Pulsar UI engine.… |
+| 2026-12-18 16:01:53 | [redhaven-tenantry-database-url](https://crates.io/crates/redhaven-tenantry-database-url) | 0.12.0 | 0 | Internal to redhaven-tenantry, and not for direct use: the URL of a tenant's da… |
+| 2026-12-18 16:01:53 | [redhaven-tenantry-guard](https://crates.io/crates/redhaven-tenantry-guard) | 0.12.0 | 0 | Internal to redhaven-tenantry, and not for direct use: the SQL check that stops… |
+| 2026-12-18 16:01:53 | [redhaven-tenantry-host](https://crates.io/crates/redhaven-tenantry-host) | 0.12.0 | 0 | Internal to redhaven-tenantry, and not for direct use: the host of a request, a… |
+| 2026-12-18 16:01:54 | [redhaven-tenantry-macros](https://crates.io/crates/redhaven-tenantry-macros) | 0.12.0 | 0 | Internal to redhaven-tenantry, and not for direct use: the attributes of tenant… |
+| 2026-12-18 16:01:55 | [redhaven-tenantry](https://crates.io/crates/redhaven-tenantry) | 0.12.0 | 0 | Multi-tenancy for Laravel for Rust. |
+| 2026-12-18 16:04:08 | [nsh-icons-flat-ui](https://crates.io/crates/nsh-icons-flat-ui) | 0.1.0 | 0 | Flat UI Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 16:05:29 | [reforge-dpkg-checksums](https://crates.io/crates/reforge-dpkg-checksums) | 0.1.0 | 0 | Merge Debian .dsc checksum fields by filename, report conflicting sizes or dige… |
+| 2026-12-18 16:05:36 | [primateria-format-office](https://crates.io/crates/primateria-format-office) | 0.1.0 | 0 | XLSX, ODS, DOCX, ODT and EPUB decoders and encoders for the Primateria file con… |
+| 2026-12-18 16:07:35 | [zuno](https://crates.io/crates/zuno) | 0.1.0 | 0 | Zuno: a small, friendly programming language with exact numbers and clear error… |
+| 2026-12-18 16:08:43 | [wormx-juniper-macros](https://crates.io/crates/wormx-juniper-macros) | 0.1.0 | 0 | Procedural macros for wormx-juniper. |
+| 2026-12-18 16:09:34 | [wormx-juniper](https://crates.io/crates/wormx-juniper) | 0.1.0 | 0 | Automatic GraphQL entities for wormx and Juniper. |
+| 2026-12-18 16:09:41 | [metatrader5](https://crates.io/crates/metatrader5) | 0.1.0 | 0 | A client for the MetaTrader 5 terminal's named-pipe protocol, with no Python de… |
+| 2026-12-18 16:12:47 | [tupredices-sdk](https://crates.io/crates/tupredices-sdk) | 0.1.0 | 0 | The Rust client of the TuPredices prediction exchange: its Trading API, Data AP… |
+| 2026-12-18 16:14:07 | [nsh-icons-flowbite](https://crates.io/crates/nsh-icons-flowbite) | 0.1.0 | 0 | Flowbite Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 16:14:47 | [bedrock-ir](https://crates.io/crates/bedrock-ir) | 0.1.0 | 0 | Core arena-indexed SSA IR, .brir parser/printer, Braun SSA builder, and strict… |
+| 2026-12-18 16:14:49 | [bedrock-backend](https://crates.io/crates/bedrock-backend) | 0.1.0 | 0 | Zero-C++-dependency pure-Rust opaque-pointer LLVM IR emitter and clang AOT back… |
+| 2026-12-18 16:14:49 | [bedrock-opt](https://crates.io/crates/bedrock-opt) | 0.1.0 | 0 | High-to-low IR lowering and optimization passes for Bedrock |
+| 2026-12-18 16:14:50 | [bedrock-sdk](https://crates.io/crates/bedrock-sdk) | 0.1.0 | 0 | Rust SDK for building compiled native languages on Bedrock |
+| 2026-12-18 16:14:52 | [bedrock-capi](https://crates.io/crates/bedrock-capi) | 0.1.0 | 0 | Embeddable C99 library (libbedrock) exposing Bedrock's verifier, optimizer, LLV… |
+| 2026-12-18 16:15:59 | [primateria-format-pcx](https://crates.io/crates/primateria-format-pcx) | 0.1.0 | 0 | PCX (ZSoft Paintbrush) image decoder and encoder for the Primateria file conver… |
+| 2026-12-18 16:17:36 | [reforge-debian-files](https://crates.io/crates/reforge-debian-files) | 0.1.0 | 0 | Check debian/files for malformed or duplicate entries and preview which artifac… |
 
 ## Data source
 
