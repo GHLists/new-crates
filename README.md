@@ -8,85 +8,84 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 20:19 UTC
+## Latest list — 2026-12-18 21:21 UTC
 
-New crates published between 2026-12-18 19:22 UTC and 2026-12-18 20:19 UTC.
+New crates published between 2026-12-18 20:19 UTC and 2026-12-18 21:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-18T20-19-38-610387Z.csv)
+[Full CSV](data/new-crates-2026-12-18T21-21-25-494417Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-18 19:22:40 | [wxasr-tiny](https://crates.io/crates/wxasr-tiny) | 0.1.0 | 0 | 微信输入法离线 ASR（.xnet 模型）纯 Rust 推理库；wxasr 的 tiny 后端 |
-| 2026-12-18 19:25:05 | [cypherhash](https://crates.io/crates/cypherhash) | 0.1.0 | 0 | High-performance, human-auditable pure-Rust cryptographic hash functions |
-| 2026-12-18 19:25:21 | [maui_platform_android](https://crates.io/crates/maui_platform_android) | 0.9.1 | 0 | Android native window integration for MAUI |
-| 2026-12-18 19:25:42 | [wxasr-provider](https://crates.io/crates/wxasr-provider) | 0.1.0 | 0 | wxasr 的跨平台音频采集提供者：麦克风与桌面回环，统一产出 16kHz 单声道 i16 PCM |
-| 2026-12-18 19:25:57 | [ace-bacnet-bip-codec](https://crates.io/crates/ace-bacnet-bip-codec) | 0.19.3 | 0 | Portable no-std BACnet/IP and BACnet/IPv6 (Annexes J and U) BVLL codec |
-| 2026-12-18 19:25:58 | [ace-bacnet-mstp-codec](https://crates.io/crates/ace-bacnet-mstp-codec) | 0.19.3 | 0 | Portable no-std BACnet MS/TP frame codec |
-| 2026-12-18 19:25:58 | [ace-bacnet-npdu](https://crates.io/crates/ace-bacnet-npdu) | 0.19.3 | 0 | The no-std BACnet network-layer vocabulary (Clause 6): a borrowed NPDU view and… |
-| 2026-12-18 19:25:59 | [ace-bacnet-time](https://crates.io/crates/ace-bacnet-time) | 0.19.3 | 0 | The no-std monotonic Instant and Duration, in nanoseconds, that the portable BA… |
-| 2026-12-18 19:26:01 | [ace-bacnet-bip-core](https://crates.io/crates/ace-bacnet-bip-core) | 0.19.3 | 0 | Portable no-std BACnet/IP behaviour (Annex J): a sans-IO node engine, BBMD tabl… |
-| 2026-12-18 19:29:36 | [bharat](https://crates.io/crates/bharat) | 0.1.0 | 0 | Zero-dependency, no_std validation for Indian identifiers (PAN, IFSC) |
-| 2026-12-18 19:30:06 | [granule-mp3](https://crates.io/crates/granule-mp3) | 0.1.0 | 0 | Streaming MP3 encoder for speech and music in safe Rust, with a WAV and PCM com… |
-| 2026-12-18 19:30:15 | [fire-crab-auth](https://crates.io/crates/fire-crab-auth) | 0.3.0 | 0 | Authentication: the conversion of Firebird's src/auth/SecureRemotePassword (SRP… |
-| 2026-12-18 19:31:07 | [gguf-asr](https://crates.io/crates/gguf-asr) | 0.1.0 | 0 | Standalone GGUF speech-to-text inference stack inspired by Hex, reimplemented a… |
-| 2026-12-18 19:35:19 | [maui_platform_ohos](https://crates.io/crates/maui_platform_ohos) | 0.9.1 | 0 | OpenHarmony native window integration for MAUI |
-| 2026-12-18 19:35:33 | [spork-run](https://crates.io/crates/spork-run) | 0.1.0 | 0 | Async Rust SDK (rustls, forbid(unsafe_code)) for HTML to PDF, website screensho… |
-| 2026-12-18 19:36:21 | [ace-bacnet-mstp-core](https://crates.io/crates/ace-bacnet-mstp-core) | 0.19.3 | 0 | Portable allocation-bounded BACnet MS/TP master core |
-| 2026-12-18 19:37:30 | [reforge-dh-changelog](https://crates.io/crates/reforge-dh-changelog) | 0.1.0 | 0 | Predict which upstream changelog Debian dh_installchangelogs selects from stage… |
-| 2026-12-18 19:38:37 | [hodei-iam](https://crates.io/crates/hodei-iam) | 0.1.0 | 0 | Reusable IAM administration for Hodei: identities, issuer-subject links, groups… |
-| 2026-12-18 19:39:59 | [fire-crab-blb](https://crates.io/crates/fire-crab-blb) | 0.3.0 | 0 | Blob storage: the conversion of Firebird's src/jrd/blb.cpp on-disk addressing (… |
-| 2026-12-18 19:41:22 | [barn](https://crates.io/crates/barn) | 0.0.0 | 0 | Barn, the BAML package registry. This version reserves the name; the crate is n… |
-| 2026-12-18 19:41:41 | [wxasr-async](https://crates.io/crates/wxasr-async) | 0.1.0 | 0 | 流式 ASR 统一异步层：专用识别线程 + tokio mpsc 事件桥；wxasr-tiny 为首个后端（上下文轮换定稿、中间结果节流） |
-| 2026-12-18 19:45:01 | [verysimpleeditor](https://crates.io/crates/verysimpleeditor) | 0.1.0 | 0 | A minimal terminal text editor inspired by refiloader's built-in editor |
-| 2026-12-18 19:45:19 | [maui_platform_web](https://crates.io/crates/maui_platform_web) | 0.9.1 | 0 | The web platform backend for MAUI |
-| 2026-12-18 19:46:42 | [ace-bacnet-types](https://crates.io/crates/ace-bacnet-types) | 0.19.3 | 0 | BACnet protocol types, enums, and primitives per ASHRAE 135-2020 |
-| 2026-12-18 19:48:51 | [nsh-icons-griddy-icons](https://crates.io/crates/nsh-icons-griddy-icons) | 0.1.0 | 0 | Griddy Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 19:48:54 | [nsh-icons-gridicons](https://crates.io/crates/nsh-icons-gridicons) | 0.1.0 | 0 | Gridicons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 19:48:57 | [nsh-icons-grommet-icons](https://crates.io/crates/nsh-icons-grommet-icons) | 0.1.0 | 0 | Grommet Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 19:48:59 | [nsh-icons-guidance](https://crates.io/crates/nsh-icons-guidance) | 0.1.0 | 0 | Streamline Guidance for NSH: publisher SVG documents and static poses |
-| 2026-12-18 19:49:03 | [nsh-icons-healthicons](https://crates.io/crates/nsh-icons-healthicons) | 0.1.0 | 0 | Health Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 19:49:48 | [dlr](https://crates.io/crates/dlr) | 0.1.0 | 0 | A command-line downloader, simpler than curl, written in 100% Rust |
-| 2026-12-18 19:49:53 | [reforge-dh-doc-main](https://crates.io/crates/reforge-dh-doc-main) | 0.1.0 | 0 | Predict Debian debhelper documentation and example directories, including main-… |
-| 2026-12-18 19:52:49 | [wxasr](https://crates.io/crates/wxasr) | 0.1.0 | 0 | Offline speech recognition for Rust: streaming ASR over GGUF models (Whisper, Q… |
-| 2026-12-18 19:54:08 | [nsh-icons-heroicons-outline](https://crates.io/crates/nsh-icons-heroicons-outline) | 0.1.0 | 0 | Heroicons Outline for NSH: publisher SVG documents and static poses |
-| 2026-12-18 19:55:31 | [maui_platform](https://crates.io/crates/maui_platform) | 0.9.1 | 0 | Selects the MAUI platform backend for the current target |
-| 2026-12-18 19:56:39 | [saola-ui](https://crates.io/crates/saola-ui) | 0.1.0 | 0 | Cross-platform UI component library for Saola (Web SSR+SPA, SwiftUI, Jetpack Co… |
-| 2026-12-18 19:56:43 | [laravel-momo](https://crates.io/crates/laravel-momo) | 0.1.0 | 0 | The fields a mobile money payment needs, and checks for them, for Laravel Rust,… |
-| 2026-12-18 19:57:03 | [ace-bacnet-encoding](https://crates.io/crates/ace-bacnet-encoding) | 0.19.3 | 0 | BACnet ASN.1/BER encoding, APDU and NPDU codecs per ASHRAE 135-2020 |
-| 2026-12-18 19:58:20 | [rpx](https://crates.io/crates/rpx) | 1.0.0 | 0 | Run Rust MCP servers from crates.io or a git repository, like npx/bunx for MCP |
-| 2026-12-18 19:59:32 | [fire-crab-exe](https://crates.io/crates/fire-crab-exe) | 0.3.0 | 0 | BLR request execution: the conversion of Firebird's src/jrd/exe.cpp looper and… |
-| 2026-12-18 20:01:15 | [reforge-dh-maintscript](https://crates.io/crates/reforge-dh-maintscript) | 0.1.0 | 0 | Check Debian maintscript rm_conffile and mv_conffile arguments for debhelper wa… |
-| 2026-12-18 20:02:21 | [lns-fleet-contract](https://crates.io/crates/lns-fleet-contract) | 0.138.0 | 0 | The text of the LNS Fleet API contract: its OpenAPI document and its conformanc… |
-| 2026-12-18 20:04:08 | [nsh-icons-heroicons-solid](https://crates.io/crates/nsh-icons-heroicons-solid) | 0.1.0 | 0 | Heroicons Solid for NSH: publisher SVG documents and static poses |
-| 2026-12-18 20:05:13 | [maui_protocol](https://crates.io/crates/maui_protocol) | 0.9.1 | 0 | Borrowed UI command batches for MAUI |
-| 2026-12-18 20:05:34 | [sqlmetric](https://crates.io/crates/sqlmetric) | 0.0.1 | 0 | SQLMetric: semantic layer and metric SQL engine for warehouses, BI tools, and a… |
-| 2026-12-18 20:05:37 | [sqlmetric-cli](https://crates.io/crates/sqlmetric-cli) | 0.0.1 | 0 | Command-line interface and server for SQLMetric, a semantic layer and metric SQ… |
-| 2026-12-18 20:05:52 | [ironrdp-keyboard-layout](https://crates.io/crates/ironrdp-keyboard-layout) | 0.1.0 | 0 | Windows keyboard layouts for RDP servers that turn client scancodes into keys a… |
-| 2026-12-18 20:05:53 | [ironrdp-rdpsec](https://crates.io/crates/ironrdp-rdpsec) | 0.1.0 | 0 | Standard RDP Security (PROTOCOL_RDP) crypto engine: key schedule, MAC, RC4 stre… |
-| 2026-12-18 20:05:53 | [ironrdp-srtp](https://crates.io/crates/ironrdp-srtp) | 0.1.0 | 0 | Sans-I/O SRTP and SRTCP packet protection (RFC 3711, with the AES-GCM profiles… |
-| 2026-12-18 20:05:55 | [ironrdp-rdpnano](https://crates.io/crates/ironrdp-rdpnano) | 0.1.0 | 0 | Sans-I/O codecs and connection state machine for the Remote Desktop Nano transp… |
-| 2026-12-18 20:05:55 | [ironrdp-rdpnano-tokio](https://crates.io/crates/ironrdp-rdpnano-tokio) | 0.1.0 | 0 | Tokio UDP driver for the Remote Desktop Nano transport stack |
-| 2026-12-18 20:07:24 | [ace-bacnet-objects](https://crates.io/crates/ace-bacnet-objects) | 0.19.3 | 0 | BACnet object model: traits, database, and standard object types |
-| 2026-12-18 20:09:13 | [fire-crab-opt](https://crates.io/crates/fire-crab-opt) | 0.3.0 | 0 | The optimizer's access-path selection: the conversion of Firebird's src/jrd/opt… |
-| 2026-12-18 20:12:56 | [kaien-config](https://crates.io/crates/kaien-config) | 0.10.0 | 0 | Configuration and workload formats for Kaien |
-| 2026-12-18 20:12:57 | [kaien-proxy](https://crates.io/crates/kaien-proxy) | 0.10.0 | 0 | HTTP reverse proxy and routing for Kaien |
-| 2026-12-18 20:12:58 | [kaien-ui](https://crates.io/crates/kaien-ui) | 0.10.0 | 0 | Embedded web dashboard for the Kaien deployment controller |
-| 2026-12-18 20:13:01 | [kaien-state](https://crates.io/crates/kaien-state) | 0.10.0 | 0 | Persistent state for the Kaien deployment controller |
-| 2026-12-18 20:13:04 | [kaien-agent](https://crates.io/crates/kaien-agent) | 0.10.0 | 0 | Fleet host agent for Kaien deployments |
-| 2026-12-18 20:13:40 | [reforge-dh-missing](https://crates.io/crates/reforge-dh-missing) | 0.1.0 | 0 | Find staged Debian files missing from debhelper installation logs and identify… |
-| 2026-12-18 20:14:01 | [vcm-rs](https://crates.io/crates/vcm-rs) | 0.1.0 | 0 | Chromium-based media player library, ported to unsafe Rust from vcm (Chromium /… |
-| 2026-12-18 20:14:09 | [nsh-icons-hugeicons](https://crates.io/crates/nsh-icons-hugeicons) | 0.1.0 | 0 | Huge Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 20:15:20 | [maui_bridge](https://crates.io/crates/maui_bridge) | 0.9.1 | 0 | Translate external UI updates into MAUI views |
-| 2026-12-18 20:15:21 | [lcb-schemas](https://crates.io/crates/lcb-schemas) | 0.2.0 | 0 | Offline application schema exports for LibChatBackups |
-| 2026-12-18 20:15:28 | [lcb-storage](https://crates.io/crates/lcb-storage) | 0.2.0 | 0 | Private storage, ZIP and SQLite for LibChatBackups |
-| 2026-12-18 20:15:35 | [lcb-core](https://crates.io/crates/lcb-core) | 0.2.0 | 0 | Offline document, edit, conversion and codec interfaces |
-| 2026-12-18 20:15:43 | [lcb-codec-chatgpt](https://crates.io/crates/lcb-codec-chatgpt) | 0.2.0 | 0 | chatgpt personal export reader for LibChatBackups |
-| 2026-12-18 20:15:49 | [lcb-codec-cherry-studio](https://crates.io/crates/lcb-codec-cherry-studio) | 0.2.0 | 0 | cherry-studio backup codec for LibChatBackups |
-| 2026-12-18 20:16:47 | [kaien-agent-client](https://crates.io/crates/kaien-agent-client) | 0.10.0 | 0 | Client for Kaien fleet agents |
-| 2026-12-18 20:17:50 | [ace-bacnet-router-core](https://crates.io/crates/ace-bacnet-router-core) | 0.19.3 | 0 | Portable no-std BACnet router (Clause 6): a sans-IO routing engine over a borro… |
-| 2026-12-18 20:17:51 | [ace-bacnet-sc-codec](https://crates.io/crates/ace-bacnet-sc-codec) | 0.19.3 | 0 | Portable no-std BACnet/SC (Annex AB) BVLC message codec |
-| 2026-12-18 20:18:38 | [systemone-mcp](https://crates.io/crates/systemone-mcp) | 0.1.1 | 0 | stdio MCP server for any System One backend (Ollama nimble/tev/clef, TypeSafe j… |
-| 2026-12-18 20:18:52 | [fcstat](https://crates.io/crates/fcstat) | 0.3.0 | 0 | gstat-like database file inspector built on fire-crab-ods |
+| 2026-12-18 20:21:09 | [bs-jobs](https://crates.io/crates/bs-jobs) | 0.1.6 | 0 | Three-tier zero-API-key job search engine (ATS APIs, free feeds, regional board… |
+| 2026-12-18 20:21:34 | [bs-research](https://crates.io/crates/bs-research) | 0.1.6 | 0 | Deterministic zero-LLM deep research engine with RRF diversity, BM25 compressio… |
+| 2026-12-18 20:21:54 | [bs-osint](https://crates.io/crates/bs-osint) | 0.1.6 | 0 | Entity, handle, and domain pivot OSINT engine for Beast Search. |
+| 2026-12-18 20:24:08 | [nsh-icons-humbleicons](https://crates.io/crates/nsh-icons-humbleicons) | 0.1.0 | 0 | Humbleicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 20:25:12 | [reforge-dh-perl](https://crates.io/crates/reforge-dh-perl) | 0.1.0 | 0 | Preview which staged Debian scripts dh_perl counts as Perl programs and how it… |
+| 2026-12-18 20:25:21 | [maui_ffi](https://crates.io/crates/maui_ffi) | 0.9.1 | 0 | Native C entry points for the MAUI UI protocol |
+| 2026-12-18 20:25:45 | [lcb-codec-claude](https://crates.io/crates/lcb-codec-claude) | 0.2.0 | 0 | claude personal export reader for LibChatBackups |
+| 2026-12-18 20:26:36 | [ext2squash](https://crates.io/crates/ext2squash) | 0.1.0 | 0 | Convert Ext2/3/4 image to SquashFS |
+| 2026-12-18 20:26:54 | [kaien-build](https://crates.io/crates/kaien-build) | 0.10.0 | 0 | Image builds and BuildKit integration for Kaien |
+| 2026-12-18 20:28:11 | [ace-bacnet-services](https://crates.io/crates/ace-bacnet-services) | 0.19.3 | 0 | BACnet service request/response encode/decode per ASHRAE 135-2020 |
+| 2026-12-18 20:28:39 | [fire-crab-svc](https://crates.io/crates/fire-crab-svc) | 0.3.0 | 0 | The Services manager: the conversion of Firebird's src/jrd/svc.cpp buffer gramm… |
+| 2026-12-18 20:33:08 | [remotesync-stream](https://crates.io/crates/remotesync-stream) | 1.2.0 | 0 | Hands records and files to the local RemoteSync daemon, which streams them to a… |
+| 2026-12-18 20:33:55 | [remotesync-input](https://crates.io/crates/remotesync-input) | 1.2.0 | 0 | RemoteSync's keyboard and mouse layer: capture and inject input, the desktop's… |
+| 2026-12-18 20:34:09 | [nsh-icons-ic](https://crates.io/crates/nsh-icons-ic) | 0.1.0 | 0 | Material Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 20:34:21 | [remotesync-desktop](https://crates.io/crates/remotesync-desktop) | 1.2.0 | 0 | RemoteSync's desktop features: keyboard and mouse sharing across a desk, keepin… |
+| 2026-12-18 20:35:22 | [maui_visual_tests](https://crates.io/crates/maui_visual_tests) | 0.9.1 | 0 | A catalog of scenes that MAUI renders to images, for comparing rendering across… |
+| 2026-12-18 20:36:01 | [lcb-codec-deepseek](https://crates.io/crates/lcb-codec-deepseek) | 0.2.0 | 0 | deepseek personal export reader for LibChatBackups |
+| 2026-12-18 20:36:21 | [nettrace](https://crates.io/crates/nettrace) | 0.1.0 | 0 | Simple network diagnostics CLI for Windows |
+| 2026-12-18 20:36:32 | [exhume_mcp](https://crates.io/crates/exhume_mcp) | 0.1.0 | 0 | Scoped native Exhume forensic capabilities over Model Context Protocol |
+| 2026-12-18 20:36:53 | [kaien-tls](https://crates.io/crates/kaien-tls) | 0.10.0 | 0 | Certificate management for Kaien HTTPS routes |
+| 2026-12-18 20:37:22 | [dspnum-core](https://crates.io/crates/dspnum-core) | 0.1.0 | 0 | Vocabulary of dspnum: the multi-stream complex signal, unit newtypes and decibe… |
+| 2026-12-18 20:37:24 | [dspnum-math](https://crates.io/crates/dspnum-math) | 0.1.0 | 0 | Numerical methods of dspnum: FFT plans with the NumPy conventions, small comple… |
+| 2026-12-18 20:37:26 | [dspnum-signal](https://crates.io/crates/dspnum-signal) | 0.1.0 | 0 | Signal processing of dspnum: windows, spectral estimation (Welch, coherence), F… |
+| 2026-12-18 20:38:22 | [fire-crab-burp](https://crates.io/crates/fire-crab-burp) | 0.3.0 | 0 | Backup and restore: the conversion of Firebird's src/burp/ - the gbak file form… |
+| 2026-12-18 20:38:34 | [ace-bacnet-device-core](https://crates.io/crates/ace-bacnet-device-core) | 0.19.3 | 0 | Sans-IO BACnet request core: answers ReadProperty, ReadPropertyMultiple, WriteP… |
+| 2026-12-18 20:38:52 | [reforge-dh-makeshlibs](https://crates.io/crates/reforge-dh-makeshlibs) | 0.1.0 | 0 | Preview Debian dh_makeshlibs dependency lines for deb and udeb packages from or… |
+| 2026-12-18 20:44:08 | [nsh-icons-icomoon-free](https://crates.io/crates/nsh-icons-icomoon-free) | 0.1.0 | 0 | IcoMoon Free for NSH: publisher SVG documents and static poses |
+| 2026-12-18 20:45:35 | [komasabi](https://crates.io/crates/komasabi) | 0.2.0 | 0 | A desktop app that gathers your comic and manga libraries (local folders, Kavit… |
+| 2026-12-18 20:46:27 | [lcb-codec-kelivo](https://crates.io/crates/lcb-codec-kelivo) | 0.2.0 | 0 | kelivo backup codec for LibChatBackups |
+| 2026-12-18 20:46:30 | [praefectus-phone](https://crates.io/crates/praefectus-phone) | 0.10.0 | 0 | Host-authorized iPhone observation and input for Praefectus agents |
+| 2026-12-18 20:46:57 | [kaien-orchestrator](https://crates.io/crates/kaien-orchestrator) | 0.10.0 | 0 | Container deployment and lifecycle orchestration for Kaien |
+| 2026-12-18 20:47:41 | [phonecut](https://crates.io/crates/phonecut) | 0.4.0 | 0 | Token-efficient mobile control MCP server and CLI for AI coding agents |
+| 2026-12-18 20:48:14 | [fire-crab-cch](https://crates.io/crates/fire-crab-cch) | 0.3.0 | 0 | Page cache and the careful-write precedence graph: the conversion of Firebird's… |
+| 2026-12-18 20:48:48 | [reforge-dh-strip](https://crates.io/crates/reforge-dh-strip) | 0.1.0 | 0 | Predict Debian dh_strip debug file paths and missing build ID warnings from cap… |
+| 2026-12-18 20:48:53 | [ace-bacnet-ops-core](https://crates.io/crates/ace-bacnet-ops-core) | 0.19.3 | 0 | I/O-free BACnet frame decode, value formatter, value grammar and labels behind… |
+| 2026-12-18 20:52:57 | [ferrimock-verify](https://crates.io/crates/ferrimock-verify) | 0.12.0 | 0 | Pure-Rust formal verification, symbolic automata, and contract soundness proofs… |
+| 2026-12-18 20:54:08 | [nsh-icons-icon-park](https://crates.io/crates/nsh-icons-icon-park) | 0.1.0 | 0 | IconPark for NSH: publisher SVG documents and static poses |
+| 2026-12-18 20:56:46 | [lcb-codec-rikkahub](https://crates.io/crates/lcb-codec-rikkahub) | 0.2.0 | 0 | rikkahub backup codec for LibChatBackups |
+| 2026-12-18 20:56:57 | [kaien-api](https://crates.io/crates/kaien-api) | 0.10.0 | 0 | HTTP API for the Kaien deployment controller |
+| 2026-12-18 20:57:40 | [skipper-forge](https://crates.io/crates/skipper-forge) | 0.1.0 | 0 | Forge HTTP clients: GitHub REST and GraphQL over rama, authenticated through gh… |
+| 2026-12-18 20:58:43 | [fire-crab-wire](https://crates.io/crates/fire-crab-wire) | 0.3.0 | 0 | The fire-crab server and a client: Firebird's wire protocol (src/remote/) in Ru… |
+| 2026-12-18 20:59:10 | [ace-bacnet-transport](https://crates.io/crates/ace-bacnet-transport) | 0.19.3 | 0 | BACnet transport layer: BIP, IPv6, BACnet/SC, MS/TP, BBMD, Ethernet |
+| 2026-12-18 21:00:10 | [rusty-tak](https://crates.io/crates/rusty-tak) | 0.1.0 | 0 | Rust TAK Server — lightweight mTLS CoT XML & TAK Protocol v1 server for ATAK wi… |
+| 2026-12-18 21:00:48 | [reforge-dh-alternatives](https://crates.io/crates/reforge-dh-alternatives) | 0.1.0 | 0 | Parse Debian alternatives Dependents fields and diagnose malformed link entries… |
+| 2026-12-18 21:02:43 | [beat-salad](https://crates.io/crates/beat-salad) | 0.1.0 | 0 | Deterministic tempo, beat, and tempo-segment analysis for mono PCM audio |
+| 2026-12-18 21:02:46 | [key-lime](https://crates.io/crates/key-lime) | 0.1.0 | 0 | Chroma-based musical key estimation with an optional embedded transformer reran… |
+| 2026-12-18 21:02:48 | [sampler-platter](https://crates.io/crates/sampler-platter) | 0.1.0 | 0 | Compact min, max, RMS, and spectral-centroid waveform overviews from mono PCM |
+| 2026-12-18 21:02:52 | [trailmix](https://crates.io/crates/trailmix) | 0.1.0 | 0 | Local tempo, beat, musical key, and waveform analysis for mono PCM audio |
+| 2026-12-18 21:02:55 | [trailmix-codecs](https://crates.io/crates/trailmix-codecs) | 0.1.0 | 0 | Feature-gated Symphonia audio file decoding adapters for trailmix |
+| 2026-12-18 21:03:02 | [yahoo-finance-quotes](https://crates.io/crates/yahoo-finance-quotes) | 0.1.1 | 0 | Fetch stock data by ticker by scraping Yahoo Finance pages |
+| 2026-12-18 21:03:53 | [laravel-rust-organization](https://crates.io/crates/laravel-rust-organization) | 0.1.0 | 0 | Headless organizations, teams, invitations, feature flags, and policy-driven RB… |
+| 2026-12-18 21:04:08 | [nsh-icons-icon-park-outline](https://crates.io/crates/nsh-icons-icon-park-outline) | 0.1.0 | 0 | IconPark Outline for NSH: publisher SVG documents and static poses |
+| 2026-12-18 21:06:58 | [kaien-mcp](https://crates.io/crates/kaien-mcp) | 0.10.0 | 0 | Embedded Model Context Protocol server for Kaien |
+| 2026-12-18 21:07:01 | [lcb-codec-xai](https://crates.io/crates/lcb-codec-xai) | 0.2.0 | 0 | xai personal export reader for LibChatBackups |
+| 2026-12-18 21:07:14 | [rustjoy](https://crates.io/crates/rustjoy) | 0.6.0 | 0 | Rust ports of NJOY2016 (rustjoy: MODER, RECONR, BROADR, HEATR, THERMR, UNRESR,… |
+| 2026-12-18 21:07:33 | [rodeo-shared](https://crates.io/crates/rodeo-shared) | 0.1.0 | 0 | Shared types for Rodeo Desktop and Frontier apps |
+| 2026-12-18 21:07:39 | [rodeo-tls](https://crates.io/crates/rodeo-tls) | 0.1.0 | 0 | The TLS policy every Rodeo, Frontier and Interlinked binary installs: CNSA 2.0… |
+| 2026-12-18 21:07:42 | [rodeo-sig](https://crates.io/crates/rodeo-sig) | 0.1.0 | 0 | The signature policy every Rodeo, Frontier and Interlinked binary generates and… |
+| 2026-12-18 21:07:46 | [app-ontology](https://crates.io/crates/app-ontology) | 0.1.0 | 0 | Surface ontology for the Rodeo GUI suite: every mode, panel and overlay of ever… |
+| 2026-12-18 21:08:00 | [engineering-harness](https://crates.io/crates/engineering-harness) | 0.1.0 | 0 | Agentic engineering harness: a typed engineering graph, content-addressed artif… |
+| 2026-12-18 21:09:30 | [ace-bacnet-network](https://crates.io/crates/ace-bacnet-network) | 0.19.3 | 0 | BACnet network layer: routing, router tables, priority channels |
+| 2026-12-18 21:09:56 | [laravel-duckdb-macros](https://crates.io/crates/laravel-duckdb-macros) | 0.1.0 | 0 | The query, migration and derive macros of laravel-duckdb |
+| 2026-12-18 21:10:26 | [laravel-duckdb](https://crates.io/crates/laravel-duckdb) | 0.1.0 | 0 | DuckDB for Laravel Rust: analytics queries, fast appends, migrations, reports o… |
+| 2026-12-18 21:12:56 | [reforge-dh-movetousr](https://crates.io/crates/reforge-dh-movetousr) | 0.1.0 | 0 | Preview Debian dh_movetousr symlink moves and reconstruction requests for a mer… |
+| 2026-12-18 21:14:09 | [nsh-icons-icon-park-solid](https://crates.io/crates/nsh-icons-icon-park-solid) | 0.1.0 | 0 | IconPark Solid for NSH: publisher SVG documents and static poses |
+| 2026-12-18 21:14:18 | [interlinked-voice](https://crates.io/crates/interlinked-voice) | 1.61.0 | 0 | Speech-to-text + text-to-speech trait surface and a stub provider. The plug-in… |
+| 2026-12-18 21:14:20 | [trailmix-cli](https://crates.io/crates/trailmix-cli) | 0.1.0 | 0 | Single-binary CLI for local tempo, beat, musical key, and waveform audio analys… |
+| 2026-12-18 21:17:06 | [kaien](https://crates.io/crates/kaien) | 0.10.0 | 0 | Self-hosted Docker deployments, HTTPS routing and private previews on Linux |
+| 2026-12-18 21:17:14 | [lcb-codecs](https://crates.io/crates/lcb-codecs) | 0.2.0 | 0 | LibChatBackups client backups and personal export codecs |
+| 2026-12-18 21:19:49 | [ace-bacnet-endpoint-core](https://crates.io/crates/ace-bacnet-endpoint-core) | 0.19.3 | 0 | Shared BACnet endpoint ownership and transaction coordination |
 
 ## Data source
 

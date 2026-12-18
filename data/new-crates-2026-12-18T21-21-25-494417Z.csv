@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T20:21:09.431845Z,bs-jobs,0.1.6,0,0,https://github.com/priaansh-gupta/beast-search,"Three-tier zero-API-key job search engine (ATS APIs, free feeds, regional board dorks) for Beast Search."
+2026-12-18T20:21:34.064473Z,bs-research,0.1.6,0,0,https://github.com/priaansh-gupta/beast-search,"Deterministic zero-LLM deep research engine with RRF diversity, BM25 compression, and citations for Beast Search."
+2026-12-18T20:21:54.903663Z,bs-osint,0.1.6,0,0,https://github.com/priaansh-gupta/beast-search,"Entity, handle, and domain pivot OSINT engine for Beast Search."
+2026-12-18T20:24:08.130833Z,nsh-icons-humbleicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Humbleicons for NSH: publisher SVG documents and static poses
+2026-12-18T20:25:12.599798Z,reforge-dh-perl,0.1.0,0,0,,Preview which staged Debian scripts dh_perl counts as Perl programs and how it rewrites their interpreter lines.
+2026-12-18T20:25:21.045035Z,maui_ffi,0.9.1,0,0,https://github.com/maui-rs/maui,Native C entry points for the MAUI UI protocol
+2026-12-18T20:25:45.668587Z,lcb-codec-claude,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,claude personal export reader for LibChatBackups
+2026-12-18T20:26:36.402402Z,ext2squash,0.1.0,0,0,https://github.com/liulk/ext2squash,Convert Ext2/3/4 image to SquashFS
+2026-12-18T20:26:54.075073Z,kaien-build,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Image builds and BuildKit integration for Kaien
+2026-12-18T20:28:11.042075Z,ace-bacnet-services,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,BACnet service request/response encode/decode per ASHRAE 135-2020
+2026-12-18T20:28:39.187409Z,fire-crab-svc,0.3.0,0,0,https://github.com/mariuz/fire-crab,"The Services manager: the conversion of Firebird's src/jrd/svc.cpp buffer grammars and info responses, differentially tested with the engine's own fbsvcmgr in both directions"
+2026-12-18T20:33:08.667984Z,remotesync-stream,1.2.0,0,0,https://github.com/sunipkm/remotesync,"Hands records and files to the local RemoteSync daemon, which streams them to another device"
+2026-12-18T20:33:55.751244Z,remotesync-input,1.2.0,0,0,https://github.com/sunipkm/remotesync,"RemoteSync's keyboard and mouse layer: capture and inject input, the desktop's bounds, the clipboard (X11, Wayland, macOS, Windows)"
+2026-12-18T20:34:09.502221Z,nsh-icons-ic,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Icons for NSH: publisher SVG documents and static poses
+2026-12-18T20:34:21.861901Z,remotesync-desktop,1.2.0,0,0,https://github.com/sunipkm/remotesync,"RemoteSync's desktop features: keyboard and mouse sharing across a desk, keeping screens on, Windows' console agent"
+2026-12-18T20:35:22.208578Z,maui_visual_tests,0.9.1,0,0,https://github.com/maui-rs/maui,"A catalog of scenes that MAUI renders to images, for comparing rendering across commits and platforms"
+2026-12-18T20:36:01.485734Z,lcb-codec-deepseek,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,deepseek personal export reader for LibChatBackups
+2026-12-18T20:36:21.455324Z,nettrace,0.1.0,0,0,https://github.com/bestekucuk/nettrace-cli,Simple network diagnostics CLI for Windows
+2026-12-18T20:36:32.769163Z,exhume_mcp,0.1.0,0,0,https://github.com/forensicxlab/exhume_mcp,Scoped native Exhume forensic capabilities over Model Context Protocol
+2026-12-18T20:36:53.64488Z,kaien-tls,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Certificate management for Kaien HTTPS routes
+2026-12-18T20:37:22.320043Z,dspnum-core,0.1.0,0,0,https://github.com/com-rs/dspnum,"Vocabulary of dspnum: the multi-stream complex signal, unit newtypes and decibels, the seeded xoshiro256** generator, the error type"
+2026-12-18T20:37:24.670782Z,dspnum-math,0.1.0,0,0,https://github.com/com-rs/dspnum,"Numerical methods of dspnum: FFT plans with the NumPy conventions, small complex linear algebra, polynomial roots, special functions, quadrature, statistics, search, sequences, detection theory"
+2026-12-18T20:37:26.94944Z,dspnum-signal,0.1.0,0,0,https://github.com/com-rs/dspnum,"Signal processing of dspnum: windows, spectral estimation (Welch, coherence), FIR and IIR filters, pulse shapes, resampling, phase unwrapping, normalisations"
+2026-12-18T20:38:22.588813Z,fire-crab-burp,0.3.0,0,0,https://github.com/mariuz/fire-crab,"Backup and restore: the conversion of Firebird's src/burp/ - the gbak file format, written and read, differentially tested in both directions against the engine's own gbak"
+2026-12-18T20:38:34.318015Z,ace-bacnet-device-core,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"Sans-IO BACnet request core: answers ReadProperty, ReadPropertyMultiple, WriteProperty, WritePropertyMultiple, Who-Is and Who-Has from an ObjectDatabase, keeps the COV subscription table and runs int…"
+2026-12-18T20:38:52.308281Z,reforge-dh-makeshlibs,0.1.0,0,0,,Preview Debian dh_makeshlibs dependency lines for deb and udeb packages from ordered SONAMEs.
+2026-12-18T20:44:08.53461Z,nsh-icons-icomoon-free,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IcoMoon Free for NSH: publisher SVG documents and static poses
+2026-12-18T20:45:35.265062Z,komasabi,0.2.0,0,0,https://github.com/ashton/komasabi,"A desktop app that gathers your comic and manga libraries (local folders, Kavita, Komga, Suwayomi, OPDS) in one place"
+2026-12-18T20:46:27.407099Z,lcb-codec-kelivo,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,kelivo backup codec for LibChatBackups
+2026-12-18T20:46:30.65505Z,praefectus-phone,0.10.0,0,0,https://github.com/softwarecorporation/praefectus,Host-authorized iPhone observation and input for Praefectus agents
+2026-12-18T20:46:57.70988Z,kaien-orchestrator,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Container deployment and lifecycle orchestration for Kaien
+2026-12-18T20:47:41.211922Z,phonecut,0.4.0,0,0,https://github.com/bigwalkdoe/phonecut,Token-efficient mobile control MCP server and CLI for AI coding agents
+2026-12-18T20:48:14.181543Z,fire-crab-cch,0.3.0,0,0,https://github.com/mariuz/fire-crab,"Page cache and the careful-write precedence graph: the conversion of Firebird's src/jrd/cch.cpp, crash-safety differentially tested by validating every write prefix with the engine's own tools"
+2026-12-18T20:48:48.624451Z,reforge-dh-strip,0.1.0,0,0,,Predict Debian dh_strip debug file paths and missing build ID warnings from captured file and readelf output.
+2026-12-18T20:48:53.889502Z,ace-bacnet-ops-core,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"I/O-free BACnet frame decode, value formatter, value grammar and labels behind bacnet-ops; builds for WebAssembly"
+2026-12-18T20:52:57.685398Z,ferrimock-verify,0.12.0,0,0,https://github.com/salamaashoush/ferrimock,"Pure-Rust formal verification, symbolic automata, and contract soundness proofs for ferrimock"
+2026-12-18T20:54:08.44856Z,nsh-icons-icon-park,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconPark for NSH: publisher SVG documents and static poses
+2026-12-18T20:56:46.790719Z,lcb-codec-rikkahub,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,rikkahub backup codec for LibChatBackups
+2026-12-18T20:56:57.641161Z,kaien-api,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,HTTP API for the Kaien deployment controller
+2026-12-18T20:57:40.936678Z,skipper-forge,0.1.0,0,0,https://github.com/seuros/skipper,"Forge HTTP clients: GitHub REST and GraphQL over rama, authenticated through gh, with ETag and rate-limit headers"
+2026-12-18T20:58:43.232797Z,fire-crab-wire,0.3.0,0,0,https://github.com/mariuz/fire-crab,"The fire-crab server and a client: Firebird's wire protocol (src/remote/) in Rust over the converted engine, answering isql, gbak and the Firebird drivers, differentially tested against Firebird 6"
+2026-12-18T20:59:10.475521Z,ace-bacnet-transport,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet transport layer: BIP, IPv6, BACnet/SC, MS/TP, BBMD, Ethernet"
+2026-12-18T21:00:10.694016Z,rusty-tak,0.1.0,0,0,https://github.com/bmullis/rusty_tak,Rust TAK Server — lightweight mTLS CoT XML & TAK Protocol v1 server for ATAK with offline browser map and admin console
+2026-12-18T21:00:48.700725Z,reforge-dh-alternatives,0.1.0,0,0,,Parse Debian alternatives Dependents fields and diagnose malformed link entries as dh_installalternatives does.
+2026-12-18T21:02:43.719669Z,beat-salad,0.1.0,0,0,https://github.com/djpardis/trailmix,"Deterministic tempo, beat, and tempo-segment analysis for mono PCM audio"
+2026-12-18T21:02:46.525696Z,key-lime,0.1.0,0,0,https://github.com/djpardis/trailmix,Chroma-based musical key estimation with an optional embedded transformer reranker
+2026-12-18T21:02:48.94663Z,sampler-platter,0.1.0,0,0,https://github.com/djpardis/trailmix,"Compact min, max, RMS, and spectral-centroid waveform overviews from mono PCM"
+2026-12-18T21:02:52.115223Z,trailmix,0.1.0,0,0,https://github.com/djpardis/trailmix,"Local tempo, beat, musical key, and waveform analysis for mono PCM audio"
+2026-12-18T21:02:55.586493Z,trailmix-codecs,0.1.0,0,0,https://github.com/djpardis/trailmix,Feature-gated Symphonia audio file decoding adapters for trailmix
+2026-12-18T21:03:02.948889Z,yahoo-finance-quotes,0.1.1,0,0,https://github.com/matheusps/yahoo-finance-quotes,Fetch stock data by ticker by scraping Yahoo Finance pages
+2026-12-18T21:03:53.340233Z,laravel-rust-organization,0.1.0,0,0,https://github.com/nalejandroveron/laravel-rust-organization,"Headless organizations, teams, invitations, feature flags, and policy-driven RBAC for Laravel for Rust."
+2026-12-18T21:04:08.545082Z,nsh-icons-icon-park-outline,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconPark Outline for NSH: publisher SVG documents and static poses
+2026-12-18T21:06:58.354733Z,kaien-mcp,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,Embedded Model Context Protocol server for Kaien
+2026-12-18T21:07:01.595589Z,lcb-codec-xai,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,xai personal export reader for LibChatBackups
+2026-12-18T21:07:14.478656Z,rustjoy,0.6.0,0,0,https://github.com/nuclidahq/rustjoy,"Rust ports of NJOY2016 (rustjoy: MODER, RECONR, BROADR, HEATR, THERMR, UNRESR, GASPR, PURR, LEAPR, MIXR, RESXSR, DTFR, GAMINR, GROUPR, POWR, ERRORR, COVR, PLOTR, VIEWR and ACER modules) and of the PR…"
+2026-12-18T21:07:33.833981Z,rodeo-shared,0.1.0,0,0,https://github.com/nervosys/Rodeo,Shared types for Rodeo Desktop and Frontier apps
+2026-12-18T21:07:39.632452Z,rodeo-tls,0.1.0,0,0,https://github.com/nervosys/Rodeo,"The TLS policy every Rodeo, Frontier and Interlinked binary installs: CNSA 2.0 first, post-quantum hybrid fallback, on IronCrypto."
+2026-12-18T21:07:42.698472Z,rodeo-sig,0.1.0,0,0,https://github.com/nervosys/Rodeo,"The signature policy every Rodeo, Frontier and Interlinked binary generates and verifies with"
+2026-12-18T21:07:46.920769Z,app-ontology,0.1.0,0,0,https://github.com/nervosys/Rodeo,"Surface ontology for the Rodeo GUI suite: every mode, panel and overlay of every desktop app, what it is for, how to reach it, and what an agent can do there."
+2026-12-18T21:08:00.129488Z,engineering-harness,0.1.0,0,0,https://github.com/nervosys/Rodeo,"Agentic engineering harness: a typed engineering graph, content-addressed artifacts, executable requirements, and adapters that let deterministic open-source engineering tools decide whether a propos…"
+2026-12-18T21:09:30.955393Z,ace-bacnet-network,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet network layer: routing, router tables, priority channels"
+2026-12-18T21:09:56.29827Z,laravel-duckdb-macros,0.1.0,0,0,https://github.com/axvilab/laravel-duckdb-rs,"The query, migration and derive macros of laravel-duckdb"
+2026-12-18T21:10:26.864207Z,laravel-duckdb,0.1.0,0,0,https://github.com/axvilab/laravel-duckdb-rs,"DuckDB for Laravel Rust: analytics queries, fast appends, migrations, reports over the app's own database and Parquet archives"
+2026-12-18T21:12:56.593784Z,reforge-dh-movetousr,0.1.0,0,0,,Preview Debian dh_movetousr symlink moves and reconstruction requests for a merged /usr package.
+2026-12-18T21:14:09.398237Z,nsh-icons-icon-park-solid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconPark Solid for NSH: publisher SVG documents and static poses
+2026-12-18T21:14:18.623687Z,interlinked-voice,1.61.0,0,0,https://github.com/nervosys/Rodeo,"Speech-to-text + text-to-speech trait surface and a stub provider. The plug-in point for Rodeo's voice stack (Whisper, Deepgram, ElevenLabs, Edge TTS, ...)."
+2026-12-18T21:14:20.883788Z,trailmix-cli,0.1.0,0,0,https://github.com/djpardis/trailmix,"Single-binary CLI for local tempo, beat, musical key, and waveform audio analysis"
+2026-12-18T21:17:06.336442Z,kaien,0.10.0,0,0,https://git.dengel.dev/dengel/kaien.git,"Self-hosted Docker deployments, HTTPS routing and private previews on Linux"
+2026-12-18T21:17:14.850851Z,lcb-codecs,0.2.0,0,0,https://github.com/DeepslateQAQ/LibChatBackups,LibChatBackups client backups and personal export codecs
+2026-12-18T21:19:49.409236Z,ace-bacnet-endpoint-core,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,Shared BACnet endpoint ownership and transaction coordination
