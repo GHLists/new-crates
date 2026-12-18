@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T13:22:21.093199Z,baggage,0.0.1,0,0,https://github.com/fast/baggage,Request-scoped key-value pairs and W3C Baggage propagation for Rust
+2026-12-18T13:23:48.219845Z,tramage-core,0.1.0,0,0,https://github.com/apanoush/tramage,Tramage conversion engine: images and 3D meshes to vector SVG
+2026-12-18T13:24:02.877544Z,tramage,0.1.0,0,0,https://github.com/apanoush/tramage,Command line interface for the tramage engine
+2026-12-18T13:24:08.933694Z,nsh-icons-fa-regular,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 5 Regular for NSH: publisher SVG documents and static poses
+2026-12-18T13:24:25.079726Z,tramage-gui,0.1.0,0,0,https://github.com/apanoush/tramage,Desktop interface for the tramage engine
+2026-12-18T13:26:44.467848Z,helixtsv,0.2.0,0,0,https://github.com/wang-q/helixtsv,Streaming TSV reader with borrowed rows and SIMD delimiter scanning
+2026-12-18T13:28:18.541219Z,aproxy-tui,0.0.0,0,0,https://github.com/MoYeRanqianzhi/aProxy,Bootstrap for trusted publishing of the aProxy terminal dashboard. No executable in 0.0.0; use aproxy-tui 0.1.0 or later.
+2026-12-18T13:28:25.917734Z,entelechy-export,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"The exporter: packs scenes as pages or native applications, and writes the Host's files as formats other software opens"
+2026-12-18T13:28:46.505725Z,reforge-apt-signed-by,0.1.0,0,0,,Normalize Debian APT Signed-By fields and diagnose conflicting keyring and fingerprint settings across repository entries.
+2026-12-18T13:30:39.625107Z,nsh-media-viewer,0.1.0,0,0,https://github.com/SuperNSH/media-viewer,"Shows the local photos, videos, audio, PDFs and documents of a Native Shell app in the system's viewer."
+2026-12-18T13:30:48.693964Z,publet-args,0.6.2,0,0,https://github.com/Sustenaut/publet,"The command line every publet program shares: options, help, --version, --describe and exit codes, by the pub* command-line rules."
+2026-12-18T13:32:25.964198Z,jet-lang-runtime,0.5.0,0,0,https://github.com/hansbinderup/jet,"Jet runtime for Rust: load and evaluate readable, CEL-like rules written in JSON"
+2026-12-18T13:32:46.562507Z,linkdex,0.1.3,0,0,https://github.com/apanoush/linkdex,Index symlinks under a root directory into a SQLite database for analytics.
+2026-12-18T13:34:07.87928Z,nsh-icons-fa-solid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 5 Solid for NSH: publisher SVG documents and static poses
+2026-12-18T13:34:15.089247Z,mediapipe_core,0.3.0,0,0,https://github.com/leptoskit/mediapipe,"MediaPipe tasks, preview overlay mapping, verified model pinning, and LeptosKit runtime bridge."
+2026-12-18T13:38:57.520397Z,gunnar-fetch,0.1.0,0,0,https://git.gunnar.rs/nordisk/edda,"A git client that fetches one branch, tag or commit at depth 1 over smart HTTP (protocol v2, v0/v1 when v2 is refused) and gives its tree as files in a directory and as a tar. The HTTP client is the…"
+2026-12-18T13:39:29.810066Z,entelechy-ffi,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"C ABI host: a session as a library any program loads in its own process, the Fields read in place"
+2026-12-18T13:41:17.819219Z,reforge-apt-mirror,0.1.0,0,0,,Preview Debian APT mirror selection and fallback order from mirror list metadata and request target fields.
+2026-12-18T13:43:46.30509Z,quonfig,0.1.0,0,0,https://github.com/quonfig/sdk-rust,"Quonfig SDK for Rust: feature flags, live config and dynamic log levels"
+2026-12-18T13:44:08.82036Z,nsh-icons-fa6-brands,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 6 Brands for NSH: publisher SVG documents and static poses
+2026-12-18T13:45:01.330916Z,loco_ransack,0.1.0,0,0,https://github.com/TOMOSIA-VIETNAM/loco_ransack,Ransack-style object-based searching and sorting for Loco / SeaORM
+2026-12-18T13:45:09.825952Z,get-maintainer-rs,0.1.0,0,0,https://github.com/j0xh-sec/get-maintainer-rs,"Native Linux kernel MAINTAINERS lookup, a drop-in for get_maintainer.pl"
+2026-12-18T13:48:00.210777Z,canvas-host,0.4.0,0,0,https://github.com/Alex-PLACET/canvas-host,Rust bindings for canvas-host: canvases for Emscripten kernels in JupyterLite notebooks
+2026-12-18T13:48:22.08658Z,amplify_serde,0.2.0,0,0,https://github.com/rust-amplify/amplify-str,Helpers for using serde with strings
+2026-12-18T13:48:24.626391Z,canvas-host-egui,0.1.0,0,0,https://github.com/Alex-PLACET/canvas-host-egui,Run egui in a canvas-host canvas: Emscripten kernels in JupyterLite notebooks
+2026-12-18T13:48:28.209715Z,amplify_stringly,0.2.0,0,0,https://github.com/rust-amplify/amplify-str,A crate helping to convert to/from various representations of strings.
+2026-12-18T13:48:35.559726Z,amplify_ascii,0.2.0,0,0,https://github.com/rust-amplify/amplify-str,"Safe no_std ASCII character sets, slices, and strings"
+2026-12-18T13:48:41.349585Z,amplify_str,0.2.0,0,0,https://github.com/rust-amplify/amplify-str,"Umbrella crate for #![no_std] ASCII strings, character sets, stringly conversions, and serde helpers"
+2026-12-18T13:50:59.696315Z,patchelf-rust,0.1.0,0,0,https://github.com/itsgavinwayne/patchelf-rust,"An independent implementation of patchelf in Rust: modify the dynamic linker, RPATH and other ELF metadata of executables and shared libraries"
+2026-12-18T13:52:38.973954Z,mcbtodo-plugin,0.2.1,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Framed stdio protocol for mcbtodo Agent plugins.
+2026-12-18T13:52:52.733198Z,mcbtodo-meros-adapter,0.2.1,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Meros facade adapter for live mcbtodo dependency graphs and read-only projection snapshots.
+2026-12-18T13:52:56.386212Z,mcbtodo-client,0.2.1,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Workspace client operations shared by the mcbtodo CLI and TUI.
+2026-12-18T13:53:01.140554Z,mcbtodo-tui,0.2.1,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Terminal client for the mcbtodo calendar and task workspace.
+2026-12-18T13:54:08.83082Z,nsh-icons-fa6-regular,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 6 Regular for NSH: publisher SVG documents and static poses
+2026-12-18T13:59:06.262158Z,zstd-reflate,0.1.0,0,0,https://github.com/wallix/zstd-reflate,Rebuild exact Zstandard frames from decoded content and corrections
+2026-12-18T14:00:53.961752Z,api-maker-ee-client,4.8.0,0,0,,"Keep your Supabase client of Rust, and run your project on the API Maker engine of your app's api_maker/ folder."
+2026-12-18T14:01:48.032521Z,hephaestus-linux,0.25.1,0,0,https://github.com/rosltech/sdk,"The Hephaestus device SDK for Linux programs and gateways on tokio: claim, mTLS MQTT or the HTTPS device API, twin, methods, OTA, certificate renewal, the key in a TPM, network recovery; a console te…"
+2026-12-18T14:02:43.940267Z,primateria-core,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"Core of the Primateria file converter: the image, audio, data and document IR, format traits, registry and limits"
+2026-12-18T14:02:56.748101Z,primateria-format-aiff,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,AIFF and AIFF-C decoder and encoder for the Primateria file converter
+2026-12-18T14:03:02.166998Z,primateria-format-au,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,Sun/NeXT AU audio decoder and encoder for the Primateria file converter
+2026-12-18T14:03:07.729432Z,primateria-format-bmp,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"BMP decoder (1 to 32 bpp, RLE, bitfields) and 32-bpp encoder for the Primateria file converter"
+2026-12-18T14:03:14.615236Z,primateria-format-bson,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,BSON decoder and encoder for the Primateria file converter
+2026-12-18T14:04:09.532808Z,nsh-icons-fa6-solid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 6 Solid for NSH: publisher SVG documents and static poses
+2026-12-18T14:13:23.308013Z,api-maker-client,4.8.0,0,0,,"Keep your Supabase client of Rust, and run your project on the API Maker engine of your app's api_maker/ folder."
+2026-12-18T14:13:24.664502Z,primateria-format-cbor,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,CBOR decoder and encoder for the Primateria file converter
+2026-12-18T14:14:08.58952Z,nsh-icons-fa7-brands,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 7 Brands for NSH: publisher SVG documents and static poses
