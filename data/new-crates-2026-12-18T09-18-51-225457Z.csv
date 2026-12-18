@@ -1,0 +1,73 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T08:20:22.741351Z,dartel-webp,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,WebP decoding into RGBA pixels for the Dartel terminal emulator
+2026-12-18T08:20:25.987228Z,oxiview-devtools,0.0.1-alpha.3,0,0,https://github.com/oxiview/oxiview,"Runtime Inspector, signal graph, frame profiling, trace export and event recording for oxiview"
+2026-12-18T08:20:32.366633Z,oxiview-hotpatch,0.0.1-alpha.3,0,0,https://github.com/oxiview/oxiview,Subsecond hot patching and Dioxus devserver integration for native oxiview applications
+2026-12-18T08:23:49.643523Z,rnkit-list-bridge,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Connects Rust Native Kit lists to the platform's list views
+2026-12-18T08:23:50.785799Z,wisp-browser-derive,0.2.0,0,0,https://github.com/0xleft99/wisp,Typed Extract derive for the wisp-browser Servo SDK
+2026-12-18T08:24:08.543556Z,nsh-icons-covid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Covid for NSH: publisher SVG documents and static poses
+2026-12-18T08:25:11.835825Z,azuifer-core,0.5.2,0,0,https://github.com/monk-eee/azuifer,"Shared domain types, primitives, and storage foundations for Azuifer"
+2026-12-18T08:25:28.970135Z,azuifer-blob,0.5.2,0,0,https://github.com/monk-eee/azuifer,Azure Blob and Data Lake Storage Gen2 (DFS) data planes for Azuifer
+2026-12-18T08:25:37.125084Z,tpm2-service,1.6.0,0,0,https://github.com/puavo-org/tpm2-library,TPM 2.0 command services and host interfaces
+2026-12-18T08:25:37.759667Z,azuifer-files,0.5.2,0,0,https://github.com/monk-eee/azuifer,Azure Files (FileREST over SMB and NFS) data plane for Azuifer
+2026-12-18T08:25:42.958258Z,azuifer-queue,0.5.2,0,0,https://github.com/monk-eee/azuifer,Azure Queue Storage data plane for Azuifer
+2026-12-18T08:25:48.103842Z,azuifer-table,0.5.2,0,0,https://github.com/monk-eee/azuifer,Azure Table Storage data plane for Azuifer
+2026-12-18T08:26:00.579668Z,wisp-browser,0.2.0,0,0,https://github.com/0xleft99/wisp,"In-process headless Servo browser for Rust: automation, typed extraction and document snapshots"
+2026-12-18T08:26:05.015043Z,naiad-info,0.1.0,0,0,https://github.com/benediktziegler/naiad,Info diagrams for naiad (Mermaid v13's info diagram: the version of Mermaid).
+2026-12-18T08:26:16.366456Z,azuifer,0.5.2,0,0,https://github.com/monk-eee/azuifer,Local Azure Storage data-plane emulator
+2026-12-18T08:27:54.765115Z,ferrotwin-secure,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Small secrets kept encrypted on the phone from Rust: the iOS Keychain, the Android Keystore"
+2026-12-18T08:28:54.055354Z,reforge-apt-override,0.1.0,0,0,,"Read Debian apt-ftparchive override files, report malformed lines and resolve package metadata for a target architecture."
+2026-12-18T08:30:37.68973Z,dartel-search,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Literal and regex search over a byte buffer for the Dartel terminal emulator
+2026-12-18T08:32:00.999907Z,agentops,0.1.0,0,0,https://github.com/yingkitw/agentops,CLI to visualize agent flows from popular local agent databases
+2026-12-18T08:33:47.093891Z,rnkit-android,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Android support for Rust Native Kit
+2026-12-18T08:34:08.344205Z,nsh-icons-cryptocurrency,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Cryptocurrency Icons for NSH: publisher SVG documents and static poses
+2026-12-18T08:36:13.271523Z,naiad-ishikawa,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Ishikawa (fishbone) diagrams for naiad, a Rust port of Mermaid v13."
+2026-12-18T08:38:08.497426Z,ferrotwin-share,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"The platform's share sheet from Rust: text, a link or files, to whatever the user picks"
+2026-12-18T08:39:48.448742Z,dartel-vt,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,VT state machine of the Dartel terminal emulator
+2026-12-18T08:40:03.331742Z,foldparse-msgpack,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"MessagePack reader and writer for BinaryCIF structure files. no_std + alloc, no dependencies."
+2026-12-18T08:40:10.57654Z,foldparse-model,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"Columnar AtomArray for protein and nucleic-acid structures read from PDBx/mmCIF, BinaryCIF and PDB files, with atom37 tensors. no_std + alloc, no dependencies."
+2026-12-18T08:40:47.137767Z,foldparse-codecs,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"Decoders for the seven BinaryCIF column encodings (delta, run-length, integer packing, fixed-point, interval quantization, string array, byte array). no_std + alloc."
+2026-12-18T08:41:35.504631Z,reforge-apt-languages,0.1.0,0,0,,"Resolve Debian APT translation preferences and cache languages from locale settings, Acquire::Languages and existing index names."
+2026-12-18T08:42:05.538627Z,kin-crypto,0.1.0,0,0,https://github.com/vboucher07/kin,"Zero-dependency no_std cryptographic primitives for Kin: BLAKE2s, SHA-2, SHA-3/SHAKE, ChaCha20-Poly1305, AES-256-GCM, X25519, Ed25519, ML-KEM-768, ML-DSA-44/65, LMS/HSS."
+2026-12-18T08:42:07.639696Z,kin-apps,0.1.0,0,0,https://github.com/vboucher07/kin,"Sans-I/O application protocols for Kin: file transfer, TCP forwarding, SOCKS5, live pipe, config files, kin.web pages, and global names."
+2026-12-18T08:42:08.328065Z,kin-net,0.1.0,0,0,https://github.com/vboucher07/kin,"Kin core protocol: wire format, self-certifying identities, announces, post-quantum Noise handshake, streams, multipath, and routing (sans-I/O, no_std, forbid(unsafe_code))."
+2026-12-18T08:42:10.434055Z,kin-std,0.1.0,0,0,https://github.com/vboucher07/kin,"OS integration for Kin: UDP/TCP/serial/BLE interfaces, multi-core driver, Endpoint API, daemon, pairing, and TUN."
+2026-12-18T08:42:12.110893Z,kin-web,0.1.0,0,0,https://github.com/vboucher07/kin,Network client layer for Kin apps: kin.web and kin.http clients and kin:// name resolution over a Kin Endpoint.
+2026-12-18T08:43:48.577138Z,rnkit-swift,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,The Swift parts of Rust Native Kit on iOS and macOS
+2026-12-18T08:44:17.913295Z,epic-solana,0.5.1,0,0,https://github.com/epic-sec/epic,EPIC Solana/Anchor frontend and the EPIC-SEC rule set.
+2026-12-18T08:44:31.937451Z,epic-soroban,0.5.1,0,0,https://github.com/epic-sec/epic,EPIC Soroban frontend: EPIC-SOROBAN-001 (write or transfer without require_auth) and EPIC-SOROBAN-002 (authorization on the wrong address).
+2026-12-18T08:46:20.561533Z,foldparse-binarycif,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"Read BinaryCIF (.bcif) structure files from the RCSB PDB and AlphaFold DB into a columnar AtomArray, decoding columns lazily. no_std + alloc."
+2026-12-18T08:46:22.465455Z,naiad-journey,0.1.0,0,0,https://github.com/benediktziegler/naiad,"User journeys for naiad, a Rust port of Mermaid v13."
+2026-12-18T08:46:28.062884Z,foldparse-pdb,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"Parse and write the legacy PDB format (ATOM and HETATM records) with hybrid-36 numbering, as a columnar AtomArray. no_std + alloc."
+2026-12-18T08:46:34.401349Z,foldparse-mmcif,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"Parse and write PDBx/mmCIF macromolecular structure files (wwPDB, RCSB PDB) as a columnar AtomArray. no_std + alloc."
+2026-12-18T08:48:21.816607Z,ferrotwin-sms,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Send a text from Rust without the messages app: SmsManager, multipart, with sent and delivered status"
+2026-12-18T08:50:00.029396Z,dartel-tty,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,The controlling terminal and its raw mode for the tools of the Dartel terminal emulator
+2026-12-18T08:51:59.219617Z,mac-permission-guide,0.1.0,0,0,https://github.com/zhouhua/mac-permission-guide,Native AppKit drag guidance for macOS screen recording and optional accessibility permissions
+2026-12-18T08:52:27.018974Z,oxssh-russh,0.66.1,0,0,https://github.com/sirati/oxssh,OxSSH fork of russh (SSH client and server library with FIDO2 security-key authenticator flag exposure).
+2026-12-18T08:52:50.433701Z,reforge-apt-contents,0.1.0,0,0,,"Generate Debian Contents indexes from file lists with apt-ftparchive byte ordering, owner grouping and tab alignment."
+2026-12-18T08:53:13.38522Z,kin-cli,0.1.0,0,0,https://github.com/vboucher07/kin,Command-line tool and daemon for Kin (`kin`).
+2026-12-18T08:53:47.068266Z,rnkit-windows,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Windows support for Rust Native Kit
+2026-12-18T08:56:34.756903Z,naiad-json,0.1.0,0,0,https://github.com/benediktziegler/naiad,"JSON diagrams for naiad, a port of Mermaid v13."
+2026-12-18T08:58:35.549146Z,ferrotwin-speech,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Text to speech from Rust: the platform's voice sentence by sentence, done or stopped, and start/end tones"
+2026-12-18T09:00:19.117698Z,dartel-term,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,"Terminal state of the Dartel terminal emulator: screen, scrollback, styles, modes, and images"
+2026-12-18T09:01:00.703035Z,fell,0.0.1,0,0,,Placeholder crate reserving the name `fell`.
+2026-12-18T09:03:48.998993Z,rnkit-ios,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,iOS support for Rust Native Kit
+2026-12-18T09:03:53.718611Z,foldparse,0.1.0,0,0,https://github.com/demiurgebio/foldparse,"BinaryCIF, PDBx/mmCIF and legacy PDB readers over one columnar AtomArray, in one dependency. no_std + alloc."
+2026-12-18T09:04:30.835497Z,reforge-journald-stream,0.1.0,0,0,,"Replay service stdout and stderr as systemd journal records with message bytes, priority, facility and line break reasons."
+2026-12-18T09:05:14.828706Z,flash-lsa,0.1.0,0,0,https://github.com/martinbudden/crate-flash-lsa,Flash Log Structured Array.
+2026-12-18T09:06:45.888754Z,naiad-kanban,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Kanban boards for naiad, a Rust port of Mermaid v13."
+2026-12-18T09:08:26.697Z,laravel-noburi-send,0.1.0,0,0,https://github.com/usenoburi/send-laravel-rust,Noburi Send mail transport for Laravel Rust.
+2026-12-18T09:08:48.886495Z,ferrotwin-web,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Web pages from Rust without leaving the app: the system's in-app browser, and a web view in a screen"
+2026-12-18T09:08:57.696843Z,noburi-send,0.1.0,0,0,https://github.com/usenoburi/send-rust,"Official Rust client for Noburi Send, the transactional email API."
+2026-12-18T09:09:39.648792Z,dartel-mux,1.0.0,0,0,https://github.com/riya-amemiya/Dartel,Terminal multiplexer that keeps shells in sessions of a background server and shows a session with windows and split panes in any terminal
+2026-12-18T09:11:09.93413Z,checkpatch-rs,0.1.0,0,0,https://github.com/j0xh-sec/checkpatch-rs,Native Linux kernel patch and source style checker
+2026-12-18T09:12:02.732421Z,laravel-bank,0.1.0,0,0,https://github.com/outafrica/laravel-bank,"Check IBANs, SWIFT/BIC codes and national routing numbers for Laravel Rust, with the same answers as Laravel PHP and Go"
+2026-12-18T09:13:05.655716Z,aio-rs-net,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs network primitives: HTTP gate, side channels, replies and static files, security headers, TLS and LAN discovery"
+2026-12-18T09:13:06.205164Z,aio-rs-update,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs update manifests, signatures, patches, versions and data contract checks"
+2026-12-18T09:13:07.089215Z,aio-rs-auth,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs accounts, password, TOTP, OIDC, login budgets, routes and client"
+2026-12-18T09:13:07.613944Z,aio-rs-cpace,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs CPace (CPACE-X25519-SHA512), Elligator2, the PIN/PAKE pairing state machine, proof and client"
+2026-12-18T09:13:08.512685Z,aio-rs-core,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs core: cells, the event log, replay and time travel"
+2026-12-18T09:13:44.589384Z,spes,0.0.1,0,0,,Placeholder crate reserving the name `spes`.
+2026-12-18T09:13:51.892615Z,rnkit-macos,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,macOS support for Rust Native Kit
+2026-12-18T09:16:56.56553Z,naiad-marked,0.1.0,0,0,https://github.com/benediktziegler/naiad,Mermaid 12's markdown labels for naiad's experimental diagrams: a port of the marked lexer.
+2026-12-18T09:17:12.656635Z,aio-rs-ui,0.8.0,0,0,https://github.com/riagentic/aio-rs,"aio-rs ui: the view API, routing and page scripts built on air and aio-rs core"
+2026-12-18T09:18:32.347158Z,reforge-cron-clock,0.1.0,0,0,,"Replay which minutes and job classes Debian cron checks after clock changes or late wakeups, without running jobs."
