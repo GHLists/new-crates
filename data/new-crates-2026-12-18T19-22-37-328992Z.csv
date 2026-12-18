@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T18:19:25.15989Z,telchar-document,0.1.0,0,0,https://github.com/BasementPilot/telchar,"PDF document structure and content streams (ISO 32000-2 clauses 7.7, 7.8 and 8)"
+2026-12-18T18:19:55.001363Z,tolmach-venue-deribit,0.2.4,0,0,https://github.com/gecube/tolmach,Deribit FIX venue plugin for tolmach (market data)
+2026-12-18T18:20:50.269056Z,papermux-laravel,0.1.0,0,0,https://github.com/impruthvi/papermux-laravel,"Extract Markdown in Laravel Rust with local AnyDoc or custom drivers, configurable limits, typed errors and a strict fake."
+2026-12-18T18:24:08.61798Z,nsh-icons-gis,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font-GIS for NSH: publisher SVG documents and static poses
+2026-12-18T18:25:20.642622Z,nyzro-sdk,0.3.0,0,0,https://github.com/NyboTV/Nyzro,Safe-Rust FFI wrapper for the prebuilt Nyzro Zero-Disk VFS & Auto-Updater shared library
+2026-12-18T18:25:35.80795Z,maui_renderer_metal,0.9.1,0,0,https://github.com/maui-rs/maui,A Metal renderer for MAUI
+2026-12-18T18:26:23.691632Z,aureole-camera,0.0.1-beta.7,0,0,https://github.com/ruoyu-lab/aureole,Aureole 的扫码和相机：从图片里认二维码和条码，手机上的相机实时画面边看边认、拍照（试验性）
+2026-12-18T18:27:39.113984Z,mpcchap,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Musepack SV8 chapter editor CLI (mpcchap), wrapping the C tool."
+2026-12-18T18:27:41.277082Z,chesstal,0.1.2,0,0,https://github.com/tuliovianna-lab/chesstal-rs,"Chess image to FEN: recognize chess positions from screenshots and printed diagrams (chessboard OCR). Pure Rust with an embedded ONNX model, no OpenCV or ONNX Runtime needed"
+2026-12-18T18:28:26.198212Z,nanocr,0.1.0,0,0,https://github.com/ayoubdya/nanocr,Screen-region and image OCR with PP-OCRv6 small on ONNX Runtime
+2026-12-18T18:28:29.67424Z,primateria-format-wav,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,WAV decoder and encoder for the Primateria file converter
+2026-12-18T18:30:35.905531Z,telchar-render,0.1.0,0,0,https://github.com/BasementPilot/telchar,"Pictures of PDF pages for Telchar: scan conversion of paths, text and images"
+2026-12-18T18:31:13.816296Z,embedroute-core,5.1.0,0,0,https://github.com/Priyanshu-Aggarwal8/EmbedRoute,"Tensor shapes, tokenization interfaces, and CPU golden reference math ops for EmbedRoute."
+2026-12-18T18:32:12.8806Z,embedroute-gpu,5.1.0,0,0,https://github.com/Priyanshu-Aggarwal8/EmbedRoute,Hardware-agnostic wgpu compute kernels and naga WGSL validators for EmbedRoute.
+2026-12-18T18:32:26.551528Z,embedroute-router,5.1.0,0,0,https://github.com/Priyanshu-Aggarwal8/EmbedRoute,Semantic routing engine with L1 exact cache and L2 cosine similarity lookup.
+2026-12-18T18:33:24.447742Z,embedroute-server,5.1.0,0,0,https://github.com/Priyanshu-Aggarwal8/EmbedRoute,High-throughput axum HTTP and tonic gRPC server for EmbedRoute.
+2026-12-18T18:34:08.367402Z,nsh-icons-glyphs,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Glyphs for NSH: publisher SVG documents and static poses
+2026-12-18T18:35:46.284554Z,maui_platform_macos,0.9.1,0,0,https://github.com/maui-rs/maui,The macOS platform backend for MAUI
+2026-12-18T18:37:38.995521Z,wavcmp,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Compare two 16-bit WAV files (wavcmp), wrapping the C tool."
+2026-12-18T18:38:19.421875Z,lairport-media,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"Audio that keeps playing in the background for Lairport apps, with lock-screen and notification controls."
+2026-12-18T18:38:39.903848Z,primateria-format-webp,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"WebP decoder (lossless, lossy, alpha) and lossless encoder for the Primateria file converter"
+2026-12-18T18:40:18.599694Z,reforge-dh-autodest,0.1.0,0,0,,"Preview Debian dh_install automatic destination directories from staged byte paths, including --sourcedir and debian/tmp stripping."
+2026-12-18T18:40:30.922947Z,playact2-tracing,0.0.3,0,0,https://github.com/hushink/playact2,tracing Observer integration for playact2
+2026-12-18T18:41:16.352929Z,telchar,0.1.0,0,0,https://github.com/BasementPilot/telchar,"A zero-dependency PDF processing engine written in pure Rust, targeting ISO 32000-2 (PDF 2.0)"
+2026-12-18T18:42:57.700196Z,recall-agent,0.3.0-beta.1,0,0,https://github.com/Khubaib7-del/Recall,Provider-neutral AI coding agent with project memory and a terminal workspace
+2026-12-18T18:43:33.413177Z,mathbridge,0.1.1,0,0,https://github.com/accessware/mathbridge,"Experimental bidirectional translation between mathematical notations (Nemeth braille, UEB, LaTeX, AsciiMath, UnicodeMath, Presentation MathML, and the Office Math of Word) that keeps working on inco…"
+2026-12-18T18:43:35.274005Z,mathbridge-cli,0.1.1,0,0,https://github.com/accessware/mathbridge,Command-line front end for the experimental mathbridge notation translator
+2026-12-18T18:44:09.055203Z,nsh-icons-glyphs-poly,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Glyphs Poly for NSH: publisher SVG documents and static poses
+2026-12-18T18:45:23.408275Z,maui_renderer_d3d11,0.9.1,0,0,https://github.com/maui-rs/maui,A Direct3D 11 renderer for MAUI
+2026-12-18T18:46:57.924117Z,xlss-raster,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T18:48:04.95961Z,xlss-events,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T18:48:50.551457Z,primateria-format-xml,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,XML decoder and encoder for the Primateria file converter
+2026-12-18T18:49:23.2367Z,reforge-dh-link,0.1.0,0,0,,Preview Debian dh_link symlink targets and diagnostics from package-root path pairs without changing the filesystem.
+2026-12-18T18:49:57.12881Z,superci-providers,0.26.0,0,0,https://github.com/supercorp-ai/superci,"SuperCI's provider registry read and checked: each provider's file, and the tables the superci program is built with"
+2026-12-18T18:49:57.76973Z,dbaon,0.1.0,0,0,https://github.com/qordjr2037-ctrl/dbaon,"Lint Postgres migration files for statements that lock or rewrite tables (CREATE INDEX without CONCURRENTLY, SET NOT NULL, FK without NOT VALID, volatile defaults)."
+2026-12-18T18:51:57.547932Z,telchar-cli,0.1.0,0,0,https://github.com/BasementPilot/telchar,"The `telchar` command line program: inspects, checks, fills in, merges, repairs and draws PDF files"
+2026-12-18T18:53:38.509507Z,xlss-vello,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T18:53:56.737734Z,xlss-document,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T18:54:08.547961Z,nsh-icons-gravity-ui,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Gravity UI Icons for NSH: publisher SVG documents and static poses
+2026-12-18T18:54:34.175172Z,xlss-shell,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T18:55:24.861649Z,maui_platform_windows,0.9.1,0,0,https://github.com/maui-rs/maui,The Windows platform backend for MAUI
+2026-12-18T18:55:28.586945Z,tack-cli,0.3.0,0,0,https://github.com/asteresce/tack,tack: pinned filesystem and Git inputs reconciled into exact project-relative output paths
+2026-12-18T18:57:13.323933Z,brn,0.2.1,0,0,https://github.com/thomas666-beast/brn,Blocking authenticated TLS 1.3 client/server library with short-lived application encryption keys and sequential request/response exchanges
+2026-12-18T18:58:40.31322Z,xlss,0.8.0-beta,0,0,,"A Rust UI engine in the style of HTML + CSS built on Stylo (Firefox CSS engine), bundled as a single dynamic library."
+2026-12-18T18:58:43.372657Z,nsh-glyph,0.1.0,0,0,https://github.com/Yuze0101/nsh-glyph,A glyph-drawn and dot-pixel component library for NSH (Native Shell)
+2026-12-18T18:59:00.025943Z,primateria-format-yaml,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,YAML decoder and encoder for the Primateria file converter
+2026-12-18T19:02:41.209538Z,reforge-dh-compress,0.1.0,0,0,,Predict which staged Debian package files dh_compress selects by default from their paths and byte sizes.
+2026-12-18T19:05:23.495971Z,maui_platform_linux,0.9.1,0,0,https://github.com/maui-rs/maui,Wayland and X11 support for MAUI on Linux and FreeBSD
+2026-12-18T19:09:49.440463Z,primateria,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"Convert files between formats in pure Rust: images, audio, data and documents through one API"
+2026-12-18T19:10:35.514433Z,agentz-sandbox,0.1.0,0,0,https://github.com/bronotek/agentz,"Portable embeddable sandbox: jailed virtual filesystem, pure-Rust shell, optional JavaScript (Boa) runtime and CodeMode host-RPC bridge."
+2026-12-18T19:13:29.705682Z,reforge-dh-systemd,0.1.0,0,0,,Inspect Debian dh_installsystemd Install section detection and ordered Also and Alias values directly from unit file bytes.
+2026-12-18T19:14:19.094528Z,agave-event-types,0.0.1-reserved,0,0,https://github.com/anza-xyz/agave,reserved for future use
+2026-12-18T19:15:21.204406Z,maui_platform_ios,0.9.1,0,0,https://github.com/maui-rs/maui,The iOS platform backend for MAUI
+2026-12-18T19:16:41.284223Z,pssh,0.1.0,0,0,https://github.com/kevinmost/pssh,ssh with predictive local echo for laggy links
+2026-12-18T19:17:23.845997Z,watchdog-tracker,0.1.1,0,0,https://github.com/watchdogio/watchdog-rust,Async and blocking first-party analytics for Watchdog.io
+2026-12-18T19:19:55.177946Z,fire-crab-ods,0.3.0,0,0,https://github.com/mariuz/fire-crab,Firebird on-disk structure (ODS 14) decoding in Rust - the first fire-crab conversion slice
+2026-12-18T19:20:05.635124Z,fire-crab-dsql,0.3.0,0,0,https://github.com/mariuz/fire-crab,"SQL -> BLR: the conversion of Firebird's src/dsql/, differentially tested against RDB$VIEW_BLR"
+2026-12-18T19:20:07.780817Z,primateria-cli,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"prima: convert images, audio, data and documents from the command line, in pure Rust"
+2026-12-18T19:20:09.605274Z,fire-crab-evt,0.3.0,0,0,https://github.com/mariuz/fire-crab,"The event manager: the conversion of Firebird's src/jrd/event.cpp counter-and-interest model with its transaction-coupled delivery, differentially tested against the live engine through a real event…"
+2026-12-18T19:20:14.653187Z,fire-crab-lck,0.3.0,0,0,https://github.com/mariuz/fire-crab,"The lock manager: the conversion of Firebird's src/lock/lock.cpp lock table, differentially tested against the live engine's table reservations and pinned against the engine's own source"
+2026-12-18T19:20:18.946952Z,fire-crab-pio,0.3.0,0,0,https://github.com/mariuz/fire-crab,"Platform I/O: the conversion of Firebird's src/jrd/os/posix/unix.cpp PIO layer - page addressing, page counting, open modes, extension and the file lock - checked against MON$DATABASE, RDB$PAGES and…"
