@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T17:20:39.838851Z,libkrun-via-cdylib,2.0.0,0,0,https://github.com/libkrun/libkrun,Rust client for libkrun (links libkrun.so)
+2026-12-18T17:20:54.499849Z,krun-init-blob-via-cdylib,2.0.0,0,0,https://github.com/libkrun/libkrun,Rust client for libkrun-init (links libkrun_init.so)
+2026-12-18T17:20:55.954301Z,bs-social,0.1.5,0,0,https://github.com/priaansh-gupta/beast-search,Social media and community platform search providers for Beast Search.
+2026-12-18T17:21:04.195247Z,bs-dev,0.1.5,0,0,https://github.com/priaansh-gupta/beast-search,"Developer ecosystem, documentation, and package registry search for Beast Search."
+2026-12-18T17:21:51.773901Z,aws-nitro,0.1.0,0,0,https://github.com/libkrun/libkrun,PID-1 init binary for libkrun AWS Nitro Enclave guest VMs
+2026-12-18T17:22:05.047474Z,krun-init-common,0.1.0-2.0.0,0,0,https://github.com/libkrun/libkrun,Types shared between libkrun_init on the host and krun-init in the guest
+2026-12-18T17:24:08.225616Z,nsh-icons-formkit,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,FormKit Icons for NSH: publisher SVG documents and static poses
+2026-12-18T17:25:33.296373Z,maui_renderer_webgl,0.9.1,0,0,https://github.com/maui-rs/maui,WebGL and Canvas 2D presentation of MAUI window scenes
+2026-12-18T17:26:23.910369Z,rdd-cli,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,CLI del framework rdd: `rdd new` y `rdd run` (§14).
+2026-12-18T17:27:00.126175Z,rexc-decl,0.10.0,0,0,https://github.com/ImproveLabs/Rex,"Reads Rex declarations written in Rust (records, enums, unions and module traits) into one model, for the attribute macro and rex-codegen alike"
+2026-12-18T17:27:02.256848Z,rexc-buffer,0.10.0,0,0,https://github.com/ImproveLabs/Rex,"Rex buffers: typed, zero-copy views of memory that Kotlin or Swift and Rust share, and the layouts they are generated from"
+2026-12-18T17:27:02.717827Z,rexc-codegen,0.10.0,0,0,https://github.com/ImproveLabs/Rex,"Writes the Kotlin, Swift and TypeScript of Rex modules declared in Rust (generated/), and checks it"
+2026-12-18T17:27:03.228852Z,rexc-macros,0.10.0,0,0,https://github.com/ImproveLabs/Rex,Rex's attribute macros: a module declared as a Rust trait
+2026-12-18T17:27:04.982365Z,rexc,0.10.0,0,0,https://github.com/ImproveLabs/Rex,"Rex from Rust: typed calls into Expo Modules 2.0 Kotlin and Swift modules, with no JavaScript in the process"
+2026-12-18T17:27:38.872425Z,primateria-format-subtitle,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,SRT and WebVTT subtitle decoders and encoders for the Primateria file converter
+2026-12-18T17:27:41.546535Z,roest-rs,20261218.0.0,0,0,https://github.com/ducks/roest-rs,Read-only ROEST coffee roast capture and portable export
+2026-12-18T17:28:44.649764Z,krun-init,0.1.0-2.0.0,0,0,https://github.com/libkrun/libkrun,PID-1 init binary for libkrun guest VMs
+2026-12-18T17:32:24.198324Z,devnotify-core,2.0.0,0,0,https://github.com/OumarouSandaSouley/Dev-Notify,"Core execution, notification, and persistence library for devnotify"
+2026-12-18T17:33:12.846069Z,halite,0.1.0,0,0,https://github.com/reednaa/halite,CPU and Metal CREATE2 address miner for macOS
+2026-12-18T17:34:08.672481Z,nsh-icons-foundation,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Foundation for NSH: publisher SVG documents and static poses
+2026-12-18T17:35:20.476136Z,devnotify-cli,2.0.0,0,0,https://github.com/OumarouSandaSouley/Dev-Notify,Lightweight CLI wrapper for devnotify
+2026-12-18T17:35:25.861141Z,cest-uci,0.1.0,0,0,https://github.com/ahutlet/cest,Run UCI chess engines as child processes and parse their output
+2026-12-18T17:35:29.479198Z,cest,0.1.0,0,0,https://github.com/ahutlet/cest,Chess Engine Similarity Toolkit: measures how alike UCI chess engines play
+2026-12-18T17:35:36.05689Z,maui_platform_mp_wechat,0.9.1,0,0,https://github.com/maui-rs/maui,Embedded MAUI window for WeChat Mini Programs
+2026-12-18T17:37:32.381451Z,reforge-dpkg-source-format,0.1.0,0,0,,Parse Debian source package format declarations and preview how dpkg-source reads and normalizes debian/source/format.
+2026-12-18T17:37:46.789286Z,primateria-format-text,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,Plain text decoder and encoder for the Primateria file converter
+2026-12-18T17:41:32.860833Z,hyper_byte_derive,0.8.0,0,0,https://github.com/EasternGamer/hyper_byte,The #[shape] attribute for hyper_byte. Use it through hyper_byte's `derive` feature.
+2026-12-18T17:43:30.177748Z,runtimeconditions-aws-s3,0.3.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload uses Amazon S3, the file storage service from AWS."
+2026-12-18T17:43:32.064465Z,runtimeconditions-aws-secrets-manager,0.1.0,0,0,https://github.com/runtimeconditions/extensions,Declares the AWS Secrets Manager API operations a workload needs to call.
+2026-12-18T17:43:33.909849Z,runtimeconditions-aws-sqs,0.2.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload uses Amazon SQS, the message queue service from AWS."
+2026-12-18T17:43:36.119625Z,runtimeconditions-cql,0.1.0,0,0,https://github.com/runtimeconditions/extensions,Declares access to one existing keyspace through Cassandra Query Language (CQL).
+2026-12-18T17:43:37.924375Z,runtimeconditions-file-system,0.2.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload needs a folder from the file system to be there when it starts, for example a folder for its data, a folder for temporary files, or a folder of configuration fil…"
+2026-12-18T17:44:08.289229Z,nsh-icons-game-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Game Icons for NSH: publisher SVG documents and static poses
+2026-12-18T17:45:26.188301Z,maui_build,0.9.1,0,0,https://github.com/maui-rs/maui,Build and package MAUI applications
+2026-12-18T17:47:54.380458Z,primateria-format-tga,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,TGA decoder and encoder for the Primateria file converter
+2026-12-18T17:49:34.832901Z,lead-core,0.5.0,0,0,https://github.com/ZippyMagician/lead,Core package for lead-cli -- lead array language
+2026-12-18T17:50:01.920313Z,reforge-dpkg-symbols,0.1.0,0,0,,"Inspect tags, quoted names, minimum versions and dependency IDs in individual Debian shared library symbols template entries."
+2026-12-18T17:50:26.510894Z,lead-cli,1.1.1,0,0,https://github.com/ZippyMagician/lead,Interpreter for the rewritten ayr array language
+2026-12-18T17:51:20.506043Z,telchar-crypto,0.1.0,0,0,https://github.com/BasementPilot/telchar,"Cryptographic primitives for PDF encryption and signatures: AES, SHA-2, SHA-3, RSA, ECDSA, EdDSA"
+2026-12-18T17:51:21.085011Z,telchar-syntax,0.1.0,0,0,https://github.com/BasementPilot/telchar,PDF lexical conventions and objects (ISO 32000-2 clauses 7.2 and 7.3)
+2026-12-18T17:51:23.416033Z,telchar-filters,0.1.0,0,0,https://github.com/BasementPilot/telchar,"PDF stream filters: ASCIIHex, ASCII85, LZW, Flate (zlib/deflate), RunLength, predictors (ISO 32000-2 7.4)"
+2026-12-18T17:51:24.371871Z,telchar-fonts,0.1.0,0,0,https://github.com/BasementPilot/telchar,"Native TrueType/OpenType font engine for Telchar: parsing, metrics, cmap, subsetting"
+2026-12-18T17:51:25.308784Z,telchar-pki,0.1.0,0,0,https://github.com/BasementPilot/telchar,"Certificates, revocation data, CMS signatures and time-stamps for PDF signatures"
+2026-12-18T17:54:08.733682Z,nsh-icons-garden,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Garden SVG Icons for NSH: publisher SVG documents and static poses
+2026-12-18T17:55:20.791527Z,maui_cli,0.9.1,0,0,https://github.com/maui-rs/maui,Create MAUI applications and platform service plugins
+2026-12-18T17:55:50.947248Z,rdd-core,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Nucleo de rdd: App, middlewares, errores, Repo<T>, HttpApp y el trait Platform."
+2026-12-18T17:55:58.282425Z,rdd-macros,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Proc-macros de rdd: #[controller], verbos HTTP, #[middleware], #[rdd::main] y module!."
+2026-12-18T17:56:20.751874Z,rdd-cors,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"CORS propio del framework sobre el trait Middleware del núcleo, sin Tower ni plataforma (§11.5, ADR-13)."
+2026-12-18T17:56:34.451948Z,rdd-socket,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Hub de tiempo real de rdd: salas, difusión y presencia sobre el puerto de actualización del núcleo."
+2026-12-18T17:56:39.920356Z,rdd-mcp,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Servidor MCP por stdio: JSON-RPC 2.0, tools tipadas y notificaciones de progreso."
+2026-12-18T17:56:47.880018Z,rdd-graphql,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Motor GraphQL propio: esquema, validación, ejecución, introspección, SSE y explorer."
+2026-12-18T17:57:20.944476Z,js_ecosystem,0.1.1,0,0,https://github.com/milesj/rust-js-ecosystem,Shared utilities for parsing files in the JavaScript ecosystem.
+2026-12-18T17:57:27.473326Z,bun_ecosystem,0.1.1,0,0,https://github.com/milesj/rust-js-ecosystem,"Shapes and parsers for Bun files, like bun.lock."
+2026-12-18T17:57:30.4796Z,npm_ecosystem,0.1.1,0,0,https://github.com/milesj/rust-js-ecosystem,"Shapes and parsers for npm files, like package-lock.json."
+2026-12-18T17:57:34.067674Z,pnpm_ecosystem,0.1.1,0,0,https://github.com/milesj/rust-js-ecosystem,"Shapes and parsers for pnpm files, like pnpm-lock.yaml and pnpm-workspace.yaml."
+2026-12-18T17:57:37.494665Z,yarn_ecosystem,0.1.1,0,0,https://github.com/milesj/rust-js-ecosystem,"Shapes and parsers for Yarn files, like yarn.lock."
+2026-12-18T17:57:47.451486Z,telchar-file,0.1.0,0,0,https://github.com/BasementPilot/telchar,"PDF file structure: header, cross-reference table, trailer, incremental updates (ISO 32000-2 clause 7.5)"
+2026-12-18T17:58:03.362938Z,primateria-format-tiff,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,"TIFF decoder (strips, tiles, LZW, Deflate, 16-bit, YCbCr) and baseline encoder for the Primateria file converter"
+2026-12-18T18:02:54.853773Z,musepack-sys,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Native builds and raw FFI for the Musepack codec, encoder, and CLI tools."
+2026-12-18T18:03:06.603427Z,musepack-rs,0.1.0,0,0,https://github.com/whepper/musepack-rs,Safe Rust bindings to the Musepack (MPC) decoder (libmusepack).
+2026-12-18T18:03:10.2343Z,mpcdec,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Musepack (MPC) decoder CLI (mpcdec), wrapping the C tool."
+2026-12-18T18:03:13.026861Z,mpcenc,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Musepack (MPC) SV8 encoder CLI (mpcenc), wrapping the LGPL C encoder core."
+2026-12-18T18:03:16.055583Z,mpc2sv8,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Musepack SV7 to SV8 converter CLI (mpc2sv8), wrapping the C tool."
+2026-12-18T18:04:08.356809Z,nsh-icons-geo,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Geoglyphs for NSH: publisher SVG documents and static poses
+2026-12-18T18:05:51.86788Z,maui_renderer_wgpu,0.9.1,0,0,https://github.com/maui-rs/maui,A wgpu renderer for MAUI
+2026-12-18T18:07:20.00952Z,endonym-grammar,0.1.0,0,0,https://github.com/mskvarc/endonym,"The BCP 47 grammar behind endonym, which parses RFC 5646 language tags, RFC 4647 language ranges, the -u- and -t- extensions and the registry's record-jar format"
+2026-12-18T18:07:22.145142Z,endonym-macros,0.1.0,0,0,https://github.com/mskvarc/endonym,Compile-time checked BCP 47 language tags and language ranges for endonym
+2026-12-18T18:07:24.348259Z,endonym,0.1.0,0,0,https://github.com/mskvarc/endonym,"Parses BCP 47 language tags (RFC 5646), validates and canonicalizes them against the IANA Language Subtag Registry, reads the Unicode -u- and -t- extensions, and matches them against RFC 4647 languag…"
+2026-12-18T18:08:12.431355Z,primateria-format-toml,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,TOML 1.0 decoder and encoder for the Primateria file converter
+2026-12-18T18:08:14.377366Z,mpccut,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Cut a time range out of a Musepack SV8 file (mpccut), wrapping the C tool."
+2026-12-18T18:08:21.337426Z,telchar-images,0.1.0,0,0,https://github.com/BasementPilot/telchar,"Native image engine for Telchar: PNG decoding, JPEG inspection, image samples for PDF image XObjects"
+2026-12-18T18:09:51.89138Z,symbolic-debuginfo-common,14.0.0-alpha.9,0,0,https://github.com/getsentry/symbolic,Shared object file types and format detection for symbolic.
+2026-12-18T18:09:56.854094Z,humandate,0.1.0,0,0,https://github.com/Abdulmoueed6Alvi/humandate,"Parse dates written the way people write them (""tomorrow at 5pm"", ""next Friday"", ""in 3 days"", ""Jan 5th"") into jiff datetimes. Inspired by chrono-node."
+2026-12-18T18:11:02.266028Z,golden-tools,0.1.14,0,0,https://github.com/HoChienkuo/golden,"Built-in Golden agent tools: filesystem sandbox, terminal, and HTTP fetch"
+2026-12-18T18:13:37.302825Z,cargo-covsum,0.1.0,0,0,https://git.jasonozias.com/cargo-covsum.git,A compact cargo llvm-cov summary table with a region coverage gate
+2026-12-18T18:14:07.93671Z,nsh-icons-ginetex,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,GINETEX Care Symbols for NSH: publisher SVG documents and static poses
+2026-12-18T18:15:20.760376Z,dirrs,0.1.0,0,0,https://github.com/rscluster/dirrs,Directory tree scanning and rendering
+2026-12-18T18:15:28.197345Z,reforge-dh-pkgfile,0.1.0,0,0,,Predict which Debian debhelper configuration file wins and flag deprecated or forbidden prefix-less files across compat levels 13 to 15.
+2026-12-18T18:15:34.750796Z,maui_platform_apple,0.9.1,0,0,https://github.com/maui-rs/maui,"Text rendering, task dispatch and system services shared by MAUI's Apple backends"
+2026-12-18T18:17:39.661419Z,mpcgain,0.1.0,0,0,https://github.com/whepper/musepack-rs,"Musepack ReplayGain calculator CLI (mpcgain), wrapping the C tool."
+2026-12-18T18:18:21.79964Z,primateria-format-vorbis,0.1.0,0,0,https://github.com/renan-aalmeida/primateria,Ogg Vorbis decoder for the Primateria file converter
