@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T22:21:37.654698Z,ace-bacnet-mcp,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"A Model Context Protocol server for BACnet sites, over the bacnet-ops client, read-only unless a profile offers guarded writes"
+2026-12-18T22:21:44.606853Z,puu-install,1.3.3,0,0,,Standalone installer for bootc-based operating systems
+2026-12-18T22:24:08.80453Z,nsh-icons-iwwa,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IWWA Icons for NSH: publisher SVG documents and static poses
+2026-12-18T22:25:15.751957Z,reforge-dh-substvars,0.1.0,0,0,,"Preview Debian debhelper substvars dependency additions, removals and line deletions while preserving unchanged files."
+2026-12-18T22:26:37.457985Z,tacit-link,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Authenticated, encrypted link layer (hybrid Noise sessions, ARQ byte stream) for Tacit's packet transports (BLE, SMS)"
+2026-12-18T22:26:37.983125Z,hc-inbox-proto,0.1.0,0,0,https://github.com/doitian/hc-inbox,"Message model, API types and client for hc-inbox"
+2026-12-18T22:26:41.477216Z,hc-bot,0.1.0,0,0,https://github.com/doitian/hc-inbox,"Creates hc-inbox bots and sends them messages, starting them in herdr-core"
+2026-12-18T22:26:42.146092Z,hc-inbox-cli,0.1.0,0,0,https://github.com/doitian/hc-inbox,"Command-line client of hc-inbox, for people and agents"
+2026-12-18T22:26:43.50987Z,hc-inbox-server,0.1.0,0,0,https://github.com/doitian/hc-inbox,The hc-inbox daemon: owns the message database and serves the API
+2026-12-18T22:26:44.739346Z,hc-inbox-tui,0.1.0,0,0,https://github.com/doitian/hc-inbox,Terminal inbox of hc-inbox: works through pending messages
+2026-12-18T22:28:06.071609Z,tacit-transport-ble,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"EXPERIMENTAL: Bluetooth Low Energy sync transport for Tacit (GATT, both roles, authenticated and encrypted); not yet verified on real radios"
+2026-12-18T22:28:24.26689Z,ironrdp-directstream-tokio,0.1.0,0,0,https://github.com/Devolutions/IronRDP,"Tokio DirectStream transport: calling service signalling, ICE, DTLS with certificate pinning, and the SCTP or RTP data channel"
+2026-12-18T22:30:11.385968Z,nonfic,0.1.1,0,0,https://github.com/Yugveer06/nonfic,Downsample synchronized time series for charts while preserving the relationships you specify.
+2026-12-18T22:30:48.289063Z,bayleaf-lsp,0.1.0,0,0,https://github.com/ontospace/bayleaf,Pure-Rust zero-dependency LSP language server and gutter verification status provider for bayleaf.
+2026-12-18T22:31:11.123625Z,galene-config,0.1.0,0,0,https://github.com/3-1gether/galene,"Galène's configuration in Rust: passwords, group descriptions, the global configuration, authorisation and tokens"
+2026-12-18T22:31:11.566941Z,galene-ice,0.1.0,0,0,https://github.com/3-1gether/galene,"ICE configuration and a built-in TURN server, a Rust port of Galène's ice and turnserver packages"
+2026-12-18T22:31:12.011421Z,galene-rtputil,0.1.0,0,0,https://github.com/3-1gether/galene,"RTP helpers ported from Galène: codecs, packet map and cache, rate and jitter estimation"
+2026-12-18T22:31:12.946607Z,galene-diskwriter,0.1.0,0,0,https://github.com/3-1gether/galene,"Recording of published RTP streams to WebM files, a Rust port of Galène's diskwriter"
+2026-12-18T22:31:13.535283Z,galenectl,0.1.0,0,0,https://github.com/3-1gether/galene,"Administer a Galène server through its HTTP API, a Rust port of Galène's galenectl"
+2026-12-18T22:31:16.918775Z,telemetry-format,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,Time-aligned telemetry JSONL (MTJ/MTX) with zstd compression
+2026-12-18T22:31:18.623891Z,telemetry-passes,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,"Named, versioned, lossless processing passes over telemetry sources"
+2026-12-18T22:32:02.325296Z,ace-bacnet-cli,0.19.3,0,0,https://github.com/ACE-IoT-Solutions/rusty-bacnet,"BACnet command-line tool for device discovery, reading, and writing"
+2026-12-18T22:32:16.162144Z,podsu,0.0.1,0,0,,Podsu: deployment tool for applications and data stacks. Under development.
+2026-12-18T22:33:25.406826Z,podsu-cli,0.0.1,0,0,,"Command-line interface for Podsu, a deployment tool for applications and data stacks. Under development."
+2026-12-18T22:34:08.432967Z,nsh-icons-ix,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Siemens IX Icons for NSH: publisher SVG documents and static poses
+2026-12-18T22:36:20.860612Z,motorsport-telemetry,1.4.0,0,0,https://github.com/tobi/motorsport-telemetry-rs,"Unified Rust interface for motorsport telemetry formats, sessions, laps, video, GPS, and tracks"
+2026-12-18T22:37:01.737321Z,reforge-dh-installmodules,0.1.0,0,0,,Preview kernel versions and unresolved module paths selected by Debian dh_installmodules from staged package entries.
+2026-12-18T22:38:45.075753Z,sap-btp-env,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"SAP BTP service binding and environment resolver (VCAP_SERVICES, VCAP_APPLICATION, SERVICE_BINDING_ROOT, default-env.json, MTA destinations)"
+2026-12-18T22:39:08.206301Z,sap-btp-oauth,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"Shared SAP BTP OAuth2 token client with X.509 mTLS, client-secret, JWT-bearer exchange, and cached token refresh"
+2026-12-18T22:39:31.300139Z,sap-btp-credstore,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"SAP BTP Credential Store client with Basic/mTLS auth, pure-Rust RSA-OAEP-256 + A256GCM JWE encryption/decryption, and TTL caching"
+2026-12-18T22:39:55.977914Z,sap-btp-xssec,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"SAP BTP JWT authentication and authorization for XSUAA, IAS (SAP Cloud Identity Services), and hybrid deployments with Axum/Tower middleware"
+2026-12-18T22:40:19.128582Z,sap-btp-destination,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"SAP BTP Destination Service client with MTA env fallback, OAuth2 token exchange, moka caching, and auth header injection"
+2026-12-18T22:40:49.687111Z,bayleaf-driver,0.1.0,0,0,https://github.com/ontospace/bayleaf,Command execution driver orchestrating bayleaf crates.
+2026-12-18T22:41:02.872836Z,switchyard-observability,0.5.0,0,0,https://github.com/NVIDIA-NeMo/Switchyard,Shared routing and model-call observations for Switchyard
+2026-12-18T22:41:36.33474Z,apple-lzbitmap,0.1.0,0,0,https://github.com/Dil4rd/dpp,"Strict, dependency-free decoder for Apple's LZBITMAP compression"
+2026-12-18T22:43:35.056797Z,hello_rust_my_crate,0.1.1,0,0,,A fun game where you guess what number the computer has chosen.
+2026-12-18T22:44:08.749655Z,nsh-icons-jam,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Jam Icons for NSH: publisher SVG documents and static poses
+2026-12-18T22:44:33.576818Z,hasard-bl61x-rtos-ffi,0.1.0,0,0,https://github.com/jorgeandrecastro/Hasard,"FreeRTOS/SDK C-FFI bring-up primitives for BL61x (WIP, Bouffalo SDK bridge)."
+2026-12-18T22:46:40.98927Z,tacit-transport-quic,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Mutually authenticated LAN/WAN QUIC transport for Tacit (TLS 1.3 with X25519MLKEM768, channel-bound Noise device auth)"
+2026-12-18T22:46:55.782832Z,tacit-transport-relay,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Relay protocol client and server for Tacit: admission gate, routing and end-to-end encrypted device-to-device frames through an untrusted relay"
+2026-12-18T22:47:03.205412Z,sipa-plugin-sdk,0.0.1,0,0,https://github.com/PlanckProject/sipa,Plugin contracts and IPC support for the Sipa desktop client
+2026-12-18T22:47:17.962411Z,bald-llvm-string-set,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T22:47:21.226945Z,bald-macho-incr-ranges,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T22:47:24.356184Z,bald-wasm-got-module,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T22:47:27.686444Z,bald-wasm-load-symbols,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T22:47:30.795776Z,bald-macho-sans-debug,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T22:48:40.991162Z,astro-calc-api,0.1.0,0,0,https://github.com/neilg63/astro-calc-api,"REST API for astronomical and astrological calculations, built on astro-calc-core"
+2026-12-18T22:49:58.072531Z,bald-pe-msvc-ltcg,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T22:50:31.217654Z,reforge-dh-installtmpfiles,0.1.0,0,0,,Preview Debian dh_installtmpfiles postinst and postrm substitutions for staged tmpfiles.d files across compat levels 13 and 14.
+2026-12-18T22:50:43.619816Z,bayleaf-cli,0.1.0,0,0,https://github.com/ontospace/bayleaf,CLI entrypoint for bayleaf (with drop-in dafny argv[0] dispatch).
+2026-12-18T22:50:56.848618Z,adpcm,0.1.2,0,0,https://github.com/JalonWong/adpcm,ADPCM audio encoder and decoder
+2026-12-18T22:54:09.020473Z,nsh-icons-k8s,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Kubernetes Icons for NSH: publisher SVG documents and static poses
+2026-12-18T22:54:36.357699Z,galene,0.1.0,0,0,https://github.com/3-1gether/galene,"The Galène videoconference server in Rust, as a library and a server binary"
+2026-12-18T22:55:24.467092Z,zlib-historic,0.1.0,0,0,https://github.com/jidoughost-tl/zlib-historic,Version-specific legacy byte-exact zlib: deflate streams that match chosen historical zlib releases byte for byte
+2026-12-18T22:57:30.08212Z,tacit-transport-sms,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"EXPERIMENTAL: SMS last-resort sync transport for Tacit (segmented data/text SMS, encrypted sessions, cost caps); not yet verified on real SIMs"
+2026-12-18T22:59:28.522625Z,ergodis-certificate-codec,0.3.0,0,0,https://github.com/tavisrudd/ergodis,Canonical dense certificate framing for the Ergodis exact solver
+2026-12-18T22:59:29.039344Z,ergodis-contract,0.3.0,0,0,https://github.com/tavisrudd/ergodis,"Wire format, admission and certificate types shared by Ergodis producers and checkers"
+2026-12-18T22:59:58.131671Z,bald-c2-inputs,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T23:01:00.864321Z,reforge-dh-icons,0.1.0,0,0,,Preview the Debian dh_icons cache update directory list for postinst and postrm from staged icon paths.
+2026-12-18T23:01:45.493304Z,ergodis-modular,0.3.0,0,0,https://github.com/tavisrudd/ergodis,Exact arithmetic modulo word-size primes
+2026-12-18T23:01:46.117802Z,ergodis-report,0.3.0,0,0,https://github.com/tavisrudd/ergodis,"Error reports that name the place, the value found and a way forward, as data and as text"
+2026-12-18T23:01:46.670416Z,ergodis-residual-hitting,0.3.0,0,0,https://github.com/tavisrudd/ergodis,Exact bounded residual hitting set with streamed refutations
+2026-12-18T23:04:08.804683Z,nsh-icons-keyline-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Keyline Icons for NSH: publisher SVG documents and static poses
+2026-12-18T23:04:16.602219Z,sheepdog,0.1.0,0,0,https://tangled.org/mrcjkb.tngl.sh/tangled-tooling,Release Tangled projects from conventional commits and tag released versions.
+2026-12-18T23:08:40.153632Z,sap-btp-connectivity,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,SAP BTP Connectivity Service client for Cloud Connector on-premise HTTP proxy and SOCKS5 0x80 TCP tunneling
+2026-12-18T23:09:03.191304Z,sap-btp-observability,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"SAP BTP Cloud Logging structured JSON stdout initialization, Axum/Tower correlation-ID & W3C traceparent middleware, and OTLP binding configuration"
+2026-12-18T23:09:26.088678Z,sap-btp-services,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,Typed async clients for SAP BTP platform services: Audit Log v2 and Malware Scanning Service
+2026-12-18T23:09:58.159208Z,bald-c2-symbols,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T23:10:36.920933Z,tacit-sync,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Sync scheduler for Tacit: push/pull, dependency waits, delta sync, anti-entropy, GC and stale-peer catch-up"
+2026-12-18T23:12:47.46066Z,reforge-dh-installwm,0.1.0,0,0,,"Preview Debian dh_installwm registration, manpage selection and missing-page diagnostics for one window manager."
+2026-12-18T23:14:08.806131Z,nsh-icons-la,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Line Awesome for NSH: publisher SVG documents and static poses
+2026-12-18T23:14:34.113589Z,ergodis-sat,0.3.0,0,0,https://github.com/tavisrudd/ergodis,"Bounded CNF parsing, storage and SAT vocabulary"
+2026-12-18T23:16:13.067896Z,trezor-app-tool,0.9.0,0,0,https://github.com/trezor/trezor-firmware,Build and test tool for Trezor external apps
+2026-12-18T23:16:30.831146Z,servo-agent-plugin-skills,0.7.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness agent-skills built-in plugin
+2026-12-18T23:16:52.625009Z,servo-agent-plugin-mcp,0.7.0,0,0,https://github.com/brandonburrus/servo,MCP client plugin: one mcp-<server> command per configured MCP server
+2026-12-18T23:17:32.641699Z,tacit-session,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"Engine-to-transport wiring and the networked SyncNode runtime for Tacit (QUIC, relay, BLE, optional SMS, LAN discovery)"
+2026-12-18T23:17:44.594686Z,trezor-app-build,0.9.0,0,0,https://github.com/trezor/trezor-firmware,Build-script helpers for Trezor external apps
+2026-12-18T23:18:40.687044Z,trezor-app-sdk,0.9.0,0,0,https://github.com/trezor/trezor-firmware,no_std SDK for developing Trezor extapps in Rust
