@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T12:19:39.816736Z,naiad-xychart,0.1.0,0,0,https://github.com/benediktziegler/naiad,"XY charts for naiad, a port of Mermaid v13."
+2026-12-18T12:20:50.772833Z,entelechy-scene,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy scene documents: .esn lowered into the Graph model, sub-graphs flattened, inline Kernels handed to the loader"
+2026-12-18T12:22:42.184963Z,seha-core,0.1.0,0,0,https://github.com/seha-framework/seha-core-rust,"SEHA core for Rust: contract, configuration, schemas and the HTTP gateway"
+2026-12-18T12:22:55.456421Z,seha,0.1.0,0,0,https://github.com/seha-framework/seha-cli,The seha command of the SEHA framework: creates and checks SEHA projects
+2026-12-18T12:24:01.904361Z,hostbound-cli,0.1.6,0,0,https://github.com/SohamWalam11/HostBound,"Command-line front end for hostbound: run a Wasm module under a policy, or run the hostile-guest audit."
+2026-12-18T12:24:08.602295Z,nsh-icons-ep,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Element Plus for NSH: publisher SVG documents and static poses
+2026-12-18T12:28:20.335192Z,editstudio-core,0.1.0,0,0,https://github.com/rogeriojunior31/editStudio,"editStudio engine: region detection, annotations and feedback export"
+2026-12-18T12:28:21.221897Z,editstudio-ocr,0.1.0,0,0,https://github.com/rogeriojunior31/editStudio,"editStudio text reading: the text inside a marked area, with the system's own offline OCR"
+2026-12-18T12:28:23.601339Z,editstudio,0.1.0,0,0,https://github.com/rogeriojunior31/editStudio,"editStudio command line for agents: create reviews, wait for feedback, export"
+2026-12-18T12:28:24.868954Z,editstudio-segment,0.1.0,0,0,https://github.com/rogeriojunior31/editStudio,editStudio smart select: finds the object under a point with a local segmentation model
+2026-12-18T12:28:27.756102Z,editstudio-app,0.1.0,0,0,https://github.com/rogeriojunior31/editStudio,editStudio review UI
+2026-12-18T12:29:49.038353Z,naiad-zenuml,0.1.0,0,0,https://github.com/benediktziegler/naiad,"ZenUML sequence diagrams for naiad, a port of Mermaid v13."
+2026-12-18T12:32:36.608967Z,entelechy-documents,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy documents: the scene and libraries a session runs, the Kernels they publish, the Graph they lower to, and the files they read and write"
+2026-12-18T12:34:08.307678Z,nsh-icons-et,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Elegant for NSH: publisher SVG documents and static poses
+2026-12-18T12:34:22.139326Z,lzerostack,1.8.8,0,0,https://github.com/Lyco-team/zerostack,"Lilyco fork of zerostack: minimalistic coding agent written in Rust, with the lilyco-ui web configuration & onboarding front-end"
+2026-12-18T12:40:06.738464Z,naiad,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Render Mermaid v13 diagrams to SVG in pure Rust, without a browser."
+2026-12-18T12:41:26.415785Z,degremlin,0.1.0,0,0,https://github.com/sunsided/degremlin,Parser and static analyzer for Gremlin (gremlin-lang) graph traversals
+2026-12-18T12:41:33.857343Z,reforge-apt-release-changes,0.1.0,0,0,,Compare Debian APT Release metadata offline and identify changes that require explicit confirmation.
+2026-12-18T12:43:20.845104Z,zstd-codec-cli,0.11.3,0,0,https://github.com/wallix/zstd,"zc, a Zstandard command-line tool built on zstd-codec without C"
+2026-12-18T12:43:38.505684Z,entelechy-session,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy session: a live scene over the runtimes, which every interface drives"
+2026-12-18T12:44:08.033387Z,nsh-icons-eva,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Eva Icons for NSH: publisher SVG documents and static poses
+2026-12-18T12:44:23.501903Z,senku,0.1.0,0,0,https://github.com/chicken-curry-1337/SENKU,"Embeddable P2P sync engine: local-first SQLite oplog, CRDT (yrs) merge, Noise-encrypted peer sync"
+2026-12-18T12:46:57.112225Z,link-lattice-model,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Typed link-layer networking for Lattice.
+2026-12-18T12:47:03.230625Z,link-lattice-platform,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Portable link control contracts and capabilities for Lattice
+2026-12-18T12:47:04.055375Z,rustbeam,0.1.2,0,0,https://github.com/zfgf11/rustbeam,Low-latency wireless display and screen-casting protocol in Rust.
+2026-12-18T12:47:07.581111Z,link-lattice-ethernet,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Typed link-layer networking for Lattice.
+2026-12-18T12:47:12.351925Z,link-lattice-arp,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,"Borrowed, mutable and owned Ethernet/IPv4 ARP packets for Lattice."
+2026-12-18T12:47:12.451511Z,rustbeam-media,0.1.2,0,0,https://github.com/zfgf11/rustbeam,Synthetic media capture and codec adapters for RustBeam.
+2026-12-18T12:47:15.939586Z,rustbeam-ctrl,0.1.2,0,0,https://github.com/zfgf11/rustbeam,"Low-latency remote control input protocol (mouse, keyboard, touch, gamepad, clipboard) for RustBeam."
+2026-12-18T12:47:18.95793Z,link-lattice-backend-linux,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Native Linux link control and MAC management
+2026-12-18T12:47:25.217431Z,rustbeam-net,0.1.2,0,0,https://github.com/zfgf11/rustbeam,Async TCP/UDP transport and CLI test tools for RustBeam.
+2026-12-18T12:49:17.846501Z,glog-core,0.2.0,0,0,https://github.com/Gardeone12/GLogStore,Read-only parser for the Glog append-only binary log format v1
+2026-12-18T12:49:37.467777Z,agfm-core,0.1.0,0,0,https://github.com/kuugakw/agfm-core,"Local-first, layered memory engine for offline AI applications and agents. Pure Rust, plain JSON/JSONL on disk."
+2026-12-18T12:50:36.967844Z,naiad-cli,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Command-line renderer for naiad, a Rust port of Mermaid v13: turns .mmd files into SVG, text, PNG or JPEG."
+2026-12-18T12:51:29.776691Z,nsh-presence,0.1.0,0,0,https://github.com/SuperNSH/presence,"Keeps a Native Shell child on screen until its exit animation has ended, from Rust and TSX."
+2026-12-18T12:52:44.943543Z,mulciber-human,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Shared WGSL modules for corneal reflections, skin lighting and procedural complexions in Mulciber games"
+2026-12-18T12:53:10.666702Z,nlptoolkit-hmm,0.0.1,0,0,https://github.com/StarlangSoftware/Hmm-Rust,Simple Hmm Libarry
+2026-12-18T12:53:25.407847Z,reforge-dpkg-verify,0.1.0,0,0,,Compare Debian package checksum records with observed file metadata and digests to reproduce dpkg verification reports.
+2026-12-18T12:54:08.894681Z,nsh-icons-f7,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Framework7 Icons for NSH: publisher SVG documents and static poses
+2026-12-18T12:54:40.500899Z,entelechy-protocol,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy creation protocol: JSON lines, over stdin or a WebSocket, that drive a live session"
+2026-12-18T12:57:08.928469Z,underneath-system,0.2.0,0,0,https://github.com/veiledproject/underneath,"Internal: the system calls of Underneath, a networking library for Rust in which every connection is anonymous by default. Depend on underneath instead."
+2026-12-18T12:59:13.969178Z,meerkat-files,0.9.27,0,0,https://github.com/lukacf/meerkat,Versioned file transfers and revision-scoped access for Meerkat
+2026-12-18T12:59:55.668499Z,lairport-review,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"The store's review prompt for Lairport apps: Google Play's in-app review on Android, and StoreKit's on iOS."
+2026-12-18T13:00:01.703923Z,mg-jcs,0.1.1,0,0,https://github.com/MoongladeAI/mg-crypto,Strict RFC 8785 JSON Canonicalization Scheme (JCS) with bounds enforcement and duplicate key rejection
+2026-12-18T13:00:04.692576Z,mg-ed25519,0.1.0,0,0,https://github.com/MoongladeAI/mg-crypto,Strict RFC 8032 Ed25519 digital signature generation and verification with domain-separated framing
+2026-12-18T13:00:07.488746Z,mg-merkle,0.1.0,0,0,https://github.com/MoongladeAI/mg-crypto,"Strict RFC 6962 and RFC 9162 Merkle Tree audit paths, inclusion proofs, and root hashing"
+2026-12-18T13:00:10.26738Z,mg-pgp,0.1.0,0,0,https://github.com/MoongladeAI/mg-crypto,"Strict RFC 4880 and RFC 9580 OpenPGP packet parsing, Radix-64 ASCII armor, and CRC-24 checksum verification"
+2026-12-18T13:00:25.359939Z,rust-webx-ai-redis,2.12.0,0,0,https://github.com/Rust-Framework/rust-webx,"Redis distributed quota store, policy cache and provider backoff adapters for rust-webx-ai"
+2026-12-18T13:00:30.667389Z,lairport-microphone,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"Microphone recording for Lairport apps, with pause, resume, and a level meter."
+2026-12-18T13:00:46.62687Z,mg-rfc3161,0.1.0,0,0,https://github.com/MoongladeAI/mg-crypto,"Strict RFC 3161 and RFC 5816 Time-Stamp Protocol (TSP) DER ASN.1 parser, token verifier, and request builder"
+2026-12-18T13:03:27.096793Z,link-lattice-backend-darwin,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Native Darwin link-layer interface address operations
+2026-12-18T13:04:07.966691Z,nsh-icons-fa,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 4 for NSH: publisher SVG documents and static poses
+2026-12-18T13:05:30.370404Z,reforge-dpkg-audit,0.1.0,0,0,,"Find incomplete installations, missing control files and architecture problems in Debian package snapshots using dpkg audit rules."
+2026-12-18T13:05:43.939015Z,oughta,0.1.0,0,0,https://github.com/niemakestuff/oughta,A test runner where each test is a plain-English statement and a small program that checks it.
+2026-12-18T13:05:48.17963Z,entelechy,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,"Entelechy command line: check Kernels, run and watch Graph scenes"
+2026-12-18T13:06:43.070345Z,link-lattice-backend-windows,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Native Windows adapter MAC observation and driver configuration
+2026-12-18T13:07:06.232386Z,padam,0.1.0,0,0,https://github.com/MaksimGalatin/padam-nocturne,Rust client for the PADAM NOCTURNE local REST API
+2026-12-18T13:09:46.589353Z,num-seams,0.1.0,0,0,https://github.com/dsr2812/balanced38-num-seams,"Neutral number-family seams between exact base-60 rationals, zero-free base-38 names and signed balanced base-38 integers (BALANCED38 number-system family)."
+2026-12-18T13:13:41.404707Z,http-fetch-metadata,0.1.0,0,0,https://github.com/nemynm/http-fetch-metadata,Parse Fetch Metadata request headers from bytes without allocations or dependencies.
+2026-12-18T13:14:08.580716Z,nsh-icons-fa-brands,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Font Awesome 5 Brands for NSH: publisher SVG documents and static poses
+2026-12-18T13:16:45.599441Z,link-lattice,0.1.0,0,0,https://github.com/F000NKKK/link-lattice,Typed link-layer networking for Lattice.
+2026-12-18T13:17:21.460495Z,entelechy-player,0.2.0,0,0,https://github.com/Fynn-3D/entelechy,Entelechy Player and standalone Runner: a window that plays a live scene or a compiled Bundle
+2026-12-18T13:17:22.27181Z,wllib-gen,0.2.1,0,0,https://github.com/spaceavenue/wllib,Compile-time generation of Rust bindings for Wayland protocol definitions
+2026-12-18T13:17:26.333738Z,wllib,0.2.1,0,0,https://github.com/spaceavenue/wllib,"A no_std, no alloc client-side Wayland library"
