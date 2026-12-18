@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T06:23:54.215641Z,cubiomes_rs,0.1.0,0,0,https://github.com/evrins/cubiomes_rs,"A Rust port of cubiomes: Minecraft Java Edition biome, terrain, structure and loot generation."
+2026-12-18T06:24:08.445225Z,nsh-icons-catppuccin,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Catppuccin Icons for NSH: publisher SVG documents and static poses
+2026-12-18T06:26:34.114838Z,ferrotwin-cli,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,ferrotwin: builds an app written in Rust into an Android and an iOS app
+2026-12-18T06:29:06.914696Z,reforge-apt-rred,0.1.0,0,0,,Apply a decompressed Debian APT PDiff to cached package index bytes using restricted reverse ed commands.
+2026-12-18T06:29:11.114732Z,img2lv,0.0.0,0,0,,Placeholder for setting up OIDC trusted publishing.
+2026-12-18T06:34:08.607106Z,nsh-icons-charm,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Charm Icons for NSH: publisher SVG documents and static poses
+2026-12-18T06:36:47.800918Z,ferrotwin-contacts,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,Pick a person from the address book with the platform's own picker
+2026-12-18T06:38:04.686136Z,astrake-license-guard,0.1.0,0,0,https://github.com/astrake-india/astrake-nexus,Multi-product RFC 8032 Ed25519 air-gapped license guard with SMBIOS+OS hardware fingerprinting and multi-anchor HMAC clock-tamper detection.
+2026-12-18T06:40:52.788825Z,reforge-dpkg-status,0.1.0,0,0,,"Decode Debian dpkg Status fields and three-byte dpkg-query abbreviations into the requested action, error flag and current package state."
+2026-12-18T06:44:08.336012Z,nsh-icons-ci,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,coolicons v4 for NSH: publisher SVG documents and static poses
+2026-12-18T06:44:50.703657Z,yah-fleet-grants,0.10.0,0,0,https://github.com/yah-ai/yubaba,"fleet-infra's grants.toml: per-camp path-glob write scopes, admin and expiry, parsed and matched with no I/O."
+2026-12-18T06:44:52.560531Z,yah-stripe-wire,0.10.0,0,0,https://github.com/yah-ai/yubaba,"Stripe wire primitives shared by yah's own billing (control-plane) and yubaba's payments adapter: form encoding and the Stripe-Signature webhook verifier. No HTTP client, no provider logic."
+2026-12-18T06:47:01.174873Z,ferrotwin-haptics,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"The phone's haptics from Rust: a warning tap, an error, an alarm buzz"
+2026-12-18T06:51:02.754563Z,reforge-dpkg-events,0.1.0,0,0,,"Decode dpkg --status-fd progress, state changes, errors and configuration file prompts from captured bytes."
+2026-12-18T06:51:24.635836Z,astrake-tauri-updater,0.1.0,0,0,https://github.com/astrake-india/astrake-updater,"Reusable Tauri v2 safe-update orchestrator with preflight hooks, database backup trigger, sidecar shutdown, SHA-256 verified Recovery Points (max 3), and 1-click rollback."
+2026-12-18T06:54:09.168585Z,nsh-icons-cib,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,CoreUI Brands for NSH: publisher SVG documents and static poses
+2026-12-18T06:55:10.472362Z,motherbox,0.1.1,0,0,,"MotherBox: exact integer polyhedron mesh kernel (CSR half-edge) -- lossless storage, edits, deformation, sparse compute, origami, QTT"
+2026-12-18T06:57:14.596976Z,ferrotwin-http,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"HTTP from Rust, through a Rust client (ureq + rustls) or the platform's (HttpURLConnection, URLSession)"
+2026-12-18T07:03:34.622037Z,ka-passport,0.15.1,0,0,https://github.com/jaltez/ka-harness,ka passport: subscription OAuth token sources (Claude Pro/Max) over the OS keyring
+2026-12-18T07:04:08.601645Z,nsh-icons-cif,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,CoreUI Flags for NSH: publisher SVG documents and static poses
+2026-12-18T07:04:10.449712Z,naiad-core,0.1.0,0,0,https://github.com/benediktziegler/naiad,"DOM-free core of naiad, a Rust port of Mermaid v13: preprocessing, text measurement, SVG writer and theme."
+2026-12-18T07:04:23.889237Z,naiad-agentflow,0.1.0,0,0,https://github.com/benediktziegler/naiad,Agentflow diagrams for naiad (a port of @mermaid-js/diagram-agentflow).
+2026-12-18T07:04:28.479101Z,naiad-architecture,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Architecture diagrams for naiad, a Rust port of Mermaid v13."
+2026-12-18T07:04:33.236381Z,naiad-block,0.1.0,0,0,https://github.com/benediktziegler/naiad,Block diagrams for naiad (a port of @mermaid-js/diagram-block).
+2026-12-18T07:04:38.12507Z,reforge-systemd-rlimit,0.1.0,0,0,,Parse systemd Limit directives into numeric soft and hard resource limits and format the resulting pair offline.
+2026-12-18T07:04:40.17532Z,naiad-c4,0.1.0,0,0,https://github.com/benediktziegler/naiad,C4 diagrams for naiad (a port of @mermaid-js/diagram-c4).
+2026-12-18T07:05:23.218414Z,kinetio-http-build,0.1.0,0,0,https://github.com/gsoultan/kinetio-http,"Generate kinetio-http messages and gRPC services from .proto files, in build.rs."
+2026-12-18T07:05:23.59939Z,kinetio-http-compress,0.1.0,0,0,https://github.com/gsoultan/kinetio-http,"From-scratch DEFLATE and gzip (RFC 1951, RFC 1952) for kinetio-http."
+2026-12-18T07:05:23.753099Z,kinetio-http-core,0.1.0,0,0,https://github.com/gsoultan/kinetio-http,"HTTP types shared by every kinetio-http crate: method, status, headers, request, response."
+2026-12-18T07:05:24.12587Z,kinetio-http-json,0.1.0,0,0,https://github.com/gsoultan/kinetio-http,A from-scratch JSON reader and writer for kinetio-http (RFC 8259).
+2026-12-18T07:05:24.280521Z,kinetio-http-macros,0.1.0,0,0,https://github.com/gsoultan/kinetio-http,"Derive macros for kinetio-http, written on proc_macro alone."
+2026-12-18T07:06:10.942646Z,rnkit-apple-sdk,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Rust bindings for the Apple APIs that the objc2 crates leave out
+2026-12-18T07:06:16.339573Z,rnkit-canvas,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Vector drawing surface for Rust Native Kit apps
+2026-12-18T07:06:20.386808Z,rnkit-list,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Lists and grids for Rust Native Kit that build only what is visible
+2026-12-18T07:06:23.825013Z,rnkit-swift-bindgen,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Writes the Swift and Rust code behind rnkit-swift-sdk
+2026-12-18T07:07:28.498012Z,ferrotwin-installer,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Install an APK from Rust (an app updating itself): PackageInstaller sessions, silent once the app is the installer of record"
+2026-12-18T07:07:35.444973Z,boatswain,0.1.0,0,0,https://github.com/konkers/boatswain,A reusable library for building cargo xtask runners.
+2026-12-18T07:12:36.649598Z,backdrill,0.5.0,0,0,https://github.com/rootbid/backdrill,"Restore CI for backups: scheduled restore drills with assertions, measured RTO, Prometheus metrics and signed, hash-chained recovery evidence."
+2026-12-18T07:13:46.334493Z,rnkit-task,0.1.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Async tasks that end with their screen, for Rust Native Kit"
+2026-12-18T07:14:08.768159Z,nsh-icons-cil,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,CoreUI Free for NSH: publisher SVG documents and static poses
+2026-12-18T07:14:41.264041Z,cad-bridge-core,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,"Document DOM, DWG version types and BRMR audit for cad-bridge"
+2026-12-18T07:14:48.279609Z,cad-bridge-rs,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,"Reed-Solomon (255,239) and (255,251) codec for DWG system and data pages"
+2026-12-18T07:14:48.769326Z,naiad-class,0.1.0,0,0,https://github.com/benediktziegler/naiad,"Class diagrams for naiad, a Rust port of Mermaid v13."
+2026-12-18T07:14:54.795084Z,cad-bridge-lz77,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,LZ77 decompression for DWG R18 (R2004) and R21 (R2007+) sections
+2026-12-18T07:15:02.575457Z,cad-bridge-bits,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,Bitstream reader and DWG BITCODE codecs (B/BB/BS/BL/BD/DD/MC/MS/H/CMC)
+2026-12-18T07:15:09.283442Z,cad-bridge-dxf,0.1.0,0,0,https://github.com/Cognivyn/cad-bridge,ASCII DXF writer for the cad-bridge document DOM
+2026-12-18T07:15:31.500631Z,reforge-systemd-fstab,0.1.0,0,0,,Inspect systemd mount and swap flags in an fstab options field and extract repeated options such as x-systemd.requires.
+2026-12-18T07:15:56.128554Z,talos-plugin-testkit,0.12.0-preview.2,0,0,https://github.com/wjhuang88/talos,Standalone contract checker for Talos development bundles
+2026-12-18T07:17:42.081903Z,ferrotwin-links,0.6.0,0,0,https://github.com/JacobBanghart/ferrotwin,"Open URLs, dial numbers and start texts with the platform's own apps"
