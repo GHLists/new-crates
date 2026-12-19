@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T20:21:18.693502Z,mise-pkg-trust,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for the trust and grant store shared by mise and jdix. Not usable yet.
+2026-12-19T20:23:17.99324Z,reforge-debconf-822,0.1.0,0,0,,"Read Debian debconf 822 database records from bytes, including owners, flags, variables and malformed fields."
+2026-12-19T20:23:25.872314Z,jdix-lib,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for the jdix library API that mise and the jdix CLI call. Not usable yet.
+2026-12-19T20:23:28.110513Z,jdix-core,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's shared types and group selection. Not usable yet.
+2026-12-19T20:23:30.534318Z,jdix-store,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's content-addressed store. Not usable yet.
+2026-12-19T20:23:33.40615Z,jdix-nix-eval,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's Nix language evaluator. Not usable yet.
+2026-12-19T20:24:08.543298Z,nsh-icons-websymbol,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Web Symbols Liga for NSH: publisher SVG documents and static poses
+2026-12-19T20:24:19.729368Z,lazaret-exec-conformance,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Adversarial protocol and isolation conformance suite for Lazaret-exec
+2026-12-19T20:24:38.684662Z,convee-macros,1.0.0,0,0,https://github.com/fazzatti/convee-rust,Attribute macros re-exported by Convee
+2026-12-19T20:24:40.375213Z,convee,1.0.0,0,0,https://github.com/fazzatti/convee-rust,"Typed processes, pipelines and execution lifecycles for Rust"
+2026-12-19T20:25:47.299144Z,saehrimnir,0.1.0,0,0,https://github.com/folknor/saehrimnir,Deterministic mock email-protocol server for testing mail clients.
+2026-12-19T20:25:55.979582Z,clumsy-kernels,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,"Kernel-family catalogue, embedded device artifacts and optional CUDA submission"
+2026-12-19T20:25:59.764252Z,rusket,0.2.0,0,0,https://github.com/bmsuisse/rusket,"Ultra-fast association rule mining, recommender systems, and embedding algorithms in pure Rust."
+2026-12-19T20:26:19.41442Z,verin-osr,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: OpenSymbolicRules (OSR) rule files, the reference rewriter, and the pinned rule data. No stability promise; depend on the verin crate instead."
+2026-12-19T20:29:01.812402Z,paleo-hw,0.7.0,0,0,https://github.com/NMogolev/drawen,Platform hardware video decoding for Paleo
+2026-12-19T20:30:48.48332Z,pergamino,0.0.1,0,0,,"Lector, editor y firmador de PDF libre, hecho en Rust. En desarrollo."
+2026-12-19T20:33:36.451378Z,jdix-nix-build,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's Nix derivation builder. Not usable yet.
+2026-12-19T20:34:08.468999Z,nsh-icons-weui,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,WeUI Icon for NSH: publisher SVG documents and static poses
+2026-12-19T20:35:55.525085Z,clumsy-wgpu-backend,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Registered local WGPU execution provider for Clumsy's backend SDK
+2026-12-19T20:36:33.174115Z,verin-checking,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: certificates, the step recorder, and the checker framework. No stability promise; depend on the verin crate instead."
+2026-12-19T20:37:57.49453Z,reforge-debconf-templates,0.1.0,0,0,,"Parse Debian debconf templates, fold extended descriptions and report field warnings by stanza."
+2026-12-19T20:39:47.123807Z,mcp-tower,1.0.0,0,0,https://github.com/octopus-harness/mcp-tower,TUI and CLI for managing MCP servers across OpenCode and Antigravity
+2026-12-19T20:42:31.622753Z,strangemeadowlark-codegen,0.7.0,0,0,https://codeberg.org/TauCeti/strangemeadowlark/,WASM code generation backend for StrangeMeadowlark (MIR -> wasm32-unknown-unknown)
+2026-12-19T20:42:38.002481Z,strangemeadowlark-mangle,0.7.0,0,0,https://codeberg.org/TauCeti/strangemeadowlark/,Mangle (Datalog) build-graph schema and fact bridge for StrangeMeadowlark
+2026-12-19T20:42:52.026961Z,strangemeadowlark-runtime,0.7.0,0,0,https://codeberg.org/TauCeti/strangemeadowlark/,WASM runtime and host ABI for executing StrangeMeadowlark BUILD modules
+2026-12-19T20:42:57.587971Z,strangemeadowlark-driver,0.7.0,0,0,https://codeberg.org/TauCeti/strangemeadowlark/,StrangeMeadowlark build-system driver (CLI)
+2026-12-19T20:43:23.023017Z,bald-jobserver-tokens,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T20:43:32.567638Z,bald-wasm-replace-debug,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T20:43:39.835452Z,jdix-relocate,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's binary relocation. Not usable yet.
+2026-12-19T20:44:08.107327Z,nsh-icons-whh,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,WebHostingHub Glyphs for NSH: publisher SVG documents and static poses
+2026-12-19T20:44:09.091076Z,bald-wasm-load-order-types,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T20:44:29.581262Z,bald-output-populate-write,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T20:44:35.314374Z,moix-cli,0.0.0,0,0,https://github.com/moixcc/moix-cli,Cliente para el despliegue de aplicaciones en la plataforma MOIX.
+2026-12-19T20:44:45.435759Z,bald-output-symbols64,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T20:46:00.966086Z,clumsy-tensor,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Inference-first tensor runtime; design-stage foundation
+2026-12-19T20:46:45.549677Z,verin-algebraic-numbers,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: exact algebraic numbers. No stability promise; depend on the verin crate instead.
+2026-12-19T20:49:59.488754Z,agdb_gate,0.18.1,0,0,https://github.com/agnesoft/agdb,"Human-approved agent workflows based on agdb: workflow state, approve-once writes, agent runs and audit"
+2026-12-19T20:50:42.834685Z,voyager-lex,0.6.0-alpha.1,0,0,https://github.com/tanishq-kumar/voyager,"Zero-copy, dialect-aware SQL and Cypher lexer for Voyager OGM"
+2026-12-19T20:51:13.175192Z,mln-rs-wgpu,0.0.27,0,0,https://github.com/maplibre/mln-rs,"Part of mln-rs, a MapLibre map renderer written in Rust. Depend on mln-rs instead."
+2026-12-19T20:51:24.417553Z,mln-rs-clip,0.0.27,0,0,https://github.com/maplibre/mln-rs,A feature-transform plugin for mln-rs that clips other layers' features by geometry
+2026-12-19T20:53:43.66545Z,jdix-flake,0.0.0,0,0,https://github.com/jdx/jdix,"Reserved for jdix's flake develop, build, run and shell orchestration. Not usable yet."
+2026-12-19T20:54:08.132264Z,nsh-icons-wi,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Weather Icons for NSH: publisher SVG documents and static poses
+2026-12-19T20:54:55.451591Z,runecraft-contracts,0.4.1,0,0,https://github.com/signalsandsorcery/runecraft-audio-core,"Plain data shared by the toolkit's crates and the processes they link into: the diagnostic log's levels, areas, area keys, vocabulary, records, realtime event layout and sink trait; no dependencies,…"
+2026-12-19T20:54:57.580359Z,runecraft-core,0.4.1,0,0,https://github.com/signalsandsorcery/runecraft-audio-core,"The portable realtime floor: lock-free handovers to the audio callback, a one-word lock, the realtime-thread marker and the denormal scope; no dependency, no operating-system call"
+2026-12-19T20:55:13.529589Z,runecraft-rt,0.4.1,0,0,https://github.com/signalsandsorcery/runecraft-audio-core,"The realtime floor: the no-allocation guard, the wired arena, the control <-> callback handovers, the one-word realtime lock, the host clock, the FPCR scope, the memory and thread calls a realtime th…"
+2026-12-19T20:55:16.84623Z,runecraft-ipc,0.4.1,0,0,https://github.com/signalsandsorcery/runecraft-audio-core,"The cross-process floor: unlinked shared-memory mappings, the doorbell and the waits, mach ports, Unix-socket credentials and descriptor passing, a child's spawn, exit and process group, the instance…"
+2026-12-19T20:55:19.160368Z,runecraft-log,0.4.1,0,0,https://github.com/signalsandsorcery/runecraft-audio-core,"An opt-in diagnostic log: one level word, a bounded non-realtime queue, per-thread realtime rings, one drainer thread, JSON Lines, rotation and caps; every word it writes comes from the application's…"
+2026-12-19T20:55:58.554694Z,clumsy-nn,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Named model state and configuration-driven Clumsy models
+2026-12-19T20:56:50.875787Z,verin-core-functions,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: construction over finite complex scalars. No stability promise; depend on the verin crate instead.
+2026-12-19T20:57:41.490755Z,mojolearn-sys,0.9.1,0,0,https://github.com/mojolearn/mojolearn,Raw C bindings for bitwise-identical machine learning across GPU and CPU vendors
+2026-12-19T20:57:46.352934Z,xconn-core,0.10.0,0,0,https://github.com/xconnio/xconn,"Async and blocking WAMP clients, routers, and transports"
+2026-12-19T20:57:47.58639Z,mojolearn,0.9.1,0,0,https://github.com/mojolearn/mojolearn,Bitwise-Identical Machine Learning Across GPU and CPU Vendors
+2026-12-19T20:59:03.863094Z,reforge-debconf-input,0.1.0,0,0,,"Predict Debian debconf INPUT status, element visibility and markseen for a maintainer script."
+2026-12-19T20:59:49.494951Z,xconn-iam,0.10.0,0,0,https://github.com/xconnio/xconn,"Accounts, credentials and resource access served over WAMP"
+2026-12-19T21:00:16.299208Z,xconn-webrtc,0.10.0,0,0,https://github.com/xconnio/xconn,Reusable WebRTC data channels with optional WAMP signaling and sessions
+2026-12-19T21:03:23.68152Z,aethergate,0.1.0,0,0,https://github.com/signalsandsorcery/aethergate-audio-platform,"The audio device layer's portable surface: the Host / Process / Stream traits, their types, counters and typed errors, the callback runner every backend shares, a scripted fake device and an offline…"
+2026-12-19T21:03:47.283738Z,jdix-trust,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for the trust and grant store shared by mise and jdix. Not usable yet.
+2026-12-19T21:04:09.305008Z,nsh-icons-withicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons for NSH: publisher SVG documents and static poses
+2026-12-19T21:06:00.6002Z,clumsy-transformer,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Transformer model integration over Clumsy tensors and neural-network modules
+2026-12-19T21:06:57.328772Z,verin-api,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: the typed methods of the Rust API. No stability promise; depend on the verin crate instead.
+2026-12-19T21:10:26.779394Z,reforge-debconf-frontend,0.1.0,0,0,,"Simulate Debian debconf frontend selection, fallback attempts and caching without loading a UI."
+2026-12-19T21:12:44.347624Z,ftool-common,0.1.0,0,0,https://github.com/f-toolbox/ftool-common,Shared size and time filter parsing for f-toolbox CLI tools
+2026-12-19T21:13:39.483129Z,aethergate-coreaudio,0.1.0,0,0,https://github.com/signalsandsorcery/aethergate-audio-platform,"A CoreAudio output backend for aethergate: the device's own IO thread, its channel names, latency and overloads"
+2026-12-19T21:13:49.798095Z,jdix-http,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's HTTP client. Not usable yet.
+2026-12-19T21:14:07.948134Z,nsh-icons-withicons-anime,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Anime for NSH: publisher SVG documents and static poses
+2026-12-19T21:14:16.380736Z,sefir-core,0.1.0,0,0,https://github.com/sefir-rs/sefir,"Core extractors, validation, schema, error and routing primitives for Sefir"
+2026-12-19T21:14:56.475126Z,sefir-data,0.1.0,0,0,https://github.com/sefir-rs/sefir,"Database pools, migrations, transactions, pagination, idempotency and ETag helpers for Sefir"
+2026-12-19T21:15:03.23076Z,sefir-security,0.1.0,0,0,https://github.com/sefir-rs/sefir,"Security headers, host validation, limits and in-memory rate limiting for Sefir"
+2026-12-19T21:15:18.651205Z,sefir-auth,0.1.0,0,0,https://github.com/sefir-rs/sefir,"Authentication, sessions, JWT/JWKS, API keys and authorization for Sefir"
+2026-12-19T21:15:21.69569Z,sefir-macros,0.1.0,0,0,https://github.com/sefir-rs/sefir,"Procedural macros for Sefir routes, validation and schemas"
+2026-12-19T21:15:43.717046Z,pushrod-sdl3,1.0.46,0,0,https://github.com/KenSuenobu/rust-pushrod,"SDL3 backend for the Pushrod UI library: window, input, GPU textures, and text"
+2026-12-19T21:16:19.213153Z,aven-host,0.1.0,0,0,https://github.com/raine/aven,"Desktop host logic shared by the Aven CLI, TUI and desktop app"
+2026-12-19T21:17:04.877947Z,verin-rewriting,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: pattern matching and rule sets compiled into decision trees. No stability promise; depend on the verin crate instead.
