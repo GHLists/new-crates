@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T11:21:40.055274Z,ht-mem-core,0.5.0,0,0,https://github.com/vkehfdl1/ht-mem,Pure-Rust core implementation of HT-MEM v4.2 hierarchical tree-structured retrieval memory
+2026-12-19T11:21:53.105531Z,ht-mem,0.5.0,0,0,https://github.com/vkehfdl1/ht-mem,Ergonomic Rust facade for HT-MEM v4.2 content-addressed hierarchical retrieval memory
+2026-12-19T11:22:09.158574Z,ht-mem-candle,0.5.0,0,0,https://github.com/vkehfdl1/ht-mem,Pure-Rust Candle local neural encoder backend for HT-MEM v4.2
+2026-12-19T11:22:16.554798Z,ht-mem-cli,0.5.0,0,0,https://github.com/vkehfdl1/ht-mem,"Command-line tool, bundle server, and benchmark runner for HT-MEM v4.2"
+2026-12-19T11:24:08.453583Z,nsh-icons-stash,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Stash Icons for NSH: publisher SVG documents and static poses
+2026-12-19T11:24:25.733903Z,wurda,0.1.0,0,0,https://github.com/andskur/wurda,SDK facade and CLI for the Wurda open core
+2026-12-19T11:25:07.253127Z,sabik,0.1.2,0,0,https://github.com/xarhang/sabik,"Sabik — AI-Native Strict-Typed Python Superset (.pys), Hybrid C++20 Compiler & Capability Sandbox"
+2026-12-19T11:28:24.872922Z,runtimeconditions-nats-service,0.3.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload uses NATS, a messaging system, or its JetStream storage."
+2026-12-19T11:28:26.846675Z,runtimeconditions-observability,0.2.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension to say how the platform can see what your workload is doing: its traces, metrics and logs."
+2026-12-19T11:28:28.749808Z,runtimeconditions-rabbitmq-service,0.2.0,0,0,https://github.com/runtimeconditions/extensions,Use this extension when your workload sends or receives messages with RabbitMQ.
+2026-12-19T11:28:30.504916Z,runtimeconditions-source-control,0.2.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload works with a Git repository while it runs, for example a build tool that clones code, or a bot that pushes changes."
+2026-12-19T11:28:32.481677Z,runtimeconditions-vector-database,0.1.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload keeps vectors in a vector database and searches them, for example to find the texts that are closest to a question in a RAG or agent workload."
+2026-12-19T11:32:31.457106Z,tether-console,0.1.1,0,0,https://github.com/p1e2r/tether,"The web console's few behaviours in the browser (WebAssembly): asks before destructive actions, Copy buttons, closes menus"
+2026-12-19T11:32:32.14083Z,tether-proto,0.1.1,0,0,https://github.com/p1e2r/tether,"Wire protocol, crypto and transport shared by the Tether client and server"
+2026-12-19T11:32:33.239715Z,tether-desktop,0.1.1,0,0,https://github.com/p1e2r/tether,Tether desktop app: share this screen or control another computer
+2026-12-19T11:32:34.235274Z,tether-web,0.1.1,0,0,https://github.com/p1e2r/tether,Tether's web client: controls a computer from a browser (WebAssembly)
+2026-12-19T11:32:34.867505Z,tetherd,0.1.1,0,0,https://github.com/p1e2r/tether,"Tether server: rendezvous, relay, web console and API"
+2026-12-19T11:34:08.887182Z,nsh-icons-streamline,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline for NSH: publisher SVG documents and static poses
+2026-12-19T11:44:03.898848Z,laravel-rust-semver-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-semver,"Rust port of composer/semver: semantic version parsing, constraints, comparison, sorting and intervals (framework-free core). Community package, not affiliated with Laravel."
+2026-12-19T11:44:06.464957Z,laravel-rust-semver,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-semver,"Rust port of composer/semver: semantic version parsing, constraints, comparison, sorting and intervals. Community package, not affiliated with Laravel."
+2026-12-19T11:44:08.196943Z,nsh-icons-streamline-block,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Block for NSH: publisher SVG documents and static poses
+2026-12-19T11:44:46.481168Z,viso-xr-remote,0.3.0,0,0,https://github.com/visoui/viso-ext,"Remote rendering to an XR headset: frames drawn on a desktop, coded and streamed, the headset's tracking sent back"
+2026-12-19T11:45:07.785064Z,willbooster-tree-sitter-zsh,1.1.0,0,0,https://github.com/WillBooster/tree-sitter-zsh,Zsh grammar for tree-sitter
+2026-12-19T11:45:11.869503Z,willbooster-tree-sitter-bash,20.1.0,0,0,https://github.com/WillBooster/tree-sitter-bash,Bash grammar for tree-sitter
+2026-12-19T11:46:26.747964Z,fwclx,1.0.0,0,0,https://github.com/harilvfs/fwclx,Cross-distribution cleanup CLI and TUI
+2026-12-19T11:49:31.193619Z,zy-cli,0.6.2,0,0,https://github.com/zylora-dev/zylora-cli,"zy, the Zylora CLI: deploy Python functions and containers to serverless GPUs from your terminal"
+2026-12-19T11:50:26.504917Z,mathwright-scene,0.1.0,0,0,https://github.com/Lipen/mathwright,Scene v1 — device-independent math layout contract
+2026-12-19T11:50:29.471789Z,mathwright-fontgen,0.1.0,0,0,https://github.com/Lipen/mathwright,Static table generator and test oracle for Mathwright fonts
+2026-12-19T11:50:33.027225Z,mathwright-font,0.1.0,0,0,https://github.com/Lipen/mathwright,OpenType MATH font provider for Mathwright
+2026-12-19T11:50:36.658218Z,mathwright-core,0.1.0,0,0,https://github.com/Lipen/mathwright,"TeX parser, Expr IR, layout engine and Engine facade for Mathwright"
+2026-12-19T11:50:39.173196Z,mathwright-render,0.1.0,0,0,https://github.com/Lipen/mathwright,RenderBackend driver for Mathwright Scene v1
+2026-12-19T11:52:01.107771Z,voidzip-vz,0.4.0,0,0,https://github.com/voidcatcn/voidzip,Official Rust library for the VoidZip VZ archive format
+2026-12-19T11:52:07.579866Z,warren-speller-sql,0.0.1,0,0,https://github.com/soulstompp/warren-speller,"What a SQL statement reads, from sqlparser's syntax tree: each SELECT's relations, joins and conditions, for a speller that respells it"
+2026-12-19T11:52:46.752291Z,grpc-compio-channelz,0.4.0,0,0,https://github.com/mattisonchao/grpc-compio,The gRPC channelz service (grpc.channelz.v1) and the admin services for grpc-compio
+2026-12-19T11:52:50.132921Z,grpc-compio-orca,0.4.0,0,0,https://github.com/mattisonchao/grpc-compio,ORCA backend metrics (xds.data.orca.v3) for grpc-compio: per-call load reports in trailers and the out-of-band OpenRcaService
+2026-12-19T11:52:55.473742Z,grpc-compio-logging,0.4.0,0,0,https://github.com/mattisonchao/grpc-compio,Call logging for grpc-compio: binary logs (gRFC A16) and structured per-call logs
+2026-12-19T11:52:58.218064Z,grpc-compio-otel,0.4.0,0,0,https://github.com/mattisonchao/grpc-compio,"OpenTelemetry metrics for grpc-compio servers and clients, with the names of gRFC A66"
+2026-12-19T11:53:54.487891Z,mathwright-svg,0.1.0,0,0,https://github.com/Lipen/mathwright,Self-contained SVG backend for Mathwright
+2026-12-19T11:54:08.392558Z,nsh-icons-streamline-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Color for NSH: publisher SVG documents and static poses
+2026-12-19T11:56:36.03576Z,mfn-server,0.1.8,0,0,https://github.com/linw1995/miniflow,Miniflow server run and chat session management nodes
+2026-12-19T11:59:54.595934Z,scalarfx_mcp,0.2.0,0,0,,MCP server exposing the scalarfx MetaTrader 5 core-node API over streamable HTTP
+2026-12-19T12:02:09.916157Z,do-context-shield-detector-extended,0.5.0,0,0,https://github.com/d-oit/do-context-shield,"Extended detector preset (structured identifiers, encoded forms, and high-entropy credentials in one pass) for do-context-shield"
+2026-12-19T12:04:08.167817Z,nsh-icons-streamline-cyber,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Cyber for NSH: publisher SVG documents and static poses
+2026-12-19T12:04:23.598434Z,mathwright-raster,0.1.0,0,0,https://github.com/Lipen/mathwright,tiny-skia raster backend for Mathwright
+2026-12-19T12:14:08.692281Z,nsh-icons-streamline-cyber-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Cyber Color for NSH: publisher SVG documents and static poses
+2026-12-19T12:14:23.312209Z,mathwright-pdf,0.1.0,0,0,https://github.com/Lipen/mathwright,Vector PDF backend for Mathwright Scenes
+2026-12-19T12:14:46.665747Z,game-toolkit-gltf,0.19.0,0,0,https://github.com/sunsided/game-toolkit,"Load glTF 2.0 models (.glb, .gltf) into meshes, textures and animations for game-toolkit."
+2026-12-19T12:14:51.123449Z,mooni18n,0.1.0,0,0,https://github.com/DinaMoon/mooni18n,"Thread-safe, ergonomic Project Fluent internationalization (i18n) engine with multi-tier locale resolution, BCP-47 fallback chains, typed arguments, and sync/async scoping."
