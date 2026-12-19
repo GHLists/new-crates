@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T12:24:08.630439Z,nsh-icons-streamline-emojis,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Emojis for NSH: publisher SVG documents and static poses
+2026-12-19T12:32:06.575128Z,xrel,0.2.0,0,0,https://codeberg.org/cve/xrel,Execute commands on new software releases
+2026-12-19T12:32:54.881929Z,calq,0.2.0,0,0,https://github.com/alexn1223/calq,"Exact real-world calculator for AI agents: time zones, dates, working days, money on a date, deposits and loans, units, scientific math and differential equations. CLI + MCP."
+2026-12-19T12:34:08.061671Z,nsh-icons-streamline-flex,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Flex for NSH: publisher SVG documents and static poses
+2026-12-19T12:34:58.207703Z,dra-scan,1.0.0,0,0,https://github.com/DutchRetroAddict/DRA-Scan,"Reads QR codes, Micro QR, Data Matrix, Aztec, PDF417 and 1D barcodes from pictures, makes QR codes, and listens to hand-held barcode scanners on Windows. Pure Rust, no dependencies."
+2026-12-19T12:35:43.249306Z,ov3660-registers,0.1.0,0,0,https://github.com/sunsided/ov3660,A typed map of the OmniVision OV3660 image sensor registers
+2026-12-19T12:35:45.809285Z,ov3660,0.1.0,0,0,https://github.com/sunsided/ov3660,A platform-agnostic blocking and async embedded-hal driver for the OmniVision OV3660 image sensor
+2026-12-19T12:36:27.753121Z,strait-schema,0.0.3,0,0,https://github.com/strait-sync/strait,"Strait's schema: the canonical model, the connector protocol and the control messages"
+2026-12-19T12:36:29.490808Z,strait-sdk,0.0.3,0,0,https://github.com/strait-sync/strait,The SDK for writing Strait connectors
+2026-12-19T12:36:31.19843Z,strait-fake-forge,0.0.3,0,0,https://github.com/strait-sync/strait,"Strait's example connector, and the fake forge it targets"
+2026-12-19T12:36:31.48429Z,strait-forgejo,0.0.3,0,0,https://github.com/strait-sync/strait,Strait's Forgejo destination connector
+2026-12-19T12:36:31.737718Z,strait-github,0.0.3,0,0,https://github.com/strait-sync/strait,Strait's GitHub source connector
+2026-12-19T12:39:17.878051Z,lazaret-exec-protocol,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,"Platform-neutral canonical protocol, post-quantum signatures, and tree digests for Lazaret-exec"
+2026-12-19T12:41:49.528317Z,lazaret-exec-plan,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Pure launch-planning kernel across isolation providers for Lazaret-exec
+2026-12-19T12:41:52.604994Z,lazaret-exec-custody,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,"Host state custody, atomic nonce durability, and provider traits for Lazaret-exec"
+2026-12-19T12:41:56.56812Z,lazaret-exec-provider-linux,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,"Bubblewrap namespace, seccomp, and cgroup v2 Linux execution provider for Lazaret-exec"
+2026-12-19T12:42:00.143663Z,lazaret-exec-provider-krun,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Offline Linux KVM microVM execution provider using libkrun for Lazaret-exec
+2026-12-19T12:42:46.973202Z,gelbooru_api_rs,0.7.0,0,0,https://github.com/DinaMoon/gelbooru_api_rs,"High-performance, type-safe asynchronous Rust SDK for the Gelbooru API"
+2026-12-19T12:43:04.880346Z,vera20k-sdk,0.1.0,0,0,https://github.com/YuriPlanet/wasm-sdk,Rust SDK for building VERA20K simulation and client WebAssembly modules
+2026-12-19T12:44:08.548214Z,nsh-icons-streamline-flex-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Flex Color for NSH: publisher SVG documents and static poses
+2026-12-19T12:47:45.72065Z,strait-engine,0.0.3,0,0,https://github.com/strait-sync/strait,Strait's sync engine
+2026-12-19T12:49:48.472926Z,blood-anything,0.1.0,0,0,https://github.com/agnogad/blood-anything,Demo port of rust-anything's verified incremental migration workflow for Blood lang (preview until Blood compiler ships).
+2026-12-19T12:52:43.636677Z,lazaret-exec-provider-minimal,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Minimal microVM planning and capability provider for Lazaret-exec
+2026-12-19T12:54:08.497133Z,nsh-icons-streamline-freehand,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Freehand for NSH: publisher SVG documents and static poses
+2026-12-19T12:54:24.710169Z,cyberhand,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,"Computer control and task delegation for agents, built on cyberhand-computer-use (documentation preview)"
+2026-12-19T12:54:27.633883Z,encode_macro,0.1.0,0,0,,A procedural derive macro for binary encoding and decoding with the Encode trait
+2026-12-19T12:54:31.875527Z,cyberhand-computer-use,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,"Embeddable desktop control, screen capture and agent cursors for Rust applications (documentation preview)"
+2026-12-19T12:54:37.728946Z,cyberhand-harness,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,CyberHand Harness floating desktop input (documentation preview)
+2026-12-19T12:54:46.427804Z,cyberhand-config,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,"CyberHand settings, model catalog and credential resolution (documentation preview)"
+2026-12-19T12:54:54.884355Z,cyberhand-model-api,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,"Streaming Chat Completions, Responses and Messages adapters for CyberHand (documentation preview)"
+2026-12-19T12:56:25.615397Z,snapback,0.2.1,0,0,https://github.com/Pppp1116/snapback,A command line tool to safely backup your files
+2026-12-19T12:59:35.226519Z,gifcities,0.1.0,0,0,,Rust client for the GifCities GeoCities GIF search
+2026-12-19T12:59:35.483004Z,chess-pdf-pgn,0.4.0,0,0,https://github.com/tuliovianna-lab/chess-pdf-pgn,"Turns a printed chess book in PDF into PGN, keeping moves, variations, comments and diagrams apart"
+2026-12-19T12:59:58.194507Z,cyberhand-agent-core,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,Reusable model and tool loop with budgeted context compaction (documentation preview)
+2026-12-19T13:00:33.548285Z,lazaret-exec-provider-smolvm,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,smolvm microVM planning and capability provider for Lazaret-exec
+2026-12-19T13:02:41.549188Z,redhaven-tenant,1.0.0,0,0,https://github.com/redhaven-oss/tenantry,Which tenant the running work is for: the agreement between a tenancy package and the packages that hold tenant data.
+2026-12-19T13:04:09.055289Z,nsh-icons-streamline-freehand-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Freehand Color for NSH: publisher SVG documents and static poses
+2026-12-19T13:04:30.551753Z,imxrt-flexcan,0.0.0,0,0,https://github.com/imxrt-rs/imxrt-flexcan,CAN driver for NXP's i.MX RT MCUs
+2026-12-19T13:05:19.098738Z,pincher,0.4.0,0,0,https://github.com/DecapodLabs/pincher,A Rust-first intrinsically governed agent runtime powered by Decapod
+2026-12-19T13:10:05.491192Z,lazaret-exec-provider-windows,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Windows AppContainer planning and capability provider for Lazaret-exec
+2026-12-19T13:11:12.218079Z,tauri-plugin-change-theme,0.1.0,0,0,https://gitlab.com/cristofa/tauri-plugin-change-theme,A Tauri plugin to change the theme of status bar in Android
+2026-12-19T13:11:23.568167Z,englib-check-linux-x86_64,0.9.1,0,0,https://github.com/englib-community/Englib,The Englib certificate checker compiled for linux-x86_64 (use the crate englib-check)
+2026-12-19T13:11:27.834388Z,englib-check-linux-aarch64,0.9.1,0,0,https://github.com/englib-community/Englib,The Englib certificate checker compiled for linux-aarch64 (use the crate englib-check)
+2026-12-19T13:11:31.967499Z,englib-check-macos-arm64,0.9.1,0,0,https://github.com/englib-community/Englib,The Englib certificate checker compiled for macos-arm64 (use the crate englib-check)
+2026-12-19T13:11:34.937219Z,englib-check,0.9.1,0,0,https://github.com/englib-community/Englib,"The Englib certificate checker (Lean 4), compiled: no Lean, Docker or Mathlib needed"
+2026-12-19T13:11:37.091287Z,englib-cert,0.9.1,0,0,https://github.com/englib-community/Englib,"Write Englib certificates (exact fractions in JSON), checked against Lean theorems"
+2026-12-19T13:14:07.94173Z,nsh-icons-streamline-guidance,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Guidance (duplicate) for NSH: publisher SVG documents and static poses
+2026-12-19T13:14:45.859622Z,medverse,0.0.0,0,0,,"Medverse SDK for Rust: posts, comments, votes, published blog articles, group messages and outbound webhooks."
+2026-12-19T13:17:16.918152Z,shuli-core,0.5.0,0,0,https://github.com/nispor/shuli,Shared 802.1X/EAP core for shuli
+2026-12-19T13:17:19.750596Z,shuli-ap,0.5.0,0,0,https://github.com/nispor/shuli,WiFi access point library (hostapd equivalent)
+2026-12-19T13:17:21.541086Z,shuli-ipsec,0.5.0,0,0,https://github.com/nispor/shuli,Native IKEv2 and Linux XFRM library
+2026-12-19T13:17:23.090831Z,shuli-wired,0.5.0,0,0,https://github.com/nispor/shuli,Wired 802.1X (EAPOL) and MACsec/MKA for shuli
+2026-12-19T13:17:26.739438Z,shuli-apd,0.5.0,0,0,https://github.com/nispor/shuli,WiFi access point daemon (hostapd equivalent)
+2026-12-19T13:17:48.313879Z,amnion-ai,0.4.0,0,0,https://github.com/DecapodLabs/amnion,A calm terminal projection client for governed agent work
+2026-12-19T13:19:40.803476Z,bbc-rs,0.0.1,0,0,https://github.com/harrowm/bbc-rs,"Cycle-accurate BBC Micro Model B emulator in Rust, built on the m6502 CPU crate"
