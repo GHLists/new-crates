@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T00:19:58.04269Z,bald-wasm-replay-variants,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T00:24:08.380748Z,nsh-icons-mage,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Mage Icons for NSH: publisher SVG documents and static poses
+2026-12-19T00:24:52.347533Z,reforge-dh-installgsettings,0.1.0,0,0,,Preview Debian dh_installgsettings override paths and backend dependencies from staged schema files.
+2026-12-19T00:29:57.428497Z,bald-pe-driver-msvc,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T00:31:55.441728Z,nds-spu,0.1.0,0,0,https://github.com/JidouGhost-TL/nds-spu-rs,"Pure Rust, zero-dependency model of the Nintendo DS (NITRO) sound hardware: 16 channels of PCM8/PCM16/IMA-ADPCM, PSG and noise, the mixer (output selector, channel addition, sound capture) and the re…"
+2026-12-19T00:35:19.621562Z,nsh-icons-majesticons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Majesticons for NSH: publisher SVG documents and static poses
+2026-12-19T00:35:37.82885Z,nitro-sequencer,0.1.0,0,0,https://github.com/JidouGhost-TL/nitro-sequencer-rs,"Pure Rust, no_std model of the Nintendo DS NitroSDK SND sound driver (SSEQ / SSAR sequences, SBNK banks, SWAR waves): per-tick sound registers byte-exact against the retail drivers, audio through the…"
+2026-12-19T00:36:57.284484Z,reforge-dh-installsysusers,0.1.0,0,0,,"Preview Debian dh_installsysusers filename warnings, installation paths, postinst substitutions and dependency requests."
+2026-12-19T00:37:36.58499Z,ruvis-accesskit-windows,0.35.3,0,0,https://github.com/zz-ai-creator/Ruvis,"Windows accessibility adapter for Ruvis, derived from AccessKit"
+2026-12-19T00:37:51.211886Z,ruvis-dwrite,0.1.0,0,0,https://github.com/zz-ai-creator/Ruvis,Windows DirectWrite glyph coverage for Ruvis
+2026-12-19T00:38:02.503024Z,ruvis-gles,0.1.0,0,0,https://github.com/zz-ai-creator/Ruvis,Native ANGLE driver for Ruvis
+2026-12-19T00:38:12.208933Z,ruvis-surface-win,0.1.0,0,0,https://github.com/zz-ai-creator/Ruvis,Thread-affine child windows for Ruvis desktop surfaces
+2026-12-19T00:38:37.196572Z,miss-minutes,0.1.1,0,0,https://origin.cursor.com/git/samhij/hey-yall,Read-only TVA desk: Miss Minutes answers in the terminal with your own API key.
+2026-12-19T00:39:58.068527Z,bald-macho-incr-read-ahead,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T00:41:30.441667Z,fusuma-ui,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma toolkit: a fixed-size widget tree, layout, theme tokens, pointer input and painting through the Renderer trait (no_std, no allocator)"
+2026-12-19T00:41:34.871325Z,fusuma-charts,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Charts for Fusuma: line, area, bars, stacked bars, ranking, histogram, sparkline, donut, pie, radar, gauge, scatter and heat map, drawn on the toolkit's canvas, with a tap or a key to read a value (s…"
+2026-12-19T00:42:13.5532Z,cody-agent,0.6.0,0,0,https://github.com/SASUKE40/cody,An embeddable Rust coding agent and CLI with one persistent Python tool
+2026-12-19T00:43:52.739548Z,optimly,0.0.2,0,0,https://github.com/Optimly-AI-inc/optimly-index-rust,Client for the public Optimly Brand Index
+2026-12-19T00:44:07.630084Z,nsh-icons-maki,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Maki for NSH: publisher SVG documents and static poses
+2026-12-19T00:47:19.432569Z,pnblock,0.1.0,0,0,https://github.com/AlchemyViewer/pnblock,"Fast, exact decoders for every BC texture format (BC1 to BC7), and a BC7 encoder, in safe Rust with SIMD"
+2026-12-19T00:48:32.914638Z,reforge-dh-installdebconf,0.1.0,0,0,,"Preview Debian dh_installdebconf template handling, legacy translation warnings, dependencies and postrm requests for a deb or udeb."
+2026-12-19T00:49:58.053372Z,bald-macho-incr-lto-roots,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T00:51:17.752167Z,json-lovr,0.10.2,0,0,,"Record contracts for type-safe Rust code that reads or registers JSONL records: the JsonlRecord trait, per-file-type descriptors, and id-prefix lookup, with no compile-time codegen dependencies. A si…"
+2026-12-19T00:54:07.809012Z,nsh-icons-map,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Map Icons for NSH: publisher SVG documents and static poses
+2026-12-19T00:54:36.597255Z,wabot-feature-mcp,0.2.0,0,0,https://github.com/wabot-dev/wabot-rust,Serve #[tools] to MCP clients over Streamable HTTP — port of wabot-ts feature/mcp.
+2026-12-19T00:54:43.724806Z,json-lovr-shared-enum-fields-macro,0.10.2,0,0,,"Clean Rust types for JSON Schema `oneOf` choices whose branches share fields: the shared fields are declared once and readable from every variant, and each variant has a meaningful name and only its…"
+2026-12-19T00:56:43.809878Z,linearspan-core,0.1.0,0,0,https://github.com/EthanNOV56/LinearSpan,"Core matrix vocabulary, zero-copy strided views, aligned scratch arenas, and exact scalar numerics for LinearSpan"
+2026-12-19T00:56:50.73691Z,linearspan-blas,0.1.0,0,0,https://github.com/EthanNOV56/LinearSpan,"BLAS-1/2/3, Householder/Givens kernels, and quarantined SIMD microkernels for LinearSpan"
+2026-12-19T00:57:00.130079Z,linearspan-dense,0.1.0,0,0,https://github.com/EthanNOV56/LinearSpan,"Safe pure-Rust dense matrix decompositions, eigensolvers, and matrix equations for LinearSpan"
+2026-12-19T00:57:04.475676Z,linearspan-sparse,0.1.0,0,0,https://github.com/EthanNOV56/LinearSpan,"Safe pure-Rust sparse CSC/CSR, AMD ordering, sparse Cholesky, PCG, and banded SPD solvers for LinearSpan"
+2026-12-19T01:00:14.977343Z,reforge-dh-installmenu,0.1.0,0,0,,Preview Debian dh_installmenu file destinations and postinst and postrm template selection for menu and menu-method files.
+2026-12-19T01:03:36.16245Z,commons-auy,0.1.0,0,0,https://github.com/auy-project/commons-auy,"Contratos transversais AUY: erro, operação, semântica, telemetria e auditoria em uma única superfície."
+2026-12-19T01:04:08.951856Z,nsh-icons-material-icon-theme,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Icon Theme for NSH: publisher SVG documents and static poses
+2026-12-19T01:04:47.557106Z,sendified,1.0.0,0,0,https://github.com/ingreio/sendified-rust,"Sendified email, push and webhook SDK"
+2026-12-19T01:07:08.777851Z,runtime-enum-variants,0.10.2,0,0,,"Runtime access to an enum's variants, for editors and forms that offer them as choices: every variant in order, readable wording for each, and switching a value from one variant to another, through t…"
+2026-12-19T01:08:09.212182Z,buldoz,0.0.1,0,0,https://github.com/buldoz-dev/buldoz,Buldoz: a fast infrastructure-as-code engine. Name reserved for the Rust engine; see https://buldoz.dev
+2026-12-19T01:10:22.704297Z,fusuma,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma UI Toolkit, a native Rust toolkit for screens from a microcontroller to a desktop: the one crate to add (toolkit, renderers and platform behind features)"
+2026-12-19T01:10:26.551228Z,fusuma-access,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma for assistive technology: the semantic tree of a screen as an AccessKit tree (roles, names, states, values, bounds, focus), and what a screen reader asks for (click, focus, increment, type) as…"
+2026-12-19T01:10:46.464972Z,cargo-cuprite,0.8.0,0,0,https://github.com/hyranno/cuprite_wire,Cargo subcommand for cuprite_wire: gets the vendor models the parts of a project declare
+2026-12-19T01:11:05.477428Z,fusuma-platform-desktop,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma on Linux, macOS and Windows: a window with mouse, touch and keyboard, drawn by sumie"
+2026-12-19T01:11:18.373079Z,jsonl-live-reader,0.10.2,0,0,,"Type-safe reading of JSONL files for Rust applications, from one-shot parses to paging, seeking, and appending in files of many thousands of lines, with live updates as files change. A watched file's…"
+2026-12-19T01:12:29.909445Z,reforge-dh-installemacsen,0.1.0,0,0,,"Preview Debian dh_installemacsen file destinations, executable status and registration snippets for Emacs add-on packages."
+2026-12-19T01:13:33.448722Z,webai-provider,3.2.0,0,0,https://github.com/TahsinCr/webai-provider,Idiomatic Rust SDK and raw C99 FFI bindings backed by libwebaiprovider
+2026-12-19T01:14:06.675925Z,pulse-project-ui,1.1.0,0,0,https://github.com/ignition-is-go/pulse-platform,Project selection and workspace switching for Leptos
+2026-12-19T01:14:07.922681Z,nsh-icons-matita,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Matita Icons for NSH: publisher SVG documents and static poses
+2026-12-19T01:14:12.210597Z,pulse-tags-ui,1.1.0,0,0,https://github.com/ignition-is-go/pulse-platform,Shared Leptos tag autocomplete and removable tag chips for Pulse
+2026-12-19T01:15:18.921089Z,webai-provider-browser-auth,3.2.0,0,0,https://github.com/TahsinCr/webai-provider,Optional desktop browser profile and cookie extraction add-on for webai-provider
+2026-12-19T01:15:21.543634Z,jsonl-live-index,0.10.2,0,0,,"A live, type-safe index of the records in a project's JSONL files, for Rust applications. Any record can be found by its id across a set of directories, and it stays current as its file changes. Memo…"
