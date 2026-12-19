@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T22:19:27.984038Z,arcforge-lzma-rust2,0.26.0+arcforge,0,0,https://github.com/hasenbanck/lzma-rust2/,"ArcForge's build of lzma-rust2: LZMA, LZMA2, LZIP and XZ compression ported from XZ for Java"
+2026-12-19T22:19:45.723135Z,arcforge-sevenz-rust2,0.27.0+arcforge,0,0,https://github.com/hasenbanck/sevenz-rust,ArcForge's build of sevenz-rust2: a 7z decompressor and compressor in pure Rust
+2026-12-19T22:19:57.227507Z,child-tree-macos,0.2.0,0,0,https://github.com/fujimogn/child-tree,Read-only macOS process observations with safe wrappers
+2026-12-19T22:19:59.247857Z,child-tree-windows,0.2.0,0,0,https://github.com/fujimogn/child-tree,Windows Job Object wrapper that holds a child process and its descendants
+2026-12-19T22:20:08.048993Z,arcforge-zip,9.8.2+arcforge,0,0,https://github.com/zip-rs/zip2,ArcForge's build of zip (zip-rs/zip2): read and write ZIP files
+2026-12-19T22:20:09.490056Z,child-tree,0.2.0,0,0,https://github.com/fujimogn/child-tree,"Own a child process and its descendants with one API on Windows, Linux and macOS"
+2026-12-19T22:20:15.453133Z,bald-macho-patch-pages,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T22:20:16.591223Z,mono-watch,0.2.0,0,0,https://github.com/fujimogn/mono-watch,Report monomorphization copies in a built Rust executable
+2026-12-19T22:22:55.747194Z,reforge-dpkg-changes-description,0.1.0,0,0,,"Render the Debian .changes Description field with dpkg-genchanges sorting, padding and UTF-8 truncation."
+2026-12-19T22:24:07.969088Z,nsh-icons-withicons-coquette,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Coquette for NSH: publisher SVG documents and static poses
+2026-12-19T22:24:10.870163Z,jdix-compat,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for jdix's upstream compatibility checks. Not usable yet.
+2026-12-19T22:24:36.400725Z,arcforge-platform-fs,0.1.0,0,0,https://github.com/stokaro/arcforge,Handle-relative native filesystem operations and the credential store for ArcForge
+2026-12-19T22:26:50.082358Z,arcforge-quantum,0.1.0,0,0,https://github.com/stokaro/arcforge,A decoder of the Quantum compressed data in Microsoft cabinets
+2026-12-19T22:28:01.162291Z,verin-numeric,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: exact numeric literals, correctly rounded values, and guaranteed enclosures. No stability promise; depend on the verin crate instead."
+2026-12-19T22:30:05.71871Z,bald-iplt-table,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T22:32:04.851059Z,litemcp-hyperliquid,0.1.2,0,0,https://github.com/DeamonDev888/hyperliquid-mcp,"Serveur MCP Rust complet pour Hyperliquid (LiteMCP + MCP Control) : gestion wallet/Agent Wallet, Perps, Spot, TWAP, Scale, Compte Unifié, Vaults, Staking, Sous-comptes et Transferts."
+2026-12-19T22:34:08.081839Z,nsh-icons-withicons-dock,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Dock for NSH: publisher SVG documents and static poses
+2026-12-19T22:34:14.126958Z,jdix-cli,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for the jdix command line (published as jdix). Not usable yet.
+2026-12-19T22:34:59.358431Z,nautilus-gridnews,0.0.0,0,0,https://github.com/nautechsystems/nautilus_trader,Official NautilusTrader GridNews adapter crate bootstrap
+2026-12-19T22:36:08.328838Z,reforge-dpkg-elf-format,0.1.0,0,0,,Compute the ELF format tag Debian dpkg-shlibdeps uses to compare library candidates.
+2026-12-19T22:36:44.292838Z,arcforge-sfx,0.1.0,0,0,https://github.com/stokaro/arcforge,The program at the start of a self-extracting 7z archive that ArcForge creates for Windows
+2026-12-19T22:38:04.375505Z,verin-hints,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: suggestions for other systems' spellings. No stability promise; depend on the verin crate instead.
+2026-12-19T22:40:03.444121Z,bald-riscv-pcrel-pairs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T22:44:08.426536Z,nsh-icons-withicons-glass,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Glass for NSH: publisher SVG documents and static poses
+2026-12-19T22:45:40.905215Z,xui-toolkit,0.1.0,0,0,https://github.com/xoviat/xui,Cross-platform UI toolkit
+2026-12-19T22:45:53.223516Z,procession,0.1.0,0,0,https://github.com/signalsandsorcery/procession-timeline-engine,Compiles a timeline and a transport into exactly-timed events for an audio engine.
+2026-12-19T22:46:24.984731Z,leyline-audio-graph,0.2.0,0,0,https://github.com/signalsandsorcery/leyline-audio-graph,"The mechanism of a realtime audio graph: compile, delay-compensate, keep state, and hand plans to the audio thread without locks."
+2026-12-19T22:46:35.609307Z,scriptorium-codec,0.1.0,0,0,https://github.com/signalsandsorcery/scriptorium-audio-media,"Reads WAV, RF64 and AIFF and writes WAV, on plain bytes and f32 samples, with no dependencies and no unsafe code"
+2026-12-19T22:46:58.904977Z,arcforge-core,0.1.0,0,0,https://github.com/stokaro/arcforge,"The archive engine of ArcForge: list, test, extract, create and edit ZIP, 7z, RAR, TAR and other archives"
+2026-12-19T22:47:17.517008Z,reforge-dpkg-objdump-symbol,0.1.0,0,0,,Interpret saved objdump dynamic symbol rows using Debian dpkg-shlibdeps rules.
+2026-12-19T22:47:24.565483Z,human_clothes,0.6.0,0,0,https://github.com/jCzachor6/bevy-human,MakeClothes fitting and clothing generators for generated humans: pins clothing to the hm08 reference body and writes pack-ready bindings. No Bevy.
+2026-12-19T22:49:04.543496Z,verin-parsing,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: parsing math text into expressions. No stability promise; depend on the verin crate instead.
+2026-12-19T22:50:00.27223Z,bald-output-section-links,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T22:54:08.177742Z,nsh-icons-withicons-gothic,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Gothic for NSH: publisher SVG documents and static poses
+2026-12-19T22:55:06.855106Z,delta-t,0.1.0,0,0,https://github.com/neilg63/delta-t,"Delta T (TT − UT) from observed tables and historical models, with a Terrestrial Time Julian Day type"
+2026-12-19T22:55:40.093984Z,keygrind,0.1.0,0,0,,Ed25519 keypair generator with Base58 pattern matching for Apple Silicon
+2026-12-19T22:56:04.339133Z,laravel-rust-yaml-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-yaml,"Rust port of symfony/yaml: framework-free YAML parser, dumper, linter, and schema resolver with bounded alias expansion. Community package, not affiliated with Laravel."
+2026-12-19T22:56:07.871951Z,laravel-rust-yaml,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-yaml,"Rust port of symfony/yaml: YAML parser, dumper, and linter with bounded alias expansion and nesting limits. Community package, not affiliated with Laravel."
+2026-12-19T22:56:52.082488Z,arcforge-cli,0.1.0,0,0,https://github.com/stokaro/arcforge,"afc, the ArcForge command line: create, list, test, extract, convert and edit archives"
+2026-12-19T22:59:09.283901Z,verin-storage,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: the disk cache and save files. No stability promise; depend on the verin crate instead.
+2026-12-19T22:59:16.064279Z,reforge-dpkg-ldso-conf,0.1.0,0,0,,Reproduce Debian dpkg-shlibdeps library paths from supplied ld.so.conf files and include matches.
+2026-12-19T23:00:38.535553Z,rustnx-data-macros,0.12.0,0,0,https://github.com/nxigma/rustnx,"Derive macros for rustnx-data entities, contexts, and projections"
+2026-12-19T23:02:26.495213Z,kento,0.5.0,0,0,https://github.com/tcrossland/kento,"A tracer that turns a scanned artwork into flat vector shapes, byte-identical on every machine."
+2026-12-19T23:04:07.664508Z,nsh-icons-withicons-halloween,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Halloween for NSH: publisher SVG documents and static poses
+2026-12-19T23:05:34.811956Z,issuer-node,1.1.0,0,0,,Node service for issuing numeric key attestations
+2026-12-19T23:05:36.557041Z,numkeys-node,1.1.0,0,0,,Node runtime for numeric key services
+2026-12-19T23:05:43.96362Z,numkeys-cli,1.1.0,0,0,,Command-line interface for numeric key utilities
+2026-12-19T23:09:16.48692Z,verin-printing,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: printing as text, code, LaTeX, and two-dimensional layout. No stability promise; depend on the verin crate instead."
+2026-12-19T23:11:08.513629Z,n8n-rust-runtime,0.1.0,0,0,https://github.com/mikcsabee/n8n-rust,Runtime for Rust workflows generated by n8n-rust
+2026-12-19T23:12:03.438474Z,reforge-dpkg-symbols-lookup,0.1.0,0,0,,Select the Debian symbols file for a SONAME using dpkg-shlibdeps search order and a supplied file snapshot.
+2026-12-19T23:14:08.03905Z,nsh-icons-withicons-kawaii,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Kawaii for NSH: publisher SVG documents and static poses
+2026-12-19T23:14:51.608188Z,m2k,0.0.0,0,0,https://github.com/shenghaiyang/m2k,Generate Buck2 build files from Maven dependencies.
+2026-12-19T23:15:14.679479Z,dengjen-phonemizer,5.1.0,0,0,https://github.com/ZirekHQ/dengjen,Routes each language to the text-to-phoneme engine that reads it (eSpeak NG or eDeng) for the dengjen-tts speech synthesis engine
+2026-12-19T23:18:25.424643Z,bald-pe-comdat-select,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T23:19:25.405394Z,verin-simplification,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: the simplify framework. No stability promise; depend on the verin crate instead.
+2026-12-19T23:19:30.778131Z,all-strip-core,0.1.0,0,0,https://github.com/Fee0/all-strip,"Remove metadata from ELF, PE, Mach-O and WebAssembly binaries without changing how they run"
+2026-12-19T23:19:33.125557Z,astrip,0.1.0,0,0,https://github.com/Fee0/all-strip,"Strip build paths, user names, timestamps and other metadata from ELF, PE, Mach-O and WebAssembly binaries without changing how they run"
+2026-12-19T23:21:14.603583Z,clap-settings-derive,0.1.0,0,0,https://github.com/misty-forge/rusty-crates,Derive clap argument defaults and settings updates from a configuration struct
