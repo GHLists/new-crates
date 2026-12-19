@@ -8,92 +8,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 23:18 UTC
+## Latest list — 2026-12-19 00:19 UTC
 
-New crates published between 2026-12-18 22:21 UTC and 2026-12-18 23:18 UTC.
+New crates published between 2026-12-18 23:18 UTC and 2026-12-19 00:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-18T23-18-49-002825Z.csv)
+[Full CSV](data/new-crates-2026-12-19T00-19-54-037571Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-18 22:21:37 | [ace-bacnet-mcp](https://crates.io/crates/ace-bacnet-mcp) | 0.19.3 | 0 | A Model Context Protocol server for BACnet sites, over the bacnet-ops client, r… |
-| 2026-12-18 22:21:44 | [puu-install](https://crates.io/crates/puu-install) | 1.3.3 | 0 | Standalone installer for bootc-based operating systems |
-| 2026-12-18 22:24:08 | [nsh-icons-iwwa](https://crates.io/crates/nsh-icons-iwwa) | 0.1.0 | 0 | IWWA Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 22:25:15 | [reforge-dh-substvars](https://crates.io/crates/reforge-dh-substvars) | 0.1.0 | 0 | Preview Debian debhelper substvars dependency additions, removals and line dele… |
-| 2026-12-18 22:26:37 | [tacit-link](https://crates.io/crates/tacit-link) | 0.1.0 | 0 | Authenticated, encrypted link layer (hybrid Noise sessions, ARQ byte stream) fo… |
-| 2026-12-18 22:26:37 | [hc-inbox-proto](https://crates.io/crates/hc-inbox-proto) | 0.1.0 | 0 | Message model, API types and client for hc-inbox |
-| 2026-12-18 22:26:41 | [hc-bot](https://crates.io/crates/hc-bot) | 0.1.0 | 0 | Creates hc-inbox bots and sends them messages, starting them in herdr-core |
-| 2026-12-18 22:26:42 | [hc-inbox-cli](https://crates.io/crates/hc-inbox-cli) | 0.1.0 | 0 | Command-line client of hc-inbox, for people and agents |
-| 2026-12-18 22:26:43 | [hc-inbox-server](https://crates.io/crates/hc-inbox-server) | 0.1.0 | 0 | The hc-inbox daemon: owns the message database and serves the API |
-| 2026-12-18 22:26:44 | [hc-inbox-tui](https://crates.io/crates/hc-inbox-tui) | 0.1.0 | 0 | Terminal inbox of hc-inbox: works through pending messages |
-| 2026-12-18 22:28:06 | [tacit-transport-ble](https://crates.io/crates/tacit-transport-ble) | 0.1.0 | 0 | EXPERIMENTAL: Bluetooth Low Energy sync transport for Tacit (GATT, both roles,… |
-| 2026-12-18 22:28:24 | [ironrdp-directstream-tokio](https://crates.io/crates/ironrdp-directstream-tokio) | 0.1.0 | 0 | Tokio DirectStream transport: calling service signalling, ICE, DTLS with certif… |
-| 2026-12-18 22:30:11 | [nonfic](https://crates.io/crates/nonfic) | 0.1.1 | 0 | Downsample synchronized time series for charts while preserving the relationshi… |
-| 2026-12-18 22:30:48 | [bayleaf-lsp](https://crates.io/crates/bayleaf-lsp) | 0.1.0 | 0 | Pure-Rust zero-dependency LSP language server and gutter verification status pr… |
-| 2026-12-18 22:31:11 | [galene-config](https://crates.io/crates/galene-config) | 0.1.0 | 0 | Galène's configuration in Rust: passwords, group descriptions, the global confi… |
-| 2026-12-18 22:31:11 | [galene-ice](https://crates.io/crates/galene-ice) | 0.1.0 | 0 | ICE configuration and a built-in TURN server, a Rust port of Galène's ice and t… |
-| 2026-12-18 22:31:12 | [galene-rtputil](https://crates.io/crates/galene-rtputil) | 0.1.0 | 0 | RTP helpers ported from Galène: codecs, packet map and cache, rate and jitter e… |
-| 2026-12-18 22:31:12 | [galene-diskwriter](https://crates.io/crates/galene-diskwriter) | 0.1.0 | 0 | Recording of published RTP streams to WebM files, a Rust port of Galène's diskw… |
-| 2026-12-18 22:31:13 | [galenectl](https://crates.io/crates/galenectl) | 0.1.0 | 0 | Administer a Galène server through its HTTP API, a Rust port of Galène's galene… |
-| 2026-12-18 22:31:16 | [telemetry-format](https://crates.io/crates/telemetry-format) | 1.4.0 | 0 | Time-aligned telemetry JSONL (MTJ/MTX) with zstd compression |
-| 2026-12-18 22:31:18 | [telemetry-passes](https://crates.io/crates/telemetry-passes) | 1.4.0 | 0 | Named, versioned, lossless processing passes over telemetry sources |
-| 2026-12-18 22:32:02 | [ace-bacnet-cli](https://crates.io/crates/ace-bacnet-cli) | 0.19.3 | 0 | BACnet command-line tool for device discovery, reading, and writing |
-| 2026-12-18 22:32:16 | [podsu](https://crates.io/crates/podsu) | 0.0.1 | 0 | Podsu: deployment tool for applications and data stacks. Under development. |
-| 2026-12-18 22:33:25 | [podsu-cli](https://crates.io/crates/podsu-cli) | 0.0.1 | 0 | Command-line interface for Podsu, a deployment tool for applications and data s… |
-| 2026-12-18 22:34:08 | [nsh-icons-ix](https://crates.io/crates/nsh-icons-ix) | 0.1.0 | 0 | Siemens IX Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 22:36:20 | [motorsport-telemetry](https://crates.io/crates/motorsport-telemetry) | 1.4.0 | 0 | Unified Rust interface for motorsport telemetry formats, sessions, laps, video,… |
-| 2026-12-18 22:37:01 | [reforge-dh-installmodules](https://crates.io/crates/reforge-dh-installmodules) | 0.1.0 | 0 | Preview kernel versions and unresolved module paths selected by Debian dh_insta… |
-| 2026-12-18 22:38:45 | [sap-btp-env](https://crates.io/crates/sap-btp-env) | 0.1.0 | 0 | SAP BTP service binding and environment resolver (VCAP_SERVICES, VCAP_APPLICATI… |
-| 2026-12-18 22:39:08 | [sap-btp-oauth](https://crates.io/crates/sap-btp-oauth) | 0.1.0 | 0 | Shared SAP BTP OAuth2 token client with X.509 mTLS, client-secret, JWT-bearer e… |
-| 2026-12-18 22:39:31 | [sap-btp-credstore](https://crates.io/crates/sap-btp-credstore) | 0.1.0 | 0 | SAP BTP Credential Store client with Basic/mTLS auth, pure-Rust RSA-OAEP-256 +… |
-| 2026-12-18 22:39:55 | [sap-btp-xssec](https://crates.io/crates/sap-btp-xssec) | 0.1.0 | 0 | SAP BTP JWT authentication and authorization for XSUAA, IAS (SAP Cloud Identity… |
-| 2026-12-18 22:40:19 | [sap-btp-destination](https://crates.io/crates/sap-btp-destination) | 0.1.0 | 0 | SAP BTP Destination Service client with MTA env fallback, OAuth2 token exchange… |
-| 2026-12-18 22:40:49 | [bayleaf-driver](https://crates.io/crates/bayleaf-driver) | 0.1.0 | 0 | Command execution driver orchestrating bayleaf crates. |
-| 2026-12-18 22:41:02 | [switchyard-observability](https://crates.io/crates/switchyard-observability) | 0.5.0 | 0 | Shared routing and model-call observations for Switchyard |
-| 2026-12-18 22:41:36 | [apple-lzbitmap](https://crates.io/crates/apple-lzbitmap) | 0.1.0 | 0 | Strict, dependency-free decoder for Apple's LZBITMAP compression |
-| 2026-12-18 22:43:35 | [hello_rust_my_crate](https://crates.io/crates/hello_rust_my_crate) | 0.1.1 | 0 | A fun game where you guess what number the computer has chosen. |
-| 2026-12-18 22:44:08 | [nsh-icons-jam](https://crates.io/crates/nsh-icons-jam) | 0.1.0 | 0 | Jam Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 22:44:33 | [hasard-bl61x-rtos-ffi](https://crates.io/crates/hasard-bl61x-rtos-ffi) | 0.1.0 | 0 | FreeRTOS/SDK C-FFI bring-up primitives for BL61x (WIP, Bouffalo SDK bridge). |
-| 2026-12-18 22:46:40 | [tacit-transport-quic](https://crates.io/crates/tacit-transport-quic) | 0.1.0 | 0 | Mutually authenticated LAN/WAN QUIC transport for Tacit (TLS 1.3 with X25519MLK… |
-| 2026-12-18 22:46:55 | [tacit-transport-relay](https://crates.io/crates/tacit-transport-relay) | 0.1.0 | 0 | Relay protocol client and server for Tacit: admission gate, routing and end-to-… |
-| 2026-12-18 22:47:03 | [sipa-plugin-sdk](https://crates.io/crates/sipa-plugin-sdk) | 0.0.1 | 0 | Plugin contracts and IPC support for the Sipa desktop client |
-| 2026-12-18 22:47:17 | [bald-llvm-string-set](https://crates.io/crates/bald-llvm-string-set) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 22:47:21 | [bald-macho-incr-ranges](https://crates.io/crates/bald-macho-incr-ranges) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 22:47:24 | [bald-wasm-got-module](https://crates.io/crates/bald-wasm-got-module) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 22:47:27 | [bald-wasm-load-symbols](https://crates.io/crates/bald-wasm-load-symbols) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 22:47:30 | [bald-macho-sans-debug](https://crates.io/crates/bald-macho-sans-debug) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 22:48:40 | [astro-calc-api](https://crates.io/crates/astro-calc-api) | 0.1.0 | 0 | REST API for astronomical and astrological calculations, built on astro-calc-co… |
-| 2026-12-18 22:49:58 | [bald-pe-msvc-ltcg](https://crates.io/crates/bald-pe-msvc-ltcg) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 22:50:31 | [reforge-dh-installtmpfiles](https://crates.io/crates/reforge-dh-installtmpfiles) | 0.1.0 | 0 | Preview Debian dh_installtmpfiles postinst and postrm substitutions for staged… |
-| 2026-12-18 22:50:43 | [bayleaf-cli](https://crates.io/crates/bayleaf-cli) | 0.1.0 | 0 | CLI entrypoint for bayleaf (with drop-in dafny argv[0] dispatch). |
-| 2026-12-18 22:50:56 | [adpcm](https://crates.io/crates/adpcm) | 0.1.2 | 0 | ADPCM audio encoder and decoder |
-| 2026-12-18 22:54:09 | [nsh-icons-k8s](https://crates.io/crates/nsh-icons-k8s) | 0.1.0 | 0 | Kubernetes Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 22:54:36 | [galene](https://crates.io/crates/galene) | 0.1.0 | 0 | The Galène videoconference server in Rust, as a library and a server binary |
-| 2026-12-18 22:55:24 | [zlib-historic](https://crates.io/crates/zlib-historic) | 0.1.0 | 0 | Version-specific legacy byte-exact zlib: deflate streams that match chosen hist… |
-| 2026-12-18 22:57:30 | [tacit-transport-sms](https://crates.io/crates/tacit-transport-sms) | 0.1.0 | 0 | EXPERIMENTAL: SMS last-resort sync transport for Tacit (segmented data/text SMS… |
-| 2026-12-18 22:59:28 | [ergodis-certificate-codec](https://crates.io/crates/ergodis-certificate-codec) | 0.3.0 | 0 | Canonical dense certificate framing for the Ergodis exact solver |
-| 2026-12-18 22:59:29 | [ergodis-contract](https://crates.io/crates/ergodis-contract) | 0.3.0 | 0 | Wire format, admission and certificate types shared by Ergodis producers and ch… |
-| 2026-12-18 22:59:58 | [bald-c2-inputs](https://crates.io/crates/bald-c2-inputs) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 23:01:00 | [reforge-dh-icons](https://crates.io/crates/reforge-dh-icons) | 0.1.0 | 0 | Preview the Debian dh_icons cache update directory list for postinst and postrm… |
-| 2026-12-18 23:01:45 | [ergodis-modular](https://crates.io/crates/ergodis-modular) | 0.3.0 | 0 | Exact arithmetic modulo word-size primes |
-| 2026-12-18 23:01:46 | [ergodis-report](https://crates.io/crates/ergodis-report) | 0.3.0 | 0 | Error reports that name the place, the value found and a way forward, as data a… |
-| 2026-12-18 23:01:46 | [ergodis-residual-hitting](https://crates.io/crates/ergodis-residual-hitting) | 0.3.0 | 0 | Exact bounded residual hitting set with streamed refutations |
-| 2026-12-18 23:04:08 | [nsh-icons-keyline-icons](https://crates.io/crates/nsh-icons-keyline-icons) | 0.1.0 | 0 | Keyline Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-18 23:04:16 | [sheepdog](https://crates.io/crates/sheepdog) | 0.1.0 | 0 | Release Tangled projects from conventional commits and tag released versions. |
-| 2026-12-18 23:08:40 | [sap-btp-connectivity](https://crates.io/crates/sap-btp-connectivity) | 0.1.0 | 0 | SAP BTP Connectivity Service client for Cloud Connector on-premise HTTP proxy a… |
-| 2026-12-18 23:09:03 | [sap-btp-observability](https://crates.io/crates/sap-btp-observability) | 0.1.0 | 0 | SAP BTP Cloud Logging structured JSON stdout initialization, Axum/Tower correla… |
-| 2026-12-18 23:09:26 | [sap-btp-services](https://crates.io/crates/sap-btp-services) | 0.1.0 | 0 | Typed async clients for SAP BTP platform services: Audit Log v2 and Malware Sca… |
-| 2026-12-18 23:09:58 | [bald-c2-symbols](https://crates.io/crates/bald-c2-symbols) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-18 23:10:36 | [tacit-sync](https://crates.io/crates/tacit-sync) | 0.1.0 | 0 | Sync scheduler for Tacit: push/pull, dependency waits, delta sync, anti-entropy… |
-| 2026-12-18 23:12:47 | [reforge-dh-installwm](https://crates.io/crates/reforge-dh-installwm) | 0.1.0 | 0 | Preview Debian dh_installwm registration, manpage selection and missing-page di… |
-| 2026-12-18 23:14:08 | [nsh-icons-la](https://crates.io/crates/nsh-icons-la) | 0.1.0 | 0 | Line Awesome for NSH: publisher SVG documents and static poses |
-| 2026-12-18 23:14:34 | [ergodis-sat](https://crates.io/crates/ergodis-sat) | 0.3.0 | 0 | Bounded CNF parsing, storage and SAT vocabulary |
-| 2026-12-18 23:16:13 | [trezor-app-tool](https://crates.io/crates/trezor-app-tool) | 0.9.0 | 0 | Build and test tool for Trezor external apps |
-| 2026-12-18 23:16:30 | [servo-agent-plugin-skills](https://crates.io/crates/servo-agent-plugin-skills) | 0.7.0 | 0 | Servo agent harness agent-skills built-in plugin |
-| 2026-12-18 23:16:52 | [servo-agent-plugin-mcp](https://crates.io/crates/servo-agent-plugin-mcp) | 0.7.0 | 0 | MCP client plugin: one mcp-<server> command per configured MCP server |
-| 2026-12-18 23:17:32 | [tacit-session](https://crates.io/crates/tacit-session) | 0.1.0 | 0 | Engine-to-transport wiring and the networked SyncNode runtime for Tacit (QUIC,… |
-| 2026-12-18 23:17:44 | [trezor-app-build](https://crates.io/crates/trezor-app-build) | 0.9.0 | 0 | Build-script helpers for Trezor external apps |
-| 2026-12-18 23:18:40 | [trezor-app-sdk](https://crates.io/crates/trezor-app-sdk) | 0.9.0 | 0 | no_std SDK for developing Trezor extapps in Rust |
+| 2026-12-18 23:19:12 | [tsubo](https://crates.io/crates/tsubo) | 0.3.0 | 0 | Integer, no_std, allocation-free box layout: flex rows and columns, wrapping, g… |
+| 2026-12-18 23:19:18 | [fusuma-atlas](https://crates.io/crates/fusuma-atlas) | 0.3.0 | 0 | Glyph atlas types for Fusuma: a font or an icon set rasterised at build time to… |
+| 2026-12-18 23:19:29 | [fusuma-fonts](https://crates.io/crates/fusuma-fonts) | 0.3.0 | 0 | The font families Fusuma can bundle and their presets, Latin subsets under the… |
+| 2026-12-18 23:19:32 | [fusuma-icons](https://crates.io/crates/fusuma-icons) | 0.3.0 | 0 | Lucide icons as a typed enum, with icon fonts, SVG and optional vector shapes f… |
+| 2026-12-18 23:19:35 | [fusuma-avatars](https://crates.io/crates/fusuma-avatars) | 0.3.0 | 0 | Deterministic avatars from any seed: pixel robots, creatures, identicons, circu… |
+| 2026-12-18 23:19:58 | [bald-c2-toolset](https://crates.io/crates/bald-c2-toolset) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-18 23:20:21 | [sap-hdbhelper-pool](https://crates.io/crates/sap-hdbhelper-pool) | 0.1.0 | 0 | Pure-async deadpool connection pool for SAP HANA Cloud wrapping sap-hdbhelper-r… |
+| 2026-12-18 23:22:11 | [addrbench](https://crates.io/crates/addrbench) | 0.1.0 | 0 | Benchmark geocoders on real addresses and compare recorded results offline |
+| 2026-12-18 23:23:33 | [ergodis-ufidl](https://crates.io/crates/ergodis-ufidl) | 0.3.0 | 0 | Proof-producing solver and checker for QF_UFLIA, with an SMT-LIB 2 front end |
+| 2026-12-18 23:24:09 | [nsh-icons-lineicons](https://crates.io/crates/nsh-icons-lineicons) | 0.1.0 | 0 | Lineicons for NSH: publisher SVG documents and static poses |
+| 2026-12-18 23:24:21 | [reforge-dh-installxfonts](https://crates.io/crates/reforge-dh-installxfonts) | 0.1.0 | 0 | Preview Debian dh_installxfonts maintainer script commands and the xfonts-utils… |
+| 2026-12-18 23:25:45 | [terrain-core](https://crates.io/crates/terrain-core) | 0.1.1 | 0 | Deterministic terrain generation shared by the tuner and the Minecraft mod |
+| 2026-12-18 23:26:21 | [mc-export](https://crates.io/crates/mc-export) | 0.1.0 | 0 | Writes terrain-core areas into a playable Minecraft Java save |
+| 2026-12-18 23:26:42 | [petard-common](https://crates.io/crates/petard-common) | 0.1.0 | 0 | Code shared by petard-control, petard-host and petard-ui: signed human-only req… |
+| 2026-12-18 23:26:45 | [petard-control](https://crates.io/crates/petard-control) | 0.1.0 | 0 | Petard control process: the sandbox's ptrace debugger, Semantic IR and review s… |
+| 2026-12-18 23:26:47 | [petard-host](https://crates.io/crates/petard-host) | 0.1.0 | 0 | Petard host: the agent's model tool loop, projects and toolchains, an MCP clien… |
+| 2026-12-18 23:26:48 | [petard-ui](https://crates.io/crates/petard-ui) | 0.1.0 | 0 | Petard desktop app (egui), the human UI over the surface API |
+| 2026-12-18 23:27:27 | [mc-native](https://crates.io/crates/mc-native) | 0.1.2 | 0 | The Minecraft mod's world generator: terrain-core's world of continents as chun… |
+| 2026-12-18 23:28:27 | [mockdog-core](https://crates.io/crates/mockdog-core) | 0.1.0 | 0 | Scenario engine and wire protocol codecs for mockdog, with no I/O. Builds for w… |
+| 2026-12-18 23:28:38 | [mockdog](https://crates.io/crates/mockdog) | 0.1.0 | 0 | Scripted mock LLM server (HTTP/SSE) |
+| 2026-12-18 23:29:05 | [subrender](https://crates.io/crates/subrender) | 0.1.0 | 0 | Pure-Rust subtitle parser, software font rasterizer, and deterministic integer… |
+| 2026-12-18 23:29:07 | [mpeg2-subpatch](https://crates.io/crates/mpeg2-subpatch) | 0.1.0 | 0 | Slice-level MPEG-2 residual rewriting and drift compensation for minimal-diff s… |
+| 2026-12-18 23:29:09 | [h264-subpatch](https://crates.io/crates/h264-subpatch) | 0.1.0 | 0 | Pure-Rust H.264/AVC Annex-B segment analyzer and streaming overlay rewriter for… |
+| 2026-12-18 23:29:58 | [bald-c2](https://crates.io/crates/bald-c2) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-18 23:31:24 | [sap-img-cdn](https://crates.io/crates/sap-img-cdn) | 0.1.0 | 0 | SSRF-hardened image optimization proxy (/img-cdn) with SIMD Lanczos3 resizing,… |
+| 2026-12-18 23:31:48 | [tacit-ffi](https://crates.io/crates/tacit-ffi) | 0.1.0 | 0 | UniFFI API for the Tacit local-first sync engine (Kotlin/Swift bindings): comma… |
+| 2026-12-18 23:32:46 | [passgate](https://crates.io/crates/passgate) | 0.1.3 | 0 | Reusable Rust authentication crate with Email+OTP, WebAuthn passkeys, Device Bo… |
+| 2026-12-18 23:34:09 | [nsh-icons-logos](https://crates.io/crates/nsh-icons-logos) | 0.1.0 | 0 | SVG Logos for NSH: publisher SVG documents and static poses |
+| 2026-12-18 23:35:24 | [rust-widgets-plots](https://crates.io/crates/rust-widgets-plots) | 4.6.1 | 0 | Optional plotting suite for rust_widgets — chart controls, 2D/3D plot families,… |
+| 2026-12-18 23:36:19 | [reforge-dh-installudev](https://crates.io/crates/reforge-dh-installudev) | 0.1.0 | 0 | Preview Debian dh_installudev rule destinations from a selected source file, pa… |
+| 2026-12-18 23:37:37 | [coldforge-bridge](https://crates.io/crates/coldforge-bridge) | 0.0.9 | 0 | npm islands for Coldforge: bundling and mounting React and Preact components. |
+| 2026-12-18 23:37:41 | [coldforge-markup](https://crates.io/crates/coldforge-markup) | 0.0.9 | 0 | The markup compiler behind Coldforge's view!, shared by the macro and `coldforg… |
+| 2026-12-18 23:39:58 | [bald-c2-driver](https://crates.io/crates/bald-c2-driver) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-18 23:40:06 | [gobbo](https://crates.io/crates/gobbo) | 3.2.0 | 0 | Gobbo 9D Voxel Datum and Gobbo STAMP: the Gobbo Voxel from latitude and longitu… |
+| 2026-12-18 23:40:54 | [tacit-relay](https://crates.io/crates/tacit-relay) | 0.1.0 | 0 | Standalone Tacit relay server: forwards end-to-end encrypted frames between a u… |
+| 2026-12-18 23:40:59 | [frus-tui](https://crates.io/crates/frus-tui) | 0.7.0 | 0 | frus — the terminal workbench that bare `frus` opens: devices, runs with their… |
+| 2026-12-18 23:40:59 | [frus-velato](https://crates.io/crates/frus-velato) | 0.7.0 | 0 | frus's copy of velato (Lottie animations parsed and drawn through a sink), with… |
+| 2026-12-18 23:42:22 | [sap-xs-router](https://crates.io/crates/sap-xs-router) | 0.1.0 | 0 | Pure-Rust SAP AppRouter (xs-app.json) fast-path router, ReDoS-safe redirect eng… |
+| 2026-12-18 23:43:59 | [blip-speedtest](https://crates.io/crates/blip-speedtest) | 0.7.3 | 0 | A fast internet speed test TUI + CLI for your terminal |
+| 2026-12-18 23:44:01 | [ergodis-verify](https://crates.io/crates/ergodis-verify) | 0.3.0 | 0 | Independent, solver-free certificate checker for Ergodis answers |
+| 2026-12-18 23:44:07 | [nsh-icons-ls](https://crates.io/crates/nsh-icons-ls) | 0.1.0 | 0 | Ligature Symbols for NSH: publisher SVG documents and static poses |
+| 2026-12-18 23:47:05 | [bayesian-transfer-kernels](https://crates.io/crates/bayesian-transfer-kernels) | 0.2.0 | 0 | Exact Bayesian updating, cross-family transfer and predictive evaluation in pur… |
+| 2026-12-18 23:48:38 | [reforge-dh-bugfiles](https://crates.io/crates/reforge-dh-bugfiles) | 0.1.0 | 0 | Preview Debian dh_bugfiles script relocation, reportbug file selection and perm… |
+| 2026-12-18 23:49:59 | [bald-pe-msvc-inputs](https://crates.io/crates/bald-pe-msvc-inputs) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-18 23:53:23 | [sap-cap-edge](https://crates.io/crates/sap-cap-edge) | 0.1.0 | 0 | Generic SAP CAP data-plane edge accelerator: zero-gunzip HANA BLOB fast-path wi… |
+| 2026-12-18 23:54:08 | [nsh-icons-lsicon](https://crates.io/crates/nsh-icons-lsicon) | 0.1.0 | 0 | Lsicon for NSH: publisher SVG documents and static poses |
+| 2026-12-18 23:57:10 | [riksu](https://crates.io/crates/riksu) | 0.1.5 | 0 | Statically-checked, security-first compiler and CLI for autonomous AI agents |
+| 2026-12-18 23:59:58 | [bald-patch-ledger](https://crates.io/crates/bald-patch-ledger) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 00:00:19 | [reforge-dh-installlogcheck](https://crates.io/crates/reforge-dh-installlogcheck) | 0.1.0 | 0 | Preview the six Debian dh_installlogcheck rule destinations and check for filen… |
+| 2026-12-19 00:00:51 | [canon-rs](https://crates.io/crates/canon-rs) | 0.1.0 | 0 | Canonicalization and equivalence for XML, JSON, and YAML — the Rust port of the… |
+| 2026-12-19 00:04:08 | [nsh-icons-lucide-extended](https://crates.io/crates/nsh-icons-lucide-extended) | 0.1.0 | 0 | Lucide Extended for NSH: publisher SVG documents and static poses |
+| 2026-12-19 00:04:18 | [sap-cap-guardrails](https://crates.io/crates/sap-cap-guardrails) | 0.1.0 | 0 | Enterprise security guardrails for SAP CAP, BTP, and AI runtimes: linear-time m… |
+| 2026-12-19 00:06:00 | [dyn-properties-derive](https://crates.io/crates/dyn-properties-derive) | 0.1.0 | 0 | Internal derive macro for dyn-properties. Use dyn-properties directly. |
+| 2026-12-19 00:06:02 | [dyn-properties](https://crates.io/crates/dyn-properties) | 0.1.0 | 0 | Reads a config file — TOML, JSON, or your own Format — into a validated, hot-re… |
+| 2026-12-19 00:09:57 | [bald-wasm-ir-positions](https://crates.io/crates/bald-wasm-ir-positions) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 00:11:43 | [goodhart-gate](https://crates.io/crates/goodhart-gate) | 0.5.1 | 0 | A gate between an optimizing agent and its held-out evaluations: an MCP server… |
+| 2026-12-19 00:12:25 | [reforge-dh-installcatalogs](https://crates.io/crates/reforge-dh-installcatalogs) | 0.1.0 | 0 | Preview Debian dh_installcatalogs supercatalog bytes, sgml-base dependency chan… |
+| 2026-12-19 00:13:31 | [onevcs-usage](https://crates.io/crates/onevcs-usage) | 0.1.0 | 0 | The record every tool writes for a GitHub request it makes, and the local store… |
+| 2026-12-19 00:14:08 | [nsh-icons-lucide-lab](https://crates.io/crates/nsh-icons-lucide-lab) | 0.1.0 | 0 | Lucide Lab for NSH: publisher SVG documents and static poses |
+| 2026-12-19 00:14:37 | [fusuma-text](https://crates.io/crates/fusuma-text) | 0.3.0 | 0 | Fusuma text: Parley layout and measuring over the bundled fonts, with a cache,… |
+| 2026-12-19 00:14:41 | [sumie](https://crates.io/crates/sumie) | 0.3.0 | 0 | Fusuma's 2D renderer: an integer CPU engine for RGB565 and RGBA8 from a microco… |
+| 2026-12-19 00:14:43 | [fusuma-vector](https://crates.io/crates/fusuma-vector) | 0.3.0 | 0 | Vector pictures for Fusuma: a subset of SVG and of Lottie animations, parsed an… |
+| 2026-12-19 00:14:48 | [fusuma-platform](https://crates.io/crates/fusuma-platform) | 0.3.0 | 0 | Fusuma's choice of pixels: which format sumie draws into on a machine, from its… |
+| 2026-12-19 00:14:50 | [fusuma-cells](https://crates.io/crates/fusuma-cells) | 0.3.0 | 0 | Fusuma's text-cell output: a cell grid, a diff of two frames into changed runs,… |
+| 2026-12-19 00:18:09 | [melcloud](https://crates.io/crates/melcloud) | 0.1.0 | 0 | Async Mitsubishi Electric MELCloud client and CLI for heat pumps and energy rec… |
 
 ## Data source
 

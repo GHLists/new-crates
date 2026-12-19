@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-18T23:19:12.49509Z,tsubo,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Integer, no_std, allocation-free box layout: flex rows and columns, wrapping, grids, pins and anchors, incremental, checked against Taffy"
+2026-12-18T23:19:18.024869Z,fusuma-atlas,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Glyph atlas types for Fusuma: a font or an icon set rasterised at build time to 4-bit coverage, for renderers without a vector rasteriser (no_std, no allocator)"
+2026-12-18T23:19:29.72303Z,fusuma-fonts,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"The font families Fusuma can bundle and their presets, Latin subsets under the SIL Open Font License, one cargo feature each, for every renderer and platform; glyph atlases for microcontrollers"
+2026-12-18T23:19:32.947206Z,fusuma-icons,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Lucide icons as a typed enum, with icon fonts, SVG and optional vector shapes for the icons an app uses"
+2026-12-18T23:19:35.578276Z,fusuma-avatars,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Deterministic avatars from any seed: pixel robots, creatures, identicons, circuit glyphs and orbits, configurable in style, palette, mood and family (no_std, no dependencies)"
+2026-12-18T23:19:58.091488Z,bald-c2-toolset,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T23:20:21.031834Z,sap-hdbhelper-pool,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,Pure-async deadpool connection pool for SAP HANA Cloud wrapping sap-hdbhelper-rs (async-only feature) with SAP BTP VCAP_SERVICES integration
+2026-12-18T23:22:11.245747Z,addrbench,0.1.0,0,0,https://github.com/andyfowler/addrbench,Benchmark geocoders on real addresses and compare recorded results offline
+2026-12-18T23:23:33.93752Z,ergodis-ufidl,0.3.0,0,0,https://github.com/tavisrudd/ergodis,"Proof-producing solver and checker for QF_UFLIA, with an SMT-LIB 2 front end"
+2026-12-18T23:24:09.020982Z,nsh-icons-lineicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lineicons for NSH: publisher SVG documents and static poses
+2026-12-18T23:24:21.488584Z,reforge-dh-installxfonts,0.1.0,0,0,,Preview Debian dh_installxfonts maintainer script commands and the xfonts-utils dependency from staged X11 font directories.
+2026-12-18T23:25:45.34108Z,terrain-core,0.1.1,0,0,https://github.com/sprezmods/sprezs-realistic-terrain-generator,Deterministic terrain generation shared by the tuner and the Minecraft mod
+2026-12-18T23:26:21.821348Z,mc-export,0.1.0,0,0,https://github.com/sprezmods/sprezs-realistic-terrain-generator,Writes terrain-core areas into a playable Minecraft Java save
+2026-12-18T23:26:42.542584Z,petard-common,0.1.0,0,0,https://github.com/guzino/petard,"Code shared by petard-control, petard-host and petard-ui: signed human-only requests, the sandbox command environment and op event text redaction"
+2026-12-18T23:26:45.164417Z,petard-control,0.1.0,0,0,https://github.com/guzino/petard,"Petard control process: the sandbox's ptrace debugger, Semantic IR and review store over MCP and HTTP"
+2026-12-18T23:26:47.016012Z,petard-host,0.1.0,0,0,https://github.com/guzino/petard,"Petard host: the agent's model tool loop, projects and toolchains, an MCP client of petard-control"
+2026-12-18T23:26:48.566905Z,petard-ui,0.1.0,0,0,https://github.com/guzino/petard,"Petard desktop app (egui), the human UI over the surface API"
+2026-12-18T23:27:27.481679Z,mc-native,0.1.2,0,0,https://github.com/sprezmods/sprezs-realistic-terrain-generator,"The Minecraft mod's world generator: terrain-core's world of continents as chunks, behind a C ABI the mod calls through Java's foreign function API"
+2026-12-18T23:28:27.788249Z,mockdog-core,0.1.0,0,0,https://github.com/katzoo/mockdog,"Scenario engine and wire protocol codecs for mockdog, with no I/O. Builds for wasm32."
+2026-12-18T23:28:38.854661Z,mockdog,0.1.0,0,0,https://github.com/katzoo/mockdog,Scripted mock LLM server (HTTP/SSE)
+2026-12-18T23:29:05.092151Z,subrender,0.1.0,0,0,https://github.com/JidouGhost-TL/subrender-rs,"Pure-Rust subtitle parser, software font rasterizer, and deterministic integer YUV420p compositor."
+2026-12-18T23:29:07.024357Z,mpeg2-subpatch,0.1.0,0,0,https://github.com/JidouGhost-TL/mpeg2-subpatch-rs,Slice-level MPEG-2 residual rewriting and drift compensation for minimal-diff subtitle and overlay patching
+2026-12-18T23:29:09.194444Z,h264-subpatch,0.1.0,0,0,https://github.com/JidouGhost-TL/h264-subpatch-rs,Pure-Rust H.264/AVC Annex-B segment analyzer and streaming overlay rewriter for minimal-diff video patching
+2026-12-18T23:29:58.138466Z,bald-c2,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T23:31:24.431136Z,sap-img-cdn,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"SSRF-hardened image optimization proxy (/img-cdn) with SIMD Lanczos3 resizing, WebP conversion, single-flight byte caching, and store-first fail-open origin fetching"
+2026-12-18T23:31:48.617205Z,tacit-ffi,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,"UniFFI API for the Tacit local-first sync engine (Kotlin/Swift bindings): command bus, event bridge, runtime supervisor"
+2026-12-18T23:32:46.283083Z,passgate,0.1.3,0,0,https://github.com/jgermade/passgate,"Reusable Rust authentication crate with Email+OTP, WebAuthn passkeys, Device Bound Session Credentials (DBSC), short-lived sessions, rotation, and passkey step-up."
+2026-12-18T23:34:09.753828Z,nsh-icons-logos,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,SVG Logos for NSH: publisher SVG documents and static poses
+2026-12-18T23:35:24.821131Z,rust-widgets-plots,4.6.1,0,0,https://github.com/mikewolfli/rust-widgets,"Optional plotting suite for rust_widgets — chart controls, 2D/3D plot families, interaction, polar, meters and multi-plot figures"
+2026-12-18T23:36:19.338896Z,reforge-dh-installudev,0.1.0,0,0,,"Preview Debian dh_installudev rule destinations from a selected source file, package, priority and name override."
+2026-12-18T23:37:37.176589Z,coldforge-bridge,0.0.9,0,0,https://github.com/konstantinos193/coldforge,npm islands for Coldforge: bundling and mounting React and Preact components.
+2026-12-18T23:37:41.338452Z,coldforge-markup,0.0.9,0,0,https://github.com/konstantinos193/coldforge,"The markup compiler behind Coldforge's view!, shared by the macro and `coldforge dev`'s hot reload."
+2026-12-18T23:39:58.174385Z,bald-c2-driver,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T23:40:06.187366Z,gobbo,3.2.0,0,0,https://github.com/gobbo-datum-labs/gobbo,"Gobbo 9D Voxel Datum and Gobbo STAMP: the Gobbo Voxel from latitude and longitude, stamp_id, the STAMP sentence and E-STAMP scoring"
+2026-12-18T23:40:54.392039Z,tacit-relay,0.1.0,0,0,https://github.com/Juwan-Hwang/Tacit,Standalone Tacit relay server: forwards end-to-end encrypted frames between a user's devices
+2026-12-18T23:40:59.278222Z,frus-tui,0.7.0,0,0,https://github.com/frus-rs/frus,"frus — the terminal workbench that bare `frus` opens: devices, runs with their log and hot reload, builds, the doctor"
+2026-12-18T23:40:59.76766Z,frus-velato,0.7.0,0,0,https://github.com/frus-rs/frus,"frus's copy of velato (Lottie animations parsed and drawn through a sink), with fill rules, mask modes and gradient opacity"
+2026-12-18T23:42:22.486725Z,sap-xs-router,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"Pure-Rust SAP AppRouter (xs-app.json) fast-path router, ReDoS-safe redirect engine, CSP splice middleware, static server, HTTP/WebSocket proxy, and Node @sap/approuter supervisor"
+2026-12-18T23:43:59.146501Z,blip-speedtest,0.7.3,0,0,https://github.com/picogeeks/blip,A fast internet speed test TUI + CLI for your terminal
+2026-12-18T23:44:01.470937Z,ergodis-verify,0.3.0,0,0,https://github.com/tavisrudd/ergodis,"Independent, solver-free certificate checker for Ergodis answers"
+2026-12-18T23:44:07.889165Z,nsh-icons-ls,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Ligature Symbols for NSH: publisher SVG documents and static poses
+2026-12-18T23:47:05.037261Z,bayesian-transfer-kernels,0.2.0,0,0,https://github.com/SinisterRob/bayesian-transfer-kernels,"Exact Bayesian updating, cross-family transfer and predictive evaluation in pure Rust"
+2026-12-18T23:48:38.661882Z,reforge-dh-bugfiles,0.1.0,0,0,,"Preview Debian dh_bugfiles script relocation, reportbug file selection and permission reset for a secondary binary package."
+2026-12-18T23:49:59.153564Z,bald-pe-msvc-inputs,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-18T23:53:23.203168Z,sap-cap-edge,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"Generic SAP CAP data-plane edge accelerator: zero-gunzip HANA BLOB fast-path with off-heap coherence cache, pre-V8 rate limiting and load shedding, streaming upstream reverse proxy, and child process…"
+2026-12-18T23:54:08.614797Z,nsh-icons-lsicon,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lsicon for NSH: publisher SVG documents and static poses
+2026-12-18T23:57:10.112776Z,riksu,0.1.5,0,0,https://github.com/cookit001/riksu,"Statically-checked, security-first compiler and CLI for autonomous AI agents"
+2026-12-18T23:59:58.115602Z,bald-patch-ledger,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T00:00:19.987876Z,reforge-dh-installlogcheck,0.1.0,0,0,,Preview the six Debian dh_installlogcheck rule destinations and check for filename collisions caused by dot replacement.
+2026-12-19T00:00:51.62043Z,canon-rs,0.1.0,0,0,https://github.com/lutaml/canon,"Canonicalization and equivalence for XML, JSON, and YAML — the Rust port of the Ruby canon contract"
+2026-12-19T00:04:08.774085Z,nsh-icons-lucide-extended,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lucide Extended for NSH: publisher SVG documents and static poses
+2026-12-19T00:04:18.273887Z,sap-cap-guardrails,0.1.0,0,0,https://github.com/sap-tutorials/sap-btp-rs,"Enterprise security guardrails for SAP CAP, BTP, and AI runtimes: linear-time memory/prompt scanning, SQL SELECT-only AST validation, and SPARQL 1.1 read-only AST validation"
+2026-12-19T00:06:00.496342Z,dyn-properties-derive,0.1.0,0,0,https://github.com/bgallet/dyn-properties,Internal derive macro for dyn-properties. Use dyn-properties directly.
+2026-12-19T00:06:02.089395Z,dyn-properties,0.1.0,0,0,https://github.com/bgallet/dyn-properties,"Reads a config file — TOML, JSON, or your own Format — into a validated, hot-reloadable struct."
+2026-12-19T00:09:57.576049Z,bald-wasm-ir-positions,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T00:11:43.279034Z,goodhart-gate,0.5.1,0,0,https://github.com/via-balaena/goodhart-gate,A gate between an optimizing agent and its held-out evaluations: an MCP server for the agent and a command line for the person who runs it.
+2026-12-19T00:12:25.797894Z,reforge-dh-installcatalogs,0.1.0,0,0,,"Preview Debian dh_installcatalogs supercatalog bytes, sgml-base dependency changes and maintainer script integration."
+2026-12-19T00:13:31.59684Z,onevcs-usage,0.1.0,0,0,https://github.com/nickderobertis/onevcs,"The record every tool writes for a GitHub request it makes, and the local store those records are kept in."
+2026-12-19T00:14:08.70492Z,nsh-icons-lucide-lab,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Lucide Lab for NSH: publisher SVG documents and static poses
+2026-12-19T00:14:37.053187Z,fusuma-text,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma text: Parley layout and measuring over the bundled fonts, with a cache, ready to draw as glyph runs (no_std with alloc)"
+2026-12-19T00:14:41.089826Z,sumie,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma's 2D renderer: an integer CPU engine for RGB565 and RGBA8 from a microcontroller up (no_std, no allocator at its base) and a GPU engine on wgpu and WebGPU held to it to the bit"
+2026-12-19T00:14:43.829476Z,fusuma-vector,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Vector pictures for Fusuma: a subset of SVG and of Lottie animations, parsed and drawn through the Renderer trait (std)"
+2026-12-19T00:14:48.019445Z,fusuma-platform,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma's choice of pixels: which format sumie draws into on a machine, from its hardware, with overrides and a memory check (no_std at its base)"
+2026-12-19T00:14:50.016497Z,fusuma-cells,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma's text-cell output: a cell grid, a diff of two frames into changed runs, an ANSI encoder and key decoder; no_std with no allocator, for a terminal, a serial console or a panel"
+2026-12-19T00:18:09.954908Z,melcloud,0.1.0,0,0,https://github.com/jimmystridh/melcloud-rs,Async Mitsubishi Electric MELCloud client and CLI for heat pumps and energy recovery ventilators
