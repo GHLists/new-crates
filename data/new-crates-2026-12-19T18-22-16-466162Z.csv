@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T17:22:38.184228Z,moleculer-rs-jobs-sqlx,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Postgres store for moleculer-rs-jobs: start a job on one node, read it from any."
+2026-12-19T17:23:02.673356Z,idevance_common_log,1.9.0,0,0,,Structured JSON logging with request_id middleware for IdevanceCoder services
+2026-12-19T17:23:50.613935Z,balise-jobs,0.1.0-beta.3,0,0,https://github.com/balise-rs/balise,"Durable background jobs for Balise: a queue in the database, retries with backoff, and a worker"
+2026-12-19T17:23:52.653816Z,reforge-dpkg-orig-tarballs,0.1.0,0,0,,"Preview dpkg-source original tarball selection, component collisions and missing or duplicate main archives from file names."
+2026-12-19T17:23:56.165535Z,rimgui-glow,0.2.0,0,0,https://github.com/v3nn7/rimgui,OpenGL/WebGL2 shader definitions and draw-command planner for RimGui.
+2026-12-19T17:24:00.004178Z,rimgui-webgl,0.2.0,0,0,https://github.com/v3nn7/rimgui,Pure WebGL2 draw-command encoding helpers and GLSL ES 3.00 shaders for RimGui.
+2026-12-19T17:24:08.852908Z,nsh-icons-streamline-ultimate-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Ultimate Color for NSH: publisher SVG documents and static poses
+2026-12-19T17:24:18.38989Z,telostate,0.1.0,0,0,https://github.com/Unka-Malloc/Telostate,"Runtime state and goal-closure custodian over the <Origin S0, Working St, Telos S*> triad"
+2026-12-19T17:24:23.098709Z,tauri-plugin-autp,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-adapters,Official Tauri 2 plugin and loopback bridge for Agent UI Tree Protocol (AUTP)
+2026-12-19T17:24:32.418512Z,autp-os-core,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,"Core OS/mobile accessibility Level 0 compiler, MVCC host engine, and bridge transport for AUTP"
+2026-12-19T17:24:51.568699Z,autp-uia,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,Windows UIAutomation accessibility backend and DWM window capture for Agent UI Tree Protocol (AUTP)
+2026-12-19T17:25:04.025596Z,autp-adb,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,Android ADB and UIAutomator accessibility backend for Agent UI Tree Protocol (AUTP)
+2026-12-19T17:25:19.412161Z,autp-ax,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,macOS AXUIElement accessibility backend for Agent UI Tree Protocol (AUTP)
+2026-12-19T17:28:55.103063Z,tree-sitter-sql-polyglot-dialect-trino,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T17:29:39.763187Z,autp-atspi,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,Linux AT-SPI2 accessibility backend for Agent UI Tree Protocol (AUTP)
+2026-12-19T17:30:24.164991Z,clumsy-rustflags,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,"Target facts of a GPU device compilation, read from its rustflags the way rustc reads them"
+2026-12-19T17:30:27.605681Z,clumsy-simd,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Shared SIMD utilities with portable scalar fallbacks
+2026-12-19T17:30:34.355888Z,clumsy-runtime,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Local cooperative runtime with owned io_uring I/O and thread-affine fallback
+2026-12-19T17:30:42.151118Z,clumsy-vendor,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,"Optional, reproducible acquisition of vendor-owned GPU SDK components"
+2026-12-19T17:30:47.138289Z,clumsy-nn-macros,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Typed module signatures and adapters from ordinary forward methods
+2026-12-19T17:31:25.094942Z,dasrust-core,0.0.1,0,0,https://github.com/DASDAE/dasrust,"The engine behind the dasrust crate, with no stable API of its own: use dasrust"
+2026-12-19T17:31:32.461488Z,qedra-cartridge-rust-axum,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed cartridge: a Rust service (axum, PostgreSQL, OpenTelemetry) from the platform-specific model"
+2026-12-19T17:31:43.18804Z,dasrust,0.0.1,0,0,https://github.com/DASDAE/dasrust,"Patches and spools of DAS and seismic data in Rust, read, selected and merged as dascore does"
+2026-12-19T17:33:09.50973Z,moleculer-rs-storage-s3,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"S3 and Cloudflare R2 storage for moleculer-rs: the Storage trait over a bucket, signed uploads, multipart uploads."
+2026-12-19T17:33:43.875099Z,idevance_common_telemetry_axum,1.9.0,0,0,,Axum middleware for OpenTelemetry tracing in IdevanceCoder services
+2026-12-19T17:33:47.487636Z,idevance_common_validator,1.9.0,0,0,,"Validation rules (Chinese phone, strong password) for IdevanceCoder services"
+2026-12-19T17:34:08.419364Z,nsh-icons-struq,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Struq Icons for NSH: publisher SVG documents and static poses
+2026-12-19T17:34:52.783664Z,grpc-compio-fault,0.6.0,0,0,https://github.com/mattisonchao/grpc-compio,Fault injection (gRFC A33) for grpc-compio clients: delays and aborts
+2026-12-19T17:34:55.31709Z,grpc-compio-rls,0.6.0,0,0,https://github.com/mattisonchao/grpc-compio,"The route lookup service (RLS, gRFC A36) for grpc-compio clients"
+2026-12-19T17:35:07.575808Z,grpc-compio-xds,0.6.0,0,0,https://github.com/mattisonchao/grpc-compio,"xDS for grpc-compio: the xDS client, the xds: resolver and routing, the cluster policies, LRS, CSDS, xDS credentials and xDS-enabled servers"
+2026-12-19T17:35:16.459766Z,onevcs-usage-report,0.1.0,0,0,https://github.com/nickderobertis/onevcs,Where a window of GitHub quota went: the report behind `onevcs usage report`.
+2026-12-19T17:35:51.548263Z,clumsy-gpu-intrinsics,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,"Generated, target-gated GPU intrinsics for LLVM NVVM and AMDGPU backends"
+2026-12-19T17:37:27.265398Z,reforge-dpkg-arch-list,0.1.0,0,0,,Parse Debian architecture lists as bytes with dpkg negation rules and report the first invalid token.
+2026-12-19T17:38:10.725407Z,moleculer-rs-rate-limit-sqlx,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Postgres store for the rate limits of moleculer-rs-web, shared by every node."
+2026-12-19T17:39:25.38166Z,autp-osd,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,Native desktop and mobile accessibility host daemon and CLI for Agent UI Tree Protocol (AUTP)
+2026-12-19T17:39:48.96262Z,tree-sitter-sql-polyglot-dialect-tsql,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T17:41:31.683704Z,pkgvouch,0.1.1,0,0,https://github.com/apebrahimi/pkgvouch,"Polyglot pre-install package integrity, cryptographic provenance, and slopsquatting firewall."
+2026-12-19T17:41:32.352066Z,qedra-cartridge-rust-no-std,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed cartridge: no_std Rust (no heap, no unsafe, no panics) from the domain model"
+2026-12-19T17:44:04.190678Z,nimloth-schematron,0.2.0,0,0,https://github.com/BasementPilot/nimloth,ISO Schematron validation for Nimloth
+2026-12-19T17:44:07.879883Z,nsh-icons-subway,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Subway Icon Set for NSH: publisher SVG documents and static poses
+2026-12-19T17:44:16.95112Z,nspire-wine,1.0.0,0,0,https://github.com/MattFor/nspire-driver,Wine bridge for TI's TI-Nspire software: a replacement winusb.dll and its protocol to nspired
+2026-12-19T17:44:29.103457Z,idevance_jwt_ctx,1.9.0,0,0,,Axum extractor for JWT principal context in IdevanceCoder services
+2026-12-19T17:44:47.902333Z,nspired,1.0.0,0,0,https://github.com/MattFor/nspire-driver,"TI-Nspire daemon: USB hotplug, one owner per calculator, automount, notifications, IPC and the Wine bridge"
+2026-12-19T17:45:03.923241Z,nspire-cli,1.0.0,0,0,https://github.com/MattFor/nspire-driver,"Command-line tool for TI-Nspire calculators: files, document previews, screenshots, key presses, backups and OS installation"
+2026-12-19T17:45:55.175125Z,clumsy-compute-macros,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Shared CPU and GPU kernel attributes and build-time configuration
+2026-12-19T17:47:04.35608Z,reforge-dpkg-field-value,0.1.0,0,0,,Encode multiline Debian control field values as bytes with dpkg whitespace and dot escaping rules.
+2026-12-19T17:51:18.945148Z,libshade,0.1.0,0,0,https://github.com/luckydye/shade,"Non-destructive GPU photo editing engine (ACEScct, layers, masks, adjustments, text) built on wgpu"
+2026-12-19T17:51:32.334231Z,qedra-cartridge-self,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed self-hosting cartridge: generates qed's own IR from model/self/qed.tuml
+2026-12-19T17:54:08.061357Z,nsh-icons-system-uicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,System UIcons for NSH: publisher SVG documents and static poses
+2026-12-19T17:55:11.291381Z,idevance_authz,1.9.0,0,0,,RBAC authorization primitives and axum middleware for IdevanceCoder services
+2026-12-19T17:55:51.287468Z,nspire-mcp,1.0.1,0,0,https://github.com/MattFor/nspire-mcp,"MCP server that lets AI agents use a TI-Nspire calculator: files, documents, Python programs, screenshots and key presses."
+2026-12-19T17:55:54.155738Z,clumsy-data-loader,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Asynchronous datasets and portable training records
+2026-12-19T17:58:16.537914Z,openvex2,0.1.0,0,0,https://github.com/Calastrophe/openvex2,Read and write OpenVEX documents in Rust.
+2026-12-19T17:58:50.939466Z,reforge-dpkg-source-identity,0.1.0,0,0,,Resolve Debian source package names and versions from binary control fields with dpkg fallback rules.
+2026-12-19T18:01:32.302632Z,qedra-cartridge-verilog,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed cartridge: synthesisable SystemVerilog with assertions, from the domain model"
+2026-12-19T18:03:52.815202Z,anyway-control-face,0.1.0-alpha.10,0,0,https://github.com/Anyway-Audio/anyway-control,"The Anyway device core's AES70 face: the transport object, the AnywayDevice and AnywayEngine classes, the register of their numbers, and the Host trait a device implements; no_std with alloc, with an…"
+2026-12-19T18:04:08.681606Z,nsh-icons-tabler-flags,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Tabler Flags for NSH: publisher SVG documents and static poses
+2026-12-19T18:05:53.611281Z,clumsy-compute,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,"Low-level CPU and GPU compute primitives: datatypes, layouts, SIMD, and memory access"
+2026-12-19T18:06:53.803618Z,seqproc-seqspec-import,0.1.0,0,0,https://github.com/COMBINE-lab/seqproc,seqspec import implementation for seqproc
+2026-12-19T18:08:07.717639Z,spatial-check,0.1.2,0,0,https://github.com/skad0/spatial-check,"Pure Rust geometry-first visual layout verification engine, WASM core, and SHA-256 journey recordings"
+2026-12-19T18:09:30.821276Z,idevance_common_db,1.9.0,0,0,,Multi-dialect sqlx wrapper (MySQL/PostgreSQL/SQLite) with test fixtures for IdevanceCoder services
+2026-12-19T18:10:44.267906Z,reforge-dpkg-closes,0.1.0,0,0,,Extract Debian bug IDs from changelog Closes directives using dpkg byte and prefix rules.
+2026-12-19T18:11:32.527261Z,qedra-cartridge-wasm-component,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: a WebAssembly component (WIT interface and Rust bindings) from the domain model
+2026-12-19T18:14:08.393355Z,nsh-icons-tdesign,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,TDesign Icons for NSH: publisher SVG documents and static poses
+2026-12-19T18:15:22.333981Z,agentroom,0.1.0,0,0,,"Launcher for AgentRoom's prebuilt binary, a durable room for your AI agents."
+2026-12-19T18:15:54.226641Z,clumsy-gpu-driver,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Local CUDA/HIP resource ownership over selected or header-generated native APIs
+2026-12-19T18:20:13.67416Z,idevance_common,1.9.0,0,0,,Facade crate re-exporting idevance_common-error/idevance_common-db/idevance_common-crypto for IdevanceCoder services
+2026-12-19T18:21:32.283063Z,qedra-codegen,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge registry and artifact writer
