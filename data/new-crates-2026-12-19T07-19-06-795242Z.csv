@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T06:19:10.154092Z,manifold-pack-main,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Dynamically loadable manifold-node-v1 pack hosting the Main additive/sample voice bank.
+2026-12-19T06:23:43.482931Z,finance-query-fiscaldata,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Treasury FiscalData provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T06:24:41.109971Z,rtao-upstream-alloy-primitives,1.7.3,0,0,https://github.com/alloy-rs/core,Ethereum primitive types
+2026-12-19T06:24:55.486936Z,businnect,0.0.1,0,0,https://github.com/BusinnectCode/businnect_rust,"Businnect SDK for Rust: posts, comments, votes, blog articles, image uploads, group messages and outbound webhooks."
+2026-12-19T06:25:38.701751Z,mailox-api,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Axum REST API, OAuth2/OIDC, Admin Console UI, JMAP/DAV Webmail UI, and Autodiscover HTTP router for Mailox"
+2026-12-19T06:26:22.119298Z,block-puzzle-torture,0.1.0,0,0,https://github.com/sherotree/block-puzzle,"Zero-dependency Rust core for Block Puzzle Torture: polyomino geometry, exact-cover solver, seeded generator, compact codec, and headless state."
+2026-12-19T06:26:44.314602Z,cm-aesgcm,0.1.0,0,0,https://github.com/ciphermentis/ciphermentis-core,"AES-GCM (FIPS 197, NIST SP 800-38D) authenticated encryption with no dependencies"
+2026-12-19T06:26:46.081454Z,cm-mldsa,0.1.0,0,0,https://github.com/ciphermentis/ciphermentis-core,ML-DSA (FIPS 204) digital signatures with no dependencies
+2026-12-19T06:26:49.292434Z,cm-mlkem,0.1.0,0,0,https://github.com/ciphermentis/ciphermentis-core,ML-KEM (FIPS 203) key encapsulation with no dependencies
+2026-12-19T06:26:52.214763Z,cm-slhdsa,0.1.0,0,0,https://github.com/ciphermentis/ciphermentis-core,SLH-DSA (FIPS 205) stateless hash-based digital signatures with no dependencies
+2026-12-19T06:29:40.531845Z,manifold-services,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Off-audio-thread OSC, OSCQuery, UDP/TCP, and MIT Link clock services for Manifold hosts."
+2026-12-19T06:31:34.695744Z,pingo-geometry,0.1.0,0,0,,"Lightweight 2D points, vectors, rectangles and affine transforms for Pingo"
+2026-12-19T06:31:37.910572Z,pingo,0.1.0,0,0,,A Rust ecosystem for 2D graphics and typography.
+2026-12-19T06:33:47.001234Z,finance-query-fmp,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Financial Modeling Prep provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T06:34:41.091413Z,rtao-upstream-nybbles,0.4.8,0,0,https://github.com/alloy-rs/nybbles,Efficient nibble-sized (4-bit) byte sequence data structure
+2026-12-19T06:34:44.609171Z,rccwbgt,0.2.0,0,0,https://github.com/zyf0717/rccwbgt,"Outdoor wet-bulb globe temperature (WBGT) from weather station observations using RCCD167L, RCCD207 and RCC-NWS"
+2026-12-19T06:35:35.700102Z,mailox-cli,0.1.0,0,0,https://github.com/foisalislambd/mailox,Main CLI and server entrypoint binary for the Mailox Rust mail suite
+2026-12-19T06:38:16.451257Z,rustydemon-mdx,0.10.0,0,0,https://github.com/HoldMyBeer-gg/rustydemon,Rust library for reading MDX models (Warcraft III and Reforged)
+2026-12-19T06:39:11.097685Z,bevy_mmo_core,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"ASTC / BC7 texture loading, mip generation, and keyframe curve sampling."
+2026-12-19T06:39:34.364017Z,bevy_mmo_terrain,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Height fields, layered terrain, scenery batching, grass, scene assembly."
+2026-12-19T06:39:45.394092Z,bevy_mmo_avatar,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Skeleton binding, pose blending, toon ramps, and in-window model previews."
+2026-12-19T06:40:11.672779Z,manifold-ui,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Presentation-only egui client (ProjectView) for Manifold audio instruments and effects.
+2026-12-19T06:43:42.478647Z,finance-query-frankfurter,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Frankfurter provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T06:43:57.951619Z,bombyx-contract,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx contract SDK: host functions, account handles, PDA, CPI, codecs, and entry macros (no_std)"
+2026-12-19T06:44:22.383528Z,bombyx-primitives,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx consensus primitives: domain-separated hashes, amounts, emission schedule, difficulty, and work"
+2026-12-19T06:44:41.082682Z,rtao-upstream-sp-state-machine,0.46.0,0,0,https://github.com/paritytech/polkadot-sdk.git,Substrate State Machine
+2026-12-19T06:44:47.226611Z,bombyx-crypto,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx post-quantum authorization: ML-DSA-87 signatures, spending policies, and addresses"
+2026-12-19T06:45:12.958738Z,bombyx-tx,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx transactions: canonical serialization, structure, signature digests, and stateless checks"
+2026-12-19T06:45:30.452434Z,bombyx-vm,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx contract executor: wasmi interpretation, metering, account permissions, and host functions"
+2026-12-19T06:45:51.437863Z,bombyx-channel,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx ML-KEM-768 encrypted transport: P2P handshake and frames, and gateway/pool service channels with server authentication"
+2026-12-19T06:48:42.838397Z,tgmedia,0.1.0,0,0,,Read Telegram Desktop media caches
+2026-12-19T06:50:19.310969Z,mcp-ward,0.1.0,0,0,https://github.com/duc99nd/mcp-ward,"Runtime MCP security proxy & anti rug-pull firewall: SHA-256 tool schema pinning, tool-poisoning detection, sensitive argument blocking, and JSONL audit logging."
+2026-12-19T06:50:44.282886Z,manifold-editor,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Cross-platform WebView editor host for Manifold authored web plug-in faces.
+2026-12-19T06:51:16.566233Z,mxwire-auth,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"SPF (RFC 7208), DKIM (RFC 6376 Ed25519+RSA), DMARC (RFC 7489), and Argon2id/PostgreSQL SMTP Auth"
+2026-12-19T06:53:42.911974Z,finance-query-fred,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,FRED provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T06:54:41.102492Z,rtao-upstream-subxt-rpcs,0.51.1,0,0,https://github.com/paritytech/subxt,Make RPC calls to Substrate based nodes
+2026-12-19T06:56:26.342624Z,bombyx-consensus,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx block headers, blocks, work verification interface, and stateless block checks"
+2026-12-19T06:56:48.081944Z,mailtd,3.0.0,0,0,https://github.com/mailtd/mailtd-rust,Async Rust client for Mail.td mailboxes and private email testing
+2026-12-19T06:56:59.51895Z,scalarfx_db,0.1.0,0,0,https://github.com/openscalar/scalarfx_db,"Persistence for scalarfx: users, broker accounts and API keys (PostgreSQL or local SQLite)"
+2026-12-19T06:57:45.107512Z,mxwire-proto,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"RFC 5321/5322/4954/3207 SMTP protocol parser, state machine, and ESMTP codec"
+2026-12-19T06:58:00.721142Z,scalarfx_api,0.1.0,0,0,https://github.com/openscalar/scalarfx_api,Client-facing scalarfx API: REST/WebSocket/UDP/gRPC transports over a wire-agnostic operation trait — no broker-protocol knowledge
+2026-12-19T06:58:43.205566Z,scalarfx_sdk,0.1.1,0,0,https://github.com/openscalar/scalarfx_sdk,Typed REST client SDK for the scalarfx MetaTrader 5 core-node API
+2026-12-19T06:59:16.63425Z,sparse-engram-gpu,12.2.0,0,0,https://github.com/crates-dev/ctares,Cross-platform wgpu GPU compute accelerator for sparse-engram implementing SdrAccelerator with strictly lazy initialization and automatic CPU fallback.
+2026-12-19T07:01:19.934785Z,manifold-native-gui,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Zero-WebView native plug-in view: the standard Manifold egui ProjectView drawn straight into a host plug-in window.
+2026-12-19T07:03:43.105747Z,finance-query-gdelt,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,GDELT provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T07:04:41.06972Z,rtao-upstream-alloy-eip2124,0.2.0,0,0,https://github.com/alloy-rs/eips,Fork identifier for chain compatibility checks
+2026-12-19T07:05:00.724627Z,piccat-health,0.0.0,0,0,https://github.com/raviqqe/piccat,A health checker of Piccat
+2026-12-19T07:06:57.257585Z,bombyx-orders,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,Bombyx native order consensus rules: OrderEscrow / BondSlice state transitions and fee splits
+2026-12-19T07:07:54.592179Z,nbt2,0.0.1,0,0,https://github.com/Vonr/nbt2,NBT and SNBT library prioritizing vanilla-parity and multi-version compatibility.
+2026-12-19T07:09:04.112177Z,nexustech-peppol,0.1.0,0,0,https://github.com/nexustech-au/peppol,"Validate PINT A-NZ (Peppol) UBL invoices and credit notes offline: UBL 2.1 XSD, then the shared PINT and PINT A-NZ Schematron, against pinned official artefacts."
+2026-12-19T07:09:47.492318Z,mxwire-queue,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"Persistent, crash-safe asynchronous mail queue and exponential-backoff retry scheduler"
+2026-12-19T07:11:51.629111Z,manifold-native,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Native audio host preparation and execution runtime for manifold-core.
+2026-12-19T07:13:42.946768Z,finance-query-kraken,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Kraken provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T07:14:41.058253Z,rtao-upstream-alloy-eip2930,0.2.3,0,0,https://github.com/alloy-rs/eips,Implementation of EIP-2930 type definitions
+2026-12-19T07:15:46.905148Z,mxwire-tls,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"TLS policy engine (rustls), MTA-STS (RFC 8461), and DANE TLSA (RFC 7672) verification"
+2026-12-19T07:17:36.58412Z,bombyx-chain,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx UTXO set, contextual block validation, chain selection, and reorgs"
