@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T04:24:07.720924Z,nsh-icons-pepicons-pop,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Pepicons Pop for NSH: publisher SVG documents and static poses
+2026-12-19T04:28:47.861453Z,cortenforge-sim-autograd,0.10.0,0,0,https://github.com/via-balaena/CortenForge,"Core tensor, reverse-mode tape autograd, and Adam optimizer primitives for differentiable simulation"
+2026-12-19T04:28:53.48697Z,cortenforge-sim-bridge,0.10.0,0,0,https://github.com/via-balaena/CortenForge,"Layer-0 adapter bridging the pure-Rust physics engine with CortenForge nalgebra views, CSG SDF plugins, biomechanical muscle plugins, parameter Jacobians, validation trackers, and test fixtures"
+2026-12-19T04:32:08.586151Z,dittomesh-core,0.1.0,0,0,https://github.com/isycat/dittoMESH-kernel,"Ultra-fast, zero-GC mesh editing and sculpting kernel (Rust + Zig SIMD)"
+2026-12-19T04:32:56.448662Z,dittomesh-gpu,0.1.0,0,0,https://github.com/isycat/dittoMESH-kernel,Cross-platform Vulkan/Metal hardware 3D viewport renderer for dittomesh via wgpu
+2026-12-19T04:33:24.985399Z,dittomesh-ffi,0.1.0,0,0,https://github.com/isycat/dittoMESH-kernel,"Zero-copy C ABI for dittomesh (Java FFM, Kotlin Native, C/C++)"
+2026-12-19T04:33:53.60367Z,dittomesh-wasm,0.1.0,0,0,https://github.com/isycat/dittoMESH-kernel,WebAssembly bindings for dittoMESH-kernel
+2026-12-19T04:34:01.626245Z,alcb,0.1.0,0,0,https://github.com/all4minsik/alcb,alcb (Agent Logic Circuit Breaker): polyglot architecture and invariant governance engine for LLM coding agents
+2026-12-19T04:34:08.030992Z,nsh-icons-pepicons-print,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Pepicons Print for NSH: publisher SVG documents and static poses
+2026-12-19T04:44:08.283013Z,nsh-icons-ph,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Phosphor Icons for NSH: publisher SVG documents and static poses
+2026-12-19T04:53:23.648741Z,ga_schedule_rs,1.2.6,0,0,https://github.com/mcychan/ga_schedule_rs,Making a Class Schedule Using a Genetic Algorithm
+2026-12-19T04:53:34.261165Z,tokensave-tui,0.1.0,0,0,https://github.com/tokensave-dev/tokensave-tui,Ratatui frontend for the TokenSave monitor
+2026-12-19T04:54:07.939742Z,nsh-icons-picon,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Picon for NSH: publisher SVG documents and static poses
+2026-12-19T04:54:35.488278Z,manifold-node,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Lightweight real-time-safe node contract and manifold-node-v1 dynamic Wasm ABI for Manifold DSP nodes and packs.
+2026-12-19T04:54:54.120977Z,manifold-core,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Real-time-safe Rust audio DSP kernels and shared graph contract for native and WebAssembly hosts; official packs plug in through the manifold-node-v1 CustomNode port.
+2026-12-19T04:55:12.974489Z,manifold-faust,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Pure-MIT opt-in adapter bridging Faust-compiled Rust DSP (faust -lang rust) into Manifold CustomNode / manifold-node-v1.
+2026-12-19T04:55:31.761739Z,manifold-pack-fx,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Modular FX DSP pack for Manifold (reverb, shimmer, delays, modulation, dynamics, saturation) — links statically in native or loads dynamically as manifold-fx.wasm."
+2026-12-19T04:55:50.717472Z,manifold-pack-synth,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Modern synthesis DSP pack for Manifold (bandlimited wavetable oscillator, composable TX81Z/DX FM operator) — links statically in native or loads dynamically as manifold-synth.wasm."
+2026-12-19T05:04:07.807267Z,nsh-icons-pinhead,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Pinhead for NSH: publisher SVG documents and static poses
+2026-12-19T05:05:28.604756Z,manifold-pack-spatial,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Spatial audio and First-Order Ambisonics (ACN/SN3D) DSP pack for Manifold — FOA encoder, 3D rotator, binaural HRTF decoder, speaker decoder, 4-bus FOA mixer, 3D FDN Ambisonic reverb, and 3D object pa…"
+2026-12-19T05:07:54.115484Z,rtao-upstream-schnorrkel,0.11.6,0,0,https://github.com/w3f/schnorrkel,"Schnorr VRF, signatures, etc. using the Ristretto group"
+2026-12-19T05:10:03.360925Z,finance-query-types,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Shared data types and constants for finance-query. Internal crate: depend on finance-query instead
+2026-12-19T05:11:11.549143Z,finance-query-base,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,"Models, provider traits and dispatch for finance-query. Internal crate: depend on finance-query instead"
+2026-12-19T05:11:28.945816Z,finance-query-alphavantage,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Alpha Vantage provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:11:38.883268Z,finance-query-backtesting,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Backtesting engine for finance-query. Internal crate: depend on finance-query instead
+2026-12-19T05:11:52.996123Z,finance-query-binance,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Binance provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:12:20.547599Z,rtao-upstream-serde_with,3.24.0,0,0,https://github.com/jonasbb/serde_with/,Custom de/serialization functions for Rust's serde
+2026-12-19T05:12:26.364662Z,rtao-upstream-ark-serialize,0.6.0,0,0,https://github.com/arkworks-rs/algebra,A library for serializing types in the arkworks ecosystem
+2026-12-19T05:12:32.199895Z,rtao-upstream-smoldot,2.2.0,0,0,https://github.com/paritytech/smoldot,Primitives to build a client for Substrate-based blockchains
+2026-12-19T05:12:38.190612Z,rtao-upstream-substrate-bip39,0.6.0,0,0,https://github.com/paritytech/polkadot-sdk.git,Converting BIP39 entropy to valid Substrate (sr25519) SecretKeys (polkadot v1.10.0)
+2026-12-19T05:13:42.369695Z,finance-query-bls,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,BLS provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:14:41.15866Z,rtao-upstream-ark-ff,0.6.0,0,0,https://github.com/arkworks-rs/algebra,A library for finite fields
+2026-12-19T05:15:58.890589Z,manifold-pack-daw,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"DAW, timeline, arrangement, mixing, and broadcast metering DSP pack for Manifold — channel strip, 8-bus summing mixer, tempo-warped clip player, polyphonic MIDI clip, PPQ automation lane, EBU R128 lo…"
+2026-12-19T05:18:15.307409Z,termforge,0.1.0,0,0,https://github.com/KakiGit/termforge,A GPU-accelerated 2D/3D shell game engine for the terminal with HD block-cell rendering and timestamped input.

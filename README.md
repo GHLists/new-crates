@@ -8,32 +8,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 04:21 UTC
+## Latest list — 2026-12-19 05:18 UTC
 
-New crates published between 2026-12-19 03:21 UTC and 2026-12-19 04:21 UTC.
+New crates published between 2026-12-19 04:21 UTC and 2026-12-19 05:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T04-21-28-14169Z.csv)
+[Full CSV](data/new-crates-2026-12-19T05-18-48-782513Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 03:21:53 | [sdr-network](https://crates.io/crates/sdr-network) | 0.1.1 | 0 | Network SDR servers, emulators, and raw I/Q streaming (RTL-TCP, GNU Radio UDP/T… |
-| 2026-12-19 03:22:19 | [ontosys](https://crates.io/crates/ontosys) | 0.0.1 | 0 | ontosys |
-| 2026-12-19 03:24:07 | [nsh-icons-oi](https://crates.io/crates/nsh-icons-oi) | 0.1.0 | 0 | Open Iconic for NSH: publisher SVG documents and static poses |
-| 2026-12-19 03:26:43 | [ristretto_serialver](https://crates.io/crates/ristretto_serialver) | 0.37.0 | 0 | A Java compliant serialver serialVersionUID library and CLI. |
-| 2026-12-19 03:27:16 | [watchdogio-axum](https://crates.io/crates/watchdogio-axum) | 0.2.0 | 0 | First-party Watchdog analytics for Axum |
-| 2026-12-19 03:34:08 | [nsh-icons-ooui](https://crates.io/crates/nsh-icons-ooui) | 0.1.0 | 0 | OOUI Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 03:35:49 | [ignit_audio](https://crates.io/crates/ignit_audio) | 1.9.0 | 0 | Audio foundation and Kira/cpal backend for Ignit |
-| 2026-12-19 03:41:19 | [furious-modbus](https://crates.io/crates/furious-modbus) | 0.1.1 | 0 | Strict-validation, zero-allocation Modbus client library with zero default depe… |
-| 2026-12-19 03:44:08 | [nsh-icons-osmic](https://crates.io/crates/nsh-icons-osmic) | 0.1.0 | 0 | Osmic for NSH: publisher SVG documents and static poses |
-| 2026-12-19 03:54:09 | [nsh-icons-oui](https://crates.io/crates/nsh-icons-oui) | 0.1.0 | 0 | OpenSearch UI Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:04:07 | [nsh-icons-pajamas](https://crates.io/crates/nsh-icons-pajamas) | 0.1.0 | 0 | Gitlab SVGs for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:07:39 | [zenlz4](https://crates.io/crates/zenlz4) | 0.1.0 | 0 | Unconditionally safe (#![forbid(unsafe_code)]), zero-dependency pure Rust LZ4 b… |
-| 2026-12-19 04:07:41 | [agent-config-gate](https://crates.io/crates/agent-config-gate) | 1.0.0 | 0 | Offline, read-only pre-merge CI gate for Antigravity, Claude Code, and OpenCode… |
-| 2026-12-19 04:12:23 | [ironrdp-activex](https://crates.io/crates/ironrdp-activex) | 0.1.0 | 0 | Windows COM Automation server foundation for IronRDP |
-| 2026-12-19 04:14:08 | [nsh-icons-pepicons-pencil](https://crates.io/crates/nsh-icons-pepicons-pencil) | 0.1.0 | 0 | Pepicons Pencil for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:17:02 | [lwbgt](https://crates.io/crates/lwbgt) | 1.6.0 | 0 | Liljegren outdoor wet-bulb globe temperature (WBGT) from the lwbgt C kernel |
-| 2026-12-19 04:19:16 | [kumosql-lineage](https://crates.io/crates/kumosql-lineage) | 0.4.1 | 0 | Column lineage of BigQuery scripts for KumoSQL-Rust: interprets every statement… |
-| 2026-12-19 04:21:17 | [loco_shrine](https://crates.io/crates/loco_shrine) | 0.1.0 | 0 | File attachment toolkit for the Loco framework, a Rust port of Ruby's Shrine |
+| 2026-12-19 04:24:07 | [nsh-icons-pepicons-pop](https://crates.io/crates/nsh-icons-pepicons-pop) | 0.1.0 | 0 | Pepicons Pop for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:28:47 | [cortenforge-sim-autograd](https://crates.io/crates/cortenforge-sim-autograd) | 0.10.0 | 0 | Core tensor, reverse-mode tape autograd, and Adam optimizer primitives for diff… |
+| 2026-12-19 04:28:53 | [cortenforge-sim-bridge](https://crates.io/crates/cortenforge-sim-bridge) | 0.10.0 | 0 | Layer-0 adapter bridging the pure-Rust physics engine with CortenForge nalgebra… |
+| 2026-12-19 04:32:08 | [dittomesh-core](https://crates.io/crates/dittomesh-core) | 0.1.0 | 0 | Ultra-fast, zero-GC mesh editing and sculpting kernel (Rust + Zig SIMD) |
+| 2026-12-19 04:32:56 | [dittomesh-gpu](https://crates.io/crates/dittomesh-gpu) | 0.1.0 | 0 | Cross-platform Vulkan/Metal hardware 3D viewport renderer for dittomesh via wgpu |
+| 2026-12-19 04:33:24 | [dittomesh-ffi](https://crates.io/crates/dittomesh-ffi) | 0.1.0 | 0 | Zero-copy C ABI for dittomesh (Java FFM, Kotlin Native, C/C++) |
+| 2026-12-19 04:33:53 | [dittomesh-wasm](https://crates.io/crates/dittomesh-wasm) | 0.1.0 | 0 | WebAssembly bindings for dittoMESH-kernel |
+| 2026-12-19 04:34:01 | [alcb](https://crates.io/crates/alcb) | 0.1.0 | 0 | alcb (Agent Logic Circuit Breaker): polyglot architecture and invariant governa… |
+| 2026-12-19 04:34:08 | [nsh-icons-pepicons-print](https://crates.io/crates/nsh-icons-pepicons-print) | 0.1.0 | 0 | Pepicons Print for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:44:08 | [nsh-icons-ph](https://crates.io/crates/nsh-icons-ph) | 0.1.0 | 0 | Phosphor Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:53:23 | [ga_schedule_rs](https://crates.io/crates/ga_schedule_rs) | 1.2.6 | 0 | Making a Class Schedule Using a Genetic Algorithm |
+| 2026-12-19 04:53:34 | [tokensave-tui](https://crates.io/crates/tokensave-tui) | 0.1.0 | 0 | Ratatui frontend for the TokenSave monitor |
+| 2026-12-19 04:54:07 | [nsh-icons-picon](https://crates.io/crates/nsh-icons-picon) | 0.1.0 | 0 | Picon for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:54:35 | [manifold-node](https://crates.io/crates/manifold-node) | 0.2.6 | 0 | Lightweight real-time-safe node contract and manifold-node-v1 dynamic Wasm ABI… |
+| 2026-12-19 04:54:54 | [manifold-core](https://crates.io/crates/manifold-core) | 0.2.6 | 0 | Real-time-safe Rust audio DSP kernels and shared graph contract for native and… |
+| 2026-12-19 04:55:12 | [manifold-faust](https://crates.io/crates/manifold-faust) | 0.2.6 | 0 | Pure-MIT opt-in adapter bridging Faust-compiled Rust DSP (faust -lang rust) int… |
+| 2026-12-19 04:55:31 | [manifold-pack-fx](https://crates.io/crates/manifold-pack-fx) | 0.2.6 | 0 | Modular FX DSP pack for Manifold (reverb, shimmer, delays, modulation, dynamics… |
+| 2026-12-19 04:55:50 | [manifold-pack-synth](https://crates.io/crates/manifold-pack-synth) | 0.2.6 | 0 | Modern synthesis DSP pack for Manifold (bandlimited wavetable oscillator, compo… |
+| 2026-12-19 05:04:07 | [nsh-icons-pinhead](https://crates.io/crates/nsh-icons-pinhead) | 0.1.0 | 0 | Pinhead for NSH: publisher SVG documents and static poses |
+| 2026-12-19 05:05:28 | [manifold-pack-spatial](https://crates.io/crates/manifold-pack-spatial) | 0.2.6 | 0 | Spatial audio and First-Order Ambisonics (ACN/SN3D) DSP pack for Manifold — FOA… |
+| 2026-12-19 05:07:54 | [rtao-upstream-schnorrkel](https://crates.io/crates/rtao-upstream-schnorrkel) | 0.11.6 | 0 | Schnorr VRF, signatures, etc. using the Ristretto group |
+| 2026-12-19 05:10:03 | [finance-query-types](https://crates.io/crates/finance-query-types) | 4.0.0-rc.1 | 0 | Shared data types and constants for finance-query. Internal crate: depend on fi… |
+| 2026-12-19 05:11:11 | [finance-query-base](https://crates.io/crates/finance-query-base) | 4.0.0-rc.1 | 0 | Models, provider traits and dispatch for finance-query. Internal crate: depend… |
+| 2026-12-19 05:11:28 | [finance-query-alphavantage](https://crates.io/crates/finance-query-alphavantage) | 4.0.0-rc.1 | 0 | Alpha Vantage provider for finance-query. Internal crate: enable the matching f… |
+| 2026-12-19 05:11:38 | [finance-query-backtesting](https://crates.io/crates/finance-query-backtesting) | 4.0.0-rc.1 | 0 | Backtesting engine for finance-query. Internal crate: depend on finance-query i… |
+| 2026-12-19 05:11:52 | [finance-query-binance](https://crates.io/crates/finance-query-binance) | 4.0.0-rc.1 | 0 | Binance provider for finance-query. Internal crate: enable the matching finance… |
+| 2026-12-19 05:12:20 | [rtao-upstream-serde_with](https://crates.io/crates/rtao-upstream-serde_with) | 3.24.0 | 0 | Custom de/serialization functions for Rust's serde |
+| 2026-12-19 05:12:26 | [rtao-upstream-ark-serialize](https://crates.io/crates/rtao-upstream-ark-serialize) | 0.6.0 | 0 | A library for serializing types in the arkworks ecosystem |
+| 2026-12-19 05:12:32 | [rtao-upstream-smoldot](https://crates.io/crates/rtao-upstream-smoldot) | 2.2.0 | 0 | Primitives to build a client for Substrate-based blockchains |
+| 2026-12-19 05:12:38 | [rtao-upstream-substrate-bip39](https://crates.io/crates/rtao-upstream-substrate-bip39) | 0.6.0 | 0 | Converting BIP39 entropy to valid Substrate (sr25519) SecretKeys (polkadot v1.1… |
+| 2026-12-19 05:13:42 | [finance-query-bls](https://crates.io/crates/finance-query-bls) | 4.0.0-rc.1 | 0 | BLS provider for finance-query. Internal crate: enable the matching finance-que… |
+| 2026-12-19 05:14:41 | [rtao-upstream-ark-ff](https://crates.io/crates/rtao-upstream-ark-ff) | 0.6.0 | 0 | A library for finite fields |
+| 2026-12-19 05:15:58 | [manifold-pack-daw](https://crates.io/crates/manifold-pack-daw) | 0.2.6 | 0 | DAW, timeline, arrangement, mixing, and broadcast metering DSP pack for Manifol… |
+| 2026-12-19 05:18:15 | [termforge](https://crates.io/crates/termforge) | 0.1.0 | 0 | A GPU-accelerated 2D/3D shell game engine for the terminal with HD block-cell r… |
 
 ## Data source
 
