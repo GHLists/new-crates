@@ -8,62 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 01:18 UTC
+## Latest list — 2026-12-19 02:18 UTC
 
-New crates published between 2026-12-19 00:19 UTC and 2026-12-19 01:18 UTC.
+New crates published between 2026-12-19 01:18 UTC and 2026-12-19 02:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T01-18-58-686709Z.csv)
+[Full CSV](data/new-crates-2026-12-19T02-18-49-349826Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 00:19:58 | [bald-wasm-replay-variants](https://crates.io/crates/bald-wasm-replay-variants) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-19 00:24:08 | [nsh-icons-mage](https://crates.io/crates/nsh-icons-mage) | 0.1.0 | 0 | Mage Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 00:24:52 | [reforge-dh-installgsettings](https://crates.io/crates/reforge-dh-installgsettings) | 0.1.0 | 0 | Preview Debian dh_installgsettings override paths and backend dependencies from… |
-| 2026-12-19 00:29:57 | [bald-pe-driver-msvc](https://crates.io/crates/bald-pe-driver-msvc) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-19 00:31:55 | [nds-spu](https://crates.io/crates/nds-spu) | 0.1.0 | 0 | Pure Rust, zero-dependency model of the Nintendo DS (NITRO) sound hardware: 16… |
-| 2026-12-19 00:35:19 | [nsh-icons-majesticons](https://crates.io/crates/nsh-icons-majesticons) | 0.1.0 | 0 | Majesticons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 00:35:37 | [nitro-sequencer](https://crates.io/crates/nitro-sequencer) | 0.1.0 | 0 | Pure Rust, no_std model of the Nintendo DS NitroSDK SND sound driver (SSEQ / SS… |
-| 2026-12-19 00:36:57 | [reforge-dh-installsysusers](https://crates.io/crates/reforge-dh-installsysusers) | 0.1.0 | 0 | Preview Debian dh_installsysusers filename warnings, installation paths, postin… |
-| 2026-12-19 00:37:36 | [ruvis-accesskit-windows](https://crates.io/crates/ruvis-accesskit-windows) | 0.35.3 | 0 | Windows accessibility adapter for Ruvis, derived from AccessKit |
-| 2026-12-19 00:37:51 | [ruvis-dwrite](https://crates.io/crates/ruvis-dwrite) | 0.1.0 | 0 | Windows DirectWrite glyph coverage for Ruvis |
-| 2026-12-19 00:38:02 | [ruvis-gles](https://crates.io/crates/ruvis-gles) | 0.1.0 | 0 | Native ANGLE driver for Ruvis |
-| 2026-12-19 00:38:12 | [ruvis-surface-win](https://crates.io/crates/ruvis-surface-win) | 0.1.0 | 0 | Thread-affine child windows for Ruvis desktop surfaces |
-| 2026-12-19 00:38:37 | [miss-minutes](https://crates.io/crates/miss-minutes) | 0.1.1 | 0 | Read-only TVA desk: Miss Minutes answers in the terminal with your own API key. |
-| 2026-12-19 00:39:58 | [bald-macho-incr-read-ahead](https://crates.io/crates/bald-macho-incr-read-ahead) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-19 00:41:30 | [fusuma-ui](https://crates.io/crates/fusuma-ui) | 0.3.0 | 0 | Fusuma toolkit: a fixed-size widget tree, layout, theme tokens, pointer input a… |
-| 2026-12-19 00:41:34 | [fusuma-charts](https://crates.io/crates/fusuma-charts) | 0.3.0 | 0 | Charts for Fusuma: line, area, bars, stacked bars, ranking, histogram, sparklin… |
-| 2026-12-19 00:42:13 | [cody-agent](https://crates.io/crates/cody-agent) | 0.6.0 | 0 | An embeddable Rust coding agent and CLI with one persistent Python tool |
-| 2026-12-19 00:43:52 | [optimly](https://crates.io/crates/optimly) | 0.0.2 | 0 | Client for the public Optimly Brand Index |
-| 2026-12-19 00:44:07 | [nsh-icons-maki](https://crates.io/crates/nsh-icons-maki) | 0.1.0 | 0 | Maki for NSH: publisher SVG documents and static poses |
-| 2026-12-19 00:47:19 | [pnblock](https://crates.io/crates/pnblock) | 0.1.0 | 0 | Fast, exact decoders for every BC texture format (BC1 to BC7), and a BC7 encode… |
-| 2026-12-19 00:48:32 | [reforge-dh-installdebconf](https://crates.io/crates/reforge-dh-installdebconf) | 0.1.0 | 0 | Preview Debian dh_installdebconf template handling, legacy translation warnings… |
-| 2026-12-19 00:49:58 | [bald-macho-incr-lto-roots](https://crates.io/crates/bald-macho-incr-lto-roots) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-19 00:51:17 | [json-lovr](https://crates.io/crates/json-lovr) | 0.10.2 | 0 | Record contracts for type-safe Rust code that reads or registers JSONL records:… |
-| 2026-12-19 00:54:07 | [nsh-icons-map](https://crates.io/crates/nsh-icons-map) | 0.1.0 | 0 | Map Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 00:54:36 | [wabot-feature-mcp](https://crates.io/crates/wabot-feature-mcp) | 0.2.0 | 0 | Serve #[tools] to MCP clients over Streamable HTTP — port of wabot-ts feature/m… |
-| 2026-12-19 00:54:43 | [json-lovr-shared-enum-fields-macro](https://crates.io/crates/json-lovr-shared-enum-fields-macro) | 0.10.2 | 0 | Clean Rust types for JSON Schema `oneOf` choices whose branches share fields: t… |
-| 2026-12-19 00:56:43 | [linearspan-core](https://crates.io/crates/linearspan-core) | 0.1.0 | 0 | Core matrix vocabulary, zero-copy strided views, aligned scratch arenas, and ex… |
-| 2026-12-19 00:56:50 | [linearspan-blas](https://crates.io/crates/linearspan-blas) | 0.1.0 | 0 | BLAS-1/2/3, Householder/Givens kernels, and quarantined SIMD microkernels for L… |
-| 2026-12-19 00:57:00 | [linearspan-dense](https://crates.io/crates/linearspan-dense) | 0.1.0 | 0 | Safe pure-Rust dense matrix decompositions, eigensolvers, and matrix equations… |
-| 2026-12-19 00:57:04 | [linearspan-sparse](https://crates.io/crates/linearspan-sparse) | 0.1.0 | 0 | Safe pure-Rust sparse CSC/CSR, AMD ordering, sparse Cholesky, PCG, and banded S… |
-| 2026-12-19 01:00:14 | [reforge-dh-installmenu](https://crates.io/crates/reforge-dh-installmenu) | 0.1.0 | 0 | Preview Debian dh_installmenu file destinations and postinst and postrm templat… |
-| 2026-12-19 01:03:36 | [commons-auy](https://crates.io/crates/commons-auy) | 0.1.0 | 0 | Contratos transversais AUY: erro, operação, semântica, telemetria e auditoria e… |
-| 2026-12-19 01:04:08 | [nsh-icons-material-icon-theme](https://crates.io/crates/nsh-icons-material-icon-theme) | 0.1.0 | 0 | Material Icon Theme for NSH: publisher SVG documents and static poses |
-| 2026-12-19 01:04:47 | [sendified](https://crates.io/crates/sendified) | 1.0.0 | 0 | Sendified email, push and webhook SDK |
-| 2026-12-19 01:07:08 | [runtime-enum-variants](https://crates.io/crates/runtime-enum-variants) | 0.10.2 | 0 | Runtime access to an enum's variants, for editors and forms that offer them as… |
-| 2026-12-19 01:08:09 | [buldoz](https://crates.io/crates/buldoz) | 0.0.1 | 0 | Buldoz: a fast infrastructure-as-code engine. Name reserved for the Rust engine… |
-| 2026-12-19 01:10:22 | [fusuma](https://crates.io/crates/fusuma) | 0.3.0 | 0 | Fusuma UI Toolkit, a native Rust toolkit for screens from a microcontroller to… |
-| 2026-12-19 01:10:26 | [fusuma-access](https://crates.io/crates/fusuma-access) | 0.3.0 | 0 | Fusuma for assistive technology: the semantic tree of a screen as an AccessKit… |
-| 2026-12-19 01:10:46 | [cargo-cuprite](https://crates.io/crates/cargo-cuprite) | 0.8.0 | 0 | Cargo subcommand for cuprite_wire: gets the vendor models the parts of a projec… |
-| 2026-12-19 01:11:05 | [fusuma-platform-desktop](https://crates.io/crates/fusuma-platform-desktop) | 0.3.0 | 0 | Fusuma on Linux, macOS and Windows: a window with mouse, touch and keyboard, dr… |
-| 2026-12-19 01:11:18 | [jsonl-live-reader](https://crates.io/crates/jsonl-live-reader) | 0.10.2 | 0 | Type-safe reading of JSONL files for Rust applications, from one-shot parses to… |
-| 2026-12-19 01:12:29 | [reforge-dh-installemacsen](https://crates.io/crates/reforge-dh-installemacsen) | 0.1.0 | 0 | Preview Debian dh_installemacsen file destinations, executable status and regis… |
-| 2026-12-19 01:13:33 | [webai-provider](https://crates.io/crates/webai-provider) | 3.2.0 | 0 | Idiomatic Rust SDK and raw C99 FFI bindings backed by libwebaiprovider |
-| 2026-12-19 01:14:06 | [pulse-project-ui](https://crates.io/crates/pulse-project-ui) | 1.1.0 | 0 | Project selection and workspace switching for Leptos |
-| 2026-12-19 01:14:07 | [nsh-icons-matita](https://crates.io/crates/nsh-icons-matita) | 0.1.0 | 0 | Matita Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 01:14:12 | [pulse-tags-ui](https://crates.io/crates/pulse-tags-ui) | 1.1.0 | 0 | Shared Leptos tag autocomplete and removable tag chips for Pulse |
-| 2026-12-19 01:15:18 | [webai-provider-browser-auth](https://crates.io/crates/webai-provider-browser-auth) | 3.2.0 | 0 | Optional desktop browser profile and cookie extraction add-on for webai-provider |
-| 2026-12-19 01:15:21 | [jsonl-live-index](https://crates.io/crates/jsonl-live-index) | 0.10.2 | 0 | A live, type-safe index of the records in a project's JSONL files, for Rust app… |
+| 2026-12-19 01:21:08 | [fusuma-platform-web](https://crates.io/crates/fusuma-platform-web) | 0.3.0 | 0 | Fusuma in a web page: an app on one canvas, drawn by sumie on WebGPU or the CPU… |
+| 2026-12-19 01:21:30 | [jsonl-schema-typegen](https://crates.io/crates/jsonl-schema-typegen) | 0.10.2 | 0 | Build-time generation of type-safe Rust record types and readers for JSONL file… |
+| 2026-12-19 01:22:21 | [json-lovr-shared-types](https://crates.io/crates/json-lovr-shared-types) | 0.10.2 | 0 | Shared conventions, as Rust types, for describing and linking JSONL records. Sc… |
+| 2026-12-19 01:24:08 | [nsh-icons-mdi-light](https://crates.io/crates/nsh-icons-mdi-light) | 0.1.0 | 0 | Material Design Light for NSH: publisher SVG documents and static poses |
+| 2026-12-19 01:24:34 | [json-lovr-content-groups](https://crates.io/crates/json-lovr-content-groups) | 0.10.2 | 0 | Type-safe Rust records for content-group files, the JSONL form of documents org… |
+| 2026-12-19 01:26:27 | [reforge-dh-installcron](https://crates.io/crates/reforge-dh-installcron) | 0.1.0 | 0 | Preview the Debian dh_installcron destinations and file modes for periodic scri… |
+| 2026-12-19 01:26:31 | [pulse-asset-model](https://crates.io/crates/pulse-asset-model) | 1.0.0 | 0 | Pulse asset shared queries and catalog identity |
+| 2026-12-19 01:26:47 | [pulse-assets](https://crates.io/crates/pulse-assets) | 1.0.0 | 0 | Pulse asset management — pulse-assets |
+| 2026-12-19 01:27:14 | [pulse-assets-client](https://crates.io/crates/pulse-assets-client) | 1.0.0 | 0 | Pulse asset management — pulse-assets-client |
+| 2026-12-19 01:27:55 | [meros-dag](https://crates.io/crates/meros-dag) | 0.1.0 | 0 | Deterministic topological ordering and atomic incremental edits for ordered keys |
+| 2026-12-19 01:28:41 | [polyglot-lib](https://crates.io/crates/polyglot-lib) | 0.4.0 | 0 | Core localization parser, IR and target compiler for ICU MessageFormat v2 and P… |
+| 2026-12-19 01:29:33 | [polyglot-cli](https://crates.io/crates/polyglot-cli) | 0.4.0 | 0 | CLI localization compiler for ICU MessageFormat v2 and Project Fluent |
+| 2026-12-19 01:31:14 | [fusuma-test](https://crates.io/crates/fusuma-test) | 0.3.0 | 0 | Test a Fusuma program like a user: find widgets by what they say, click, type,… |
+| 2026-12-19 01:31:30 | [eidos-persona-core](https://crates.io/crates/eidos-persona-core) | 0.9.2 | 0 | AI agent personas for Rust applications: each persona packages a skill's identi… |
+| 2026-12-19 01:34:07 | [nsh-icons-medical-icon](https://crates.io/crates/nsh-icons-medical-icon) | 0.1.0 | 0 | Medical Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 01:36:31 | [ward-audit](https://crates.io/crates/ward-audit) | 0.1.2 | 0 | See what your AI coding agents (Claude Code, Codex) already did on your Mac: se… |
+| 2026-12-19 01:36:39 | [reforge-dh-installinitramfs](https://crates.io/crates/reforge-dh-installinitramfs) | 0.1.0 | 0 | Preview Debian dh_installinitramfs hook installation and update-initramfs trigg… |
+| 2026-12-19 01:41:16 | [fusuma-palette](https://crates.io/crates/fusuma-palette) | 0.3.0 | 0 | Palettes made from one seed colour in OKLCH, with every text colour checked to… |
+| 2026-12-19 01:41:30 | [eidos-persona-build](https://crates.io/crates/eidos-persona-build) | 0.9.2 | 0 | Compiles Eidos agent personas into a Rust application at build time. An applica… |
+| 2026-12-19 01:44:08 | [nsh-icons-memory](https://crates.io/crates/nsh-icons-memory) | 0.1.0 | 0 | Memory Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 01:46:47 | [ironrdp-rdpev-native](https://crates.io/crates/ironrdp-rdpev-native) | 0.1.0 | 0 | Native media pipeline for the IronRDP TSMF (MS-RDPEV) and multimedia redirectio… |
+| 2026-12-19 01:46:47 | [ironrdp-teamsredir-native](https://crates.io/crates/ironrdp-teamsredir-native) | 0.1.0 | 0 | Native backends for the IronRDP Microsoft Teams media optimization channels |
+| 2026-12-19 01:47:56 | [reforge-dh-installifupdown](https://crates.io/crates/reforge-dh-installifupdown) | 0.1.0 | 0 | Preview the network hook paths and permissions requested by Debian dh_installif… |
+| 2026-12-19 01:51:23 | [fusuma-doctor](https://crates.io/crates/fusuma-doctor) | 0.3.0 | 0 | Checks that a machine can build and run Fusuma apps for desktop, web, Android,… |
+| 2026-12-19 01:51:32 | [eidos-state-machine](https://crates.io/crates/eidos-state-machine) | 0.2.2 | 0 | Generic async state machine framework for Tokio |
+| 2026-12-19 01:53:12 | [mf-protocol](https://crates.io/crates/mf-protocol) | 0.1.7 | 0 | Shared HTTP and WebSocket wire contract for miniflow workflow and chat servers |
+| 2026-12-19 01:54:08 | [nsh-icons-meteor-icons](https://crates.io/crates/nsh-icons-meteor-icons) | 0.1.0 | 0 | Meteor Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 02:00:26 | [reforge-dh-ucf](https://crates.io/crates/reforge-dh-ucf) | 0.1.0 | 0 | Preview Debian dh_ucf dependency and maintainer script requests for resolved co… |
+| 2026-12-19 02:01:41 | [kale-core](https://crates.io/crates/kale-core) | 0.3.0 | 0 | Fine-grained reactive runtime for Kale. |
+| 2026-12-19 02:01:44 | [kale-resources-build](https://crates.io/crates/kale-resources-build) | 0.3.0 | 0 | Build-time asset and localization generation for Kale. |
+| 2026-12-19 02:01:48 | [kale-resources](https://crates.io/crates/kale-resources) | 0.3.0 | 0 | Runtime assets and localization for Kale. |
+| 2026-12-19 02:04:08 | [nsh-icons-mi](https://crates.io/crates/nsh-icons-mi) | 0.1.0 | 0 | Mono Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 02:05:00 | [xen-wayland-handle](https://crates.io/crates/xen-wayland-handle) | 0.1.0-dev.2 | 0 | Window handle of a Wayland surface, used by the XEN UI engine; not an applicati… |
+| 2026-12-19 02:05:05 | [xen-x11-handle](https://crates.io/crates/xen-x11-handle) | 0.1.0-dev.2 | 0 | Window handle of an X11 window, used by the XEN UI engine; not an application A… |
+| 2026-12-19 02:05:07 | [xen-win32](https://crates.io/crates/xen-win32) | 0.1.0-dev.2 | 0 | A Win32 window and its message loop behind a safe interface, used by the XEN UI… |
+| 2026-12-19 02:05:09 | [xen-appkit](https://crates.io/crates/xen-appkit) | 0.1.0-dev.2 | 0 | An AppKit window and its event loop behind a safe interface, used by the XEN UI… |
+| 2026-12-19 02:06:43 | [crucible-ui](https://crates.io/crates/crucible-ui) | 1.2.1 | 0 | Crucible's terminal UI: the screen, its presenters and the live views every sid… |
+| 2026-12-19 02:06:48 | [crucible-js](https://crates.io/crates/crucible-js) | 1.2.1 | 0 | Crucible's JavaScript side: its own JavaScript runner, built in, for a project'… |
+| 2026-12-19 02:11:56 | [reforge-dh-installmime](https://crates.io/crates/reforge-dh-installmime) | 0.1.0 | 0 | Preview Debian dh_installmime destinations and permissions for mime and sharedm… |
+| 2026-12-19 02:14:08 | [nsh-icons-mingcute](https://crates.io/crates/nsh-icons-mingcute) | 0.1.0 | 0 | MingCute Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 02:16:59 | [blasto](https://crates.io/crates/blasto) | 0.1.0 | 0 | Compiler and command-line tools for Blasto |
 
 ## Data source
 

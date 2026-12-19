@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T01:21:08.554788Z,fusuma-platform-web,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Fusuma in a web page: an app on one canvas, drawn by sumie on WebGPU or the CPU, with touch, keys, an input method, the clipboard and a screen-reader copy"
+2026-12-19T01:21:30.966488Z,jsonl-schema-typegen,0.10.2,0,0,,"Build-time generation of type-safe Rust record types and readers for JSONL files from JSON Schemas; a single file can store several related record types. This makes a Rust crate from your schemas, re…"
+2026-12-19T01:22:21.494645Z,json-lovr-shared-types,0.10.2,0,0,,"Shared conventions, as Rust types, for describing and linking JSONL records. Schemas that follow these conventions use the same Rust types in every generated crate, so records from different files an…"
+2026-12-19T01:24:08.399015Z,nsh-icons-mdi-light,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Design Light for NSH: publisher SVG documents and static poses
+2026-12-19T01:24:34.160992Z,json-lovr-content-groups,0.10.2,0,0,,"Type-safe Rust records for content-group files, the JSONL form of documents organized into sections: structured sections that interleave data records with narrative, and presentation sections of narr…"
+2026-12-19T01:26:27.511148Z,reforge-dh-installcron,0.1.0,0,0,,Preview the Debian dh_installcron destinations and file modes for periodic scripts and cron.d tables.
+2026-12-19T01:26:31.951429Z,pulse-asset-model,1.0.0,0,0,https://github.com/ignition-is-go/pulse-asset,Pulse asset shared queries and catalog identity
+2026-12-19T01:26:47.503559Z,pulse-assets,1.0.0,0,0,https://github.com/ignition-is-go/pulse-asset,Pulse asset management — pulse-assets
+2026-12-19T01:27:14.526404Z,pulse-assets-client,1.0.0,0,0,https://github.com/ignition-is-go/pulse-asset,Pulse asset management — pulse-assets-client
+2026-12-19T01:27:55.218795Z,meros-dag,0.1.0,0,0,https://github.com/MCB-SMART-BOY/meros,Deterministic topological ordering and atomic incremental edits for ordered keys
+2026-12-19T01:28:41.118101Z,polyglot-lib,0.4.0,0,0,https://github.com/polyglot-app/polyglot,"Core localization parser, IR and target compiler for ICU MessageFormat v2 and Project Fluent"
+2026-12-19T01:29:33.329438Z,polyglot-cli,0.4.0,0,0,https://github.com/polyglot-app/polyglot,CLI localization compiler for ICU MessageFormat v2 and Project Fluent
+2026-12-19T01:31:14.248778Z,fusuma-test,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Test a Fusuma program like a user: find widgets by what they say, click, type, let time pass, read the messages and compare pictures (std)"
+2026-12-19T01:31:30.918309Z,eidos-persona-core,0.9.2,0,0,,"AI agent personas for Rust applications: each persona packages a skill's identity, instructions and other resources, activities, and workflows, so an application can compile it in or load it as data…"
+2026-12-19T01:34:07.688882Z,nsh-icons-medical-icon,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Medical Icons for NSH: publisher SVG documents and static poses
+2026-12-19T01:36:31.790976Z,ward-audit,0.1.2,0,0,https://github.com/whereisdw/ward,"See what your AI coding agents (Claude Code, Codex) already did on your Mac: secret files, leaked keys, destructive and network commands."
+2026-12-19T01:36:39.246987Z,reforge-dh-installinitramfs,0.1.0,0,0,,Preview Debian dh_installinitramfs hook installation and update-initramfs trigger requests.
+2026-12-19T01:41:16.730123Z,fusuma-palette,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Palettes made from one seed colour in OKLCH, with every text colour checked to be readable on what it sits on (std)"
+2026-12-19T01:41:30.96836Z,eidos-persona-build,0.9.2,0,0,,"Compiles Eidos agent personas into a Rust application at build time. An application's build script adds each persona from its manifest, or from the persona crates it lists as dependencies, and writes…"
+2026-12-19T01:44:08.120768Z,nsh-icons-memory,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Memory Icons for NSH: publisher SVG documents and static poses
+2026-12-19T01:46:47.050241Z,ironrdp-rdpev-native,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Native media pipeline for the IronRDP TSMF (MS-RDPEV) and multimedia redirection clients
+2026-12-19T01:46:47.452916Z,ironrdp-teamsredir-native,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Native backends for the IronRDP Microsoft Teams media optimization channels
+2026-12-19T01:47:56.338554Z,reforge-dh-installifupdown,0.1.0,0,0,,Preview the network hook paths and permissions requested by Debian dh_installifupdown.
+2026-12-19T01:51:23.352872Z,fusuma-doctor,0.3.0,0,0,https://github.com/FusumaLabs/fusuma,"Checks that a machine can build and run Fusuma apps for desktop, web, Android, iOS, Linux phones, ESP32 and other microcontrollers, and says what to install when it can not"
+2026-12-19T01:51:32.419901Z,eidos-state-machine,0.2.2,0,0,,Generic async state machine framework for Tokio
+2026-12-19T01:53:12.091518Z,mf-protocol,0.1.7,0,0,https://github.com/linw1995/miniflow,Shared HTTP and WebSocket wire contract for miniflow workflow and chat servers
+2026-12-19T01:54:08.593543Z,nsh-icons-meteor-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Meteor Icons for NSH: publisher SVG documents and static poses
+2026-12-19T02:00:26.875399Z,reforge-dh-ucf,0.1.0,0,0,,Preview Debian dh_ucf dependency and maintainer script requests for resolved configuration file pairs.
+2026-12-19T02:01:41.231465Z,kale-core,0.3.0,0,0,https://github.com/cloudwalkerlabs/reactive,Fine-grained reactive runtime for Kale.
+2026-12-19T02:01:44.315539Z,kale-resources-build,0.3.0,0,0,https://github.com/cloudwalkerlabs/reactive,Build-time asset and localization generation for Kale.
+2026-12-19T02:01:48.084447Z,kale-resources,0.3.0,0,0,https://github.com/cloudwalkerlabs/reactive,Runtime assets and localization for Kale.
+2026-12-19T02:04:08.089497Z,nsh-icons-mi,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Mono Icons for NSH: publisher SVG documents and static poses
+2026-12-19T02:05:00.506599Z,xen-wayland-handle,0.1.0-dev.2,0,0,https://github.com/axxa-dev/Xen,"Window handle of a Wayland surface, used by the XEN UI engine; not an application API"
+2026-12-19T02:05:05.488729Z,xen-x11-handle,0.1.0-dev.2,0,0,https://github.com/axxa-dev/Xen,"Window handle of an X11 window, used by the XEN UI engine; not an application API"
+2026-12-19T02:05:07.767371Z,xen-win32,0.1.0-dev.2,0,0,https://github.com/axxa-dev/Xen,"A Win32 window and its message loop behind a safe interface, used by the XEN UI engine; not an application API"
+2026-12-19T02:05:09.886926Z,xen-appkit,0.1.0-dev.2,0,0,https://github.com/axxa-dev/Xen,"An AppKit window and its event loop behind a safe interface, used by the XEN UI engine; not an application API"
+2026-12-19T02:06:43.362571Z,crucible-ui,1.2.1,0,0,https://github.com/cruciblerust/crucible,"Crucible's terminal UI: the screen, its presenters and the live views every side draws a run with"
+2026-12-19T02:06:48.612916Z,crucible-js,1.2.1,0,0,https://github.com/cruciblerust/crucible,"Crucible's JavaScript side: its own JavaScript runner, built in, for a project's Vitest-style tests, Vue single-file components included, run on the project's own node and Vite"
+2026-12-19T02:11:56.358914Z,reforge-dh-installmime,0.1.0,0,0,,Preview Debian dh_installmime destinations and permissions for mime and sharedmimeinfo files.
+2026-12-19T02:14:08.418751Z,nsh-icons-mingcute,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,MingCute Icons for NSH: publisher SVG documents and static poses
+2026-12-19T02:16:59.274385Z,blasto,0.1.0,0,0,https://github.com/blasto333/blasto,Compiler and command-line tools for Blasto
