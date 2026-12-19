@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T07:20:19.591695Z,NewTerm,0.1.4,0,0,https://github.com/cbeust/new-term,"A modern, keyboard-first terminal emulator powered by libghostty-vt and Vizia"
+2026-12-19T07:22:25.61641Z,manifold-project-js,0.2.6,0,0,https://github.com/ShamanicArts/manifold,Pure-Rust PsychoScript control-thread runtime and packaged JS/TS device host for Manifold (strictly off the audio thread).
+2026-12-19T07:23:22.801243Z,grpc-compio-build,0.1.1,0,0,https://github.com/mattisonchao/grpc-compio,"Code generation for grpc-compio services from .proto files, similar to tonic-build"
+2026-12-19T07:23:36.821484Z,grpc-compio,0.1.1,0,0,https://github.com/mattisonchao/grpc-compio,A gRPC framework for compio's thread-per-core runtime: per-core !Send handlers over HTTP/2 and HTTP/3
+2026-12-19T07:23:37.005644Z,vibeguard-runtime,2.4.0,0,0,https://github.com/majiayu000/vibeguard,"Native coding-agent hooks for Claude Code, Codex and Grok, with installation diagnostics"
+2026-12-19T07:23:45.844162Z,grpc-compio-health,0.1.1,0,0,https://github.com/mattisonchao/grpc-compio,The gRPC health checking service (grpc.health.v1) for grpc-compio
+2026-12-19T07:23:48.585683Z,finance-query-massive,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Massive provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T07:23:49.86022Z,grpc-compio-reflection,0.1.1,0,0,https://github.com/mattisonchao/grpc-compio,The gRPC server reflection service (v1 and v1alpha) for grpc-compio
+2026-12-19T07:24:18.068409Z,bevy_mmo_fx,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Prefab instantiation, glass and glow materials, particle systems and emitters."
+2026-12-19T07:24:41.068302Z,rtao-upstream-alloy-eip7702,0.6.3,0,0,https://github.com/alloy-rs/eips,Implementation of EIP-7702 type definitions
+2026-12-19T07:25:46.908004Z,bevy_mmo_ui,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Atlas slicing, tinting, XML layout interpretation, skins and browser text input."
+2026-12-19T07:27:13.951994Z,bevy_mmo_audio,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"UnityWeb audio extraction, playback layers and scene music state machine."
+2026-12-19T07:28:10.219101Z,bombyx-pouw,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Consensus binding of Bombyx PoUW certificates: certificate envelope of the forked zk-pow v2 proof system, header mapping, statement commitment, and profile rules (no Pearl code dependency)"
+2026-12-19T07:28:22.412885Z,bevy_mmo_camera,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Orbit camera input conversion, turn smoothing, occlusion probes and view markers."
+2026-12-19T07:28:38.421914Z,hexga_core_utils,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,Shared no-std traits and types
+2026-12-19T07:28:40.710937Z,hexga_graphics_macro,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,Small Rust-syntax to WGSL macro for Hexga shaders
+2026-12-19T07:28:41.259657Z,hexga_io_macro,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,"Proc macros for hexga_io, to embed files in the binary: `map_on_file!`, `map_on_dir!`, `include_dir_for_wasm!`..."
+2026-12-19T07:28:57.60386Z,bevy_mmo_nav,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Ground height and blocking queries, detour caches and a pathfinding FFI bridge."
+2026-12-19T07:29:07.120719Z,hexga_bit_set,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,"Collections for bit oriented data like BitSet, BitArray"
+2026-12-19T07:29:08.237094Z,hexga_time,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,"Time and duration unit type, with conversion to seconds, minutes, days..."
+2026-12-19T07:31:28.320781Z,mxwire-server,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"Async Tokio SMTP server (ports 25, 465, 587) with STARTTLS, AUTH, virtual routing, rate limiting, and mxshield hooks"
+2026-12-19T07:32:25.901089Z,bevy_mmo_net,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Binary websocket frames, in-flight requests, browser entry bridge and platform sign-in."
+2026-12-19T07:33:06.220168Z,manifold-plugin-host,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Shared plug-in graph host runtime, lock-free mailboxes, capture staging, and script dispatch for CLAP and VST3 adapters."
+2026-12-19T07:33:43.502702Z,finance-query-nasdaq,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Nasdaq provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T07:34:00.162148Z,aunutg,0.2.0,0,0,https://github.com/AunuCore/AunuTG,"AunuTG — a clean, typed Telegram Bot API client library for Rust with complete Bot API 10.5 coverage: every type and method, builder-style calls, polling and webhook transports, flood-control retries…"
+2026-12-19T07:34:41.112664Z,rtao-upstream-alloy-eip7928,0.3.4,0,0,https://github.com/alloy-rs/eips,Implementation of EIP-7928 type definitions
+2026-12-19T07:36:42.201841Z,ifc-lite-city-model,35.0.0,0,0,https://github.com/LTplus-AG/ifc-lite,Bounded owned CityJSON parsing and shared Rust tessellation
+2026-12-19T07:38:40.796Z,mxwire-client,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"Async outbound SMTP & LMTP (RFC 2033) client with Hickory MX/A/AAAA routing, MTA-STS/DANE, DKIM, and RFC 3464 DSN"
+2026-12-19T07:38:54.726814Z,bombyx-wallet,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx wallet library: keys, node RPC client, order drafts, off-chain authorizations, and order actions"
+2026-12-19T07:39:10.264389Z,rill-intelligence,1.10.0,0,0,https://github.com/hello-yunshu/rill-ml,Bounded contextual intelligence primitives for RillML applications
+2026-12-19T07:40:25.774171Z,world3d,0.1.0,0,0,https://github.com/0xhappyboy/world3d,"A Rust 3D geometry kernel supporting both voxel and B-Rep representations, with primitive construction, boolean operations, measurement, tessellation, and STEP export."
+2026-12-19T07:40:55.448811Z,bevy_mmo_render,0.1.0,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Post processing, volumetric fog, SSAO, water reflection, world weather and offscreen capture."
+2026-12-19T07:43:42.090687Z,finance-query-openfigi,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,OpenFIGI provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T07:43:58.804307Z,manifold-audio,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"One-line entry point to the Manifold MIT-licensed audio engine: real-time graph core, custom-node contract, and optional DSP packs."
+2026-12-19T07:44:41.06473Z,rtao-upstream-alloy-json-abi,1.7.3,0,0,https://github.com/alloy-rs/core,Full Ethereum JSON-ABI implementation
+2026-12-19T07:45:42.882504Z,commonware-coding-reed-solomon,0.0.1,0,0,https://github.com/commonwarexyz/monorepo/tree/main/coding/reed-solomon,Encode and recover Reed-Solomon shards over GF(2^16) with commonware-simd.
+2026-12-19T07:48:02.400404Z,mxwire-cli,0.1.0,0,0,https://github.com/foisalislambd/mxwire,Standalone mxwire MTA daemon and operator CLI
+2026-12-19T07:48:22.478206Z,tauri-plugin-understudy,0.1.1,0,0,https://github.com/ahpxex/understudy,"Understudy: drive a Tauri app from code — an authenticated loopback endpoint for end-to-end tests and agents, with isolated launches that never take focus. Debug builds only."
+2026-12-19T07:49:43.498747Z,bombyx,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Rust SDK for Bombyx: keys, payments, contract deployment and calls, receipts and events, node RPC and the explorer API"
+2026-12-19T07:50:35.086369Z,envcrew,0.4.0,0,0,https://github.com/amanullah01/envcrew,"Commit encrypted .env secrets to Git using your team's GitHub SSH keys — zero cloud, zero config."
+2026-12-19T07:51:07.432479Z,hexga_bit_flags,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,Bitflags utilities
+2026-12-19T07:53:42.510429Z,finance-query-wikipedia,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Wikipedia provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T07:53:52.480454Z,hexga_packing,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,"Rectangle packing: find, in a bigger rectangle, a place for smaller ones (texture atlas...), with a customizable policy"
+2026-12-19T07:54:34.659178Z,hexga_easing,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,"Easing functions (quad, cubic, elastic, bounce...), generic over the float, and an Easing enum to store them"
+2026-12-19T07:54:41.072012Z,rtao-upstream-alloy-serde,1.6.3,0,0,https://github.com/alloy-rs/alloy,Alloy serde helpers
+2026-12-19T07:56:22.352139Z,jmcomic,0.1.0,0,0,https://github.com/nasyt233/jmcomic,A small Rust library and terminal tool for JMComic search and downloads.
+2026-12-19T07:56:23.432697Z,barnacle_proto,0.1.9,0,0,https://github.com/rusty-crab-labs/barnacle,Protobuf ingest contract between the barnacle CLI and the Barnacle control plane
+2026-12-19T07:58:44.762827Z,rupos,0.3.0,0,0,https://github.com/Addereum/rust-portscanner,"Fast port scanner with TUI, export and more"
+2026-12-19T08:00:21.354949Z,bombyx-contract-test,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Contract test framework: Sandbox (the same deploy/call code as a node) plus helpers for building wasm, encoding instructions, and PDAs"
+2026-12-19T08:01:09.28266Z,hexga_animation_core,0.0.14-beta.0,0,0,https://github.com/Thomas-Mewily/hexga,"Animations of any value: keyframes, interpolation and players. No rendering: see hexga_animation"
+2026-12-19T08:02:05.889725Z,graphar-mapped,0.1.0,0,0,https://git.gunnar.rs/nordisk/graphar-mapped,"Integer graphs in the GraphAr layout, read in place from mapped Arrow IPC chunks"
+2026-12-19T08:03:43.040702Z,finance-query-worldbank,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,World Bank provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T08:04:41.093669Z,rtao-upstream-alloy-trie,0.9.8,0,0,https://github.com/alloy-rs/trie,Fast Merkle-Patricia Trie (MPT) state root calculator and proof generator for prefix-sorted nibbles
+2026-12-19T08:08:41.727102Z,mxshield-core,0.1.0,0,0,https://github.com/foisalislambd/mxshield,"Core MIME parser, rule pipeline, and symbol scoring engine for mxshield"
+2026-12-19T08:11:02.262167Z,chematic-elements,1.3.10,0,0,https://github.com/kent-tokyo/chematic,Chemical element properties for chematic
+2026-12-19T08:11:07.709275Z,bombyx-gateway,0.1.1,0,0,https://github.com/BombyxNetwork/bombyx,"Bombyx task gateway: stores micro-batch inputs and results, and signs availability confirmations"
+2026-12-19T08:13:48.923562Z,finance-query-yahoo,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Yahoo Finance provider for finance-query. Internal crate: depend on finance-query instead
+2026-12-19T08:14:41.072826Z,rtao-upstream-sp-io,41.0.1,0,0,https://github.com/paritytech/polkadot-sdk.git,I/O for Substrate runtimes
+2026-12-19T08:15:23.109258Z,chematic-nuclear-data,1.3.10,0,0,https://github.com/kent-tokyo/chematic,NUBASE2020 ground-state half-life and mass data for chematic
+2026-12-19T08:15:42.053169Z,mxshield-auth,0.1.0,0,0,https://github.com/foisalislambd/mxshield,"SPF, DKIM, DMARC, ARC authentication and DNSBL/RBL/SURBL reputation checks for mxshield"

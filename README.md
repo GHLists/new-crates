@@ -8,70 +8,74 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 07:19 UTC
+## Latest list — 2026-12-19 08:18 UTC
 
-New crates published between 2026-12-19 06:18 UTC and 2026-12-19 07:19 UTC.
+New crates published between 2026-12-19 07:19 UTC and 2026-12-19 08:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T07-19-06-795242Z.csv)
+[Full CSV](data/new-crates-2026-12-19T08-18-57-947912Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 06:19:10 | [manifold-pack-main](https://crates.io/crates/manifold-pack-main) | 0.2.6 | 0 | Dynamically loadable manifold-node-v1 pack hosting the Main additive/sample voi… |
-| 2026-12-19 06:23:43 | [finance-query-fiscaldata](https://crates.io/crates/finance-query-fiscaldata) | 4.0.0-rc.1 | 0 | Treasury FiscalData provider for finance-query. Internal crate: enable the matc… |
-| 2026-12-19 06:24:41 | [rtao-upstream-alloy-primitives](https://crates.io/crates/rtao-upstream-alloy-primitives) | 1.7.3 | 0 | Ethereum primitive types |
-| 2026-12-19 06:24:55 | [businnect](https://crates.io/crates/businnect) | 0.0.1 | 0 | Businnect SDK for Rust: posts, comments, votes, blog articles, image uploads, g… |
-| 2026-12-19 06:25:38 | [mailox-api](https://crates.io/crates/mailox-api) | 0.1.0 | 0 | Axum REST API, OAuth2/OIDC, Admin Console UI, JMAP/DAV Webmail UI, and Autodisc… |
-| 2026-12-19 06:26:22 | [block-puzzle-torture](https://crates.io/crates/block-puzzle-torture) | 0.1.0 | 0 | Zero-dependency Rust core for Block Puzzle Torture: polyomino geometry, exact-c… |
-| 2026-12-19 06:26:44 | [cm-aesgcm](https://crates.io/crates/cm-aesgcm) | 0.1.0 | 0 | AES-GCM (FIPS 197, NIST SP 800-38D) authenticated encryption with no dependenci… |
-| 2026-12-19 06:26:46 | [cm-mldsa](https://crates.io/crates/cm-mldsa) | 0.1.0 | 0 | ML-DSA (FIPS 204) digital signatures with no dependencies |
-| 2026-12-19 06:26:49 | [cm-mlkem](https://crates.io/crates/cm-mlkem) | 0.1.0 | 0 | ML-KEM (FIPS 203) key encapsulation with no dependencies |
-| 2026-12-19 06:26:52 | [cm-slhdsa](https://crates.io/crates/cm-slhdsa) | 0.1.0 | 0 | SLH-DSA (FIPS 205) stateless hash-based digital signatures with no dependencies |
-| 2026-12-19 06:29:40 | [manifold-services](https://crates.io/crates/manifold-services) | 0.2.6 | 0 | Off-audio-thread OSC, OSCQuery, UDP/TCP, and MIT Link clock services for Manifo… |
-| 2026-12-19 06:31:34 | [pingo-geometry](https://crates.io/crates/pingo-geometry) | 0.1.0 | 0 | Lightweight 2D points, vectors, rectangles and affine transforms for Pingo |
-| 2026-12-19 06:31:37 | [pingo](https://crates.io/crates/pingo) | 0.1.0 | 0 | A Rust ecosystem for 2D graphics and typography. |
-| 2026-12-19 06:33:47 | [finance-query-fmp](https://crates.io/crates/finance-query-fmp) | 4.0.0-rc.1 | 0 | Financial Modeling Prep provider for finance-query. Internal crate: enable the… |
-| 2026-12-19 06:34:41 | [rtao-upstream-nybbles](https://crates.io/crates/rtao-upstream-nybbles) | 0.4.8 | 0 | Efficient nibble-sized (4-bit) byte sequence data structure |
-| 2026-12-19 06:34:44 | [rccwbgt](https://crates.io/crates/rccwbgt) | 0.2.0 | 0 | Outdoor wet-bulb globe temperature (WBGT) from weather station observations usi… |
-| 2026-12-19 06:35:35 | [mailox-cli](https://crates.io/crates/mailox-cli) | 0.1.0 | 0 | Main CLI and server entrypoint binary for the Mailox Rust mail suite |
-| 2026-12-19 06:38:16 | [rustydemon-mdx](https://crates.io/crates/rustydemon-mdx) | 0.10.0 | 0 | Rust library for reading MDX models (Warcraft III and Reforged) |
-| 2026-12-19 06:39:11 | [bevy_mmo_core](https://crates.io/crates/bevy_mmo_core) | 0.1.0 | 0 | ASTC / BC7 texture loading, mip generation, and keyframe curve sampling. |
-| 2026-12-19 06:39:34 | [bevy_mmo_terrain](https://crates.io/crates/bevy_mmo_terrain) | 0.1.0 | 0 | Height fields, layered terrain, scenery batching, grass, scene assembly. |
-| 2026-12-19 06:39:45 | [bevy_mmo_avatar](https://crates.io/crates/bevy_mmo_avatar) | 0.1.0 | 0 | Skeleton binding, pose blending, toon ramps, and in-window model previews. |
-| 2026-12-19 06:40:11 | [manifold-ui](https://crates.io/crates/manifold-ui) | 0.2.6 | 0 | Presentation-only egui client (ProjectView) for Manifold audio instruments and… |
-| 2026-12-19 06:43:42 | [finance-query-frankfurter](https://crates.io/crates/finance-query-frankfurter) | 4.0.0-rc.1 | 0 | Frankfurter provider for finance-query. Internal crate: enable the matching fin… |
-| 2026-12-19 06:43:57 | [bombyx-contract](https://crates.io/crates/bombyx-contract) | 0.1.1 | 0 | Bombyx contract SDK: host functions, account handles, PDA, CPI, codecs, and ent… |
-| 2026-12-19 06:44:22 | [bombyx-primitives](https://crates.io/crates/bombyx-primitives) | 0.1.1 | 0 | Bombyx consensus primitives: domain-separated hashes, amounts, emission schedul… |
-| 2026-12-19 06:44:41 | [rtao-upstream-sp-state-machine](https://crates.io/crates/rtao-upstream-sp-state-machine) | 0.46.0 | 0 | Substrate State Machine |
-| 2026-12-19 06:44:47 | [bombyx-crypto](https://crates.io/crates/bombyx-crypto) | 0.1.1 | 0 | Bombyx post-quantum authorization: ML-DSA-87 signatures, spending policies, and… |
-| 2026-12-19 06:45:12 | [bombyx-tx](https://crates.io/crates/bombyx-tx) | 0.1.1 | 0 | Bombyx transactions: canonical serialization, structure, signature digests, and… |
-| 2026-12-19 06:45:30 | [bombyx-vm](https://crates.io/crates/bombyx-vm) | 0.1.1 | 0 | Bombyx contract executor: wasmi interpretation, metering, account permissions,… |
-| 2026-12-19 06:45:51 | [bombyx-channel](https://crates.io/crates/bombyx-channel) | 0.1.1 | 0 | Bombyx ML-KEM-768 encrypted transport: P2P handshake and frames, and gateway/po… |
-| 2026-12-19 06:48:42 | [tgmedia](https://crates.io/crates/tgmedia) | 0.1.0 | 0 | Read Telegram Desktop media caches |
-| 2026-12-19 06:50:19 | [mcp-ward](https://crates.io/crates/mcp-ward) | 0.1.0 | 0 | Runtime MCP security proxy & anti rug-pull firewall: SHA-256 tool schema pinnin… |
-| 2026-12-19 06:50:44 | [manifold-editor](https://crates.io/crates/manifold-editor) | 0.2.6 | 0 | Cross-platform WebView editor host for Manifold authored web plug-in faces. |
-| 2026-12-19 06:51:16 | [mxwire-auth](https://crates.io/crates/mxwire-auth) | 0.1.0 | 0 | SPF (RFC 7208), DKIM (RFC 6376 Ed25519+RSA), DMARC (RFC 7489), and Argon2id/Pos… |
-| 2026-12-19 06:53:42 | [finance-query-fred](https://crates.io/crates/finance-query-fred) | 4.0.0-rc.1 | 0 | FRED provider for finance-query. Internal crate: enable the matching finance-qu… |
-| 2026-12-19 06:54:41 | [rtao-upstream-subxt-rpcs](https://crates.io/crates/rtao-upstream-subxt-rpcs) | 0.51.1 | 0 | Make RPC calls to Substrate based nodes |
-| 2026-12-19 06:56:26 | [bombyx-consensus](https://crates.io/crates/bombyx-consensus) | 0.1.1 | 0 | Bombyx block headers, blocks, work verification interface, and stateless block… |
-| 2026-12-19 06:56:48 | [mailtd](https://crates.io/crates/mailtd) | 3.0.0 | 0 | Async Rust client for Mail.td mailboxes and private email testing |
-| 2026-12-19 06:56:59 | [scalarfx_db](https://crates.io/crates/scalarfx_db) | 0.1.0 | 0 | Persistence for scalarfx: users, broker accounts and API keys (PostgreSQL or lo… |
-| 2026-12-19 06:57:45 | [mxwire-proto](https://crates.io/crates/mxwire-proto) | 0.1.0 | 0 | RFC 5321/5322/4954/3207 SMTP protocol parser, state machine, and ESMTP codec |
-| 2026-12-19 06:58:00 | [scalarfx_api](https://crates.io/crates/scalarfx_api) | 0.1.0 | 0 | Client-facing scalarfx API: REST/WebSocket/UDP/gRPC transports over a wire-agno… |
-| 2026-12-19 06:58:43 | [scalarfx_sdk](https://crates.io/crates/scalarfx_sdk) | 0.1.1 | 0 | Typed REST client SDK for the scalarfx MetaTrader 5 core-node API |
-| 2026-12-19 06:59:16 | [sparse-engram-gpu](https://crates.io/crates/sparse-engram-gpu) | 12.2.0 | 0 | Cross-platform wgpu GPU compute accelerator for sparse-engram implementing SdrA… |
-| 2026-12-19 07:01:19 | [manifold-native-gui](https://crates.io/crates/manifold-native-gui) | 0.2.6 | 0 | Zero-WebView native plug-in view: the standard Manifold egui ProjectView drawn… |
-| 2026-12-19 07:03:43 | [finance-query-gdelt](https://crates.io/crates/finance-query-gdelt) | 4.0.0-rc.1 | 0 | GDELT provider for finance-query. Internal crate: enable the matching finance-q… |
-| 2026-12-19 07:04:41 | [rtao-upstream-alloy-eip2124](https://crates.io/crates/rtao-upstream-alloy-eip2124) | 0.2.0 | 0 | Fork identifier for chain compatibility checks |
-| 2026-12-19 07:05:00 | [piccat-health](https://crates.io/crates/piccat-health) | 0.0.0 | 0 | A health checker of Piccat |
-| 2026-12-19 07:06:57 | [bombyx-orders](https://crates.io/crates/bombyx-orders) | 0.1.1 | 0 | Bombyx native order consensus rules: OrderEscrow / BondSlice state transitions… |
-| 2026-12-19 07:07:54 | [nbt2](https://crates.io/crates/nbt2) | 0.0.1 | 0 | NBT and SNBT library prioritizing vanilla-parity and multi-version compatibilit… |
-| 2026-12-19 07:09:04 | [nexustech-peppol](https://crates.io/crates/nexustech-peppol) | 0.1.0 | 0 | Validate PINT A-NZ (Peppol) UBL invoices and credit notes offline: UBL 2.1 XSD,… |
-| 2026-12-19 07:09:47 | [mxwire-queue](https://crates.io/crates/mxwire-queue) | 0.1.0 | 0 | Persistent, crash-safe asynchronous mail queue and exponential-backoff retry sc… |
-| 2026-12-19 07:11:51 | [manifold-native](https://crates.io/crates/manifold-native) | 0.2.6 | 0 | Native audio host preparation and execution runtime for manifold-core. |
-| 2026-12-19 07:13:42 | [finance-query-kraken](https://crates.io/crates/finance-query-kraken) | 4.0.0-rc.1 | 0 | Kraken provider for finance-query. Internal crate: enable the matching finance-… |
-| 2026-12-19 07:14:41 | [rtao-upstream-alloy-eip2930](https://crates.io/crates/rtao-upstream-alloy-eip2930) | 0.2.3 | 0 | Implementation of EIP-2930 type definitions |
-| 2026-12-19 07:15:46 | [mxwire-tls](https://crates.io/crates/mxwire-tls) | 0.1.0 | 0 | TLS policy engine (rustls), MTA-STS (RFC 8461), and DANE TLSA (RFC 7672) verifi… |
-| 2026-12-19 07:17:36 | [bombyx-chain](https://crates.io/crates/bombyx-chain) | 0.1.1 | 0 | Bombyx UTXO set, contextual block validation, chain selection, and reorgs |
+| 2026-12-19 07:20:19 | [NewTerm](https://crates.io/crates/NewTerm) | 0.1.4 | 0 | A modern, keyboard-first terminal emulator powered by libghostty-vt and Vizia |
+| 2026-12-19 07:22:25 | [manifold-project-js](https://crates.io/crates/manifold-project-js) | 0.2.6 | 0 | Pure-Rust PsychoScript control-thread runtime and packaged JS/TS device host fo… |
+| 2026-12-19 07:23:22 | [grpc-compio-build](https://crates.io/crates/grpc-compio-build) | 0.1.1 | 0 | Code generation for grpc-compio services from .proto files, similar to tonic-bu… |
+| 2026-12-19 07:23:36 | [grpc-compio](https://crates.io/crates/grpc-compio) | 0.1.1 | 0 | A gRPC framework for compio's thread-per-core runtime: per-core !Send handlers… |
+| 2026-12-19 07:23:37 | [vibeguard-runtime](https://crates.io/crates/vibeguard-runtime) | 2.4.0 | 0 | Native coding-agent hooks for Claude Code, Codex and Grok, with installation di… |
+| 2026-12-19 07:23:45 | [grpc-compio-health](https://crates.io/crates/grpc-compio-health) | 0.1.1 | 0 | The gRPC health checking service (grpc.health.v1) for grpc-compio |
+| 2026-12-19 07:23:48 | [finance-query-massive](https://crates.io/crates/finance-query-massive) | 4.0.0-rc.1 | 0 | Massive provider for finance-query. Internal crate: enable the matching finance… |
+| 2026-12-19 07:23:49 | [grpc-compio-reflection](https://crates.io/crates/grpc-compio-reflection) | 0.1.1 | 0 | The gRPC server reflection service (v1 and v1alpha) for grpc-compio |
+| 2026-12-19 07:24:18 | [bevy_mmo_fx](https://crates.io/crates/bevy_mmo_fx) | 0.1.0 | 0 | Prefab instantiation, glass and glow materials, particle systems and emitters. |
+| 2026-12-19 07:24:41 | [rtao-upstream-alloy-eip7702](https://crates.io/crates/rtao-upstream-alloy-eip7702) | 0.6.3 | 0 | Implementation of EIP-7702 type definitions |
+| 2026-12-19 07:25:46 | [bevy_mmo_ui](https://crates.io/crates/bevy_mmo_ui) | 0.1.0 | 0 | Atlas slicing, tinting, XML layout interpretation, skins and browser text input. |
+| 2026-12-19 07:27:13 | [bevy_mmo_audio](https://crates.io/crates/bevy_mmo_audio) | 0.1.0 | 0 | UnityWeb audio extraction, playback layers and scene music state machine. |
+| 2026-12-19 07:28:10 | [bombyx-pouw](https://crates.io/crates/bombyx-pouw) | 0.1.1 | 0 | Consensus binding of Bombyx PoUW certificates: certificate envelope of the fork… |
+| 2026-12-19 07:28:22 | [bevy_mmo_camera](https://crates.io/crates/bevy_mmo_camera) | 0.1.0 | 0 | Orbit camera input conversion, turn smoothing, occlusion probes and view marker… |
+| 2026-12-19 07:28:38 | [hexga_core_utils](https://crates.io/crates/hexga_core_utils) | 0.0.14-beta.0 | 0 | Shared no-std traits and types |
+| 2026-12-19 07:28:40 | [hexga_graphics_macro](https://crates.io/crates/hexga_graphics_macro) | 0.0.14-beta.0 | 0 | Small Rust-syntax to WGSL macro for Hexga shaders |
+| 2026-12-19 07:28:41 | [hexga_io_macro](https://crates.io/crates/hexga_io_macro) | 0.0.14-beta.0 | 0 | Proc macros for hexga_io, to embed files in the binary: `map_on_file!`, `map_on… |
+| 2026-12-19 07:28:57 | [bevy_mmo_nav](https://crates.io/crates/bevy_mmo_nav) | 0.1.0 | 0 | Ground height and blocking queries, detour caches and a pathfinding FFI bridge. |
+| 2026-12-19 07:29:07 | [hexga_bit_set](https://crates.io/crates/hexga_bit_set) | 0.0.14-beta.0 | 0 | Collections for bit oriented data like BitSet, BitArray |
+| 2026-12-19 07:29:08 | [hexga_time](https://crates.io/crates/hexga_time) | 0.0.14-beta.0 | 0 | Time and duration unit type, with conversion to seconds, minutes, days... |
+| 2026-12-19 07:31:28 | [mxwire-server](https://crates.io/crates/mxwire-server) | 0.1.0 | 0 | Async Tokio SMTP server (ports 25, 465, 587) with STARTTLS, AUTH, virtual routi… |
+| 2026-12-19 07:32:25 | [bevy_mmo_net](https://crates.io/crates/bevy_mmo_net) | 0.1.0 | 0 | Binary websocket frames, in-flight requests, browser entry bridge and platform… |
+| 2026-12-19 07:33:06 | [manifold-plugin-host](https://crates.io/crates/manifold-plugin-host) | 0.2.6 | 0 | Shared plug-in graph host runtime, lock-free mailboxes, capture staging, and sc… |
+| 2026-12-19 07:33:43 | [finance-query-nasdaq](https://crates.io/crates/finance-query-nasdaq) | 4.0.0-rc.1 | 0 | Nasdaq provider for finance-query. Internal crate: enable the matching finance-… |
+| 2026-12-19 07:34:00 | [aunutg](https://crates.io/crates/aunutg) | 0.2.0 | 0 | AunuTG — a clean, typed Telegram Bot API client library for Rust with complete… |
+| 2026-12-19 07:34:41 | [rtao-upstream-alloy-eip7928](https://crates.io/crates/rtao-upstream-alloy-eip7928) | 0.3.4 | 0 | Implementation of EIP-7928 type definitions |
+| 2026-12-19 07:36:42 | [ifc-lite-city-model](https://crates.io/crates/ifc-lite-city-model) | 35.0.0 | 0 | Bounded owned CityJSON parsing and shared Rust tessellation |
+| 2026-12-19 07:38:40 | [mxwire-client](https://crates.io/crates/mxwire-client) | 0.1.0 | 0 | Async outbound SMTP & LMTP (RFC 2033) client with Hickory MX/A/AAAA routing, MT… |
+| 2026-12-19 07:38:54 | [bombyx-wallet](https://crates.io/crates/bombyx-wallet) | 0.1.1 | 0 | Bombyx wallet library: keys, node RPC client, order drafts, off-chain authoriza… |
+| 2026-12-19 07:39:10 | [rill-intelligence](https://crates.io/crates/rill-intelligence) | 1.10.0 | 0 | Bounded contextual intelligence primitives for RillML applications |
+| 2026-12-19 07:40:25 | [world3d](https://crates.io/crates/world3d) | 0.1.0 | 0 | A Rust 3D geometry kernel supporting both voxel and B-Rep representations, with… |
+| 2026-12-19 07:40:55 | [bevy_mmo_render](https://crates.io/crates/bevy_mmo_render) | 0.1.0 | 0 | Post processing, volumetric fog, SSAO, water reflection, world weather and offs… |
+| 2026-12-19 07:43:42 | [finance-query-openfigi](https://crates.io/crates/finance-query-openfigi) | 4.0.0-rc.1 | 0 | OpenFIGI provider for finance-query. Internal crate: enable the matching financ… |
+| 2026-12-19 07:43:58 | [manifold-audio](https://crates.io/crates/manifold-audio) | 0.2.6 | 0 | One-line entry point to the Manifold MIT-licensed audio engine: real-time graph… |
+| 2026-12-19 07:44:41 | [rtao-upstream-alloy-json-abi](https://crates.io/crates/rtao-upstream-alloy-json-abi) | 1.7.3 | 0 | Full Ethereum JSON-ABI implementation |
+| 2026-12-19 07:45:42 | [commonware-coding-reed-solomon](https://crates.io/crates/commonware-coding-reed-solomon) | 0.0.1 | 0 | Encode and recover Reed-Solomon shards over GF(2^16) with commonware-simd. |
+| 2026-12-19 07:48:02 | [mxwire-cli](https://crates.io/crates/mxwire-cli) | 0.1.0 | 0 | Standalone mxwire MTA daemon and operator CLI |
+| 2026-12-19 07:48:22 | [tauri-plugin-understudy](https://crates.io/crates/tauri-plugin-understudy) | 0.1.1 | 0 | Understudy: drive a Tauri app from code — an authenticated loopback endpoint fo… |
+| 2026-12-19 07:49:43 | [bombyx](https://crates.io/crates/bombyx) | 0.1.1 | 0 | Rust SDK for Bombyx: keys, payments, contract deployment and calls, receipts an… |
+| 2026-12-19 07:50:35 | [envcrew](https://crates.io/crates/envcrew) | 0.4.0 | 0 | Commit encrypted .env secrets to Git using your team's GitHub SSH keys — zero c… |
+| 2026-12-19 07:51:07 | [hexga_bit_flags](https://crates.io/crates/hexga_bit_flags) | 0.0.14-beta.0 | 0 | Bitflags utilities |
+| 2026-12-19 07:53:42 | [finance-query-wikipedia](https://crates.io/crates/finance-query-wikipedia) | 4.0.0-rc.1 | 0 | Wikipedia provider for finance-query. Internal crate: enable the matching finan… |
+| 2026-12-19 07:53:52 | [hexga_packing](https://crates.io/crates/hexga_packing) | 0.0.14-beta.0 | 0 | Rectangle packing: find, in a bigger rectangle, a place for smaller ones (textu… |
+| 2026-12-19 07:54:34 | [hexga_easing](https://crates.io/crates/hexga_easing) | 0.0.14-beta.0 | 0 | Easing functions (quad, cubic, elastic, bounce...), generic over the float, and… |
+| 2026-12-19 07:54:41 | [rtao-upstream-alloy-serde](https://crates.io/crates/rtao-upstream-alloy-serde) | 1.6.3 | 0 | Alloy serde helpers |
+| 2026-12-19 07:56:22 | [jmcomic](https://crates.io/crates/jmcomic) | 0.1.0 | 0 | A small Rust library and terminal tool for JMComic search and downloads. |
+| 2026-12-19 07:56:23 | [barnacle_proto](https://crates.io/crates/barnacle_proto) | 0.1.9 | 0 | Protobuf ingest contract between the barnacle CLI and the Barnacle control plane |
+| 2026-12-19 07:58:44 | [rupos](https://crates.io/crates/rupos) | 0.3.0 | 0 | Fast port scanner with TUI, export and more |
+| 2026-12-19 08:00:21 | [bombyx-contract-test](https://crates.io/crates/bombyx-contract-test) | 0.1.1 | 0 | Contract test framework: Sandbox (the same deploy/call code as a node) plus hel… |
+| 2026-12-19 08:01:09 | [hexga_animation_core](https://crates.io/crates/hexga_animation_core) | 0.0.14-beta.0 | 0 | Animations of any value: keyframes, interpolation and players. No rendering: se… |
+| 2026-12-19 08:02:05 | [graphar-mapped](https://crates.io/crates/graphar-mapped) | 0.1.0 | 0 | Integer graphs in the GraphAr layout, read in place from mapped Arrow IPC chunks |
+| 2026-12-19 08:03:43 | [finance-query-worldbank](https://crates.io/crates/finance-query-worldbank) | 4.0.0-rc.1 | 0 | World Bank provider for finance-query. Internal crate: enable the matching fina… |
+| 2026-12-19 08:04:41 | [rtao-upstream-alloy-trie](https://crates.io/crates/rtao-upstream-alloy-trie) | 0.9.8 | 0 | Fast Merkle-Patricia Trie (MPT) state root calculator and proof generator for p… |
+| 2026-12-19 08:08:41 | [mxshield-core](https://crates.io/crates/mxshield-core) | 0.1.0 | 0 | Core MIME parser, rule pipeline, and symbol scoring engine for mxshield |
+| 2026-12-19 08:11:02 | [chematic-elements](https://crates.io/crates/chematic-elements) | 1.3.10 | 0 | Chemical element properties for chematic |
+| 2026-12-19 08:11:07 | [bombyx-gateway](https://crates.io/crates/bombyx-gateway) | 0.1.1 | 0 | Bombyx task gateway: stores micro-batch inputs and results, and signs availabil… |
+| 2026-12-19 08:13:48 | [finance-query-yahoo](https://crates.io/crates/finance-query-yahoo) | 4.0.0-rc.1 | 0 | Yahoo Finance provider for finance-query. Internal crate: depend on finance-que… |
+| 2026-12-19 08:14:41 | [rtao-upstream-sp-io](https://crates.io/crates/rtao-upstream-sp-io) | 41.0.1 | 0 | I/O for Substrate runtimes |
+| 2026-12-19 08:15:23 | [chematic-nuclear-data](https://crates.io/crates/chematic-nuclear-data) | 1.3.10 | 0 | NUBASE2020 ground-state half-life and mass data for chematic |
+| 2026-12-19 08:15:42 | [mxshield-auth](https://crates.io/crates/mxshield-auth) | 0.1.0 | 0 | SPF, DKIM, DMARC, ARC authentication and DNSBL/RBL/SURBL reputation checks for… |
 
 ## Data source
 
