@@ -1,0 +1,84 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T16:20:57.530208Z,bitloop,0.2.0,0,0,https://github.com/odonckers/botd,"Bitloop, botd's agent loop as a library: a conversation, a model provider and a loop that runs tool calls"
+2026-12-19T16:20:57.907206Z,bitloop-tools,0.2.0,0,0,https://github.com/odonckers/botd,"Workspace tools for Bitloop: read, grep, find, ls, edit, write and fetch, with their guards"
+2026-12-19T16:20:58.604571Z,botd-memory-server,0.2.0,0,0,https://github.com/odonckers/botd,Serve the memory protocol and Priming from your own memory store
+2026-12-19T16:21:00.450725Z,botd-harness,0.2.0,0,0,https://github.com/odonckers/botd,"botd's harness adapter interface, shared by every adapter"
+2026-12-19T16:21:04.224782Z,botd-harness-acp,0.2.0,0,0,https://github.com/odonckers/botd,"botd harness adapter that drives any Agent Client Protocol agent, Mistral Vibe first"
+2026-12-19T16:21:36.058425Z,vela-engine,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Vector Engine for Live Agents — a scene and simulation core with native rendering hooks
+2026-12-19T16:22:04.239703Z,qedra-adapters,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed patch sources: recorded files, commands, the Claude API"
+2026-12-19T16:22:05.099096Z,qedra-lift,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Deterministic structure lift: the concept graph of an existing codebase (modules, types, functions, dependencies)"
+2026-12-19T16:22:05.670328Z,tuml,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Models in a controlled natural language (.tuml): parser, canonical printer, patches and the canonical IR of Qedra"
+2026-12-19T16:22:06.655519Z,qedra-roundtrip,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Lift edits of generated code back into model patches, checked by regeneration"
+2026-12-19T16:22:07.258632Z,qedra-transform,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,The interpreter of model transformations written in qed's controlled natural language
+2026-12-19T16:23:01.698087Z,tree-sitter-sql-polyglot-dialect-postgres,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T16:23:35.095094Z,reforge-dh-hook-target,0.1.0,0,0,,Recognize Debian debhelper hook target names and enumerate their debian/rules variants without running make.
+2026-12-19T16:24:05.081925Z,sops-mini,0.2.5,0,0,https://github.com/rgroux/sops-mini,"SOPS-compatible encryption of YAML, JSON and binary files with age (classic and post-quantum) and OpenBao / Vault Transit keys"
+2026-12-19T16:24:06.882273Z,sops-mini-cli,0.2.5,0,0,https://github.com/rgroux/sops-mini,"Command-line tool for SOPS-compatible YAML, JSON and binary files with age and OpenBao / Vault Transit keys"
+2026-12-19T16:29:06.493728Z,idevance_common_telemetry,1.9.0,0,0,,OpenTelemetry tracing setup for IdevanceCoder services
+2026-12-19T16:29:15.192862Z,xdefend,0.2.0,0,0,https://github.com/xtarwall/xdefend,"In-app request guard for Rust web servers, no network code: a tower Layer (axum, hyper) and actix-web middleware. Observe or block (403/429), plus decoy routes, canary keys and honey records."
+2026-12-19T16:29:15.371677Z,simplehtml,0.1.0,0,0,https://github.com/IdealOS/simplehtml,"A small, bounded HTML renderer for untrusted content such as email: HTML normalized into a tree with computed styles, then laid out into paint commands."
+2026-12-19T16:29:18.067324Z,simplehtml-fonts,0.1.0,0,0,https://github.com/IdealOS/simplehtml,"Fonts for simplehtml: metric-compatible stand-ins for the faces email names most (Arial, Times, Courier, Calibri, Cambria, Georgia), under the SIL Open Font License."
+2026-12-19T16:29:19.14417Z,simplehtml-pictures,0.1.0,0,0,https://github.com/IdealOS/simplehtml,"Loading simplehtml pages' pictures: data: URLs, email attachments, local files and (optionally) the web, decoded with limits, and never fetched for email unless you say so."
+2026-12-19T16:29:19.882225Z,simplehtml-paint,0.1.0,0,0,https://github.com/IdealOS/simplehtml,"A CPU painter for simplehtml: measures text for its layout and draws its paint list into pixels, with tiny-skia and cosmic-text."
+2026-12-19T16:29:45.451593Z,ml-style-vm,0.1.0,0,0,https://github.com/MIERUNE/ml-style-vm,"Compile and evaluate MapLibre Style Spec expressions, filters, and layer properties"
+2026-12-19T16:30:50.336282Z,t3-telemetry,0.3.0,0,0,https://github.com/ehlerst/t3,"Lock-free atomic telemetry, structured NDJSON logger, and progress bar reporting for t3"
+2026-12-19T16:30:59.548605Z,t3-storage,0.3.0,0,0,https://github.com/ehlerst/t3,"High-performance local filesystem I/O, bounded buffer pool, and path-traversal guard for t3"
+2026-12-19T16:31:32.338487Z,qedra-mda,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed PIM-to-PSM lowering and cross-cutting passes
+2026-12-19T16:31:34.43849Z,vela-bake,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Offline asset baker for Vela: meshes, textures, environments, animation, audio and glTF"
+2026-12-19T16:31:37.753199Z,t3-s3-client,0.3.0,0,0,https://github.com/ehlerst/t3,"High-throughput S3 data-plane client with cached SigV4 signing, multi-endpoint load balancing, and connection pooling"
+2026-12-19T16:31:47.118569Z,waw,0.1.0,0,0,https://codeberg.org/lumi/waw,Animation program that creates videos from a simple text format
+2026-12-19T16:32:01.305691Z,instapi360,0.1.0,0,0,https://github.com/sunsided/instapi360,"Access your own Insta360 cloud media: re-exports instapi360-cloud. For the command-line tool, install instapi360-cli."
+2026-12-19T16:32:11.680859Z,t3-core,0.3.0,0,0,https://github.com/ehlerst/t3,"Core execution engine, glob/DFA filter, speculative prefix fan-out lister, sync engine, and run batch scheduler for t3"
+2026-12-19T16:32:34.289005Z,t3-cli,0.3.0,0,0,https://github.com/ehlerst/t3,t3 (Turbo 3) — Blazing-fast S3 CLI and drop-in s5cmd successor in Rust
+2026-12-19T16:33:12.611928Z,botd-harness-bitloop,0.2.0,0,0,https://github.com/odonckers/botd,"botd harness adapter that runs Bitloop, botd's own agent loop, against a model API, Mistral first"
+2026-12-19T16:33:55.464435Z,tree-sitter-sql-polyglot-dialect-redshift,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T16:35:30.280565Z,reforge-dpkg-vendor,0.1.0,0,0,,Resolve Debian dpkg origins file names from vendor bytes with ordered case variants and a caller-supplied existence check.
+2026-12-19T16:37:24.172291Z,signal-instrument,0.1.0,0,0,https://github.com/tcasaniv/signal-instrument-rs,"Virtual signal analysis instrument (spectrum, waterfall, oscilloscope, eye diagram, constellation) for Rust and egui"
+2026-12-19T16:37:33.649357Z,so-tools,0.0.0,0,0,https://github.com/mulhamna/SO-Tools,Forward timing records from a local export file to a configurable HTTP endpoint
+2026-12-19T16:37:41.245433Z,iron-gpu-d3d11,0.4.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,Direct3D 11 renderer of Iron Engine UI for Windows: draws the paint commands of iron-engine-core with less memory than the wgpu one
+2026-12-19T16:40:35.983987Z,idevance_common_cache,1.9.0,0,0,,Cache abstraction with Memory (Moka) and Redis backends for IdevanceCoder services
+2026-12-19T16:41:32.287393Z,qedra-cartridge-api,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge trait and deterministic emitter
+2026-12-19T16:41:44.973363Z,rc-logger,0.1.0,0,0,https://github.com/RC-586/rc-logger,"A simple, fast, thread-safe rust logger."
+2026-12-19T16:44:33.563139Z,botd-harness-claude,0.2.0,0,0,https://github.com/odonckers/botd,botd harness adapter that drives the Claude Code CLI
+2026-12-19T16:44:49.147969Z,tree-sitter-sql-polyglot-dialect-snowflake,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T16:46:09.754676Z,ruvue-parser,0.1.0-alpha.2,0,0,https://github.com/zz-ai-creator/Ruvue,Borrowed single-file component block parser for Ruvue native UI tooling
+2026-12-19T16:47:14.439928Z,reforge-dpkg-package-root,0.1.0,0,0,,Locate Debian binary package staging roots and relative paths using Dpkg::Path rules and a supplied directory view.
+2026-12-19T16:50:42.317776Z,moleculer-rs-sqlx,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Postgres through sqlx for moleculer-rs: a pool tied to the service life cycle, transactions with after-commit hooks, typed dynamic filters."
+2026-12-19T16:50:45.717769Z,moleculer-rs-cron,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Background jobs on an interval or a cron schedule, tied to the life cycle of a moleculer-rs service."
+2026-12-19T16:50:48.053959Z,moleculer-rs-jobs,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Background jobs with an id and a status that any node can read: start on one node, ask from another."
+2026-12-19T16:50:51.4908Z,moleculer-rs-mail,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Send e-mail over SMTP from a moleculer-rs service: timeouts, TLS, errors that say if a retry can help."
+2026-12-19T16:50:54.868284Z,moleculer-rs-storage,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"File storage for moleculer-rs: one trait, a local directory implementation, signed upload URLs."
+2026-12-19T16:51:08.432179Z,idevance_common_config,1.9.0,0,0,,Configuration loading from env and files for IdevanceCoder services
+2026-12-19T16:51:32.350506Z,qedra-cartridge-c-embedded,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"qed cartridge: MISRA-oriented C11 for embedded targets, from the domain model"
+2026-12-19T16:53:46.288407Z,konomanoasa-tree-sitter-swift,0.1.0,0,0,https://github.com/konomanoasa/tree-sitter-swift,Tree-sitter grammar for Swift.
+2026-12-19T16:53:55.302522Z,local-memory,0.2.1,0,0,https://github.com/rajarshighoshal/local-memory,"Offline, local-first semantic memory MCP server for AI coding agents (Claude Code, Codex, Antigravity, Cursor, opencode) over SQLite + sqlite-vec + llama.cpp."
+2026-12-19T16:55:42.40987Z,tree-sitter-sql-polyglot-dialect-spanner,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T16:55:53.15164Z,botd-harness-codex,0.2.0,0,0,https://github.com/odonckers/botd,botd harness adapter that drives the Codex app-server
+2026-12-19T16:56:42.37612Z,laravel-rust-sql-formatter-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-sql-formatter,"Rust port of doctrine/sql-formatter: framework-free SQL tokenizer, pretty-printer, compressor, and HTML/ANSI syntax highlighters. Community package, not affiliated with Laravel."
+2026-12-19T16:56:45.382508Z,laravel-rust-sql-formatter,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-sql-formatter,"Rust port of doctrine/sql-formatter: SQL tokenizer, pretty-printer, compressor, and HTML/ANSI syntax highlighters. Community package, not affiliated with Laravel."
+2026-12-19T16:59:30.114757Z,reforge-dpkg-build-profiles,0.1.0,0,0,,"Parse and evaluate Debian Build-Profiles fields with dpkg byte semantics, including empty restriction formulas."
+2026-12-19T16:59:45.078349Z,eir,0.1.0,0,0,https://github.com/dioxuslabs/blitz,Encryb Intermediate Representation: a reflowable compiled document model with a canonical binary codec and JSON mirror
+2026-12-19T17:01:32.236173Z,qedra-cartridge-deploy-compose,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: deployment manifests (compose) from the platform-specific model
+2026-12-19T17:01:39.367528Z,moleculer-rs-cron-sqlx,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,Postgres lock for moleculer-rs-cron: each scheduled run goes to one node.
+2026-12-19T17:01:42.849724Z,idevance_common_crypto,1.9.0,0,0,,"Crypto utilities (Argon2 password hashing, AES-256-GCM encryption) for IdevanceCoder services"
+2026-12-19T17:06:34.96534Z,tree-sitter-sql-polyglot-dialect-spark,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T17:07:11.724264Z,botd-harness-pi,0.2.0,0,0,https://github.com/odonckers/botd,botd harness adapter that drives pi through its RPC mode
+2026-12-19T17:09:26.616102Z,approbo,0.7.4,0,0,https://github.com/ZamboniL/approbo,"Hunk-by-hunk review of AI-written code changes, fed back to the agent"
+2026-12-19T17:10:01.164408Z,nsh-icons-streamline-plump,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Plump for NSH: publisher SVG documents and static poses
+2026-12-19T17:10:04.0288Z,nsh-icons-streamline-plump-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Plump Color for NSH: publisher SVG documents and static poses
+2026-12-19T17:10:06.50559Z,nsh-icons-streamline-sharp,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Sharp for NSH: publisher SVG documents and static poses
+2026-12-19T17:10:09.36433Z,nsh-icons-streamline-sharp-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Sharp Color for NSH: publisher SVG documents and static poses
+2026-12-19T17:10:11.801818Z,nsh-icons-streamline-stickies-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Stickies Color for NSH: publisher SVG documents and static poses
+2026-12-19T17:10:53.207317Z,reforge-dpkg-change-items,0.1.0,0,0,,Split the changes section of a Debian changelog entry into byte-preserving items using dpkg grouping rules.
+2026-12-19T17:11:32.301762Z,qedra-cartridge-deploy-k8s,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: deployment manifests (k8s) from the platform-specific model
+2026-12-19T17:12:06.906926Z,moleculer-rs-outbox-sqlx,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,"Transactional outbox for moleculer-rs in Postgres: write a message with your data, deliver it after the commit, with retries."
+2026-12-19T17:12:23.57012Z,nspire-link,1.0.0,0,0,https://github.com/MattFor/nspire-driver,USB link protocol for TI-Nspire calculators (CX II and earlier)
+2026-12-19T17:12:26.98758Z,nspire-tns,1.0.0,0,0,https://github.com/MattFor/nspire-driver,"Read, preview and write TI-Nspire .tns documents"
+2026-12-19T17:12:29.952085Z,nspire-sim,1.0.0,0,0,https://github.com/MattFor/nspire-driver,"Device-side simulator of TI-Nspire handhelds (every model, both link framings) for testing"
+2026-12-19T17:12:31.535353Z,idevance_common_http,1.9.0,0,0,,Resilient reqwest HTTP client wrapper with request ID propagation for IdevanceCoder services
+2026-12-19T17:12:39.841037Z,nspire-fs,1.0.0,0,0,https://github.com/MattFor/nspire-driver,FUSE filesystem that mounts a TI-Nspire calculator as a folder
+2026-12-19T17:12:49.277983Z,nspire-update,1.0.0,0,0,https://github.com/MattFor/nspire-driver,"Find, download and check the newest TI-Nspire handheld OS from Texas Instruments' update feed"
+2026-12-19T17:14:08.576403Z,nsh-icons-streamline-ultimate,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Ultimate for NSH: publisher SVG documents and static poses
+2026-12-19T17:17:28.673785Z,tree-sitter-sql-polyglot-dialect-sqlite,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T17:18:01.628648Z,tree-sitter-sql-polyglot-dialect-teradata,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T17:21:32.546814Z,qedra-cartridge-sql-postgres,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed cartridge: PostgreSQL schema from the platform-specific model
