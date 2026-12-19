@@ -8,48 +8,45 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 05:18 UTC
+## Latest list — 2026-12-19 06:18 UTC
 
-New crates published between 2026-12-19 04:21 UTC and 2026-12-19 05:18 UTC.
+New crates published between 2026-12-19 05:18 UTC and 2026-12-19 06:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T05-18-48-782513Z.csv)
+[Full CSV](data/new-crates-2026-12-19T06-18-45-91811Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 04:24:07 | [nsh-icons-pepicons-pop](https://crates.io/crates/nsh-icons-pepicons-pop) | 0.1.0 | 0 | Pepicons Pop for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:28:47 | [cortenforge-sim-autograd](https://crates.io/crates/cortenforge-sim-autograd) | 0.10.0 | 0 | Core tensor, reverse-mode tape autograd, and Adam optimizer primitives for diff… |
-| 2026-12-19 04:28:53 | [cortenforge-sim-bridge](https://crates.io/crates/cortenforge-sim-bridge) | 0.10.0 | 0 | Layer-0 adapter bridging the pure-Rust physics engine with CortenForge nalgebra… |
-| 2026-12-19 04:32:08 | [dittomesh-core](https://crates.io/crates/dittomesh-core) | 0.1.0 | 0 | Ultra-fast, zero-GC mesh editing and sculpting kernel (Rust + Zig SIMD) |
-| 2026-12-19 04:32:56 | [dittomesh-gpu](https://crates.io/crates/dittomesh-gpu) | 0.1.0 | 0 | Cross-platform Vulkan/Metal hardware 3D viewport renderer for dittomesh via wgpu |
-| 2026-12-19 04:33:24 | [dittomesh-ffi](https://crates.io/crates/dittomesh-ffi) | 0.1.0 | 0 | Zero-copy C ABI for dittomesh (Java FFM, Kotlin Native, C/C++) |
-| 2026-12-19 04:33:53 | [dittomesh-wasm](https://crates.io/crates/dittomesh-wasm) | 0.1.0 | 0 | WebAssembly bindings for dittoMESH-kernel |
-| 2026-12-19 04:34:01 | [alcb](https://crates.io/crates/alcb) | 0.1.0 | 0 | alcb (Agent Logic Circuit Breaker): polyglot architecture and invariant governa… |
-| 2026-12-19 04:34:08 | [nsh-icons-pepicons-print](https://crates.io/crates/nsh-icons-pepicons-print) | 0.1.0 | 0 | Pepicons Print for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:44:08 | [nsh-icons-ph](https://crates.io/crates/nsh-icons-ph) | 0.1.0 | 0 | Phosphor Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:53:23 | [ga_schedule_rs](https://crates.io/crates/ga_schedule_rs) | 1.2.6 | 0 | Making a Class Schedule Using a Genetic Algorithm |
-| 2026-12-19 04:53:34 | [tokensave-tui](https://crates.io/crates/tokensave-tui) | 0.1.0 | 0 | Ratatui frontend for the TokenSave monitor |
-| 2026-12-19 04:54:07 | [nsh-icons-picon](https://crates.io/crates/nsh-icons-picon) | 0.1.0 | 0 | Picon for NSH: publisher SVG documents and static poses |
-| 2026-12-19 04:54:35 | [manifold-node](https://crates.io/crates/manifold-node) | 0.2.6 | 0 | Lightweight real-time-safe node contract and manifold-node-v1 dynamic Wasm ABI… |
-| 2026-12-19 04:54:54 | [manifold-core](https://crates.io/crates/manifold-core) | 0.2.6 | 0 | Real-time-safe Rust audio DSP kernels and shared graph contract for native and… |
-| 2026-12-19 04:55:12 | [manifold-faust](https://crates.io/crates/manifold-faust) | 0.2.6 | 0 | Pure-MIT opt-in adapter bridging Faust-compiled Rust DSP (faust -lang rust) int… |
-| 2026-12-19 04:55:31 | [manifold-pack-fx](https://crates.io/crates/manifold-pack-fx) | 0.2.6 | 0 | Modular FX DSP pack for Manifold (reverb, shimmer, delays, modulation, dynamics… |
-| 2026-12-19 04:55:50 | [manifold-pack-synth](https://crates.io/crates/manifold-pack-synth) | 0.2.6 | 0 | Modern synthesis DSP pack for Manifold (bandlimited wavetable oscillator, compo… |
-| 2026-12-19 05:04:07 | [nsh-icons-pinhead](https://crates.io/crates/nsh-icons-pinhead) | 0.1.0 | 0 | Pinhead for NSH: publisher SVG documents and static poses |
-| 2026-12-19 05:05:28 | [manifold-pack-spatial](https://crates.io/crates/manifold-pack-spatial) | 0.2.6 | 0 | Spatial audio and First-Order Ambisonics (ACN/SN3D) DSP pack for Manifold — FOA… |
-| 2026-12-19 05:07:54 | [rtao-upstream-schnorrkel](https://crates.io/crates/rtao-upstream-schnorrkel) | 0.11.6 | 0 | Schnorr VRF, signatures, etc. using the Ristretto group |
-| 2026-12-19 05:10:03 | [finance-query-types](https://crates.io/crates/finance-query-types) | 4.0.0-rc.1 | 0 | Shared data types and constants for finance-query. Internal crate: depend on fi… |
-| 2026-12-19 05:11:11 | [finance-query-base](https://crates.io/crates/finance-query-base) | 4.0.0-rc.1 | 0 | Models, provider traits and dispatch for finance-query. Internal crate: depend… |
-| 2026-12-19 05:11:28 | [finance-query-alphavantage](https://crates.io/crates/finance-query-alphavantage) | 4.0.0-rc.1 | 0 | Alpha Vantage provider for finance-query. Internal crate: enable the matching f… |
-| 2026-12-19 05:11:38 | [finance-query-backtesting](https://crates.io/crates/finance-query-backtesting) | 4.0.0-rc.1 | 0 | Backtesting engine for finance-query. Internal crate: depend on finance-query i… |
-| 2026-12-19 05:11:52 | [finance-query-binance](https://crates.io/crates/finance-query-binance) | 4.0.0-rc.1 | 0 | Binance provider for finance-query. Internal crate: enable the matching finance… |
-| 2026-12-19 05:12:20 | [rtao-upstream-serde_with](https://crates.io/crates/rtao-upstream-serde_with) | 3.24.0 | 0 | Custom de/serialization functions for Rust's serde |
-| 2026-12-19 05:12:26 | [rtao-upstream-ark-serialize](https://crates.io/crates/rtao-upstream-ark-serialize) | 0.6.0 | 0 | A library for serializing types in the arkworks ecosystem |
-| 2026-12-19 05:12:32 | [rtao-upstream-smoldot](https://crates.io/crates/rtao-upstream-smoldot) | 2.2.0 | 0 | Primitives to build a client for Substrate-based blockchains |
-| 2026-12-19 05:12:38 | [rtao-upstream-substrate-bip39](https://crates.io/crates/rtao-upstream-substrate-bip39) | 0.6.0 | 0 | Converting BIP39 entropy to valid Substrate (sr25519) SecretKeys (polkadot v1.1… |
-| 2026-12-19 05:13:42 | [finance-query-bls](https://crates.io/crates/finance-query-bls) | 4.0.0-rc.1 | 0 | BLS provider for finance-query. Internal crate: enable the matching finance-que… |
-| 2026-12-19 05:14:41 | [rtao-upstream-ark-ff](https://crates.io/crates/rtao-upstream-ark-ff) | 0.6.0 | 0 | A library for finite fields |
-| 2026-12-19 05:15:58 | [manifold-pack-daw](https://crates.io/crates/manifold-pack-daw) | 0.2.6 | 0 | DAW, timeline, arrangement, mixing, and broadcast metering DSP pack for Manifol… |
-| 2026-12-19 05:18:15 | [termforge](https://crates.io/crates/termforge) | 0.1.0 | 0 | A GPU-accelerated 2D/3D shell game engine for the terminal with HD block-cell r… |
+| 2026-12-19 05:19:15 | [wabot-addon-mcp-oauth](https://crates.io/crates/wabot-addon-mcp-oauth) | 0.2.0 | 0 | The mechanics of an OAuth 2.1 authorization server for MCP clients: PKCE, clien… |
+| 2026-12-19 05:23:43 | [finance-query-cftc](https://crates.io/crates/finance-query-cftc) | 4.0.0-rc.1 | 0 | CFTC provider for finance-query. Internal crate: enable the matching finance-qu… |
+| 2026-12-19 05:23:49 | [ruse-restart](https://crates.io/crates/ruse-restart) | 0.2.9 | 0 | Zero-downtime restarts for Ruse |
+| 2026-12-19 05:24:35 | [tidecurl-transport](https://crates.io/crates/tidecurl-transport) | 0.0.1 | 0 | Shared HTTP and WebSocket transport adapters (ureq, reqwest, tungstenite, tokio… |
+| 2026-12-19 05:24:41 | [rtao-upstream-smoldot-light](https://crates.io/crates/rtao-upstream-smoldot-light) | 1.3.2 | 0 | Browser bindings to a light client for Substrate-based blockchains |
+| 2026-12-19 05:26:30 | [manifold-pack-compose](https://crates.io/crates/manifold-pack-compose) | 0.2.6 | 0 | Algorithmic, generative, harmonic, and microtonal composition pack for Manifold… |
+| 2026-12-19 05:26:44 | [deploypia](https://crates.io/crates/deploypia) | 0.0.1 | 0 | Deploypia Storage SDK for Rust: upload, list, move and delete files, build resi… |
+| 2026-12-19 05:33:42 | [finance-query-coingecko](https://crates.io/crates/finance-query-coingecko) | 4.0.0-rc.1 | 0 | CoinGecko provider for finance-query. Internal crate: enable the matching finan… |
+| 2026-12-19 05:34:41 | [rtao-upstream-sp-core](https://crates.io/crates/rtao-upstream-sp-core) | 37.0.0 | 0 | Shareable Substrate types. |
+| 2026-12-19 05:37:01 | [manifold-pack-sampler](https://crates.io/crates/manifold-pack-sampler) | 0.2.6 | 0 | Sampler DSP pack for Manifold (sample regions, sample instrument, offline sampl… |
+| 2026-12-19 05:37:26 | [typst-session](https://crates.io/crates/typst-session) | 0.3.0 | 0 | Incremental Typst previews and source navigation for native and wasm applicatio… |
+| 2026-12-19 05:40:50 | [nbget](https://crates.io/crates/nbget) | 0.1.1 | 0 | A CLI tool developed in Rust that can download files is just awesome! |
+| 2026-12-19 05:43:41 | [finance-query-congress](https://crates.io/crates/finance-query-congress) | 4.0.0-rc.1 | 0 | Congressional trades provider for finance-query. Internal crate: enable the mat… |
+| 2026-12-19 05:44:41 | [rtao-upstream-ruint](https://crates.io/crates/rtao-upstream-ruint) | 1.20.1 | 0 | Unsigned integer type with const-generic bit length |
+| 2026-12-19 05:47:32 | [manifold-pack-looper](https://crates.io/crates/manifold-pack-looper) | 0.2.6 | 0 | Looper DSP pack for Manifold (retrospective capture, loop layers, transport/rec… |
+| 2026-12-19 05:53:43 | [finance-query-defillama](https://crates.io/crates/finance-query-defillama) | 4.0.0-rc.1 | 0 | DefiLlama provider for finance-query. Internal crate: enable the matching finan… |
+| 2026-12-19 05:54:41 | [rtao-upstream-sp-keystore](https://crates.io/crates/rtao-upstream-sp-keystore) | 0.43.0 | 0 | Keystore primitives. |
+| 2026-12-19 05:58:04 | [manifold-pack-spectral](https://crates.io/crates/manifold-pack-spectral) | 0.2.6 | 0 | Spectral/additive DSP pack for Manifold (phase vocoder, granulator, sine bank,… |
+| 2026-12-19 05:58:52 | [moru-types](https://crates.io/crates/moru-types) | 0.1.0 | 0 | Rust library for exact values: decimal numbers, rounding, timestamps and civil… |
+| 2026-12-19 06:03:44 | [finance-query-edgar](https://crates.io/crates/finance-query-edgar) | 4.0.0-rc.1 | 0 | SEC EDGAR provider for finance-query. Internal crate: depend on finance-query i… |
+| 2026-12-19 06:04:41 | [rtao-upstream-sp-trie](https://crates.io/crates/rtao-upstream-sp-trie) | 40.0.0 | 0 | Patricia trie stuff using a parity-scale-codec node format |
+| 2026-12-19 06:08:38 | [manifold-pack-tape](https://crates.io/crates/manifold-pack-tape) | 0.2.6 | 0 | M-201 TapeDeck pack for Manifold — manifold/tape-deck CustomNode over manifold-… |
+| 2026-12-19 06:13:20 | [mailox-core](https://crates.io/crates/mailox-core) | 0.1.0 | 0 | Core domain models, configuration, cryptography, backup, and live engine client… |
+| 2026-12-19 06:13:38 | [mailox-autodiscover](https://crates.io/crates/mailox-autodiscover) | 0.1.0 | 0 | Outlook Autodiscover, Thunderbird Autoconfig, and Apple .mobileconfig profile g… |
+| 2026-12-19 06:13:43 | [finance-query-finra](https://crates.io/crates/finance-query-finra) | 4.0.0-rc.1 | 0 | FINRA provider for finance-query. Internal crate: enable the matching finance-q… |
+| 2026-12-19 06:14:12 | [mailox-db](https://crates.io/crates/mailox-db) | 0.1.0 | 0 | PostgreSQL schema, migrations, and repository layer for Mailox |
+| 2026-12-19 06:14:41 | [rtao-upstream-subxt-lightclient](https://crates.io/crates/rtao-upstream-subxt-lightclient) | 0.51.1 | 0 | Light Client for chain interaction |
+| 2026-12-19 06:14:41 | [mailox-guard](https://crates.io/crates/mailox-guard) | 0.1.0 | 0 | Valkey/Redis-backed brute-force protection, IP banlist, and sliding-window rate… |
+| 2026-12-19 06:15:03 | [mailox-tls](https://crates.io/crates/mailox-tls) | 0.1.0 | 0 | Automatic SSL/TLS certificate store, dynamic SNI resolution, and ACME v2 HTTP-0… |
+| 2026-12-19 06:15:36 | [mailox-scheduler](https://crates.io/crates/mailox-scheduler) | 0.1.0 | 0 | Tokio-native background job scheduler, health watchdog, alert notifications, an… |
+| 2026-12-19 06:16:18 | [photo-storage-calc](https://crates.io/crates/photo-storage-calc) | 0.1.0 | 0 | Zero-dependency no_std calculator for photo counts and video recording hours pe… |
 
 ## Data source
 

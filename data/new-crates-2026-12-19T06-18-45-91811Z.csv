@@ -1,0 +1,32 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T05:19:15.25242Z,wabot-addon-mcp-oauth,0.2.0,0,0,https://github.com/wabot-dev/wabot-rust,"The mechanics of an OAuth 2.1 authorization server for MCP clients: PKCE, client registration, single-use codes and rotating refresh tokens, with storage behind a trait."
+2026-12-19T05:23:43.393699Z,finance-query-cftc,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,CFTC provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:23:49.27339Z,ruse-restart,0.2.9,0,0,https://github.com/specta-rs/ruse,Zero-downtime restarts for Ruse
+2026-12-19T05:24:35.816105Z,tidecurl-transport,0.0.1,0,0,https://github.com/tidesift/tidecurl,"Shared HTTP and WebSocket transport adapters (ureq, reqwest, tungstenite, tokio-tungstenite) for the TideSift *curl client family"
+2026-12-19T05:24:41.105854Z,rtao-upstream-smoldot-light,1.3.2,0,0,https://github.com/paritytech/smoldot,Browser bindings to a light client for Substrate-based blockchains
+2026-12-19T05:26:30.070425Z,manifold-pack-compose,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Algorithmic, generative, harmonic, and microtonal composition pack for Manifold — Euclidean rhythm generator, 16-step polymetric sequencer, Turing Machine shift-register, voice-leading chord engine,…"
+2026-12-19T05:26:44.258523Z,deploypia,0.0.1,0,0,https://github.com/Deploypia/deploypia_rust,"Deploypia Storage SDK for Rust: upload, list, move and delete files, build resized picture links and make browser upload tokens."
+2026-12-19T05:33:42.935287Z,finance-query-coingecko,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,CoinGecko provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:34:41.098852Z,rtao-upstream-sp-core,37.0.0,0,0,https://github.com/paritytech/polkadot-sdk.git,Shareable Substrate types.
+2026-12-19T05:37:01.061427Z,manifold-pack-sampler,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Sampler DSP pack for Manifold (sample regions, sample instrument, offline sample analysis) — links statically in native or loads dynamically as manifold-sampler.wasm."
+2026-12-19T05:37:26.530591Z,typst-session,0.3.0,0,0,https://github.com/sagikazarmark/diotypst,Incremental Typst previews and source navigation for native and wasm applications
+2026-12-19T05:40:50.637919Z,nbget,0.1.1,0,0,https://github.com/AngryMouse7891/NBGet.git,A CLI tool developed in Rust that can download files is just awesome!
+2026-12-19T05:43:41.792943Z,finance-query-congress,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,Congressional trades provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:44:41.116275Z,rtao-upstream-ruint,1.20.1,0,0,https://github.com/alloy-rs/ruint,Unsigned integer type with const-generic bit length
+2026-12-19T05:47:32.598555Z,manifold-pack-looper,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Looper DSP pack for Manifold (retrospective capture, loop layers, transport/record control, capture timing)."
+2026-12-19T05:53:43.38224Z,finance-query-defillama,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,DefiLlama provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T05:54:41.068857Z,rtao-upstream-sp-keystore,0.43.0,0,0,https://github.com/paritytech/polkadot-sdk.git,Keystore primitives.
+2026-12-19T05:58:04.016338Z,manifold-pack-spectral,0.2.6,0,0,https://github.com/ShamanicArts/manifold,"Spectral/additive DSP pack for Manifold (phase vocoder, granulator, sine bank, partial and temporal resynthesis, FFT analysis, EQ) — links statically in native or loads dynamically as manifold-spectr…"
+2026-12-19T05:58:52.209359Z,moru-types,0.1.0,0,0,https://github.com/nanticj/moru-types,"Rust library for exact values: decimal numbers, rounding, timestamps and civil dates, with no I/O."
+2026-12-19T06:03:44.693651Z,finance-query-edgar,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,SEC EDGAR provider for finance-query. Internal crate: depend on finance-query instead
+2026-12-19T06:04:41.103576Z,rtao-upstream-sp-trie,40.0.0,0,0,https://github.com/paritytech/polkadot-sdk.git,Patricia trie stuff using a parity-scale-codec node format
+2026-12-19T06:08:38.144626Z,manifold-pack-tape,0.2.6,0,0,https://github.com/ShamanicArts/manifold,M-201 TapeDeck pack for Manifold — manifold/tape-deck CustomNode over manifold-node-v1.
+2026-12-19T06:13:20.698238Z,mailox-core,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Core domain models, configuration, cryptography, backup, and live engine clients for Mailox"
+2026-12-19T06:13:38.77804Z,mailox-autodiscover,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Outlook Autodiscover, Thunderbird Autoconfig, and Apple .mobileconfig profile generator"
+2026-12-19T06:13:43.597341Z,finance-query-finra,4.0.0-rc.1,0,0,https://github.com/Verdenroz/finance-query,FINRA provider for finance-query. Internal crate: enable the matching finance-query feature instead
+2026-12-19T06:14:12.727461Z,mailox-db,0.1.0,0,0,https://github.com/foisalislambd/mailox,"PostgreSQL schema, migrations, and repository layer for Mailox"
+2026-12-19T06:14:41.081157Z,rtao-upstream-subxt-lightclient,0.51.1,0,0,https://github.com/paritytech/subxt,Light Client for chain interaction
+2026-12-19T06:14:41.231336Z,mailox-guard,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Valkey/Redis-backed brute-force protection, IP banlist, and sliding-window rate limiter"
+2026-12-19T06:15:03.681833Z,mailox-tls,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Automatic SSL/TLS certificate store, dynamic SNI resolution, and ACME v2 HTTP-01 manager for Mailox"
+2026-12-19T06:15:36.767908Z,mailox-scheduler,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Tokio-native background job scheduler, health watchdog, alert notifications, and Prometheus metrics for Mailox"
+2026-12-19T06:16:18.845556Z,photo-storage-calc,0.1.0,0,0,https://github.com/arbitrlabs/photo-storage-calc,Zero-dependency no_std calculator for photo counts and video recording hours per decimal gigabyte (Apple HEIF/ProRAW/4K and Canon JPEG/RAW byte specs).
