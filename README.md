@@ -8,34 +8,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:21 UTC
+## Latest list — 2026-12-19 04:21 UTC
 
-New crates published between 2026-12-19 02:18 UTC and 2026-12-19 03:21 UTC.
+New crates published between 2026-12-19 03:21 UTC and 2026-12-19 04:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T03-21-39-597644Z.csv)
+[Full CSV](data/new-crates-2026-12-19T04-21-28-14169Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 02:23:16 | [sparse-engram](https://crates.io/crates/sparse-engram) | 12.1.0 | 0 | A deterministic, CPU-only, brain-inspired sparse learning engine implementing t… |
-| 2026-12-19 02:24:08 | [nsh-icons-mono-icons](https://crates.io/crates/nsh-icons-mono-icons) | 0.1.0 | 0 | Mono Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 02:26:06 | [signo](https://crates.io/crates/signo) | 0.1.0 | 0 | Time management CLI — timestamps, durations, and time-zone arithmetic for the c… |
-| 2026-12-19 02:28:46 | [reforge-dh-installppp](https://crates.io/crates/reforge-dh-installppp) | 0.1.0 | 0 | Preview the PPP ip-up and ip-down hook paths and permissions requested by Debia… |
-| 2026-12-19 02:34:08 | [nsh-icons-mynaui](https://crates.io/crates/nsh-icons-mynaui) | 0.1.0 | 0 | MynaUI Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 02:39:56 | [reforge-dh-installlogrotate](https://crates.io/crates/reforge-dh-installlogrotate) | 0.1.0 | 0 | Preview Debian dh_installlogrotate configuration paths and permissions across b… |
-| 2026-12-19 02:44:07 | [nsh-icons-nimbus](https://crates.io/crates/nsh-icons-nimbus) | 0.1.0 | 0 | Nimbus Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 02:49:16 | [chop-solver](https://crates.io/crates/chop-solver) | 0.1.0 | 0 | Heads-up turn and river DCFR solver for no-limit hold'em |
-| 2026-12-19 02:54:08 | [nsh-icons-nonicons](https://crates.io/crates/nsh-icons-nonicons) | 0.1.0 | 0 | Nonicons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 02:56:03 | [pprint-currency](https://crates.io/crates/pprint-currency) | 0.1.0 | 0 | Formats fixed-point numbers represented as integers with locale-specific separa… |
-| 2026-12-19 02:58:51 | [emailauthn](https://crates.io/crates/emailauthn) | 0.1.0 | 0 | Client for the EmailAuthn API: sign-in flows, users, sessions, and groups, and… |
-| 2026-12-19 03:04:08 | [nsh-icons-noto-v1](https://crates.io/crates/nsh-icons-noto-v1) | 0.1.0 | 0 | Noto Emoji v1 for NSH: publisher SVG documents and static poses |
-| 2026-12-19 03:06:56 | [ristretto_compiler](https://crates.io/crates/ristretto_compiler) | 0.37.0 | 0 | A pure-Rust Java compiler and incremental analysis library targeting JVM byteco… |
-| 2026-12-19 03:07:53 | [sarua_data_sync](https://crates.io/crates/sarua_data_sync) | 0.1.0 | 0 | Clean-slate, content-addressed data snapshot and sync library for Sarua |
-| 2026-12-19 03:14:07 | [nsh-icons-octicon](https://crates.io/crates/nsh-icons-octicon) | 0.1.0 | 0 | Octicons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 03:14:20 | [ristretto_jarsigner](https://crates.io/crates/ristretto_jarsigner) | 0.37.0 | 0 | A Java compliant jarsigner JAR signing and verification library and CLI. |
-| 2026-12-19 03:17:48 | [ristretto_jdeprscan](https://crates.io/crates/ristretto_jdeprscan) | 0.37.0 | 0 | A Java compliant jdeprscan static deprecation scanner library and CLI. |
-| 2026-12-19 03:17:53 | [ristretto_jnativescan](https://crates.io/crates/ristretto_jnativescan) | 0.37.0 | 0 | A Java compliant jnativescan static native-access scanner library and CLI. |
-| 2026-12-19 03:17:58 | [ristretto_keytool](https://crates.io/crates/ristretto_keytool) | 0.37.0 | 0 | A Java compliant keytool key and certificate management library and CLI. |
-| 2026-12-19 03:18:03 | [ristretto_lsp](https://crates.io/crates/ristretto_lsp) | 0.37.0 | 0 | A pure-Rust Java Language Server Protocol (LSP 3.17) library and CLI powered by… |
+| 2026-12-19 03:21:53 | [sdr-network](https://crates.io/crates/sdr-network) | 0.1.1 | 0 | Network SDR servers, emulators, and raw I/Q streaming (RTL-TCP, GNU Radio UDP/T… |
+| 2026-12-19 03:22:19 | [ontosys](https://crates.io/crates/ontosys) | 0.0.1 | 0 | ontosys |
+| 2026-12-19 03:24:07 | [nsh-icons-oi](https://crates.io/crates/nsh-icons-oi) | 0.1.0 | 0 | Open Iconic for NSH: publisher SVG documents and static poses |
+| 2026-12-19 03:26:43 | [ristretto_serialver](https://crates.io/crates/ristretto_serialver) | 0.37.0 | 0 | A Java compliant serialver serialVersionUID library and CLI. |
+| 2026-12-19 03:27:16 | [watchdogio-axum](https://crates.io/crates/watchdogio-axum) | 0.2.0 | 0 | First-party Watchdog analytics for Axum |
+| 2026-12-19 03:34:08 | [nsh-icons-ooui](https://crates.io/crates/nsh-icons-ooui) | 0.1.0 | 0 | OOUI Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 03:35:49 | [ignit_audio](https://crates.io/crates/ignit_audio) | 1.9.0 | 0 | Audio foundation and Kira/cpal backend for Ignit |
+| 2026-12-19 03:41:19 | [furious-modbus](https://crates.io/crates/furious-modbus) | 0.1.1 | 0 | Strict-validation, zero-allocation Modbus client library with zero default depe… |
+| 2026-12-19 03:44:08 | [nsh-icons-osmic](https://crates.io/crates/nsh-icons-osmic) | 0.1.0 | 0 | Osmic for NSH: publisher SVG documents and static poses |
+| 2026-12-19 03:54:09 | [nsh-icons-oui](https://crates.io/crates/nsh-icons-oui) | 0.1.0 | 0 | OpenSearch UI Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:04:07 | [nsh-icons-pajamas](https://crates.io/crates/nsh-icons-pajamas) | 0.1.0 | 0 | Gitlab SVGs for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:07:39 | [zenlz4](https://crates.io/crates/zenlz4) | 0.1.0 | 0 | Unconditionally safe (#![forbid(unsafe_code)]), zero-dependency pure Rust LZ4 b… |
+| 2026-12-19 04:07:41 | [agent-config-gate](https://crates.io/crates/agent-config-gate) | 1.0.0 | 0 | Offline, read-only pre-merge CI gate for Antigravity, Claude Code, and OpenCode… |
+| 2026-12-19 04:12:23 | [ironrdp-activex](https://crates.io/crates/ironrdp-activex) | 0.1.0 | 0 | Windows COM Automation server foundation for IronRDP |
+| 2026-12-19 04:14:08 | [nsh-icons-pepicons-pencil](https://crates.io/crates/nsh-icons-pepicons-pencil) | 0.1.0 | 0 | Pepicons Pencil for NSH: publisher SVG documents and static poses |
+| 2026-12-19 04:17:02 | [lwbgt](https://crates.io/crates/lwbgt) | 1.6.0 | 0 | Liljegren outdoor wet-bulb globe temperature (WBGT) from the lwbgt C kernel |
+| 2026-12-19 04:19:16 | [kumosql-lineage](https://crates.io/crates/kumosql-lineage) | 0.4.1 | 0 | Column lineage of BigQuery scripts for KumoSQL-Rust: interprets every statement… |
+| 2026-12-19 04:21:17 | [loco_shrine](https://crates.io/crates/loco_shrine) | 0.1.0 | 0 | File attachment toolkit for the Loco framework, a Rust port of Ruby's Shrine |
 
 ## Data source
 

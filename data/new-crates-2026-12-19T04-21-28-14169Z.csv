@@ -1,0 +1,19 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T03:21:53.705181Z,sdr-network,0.1.1,0,0,https://github.com/tcasaniv/sdr-network-rs,"Network SDR servers, emulators, and raw I/Q streaming (RTL-TCP, GNU Radio UDP/TCP) in pure Rust"
+2026-12-19T03:22:19.180724Z,ontosys,0.0.1,0,0,,ontosys
+2026-12-19T03:24:07.988174Z,nsh-icons-oi,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Open Iconic for NSH: publisher SVG documents and static poses
+2026-12-19T03:26:43.938001Z,ristretto_serialver,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant serialver serialVersionUID library and CLI.
+2026-12-19T03:27:16.368776Z,watchdogio-axum,0.2.0,0,0,,First-party Watchdog analytics for Axum
+2026-12-19T03:34:08.070635Z,nsh-icons-ooui,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,OOUI Icons for NSH: publisher SVG documents and static poses
+2026-12-19T03:35:49.840658Z,ignit_audio,1.9.0,0,0,https://gitlab.com/ignit-gfx/Ignit,Audio foundation and Kira/cpal backend for Ignit
+2026-12-19T03:41:19.265253Z,furious-modbus,0.1.1,0,0,https://github.com/thefuriousowl/furious-modbus,"Strict-validation, zero-allocation Modbus client library with zero default dependencies"
+2026-12-19T03:44:08.477222Z,nsh-icons-osmic,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Osmic for NSH: publisher SVG documents and static poses
+2026-12-19T03:54:09.891847Z,nsh-icons-oui,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,OpenSearch UI Icons for NSH: publisher SVG documents and static poses
+2026-12-19T04:04:07.527872Z,nsh-icons-pajamas,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Gitlab SVGs for NSH: publisher SVG documents and static poses
+2026-12-19T04:07:39.056918Z,zenlz4,0.1.0,0,0,https://github.com/imazen/zenlz4,"Unconditionally safe (#![forbid(unsafe_code)]), zero-dependency pure Rust LZ4 block and frame compression and decompression"
+2026-12-19T04:07:41.820419Z,agent-config-gate,1.0.0,0,0,https://github.com/kairahann/agent-config-gate,"Offline, read-only pre-merge CI gate for Antigravity, Claude Code, and OpenCode agent configurations"
+2026-12-19T04:12:23.129188Z,ironrdp-activex,0.1.0,0,0,https://github.com/Devolutions/IronRDP,Windows COM Automation server foundation for IronRDP
+2026-12-19T04:14:08.851138Z,nsh-icons-pepicons-pencil,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Pepicons Pencil for NSH: publisher SVG documents and static poses
+2026-12-19T04:17:02.31691Z,lwbgt,1.6.0,0,0,https://github.com/zyf0717/lwbgt,Liljegren outdoor wet-bulb globe temperature (WBGT) from the lwbgt C kernel
+2026-12-19T04:19:16.238289Z,kumosql-lineage,0.4.1,0,0,https://github.com/wojoe-444/KumoSQL-Rust,"Column lineage of BigQuery scripts for KumoSQL-Rust: interprets every statement (DDL, DML, MERGE, procedural control flow, CALL, EXECUTE IMMEDIATE) over versioned table state and claims every source…"
+2026-12-19T04:21:17.052185Z,loco_shrine,0.1.0,0,0,,"File attachment toolkit for the Loco framework, a Rust port of Ruby's Shrine"
