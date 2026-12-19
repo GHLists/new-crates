@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T18:22:39.923699Z,reforge-dpkg-getopt,0.1.0,0,0,,Preview how dpkg-architecture and dpkg-parsechangelog split attached option values and preserve command arguments.
+2026-12-19T18:22:51.909346Z,puy-exe,0.2.0,0,0,https://github.com/puy-lang/puy,"Executable writers of Puy: ELF, PE, Mach-O, Windows resources and the bundle of compressed executables"
+2026-12-19T18:24:08.712287Z,nsh-icons-teenyicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Teenyicons for NSH: publisher SVG documents and static poses
+2026-12-19T18:25:56.986674Z,clumsy-kernels-artifact,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Kernel-family artifact parsing: embed device images and derive their entry symbol tables
+2026-12-19T18:30:40.853617Z,acp-cassette,0.1.0,0,0,https://github.com/non-identifie/acp-cassette,Record and replay Agent Client Protocol sessions over stdio
+2026-12-19T18:30:55.244216Z,idevance_common_event,1.9.0,0,0,,Transactional outbox and event envelope types for IdevanceCoder services
+2026-12-19T18:31:32.378946Z,tuml-ocl,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"OCL 2.4 for tuml models: rules and queries written as OCL constraints, and OCL read back"
+2026-12-19T18:32:01.242665Z,libshade-decode,0.1.0,0,0,https://github.com/luckydye/shade,"Lightweight image decoder and encoder (Camera RAW, OpenEXR, JPEG, PNG, TIFF, WebP) for libshade"
+2026-12-19T18:34:08.235351Z,nsh-icons-temaki,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Temaki for NSH: publisher SVG documents and static poses
+2026-12-19T18:34:38.12802Z,reforge-dpkg-build-hook,0.1.0,0,0,,Preview Debian dpkg-buildpackage hook substitutions and unknown percent codes without executing commands.
+2026-12-19T18:35:56.300271Z,clumsy-kernels-binary,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Independent binary kernel family with shared CPU and device algorithms
+2026-12-19T18:38:28.292662Z,jargon-args-ng,0.4.1,0,0,https://github.com/curlpipe/jargon-args,A simple but smart command line parser
+2026-12-19T18:40:14.489821Z,lx-aura-clap-sys,0.7.0,0,0,https://github.com/LX-Audiolabs/aura,CLAP C API FFI bindings for AURA (fork of clap-sys; tracks free-audio/clap 1.2.11)
+2026-12-19T18:41:32.276001Z,tuml-review,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,"Review projections of tuml models: Mermaid diagrams, documentation pages, and pages that show what a patch changes"
+2026-12-19T18:41:36.678328Z,idevance_http_client,1.10.0,0,0,,Shared HTTP client with token cache for IdevanceCoder Rust SDKs
+2026-12-19T18:44:10.314302Z,nsh-icons-thesvg,0.1.1,0,0,https://github.com/honsunrise/nsh-icons,theSVG for NSH: publisher SVG documents and static poses
+2026-12-19T18:45:42.498035Z,huddle-fmt,0.1.0,0,0,https://github.com/taspelund/huddle,"A SystemVerilog, Verilog and VHDL formatter"
+2026-12-19T18:45:51.368937Z,clumsy-kernels-conv,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Checked reference convolution kernels
+2026-12-19T18:48:10.301042Z,reforge-dpkg-name,0.1.0,0,0,,"Preview Debian dpkg-name filenames, subdirectories and metadata warnings without moving packages."
+2026-12-19T18:50:05.896468Z,autp-os,0.1.0-alpha.1,0,0,https://github.com/autp-protocol/autp-os,Umbrella SDK for native desktop and mobile accessibility Level 0 hosts in Agent UI Tree Protocol (AUTP)
+2026-12-19T18:51:32.592931Z,qedra-sim,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,An interpreter of model state machines and conformance tests derived from it
+2026-12-19T18:52:20.885577Z,idevance_audit_sdk,1.9.0,0,0,,Rust client SDK for the IdevanceCoder audit-service
+2026-12-19T18:54:08.743639Z,nsh-icons-token,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Web3 Icons for NSH: publisher SVG documents and static poses
+2026-12-19T18:55:36.882764Z,talgene,0.1.0,0,0,https://github.com/blackpastures/talgene-rs,A genetic algorithm framework for Rust
+2026-12-19T18:55:53.730656Z,clumsy-kernels-data,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,"Data kernels for fill, copy, random sampling, dropout, casts, block codecs, sorting and scans"
+2026-12-19T18:57:48.809455Z,ruvue-view,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,Serializable native view documents for Ruvue
+2026-12-19T18:57:53.38959Z,enclave-remote-signer-core,0.2.0,0,0,https://github.com/bonpiedlaroute/nostr-remote-signer,Traits for a NIP-46 remote signer: the root-of-trust boundary and the audit record.
+2026-12-19T18:57:58.490832Z,ruvue-runtime,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,Reactive component runtime and graphics sources for Ruvue
+2026-12-19T18:58:16.556337Z,ruvue-compiler,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,"Template, style and script compiler for Ruvue components"
+2026-12-19T18:58:31.750785Z,ruvue-backend-ruvis,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,Ruvis code generation and style lowering for Ruvue
+2026-12-19T18:58:46.655926Z,ruvue-build,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,Cargo build integration for Ruvue native applications
+2026-12-19T18:59:03.392304Z,warren-snail-pg,0.1.0,0,0,https://github.com/soulstompp/warren-surveyor,"A warren-snail database file mounted in PostgreSQL as a schema of foreign tables, read and written, its commits in PostgreSQL's WAL"
+2026-12-19T18:59:18.602137Z,friendly-crash,0.1.0,0,0,https://github.com/hongkongkiwi-libs/friendly-crash,Offer a privacy-conscious GitHub issue draft after an uncaught Rust panic
+2026-12-19T18:59:26.645872Z,reforge-dpkg-scansources-override,0.1.0,0,0,,"Audit Debian binary override files for dpkg-scansources, including ignored entries and maintainer rules."
+2026-12-19T18:59:41.493483Z,ruvue-quickjs,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,Optional QuickJS script adapter for Ruvue
+2026-12-19T19:00:24.990354Z,semcache-sdk,0.1.0,0,0,https://github.com/semcache-io/semcache-rust,"Official Rust SDK for Semcache — semantic & exact caching for LLM, RAG, and AI agent responses."
+2026-12-19T19:01:32.520346Z,qedra-translate,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,Behaviour lift of hand-written embedded C into a qed model and its binding (step 20a)
+2026-12-19T19:01:44.678225Z,enclave-remote-signer,0.2.0,0,0,https://github.com/bonpiedlaroute/nostr-remote-signer,"NIP-46 remote signer daemon with key custody, policy enforcement and audit."
+2026-12-19T19:03:06.218859Z,idevance_file_sdk,1.9.0,0,0,,Rust client SDK for the IdevanceCoder file-service
+2026-12-19T19:04:09.716455Z,nsh-icons-topcoat,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,TopCoat Icons for NSH: publisher SVG documents and static poses
+2026-12-19T19:04:48.731584Z,css-inline-cli,0.29.0,0,0,https://github.com/Stranger6667/css-inline,Command-line tool for inlining CSS into HTML 'style' attributes
+2026-12-19T19:05:51.276413Z,clumsy-kernels-indexing,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Reference indexing kernels
+2026-12-19T19:10:04.099924Z,ruvue-v8,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,Optional V8 script adapter for Ruvue
+2026-12-19T19:10:58.29762Z,reforge-dpkg-mergechangelogs,0.1.0,0,0,,"Preview three-way merges of aligned Debian changelog headers, trailers, separators and unparsed tails as raw bytes."
+2026-12-19T19:11:32.685691Z,qedra,0.1.0,0,0,https://github.com/Alter-Ego-Eng/qedra,qed command-line harness
+2026-12-19T19:13:14.989572Z,v2k,0.0.0,0,0,https://github.com/shenghaiyang/v2k,Generate Buck2 dependency definitions from Gradle Version Catalogs.
+2026-12-19T19:13:54.370433Z,idevance_iam_sdk,1.9.0,0,0,,Rust client SDK for the IdevanceCoder iam-service
+2026-12-19T19:13:58.325292Z,idevance_notification_sdk,1.9.0,0,0,,Rust client SDK for the IdevanceCoder notification-service
+2026-12-19T19:14:08.789323Z,nsh-icons-twemoji,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Twitter Emoji for NSH: publisher SVG documents and static poses
+2026-12-19T19:15:54.897354Z,clumsy-kernels-nn,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Reference neural-network kernel family
+2026-12-19T19:19:45.624507Z,ruvue-cli,0.2.0,0,0,https://github.com/zz-ai-creator/Ruvue,"Create, check, run and build Ruvue native applications"
