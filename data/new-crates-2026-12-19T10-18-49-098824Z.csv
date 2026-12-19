@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T09:19:35.012528Z,dovecrate-store,0.0.0,0,0,https://github.com/foisalislambd/dovecrate,"Core mailbox, message, UID/MODSEQ, quota, MIME, event bus, and blob/PostgreSQL storage engine for dovecrate"
+2026-12-19T09:19:40.352907Z,nsh-icons-pixel,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Pixel Icon Library for NSH: publisher SVG documents and static poses
+2026-12-19T09:19:42.595045Z,nsh-icons-pixelarticons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Pixelarticons for NSH: publisher SVG documents and static poses
+2026-12-19T09:19:43.583039Z,lightning-discord-core,1.0.0,0,0,https://github.com/LightningOrg/lightning,"Agnostic core for Lightning: commands, context, extractors, middleware and replies."
+2026-12-19T09:19:44.994008Z,nsh-icons-prime,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,PrimeIcons for NSH: publisher SVG documents and static poses
+2026-12-19T09:19:47.261604Z,nsh-icons-proicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,ProIcons for NSH: publisher SVG documents and static poses
+2026-12-19T09:19:49.549493Z,nsh-icons-ps,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,PrestaShop Icon Font for NSH: publisher SVG documents and static poses
+2026-12-19T09:19:52.166269Z,lightning-discord-macros,1.0.0,0,0,https://github.com/LightningOrg/lightning,"Lightning macros: #[command], #[event], #[component], #[main] and derive(CommandArgs)."
+2026-12-19T09:19:56.63137Z,lightning-discord-cli,1.0.0,0,0,https://github.com/LightningOrg/lightning,Development tools for Lightning Discord bots.
+2026-12-19T09:20:17.003972Z,kale-ui-core,0.6.0,0,0,https://github.com/cloudwalkerlabs/reactive,Native widget APIs and platform backends for Kale.
+2026-12-19T09:20:28.040971Z,crabode-queue,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,"The queue between a connection and its readers in crabode: bounded, never blocking the connection, and saying how much a slow reader missed"
+2026-12-19T09:20:30.695193Z,crabode-client,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,Home Assistant WebSocket API client: the protocol and nothing else
+2026-12-19T09:20:31.79636Z,crabode-mqtt,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,An MQTT 3.1.1 connection that survives reconnects: the foundation for entities owned by the program
+2026-12-19T09:20:34.374393Z,crabode-runtime,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,Runtime for Home Assistant automations written as async tasks
+2026-12-19T09:20:37.329943Z,crabode-testkit,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,"A test kit for automations: write a scenario, advance time, say exactly what must have happened"
+2026-12-19T09:20:41.529894Z,eptr2,0.1.0,0,0,https://github.com/Tideseed/eptr2-rs,"Client for the EPİAŞ Transparency Platform: Turkish electricity and natural gas market data (prices, consumption, generation, markets), all 236 calls of the eptr2 Python library"
+2026-12-19T09:20:58.07459Z,kale,0.6.0,0,0,https://github.com/cloudwalkerlabs/reactive,Native desktop and mobile UI with fine-grained reactivity.
+2026-12-19T09:21:27.258208Z,lightning-discord,1.0.0,0,0,https://github.com/LightningOrg/lightning,"A Rust framework for building Discord bots: fast, typed and boilerplate-free."
+2026-12-19T09:22:25.323717Z,rasp-oxc-formatter-css,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc css formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T09:23:00.379568Z,rigrune,0.1.0-alpha.1,0,0,https://github.com/pitchaya-s/rigrune,"Manage coding agent skills, MCP servers, hooks and usage across Linux machines"
+2026-12-19T09:24:08.801155Z,nsh-icons-qlementine-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Qlementine Icons for NSH: publisher SVG documents and static poses
+2026-12-19T09:25:59.11505Z,bevy_mmo_environment,0.1.3,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"World clocks, seasonal weather, celestial sky, precipitation, and ground weather for Bevy."
+2026-12-19T09:29:11.547485Z,lyxvo-ai-accept,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,"Content negotiation for Accept, Accept-Language and Accept-Encoding in Lyxvo.ai"
+2026-12-19T09:30:50.943638Z,crabode,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,"Write Home Assistant automations as a Rust program: typed from your own home, tested without a server"
+2026-12-19T09:32:24.552508Z,rasp-oxc-formatter-graphql,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc graphql formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T09:32:41.442625Z,dovecrate-fts,0.0.0,0,0,https://github.com/foisalislambd/dovecrate,Built-in Tantivy full-text email search engine for dovecrate (Flatcurve/Solr replacement)
+2026-12-19T09:33:47.196069Z,kleene,0.11.0,0,0,https://git.gunnar.rs/nordisk/kleene,Kleene: rules over X.gar graphs (umbrella crate and CLI)
+2026-12-19T09:34:08.804514Z,nsh-icons-quill,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Quill Icons for NSH: publisher SVG documents and static poses
+2026-12-19T09:36:14.634817Z,critx-protocol,0.3.0,0,0,https://github.com/CritX-AI/critx-foundation,"CritX lifecycle record codecs, binding validation, and the foundation format registry"
+2026-12-19T09:38:19.166798Z,lyxvo-ai-robots,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,robots.txt building and RFC 9309 matching for Lyxvo.ai sites
+2026-12-19T09:41:15.940255Z,crabode-codegen,0.1.0,0,0,https://github.com/Jacob-Steentoft/crabode,Generates typed Rust for the entities and services of a Home Assistant instance
+2026-12-19T09:41:16.947723Z,oxdock-installer,0.55.0-alpha,0,0,https://github.com/jzombie/rust-oxdock,"Generates generic install.sh and install.ps1 scripts for any repository's releases from explicit download bases, plus OxDock's engine-coupled installer trio from the same bases."
+2026-12-19T09:42:24.424225Z,rasp-oxc-formatter-htmlish,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc htmlish formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T09:44:08.059912Z,nsh-icons-radix-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Radix Icons for NSH: publisher SVG documents and static poses
+2026-12-19T09:46:18.905131Z,sumi-render,0.1.0,0,0,https://github.com/daretodave/sumi,"Native HTML + CSS subset to PNG renderer: Taffy flexbox layout, cosmic-text shaping, tiny-skia painting. No browser, no WASM."
+2026-12-19T09:46:51.642258Z,dovecrate-sieve,0.0.0,0,0,https://github.com/foisalislambd/dovecrate,RFC 5228 Sieve email filtering parser/evaluator and RFC 5804 ManageSieve server for dovecrate
+2026-12-19T09:48:31.028414Z,lyxvo-ai-semver,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,Semantic Versioning 2.0.0 versions and requirements for Lyxvo.ai
+2026-12-19T09:50:47.347575Z,dovecrate-lmtp,0.0.0,0,0,https://github.com/foisalislambd/dovecrate,"Async RFC 2033 LMTP local delivery server with Sieve filtering, quota enforcement, and FTS indexing"
+2026-12-19T09:52:24.111593Z,rasp-oxc-formatter-json,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc json formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T09:52:32.622067Z,brotli-turbo,0.1.0,0,0,https://tee-git.com/hacer-bark/brotli-turbo,A fast Brotli codec in safe Rust
+2026-12-19T09:54:08.264032Z,nsh-icons-ri,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Remix Icon for NSH: publisher SVG documents and static poses
+2026-12-19T09:58:41.750366Z,lyxvo-ai-multipart,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,multipart/form-data parsing and building for Lyxvo.ai file uploads
+2026-12-19T10:02:24.580879Z,rasp-oxc-formatter-markdown,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc markdown formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T10:04:08.667544Z,nsh-icons-rivet-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Rivet Icons for NSH: publisher SVG documents and static poses
+2026-12-19T10:05:30.562323Z,davbay,0.1.0,0,0,https://github.com/foisalislambd/davbay,"Memory-safe Rust CalDAV, CardDAV, and WebDAV server with PostgreSQL and RFC 6638 scheduling"
+2026-12-19T10:07:06.194525Z,mxshield,0.1.0,0,0,https://github.com/foisalislambd/mxshield,"Modern Rust anti-spam, email authentication, and deep MIME/macro security engine (Mailcow Rspamd + Olefy replacement)"
+2026-12-19T10:08:53.246266Z,lyxvo-ai-csrf,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,CSRF protection with signed session-bound tokens and origin checks for Lyxvo.ai
+2026-12-19T10:09:12.762483Z,mxwire,0.1.0,0,0,https://github.com/foisalislambd/mxwire,"Memory-safe Rust SMTP MTA, submission server, DKIM/ARC signer, MTA-STS/DANE client, and disk queue"
+2026-12-19T10:12:24.137359Z,rasp-oxc-formatter-toml,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc toml formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T10:14:08.272873Z,nsh-icons-roentgen,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Röntgen for NSH: publisher SVG documents and static poses
+2026-12-19T10:15:37.544175Z,mailox,0.1.0,0,0,https://github.com/foisalislambd/mailox,"Unified Rust mail control plane, Admin API/UI, ACME TLS, Autodiscover, Watchdog, and Backup CLI (Mailcow alternative)"
+2026-12-19T10:16:02.179862Z,cargo-hubris-monolith,0.1.0,0,0,https://github.com/waltermin/hubris-monolith,An ergonomic build system for Oxide's Hubris OS
+2026-12-19T10:16:02.748653Z,hubris-monolith-macros,0.1.0,0,0,https://github.com/waltermin/hubris-monolith,Procedural macros for hubris-monolith
+2026-12-19T10:16:03.999122Z,hubris-monolith,0.1.0,0,0,https://github.com/waltermin/hubris-monolith,An ergonomic build system for Oxide's Hubris OS
