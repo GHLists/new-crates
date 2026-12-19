@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T15:21:14.084503Z,flygraph-core,1.0.0,0,0,https://github.com/flygraph-ai/flygraph-core,"A minimal, append-only, event-sourced graph over SQLite"
+2026-12-19T15:21:28.60727Z,vela-ui,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Immediate-mode UI elements, optional kit, layout, theming and charts for Vela"
+2026-12-19T15:25:44.902669Z,neocraft-skin-render,0.1.0,0,0,https://github.com/EggFine/neocraft-skin-render,"Render Minecraft: Java Edition player skins and capes on the CPU: head avatars, thumbnails, flat sheets and 3D views, in pure Rust"
+2026-12-19T15:26:31.420422Z,nerdbank-gitversioning-build,3.11.347-beta.g95485f5be3,0,0,https://github.com/dotnet/Nerdbank.GitVersioning,Native Cargo build-script version stamping for Nerdbank.GitVersioning
+2026-12-19T15:26:41.424509Z,reforge-dh-clean,0.1.0,0,0,,Preview Debian dh_clean additional file and recursive directory requests from resolved paths and exclusions without deleting anything.
+2026-12-19T15:26:41.511049Z,cargo-nbgv,3.11.347-beta.g95485f5be3,0,0,https://github.com/dotnet/Nerdbank.GitVersioning,Stage Cargo packages with native Nerdbank.GitVersioning versions
+2026-12-19T15:28:01.55174Z,tree-sitter-sql-polyglot-dialect-flink,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T15:28:34.662087Z,tree-sitter-sql-polyglot-dialect-hana,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T15:29:05.232062Z,housemartin-core,0.0.0,0,0,https://github.com/vaultaraio/housemartin,"The rules of housemartin, a migration tool for ClickHouse. Placeholder release: no functionality yet."
+2026-12-19T15:29:16.080649Z,housemartin-macros,0.0.0,0,0,https://github.com/vaultaraio/housemartin,"Compile-time support for housemartin, a migration tool for ClickHouse. Placeholder release: no functionality yet."
+2026-12-19T15:29:24.392357Z,housemartin,0.0.0,0,0,https://github.com/vaultaraio/housemartin,Schema migrations for ClickHouse. Placeholder release: no functionality yet.
+2026-12-19T15:29:31.957712Z,housemartin-cli,0.0.0,0,0,https://github.com/vaultaraio/housemartin,"Command-line tool for housemartin, a migration tool for ClickHouse. Placeholder release: no functionality yet."
+2026-12-19T15:31:33.504681Z,vela-lighting,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Vela multi-stage directional and clustered lighting pipeline
+2026-12-19T15:35:59.676365Z,reforge-dh-autotools-config,0.1.0,0,0,,Check config.guess and config.sub bytes against the content test in Debian dh_update_autotools_config.
+2026-12-19T15:39:28.344771Z,tree-sitter-sql-polyglot-dialect-hive,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T15:40:55.334261Z,omnix-storage,0.2.0,0,0,https://github.com/omniecosystem/omnix,"Omnix native relational, checkpoint and vector storage"
+2026-12-19T15:40:58.734652Z,termect,0.1.1,0,0,https://github.com/Arifcse21/termect,"An all-in-one terminal workspace: tabs, SSH, SFTP, tunnels, vault and tools"
+2026-12-19T15:41:34.956748Z,vela-optics,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Closed dielectric lenses and directional photon transport for Vela
+2026-12-19T15:42:45.072482Z,voir,0.4.0,0,0,https://github.com/sunsided/voir,"A quiet, fast image viewer"
+2026-12-19T15:50:21.878389Z,tree-sitter-sql-polyglot-dialect-mariadb,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T15:51:35.540107Z,vela-particles,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Fixed-capacity GPU compute particle emitters for Vela
+2026-12-19T15:51:49.885987Z,libdifftastic,0.72.0,0,0,https://github.com/josoning/difftastic,A structural diff library that understands syntax.
+2026-12-19T15:53:05.092349Z,orrery-time,0.4.0,0,0,https://github.com/signalsandsorcery/orrery-musical-time,"The musical clock's pure arithmetic: tempo and meter, the bar start, the chase offsets, and a MIDI event timed against the loop start; no dependencies, no unsafe code"
+2026-12-19T15:53:07.699866Z,cantrips,0.5.0,0,0,https://github.com/signalsandsorcery/cantrips-audio-dsp,"Small audio processors over plain buffers: gain, pan, meters, a compressor, and a limiter with a guaranteed ceiling"
+2026-12-19T15:53:10.004109Z,runepact,0.1.0,0,0,https://github.com/signalsandsorcery/runepact-contract,Parser and validator for Signals & Sorcery .sasplay v1 interactive music manifests.
+2026-12-19T15:53:15.182034Z,penpen,0.1.0,0,0,https://github.com/hellharicot/penpen,Lightweight TUI for multi-provider LLM chat and a parallel multi-agent coding harness.
+2026-12-19T15:54:17.121415Z,sk-render-shaders,0.14.0,0,0,https://github.com/argon-chat/skathi,Skathi renderer shader sources and precompiled shader sets
+2026-12-19T15:59:06.409604Z,smk-vcs,26.4.5,0,0,https://github.com/288233197a-sudo/smk,Zero-copy streaming content-addressable version control without working trees
+2026-12-19T15:59:22.595334Z,ups-exporter,1.2.0,0,0,https://github.com/ehlerst/ups-exporter,Lightweight Prometheus exporter for UPS (NUT) metrics in Rust
+2026-12-19T16:01:15.429357Z,tree-sitter-sql-polyglot-dialect-mysql,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T16:01:31.917864Z,vela-post,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Temporal HDR, photographic optics and GPU post-processing for Vela"
+2026-12-19T16:02:43.760956Z,sk-devtools-proto,0.14.0,0,0,https://github.com/argon-chat/skathi,Skathi DevTools wire protocol and command metadata
+2026-12-19T16:02:46.279829Z,sk-devtools-client,0.14.0,0,0,https://github.com/argon-chat/skathi,Skathi inspector connection and live target models
+2026-12-19T16:02:49.28902Z,sk-devtools-ui,0.14.0,0,0,https://github.com/argon-chat/skathi,Native gpui inspector for Skathi
+2026-12-19T16:03:12.525199Z,doctwill-pdf,0.2.1,0,0,https://github.com/DocTwill/doctwill,"PDF reading, page geometry and rendering for DocTwill"
+2026-12-19T16:03:18.954329Z,terminal-control-functions,0.2.5,0,0,https://github.com/mm1995tk/coneko-term,"Identifiers and values of the external terminal standards (ECMA-48, DEC, xterm, kitty) used by coneko-term."
+2026-12-19T16:03:21.444719Z,coneko-term-codec,0.2.5,0,0,https://github.com/mm1995tk/coneko-term,"Conversion between terminal byte streams and typed commands, used by coneko-term. Independent of the screen."
+2026-12-19T16:10:02.162108Z,reforge-dh-testroot,0.1.0,0,0,,Explain Debian dh_testroot diagnostics from recorded build environment values without running any commands.
+2026-12-19T16:10:07.236216Z,runa-span,1.0.0,0,0,https://github.com/runa-project/runa-common,Byte-offset source spans
+2026-12-19T16:10:12.442977Z,ble-sensor-exporter,1.1.0,0,0,https://github.com/ehlerst/ble-sensor-exporter,Prometheus /metrics exporter for Bluetooth Low Energy (BLE) environmental sensors
+2026-12-19T16:11:14.29696Z,niwiswi,0.1.1,0,0,https://github.com/t4k1t/niwiswi,niwiswi - the Niri Window Switcher.
+2026-12-19T16:11:28.661114Z,vela-animation,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Shared skeletons, clips, pose mixing, skinning, morph targets and root motion for Vela"
+2026-12-19T16:12:09.096069Z,tree-sitter-sql-polyglot-dialect-oracle,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T16:12:25.662918Z,rstsr-hip,0.11.0,0,0,https://github.com/RESTGroup/rstsr,HIP (ROCm) backend for RSTSR
+2026-12-19T16:13:56.865195Z,runa-diagnostic,0.1.0,0,0,https://github.com/runa-project/runa-common,Rendering of diagnostic messages as annotated source snippets
+2026-12-19T16:15:18.418324Z,astrolite,0.1.0,0,0,,"Kleine Astronomie-Bibliothek nach dem Vorbild von astropy: Kosmologie, Koordinaten (ICRS, Galaktisch, Galaktozentrisch) und Tabellen-Eingabe (FITS, VOTable, JSON)"
+2026-12-19T16:15:35.408704Z,idevance_common_consul,1.9.0,0,0,,Consul self-registration for IdevanceCoder services (replaces gliderlabs/registrator)
+2026-12-19T16:15:40.200492Z,idevance_common_error,1.9.0,0,0,,Common error types and axum error response integration for IdevanceCoder services
+2026-12-19T16:16:00.985198Z,idevance_common_health,1.9.0,0,0,,Health check endpoint types for IdevanceCoder services
+2026-12-19T16:16:06.452363Z,idevance_common_jwt,1.9.0,0,0,,JWT signing and verification utilities for IdevanceCoder services
+2026-12-19T16:16:11.233223Z,idevance_common_ratelimit,1.9.0,0,0,,Rate limiting utilities for IdevanceCoder services
+2026-12-19T16:16:47.190156Z,telchar-barcodes,0.2.0,0,0,https://github.com/BasementPilot/telchar,"QR codes, Data Matrix, Code 128, GS1-128, EAN, UPC, Code 39 and ITF as vector outlines"
+2026-12-19T16:16:47.478732Z,eldoc,0.3.0,0,0,https://github.com/eryzan-labs/readers,"A shared document format for AI and search tools: headings, paragraphs, lists, tables and where each came from."
+2026-12-19T16:17:28.503147Z,elweb,0.3.0,0,0,https://github.com/eryzan-labs/readers,"Clean main text from web pages: drops menus, footers, ads and banners, keeps headings, lists, tables and links."
+2026-12-19T16:17:45.715667Z,eloffice,0.3.0,0,0,https://github.com/eryzan-labs/readers,"Read Word, Excel and PowerPoint files into clean, structured text: headings, lists, tables, links and slide or sheet origins."
+2026-12-19T16:18:21.553485Z,elpdf,0.3.0,0,0,https://github.com/eryzan-labs/readers,"Read PDF files into clean, structured text: headings, paragraphs, lists and tables in reading order, with page numbers and flags for pages that are hard to read."
