@@ -8,68 +8,59 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 10:18 UTC
+## Latest list — 2026-12-19 11:20 UTC
 
-New crates published between 2026-12-19 09:18 UTC and 2026-12-19 10:18 UTC.
+New crates published between 2026-12-19 10:18 UTC and 2026-12-19 11:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T10-18-49-098824Z.csv)
+[Full CSV](data/new-crates-2026-12-19T11-20-38-770545Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 09:19:35 | [dovecrate-store](https://crates.io/crates/dovecrate-store) | 0.0.0 | 0 | Core mailbox, message, UID/MODSEQ, quota, MIME, event bus, and blob/PostgreSQL… |
-| 2026-12-19 09:19:40 | [nsh-icons-pixel](https://crates.io/crates/nsh-icons-pixel) | 0.1.0 | 0 | Pixel Icon Library for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:19:42 | [nsh-icons-pixelarticons](https://crates.io/crates/nsh-icons-pixelarticons) | 0.1.0 | 0 | Pixelarticons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:19:43 | [lightning-discord-core](https://crates.io/crates/lightning-discord-core) | 1.0.0 | 0 | Agnostic core for Lightning: commands, context, extractors, middleware and repl… |
-| 2026-12-19 09:19:44 | [nsh-icons-prime](https://crates.io/crates/nsh-icons-prime) | 0.1.0 | 0 | PrimeIcons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:19:47 | [nsh-icons-proicons](https://crates.io/crates/nsh-icons-proicons) | 0.1.0 | 0 | ProIcons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:19:49 | [nsh-icons-ps](https://crates.io/crates/nsh-icons-ps) | 0.1.0 | 0 | PrestaShop Icon Font for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:19:52 | [lightning-discord-macros](https://crates.io/crates/lightning-discord-macros) | 1.0.0 | 0 | Lightning macros: #[command], #[event], #[component], #[main] and derive(Comman… |
-| 2026-12-19 09:19:56 | [lightning-discord-cli](https://crates.io/crates/lightning-discord-cli) | 1.0.0 | 0 | Development tools for Lightning Discord bots. |
-| 2026-12-19 09:20:17 | [kale-ui-core](https://crates.io/crates/kale-ui-core) | 0.6.0 | 0 | Native widget APIs and platform backends for Kale. |
-| 2026-12-19 09:20:28 | [crabode-queue](https://crates.io/crates/crabode-queue) | 0.1.0 | 0 | The queue between a connection and its readers in crabode: bounded, never block… |
-| 2026-12-19 09:20:30 | [crabode-client](https://crates.io/crates/crabode-client) | 0.1.0 | 0 | Home Assistant WebSocket API client: the protocol and nothing else |
-| 2026-12-19 09:20:31 | [crabode-mqtt](https://crates.io/crates/crabode-mqtt) | 0.1.0 | 0 | An MQTT 3.1.1 connection that survives reconnects: the foundation for entities… |
-| 2026-12-19 09:20:34 | [crabode-runtime](https://crates.io/crates/crabode-runtime) | 0.1.0 | 0 | Runtime for Home Assistant automations written as async tasks |
-| 2026-12-19 09:20:37 | [crabode-testkit](https://crates.io/crates/crabode-testkit) | 0.1.0 | 0 | A test kit for automations: write a scenario, advance time, say exactly what mu… |
-| 2026-12-19 09:20:41 | [eptr2](https://crates.io/crates/eptr2) | 0.1.0 | 0 | Client for the EPİAŞ Transparency Platform: Turkish electricity and natural gas… |
-| 2026-12-19 09:20:58 | [kale](https://crates.io/crates/kale) | 0.6.0 | 0 | Native desktop and mobile UI with fine-grained reactivity. |
-| 2026-12-19 09:21:27 | [lightning-discord](https://crates.io/crates/lightning-discord) | 1.0.0 | 0 | A Rust framework for building Discord bots: fast, typed and boilerplate-free. |
-| 2026-12-19 09:22:25 | [rasp-oxc-formatter-css](https://crates.io/crates/rasp-oxc-formatter-css) | 0.82.0 | 0 | The oxc css formatter behind rasp fmt, vendored from oxc for rasp |
-| 2026-12-19 09:23:00 | [rigrune](https://crates.io/crates/rigrune) | 0.1.0-alpha.1 | 0 | Manage coding agent skills, MCP servers, hooks and usage across Linux machines |
-| 2026-12-19 09:24:08 | [nsh-icons-qlementine-icons](https://crates.io/crates/nsh-icons-qlementine-icons) | 0.1.0 | 0 | Qlementine Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:25:59 | [bevy_mmo_environment](https://crates.io/crates/bevy_mmo_environment) | 0.1.3 | 0 | World clocks, seasonal weather, celestial sky, precipitation, and ground weathe… |
-| 2026-12-19 09:29:11 | [lyxvo-ai-accept](https://crates.io/crates/lyxvo-ai-accept) | 0.1.0 | 0 | Content negotiation for Accept, Accept-Language and Accept-Encoding in Lyxvo.ai |
-| 2026-12-19 09:30:50 | [crabode](https://crates.io/crates/crabode) | 0.1.0 | 0 | Write Home Assistant automations as a Rust program: typed from your own home, t… |
-| 2026-12-19 09:32:24 | [rasp-oxc-formatter-graphql](https://crates.io/crates/rasp-oxc-formatter-graphql) | 0.82.0 | 0 | The oxc graphql formatter behind rasp fmt, vendored from oxc for rasp |
-| 2026-12-19 09:32:41 | [dovecrate-fts](https://crates.io/crates/dovecrate-fts) | 0.0.0 | 0 | Built-in Tantivy full-text email search engine for dovecrate (Flatcurve/Solr re… |
-| 2026-12-19 09:33:47 | [kleene](https://crates.io/crates/kleene) | 0.11.0 | 0 | Kleene: rules over X.gar graphs (umbrella crate and CLI) |
-| 2026-12-19 09:34:08 | [nsh-icons-quill](https://crates.io/crates/nsh-icons-quill) | 0.1.0 | 0 | Quill Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:36:14 | [critx-protocol](https://crates.io/crates/critx-protocol) | 0.3.0 | 0 | CritX lifecycle record codecs, binding validation, and the foundation format re… |
-| 2026-12-19 09:38:19 | [lyxvo-ai-robots](https://crates.io/crates/lyxvo-ai-robots) | 0.1.0 | 0 | robots.txt building and RFC 9309 matching for Lyxvo.ai sites |
-| 2026-12-19 09:41:15 | [crabode-codegen](https://crates.io/crates/crabode-codegen) | 0.1.0 | 0 | Generates typed Rust for the entities and services of a Home Assistant instance |
-| 2026-12-19 09:41:16 | [oxdock-installer](https://crates.io/crates/oxdock-installer) | 0.55.0-alpha | 0 | Generates generic install.sh and install.ps1 scripts for any repository's relea… |
-| 2026-12-19 09:42:24 | [rasp-oxc-formatter-htmlish](https://crates.io/crates/rasp-oxc-formatter-htmlish) | 0.82.0 | 0 | The oxc htmlish formatter behind rasp fmt, vendored from oxc for rasp |
-| 2026-12-19 09:44:08 | [nsh-icons-radix-icons](https://crates.io/crates/nsh-icons-radix-icons) | 0.1.0 | 0 | Radix Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:46:18 | [sumi-render](https://crates.io/crates/sumi-render) | 0.1.0 | 0 | Native HTML + CSS subset to PNG renderer: Taffy flexbox layout, cosmic-text sha… |
-| 2026-12-19 09:46:51 | [dovecrate-sieve](https://crates.io/crates/dovecrate-sieve) | 0.0.0 | 0 | RFC 5228 Sieve email filtering parser/evaluator and RFC 5804 ManageSieve server… |
-| 2026-12-19 09:48:31 | [lyxvo-ai-semver](https://crates.io/crates/lyxvo-ai-semver) | 0.1.0 | 0 | Semantic Versioning 2.0.0 versions and requirements for Lyxvo.ai |
-| 2026-12-19 09:50:47 | [dovecrate-lmtp](https://crates.io/crates/dovecrate-lmtp) | 0.0.0 | 0 | Async RFC 2033 LMTP local delivery server with Sieve filtering, quota enforceme… |
-| 2026-12-19 09:52:24 | [rasp-oxc-formatter-json](https://crates.io/crates/rasp-oxc-formatter-json) | 0.82.0 | 0 | The oxc json formatter behind rasp fmt, vendored from oxc for rasp |
-| 2026-12-19 09:52:32 | [brotli-turbo](https://crates.io/crates/brotli-turbo) | 0.1.0 | 0 | A fast Brotli codec in safe Rust |
-| 2026-12-19 09:54:08 | [nsh-icons-ri](https://crates.io/crates/nsh-icons-ri) | 0.1.0 | 0 | Remix Icon for NSH: publisher SVG documents and static poses |
-| 2026-12-19 09:58:41 | [lyxvo-ai-multipart](https://crates.io/crates/lyxvo-ai-multipart) | 0.1.0 | 0 | multipart/form-data parsing and building for Lyxvo.ai file uploads |
-| 2026-12-19 10:02:24 | [rasp-oxc-formatter-markdown](https://crates.io/crates/rasp-oxc-formatter-markdown) | 0.82.0 | 0 | The oxc markdown formatter behind rasp fmt, vendored from oxc for rasp |
-| 2026-12-19 10:04:08 | [nsh-icons-rivet-icons](https://crates.io/crates/nsh-icons-rivet-icons) | 0.1.0 | 0 | Rivet Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 10:05:30 | [davbay](https://crates.io/crates/davbay) | 0.1.0 | 0 | Memory-safe Rust CalDAV, CardDAV, and WebDAV server with PostgreSQL and RFC 663… |
-| 2026-12-19 10:07:06 | [mxshield](https://crates.io/crates/mxshield) | 0.1.0 | 0 | Modern Rust anti-spam, email authentication, and deep MIME/macro security engin… |
-| 2026-12-19 10:08:53 | [lyxvo-ai-csrf](https://crates.io/crates/lyxvo-ai-csrf) | 0.1.0 | 0 | CSRF protection with signed session-bound tokens and origin checks for Lyxvo.ai |
-| 2026-12-19 10:09:12 | [mxwire](https://crates.io/crates/mxwire) | 0.1.0 | 0 | Memory-safe Rust SMTP MTA, submission server, DKIM/ARC signer, MTA-STS/DANE cli… |
-| 2026-12-19 10:12:24 | [rasp-oxc-formatter-toml](https://crates.io/crates/rasp-oxc-formatter-toml) | 0.82.0 | 0 | The oxc toml formatter behind rasp fmt, vendored from oxc for rasp |
-| 2026-12-19 10:14:08 | [nsh-icons-roentgen](https://crates.io/crates/nsh-icons-roentgen) | 0.1.0 | 0 | Röntgen for NSH: publisher SVG documents and static poses |
-| 2026-12-19 10:15:37 | [mailox](https://crates.io/crates/mailox) | 0.1.0 | 0 | Unified Rust mail control plane, Admin API/UI, ACME TLS, Autodiscover, Watchdog… |
-| 2026-12-19 10:16:02 | [cargo-hubris-monolith](https://crates.io/crates/cargo-hubris-monolith) | 0.1.0 | 0 | An ergonomic build system for Oxide's Hubris OS |
-| 2026-12-19 10:16:02 | [hubris-monolith-macros](https://crates.io/crates/hubris-monolith-macros) | 0.1.0 | 0 | Procedural macros for hubris-monolith |
-| 2026-12-19 10:16:03 | [hubris-monolith](https://crates.io/crates/hubris-monolith) | 0.1.0 | 0 | An ergonomic build system for Oxide's Hubris OS |
+| 2026-12-19 10:19:05 | [lyxvo-ai-jwt](https://crates.io/crates/lyxvo-ai-jwt) | 0.1.0 | 0 | JSON Web Tokens (HS256) with strict validation for Lyxvo.ai APIs |
+| 2026-12-19 10:19:19 | [cargo-kale](https://crates.io/crates/cargo-kale) | 0.6.0 | 0 | Create, build, and run Kale apps. |
+| 2026-12-19 10:19:58 | [qbittorrent_webui_api](https://crates.io/crates/qbittorrent_webui_api) | 0.7.0 | 0 | High-performance, type-safe asynchronous Rust SDK for qBittorrent WebUI API v2… |
+| 2026-12-19 10:22:24 | [rasp-oxc-formatter-yaml](https://crates.io/crates/rasp-oxc-formatter-yaml) | 0.82.0 | 0 | The oxc yaml formatter behind rasp fmt, vendored from oxc for rasp |
+| 2026-12-19 10:24:08 | [nsh-icons-selfhst](https://crates.io/crates/nsh-icons-selfhst) | 0.1.0 | 0 | selfh.st/icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 10:25:34 | [dovecrate](https://crates.io/crates/dovecrate) | 0.1.0 | 0 | Memory-safe Rust IMAP4rev2, POP3, LMTP, JMAP, Sieve, and Tantivy FTS mail store… |
+| 2026-12-19 10:27:44 | [pgadmin4-tui](https://crates.io/crates/pgadmin4-tui) | 0.1.0 | 0 | Client PostgreSQL en mode terminal (TUI), inspiré de pgAdmin 4 |
+| 2026-12-19 10:27:49 | [uniquery](https://crates.io/crates/uniquery) | 0.1.0 | 0 | A type-safe SQL query builder and compiler for Rust. |
+| 2026-12-19 10:28:13 | [runtimeconditions-google-analytics](https://crates.io/crates/runtimeconditions-google-analytics) | 0.2.0 | 0 | Use this extension when your website or web app sends events to Google Analytic… |
+| 2026-12-19 10:28:14 | [lyxvo-ai-rate-limit](https://crates.io/crates/lyxvo-ai-rate-limit) | 0.1.0 | 0 | Keyed request rate limiting (GCRA) with RateLimit headers for Lyxvo.ai |
+| 2026-12-19 10:28:14 | [runtimeconditions-gpu](https://crates.io/crates/runtimeconditions-gpu) | 0.2.0 | 0 | Use this extension when your workload needs one or more GPUs, for example to ru… |
+| 2026-12-19 10:28:16 | [runtimeconditions-kafka-service](https://crates.io/crates/runtimeconditions-kafka-service) | 0.2.0 | 0 | Use this extension when your workload talks to Kafka. |
+| 2026-12-19 10:28:17 | [runtimeconditions-kubernetes-api](https://crates.io/crates/runtimeconditions-kubernetes-api) | 0.2.0 | 0 | Use this extension when your workload talks to the Kubernetes API, for example… |
+| 2026-12-19 10:28:19 | [runtimeconditions-model](https://crates.io/crates/runtimeconditions-model) | 0.1.0 | 0 | Use this extension when your workload sends requests to an AI model, such as a… |
+| 2026-12-19 10:30:43 | [canonz](https://crates.io/crates/canonz) | 0.0.1 | 0 | Engine for comparing the Tanakh, the New Testament and the Qur'an by one schola… |
+| 2026-12-19 10:30:46 | [wurda-alphabet](https://crates.io/crates/wurda-alphabet) | 0.1.0 | 0 | Historical script writing, transliteration, and reading engine for Wurda |
+| 2026-12-19 10:32:29 | [rasp-oxc-formatter](https://crates.io/crates/rasp-oxc-formatter) | 0.82.0 | 0 | The oxc JavaScript and TypeScript formatter behind rasp fmt, vendored from oxc… |
+| 2026-12-19 10:34:07 | [nsh-icons-si](https://crates.io/crates/nsh-icons-si) | 0.1.0 | 0 | Sargam Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 10:34:13 | [wurda-morphology](https://crates.io/crates/wurda-morphology) | 0.1.0 | 0 | Inflection generator and morphological analyser for Wurda |
+| 2026-12-19 10:34:26 | [wurda-lexicon](https://crates.io/crates/wurda-lexicon) | 0.1.0 | 0 | Lexicon pack format and pure Rust reader for Wurda |
+| 2026-12-19 10:34:58 | [wurda-lexicon-builder](https://crates.io/crates/wurda-lexicon-builder) | 0.1.0 | 0 | Lexicon pack builder, importer, and exporter for Wurda |
+| 2026-12-19 10:35:06 | [wurda-prosody](https://crates.io/crates/wurda-prosody) | 0.1.0 | 0 | Alliteration and internal rhyme (prosody) engine for Wurda |
+| 2026-12-19 10:36:15 | [haplak-imap](https://crates.io/crates/haplak-imap) | 0.1.0 | 0 | IMAP for servers: imap-codec's parser and encoder, with the session as a pure s… |
+| 2026-12-19 10:36:25 | [warren-speller-pg](https://crates.io/crates/warren-speller-pg) | 0.0.1 | 0 | A PostgreSQL planner hook that respells a SELECT by three rules that return the… |
+| 2026-12-19 10:36:28 | [haplak-jmap](https://crates.io/crates/haplak-jmap) | 0.1.0 | 0 | JMAP for mail servers (RFC 8620, 8621, 8887 and 9425): method calls, result ref… |
+| 2026-12-19 10:36:34 | [haplak-pop3](https://crates.io/crates/haplak-pop3) | 0.1.0 | 0 | POP3 for servers: the protocol as a pure state machine, with a thin tokio drive… |
+| 2026-12-19 10:36:41 | [haplak-smtp](https://crates.io/crates/haplak-smtp) | 0.1.0 | 0 | SMTP for servers and clients: the protocol as pure state machines, with thin to… |
+| 2026-12-19 10:41:59 | [HAECHI](https://crates.io/crates/HAECHI) | 0.1.0 | 0 | HAWCHI, 해치 - DEFENSE, HACKING, AND CYBERSECURITY |
+| 2026-12-19 10:42:48 | [rasp-cli](https://crates.io/crates/rasp-cli) | 0.1.2 | 0 | One fast binary that keeps any project clean: policy checks, formatters, linter… |
+| 2026-12-19 10:44:08 | [nsh-icons-si-glyph](https://crates.io/crates/nsh-icons-si-glyph) | 0.1.0 | 0 | SmartIcons Glyph for NSH: publisher SVG documents and static poses |
+| 2026-12-19 10:46:23 | [byomem4ai](https://crates.io/crates/byomem4ai) | 1.0.0 | 0 | Bring your own memory for AI |
+| 2026-12-19 10:46:31 | [directory_eagle](https://crates.io/crates/directory_eagle) | 0.0.0 | 0 | Terminal dashboard showing which folders are in use: Claude Code sessions, Dock… |
+| 2026-12-19 10:50:54 | [dir-eagle](https://crates.io/crates/dir-eagle) | 0.1.0 | 0 | Terminal dashboard showing which folders are in use: Claude Code sessions, Dock… |
+| 2026-12-19 10:54:09 | [nsh-icons-sidekickicons](https://crates.io/crates/nsh-icons-sidekickicons) | 0.1.0 | 0 | SidekickIcons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 10:56:20 | [nineto5-host](https://crates.io/crates/nineto5-host) | 0.3.0 | 0 | Reusable host runtime services for 9to5 |
+| 2026-12-19 10:59:45 | [dampen](https://crates.io/crates/dampen) | 0.3.3 | 0 | Facade for Dampen: declarative XML UI for Iced (core + backend + macros + dev t… |
+| 2026-12-19 11:00:30 | [bxb](https://crates.io/crates/bxb) | 0.0.1 | 0 | bxb (Byte by Byte): an office that builds software with AI agents through check… |
+| 2026-12-19 11:00:33 | [byte-by-byte](https://crates.io/crates/byte-by-byte) | 0.0.1 | 0 | bxb (Byte by Byte): an office that builds software with AI agents through check… |
+| 2026-12-19 11:04:08 | [nsh-icons-simple-line-icons](https://crates.io/crates/nsh-icons-simple-line-icons) | 0.1.0 | 0 | Simple line icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 11:08:07 | [guttersnipe](https://crates.io/crates/guttersnipe) | 0.1.2 | 0 | Layout-aware PDF to Markdown parser with table detection and reading-order anal… |
+| 2026-12-19 11:10:36 | [fetchlayer](https://crates.io/crates/fetchlayer) | 0.1.0 | 0 | Official Rust SDK for FetchLayer: typed, async access to public data from Reddi… |
+| 2026-12-19 11:12:28 | [ikarita-reader-ruby](https://crates.io/crates/ikarita-reader-ruby) | 0.1.0-alpha.13 | 0 | The Ruby reader: the gems, Rails apps and Rack apps of a repository, their fold… |
+| 2026-12-19 11:13:01 | [altopelago-note-core](https://crates.io/crates/altopelago-note-core) | 0.1.0 | 0 | Standalone Note 1.0 binary document codec |
+| 2026-12-19 11:13:58 | [altopelago-note-interop](https://crates.io/crates/altopelago-note-interop) | 0.1.0 | 0 | AEON, Telex and Film adapters for Note 1.0 documents |
+| 2026-12-19 11:14:09 | [nsh-icons-skill-icons](https://crates.io/crates/nsh-icons-skill-icons) | 0.1.0 | 0 | Skill Icons for NSH: publisher SVG documents and static poses |
 
 ## Data source
 

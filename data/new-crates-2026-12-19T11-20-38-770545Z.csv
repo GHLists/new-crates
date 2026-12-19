@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T10:19:05.416289Z,lyxvo-ai-jwt,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,JSON Web Tokens (HS256) with strict validation for Lyxvo.ai APIs
+2026-12-19T10:19:19.992493Z,cargo-kale,0.6.0,0,0,https://github.com/cloudwalkerlabs/reactive,"Create, build, and run Kale apps."
+2026-12-19T10:19:58.198831Z,qbittorrent_webui_api,0.7.0,0,0,https://github.com/DinaMoon/qbittorrent_webui_api,"High-performance, type-safe asynchronous Rust SDK for qBittorrent WebUI API v2 (2.16.x)"
+2026-12-19T10:22:24.099246Z,rasp-oxc-formatter-yaml,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc yaml formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T10:24:08.773029Z,nsh-icons-selfhst,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,selfh.st/icons for NSH: publisher SVG documents and static poses
+2026-12-19T10:25:34.45338Z,dovecrate,0.1.0,0,0,https://github.com/foisalislambd/dovecrate,"Memory-safe Rust IMAP4rev2, POP3, LMTP, JMAP, Sieve, and Tantivy FTS mail store server"
+2026-12-19T10:27:44.007548Z,pgadmin4-tui,0.1.0,0,0,https://github.com/nkta/pgadmin4-tui,"Client PostgreSQL en mode terminal (TUI), inspiré de pgAdmin 4"
+2026-12-19T10:27:49.268799Z,uniquery,0.1.0,0,0,https://github.com/joatloa/uniquery,A type-safe SQL query builder and compiler for Rust.
+2026-12-19T10:28:13.1754Z,runtimeconditions-google-analytics,0.2.0,0,0,https://github.com/runtimeconditions/extensions,Use this extension when your website or web app sends events to Google Analytics from the browser.
+2026-12-19T10:28:14.056153Z,lyxvo-ai-rate-limit,0.1.0,0,0,https://github.com/lyxvoai/lyxvo.ai-framework-1,Keyed request rate limiting (GCRA) with RateLimit headers for Lyxvo.ai
+2026-12-19T10:28:14.640154Z,runtimeconditions-gpu,0.2.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload needs one or more GPUs, for example to run a machine learning model."
+2026-12-19T10:28:16.287543Z,runtimeconditions-kafka-service,0.2.0,0,0,https://github.com/runtimeconditions/extensions,Use this extension when your workload talks to Kafka.
+2026-12-19T10:28:17.751865Z,runtimeconditions-kubernetes-api,0.2.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload talks to the Kubernetes API, for example to read a ConfigMap, watch Pods or create Jobs."
+2026-12-19T10:28:19.736634Z,runtimeconditions-model,0.1.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload sends requests to an AI model, such as a large language model or an embedding model."
+2026-12-19T10:30:43.984466Z,canonz,0.0.1,0,0,https://github.com/bayramkotan/canonz,"Engine for comparing the Tanakh, the New Testament and the Qur'an by one scholarly standard"
+2026-12-19T10:30:46.624902Z,wurda-alphabet,0.1.0,0,0,https://github.com/andskur/wurda-alphabet,"Historical script writing, transliteration, and reading engine for Wurda"
+2026-12-19T10:32:29.552305Z,rasp-oxc-formatter,0.82.0,0,0,https://github.com/pulkitxm/rasp,"The oxc JavaScript and TypeScript formatter behind rasp fmt, vendored from oxc for rasp"
+2026-12-19T10:34:07.947527Z,nsh-icons-si,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Sargam Icons for NSH: publisher SVG documents and static poses
+2026-12-19T10:34:13.691714Z,wurda-morphology,0.1.0,0,0,https://github.com/andskur/wurda-morphology,Inflection generator and morphological analyser for Wurda
+2026-12-19T10:34:26.691677Z,wurda-lexicon,0.1.0,0,0,https://github.com/andskur/wurda-lexicon,Lexicon pack format and pure Rust reader for Wurda
+2026-12-19T10:34:58.893582Z,wurda-lexicon-builder,0.1.0,0,0,https://github.com/andskur/wurda-lexicon,"Lexicon pack builder, importer, and exporter for Wurda"
+2026-12-19T10:35:06.017709Z,wurda-prosody,0.1.0,0,0,https://github.com/andskur/wurda-prosody,Alliteration and internal rhyme (prosody) engine for Wurda
+2026-12-19T10:36:15.833586Z,haplak-imap,0.1.0,0,0,https://github.com/fadedbee/haplak,"IMAP for servers: imap-codec's parser and encoder, with the session as a pure state machine, a thin tokio driver, and storage left to the caller"
+2026-12-19T10:36:25.479107Z,warren-speller-pg,0.0.1,0,0,https://github.com/soulstompp/warren-speller,"A PostgreSQL planner hook that respells a SELECT by three rules that return the same rows, before it is planned"
+2026-12-19T10:36:28.349966Z,haplak-jmap,0.1.0,0,0,https://github.com/fadedbee/haplak,"JMAP for mail servers (RFC 8620, 8621, 8887 and 9425): method calls, result references and Email properties as pure code, axum routes with push, and storage left to the caller"
+2026-12-19T10:36:34.96999Z,haplak-pop3,0.1.0,0,0,https://github.com/fadedbee/haplak,"POP3 for servers: the protocol as a pure state machine, with a thin tokio driver, and storage left to the caller"
+2026-12-19T10:36:41.658483Z,haplak-smtp,0.1.0,0,0,https://github.com/fadedbee/haplak,"SMTP for servers and clients: the protocol as pure state machines, with thin tokio drivers, storage and policy left to the caller"
+2026-12-19T10:41:59.150531Z,HAECHI,0.1.0,0,0,,"HAWCHI, 해치 - DEFENSE, HACKING, AND CYBERSECURITY"
+2026-12-19T10:42:48.55586Z,rasp-cli,0.1.2,0,0,https://github.com/pulkitxm/rasp,"One fast binary that keeps any project clean: policy checks, formatters, linters and type checkers across every language"
+2026-12-19T10:44:08.989909Z,nsh-icons-si-glyph,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,SmartIcons Glyph for NSH: publisher SVG documents and static poses
+2026-12-19T10:46:23.787925Z,byomem4ai,1.0.0,0,0,https://github.com/AkademiyaEdu/BYOMem4AI,Bring your own memory for AI
+2026-12-19T10:46:31.329577Z,directory_eagle,0.0.0,0,0,https://github.com/appare9999/directory_eagle,"Terminal dashboard showing which folders are in use: Claude Code sessions, Docker containers, listening ports and Git repositories"
+2026-12-19T10:50:54.434352Z,dir-eagle,0.1.0,0,0,https://github.com/appare9999/directory_eagle,"Terminal dashboard showing which folders are in use: Claude Code sessions, Docker containers, listening ports and Git repositories"
+2026-12-19T10:54:09.351155Z,nsh-icons-sidekickicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,SidekickIcons for NSH: publisher SVG documents and static poses
+2026-12-19T10:56:20.878391Z,nineto5-host,0.3.0,0,0,https://github.com/Nauja/9to5,Reusable host runtime services for 9to5
+2026-12-19T10:59:45.716893Z,dampen,0.3.3,0,0,https://github.com/mattdef/dampen,Facade for Dampen: declarative XML UI for Iced (core + backend + macros + dev tooling)
+2026-12-19T11:00:30.807973Z,bxb,0.0.1,0,0,,"bxb (Byte by Byte): an office that builds software with AI agents through checked, reviewed flows. Early placeholder; the first real release is coming."
+2026-12-19T11:00:33.237615Z,byte-by-byte,0.0.1,0,0,,"bxb (Byte by Byte): an office that builds software with AI agents through checked, reviewed flows. Early placeholder; the first real release is coming."
+2026-12-19T11:04:08.1226Z,nsh-icons-simple-line-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Simple line icons for NSH: publisher SVG documents and static poses
+2026-12-19T11:08:07.103908Z,guttersnipe,0.1.2,0,0,https://github.com/kalyanraospj/guttersnipe,Layout-aware PDF to Markdown parser with table detection and reading-order analysis
+2026-12-19T11:10:36.891527Z,fetchlayer,0.1.0,0,0,https://github.com/fetchlayer-dev/fetchlayer-rust,"Official Rust SDK for FetchLayer: typed, async access to public data from Reddit, X/Twitter, TikTok, Instagram, YouTube and 36 more platforms."
+2026-12-19T11:12:28.897252Z,ikarita-reader-ruby,0.1.0-alpha.13,0,0,https://github.com/ikarita-dev/ikarita,"The Ruby reader: the gems, Rails apps and Rack apps of a repository, their folders and files, and the requires and constants between them."
+2026-12-19T11:13:01.663633Z,altopelago-note-core,0.1.0,0,0,https://github.com/AltoPelago/note,Standalone Note 1.0 binary document codec
+2026-12-19T11:13:58.216688Z,altopelago-note-interop,0.1.0,0,0,https://github.com/AltoPelago/note,"AEON, Telex and Film adapters for Note 1.0 documents"
+2026-12-19T11:14:09.000538Z,nsh-icons-skill-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Skill Icons for NSH: publisher SVG documents and static poses
