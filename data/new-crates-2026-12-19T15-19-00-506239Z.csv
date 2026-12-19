@@ -1,0 +1,81 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T14:19:06.655424Z,rdd-catch,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Captura de errores estilo Sentry para rdd: DSN, scope, breadcrumbs, stores SQL/Memory/Redis y webhooks firmados."
+2026-12-19T14:20:04.013767Z,konomanoasa-tree-sitter-xml,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-xml,Tree-sitter grammar for XML.
+2026-12-19T14:20:45.497582Z,rdd-db-tests,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Suite de conformidad de adaptadores de BD §12.4: los mismos casos contra memoria, PostgreSQL, MySQL y los motores de 0.6."
+2026-12-19T14:21:13.81761Z,samavaya-db,0.1.0,0,0,https://github.com/karmaio-rs/samavaya,"PostgreSQL, MySQL and SQLite drivers for the karmaio runtime"
+2026-12-19T14:21:15.722811Z,samavaya-macros,0.1.0,0,0,https://github.com/karmaio-rs/samavaya,"Procedural macros for samavaya, the ORM for the karmaio runtime"
+2026-12-19T14:21:20.013202Z,samavaya,0.1.0,0,0,https://github.com/karmaio-rs/samavaya,The ORM and query builder for the karmaio runtime
+2026-12-19T14:22:48.663973Z,rdd-axum,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,Plataforma HTTP por defecto de rdd: sirve el HttpApp del núcleo sobre Axum.
+2026-12-19T14:24:53.836296Z,reforge-dh-installinfo,0.1.0,0,0,,Preview which Debian Info manuals dh_installinfo logs for dh_missing and which it copies.
+2026-12-19T14:26:29.968697Z,boxface-proto,0.2.0,0,0,https://github.com/onatm/boxface,The gRPC protocol between Boxface's host and the guest agent in each VM
+2026-12-19T14:26:32.382334Z,boxface-client,0.2.0,0,0,https://github.com/onatm/boxface,The host's side of Boxface's guest protocol: a typed client for the guest agent in a VM
+2026-12-19T14:26:34.730774Z,boxface-manifatura,0.2.0,0,0,https://github.com/onatm/boxface,manifatura's Env on a Boxface VM: an agent built with manifatura works in a microVM through its guest agent
+2026-12-19T14:30:52.899856Z,laravel-rust-diff-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-diff,"Rust port of sebastian/diff: framework-free Myers line diff, unified and diff-only output builders, and unified diff parser. Community package, not affiliated with Laravel."
+2026-12-19T14:30:59.854852Z,laravel-rust-diff,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-diff,"Rust port of sebastian/diff: Myers line diff, unified and diff-only output builders, and unified diff parser. Community package, not affiliated with Laravel."
+2026-12-19T14:31:42.232692Z,orchidb,0.0.0,0,0,,Reserved for orchidb (https://orchidb.io). Empty placeholder; no code yet.
+2026-12-19T14:32:15.954687Z,rdd-platform-tests,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Suite de conformidad de plataformas §4.5: los mismos casos contra Axum, hyper y dispatch."
+2026-12-19T14:33:50.702647Z,orchidb-cli,0.0.0,0,0,,Reserved for orchidb (https://orchidb.io). Empty placeholder; no code yet.
+2026-12-19T14:33:53.787458Z,orchidb-node,0.0.0,0,0,,Reserved for orchidb (https://orchidb.io). Empty placeholder; no code yet.
+2026-12-19T14:33:57.045264Z,orchidb-relay,0.0.0,0,0,,Reserved for orchidb (https://orchidb.io). Empty placeholder; no code yet.
+2026-12-19T14:34:00.298818Z,orchidb-virtual-device,0.0.0,0,0,,Reserved for orchidb (https://orchidb.io). Empty placeholder; no code yet.
+2026-12-19T14:37:14.275198Z,reforge-dh-dwz,0.1.0,0,0,,Preview Debian dh_dwz hardlink selection and multiarch multifile arguments for staged ELF files.
+2026-12-19T14:37:25.753281Z,rdd-sqlite,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,Adaptador SQLite predeterminado para el puerto DbAdapter de rdd.
+2026-12-19T14:37:26.357807Z,katana-render-drawio,0.4.26,0,0,,Native Draw.io diagram rendering for KatanA.
+2026-12-19T14:43:05.621207Z,agentguard-proxy,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,HTTP and WebSocket traffic policies for AgentGuard
+2026-12-19T14:44:02.869275Z,agentguard-cli,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,Run AI coding agents with traffic controls and workspace checkpoints
+2026-12-19T14:44:43.149693Z,vela-audio,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Stereo f32 audio mixer with voices, HRTF spatialization, occlusion, reverb and streamed decoding for Vela"
+2026-12-19T14:44:44.331584Z,vela-devtools,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Vela frame recorder, browser debugger and MCP tools"
+2026-12-19T14:44:44.971096Z,vela-ibl,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Equirectangular environment probe baking and split-sum image-based lighting for Vela
+2026-12-19T14:44:45.730976Z,vela-navigation,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Weighted grid pathfinding, routes and obstacle clearance for Vela"
+2026-12-19T14:44:46.2343Z,vela-physics,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"World-space collision queries, broadphase, raycasts, character movement and rigid-body dynamics for Vela"
+2026-12-19T14:45:13.011526Z,payroll-ca,0.1.1,0,0,https://github.com/amacgregor/payroll-ca-rs,"Canadian payroll deductions by the published formulas of T4127 and TP-1015.F, in integer cents"
+2026-12-19T14:47:11.724811Z,tree-sitter-rattle,0.1.0,0,0,https://github.com/joowani/tree-sitter-rattle,"Tree-sitter scaffold for Rattle, with syntax support still in development"
+2026-12-19T14:48:33.348293Z,rdd-postgres,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Adaptador PostgreSQL para el puerto DbAdapter de rdd (§12), sobre sqlx."
+2026-12-19T14:49:09.703515Z,reforge-dh-shlibdeps,0.1.0,0,0,,Preview the dpkg-shlibdeps arguments assembled by Debian dh_shlibdeps for one binary package.
+2026-12-19T14:51:05.208689Z,milsi-config,0.1.0,0,0,https://github.com/MilsiOS/milsi-tools,"Easy config loading from TOML, ENV, INI and YAML with defaults"
+2026-12-19T14:51:29.134757Z,vela-shader,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Vela GLSL and TSL shader compiler, common binding/layout contract, and WGSL emitter"
+2026-12-19T14:52:07.830263Z,tree-sitter-sql-polyglot-dialect-athena,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:52:40.682633Z,tree-sitter-sql-polyglot-dialect-bigquery,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:53:13.795767Z,tree-sitter-sql-polyglot-dialect-clickhouse,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:53:46.892373Z,tree-sitter-sql-polyglot-dialect-cockroachdb,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:54:20.106639Z,tree-sitter-sql-polyglot-dialect-databricks,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T14:54:48.074454Z,sei-codex-app-server-client,1.0.0,0,0,https://github.com/seidotdev/codex-app-server-client-rs,Thin async multiplexed Rust client for the Codex app-server v2 protocol.
+2026-12-19T14:57:25.840617Z,devafk,0.0.1,0,0,,"DevAFK CLI — Keep shipping while you're AFK. Native iOS mission control for local AI coding agents (Claude Code, Codex, OpenCode, Antigravity)."
+2026-12-19T14:57:50.3782Z,bitferret-manifest,1.0.0,0,0,https://gitlab.com/nyxi/bitferret,"Parse v1, v2 and hybrid BitTorrent manifests"
+2026-12-19T14:57:50.806969Z,bitferret-transfer,1.0.0,0,0,https://gitlab.com/nyxi/bitferret,Selective BitTorrent file transfers for BitFerret
+2026-12-19T14:57:51.921324Z,bitferret,1.0.0,0,0,https://gitlab.com/nyxi/bitferret,"Index torrent collections, search offline and download individual files"
+2026-12-19T14:57:53.743353Z,bitferret-cli,1.0.0,0,0,https://gitlab.com/nyxi/bitferret,Command-line search and selective downloads across torrent collections
+2026-12-19T14:59:03.321824Z,rdd-framework,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Fachada del framework: re-exporta rdd-core y las macros, y elige la plataforma por feature."
+2026-12-19T14:59:18.754765Z,lns-http-contract,0.140.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the HTTP client, types and traits only: a download with a cap on its body, and a fetch of a whole body, each a GET that carries a user agent. Unstable: the API can change in each rele…"
+2026-12-19T14:59:25.81411Z,lns-http-contract-testing,0.140.0,0,0,https://github.com/lensapp/lens-sandbox,"The fake of lns-http-contract and its conformance suite, for tests: a transport that answers every request with one scripted answer and keeps the download cap, and the checks that every transport pas…"
+2026-12-19T14:59:28.986813Z,lns-http,0.140.0,0,0,https://github.com/lensapp/lens-sandbox,"The HTTP client of LNS, the only user of reqwest on the client side: one shared client per caller, the download cap on a reply body, and the transport of lns-http-contract. Unstable: the API can chan…"
+2026-12-19T14:59:40.211572Z,weftos-dsp,0.8.5,0,0,https://github.com/WeftOS/weftos,"no_std DSP kernels for WeftOS nodes: Goertzel bins (f32/f64, Q15, sliding) with no dependencies and no allocation."
+2026-12-19T14:59:47.184911Z,weftos-pq-sign,0.8.5,0,0,https://github.com/WeftOS/weftos,"Real ML-DSA-65 (FIPS 204) and versioned Ed25519 + ML-DSA-65 dual signatures for WeftOS, with an explicit legacy-placeholder policy (ADR-129)."
+2026-12-19T14:59:51.162503Z,weftos-substrate-envelope,0.8.5,0,0,https://github.com/WeftOS/weftos,"ADR-063: signed, content-addressed substrate envelope. no_std signing core for edge publishers; Ed25519 + ML-DSA-65 dual form for daemons."
+2026-12-19T15:00:19.637418Z,weftos-fsutil,0.8.5,0,0,https://github.com/WeftOS/weftos,"Std-only durable file replacement for WeftOS: unique temp file, fsync, atomic rename, directory fsync."
+2026-12-19T15:00:27.190471Z,orchidb-bindgen,0.0.0,0,0,,Reserved for orchidb (https://orchidb.io). Empty placeholder; no code yet.
+2026-12-19T15:00:43.275911Z,broadcast-subtitle,0.1.0,0,0,https://github.com/fishloa/rust-broadcast,Timed subtitle events for a player: DVB bitmap (ETSI EN 300 743) and teletext (ETSI EN 300 706 / EN 301 775) subtitles as Show/Clear display events.
+2026-12-19T15:00:45.779639Z,kat0-nexus-core,0.1.1,0,0,,"Pure domain types, validated configuration, policies, and traits for kat0-nexus."
+2026-12-19T15:00:49.062041Z,reforge-dh-prep,0.1.0,0,0,,Preview the files and directories selected by Debian dh_prep with literal exclusion options.
+2026-12-19T15:00:57.634669Z,kat0-nexus-store,0.1.1,0,0,,"Local SQLite WAL + FTS5 persistence for kat0-nexus sessions, checkpoints, and isolated workspace policies."
+2026-12-19T15:01:03.412264Z,kat0-nexus-context,0.1.1,0,0,,"Context Optimization Engine: incremental delta selection, blake3 deduplication, and safe handoff assembly."
+2026-12-19T15:01:28.979204Z,vela-time,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Host-driven simulation time: clock, schedule time scaling, deterministic replay and frame pacing for Vela"
+2026-12-19T15:01:29.243915Z,kat0-nexus-mcp,0.1.1,0,0,,"Centralized local MCP Manager: isolated credentials, strictly local STDIO/loopback clients, hardened local broker, and tool policy evaluation."
+2026-12-19T15:01:47.416883Z,kat0-nexus-runtimes,0.1.1,0,0,,"Native Runtime Manager: safe subprocess probing, version discovery, and Unix process-group isolation."
+2026-12-19T15:02:05.108792Z,kat0-nexus-acp,0.1.1,0,0,,Frontend Agent Client Protocol (ACP) stdio server for Zed and compatible editors.
+2026-12-19T15:03:40.544303Z,agent-ident,0.1.0,0,0,https://github.com/bigyao25/agent-ident,"Identify AI coding agents, desktop clients, SDKs and HTTP libraries from request headers, for observability."
+2026-12-19T15:05:53.368441Z,unpipe,0.0.1,0,0,https://github.com/crisidev/unpipe,See what an install script does before you pipe it to sh: `curl … | unpipe` runs it in a throwaway VM in your browser and reports what it did.
+2026-12-19T15:06:13.148294Z,tree-sitter-sql-polyglot-dialect-db2,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T15:11:17.223248Z,rimgui,0.1.0,0,0,https://github.com/v3nn7/rimgui,Faithful 1:1 port of Dear ImGui in pure Rust (Edition 2024) with zero core dependencies.
+2026-12-19T15:11:28.79685Z,vela-texture,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Block-aware mip layouts and GPU-native KTX2 uploads for Vela
+2026-12-19T15:11:52.423108Z,rimgui-ttf,0.1.0,0,0,https://github.com/v3nn7/rimgui,TrueType font rasterization and multi-size atlas builder for RimGui.
+2026-12-19T15:11:58.832655Z,rimgui-winit,0.1.0,0,0,https://github.com/v3nn7/rimgui,"Winit platform, DPI scaling, INI persistence, and multi-viewport bridge for RimGui."
+2026-12-19T15:12:05.376326Z,rimgui-wgpu,0.1.0,0,0,https://github.com/v3nn7/rimgui,"wgpu renderer, offscreen 3D viewport, and multi-window backend for RimGui."
+2026-12-19T15:12:11.449718Z,rimgui-c,0.1.0,0,0,https://github.com/v3nn7/rimgui,C ABI bindings and header for RimGui.
+2026-12-19T15:12:53.884928Z,reforge-dh-lintian,0.1.0,0,0,,Check Debian dh_lintian Multi-Arch override conflicts and preview binary package installation paths.
+2026-12-19T15:14:11.496443Z,axum-helper,0.1.0,0,0,https://github.com/MilsiOS/milsi-tools,Small helpers for building axum web services
+2026-12-19T15:14:47.425632Z,reqwest-helper,0.1.0,0,0,https://github.com/MilsiOS/milsi-tools,Small helpers for HTTP client code with reqwest
+2026-12-19T15:15:19.782834Z,api-helper,0.1.0,0,0,https://github.com/MilsiOS/milsi-tools,Fast and simple API building blocks for Rust
+2026-12-19T15:16:11.671842Z,kat0-nexus,0.1.1,0,0,,Session-centric multi-agent orchestrator CLI and ACP server for Zed and compatible clients.
+2026-12-19T15:17:06.67968Z,tree-sitter-sql-polyglot-dialect-duckdb,0.0.1,0,0,https://github.com/RelativelyUnknown/Tree-sitter-sql-polyglot,Name reservation. Internal component of tree-sitter-sql-polyglot; do not install.
+2026-12-19T15:17:32.601757Z,thin_enum_kind,0.1.0,0,0,https://github.com/kenoss/thin_enum_kind,Derives kind type of enum
