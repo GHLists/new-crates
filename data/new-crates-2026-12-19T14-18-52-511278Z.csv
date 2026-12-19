@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T13:23:22.433838Z,ratatui-dumpster,0.1.0,0,0,https://github.com/benjajaja/mdfried,"Dump a ratatui Buffer as plain, append-only ANSI lines, for piping and scrollback"
+2026-12-19T13:24:08.691724Z,nsh-icons-streamline-kameleon-color,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Kameleon Color for NSH: publisher SVG documents and static poses
+2026-12-19T13:25:52.27925Z,teeny-elf,0.4.0,0,0,https://github.com/teenygrad/teenygrad,"Teenygrad is a high-performance, memory-safe Rust ML training and inference library. It targets devices from microcontrollers to traditional GPUs with statically-typed kernels and full async support."
+2026-12-19T13:26:02.18323Z,teeny-x86,0.4.0,0,0,https://github.com/teenygrad/teenygrad,"Teenygrad is a high-performance, memory-safe Rust ML training and inference library. It targets devices from microcontrollers to traditional GPUs with statically-typed kernels and full async support."
+2026-12-19T13:27:17.795266Z,teeny-kvcache,0.4.0,0,0,https://github.com/teenygrad/teenygrad,"Pluggable key/value caches for teenygrad's autoregressive models: a KvCache trait, a host-memory cache, and prefix reuse across requests."
+2026-12-19T13:28:06.221381Z,teeny-audio,0.4.0,0,0,https://github.com/teenygrad/teenygrad,"Audio inference APIs for teenygrad: speech-to-text and text-to-speech model traits, and WAV/PCM decoding and encoding, served by teeny-api."
+2026-12-19T13:28:14.29261Z,teeny-image,0.4.0,0,0,https://github.com/teenygrad/teenygrad,"Image generation API for teenygrad: the ImageModel trait for generations, edits and variations, with PNG decoding and encoding, served by teeny-api."
+2026-12-19T13:33:07.398148Z,pepeunit-client,1.6.0,0,0,https://git.pepemoss.com/pepe/pepeunit/libs/pepeunit_rust_client.git,REST and MQTT client for Pepeunit Units
+2026-12-19T13:33:34.949457Z,mathwright,0.1.0,0,0,https://github.com/Lipen/mathwright,Cross-platform math formula rendering engine (TeX subset -> Scene v1)
+2026-12-19T13:33:38.415064Z,mathwright-ffi,0.1.0,0,0,https://github.com/Lipen/mathwright,C ABI for Mathwright
+2026-12-19T13:33:41.811057Z,mathwright-wasm,0.1.0,0,0,https://github.com/Lipen/mathwright,WASM adapter for Mathwright
+2026-12-19T13:33:45.279173Z,mathwright-ohos,0.1.0,0,0,https://github.com/Lipen/mathwright,OpenHarmony N-API adapter for Mathwright
+2026-12-19T13:33:49.948746Z,mathwright-cli,0.1.0,0,0,https://github.com/Lipen/mathwright,"CLI for Mathwright: render, golden, verify-font, corpus"
+2026-12-19T13:34:08.311199Z,nsh-icons-streamline-logos,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Logos for NSH: publisher SVG documents and static poses
+2026-12-19T13:34:23.968736Z,aileno,0.1.0,0,0,https://github.com/aivance-kr/AILeno,Rust 속도 + CI4 감성의 초경량 풀스택 웹 프레임워크
+2026-12-19T13:36:10.757573Z,cyberhand-cli,0.0.0-alpha.0,0,0,https://github.com/MoYeRanqianzhi/CyberHand,"Computer control and task delegation for agents, built on cyberhand-computer-use (documentation preview)"
+2026-12-19T13:37:08.966384Z,boltdb-rs,0.0.1,0,0,https://github.com/savechina/boltdb-rs,"Pure-Rust port of etcd-io/bbolt (BoltDB): an embedded ACID key-value store with byte-compatible files, nested buckets, and ordered cursors."
+2026-12-19T13:37:23.251043Z,analytics-pipeline,0.1.0,0,0,https://github.com/Cobalt-Labs/event-pipeline,"A lightweight, zero-dependency analytics event ingestion, normalization, and aggregation pipeline."
+2026-12-19T13:37:32.04199Z,input-helper,0.2.0,0,0,,Easy console input for Rust
+2026-12-19T13:39:26.36281Z,astroframe-cli,0.5.1,0,0,https://github.com/macourteau/astroframe-rs,"Convert FITS and XISF astronomical image frames, and show what they hold"
+2026-12-19T13:40:27.443795Z,agentguard-sandbox,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,Platform-specific process restrictions for AgentGuard
+2026-12-19T13:40:28.78275Z,agentguard-store,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,"SQLite storage for AgentGuard sessions, checkpoints and activity logs"
+2026-12-19T13:40:33.957504Z,agentguard-mcp,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,MCP message forwarding and tool schema checks for AgentGuard
+2026-12-19T13:40:34.665269Z,agentguard-snapshot,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,Incremental workspace snapshots and rollback for AgentGuard
+2026-12-19T13:40:35.50117Z,agentguard-supervisor,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,Process supervision and runtime configuration for AgentGuard
+2026-12-19T13:44:08.133352Z,nsh-icons-streamline-memes,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Memes for NSH: publisher SVG documents and static poses
+2026-12-19T13:44:25.704421Z,anbani-core,4.0.0,0,0,https://github.com/Anbani/anbani,"Georgian script and language toolkit: conversion between every Georgian script and romanisation, classification, georgianisation, contractions, tokenisation, numerals, statistics, lorem"
+2026-12-19T13:45:04.024129Z,critx-cert,0.2.0,0,0,https://github.com/CritX-AI/critx-cert,CritX CERT: supplied-evidence examination with explicit native provider composition
+2026-12-19T13:45:10.290229Z,anbani-api,4.0.0,0,0,https://github.com/Anbani/anbani,"One JSON-in/JSON-out entry point over anbani-core: what every binding (Python, Node, C, MCP) and the golden suite call"
+2026-12-19T13:45:58.47717Z,anbani-spell,4.0.0,0,0,https://github.com/Anbani/anbani,"Georgian spellchecking on a minimal DAWG: lookup, ranked suggestions, personal words, Hunspell export"
+2026-12-19T13:46:47.771946Z,anbani-tui,4.0.0,0,0,https://github.com/Anbani/anbani,"anbani's terminal UI: tabs, command palette, which-key, live comparison matrix, linked inspector"
+2026-12-19T13:47:41.420712Z,anbani-mcp,4.0.0,0,0,https://github.com/Anbani/anbani,MCP server for anbani (JSON-RPC over stdio): every toolkit capability as a tool; replaces Anbani/mcp
+2026-12-19T13:49:08.938694Z,color-helper,0.1.1,0,0,https://github.com/MilsiOS/milsi-tools,Easy ANSI colors and styles for console output
+2026-12-19T13:50:38.380671Z,beanrs,0.1.3,0,0,https://github.com/init-platform/beanrs,Clean-room implementation of the Beancount plain-text accounting format
+2026-12-19T13:50:50.284564Z,beanrs-cli,0.1.3,0,0,https://github.com/init-platform/beanrs,"Command-line tools for Beancount journals built on beanrs: check, format, query"
+2026-12-19T13:51:38.56899Z,agentguard-vault,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,Scoped secret substitution and recovery for AgentGuard
+2026-12-19T13:52:58.313089Z,drawnui-maps,0.1.0,0,0,https://github.com/DrawnUi/DrawnUi.Rust,"Maps add-on for DrawnUI for Rust: OpenStreetMap maps drawn on the canvas, with pan, pinch and wheel zoom, fling, fly-to, pins, routes and areas, on desktop, phones and browser."
+2026-12-19T13:53:37.02971Z,litetok-registry,0.0.1,0,0,https://github.com/yujonglee/litetok,"Tokenizer identities, pinned sources and trained weights shared by litetok and its trainer"
+2026-12-19T13:53:39.675745Z,litetok-core,0.0.1,0,0,https://github.com/yujonglee/litetok,Feature extraction and scoring for litetok token count estimates
+2026-12-19T13:53:42.334351Z,litetok-runtime,0.0.1,0,0,https://github.com/yujonglee/litetok,"Runtime behind the litetok crate: estimator, exact encoding and embedded model data"
+2026-12-19T13:53:44.427372Z,litetok-napi,0.0.1,0,0,https://github.com/yujonglee/litetok,napi-rs classes for litetok. Use the `napi` feature of the `litetok` crate.
+2026-12-19T13:53:45.288833Z,litetok-pyo3,0.0.1,0,0,https://github.com/yujonglee/litetok,PyO3 classes for litetok. Use the `pyo3` feature of the `litetok` crate.
+2026-12-19T13:54:08.425623Z,nsh-icons-streamline-pixel,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Streamline Pixel for NSH: publisher SVG documents and static poses
+2026-12-19T13:59:23.354602Z,bombyx-contract-macros,0.2.0,0,0,https://github.com/BombyxNetwork/bombyx,"Attribute and derive macros for bombyx-contract: #[program], #[derive(Accounts)], #[state], #[event], #[error_code]"
+2026-12-19T14:00:22.866629Z,litetok,0.0.1,0,0,https://github.com/yujonglee/litetok,Token counts by tokenizer name: fast estimates and exact encoding
+2026-12-19T14:00:28.794415Z,agentguard-ipc,0.1.4,0,0,https://github.com/akshatrawat095/AgentGuard,Local communication between AgentGuard processes
+2026-12-19T14:00:57.651086Z,oxrelay,1.3.0,0,0,https://github.com/ncholis/oxrelay,"Manage skills, agent roles and local project context for Claude Code and Codex"
+2026-12-19T14:01:46.896054Z,reforge-dh-installpam,0.1.0,0,0,,Preview Debian dh_installpam file destinations across debhelper compatibility levels 12 through 15.
+2026-12-19T14:02:09.089488Z,anbani-cli,4.0.0,0,0,https://github.com/Anbani/anbani,anbani: the Georgian script and language toolkit on the command line
+2026-12-19T14:05:43.379261Z,konomanoasa-tree-sitter-openstep,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-openstep,Tree-sitter grammar for OpenStep ASCII property lists.
+2026-12-19T14:12:31.718234Z,reforge-dh-installdirs,0.1.0,0,0,,Preview the ordered directory paths Debian dh_installdirs requests in package and source trees.
+2026-12-19T14:14:51.758917Z,rdd-openapi,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Documento OpenAPI 3.1 y su interfaz embebida para rdd: modelo, builder y montaje neutral."
+2026-12-19T14:16:16.179661Z,rdd-static,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Archivos estáticos para rdd: resolución segura de rutas, MIME, caché y SPA, neutral respecto del servidor."
+2026-12-19T14:17:39.891217Z,rdd-upload,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Storage de objetos para rdd: puerto neutral, MemoryStorage y adaptadores S3, Azure Blob y GCS con firmas propias."
