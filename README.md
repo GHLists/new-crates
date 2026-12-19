@@ -8,65 +8,79 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:19 UTC
+## Latest list — 2026-12-19 20:19 UTC
 
-New crates published between 2026-12-19 18:22 UTC and 2026-12-19 19:19 UTC.
+New crates published between 2026-12-19 19:19 UTC and 2026-12-19 20:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-19T19-19-50-721703Z.csv)
+[Full CSV](data/new-crates-2026-12-19T20-19-15-357614Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 18:22:39 | [reforge-dpkg-getopt](https://crates.io/crates/reforge-dpkg-getopt) | 0.1.0 | 0 | Preview how dpkg-architecture and dpkg-parsechangelog split attached option val… |
-| 2026-12-19 18:22:51 | [puy-exe](https://crates.io/crates/puy-exe) | 0.2.0 | 0 | Executable writers of Puy: ELF, PE, Mach-O, Windows resources and the bundle of… |
-| 2026-12-19 18:24:08 | [nsh-icons-teenyicons](https://crates.io/crates/nsh-icons-teenyicons) | 0.1.0 | 0 | Teenyicons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 18:25:56 | [clumsy-kernels-artifact](https://crates.io/crates/clumsy-kernels-artifact) | 0.1.0 | 0 | Kernel-family artifact parsing: embed device images and derive their entry symb… |
-| 2026-12-19 18:30:40 | [acp-cassette](https://crates.io/crates/acp-cassette) | 0.1.0 | 0 | Record and replay Agent Client Protocol sessions over stdio |
-| 2026-12-19 18:30:55 | [idevance_common_event](https://crates.io/crates/idevance_common_event) | 1.9.0 | 0 | Transactional outbox and event envelope types for IdevanceCoder services |
-| 2026-12-19 18:31:32 | [tuml-ocl](https://crates.io/crates/tuml-ocl) | 0.1.0 | 0 | OCL 2.4 for tuml models: rules and queries written as OCL constraints, and OCL… |
-| 2026-12-19 18:32:01 | [libshade-decode](https://crates.io/crates/libshade-decode) | 0.1.0 | 0 | Lightweight image decoder and encoder (Camera RAW, OpenEXR, JPEG, PNG, TIFF, We… |
-| 2026-12-19 18:34:08 | [nsh-icons-temaki](https://crates.io/crates/nsh-icons-temaki) | 0.1.0 | 0 | Temaki for NSH: publisher SVG documents and static poses |
-| 2026-12-19 18:34:38 | [reforge-dpkg-build-hook](https://crates.io/crates/reforge-dpkg-build-hook) | 0.1.0 | 0 | Preview Debian dpkg-buildpackage hook substitutions and unknown percent codes w… |
-| 2026-12-19 18:35:56 | [clumsy-kernels-binary](https://crates.io/crates/clumsy-kernels-binary) | 0.1.0 | 0 | Independent binary kernel family with shared CPU and device algorithms |
-| 2026-12-19 18:38:28 | [jargon-args-ng](https://crates.io/crates/jargon-args-ng) | 0.4.1 | 0 | A simple but smart command line parser |
-| 2026-12-19 18:40:14 | [lx-aura-clap-sys](https://crates.io/crates/lx-aura-clap-sys) | 0.7.0 | 0 | CLAP C API FFI bindings for AURA (fork of clap-sys; tracks free-audio/clap 1.2.… |
-| 2026-12-19 18:41:32 | [tuml-review](https://crates.io/crates/tuml-review) | 0.1.0 | 0 | Review projections of tuml models: Mermaid diagrams, documentation pages, and p… |
-| 2026-12-19 18:41:36 | [idevance_http_client](https://crates.io/crates/idevance_http_client) | 1.10.0 | 0 | Shared HTTP client with token cache for IdevanceCoder Rust SDKs |
-| 2026-12-19 18:44:10 | [nsh-icons-thesvg](https://crates.io/crates/nsh-icons-thesvg) | 0.1.1 | 0 | theSVG for NSH: publisher SVG documents and static poses |
-| 2026-12-19 18:45:42 | [huddle-fmt](https://crates.io/crates/huddle-fmt) | 0.1.0 | 0 | A SystemVerilog, Verilog and VHDL formatter |
-| 2026-12-19 18:45:51 | [clumsy-kernels-conv](https://crates.io/crates/clumsy-kernels-conv) | 0.1.0 | 0 | Checked reference convolution kernels |
-| 2026-12-19 18:48:10 | [reforge-dpkg-name](https://crates.io/crates/reforge-dpkg-name) | 0.1.0 | 0 | Preview Debian dpkg-name filenames, subdirectories and metadata warnings withou… |
-| 2026-12-19 18:50:05 | [autp-os](https://crates.io/crates/autp-os) | 0.1.0-alpha.1 | 0 | Umbrella SDK for native desktop and mobile accessibility Level 0 hosts in Agent… |
-| 2026-12-19 18:51:32 | [qedra-sim](https://crates.io/crates/qedra-sim) | 0.1.0 | 0 | An interpreter of model state machines and conformance tests derived from it |
-| 2026-12-19 18:52:20 | [idevance_audit_sdk](https://crates.io/crates/idevance_audit_sdk) | 1.9.0 | 0 | Rust client SDK for the IdevanceCoder audit-service |
-| 2026-12-19 18:54:08 | [nsh-icons-token](https://crates.io/crates/nsh-icons-token) | 0.1.0 | 0 | Web3 Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 18:55:36 | [talgene](https://crates.io/crates/talgene) | 0.1.0 | 0 | A genetic algorithm framework for Rust |
-| 2026-12-19 18:55:53 | [clumsy-kernels-data](https://crates.io/crates/clumsy-kernels-data) | 0.1.0 | 0 | Data kernels for fill, copy, random sampling, dropout, casts, block codecs, sor… |
-| 2026-12-19 18:57:48 | [ruvue-view](https://crates.io/crates/ruvue-view) | 0.2.0 | 0 | Serializable native view documents for Ruvue |
-| 2026-12-19 18:57:53 | [enclave-remote-signer-core](https://crates.io/crates/enclave-remote-signer-core) | 0.2.0 | 0 | Traits for a NIP-46 remote signer: the root-of-trust boundary and the audit rec… |
-| 2026-12-19 18:57:58 | [ruvue-runtime](https://crates.io/crates/ruvue-runtime) | 0.2.0 | 0 | Reactive component runtime and graphics sources for Ruvue |
-| 2026-12-19 18:58:16 | [ruvue-compiler](https://crates.io/crates/ruvue-compiler) | 0.2.0 | 0 | Template, style and script compiler for Ruvue components |
-| 2026-12-19 18:58:31 | [ruvue-backend-ruvis](https://crates.io/crates/ruvue-backend-ruvis) | 0.2.0 | 0 | Ruvis code generation and style lowering for Ruvue |
-| 2026-12-19 18:58:46 | [ruvue-build](https://crates.io/crates/ruvue-build) | 0.2.0 | 0 | Cargo build integration for Ruvue native applications |
-| 2026-12-19 18:59:03 | [warren-snail-pg](https://crates.io/crates/warren-snail-pg) | 0.1.0 | 0 | A warren-snail database file mounted in PostgreSQL as a schema of foreign table… |
-| 2026-12-19 18:59:18 | [friendly-crash](https://crates.io/crates/friendly-crash) | 0.1.0 | 0 | Offer a privacy-conscious GitHub issue draft after an uncaught Rust panic |
-| 2026-12-19 18:59:26 | [reforge-dpkg-scansources-override](https://crates.io/crates/reforge-dpkg-scansources-override) | 0.1.0 | 0 | Audit Debian binary override files for dpkg-scansources, including ignored entr… |
-| 2026-12-19 18:59:41 | [ruvue-quickjs](https://crates.io/crates/ruvue-quickjs) | 0.2.0 | 0 | Optional QuickJS script adapter for Ruvue |
-| 2026-12-19 19:00:24 | [semcache-sdk](https://crates.io/crates/semcache-sdk) | 0.1.0 | 0 | Official Rust SDK for Semcache — semantic & exact caching for LLM, RAG, and AI… |
-| 2026-12-19 19:01:32 | [qedra-translate](https://crates.io/crates/qedra-translate) | 0.1.0 | 0 | Behaviour lift of hand-written embedded C into a qed model and its binding (ste… |
-| 2026-12-19 19:01:44 | [enclave-remote-signer](https://crates.io/crates/enclave-remote-signer) | 0.2.0 | 0 | NIP-46 remote signer daemon with key custody, policy enforcement and audit. |
-| 2026-12-19 19:03:06 | [idevance_file_sdk](https://crates.io/crates/idevance_file_sdk) | 1.9.0 | 0 | Rust client SDK for the IdevanceCoder file-service |
-| 2026-12-19 19:04:09 | [nsh-icons-topcoat](https://crates.io/crates/nsh-icons-topcoat) | 0.1.0 | 0 | TopCoat Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-19 19:04:48 | [css-inline-cli](https://crates.io/crates/css-inline-cli) | 0.29.0 | 0 | Command-line tool for inlining CSS into HTML 'style' attributes |
-| 2026-12-19 19:05:51 | [clumsy-kernels-indexing](https://crates.io/crates/clumsy-kernels-indexing) | 0.1.0 | 0 | Reference indexing kernels |
-| 2026-12-19 19:10:04 | [ruvue-v8](https://crates.io/crates/ruvue-v8) | 0.2.0 | 0 | Optional V8 script adapter for Ruvue |
-| 2026-12-19 19:10:58 | [reforge-dpkg-mergechangelogs](https://crates.io/crates/reforge-dpkg-mergechangelogs) | 0.1.0 | 0 | Preview three-way merges of aligned Debian changelog headers, trailers, separat… |
-| 2026-12-19 19:11:32 | [qedra](https://crates.io/crates/qedra) | 0.1.0 | 0 | qed command-line harness |
-| 2026-12-19 19:13:14 | [v2k](https://crates.io/crates/v2k) | 0.0.0 | 0 | Generate Buck2 dependency definitions from Gradle Version Catalogs. |
-| 2026-12-19 19:13:54 | [idevance_iam_sdk](https://crates.io/crates/idevance_iam_sdk) | 1.9.0 | 0 | Rust client SDK for the IdevanceCoder iam-service |
-| 2026-12-19 19:13:58 | [idevance_notification_sdk](https://crates.io/crates/idevance_notification_sdk) | 1.9.0 | 0 | Rust client SDK for the IdevanceCoder notification-service |
-| 2026-12-19 19:14:08 | [nsh-icons-twemoji](https://crates.io/crates/nsh-icons-twemoji) | 0.1.0 | 0 | Twitter Emoji for NSH: publisher SVG documents and static poses |
-| 2026-12-19 19:15:54 | [clumsy-kernels-nn](https://crates.io/crates/clumsy-kernels-nn) | 0.1.0 | 0 | Reference neural-network kernel family |
-| 2026-12-19 19:19:45 | [ruvue-cli](https://crates.io/crates/ruvue-cli) | 0.2.0 | 0 | Create, check, run and build Ruvue native applications |
+| 2026-12-19 19:21:58 | [lazaret-exec-provider-windows-sandbox](https://crates.io/crates/lazaret-exec-provider-windows-sandbox) | 0.1.1 | 0 | Windows Sandbox planning and capability provider for Lazaret-exec |
+| 2026-12-19 19:22:17 | [bald-macho-incr-retention](https://crates.io/crates/bald-macho-incr-retention) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 19:22:20 | [bald-macho-incr-roots](https://crates.io/crates/bald-macho-incr-roots) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-19 19:22:23 | [bald-macho-patch-snapshot-ahead](https://crates.io/crates/bald-macho-patch-snapshot-ahead) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 19:22:27 | [bald-macho-trie-splice](https://crates.io/crates/bald-macho-trie-splice) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 19:22:31 | [bald-macho-unwind-bound](https://crates.io/crates/bald-macho-unwind-bound) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 19:23:10 | [reforge-debconf-escape](https://crates.io/crates/reforge-debconf-escape) | 0.1.0 | 0 | Escape and unescape raw Debian debconf values, preserving non-UTF-8 bytes and d… |
+| 2026-12-19 19:23:15 | [vela-fluid](https://crates.io/crates/vela-fluid) | 0.1.0 | 0 | Real-time fluid simulation for Vela |
+| 2026-12-19 19:23:20 | [vela-water](https://crates.io/crates/vela-water) | 0.1.0 | 0 | Real-time water simulation for Vela |
+| 2026-12-19 19:23:54 | [files-backup](https://crates.io/crates/files-backup) | 0.10.0 | 0 | Object-store backup of opaque files (key material, identity directories) under… |
+| 2026-12-19 19:24:08 | [nsh-icons-typcn](https://crates.io/crates/nsh-icons-typcn) | 0.1.0 | 0 | Typicons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 19:24:48 | [idevance_token_sdk](https://crates.io/crates/idevance_token_sdk) | 1.9.0 | 0 | Rust client SDK for the IdevanceCoder token-service |
+| 2026-12-19 19:25:53 | [clumsy-kernels-optim](https://crates.io/crates/clumsy-kernels-optim) | 0.1.0 | 0 | Reference optimizer kernel family |
+| 2026-12-19 19:26:27 | [tietopuu](https://crates.io/crates/tietopuu) | 0.1.1 | 0 | Tietopuu: a typed, human-readable tree data format |
+| 2026-12-19 19:29:58 | [bald-macho-unwind-compressed](https://crates.io/crates/bald-macho-unwind-compressed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-19 19:30:19 | [wirepulse-engine](https://crates.io/crates/wirepulse-engine) | 1.0.0 | 0 | WirePulse HTTP measurement engine — Cloudflare, regional Hetzner/LibreSpeed rou… |
+| 2026-12-19 19:30:24 | [wirepulse-core](https://crates.io/crates/wirepulse-core) | 1.0.0 | 0 | WirePulse core SDK — single-use measurement grants, routes, payloads, and types |
+| 2026-12-19 19:30:27 | [opentui-term-sys](https://crates.io/crates/opentui-term-sys) | 1.0.0 | 0 | Versioned C-ABI bindings (v1) for the prebuilt OpenTUI terminal rendering stati… |
+| 2026-12-19 19:30:34 | [wirepulse-dashboard](https://crates.io/crates/wirepulse-dashboard) | 1.0.0 | 0 | WirePulse interactive terminal dashboard backed by the versioned opentui-term-a… |
+| 2026-12-19 19:30:46 | [wirepulse](https://crates.io/crates/wirepulse) | 1.0.0 | 0 | WirePulse — deterministic terminal speed tests, loaded latency, and local SQLit… |
+| 2026-12-19 19:31:30 | [fln-cli](https://crates.io/crates/fln-cli) | 0.4.0 | 0 | Command-line formatter, validator, and JSON converter for FLN (Flick Literal No… |
+| 2026-12-19 19:32:48 | [cargo-yml](https://crates.io/crates/cargo-yml) | 0.1.0 | 0 | Cargo subcommand that generates Cargo.toml from a shorter Cargo.yml, with Cargo… |
+| 2026-12-19 19:33:45 | [macos-floor](https://crates.io/crates/macos-floor) | 0.1.0 | 0 | Check the macOS deployment targets recorded in every Mach-O slice of a release… |
+| 2026-12-19 19:34:03 | [verin-execution](https://crates.io/crates/verin-execution) | 0.0.1 | 0 | Internal part of Verin: cancellation, progress, limits, and deterministic paral… |
+| 2026-12-19 19:34:06 | [verin-arithmetic](https://crates.io/crates/verin-arithmetic) | 0.0.1 | 0 | Internal part of Verin: integers, rationals, ball arithmetic, and correctly rou… |
+| 2026-12-19 19:34:08 | [nsh-icons-uiw](https://crates.io/crates/nsh-icons-uiw) | 0.1.0 | 0 | uiw icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 19:34:25 | [verin-kernel](https://crates.io/crates/verin-kernel) | 0.0.1 | 0 | Internal part of Verin: expression nodes, the workspace store, construction, an… |
+| 2026-12-19 19:34:43 | [verin-incomplete](https://crates.io/crates/verin-incomplete) | 0.0.1 | 0 | Internal part of Verin: the shared format of stopped calls. No stability promis… |
+| 2026-12-19 19:34:46 | [verin-number-theory](https://crates.io/crates/verin-number-theory) | 0.0.1 | 0 | Internal part of Verin: integer factorization, primality, and modular arithmeti… |
+| 2026-12-19 19:35:12 | [reforge-debconf-selections](https://crates.io/crates/reforge-debconf-selections) | 0.1.0 | 0 | Parse Debian debconf preseed files into answers, seen flags and line-numbered d… |
+| 2026-12-19 19:35:52 | [clumsy-kernels-reduce](https://crates.io/crates/clumsy-kernels-reduce) | 0.1.0 | 0 | Reference reduction kernel family |
+| 2026-12-19 19:39:59 | [bald-script-claim](https://crates.io/crates/bald-script-claim) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-19 19:44:08 | [nsh-icons-vaadin](https://crates.io/crates/nsh-icons-vaadin) | 0.1.0 | 0 | Vaadin Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 19:44:17 | [canbus-socketcan](https://crates.io/crates/canbus-socketcan) | 0.2.0 | 0 | Linux SocketCAN backend for the canbus crate family |
+| 2026-12-19 19:45:51 | [verin-polynomials](https://crates.io/crates/verin-polynomials) | 0.0.1 | 0 | Internal part of Verin: polynomials over the integers, rationals, and integers… |
+| 2026-12-19 19:45:52 | [clumsy-kernels-ternary](https://crates.io/crates/clumsy-kernels-ternary) | 0.1.0 | 0 | Independent ternary kernel family with shared CPU and device algorithms |
+| 2026-12-19 19:46:15 | [weftos-fusion-guard](https://crates.io/crates/weftos-fusion-guard) | 0.8.5 | 0 | Cross-source contradiction guard: leave-one-out reduced chi-square votes and a… |
+| 2026-12-19 19:46:25 | [weftos-weave-wire](https://crates.io/crates/weftos-weave-wire) | 0.8.5 | 0 | Wire types of the WeftOS weave socket: the line framing and the request and res… |
+| 2026-12-19 19:46:31 | [pliego](https://crates.io/crates/pliego) | 0.0.1 | 0 | Lector, editor y firmador de PDF libre, hecho en Rust. En desarrollo. |
+| 2026-12-19 19:47:08 | [jdix](https://crates.io/crates/jdix) | 0.0.0 | 0 | Reserved for jdix, a standalone Nix-compatible CLI built on mise-pkg. Not usabl… |
+| 2026-12-19 19:47:10 | [mise-pkg-flake](https://crates.io/crates/mise-pkg-flake) | 0.0.0 | 0 | Reserved for mise-pkg's flake develop, build, run and shell orchestration, shar… |
+| 2026-12-19 19:47:11 | [mise-pkg-http](https://crates.io/crates/mise-pkg-http) | 0.0.0 | 0 | Reserved for mise-pkg's HTTP client library. Not usable yet. |
+| 2026-12-19 19:47:31 | [reforge-debconf-choices](https://crates.io/crates/reforge-debconf-choices) | 0.1.0 | 0 | Expand Debian debconf question variables and split escaped Choices and multisel… |
+| 2026-12-19 19:47:55 | [logosid-ui](https://crates.io/crates/logosid-ui) | 0.1.0 | 0 | Lightweight, accessible UI components for server-rendered Rust websites. Design… |
+| 2026-12-19 19:50:59 | [xen-draw](https://crates.io/crates/xen-draw) | 0.1.0-dev.3 | 0 | Drawing of the XEN UI engine without a window: faces, shaping and labels, and a… |
+| 2026-12-19 19:51:44 | [bitferret-spill](https://crates.io/crates/bitferret-spill) | 0.9.2 | 0 | Temporary fork of spill for BitFerret with hybrid magnet and large torrent fixes |
+| 2026-12-19 19:51:59 | [core-special](https://crates.io/crates/core-special) | 0.1.0 | 0 | Zero-panic, zero-hang, strictly monotone, cross-CPU bit-identical special funct… |
+| 2026-12-19 19:54:08 | [nsh-icons-vadivam](https://crates.io/crates/nsh-icons-vadivam) | 0.1.0 | 0 | Vadivam for NSH: publisher SVG documents and static poses |
+| 2026-12-19 19:55:50 | [wallpaper-changer](https://crates.io/crates/wallpaper-changer) | 0.2.0 | 0 | Lightweight Windows tray app that rotates wallpapers by groups and modes |
+| 2026-12-19 19:55:54 | [clumsy-kernels-transformer](https://crates.io/crates/clumsy-kernels-transformer) | 0.1.0 | 0 | Transformer recurrence kernels and typed launch plans |
+| 2026-12-19 19:56:02 | [verin-algebra](https://crates.io/crates/verin-algebra) | 0.0.1 | 0 | Internal part of Verin: rings, fields, and the bridge between expressions and p… |
+| 2026-12-19 19:56:07 | [bells](https://crates.io/crates/bells) | 0.1.0-beta | 0 | Signatures over BLS24 pairing-friendly curves |
+| 2026-12-19 19:57:31 | [simtest-sdk](https://crates.io/crates/simtest-sdk) | 0.1.1 | 0 | Properties and counters for simulations tested by simtest |
+| 2026-12-19 19:58:39 | [appmetrica-cli-rs](https://crates.io/crates/appmetrica-cli-rs) | 0.1.0 | 0 | Unofficial read-only command-line client for the AppMetrica API |
+| 2026-12-19 19:58:40 | [reforge-debconf-db-spec](https://crates.io/crates/reforge-debconf-db-spec) | 0.1.0 | 0 | Preview Debian debconf database environment settings and driver options without… |
+| 2026-12-19 20:01:48 | [lazaret-exec-provider-hyperv](https://crates.io/crates/lazaret-exec-provider-hyperv) | 0.1.1 | 0 | Windows Hyper-V VM planning and capability provider for Lazaret-exec |
+| 2026-12-19 20:04:08 | [nsh-icons-vs](https://crates.io/crates/nsh-icons-vs) | 0.1.0 | 0 | Vesper Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 20:05:54 | [clumsy-kernels-unary](https://crates.io/crates/clumsy-kernels-unary) | 0.1.0 | 0 | Independent unary kernel family with shared CPU and device algorithms |
+| 2026-12-19 20:06:06 | [verin-format](https://crates.io/crates/verin-format) | 0.0.1 | 0 | Internal part of Verin: versioned binary formats for certificates, recorded ste… |
+| 2026-12-19 20:08:05 | [esp2812rmt](https://crates.io/crates/esp2812rmt) | 0.1.0 | 0 | Low level driver for WS2812 LEDs using RMT peripheral via `esp-hal`. |
+| 2026-12-19 20:11:23 | [reforge-debconf-conf](https://crates.io/crates/reforge-debconf-conf) | 0.1.0 | 0 | Parse Debian debconf.conf stanzas with caller-supplied environment values and r… |
+| 2026-12-19 20:14:08 | [nsh-icons-vscode-icons](https://crates.io/crates/nsh-icons-vscode-icons) | 0.1.0 | 0 | VSCode Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-19 20:15:05 | [noquota](https://crates.io/crates/noquota) | 0.1.0 | 0 | Typed session and weekly usage for Claude Code, Codex and Antigravity, read fro… |
+| 2026-12-19 20:15:55 | [clumsy-kernels-ggml](https://crates.io/crates/clumsy-kernels-ggml) | 0.1.0 | 0 | Packed GGML activation and quantized matrix product kernels |
+| 2026-12-19 20:16:11 | [verin-lean](https://crates.io/crates/verin-lean) | 0.0.1 | 0 | Internal part of Verin: translating certificates to Lean and running Lean on th… |
 
 ## Data source
 

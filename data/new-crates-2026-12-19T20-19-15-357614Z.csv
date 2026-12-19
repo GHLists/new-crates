@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T19:21:58.051911Z,lazaret-exec-provider-windows-sandbox,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Windows Sandbox planning and capability provider for Lazaret-exec
+2026-12-19T19:22:17.204096Z,bald-macho-incr-retention,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T19:22:20.800344Z,bald-macho-incr-roots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T19:22:23.980131Z,bald-macho-patch-snapshot-ahead,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T19:22:27.12269Z,bald-macho-trie-splice,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T19:22:31.556356Z,bald-macho-unwind-bound,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T19:23:10.012578Z,reforge-debconf-escape,0.1.0,0,0,,"Escape and unescape raw Debian debconf values, preserving non-UTF-8 bytes and debconf-escape line handling."
+2026-12-19T19:23:15.424654Z,vela-fluid,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Real-time fluid simulation for Vela
+2026-12-19T19:23:20.650411Z,vela-water,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,Real-time water simulation for Vela
+2026-12-19T19:23:54.315622Z,files-backup,0.10.0,0,0,https://github.com/yah-ai/turso-backup,"Object-store backup of opaque files (key material, identity directories) under the store-claim fence: the `files` durability engine's hydrate and tail helpers."
+2026-12-19T19:24:08.197616Z,nsh-icons-typcn,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Typicons for NSH: publisher SVG documents and static poses
+2026-12-19T19:24:48.227461Z,idevance_token_sdk,1.9.0,0,0,,Rust client SDK for the IdevanceCoder token-service
+2026-12-19T19:25:53.175839Z,clumsy-kernels-optim,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Reference optimizer kernel family
+2026-12-19T19:26:27.790159Z,tietopuu,0.1.1,0,0,https://github.com/thomas666-beast/tietopuu-py,"Tietopuu: a typed, human-readable tree data format"
+2026-12-19T19:29:58.537568Z,bald-macho-unwind-compressed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-19T19:30:19.567922Z,wirepulse-engine,1.0.0,0,0,https://github.com/TempextAI/wirepulse,"WirePulse HTTP measurement engine — Cloudflare, regional Hetzner/LibreSpeed routes, and loaded latency"
+2026-12-19T19:30:24.117158Z,wirepulse-core,1.0.0,0,0,https://github.com/TempextAI/wirepulse,"WirePulse core SDK — single-use measurement grants, routes, payloads, and types"
+2026-12-19T19:30:27.329962Z,opentui-term-sys,1.0.0,0,0,https://github.com/TempextAI/wirepulse,Versioned C-ABI bindings (v1) for the prebuilt OpenTUI terminal rendering static library
+2026-12-19T19:30:34.608056Z,wirepulse-dashboard,1.0.0,0,0,https://github.com/TempextAI/wirepulse,WirePulse interactive terminal dashboard backed by the versioned opentui-term-abi C static library
+2026-12-19T19:30:46.857656Z,wirepulse,1.0.0,0,0,https://github.com/TempextAI/wirepulse,"WirePulse — deterministic terminal speed tests, loaded latency, and local SQLite history"
+2026-12-19T19:31:30.111958Z,fln-cli,0.4.0,0,0,https://github.com/bondiano/fln,"Command-line formatter, validator, and JSON converter for FLN (Flick Literal Notation)"
+2026-12-19T19:32:48.003577Z,cargo-yml,0.1.0,0,0,https://github.com/najamelan/cargo-yml,"Cargo subcommand that generates Cargo.toml from a shorter Cargo.yml, with Cargo's types."
+2026-12-19T19:33:45.15573Z,macos-floor,0.1.0,0,0,https://github.com/peakoshi/macos-floor,Check the macOS deployment targets recorded in every Mach-O slice of a release folder
+2026-12-19T19:34:03.270524Z,verin-execution,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: cancellation, progress, limits, and deterministic parallel maps. No stability promise; depend on the verin crate instead."
+2026-12-19T19:34:06.317767Z,verin-arithmetic,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: integers, rationals, ball arithmetic, and correctly rounded floats. No stability promise; depend on the verin crate instead."
+2026-12-19T19:34:08.929255Z,nsh-icons-uiw,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,uiw icons for NSH: publisher SVG documents and static poses
+2026-12-19T19:34:25.961591Z,verin-kernel,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: expression nodes, the workspace store, construction, and dispatch. No stability promise; depend on the verin crate instead."
+2026-12-19T19:34:43.904132Z,verin-incomplete,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: the shared format of stopped calls. No stability promise; depend on the verin crate instead.
+2026-12-19T19:34:46.387111Z,verin-number-theory,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: integer factorization, primality, and modular arithmetic. No stability promise; depend on the verin crate instead."
+2026-12-19T19:35:12.759519Z,reforge-debconf-selections,0.1.0,0,0,,"Parse Debian debconf preseed files into answers, seen flags and line-numbered diagnostics without database access."
+2026-12-19T19:35:52.408045Z,clumsy-kernels-reduce,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Reference reduction kernel family
+2026-12-19T19:39:59.471981Z,bald-script-claim,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-19T19:44:08.407354Z,nsh-icons-vaadin,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Vaadin Icons for NSH: publisher SVG documents and static poses
+2026-12-19T19:44:17.202544Z,canbus-socketcan,0.2.0,0,0,https://github.com/noahridge/canbus-rs,Linux SocketCAN backend for the canbus crate family
+2026-12-19T19:45:51.429224Z,verin-polynomials,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: polynomials over the integers, rationals, and integers modulo m. No stability promise; depend on the verin crate instead."
+2026-12-19T19:45:52.753657Z,clumsy-kernels-ternary,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Independent ternary kernel family with shared CPU and device algorithms
+2026-12-19T19:46:15.175688Z,weftos-fusion-guard,0.8.5,0,0,https://github.com/WeftOS/weftos,Cross-source contradiction guard: leave-one-out reduced chi-square votes and a persistent-contradiction latch (ported from RuView C21). Never grades evidence.
+2026-12-19T19:46:25.171162Z,weftos-weave-wire,0.8.5,0,0,https://github.com/WeftOS/weftos,"Wire types of the WeftOS weave socket: the line framing and the request and result shapes of governance.check, chain.get, chain.get_range, chain.append, chain.checkpoint, agent.sources and agent.dire…"
+2026-12-19T19:46:31.267657Z,pliego,0.0.1,0,0,,"Lector, editor y firmador de PDF libre, hecho en Rust. En desarrollo."
+2026-12-19T19:47:08.459306Z,jdix,0.0.0,0,0,https://github.com/jdx/mise-pkg,"Reserved for jdix, a standalone Nix-compatible CLI built on mise-pkg. Not usable yet."
+2026-12-19T19:47:10.131469Z,mise-pkg-flake,0.0.0,0,0,https://github.com/jdx/mise-pkg,"Reserved for mise-pkg's flake develop, build, run and shell orchestration, shared by mise and jdix. Not usable yet."
+2026-12-19T19:47:11.824623Z,mise-pkg-http,0.0.0,0,0,https://github.com/jdx/mise-pkg,Reserved for mise-pkg's HTTP client library. Not usable yet.
+2026-12-19T19:47:31.000539Z,reforge-debconf-choices,0.1.0,0,0,,Expand Debian debconf question variables and split escaped Choices and multiselect values as bytes.
+2026-12-19T19:47:55.408469Z,logosid-ui,0.1.0,0,0,https://github.com/NathPribady/logos-ui-rust,"Lightweight, accessible UI components for server-rendered Rust websites. Designed for Logos ID websites and mobile apps."
+2026-12-19T19:50:59.122301Z,xen-draw,0.1.0-dev.3,0,0,https://github.com/axxa-dev/Xen,"Drawing of the XEN UI engine without a window: faces, shaping and labels, and a CPU canvas for outlines, pictures, clips and affine maps"
+2026-12-19T19:51:44.504051Z,bitferret-spill,0.9.2,0,0,https://github.com/nyxi/spill,Temporary fork of spill for BitFerret with hybrid magnet and large torrent fixes
+2026-12-19T19:51:59.94099Z,core-special,0.1.0,0,0,https://github.com/drillablehq/core-special,"Zero-panic, zero-hang, strictly monotone, cross-CPU bit-identical special functions and Beta/Gamma/ChiSquared/InverseGamma quantiles (no_std C99 core, zero libm transcendentals)."
+2026-12-19T19:54:08.076186Z,nsh-icons-vadivam,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Vadivam for NSH: publisher SVG documents and static poses
+2026-12-19T19:55:50.440271Z,wallpaper-changer,0.2.0,0,0,https://github.com/madarlevi/wallpaper-changer,Lightweight Windows tray app that rotates wallpapers by groups and modes
+2026-12-19T19:55:54.363026Z,clumsy-kernels-transformer,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Transformer recurrence kernels and typed launch plans
+2026-12-19T19:56:02.740059Z,verin-algebra,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: rings, fields, and the bridge between expressions and polynomials. No stability promise; depend on the verin crate instead."
+2026-12-19T19:56:07.945211Z,bells,0.1.0-beta,0,0,https://github.com/dashpay/base-sdk,Signatures over BLS24 pairing-friendly curves
+2026-12-19T19:57:31.037268Z,simtest-sdk,0.1.1,0,0,,Properties and counters for simulations tested by simtest
+2026-12-19T19:58:39.612908Z,appmetrica-cli-rs,0.1.0,0,0,https://github.com/tapyard/appmetrica-cli-rs,Unofficial read-only command-line client for the AppMetrica API
+2026-12-19T19:58:40.610724Z,reforge-debconf-db-spec,0.1.0,0,0,,Preview Debian debconf database environment settings and driver options without opening a database.
+2026-12-19T20:01:48.670042Z,lazaret-exec-provider-hyperv,0.1.1,0,0,https://forge.caseytunturi.com/Fimeg/Lazaret-exec,Windows Hyper-V VM planning and capability provider for Lazaret-exec
+2026-12-19T20:04:08.163014Z,nsh-icons-vs,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Vesper Icons for NSH: publisher SVG documents and static poses
+2026-12-19T20:05:54.631011Z,clumsy-kernels-unary,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Independent unary kernel family with shared CPU and device algorithms
+2026-12-19T20:06:06.887718Z,verin-format,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: versioned binary formats for certificates, recorded steps, and values. No stability promise; depend on the verin crate instead."
+2026-12-19T20:08:05.688395Z,esp2812rmt,0.1.0,0,0,https://github.com/KirillAldashkin/esp2812rmt,Low level driver for WS2812 LEDs using RMT peripheral via `esp-hal`.
+2026-12-19T20:11:23.196488Z,reforge-debconf-conf,0.1.0,0,0,,Parse Debian debconf.conf stanzas with caller-supplied environment values and report missing substitutions.
+2026-12-19T20:14:08.707926Z,nsh-icons-vscode-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,VSCode Icons for NSH: publisher SVG documents and static poses
+2026-12-19T20:15:05.523358Z,noquota,0.1.0,0,0,https://github.com/noquota/noquota,"Typed session and weekly usage for Claude Code, Codex and Antigravity, read from local credentials without writing them."
+2026-12-19T20:15:55.793671Z,clumsy-kernels-ggml,0.1.0,0,0,https://github.com/Wireless4024/clumsy-tensor,Packed GGML activation and quantized matrix product kernels
+2026-12-19T20:16:11.050366Z,verin-lean,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,Internal part of Verin: translating certificates to Lean and running Lean on them. No stability promise; depend on the verin crate instead.
