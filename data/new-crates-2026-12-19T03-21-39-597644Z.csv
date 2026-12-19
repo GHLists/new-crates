@@ -1,0 +1,21 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T02:23:16.335207Z,sparse-engram,12.1.0,0,0,https://github.com/crates-dev/ctares,"A deterministic, CPU-only, brain-inspired sparse learning engine implementing the Predictive Sparse Engram Cortex with continual online learning, episodic recall, predictive coding, sleep consolidati…"
+2026-12-19T02:24:08.783492Z,nsh-icons-mono-icons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Mono Icons for NSH: publisher SVG documents and static poses
+2026-12-19T02:26:06.293216Z,signo,0.1.0,0,0,https://github.com/charly-vibes/signo,"Time management CLI — timestamps, durations, and time-zone arithmetic for the charly-vibes fleet"
+2026-12-19T02:28:46.207361Z,reforge-dh-installppp,0.1.0,0,0,,Preview the PPP ip-up and ip-down hook paths and permissions requested by Debian dh_installppp.
+2026-12-19T02:34:08.479051Z,nsh-icons-mynaui,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,MynaUI Icons for NSH: publisher SVG documents and static poses
+2026-12-19T02:39:56.394932Z,reforge-dh-installlogrotate,0.1.0,0,0,,Preview Debian dh_installlogrotate configuration paths and permissions across binary packages.
+2026-12-19T02:44:07.683616Z,nsh-icons-nimbus,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Nimbus Icons for NSH: publisher SVG documents and static poses
+2026-12-19T02:49:16.905706Z,chop-solver,0.1.0,0,0,https://github.com/Dacello/chop-solver,Heads-up turn and river DCFR solver for no-limit hold'em
+2026-12-19T02:54:08.316235Z,nsh-icons-nonicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Nonicons for NSH: publisher SVG documents and static poses
+2026-12-19T02:56:03.135281Z,pprint-currency,0.1.0,0,0,https://github.com/kshkss/pprint-currency,Formats fixed-point numbers represented as integers with locale-specific separators and currency symbols
+2026-12-19T02:58:51.625674Z,emailauthn,0.1.0,0,0,https://github.com/MicahParks/emailauthn-rust,"Client for the EmailAuthn API: sign-in flows, users, sessions, and groups, and local access-token and webhook verification."
+2026-12-19T03:04:08.005714Z,nsh-icons-noto-v1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Noto Emoji v1 for NSH: publisher SVG documents and static poses
+2026-12-19T03:06:56.456285Z,ristretto_compiler,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A pure-Rust Java compiler and incremental analysis library targeting JVM bytecode.
+2026-12-19T03:07:53.672611Z,sarua_data_sync,0.1.0,0,0,https://github.com/fahrinh/sarua_data_sync,"Clean-slate, content-addressed data snapshot and sync library for Sarua"
+2026-12-19T03:14:07.71403Z,nsh-icons-octicon,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Octicons for NSH: publisher SVG documents and static poses
+2026-12-19T03:14:20.871424Z,ristretto_jarsigner,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jarsigner JAR signing and verification library and CLI.
+2026-12-19T03:17:48.832613Z,ristretto_jdeprscan,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jdeprscan static deprecation scanner library and CLI.
+2026-12-19T03:17:53.594229Z,ristretto_jnativescan,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant jnativescan static native-access scanner library and CLI.
+2026-12-19T03:17:58.797547Z,ristretto_keytool,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A Java compliant keytool key and certificate management library and CLI.
+2026-12-19T03:18:03.805392Z,ristretto_lsp,0.37.0,0,0,https://github.com/theseus-rs/ristretto,A pure-Rust Java Language Server Protocol (LSP 3.17) library and CLI powered by ristretto_compiler.
