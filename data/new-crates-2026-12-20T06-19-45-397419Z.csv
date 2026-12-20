@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T05:19:51.005007Z,njq,0.2.0,0,0,https://github.com/NeuroJSON/njq,"njq (neojq): jq for JSON, BJData, UBJSON, MessagePack and YAML"
+2026-12-20T05:23:23.571105Z,reforge-aptsources-comments,0.1.0,0,0,,Preview how python-apt assigns comments to headers and footers in Debian .sources files.
+2026-12-20T05:24:09.301805Z,nsh-icons-fluent-emoji-part13,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 13/16)
+2026-12-20T05:30:50.976131Z,xero-trial-balance-export,1.0.0,0,0,https://github.com/ryanduguid/accounting-review-pipeline,Read-only Xero trial-balance export with exact balance controls
+2026-12-20T05:31:55.800769Z,sherlock-osint,0.3.0,0,0,https://github.com/ashhal-kaleem/sherlock-rs,Rust reimplementation of Sherlock: hunt down social media accounts by username across social networks
+2026-12-20T05:34:08.936687Z,nsh-icons-fluent-emoji-part14,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 14/16)
+2026-12-20T05:35:02.63941Z,qedseal,0.1.0,0,0,https://github.com/zeroonething/qedseal,"Agent-first verification receipts for AI-written code: tiered evidence, honest labels, signed and re-checkable."
+2026-12-20T05:35:42.349409Z,electronic-health-record-matcher,0.10.0,0,0,https://github.com/electronic-health-records/electronic-health-records,"Electronic health record matcher: pure, deterministic, explainable patient identity matching for a master patient index"
+2026-12-20T05:36:33.2823Z,reforge-changelog-block,0.1.0,0,0,,Compose Debian changelog blocks with python-debian change insertion and draft trailer formatting.
+2026-12-20T05:36:47.125239Z,electronic-health-record-domain,0.3.0,0,0,https://github.com/electronic-health-records/electronic-health-records,"Electronic health record domain rules: policy, consent, referrals, pathways, observations and the rest, with no database and no web"
+2026-12-20T05:37:23.801848Z,tessera-tool,0.1.0,0,0,https://github.com/salamesywati065/tessera,Mirrors this from its controller
+2026-12-20T05:38:05.834416Z,electronic-health-record,0.2.0,0,0,https://github.com/electronic-health-records/electronic-health-records,"Electronic health record service: the clinical record, audit, consent and a FHIR R4 facade (patient identity first)"
+2026-12-20T05:44:09.185154Z,nsh-icons-fluent-emoji-part15,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 15/16)
+2026-12-20T05:47:15.683563Z,steel-fuzz,4.0.9,0,0,https://github.com/regolith-labs/steel,LiteSVM adversarial account-validation and stateful invariant fuzzing for Steel programs
+2026-12-20T05:47:47.503617Z,prek-json,0.6.1,0,0,https://github.com/j178/prek,"JSON formatting and JSON, JSONC, and JSON5 validation for prek"
+2026-12-20T05:47:53.840266Z,reforge-deb822-wrap,0.1.0,0,0,,"Format Debian control fields one value per line with python-debian indentation, comments and separator rules."
+2026-12-20T05:54:08.806768Z,nsh-icons-fluent-emoji-part16,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 16/16)
+2026-12-20T05:54:29.425228Z,konomanoasa-tree-sitter-go,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-go,Tree-sitter grammar for Go.
+2026-12-20T05:55:43.045776Z,slip21-ng,0.0.1,0,0,https://github.com/TheButlah/slip21-ng,SLIP-21 hierarchical derivation of secret keys
+2026-12-20T06:00:10.897289Z,gba-compress,0.3.0,0,0,https://github.com/JidouGhost-TL/gbakit,"Bounded, consumed-extent-tracking GBA BIOS compression codecs (LZ77, RLE, Huffman)"
+2026-12-20T06:03:20.440854Z,brutli,0.0.1,0,0,https://github.com/nijaru/brutli,Native Rust Brotli compression and decompression with incremental streaming
+2026-12-20T06:04:09.031747Z,nsh-icons-fluent-emoji-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 2/16)
+2026-12-20T06:08:47.435313Z,rust-eph,0.1.0,0,0,https://github.com/RedSC1/rust-eph,"Native Rust ephemeris engine with built-in analytical models, JPL SPK and OPM2, astronomical events, and astrology."
+2026-12-20T06:09:35.372166Z,audio-adjuster,0.1.0,0,0,https://github.com/littleblack111/audio-adjuster,Lowers an MPRIS player's volume while a browser is playing
+2026-12-20T06:09:39.948487Z,nvidia-profile,0.1.0,0,0,https://github.com/mayocream/nvidia-profile,"Read and change the NVIDIA driver's application profiles on Windows, such as to turn G-SYNC off for one app"
+2026-12-20T06:11:06.638227Z,tree-sitter-kambr,0.8.0,0,0,https://github.com/overyonder/tree-sitter-kambr,"Tree-sitter grammar for Kambr, a vector-first SIMD language"
+2026-12-20T06:12:02.420563Z,reforge-reportbug-control,0.1.0,0,0,,Inspect Debian reportbug control files for alternate targets and supplementary package lists.
+2026-12-20T06:13:59.611381Z,clickgo-native-core,4.0.1,0,0,https://github.com/maiyun/clickgo-native,"Core Rust runtime primitives, permission engine, and local services for ClickGo Native"
+2026-12-20T06:14:02.269776Z,clickgo-native,4.0.1,0,0,https://github.com/maiyun/clickgo-native,"Tauri v2 desktop host, permission gateway, and Rust SDK for ClickGo Native"
+2026-12-20T06:14:08.931828Z,nsh-icons-fluent-emoji-part3,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 3/16)
+2026-12-20T06:14:27.165843Z,xorevia-i18n-zh,0.0.1-alpha.3,0,0,https://github.com/xorevia-dev/xorevia,Xorevia 中文语言包：编译期静态表，由门面 feature `i18n-zh` 选入
+2026-12-20T06:18:55.359381Z,placewise,0.0.0,0,0,https://github.com/amolvenkataraman/placewise,"Placeholder for placewise, offline reverse geocoding"
+2026-12-20T06:18:57.120501Z,placewise-files,0.0.0,0,0,https://github.com/amolvenkataraman/placewise,"Placeholder for placewise, offline reverse geocoding"
+2026-12-20T06:18:58.812562Z,placewise-world-admin,0.0.0,0,0,https://github.com/amolvenkataraman/placewise,"Placeholder for placewise, offline reverse geocoding"
