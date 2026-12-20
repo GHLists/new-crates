@@ -1,0 +1,43 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T08:21:28.199506Z,sage-spine,0.2.1,0,0,https://github.com/nelsondsouza-dev/sage-spine,"Event spine telemetry, crash-safe degraded-turn alert outbox, and nullable usage ledger"
+2026-12-20T08:22:58.834122Z,sage-docket,0.2.1,0,0,https://github.com/nelsondsouza-dev/sage-docket,"Docket work tracker: tickets, projects, queues, sprints, and field-level doors"
+2026-12-20T08:23:20.647157Z,reforge-diffoscope-reverse,0.1.0,0,0,,Reverse a diffoscope unified_diff text field using the Debian diffoscope 297 header and line rules.
+2026-12-20T08:24:08.413155Z,nsh-icons-iconmind,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconMind for NSH: publisher SVG documents and static poses
+2026-12-20T08:30:05.375904Z,saas-churn-lint,0.1.0,0,0,,"Zero-dependency offline CLI linter for SaaS Logo Churn, Gross Revenue Churn, Net Revenue Retention (NRR), LTV, and CAC Payback."
+2026-12-20T08:32:33.505616Z,excel-formula-audit,0.1.0,0,0,,"Zero-dependency CLI & library to audit CSV/TSV spreadsheet exports for volatile Excel formulas, #REF!/#DIV/0! errors, formula injection, deep nested IFs, and ragged rows."
+2026-12-20T08:34:09.424109Z,nsh-icons-material-symbols-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Symbols for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T08:35:54.310231Z,parley-api-cli,0.1.0,0,0,https://github.com/nexmentorg/parley,"A FOSS, local-first API client for developers."
+2026-12-20T08:35:57.767376Z,parley-api-core,0.1.0,0,0,https://github.com/nexmentorg/parley,"A FOSS, local-first API client for developers."
+2026-12-20T08:37:05.59649Z,alovira-core,0.1.0,0,0,https://github.com/thirawat27/Alovira,Platform independent core of the Alovira UI framework
+2026-12-20T08:37:07.483909Z,alovira-wgpu,0.1.0,0,0,https://github.com/thirawat27/Alovira,Draws Alovira interfaces with wgpu
+2026-12-20T08:37:07.900124Z,alovira-widgets,0.1.0,0,0,https://github.com/thirawat27/Alovira,"Buttons, sliders, menus, windows and more for Alovira"
+2026-12-20T08:37:09.640649Z,alovira-shell,0.1.0,0,0,https://github.com/thirawat27/Alovira,"Window, keyboard, clipboard and screen reader for Alovira programs"
+2026-12-20T08:37:11.264782Z,alovira,0.1.0,0,0,https://github.com/thirawat27/Alovira,"A Rust UI framework for desktop apps, with glass that really bends light, spring motion, text in any script, and a whole app in one plain function. GPU-rendered with wgpu."
+2026-12-20T08:39:10.904428Z,whosgot-core,0.1.0,0,0,https://github.com/sirrryasir/whosgot,"Internals of whosgot, no API promise: model, rules, stop planning and JSON schema"
+2026-12-20T08:39:22.076574Z,whosgot-containers,0.1.0,0,0,https://github.com/sirrryasir/whosgot,"Internals of whosgot, no API promise: Docker and Podman discovery"
+2026-12-20T08:39:34.012132Z,whosgot-mcp,0.1.0,0,0,https://github.com/sirrryasir/whosgot,"Internals of whosgot, no API promise: the MCP server"
+2026-12-20T08:39:50.545389Z,whosgot-sys,0.1.0,0,0,https://github.com/sirrryasir/whosgot,"Internals of whosgot, no API promise: operating system probes and actuators"
+2026-12-20T08:40:01.848865Z,whosgot-tui,0.1.0,0,0,https://github.com/sirrryasir/whosgot,"Internals of whosgot, no API promise: the terminal UI"
+2026-12-20T08:41:31.529924Z,playwright-flaky-lint,0.1.0,0,0,,"Zero-dependency static linter CLI & library for Playwright tests. Detects waitForTimeout, networkidle, force:true, brittle nth-child/XPath selectors, non-retrying isVisible() guards, and stray test.o…"
+2026-12-20T08:41:44.586926Z,bt-ingest,0.1.0,0,0,https://github.com/Breaking-IT/breaktest-db,Typed performance-test batches and the BreakTest binary ingress codec
+2026-12-20T08:42:45.102572Z,muse_video_2,0.1.0,0,0,,"Lightweight helper types for Muse Video 2 AI video generation prompts, aspect ratios, and clip durations."
+2026-12-20T08:43:37.575124Z,x402-osv-client,0.1.0,0,0,,Lightweight zero-dependency Rust client and CLI for the x402 OSV dependency vulnerability audit API (HTTP 402 USDC on Base)
+2026-12-20T08:44:07.943164Z,nsh-icons-material-symbols-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Symbols for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T08:45:22.597275Z,confium-tc-frost-secp256k1,0.10.13,0,0,https://github.com/confium/confium,FROST threshold signature with real Shamir and ECDSA over secp256k1
+2026-12-20T08:47:22.345993Z,reforge-debputy-path,0.1.0,0,0,,Normalize Debian package paths with the manifest and path matcher rules of debputy 0.1.67.1.
+2026-12-20T08:50:45.766919Z,whosgot,0.1.0,0,0,https://github.com/sirrryasir/whosgot,"See what holds your local dev ports, and stop it safely"
+2026-12-20T08:51:37.854956Z,gnd,0.1.0,0,0,https://github.com/magnusmanske/gnd,Read-only access to the Gemeinsame Normdatei (GND/DNB/lobid-gnd)
+2026-12-20T08:51:58.464879Z,ssl-expiry-lint,0.1.0,0,0,,"Zero-dependency Rust CLI & library for MSPs and SREs to audit SSL/TLS certificate expiry inventories (CSV, TSV, OpenSSL notAfter) offline with urgency tiering and duplicate detection."
+2026-12-20T08:54:08.633159Z,nsh-icons-material-symbols,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Symbols for NSH: publisher SVG documents and static poses
+2026-12-20T08:56:19.625063Z,runward,0.1.0,0,0,https://github.com/nixnado/runward,Prepare contained process launches with platform-specific filesystem and network policies
+2026-12-20T08:59:25.73793Z,reforge-debputy-prefix,0.1.0,0,0,,List the binary package prefixes debputy tries for a maintainer-provided Debian packaging filename.
+2026-12-20T09:04:08.962208Z,nsh-icons-material-symbols-light-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Symbols Light for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T09:04:09.400396Z,temporal_utils,1.0.0,0,0,https://github.com/boa-dev/temporal,Gregorian and ISO-calendar date equations
+2026-12-20T09:04:40.729203Z,ielts-band-calc,0.1.0,0,0,,"Zero-dependency offline CLI for IELTS Overall Band Score rounding, Listening/Reading raw-to-band conversion, and Writing Task 2 essay audit."
+2026-12-20T09:09:02.746475Z,avatcado,0.1.0,0,0,https://github.com/avatcado/avatcado-rust,"Async Avatcado client for VAT, GST, EORI, rates and signed webhooks"
+2026-12-20T09:12:01.909108Z,npm-audit-breakcheck,0.1.0,0,0,,Zero-dependency CLI to classify npm audit --json vulnerabilities into isSemVerMajor breaking upgrades vs safe minor/patch fixes.
+2026-12-20T09:12:44.371513Z,reforge-debian-contributions,0.1.0,0,0,,Group Debian Contributors records by activity type and merge date spans and URLs for one contributor.
+2026-12-20T09:14:09.076017Z,nsh-icons-material-symbols-light-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Material Symbols Light for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T09:14:16.36475Z,pmu,0.1.0,0,0,https://github.com/musivum/pmu,"Four hardware counters of one thread, in user space, for benchmarks of short code"
+2026-12-20T09:14:58.775017Z,is-agent-ready,1.0.0,0,0,https://github.com/erkamyaman/is-agent-ready,"Check whether a website is ready for AI agents, from the command line"
+2026-12-20T09:16:18.576742Z,saas-tam-calc,0.1.0,0,0,,"Zero-dependency CLI calculator for niche SaaS TAM, SAM, SOM, bottom-up ARR projections, and 3-year sensitivity tables."

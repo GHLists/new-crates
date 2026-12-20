@@ -8,54 +8,56 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 08:20 UTC
+## Latest list — 2026-12-20 09:20 UTC
 
-New crates published between 2026-12-20 07:19 UTC and 2026-12-20 08:20 UTC.
+New crates published between 2026-12-20 08:20 UTC and 2026-12-20 09:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T08-20-25-757638Z.csv)
+[Full CSV](data/new-crates-2026-12-20T09-20-44-388425Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 07:21:28 | [konomanoasa-tree-sitter-gomod](https://crates.io/crates/konomanoasa-tree-sitter-gomod) | 0.2.0 | 0 | Tree-sitter grammar for gomod. |
-| 2026-12-20 07:22:22 | [konomanoasa-tree-sitter-gowork](https://crates.io/crates/konomanoasa-tree-sitter-gowork) | 0.2.0 | 0 | Tree-sitter grammar for gowork. |
-| 2026-12-20 07:22:44 | [konomanoasa-tree-sitter-gosum](https://crates.io/crates/konomanoasa-tree-sitter-gosum) | 0.2.0 | 0 | Tree-sitter grammar for gosum. |
-| 2026-12-20 07:23:06 | [reforge-usrmerge](https://crates.io/crates/reforge-usrmerge) | 0.1.0 | 0 | Generate merged and unmerged Debian path spellings for dpkg-query searches usin… |
-| 2026-12-20 07:24:08 | [nsh-icons-fluent-emoji](https://crates.io/crates/nsh-icons-fluent-emoji) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses |
-| 2026-12-20 07:26:31 | [kasway-sdk](https://crates.io/crates/kasway-sdk) | 0.1.0 | 0 | Official Rust SDK for the Kasway API |
-| 2026-12-20 07:30:59 | [stdkit-hangul](https://crates.io/crates/stdkit-hangul) | 0.1.5 | 0 | Korean Hangul utilities equal to es-hangul: disassemble, assemble, choseong sea… |
-| 2026-12-20 07:32:00 | [par1-derive](https://crates.io/crates/par1-derive) | 0.2.0 | 0 | Procedural derive macros for par1-row Parquet traits |
-| 2026-12-20 07:32:02 | [par1-io](https://crates.io/crates/par1-io) | 0.2.0 | 0 | Runtime-agnostic synchronous and asynchronous storage I/O traits for par1 |
-| 2026-12-20 07:32:16 | [par1-row](https://crates.io/crates/par1-row) | 0.2.0 | 0 | Row-oriented struct mapping, column codecs, and typed predicates for par1 |
-| 2026-12-20 07:32:19 | [par1-object-store](https://crates.io/crates/par1-object-store) | 0.2.0 | 0 | object_store adapters for par1 async Parquet readers and writers |
-| 2026-12-20 07:34:09 | [nsh-icons-fxemoji-part1](https://crates.io/crates/nsh-icons-fxemoji-part1) | 0.1.0 | 0 | Firefox OS Emoji for NSH: publisher SVG documents and static poses (part 1/2) |
-| 2026-12-20 07:34:40 | [egui-font-dialog](https://crates.io/crates/egui-font-dialog) | 0.1.1 | 0 | A cross-platform font picker dialog for egui |
-| 2026-12-20 07:34:49 | [display-join](https://crates.io/crates/display-join) | 1.0.0 | 0 | Display helper that renders iterables as a joined string |
-| 2026-12-20 07:35:41 | [reforge-apt-offline](https://crates.io/crates/reforge-apt-offline) | 0.1.0 | 0 | Parse a Debian apt-offline download entry into URL, local filename, decimal siz… |
-| 2026-12-20 07:36:44 | [rusty_ant](https://crates.io/crates/rusty_ant) | 18.0.0+41a64890 | 0 | Embed the Ant JavaScript runtime |
-| 2026-12-20 07:37:37 | [lilyco-update](https://crates.io/crates/lilyco-update) | 0.3.1 | 0 | no_std-first signed, host-whitelisted self-update primitives for Lilyco apps: m… |
-| 2026-12-20 07:44:08 | [nsh-icons-fxemoji-part2](https://crates.io/crates/nsh-icons-fxemoji-part2) | 0.1.0 | 0 | Firefox OS Emoji for NSH: publisher SVG documents and static poses (part 2/2) |
-| 2026-12-20 07:46:03 | [onebot](https://crates.io/crates/onebot) | 0.0.0 | 0 | Temporary placeholder for the onebot crate. No public API yet. |
-| 2026-12-20 07:47:44 | [reforge-debianbts-priority](https://crates.io/crates/reforge-debianbts-priority) | 0.1.0 | 0 | Rank Debian Bug Tracking System reports by status and severity using python-deb… |
-| 2026-12-20 07:54:07 | [nsh-icons-fxemoji](https://crates.io/crates/nsh-icons-fxemoji) | 0.1.0 | 0 | Firefox OS Emoji for NSH: publisher SVG documents and static poses |
-| 2026-12-20 07:54:41 | [upwell-live](https://crates.io/crates/upwell-live) | 0.1.0 | 0 | A lock-free hot-reload cell: a read handle and a publisher that never moves the… |
-| 2026-12-20 07:55:10 | [upwell-format](https://crates.io/crates/upwell-format) | 0.1.0 | 0 | A format core: identify a data format by id, extension or media type, and encod… |
-| 2026-12-20 07:56:00 | [facetuber](https://crates.io/crates/facetuber) | 0.1.0 | 0 | Face points, gestures, head angles and hands from a camera picture |
-| 2026-12-20 07:56:46 | [git-e2ee](https://crates.io/crates/git-e2ee) | 0.3.0 | 0 | End-to-end encrypted Git remote helper for untrusted storage |
-| 2026-12-20 07:57:11 | [upwell-secret](https://crates.io/crates/upwell-secret) | 0.1.0 | 0 | A secret value: redacted Debug, explicit access, optional zeroize and serde. |
-| 2026-12-20 07:59:18 | [reforge-dput-lintian](https://crates.io/crates/reforge-dput-lintian) | 0.1.0 | 0 | Parse saved Debian Lintian diagnostics into borrowed records using the dput-ng… |
-| 2026-12-20 08:03:47 | [gpui_remote](https://crates.io/crates/gpui_remote) | 0.1.0 | 0 | Headless remote control for GPUI applications: offscreen rendering, input injec… |
-| 2026-12-20 08:04:08 | [nsh-icons-iconmind-part1](https://crates.io/crates/nsh-icons-iconmind-part1) | 0.1.0 | 0 | IconMind for NSH: publisher SVG documents and static poses (part 1/2) |
-| 2026-12-20 08:06:28 | [laravel-rust-cron-translator-core](https://crates.io/crates/laravel-rust-cron-translator-core) | 0.1.0 | 0 | Rust port of lorisleiva/cron-translator: framework-free cron expression transla… |
-| 2026-12-20 08:06:32 | [laravel-rust-cron-translator](https://crates.io/crates/laravel-rust-cron-translator) | 0.1.0 | 0 | Rust port of lorisleiva/cron-translator: translate cron expressions into human-… |
-| 2026-12-20 08:06:34 | [spf-lookup-lint](https://crates.io/crates/spf-lookup-lint) | 0.1.0 | 0 | RFC 7208 SPF 10-DNS-lookup PermError counter and DMARC alignment checker CLI |
-| 2026-12-20 08:06:37 | [aws-saa-score](https://crates.io/crates/aws-saa-score) | 0.1.0 | 0 | AWS SAA-C03 scaled score estimator (100-1000, pass 720) and 4-domain weak-spot… |
-| 2026-12-20 08:11:53 | [reforge-debian-support-windows](https://crates.io/crates/reforge-debian-support-windows) | 0.1.0 | 0 | Check Debian standard, LTS and ELTS date windows for a supplied distro-info rel… |
-| 2026-12-20 08:13:04 | [sage-durable](https://crates.io/crates/sage-durable) | 0.2.2 | 0 | Durable state for projects, managers and tasks |
-| 2026-12-20 08:13:48 | [revivify](https://crates.io/crates/revivify) | 0.1.0 | 0 | Bring back tmux and Chrome after a reboot |
-| 2026-12-20 08:14:08 | [nsh-icons-iconmind-part2](https://crates.io/crates/nsh-icons-iconmind-part2) | 0.1.0 | 0 | IconMind for NSH: publisher SVG documents and static poses (part 2/2) |
-| 2026-12-20 08:15:28 | [vault-wikilink-lint](https://crates.io/crates/vault-wikilink-lint) | 0.1.0 | 0 | Fast offline CLI linter for Obsidian and Markdown vaults: detects broken [[wiki… |
-| 2026-12-20 08:18:37 | [sage-badge](https://crates.io/crates/sage-badge) | 0.2.1 | 0 | The badge office: identity, doors, and client-bound sessions |
-| 2026-12-20 08:20:07 | [sage-trail](https://crates.io/crates/sage-trail) | 0.2.3 | 0 | Trail local history archive, query, diff, assert, and backup CLI across traces,… |
+| 2026-12-20 08:21:28 | [sage-spine](https://crates.io/crates/sage-spine) | 0.2.1 | 0 | Event spine telemetry, crash-safe degraded-turn alert outbox, and nullable usag… |
+| 2026-12-20 08:22:58 | [sage-docket](https://crates.io/crates/sage-docket) | 0.2.1 | 0 | Docket work tracker: tickets, projects, queues, sprints, and field-level doors |
+| 2026-12-20 08:23:20 | [reforge-diffoscope-reverse](https://crates.io/crates/reforge-diffoscope-reverse) | 0.1.0 | 0 | Reverse a diffoscope unified_diff text field using the Debian diffoscope 297 he… |
+| 2026-12-20 08:24:08 | [nsh-icons-iconmind](https://crates.io/crates/nsh-icons-iconmind) | 0.1.0 | 0 | IconMind for NSH: publisher SVG documents and static poses |
+| 2026-12-20 08:30:05 | [saas-churn-lint](https://crates.io/crates/saas-churn-lint) | 0.1.0 | 0 | Zero-dependency offline CLI linter for SaaS Logo Churn, Gross Revenue Churn, Ne… |
+| 2026-12-20 08:32:33 | [excel-formula-audit](https://crates.io/crates/excel-formula-audit) | 0.1.0 | 0 | Zero-dependency CLI & library to audit CSV/TSV spreadsheet exports for volatile… |
+| 2026-12-20 08:34:09 | [nsh-icons-material-symbols-part1](https://crates.io/crates/nsh-icons-material-symbols-part1) | 0.1.0 | 0 | Material Symbols for NSH: publisher SVG documents and static poses (part 1/2) |
+| 2026-12-20 08:35:54 | [parley-api-cli](https://crates.io/crates/parley-api-cli) | 0.1.0 | 0 | A FOSS, local-first API client for developers. |
+| 2026-12-20 08:35:57 | [parley-api-core](https://crates.io/crates/parley-api-core) | 0.1.0 | 0 | A FOSS, local-first API client for developers. |
+| 2026-12-20 08:37:05 | [alovira-core](https://crates.io/crates/alovira-core) | 0.1.0 | 0 | Platform independent core of the Alovira UI framework |
+| 2026-12-20 08:37:07 | [alovira-wgpu](https://crates.io/crates/alovira-wgpu) | 0.1.0 | 0 | Draws Alovira interfaces with wgpu |
+| 2026-12-20 08:37:07 | [alovira-widgets](https://crates.io/crates/alovira-widgets) | 0.1.0 | 0 | Buttons, sliders, menus, windows and more for Alovira |
+| 2026-12-20 08:37:09 | [alovira-shell](https://crates.io/crates/alovira-shell) | 0.1.0 | 0 | Window, keyboard, clipboard and screen reader for Alovira programs |
+| 2026-12-20 08:37:11 | [alovira](https://crates.io/crates/alovira) | 0.1.0 | 0 | A Rust UI framework for desktop apps, with glass that really bends light, sprin… |
+| 2026-12-20 08:39:10 | [whosgot-core](https://crates.io/crates/whosgot-core) | 0.1.0 | 0 | Internals of whosgot, no API promise: model, rules, stop planning and JSON sche… |
+| 2026-12-20 08:39:22 | [whosgot-containers](https://crates.io/crates/whosgot-containers) | 0.1.0 | 0 | Internals of whosgot, no API promise: Docker and Podman discovery |
+| 2026-12-20 08:39:34 | [whosgot-mcp](https://crates.io/crates/whosgot-mcp) | 0.1.0 | 0 | Internals of whosgot, no API promise: the MCP server |
+| 2026-12-20 08:39:50 | [whosgot-sys](https://crates.io/crates/whosgot-sys) | 0.1.0 | 0 | Internals of whosgot, no API promise: operating system probes and actuators |
+| 2026-12-20 08:40:01 | [whosgot-tui](https://crates.io/crates/whosgot-tui) | 0.1.0 | 0 | Internals of whosgot, no API promise: the terminal UI |
+| 2026-12-20 08:41:31 | [playwright-flaky-lint](https://crates.io/crates/playwright-flaky-lint) | 0.1.0 | 0 | Zero-dependency static linter CLI & library for Playwright tests. Detects waitF… |
+| 2026-12-20 08:41:44 | [bt-ingest](https://crates.io/crates/bt-ingest) | 0.1.0 | 0 | Typed performance-test batches and the BreakTest binary ingress codec |
+| 2026-12-20 08:42:45 | [muse_video_2](https://crates.io/crates/muse_video_2) | 0.1.0 | 0 | Lightweight helper types for Muse Video 2 AI video generation prompts, aspect r… |
+| 2026-12-20 08:43:37 | [x402-osv-client](https://crates.io/crates/x402-osv-client) | 0.1.0 | 0 | Lightweight zero-dependency Rust client and CLI for the x402 OSV dependency vul… |
+| 2026-12-20 08:44:07 | [nsh-icons-material-symbols-part2](https://crates.io/crates/nsh-icons-material-symbols-part2) | 0.1.0 | 0 | Material Symbols for NSH: publisher SVG documents and static poses (part 2/2) |
+| 2026-12-20 08:45:22 | [confium-tc-frost-secp256k1](https://crates.io/crates/confium-tc-frost-secp256k1) | 0.10.13 | 0 | FROST threshold signature with real Shamir and ECDSA over secp256k1 |
+| 2026-12-20 08:47:22 | [reforge-debputy-path](https://crates.io/crates/reforge-debputy-path) | 0.1.0 | 0 | Normalize Debian package paths with the manifest and path matcher rules of debp… |
+| 2026-12-20 08:50:45 | [whosgot](https://crates.io/crates/whosgot) | 0.1.0 | 0 | See what holds your local dev ports, and stop it safely |
+| 2026-12-20 08:51:37 | [gnd](https://crates.io/crates/gnd) | 0.1.0 | 0 | Read-only access to the Gemeinsame Normdatei (GND/DNB/lobid-gnd) |
+| 2026-12-20 08:51:58 | [ssl-expiry-lint](https://crates.io/crates/ssl-expiry-lint) | 0.1.0 | 0 | Zero-dependency Rust CLI & library for MSPs and SREs to audit SSL/TLS certifica… |
+| 2026-12-20 08:54:08 | [nsh-icons-material-symbols](https://crates.io/crates/nsh-icons-material-symbols) | 0.1.0 | 0 | Material Symbols for NSH: publisher SVG documents and static poses |
+| 2026-12-20 08:56:19 | [runward](https://crates.io/crates/runward) | 0.1.0 | 0 | Prepare contained process launches with platform-specific filesystem and networ… |
+| 2026-12-20 08:59:25 | [reforge-debputy-prefix](https://crates.io/crates/reforge-debputy-prefix) | 0.1.0 | 0 | List the binary package prefixes debputy tries for a maintainer-provided Debian… |
+| 2026-12-20 09:04:08 | [nsh-icons-material-symbols-light-part1](https://crates.io/crates/nsh-icons-material-symbols-light-part1) | 0.1.0 | 0 | Material Symbols Light for NSH: publisher SVG documents and static poses (part… |
+| 2026-12-20 09:04:09 | [temporal_utils](https://crates.io/crates/temporal_utils) | 1.0.0 | 0 | Gregorian and ISO-calendar date equations |
+| 2026-12-20 09:04:40 | [ielts-band-calc](https://crates.io/crates/ielts-band-calc) | 0.1.0 | 0 | Zero-dependency offline CLI for IELTS Overall Band Score rounding, Listening/Re… |
+| 2026-12-20 09:09:02 | [avatcado](https://crates.io/crates/avatcado) | 0.1.0 | 0 | Async Avatcado client for VAT, GST, EORI, rates and signed webhooks |
+| 2026-12-20 09:12:01 | [npm-audit-breakcheck](https://crates.io/crates/npm-audit-breakcheck) | 0.1.0 | 0 | Zero-dependency CLI to classify npm audit --json vulnerabilities into isSemVerM… |
+| 2026-12-20 09:12:44 | [reforge-debian-contributions](https://crates.io/crates/reforge-debian-contributions) | 0.1.0 | 0 | Group Debian Contributors records by activity type and merge date spans and URL… |
+| 2026-12-20 09:14:09 | [nsh-icons-material-symbols-light-part2](https://crates.io/crates/nsh-icons-material-symbols-light-part2) | 0.1.0 | 0 | Material Symbols Light for NSH: publisher SVG documents and static poses (part… |
+| 2026-12-20 09:14:16 | [pmu](https://crates.io/crates/pmu) | 0.1.0 | 0 | Four hardware counters of one thread, in user space, for benchmarks of short co… |
+| 2026-12-20 09:14:58 | [is-agent-ready](https://crates.io/crates/is-agent-ready) | 1.0.0 | 0 | Check whether a website is ready for AI agents, from the command line |
+| 2026-12-20 09:16:18 | [saas-tam-calc](https://crates.io/crates/saas-tam-calc) | 0.1.0 | 0 | Zero-dependency CLI calculator for niche SaaS TAM, SAM, SOM, bottom-up ARR proj… |
 
 ## Data source
 
