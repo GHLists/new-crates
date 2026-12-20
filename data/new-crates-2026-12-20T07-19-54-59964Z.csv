@@ -1,0 +1,27 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T06:22:01.434378Z,nvidia-profile-sys,0.1.0,0,0,https://github.com/mayocream/nvidia-profile,"Bindings to the driver profile functions of NVIDIA's NVAPI, linked with NVIDIA's static library"
+2026-12-20T06:24:09.034298Z,nsh-icons-fluent-emoji-part4,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 4/16)
+2026-12-20T06:25:13.273995Z,reforge-apt-listchanges,0.1.0,0,0,,Preview Debian apt-listchanges archive selection and configuration order from APT version 2 hook package rows.
+2026-12-20T06:31:26.533676Z,amdhip64-sys,0.1.0,0,0,https://github.com/mayocream/amdhip64-sys,"Bindings to the device queries of AMD's HIP runtime (amdhip64), opened at runtime from the path you give"
+2026-12-20T06:31:29.24048Z,nvcuda-sys,0.1.0,0,0,https://github.com/mayocream/nvcuda-sys,"Bindings to the device queries of NVIDIA's CUDA driver (nvcuda.dll, libcuda.so.1), opened at runtime"
+2026-12-20T06:34:09.742562Z,nsh-icons-fluent-emoji-part5,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 5/16)
+2026-12-20T06:35:49.730757Z,reforge-unattended-conffile,0.1.0,0,0,,Match Debian conffile paths across package upgrades using the unattended-upgrades lookup order.
+2026-12-20T06:39:24.477668Z,signals-and-sorcery,0.1.0,0,0,https://github.com/signalsandsorcery/signals-and-sorcery,Umbrella crate re-exporting live MIT Signals & Sorcery crates (Tiers 0-4).
+2026-12-20T06:44:09.502997Z,nsh-icons-fluent-emoji-part6,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 6/16)
+2026-12-20T06:47:12.332036Z,iq-sanstun,0.2.0,0,0,https://github.com/iqlusioninc/sanstun,iqlusion's fork of Firezone's sans-IO WireGuard implementation with optional Noise channel binding
+2026-12-20T06:47:16.436259Z,reforge-autopkgtest-compat,0.1.0,0,0,,Check Debian autopkgtest restrictions against testbed capabilities using the autopkgtest 5.49 rules.
+2026-12-20T06:52:03.412979Z,shuli-wifi,0.5.0,0,0,https://github.com/nispor/shuli,"WiFi authentication library (WPA3-SAE, OWE, WPA-Enterprise)"
+2026-12-20T06:54:09.689918Z,nsh-icons-fluent-emoji-part7,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 7/16)
+2026-12-20T06:58:52.421478Z,sqlx-admin-core,0.0.1,0,0,https://github.com/dzmitrys-dev/sqlx-admin,"Framework-agnostic engine for sqlx-admin: PostgreSQL introspection, dynamic queries, Askama UI and audit logging."
+2026-12-20T06:59:02.38865Z,sqlx-admin-macros,0.0.1,0,0,https://github.com/dzmitrys-dev/sqlx-admin,Optional derive macros for sqlx-admin.
+2026-12-20T06:59:12.774758Z,sqlx-admin-axum,0.0.1,0,0,https://github.com/dzmitrys-dev/sqlx-admin,Thin Axum 0.8 adapter for sqlx-admin.
+2026-12-20T06:59:16.14377Z,sqlx-admin-actix,0.0.1,0,0,https://github.com/dzmitrys-dev/sqlx-admin,Thin Actix-web 4 adapter for sqlx-admin.
+2026-12-20T06:59:19.416509Z,sqlx-admin,0.0.1,0,0,https://github.com/dzmitrys-dev/sqlx-admin,"Drop-in, zero-config Admin UI for Rust web apps on Axum or Actix-web with SQLx (PostgreSQL)."
+2026-12-20T07:00:22.222528Z,reforge-piuparts-metadata,0.1.1,0,0,,Compare two filesystem metadata snapshots for one path using Debian piuparts 1.6.0 rules.
+2026-12-20T07:02:12.101676Z,konomanoasa-tree-sitter-pbxproj,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-pbxproj,Tree-sitter grammar for pbxproj.
+2026-12-20T07:04:09.11542Z,nsh-icons-fluent-emoji-part8,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 8/16)
+2026-12-20T07:11:05.036966Z,reforge-piuparts-selections,0.1.0,0,0,,Preview the ordered package selection changes Debian piuparts 1.6.0 computes when restoring a test chroot.
+2026-12-20T07:14:08.792969Z,nsh-icons-fluent-emoji-part9,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 9/16)
+2026-12-20T07:14:10.017434Z,shellguard-protocol,0.0.1,0,0,https://github.com/iqlusioninc/shellguard,"ShellGuard transport, authentication, and terminal synchronization"
+2026-12-20T07:14:25.742245Z,shellguard,0.0.1,0,0,https://github.com/iqlusioninc/shellguard,Interactive ShellGuard client
+2026-12-20T07:14:38.531123Z,sgd,0.0.1,0,0,https://github.com/iqlusioninc/shellguard,Unprivileged ShellGuard terminal server

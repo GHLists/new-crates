@@ -8,48 +8,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 06:19 UTC
+## Latest list — 2026-12-20 07:19 UTC
 
-New crates published between 2026-12-20 05:19 UTC and 2026-12-20 06:19 UTC.
+New crates published between 2026-12-20 06:19 UTC and 2026-12-20 07:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T06-19-45-397419Z.csv)
+[Full CSV](data/new-crates-2026-12-20T07-19-54-59964Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 05:19:51 | [njq](https://crates.io/crates/njq) | 0.2.0 | 0 | njq (neojq): jq for JSON, BJData, UBJSON, MessagePack and YAML |
-| 2026-12-20 05:23:23 | [reforge-aptsources-comments](https://crates.io/crates/reforge-aptsources-comments) | 0.1.0 | 0 | Preview how python-apt assigns comments to headers and footers in Debian .sourc… |
-| 2026-12-20 05:24:09 | [nsh-icons-fluent-emoji-part13](https://crates.io/crates/nsh-icons-fluent-emoji-part13) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 13/16) |
-| 2026-12-20 05:30:50 | [xero-trial-balance-export](https://crates.io/crates/xero-trial-balance-export) | 1.0.0 | 0 | Read-only Xero trial-balance export with exact balance controls |
-| 2026-12-20 05:31:55 | [sherlock-osint](https://crates.io/crates/sherlock-osint) | 0.3.0 | 0 | Rust reimplementation of Sherlock: hunt down social media accounts by username… |
-| 2026-12-20 05:34:08 | [nsh-icons-fluent-emoji-part14](https://crates.io/crates/nsh-icons-fluent-emoji-part14) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 14/16) |
-| 2026-12-20 05:35:02 | [qedseal](https://crates.io/crates/qedseal) | 0.1.0 | 0 | Agent-first verification receipts for AI-written code: tiered evidence, honest… |
-| 2026-12-20 05:35:42 | [electronic-health-record-matcher](https://crates.io/crates/electronic-health-record-matcher) | 0.10.0 | 0 | Electronic health record matcher: pure, deterministic, explainable patient iden… |
-| 2026-12-20 05:36:33 | [reforge-changelog-block](https://crates.io/crates/reforge-changelog-block) | 0.1.0 | 0 | Compose Debian changelog blocks with python-debian change insertion and draft t… |
-| 2026-12-20 05:36:47 | [electronic-health-record-domain](https://crates.io/crates/electronic-health-record-domain) | 0.3.0 | 0 | Electronic health record domain rules: policy, consent, referrals, pathways, ob… |
-| 2026-12-20 05:37:23 | [tessera-tool](https://crates.io/crates/tessera-tool) | 0.1.0 | 0 | Mirrors this from its controller |
-| 2026-12-20 05:38:05 | [electronic-health-record](https://crates.io/crates/electronic-health-record) | 0.2.0 | 0 | Electronic health record service: the clinical record, audit, consent and a FHI… |
-| 2026-12-20 05:44:09 | [nsh-icons-fluent-emoji-part15](https://crates.io/crates/nsh-icons-fluent-emoji-part15) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 15/16) |
-| 2026-12-20 05:47:15 | [steel-fuzz](https://crates.io/crates/steel-fuzz) | 4.0.9 | 0 | LiteSVM adversarial account-validation and stateful invariant fuzzing for Steel… |
-| 2026-12-20 05:47:47 | [prek-json](https://crates.io/crates/prek-json) | 0.6.1 | 0 | JSON formatting and JSON, JSONC, and JSON5 validation for prek |
-| 2026-12-20 05:47:53 | [reforge-deb822-wrap](https://crates.io/crates/reforge-deb822-wrap) | 0.1.0 | 0 | Format Debian control fields one value per line with python-debian indentation,… |
-| 2026-12-20 05:54:08 | [nsh-icons-fluent-emoji-part16](https://crates.io/crates/nsh-icons-fluent-emoji-part16) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 16/16) |
-| 2026-12-20 05:54:29 | [konomanoasa-tree-sitter-go](https://crates.io/crates/konomanoasa-tree-sitter-go) | 0.2.0 | 0 | Tree-sitter grammar for Go. |
-| 2026-12-20 05:55:43 | [slip21-ng](https://crates.io/crates/slip21-ng) | 0.0.1 | 0 | SLIP-21 hierarchical derivation of secret keys |
-| 2026-12-20 06:00:10 | [gba-compress](https://crates.io/crates/gba-compress) | 0.3.0 | 0 | Bounded, consumed-extent-tracking GBA BIOS compression codecs (LZ77, RLE, Huffm… |
-| 2026-12-20 06:03:20 | [brutli](https://crates.io/crates/brutli) | 0.0.1 | 0 | Native Rust Brotli compression and decompression with incremental streaming |
-| 2026-12-20 06:04:09 | [nsh-icons-fluent-emoji-part2](https://crates.io/crates/nsh-icons-fluent-emoji-part2) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 2/16) |
-| 2026-12-20 06:08:47 | [rust-eph](https://crates.io/crates/rust-eph) | 0.1.0 | 0 | Native Rust ephemeris engine with built-in analytical models, JPL SPK and OPM2,… |
-| 2026-12-20 06:09:35 | [audio-adjuster](https://crates.io/crates/audio-adjuster) | 0.1.0 | 0 | Lowers an MPRIS player's volume while a browser is playing |
-| 2026-12-20 06:09:39 | [nvidia-profile](https://crates.io/crates/nvidia-profile) | 0.1.0 | 0 | Read and change the NVIDIA driver's application profiles on Windows, such as to… |
-| 2026-12-20 06:11:06 | [tree-sitter-kambr](https://crates.io/crates/tree-sitter-kambr) | 0.8.0 | 0 | Tree-sitter grammar for Kambr, a vector-first SIMD language |
-| 2026-12-20 06:12:02 | [reforge-reportbug-control](https://crates.io/crates/reforge-reportbug-control) | 0.1.0 | 0 | Inspect Debian reportbug control files for alternate targets and supplementary… |
-| 2026-12-20 06:13:59 | [clickgo-native-core](https://crates.io/crates/clickgo-native-core) | 4.0.1 | 0 | Core Rust runtime primitives, permission engine, and local services for ClickGo… |
-| 2026-12-20 06:14:02 | [clickgo-native](https://crates.io/crates/clickgo-native) | 4.0.1 | 0 | Tauri v2 desktop host, permission gateway, and Rust SDK for ClickGo Native |
-| 2026-12-20 06:14:08 | [nsh-icons-fluent-emoji-part3](https://crates.io/crates/nsh-icons-fluent-emoji-part3) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 3/16) |
-| 2026-12-20 06:14:27 | [xorevia-i18n-zh](https://crates.io/crates/xorevia-i18n-zh) | 0.0.1-alpha.3 | 0 | Xorevia 中文语言包：编译期静态表，由门面 feature `i18n-zh` 选入 |
-| 2026-12-20 06:18:55 | [placewise](https://crates.io/crates/placewise) | 0.0.0 | 0 | Placeholder for placewise, offline reverse geocoding |
-| 2026-12-20 06:18:57 | [placewise-files](https://crates.io/crates/placewise-files) | 0.0.0 | 0 | Placeholder for placewise, offline reverse geocoding |
-| 2026-12-20 06:18:58 | [placewise-world-admin](https://crates.io/crates/placewise-world-admin) | 0.0.0 | 0 | Placeholder for placewise, offline reverse geocoding |
+| 2026-12-20 06:22:01 | [nvidia-profile-sys](https://crates.io/crates/nvidia-profile-sys) | 0.1.0 | 0 | Bindings to the driver profile functions of NVIDIA's NVAPI, linked with NVIDIA'… |
+| 2026-12-20 06:24:09 | [nsh-icons-fluent-emoji-part4](https://crates.io/crates/nsh-icons-fluent-emoji-part4) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 4/16) |
+| 2026-12-20 06:25:13 | [reforge-apt-listchanges](https://crates.io/crates/reforge-apt-listchanges) | 0.1.0 | 0 | Preview Debian apt-listchanges archive selection and configuration order from A… |
+| 2026-12-20 06:31:26 | [amdhip64-sys](https://crates.io/crates/amdhip64-sys) | 0.1.0 | 0 | Bindings to the device queries of AMD's HIP runtime (amdhip64), opened at runti… |
+| 2026-12-20 06:31:29 | [nvcuda-sys](https://crates.io/crates/nvcuda-sys) | 0.1.0 | 0 | Bindings to the device queries of NVIDIA's CUDA driver (nvcuda.dll, libcuda.so.… |
+| 2026-12-20 06:34:09 | [nsh-icons-fluent-emoji-part5](https://crates.io/crates/nsh-icons-fluent-emoji-part5) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 5/16) |
+| 2026-12-20 06:35:49 | [reforge-unattended-conffile](https://crates.io/crates/reforge-unattended-conffile) | 0.1.0 | 0 | Match Debian conffile paths across package upgrades using the unattended-upgrad… |
+| 2026-12-20 06:39:24 | [signals-and-sorcery](https://crates.io/crates/signals-and-sorcery) | 0.1.0 | 0 | Umbrella crate re-exporting live MIT Signals & Sorcery crates (Tiers 0-4). |
+| 2026-12-20 06:44:09 | [nsh-icons-fluent-emoji-part6](https://crates.io/crates/nsh-icons-fluent-emoji-part6) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 6/16) |
+| 2026-12-20 06:47:12 | [iq-sanstun](https://crates.io/crates/iq-sanstun) | 0.2.0 | 0 | iqlusion's fork of Firezone's sans-IO WireGuard implementation with optional No… |
+| 2026-12-20 06:47:16 | [reforge-autopkgtest-compat](https://crates.io/crates/reforge-autopkgtest-compat) | 0.1.0 | 0 | Check Debian autopkgtest restrictions against testbed capabilities using the au… |
+| 2026-12-20 06:52:03 | [shuli-wifi](https://crates.io/crates/shuli-wifi) | 0.5.0 | 0 | WiFi authentication library (WPA3-SAE, OWE, WPA-Enterprise) |
+| 2026-12-20 06:54:09 | [nsh-icons-fluent-emoji-part7](https://crates.io/crates/nsh-icons-fluent-emoji-part7) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 7/16) |
+| 2026-12-20 06:58:52 | [sqlx-admin-core](https://crates.io/crates/sqlx-admin-core) | 0.0.1 | 0 | Framework-agnostic engine for sqlx-admin: PostgreSQL introspection, dynamic que… |
+| 2026-12-20 06:59:02 | [sqlx-admin-macros](https://crates.io/crates/sqlx-admin-macros) | 0.0.1 | 0 | Optional derive macros for sqlx-admin. |
+| 2026-12-20 06:59:12 | [sqlx-admin-axum](https://crates.io/crates/sqlx-admin-axum) | 0.0.1 | 0 | Thin Axum 0.8 adapter for sqlx-admin. |
+| 2026-12-20 06:59:16 | [sqlx-admin-actix](https://crates.io/crates/sqlx-admin-actix) | 0.0.1 | 0 | Thin Actix-web 4 adapter for sqlx-admin. |
+| 2026-12-20 06:59:19 | [sqlx-admin](https://crates.io/crates/sqlx-admin) | 0.0.1 | 0 | Drop-in, zero-config Admin UI for Rust web apps on Axum or Actix-web with SQLx… |
+| 2026-12-20 07:00:22 | [reforge-piuparts-metadata](https://crates.io/crates/reforge-piuparts-metadata) | 0.1.1 | 0 | Compare two filesystem metadata snapshots for one path using Debian piuparts 1.… |
+| 2026-12-20 07:02:12 | [konomanoasa-tree-sitter-pbxproj](https://crates.io/crates/konomanoasa-tree-sitter-pbxproj) | 0.2.0 | 0 | Tree-sitter grammar for pbxproj. |
+| 2026-12-20 07:04:09 | [nsh-icons-fluent-emoji-part8](https://crates.io/crates/nsh-icons-fluent-emoji-part8) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 8/16) |
+| 2026-12-20 07:11:05 | [reforge-piuparts-selections](https://crates.io/crates/reforge-piuparts-selections) | 0.1.0 | 0 | Preview the ordered package selection changes Debian piuparts 1.6.0 computes wh… |
+| 2026-12-20 07:14:08 | [nsh-icons-fluent-emoji-part9](https://crates.io/crates/nsh-icons-fluent-emoji-part9) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 9/16) |
+| 2026-12-20 07:14:10 | [shellguard-protocol](https://crates.io/crates/shellguard-protocol) | 0.0.1 | 0 | ShellGuard transport, authentication, and terminal synchronization |
+| 2026-12-20 07:14:25 | [shellguard](https://crates.io/crates/shellguard) | 0.0.1 | 0 | Interactive ShellGuard client |
+| 2026-12-20 07:14:38 | [sgd](https://crates.io/crates/sgd) | 0.0.1 | 0 | Unprivileged ShellGuard terminal server |
 
 ## Data source
 
