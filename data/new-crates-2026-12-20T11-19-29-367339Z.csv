@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T10:21:15.365591Z,odoo-maint-lint,0.1.0,0,0,,"Fast zero-dependency CLI linter and SLA triage auditor for Odoo maintenance.request exports: flags SLA breach risk, unassigned tickets, overdue PM, parts holds, and repeat equipment failures."
+2026-12-20T10:21:25.024634Z,veer-common,0.2.1,0,0,https://github.com/WilliamLi0623/veer,"Shared wire protocol, configuration, and Linux netns primitives for Veer."
+2026-12-20T10:21:26.465924Z,veer-ebpf,0.2.1,0,0,https://github.com/WilliamLi0623/veer,eBPF loader and control helpers for Veer directional traffic engineering.
+2026-12-20T10:21:28.976025Z,veer-cspf,0.2.1,0,0,https://github.com/WilliamLi0623/veer,"Directional CSPF, Flex-Algo, clock gauge, and asymmetric TI-LFA solver for Veer."
+2026-12-20T10:21:30.123594Z,veer-dataplane,0.2.1,0,0,https://github.com/WilliamLi0623/veer,"Zero-dependency Linux Netlink dataplane for SRv6, SR-MPLS, and kernel WireGuard in Veer."
+2026-12-20T10:21:31.205444Z,veer-probe,0.2.1,0,0,https://github.com/WilliamLi0623/veer,"UDP directional latency, loss, and PMTU probing engine for Veer."
+2026-12-20T10:23:00.117433Z,laravel-game-server-client,0.1.0,0,0,https://github.com/riseno/laravel-game-server,"The match server's side of laravel-game-server: register with a fleet key, send heartbeats, get matches, verify players' join tokens locally, and report results, from a tokio or Bevy server, with a f…"
+2026-12-20T10:23:29.338544Z,laravel-game-server,0.1.0,0,0,https://github.com/riseno/laravel-game-server,"Dedicated match servers for Laravel Rust: fleets defined in code, servers that register with a fleet key and send heartbeats, allocation that never gives one slot to two matches on any number of app…"
+2026-12-20T10:29:15.95811Z,http-content-disposition,0.2.0,0,0,https://github.com/Rootweave/http-content-disposition-rs,"Parse and build HTTP Content-Disposition headers (RFC 6266, RFC 8187), with safe file name extraction"
+2026-12-20T10:30:09.996788Z,phish-email-lint,0.1.0,0,0,,"Zero-dependency offline CLI to audit raw emails (.eml) and headers for phishing indicators (spoofed Reply-To, punycode URLs, IP links, urgency lures, failed SPF/DKIM/DMARC)."
+2026-12-20T10:30:25.16144Z,active-rpc-key-acl,0.1.0,0,0,https://github.com/Active-Official/active-rpc,One OS primitive for Active RPC: the Windows DACL check and owner-only rewrite for a receipt-key or live-config journal file
+2026-12-20T10:33:42.823033Z,git-provenance,0.0.0,0,0,https://github.com/udondan/git-provenance,Placeholder to reserve the name; see the repository for the real crate
+2026-12-20T10:35:56.680929Z,reforge-debtree-deps,0.1.0,0,0,,Group Debian binary package dependencies as debtree does before drawing a dependency graph.
+2026-12-20T10:36:02.138781Z,nsh-m3,0.1.0,0,0,https://github.com/H2Sxxa/nsh-m3,Material 3 Expressive (M3E) components and design system for Native Shell (NSH)
+2026-12-20T10:38:01.421229Z,artx,0.1.0,0,0,https://github.com/c-oyen/artx,"Zero-JavaScript, security-first UI components for Rust that render HTML and track per-page CSS"
+2026-12-20T10:38:23.145936Z,plotato,0.0.1,0,0,,Serious plots. Silly name. Runs on a potato.
+2026-12-20T10:40:24.447293Z,aws-cost-lint,0.1.0,0,0,,"Zero-dependency CLI to audit AWS Terraform (.tf) and CloudFormation templates for cost leaks: oversized EC2/RDS, idle NAT gateways, gp2 EBS volumes, unattached storage, and missing S3 lifecycle polic…"
+2026-12-20T10:40:46.008222Z,acp-client,0.1.0,0,0,https://github.com/yitom486/acp-client-rs,Rust client for agent connections and session control
+2026-12-20T10:43:16.854949Z,themd,0.1.0,0,0,https://github.com/derFunk/themd,Markdown viewer for the terminal with big BBS-style headings and shareable themes
+2026-12-20T10:45:40.75263Z,shmlock,0.2.0,0,0,,Double-buffered POSIX shared memory with exclusive and writer-fair reader-writer locking
+2026-12-20T10:47:20.600968Z,reforge-debmirror-contents,0.1.0,0,0,,Preview Debian debmirror Contents index targets for one distribution from known archive paths.
+2026-12-20T10:50:03.210589Z,noy,0.1.0,0,0,https://github.com/shgnaka/noy,"Play real-time white, pink and brown noise from the terminal on Windows, Linux and macOS"
+2026-12-20T10:51:07.580303Z,crustmark,0.1.0,0,0,https://github.com/sebfelix/crustmark,"A Rust library for detecting text watermarks, starting with vLLM's Gumbel-max."
+2026-12-20T10:52:55.653946Z,revenue-cycle-management,0.1.0,0,0,https://github.com/electronic-health-records/electronic-health-records,"Healthcare revenue cycle management: charge capture, eligibility, claim scrubbing, claim status, payment posting, denials, receivables and payment plans, as a pure library"
+2026-12-20T10:53:06.474009Z,wildtext,0.1.0,0,0,https://github.com/misty-forge/rusty-crates,UTF-8 string matching with wildcard patterns
+2026-12-20T10:53:15.942198Z,hypophocus,0.1.0,0,0,https://github.com/fairsoftwaredev/hypophocus,"Hypocotyl phototropism assay: growth (velocity, REGR, fitted growth curves) and bending of every seedling on whole plates photographed over time"
+2026-12-20T10:53:16.453945Z,svgkit,0.1.0,0,0,https://github.com/misty-forge/rusty-crates,SVG composer and parser for Rust
+2026-12-20T10:53:42.084755Z,hypophocus-app,0.1.0,0,0,https://github.com/fairsoftwaredev/hypophocus,"The HypoPhocus app: experiments, photos with every seedling's midline, correcting the cut points, running the analysis"
+2026-12-20T10:55:32.617831Z,gpui-android-cli,0.9.0,0,0,https://github.com/namecallfilter/gpui-android,"`gpui-android new`, which makes a new gpui-android app, and `gpui-android dev`, which builds an app in WASM mode on each change and pushes the build to the device."
+2026-12-20T10:59:32.60391Z,gig-scope-lint,0.1.0,0,0,,"Zero-dependency CLI to audit freelance and agency SOWs, briefs, and contracts for scope creep, unlimited revisions, missing payment milestones, and IP traps"
+2026-12-20T10:59:37.421233Z,reforge-apt-file-pattern,0.1.0,0,0,,Preview the Perl search pattern generated by Debian apt-file 3.3 for a filename regular expression.
+2026-12-20T10:59:42.811231Z,turnforge,0.1.5,0,0,https://github.com/yitom486/turnforge,"TurnForge: durable agent workflows, scoped conversations and tool approvals with pluggable runtimes"
+2026-12-20T11:00:18.242067Z,aoba-proto,0.2.2,0,0,https://github.com/celestia-island/aoba,"Modbus RTU, serial transports, and S7 protocol core for aoba"
+2026-12-20T11:09:47.019101Z,pywhat,6.0.0-alpha.1,0,0,https://github.com/bee-san/pyWhat,"Identify anything: emails, IP addresses, API keys, cryptocurrency wallets, CTF flags and more"
+2026-12-20T11:12:19.772112Z,reforge-debdiff-control,0.1.1,0,0,,Extract the normalized DEBIAN control file listing used by debdiff from Debian dpkg-deb -I output.
+2026-12-20T11:13:22.682916Z,lyra-macros,0.6.0,0,0,https://github.com/hakaioffsec/lyra,"Zero-overhead function attribute macros (#[lyra::vm], #[lyra::obfuscate], #[lyra::no_obfuscate]) for the Lyra LLVM obfuscator"
+2026-12-20T11:16:26.953878Z,chiff,0.0.1,0,0,https://github.com/Huluk/chiff,Instrument and voice synthesis
+2026-12-20T11:16:40.273473Z,chiff-organ,0.0.1,0,0,https://github.com/Huluk/chiff,"Organ stops for chiff, measured on the Piteå School of Music organ"
+2026-12-20T11:16:55.896385Z,web-launch-seo-lint,0.1.0,0,0,,"Zero-dependency Rust CLI and library to audit HTML pages before launch for title pixel width, meta description, Open Graph tags, canonical URL, and robots directives"

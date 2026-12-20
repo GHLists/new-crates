@@ -8,62 +8,53 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 10:19 UTC
+## Latest list — 2026-12-20 11:19 UTC
 
-New crates published between 2026-12-20 09:20 UTC and 2026-12-20 10:19 UTC.
+New crates published between 2026-12-20 10:19 UTC and 2026-12-20 11:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T10-19-18-806091Z.csv)
+[Full CSV](data/new-crates-2026-12-20T11-19-29-367339Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 09:21:13 | [capa-8d-lint](https://crates.io/crates/capa-8d-lint) | 0.1.0 | 0 | Zero-dependency CLI linter for manufacturing 8D CAPA reports (D0-D8 completenes… |
-| 2026-12-20 09:24:08 | [nsh-icons-material-symbols-light](https://crates.io/crates/nsh-icons-material-symbols-light) | 0.1.0 | 0 | Material Symbols Light for NSH: publisher SVG documents and static poses |
-| 2026-12-20 09:25:22 | [reforge-debtags-search](https://crates.io/crates/reforge-debtags-search) | 0.1.0 | 0 | Choose a starting set of Debian package search tags using the python-debian Deb… |
-| 2026-12-20 09:29:17 | [stripe-event-digest](https://crates.io/crates/stripe-event-digest) | 0.1.0 | 0 | Zero-dependency CLI to parse Stripe webhook JSON (invoice.payment_failed, subsc… |
-| 2026-12-20 09:30:56 | [tender-workspace-hack](https://crates.io/crates/tender-workspace-hack) | 0.1.0 | 0 | cargo-hakari workspace-hack of Tender, self-custodial Bitcoin Lightning payment… |
-| 2026-12-20 09:34:09 | [nsh-icons-noto-part1](https://crates.io/crates/nsh-icons-noto-part1) | 0.1.0 | 0 | Noto Emoji for NSH: publisher SVG documents and static poses (part 1/3) |
-| 2026-12-20 09:34:57 | [aws-saa-c03-audit](https://crates.io/crates/aws-saa-c03-audit) | 0.1.0 | 0 | Zero-dependency CLI to audit AWS SAA-C03 practice exam scores across the 4 weig… |
-| 2026-12-20 09:37:49 | [reforge-reportbug-taint](https://crates.io/crates/reforge-reportbug-taint) | 0.1.0 | 0 | Decode a saved Linux kernel taint mask into the ordered flag names used by Debi… |
-| 2026-12-20 09:40:15 | [pr-sec-lint](https://crates.io/crates/pr-sec-lint) | 0.1.0 | 0 | Zero-dependency CLI to audit pull request diffs and source files for hardcoded… |
-| 2026-12-20 09:41:17 | [ecociel-agent-core](https://crates.io/crates/ecociel-agent-core) | 0.3.0 | 0 | Core durable journal, pure state machine, and runner shell for ecociel-agent-ha… |
-| 2026-12-20 09:41:19 | [ecociel-agent-anthropic](https://crates.io/crates/ecociel-agent-anthropic) | 0.3.0 | 0 | Anthropic Messages API provider adapter for ecociel-agent-harness |
-| 2026-12-20 09:41:20 | [ecociel-agent-policies](https://crates.io/crates/ecociel-agent-policies) | 0.3.0 | 0 | Opt-in compaction, recovery, and tool gating policies for ecociel-agent-harness |
-| 2026-12-20 09:41:21 | [ecociel-agent-redact](https://crates.io/crates/ecociel-agent-redact) | 0.3.0 | 0 | Redaction rules, fuzzy dictionary finders, HMAC pseudonymizer, and streaming ri… |
-| 2026-12-20 09:41:24 | [ecociel-agent-eval](https://crates.io/crates/ecociel-agent-eval) | 0.3.0 | 0 | Intent-based journal grading and scenario runner for ecociel-agent-harness |
-| 2026-12-20 09:43:29 | [rusthttp](https://crates.io/crates/rusthttp) | 0.1.1 | 0 | A zero-dependency, synchronous HTTP/1.1 stack and web toolkit for Rust, with a… |
-| 2026-12-20 09:44:08 | [nsh-icons-noto-part2](https://crates.io/crates/nsh-icons-noto-part2) | 0.1.0 | 0 | Noto Emoji for NSH: publisher SVG documents and static poses (part 2/3) |
-| 2026-12-20 09:48:33 | [reforge-autopkgtest-deps](https://crates.io/crates/reforge-autopkgtest-deps) | 0.1.0 | 0 | Expand @builddeps@ and @recommends@ from parsed Debian control fields using aut… |
-| 2026-12-20 09:50:34 | [sso-oidc-lint](https://crates.io/crates/sso-oidc-lint) | 0.1.0 | 0 | Zero-dependency CLI linter for OIDC discovery JSON, SAML 2.0 metadata XML, and… |
-| 2026-12-20 09:54:39 | [ceradoc](https://crates.io/crates/ceradoc) | 0.1.0 | 0 | Ceradoc Rust core: sealed-PARG engine, typed IR, CoreModel transforms and seria… |
-| 2026-12-20 09:54:43 | [systolic-scale](https://crates.io/crates/systolic-scale) | 0.1.0 | 0 | SCALE-style systolic-array DNN accelerator simulator with a cycle-accurate DRAM… |
-| 2026-12-20 09:58:20 | [ifpdf-geometry](https://crates.io/crates/ifpdf-geometry) | 0.5.0 | 0 | The painted geometry of a PDF page without drawing: the outline of one ink, the… |
-| 2026-12-20 09:58:42 | [jsdoc2ts](https://crates.io/crates/jsdoc2ts) | 0.1.0 | 0 | Analyze JSDoc-annotated JavaScript and emit TypeScript with real types (analysi… |
-| 2026-12-20 09:58:46 | [cargo-jsdoc2ts](https://crates.io/crates/cargo-jsdoc2ts) | 0.1.0 | 0 | Cargo subcommand: analyze JSDoc JS, emit TS, build a single-file executable. |
-| 2026-12-20 09:59:08 | [ifpdf-text](https://crates.io/crates/ifpdf-text) | 0.5.0 | 0 | The text of a PDF page as a list: fonts, effective sizes in points, glyph boxes… |
-| 2026-12-20 10:00:32 | [signflow-clause-lint](https://crates.io/crates/signflow-clause-lint) | 0.1.0 | 0 | Zero-dependency offline Rust CLI linter for B2B SaaS contracts, MSAs, and order… |
-| 2026-12-20 10:03:28 | [skillhearth](https://crates.io/crates/skillhearth) | 0.1.0 | 0 | Fast Rust CLI to sync AI agent skills, memory & MCP across Hermes, T3 Code, Cla… |
-| 2026-12-20 10:03:34 | [sage-commons](https://crates.io/crates/sage-commons) | 0.2.3 | 0 | Commons, the agent board: channels, threads, claimed tasks and named identities |
-| 2026-12-20 10:04:35 | [rexty](https://crates.io/crates/rexty) | 0.2.0 | 0 | A pure-Rust regex engine with lookaround and back-references that never hangs:… |
-| 2026-12-20 10:04:48 | [nivun-assets](https://crates.io/crates/nivun-assets) | 0.0.1 | 0 | Built-in icons and optional application asset directories for Nivun and GPUI |
-| 2026-12-20 10:04:49 | [nivun-base](https://crates.io/crates/nivun-base) | 0.0.1 | 0 | Unstyled, accessible interaction primitives for GPUI |
-| 2026-12-20 10:04:51 | [nivun-theme](https://crates.io/crates/nivun-theme) | 0.0.1 | 0 | Colors, typography, control sizes and motion preferences for Nivun and GPUI |
-| 2026-12-20 10:04:53 | [nivun-ui](https://crates.io/crates/nivun-ui) | 0.0.1 | 0 | Nivun desktop components, window integration and keyboard bindings for GPUI |
-| 2026-12-20 10:04:55 | [nivun](https://crates.io/crates/nivun) | 0.0.1 | 0 | Desktop applications with GPUI and Nivun components |
-| 2026-12-20 10:08:49 | [gpui-klinechart-core](https://crates.io/crates/gpui-klinechart-core) | 0.1.0 | 0 | Framework-agnostic K-line engine for gpui-klinechart (zero GPUI dependency) |
-| 2026-12-20 10:08:52 | [gpui-klinechart](https://crates.io/crates/gpui-klinechart) | 0.1.0 | 0 | Standalone cross-platform GPUI K-line chart component library |
-| 2026-12-20 10:08:56 | [gpui-klinechart-indicators](https://crates.io/crates/gpui-klinechart-indicators) | 0.1.0 | 0 | Pure incremental technical indicators and optional GPUI chart overlay controlle… |
-| 2026-12-20 10:08:58 | [gpui-klinechart-overlays](https://crates.io/crates/gpui-klinechart-overlays) | 0.1.0 | 0 | Official Primitive overlays for gpui-klinechart (background bands, watermark, l… |
-| 2026-12-20 10:09:18 | [product-os-port-knock](https://crates.io/crates/product-os-port-knock) | 0.0.1 | 0 | Credential-based temporary access control for TCP and UDP services |
-| 2026-12-20 10:09:19 | [product-os-patchwork](https://crates.io/crates/product-os-patchwork) | 0.1.0 | 0 | Native local version control for parallel, agent-driven work |
-| 2026-12-20 10:09:55 | [product-os-jobs](https://crates.io/crates/product-os-jobs) | 0.0.1 | 0 | Reusable scheduling and durable job orchestration primitives for Product OS |
-| 2026-12-20 10:10:02 | [product-os-vcs-client](https://crates.io/crates/product-os-vcs-client) | 0.1.0 | 0 | Directory-routed Git and Patchwork client |
-| 2026-12-20 10:10:13 | [funding-yml-lint](https://crates.io/crates/funding-yml-lint) | 0.1.0 | 0 | Zero-dependency CLI to validate, lint, and generate .github/FUNDING.yml across… |
-| 2026-12-20 10:10:45 | [product-os-patchwork-mcp](https://crates.io/crates/product-os-patchwork-mcp) | 0.1.0 | 0 | MCP server for Patchwork Worklooms |
-| 2026-12-20 10:11:22 | [quelldap](https://crates.io/crates/quelldap) | 0.1.0 | 0 | QuellDAP for Rust apps: a server-rendered navbar, sign-in, and client calls for… |
-| 2026-12-20 10:11:57 | [laravel-rust-mmdb-core](https://crates.io/crates/laravel-rust-mmdb-core) | 0.1.0 | 0 | Independent Rust implementation of the behaviour of maxmind-db/reader: framewor… |
-| 2026-12-20 10:12:01 | [laravel-rust-mmdb](https://crates.io/crates/laravel-rust-mmdb) | 0.1.0 | 0 | Independent Rust implementation of the behaviour of maxmind-db/reader: MaxMind… |
-| 2026-12-20 10:12:06 | [reforge-popcon-vote](https://crates.io/crates/reforge-popcon-vote) | 0.1.0 | 0 | Select a file and classify a Debian popularity-contest vote from supplied acces… |
-| 2026-12-20 10:17:08 | [laravel-leaderboard](https://crates.io/crates/laravel-leaderboard) | 0.1.0 | 0 | Leaderboards for Laravel Rust: boards defined in code, scores kept best, latest… |
+| 2026-12-20 10:21:15 | [odoo-maint-lint](https://crates.io/crates/odoo-maint-lint) | 0.1.0 | 0 | Fast zero-dependency CLI linter and SLA triage auditor for Odoo maintenance.req… |
+| 2026-12-20 10:21:25 | [veer-common](https://crates.io/crates/veer-common) | 0.2.1 | 0 | Shared wire protocol, configuration, and Linux netns primitives for Veer. |
+| 2026-12-20 10:21:26 | [veer-ebpf](https://crates.io/crates/veer-ebpf) | 0.2.1 | 0 | eBPF loader and control helpers for Veer directional traffic engineering. |
+| 2026-12-20 10:21:28 | [veer-cspf](https://crates.io/crates/veer-cspf) | 0.2.1 | 0 | Directional CSPF, Flex-Algo, clock gauge, and asymmetric TI-LFA solver for Veer. |
+| 2026-12-20 10:21:30 | [veer-dataplane](https://crates.io/crates/veer-dataplane) | 0.2.1 | 0 | Zero-dependency Linux Netlink dataplane for SRv6, SR-MPLS, and kernel WireGuard… |
+| 2026-12-20 10:21:31 | [veer-probe](https://crates.io/crates/veer-probe) | 0.2.1 | 0 | UDP directional latency, loss, and PMTU probing engine for Veer. |
+| 2026-12-20 10:23:00 | [laravel-game-server-client](https://crates.io/crates/laravel-game-server-client) | 0.1.0 | 0 | The match server's side of laravel-game-server: register with a fleet key, send… |
+| 2026-12-20 10:23:29 | [laravel-game-server](https://crates.io/crates/laravel-game-server) | 0.1.0 | 0 | Dedicated match servers for Laravel Rust: fleets defined in code, servers that… |
+| 2026-12-20 10:29:15 | [http-content-disposition](https://crates.io/crates/http-content-disposition) | 0.2.0 | 0 | Parse and build HTTP Content-Disposition headers (RFC 6266, RFC 8187), with saf… |
+| 2026-12-20 10:30:09 | [phish-email-lint](https://crates.io/crates/phish-email-lint) | 0.1.0 | 0 | Zero-dependency offline CLI to audit raw emails (.eml) and headers for phishing… |
+| 2026-12-20 10:30:25 | [active-rpc-key-acl](https://crates.io/crates/active-rpc-key-acl) | 0.1.0 | 0 | One OS primitive for Active RPC: the Windows DACL check and owner-only rewrite… |
+| 2026-12-20 10:33:42 | [git-provenance](https://crates.io/crates/git-provenance) | 0.0.0 | 0 | Placeholder to reserve the name; see the repository for the real crate |
+| 2026-12-20 10:35:56 | [reforge-debtree-deps](https://crates.io/crates/reforge-debtree-deps) | 0.1.0 | 0 | Group Debian binary package dependencies as debtree does before drawing a depen… |
+| 2026-12-20 10:36:02 | [nsh-m3](https://crates.io/crates/nsh-m3) | 0.1.0 | 0 | Material 3 Expressive (M3E) components and design system for Native Shell (NSH) |
+| 2026-12-20 10:38:01 | [artx](https://crates.io/crates/artx) | 0.1.0 | 0 | Zero-JavaScript, security-first UI components for Rust that render HTML and tra… |
+| 2026-12-20 10:38:23 | [plotato](https://crates.io/crates/plotato) | 0.0.1 | 0 | Serious plots. Silly name. Runs on a potato. |
+| 2026-12-20 10:40:24 | [aws-cost-lint](https://crates.io/crates/aws-cost-lint) | 0.1.0 | 0 | Zero-dependency CLI to audit AWS Terraform (.tf) and CloudFormation templates f… |
+| 2026-12-20 10:40:46 | [acp-client](https://crates.io/crates/acp-client) | 0.1.0 | 0 | Rust client for agent connections and session control |
+| 2026-12-20 10:43:16 | [themd](https://crates.io/crates/themd) | 0.1.0 | 0 | Markdown viewer for the terminal with big BBS-style headings and shareable them… |
+| 2026-12-20 10:45:40 | [shmlock](https://crates.io/crates/shmlock) | 0.2.0 | 0 | Double-buffered POSIX shared memory with exclusive and writer-fair reader-write… |
+| 2026-12-20 10:47:20 | [reforge-debmirror-contents](https://crates.io/crates/reforge-debmirror-contents) | 0.1.0 | 0 | Preview Debian debmirror Contents index targets for one distribution from known… |
+| 2026-12-20 10:50:03 | [noy](https://crates.io/crates/noy) | 0.1.0 | 0 | Play real-time white, pink and brown noise from the terminal on Windows, Linux… |
+| 2026-12-20 10:51:07 | [crustmark](https://crates.io/crates/crustmark) | 0.1.0 | 0 | A Rust library for detecting text watermarks, starting with vLLM's Gumbel-max. |
+| 2026-12-20 10:52:55 | [revenue-cycle-management](https://crates.io/crates/revenue-cycle-management) | 0.1.0 | 0 | Healthcare revenue cycle management: charge capture, eligibility, claim scrubbi… |
+| 2026-12-20 10:53:06 | [wildtext](https://crates.io/crates/wildtext) | 0.1.0 | 0 | UTF-8 string matching with wildcard patterns |
+| 2026-12-20 10:53:15 | [hypophocus](https://crates.io/crates/hypophocus) | 0.1.0 | 0 | Hypocotyl phototropism assay: growth (velocity, REGR, fitted growth curves) and… |
+| 2026-12-20 10:53:16 | [svgkit](https://crates.io/crates/svgkit) | 0.1.0 | 0 | SVG composer and parser for Rust |
+| 2026-12-20 10:53:42 | [hypophocus-app](https://crates.io/crates/hypophocus-app) | 0.1.0 | 0 | The HypoPhocus app: experiments, photos with every seedling's midline, correcti… |
+| 2026-12-20 10:55:32 | [gpui-android-cli](https://crates.io/crates/gpui-android-cli) | 0.9.0 | 0 | `gpui-android new`, which makes a new gpui-android app, and `gpui-android dev`,… |
+| 2026-12-20 10:59:32 | [gig-scope-lint](https://crates.io/crates/gig-scope-lint) | 0.1.0 | 0 | Zero-dependency CLI to audit freelance and agency SOWs, briefs, and contracts f… |
+| 2026-12-20 10:59:37 | [reforge-apt-file-pattern](https://crates.io/crates/reforge-apt-file-pattern) | 0.1.0 | 0 | Preview the Perl search pattern generated by Debian apt-file 3.3 for a filename… |
+| 2026-12-20 10:59:42 | [turnforge](https://crates.io/crates/turnforge) | 0.1.5 | 0 | TurnForge: durable agent workflows, scoped conversations and tool approvals wit… |
+| 2026-12-20 11:00:18 | [aoba-proto](https://crates.io/crates/aoba-proto) | 0.2.2 | 0 | Modbus RTU, serial transports, and S7 protocol core for aoba |
+| 2026-12-20 11:09:47 | [pywhat](https://crates.io/crates/pywhat) | 6.0.0-alpha.1 | 0 | Identify anything: emails, IP addresses, API keys, cryptocurrency wallets, CTF… |
+| 2026-12-20 11:12:19 | [reforge-debdiff-control](https://crates.io/crates/reforge-debdiff-control) | 0.1.1 | 0 | Extract the normalized DEBIAN control file listing used by debdiff from Debian… |
+| 2026-12-20 11:13:22 | [lyra-macros](https://crates.io/crates/lyra-macros) | 0.6.0 | 0 | Zero-overhead function attribute macros (#[lyra::vm], #[lyra::obfuscate], #[lyr… |
+| 2026-12-20 11:16:26 | [chiff](https://crates.io/crates/chiff) | 0.0.1 | 0 | Instrument and voice synthesis |
+| 2026-12-20 11:16:40 | [chiff-organ](https://crates.io/crates/chiff-organ) | 0.0.1 | 0 | Organ stops for chiff, measured on the Piteå School of Music organ |
+| 2026-12-20 11:16:55 | [web-launch-seo-lint](https://crates.io/crates/web-launch-seo-lint) | 0.1.0 | 0 | Zero-dependency Rust CLI and library to audit HTML pages before launch for titl… |
 
 ## Data source
 
