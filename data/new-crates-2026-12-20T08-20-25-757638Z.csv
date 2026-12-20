@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T07:21:28.809406Z,konomanoasa-tree-sitter-gomod,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-gomod,Tree-sitter grammar for gomod.
+2026-12-20T07:22:22.524043Z,konomanoasa-tree-sitter-gowork,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-gowork,Tree-sitter grammar for gowork.
+2026-12-20T07:22:44.147671Z,konomanoasa-tree-sitter-gosum,0.2.0,0,0,https://github.com/konomanoasa/tree-sitter-gosum,Tree-sitter grammar for gosum.
+2026-12-20T07:23:06.70907Z,reforge-usrmerge,0.1.0,0,0,,Generate merged and unmerged Debian path spellings for dpkg-query searches using checkrestart rules.
+2026-12-20T07:24:08.212043Z,nsh-icons-fluent-emoji,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses
+2026-12-20T07:26:31.739138Z,kasway-sdk,0.1.0,0,0,https://github.com/furatamasensei/kasway,Official Rust SDK for the Kasway API
+2026-12-20T07:30:59.68046Z,stdkit-hangul,0.1.5,0,0,https://github.com/AidanKR/rust-std-kit,"Korean Hangul utilities equal to es-hangul: disassemble, assemble, choseong search, josa, numbers in Korean words. std only."
+2026-12-20T07:32:00.297457Z,par1-derive,0.2.0,0,0,https://github.com/yshcz/par1,Procedural derive macros for par1-row Parquet traits
+2026-12-20T07:32:02.899725Z,par1-io,0.2.0,0,0,https://github.com/yshcz/par1,Runtime-agnostic synchronous and asynchronous storage I/O traits for par1
+2026-12-20T07:32:16.466207Z,par1-row,0.2.0,0,0,https://github.com/yshcz/par1,"Row-oriented struct mapping, column codecs, and typed predicates for par1"
+2026-12-20T07:32:19.563376Z,par1-object-store,0.2.0,0,0,https://github.com/yshcz/par1,object_store adapters for par1 async Parquet readers and writers
+2026-12-20T07:34:09.174706Z,nsh-icons-fxemoji-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Firefox OS Emoji for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T07:34:40.550517Z,egui-font-dialog,0.1.1,0,0,https://github.com/giingerr01/egui-font-dialog,A cross-platform font picker dialog for egui
+2026-12-20T07:34:49.496832Z,display-join,1.0.0,0,0,https://github.com/ozars/display-join,Display helper that renders iterables as a joined string
+2026-12-20T07:35:41.005282Z,reforge-apt-offline,0.1.0,0,0,,"Parse a Debian apt-offline download entry into URL, local filename, decimal size and optional checksum."
+2026-12-20T07:36:44.571149Z,rusty_ant,18.0.0+41a64890,0,0,https://github.com/theMackabu/ant,Embed the Ant JavaScript runtime
+2026-12-20T07:37:37.851026Z,lilyco-update,0.3.1,0,0,https://github.com/Lyco-team/lilyco,"no_std-first signed, host-whitelisted self-update primitives for Lilyco apps: manifest, providers, verification and staging"
+2026-12-20T07:44:08.454763Z,nsh-icons-fxemoji-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Firefox OS Emoji for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T07:46:03.674689Z,onebot,0.0.0,0,0,,Temporary placeholder for the onebot crate. No public API yet.
+2026-12-20T07:47:44.543506Z,reforge-debianbts-priority,0.1.0,0,0,,Rank Debian Bug Tracking System reports by status and severity using python-debianbts 4.1.1 ordering.
+2026-12-20T07:54:07.739133Z,nsh-icons-fxemoji,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Firefox OS Emoji for NSH: publisher SVG documents and static poses
+2026-12-20T07:54:41.759847Z,upwell-live,0.1.0,0,0,https://github.com/upwell-rs/upwell-utils,A lock-free hot-reload cell: a read handle and a publisher that never moves the generation backwards.
+2026-12-20T07:55:10.374562Z,upwell-format,0.1.0,0,0,https://github.com/upwell-rs/upwell-utils,"A format core: identify a data format by id, extension or media type, and encode and decode through one pair of traits."
+2026-12-20T07:56:00.469251Z,facetuber,0.1.0,0,0,,"Face points, gestures, head angles and hands from a camera picture"
+2026-12-20T07:56:46.826352Z,git-e2ee,0.3.0,0,0,https://github.com/combinatrix-ai/git-e2ee,End-to-end encrypted Git remote helper for untrusted storage
+2026-12-20T07:57:11.871786Z,upwell-secret,0.1.0,0,0,https://github.com/upwell-rs/upwell-utils,"A secret value: redacted Debug, explicit access, optional zeroize and serde."
+2026-12-20T07:59:18.644724Z,reforge-dput-lintian,0.1.0,0,0,,Parse saved Debian Lintian diagnostics into borrowed records using the dput-ng 1.43 text rules.
+2026-12-20T08:03:47.515702Z,gpui_remote,0.1.0,0,0,https://github.com/cebor/gpui_remote,"Headless remote control for GPUI applications: offscreen rendering, input injection, accessibility-tree inventory and screenshots over a local socket"
+2026-12-20T08:04:08.920221Z,nsh-icons-iconmind-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconMind for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T08:06:28.429715Z,laravel-rust-cron-translator-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-cron-translator,"Rust port of lorisleiva/cron-translator: framework-free cron expression translator into human-readable sentences across 20 locales. Community package, not affiliated with Laravel."
+2026-12-20T08:06:32.330199Z,laravel-rust-cron-translator,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-cron-translator,"Rust port of lorisleiva/cron-translator: translate cron expressions into human-readable sentences across 20 locales. Community package, not affiliated with Laravel."
+2026-12-20T08:06:34.916074Z,spf-lookup-lint,0.1.0,0,0,,RFC 7208 SPF 10-DNS-lookup PermError counter and DMARC alignment checker CLI
+2026-12-20T08:06:37.202676Z,aws-saa-score,0.1.0,0,0,,"AWS SAA-C03 scaled score estimator (100-1000, pass 720) and 4-domain weak-spot analyzer CLI"
+2026-12-20T08:11:53.073424Z,reforge-debian-support-windows,0.1.0,0,0,,"Check Debian standard, LTS and ELTS date windows for a supplied distro-info release record."
+2026-12-20T08:13:04.57631Z,sage-durable,0.2.2,0,0,https://github.com/nelsondsouza-dev/commons-board,"Durable state for projects, managers and tasks"
+2026-12-20T08:13:48.922877Z,revivify,0.1.0,0,0,,Bring back tmux and Chrome after a reboot
+2026-12-20T08:14:08.37848Z,nsh-icons-iconmind-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,IconMind for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T08:15:28.585952Z,vault-wikilink-lint,0.1.0,0,0,,"Fast offline CLI linter for Obsidian and Markdown vaults: detects broken [[wikilinks]], duplicate note titles, and orphan notes."
+2026-12-20T08:18:37.856259Z,sage-badge,0.2.1,0,0,https://github.com/nelsondsouza-dev/sage-badge,"The badge office: identity, doors, and client-bound sessions"
+2026-12-20T08:20:07.278115Z,sage-trail,0.2.3,0,0,https://github.com/nelsondsouza-dev/sage-trail,"Trail local history archive, query, diff, assert, and backup CLI across traces, sessions, gates, workers, ledger, and wakes"
