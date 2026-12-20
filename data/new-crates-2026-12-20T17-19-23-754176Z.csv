@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T16:21:13.421095Z,redox-pkg-cli,0.3.4,0,0,,redox package manager cli
+2026-12-20T16:21:35.541925Z,mvmeter-core,0.1.1,0,0,https://github.com/AlfonsoCampodonico/microvm-metering,"Usage-interval data model, rate cards and cost derivation for microVM sandboxes"
+2026-12-20T16:21:50.02631Z,mvmeter-store,0.1.1,0,0,https://github.com/AlfonsoCampodonico/microvm-metering,Interval ledgers for microVM usage: JSON lines and SQLite
+2026-12-20T16:22:00.44408Z,mvmeter-export,0.1.1,0,0,https://github.com/AlfonsoCampodonico/microvm-metering,"Prometheus, OpenTelemetry and CloudEvents export of priced microVM usage intervals"
+2026-12-20T16:22:12.036809Z,mvmeter-fleet,0.1.1,0,0,https://github.com/AlfonsoCampodonico/microvm-metering,"Fleet aggregator for microvm-metering: pull node ledgers, allocate shared cost, reconcile against the cloud bill"
+2026-12-20T16:22:51.82712Z,ruxiq-eval,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Evaluate Ruxiq agents with repeatable cases, checks and reports."
+2026-12-20T16:22:53.721261Z,ruxiq-graph,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Stateful agent graphs for Ruxiq: typed state with reducers, cycles, checkpoints, interrupts, time travel and streaming."
+2026-12-20T16:22:54.531594Z,ruxiq-multi,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Multi-agent patterns for Ruxiq: handoff, delegation, routing and shared state."
+2026-12-20T16:23:26.299537Z,mvmeter-agent,0.1.1,0,0,https://github.com/AlfonsoCampodonico/microvm-metering,Per-host collector that turns microVM lifecycle events into exact usage intervals
+2026-12-20T16:23:35.888442Z,yam-parser,0.1.0,0,0,https://github.com/Ygg01/yam-rs,Pure Rust YAML parser based on saphyr.rs
+2026-12-20T16:24:00.627383Z,minbox,0.1.0,0,0,https://github.com/Kajiih/minbox,"Deterministic-first Gmail filter compiler, stateful curator, and taxonomy auditor"
+2026-12-20T16:24:48.461103Z,data-expect,0.1.0,0,0,https://github.com/giusdp45/data-expect,Run Great Expectations 1.x suites in Rust without Python. Validate tabular data with 24 expectation types.
+2026-12-20T16:26:25.772199Z,gba-text,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,"GBA text charmap (.tbl) engine, string pointer-table scanner, safe write-back, and bitmap font sheet rip/replace"
+2026-12-20T16:26:51.769418Z,mahbot-peers,0.1.0,0,0,https://github.com/edezhic/mahbot-peers,"Peer layer between mahbot instances: identity, QUIC transport over raw public keys, direct connections with a beacon-carried fallback, rights, peer messages, at-most-once actions, and whole-file tran…"
+2026-12-20T16:27:16.341553Z,bevy-wxminigame,0.1.0,0,0,https://github.com/pigfall/bevy-wxminigame,Bevy runtime glue for WeChat mini game exports
+2026-12-20T16:28:35.277537Z,stellar-colibri,1.0.0,0,0,https://github.com/fazzatti/colibri-rust,"Stellar and Soroban clients, transactions, authorization, assets and streams"
+2026-12-20T16:28:37.191381Z,stellar-colibri-bindgen,1.0.0,0,0,https://github.com/fazzatti/colibri-rust,Generate typed off-chain Rust clients for Stellar contracts
+2026-12-20T16:28:37.505093Z,stellar-colibri-testkit,1.0.0,0,0,https://github.com/fazzatti/colibri-rust,Stellar Quickstart lifecycle and test evidence for Rust
+2026-12-20T16:28:38.364724Z,stellar-colibri-verify,1.0.0,0,0,https://github.com/fazzatti/colibri-rust,Verify reproducible Stellar contract builds and compare Wasm artifacts
+2026-12-20T16:30:20.864275Z,spc700-dsp,0.1.0,0,0,https://github.com/harrowm/snes-rs,"A Super Nintendo sound system in Rust: the Sony SPC700 CPU and the S-DSP, no_std, no dependencies"
+2026-12-20T16:30:24.080943Z,superfx-gsu,0.1.0,0,0,https://github.com/harrowm/snes-rs,"The Super FX (GSU) graphics processor of the Super Nintendo in Rust: no_std, no dependencies"
+2026-12-20T16:30:27.787848Z,sa1-chip,0.1.0,0,0,https://github.com/harrowm/snes-rs,"The SA-1 coprocessor of the Super Nintendo in Rust: a second 65C816 (m65c816) with its own memory map, DMA, timer and maths"
+2026-12-20T16:30:50.773001Z,snes-rs,0.1.0,0,0,https://github.com/harrowm/snes-rs,"A cycle-accurate Super Nintendo emulator in Rust, built on the m65c816 CPU crate"
+2026-12-20T16:32:52.574635Z,cereal-ue-serde,2.0.0,0,0,https://github.com/usagi/cereal-UE,Rust serde JSON & cereal PortableBinary wire-compatible types and codecs for Unreal Engine 4/5 (cereal-UE)
+2026-12-20T16:33:15.069043Z,mvmeter,0.1.1,0,0,https://github.com/AlfonsoCampodonico/microvm-metering,Command-line interface for microVM sandbox cost and idle time
+2026-12-20T16:37:05.866347Z,gbakit,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,Clean-room Game Boy Advance format toolkit built on Formatkit
+2026-12-20T16:37:42.617804Z,laravel-matchmaking,0.1.0,0,0,https://github.com/riseno/laravel-matchmaking,"Matchmaking for Laravel Rust: queues defined in code, players and parties matched by skill rating and region with rules that widen as they wait, one open ticket per player, a matcher that never puts…"
+2026-12-20T16:38:53.593974Z,bitpal-client,1.0.0,0,0,https://github.com/bitpalprogateway-lab/bitpal-sdk,Server-side merchant SDK for the BitPal payment API
+2026-12-20T16:40:02.799785Z,purowser-protocol,0.1.0,0,0,https://github.com/purowser/purowser,"The types of Purowser's control protocol (JSON-RPC 2.0), for its Rust client"
+2026-12-20T16:40:39.775521Z,ruxiq-obs,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Metrics, traces and OTLP export for Ruxiq agents."
+2026-12-20T16:40:41.35543Z,ruxiq-plan,0.1.0,0,0,https://github.com/Octophyn/ruxiq,Planning and plan execution for Ruxiq agents.
+2026-12-20T16:42:04.30048Z,serde-logfmt,0.1.1,0,0,https://github.com/misty-forge/rusty-crates,Deserialize logfmt records with Serde
+2026-12-20T16:47:41.987107Z,gbakit-cli,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,Command-line interface for gbakit
+2026-12-20T16:47:58.066505Z,rhd,0.1.1,0,0,,A simpler hexdump tool written in Rust.
+2026-12-20T16:50:42.904691Z,crab-worker,0.1.0-beta.4,0,0,https://github.com/ahmed-bhs/crab-worker,"A Rust worker for Symfony Messenger and Laravel queues: run handlers for messages sent to PostgreSQL, MySQL, RabbitMQ or Redis"
+2026-12-20T16:51:00.167167Z,cakwe-disk,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Builds bootable root filesystems in qcow2 format from OCI layers in pure Rust, plus job overlays, cache disks, directory snapshots, and volume export"
+2026-12-20T16:51:11.049628Z,cakwe-vm,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Boots libkrun VMs in a supervised worker and runs guest commands through a vsock-to-AF_UNIX-socket control channel, with consoles, guest networking, and pause/resume"
+2026-12-20T16:51:24.332879Z,cakwe-core,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Turns OCI images into booted libkrun VMs and manages jobs, images, base-disk caches, volumes, directory snapshots, VM sessions, admission, and monitoring"
+2026-12-20T16:51:48.146087Z,ruxiq-plugin,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Plugins for Ruxiq, including sandboxed process plugins."
+2026-12-20T16:54:32.883258Z,ifcnext-convert,0.6.0,0,0,https://github.com/chuongmep/ifc-next,"Convert IFC models to data and 3D formats in pure Rust: CSV, JSON, Excel, SQLite, Parquet, DuckDB, Primavera P6 XER, OBJ, STL, glTF/GLB and USD"
+2026-12-20T16:54:43.478117Z,ifcnext-validate,0.6.0,0,0,https://github.com/chuongmep/ifc-next,"Rule-based data validation for IFC models: formulas with regex, relations, aggregates and units, checked in parallel"
+2026-12-20T16:55:41.189994Z,synckit-money,0.1.0,0,0,https://makenot.work/git/max/synckit,"The money vocabulary SyncKit's client and server share: an amount in minor units, the currency it is in, the rounding rules, and the subscription quote and checkout wire shapes."
+2026-12-20T16:55:46.770412Z,synckit-crypto,0.1.0,0,0,https://makenot.work/git/max/synckit,SyncKit's public-key primitives: a hybrid ML-DSA-65 + Ed25519 signature and an HPKE seal over X-Wing.
+2026-12-20T16:59:08.741756Z,gbakit-wasm,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,"WebAssembly bindings for Gbakit Game Boy Advance ROM, asset, save, patch, and schema operations"
+2026-12-20T17:01:55.800354Z,eth-codeclash,0.0.1,0,0,,Types and the turn loop for bots of the ETH CodeClash games.
+2026-12-20T17:03:03.1118Z,weft-adapters,2.0.0,0,0,https://github.com/tzervas/peft-rs,"LoRA, DoRA and other PEFT adapter layers for candle, saving adapters in the Hugging Face PEFT format (formerly peft-rs)"
+2026-12-20T17:07:32.583516Z,day-piece-map-gpu,0.0.1,0,0,https://github.com/daybrite/day-piece-map,"Part of Day, which builds native apps from one Rust codebase. This placeholder holds the name until the first release."
+2026-12-20T17:11:11.415874Z,purl-ecma427,0.1.0,0,0,https://github.com/Rootweave/purl-ecma427-rs,"Package URL (PURL) parsing, building and validation conforming to ECMA-427 and the registered PURL type definitions"
+2026-12-20T17:11:28.30317Z,ruxiq-rag,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Retrieval augmented generation: loading, chunking, indexing, hybrid search, ranking and citations."
+2026-12-20T17:11:30.0812Z,ruxiq-sec,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Guardrails for Ruxiq agents: injection and PII detection, content and tool policies, rate limits."
+2026-12-20T17:15:05.844808Z,irondm,0.1.0,0,0,,Decode and validate endpoint configuration profile batches for IronDM
+2026-12-20T17:16:33.031076Z,elsewhen,0.0.0,0,0,,Placeholder for the Elsewhen framework. Not yet released.
+2026-12-20T17:16:35.152994Z,plec,0.1.0,0,0,https://codeberg.org/nagaa/plec-rs,A library for working with pleccative numbers

@@ -8,62 +8,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:20 UTC
+## Latest list — 2026-12-20 17:19 UTC
 
-New crates published between 2026-12-20 15:20 UTC and 2026-12-20 16:20 UTC.
+New crates published between 2026-12-20 16:20 UTC and 2026-12-20 17:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T16-20-53-892908Z.csv)
+[Full CSV](data/new-crates-2026-12-20T17-19-23-754176Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 15:24:03 | [doxa-role](https://crates.io/crates/doxa-role) | 1.0.0 | 0 | Build-script helper that marks a crate as the client or server half of a doxa a… |
-| 2026-12-20 15:24:43 | [tinys3](https://crates.io/crates/tinys3) | 0.1.1 | 0 | Lightweight self-hosted S3-compatible object storage server in one small binary… |
-| 2026-12-20 15:25:01 | [game-network](https://crates.io/crates/game-network) | 0.1.0 | 0 | Optional read-only NFS and SMB game resources, without OS mounts |
-| 2026-12-20 15:25:55 | [label-audit](https://crates.io/crates/label-audit) | 0.2.1 | 0 | A dependency-free Rust library that uses classifier predictions to find likely… |
-| 2026-12-20 15:26:47 | [linearjeph-lof](https://crates.io/crates/linearjeph-lof) | 1.1.0 | 0 | LOF (Layers of Fintech) SDK: identifier tokens, integer-kobo money, NUBAN, PIN… |
-| 2026-12-20 15:28:24 | [kelvac-transport-rs-hyper](https://crates.io/crates/kelvac-transport-rs-hyper) | 0.1.0 | 0 | Hyper HTTP transport compiler plugin for Kelva. |
-| 2026-12-20 15:32:38 | [relate-common](https://crates.io/crates/relate-common) | 0.1.0 | 0 | Shared errors, types, TLS setup and connection traits for the relate database d… |
-| 2026-12-20 15:32:49 | [relate-oracle](https://crates.io/crates/relate-oracle) | 0.1.0 | 0 | Async Oracle Database driver written in Rust, no Oracle client libraries needed |
-| 2026-12-20 15:32:55 | [relate-postgres](https://crates.io/crates/relate-postgres) | 0.1.0 | 0 | Async PostgreSQL driver in pure Rust: exact types, recoverable errors, real can… |
-| 2026-12-20 15:33:05 | [relate-pool](https://crates.io/crates/relate-pool) | 0.1.0 | 0 | Connection pool for the relate database drivers that follows each connection's… |
-| 2026-12-20 15:33:12 | [relate-rs](https://crates.io/crates/relate-rs) | 0.1.0 | 0 | Async Rust drivers for PostgreSQL and Oracle without native client libraries |
-| 2026-12-20 15:37:19 | [estran](https://crates.io/crates/estran) | 0.0.0 | 0 | A validity-domain checker for Rust. Name reserved: development is in progress a… |
-| 2026-12-20 15:37:29 | [cargo-estran](https://crates.io/crates/cargo-estran) | 0.0.0 | 0 | The cargo estran subcommand. Name reserved: development is in progress and the… |
-| 2026-12-20 15:37:30 | [ruxiq-macros](https://crates.io/crates/ruxiq-macros) | 0.1.0 | 0 | Procedural macros for Ruxiq: `#[tool]`, `#[derive(ToolArgs)]` and `#[derive(Gra… |
-| 2026-12-20 15:37:32 | [ruxiq-models](https://crates.io/crates/ruxiq-models) | 0.1.0 | 0 | Chat and embedding model providers (OpenAI, Anthropic, Gemini, Ollama) with tem… |
-| 2026-12-20 15:37:36 | [ruxiq-tools](https://crates.io/crates/ruxiq-tools) | 0.1.0 | 0 | Typed tools for agents: schema validation, permissions, approvals and sandboxed… |
-| 2026-12-20 15:37:39 | [ruxiq-mcp](https://crates.io/crates/ruxiq-mcp) | 0.1.0 | 0 | Model Context Protocol client and server for Ruxiq tools. |
-| 2026-12-20 15:37:41 | [ruxiq-memory](https://crates.io/crates/ruxiq-memory) | 0.1.0 | 0 | Short and long term memory for Ruxiq agents, with tenant isolation. |
-| 2026-12-20 15:38:38 | [kelvac-cli](https://crates.io/crates/kelvac-cli) | 0.1.0 | 0 | Kelva compiler CLI, dev server, and project scaffolder |
-| 2026-12-20 15:38:43 | [strow](https://crates.io/crates/strow) | 0.1.0 | 0 | Strow is a symlink manger inspired by GNU Stow |
-| 2026-12-20 15:39:26 | [ros-madair-resolve](https://crates.io/crates/ros-madair-resolve) | 0.1.0-alpha.35 | 0 | Pure term resolution for Rós Madair: lexical + hierarchy matching of a guessed… |
-| 2026-12-20 15:40:21 | [ros-madair-embed](https://crates.io/crates/ros-madair-embed) | 0.1.0-alpha.35 | 0 | The embedding supplier for Rós Madair term vectors: run a sentence-embedding mo… |
-| 2026-12-20 15:40:54 | [legal-forms](https://crates.io/crates/legal-forms) | 0.1.0 | 0 | ISO 20275 (GLEIF Entity Legal Form) lookup, fuzzy resolution, and country guess… |
-| 2026-12-20 15:50:50 | [taskbar-widgets](https://crates.io/crates/taskbar-widgets) | 1.0.0 | 0 | Lets independent Windows 11 taskbar widgets share the taskbar without overlappi… |
-| 2026-12-20 15:51:05 | [botd-loop](https://crates.io/crates/botd-loop) | 0.3.0 | 0 | botd-loop, botd's agent loop as a library: a conversation, a model provider and… |
-| 2026-12-20 15:51:05 | [botd-loop-tools](https://crates.io/crates/botd-loop-tools) | 0.3.0 | 0 | Workspace tools for botd-loop: read, grep, find, ls, edit, write and fetch, wit… |
-| 2026-12-20 15:51:47 | [entityid](https://crates.io/crates/entityid) | 1.1.0 | 0 | A pragmatic, friendly and efficient unique identifier: prefixed, k-sortable, 63… |
-| 2026-12-20 15:53:42 | [ruxiq-agent](https://crates.io/crates/ruxiq-agent) | 0.1.0 | 0 | The Ruxiq agent runtime: a tool-calling loop over serializable run state, with… |
-| 2026-12-20 15:55:41 | [relora-core](https://crates.io/crates/relora-core) | 0.0.1 | 0 | Core model metadata, query builder, and error types for Relora. |
-| 2026-12-20 15:55:44 | [relora-macros](https://crates.io/crates/relora-macros) | 0.0.1 | 0 | Procedural macros for Relora (Model derive). |
-| 2026-12-20 15:55:47 | [relora-postgres](https://crates.io/crates/relora-postgres) | 0.0.1 | 0 | Postgres driver for Relora, built on sqlx. |
-| 2026-12-20 15:55:50 | [relora-migrate](https://crates.io/crates/relora-migrate) | 0.0.1 | 0 | SQL migration runner for Relora. |
-| 2026-12-20 15:55:53 | [relora-cli](https://crates.io/crates/relora-cli) | 0.0.1 | 0 | Command-line interface for Relora migrations. |
-| 2026-12-20 15:58:59 | [ecociel-agent-openai](https://crates.io/crates/ecociel-agent-openai) | 0.5.0 | 0 | OpenAI-compatible chat completions provider with streaming for ecociel-agent-ha… |
-| 2026-12-20 16:05:26 | [floating-rs](https://crates.io/crates/floating-rs) | 0.1.0 | 0 | Pure no_std + alloc Floating UI positioning engine in Rust |
-| 2026-12-20 16:06:21 | [relora-test](https://crates.io/crates/relora-test) | 0.0.1 | 0 | Test support for Relora: test database, rollback isolation, factories. |
-| 2026-12-20 16:06:40 | [gbakit-save](https://crates.io/crates/gbakit-save) | 0.3.1 | 0 | Declarative Game Boy Advance save-format engine |
-| 2026-12-20 16:07:16 | [gba-rom](https://crates.io/crates/gba-rom) | 0.3.1 | 0 | Checked GBA cartridge headers, bus addressing, and SDK save-type tags |
-| 2026-12-20 16:07:21 | [gba-saves](https://crates.io/crates/gba-saves) | 0.3.1 | 0 | Clean-room registry of verified Game Boy Advance save-format definitions |
-| 2026-12-20 16:07:55 | [gba-gfx](https://crates.io/crates/gba-gfx) | 0.3.1 | 0 | GBA BGR555 palettes, 8x8 4bpp/8bpp linear tiles, and SCR tilemap entries |
-| 2026-12-20 16:08:00 | [gba-sound](https://crates.io/crates/gba-sound) | 0.3.1 | 0 | GBA DirectSound WaveData header parsing, 8-bit signed PCM extraction, and M4A/S… |
-| 2026-12-20 16:08:33 | [zuno-forensics](https://crates.io/crates/zuno-forensics) | 0.1.0 | 0 | Zuno Forensics: recover deleted photos from disk images, with SHA-256 fingerpri… |
-| 2026-12-20 16:09:28 | [async-ubus](https://crates.io/crates/async-ubus) | 0.1.0 | 0 | Async client to the ubus IPC broker |
-| 2026-12-20 16:10:06 | [olecfsdk-derive](https://crates.io/crates/olecfsdk-derive) | 0.1.0 | 0 | Derive macros for olecfsdk binary format types |
-| 2026-12-20 16:12:07 | [olecfsdk](https://crates.io/crates/olecfsdk) | 0.1.0 | 0 | Typed Rust SDK for Microsoft Office compound binary file formats |
-| 2026-12-20 16:12:18 | [mg15](https://crates.io/crates/mg15) | 0.1.0 | 0 | Dependency-free Rust + Metal inference engine for Muse Glimmer 1.5 30B on Apple… |
-| 2026-12-20 16:16:09 | [relora](https://crates.io/crates/relora) | 0.0.1 | 0 | Relora: an async-first Rust ORM for Postgres. Thin, SQL-shaped, type-safe. |
-| 2026-12-20 16:16:23 | [gba-patches](https://crates.io/crates/gba-patches) | 0.3.1 | 0 | Clean-room registry of verified Game Boy Advance debug-menu re-enablement patch… |
+| 2026-12-20 16:21:13 | [redox-pkg-cli](https://crates.io/crates/redox-pkg-cli) | 0.3.4 | 0 | redox package manager cli |
+| 2026-12-20 16:21:35 | [mvmeter-core](https://crates.io/crates/mvmeter-core) | 0.1.1 | 0 | Usage-interval data model, rate cards and cost derivation for microVM sandboxes |
+| 2026-12-20 16:21:50 | [mvmeter-store](https://crates.io/crates/mvmeter-store) | 0.1.1 | 0 | Interval ledgers for microVM usage: JSON lines and SQLite |
+| 2026-12-20 16:22:00 | [mvmeter-export](https://crates.io/crates/mvmeter-export) | 0.1.1 | 0 | Prometheus, OpenTelemetry and CloudEvents export of priced microVM usage interv… |
+| 2026-12-20 16:22:12 | [mvmeter-fleet](https://crates.io/crates/mvmeter-fleet) | 0.1.1 | 0 | Fleet aggregator for microvm-metering: pull node ledgers, allocate shared cost,… |
+| 2026-12-20 16:22:51 | [ruxiq-eval](https://crates.io/crates/ruxiq-eval) | 0.1.0 | 0 | Evaluate Ruxiq agents with repeatable cases, checks and reports. |
+| 2026-12-20 16:22:53 | [ruxiq-graph](https://crates.io/crates/ruxiq-graph) | 0.1.0 | 0 | Stateful agent graphs for Ruxiq: typed state with reducers, cycles, checkpoints… |
+| 2026-12-20 16:22:54 | [ruxiq-multi](https://crates.io/crates/ruxiq-multi) | 0.1.0 | 0 | Multi-agent patterns for Ruxiq: handoff, delegation, routing and shared state. |
+| 2026-12-20 16:23:26 | [mvmeter-agent](https://crates.io/crates/mvmeter-agent) | 0.1.1 | 0 | Per-host collector that turns microVM lifecycle events into exact usage interva… |
+| 2026-12-20 16:23:35 | [yam-parser](https://crates.io/crates/yam-parser) | 0.1.0 | 0 | Pure Rust YAML parser based on saphyr.rs |
+| 2026-12-20 16:24:00 | [minbox](https://crates.io/crates/minbox) | 0.1.0 | 0 | Deterministic-first Gmail filter compiler, stateful curator, and taxonomy audit… |
+| 2026-12-20 16:24:48 | [data-expect](https://crates.io/crates/data-expect) | 0.1.0 | 0 | Run Great Expectations 1.x suites in Rust without Python. Validate tabular data… |
+| 2026-12-20 16:26:25 | [gba-text](https://crates.io/crates/gba-text) | 0.3.1 | 0 | GBA text charmap (.tbl) engine, string pointer-table scanner, safe write-back,… |
+| 2026-12-20 16:26:51 | [mahbot-peers](https://crates.io/crates/mahbot-peers) | 0.1.0 | 0 | Peer layer between mahbot instances: identity, QUIC transport over raw public k… |
+| 2026-12-20 16:27:16 | [bevy-wxminigame](https://crates.io/crates/bevy-wxminigame) | 0.1.0 | 0 | Bevy runtime glue for WeChat mini game exports |
+| 2026-12-20 16:28:35 | [stellar-colibri](https://crates.io/crates/stellar-colibri) | 1.0.0 | 0 | Stellar and Soroban clients, transactions, authorization, assets and streams |
+| 2026-12-20 16:28:37 | [stellar-colibri-bindgen](https://crates.io/crates/stellar-colibri-bindgen) | 1.0.0 | 0 | Generate typed off-chain Rust clients for Stellar contracts |
+| 2026-12-20 16:28:37 | [stellar-colibri-testkit](https://crates.io/crates/stellar-colibri-testkit) | 1.0.0 | 0 | Stellar Quickstart lifecycle and test evidence for Rust |
+| 2026-12-20 16:28:38 | [stellar-colibri-verify](https://crates.io/crates/stellar-colibri-verify) | 1.0.0 | 0 | Verify reproducible Stellar contract builds and compare Wasm artifacts |
+| 2026-12-20 16:30:20 | [spc700-dsp](https://crates.io/crates/spc700-dsp) | 0.1.0 | 0 | A Super Nintendo sound system in Rust: the Sony SPC700 CPU and the S-DSP, no_st… |
+| 2026-12-20 16:30:24 | [superfx-gsu](https://crates.io/crates/superfx-gsu) | 0.1.0 | 0 | The Super FX (GSU) graphics processor of the Super Nintendo in Rust: no_std, no… |
+| 2026-12-20 16:30:27 | [sa1-chip](https://crates.io/crates/sa1-chip) | 0.1.0 | 0 | The SA-1 coprocessor of the Super Nintendo in Rust: a second 65C816 (m65c816) w… |
+| 2026-12-20 16:30:50 | [snes-rs](https://crates.io/crates/snes-rs) | 0.1.0 | 0 | A cycle-accurate Super Nintendo emulator in Rust, built on the m65c816 CPU crate |
+| 2026-12-20 16:32:52 | [cereal-ue-serde](https://crates.io/crates/cereal-ue-serde) | 2.0.0 | 0 | Rust serde JSON & cereal PortableBinary wire-compatible types and codecs for Un… |
+| 2026-12-20 16:33:15 | [mvmeter](https://crates.io/crates/mvmeter) | 0.1.1 | 0 | Command-line interface for microVM sandbox cost and idle time |
+| 2026-12-20 16:37:05 | [gbakit](https://crates.io/crates/gbakit) | 0.3.1 | 0 | Clean-room Game Boy Advance format toolkit built on Formatkit |
+| 2026-12-20 16:37:42 | [laravel-matchmaking](https://crates.io/crates/laravel-matchmaking) | 0.1.0 | 0 | Matchmaking for Laravel Rust: queues defined in code, players and parties match… |
+| 2026-12-20 16:38:53 | [bitpal-client](https://crates.io/crates/bitpal-client) | 1.0.0 | 0 | Server-side merchant SDK for the BitPal payment API |
+| 2026-12-20 16:40:02 | [purowser-protocol](https://crates.io/crates/purowser-protocol) | 0.1.0 | 0 | The types of Purowser's control protocol (JSON-RPC 2.0), for its Rust client |
+| 2026-12-20 16:40:39 | [ruxiq-obs](https://crates.io/crates/ruxiq-obs) | 0.1.0 | 0 | Metrics, traces and OTLP export for Ruxiq agents. |
+| 2026-12-20 16:40:41 | [ruxiq-plan](https://crates.io/crates/ruxiq-plan) | 0.1.0 | 0 | Planning and plan execution for Ruxiq agents. |
+| 2026-12-20 16:42:04 | [serde-logfmt](https://crates.io/crates/serde-logfmt) | 0.1.1 | 0 | Deserialize logfmt records with Serde |
+| 2026-12-20 16:47:41 | [gbakit-cli](https://crates.io/crates/gbakit-cli) | 0.3.1 | 0 | Command-line interface for gbakit |
+| 2026-12-20 16:47:58 | [rhd](https://crates.io/crates/rhd) | 0.1.1 | 0 | A simpler hexdump tool written in Rust. |
+| 2026-12-20 16:50:42 | [crab-worker](https://crates.io/crates/crab-worker) | 0.1.0-beta.4 | 0 | A Rust worker for Symfony Messenger and Laravel queues: run handlers for messag… |
+| 2026-12-20 16:51:00 | [cakwe-disk](https://crates.io/crates/cakwe-disk) | 0.1.0 | 0 | Builds bootable root filesystems in qcow2 format from OCI layers in pure Rust,… |
+| 2026-12-20 16:51:11 | [cakwe-vm](https://crates.io/crates/cakwe-vm) | 0.1.0 | 0 | Boots libkrun VMs in a supervised worker and runs guest commands through a vsoc… |
+| 2026-12-20 16:51:24 | [cakwe-core](https://crates.io/crates/cakwe-core) | 0.1.0 | 0 | Turns OCI images into booted libkrun VMs and manages jobs, images, base-disk ca… |
+| 2026-12-20 16:51:48 | [ruxiq-plugin](https://crates.io/crates/ruxiq-plugin) | 0.1.0 | 0 | Plugins for Ruxiq, including sandboxed process plugins. |
+| 2026-12-20 16:54:32 | [ifcnext-convert](https://crates.io/crates/ifcnext-convert) | 0.6.0 | 0 | Convert IFC models to data and 3D formats in pure Rust: CSV, JSON, Excel, SQLit… |
+| 2026-12-20 16:54:43 | [ifcnext-validate](https://crates.io/crates/ifcnext-validate) | 0.6.0 | 0 | Rule-based data validation for IFC models: formulas with regex, relations, aggr… |
+| 2026-12-20 16:55:41 | [synckit-money](https://crates.io/crates/synckit-money) | 0.1.0 | 0 | The money vocabulary SyncKit's client and server share: an amount in minor unit… |
+| 2026-12-20 16:55:46 | [synckit-crypto](https://crates.io/crates/synckit-crypto) | 0.1.0 | 0 | SyncKit's public-key primitives: a hybrid ML-DSA-65 + Ed25519 signature and an… |
+| 2026-12-20 16:59:08 | [gbakit-wasm](https://crates.io/crates/gbakit-wasm) | 0.3.1 | 0 | WebAssembly bindings for Gbakit Game Boy Advance ROM, asset, save, patch, and s… |
+| 2026-12-20 17:01:55 | [eth-codeclash](https://crates.io/crates/eth-codeclash) | 0.0.1 | 0 | Types and the turn loop for bots of the ETH CodeClash games. |
+| 2026-12-20 17:03:03 | [weft-adapters](https://crates.io/crates/weft-adapters) | 2.0.0 | 0 | LoRA, DoRA and other PEFT adapter layers for candle, saving adapters in the Hug… |
+| 2026-12-20 17:07:32 | [day-piece-map-gpu](https://crates.io/crates/day-piece-map-gpu) | 0.0.1 | 0 | Part of Day, which builds native apps from one Rust codebase. This placeholder… |
+| 2026-12-20 17:11:11 | [purl-ecma427](https://crates.io/crates/purl-ecma427) | 0.1.0 | 0 | Package URL (PURL) parsing, building and validation conforming to ECMA-427 and… |
+| 2026-12-20 17:11:28 | [ruxiq-rag](https://crates.io/crates/ruxiq-rag) | 0.1.0 | 0 | Retrieval augmented generation: loading, chunking, indexing, hybrid search, ran… |
+| 2026-12-20 17:11:30 | [ruxiq-sec](https://crates.io/crates/ruxiq-sec) | 0.1.0 | 0 | Guardrails for Ruxiq agents: injection and PII detection, content and tool poli… |
+| 2026-12-20 17:15:05 | [irondm](https://crates.io/crates/irondm) | 0.1.0 | 0 | Decode and validate endpoint configuration profile batches for IronDM |
+| 2026-12-20 17:16:33 | [elsewhen](https://crates.io/crates/elsewhen) | 0.0.0 | 0 | Placeholder for the Elsewhen framework. Not yet released. |
+| 2026-12-20 17:16:35 | [plec](https://crates.io/crates/plec) | 0.1.0 | 0 | A library for working with pleccative numbers |
 
 ## Data source
 
