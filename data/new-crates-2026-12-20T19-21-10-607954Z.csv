@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T18:22:01.739758Z,swoham_io,0.1.0,0,0,https://github.com/SwohamHQ/swoham_io,Simple Python-style input and parsing helpers for Rust
+2026-12-20T18:25:19.396591Z,adelica,0.2.0-alpha.1,0,0,https://github.com/uberfap/adelica,Geometric costs and exact flattening ranks for products of shared indices
+2026-12-20T18:27:07.036705Z,color-gamut,0.1.1,0,0,https://github.com/signaes/color-gamut,"Pure f64 colour math: sRGB, XYZ, Lab, OKLab, HSL/HWB, mixing, delta E and WCAG contrast."
+2026-12-20T18:33:38.470004Z,fanowl,0.1.0,0,0,https://github.com/fanowl/fanowl-sdk,"Client for the FanOwl API: public social video data (TikTok, TikTok Shop, YouTube, Instagram, Facebook, LinkedIn, X, Threads, Bluesky and link-in-bio), transcripts and ad libraries. Blocking, on ureq."
+2026-12-20T18:34:27.661986Z,rattlex,0.0.1,0,0,,Check local prerequisites for the Rattle compiler
+2026-12-20T18:34:59.1567Z,ostrel-gateway-proto,0.0.1,0,0,https://github.com/naharoo/ostrel,"The Ostrel gateway wire protocol and contract options: the protobuf definitions, their generated Rust types, and descriptor canonicalisation with content hashing"
+2026-12-20T18:35:13.452725Z,ostrel-codegen,0.0.1,0,0,https://github.com/naharoo/ostrel,"The Ostrel stub generator: a protoc plugin and a prost-build service generator that write the typed stubs of a contract in Rust, Java, TypeScript and Python"
+2026-12-20T18:35:35.467487Z,ru_garble,0.1.0,0,0,,English text garble detection
+2026-12-20T18:35:38.899739Z,ostrel-sdk,0.0.1,0,0,https://github.com/naharoo/ostrel,"The Rust SDK of Ostrel, an RPC gateway: call and serve operations, with durable connections, resubmission and Broadcast"
+2026-12-20T18:44:08.466072Z,glitchshield,0.1.0,0,0,https://github.com/KarpelesLab/glitchshield,"Countermeasures against fault-injection (glitch) attacks: hardened booleans, integrity-protected values, control-flow checks and constant-time primitives. Rust port of ZKNox's GlitchShield."
+2026-12-20T18:46:05.545982Z,vazi-core,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB core: identifiers, error model, CRC32, format constants"
+2026-12-20T18:46:08.56706Z,vazi-types,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,Vazi DB Phase 0: core data types and versioned binary value encoding
+2026-12-20T18:46:13.562242Z,vazi-crypto,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase B: vetted cryptography (Argon2id password hashing/KDF, ChaCha20-Poly1305 AEAD) via RustCrypto crates"
+2026-12-20T18:46:17.175451Z,vazi-wal,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 1: write-ahead log with LSN, checksums, commit records and replay"
+2026-12-20T18:46:20.184258Z,vazi-catalog,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB catalog: tables/columns/indexes with stable FieldIDs, persisted in storage"
+2026-12-20T18:46:50.328277Z,activemind-utils,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,"Shared building blocks for the activemind-* crates: the tool contract (Tool<C>, row caps, export descriptors)."
+2026-12-20T18:46:58.113141Z,activemind-cache,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,"Database adapters (SQLite, PostgreSQL) for the activemind-utils entity cache. Each driver sits behind a Cargo feature, off by default."
+2026-12-20T18:47:05.15605Z,activemind-gauth,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,"Shared Google OAuth (refresh-token grant, scope-narrowed REST client) for the activemind-* crates."
+2026-12-20T18:47:20.633955Z,activemind-gads,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,"Google Ads REST client: auth, searchStream transport, error mapping, GAQL vocabulary."
+2026-12-20T18:47:26.310835Z,activemind-ga4,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,Google Analytics 4 REST client (Admin and Data API).
+2026-12-20T18:54:21.224647Z,reforge-debconf-lookup,0.1.0,0,0,,Trace Debian debconf template field lookup order for explicit LANGUAGE and LC_MESSAGES settings.
+2026-12-20T18:55:55.270822Z,dont-stop-me-now,0.1.0,0,0,https://github.com/HEnquist/dont-stop-me-now,A logger for the log crate that never allocates or blocks on the thread that logs
+2026-12-20T18:56:39.053492Z,zigbee2mqtt-rs-sim,0.5.0,0,0,https://github.com/founek2/zigbee2mqtt-rs,"A Zigbee coordinator simulator (EZSP, ZNP, deCONZ) with simulated devices, for testing Zigbee hosts without hardware (zigbee2mqtt-rs fork of zigbee-sim)"
+2026-12-20T18:56:50.290499Z,rsemu-dev-kinetis,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-kinetis,NXP Kinetis peripherals and boards for the rsemu emulator
+2026-12-20T18:57:03.280315Z,sylumo-wayland,0.1.0-alpha.1,0,0,https://github.com/sylumo/sylumo,Sylumo Wayland backend
+2026-12-20T18:57:05.215991Z,sylumo-win32,0.1.0-alpha.1,0,0,https://github.com/sylumo/sylumo,Sylumo Win32 backend
+2026-12-20T18:57:07.377756Z,sylumo-macos,0.1.0-alpha.1,0,0,https://github.com/sylumo/sylumo,Sylumo macOS backend
+2026-12-20T18:57:09.367952Z,sylumo-android,0.1.0-alpha.1,0,0,https://github.com/sylumo/sylumo,Sylumo Android NativeActivity backend
+2026-12-20T18:57:11.228876Z,sylumo-ios,0.1.0-alpha.1,0,0,https://github.com/sylumo/sylumo,Sylumo iOS UIKit backend
+2026-12-20T18:57:22.319721Z,rsemu-dev-sam4s,0.1.0,0,0,https://github.com/rsemu/rsemu-dev-sam4s,Microchip SAM4S peripherals and boards for the rsemu emulator
+2026-12-20T18:57:35.874554Z,mycelr,0.0.2,0,0,,Mycelr open-source libraries (coming soon)
+2026-12-20T18:59:51.346858Z,activemind-gsc,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,Google Search Console REST client (Webmasters v3 and URL Inspection).
+2026-12-20T19:00:16.096702Z,mycelr-hyphae,0.0.2,0,0,,Mycelr open-source Hyphae protocol (coming soon)
+2026-12-20T19:00:22.208997Z,seamsmith,0.1.0,0,0,https://github.com/sunsided/seamsmith,"Make photos tile for shader sampling: quilting, graph-cut seam repair, stochastic tiling, material maps and the op graph of the seamsmith editor."
+2026-12-20T19:01:06.270637Z,ce-cyberos-cra-sbom,0.2.0,0,0,https://github.com/Bahadirtash/ce-cyberos-cra-sbom,"100% Rust EU Machinery Regulation (EU) 2023/1230 & Cyber Resilience Act (CRA) PLC/HMI Firmware CycloneDX 1.5 SBOM/VEX Generator, OT Port Scanner & MCP Server."
+2026-12-20T19:01:10.769308Z,rustmcp-guard,0.2.0,0,0,https://github.com/Bahadirtash/rustmcp-guard,"100% Rust zero-cloud MCP security server, stdio DLP firewall proxy, and SHA-256 tool-poisoning / Shadow-MCP config auditor for Claude, Cursor, Windsurf, VS Code & Antigravity."
+2026-12-20T19:01:14.800556Z,kasakalkan-pdf-forensics,0.2.0,0,0,https://github.com/Bahadirtash/kasakalkan-pdf-forensics,"100% Rust zero-cloud Proforma PDF Tamper Forensics, ISO-13616 Mod-97 IBAN Verifier & BEC Homograph Domain Interceptor MCP Server."
+2026-12-20T19:01:19.163418Z,bahatech-x402-apify,1.0.0,0,0,https://github.com/Bahadirtash/bahatech-x402-apify,100% Rust Streamable-HTTP MCP Server monetized via BOTH Coinbase/Cloudflare x402 v2 HTTP-402 USDC Micropayments AND Apify Store Standby Pay-Per-Event (actor-runs/:runId/charge).
+2026-12-20T19:01:23.430067Z,wcag-eaa-accessibility-auditor,1.0.0,0,0,https://github.com/Bahadirtash/wcag-eaa-accessibility-auditor,100% Pure Rust European Accessibility Act (EAA 2019/882 / BFSG) & W3C WCAG 2.1 AA Bulk Website Auditor & MCP Server
+2026-12-20T19:02:30.933604Z,vazi-transform,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 5: semantic transformation engine (classification, graph, deterministic expressions)"
+2026-12-20T19:04:27.116033Z,reforge-dpkg-changelog-format,0.1.0,0,0,,Detect the changelog parser name dpkg-parsechangelog would select from a Debian changelog snapshot.
+2026-12-20T19:05:00.428107Z,oseek-macros,0.1.0,0,0,https://github.com/Rheopyrin/oseek,"Derive macros for oseek, the code-first OpenSearch library: #[derive(Document)] and #[derive(Object)]"
+2026-12-20T19:05:26.65992Z,oseek,0.1.0,0,0,https://github.com/Rheopyrin/oseek,"Code-first OpenSearch client and ORM: derive index mappings from structs, typed query DSL, aggregations, bulk, soft delete"
+2026-12-20T19:05:34.76758Z,brainterm,0.1.0,0,0,https://github.com/AmashiNiw/brainterm,Inspect MRI surfaces and cutaways in a truecolor terminal
+2026-12-20T19:05:41.807578Z,oseek-migrations,0.1.0,0,0,https://github.com/Rheopyrin/oseek,"EF Core-style index migrations for OpenSearch with oseek: generator, zero-downtime reindex, drift check and CLI"
+2026-12-20T19:06:50.731274Z,sylumo,0.1.0-alpha.1,0,0,https://github.com/sylumo/sylumo,Sylumo - utilitarian retained-mode UI toolkit for Rust
+2026-12-20T19:07:52.142666Z,vazi-protocol,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 8: VZP/1 native wire protocol (framing, messages, typed values, password hashing)"
+2026-12-20T19:09:08.694678Z,activemind-gtm,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,Google Tag Manager REST client (API v2).
+2026-12-20T19:11:51.728631Z,kernoid-accounts,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – identity: instances, tenants, accounts, sessions, groups, roles and projects. The first release follows."
+2026-12-20T19:11:55.48442Z,kernoid-passport,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – how kernoid and other software trust each other about people: kernoid as an OpenID provider, logins through other providers, SAML 2.0 and the LDAP directory. The first release…"
+2026-12-20T19:11:58.811834Z,kernoid-platform,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – server building blocks in PostgreSQL: access grants, a job queue with runners, notifications, privacy and retention. The first release follows."
+2026-12-20T19:12:02.543313Z,kernoid-modules,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – modules: the interface for connections to one outside service, and the modules clamav and jitsi. The first release follows."
+2026-12-20T19:12:06.380308Z,kernoid-runner,0.0.0,0,0,https://github.com/kernoid/kernoid,Reserved for kernoid – runs jobs of a kernoid queue on another machine: processes and containers. The first release follows.
+2026-12-20T19:14:07.60102Z,gdpr-consent-mode-v2-security-scanner,1.0.0,0,0,https://github.com/Bahadirtash/gdpr-consent-mode-v2-security-scanner,"100% Pure Rust Google Consent Mode v2, GDPR CMP Banner & OWASP HTTP Security Header Scanner (Apify Actor & MCP Server)"
+2026-12-20T19:16:34.755464Z,hivemind-receipts-verify,0.1.0-rc.0,0,0,https://github.com/hypereum-innovations/receipts,"Offline verifier for Hivemind Receipts, with native and WebAssembly builds."
+2026-12-20T19:16:56.902599Z,reforge-dpkg-udeb-fields,0.1.0,0,0,,"Preview dpkg-gencontrol package type resolution, field removals and Debian Installer field warnings."
+2026-12-20T19:17:05.95997Z,vazi-storage,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 1: page manager, buffer pool, heap record store, B+Tree index, checkpoint and recovery"
+2026-12-20T19:18:36.19539Z,activemind-merchant,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,Google Merchant API v1 REST client (service-account auth).
