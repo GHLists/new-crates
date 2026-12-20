@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T01:21:05.113259Z,logsift,0.2.0,0,0,,"Reads your web server and SSH logs (nginx, Apache, Caddy, Traefik, IIS, sshd) and tells you which probes got something, not just that you were probed. Read-only."
+2026-12-20T01:21:09.62954Z,agentscan,0.2.0,0,0,,"What could an AI agent on your computer be made to do? Finds risky hooks, permissions, MCP servers and prompt injection in the files that agents obey. Read-only."
+2026-12-20T01:23:03.991337Z,reforge-debconf-flags,0.1.0,0,0,,"Simulate Debian debconf FGET and FSET replies, isdefault inversion and pending seen updates in memory."
+2026-12-20T01:23:47.270134Z,nxrt-capi,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,C ABI for the ORT 2.0 runtime: a libonnxruntime.so drop-in surface (skeleton)
+2026-12-20T01:23:49.832684Z,jdix-ui,0.0.0,0,0,https://github.com/jdx/jdix,Reserved for the prompts and progress output shared by the jdix and mise-pkg commands. Not usable yet.
+2026-12-20T01:24:08.56982Z,nsh-icons-withicons-valentine,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Valentine for NSH: publisher SVG documents and static poses
+2026-12-20T01:25:13.095636Z,rclip,5.1.0,0,0,https://github.com/yurijmikhalevich/rclip,Semantic photo search for the command line
+2026-12-20T01:26:15.969711Z,cloak-web,0.8.0,0,0,https://github.com/super-msv/cloak-rs,"Private web fetch and search for agents and people: readable pages and metasearch results, through cloak's VPN tunnels or Tor, as a library and a command line"
+2026-12-20T01:26:19.502579Z,cloak-agents,0.8.0,0,0,https://github.com/super-msv/cloak-rs,"Tools for agents (MCP clients, coding agents) that keep to cloak's rules: an egress policy with an encrypted audit log, an exfiltration guard, a credential broker, encrypted memory, sealing and end-t…"
+2026-12-20T01:26:24.397173Z,cloak-code,0.8.0,0,0,https://github.com/super-msv/cloak-rs,"A private terminal coding agent: cloud models only through cloak's VPN or Tor, local models directly, commands sandboxed, keys in cloak's vault"
+2026-12-20T01:30:27.957121Z,idiomatic-instrumentation,0.1.0,0,0,https://github.com/idiomatic-sh/idiomatic,A caller-defined interface for measuring operations
+2026-12-20T01:33:36.748345Z,rtgeomdl-core,0.2.0,0,0,https://github.com/kye9216789/rtgeomdl,"Real-time pure Rust NURBS evaluation and rational fitting engine. Inspired by geomdl (independent reimplementation, not affiliated with or endorsed by the geomdl authors)."
+2026-12-20T01:33:46.228348Z,idiomatic-sh-ryo-symbols,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-symbols (published in ryo 0.3.0)
+2026-12-20T01:33:47.367794Z,nxrt-mobius,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Typed model graph construction and input frontends for Native GenAI inference
+2026-12-20T01:33:48.861784Z,idiomatic-sh-ryo-table,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-table (published in ryo 0.3.0)
+2026-12-20T01:33:51.453566Z,idiomatic-sh-ryo-tree,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-tree (published in ryo 0.3.0)
+2026-12-20T01:33:54.139318Z,idiomatic-sh-ryo-column-pool,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-column-pool (published in ryo 0.3.0)
+2026-12-20T01:34:08.478165Z,nsh-icons-wordpress,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,WordPress Icons for NSH: publisher SVG documents and static poses
+2026-12-20T01:36:34.259495Z,xsvg-xpath-eval,0.4.0,0,0,https://github.com/visioncortex/xsvg-kit-utils,"xpath-eval with a per-query work budget and static namespace prefixes, for xsvg-kit: a pure-Rust XPath 1.0 expression evaluator, generic over the document model"
+2026-12-20T01:37:37.718501Z,reforge-debconf-progress,0.1.0,0,0,,"Replay Debian debconf PROGRESS commands with question lookups, frontend callbacks and cancellation replies."
+2026-12-20T01:38:52.654127Z,katana-usvg,0.49.0-katana.3,0,0,https://github.com/HiroyukiFuruno/katana-resvg,Katana fork of the SVG simplification library.
+2026-12-20T01:39:11.066708Z,katana-resvg,0.49.0-katana.3,0,0,https://github.com/HiroyukiFuruno/katana-resvg,Katana fork of the SVG rendering library.
+2026-12-20T01:40:04.756534Z,idiomatic-sh-ryo-store,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-store (published in ryo 0.3.0)
+2026-12-20T01:43:47.94368Z,nxrt-ort,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Safe Rust APIs for generative model inference with ONNX Runtime
+2026-12-20T01:44:07.793634Z,nsh-icons-zondicons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Zondicons for NSH: publisher SVG documents and static poses
+2026-12-20T01:45:01.344693Z,agenz-model,0.6.0,0,0,https://github.com/vutran1710/agenz,"Agenz domain model: types, reducer laws, programs, events, results, checkpoints"
+2026-12-20T01:45:10.528543Z,agenz-expr,0.6.0,0,0,https://github.com/vutran1710/agenz,"Agenz expressions: a type-checked CEL subset with $ references, and minijinja templates"
+2026-12-20T01:45:20.940577Z,agenz-ports,0.6.0,0,0,https://github.com/vutran1710/agenz,"Agenz ports: the traits the engine calls out through, and the Cx context"
+2026-12-20T01:45:39.109348Z,agenz-engine,0.6.0,0,0,https://github.com/vutran1710/agenz,Agenz engine: executes programs on Tokio
+2026-12-20T01:46:17.043683Z,agenz-gateways,0.6.0,0,0,https://github.com/vutran1710/agenz,"Agenz LLM gateway adapters: OpenAI-compatible, Anthropic, OpenRouter, Cloudflare AI Gateway"
+2026-12-20T01:47:15.745476Z,reforge-ucf-registry,0.1.0,0,0,,Inspect Debian ucf registry snapshots with ucfq-compatible package lists and reverse file lookups.
+2026-12-20T01:50:04.600182Z,idiomatic-sh-ryo-ryoql,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-ryoql (published in ryo 0.3.0)
+2026-12-20T01:53:49.014562Z,nxrt-engine,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,"Text generation engine combining ONNX Runtime, scheduling, and KV caching"
+2026-12-20T01:54:08.883051Z,nsh-icons-arcticons-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Arcticons for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T01:54:17.594786Z,agenz-loader,0.6.0,0,0,https://github.com/vutran1710/agenz,Agenz loader: YAML agent files to validated programs
+2026-12-20T01:59:36.511747Z,reforge-mmdebstrap-sources,0.1.0,0,0,,Preview how Debian mmdebstrap detects APT source formats and merges stdin with earlier source entries.
+2026-12-20T01:59:42.339465Z,vislux,0.0.1,0,0,,Name reserved for an upcoming project. Nothing to use yet.
+2026-12-20T02:00:04.619974Z,idiomatic-sh-ryo-plan,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-plan (published in ryo 0.3.0)
+2026-12-20T02:01:50.241567Z,agenz-stores,0.6.0,0,0,https://github.com/vutran1710/agenz,Agenz checkpoint stores: memory and sqlite
+2026-12-20T02:02:08.603644Z,xsvg-dom,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,"Retained XML tree for xsvg documents: arena nodes with stable ids, parsing, serialization with fragment spans, and the asset and document reference grammar."
+2026-12-20T02:02:28.436996Z,xsvg-dom-query,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,Read-only XPath queries over xsvg document trees.
+2026-12-20T02:02:49.812822Z,xsvg-edit,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,"Operations, transactions and change sets for xsvg documents: the single write path and its encoding."
+2026-12-20T02:03:10.168781Z,xsvg-history,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,"Commit graph, branches, undo groups and replay planning for xsvg documents."
+2026-12-20T02:03:39.481399Z,xsvg-path,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,"SVG path geometry and editing: anchors by ordinal, curve handles, and pen and direct-select edits, path data in and out."
+2026-12-20T02:03:46.925114Z,nxrt-serving,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,"Transport-independent model hosting, scheduling and generation for nxrt"
+2026-12-20T02:04:07.931464Z,nsh-icons-arcticons-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Arcticons for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T02:06:55.365518Z,xsvg-render,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,Incremental rendering for xsvg documents: recompiles only what an edit touched and assembles render deltas.
+2026-12-20T02:08:35.357155Z,jvm-attach,0.1.0,0,0,https://github.com/Rehdot/jvm-attach,A Rust library to call the JVM's Dynamic Attach mechanism
+2026-12-20T02:10:04.070156Z,idiomatic-sh-ryo-programs,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-programs (published in ryo 0.3.0)
+2026-12-20T02:11:00.285679Z,reforge-mmdebstrap-target,0.1.0,0,0,,Predict Debian mmdebstrap automatic output format and tar compressor from a Linux target name and file type.
+2026-12-20T02:11:51.352766Z,agenz-tools,0.6.0,0,0,https://github.com/vutran1710/agenz,"Agenz tools from the agent file (command, http, mcp), the server's provide block, and the built-in channels to people"
+2026-12-20T02:13:36.556526Z,olean-core,0.10.0,0,0,https://github.com/sdiehl/olean-export,"Read Lean 4 .olean files without starting Lean: declarations, raw objects and environment extensions."
+2026-12-20T02:13:47.730907Z,nxrt,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Rust inference runtime for generative AI models on ONNX Runtime
+2026-12-20T02:14:08.067523Z,nsh-icons-arcticons,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Arcticons for NSH: publisher SVG documents and static poses
+2026-12-20T02:14:12.491646Z,camoufox-automation,0.11.0,0,0,https://github.com/Pedrvisk/camoufox-rust,"Scheduled browser automations for camoufox-rust: Rhai scripts, cron/interval schedules, a scheduler daemon and saved run history"
+2026-12-20T02:17:30.96782Z,xsvg-store,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,"Wire types and codecs for xsvg project storage: commits, snapshots, project checkpoints and raster versions, with no I/O."
