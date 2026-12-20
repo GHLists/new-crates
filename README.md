@@ -8,47 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 22:20 UTC
+## Latest list — 2026-12-20 23:20 UTC
 
-New crates published between 2026-12-20 21:18 UTC and 2026-12-20 22:20 UTC.
+New crates published between 2026-12-20 22:20 UTC and 2026-12-20 23:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T22-20-41-522441Z.csv)
+[Full CSV](data/new-crates-2026-12-20T23-20-46-06046Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 21:21:09 | [reforge-dpkg-sanitize-env](https://crates.io/crates/reforge-dpkg-sanitize-env) | 0.1.0 | 0 | Preview locale variables and umask after Debian dpkg-buildpackage --sanitize-en… |
-| 2026-12-20 21:24:35 | [ankurah-digest-tree](https://crates.io/crates/ankurah-digest-tree) | 0.10.0 | 0 | Digest trees: sets kept in key order with a digest over every subtree, so two s… |
-| 2026-12-20 21:24:39 | [ankurah-evpack](https://crates.io/crates/ankurah-evpack) | 0.10.0 | 0 | Ankurah events as text: the .evpack format, read and written |
-| 2026-12-20 21:25:09 | [ankurah-stream](https://crates.io/crates/ankurah-stream) | 0.10.0 | 0 | Streaming, signed component graphs without a database runtime |
-| 2026-12-20 21:28:11 | [englib-check-windows-x86_64](https://crates.io/crates/englib-check-windows-x86_64) | 0.9.3 | 0 | The Englib certificate checker compiled for windows-x86_64 (use the crate engli… |
-| 2026-12-20 21:28:17 | [sinopia-tinyzip](https://crates.io/crates/sinopia-tinyzip) | 0.1.0 | 0 | Sinopia's tinyzip fork with a bounded-memory ZIP footer scan |
-| 2026-12-20 21:28:18 | [voxr-codec](https://crates.io/crates/voxr-codec) | 0.14.0 | 0 | Pure-Rust, allocation-free packet-level VoIP audio codecs and exact-rational st… |
-| 2026-12-20 21:28:19 | [sinopia-core](https://crates.io/crates/sinopia-core) | 0.1.0 | 0 | Portable no_std EPUB and plain-text layout and rendering for Sinopia |
-| 2026-12-20 21:28:21 | [sinopia-storage](https://crates.io/crates/sinopia-storage) | 0.1.0 | 0 | Filesystem, browser, and memory storage adapters for Sinopia |
-| 2026-12-20 21:28:22 | [sinopia](https://crates.io/crates/sinopia) | 0.1.0 | 0 | A desktop EPUB and plain-text reader with headless page export |
-| 2026-12-20 21:28:38 | [pagepipe](https://crates.io/crates/pagepipe) | 0.1.0 | 0 | Writable stdin and exit monitoring for pager subprocesses |
-| 2026-12-20 21:33:46 | [servo-agent-plugin-btw](https://crates.io/crates/servo-agent-plugin-btw) | 0.9.0 | 0 | Servo agent harness side questions built-in plugin |
-| 2026-12-20 21:33:50 | [servo-agent-plugin-checkpoints](https://crates.io/crates/servo-agent-plugin-checkpoints) | 0.9.0 | 0 | Servo agent harness checkpoints and undo built-in plugin |
-| 2026-12-20 21:34:31 | [unrevise](https://crates.io/crates/unrevise) | 0.1.0 | 0 | Automate removing commands from LaTeX sources while preserving their content. |
-| 2026-12-20 21:39:32 | [damirror-tree-sitter](https://crates.io/crates/damirror-tree-sitter) | 0.1.0-alpha.4 | 0 | Incremental Tree-sitter syntax highlighting, syntax trees, folding, and indenta… |
-| 2026-12-20 21:40:21 | [oclunex](https://crates.io/crates/oclunex) | 0.5.1 | 0 | A lightweight, modular Rust library for privacy-aware summaries, sensitive data… |
-| 2026-12-20 21:42:13 | [tokens-length](https://crates.io/crates/tokens-length) | 0.1.1 | 0 | Length values for design tokens: px, em, rem, percent and numbers, resolved onl… |
-| 2026-12-20 21:43:50 | [crashout](https://crates.io/crates/crashout) | 0.1.0 | 0 | Bullet-proofing daemons for the open internet |
-| 2026-12-20 21:46:41 | [reforge-dpkg-checkbuilddeps](https://crates.io/crates/reforge-dpkg-checkbuilddeps) | 0.1.0 | 0 | Preview which dependency and conflict expressions Debian dpkg-checkbuilddeps pa… |
-| 2026-12-20 21:49:02 | [otio](https://crates.io/crates/otio) | 0.2.0 | 0 | OpenTimelineIO in pure Rust: read, query, edit and write .otio timelines with n… |
-| 2026-12-20 21:53:04 | [gitpoulpi-desktop](https://crates.io/crates/gitpoulpi-desktop) | 1.8.1 | 0 | GitPoulpi desktop frontend: a native window over the same daemon the terminal U… |
-| 2026-12-20 21:55:14 | [serengeti](https://crates.io/crates/serengeti) | 0.7.1 | 0 | High-performance, embeddable MQTT 3.1.1 and 5.0 broker built in Rust |
-| 2026-12-20 21:57:26 | [reforge-dpkg-build-taint](https://crates.io/crates/reforge-dpkg-build-taint) | 0.1.0 | 0 | Predict Debian Build-Tainted-By tags from observed local files and a cross-exec… |
-| 2026-12-20 22:06:07 | [blvm-secp521r1](https://crates.io/crates/blvm-secp521r1) | 0.1.1 | 0 | Pure Rust NIST P-521 (secp521r1) for Hashstone packed66 Schnorr and Delving x-o… |
-| 2026-12-20 22:06:35 | [design-md](https://crates.io/crates/design-md) | 0.1.1 | 0 | The DESIGN.md document: one typed model, one writer, one reader. |
-| 2026-12-20 22:10:51 | [vazi-server](https://crates.io/crates/vazi-server) | 0.1.0 | 0 | Vazi DB Phase 8: VZP/1 network server (TCP, auth, roles, pinned sessions) |
-| 2026-12-20 22:10:54 | [vazi-rs](https://crates.io/crates/vazi-rs) | 0.1.0 | 0 | Vazi DB Rust client SDK over VZP/1 (Phase 8) |
-| 2026-12-20 22:11:01 | [vazi-cli](https://crates.io/crates/vazi-cli) | 0.1.0 | 0 | Vazi DB command-line interface: server control, SQL query, schema/migration/bac… |
-| 2026-12-20 22:14:43 | [reforge-debconf-stack](https://crates.io/crates/reforge-debconf-stack) | 0.1.1 | 0 | Predict which layer of a Debian debconf database stack receives a field update… |
-| 2026-12-20 22:15:43 | [tetrosolve](https://crates.io/crates/tetrosolve) | 0.1.0 | 0 | Simple Tetromino/Polyomino Solver |
-| 2026-12-20 22:17:03 | [nanoflash-native-usb](https://crates.io/crates/nanoflash-native-usb) | 0.3.0 | 0 | The USB transport of the host for nanoflash, over the nusb crate. |
-| 2026-12-20 22:17:04 | [nanoflash-uf2](https://crates.io/crates/nanoflash-uf2) | 0.3.0 | 0 | The UF2 file format for nanoflash: an encoder and a decoder for UF2 files, the… |
-| 2026-12-20 22:17:08 | [nanoflash-dfu](https://crates.io/crates/nanoflash-dfu) | 0.3.0 | 0 | The USB DFU backend for nanoflash: DFU 1.1 and the DfuSe extension of STMicroel… |
+| 2026-12-20 22:22:11 | [reforge-debconf-cache](https://crates.io/crates/reforge-debconf-cache) | 0.1.0 | 0 | Preview save and removal attempts, failure status and dirty flags during Debian… |
+| 2026-12-20 22:23:05 | [confium-hqc](https://crates.io/crates/confium-hqc) | 0.10.14 | 0 | HQC (FIPS 207) post-quantum KEM support — the standard parameter sets HQC-128/1… |
+| 2026-12-20 22:23:58 | [mcbtodo-local](https://crates.io/crates/mcbtodo-local) | 0.7.3 | 0 | Core-owned offline Markdown execution and terminal adapters for mcbtodo. |
+| 2026-12-20 22:24:58 | [bspline-basis](https://crates.io/crates/bspline-basis) | 0.2.0 | 0 | A b-spline basis library aimed at scientific computing |
+| 2026-12-20 22:28:44 | [nak-markdown](https://crates.io/crates/nak-markdown) | 0.2.0 | 0 | Shared #![no_std] Markdown parser, link resolver, and nak-ui renderer for nak. |
+| 2026-12-20 22:31:31 | [rattle-anything](https://crates.io/crates/rattle-anything) | 0.1.0 | 0 | Port code to Rattle, compare it against the original, then prove its contracts… |
+| 2026-12-20 22:31:50 | [minimini-core](https://crates.io/crates/minimini-core) | 0.1.0 | 0 | Fast, LLM-free compaction of agent conversation histories |
+| 2026-12-20 22:33:10 | [nc-serialization](https://crates.io/crates/nc-serialization) | 0.5.0-alpha.1 | 0 | Native COM serialization plugin with built-in NCB and JSON formats |
+| 2026-12-20 22:33:43 | [reforge-update-rc-d](https://crates.io/crates/reforge-update-rc-d) | 0.1.0 | 0 | Read Default-Start and Default-Stop runlevels from SysV init scripts using Debi… |
+| 2026-12-20 22:41:30 | [pivry](https://crates.io/crates/pivry) | 0.0.0 | 0 | SSH agent and command-line toolkit for PIV smart cards (name reservation) |
+| 2026-12-20 22:41:33 | [yampdf](https://crates.io/crates/yampdf) | 0.15.0 | 0 | YamPdf core — neutral contract v0, CDP render over the pinned headless engine,… |
+| 2026-12-20 22:46:16 | [reforge-deb-systemd-invoke](https://crates.io/crates/reforge-deb-systemd-invoke) | 0.1.0 | 0 | Explain why Debian deb-systemd-invoke selects or skips a unit for start or rest… |
+| 2026-12-20 22:47:00 | [rowpact-core](https://crates.io/crates/rowpact-core) | 0.1.0 | 0 | Streaming data-contract validation, profiling, and PII detection core for rowpa… |
+| 2026-12-20 22:47:04 | [gpui-native-look-core](https://crates.io/crates/gpui-native-look-core) | 0.1.0 | 0 | Platform detection, metrics, palettes, and system preferences for GPUI apps |
+| 2026-12-20 22:47:18 | [gpui-native-look-chrome](https://crates.io/crates/gpui-native-look-chrome) | 0.1.0 | 0 | Native window chrome and desktop integration for GPUI |
+| 2026-12-20 22:47:55 | [rowpact-cli](https://crates.io/crates/rowpact-cli) | 0.1.0 | 0 | Command-line interface for rowpact data-contract validation and profiling |
+| 2026-12-20 22:48:35 | [rust-mcp-warp](https://crates.io/crates/rust-mcp-warp) | 0.1.0 | 0 | Warp integration for building MCP servers with rust-mcp-sdk |
+| 2026-12-20 22:49:07 | [rust-mcp-rocket](https://crates.io/crates/rust-mcp-rocket) | 0.1.0 | 0 | Rocket integration for building MCP servers with rust-mcp-sdk |
+| 2026-12-20 22:49:47 | [rust-mcp-poem](https://crates.io/crates/rust-mcp-poem) | 0.1.0 | 0 | Poem integration for building MCP servers with rust-mcp-sdk |
+| 2026-12-20 22:50:05 | [gpui-native-look-kit](https://crates.io/crates/gpui-native-look-kit) | 0.1.0 | 0 | Native-look surfaces for GPUI Component 1.0 |
+| 2026-12-20 22:50:17 | [gpui-native-look](https://crates.io/crates/gpui-native-look) | 0.1.0 | 0 | Desktop-native appearance and integration for GPUI apps |
+| 2026-12-20 22:58:12 | [reforge-ispell-wrapper](https://crates.io/crates/reforge-ispell-wrapper) | 0.1.0 | 0 | Preview the spellchecker options Debian ispell-wrapper derives from dictionarie… |
+| 2026-12-20 22:59:12 | [plantstate](https://crates.io/crates/plantstate) | 0.1.0 | 0 | State machines generated from PlantUML diagrams, with nested states, orthogonal… |
+| 2026-12-20 22:59:13 | [plantstate-puml](https://crates.io/crates/plantstate-puml) | 0.1.0 | 0 | Parser for the state diagram subset of PlantUML, used by plantstate |
+| 2026-12-20 22:59:15 | [plantstate-build](https://crates.io/crates/plantstate-build) | 0.1.0 | 0 | Generates plantstate state machines from PlantUML diagrams in a build script |
+| 2026-12-20 22:59:45 | [enmorph-dict-en](https://crates.io/crates/enmorph-dict-en) | 0.1.0 | 0 | English dictionary for the enMorph morphological analyzer, built from Wiktionar… |
+| 2026-12-20 22:59:49 | [enmorph](https://crates.io/crates/enmorph) | 0.1.0 | 0 | Fast English morphological analyzer: lemmas, Universal Dependencies features an… |
+| 2026-12-20 23:04:12 | [xlsynth-pir-opt](https://crates.io/crates/xlsynth-pir-opt) | 0.95.0 | 0 | Analyses and optimization passes for XLS PIR |
+| 2026-12-20 23:08:33 | [maui_renderer_coregraphics](https://crates.io/crates/maui_renderer_coregraphics) | 0.9.3 | 0 | Core Graphics rendering for MAUI scenes |
+| 2026-12-20 23:11:09 | [ui_any](https://crates.io/crates/ui_any) | 0.1.0 | 0 | Any byte-size integers, based on `zerocopy` crate. |
+| 2026-12-20 23:11:12 | [reforge-kernel-img-conf](https://crates.io/crates/reforge-kernel-img-conf) | 0.1.0 | 0 | Inspect Debian kernel-img.conf settings and warnings as parsed by linux-base wi… |
+| 2026-12-20 23:14:26 | [hegel-flags-eval](https://crates.io/crates/hegel-flags-eval) | 0.1.0-alpha.1 | 0 | Local feature flag evaluation for Hegel (hegel-flags-eval) |
+| 2026-12-20 23:18:48 | [hegel-flags](https://crates.io/crates/hegel-flags) | 0.1.0-alpha.1 | 0 | Local feature flag evaluation for Hegel (hegel-flags) |
 
 ## Data source
 

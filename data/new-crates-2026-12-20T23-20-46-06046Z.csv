@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T22:22:11.37567Z,reforge-debconf-cache,0.1.0,0,0,,"Preview save and removal attempts, failure status and dirty flags during Debian debconf cache shutdown."
+2026-12-20T22:23:05.009506Z,confium-hqc,0.10.14,0,0,https://github.com/confium/confium,HQC (FIPS 207) post-quantum KEM support — the standard parameter sets HQC-128/192/256
+2026-12-20T22:23:58.378398Z,mcbtodo-local,0.7.3,0,0,https://github.com/MCB-SMART-BOY/mcbtodo,Core-owned offline Markdown execution and terminal adapters for mcbtodo.
+2026-12-20T22:24:58.087144Z,bspline-basis,0.2.0,0,0,,A b-spline basis library aimed at scientific computing
+2026-12-20T22:28:44.130006Z,nak-markdown,0.2.0,0,0,https://github.com/nak-labs/nak,"Shared #![no_std] Markdown parser, link resolver, and nak-ui renderer for nak."
+2026-12-20T22:31:31.816751Z,rattle-anything,0.1.0,0,0,https://github.com/fatihuzuntas/rattle-anything,"Port code to Rattle, compare it against the original, then prove its contracts (unofficial)."
+2026-12-20T22:31:50.59331Z,minimini-core,0.1.0,0,0,https://github.com/blam23/minimini,"Fast, LLM-free compaction of agent conversation histories"
+2026-12-20T22:33:10.69321Z,nc-serialization,0.5.0-alpha.1,0,0,https://github.com/NeoCogi/neocogi-com,Native COM serialization plugin with built-in NCB and JSON formats
+2026-12-20T22:33:43.197223Z,reforge-update-rc-d,0.1.0,0,0,,Read Default-Start and Default-Stop runlevels from SysV init scripts using Debian update-rc.d parsing rules.
+2026-12-20T22:41:30.117874Z,pivry,0.0.0,0,0,https://github.com/pfmooney/pivry,SSH agent and command-line toolkit for PIV smart cards (name reservation)
+2026-12-20T22:41:33.687397Z,yampdf,0.15.0,0,0,,"YamPdf core — neutral contract v0, CDP render over the pinned headless engine, lopdf PDF ops, imposition, C ABI + worker transport."
+2026-12-20T22:46:16.608441Z,reforge-deb-systemd-invoke,0.1.0,0,0,,Explain why Debian deb-systemd-invoke selects or skips a unit for start or restart from recorded systemctl results.
+2026-12-20T22:47:00.821022Z,rowpact-core,0.1.0,0,0,https://github.com/Vicente-Alejandro/rowpact,"Streaming data-contract validation, profiling, and PII detection core for rowpact"
+2026-12-20T22:47:04.585289Z,gpui-native-look-core,0.1.0,0,0,https://tangled.org/alex.sorlie.io/gpui-native-look,"Platform detection, metrics, palettes, and system preferences for GPUI apps"
+2026-12-20T22:47:18.854854Z,gpui-native-look-chrome,0.1.0,0,0,https://tangled.org/alex.sorlie.io/gpui-native-look,Native window chrome and desktop integration for GPUI
+2026-12-20T22:47:55.065766Z,rowpact-cli,0.1.0,0,0,https://github.com/Vicente-Alejandro/rowpact,Command-line interface for rowpact data-contract validation and profiling
+2026-12-20T22:48:35.764833Z,rust-mcp-warp,0.1.0,0,0,https://github.com/rust-mcp-stack/rust-mcp-sdk,Warp integration for building MCP servers with rust-mcp-sdk
+2026-12-20T22:49:07.947874Z,rust-mcp-rocket,0.1.0,0,0,https://github.com/rust-mcp-stack/rust-mcp-sdk,Rocket integration for building MCP servers with rust-mcp-sdk
+2026-12-20T22:49:47.411982Z,rust-mcp-poem,0.1.0,0,0,https://github.com/rust-mcp-stack/rust-mcp-sdk,Poem integration for building MCP servers with rust-mcp-sdk
+2026-12-20T22:50:05.887395Z,gpui-native-look-kit,0.1.0,0,0,https://tangled.org/alex.sorlie.io/gpui-native-look,Native-look surfaces for GPUI Component 1.0
+2026-12-20T22:50:17.911436Z,gpui-native-look,0.1.0,0,0,https://tangled.org/alex.sorlie.io/gpui-native-look,Desktop-native appearance and integration for GPUI apps
+2026-12-20T22:58:12.478291Z,reforge-ispell-wrapper,0.1.0,0,0,,Preview the spellchecker options Debian ispell-wrapper derives from dictionaries-common metadata.
+2026-12-20T22:59:12.999589Z,plantstate,0.1.0,0,0,https://github.com/Faaux/plantstate,"State machines generated from PlantUML diagrams, with nested states, orthogonal regions and deferred events"
+2026-12-20T22:59:13.72475Z,plantstate-puml,0.1.0,0,0,https://github.com/Faaux/plantstate,"Parser for the state diagram subset of PlantUML, used by plantstate"
+2026-12-20T22:59:15.859472Z,plantstate-build,0.1.0,0,0,https://github.com/Faaux/plantstate,Generates plantstate state machines from PlantUML diagrams in a build script
+2026-12-20T22:59:45.846019Z,enmorph-dict-en,0.1.0,0,0,https://github.com/SergeyShk/enMorph,"English dictionary for the enMorph morphological analyzer, built from Wiktionary and a treebank"
+2026-12-20T22:59:49.997182Z,enmorph,0.1.0,0,0,https://github.com/SergeyShk/enMorph,"Fast English morphological analyzer: lemmas, Universal Dependencies features and inflection"
+2026-12-20T23:04:12.506615Z,xlsynth-pir-opt,0.95.0,0,0,https://github.com/xlsynth/xlsynth-crate,Analyses and optimization passes for XLS PIR
+2026-12-20T23:08:33.905565Z,maui_renderer_coregraphics,0.9.3,0,0,https://github.com/maui-rs/maui,Core Graphics rendering for MAUI scenes
+2026-12-20T23:11:09.809232Z,ui_any,0.1.0,0,0,https://github.com/KirillAldashkin/ui_any,"Any byte-size integers, based on `zerocopy` crate."
+2026-12-20T23:11:12.569303Z,reforge-kernel-img-conf,0.1.0,0,0,,Inspect Debian kernel-img.conf settings and warnings as parsed by linux-base without changing kernel links.
+2026-12-20T23:14:26.88937Z,hegel-flags-eval,0.1.0-alpha.1,0,0,https://github.com/hegel-sh/hegel-flags-rust,Local feature flag evaluation for Hegel (hegel-flags-eval)
+2026-12-20T23:18:48.06645Z,hegel-flags,0.1.0-alpha.1,0,0,https://github.com/hegel-sh/hegel-flags-rust,Local feature flag evaluation for Hegel (hegel-flags)
