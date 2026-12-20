@@ -1,0 +1,29 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T17:27:35.015812Z,ruin-macros,0.185.1,0,0,https://github.com/Azazel-Labs/Ruin,"Part of Ruin, a fast UI system styled with HTML and CSS conventions: the ui!, scene! and css! macros. Depend on ruin with its `widgets` feature, which brings in all of Ruin."
+2026-12-20T17:29:44.067845Z,name-that-hash,2.0.0-alpha.1,0,0,https://github.com/bee-san/Name-That-Hash,The Modern Hash Identification System
+2026-12-20T17:32:12.929099Z,kextra,0.1.0,0,0,,Kodumaro extra resources over std
+2026-12-20T17:33:31.000078Z,arrolio,0.1.1,0,0,https://github.com/arrolio/arrolio-rs,"Arrolio paged-media engine: Content, LayoutSpec, PSM, PPS models, diagnostics and registries (engine, text and renderers as modules)"
+2026-12-20T17:34:53.988993Z,qrcheck,0.1.0,0,0,https://github.com/vividqr/qrcheck,"Check QR codes in images, PDFs and sampled video frames."
+2026-12-20T17:41:03.992015Z,claas,0.0.0,0,0,https://github.com/SantaClaas/claas.dev,"Checks a repository's Rust for rules Clippy has no lint for, and its Cargo, cargo-deny and typos settings against the shared ones."
+2026-12-20T17:41:59.135187Z,calck-core,0.3.0,0,0,https://github.com/EdwinAbreu47/CALCK,Reference implementation of CAP Auth Lock (CALCK) v1
+2026-12-20T17:44:04.270027Z,mitsuami-win32,2.6.0,0,0,https://github.com/Roboport-Tecnologia/mitsuami,"Win32 (classic Windows controls) backend for mitsuami, without the Windows App Runtime"
+2026-12-20T17:46:24.919426Z,sylumo-core,0.1.0-alpha,0,0,https://github.com/sylumo/sylumo,Sylumo core types
+2026-12-20T17:46:51.041024Z,sylumo-draw,0.1.0-alpha,0,0,https://github.com/sylumo/sylumo,"Sylumo layout, paint services, and text"
+2026-12-20T17:47:00.497944Z,sylumo-ui,0.1.0-alpha,0,0,https://github.com/sylumo/sylumo,Sylumo widgets and UI runtime types
+2026-12-20T17:47:11.943408Z,sylumo-platform,0.1.0-alpha,0,0,https://github.com/sylumo/sylumo,Sylumo platform trait
+2026-12-20T17:47:18.943175Z,sylumo-x11,0.1.0-alpha,0,0,https://github.com/sylumo/sylumo,Sylumo sylumo-x11 backend
+2026-12-20T17:48:42.494843Z,goodbase-client,0.1.0-alpha.1,0,0,,Shared Rust API client SDK for Goodbase
+2026-12-20T17:50:21.837547Z,ruin,0.185.1,0,0,https://github.com/Azazel-Labs/Ruin,"Ruin, a fast UI system for games and apps, styled with HTML and CSS conventions and built for agents to write"
+2026-12-20T17:50:52.857604Z,schemd-core,0.1.0,0,0,https://github.com/schemd/core-rs,"Native schemd parser, connectivity analysis and SVG compiler"
+2026-12-20T17:51:29.608687Z,goodbase-gpui,0.1.0-alpha.1,0,0,,"Upstream GoodBase GPUI desktop shell, reactive queries, and auth runtime"
+2026-12-20T17:52:25.80063Z,taktsim-adapters,0.2.0,0,0,https://github.com/taktsim/taktsim,Data adapters behind Cargo features: CSV of measured line data. Internal part of taktsim; API may change before 1.0.
+2026-12-20T17:55:54.041615Z,cargo-rune-pkg,0.1.1,0,0,https://github.com/andeya/ander,"Cargo subcommand for packaging Rune applications on macOS, Windows, Linux, Android, iOS and Web"
+2026-12-20T17:57:38.264103Z,mocktrap-core,0.2.0,0,0,https://github.com/realUdachnik/mocktrap,"Core AST diff-scoping, rules, and anti-gaming engine for mocktrap"
+2026-12-20T17:58:06.326515Z,mocktrap,0.2.0,0,0,https://github.com/realUdachnik/mocktrap,Diff-scoped Rust Tree-sitter AST and sandboxed mutation gate to stop AI agents from faking green tests
+2026-12-20T18:05:11.116107Z,catchlight-diff,0.0.0,0,0,https://github.com/hyperlogue/catchlight,Reserves the name for Catchlight; the first release follows
+2026-12-20T18:05:13.165371Z,catchlight-extension-scene,0.0.0,0,0,https://github.com/hyperlogue/catchlight,Reserves the name for Catchlight; the first release follows
+2026-12-20T18:08:58.894662Z,pogoro,0.4.0,0,0,,Rust SDK for Pogoro: run commands on remote CPUs and GPUs with one call
+2026-12-20T18:11:20.070312Z,i18next,0.1.0,0,0,https://github.com/Abdulmoueed6Alvi/i18next-rs,"A port of i18next to Rust: the same translation JSON files, plurals, context, interpolation, nesting and fallbacks, checked call by call against i18next itself."
+2026-12-20T18:15:34.823636Z,meros-graph,0.1.0,0,0,https://github.com/MCB-SMART-BOY/meros,"Validate typed records and named relation instances, then select reference-closed subgraphs with no_std and alloc"
+2026-12-20T18:16:50.831218Z,verbaflow,0.0.1,0,0,https://github.com/vexa-cx/verbaflow,"A AI-powered translation crate for Rust that turns text into a fluid, real-time multilingual experience."
+2026-12-20T18:18:26.478557Z,elephc-memoir,0.0.0,0,0,https://github.com/illegalstudio/elephc,Shared memory-management emitters and eval ownership protocols for Elephc. This placeholder reserves the name for the first release from the Elephc repository.
