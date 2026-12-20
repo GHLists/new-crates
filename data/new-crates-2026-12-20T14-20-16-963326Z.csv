@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T13:21:12.384572Z,sparse-gf-capi,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"C API for sparse-gf: IR basis, DLR and sparse sampling"
+2026-12-20T13:22:24.380771Z,prl_layout,0.1.3,0,0,https://github.com/jsinger67/prl,Parse tree visualization for 'prl': lays parse trees out and renders them as SVG
+2026-12-20T13:24:09.858714Z,nsh-icons-token-branded-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Web3 Icons Branded for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T13:26:49.993194Z,kotlin-script,0.1.0,0,0,,"Lightweight Kotlin-style embedded script engine with REPL, test runner, cooperative coroutines, and sandbox-safe stdlib plugins"
+2026-12-20T13:30:15.139983Z,locksley-build,0.0.1,0,0,https://github.com/BalduinLandolt/locksley,Build-script helper of Locksley: Rust stubs for an app's JS action functions.
+2026-12-20T13:30:16.217541Z,locksley-syntax,0.0.1,0,0,https://github.com/BalduinLandolt/locksley,"Parser, AST and printer for Locksley templates."
+2026-12-20T13:30:19.007751Z,locksley-fmt,0.0.1,0,0,https://github.com/BalduinLandolt/locksley,Formatter for Locksley templates.
+2026-12-20T13:30:19.980323Z,locksley-macros,0.0.1,0,0,https://github.com/BalduinLandolt/locksley,The html! and js! procedural macros of Locksley.
+2026-12-20T13:30:21.932926Z,locksley,0.0.1,0,0,https://github.com/BalduinLandolt/locksley,"HTML templates for Rust with compile-time checks, derived from Maud."
+2026-12-20T13:30:23.490741Z,flashbrowse,1.13.0,0,0,https://github.com/nhrbuilds/flashbrowse,"Browser controller and MCP server for LLM agents, over Chrome DevTools Protocol or Firefox WebDriver BiDi"
+2026-12-20T13:31:07.321988Z,gainwire,0.1.0,0,0,https://github.com/divanvisagie/Gainwire,"A digital guitar amp for Linux: plug in, then wire up gain, EQ and waveshaping nodes instead of simulated tubes"
+2026-12-20T13:34:06.613754Z,locksley-cli,0.0.1,0,0,https://github.com/BalduinLandolt/locksley,"The locksley command line tool (formatter; check, list and migrate planned)."
+2026-12-20T13:34:09.265022Z,nsh-icons-token-branded-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Web3 Icons Branded for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T13:39:15.53348Z,swarm-odds-core,0.1.1,0,0,https://github.com/BOBER3r/swarm-odds,"Library behind swarm-odds: Polymarket and news clients, an OpenAI-compatible streaming client with cost metering, and a persona swarm that prices prediction markets"
+2026-12-20T13:39:18.333378Z,swarm-odds,0.1.1,0,0,https://github.com/BOBER3r/swarm-odds,MCP server + CLI: a swarm of cheap LLM agents pricing live prediction markets
+2026-12-20T13:42:29.409715Z,axum-oidc-auth,0.1.0,0,0,https://github.com/aellwein/axum-oidc-auth,OpenID Connect for Axum: bearer token validation and browser login with PKCE and encrypted sessions
+2026-12-20T13:44:08.876003Z,nsh-icons-token-branded,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Web3 Icons Branded for NSH: publisher SVG documents and static poses
+2026-12-20T13:46:18.212986Z,jacket-split,0.6.2,0,0,https://github.com/sirawitphaopha/jacket-split,"Cut portrait posters out of wide digital DVD/Blu-ray jacket images. Finds the spine and the front cover from the pixels alone, and tells you how sure it is. Trained on digital Japanese adult video (J…"
+2026-12-20T13:52:53.50035Z,ember-cache,0.2.0,0,0,https://github.com/cesarzambranod/ember,"Redis-inspired, shard-partitioned in-memory engine in Rust (tokio) with RESP framing, TTL expiration and atomic counters."
+2026-12-20T13:53:50.524706Z,apex-ui-macros,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 过程宏：UI 视图、组件与响应式声明的 derive 宏实现。
+2026-12-20T13:53:59.433Z,apex-ui-icons,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 图标库：no_std 的 360+ Lucide 图标几何、元数据与图标字体解析。
+2026-12-20T13:54:07.979735Z,apex-ui-notify,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 通知与 Toast 模块：通知数据结构与内存通知中心。
+2026-12-20T13:54:09.452664Z,nsh-icons-catalog,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,"Catalog of license-approved publisher icon collections for Native Shell, offline and feature-gated"
+2026-12-20T13:54:31.664233Z,apex-ui-base,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 基础层：核心几何/色彩/定点数、结构化日志、保留式场景图、Markdown 解析与矢量画布。
+2026-12-20T13:55:00.592233Z,apex-ui-render,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 渲染层：wgpu GPU 渲染后端与确定性 CPU 软件光栅后端。
+2026-12-20T14:04:21.475851Z,apex-ui-desktop,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 桌面平台适配层：跨平台窗口/事件/无障碍/系统服务与 Windows/macOS 原生桥。
+2026-12-20T14:05:53.406929Z,diskx,0.3.0,0,0,https://github.com/hariharen9/Diskx,High-performance filesystem intelligence CLI (NTFS MFT powered)
+2026-12-20T14:09:56.415163Z,markforge,0.1.0,0,0,https://github.com/ashhal-kaleem/markitdown-rs,"Convert documents (PDF, Office, HTML, CSV, JSON and more) to Markdown for LLMs and RAG pipelines. A fast, single-binary Rust reimplementation inspired by Microsoft's MarkItDown."
+2026-12-20T14:11:54.694892Z,cargo-depdiet,1.0.0,0,0,https://github.com/suryakumar-ravi/cargo-depdiet,Test dependency reductions and measure their impact on clean Rust builds
+2026-12-20T14:12:06.483157Z,xjtu-login-core,0.1.0,0,0,https://github.com/haiziyao/xjtu-olympus,XJTU account sessions and authenticated HTTP access over Direct and WebVPN
+2026-12-20T14:14:15.558252Z,tc-dogrula,1.0.1,0,0,https://github.com/omerfatihozdemir3866-cyber/tc-dogrula,TC Kimlik numarası doğrulama
+2026-12-20T14:14:53.820085Z,cstree_event,0.15.0,0,0,https://github.com/domenicquirl/cstree,Event-based parsing utilities with first-class support for cstree concrete syntax trees
+2026-12-20T14:15:06.383747Z,apex-ui,0.1.0,0,0,https://github.com/nianliu-wjj/apex,Apex 引擎层：原生优先、零 WebView 的跨平台 Rust 桌面 UI 框架。

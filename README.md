@@ -8,73 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 13:19 UTC
+## Latest list — 2026-12-20 14:20 UTC
 
-New crates published between 2026-12-20 12:23 UTC and 2026-12-20 13:19 UTC.
+New crates published between 2026-12-20 13:19 UTC and 2026-12-20 14:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T13-19-26-524188Z.csv)
+[Full CSV](data/new-crates-2026-12-20T14-20-16-963326Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 12:26:55 | [rangeway](https://crates.io/crates/rangeway) | 0.1.0 | 0 | Serve a chunked remote file as a local HTTP URL with exact Range support |
-| 2026-12-20 12:27:05 | [pii-shield](https://crates.io/crates/pii-shield) | 0.2.0 | 0 | Local LLM proxy that redacts PII and secrets before requests leave your machine |
-| 2026-12-20 12:27:11 | [nsh-icons-noto-part3](https://crates.io/crates/nsh-icons-noto-part3) | 0.1.0 | 0 | Noto Emoji for NSH: publisher SVG documents and static poses (part 3/3) |
-| 2026-12-20 12:27:24 | [nsh-icons-noto](https://crates.io/crates/nsh-icons-noto) | 0.1.0 | 0 | Noto Emoji for NSH: publisher SVG documents and static poses |
-| 2026-12-20 12:27:27 | [nsh-icons-openmoji-part1](https://crates.io/crates/nsh-icons-openmoji-part1) | 0.1.0 | 0 | OpenMoji for NSH: publisher SVG documents and static poses (part 1/2) |
-| 2026-12-20 12:27:28 | [org-linter](https://crates.io/crates/org-linter) | 0.1.0 | 0 | A markdownlint-style linter for org-mode files |
-| 2026-12-20 12:27:30 | [nsh-icons-openmoji-part2](https://crates.io/crates/nsh-icons-openmoji-part2) | 0.1.0 | 0 | OpenMoji for NSH: publisher SVG documents and static poses (part 2/2) |
-| 2026-12-20 12:27:40 | [nsh-icons-openmoji](https://crates.io/crates/nsh-icons-openmoji) | 0.1.0 | 0 | OpenMoji for NSH: publisher SVG documents and static poses |
-| 2026-12-20 12:29:37 | [strucio-core](https://crates.io/crates/strucio-core) | 0.1.0 | 0 | Core Rust data model, format parsers/writers, and trajectory indexing for struc… |
-| 2026-12-20 12:29:53 | [strucio-async](https://crates.io/crates/strucio-async) | 0.1.0 | 0 | Bounded 3-stage asynchronous structure export pipeline and streaming writer for… |
-| 2026-12-20 12:29:57 | [strucio-wire](https://crates.io/crates/strucio-wire) | 0.1.0 | 0 | Binary wire protocol (CWB1/CWS1 + qdelta16-split-v1) codec for fast structure t… |
-| 2026-12-20 12:30:07 | [strucio-cli](https://crates.io/crates/strucio-cli) | 0.1.0 | 0 | Standalone high-performance CLI for inspecting, slicing, and converting chemica… |
-| 2026-12-20 12:34:12 | [nsh-icons-thesvg-color-part1](https://crates.io/crates/nsh-icons-thesvg-color-part1) | 0.1.1 | 0 | theSVG Color for NSH: publisher SVG documents and static poses (part 1/4) |
-| 2026-12-20 12:34:13 | [throttled-log](https://crates.io/crates/throttled-log) | 0.1.0 | 0 | Throttled logging macros. |
-| 2026-12-20 12:35:27 | [claude-limit-saver](https://crates.io/crates/claude-limit-saver) | 0.1.0 | 0 | Compress prompts and context so Claude usage limits last longer. Local, private… |
-| 2026-12-20 12:36:02 | [strucio](https://crates.io/crates/strucio) | 0.1.0 | 0 | High-performance computational chemistry structure parser, async exporter, and… |
-| 2026-12-20 12:36:10 | [env-ghost](https://crates.io/crates/env-ghost) | 0.2.0 | 0 | Inject secrets from the OS keychain into a child process — no .env file on disk |
-| 2026-12-20 12:36:19 | [omnix-core](https://crates.io/crates/omnix-core) | 0.1.0 | 0 | Run local conversations with LiteRT-LM or llama.cpp, stream responses and manag… |
-| 2026-12-20 12:37:49 | [corvid-ghostty-vt-sys](https://crates.io/crates/corvid-ghostty-vt-sys) | 0.22.0 | 0 | Raw FFI bindings for libghostty-vt used by Corvid |
-| 2026-12-20 12:37:51 | [corvid-ghostty-vt](https://crates.io/crates/corvid-ghostty-vt) | 0.22.0 | 0 | Safe Rust API for libghostty-vt used by Corvid |
-| 2026-12-20 12:39:11 | [charta-dom](https://crates.io/crates/charta-dom) | 0.1.1 | 0 | Flat-arena HTML5 DOM with explicit node and nesting budgets for the Charta PDF… |
-| 2026-12-20 12:39:46 | [charta-css](https://crates.io/crates/charta-css) | 0.1.1 | 0 | Indexed, Rayon-parallel CSS Paged Media cascade, custom properties, and calc()… |
-| 2026-12-20 12:40:43 | [charta-layout](https://crates.io/crates/charta-layout) | 0.1.0 | 0 | Fragmentation-first HTML+CSS Paged Media layout, tables, Flex/Grid, fonts, and… |
-| 2026-12-20 12:41:27 | [charta-paint](https://crates.io/crates/charta-paint) | 0.1.0 | 0 | Per-page display list builder with PDF/UA semantic tagging for the Charta PDF e… |
-| 2026-12-20 12:42:45 | [charta-pdf-backend](https://crates.io/crates/charta-pdf-backend) | 0.1.0 | 0 | Pure-Rust deterministic PDF, XMP, and PDF/UA-1 accessibility backend for the Ch… |
-| 2026-12-20 12:44:12 | [nsh-icons-thesvg-color-part2](https://crates.io/crates/nsh-icons-thesvg-color-part2) | 0.1.1 | 0 | theSVG Color for NSH: publisher SVG documents and static poses (part 2/4) |
-| 2026-12-20 12:45:38 | [map-rs](https://crates.io/crates/map-rs) | 0.1.0 | 0 | A slippy map for Rust apps, without a UI framework: a Web Mercator view, map ti… |
-| 2026-12-20 12:50:38 | [vpanel](https://crates.io/crates/vpanel) | 0.1.0 | 0 | Official asynchronous Rust SDK for the vPanel API |
-| 2026-12-20 12:52:04 | [mc-authkit](https://crates.io/crates/mc-authkit) | 1.0.0 | 0 | Pure Rust Minecraft authentication library supporting Microsoft (Device Code &… |
-| 2026-12-20 12:54:12 | [nsh-icons-thesvg-color-part3](https://crates.io/crates/nsh-icons-thesvg-color-part3) | 0.1.1 | 0 | theSVG Color for NSH: publisher SVG documents and static poses (part 3/4) |
-| 2026-12-20 12:54:35 | [cheluck](https://crates.io/crates/cheluck) | 0.1.0 | 0 | A terminal luck game that scores the longest streak in simulated coin flips |
-| 2026-12-20 12:58:30 | [charta-pdf](https://crates.io/crates/charta-pdf) | 0.1.0 | 0 | Pure-Rust, fragmentation-first HTML+CSS Paged Media to PDF engine with PDF/UA-1… |
-| 2026-12-20 12:58:59 | [charta-cli](https://crates.io/crates/charta-cli) | 0.1.0 | 0 | Command-line interface and flamegraph profiler for the Charta HTML+CSS to PDF e… |
-| 2026-12-20 13:00:30 | [mantine-rs](https://crates.io/crates/mantine-rs) | 0.1.0 | 0 | Unofficial native Mantine components for Leptos |
-| 2026-12-20 13:00:31 | [mantine-styles](https://crates.io/crates/mantine-styles) | 0.1.0 | 0 | Bundle Mantine CSS from Rust at build time |
-| 2026-12-20 13:01:06 | [slopsquat-guard](https://crates.io/crates/slopsquat-guard) | 0.2.0 | 0 | Blocks AI-hallucinated (slopsquatted) packages before they are installed |
-| 2026-12-20 13:01:08 | [sparse-gf-base](https://crates.io/crates/sparse-gf-base) | 0.16.1 | 0 | Foundation of the sparse-gf crates: dense containers, parameter checks, error t… |
-| 2026-12-20 13:01:22 | [sparse-gf-sve](https://crates.io/crates/sparse-gf-sve) | 0.16.1 | 0 | Singular value expansion of integral kernels in extended precision, with an ACA… |
-| 2026-12-20 13:02:00 | [sparse-gf-core](https://crates.io/crates/sparse-gf-core) | 0.16.1 | 0 | Core of sparse-gf: statistics, errors, GEMM, fitters, the Basis trait and spars… |
-| 2026-12-20 13:02:11 | [sparse-gf-dlr](https://crates.io/crates/sparse-gf-dlr) | 0.16.1 | 0 | Discrete Lehmann representation (DLR) of imaginary-time Green's functions, part… |
-| 2026-12-20 13:02:20 | [sparse-gf-ir](https://crates.io/crates/sparse-gf-ir) | 0.16.1 | 0 | The IR basis of sparse-gf: the physical kernels, the Fourier transforms of the… |
-| 2026-12-20 13:03:02 | [foctet-ble](https://crates.io/crates/foctet-ble) | 0.9.0 | 0 | Experimental pinned Foctet message channels over Bluetooth Low Energy |
-| 2026-12-20 13:03:03 | [foctet-nan](https://crates.io/crates/foctet-nan) | 0.9.0 | 0 | Experimental pinned Foctet channels over Wi-Fi Aware |
-| 2026-12-20 13:03:09 | [foctet-wifi](https://crates.io/crates/foctet-wifi) | 0.9.0 | 0 | Experimental pinned Foctet channels over temporary Wi-Fi links |
-| 2026-12-20 13:04:11 | [nsh-icons-thesvg-color-part4](https://crates.io/crates/nsh-icons-thesvg-color-part4) | 0.1.1 | 0 | theSVG Color for NSH: publisher SVG documents and static poses (part 4/4) |
-| 2026-12-20 13:05:10 | [cargo-verilemma](https://crates.io/crates/cargo-verilemma) | 0.1.0-alpha.1 | 0 | Cargo subcommand for planning, running and reviewing bounded Rust verification |
-| 2026-12-20 13:11:08 | [sparse-gf](https://crates.io/crates/sparse-gf) | 0.16.1 | 0 | IR basis, DLR and sparse sampling for imaginary-time Green's functions |
-| 2026-12-20 13:13:49 | [flashbrowse-tls](https://crates.io/crates/flashbrowse-tls) | 1.13.0 | 0 | Shared TLS trust configuration for flashbrowse |
-| 2026-12-20 13:14:11 | [nsh-icons-thesvg-color](https://crates.io/crates/nsh-icons-thesvg-color) | 0.1.1 | 0 | theSVG Color for NSH: publisher SVG documents and static poses |
-| 2026-12-20 13:14:37 | [winbelt-core](https://crates.io/crates/winbelt-core) | 0.3.0 | 0 | Core Win32 primitives, UTF-8 normalization, path translation, process/port/lock… |
-| 2026-12-20 13:14:44 | [winbelt-shell](https://crates.io/crates/winbelt-shell) | 0.3.0 | 0 | Fast native POSIX-compatible command engine, pure-Rust Unix builtins, UTF-8 gua… |
-| 2026-12-20 13:14:46 | [flashbrowse-bidi](https://crates.io/crates/flashbrowse-bidi) | 1.13.0 | 0 | Firefox WebDriver BiDi driver for flashbrowse |
-| 2026-12-20 13:14:48 | [winbelt-desktop](https://crates.io/crates/winbelt-desktop) | 0.3.0 | 0 | AppleScript for Windows: native Win32/UIA3 clipboard, window control, PrintWind… |
-| 2026-12-20 13:14:55 | [winbelt-sandbox](https://crates.io/crates/winbelt-sandbox) | 0.3.0 | 0 | Native Windows Kernel AppContainer Seatbelt sandbox, ConPTY background manager,… |
-| 2026-12-20 13:15:03 | [winbelt](https://crates.io/crates/winbelt) | 0.3.0 | 0 | The missing Seatbelt & native Rust runtime for AI agents on Windows. |
-| 2026-12-20 13:15:40 | [flashbrowse-cdp](https://crates.io/crates/flashbrowse-cdp) | 1.13.0 | 0 | Chrome DevTools Protocol client for flashbrowse |
-| 2026-12-20 13:16:51 | [flashbrowse-core](https://crates.io/crates/flashbrowse-core) | 1.13.0 | 0 | Browser sessions, accessibility tree compression and automation primitives for… |
-| 2026-12-20 13:17:26 | [mantine](https://crates.io/crates/mantine) | 0.1.0 | 0 | Unofficial native Mantine components for Leptos |
-| 2026-12-20 13:18:00 | [flashbrowse-mcp](https://crates.io/crates/flashbrowse-mcp) | 1.13.0 | 0 | Model Context Protocol server for flashbrowse |
+| 2026-12-20 13:21:12 | [sparse-gf-capi](https://crates.io/crates/sparse-gf-capi) | 0.16.1 | 0 | C API for sparse-gf: IR basis, DLR and sparse sampling |
+| 2026-12-20 13:22:24 | [prl_layout](https://crates.io/crates/prl_layout) | 0.1.3 | 0 | Parse tree visualization for 'prl': lays parse trees out and renders them as SVG |
+| 2026-12-20 13:24:09 | [nsh-icons-token-branded-part1](https://crates.io/crates/nsh-icons-token-branded-part1) | 0.1.0 | 0 | Web3 Icons Branded for NSH: publisher SVG documents and static poses (part 1/2) |
+| 2026-12-20 13:26:49 | [kotlin-script](https://crates.io/crates/kotlin-script) | 0.1.0 | 0 | Lightweight Kotlin-style embedded script engine with REPL, test runner, coopera… |
+| 2026-12-20 13:30:15 | [locksley-build](https://crates.io/crates/locksley-build) | 0.0.1 | 0 | Build-script helper of Locksley: Rust stubs for an app's JS action functions. |
+| 2026-12-20 13:30:16 | [locksley-syntax](https://crates.io/crates/locksley-syntax) | 0.0.1 | 0 | Parser, AST and printer for Locksley templates. |
+| 2026-12-20 13:30:19 | [locksley-fmt](https://crates.io/crates/locksley-fmt) | 0.0.1 | 0 | Formatter for Locksley templates. |
+| 2026-12-20 13:30:19 | [locksley-macros](https://crates.io/crates/locksley-macros) | 0.0.1 | 0 | The html! and js! procedural macros of Locksley. |
+| 2026-12-20 13:30:21 | [locksley](https://crates.io/crates/locksley) | 0.0.1 | 0 | HTML templates for Rust with compile-time checks, derived from Maud. |
+| 2026-12-20 13:30:23 | [flashbrowse](https://crates.io/crates/flashbrowse) | 1.13.0 | 0 | Browser controller and MCP server for LLM agents, over Chrome DevTools Protocol… |
+| 2026-12-20 13:31:07 | [gainwire](https://crates.io/crates/gainwire) | 0.1.0 | 0 | A digital guitar amp for Linux: plug in, then wire up gain, EQ and waveshaping… |
+| 2026-12-20 13:34:06 | [locksley-cli](https://crates.io/crates/locksley-cli) | 0.0.1 | 0 | The locksley command line tool (formatter; check, list and migrate planned). |
+| 2026-12-20 13:34:09 | [nsh-icons-token-branded-part2](https://crates.io/crates/nsh-icons-token-branded-part2) | 0.1.0 | 0 | Web3 Icons Branded for NSH: publisher SVG documents and static poses (part 2/2) |
+| 2026-12-20 13:39:15 | [swarm-odds-core](https://crates.io/crates/swarm-odds-core) | 0.1.1 | 0 | Library behind swarm-odds: Polymarket and news clients, an OpenAI-compatible st… |
+| 2026-12-20 13:39:18 | [swarm-odds](https://crates.io/crates/swarm-odds) | 0.1.1 | 0 | MCP server + CLI: a swarm of cheap LLM agents pricing live prediction markets |
+| 2026-12-20 13:42:29 | [axum-oidc-auth](https://crates.io/crates/axum-oidc-auth) | 0.1.0 | 0 | OpenID Connect for Axum: bearer token validation and browser login with PKCE an… |
+| 2026-12-20 13:44:08 | [nsh-icons-token-branded](https://crates.io/crates/nsh-icons-token-branded) | 0.1.0 | 0 | Web3 Icons Branded for NSH: publisher SVG documents and static poses |
+| 2026-12-20 13:46:18 | [jacket-split](https://crates.io/crates/jacket-split) | 0.6.2 | 0 | Cut portrait posters out of wide digital DVD/Blu-ray jacket images. Finds the s… |
+| 2026-12-20 13:52:53 | [ember-cache](https://crates.io/crates/ember-cache) | 0.2.0 | 0 | Redis-inspired, shard-partitioned in-memory engine in Rust (tokio) with RESP fr… |
+| 2026-12-20 13:53:50 | [apex-ui-macros](https://crates.io/crates/apex-ui-macros) | 0.1.0 | 0 | Apex 过程宏：UI 视图、组件与响应式声明的 derive 宏实现。 |
+| 2026-12-20 13:53:59 | [apex-ui-icons](https://crates.io/crates/apex-ui-icons) | 0.1.0 | 0 | Apex 图标库：no_std 的 360+ Lucide 图标几何、元数据与图标字体解析。 |
+| 2026-12-20 13:54:07 | [apex-ui-notify](https://crates.io/crates/apex-ui-notify) | 0.1.0 | 0 | Apex 通知与 Toast 模块：通知数据结构与内存通知中心。 |
+| 2026-12-20 13:54:09 | [nsh-icons-catalog](https://crates.io/crates/nsh-icons-catalog) | 0.1.0 | 0 | Catalog of license-approved publisher icon collections for Native Shell, offlin… |
+| 2026-12-20 13:54:31 | [apex-ui-base](https://crates.io/crates/apex-ui-base) | 0.1.0 | 0 | Apex 基础层：核心几何/色彩/定点数、结构化日志、保留式场景图、Markdown 解析与矢量画布。 |
+| 2026-12-20 13:55:00 | [apex-ui-render](https://crates.io/crates/apex-ui-render) | 0.1.0 | 0 | Apex 渲染层：wgpu GPU 渲染后端与确定性 CPU 软件光栅后端。 |
+| 2026-12-20 14:04:21 | [apex-ui-desktop](https://crates.io/crates/apex-ui-desktop) | 0.1.0 | 0 | Apex 桌面平台适配层：跨平台窗口/事件/无障碍/系统服务与 Windows/macOS 原生桥。 |
+| 2026-12-20 14:05:53 | [diskx](https://crates.io/crates/diskx) | 0.3.0 | 0 | High-performance filesystem intelligence CLI (NTFS MFT powered) |
+| 2026-12-20 14:09:56 | [markforge](https://crates.io/crates/markforge) | 0.1.0 | 0 | Convert documents (PDF, Office, HTML, CSV, JSON and more) to Markdown for LLMs… |
+| 2026-12-20 14:11:54 | [cargo-depdiet](https://crates.io/crates/cargo-depdiet) | 1.0.0 | 0 | Test dependency reductions and measure their impact on clean Rust builds |
+| 2026-12-20 14:12:06 | [xjtu-login-core](https://crates.io/crates/xjtu-login-core) | 0.1.0 | 0 | XJTU account sessions and authenticated HTTP access over Direct and WebVPN |
+| 2026-12-20 14:14:15 | [tc-dogrula](https://crates.io/crates/tc-dogrula) | 1.0.1 | 0 | TC Kimlik numarası doğrulama |
+| 2026-12-20 14:14:53 | [cstree_event](https://crates.io/crates/cstree_event) | 0.15.0 | 0 | Event-based parsing utilities with first-class support for cstree concrete synt… |
+| 2026-12-20 14:15:06 | [apex-ui](https://crates.io/crates/apex-ui) | 0.1.0 | 0 | Apex 引擎层：原生优先、零 WebView 的跨平台 Rust 桌面 UI 框架。 |
 
 ## Data source
 
