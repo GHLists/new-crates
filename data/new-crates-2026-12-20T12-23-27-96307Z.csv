@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T11:23:22.450933Z,reforge-debcheckout,0.1.0,0,0,,Preview Debian debcheckout package-name recognition and repository type guesses from raw argument bytes.
+2026-12-20T11:24:07.798146Z,quanttide-operation,0.1.1,0,0,https://github.com/quanttide/quanttide-operation-toolkit,产品运营领域 Rust 语言工具包
+2026-12-20T11:30:51.909966Z,daypilot-sched-lint,0.1.0,0,0,,"Zero-dependency offline Rust CLI to audit daily time-blocked schedules for overlaps, invalid ranges, deep-work fragmentation, zero-buffer transitions, and overbooking."
+2026-12-20T11:31:37.092373Z,genz-lang,0.1.0,0,0,https://github.com/programmersd21/genz-lang,"An esoteric, Gen-Z slang programming language that executes .bruh files"
+2026-12-20T11:32:12.066277Z,elysia,0.1.0-alpha.1,0,0,https://github.com/tyler274/moss-kernel,"Elysia kernel — high-assurance, Linux-compatible Rust OS kernel (evolution of Moss)"
+2026-12-20T11:32:25.970713Z,qrink,2.3.0,0,0,https://github.com/houseme/qrcode-rs,"Generate, inspect, decode and validate QR and Micro QR codes from the command line."
+2026-12-20T11:35:23.171914Z,elysian-realm,0.1.0-alpha.1,0,0,https://github.com/tyler274/elysian-realm,"Elysian-Realm OS stack CLI: LiveUSB builder, declarative ZFS storage provisioner, installer, and NixOS/Elysia tooling"
+2026-12-20T11:36:19.147362Z,reforge-debcommit,0.1.0,0,0,,Preview the Git message and editor request that Debian debcommit derives from a changelog diff.
+2026-12-20T11:40:41.948405Z,wa-otp,0.1.0,0,0,https://github.com/mybooam/wa-rust-api,"Website OTP login codes over the official WhatsApp Business Platform (Cloud API) Authentication templates: CSPRNG codes, HMAC-hashed storage, expiry/attempt/cooldown guards. Not affiliated with Meta…"
+2026-12-20T11:41:07.380166Z,canvat,0.2.0-alpha.5,0,0,https://github.com/chemPolonium/canvat,"Alpha-stage tiny grid-first character GUI framework with Direct2D, vector regions and terminal backends"
+2026-12-20T11:42:05.556642Z,core_indexer,0.17.1,0,0,https://github.com/opticsWolf/coderadar,Core indexing engine for CodeRadar
+2026-12-20T11:42:51.272563Z,meeting-action-lint,0.1.0,0,0,,"Fast zero-dependency CLI linter for Markdown meeting notes: extracts action items and flags missing owners, missing due dates, and vague commitments."
+2026-12-20T11:43:32.732299Z,coderadar,0.17.1,0,0,https://github.com/opticsWolf/coderadar,"Live semantic code graph: CLI, MCP server, and Python bindings"
+2026-12-20T11:47:31.364195Z,reforge-apt-rdepends,0.1.0,0,0,,Render a Debian apt-rdepends console listing for one package from supplied dependency records.
+2026-12-20T11:49:36.416604Z,htoo,0.0.2,0,0,https://github.com/phothinmg/htoo,A Markdown parser and HTML renderer written in Rust.
+2026-12-20T11:50:46.380286Z,philia093,0.1.0-alpha.1,0,0,https://github.com/tyler274/sprout,"PhiLia093 UEFI bootloader — secure boot, Boot-on-ZFS, and core isolation (evolution of Sprout)"
+2026-12-20T11:52:25.711345Z,swipl-embed-sys,11.0.2-1,0,0,https://github.com/exlee/swipl-embed,"Raw FFI declarations for swipl-embed, with a bundled static build of SWI-Prolog"
+2026-12-20T11:52:26.548488Z,swipl-embed-wasm,11.0.2-1,0,0,https://github.com/exlee/swipl-embed,"SWI-Prolog built for wasm32-unknown-emscripten, with an embedded saved state"
+2026-12-20T11:52:28.674277Z,swipl-embed,11.0.2-1,0,0,https://github.com/exlee/swipl-embed,"Embed SWI-Prolog in Rust applications, with SWI-Prolog bundled inside"
+2026-12-20T11:53:07.538238Z,x402-audit-cli,0.1.0,0,0,,"Zero-dependency Rust CLI and SDK for the 4eok x402 Multi-Audit Suite (SPF/DMARC, PostgreSQL lock risk, SaaS churn, HTTPS/TLS headers, npm upgrade break, 8D CAPA, and OSV CVE — x402 USDC on Base + Pol…"
+2026-12-20T11:55:58.275385Z,boatrace-http,0.1.0,0,0,https://github.com/shimomo/boatrace,競艇（ボートレース）のサイトを取得する HTTP の層（ブラウザらしいヘッダ・間隔・取り直し・観測の口）
+2026-12-20T11:55:58.864159Z,boatrace-text,0.1.0,0,0,https://github.com/shimomo/boatrace,競艇（ボートレース）のサイトの文字列を、PHP の関数と同じ規則で変換する（全角・半角、数の読み方）
+2026-12-20T11:55:59.732945Z,boatrace-types,0.1.0,0,0,https://github.com/shimomo/boatrace,競艇（ボートレース）のデータで使う enum と型（場・級別・着順・決まり手・オッズなど）
+2026-12-20T11:56:02.222176Z,boatrace-scraper,0.1.0,0,0,https://github.com/shimomo/boatrace,競艇（ボートレース）の公式サイト（boatrace.jp）から、開催場・出走表・直前情報・オッズ・結果を取得する
+2026-12-20T11:56:03.201632Z,boatrace-scraper-boatcast,0.1.0,0,0,https://github.com/shimomo/boatrace,競艇（ボートレース）のボートキャスト（race.boatcast.jp）から、開催一覧・オリジナル展示・発売票数・オッズを取得する
+2026-12-20T12:00:16.545572Z,enderpin,0.4.1,0,0,https://github.com/aomona/enderpin,Reproducible Minecraft client and server workspaces
+2026-12-20T12:06:10.188318Z,zensr,0.1.0,0,0,https://github.com/imazen/zensr,"Codec-independent JPEG artifact restoration, learned routing, super-resolution, and DCT coefficient projection"
+2026-12-20T12:06:39.862008Z,boatrace,0.1.0,0,0,https://github.com/shimomo/boatrace,競艇（ボートレース）のデータ取得ライブラリ。公式サイトとボートキャストのスクレイパをまとめて使う
+2026-12-20T12:09:11.470216Z,kitsune-rs,0.1.0,0,0,https://github.com/vibschdin/kitsune-rs,"High-performance Rust implementation of Kitsune: an online, unsupervised network intrusion detection system (NIDS) based on an ensemble of autoencoders (AfterImage + KitNET)."
+2026-12-20T12:10:11.853886Z,reforge-debdiff-files,0.1.0,0,0,,Normalize dpkg-deb -c payload listings for Debian debdiff comparisons with optional directory filtering.
+2026-12-20T12:14:58.987621Z,pqc-ast,0.5.0,0,0,https://github.com/raghavkhandal72-coder/pqc-ast,Tree-sitter AST scanner that inventories quantum-vulnerable and weak cryptography and emits SARIF and CycloneDX CBOM reports
+2026-12-20T12:15:21.437246Z,agent-security-suite-policy,0.2.0,0,0,https://github.com/raghavkhandal72-coder/agent-security-suite,Shared policy.toml parsing and hash-chained audit log for agent-security-suite
+2026-12-20T12:15:31.515005Z,mcp-keepalive,0.2.0,0,0,https://github.com/raghavkhandal72-coder/mcp-keepalive,Zero-config hot-reload and session rehydration proxy for Model Context Protocol (MCP) servers
+2026-12-20T12:15:47.604395Z,mcp-lock,0.2.0,0,0,https://github.com/raghavkhandal72-coder/agent-security-suite,Lockfile for MCP tool schemas — blocks silent tool-description rug-pulls
+2026-12-20T12:15:57.174481Z,saas-pricing-lint,0.1.0,0,0,,"Zero-dependency offline Rust CLI to audit SaaS pricing tiers, annual discount structure, value metrics, positioning clarity, and TAM/SAM/SOM consistency."
+2026-12-20T12:17:07.383134Z,nolik-protocol,0.13.1,0,0,https://gitlab.com/cnfy/nolik,"The Nolik protocol: end-to-end encrypted messaging carried by ordinary email. The core and the form of a message, with no input or output; unaudited"
+2026-12-20T12:17:11.07236Z,nolik-mail,0.10.0,0,0,https://gitlab.com/cnfy/nolik,"The mail of Nolik without input or output: a letter as it is written and read, and the talk with a mail server as bytes to send and bytes that came; unaudited"
+2026-12-20T12:17:12.404192Z,nolik-store,0.10.0,0,0,https://gitlab.com/cnfy/nolik,"The store of a Nolik zone on disk: the state of the core and what a chat keeps, sealed under the store key; unaudited"
+2026-12-20T12:17:16.874414Z,nolik-client,0.27.1,0,0,https://gitlab.com/cnfy/nolik,"Nolik as an app calls it: an account on a device with its store, its chat and its mail, in types that also cross to Swift; unaudited"
+2026-12-20T12:17:20.364207Z,nolik,0.15.1,0,0,https://gitlab.com/cnfy/nolik,"Nolik: end-to-end encrypted messaging carried by ordinary email. The protocol, the mail, the store and the calls of an app under one name; unaudited"
