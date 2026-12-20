@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-19T23:22:31.641565Z,qx-locale,0.1.0,0,0,https://github.com/mcmineleng/qx-locale,轻量本地化(i18n)库：TOML 源 + MessagePack 二进制，提供 rlib 与 cdylib两种形态
+2026-12-19T23:24:08.535029Z,nsh-icons-withicons-liquid,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Liquid for NSH: publisher SVG documents and static poses
+2026-12-19T23:29:31.494357Z,verin-solving,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: solving equations, certified by substitution. No stability promise; depend on the verin crate instead."
+2026-12-19T23:30:47.469316Z,personafile-core,0.1.0,0,0,https://github.com/Personafile/personafile-core,"Reusable, host-independent Rust library for parsing, inspecting, resolving, and composing Personafile (PFS) documents."
+2026-12-19T23:34:08.629465Z,nsh-icons-withicons-lunar,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Lunar for NSH: publisher SVG documents and static poses
+2026-12-19T23:34:27.299991Z,knowledge-architect-local-state,0.0.0,0,0,https://github.com/teoboutin/knowledge-architect,"Placeholder of a crate of knowledge-architect, published at its next release"
+2026-12-19T23:34:30.443637Z,knowledge-architect-execution,0.0.0,0,0,https://github.com/teoboutin/knowledge-architect,"Placeholder of a crate of knowledge-architect, published at its next release"
+2026-12-19T23:34:33.177043Z,knowledge-architect-journal,0.0.0,0,0,https://github.com/teoboutin/knowledge-architect,"Placeholder of a crate of knowledge-architect, published at its next release"
+2026-12-19T23:34:43.008354Z,lensquery,0.1.0,0,0,https://github.com/mihovilrak/lensquery,"Offline full-text search over the text inside your images. One binary, SQLite FTS5, no server."
+2026-12-19T23:35:26.910504Z,pfdom,0.1.0,0,0,https://github.com/Personafile/pfdom,Personafile Document Object Model (PFDOM) and pluggable PFRenderer built on personafile-core.
+2026-12-19T23:35:27.189974Z,reforge-dpkg-shlibdeps-filter,0.1.0,0,0,,Preview dpkg-shlibdeps package exclusions and duplicate filtering across Debian dependency fields.
+2026-12-19T23:36:13.234572Z,personafile,0.1.0,0,0,https://github.com/Personafile/personafile-cli,"Official Personafile (PERSONAFILE/1.0) command-line tool (`personafile`, alias `pf`) and MCP server for humans and AI agents."
+2026-12-19T23:37:41.725232Z,rustango-oidc-provider,0.1.0,0,0,https://github.com/ujeenet/rustango-oidc-provider,A multi-tenant OpenID Connect provider (authorization code + PKCE) for rustango apps
+2026-12-19T23:37:44.202294Z,netoxide-schema,0.1.1,0,0,https://github.com/matthart1983/netoxide,"Typed Netoxide config: parsing, validation and JSON Schema"
+2026-12-19T23:37:47.861669Z,netoxide-client,0.1.1,0,0,https://github.com/matthart1983/netoxide,"A small HTTP client for oxd: its Unix socket, or HTTPS from another machine"
+2026-12-19T23:37:52.779843Z,netoxide-nft,0.1.1,0,0,https://github.com/matthart1983/netoxide,Compiles a Netoxide config to a ruleset and renders it as libnftables JSON
+2026-12-19T23:37:55.998759Z,netoxide-services,0.1.1,0,0,https://github.com/matthart1983/netoxide,Renders the config's DNS and DHCP settings for the program that serves them
+2026-12-19T23:38:01.224884Z,netoxide-explain,0.1.1,0,0,https://github.com/matthart1983/netoxide,Evaluates one packet against a compiled Netoxide ruleset
+2026-12-19T23:39:37.478903Z,verin-units,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,"Internal part of Verin: dimensions, quantities, and SI units. No stability promise; depend on the verin crate instead."
+2026-12-19T23:43:02.793792Z,netoxide-plan,0.1.1,0,0,https://github.com/matthart1983/netoxide,"Diff between two Netoxide configs, and which flows change verdict"
+2026-12-19T23:44:07.846555Z,nsh-icons-withicons-luxe,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Luxe for NSH: publisher SVG documents and static poses
+2026-12-19T23:44:35.368374Z,kipple,0.1.0,0,0,https://github.com/ruivieira/kipple,"Snippet manager: executable files as templates, filled in through a TUI form"
+2026-12-19T23:45:14.558142Z,inth,0.1.0,0,0,https://github.com/inthhq/inth,Async Inth client for checking consent and linking signed-in users on a Rust server
+2026-12-19T23:45:39.991678Z,katana-render-mermaid,0.4.26,0,0,https://github.com/HiroyukiFuruno/katana-render-mermaid,KatanA Mermaid and ZenUML rendering engine.
+2026-12-19T23:46:36.211115Z,botunda-core,0.1.0,0,0,https://github.com/shorterloop/botunda,An embeddable multi-agent discussion and decision log backed by SQLite
+2026-12-19T23:47:20.706749Z,kindware-core,0.2.0,0,0,,"The shared spine of the Kindware tools: findings, severity, baselines, one exit-code contract and the common command-line flags"
+2026-12-19T23:49:27.989435Z,triplelight-iri,0.1.0,0,0,https://github.com/odysa/triplelight,TripleLight's RFC 3987 IRI validation and RFC 3986 reference resolution
+2026-12-19T23:49:29.697052Z,triplelight-rdf,0.1.0,0,0,https://github.com/odysa/triplelight,"TripleLight's RDF term types: IRIs, blank nodes, literals, variables, triples and quads"
+2026-12-19T23:49:31.709971Z,triplelight-core,0.1.0,0,0,https://github.com/odysa/triplelight,Shared types and storage traits of TripleLight
+2026-12-19T23:49:33.727565Z,triplelight-plan,0.1.0,0,0,https://github.com/odysa/triplelight,TripleLight query planning: statistics and cost-based join ordering
+2026-12-19T23:49:33.995452Z,triplelight-rdfs,0.1.0,0,0,https://github.com/odysa/triplelight,Read-only RDFS graph inference for TripleLight
+2026-12-19T23:49:47.903171Z,verin,0.0.1,0,0,https://github.com/Sharom-Labs/Verin,A computer algebra system with exact results and Lean certificates. An early preview: the API is not stable.
+2026-12-19T23:53:50.473794Z,netoxide-import,0.1.1,0,0,https://github.com/matthart1983/netoxide,Translates a pfSense config.xml into a Netoxide config and a report
+2026-12-19T23:54:08.860386Z,nsh-icons-withicons-pastel,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Pastel for NSH: publisher SVG documents and static poses
+2026-12-19T23:54:55.979653Z,fail-anything,0.1.2,0,0,https://github.com/JrrrGent/fail-anything,Run a command under observed faults and replay the evidence
+2026-12-19T23:56:45.06494Z,connectllm-provider-kit,0.3.0,0,0,https://github.com/Epistates/connectllm,Adapter development utilities for third-party ConnectLLM providers.
+2026-12-19T23:56:51.531184Z,connectllm-conformance,0.3.0,0,0,https://github.com/Epistates/connectllm,Reusable offline provider contract checks and HTTP fixtures for ConnectLLM adapters.
+2026-12-19T23:58:10.073279Z,laolaolulu-serialport,0.1.1,0,0,https://github.com/laolaolulu/SerialPortHelper,Unified Windows x64 SDK for serial-port monitoring and virtual serial ports
+2026-12-19T23:59:14.703531Z,reforge-dpkg-testsuite,0.1.0,0,0,,Preview the Testsuite and Testsuite-Triggers fields dpkg-source writes for Debian autopkgtest metadata.
+2026-12-19T23:59:26.909095Z,sei-claude-agent-sdk,1.0.0,0,0,https://github.com/seidotdev/claude-agent-sdk-rust,"Async Rust SDK for the Claude Code CLI: streaming agent turns, tool use, and sessions."
+2026-12-19T23:59:56.806088Z,triplelight-shacl,0.1.0,0,0,https://github.com/odysa/triplelight,SHACL Core validation for TripleLight
+2026-12-20T00:03:12.935595Z,netoxide-setup,0.1.1,0,0,https://github.com/matthart1983/netoxide,Guided setup and plain-language actions that write ordinary Netoxide config
+2026-12-20T00:04:08.900609Z,nsh-icons-withicons-plush,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Plush for NSH: publisher SVG documents and static poses
+2026-12-20T00:10:08.418904Z,triplelight-sparql,0.1.0,0,0,https://github.com/odysa/triplelight,TripleLight's SPARQL 1.1 parser and algebra
+2026-12-20T00:10:41.595908Z,summoner-proto,0.4.1,0,0,https://github.com/signalsandsorcery/summoner-plugin-host,"The plugin-host child protocol: the region layout and its field tables (data a C header can be generated from), the control-channel codec (frames, the streaming decoder, the typed meta), the plugin r…"
+2026-12-20T00:10:51.023152Z,summoner-rt,0.4.1,0,0,https://github.com/signalsandsorcery/summoner-plugin-host,"The plugin host's realtime exchange, host side: typed atomic views of a region and the child page, the callback's collect / publish / breaker / ring, the held notes and the chase, the MIDI carry, the…"
+2026-12-20T00:11:00.307678Z,summoner-plugin,0.4.1,0,0,https://github.com/signalsandsorcery/summoner-plugin-host,"The plugin slot rules a plugin host shares: the flattened parameter-tree order, the parameter name cut, and the reactivation handover (the five-state word, the bypass delay line, the fade); safe code…"
+2026-12-20T00:11:29.077957Z,summoner,0.4.1,0,0,https://github.com/signalsandsorcery/summoner-plugin-host,"The plugin host's supervisor: spawn with the control channel and the mach route, the reader and reaper threads, the chain catalogue and generations, the save burst, respawn, quarantine, the wedge det…"
+2026-12-20T00:11:39.570542Z,reforge-dpkg-scanpackages-override,0.1.0,0,0,,Preview Debian dpkg-scanpackages binary overrides and maintainer diagnostics for a Packages index.
+2026-12-20T00:14:02.158483Z,netoxide-store,0.1.1,0,0,https://github.com/matthart1983/netoxide,"Commit history, candidates, commit-confirm and the audit log"
+2026-12-20T00:14:07.94848Z,nsh-icons-withicons-rangoli,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Rangoli for NSH: publisher SVG documents and static poses
+2026-12-20T00:16:08.864742Z,alpress,0.3.0,0,0,https://github.com/leopard627/AlPress-CLI,Compress terminal output for coding agents and recover the original locally
+2026-12-20T00:16:20.694313Z,nxrt-ep-plugin,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Outbound adapter: projects any nxrt ExecutionProvider through the ORT plugin-EP C ABI so upstream ORT can load it as a real EP
+2026-12-20T00:16:28.848675Z,nxrt-ep-amdgpu,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Native AMD GPU execution provider for nxrt using HIP and MIGraphX
+2026-12-20T00:16:36.712861Z,nxrt-ep-amdgpu-plugin,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,AMD GPU execution provider exported as an ORT plugin EP cdylib
+2026-12-20T00:16:44.533164Z,nxrt-tensor,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,"Owned tensor, device binding, and sequence storage for nxrt"
+2026-12-20T00:18:46.025202Z,triplelight-exec,0.1.0,0,0,https://github.com/odysa/triplelight,TripleLight SPARQL evaluator over term IDs
