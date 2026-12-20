@@ -8,47 +8,72 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 14:20 UTC
+## Latest list — 2026-12-20 15:20 UTC
 
-New crates published between 2026-12-20 13:19 UTC and 2026-12-20 14:20 UTC.
+New crates published between 2026-12-20 14:20 UTC and 2026-12-20 15:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T14-20-16-963326Z.csv)
+[Full CSV](data/new-crates-2026-12-20T15-20-32-783042Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 13:21:12 | [sparse-gf-capi](https://crates.io/crates/sparse-gf-capi) | 0.16.1 | 0 | C API for sparse-gf: IR basis, DLR and sparse sampling |
-| 2026-12-20 13:22:24 | [prl_layout](https://crates.io/crates/prl_layout) | 0.1.3 | 0 | Parse tree visualization for 'prl': lays parse trees out and renders them as SVG |
-| 2026-12-20 13:24:09 | [nsh-icons-token-branded-part1](https://crates.io/crates/nsh-icons-token-branded-part1) | 0.1.0 | 0 | Web3 Icons Branded for NSH: publisher SVG documents and static poses (part 1/2) |
-| 2026-12-20 13:26:49 | [kotlin-script](https://crates.io/crates/kotlin-script) | 0.1.0 | 0 | Lightweight Kotlin-style embedded script engine with REPL, test runner, coopera… |
-| 2026-12-20 13:30:15 | [locksley-build](https://crates.io/crates/locksley-build) | 0.0.1 | 0 | Build-script helper of Locksley: Rust stubs for an app's JS action functions. |
-| 2026-12-20 13:30:16 | [locksley-syntax](https://crates.io/crates/locksley-syntax) | 0.0.1 | 0 | Parser, AST and printer for Locksley templates. |
-| 2026-12-20 13:30:19 | [locksley-fmt](https://crates.io/crates/locksley-fmt) | 0.0.1 | 0 | Formatter for Locksley templates. |
-| 2026-12-20 13:30:19 | [locksley-macros](https://crates.io/crates/locksley-macros) | 0.0.1 | 0 | The html! and js! procedural macros of Locksley. |
-| 2026-12-20 13:30:21 | [locksley](https://crates.io/crates/locksley) | 0.0.1 | 0 | HTML templates for Rust with compile-time checks, derived from Maud. |
-| 2026-12-20 13:30:23 | [flashbrowse](https://crates.io/crates/flashbrowse) | 1.13.0 | 0 | Browser controller and MCP server for LLM agents, over Chrome DevTools Protocol… |
-| 2026-12-20 13:31:07 | [gainwire](https://crates.io/crates/gainwire) | 0.1.0 | 0 | A digital guitar amp for Linux: plug in, then wire up gain, EQ and waveshaping… |
-| 2026-12-20 13:34:06 | [locksley-cli](https://crates.io/crates/locksley-cli) | 0.0.1 | 0 | The locksley command line tool (formatter; check, list and migrate planned). |
-| 2026-12-20 13:34:09 | [nsh-icons-token-branded-part2](https://crates.io/crates/nsh-icons-token-branded-part2) | 0.1.0 | 0 | Web3 Icons Branded for NSH: publisher SVG documents and static poses (part 2/2) |
-| 2026-12-20 13:39:15 | [swarm-odds-core](https://crates.io/crates/swarm-odds-core) | 0.1.1 | 0 | Library behind swarm-odds: Polymarket and news clients, an OpenAI-compatible st… |
-| 2026-12-20 13:39:18 | [swarm-odds](https://crates.io/crates/swarm-odds) | 0.1.1 | 0 | MCP server + CLI: a swarm of cheap LLM agents pricing live prediction markets |
-| 2026-12-20 13:42:29 | [axum-oidc-auth](https://crates.io/crates/axum-oidc-auth) | 0.1.0 | 0 | OpenID Connect for Axum: bearer token validation and browser login with PKCE an… |
-| 2026-12-20 13:44:08 | [nsh-icons-token-branded](https://crates.io/crates/nsh-icons-token-branded) | 0.1.0 | 0 | Web3 Icons Branded for NSH: publisher SVG documents and static poses |
-| 2026-12-20 13:46:18 | [jacket-split](https://crates.io/crates/jacket-split) | 0.6.2 | 0 | Cut portrait posters out of wide digital DVD/Blu-ray jacket images. Finds the s… |
-| 2026-12-20 13:52:53 | [ember-cache](https://crates.io/crates/ember-cache) | 0.2.0 | 0 | Redis-inspired, shard-partitioned in-memory engine in Rust (tokio) with RESP fr… |
-| 2026-12-20 13:53:50 | [apex-ui-macros](https://crates.io/crates/apex-ui-macros) | 0.1.0 | 0 | Apex 过程宏：UI 视图、组件与响应式声明的 derive 宏实现。 |
-| 2026-12-20 13:53:59 | [apex-ui-icons](https://crates.io/crates/apex-ui-icons) | 0.1.0 | 0 | Apex 图标库：no_std 的 360+ Lucide 图标几何、元数据与图标字体解析。 |
-| 2026-12-20 13:54:07 | [apex-ui-notify](https://crates.io/crates/apex-ui-notify) | 0.1.0 | 0 | Apex 通知与 Toast 模块：通知数据结构与内存通知中心。 |
-| 2026-12-20 13:54:09 | [nsh-icons-catalog](https://crates.io/crates/nsh-icons-catalog) | 0.1.0 | 0 | Catalog of license-approved publisher icon collections for Native Shell, offlin… |
-| 2026-12-20 13:54:31 | [apex-ui-base](https://crates.io/crates/apex-ui-base) | 0.1.0 | 0 | Apex 基础层：核心几何/色彩/定点数、结构化日志、保留式场景图、Markdown 解析与矢量画布。 |
-| 2026-12-20 13:55:00 | [apex-ui-render](https://crates.io/crates/apex-ui-render) | 0.1.0 | 0 | Apex 渲染层：wgpu GPU 渲染后端与确定性 CPU 软件光栅后端。 |
-| 2026-12-20 14:04:21 | [apex-ui-desktop](https://crates.io/crates/apex-ui-desktop) | 0.1.0 | 0 | Apex 桌面平台适配层：跨平台窗口/事件/无障碍/系统服务与 Windows/macOS 原生桥。 |
-| 2026-12-20 14:05:53 | [diskx](https://crates.io/crates/diskx) | 0.3.0 | 0 | High-performance filesystem intelligence CLI (NTFS MFT powered) |
-| 2026-12-20 14:09:56 | [markforge](https://crates.io/crates/markforge) | 0.1.0 | 0 | Convert documents (PDF, Office, HTML, CSV, JSON and more) to Markdown for LLMs… |
-| 2026-12-20 14:11:54 | [cargo-depdiet](https://crates.io/crates/cargo-depdiet) | 1.0.0 | 0 | Test dependency reductions and measure their impact on clean Rust builds |
-| 2026-12-20 14:12:06 | [xjtu-login-core](https://crates.io/crates/xjtu-login-core) | 0.1.0 | 0 | XJTU account sessions and authenticated HTTP access over Direct and WebVPN |
-| 2026-12-20 14:14:15 | [tc-dogrula](https://crates.io/crates/tc-dogrula) | 1.0.1 | 0 | TC Kimlik numarası doğrulama |
-| 2026-12-20 14:14:53 | [cstree_event](https://crates.io/crates/cstree_event) | 0.15.0 | 0 | Event-based parsing utilities with first-class support for cstree concrete synt… |
-| 2026-12-20 14:15:06 | [apex-ui](https://crates.io/crates/apex-ui) | 0.1.0 | 0 | Apex 引擎层：原生优先、零 WebView 的跨平台 Rust 桌面 UI 框架。 |
+| 2026-12-20 14:23:43 | [attributed-string](https://crates.io/crates/attributed-string) | 0.1.0 | 0 | Persistent UTF-8 attributed strings with mutable editing |
+| 2026-12-20 14:28:41 | [doxa-macro-support](https://crates.io/crates/doxa-macro-support) | 1.0.0 | 0 | Lets a proc macro emit the server half, the client half, or both, of what it ge… |
+| 2026-12-20 14:28:49 | [doxa-wire](https://crates.io/crates/doxa-wire) | 1.0.0 | 0 | Types a doxa server and its browser client agree on: routes, error bodies, keys… |
+| 2026-12-20 14:29:44 | [doxa-wasm-split](https://crates.io/crates/doxa-wasm-split) | 1.0.0 | 0 | wasm-split-cli 0.7.0 from Dioxus, with its main module keeping everything it st… |
+| 2026-12-20 14:30:01 | [doxa-build](https://crates.io/crates/doxa-build) | 1.0.0 | 0 | The asset pipeline behind `doxa build`: wasm, bindings, JS bundle, CSS, and a h… |
+| 2026-12-20 14:30:09 | [numerical-relativity-light](https://crates.io/crates/numerical-relativity-light) | 0.10.0 | 0 | Electromagnetic pulses that collapse, an extension of Roemer (numerical relativ… |
+| 2026-12-20 14:30:10 | [loco_rqrcode](https://crates.io/crates/loco_rqrcode) | 0.1.0 | 0 | Unofficial Rust port of the rqrcode Ruby gem, with byte-identical output |
+| 2026-12-20 14:30:12 | [doxa-ui-macros](https://crates.io/crates/doxa-ui-macros) | 1.0.0 | 0 | view!, #[component] and #[page] for doxa-ui. |
+| 2026-12-20 14:31:24 | [mecari-rs](https://crates.io/crates/mecari-rs) | 0.1.0 | 0 | Unofficial pure-Rust port of the inference of Google's Mecari, a Japanese pronu… |
+| 2026-12-20 14:32:16 | [sensecap-indicator-esp32](https://crates.io/crates/sensecap-indicator-esp32) | 0.1.1 | 0 | Board support for the SenseCAP Indicator D1 (ESP32-S3) |
+| 2026-12-20 14:32:27 | [doxa-client](https://crates.io/crates/doxa-client) | 1.0.0 | 0 | Call doxa routes from the browser as plain async functions: typed arguments, ty… |
+| 2026-12-20 14:33:04 | [mathwright-ir](https://crates.io/crates/mathwright-ir) | 0.2.0 | 0 | Canonical Math IR, diagnostics and serialization schema for Mathwright |
+| 2026-12-20 14:33:14 | [mathwright-input](https://crates.io/crates/mathwright-input) | 0.2.0 | 0 | Input format adapters and frontend contract for Mathwright |
+| 2026-12-20 14:33:18 | [mathwright-model](https://crates.io/crates/mathwright-model) | 0.2.0 | 0 | Public virtual model and font metrics contract for Mathwright |
+| 2026-12-20 14:35:42 | [rgpui-cli](https://crates.io/crates/rgpui-cli) | 1.9.0 | 0 | rgpui 统一开发 CLI：多平台构建/部署 + 热更新 |
+| 2026-12-20 14:36:23 | [slimframework](https://crates.io/crates/slimframework) | 0.1.1 | 0 | Slim 4 micro-framework, ported to Rust |
+| 2026-12-20 14:37:02 | [mathwright-agent](https://crates.io/crates/mathwright-agent) | 0.2.0 | 0 | Agent-first response envelopes, artifacts, hashing and shared operations for Ma… |
+| 2026-12-20 14:38:45 | [chrono-local-macro](https://crates.io/crates/chrono-local-macro) | 0.1.0 | 0 | Proc macro for the chrono-local crate |
+| 2026-12-20 14:38:47 | [chrono-local](https://crates.io/crates/chrono-local) | 0.1.0 | 0 | A no_std chrono::Local backed by static offset tables computed at compile time |
+| 2026-12-20 14:41:28 | [wodu](https://crates.io/crates/wodu) | 0.4.0 | 0 | A quiet reader for Word documents and Markdown in the terminal, with the keys o… |
+| 2026-12-20 14:41:50 | [runkon-ops](https://crates.io/crates/runkon-ops) | 0.21.0-alpha | 0 | What people do with runkon's pools from a CLI, a terminal UI or a web app: type… |
+| 2026-12-20 14:42:07 | [runkon-http](https://crates.io/crates/runkon-http) | 0.21.0-alpha | 0 | An axum router over runkon's pool operations that a host mounts in its own serv… |
+| 2026-12-20 14:42:48 | [doxa-ui](https://crates.io/crates/doxa-ui) | 1.0.0 | 0 | A client-rendered, async-native UI for doxa apps: components are async function… |
+| 2026-12-20 14:44:45 | [slate-ir](https://crates.io/crates/slate-ir) | 0.12.0 | 0 | Typed C IR shared by slate-parser, slate-analysis and slate |
+| 2026-12-20 14:46:28 | [rgpui-tui](https://crates.io/crates/rgpui-tui) | 1.9.0 | 0 | rgpui 终端平台后端：把终端当帧缓冲，通过 KGP / iTerm2 / Sixel / 真字符输出运行 rgpui 应用 |
+| 2026-12-20 14:47:15 | [kelva-kbp](https://crates.io/crates/kelva-kbp) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 14:47:19 | [kelva-macros](https://crates.io/crates/kelva-macros) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 14:47:22 | [kelva](https://crates.io/crates/kelva) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 14:47:26 | [kelva-hyper](https://crates.io/crates/kelva-hyper) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 14:47:27 | [rgpui-android](https://crates.io/crates/rgpui-android) | 1.9.0 | 0 | Android 平台实现（1.4.0 移动端，Android 优先） |
+| 2026-12-20 14:47:29 | [kelvac-ir](https://crates.io/crates/kelvac-ir) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 14:47:59 | [united-kingdom-national-early-warning-score](https://crates.io/crates/united-kingdom-national-early-warning-score) | 0.1.0 | 0 | United Kingdom National Early Warning Score (NEWS2) calculator: score vital sig… |
+| 2026-12-20 14:50:01 | [product-os-server-core](https://crates.io/crates/product-os-server-core) | 0.1.0 | 0 | Shared HTTP transport lifecycle and TLS support for Product OS servers |
+| 2026-12-20 14:50:15 | [product-os-flow](https://crates.io/crates/product-os-flow) | 0.0.1 | 0 | Native Product OS Flow HTTP routing and serving |
+| 2026-12-20 14:50:32 | [product-os-routing](https://crates.io/crates/product-os-routing) | 0.1.0 | 0 | HTTP, HTTPS, WebSocket and SSE routing with selectable Flow and Axum backends a… |
+| 2026-12-20 14:51:22 | [jsonschema-sqlite](https://crates.io/crates/jsonschema-sqlite) | 0.66.1 | 0 | A SQLite extension for JSON Schema validation. |
+| 2026-12-20 14:52:54 | [doxa-tailwind](https://crates.io/crates/doxa-tailwind) | 1.0.0 | 0 | cn![]: Tailwind class lists merged so the last conflicting class wins, followin… |
+| 2026-12-20 14:53:58 | [kixel-net](https://crates.io/crates/kixel-net) | 0.1.0 | 0 | Media-agnostic networking primitives, poll transport traits, and sans-IO path-v… |
+| 2026-12-20 14:56:56 | [pinned-roots](https://crates.io/crates/pinned-roots) | 0.1.0 | 0 | Proc macros returning a server's trusted TLS root CA certificates as PEM or DER |
+| 2026-12-20 14:57:43 | [kelvac-frontend](https://crates.io/crates/kelvac-frontend) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 14:57:45 | [rediv](https://crates.io/crates/rediv) | 0.2.0 | 0 | Rust + JSX-like syntax (.rsx) for web and desktop (Tauri) |
+| 2026-12-20 14:58:28 | [slim-view](https://crates.io/crates/slim-view) | 0.1.1 | 0 | MiniJinja view middleware for the slim-rust framework |
+| 2026-12-20 14:59:22 | [fltk-dialogs](https://crates.io/crates/fltk-dialogs) | 1.0.1 | 0 | Nonblocking notices, confirmations and validated text prompts for fltk-rs |
+| 2026-12-20 15:00:24 | [slim-cli](https://crates.io/crates/slim-cli) | 0.1.1 | 0 | Command-line scaffolder for slim-rust applications |
+| 2026-12-20 15:03:13 | [doxa-fmt](https://crates.io/crates/doxa-fmt) | 1.0.0 | 0 | Formatter for the bodies of doxa `view!` macro invocations, complementing rustf… |
+| 2026-12-20 15:03:46 | [galac-voice](https://crates.io/crates/galac-voice) | 0.1.0 | 0 | Reusable Rust SDK for microphone capture and speech recognition |
+| 2026-12-20 15:05:18 | [nsh-calendar](https://crates.io/crates/nsh-calendar) | 0.1.0 | 0 | Cross-platform system calendar nshm for Native Shell (EventKit on iOS/macOS, Ca… |
+| 2026-12-20 15:07:57 | [kelvac-rs-common](https://crates.io/crates/kelvac-rs-common) | 0.0.0 | 0 | Kelva initial release placeholder. |
+| 2026-12-20 15:08:58 | [rgpui-ios](https://crates.io/crates/rgpui-ios) | 0.0.1 | 0 | iOS 平台实现预留（结构桩，真机实现待设备就绪） |
+| 2026-12-20 15:09:36 | [uwuntis](https://crates.io/crates/uwuntis) | 0.3.0 | 0 | Rust library for accessing the Untis API |
+| 2026-12-20 15:11:28 | [pipelane](https://crates.io/crates/pipelane) | 0.1.0 | 0 | Shell-pipeline-style DSL over persistent worker threads (a port pf ko1/ractor-p… |
+| 2026-12-20 15:12:05 | [dbfinch](https://crates.io/crates/dbfinch) | 0.1.0 | 0 | A Windows desktop database browser for SQL Server, PostgreSQL and MySQL |
+| 2026-12-20 15:13:59 | [doxa-cli](https://crates.io/crates/doxa-cli) | 1.0.0 | 0 | The `doxa` command: scaffold, build, and develop a doxa app. |
+| 2026-12-20 15:14:10 | [media-transcriber-core](https://crates.io/crates/media-transcriber-core) | 0.0.1 | 0 | Placeholder for the local Whisper transcription engine shared by media-transcri… |
+| 2026-12-20 15:14:11 | [media-transcriber-dictate](https://crates.io/crates/media-transcriber-dictate) | 0.0.1 | 0 | Placeholder for a local push-to-talk dictation tool for terminal coding agents,… |
+| 2026-12-20 15:15:14 | [pavia-macros](https://crates.io/crates/pavia-macros) | 0.2.0 | 0 | Procedural macros for Pavia, including the Contract derive |
+| 2026-12-20 15:15:36 | [order-management](https://crates.io/crates/order-management) | 0.1.0 | 0 | Order Management stream contract kernel (domain-owned, repo-extractable). Pure… |
+| 2026-12-20 15:18:11 | [kelvac-view-rs](https://crates.io/crates/kelvac-view-rs) | 0.0.0 | 0 | Kelva initial release placeholder. |
 
 ## Data source
 

@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T14:23:43.266318Z,attributed-string,0.1.0,0,0,https://github.com/satzlich/attributed-string,Persistent UTF-8 attributed strings with mutable editing
+2026-12-20T14:28:41.350995Z,doxa-macro-support,1.0.0,0,0,https://github.com/edmiester777/doxa,"Lets a proc macro emit the server half, the client half, or both, of what it generates for a doxa app."
+2026-12-20T14:28:49.241155Z,doxa-wire,1.0.0,0,0,https://github.com/edmiester777/doxa,"Types a doxa server and its browser client agree on: routes, error bodies, keys, and headers."
+2026-12-20T14:29:44.786549Z,doxa-wasm-split,1.0.0,0,0,https://github.com/edmiester777/doxa,"wasm-split-cli 0.7.0 from Dioxus, with its main module keeping everything it still uses."
+2026-12-20T14:30:01.983824Z,doxa-build,1.0.0,0,0,https://github.com/edmiester777/doxa,"The asset pipeline behind `doxa build`: wasm, bindings, JS bundle, CSS, and a hashed dist."
+2026-12-20T14:30:09.273256Z,numerical-relativity-light,0.10.0,0,0,https://github.com/ncnielsen/roemer,"Electromagnetic pulses that collapse, an extension of Roemer (numerical relativity): the light pulse as initial data, Maxwell on the boxes, light budgets, the centre, trapped surfaces and stop condit…"
+2026-12-20T14:30:10.348351Z,loco_rqrcode,0.1.0,0,0,https://github.com/tms-vunguyen1/loco_rqrcode,"Unofficial Rust port of the rqrcode Ruby gem, with byte-identical output"
+2026-12-20T14:30:12.250166Z,doxa-ui-macros,1.0.0,0,0,https://github.com/edmiester777/doxa,"view!, #[component] and #[page] for doxa-ui."
+2026-12-20T14:31:24.73857Z,mecari-rs,0.1.0,0,0,https://github.com/willailora/mecari-rs,"Unofficial pure-Rust port of the inference of Google's Mecari, a Japanese pronunciation and pitch-accent predictor"
+2026-12-20T14:32:16.116303Z,sensecap-indicator-esp32,0.1.1,0,0,https://github.com/robertbastian/sensecap-indicator,Board support for the SenseCAP Indicator D1 (ESP32-S3)
+2026-12-20T14:32:27.186827Z,doxa-client,1.0.0,0,0,https://github.com/edmiester777/doxa,"Call doxa routes from the browser as plain async functions: typed arguments, typed errors, SSE, and a request cache."
+2026-12-20T14:33:04.01186Z,mathwright-ir,0.2.0,0,0,https://github.com/Lipen/mathwright,"Canonical Math IR, diagnostics and serialization schema for Mathwright"
+2026-12-20T14:33:14.74682Z,mathwright-input,0.2.0,0,0,https://github.com/Lipen/mathwright,Input format adapters and frontend contract for Mathwright
+2026-12-20T14:33:18.733671Z,mathwright-model,0.2.0,0,0,https://github.com/Lipen/mathwright,Public virtual model and font metrics contract for Mathwright
+2026-12-20T14:35:42.068702Z,rgpui-cli,1.9.0,0,0,https://github.com/launcher-rs/rgpui,rgpui 统一开发 CLI：多平台构建/部署 + 热更新
+2026-12-20T14:36:23.648991Z,slimframework,0.1.1,0,0,https://github.com/Sevyls/slim-rust,"Slim 4 micro-framework, ported to Rust"
+2026-12-20T14:37:02.51926Z,mathwright-agent,0.2.0,0,0,https://github.com/Lipen/mathwright,"Agent-first response envelopes, artifacts, hashing and shared operations for Mathwright"
+2026-12-20T14:38:45.366828Z,chrono-local-macro,0.1.0,0,0,https://github.com/robertbastian/chrono-local,Proc macro for the chrono-local crate
+2026-12-20T14:38:47.490235Z,chrono-local,0.1.0,0,0,https://github.com/robertbastian/chrono-local,A no_std chrono::Local backed by static offset tables computed at compile time
+2026-12-20T14:41:28.549888Z,wodu,0.4.0,0,0,https://github.com/yebo-liu/wodu,"A quiet reader for Word documents and Markdown in the terminal, with the keys of Vim and Zotero Vim Plus"
+2026-12-20T14:41:50.550573Z,runkon-ops,0.21.0-alpha,0,0,https://github.com/runkon/runkon,"What people do with runkon's pools from a CLI, a terminal UI or a web app: typed operations with views, checks and refusals"
+2026-12-20T14:42:07.322828Z,runkon-http,0.21.0-alpha,0,0,https://github.com/runkon/runkon,"An axum router over runkon's pool operations that a host mounts in its own server, with an authorizer and Origin and Host checks"
+2026-12-20T14:42:48.293885Z,doxa-ui,1.0.0,0,0,https://github.com/edmiester777/doxa,"A client-rendered, async-native UI for doxa apps: components are async functions, hooks are React's."
+2026-12-20T14:44:45.276648Z,slate-ir,0.12.0,0,0,https://github.com/Takashiidobe/slate,"Typed C IR shared by slate-parser, slate-analysis and slate"
+2026-12-20T14:46:28.326349Z,rgpui-tui,1.9.0,0,0,https://github.com/launcher-rs/rgpui,rgpui 终端平台后端：把终端当帧缓冲，通过 KGP / iTerm2 / Sixel / 真字符输出运行 rgpui 应用
+2026-12-20T14:47:15.926468Z,kelva-kbp,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T14:47:19.420617Z,kelva-macros,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T14:47:22.730194Z,kelva,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T14:47:26.293525Z,kelva-hyper,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T14:47:27.784133Z,rgpui-android,1.9.0,0,0,https://github.com/launcher-rs/rgpui,Android 平台实现（1.4.0 移动端，Android 优先）
+2026-12-20T14:47:29.833938Z,kelvac-ir,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T14:47:59.322558Z,united-kingdom-national-early-warning-score,0.1.0,0,0,,"United Kingdom National Early Warning Score (NEWS2) calculator: score vital signs, and get the clinical risk, trigger, and monitoring frequency."
+2026-12-20T14:50:01.208001Z,product-os-server-core,0.1.0,0,0,https://github.com/eremyjay/product-os,Shared HTTP transport lifecycle and TLS support for Product OS servers
+2026-12-20T14:50:15.291208Z,product-os-flow,0.0.1,0,0,https://github.com/eremyjay/product-os,Native Product OS Flow HTTP routing and serving
+2026-12-20T14:50:32.162078Z,product-os-routing,0.1.0,0,0,https://github.com/eremyjay/product-os,"HTTP, HTTPS, WebSocket and SSE routing with selectable Flow and Axum backends and Tower integration."
+2026-12-20T14:51:22.645682Z,jsonschema-sqlite,0.66.1,0,0,https://github.com/Stranger6667/jsonschema,A SQLite extension for JSON Schema validation.
+2026-12-20T14:52:54.47343Z,doxa-tailwind,1.0.0,0,0,https://github.com/edmiester777/doxa,"cn![]: Tailwind class lists merged so the last conflicting class wins, following tailwind-merge."
+2026-12-20T14:53:58.39079Z,kixel-net,0.1.0,0,0,https://github.com/moq-dev/moq,"Media-agnostic networking primitives, poll transport traits, and sans-IO path-vector router"
+2026-12-20T14:56:56.134292Z,pinned-roots,0.1.0,0,0,https://github.com/robertbastian/pinned-roots,Proc macros returning a server's trusted TLS root CA certificates as PEM or DER
+2026-12-20T14:57:43.583748Z,kelvac-frontend,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T14:57:45.000923Z,rediv,0.2.0,0,0,https://github.com/rediv-rs/rediv-rs,Rust + JSX-like syntax (.rsx) for web and desktop (Tauri)
+2026-12-20T14:58:28.599664Z,slim-view,0.1.1,0,0,https://github.com/Sevyls/slim-rust,MiniJinja view middleware for the slim-rust framework
+2026-12-20T14:59:22.636198Z,fltk-dialogs,1.0.1,0,0,https://github.com/Maslosoft/fltk-dialogs,"Nonblocking notices, confirmations and validated text prompts for fltk-rs"
+2026-12-20T15:00:24.330009Z,slim-cli,0.1.1,0,0,https://github.com/Sevyls/slim-rust,Command-line scaffolder for slim-rust applications
+2026-12-20T15:03:13.150463Z,doxa-fmt,1.0.0,0,0,https://github.com/edmiester777/doxa,"Formatter for the bodies of doxa `view!` macro invocations, complementing rustfmt."
+2026-12-20T15:03:46.824626Z,galac-voice,0.1.0,0,0,https://github.com/jianantian/galac-voice,Reusable Rust SDK for microphone capture and speech recognition
+2026-12-20T15:05:18.299247Z,nsh-calendar,0.1.0,0,0,https://github.com/GrinZero/nsh-calendar,"Cross-platform system calendar nshm for Native Shell (EventKit on iOS/macOS, CalendarContract on Android, and a scriptable fake backend)"
+2026-12-20T15:07:57.460447Z,kelvac-rs-common,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
+2026-12-20T15:08:58.954595Z,rgpui-ios,0.0.1,0,0,https://github.com/launcher-rs/rgpui,iOS 平台实现预留（结构桩，真机实现待设备就绪）
+2026-12-20T15:09:36.699725Z,uwuntis,0.3.0,0,0,https://git.bossing.vip/max/uwuntis,Rust library for accessing the Untis API
+2026-12-20T15:11:28.178661Z,pipelane,0.1.0,0,0,https://github.com/kanutocd/pipelane,Shell-pipeline-style DSL over persistent worker threads (a port pf ko1/ractor-pipeline in Rust)
+2026-12-20T15:12:05.280392Z,dbfinch,0.1.0,0,0,https://github.com/risan/dbfinch,"A Windows desktop database browser for SQL Server, PostgreSQL and MySQL"
+2026-12-20T15:13:59.550968Z,doxa-cli,1.0.0,0,0,https://github.com/edmiester777/doxa,"The `doxa` command: scaffold, build, and develop a doxa app."
+2026-12-20T15:14:10.527589Z,media-transcriber-core,0.0.1,0,0,,Placeholder for the local Whisper transcription engine shared by media-transcriber-mcp and media-transcriber-dictate. Not usable yet.
+2026-12-20T15:14:11.254273Z,media-transcriber-dictate,0.0.1,0,0,,"Placeholder for a local push-to-talk dictation tool for terminal coding agents, built on media-transcriber-core. Not usable yet."
+2026-12-20T15:15:14.081733Z,pavia-macros,0.2.0,0,0,https://github.com/wolfware-labs/pavia,"Procedural macros for Pavia, including the Contract derive"
+2026-12-20T15:15:36.653085Z,order-management,0.1.0,0,0,https://github.com/ruangbercerita182-tech/order-team,"Order Management stream contract kernel (domain-owned, repo-extractable). Pure contracts/rules/boundary/readiness/observability; no monolith runtime/storage deps."
+2026-12-20T15:18:11.134785Z,kelvac-view-rs,0.0.0,0,0,https://github.com/devtoit/kelva,Kelva initial release placeholder.
