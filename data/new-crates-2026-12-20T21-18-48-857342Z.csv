@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T20:22:30.345251Z,kernoid-jobs,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – jobs and schedules: cron expressions with time zones, backoff, missed runs, and a queue on devices in SQLite. The first release follows."
+2026-12-20T20:23:25.060841Z,meros-repo-index,0.2.1,0,0,https://github.com/MCB-SMART-BOY/meros-repo-index,"Index Rust workspace dependencies, documents, tests and verification links in a local Meros store"
+2026-12-20T20:24:23.553267Z,multiplexer-options,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Option table, typed values, inheritance trees, and option commands"
+2026-12-20T20:25:07.242587Z,plotato-ffi,0.3.1,0,0,https://github.com/cvanelteren/plotato,C ABI and Julia/foreign-language FFI bindings for Plotato
+2026-12-20T20:26:45.567259Z,aprender-present-scene3d,0.82.0,0,0,https://github.com/paiml/aprender,"Zero-dependency no_std+alloc 3D scene core (Camera3D, raycast, PMATGR3D codec, RenderTier FSM, shaders, LogRing) for Presentar"
+2026-12-20T20:27:12.822709Z,dato-file,0.0.1,0,0,https://github.com/LeoBorai/dato,"SQL over static files: a query engine for JSON, BSON, CSV and Parquet"
+2026-12-20T20:28:19.247599Z,kairotopos-core,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"Platform-agnostic core of Kairotopos: PresenceProvider trait, PolicyEngine, PresenceVerifier and Ed25519 payload signing."
+2026-12-20T20:28:30.230911Z,kairotopos-geo,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"Pure geospatial math shared by Kairotopos providers: haversine, geofencing, velocity, RSSI distance and altitude."
+2026-12-20T20:28:38.572047Z,kairotopos-totp,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Dependency-light RFC 6238 TOTP/HOTP and base32 primitives for Kairotopos.
+2026-12-20T20:28:49.519637Z,kairotopos-provider-qr-dynamic,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Dynamic QR / TOTP presence provider for Kairotopos РІР‚вЂќ anti-replay proof via a physically-scanned code.
+2026-12-20T20:29:00.213881Z,kairotopos-provider-p2p-witness,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,P2P witness presence provider for Kairotopos: mutual Ed25519 presence confirmations from nearby trusted devices.
+2026-12-20T20:30:14.317405Z,fsdigest-core,0.1.0,0,0,https://github.com/pricemi115/fsdigest,"Hashing engine for fsdigest: content digests of files, folders and batches of paths."
+2026-12-20T20:30:26.463853Z,fsdigest,0.1.0,0,0,https://github.com/pricemi115/fsdigest,Command-line tool that computes content digests of files and folders.
+2026-12-20T20:32:34.010781Z,kernoid-privacy,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – erasable payloads, retention periods and holds, requests, consents and export archives – kernoid's privacy rules. The first release follows."
+2026-12-20T20:34:11.812774Z,gliph2-rs,0.1.0,0,0,https://github.com/mayankgandhi13/gliph2-rs,"Fast, deterministic Rust reimplementation of the GLIPH2 TCR clustering core"
+2026-12-20T20:34:26.094832Z,prosody-ai,0.2.0,0,0,https://github.com/dsweet99/prosody,"Scores the clarity, prosody, and ease of plain text, Markdown, HTML, and LaTeX files"
+2026-12-20T20:34:44.301779Z,google-maps-b2b-compliance-lead-workflow,1.0.0,0,0,https://github.com/Bahadirtash/google-maps-b2b-compliance-lead-workflow,100% Rust Google Maps to B2B Compliance & Security Agency Pitch Workflow Actor + Standby MCP Server
+2026-12-20T20:34:53.901911Z,multiplexer-input,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,Client key and mouse routing for a terminal multiplexer
+2026-12-20T20:39:10.831018Z,chryzantema-sem,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:39:26.890793Z,chryzantema-functions,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:39:27.11823Z,kairotopos-provider-zk-location,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Zero-knowledge geofence membership provider (privacy-preserving location proof).
+2026-12-20T20:39:41.026492Z,chryzantema-hdk,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:41:25.490544Z,reforge-apt-show-versions,0.1.0,0,0,,Reproduce Debian apt-show-versions release ordering for packages with the same version in multiple suites.
+2026-12-20T20:45:29.666598Z,multiplexer-engine,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,Core state machine and command execution engine for a terminal multiplexer
+2026-12-20T20:45:30.336236Z,firebreak-sdk,0.1.0,0,0,https://github.com/CryptoZephyr/firebreak,Reusable Soroban SDK for Firebreak segregated RWA custody pods
+2026-12-20T20:45:42.815622Z,trillion3d-physics,0.1.0,0,0,https://github.com/pasquelin/Trillion3D-Physics,"Game physics by role: name what a body is, and a router picks the engine that runs it. Jolt Physics inside."
+2026-12-20T20:46:42.493857Z,grid62,0.1.0,0,0,https://github.com/solomonsealed/Grid62,Read and update a versioned raster grid across 60 UTM zones and two polar caps with Icechunk
+2026-12-20T20:50:07.917814Z,tabler-gpui,0.1.0,0,0,https://github.com/Klema4/tabler-in-rust,"Tabler Icons for GPUI — typed IconName enum, SVG asset loader, and Icon element"
+2026-12-20T20:50:15.171647Z,hexide-testing,0.1.0,0,0,https://github.com/randlee/hexide,"Test tools for patterns the Hexide architecture documents, starting with its deterministic-tests guideline: one hang guard, virtual time, guarded waits, declared child environments."
+2026-12-20T20:56:04.276371Z,multiplexer-ffi,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,C bindings for libmultiplexer
+2026-12-20T20:58:35.371519Z,gulfo,0.1.1,0,0,https://github.com/datafor-us/gulfo,Reader and writer for the Gulfo geospatial array format
+2026-12-20T20:58:37.4549Z,gulfo-c,0.1.1,0,0,https://github.com/datafor-us/gulfo,C ABI and Fortran module for the Gulfo geospatial array format
+2026-12-20T21:03:50.222284Z,kafes-simd,0.1.0,0,0,https://github.com/etairi/kafes,"The only unsafe code of kafes: vector kernels chosen at run time (several Keccak-f[1600] states at once with AVX2 and AVX-512, and an AVX-512 selection of the words below a bound), each returning wha…"
+2026-12-20T21:03:59.669978Z,kafes-transcript,0.1.0,0,0,https://github.com/etairi/kafes,"Framed, domain-separated Fiat-Shamir transcript on SHAKE128, with ratcheting challenges"
+2026-12-20T21:04:04.201266Z,kafes-sampling,0.1.0,0,0,https://github.com/etairi/kafes,"Samplers for lattice-based proofs: a SHAKE128 PRG, exact uniform and short samplers, l1-ball challenges, seeded matrices, uniform rejection sampling and discrete Gaussians"
+2026-12-20T21:04:10.079143Z,kafes-math,0.1.0,0,0,https://github.com/etairi/kafes,"Modulus-generic arithmetic for lattice-based proofs: Z_q for a runtime prime, exact R_q products, decompositions, F_{q^k} in Hachi's subfield basis, R_q^H and the field-to-ring maps"
+2026-12-20T21:04:15.4546Z,kafes-greyhound,0.1.0,0,0,https://github.com/etairi/kafes,"Greyhound (Nguyen and Seiler, CRYPTO 2024): commitments to polynomials over Z_q, evaluation proofs reduced to LaBRADOR's principal relation, and the LaBRADOR proof of that relation by jali"
+2026-12-20T21:04:47.836064Z,libph4ntom,26.12.2,0,0,https://codeberg.org/cerealdevv/libph4ntom,the random garbage library by lina
+2026-12-20T21:05:31.871163Z,ofch,0.1.0,0,0,https://github.com/oneAI-company/ofch,OFCH: One Fucking Cheap Harness - thin CLI for One AI Company's lean server-side agent harness
+2026-12-20T21:06:26.901473Z,tth,1.0.3,0,0,,A simple Tic-Tac-Toe implementation
+2026-12-20T21:06:32.891243Z,multiplexer-sim,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,Fake host simulator for testing libmultiplexer
+2026-12-20T21:07:06.784873Z,laravel-inertia-types-macros,0.1.0,0,0,https://github.com/nalejandroveron/laravel-inertia-types,Derive macros for laravel-inertia-types.
+2026-12-20T21:07:07.567802Z,meros-collections,0.1.0,0,0,https://github.com/MCB-SMART-BOY/meros-collections,"Query file collections, nested memberships, independent inclusion records and ownership in a TOML catalog"
+2026-12-20T21:07:10.241238Z,wl82-hal,0.3.0,0,0,https://github.com/fm1-rust/fm1-rust,Hardware abstraction for the JieLi WL82 (AC791N) microcontroller
+2026-12-20T21:07:24.255936Z,laravel-inertia-types,0.1.0,0,0,https://github.com/nalejandroveron/laravel-inertia-types,"End-to-end TypeScript type generation for Inertia.js props, shared data, flash data, models, enums, and pagination in laravel-rust 0.4 applications."
+2026-12-20T21:07:34.209876Z,cargo-tachyon,0.1.0,0,0,https://gitlab.com/invasion-mc/sdk,cargo tachyon new and cargo tachyon build: starts a mod for the Tachyon engine and packs it into one file
+2026-12-20T21:07:37.723606Z,tachyon-client,0.1.0,0,0,https://gitlab.com/invasion-mc/sdk,"Asks a Minecraft: Java Edition server for its entry in the server list: description, players, version and latency"
+2026-12-20T21:07:39.962732Z,tachyon-engine,0.1.0,0,0,https://gitlab.com/invasion-mc/sdk,"Open parts of the Tachyon engine: NBT, Wavefront OBJ models and maps for a world that ticks on several threads"
+2026-12-20T21:07:42.155947Z,tachyon-pulse,0.1.0,0,0,https://gitlab.com/invasion-mc/sdk,"A steady tick for game servers: fixed rate, catching up, skipping what cannot be caught up, TPS and tick times"
+2026-12-20T21:09:19.163499Z,reforge-dpkg-field-order,0.1.0,0,0,,"Order canonical Debian control field names for 16 stanza types as dpkg does, including unknown fields."
+2026-12-20T21:12:16.11899Z,llmcheck,0.1.0,0,0,https://github.com/CodeForgeNet/llmcheck,Validate LLM output against a JSON Schema without modifying or repairing it.
+2026-12-20T21:12:48.918824Z,regain-mount,0.6.3,0,0,https://github.com/pulsarfab/regain,"Shared mount types, LX200 framing, a simulated mount and the mount worker for PulsarFab regain"
+2026-12-20T21:12:51.122649Z,regain-10micron,0.6.3,0,0,https://github.com/pulsarfab/regain,SDK-free 10Micron GM-series mount protocol for PulsarFab regain
+2026-12-20T21:12:52.87741Z,regain-ioptron,0.6.3,0,0,https://github.com/pulsarfab/regain,SDK-free iOptron mount protocol (command language V3) for PulsarFab regain
+2026-12-20T21:12:54.176784Z,regain-skywatcher,0.6.3,0,0,https://github.com/pulsarfab/regain,SDK-free Sky-Watcher motor controller protocol (EQMOD) for PulsarFab regain
+2026-12-20T21:16:57.270299Z,ptmcurve,0.3.0,0,0,https://github.com/bibymaths/ptmcurve,Smooth curves with calibrated uncertainty for sparse PTM time series
