@@ -8,71 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 00:18 UTC
+## Latest list — 2026-12-20 01:20 UTC
 
-New crates published between 2026-12-19 23:22 UTC and 2026-12-20 00:18 UTC.
+New crates published between 2026-12-20 00:18 UTC and 2026-12-20 01:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T00-18-56-470617Z.csv)
+[Full CSV](data/new-crates-2026-12-20T01-20-41-90588Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-19 23:22:31 | [qx-locale](https://crates.io/crates/qx-locale) | 0.1.0 | 0 | 轻量本地化(i18n)库：TOML 源 + MessagePack 二进制，提供 rlib 与 cdylib两种形态 |
-| 2026-12-19 23:24:08 | [nsh-icons-withicons-liquid](https://crates.io/crates/nsh-icons-withicons-liquid) | 0.1.0 | 0 | Withicons Liquid for NSH: publisher SVG documents and static poses |
-| 2026-12-19 23:29:31 | [verin-solving](https://crates.io/crates/verin-solving) | 0.0.1 | 0 | Internal part of Verin: solving equations, certified by substitution. No stabil… |
-| 2026-12-19 23:30:47 | [personafile-core](https://crates.io/crates/personafile-core) | 0.1.0 | 0 | Reusable, host-independent Rust library for parsing, inspecting, resolving, and… |
-| 2026-12-19 23:34:08 | [nsh-icons-withicons-lunar](https://crates.io/crates/nsh-icons-withicons-lunar) | 0.1.0 | 0 | Withicons Lunar for NSH: publisher SVG documents and static poses |
-| 2026-12-19 23:34:27 | [knowledge-architect-local-state](https://crates.io/crates/knowledge-architect-local-state) | 0.0.0 | 0 | Placeholder of a crate of knowledge-architect, published at its next release |
-| 2026-12-19 23:34:30 | [knowledge-architect-execution](https://crates.io/crates/knowledge-architect-execution) | 0.0.0 | 0 | Placeholder of a crate of knowledge-architect, published at its next release |
-| 2026-12-19 23:34:33 | [knowledge-architect-journal](https://crates.io/crates/knowledge-architect-journal) | 0.0.0 | 0 | Placeholder of a crate of knowledge-architect, published at its next release |
-| 2026-12-19 23:34:43 | [lensquery](https://crates.io/crates/lensquery) | 0.1.0 | 0 | Offline full-text search over the text inside your images. One binary, SQLite F… |
-| 2026-12-19 23:35:26 | [pfdom](https://crates.io/crates/pfdom) | 0.1.0 | 0 | Personafile Document Object Model (PFDOM) and pluggable PFRenderer built on per… |
-| 2026-12-19 23:35:27 | [reforge-dpkg-shlibdeps-filter](https://crates.io/crates/reforge-dpkg-shlibdeps-filter) | 0.1.0 | 0 | Preview dpkg-shlibdeps package exclusions and duplicate filtering across Debian… |
-| 2026-12-19 23:36:13 | [personafile](https://crates.io/crates/personafile) | 0.1.0 | 0 | Official Personafile (PERSONAFILE/1.0) command-line tool (`personafile`, alias… |
-| 2026-12-19 23:37:41 | [rustango-oidc-provider](https://crates.io/crates/rustango-oidc-provider) | 0.1.0 | 0 | A multi-tenant OpenID Connect provider (authorization code + PKCE) for rustango… |
-| 2026-12-19 23:37:44 | [netoxide-schema](https://crates.io/crates/netoxide-schema) | 0.1.1 | 0 | Typed Netoxide config: parsing, validation and JSON Schema |
-| 2026-12-19 23:37:47 | [netoxide-client](https://crates.io/crates/netoxide-client) | 0.1.1 | 0 | A small HTTP client for oxd: its Unix socket, or HTTPS from another machine |
-| 2026-12-19 23:37:52 | [netoxide-nft](https://crates.io/crates/netoxide-nft) | 0.1.1 | 0 | Compiles a Netoxide config to a ruleset and renders it as libnftables JSON |
-| 2026-12-19 23:37:55 | [netoxide-services](https://crates.io/crates/netoxide-services) | 0.1.1 | 0 | Renders the config's DNS and DHCP settings for the program that serves them |
-| 2026-12-19 23:38:01 | [netoxide-explain](https://crates.io/crates/netoxide-explain) | 0.1.1 | 0 | Evaluates one packet against a compiled Netoxide ruleset |
-| 2026-12-19 23:39:37 | [verin-units](https://crates.io/crates/verin-units) | 0.0.1 | 0 | Internal part of Verin: dimensions, quantities, and SI units. No stability prom… |
-| 2026-12-19 23:43:02 | [netoxide-plan](https://crates.io/crates/netoxide-plan) | 0.1.1 | 0 | Diff between two Netoxide configs, and which flows change verdict |
-| 2026-12-19 23:44:07 | [nsh-icons-withicons-luxe](https://crates.io/crates/nsh-icons-withicons-luxe) | 0.1.0 | 0 | Withicons Luxe for NSH: publisher SVG documents and static poses |
-| 2026-12-19 23:44:35 | [kipple](https://crates.io/crates/kipple) | 0.1.0 | 0 | Snippet manager: executable files as templates, filled in through a TUI form |
-| 2026-12-19 23:45:14 | [inth](https://crates.io/crates/inth) | 0.1.0 | 0 | Async Inth client for checking consent and linking signed-in users on a Rust se… |
-| 2026-12-19 23:45:39 | [katana-render-mermaid](https://crates.io/crates/katana-render-mermaid) | 0.4.26 | 0 | KatanA Mermaid and ZenUML rendering engine. |
-| 2026-12-19 23:46:36 | [botunda-core](https://crates.io/crates/botunda-core) | 0.1.0 | 0 | An embeddable multi-agent discussion and decision log backed by SQLite |
-| 2026-12-19 23:47:20 | [kindware-core](https://crates.io/crates/kindware-core) | 0.2.0 | 0 | The shared spine of the Kindware tools: findings, severity, baselines, one exit… |
-| 2026-12-19 23:49:27 | [triplelight-iri](https://crates.io/crates/triplelight-iri) | 0.1.0 | 0 | TripleLight's RFC 3987 IRI validation and RFC 3986 reference resolution |
-| 2026-12-19 23:49:29 | [triplelight-rdf](https://crates.io/crates/triplelight-rdf) | 0.1.0 | 0 | TripleLight's RDF term types: IRIs, blank nodes, literals, variables, triples a… |
-| 2026-12-19 23:49:31 | [triplelight-core](https://crates.io/crates/triplelight-core) | 0.1.0 | 0 | Shared types and storage traits of TripleLight |
-| 2026-12-19 23:49:33 | [triplelight-plan](https://crates.io/crates/triplelight-plan) | 0.1.0 | 0 | TripleLight query planning: statistics and cost-based join ordering |
-| 2026-12-19 23:49:33 | [triplelight-rdfs](https://crates.io/crates/triplelight-rdfs) | 0.1.0 | 0 | Read-only RDFS graph inference for TripleLight |
-| 2026-12-19 23:49:47 | [verin](https://crates.io/crates/verin) | 0.0.1 | 0 | A computer algebra system with exact results and Lean certificates. An early pr… |
-| 2026-12-19 23:53:50 | [netoxide-import](https://crates.io/crates/netoxide-import) | 0.1.1 | 0 | Translates a pfSense config.xml into a Netoxide config and a report |
-| 2026-12-19 23:54:08 | [nsh-icons-withicons-pastel](https://crates.io/crates/nsh-icons-withicons-pastel) | 0.1.0 | 0 | Withicons Pastel for NSH: publisher SVG documents and static poses |
-| 2026-12-19 23:54:55 | [fail-anything](https://crates.io/crates/fail-anything) | 0.1.2 | 0 | Run a command under observed faults and replay the evidence |
-| 2026-12-19 23:56:45 | [connectllm-provider-kit](https://crates.io/crates/connectllm-provider-kit) | 0.3.0 | 0 | Adapter development utilities for third-party ConnectLLM providers. |
-| 2026-12-19 23:56:51 | [connectllm-conformance](https://crates.io/crates/connectllm-conformance) | 0.3.0 | 0 | Reusable offline provider contract checks and HTTP fixtures for ConnectLLM adap… |
-| 2026-12-19 23:58:10 | [laolaolulu-serialport](https://crates.io/crates/laolaolulu-serialport) | 0.1.1 | 0 | Unified Windows x64 SDK for serial-port monitoring and virtual serial ports |
-| 2026-12-19 23:59:14 | [reforge-dpkg-testsuite](https://crates.io/crates/reforge-dpkg-testsuite) | 0.1.0 | 0 | Preview the Testsuite and Testsuite-Triggers fields dpkg-source writes for Debi… |
-| 2026-12-19 23:59:26 | [sei-claude-agent-sdk](https://crates.io/crates/sei-claude-agent-sdk) | 1.0.0 | 0 | Async Rust SDK for the Claude Code CLI: streaming agent turns, tool use, and se… |
-| 2026-12-19 23:59:56 | [triplelight-shacl](https://crates.io/crates/triplelight-shacl) | 0.1.0 | 0 | SHACL Core validation for TripleLight |
-| 2026-12-20 00:03:12 | [netoxide-setup](https://crates.io/crates/netoxide-setup) | 0.1.1 | 0 | Guided setup and plain-language actions that write ordinary Netoxide config |
-| 2026-12-20 00:04:08 | [nsh-icons-withicons-plush](https://crates.io/crates/nsh-icons-withicons-plush) | 0.1.0 | 0 | Withicons Plush for NSH: publisher SVG documents and static poses |
-| 2026-12-20 00:10:08 | [triplelight-sparql](https://crates.io/crates/triplelight-sparql) | 0.1.0 | 0 | TripleLight's SPARQL 1.1 parser and algebra |
-| 2026-12-20 00:10:41 | [summoner-proto](https://crates.io/crates/summoner-proto) | 0.4.1 | 0 | The plugin-host child protocol: the region layout and its field tables (data a… |
-| 2026-12-20 00:10:51 | [summoner-rt](https://crates.io/crates/summoner-rt) | 0.4.1 | 0 | The plugin host's realtime exchange, host side: typed atomic views of a region… |
-| 2026-12-20 00:11:00 | [summoner-plugin](https://crates.io/crates/summoner-plugin) | 0.4.1 | 0 | The plugin slot rules a plugin host shares: the flattened parameter-tree order,… |
-| 2026-12-20 00:11:29 | [summoner](https://crates.io/crates/summoner) | 0.4.1 | 0 | The plugin host's supervisor: spawn with the control channel and the mach route… |
-| 2026-12-20 00:11:39 | [reforge-dpkg-scanpackages-override](https://crates.io/crates/reforge-dpkg-scanpackages-override) | 0.1.0 | 0 | Preview Debian dpkg-scanpackages binary overrides and maintainer diagnostics fo… |
-| 2026-12-20 00:14:02 | [netoxide-store](https://crates.io/crates/netoxide-store) | 0.1.1 | 0 | Commit history, candidates, commit-confirm and the audit log |
-| 2026-12-20 00:14:07 | [nsh-icons-withicons-rangoli](https://crates.io/crates/nsh-icons-withicons-rangoli) | 0.1.0 | 0 | Withicons Rangoli for NSH: publisher SVG documents and static poses |
-| 2026-12-20 00:16:08 | [alpress](https://crates.io/crates/alpress) | 0.3.0 | 0 | Compress terminal output for coding agents and recover the original locally |
-| 2026-12-20 00:16:20 | [nxrt-ep-plugin](https://crates.io/crates/nxrt-ep-plugin) | 0.1.0-dev.8 | 0 | Outbound adapter: projects any nxrt ExecutionProvider through the ORT plugin-EP… |
-| 2026-12-20 00:16:28 | [nxrt-ep-amdgpu](https://crates.io/crates/nxrt-ep-amdgpu) | 0.1.0-dev.8 | 0 | Native AMD GPU execution provider for nxrt using HIP and MIGraphX |
-| 2026-12-20 00:16:36 | [nxrt-ep-amdgpu-plugin](https://crates.io/crates/nxrt-ep-amdgpu-plugin) | 0.1.0-dev.8 | 0 | AMD GPU execution provider exported as an ORT plugin EP cdylib |
-| 2026-12-20 00:16:44 | [nxrt-tensor](https://crates.io/crates/nxrt-tensor) | 0.1.0-dev.8 | 0 | Owned tensor, device binding, and sequence storage for nxrt |
-| 2026-12-20 00:18:46 | [triplelight-exec](https://crates.io/crates/triplelight-exec) | 0.1.0 | 0 | TripleLight SPARQL evaluator over term IDs |
+| 2026-12-20 00:20:07 | [pkg-btw](https://crates.io/crates/pkg-btw) | 0.1.0 | 0 | Small ports-based package manager for Linux |
+| 2026-12-20 00:20:54 | [tapestry-store](https://crates.io/crates/tapestry-store) | 0.1.0 | 0 | Crash-safe storage for document projects: atomic multi-file commits, content-ad… |
+| 2026-12-20 00:23:38 | [netoxide](https://crates.io/crates/netoxide) | 0.1.1 | 0 | The Netoxide daemon: owns the config and applies it |
+| 2026-12-20 00:24:08 | [nsh-icons-withicons-retro](https://crates.io/crates/nsh-icons-withicons-retro) | 0.1.0 | 0 | Withicons Retro for NSH: publisher SVG documents and static poses |
+| 2026-12-20 00:24:36 | [nxrt-paged-attention-conformance](https://crates.io/crates/nxrt-paged-attention-conformance) | 0.1.0-dev.8 | 0 | Typed schema validator and CPU reference oracle for com.microsoft::PagedAttenti… |
+| 2026-12-20 00:24:40 | [bevy_mmo_kit](https://crates.io/crates/bevy_mmo_kit) | 0.1.2 | 0 | Integrated Bevy MMO plugins, browser runtime, managed server components and ass… |
+| 2026-12-20 00:24:45 | [nxrt-ep-cuda](https://crates.io/crates/nxrt-ep-cuda) | 0.1.0-dev.8 | 0 | CUDA execution provider for the ONNX runtime using dynamically loaded NVIDIA li… |
+| 2026-12-20 00:27:11 | [aylis-icons](https://crates.io/crates/aylis-icons) | 0.28.0 | 0 | Os ícones de pacote do Aylis como constantes (aylis::icons::material::ADD) e o… |
+| 2026-12-20 00:29:21 | [triplelight-storage](https://crates.io/crates/triplelight-storage) | 0.1.0 | 0 | TripleLight storage: in-memory and on-disk triple stores, dictionary, WAL and o… |
+| 2026-12-20 00:31:40 | [sluggrs](https://crates.io/crates/sluggrs) | 0.1.0 | 0 | GPU vector text rendering with the Slug algorithm |
+| 2026-12-20 00:31:52 | [kindware](https://crates.io/crates/kindware) | 0.1.0 | 0 | One front door for the Kindware read-only security tools: kindware domain, logs… |
+| 2026-12-20 00:33:05 | [netoxide-cli](https://crates.io/crates/netoxide-cli) | 0.1.1 | 0 | The ox command line tool |
+| 2026-12-20 00:33:46 | [nxrt-qnn-sys](https://crates.io/crates/nxrt-qnn-sys) | 0.1.0-dev.8 | 0 | Raw bindgen-generated C ABI bindings for the Qualcomm QAIRT/QNN API |
+| 2026-12-20 00:34:08 | [nsh-icons-withicons-skeuo](https://crates.io/crates/nsh-icons-withicons-skeuo) | 0.1.0 | 0 | Withicons Skeuo for NSH: publisher SVG documents and static poses |
+| 2026-12-20 00:36:03 | [reforge-debconf-labels](https://crates.io/crates/reforge-debconf-labels) | 0.1.0 | 0 | Map Debian debconf select and multiselect values to translated labels and resto… |
+| 2026-12-20 00:38:15 | [triplelight](https://crates.io/crates/triplelight) | 0.1.0 | 0 | An embedded RDF database for analytical SPARQL queries |
+| 2026-12-20 00:42:47 | [rusty_ant_aarch64_apple_darwin](https://crates.io/crates/rusty_ant_aarch64_apple_darwin) | 18.0.0+41a64890 | 0 | Prebuilt Ant JavaScript runtime library for aarch64-apple-darwin, used by rusty… |
+| 2026-12-20 00:42:51 | [rusty_ant_aarch64_unknown_linux_gnu](https://crates.io/crates/rusty_ant_aarch64_unknown_linux_gnu) | 18.0.0+41a64890 | 0 | Prebuilt Ant JavaScript runtime library for aarch64-unknown-linux-gnu, used by… |
+| 2026-12-20 00:42:55 | [rusty_ant_x86_64_apple_darwin](https://crates.io/crates/rusty_ant_x86_64_apple_darwin) | 18.0.0+41a64890 | 0 | Prebuilt Ant JavaScript runtime library for x86_64-apple-darwin, used by rusty_… |
+| 2026-12-20 00:42:59 | [rusty_ant_x86_64_unknown_linux_gnu](https://crates.io/crates/rusty_ant_x86_64_unknown_linux_gnu) | 18.0.0+41a64890 | 0 | Prebuilt Ant JavaScript runtime library for x86_64-unknown-linux-gnu, used by r… |
+| 2026-12-20 00:43:02 | [rusty_ant_sys](https://crates.io/crates/rusty_ant_sys) | 18.0.0+41a64890 | 0 | Raw bindings to the Ant JavaScript runtime embedding ABI |
+| 2026-12-20 00:43:47 | [nxrt-executor](https://crates.io/crates/nxrt-executor) | 0.1.0-dev.8 | 0 | Provider-facing graph preparation and compilation contracts for the native nxrt… |
+| 2026-12-20 00:44:09 | [nsh-icons-withicons-soft3d](https://crates.io/crates/nsh-icons-withicons-soft3d) | 0.1.0 | 0 | Withicons Soft 3D for NSH: publisher SVG documents and static poses |
+| 2026-12-20 00:44:09 | [netoxide-tui](https://crates.io/crates/netoxide-tui) | 0.1.1 | 0 | Terminal interface for the Netoxide firewall daemon |
+| 2026-12-20 00:44:45 | [bald-pe-arm64ec-names](https://crates.io/crates/bald-pe-arm64ec-names) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-20 00:45:35 | [bald-pe-verbose](https://crates.io/crates/bald-pe-verbose) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-20 00:46:24 | [day-piece-document-editor](https://crates.io/crates/day-piece-document-editor) | 0.0.1 | 0 | Offline document editor for Day apps, powered by CodeMirror |
+| 2026-12-20 00:47:23 | [lipan-render](https://crates.io/crates/lipan-render) | 0.1.1 | 0 | Unicode terminal cell grids, incremental painting, damage tracking and ANSI out… |
+| 2026-12-20 00:47:27 | [reforge-debconf-batch](https://crates.io/crates/reforge-debconf-batch) | 0.1.0 | 0 | Preview Debian debconf GO and CLEAR replies, backup state, question writes and… |
+| 2026-12-20 00:48:16 | [metabridge-protocol](https://crates.io/crates/metabridge-protocol) | 0.1.0 | 0 | Zero-dependency Little-Endian binary wire protocol for MetaBridge (MT4/MT5) |
+| 2026-12-20 00:48:17 | [metabridge-dll](https://crates.io/crates/metabridge-dll) | 0.1.0 | 0 | Standalone Rust cdylib bridge for MetaTrader 5 (64-bit) and MetaTrader 4 (32-bi… |
+| 2026-12-20 00:48:19 | [metabridge-client](https://crates.io/crates/metabridge-client) | 0.1.0 | 0 | Cross-platform async Rust client for MetaTrader 4 and MetaTrader 5 via MetaBrid… |
+| 2026-12-20 00:48:35 | [reflood](https://crates.io/crates/reflood) | 0.1.0 | 0 | An open-loop load tester for HTTP and LLM APIs: each request leaves on schedule… |
+| 2026-12-20 00:51:07 | [wayfinder-music](https://crates.io/crates/wayfinder-music) | 0.1.0 | 0 | Interactive music director: nonlinear theme graphs, transition matrices, pre-en… |
+| 2026-12-20 00:51:25 | [grimoire-core](https://crates.io/crates/grimoire-core) | 0.1.0 | 0 | Host-driven, sans-thread DAW engine core (S-1027): typed commands, opaque stora… |
+| 2026-12-20 00:52:17 | [zarn](https://crates.io/crates/zarn) | 0.0.0 | 0 | A desktop web browser written in Rust (early development) |
+| 2026-12-20 00:53:47 | [nxrt-session](https://crates.io/crates/nxrt-session) | 0.1.0-dev.8 | 0 | Session and inference API for the ORT 2.0 runtime: intent-based SessionBuilder… |
+| 2026-12-20 00:54:08 | [nsh-icons-withicons-sticker](https://crates.io/crates/nsh-icons-withicons-sticker) | 0.1.0 | 0 | Withicons Sticker for NSH: publisher SVG documents and static poses |
+| 2026-12-20 00:58:41 | [reforge-debconf-boolean](https://crates.io/crates/reforge-debconf-boolean) | 0.1.0 | 0 | Preview localized Debian debconf Teletype Boolean prompts, completion changes a… |
+| 2026-12-20 01:03:47 | [nxrt-ep-qnn](https://crates.io/crates/nxrt-ep-qnn) | 0.1.0-dev.8 | 0 | Native pure-Rust Qualcomm QAIRT/QNN execution provider (Hexagon HTP NPU and Adr… |
+| 2026-12-20 01:04:08 | [nsh-icons-withicons-suite](https://crates.io/crates/nsh-icons-withicons-suite) | 0.1.0 | 0 | Withicons Suite for NSH: publisher SVG documents and static poses |
+| 2026-12-20 01:10:26 | [compio-dst-driver](https://crates.io/crates/compio-dst-driver) | 0.13.0-beta.2-dst.1 | 0 | Interim fork of compio-driver with simulation hooks, pending upstream; not for… |
+| 2026-12-20 01:10:27 | [compio-dst-executor](https://crates.io/crates/compio-dst-executor) | 0.2.0-beta.2-dst.1 | 0 | Interim fork of compio-executor with simulation hooks, pending upstream; not fo… |
+| 2026-12-20 01:10:28 | [compio-dst-io](https://crates.io/crates/compio-dst-io) | 0.11.0-beta.2-dst.1 | 0 | Interim fork of compio-io with simulation hooks, pending upstream; not for gene… |
+| 2026-12-20 01:10:29 | [compio-dst-macros](https://crates.io/crates/compio-dst-macros) | 0.2.2-dst.1 | 0 | Interim fork of compio-macros with simulation hooks, pending upstream; not for… |
+| 2026-12-20 01:10:30 | [compio-dst-runtime](https://crates.io/crates/compio-dst-runtime) | 0.13.0-beta.2-dst.1 | 0 | Interim fork of compio-runtime with simulation hooks, pending upstream; not for… |
+| 2026-12-20 01:11:07 | [reforge-debconf-owners](https://crates.io/crates/reforge-debconf-owners) | 0.1.0 | 0 | Preview Debian debconf question and template ownership after a single package o… |
+| 2026-12-20 01:13:46 | [onnx-torch-importer](https://crates.io/crates/onnx-torch-importer) | 0.1.0-dev.8 | 0 | Pure-Rust PyTorch PT2 archive (.pt2) importer to ONNX IR, weights, and Inferenc… |
+| 2026-12-20 01:14:08 | [nsh-icons-withicons-utsav](https://crates.io/crates/nsh-icons-withicons-utsav) | 0.1.0 | 0 | Withicons Utsav for NSH: publisher SVG documents and static poses |
+| 2026-12-20 01:14:35 | [exege](https://crates.io/crates/exege) | 0.1.0 | 0 | XPath, XSLT, and XQuery built on exi |
+| 2026-12-20 01:17:03 | [dekopon-model-auth](https://crates.io/crates/dekopon-model-auth) | 0.126.0 | 0 | ChatGPT and Claude subscription logins for Dekopon, refreshed in place |
 
 ## Data source
 

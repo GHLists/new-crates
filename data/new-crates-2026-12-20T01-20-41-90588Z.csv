@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T00:20:07.500351Z,pkg-btw,0.1.0,0,0,https://github.com/Samhij/pkg-btw,Small ports-based package manager for Linux
+2026-12-20T00:20:54.123039Z,tapestry-store,0.1.0,0,0,https://github.com/signalsandsorcery/tapestry-session-model,"Crash-safe storage for document projects: atomic multi-file commits, content-addressed blobs and append-only logs."
+2026-12-20T00:23:38.800084Z,netoxide,0.1.1,0,0,https://github.com/matthart1983/netoxide,The Netoxide daemon: owns the config and applies it
+2026-12-20T00:24:08.056709Z,nsh-icons-withicons-retro,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Retro for NSH: publisher SVG documents and static poses
+2026-12-20T00:24:36.36009Z,nxrt-paged-attention-conformance,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Typed schema validator and CPU reference oracle for com.microsoft::PagedAttention v1 (ORT 1.29.0)
+2026-12-20T00:24:40.954709Z,bevy_mmo_kit,0.1.2,0,0,https://github.com/zhuchuanjing/bevy-mmo-kit,"Integrated Bevy MMO plugins, browser runtime, managed server components and asset tools."
+2026-12-20T00:24:45.17432Z,nxrt-ep-cuda,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,CUDA execution provider for the ONNX runtime using dynamically loaded NVIDIA libraries and NVRTC kernels
+2026-12-20T00:27:11.115397Z,aylis-icons,0.28.0,0,0,https://github.com/e-rust/aylis,Os ícones de pacote do Aylis como constantes (aylis::icons::material::ADD) e o tipo IconRef das propriedades de ícone
+2026-12-20T00:29:21.756449Z,triplelight-storage,0.1.0,0,0,https://github.com/odysa/triplelight,"TripleLight storage: in-memory and on-disk triple stores, dictionary, WAL and overlay"
+2026-12-20T00:31:40.294662Z,sluggrs,0.1.0,0,0,https://github.com/folknor/sluggrs,GPU vector text rendering with the Slug algorithm
+2026-12-20T00:31:52.378157Z,kindware,0.1.0,0,0,,"One front door for the Kindware read-only security tools: kindware domain, logs, scan, verify and more. It runs the tool you installed and passes its exit code through."
+2026-12-20T00:33:05.880085Z,netoxide-cli,0.1.1,0,0,https://github.com/matthart1983/netoxide,The ox command line tool
+2026-12-20T00:33:46.678468Z,nxrt-qnn-sys,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Raw bindgen-generated C ABI bindings for the Qualcomm QAIRT/QNN API
+2026-12-20T00:34:08.197954Z,nsh-icons-withicons-skeuo,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Skeuo for NSH: publisher SVG documents and static poses
+2026-12-20T00:36:03.713766Z,reforge-debconf-labels,0.1.0,0,0,,Map Debian debconf select and multiselect values to translated labels and restore template order.
+2026-12-20T00:38:15.394452Z,triplelight,0.1.0,0,0,https://github.com/odysa/triplelight,An embedded RDF database for analytical SPARQL queries
+2026-12-20T00:42:47.018576Z,rusty_ant_aarch64_apple_darwin,18.0.0+41a64890,0,0,https://github.com/theMackabu/ant,"Prebuilt Ant JavaScript runtime library for aarch64-apple-darwin, used by rusty_ant_sys"
+2026-12-20T00:42:51.428982Z,rusty_ant_aarch64_unknown_linux_gnu,18.0.0+41a64890,0,0,https://github.com/theMackabu/ant,"Prebuilt Ant JavaScript runtime library for aarch64-unknown-linux-gnu, used by rusty_ant_sys"
+2026-12-20T00:42:55.323796Z,rusty_ant_x86_64_apple_darwin,18.0.0+41a64890,0,0,https://github.com/theMackabu/ant,"Prebuilt Ant JavaScript runtime library for x86_64-apple-darwin, used by rusty_ant_sys"
+2026-12-20T00:42:59.898228Z,rusty_ant_x86_64_unknown_linux_gnu,18.0.0+41a64890,0,0,https://github.com/theMackabu/ant,"Prebuilt Ant JavaScript runtime library for x86_64-unknown-linux-gnu, used by rusty_ant_sys"
+2026-12-20T00:43:02.353262Z,rusty_ant_sys,18.0.0+41a64890,0,0,https://github.com/theMackabu/ant,Raw bindings to the Ant JavaScript runtime embedding ABI
+2026-12-20T00:43:47.205254Z,nxrt-executor,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Provider-facing graph preparation and compilation contracts for the native nxrt runtime
+2026-12-20T00:44:09.030303Z,nsh-icons-withicons-soft3d,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Soft 3D for NSH: publisher SVG documents and static poses
+2026-12-20T00:44:09.279559Z,netoxide-tui,0.1.1,0,0,https://github.com/matthart1983/netoxide,Terminal interface for the Netoxide firewall daemon
+2026-12-20T00:44:45.967212Z,bald-pe-arm64ec-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-20T00:45:35.409007Z,bald-pe-verbose,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-20T00:46:24.831152Z,day-piece-document-editor,0.0.1,0,0,https://github.com/daybrite/day-piece-document-editor,"Offline document editor for Day apps, powered by CodeMirror"
+2026-12-20T00:47:23.754232Z,lipan-render,0.1.1,0,0,https://github.com/tui-lipan/lipan-render,"Unicode terminal cell grids, incremental painting, damage tracking and ANSI output"
+2026-12-20T00:47:27.339019Z,reforge-debconf-batch,0.1.0,0,0,,"Preview Debian debconf GO and CLEAR replies, backup state, question writes and deferred seen updates."
+2026-12-20T00:48:16.372612Z,metabridge-protocol,0.1.0,0,0,https://github.com/matheusmonteiro15/metabridge,Zero-dependency Little-Endian binary wire protocol for MetaBridge (MT4/MT5)
+2026-12-20T00:48:17.722338Z,metabridge-dll,0.1.0,0,0,https://github.com/matheusmonteiro15/metabridge,Standalone Rust cdylib bridge for MetaTrader 5 (64-bit) and MetaTrader 4 (32-bit)
+2026-12-20T00:48:19.015273Z,metabridge-client,0.1.0,0,0,https://github.com/matheusmonteiro15/metabridge,Cross-platform async Rust client for MetaTrader 4 and MetaTrader 5 via MetaBridge
+2026-12-20T00:48:35.384679Z,reflood,0.1.0,0,0,https://github.com/knoway-ai/reflood,"An open-loop load tester for HTTP and LLM APIs: each request leaves on schedule, so a stalled target shows in the percentiles."
+2026-12-20T00:51:07.896188Z,wayfinder-music,0.1.0,0,0,https://github.com/signalsandsorcery/wayfinder-interactive-music,"Interactive music director: nonlinear theme graphs, transition matrices, pre-entry pickups, post-exit tails, and autonomous progression."
+2026-12-20T00:51:25.887621Z,grimoire-core,0.1.0,0,0,https://github.com/signalsandsorcery/grimoire-daw-engine,"Host-driven, sans-thread DAW engine core (S-1027): typed commands, opaque storage IDs, bounded cooperative work, and split storage transactions."
+2026-12-20T00:52:17.574622Z,zarn,0.0.0,0,0,https://github.com/zarn-org/zarn,A desktop web browser written in Rust (early development)
+2026-12-20T00:53:47.4203Z,nxrt-session,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Session and inference API for the ORT 2.0 runtime: intent-based SessionBuilder and sequential executor (skeleton)
+2026-12-20T00:54:08.495268Z,nsh-icons-withicons-sticker,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Sticker for NSH: publisher SVG documents and static poses
+2026-12-20T00:58:41.517881Z,reforge-debconf-boolean,0.1.0,0,0,,"Preview localized Debian debconf Teletype Boolean prompts, completion changes and yes or no answers."
+2026-12-20T01:03:47.247078Z,nxrt-ep-qnn,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Native pure-Rust Qualcomm QAIRT/QNN execution provider (Hexagon HTP NPU and Adreno GPU) for the ONNX runtime
+2026-12-20T01:04:08.82339Z,nsh-icons-withicons-suite,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Suite for NSH: publisher SVG documents and static poses
+2026-12-20T01:10:26.705039Z,compio-dst-driver,0.13.0-beta.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-driver with simulation hooks, pending upstream; not for general use. Low-level driver for compio"
+2026-12-20T01:10:27.63556Z,compio-dst-executor,0.2.0-beta.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-executor with simulation hooks, pending upstream; not for general use. Executor for compio"
+2026-12-20T01:10:28.248448Z,compio-dst-io,0.11.0-beta.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-io with simulation hooks, pending upstream; not for general use. IO traits for completion based async IO"
+2026-12-20T01:10:29.009185Z,compio-dst-macros,0.2.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-macros with simulation hooks, pending upstream; not for general use. Proc macro of compio"
+2026-12-20T01:10:30.024513Z,compio-dst-runtime,0.13.0-beta.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-runtime with simulation hooks, pending upstream; not for general use. High-level runtime for compio"
+2026-12-20T01:11:07.43609Z,reforge-debconf-owners,0.1.0,0,0,,Preview Debian debconf question and template ownership after a single package owner is removed.
+2026-12-20T01:13:46.687966Z,onnx-torch-importer,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,"Pure-Rust PyTorch PT2 archive (.pt2) importer to ONNX IR, weights, and InferenceMetadata"
+2026-12-20T01:14:08.222493Z,nsh-icons-withicons-utsav,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Withicons Utsav for NSH: publisher SVG documents and static poses
+2026-12-20T01:14:35.46105Z,exege,0.1.0,0,0,https://github.com/arcriley/exege,"XPath, XSLT, and XQuery built on exi"
+2026-12-20T01:17:03.692295Z,dekopon-model-auth,0.126.0,0,0,https://github.com/dekopon-agents/dekopon,"ChatGPT and Claude subscription logins for Dekopon, refreshed in place"
