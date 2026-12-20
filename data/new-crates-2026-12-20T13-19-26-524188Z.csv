@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T12:26:55.260619Z,rangeway,0.1.0,0,0,https://github.com/ankit-chaubey/rangeway,Serve a chunked remote file as a local HTTP URL with exact Range support
+2026-12-20T12:27:05.526464Z,pii-shield,0.2.0,0,0,https://github.com/raghavkhandal72-coder/agent-security-suite,Local LLM proxy that redacts PII and secrets before requests leave your machine
+2026-12-20T12:27:11.446534Z,nsh-icons-noto-part3,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Noto Emoji for NSH: publisher SVG documents and static poses (part 3/3)
+2026-12-20T12:27:24.664835Z,nsh-icons-noto,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Noto Emoji for NSH: publisher SVG documents and static poses
+2026-12-20T12:27:27.186249Z,nsh-icons-openmoji-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,OpenMoji for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T12:27:28.789041Z,org-linter,0.1.0,0,0,,A markdownlint-style linter for org-mode files
+2026-12-20T12:27:30.290764Z,nsh-icons-openmoji-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,OpenMoji for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T12:27:40.889017Z,nsh-icons-openmoji,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,OpenMoji for NSH: publisher SVG documents and static poses
+2026-12-20T12:29:37.475287Z,strucio-core,0.1.0,0,0,https://github.com/jlcai09/strucio,"Core Rust data model, format parsers/writers, and trajectory indexing for strucio."
+2026-12-20T12:29:53.615973Z,strucio-async,0.1.0,0,0,https://github.com/jlcai09/strucio,Bounded 3-stage asynchronous structure export pipeline and streaming writer for strucio.
+2026-12-20T12:29:57.559888Z,strucio-wire,0.1.0,0,0,https://github.com/jlcai09/strucio,Binary wire protocol (CWB1/CWS1 + qdelta16-split-v1) codec for fast structure transport.
+2026-12-20T12:30:07.574965Z,strucio-cli,0.1.0,0,0,https://github.com/jlcai09/strucio,"Standalone high-performance CLI for inspecting, slicing, and converting chemical structures."
+2026-12-20T12:34:12.149623Z,nsh-icons-thesvg-color-part1,0.1.1,0,0,https://github.com/honsunrise/nsh-icons,theSVG Color for NSH: publisher SVG documents and static poses (part 1/4)
+2026-12-20T12:34:13.623384Z,throttled-log,0.1.0,0,0,https://tangled.org/m15a.dev/throttled-log,Throttled logging macros.
+2026-12-20T12:35:27.003444Z,claude-limit-saver,0.1.0,0,0,https://github.com/aaqilmohamedkt/claude-limit-saver,"Compress prompts and context so Claude usage limits last longer. Local, private, no network."
+2026-12-20T12:36:02.962205Z,strucio,0.1.0,0,0,https://github.com/jlcai09/strucio,"High-performance computational chemistry structure parser, async exporter, and binary wire codec."
+2026-12-20T12:36:10.912246Z,env-ghost,0.2.0,0,0,https://github.com/raghavkhandal72-coder/agent-security-suite,Inject secrets from the OS keychain into a child process — no .env file on disk
+2026-12-20T12:36:19.679108Z,omnix-core,0.1.0,0,0,https://github.com/omniecosystem/omnix,"Run local conversations with LiteRT-LM or llama.cpp, stream responses and manage model lifetimes."
+2026-12-20T12:37:49.419977Z,corvid-ghostty-vt-sys,0.22.0,0,0,https://github.com/DosangGu/corvid,Raw FFI bindings for libghostty-vt used by Corvid
+2026-12-20T12:37:51.305873Z,corvid-ghostty-vt,0.22.0,0,0,https://github.com/DosangGu/corvid,Safe Rust API for libghostty-vt used by Corvid
+2026-12-20T12:39:11.743105Z,charta-dom,0.1.1,0,0,https://github.com/charta-rs/charta,Flat-arena HTML5 DOM with explicit node and nesting budgets for the Charta PDF engine
+2026-12-20T12:39:46.013641Z,charta-css,0.1.1,0,0,https://github.com/charta-rs/charta,"Indexed, Rayon-parallel CSS Paged Media cascade, custom properties, and calc() engine for Charta"
+2026-12-20T12:40:43.475263Z,charta-layout,0.1.0,0,0,https://github.com/charta-rs/charta,"Fragmentation-first HTML+CSS Paged Media layout, tables, Flex/Grid, fonts, and PDF/UA structure tree for Charta"
+2026-12-20T12:41:27.923743Z,charta-paint,0.1.0,0,0,https://github.com/charta-rs/charta,Per-page display list builder with PDF/UA semantic tagging for the Charta PDF engine
+2026-12-20T12:42:45.938737Z,charta-pdf-backend,0.1.0,0,0,https://github.com/charta-rs/charta,"Pure-Rust deterministic PDF, XMP, and PDF/UA-1 accessibility backend for the Charta engine"
+2026-12-20T12:44:12.271288Z,nsh-icons-thesvg-color-part2,0.1.1,0,0,https://github.com/honsunrise/nsh-icons,theSVG Color for NSH: publisher SVG documents and static poses (part 2/4)
+2026-12-20T12:45:38.072953Z,map-rs,0.1.0,0,0,https://github.com/neckaros/map-rs,"A slippy map for Rust apps, without a UI framework: a Web Mercator view, map tiles drawn as images, place labels as data and weighted points"
+2026-12-20T12:50:38.463407Z,vpanel,0.1.0,0,0,https://github.com/VertexHosting/vPanel-rs,Official asynchronous Rust SDK for the vPanel API
+2026-12-20T12:52:04.957086Z,mc-authkit,1.0.0,0,0,https://github.com/SilexMC/MC-AuthKit.git,"Pure Rust Minecraft authentication library supporting Microsoft (Device Code & Auth Code PKCE), Yggdrasil / authlib-injector, and offline accounts."
+2026-12-20T12:54:12.338023Z,nsh-icons-thesvg-color-part3,0.1.1,0,0,https://github.com/honsunrise/nsh-icons,theSVG Color for NSH: publisher SVG documents and static poses (part 3/4)
+2026-12-20T12:54:35.191622Z,cheluck,0.1.0,0,0,https://github.com/Akheke/cli-gadget-gifts,A terminal luck game that scores the longest streak in simulated coin flips
+2026-12-20T12:58:30.822853Z,charta-pdf,0.1.0,0,0,https://github.com/charta-rs/charta,"Pure-Rust, fragmentation-first HTML+CSS Paged Media to PDF engine with PDF/UA-1 accessibility"
+2026-12-20T12:58:59.700744Z,charta-cli,0.1.0,0,0,https://github.com/charta-rs/charta,Command-line interface and flamegraph profiler for the Charta HTML+CSS to PDF engine
+2026-12-20T13:00:30.868435Z,mantine-rs,0.1.0,0,0,https://github.com/expgolemclone/mantine-rs,Unofficial native Mantine components for Leptos
+2026-12-20T13:00:31.860026Z,mantine-styles,0.1.0,0,0,https://github.com/expgolemclone/mantine-rs,Bundle Mantine CSS from Rust at build time
+2026-12-20T13:01:06.666892Z,slopsquat-guard,0.2.0,0,0,https://github.com/raghavkhandal72-coder/agent-security-suite,Blocks AI-hallucinated (slopsquatted) packages before they are installed
+2026-12-20T13:01:08.724666Z,sparse-gf-base,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"Foundation of the sparse-gf crates: dense containers, parameter checks, error type, FPU guard and parallel execution"
+2026-12-20T13:01:22.559518Z,sparse-gf-sve,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"Singular value expansion of integral kernels in extended precision, with an ACA-accelerated truncated SVD"
+2026-12-20T13:02:00.439948Z,sparse-gf-core,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"Core of sparse-gf: statistics, errors, GEMM, fitters, the Basis trait and sparse sampling"
+2026-12-20T13:02:11.475002Z,sparse-gf-dlr,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"Discrete Lehmann representation (DLR) of imaginary-time Green's functions, part of sparse-gf"
+2026-12-20T13:02:20.140691Z,sparse-gf-ir,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"The IR basis of sparse-gf: the physical kernels, the Fourier transforms of the singular functions and FiniteTempBasis"
+2026-12-20T13:03:02.428666Z,foctet-ble,0.9.0,0,0,https://github.com/foctal/foctet,Experimental pinned Foctet message channels over Bluetooth Low Energy
+2026-12-20T13:03:03.70324Z,foctet-nan,0.9.0,0,0,https://github.com/foctal/foctet,Experimental pinned Foctet channels over Wi-Fi Aware
+2026-12-20T13:03:09.055721Z,foctet-wifi,0.9.0,0,0,https://github.com/foctal/foctet,Experimental pinned Foctet channels over temporary Wi-Fi links
+2026-12-20T13:04:11.90114Z,nsh-icons-thesvg-color-part4,0.1.1,0,0,https://github.com/honsunrise/nsh-icons,theSVG Color for NSH: publisher SVG documents and static poses (part 4/4)
+2026-12-20T13:05:10.06583Z,cargo-verilemma,0.1.0-alpha.1,0,0,https://github.com/verilemma/verilemma,"Cargo subcommand for planning, running and reviewing bounded Rust verification"
+2026-12-20T13:11:08.039692Z,sparse-gf,0.16.1,0,0,https://github.com/SpM-lab/sparse-ir-rs,"IR basis, DLR and sparse sampling for imaginary-time Green's functions"
+2026-12-20T13:13:49.63541Z,flashbrowse-tls,1.13.0,0,0,https://github.com/nhrbuilds/flashbrowse,Shared TLS trust configuration for flashbrowse
+2026-12-20T13:14:11.868357Z,nsh-icons-thesvg-color,0.1.1,0,0,https://github.com/honsunrise/nsh-icons,theSVG Color for NSH: publisher SVG documents and static poses
+2026-12-20T13:14:37.544739Z,winbelt-core,0.3.0,0,0,https://github.com/LexianLix/WinBelt,"Core Win32 primitives, UTF-8 normalization, path translation, process/port/lock inspection for WinBelt."
+2026-12-20T13:14:44.109763Z,winbelt-shell,0.3.0,0,0,https://github.com/LexianLix/WinBelt,"Fast native POSIX-compatible command engine, pure-Rust Unix builtins, UTF-8 guard, and file-lock diagnostics for Windows."
+2026-12-20T13:14:46.683759Z,flashbrowse-bidi,1.13.0,0,0,https://github.com/nhrbuilds/flashbrowse,Firefox WebDriver BiDi driver for flashbrowse
+2026-12-20T13:14:48.734537Z,winbelt-desktop,0.3.0,0,0,https://github.com/LexianLix/WinBelt,"AppleScript for Windows: native Win32/UIA3 clipboard, window control, PrintWindow capture, UIA3 tree inspection, and toast notifications."
+2026-12-20T13:14:55.700931Z,winbelt-sandbox,0.3.0,0,0,https://github.com/LexianLix/WinBelt,"Native Windows Kernel AppContainer Seatbelt sandbox, ConPTY background manager, Claude hooks, windowless MCP proxy, and environment doctor."
+2026-12-20T13:15:03.847392Z,winbelt,0.3.0,0,0,https://github.com/LexianLix/WinBelt,The missing Seatbelt & native Rust runtime for AI agents on Windows.
+2026-12-20T13:15:40.913462Z,flashbrowse-cdp,1.13.0,0,0,https://github.com/nhrbuilds/flashbrowse,Chrome DevTools Protocol client for flashbrowse
+2026-12-20T13:16:51.223528Z,flashbrowse-core,1.13.0,0,0,https://github.com/nhrbuilds/flashbrowse,"Browser sessions, accessibility tree compression and automation primitives for flashbrowse"
+2026-12-20T13:17:26.739305Z,mantine,0.1.0,0,0,https://github.com/expgolemclone/mantine-rs,Unofficial native Mantine components for Leptos
+2026-12-20T13:18:00.536609Z,flashbrowse-mcp,1.13.0,0,0,https://github.com/nhrbuilds/flashbrowse,Model Context Protocol server for flashbrowse
