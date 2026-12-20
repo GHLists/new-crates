@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T04:21:47.012383Z,flibusta-rs,0.2.0,0,0,,"Batch book downloader for the Flibusta mirror: one session per batch, retries with backoff, split timeouts, integrity checks, JSON report"
+2026-12-20T04:23:20.565534Z,reforge-buildinfo-env,0.1.0,0,0,,"Decode Debian .buildinfo Environment fields with python-debian quoting, ordering and error semantics."
+2026-12-20T04:23:27.949433Z,ludix-spec,0.3.0,0,0,https://github.com/ludix-gg/sdk,"Ludix launcher rules without Tauri: the baked launcher config, launch-option patterns, and template and option checks"
+2026-12-20T04:26:22.899492Z,triangulator,0.0.1,0,0,https://github.com/countertype/triangulator,"Triangulate polygons with holes that may touch, overlap or cross themselves (self-intersect)"
+2026-12-20T04:26:42.511342Z,safe-text-file,0.1.0,0,0,https://github.com/josemoliver/safe-text-file,"Open and save a user's text file without losing its BOM or line endings, or overwriting outside changes"
+2026-12-20T04:31:28.718953Z,cakwe-config,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Provides YAML types, validation, and comment-preserving formatting for cakwe job files: image, ordered steps, layered env, volumes, snapshots, resources, network, and platform"
+2026-12-20T04:33:44.906768Z,sidioralabs-layerx-program-sdk,0.1.0,0,0,https://github.com/Sidiora-Labs/paxeer-monorepo/tree/main/programs/sdk/rust,Rust guest bindings and interface generation for Paxeer LayerX WebAssembly programs
+2026-12-20T04:33:49.18887Z,sidioralabs-layerx-types,0.1.0,0,0,https://github.com/Sidiora-Labs/paxeer-monorepo/tree/main/services/agent/crates/layerx-types,"Shared Paxeer chain identifiers, protocol result codes and evidence types"
+2026-12-20T04:35:40.129647Z,reforge-deb822-multivalue,0.1.0,0,0,,Parse and render multivalued .dsc and .changes fields with python-debian column and whitespace semantics.
+2026-12-20T04:38:12.179775Z,sidioralabs-layerx-wire,0.1.0,0,0,https://github.com/Sidiora-Labs/paxeer-monorepo/tree/main/services/agent/crates/layerx-wire,Canonical byte encoders and decoders for Paxeer activities and receipts
+2026-12-20T04:38:17.640016Z,sidioralabs-layerx-crypto,0.1.0,0,0,https://github.com/Sidiora-Labs/paxeer-monorepo/tree/main/services/agent/crates/layerx-crypto,"Signature verification, purpose commitments and optional local custody for Paxeer applications"
+2026-12-20T04:40:01.754398Z,fresco-feed-kit,1.3.0,0,0,https://github.com/WyattAu/fresco,"Named text/row feeds for fresco apps: the empty-is-not-error contract, bounded deterministic composition, and the 1 Hz poll cadence (R-01, the fleet-dash feed pattern as a library)"
+2026-12-20T04:40:08.073772Z,fresco-tape-kit,1.3.0,0,0,https://github.com/WyattAu/fresco,"Deterministic synthetic market-data tapes for the fresco quant workshop: seeded generators, versioned format, replay cursors"
+2026-12-20T04:42:19.284229Z,cakwe-image,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Resolves OCI image references and pulls manifests, configs, and layers into a content-addressed store, skipping cached layers"
+2026-12-20T04:43:24.131286Z,lns-fleet-session-cli-contract,0.141.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the client end of a fleet session, types and traits only: the frames of a WebSocket session, its errors, a dial, and the handshake port for a crate that does not speak WebSocket itsel…"
+2026-12-20T04:43:26.723301Z,lns-log-contract,0.141.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of LNS logging: the lns.log and lns.progress targets, the error/warn/info macros, run progress, byte sizes as a person reads them, and the cargo-style render. Unstable: the API can chang…"
+2026-12-20T04:43:30.267208Z,lns-fleet-session-cli,0.141.0,0,0,https://github.com/lensapp/lens-sandbox,"The client end of a fleet session, the only user of tokio-tungstenite on the client side: the dial of a session, WebSocket on an upgraded connection, the handshake keys, and the real handshake of lns…"
+2026-12-20T04:47:08.008963Z,display-option,1.0.0,0,0,https://github.com/ozars/display-option,Display helper that renders Option<T> only when it has a value
+2026-12-20T04:47:13.425327Z,reforge-deb822-merge,0.1.0,0,0,,"Merge two Debian control field values with python-debian delimiter, ordering and line-ending rules."
+2026-12-20T04:48:52.872206Z,cakwe-agent,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Static in-guest agent and PID 1 that composes the overlay root, mounts volumes, serves the guest control channel and monitor stats, registers binfmt, and keeps the VM alive without guest tools"
+2026-12-20T04:50:11.597113Z,silkr,1.2.0,0,0,https://github.com/Oppenheymu/Silkr.git,Pure Rust fixed-point SILK v3 audio codec and framing
+2026-12-20T04:50:15.416569Z,nubo,0.1.0,0,0,https://github.com/happyx94/nubo,"Unofficial async Rust client for the Cloudflare API: zones, DNS, Workers KV, Tunnels, Access"
+2026-12-20T04:54:31.867245Z,netdeck,0.1.0,0,0,,"NetDeck, a Ratatui app for managing NetworkManager Wi-Fi and Bluetooth connections"
+2026-12-20T04:59:13.523982Z,reforge-apt-description,0.1.0,0,0,,Render Debian package descriptions as plain text with python-apt paragraph and verbatim formatting.
+2026-12-20T04:59:29.837549Z,jdai-lzma,0.2301.2,0,0,https://github.com/NeuroJSON/jdai-rs,"lzma-sdk-rs 0.2301.1 (a bit-exact pure-Rust port of the 7-zip LZMA SDK 23.01 encoder) with the LZMA end-of-stream marker, an LZMA2 encoder and decoder, and a decoder that never panics, as jdai-rs nee…"
+2026-12-20T05:00:50.718673Z,jdai-mmap,0.2.0,0,0,https://github.com/NeuroJSON/jdai-rs,Read-only file mapping for jdai: the workspace's one home of mmap's unsafe
+2026-12-20T05:00:53.60782Z,jdai-codecs,0.2.0,0,0,https://github.com/NeuroJSON/jdai-rs,"Codecs of jdai-rs in pure Rust: DEFLATE/zlib/gzip, LZ4, Zstandard, LZMA, lzip, xz, base64, byte shuffle, checksums"
+2026-12-20T05:00:58.624475Z,jdai,0.2.0,0,0,https://github.com/NeuroJSON/jdai-rs,"A fast, safe Rust port of jdai: JSON, BJData, UBJSON, MessagePack and YAML with JData annotations"
+2026-12-20T05:01:03.674774Z,jdaiconv,0.2.0,0,0,https://github.com/NeuroJSON/jdai-rs,Convert between jdai-rs formats from the command line
+2026-12-20T05:05:44.657112Z,libtess,0.1.0,0,0,https://github.com/countertype/libtess-rs,"Rust port of the SGI GLU tessellator: polygon triangulation with self-intersections, holes, and winding rules"
+2026-12-20T05:07:11.445262Z,tenlux-mediacodec,0.1.0-alpha.1,0,0,https://github.com/TenLux-dev/tenlux-mediacodec,Engine-agnostic synchronous Android MediaCodec decoder core for H.264/H.265/VP9 and AAC
+2026-12-20T05:08:11.691063Z,local-wallpapers,0.1.2,0,0,https://github.com/Zeray-World/local-wallpapers-lib,Scan local wallpapers on this machine and return a {name: absolute_path} dictionary.
+2026-12-20T05:09:50.640207Z,njq-core,0.2.0,0,0,https://github.com/NeuroJSON/njq,The njq language: a jq-compatible query engine over JSON and binary JSON (BJData) values
+2026-12-20T05:10:00.949104Z,nsh-icons-fluent-part2,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent UI System Icons for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-20T05:10:13.441302Z,nsh-icons-fluent,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent UI System Icons for NSH: publisher SVG documents and static poses
+2026-12-20T05:10:16.509352Z,nsh-icons-fluent-emoji-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 1/16)
+2026-12-20T05:10:20.052968Z,nsh-icons-fluent-emoji-part10,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 10/16)
+2026-12-20T05:10:24.024435Z,nsh-icons-fluent-emoji-part11,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 11/16)
+2026-12-20T05:11:07.959405Z,iris-shared-templates,0.1.0,0,0,https://github.com/park285/shared-rs,"Validated, scoped message templates and immutable render snapshots for iris-stack"
+2026-12-20T05:11:10.457587Z,iris-shared-templates-sqlite,0.1.0,0,0,https://github.com/park285/shared-rs,"SQLite publication history, rollbacks and snapshots for iris-shared-templates"
+2026-12-20T05:11:37.948557Z,reforge-aptsources-mirrors,0.1.0,0,0,,Read python-apt mirror catalogs and group repositories by host with their original location labels.
+2026-12-20T05:14:09.275365Z,nsh-icons-fluent-emoji-part12,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent Emoji for NSH: publisher SVG documents and static poses (part 12/16)
+2026-12-20T05:16:45.434413Z,owl-json-codec,0.0.1,0,0,https://github.com/legra-ai/owl-json-codec,Streaming OWL/JSON codec for the OWL 2 structural specification
+2026-12-20T05:19:02.716844Z,yang_guessing_game,0.1.0,0,0,,A fun game where you guess what number the computer has chosen.

@@ -8,60 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 04:19 UTC
+## Latest list — 2026-12-20 05:19 UTC
 
-New crates published between 2026-12-20 03:19 UTC and 2026-12-20 04:19 UTC.
+New crates published between 2026-12-20 04:19 UTC and 2026-12-20 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T04-19-43-063055Z.csv)
+[Full CSV](data/new-crates-2026-12-20T05-19-21-807086Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 03:21:32 | [asnrt](https://crates.io/crates/asnrt) | 1.0.0 | 0 | The runtime library of the Rust code asnrc generates from ASN.1: encode, decode… |
-| 2026-12-20 03:22:46 | [litestate](https://crates.io/crates/litestate) | 0.1.0-alpha.1 | 0 | The application-state lifecycle for SQLite — local or cloud snapshots, branches… |
-| 2026-12-20 03:22:47 | [litestate-core](https://crates.io/crates/litestate-core) | 0.1.0-alpha.1 | 0 | Storage-independent logical SQLite versioning engine (revisions, column-level 3… |
-| 2026-12-20 03:22:49 | [litestate-bucket](https://crates.io/crates/litestate-bucket) | 0.1.0-alpha.1 | 0 | Optional S3/R2 object-storage transport and Cloud VFS backend for LiteState (WA… |
-| 2026-12-20 03:23:38 | [reforge-dep5-license](https://crates.io/crates/reforge-dep5-license) | 0.1.0 | 0 | Parse and format Debian DEP5 License field values with python-debian continuati… |
-| 2026-12-20 03:24:13 | [cargo-rattle](https://crates.io/crates/cargo-rattle) | 0.2.0 | 0 | Use verified Rattle libraries from Rust and Cargo (unofficial, experimental) |
-| 2026-12-20 03:25:40 | [clap-color-print](https://crates.io/crates/clap-color-print) | 0.1.0 | 0 | Style clap argument help with color-print markup in doc comments |
-| 2026-12-20 03:25:55 | [enumset-serde](https://crates.io/crates/enumset-serde) | 0.1.0 | 0 | Deserialize enumset values from sequences and comma-separated strings |
-| 2026-12-20 03:26:00 | [bald-wasm-signature-stubs](https://crates.io/crates/bald-wasm-signature-stubs) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-20 03:26:01 | [enumset-ext](https://crates.io/crates/enumset-ext) | 0.1.0 | 0 | Set operations and string conversions for enumset with optional clap and Serde… |
-| 2026-12-20 03:29:23 | [pulsars-compiler](https://crates.io/crates/pulsars-compiler) | 0.1.0 | 0 | Language-neutral incremental compiler framework for Pulsars. |
-| 2026-12-20 03:29:31 | [pulsars-syntax](https://crates.io/crates/pulsars-syntax) | 0.1.0 | 0 | Runtime for pulsars parsers: a language-agnostic, lossless, resilient, forking… |
-| 2026-12-20 03:29:35 | [pulsars-hir](https://crates.io/crates/pulsars-hir) | 0.1.0 | 0 | Minimal runtime support for generated Pulsars HIR values. |
-| 2026-12-20 03:29:42 | [pulsars-hir-builder](https://crates.io/crates/pulsars-hir-builder) | 0.1.0 | 0 | Build-time, typed lowering-plan builder and HIR generator for Pulsars languages. |
-| 2026-12-20 03:29:46 | [pulsars-presentation-miette](https://crates.io/crates/pulsars-presentation-miette) | 0.1.0 | 0 | Owned miette presentation for Pulsars compiler diagnostics. |
-| 2026-12-20 03:35:24 | [reforge-debtags](https://crates.io/crates/reforge-debtags) | 0.1.0 | 0 | Read Debian Debtags package-tags snapshots and compare accumulated and final pa… |
-| 2026-12-20 03:36:20 | [cakwe-clang](https://crates.io/crates/cakwe-clang) | 0.1.0 | 0 | Builds C and C++ code with clang from a TOML build specification |
-| 2026-12-20 03:36:23 | [cakwe-versions](https://crates.io/crates/cakwe-versions) | 0.1.0 | 0 | Parses the shared payload pin file that lists the versions, hashes, and license… |
-| 2026-12-20 03:36:28 | [cakwe-libkrunfw](https://crates.io/crates/cakwe-libkrunfw) | 0.1.0 | 0 | Builds the libkrunfw shared library with its bundled guest kernel |
-| 2026-12-20 03:36:31 | [cakwe-platform](https://crates.io/crates/cakwe-platform) | 0.1.0 | 0 | CPU architectures, OCI platforms, qemu-user targets, and binfmt_misc entries |
-| 2026-12-20 03:36:34 | [cakwe-progress](https://crates.io/crates/cakwe-progress) | 0.1.0 | 0 | Progress events for image pull, base disk build, cache, convert, export, and sn… |
-| 2026-12-20 03:39:41 | [pulsars-syntax-builder](https://crates.io/crates/pulsars-syntax-builder) | 0.1.0 | 0 | Grammar DSL and code generator for pulsars: describe a language in Rust and com… |
-| 2026-12-20 03:47:48 | [reforge-debian-watch-writer](https://crates.io/crates/reforge-debian-watch-writer) | 0.1.0 | 0 | Render Debian watch files and preview placeholder substitutions with python-deb… |
-| 2026-12-20 03:54:55 | [iroh-ca-dpc](https://crates.io/crates/iroh-ca-dpc) | 0.1.0 | 0 | Direct certification of named Iroh identities |
-| 2026-12-20 03:56:30 | [apt-everywhere](https://crates.io/crates/apt-everywhere) | 0.1.0 | 0 | Use apt commands everywhere — translates apt into zypper, pacman, dnf, apk, xbp… |
-| 2026-12-20 04:00:47 | [flygraph-cli](https://crates.io/crates/flygraph-cli) | 0.1.1 | 0 | Command-line interface for flygraph-core |
-| 2026-12-20 04:00:54 | [flashjson](https://crates.io/crates/flashjson) | 1.0.1 | 0 | JSON and .jsonbin parser with typed FlashJson syntax, RFC 8785, and a sealed Ex… |
-| 2026-12-20 04:01:01 | [reforge-substvars-editor](https://crates.io/crates/reforge-substvars-editor) | 0.1.0 | 0 | Preview ordered Debian substvars edits and dependency additions using python-de… |
-| 2026-12-20 04:07:29 | [sidioralabs-chainflow-data-gateway](https://crates.io/crates/sidioralabs-chainflow-data-gateway) | 0.1.0 | 0 | Rust library to access the Chainflow Data Gateway API |
-| 2026-12-20 04:09:08 | [secondo-core](https://crates.io/crates/secondo-core) | 0.1.0 | 0 | Job supervisor, state, git targets and result envelope for secondo. |
-| 2026-12-20 04:09:19 | [secondo-backends](https://crates.io/crates/secondo-backends) | 0.1.0 | 0 | Backend trait and the Claude Code and Codex adapters for secondo. |
-| 2026-12-20 04:09:24 | [secondo-hooks](https://crates.io/crates/secondo-hooks) | 0.1.0 | 0 | Host hook events, delivery rules and gate logic for secondo. |
-| 2026-12-20 04:09:46 | [secondo](https://crates.io/crates/secondo) | 0.1.0 | 0 | MCP server that lets one coding agent ask another to review, challenge or take… |
-| 2026-12-20 04:11:47 | [reforge-debian-removals](https://crates.io/crates/reforge-debian-removals) | 0.1.0 | 0 | Extract removed source and binary packages from Debian ftp-master removals.822… |
-| 2026-12-20 04:13:55 | [suzu](https://crates.io/crates/suzu) | 0.2.0 | 0 | Tiny, plug-and-play presence display service for computers |
-| 2026-12-20 04:14:37 | [seisr-materials](https://crates.io/crates/seisr-materials) | 0.1.0 | 0 | Nonlinear uniaxial concrete/steel/hysteretic laws, SSI p-y/t-z/q-z springs, fib… |
-| 2026-12-20 04:15:07 | [seisr-core](https://crates.io/crates/seisr-core) | 0.1.0 | 0 | Core SI structural domain, TimeSeries (incl. PEER AT2, demean, optional miniSEE… |
-| 2026-12-20 04:15:18 | [seisr-elements](https://crates.io/crates/seisr-elements) | 0.1.0 | 0 | Nonlinear 3D structural and continuum elements (FiberBeamColumn, LayeredShell M… |
-| 2026-12-20 04:15:23 | [seisr-analysis](https://crates.io/crates/seisr-analysis) | 0.1.0 | 0 | Nonlinear static (LoadControl, DisplacementControl, ArcLength), modal eigensolv… |
-| 2026-12-20 04:16:04 | [cakwe-store](https://crates.io/crates/cakwe-store) | 0.1.0 | 0 | Provides an object store that addresses objects by SHA-256 digest, plus named m… |
-| 2026-12-20 04:16:08 | [cakwe-ext4](https://crates.io/crates/cakwe-ext4) | 0.1.0 | 0 | Creates and reads a basic ext4 filesystem subset in pure Rust |
-| 2026-12-20 04:16:31 | [cakwe-proto](https://crates.io/crates/cakwe-proto) | 0.1.0 | 0 | gRPC wire protocol (cakwe.v1) for cakwe jobs, images, volumes, base-disk caches… |
-| 2026-12-20 04:16:34 | [cakwe-protocol](https://crates.io/crates/cakwe-protocol) | 0.1.0 | 0 | Guest control protocol, host client, and guest server for cakwe |
-| 2026-12-20 04:16:42 | [prokrust](https://crates.io/crates/prokrust) | 0.1.0-rc.1 | 0 | Async client for the Prokrust control API |
-| 2026-12-20 04:18:23 | [parallel-thinking](https://crates.io/crates/parallel-thinking) | 0.5.1 | 0 | Local MCP server and CLI for comparing alternatives, testing hypotheses and tra… |
-| 2026-12-20 04:19:35 | [seisr](https://crates.io/crates/seisr) | 0.1.0 | 0 | Composable pure-Rust nonlinear structural, seismic, and soil-structure interact… |
+| 2026-12-20 04:21:47 | [flibusta-rs](https://crates.io/crates/flibusta-rs) | 0.2.0 | 0 | Batch book downloader for the Flibusta mirror: one session per batch, retries w… |
+| 2026-12-20 04:23:20 | [reforge-buildinfo-env](https://crates.io/crates/reforge-buildinfo-env) | 0.1.0 | 0 | Decode Debian .buildinfo Environment fields with python-debian quoting, orderin… |
+| 2026-12-20 04:23:27 | [ludix-spec](https://crates.io/crates/ludix-spec) | 0.3.0 | 0 | Ludix launcher rules without Tauri: the baked launcher config, launch-option pa… |
+| 2026-12-20 04:26:22 | [triangulator](https://crates.io/crates/triangulator) | 0.0.1 | 0 | Triangulate polygons with holes that may touch, overlap or cross themselves (se… |
+| 2026-12-20 04:26:42 | [safe-text-file](https://crates.io/crates/safe-text-file) | 0.1.0 | 0 | Open and save a user's text file without losing its BOM or line endings, or ove… |
+| 2026-12-20 04:31:28 | [cakwe-config](https://crates.io/crates/cakwe-config) | 0.1.0 | 0 | Provides YAML types, validation, and comment-preserving formatting for cakwe jo… |
+| 2026-12-20 04:33:44 | [sidioralabs-layerx-program-sdk](https://crates.io/crates/sidioralabs-layerx-program-sdk) | 0.1.0 | 0 | Rust guest bindings and interface generation for Paxeer LayerX WebAssembly prog… |
+| 2026-12-20 04:33:49 | [sidioralabs-layerx-types](https://crates.io/crates/sidioralabs-layerx-types) | 0.1.0 | 0 | Shared Paxeer chain identifiers, protocol result codes and evidence types |
+| 2026-12-20 04:35:40 | [reforge-deb822-multivalue](https://crates.io/crates/reforge-deb822-multivalue) | 0.1.0 | 0 | Parse and render multivalued .dsc and .changes fields with python-debian column… |
+| 2026-12-20 04:38:12 | [sidioralabs-layerx-wire](https://crates.io/crates/sidioralabs-layerx-wire) | 0.1.0 | 0 | Canonical byte encoders and decoders for Paxeer activities and receipts |
+| 2026-12-20 04:38:17 | [sidioralabs-layerx-crypto](https://crates.io/crates/sidioralabs-layerx-crypto) | 0.1.0 | 0 | Signature verification, purpose commitments and optional local custody for Paxe… |
+| 2026-12-20 04:40:01 | [fresco-feed-kit](https://crates.io/crates/fresco-feed-kit) | 1.3.0 | 0 | Named text/row feeds for fresco apps: the empty-is-not-error contract, bounded… |
+| 2026-12-20 04:40:08 | [fresco-tape-kit](https://crates.io/crates/fresco-tape-kit) | 1.3.0 | 0 | Deterministic synthetic market-data tapes for the fresco quant workshop: seeded… |
+| 2026-12-20 04:42:19 | [cakwe-image](https://crates.io/crates/cakwe-image) | 0.1.0 | 0 | Resolves OCI image references and pulls manifests, configs, and layers into a c… |
+| 2026-12-20 04:43:24 | [lns-fleet-session-cli-contract](https://crates.io/crates/lns-fleet-session-cli-contract) | 0.141.0 | 0 | The contract of the client end of a fleet session, types and traits only: the f… |
+| 2026-12-20 04:43:26 | [lns-log-contract](https://crates.io/crates/lns-log-contract) | 0.141.0 | 0 | The contract of LNS logging: the lns.log and lns.progress targets, the error/wa… |
+| 2026-12-20 04:43:30 | [lns-fleet-session-cli](https://crates.io/crates/lns-fleet-session-cli) | 0.141.0 | 0 | The client end of a fleet session, the only user of tokio-tungstenite on the cl… |
+| 2026-12-20 04:47:08 | [display-option](https://crates.io/crates/display-option) | 1.0.0 | 0 | Display helper that renders Option<T> only when it has a value |
+| 2026-12-20 04:47:13 | [reforge-deb822-merge](https://crates.io/crates/reforge-deb822-merge) | 0.1.0 | 0 | Merge two Debian control field values with python-debian delimiter, ordering an… |
+| 2026-12-20 04:48:52 | [cakwe-agent](https://crates.io/crates/cakwe-agent) | 0.1.0 | 0 | Static in-guest agent and PID 1 that composes the overlay root, mounts volumes,… |
+| 2026-12-20 04:50:11 | [silkr](https://crates.io/crates/silkr) | 1.2.0 | 0 | Pure Rust fixed-point SILK v3 audio codec and framing |
+| 2026-12-20 04:50:15 | [nubo](https://crates.io/crates/nubo) | 0.1.0 | 0 | Unofficial async Rust client for the Cloudflare API: zones, DNS, Workers KV, Tu… |
+| 2026-12-20 04:54:31 | [netdeck](https://crates.io/crates/netdeck) | 0.1.0 | 0 | NetDeck, a Ratatui app for managing NetworkManager Wi-Fi and Bluetooth connecti… |
+| 2026-12-20 04:59:13 | [reforge-apt-description](https://crates.io/crates/reforge-apt-description) | 0.1.0 | 0 | Render Debian package descriptions as plain text with python-apt paragraph and… |
+| 2026-12-20 04:59:29 | [jdai-lzma](https://crates.io/crates/jdai-lzma) | 0.2301.2 | 0 | lzma-sdk-rs 0.2301.1 (a bit-exact pure-Rust port of the 7-zip LZMA SDK 23.01 en… |
+| 2026-12-20 05:00:50 | [jdai-mmap](https://crates.io/crates/jdai-mmap) | 0.2.0 | 0 | Read-only file mapping for jdai: the workspace's one home of mmap's unsafe |
+| 2026-12-20 05:00:53 | [jdai-codecs](https://crates.io/crates/jdai-codecs) | 0.2.0 | 0 | Codecs of jdai-rs in pure Rust: DEFLATE/zlib/gzip, LZ4, Zstandard, LZMA, lzip,… |
+| 2026-12-20 05:00:58 | [jdai](https://crates.io/crates/jdai) | 0.2.0 | 0 | A fast, safe Rust port of jdai: JSON, BJData, UBJSON, MessagePack and YAML with… |
+| 2026-12-20 05:01:03 | [jdaiconv](https://crates.io/crates/jdaiconv) | 0.2.0 | 0 | Convert between jdai-rs formats from the command line |
+| 2026-12-20 05:05:44 | [libtess](https://crates.io/crates/libtess) | 0.1.0 | 0 | Rust port of the SGI GLU tessellator: polygon triangulation with self-intersect… |
+| 2026-12-20 05:07:11 | [tenlux-mediacodec](https://crates.io/crates/tenlux-mediacodec) | 0.1.0-alpha.1 | 0 | Engine-agnostic synchronous Android MediaCodec decoder core for H.264/H.265/VP9… |
+| 2026-12-20 05:08:11 | [local-wallpapers](https://crates.io/crates/local-wallpapers) | 0.1.2 | 0 | Scan local wallpapers on this machine and return a {name: absolute_path} dictio… |
+| 2026-12-20 05:09:50 | [njq-core](https://crates.io/crates/njq-core) | 0.2.0 | 0 | The njq language: a jq-compatible query engine over JSON and binary JSON (BJDat… |
+| 2026-12-20 05:10:00 | [nsh-icons-fluent-part2](https://crates.io/crates/nsh-icons-fluent-part2) | 0.1.0 | 0 | Fluent UI System Icons for NSH: publisher SVG documents and static poses (part… |
+| 2026-12-20 05:10:13 | [nsh-icons-fluent](https://crates.io/crates/nsh-icons-fluent) | 0.1.0 | 0 | Fluent UI System Icons for NSH: publisher SVG documents and static poses |
+| 2026-12-20 05:10:16 | [nsh-icons-fluent-emoji-part1](https://crates.io/crates/nsh-icons-fluent-emoji-part1) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 1/16) |
+| 2026-12-20 05:10:20 | [nsh-icons-fluent-emoji-part10](https://crates.io/crates/nsh-icons-fluent-emoji-part10) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 10/16) |
+| 2026-12-20 05:10:24 | [nsh-icons-fluent-emoji-part11](https://crates.io/crates/nsh-icons-fluent-emoji-part11) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 11/16) |
+| 2026-12-20 05:11:07 | [iris-shared-templates](https://crates.io/crates/iris-shared-templates) | 0.1.0 | 0 | Validated, scoped message templates and immutable render snapshots for iris-sta… |
+| 2026-12-20 05:11:10 | [iris-shared-templates-sqlite](https://crates.io/crates/iris-shared-templates-sqlite) | 0.1.0 | 0 | SQLite publication history, rollbacks and snapshots for iris-shared-templates |
+| 2026-12-20 05:11:37 | [reforge-aptsources-mirrors](https://crates.io/crates/reforge-aptsources-mirrors) | 0.1.0 | 0 | Read python-apt mirror catalogs and group repositories by host with their origi… |
+| 2026-12-20 05:14:09 | [nsh-icons-fluent-emoji-part12](https://crates.io/crates/nsh-icons-fluent-emoji-part12) | 0.1.0 | 0 | Fluent Emoji for NSH: publisher SVG documents and static poses (part 12/16) |
+| 2026-12-20 05:16:45 | [owl-json-codec](https://crates.io/crates/owl-json-codec) | 0.0.1 | 0 | Streaming OWL/JSON codec for the OWL 2 structural specification |
+| 2026-12-20 05:19:02 | [yang_guessing_game](https://crates.io/crates/yang_guessing_game) | 0.1.0 | 0 | A fun game where you guess what number the computer has chosen. |
 
 ## Data source
 
