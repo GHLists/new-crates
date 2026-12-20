@@ -8,60 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 03:19 UTC
+## Latest list — 2026-12-20 04:19 UTC
 
-New crates published between 2026-12-20 02:18 UTC and 2026-12-20 03:19 UTC.
+New crates published between 2026-12-20 03:19 UTC and 2026-12-20 04:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T03-19-54-957744Z.csv)
+[Full CSV](data/new-crates-2026-12-20T04-19-43-063055Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 02:20:04 | [idiomatic-sh-ryo-engine](https://crates.io/crates/idiomatic-sh-ryo-engine) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-engine (published in ryo 0.3.0) |
-| 2026-12-20 02:21:51 | [agenz](https://crates.io/crates/agenz) | 0.6.0 | 0 | Declarative, typed customer-facing agents in YAML, run exactly as written insid… |
-| 2026-12-20 02:22:25 | [ironfmt](https://crates.io/crates/ironfmt) | 0.1.0 | 0 | A rust code formatter that breaks lines where you want. |
-| 2026-12-20 02:22:35 | [compio-dst-net](https://crates.io/crates/compio-dst-net) | 0.12.5-dst.1 | 0 | Interim fork of compio-net with simulation hooks, pending upstream; not for gen… |
-| 2026-12-20 02:22:40 | [compio-dst-fs](https://crates.io/crates/compio-dst-fs) | 0.12.1-dst.1 | 0 | Interim fork of compio-fs with simulation hooks, pending upstream; not for gene… |
-| 2026-12-20 02:22:44 | [compio-dst-tls](https://crates.io/crates/compio-dst-tls) | 0.10.0-dst.1 | 0 | Interim fork of compio-tls on the compio-dst crates (compio with simulation hoo… |
-| 2026-12-20 02:22:52 | [compio-dst-quic](https://crates.io/crates/compio-dst-quic) | 0.8.2-dst.1 | 0 | Interim fork of compio-quic with simulation hooks, pending upstream; not for ge… |
-| 2026-12-20 02:22:57 | [compio-dst-ws](https://crates.io/crates/compio-dst-ws) | 0.4.0-dst.1 | 0 | Interim fork of compio-ws on the compio-dst crates (compio with simulation hook… |
-| 2026-12-20 02:23:46 | [nxrt-ane-bindings](https://crates.io/crates/nxrt-ane-bindings) | 0.1.0-dev.8 | 0 | Apple Neural Engine bindings pinned for the nxrt ANE execution provider |
-| 2026-12-20 02:24:08 | [nsh-icons-fluent-part1](https://crates.io/crates/nsh-icons-fluent-part1) | 0.1.0 | 0 | Fluent UI System Icons for NSH: publisher SVG documents and static poses (part… |
-| 2026-12-20 02:28:07 | [xsvg-store-log](https://crates.io/crates/xsvg-store-log) | 0.3.0 | 0 | The xsvg project store: an append-only set of content-addressed commit segments… |
-| 2026-12-20 02:30:04 | [idiomatic-sh-ryo-validate](https://crates.io/crates/idiomatic-sh-ryo-validate) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-validate (published in ryo 0.3.0) |
-| 2026-12-20 02:31:52 | [agenz-server](https://crates.io/crates/agenz-server) | 0.6.0 | 0 | Agenz server mode: native REST + SSE, AG-UI and A2A v1.0 over HTTP, with auth a… |
-| 2026-12-20 02:32:44 | [compio-dst](https://crates.io/crates/compio-dst) | 0.19.2-dst.1 | 0 | Interim fork of compio with simulation hooks, pending upstream; not for general… |
-| 2026-12-20 02:33:13 | [aes67-tx](https://crates.io/crates/aes67-tx) | 0.1.0 | 0 | AES67 audio transmitter library: PTP-locked RTP pacing, L16/L24, SDP/SAP and a… |
-| 2026-12-20 02:33:47 | [nxrt-ep-ane](https://crates.io/crates/nxrt-ep-ane) | 0.1.0-dev.8 | 0 | Apple Neural Engine graph execution provider for nxrt |
-| 2026-12-20 02:35:07 | [cheesefetch](https://crates.io/crates/cheesefetch) | 1.0.0 | 0 | Neofetch but for Cheese |
-| 2026-12-20 02:35:12 | [anyway-control-nmos](https://crates.io/crates/anyway-control-nmos) | 0.1.0-beta.1 | 0 | The AMWA NMOS data model with no I/O: IS-04 v1.3 resources (node, device, sourc… |
-| 2026-12-20 02:36:29 | [reforge-debpython-versions](https://crates.io/crates/reforge-debpython-versions) | 0.1.0 | 0 | Parse Debian py3compile version ranges and select supported Python interpreters… |
-| 2026-12-20 02:40:04 | [idiomatic-sh-ryo-query](https://crates.io/crates/idiomatic-sh-ryo-query) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-query (published in ryo 0.3.0) |
-| 2026-12-20 02:40:42 | [offworld](https://crates.io/crates/offworld) | 0.1.0 | 0 | Publish typed views as JSON snapshots and patches over the Offworld protocol |
-| 2026-12-20 02:41:09 | [grafr-kernel](https://crates.io/crates/grafr-kernel) | 0.1.1 | 0 | Zero-FFI formally verified policy, security, governance, and RDF-algebra kernel… |
-| 2026-12-20 02:41:12 | [grafr-core](https://crates.io/crates/grafr-core) | 0.1.1 | 0 | Core RDF 1.1 store, canonical Turtle/TriG serialization, merge driver, and per-… |
-| 2026-12-20 02:41:15 | [grafr-extract](https://crates.io/crates/grafr-extract) | 0.1.1 | 0 | Two-pass tree-sitter extraction, manifest parsing, and Contract Link materializ… |
-| 2026-12-20 02:41:15 | [grafr-verify](https://crates.io/crates/grafr-verify) | 0.1.1 | 0 | Governance integrity, Change Plan evaluation, SHACL validation, and trust verif… |
-| 2026-12-20 02:41:17 | [grafr-semantic](https://crates.io/crates/grafr-semantic) | 0.1.1 | 0 | LLM enrichment, curation protection, and OS keyring credential storage for Grafr |
-| 2026-12-20 02:41:51 | [agenz-cli](https://crates.io/crates/agenz-cli) | 0.6.0 | 0 | The agenz command for customer-facing agents written as YAML: validate, graph,… |
-| 2026-12-20 02:42:44 | [compio-sim-buggify](https://crates.io/crates/compio-sim-buggify) | 0.1.1 | 0 | Fault injection points and per-process state for code tested with compio-sim |
-| 2026-12-20 02:43:48 | [nxrt-apple-placement](https://crates.io/crates/nxrt-apple-placement) | 0.1.0-dev.8 | 0 | Apple Silicon placement adapter for nxrt engine clients |
-| 2026-12-20 02:44:57 | [wl82-pac](https://crates.io/crates/wl82-pac) | 0.3.0 | 0 | Peripheral access for the JieLi WL82 (AC791N) microcontroller |
-| 2026-12-20 02:45:20 | [bald-pe-arm64ec-imports](https://crates.io/crates/bald-pe-arm64ec-imports) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-20 02:48:25 | [reforge-debpython-files](https://crates.io/crates/reforge-debpython-files) | 0.1.0 | 0 | Filter Debian Python package paths by directory, public interpreter version and… |
-| 2026-12-20 02:51:54 | [grafr-mcp](https://crates.io/crates/grafr-mcp) | 0.1.1 | 0 | MCP control-plane server (stdio proxy and Streamable HTTP) for Grafr |
-| 2026-12-20 02:52:40 | [compio-sim-macros](https://crates.io/crates/compio-sim-macros) | 0.1.1 | 0 | Attribute macros for compio-sim |
-| 2026-12-20 02:53:27 | [hwo](https://crates.io/crates/hwo) | 0.1.2 | 0 | hwo: agent sessions, JSON handoffs and Clef decision gates for coding agents |
-| 2026-12-20 02:53:48 | [nxrt-server](https://crates.io/crates/nxrt-server) | 0.1.0-dev.8 | 0 | OpenAI-compatible HTTP server for nxrt |
-| 2026-12-20 03:00:23 | [reforge-debpython-shebang](https://crates.io/crates/reforge-debpython-shebang) | 0.1.0 | 0 | Extract Python and PyPy names, paths, versions, debug suffixes and options usin… |
-| 2026-12-20 03:02:31 | [grafr-server](https://crates.io/crates/grafr-server) | 0.1.1 | 0 | Authenticated loopback REST/WebSocket server and embedded Visual Graph Studio f… |
-| 2026-12-20 03:02:43 | [compio-sim](https://crates.io/crates/compio-sim) | 0.1.0 | 0 | Deterministic simulation testing for compio |
-| 2026-12-20 03:06:58 | [acfsd](https://crates.io/crates/acfsd) | 0.1.0 | 0 | What acfs should do, done from user space: durable renames and snapshots of you… |
-| 2026-12-20 03:07:03 | [veerd](https://crates.io/crates/veerd) | 0.0.1-alpha.0 | 0 | Asymmetric Segment Routing (SRv6 / SR-MPLS) Traffic Engineering daemon for Linu… |
-| 2026-12-20 03:07:05 | [veerctl](https://crates.io/crates/veerctl) | 0.0.1-alpha.0 | 0 | CLI and runtime control tool for veer asymmetric Segment Routing Traffic Engine… |
-| 2026-12-20 03:09:32 | [sqlive-rs](https://crates.io/crates/sqlive-rs) | 0.1.1 | 0 | Live queries for SQLite: versioned read sets and commit events |
-| 2026-12-20 03:12:08 | [reforge-debpython-paths](https://crates.io/crates/reforge-debpython-paths) | 0.1.0 | 0 | Predict Debian debpython site directories, bytecode cache paths and extension f… |
-| 2026-12-20 03:13:08 | [grafr-cli](https://crates.io/crates/grafr-cli) | 0.1.1 | 0 | Single-binary CLI, per-worktree daemon, MCP server, and embedded visual studio… |
-| 2026-12-20 03:13:08 | [ag-grid-datafusion](https://crates.io/crates/ag-grid-datafusion) | 0.0.0 | 0 | Serve AG Grid SSRM requests using DataFusion |
+| 2026-12-20 03:21:32 | [asnrt](https://crates.io/crates/asnrt) | 1.0.0 | 0 | The runtime library of the Rust code asnrc generates from ASN.1: encode, decode… |
+| 2026-12-20 03:22:46 | [litestate](https://crates.io/crates/litestate) | 0.1.0-alpha.1 | 0 | The application-state lifecycle for SQLite — local or cloud snapshots, branches… |
+| 2026-12-20 03:22:47 | [litestate-core](https://crates.io/crates/litestate-core) | 0.1.0-alpha.1 | 0 | Storage-independent logical SQLite versioning engine (revisions, column-level 3… |
+| 2026-12-20 03:22:49 | [litestate-bucket](https://crates.io/crates/litestate-bucket) | 0.1.0-alpha.1 | 0 | Optional S3/R2 object-storage transport and Cloud VFS backend for LiteState (WA… |
+| 2026-12-20 03:23:38 | [reforge-dep5-license](https://crates.io/crates/reforge-dep5-license) | 0.1.0 | 0 | Parse and format Debian DEP5 License field values with python-debian continuati… |
+| 2026-12-20 03:24:13 | [cargo-rattle](https://crates.io/crates/cargo-rattle) | 0.2.0 | 0 | Use verified Rattle libraries from Rust and Cargo (unofficial, experimental) |
+| 2026-12-20 03:25:40 | [clap-color-print](https://crates.io/crates/clap-color-print) | 0.1.0 | 0 | Style clap argument help with color-print markup in doc comments |
+| 2026-12-20 03:25:55 | [enumset-serde](https://crates.io/crates/enumset-serde) | 0.1.0 | 0 | Deserialize enumset values from sequences and comma-separated strings |
+| 2026-12-20 03:26:00 | [bald-wasm-signature-stubs](https://crates.io/crates/bald-wasm-signature-stubs) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-20 03:26:01 | [enumset-ext](https://crates.io/crates/enumset-ext) | 0.1.0 | 0 | Set operations and string conversions for enumset with optional clap and Serde… |
+| 2026-12-20 03:29:23 | [pulsars-compiler](https://crates.io/crates/pulsars-compiler) | 0.1.0 | 0 | Language-neutral incremental compiler framework for Pulsars. |
+| 2026-12-20 03:29:31 | [pulsars-syntax](https://crates.io/crates/pulsars-syntax) | 0.1.0 | 0 | Runtime for pulsars parsers: a language-agnostic, lossless, resilient, forking… |
+| 2026-12-20 03:29:35 | [pulsars-hir](https://crates.io/crates/pulsars-hir) | 0.1.0 | 0 | Minimal runtime support for generated Pulsars HIR values. |
+| 2026-12-20 03:29:42 | [pulsars-hir-builder](https://crates.io/crates/pulsars-hir-builder) | 0.1.0 | 0 | Build-time, typed lowering-plan builder and HIR generator for Pulsars languages. |
+| 2026-12-20 03:29:46 | [pulsars-presentation-miette](https://crates.io/crates/pulsars-presentation-miette) | 0.1.0 | 0 | Owned miette presentation for Pulsars compiler diagnostics. |
+| 2026-12-20 03:35:24 | [reforge-debtags](https://crates.io/crates/reforge-debtags) | 0.1.0 | 0 | Read Debian Debtags package-tags snapshots and compare accumulated and final pa… |
+| 2026-12-20 03:36:20 | [cakwe-clang](https://crates.io/crates/cakwe-clang) | 0.1.0 | 0 | Builds C and C++ code with clang from a TOML build specification |
+| 2026-12-20 03:36:23 | [cakwe-versions](https://crates.io/crates/cakwe-versions) | 0.1.0 | 0 | Parses the shared payload pin file that lists the versions, hashes, and license… |
+| 2026-12-20 03:36:28 | [cakwe-libkrunfw](https://crates.io/crates/cakwe-libkrunfw) | 0.1.0 | 0 | Builds the libkrunfw shared library with its bundled guest kernel |
+| 2026-12-20 03:36:31 | [cakwe-platform](https://crates.io/crates/cakwe-platform) | 0.1.0 | 0 | CPU architectures, OCI platforms, qemu-user targets, and binfmt_misc entries |
+| 2026-12-20 03:36:34 | [cakwe-progress](https://crates.io/crates/cakwe-progress) | 0.1.0 | 0 | Progress events for image pull, base disk build, cache, convert, export, and sn… |
+| 2026-12-20 03:39:41 | [pulsars-syntax-builder](https://crates.io/crates/pulsars-syntax-builder) | 0.1.0 | 0 | Grammar DSL and code generator for pulsars: describe a language in Rust and com… |
+| 2026-12-20 03:47:48 | [reforge-debian-watch-writer](https://crates.io/crates/reforge-debian-watch-writer) | 0.1.0 | 0 | Render Debian watch files and preview placeholder substitutions with python-deb… |
+| 2026-12-20 03:54:55 | [iroh-ca-dpc](https://crates.io/crates/iroh-ca-dpc) | 0.1.0 | 0 | Direct certification of named Iroh identities |
+| 2026-12-20 03:56:30 | [apt-everywhere](https://crates.io/crates/apt-everywhere) | 0.1.0 | 0 | Use apt commands everywhere — translates apt into zypper, pacman, dnf, apk, xbp… |
+| 2026-12-20 04:00:47 | [flygraph-cli](https://crates.io/crates/flygraph-cli) | 0.1.1 | 0 | Command-line interface for flygraph-core |
+| 2026-12-20 04:00:54 | [flashjson](https://crates.io/crates/flashjson) | 1.0.1 | 0 | JSON and .jsonbin parser with typed FlashJson syntax, RFC 8785, and a sealed Ex… |
+| 2026-12-20 04:01:01 | [reforge-substvars-editor](https://crates.io/crates/reforge-substvars-editor) | 0.1.0 | 0 | Preview ordered Debian substvars edits and dependency additions using python-de… |
+| 2026-12-20 04:07:29 | [sidioralabs-chainflow-data-gateway](https://crates.io/crates/sidioralabs-chainflow-data-gateway) | 0.1.0 | 0 | Rust library to access the Chainflow Data Gateway API |
+| 2026-12-20 04:09:08 | [secondo-core](https://crates.io/crates/secondo-core) | 0.1.0 | 0 | Job supervisor, state, git targets and result envelope for secondo. |
+| 2026-12-20 04:09:19 | [secondo-backends](https://crates.io/crates/secondo-backends) | 0.1.0 | 0 | Backend trait and the Claude Code and Codex adapters for secondo. |
+| 2026-12-20 04:09:24 | [secondo-hooks](https://crates.io/crates/secondo-hooks) | 0.1.0 | 0 | Host hook events, delivery rules and gate logic for secondo. |
+| 2026-12-20 04:09:46 | [secondo](https://crates.io/crates/secondo) | 0.1.0 | 0 | MCP server that lets one coding agent ask another to review, challenge or take… |
+| 2026-12-20 04:11:47 | [reforge-debian-removals](https://crates.io/crates/reforge-debian-removals) | 0.1.0 | 0 | Extract removed source and binary packages from Debian ftp-master removals.822… |
+| 2026-12-20 04:13:55 | [suzu](https://crates.io/crates/suzu) | 0.2.0 | 0 | Tiny, plug-and-play presence display service for computers |
+| 2026-12-20 04:14:37 | [seisr-materials](https://crates.io/crates/seisr-materials) | 0.1.0 | 0 | Nonlinear uniaxial concrete/steel/hysteretic laws, SSI p-y/t-z/q-z springs, fib… |
+| 2026-12-20 04:15:07 | [seisr-core](https://crates.io/crates/seisr-core) | 0.1.0 | 0 | Core SI structural domain, TimeSeries (incl. PEER AT2, demean, optional miniSEE… |
+| 2026-12-20 04:15:18 | [seisr-elements](https://crates.io/crates/seisr-elements) | 0.1.0 | 0 | Nonlinear 3D structural and continuum elements (FiberBeamColumn, LayeredShell M… |
+| 2026-12-20 04:15:23 | [seisr-analysis](https://crates.io/crates/seisr-analysis) | 0.1.0 | 0 | Nonlinear static (LoadControl, DisplacementControl, ArcLength), modal eigensolv… |
+| 2026-12-20 04:16:04 | [cakwe-store](https://crates.io/crates/cakwe-store) | 0.1.0 | 0 | Provides an object store that addresses objects by SHA-256 digest, plus named m… |
+| 2026-12-20 04:16:08 | [cakwe-ext4](https://crates.io/crates/cakwe-ext4) | 0.1.0 | 0 | Creates and reads a basic ext4 filesystem subset in pure Rust |
+| 2026-12-20 04:16:31 | [cakwe-proto](https://crates.io/crates/cakwe-proto) | 0.1.0 | 0 | gRPC wire protocol (cakwe.v1) for cakwe jobs, images, volumes, base-disk caches… |
+| 2026-12-20 04:16:34 | [cakwe-protocol](https://crates.io/crates/cakwe-protocol) | 0.1.0 | 0 | Guest control protocol, host client, and guest server for cakwe |
+| 2026-12-20 04:16:42 | [prokrust](https://crates.io/crates/prokrust) | 0.1.0-rc.1 | 0 | Async client for the Prokrust control API |
+| 2026-12-20 04:18:23 | [parallel-thinking](https://crates.io/crates/parallel-thinking) | 0.5.1 | 0 | Local MCP server and CLI for comparing alternatives, testing hypotheses and tra… |
+| 2026-12-20 04:19:35 | [seisr](https://crates.io/crates/seisr) | 0.1.0 | 0 | Composable pure-Rust nonlinear structural, seismic, and soil-structure interact… |
 
 ## Data source
 

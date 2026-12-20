@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T03:21:32.830948Z,asnrt,1.0.0,0,0,,"The runtime library of the Rust code asnrc generates from ASN.1: encode, decode and validate"
+2026-12-20T03:22:46.062051Z,litestate,0.1.0-alpha.1,0,0,https://github.com/cole-robertson/litestate,"The application-state lifecycle for SQLite — local or cloud snapshots, branches, immutable changesets, surgical recovery, and MCP."
+2026-12-20T03:22:47.961246Z,litestate-core,0.1.0-alpha.1,0,0,https://github.com/cole-robertson/litestate,"Storage-independent logical SQLite versioning engine (revisions, column-level 3-way merge, immutable changesets, SQL invariants, surgical recovery)."
+2026-12-20T03:22:49.849801Z,litestate-bucket,0.1.0-alpha.1,0,0,https://github.com/cole-robertson/litestate,"Optional S3/R2 object-storage transport and Cloud VFS backend for LiteState (WAL replication, PITR, virtual CoW branching, envelope encryption)."
+2026-12-20T03:23:38.611053Z,reforge-dep5-license,0.1.0,0,0,,Parse and format Debian DEP5 License field values with python-debian continuation and blank-line rules.
+2026-12-20T03:24:13.942824Z,cargo-rattle,0.2.0,0,0,https://github.com/cB-Sigma/cargo-rattle,"Use verified Rattle libraries from Rust and Cargo (unofficial, experimental)"
+2026-12-20T03:25:40.432048Z,clap-color-print,0.1.0,0,0,https://github.com/misty-forge/rusty-crates,Style clap argument help with color-print markup in doc comments
+2026-12-20T03:25:55.249259Z,enumset-serde,0.1.0,0,0,https://github.com/misty-forge/rusty-crates,Deserialize enumset values from sequences and comma-separated strings
+2026-12-20T03:26:00.952767Z,bald-wasm-signature-stubs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-20T03:26:01.609274Z,enumset-ext,0.1.0,0,0,https://github.com/misty-forge/rusty-crates,Set operations and string conversions for enumset with optional clap and Serde support
+2026-12-20T03:29:23.86572Z,pulsars-compiler,0.1.0,0,0,https://github.com/smohekey/pulsars,Language-neutral incremental compiler framework for Pulsars.
+2026-12-20T03:29:31.578235Z,pulsars-syntax,0.1.0,0,0,https://github.com/smohekey/pulsars,"Runtime for pulsars parsers: a language-agnostic, lossless, resilient, forking parse engine driven by a serialized parse table."
+2026-12-20T03:29:35.521513Z,pulsars-hir,0.1.0,0,0,https://github.com/smohekey/pulsars,Minimal runtime support for generated Pulsars HIR values.
+2026-12-20T03:29:42.42439Z,pulsars-hir-builder,0.1.0,0,0,https://github.com/smohekey/pulsars,"Build-time, typed lowering-plan builder and HIR generator for Pulsars languages."
+2026-12-20T03:29:46.624006Z,pulsars-presentation-miette,0.1.0,0,0,https://github.com/smohekey/pulsars,Owned miette presentation for Pulsars compiler diagnostics.
+2026-12-20T03:35:24.835582Z,reforge-debtags,0.1.0,0,0,,Read Debian Debtags package-tags snapshots and compare accumulated and final package indexes by tag.
+2026-12-20T03:36:20.598317Z,cakwe-clang,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,Builds C and C++ code with clang from a TOML build specification
+2026-12-20T03:36:23.468701Z,cakwe-versions,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Parses the shared payload pin file that lists the versions, hashes, and licenses of cakwe's embedded payloads"
+2026-12-20T03:36:28.984045Z,cakwe-libkrunfw,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,Builds the libkrunfw shared library with its bundled guest kernel
+2026-12-20T03:36:31.812141Z,cakwe-platform,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"CPU architectures, OCI platforms, qemu-user targets, and binfmt_misc entries"
+2026-12-20T03:36:34.934181Z,cakwe-progress,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Progress events for image pull, base disk build, cache, convert, export, and snapshot steps"
+2026-12-20T03:39:41.048613Z,pulsars-syntax-builder,0.1.0,0,0,https://github.com/smohekey/pulsars,Grammar DSL and code generator for pulsars: describe a language in Rust and compile it to a parse table or a generated parser front-end.
+2026-12-20T03:47:48.099092Z,reforge-debian-watch-writer,0.1.0,0,0,,Render Debian watch files and preview placeholder substitutions with python-debian 1.0.1 semantics.
+2026-12-20T03:54:55.387635Z,iroh-ca-dpc,0.1.0,0,0,https://github.com/dpc/iroh-ca-dpc,Direct certification of named Iroh identities
+2026-12-20T03:56:30.766508Z,apt-everywhere,0.1.0,0,0,https://github.com/Ducthinh2014123/apt-everywhere,"Use apt commands everywhere — translates apt into zypper, pacman, dnf, apk, xbps, brew, winget, pkg, and more (with Debian-style humor)."
+2026-12-20T04:00:47.498796Z,flygraph-cli,0.1.1,0,0,https://github.com/flygraph-ai/flygraph-cli,Command-line interface for flygraph-core
+2026-12-20T04:00:54.658423Z,flashjson,1.0.1,0,0,https://github.com/ifuto-people/flashjson,"JSON and .jsonbin parser with typed FlashJson syntax, RFC 8785, and a sealed Extension API"
+2026-12-20T04:01:01.471479Z,reforge-substvars-editor,0.1.0,0,0,,Preview ordered Debian substvars edits and dependency additions using python-debian semantics.
+2026-12-20T04:07:29.34859Z,sidioralabs-chainflow-data-gateway,0.1.0,0,0,https://github.com/Sidiora-Labs/paxeer-monorepo/tree/main/sdk/chainflow/rust,Rust library to access the Chainflow Data Gateway API
+2026-12-20T04:09:08.813651Z,secondo-core,0.1.0,0,0,https://github.com/joshrotenberg/secondo,"Job supervisor, state, git targets and result envelope for secondo."
+2026-12-20T04:09:19.654681Z,secondo-backends,0.1.0,0,0,https://github.com/joshrotenberg/secondo,Backend trait and the Claude Code and Codex adapters for secondo.
+2026-12-20T04:09:24.278761Z,secondo-hooks,0.1.0,0,0,https://github.com/joshrotenberg/secondo,"Host hook events, delivery rules and gate logic for secondo."
+2026-12-20T04:09:46.414827Z,secondo,0.1.0,0,0,https://github.com/joshrotenberg/secondo,"MCP server that lets one coding agent ask another to review, challenge or take on work."
+2026-12-20T04:11:47.597289Z,reforge-debian-removals,0.1.0,0,0,,Extract removed source and binary packages from Debian ftp-master removals.822 field values.
+2026-12-20T04:13:55.644676Z,suzu,0.2.0,0,0,https://github.com/sylin-org/suzu,"Tiny, plug-and-play presence display service for computers"
+2026-12-20T04:14:37.326989Z,seisr-materials,0.1.0,0,0,https://github.com/leftger/seisr,"Nonlinear uniaxial concrete/steel/hysteretic laws, SSI p-y/t-z/q-z springs, fiber sections, 3D CDP concrete, and Drucker-Prager / Mohr-Coulomb soils for seisr"
+2026-12-20T04:15:07.176428Z,seisr-core,0.1.0,0,0,https://github.com/leftger/seisr,"Core SI structural domain, TimeSeries (incl. PEER AT2, demean, optional miniSEED), multi-point constraints, sparse CSR helpers, and streaming recorders for seisr"
+2026-12-20T04:15:18.063324Z,seisr-elements,0.1.0,0,0,https://github.com/leftger/seisr,"Nonlinear 3D structural and continuum elements (FiberBeamColumn, LayeredShell MITC4, NonlinearTet4, ZeroLength, truss) and coordinate transformations for seisr"
+2026-12-20T04:15:23.094169Z,seisr-analysis,0.1.0,0,0,https://github.com/leftger/seisr,"Nonlinear static (LoadControl, DisplacementControl, ArcLength), modal eigensolver, and transient (Newmark-beta, HHT-alpha, Rayleigh/Modal damping) analysis engine for seisr"
+2026-12-20T04:16:04.247723Z,cakwe-store,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Provides an object store that addresses objects by SHA-256 digest, plus named mutable objects over a caller-chosen backend"
+2026-12-20T04:16:08.544934Z,cakwe-ext4,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,Creates and reads a basic ext4 filesystem subset in pure Rust
+2026-12-20T04:16:31.287503Z,cakwe-proto,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"gRPC wire protocol (cakwe.v1) for cakwe jobs, images, volumes, base-disk caches, stats, and monitoring"
+2026-12-20T04:16:34.941571Z,cakwe-protocol,0.1.0,0,0,https://github.com/azamaulanaaa/cakwe,"Guest control protocol, host client, and guest server for cakwe"
+2026-12-20T04:16:42.127626Z,prokrust,0.1.0-rc.1,0,0,https://github.com/prokrust-ai/prokrust-rust,Async client for the Prokrust control API
+2026-12-20T04:18:23.010622Z,parallel-thinking,0.5.1,0,0,https://github.com/Kiborgik/parallel-thinking-mcp,"Local MCP server and CLI for comparing alternatives, testing hypotheses and tracking evidence"
+2026-12-20T04:19:35.228796Z,seisr,0.1.0,0,0,https://github.com/leftger/seisr,"Composable pure-Rust nonlinear structural, seismic, and soil-structure interaction FEA framework built on femr"
