@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T15:24:03.74423Z,doxa-role,1.0.0,0,0,https://github.com/edmiester777/doxa,Build-script helper that marks a crate as the client or server half of a doxa app.
+2026-12-20T15:24:43.729973Z,tinys3,0.1.1,0,0,https://github.com/SheikhAminul/tinys3,Lightweight self-hosted S3-compatible object storage server in one small binary; a gateway fills capped nodes in order
+2026-12-20T15:25:01.731771Z,game-network,0.1.0,0,0,https://github.com/xmoezzz/siglus_rs,"Optional read-only NFS and SMB game resources, without OS mounts"
+2026-12-20T15:25:55.706867Z,label-audit,0.2.1,0,0,https://github.com/giusdp45/label-audit,A dependency-free Rust library that uses classifier predictions to find likely labeling mistakes and rank examples for human review.
+2026-12-20T15:26:47.120158Z,linearjeph-lof,1.1.0,0,0,https://github.com/kingtechies/linearjeph-sdk,"LOF (Layers of Fintech) SDK: identifier tokens, integer-kobo money, NUBAN, PIN hashing, webhook verification, sealing, and a blocking API client."
+2026-12-20T15:28:24.61773Z,kelvac-transport-rs-hyper,0.1.0,0,0,https://github.com/devtoit/kelva,Hyper HTTP transport compiler plugin for Kelva.
+2026-12-20T15:32:38.706958Z,relate-common,0.1.0,0,0,https://github.com/shebogholo/relate-rs,"Shared errors, types, TLS setup and connection traits for the relate database drivers"
+2026-12-20T15:32:49.98994Z,relate-oracle,0.1.0,0,0,https://github.com/shebogholo/relate-rs,"Async Oracle Database driver written in Rust, no Oracle client libraries needed"
+2026-12-20T15:32:55.885411Z,relate-postgres,0.1.0,0,0,https://github.com/shebogholo/relate-rs,"Async PostgreSQL driver in pure Rust: exact types, recoverable errors, real cancellation"
+2026-12-20T15:33:05.770439Z,relate-pool,0.1.0,0,0,https://github.com/shebogholo/relate-rs,Connection pool for the relate database drivers that follows each connection's recovery state
+2026-12-20T15:33:12.578613Z,relate-rs,0.1.0,0,0,https://github.com/shebogholo/relate-rs,Async Rust drivers for PostgreSQL and Oracle without native client libraries
+2026-12-20T15:37:19.351783Z,estran,0.0.0,0,0,https://github.com/cedricmenet/estran,A validity-domain checker for Rust. Name reserved: development is in progress and nothing is usable yet.
+2026-12-20T15:37:29.508025Z,cargo-estran,0.0.0,0,0,https://github.com/cedricmenet/estran,The cargo estran subcommand. Name reserved: development is in progress and the command does not analyse anything yet.
+2026-12-20T15:37:30.401549Z,ruxiq-macros,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Procedural macros for Ruxiq: `#[tool]`, `#[derive(ToolArgs)]` and `#[derive(GraphState)]`."
+2026-12-20T15:37:32.110108Z,ruxiq-models,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Chat and embedding model providers (OpenAI, Anthropic, Gemini, Ollama) with templates, routing and reliability."
+2026-12-20T15:37:36.982046Z,ruxiq-tools,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Typed tools for agents: schema validation, permissions, approvals and sandboxed built-ins."
+2026-12-20T15:37:39.939023Z,ruxiq-mcp,0.1.0,0,0,https://github.com/Octophyn/ruxiq,Model Context Protocol client and server for Ruxiq tools.
+2026-12-20T15:37:41.43285Z,ruxiq-memory,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Short and long term memory for Ruxiq agents, with tenant isolation."
+2026-12-20T15:38:38.323481Z,kelvac-cli,0.1.0,0,0,https://github.com/devtoit/kelva,"Kelva compiler CLI, dev server, and project scaffolder"
+2026-12-20T15:38:43.86421Z,strow,0.1.0,0,0,https://github.com/cpollet/strow,Strow is a symlink manger inspired by GNU Stow
+2026-12-20T15:39:26.481056Z,ros-madair-resolve,0.1.0-alpha.35,0,0,https://github.com/flaxandteal/ros-madair,"Pure term resolution for Rós Madair: lexical + hierarchy matching of a guessed name against labelled items (concepts, models, fields), with the exact-tie ambiguity rule. No I/O, no DuckDB; builds for…"
+2026-12-20T15:40:21.7362Z,ros-madair-embed,0.1.0-alpha.35,0,0,https://github.com/flaxandteal/ros-madair,The embedding supplier for Rós Madair term vectors: run a sentence-embedding model from a LOCAL ONNX file (ONNX Runtime + the HF tokenizer). Opt-in: the heavy dependencies are behind the `onnx` featu…
+2026-12-20T15:40:54.193071Z,legal-forms,0.1.0,0,0,https://github.com/zyphelabs/legal-forms,"ISO 20275 (GLEIF Entity Legal Form) lookup, fuzzy resolution, and country guessing from company names"
+2026-12-20T15:50:50.639946Z,taskbar-widgets,1.0.0,0,0,https://github.com/Tsprnay/taskbar-widgets-protocol,Lets independent Windows 11 taskbar widgets share the taskbar without overlapping
+2026-12-20T15:51:05.141793Z,botd-loop,0.3.0,0,0,https://github.com/odonckers/botd-loop,"botd-loop, botd's agent loop as a library: a conversation, a model provider and a loop that runs tool calls"
+2026-12-20T15:51:05.424917Z,botd-loop-tools,0.3.0,0,0,https://github.com/odonckers/botd-loop,"Workspace tools for botd-loop: read, grep, find, ls, edit, write and fetch, with their guards"
+2026-12-20T15:51:47.655279Z,entityid,1.1.0,0,0,https://github.com/deliberatelygeneric/entity,"A pragmatic, friendly and efficient unique identifier: prefixed, k-sortable, 63-bit IDs like user_0JEZkG9znAe"
+2026-12-20T15:53:42.484744Z,ruxiq-agent,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"The Ruxiq agent runtime: a tool-calling loop over serializable run state, with approvals, guards, limits and recovery."
+2026-12-20T15:55:41.137053Z,relora-core,0.0.1,0,0,https://github.com/ademrdev/relora,"Core model metadata, query builder, and error types for Relora."
+2026-12-20T15:55:44.792175Z,relora-macros,0.0.1,0,0,https://github.com/ademrdev/relora,Procedural macros for Relora (Model derive).
+2026-12-20T15:55:47.657794Z,relora-postgres,0.0.1,0,0,https://github.com/ademrdev/relora,"Postgres driver for Relora, built on sqlx."
+2026-12-20T15:55:50.636696Z,relora-migrate,0.0.1,0,0,https://github.com/ademrdev/relora,SQL migration runner for Relora.
+2026-12-20T15:55:53.581368Z,relora-cli,0.0.1,0,0,https://github.com/ademrdev/relora,Command-line interface for Relora migrations.
+2026-12-20T15:58:59.154882Z,ecociel-agent-openai,0.5.0,0,0,https://github.com/ecociel/agent-harness-rs,OpenAI-compatible chat completions provider with streaming for ecociel-agent-harness
+2026-12-20T16:05:26.871354Z,floating-rs,0.1.0,0,0,https://github.com/spanlane/floating-rs,Pure no_std + alloc Floating UI positioning engine in Rust
+2026-12-20T16:06:21.032976Z,relora-test,0.0.1,0,0,https://github.com/ademrdev/relora,"Test support for Relora: test database, rollback isolation, factories."
+2026-12-20T16:06:40.201357Z,gbakit-save,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,Declarative Game Boy Advance save-format engine
+2026-12-20T16:07:16.280017Z,gba-rom,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,"Checked GBA cartridge headers, bus addressing, and SDK save-type tags"
+2026-12-20T16:07:21.594236Z,gba-saves,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,Clean-room registry of verified Game Boy Advance save-format definitions
+2026-12-20T16:07:55.443416Z,gba-gfx,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,"GBA BGR555 palettes, 8x8 4bpp/8bpp linear tiles, and SCR tilemap entries"
+2026-12-20T16:08:00.184095Z,gba-sound,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,"GBA DirectSound WaveData header parsing, 8-bit signed PCM extraction, and M4A/Sappy sound engine"
+2026-12-20T16:08:33.883093Z,zuno-forensics,0.1.0,0,0,https://github.com/webdomain0126/zuno-forensics,"Zuno Forensics: recover deleted photos from disk images, with SHA-256 fingerprints"
+2026-12-20T16:09:28.616562Z,async-ubus,0.1.0,0,0,https://codeberg.org/johann-cm/async-ubus,Async client to the ubus IPC broker
+2026-12-20T16:10:06.979196Z,olecfsdk-derive,0.1.0,0,0,https://github.com/KaiserY/olecfsdk,Derive macros for olecfsdk binary format types
+2026-12-20T16:12:07.868214Z,olecfsdk,0.1.0,0,0,https://github.com/KaiserY/olecfsdk,Typed Rust SDK for Microsoft Office compound binary file formats
+2026-12-20T16:12:18.674617Z,mg15,0.1.0,0,0,https://github.com/filippofinke/mg15,Dependency-free Rust + Metal inference engine for Muse Glimmer 1.5 30B on Apple silicon
+2026-12-20T16:16:09.8619Z,relora,0.0.1,0,0,https://github.com/ademrdev/relora,"Relora: an async-first Rust ORM for Postgres. Thin, SQL-shaped, type-safe."
+2026-12-20T16:16:23.873732Z,gba-patches,0.3.1,0,0,https://github.com/JidouGhost-TL/gbakit,Clean-room registry of verified Game Boy Advance debug-menu re-enablement patches
