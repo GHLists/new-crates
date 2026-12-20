@@ -8,70 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 02:18 UTC
+## Latest list — 2026-12-20 03:19 UTC
 
-New crates published between 2026-12-20 01:20 UTC and 2026-12-20 02:18 UTC.
+New crates published between 2026-12-20 02:18 UTC and 2026-12-20 03:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T02-18-56-425145Z.csv)
+[Full CSV](data/new-crates-2026-12-20T03-19-54-957744Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 01:21:05 | [logsift](https://crates.io/crates/logsift) | 0.2.0 | 0 | Reads your web server and SSH logs (nginx, Apache, Caddy, Traefik, IIS, sshd) a… |
-| 2026-12-20 01:21:09 | [agentscan](https://crates.io/crates/agentscan) | 0.2.0 | 0 | What could an AI agent on your computer be made to do? Finds risky hooks, permi… |
-| 2026-12-20 01:23:03 | [reforge-debconf-flags](https://crates.io/crates/reforge-debconf-flags) | 0.1.0 | 0 | Simulate Debian debconf FGET and FSET replies, isdefault inversion and pending… |
-| 2026-12-20 01:23:47 | [nxrt-capi](https://crates.io/crates/nxrt-capi) | 0.1.0-dev.8 | 0 | C ABI for the ORT 2.0 runtime: a libonnxruntime.so drop-in surface (skeleton) |
-| 2026-12-20 01:23:49 | [jdix-ui](https://crates.io/crates/jdix-ui) | 0.0.0 | 0 | Reserved for the prompts and progress output shared by the jdix and mise-pkg co… |
-| 2026-12-20 01:24:08 | [nsh-icons-withicons-valentine](https://crates.io/crates/nsh-icons-withicons-valentine) | 0.1.0 | 0 | Withicons Valentine for NSH: publisher SVG documents and static poses |
-| 2026-12-20 01:25:13 | [rclip](https://crates.io/crates/rclip) | 5.1.0 | 0 | Semantic photo search for the command line |
-| 2026-12-20 01:26:15 | [cloak-web](https://crates.io/crates/cloak-web) | 0.8.0 | 0 | Private web fetch and search for agents and people: readable pages and metasear… |
-| 2026-12-20 01:26:19 | [cloak-agents](https://crates.io/crates/cloak-agents) | 0.8.0 | 0 | Tools for agents (MCP clients, coding agents) that keep to cloak's rules: an eg… |
-| 2026-12-20 01:26:24 | [cloak-code](https://crates.io/crates/cloak-code) | 0.8.0 | 0 | A private terminal coding agent: cloud models only through cloak's VPN or Tor,… |
-| 2026-12-20 01:30:27 | [idiomatic-instrumentation](https://crates.io/crates/idiomatic-instrumentation) | 0.1.0 | 0 | A caller-defined interface for measuring operations |
-| 2026-12-20 01:33:36 | [rtgeomdl-core](https://crates.io/crates/rtgeomdl-core) | 0.2.0 | 0 | Real-time pure Rust NURBS evaluation and rational fitting engine. Inspired by g… |
-| 2026-12-20 01:33:46 | [idiomatic-sh-ryo-symbols](https://crates.io/crates/idiomatic-sh-ryo-symbols) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-symbols (published in ryo 0.3.0) |
-| 2026-12-20 01:33:47 | [nxrt-mobius](https://crates.io/crates/nxrt-mobius) | 0.1.0-dev.8 | 0 | Typed model graph construction and input frontends for Native GenAI inference |
-| 2026-12-20 01:33:48 | [idiomatic-sh-ryo-table](https://crates.io/crates/idiomatic-sh-ryo-table) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-table (published in ryo 0.3.0) |
-| 2026-12-20 01:33:51 | [idiomatic-sh-ryo-tree](https://crates.io/crates/idiomatic-sh-ryo-tree) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-tree (published in ryo 0.3.0) |
-| 2026-12-20 01:33:54 | [idiomatic-sh-ryo-column-pool](https://crates.io/crates/idiomatic-sh-ryo-column-pool) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-column-pool (published in ryo 0.3.0) |
-| 2026-12-20 01:34:08 | [nsh-icons-wordpress](https://crates.io/crates/nsh-icons-wordpress) | 0.1.0 | 0 | WordPress Icons for NSH: publisher SVG documents and static poses |
-| 2026-12-20 01:36:34 | [xsvg-xpath-eval](https://crates.io/crates/xsvg-xpath-eval) | 0.4.0 | 0 | xpath-eval with a per-query work budget and static namespace prefixes, for xsvg… |
-| 2026-12-20 01:37:37 | [reforge-debconf-progress](https://crates.io/crates/reforge-debconf-progress) | 0.1.0 | 0 | Replay Debian debconf PROGRESS commands with question lookups, frontend callbac… |
-| 2026-12-20 01:38:52 | [katana-usvg](https://crates.io/crates/katana-usvg) | 0.49.0-katana.3 | 0 | Katana fork of the SVG simplification library. |
-| 2026-12-20 01:39:11 | [katana-resvg](https://crates.io/crates/katana-resvg) | 0.49.0-katana.3 | 0 | Katana fork of the SVG rendering library. |
-| 2026-12-20 01:40:04 | [idiomatic-sh-ryo-store](https://crates.io/crates/idiomatic-sh-ryo-store) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-store (published in ryo 0.3.0) |
-| 2026-12-20 01:43:47 | [nxrt-ort](https://crates.io/crates/nxrt-ort) | 0.1.0-dev.8 | 0 | Safe Rust APIs for generative model inference with ONNX Runtime |
-| 2026-12-20 01:44:07 | [nsh-icons-zondicons](https://crates.io/crates/nsh-icons-zondicons) | 0.1.0 | 0 | Zondicons for NSH: publisher SVG documents and static poses |
-| 2026-12-20 01:45:01 | [agenz-model](https://crates.io/crates/agenz-model) | 0.6.0 | 0 | Agenz domain model: types, reducer laws, programs, events, results, checkpoints |
-| 2026-12-20 01:45:10 | [agenz-expr](https://crates.io/crates/agenz-expr) | 0.6.0 | 0 | Agenz expressions: a type-checked CEL subset with $ references, and minijinja t… |
-| 2026-12-20 01:45:20 | [agenz-ports](https://crates.io/crates/agenz-ports) | 0.6.0 | 0 | Agenz ports: the traits the engine calls out through, and the Cx context |
-| 2026-12-20 01:45:39 | [agenz-engine](https://crates.io/crates/agenz-engine) | 0.6.0 | 0 | Agenz engine: executes programs on Tokio |
-| 2026-12-20 01:46:17 | [agenz-gateways](https://crates.io/crates/agenz-gateways) | 0.6.0 | 0 | Agenz LLM gateway adapters: OpenAI-compatible, Anthropic, OpenRouter, Cloudflar… |
-| 2026-12-20 01:47:15 | [reforge-ucf-registry](https://crates.io/crates/reforge-ucf-registry) | 0.1.0 | 0 | Inspect Debian ucf registry snapshots with ucfq-compatible package lists and re… |
-| 2026-12-20 01:50:04 | [idiomatic-sh-ryo-ryoql](https://crates.io/crates/idiomatic-sh-ryo-ryoql) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-ryoql (published in ryo 0.3.0) |
-| 2026-12-20 01:53:49 | [nxrt-engine](https://crates.io/crates/nxrt-engine) | 0.1.0-dev.8 | 0 | Text generation engine combining ONNX Runtime, scheduling, and KV caching |
-| 2026-12-20 01:54:08 | [nsh-icons-arcticons-part1](https://crates.io/crates/nsh-icons-arcticons-part1) | 0.1.0 | 0 | Arcticons for NSH: publisher SVG documents and static poses (part 1/2) |
-| 2026-12-20 01:54:17 | [agenz-loader](https://crates.io/crates/agenz-loader) | 0.6.0 | 0 | Agenz loader: YAML agent files to validated programs |
-| 2026-12-20 01:59:36 | [reforge-mmdebstrap-sources](https://crates.io/crates/reforge-mmdebstrap-sources) | 0.1.0 | 0 | Preview how Debian mmdebstrap detects APT source formats and merges stdin with… |
-| 2026-12-20 01:59:42 | [vislux](https://crates.io/crates/vislux) | 0.0.1 | 0 | Name reserved for an upcoming project. Nothing to use yet. |
-| 2026-12-20 02:00:04 | [idiomatic-sh-ryo-plan](https://crates.io/crates/idiomatic-sh-ryo-plan) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-plan (published in ryo 0.3.0) |
-| 2026-12-20 02:01:50 | [agenz-stores](https://crates.io/crates/agenz-stores) | 0.6.0 | 0 | Agenz checkpoint stores: memory and sqlite |
-| 2026-12-20 02:02:08 | [xsvg-dom](https://crates.io/crates/xsvg-dom) | 0.3.0 | 0 | Retained XML tree for xsvg documents: arena nodes with stable ids, parsing, ser… |
-| 2026-12-20 02:02:28 | [xsvg-dom-query](https://crates.io/crates/xsvg-dom-query) | 0.3.0 | 0 | Read-only XPath queries over xsvg document trees. |
-| 2026-12-20 02:02:49 | [xsvg-edit](https://crates.io/crates/xsvg-edit) | 0.3.0 | 0 | Operations, transactions and change sets for xsvg documents: the single write p… |
-| 2026-12-20 02:03:10 | [xsvg-history](https://crates.io/crates/xsvg-history) | 0.3.0 | 0 | Commit graph, branches, undo groups and replay planning for xsvg documents. |
-| 2026-12-20 02:03:39 | [xsvg-path](https://crates.io/crates/xsvg-path) | 0.3.0 | 0 | SVG path geometry and editing: anchors by ordinal, curve handles, and pen and d… |
-| 2026-12-20 02:03:46 | [nxrt-serving](https://crates.io/crates/nxrt-serving) | 0.1.0-dev.8 | 0 | Transport-independent model hosting, scheduling and generation for nxrt |
-| 2026-12-20 02:04:07 | [nsh-icons-arcticons-part2](https://crates.io/crates/nsh-icons-arcticons-part2) | 0.1.0 | 0 | Arcticons for NSH: publisher SVG documents and static poses (part 2/2) |
-| 2026-12-20 02:06:55 | [xsvg-render](https://crates.io/crates/xsvg-render) | 0.3.0 | 0 | Incremental rendering for xsvg documents: recompiles only what an edit touched… |
-| 2026-12-20 02:08:35 | [jvm-attach](https://crates.io/crates/jvm-attach) | 0.1.0 | 0 | A Rust library to call the JVM's Dynamic Attach mechanism |
-| 2026-12-20 02:10:04 | [idiomatic-sh-ryo-programs](https://crates.io/crates/idiomatic-sh-ryo-programs) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-programs (published in ryo 0.3.0) |
-| 2026-12-20 02:11:00 | [reforge-mmdebstrap-target](https://crates.io/crates/reforge-mmdebstrap-target) | 0.1.0 | 0 | Predict Debian mmdebstrap automatic output format and tar compressor from a Lin… |
-| 2026-12-20 02:11:51 | [agenz-tools](https://crates.io/crates/agenz-tools) | 0.6.0 | 0 | Agenz tools from the agent file (command, http, mcp), the server's provide bloc… |
-| 2026-12-20 02:13:36 | [olean-core](https://crates.io/crates/olean-core) | 0.10.0 | 0 | Read Lean 4 .olean files without starting Lean: declarations, raw objects and e… |
-| 2026-12-20 02:13:47 | [nxrt](https://crates.io/crates/nxrt) | 0.1.0-dev.8 | 0 | Rust inference runtime for generative AI models on ONNX Runtime |
-| 2026-12-20 02:14:08 | [nsh-icons-arcticons](https://crates.io/crates/nsh-icons-arcticons) | 0.1.0 | 0 | Arcticons for NSH: publisher SVG documents and static poses |
-| 2026-12-20 02:14:12 | [camoufox-automation](https://crates.io/crates/camoufox-automation) | 0.11.0 | 0 | Scheduled browser automations for camoufox-rust: Rhai scripts, cron/interval sc… |
-| 2026-12-20 02:17:30 | [xsvg-store](https://crates.io/crates/xsvg-store) | 0.3.0 | 0 | Wire types and codecs for xsvg project storage: commits, snapshots, project che… |
+| 2026-12-20 02:20:04 | [idiomatic-sh-ryo-engine](https://crates.io/crates/idiomatic-sh-ryo-engine) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-engine (published in ryo 0.3.0) |
+| 2026-12-20 02:21:51 | [agenz](https://crates.io/crates/agenz) | 0.6.0 | 0 | Declarative, typed customer-facing agents in YAML, run exactly as written insid… |
+| 2026-12-20 02:22:25 | [ironfmt](https://crates.io/crates/ironfmt) | 0.1.0 | 0 | A rust code formatter that breaks lines where you want. |
+| 2026-12-20 02:22:35 | [compio-dst-net](https://crates.io/crates/compio-dst-net) | 0.12.5-dst.1 | 0 | Interim fork of compio-net with simulation hooks, pending upstream; not for gen… |
+| 2026-12-20 02:22:40 | [compio-dst-fs](https://crates.io/crates/compio-dst-fs) | 0.12.1-dst.1 | 0 | Interim fork of compio-fs with simulation hooks, pending upstream; not for gene… |
+| 2026-12-20 02:22:44 | [compio-dst-tls](https://crates.io/crates/compio-dst-tls) | 0.10.0-dst.1 | 0 | Interim fork of compio-tls on the compio-dst crates (compio with simulation hoo… |
+| 2026-12-20 02:22:52 | [compio-dst-quic](https://crates.io/crates/compio-dst-quic) | 0.8.2-dst.1 | 0 | Interim fork of compio-quic with simulation hooks, pending upstream; not for ge… |
+| 2026-12-20 02:22:57 | [compio-dst-ws](https://crates.io/crates/compio-dst-ws) | 0.4.0-dst.1 | 0 | Interim fork of compio-ws on the compio-dst crates (compio with simulation hook… |
+| 2026-12-20 02:23:46 | [nxrt-ane-bindings](https://crates.io/crates/nxrt-ane-bindings) | 0.1.0-dev.8 | 0 | Apple Neural Engine bindings pinned for the nxrt ANE execution provider |
+| 2026-12-20 02:24:08 | [nsh-icons-fluent-part1](https://crates.io/crates/nsh-icons-fluent-part1) | 0.1.0 | 0 | Fluent UI System Icons for NSH: publisher SVG documents and static poses (part… |
+| 2026-12-20 02:28:07 | [xsvg-store-log](https://crates.io/crates/xsvg-store-log) | 0.3.0 | 0 | The xsvg project store: an append-only set of content-addressed commit segments… |
+| 2026-12-20 02:30:04 | [idiomatic-sh-ryo-validate](https://crates.io/crates/idiomatic-sh-ryo-validate) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-validate (published in ryo 0.3.0) |
+| 2026-12-20 02:31:52 | [agenz-server](https://crates.io/crates/agenz-server) | 0.6.0 | 0 | Agenz server mode: native REST + SSE, AG-UI and A2A v1.0 over HTTP, with auth a… |
+| 2026-12-20 02:32:44 | [compio-dst](https://crates.io/crates/compio-dst) | 0.19.2-dst.1 | 0 | Interim fork of compio with simulation hooks, pending upstream; not for general… |
+| 2026-12-20 02:33:13 | [aes67-tx](https://crates.io/crates/aes67-tx) | 0.1.0 | 0 | AES67 audio transmitter library: PTP-locked RTP pacing, L16/L24, SDP/SAP and a… |
+| 2026-12-20 02:33:47 | [nxrt-ep-ane](https://crates.io/crates/nxrt-ep-ane) | 0.1.0-dev.8 | 0 | Apple Neural Engine graph execution provider for nxrt |
+| 2026-12-20 02:35:07 | [cheesefetch](https://crates.io/crates/cheesefetch) | 1.0.0 | 0 | Neofetch but for Cheese |
+| 2026-12-20 02:35:12 | [anyway-control-nmos](https://crates.io/crates/anyway-control-nmos) | 0.1.0-beta.1 | 0 | The AMWA NMOS data model with no I/O: IS-04 v1.3 resources (node, device, sourc… |
+| 2026-12-20 02:36:29 | [reforge-debpython-versions](https://crates.io/crates/reforge-debpython-versions) | 0.1.0 | 0 | Parse Debian py3compile version ranges and select supported Python interpreters… |
+| 2026-12-20 02:40:04 | [idiomatic-sh-ryo-query](https://crates.io/crates/idiomatic-sh-ryo-query) | 0.0.0 | 0 | Reserved namespace for idiomatic-sh-ryo-query (published in ryo 0.3.0) |
+| 2026-12-20 02:40:42 | [offworld](https://crates.io/crates/offworld) | 0.1.0 | 0 | Publish typed views as JSON snapshots and patches over the Offworld protocol |
+| 2026-12-20 02:41:09 | [grafr-kernel](https://crates.io/crates/grafr-kernel) | 0.1.1 | 0 | Zero-FFI formally verified policy, security, governance, and RDF-algebra kernel… |
+| 2026-12-20 02:41:12 | [grafr-core](https://crates.io/crates/grafr-core) | 0.1.1 | 0 | Core RDF 1.1 store, canonical Turtle/TriG serialization, merge driver, and per-… |
+| 2026-12-20 02:41:15 | [grafr-extract](https://crates.io/crates/grafr-extract) | 0.1.1 | 0 | Two-pass tree-sitter extraction, manifest parsing, and Contract Link materializ… |
+| 2026-12-20 02:41:15 | [grafr-verify](https://crates.io/crates/grafr-verify) | 0.1.1 | 0 | Governance integrity, Change Plan evaluation, SHACL validation, and trust verif… |
+| 2026-12-20 02:41:17 | [grafr-semantic](https://crates.io/crates/grafr-semantic) | 0.1.1 | 0 | LLM enrichment, curation protection, and OS keyring credential storage for Grafr |
+| 2026-12-20 02:41:51 | [agenz-cli](https://crates.io/crates/agenz-cli) | 0.6.0 | 0 | The agenz command for customer-facing agents written as YAML: validate, graph,… |
+| 2026-12-20 02:42:44 | [compio-sim-buggify](https://crates.io/crates/compio-sim-buggify) | 0.1.1 | 0 | Fault injection points and per-process state for code tested with compio-sim |
+| 2026-12-20 02:43:48 | [nxrt-apple-placement](https://crates.io/crates/nxrt-apple-placement) | 0.1.0-dev.8 | 0 | Apple Silicon placement adapter for nxrt engine clients |
+| 2026-12-20 02:44:57 | [wl82-pac](https://crates.io/crates/wl82-pac) | 0.3.0 | 0 | Peripheral access for the JieLi WL82 (AC791N) microcontroller |
+| 2026-12-20 02:45:20 | [bald-pe-arm64ec-imports](https://crates.io/crates/bald-pe-arm64ec-imports) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-20 02:48:25 | [reforge-debpython-files](https://crates.io/crates/reforge-debpython-files) | 0.1.0 | 0 | Filter Debian Python package paths by directory, public interpreter version and… |
+| 2026-12-20 02:51:54 | [grafr-mcp](https://crates.io/crates/grafr-mcp) | 0.1.1 | 0 | MCP control-plane server (stdio proxy and Streamable HTTP) for Grafr |
+| 2026-12-20 02:52:40 | [compio-sim-macros](https://crates.io/crates/compio-sim-macros) | 0.1.1 | 0 | Attribute macros for compio-sim |
+| 2026-12-20 02:53:27 | [hwo](https://crates.io/crates/hwo) | 0.1.2 | 0 | hwo: agent sessions, JSON handoffs and Clef decision gates for coding agents |
+| 2026-12-20 02:53:48 | [nxrt-server](https://crates.io/crates/nxrt-server) | 0.1.0-dev.8 | 0 | OpenAI-compatible HTTP server for nxrt |
+| 2026-12-20 03:00:23 | [reforge-debpython-shebang](https://crates.io/crates/reforge-debpython-shebang) | 0.1.0 | 0 | Extract Python and PyPy names, paths, versions, debug suffixes and options usin… |
+| 2026-12-20 03:02:31 | [grafr-server](https://crates.io/crates/grafr-server) | 0.1.1 | 0 | Authenticated loopback REST/WebSocket server and embedded Visual Graph Studio f… |
+| 2026-12-20 03:02:43 | [compio-sim](https://crates.io/crates/compio-sim) | 0.1.0 | 0 | Deterministic simulation testing for compio |
+| 2026-12-20 03:06:58 | [acfsd](https://crates.io/crates/acfsd) | 0.1.0 | 0 | What acfs should do, done from user space: durable renames and snapshots of you… |
+| 2026-12-20 03:07:03 | [veerd](https://crates.io/crates/veerd) | 0.0.1-alpha.0 | 0 | Asymmetric Segment Routing (SRv6 / SR-MPLS) Traffic Engineering daemon for Linu… |
+| 2026-12-20 03:07:05 | [veerctl](https://crates.io/crates/veerctl) | 0.0.1-alpha.0 | 0 | CLI and runtime control tool for veer asymmetric Segment Routing Traffic Engine… |
+| 2026-12-20 03:09:32 | [sqlive-rs](https://crates.io/crates/sqlive-rs) | 0.1.1 | 0 | Live queries for SQLite: versioned read sets and commit events |
+| 2026-12-20 03:12:08 | [reforge-debpython-paths](https://crates.io/crates/reforge-debpython-paths) | 0.1.0 | 0 | Predict Debian debpython site directories, bytecode cache paths and extension f… |
+| 2026-12-20 03:13:08 | [grafr-cli](https://crates.io/crates/grafr-cli) | 0.1.1 | 0 | Single-binary CLI, per-worktree daemon, MCP server, and embedded visual studio… |
+| 2026-12-20 03:13:08 | [ag-grid-datafusion](https://crates.io/crates/ag-grid-datafusion) | 0.0.0 | 0 | Serve AG Grid SSRM requests using DataFusion |
 
 ## Data source
 

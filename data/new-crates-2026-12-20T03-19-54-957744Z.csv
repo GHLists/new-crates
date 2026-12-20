@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T02:20:04.182713Z,idiomatic-sh-ryo-engine,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-engine (published in ryo 0.3.0)
+2026-12-20T02:21:51.706788Z,agenz,0.6.0,0,0,https://github.com/vutran1710/agenz,"Declarative, typed customer-facing agents in YAML, run exactly as written inside your app"
+2026-12-20T02:22:25.481917Z,ironfmt,0.1.0,0,0,https://github.com/JamesMcClung/ironfmt,A rust code formatter that breaks lines where you want.
+2026-12-20T02:22:35.544697Z,compio-dst-net,0.12.5-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-net with simulation hooks, pending upstream; not for general use. Networking IO for compio"
+2026-12-20T02:22:40.386102Z,compio-dst-fs,0.12.1-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-fs with simulation hooks, pending upstream; not for general use. Filesystem IO for compio"
+2026-12-20T02:22:44.744559Z,compio-dst-tls,0.10.0-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-tls on the compio-dst crates (compio with simulation hooks), pending upstream; not for general use. TLS adaptor with compio"
+2026-12-20T02:22:52.742123Z,compio-dst-quic,0.8.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-quic with simulation hooks, pending upstream; not for general use. QUIC for compio"
+2026-12-20T02:22:57.997392Z,compio-dst-ws,0.4.0-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio-ws on the compio-dst crates (compio with simulation hooks), pending upstream; not for general use. WebSocket library for the compio runtime"
+2026-12-20T02:23:46.778631Z,nxrt-ane-bindings,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Apple Neural Engine bindings pinned for the nxrt ANE execution provider
+2026-12-20T02:24:08.106738Z,nsh-icons-fluent-part1,0.1.0,0,0,https://github.com/honsunrise/nsh-icons,Fluent UI System Icons for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-20T02:28:07.825716Z,xsvg-store-log,0.3.0,0,0,https://github.com/visioncortex/xsvg-kit,"The xsvg project store: an append-only set of content-addressed commit segments, packed into one file or kept as a directory."
+2026-12-20T02:30:04.61019Z,idiomatic-sh-ryo-validate,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-validate (published in ryo 0.3.0)
+2026-12-20T02:31:52.482946Z,agenz-server,0.6.0,0,0,https://github.com/vutran1710/agenz,"Agenz server mode: native REST + SSE, AG-UI and A2A v1.0 over HTTP, with auth and admission control"
+2026-12-20T02:32:44.961877Z,compio-dst,0.19.2-dst.1,0,0,https://github.com/mattisonchao/compio,"Interim fork of compio with simulation hooks, pending upstream; not for general use. Completion based async runtime"
+2026-12-20T02:33:13.870768Z,aes67-tx,0.1.0,0,0,https://github.com/ModerRAS/aes67-tx,"AES67 audio transmitter library: PTP-locked RTP pacing, L16/L24, SDP/SAP and a sample-clock servo"
+2026-12-20T02:33:47.911038Z,nxrt-ep-ane,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Apple Neural Engine graph execution provider for nxrt
+2026-12-20T02:35:07.808037Z,cheesefetch,1.0.0,0,0,https://github.com/sakg-dev/cheesefetch,Neofetch but for Cheese
+2026-12-20T02:35:12.646142Z,anyway-control-nmos,0.1.0-beta.1,0,0,https://github.com/Anyway-Audio/anyway-control,"The AMWA NMOS data model with no I/O: IS-04 v1.3 resources (node, device, source, flow, sender, receiver) as their JSON, TAI version strings, name-based IDs, IS-05 v1.1 and v1.2 staged and active par…"
+2026-12-20T02:36:29.80373Z,reforge-debpython-versions,0.1.0,0,0,,Parse Debian py3compile version ranges and select supported Python interpreters from a supplied inventory.
+2026-12-20T02:40:04.124105Z,idiomatic-sh-ryo-query,0.0.0,0,0,https://github.com/idiomatic-sh/idiomatic,Reserved namespace for idiomatic-sh-ryo-query (published in ryo 0.3.0)
+2026-12-20T02:40:42.385096Z,offworld,0.1.0,0,0,https://github.com/mbr/offworld-rs,Publish typed views as JSON snapshots and patches over the Offworld protocol
+2026-12-20T02:41:09.997762Z,grafr-kernel,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,"Zero-FFI formally verified policy, security, governance, and RDF-algebra kernel for Grafr"
+2026-12-20T02:41:12.275957Z,grafr-core,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,"Core RDF 1.1 store, canonical Turtle/TriG serialization, merge driver, and per-worktree daemon for Grafr"
+2026-12-20T02:41:15.104331Z,grafr-extract,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,"Two-pass tree-sitter extraction, manifest parsing, and Contract Link materialization for Grafr"
+2026-12-20T02:41:15.802506Z,grafr-verify,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,"Governance integrity, Change Plan evaluation, SHACL validation, and trust verification for Grafr"
+2026-12-20T02:41:17.683522Z,grafr-semantic,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,"LLM enrichment, curation protection, and OS keyring credential storage for Grafr"
+2026-12-20T02:41:51.491917Z,agenz-cli,0.6.0,0,0,https://github.com/vutran1710/agenz,"The agenz command for customer-facing agents written as YAML: validate, graph, run, test and serve them"
+2026-12-20T02:42:44.15566Z,compio-sim-buggify,0.1.1,0,0,https://github.com/mattisonchao/compio-sim,Fault injection points and per-process state for code tested with compio-sim
+2026-12-20T02:43:48.075597Z,nxrt-apple-placement,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,Apple Silicon placement adapter for nxrt engine clients
+2026-12-20T02:44:57.857628Z,wl82-pac,0.3.0,0,0,https://github.com/fm1-rust/fm1-rust,Peripheral access for the JieLi WL82 (AC791N) microcontroller
+2026-12-20T02:45:20.451604Z,bald-pe-arm64ec-imports,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-20T02:48:25.838623Z,reforge-debpython-files,0.1.0,0,0,,"Filter Debian Python package paths by directory, public interpreter version and excluded suffixes like debpython.files."
+2026-12-20T02:51:54.607424Z,grafr-mcp,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,MCP control-plane server (stdio proxy and Streamable HTTP) for Grafr
+2026-12-20T02:52:40.296748Z,compio-sim-macros,0.1.1,0,0,https://github.com/mattisonchao/compio-sim,Attribute macros for compio-sim
+2026-12-20T02:53:27.822473Z,hwo,0.1.2,0,0,https://github.com/clouatre-labs/hwo,"hwo: agent sessions, JSON handoffs and Clef decision gates for coding agents"
+2026-12-20T02:53:48.241599Z,nxrt-server,0.1.0-dev.8,0,0,https://github.com/justinchuby/nxrt,OpenAI-compatible HTTP server for nxrt
+2026-12-20T03:00:23.865752Z,reforge-debpython-shebang,0.1.0,0,0,,"Extract Python and PyPy names, paths, versions, debug suffixes and options using Debian debpython shebang rules."
+2026-12-20T03:02:31.415973Z,grafr-server,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,Authenticated loopback REST/WebSocket server and embedded Visual Graph Studio for Grafr
+2026-12-20T03:02:43.765147Z,compio-sim,0.1.0,0,0,https://github.com/mattisonchao/compio-sim,Deterministic simulation testing for compio
+2026-12-20T03:06:58.965518Z,acfsd,0.1.0,0,0,https://github.com/dopame-org/os,"What acfs should do, done from user space: durable renames and snapshots of your own directories"
+2026-12-20T03:07:03.657718Z,veerd,0.0.1-alpha.0,0,0,https://github.com/WilliamLi0623/veer,Asymmetric Segment Routing (SRv6 / SR-MPLS) Traffic Engineering daemon for Linux (pre-release placeholder for veer v0.1.0)
+2026-12-20T03:07:05.542885Z,veerctl,0.0.1-alpha.0,0,0,https://github.com/WilliamLi0623/veer,CLI and runtime control tool for veer asymmetric Segment Routing Traffic Engineering on Linux (pre-release placeholder for veer v0.1.0)
+2026-12-20T03:09:32.740188Z,sqlive-rs,0.1.1,0,0,https://github.com/danthegoodman1/sqlive,Live queries for SQLite: versioned read sets and commit events
+2026-12-20T03:12:08.959134Z,reforge-debpython-paths,0.1.0,0,0,,"Predict Debian debpython site directories, bytecode cache paths and extension filenames for package builds."
+2026-12-20T03:13:08.29676Z,grafr-cli,0.1.1,0,0,https://github.com/giripriyadarshan/grafr,"Single-binary CLI, per-worktree daemon, MCP server, and embedded visual studio for Grafr"
+2026-12-20T03:13:08.832747Z,ag-grid-datafusion,0.0.0,0,0,https://github.com/kinrany/ag-grid-datafusion.git,Serve AG Grid SSRM requests using DataFusion
