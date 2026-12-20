@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T19:22:09.874062Z,kernoid-codec,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – encodings, each a feature: base16/32/64, BER, CBOR, DER, X.509 with PEM, deflate, ZIP, IDNA, percent-encoding and forms, protocol buffers, QR codes, quoted-printable. The first…"
+2026-12-20T19:23:49.819413Z,ntex-nats-macros,0.1.1,0,0,https://github.com/53v3n3d4/ntex-nats.git,Procedural macros for ntex-nats
+2026-12-20T19:26:14.481373Z,plotato-style,0.3.1,0,0,https://github.com/cvanelteren/plotato,"Themes, color cycles, colormaps, and styling primitives for Plotato"
+2026-12-20T19:26:45.889007Z,plotato-geo,0.3.1,0,0,https://github.com/cvanelteren/plotato,Cartographic and celestial map projections for Plotato
+2026-12-20T19:27:12.126362Z,iban-vat-bec-invoice-fraud-verifier,1.0.0,0,0,https://github.com/Bahadirtash/iban-vat-bec-invoice-fraud-verifier,"100% Pure Rust Bulk ISO-13616 Mod-97 IBAN, German XRechnung Leitweg-ID, GS1 GTIN & BEC Lookalike Wire-Fraud Verifier (Apify Actor & MCP Server)"
+2026-12-20T19:27:22.870411Z,plotato-core,0.3.1,0,0,https://github.com/cvanelteren/plotato,"Core figure, axes, series, and geometry specifications for Plotato"
+2026-12-20T19:27:54.372585Z,plotato-layout,0.3.1,0,0,https://github.com/cvanelteren/plotato,"Constraint-based subplot, guide, and colorbar layout solver for Plotato"
+2026-12-20T19:28:24.704242Z,activemind-mcp,0.1.0,0,0,https://github.com/francescotinti/activemind-google-mcp,"MCP server (stdio) for the activemind-* tools: Google Ads, GA4, Search Console, Tag Manager, Merchant Center."
+2026-12-20T19:28:25.062318Z,plotato-export-svg,0.3.1,0,0,https://github.com/cvanelteren/plotato,Publication-grade vector SVG backend for Plotato
+2026-12-20T19:28:34.006566Z,jaunchun-dev,0.1.0,0,0,https://github.com/jaunchun/dev,"dev: a developer command center with inline terminal popups, themes in Lua and a big model picker"
+2026-12-20T19:28:45.874999Z,reforge-debconf-command,0.1.0,0,0,,Tokenize Debian debconf command bytes in ordinary and CAPB escape modes before dispatch.
+2026-12-20T19:30:45.060571Z,chainmind-engine,0.1.0,0,0,https://github.com/leston-o/chainmind,"Deterministic int8 Llama-style transformer inference, identical on native and wasm"
+2026-12-20T19:30:58.375741Z,usaddress-parser,0.1.0,0,0,https://github.com/513analytics/rust_us_address_parser,"Pure-Rust port of DataMade's usaddress: tag the parts of a US address string with a conditional random field. No Python, no C."
+2026-12-20T19:31:03.752177Z,probablepeople,0.1.0,0,0,https://github.com/513analytics/rust_probable_people_parser,Pure-Rust port of DataMade's probablepeople: parse person and company names into labeled parts with a CRF.
+2026-12-20T19:32:13.653734Z,kernoid-markup,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – markup: a strict XML reader, HTML as plain text and CommonMark Markdown to safe HTML or text, each a feature. The first release follows."
+2026-12-20T19:33:17.4281Z,chainmind-sdk,0.1.0,0,0,https://github.com/leston-o/chainmind,Call sealed Chainmind models from your own NEAR contract
+2026-12-20T19:33:57.493049Z,vazi-schema,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 4: versioned schema revisions, branches, diff and merge-compatibility"
+2026-12-20T19:36:45.967294Z,plotato-export-pdf,0.3.1,0,0,https://github.com/cvanelteren/plotato,Publication-grade vector PDF backend for Plotato
+2026-12-20T19:36:59.186713Z,ntex-nats,0.1.1,0,0,https://github.com/53v3n3d4/ntex-nats.git,NATS server runner built on ntex-service and async-nats
+2026-12-20T19:39:10.531251Z,libmeros,0.1.0,0,0,https://github.com/MCB-SMART-BOY/libmeros,"In-memory relational computing with named roles, relation identity, sets and transactions for no_std + alloc"
+2026-12-20T19:39:34.221274Z,vazi-txn,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 2: MVCC version store, transaction manager, isolation levels"
+2026-12-20T19:40:51.815141Z,reforge-mmdebstrap-distro-info,0.1.0,0,0,,Reproduce how Debian mmdebstrap groups distro-info series by end-of-life date for a supplied day.
+2026-12-20T19:41:20.597331Z,rust-rag-markdown-ai-extractor,1.0.0,0,0,https://github.com/Bahadirtash/rust-rag-markdown-ai-extractor,128MB 100% Rust Ultra-Fast Web to Clean LLM Markdown & JSON-LD RAG Extractor + Standby MCP Server
+2026-12-20T19:41:48.353819Z,tachyon-sdk,0.4.211,0,0,https://gitlab.com/invasion-mc/sdk,"SDK for tachyon mods in Rust: the mod API with handlers, commands, config and drawing on top"
+2026-12-20T19:42:13.755624Z,multiplexer-text,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Text primitives of a terminal multiplexer: byte strings, display widths, glob matching and print escaping"
+2026-12-20T19:42:16.950972Z,kernoid-credentials,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – digital credentials: SD-JWT, SD-JWT VC, mdoc, status lists, DCQL, OpenID4VP and OpenID4VCI messages. The first release follows."
+2026-12-20T19:42:17.314385Z,multiplexer-layout,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Tiled window layouts of a terminal multiplexer: cell trees, splits, resizes, presets, classic strings and JSON"
+2026-12-20T19:42:20.471838Z,multiplexer-control,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Byte format of tmux control mode: command guards, notifications and pane output escaping"
+2026-12-20T19:42:25.279965Z,multiplexer-lang,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Command language parser, command table, and printer for tmux commands"
+2026-12-20T19:42:29.386633Z,multiplexer-format,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,Format language compiler and expander of a terminal multiplexer
+2026-12-20T19:43:58.012572Z,bulk-b2b-email-mx-disposable-verifier,1.0.0,0,0,https://github.com/Bahadirtash/bulk-b2b-email-mx-disposable-verifier,"128MB 100% Rust Bulk B2B Email Verifier, Disposable Blocker & MX/SPF/DMARC Reputation Engine + Standby MCP"
+2026-12-20T19:44:43.240279Z,rtci-moq,1.2.0,0,0,https://github.com/Brainwires/rtci,"Pure-Rust sans-I/O IETF Media over QUIC Transport (MoQT) wire codec, group cache, pub/sub relay, and WebRTC RTP bridge"
+2026-12-20T19:44:45.680097Z,plotato-export-typst,0.3.1,0,0,https://github.com/cvanelteren/plotato,Native Typst document export backend for Plotato
+2026-12-20T19:44:57.184873Z,rhema-host-calls,0.6.5,0,0,https://github.com/vhaudiquet/rhema,Shared session wiring for shell macros whose providers run in the host process
+2026-12-20T19:45:13.244996Z,rhema-runtime-kit,0.6.5,0,0,https://github.com/vhaudiquet/rhema,Shared jobs and vision monitoring and session state for rhema frontends
+2026-12-20T19:46:41.611533Z,vazi-sql,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Phase 3: SQL lexer/parser, planner and executor over MVCC"
+2026-12-20T19:47:25.987932Z,windows-empty,0.0.0,0,0,https://github.com/microsoft/windows-rs,Windows empty
+2026-12-20T19:47:41.297395Z,windows-pulse,0.0.0,0,0,https://github.com/microsoft/windows-rs,Windows empty
+2026-12-20T19:48:05.685105Z,rat-cal,1.0.0,0,0,https://github.com/thscharler/rat-salsa,ratatui calender widgets
+2026-12-20T19:49:21.423055Z,libsbgn-core,0.1.0,0,0,https://github.com/matthiaskoenig/libsbgnpy,"SBGN-ML model, XML I/O, schema and Schematron validation"
+2026-12-20T19:50:23.215661Z,beichen-plugin-fmt,0.4.20,0,0,https://github.com/beichenmc/beichenmc,"Zero-dependency Minecraft 26.4 JSON text-component formatter (legacy &/§, 24-bit hex, MiniMessage) for BeichenMC WASM plugins."
+2026-12-20T19:50:32.007094Z,filmstills,0.1.0,0,0,https://github.com/filmstills/filmstills-rust,"Official client for the filmstills API: search real film stills by description, image or line of dialogue."
+2026-12-20T19:52:20.622202Z,kernoid-proof,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – evidence packages and RFC 3161 time stamps for kernoid's signed events, checked offline. The first release follows."
+2026-12-20T19:52:56.303889Z,multiplexer-modes,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,Interactive mode state and copy-mode commands of a terminal multiplexer
+2026-12-20T19:52:59.331408Z,reforge-debian-packagefile,0.1.0,0,0,,Read Debian Packages and Sources records with python-debian PackageFile ordering and line diagnostics.
+2026-12-20T19:54:46.1787Z,plotato-render-wgpu,0.3.1,0,0,https://github.com/cvanelteren/plotato,GPU-accelerated wgpu rasterizer and PNG renderer for Plotato
+2026-12-20T19:56:37.500874Z,vazi-evolution,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB Evolution Fabric: schema compatibility fabric, verified evolution gate, privacy-preserving data twin, evolution coordinator"
+2026-12-20T19:58:02.905507Z,b2b-lead-dns-techstack-enricher,1.0.0,0,0,https://github.com/Bahadirtash/b2b-lead-dns-techstack-enricher,"100% Pure Rust B2B Domain Lead, Contact Email, Social Handle, Tech-Stack & MX/SPF/DMARC Deliverability Enricher (Apify Actor & Standby MCP Server)"
+2026-12-20T20:00:10.674914Z,my_gui,0.1.0,0,0,,A minimal Windows GUI library using the Win32 API
+2026-12-20T20:02:17.393027Z,blocky-resources,0.3.0,0,0,https://git.jaden.io/jaden/blocky,Minecraft resource identifiers for Blocky and standalone tools
+2026-12-20T20:02:24.224716Z,kernoid-access,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – who may do what to which object: relationships, a schema language and its evaluation, proofs and capabilities. The first release follows."
+2026-12-20T20:02:34.694193Z,g0-ir,0.5.0,0,0,https://github.com/tragisch/g0-ir,A small intermediate representation for framework-independent computational graphs.
+2026-12-20T20:03:17.06367Z,rstu_lexer,0.0.24,0,0,https://github.com/joppi588/rstutils,"Lexer, token, and token stream types for rstu."
+2026-12-20T20:03:19.698535Z,rstu_analyzer,0.0.24,0,0,https://github.com/joppi588/rstutils,Analysis and linting tools for rstu.
+2026-12-20T20:03:25.809082Z,multiplexer-view,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Draw data of a terminal multiplexer: window cell runs, pane borders, pane status lines and formatted status lines"
+2026-12-20T20:04:10.009708Z,plotato-wasm,0.3.1,0,0,https://github.com/cvanelteren/plotato,WebAssembly and standalone interactive HTML5 backend for Plotato
+2026-12-20T20:05:05.463048Z,rat-layout,1.0.0,0,0,https://github.com/thscharler/rat-salsa,ratatui layout calculations
+2026-12-20T20:06:30.122856Z,forklite,0.1.0,0,0,https://github.com/rzz0/forklite,Forkable in-memory SQLite databases with copy-on-write snapshots for Rust
+2026-12-20T20:06:35.803726Z,vazi-consensus,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,Vazi DB consensus HA: Raft-style leader election and log replication of committed entries (SQL write statements) across processes
+2026-12-20T20:07:52.237549Z,shopify-supplier-catalog-csv-mapper,1.0.0,0,0,https://github.com/Bahadirtash/shopify-supplier-catalog-csv-mapper,100% Pure Rust Supplier Store & E-Commerce Catalog to Official Shopify Product Import Dataset Mapper & MCP Server
+2026-12-20T20:08:19.831396Z,rsfusion-term,0.1.0,0,0,,A pseudoterminal widget for the rsfusion native GUI framework
+2026-12-20T20:11:34.240657Z,tokens-color,0.1.4,0,0,https://github.com/signaes/tokens-color,"Colour values for design tokens: parse, normalise and compare, with no dependency on any renderer."
+2026-12-20T20:11:43.015585Z,msi-path-guard,0.1.0,0,0,https://github.com/greluc/msi-path-guard,Transactional per-user PATH updates for Windows MSI installers
+2026-12-20T20:11:54.059783Z,chryzantema-types,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:11:56.141642Z,chryzantema-error,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:11:58.288956Z,chryzantema-proto,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:12:00.446307Z,chryzantema-config,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:12:01.160683Z,chryzantema-traits,0.5.0,0,0,https://github.com/jsonmen/chryzantema,"Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Rust and Wasm plugins, GGUF/OpenAI inference, and MCP."
+2026-12-20T20:12:27.643655Z,kernoid-search,0.0.0,0,0,https://github.com/kernoid/kernoid,"Reserved for kernoid – full-text search on the device over end-to-end encrypted data: SQLite FTS5 with kernoid's own word cutting, folding, German and English stemmers and query language. The first r…"
+2026-12-20T20:13:57.64715Z,multiplexer-state,0.1.0+tmux.3.8a,0,0,https://github.com/autistic-computer/libmultiplexer,"Sessions, windows, links, panes and target resolution for a terminal multiplexer"
+2026-12-20T20:16:35.166303Z,vazi-cluster,0.1.0,0,0,https://github.com/Ibrahim35pe/VAZI-DB,"Vazi DB sharding layer: consistent-hash shard map with epochs, replication, online rebalancing and epoch fencing over local VaziDb nodes"
+2026-12-20T20:16:51.032228Z,reforge-diffoscope-ordering,0.1.0,0,0,,Reproduce Debian diffoscope ordering and line-ending comments from a unified_diff text field.
+2026-12-20T20:16:55.845694Z,h2o,0.0.1,0,0,,"Vapor H2O: the free game engine for the Vapor platform. Distributed through Vapor, not crates.io; this crate only identifies the engine."
+2026-12-20T20:16:58.956299Z,plotato-window,0.3.1,0,0,https://github.com/cvanelteren/plotato,Interactive GPUI desktop windowing viewer for Plotato
+2026-12-20T20:19:09.789275Z,needlecast,0.0.1,0,0,,Parser and CLI utility for .http and .rest API request files
+2026-12-20T20:21:57.167155Z,website-contact-social-crawler-rust,1.0.0,0,0,https://github.com/Bahadirtash/website-contact-social-crawler-rust,"256MB 100% Rust Multi-Page Contact, Email, Phone, WhatsApp, Impressum & 7-Network Social Crawler + Standby MCP"

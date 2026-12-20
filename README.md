@@ -8,72 +8,90 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 19:21 UTC
+## Latest list — 2026-12-20 20:22 UTC
 
-New crates published between 2026-12-20 18:20 UTC and 2026-12-20 19:21 UTC.
+New crates published between 2026-12-20 19:21 UTC and 2026-12-20 20:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T19-21-10-607954Z.csv)
+[Full CSV](data/new-crates-2026-12-20T20-22-10-77973Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 18:22:01 | [swoham_io](https://crates.io/crates/swoham_io) | 0.1.0 | 0 | Simple Python-style input and parsing helpers for Rust |
-| 2026-12-20 18:25:19 | [adelica](https://crates.io/crates/adelica) | 0.2.0-alpha.1 | 0 | Geometric costs and exact flattening ranks for products of shared indices |
-| 2026-12-20 18:27:07 | [color-gamut](https://crates.io/crates/color-gamut) | 0.1.1 | 0 | Pure f64 colour math: sRGB, XYZ, Lab, OKLab, HSL/HWB, mixing, delta E and WCAG… |
-| 2026-12-20 18:33:38 | [fanowl](https://crates.io/crates/fanowl) | 0.1.0 | 0 | Client for the FanOwl API: public social video data (TikTok, TikTok Shop, YouTu… |
-| 2026-12-20 18:34:27 | [rattlex](https://crates.io/crates/rattlex) | 0.0.1 | 0 | Check local prerequisites for the Rattle compiler |
-| 2026-12-20 18:34:59 | [ostrel-gateway-proto](https://crates.io/crates/ostrel-gateway-proto) | 0.0.1 | 0 | The Ostrel gateway wire protocol and contract options: the protobuf definitions… |
-| 2026-12-20 18:35:13 | [ostrel-codegen](https://crates.io/crates/ostrel-codegen) | 0.0.1 | 0 | The Ostrel stub generator: a protoc plugin and a prost-build service generator… |
-| 2026-12-20 18:35:35 | [ru_garble](https://crates.io/crates/ru_garble) | 0.1.0 | 0 | English text garble detection |
-| 2026-12-20 18:35:38 | [ostrel-sdk](https://crates.io/crates/ostrel-sdk) | 0.0.1 | 0 | The Rust SDK of Ostrel, an RPC gateway: call and serve operations, with durable… |
-| 2026-12-20 18:44:08 | [glitchshield](https://crates.io/crates/glitchshield) | 0.1.0 | 0 | Countermeasures against fault-injection (glitch) attacks: hardened booleans, in… |
-| 2026-12-20 18:46:05 | [vazi-core](https://crates.io/crates/vazi-core) | 0.1.0 | 0 | Vazi DB core: identifiers, error model, CRC32, format constants |
-| 2026-12-20 18:46:08 | [vazi-types](https://crates.io/crates/vazi-types) | 0.1.0 | 0 | Vazi DB Phase 0: core data types and versioned binary value encoding |
-| 2026-12-20 18:46:13 | [vazi-crypto](https://crates.io/crates/vazi-crypto) | 0.1.0 | 0 | Vazi DB Phase B: vetted cryptography (Argon2id password hashing/KDF, ChaCha20-P… |
-| 2026-12-20 18:46:17 | [vazi-wal](https://crates.io/crates/vazi-wal) | 0.1.0 | 0 | Vazi DB Phase 1: write-ahead log with LSN, checksums, commit records and replay |
-| 2026-12-20 18:46:20 | [vazi-catalog](https://crates.io/crates/vazi-catalog) | 0.1.0 | 0 | Vazi DB catalog: tables/columns/indexes with stable FieldIDs, persisted in stor… |
-| 2026-12-20 18:46:50 | [activemind-utils](https://crates.io/crates/activemind-utils) | 0.1.0 | 0 | Shared building blocks for the activemind-* crates: the tool contract (Tool<C>,… |
-| 2026-12-20 18:46:58 | [activemind-cache](https://crates.io/crates/activemind-cache) | 0.1.0 | 0 | Database adapters (SQLite, PostgreSQL) for the activemind-utils entity cache. E… |
-| 2026-12-20 18:47:05 | [activemind-gauth](https://crates.io/crates/activemind-gauth) | 0.1.0 | 0 | Shared Google OAuth (refresh-token grant, scope-narrowed REST client) for the a… |
-| 2026-12-20 18:47:20 | [activemind-gads](https://crates.io/crates/activemind-gads) | 0.1.0 | 0 | Google Ads REST client: auth, searchStream transport, error mapping, GAQL vocab… |
-| 2026-12-20 18:47:26 | [activemind-ga4](https://crates.io/crates/activemind-ga4) | 0.1.0 | 0 | Google Analytics 4 REST client (Admin and Data API). |
-| 2026-12-20 18:54:21 | [reforge-debconf-lookup](https://crates.io/crates/reforge-debconf-lookup) | 0.1.0 | 0 | Trace Debian debconf template field lookup order for explicit LANGUAGE and LC_M… |
-| 2026-12-20 18:55:55 | [dont-stop-me-now](https://crates.io/crates/dont-stop-me-now) | 0.1.0 | 0 | A logger for the log crate that never allocates or blocks on the thread that lo… |
-| 2026-12-20 18:56:39 | [zigbee2mqtt-rs-sim](https://crates.io/crates/zigbee2mqtt-rs-sim) | 0.5.0 | 0 | A Zigbee coordinator simulator (EZSP, ZNP, deCONZ) with simulated devices, for… |
-| 2026-12-20 18:56:50 | [rsemu-dev-kinetis](https://crates.io/crates/rsemu-dev-kinetis) | 0.1.0 | 0 | NXP Kinetis peripherals and boards for the rsemu emulator |
-| 2026-12-20 18:57:03 | [sylumo-wayland](https://crates.io/crates/sylumo-wayland) | 0.1.0-alpha.1 | 0 | Sylumo Wayland backend |
-| 2026-12-20 18:57:05 | [sylumo-win32](https://crates.io/crates/sylumo-win32) | 0.1.0-alpha.1 | 0 | Sylumo Win32 backend |
-| 2026-12-20 18:57:07 | [sylumo-macos](https://crates.io/crates/sylumo-macos) | 0.1.0-alpha.1 | 0 | Sylumo macOS backend |
-| 2026-12-20 18:57:09 | [sylumo-android](https://crates.io/crates/sylumo-android) | 0.1.0-alpha.1 | 0 | Sylumo Android NativeActivity backend |
-| 2026-12-20 18:57:11 | [sylumo-ios](https://crates.io/crates/sylumo-ios) | 0.1.0-alpha.1 | 0 | Sylumo iOS UIKit backend |
-| 2026-12-20 18:57:22 | [rsemu-dev-sam4s](https://crates.io/crates/rsemu-dev-sam4s) | 0.1.0 | 0 | Microchip SAM4S peripherals and boards for the rsemu emulator |
-| 2026-12-20 18:57:35 | [mycelr](https://crates.io/crates/mycelr) | 0.0.2 | 0 | Mycelr open-source libraries (coming soon) |
-| 2026-12-20 18:59:51 | [activemind-gsc](https://crates.io/crates/activemind-gsc) | 0.1.0 | 0 | Google Search Console REST client (Webmasters v3 and URL Inspection). |
-| 2026-12-20 19:00:16 | [mycelr-hyphae](https://crates.io/crates/mycelr-hyphae) | 0.0.2 | 0 | Mycelr open-source Hyphae protocol (coming soon) |
-| 2026-12-20 19:00:22 | [seamsmith](https://crates.io/crates/seamsmith) | 0.1.0 | 0 | Make photos tile for shader sampling: quilting, graph-cut seam repair, stochast… |
-| 2026-12-20 19:01:06 | [ce-cyberos-cra-sbom](https://crates.io/crates/ce-cyberos-cra-sbom) | 0.2.0 | 0 | 100% Rust EU Machinery Regulation (EU) 2023/1230 & Cyber Resilience Act (CRA) P… |
-| 2026-12-20 19:01:10 | [rustmcp-guard](https://crates.io/crates/rustmcp-guard) | 0.2.0 | 0 | 100% Rust zero-cloud MCP security server, stdio DLP firewall proxy, and SHA-256… |
-| 2026-12-20 19:01:14 | [kasakalkan-pdf-forensics](https://crates.io/crates/kasakalkan-pdf-forensics) | 0.2.0 | 0 | 100% Rust zero-cloud Proforma PDF Tamper Forensics, ISO-13616 Mod-97 IBAN Verif… |
-| 2026-12-20 19:01:19 | [bahatech-x402-apify](https://crates.io/crates/bahatech-x402-apify) | 1.0.0 | 0 | 100% Rust Streamable-HTTP MCP Server monetized via BOTH Coinbase/Cloudflare x40… |
-| 2026-12-20 19:01:23 | [wcag-eaa-accessibility-auditor](https://crates.io/crates/wcag-eaa-accessibility-auditor) | 1.0.0 | 0 | 100% Pure Rust European Accessibility Act (EAA 2019/882 / BFSG) & W3C WCAG 2.1… |
-| 2026-12-20 19:02:30 | [vazi-transform](https://crates.io/crates/vazi-transform) | 0.1.0 | 0 | Vazi DB Phase 5: semantic transformation engine (classification, graph, determi… |
-| 2026-12-20 19:04:27 | [reforge-dpkg-changelog-format](https://crates.io/crates/reforge-dpkg-changelog-format) | 0.1.0 | 0 | Detect the changelog parser name dpkg-parsechangelog would select from a Debian… |
-| 2026-12-20 19:05:00 | [oseek-macros](https://crates.io/crates/oseek-macros) | 0.1.0 | 0 | Derive macros for oseek, the code-first OpenSearch library: #[derive(Document)]… |
-| 2026-12-20 19:05:26 | [oseek](https://crates.io/crates/oseek) | 0.1.0 | 0 | Code-first OpenSearch client and ORM: derive index mappings from structs, typed… |
-| 2026-12-20 19:05:34 | [brainterm](https://crates.io/crates/brainterm) | 0.1.0 | 0 | Inspect MRI surfaces and cutaways in a truecolor terminal |
-| 2026-12-20 19:05:41 | [oseek-migrations](https://crates.io/crates/oseek-migrations) | 0.1.0 | 0 | EF Core-style index migrations for OpenSearch with oseek: generator, zero-downt… |
-| 2026-12-20 19:06:50 | [sylumo](https://crates.io/crates/sylumo) | 0.1.0-alpha.1 | 0 | Sylumo - utilitarian retained-mode UI toolkit for Rust |
-| 2026-12-20 19:07:52 | [vazi-protocol](https://crates.io/crates/vazi-protocol) | 0.1.0 | 0 | Vazi DB Phase 8: VZP/1 native wire protocol (framing, messages, typed values, p… |
-| 2026-12-20 19:09:08 | [activemind-gtm](https://crates.io/crates/activemind-gtm) | 0.1.0 | 0 | Google Tag Manager REST client (API v2). |
-| 2026-12-20 19:11:51 | [kernoid-accounts](https://crates.io/crates/kernoid-accounts) | 0.0.0 | 0 | Reserved for kernoid – identity: instances, tenants, accounts, sessions, groups… |
-| 2026-12-20 19:11:55 | [kernoid-passport](https://crates.io/crates/kernoid-passport) | 0.0.0 | 0 | Reserved for kernoid – how kernoid and other software trust each other about pe… |
-| 2026-12-20 19:11:58 | [kernoid-platform](https://crates.io/crates/kernoid-platform) | 0.0.0 | 0 | Reserved for kernoid – server building blocks in PostgreSQL: access grants, a j… |
-| 2026-12-20 19:12:02 | [kernoid-modules](https://crates.io/crates/kernoid-modules) | 0.0.0 | 0 | Reserved for kernoid – modules: the interface for connections to one outside se… |
-| 2026-12-20 19:12:06 | [kernoid-runner](https://crates.io/crates/kernoid-runner) | 0.0.0 | 0 | Reserved for kernoid – runs jobs of a kernoid queue on another machine: process… |
-| 2026-12-20 19:14:07 | [gdpr-consent-mode-v2-security-scanner](https://crates.io/crates/gdpr-consent-mode-v2-security-scanner) | 1.0.0 | 0 | 100% Pure Rust Google Consent Mode v2, GDPR CMP Banner & OWASP HTTP Security He… |
-| 2026-12-20 19:16:34 | [hivemind-receipts-verify](https://crates.io/crates/hivemind-receipts-verify) | 0.1.0-rc.0 | 0 | Offline verifier for Hivemind Receipts, with native and WebAssembly builds. |
-| 2026-12-20 19:16:56 | [reforge-dpkg-udeb-fields](https://crates.io/crates/reforge-dpkg-udeb-fields) | 0.1.0 | 0 | Preview dpkg-gencontrol package type resolution, field removals and Debian Inst… |
-| 2026-12-20 19:17:05 | [vazi-storage](https://crates.io/crates/vazi-storage) | 0.1.0 | 0 | Vazi DB Phase 1: page manager, buffer pool, heap record store, B+Tree index, ch… |
-| 2026-12-20 19:18:36 | [activemind-merchant](https://crates.io/crates/activemind-merchant) | 0.1.0 | 0 | Google Merchant API v1 REST client (service-account auth). |
+| 2026-12-20 19:22:09 | [kernoid-codec](https://crates.io/crates/kernoid-codec) | 0.0.0 | 0 | Reserved for kernoid – encodings, each a feature: base16/32/64, BER, CBOR, DER,… |
+| 2026-12-20 19:23:49 | [ntex-nats-macros](https://crates.io/crates/ntex-nats-macros) | 0.1.1 | 0 | Procedural macros for ntex-nats |
+| 2026-12-20 19:26:14 | [plotato-style](https://crates.io/crates/plotato-style) | 0.3.1 | 0 | Themes, color cycles, colormaps, and styling primitives for Plotato |
+| 2026-12-20 19:26:45 | [plotato-geo](https://crates.io/crates/plotato-geo) | 0.3.1 | 0 | Cartographic and celestial map projections for Plotato |
+| 2026-12-20 19:27:12 | [iban-vat-bec-invoice-fraud-verifier](https://crates.io/crates/iban-vat-bec-invoice-fraud-verifier) | 1.0.0 | 0 | 100% Pure Rust Bulk ISO-13616 Mod-97 IBAN, German XRechnung Leitweg-ID, GS1 GTI… |
+| 2026-12-20 19:27:22 | [plotato-core](https://crates.io/crates/plotato-core) | 0.3.1 | 0 | Core figure, axes, series, and geometry specifications for Plotato |
+| 2026-12-20 19:27:54 | [plotato-layout](https://crates.io/crates/plotato-layout) | 0.3.1 | 0 | Constraint-based subplot, guide, and colorbar layout solver for Plotato |
+| 2026-12-20 19:28:24 | [activemind-mcp](https://crates.io/crates/activemind-mcp) | 0.1.0 | 0 | MCP server (stdio) for the activemind-* tools: Google Ads, GA4, Search Console,… |
+| 2026-12-20 19:28:25 | [plotato-export-svg](https://crates.io/crates/plotato-export-svg) | 0.3.1 | 0 | Publication-grade vector SVG backend for Plotato |
+| 2026-12-20 19:28:34 | [jaunchun-dev](https://crates.io/crates/jaunchun-dev) | 0.1.0 | 0 | dev: a developer command center with inline terminal popups, themes in Lua and… |
+| 2026-12-20 19:28:45 | [reforge-debconf-command](https://crates.io/crates/reforge-debconf-command) | 0.1.0 | 0 | Tokenize Debian debconf command bytes in ordinary and CAPB escape modes before… |
+| 2026-12-20 19:30:45 | [chainmind-engine](https://crates.io/crates/chainmind-engine) | 0.1.0 | 0 | Deterministic int8 Llama-style transformer inference, identical on native and w… |
+| 2026-12-20 19:30:58 | [usaddress-parser](https://crates.io/crates/usaddress-parser) | 0.1.0 | 0 | Pure-Rust port of DataMade's usaddress: tag the parts of a US address string wi… |
+| 2026-12-20 19:31:03 | [probablepeople](https://crates.io/crates/probablepeople) | 0.1.0 | 0 | Pure-Rust port of DataMade's probablepeople: parse person and company names int… |
+| 2026-12-20 19:32:13 | [kernoid-markup](https://crates.io/crates/kernoid-markup) | 0.0.0 | 0 | Reserved for kernoid – markup: a strict XML reader, HTML as plain text and Comm… |
+| 2026-12-20 19:33:17 | [chainmind-sdk](https://crates.io/crates/chainmind-sdk) | 0.1.0 | 0 | Call sealed Chainmind models from your own NEAR contract |
+| 2026-12-20 19:33:57 | [vazi-schema](https://crates.io/crates/vazi-schema) | 0.1.0 | 0 | Vazi DB Phase 4: versioned schema revisions, branches, diff and merge-compatibi… |
+| 2026-12-20 19:36:45 | [plotato-export-pdf](https://crates.io/crates/plotato-export-pdf) | 0.3.1 | 0 | Publication-grade vector PDF backend for Plotato |
+| 2026-12-20 19:36:59 | [ntex-nats](https://crates.io/crates/ntex-nats) | 0.1.1 | 0 | NATS server runner built on ntex-service and async-nats |
+| 2026-12-20 19:39:10 | [libmeros](https://crates.io/crates/libmeros) | 0.1.0 | 0 | In-memory relational computing with named roles, relation identity, sets and tr… |
+| 2026-12-20 19:39:34 | [vazi-txn](https://crates.io/crates/vazi-txn) | 0.1.0 | 0 | Vazi DB Phase 2: MVCC version store, transaction manager, isolation levels |
+| 2026-12-20 19:40:51 | [reforge-mmdebstrap-distro-info](https://crates.io/crates/reforge-mmdebstrap-distro-info) | 0.1.0 | 0 | Reproduce how Debian mmdebstrap groups distro-info series by end-of-life date f… |
+| 2026-12-20 19:41:20 | [rust-rag-markdown-ai-extractor](https://crates.io/crates/rust-rag-markdown-ai-extractor) | 1.0.0 | 0 | 128MB 100% Rust Ultra-Fast Web to Clean LLM Markdown & JSON-LD RAG Extractor +… |
+| 2026-12-20 19:41:48 | [tachyon-sdk](https://crates.io/crates/tachyon-sdk) | 0.4.211 | 0 | SDK for tachyon mods in Rust: the mod API with handlers, commands, config and d… |
+| 2026-12-20 19:42:13 | [multiplexer-text](https://crates.io/crates/multiplexer-text) | 0.1.0+tmux.3.8a | 0 | Text primitives of a terminal multiplexer: byte strings, display widths, glob m… |
+| 2026-12-20 19:42:16 | [kernoid-credentials](https://crates.io/crates/kernoid-credentials) | 0.0.0 | 0 | Reserved for kernoid – digital credentials: SD-JWT, SD-JWT VC, mdoc, status lis… |
+| 2026-12-20 19:42:17 | [multiplexer-layout](https://crates.io/crates/multiplexer-layout) | 0.1.0+tmux.3.8a | 0 | Tiled window layouts of a terminal multiplexer: cell trees, splits, resizes, pr… |
+| 2026-12-20 19:42:20 | [multiplexer-control](https://crates.io/crates/multiplexer-control) | 0.1.0+tmux.3.8a | 0 | Byte format of tmux control mode: command guards, notifications and pane output… |
+| 2026-12-20 19:42:25 | [multiplexer-lang](https://crates.io/crates/multiplexer-lang) | 0.1.0+tmux.3.8a | 0 | Command language parser, command table, and printer for tmux commands |
+| 2026-12-20 19:42:29 | [multiplexer-format](https://crates.io/crates/multiplexer-format) | 0.1.0+tmux.3.8a | 0 | Format language compiler and expander of a terminal multiplexer |
+| 2026-12-20 19:43:58 | [bulk-b2b-email-mx-disposable-verifier](https://crates.io/crates/bulk-b2b-email-mx-disposable-verifier) | 1.0.0 | 0 | 128MB 100% Rust Bulk B2B Email Verifier, Disposable Blocker & MX/SPF/DMARC Repu… |
+| 2026-12-20 19:44:43 | [rtci-moq](https://crates.io/crates/rtci-moq) | 1.2.0 | 0 | Pure-Rust sans-I/O IETF Media over QUIC Transport (MoQT) wire codec, group cach… |
+| 2026-12-20 19:44:45 | [plotato-export-typst](https://crates.io/crates/plotato-export-typst) | 0.3.1 | 0 | Native Typst document export backend for Plotato |
+| 2026-12-20 19:44:57 | [rhema-host-calls](https://crates.io/crates/rhema-host-calls) | 0.6.5 | 0 | Shared session wiring for shell macros whose providers run in the host process |
+| 2026-12-20 19:45:13 | [rhema-runtime-kit](https://crates.io/crates/rhema-runtime-kit) | 0.6.5 | 0 | Shared jobs and vision monitoring and session state for rhema frontends |
+| 2026-12-20 19:46:41 | [vazi-sql](https://crates.io/crates/vazi-sql) | 0.1.0 | 0 | Vazi DB Phase 3: SQL lexer/parser, planner and executor over MVCC |
+| 2026-12-20 19:47:25 | [windows-empty](https://crates.io/crates/windows-empty) | 0.0.0 | 0 | Windows empty |
+| 2026-12-20 19:47:41 | [windows-pulse](https://crates.io/crates/windows-pulse) | 0.0.0 | 0 | Windows empty |
+| 2026-12-20 19:48:05 | [rat-cal](https://crates.io/crates/rat-cal) | 1.0.0 | 0 | ratatui calender widgets |
+| 2026-12-20 19:49:21 | [libsbgn-core](https://crates.io/crates/libsbgn-core) | 0.1.0 | 0 | SBGN-ML model, XML I/O, schema and Schematron validation |
+| 2026-12-20 19:50:23 | [beichen-plugin-fmt](https://crates.io/crates/beichen-plugin-fmt) | 0.4.20 | 0 | Zero-dependency Minecraft 26.4 JSON text-component formatter (legacy &/§, 24-bi… |
+| 2026-12-20 19:50:32 | [filmstills](https://crates.io/crates/filmstills) | 0.1.0 | 0 | Official client for the filmstills API: search real film stills by description,… |
+| 2026-12-20 19:52:20 | [kernoid-proof](https://crates.io/crates/kernoid-proof) | 0.0.0 | 0 | Reserved for kernoid – evidence packages and RFC 3161 time stamps for kernoid's… |
+| 2026-12-20 19:52:56 | [multiplexer-modes](https://crates.io/crates/multiplexer-modes) | 0.1.0+tmux.3.8a | 0 | Interactive mode state and copy-mode commands of a terminal multiplexer |
+| 2026-12-20 19:52:59 | [reforge-debian-packagefile](https://crates.io/crates/reforge-debian-packagefile) | 0.1.0 | 0 | Read Debian Packages and Sources records with python-debian PackageFile orderin… |
+| 2026-12-20 19:54:46 | [plotato-render-wgpu](https://crates.io/crates/plotato-render-wgpu) | 0.3.1 | 0 | GPU-accelerated wgpu rasterizer and PNG renderer for Plotato |
+| 2026-12-20 19:56:37 | [vazi-evolution](https://crates.io/crates/vazi-evolution) | 0.1.0 | 0 | Vazi DB Evolution Fabric: schema compatibility fabric, verified evolution gate,… |
+| 2026-12-20 19:58:02 | [b2b-lead-dns-techstack-enricher](https://crates.io/crates/b2b-lead-dns-techstack-enricher) | 1.0.0 | 0 | 100% Pure Rust B2B Domain Lead, Contact Email, Social Handle, Tech-Stack & MX/S… |
+| 2026-12-20 20:00:10 | [my_gui](https://crates.io/crates/my_gui) | 0.1.0 | 0 | A minimal Windows GUI library using the Win32 API |
+| 2026-12-20 20:02:17 | [blocky-resources](https://crates.io/crates/blocky-resources) | 0.3.0 | 0 | Minecraft resource identifiers for Blocky and standalone tools |
+| 2026-12-20 20:02:24 | [kernoid-access](https://crates.io/crates/kernoid-access) | 0.0.0 | 0 | Reserved for kernoid – who may do what to which object: relationships, a schema… |
+| 2026-12-20 20:02:34 | [g0-ir](https://crates.io/crates/g0-ir) | 0.5.0 | 0 | A small intermediate representation for framework-independent computational gra… |
+| 2026-12-20 20:03:17 | [rstu_lexer](https://crates.io/crates/rstu_lexer) | 0.0.24 | 0 | Lexer, token, and token stream types for rstu. |
+| 2026-12-20 20:03:19 | [rstu_analyzer](https://crates.io/crates/rstu_analyzer) | 0.0.24 | 0 | Analysis and linting tools for rstu. |
+| 2026-12-20 20:03:25 | [multiplexer-view](https://crates.io/crates/multiplexer-view) | 0.1.0+tmux.3.8a | 0 | Draw data of a terminal multiplexer: window cell runs, pane borders, pane statu… |
+| 2026-12-20 20:04:10 | [plotato-wasm](https://crates.io/crates/plotato-wasm) | 0.3.1 | 0 | WebAssembly and standalone interactive HTML5 backend for Plotato |
+| 2026-12-20 20:05:05 | [rat-layout](https://crates.io/crates/rat-layout) | 1.0.0 | 0 | ratatui layout calculations |
+| 2026-12-20 20:06:30 | [forklite](https://crates.io/crates/forklite) | 0.1.0 | 0 | Forkable in-memory SQLite databases with copy-on-write snapshots for Rust |
+| 2026-12-20 20:06:35 | [vazi-consensus](https://crates.io/crates/vazi-consensus) | 0.1.0 | 0 | Vazi DB consensus HA: Raft-style leader election and log replication of committ… |
+| 2026-12-20 20:07:52 | [shopify-supplier-catalog-csv-mapper](https://crates.io/crates/shopify-supplier-catalog-csv-mapper) | 1.0.0 | 0 | 100% Pure Rust Supplier Store & E-Commerce Catalog to Official Shopify Product… |
+| 2026-12-20 20:08:19 | [rsfusion-term](https://crates.io/crates/rsfusion-term) | 0.1.0 | 0 | A pseudoterminal widget for the rsfusion native GUI framework |
+| 2026-12-20 20:11:34 | [tokens-color](https://crates.io/crates/tokens-color) | 0.1.4 | 0 | Colour values for design tokens: parse, normalise and compare, with no dependen… |
+| 2026-12-20 20:11:43 | [msi-path-guard](https://crates.io/crates/msi-path-guard) | 0.1.0 | 0 | Transactional per-user PATH updates for Windows MSI installers |
+| 2026-12-20 20:11:54 | [chryzantema-types](https://crates.io/crates/chryzantema-types) | 0.5.0 | 0 | Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Ru… |
+| 2026-12-20 20:11:56 | [chryzantema-error](https://crates.io/crates/chryzantema-error) | 0.5.0 | 0 | Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Ru… |
+| 2026-12-20 20:11:58 | [chryzantema-proto](https://crates.io/crates/chryzantema-proto) | 0.5.0 | 0 | Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Ru… |
+| 2026-12-20 20:12:00 | [chryzantema-config](https://crates.io/crates/chryzantema-config) | 0.5.0 | 0 | Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Ru… |
+| 2026-12-20 20:12:01 | [chryzantema-traits](https://crates.io/crates/chryzantema-traits) | 0.5.0 | 0 | Unix-socket event runtime in Rust for AI harnesses, combining fault-isolated Ru… |
+| 2026-12-20 20:12:27 | [kernoid-search](https://crates.io/crates/kernoid-search) | 0.0.0 | 0 | Reserved for kernoid – full-text search on the device over end-to-end encrypted… |
+| 2026-12-20 20:13:57 | [multiplexer-state](https://crates.io/crates/multiplexer-state) | 0.1.0+tmux.3.8a | 0 | Sessions, windows, links, panes and target resolution for a terminal multiplexer |
+| 2026-12-20 20:16:35 | [vazi-cluster](https://crates.io/crates/vazi-cluster) | 0.1.0 | 0 | Vazi DB sharding layer: consistent-hash shard map with epochs, replication, onl… |
+| 2026-12-20 20:16:51 | [reforge-diffoscope-ordering](https://crates.io/crates/reforge-diffoscope-ordering) | 0.1.0 | 0 | Reproduce Debian diffoscope ordering and line-ending comments from a unified_di… |
+| 2026-12-20 20:16:55 | [h2o](https://crates.io/crates/h2o) | 0.0.1 | 0 | Vapor H2O: the free game engine for the Vapor platform. Distributed through Vap… |
+| 2026-12-20 20:16:58 | [plotato-window](https://crates.io/crates/plotato-window) | 0.3.1 | 0 | Interactive GPUI desktop windowing viewer for Plotato |
+| 2026-12-20 20:19:09 | [needlecast](https://crates.io/crates/needlecast) | 0.0.1 | 0 | Parser and CLI utility for .http and .rest API request files |
+| 2026-12-20 20:21:57 | [website-contact-social-crawler-rust](https://crates.io/crates/website-contact-social-crawler-rust) | 1.0.0 | 0 | 256MB 100% Rust Multi-Page Contact, Email, Phone, WhatsApp, Impressum & 7-Netwo… |
 
 ## Data source
 
