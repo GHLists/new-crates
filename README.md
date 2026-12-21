@@ -8,68 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 04:19 UTC
+## Latest list — 2026-12-21 05:19 UTC
 
-New crates published between 2026-12-21 03:21 UTC and 2026-12-21 04:19 UTC.
+New crates published between 2026-12-21 04:19 UTC and 2026-12-21 05:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T04-19-50-720963Z.csv)
+[Full CSV](data/new-crates-2026-12-21T05-19-32-246749Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 03:22:25 | [swc_next_ecma_ast_provider](https://crates.io/crates/swc_next_ecma_ast_provider) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:22:35 | [reforge-dictionary-links](https://crates.io/crates/reforge-dictionary-links) | 0.1.0 | 0 | Preview Debian dictionaries-common default links and diagnostics for wordlist a… |
-| 2026-12-21 03:22:42 | [swc_next_formatter_graphql](https://crates.io/crates/swc_next_formatter_graphql) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:22:58 | [swc_next_formatter_json](https://crates.io/crates/swc_next_formatter_json) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:23:18 | [swc_next_formatter_yaml](https://crates.io/crates/swc_next_formatter_yaml) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:23:35 | [swc_next_graphql_parser](https://crates.io/crates/swc_next_graphql_parser) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:23:53 | [swc_next_json_parser](https://crates.io/crates/swc_next_json_parser) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:24:26 | [mikage-tools](https://crates.io/crates/mikage-tools) | 0.1.0 | 0 | Internal component crate of mikage, with no stable API: the tools offered to ag… |
-| 2026-12-21 03:24:31 | [trixdb-dialect-oracle](https://crates.io/crates/trixdb-dialect-oracle) | 0.1.3 | 0 | Oracle SQL frontend: parsing with source fidelity, AST extensions, virtual dict… |
-| 2026-12-21 03:26:39 | [laravel-mqtt-rs](https://crates.io/crates/laravel-mqtt-rs) | 0.1.0 | 0 | MQTT 5 for Laravel for Rust: publish, subscribe, events, queued publishing, Las… |
-| 2026-12-21 03:27:58 | [kvroute-cli](https://crates.io/crates/kvroute-cli) | 0.1.0 | 0 | CLI entrypoint for kvroute: serve, validate, sim, and bench |
-| 2026-12-21 03:28:38 | [schemd-spice](https://crates.io/crates/schemd-spice) | 0.1.0 | 0 | Zero-dependency SPICE netlist export and structural import for schemd |
-| 2026-12-21 03:28:41 | [schemd-kicad](https://crates.io/crates/schemd-kicad) | 0.1.0 | 0 | Zero-dependency KiCad (.kicad_sch) schematic importer and netlist exporter for… |
-| 2026-12-21 03:30:12 | [toshi-sqlite-aead-vfs](https://crates.io/crates/toshi-sqlite-aead-vfs) | 0.1.0 | 0 | SQLite VFS that encrypts database, WAL, and rollback journal files with per-blo… |
-| 2026-12-21 03:32:27 | [osv-lockfile-audit](https://crates.io/crates/osv-lockfile-audit) | 0.1.0 | 0 | Lockfile audit CLI: OSV scanner for package-lock.json, yarn.lock, pnpm-lock.yam… |
-| 2026-12-21 03:32:30 | [spf-lookup-counter](https://crates.io/crates/spf-lookup-counter) | 0.1.0 | 0 | SPF lookup counter CLI: count SPF DNS lookups (RFC 7208 limit of 10), void look… |
-| 2026-12-21 03:32:31 | [owl2-conformance](https://crates.io/crates/owl2-conformance) | 0.0.1 | 0 | Runs the approved W3C OWL 2 test cases against the Legra OWL 2 codecs, RDF mapp… |
-| 2026-12-21 03:32:34 | [ssl-expiry-check](https://crates.io/crates/ssl-expiry-check) | 0.1.0 | 0 | SSL expiry check CLI: connect over TLS, report certificate expiry days left, is… |
-| 2026-12-21 03:33:26 | [swc_next_yaml_parser](https://crates.io/crates/swc_next_yaml_parser) | 0.0.0 | 0 | Reserved crate name for SWC Next |
-| 2026-12-21 03:34:07 | [mikage](https://crates.io/crates/mikage) | 0.1.0 | 0 | A native control plane for coding agents |
-| 2026-12-21 03:35:16 | [reforge-dh-usrlocal](https://crates.io/crates/reforge-dh-usrlocal) | 0.1.0 | 0 | Preview Debian dh_usrlocal staging cleanup and maintainer script lists for root… |
-| 2026-12-21 03:36:15 | [trixdb-dialect-mysql](https://crates.io/crates/trixdb-dialect-mysql) | 0.1.3 | 0 | MySQL SQL frontend: parsing with source fidelity, declared type enforcement, vi… |
-| 2026-12-21 03:37:02 | [nim_sys](https://crates.io/crates/nim_sys) | 0.0.1 | 0 | Native bindings for the NetEase Yunxin IM SDK (placeholder; SDK release coming… |
-| 2026-12-21 03:37:02 | [nim](https://crates.io/crates/nim) | 0.0.1 | 0 | NetEase Yunxin IM SDK for Rust (placeholder; SDK release coming soon) |
-| 2026-12-21 03:40:44 | [toshi-codemode-vm](https://crates.io/crates/toshi-codemode-vm) | 0.1.0 | 0 | Pure-Rust, zero-unsafe JavaScript/TypeScript execution VM built on oxc_parser f… |
-| 2026-12-21 03:44:20 | [trixdb-sql](https://crates.io/crates/trixdb-sql) | 0.1.3 | 0 | Parser-aware TrixDB SQL frontend layer: parsing, binding, planning, session orc… |
-| 2026-12-21 03:46:23 | [reforge-dh-systemd-user](https://crates.io/crates/reforge-dh-systemd-user) | 0.1.0 | 0 | Preview Debian dh_installsystemduser maintainer script requests and dependencie… |
-| 2026-12-21 03:48:04 | [ssoxy-endpoint](https://crates.io/crates/ssoxy-endpoint) | 0.17.0 | 0 | The endpoint checks the native-messaging host and the overlay share: who owns a… |
-| 2026-12-21 03:48:07 | [ssoxy-overlay](https://crates.io/crates/ssoxy-overlay) | 0.17.0 | 0 | The overlay card: what ssoxy is waiting for or needs from the user, drawn into… |
-| 2026-12-21 03:48:10 | [ssoxy-core](https://crates.io/crates/ssoxy-core) | 0.17.0 | 0 | Method-independent core for ssoxy: the loopback reverse proxy, security, cookie… |
-| 2026-12-21 03:48:13 | [ssoxy-cdp](https://crates.io/crates/ssoxy-cdp) | 0.17.0 | 0 | Minimal Chrome DevTools Protocol client, for the browser `ssoxy web` starts |
-| 2026-12-21 03:48:14 | [ssoxy-cookies](https://crates.io/crates/ssoxy-cookies) | 0.17.0 | 0 | ssoxy, cookie-database method: read the browser's cookie store directly and rep… |
-| 2026-12-21 03:51:03 | [toshi-pty-exec](https://crates.io/crates/toshi-pty-exec) | 0.1.0 | 0 | Unix PTY I/O, process-group management, and bounded output capture |
-| 2026-12-21 03:51:24 | [leancent](https://crates.io/crates/leancent) | 0.2.1 | 0 | Type-safe money and allocation generated from Lean 4 |
-| 2026-12-21 03:53:32 | [framealign](https://crates.io/crates/framealign) | 0.3.0-alpha.9-bridg… | 0 | Match corresponding video frames and report alignment gaps with a Rust library… |
-| 2026-12-21 03:53:35 | [ffmpeg-phalign](https://crates.io/crates/ffmpeg-phalign) | 0.1.0-alpha.2 | 0 | Build video alignment filter graphs for FFmpeg with PHAlign or the Rust FrameAl… |
-| 2026-12-21 03:55:12 | [trixdb-server-tns](https://crates.io/crates/trixdb-server-tns) | 0.1.3 | 0 | Oracle TNS/TTI wire listener adapter for TrixDB over Tokio or smol |
-| 2026-12-21 03:57:16 | [pave-zune-jpeg](https://crates.io/crates/pave-zune-jpeg) | 0.4.21 | 0 | Patched fork of zune-jpeg 0.4.21 for pave-core PDF image decoding (see PATCHES.… |
-| 2026-12-21 03:57:39 | [pave-lopdf](https://crates.io/crates/pave-lopdf) | 0.45.0 | 0 | Patched fork of lopdf 0.45.0 for pave-core PDF/UA-1 validation (see PATCHES.md). |
-| 2026-12-21 03:57:55 | [nocompiler-logic](https://crates.io/crates/nocompiler-logic) | 0.1.6 | 0 | Integer arithmetic shared by the checkers (Lean NoCompiler.Logic): linear expre… |
-| 2026-12-21 03:58:31 | [ssoxy-extension](https://crates.io/crates/ssoxy-extension) | 0.17.0 | 0 | ssoxy, extension method: a browser extension and native messaging host hand the… |
-| 2026-12-21 03:58:51 | [reforge-dh-meson](https://crates.io/crates/reforge-dh-meson) | 0.1.0 | 0 | Preview Debian debhelper test and install commands, environment overrides and f… |
-| 2026-12-21 03:58:59 | [pave-core](https://crates.io/crates/pave-core) | 0.1.1 | 0 | Pure Rust PDF/UA-1 (ISO 14289-1) and WCAG 2.x accessibility validation engine |
-| 2026-12-21 04:00:02 | [pave-cli](https://crates.io/crates/pave-cli) | 0.1.1 | 0 | Command-line PDF/UA-1 and WCAG 2.x accessibility checker built on pave-core |
-| 2026-12-21 04:00:37 | [eors](https://crates.io/crates/eors) | 0.1.2 | 0 | EORS geospatial base — raster processing and imagery/STAC querying. Builds with… |
-| 2026-12-21 04:02:46 | [rattlenative](https://crates.io/crates/rattlenative) | 0.0.1 | 0 | RattleNative — reserved crate name; implementation coming soon. |
-| 2026-12-21 04:05:01 | [trixdb-server-mysql](https://crates.io/crates/trixdb-server-mysql) | 0.1.3 | 0 | MySQL wire protocol listener adapter for TrixDB |
-| 2026-12-21 04:08:39 | [ssoxy-ui](https://crates.io/crates/ssoxy-ui) | 0.17.0 | 0 | The screen helpers the capture method drives the browser with: keys, window foc… |
-| 2026-12-21 04:10:24 | [reforge-dh-cmake](https://crates.io/crates/reforge-dh-cmake) | 0.1.0 | 0 | Preview Debian dh_auto_configure CMake arguments, cross compilers, environment… |
-| 2026-12-21 04:12:04 | [tensor-geometry](https://crates.io/crates/tensor-geometry) | 0.5.0-alpha.2 | 0 | Arithmetic tensor geometry for shared-index tensors in Rust, with exact cut ran… |
-| 2026-12-21 04:13:02 | [guessing_game_wisteria_ver](https://crates.io/crates/guessing_game_wisteria_ver) | 0.1.0 | 0 | A fun game where you guess what number the computer has chosen. |
-| 2026-12-21 04:15:17 | [bbcodex](https://crates.io/crates/bbcodex) | 0.1.0 | 0 | bbcodex: BBCode on steroids. Parser, checker, linter, formatter and safe HTML r… |
-| 2026-12-21 04:17:32 | [trixdb](https://crates.io/crates/trixdb) | 0.1.3 | 0 | Synchronous embedded OLTP database facade with Oracle and MySQL frontends, memo… |
-| 2026-12-21 04:18:26 | [ssoxy-capture](https://crates.io/crates/ssoxy-capture) | 0.17.0 | 0 | ssoxy, visible-capture method (experimental): drive your browser's DevTools on… |
+| 2026-12-21 04:21:45 | [browser-picker](https://crates.io/crates/browser-picker) | 0.1.0 | 0 | Send each clicked link to the right browser profile by rule, or ask with a smal… |
+| 2026-12-21 04:21:58 | [reforge-dh-autoconf](https://crates.io/crates/reforge-dh-autoconf) | 0.1.0 | 0 | Preview Debian debhelper Autoconf directory flags, cross-build arguments and Au… |
+| 2026-12-21 04:23:15 | [reliability-engine](https://crates.io/crates/reliability-engine) | 0.1.0 | 0 | Reliability-ordered soft-decision decoding engines: Chase, GMD, and Ordered Sta… |
+| 2026-12-21 04:27:16 | [anyway-ptp-servo](https://crates.io/crates/anyway-ptp-servo) | 0.1.0-beta.6 | 0 | PTP clock servos (a PI like linuxptp's and a Kalman filter) behind one trait, w… |
+| 2026-12-21 04:28:33 | [ssoxy-webtools](https://crates.io/crates/ssoxy-webtools) | 0.17.0 | 0 | ssoxy web tools for agents: web search, pages as Markdown, product and cashback… |
+| 2026-12-21 04:34:24 | [reforge-dh-qmake](https://crates.io/crates/reforge-dh-qmake) | 0.1.0 | 0 | Preview Debian debhelper qmake and qmake6 detection scores, cross-build flags a… |
+| 2026-12-21 04:34:58 | [axonmux](https://crates.io/crates/axonmux) | 0.0.0 | 0 | AxonMux is an MCP gateway under development. This placeholder contains no imple… |
+| 2026-12-21 04:37:12 | [abx-core](https://crates.io/crates/abx-core) | 0.2.0-alpha.3 | 0 | Core library for abx: storageState generation, cookie mapping, session registry… |
+| 2026-12-21 04:37:14 | [abx](https://crates.io/crates/abx) | 0.2.0-alpha.3 | 0 | abx — sync Chrome logins to remote agent browsers (agentcookie + agent-browser… |
+| 2026-12-21 04:38:29 | [ssoxy-tui](https://crates.io/crates/ssoxy-tui) | 0.17.0 | 0 | The terminal dashboard `ssoxy` opens with no command: what is in use, the sites… |
+| 2026-12-21 04:41:47 | [mydownloader](https://crates.io/crates/mydownloader) | 0.1.0 | 0 | HTTP downloader with crawl depth and resume after interruption |
+| 2026-12-21 04:45:37 | [lattica-engine](https://crates.io/crates/lattica-engine) | 0.1.0 | 0 | Closest-vector, sphere, and maximum-likelihood lattice decoding. |
+| 2026-12-21 04:46:06 | [reforge-dh-perl-build](https://crates.io/crates/reforge-dh-perl-build) | 0.1.0 | 0 | Preview Debian debhelper Module::Build commands, cross Perl settings and stagin… |
+| 2026-12-21 04:48:35 | [ssoxy](https://crates.io/crates/ssoxy) | 0.17.0 | 0 | Run CLIs and MCP servers with the session you are already signed in to in your… |
+| 2026-12-21 04:49:29 | [lampas-control](https://crates.io/crates/lampas-control) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 04:49:34 | [lampas-core](https://crates.io/crates/lampas-core) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 04:49:40 | [lampas-environment](https://crates.io/crates/lampas-environment) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 04:49:53 | [lampas-format](https://crates.io/crates/lampas-format) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 04:50:07 | [lampas-image](https://crates.io/crates/lampas-image) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 04:52:04 | [lampas-model](https://crates.io/crates/lampas-model) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 04:54:59 | [cutout-qa](https://crates.io/crates/cutout-qa) | 0.1.0 | 0 | Lightweight Rust CLI and library to audit Amazon pure-white (#FFFFFF) product c… |
+| 2026-12-21 04:58:28 | [reforge-dh-makemaker](https://crates.io/crates/reforge-dh-makemaker) | 0.1.0 | 0 | Preview Debian debhelper Makefile.PL commands, cross settings and MakeMaker ins… |
+| 2026-12-21 05:02:02 | [lampas-multisample](https://crates.io/crates/lampas-multisample) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 05:10:26 | [reforge-dh-jobserver](https://crates.io/crates/reforge-dh-jobserver) | 0.1.0 | 0 | Preview Debian debhelper jobserver checks and MAKEFLAGS cleanup for nested make… |
+| 2026-12-21 05:12:03 | [lampas-provision](https://crates.io/crates/lampas-provision) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 05:15:28 | [kaalang-model](https://crates.io/crates/kaalang-model) | 0.4.0 | 0 | Plain data the kaalang compiler hands its renderers |
+| 2026-12-21 05:15:30 | [kaalang-arrange](https://crates.io/crates/kaalang-arrange) | 0.4.0 | 0 | Arrangement search and checks for kaalang diagrams |
+| 2026-12-21 05:15:34 | [kaalang-workspace](https://crates.io/crates/kaalang-workspace) | 0.4.0 | 0 | Cargo targets, module trees, and Rust path resolution for kaalang |
+| 2026-12-21 05:15:39 | [vug](https://crates.io/crates/vug) | 0.3.0 | 0 | Declarative user environments from signed Nix closures |
+| 2026-12-21 05:15:57 | [gh-lookout](https://crates.io/crates/gh-lookout) | 0.2.2 | 0 | Wait for GitHub Actions from the command line |
+| 2026-12-21 05:18:01 | [kairotopos-provider-gnss](https://crates.io/crates/kairotopos-provider-gnss) | 0.1.1 | 0 | GNSS presence provider for Kairotopos: geofencing and anti-spoofing (mock-locat… |
+| 2026-12-21 05:18:11 | [kairotopos-provider-ble](https://crates.io/crates/kairotopos-provider-ble) | 0.1.1 | 0 | BLE beacon proximity and GATT challenge-response provider |
+| 2026-12-21 05:18:21 | [kairotopos-provider-wifi](https://crates.io/crates/kairotopos-provider-wifi) | 0.1.1 | 0 | Wi-Fi BSSID matching and RTT distance provider |
+| 2026-12-21 05:18:31 | [kairotopos-provider-baro](https://crates.io/crates/kairotopos-provider-baro) | 0.1.1 | 0 | Barometric altitude and floor provider |
+| 2026-12-21 05:18:33 | [librime-sys-xbuild](https://crates.io/crates/librime-sys-xbuild) | 0.5.0-xbuild.1 | 0 | Rust FFI bindings for librime with automatic native library provisioning |
+| 2026-12-21 05:18:39 | [kairotopos-provider-ip-net](https://crates.io/crates/kairotopos-provider-ip-net) | 0.1.1 | 0 | IP/network egress heuristic provider (ASN, RTT, VPN/proxy) |
+| 2026-12-21 05:18:49 | [kairotopos-provider-cellular](https://crates.io/crates/kairotopos-provider-cellular) | 0.1.1 | 0 | Cellular tower identity and timing-advance provider |
+| 2026-12-21 05:19:20 | [remanim-core](https://crates.io/crates/remanim-core) | 1.0.0 | 0 | Core types and vector geometry for ReManim |
+| 2026-12-21 05:19:24 | [mithril](https://crates.io/crates/mithril) | 0.0.1 | 0 | Experimental Mithril threshold signatures for ML-DSA |
+| 2026-12-21 05:19:28 | [remanim-math](https://crates.io/crates/remanim-math) | 1.0.0 | 0 | LaTeX-subset, MathML, and text layout for ReManim |
+| 2026-12-21 05:19:32 | [remanim-render](https://crates.io/crates/remanim-render) | 1.0.0 | 0 | Raster and video rendering backends for ReManim |
 
 ## Data source
 

@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T04:21:45.992526Z,browser-picker,0.1.0,0,0,https://github.com/philpennock/browser-picker-rs,"Send each clicked link to the right browser profile by rule, or ask with a small, fast picker window (Linux)"
+2026-12-21T04:21:58.66429Z,reforge-dh-autoconf,0.1.0,0,0,,"Preview Debian debhelper Autoconf directory flags, cross-build arguments and Autotest make target selection."
+2026-12-21T04:23:15.877745Z,reliability-engine,0.1.0,0,0,https://github.com/nanithefkuc/reliability-engine,"Reliability-ordered soft-decision decoding engines: Chase, GMD, and Ordered Statistics Decoding (OSD)"
+2026-12-21T04:27:16.76536Z,anyway-ptp-servo,0.1.0-beta.6,0,0,https://github.com/Anyway-Audio/anyway-stream,"PTP clock servos (a PI like linuxptp's and a Kalman filter) behind one trait, with a simulator and a replay harness for linuxptp logs. No I/O."
+2026-12-21T04:28:33.291697Z,ssoxy-webtools,0.17.0,0,0,https://github.com/felipecrs/ssoxy,"ssoxy web tools for agents: web search, pages as Markdown, product and cashback search, all loaded by your own browser"
+2026-12-21T04:34:24.632671Z,reforge-dh-qmake,0.1.0,0,0,,"Preview Debian debhelper qmake and qmake6 detection scores, cross-build flags and install arguments."
+2026-12-21T04:34:58.796817Z,axonmux,0.0.0,0,0,,AxonMux is an MCP gateway under development. This placeholder contains no implementation.
+2026-12-21T04:37:12.371217Z,abx-core,0.2.0-alpha.3,0,0,https://github.com/yinhangfeng/abx,"Core library for abx: storageState generation, cookie mapping, session registry, config"
+2026-12-21T04:37:14.09252Z,abx,0.2.0-alpha.3,0,0,https://github.com/yinhangfeng/abx,abx — sync Chrome logins to remote agent browsers (agentcookie + agent-browser kit)
+2026-12-21T04:38:29.179215Z,ssoxy-tui,0.17.0,0,0,https://github.com/felipecrs/ssoxy,"The terminal dashboard `ssoxy` opens with no command: what is in use, the sites and the allow list, the log and the health checks"
+2026-12-21T04:41:47.266732Z,mydownloader,0.1.0,0,0,https://github.com/lucadani7/MyDownloader,HTTP downloader with crawl depth and resume after interruption
+2026-12-21T04:45:37.205647Z,lattica-engine,0.1.0,0,0,https://github.com/nanithefkuc/lattica-engine,"Closest-vector, sphere, and maximum-likelihood lattice decoding."
+2026-12-21T04:46:06.814938Z,reforge-dh-perl-build,0.1.0,0,0,,"Preview Debian debhelper Module::Build commands, cross Perl settings and staging decisions for Build.PL projects."
+2026-12-21T04:48:35.258086Z,ssoxy,0.17.0,0,0,https://github.com/felipecrs/ssoxy,"Run CLIs and MCP servers with the session you are already signed in to in your browser, through a loopback proxy"
+2026-12-21T04:49:29.081427Z,lampas-control,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T04:49:34.463398Z,lampas-core,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T04:49:40.963315Z,lampas-environment,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T04:49:53.002469Z,lampas-format,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T04:50:07.771346Z,lampas-image,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T04:52:04.846895Z,lampas-model,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T04:54:59.105399Z,cutout-qa,0.1.0,0,0,https://github.com/yixiao-lab/cutout-qa,"Lightweight Rust CLI and library to audit Amazon pure-white (#FFFFFF) product cutouts, transparent PNG alpha channels, and passport/ID photo backgrounds."
+2026-12-21T04:58:28.154059Z,reforge-dh-makemaker,0.1.0,0,0,,"Preview Debian debhelper Makefile.PL commands, cross settings and MakeMaker installation prefix decisions."
+2026-12-21T05:02:02.993871Z,lampas-multisample,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T05:10:26.618737Z,reforge-dh-jobserver,0.1.0,0,0,,Preview Debian debhelper jobserver checks and MAKEFLAGS cleanup for nested make invocations.
+2026-12-21T05:12:03.665729Z,lampas-provision,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T05:15:28.405184Z,kaalang-model,0.4.0,0,0,https://github.com/kalaninja/kaalang,Plain data the kaalang compiler hands its renderers
+2026-12-21T05:15:30.173888Z,kaalang-arrange,0.4.0,0,0,https://github.com/kalaninja/kaalang,Arrangement search and checks for kaalang diagrams
+2026-12-21T05:15:34.850943Z,kaalang-workspace,0.4.0,0,0,https://github.com/kalaninja/kaalang,"Cargo targets, module trees, and Rust path resolution for kaalang"
+2026-12-21T05:15:39.083841Z,vug,0.3.0,0,0,https://github.com/conao3/rust-vug,Declarative user environments from signed Nix closures
+2026-12-21T05:15:57.537341Z,gh-lookout,0.2.2,0,0,https://github.com/conao3/gh-lookout,Wait for GitHub Actions from the command line
+2026-12-21T05:18:01.204618Z,kairotopos-provider-gnss,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"GNSS presence provider for Kairotopos: geofencing and anti-spoofing (mock-location, velocity anomaly)."
+2026-12-21T05:18:11.084956Z,kairotopos-provider-ble,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,BLE beacon proximity and GATT challenge-response provider
+2026-12-21T05:18:21.234679Z,kairotopos-provider-wifi,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Wi-Fi BSSID matching and RTT distance provider
+2026-12-21T05:18:31.098308Z,kairotopos-provider-baro,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Barometric altitude and floor provider
+2026-12-21T05:18:33.971696Z,librime-sys-xbuild,0.5.0-xbuild.1,0,0,https://github.com/kaitoulapin/librime-sys,Rust FFI bindings for librime with automatic native library provisioning
+2026-12-21T05:18:39.962332Z,kairotopos-provider-ip-net,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"IP/network egress heuristic provider (ASN, RTT, VPN/proxy)"
+2026-12-21T05:18:49.862434Z,kairotopos-provider-cellular,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Cellular tower identity and timing-advance provider
+2026-12-21T05:19:20.056626Z,remanim-core,1.0.0,0,0,https://github.com/Hanzet22/ReManim,Core types and vector geometry for ReManim
+2026-12-21T05:19:24.864737Z,mithril,0.0.1,0,0,https://github.com/RustCrypto/signatures,Experimental Mithril threshold signatures for ML-DSA
+2026-12-21T05:19:28.247968Z,remanim-math,1.0.0,0,0,https://github.com/Hanzet22/ReManim,"LaTeX-subset, MathML, and text layout for ReManim"
+2026-12-21T05:19:32.201782Z,remanim-render,1.0.0,0,0,https://github.com/Hanzet22/ReManim,Raster and video rendering backends for ReManim
