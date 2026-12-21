@@ -1,0 +1,37 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T19:19:19.527732Z,memento_hash,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Minimal-disruption MementoHash consistent hashing and node ring with icode binary encoding
+2026-12-21T19:19:32.279231Z,loinc-random,0.3.2,0,0,https://github.com/loinc-rust/loinc-rust,"Seeded, deterministic, fictional LOINC®-shaped data: codes, Loinc.csv tables, and accessory files for tests, demos, and benchmarks."
+2026-12-21T19:20:07.614947Z,loinc-cli,0.3.2,0,0,https://github.com/loinc-rust/loinc-rust,"The loinc command line: validate codes, compute check digits, search and filter Loinc.csv, and generate fictional releases."
+2026-12-21T19:25:23.287026Z,openvr-driver-sys,0.1.0,0,0,https://github.com/chipnertkj/openvr-freeze-controllers-disconnect,Raw Rust bindings to Valve's OpenVR driver SDK
+2026-12-21T19:26:10.991462Z,dvim,0.1.0,0,0,https://github.com/aditya-nv-06/dvim,A terminal text editor blending Vim and Emacs workflows
+2026-12-21T19:28:37.145525Z,hlc_clock,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Monotonic hybrid logical clock (HLC) with physical drift bounding
+2026-12-21T19:28:46.442423Z,tucodb,0.1.0,0,0,https://github.com/MillenniumDB/TucoDB,"Embedded property graph database engine with MQL, full-text/BM25, and vector/tensor search"
+2026-12-21T19:29:45.668934Z,lz4_frame,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Adaptive LZ4 compression frame codec with CRC32 integrity
+2026-12-21T19:30:21.017241Z,cel2sql,0.1.0,0,0,https://github.com/SPANDigital/cel2sql-rs,"Convert CEL (Common Expression Language) expressions to SQL WHERE clauses for PostgreSQL, MySQL, SQLite, DuckDB, BigQuery, Spark and OpenSearch"
+2026-12-21T19:30:23.249131Z,cron_tick,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Lightweight Gregorian 5-field and 6-field cron expression parser and next-fire calculator
+2026-12-21T19:31:13.450346Z,ceexp-bigint,0.1.0,0,0,https://github.com/Nicolas11Leon/copeland-erdos-expansions,"Arbitrary-precision integers on an engine of their own, with assembly limb kernels chosen at run time and no dependency"
+2026-12-21T19:32:12.861144Z,dra-svg,1.0.0,0,0,https://github.com/DutchRetroAddict/DRA-SVG,"Renders SVG files to pixels or PNG: shapes, text with real fonts, filters, masks and embedded PNG, JPEG, GIF and WebP pictures. Pure Rust, no dependencies; also runs in the browser."
+2026-12-21T19:34:05.273325Z,ucum-random,0.2.0,0,0,https://github.com/ucum-rust/ucum-rust,"Random, valid fake data for UCUM (Unified Code for Units of Measure): unit atoms, prefixed units, expressions, quantities, commensurable pairs, conversions, and invalid expressions. Seedable and repr…"
+2026-12-21T19:34:07.728367Z,ucum-cli,0.2.0,0,0,https://github.com/ucum-rust/ucum-rust,"The ucum command-line tool for UCUM (Unified Code for Units of Measure): validate, convert, canonicalize, compare, describe, and search unit expressions, print the unit table, and generate random fak…"
+2026-12-21T19:35:51.38345Z,s3fifo,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Byte-bounded S3-FIFO memory cache resistant to scan pollution
+2026-12-21T19:36:59.949606Z,quepaxa_io,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Sans-IO QuePaxa witness-group single-round consensus engine
+2026-12-21T19:39:26.696677Z,stack1245-envault,1.0.0,0,0,https://github.com/stack1245/envault,A CLI for locally encrypted .env secrets backed by the OS keychain.
+2026-12-21T19:39:32.353012Z,reforge-lintian-systemctl,0.1.0,0,0,,Find line numbers where Debian Lintian flags direct systemctl calls in ASCII maintainer scripts.
+2026-12-21T19:42:22.059741Z,pqm,0.3.1,0,0,https://github.com/cleitonaugusto/pqm,"Post-quantum package signing with a hash-based trust root: ML-DSA-87 signatures, an SLH-DSA-signed key log for rotation and revocation, ML-KEM-1024"
+2026-12-21T19:45:32.500278Z,minicas-stats,0.4.0,0,0,https://github.com/twitchyliquid64/minicas,"Minicas-stats, statistics for each node of a minicas expression over a batch of samples."
+2026-12-21T19:49:03.589293Z,runtimeconditions-mcp,0.1.0,0,0,https://github.com/runtimeconditions/extensions,Use this extension to declare that a workload discovers and calls tools from an MCP server.
+2026-12-21T19:49:49.580831Z,reforge-lintian-trailing-whitespace,0.1.0,0,0,,"Report trailing whitespace, extra blank lines and missing final newlines in Debian packaging files using Lintian rules."
+2026-12-21T19:54:59.820214Z,lesbyte,26.12.9,0,0,https://codeberg.org/cerealdevv/lesbyte,a gay terminal text renderer inspired by figlet
+2026-12-21T19:59:54.037425Z,reforge-lintian-manual-pages,0.1.0,0,0,,Find Debian maintainer manual pages to consider forwarding upstream using Lintian rules on a source file inventory.
+2026-12-21T20:00:10.94867Z,snomed-random,0.63.0,0,0,https://github.com/snomed-rust/snomed-rust,"SNOMED® random synthetic release generation: seeded, deterministic, fictional RF2 snapshots (concepts, descriptions, OWL axioms, inferred relationships from necessary normal form, language and simple…"
+2026-12-21T20:00:52.726693Z,prusalink,0.1.0,0,0,https://github.com/jchultarsky/prusalink-rs,Async Rust client for Prusa 3D printers via the PrusaLink local HTTP API
+2026-12-21T20:03:07.771525Z,toapi-core,0.1.0,0,0,https://github.com/toapi-js/toapi,"Wire constants, route naming and the cache interface shared by the Toapi crates"
+2026-12-21T20:03:28.041191Z,toapi-cache,0.1.0,0,0,https://github.com/toapi-js/toapi,Server-side response caches for Toapi
+2026-12-21T20:09:12.328529Z,reforge-lintian-adduser,0.1.0,0,0,,Find Debian maintainer script lines where Lintian warns about adduser home paths under /var/run.
+2026-12-21T20:09:18.320664Z,framex,0.1.0,0,0,,Linear static analysis of planar and spatial frames and trusses
+2026-12-21T20:09:51.365847Z,circuitx,0.1.0,0,0,,Linear DC and AC circuit analysis
+2026-12-21T20:09:54.809795Z,linkagex,0.1.0,0,0,,Planar and spatial mechanism position analysis
+2026-12-21T20:09:59.833449Z,fluidx,0.1.0,0,0,,Steady incompressible flow in nonlinear pipe networks
+2026-12-21T20:14:02.705138Z,engx,0.1.0,0,0,,Companion Rust libraries for engineering analysis
+2026-12-21T20:15:19.154363Z,prenatal-tools-table,0.2.0,0,0,https://github.com/VarenyaJ/prenatal-tools,Read clinical table exports into source documents with an import report
+2026-12-21T20:15:34.097886Z,kyora,0.4.1,0,0,https://github.com/kyora-sh/kyora,Async Rust client for the kyora API

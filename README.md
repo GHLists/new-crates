@@ -8,52 +8,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 19:18 UTC
+## Latest list — 2026-12-21 20:18 UTC
 
-New crates published between 2026-12-21 18:21 UTC and 2026-12-21 19:18 UTC.
+New crates published between 2026-12-21 19:18 UTC and 2026-12-21 20:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T19-18-58-786146Z.csv)
+[Full CSV](data/new-crates-2026-12-21T20-18-57-804677Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 18:22:24 | [rda-nats](https://crates.io/crates/rda-nats) | 0.1.0 | 0 | NATS JetStream event broker for RDA (unstable): gateway processes publish, work… |
-| 2026-12-21 18:22:35 | [rda-postgres](https://crates.io/crates/rda-postgres) | 0.1.0 | 0 | Postgres backends for the RDA store traits. |
-| 2026-12-21 18:22:51 | [rda-redis](https://crates.io/crates/rda-redis) | 0.1.0 | 0 | Redis backends for RDA: store traits, shared rate-limit counters and an event b… |
-| 2026-12-21 18:23:19 | [say-hello-sinau](https://crates.io/crates/say-hello-sinau) | 0.1.0 | 0 | This is say-hello library |
-| 2026-12-21 18:23:36 | [rda-voice](https://crates.io/crates/rda-voice) | 0.1.0 | 0 | Discord voice for RDA: voice gateway, UDP transport, encryption, DAVE and audio… |
-| 2026-12-21 18:24:16 | [rda](https://crates.io/crates/rda) | 0.1.0 | 0 | An easy, reliable Discord library for Rust: commands, components, events and a… |
-| 2026-12-21 18:25:29 | [pitu](https://crates.io/crates/pitu) | 0.0.1 | 0 | Pitu by Sokmo: a Rust web server and reverse proxy for Sokmo sites (early resea… |
-| 2026-12-21 18:26:18 | [sofi-fs](https://crates.io/crates/sofi-fs) | 0.1.0 | 1 | Checked file reads, output snapshots, staging and Cargo watches for Sofi |
-| 2026-12-21 18:26:22 | [sofi-codegen](https://crates.io/crates/sofi-codegen) | 0.1.0 | 1 | Pure Rust source generation for Sofi custom elements, browser modules and embed… |
-| 2026-12-21 18:31:53 | [pattrick-cli](https://crates.io/crates/pattrick-cli) | 0.8.0 | 0 | Pattrick is a command line tool for managing Personal Access Tokens (PAT) in Az… |
-| 2026-12-21 18:32:51 | [rightsizer-managed](https://crates.io/crates/rightsizer-managed) | 0.2.0 | 0 | Managed ML and launcher platform adapters for rightsizer: Vertex AI, Azure ML,… |
-| 2026-12-21 18:33:05 | [omnia-wasi-mounts](https://crates.io/crates/omnia-wasi-mounts) | 0.40.0 | 0 | Invocation-local directory lending for Omnia guests |
-| 2026-12-21 18:34:30 | [lynx-build-support](https://crates.io/crates/lynx-build-support) | 0.2.1 | 0 | Shared native artifact resolution helpers for lynx-rust build scripts |
-| 2026-12-21 18:35:19 | [open-rex-client-ui](https://crates.io/crates/open-rex-client-ui) | 0.1.0 | 0 | Terminal presentation components for Open Rex Client |
-| 2026-12-21 18:35:23 | [open-rex-client](https://crates.io/crates/open-rex-client) | 0.1.0 | 0 | Open Rex Client: a Linux terminal interface to the Rex multiplexer |
-| 2026-12-21 18:40:25 | [lynx-stylist-cssc](https://crates.io/crates/lynx-stylist-cssc) | 0.2.1 | 0 | Experimental Stylist CSS to Lynx ruleList converter |
-| 2026-12-21 18:40:27 | [lynx-dom](https://crates.io/crates/lynx-dom) | 0.2.1 | 0 | Framework-agnostic DOM bridge and node bookkeeping for Lynx renderer backends |
-| 2026-12-21 18:41:34 | [klava-wire](https://crates.io/crates/klava-wire) | 0.1.1 | 0 | Shared wire helpers for klava proxies: CommandCode session IDs and search backe… |
-| 2026-12-21 18:45:14 | [jsonseo-api](https://crates.io/crates/jsonseo-api) | 0.1.0 | 0 | JSON SEO API client: Yandex, Google and Bing SERP, images, video, suggest, Word… |
-| 2026-12-21 18:45:24 | [link-lattice-core](https://crates.io/crates/link-lattice-core) | 0.3.0 | 0 | Fundamental link-layer address types. |
-| 2026-12-21 18:48:30 | [cubek-compose](https://crates.io/crates/cubek-compose) | 0.4.0-pre.4 | 0 | CubeK: Problem Composition and Kernel Selection |
-| 2026-12-21 18:51:59 | [laravel-mailbox-sync](https://crates.io/crates/laravel-mailbox-sync) | 0.1.0 | 0 | Fetches mail from IMAP mailboxes in Laravel Rust, and hands it to laravel-mailb… |
-| 2026-12-21 18:56:59 | [vtsift](https://crates.io/crates/vtsift) | 0.1.0 | 0 | Every byte a terminal program prints, classified as vte 0.15 reads it: text, a… |
-| 2026-12-21 18:57:59 | [servo-agent-plugin-jobs](https://crates.io/crates/servo-agent-plugin-jobs) | 0.10.0 | 0 | Servo agent harness background job built-in plugin |
-| 2026-12-21 19:05:45 | [sendril-agent](https://crates.io/crates/sendril-agent) | 0.1.0 | 0 | Agent harness: typed tool registry, turn loop for native and text-protocol tool… |
-| 2026-12-21 19:06:26 | [sendril-llm](https://crates.io/crates/sendril-llm) | 0.1.0 | 0 | Provider-neutral LLM requests, the HTTP transport with streaming, and thinking-… |
-| 2026-12-21 19:06:53 | [sendril-mcp](https://crates.io/crates/sendril-mcp) | 0.1.0 | 0 | MCP client (stdio and streamable HTTP) that offers a server's tools to the agen… |
-| 2026-12-21 19:06:59 | [sendril](https://crates.io/crates/sendril) | 0.0.1 | 0 | Command-line coding agent built on the sendril-agent harness (placeholder relea… |
-| 2026-12-21 19:08:02 | [commkit-tp-modbus-rtu](https://crates.io/crates/commkit-tp-modbus-rtu) | 0.3.0 | 0 | Modbus RTU framing and polled UART transport for commkit |
-| 2026-12-21 19:08:16 | [commkit-modbus](https://crates.io/crates/commkit-modbus) | 0.3.0 | 0 | Modbus application protocol and register client for commkit |
-| 2026-12-21 19:12:55 | [aion-engine-sys](https://crates.io/crates/aion-engine-sys) | 0.0.6 | 0 | Raw FFI bindings to aion, a tensor and inference engine, built from its Zig sou… |
-| 2026-12-21 19:13:01 | [aion-engine](https://crates.io/crates/aion-engine) | 0.0.6 | 0 | Run aion models, a tensor and inference engine, on CPUs and GPUs |
-| 2026-12-21 19:14:24 | [rda-test](https://crates.io/crates/rda-test) | 0.1.0 | 0 | Testing toolkit for RDA bots: a test bot, a mock Discord and a fake gateway. |
-| 2026-12-21 19:14:28 | [skyforge](https://crates.io/crates/skyforge) | 0.0.1 | 0 | A shared compilation engine for Rust that coordinates concurrent Cargo builds a… |
-| 2026-12-21 19:14:50 | [rda-cli](https://crates.io/crates/rda-cli) | 0.1.0 | 0 | Command-line tool for RDA bots: project templates, command sync and checks. |
-| 2026-12-21 19:15:46 | [rda-proxy](https://crates.io/crates/rda-proxy) | 0.1.0 | 0 | REST and gateway proxy for running RDA bots across multiple processes. |
-| 2026-12-21 19:17:55 | [hl7-random](https://crates.io/crates/hl7-random) | 0.1.0 | 0 | HL7® v2 random messages: synthetic, seeded, deterministic Health Level Seven (H… |
-| 2026-12-21 19:17:58 | [hl7-cli](https://crates.io/crates/hl7-cli) | 0.1.0 | 0 | HL7® command line: the `hl7` command, which reads, queries, checks, modifies, c… |
+| 2026-12-21 19:19:19 | [memento_hash](https://crates.io/crates/memento_hash) | 0.1.0 | 0 | Minimal-disruption MementoHash consistent hashing and node ring with icode bina… |
+| 2026-12-21 19:19:32 | [loinc-random](https://crates.io/crates/loinc-random) | 0.3.2 | 0 | Seeded, deterministic, fictional LOINC®-shaped data: codes, Loinc.csv tables, a… |
+| 2026-12-21 19:20:07 | [loinc-cli](https://crates.io/crates/loinc-cli) | 0.3.2 | 0 | The loinc command line: validate codes, compute check digits, search and filter… |
+| 2026-12-21 19:25:23 | [openvr-driver-sys](https://crates.io/crates/openvr-driver-sys) | 0.1.0 | 0 | Raw Rust bindings to Valve's OpenVR driver SDK |
+| 2026-12-21 19:26:10 | [dvim](https://crates.io/crates/dvim) | 0.1.0 | 0 | A terminal text editor blending Vim and Emacs workflows |
+| 2026-12-21 19:28:37 | [hlc_clock](https://crates.io/crates/hlc_clock) | 0.1.0 | 0 | Monotonic hybrid logical clock (HLC) with physical drift bounding |
+| 2026-12-21 19:28:46 | [tucodb](https://crates.io/crates/tucodb) | 0.1.0 | 0 | Embedded property graph database engine with MQL, full-text/BM25, and vector/te… |
+| 2026-12-21 19:29:45 | [lz4_frame](https://crates.io/crates/lz4_frame) | 0.1.0 | 0 | Adaptive LZ4 compression frame codec with CRC32 integrity |
+| 2026-12-21 19:30:21 | [cel2sql](https://crates.io/crates/cel2sql) | 0.1.0 | 0 | Convert CEL (Common Expression Language) expressions to SQL WHERE clauses for P… |
+| 2026-12-21 19:30:23 | [cron_tick](https://crates.io/crates/cron_tick) | 0.1.0 | 0 | Lightweight Gregorian 5-field and 6-field cron expression parser and next-fire… |
+| 2026-12-21 19:31:13 | [ceexp-bigint](https://crates.io/crates/ceexp-bigint) | 0.1.0 | 0 | Arbitrary-precision integers on an engine of their own, with assembly limb kern… |
+| 2026-12-21 19:32:12 | [dra-svg](https://crates.io/crates/dra-svg) | 1.0.0 | 0 | Renders SVG files to pixels or PNG: shapes, text with real fonts, filters, mask… |
+| 2026-12-21 19:34:05 | [ucum-random](https://crates.io/crates/ucum-random) | 0.2.0 | 0 | Random, valid fake data for UCUM (Unified Code for Units of Measure): unit atom… |
+| 2026-12-21 19:34:07 | [ucum-cli](https://crates.io/crates/ucum-cli) | 0.2.0 | 0 | The ucum command-line tool for UCUM (Unified Code for Units of Measure): valida… |
+| 2026-12-21 19:35:51 | [s3fifo](https://crates.io/crates/s3fifo) | 0.1.0 | 0 | Byte-bounded S3-FIFO memory cache resistant to scan pollution |
+| 2026-12-21 19:36:59 | [quepaxa_io](https://crates.io/crates/quepaxa_io) | 0.1.0 | 0 | Sans-IO QuePaxa witness-group single-round consensus engine |
+| 2026-12-21 19:39:26 | [stack1245-envault](https://crates.io/crates/stack1245-envault) | 1.0.0 | 0 | A CLI for locally encrypted .env secrets backed by the OS keychain. |
+| 2026-12-21 19:39:32 | [reforge-lintian-systemctl](https://crates.io/crates/reforge-lintian-systemctl) | 0.1.0 | 0 | Find line numbers where Debian Lintian flags direct systemctl calls in ASCII ma… |
+| 2026-12-21 19:42:22 | [pqm](https://crates.io/crates/pqm) | 0.3.1 | 0 | Post-quantum package signing with a hash-based trust root: ML-DSA-87 signatures… |
+| 2026-12-21 19:45:32 | [minicas-stats](https://crates.io/crates/minicas-stats) | 0.4.0 | 0 | Minicas-stats, statistics for each node of a minicas expression over a batch of… |
+| 2026-12-21 19:49:03 | [runtimeconditions-mcp](https://crates.io/crates/runtimeconditions-mcp) | 0.1.0 | 0 | Use this extension to declare that a workload discovers and calls tools from an… |
+| 2026-12-21 19:49:49 | [reforge-lintian-trailing-whitespace](https://crates.io/crates/reforge-lintian-trailing-whitespace) | 0.1.0 | 0 | Report trailing whitespace, extra blank lines and missing final newlines in Deb… |
+| 2026-12-21 19:54:59 | [lesbyte](https://crates.io/crates/lesbyte) | 26.12.9 | 0 | a gay terminal text renderer inspired by figlet |
+| 2026-12-21 19:59:54 | [reforge-lintian-manual-pages](https://crates.io/crates/reforge-lintian-manual-pages) | 0.1.0 | 0 | Find Debian maintainer manual pages to consider forwarding upstream using Linti… |
+| 2026-12-21 20:00:10 | [snomed-random](https://crates.io/crates/snomed-random) | 0.63.0 | 0 | SNOMED® random synthetic release generation: seeded, deterministic, fictional R… |
+| 2026-12-21 20:00:52 | [prusalink](https://crates.io/crates/prusalink) | 0.1.0 | 0 | Async Rust client for Prusa 3D printers via the PrusaLink local HTTP API |
+| 2026-12-21 20:03:07 | [toapi-core](https://crates.io/crates/toapi-core) | 0.1.0 | 0 | Wire constants, route naming and the cache interface shared by the Toapi crates |
+| 2026-12-21 20:03:28 | [toapi-cache](https://crates.io/crates/toapi-cache) | 0.1.0 | 0 | Server-side response caches for Toapi |
+| 2026-12-21 20:09:12 | [reforge-lintian-adduser](https://crates.io/crates/reforge-lintian-adduser) | 0.1.0 | 0 | Find Debian maintainer script lines where Lintian warns about adduser home path… |
+| 2026-12-21 20:09:18 | [framex](https://crates.io/crates/framex) | 0.1.0 | 0 | Linear static analysis of planar and spatial frames and trusses |
+| 2026-12-21 20:09:51 | [circuitx](https://crates.io/crates/circuitx) | 0.1.0 | 0 | Linear DC and AC circuit analysis |
+| 2026-12-21 20:09:54 | [linkagex](https://crates.io/crates/linkagex) | 0.1.0 | 0 | Planar and spatial mechanism position analysis |
+| 2026-12-21 20:09:59 | [fluidx](https://crates.io/crates/fluidx) | 0.1.0 | 0 | Steady incompressible flow in nonlinear pipe networks |
+| 2026-12-21 20:14:02 | [engx](https://crates.io/crates/engx) | 0.1.0 | 0 | Companion Rust libraries for engineering analysis |
+| 2026-12-21 20:15:19 | [prenatal-tools-table](https://crates.io/crates/prenatal-tools-table) | 0.2.0 | 0 | Read clinical table exports into source documents with an import report |
+| 2026-12-21 20:15:34 | [kyora](https://crates.io/crates/kyora) | 0.4.1 | 0 | Async Rust client for the kyora API |
 
 ## Data source
 
