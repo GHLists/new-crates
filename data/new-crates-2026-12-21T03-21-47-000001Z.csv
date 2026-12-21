@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T02:20:21.838752Z,funcfield,0.1.1,0,0,https://github.com/nanithefkuc/funcfield,"Algebraic function fields over finite fields: simple extensions, recursive towers, places, divisors, Riemann-Roch spaces, differentials, and curve constructors"
+2026-12-21T02:21:12.740708Z,sonarr-core,0.1.0,0,0,https://github.com/seferino-fernandez/sonarr-rs,Async Rust client library for the Sonarr API
+2026-12-21T02:21:18.882824Z,trixdb-ir,0.1.3,0,0,https://github.com/Levyks/trixdb,"Parser-free plans, bound expressions, their evaluator and operator specs shared across TrixDB"
+2026-12-21T02:21:20.970861Z,sonarr-catalog,0.1.0,0,0,https://github.com/seferino-fernandez/sonarr-rs,Internal operation catalogue shared by sonarr-cli and sonarr-mcp
+2026-12-21T02:21:37.426372Z,reforge-dh-bash-completion,0.1.0,0,0,,Predict whether Debian dh_bash-completion treats a package file as a completion script or a list of files.
+2026-12-21T02:21:38.902035Z,sonarr-cli,0.1.0,0,0,https://github.com/seferino-fernandez/sonarr-rs,Terminal CLI for the Sonarr API
+2026-12-21T02:21:58.776509Z,sonarr-mcp,0.1.0,0,0,https://github.com/seferino-fernandez/sonarr-rs,Model Context Protocol server exposing the Sonarr API to LLM clients
+2026-12-21T02:25:07.576086Z,trixdb-storage,0.1.3,0,0,https://github.com/Levyks/trixdb,"MVCC transactions, ordered key-value storage, redb backends, and recovery primitives for TrixDB"
+2026-12-21T02:25:17.534374Z,trixdb-catalog,0.1.3,0,0,https://github.com/Levyks/trixdb,"Versioned immutable catalog, persisted metadata, principals, statistics, and copy-based upgrades for TrixDB"
+2026-12-21T02:25:30.542278Z,trixdb-rowstore,0.1.3,0,0,https://github.com/Levyks/trixdb,"Ordered key encoding, projected row decoding, partition bounds, and transactional row/index mutation primitives for TrixDB"
+2026-12-21T02:25:59.257686Z,jellyflow-mindmap,0.13.0,0,0,https://github.com/Latias94/jellyflow,"Headless, undoable ordered-forest editing and view queries for Jellyflow."
+2026-12-21T02:30:21.340723Z,lynkit-moss,0.1.0,0,0,https://github.com/Saplyn/moss.git,"Reusable fursonal Rust utilities, made by Saplyn for themself but you might also find it useful"
+2026-12-21T02:33:21.150129Z,mikage-protocol,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: wire types, ids and the event log projection"
+2026-12-21T02:33:24.266327Z,mikage-prompts,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: every prompt sent to a model or agent, as minijinja templates"
+2026-12-21T02:33:30.850711Z,mikage-provider,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the driver and session contract every harness adapter meets"
+2026-12-21T02:33:38.501824Z,mikage-provider-acp,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the harness adapter for the Agent Client Protocol"
+2026-12-21T02:33:43.644821Z,mikage-storage,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the redb event log, command receipts and effect outbox"
+2026-12-21T02:34:24.051253Z,reforge-update-locale,0.1.0,0,0,,"Preview when Debian update-locale disables LANGUAGE, including locale precedence, warning text and locale.conf changes."
+2026-12-21T02:34:41.081028Z,blue-lang-codegen,0.0.308,0,0,https://github.com/pleme-io/blue,"The compiled backend (Track A, A4 first slice): the IR's straight-line arithmetic subset lowered to native code through Cranelift, parity-checked against the VM — the backend the IsCompiledFrom theor…"
+2026-12-21T02:34:50.184254Z,mikage-provider-pi,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the harness adapter for the pi RPC mode"
+2026-12-21T02:35:45.631927Z,spanlake,0.1.0,0,0,https://github.com/ashishjsharda/spanlake,"See every AI agent run. One binary. OpenTelemetry traces land in local Parquet, query with DuckDB."
+2026-12-21T02:36:10.119403Z,trixdb-planner,0.1.3,0,0,https://github.com/Levyks/trixdb,"Algebraic rewrites, property inference, cost estimation, and immutable physical program lowering for TrixDB"
+2026-12-21T02:39:43.566882Z,ruapc-rdma-policy,0.2.0-alpha.9,0,0,https://github.com/SF-Zhou/ruapc,"RDMA path selection, NIC coverage and load balancing for RuaPC"
+2026-12-21T02:39:54.718769Z,toshi-dirfd,0.1.0,0,0,https://github.com/toshicloud/dirfd,"Symlink-safe Unix directory-descriptor primitives with Linux openat2(RESOLVE_BENEATH), component-walk O_NOFOLLOW fallback, capped reads, and atomic writes"
+2026-12-21T02:39:58.263131Z,toshi-text-sanitize,0.1.0,0,0,https://github.com/toshicloud/term,Zero-dependency VT500/ECMA-48 escape sequence and invisible-Unicode text sanitizer
+2026-12-21T02:40:02.005592Z,toshi-code-search-outline,0.1.2,0,0,https://github.com/toshicloud/code-search,Zero-dependency structural outline extractors and bounded preview formatting
+2026-12-21T02:40:07.018427Z,toshi-sandbox-policy,0.2.0,0,0,https://github.com/toshicloud/sandbox,"Zero-OS sandbox path validation, glob matching, APFS folding, and environment hygiene"
+2026-12-21T02:40:12.302327Z,toshi-egress-policy,0.2.0,0,0,https://github.com/toshicloud/egress-proxy,"Zero-TLS SSRF IP/CIDR classification, public host/domain validation, and streaming secret redaction"
+2026-12-21T02:43:29.116604Z,toshi-safe-git,0.1.0,0,0,https://github.com/toshicloud/safe-git,"Hardened git subprocess execution, environment hygiene, and symlink-safe .git/config and .gitmodules inspection for untrusted repositories"
+2026-12-21T02:44:14.091252Z,trixdb-executor,0.1.3,0,0,https://github.com/Levyks/trixdb,"Immutable physical program interpreter, per-execution runtime frames, and unified mutation pipeline for TrixDB"
+2026-12-21T02:44:19.696932Z,mikage-orchestration,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the orchestrator of sessions, runs, approvals, tasks and worktrees"
+2026-12-21T02:45:10.438275Z,atala,0.0.5,0,0,https://github.com/NISH1001/atala,"An opinionated, minimal, policy-first agent harness"
+2026-12-21T02:46:07.160834Z,reforge-dpkg-reconfigure,0.1.0,0,0,,"Preview Debian dpkg-reconfigure template loading, maintainer script order, arguments and debconf routing."
+2026-12-21T02:47:46.18037Z,a11-id,0.1.0,0,0,https://github.com/liuyuan77/a11-id,A11 工具链共享的 ID 类型：i64 位编码、base64 wire 格式、时间发号器
+2026-12-21T02:49:29.439973Z,monitoring-laravel-rust,0.1.1,0,0,https://github.com/eklundlabs/monitoring-laravel-rust,Sends what a Laravel Rust application does to Eklund Labs Monitoring
+2026-12-21T02:52:06.702057Z,wasm_zero_build,0.1.0,0,0,https://github.com/Daksh14/wasm_zero,Post-build binding generator for wasm_zero: reads the __wasm_zero metadata section from a compiled .wasm and emits self-contained TypeScript/JS bindings.
+2026-12-21T02:52:07.161889Z,wasm_zero_macro,0.1.0,0,0,https://github.com/Daksh14/wasm_zero,The #[wasm_zero] attribute macro: emits the FFI shim and records signatures in a __wasm_zero wasm custom section. Use it through the wasm_zero crate.
+2026-12-21T02:52:08.377429Z,wasm_zero,0.1.0,0,0,https://github.com/Daksh14/wasm_zero,"Zero-copy Rust <-> JS FFI for WebAssembly over rkyv: annotate fns and structs with #[wasm_zero], get self-contained TS/JS bindings."
+2026-12-21T02:53:19.9619Z,ligerito-wots,0.10.0,0,0,https://github.com/rotkonetworks/ligerito,"128-bit BLAKE3 WOTS+C, chained accounts, and 2-level per-view Merkle consensus votes with 16-way AVX-512 / 8-way AVX2 / 8-way NEON SIMD"
+2026-12-21T02:54:15.354712Z,trixdb-compiler-port,0.1.3,0,0,https://github.com/Levyks/trixdb,"Parser-free compiler port contracts between the TrixDB engine and SQL frontends: owned programs, typed commands, profile policy and trigger compilation"
+2026-12-21T02:54:55.372021Z,mikage-server,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the WebSocket server"
+2026-12-21T02:59:08.270595Z,toshi-code-search-client,0.1.2,0,0,https://github.com/toshicloud/code-search,"Lazy, supervised stdio JSON-RPC client for the toshi-code-search server"
+2026-12-21T03:00:52.190055Z,reforge-dpkg-preconfigure,0.1.0,0,0,,"Preview Debian dpkg-preconfigure batches, template failures and config script order from apt-extracttemplates records."
+2026-12-21T03:02:25.890607Z,sitedriver-browser,0.1.0,0,0,https://github.com/werkright/sitedriver,"Real Chrome for sitedriver flows, with a general challenge pass and isolated world reads"
+2026-12-21T03:03:04.723997Z,sitedriver,0.1.0,0,0,https://github.com/werkright/sitedriver,"Site flows as TypeScript against a sandboxed host SDK, with recorded journals, offline replay and a real browser tier"
+2026-12-21T03:04:17.931445Z,trixdb-frontend-support,0.1.3,0,0,https://github.com/Levyks/trixdb,"Private AST utilities the TrixDB SQL frontends share: bind layout, parser source positions and statement classification"
+2026-12-21T03:04:23.124835Z,mikage-client,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the WebSocket client"
+2026-12-21T03:05:52.754294Z,redhaven-tenant-contract,1.0.0,0,0,https://github.com/redhaven-oss/tenantry,Which tenant the running work is for: the agreement between a tenancy package and the packages that hold tenant data.
+2026-12-21T03:09:11.376401Z,marcrs,0.1.0,0,0,https://github.com/mgbilby/marcrs,"MARC 21 in pure Rust: ISO 2709, MARCXML, MARC-in-JSON, breaker text and Aleph sequential, with full MARC-8 decoding and no dependencies"
+2026-12-21T03:09:31.589194Z,toshi-sandbox,0.2.0,0,0,https://github.com/toshicloud/sandbox,"OS command sandboxing with bubblewrap, Landlock, seccomp and macOS Seatbelt"
+2026-12-21T03:09:54.142316Z,reforge-debconf-inventory,0.1.0,0,0,,List Debian debconf owners and database paths from offline snapshots in debconf-show order.
+2026-12-21T03:11:10.04814Z,vault-lib,0.1.0,0,0,https://github.com/jamesgober/vault-lib,"In-memory secrets container and vault for Rust programs, not a client for any server. Secrets are redacted in logs, wiped on drop, page-locked, kept out of crash dumps and forked children, and option…"
+2026-12-21T03:13:40.684779Z,luxor-macros,0.1.0,0,0,https://github.com/aimannajjar/luxor,Procedural macros for luxor crate
+2026-12-21T03:13:42.530131Z,luxor,0.1.0,0,0,https://github.com/aimannajjar/luxor,A simple lexer generator to parse syntax into tokens; implemented as easy-to-use enum derive style
+2026-12-21T03:14:13.820246Z,trixdb-engine,0.1.3,0,0,https://github.com/Levyks/trixdb,"Parser-free TrixDB engine runtime: configuration, auth, shared mutation pipeline, constraints, triggers and catalog maintenance"
+2026-12-21T03:14:51.98219Z,mikage-mcp,0.1.0,0,0,https://github.com/terror/mikage,"Internal component crate of mikage, with no stable API: the MCP listener with per-session tokens"
+2026-12-21T03:17:22.028695Z,squelch-style,0.3.0,0,0,https://github.com/TheGreatAxios/squelch,"Zero-dependency pure Rust terminal styling, layout, and composable widgets."
+2026-12-21T03:17:26.230767Z,kvroute-core,0.1.0,0,0,https://github.com/HammingLabs/kvroute,"Pure-Rust KV-cache prefix-affinity Radix tree, structural/entropy cascade verifier, and online Primal-Dual SLA/budget controller"
+2026-12-21T03:17:32.004859Z,squelch-log,0.3.0,0,0,https://github.com/TheGreatAxios/squelch,TTY-aware structured terminal logger with styled pretty output and zero-dep JSON.
+2026-12-21T03:17:45.037674Z,kvroute-metrics,0.1.0,0,0,https://github.com/HammingLabs/kvroute,Prometheus metrics registry and structured tracing setup for kvroute
+2026-12-21T03:18:08.769018Z,kvroute-config,0.1.0,0,0,https://github.com/HammingLabs/kvroute,"Typed YAML configuration schema, cross-field validator, and atomic reload wrapper for kvroute"
+2026-12-21T03:18:52.338325Z,kvroute-sim,0.1.0,0,0,https://github.com/HammingLabs/kvroute,Deterministic multi-replica HBM KV-cache discrete-event simulator and live loopback HTTP/SSE mock vLLM cluster
+2026-12-21T03:19:26.215828Z,kvroute-proxy,0.1.0,0,0,https://github.com/HammingLabs/kvroute,Async hyper v1 + tower OpenAI-compatible HTTP/SSE reverse proxy with KV-aware and Primal-Dual cascading
+2026-12-21T03:19:52.381841Z,toshi-patch,0.1.0,0,0,https://github.com/toshicloud/patch,"In-memory text editing, anchored line replacements, and multi-file patch preflight"
