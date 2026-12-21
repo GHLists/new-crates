@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T05:19:34.692202Z,remanim-scene,1.0.0,0,0,https://github.com/Hanzet22/ReManim,Scene graph and animation timeline for ReManim
+2026-12-21T05:19:37.038011Z,remanim-cli,1.0.0,0,0,https://github.com/Hanzet22/ReManim,Command-line interface for ReManim
+2026-12-21T05:20:45.321006Z,logsnap,0.1.0,0,0,https://github.com/zgii14/Logsnap-Rust,"Fast log file summarizer: counts per level, top messages, time range, JSON output"
+2026-12-21T05:22:04.953921Z,lampas-android-pack,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T05:24:56.577031Z,reforge-dh-buildenv,0.1.0,0,0,,"Preview how Debian debhelper imports, preserves and resets build flags in a simulated environment."
+2026-12-21T05:27:54.791918Z,lotype-core,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,"Headless WYSIWYM document engine with realtime collaboration, built on Loro."
+2026-12-21T05:27:57.333365Z,lotype-storage,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,"Where lotype documents are kept: the store a server saves to, and one in SQLite."
+2026-12-21T05:27:59.946468Z,lotype-ai,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,"AI for lotype documents: a model edits a private copy, and its edits are reviewed and accepted as one step."
+2026-12-21T05:28:01.271524Z,lotype-server,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,Realtime collaboration for lotype documents: a WebSocket relay to mount in an Axum server.
+2026-12-21T05:28:04.247449Z,lotype-ui,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,GPUI editor for lotype documents.
+2026-12-21T05:29:01.9495Z,kairotopos-provider-imu,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Inertial motion and step-detection provider
+2026-12-21T05:32:05.764294Z,lampas-shader,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T05:33:48.806159Z,reforge-dh-makefile,0.1.0,0,0,,"Preview Debian debhelper Makefile build, test, install and clean commands, cross tools and target selection."
+2026-12-21T05:36:06.228943Z,freeloop,0.1.0,0,0,,"Lightweight TUI coding agent (GLM, Kimi, MiniMax)"
+2026-12-21T05:37:06.681804Z,superb-cli,0.3.0,0,0,https://github.com/fantasycorp/superb,"The `superb` command (also `cargo superb`): create, build, bundle, sign, install and check Superb audio plugins (VST3, Audio Unit, CLAP)"
+2026-12-21T05:37:07.315435Z,superb-ui,0.3.0,0,0,https://github.com/fantasycorp/superb,"Runs a Superb plugin's React editor inside the plugin window and draws it natively (Hermes, taffy, parley, vello, baseview)"
+2026-12-21T05:39:05.416913Z,lotype-code,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,"Code blocks for lotype documents: language metadata, syntax highlighting, and Twoslash annotations."
+2026-12-21T05:39:14.882707Z,kairotopos-provider-ambient,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Ambient environment cross-check provider
+2026-12-21T05:39:27.996967Z,crewlog,0.1.0-alpha.1,0,0,https://github.com/oakprow-labs/harbormaster,"Shared memory and safe task claims for AI agent swarms: notes and leased task claims behind a Store trait, over embedded Turso or Postgres"
+2026-12-21T05:39:29.780815Z,harbormaster,0.1.0-alpha.1,0,0,https://github.com/oakprow-labs/harbormaster,"A local coordination server for AI agent swarms: shared memory notes and task claims, so agents on one machine do not redo work"
+2026-12-21T05:39:31.415015Z,harbormaster-client,0.1.0-alpha.1,0,0,https://github.com/oakprow-labs/harbormaster,A small async client for the harbormaster agent coordination server's JSON-lines protocol
+2026-12-21T05:39:32.961183Z,harbormaster-mcp,0.1.0-alpha.1,0,0,https://github.com/oakprow-labs/harbormaster,A small MCP server (stdio) that gives AI agents harbormaster's shared memory notes and task claims
+2026-12-21T05:39:45.947908Z,lsp-touchstone,0.1.1,0,0,https://github.com/conao3/rust-lsp-touchstone,"A strict LSP client, server and checking proxy for testing Language Server Protocol implementations"
+2026-12-21T05:41:11.369923Z,ritsulint,0.1.1,0,0,https://github.com/conao3/rust-ritsulint,"A linter for Japanese statutes: finds quotations, references by position, numbers and tables of contents that no longer agree with the text of the law"
+2026-12-21T05:41:57.116773Z,outbound-manifest,0.2.1,0,0,https://github.com/conao3/rust-outbound-manifest,"Seal and verify external-message recipients, bodies, and attachments"
+2026-12-21T05:42:08.208281Z,lampas-capture,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T05:42:28.536744Z,document-packet,0.1.1,0,0,https://github.com/conao3/rust-document-packet,"Reproducible PDF inspection, rendering, overlays, and verification"
+2026-12-21T05:45:59.347843Z,reforge-dh-ant,0.1.0,0,0,,"Preview Debian debhelper Ant detection, in-source warnings, property files and build or clean arguments."
+2026-12-21T05:47:39.883578Z,memoria-ai,0.1.0,0,0,https://github.com/DecapodLabs/memoria,"Git-native, agent-operated personal knowledge graph"
+2026-12-21T05:48:31.85901Z,sealward,0.0.1,0,0,https://github.com/eitssg/sealward,"Sealward: an open-source, self-hosted secrets-management appliance (credentials, certificates, keys). This release reserves the name; the project is under active development."
+2026-12-21T05:48:38.189151Z,lotype-diagram,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,"Mermaid diagram blocks for lotype documents, rendered natively via bezel-mermaid."
+2026-12-21T05:49:28.598296Z,jiff-rrule,0.1.0,0,0,https://github.com/xenaexyz/jiff-rrule,Fast RFC 5545 recurrence rules and civil-calendar utilities built on jiff
+2026-12-21T05:52:03.391853Z,lampas-compile,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T05:56:11.186849Z,leankeel,0.1.1,0,0,https://github.com/conao3/rust-leankeel,A linter for Lean 4 that applies Lean's own suggested fixes and verifies every change
+2026-12-21T05:56:30.44651Z,leansail,0.1.1,0,0,https://github.com/conao3/rust-leansail,A Lean language server with a Rust host and Lean-verified lifecycle rules
+2026-12-21T05:56:42.806866Z,leanwake,0.2.1,0,0,https://github.com/conao3/rust-leanwake,Find the slowest proofs in Lean 4.35.0 Lake projects and compare elaboration profiles
+2026-12-21T05:58:07.178882Z,reforge-dh-buildsystem,0.1.0,0,0,,"Trace Debian debhelper build system selection across competing backends, subclasses and generators."
+2026-12-21T05:59:05.137242Z,lotype-math,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,"LaTeX block and inline equations for lotype documents, typeset natively with KaTeX."
+2026-12-21T06:01:57.43059Z,luma-hal-io,0.6.0,0,0,https://github.com/flipnoteman/Luma,File I/O engine and .npy/sidecar formats for file-backed Luma arrays
+2026-12-21T06:02:10.40409Z,lampas-direct3d,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T06:05:49.271114Z,fengrao-engine,0.1.1,0,0,https://github.com/nanithefkuc/fengrao-engine,Order-domain missing-syndrome completion and Feng-Rao / Sakata / HLP decoding engine over finite fields
+2026-12-21T06:06:03.25701Z,leanwisp,0.3.1,0,0,https://github.com/conao3/rust-leanwisp,A parser-aware Lean 4 source formatter with a Rust layout engine
+2026-12-21T06:06:15.538421Z,base32-turbo,0.1.0,0,0,https://tee-git.com/hacer-bark/base32-turbo,"A SIMD Base32 codec (RFC 4648) for AVX-512 VBMI, AVX2, SSSE3, NEON and WebAssembly, with no unsafe of its own"
+2026-12-21T06:08:38.720343Z,lotype,0.1.0-alpha.0,0,0,https://github.com/lotype/lotype,Native Rust SDK for block-based document editors with realtime collaboration.
+2026-12-21T06:09:51.03919Z,reforge-dh-elf,0.1.0,0,0,,Reproduce Debian debhelper ELF header screening and dh_shlibdeps file description checks on byte slices.
+2026-12-21T06:12:04.419498Z,lampas-frame,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T06:13:24.748926Z,fluster,0.1.0,0,0,,Fluster is a Rust library for the Fluxer API.
+2026-12-21T06:18:39.286447Z,ja4plus,0.1.0,0,0,https://tee-git.com/hacer-bark/ja4plus,"The JA4+ network fingerprints in no_std Rust: JA4S, JA4H, JA4X, JA4SSH, JA4T, JA4L, JA4D and JA4N"
+2026-12-21T06:18:55.556315Z,sillok-core,2.0.0,0,0,https://github.com/younghyun1/sillok,"Portable Sillok scheduling, task events and projections"
+2026-12-21T06:18:56.130801Z,sillok-logging,2.0.0,0,0,https://github.com/younghyun1/sillok,Bounded structured logging for Sillok services and clients
+2026-12-21T06:18:56.933244Z,sillok-wire,2.0.0,0,0,https://github.com/younghyun1/sillok,Sillok encrypted exchange and device membership
+2026-12-21T06:19:00.004146Z,sillok-git,2.0.0,0,0,https://github.com/younghyun1/sillok,Bounded Git plumbing for encrypted Sillok transfers
+2026-12-21T06:19:00.423914Z,sillok-link,2.0.0,0,0,https://github.com/younghyun1/sillok,Native Sillok secure transport and service client
+2026-12-21T06:20:13.052223Z,ofdbox-folio-metafile,0.3.0,0,0,https://github.com/ofdbox/ofdbox-folio,EMF and WMF metafile reader producing composed IR pictures for OFDBox Folio.
+2026-12-21T06:20:37.976984Z,wasiverse-catalog,0.1.0,0,0,https://github.com/ClayGendron/wasiverse,"The catalog of wasiverse's programs, with their pinned SHA-256 digests and manuals. A part of wasiverse that may change in any release, so depend on wasiverse."
+2026-12-21T06:20:39.804101Z,wasiverse-store,0.1.0,0,0,https://github.com/ClayGendron/wasiverse,"Where wasiverse keeps its programs' files, downloads them, and checks each against its pin. A part of wasiverse that may change in any release, so depend on wasiverse."
+2026-12-21T06:20:41.776925Z,wasiverse-wasi-p1,0.1.0,0,0,https://github.com/ClayGendron/wasiverse,"The WASI preview1 layer of wasiverse, with its file systems, clocks, and randomness. A part of wasiverse that may change in any release, so depend on wasiverse."
+2026-12-21T06:20:43.797831Z,wasiverse-core,0.1.0,0,0,https://github.com/ClayGendron/wasiverse,"The sandbox engine of wasiverse, on Wasmtime. A part of wasiverse that may change in any release, so depend on wasiverse."
+2026-12-21T06:20:46.09343Z,wasiverse,0.1.0,0,0,https://github.com/ClayGendron/wasiverse,"Command-line programs compiled to WebAssembly, run in a sandbox for AI agents"
