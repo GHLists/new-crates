@@ -8,61 +8,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 18:21 UTC
+## Latest list — 2026-12-21 19:18 UTC
 
-New crates published between 2026-12-21 17:18 UTC and 2026-12-21 18:21 UTC.
+New crates published between 2026-12-21 18:21 UTC and 2026-12-21 19:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T18-21-53-942373Z.csv)
+[Full CSV](data/new-crates-2026-12-21T19-18-58-786146Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 17:21:49 | [nsh-panel](https://crates.io/crates/nsh-panel) | 0.1.0 | 0 | Stable identifiers and typed sessions for application panels. |
-| 2026-12-21 17:21:50 | [nsh-layout](https://crates.io/crates/nsh-layout) | 0.1.0 | 0 | Portable panel placement, focus order and versioned layout snapshots. |
-| 2026-12-21 17:21:52 | [nsh-dock](https://crates.io/crates/nsh-dock) | 0.1.0 | 0 | Docking and tab-order policies with a Native Shell DockArea bridge. |
-| 2026-12-21 17:21:53 | [nsh-float](https://crates.io/crates/nsh-float) | 0.1.0 | 0 | In-surface floating window geometry and controls for Native Shell. |
-| 2026-12-21 17:21:55 | [nsh-workspace](https://crates.io/crates/nsh-workspace) | 0.1.0 | 0 | Dock and float live panels in a single Native Shell surface. |
-| 2026-12-21 17:22:25 | [kiprim-dc310s](https://crates.io/crates/kiprim-dc310s) | 0.1.0 | 0 | Async client, CLI, terminal UI and simulator for the Kiprim DC310S programmable… |
-| 2026-12-21 17:24:12 | [forebay-pipeline](https://crates.io/crates/forebay-pipeline) | 0.1.0-rc.4 | 0 | forebay's pipeline orchestration over its engines: the join of several engines… |
-| 2026-12-21 17:31:16 | [oliphaunt-extension-postgis-aot-linux-arm64-part-004](https://crates.io/crates/oliphaunt-extension-postgis-aot-linux-arm64-part-004) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aa… |
-| 2026-12-21 17:31:19 | [oliphaunt-extension-postgis-aot-linux-arm64-part-005](https://crates.io/crates/oliphaunt-extension-postgis-aot-linux-arm64-part-005) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aa… |
-| 2026-12-21 17:31:21 | [oliphaunt-extension-postgis-aot-linux-x64-part-004](https://crates.io/crates/oliphaunt-extension-postgis-aot-linux-x64-part-004) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x8… |
-| 2026-12-21 17:31:23 | [oliphaunt-extension-postgis-aot-linux-x64-part-005](https://crates.io/crates/oliphaunt-extension-postgis-aot-linux-x64-part-005) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x8… |
-| 2026-12-21 17:31:26 | [oliphaunt-extension-postgis-aot-macos-arm64-part-004](https://crates.io/crates/oliphaunt-extension-postgis-aot-macos-arm64-part-004) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aa… |
-| 2026-12-21 17:32:44 | [elench-cli](https://crates.io/crates/elench-cli) | 0.3.0 | 0 | Inspect and reproduce portable Elench local contexts offline |
-| 2026-12-21 17:32:59 | [linqrs_macros](https://crates.io/crates/linqrs_macros) | 0.1.0 | 0 | query macros for linqrs |
-| 2026-12-21 17:33:15 | [linqrs](https://crates.io/crates/linqrs) | 0.1.0 | 0 | LINQ-style query operators for Rust iterators |
-| 2026-12-21 17:35:14 | [ermya-rdf-xml](https://crates.io/crates/ermya-rdf-xml) | 0.1.0 | 0 | Bounded RDF/XML parsing and serialization |
-| 2026-12-21 17:35:23 | [forebay-pointcloud](https://crates.io/crates/forebay-pointcloud) | 0.1.0-rc.4 | 0 | A forebay lane for point clouds (binary PLY), built only on forebay-source: the… |
-| 2026-12-21 17:41:06 | [buildpulse-sandbox](https://crates.io/crates/buildpulse-sandbox) | 0.1.0 | 0 | Rust SDK for BuildPulse agent sandboxes: private Linux microVMs for AI agents,… |
-| 2026-12-21 17:43:55 | [mcp-poe-2-pob](https://crates.io/crates/mcp-poe-2-pob) | 0.1.0 | 0 | Path of Exile 2 build planning with Path of Building's own calculations. |
-| 2026-12-21 17:44:58 | [mcp-poe-2](https://crates.io/crates/mcp-poe-2) | 0.1.0 | 0 | Path of Exile 2 build planning with Path of Building's own calculations. |
-| 2026-12-21 17:46:41 | [forebay-tensor](https://crates.io/crates/forebay-tensor) | 0.1.0-rc.4 | 0 | forebay's tensor formats: the tensor lane (precomputed tensors as device or hos… |
-| 2026-12-21 17:50:25 | [oliphaunt-extension-postgis-aot-macos-arm64-part-005](https://crates.io/crates/oliphaunt-extension-postgis-aot-macos-arm64-part-005) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aa… |
-| 2026-12-21 17:50:28 | [oliphaunt-extension-postgis-aot-windows-x64-part-004](https://crates.io/crates/oliphaunt-extension-postgis-aot-windows-x64-part-004) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x8… |
-| 2026-12-21 17:52:54 | [isobath-eval](https://crates.io/crates/isobath-eval) | 0.1.1 | 0 | Transcript catalog matching and accuracy evaluation utilities for isobath |
-| 2026-12-21 17:52:56 | [isobath-sim](https://crates.io/crates/isobath-sim) | 0.1.1 | 0 | Synthetic splice-graph locus and long-read simulator for isobath tests and benc… |
-| 2026-12-21 17:52:57 | [isobath](https://crates.io/crates/isobath) | 0.1.1 | 0 | Joint long-read transcript discovery, adaptive boundary placement, and quantifi… |
-| 2026-12-21 17:53:01 | [isobath-cli](https://crates.io/crates/isobath-cli) | 0.1.1 | 0 | Command-line interface to isobath (joint long-read transcript discovery, bounda… |
-| 2026-12-21 17:53:17 | [slugline](https://crates.io/crates/slugline) | 0.1.0 | 0 | Stateless read-only parsers for local coding-agent session stores |
-| 2026-12-21 17:53:36 | [interleaf-core](https://crates.io/crates/interleaf-core) | 0.3.0 | 0 | Zero-dependency Rust core for Interleaf (.leaf), an open-source plain-text Bibl… |
-| 2026-12-21 17:53:44 | [interleaf-import](https://crates.io/crates/interleaf-import) | 0.3.0 | 0 | Zero-external-dependency importers and exporters for Interleaf (.leaf) Bible st… |
-| 2026-12-21 17:56:15 | [niri-screen](https://crates.io/crates/niri-screen) | 1.1.1 | 0 | Terminal-first Niri display manager (TUI and CLI) |
-| 2026-12-21 17:57:57 | [forebay-tokens](https://crates.io/crates/forebay-tokens) | 0.1.0-rc.4 | 0 | forebay's token format: the token lane (fixed-length windows of token shards, p… |
-| 2026-12-21 18:00:23 | [throng-discover](https://crates.io/crates/throng-discover) | 0.6.6 | 0 | throng is the open-source coding agent that proves a change before it says done… |
-| 2026-12-21 18:00:23 | [oliphaunt-extension-postgis-aot-windows-x64-part-005](https://crates.io/crates/oliphaunt-extension-postgis-aot-windows-x64-part-005) | 0.4.0 | 0 | Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x8… |
-| 2026-12-21 18:00:41 | [danfoss-link](https://crates.io/crates/danfoss-link) | 0.1.0 | 0 | Pure-Rust client for the Danfoss Link CC heating controller through the vendor'… |
-| 2026-12-21 18:01:21 | [danfoss-link-bridge](https://crates.io/crates/danfoss-link-bridge) | 0.1.0 | 0 | Bridge between a Danfoss Link CC heating controller and Home Assistant over MQT… |
-| 2026-12-21 18:06:14 | [hoshihash](https://crates.io/crates/hoshihash) | 0.1.0 | 0 | Perceptual photo hash that matches rotated, mirrored, resized, cropped, and lig… |
-| 2026-12-21 18:07:03 | [weightlift](https://crates.io/crates/weightlift) | 0.2.0 | 0 | Search Hugging Face models, estimate hardware fit, and manage verified, resumab… |
-| 2026-12-21 18:07:23 | [chainlite](https://crates.io/crates/chainlite) | 0.1.0-beta.1 | 0 | Embedded EVM event indexer: blockchain data in your Rust app, one line in Cargo… |
-| 2026-12-21 18:07:37 | [chainlite-cli](https://crates.io/crates/chainlite-cli) | 0.1.0-beta.1 | 0 | Command-line tool for ChainLite databases: sync, query, stats, compact. |
-| 2026-12-21 18:09:13 | [forebay-video](https://crates.io/crates/forebay-video) | 0.1.0-rc.4 | 0 | forebay's video format: the video lane (clips decoded on NVDEC or libavcodec in… |
-| 2026-12-21 18:10:24 | [oliphaunt-extension-postgis-wasix-part-001](https://crates.io/crates/oliphaunt-extension-postgis-wasix-part-001) | 0.4.0 | 0 | Cargo payload part for the postgis Oliphaunt WASIX extension carrier on portable |
-| 2026-12-21 18:11:38 | [didwhat](https://crates.io/crates/didwhat) | 0.3.1 | 0 | What did I do? Your commits across every git repo under a folder, grouped by da… |
-| 2026-12-21 18:12:06 | [browser-run](https://crates.io/crates/browser-run) | 0.1.0 | 0 | Async Rust client for the Cloudflare Browser Run API |
-| 2026-12-21 18:13:16 | [manifold-auv3](https://crates.io/crates/manifold-auv3) | 0.2.28 | 0 | MIT-licensed Apple Audio Unit v3 (AUv3) staticlib runtime and zero-WebView nati… |
-| 2026-12-21 18:18:00 | [tuity](https://crates.io/crates/tuity) | 0.0.1 | 0 | A terminal UI library whose frame cost follows the visible rows, not the transc… |
-| 2026-12-21 18:20:24 | [oliphaunt-extension-postgis-wasix-part-002](https://crates.io/crates/oliphaunt-extension-postgis-wasix-part-002) | 0.4.0 | 0 | Cargo payload part for the postgis Oliphaunt WASIX extension carrier on portable |
+| 2026-12-21 18:22:24 | [rda-nats](https://crates.io/crates/rda-nats) | 0.1.0 | 0 | NATS JetStream event broker for RDA (unstable): gateway processes publish, work… |
+| 2026-12-21 18:22:35 | [rda-postgres](https://crates.io/crates/rda-postgres) | 0.1.0 | 0 | Postgres backends for the RDA store traits. |
+| 2026-12-21 18:22:51 | [rda-redis](https://crates.io/crates/rda-redis) | 0.1.0 | 0 | Redis backends for RDA: store traits, shared rate-limit counters and an event b… |
+| 2026-12-21 18:23:19 | [say-hello-sinau](https://crates.io/crates/say-hello-sinau) | 0.1.0 | 0 | This is say-hello library |
+| 2026-12-21 18:23:36 | [rda-voice](https://crates.io/crates/rda-voice) | 0.1.0 | 0 | Discord voice for RDA: voice gateway, UDP transport, encryption, DAVE and audio… |
+| 2026-12-21 18:24:16 | [rda](https://crates.io/crates/rda) | 0.1.0 | 0 | An easy, reliable Discord library for Rust: commands, components, events and a… |
+| 2026-12-21 18:25:29 | [pitu](https://crates.io/crates/pitu) | 0.0.1 | 0 | Pitu by Sokmo: a Rust web server and reverse proxy for Sokmo sites (early resea… |
+| 2026-12-21 18:26:18 | [sofi-fs](https://crates.io/crates/sofi-fs) | 0.1.0 | 1 | Checked file reads, output snapshots, staging and Cargo watches for Sofi |
+| 2026-12-21 18:26:22 | [sofi-codegen](https://crates.io/crates/sofi-codegen) | 0.1.0 | 1 | Pure Rust source generation for Sofi custom elements, browser modules and embed… |
+| 2026-12-21 18:31:53 | [pattrick-cli](https://crates.io/crates/pattrick-cli) | 0.8.0 | 0 | Pattrick is a command line tool for managing Personal Access Tokens (PAT) in Az… |
+| 2026-12-21 18:32:51 | [rightsizer-managed](https://crates.io/crates/rightsizer-managed) | 0.2.0 | 0 | Managed ML and launcher platform adapters for rightsizer: Vertex AI, Azure ML,… |
+| 2026-12-21 18:33:05 | [omnia-wasi-mounts](https://crates.io/crates/omnia-wasi-mounts) | 0.40.0 | 0 | Invocation-local directory lending for Omnia guests |
+| 2026-12-21 18:34:30 | [lynx-build-support](https://crates.io/crates/lynx-build-support) | 0.2.1 | 0 | Shared native artifact resolution helpers for lynx-rust build scripts |
+| 2026-12-21 18:35:19 | [open-rex-client-ui](https://crates.io/crates/open-rex-client-ui) | 0.1.0 | 0 | Terminal presentation components for Open Rex Client |
+| 2026-12-21 18:35:23 | [open-rex-client](https://crates.io/crates/open-rex-client) | 0.1.0 | 0 | Open Rex Client: a Linux terminal interface to the Rex multiplexer |
+| 2026-12-21 18:40:25 | [lynx-stylist-cssc](https://crates.io/crates/lynx-stylist-cssc) | 0.2.1 | 0 | Experimental Stylist CSS to Lynx ruleList converter |
+| 2026-12-21 18:40:27 | [lynx-dom](https://crates.io/crates/lynx-dom) | 0.2.1 | 0 | Framework-agnostic DOM bridge and node bookkeeping for Lynx renderer backends |
+| 2026-12-21 18:41:34 | [klava-wire](https://crates.io/crates/klava-wire) | 0.1.1 | 0 | Shared wire helpers for klava proxies: CommandCode session IDs and search backe… |
+| 2026-12-21 18:45:14 | [jsonseo-api](https://crates.io/crates/jsonseo-api) | 0.1.0 | 0 | JSON SEO API client: Yandex, Google and Bing SERP, images, video, suggest, Word… |
+| 2026-12-21 18:45:24 | [link-lattice-core](https://crates.io/crates/link-lattice-core) | 0.3.0 | 0 | Fundamental link-layer address types. |
+| 2026-12-21 18:48:30 | [cubek-compose](https://crates.io/crates/cubek-compose) | 0.4.0-pre.4 | 0 | CubeK: Problem Composition and Kernel Selection |
+| 2026-12-21 18:51:59 | [laravel-mailbox-sync](https://crates.io/crates/laravel-mailbox-sync) | 0.1.0 | 0 | Fetches mail from IMAP mailboxes in Laravel Rust, and hands it to laravel-mailb… |
+| 2026-12-21 18:56:59 | [vtsift](https://crates.io/crates/vtsift) | 0.1.0 | 0 | Every byte a terminal program prints, classified as vte 0.15 reads it: text, a… |
+| 2026-12-21 18:57:59 | [servo-agent-plugin-jobs](https://crates.io/crates/servo-agent-plugin-jobs) | 0.10.0 | 0 | Servo agent harness background job built-in plugin |
+| 2026-12-21 19:05:45 | [sendril-agent](https://crates.io/crates/sendril-agent) | 0.1.0 | 0 | Agent harness: typed tool registry, turn loop for native and text-protocol tool… |
+| 2026-12-21 19:06:26 | [sendril-llm](https://crates.io/crates/sendril-llm) | 0.1.0 | 0 | Provider-neutral LLM requests, the HTTP transport with streaming, and thinking-… |
+| 2026-12-21 19:06:53 | [sendril-mcp](https://crates.io/crates/sendril-mcp) | 0.1.0 | 0 | MCP client (stdio and streamable HTTP) that offers a server's tools to the agen… |
+| 2026-12-21 19:06:59 | [sendril](https://crates.io/crates/sendril) | 0.0.1 | 0 | Command-line coding agent built on the sendril-agent harness (placeholder relea… |
+| 2026-12-21 19:08:02 | [commkit-tp-modbus-rtu](https://crates.io/crates/commkit-tp-modbus-rtu) | 0.3.0 | 0 | Modbus RTU framing and polled UART transport for commkit |
+| 2026-12-21 19:08:16 | [commkit-modbus](https://crates.io/crates/commkit-modbus) | 0.3.0 | 0 | Modbus application protocol and register client for commkit |
+| 2026-12-21 19:12:55 | [aion-engine-sys](https://crates.io/crates/aion-engine-sys) | 0.0.6 | 0 | Raw FFI bindings to aion, a tensor and inference engine, built from its Zig sou… |
+| 2026-12-21 19:13:01 | [aion-engine](https://crates.io/crates/aion-engine) | 0.0.6 | 0 | Run aion models, a tensor and inference engine, on CPUs and GPUs |
+| 2026-12-21 19:14:24 | [rda-test](https://crates.io/crates/rda-test) | 0.1.0 | 0 | Testing toolkit for RDA bots: a test bot, a mock Discord and a fake gateway. |
+| 2026-12-21 19:14:28 | [skyforge](https://crates.io/crates/skyforge) | 0.0.1 | 0 | A shared compilation engine for Rust that coordinates concurrent Cargo builds a… |
+| 2026-12-21 19:14:50 | [rda-cli](https://crates.io/crates/rda-cli) | 0.1.0 | 0 | Command-line tool for RDA bots: project templates, command sync and checks. |
+| 2026-12-21 19:15:46 | [rda-proxy](https://crates.io/crates/rda-proxy) | 0.1.0 | 0 | REST and gateway proxy for running RDA bots across multiple processes. |
+| 2026-12-21 19:17:55 | [hl7-random](https://crates.io/crates/hl7-random) | 0.1.0 | 0 | HL7® v2 random messages: synthetic, seeded, deterministic Health Level Seven (H… |
+| 2026-12-21 19:17:58 | [hl7-cli](https://crates.io/crates/hl7-cli) | 0.1.0 | 0 | HL7® command line: the `hl7` command, which reads, queries, checks, modifies, c… |
 
 ## Data source
 

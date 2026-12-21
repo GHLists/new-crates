@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T18:22:24.135734Z,rda-nats,0.1.0,0,0,https://github.com/rda-rs/rda,"NATS JetStream event broker for RDA (unstable): gateway processes publish, workers consume."
+2026-12-21T18:22:35.485239Z,rda-postgres,0.1.0,0,0,https://github.com/rda-rs/rda,Postgres backends for the RDA store traits.
+2026-12-21T18:22:51.633051Z,rda-redis,0.1.0,0,0,https://github.com/rda-rs/rda,"Redis backends for RDA: store traits, shared rate-limit counters and an event broker."
+2026-12-21T18:23:19.751191Z,say-hello-sinau,0.1.0,0,0,,This is say-hello library
+2026-12-21T18:23:36.444664Z,rda-voice,0.1.0,0,0,https://github.com/rda-rs/rda,"Discord voice for RDA: voice gateway, UDP transport, encryption, DAVE and audio playback."
+2026-12-21T18:24:16.1Z,rda,0.1.0,0,0,https://github.com/rda-rs/rda,"An easy, reliable Discord library for Rust: commands, components, events and a production-grade core."
+2026-12-21T18:25:29.730392Z,pitu,0.0.1,0,0,https://github.com/sokmo-io/pitu,"Pitu by Sokmo: a Rust web server and reverse proxy for Sokmo sites (early research, not usable yet)."
+2026-12-21T18:26:18.433653Z,sofi-fs,0.1.0,1,1,https://github.com/easymikey/sofi,"Checked file reads, output snapshots, staging and Cargo watches for Sofi"
+2026-12-21T18:26:22.661648Z,sofi-codegen,0.1.0,1,1,https://github.com/easymikey/sofi,"Pure Rust source generation for Sofi custom elements, browser modules and embedded assets"
+2026-12-21T18:31:53.417856Z,pattrick-cli,0.8.0,0,0,https://github.com/jvanbuel/pattrick,Pattrick is a command line tool for managing Personal Access Tokens (PAT) in Azure DevOps.
+2026-12-21T18:32:51.879124Z,rightsizer-managed,0.2.0,0,0,https://github.com/unionai-oss/rightsizer,"Managed ML and launcher platform adapters for rightsizer: Vertex AI, Azure ML, Databricks, AWS SageMaker/Batch, SkyPilot, and dstack."
+2026-12-21T18:33:05.566917Z,omnia-wasi-mounts,0.40.0,0,0,https://github.com/augentic/omnia,Invocation-local directory lending for Omnia guests
+2026-12-21T18:34:30.992256Z,lynx-build-support,0.2.1,0,0,https://github.com/sany-creator/lynx-rust,Shared native artifact resolution helpers for lynx-rust build scripts
+2026-12-21T18:35:19.567531Z,open-rex-client-ui,0.1.0,0,0,https://github.com/10krco/orc,Terminal presentation components for Open Rex Client
+2026-12-21T18:35:23.594968Z,open-rex-client,0.1.0,0,0,https://github.com/10krco/orc,Open Rex Client: a Linux terminal interface to the Rex multiplexer
+2026-12-21T18:40:25.743457Z,lynx-stylist-cssc,0.2.1,0,0,https://github.com/sany-creator/lynx-rust,Experimental Stylist CSS to Lynx ruleList converter
+2026-12-21T18:40:27.996099Z,lynx-dom,0.2.1,0,0,https://github.com/sany-creator/lynx-rust,Framework-agnostic DOM bridge and node bookkeeping for Lynx renderer backends
+2026-12-21T18:41:34.06325Z,klava-wire,0.1.1,0,0,https://github.com/Partysun/klava,Shared wire helpers for klava proxies: CommandCode session IDs and search backends.
+2026-12-21T18:45:14.076251Z,jsonseo-api,0.1.0,0,0,https://github.com/kubanoit-api/jsonseo-api-rust,"JSON SEO API client: Yandex, Google and Bing SERP, images, video, suggest, Wordstat, Direct forecast and GeoIP"
+2026-12-21T18:45:24.663935Z,link-lattice-core,0.3.0,0,0,https://github.com/F000NKKK/link-lattice,Fundamental link-layer address types.
+2026-12-21T18:48:30.440473Z,cubek-compose,0.4.0-pre.4,0,0,https://github.com/tracel-ai/cubek/tree/main/crates/cubek-compose,CubeK: Problem Composition and Kernel Selection
+2026-12-21T18:51:59.464273Z,laravel-mailbox-sync,0.1.0,0,0,https://github.com/riseno/laravel-mailbox-sync,"Fetches mail from IMAP mailboxes in Laravel Rust, and hands it to laravel-mailbox's routes."
+2026-12-21T18:56:59.151833Z,vtsift,0.1.0,0,0,https://github.com/odnudev/vtsift,"Every byte a terminal program prints, classified as vte 0.15 reads it: text, a control, or a kind of escape sequence"
+2026-12-21T18:57:59.478438Z,servo-agent-plugin-jobs,0.10.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness background job built-in plugin
+2026-12-21T19:05:45.425523Z,sendril-agent,0.1.0,0,0,https://github.com/erikvullings/procyon,"Agent harness: typed tool registry, turn loop for native and text-protocol tool calls, skills and notes as skills."
+2026-12-21T19:06:26.060327Z,sendril-llm,0.1.0,0,0,https://github.com/erikvullings/procyon,"Provider-neutral LLM requests, the HTTP transport with streaming, and thinking-effort negotiation."
+2026-12-21T19:06:53.059257Z,sendril-mcp,0.1.0,0,0,https://github.com/erikvullings/procyon,MCP client (stdio and streamable HTTP) that offers a server's tools to the agent harness as a tool source.
+2026-12-21T19:06:59.062657Z,sendril,0.0.1,0,0,https://github.com/erikvullings/procyon,Command-line coding agent built on the sendril-agent harness (placeholder release: the CLI is not built yet)
+2026-12-21T19:08:02.078537Z,commkit-tp-modbus-rtu,0.3.0,0,0,https://github.com/commkit-rs/commkit-tp-modbus-rtu,Modbus RTU framing and polled UART transport for commkit
+2026-12-21T19:08:16.115455Z,commkit-modbus,0.3.0,0,0,https://github.com/commkit-rs/commkit-modbus,Modbus application protocol and register client for commkit
+2026-12-21T19:12:55.985826Z,aion-engine-sys,0.0.6,0,0,https://github.com/RubyBit/aion,"Raw FFI bindings to aion, a tensor and inference engine, built from its Zig sources"
+2026-12-21T19:13:01.964573Z,aion-engine,0.0.6,0,0,https://github.com/RubyBit/aion,"Run aion models, a tensor and inference engine, on CPUs and GPUs"
+2026-12-21T19:14:24.389127Z,rda-test,0.1.0,0,0,https://github.com/rda-rs/rda,"Testing toolkit for RDA bots: a test bot, a mock Discord and a fake gateway."
+2026-12-21T19:14:28.032906Z,skyforge,0.0.1,0,0,https://github.com/r614/skyforge,A shared compilation engine for Rust that coordinates concurrent Cargo builds and reuses incremental state
+2026-12-21T19:14:50.471509Z,rda-cli,0.1.0,0,0,https://github.com/rda-rs/rda,"Command-line tool for RDA bots: project templates, command sync and checks."
+2026-12-21T19:15:46.863967Z,rda-proxy,0.1.0,0,0,https://github.com/rda-rs/rda,REST and gateway proxy for running RDA bots across multiple processes.
+2026-12-21T19:17:55.623053Z,hl7-random,0.1.0,0,0,https://github.com/hl7-rust/hl7-rust,"HL7® v2 random messages: synthetic, seeded, deterministic Health Level Seven (HL7) version 2 test messages — ADT, ORM, and ORU — marked as test traffic, with made-up names and identifiers, for testin…"
+2026-12-21T19:17:58.948446Z,hl7-cli,0.1.0,0,0,https://github.com/hl7-rust/hl7-rust,"HL7® command line: the `hl7` command, which reads, queries, checks, modifies, converts, and generates Health Level Seven (HL7) version 2 messages — `hl7 v2`, `hl7 convert`, and `hl7 generate` — over…"
