@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T21:21:36.752045Z,tpt-wasm-codegen,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,Baseline code generation for tpt-wasm (correctness over performance)
+2026-12-21T21:21:37.715533Z,reforge-lintian-maintscript,0.1.0,0,0,,Find redundant maintainer script arguments in Debian maintscript files using Lintian line rules.
+2026-12-21T21:22:21.778802Z,cmd-hist,0.1.11,0,0,,"Show recent unique PowerShell commands, numbered, and fetch one by number"
+2026-12-21T21:24:28.455403Z,dune-draw,0.11.0,0,0,https://github.com/milkway/dune,Draw a SPICE netlist as an rpic (pic) schematic figure that extracts back to the same circuit
+2026-12-21T21:25:05.304812Z,brand-extractor,0.1.0,0,0,https://github.com/quesurifn/brand-extractor,"Zero-LLM, pure-Rust ML brand, logo, palette, typography, and motion extraction from HTML and rendered DOM."
+2026-12-21T21:25:37.332099Z,ewf-io,0.6.0,0,0,https://git.hibas.dev/FGraph/EWF-Rust,Pure-Rust reader and writer for EWF (E01) forensic disk images
+2026-12-21T21:26:59.838221Z,winks,0.1.0,0,0,https://github.com/marco-farruggio/winks,A crate for Windows Kernel Streaming (audio) in Rust
+2026-12-21T21:27:42.514829Z,composition-core,3.0.0,0,0,https://github.com/lalitm1004/composition,Opinion-free engine for analyzing the language composition of a codebase.
+2026-12-21T21:27:45.701887Z,composition-defaults,3.0.0,0,0,https://github.com/lalitm1004/composition,"Curated language definitions (extensions, filenames, shebangs, comment specs) for composition."
+2026-12-21T21:28:04.254891Z,resumo,0.1.1,0,0,,"A fast, stateful downloader with resumable and concurrent transfers."
+2026-12-21T21:31:19.60792Z,reforge-lintian-packaging-filenames,0.1.0,0,0,,Detect misnamed or duplicate NEWS and TODO files in Debian source packages using Lintian rules.
+2026-12-21T21:31:38.554108Z,tpt-wasm-opt,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,Optimizing compiler passes for tpt-wasm
+2026-12-21T21:34:24.09358Z,heavy_keeper,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Constant-memory HeavyKeeper top-K hot-key tracker with fearless_simd decay
+2026-12-21T21:34:29.243701Z,tinylfu,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Constant-memory TinyLFU frequency admission filter with fearless_simd reset
+2026-12-21T21:34:33.820653Z,eliasfano,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Compact Elias-Fano monotone sequence codec with zero-copy view and fearless_simd
+2026-12-21T21:34:39.242187Z,fsst_str,0.1.0,0,0,https://atomgit.com/i18n-site/rs,FSST fast static symbol table short-string compression with fearless_simd
+2026-12-21T21:34:44.270826Z,vacuum_filter,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Dynamic Vacuum Filter supporting high load inserts, deletes and fearless_simd"
+2026-12-21T21:34:45.155057Z,iond-weighted-channel,0.12.0,0,0,https://github.com/thepartly/iond,"A channel whose items take from a budget, of weight held at once or of weight in a time, until their receiver drops them"
+2026-12-21T21:35:14.902409Z,iond-tracing,0.12.0,0,0,https://github.com/thepartly/iond,The tracing layer that iond and its app SDK share: it records spans and log records and hands them to a backend; and an exporter of them over OTLP
+2026-12-21T21:36:01.822888Z,fhir-random,0.1.0,0,0,https://github.com/fhir-rust/fhir-rust/,"Seeded, reproducible random FHIR® resources and message Bundles that pass the fhir crate's own validation — structurally valid synthetic test data, not clinically plausible records. HL7®, and FHIR® a…"
+2026-12-21T21:36:36.542819Z,bunkeys,0.1.0,0,0,https://github.com/ClementGre/Bunkeys,Rust encrypted secret store with a TUI and in-memory only decryption
+2026-12-21T21:38:19.810566Z,fhir-cli,0.1.0,0,0,https://github.com/fhir-rust/fhir-rust/,"The `fhir` command-line tool: seeded random FHIR® resources and message Bundles, validated against the fhir crate's model, as JSON or NDJSON. HL7®, and FHIR® are the registered trademarks of Health L…"
+2026-12-21T21:41:36.692241Z,tpt-wasm-jit,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,JIT compiler for tpt-wasm
+2026-12-21T21:41:44.005445Z,reforge-lintian-tmpfiles,0.1.0,0,0,,Check Debian package entries for misplaced systemd tmpfiles and legacy /var/run directories using Lintian rules.
+2026-12-21T21:48:46.455198Z,byte_ancestor,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Compact byte prefix snapshots for longest-prefix routing and subscription matching
+2026-12-21T21:49:29.831044Z,pg_numeric_wire,0.1.0,0,0,https://atomgit.com/i18n-site/rs,PostgreSQL binary NUMERIC codec with an i128 fast path and arbitrary precision decimal fallback
+2026-12-21T21:51:36.663007Z,tpt-wasm-aot,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,AOT compiler for tpt-wasm
+2026-12-21T21:51:58.225481Z,reforge-lintian-modprobe,0.1.0,0,0,,Check Debian package entries for modprobe.d filename issues and obsolete module configuration commands using Lintian rules.
+2026-12-21T21:55:46.530019Z,byte_wild,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Allocation-free byte glob and ASCII case-insensitive LIKE matching
+2026-12-21T21:56:04.059252Z,navis-duckdb,0.1.0,0,0,https://github.com/axvilab/navis-rs,"Navis tables over DuckDB: search, filters, sort, footers, groups and pages answered in SQL by DuckDB"
+2026-12-21T21:58:44.082806Z,samael-core,0.1.0,0,0,https://github.com/njaremko/samael,"Core XML traits, namespaces, algorithms, and AST primitives for samael"
+2026-12-21T21:59:11.810428Z,samael-crypto,0.1.0,0,0,https://github.com/njaremko/samael,"Pure-Rust cryptography, C14N, XMLDSig, and XML-Enc for samael"
+2026-12-21T21:59:27.702987Z,samael-metadata,0.1.0,0,0,https://github.com/njaremko/samael,SAML 2.0 metadata and MDUI types for samael
+2026-12-21T21:59:37.285668Z,samael-schema,0.1.0,0,0,https://github.com/njaremko/samael,SAML 2.0 core and protocol XML schema types for samael
+2026-12-21T22:00:17.568478Z,libarrow-lancetools,0.0.6,0,0,https://git.betalupi.com/Mark/libarrow,LanceDB helpers
+2026-12-21T22:01:36.037804Z,tpt-wasm-runtime,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,"WebAssembly runtime (Store, Instance, Linker, Engine) for tpt-wasm"
+2026-12-21T22:01:51.061769Z,cargo-lean-verify,0.1.0,0,0,https://github.com/smiranga/lean-verify,"Cargo subcommand for formal Rust verification using abstract interpretation, SMT-LIB2, and Lean 4"
+2026-12-21T22:02:25.420696Z,reforge-lintian-shlib-mode,0.1.0,0,0,,Check Debian shared library permissions against Lintian rules using ELF metadata and a package-relative path.
+2026-12-21T22:04:31.8242Z,nagz,0.1.0,0,0,https://github.com/tinkworks/nagz,"A standalone Rust linter that matches clippy's findings, on rust-analyzer's parser."
+2026-12-21T22:05:45.811597Z,mapped_cidr,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Allocation-free IP network matching with canonical IPv4-mapped IPv6 semantics
+2026-12-21T22:05:54.446612Z,grapharch-core,0.3.12,0,0,https://github.com/ekgf/grapharch,"What every GraphArch pipeline stage shares: the dataset and writer, collector and documentor contracts, vocabulary, diagnostics, publication definitions and the read models of the knowledge graph"
+2026-12-21T22:06:01.098153Z,grapharch-collector-support,0.3.12,0,0,https://github.com/ekgf/grapharch,Helpers shared by the GraphArch collector suites
+2026-12-21T22:06:06.495214Z,grapharch-collectors-people,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch People Collector Suite: ORCID and GitHub contributors
+2026-12-21T22:06:11.115911Z,grapharch-collectors-repository,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Repository Collector Suite: repository awareness from Git, the forge and package manifests"
+2026-12-21T22:06:16.311818Z,grapharch-documentor-support,0.3.12,0,0,https://github.com/ekgf/grapharch,Helpers shared by the GraphArch documentor suites
+2026-12-21T22:07:18.672171Z,saml-rs-web,0.10.0,0,0,https://github.com/salasebas/saml-rs,Shared browser helpers for the saml-rs web adapters
+2026-12-21T22:07:20.68347Z,saml-rs-actix-web,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Actix Web applications
+2026-12-21T22:07:21.543841Z,saml-rs-axum,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Axum applications
+2026-12-21T22:07:22.23885Z,saml-rs-rocket,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Rocket applications
+2026-12-21T22:07:22.948092Z,saml-rs-warp,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Warp applications
+2026-12-21T22:11:36.4912Z,tpt-wasm-host,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,TPT capability-oriented host for tpt-wasm
+2026-12-21T22:12:18.731006Z,reforge-lintian-static-archive,0.1.0,0,0,,Check Debian static library filenames and identify archive members with GNU LTO sections using Lintian rules.
+2026-12-21T22:14:21.916258Z,tg-tl-parser,0.1.0,0,0,https://github.com/headria/tg,Parser for Telegram's Type Language (TL) schema files
+2026-12-21T22:14:24.521572Z,tg-bot,0.1.0,0,0,https://github.com/headria/tg,"Async Telegram Bot API framework: every type and method, dispatcher, sessions, conversations, menus, webhooks"
+2026-12-21T22:14:26.747606Z,tg-tl-gen,0.1.0,0,0,https://github.com/headria/tg,Rust code generator for Telegram's Type Language (TL) schemas
+2026-12-21T22:14:28.693394Z,tg-tl,0.1.0,0,0,https://github.com/headria/tg,"Every type and function of the Telegram API with its serialization, generated from the TL schema"
+2026-12-21T22:14:30.83087Z,tg-crypto,0.1.0,0,0,https://github.com/headria/tg,"The cryptography that MTProto 2.0 needs: AES-IGE, key derivation, RSA padding, Diffie-Hellman checks"
+2026-12-21T22:14:38.115502Z,grapharch-documentors-diagram,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Diagram Documentor Suite: Fletcher, PlantUML and Mermaid fragments"
+2026-12-21T22:15:52.943898Z,pg_bytea,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"PostgreSQL bytea text codec with borrowed plain input, reusable buffers and strict hex and octal decoding"
+2026-12-21T22:16:20.464845Z,qrayon,1.0.0,0,0,https://github.com/cmeister2/qrayon,A desktop editor that finds URL suffixes to match QR codes to your drawings
+2026-12-21T22:17:54.191905Z,eleganceui-winit,0.30.13,0,0,https://github.com/EleganceUI/elegance-winit,"winit 0.30.13 with additions for the Elegance UI framework: Wayland popups and file drops, X11 resize sync, Windows size-move query. Not affiliated with winit."
+2026-12-21T22:18:07.579913Z,saml-web,0.10.0,0,0,https://github.com/salasebas/saml-rs,Shared browser helpers for the saml-rs web adapters
+2026-12-21T22:21:08.248651Z,iotedge-module,0.1.1,0,0,https://github.com/jams4code/iotedge-module-rs,"Native async Rust client for Azure IoT Edge modules: runtime identity, routed messages, module twin and direct methods over MQTT/TLS. Community-maintained."
+2026-12-21T22:21:37.172432Z,tpt-wasm-wasi,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,Capability-backed WASI adapter facade for tpt-wasm
+2026-12-21T22:22:09.844316Z,saml-axum,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Axum applications
