@@ -8,73 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 09:21 UTC
+## Latest list — 2026-12-21 10:19 UTC
 
-New crates published between 2026-12-21 08:18 UTC and 2026-12-21 09:21 UTC.
+New crates published between 2026-12-21 09:21 UTC and 2026-12-21 10:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T09-21-52-596735Z.csv)
+[Full CSV](data/new-crates-2026-12-21T10-19-25-441725Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 08:19:12 | [ezncz-core](https://crates.io/crates/ezncz-core) | 0.1.0-alpha.1 | 0 | Index and read Netcad NCZ drawings, geometry and GIS metadata |
-| 2026-12-21 08:19:41 | [router-auy-macros](https://crates.io/crates/router-auy-macros) | 0.2.0 | 0 | Ponte proc-macro das anotações do router-auy |
-| 2026-12-21 08:19:44 | [grpc-compio-types](https://crates.io/crates/grpc-compio-types) | 0.9.0 | 0 | Typed gRPC rich error details (google.rpc.Status and error_details.proto) for g… |
-| 2026-12-21 08:20:11 | [grpc-compio-alts](https://crates.io/crates/grpc-compio-alts) | 0.9.0 | 0 | ALTS (Application Layer Transport Security) channel and server credentials for… |
-| 2026-12-21 08:20:20 | [router-auy](https://crates.io/crates/router-auy) | 0.2.0 | 0 | Roteamento seguro e tipado sobre axum |
-| 2026-12-21 08:20:42 | [unmanaged-derive](https://crates.io/crates/unmanaged-derive) | 0.2.0 | 0 | Derive macros for the unmanaged crate (CloneIn, DefaultIn, DeallocateIn). |
-| 2026-12-21 08:21:15 | [zoios-installer](https://crates.io/crates/zoios-installer) | 1.38.0 | 0 | Guided installer for ZoiOS distributions such as Parlex Linux |
-| 2026-12-21 08:21:54 | [nolishido-trust](https://crates.io/crates/nolishido-trust) | 0.3.1 | 0 | Trust chain for signed Nolishido metadata: ports, domain rules and signature ad… |
-| 2026-12-21 08:22:12 | [reforge-lintian-conffiles](https://crates.io/crates/reforge-lintian-conffiles) | 0.1.0 | 0 | Index Debian control archive conffiles for Lintian diagnostics with duplicate p… |
-| 2026-12-21 08:22:26 | [nolishido-updater](https://crates.io/crates/nolishido-updater) | 0.3.1 | 0 | Release manifest verification, root chain walk and artifact check for Nolishido… |
-| 2026-12-21 08:24:38 | [grpc-compio-google](https://crates.io/crates/grpc-compio-google) | 0.9.0 | 0 | Google credentials for grpc-compio: application default, Compute Engine, servic… |
-| 2026-12-21 08:24:42 | [ryft-optimizers](https://crates.io/crates/ryft-optimizers) | 0.0.1 | 0 | Composable gradient-based optimizers for Ryft. |
-| 2026-12-21 08:24:45 | [ryft-checkpoints](https://crates.io/crates/ryft-checkpoints) | 0.0.1 | 0 | Modular and customizable checkpointing support for Ryft. |
-| 2026-12-21 08:24:46 | [ryft-cuda](https://crates.io/crates/ryft-cuda) | 0.0.1 | 0 | CUDA kernel loading, compilation, and execution support for Ryft. |
-| 2026-12-21 08:24:47 | [ryft-mosaic](https://crates.io/crates/ryft-mosaic) | 0.0.1 | 0 | Mosaic kernel loading, compilation, and execution support for Ryft. |
-| 2026-12-21 08:29:04 | [qlex](https://crates.io/crates/qlex) | 0.1.0 | 0 | No-std no-alloc lexer operating on streams, made with embedded in mind |
-| 2026-12-21 08:30:00 | [spolia](https://crates.io/crates/spolia) | 0.1.0 | 0 | Zero-I/O LLM request context anatomy, token calibration, and prefix-cache attri… |
-| 2026-12-21 08:30:13 | [spolia-cli](https://crates.io/crates/spolia-cli) | 0.1.0 | 0 | Command-line interface for spolia LLM context analysis |
-| 2026-12-21 08:33:15 | [grpc-compio-grpclb](https://crates.io/crates/grpc-compio-grpclb) | 0.9.0 | 0 | The grpclb load-balancing policy (gRFCs A5 and A26) for grpc-compio clients |
-| 2026-12-21 08:35:52 | [ryft-rocm](https://crates.io/crates/ryft-rocm) | 0.0.1 | 0 | ROCm kernel loading and execution support for Ryft. |
-| 2026-12-21 08:36:18 | [reforge-lintian-window](https://crates.io/crates/reforge-lintian-window) | 0.1.0 | 0 | Scan Debian package files in numbered overlapping byte windows as in Lintian Pk… |
-| 2026-12-21 08:40:10 | [halogen-health](https://crates.io/crates/halogen-health) | 0.1.0 | 0 | The application's health checks on a page of a Halogen panel, over spatie-larav… |
-| 2026-12-21 08:41:19 | [halogen-settings](https://crates.io/crates/halogen-settings) | 0.1.0 | 0 | Typed settings in one table, with a cache and encrypted secrets, for a Halogen… |
-| 2026-12-21 08:42:30 | [halogen-backup](https://crates.io/crates/halogen-backup) | 0.1.0 | 0 | Backups, their health and a button that makes one, in a Halogen panel. |
-| 2026-12-21 08:42:59 | [halogen-operations](https://crates.io/crates/halogen-operations) | 0.1.0 | 0 | Queues, failed jobs, batches, workflows and the schedule in a Halogen panel. |
-| 2026-12-21 08:43:30 | [gammon-rolls](https://crates.io/crates/gammon-rolls) | 0.2.0 | 0 | Enumerate two-dice outcomes for one or more target distances. Count direct and… |
-| 2026-12-21 08:43:59 | [halogen-permissions](https://crates.io/crates/halogen-permissions) | 0.1.0 | 0 | Roles and permissions in a Halogen panel, over spatie-laravel-permission: a rol… |
-| 2026-12-21 08:44:02 | [grpc-compio-web](https://crates.io/crates/grpc-compio-web) | 0.9.0 | 0 | grpc-web for grpc-compio servers: browser clients over HTTP/1.1 and HTTP/2, wit… |
-| 2026-12-21 08:46:35 | [laravel-socketio](https://crates.io/crates/laravel-socketio) | 0.1.0 | 0 | Socket.IO server (Engine.IO v4 / Socket.IO protocol v5) for Laravel for Rust, w… |
-| 2026-12-21 08:46:51 | [reforge-lintian-jar](https://crates.io/crates/reforge-lintian-jar) | 0.1.0 | 0 | Render Debian Lintian Java index lines from unpacked JAR entries, class headers… |
-| 2026-12-21 08:47:01 | [halogen-translatable](https://crates.io/crates/halogen-translatable) | 0.1.0 | 0 | Translatable fields of a Halogen panel over spatie-laravel-translatable: each l… |
-| 2026-12-21 08:47:28 | [refmd-sdk](https://crates.io/crates/refmd-sdk) | 0.0.0 | 0 | Rust SDK for writing RefMD Micro-WASI WebAssembly plugins |
-| 2026-12-21 08:51:14 | [rda-base](https://crates.io/crates/rda-base) | 0.1.0 | 0 | Runtime-free core traits and types for RDA: clock, runtime, metrics and error c… |
-| 2026-12-21 08:51:34 | [rda-model](https://crates.io/crates/rda-model) | 0.1.0 | 0 | Discord API data model for RDA: generated types, IDs, permissions and gateway p… |
-| 2026-12-21 08:51:53 | [rda-cache](https://crates.io/crates/rda-cache) | 0.1.0 | 0 | In-memory Discord cache for RDA with per-resource policies. |
-| 2026-12-21 08:52:01 | [rda-rt](https://crates.io/crates/rda-rt) | 0.1.0 | 0 | Runtime implementations for RDA: tokio and wasm clocks, task supervision, timer… |
-| 2026-12-21 08:52:16 | [archive-macros](https://crates.io/crates/archive-macros) | 0.1.0 | 0 | Derive macro for archive-kit layouts |
-| 2026-12-21 08:52:40 | [rda-http](https://crates.io/crates/rda-http) | 0.1.0 | 0 | Discord REST client for RDA with a rate limiter, retries and generated endpoint… |
-| 2026-12-21 08:53:20 | [archive-kit](https://crates.io/crates/archive-kit) | 0.1.0 | 0 | Estate zero-copy archive format: versioned envelope, mandatory validation, port… |
-| 2026-12-21 08:57:46 | [halogen-media-library](https://crates.io/crates/halogen-media-library) | 0.1.0 | 0 | Spatie's media library in a Halogen panel: a media field, thumbnails and a Medi… |
-| 2026-12-21 08:59:55 | [reforge-lintian-justifications](https://crates.io/crates/reforge-lintian-justifications) | 0.1.0 | 0 | Report inherited justifications and line-specific errors in Debian Lintian over… |
-| 2026-12-21 09:06:48 | [eikomatrix-qr](https://crates.io/crates/eikomatrix-qr) | 0.1.0 | 0 | QR Code (ISO/IEC 18004) and rMQR (ISO/IEC 23941) model, encoder and decoder |
-| 2026-12-21 09:07:49 | [halogen-tags](https://crates.io/crates/halogen-tags) | 0.1.0 | 0 | Spatie's tags in a Halogen panel: a tags field over one type, a column, an entr… |
-| 2026-12-21 09:11:12 | [pqc-agility-aws-sigv4](https://crates.io/crates/pqc-agility-aws-sigv4) | 0.1.0-beta.1 | 0 | AWS Signature Version 4 signing and credentials for the PQC Agility AWS adapters |
-| 2026-12-21 09:11:14 | [pqc-agility-core](https://crates.io/crates/pqc-agility-core) | 0.1.0-beta.1 | 0 | Shared Rust core of the PQC Agility library: canonical encodings, identifiers,… |
-| 2026-12-21 09:11:17 | [pqc-agility-vault-client](https://crates.io/crates/pqc-agility-vault-client) | 0.1.0-beta.1 | 0 | HashiCorp Vault / OpenBao HTTP client shared by the PQC Agility Transit and KV… |
-| 2026-12-21 09:11:19 | [pqc-agility-adapter-conformance](https://crates.io/crates/pqc-agility-adapter-conformance) | 0.1.0-beta.1 | 0 | Language-neutral adapter conformance scenarios (spec conformance/adapters) run… |
-| 2026-12-21 09:11:21 | [pqc-agility-aws-client](https://crates.io/crates/pqc-agility-aws-client) | 0.1.0-beta.1 | 0 | AWS JSON 1.1 client shared by the PQC Agility AWS adapters (KMS key wrapping, S… |
-| 2026-12-21 09:11:58 | [reforge-lintian-universal](https://crates.io/crates/reforge-lintian-universal) | 0.1.0 | 0 | Parse Debian Lintian universal-format hints and reproduce their group ordering… |
-| 2026-12-21 09:17:08 | [quo](https://crates.io/crates/quo) | 0.1.0 | 0 | A small, typed SQLite query layer for Rust and Tauri desktop apps, with a suffi… |
-| 2026-12-21 09:17:27 | [insular-core](https://crates.io/crates/insular-core) | 0.6.0-alpha.1 | 0 | Core model, analyzer, and interpreter for insular templates |
-| 2026-12-21 09:17:38 | [insular-macros](https://crates.io/crates/insular-macros) | 0.6.0-alpha.1 | 0 | Proc macro for compiling insular HTML components into typed Rust builders |
-| 2026-12-21 09:18:26 | [insular](https://crates.io/crates/insular) | 0.6.0-alpha.1 | 0 | Facade and site model for the insular HTML component library |
-| 2026-12-21 09:18:39 | [rime-api-xbuild](https://crates.io/crates/rime-api-xbuild) | 0.13.0 | 0 | Safe Rust bindings to librime with prebuilt SDKs and source-build fallback |
-| 2026-12-21 09:21:13 | [silt-engine](https://crates.io/crates/silt-engine) | 0.3.1 | 0 | Pure Rust read-only mmap search engine core for Silt |
-| 2026-12-21 09:21:39 | [rrdtool](https://crates.io/crates/rrdtool) | 0.0.1 | 0 | Native Rust implementation of RRDtool: round robin and perpetual time series, c… |
-| 2026-12-21 09:21:40 | [rrdtool-sys](https://crates.io/crates/rrdtool-sys) | 0.0.1 | 0 | Raw FFI bindings to the C librrd, used to check the native rrdtool crate agains… |
-| 2026-12-21 09:21:42 | [oxumon](https://crates.io/crates/oxumon) | 0.0.1 | 0 | Monitoring framework with sandboxed WASM and Lua check plugins that run with ex… |
-| 2026-12-21 09:21:46 | [silt-builder](https://crates.io/crates/silt-builder) | 0.3.1 | 0 | Offline immutable .silt index builder |
+| 2026-12-21 09:22:12 | [silt-cli](https://crates.io/crates/silt-cli) | 0.3.1 | 0 | Standalone CLI for building, inspecting, querying, and benchmarking .silt index… |
+| 2026-12-21 09:22:16 | [silt-rusqlite](https://crates.io/crates/silt-rusqlite) | 0.3.1 | 0 | Thin rusqlite adapter for loading and querying the Silt SQLite extension |
+| 2026-12-21 09:22:17 | [silt-sqlite](https://crates.io/crates/silt-sqlite) | 0.3.1 | 0 | Thin C-ABI SQLite loadable extension wrapping silt-engine |
+| 2026-12-21 09:22:24 | [pqc-agility-keywrap-transit](https://crates.io/crates/pqc-agility-keywrap-transit) | 0.1.0-beta.1 | 0 | HashiCorp Vault / OpenBao Transit adapter for the PQC Agility key-wrapping port… |
+| 2026-12-21 09:23:10 | [reforge-lintian-citations](https://crates.io/crates/reforge-lintian-citations) | 0.1.0 | 0 | Render Debian Lintian See-Also references to bugs, manual pages, files and poli… |
+| 2026-12-21 09:25:10 | [sockwrap](https://crates.io/crates/sockwrap) | 0.2.0 | 0 | A wrapper for Unix & IP datagram and framed stream sockets with RAII cleanup, t… |
+| 2026-12-21 09:30:02 | [rattlex-manager](https://crates.io/crates/rattlex-manager) | 0.1.0 | 0 | Manage Bazel dependencies for chigwell/rattlex (requires Python 3.11+) |
+| 2026-12-21 09:33:27 | [pqc-agility-objectstore-s3](https://crates.io/crates/pqc-agility-objectstore-s3) | 0.1.0-beta.1 | 0 | S3-compatible object storage reader (ranged reads) for PQC Agility FILE:v1 obje… |
+| 2026-12-21 09:35:08 | [silt-ffi](https://crates.io/crates/silt-ffi) | 0.3.1 | 0 | Panic-safe C ABI and zero-dependency Android JNI bindings for embedding Silt in… |
+| 2026-12-21 09:37:23 | [reforge-lintian-architectures](https://crates.io/crates/reforge-lintian-architectures) | 0.1.0 | 0 | Inspect Debian Lintian architecture aliases, wildcard expansions and single ove… |
+| 2026-12-21 09:40:38 | [frust-assets](https://crates.io/crates/frust-assets) | 0.6.10 | 0 | Run-time access to the assets the frust tool bundles with an app: read by key,… |
+| 2026-12-21 09:43:02 | [silt-wasm](https://crates.io/crates/silt-wasm) | 0.3.1 | 0 | WebAssembly (wasm-bindgen) bindings for the Silt pure-Rust search engine |
+| 2026-12-21 09:44:30 | [pqc-agility-provider-aws-lc](https://crates.io/crates/pqc-agility-provider-aws-lc) | 0.1.0-beta.1 | 0 | aws-lc-rs backend for the PQC Agility provider chain (FIPS-capable) |
+| 2026-12-21 09:46:25 | [bosch-smart-home-bridge](https://crates.io/crates/bosch-smart-home-bridge) | 0.1.0 | 0 | Client for the local API of the Bosch Smart Home Controller (pairing, REST, lon… |
+| 2026-12-21 09:46:26 | [bshb-model](https://crates.io/crates/bshb-model) | 0.1.0 | 0 | Typed models of the Bosch Smart Home Controller API (generated from the schema) |
+| 2026-12-21 09:48:25 | [reforge-lintian-diffstat](https://crates.io/crates/reforge-lintian-diffstat) | 0.1.0 | 0 | Parse saved diffstat reports and identify direct changes outside debian/ for De… |
+| 2026-12-21 09:52:30 | [tenferro-krylov](https://crates.io/crates/tenferro-krylov) | 0.17.0 | 0 | Krylov solvers (Lanczos eigsolve, CG and GMRES linsolve) over tenferro tensors,… |
+| 2026-12-21 09:52:48 | [tenferro-nn](https://crates.io/crates/tenferro-nn) | 0.17.0 | 0 | Neural-network operations (activations) for tenferro as out-of-tree extension o… |
+| 2026-12-21 09:53:08 | [tsci-integrate](https://crates.io/crates/tsci-integrate) | 0.17.0 | 0 | Pure Rust numerical integration: sampled data, adaptive and tanh-sinh quadratur… |
+| 2026-12-21 09:53:24 | [tsci-specials](https://crates.io/crates/tsci-specials) | 0.17.0 | 0 | Special functions in pure Rust, a port of SciPy's xsf: f64 today; Df64 (xprec)… |
+| 2026-12-21 09:53:39 | [tsci-optimize](https://crates.io/crates/tsci-optimize) | 0.17.0 | 0 | Pure Rust optimization, root finding, least squares, and finite differences |
+| 2026-12-21 09:54:59 | [unuit](https://crates.io/crates/unuit) | 1.0.0 | 0 | U.N. User Interface Toolkit — portable layout and interaction primitives |
+| 2026-12-21 09:54:59 | [unuit-fontconfig](https://crates.io/crates/unuit-fontconfig) | 1.0.0 | 0 | Optional Linux Fontconfig resolver for UNUIT |
+| 2026-12-21 09:55:00 | [unuit-line](https://crates.io/crates/unuit-line) | 1.0.0 | 0 | Single-line editing and Unicode wrapping for UNUIT |
+| 2026-12-21 09:55:02 | [unuit-d2d](https://crates.io/crates/unuit-d2d) | 1.0.0 | 0 | Direct2D / DirectWrite offscreen rendering for UNUIT |
+| 2026-12-21 09:55:02 | [unuit-desktop](https://crates.io/crates/unuit-desktop) | 1.0.0 | 0 | Desktop text layout and software rendering for UNUIT |
+| 2026-12-21 09:55:33 | [pqc-agility-provider-rustcrypto](https://crates.io/crates/pqc-agility-provider-rustcrypto) | 0.1.0-beta.1 | 0 | RustCrypto backend for the PQC Agility provider chain (not FIPS-validated) |
+| 2026-12-21 09:56:46 | [unuit-field](https://crates.io/crates/unuit-field) | 1.0.0 | 0 | Forms, input routing, rendering and native application shells for UNUIT |
+| 2026-12-21 09:58:55 | [stack-observation](https://crates.io/crates/stack-observation) | 0.1.0 | 0 | Versioned observation contract for the RecursiveIntell stack |
+| 2026-12-21 09:59:57 | [reforge-lintian-triggers](https://crates.io/crates/reforge-lintian-triggers) | 0.1.0 | 0 | Report Debian Lintian diagnostics for unknown, implicit-await and repeated trig… |
+| 2026-12-21 10:01:21 | [inkcase](https://crates.io/crates/inkcase) | 0.0.1 | 0 | Your type case, synced everywhere. |
+| 2026-12-21 10:02:17 | [musing](https://crates.io/crates/musing) | 0.1.0 | 0 | demo crate |
+| 2026-12-21 10:04:29 | [apixie](https://crates.io/crates/apixie) | 0.1.0 | 0 | demo crate |
+| 2026-12-21 10:04:32 | [frot-rustls](https://crates.io/crates/frot-rustls) | 0.23.4900 | 0 | A fork of rustls carrying a ClientHello shape patch: a fixed extension order an… |
+| 2026-12-21 10:05:32 | [faucet-common-feed](https://crates.io/crates/faucet-common-feed) | 1.0.0 | 0 | Durable event feed store (types, the FeedStore contract, SQLite and PostgreSQL… |
+| 2026-12-21 10:05:35 | [vber](https://crates.io/crates/vber) | 0.1.3 | 0 | The official Rust SDK for the vber.ai API: chat, embeddings, images, audio, vid… |
+| 2026-12-21 10:05:55 | [faucet-source-feed](https://crates.io/crates/faucet-source-feed) | 1.0.0 | 0 | Feed source connector for the faucet-stream ecosystem: reads a delivery's event… |
+| 2026-12-21 10:06:37 | [pqc-agility-secrets-vault](https://crates.io/crates/pqc-agility-secrets-vault) | 0.1.0-beta.1 | 0 | HashiCorp Vault / OpenBao KV version 2 adapter for the PQC Agility secrets-stor… |
+| 2026-12-21 10:07:49 | [bytemod-proto](https://crates.io/crates/bytemod-proto) | 0.1.0 | 0 | ByteMod: DOM changes as compact binary operations. Writer, reader and definitio… |
+| 2026-12-21 10:08:05 | [bytemod-headless](https://crates.io/crates/bytemod-headless) | 0.1.0 | 0 | ByteMod: apply DOM operations without a browser. Builds a Rust tree, renders HT… |
+| 2026-12-21 10:10:28 | [p384-nistz](https://crates.io/crates/p384-nistz) | 0.14.0 | 0 | The RustCrypto p384 crate with BoringSSL's nistz assembly for the NIST P-384 (a… |
+| 2026-12-21 10:11:38 | [reforge-lintian-cron](https://crates.io/crates/reforge-lintian-cron) | 0.1.0 | 0 | Check Debian package cron file names and cron.d permissions against Lintian's t… |
+| 2026-12-21 10:16:23 | [opensoundtrack](https://crates.io/crates/opensoundtrack) | 0.1.0 | 0 | Music that knows where the cuts are: one dramaturgy arc writes the music and de… |
+| 2026-12-21 10:17:40 | [pqc-agility-store-mysql](https://crates.io/crates/pqc-agility-store-mysql) | 0.1.0-beta.1 | 0 | MySQL 8.4 adapter for the PQC Agility storage ports (blocking, prepared stateme… |
 
 ## Data source
 

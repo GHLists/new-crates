@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T09:22:12.35293Z,silt-cli,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,"Standalone CLI for building, inspecting, querying, and benchmarking .silt indexes"
+2026-12-21T09:22:16.620968Z,silt-rusqlite,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,Thin rusqlite adapter for loading and querying the Silt SQLite extension
+2026-12-21T09:22:17.88811Z,silt-sqlite,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,Thin C-ABI SQLite loadable extension wrapping silt-engine
+2026-12-21T09:22:24.506043Z,pqc-agility-keywrap-transit,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,"HashiCorp Vault / OpenBao Transit adapter for the PQC Agility key-wrapping port (KMS-held KEKs, blocking I/O)"
+2026-12-21T09:23:10.663304Z,reforge-lintian-citations,0.1.0,0,0,,"Render Debian Lintian See-Also references to bugs, manual pages, files and policy sections as Markdown."
+2026-12-21T09:25:10.814738Z,sockwrap,0.2.0,0,0,,"A wrapper for Unix & IP datagram and framed stream sockets with RAII cleanup, thread-safe request/reply, and optional postcard/rkyv serialization."
+2026-12-21T09:30:02.928702Z,rattlex-manager,0.1.0,0,0,https://github.com/chigwell/rpack,Manage Bazel dependencies for chigwell/rattlex (requires Python 3.11+)
+2026-12-21T09:33:27.774421Z,pqc-agility-objectstore-s3,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,S3-compatible object storage reader (ranged reads) for PQC Agility FILE:v1 objects
+2026-12-21T09:35:08.956713Z,silt-ffi,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,"Panic-safe C ABI and zero-dependency Android JNI bindings for embedding Silt in iOS, iPadOS, macOS, and Android apps"
+2026-12-21T09:37:23.654955Z,reforge-lintian-architectures,0.1.0,0,0,,"Inspect Debian Lintian architecture aliases, wildcard expansions and single override restrictions offline."
+2026-12-21T09:40:38.758801Z,frust-assets,0.6.10,0,0,https://github.com/frust-rs/frust,"Run-time access to the assets the frust tool bundles with an app: read by key, list, or reach as a file."
+2026-12-21T09:43:02.186301Z,silt-wasm,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,WebAssembly (wasm-bindgen) bindings for the Silt pure-Rust search engine
+2026-12-21T09:44:30.518346Z,pqc-agility-provider-aws-lc,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,aws-lc-rs backend for the PQC Agility provider chain (FIPS-capable)
+2026-12-21T09:46:25.75603Z,bosch-smart-home-bridge,0.1.0,0,0,https://github.com/holomekc/bshb-rs,"Client for the local API of the Bosch Smart Home Controller (pairing, REST, long polling)"
+2026-12-21T09:46:26.957187Z,bshb-model,0.1.0,0,0,https://github.com/holomekc/bshb-rs,Typed models of the Bosch Smart Home Controller API (generated from the schema)
+2026-12-21T09:48:25.070352Z,reforge-lintian-diffstat,0.1.0,0,0,,Parse saved diffstat reports and identify direct changes outside debian/ for Debian Lintian patch reviews.
+2026-12-21T09:52:30.108128Z,tenferro-krylov,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Krylov solvers (Lanczos eigsolve, CG and GMRES linsolve) over tenferro tensors, built on the krylov crate"
+2026-12-21T09:52:48.084327Z,tenferro-nn,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,Neural-network operations (activations) for tenferro as out-of-tree extension ops
+2026-12-21T09:53:08.306502Z,tsci-integrate,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Pure Rust numerical integration: sampled data, adaptive and tanh-sinh quadrature, series summation and quadrature rules"
+2026-12-21T09:53:24.760358Z,tsci-specials,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Special functions in pure Rust, a port of SciPy's xsf: f64 today; Df64 (xprec) behind the `xprec` feature, added on request"
+2026-12-21T09:53:39.109044Z,tsci-optimize,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Pure Rust optimization, root finding, least squares, and finite differences"
+2026-12-21T09:54:59.36417Z,unuit,1.0.0,0,0,https://github.com/usagi/un-uit,U.N. User Interface Toolkit — portable layout and interaction primitives
+2026-12-21T09:54:59.939061Z,unuit-fontconfig,1.0.0,0,0,https://github.com/usagi/un-uit,Optional Linux Fontconfig resolver for UNUIT
+2026-12-21T09:55:00.472724Z,unuit-line,1.0.0,0,0,https://github.com/usagi/un-uit,Single-line editing and Unicode wrapping for UNUIT
+2026-12-21T09:55:02.404249Z,unuit-d2d,1.0.0,0,0,https://github.com/usagi/un-uit,Direct2D / DirectWrite offscreen rendering for UNUIT
+2026-12-21T09:55:02.866399Z,unuit-desktop,1.0.0,0,0,https://github.com/usagi/un-uit,Desktop text layout and software rendering for UNUIT
+2026-12-21T09:55:33.942938Z,pqc-agility-provider-rustcrypto,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,RustCrypto backend for the PQC Agility provider chain (not FIPS-validated)
+2026-12-21T09:56:46.324868Z,unuit-field,1.0.0,0,0,https://github.com/usagi/un-uit,"Forms, input routing, rendering and native application shells for UNUIT"
+2026-12-21T09:58:55.61144Z,stack-observation,0.1.0,0,0,https://github.com/RecursiveIntell/Libraries,Versioned observation contract for the RecursiveIntell stack
+2026-12-21T09:59:57.598058Z,reforge-lintian-triggers,0.1.0,0,0,,"Report Debian Lintian diagnostics for unknown, implicit-await and repeated triggers in package control files."
+2026-12-21T10:01:21.557508Z,inkcase,0.0.1,0,0,,"Your type case, synced everywhere."
+2026-12-21T10:02:17.166716Z,musing,0.1.0,0,0,https://github.com/sncufan/musing,demo crate
+2026-12-21T10:04:29.635714Z,apixie,0.1.0,0,0,https://github.com/sncufan/apixie,demo crate
+2026-12-21T10:04:32.101236Z,frot-rustls,0.23.4900,0,0,https://github.com/mudbungie/frot-rustls,"A fork of rustls carrying a ClientHello shape patch: a fixed extension order and wire lists, for clients that must present one exact ClientHello. Not the rustls project's crate; see FORK.md."
+2026-12-21T10:05:32.793886Z,faucet-common-feed,1.0.0,0,0,https://github.com/faucet-hq/faucet-stream,"Durable event feed store (types, the FeedStore contract, SQLite and PostgreSQL backends) for the faucet-stream ecosystem"
+2026-12-21T10:05:35.745406Z,vber,0.1.3,0,0,https://github.com/vberApi/vber,"The official Rust SDK for the vber.ai API: chat, embeddings, images, audio, video and asynchronous tasks behind one key."
+2026-12-21T10:05:55.114877Z,faucet-source-feed,1.0.0,0,0,https://github.com/faucet-hq/faucet-stream,Feed source connector for the faucet-stream ecosystem: reads a delivery's events from a durable feed store
+2026-12-21T10:06:37.446829Z,pqc-agility-secrets-vault,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,HashiCorp Vault / OpenBao KV version 2 adapter for the PQC Agility secrets-store ports (blocking I/O)
+2026-12-21T10:07:49.474876Z,bytemod-proto,0.1.0,0,0,https://github.com/me-you/bytemod,"ByteMod: DOM changes as compact binary operations. Writer, reader and definitions for the format, for WebAssembly and native code."
+2026-12-21T10:08:05.206197Z,bytemod-headless,0.1.0,0,0,https://github.com/me-you/bytemod,"ByteMod: apply DOM operations without a browser. Builds a Rust tree, renders HTML snapshots and can compute styles."
+2026-12-21T10:10:28.745539Z,p384-nistz,0.14.0,0,0,https://github.com/bizkit-io/p384-nistz,"The RustCrypto p384 crate with BoringSSL's nistz assembly for the NIST P-384 (a.k.a. secp384r1) elliptic curve, with support for ECDH, ECDSA signing/verification, and general purpose curve arithmetic…"
+2026-12-21T10:11:38.090457Z,reforge-lintian-cron,0.1.0,0,0,,Check Debian package cron file names and cron.d permissions against Lintian's two cron diagnostics.
+2026-12-21T10:16:23.553635Z,opensoundtrack,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"Music that knows where the cuts are: one dramaturgy arc writes the music and derives the film's cut plan from it. OpenSoundtrack 0.1 format, tempo map, fit-music / fit-cuts, MIDI, OTIO and REAPER rou…"
+2026-12-21T10:17:40.780926Z,pqc-agility-store-mysql,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,"MySQL 8.4 adapter for the PQC Agility storage ports (blocking, prepared statements only)"
