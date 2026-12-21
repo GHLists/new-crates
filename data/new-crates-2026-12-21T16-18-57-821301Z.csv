@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T15:22:06.659969Z,cartoline-store,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"SQLite schema, migrations, the single writer, the lock and the fact hash (B2-B4)."
+2026-12-21T15:22:11.215756Z,lika,0.1.0,0,0,https://github.com/flydog-ai/lika,Lika: AI-friendly compiled cross-platform native UI framework (Restricted TSX -> Unified UI IR -> CPUI / Web DOM / WeChat Skyline / Mobile)
+2026-12-21T15:22:51.586328Z,reforge-lintian-empty-package,0.1.0,0,0,,Detect empty Debian binary and installer packages from installed paths using Lintian documentation and metadata exceptions.
+2026-12-21T15:23:18.310359Z,kpm-core,0.1.1,0,0,https://github.com/kiokoio/kpm,Pulls versioned binaries from a registry into a local store and runs them. The library behind the kpm command.
+2026-12-21T15:25:08.248706Z,comp-markdown,0.5.5,0,0,https://github.com/magi8101/Dream,"Pure-Rust, zero-cc, forbid(unsafe_code) Markdown reader component for Dream powered by pulldown-cmark."
+2026-12-21T15:25:26.690376Z,comp-csv,0.5.5,0,0,https://github.com/magi8101/Dream,"Pure-Rust, zero-cc, forbid(unsafe_code) streaming RFC 4180 CSV/TSV viewport reader for Dream powered by BurntSushi csv."
+2026-12-21T15:25:50.210745Z,comp-pdf,0.5.5,0,0,https://github.com/magi8101/Dream,"Pure-Rust, zero-cc, forbid(unsafe_code) PDF reader component for Dream powered by lopdf."
+2026-12-21T15:26:09.886869Z,comp-data,0.5.5,0,0,https://github.com/magi8101/Dream,"Pure-Rust, zero-cc, forbid(unsafe_code) JSON/TOML tree inspector and Hex dump viewer component for Dream."
+2026-12-21T15:28:32.516422Z,html-auy-macros-core,0.2.3,0,0,https://github.com/st-all-one/html-auy,"Parser, validator and code generator for html-auy's html! macro."
+2026-12-21T15:28:52.746413Z,html-auy-macros,0.2.3,0,0,https://github.com/st-all-one/html-auy,Procedural macro html! for html-auy.
+2026-12-21T15:29:01.629991Z,html-auy,0.2.3,0,0,https://github.com/st-all-one/html-auy,"Typed, deterministic HTML generation for Rust with accessibility by construction."
+2026-12-21T15:29:08.910238Z,hio_quic_core,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Encryption-free RFC 9000/9002 QUIC transport core for hio: varint, frames, packet framing, flow control, CUBIC recovery, and DCID routing layout"
+2026-12-21T15:29:13.749546Z,hio_quic_plain,0.1.0,0,0,https://atomgit.com/net3/hio.git,Encryption-free plaintext QUIC transport over hio_quic_core with fixed-offset hio_quic_dcid routing and eBPF hot-restart draining
+2026-12-21T15:29:21.506669Z,hio_rpc,0.1.0,0,0,https://atomgit.com/net3/hio.git,Per-core !Send multiplexed RPC framework over plaintext QUIC (hio_quic_plain) and icode binary serialization
+2026-12-21T15:29:31.617079Z,kairotopos-verifier,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"Server-side validation for Kairotopos: PresencePayload integrity, challenge freshness and TOTP tokens."
+2026-12-21T15:32:09.79388Z,vmfs6,0.1.0,0,0,,Read-only VMFS6 datastore reader with raw/qcow2 disk image extraction
+2026-12-21T15:33:19.889263Z,cartoline-facts,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"Fact cache, resolvers and the replay engine."
+2026-12-21T15:33:35.931034Z,ryft-triton,0.0.1,0,0,https://github.com/eaplatanios/ryft,"Triton kernel loading, compilation, and execution support for Ryft."
+2026-12-21T15:33:53.850484Z,sidereal,0.3.1,0,0,https://github.com/karanabe/sidereal,A lightweight DNS forwarder for split-DNS environments
+2026-12-21T15:34:25.244374Z,elephc-semantics,0.0.0,0,0,https://github.com/illegalstudio/elephc,Shared semantic profiles for the Elephc compiler and eval runtime. Bootstrap for the first Elephc release.
+2026-12-21T15:34:40.503626Z,reforge-lintian-source-names,0.1.0,0,0,,"Compare Debian source package trees to attribute non-UTF-8 filenames to upstream, native or patched sources using Lintian rules."
+2026-12-21T15:37:20.505442Z,puzzle-evidence-partition,0.1.0,0,0,,"Stable partitioning of explicit known, unknown and not-applicable evidence in small puzzle datasets"
+2026-12-21T15:38:30.12664Z,commitsmith,0.1.0,0,0,https://github.com/vijay-kartik/commitsmith,Generate commit messages for your uncommitted changes with the Claude Code or Codex CLI
+2026-12-21T15:40:03.735561Z,kairotopos-ffi,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,uniffi-rs bindings exposing the Kairotopos core to Swift and Kotlin.
+2026-12-21T15:44:43.360715Z,nauth,0.0.0,0,0,,Placeholder: this version holds the name and contains no code
+2026-12-21T15:44:49.737139Z,ageris,0.1.2,0,0,https://github.com/lichtsinn/ageris-rs,"Feature flags, configuration and policies from Ageris JSON files, evaluated locally with the same answers as Ageris for Java"
+2026-12-21T15:44:54.900971Z,cartoline-index,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"Orchestration: sync, rebuild, overlays, layout and freshness (D1)."
+2026-12-21T15:46:50.981726Z,soundmeister,0.1.0,0,0,https://github.com/safteinzz/soundmeister,"master of your sound - a volume slider for everything that played, plays or will"
+2026-12-21T15:50:52.657489Z,jointwork-mail,0.1.1,0,0,https://bitbucket.org/sbitz/jointwork-mail,"The SMTP/IMAP seam: the mailer port, the SMTP and IMAP adapters, and magic-link email login."
+2026-12-21T15:53:08.125268Z,trussky,0.1.0,0,0,https://github.com/trussky/trussky,Core Rust library for Trussky devices.
+2026-12-21T15:53:18.590105Z,unidatabase,0.1.0,0,0,https://github.com/joatloa/unidatabase,Backend-independent database execution capabilities for Uniquery
+2026-12-21T15:53:33.896202Z,trussky-cli,0.1.0,0,0,https://github.com/trussky/trussky,Command-line interface for Trussky devices.
+2026-12-21T15:53:35.767512Z,trussky-fido2,0.1.0,0,0,https://github.com/trussky/trussky,FIDO2 App for Trussky devices.
+2026-12-21T15:53:37.584939Z,trussky-enclave,0.1.0,0,0,https://github.com/trussky/trussky,Enclave API for Trussky API.
+2026-12-21T15:53:39.38485Z,trussky-piv,0.1.0,0,0,https://github.com/trussky/trussky,Personal Identity Verification (PIV) app for Trussky devices.
+2026-12-21T15:55:50.472916Z,trussky-tpm,0.1.0,0,0,https://github.com/trussky/trussky,Trusted Platform Module (TPM) app for Trussky devices.
+2026-12-21T15:56:11.993919Z,cartoline-query,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"The read-only query layer. Never writes, never calls the network (A1)."
+2026-12-21T15:57:53.983756Z,eunha,0.1.0+mastodon.5.0.4,0,0,https://github.com/eunha-space/eunha,A Rust re-implementation of Mastodon that runs on an existing Mastodon database
+2026-12-21T16:00:15.490124Z,kui-dx11,0.1.0-alpha.92,0,0,https://github.com/qxuken/kui,Direct3D 11 renderer for Kui display lists
+2026-12-21T16:00:16.023672Z,kui-metal,0.1.0-alpha.92,0,0,https://github.com/qxuken/kui,Single-pass Metal encoder for Kui display lists on macOS
+2026-12-21T16:00:31.673806Z,eikogram-pdf,0.1.0,0,0,https://github.com/eikogram/eikogram-pdf-rs,"PDF document model (COS objects, pages, content streams) and its Eikogram drawing projection"
+2026-12-21T16:00:41.502741Z,cpe-nistir,0.1.0,0,0,https://github.com/Rootweave/cpe-nistir-rs,"CPE 2.3 names: parsing, URI and formatted string bindings, and name matching conforming to NIST IR 7695 and IR 7696"
+2026-12-21T16:05:45.648136Z,trussky-opgp,0.1.0,0,0,https://github.com/trussky/trussky,OpenPGP app for Trussky devices.
+2026-12-21T16:08:34.301364Z,cartoline-server,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"The local server behind `cartoline open` (SRV-05): loopback only, Host and Origin checks, a bearer token."
+2026-12-21T16:11:01.19142Z,brrrlift,0.1.0,0,0,https://github.com/tinkworks/brrrlift,"Builds and installs upstream's Cranelift codegen backend for each pinned Rust toolchain, and runs cargo with it."
+2026-12-21T16:15:26.270113Z,kento-jpeg,0.1.0,0,0,https://github.com/tcrossland/kento-jpeg,"A scalar JPEG decoder in integers, with no dependencies and no unsafe: the same bytes on every platform."
+2026-12-21T16:15:51.642572Z,trussky-device-test,0.1.0,0,0,https://github.com/trussky/trussky,Test utilities for Trussky devices.
+2026-12-21T16:16:54.378761Z,css-auy-macros-core,0.2.2,0,0,https://github.com/st-all-one/css-auy,"Parser, validator and code generator for css-auy macros."
+2026-12-21T16:17:41.509693Z,minimalloc-rs,0.1.0,0,0,https://github.com/computer-graphics-tools/minimalloc-rs,"A pure-Rust port of MiniMalloc, a static memory allocator for hardware-accelerated machine learning"
+2026-12-21T16:17:48.291124Z,css-auy-macros,0.2.2,0,0,https://github.com/st-all-one/css-auy,"Compile-time macros for css-auy: css!, palette!, classes! and tw!."
+2026-12-21T16:17:59.949337Z,css-auy,0.2.2,0,0,https://github.com/st-all-one/css-auy,"Typed, deterministic CSS artifacts with accessibility by construction."
+2026-12-21T16:18:16.314417Z,laravel-rust-http-paginate,1.0.0,0,0,https://github.com/philipannis/laravel-rust-http-paginate,Add paginate() to Laravel for Rust's HTTP client. Consume paginated APIs lazily while keeping your existing request configuration.

@@ -8,88 +8,66 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 15:20 UTC
+## Latest list — 2026-12-21 16:18 UTC
 
-New crates published between 2026-12-21 14:20 UTC and 2026-12-21 15:20 UTC.
+New crates published between 2026-12-21 15:20 UTC and 2026-12-21 16:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T15-20-10-608861Z.csv)
+[Full CSV](data/new-crates-2026-12-21T16-18-57-821301Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 14:21:14 | [latticode](https://crates.io/crates/latticode) | 0.1.0 | 0 | Euclidean lattice codes (Constructions A–D, optional sparse-graph LDLCs) and sh… |
-| 2026-12-21 14:22:11 | [reforge-lintian-ieee-data](https://crates.io/crates/reforge-lintian-ieee-data) | 0.1.0 | 0 | Detect possible bundled IEEE OUI and IAB data in Debian package paths using Lin… |
-| 2026-12-21 14:22:30 | [alvio-audio](https://crates.io/crates/alvio-audio) | 0.1.0 | 0 | Pure-Rust studio voice DSP and RNNoise neural denoising engine for AlvioRelay W… |
-| 2026-12-21 14:23:27 | [enshwick-core](https://crates.io/crates/enshwick-core) | 1.0.0 | 0 | Internal part of enshwick; depend on enshwick: Load, the top layer over the dom… |
-| 2026-12-21 14:23:33 | [truck-craft-mesh](https://crates.io/crates/truck-craft-mesh) | 0.1.0 | 0 | Polygon mesh data structures and algorithms |
-| 2026-12-21 14:23:51 | [rnkit-grpc](https://crates.io/crates/rnkit-grpc) | 0.3.0 | 0 | Reusable tonic channels and gRPC-Web clients for Rust Native Kit |
-| 2026-12-21 14:23:54 | [rnkit-http](https://crates.io/crates/rnkit-http) | 0.3.0 | 0 | Typed HTTP and JSON client for Rust Native Kit applications |
-| 2026-12-21 14:26:51 | [rnkit-query](https://crates.io/crates/rnkit-query) | 0.3.0 | 0 | Scoped, deduplicated async queries and pagination for Rust Native Kit |
-| 2026-12-21 14:30:39 | [ec_simd](https://crates.io/crates/ec_simd) | 0.2.0 | 0 | High-speed systematic Cauchy Reed-Solomon erasure coding over GF(2^8) powered b… |
-| 2026-12-21 14:30:53 | [rnkit-websocket](https://crates.io/crates/rnkit-websocket) | 0.3.0 | 0 | Lifecycle-aware WebSockets for Rust Native Kit applications |
-| 2026-12-21 14:33:34 | [enshwick-fake](https://crates.io/crates/enshwick-fake) | 1.0.0 | 0 | Internal part of enshwick; depend on enshwick: the fake loader for a mod's unit… |
-| 2026-12-21 14:33:47 | [otuken-core](https://crates.io/crates/otuken-core) | 0.1.0 | 0 | Shared cross-platform core models, platform abstractions, and YAML catalog load… |
-| 2026-12-21 14:33:54 | [otuken-alaz](https://crates.io/crates/otuken-alaz) | 0.1.0 | 0 | Declarative, whitelist-protected developer disk bloat scanner and cleaner engine |
-| 2026-12-21 14:34:00 | [kayra-tui](https://crates.io/crates/kayra-tui) | 0.1.0 | 0 | Interactive 5-tab terminal user interface for Kayra built with ratatui |
-| 2026-12-21 14:34:08 | [kayra](https://crates.io/crates/kayra) | 0.1.0 | 0 | Cross-platform developer environment toolbox and maintenance hub (setup, update… |
-| 2026-12-21 14:34:11 | [dfuc-request](https://crates.io/crates/dfuc-request) | 0.0.1 | 0 | DFU requests for dfuc |
-| 2026-12-21 14:34:34 | [truck-craft-geometry](https://crates.io/crates/truck-craft-geometry) | 0.1.0 | 0 | Geometric primitives: knot vectors, B-splines, NURBS, and T-splines |
-| 2026-12-21 14:36:04 | [reforge-lintian-init](https://crates.io/crates/reforge-lintian-init) | 0.1.0 | 0 | Check Debian package entries for deprecated Upstart files, init script permissi… |
-| 2026-12-21 14:37:33 | [aloy-structures-core](https://crates.io/crates/aloy-structures-core) | 0.1.0 | 0 | A priority queue whose items change priority, a disjoint set, an interval tree,… |
-| 2026-12-21 14:37:53 | [aloy](https://crates.io/crates/aloy) | 0.1.0 | 0 | Data structures and algorithms from aloy, a family of Python packages with Rust… |
-| 2026-12-21 14:38:09 | [rattle-ir](https://crates.io/crates/rattle-ir) | 0.3.0 | 0 | Canonical contract IR, deterministic JSON manifest, and PR diff engine for ratt… |
-| 2026-12-21 14:38:11 | [rattle-core](https://crates.io/crates/rattle-core) | 0.3.0 | 0 | no_std runtime primitives and violation handling for rattle-contracts |
-| 2026-12-21 14:38:15 | [rattle-macros](https://crates.io/crates/rattle-macros) | 0.3.0 | 0 | Procedural macros for rattle-contracts (requires, ensures, invariant, spec, opa… |
-| 2026-12-21 14:38:39 | [rattle-contracts](https://crates.io/crates/rattle-contracts) | 0.3.0 | 0 | Stable-Rust Design-by-Contract facade inspired by Anthropic's Rattle (no_std co… |
-| 2026-12-21 14:38:58 | [limtui](https://crates.io/crates/limtui) | 0.0.0 | 0 | Reserved for seeing and using a Limrun cloud machine or phone from your termina… |
-| 2026-12-21 14:39:48 | [cargo-rattle-contracts](https://crates.io/crates/cargo-rattle-contracts) | 0.3.0 | 0 | Stable syn-based contract enforcement, ratchet baseline, manifest, and PR diff… |
-| 2026-12-21 14:41:09 | [hc-base64](https://crates.io/crates/hc-base64) | 2.1.0 | 0 | Base64 and base64url encoder and decoder without dependencies, written for happ… |
-| 2026-12-21 14:43:55 | [eikogram-cgm](https://crates.io/crates/eikogram-cgm) | 0.1.0 | 0 | CGM (ISO/IEC 8632) metafile model: binary-encoding framing, precision machinery… |
-| 2026-12-21 14:43:57 | [grs-codec](https://crates.io/crates/grs-codec) | 0.1.0 | 0 | Generalized Reed–Solomon encoding and bounded-distance decoding over finite fie… |
-| 2026-12-21 14:44:05 | [chconn-derive](https://crates.io/crates/chconn-derive) | 0.0.0 | 0 | Derive macros for chconn, a ClickHouse native-protocol driver. Placeholder: the… |
-| 2026-12-21 14:44:19 | [seats](https://crates.io/crates/seats) | 0.3.0 | 0 | Seat apportionment methods |
-| 2026-12-21 14:44:30 | [nlr-service](https://crates.io/crates/nlr-service) | 2.1.0 | 0 | Job lifecycle and shared execution service for the FastNLR desktop app |
-| 2026-12-21 14:45:30 | [truck-craft-topology](https://crates.io/crates/truck-craft-topology) | 0.1.0 | 0 | Topological data structures: vertices, edges, wires, faces, shells, and solids |
-| 2026-12-21 14:46:03 | [duckpanel](https://crates.io/crates/duckpanel) | 0.1.0 | 0 | Product analytics and error reporting for Rust applications and servers |
-| 2026-12-21 14:46:05 | [bevy_duckpanel](https://crates.io/crates/bevy_duckpanel) | 0.1.0 | 0 | Duckpanel analytics and error reporting for Bevy games |
-| 2026-12-21 14:46:06 | [tauri-plugin-duckpanel](https://crates.io/crates/tauri-plugin-duckpanel) | 0.1.0 | 0 | Duckpanel analytics and error reporting for Tauri applications |
-| 2026-12-21 14:46:16 | [reforge-lintian-debug-files](https://crates.io/crates/reforge-lintian-debug-files) | 0.1.0 | 0 | Check Debian package inventories for misplaced debug paths and unexpected files… |
-| 2026-12-21 14:46:28 | [eikopixel-png](https://crates.io/crates/eikopixel-png) | 0.1.0 | 0 | PNG chunk model: parse the chunks of a PNG stream, view the standard chunk type… |
-| 2026-12-21 14:46:58 | [sd_reload](https://crates.io/crates/sd_reload) | 0.1.0 | 0 | Pure-Rust systemd notify, socket activation, signal handling, graceful drain, a… |
-| 2026-12-21 14:47:30 | [kairotopos-provider-uwb](https://crates.io/crates/kairotopos-provider-uwb) | 0.1.1 | 0 | UWB presence provider for Kairotopos: secure ToF ranging, direction-of-arrival… |
-| 2026-12-21 14:47:42 | [kairotopos-provider-nfc](https://crates.io/crates/kairotopos-provider-nfc) | 0.1.1 | 0 | Near-field NFC presence provider with NDEF nonce binding and NTAG 424 DNA count… |
-| 2026-12-21 14:47:53 | [kairotopos-provider-ultrasonic](https://crates.io/crates/kairotopos-provider-ultrasonic) | 0.1.1 | 0 | Ultrasonic (18-22 kHz) challenge-response presence provider for Kairotopos |
-| 2026-12-21 14:48:03 | [kairotopos-provider-vlc](https://crates.io/crates/kairotopos-provider-vlc) | 0.1.1 | 0 | Visible Light Communication (VLC) presence provider for Kairotopos: camera-base… |
-| 2026-12-21 14:48:13 | [kairotopos-provider-cv](https://crates.io/crates/kairotopos-provider-cv) | 0.1.1 | 0 | Computer-vision presence provider for Kairotopos: face-embedding match, livenes… |
-| 2026-12-21 14:48:24 | [kairotopos-provider-tee-attest](https://crates.io/crates/kairotopos-provider-tee-attest) | 0.1.1 | 0 | TEE attestation provider for Kairotopos: hardware-backed device integrity (Appl… |
-| 2026-12-21 14:49:17 | [ganakix](https://crates.io/crates/ganakix) | 0.1.0 | 0 | A thin async client for the Ganakix astrology API: one method per route, any HT… |
-| 2026-12-21 14:52:32 | [hear](https://crates.io/crates/hear) | 0.4.0 | 0 | Fast terminal audio player with waveform, cover palette, and synced lyrics |
-| 2026-12-21 14:54:35 | [dag-agent](https://crates.io/crates/dag-agent) | 0.1.0 | 0 | Deterministic multi-agent DAG runtime for LLM pipelines, with byte-identical re… |
-| 2026-12-21 14:56:36 | [truck-craft-meshing](https://crates.io/crates/truck-craft-meshing) | 0.1.0 | 0 | Tessellation and meshing algorithms for B-rep shapes |
-| 2026-12-21 14:56:43 | [eikogram-postscript-core](https://crates.io/crates/eikogram-postscript-core) | 0.1.0 | 0 | PostScript tokenizer/parser producing the token/cst stream for the typed Model:… |
-| 2026-12-21 14:58:14 | [eikogram-postscript](https://crates.io/crates/eikogram-postscript) | 0.1.0 | 0 | The eikogram PostScript crate: the published face of the eikogram-postscript-rs… |
-| 2026-12-21 14:58:19 | [eikogram-postscript-ffi](https://crates.io/crates/eikogram-postscript-ffi) | 0.1.0 | 0 | C ABI surface for eikogram-postscript-core (FFI consumers: the postscript gem b… |
-| 2026-12-21 14:58:38 | [kairotopos-provider-biometric](https://crates.io/crates/kairotopos-provider-biometric) | 0.1.1 | 0 | Biometric device-ownership provider for Kairotopos: OS biometric confirmation (… |
-| 2026-12-21 14:58:38 | [reforge-lintian-multiarch](https://crates.io/crates/reforge-lintian-multiarch) | 0.1.0 | 0 | Check Debian Multi-Arch foreign package inventories for Lintian build metadata… |
-| 2026-12-21 15:00:35 | [specls](https://crates.io/crates/specls) | 0.5.0 | 0 | A language server for RPM spec files |
-| 2026-12-21 15:01:14 | [cu-axum](https://crates.io/crates/cu-axum) | 0.1.1 | 0 | Opt-in Axum handlers for cu-sdk with application-owned sessions |
-| 2026-12-21 15:05:46 | [qorkv-client](https://crates.io/crates/qorkv-client) | 1.7.0 | 0 | Zero-dependency, #![forbid(unsafe_code)] Rust RESP2/3 client for QorKV (Core Ke… |
-| 2026-12-21 15:06:25 | [oxi-tun](https://crates.io/crates/oxi-tun) | 0.1.0-alpha.1 | 0 | TUN device setup, platform routing, and Windows DNS and filtering policies for… |
-| 2026-12-21 15:06:28 | [oxi-netstack](https://crates.io/crates/oxi-netstack) | 0.1.0-alpha.1 | 0 | Userspace TCP and UDP network stack for ClashRS built on smoltcp |
-| 2026-12-21 15:07:35 | [truck-craft-fillet](https://crates.io/crates/truck-craft-fillet) | 0.1.0 | 0 | Rolling-ball fillet operations for solid shell edges |
-| 2026-12-21 15:09:00 | [kairotopos-attestation](https://crates.io/crates/kairotopos-attestation) | 0.1.1 | 0 | Server-side hardware attestation verification (Apple App Attest, Google Play In… |
-| 2026-12-21 15:10:12 | [cartoline-core](https://crates.io/crates/cartoline-core) | 0.3.0 | 0 | Ids, errors, logging and data-folder paths shared by every Cartoline crate. |
-| 2026-12-21 15:10:18 | [cartoline-api](https://crates.io/crates/cartoline-api) | 0.3.0 | 0 | The HTTP contract (INT-01): routes, envelope, errors, events and every wire typ… |
-| 2026-12-21 15:10:30 | [reforge-lintian-arch-files](https://crates.io/crates/reforge-lintian-arch-files) | 0.1.0 | 0 | Check Debian package inventories for Lintian architecture triplet mismatches an… |
-| 2026-12-21 15:10:40 | [cartoline-discovery](https://crates.io/crates/cartoline-discovery) | 0.3.0 | 0 | Workspace file, repo checks, manifest, registry, default branch and services (C… |
-| 2026-12-21 15:10:50 | [cartoline-git](https://crates.io/crates/cartoline-git) | 0.3.0 | 0 | gitoxide wrapper: first-parent walk, tree diff, blob reads, renames, merge base… |
-| 2026-12-21 15:10:57 | [cartoline-parse](https://crates.io/crates/cartoline-parse) | 0.3.0 | 0 | tree-sitter grammars, extractors and the Fact types (H1). |
-| 2026-12-21 15:13:38 | [ls-rust](https://crates.io/crates/ls-rust) | 0.1.0 | 0 | A modern ls replacement written in Rust: git status, Nerd Font icons, tree view… |
-| 2026-12-21 15:14:36 | [rda-store](https://crates.io/crates/rda-store) | 0.1.0 | 0 | Storage traits for RDA (key-value, lease, queue) with in-memory and on-disk bac… |
-| 2026-12-21 15:15:14 | [rda-gateway](https://crates.io/crates/rda-gateway) | 0.1.0 | 0 | Discord gateway client for RDA: shards, session handling and the event pipeline. |
-| 2026-12-21 15:15:46 | [rda-kafka](https://crates.io/crates/rda-kafka) | 0.1.0 | 0 | Apache Kafka event broker for RDA (unstable): gateway processes publish, worker… |
-| 2026-12-21 15:16:15 | [rda-lavalink](https://crates.io/crates/rda-lavalink) | 0.1.0 | 0 | Lavalink v4 client for RDA. |
-| 2026-12-21 15:16:19 | [rda-macros](https://crates.io/crates/rda-macros) | 0.1.0 | 0 | Procedural macros for RDA: commands, components, modals and views. |
-| 2026-12-21 15:19:13 | [kairotopos-camara](https://crates.io/crates/kairotopos-camara) | 0.1.1 | 0 | CAMARA / GSMA Open Gateway Device Location Verification adapter for Kairotopos… |
+| 2026-12-21 15:22:06 | [cartoline-store](https://crates.io/crates/cartoline-store) | 0.3.0 | 0 | SQLite schema, migrations, the single writer, the lock and the fact hash (B2-B4… |
+| 2026-12-21 15:22:11 | [lika](https://crates.io/crates/lika) | 0.1.0 | 0 | Lika: AI-friendly compiled cross-platform native UI framework (Restricted TSX -… |
+| 2026-12-21 15:22:51 | [reforge-lintian-empty-package](https://crates.io/crates/reforge-lintian-empty-package) | 0.1.0 | 0 | Detect empty Debian binary and installer packages from installed paths using Li… |
+| 2026-12-21 15:23:18 | [kpm-core](https://crates.io/crates/kpm-core) | 0.1.1 | 0 | Pulls versioned binaries from a registry into a local store and runs them. The… |
+| 2026-12-21 15:25:08 | [comp-markdown](https://crates.io/crates/comp-markdown) | 0.5.5 | 0 | Pure-Rust, zero-cc, forbid(unsafe_code) Markdown reader component for Dream pow… |
+| 2026-12-21 15:25:26 | [comp-csv](https://crates.io/crates/comp-csv) | 0.5.5 | 0 | Pure-Rust, zero-cc, forbid(unsafe_code) streaming RFC 4180 CSV/TSV viewport rea… |
+| 2026-12-21 15:25:50 | [comp-pdf](https://crates.io/crates/comp-pdf) | 0.5.5 | 0 | Pure-Rust, zero-cc, forbid(unsafe_code) PDF reader component for Dream powered… |
+| 2026-12-21 15:26:09 | [comp-data](https://crates.io/crates/comp-data) | 0.5.5 | 0 | Pure-Rust, zero-cc, forbid(unsafe_code) JSON/TOML tree inspector and Hex dump v… |
+| 2026-12-21 15:28:32 | [html-auy-macros-core](https://crates.io/crates/html-auy-macros-core) | 0.2.3 | 0 | Parser, validator and code generator for html-auy's html! macro. |
+| 2026-12-21 15:28:52 | [html-auy-macros](https://crates.io/crates/html-auy-macros) | 0.2.3 | 0 | Procedural macro html! for html-auy. |
+| 2026-12-21 15:29:01 | [html-auy](https://crates.io/crates/html-auy) | 0.2.3 | 0 | Typed, deterministic HTML generation for Rust with accessibility by constructio… |
+| 2026-12-21 15:29:08 | [hio_quic_core](https://crates.io/crates/hio_quic_core) | 0.1.0 | 0 | Encryption-free RFC 9000/9002 QUIC transport core for hio: varint, frames, pack… |
+| 2026-12-21 15:29:13 | [hio_quic_plain](https://crates.io/crates/hio_quic_plain) | 0.1.0 | 0 | Encryption-free plaintext QUIC transport over hio_quic_core with fixed-offset h… |
+| 2026-12-21 15:29:21 | [hio_rpc](https://crates.io/crates/hio_rpc) | 0.1.0 | 0 | Per-core !Send multiplexed RPC framework over plaintext QUIC (hio_quic_plain) a… |
+| 2026-12-21 15:29:31 | [kairotopos-verifier](https://crates.io/crates/kairotopos-verifier) | 0.1.1 | 0 | Server-side validation for Kairotopos: PresencePayload integrity, challenge fre… |
+| 2026-12-21 15:32:09 | [vmfs6](https://crates.io/crates/vmfs6) | 0.1.0 | 0 | Read-only VMFS6 datastore reader with raw/qcow2 disk image extraction |
+| 2026-12-21 15:33:19 | [cartoline-facts](https://crates.io/crates/cartoline-facts) | 0.3.0 | 0 | Fact cache, resolvers and the replay engine. |
+| 2026-12-21 15:33:35 | [ryft-triton](https://crates.io/crates/ryft-triton) | 0.0.1 | 0 | Triton kernel loading, compilation, and execution support for Ryft. |
+| 2026-12-21 15:33:53 | [sidereal](https://crates.io/crates/sidereal) | 0.3.1 | 0 | A lightweight DNS forwarder for split-DNS environments |
+| 2026-12-21 15:34:25 | [elephc-semantics](https://crates.io/crates/elephc-semantics) | 0.0.0 | 0 | Shared semantic profiles for the Elephc compiler and eval runtime. Bootstrap fo… |
+| 2026-12-21 15:34:40 | [reforge-lintian-source-names](https://crates.io/crates/reforge-lintian-source-names) | 0.1.0 | 0 | Compare Debian source package trees to attribute non-UTF-8 filenames to upstrea… |
+| 2026-12-21 15:37:20 | [puzzle-evidence-partition](https://crates.io/crates/puzzle-evidence-partition) | 0.1.0 | 0 | Stable partitioning of explicit known, unknown and not-applicable evidence in s… |
+| 2026-12-21 15:38:30 | [commitsmith](https://crates.io/crates/commitsmith) | 0.1.0 | 0 | Generate commit messages for your uncommitted changes with the Claude Code or C… |
+| 2026-12-21 15:40:03 | [kairotopos-ffi](https://crates.io/crates/kairotopos-ffi) | 0.1.1 | 0 | uniffi-rs bindings exposing the Kairotopos core to Swift and Kotlin. |
+| 2026-12-21 15:44:43 | [nauth](https://crates.io/crates/nauth) | 0.0.0 | 0 | Placeholder: this version holds the name and contains no code |
+| 2026-12-21 15:44:49 | [ageris](https://crates.io/crates/ageris) | 0.1.2 | 0 | Feature flags, configuration and policies from Ageris JSON files, evaluated loc… |
+| 2026-12-21 15:44:54 | [cartoline-index](https://crates.io/crates/cartoline-index) | 0.3.0 | 0 | Orchestration: sync, rebuild, overlays, layout and freshness (D1). |
+| 2026-12-21 15:46:50 | [soundmeister](https://crates.io/crates/soundmeister) | 0.1.0 | 0 | master of your sound - a volume slider for everything that played, plays or will |
+| 2026-12-21 15:50:52 | [jointwork-mail](https://crates.io/crates/jointwork-mail) | 0.1.1 | 0 | The SMTP/IMAP seam: the mailer port, the SMTP and IMAP adapters, and magic-link… |
+| 2026-12-21 15:53:08 | [trussky](https://crates.io/crates/trussky) | 0.1.0 | 0 | Core Rust library for Trussky devices. |
+| 2026-12-21 15:53:18 | [unidatabase](https://crates.io/crates/unidatabase) | 0.1.0 | 0 | Backend-independent database execution capabilities for Uniquery |
+| 2026-12-21 15:53:33 | [trussky-cli](https://crates.io/crates/trussky-cli) | 0.1.0 | 0 | Command-line interface for Trussky devices. |
+| 2026-12-21 15:53:35 | [trussky-fido2](https://crates.io/crates/trussky-fido2) | 0.1.0 | 0 | FIDO2 App for Trussky devices. |
+| 2026-12-21 15:53:37 | [trussky-enclave](https://crates.io/crates/trussky-enclave) | 0.1.0 | 0 | Enclave API for Trussky API. |
+| 2026-12-21 15:53:39 | [trussky-piv](https://crates.io/crates/trussky-piv) | 0.1.0 | 0 | Personal Identity Verification (PIV) app for Trussky devices. |
+| 2026-12-21 15:55:50 | [trussky-tpm](https://crates.io/crates/trussky-tpm) | 0.1.0 | 0 | Trusted Platform Module (TPM) app for Trussky devices. |
+| 2026-12-21 15:56:11 | [cartoline-query](https://crates.io/crates/cartoline-query) | 0.3.0 | 0 | The read-only query layer. Never writes, never calls the network (A1). |
+| 2026-12-21 15:57:53 | [eunha](https://crates.io/crates/eunha) | 0.1.0+mastodon.5.0.4 | 0 | A Rust re-implementation of Mastodon that runs on an existing Mastodon database |
+| 2026-12-21 16:00:15 | [kui-dx11](https://crates.io/crates/kui-dx11) | 0.1.0-alpha.92 | 0 | Direct3D 11 renderer for Kui display lists |
+| 2026-12-21 16:00:16 | [kui-metal](https://crates.io/crates/kui-metal) | 0.1.0-alpha.92 | 0 | Single-pass Metal encoder for Kui display lists on macOS |
+| 2026-12-21 16:00:31 | [eikogram-pdf](https://crates.io/crates/eikogram-pdf) | 0.1.0 | 0 | PDF document model (COS objects, pages, content streams) and its Eikogram drawi… |
+| 2026-12-21 16:00:41 | [cpe-nistir](https://crates.io/crates/cpe-nistir) | 0.1.0 | 0 | CPE 2.3 names: parsing, URI and formatted string bindings, and name matching co… |
+| 2026-12-21 16:05:45 | [trussky-opgp](https://crates.io/crates/trussky-opgp) | 0.1.0 | 0 | OpenPGP app for Trussky devices. |
+| 2026-12-21 16:08:34 | [cartoline-server](https://crates.io/crates/cartoline-server) | 0.3.0 | 0 | The local server behind `cartoline open` (SRV-05): loopback only, Host and Orig… |
+| 2026-12-21 16:11:01 | [brrrlift](https://crates.io/crates/brrrlift) | 0.1.0 | 0 | Builds and installs upstream's Cranelift codegen backend for each pinned Rust t… |
+| 2026-12-21 16:15:26 | [kento-jpeg](https://crates.io/crates/kento-jpeg) | 0.1.0 | 0 | A scalar JPEG decoder in integers, with no dependencies and no unsafe: the same… |
+| 2026-12-21 16:15:51 | [trussky-device-test](https://crates.io/crates/trussky-device-test) | 0.1.0 | 0 | Test utilities for Trussky devices. |
+| 2026-12-21 16:16:54 | [css-auy-macros-core](https://crates.io/crates/css-auy-macros-core) | 0.2.2 | 0 | Parser, validator and code generator for css-auy macros. |
+| 2026-12-21 16:17:41 | [minimalloc-rs](https://crates.io/crates/minimalloc-rs) | 0.1.0 | 0 | A pure-Rust port of MiniMalloc, a static memory allocator for hardware-accelera… |
+| 2026-12-21 16:17:48 | [css-auy-macros](https://crates.io/crates/css-auy-macros) | 0.2.2 | 0 | Compile-time macros for css-auy: css!, palette!, classes! and tw!. |
+| 2026-12-21 16:17:59 | [css-auy](https://crates.io/crates/css-auy) | 0.2.2 | 0 | Typed, deterministic CSS artifacts with accessibility by construction. |
+| 2026-12-21 16:18:16 | [laravel-rust-http-paginate](https://crates.io/crates/laravel-rust-http-paginate) | 1.0.0 | 0 | Add paginate() to Laravel for Rust's HTTP client. Consume paginated APIs lazily… |
 
 ## Data source
 
