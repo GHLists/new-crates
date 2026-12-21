@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T06:21:06.90533Z,wolves,0.1.2,0,0,https://github.com/LupumLabs/lupum,"LUPUM deterministic fail-closed policy kernel for capability grants, egress ceilings, and tool authorization"
+2026-12-21T06:21:08.011486Z,beowulf,0.1.2,0,0,https://github.com/LupumLabs/lupum,"LUPUM deterministic linear-time policy enforcement, credential masking, and exploit inspection engine"
+2026-12-21T06:21:14.215316Z,ofdbox-folio-pptx,0.3.0,0,0,https://github.com/ofdbox/ofdbox-folio,PPTX (PresentationML) read adapter for OFDBox Folio.
+2026-12-21T06:22:05.785248Z,lampas-metal,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T06:22:24.840264Z,reforge-dh-resume,0.1.0,0,0,,"Preview Debian dh sequence resume positions, per-package work lists and exclusions from debhelper logs."
+2026-12-21T06:23:11.988842Z,sillok-replica,2.0.0,0,0,https://github.com/younghyun1/sillok,Event-driven synchronization for trusted Sillok clients
+2026-12-21T06:30:11.350658Z,sc-engine,0.1.1,0,0,https://github.com/nanithefkuc/sc-engine,Successive-cancellation (SC) and list (SCL / Fast-SSCL) decoding engine for binary polar transforms
+2026-12-21T06:30:55.783378Z,relora-sqlite,0.1.0,0,0,https://github.com/ademrdev/relora,"SQLite driver for Relora, built on sqlx."
+2026-12-21T06:32:06.582896Z,lampas-replay,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T06:33:09.524057Z,sillok-helper,2.0.0,0,0,https://github.com/younghyun1/sillok,"Local Sillok vault, reminder and synchronization service"
+2026-12-21T06:34:02.3727Z,reforge-dh-options,0.1.0,0,0,,"Trace Debian dh option forwarding, parallel defaults and helper optimization flags from byte arguments."
+2026-12-21T06:37:46.772352Z,tesserula,0.1.0,0,0,https://github.com/staticwire/tesserula,Sign in to YouTube in an isolated browser profile and keep the session cookies for yt-dlp
+2026-12-21T06:38:44.655827Z,blackwall-sdk,0.0.0,0,0,,Blackwall SDK. In development.
+2026-12-21T06:38:47.047368Z,data-fortress,0.0.0,0,0,,Data Fortress. In development.
+2026-12-21T06:40:18.888039Z,panoptest,0.6.0,0,0,https://github.com/proxenos-systems/panoptest,"Evidence-grade test orchestration for agent-driven development: registered suites, expectation contracts with three-valued verdicts, bounded output, MCP-native."
+2026-12-21T06:40:27.93844Z,stand-engraver,0.2.0,0,0,https://github.com/splch/stand,Partwise MusicXML to SVG and written-bar geometry
+2026-12-21T06:41:32.843757Z,stride-scheduler,0.1.0,0,0,https://github.com/example/crates,"A no_std-compatible stride scheduling implementation with SCHED_FIFO/SCHED_RR support, CPU affinity, and work-stealing"
+2026-12-21T06:42:06.45319Z,lampas-query,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T06:42:40.29981Z,aria-parakeet,0.1.0,0,0,https://github.com/Farhad-Shabani/parakeet-rs,"Aria's fork of parakeet-rs, published only for Aria's crates. Use parakeet-rs instead."
+2026-12-21T06:46:24.231738Z,reforge-dh-noop,0.1.0,0,0,,Parse Debian debhelper PROMISE: DH NOOP hints and preview helper skip decisions from supplied observations.
+2026-12-21T06:52:01.855055Z,blackwall-admission,0.0.0,0,0,,Blackwall admission. In development.
+2026-12-21T06:52:03.974616Z,lampas-minimize,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T06:52:03.976487Z,blackwall-second-verifier,0.0.0,0,0,,Blackwall second verifier. In development.
+2026-12-21T06:58:03.881885Z,reforge-dh-sequence,0.1.0,0,0,,"Preview Debian dh sequence edits, rules targets and architecture-specific command filtering."
+2026-12-21T07:01:04.319083Z,muse-video-shot-notes,0.1.0,0,0,,Validate video shot logs and estimate Muse Video 2.0 credits for planned takes from CSV.
+2026-12-21T07:01:41.472349Z,t4a-caching-core,0.1.0,0,0,https://github.com/tensor4all/t4a-gpu-backend,"Backend-neutral block policy (bookkeeping, split/coalesce, stream retirement, release-and-retry) of the tensor4all GPU caching allocators"
+2026-12-21T07:02:05.625489Z,lampas-update,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T07:02:07.530119Z,t4a-hip-sys,0.1.0,0,0,https://github.com/tensor4all/t4a-gpu-backend,"Run-time loaded HIP, rocBLAS and rocSOLVER function tables for tensor4all"
+2026-12-21T07:02:21.884128Z,t4a-hip-runtime,0.1.0,0,0,https://github.com/tensor4all/t4a-gpu-backend,"Standalone HIP execution runtime (one stream, caching allocator with VMM/fallback, ordered copies and a raw vendor seam) for tensor4all"
+2026-12-21T07:02:25.692199Z,x-search,0.1.1,0,0,https://github.com/conao3/rust-x-search,A small xAI X Search command-line client
+2026-12-21T07:02:42.032841Z,clawscope,0.2.1,0,0,https://github.com/conao3/rust-clawscope,CLI tool to inspect OpenClaw agent sessions
+2026-12-21T07:03:00.183777Z,rust-inspect-jsonl,0.2.1,0,0,https://github.com/conao3/rust-inspect-jsonl,Inspect Claude/Codex JSONL session logs from the command line.
+2026-12-21T07:03:33.487051Z,relaykit,0.2.1,0,0,https://github.com/conao3/rust-relaykit,Language-neutral communication gateway for AI agents
+2026-12-21T07:04:43.944632Z,pdf4rag,0.4.0,0,0,https://github.com/kalyanraospj/pdf4rag,"Layout-aware PDF to Markdown, JSON, and RAG-chunk parser with table detection and reading-order analysis"
+2026-12-21T07:07:56.710873Z,masque-h3,0.0.9,0,0,,"Fork of hyperium/h3 with the Cloudflare MASQUE `cf-connect-ip` Extended CONNECT protocol token, for building MASQUE / CONNECT-IP over HTTP/3 clients."
+2026-12-21T07:10:27.434237Z,aria-testkit,0.14.0,0,0,https://github.com/Farhad-Shabani/aria,"Test and bench support for Aria: a black-box acceptance runner, sandboxed daemons, and run artifacts"
+2026-12-21T07:11:33.19341Z,reforge-dh-config-files,0.1.0,0,0,,Inventory Debian debhelper package configuration suffixes and their active or disabled helpers from script annotations.
+2026-12-21T07:11:59.490498Z,rings-algebra,1.0.0,0,0,https://github.com/RingsNetwork/rings,Algebraic structure traits and law witnesses for Rings
+2026-12-21T07:12:04.660553Z,lampas-cli,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T07:12:15.846579Z,loco-admin,0.1.0,0,0,https://github.com/loco-admin/loco-admin,Batteries-included administration framework for Loco.rs applications
+2026-12-21T07:12:24.792121Z,rings-crypto,1.0.0,0,0,https://github.com/RingsNetwork/rings,"Elliptic-curve, post-quantum lattice, and stateless hash-based cryptography for Rings"
+2026-12-21T07:12:26.70743Z,identity-metadata-components,0.1.0,0,0,https://github.com/dataspace-rs/identity-metadata-components,"Yew and patternfly-yew components to view and edit the public identity metadata of organizations, served by the identity metadata service."
+2026-12-21T07:13:45.816252Z,rings-tun,1.0.0,0,0,https://github.com/RingsNetwork/rings,Native L3 TUN packet ingress runtime for Rings onion TCP streams.
+2026-12-21T07:19:28.126539Z,zstd-highway,0.1.0,0,0,https://github.com/dgavrilov/zstd-highway,"Zstandard compression in Rust with Google Highway SIMD kernels, from Bun's codec"
