@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T12:20:35.689253Z,rsx-optimize,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Hyperparameter optimization.
+2026-12-21T12:22:31.70787Z,artifactdiff-core,0.3.1,0,0,https://github.com/legend048/artifactdiff,"Core data model, bounded resource budgets, scheduler, and persistent cache for ArtifactDiff."
+2026-12-21T12:22:40.361544Z,reforge-lintian-essential,0.1.0,0,0,,"Check Debian Essential field values, placement and package names against Lintian's essential package list."
+2026-12-21T12:22:52.109254Z,artifactdiff-formats,0.3.1,0,0,https://github.com/legend048/artifactdiff,"Pure-Rust recursive archive, compression, text, JSON, and binary comparators for ArtifactDiff."
+2026-12-21T12:23:02.78084Z,artifactdiff-report,0.3.1,0,0,https://github.com/legend048/artifactdiff,"Deterministic terminal, versioned JSON, and script-free HTML report renderers for ArtifactDiff."
+2026-12-21T12:23:04.145603Z,rediv-form,0.1.0,0,0,https://github.com/Bloby22/rediv-rs,"Form state and validation for Rediv: fields, validators, field arrays and urlencoded data in Rust"
+2026-12-21T12:23:23.601406Z,artifactdiff-cli,0.3.1,0,0,https://github.com/legend048/artifactdiff,Safe Rust recursive software artifact comparison CLI for reproducible builds and supply-chain inspection.
+2026-12-21T12:23:36.155675Z,rediv-postcss,0.1.0,0,0,https://github.com/Bloby22/rediv-rs,"PostCSS-style CSS processing for Rediv: parser, plugin pipeline and built-in transforms in Rust"
+2026-12-21T12:24:12.316099Z,rediv-router,0.1.0,0,0,https://github.com/Bloby22/rediv-rs,"Client-side routing for Rediv: route patterns, guards, history and links in Rust"
+2026-12-21T12:24:28.769446Z,rustmatic-script,0.0.8,0,0,https://github.com/TalaatHarb/rustmatic,Interpreter and Rust transpiler for an Octave/MATLAB-style scripting language built on rustmatic
+2026-12-21T12:24:52.618561Z,navier-rounding,0.1.0,0,0,https://github.com/LupumLabs/marcellus,Exact rounding of scaled integer ratios to binary64
+2026-12-21T12:25:50.383733Z,rediv-state,0.1.0,0,0,https://github.com/Bloby22/rediv-rs,"Reactive state for Rediv: atoms, derived values, reducer stores, persistence and undo history in Rust"
+2026-12-21T12:25:55.812519Z,rediv-tailwind,0.1.0,0,0,https://github.com/Bloby22/rediv-rs,Tailwind-style utility classes for Rediv: class merging and CSS generation in Rust
+2026-12-21T12:28:43.285124Z,cloak-computer,0.8.3,0,0,https://github.com/super-msv/cloak-rs,"Computer use for agents, privately: a sandboxed virtual desktop whose traffic goes through cloak, or your own screen only when you allow it; one action vocabulary, screenshots scaled for models"
+2026-12-21T12:30:07.354807Z,osh-jit,0.1.0,0,0,https://github.com/oneshell-sh/osh,MIR optimizer and Tier-2 Forge JIT compiler for OneShell (osh)
+2026-12-21T12:30:44.355989Z,riprendi,0.1.0,0,0,https://github.com/ogiermaitre/riprendi,"Resumable, segmented HTTP downloads with integrity checks: a library and the `rpd` command"
+2026-12-21T12:30:58.174822Z,wings-stdlib,0.0.6,0,0,https://github.com/wings-lang/wings,Built-in signatures and bounded algorithms for Wings
+2026-12-21T12:32:07.537346Z,wings-compiler,0.0.6,0,0,https://github.com/wings-lang/wings,"Native compiler, static checker, and project CLI for the Wings programming language"
+2026-12-21T12:32:29.557128Z,wings-runtime,0.0.6,0,0,https://github.com/wings-lang/wings,"Actor runtime for Wings with preemptive scheduling, per-actor GC, and resource quotas"
+2026-12-21T12:34:37.508264Z,reforge-lintian-priority,0.1.0,0,0,,"Check Debian Priority fields for deprecated, unknown and excessive library priorities using Lintian rules."
+2026-12-21T12:35:22.120511Z,baursak,0.1.1,0,0,https://github.com/jedragons/baursak,Tasty tasks written in Lua
+2026-12-21T12:35:33.092821Z,navier-core,0.1.0,0,0,https://github.com/LupumLabs/marcellus,"Core ownership, resource-budget, verdict, and canonical framing primitives for Navier"
+2026-12-21T12:36:25.003175Z,bevy_mobile_ads,0.1.0,0,0,https://github.com/veriset-dev/bevy-mobile-ads,"Google Mobile Ads (AdMob) and UMP consent for Bevy and Rust games on Android and iOS, through the official SDKs"
+2026-12-21T12:39:06.142545Z,staged-core,0.1.0,0,0,https://github.com/afonsojramos/staged-rs,"Embeddable, zero-C Git staged-file task runner"
+2026-12-21T12:39:16.115758Z,staged-cli,0.1.0,0,0,https://github.com/afonsojramos/staged-rs,Fast native CLI for running tasks on Git staged files
+2026-12-21T12:40:57.972313Z,osh-vm,0.1.0,0,0,https://github.com/oneshell-sh/osh,"Bytecode compiler, stackless frame VM, expansion, and OSR bridge for OneShell (osh)"
+2026-12-21T12:41:40.421058Z,caralr,0.1.0,0,0,,"LALR(1) parser generator with a lexer, precedence support, and Rust code generation"
+2026-12-21T12:44:43.244833Z,recce-site,0.2.0,0,0,https://github.com/8ullyMaguire/recce-site,Public software usage observatory and recce web frontend: Axum + Leptos SSR + PostgreSQL with explainable lift rankings
+2026-12-21T12:44:52.266931Z,recce-cli,0.2.0,0,0,https://github.com/8ullyMaguire/recce,"Local-first, privacy-minimized, usage-aware software recommendations for Linux (CLI + TUI + SQLite)"
+2026-12-21T12:46:00.092902Z,navier-action,0.2.0,0,0,https://github.com/LupumLabs/marcellus,Exact rational dual-arc and primal-path action certificate checker and producer for Navier
+2026-12-21T12:47:58.104863Z,reforge-lintian-field-limits,0.1.0,0,0,,"Check Debian control fields for empty values, length limits and disallowed line breaks using Lintian rules."
+2026-12-21T12:52:07.964438Z,osh-builtins,0.1.0,0,0,https://github.com/oneshell-sh/osh,Shell builtins and standard Zsh/Bash loadable modules for OneShell (osh)
+2026-12-21T12:54:27.581554Z,gotg-intelligence,0.3.0,0,0,https://github.com/kanutocd/gotg,Player-safe strategy policies for Game of the Generals.
+2026-12-21T12:56:33.752453Z,offy-reader,0.1.1,0,0,https://github.com/SauloHS/offy,Reads and plays the local Offy library (.mus files and artists.json) on Linux and Windows
+2026-12-21T12:56:36.329418Z,navier-env,0.1.0,0,0,https://github.com/LupumLabs/marcellus,"Verifiable RLVR environments, procedural task generators, and exact graders for Navier"
+2026-12-21T12:57:52.084171Z,lualift-cli,0.0.1,0,0,https://github.com/nuskey8/lualift,Lualift standalone Lua 5.5 interpreter
+2026-12-21T12:58:39.63921Z,reforge-lintian-missing-fields,0.1.0,0,0,,Find missing required and recommended fields in Debian package metadata with Lintian's udeb exceptions.
+2026-12-21T12:59:40.793147Z,analyzed-ra-hir-analysis,0.0.0,0,0,https://github.com/zetaloop/Analyzed,Internal rust-analyzer backend crate for Analyzed
+2026-12-21T13:02:43.706159Z,osh-zle,0.1.0,0,0,https://github.com/oneshell-sh/osh,"Interactive ZLE line editor, syntax highlighting, and completion UI for OneShell (osh)"
+2026-12-21T13:07:10.052215Z,scuro-kernel,0.14.0,0,0,https://github.com/owlroute/chiaroscuro,"Pure, zero-dependency accounting law kernels extracted to Lean 4 via Charon and Aeneas."
+2026-12-21T13:09:18.31588Z,acton-consensus,11.0.0,0,0,https://github.com/Govcraft/acton-reactive,A deterministic viewstamped replication engine for durable Acton actors.
+2026-12-21T13:09:19.162888Z,acton-executor,11.0.0,0,0,https://github.com/Govcraft/acton-reactive,Standalone future scheduling and actor execution with a heap-free core and optional worker pool.
+2026-12-21T13:10:10.001233Z,reforge-lintian-origin-bugs,0.1.0,0,0,,Check Debian Origin and Bugs metadata for redundant defaults and Lintian bug tracker warnings.
+2026-12-21T13:11:13.186665Z,acton-embassy,11.0.0,0,0,https://github.com/Govcraft/acton-reactive,Allocation-free Embassy channel adapters for Acton actors and futures.
+2026-12-21T13:11:13.830181Z,acton-tokio,11.0.0,0,0,https://github.com/Govcraft/acton-reactive,Tokio channels and I/O drivers for Acton actors and futures.
+2026-12-21T13:12:10.917295Z,mirai-bindings-macros,0.1.0,0,0,https://github.com/trymirai/bindings,Procedural macro behind mirai-bindings
+2026-12-21T13:12:12.759773Z,mirai-bindings,0.1.0,0,0,https://github.com/trymirai/bindings,"Swift, Kotlin, TypeScript, Python and wasm bindings for a Rust API from one attribute"
+2026-12-21T13:12:27.644112Z,nsh-filter-core,0.1.0,0,0,https://github.com/AprilNEA/nsh-filter,"Typed filter state, in-memory matching and validated query snapshots for Rust."
+2026-12-21T13:12:31.012107Z,nsh-filter,0.1.0,0,0,https://github.com/AprilNEA/nsh-filter,"Reactive, unstyled Native Shell filter controls for Rust apps."
+2026-12-21T13:17:20.313191Z,enshwick-values,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the value types its layers share
+2026-12-21T13:17:22.144719Z,enshwick-abi,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the binary interface between the loader and a mod
+2026-12-21T13:17:22.942766Z,enshwick-typed,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the game's reflected types as generated Rust items
+2026-12-21T13:17:24.209491Z,enshwick-base,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: what every domain of the API shares
+2026-12-21T13:17:26.204319Z,enshwick-content,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the game's content and its rates
+2026-12-21T13:17:50.00085Z,scuro,0.14.0,0,0,https://github.com/owlroute/chiaroscuro,Shared firm-fundamentals domain vocabulary for the chiaroscuro encoder/decoder core.
+2026-12-21T13:20:30.778999Z,golden-mcp,0.2.0,0,0,https://github.com/HoChienkuo/golden,Model Context Protocol (MCP) support for Golden: expose registered tools to MCP hosts and consume remote MCP tools
