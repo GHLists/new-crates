@@ -8,58 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 07:19 UTC
+## Latest list — 2026-12-21 08:18 UTC
 
-New crates published between 2026-12-21 06:20 UTC and 2026-12-21 07:19 UTC.
+New crates published between 2026-12-21 07:19 UTC and 2026-12-21 08:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T07-19-38-860101Z.csv)
+[Full CSV](data/new-crates-2026-12-21T08-18-48-120051Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 06:21:06 | [wolves](https://crates.io/crates/wolves) | 0.1.2 | 0 | LUPUM deterministic fail-closed policy kernel for capability grants, egress cei… |
-| 2026-12-21 06:21:08 | [beowulf](https://crates.io/crates/beowulf) | 0.1.2 | 0 | LUPUM deterministic linear-time policy enforcement, credential masking, and exp… |
-| 2026-12-21 06:21:14 | [ofdbox-folio-pptx](https://crates.io/crates/ofdbox-folio-pptx) | 0.3.0 | 0 | PPTX (PresentationML) read adapter for OFDBox Folio. |
-| 2026-12-21 06:22:05 | [lampas-metal](https://crates.io/crates/lampas-metal) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
-| 2026-12-21 06:22:24 | [reforge-dh-resume](https://crates.io/crates/reforge-dh-resume) | 0.1.0 | 0 | Preview Debian dh sequence resume positions, per-package work lists and exclusi… |
-| 2026-12-21 06:23:11 | [sillok-replica](https://crates.io/crates/sillok-replica) | 2.0.0 | 0 | Event-driven synchronization for trusted Sillok clients |
-| 2026-12-21 06:30:11 | [sc-engine](https://crates.io/crates/sc-engine) | 0.1.1 | 0 | Successive-cancellation (SC) and list (SCL / Fast-SSCL) decoding engine for bin… |
-| 2026-12-21 06:30:55 | [relora-sqlite](https://crates.io/crates/relora-sqlite) | 0.1.0 | 0 | SQLite driver for Relora, built on sqlx. |
-| 2026-12-21 06:32:06 | [lampas-replay](https://crates.io/crates/lampas-replay) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
-| 2026-12-21 06:33:09 | [sillok-helper](https://crates.io/crates/sillok-helper) | 2.0.0 | 0 | Local Sillok vault, reminder and synchronization service |
-| 2026-12-21 06:34:02 | [reforge-dh-options](https://crates.io/crates/reforge-dh-options) | 0.1.0 | 0 | Trace Debian dh option forwarding, parallel defaults and helper optimization fl… |
-| 2026-12-21 06:37:46 | [tesserula](https://crates.io/crates/tesserula) | 0.1.0 | 0 | Sign in to YouTube in an isolated browser profile and keep the session cookies… |
-| 2026-12-21 06:38:44 | [blackwall-sdk](https://crates.io/crates/blackwall-sdk) | 0.0.0 | 0 | Blackwall SDK. In development. |
-| 2026-12-21 06:38:47 | [data-fortress](https://crates.io/crates/data-fortress) | 0.0.0 | 0 | Data Fortress. In development. |
-| 2026-12-21 06:40:18 | [panoptest](https://crates.io/crates/panoptest) | 0.6.0 | 0 | Evidence-grade test orchestration for agent-driven development: registered suit… |
-| 2026-12-21 06:40:27 | [stand-engraver](https://crates.io/crates/stand-engraver) | 0.2.0 | 0 | Partwise MusicXML to SVG and written-bar geometry |
-| 2026-12-21 06:41:32 | [stride-scheduler](https://crates.io/crates/stride-scheduler) | 0.1.0 | 0 | A no_std-compatible stride scheduling implementation with SCHED_FIFO/SCHED_RR s… |
-| 2026-12-21 06:42:06 | [lampas-query](https://crates.io/crates/lampas-query) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
-| 2026-12-21 06:42:40 | [aria-parakeet](https://crates.io/crates/aria-parakeet) | 0.1.0 | 0 | Aria's fork of parakeet-rs, published only for Aria's crates. Use parakeet-rs i… |
-| 2026-12-21 06:46:24 | [reforge-dh-noop](https://crates.io/crates/reforge-dh-noop) | 0.1.0 | 0 | Parse Debian debhelper PROMISE: DH NOOP hints and preview helper skip decisions… |
-| 2026-12-21 06:52:01 | [blackwall-admission](https://crates.io/crates/blackwall-admission) | 0.0.0 | 0 | Blackwall admission. In development. |
-| 2026-12-21 06:52:03 | [lampas-minimize](https://crates.io/crates/lampas-minimize) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
-| 2026-12-21 06:52:03 | [blackwall-second-verifier](https://crates.io/crates/blackwall-second-verifier) | 0.0.0 | 0 | Blackwall second verifier. In development. |
-| 2026-12-21 06:58:03 | [reforge-dh-sequence](https://crates.io/crates/reforge-dh-sequence) | 0.1.0 | 0 | Preview Debian dh sequence edits, rules targets and architecture-specific comma… |
-| 2026-12-21 07:01:04 | [muse-video-shot-notes](https://crates.io/crates/muse-video-shot-notes) | 0.1.0 | 0 | Validate video shot logs and estimate Muse Video 2.0 credits for planned takes… |
-| 2026-12-21 07:01:41 | [t4a-caching-core](https://crates.io/crates/t4a-caching-core) | 0.1.0 | 0 | Backend-neutral block policy (bookkeeping, split/coalesce, stream retirement, r… |
-| 2026-12-21 07:02:05 | [lampas-update](https://crates.io/crates/lampas-update) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
-| 2026-12-21 07:02:07 | [t4a-hip-sys](https://crates.io/crates/t4a-hip-sys) | 0.1.0 | 0 | Run-time loaded HIP, rocBLAS and rocSOLVER function tables for tensor4all |
-| 2026-12-21 07:02:21 | [t4a-hip-runtime](https://crates.io/crates/t4a-hip-runtime) | 0.1.0 | 0 | Standalone HIP execution runtime (one stream, caching allocator with VMM/fallba… |
-| 2026-12-21 07:02:25 | [x-search](https://crates.io/crates/x-search) | 0.1.1 | 0 | A small xAI X Search command-line client |
-| 2026-12-21 07:02:42 | [clawscope](https://crates.io/crates/clawscope) | 0.2.1 | 0 | CLI tool to inspect OpenClaw agent sessions |
-| 2026-12-21 07:03:00 | [rust-inspect-jsonl](https://crates.io/crates/rust-inspect-jsonl) | 0.2.1 | 0 | Inspect Claude/Codex JSONL session logs from the command line. |
-| 2026-12-21 07:03:33 | [relaykit](https://crates.io/crates/relaykit) | 0.2.1 | 0 | Language-neutral communication gateway for AI agents |
-| 2026-12-21 07:04:43 | [pdf4rag](https://crates.io/crates/pdf4rag) | 0.4.0 | 0 | Layout-aware PDF to Markdown, JSON, and RAG-chunk parser with table detection a… |
-| 2026-12-21 07:07:56 | [masque-h3](https://crates.io/crates/masque-h3) | 0.0.9 | 0 | Fork of hyperium/h3 with the Cloudflare MASQUE `cf-connect-ip` Extended CONNECT… |
-| 2026-12-21 07:10:27 | [aria-testkit](https://crates.io/crates/aria-testkit) | 0.14.0 | 0 | Test and bench support for Aria: a black-box acceptance runner, sandboxed daemo… |
-| 2026-12-21 07:11:33 | [reforge-dh-config-files](https://crates.io/crates/reforge-dh-config-files) | 0.1.0 | 0 | Inventory Debian debhelper package configuration suffixes and their active or d… |
-| 2026-12-21 07:11:59 | [rings-algebra](https://crates.io/crates/rings-algebra) | 1.0.0 | 0 | Algebraic structure traits and law witnesses for Rings |
-| 2026-12-21 07:12:04 | [lampas-cli](https://crates.io/crates/lampas-cli) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
-| 2026-12-21 07:12:15 | [loco-admin](https://crates.io/crates/loco-admin) | 0.1.0 | 0 | Batteries-included administration framework for Loco.rs applications |
-| 2026-12-21 07:12:24 | [rings-crypto](https://crates.io/crates/rings-crypto) | 1.0.0 | 0 | Elliptic-curve, post-quantum lattice, and stateless hash-based cryptography for… |
-| 2026-12-21 07:12:26 | [identity-metadata-components](https://crates.io/crates/identity-metadata-components) | 0.1.0 | 0 | Yew and patternfly-yew components to view and edit the public identity metadata… |
-| 2026-12-21 07:13:45 | [rings-tun](https://crates.io/crates/rings-tun) | 1.0.0 | 0 | Native L3 TUN packet ingress runtime for Rings onion TCP streams. |
-| 2026-12-21 07:19:28 | [zstd-highway](https://crates.io/crates/zstd-highway) | 0.1.0 | 0 | Zstandard compression in Rust with Google Highway SIMD kernels, from Bun's codec |
+| 2026-12-21 07:22:02 | [lampas-android](https://crates.io/crates/lampas-android) | 0.2.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-21 07:22:29 | [telorite-url](https://crates.io/crates/telorite-url) | 0.1.0 | 0 | Canonical Telegram URL semantics: WHATWG parsing, Telegram deep-link classifica… |
+| 2026-12-21 07:22:35 | [telorite-macros](https://crates.io/crates/telorite-macros) | 0.11.2 | 0 | Procedural macros for Telorite |
+| 2026-12-21 07:22:42 | [telorite-moderation](https://crates.io/crates/telorite-moderation) | 0.1.0 | 0 | Shared moderation sanction executor: detector proposes, policy permits, this cr… |
+| 2026-12-21 07:23:02 | [rings-cli](https://crates.io/crates/rings-cli) | 1.0.0 | 0 | Unified Rings Network CLI composing node, TUI, and TURN capabilities via Cargo… |
+| 2026-12-21 07:23:35 | [telorite-core](https://crates.io/crates/telorite-core) | 0.17.0 | 0 | Telegram Bot API client for Telorite |
+| 2026-12-21 07:24:12 | [telorite-renderer](https://crates.io/crates/telorite-renderer) | 0.1.0 | 0 | Rich-text rendering (HTML and Markdown) for Telegram message entities |
+| 2026-12-21 07:24:52 | [tovmek](https://crates.io/crates/tovmek) | 0.1.0 | 0 | Fast, zero-LLM, deterministic structural diff analyzer |
+| 2026-12-21 07:25:56 | [reforge-dh-hook-lint](https://crates.io/crates/reforge-dh-hook-lint) | 0.1.0 | 0 | Diagnose Debian debhelper hook typos, nearest target names and hooks for disabl… |
+| 2026-12-21 07:32:05 | [laravel-push-notifications](https://crates.io/crates/laravel-push-notifications) | 0.1.0 | 0 | Push notifications for Laravel Rust: an APNs notification channel over HTTP/2 w… |
+| 2026-12-21 07:34:46 | [reforge-lintian-md5sums](https://crates.io/crates/reforge-lintian-md5sums) | 0.1.0 | 0 | Parse Debian md5sums control files with Lintian filename escapes, duplicate han… |
+| 2026-12-21 07:34:47 | [laravel-phone-auth](https://crates.io/crates/laravel-phone-auth) | 0.1.0 | 0 | Sign in with a mobile number and a one-time SMS code for Laravel Rust: send and… |
+| 2026-12-21 07:41:04 | [libsbgn-render](https://crates.io/crates/libsbgn-render) | 0.1.0 | 0 | Local SVG and PNG rendering of SBGN maps |
+| 2026-12-21 07:42:30 | [lgm-git](https://crates.io/crates/lgm-git) | 0.2.4-alpha | 0 | A simple CLI tool to manage Git repositories |
+| 2026-12-21 07:43:23 | [roomtree](https://crates.io/crates/roomtree) | 0.0.1 | 0 | room, formerly simgit: disk-efficient copy-on-write Git worktrees for running m… |
+| 2026-12-21 07:45:44 | [pax-process-host](https://crates.io/crates/pax-process-host) | 0.39.3 | 0 | Local development session protocol and process supervision for Pax |
+| 2026-12-21 07:47:39 | [reforge-lintian-log](https://crates.io/crates/reforge-lintian-log) | 0.1.0 | 0 | Render Debian Lintian build logs as UTF-8 with byte-exact hexadecimal markers f… |
+| 2026-12-21 07:49:20 | [degus-codec](https://crates.io/crates/degus-codec) | 0.1.0 | 0 | Builds and parses the UART frames of DWIN T5L displays, and encodes and decodes… |
+| 2026-12-21 07:54:20 | [telorite-storage](https://crates.io/crates/telorite-storage) | 0.1.0 | 0 | Storage backends and contracts for Telorite dialogues and applications |
+| 2026-12-21 07:54:29 | [telorite-auth](https://crates.io/crates/telorite-auth) | 0.1.0 | 0 | Authentication and OAuth primitives for Telorite applications: Telegram identit… |
+| 2026-12-21 07:54:35 | [telorite-statistics](https://crates.io/crates/telorite-statistics) | 0.2.0 | 0 | Independent chat statistics core for Telegram community bots: reaction sentimen… |
+| 2026-12-21 07:57:18 | [tessera-automod](https://crates.io/crates/tessera-automod) | 0.8.16 | 0 | Proc-macro that emits mod declarations for a directory |
+| 2026-12-21 07:58:44 | [reforge-lintian-permissions](https://crates.io/crates/reforge-lintian-permissions) | 0.1.0 | 0 | Decode Debian Lintian archive permission strings into Unix mode bits for packag… |
+| 2026-12-21 08:03:49 | [stem-split-qa](https://crates.io/crates/stem-split-qa) | 0.1.0 | 0 | Zero-dependency Rust CLI and library to audit PCM WAV loudness, digital clippin… |
+| 2026-12-21 08:07:31 | [telorite](https://crates.io/crates/telorite) | 0.21.0 | 0 | An elegant Telegram bots framework for Rust |
+| 2026-12-21 08:08:36 | [cluster-mass-inversion](https://crates.io/crates/cluster-mass-inversion) | 0.1.0 | 0 | Radial cluster mass predictions from lensing and projected escape velocities |
+| 2026-12-21 08:09:00 | [dialect-probe](https://crates.io/crates/dialect-probe) | 0.2.0 | 0 | Detect CSV, TSV and custom delimiters in Rust or from the command line. Inspect… |
+| 2026-12-21 08:09:20 | [reforge-lintian-path](https://crates.io/crates/reforge-lintian-path) | 0.1.0 | 0 | Normalize package paths and link targets as raw bytes for Debian Lintian diagno… |
+| 2026-12-21 08:11:50 | [scipeek](https://crates.io/crates/scipeek) | 0.1.0 | 0 | cat for scientific data. Preview tables, arrays and images in your terminal. |
+| 2026-12-21 08:11:54 | [fanwal-cache](https://crates.io/crates/fanwal-cache) | 0.1.0 | 0 | fanwal's per-log cache of chunks, shared by every cursor (internal) |
+| 2026-12-21 08:11:54 | [fanwal-codec](https://crates.io/crates/fanwal-codec) | 0.1.0 | 0 | fanwal's record format: blocks, fragments, the chained CRC and batches (interna… |
+| 2026-12-21 08:11:55 | [fanwal-segment](https://crates.io/crates/fanwal-segment) | 0.1.0 | 0 | fanwal's segment files, with direct I/O or the buffered fallback (internal) |
+| 2026-12-21 08:11:56 | [fanwal](https://crates.io/crates/fanwal) | 0.1.0 | 0 | A fan-out append-only log for compio: one writer, many cursors, direct I/O |
 
 ## Data source
 

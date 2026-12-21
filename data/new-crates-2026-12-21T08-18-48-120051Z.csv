@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T07:22:02.173953Z,lampas-android,0.2.0,0,0,https://github.com/formetaohy/Lampas,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-21T07:22:29.171865Z,telorite-url,0.1.0,0,0,https://github.com/Telorite/telorite,"Canonical Telegram URL semantics: WHATWG parsing, Telegram deep-link classification/builders, and bounded text extraction"
+2026-12-21T07:22:35.611489Z,telorite-macros,0.11.2,0,0,https://github.com/Telorite/telorite,Procedural macros for Telorite
+2026-12-21T07:22:42.751637Z,telorite-moderation,0.1.0,0,0,https://github.com/Telorite/telorite,"Shared moderation sanction executor: detector proposes, policy permits, this crate executes through store/Telegram ports"
+2026-12-21T07:23:02.214361Z,rings-cli,1.0.0,0,0,https://github.com/RingsNetwork/rings,"Unified Rings Network CLI composing node, TUI, and TURN capabilities via Cargo feature flags."
+2026-12-21T07:23:35.649698Z,telorite-core,0.17.0,0,0,https://github.com/Telorite/telorite,Telegram Bot API client for Telorite
+2026-12-21T07:24:12.426002Z,telorite-renderer,0.1.0,0,0,https://github.com/Telorite/telorite,Rich-text rendering (HTML and Markdown) for Telegram message entities
+2026-12-21T07:24:52.502518Z,tovmek,0.1.0,0,0,https://github.com/a209m/Tovmek,"Fast, zero-LLM, deterministic structural diff analyzer"
+2026-12-21T07:25:56.908201Z,reforge-dh-hook-lint,0.1.0,0,0,,"Diagnose Debian debhelper hook typos, nearest target names and hooks for disabled commands in debian/rules."
+2026-12-21T07:32:05.0394Z,laravel-push-notifications,0.1.0,0,0,https://github.com/riseno/laravel-push-notifications,"Push notifications for Laravel Rust: an APNs notification channel over HTTP/2 with a fluent message builder, a provider token shared by every server, a device registry that disables dead tokens once,…"
+2026-12-21T07:34:46.323206Z,reforge-lintian-md5sums,0.1.0,0,0,,"Parse Debian md5sums control files with Lintian filename escapes, duplicate handling and malformed-line diagnostics."
+2026-12-21T07:34:47.33404Z,laravel-phone-auth,0.1.0,0,0,https://github.com/riseno/laravel-phone-auth,"Sign in with a mobile number and a one-time SMS code for Laravel Rust: send and verify through Twilio Verify, AWS Notify, Laravel's SMS or the log, with number checks, a country allowlist and throttl…"
+2026-12-21T07:41:04.532986Z,libsbgn-render,0.1.0,0,0,https://github.com/matthiaskoenig/libsbgnpy,Local SVG and PNG rendering of SBGN maps
+2026-12-21T07:42:30.928633Z,lgm-git,0.2.4-alpha,0,0,https://github.com/ackledotdev/lgm,A simple CLI tool to manage Git repositories
+2026-12-21T07:43:23.322263Z,roomtree,0.0.1,0,0,https://github.com/abendrothj/simgit,"room, formerly simgit: disk-efficient copy-on-write Git worktrees for running many agents at once. Placeholder; the first release is 0.6.0."
+2026-12-21T07:45:44.163946Z,pax-process-host,0.39.3,0,0,https://github.com/paxproject/pax,Local development session protocol and process supervision for Pax
+2026-12-21T07:47:39.220657Z,reforge-lintian-log,0.1.0,0,0,,Render Debian Lintian build logs as UTF-8 with byte-exact hexadecimal markers for invalid path components.
+2026-12-21T07:49:20.046577Z,degus-codec,0.1.0,0,0,https://github.com/phycrax/degus,"Builds and parses the UART frames of DWIN T5L displays, and encodes and decodes VP values with serde"
+2026-12-21T07:54:20.48572Z,telorite-storage,0.1.0,0,0,https://github.com/Telorite/telorite,Storage backends and contracts for Telorite dialogues and applications
+2026-12-21T07:54:29.616427Z,telorite-auth,0.1.0,0,0,https://github.com/Telorite/telorite,"Authentication and OAuth primitives for Telorite applications: Telegram identity providers, principals, grants, and a storage-backed OAuth2 authorization server core"
+2026-12-21T07:54:35.040095Z,telorite-statistics,0.2.0,0,0,https://github.com/Telorite/telorite,"Independent chat statistics core for Telegram community bots: reaction sentiment, engagement math, retention cohorts, shared formatting helpers"
+2026-12-21T07:57:18.759419Z,tessera-automod,0.8.16,0,0,https://github.com/kindlingai/tessera,Proc-macro that emits mod declarations for a directory
+2026-12-21T07:58:44.615074Z,reforge-lintian-permissions,0.1.0,0,0,,Decode Debian Lintian archive permission strings into Unix mode bits for package diagnostics.
+2026-12-21T08:03:49.333492Z,stem-split-qa,0.1.0,0,0,https://github.com/vocalremover-one/stem-split-qa,"Zero-dependency Rust CLI and library to audit PCM WAV loudness, digital clipping, stereo correlation, and stem-separation readiness."
+2026-12-21T08:07:31.130278Z,telorite,0.21.0,0,0,https://github.com/Telorite/telorite,An elegant Telegram bots framework for Rust
+2026-12-21T08:08:36.602942Z,cluster-mass-inversion,0.1.0,0,0,https://github.com/Biglup/cluster-mass-inversion,Radial cluster mass predictions from lensing and projected escape velocities
+2026-12-21T08:09:00.473829Z,dialect-probe,0.2.0,0,0,https://github.com/poyeshsoftware/tabular-workbench,"Detect CSV, TSV and custom delimiters in Rust or from the command line. Inspect ambiguous layouts, find uneven records, and check column counts with streaming reads and JSON reports."
+2026-12-21T08:09:20.448628Z,reforge-lintian-path,0.1.0,0,0,,Normalize package paths and link targets as raw bytes for Debian Lintian diagnostics.
+2026-12-21T08:11:50.576368Z,scipeek,0.1.0,0,0,https://github.com/AmashiNiw/scipeek,"cat for scientific data. Preview tables, arrays and images in your terminal."
+2026-12-21T08:11:54.398907Z,fanwal-cache,0.1.0,0,0,https://github.com/mattisonchao/fanwal,"fanwal's per-log cache of chunks, shared by every cursor (internal)"
+2026-12-21T08:11:54.835086Z,fanwal-codec,0.1.0,0,0,https://github.com/mattisonchao/fanwal,"fanwal's record format: blocks, fragments, the chained CRC and batches (internal)"
+2026-12-21T08:11:55.443167Z,fanwal-segment,0.1.0,0,0,https://github.com/mattisonchao/fanwal,"fanwal's segment files, with direct I/O or the buffered fallback (internal)"
+2026-12-21T08:11:56.051905Z,fanwal,0.1.0,0,0,https://github.com/mattisonchao/fanwal,"A fan-out append-only log for compio: one writer, many cursors, direct I/O"
