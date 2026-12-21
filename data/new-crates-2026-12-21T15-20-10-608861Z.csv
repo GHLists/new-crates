@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T14:21:14.665784Z,latticode,0.1.0,0,0,https://github.com/nanithefkuc/latticode,"Euclidean lattice codes (Constructions A–D, optional sparse-graph LDLCs) and shaped nested-lattice modems over AWGN."
+2026-12-21T14:22:11.921052Z,reforge-lintian-ieee-data,0.1.0,0,0,,Detect possible bundled IEEE OUI and IAB data in Debian package paths using Lintian rules.
+2026-12-21T14:22:30.759596Z,alvio-audio,0.1.0,0,0,https://github.com/Piyoxz/alviorelay,Pure-Rust studio voice DSP and RNNoise neural denoising engine for AlvioRelay WebRTC
+2026-12-21T14:23:27.466877Z,enshwick-core,1.0.0,0,0,https://github.com/enshwick/enshwick,"Internal part of enshwick; depend on enshwick: Load, the top layer over the domains"
+2026-12-21T14:23:33.581763Z,truck-craft-mesh,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Polygon mesh data structures and algorithms
+2026-12-21T14:23:51.032174Z,rnkit-grpc,0.3.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Reusable tonic channels and gRPC-Web clients for Rust Native Kit
+2026-12-21T14:23:54.349519Z,rnkit-http,0.3.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Typed HTTP and JSON client for Rust Native Kit applications
+2026-12-21T14:26:51.423419Z,rnkit-query,0.3.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Scoped, deduplicated async queries and pagination for Rust Native Kit"
+2026-12-21T14:30:39.17283Z,ec_simd,0.2.0,0,0,https://atomgit.com/i18n-site/rs,High-speed systematic Cauchy Reed-Solomon erasure coding over GF(2^8) powered by fearless_simd
+2026-12-21T14:30:53.254941Z,rnkit-websocket,0.3.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Lifecycle-aware WebSockets for Rust Native Kit applications
+2026-12-21T14:33:34.833848Z,enshwick-fake,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the fake loader for a mod's unit tests
+2026-12-21T14:33:47.552117Z,otuken-core,0.1.0,0,0,https://github.com/otuken-labs/kayra,"Shared cross-platform core models, platform abstractions, and YAML catalog loaders for the Otuken ecosystem"
+2026-12-21T14:33:54.183317Z,otuken-alaz,0.1.0,0,0,https://github.com/otuken-labs/kayra,"Declarative, whitelist-protected developer disk bloat scanner and cleaner engine"
+2026-12-21T14:34:00.600051Z,kayra-tui,0.1.0,0,0,https://github.com/otuken-labs/kayra,Interactive 5-tab terminal user interface for Kayra built with ratatui
+2026-12-21T14:34:08.999054Z,kayra,0.1.0,0,0,https://github.com/otuken-labs/kayra,"Cross-platform developer environment toolbox and maintenance hub (setup, update, clean, doctor, backup)"
+2026-12-21T14:34:11.955934Z,dfuc-request,0.0.1,0,0,https://cyberchaos.dev/kloenk/dfuc,DFU requests for dfuc
+2026-12-21T14:34:34.517363Z,truck-craft-geometry,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,"Geometric primitives: knot vectors, B-splines, NURBS, and T-splines"
+2026-12-21T14:36:04.140438Z,reforge-lintian-init,0.1.0,0,0,,"Check Debian package entries for deprecated Upstart files, init script permissions and rc directory placement using Lintian rules."
+2026-12-21T14:37:33.448375Z,aloy-structures-core,0.1.0,0,0,https://github.com/OllieKampo/aloy,"A priority queue whose items change priority, a disjoint set, an interval tree, a trie and running statistics. The pure-Rust core of the aloy-structures Python package."
+2026-12-21T14:37:53.078815Z,aloy,0.1.0,0,0,https://github.com/OllieKampo/aloy,"Data structures and algorithms from aloy, a family of Python packages with Rust cores: one feature per area, each re-exporting that area's pure-Rust core."
+2026-12-21T14:38:09.078434Z,rattle-ir,0.3.0,0,0,https://github.com/Veba-n/rattle-contracts,"Canonical contract IR, deterministic JSON manifest, and PR diff engine for rattle-contracts"
+2026-12-21T14:38:11.948325Z,rattle-core,0.3.0,0,0,https://github.com/Veba-n/rattle-contracts,no_std runtime primitives and violation handling for rattle-contracts
+2026-12-21T14:38:15.796263Z,rattle-macros,0.3.0,0,0,https://github.com/Veba-n/rattle-contracts,"Procedural macros for rattle-contracts (requires, ensures, invariant, spec, opaque, exempt)"
+2026-12-21T14:38:39.785042Z,rattle-contracts,0.3.0,0,0,https://github.com/Veba-n/rattle-contracts,Stable-Rust Design-by-Contract facade inspired by Anthropic's Rattle (no_std compatible)
+2026-12-21T14:38:58.415679Z,limtui,0.0.0,0,0,,"Reserved for seeing and using a Limrun cloud machine or phone from your terminal, beside your agent"
+2026-12-21T14:39:48.797751Z,cargo-rattle-contracts,0.3.0,0,0,https://github.com/Veba-n/rattle-contracts,"Stable syn-based contract enforcement, ratchet baseline, manifest, and PR diff CLI for rattle-contracts"
+2026-12-21T14:41:09.349486Z,hc-base64,2.1.0,0,0,https://github.com/riya-amemiya/happy-cracking,"Base64 and base64url encoder and decoder without dependencies, written for happy-cracking"
+2026-12-21T14:43:55.483971Z,eikogram-cgm,0.1.0,0,0,https://github.com/eikogram/eikogram-cgm-rs,"CGM (ISO/IEC 8632) metafile model: binary-encoding framing, precision machinery, and the Eikogram drawing projection"
+2026-12-21T14:43:57.865358Z,grs-codec,0.1.0,0,0,https://github.com/nanithefkuc/grs-codec,Generalized Reed–Solomon encoding and bounded-distance decoding over finite fields
+2026-12-21T14:44:05.860577Z,chconn-derive,0.0.0,0,0,https://github.com/vahid-sohrabloo/chconn-rs,"Derive macros for chconn, a ClickHouse native-protocol driver. Placeholder: the first release is in development."
+2026-12-21T14:44:19.47469Z,seats,0.3.0,0,0,https://github.com/tprodanov/seats,Seat apportionment methods
+2026-12-21T14:44:30.759959Z,nlr-service,2.1.0,0,0,https://github.com/CropCoder/FastNLR,Job lifecycle and shared execution service for the FastNLR desktop app
+2026-12-21T14:45:30.592436Z,truck-craft-topology,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,"Topological data structures: vertices, edges, wires, faces, shells, and solids"
+2026-12-21T14:46:03.252254Z,duckpanel,0.1.0,0,0,https://github.com/duckpanel/duckpanel-rust,Product analytics and error reporting for Rust applications and servers
+2026-12-21T14:46:05.515567Z,bevy_duckpanel,0.1.0,0,0,https://github.com/duckpanel/duckpanel-rust,Duckpanel analytics and error reporting for Bevy games
+2026-12-21T14:46:06.142231Z,tauri-plugin-duckpanel,0.1.0,0,0,https://github.com/duckpanel/duckpanel-rust,Duckpanel analytics and error reporting for Tauri applications
+2026-12-21T14:46:16.341048Z,reforge-lintian-debug-files,0.1.0,0,0,,Check Debian package inventories for misplaced debug paths and unexpected files in generated debug packages using Lintian rules.
+2026-12-21T14:46:28.356511Z,eikopixel-png,0.1.0,0,0,https://github.com/eikopixel/eikopixel-png-rs,"PNG chunk model: parse the chunks of a PNG stream, view the standard chunk types typed, and round-trip the bytes"
+2026-12-21T14:46:58.677626Z,sd_reload,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Pure-Rust systemd notify, socket activation, signal handling, graceful drain, and in-place re-exec"
+2026-12-21T14:47:30.934226Z,kairotopos-provider-uwb,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"UWB presence provider for Kairotopos: secure ToF ranging, direction-of-arrival sector checks and relay protection."
+2026-12-21T14:47:42.678998Z,kairotopos-provider-nfc,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Near-field NFC presence provider with NDEF nonce binding and NTAG 424 DNA counter anti-replay
+2026-12-21T14:47:53.658737Z,kairotopos-provider-ultrasonic,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Ultrasonic (18-22 kHz) challenge-response presence provider for Kairotopos
+2026-12-21T14:48:03.539344Z,kairotopos-provider-vlc,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Visible Light Communication (VLC) presence provider for Kairotopos: camera-based OOK/Manchester demodulation of the challenge nonce.
+2026-12-21T14:48:13.281544Z,kairotopos-provider-cv,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"Computer-vision presence provider for Kairotopos: face-embedding match, liveness (PAD), and optional visual localization (VPS)."
+2026-12-21T14:48:24.45549Z,kairotopos-provider-tee-attest,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"TEE attestation provider for Kairotopos: hardware-backed device integrity (Apple App Attest / Google Play Integrity) as an integrity factor, not a location sensor."
+2026-12-21T14:49:17.632631Z,ganakix,0.1.0,0,0,https://github.com/ganakix/ganakix-rust,"A thin async client for the Ganakix astrology API: one method per route, any HTTP library."
+2026-12-21T14:52:32.41423Z,hear,0.4.0,0,0,https://github.com/pikri69/hear-rs,"Fast terminal audio player with waveform, cover palette, and synced lyrics"
+2026-12-21T14:54:35.188675Z,dag-agent,0.1.0,0,0,https://github.com/DKDVE/dag-agent,"Deterministic multi-agent DAG runtime for LLM pipelines, with byte-identical replay"
+2026-12-21T14:56:36.71058Z,truck-craft-meshing,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Tessellation and meshing algorithms for B-rep shapes
+2026-12-21T14:56:43.940949Z,eikogram-postscript-core,0.1.0,0,0,https://github.com/eikogram/eikogram-postscript-rs,PostScript tokenizer/parser producing the token/cst stream for the typed Model::Program (parity with the Ruby lexer + ast_builder)
+2026-12-21T14:58:14.95768Z,eikogram-postscript,0.1.0,0,0,https://github.com/eikogram/eikogram-postscript-rs,The eikogram PostScript crate: the published face of the eikogram-postscript-rs engine
+2026-12-21T14:58:19.756486Z,eikogram-postscript-ffi,0.1.0,0,0,https://github.com/eikogram/eikogram-postscript-rs,C ABI surface for eikogram-postscript-core (FFI consumers: the postscript gem binding)
+2026-12-21T14:58:38.267862Z,kairotopos-provider-biometric,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,Biometric device-ownership provider for Kairotopos: OS biometric confirmation (Face ID / Touch ID / Android BiometricPrompt) as an ownership factor.
+2026-12-21T14:58:38.385066Z,reforge-lintian-multiarch,0.1.0,0,0,,Check Debian Multi-Arch foreign package inventories for Lintian build metadata and library diagnostics.
+2026-12-21T15:00:35.197323Z,specls,0.5.0,0,0,https://github.com/glehmann/specls,A language server for RPM spec files
+2026-12-21T15:01:14.345272Z,cu-axum,0.1.1,0,0,https://github.com/digital-gob-cl/cu-sdk,Opt-in Axum handlers for cu-sdk with application-owned sessions
+2026-12-21T15:05:46.932213Z,qorkv-client,1.7.0,0,0,https://github.com/qorkv/qorkv,"Zero-dependency, #![forbid(unsafe_code)] Rust RESP2/3 client for QorKV (Core Key-Value Engine)."
+2026-12-21T15:06:25.063396Z,oxi-tun,0.1.0-alpha.1,0,0,https://github.com/oxi-proxy/clash-rs,"TUN device setup, platform routing, and Windows DNS and filtering policies for ClashRS"
+2026-12-21T15:06:28.342841Z,oxi-netstack,0.1.0-alpha.1,0,0,https://github.com/oxi-proxy/clash-rs,Userspace TCP and UDP network stack for ClashRS built on smoltcp
+2026-12-21T15:07:35.002466Z,truck-craft-fillet,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Rolling-ball fillet operations for solid shell edges
+2026-12-21T15:09:00.022965Z,kairotopos-attestation,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,"Server-side hardware attestation verification (Apple App Attest, Google Play Integrity) for Kairotopos."
+2026-12-21T15:10:12.501954Z,cartoline-core,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"Ids, errors, logging and data-folder paths shared by every Cartoline crate."
+2026-12-21T15:10:18.418988Z,cartoline-api,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"The HTTP contract (INT-01): routes, envelope, errors, events and every wire type, with schemars."
+2026-12-21T15:10:30.692102Z,reforge-lintian-arch-files,0.1.0,0,0,,Check Debian package inventories for Lintian architecture triplet mismatches and missing architecture-dependent files.
+2026-12-21T15:10:40.088184Z,cartoline-discovery,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"Workspace file, repo checks, manifest, registry, default branch and services (C1-C7)."
+2026-12-21T15:10:50.341518Z,cartoline-git,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"gitoxide wrapper: first-parent walk, tree diff, blob reads, renames, merge base, HEAD reads (B7)."
+2026-12-21T15:10:57.626191Z,cartoline-parse,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"tree-sitter grammars, extractors and the Fact types (H1)."
+2026-12-21T15:13:38.455331Z,ls-rust,0.1.0,0,0,https://github.com/Aashman16wi/lsr,"A modern ls replacement written in Rust: git status, Nerd Font icons, tree view, recursive sizes, archive listing and JSON/CSV output — ls in rust"
+2026-12-21T15:14:36.74393Z,rda-store,0.1.0,0,0,https://github.com/rda-rs/rda,"Storage traits for RDA (key-value, lease, queue) with in-memory and on-disk backends."
+2026-12-21T15:15:14.731622Z,rda-gateway,0.1.0,0,0,https://github.com/rda-rs/rda,"Discord gateway client for RDA: shards, session handling and the event pipeline."
+2026-12-21T15:15:46.963166Z,rda-kafka,0.1.0,0,0,https://github.com/rda-rs/rda,"Apache Kafka event broker for RDA (unstable): gateway processes publish, workers consume."
+2026-12-21T15:16:15.059825Z,rda-lavalink,0.1.0,0,0,https://github.com/rda-rs/rda,Lavalink v4 client for RDA.
+2026-12-21T15:16:19.630106Z,rda-macros,0.1.0,0,0,https://github.com/rda-rs/rda,"Procedural macros for RDA: commands, components, modals and views."
+2026-12-21T15:19:13.993383Z,kairotopos-camara,0.1.1,0,0,https://github.com/KU-KUmber/kairotopos,CAMARA / GSMA Open Gateway Device Location Verification adapter for Kairotopos (server-side corroboration).
