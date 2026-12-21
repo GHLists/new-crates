@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T10:25:00.065236Z,reforge-lintian-usrmerge,0.1.0,0,0,,"Check Debian packages for Lintian merged-usr file collisions, duplicate libraries and unmerged paths."
+2026-12-21T10:26:41.325052Z,lutaml,0.1.5,0,0,https://github.com/lutaml/lutaml-rs,"LutaML — portable contracts, canonical values, LML tooling, and native engines"
+2026-12-21T10:28:44.061288Z,pqc-agility-store-postgres,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,PostgreSQL store adapter for the PQC Agility library (schema: spec/schema/postgresql)
+2026-12-21T10:30:16.625327Z,sqlite_everything,0.1.0,0,0,https://github.com/momomomotekito-byte/sqlite-everything,"One loadable SQLite extension with 926 functions and aggregates (text, Unicode/Japanese, JSON, crypto, time, stats, geo, math) plus HNSW vector, column-store and CSV virtual tables."
+2026-12-21T10:31:02.517882Z,dacrel-mcp,0.1.2,0,0,https://github.com/dacrel/mcp,Standalone Model Context Protocol (MCP) server for the Dacrel French and EU legal research API
+2026-12-21T10:32:19.691143Z,dacrel,0.1.0,0,0,,"Rust SDK and API endpoint builders for Dacrel, the French and EU legal research API"
+2026-12-21T10:33:47.181708Z,typerp,0.0.0,0,0,https://github.com/typerp-dev/typerp,"typerp: a typed, reliable roleplay framework and backend for GTA multiplayer platforms. Early development."
+2026-12-21T10:34:14.54478Z,reforge-lintian-compressed,0.1.0,0,0,,Detect Debian Lintian compressed-duplicate hints using byte paths and a package inventory lookup.
+2026-12-21T10:37:32.741913Z,asnoryn-queue,0.4.0,0,0,https://github.com/asnur/asnoryn,"Queues for the Asnoryn SDK: RabbitMQ with retry, DLX/DLQ, trace and request id propagation"
+2026-12-21T10:37:38.192139Z,asnoryn-scheduler,0.4.0,0,0,https://github.com/asnur/asnoryn,"Cron job scheduler for the Asnoryn SDK: timezones, env overrides, timeouts, no overlap, traced runs"
+2026-12-21T10:38:53.765356Z,superduper-dsp-core,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"The DSP primitives every SuperDuper crate shares: RBJ biquad, latency delay and (feature `stft`) a streaming STFT overlap-add processor. Zero dependencies without `stft`, wasm-friendly with it."
+2026-12-21T10:38:54.858571Z,superduper-dsp-sdk-build,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,One-line build.rs for SuperDuper DSP plugins: stamps a build number and date into the plugin's display name and version.
+2026-12-21T10:38:55.537633Z,superduper-dsp-sdk-macros,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,Procedural macros for the SuperDuper DSP SDK (parameter tables for CLAP effects).
+2026-12-21T10:38:56.824029Z,superduper-transcribe,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"Audio to MIDI for any pitched instrument (Spotify's Basic Pitch on tract, pure Rust, model embedded) plus a guitar decoder that names the string and fret."
+2026-12-21T10:39:00.993919Z,superduper-dsp-sdk,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"Helpers for writing CLAP audio plugins in Rust: fixed parameter tables, event and state plumbing, gestures, sidechain latch, build stamps and the SuperDuper bus that lets agents hear and steer every…"
+2026-12-21T10:39:07.285869Z,nsh-longbridge,0.1.0,0,0,https://github.com/longbridge/nsh-longbridge,"A component library for NSH apps: a neutral, token-customizable look on nsh/base's behavior, for TSX and Rust apps."
+2026-12-21T10:39:48.11677Z,pqc-agility-keywrap-awskms,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,"AWS KMS adapter for the PQC Agility key-wrapping port (KMS-held KEKs, blocking I/O, SigV4)"
+2026-12-21T10:42:53.236137Z,tenferro-special,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Special functions (lgamma, digamma, polygamma, i0e, i1e) as tenferro extension ops with autodiff"
+2026-12-21T10:45:54.729723Z,superduper-loudness,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"ITU-R BS.1770-4 / EBU R128 loudness meter: momentary, short-term and integrated LUFS plus dBTP true peak. Pure Rust, no heavy dependencies, wasm-friendly."
+2026-12-21T10:46:14.460287Z,nsh-table-core,0.1.0,0,0,https://github.com/AprilNEA/nsh-table,Zero-dependency pure-Rust headless DataTable engine and declarative TableSchema.
+2026-12-21T10:46:16.485753Z,nsh-table,0.1.0,0,0,https://github.com/AprilNEA/nsh-table,"Headless DataTable engine, declarative TableSchema, and nsh-base::DataTable adapter for Native Shell."
+2026-12-21T10:46:42.897549Z,reforge-lintian-hardlinks,0.1.0,0,0,,Detect Debian Lintian hard link warnings for package entries under etc or across directories.
+2026-12-21T10:50:51.037266Z,pqc-agility-secrets-aws,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,AWS Secrets Manager adapter for the PQC Agility secrets-store ports (blocking I/O)
+2026-12-21T10:51:53.98867Z,osh,0.1.0-alpha.1,0,0,https://github.com/oneshell-sh/osh,OneShell (osh): multi-dialect Zsh 5.9.2 / Bash 5.3 / POSIX sh compatible shell in Rust
+2026-12-21T10:51:56.873426Z,oneshell,0.1.0-alpha.1,0,0,https://github.com/oneshell-sh/osh,OneShell (osh): multi-dialect Zsh 5.9.2 / Bash 5.3 / POSIX sh compatible shell in Rust
+2026-12-21T10:54:20.950341Z,multi-sponge,0.6.0,0,0,https://github.com/cryptidtech/multi-sponge.git,Digest absorb-challenge proof transcript data
+2026-12-21T10:54:28.689495Z,multi-transcript,0.6.1,0,0,https://github.com/cryptidtech/multi-transcript.git,Multiproof transcript instruction data
+2026-12-21T10:54:36.699197Z,multi-mpcith,0.5.1,0,0,https://github.com/cryptidtech/multi-mpcith.git,MPC-in-the-head proof engine for post-quantum key-generation proofs
+2026-12-21T10:54:44.728927Z,multi-proof,0.9.1,0,0,https://github.com/cryptidtech/multi-proof.git,Generic stack-transcript Multiproof objects
+2026-12-21T10:55:20.793816Z,pigeonholes-licensing,0.1.0,0,0,https://github.com/usmanQNL/licensing-server,"Licence checks for Rust apps: Ed25519 signatures, expiry, and the 30-day check-in window, behind one check_license call."
+2026-12-21T10:55:28.893614Z,lorius,0.0.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,Crate name reserved for the Lorius project
+2026-12-21T10:56:55.523411Z,superduper-restore,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"Audio restoration DSP: spectral noise gating (adaptive or learned profile), late-reverb removal and RNNoise. Pure Rust, wasm-friendly, real-time or offline."
+2026-12-21T10:58:20.215319Z,reforge-lintian-directories,0.1.0,0,0,,Check Debian package directories for Lintian empty-directory and repeated path segment hints.
+2026-12-21T11:02:44.949734Z,pdrust,0.1.0,0,0,,"A modular, general-purpose embedded debugger in Rust"
+2026-12-21T11:04:01.314467Z,gametracker-api,1.0.0,0,0,https://github.com/boyfromhell/gametracker-api,"Client for the GameTracker.ro API: game servers with their map, players, rank and votes."
+2026-12-21T11:04:20.871811Z,anniewatch,1.1.3,0,0,https://github.com/developerannaliese/anniewatch,Log intelligence for Rust. Zero dependencies.
+2026-12-21T11:05:35.633932Z,krp-script-hook-sdk,0.1.0-rc.0,0,0,https://github.com/fynnhaupt/krp-script-hook,The library that scripts for krp-script-hook build against.
+2026-12-21T11:05:37.657329Z,superduper-synth-core,0.1.0,0,0,https://github.com/fortunto2/superduper-dsp,"The DSP behind the SuperDuper plugins: pitch tracking (YIN, SwiftF0), PSOLA and phase-vocoder pitch shifting, formant tracking, granular, PaulStretch, NAM amp-model inference, SFZ playback, compresso…"
+2026-12-21T11:06:36.480797Z,osh-forge-ir,0.2.2,0,0,https://github.com/oneshell-sh/forge,OneShell fork of Forge IR (0xtlt/forge): compact SSA intermediate representation with block parameters
+2026-12-21T11:06:47.284277Z,osh-forge-codegen,0.2.2,0,0,https://github.com/oneshell-sh/forge,"OneShell fork of Forge codegen (0xtlt/forge): target-independent machine layer, regalloc, and legalization"
+2026-12-21T11:06:58.062444Z,osh-forge-x86_64,0.2.2,0,0,https://github.com/oneshell-sh/forge,"OneShell fork of Forge x86-64 backend (0xtlt/forge): instruction selection, ABIs, and encoding"
+2026-12-21T11:07:06.38319Z,osh-forge-aarch64,0.2.2,0,0,https://github.com/oneshell-sh/forge,"OneShell fork of Forge AArch64 backend (0xtlt/forge): instruction selection, ABI, and encoding"
+2026-12-21T11:08:10.78509Z,udsdoc,0.1.0,0,0,,"AUTOSAR DCM/CanTp/Dem ARXML to UDS (ISO 14229) specification documents (LaTeX, Markdown, reStructuredText, JSON) and ISO 22901-1 ODX/PDX: the Rust port of udsdoc"
+2026-12-21T11:09:49.78719Z,ot-mcp-gate-core,0.1.0,0,0,https://github.com/pratamaizzat/ot-mcp-gate,"Pure Hexagonal core domain, port traits, and security gate pipeline for ot-mcp-gate"
+2026-12-21T11:10:28.250956Z,inflection-exchange,0.1.0,0,0,https://github.com/Inflection-Exchange/inflection-rust-sdk,Official standalone Rust SDK for Inflection Exchange.
+2026-12-21T11:11:08.979527Z,reforge-lintian-ownership,0.1.0,0,0,,"Check numeric owners, groups and special files in Debian package metadata using Lintian rules."
+2026-12-21T11:11:35.915513Z,ot-mcp-gate-outbound,0.1.0,0,0,https://github.com/pratamaizzat/ot-mcp-gate,"Outbound driven adapters (OT protocol connectors, YAML policy store, and JSONL audit sink) for ot-mcp-gate"
+2026-12-21T11:11:53.545759Z,ot-mcp-gate-inbound,0.1.0,0,0,https://github.com/pratamaizzat/ot-mcp-gate,Inbound driving adapters (MCP server and embedded Web UI) for ot-mcp-gate
+2026-12-21T11:12:06.568292Z,ot-mcp-gate,0.1.0,0,0,https://github.com/pratamaizzat/ot-mcp-gate,"Single-binary OT/IT DMZ security gate for MCP agents with an ISA-95 allowlist policy engine, PLC circuit breakers, HITL write approvals, and JSONL audit logs"
+2026-12-21T11:17:56.258432Z,rsx-automation,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Workflow automation for developer operations.
+2026-12-21T11:17:57.465566Z,rsx-ci,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,CI/CD execution.
+2026-12-21T11:17:58.613462Z,rsx-cloud,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Cloud integrations.
+2026-12-21T11:17:59.719647Z,rsx-crew,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Multi-agent orchestration (inspired by CrewAI).
+2026-12-21T11:18:00.818837Z,rsx-data,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Data processing.
