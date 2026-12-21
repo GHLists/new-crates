@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-20T23:22:45.509314Z,reforge-update-mime,0.1.0,2,2,,Inspect mailcap package fragments with Debian update-mime media type diagnostics and priority rules.
+2026-12-20T23:23:33.147794Z,definitely-proved,0.1.2,3,3,https://github.com/ndokutovich/definitely-proved,"Definitely Proved contract validation, generation, onboarding and Rattle check CLI"
+2026-12-20T23:27:05.233538Z,math-motif,2.0.0,3,3,https://github.com/vocaro/math-motif,Cross-platform core of Math Motif: LaTeX and MathML layout with OpenType MATH fonts.
+2026-12-20T23:34:07.086317Z,reforge-update-xmlcatalog,0.1.0,2,2,,Inspect and simulate Debian update-xmlcatalog registration changes and sorted data output in memory.
+2026-12-20T23:34:21.427937Z,prloom,0.1.1,1,1,https://github.com/LWWZH/prloom,"Track your own open GitHub PRs and dispatch isolated AI coding-agent workers (OpenCode, Claude Code, Codex, or Copilot CLI) to fix actionable problems."
+2026-12-20T23:37:16.947967Z,roomkey,0.1.0,2,2,https://github.com/rehearsal-labs/roomkey,Isolated Git worktrees for coding agents with local ownership and conservative cleanup
+2026-12-20T23:38:07.607859Z,lping-xnft,1.0.0,1,1,https://github.com/staccDOTsol/xnft-v1,"1:1 Coral xNFT (xnft5aaTo…) manifest validator, base58 pubkey checks, and PDA seed constants for Swig Wallet v1."
+2026-12-20T23:38:39.042608Z,miden-client-core,0.0.0,1,1,https://github.com/0xMiden/rust-sdk,Placeholder crate for a Miden client project
+2026-12-20T23:39:09.97484Z,miden-client-grpc,0.0.0,2,2,https://github.com/0xMiden/rust-sdk,Placeholder crate for a Miden client project
+2026-12-20T23:42:34.714515Z,appseats,0.2.2,5,5,https://github.com/appseats,Offline-verifiable Ed25519 software licensing runtime and declarative appseats.toml loader
+2026-12-20T23:45:50.176219Z,reforge-update-catalog,0.1.0,1,1,,Trace SGML catalog references and the first missing file using Debian update-catalog rules.
+2026-12-20T23:46:08.442755Z,tauri-plugin-appseats,0.2.2,1,1,https://github.com/appseats,Tauri v2 plugin for AppSeats offline Ed25519 licensing with structured errors and Specta TypeScript bindings
+2026-12-20T23:46:28.721487Z,appseats-cli,0.2.2,1,1,https://github.com/appseats,"Wrangler-style CLI, local Ed25519 simulator, and MCP server for AppSeats"
+2026-12-20T23:49:01.423575Z,hotlap,0.1.0,1,1,https://github.com/mjc/hotlap,Profile applications with native tools and inspect the results with flamegraphs and summaries.
+2026-12-20T23:58:30.131115Z,carozo-crypto,0.1.0,0,0,https://github.com/oxcabe/persica,"Pure-Rust cryptographic primitives for JOSE, OAuth 2.1, and OpenID Connect"
+2026-12-20T23:58:33.488947Z,carozo,0.1.0,0,0,https://github.com/oxcabe/persica,Pure-Rust sans-IO OAuth 2.1 and OpenID Connect protocol core
+2026-12-20T23:58:45.102702Z,omnizip,0.21.136,0,0,https://github.com/omnizip/omnizip-rs,"Umbrella crate for omnizip — re-exports every codec, container, and format crate in the workspace"
+2026-12-20T23:59:15.514382Z,reforge-apt-file-indices,0.1.0,0,0,,"Select Debian APT Contents indices with apt-file architecture, suite, origin and index name filters."
+2026-12-20T23:59:52.884783Z,openwrite,0.1.0,0,0,https://github.com/scorpionlegend/openwrite,A GUI-independent rich-text editing engine for Rust
+2026-12-21T00:00:06.900159Z,eyesonly,0.1.0,0,0,https://github.com/jamesgober/eyesonly,"Hold secrets in memory: redacted in logs, wiped on drop, page-locked, kept out of crash dumps and forked children. No required dependencies; close to drop-in for secrecy."
+2026-12-21T00:01:14.289528Z,semalume,0.1.17,0,0,https://github.com/semalume/semalume-rs,"Semalume Rust engine: sealed PARG/classification artifact loading, semantic tokenization, theme resolution, and serializers"
+2026-12-21T00:02:50.282594Z,mackerel,0.1.0,0,0,,placeholder
+2026-12-21T00:03:02.418331Z,mackerel_macros,0.1.0,0,0,,placeholder
+2026-12-21T00:03:11.47709Z,mackerel_core,0.1.0,0,0,,placeholder
+2026-12-21T00:05:42.217135Z,pizzazz,0.1.0,0,0,,placeholder
+2026-12-21T00:10:23.29031Z,claricle-qr,0.1.0,0,0,https://github.com/claricle/qr-rs,"QR Code (ISO/IEC 18004) and rMQR (ISO/IEC 23941) model, encoder and decoder"
+2026-12-21T00:11:15.320219Z,reforge-dpkg-diagnostics,0.1.0,0,0,,"Format literal Debian dpkg diagnostics, predict output streams and explain Linux subprocess wait statuses."
+2026-12-21T00:14:24.613013Z,ruxiq-cache,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Model, tool and retrieval caching for Ruxiq."
+2026-12-21T00:14:26.083951Z,ruxiq-serve,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"HTTP, streaming and WebSocket API for Ruxiq agents and graphs."
+2026-12-21T00:14:27.656405Z,ruxiq-session,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Sessions for Ruxiq agents: conversation state with app, user and temporary scopes, versioned artifacts, and a runner that ties them to an agent."
+2026-12-21T00:14:29.075306Z,ruxiq-worker,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Durable background jobs, schedules and worker pools for Ruxiq agents."
+2026-12-21T00:14:30.391016Z,ruxiq-workflow,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Durable graph workflows over agents and tools, with approvals and compensation."
+2026-12-21T00:16:10.757209Z,olybase-core,0.1.0,0,0,https://github.com/olytech-official/olybase,Shared building blocks for olybase: a JSON API response envelope and validated string types such as usernames and display names
+2026-12-21T00:16:11.377006Z,olybase-storage,0.1.0,0,0,https://github.com/olytech-official/olybase,File storage for olybase: S3-compatible object storage and image conversion
+2026-12-21T00:16:11.654649Z,olybase-web,0.1.0,0,0,https://github.com/olytech-official/olybase,"Axum server setup for olybase with CORS, compression, rate limiting, request tracing and TLS via rustls"
+2026-12-21T00:16:13.73976Z,olybase-security,0.1.0,0,0,https://github.com/olytech-official/olybase,"Authentication for olybase: JWTs, auth cookies, refresh tokens, Argon2 password hashing and an Axum auth guard"
+2026-12-21T00:16:14.039102Z,olybase-ws,0.1.0,0,0,https://github.com/olytech-official/olybase,WebSocket connection handling for olybase on top of Axum
+2026-12-21T00:18:09.772289Z,redhaven-tenant-spatie-activitylog,0.1.0,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-activitylog: each tenant has its own activity log, through redhaven-tenant."
+2026-12-21T00:18:58.367044Z,redhaven-tenant-spatie-medialibrary,0.1.0,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-medialibrary: each tenant has its own media, rows and files, through redhaven-tenant."
+2026-12-21T00:19:05.334151Z,redhaven-tenant-spatie-permission,0.1.0,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-permission: each tenant has its own roles and permissions, through redhaven-tenant."
+2026-12-21T00:19:10.161438Z,redhaven-tenant-spatie-tags,0.1.0,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-tags: each tenant has its own tags, through redhaven-tenant."
+2026-12-21T00:19:15.476083Z,redhaven-tenant-spatie-webhook-client,0.1.0,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-webhook-client: each tenant has its own webhook calls, through redhaven-tenant."
+2026-12-21T00:20:20.222677Z,ruxiq-a2a,0.1.0,0,0,https://github.com/Octophyn/ruxiq,Agent2Agent (A2A) protocol server and client for Ruxiq agents.
+2026-12-21T00:21:29.950383Z,pizzazz_core,0.1.0,0,0,,placeholder
+2026-12-21T00:21:42.81498Z,pizzazz_macros,0.1.0,0,0,,placeholder
+2026-12-21T00:23:23.182637Z,rusty_nvpower,0.1.0,0,0,https://github.com/Remade-With-Rust/remade_ffmpeg_rs,"Keeps an NVIDIA GPU at full clocks while your program runs: sets the driver's per-application ""prefer maximum performance"" power mode for the running executable, through NVAPI loaded at run time. For…"
+2026-12-21T00:23:29.62641Z,reforge-debconf-copy,0.1.0,0,0,,"Preview ordered owner, field, flag and variable writes for a Debian debconf-copydb item."
+2026-12-21T00:27:32.383162Z,olybase,0.1.0,0,0,https://github.com/olytech-official/olybase,"Modular meta-framework built on Axum: web server, auth, WebSockets, storage and input validation, each behind an opt-in feature"
+2026-12-21T00:30:03.970971Z,fontisan,0.1.0,0,0,https://github.com/fontist/fontisan-rs,"Pure-Rust font engine (read, scan, audit, convert), with an optional versioned C ABI"
+2026-12-21T00:31:54.008659Z,ruxiq-auth,0.1.0,0,0,https://github.com/Octophyn/ruxiq,JWT/OpenID Connect and token introspection authentication for Ruxiq servers.
+2026-12-21T00:34:03.602234Z,reforge-dpkg-gensymbols,0.1.0,0,0,,Predict which symbols template Debian dpkg-gensymbols loads and whether it also loads a comparison copy.
+2026-12-21T00:37:14.897221Z,kvfit-core,0.1.0,0,0,https://github.com/HammingLabs/kvfit,"Pure-Rust, WASM-safe KV-cache memory budgeter, roofline model, and continuous-batching DES engine for vLLM and SGLang"
+2026-12-21T00:37:35.00398Z,kvfit-cli,0.1.0,0,0,https://github.com/HammingLabs/kvfit,"CLI for queueing-theoretic vLLM/SGLang capacity sizing, KV-cache budgeting, and live bursty SSE profiling"
+2026-12-21T00:37:58.050186Z,plurimath,0.1.1,0,0,https://github.com/plurimath/plurimath-rs,"Plurimath for Rust: parse and render formulas and evaluate numeric, quantity and GUM requests"
+2026-12-21T00:38:16.098731Z,mistral-rs,0.1.0,0,0,https://github.com/mdeville/mistral,"Unofficial Rust SDK for the Mistral AI API, generated from its OpenAPI spec"
+2026-12-21T00:38:38.826681Z,oxishark-core,0.0.1,0,0,https://github.com/vchernoy/oxishark,"Capture readers and packet dissectors for oxishark (pcap/pcapng, Ethernet, ARP, IPv4/IPv6, ICMP, TCP, UDP)"
+2026-12-21T00:39:22.918647Z,oxishark-filter,0.0.1,0,0,https://github.com/vchernoy/oxishark,"Wireshark-style display filter language for oxishark: parser, field registry, reference and optimized evaluators"
+2026-12-21T00:39:46.177326Z,oxishark,0.0.1,0,0,https://github.com/vchernoy/oxishark,Command-line front end for oxishark
+2026-12-21T00:41:57.100254Z,ruxiq-config,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Build Ruxiq agents, tools, workflows and graphs from TOML, YAML or JSON."
+2026-12-21T00:41:58.241933Z,redhaven-conveyance,0.2.0,0,0,https://github.com/redhaven-oss/conveyance,"Declared, checkpointed syncs into the models of Laravel for Rust."
+2026-12-21T00:42:53.001216Z,sensecap-indicator-rp2040,0.1.0,0,0,https://github.com/robertbastian/sensecap-indicator,Board support for the SenseCAP Indicator D1 (RP2040)
+2026-12-21T00:45:41.49942Z,reforge-dpkg-jobs,0.1.0,0,0,,"Preview parallel and MAKEFLAGS changes from Debian dpkg-buildpackage jobs options, CPU probes and terse mode."
+2026-12-21T00:48:52.592743Z,ruxiq-grpc,0.1.0,0,0,https://github.com/Octophyn/ruxiq,gRPC API for Ruxiq agents and graphs.
+2026-12-21T00:56:02.33329Z,dolang-ext-http-server,0.1.0,0,0,https://github.com/dolang-org/dolang,HTTP server extension for the Do language.
+2026-12-21T00:58:00.71705Z,reforge-dpkg-installed-size,0.1.0,0,0,,"Calculate Debian Installed-Size from staged file metadata, hard links and dpkg-gencontrol substitution values."
+2026-12-21T00:58:43.680159Z,ruxiq-store-postgres,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"PostgreSQL backends for Ruxiq: run store, memory store, job queue, workflow state, graph checkpoints, sessions, artifacts, cache, vectors (pgvector), full-text search, shareable between many processe…"
+2026-12-21T00:58:52.533105Z,borsalino-tensor,0.1.0,0,0,https://github.com/industrial-algebra/Borsalino,"Typed tensor ops for the Borsalino GPU substrate — CPU reference + GPU execution (Vulkan/Metal), fused attention, and the golden-verified embedding path"

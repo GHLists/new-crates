@@ -8,47 +8,81 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 23:20 UTC
+## Latest list — 2026-12-21 01:00 UTC
 
-New crates published between 2026-12-20 22:20 UTC and 2026-12-20 23:20 UTC.
+New crates published between 2026-12-20 23:20 UTC and 2026-12-21 01:00 UTC.
 
-[Full CSV](data/new-crates-2026-12-20T23-20-46-06046Z.csv)
+[Full CSV](data/new-crates-2026-12-21T01-00-40-973294Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-20 22:22:11 | [reforge-debconf-cache](https://crates.io/crates/reforge-debconf-cache) | 0.1.0 | 0 | Preview save and removal attempts, failure status and dirty flags during Debian… |
-| 2026-12-20 22:23:05 | [confium-hqc](https://crates.io/crates/confium-hqc) | 0.10.14 | 0 | HQC (FIPS 207) post-quantum KEM support — the standard parameter sets HQC-128/1… |
-| 2026-12-20 22:23:58 | [mcbtodo-local](https://crates.io/crates/mcbtodo-local) | 0.7.3 | 0 | Core-owned offline Markdown execution and terminal adapters for mcbtodo. |
-| 2026-12-20 22:24:58 | [bspline-basis](https://crates.io/crates/bspline-basis) | 0.2.0 | 0 | A b-spline basis library aimed at scientific computing |
-| 2026-12-20 22:28:44 | [nak-markdown](https://crates.io/crates/nak-markdown) | 0.2.0 | 0 | Shared #![no_std] Markdown parser, link resolver, and nak-ui renderer for nak. |
-| 2026-12-20 22:31:31 | [rattle-anything](https://crates.io/crates/rattle-anything) | 0.1.0 | 0 | Port code to Rattle, compare it against the original, then prove its contracts… |
-| 2026-12-20 22:31:50 | [minimini-core](https://crates.io/crates/minimini-core) | 0.1.0 | 0 | Fast, LLM-free compaction of agent conversation histories |
-| 2026-12-20 22:33:10 | [nc-serialization](https://crates.io/crates/nc-serialization) | 0.5.0-alpha.1 | 0 | Native COM serialization plugin with built-in NCB and JSON formats |
-| 2026-12-20 22:33:43 | [reforge-update-rc-d](https://crates.io/crates/reforge-update-rc-d) | 0.1.0 | 0 | Read Default-Start and Default-Stop runlevels from SysV init scripts using Debi… |
-| 2026-12-20 22:41:30 | [pivry](https://crates.io/crates/pivry) | 0.0.0 | 0 | SSH agent and command-line toolkit for PIV smart cards (name reservation) |
-| 2026-12-20 22:41:33 | [yampdf](https://crates.io/crates/yampdf) | 0.15.0 | 0 | YamPdf core — neutral contract v0, CDP render over the pinned headless engine,… |
-| 2026-12-20 22:46:16 | [reforge-deb-systemd-invoke](https://crates.io/crates/reforge-deb-systemd-invoke) | 0.1.0 | 0 | Explain why Debian deb-systemd-invoke selects or skips a unit for start or rest… |
-| 2026-12-20 22:47:00 | [rowpact-core](https://crates.io/crates/rowpact-core) | 0.1.0 | 0 | Streaming data-contract validation, profiling, and PII detection core for rowpa… |
-| 2026-12-20 22:47:04 | [gpui-native-look-core](https://crates.io/crates/gpui-native-look-core) | 0.1.0 | 0 | Platform detection, metrics, palettes, and system preferences for GPUI apps |
-| 2026-12-20 22:47:18 | [gpui-native-look-chrome](https://crates.io/crates/gpui-native-look-chrome) | 0.1.0 | 0 | Native window chrome and desktop integration for GPUI |
-| 2026-12-20 22:47:55 | [rowpact-cli](https://crates.io/crates/rowpact-cli) | 0.1.0 | 0 | Command-line interface for rowpact data-contract validation and profiling |
-| 2026-12-20 22:48:35 | [rust-mcp-warp](https://crates.io/crates/rust-mcp-warp) | 0.1.0 | 0 | Warp integration for building MCP servers with rust-mcp-sdk |
-| 2026-12-20 22:49:07 | [rust-mcp-rocket](https://crates.io/crates/rust-mcp-rocket) | 0.1.0 | 0 | Rocket integration for building MCP servers with rust-mcp-sdk |
-| 2026-12-20 22:49:47 | [rust-mcp-poem](https://crates.io/crates/rust-mcp-poem) | 0.1.0 | 0 | Poem integration for building MCP servers with rust-mcp-sdk |
-| 2026-12-20 22:50:05 | [gpui-native-look-kit](https://crates.io/crates/gpui-native-look-kit) | 0.1.0 | 0 | Native-look surfaces for GPUI Component 1.0 |
-| 2026-12-20 22:50:17 | [gpui-native-look](https://crates.io/crates/gpui-native-look) | 0.1.0 | 0 | Desktop-native appearance and integration for GPUI apps |
-| 2026-12-20 22:58:12 | [reforge-ispell-wrapper](https://crates.io/crates/reforge-ispell-wrapper) | 0.1.0 | 0 | Preview the spellchecker options Debian ispell-wrapper derives from dictionarie… |
-| 2026-12-20 22:59:12 | [plantstate](https://crates.io/crates/plantstate) | 0.1.0 | 0 | State machines generated from PlantUML diagrams, with nested states, orthogonal… |
-| 2026-12-20 22:59:13 | [plantstate-puml](https://crates.io/crates/plantstate-puml) | 0.1.0 | 0 | Parser for the state diagram subset of PlantUML, used by plantstate |
-| 2026-12-20 22:59:15 | [plantstate-build](https://crates.io/crates/plantstate-build) | 0.1.0 | 0 | Generates plantstate state machines from PlantUML diagrams in a build script |
-| 2026-12-20 22:59:45 | [enmorph-dict-en](https://crates.io/crates/enmorph-dict-en) | 0.1.0 | 0 | English dictionary for the enMorph morphological analyzer, built from Wiktionar… |
-| 2026-12-20 22:59:49 | [enmorph](https://crates.io/crates/enmorph) | 0.1.0 | 0 | Fast English morphological analyzer: lemmas, Universal Dependencies features an… |
-| 2026-12-20 23:04:12 | [xlsynth-pir-opt](https://crates.io/crates/xlsynth-pir-opt) | 0.95.0 | 0 | Analyses and optimization passes for XLS PIR |
-| 2026-12-20 23:08:33 | [maui_renderer_coregraphics](https://crates.io/crates/maui_renderer_coregraphics) | 0.9.3 | 0 | Core Graphics rendering for MAUI scenes |
-| 2026-12-20 23:11:09 | [ui_any](https://crates.io/crates/ui_any) | 0.1.0 | 0 | Any byte-size integers, based on `zerocopy` crate. |
-| 2026-12-20 23:11:12 | [reforge-kernel-img-conf](https://crates.io/crates/reforge-kernel-img-conf) | 0.1.0 | 0 | Inspect Debian kernel-img.conf settings and warnings as parsed by linux-base wi… |
-| 2026-12-20 23:14:26 | [hegel-flags-eval](https://crates.io/crates/hegel-flags-eval) | 0.1.0-alpha.1 | 0 | Local feature flag evaluation for Hegel (hegel-flags-eval) |
-| 2026-12-20 23:18:48 | [hegel-flags](https://crates.io/crates/hegel-flags) | 0.1.0-alpha.1 | 0 | Local feature flag evaluation for Hegel (hegel-flags) |
+| 2026-12-20 23:22:45 | [reforge-update-mime](https://crates.io/crates/reforge-update-mime) | 0.1.0 | 2 | Inspect mailcap package fragments with Debian update-mime media type diagnostic… |
+| 2026-12-20 23:23:33 | [definitely-proved](https://crates.io/crates/definitely-proved) | 0.1.2 | 3 | Definitely Proved contract validation, generation, onboarding and Rattle check… |
+| 2026-12-20 23:27:05 | [math-motif](https://crates.io/crates/math-motif) | 2.0.0 | 3 | Cross-platform core of Math Motif: LaTeX and MathML layout with OpenType MATH f… |
+| 2026-12-20 23:34:07 | [reforge-update-xmlcatalog](https://crates.io/crates/reforge-update-xmlcatalog) | 0.1.0 | 2 | Inspect and simulate Debian update-xmlcatalog registration changes and sorted d… |
+| 2026-12-20 23:34:21 | [prloom](https://crates.io/crates/prloom) | 0.1.1 | 1 | Track your own open GitHub PRs and dispatch isolated AI coding-agent workers (O… |
+| 2026-12-20 23:37:16 | [roomkey](https://crates.io/crates/roomkey) | 0.1.0 | 2 | Isolated Git worktrees for coding agents with local ownership and conservative… |
+| 2026-12-20 23:38:07 | [lping-xnft](https://crates.io/crates/lping-xnft) | 1.0.0 | 1 | 1:1 Coral xNFT (xnft5aaTo…) manifest validator, base58 pubkey checks, and PDA s… |
+| 2026-12-20 23:38:39 | [miden-client-core](https://crates.io/crates/miden-client-core) | 0.0.0 | 1 | Placeholder crate for a Miden client project |
+| 2026-12-20 23:39:09 | [miden-client-grpc](https://crates.io/crates/miden-client-grpc) | 0.0.0 | 2 | Placeholder crate for a Miden client project |
+| 2026-12-20 23:42:34 | [appseats](https://crates.io/crates/appseats) | 0.2.2 | 5 | Offline-verifiable Ed25519 software licensing runtime and declarative appseats.… |
+| 2026-12-20 23:45:50 | [reforge-update-catalog](https://crates.io/crates/reforge-update-catalog) | 0.1.0 | 1 | Trace SGML catalog references and the first missing file using Debian update-ca… |
+| 2026-12-20 23:46:08 | [tauri-plugin-appseats](https://crates.io/crates/tauri-plugin-appseats) | 0.2.2 | 1 | Tauri v2 plugin for AppSeats offline Ed25519 licensing with structured errors a… |
+| 2026-12-20 23:46:28 | [appseats-cli](https://crates.io/crates/appseats-cli) | 0.2.2 | 1 | Wrangler-style CLI, local Ed25519 simulator, and MCP server for AppSeats |
+| 2026-12-20 23:49:01 | [hotlap](https://crates.io/crates/hotlap) | 0.1.0 | 1 | Profile applications with native tools and inspect the results with flamegraphs… |
+| 2026-12-20 23:58:30 | [carozo-crypto](https://crates.io/crates/carozo-crypto) | 0.1.0 | 0 | Pure-Rust cryptographic primitives for JOSE, OAuth 2.1, and OpenID Connect |
+| 2026-12-20 23:58:33 | [carozo](https://crates.io/crates/carozo) | 0.1.0 | 0 | Pure-Rust sans-IO OAuth 2.1 and OpenID Connect protocol core |
+| 2026-12-20 23:58:45 | [omnizip](https://crates.io/crates/omnizip) | 0.21.136 | 0 | Umbrella crate for omnizip — re-exports every codec, container, and format crat… |
+| 2026-12-20 23:59:15 | [reforge-apt-file-indices](https://crates.io/crates/reforge-apt-file-indices) | 0.1.0 | 0 | Select Debian APT Contents indices with apt-file architecture, suite, origin an… |
+| 2026-12-20 23:59:52 | [openwrite](https://crates.io/crates/openwrite) | 0.1.0 | 0 | A GUI-independent rich-text editing engine for Rust |
+| 2026-12-21 00:00:06 | [eyesonly](https://crates.io/crates/eyesonly) | 0.1.0 | 0 | Hold secrets in memory: redacted in logs, wiped on drop, page-locked, kept out… |
+| 2026-12-21 00:01:14 | [semalume](https://crates.io/crates/semalume) | 0.1.17 | 0 | Semalume Rust engine: sealed PARG/classification artifact loading, semantic tok… |
+| 2026-12-21 00:02:50 | [mackerel](https://crates.io/crates/mackerel) | 0.1.0 | 0 | placeholder |
+| 2026-12-21 00:03:02 | [mackerel_macros](https://crates.io/crates/mackerel_macros) | 0.1.0 | 0 | placeholder |
+| 2026-12-21 00:03:11 | [mackerel_core](https://crates.io/crates/mackerel_core) | 0.1.0 | 0 | placeholder |
+| 2026-12-21 00:05:42 | [pizzazz](https://crates.io/crates/pizzazz) | 0.1.0 | 0 | placeholder |
+| 2026-12-21 00:10:23 | [claricle-qr](https://crates.io/crates/claricle-qr) | 0.1.0 | 0 | QR Code (ISO/IEC 18004) and rMQR (ISO/IEC 23941) model, encoder and decoder |
+| 2026-12-21 00:11:15 | [reforge-dpkg-diagnostics](https://crates.io/crates/reforge-dpkg-diagnostics) | 0.1.0 | 0 | Format literal Debian dpkg diagnostics, predict output streams and explain Linu… |
+| 2026-12-21 00:14:24 | [ruxiq-cache](https://crates.io/crates/ruxiq-cache) | 0.1.0 | 0 | Model, tool and retrieval caching for Ruxiq. |
+| 2026-12-21 00:14:26 | [ruxiq-serve](https://crates.io/crates/ruxiq-serve) | 0.1.0 | 0 | HTTP, streaming and WebSocket API for Ruxiq agents and graphs. |
+| 2026-12-21 00:14:27 | [ruxiq-session](https://crates.io/crates/ruxiq-session) | 0.1.0 | 0 | Sessions for Ruxiq agents: conversation state with app, user and temporary scop… |
+| 2026-12-21 00:14:29 | [ruxiq-worker](https://crates.io/crates/ruxiq-worker) | 0.1.0 | 0 | Durable background jobs, schedules and worker pools for Ruxiq agents. |
+| 2026-12-21 00:14:30 | [ruxiq-workflow](https://crates.io/crates/ruxiq-workflow) | 0.1.0 | 0 | Durable graph workflows over agents and tools, with approvals and compensation. |
+| 2026-12-21 00:16:10 | [olybase-core](https://crates.io/crates/olybase-core) | 0.1.0 | 0 | Shared building blocks for olybase: a JSON API response envelope and validated… |
+| 2026-12-21 00:16:11 | [olybase-storage](https://crates.io/crates/olybase-storage) | 0.1.0 | 0 | File storage for olybase: S3-compatible object storage and image conversion |
+| 2026-12-21 00:16:11 | [olybase-web](https://crates.io/crates/olybase-web) | 0.1.0 | 0 | Axum server setup for olybase with CORS, compression, rate limiting, request tr… |
+| 2026-12-21 00:16:13 | [olybase-security](https://crates.io/crates/olybase-security) | 0.1.0 | 0 | Authentication for olybase: JWTs, auth cookies, refresh tokens, Argon2 password… |
+| 2026-12-21 00:16:14 | [olybase-ws](https://crates.io/crates/olybase-ws) | 0.1.0 | 0 | WebSocket connection handling for olybase on top of Axum |
+| 2026-12-21 00:18:09 | [redhaven-tenant-spatie-activitylog](https://crates.io/crates/redhaven-tenant-spatie-activitylog) | 0.1.0 | 0 | Tenants for spatie-laravel-activitylog: each tenant has its own activity log, t… |
+| 2026-12-21 00:18:58 | [redhaven-tenant-spatie-medialibrary](https://crates.io/crates/redhaven-tenant-spatie-medialibrary) | 0.1.0 | 0 | Tenants for spatie-laravel-medialibrary: each tenant has its own media, rows an… |
+| 2026-12-21 00:19:05 | [redhaven-tenant-spatie-permission](https://crates.io/crates/redhaven-tenant-spatie-permission) | 0.1.0 | 0 | Tenants for spatie-laravel-permission: each tenant has its own roles and permis… |
+| 2026-12-21 00:19:10 | [redhaven-tenant-spatie-tags](https://crates.io/crates/redhaven-tenant-spatie-tags) | 0.1.0 | 0 | Tenants for spatie-laravel-tags: each tenant has its own tags, through redhaven… |
+| 2026-12-21 00:19:15 | [redhaven-tenant-spatie-webhook-client](https://crates.io/crates/redhaven-tenant-spatie-webhook-client) | 0.1.0 | 0 | Tenants for spatie-laravel-webhook-client: each tenant has its own webhook call… |
+| 2026-12-21 00:20:20 | [ruxiq-a2a](https://crates.io/crates/ruxiq-a2a) | 0.1.0 | 0 | Agent2Agent (A2A) protocol server and client for Ruxiq agents. |
+| 2026-12-21 00:21:29 | [pizzazz_core](https://crates.io/crates/pizzazz_core) | 0.1.0 | 0 | placeholder |
+| 2026-12-21 00:21:42 | [pizzazz_macros](https://crates.io/crates/pizzazz_macros) | 0.1.0 | 0 | placeholder |
+| 2026-12-21 00:23:23 | [rusty_nvpower](https://crates.io/crates/rusty_nvpower) | 0.1.0 | 0 | Keeps an NVIDIA GPU at full clocks while your program runs: sets the driver's p… |
+| 2026-12-21 00:23:29 | [reforge-debconf-copy](https://crates.io/crates/reforge-debconf-copy) | 0.1.0 | 0 | Preview ordered owner, field, flag and variable writes for a Debian debconf-cop… |
+| 2026-12-21 00:27:32 | [olybase](https://crates.io/crates/olybase) | 0.1.0 | 0 | Modular meta-framework built on Axum: web server, auth, WebSockets, storage and… |
+| 2026-12-21 00:30:03 | [fontisan](https://crates.io/crates/fontisan) | 0.1.0 | 0 | Pure-Rust font engine (read, scan, audit, convert), with an optional versioned… |
+| 2026-12-21 00:31:54 | [ruxiq-auth](https://crates.io/crates/ruxiq-auth) | 0.1.0 | 0 | JWT/OpenID Connect and token introspection authentication for Ruxiq servers. |
+| 2026-12-21 00:34:03 | [reforge-dpkg-gensymbols](https://crates.io/crates/reforge-dpkg-gensymbols) | 0.1.0 | 0 | Predict which symbols template Debian dpkg-gensymbols loads and whether it also… |
+| 2026-12-21 00:37:14 | [kvfit-core](https://crates.io/crates/kvfit-core) | 0.1.0 | 0 | Pure-Rust, WASM-safe KV-cache memory budgeter, roofline model, and continuous-b… |
+| 2026-12-21 00:37:35 | [kvfit-cli](https://crates.io/crates/kvfit-cli) | 0.1.0 | 0 | CLI for queueing-theoretic vLLM/SGLang capacity sizing, KV-cache budgeting, and… |
+| 2026-12-21 00:37:58 | [plurimath](https://crates.io/crates/plurimath) | 0.1.1 | 0 | Plurimath for Rust: parse and render formulas and evaluate numeric, quantity an… |
+| 2026-12-21 00:38:16 | [mistral-rs](https://crates.io/crates/mistral-rs) | 0.1.0 | 0 | Unofficial Rust SDK for the Mistral AI API, generated from its OpenAPI spec |
+| 2026-12-21 00:38:38 | [oxishark-core](https://crates.io/crates/oxishark-core) | 0.0.1 | 0 | Capture readers and packet dissectors for oxishark (pcap/pcapng, Ethernet, ARP,… |
+| 2026-12-21 00:39:22 | [oxishark-filter](https://crates.io/crates/oxishark-filter) | 0.0.1 | 0 | Wireshark-style display filter language for oxishark: parser, field registry, r… |
+| 2026-12-21 00:39:46 | [oxishark](https://crates.io/crates/oxishark) | 0.0.1 | 0 | Command-line front end for oxishark |
+| 2026-12-21 00:41:57 | [ruxiq-config](https://crates.io/crates/ruxiq-config) | 0.1.0 | 0 | Build Ruxiq agents, tools, workflows and graphs from TOML, YAML or JSON. |
+| 2026-12-21 00:41:58 | [redhaven-conveyance](https://crates.io/crates/redhaven-conveyance) | 0.2.0 | 0 | Declared, checkpointed syncs into the models of Laravel for Rust. |
+| 2026-12-21 00:42:53 | [sensecap-indicator-rp2040](https://crates.io/crates/sensecap-indicator-rp2040) | 0.1.0 | 0 | Board support for the SenseCAP Indicator D1 (RP2040) |
+| 2026-12-21 00:45:41 | [reforge-dpkg-jobs](https://crates.io/crates/reforge-dpkg-jobs) | 0.1.0 | 0 | Preview parallel and MAKEFLAGS changes from Debian dpkg-buildpackage jobs optio… |
+| 2026-12-21 00:48:52 | [ruxiq-grpc](https://crates.io/crates/ruxiq-grpc) | 0.1.0 | 0 | gRPC API for Ruxiq agents and graphs. |
+| 2026-12-21 00:56:02 | [dolang-ext-http-server](https://crates.io/crates/dolang-ext-http-server) | 0.1.0 | 0 | HTTP server extension for the Do language. |
+| 2026-12-21 00:58:00 | [reforge-dpkg-installed-size](https://crates.io/crates/reforge-dpkg-installed-size) | 0.1.0 | 0 | Calculate Debian Installed-Size from staged file metadata, hard links and dpkg-… |
+| 2026-12-21 00:58:43 | [ruxiq-store-postgres](https://crates.io/crates/ruxiq-store-postgres) | 0.1.0 | 0 | PostgreSQL backends for Ruxiq: run store, memory store, job queue, workflow sta… |
+| 2026-12-21 00:58:52 | [borsalino-tensor](https://crates.io/crates/borsalino-tensor) | 0.1.0 | 0 | Typed tensor ops for the Borsalino GPU substrate — CPU reference + GPU executio… |
 
 ## Data source
 
