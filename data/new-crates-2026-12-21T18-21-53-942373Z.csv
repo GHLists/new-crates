@@ -1,0 +1,48 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T17:21:49.253884Z,nsh-panel,0.1.0,0,0,https://github.com/AprilNEA/nsh-workspace,Stable identifiers and typed sessions for application panels.
+2026-12-21T17:21:50.863641Z,nsh-layout,0.1.0,0,0,https://github.com/AprilNEA/nsh-workspace,"Portable panel placement, focus order and versioned layout snapshots."
+2026-12-21T17:21:52.72571Z,nsh-dock,0.1.0,0,0,https://github.com/AprilNEA/nsh-workspace,Docking and tab-order policies with a Native Shell DockArea bridge.
+2026-12-21T17:21:53.389107Z,nsh-float,0.1.0,0,0,https://github.com/AprilNEA/nsh-workspace,In-surface floating window geometry and controls for Native Shell.
+2026-12-21T17:21:55.796679Z,nsh-workspace,0.1.0,0,0,https://github.com/AprilNEA/nsh-workspace,Dock and float live panels in a single Native Shell surface.
+2026-12-21T17:22:25.99113Z,kiprim-dc310s,0.1.0,0,0,https://github.com/dreuter/kiprim-dc310s,"Async client, CLI, terminal UI and simulator for the Kiprim DC310S programmable power supply (SCPI over USB serial)"
+2026-12-21T17:24:12.360117Z,forebay-pipeline,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's pipeline orchestration over its engines: the join of several engines over one plan, settling every step's failures once (unstable until 0.1)."
+2026-12-21T17:31:16.90906Z,oliphaunt-extension-postgis-aot-linux-arm64-part-004,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aarch64-unknown-linux-gnu
+2026-12-21T17:31:19.454678Z,oliphaunt-extension-postgis-aot-linux-arm64-part-005,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aarch64-unknown-linux-gnu
+2026-12-21T17:31:21.555026Z,oliphaunt-extension-postgis-aot-linux-x64-part-004,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-unknown-linux-gnu
+2026-12-21T17:31:23.886912Z,oliphaunt-extension-postgis-aot-linux-x64-part-005,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-unknown-linux-gnu
+2026-12-21T17:31:26.053795Z,oliphaunt-extension-postgis-aot-macos-arm64-part-004,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aarch64-apple-darwin
+2026-12-21T17:32:44.539418Z,elench-cli,0.3.0,0,0,https://github.com/esshka/elench,Inspect and reproduce portable Elench local contexts offline
+2026-12-21T17:32:59.807242Z,linqrs_macros,0.1.0,0,0,,query macros for linqrs
+2026-12-21T17:33:15.206926Z,linqrs,0.1.0,0,0,,LINQ-style query operators for Rust iterators
+2026-12-21T17:35:14.654Z,ermya-rdf-xml,0.1.0,0,0,https://github.com/mojobytes/ermya-rdf,Bounded RDF/XML parsing and serialization
+2026-12-21T17:35:23.605272Z,forebay-pointcloud,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"A forebay lane for point clouds (binary PLY), built only on forebay-source: the extension example."
+2026-12-21T17:41:06.877303Z,buildpulse-sandbox,0.1.0,0,0,https://github.com/BuildPulseLLC/platform-api,"Rust SDK for BuildPulse agent sandboxes: private Linux microVMs for AI agents, created in under a second."
+2026-12-21T17:43:55.619392Z,mcp-poe-2-pob,0.1.0,0,0,https://github.com/haras-unicorn/mcp-poe-2,Path of Exile 2 build planning with Path of Building's own calculations.
+2026-12-21T17:44:58.023745Z,mcp-poe-2,0.1.0,0,0,https://github.com/haras-unicorn/mcp-poe-2,Path of Exile 2 build planning with Path of Building's own calculations.
+2026-12-21T17:46:41.399416Z,forebay-tensor,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,forebay's tensor formats: the tensor lane (precomputed tensors as device or host batches) and the npy decoder (unstable until 0.1).
+2026-12-21T17:50:25.996791Z,oliphaunt-extension-postgis-aot-macos-arm64-part-005,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on aarch64-apple-darwin
+2026-12-21T17:50:28.568654Z,oliphaunt-extension-postgis-aot-windows-x64-part-004,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2026-12-21T17:52:54.925246Z,isobath-eval,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,Transcript catalog matching and accuracy evaluation utilities for isobath
+2026-12-21T17:52:56.296288Z,isobath-sim,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,Synthetic splice-graph locus and long-read simulator for isobath tests and benchmarks
+2026-12-21T17:52:57.857819Z,isobath,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Joint long-read transcript discovery, adaptive boundary placement, and quantification (library)"
+2026-12-21T17:53:01.379237Z,isobath-cli,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Command-line interface to isobath (joint long-read transcript discovery, boundary placement, and quantification)"
+2026-12-21T17:53:17.896693Z,slugline,0.1.0,0,0,https://github.com/nielsmadan/slugline,Stateless read-only parsers for local coding-agent session stores
+2026-12-21T17:53:36.477897Z,interleaf-core,0.3.0,0,0,https://github.com/dpshde/interleaf,"Zero-dependency Rust core for Interleaf (.leaf), an open-source plain-text Bible study language."
+2026-12-21T17:53:44.027392Z,interleaf-import,0.3.0,0,0,https://github.com/dpshde/interleaf,Zero-external-dependency importers and exporters for Interleaf (.leaf) Bible study files.
+2026-12-21T17:56:15.4177Z,niri-screen,1.1.1,0,0,https://github.com/MohammedNaser28/niri-screen,Terminal-first Niri display manager (TUI and CLI)
+2026-12-21T17:57:57.402887Z,forebay-tokens,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's token format: the token lane (fixed-length windows of token shards, packed documents) (unstable until 0.1)."
+2026-12-21T18:00:23.200269Z,throng-discover,0.6.6,0,0,https://github.com/Mattbusel/throng,"throng is the open-source coding agent that proves a change before it says done. This crate is Throng Discover: a swarm that researches, fact-checks and produces short narrated discoveries, personali…"
+2026-12-21T18:00:23.892211Z,oliphaunt-extension-postgis-aot-windows-x64-part-005,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the 1-member Oliphaunt WASIX extension AOT carrier on x86_64-pc-windows-msvc
+2026-12-21T18:00:41.684968Z,danfoss-link,0.1.0,0,0,https://github.com/Jacob-Steentoft/danfoss-link,"Pure-Rust client for the Danfoss Link CC heating controller through the vendor's relay: pairing, typed reads and checked writes"
+2026-12-21T18:01:21.761007Z,danfoss-link-bridge,0.1.0,0,0,https://github.com/Jacob-Steentoft/danfoss-link,"Bridge between a Danfoss Link CC heating controller and Home Assistant over MQTT: thermostats, house modes, schedules and alarms as discovered entities"
+2026-12-21T18:06:14.227503Z,hoshihash,0.1.0,0,0,https://github.com/viyh/hoshihash,"Perceptual photo hash that matches rotated, mirrored, resized, cropped, and lightly edited copies"
+2026-12-21T18:07:03.968269Z,weightlift,0.2.0,0,0,,"Search Hugging Face models, estimate hardware fit, and manage verified, resumable downloads and local installations"
+2026-12-21T18:07:23.858383Z,chainlite,0.1.0-beta.1,0,0,https://github.com/Jinjer07/chainlite,"Embedded EVM event indexer: blockchain data in your Rust app, one line in Cargo.toml, no server."
+2026-12-21T18:07:37.659471Z,chainlite-cli,0.1.0-beta.1,0,0,https://github.com/Jinjer07/chainlite,"Command-line tool for ChainLite databases: sync, query, stats, compact."
+2026-12-21T18:09:13.742024Z,forebay-video,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's video format: the video lane (clips decoded on NVDEC or libavcodec into device batches, with their audio) and its clip decode and colour conversion (unstable until 0.1)."
+2026-12-21T18:10:24.054977Z,oliphaunt-extension-postgis-wasix-part-001,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the postgis Oliphaunt WASIX extension carrier on portable
+2026-12-21T18:11:38.926437Z,didwhat,0.3.1,0,0,https://github.com/neosergio/didwhat,"What did I do? Your commits across every git repo under a folder, grouped by day."
+2026-12-21T18:12:06.06732Z,browser-run,0.1.0,0,0,https://github.com/example/browser-run,Async Rust client for the Cloudflare Browser Run API
+2026-12-21T18:13:16.277977Z,manifold-auv3,0.2.28,0,0,https://github.com/ShamanicArts/manifold,MIT-licensed Apple Audio Unit v3 (AUv3) staticlib runtime and zero-WebView native UI bridge for Manifold.
+2026-12-21T18:18:00.406537Z,tuity,0.0.1,0,0,https://github.com/taquangtrung/tuity,"A terminal UI library whose frame cost follows the visible rows, not the transcript length."
+2026-12-21T18:20:24.016074Z,oliphaunt-extension-postgis-wasix-part-002,0.4.0,0,0,https://github.com/f0rr0/oliphaunt,Cargo payload part for the postgis Oliphaunt WASIX extension carrier on portable
