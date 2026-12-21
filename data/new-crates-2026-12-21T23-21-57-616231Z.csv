@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T22:24:02.548471Z,rackkit-place-macros,0.1.0,0,0,https://codeberg.org/backtail/rackkit,The derive macros Init and Zeroable of rackkit-place.
+2026-12-21T22:24:03.563829Z,rackkit-probe-macros,0.1.0,0,0,https://codeberg.org/backtail/rackkit,The macros flow! and probe_list! of rackkit-probe.
+2026-12-21T22:24:05.424564Z,rackkit-place,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"Make large values in their memory, not on the stack: a derive that writes a structure field by field, for microcontrollers with a small stack."
+2026-12-21T22:24:06.274557Z,rackkit-probe,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"Meters for audio code that cost nothing when they are off, and the flow diagram of a processor with the level of each signal."
+2026-12-21T22:24:09.207063Z,rackkit-dsp,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"Audio DSP building blocks and effects for plugins and firmware: no_std, no allocator, the same sound on each target, and the cost of each item measured on a Cortex-M7."
+2026-12-21T22:24:36.163545Z,grapharch-documentors-inventory,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Publication Inventory Documentor Suite
+2026-12-21T22:24:43.460679Z,tg-mtproto,0.1.0,0,0,https://github.com/headria/tg,"Telegram's MTProto 2.0 protocol without IO: transports, key exchange and encrypted sessions"
+2026-12-21T22:25:47.041311Z,record_boundary,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Incremental CSV and escaped text record framing across arbitrary byte chunks
+2026-12-21T22:27:57.119606Z,reforge-lintian-library-paths,0.1.0,0,0,,Find missing SONAMEs and Multi-Arch foreign conflicts in Debian public library directories using Lintian rules.
+2026-12-21T22:31:28.551044Z,belaydb-storage,0.1.0,0,0,https://github.com/rimRasen/belaydb,SQLite storage layer of the belaydb durable execution engine.
+2026-12-21T22:31:30.290799Z,belaydb-core,0.1.0,0,0,https://github.com/rimRasen/belaydb,"Embedded durable execution engine on a single SQLite file: workflows, steps, leases, recovery."
+2026-12-21T22:31:31.681075Z,belaydb,0.1.0,0,0,https://github.com/rimRasen/belaydb,"Command line for belaydb, durable execution on SQLite: list, inspect, cancel and retry workflows."
+2026-12-21T22:31:36.744111Z,tpt-wasm-spec,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,Official WebAssembly spec test harness for tpt-wasm
+2026-12-21T22:32:01.919312Z,dprint-plugin-apfmt,0.1.1,0,0,https://github.com/dprint/dprint-plugin-apfmt,Rust formatter for dprint via apfmt.
+2026-12-21T22:32:09.617123Z,saml-actix-web,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Actix Web applications
+2026-12-21T22:33:25.240718Z,aylis-automation,0.30.0,0,0,https://github.com/e-rust/aylis,"Automação do Aylis: os comandos em JSON do Inspetor, dos roteiros de teste e do MCP"
+2026-12-21T22:33:33.026513Z,hyperfirm,0.0.1,0,0,,Hyperfirm: open sovereign protocol and Rust library for accountable human-and-agent organizations.
+2026-12-21T22:34:19.226071Z,rackkit-core-macros,0.1.0,0,0,https://codeberg.org/backtail/rackkit,The derive macros of rackkit-core: Params and Variants. Use them through rackkit-core.
+2026-12-21T22:34:37.396043Z,grapharch-renderers-class-diagram,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch OWL Class Diagram Renderer Suite: class-diagram blocks as linked HTML and Typst figures
+2026-12-21T22:34:53.260878Z,tg-client,0.1.0,0,0,https://github.com/headria/tg,"Async Telegram client for user accounts and bots over MTProto: messages, files, updates, secret chats"
+2026-12-21T22:37:51.288683Z,reforge-lintian-override-context,0.1.0,0,0,,"Find unknown tags, renamed tags and duplicate contexts in parsed Debian Lintian overrides using a supplied profile."
+2026-12-21T22:38:41.345325Z,hotlap-tokio,0.2.0,0,0,https://github.com/mjc/hotlap,Opt-in Tokio task poll interval hooks for Hot Lap stitched OS-thread + async flamegraphs.
+2026-12-21T22:40:08.34102Z,brok-pocket,0.38.0,0,0,https://github.com/brokspace/brok,"Pocket Context: parser, checker and compiler of curated micro-contexts for Brokspace (ADR 0045)"
+2026-12-21T22:40:48.586006Z,wiretap-laravel,0.1.0,0,0,https://github.com/axvilab/wiretap,"Sends a Laravel Rust app's requests, queries, jobs, commands, logs and errors to Wiretap"
+2026-12-21T22:41:01.688885Z,laravel-rust-openapi-doc-macros,0.1.1,0,0,https://github.com/nalejandroveron/laravel-rust-openapi-doc,"Procedural macros for laravel-rust-openapi-doc (`#[derive(OpenApiSchema)]`, `#[openapi]`, and `openapi_resource!`)."
+2026-12-21T22:41:05.208082Z,laravel-rust-openapi-doc,0.1.1,0,0,https://github.com/nalejandroveron/laravel-rust-openapi-doc,"OpenAPI 3.1.0 generation, validation-aware schema derivation, route introspection, CLI export, and interactive docs for laravel-rust 0.4 applications."
+2026-12-21T22:41:36.235905Z,tpt-wasm-verify,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,"Verification infrastructure for tpt-wasm (invariants, contracts, property tests)"
+2026-12-21T22:42:09.16746Z,saml-rocket,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Rocket applications
+2026-12-21T22:42:19.439375Z,libephemeris-harmonics,1.0.0,0,0,https://github.com/g-battaglia/libephemeris,Offline DE441-H1 harmonic coefficients for LibEphemeris
+2026-12-21T22:44:19.561879Z,rackkit-core,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"The core of rackkit: the processor trait, parameters, audio blocks, events and the C interface of an audio processor for plugins and firmware, without the standard library."
+2026-12-21T22:44:36.879848Z,grapharch-renderers-ontology-formats,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Ontology Formats Renderer Suite: every RDF and OWL 2 serialization of an ontology, published beside its original"
+2026-12-21T22:45:03.029654Z,tg-mcp,0.1.0,0,0,https://github.com/headria/tg,"Telegram MCP server: lets Claude and other AI assistants read and, if allowed, write a user account's chats"
+2026-12-21T22:47:23.389486Z,rust-spacing,0.1.0,0,0,https://github.com/ziflex/rust-spacing,Check blank lines in changed Rust code and generate reviewable patches.
+2026-12-21T22:47:50.898287Z,reforge-lintian-py3dist,0.1.0,0,0,,Find duplicate Python import identifiers in Debian py3dist-overrides files using Lintian rules.
+2026-12-21T22:47:53.146142Z,rustymetal-metal,0.4.0,0,0,https://github.com/kylebamboo/rustymetal,Zero-dependency Apple Metal Objective-C FFI bindings for RustyMetal
+2026-12-21T22:47:57.310642Z,rustymetal-reference,0.4.0,0,0,https://github.com/kylebamboo/rustymetal,Contract-pinned pure-Rust floating-point and GGUF quantisation reference arithmetic for RustyMetal
+2026-12-21T22:47:58.788252Z,rustymetal-kernels,0.4.0,0,0,https://github.com/kylebamboo/rustymetal,Contract-exact Metal Shading Language (MSL) kernels and pipeline archive loader for RustyMetal
+2026-12-21T22:48:00.645682Z,browser4agent,0.8.0,0,0,https://github.com/mantou132/browser4agent,MCP server that reads browser tab content and controls the browser via a browser extension
+2026-12-21T22:48:01.515602Z,rustymetal,0.4.0,0,0,https://github.com/kylebamboo/rustymetal,"Zero-dependency bit-exact Apple Silicon Metal LLM engine (inference, serving, GGUF quantisation, LoRA/QLoRA/DoRA/DPO, weight-space programming)"
+2026-12-21T22:48:04.014204Z,rustymetal-capi,0.4.0,0,0,https://github.com/kylebamboo/rustymetal,Zero-dependency C11 ABI and Python ctypes bindings for RustyMetal
+2026-12-21T22:48:51.400492Z,rs-filepath2ext,0.1.0,0,0,https://github.com/takanoriyanagitani/rs-filepath2ext,Gets the extension part from the path.
+2026-12-21T22:51:11.56297Z,fluxen-cli,0.1.1,0,0,https://codeberg.org/sacrilegewastaken/fluxen,Command line front end for Fluxen.
+2026-12-21T22:51:36.649922Z,tpt-wasm-component,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,WebAssembly Component Model envelope and core instances for tpt-wasm
+2026-12-21T22:52:08.023171Z,saml-warp,0.10.0,0,0,https://github.com/salasebas/saml-rs,SAML browser login and logout for Warp applications
+2026-12-21T22:52:44.76344Z,blut-stats,0.4.0-alpha.1,0,0,https://github.com/Quitetall/blut,"Paired and seed-level comparison of a challenger model with a champion, for BLUT experiments."
+2026-12-21T22:53:18.504749Z,burr_map,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Bumped Ribbon Retrieval static key-value map with fearless_simd and zero-copy view
+2026-12-21T22:53:22.49779Z,ptr_mph,0.1.0,0,0,https://atomgit.com/i18n-site/rs,PtrHash minimal perfect hash function using Elias-Fano remapping and fearless_simd
+2026-12-21T22:54:11.809649Z,mitos-plugin,0.1.0,0,0,https://github.com/mitos-editor/mitos,Rust SDK for Mitos WebAssembly plugins
+2026-12-21T22:54:18.592378Z,rackkit-panel-bake,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"Bakes the SVG panel of a rackkit plugin: the text becomes outlines in the exact font, and the linked images go into the file."
+2026-12-21T22:54:38.612197Z,grapharch-collectors-asset,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Asset Collector Suite: text downloads and generated publication artifacts
+2026-12-21T22:56:31.91139Z,prefix_block,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Deterministic restart-point prefix-delta ordered block codec with Elias-Fano and fearless_simd
+2026-12-21T22:57:57.177444Z,reforge-lintian-rust-package,0.1.0,0,0,,Check Debian Rust package metadata for template description text and empty librust packages declaring Provides.
+2026-12-21T22:58:04.85319Z,cortadis,0.1.1,0,0,https://github.com/cortadis-com/sdk-rust,"Cortadis SDK: a typed REST client, a realtime socket client and an agent runtime"
+2026-12-21T23:00:05.246694Z,joltphysics-sys,0.1.0+5.7.0,0,0,https://github.com/pavlov-net/joltphysics-rs,"Raw Rust bindings to the Jolt Physics C++ library, built from source."
+2026-12-21T23:00:07.765956Z,joltphysics-rs,0.1.0+5.7.0,0,0,https://github.com/pavlov-net/joltphysics-rs,Rust bindings and a safe API for Jolt Physics
+2026-12-21T23:01:34.778763Z,tpt-wasm,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,TPT-Wasm — independent Rust implementation of WebAssembly
+2026-12-21T23:03:20.839888Z,errxiom-derive,0.1.0,0,0,https://github.com/ParriCode/ErrXiom,Derive macro for ErrXiom error diagnostics.
+2026-12-21T23:03:34.979237Z,errxiom,0.1.0,0,0,https://github.com/ParriCode/ErrXiom,"Turn typed Rust errors into diagnostics with error codes, recovery advice, and structured output."
+2026-12-21T23:04:22.461077Z,rackkit-panel-bake-macros,0.1.0,0,0,https://codeberg.org/backtail/rackkit,The macro baked_svg! of rackkit: puts the baked SVG panel into a plugin while it compiles. Use it through rackkit-extensions.
+2026-12-21T23:04:35.215277Z,grapharch-collectors-data,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Data Collector Suite: data files, data schemas, tabular sources, APIs and Python declarations"
+2026-12-21T23:04:36.739109Z,tty95,0.1.0,0,0,https://github.com/rafalmaciejewski/tty95,A Windows 95 style desktop for your terminal
+2026-12-21T23:08:05.364645Z,reforge-lintian-source-homepage,0.1.0,0,0,,Check Debian source Homepage field placement and PyPI or RubyGems links against Lintian rules.
+2026-12-21T23:09:51.024816Z,blob_pack,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Sans-IO immutable small-file pack volume using ptr_mph, eliasfano, and CRC32C"
+2026-12-21T23:11:39.464061Z,tpt-wasm-cli,0.1.0,0,0,https://github.com/tpt-solutions/tpt-wasm,Command-line interface for tpt-wasm
+2026-12-21T23:12:04.3078Z,trimensional-credit,0.0.7,0,0,https://github.com/trimensional-corp/trimensional-sdk,Trimensional.credit API client
+2026-12-21T23:14:11.927996Z,bunsen-errors,0.48.0,0,0,https://github.com/zspacelabs/bunsen,"bunsen's error model, without burn: BunsenError, its categories and blame, typed causes, context frames, reports, and googletest matchers for tests. bunsen re-exports it as `bunsen::errors`."
+2026-12-21T23:14:26.087192Z,rackkit-extensions,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"The hosts of rackkit: one processor becomes a CLAP, VST3, AUv2 and LV2 plugin, a terminal program and a WebAssembly module, with one SVG file as its panel."
+2026-12-21T23:14:37.494567Z,grapharch-collectors-image,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Image Collector Suite: HTTP and local images and the image references of authored Markdown
+2026-12-21T23:15:49.043717Z,sampled_ndv,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Mergeable adaptive distinct counting over prehashed streams with a bounded sample
+2026-12-21T23:16:53.122308Z,sundancer-beacon,1.2.0,0,0,https://github.com/aeilot/sundancer,"Device identity, pairing and direct QUIC connections for Sundancer"
+2026-12-21T23:16:53.700604Z,sundancer-ignition,1.2.0,0,0,https://github.com/aeilot/sundancer,"Persistent native jobs, progress and process supervision for Sundancer"
+2026-12-21T23:16:54.142909Z,sundancer-pilot,1.2.0,0,0,https://github.com/aeilot/sundancer,Codex and Claude Code adapters and usage tracking for Sundancer
+2026-12-21T23:16:54.721965Z,sundancer-strata,1.2.0,0,0,https://github.com/aeilot/sundancer,Content-addressed snapshots and local input materialization for Sundancer
+2026-12-21T23:16:56.332314Z,sundancer-runtime,1.2.0,0,0,https://github.com/aeilot/sundancer,"Authorized distributed tasks, file access, workflows and result verification for Sundancer"
+2026-12-21T23:17:56.417063Z,reforge-lintian-php-ini,0.1.0,0,0,,Detect obsolete hash comments in Debian PHP module configuration files using Lintian path and encoding rules.
