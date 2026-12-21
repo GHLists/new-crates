@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T13:22:17.539582Z,reforge-lintian-upload-fields,0.1.0,0,0,,Check Debian source descriptor formats and changes file Format and Urgency fields using Lintian rules.
+2026-12-21T13:23:45.750241Z,jillclimb,0.0.0-reserved.0,0,0,https://github.com/openai/jillclimb,Placeholder for jillclimb. No implementation yet.
+2026-12-21T13:23:46.141811Z,jillclimb_extension,0.0.0-reserved.0,0,0,https://github.com/openai/jillclimb,Placeholder for jillclimb_extension. No implementation yet.
+2026-12-21T13:23:46.713029Z,jillclimb_extension_wasm,0.0.0-reserved.0,0,0,https://github.com/openai/jillclimb,Placeholder for jillclimb_extension_wasm. No implementation yet.
+2026-12-21T13:23:47.15424Z,willclimb,0.0.0-reserved.0,0,0,https://github.com/openai/jillclimb,Placeholder for willclimb. No implementation yet.
+2026-12-21T13:25:23.832698Z,data-encoding-turbo,0.1.0,0,0,https://tee-git.com/hacer-bark/data-encoding-turbo,"A SIMD drop-in replacement for data-encoding, with no unsafe of its own"
+2026-12-21T13:25:38.281165Z,dcanvas,0.1.1,0,0,https://github.com/druntime/dcanvas,"A unified canvas interface for multiple rendering backends, with HTML canvas as the base interface."
+2026-12-21T13:25:38.488692Z,vetis-auth,0.1.0-dev.1,0,0,https://github.com/vetis-server/vetis-auth,Very Tiny Server Auth support
+2026-12-21T13:27:03.620714Z,vetis-cache,0.1.0-dev.1,0,0,https://github.com/vetis-server/vetis-cache,Very Tiny Server Caching support
+2026-12-21T13:27:16.53776Z,dfuc-descriptor,0.0.1,0,0,https://cyberchaos.dev/kloenk/dfuc,DFU descriptors for dfuc
+2026-12-21T13:28:39.651267Z,clero,0.14.0,0,0,https://github.com/owlroute/chiaroscuro,Causal encoder core for long-horizon firm fundamentals.
+2026-12-21T13:29:40.526953Z,nanonet-cli,0.1.3,0,0,https://github.com/nanonet-dev/nanonet,"Command-line interface for nanonet, a native Rust network emulator"
+2026-12-21T13:32:53.051088Z,enshwick-world,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the live world and its systems
+2026-12-21T13:32:55.056823Z,enshwick-inventory,1.0.0,0,0,https://github.com/enshwick/enshwick,"Internal part of enshwick; depend on enshwick: inventories, items and what they carry"
+2026-12-21T13:36:27.682791Z,vetis-encode,0.1.0-dev.1,0,0,https://github.com/vetis-server/vetis-encode,Very Tiny Server response encoding support
+2026-12-21T13:36:51.718853Z,reforge-lintian-repack,0.1.0,0,0,,Check Debian source versions for six Lintian DFSG repack naming diagnostics.
+2026-12-21T13:36:57.598058Z,memongo,0.1.0,0,0,https://github.com/josepdcs/memongo-rs,"Spin up a real, ephemeral MongoDB server for tests: downloads, caches, starts and cleans up mongod automatically"
+2026-12-21T13:38:45.830878Z,laravel-rust-modules-core,0.1.0,0,0,https://github.com/hadikhanian/laravel-rust-modules,Framework-independent module state and registry for laravel-rust-modules
+2026-12-21T13:39:29.022493Z,claro,0.14.0,0,0,https://github.com/owlroute/chiaroscuro,Constrained autoregressive decoder core for firm fundamentals.
+2026-12-21T13:39:29.63133Z,laravel-rust-modules,0.1.0,0,0,https://github.com/hadikhanian/laravel-rust-modules,Unofficial modular controller for Laravel Rust applications
+2026-12-21T13:40:13.371602Z,clear-plato-hdf5,0.1.0,0,0,,"remove add processing data from plato hdf5, then repack the file"
+2026-12-21T13:40:55.333755Z,basemind-component-protocol,0.0.1,0,0,https://github.com/Goldziher/basemind,Language-neutral wire protocol between the basemind core and its downloadable components (placeholder)
+2026-12-21T13:40:57.618117Z,basemind-engine,0.0.1,0,0,https://github.com/Goldziher/basemind,"The basemind engine: a local index of code, git history, documents and memory (placeholder)"
+2026-12-21T13:41:27.096712Z,scrcpy-shield,0.2.0,0,0,https://github.com/joey-zhou/scrcpy-shield,"Lightweight Rust security firewall, MCP gateway, and 60fps browser WebCodecs HUD for Android AI screen agents over scrcpy."
+2026-12-21T13:43:01.344391Z,enshwick-actions,1.0.0,0,0,https://github.com/enshwick/enshwick,"Internal part of enshwick; depend on enshwick: actions, commands, controls, console, input, chat, interactions and vetoes"
+2026-12-21T13:43:44.291103Z,sproutkit,0.1.0,0,0,https://github.com/marcocot/sproutkit,Unofficial toolkit for writing spruceOS apps in Rust with spruce's own UI
+2026-12-21T13:43:49.321193Z,turborp,0.0.0,0,0,https://github.com/turborp/turborp,"turborp: a fast, typed, reliable roleplay framework and backend for GTA multiplayer platforms. Early development."
+2026-12-21T13:46:19.468861Z,reforge-lintian-duplicates,0.1.0,0,0,,Group duplicate documentation and changelogs in Debian package inventories using Lintian rules.
+2026-12-21T13:46:32.254143Z,cargo-laravel-structure,0.1.1,0,0,https://github.com/hatem-faysal/cargo-laravel-structure,"Reorganize a Laravel for Rust application into the familiar Laravel PHP folder structure (app/, routes/, config/, bootstrap/)."
+2026-12-21T13:47:14.610518Z,dolang-ext-net,0.1.0,0,0,https://github.com/dolang-org/dolang,Network address extension for the Do language.
+2026-12-21T13:51:00.705578Z,manifold-clap,0.2.24,0,0,https://github.com/ShamanicArts/manifold,MIT-licensed CLAP plug-in adapter for Manifold audio instruments and effects.
+2026-12-21T13:51:23.85713Z,manifold-vst3,0.2.24,0,0,https://github.com/ShamanicArts/manifold,MIT-licensed VST3 plug-in adapter for Manifold audio instruments and effects.
+2026-12-21T13:52:45.113647Z,nsh-forms,0.1.0,0,0,https://github.com/AprilNEA/nsh-forms,"Typed form drafts, validation and submission lifecycles for Rust and Native Shell."
+2026-12-21T13:52:47.474073Z,vetis-redir,0.1.0-dev.1,0,0,https://github.com/vetis-server/vetis-redir,Very Tiny Server redirect handling support
+2026-12-21T13:53:07.223251Z,enshwick-knowledge,1.0.0,0,0,https://github.com/enshwick/enshwick,"Internal part of enshwick; depend on enshwick: knowledge, quests, progress and rewards"
+2026-12-21T13:53:08.363953Z,flow-lang-triomphe,0.1.0-rc.6,0,0,https://github.com/buttercrab/flow,"triomphe 0.1.17, forked for Flow: a count that is local until marked shared, changing with a load and a store until then."
+2026-12-21T13:53:13.648937Z,flow-openapi,0.1.0-rc.6,0,0,https://github.com/buttercrab/flow,"An MCP server that serves the operations of an OpenAPI document as tools, each call one HTTP request."
+2026-12-21T13:53:18.40177Z,flow-toolkit-discover,0.1.0-rc.6,0,0,https://github.com/buttercrab/flow,The crate walk the Flow Rust toolkit's contract! macro and extractor share
+2026-12-21T13:54:54.167808Z,vetis-rewrite,0.1.0-dev.1,0,0,https://github.com/vetis-server/vetis-rewrite,Very Tiny Server request and respose rewrite support
+2026-12-21T13:56:31.147312Z,aingle_quic,0.10.0,0,0,https://github.com/ApiliumCode/aingle,TLS identities for AIngle QUIC and Raft HTTP transports
+2026-12-21T13:56:43.249395Z,pipe-mpmc,0.1.1,0,0,,"Arc-based multi-producer single-consumer bounded channel with drop-oldest backpressure: Send/Sync across threads, deterministic drop accounting"
+2026-12-21T13:57:36.598404Z,ip-lattice-model,0.1.0,0,0,https://github.com/F000NKKK/ip-lattice,Typed Internet-layer networking for Lattice.
+2026-12-21T13:57:40.873146Z,ip-lattice-ipv4,0.1.0,0,0,https://github.com/F000NKKK/ip-lattice,Typed Internet-layer networking for Lattice.
+2026-12-21T13:57:44.997554Z,ip-lattice-ipv6,0.1.0,0,0,https://github.com/F000NKKK/ip-lattice,Typed Internet-layer networking for Lattice.
+2026-12-21T13:58:33.293683Z,gpui-native-look-tray,0.2.0,0,0,https://tangled.org/alex.sorlie.io/gpui-native-look,Native system tray and macOS menu-bar integration for GPUI
+2026-12-21T13:58:37.755489Z,reforge-lintian-field-style,0.1.0,0,0,,Suggest Debian control field capitalization using Lintian's cute-field rule for ASCII names.
+2026-12-21T13:59:03.694938Z,daun,0.1.0,0,0,https://github.com/nananina0415/DaUN,"DaUN (Declarative and Universal Notation): a declarative, deterministic notation for data, with references and expressions for writing repetition concisely"
+2026-12-21T13:59:18.751501Z,ip-lattice,0.1.0,0,0,https://github.com/F000NKKK/ip-lattice,Typed Internet-layer networking for Lattice.
+2026-12-21T14:00:04.552749Z,pakke-macros,0.0.1,0,0,https://github.com/Viterkim/pakke,Macros for pakke
+2026-12-21T14:00:08.411111Z,pakke,0.0.1,0,0,https://github.com/Viterkim/pakke,Small and fast binary messages for Rust types
+2026-12-21T14:01:23.625355Z,polar-codes,0.1.0,0,0,https://github.com/nanithefkuc/polar,"Polar, CRC-aided, parity-check, PAC, and 5G NR polar codes over natural-order Arikan transforms"
+2026-12-21T14:01:36.353007Z,relentless-engine-macros,0.8.4,0,0,https://github.com/ssenge/Relentless,"The `#[relentless::main]` attribute of relentless-engine (use that crate, not this one)."
+2026-12-21T14:01:39.184036Z,relentless-engine,0.8.4,0,0,https://github.com/ssenge/Relentless,"Relentless: algebraic workflows for agents. Coding agents do the work, evaluators decide when it is done."
+2026-12-21T14:02:12.982108Z,ldpc-codec,0.1.0,0,0,https://github.com/nanithefkuc/ldpc,"Binary, non-binary, quasi-cyclic, spatially-coupled, and generalized LDPC codes"
+2026-12-21T14:02:39.223122Z,skwird-protocol,0.4.0,0,0,https://github.com/skwir-org/skwird,"skwird's protocol: the messages a client and an engine say, as JSON lines"
+2026-12-21T14:03:11.913738Z,skwird-client,0.4.0,0,0,https://github.com/skwir-org/skwird,"skwird's client: finds or starts an engine, and asks it; and a fake engine for clients' tests"
+2026-12-21T14:03:12.960669Z,enshwick-ui,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: the interface and sound
+2026-12-21T14:05:17.091817Z,freehand-box,0.3.0,0,0,https://github.com/joey-zhou/freehand-box,"Cross-platform <5MB Rust sandboxed runtime for Microsoft FreeHand: native Windows ConPTY & Unix PTY, workspace allowlist & OS kernel isolation (Job Object / Landlock / Seatbelt), hard USD circuit bre…"
+2026-12-21T14:07:01.508142Z,qctidy,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Core library for fixing quantum circuits
+2026-12-21T14:07:06.235618Z,qctidy-ports,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Ports for optional QCTidy services
+2026-12-21T14:07:08.619547Z,qctidy-analyzer,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Circuit analysis and metrics for QCTidy
+2026-12-21T14:07:32.650822Z,qctidy-converter,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Quantum circuit parser and serializer for various formats
+2026-12-21T14:07:39.100559Z,qctidy-python-ast,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Parses Qiskit Python source into a circuit analysis
+2026-12-21T14:09:12.876728Z,ras-commander-fast-unsteady-accel-abi,0.3.0-exp,0,0,https://github.com/gpt-cmdr/ras-commander-fast-unsteady,"Zero-dependency accelerator plugin ABI, device capability probe, and UMA-safe memory budget guard for fast-unsteady"
+2026-12-21T14:09:15.397663Z,ras-commander-fast-unsteady-gpu-dw-cuda,0.3.0-exp,0,0,https://github.com/gpt-cmdr/ras-commander-fast-unsteady,Opt-in zero-dependency MIT CUDA multi-level AGMG-FCG linear solver plugin for the 2D semi-implicit diffusion-wave route (not for SWE-ELM)
+2026-12-21T14:09:59.36301Z,rnkit-network,0.3.0,0,0,https://github.com/rust-native-kit/rust-native-kit,Bounded network diagnostics for Rust Native Kit DevTools
+2026-12-21T14:10:00.573503Z,image-gallery,0.1.0,0,0,https://github.com/Mari6814/image-gallery-rs,A tiny self-hosted image gallery with likes and tags
+2026-12-21T14:10:10.812933Z,reforge-lintian-package-name,0.1.0,0,0,,"Report Debian Lintian package name, uppercase and documentation suffix diagnostics for binary Package fields."
+2026-12-21T14:10:12.492679Z,truck-craft-core,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,"Core types and traits for linear algebra, curves, surfaces, and tolerances"
+2026-12-21T14:10:48.217747Z,truck-craft-derive,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Derive macros for geometric traits
+2026-12-21T14:11:03.55443Z,qctidy-presenter,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Circuit and graph visualization for QCTidy
+2026-12-21T14:11:15.486215Z,pitwall-cli,0.1.0,0,0,https://github.com/DocisJP/pitwall,A terminal pit wall for coding agents
+2026-12-21T14:11:25.953641Z,truck-craft-traits,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Geometric trait definitions
+2026-12-21T14:11:43.668167Z,diagrams,0.1.0,0,0,https://github.com/johannilsson/diagrams,"Diagrams as data: a small TOML file in, one self-contained SVG out. Flows, component diagrams, timelines and stacks, laid out the way you'd draw them."
+2026-12-21T14:12:02.220425Z,truck-craft-assembly,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Assembly data structures using a directed acyclic graph (DAG)
+2026-12-21T14:12:39.929969Z,truck-craft-gpu,0.1.0,0,0,https://github.com/vantruong-dang/truck-craft,Graphics utility crate built on wgpu
+2026-12-21T14:13:20.099722Z,enshwick-packs,1.0.0,0,0,https://github.com/enshwick/enshwick,Internal part of enshwick; depend on enshwick: data packs
+2026-12-21T14:15:10.906759Z,vellum-sdk,0.1.0,0,0,https://github.com/truthixify/vellum,"Read, evaluate and build Vellum Claim Cell transactions on CKB"
