@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T11:22:05.456954Z,reforge-lintian-generated,0.1.0,0,0,,Find Debian Lintian generated-file markers in patched source bytes with line numbers and original spelling.
+2026-12-21T11:26:15.552374Z,id_voomkiller,0.1.0,0,0,https://github.com/Industrial/id_voomkiller,"A Linux daemon that SIGKILLs its user's largest process once system memory use reaches 90%, written in Voltaic on id_effect"
+2026-12-21T11:29:26.038545Z,rsx-deploy,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Application deployment.
+2026-12-21T11:31:12.832804Z,cargo-envdiff,1.0.1,0,0,,Compare redacted Rust development and CI snapshots
+2026-12-21T11:31:24.786951Z,cargo-feature-bisect,1.0.1,0,0,,Minimize a failing set of Cargo features
+2026-12-21T11:31:39.593966Z,cargo-flakefile,1.0.1,0,0,,Track test outcomes across Rust test runs
+2026-12-21T11:31:54.270287Z,envclinic,1.0.1,0,0,,Validate environment settings without printing their values
+2026-12-21T11:32:07.219483Z,dbmask,1.0.1,0,0,,Export selected SQLite fields with explicit masking rules
+2026-12-21T11:32:21.062784Z,taskpulse,1.0.1,0,0,,Thread-safe progress events and local server-sent events
+2026-12-21T11:33:04.623894Z,indicis,0.0.5,0,0,https://github.com/jmylchreest/indicis,"Embedded search for local records and static sites with BM25, prefix, fuzzy and hybrid queries"
+2026-12-21T11:34:44.465652Z,reforge-lintian-vcs,0.1.0,0,0,,"Detect version control files, directories and SVN or SVK commit drafts in Debian packages using Lintian rules."
+2026-12-21T11:39:59.551461Z,rsx-eval,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,"Rust-native evaluation toolkit for AI and ML models: metrics, datasets and reports."
+2026-12-21T11:40:51.367571Z,qiskit-pyo3-ffi,0.1.0,0,0,https://github.com/Qiskit/qiskit-rs,Raw bindings to the Qiskit C FFI accessed through the Python-space 'qiskit' package
+2026-12-21T11:41:00.054222Z,lucide-rediv,0.2.0,0,0,https://github.com/Bloby22/rediv-rs,"All 2,199 Lucide SVG icons as Rediv components and plain SVG strings"
+2026-12-21T11:41:47.692527Z,aixand-sentinel-client,0.1.0-alpha.2,0,0,https://github.com/Aixand/conductor,Bounded HTTP transport for local Sentinel clients
+2026-12-21T11:41:53.452805Z,aixand-ir-authoring,0.1.0-alpha.2,0,0,https://github.com/Aixand/conductor,Versioned authoring operations for portable Aixand workflows
+2026-12-21T11:42:18.279543Z,reqrescue,1.0.1,0,0,,Resume interrupted HTTP downloads with strong ETag validation
+2026-12-21T11:43:08.590008Z,rediv-animation,0.1.0,0,0,https://github.com/rediv-rs/rediv-rs,"Animation for Rediv: easing, tweens, springs, keyframes and CSS generation in Rust"
+2026-12-21T11:43:29.401826Z,insular-email,0.6.0-alpha.1,0,0,https://github.com/signaes/insular,Email-safe HTML rendering for insular components
+2026-12-21T11:43:36.61609Z,insular-lsp,0.6.0-alpha.1,0,0,https://github.com/signaes/insular,Language Server Protocol implementation for insular templates
+2026-12-21T11:43:59.220473Z,rediv-devtools,0.1.0,0,0,https://github.com/rediv-rs/rediv-rs,"Developer tools for Rediv: component inspection, render timing, logs and state snapshots in Rust"
+2026-12-21T11:45:03.637997Z,rediv-fetch,0.1.0,0,0,https://github.com/rediv-rs/rediv-rs,"Fetch-style HTTP client core for Rediv: requests, JSON, retry, cache and query state in Rust"
+2026-12-21T11:46:34.358482Z,reforge-lintian-config-paths,0.1.0,0,0,,"Check Debian package paths against Lintian rules for ld.so, PAM and p11-kit configuration files."
+2026-12-21T11:47:40.15164Z,datashed,0.2.0,0,0,https://github.com/deutsche-nationalbibliothek/dataset-tools,The datashed command-line tool helps with the creation and maintenance of large collections of text documents.
+2026-12-21T11:49:42.140969Z,insular-cli,0.6.0-alpha.1,0,0,https://github.com/signaes/insular,CLI for the insular static-site generator
+2026-12-21T11:50:11.22679Z,rsx-models,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Model loading and inference.
+2026-12-21T11:52:10.460028Z,jsonmedic,1.0.1,0,0,,Conservatively repair fenced JSON and trailing commas
+2026-12-21T11:55:51.521539Z,winforge,0.1.0,0,0,,"A lightweight, native Windows GUI framework built on the Win32 API."
+2026-12-21T11:55:58.77109Z,alovira-icons,0.5.0,0,0,https://github.com/thirawat27/Alovira,"More than a thousand icons for the Alovira UI framework, of which a program only holds those it uses"
+2026-12-21T11:58:43.000779Z,reforge-lintian-leftovers,0.1.0,0,0,,"Find build tree paths, editor backups and NFS temporary files in Debian packages using Lintian rules."
+2026-12-21T12:02:12.821526Z,rowrescue,1.0.1,0,0,,Recover valid typed rows and retain failed JSON records for replay
+2026-12-21T12:06:16.360386Z,lupum-plugin,0.1.2,0,0,https://github.com/LupumLabs/lupum,"LUPUM MIT/Apache-2.0 capability-gated plugin boundary, manifest schema, RAII settlement, and fail-closed registry"
+2026-12-21T12:06:28.658013Z,wolfgang-mcp,0.1.2,0,0,https://github.com/LupumLabs/lupum,"LUPUM information-flow firewall for Model Context Protocol servers: spoor labels, pinned tool definitions, sealed results, and fail-closed policy on wolves and beowulf"
+2026-12-21T12:08:05.312799Z,wolfgang-mcp-http,0.1.2,0,0,https://github.com/LupumLabs/lupum,"LUPUM Streamable HTTP remote MCP proxy and tool-pinning runner built on wolfgang-mcp, reqwest, and tokio"
+2026-12-21T12:08:40.806501Z,lualift,0.0.1,0,0,https://github.com/nuskey8/lualift,"A high-performance Lua 5.5 implementation in Rust, powered by Cranelift JIT."
+2026-12-21T12:08:48.501586Z,ethica,0.1.0,0,0,https://github.com/LupumLabs/wolfgang,"Aristotle's divisions as types across the Nicomachean Ethics, Politics, Rhetoric, and Topics, plus typed Bekker loci"
+2026-12-21T12:10:17.28352Z,max-arith,0.1.0,0,0,https://github.com/LupumLabs/marcellus,"Pure no_std exact bounded rational, quadratic, and invariant-box arithmetic kernels for Max"
+2026-12-21T12:10:19.981831Z,rsx-train,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Model training infrastructure.
+2026-12-21T12:10:24.136052Z,rsx-feature,0.1.0,0,0,https://github.com/divadivakar44-pixel/rust-ecosystem,Feature engineering.
+2026-12-21T12:10:46.091162Z,reforge-lintian-obsolete-paths,0.1.0,0,0,,Find obsolete Debian installation directories and report Lintian migration destinations and notes.
+2026-12-21T12:12:11.40044Z,serde-doctor,1.0.1,0,0,,Diagnose typed JSON errors with field paths and source positions
+2026-12-21T12:13:59.646102Z,rustmatic,0.0.8,0,0,https://github.com/TalaatHarb/rustmatic,"Octave/MATLAB-style numeric core for Rust: matrices, linear algebra, FFT, statistics and plotting on ndarray"
+2026-12-21T12:15:02.595815Z,navier-arith,0.1.0,0,0,https://github.com/LupumLabs/marcellus,Exact bounded integer and unit-interval polynomial sign kernels for Navier
+2026-12-21T12:16:52.487747Z,osh-core,0.1.0,0,0,https://github.com/oneshell-sh/osh,"Core types, interning, and dialect options for OneShell (osh)"
+2026-12-21T12:16:58.073666Z,osh-sys,0.1.0,0,0,https://github.com/oneshell-sh/osh,Isolated OS syscall boundary and mock world for OneShell (osh)
+2026-12-21T12:17:04.275452Z,osh-hir,0.1.0,0,0,https://github.com/oneshell-sh/osh,Arena-based typed HIR and binary archive codec for OneShell (osh)
+2026-12-21T12:17:23.283461Z,markstride,0.1.0,0,0,https://github.com/oops-rs/markstride,"Incremental Markdown documents with source spans, streaming UTF-8 input and native viewport queries"
+2026-12-21T12:18:11.01588Z,osh-pattern,0.1.0,0,0,https://github.com/oneshell-sh/osh,"Glob, extglob, bracket, collation, and regex matching for OneShell (osh)"
+2026-12-21T12:18:16.416553Z,osh-parse,0.1.0,0,0,https://github.com/oneshell-sh/osh,"Multi-dialect Zsh, Bash, and POSIX lexer and parser for OneShell (osh)"
+2026-12-21T12:19:25.517122Z,osh-state,0.1.0,0,0,https://github.com/oneshell-sh/osh,"Per-session runtime state, scopes, jobs, and module storage for OneShell (osh)"
