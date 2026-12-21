@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T01:19:25.300509Z,skippy-trace,0.80.18,0,0,https://github.com/Mesh-LLM/skippy,"Backend-agnostic W3C trace context, typed OTel GenAI spans, and pluggable trace sinks"
+2026-12-21T01:19:29.877885Z,mrk-parse-html,0.1.0,0,0,https://github.com/signaes/mrk-parse-html,"A small, span-preserving HTML parser with an mrk adapter"
+2026-12-21T01:19:30.336626Z,rig-hold,0.48.0-rc.3,0,0,https://github.com/0xPlaygrounds/rig,PTY holder and terminal attach client for Rig remote workspaces.
+2026-12-21T01:21:29.231758Z,reforge-dpkg-repack,0.1.0,0,0,,Apply Debian dpkg-repack tag and architecture options to in-memory control fields before rebuilding a package.
+2026-12-21T01:22:08.715424Z,ruxiq-cli,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"The ruxiq command line: scaffold, check, run, chat with and serve agents defined in config files."
+2026-12-21T01:28:12.11916Z,rig-remote-agents,0.48.0-rc.3,0,0,https://github.com/0xPlaygrounds/rig,Ask agents in another running Rig for a report over the local link daemon.
+2026-12-21T01:29:45.257598Z,rig-workspaces,0.48.0-rc.3,0,0,https://github.com/0xPlaygrounds/rig,An optional rig-harness plugin: view and drive another Rig process in a terminal pane over local or linked sockets.
+2026-12-21T01:31:46.24245Z,kiso-nsh,0.1.0,0,0,https://github.com/momoi-labs/blueprint,"Kiso design-system components, themes, fonts, and icons for Native Shell (nsh)"
+2026-12-21T01:32:54.065742Z,ruxiq-testkit,0.1.0,0,0,https://github.com/Octophyn/ruxiq,"Test support for Ruxiq applications: a scripted model, a deterministic embedder and store conformance suites."
+2026-12-21T01:33:41.794976Z,reforge-dpkg-arch-env,0.1.0,0,0,,"Predict which Debian dpkg-architecture variables are inherited and which build, host and target data must be computed."
+2026-12-21T01:36:20.319219Z,year-month-macros,0.1.0,0,0,https://github.com/kuroyasu67/year-month,Procedural macros for the year-month crate
+2026-12-21T01:43:52.870475Z,ooxmlsdk-fonts,0.1.0,0,0,https://github.com/KaiserY/ooxmlsdk,"Font discovery, fallback, shaping and metrics for Office documents"
+2026-12-21T01:46:37.102244Z,ooxmlsdk-formula,0.1.0,0,0,https://github.com/KaiserY/ooxmlsdk,"Spreadsheet formula parsing, dependency tracking and calculation for ooxmlsdk"
+2026-12-21T01:46:56.489479Z,reforge-dpkg-flag-report,0.1.0,0,0,,"Render Debian dpkg-buildflags query and status reports from recorded features, environment values and flag origins."
+2026-12-21T01:47:27.540831Z,ooxmlsdk-render,0.1.0,0,0,https://github.com/KaiserY/ooxmlsdk,"CPU rendering of Office graphics, images and SVG with Vello"
+2026-12-21T01:47:47.747937Z,xcheck-core,0.1.22,0,0,https://github.com/jonathan197608/js2rust-predicate,"Scans `@filter(js:)` sites in GraphQL sources and renders the filter manifest, sharing one implementation between `cargo-xcheck` and consumer build scripts"
+2026-12-21T01:47:49.940259Z,cargo-xcheck,0.1.22,0,0,https://github.com/jonathan197608/js2rust-predicate,`cargo xcheck` — check every `@filter(js:)` site in GraphQL sources and regenerate the inline filter manifest
+2026-12-21T01:47:51.849787Z,lotus-core,0.1.0,0,0,https://github.com/givelotus/lotus,"Core pure-Rust cryptographic, address, transaction v7, and PSBT primitives for Lotus (XPI)."
+2026-12-21T01:48:01.761071Z,lotus-chronik,0.1.0,0,0,https://github.com/givelotus/lotus,Async binary Protobuf HTTP client for the unified bare-root Lotus Chronik API.
+2026-12-21T01:48:04.625971Z,lotus-rpc,0.1.0,0,0,https://github.com/givelotus/lotus,Async JSON-RPC 1.0 client for lotusd.
+2026-12-21T01:48:09.223556Z,lotus-browser-connect,0.1.0,0,0,https://github.com/givelotus/lotus,"Pure-Rust browser-connect/1 (browser-connect-auth/1) server verifier, challenge store, and QR session store."
+2026-12-21T01:49:43.530341Z,wiretone,0.0.0,0,0,,An audio server. The name is reserved; the first release is in the works.
+2026-12-21T01:51:39.094024Z,ooxmlsdk-layout,0.1.0,0,0,https://github.com/KaiserY/ooxmlsdk,"Page layout and display lists for Word, Excel and PowerPoint documents"
+2026-12-21T01:52:36.451444Z,minghub-sdk,0.1.0,0,0,https://github.com/lib-x/minghub-sdk,Async Rust client for MingHub enrollment and local Ming VPN tunnels
+2026-12-21T01:53:36.849985Z,ooxmlsdk-pdf,0.1.0,0,0,https://github.com/KaiserY/ooxmlsdk,"Convert DOCX, XLSX, PPTX, DOC, XLS and PPT files to PDF in Rust"
+2026-12-21T01:53:47.362249Z,nucleus-crypto,0.4.0,0,0,https://github.com/davidsarosi92/nucleus,"nucleus's cryptographic primitives: SHA-256, HMAC, PBKDF2, SCRAM verifiers, ChaCha20-Poly1305, a misuse-resistant SIV AEAD; no dependencies"
+2026-12-21T01:53:47.567318Z,nucleus-wire,0.4.0,0,0,https://github.com/davidsarosi92/nucleus,"The nucleus protocol's (ncp) wire format: frames, tags, values, the columnar layout — one definition for the server and the Rust driver"
+2026-12-21T01:53:49.183506Z,nucleus-client,0.4.0,0,0,https://github.com/davidsarosi92/nucleus,"nucleus's Rust driver: the nucleus protocol (ncp), client side"
+2026-12-21T01:58:48.167458Z,reforge-deb-systemd-state,0.1.0,0,0,,Compare Debian deb-systemd-helper recorded and current symlinks and preview .dsh-also state file changes.
+2026-12-21T02:01:10.538317Z,order-domain,0.1.1,0,0,https://github.com/nanithefkuc/order-domain,"Order-domain structures over finite fields: numerical semigroups, monomial grids, affine quotients, Feng-Rao bounds, and evaluation tables"
+2026-12-21T02:06:12.869082Z,idwick-sdk,0.5.1,0,0,https://github.com/NvcLab/idwick,"Thin async Rust SDK for idwick OIDC Identity Provider (JWKS/JWT verification, PKCE, typed HTTP client, optional Axum extractor)"
+2026-12-21T02:10:07.172029Z,reforge-dh-xmlcatalogs,0.1.0,0,0,,"Preview Debian dh_installxmlcatalogs registrations, missing staged catalogs and root catalog warnings."
+2026-12-21T02:10:07.567442Z,mkconvert,4.0.0,0,0,https://github.com/phil65/mkconvert,"One API over Rust Markdown engines: Markdown to HTML, parse events with source positions, HTML to Markdown, formatting"
+2026-12-21T02:10:14.307407Z,mkconvert-cli,4.0.0,0,0,https://github.com/phil65/mkconvert,"Command line for mkconvert: Markdown to HTML and back, formatting, parse events"
+2026-12-21T02:10:43.989129Z,ikor,0.0.1,0,0,,Minimal package metadata for the in-development Ikor project
+2026-12-21T02:12:00.466093Z,mcp-lurk,0.1.0-beta.1,0,0,https://github.com/dkhproject/mcp-lurk,"MCP security proxy: watch tool calls, approve a least-privilege policy, block .env and other sensitive paths"
+2026-12-21T02:12:54.70158Z,tnswire,0.1.3,0,0,https://github.com/Levyks/tnswire,Clean-room Oracle TNS/TTI wire-protocol server library: serve Oracle clients from any backend
+2026-12-21T02:15:35.748675Z,yawp,0.1.1,0,0,https://github.com/hanseld28/yawp,Minimalist local-first Rust CLI for developers to practice English right from the terminal.
+2026-12-21T02:16:35.616423Z,mysqlwire,0.1.3,0,0,https://github.com/Levyks/mysqlwire,Runtime-independent MySQL classic protocol codecs and transports
+2026-12-21T02:17:10.304212Z,ur-lang,1.3.1,0,0,https://github.com/dek1billiontoken/ur,"Ur systems language compiler with capability checks, contracts, C99 code generation, MCP and LSP"
+2026-12-21T02:17:34.412308Z,trixdb-core,0.1.3,0,0,https://github.com/Levyks/trixdb,"Shared values, exact numeric and temporal types, domains, and structured errors for TrixDB"
