@@ -1,0 +1,36 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T16:19:23.82737Z,bmo-ko,0.1.0,0,0,https://github.com/tiger3p/bmo-ko,Fast native Korean morphological analyzer (BMO-ko) Rust bindings with zero-copy mmap and bounded workspace pooling
+2026-12-21T16:20:09.718179Z,cartoline-cli,0.3.0,0,0,https://github.com/ax3cubed/cartoline,"The cartoline command: clap commands, output and exit codes."
+2026-12-21T16:25:44.160267Z,trussky-oath,0.1.0,0,0,https://github.com/trussky/trussky,OATH App for Trussky devices.
+2026-12-21T16:28:03.371205Z,isobath-graph,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Splice graphs, path counting, and enumeration for isobath"
+2026-12-21T16:28:05.853495Z,isobath-reads,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Long-read BAM/GTF ingestion, strand/poly(A) extraction, and read-class collapsing for isobath"
+2026-12-21T16:28:06.661984Z,isobath-likelihood,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Truncation geometry, endpoint-jitter channel, and class-by-path likelihood matrices for isobath"
+2026-12-21T16:28:06.952643Z,isobath-locus,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Streaming per-locus splice-graph construction, junction reconciliation, and read assignment for isobath"
+2026-12-21T16:28:07.355735Z,isobath-solve,0.1.1,0,0,https://github.com/COMBINE-lab/isobath,"Exact phased DP column generation, concave EM/Newton mixture fitting, and identification for isobath"
+2026-12-21T16:29:34.49818Z,consortium-macros-impl,0.8.0,0,0,https://github.com/consortium-rs/consortium,Implementations of the Consortium procedural macros
+2026-12-21T16:29:48.049255Z,consortium-macros,0.8.0,0,0,https://github.com/consortium-rs/consortium,Procedural macros for Consortium
+2026-12-21T16:33:31.240677Z,faest-vole-table-gen,0.0.1,0,0,https://github.com/ait-crypto/faest-rs,Generator for FAEST's VOLE tables
+2026-12-21T16:33:48.884247Z,algeon,0.2.0,0,0,https://github.com/algeon-dev/algeon,GPU-accelerated SQL execution for Apache DataFusion.
+2026-12-21T16:33:50.271697Z,consortium-pmi-cmse,0.8.0,0,0,https://github.com/consortium-rs/consortium,"Secure reset stage, CMSE services and claim backend for the i.MX 93 Cortex-M33"
+2026-12-21T16:35:41.767088Z,trussky-zero,0.1.0,0,0,https://github.com/trussky/trussky,Firmware for Trussky Zero
+2026-12-21T16:37:12.765867Z,satteri-parser,0.1.1,0,0,,Single-pass Markdown parser writing Sätteri's MDAST arena directly.
+2026-12-21T16:39:15.962192Z,blekit,0.2.0,0,0,https://github.com/ChyuWei/blekit,"Cross-platform BLE GATT client with a unified API across desktop, mobile (btleplug), and browser (Web Bluetooth)"
+2026-12-21T16:40:05.683013Z,search-party,0.1.0,0,0,https://github.com/saberra-ai/search-party,"Async web search with ordered provider fallback, rate-limit handling, and readable page extraction"
+2026-12-21T16:41:28.883724Z,swr-nsh,0.1.0,0,0,https://github.com/AprilNEA/swr-rs,Native Shell adapter for swr: owner-scoped subscriptions and reactive query state
+2026-12-21T16:42:10.953675Z,nodemanager,0.1.3,0,0,,P2P Communication implementation in Rust
+2026-12-21T16:45:20.350139Z,meshora,0.8.0,0,0,https://github.com/xudikk/meshora,3D modeling engine for AI agents: short scripts to textured GLB models with PBR materials
+2026-12-21T16:45:42.201632Z,trussky-fs,0.1.0,0,0,https://github.com/trussky/trussky,Trussky flash-based filesystem
+2026-12-21T16:49:02.966528Z,bashcrab,0.0.1-beta.1,0,0,https://github.com/aliirz/bashcrab,"A bash-only coding agent harness in Rust, inspired by mini-swe-agent"
+2026-12-21T16:49:30.466682Z,realtimeregister,0.1.0,0,0,https://github.com/realtimeregister/realtimeregister-sdk-rust,"Client of the Realtime Register api: domains, contacts, DNS, SSL certificates"
+2026-12-21T16:54:19.756725Z,openscale-protocol,0.2.1,0,0,https://github.com/ChyuWei/openscale-protocol-rs,"Synchronous BLE scale codecs, protocol sessions and offline body composition models"
+2026-12-21T16:57:59.643383Z,unpipe-wisp,0.1.0,0,0,https://github.com/crisidev/unpipe,unpipe's Wisp v1 proxy and its rules for where a guest may connect: shared by the server and the CLI
+2026-12-21T17:02:09.949217Z,plexus-http,0.1.0-rc.1,0,0,https://github.com/hypermemetic-ai/plexus,Serve selected methods of one native Plexus activation as HTTP routes
+2026-12-21T17:02:26.461757Z,vetis-util,0.1.0-dev.1,0,0,https://github.com/vetis-server/vetis-util,Very Tiny Server utilities
+2026-12-21T17:12:08.44023Z,libarrow-core,0.0.1,0,0,https://git.betalupi.com/Mark/libarrow,"Utilities for Apache Arrow, Parquet, and LancdDB"
+2026-12-21T17:12:09.113555Z,libarrow-derive,0.0.1,0,0,https://git.betalupi.com/Mark/libarrow,"Utilities for Apache Arrow, Parquet, and LancdDB"
+2026-12-21T17:12:09.969774Z,libarrow,0.0.1,0,0,https://git.betalupi.com/Mark/libarrow,"Utilities for Apache Arrow, Parquet, and LancdDB"
+2026-12-21T17:12:12.46083Z,forebay-gpu,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's GPU services: device and pinned memory, NVDEC, nvJPEG, nvJPEG2000, nvTIFF and nvCOMP wrappers, the Triton kernel launcher, DLPack, NVTX."
+2026-12-21T17:12:25.721257Z,forebay-source,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's neutral source interface: engines, feeds, joins, whole-example failures and CPU decoders (unstable until 0.1)."
+2026-12-21T17:12:33.551887Z,forebay-runtime,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's services for engines: row planning and reads, window reads, batch delivery on the device or host, the decoded pool, the cache of remote reads, the dataset handle and the engine of a CPU dec…"
+2026-12-21T17:12:41.319042Z,forebay-augment,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's built-in augment stages: on the CPU (the GPU kernels' semantics and draws, in Rust: rayon + SIMD) and their GPU executors (the augment, geometric and kernel stages run from Rust)."
+2026-12-21T17:12:46.422216Z,forebay-boxes,0.1.0-rc.4,0,0,https://github.com/patricksnape/forebay,"forebay's box engine: boxes and grid windows cut from chunked arrays (volumes and Zarr v3 stores), decompressed on the CPU or the GPU (unstable until 0.1)."
