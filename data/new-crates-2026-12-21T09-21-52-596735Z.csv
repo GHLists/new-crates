@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T08:19:12.468325Z,ezncz-core,0.1.0-alpha.1,0,0,https://github.com/monozukuri-ai/ezncz,"Index and read Netcad NCZ drawings, geometry and GIS metadata"
+2026-12-21T08:19:41.036219Z,router-auy-macros,0.2.0,0,0,https://github.com/auy-project/router-auy,Ponte proc-macro das anotações do router-auy
+2026-12-21T08:19:44.536175Z,grpc-compio-types,0.9.0,0,0,https://github.com/mattisonchao/grpc-compio,Typed gRPC rich error details (google.rpc.Status and error_details.proto) for grpc-compio
+2026-12-21T08:20:11.989712Z,grpc-compio-alts,0.9.0,0,0,https://github.com/mattisonchao/grpc-compio,ALTS (Application Layer Transport Security) channel and server credentials for grpc-compio
+2026-12-21T08:20:20.805969Z,router-auy,0.2.0,0,0,https://github.com/auy-project/router-auy,Roteamento seguro e tipado sobre axum
+2026-12-21T08:20:42.381988Z,unmanaged-derive,0.2.0,0,0,https://github.com/wada314/unmanaged,"Derive macros for the unmanaged crate (CloneIn, DefaultIn, DeallocateIn)."
+2026-12-21T08:21:15.566793Z,zoios-installer,1.38.0,0,0,https://gitlab.com/zillowe/zillwen/zusty/zoi,Guided installer for ZoiOS distributions such as Parlex Linux
+2026-12-21T08:21:54.82148Z,nolishido-trust,0.3.1,0,0,https://github.com/nelomr/nolishido,"Trust chain for signed Nolishido metadata: ports, domain rules and signature adapters."
+2026-12-21T08:22:12.314842Z,reforge-lintian-conffiles,0.1.0,0,0,,Index Debian control archive conffiles for Lintian diagnostics with duplicate positions and instruction words.
+2026-12-21T08:22:26.347442Z,nolishido-updater,0.3.1,0,0,https://github.com/nelomr/nolishido,"Release manifest verification, root chain walk and artifact check for Nolishido updates."
+2026-12-21T08:24:38.305074Z,grpc-compio-google,0.9.0,0,0,https://github.com/mattisonchao/grpc-compio,"Google credentials for grpc-compio: application default, Compute Engine, service account JWT, refresh token, STS and identity tokens"
+2026-12-21T08:24:42.730199Z,ryft-optimizers,0.0.1,0,0,https://github.com/eaplatanios/ryft,Composable gradient-based optimizers for Ryft.
+2026-12-21T08:24:45.454527Z,ryft-checkpoints,0.0.1,0,0,https://github.com/eaplatanios/ryft,Modular and customizable checkpointing support for Ryft.
+2026-12-21T08:24:46.603798Z,ryft-cuda,0.0.1,0,0,https://github.com/eaplatanios/ryft,"CUDA kernel loading, compilation, and execution support for Ryft."
+2026-12-21T08:24:47.490277Z,ryft-mosaic,0.0.1,0,0,https://github.com/eaplatanios/ryft,"Mosaic kernel loading, compilation, and execution support for Ryft."
+2026-12-21T08:29:04.822975Z,qlex,0.1.0,0,0,https://github.com/UBIDECO/qlex,"No-std no-alloc lexer operating on streams, made with embedded in mind"
+2026-12-21T08:30:00.621701Z,spolia,0.1.0,0,0,https://github.com/wangweiX/spolia,"Zero-I/O LLM request context anatomy, token calibration, and prefix-cache attribution engine"
+2026-12-21T08:30:13.306557Z,spolia-cli,0.1.0,0,0,https://github.com/wangweiX/spolia,Command-line interface for spolia LLM context analysis
+2026-12-21T08:33:15.75854Z,grpc-compio-grpclb,0.9.0,0,0,https://github.com/mattisonchao/grpc-compio,The grpclb load-balancing policy (gRFCs A5 and A26) for grpc-compio clients
+2026-12-21T08:35:52.683086Z,ryft-rocm,0.0.1,0,0,https://github.com/eaplatanios/ryft,ROCm kernel loading and execution support for Ryft.
+2026-12-21T08:36:18.249459Z,reforge-lintian-window,0.1.0,0,0,,Scan Debian package files in numbered overlapping byte windows as in Lintian Pkgconfig and Cruft checks.
+2026-12-21T08:40:10.583563Z,halogen-health,0.1.0,0,0,https://github.com/halogenhq/halogen-health,"The application's health checks on a page of a Halogen panel, over spatie-laravel-health."
+2026-12-21T08:41:19.697028Z,halogen-settings,0.1.0,0,0,https://github.com/halogenhq/halogen-settings,"Typed settings in one table, with a cache and encrypted secrets, for a Halogen panel's settings page."
+2026-12-21T08:42:30.214819Z,halogen-backup,0.1.0,0,0,https://github.com/halogenhq/halogen-backup,"Backups, their health and a button that makes one, in a Halogen panel."
+2026-12-21T08:42:59.061253Z,halogen-operations,0.1.0,0,0,https://github.com/halogenhq/halogen-operations,"Queues, failed jobs, batches, workflows and the schedule in a Halogen panel."
+2026-12-21T08:43:30.323366Z,gammon-rolls,0.2.0,0,0,https://github.com/poyeshsoftware/boardgame-notes,Enumerate two-dice outcomes for one or more target distances. Count direct and sum-only matches without double counting overlapping rolls.
+2026-12-21T08:43:59.608483Z,halogen-permissions,0.1.0,0,0,https://github.com/halogenhq/halogen-permissions,"Roles and permissions in a Halogen panel, over spatie-laravel-permission: a roles page whose form grants the panel's abilities, and roles given to the users."
+2026-12-21T08:44:02.903085Z,grpc-compio-web,0.9.0,0,0,https://github.com/mattisonchao/grpc-compio,"grpc-web for grpc-compio servers: browser clients over HTTP/1.1 and HTTP/2, with CORS"
+2026-12-21T08:46:35.678283Z,laravel-socketio,0.1.0,0,0,https://github.com/xuxiaoshuo/laravel-rust-socketio,"Socket.IO server (Engine.IO v4 / Socket.IO protocol v5) for Laravel for Rust, with a Redis Streams cluster adapter"
+2026-12-21T08:46:51.702264Z,reforge-lintian-jar,0.1.0,0,0,,"Render Debian Lintian Java index lines from unpacked JAR entries, class headers and manifest bytes."
+2026-12-21T08:47:01.432935Z,halogen-translatable,0.1.0,0,0,https://github.com/halogenhq/halogen-translatable,"Translatable fields of a Halogen panel over spatie-laravel-translatable: each locale's value goes through the model's own mutator, accessor, fallback and events."
+2026-12-21T08:47:28.614152Z,refmd-sdk,0.0.0,0,0,https://github.com/refmdio/refmd,Rust SDK for writing RefMD Micro-WASI WebAssembly plugins
+2026-12-21T08:51:14.334849Z,rda-base,0.1.0,0,0,https://github.com/rda-rs/rda,"Runtime-free core traits and types for RDA: clock, runtime, metrics and error classification."
+2026-12-21T08:51:34.868293Z,rda-model,0.1.0,0,0,https://github.com/rda-rs/rda,"Discord API data model for RDA: generated types, IDs, permissions and gateway payloads."
+2026-12-21T08:51:53.676029Z,rda-cache,0.1.0,0,0,https://github.com/rda-rs/rda,In-memory Discord cache for RDA with per-resource policies.
+2026-12-21T08:52:01.533519Z,rda-rt,0.1.0,0,0,https://github.com/rda-rs/rda,"Runtime implementations for RDA: tokio and wasm clocks, task supervision, timers, TLS and crypto."
+2026-12-21T08:52:16.932538Z,archive-macros,0.1.0,0,0,https://github.com/WyattAu/archive-kit,Derive macro for archive-kit layouts
+2026-12-21T08:52:40.080378Z,rda-http,0.1.0,0,0,https://github.com/rda-rs/rda,"Discord REST client for RDA with a rate limiter, retries and generated endpoints."
+2026-12-21T08:53:20.406813Z,archive-kit,0.1.0,0,0,https://github.com/WyattAu/archive-kit,"Estate zero-copy archive format: versioned envelope, mandatory validation, portable endianness"
+2026-12-21T08:57:46.391874Z,halogen-media-library,0.1.0,0,0,https://github.com/halogenhq/halogen-media-library,"Spatie's media library in a Halogen panel: a media field, thumbnails and a Media page."
+2026-12-21T08:59:55.51078Z,reforge-lintian-justifications,0.1.0,0,0,,Report inherited justifications and line-specific errors in Debian Lintian overrides for a given package.
+2026-12-21T09:06:48.141241Z,eikomatrix-qr,0.1.0,0,0,https://github.com/eikomatrix/eikomatrix-qr,"QR Code (ISO/IEC 18004) and rMQR (ISO/IEC 23941) model, encoder and decoder"
+2026-12-21T09:07:49.470492Z,halogen-tags,0.1.0,0,0,https://github.com/halogenhq/halogen-tags,"Spatie's tags in a Halogen panel: a tags field over one type, a column, an entry and a filter."
+2026-12-21T09:11:12.811289Z,pqc-agility-aws-sigv4,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,AWS Signature Version 4 signing and credentials for the PQC Agility AWS adapters
+2026-12-21T09:11:14.981774Z,pqc-agility-core,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,"Shared Rust core of the PQC Agility library: canonical encodings, identifiers, and byte formats of Blueprint v8.2"
+2026-12-21T09:11:17.084339Z,pqc-agility-vault-client,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,"HashiCorp Vault / OpenBao HTTP client shared by the PQC Agility Transit and KV adapters (blocking I/O, hybrid post-quantum TLS)"
+2026-12-21T09:11:19.407738Z,pqc-agility-adapter-conformance,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,Language-neutral adapter conformance scenarios (spec conformance/adapters) run against any implementation of the storage ports.
+2026-12-21T09:11:21.499672Z,pqc-agility-aws-client,0.1.0-beta.1,0,0,https://github.com/pqc-agility/pqc-agility-rust,"AWS JSON 1.1 client shared by the PQC Agility AWS adapters (KMS key wrapping, Secrets Manager): SigV4, bounded retries, hybrid post-quantum TLS"
+2026-12-21T09:11:58.230245Z,reforge-lintian-universal,0.1.0,0,0,,Parse Debian Lintian universal-format hints and reproduce their group ordering for report comparisons.
+2026-12-21T09:17:08.227014Z,quo,0.1.0,0,0,https://github.com/ada87/quo,"A small, typed SQLite query layer for Rust and Tauri desktop apps, with a suffix-based query DSL."
+2026-12-21T09:17:27.328248Z,insular-core,0.6.0-alpha.1,0,0,https://github.com/signaes/insular,"Core model, analyzer, and interpreter for insular templates"
+2026-12-21T09:17:38.864017Z,insular-macros,0.6.0-alpha.1,0,0,https://github.com/signaes/insular,Proc macro for compiling insular HTML components into typed Rust builders
+2026-12-21T09:18:26.712926Z,insular,0.6.0-alpha.1,0,0,https://github.com/signaes/insular,Facade and site model for the insular HTML component library
+2026-12-21T09:18:39.749302Z,rime-api-xbuild,0.13.0,0,0,https://github.com/kaitoulapin/librime-rs,Safe Rust bindings to librime with prebuilt SDKs and source-build fallback
+2026-12-21T09:21:13.965563Z,silt-engine,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,Pure Rust read-only mmap search engine core for Silt
+2026-12-21T09:21:39.274727Z,rrdtool,0.0.1,0,0,https://github.com/oposs/rrdtool-rs,"Native Rust implementation of RRDtool: round robin and perpetual time series, consolidation and an event log"
+2026-12-21T09:21:40.101115Z,rrdtool-sys,0.0.1,0,0,https://github.com/oposs/rrdtool-rs,"Raw FFI bindings to the C librrd, used to check the native rrdtool crate against the reference implementation"
+2026-12-21T09:21:42.743606Z,oxumon,0.0.1,0,0,https://github.com/oposs/oxumon,Monitoring framework with sandboxed WASM and Lua check plugins that run with explicitly granted capabilities
+2026-12-21T09:21:46.11132Z,silt-builder,0.3.1,0,0,https://github.com/shiroemons/sqlite-silt,Offline immutable .silt index builder
