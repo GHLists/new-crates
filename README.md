@@ -8,50 +8,78 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 20:18 UTC
+## Latest list — 2026-12-21 21:20 UTC
 
-New crates published between 2026-12-21 19:18 UTC and 2026-12-21 20:18 UTC.
+New crates published between 2026-12-21 20:18 UTC and 2026-12-21 21:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-21T20-18-57-804677Z.csv)
+[Full CSV](data/new-crates-2026-12-21T21-20-54-824331Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 19:19:19 | [memento_hash](https://crates.io/crates/memento_hash) | 0.1.0 | 0 | Minimal-disruption MementoHash consistent hashing and node ring with icode bina… |
-| 2026-12-21 19:19:32 | [loinc-random](https://crates.io/crates/loinc-random) | 0.3.2 | 0 | Seeded, deterministic, fictional LOINC®-shaped data: codes, Loinc.csv tables, a… |
-| 2026-12-21 19:20:07 | [loinc-cli](https://crates.io/crates/loinc-cli) | 0.3.2 | 0 | The loinc command line: validate codes, compute check digits, search and filter… |
-| 2026-12-21 19:25:23 | [openvr-driver-sys](https://crates.io/crates/openvr-driver-sys) | 0.1.0 | 0 | Raw Rust bindings to Valve's OpenVR driver SDK |
-| 2026-12-21 19:26:10 | [dvim](https://crates.io/crates/dvim) | 0.1.0 | 0 | A terminal text editor blending Vim and Emacs workflows |
-| 2026-12-21 19:28:37 | [hlc_clock](https://crates.io/crates/hlc_clock) | 0.1.0 | 0 | Monotonic hybrid logical clock (HLC) with physical drift bounding |
-| 2026-12-21 19:28:46 | [tucodb](https://crates.io/crates/tucodb) | 0.1.0 | 0 | Embedded property graph database engine with MQL, full-text/BM25, and vector/te… |
-| 2026-12-21 19:29:45 | [lz4_frame](https://crates.io/crates/lz4_frame) | 0.1.0 | 0 | Adaptive LZ4 compression frame codec with CRC32 integrity |
-| 2026-12-21 19:30:21 | [cel2sql](https://crates.io/crates/cel2sql) | 0.1.0 | 0 | Convert CEL (Common Expression Language) expressions to SQL WHERE clauses for P… |
-| 2026-12-21 19:30:23 | [cron_tick](https://crates.io/crates/cron_tick) | 0.1.0 | 0 | Lightweight Gregorian 5-field and 6-field cron expression parser and next-fire… |
-| 2026-12-21 19:31:13 | [ceexp-bigint](https://crates.io/crates/ceexp-bigint) | 0.1.0 | 0 | Arbitrary-precision integers on an engine of their own, with assembly limb kern… |
-| 2026-12-21 19:32:12 | [dra-svg](https://crates.io/crates/dra-svg) | 1.0.0 | 0 | Renders SVG files to pixels or PNG: shapes, text with real fonts, filters, mask… |
-| 2026-12-21 19:34:05 | [ucum-random](https://crates.io/crates/ucum-random) | 0.2.0 | 0 | Random, valid fake data for UCUM (Unified Code for Units of Measure): unit atom… |
-| 2026-12-21 19:34:07 | [ucum-cli](https://crates.io/crates/ucum-cli) | 0.2.0 | 0 | The ucum command-line tool for UCUM (Unified Code for Units of Measure): valida… |
-| 2026-12-21 19:35:51 | [s3fifo](https://crates.io/crates/s3fifo) | 0.1.0 | 0 | Byte-bounded S3-FIFO memory cache resistant to scan pollution |
-| 2026-12-21 19:36:59 | [quepaxa_io](https://crates.io/crates/quepaxa_io) | 0.1.0 | 0 | Sans-IO QuePaxa witness-group single-round consensus engine |
-| 2026-12-21 19:39:26 | [stack1245-envault](https://crates.io/crates/stack1245-envault) | 1.0.0 | 0 | A CLI for locally encrypted .env secrets backed by the OS keychain. |
-| 2026-12-21 19:39:32 | [reforge-lintian-systemctl](https://crates.io/crates/reforge-lintian-systemctl) | 0.1.0 | 0 | Find line numbers where Debian Lintian flags direct systemctl calls in ASCII ma… |
-| 2026-12-21 19:42:22 | [pqm](https://crates.io/crates/pqm) | 0.3.1 | 0 | Post-quantum package signing with a hash-based trust root: ML-DSA-87 signatures… |
-| 2026-12-21 19:45:32 | [minicas-stats](https://crates.io/crates/minicas-stats) | 0.4.0 | 0 | Minicas-stats, statistics for each node of a minicas expression over a batch of… |
-| 2026-12-21 19:49:03 | [runtimeconditions-mcp](https://crates.io/crates/runtimeconditions-mcp) | 0.1.0 | 0 | Use this extension to declare that a workload discovers and calls tools from an… |
-| 2026-12-21 19:49:49 | [reforge-lintian-trailing-whitespace](https://crates.io/crates/reforge-lintian-trailing-whitespace) | 0.1.0 | 0 | Report trailing whitespace, extra blank lines and missing final newlines in Deb… |
-| 2026-12-21 19:54:59 | [lesbyte](https://crates.io/crates/lesbyte) | 26.12.9 | 0 | a gay terminal text renderer inspired by figlet |
-| 2026-12-21 19:59:54 | [reforge-lintian-manual-pages](https://crates.io/crates/reforge-lintian-manual-pages) | 0.1.0 | 0 | Find Debian maintainer manual pages to consider forwarding upstream using Linti… |
-| 2026-12-21 20:00:10 | [snomed-random](https://crates.io/crates/snomed-random) | 0.63.0 | 0 | SNOMED® random synthetic release generation: seeded, deterministic, fictional R… |
-| 2026-12-21 20:00:52 | [prusalink](https://crates.io/crates/prusalink) | 0.1.0 | 0 | Async Rust client for Prusa 3D printers via the PrusaLink local HTTP API |
-| 2026-12-21 20:03:07 | [toapi-core](https://crates.io/crates/toapi-core) | 0.1.0 | 0 | Wire constants, route naming and the cache interface shared by the Toapi crates |
-| 2026-12-21 20:03:28 | [toapi-cache](https://crates.io/crates/toapi-cache) | 0.1.0 | 0 | Server-side response caches for Toapi |
-| 2026-12-21 20:09:12 | [reforge-lintian-adduser](https://crates.io/crates/reforge-lintian-adduser) | 0.1.0 | 0 | Find Debian maintainer script lines where Lintian warns about adduser home path… |
-| 2026-12-21 20:09:18 | [framex](https://crates.io/crates/framex) | 0.1.0 | 0 | Linear static analysis of planar and spatial frames and trusses |
-| 2026-12-21 20:09:51 | [circuitx](https://crates.io/crates/circuitx) | 0.1.0 | 0 | Linear DC and AC circuit analysis |
-| 2026-12-21 20:09:54 | [linkagex](https://crates.io/crates/linkagex) | 0.1.0 | 0 | Planar and spatial mechanism position analysis |
-| 2026-12-21 20:09:59 | [fluidx](https://crates.io/crates/fluidx) | 0.1.0 | 0 | Steady incompressible flow in nonlinear pipe networks |
-| 2026-12-21 20:14:02 | [engx](https://crates.io/crates/engx) | 0.1.0 | 0 | Companion Rust libraries for engineering analysis |
-| 2026-12-21 20:15:19 | [prenatal-tools-table](https://crates.io/crates/prenatal-tools-table) | 0.2.0 | 0 | Read clinical table exports into source documents with an import report |
-| 2026-12-21 20:15:34 | [kyora](https://crates.io/crates/kyora) | 0.4.1 | 0 | Async Rust client for the kyora API |
+| 2026-12-21 20:20:42 | [reforge-lintian-include-binaries](https://crates.io/crates/reforge-lintian-include-binaries) | 0.1.0 | 0 | Find stale paths and their line numbers in Debian source include-binaries lists… |
+| 2026-12-21 20:20:57 | [ios-text-input](https://crates.io/crates/ios-text-input) | 0.1.0 | 0 | Soft-keyboard text input for self-rendered iOS apps: the editor side of UIKit's… |
+| 2026-12-21 20:21:46 | [rtci-terminal](https://crates.io/crates/rtci-terminal) | 1.3.0 | 0 | Pure-Rust sans-I/O multi-terminal fabric for rtci: declarative skinnable Semant… |
+| 2026-12-21 20:23:09 | [hbci4rust](https://crates.io/crates/hbci4rust) | 0.1.1 | 0 | Async FinTS 3.0 (HBCI) client library with PIN/TAN support |
+| 2026-12-21 20:23:44 | [toapi-codegen](https://crates.io/crates/toapi-codegen) | 0.1.0 | 0 | Generates typed Toapi client requests from an OpenAPI document |
+| 2026-12-21 20:24:00 | [toapi-macros](https://crates.io/crates/toapi-macros) | 0.1.0 | 0 | The generate! macro, which generates a typed Toapi client from an OpenAPI docum… |
+| 2026-12-21 20:24:16 | [toapi-server](https://crates.io/crates/toapi-server) | 0.1.0 | 0 | Define a typed REST API on axum with tag-based invalidation, an invalidation st… |
+| 2026-12-21 20:24:37 | [toapi-client](https://crates.io/crates/toapi-client) | 0.1.0 | 0 | Typed Toapi client with a tag-based cache, live queries and the invalidation st… |
+| 2026-12-21 20:25:23 | [mailvault](https://crates.io/crates/mailvault) | 0.6.0 | 0 | Pure-Rust Outlook PST/OST, EML, MBOX, and Maildir archive engine & CLI powered… |
+| 2026-12-21 20:25:55 | [oxipar-core](https://crates.io/crates/oxipar-core) | 0.1.0 | 0 | PAR2 (Parity Volume Set 2.0) library: parse, create, verify and repair recovery… |
+| 2026-12-21 20:26:09 | [oxipar](https://crates.io/crates/oxipar) | 0.1.0 | 0 | Fast PAR2 (Parchive) tool: create, verify and repair recovery sets, compatible… |
+| 2026-12-21 20:26:37 | [flyrail](https://crates.io/crates/flyrail) | 0.1.0 | 0 | Reversible skills, instructions, MCP registrations, and hooks for AI agents |
+| 2026-12-21 20:28:30 | [anyterm-core](https://crates.io/crates/anyterm-core) | 0.1.0 | 0 | Pure domain types, filter parser and move planner for anyterm. No I/O. |
+| 2026-12-21 20:28:54 | [anyterm-backend](https://crates.io/crates/anyterm-backend) | 0.1.0 | 0 | Anytype API client for anyterm, with API key redaction. |
+| 2026-12-21 20:28:59 | [anyterm-move](https://crates.io/crates/anyterm-move) | 0.1.0 | 0 | Move and copy executor for anyterm, with dependency planning and verification. |
+| 2026-12-21 20:29:06 | [anyterm-cli](https://crates.io/crates/anyterm-cli) | 0.1.0 | 0 | Command-line interface of anyterm: list, filter and move objects in Anytype. |
+| 2026-12-21 20:29:22 | [anyterm-tui](https://crates.io/crates/anyterm-tui) | 0.1.0 | 0 | Terminal user interface of anyterm for browsing and bulk-editing Anytype object… |
+| 2026-12-21 20:31:02 | [hierconf-macros](https://crates.io/crates/hierconf-macros) | 0.6.1 | 0 | The #[hierconf::config] and #[hierconf::leaf] attribute macros |
+| 2026-12-21 20:31:02 | [mdoc-ast](https://crates.io/crates/mdoc-ast) | 0.1.0 | 0 | mdoc (BSD man page) documents as a syntax tree, written out as mdoc |
+| 2026-12-21 20:31:07 | [hierconf-gen](https://crates.io/crates/hierconf-gen) | 0.6.1 | 0 | Man page, sample config, Markdown and JSON Schema from a hierconf config struct |
+| 2026-12-21 20:31:58 | [tpt-wasm-types](https://crates.io/crates/tpt-wasm-types) | 0.1.0 | 0 | WebAssembly semantic value and type definitions for tpt-wasm |
+| 2026-12-21 20:32:03 | [tpt-wasm-capability](https://crates.io/crates/tpt-wasm-capability) | 0.1.0 | 0 | WebAssembly capability types and trait for tpt-wasm |
+| 2026-12-21 20:32:05 | [reforge-lintian-not-installed](https://crates.io/crates/reforge-lintian-not-installed) | 0.1.0 | 0 | Find architecture-specific usr/lib entries in Debian not-installed files using… |
+| 2026-12-21 20:32:07 | [tpt-wasm-format](https://crates.io/crates/tpt-wasm-format) | 0.1.0 | 0 | WebAssembly module structure representation for tpt-wasm |
+| 2026-12-21 20:32:10 | [tpt-wasm-resource](https://crates.io/crates/tpt-wasm-resource) | 0.1.0 | 0 | WebAssembly host resource table and opaque handles for tpt-wasm |
+| 2026-12-21 20:32:13 | [tpt-wasm-semantics](https://crates.io/crates/tpt-wasm-semantics) | 0.1.0 | 0 | Formal abstract machine for tpt-wasm (Lean 4 correspondence layer) |
+| 2026-12-21 20:35:45 | [scenery](https://crates.io/crates/scenery) | 0.0.1 | 0 | The shared view of the Scenograph scene engine: camera, fitting, culling, picki… |
+| 2026-12-21 20:35:47 | [sceneshifter](https://crates.io/crates/sceneshifter) | 0.0.1 | 0 | The optional motion adapter of the Scenograph scene engine: binds placed scene… |
+| 2026-12-21 20:39:33 | [patient-administration-system-hl7v2](https://crates.io/crates/patient-administration-system-hl7v2) | 0.53.0 | 0 | HL7 v2 codec for the Patient Administration System: messages, batches, acknowle… |
+| 2026-12-21 20:41:29 | [reforge-lintian-autoscripts](https://crates.io/crates/reforge-lintian-autoscripts) | 0.1.0 | 0 | Identify debhelper tools that inserted snippets into Debian maintainer scripts… |
+| 2026-12-21 20:42:52 | [tpt-wasm-decode](https://crates.io/crates/tpt-wasm-decode) | 0.1.0 | 0 | WebAssembly binary format decoder for tpt-wasm |
+| 2026-12-21 20:44:48 | [git2d](https://crates.io/crates/git2d) | 0.1.0 | 0 | Terminal Git client for reviewing diffs, staging individual lines, and explorin… |
+| 2026-12-21 20:48:35 | [libsixseven-animation](https://crates.io/crates/libsixseven-animation) | 0.1.0 | 0 | Easing, springs, keyframes, timelines and animation scheduling for libsixseven |
+| 2026-12-21 20:49:16 | [libsixseven-core](https://crates.io/crates/libsixseven-core) | 0.1.0 | 0 | Core configuration, errors, lifecycle, responsive helpers and virtualization ca… |
+| 2026-12-21 20:49:41 | [libsixseven-design](https://crates.io/crates/libsixseven-design) | 0.1.0 | 0 | Validated design tokens, semantic colors and themes for libsixseven |
+| 2026-12-21 20:50:13 | [libsixseven-forms](https://crates.io/crates/libsixseven-forms) | 0.1.0 | 0 | Headless form state, validation, dependencies and typed submission for libsixse… |
+| 2026-12-21 20:50:30 | [vetis-wsgi](https://crates.io/crates/vetis-wsgi) | 0.1.0-dev.1 | 0 | Very Tiny Server WSGI support |
+| 2026-12-21 20:50:31 | [vetis-asgi](https://crates.io/crates/vetis-asgi) | 0.1.0-dev.1 | 0 | Very Tiny Server ASGI support |
+| 2026-12-21 20:50:39 | [libsixseven-i18n](https://crates.io/crates/libsixseven-i18n) | 0.1.0 | 0 | Fluent FTL localization, locale fallback and RTL integration for libsixseven |
+| 2026-12-21 20:51:35 | [tpt-wasm-validate](https://crates.io/crates/tpt-wasm-validate) | 0.1.0 | 0 | WebAssembly validation pass for tpt-wasm |
+| 2026-12-21 20:52:22 | [reforge-lintian-patch-series](https://crates.io/crates/reforge-lintian-patch-series) | 0.1.0 | 0 | Check Debian quilt series files for missing patches, nonstandard options and mi… |
+| 2026-12-21 20:52:57 | [acton-ai-core](https://crates.io/crates/acton-ai-core) | 0.1.0 | 0 | Allocation-free, resumable Acton AI turn decisions for devices and hosts |
+| 2026-12-21 20:53:24 | [hark-tasks-files](https://crates.io/crates/hark-tasks-files) | 0.0.0 | 0 | All that hark writes to a disk, never through a symlink of the repository's |
+| 2026-12-21 20:53:25 | [hark-tasks-core](https://crates.io/crates/hark-tasks-core) | 0.0.0 | 0 | Plans kept as Markdown files: reading them, asking about them and changing them |
+| 2026-12-21 20:53:27 | [hark-tasks-cli](https://crates.io/crates/hark-tasks-cli) | 0.0.0 | 0 | hark's commands: what each does, and how it prints |
+| 2026-12-21 20:53:30 | [hark-tasks-tui](https://crates.io/crates/hark-tasks-tui) | 0.0.0 | 0 | hark's terminal UI |
+| 2026-12-21 20:53:32 | [hark-tasks](https://crates.io/crates/hark-tasks) | 0.0.0 | 0 | A project's plan in its repository, as Markdown files that people and agents re… |
+| 2026-12-21 20:55:58 | [joplin-sync](https://crates.io/crates/joplin-sync) | 0.1.2 | 0 | CLI tool to synchronize notes, notebooks, and attachments from a Joplin Server… |
+| 2026-12-21 20:56:01 | [hio_ctrl](https://crates.io/crates/hio_ctrl) | 0.1.0 | 0 | Single-core async control primitives for hio: jittered exponential backoff, sli… |
+| 2026-12-21 20:56:05 | [hio_cache](https://crates.io/crates/hio_cache) | 0.1.0 | 0 | Per-core append-only NVMe region cache and Foyer-aligned S3-FIFO hybrid cache f… |
+| 2026-12-21 20:56:24 | [hio_conn](https://crates.io/crates/hio_conn) | 0.1.0 | 0 | Protocol-agnostic framed stream, three-tier idle connection dehydration pool, l… |
+| 2026-12-21 20:57:14 | [provenance-log](https://crates.io/crates/provenance-log) | 7.0.0 | 0 | Programmable cryptographic provenance logs |
+| 2026-12-21 21:01:37 | [tpt-wasm-micro](https://crates.io/crates/tpt-wasm-micro) | 0.1.0 | 0 | Micro Interpreter (Golden Machine) for tpt-wasm — the canonical semantic refere… |
+| 2026-12-21 21:01:59 | [reforge-lintian-build-profiles](https://crates.io/crates/reforge-lintian-build-profiles) | 0.1.0 | 0 | Check Debian Build-Profiles fields for malformed restriction formulas and unkno… |
+| 2026-12-21 21:04:24 | [anyterm](https://crates.io/crates/anyterm) | 0.1.0 | 0 | Terminal UI and command-line tool for Anytype: browse, filter, select, and move… |
+| 2026-12-21 21:04:33 | [spinip](https://crates.io/crates/spinip) | 0.2.0 | 0 | Rust client for spinip — rank CDN edge IPs by real throughput and pin the faste… |
+| 2026-12-21 21:05:09 | [owo-core](https://crates.io/crates/owo-core) | 0.1.0-nightly.20261… | 0 | owo: one world, one identity. The library for living agent identities, with its… |
+| 2026-12-21 21:05:11 | [owo-cli](https://crates.io/crates/owo-cli) | 0.1.0-nightly.20261… | 0 | owo: one world, one identity. CLI for living agent identities. |
+| 2026-12-21 21:08:01 | [scratee-tui](https://crates.io/crates/scratee-tui) | 0.2.0 | 0 | Interactive terminal explorer for scratee: ranked terms beside their highlighte… |
+| 2026-12-21 21:11:37 | [tpt-wasm-ir](https://crates.io/crates/tpt-wasm-ir) | 0.1.0 | 0 | TPT intermediate representation for WebAssembly compilation |
+| 2026-12-21 21:12:48 | [reforge-lintian-control-spacing](https://crates.io/crates/reforge-lintian-control-spacing) | 0.1.0 | 0 | Find unusual spacing after field names in Debian control files and report line… |
+| 2026-12-21 21:14:08 | [hopla-cli](https://crates.io/crates/hopla-cli) | 0.1.3 | 0 | Measured, reversible Rust build optimizations: audit, compare, apply, rollback |
+| 2026-12-21 21:20:18 | [zictl](https://crates.io/crates/zictl) | 0.1.0 | 0 | Manage ZITADEL organizations, users, projects, roles and OIDC apps from the ter… |
+| 2026-12-21 21:20:45 | [traderspost](https://crates.io/crates/traderspost) | 0.3.0 | 0 | The TradersPost API client for Rust. |
 
 ## Data source
 
