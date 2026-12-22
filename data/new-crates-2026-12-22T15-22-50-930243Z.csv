@@ -1,0 +1,31 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T14:21:08.766445Z,spyc-jar,3.0.0-rc.0,0,0,https://github.com/Tripstack-Corp/spyc,Internal to spyc: the process that holds one spyc pane's program and its PTY. No stability promise; not for use outside spyc.
+2026-12-22T14:21:37.960435Z,omerta-runtime,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:21:39.723911Z,pyo3-io,0.1.0,0,0,https://github.com/jonasdedden/pyo3-io,"Accept Python file objects in Rust, typed by what they hold (bytes or text) and what you can do with them"
+2026-12-22T14:29:58.120309Z,bald-reloc-scan-amdgpu,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T14:31:58.445518Z,omerta-telemetry,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:33:33.171342Z,transom,0.0.0,0,0,,A Wayland compositor and window manager. This version reserves the name while the project is being built.
+2026-12-22T14:33:44.916271Z,statime-wire-ptp,0.2.1,0,0,https://github.com/trifectatechfoundation/statime,"Wire format of ptp messages, for use in ptp and ptp-based protocol implementations."
+2026-12-22T14:39:18.413494Z,ferriseye,0.2.1,0,0,https://github.com/V037/FerrisEye,Fast template matching in Rust: find an image inside another image (or on screen) in milliseconds. Optional Windows screen capture and OCR.
+2026-12-22T14:39:59.219451Z,bald-gc-closure,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T14:41:21.676304Z,gnome-shell-rs,0.0.0,0,0,,"A port of gnome-shell to Rust: what the shell does, as arithmetic, graded against the real one"
+2026-12-22T14:42:20.591406Z,omerta-config,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:42:25.255309Z,voltaic-dap,3.0.0,0,0,https://github.com/Industrial/voltaic,A Debug Adapter Protocol proxy that puts breakpoints and stack frames in Voltaic source.
+2026-12-22T14:42:36.511775Z,voltaic-ts,3.0.0,0,0,https://github.com/Industrial/voltaic,Emits TypeScript types and guards for the data declarations of a Voltaic source file.
+2026-12-22T14:42:41.99505Z,voltaic-lift,3.0.0,0,0,https://github.com/Industrial/voltaic,"Lifts Rust source into Voltaic, keeping what it cannot express in `rust` blocks."
+2026-12-22T14:42:43.695388Z,voltaic-lsp,3.0.0,0,0,https://github.com/Industrial/voltaic,"The Voltaic language server, editor-agnostic by construction."
+2026-12-22T14:48:40.655813Z,k5-p-crypto,0.0.1,0,0,https://github.com/AlakazamLabs/k5net,The cipher-provider interface for K5P and its providers.
+2026-12-22T14:48:45.786658Z,k5-p,0.0.1,0,0,https://github.com/AlakazamLabs/k5net,"The K5P protocol as a state machine with no I/O of its own: handshake, cookies, transport, key update and pair key."
+2026-12-22T14:48:50.444196Z,k5-net-path,0.0.1,0,0,https://github.com/AlakazamLabs/k5net,"Path management for k5net: candidates, probing, validation, failover and MTU discovery."
+2026-12-22T14:48:53.247166Z,k5-net-relay,0.0.1,0,0,https://github.com/AlakazamLabs/k5net,"The k5net relay: the envelope, the relay frames, relayed-source names, a hub's path table and forwarding rule with its limits, and a member's path sets."
+2026-12-22T14:49:54.98422Z,jray,0.1.0,0,0,https://github.com/pisand/jray,Read-only Jira Cloud CLI with compact output for people and AI agents
+2026-12-22T14:50:01.010171Z,bald-gnu-link-warnings,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T14:52:41.10415Z,omerta-geo,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:59:58.38129Z,bald-pe-arm64ec-import-layout,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T15:03:01.050055Z,omerta-cache,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T15:08:19.583678Z,sparql-ast,0.0.1,0,0,https://github.com/legra-ai/sparql-ast,"Typed abstract syntax tree for SPARQL 1.2 statements: names, IRIs, prologue and statement kinds"
+2026-12-22T15:12:35.686085Z,sparql-codec,0.0.1,0,0,https://github.com/legra-ai/sparql-codec,"SPARQL 1.2 text to typed syntax: reads the prologue and kind of a statement, with positioned errors"
+2026-12-22T15:13:07.659865Z,graph-statement-algebra,0.0.1,0,0,https://github.com/legra-ai/graph-statement-algebra,"Logical algebra for graph statements: an operator tree with join, left join, union, filter, project, distinct and slice"
+2026-12-22T15:13:21.031098Z,omerta-mesh,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T15:18:36.413083Z,kaayezi-phone,0.1.0,0,0,https://github.com/kaayezi/kaayezi-libs,"Validate, normalize and classify phone numbers offline (operator, Mobile Money rail), from the Kaayezi open referential."
+2026-12-22T15:22:48.901182Z,hua_proof,0.5.0-rc.0,0,0,https://github.com/hua-proof/hua-proof,"Native Rust port of the trust core of the HUA Proof library (profile 1 Ed25519, profile 2 ML-DSA-65, profile 3 both together, replay, distributed trust)."
