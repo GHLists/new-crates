@@ -1,0 +1,31 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T03:19:55.883279Z,cyri-ipc,26.4.0,0,0,https://github.com/ekahPruthvi/cyri,Types and helpers for interfacing with the cyri Wayland compositor.
+2026-12-22T03:25:03.072602Z,lunite-vm,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The virtual machine of Lunite: its heap, loop collector, values, tables, interpreter, metamethods, and coroutines."
+2026-12-22T03:26:49.982981Z,threers-cull,0.1.4,0,0,https://github.com/eugenehp/threers,"Visibility for threers: a scene BVH, frustum and software occlusion culling, level-of-detail selection and automatic instancing batches"
+2026-12-22T03:26:50.651232Z,threers-meshlet,0.1.4,0,0,https://github.com/eugenehp/threers,"Meshlets and a cluster LOD hierarchy for threers: virtual geometry built on the CPU, and the cut of it a view needs"
+2026-12-22T03:26:51.285197Z,threers-nav,0.1.4,0,0,https://github.com/eugenehp/threers,"Navigation meshes for threers: built from level geometry, with path queries, string pulling and crowd steering"
+2026-12-22T03:28:58.339641Z,reforge-lintian-override-paths,0.1.0,0,0,,Detect misplaced Debian Lintian override files and report the expected package from installed paths.
+2026-12-22T03:31:11.960241Z,cortexkit-trust,0.1.0,0,0,https://github.com/cortexkit/commons,Verification and rollback protection for CortexKit signing key lists
+2026-12-22T03:33:51.690953Z,typst-more,0.1.1,0,0,https://github.com/lihongjie0209/typst-more,Convert Word DOCX files to Typst projects and export editable DOCX from compiled Typst documents.
+2026-12-22T03:35:24.947465Z,lunite-stdlib,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The standard libraries of Lunite: Lua 5.5's, with positions that start at 0."
+2026-12-22T03:37:43.542364Z,japan-concert-venues,0.1.0,0,0,https://github.com/sparrowwwwwww/japan-concert-venues-go,"Open reference metadata for Japan's 5 major stadium domes, music arenas, gate-to-tier matrices, and konbini (7-Eleven, Lawson Loppi, FamilyMart) concert ticket pickup workflows."
+2026-12-22T03:37:57.424492Z,reforge-lintian-foreign-files,0.1.0,0,0,,"Detect Windows project files, thumbnail databases and macOS metadata in Debian packages using four Lintian rules."
+2026-12-22T03:45:43.432784Z,lunite,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The embedding API of Lunite, a VM with a JIT compiler for a scripting language derived from Lua 5.5, with no third-party code."
+2026-12-22T03:46:52.199888Z,libid-limits,0.10.0,0,0,https://github.com/libid-org/libID-rs,"Per-client limits for libID services: fixed-window limits parsed from `<count>/<window>` settings, and the client a proxied request came from (rightmost X-Forwarded-For, IPv6 keyed at its /48)."
+2026-12-22T03:48:13.106684Z,atlasuri,0.0.1,0,0,https://github.com/atlasuri/atlasuri,"ai first integration, chaos, and load testing platform (reserved)"
+2026-12-22T03:49:38.436441Z,reforge-lintian-uploaders,0.1.0,0,0,,Check Debian Uploaders fields for double commas and repeated Maintainer values using Lintian rules.
+2026-12-22T03:56:00.413088Z,lunite-cli,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The lunite command, for Lunite, a scripting language derived from Lua 5.5."
+2026-12-22T03:56:23.647182Z,apature-sysgraf,0.0.1,0,0,https://github.com,Apature SysGraf — Deterministic code memory controller and MCP server.
+2026-12-22T03:57:43.114573Z,iva,0.1.0,0,0,https://github.com/nmzein/iva,"A multimedia library for image, video, and audio processing."
+2026-12-22T03:58:39.615431Z,reforge-lintian-autotools,0.1.0,0,0,,Find cross-build pkg-config macro mistakes and generated configure files in Debian source trees using Lintian rules.
+2026-12-22T04:07:23.459291Z,orbel,0.1.0-alpha.1,0,0,https://github.com/orbelhq/rust-framework,A micro-framework for JSON APIs
+2026-12-22T04:07:24.776522Z,orbel-check,0.1.0-alpha.1,0,0,https://github.com/orbelhq/rust-framework,The strict rules and the verification tasks of the Orbel repositories
+2026-12-22T04:07:27.486368Z,orbel-console,0.1.0-alpha.1,0,0,https://github.com/orbelhq/rust-framework,"The orbel command of an API: its routes, its database and its cache"
+2026-12-22T04:09:07.978274Z,reforge-lintian-source-field,0.1.0,0,0,,Check Debian Source fields against descriptor filenames and binary package version syntax using Lintian rules.
+2026-12-22T04:16:49.547195Z,zmd-core,0.1.0,0,0,https://github.com/mao2009/zmd-rs,"ZMD (ZIP Multi Disc) reference library: manifest, reader, writer, validation"
+2026-12-22T04:17:10.560225Z,zmd-cli,0.1.0,0,0,https://github.com/mao2009/zmd-rs,zmdtool: command line interface for ZMD archives
+2026-12-22T04:17:24.928439Z,zmd-ffi,0.1.0,0,0,https://github.com/mao2009/zmd-rs,C ABI for the ZMD reference implementation (experimental)
+2026-12-22T04:19:36.567328Z,reforge-lintian-maintainer,0.1.0,0,0,,"Check Debian team Maintainer fields, trailing commas and changes-file consistency using Lintian rules."
+2026-12-22T04:19:40.290543Z,f-office-doc,0.13.0,0,0,https://github.com/f-hq/f-office,Pure-Rust legacy Word 97-2003 (.doc) reader and converter to OOXML (.docx).
+2026-12-22T04:19:52.306434Z,ctrlstep-graph,0.0.1,0,0,https://github.com/anvai-labs/ctrlstep,Validate dependency graphs and track completion barriers in memory
+2026-12-22T04:20:11.125036Z,faststrings,0.1.0,0,0,https://github.com/whb07/faststrings,Ultra-fast no_std straight-assembly memory and C-string primitives tuned for production fleet size distributions
