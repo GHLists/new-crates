@@ -8,44 +8,81 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 15:22 UTC
+## Latest list — 2026-12-22 16:23 UTC
 
-New crates published between 2026-12-22 14:20 UTC and 2026-12-22 15:22 UTC.
+New crates published between 2026-12-22 15:22 UTC and 2026-12-22 16:23 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T15-22-50-930243Z.csv)
+[Full CSV](data/new-crates-2026-12-22T16-23-35-829695Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 14:21:08 | [spyc-jar](https://crates.io/crates/spyc-jar) | 3.0.0-rc.0 | 0 | Internal to spyc: the process that holds one spyc pane's program and its PTY. N… |
-| 2026-12-22 14:21:37 | [omerta-runtime](https://crates.io/crates/omerta-runtime) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
-| 2026-12-22 14:21:39 | [pyo3-io](https://crates.io/crates/pyo3-io) | 0.1.0 | 0 | Accept Python file objects in Rust, typed by what they hold (bytes or text) and… |
-| 2026-12-22 14:29:58 | [bald-reloc-scan-amdgpu](https://crates.io/crates/bald-reloc-scan-amdgpu) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-22 14:31:58 | [omerta-telemetry](https://crates.io/crates/omerta-telemetry) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
-| 2026-12-22 14:33:33 | [transom](https://crates.io/crates/transom) | 0.0.0 | 0 | A Wayland compositor and window manager. This version reserves the name while t… |
-| 2026-12-22 14:33:44 | [statime-wire-ptp](https://crates.io/crates/statime-wire-ptp) | 0.2.1 | 0 | Wire format of ptp messages, for use in ptp and ptp-based protocol implementati… |
-| 2026-12-22 14:39:18 | [ferriseye](https://crates.io/crates/ferriseye) | 0.2.1 | 0 | Fast template matching in Rust: find an image inside another image (or on scree… |
-| 2026-12-22 14:39:59 | [bald-gc-closure](https://crates.io/crates/bald-gc-closure) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-22 14:41:21 | [gnome-shell-rs](https://crates.io/crates/gnome-shell-rs) | 0.0.0 | 0 | A port of gnome-shell to Rust: what the shell does, as arithmetic, graded again… |
-| 2026-12-22 14:42:20 | [omerta-config](https://crates.io/crates/omerta-config) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
-| 2026-12-22 14:42:25 | [voltaic-dap](https://crates.io/crates/voltaic-dap) | 3.0.0 | 0 | A Debug Adapter Protocol proxy that puts breakpoints and stack frames in Voltai… |
-| 2026-12-22 14:42:36 | [voltaic-ts](https://crates.io/crates/voltaic-ts) | 3.0.0 | 0 | Emits TypeScript types and guards for the data declarations of a Voltaic source… |
-| 2026-12-22 14:42:41 | [voltaic-lift](https://crates.io/crates/voltaic-lift) | 3.0.0 | 0 | Lifts Rust source into Voltaic, keeping what it cannot express in `rust` blocks. |
-| 2026-12-22 14:42:43 | [voltaic-lsp](https://crates.io/crates/voltaic-lsp) | 3.0.0 | 0 | The Voltaic language server, editor-agnostic by construction. |
-| 2026-12-22 14:48:40 | [k5-p-crypto](https://crates.io/crates/k5-p-crypto) | 0.0.1 | 0 | The cipher-provider interface for K5P and its providers. |
-| 2026-12-22 14:48:45 | [k5-p](https://crates.io/crates/k5-p) | 0.0.1 | 0 | The K5P protocol as a state machine with no I/O of its own: handshake, cookies,… |
-| 2026-12-22 14:48:50 | [k5-net-path](https://crates.io/crates/k5-net-path) | 0.0.1 | 0 | Path management for k5net: candidates, probing, validation, failover and MTU di… |
-| 2026-12-22 14:48:53 | [k5-net-relay](https://crates.io/crates/k5-net-relay) | 0.0.1 | 0 | The k5net relay: the envelope, the relay frames, relayed-source names, a hub's… |
-| 2026-12-22 14:49:54 | [jray](https://crates.io/crates/jray) | 0.1.0 | 0 | Read-only Jira Cloud CLI with compact output for people and AI agents |
-| 2026-12-22 14:50:01 | [bald-gnu-link-warnings](https://crates.io/crates/bald-gnu-link-warnings) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-22 14:52:41 | [omerta-geo](https://crates.io/crates/omerta-geo) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
-| 2026-12-22 14:59:58 | [bald-pe-arm64ec-import-layout](https://crates.io/crates/bald-pe-arm64ec-import-layout) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-22 15:03:01 | [omerta-cache](https://crates.io/crates/omerta-cache) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
-| 2026-12-22 15:08:19 | [sparql-ast](https://crates.io/crates/sparql-ast) | 0.0.1 | 0 | Typed abstract syntax tree for SPARQL 1.2 statements: names, IRIs, prologue and… |
-| 2026-12-22 15:12:35 | [sparql-codec](https://crates.io/crates/sparql-codec) | 0.0.1 | 0 | SPARQL 1.2 text to typed syntax: reads the prologue and kind of a statement, wi… |
-| 2026-12-22 15:13:07 | [graph-statement-algebra](https://crates.io/crates/graph-statement-algebra) | 0.0.1 | 0 | Logical algebra for graph statements: an operator tree with join, left join, un… |
-| 2026-12-22 15:13:21 | [omerta-mesh](https://crates.io/crates/omerta-mesh) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
-| 2026-12-22 15:18:36 | [kaayezi-phone](https://crates.io/crates/kaayezi-phone) | 0.1.0 | 0 | Validate, normalize and classify phone numbers offline (operator, Mobile Money… |
-| 2026-12-22 15:22:48 | [hua_proof](https://crates.io/crates/hua_proof) | 0.5.0-rc.0 | 0 | Native Rust port of the trust core of the HUA Proof library (profile 1 Ed25519,… |
+| 2026-12-22 15:23:24 | [bfdev](https://crates.io/crates/bfdev) | 0.1.0 | 0 | A development environment for writing Brainf*ck directly: run, test, debug and… |
+| 2026-12-22 15:23:43 | [omerta-e2ee](https://crates.io/crates/omerta-e2ee) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
+| 2026-12-22 15:24:26 | [gadk-goyaml](https://crates.io/crates/gadk-goyaml) | 0.6.1 | 0 | YAML library that reads and writes YAML exactly as gopkg.in/yaml.v3 does |
+| 2026-12-22 15:33:54 | [gadk-configurable](https://crates.io/crates/gadk-configurable) | 0.6.1 | 0 | Load gadk agents and workflows from YAML files |
+| 2026-12-22 15:34:03 | [omerta-protection](https://crates.io/crates/omerta-protection) | 0.0.0 | 0 | Placeholder for the omerta DNS data plane; the first release is in preparation. |
+| 2026-12-22 15:36:28 | [rustmp-runtime](https://crates.io/crates/rustmp-runtime) | 0.1.9 | 0 | Reactive composition runtime (Composer/Slot/Recomposer/CompositionLocal) for th… |
+| 2026-12-22 15:36:42 | [rustmp-foundation](https://crates.io/crates/rustmp-foundation) | 0.1.9 | 0 | Foundation algorithms (scroll/pager/snap/velocity/shape/modifier/interaction) f… |
+| 2026-12-22 15:36:55 | [rustmp-ui](https://crates.io/crates/rustmp-ui) | 0.1.9 | 0 | Compose ui-layer primitives (geometry/graphics/text/layout/modifier/semantics/p… |
+| 2026-12-22 15:37:10 | [rustmp-animation](https://crates.io/crates/rustmp-animation) | 0.1.9 | 0 | Compose-style animation core and transitions for the rustmp UI framework |
+| 2026-12-22 15:37:26 | [rustmp-material3](https://crates.io/crates/rustmp-material3) | 0.1.9 | 0 | Material 3 component library for the rustmp UI framework |
+| 2026-12-22 15:38:19 | [ua-kep](https://crates.io/crates/ua-kep) | 0.1.2 | 0 | Ukrainian electronic signatures in Rust: CMS, CAdES, ASiC-E, ECDSA and DSTU 414… |
+| 2026-12-22 15:39:38 | [rustmp-platform](https://crates.io/crates/rustmp-platform) | 0.1.9 | 0 | Cross-platform winit/wgpu/valo single-surface host for the rustmp UI framework |
+| 2026-12-22 15:40:12 | [ratatui-smithay](https://crates.io/crates/ratatui-smithay) | 0.1.0 | 0 | A Smithay backend for rendering Ratatui widgets in Wayland compositors |
+| 2026-12-22 15:40:57 | [ratspace](https://crates.io/crates/ratspace) | 0.1.0 | 0 | Your terminals and apps, together in one space |
+| 2026-12-22 15:41:21 | [cellstream](https://crates.io/crates/cellstream) | 0.1.0 | 0 | Streaming read and write of csv, xls, xlsx and ods spreadsheets with low, const… |
+| 2026-12-22 15:41:49 | [fluau_analysis_sys](https://crates.io/crates/fluau_analysis_sys) | 0.1.0 | 0 | Minimal C ABI over a private Luau.Analysis 0.709 stack for fluau_ide_lsp |
+| 2026-12-22 15:43:19 | [fluau_ide_lsp](https://crates.io/crates/fluau_ide_lsp) | 0.1.0 | 0 | In-process Luau LSP message pump for fluau_ide (embed — no child process) |
+| 2026-12-22 15:43:35 | [excelsior-protobuf-src](https://crates.io/crates/excelsior-protobuf-src) | 0.1.0-rc1 | 0 | The excelsior protocol's .proto files and its specification, for build scripts… |
+| 2026-12-22 15:43:36 | [excelsior-wire](https://crates.io/crates/excelsior-wire) | 0.1.0-rc1 | 0 | What excelsior's protocol puts on the wire, whatever the codec: the preamble, t… |
+| 2026-12-22 15:43:38 | [excelsior-prost](https://crates.io/crates/excelsior-prost) | 0.1.0-rc1 | 0 | The excelsior wire protocol's protobuf messages, generated by prost |
+| 2026-12-22 15:43:38 | [excelsior-protoview](https://crates.io/crates/excelsior-protoview) | 0.1.0-rc1 | 0 | Read views of excelsior's protobuf schema, package excelsior.v1, generated by p… |
+| 2026-12-22 15:43:39 | [excelsior-proto](https://crates.io/crates/excelsior-proto) | 0.1.0-rc1 | 0 | The client side of excelsior's protocol, without IO: what a client sends and re… |
+| 2026-12-22 15:45:07 | [harambee-sdk](https://crates.io/crates/harambee-sdk) | 0.1.0 | 0 | Official Rust SDK for the Harambee Protocol |
+| 2026-12-22 15:45:57 | [excelsior-client](https://crates.io/crates/excelsior-client) | 0.1.0-rc1 | 0 | A client for excelsior's TCP event stream |
+| 2026-12-22 15:48:15 | [openfst-sys](https://crates.io/crates/openfst-sys) | 0.1.0 | 0 | Low-level cxx FFI bindings and bundled OpenFST 1.8.5 build for openfst |
+| 2026-12-22 15:48:46 | [trimkit](https://crates.io/crates/trimkit) | 0.4.0 | 0 | Thin bindings to stable, fast geometry code: rays, collisions, BVHs, decomposit… |
+| 2026-12-22 15:49:11 | [bsd-modinfo](https://crates.io/crates/bsd-modinfo) | 0.0.1 | 0 | FreeBSD preload metadata - modinfo |
+| 2026-12-22 15:49:48 | [gpui-klinechart-charts](https://crates.io/crates/gpui-klinechart-charts) | 0.3.0 | 0 | Standalone companion financial charts for gpui-klinechart (sparkline, treemap,… |
+| 2026-12-22 15:50:12 | [openfst](https://crates.io/crates/openfst) | 0.1.0 | 0 | Safe Rust bindings to OpenFST 1.8.5: FST and FAR I/O, symbol tables, compositio… |
+| 2026-12-22 15:50:57 | [rustmp-desktop](https://crates.io/crates/rustmp-desktop) | 0.1.9 | 0 | Desktop shell (multi-window, modal dialogs, system tray, valo rendering) for th… |
+| 2026-12-22 15:51:28 | [myriam-actors](https://crates.io/crates/myriam-actors) | 0.1.0 | 0 | assorted actors and utilities for myriam |
+| 2026-12-22 15:51:29 | [pulse-assets-tree](https://crates.io/crates/pulse-assets-tree) | 2.1.0 | 0 | Asset folder navigation and tree controls |
+| 2026-12-22 15:53:16 | [cambill](https://crates.io/crates/cambill) | 0.14.0 | 0 | Rust server SDK for CamBill: payments, invoices, subscriptions, KHQR and webhoo… |
+| 2026-12-22 15:53:41 | [pulse-assets-runtime](https://crates.io/crates/pulse-assets-runtime) | 2.1.0 | 0 | Pulse asset management — server registration for asset operations |
+| 2026-12-22 15:54:49 | [pulse-assets-ui](https://crates.io/crates/pulse-assets-ui) | 2.1.0 | 0 | Pulse asset management — pulse-assets-ui |
+| 2026-12-22 15:56:16 | [ccxsplit](https://crates.io/crates/ccxsplit) | 0.1.0 | 0 | Topology-aware Linux CPU cache-domain splitter |
+| 2026-12-22 15:56:57 | [unified-deps-hack](https://crates.io/crates/unified-deps-hack) | 0.1.0 | 0 | An empty placeholder: a workspace's cargo-hakari feature-unification crate, pub… |
+| 2026-12-22 15:58:40 | [askamastar-macros](https://crates.io/crates/askamastar-macros) | 0.1.0 | 0 | The macros of askamastar, a typed router for axum, Askama and Datastar |
+| 2026-12-22 15:58:42 | [askamastar](https://crates.io/crates/askamastar) | 0.1.0 | 0 | A typed router for axum, Askama and Datastar: the address is the page's state,… |
+| 2026-12-22 16:00:06 | [laravel-rust-ai-macros](https://crates.io/crates/laravel-rust-ai-macros) | 0.5.0 | 0 | Laravel for Rust's procedural macros for AI agents, tools, and output schemas,… |
+| 2026-12-22 16:00:25 | [rustmp-extra](https://crates.io/crates/rustmp-extra) | 0.1.9 | 0 | Extra widgets (docking, navigation, video) for the rustmp UI framework |
+| 2026-12-22 16:01:14 | [voltaic-mcp](https://crates.io/crates/voltaic-mcp) | 3.0.1 | 0 | The Voltaic driver over the Model Context Protocol, stdio only. |
+| 2026-12-22 16:03:23 | [laravel-rust-ai](https://crates.io/crates/laravel-rust-ai) | 0.5.0 | 0 | Internal crate of Laravel for Rust: AI agents, text generation, tools, streamin… |
+| 2026-12-22 16:04:17 | [sequencehash](https://crates.io/crates/sequencehash) | 0.1.1 | 0 | SequenceHash and SequenceMAC: unambiguous hashing and MACing of sequences of by… |
+| 2026-12-22 16:05:11 | [storage-auy](https://crates.io/crates/storage-auy) | 0.1.0 | 0 | Armazenamento de arquivos com quarentena, promoção observada por ETag e URLs as… |
+| 2026-12-22 16:05:28 | [sheen-core](https://crates.io/crates/sheen-core) | 0.1.0 | 0 | Input layer of sheen: paths, expansion, decompression, encoding detection, Sour… |
+| 2026-12-22 16:05:29 | [sheen-torrent](https://crates.io/crates/sheen-torrent) | 0.1.0 | 0 | Bencode parser and .torrent file listing (v1, v2, hybrid) |
+| 2026-12-22 16:05:31 | [sheen-formats](https://crates.io/crates/sheen-formats) | 0.1.0 | 0 | Sources and sinks for sheen: CSV, TSV, JSON, JSONL, PostgreSQL COPY, SQLite, My… |
+| 2026-12-22 16:05:32 | [sheen-search](https://crates.io/crates/sheen-search) | 0.1.0 | 0 | Parallel search over Parquet row groups for sheen |
+| 2026-12-22 16:05:34 | [sheen-cli](https://crates.io/crates/sheen-cli) | 0.1.0 | 0 | Put a shine on raw data dumps: convert, inspect and search CSV, JSON, PostgreSQ… |
+| 2026-12-22 16:07:43 | [x2bib](https://crates.io/crates/x2bib) | 0.9.0 | 0 | Create BibLaTeX entries from crates.io, PyPI, the Julia registry, DOIs, archive… |
+| 2026-12-22 16:07:53 | [x2bib-cli](https://crates.io/crates/x2bib-cli) | 0.9.0 | 0 | A CLI tool for the x2bib crate |
+| 2026-12-22 16:09:17 | [glassy-pome](https://crates.io/crates/glassy-pome) | 0.4.0 | 0 | Liquid Glass style GPU UI framework for desktop, Linux distros and the web |
+| 2026-12-22 16:11:31 | [syncro-client-sdk](https://crates.io/crates/syncro-client-sdk) | 1.0.0 | 0 | Rust client for the Syncro QUIC transaction endpoint |
+| 2026-12-22 16:13:04 | [rpx-core](https://crates.io/crates/rpx-core) | 0.14.0-alpha.0 | 0 | Pure domain types, DTOs and disk-format logic for rpx |
+| 2026-12-22 16:13:06 | [rpx-storage](https://crates.io/crates/rpx-storage) | 0.14.0-alpha.0 | 0 | Filesystem and environment adapters for rpx state, project files and machine co… |
+| 2026-12-22 16:13:08 | [rpx-cli](https://crates.io/crates/rpx-cli) | 0.14.0-alpha.0 | 0 | rpx — local reverse proxy, daemon and development gateway |
+| 2026-12-22 16:13:51 | [facto-rs](https://crates.io/crates/facto-rs) | 0.4.0 | 0 | Factor analysis (PCA, CA, MCA, MFA) in Rust, with Python bindings. |
+| 2026-12-22 16:13:53 | [epicmail](https://crates.io/crates/epicmail) | 0.1.0 | 0 | Rust client for the EpicMail Sending API |
+| 2026-12-22 16:14:15 | [sieveplate-microvm](https://crates.io/crates/sieveplate-microvm) | 0.1.1 | 0 | MicroVM cell kind: Firecracker / cloud-hypervisor launch templates, hypervisor… |
+| 2026-12-22 16:14:16 | [sieveplate-store](https://crates.io/crates/sieveplate-store) | 0.1.1 | 0 | L3: content-addressable semantic store — CAS, hash-chained event log, embedded… |
+| 2026-12-22 16:14:17 | [sieveplate-core](https://crates.io/crates/sieveplate-core) | 0.1.1 | 0 | L5: actor cell substrate — vats, transactional turns, sleeping cells, capabilit… |
+| 2026-12-22 16:14:17 | [sieveplate-hearth](https://crates.io/crates/sieveplate-hearth) | 0.1.1 | 0 | The Hearth layer: content-addressed versioning — snapshots, branches, logical d… |
+| 2026-12-22 16:14:18 | [sieveplate-cells](https://crates.io/crates/sieveplate-cells) | 0.1.1 | 0 | Bundled reference cells: counter, greeter, echo, kv — with content-addressed te… |
+| 2026-12-22 16:16:42 | [dallay-rook](https://crates.io/crates/dallay-rook) | 0.1.2 | 0 | Rook AI provider gateway and router |
+| 2026-12-22 16:19:58 | [sieveplate-fabric](https://crates.io/crates/sieveplate-fabric) | 0.1.1 | 0 | L6: asynchronous dataflow orchestration — promise pipelining, declarative route… |
+| 2026-12-22 16:21:41 | [aingle_time](https://crates.io/crates/aingle_time) | 0.11.0 | 0 | UTC timestamps for AIngle wire formats and signed semantic DAG history |
 
 ## Data source
 
