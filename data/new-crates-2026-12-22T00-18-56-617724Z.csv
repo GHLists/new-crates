@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-21T23:22:18.396773Z,axum-webauthn,1.0.0,0,0,https://github.com/blackcubeio/axum-webauthn,"Blackcube passkeys for axum: the code of the passkey routes on webauthn-rs-core, the challenges kept in the cache of the application, the login middleware, the catalogue of authenticator models. Port…"
+2026-12-21T23:24:21.764926Z,cargo-rackkit,0.1.0,0,0,https://codeberg.org/backtail/rackkit,"Builds rackkit processors as CLAP, VST3 and LV2 plugins, sends them to devices such as a MOD Dwarf, and builds them for C firmware"
+2026-12-21T23:24:39.138425Z,grapharch-collectors-owl,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch OWL Collector Suite: OWL Functional, Manchester, OWL/XML and OWL/JSON files mapped to RDF"
+2026-12-21T23:25:57.249332Z,myers_dist,0.1.0,0,0,https://atomgit.com/i18n-site/rs,no_std Myers 1999 bit-parallel edit distance and Ukkonen banded weighted Levenshtein with fearless_simd prefix/suffix stripping
+2026-12-21T23:27:19.533148Z,sundancer-cli,1.3.0,0,0,https://github.com/aeilot/sundancer,"A distributed agent harness for machines you own, with MCP, CLI and terminal interfaces"
+2026-12-21T23:28:15.357371Z,reforge-lintian-perl-source,0.1.0,0,0,,Detect deprecated Perl installation paths and generated Parse::Yapp modules in Debian source packages using Lintian rules.
+2026-12-21T23:34:17.197599Z,openkeri-cli,0.1.0,0,0,https://github.com/bizarc/openkeri,"A controller's command line for openkeri: KERI identifiers, witnesses, introductions, delegation, groups, credentials, the credential exchange (IPEX), streams and recovery, with keys held in a sealed…"
+2026-12-21T23:34:36.825387Z,grapharch-collectors-rdf,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch RDF Collector Suite: RDF file, RDF URL and SPARQL endpoint collectors"
+2026-12-21T23:35:28.073607Z,respan-gateway-eventstream,0.1.0,0,0,https://github.com/respanai/respan-gateway,"The AWS event stream as bytes: an incremental splitter of its binary messages that checks their CRCs, and a writer of them for tests and mocks."
+2026-12-21T23:35:47.539819Z,equi_depth,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Numeric equi-depth histograms with linear-time merging and selectivity estimates
+2026-12-21T23:37:16.528099Z,reforge-lintian-python-files,0.1.0,0,0,,Detect unversioned Python scripts and embedded Feedparser copies in installed Debian package entries using Lintian rules.
+2026-12-21T23:38:46.830082Z,aureole-arena,0.0.1-beta.8,0,0,https://github.com/ruoyu-lab/aureole,Aureole 带代际校验的节点存储和分页附表
+2026-12-21T23:38:47.83569Z,aureole-cli,0.0.1-beta.8,0,0,https://github.com/ruoyu-lab/aureole,Aureole 项目创建、开发运行、双后端检查和离屏预览
+2026-12-21T23:38:48.85846Z,aureole-inline,0.0.1-beta.8,0,0,https://github.com/ruoyu-lab/aureole,Aureole 小数组与按键文本的内联存储
+2026-12-21T23:38:53.550947Z,aureole-raster,0.0.1-beta.8,0,0,https://github.com/ruoyu-lab/aureole,Aureole 矢量路径填充与抗锯齿覆盖率计算
+2026-12-21T23:39:01.364506Z,aureole-cpu,0.0.1-beta.8,0,0,https://github.com/ruoyu-lab/aureole,Aureole 显示列表的 CPU 软件渲染器，不需要窗口或 GPU
+2026-12-21T23:40:59.763966Z,aureole-web,0.0.1-beta.8,0,0,https://github.com/ruoyu-lab/aureole,Aureole 浏览器窗口宿主，WebAssembly 与 Canvas 2D
+2026-12-21T23:41:53.549328Z,un-packagemanager,1.0.1,0,0,https://github.com/usagi/un-packagemanager,Application integration with a bundled UN Package Manager
+2026-12-21T23:41:54.930497Z,uv-format,0.1.1,0,0,https://github.com/DrBrad/uv-filesystem,Rust UV FileSystem
+2026-12-21T23:41:56.856181Z,unpm-build,1.0.1,0,0,https://github.com/usagi/un-packagemanager,UN series version planning and deterministic portable package creation
+2026-12-21T23:44:33.174791Z,multifactor,0.0.1,0,0,,Multifactor SDK
+2026-12-21T23:44:37.482499Z,grapharch-collectors-use-cases,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Use Case Collector Suite: use cases, stories and their queries and notes as one dataset"
+2026-12-21T23:45:37.089876Z,snapclient-raop,0.1.0,0,0,https://github.com/Holzhaus/snapclient-raop,"A Snapcast client for AirPlay 2 receivers: plays Snapcast streams on them, in sync with the other Snapcast clients"
+2026-12-21T23:45:47.417837Z,flat_ht,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"SIMD SwissTable flat hash multi-map and group table for SQL hash join, aggregate, and distinct"
+2026-12-21T23:46:06.063482Z,aegis256,0.0.0-rc.0,0,0,,"AEGIS-256 authenticated encryption in Rust (pre-release, no implementation yet)"
+2026-12-21T23:46:14.84013Z,tinopla,0.0.0-rc.0,0,0,,"Fast, hardware-assisted constant-time regression checks for everyday testing (pre-release)"
+2026-12-21T23:48:33.54819Z,reforge-lintian-library-links,0.1.0,0,0,,Check Debian shared library symlinks for ldconfig and multiarch directory escapes using Lintian rules.
+2026-12-21T23:48:57.587795Z,eikogram-emf,0.1.0,0,0,https://github.com/eikogram/eikogram-emf-ruby,Eikogram EMF (Enhanced Metafile) model: lossless record parsing and a byte-faithful serializer
+2026-12-21T23:49:05.930853Z,eikopixel-dib,0.1.0,0,0,https://github.com/eikogram/eikogram-emf-ruby,"Eikogram Windows DIB model: header zoo, pixel decode mirroring the Ruby ground truth, and serializer"
+2026-12-21T23:49:38.593955Z,tapelint-core,0.2.0,0,0,https://github.com/Archelunch/tapelint,"Core static schema linter rules, causal autofixer, SARIF/JSON/text formatters, and reserve-tail budget advisor for tapelint."
+2026-12-21T23:50:00.596151Z,ptmlink,0.1.0,0,0,https://github.com/bibymaths/ptmlink,"Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks from sequence only (v0.1)"
+2026-12-21T23:50:03.876281Z,tapelint-parsers,0.2.0,0,0,https://github.com/Archelunch/tapelint,"Zero-code-execution Rust AST parsers for JSON Schema, Python (Pydantic/dataclass/TypedDict/DSPy), and TypeScript/JavaScript (Zod/Ax/interfaces)."
+2026-12-21T23:50:18.67206Z,tapelint-eval,0.2.0,0,0,https://github.com/Archelunch/tapelint,Offline checks and comparisons for structured model replies.
+2026-12-21T23:50:23.896409Z,alizarin-linked-text-core,2.0.0-alpha.160,0,0,,Shared linked-text type logic for Alizarin: text with links to resources and embedded node values
+2026-12-21T23:50:38.670527Z,tapelint-probe,0.2.0,0,0,https://github.com/Archelunch/tapelint,"Live wire-order, placeholder-fabrication, reasoning-starvation, and concurrent load probes for LLM structured outputs."
+2026-12-21T23:51:07.861701Z,tapelint-cli,0.2.0,0,0,https://github.com/Archelunch/tapelint,"CLI, language server and MCP server for tapelint."
+2026-12-21T23:51:47.90343Z,alluvium-derive,0.1.0,0,0,,Derive macros for alluvium: parsed CLI override structs and scoped subcommands as configuration layers.
+2026-12-21T23:51:49.843351Z,alluvium,0.1.0,0,0,https://gitlab.com/tsluis/alluvium,"Layered application configuration for Rust: files, environment, and CLI arguments merged by explicit precedence, with per-value provenance."
+2026-12-21T23:53:08.681825Z,rusty-vessel,0.0.1,0,0,,Placeholder; under active development.
+2026-12-21T23:53:16.29457Z,logifos-json,0.1.1,0,0,https://github.com/logifos/logifos-rs,Bounded JSON decoding for the Logifos engine: depth and size ceilings in one place
+2026-12-21T23:53:39.519957Z,logifos-model,0.1.1,0,0,https://github.com/logifos/logifos-rs,The Logifos Formula model: the typed Plurimath Formula tree and its wire encode and decode
+2026-12-21T23:54:36.764674Z,rigorous,0.1.0,0,0,,placeholder
+2026-12-21T23:54:39.374203Z,grapharch-collectors-w3c,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch W3C Specification Collector Suite: published W3C specifications
+2026-12-21T23:55:35.416677Z,tpu-xfer,0.0.2,0,0,https://github.com/salaki/tpu-xfer,"A data-movement library for TPU hosts: moves buffers between host memory, local disk, GCS and peer hosts"
+2026-12-21T23:55:49.828853Z,ultra_loglog,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Space-efficient no_std UltraLogLog cardinality sketch with FGRA estimator and fearless_simd
+2026-12-21T23:56:55.573111Z,fuhenrandom-core,0.1.1,0,0,https://github.com/fuhenlabs/fuhenrandom,Universal no_std entropy boundary: fallible Rng trait + CryptoRng marker + minimal Error; deterministic seeded PRNGs (SplitMix64/XorShift64) opt-in via feature `seeded`. Backends live in sibling crat…
+2026-12-21T23:57:10.037826Z,fuhenrandom-getrandom,0.1.0,0,0,https://github.com/fuhenlabs/fuhenrandom,"System entropy backend over the `getrandom` crate: SystemRng implements the core Rng/CryptoRng on OS targets (getrandom(2)/getentropy/…), WASI preview1/2/3 (wasi:random, native imports) and wasm32-un…"
+2026-12-21T23:57:17.716022Z,fuhenrandom-baremetal,0.1.0,0,0,https://github.com/fuhenlabs/fuhenrandom,"Bare-metal backend of the universal entropy boundary: the random-number instruction of the architecture this build targets (RDRAND on x86_64, RNDR on aarch64), selected by cfg, with a named compile_e…"
+2026-12-21T23:57:24.40086Z,fuhenrandom,0.1.1,0,0,https://github.com/fuhenlabs/fuhenrandom,"The public entry point of the universal entropy boundary: the core contract always present, deterministic seeded PRNGs opt-in, and additive system and bare-metal providers each published as a module…"
+2026-12-21T23:57:46.498713Z,logifos-layout,0.1.1,0,0,https://github.com/logifos/logifos-rs,Logifos layout: lowers the Formula tree to a box tree with Fontisan metrics and the OpenType MATH table
+2026-12-21T23:58:48.544795Z,reforge-lintian-command-paths,0.1.0,0,0,,Check Debian package entries for script extensions in command names and executables under usr/lib using Lintian rules.
+2026-12-21T23:59:12.536952Z,logifos-svg,0.1.1,0,0,https://github.com/logifos/logifos-rs,Logifos SVG emission: byte-stable SVG from the laid-out box tree
+2026-12-22T00:01:05.363451Z,tapelint,0.2.0,0,0,https://github.com/Archelunch/tapelint,"Evaluate saved LLM replies, compare regressions, trace JSON field order and lint structured output schemas."
+2026-12-22T00:04:36.459669Z,grapharch-documentors-maturity,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Maturity Documentor Suite: maturity models and their overview
+2026-12-22T00:05:46.190053Z,loser_tree,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Cache-friendly flat-array loser tree for stable k-way merging in LSM compaction and SQL sort
+2026-12-22T00:06:02.650791Z,fast-ml-dsa,0.1.0,0,0,https://github.com/rioblocks/fast-ml-dsa,High-performance pure Rust implementation of FIPS 204 ML-DSA with runtime-dispatched AVX-512/AVX2/NEON SIMD and zero-allocation flat storage
+2026-12-22T00:07:44.071913Z,reforge-lintian-headers,0.1.0,0,0,,Detect generic public header names and PACKAGE_NAME leaks in Debian development packages using Lintian rules.
+2026-12-22T00:13:56.655496Z,eikomatrix,0.1.0,0,0,https://github.com/eikomatrix/eikomatrix-qr,The Eikomatrix Matrix Symbol Model: the format-free 2-D matrix-symbol super-model
+2026-12-22T00:14:38.441085Z,grapharch-documentors-use-cases,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Use Case Documentor Suite
+2026-12-22T00:15:40.6573Z,adrm-core,0.1.0,0,0,,"Rules and file formats for adrm, the architecture decision record manager."
+2026-12-22T00:15:49.142473Z,ord_histogram,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Tie-aware rank correlation and bounded histograms for ordered keys
+2026-12-22T00:16:07.917872Z,tenferro-ext-tropical,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Tropical semiring extension (max-plus and min-plus einsum, traced helpers, and AD rules) for tenferro."
+2026-12-22T00:17:30.323983Z,adrm-web,0.1.0,0,0,,"The read-only local web view of adrm, served by `adrm web`."
+2026-12-22T00:17:31.779735Z,reforge-lintian-symbols,0.1.0,0,0,,Find misplaced #PACKAGE# placeholders in Debian symbols metadata and report line numbers using Lintian rules.
+2026-12-22T00:17:32.67696Z,adr-manager,0.1.0,0,0,,The adrm command-line tool for architecture decision records.
