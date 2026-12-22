@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T22:27:34.72639Z,kimojio-uring,0.0.1-alpha.0,0,0,https://github.com/Azure/kimojio-rs,Single-threaded Linux file and socket I/O with owned buffers and completion callbacks
+2026-12-22T22:28:07.962026Z,uniscope,1.0.0,0,0,https://github.com/igrigorik/uniscope,"A read-only flight recorder and differential-diagnosis CLI for UniFi WiFi. Observes, records, grades; never mutates."
+2026-12-22T22:31:30.484451Z,dfui-android-glue,0.5.0,0,0,https://github.com/LuisAyuso/dfui,Runs a dfui app as an Android NativeActivity
+2026-12-22T22:35:41.526691Z,primateria-format-aac,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,AAC (AAC-LC) audio decoder for the Primateria file converter
+2026-12-22T22:37:00.70117Z,primateria-format-heic,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,HEIC (HEVC still image) decoder for the Primateria file converter
+2026-12-22T22:38:00.456824Z,primateria-format-asciidoc,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,AsciiDoc decoder and encoder for the Primateria file converter
+2026-12-22T22:38:08.152527Z,ffbach-core,0.1.0,0,0,https://github.com/LLLizard/ffbach,"Pure domain contracts, audio header parsers, and DSP planner for ffbach"
+2026-12-22T22:38:09.700329Z,primateria-format-jupyter,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,Jupyter notebook decoder for the Primateria file converter
+2026-12-22T22:38:25.356645Z,primateria-format-mp4,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,M4A and MP4 audio (ALAC) decoder and encoder for the Primateria file converter
+2026-12-22T22:39:07.042389Z,ffbach-engine,0.1.0,0,0,https://github.com/LLLizard/ffbach,"Async FFmpeg/ffprobe execution engine, capability cache, and atomic I/O for ffbach"
+2026-12-22T22:40:02.364868Z,ffbach,0.1.0,0,0,https://github.com/LLLizard/ffbach,High-performance batch audio processor CLI built in Rust on top of FFmpeg
+2026-12-22T22:41:06.120979Z,karyos-feed,0.1.0-alpha.9,0,0,https://github.com/quantstratum/karyos,A/B arbitration for external exchange feeds.
+2026-12-22T22:41:19.987368Z,karyos-sbe,0.1.0-alpha.9,0,0,https://github.com/quantstratum/karyos,"SBE 1.0 framing and feed adapters over Karyos, through IronSBE."
+2026-12-22T22:41:26.740533Z,otwdesign-laravel-admin,0.1.0,0,0,,A WordPress-style admin panel for Laravel Rust applications
+2026-12-22T22:42:36.539489Z,otwdesign-laravel-content,0.1.0,0,0,,"Posts and Pages for OTW Admin, the WordPress-style admin panel for Laravel Rust"
+2026-12-22T22:46:15.82803Z,ferrisma-png,0.4.0,0,0,https://github.com/sebastian-software/ferrisma,Ferrisma-owned streaming PNG (ISO/IEC 15948:2025) decoder and encoder with SIMD scanline filters (ADR-0050)
+2026-12-22T22:46:34.75924Z,ferrisma-jpeg-enc,0.4.0,0,0,https://github.com/sebastian-software/ferrisma,Ferrisma-owned pure-Rust ITU-T.81 / JFIF JPEG encoder with SIMD RGB->YCbCr and 8x8 FDCT (ADR-0053)
+2026-12-22T22:49:05.795691Z,primateria-format-opus,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,Ogg Opus audio decoder for the Primateria file converter
+2026-12-22T22:51:10.203371Z,svgmark-core,0.0.1,0,0,https://github.com/8gears/svgmark,"The library behind svgmark, which turns ASCII diagrams into SVG. This crate only documents how to add it, because it is not distributed on crates.io."
+2026-12-22T22:55:50.402522Z,anyway-http,0.1.0-beta.10,0,0,https://github.com/Anyway-Audio/anyway-base,"HTTP/1.1 for a device on a LAN, serving only: a request head read under bounds, the Host and Origin guard against cross-site writes and DNS rebinding, IP prefixes and per-peer limits, with no I/O and…"
+2026-12-22T22:55:50.758008Z,anyway-trust,0.1.0-beta.10,0,0,https://github.com/Anyway-Audio/anyway-base,"Device identity keys, pairing by a pasted line and six spoken digits, the store of approved peers, revocation and key rotation, with no I/O."
+2026-12-22T22:56:41.483429Z,lingxia-error,0.40.0,0,0,https://github.com/LingXia-Dev/LingXia,"LingXia's one error type, its codes and its wire shape"
+2026-12-22T22:56:48.349681Z,lingxia-host-config,0.40.0,0,0,https://github.com/LingXia-Dev/LingXia,Shared app/product context for LingXia crates
+2026-12-22T22:56:54.126161Z,lingxia-i18n,0.40.0,0,0,https://github.com/LingXia-Dev/LingXia,"LingXia message catalogues: ICU MessageFormat messages in FormatJS JSON, and their checks"
+2026-12-22T22:56:58.897031Z,axum-poppy,0.1.0,0,0,https://github.com/switchfrog/axum-poppy,Publish Poppy discovery and OAuth protected resource metadata with Axum.
+2026-12-22T22:58:45.731368Z,lingxia-theme,0.40.0,0,0,https://github.com/LingXia-Dev/LingXia,"LingXia theme packs: color roles, resolution and contrast proof"
+2026-12-22T22:58:58.110751Z,squint-battery-pack,0.1.0,0,0,https://github.com/AndyGauge/cargo-modernize,"Modernize a Rust crate: cargo-squint finds ecosystem upgrades, std replacements and edition work; this pack curates the modern defaults it recommends"
+2026-12-22T22:59:59.210703Z,primateria-format-icns,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,ICNS (macOS icon) decoder and encoder for the Primateria file converter
+2026-12-22T23:01:07.913377Z,lingxia-view,0.40.0,0,0,,"LingXia GPU View UI runtime, layout engine, and renderer"
+2026-12-22T23:01:46.611104Z,lingxia-view-android,0.40.0,0,0,,"Android adapter for the LingXia GPU View host: JNI natives, presentation and platform mechanics"
+2026-12-22T23:01:57.575042Z,operaton-rest-client,0.1.0,0,0,https://github.com/kthoms/operaton-extensions,"Client for the whole Operaton REST API (Operaton 1.0 to 2.2), generated from its OpenAPI document, with the engine's date form, errors, uploads and timeouts handled."
+2026-12-22T23:04:01.648945Z,peelbit-protocol,0.1.2,0,0,https://github.com/claudiosanches/peelbit,"Shared thermal label printer traits, raster bitmap and media types for peelbit"
+2026-12-22T23:04:03.880088Z,peelbit-niimbot,0.1.2,0,0,https://github.com/claudiosanches/peelbit,"Niimbot thermal label printer protocol, Bluetooth (RFCOMM and BlueZ BLE) and serial transports"
+2026-12-22T23:04:04.710809Z,peelbit-render,0.1.2,0,0,https://github.com/claudiosanches/peelbit,"Label config loader, layout engine and 1-bit PNG renderer for peelbit"
+2026-12-22T23:04:06.735706Z,peelbit,0.1.2,0,0,https://github.com/claudiosanches/peelbit,"Print-ready label PNGs for thermal label printers, at the printer's exact resolution"
+2026-12-22T23:07:47.757037Z,verdigram,0.1.0,0,0,https://github.com/theodiv/verdigram,Telegram message formatting checker ported from the Bot API server
+2026-12-22T23:09:48.006716Z,lingxia-view-apple,0.40.0,0,0,,Apple (iOS and macOS) adapter for the LingXia GPU View host: presentation and platform mechanics
+2026-12-22T23:10:09.528084Z,abyss-watcher,0.2.0,0,0,https://github.com/ShariqRS/RustLens,Terminal-based system monitor built with Rust and ratatui
+2026-12-22T23:10:21.995489Z,primateria-format-pdf,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,PDF decoder (text) and encoder for the Primateria file converter
+2026-12-22T23:14:19.848894Z,iron-gallery,0.6.0,0,0,https://github.com/lsilv4souz4/iron-engine-ui,"The Iron Engine UI gallery: every Material Design 3 component live, with its code and a playground, visual profiles, glass and motion effects. Install it and try the library on your own machine"
+2026-12-22T23:14:35.816208Z,mailops-core,20261222.0.3,0,0,https://github.com/ducks/mailops,"Configuration, validation, provider traits and deterministic planning for MailOps."
+2026-12-22T23:14:37.341546Z,mailops-provider,20261222.0.3,0,0,https://github.com/ducks/mailops,Email provider adapters and credential handling for MailOps.
+2026-12-22T23:14:38.484839Z,mailops,20261222.0.3,0,0,https://github.com/ducks/mailops,"Email as Code. Inspect, audit and reconcile email aliases and routing from TOML."
+2026-12-22T23:20:52.059205Z,primateria-format-svg,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,"SVG decoder, drawing vector images as pixels, for the Primateria file converter"

@@ -8,59 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 22:21 UTC
+## Latest list — 2026-12-22 23:21 UTC
 
-New crates published between 2026-12-22 21:19 UTC and 2026-12-22 22:21 UTC.
+New crates published between 2026-12-22 22:21 UTC and 2026-12-22 23:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T22-21-38-070808Z.csv)
+[Full CSV](data/new-crates-2026-12-22T23-21-15-526179Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 21:23:45 | [renew-model](https://crates.io/crates/renew-model) | 0.3.0 | 0 | Puts an imported glTF scene on screen: render meshes, materials and textures, t… |
-| 2026-12-22 21:27:37 | [trammel-ir](https://crates.io/crates/trammel-ir) | 0.1.0 | 0 | Big-endian CRC32C-verified TrammelIR v1 bytecode definitions, codec, and valida… |
-| 2026-12-22 21:30:50 | [kernoid-http](https://crates.io/crates/kernoid-http) | 0.0.0 | 0 | Reserved for kernoid – kernoid's HTTP/1.1 client on tokio and rustls. The first… |
-| 2026-12-22 21:30:58 | [kernoid-db](https://crates.io/crates/kernoid-db) | 0.0.0 | 0 | Reserved for kernoid – one database interface with adapters for PostgreSQL and… |
-| 2026-12-22 21:31:31 | [nui-carbon](https://crates.io/crates/nui-carbon) | 0.1.0 | 0 | Shared terminal sessions driven by KDL state and layered decoration |
-| 2026-12-22 21:33:40 | [renew-l10n](https://crates.io/crates/renew-l10n) | 0.3.0 | 0 | Localised text: string tables, fallback chains, plurals and argument formatting |
-| 2026-12-22 21:34:51 | [quicst-crypto](https://crates.io/crates/quicst-crypto) | 0.5.0 | 0 | QUIC packet protection (RFC 9001): initial secrets, AEAD, header protection, ke… |
-| 2026-12-22 21:34:52 | [quicst-recovery](https://crates.io/crates/quicst-recovery) | 0.5.0 | 0 | QUIC loss detection and congestion control (RFC 9002), sans-I/O. |
-| 2026-12-22 21:34:52 | [quicst-udp](https://crates.io/crates/quicst-udp) | 0.5.0 | 0 | Batched UDP I/O for QUIC drivers: Linux GSO/GRO, std fallback elsewhere. |
-| 2026-12-22 21:34:53 | [quicst-wire](https://crates.io/crates/quicst-wire) | 0.5.0 | 0 | QUIC wire formats (RFC 9000, RFC 9221): varints, headers, frames, transport par… |
-| 2026-12-22 21:34:54 | [quicst-proto](https://crates.io/crates/quicst-proto) | 0.5.0 | 0 | Sans-I/O QUIC connection state machine built on quicst-wire, quicst-crypto and… |
-| 2026-12-22 21:36:11 | [arma-file-formats](https://crates.io/crates/arma-file-formats) | 0.1.0 | 0 | Pure rust implementation of most of the Real Virtuality & Enfusion file formats. |
-| 2026-12-22 21:36:13 | [arma-file-formats-cli](https://crates.io/crates/arma-file-formats-cli) | 0.1.0 | 0 | Command line tool and MCP server to look into Real Virtuality & Enfusion files |
-| 2026-12-22 21:37:10 | [reforge-dpkg-changelog-summary](https://crates.io/crates/reforge-dpkg-changelog-summary) | 0.1.0 | 0 | Combine Urgency, Closes and Changes across selected Debian changelog entries in… |
-| 2026-12-22 21:40:30 | [queria-macros](https://crates.io/crates/queria-macros) | 0.1.0 | 0 | The macros of queria |
-| 2026-12-22 21:40:39 | [queria](https://crates.io/crates/queria) | 0.1.0 | 0 | LINQ-style typed queries for Rust. Use it through a database adapter such as qu… |
-| 2026-12-22 21:40:47 | [queria-mysql-dialect](https://crates.io/crates/queria-mysql-dialect) | 0.1.0 | 0 | What queria's adapters for MySQL and TrixDB share |
-| 2026-12-22 21:40:54 | [queria-trixdb](https://crates.io/crates/queria-trixdb) | 0.1.0 | 0 | LINQ-style typed queries on TrixDB |
-| 2026-12-22 21:41:04 | [queria-mysql](https://crates.io/crates/queria-mysql) | 0.1.0 | 0 | LINQ-style typed queries on MySQL |
-| 2026-12-22 21:44:21 | [trammel-bpe](https://crates.io/crates/trammel-bpe) | 0.1.0 | 0 | Byte-level BPE vocabulary radix trie with hierarchical u64 bitsets for sub-40us… |
-| 2026-12-22 21:45:13 | [quicst-driver](https://crates.io/crates/quicst-driver) | 0.5.0 | 0 | Blocking UDP driver for the sans-I/O quicst-proto engine: batching (GSO/GRO), p… |
-| 2026-12-22 21:47:35 | [scitt-client](https://crates.io/crates/scitt-client) | 0.1.0-alpha.1 | 0 | Experimental. A command and a small library that sign statements about files, r… |
-| 2026-12-22 21:51:34 | [ccvcslib-data](https://crates.io/crates/ccvcslib-data) | 1.3.0 | 0 | ccvcslib's plain data values; a layer of ccvcslib, used through ccvcslib only. |
-| 2026-12-22 21:51:35 | [ccvcslib-api](https://crates.io/crates/ccvcslib-api) | 1.3.0 | 0 | ccvcslib's version-control interfaces; a layer of ccvcslib, used through ccvcsl… |
-| 2026-12-22 21:51:36 | [ccvcslib-run-api](https://crates.io/crates/ccvcslib-run-api) | 1.3.0 | 0 | ccvcslib's git request and reply values; a layer of ccvcslib, used through ccvc… |
-| 2026-12-22 21:51:36 | [ccvcslib-text](https://crates.io/crates/ccvcslib-text) | 1.3.0 | 0 | ccvcslib's pure text and path helpers; a layer of ccvcslib, used through ccvcsl… |
-| 2026-12-22 21:51:37 | [ccvcslib-git-run](https://crates.io/crates/ccvcslib-git-run) | 1.3.0 | 0 | ccvcslib's git process runner; a layer of ccvcslib, used through ccvcslib only. |
-| 2026-12-22 21:51:53 | [queria-cli](https://crates.io/crates/queria-cli) | 0.1.0 | 0 | Writes Rust structs for the tables that SQL migrations make |
-| 2026-12-22 21:54:47 | [jmap-ical](https://crates.io/crates/jmap-ical) | 0.9.0 | 0 | Converts JMAP calendar events (JSCalendar) to iCalendar and back: recurrence ru… |
-| 2026-12-22 21:54:52 | [jmap-vcard](https://crates.io/crates/jmap-vcard) | 0.9.0 | 0 | Converts JMAP contacts (JSContact) to vCard 3.0, and vCard 2.1, 3.0, and 4.0 to… |
-| 2026-12-22 21:55:45 | [quicst-wt](https://crates.io/crates/quicst-wt) | 0.5.0 | 0 | WebTransport over HTTP/3 (drafts 02, 16, 17) on the quicst engine, sans-I/O. |
-| 2026-12-22 21:57:50 | [cargo-ward](https://crates.io/crates/cargo-ward) | 0.4.0 | 0 | Fast deterministic taint, dominator-tree auth and security verifier for Rust co… |
-| 2026-12-22 21:58:28 | [descoped-llm-client-otel](https://crates.io/crates/descoped-llm-client-otel) | 0.3.0 | 0 | OpenTelemetry traces and metrics for descoped-llm-client. |
-| 2026-12-22 21:59:21 | [ccvcslib-questions](https://crates.io/crates/ccvcslib-questions) | 1.3.0 | 0 | ccvcslib's version-control question logic; a layer of ccvcslib, used through cc… |
-| 2026-12-22 22:01:54 | [seikika-facts](https://crates.io/crates/seikika-facts) | 0.0.0 | 0 | Reserved name for Seikika's checkout measurement utility. No API. |
-| 2026-12-22 22:02:50 | [scitt-server](https://crates.io/crates/scitt-server) | 0.1.0-alpha.1 | 0 | Experimental. A small SCITT transparency service: it records signed statements… |
-| 2026-12-22 22:02:53 | [nil-xbps](https://crates.io/crates/nil-xbps) | 1.0.0 | 0 | A parallel xbps helper with an interactive fzf picker |
-| 2026-12-22 22:05:13 | [quicst-capi](https://crates.io/crates/quicst-capi) | 0.5.0 | 0 | C API for the quicst QUIC engine: polling, no callbacks, with an optional built… |
-| 2026-12-22 22:07:47 | [bald-file-ranges](https://crates.io/crates/bald-file-ranges) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-22 22:10:43 | [turk-ml](https://crates.io/crates/turk-ml) | 0.5.0 | 0 | TÜRK: Türkçe yapay zeka dili ve sinir ağı kütüphanesi — Türkçe DSL, LSTM/GRU/di… |
-| 2026-12-22 22:11:55 | [miracledb-protocol](https://crates.io/crates/miracledb-protocol) | 1.0.0 | 0 | MiracleDB — wire format of the native protocol (frames and CBOR messages), shar… |
-| 2026-12-22 22:12:43 | [miracledb-client](https://crates.io/crates/miracledb-client) | 1.0.0 | 0 | Official async Rust client for MiracleDB, the SQL database that keeps every ver… |
-| 2026-12-22 22:13:09 | [staged-physics](https://crates.io/crates/staged-physics) | 0.1.0 | 0 | Composable physical state, laws, interactions and evolution over staged mathema… |
-| 2026-12-22 22:15:12 | [quicst](https://crates.io/crates/quicst) | 0.5.0 | 0 | A small QUIC v1 library: a sans-I/O engine, a UDP driver and WebTransport |
-| 2026-12-22 22:16:12 | [modernize-battery-pack](https://crates.io/crates/modernize-battery-pack) | 0.1.0 | 0 | Modernize a Rust crate: cargo-modernize finds ecosystem upgrades, std replaceme… |
+| 2026-12-22 22:27:34 | [kimojio-uring](https://crates.io/crates/kimojio-uring) | 0.0.1-alpha.0 | 0 | Single-threaded Linux file and socket I/O with owned buffers and completion cal… |
+| 2026-12-22 22:28:07 | [uniscope](https://crates.io/crates/uniscope) | 1.0.0 | 0 | A read-only flight recorder and differential-diagnosis CLI for UniFi WiFi. Obse… |
+| 2026-12-22 22:31:30 | [dfui-android-glue](https://crates.io/crates/dfui-android-glue) | 0.5.0 | 0 | Runs a dfui app as an Android NativeActivity |
+| 2026-12-22 22:35:41 | [primateria-format-aac](https://crates.io/crates/primateria-format-aac) | 0.2.0 | 0 | AAC (AAC-LC) audio decoder for the Primateria file converter |
+| 2026-12-22 22:37:00 | [primateria-format-heic](https://crates.io/crates/primateria-format-heic) | 0.2.0 | 0 | HEIC (HEVC still image) decoder for the Primateria file converter |
+| 2026-12-22 22:38:00 | [primateria-format-asciidoc](https://crates.io/crates/primateria-format-asciidoc) | 0.2.0 | 0 | AsciiDoc decoder and encoder for the Primateria file converter |
+| 2026-12-22 22:38:08 | [ffbach-core](https://crates.io/crates/ffbach-core) | 0.1.0 | 0 | Pure domain contracts, audio header parsers, and DSP planner for ffbach |
+| 2026-12-22 22:38:09 | [primateria-format-jupyter](https://crates.io/crates/primateria-format-jupyter) | 0.2.0 | 0 | Jupyter notebook decoder for the Primateria file converter |
+| 2026-12-22 22:38:25 | [primateria-format-mp4](https://crates.io/crates/primateria-format-mp4) | 0.2.0 | 0 | M4A and MP4 audio (ALAC) decoder and encoder for the Primateria file converter |
+| 2026-12-22 22:39:07 | [ffbach-engine](https://crates.io/crates/ffbach-engine) | 0.1.0 | 0 | Async FFmpeg/ffprobe execution engine, capability cache, and atomic I/O for ffb… |
+| 2026-12-22 22:40:02 | [ffbach](https://crates.io/crates/ffbach) | 0.1.0 | 0 | High-performance batch audio processor CLI built in Rust on top of FFmpeg |
+| 2026-12-22 22:41:06 | [karyos-feed](https://crates.io/crates/karyos-feed) | 0.1.0-alpha.9 | 0 | A/B arbitration for external exchange feeds. |
+| 2026-12-22 22:41:19 | [karyos-sbe](https://crates.io/crates/karyos-sbe) | 0.1.0-alpha.9 | 0 | SBE 1.0 framing and feed adapters over Karyos, through IronSBE. |
+| 2026-12-22 22:41:26 | [otwdesign-laravel-admin](https://crates.io/crates/otwdesign-laravel-admin) | 0.1.0 | 0 | A WordPress-style admin panel for Laravel Rust applications |
+| 2026-12-22 22:42:36 | [otwdesign-laravel-content](https://crates.io/crates/otwdesign-laravel-content) | 0.1.0 | 0 | Posts and Pages for OTW Admin, the WordPress-style admin panel for Laravel Rust |
+| 2026-12-22 22:46:15 | [ferrisma-png](https://crates.io/crates/ferrisma-png) | 0.4.0 | 0 | Ferrisma-owned streaming PNG (ISO/IEC 15948:2025) decoder and encoder with SIMD… |
+| 2026-12-22 22:46:34 | [ferrisma-jpeg-enc](https://crates.io/crates/ferrisma-jpeg-enc) | 0.4.0 | 0 | Ferrisma-owned pure-Rust ITU-T.81 / JFIF JPEG encoder with SIMD RGB->YCbCr and… |
+| 2026-12-22 22:49:05 | [primateria-format-opus](https://crates.io/crates/primateria-format-opus) | 0.2.0 | 0 | Ogg Opus audio decoder for the Primateria file converter |
+| 2026-12-22 22:51:10 | [svgmark-core](https://crates.io/crates/svgmark-core) | 0.0.1 | 0 | The library behind svgmark, which turns ASCII diagrams into SVG. This crate onl… |
+| 2026-12-22 22:55:50 | [anyway-http](https://crates.io/crates/anyway-http) | 0.1.0-beta.10 | 0 | HTTP/1.1 for a device on a LAN, serving only: a request head read under bounds,… |
+| 2026-12-22 22:55:50 | [anyway-trust](https://crates.io/crates/anyway-trust) | 0.1.0-beta.10 | 0 | Device identity keys, pairing by a pasted line and six spoken digits, the store… |
+| 2026-12-22 22:56:41 | [lingxia-error](https://crates.io/crates/lingxia-error) | 0.40.0 | 0 | LingXia's one error type, its codes and its wire shape |
+| 2026-12-22 22:56:48 | [lingxia-host-config](https://crates.io/crates/lingxia-host-config) | 0.40.0 | 0 | Shared app/product context for LingXia crates |
+| 2026-12-22 22:56:54 | [lingxia-i18n](https://crates.io/crates/lingxia-i18n) | 0.40.0 | 0 | LingXia message catalogues: ICU MessageFormat messages in FormatJS JSON, and th… |
+| 2026-12-22 22:56:58 | [axum-poppy](https://crates.io/crates/axum-poppy) | 0.1.0 | 0 | Publish Poppy discovery and OAuth protected resource metadata with Axum. |
+| 2026-12-22 22:58:45 | [lingxia-theme](https://crates.io/crates/lingxia-theme) | 0.40.0 | 0 | LingXia theme packs: color roles, resolution and contrast proof |
+| 2026-12-22 22:58:58 | [squint-battery-pack](https://crates.io/crates/squint-battery-pack) | 0.1.0 | 0 | Modernize a Rust crate: cargo-squint finds ecosystem upgrades, std replacements… |
+| 2026-12-22 22:59:59 | [primateria-format-icns](https://crates.io/crates/primateria-format-icns) | 0.2.0 | 0 | ICNS (macOS icon) decoder and encoder for the Primateria file converter |
+| 2026-12-22 23:01:07 | [lingxia-view](https://crates.io/crates/lingxia-view) | 0.40.0 | 0 | LingXia GPU View UI runtime, layout engine, and renderer |
+| 2026-12-22 23:01:46 | [lingxia-view-android](https://crates.io/crates/lingxia-view-android) | 0.40.0 | 0 | Android adapter for the LingXia GPU View host: JNI natives, presentation and pl… |
+| 2026-12-22 23:01:57 | [operaton-rest-client](https://crates.io/crates/operaton-rest-client) | 0.1.0 | 0 | Client for the whole Operaton REST API (Operaton 1.0 to 2.2), generated from it… |
+| 2026-12-22 23:04:01 | [peelbit-protocol](https://crates.io/crates/peelbit-protocol) | 0.1.2 | 0 | Shared thermal label printer traits, raster bitmap and media types for peelbit |
+| 2026-12-22 23:04:03 | [peelbit-niimbot](https://crates.io/crates/peelbit-niimbot) | 0.1.2 | 0 | Niimbot thermal label printer protocol, Bluetooth (RFCOMM and BlueZ BLE) and se… |
+| 2026-12-22 23:04:04 | [peelbit-render](https://crates.io/crates/peelbit-render) | 0.1.2 | 0 | Label config loader, layout engine and 1-bit PNG renderer for peelbit |
+| 2026-12-22 23:04:06 | [peelbit](https://crates.io/crates/peelbit) | 0.1.2 | 0 | Print-ready label PNGs for thermal label printers, at the printer's exact resol… |
+| 2026-12-22 23:07:47 | [verdigram](https://crates.io/crates/verdigram) | 0.1.0 | 0 | Telegram message formatting checker ported from the Bot API server |
+| 2026-12-22 23:09:48 | [lingxia-view-apple](https://crates.io/crates/lingxia-view-apple) | 0.40.0 | 0 | Apple (iOS and macOS) adapter for the LingXia GPU View host: presentation and p… |
+| 2026-12-22 23:10:09 | [abyss-watcher](https://crates.io/crates/abyss-watcher) | 0.2.0 | 0 | Terminal-based system monitor built with Rust and ratatui |
+| 2026-12-22 23:10:21 | [primateria-format-pdf](https://crates.io/crates/primateria-format-pdf) | 0.2.0 | 0 | PDF decoder (text) and encoder for the Primateria file converter |
+| 2026-12-22 23:14:19 | [iron-gallery](https://crates.io/crates/iron-gallery) | 0.6.0 | 0 | The Iron Engine UI gallery: every Material Design 3 component live, with its co… |
+| 2026-12-22 23:14:35 | [mailops-core](https://crates.io/crates/mailops-core) | 20261222.0.3 | 0 | Configuration, validation, provider traits and deterministic planning for MailO… |
+| 2026-12-22 23:14:37 | [mailops-provider](https://crates.io/crates/mailops-provider) | 20261222.0.3 | 0 | Email provider adapters and credential handling for MailOps. |
+| 2026-12-22 23:14:38 | [mailops](https://crates.io/crates/mailops) | 20261222.0.3 | 0 | Email as Code. Inspect, audit and reconcile email aliases and routing from TOML. |
+| 2026-12-22 23:20:52 | [primateria-format-svg](https://crates.io/crates/primateria-format-svg) | 0.2.0 | 0 | SVG decoder, drawing vector images as pixels, for the Primateria file converter |
 
 ## Data source
 
