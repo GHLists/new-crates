@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T11:19:44.43906Z,patchit-classfile,0.2.0,0,0,https://github.com/sqlerrorthing/patchit,Zero-copy Java class file reader and ASM-style bytecode tree with a writer
+2026-12-22T11:19:45.347831Z,patchit-mappings,0.2.0,0,0,https://github.com/sqlerrorthing/patchit,"Java obfuscation mappings (Tiny v1/v2, ProGuard, SRG, TSRG v1/v2): parsing, merging and remapping of class, member and descriptor names"
+2026-12-22T11:19:47.848014Z,patchit-bindgen,0.2.0,0,0,https://github.com/sqlerrorthing/patchit,"Generates patchit/jni bindings to Java classes from jars, with obfuscation mappings applied at build time"
+2026-12-22T11:19:49.159353Z,patchit-inject,0.2.0,0,0,https://github.com/sqlerrorthing/patchit,"Mixin-style bytecode injection core: injection points, injectors and the class transformer"
+2026-12-22T11:19:49.884007Z,patchit-macros,0.2.0,0,0,https://github.com/sqlerrorthing/patchit,"Attribute macros of patchit: #[mixin], #[mixin_impl] and the injector attributes"
+2026-12-22T11:20:01.8307Z,reforge-lintian-numpy-abi,0.1.0,0,0,,Check Debian Python extension metadata for the Lintian missing NumPy ABI dependency diagnostic.
+2026-12-22T11:21:30.538571Z,apostle-sqldb,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T11:24:31.553774Z,logolig-core,1.34.0,0,0,https://github.com/nabbisen/logolig,Pure domain types and image processing services for logolig (no GUI).
+2026-12-22T11:24:45.660267Z,patchit,0.2.0,0,0,https://github.com/sqlerrorthing/patchit,Mixin-style patching of JVM classes with handlers written in Rust
+2026-12-22T11:27:37.541972Z,xgboost-infer,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,Pure-Rust XGBoost inference: load XGBoost JSON model dumps and predict with identical results ??? no libxgboost C++ dependency.
+2026-12-22T11:28:47.642639Z,elyld-elf,1.0.0,0,0,https://github.com/tyler274/ElyLD,ELF linking support for ElyLD
+2026-12-22T11:29:33.620346Z,m-parser-gui,0.1.2,0,0,https://github.com/retepmwita/m-parser,Desktop application to filter and export Safaricom M-Pesa PDF statements.
+2026-12-22T11:30:45.220489Z,reforge-lintian-perlapi,0.1.0,0,0,,Detect Debian Perl shared objects and missing perlapi dependencies using Lintian file and relationship rules.
+2026-12-22T11:31:05.160662Z,moleculer-rs-openapi,0.1.0,0,0,https://github.com/hotdream1990/moleculer-rs,OpenAPI 3.1 document and Swagger UI for moleculer-rs and Moleculer gateways.
+2026-12-22T11:31:40.241543Z,apostle-sso,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T11:33:12.561052Z,agendelion,0.1.0,0,0,,Manage your agent sessions on an interactive 3D dandelion flower
+2026-12-22T11:36:34.132802Z,leib,0.0.0,0,0,,An agent harness written in Rust
+2026-12-22T11:39:35.411874Z,reforge-lintian-r-site,0.1.0,0,0,,List Debian R site libraries and report missing r-api dependencies using Lintian installed paths and dependency clauses.
+2026-12-22T11:40:07.224992Z,product-os-relay-transport,0.1.1,0,0,https://github.com/eremyjay/product-os,Authenticated QUIC streams and datagrams for Product OS Relay.
+2026-12-22T11:40:25.851916Z,elyld-macho,1.0.0,0,0,https://github.com/tyler274/ElyLD,Mach-O linking support for ElyLD
+2026-12-22T11:41:57.45264Z,apostle-wgpsk,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T11:44:21.017329Z,zan-errors,0.0.5,0,0,https://github.com/tamnd/zan,Error codes and diagnostics for zan.
+2026-12-22T11:44:22.832337Z,zan-fs,0.0.5,0,0,https://github.com/tamnd/zan,"Atomic writes, file locks and link modes for zan."
+2026-12-22T11:44:24.65141Z,zan-hash,0.0.5,0,0,https://github.com/tamnd/zan,"Lake's MurmurHash64A trace hashes, ported to Rust."
+2026-12-22T11:44:26.468373Z,zan-http,0.0.5,0,0,https://github.com/tamnd/zan,"The HTTP client of zan: retries, resume, stall checks and strict redirects."
+2026-12-22T11:44:28.103001Z,zan-imports,0.0.5,0,0,https://github.com/tamnd/zan,Lean names and a port of the import header parser of Lean.
+2026-12-22T11:46:30.456257Z,zan-manifest,0.0.5,0,0,https://github.com/tamnd/zan,Read lake-manifest.json as Lake reads it.
+2026-12-22T11:47:06.457256Z,libsixseven-ui,0.1.0,0,0,,"Slint windows, theme integration, chart controller and component source library"
+2026-12-22T11:48:03.223463Z,libsixseven-runtime,0.1.0,0,0,,"Application lifecycle, Tokio integration, live diagnostics and Rust extension registry"
+2026-12-22T11:48:59.38657Z,libsixseven,0.1.0,0,0,,A Slint-based Rust UI framework with optional wgpu graphics
+2026-12-22T11:49:50.655591Z,reforge-lintian-perl4,0.1.0,0,0,,"Find Perl 4 library loads in Debian installed scripts using Lintian path, interpreter and prerequisite rules."
+2026-12-22T11:50:13.968774Z,toshi-sandbox-cli,0.3.0,0,0,https://github.com/toshicloud/sandbox,Run commands under bubblewrap or macOS Seatbelt
+2026-12-22T11:50:45.461989Z,noira,0.0.7,0,0,https://github.com/kynthesis/Noira,"An open-source, AI-first programming language for games, built on Rust for NoirEngine."
+2026-12-22T11:51:41.795473Z,apostle-exit,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T11:52:09.023338Z,elyld-wasm,1.0.0,0,0,https://github.com/tyler274/ElyLD,WebAssembly linking support for ElyLD
+2026-12-22T11:54:40.331585Z,create-gpui-starter,0.1.0,0,0,https://github.com/freeoxide/gpui-starter,Generate a GPUI desktop app with the gpui-starter modules you pick
+2026-12-22T11:56:14.516829Z,bald-stable-buckets,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T11:56:35.719351Z,zan-store,0.0.5,0,0,https://github.com/tamnd/zan,"The content-addressed store of zan: objects, trees and atomic publish."
+2026-12-22T12:00:05.712279Z,reforge-lintian-built-using,0.1.0,0,0,,Locate the first invalid rendered clause in Debian Built-Using and Static-Built-Using fields using Lintian rules.
+2026-12-22T12:01:04.573289Z,obs-export,0.1.0,0,0,https://github.com/WyattAu/obs-kit,"OTLP-JSON span export and Prometheus text metric exposition for the observability plane (encoding only, no transport)"
+2026-12-22T12:03:24.793153Z,diister-core-protocol-service,0.0.0,0,0,https://github.com/diister-dev/core.protocol-service,"Placeholder, use a later version"
+2026-12-22T12:04:03.997009Z,libelyld,1.0.0,0,0,https://github.com/tyler274/ElyLD,A library that provides a fast linker for Linux and WebAssembly
+2026-12-22T12:04:35.786643Z,cmake-guru,0.1.0,0,0,https://github.com/cmake-guru/cmake-guru,A CMake language analyzer
+2026-12-22T12:06:41.695379Z,zan-cache-lake,0.0.5,0,0,https://github.com/tamnd/zan,Download build outputs from a Lake cache service (Reservoir or S3) into zan's store and Lake's cache.
+2026-12-22T12:07:06.600123Z,scoville,0.1.0-alpha.1,0,0,https://github.com/ToolzOfTheRaven/scoville,"Scoville: one spicy common API for AI inference providers (Anthropic, OpenRouter, Copilot, llama.cpp, Strata, and OpenAI-compatible local servers)."
+2026-12-22T12:08:02.082739Z,klyvren-format,0.1.0-alpha.1,0,0,https://github.com/UTSAVS26/Klyvren,"Klyvren wire format (experimental, not audited)"
+2026-12-22T12:08:05.411805Z,klyvren-core,0.1.0-alpha.1,0,0,https://github.com/UTSAVS26/Klyvren,"Klyvren core: misuse-resistant cryptographic toolkit (experimental, not audited)"
+2026-12-22T12:08:08.735588Z,klyvren,0.1.0-alpha.1,0,0,https://github.com/UTSAVS26/Klyvren,"Klyvren: a small, hard-to-misuse cryptography toolkit (experimental, not audited)"
+2026-12-22T12:08:09.830972Z,klyvren-cli,0.1.0-alpha.1,0,0,https://github.com/UTSAVS26/Klyvren,"Klyvren command-line tool: seal, open, hash, sign and verify (experimental, not audited)"
+2026-12-22T12:09:14.382888Z,hitokoto-bundle-schema,1.0.0,0,0,https://github.com/hitokoto-osc/sentence-generator,Serde types and JSON serialization for Hitokoto v1 sentence bundles
+2026-12-22T12:09:21.738475Z,hitokoto-bundle-parser,0.1.0,0,0,https://github.com/hitokoto-osc/sentence-generator,"Streaming parser for Hitokoto sentence bundles from readers, directories and HTTP"
+2026-12-22T12:10:15.343299Z,reforge-lintian-dh-sequencer,0.1.0,0,0,,"Detect Debian rules files without a recognized dh sequencer invocation using Lintian recipe, Cabal and CDBS checks."
+2026-12-22T12:11:49.793726Z,kumoba-vmm,0.23.0,0,0,https://github.com/Parassharmaa/kumoba,In-tree Verus-verified Rust VMM for kumoba Linux sandboxes
+2026-12-22T12:12:04.575329Z,hiasync-macros,0.6.10,0,0,https://gitcode.com/xuanwu/hiasync,Procedural macros for hiasync: the #[task] static task attribute
+2026-12-22T12:12:58.448371Z,qroute,0.1.0,0,0,https://github.com/hongkongkiwi-ai-lab/ai-browser-search,"Zero-hosting single-binary local smart search router with deterministic rules, local semantic matching, privacy firewall, and ultra-fast LLM fallback"
+2026-12-22T12:14:23.480633Z,gpui-starter,0.1.0,0,0,https://github.com/freeoxide/gpui-starter,Generate a GPUI desktop app with the gpui-starter modules you pick
+2026-12-22T12:15:29.03859Z,ala-process-shape,0.4.0,0,0,https://tangled.org/beeauvin.com/ala,"A process of à la's as plain data, and the check that it is one. Not for programs: use ala."
+2026-12-22T12:16:08.596404Z,rdd-db-core,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Formato de documento RDoc, tipos base y codec del motor rdd-db."
+2026-12-22T12:16:25.927999Z,elyld,1.0.0,0,0,https://github.com/tyler274/ElyLD,A parallel linker for Linux ELF with optional WebAssembly support
+2026-12-22T12:16:47.84428Z,zan-cache-mathlib,0.0.5,0,0,https://github.com/tamnd/zan,Get the Mathlib build cache as `lake exe cache get` does.
+2026-12-22T12:18:17.178782Z,fastrust-cli,0.3.0,0,0,https://github.com/pclemente/fastrust-api,Develop with automatic rebuilds or run a FastRust release server
+2026-12-22T12:18:17.752312Z,fastrust-macros,0.3.0,0,0,https://github.com/pclemente/fastrust-api,Endpoint attribute macros for the FastRust HTTP framework
+2026-12-22T12:18:19.946867Z,fastrust-api,0.3.0,0,0,https://github.com/pclemente/fastrust-api,"Typed Rust APIs with request validation and OpenAPI, built on axum."
+2026-12-22T12:19:43.334379Z,np-motor,0.1.0,0,0,https://github.com/Porcoiberico/hiper-library-np-complete,Hiper library for NP-Complete problems: motor genérico de metaheurísticas híbridas (LS/Tabu/GLS/VNS/Memético) con selección adaptativa por RL
+2026-12-22T12:21:14.216429Z,rdd-db-proto,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Frames, mensajes y codec del protocolo binario del motor rdd-db (M5)."
+2026-12-22T12:21:25.770822Z,reforge-lintian-ocaml-interface,0.1.0,0,0,,Find OCaml .cmi files missing sibling sources in Debian package inventories using the Lintian Dune naming rule.
+2026-12-22T12:23:00.595144Z,obziv,0.1.0,0,0,https://github.com/INNOVION-LABS/obziv-sdk-rust,"Official Rust SDK for Obziv observability, distributed tracing, and AI monitoring"
