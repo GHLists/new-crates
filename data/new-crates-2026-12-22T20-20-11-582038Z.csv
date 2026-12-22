@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T19:20:41.878567Z,krapfli-opt,0.1.1,0,0,https://github.com/ymeadows/krapfli,IR-to-IR optimizers for the krapfli Brotli encoder
+2026-12-22T19:21:33.723032Z,viseme-core,0.1.0,0,0,https://github.com/jvastola/viseme-core,"Engine-independent, allocation-free 15-viseme weights from short mono PCM frames"
+2026-12-22T19:21:46.628475Z,xdg-sound-theme,0.2.1,0,0,https://github.com/Elizafox/xdg-sound-theme,Resolve and play event sounds using XDG sound themes
+2026-12-22T19:21:54.676228Z,inkterm,0.1.0,0,0,https://github.com/hellblazeerr/inkterm,"A keyboard-driven terminal reader for ebooks, documents and comics"
+2026-12-22T19:23:31.463269Z,renew-world,0.3.0,0,0,https://github.com/renew-engine/renew,"The gameplay object layer: entities, components, queries, events, a 3D hierarchy and an ordered schedule"
+2026-12-22T19:23:34.339707Z,mujoco-rs_ai,8.3.1+mj-4.2.0,0,0,https://github.com/InzLukaszFuszara/mujoco-rs,"A high-level Rust wrapper around the MuJoCo 4.2 C library, with a native viewer. Unofficial fork of mujoco-rs."
+2026-12-22T19:23:53.202068Z,anser-solve,0.0.1,0,0,https://github.com/flyover-ai/anser,Answer-set solver algorithms for the Anser ASP toolchain
+2026-12-22T19:26:36.73693Z,pravel-websockets,0.1.0,0,0,https://github.com/praveldev/websockets,"WebSocket gateways for pravel, the counterpart of @nestjs/websockets with @nestjs/platform-ws"
+2026-12-22T19:30:53.800401Z,krapfli-cli,0.1.1,0,0,https://github.com/ymeadows/krapfli,Command-line interface for the krapfli ultra-high-effort Brotli encoder
+2026-12-22T19:32:15.756761Z,coreflow-attest,0.1.1,0,0,https://github.com/r-json/CoreFlow,"Verify issuer-signed off-chain claims inside Soroban contracts: Ed25519 claims, issuer registry, replay protection."
+2026-12-22T19:32:28.310834Z,genmate-datamodels,0.0.0,0,0,,Placeholder that reserves the name. The real crate starts at 41.3.0.
+2026-12-22T19:33:51.842161Z,renew-app,0.3.0,0,0,https://github.com/renew-engine/renew,"The application shell: window, device, fixed-step loop, input, audio and the frame, behind one runner"
+2026-12-22T19:34:10.865247Z,anser-pass,0.0.1,0,0,https://github.com/flyover-ai/anser,Pass pipeline infrastructure for the Anser ASP toolchain
+2026-12-22T19:34:39.227526Z,corrmatch-cli,0.3.0,0,0,https://github.com/VitalyVorobyev/corrmatch-rs,CLI tool for corrmatch (JSON config driven)
+2026-12-22T19:35:17.249757Z,hole,0.1.0,0,0,https://github.com/0xhappyboy/hole,"A P2P library with NAT hole punching, relay, and discovery for direct connections."
+2026-12-22T19:36:22.601503Z,skills-installer,0.0.1,0,0,,A Rust port of the skills CLI. This version is a placeholder: the first real release is 0.1.0.
+2026-12-22T19:37:06.78284Z,pravel-auth,0.1.0,0,0,https://github.com/praveldev/auth,"Authentication for pravel: JWT, passwords, guards and roles, the counterpart of @nestjs/jwt and @nestjs/passport"
+2026-12-22T19:37:47.570175Z,imagia-extras,0.1.0,0,0,https://github.com/qarmin/imagia,"Decoders and encoders of rare image formats (PCX, SGI, Sun, XPM, FITS, NRRD, retro computer formats and more) for imagia, pure Rust"
+2026-12-22T19:43:33.481915Z,renew-net,0.3.0,0,0,https://github.com/renew-engine/renew,"Transport-independent multiplayer protocols for lockstep, reliable datagrams, snapshot replication, prediction, reconciliation and rollback"
+2026-12-22T19:44:28.476161Z,anser-cli,0.0.1,0,0,https://github.com/flyover-ai/anser,Command-line interface for the Anser ASP toolchain
+2026-12-22T19:47:29.129071Z,pravel-throttler,0.1.0,0,0,https://github.com/praveldev/throttler,"Rate limits for pravel, the counterpart of @nestjs/throttler"
+2026-12-22T19:53:32.473203Z,renew-ai,0.3.0,0,0,https://github.com/renew-engine/renew,"Deterministic decision making: behaviour trees, utility selection, state machines, goal planning, environment queries, blackboards and perception"
+2026-12-22T19:53:51.720309Z,isotrip,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Initial placeholder for isotrip.
+2026-12-22T19:54:45.884339Z,anser-py,0.0.1,0,0,https://github.com/flyover-ai/anser,Python bindings (PyO3 bridge) for the Anser ASP toolchain
+2026-12-22T19:57:56.288596Z,pravel-openapi,0.1.0,0,0,,"OpenAPI documents and Swagger UI for pravel, the counterpart of @nestjs/swagger"
+2026-12-22T19:59:31.806151Z,docbake-fonts-academic,1.0.0,0,0,https://github.com/growler/docbake,"Font files of the docbake font set `academic`: PT Serif, PT Sans, and PT Mono"
+2026-12-22T19:59:32.752048Z,docbake-fonts-contemporary,1.0.0,0,0,https://github.com/growler/docbake,"Font files of the docbake font set `contemporary`: Literata, Inter, and Fira Code"
+2026-12-22T19:59:33.146647Z,docbake-fonts-corporate,1.0.0,0,0,https://github.com/growler/docbake,"Font files of the docbake font set `corporate`: IBM Plex Serif, IBM Plex Sans, and IBM Plex Mono"
+2026-12-22T19:59:34.086311Z,docbake-fonts-neutral,1.0.0,0,0,https://github.com/growler/docbake,"Font files of the docbake font set `neutral`: Noto Serif, Noto Sans, and Noto Sans Mono"
+2026-12-22T19:59:34.605205Z,docbake-fonts-versatile,1.0.0,0,0,https://github.com/growler/docbake,"Font files of the docbake font set `versatile`: Source Serif 4, Source Sans 3, and Source Code Pro"
+2026-12-22T20:03:33.765052Z,renew-rigid,0.3.0,0,0,https://github.com/renew-engine/renew,"Deterministic 3D rigid-body physics with fixed-point contacts, joints, breakable welds, spatial queries and continuous collision detection"
+2026-12-22T20:04:51.764683Z,rasp-write,0.1.6,0,0,https://github.com/pulkitxm/rasp,"Replaces a file in one step, or leaves it alone"
+2026-12-22T20:05:03.044209Z,anser-lsp,0.0.1,0,0,https://github.com/flyover-ai/anser,Language Server Protocol implementation for the Anser ASP toolchain
+2026-12-22T20:07:46.305193Z,rasp-go,0.1.6,0,0,https://github.com/pulkitxm/rasp,"A Go parser, formatter and vet checks with the exact output of gofmt and go vet"
+2026-12-22T20:08:04.667938Z,spent,0.1.0,0,0,https://github.com/tomismeta/spent,API write deduplication for agents
+2026-12-22T20:08:20.236773Z,pravel-cache,0.1.0,0,0,https://github.com/praveldev/cache,"A cache for values and answers of pravel, the counterpart of @nestjs/cache-manager"
+2026-12-22T20:09:30.763657Z,rasp-ruff,0.1.6,0,0,https://github.com/pulkitxm/rasp,"The ruff command line app behind rasp fmt and rasp lint, vendored from ruff 0.17.7 for rasp"
+2026-12-22T20:12:15.848964Z,media_devices,0.1.1,0,0,https://git.federated.nexus/boring-webrtc/media_devices,"The microphones, speakers and cameras a device has, and when they change, on every platform, without asking to use them"
+2026-12-22T20:13:20.616143Z,bald-layout-bin-merge-parts,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T20:13:23.896531Z,bald-script-class-spill-types,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T20:13:39.418515Z,renew-character,0.3.0,0,0,https://github.com/renew-engine/renew,"Kinematic character movement over the rigid-body world: sweeps, sliding, steps, slopes, ground snapping and moving platforms"
+2026-12-22T20:14:44.407604Z,qazan-core,0.1.0,0,0,https://github.com/jedragons/qazan,Core report types and atomic output publication utilities for Qazan
+2026-12-22T20:14:47.022906Z,qazan-aseprite,0.1.0,0,0,https://github.com/jedragons/qazan,Aseprite sprite rendering and texture atlas exporter for Qazan
+2026-12-22T20:14:47.642553Z,qazan-blender,0.1.0,0,0,https://github.com/jedragons/qazan,Blender mesh-to-GLB exporter for Qazan
+2026-12-22T20:14:48.521562Z,qazan-famistudio,0.1.0,0,0,https://github.com/jedragons/qazan,FamiStudio project inspector and audio exporter for Qazan
+2026-12-22T20:14:49.474071Z,qazan-glsl,0.1.0,0,0,https://github.com/jedragons/qazan,"GLSL shader preprocessor, validator, and depfile generator for Qazan"
+2026-12-22T20:18:41.404826Z,wsbuilder,0.1.0,0,0,https://github.com/jorgelsc-dev/wsbuilder,"Framework web en Rust sin dependencias: HTTP/1.1, HTTP/2, HTTP/3, WebSocket, TLS 1.3 poscuantico, ORM SQLite y LLM locales."
+2026-12-22T20:18:47.216551Z,pravel-queue,0.1.0,0,0,https://github.com/praveldev/queue,"Job queues for pravel on Redis, the counterpart of @nestjs/bullmq"
+2026-12-22T20:20:00.259004Z,secret-file-keyring-store,1.0.0,0,0,https://github.com/open-source-cooperative/secret-file-keyring-store.git,Secret-encrypted file credential store for keyring
