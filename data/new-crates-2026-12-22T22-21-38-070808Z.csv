@@ -1,0 +1,46 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T21:23:45.525446Z,renew-model,0.3.0,0,0,https://github.com/renew-engine/renew,"Puts an imported glTF scene on screen: render meshes, materials and textures, the node hierarchy as a skeleton, clips, and skinning palettes per frame"
+2026-12-22T21:27:37.197042Z,trammel-ir,0.1.0,0,0,https://github.com/david-engelmann/trammel,"Big-endian CRC32C-verified TrammelIR v1 bytecode definitions, codec, and validator"
+2026-12-22T21:30:50.718082Z,kernoid-http,0.0.0,0,0,https://github.com/kernoid/kernoid,Reserved for kernoid – kernoid's HTTP/1.1 client on tokio and rustls. The first release follows.
+2026-12-22T21:30:58.752019Z,kernoid-db,0.0.0,0,0,https://github.com/kernoid/kernoid,Reserved for kernoid – one database interface with adapters for PostgreSQL and SQLite. The first release follows.
+2026-12-22T21:31:31.079538Z,nui-carbon,0.1.0,0,0,https://github.com/kindkitchen/nui-carbon,Shared terminal sessions driven by KDL state and layered decoration
+2026-12-22T21:33:40.613315Z,renew-l10n,0.3.0,0,0,https://github.com/renew-engine/renew,"Localised text: string tables, fallback chains, plurals and argument formatting"
+2026-12-22T21:34:51.685551Z,quicst-crypto,0.5.0,0,0,https://github.com/mondain/quicst,"QUIC packet protection (RFC 9001): initial secrets, AEAD, header protection, key update, retry integrity."
+2026-12-22T21:34:52.110562Z,quicst-recovery,0.5.0,0,0,https://github.com/mondain/quicst,"QUIC loss detection and congestion control (RFC 9002), sans-I/O."
+2026-12-22T21:34:52.838912Z,quicst-udp,0.5.0,0,0,https://github.com/mondain/quicst,"Batched UDP I/O for QUIC drivers: Linux GSO/GRO, std fallback elsewhere."
+2026-12-22T21:34:53.418479Z,quicst-wire,0.5.0,0,0,https://github.com/mondain/quicst,"QUIC wire formats (RFC 9000, RFC 9221): varints, headers, frames, transport parameters. no_std, no dependencies."
+2026-12-22T21:34:54.416658Z,quicst-proto,0.5.0,0,0,https://github.com/mondain/quicst,"Sans-I/O QUIC connection state machine built on quicst-wire, quicst-crypto and quicst-recovery."
+2026-12-22T21:36:11.378545Z,arma-file-formats,0.1.0,0,0,https://github.com/arma-tools/arma-file-formats-rs,Pure rust implementation of most of the Real Virtuality & Enfusion file formats.
+2026-12-22T21:36:13.106343Z,arma-file-formats-cli,0.1.0,0,0,https://github.com/arma-tools/arma-file-formats-rs,Command line tool and MCP server to look into Real Virtuality & Enfusion files
+2026-12-22T21:37:10.721546Z,reforge-dpkg-changelog-summary,0.1.0,0,0,,"Combine Urgency, Closes and Changes across selected Debian changelog entries in dpkg format."
+2026-12-22T21:40:30.647495Z,queria-macros,0.1.0,0,0,https://github.com/Levyks/queria,The macros of queria
+2026-12-22T21:40:39.393105Z,queria,0.1.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries for Rust. Use it through a database adapter such as queria-trixdb.
+2026-12-22T21:40:47.166704Z,queria-mysql-dialect,0.1.0,0,0,https://github.com/Levyks/queria,What queria's adapters for MySQL and TrixDB share
+2026-12-22T21:40:54.944782Z,queria-trixdb,0.1.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries on TrixDB
+2026-12-22T21:41:04.376551Z,queria-mysql,0.1.0,0,0,https://github.com/Levyks/queria,LINQ-style typed queries on MySQL
+2026-12-22T21:44:21.870056Z,trammel-bpe,0.1.0,0,0,https://github.com/david-engelmann/trammel,Byte-level BPE vocabulary radix trie with hierarchical u64 bitsets for sub-40us masking
+2026-12-22T21:45:13.564412Z,quicst-driver,0.5.0,0,0,https://github.com/mondain/quicst,"Blocking UDP driver for the sans-I/O quicst-proto engine: batching (GSO/GRO), pacing wakeups and timers"
+2026-12-22T21:47:35.477118Z,scitt-client,0.1.0-alpha.1,0,0,https://github.com/NormB/scitt-server,"Experimental. A command and a small library that sign statements about files, register them with a SCITT transparency service over HTTPS, and check the receipts."
+2026-12-22T21:51:34.247187Z,ccvcslib-data,1.3.0,0,0,https://github.com/codedaptive/ccvcslib,"ccvcslib's plain data values; a layer of ccvcslib, used through ccvcslib only."
+2026-12-22T21:51:35.755195Z,ccvcslib-api,1.3.0,0,0,https://github.com/codedaptive/ccvcslib,"ccvcslib's version-control interfaces; a layer of ccvcslib, used through ccvcslib only."
+2026-12-22T21:51:36.118871Z,ccvcslib-run-api,1.3.0,0,0,https://github.com/codedaptive/ccvcslib,"ccvcslib's git request and reply values; a layer of ccvcslib, used through ccvcslib only."
+2026-12-22T21:51:36.663874Z,ccvcslib-text,1.3.0,0,0,https://github.com/codedaptive/ccvcslib,"ccvcslib's pure text and path helpers; a layer of ccvcslib, used through ccvcslib only."
+2026-12-22T21:51:37.705405Z,ccvcslib-git-run,1.3.0,0,0,https://github.com/codedaptive/ccvcslib,"ccvcslib's git process runner; a layer of ccvcslib, used through ccvcslib only."
+2026-12-22T21:51:53.716156Z,queria-cli,0.1.0,0,0,https://github.com/Levyks/queria,Writes Rust structs for the tables that SQL migrations make
+2026-12-22T21:54:47.197568Z,jmap-ical,0.9.0,0,0,https://github.com/muelli/evolution-jmap,"Converts JMAP calendar events (JSCalendar) to iCalendar and back: recurrence rules and exceptions, time zones, alarms, attendees, attachments, scheduling messages, and free/busy times. Tells you whic…"
+2026-12-22T21:54:52.27498Z,jmap-vcard,0.9.0,0,0,https://github.com/muelli/evolution-jmap,"Converts JMAP contacts (JSContact) to vCard 3.0, and vCard 2.1, 3.0, and 4.0 to JMAP contacts: names, phones, addresses, photos, keys, and contact lists. Tells you which data vCard cannot show, so th…"
+2026-12-22T21:55:45.255919Z,quicst-wt,0.5.0,0,0,https://github.com/mondain/quicst,"WebTransport over HTTP/3 (drafts 02, 16, 17) on the quicst engine, sans-I/O."
+2026-12-22T21:57:50.045098Z,cargo-ward,0.4.0,0,0,https://github.com/klarionsh/cargo-ward,"Fast deterministic taint, dominator-tree auth and security verifier for Rust codebases (70 CWE rules, 900+ crate & secret matchers)"
+2026-12-22T21:58:28.523386Z,descoped-llm-client-otel,0.3.0,0,0,https://github.com/descoped/llm-client,OpenTelemetry traces and metrics for descoped-llm-client.
+2026-12-22T21:59:21.356264Z,ccvcslib-questions,1.3.0,0,0,https://github.com/codedaptive/ccvcslib,"ccvcslib's version-control question logic; a layer of ccvcslib, used through ccvcslib only."
+2026-12-22T22:01:54.32276Z,seikika-facts,0.0.0,0,0,https://github.com/seikika/seikika,Reserved name for Seikika's checkout measurement utility. No API.
+2026-12-22T22:02:50.5424Z,scitt-server,0.1.0-alpha.1,0,0,https://github.com/NormB/scitt-server,"Experimental. A small SCITT transparency service: it records signed statements in a log that can only grow, and answers with receipts that can be checked offline."
+2026-12-22T22:02:53.675548Z,nil-xbps,1.0.0,0,0,https://github.com/s0ra-s-vibecoded-slop/nil,A parallel xbps helper with an interactive fzf picker
+2026-12-22T22:05:13.230566Z,quicst-capi,0.5.0,0,0,https://github.com/mondain/quicst,"C API for the quicst QUIC engine: polling, no callbacks, with an optional built-in UDP driver"
+2026-12-22T22:07:47.214006Z,bald-file-ranges,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T22:10:43.28885Z,turk-ml,0.5.0,0,0,https://github.com/SphereXLabs/turk-ml-framework,"TÜRK: Türkçe yapay zeka dili ve sinir ağı kütüphanesi — Türkçe DSL, LSTM/GRU/dikkat, Türkçe BPE tokenizer, WASM playground"
+2026-12-22T22:11:55.155137Z,miracledb-protocol,1.0.0,0,0,,"MiracleDB — wire format of the native protocol (frames and CBOR messages), shared by the server and the client SDKs"
+2026-12-22T22:12:43.73232Z,miracledb-client,1.0.0,0,0,,"Official async Rust client for MiracleDB, the SQL database that keeps every version of every row"
+2026-12-22T22:13:09.801721Z,staged-physics,0.1.0,0,0,https://github.com/dingyisun0101/staged-physics,"Composable physical state, laws, interactions and evolution over staged mathematics"
+2026-12-22T22:15:12.865068Z,quicst,0.5.0,0,0,https://github.com/mondain/quicst,"A small QUIC v1 library: a sans-I/O engine, a UDP driver and WebTransport"
+2026-12-22T22:16:12.393742Z,modernize-battery-pack,0.1.0,0,0,https://github.com/AndyGauge/cargo-modernize,"Modernize a Rust crate: cargo-modernize finds ecosystem upgrades, std replacements and edition work; this pack curates the modern defaults it recommends"
