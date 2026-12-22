@@ -1,0 +1,92 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T07:21:56.588101Z,durable-ui,0.2.0,0,0,https://github.com/shellrean/durable-engine-rs,Embedded web monitoring UI and HTTP API for durable-engine
+2026-12-22T07:25:47.656406Z,vecmedian,0.1.0,0,0,https://gitlab.com/jrsrp/sys/eors_workspace,NA-aware Weber / L1 vector median over a banded image stack
+2026-12-22T07:27:45.097702Z,fractional_cover,0.1.0,0,0,https://gitlab.com/jrsrp/themes/cover/fractionalcover3_rs,"Fractional-cover unmixing of Sentinel-2 reflectance with the JRSRP TFLite models (photosynthetic vegetation, dry vegetation, bare soil). Pure-Rust inference through tract; no C++ runtime."
+2026-12-22T07:27:50.413797Z,ethscriptions-sdk,0.1.0,0,0,https://github.com/tunnckoCoreHQ/ethscriptions-rust,"A library to inscribe, read, and validate Ethscriptions."
+2026-12-22T07:27:52.157843Z,ethscriptions,0.1.0,0,0,https://github.com/tunnckoCoreHQ/ethscriptions-rust,"The CLI eths, to inscribe, read, and validate Ethscriptions."
+2026-12-22T07:28:15.926668Z,archmonitor-lang-csharp,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,C# frontend for archMonitor
+2026-12-22T07:28:18.116755Z,archmonitor-lang-go,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Go frontend for archMonitor
+2026-12-22T07:28:20.208072Z,archmonitor-lang-java,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Java frontend for archMonitor
+2026-12-22T07:28:22.314195Z,archmonitor-lang-javascript,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,JavaScript frontend for archMonitor
+2026-12-22T07:28:24.513435Z,archmonitor-lang-kotlin,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Kotlin frontend for archMonitor
+2026-12-22T07:28:30.654473Z,eors-dl,0.1.0,0,0,https://gitlab.com/jrsrp/sys/eors_workspace,"EORS deep-learning layer — ML encoders, SSL objectives, MAE pretraining and cube assembly/storage. Sits on the tch-free `eors` geospatial base."
+2026-12-22T07:30:05.0017Z,reforge-lintian-embedded-pear,0.1.0,0,0,,"Detect possible embedded PEAR modules in Debian packages using Lintian path, provider and content rules."
+2026-12-22T07:31:23.619706Z,react-native-uuid,3.1.0,0,0,https://github.com/eugenehp/react-native-uuid,"RFC 9562 UUIDs (v1, v3, v4, v5, v6, v7) with the same output as the react-native-uuid and uuid npm packages."
+2026-12-22T07:33:29.442329Z,symsrvkit,0.0.1,0,0,https://github.com/b1tninja-labs/symsrvkit,Caching symbol-server proxy with an MCP interface (name reserved; the full crate is coming from b1tninja-labs)
+2026-12-22T07:34:26.106495Z,eors-cli,0.1.0,0,0,https://gitlab.com/jrsrp/sys/eors_workspace,EORS remote-sensing CLI — raster and vector utilities
+2026-12-22T07:35:10.139024Z,nucleus-tls-client,0.1.0,0,0,https://github.com/davidsarosi92/nucleus,"TLS for nucleus's Rust client, over rustls (MIT, as the client is)"
+2026-12-22T07:35:15.909787Z,opcs-core,0.3.0,0,0,https://github.com/opcs-rust/opcs-rust,"The logic of the opcs crate for OPCS-4: code parsing, chapters, overflow categories, sequencing rules from the National Clinical Coding Standards, and a release-file loader. Independent work; ships n…"
+2026-12-22T07:35:17.308016Z,opcs-fake,0.3.0,0,0,https://github.com/opcs-rust/opcs-rust,"Generate synthetic OPCS-4 coded episodes, for tests and demonstrations. Independent work; ships no classification content."
+2026-12-22T07:38:03.149383Z,text_to_emoji_fast,0.1.0,0,0,https://github.com/conbopk/text-to-emoji,A simple text to emoji converter
+2026-12-22T07:40:32.543489Z,grana-fault,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T07:40:41.096535Z,reforge-lintian-devhelp,0.1.0,0,0,,Find stray Devhelp documentation in Debian packages using Lintian search paths and installed link metadata.
+2026-12-22T07:40:50.802226Z,grana-noise,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T07:41:08.28342Z,grana-plugin-api,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T07:41:13.723108Z,grana-sync,0.3.0,0,0,https://github.com/formetaohy/Grana,Fallible locks that never resume on half-updated state
+2026-12-22T07:41:20.037561Z,grana-assign,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T07:42:07.647265Z,snomed-fake,0.64.0,0,0,https://github.com/snomed-rust/snomed-rust,"SNOMED® fake synthetic release generation: seeded, deterministic, fictional RF2 snapshots (concepts, descriptions, OWL axioms, inferred relationships from necessary normal form, language and simple r…"
+2026-12-22T07:42:22.762703Z,ucum-core,0.3.0,0,0,https://github.com/ucum-rust/ucum-rust,"The logic of the ucum crate: parse, validate, canonicalize, and convert UCUM (Unified Code for Units of Measure) expressions. Zero dependencies; embeds the unmodified official ucum-essence.xml table."
+2026-12-22T07:42:53.354995Z,mihound,2.3.0,0,0,https://github.com/DINGDANGMAOUP/mihound,Rust SDK for managing mihomo proxy services and building desktop clients. Successor to mihomo-rs.
+2026-12-22T07:43:35.382508Z,grana-checkpoint,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T07:43:53.484881Z,pearl-input,0.13.0,0,0,https://github.com/OverbearingPearl/pearl-tui,"Text input layout, completion and caret placement over pearl-text and its editors."
+2026-12-22T07:44:11.593317Z,loinc-core,0.4.0,0,0,https://github.com/loinc-rust/loinc-rust,"LOINC® for Rust: LOINC codes with mod-10 check digits, the six-axis term model, a Loinc.csv reader, and an in-memory term store with search."
+2026-12-22T07:44:19.429211Z,eors-dl-utils,0.1.0,0,0,https://gitlab.com/jrsrp/sys/eors_workspace,"EORS data-preparation and probing CLI — sampling, cube assembly, CubeStore maintenance, sidecars and representation probing"
+2026-12-22T07:44:23.582234Z,loinc-fake,0.4.0,0,0,https://github.com/loinc-rust/loinc-rust,"Seeded, deterministic, fictional LOINC®-shaped data: codes, Loinc.csv tables, and accessory files for tests, demos, and benchmarks."
+2026-12-22T07:48:47.642898Z,didgeridoo,0.4.0,0,0,https://github.com/merely-made/didgeridoo,Stackless Lua VM implemented in pure Rust; a fork of piccolo
+2026-12-22T07:49:48.786067Z,reforge-lintian-override-restrictions,0.1.0,0,0,,Report invalid architecture lists in parsed Debian Lintian overrides with ordered diagnostics for unknown tokens and mixed negation.
+2026-12-22T07:50:04.993773Z,apostle,0.0.1,0,0,,The Apostle component family. Proprietary; all rights reserved.
+2026-12-22T07:50:06.959317Z,apostle-agent-launch,0.0.1,0,0,,"The agent-launch component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T07:50:09.038481Z,apostle-async,0.0.1,0,0,,"The async component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T07:50:10.9751Z,apostle-audit,0.0.1,0,0,,"The audit component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T07:50:13.093122Z,apostle-auth,0.0.1,0,0,,"The auth component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T07:50:18.183975Z,polylint-rbcop-ruby-prism,2.3.0,0,0,https://github.com/costajohnt/rbcop,ruby-prism with the changes rbcop needs. Not a general-purpose copy: use ruby-prism
+2026-12-22T07:50:19.128496Z,robigo-collate-data,0.0.1,0,0,https://github.com/sims1253/robigo,"ICU 76.1's root collation and Unicode 16.0's canonical decompositions as ICU4X baked data, for robigo-text's collator (generated by scripts/collate-data.sh)."
+2026-12-22T07:50:19.951702Z,robigo-numerics,0.0.1,0,0,https://github.com/sims1253/robigo,"GNU R's numerical library (nmath) and long double arithmetic, ported to Rust; independent of robigo's object model."
+2026-12-22T07:50:20.446079Z,robigo-syntax,0.0.1,0,0,https://github.com/sims1253/robigo,"Lexer and parser for the R language, producing R-shaped syntax trees."
+2026-12-22T07:50:21.640734Z,robigo-text,0.0.1,0,0,https://github.com/sims1253/robigo,"GNU R's number and string formatting (format.c, printutils.c), ported to Rust over plain bytes and doubles; independent of robigo's object model."
+2026-12-22T07:50:53.326671Z,polylint-rbcop-rubydex,0.4.1,0,0,https://github.com/costajohnt/rbcop,"The Rust core of the rubydex gem, as rbcop uses it. Not a general-purpose copy: use rubydex"
+2026-12-22T07:51:09.762423Z,didgeridoo-util,0.4.0,0,0,https://github.com/merely-made/didgeridoo,Utilities for the `didgeridoo` library
+2026-12-22T07:51:53.086499Z,polylint-rbcop,0.4.1,0,0,https://github.com/polylint/polylint-rbcop,"Polylint's fork of rbcop, with a library API and Prism 2.x. Use the rbcop crate instead."
+2026-12-22T07:52:04.745148Z,grana-metric,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T07:54:26.867779Z,eors-dl-cli,0.1.0,0,0,https://gitlab.com/jrsrp/sys/eors_workspace,"EORS deep-learning CLI — encoder training, embedding and prediction"
+2026-12-22T07:54:52.680583Z,er7-core,0.1.0,0,0,https://github.com/er7-rust/er7-rust,"The logic of the er7 crate: parse, query, edit, and write HL7® v2 messages in the ER7 pipe-hat encoding, with zero dependencies. HL7®, and FHIR® are the registered trademarks of Health Level Seven In…"
+2026-12-22T07:54:56.910555Z,sourcier,0.0.0,0,0,https://github.com/antikkorps/sourcier,Finds sources on the web and returns passages with where they come from. Early stage: nothing to use yet.
+2026-12-22T07:56:15.069999Z,pearl-settings,0.13.0,0,0,https://github.com/OverbearingPearl/pearl-agent,The knobs the human may set while the work runs.
+2026-12-22T07:59:37.378817Z,fastforest,0.1.7,0,0,,Fast approximate-forest models in Rust with Python bindings
+2026-12-22T08:00:51.308589Z,reforge-lintian-no-code-sections,0.1.0,0,0,,Detect Debian static archives without qualifying nonempty ELF sections using the Lintian no-code-sections rule.
+2026-12-22T08:01:11.215596Z,apostle-core,0.0.1,0,0,,"The core component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T08:02:01.166583Z,pearl-cost,0.13.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"What a piece of work took, in tokens and in time."
+2026-12-22T08:02:04.558182Z,grana-artifact,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T08:04:15.388591Z,kessel-attest,0.1.0,0,0,https://github.com/AlakazamLabs/kessel-attest,"Offline verifier for the signed build statements of K5's compute build service (in-toto Statement v1, SLSA Provenance v1, DSSE) that checks a build machine's signature against its owner's signed key…"
+2026-12-22T08:04:26.1072Z,kessel-grid,0.1.0,0,0,https://github.com/AlakazamLabs/kessel-term,"Terminal grid model for remote rendering: snapshots and deltas of an alacritty_terminal Term, and a compact line model."
+2026-12-22T08:04:28.81568Z,kessel-wire,0.1.0,0,0,https://github.com/AlakazamLabs/kessel-term,"Compact binary wire format (""k1"") for terminal grid snapshots and deltas sent over a websocket."
+2026-12-22T08:04:31.725278Z,er7-fake,0.1.0,0,0,https://github.com/er7-rust/er7-rust,"Generate synthetic HL7® v2 messages in the ER7 encoding, for tests and demonstrations. HL7®, and FHIR® are the registered trademarks of Health Level Seven International and their use of these tradema…"
+2026-12-22T08:04:36.33148Z,kessel-pty,0.1.0,0,0,https://github.com/AlakazamLabs/kessel-term,A small per-user PTY host: owns terminal sessions in its own process so they survive restarts of the program that drives them.
+2026-12-22T08:06:11.241795Z,elymalloc,3.7.2,0,0,https://github.com/tyler274/ElyMalloc,"A no_std Rust allocator with GlobalAlloc support, thread-local heaps and arenas"
+2026-12-22T08:06:18.483791Z,elymalloc-atg-bounds,3.7.2,0,0,https://github.com/tyler274/ElyMalloc,"no_std safe formal model and differential profiler for ElyMalloc AAG/ATG time, space, fragmentation, and cross-CCD cut-rank bounds"
+2026-12-22T08:06:25.720827Z,vma-core,3.4.0,0,0,https://github.com/tyler274/ElyMalloc,Rust Vulkan Memory Allocator matching AMD VMA 3.4 C ABI
+2026-12-22T08:06:33.297307Z,elyld-error,1.0.0,0,0,https://github.com/tyler274/ElyLD,Error types and macros for ElyLD
+2026-12-22T08:06:40.899645Z,elyld-verify-kernels,1.0.0,0,0,https://github.com/tyler274/ElyLD,Pure algorithmic linker kernels verified with Kani bounded model checking
+2026-12-22T08:07:02.561623Z,pearl-gauge,0.13.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"What the window is holding, where the human can see it."
+2026-12-22T08:09:14.626247Z,blitz-protocol,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,"Core stateless MCP profile, validated values and SDK adapters"
+2026-12-22T08:10:03.601057Z,blitz-discovery,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,"Stateless discovery, server cards and deterministic tool catalogs"
+2026-12-22T08:10:50.611879Z,reforge-lintian-control-placement,0.1.0,0,0,,Find misplaced build prerequisites and repeated source fields in Debian binary control paragraphs with field-level line numbers.
+2026-12-22T08:10:52.466993Z,blitz-mrtr,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,Stateless multi round-trip requests and signed continuation claims
+2026-12-22T08:11:41.769914Z,blitz-observability,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,W3C trace context and bounded OpenTelemetry instrumentation
+2026-12-22T08:11:43.452273Z,apostle-crypto,0.0.1,0,0,,"The crypto component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T08:12:02.321602Z,grana-plan,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T08:12:32.68967Z,blitz-resources,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,"MCP resource routing, overflow, cache policy and subscriptions"
+2026-12-22T08:13:17.396493Z,ofch-core,0.2.0,0,0,https://github.com/oneAI-company/ofch,"Shared Rust core for OFCH CLI and OFCH Desktop (diagnostics, signing, provider & savings math)"
+2026-12-22T08:14:52.979595Z,schematron-core,0.22.0,0,0,https://github.com/schematron-rust/schematron-rust/tree/main/schematron-core,"The logic of the schematron crate: XML parser, XPath engine, Schematron compiler, validator, linter and SVRL. Most users want the schematron crate."
+2026-12-22T08:14:55.786322Z,pearl-git,0.13.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"Git facts Pearl stands on: worktrees, places, ignore rules and commits."
+2026-12-22T08:16:15.145731Z,format198x-nintendo-nes-tiles,0.1.0,0,0,https://github.com/format198x/format198x,"Nintendo NES tile patterns, nametables and palette RAM images"
+2026-12-22T08:16:21.224083Z,format198x-sega-master-system-tiles,0.1.0,0,0,https://github.com/format198x/format198x,Sega Master System Mode 4 patterns and name-table entries
+2026-12-22T08:18:10.717818Z,archmonitor-lang-python,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Python frontend for archMonitor
+2026-12-22T08:18:12.640629Z,archmonitor-lang-rust,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Rust frontend for archMonitor
+2026-12-22T08:18:14.507015Z,archmonitor-lang-stub,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Executable stub language frontend used by the plugin guide
+2026-12-22T08:18:16.153759Z,archmonitor-lang-typescript,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,TypeScript frontend for archMonitor
+2026-12-22T08:18:18.145522Z,archmonitor-cli,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,archMonitor command-line interface
+2026-12-22T08:18:22.228593Z,elyld-atg-bounds,1.0.0,0,0,https://github.com/tyler274/ElyLD,"Safe formal model and differential linker profiler for ElyLD AAG/ATG symbol resolution, GC reachability, and incremental patch bounds"
+2026-12-22T08:19:30.967008Z,bitting-macros,0.1.0,0,0,https://github.com/udoprog/bitting,"Canonical, navigable configuration keys over a closed set of fields. This crate contains the procedural macros."
+2026-12-22T08:19:33.742059Z,bitting,0.1.0,0,0,https://github.com/udoprog/bitting,"Canonical, navigable configuration keys over a closed set of fields."
+2026-12-22T08:19:36.941955Z,reforge-lintian-ocaml-objects,0.1.0,0,0,,Find Debian OCaml .cmx files missing their companion .o in the package or a static archive using Lintian rules.

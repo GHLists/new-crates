@@ -8,70 +8,105 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 07:20 UTC
+## Latest list — 2026-12-22 08:21 UTC
 
-New crates published between 2026-12-22 06:21 UTC and 2026-12-22 07:20 UTC.
+New crates published between 2026-12-22 07:20 UTC and 2026-12-22 08:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T07-20-35-948769Z.csv)
+[Full CSV](data/new-crates-2026-12-22T08-21-26-891631Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 06:23:23 | [rust-convert](https://crates.io/crates/rust-convert) | 1.1.0 | 0 | Zero-dependency polyglot Rust migration triage, FFI-boundary analyzer, anti-tes… |
-| 2026-12-22 06:23:35 | [pytauri-next-core](https://crates.io/crates/pytauri-next-core) | 0.9.0 | 0 | Core library for PyTauri |
-| 2026-12-22 06:24:04 | [pollbear](https://crates.io/crates/pollbear) | 0.1.0 | 0 | A tiny native survey card for desktop apps |
-| 2026-12-22 06:24:22 | [archmonitor-plugin-api](https://crates.io/crates/archmonitor-plugin-api) | 0.3.0 | 0 | Language-neutral frontend contract and architecture facts for archMonitor |
-| 2026-12-22 06:24:24 | [archmonitor-core](https://crates.io/crates/archmonitor-core) | 0.3.0 | 0 | Discovery, config, graph, policy, rules, and reports for archMonitor |
-| 2026-12-22 06:24:24 | [tauri-plugin-pytauri-next](https://crates.io/crates/tauri-plugin-pytauri-next) | 0.9.0 | 0 | PyTauri plugin for Tauri |
-| 2026-12-22 06:24:26 | [archmonitor-extract-common](https://crates.io/crates/archmonitor-extract-common) | 0.3.0 | 0 | Shared tree-sitter helpers and frontend pipeline for archMonitor language plugi… |
-| 2026-12-22 06:24:28 | [archmonitor-lang-c](https://crates.io/crates/archmonitor-lang-c) | 0.3.0 | 0 | C frontend for archMonitor |
-| 2026-12-22 06:24:29 | [archmonitor-lang-cpp](https://crates.io/crates/archmonitor-lang-cpp) | 0.3.0 | 0 | C++ frontend for archMonitor |
-| 2026-12-22 06:24:58 | [pytauri-next](https://crates.io/crates/pytauri-next) | 0.9.0 | 0 | Tauri binding for Python through Pyo3 |
-| 2026-12-22 06:26:10 | [wizir](https://crates.io/crates/wizir) | 0.0.0 | 0 | Name reserved for the Wizzy language compiled program format, not yet released |
-| 2026-12-22 06:26:13 | [wizexec](https://crates.io/crates/wizexec) | 0.0.0 | 0 | Name reserved for the Wizzy language execution runtime, not yet released |
-| 2026-12-22 06:26:15 | [wizcomp](https://crates.io/crates/wizcomp) | 0.0.0 | 0 | Name reserved for the Wizzy language component runtime, not yet released |
-| 2026-12-22 06:26:17 | [wizgen](https://crates.io/crates/wizgen) | 0.0.0 | 0 | Name reserved for the Wizzy language native code generator, not yet released |
-| 2026-12-22 06:26:18 | [rust-bybitfx-connector](https://crates.io/crates/rust-bybitfx-connector) | 0.1.0 | 0 | Rust client for Bybit TradFi CFD (copy-MT5 REST + public WSS); host is provided… |
-| 2026-12-22 06:26:19 | [wizvm](https://crates.io/crates/wizvm) | 0.0.0 | 0 | Name reserved for the Wizzy language bytecode virtual machine, not yet released |
-| 2026-12-22 06:29:59 | [reforge-lintian-bidi](https://crates.io/crates/reforge-lintian-bidi) | 0.1.0 | 0 | Report bidirectional Unicode controls in Debian package file names and script l… |
-| 2026-12-22 06:32:23 | [wizwasm](https://crates.io/crates/wizwasm) | 0.0.0 | 0 | Name reserved for the Wizzy language WebAssembly code generator, not yet releas… |
-| 2026-12-22 06:34:03 | [hyprland-socket](https://crates.io/crates/hyprland-socket) | 0.1.0 | 0 | Client for Hyprland's command and event sockets |
-| 2026-12-22 06:35:34 | [rightkit-email-alias](https://crates.io/crates/rightkit-email-alias) | 0.1.0 | 0 | Create and remove email aliases at SimpleLogin, Addy.io and Fastmail (masked em… |
-| 2026-12-22 06:36:31 | [debus](https://crates.io/crates/debus) | 0.1.0 | 0 | A compact D-Bus protocol library with blocking, runtime-agnostic async and serv… |
-| 2026-12-22 06:36:47 | [rightkit-vault-cli](https://crates.io/crates/rightkit-vault-cli) | 0.1.1 | 0 | Library for a vault command-line program: secret references, .env profiles, tem… |
-| 2026-12-22 06:37:01 | [drs_kdf](https://crates.io/crates/drs_kdf) | 0.1.0 | 0 | Hybrid DRS+BRG memory-hard password hash with fearless_simd BlaMka and fixed 49… |
-| 2026-12-22 06:37:37 | [rightkit-vault-provider](https://crates.io/crates/rightkit-vault-provider) | 0.1.0 | 0 | The shared core of a vault's platform providers: open the vault file with a roo… |
-| 2026-12-22 06:38:26 | [rightkit-vault-workload](https://crates.io/crates/rightkit-vault-workload) | 0.1.0 | 0 | Vault access for unattended machines: a signed, expiring workload credential, s… |
-| 2026-12-22 06:38:40 | [rightkit-vault-engine](https://crates.io/crates/rightkit-vault-engine) | 0.1.0 | 0 | What an app's engine process adds around the vault command set: import and expo… |
-| 2026-12-22 06:40:21 | [reforge-lintian-control-files](https://crates.io/crates/reforge-lintian-control-files) | 0.1.0 | 0 | Check Debian deb and udeb control archive metadata against Lintian file name, m… |
-| 2026-12-22 06:42:46 | [wizhost](https://crates.io/crates/wizhost) | 0.0.0 | 0 | Name reserved for the Wizzy language host launcher library, not yet released |
-| 2026-12-22 06:47:28 | [everglass-core](https://crates.io/crates/everglass-core) | 0.1.0 | 0 | The windowless heart of Everglass: elements, layout, text, input, motion, acces… |
-| 2026-12-22 06:47:31 | [everglass-paint](https://crates.io/crates/everglass-paint) | 0.1.0 | 0 | Paints Everglass apps on the processor or the graphics card, with one set of dr… |
-| 2026-12-22 06:47:34 | [everglass-agent](https://crates.io/crates/everglass-agent) | 0.1.0 | 0 | Lets AI agents and tests use an Everglass app without a screen |
-| 2026-12-22 06:47:36 | [everglass-window](https://crates.io/crates/everglass-window) | 0.1.0 | 0 | Windows, graphics and system services for Everglass apps |
-| 2026-12-22 06:47:39 | [everglass](https://crates.io/crates/everglass) | 0.1.0 | 0 | A Rust UI framework for apps that people and AI agents can both use |
-| 2026-12-22 06:50:01 | [reforge-lintian-large-files](https://crates.io/crates/reforge-lintian-large-files) | 0.1.0 | 0 | Check 32-bit Debian ELF metadata for signs of missing large file support using… |
-| 2026-12-22 06:50:58 | [lumen-gpui-fonts](https://crates.io/crates/lumen-gpui-fonts) | 0.0.0 | 0 | Name placeholder for the Lumen UI crate. Depend on lumen-gpui-fonts 7.0 or late… |
-| 2026-12-22 06:52:18 | [pdbkit](https://crates.io/crates/pdbkit) | 0.0.1 | 0 | Caching symbol-server proxy with an MCP interface (name reserved; the full crat… |
-| 2026-12-22 06:53:37 | [takebook](https://crates.io/crates/takebook) | 0.1.0 | 0 | Local-first take tracker for AI films: record every generation, pick the best,… |
-| 2026-12-22 06:55:08 | [rightkit-mail-engine](https://crates.io/crates/rightkit-mail-engine) | 0.1.0 | 0 | Desktop mail engine without its UI toolkit: the database-owning process, its me… |
-| 2026-12-22 06:55:17 | [qcowkit](https://crates.io/crates/qcowkit) | 0.0.1 | 0 | qcow2 disk image reader and writer, sans-I/O (name reserved; the full crate is… |
-| 2026-12-22 06:55:23 | [rightkit-mail-agent-cli](https://crates.io/crates/rightkit-mail-agent-cli) | 0.1.0 | 0 | Command-line client of a running mail app's agent service: mail verbs, input li… |
-| 2026-12-22 07:00:24 | [reforge-lintian-elf-diagnostics](https://crates.io/crates/reforge-lintian-elf-diagnostics) | 0.1.0 | 0 | Organize Debian readelf diagnostics by file and archive member with Lintian ded… |
-| 2026-12-22 07:00:53 | [chatterbox-turbo-mlx](https://crates.io/crates/chatterbox-turbo-mlx) | 0.1.0 | 0 | Resemble AI's Chatterbox Turbo text-to-speech in plain Rust, on the Apple silic… |
-| 2026-12-22 07:03:13 | [llm-snoop](https://crates.io/crates/llm-snoop) | 0.11.1 | 0 | A command-line recorder and packet inspector for LLM traffic |
-| 2026-12-22 07:03:58 | [bald-pe-arm64ec-aliases](https://crates.io/crates/bald-pe-arm64ec-aliases) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-22 07:06:09 | [rightkit-mail-tauri](https://crates.io/crates/rightkit-mail-tauri) | 0.1.0 | 0 | Tauri side of a desktop mail app over rightkit-mail-engine: its commands, event… |
-| 2026-12-22 07:08:40 | [pgstream-protocol](https://crates.io/crates/pgstream-protocol) | 0.1.0 | 0 | Binary wire protocol and shared types for pgstream |
-| 2026-12-22 07:08:45 | [pgstream-macros](https://crates.io/crates/pgstream-macros) | 0.1.0 | 0 | Procedural macros (#[listen]) for pgstream-client |
-| 2026-12-22 07:08:57 | [pgstream-server](https://crates.io/crates/pgstream-server) | 0.1.0 | 0 | Kafka-inspired TCP message broker backed by PostgreSQL |
-| 2026-12-22 07:09:10 | [pgstream-client](https://crates.io/crates/pgstream-client) | 0.1.0 | 0 | Async Rust client library (PgStreamApp, #[listen], Producer, Consumer) for pgst… |
-| 2026-12-22 07:09:43 | [reforge-lintian-static-binary](https://crates.io/crates/reforge-lintian-static-binary) | 0.1.0 | 0 | Check Debian ELF metadata for statically linked executables with Lintian packag… |
-| 2026-12-22 07:09:45 | [pagevm](https://crates.io/crates/pagevm) | 0.8.0 | 0 | Virtual Memory for LLMs — Zero-chunk, zero-vector knowledge engine powered by c… |
-| 2026-12-22 07:15:08 | [weil-macros](https://crates.io/crates/weil-macros) | 0.1.0 | 0 | Procedural macros for weil-rs (WeilChain applets). Use them through the `weil-r… |
-| 2026-12-22 07:17:28 | [weil-rs](https://crates.io/crates/weil-rs) | 0.1.0 | 0 | SDK for writing WeilChain applets (WASM smart contracts) in Rust |
-| 2026-12-22 07:17:43 | [weil-contracts](https://crates.io/crates/weil-contracts) | 0.1.0 | 0 | Reference WeilChain contracts (fungible / non-fungible tokens, WRC-734 key mana… |
-| 2026-12-22 07:17:58 | [weil-wallet](https://crates.io/crates/weil-wallet) | 0.1.0 | 0 | Wallet and client SDK for signing and submitting transactions to WeilChain appl… |
-| 2026-12-22 07:20:12 | [reforge-lintian-detached-symbols](https://crates.io/crates/reforge-lintian-detached-symbols) | 0.1.0 | 0 | Check Debian detached debug file paths, ELF dependencies and debug section name… |
+| 2026-12-22 07:21:56 | [durable-ui](https://crates.io/crates/durable-ui) | 0.2.0 | 0 | Embedded web monitoring UI and HTTP API for durable-engine |
+| 2026-12-22 07:25:47 | [vecmedian](https://crates.io/crates/vecmedian) | 0.1.0 | 0 | NA-aware Weber / L1 vector median over a banded image stack |
+| 2026-12-22 07:27:45 | [fractional_cover](https://crates.io/crates/fractional_cover) | 0.1.0 | 0 | Fractional-cover unmixing of Sentinel-2 reflectance with the JRSRP TFLite model… |
+| 2026-12-22 07:27:50 | [ethscriptions-sdk](https://crates.io/crates/ethscriptions-sdk) | 0.1.0 | 0 | A library to inscribe, read, and validate Ethscriptions. |
+| 2026-12-22 07:27:52 | [ethscriptions](https://crates.io/crates/ethscriptions) | 0.1.0 | 0 | The CLI eths, to inscribe, read, and validate Ethscriptions. |
+| 2026-12-22 07:28:15 | [archmonitor-lang-csharp](https://crates.io/crates/archmonitor-lang-csharp) | 0.3.0 | 0 | C# frontend for archMonitor |
+| 2026-12-22 07:28:18 | [archmonitor-lang-go](https://crates.io/crates/archmonitor-lang-go) | 0.3.0 | 0 | Go frontend for archMonitor |
+| 2026-12-22 07:28:20 | [archmonitor-lang-java](https://crates.io/crates/archmonitor-lang-java) | 0.3.0 | 0 | Java frontend for archMonitor |
+| 2026-12-22 07:28:22 | [archmonitor-lang-javascript](https://crates.io/crates/archmonitor-lang-javascript) | 0.3.0 | 0 | JavaScript frontend for archMonitor |
+| 2026-12-22 07:28:24 | [archmonitor-lang-kotlin](https://crates.io/crates/archmonitor-lang-kotlin) | 0.3.0 | 0 | Kotlin frontend for archMonitor |
+| 2026-12-22 07:28:30 | [eors-dl](https://crates.io/crates/eors-dl) | 0.1.0 | 0 | EORS deep-learning layer — ML encoders, SSL objectives, MAE pretraining and cub… |
+| 2026-12-22 07:30:05 | [reforge-lintian-embedded-pear](https://crates.io/crates/reforge-lintian-embedded-pear) | 0.1.0 | 0 | Detect possible embedded PEAR modules in Debian packages using Lintian path, pr… |
+| 2026-12-22 07:31:23 | [react-native-uuid](https://crates.io/crates/react-native-uuid) | 3.1.0 | 0 | RFC 9562 UUIDs (v1, v3, v4, v5, v6, v7) with the same output as the react-nativ… |
+| 2026-12-22 07:33:29 | [symsrvkit](https://crates.io/crates/symsrvkit) | 0.0.1 | 0 | Caching symbol-server proxy with an MCP interface (name reserved; the full crat… |
+| 2026-12-22 07:34:26 | [eors-cli](https://crates.io/crates/eors-cli) | 0.1.0 | 0 | EORS remote-sensing CLI — raster and vector utilities |
+| 2026-12-22 07:35:10 | [nucleus-tls-client](https://crates.io/crates/nucleus-tls-client) | 0.1.0 | 0 | TLS for nucleus's Rust client, over rustls (MIT, as the client is) |
+| 2026-12-22 07:35:15 | [opcs-core](https://crates.io/crates/opcs-core) | 0.3.0 | 0 | The logic of the opcs crate for OPCS-4: code parsing, chapters, overflow catego… |
+| 2026-12-22 07:35:17 | [opcs-fake](https://crates.io/crates/opcs-fake) | 0.3.0 | 0 | Generate synthetic OPCS-4 coded episodes, for tests and demonstrations. Indepen… |
+| 2026-12-22 07:38:03 | [text_to_emoji_fast](https://crates.io/crates/text_to_emoji_fast) | 0.1.0 | 0 | A simple text to emoji converter |
+| 2026-12-22 07:40:32 | [grana-fault](https://crates.io/crates/grana-fault) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 07:40:41 | [reforge-lintian-devhelp](https://crates.io/crates/reforge-lintian-devhelp) | 0.1.0 | 0 | Find stray Devhelp documentation in Debian packages using Lintian search paths… |
+| 2026-12-22 07:40:50 | [grana-noise](https://crates.io/crates/grana-noise) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 07:41:08 | [grana-plugin-api](https://crates.io/crates/grana-plugin-api) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 07:41:13 | [grana-sync](https://crates.io/crates/grana-sync) | 0.3.0 | 0 | Fallible locks that never resume on half-updated state |
+| 2026-12-22 07:41:20 | [grana-assign](https://crates.io/crates/grana-assign) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 07:42:07 | [snomed-fake](https://crates.io/crates/snomed-fake) | 0.64.0 | 0 | SNOMED® fake synthetic release generation: seeded, deterministic, fictional RF2… |
+| 2026-12-22 07:42:22 | [ucum-core](https://crates.io/crates/ucum-core) | 0.3.0 | 0 | The logic of the ucum crate: parse, validate, canonicalize, and convert UCUM (U… |
+| 2026-12-22 07:42:53 | [mihound](https://crates.io/crates/mihound) | 2.3.0 | 0 | Rust SDK for managing mihomo proxy services and building desktop clients. Succe… |
+| 2026-12-22 07:43:35 | [grana-checkpoint](https://crates.io/crates/grana-checkpoint) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 07:43:53 | [pearl-input](https://crates.io/crates/pearl-input) | 0.13.0 | 0 | Text input layout, completion and caret placement over pearl-text and its edito… |
+| 2026-12-22 07:44:11 | [loinc-core](https://crates.io/crates/loinc-core) | 0.4.0 | 0 | LOINC® for Rust: LOINC codes with mod-10 check digits, the six-axis term model,… |
+| 2026-12-22 07:44:19 | [eors-dl-utils](https://crates.io/crates/eors-dl-utils) | 0.1.0 | 0 | EORS data-preparation and probing CLI — sampling, cube assembly, CubeStore main… |
+| 2026-12-22 07:44:23 | [loinc-fake](https://crates.io/crates/loinc-fake) | 0.4.0 | 0 | Seeded, deterministic, fictional LOINC®-shaped data: codes, Loinc.csv tables, a… |
+| 2026-12-22 07:48:47 | [didgeridoo](https://crates.io/crates/didgeridoo) | 0.4.0 | 0 | Stackless Lua VM implemented in pure Rust; a fork of piccolo |
+| 2026-12-22 07:49:48 | [reforge-lintian-override-restrictions](https://crates.io/crates/reforge-lintian-override-restrictions) | 0.1.0 | 0 | Report invalid architecture lists in parsed Debian Lintian overrides with order… |
+| 2026-12-22 07:50:04 | [apostle](https://crates.io/crates/apostle) | 0.0.1 | 0 | The Apostle component family. Proprietary; all rights reserved. |
+| 2026-12-22 07:50:06 | [apostle-agent-launch](https://crates.io/crates/apostle-agent-launch) | 0.0.1 | 0 | The agent-launch component of the Apostle family, under development in a privat… |
+| 2026-12-22 07:50:09 | [apostle-async](https://crates.io/crates/apostle-async) | 0.0.1 | 0 | The async component of the Apostle family, under development in a private estat… |
+| 2026-12-22 07:50:10 | [apostle-audit](https://crates.io/crates/apostle-audit) | 0.0.1 | 0 | The audit component of the Apostle family, under development in a private estat… |
+| 2026-12-22 07:50:13 | [apostle-auth](https://crates.io/crates/apostle-auth) | 0.0.1 | 0 | The auth component of the Apostle family, under development in a private estate… |
+| 2026-12-22 07:50:18 | [polylint-rbcop-ruby-prism](https://crates.io/crates/polylint-rbcop-ruby-prism) | 2.3.0 | 0 | ruby-prism with the changes rbcop needs. Not a general-purpose copy: use ruby-p… |
+| 2026-12-22 07:50:19 | [robigo-collate-data](https://crates.io/crates/robigo-collate-data) | 0.0.1 | 0 | ICU 76.1's root collation and Unicode 16.0's canonical decompositions as ICU4X… |
+| 2026-12-22 07:50:19 | [robigo-numerics](https://crates.io/crates/robigo-numerics) | 0.0.1 | 0 | GNU R's numerical library (nmath) and long double arithmetic, ported to Rust; i… |
+| 2026-12-22 07:50:20 | [robigo-syntax](https://crates.io/crates/robigo-syntax) | 0.0.1 | 0 | Lexer and parser for the R language, producing R-shaped syntax trees. |
+| 2026-12-22 07:50:21 | [robigo-text](https://crates.io/crates/robigo-text) | 0.0.1 | 0 | GNU R's number and string formatting (format.c, printutils.c), ported to Rust o… |
+| 2026-12-22 07:50:53 | [polylint-rbcop-rubydex](https://crates.io/crates/polylint-rbcop-rubydex) | 0.4.1 | 0 | The Rust core of the rubydex gem, as rbcop uses it. Not a general-purpose copy:… |
+| 2026-12-22 07:51:09 | [didgeridoo-util](https://crates.io/crates/didgeridoo-util) | 0.4.0 | 0 | Utilities for the `didgeridoo` library |
+| 2026-12-22 07:51:53 | [polylint-rbcop](https://crates.io/crates/polylint-rbcop) | 0.4.1 | 0 | Polylint's fork of rbcop, with a library API and Prism 2.x. Use the rbcop crate… |
+| 2026-12-22 07:52:04 | [grana-metric](https://crates.io/crates/grana-metric) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 07:54:26 | [eors-dl-cli](https://crates.io/crates/eors-dl-cli) | 0.1.0 | 0 | EORS deep-learning CLI — encoder training, embedding and prediction |
+| 2026-12-22 07:54:52 | [er7-core](https://crates.io/crates/er7-core) | 0.1.0 | 0 | The logic of the er7 crate: parse, query, edit, and write HL7® v2 messages in t… |
+| 2026-12-22 07:54:56 | [sourcier](https://crates.io/crates/sourcier) | 0.0.0 | 0 | Finds sources on the web and returns passages with where they come from. Early… |
+| 2026-12-22 07:56:15 | [pearl-settings](https://crates.io/crates/pearl-settings) | 0.13.0 | 0 | The knobs the human may set while the work runs. |
+| 2026-12-22 07:59:37 | [fastforest](https://crates.io/crates/fastforest) | 0.1.7 | 0 | Fast approximate-forest models in Rust with Python bindings |
+| 2026-12-22 08:00:51 | [reforge-lintian-no-code-sections](https://crates.io/crates/reforge-lintian-no-code-sections) | 0.1.0 | 0 | Detect Debian static archives without qualifying nonempty ELF sections using th… |
+| 2026-12-22 08:01:11 | [apostle-core](https://crates.io/crates/apostle-core) | 0.0.1 | 0 | The core component of the Apostle family, under development in a private estate… |
+| 2026-12-22 08:02:01 | [pearl-cost](https://crates.io/crates/pearl-cost) | 0.13.0 | 0 | What a piece of work took, in tokens and in time. |
+| 2026-12-22 08:02:04 | [grana-artifact](https://crates.io/crates/grana-artifact) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 08:04:15 | [kessel-attest](https://crates.io/crates/kessel-attest) | 0.1.0 | 0 | Offline verifier for the signed build statements of K5's compute build service… |
+| 2026-12-22 08:04:26 | [kessel-grid](https://crates.io/crates/kessel-grid) | 0.1.0 | 0 | Terminal grid model for remote rendering: snapshots and deltas of an alacritty_… |
+| 2026-12-22 08:04:28 | [kessel-wire](https://crates.io/crates/kessel-wire) | 0.1.0 | 0 | Compact binary wire format ("k1") for terminal grid snapshots and deltas sent o… |
+| 2026-12-22 08:04:31 | [er7-fake](https://crates.io/crates/er7-fake) | 0.1.0 | 0 | Generate synthetic HL7® v2 messages in the ER7 encoding, for tests and demonstr… |
+| 2026-12-22 08:04:36 | [kessel-pty](https://crates.io/crates/kessel-pty) | 0.1.0 | 0 | A small per-user PTY host: owns terminal sessions in its own process so they su… |
+| 2026-12-22 08:06:11 | [elymalloc](https://crates.io/crates/elymalloc) | 3.7.2 | 0 | A no_std Rust allocator with GlobalAlloc support, thread-local heaps and arenas |
+| 2026-12-22 08:06:18 | [elymalloc-atg-bounds](https://crates.io/crates/elymalloc-atg-bounds) | 3.7.2 | 0 | no_std safe formal model and differential profiler for ElyMalloc AAG/ATG time,… |
+| 2026-12-22 08:06:25 | [vma-core](https://crates.io/crates/vma-core) | 3.4.0 | 0 | Rust Vulkan Memory Allocator matching AMD VMA 3.4 C ABI |
+| 2026-12-22 08:06:33 | [elyld-error](https://crates.io/crates/elyld-error) | 1.0.0 | 0 | Error types and macros for ElyLD |
+| 2026-12-22 08:06:40 | [elyld-verify-kernels](https://crates.io/crates/elyld-verify-kernels) | 1.0.0 | 0 | Pure algorithmic linker kernels verified with Kani bounded model checking |
+| 2026-12-22 08:07:02 | [pearl-gauge](https://crates.io/crates/pearl-gauge) | 0.13.0 | 0 | What the window is holding, where the human can see it. |
+| 2026-12-22 08:09:14 | [blitz-protocol](https://crates.io/crates/blitz-protocol) | 2.1.0 | 0 | Core stateless MCP profile, validated values and SDK adapters |
+| 2026-12-22 08:10:03 | [blitz-discovery](https://crates.io/crates/blitz-discovery) | 2.1.0 | 0 | Stateless discovery, server cards and deterministic tool catalogs |
+| 2026-12-22 08:10:50 | [reforge-lintian-control-placement](https://crates.io/crates/reforge-lintian-control-placement) | 0.1.0 | 0 | Find misplaced build prerequisites and repeated source fields in Debian binary… |
+| 2026-12-22 08:10:52 | [blitz-mrtr](https://crates.io/crates/blitz-mrtr) | 2.1.0 | 0 | Stateless multi round-trip requests and signed continuation claims |
+| 2026-12-22 08:11:41 | [blitz-observability](https://crates.io/crates/blitz-observability) | 2.1.0 | 0 | W3C trace context and bounded OpenTelemetry instrumentation |
+| 2026-12-22 08:11:43 | [apostle-crypto](https://crates.io/crates/apostle-crypto) | 0.0.1 | 0 | The crypto component of the Apostle family, under development in a private esta… |
+| 2026-12-22 08:12:02 | [grana-plan](https://crates.io/crates/grana-plan) | 0.3.0 | 0 | Microscopy visualization and analysis CLI for AI agents |
+| 2026-12-22 08:12:32 | [blitz-resources](https://crates.io/crates/blitz-resources) | 2.1.0 | 0 | MCP resource routing, overflow, cache policy and subscriptions |
+| 2026-12-22 08:13:17 | [ofch-core](https://crates.io/crates/ofch-core) | 0.2.0 | 0 | Shared Rust core for OFCH CLI and OFCH Desktop (diagnostics, signing, provider… |
+| 2026-12-22 08:14:52 | [schematron-core](https://crates.io/crates/schematron-core) | 0.22.0 | 0 | The logic of the schematron crate: XML parser, XPath engine, Schematron compile… |
+| 2026-12-22 08:14:55 | [pearl-git](https://crates.io/crates/pearl-git) | 0.13.0 | 0 | Git facts Pearl stands on: worktrees, places, ignore rules and commits. |
+| 2026-12-22 08:16:15 | [format198x-nintendo-nes-tiles](https://crates.io/crates/format198x-nintendo-nes-tiles) | 0.1.0 | 0 | Nintendo NES tile patterns, nametables and palette RAM images |
+| 2026-12-22 08:16:21 | [format198x-sega-master-system-tiles](https://crates.io/crates/format198x-sega-master-system-tiles) | 0.1.0 | 0 | Sega Master System Mode 4 patterns and name-table entries |
+| 2026-12-22 08:18:10 | [archmonitor-lang-python](https://crates.io/crates/archmonitor-lang-python) | 0.3.0 | 0 | Python frontend for archMonitor |
+| 2026-12-22 08:18:12 | [archmonitor-lang-rust](https://crates.io/crates/archmonitor-lang-rust) | 0.3.0 | 0 | Rust frontend for archMonitor |
+| 2026-12-22 08:18:14 | [archmonitor-lang-stub](https://crates.io/crates/archmonitor-lang-stub) | 0.3.0 | 0 | Executable stub language frontend used by the plugin guide |
+| 2026-12-22 08:18:16 | [archmonitor-lang-typescript](https://crates.io/crates/archmonitor-lang-typescript) | 0.3.0 | 0 | TypeScript frontend for archMonitor |
+| 2026-12-22 08:18:18 | [archmonitor-cli](https://crates.io/crates/archmonitor-cli) | 0.3.0 | 0 | archMonitor command-line interface |
+| 2026-12-22 08:18:22 | [elyld-atg-bounds](https://crates.io/crates/elyld-atg-bounds) | 1.0.0 | 0 | Safe formal model and differential linker profiler for ElyLD AAG/ATG symbol res… |
+| 2026-12-22 08:19:30 | [bitting-macros](https://crates.io/crates/bitting-macros) | 0.1.0 | 0 | Canonical, navigable configuration keys over a closed set of fields. This crate… |
+| 2026-12-22 08:19:33 | [bitting](https://crates.io/crates/bitting) | 0.1.0 | 0 | Canonical, navigable configuration keys over a closed set of fields. |
+| 2026-12-22 08:19:36 | [reforge-lintian-ocaml-objects](https://crates.io/crates/reforge-lintian-ocaml-objects) | 0.1.0 | 0 | Find Debian OCaml .cmx files missing their companion .o in the package or a sta… |
 
 ## Data source
 
