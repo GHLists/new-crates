@@ -8,39 +8,58 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 05:20 UTC
+## Latest list — 2026-12-22 06:21 UTC
 
-New crates published between 2026-12-22 04:22 UTC and 2026-12-22 05:20 UTC.
+New crates published between 2026-12-22 05:20 UTC and 2026-12-22 06:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T05-20-28-831418Z.csv)
+[Full CSV](data/new-crates-2026-12-22T06-21-55-692403Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 04:24:58 | [sqrl](https://crates.io/crates/sqrl) | 0.1.0 | 0 | A complete, end-to-end type-safe schema and query builder for PostgreSQL. |
-| 2026-12-22 04:25:03 | [pear-admin-laravel](https://crates.io/crates/pear-admin-laravel) | 2.0.5 | 0 | Create and manage Pear Admin projects with Laravel for Rust and selectable sour… |
-| 2026-12-22 04:27:55 | [ctrlstep](https://crates.io/crates/ctrlstep) | 0.0.2 | 0 | A durable native workflow engine for dependency graphs |
-| 2026-12-22 04:28:51 | [reforge-lintian-control-values](https://crates.io/crates/reforge-lintian-control-values) | 0.1.0 | 0 | Check parsed Debian control fields for empty values and repeated labels, preser… |
-| 2026-12-22 04:37:24 | [hourly](https://crates.io/crates/hourly) | 0.1.0 | 0 | A time tracking tool for git repos |
-| 2026-12-22 04:38:04 | [hangshu](https://crates.io/crates/hangshu) | 0.0.0 | 0 | Count lines of code, comments and blanks, line by line, in any language. |
-| 2026-12-22 04:38:06 | [hangshu-cli](https://crates.io/crates/hangshu-cli) | 0.0.0 | 0 | Count lines of code from the command line: the hangshu binary. |
-| 2026-12-22 04:39:11 | [reforge-lintian-watch-standard](https://crates.io/crates/reforge-lintian-watch-standard) | 0.1.0 | 0 | Report missing, repeated, unknown and older debian/watch version declarations i… |
-| 2026-12-22 04:49:52 | [qctidy-codegen](https://crates.io/crates/qctidy-codegen) | 0.1.0 | 0 | Code generator for QCTidy |
-| 2026-12-22 04:49:55 | [qctidy-facade](https://crates.io/crates/qctidy-facade) | 0.1.0 | 0 | Facade for QCTidy client implementations |
-| 2026-12-22 04:49:56 | [reforge-lintian-libtool-archive](https://crates.io/crates/reforge-lintian-libtool-archive) | 0.1.0 | 0 | Check installed Libtool .la files for incorrect libdir and nonempty dependency_… |
-| 2026-12-22 04:50:24 | [qctidy-cli](https://crates.io/crates/qctidy-cli) | 0.1.0 | 0 | Command-line interface for QCTidy |
-| 2026-12-22 04:51:51 | [shikaku](https://crates.io/crates/shikaku) | 0.1.0 | 0 | A bounded, allocation-free interpreter for Shikaku authorization predicates |
-| 2026-12-22 04:54:03 | [roast-core](https://crates.io/crates/roast-core) | 20261220.0.0 | 0 | Neutral coffee roast metadata, measurements and metrics |
-| 2026-12-22 04:54:04 | [roast-analysis](https://crates.io/crates/roast-analysis) | 20261220.0.0 | 0 | Roast curve alignment, phase analysis and statistics |
-| 2026-12-22 04:54:05 | [roast-plot](https://crates.io/crates/roast-plot) | 20261220.0.0 | 0 | Offline SVG comparison plots for roast telemetry |
-| 2026-12-22 04:54:06 | [roast-store](https://crates.io/crates/roast-store) | 20261220.0.0 | 0 | SQLite journal for normalized roasts and original source documents |
-| 2026-12-22 04:54:07 | [roast-formats](https://crates.io/crates/roast-formats) | 20261220.0.0 | 0 | Artisan profiles and analytical exports for coffee roasting records |
-| 2026-12-22 04:59:31 | [reforge-lintian-archive-length](https://crates.io/crates/reforge-lintian-archive-length) | 0.1.0 | 0 | Check Debian archive and source component filename lengths using Lintian archit… |
-| 2026-12-22 05:02:10 | [roest-client](https://crates.io/crates/roest-client) | 20261220.0.0 | 0 | Read-only ROEST API client, capture replay and SQLite storage |
-| 2026-12-22 05:02:23 | [rcpl-runtime](https://crates.io/crates/rcpl-runtime) | 1.0.0 | 0 | Plugin discovery, lifecycle, policy, and dependency management for RCPL |
-| 2026-12-22 05:10:42 | [reforge-lintian-duplicate-descriptions](https://crates.io/crates/reforge-lintian-duplicate-descriptions) | 0.1.0 | 0 | Group duplicate short and long descriptions across Debian control stanzas using… |
-| 2026-12-22 05:12:06 | [roest-cli](https://crates.io/crates/roest-cli) | 20261220.0.0 | 0 | Command implementation for the roest-rs executable |
-| 2026-12-22 05:18:49 | [reforge-lintian-doxygen](https://crates.io/crates/reforge-lintian-doxygen) | 0.1.0 | 0 | Detect prebuilt Doxygen artifacts in Debian source packages using Lintian rules… |
-| 2026-12-22 05:20:13 | [yaro](https://crates.io/crates/yaro) | 0.0.0 | 0 | Full-stack Rust web framework: YAML routes, HTML templates, static files, i18n,… |
+| 2026-12-22 05:29:48 | [reforge-lintian-adopted-fields](https://crates.io/crates/reforge-lintian-adopted-fields) | 0.1.0 | 0 | Identify Debian control fields with redundant extension prefixes using Lintian… |
+| 2026-12-22 05:30:17 | [canbus-log](https://crates.io/crates/canbus-log) | 0.3.0 | 0 | CAN log files (candump, Vector ASC and BLF, PEAK TRC), recording and timed repl… |
+| 2026-12-22 05:30:21 | [canbus-cli](https://crates.io/crates/canbus-cli) | 0.3.0 | 0 | The canbus command-line tool: dump, send, record, replay and convert CAN traffi… |
+| 2026-12-22 05:34:39 | [arcturus-lang](https://crates.io/crates/arcturus-lang) | 0.0.0 | 0 | A statically typed language that's quick to write and hard to break. |
+| 2026-12-22 05:36:14 | [docrush](https://crates.io/crates/docrush) | 0.2.0 | 0 | 台灣記帳士文件解析引擎 — 統一發票 QR Code 解碼、銀行對帳單解析、會計分錄匯出 |
+| 2026-12-22 05:37:45 | [tailcat-rust](https://crates.io/crates/tailcat-rust) | 0.1.0 | 0 | Independent Rust library for Tailcat-compatible TCP streams |
+| 2026-12-22 05:38:14 | [verlet-firmware](https://crates.io/crates/verlet-firmware) | 0.1.0-alpha | 0 | Capability declarations, scalar mirrors and writable parameters for no_std firm… |
+| 2026-12-22 05:39:01 | [reforge-lintian-r-architecture](https://crates.io/crates/reforge-lintian-r-architecture) | 0.1.0 | 0 | Check Debian R package architecture against installed DESCRIPTION files using t… |
+| 2026-12-22 05:39:32 | [verlet-core](https://crates.io/crates/verlet-core) | 0.1.0-alpha | 0 | Typed embedded instrumentation sessions for Verlet |
+| 2026-12-22 05:39:59 | [verlet-inspect](https://crates.io/crates/verlet-inspect) | 0.1.0-alpha | 0 | Local inspection, analysis and control of a shared Verlet desktop |
+| 2026-12-22 05:40:01 | [verlet-recording](https://crates.io/crates/verlet-recording) | 0.1.0-alpha | 0 | Self-contained MCAP capture and read-only playback for Verlet |
+| 2026-12-22 05:40:04 | [verlet-daemon](https://crates.io/crates/verlet-daemon) | 0.1.0-alpha | 0 | Local service that shares Verlet sessions between processes |
+| 2026-12-22 05:40:30 | [cargo-bonsai](https://crates.io/crates/cargo-bonsai) | 0.1.0 | 0 | Explain why features, crates and symbols stay in your Rust build |
+| 2026-12-22 05:41:49 | [ccrlnc](https://crates.io/crates/ccrlnc) | 0.3.0 | 0 | Cauchy-Caterpillar random linear network coding |
+| 2026-12-22 05:43:15 | [verlet-cli](https://crates.io/crates/verlet-cli) | 0.1.0-alpha | 0 | Inspect targets and watch embedded signals from the command line |
+| 2026-12-22 05:45:02 | [threers-net](https://crates.io/crates/threers-net) | 0.1.4 | 0 | Replication for threers games: snapshots, delta compression, reliable and unrel… |
+| 2026-12-22 05:45:03 | [threers-pdf](https://crates.io/crates/threers-pdf) | 0.1.4 | 0 | PDF documents read and drawn to pixels without the system: objects and cross-re… |
+| 2026-12-22 05:45:05 | [threers-vfx](https://crates.io/crates/threers-vfx) | 0.1.4 | 0 | Particle effects for threers as module graphs: one description simulated on the… |
+| 2026-12-22 05:47:10 | [jmap-proto](https://crates.io/crates/jmap-proto) | 0.9.0 | 0 | JMAP protocol types: RFC 8620 core, RFC 8621 mail, RFC 9610 contacts, JMAP Cale… |
+| 2026-12-22 05:48:24 | [bald-elf-amdgpu](https://crates.io/crates/bald-elf-amdgpu) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-22 05:49:22 | [reforge-lintian-java-bytecode](https://crates.io/crates/reforge-lintian-java-bytecode) | 0.1.0 | 0 | Detect loose Java class files in Debian binary packages using Lintian path excl… |
+| 2026-12-22 05:52:15 | [fudokit](https://crates.io/crates/fudokit) | 0.0.0 | 0 | Drive Rust implementations against finite FudoKit models and replay portable sc… |
+| 2026-12-22 05:53:16 | [verlet](https://crates.io/crates/verlet) | 0.1.0-alpha | 0 | Real-time embedded debugging, instrumentation and tuning with Verlet |
+| 2026-12-22 05:59:41 | [reforge-lintian-obsolete-libraries](https://crates.io/crates/reforge-lintian-obsolete-libraries) | 0.1.0 | 0 | Find obsolete libcblas.so dependencies in Debian package ELF metadata using Lin… |
+| 2026-12-22 06:00:06 | [bald-pe-arm64ec-archive](https://crates.io/crates/bald-pe-arm64ec-archive) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-22 06:00:07 | [raptor-q](https://crates.io/crates/raptor-q) | 0.1.0 | 0 | RFC 6330 RaptorQ encoding and decoding. |
+| 2026-12-22 06:03:16 | [verlet-desktop](https://crates.io/crates/verlet-desktop) | 0.1.0-alpha | 0 | Native live signal browser and plots for Verlet |
+| 2026-12-22 06:08:30 | [elfobjkit](https://crates.io/crates/elfobjkit) | 0.0.1 | 0 | Read-only, sans-I/O ELF reader (name reserved; the full crate is coming from b1… |
+| 2026-12-22 06:08:32 | [jsoncore](https://crates.io/crates/jsoncore) | 0.0.1 | 0 | Bounded, strict JSON core (name reserved; the full crate is coming from b1tninj… |
+| 2026-12-22 06:10:24 | [reforge-lintian-rules-root](https://crates.io/crates/reforge-lintian-rules-root) | 0.1.0 | 0 | Check Debian Rules-Requires-Root spelling, build API defaults and installed fil… |
+| 2026-12-22 06:11:23 | [weavon-pages](https://crates.io/crates/weavon-pages) | 0.3.2 | 0 | Positioned pages of a Weavon document, with no dependencies |
+| 2026-12-22 06:11:32 | [weavon-cos](https://crates.io/crates/weavon-cos) | 0.3.2 | 0 | Bounded random-access reader and incremental writer of PDF objects |
+| 2026-12-22 06:11:33 | [weavon-index](https://crates.io/crates/weavon-index) | 0.3.2 | 0 | A persistent BM25 and entity index of a document corpus, with CJK word segmenta… |
+| 2026-12-22 06:11:35 | [weavon-understand](https://crates.io/crates/weavon-understand) | 0.3.2 | 0 | Document structure from positioned pages: reading order, headings, lists, table… |
+| 2026-12-22 06:11:56 | [runtimeconditions-object-storage](https://crates.io/crates/runtimeconditions-object-storage) | 0.1.0 | 0 | Use this extension when your workload reads, writes, lists or deletes objects i… |
+| 2026-12-22 06:13:13 | [verlet-web](https://crates.io/crates/verlet-web) | 0.1.0-alpha | 0 | Local, read-only Verlet MCAP playback in the browser |
+| 2026-12-22 06:16:24 | [bytehunt](https://crates.io/crates/bytehunt) | 0.1.0 | 0 | Fast, allocation-free byte and substring search with SSE2, AVX2 and NEON, and n… |
+| 2026-12-22 06:17:16 | [v6pool](https://crates.io/crates/v6pool) | 0.1.0 | 0 | IPv6 /64 prefix pool, reserved IID avoidance, ip6.arpa reverse domain and state… |
+| 2026-12-22 06:17:38 | [dns_wire](https://crates.io/crates/dns_wire) | 0.1.0 | 0 | Zero-copy no_std RFC 1035/3596/6891/8482 DNS wire codec with safe pointer guard… |
+| 2026-12-22 06:17:52 | [bytesum](https://crates.io/crates/bytesum) | 0.1.0 | 0 | Fast checksums with no dependencies: CRC-32C on the processor's own instructions |
+| 2026-12-22 06:17:59 | [mime_stream](https://crates.io/crates/mime_stream) | 0.1.0 | 0 | Single-pass streaming RFC 5322 and MIME parser, mail builder and SMTP dot-stuff… |
+| 2026-12-22 06:20:25 | [reforge-lintian-encoding](https://crates.io/crates/reforge-lintian-encoding) | 0.1.0 | 0 | Check Debian packaging files, DEP-3 headers, control scripts and installed text… |
+| 2026-12-22 06:20:46 | [mail_auth_core](https://crates.io/crates/mail_auth_core) | 0.1.0 | 0 | Pure no-IO mail authentication primitives: DKIM (RSA-2048 compact p/q & Ed25519… |
+| 2026-12-22 06:21:46 | [pytauri-next-pyo3-utils](https://crates.io/crates/pytauri-next-pyo3-utils) | 0.5.0 | 0 | Utilities for PyO3 |
 
 ## Data source
 

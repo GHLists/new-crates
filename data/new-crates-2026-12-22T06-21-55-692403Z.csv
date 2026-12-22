@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T05:29:48.621017Z,reforge-lintian-adopted-fields,0.1.0,0,0,,Identify Debian control fields with redundant extension prefixes using Lintian source and binary field lists.
+2026-12-22T05:30:17.921998Z,canbus-log,0.3.0,0,0,https://github.com/noahridge/canbus-rs,"CAN log files (candump, Vector ASC and BLF, PEAK TRC), recording and timed replay for the canbus crate family"
+2026-12-22T05:30:21.341686Z,canbus-cli,0.3.0,0,0,https://github.com/noahridge/canbus-rs,"The canbus command-line tool: dump, send, record, replay and convert CAN traffic on Kvaser, PEAK PCAN, SocketCAN or a virtual bus"
+2026-12-22T05:34:39.345338Z,arcturus-lang,0.0.0,0,0,https://github.com/InfraredGodYT/arcturus,A statically typed language that's quick to write and hard to break.
+2026-12-22T05:36:14.958195Z,docrush,0.2.0,0,0,https://github.com/shiftline-tw/docrush,台灣記帳士文件解析引擎 — 統一發票 QR Code 解碼、銀行對帳單解析、會計分錄匯出
+2026-12-22T05:37:45.689865Z,tailcat-rust,0.1.0,0,0,https://github.com/rcanoff/tailcat-rust,Independent Rust library for Tailcat-compatible TCP streams
+2026-12-22T05:38:14.639665Z,verlet-firmware,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,"Capability declarations, scalar mirrors and writable parameters for no_std firmware"
+2026-12-22T05:39:01.683562Z,reforge-lintian-r-architecture,0.1.0,0,0,,Check Debian R package architecture against installed DESCRIPTION files using the Lintian r-package-not-arch-all rule.
+2026-12-22T05:39:32.366476Z,verlet-core,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,Typed embedded instrumentation sessions for Verlet
+2026-12-22T05:39:59.772883Z,verlet-inspect,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,"Local inspection, analysis and control of a shared Verlet desktop"
+2026-12-22T05:40:01.242351Z,verlet-recording,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,Self-contained MCAP capture and read-only playback for Verlet
+2026-12-22T05:40:04.057168Z,verlet-daemon,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,Local service that shares Verlet sessions between processes
+2026-12-22T05:40:30.445791Z,cargo-bonsai,0.1.0,0,0,https://github.com/hirosassa/cargo-bonsai,"Explain why features, crates and symbols stay in your Rust build"
+2026-12-22T05:41:49.371554Z,ccrlnc,0.3.0,0,0,https://github.com/nanithefkuc/ccrlnc,Cauchy-Caterpillar random linear network coding
+2026-12-22T05:43:15.975552Z,verlet-cli,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,Inspect targets and watch embedded signals from the command line
+2026-12-22T05:45:02.524668Z,threers-net,0.1.4,0,0,https://github.com/eugenehp/threers,"Replication for threers games: snapshots, delta compression, reliable and unreliable channels over any transport, prediction and rollback"
+2026-12-22T05:45:03.593842Z,threers-pdf,0.1.4,0,0,https://github.com/eugenehp/threers,"PDF documents read and drawn to pixels without the system: objects and cross-references (streams too), filters, the content of pages (paths, text, images, shadings, patterns), and fonts embedded or n…"
+2026-12-22T05:45:05.409834Z,threers-vfx,0.1.4,0,0,https://github.com/eugenehp/threers,Particle effects for threers as module graphs: one description simulated on the CPU or compiled to a WGSL compute kernel
+2026-12-22T05:47:10.919865Z,jmap-proto,0.9.0,0,0,https://github.com/muelli/evolution-jmap,"JMAP protocol types: RFC 8620 core, RFC 8621 mail, RFC 9610 contacts, JMAP Calendars draft, RFC 9670 principals"
+2026-12-22T05:48:24.438171Z,bald-elf-amdgpu,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T05:49:22.892211Z,reforge-lintian-java-bytecode,0.1.0,0,0,,Detect loose Java class files in Debian binary packages using Lintian path exclusions and bytecode magic.
+2026-12-22T05:52:15.797671Z,fudokit,0.0.0,0,0,https://github.com/chenxin-yan/fudokit,Drive Rust implementations against finite FudoKit models and replay portable scenarios
+2026-12-22T05:53:16.288137Z,verlet,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,"Real-time embedded debugging, instrumentation and tuning with Verlet"
+2026-12-22T05:59:41.010222Z,reforge-lintian-obsolete-libraries,0.1.0,0,0,,Find obsolete libcblas.so dependencies in Debian package ELF metadata using Lintian rules.
+2026-12-22T06:00:06.951884Z,bald-pe-arm64ec-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T06:00:07.378591Z,raptor-q,0.1.0,0,0,https://github.com/nanithefkuc/raptor-q,RFC 6330 RaptorQ encoding and decoding.
+2026-12-22T06:03:16.26412Z,verlet-desktop,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,Native live signal browser and plots for Verlet
+2026-12-22T06:08:30.657921Z,elfobjkit,0.0.1,0,0,https://github.com/b1tninja-labs/elfobjkit,"Read-only, sans-I/O ELF reader (name reserved; the full crate is coming from b1tninja-labs/elfobjkit)"
+2026-12-22T06:08:32.353001Z,jsoncore,0.0.1,0,0,https://github.com/b1tninja-labs/jsoncore,"Bounded, strict JSON core (name reserved; the full crate is coming from b1tninja-labs/jsoncore)"
+2026-12-22T06:10:24.176633Z,reforge-lintian-rules-root,0.1.0,0,0,,"Check Debian Rules-Requires-Root spelling, build API defaults and installed file ownership using Lintian rules."
+2026-12-22T06:11:23.541481Z,weavon-pages,0.3.2,0,0,https://github.com/weavon/weavon,"Positioned pages of a Weavon document, with no dependencies"
+2026-12-22T06:11:32.529479Z,weavon-cos,0.3.2,0,0,https://github.com/weavon/weavon,Bounded random-access reader and incremental writer of PDF objects
+2026-12-22T06:11:33.800909Z,weavon-index,0.3.2,0,0,https://github.com/weavon/weavon,"A persistent BM25 and entity index of a document corpus, with CJK word segmentation"
+2026-12-22T06:11:35.284285Z,weavon-understand,0.3.2,0,0,https://github.com/weavon/weavon,"Document structure from positioned pages: reading order, headings, lists, tables and figures"
+2026-12-22T06:11:56.176025Z,runtimeconditions-object-storage,0.1.0,0,0,https://github.com/runtimeconditions/extensions,"Use this extension when your workload reads, writes, lists or deletes objects in an object store, such as an S3-compatible store like MinIO or Cloudflare R2, Google Cloud Storage or Azure Blob Storag…"
+2026-12-22T06:13:13.370457Z,verlet-web,0.1.0-alpha,0,0,https://github.com/hxyulin/verlet,"Local, read-only Verlet MCAP playback in the browser"
+2026-12-22T06:16:24.693482Z,bytehunt,0.1.0,0,0,https://github.com/gsoultan/bytehunt,"Fast, allocation-free byte and substring search with SSE2, AVX2 and NEON, and no dependencies"
+2026-12-22T06:17:16.355951Z,v6pool,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"IPv6 /64 prefix pool, reserved IID avoidance, ip6.arpa reverse domain and stateless FCrDNS codec"
+2026-12-22T06:17:38.913546Z,dns_wire,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Zero-copy no_std RFC 1035/3596/6891/8482 DNS wire codec with safe pointer guards and TXT chunking
+2026-12-22T06:17:52.390461Z,bytesum,0.1.0,0,0,https://github.com/gsoultan/bytesum,Fast checksums with no dependencies: CRC-32C on the processor's own instructions
+2026-12-22T06:17:59.954675Z,mime_stream,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Single-pass streaming RFC 5322 and MIME parser, mail builder and SMTP dot-stuffing state machine"
+2026-12-22T06:20:25.23317Z,reforge-lintian-encoding,0.1.0,0,0,,"Check Debian packaging files, DEP-3 headers, control scripts and installed text for Lintian national-encoding warnings."
+2026-12-22T06:20:46.082416Z,mail_auth_core,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Pure no-IO mail authentication primitives: DKIM (RSA-2048 compact p/q & Ed25519), SPF FSM and DMARC"
+2026-12-22T06:21:46.469873Z,pytauri-next-pyo3-utils,0.5.0,0,0,https://github.com/tsiresymila1/pytauri/,Utilities for PyO3
