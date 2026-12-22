@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T12:23:17.730696Z,rrstdown,0.1.0,0,0,https://github.com/umbertocicciaa/rrstdown,"A fast CommonMark 0.31.2 compliant Markdown to HTML compiler, usable as a library and a CLI"
+2026-12-22T12:23:26.657396Z,aesthetic_plusplus_dsl_derive,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,The #[dsl] macro of aesthetic++: serde attributes and a neutral schema for each IR type
+2026-12-22T12:23:30.952349Z,aesthetic_plusplus_ir,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"The IR of aesthetic++: scene types, canonical JSON, hashes, seeds, validation and diff"
+2026-12-22T12:23:34.659824Z,aesthetic_plusplus_dsl,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,The language front end of aesthetic++: a typed subset of Python compiled to a checked 3D scene
+2026-12-22T12:23:39.130322Z,aesthetic_plusplus_assets,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"The asset registry of aesthetic++: meshes, HDRIs, fonts and images pinned by hash, with their licenses"
+2026-12-22T12:23:45.20155Z,aesthetic_plusplus_geom,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"Node geometry of aesthetic++: primitives with fillets, CSG, voids and bevels"
+2026-12-22T12:24:15.778219Z,openctx,0.1.0,0,0,https://github.com/0xFilosoF/openctx,Task-scoped context selection for AI agents using Open Knowledge Format
+2026-12-22T12:26:17.763187Z,rdd-db-index,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Índices secundarios, únicos, parciales y multi-clave del motor ridd-db (M4)."
+2026-12-22T12:26:51.574729Z,zan-version,0.0.5,0,0,https://github.com/tamnd/zan,Lean release ordering and the elan toolchain name grammar.
+2026-12-22T12:31:21.230834Z,rdd-db-tx,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Transacciones MVCC, savepoints, idempotencia y outbox del motor rdd-db (M6)."
+2026-12-22T12:34:04.780995Z,aesthetic_plusplus_media,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"Screen text and video files of aesthetic++: layout, drawing and an ffmpeg encoder"
+2026-12-22T12:35:41.885901Z,jmap-mock,0.9.0,0,0,https://github.com/muelli/evolution-jmap,"A JMAP server for tests. Runs inside your Rust tests or as the jmap-mockd program, keeps mail, contacts, and calendars in memory for tests to seed and check, and can act like a limited, buggy, or hos…"
+2026-12-22T12:36:25.226249Z,rdd-db-query,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"DSL tipado, IR, planificador y ejecutor de consultas del motor rdd-db (M4)."
+2026-12-22T12:36:56.797801Z,zan-catalogue,0.0.5,0,0,https://github.com/tamnd/zan,The toolchain catalogue of zan: the size and SHA-256 of each Lean release asset.
+2026-12-22T12:39:29.721565Z,kafes-hachi,0.1.0,0,0,https://github.com/etairi/kafes,"Hachi (Nguyen, O'Rourke and Zhang, ePrint 2026/156): commitments to multilinear polynomials and vectors over extension fields of a prime field, recursive evaluation proofs, optional masks, and Greyho…"
+2026-12-22T12:41:28.881213Z,rdd-db-live,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Live queries, diffs y reanudación del motor rdd-db (M7)."
+2026-12-22T12:44:39.778325Z,aesthetic_plusplus_scene,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"Scene resolution of aesthetic++: placement, constraints, the camera and motion over time"
+2026-12-22T12:46:16.198258Z,veselo-ai,1.0.0,0,0,https://github.com/KOLAYDER69/veselo-rs,Official Rust helper & typed models/config client for Veselo AI (veselo.ai) — unified OpenAI & Anthropic AI API (205 models) and OAuth 2.1 remote MCP server
+2026-12-22T12:46:20.549177Z,lightgbm-infer,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,Pure-Rust LightGBM inference: load LightGBM text model dumps and predict with identical results - no lib_lightgbm C++ dependency. Zero runtime dependencies.
+2026-12-22T12:46:32.262968Z,rdd-db-client,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Cliente async, pool de conexiones y reintentos del motor rdd-db (M5)."
+2026-12-22T12:47:02.594525Z,zan-output,0.0.5,0,0,https://github.com/tamnd/zan,"Output formatting, styles and the JSON event stream for zan."
+2026-12-22T12:48:34.6511Z,rusty-time-series,0.1.0,0,0,https://github.com/Shubh-81/rusty-time-series,"Gorilla-style time-series compression: delta-of-delta timestamps, XOR-encoded floats, chunked storage and range queries"
+2026-12-22T12:49:28.533887Z,ntp-rs,0.1.0,0,0,https://tee-git.com/hacer-bark/ntp-rs,"A fast, precise NTP and NTS (Network Time Security) client built on tokio"
+2026-12-22T12:50:35.108168Z,hexforge,0.1.4,0,0,https://github.com/ernos/hexedit-gui,GTK4 vertical slice for the HexForge hex editor
+2026-12-22T12:51:36.266934Z,rdd-db-server,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Servidor TCP/TLS, autenticación, límites y administración del motor rdd-db (M5, M8)."
+2026-12-22T12:52:44.729058Z,easy_ui_core,0.1.0,0,0,https://github.com/huiyang233/easy_ui,"Zero-dependency, no_std, zero-copy, zero-unsafe embedded UI core"
+2026-12-22T12:52:49.259976Z,easy_ui_image_macros,0.1.0,0,0,https://github.com/huiyang233/easy_ui,Compile-time PNG/JPG/BMP/SVG image baking proc-macro for easy_ui_image
+2026-12-22T12:53:08.178121Z,easy_ui_soft,0.1.0,0,0,https://github.com/huiyang233/easy_ui,Software framebuffer renderer backend for easy_ui
+2026-12-22T12:53:17.772443Z,easy_ui_image,0.1.0,0,0,https://github.com/huiyang233/easy_ui,Static compile-time image! macro (PNG/JPG/BMP/SVG) and optional runtime decoders for easy_ui
+2026-12-22T12:53:22.899937Z,easy_ui_ttf,0.1.0,0,0,https://github.com/huiyang233/easy_ui,"Direct TTF/OTF/TTC anti-aliased FontProvider for easy_ui (no_std + alloc, based on fontdue)"
+2026-12-22T12:53:40.584888Z,rica,0.1.0,0,0,https://github.com/RelayHQX/Rica,"Statically typed, LLVM-compiled programming language and toolchain (rcc + LSP)"
+2026-12-22T12:54:42.214756Z,smsmax,0.1.0,0,0,https://github.com/exasms/smsmax-rust,"Async Rust client for the SMSMAX API v1 (send SMS to Thai mobiles, delivery results, credit balance, OTP)"
+2026-12-22T12:55:15.042499Z,aesthetic_plusplus_render,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"The renderers of aesthetic++: draft views and a wgpu path tracer, with grading"
+2026-12-22T12:56:40.44836Z,rdd-db-derive,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,Macros del motor rdd-db: accesores tipados para el DSL de consultas (M4).
+2026-12-22T12:56:43.654257Z,hyzmat-core,1.0.0,0,0,https://github.com/hyzmat-biz/hyzmat-sdk,"Shared HTTP core of the Hyzmat SDKs. Use hyzmat-sms, hyzmat-map or hyzmat-ota."
+2026-12-22T12:56:45.481807Z,hyzmat-map,1.0.0,0,0,https://github.com/hyzmat-biz/hyzmat-sdk,"Official Hyzmat Map SDK: geocoding, routing, live tracking and geofences for Turkmenistan"
+2026-12-22T12:56:46.446956Z,hyzmat-ota,1.0.0,0,0,https://github.com/hyzmat-biz/hyzmat-sdk,"Official Hyzmat OTA SDK: publish over-the-air updates, register builds and send push"
+2026-12-22T12:56:47.368308Z,hyzmat-sms,1.0.0,0,0,https://github.com/hyzmat-biz/hyzmat-sdk,Official Hyzmat SMS gateway SDK: send and receive SMS through https://sms.hyzmat.biz
+2026-12-22T12:56:48.027025Z,hyzmat-track,1.0.0,0,0,https://github.com/hyzmat-biz/hyzmat-sdk,"Official Hyzmat Track SDK: server events, releases, statistics and website monitors"
+2026-12-22T12:57:07.971065Z,zan-cli,0.0.5,0,0,https://github.com/tamnd/zan,The command line definitions for zan.
+2026-12-22T12:57:39.616808Z,bald-layout-address-dependence,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T13:01:51.53303Z,rdd-db-storage,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,"Almacenamiento KV, WAL y MVCC del motor rdd-db (M3)."
+2026-12-22T13:03:40.693731Z,aesthetic_plusplus_check,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"The checkers of aesthetic++: physics, composition, motion and text findings an LLM can act on"
+2026-12-22T13:03:57.835858Z,rnkit-crash,0.3.1,0,0,https://github.com/rust-native-kit/rust-native-kit,Crash reports of released Rust Native Kit apps
+2026-12-22T13:04:10.688877Z,platformer-abilities,0.1.0,0,0,https://gitlab.com/porky11/platformer-abilities,"Composable platformer movement abilities — dash, jump budget, glide, grapple — as small state machines the caller drives"
+2026-12-22T13:04:12.884671Z,cargo-targe,0.1.0,0,0,https://github.com/programmersd21/cargo-targe,"See where your Cargo target directory grows, by package, with diffing and CI budgets"
+2026-12-22T13:04:31.262535Z,rnkit-media,0.3.1,0,0,https://github.com/rust-native-kit/rust-native-kit,"Video, sound and recording for Rust Native Kit apps, with the player of each system"
+2026-12-22T13:04:34.562392Z,rnkit-push,0.3.1,0,0,https://github.com/rust-native-kit/rust-native-kit,Push notifications for Rust Native Kit applications
+2026-12-22T13:04:37.798149Z,rnkit-store,0.3.1,0,0,https://github.com/rust-native-kit/rust-native-kit,In-app purchases for Rust Native Kit applications
+2026-12-22T13:04:42.195835Z,rnkit-webview,0.3.1,0,0,https://github.com/rust-native-kit/rust-native-kit,"Web pages inside Rust Native Kit apps, in the web view of each system"
+2026-12-22T13:05:34.564876Z,alain-core,0.1.0,0,0,https://github.com/CamTosh/alain,Core data model and protocol types for Alain
+2026-12-22T13:05:53.884193Z,alain-engine,0.1.0,0,0,https://github.com/CamTosh/alain,"Local index, git history, memory evidence and context packing for Alain"
+2026-12-22T13:06:10.066632Z,plotte-rs-config,0.2.1,0,0,https://github.com/berkes/plotte.rs,Job settings (TOML) and GRBL machine caps for plotte.rs pen plotters
+2026-12-22T13:06:14.285569Z,rust-lz4-flex,0.14.0,0,0,https://github.com/antimatter-studios/lz4_flex,"A fork of lz4_flex carrying LZ4HC with a fixed-output mode (PSeitz/lz4_flex#244), published until upstream releases it."
+2026-12-22T13:06:14.550946Z,alain,0.1.0,0,0,https://github.com/CamTosh/alain,Local codebase memory for coding agents
+2026-12-22T13:07:01.200446Z,rdd-db-rdd,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,Adaptador del motor rdd-db al puerto DbAdapter de rdd (M2).
+2026-12-22T13:07:14.071344Z,zan-fetch,0.0.5,0,0,https://github.com/tamnd/zan,Streaming archive verification and strict tar extraction for zan.
+2026-12-22T13:14:05.183332Z,abmseed-market,0.2.1,0,0,https://github.com/kent-tokyo/abmseed,"General-purpose reproducible market engine for abmseed: reservation-price matching, dynamic asks, and time on market"
+2026-12-22T13:14:08.760744Z,aesthetic_plusplus_comp,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"Layered 2D scenes for aesthetic++: text, sprites, clips and models drawn without a browser"
+2026-12-22T13:15:09.136417Z,abmseed-calibration,0.2.1,0,0,https://github.com/kent-tokyo/abmseed,"Model-independent calibration and sensitivity analysis for abmseed: parameter spaces, Latin hypercube search, pattern search, Morris screening, and target time series"
+2026-12-22T13:16:20.229692Z,rattle-boundary,0.1.0,0,0,https://github.com/Folch/rattle-boundary,Turn Rattle contracts into runtime checks for the Rust side of the boundary
+2026-12-22T13:17:12.566156Z,plotte-rs-svg2gcode,0.2.1,0,0,https://github.com/berkes/plotte.rs,SVG to flattened polylines to G-code conversion for plotte.rs pen plotters
+2026-12-22T13:17:16.650704Z,abmseed-housing,0.2.1,0,0,https://github.com/kent-tokyo/abmseed,"Sample housing-market model built on abmseed-market: regions, households, investors, credit, developers, and price expectations"
+2026-12-22T13:17:18.807636Z,zan-lakefile,0.0.5,0,0,https://github.com/tamnd/zan,The files that Lake writes for a new package.
+2026-12-22T13:17:20.163928Z,plotte-rs-grbl,0.2.1,0,0,https://github.com/berkes/plotte.rs,"GRBL 1.1 serial connection actor for plotte.rs: streaming, status, pause/stop, recovery"
+2026-12-22T13:17:29.194024Z,plotte-rs-cli,0.2.1,0,0,https://github.com/berkes/plotte.rs,Command-line front-end for plotte.rs pen plotters (GRBL over USB serial)
+2026-12-22T13:17:48.156419Z,rdd-cloud-functions,0.1.0,0,0,https://github.com/jhonwick20262027-boop/rukito,Funciones Cloud para rdd: operaciones de persistencia en la nube integradas con rdd-db.
+2026-12-22T13:18:38.520303Z,plotte-rs-gui,0.2.1,0,0,https://github.com/berkes/plotte.rs,egui desktop GUI for plotte.rs pen plotters (GRBL over USB serial)
