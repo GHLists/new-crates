@@ -1,0 +1,80 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T18:23:26.796625Z,mecha10-behavior-core,5.0.0,1,1,https://github.com/mecha-industries/mecha10,"Behavior tree node trait, status and config schema for Mecha10"
+2026-12-22T18:23:37.030444Z,mecha10-cli-services,5.0.0,0,0,https://github.com/mecha-industries/mecha10,"API clients, build, training and bundle logic behind the mecha10 CLI"
+2026-12-22T18:23:41.813159Z,renew-cli,0.3.0,0,0,https://github.com/renew-engine/renew,"Command-line tools for renew games and the engine workspace, including project templates, asset processing, headless runs and replay"
+2026-12-22T18:23:50.002466Z,pravel-config,0.1.0,0,0,https://github.com/praveldev/config,"Configuration for pravel, the counterpart of @nestjs/config"
+2026-12-22T18:25:20.781042Z,mecha10-cli-app,5.0.0,0,0,https://github.com/mecha-industries/mecha10,"Mecha10 CLI shared context, UI, services and common command handlers"
+2026-12-22T18:25:33.672005Z,mecha10-cli-build,5.0.0,0,0,https://github.com/mecha-industries/mecha10,Mecha10 CLI build command handlers
+2026-12-22T18:25:45.668427Z,pxscrape-xvpn,0.0.1,0,0,https://codeberg.org/VPNAPIWrappers2/proxy-scraper.git,XVPN API scraper
+2026-12-22T18:25:54.259342Z,mecha10-cli-init,5.0.0,0,0,https://github.com/mecha-industries/mecha10,Mecha10 CLI init/assets command handlers
+2026-12-22T18:27:20.014946Z,labelkit,0.3.0,0,0,https://github.com/barisgit/labelkit,"Label printer models, exact 1-bit rasters, and sans-IO printer protocols."
+2026-12-22T18:27:22.627537Z,labelkit-jobs,0.3.0,0,0,https://github.com/barisgit/labelkit,"Print-once receipts, a reproducible print history, and the printer lock for labelkit."
+2026-12-22T18:27:23.67864Z,labelkit-render,0.3.0,0,0,https://github.com/barisgit/labelkit,"SVG, text, and QR rendering to exact labelkit rasters, and preview PNGs."
+2026-12-22T18:27:24.558896Z,labelkit-usb,0.3.0,0,0,https://github.com/barisgit/labelkit,"USB transport, device discovery, and the session runner for labelkit printers."
+2026-12-22T18:27:27.373496Z,labelkit-ops,0.3.0,0,0,https://github.com/barisgit/labelkit,"labelkit operations shared by the CLI and the bindings: print, reprint, status."
+2026-12-22T18:27:28.054605Z,tapestry-server,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,Serve Tapestry agents over HTTP
+2026-12-22T18:27:38.543154Z,l3d-rs-editor,0.2.5,0,0,https://github.com/holg/l3d-rs,"Editor for L3D (Luminaire 3D) files: the L3dAction → L3dState reducer with undo, driven by the L3D editor screens, scripts and the command line"
+2026-12-22T18:27:46.639082Z,pxscrape-1clickvpn,0.0.1,0,0,https://codeberg.org/VPNAPIWrappers2/proxy-scraper.git,AIVPN API scraper
+2026-12-22T18:27:58.455096Z,errpath,0.1.0,0,0,https://github.com/zaydmulani09/errpath,"Fail every system call site of an unmodified program, one at a time, and report crashes, hangs and silent data loss"
+2026-12-22T18:30:13.805425Z,labelkit-cli,0.3.0,0,0,https://github.com/barisgit/labelkit,The labelkit command line: label printing for people and agents.
+2026-12-22T18:33:34.752726Z,signalsmith-stretch-rust,0.1.0,0,0,https://github.com/SludgePhD/signalsmith-stretch-rust,Zero-dependency Rust port of the Signalsmith time stretcher and pitch shifter
+2026-12-22T18:33:36.654464Z,renew-mcp,0.3.0,0,0,https://github.com/renew-engine/renew,"Model Context Protocol server (stdio) for renew game projects: build, test, run headless, capture screenshots, process assets, read the engine documentation"
+2026-12-22T18:34:11.851497Z,pravel-schedule,0.1.0,0,0,https://github.com/praveldev/schedule,"Scheduled jobs for pravel, the counterpart of @nestjs/schedule"
+2026-12-22T18:38:29.518733Z,mecha10-cli-dev,5.0.0,0,0,https://github.com/mecha-industries/mecha10,Mecha10 CLI dev/run/sim command handlers
+2026-12-22T18:43:25.924881Z,renew-curve,0.3.0,0,0,https://github.com/renew-engine/renew,"Motion over time: easing, keyframed curves, gradients, springs, tweens, timers and noise"
+2026-12-22T18:44:33.034427Z,pravel-event-emitter,0.1.0,0,0,https://github.com/praveldev/event-emitter,"Events between the classes of a pravel application, the counterpart of @nestjs/event-emitter"
+2026-12-22T18:45:28.092468Z,morphiq-numerics-arch,0.1.0,0,0,https://github.com/MorphIQ-Labs/morphiq-numerics,"Safe binary64 SIMD lanes for morphiq-numerics: NEON, SSE2, AVX2+FMA and AVX-512F behind detection tokens. The workspace's only unsafe code."
+2026-12-22T18:45:30.047488Z,morphiq-numerics,0.1.0,0,0,https://github.com/MorphIQ-Labs/morphiq-numerics,"Target-independent binary64 numerics with explicit rounding and error contracts, seeded random streams and scalar-equivalent SIMD."
+2026-12-22T18:48:03.005361Z,ferroxygen_bufqueue,0.2.0,0,0,https://github.com/facebookincubator/roxygen,"A length-limited queue of shared byte segments, used by Roxygen and mvfstr"
+2026-12-22T18:48:29.026939Z,excra,1.0.0,0,0,https://github.com/adamDucken/excra,Exact Cargo-resolved Rust dependency documentation as Markdown for coding agents
+2026-12-22T18:48:30.055275Z,mantis-extractor,0.0.3,0,0,https://github.com/BRICCSS/mantis_extractor,"Fast concept extraction from text, inspired by QuickUMLS and SimString"
+2026-12-22T18:50:48.746999Z,easy_ui,0.2.0,0,0,https://github.com/huiyang233/easy_ui,"Unified facade crate for Easy UI — zero-dependency no_std embedded GUI with feature-gated renderers, images, and fonts"
+2026-12-22T18:51:07.097274Z,mecha10-cli-model,5.0.0,0,0,https://github.com/mecha-industries/mecha10,Mecha10 CLI model/train command handlers
+2026-12-22T18:51:24.091479Z,paperpath,0.1.0,0,0,https://github.com/STocidlowski/paperpath,"Drive document scanners directly: WIA 2.0 and TWAIN on Windows, SANE (scanimage) on Linux, behind one small blocking trait."
+2026-12-22T18:52:52.555856Z,anser,0.0.1,0,0,https://github.com/flyover-ai/anser,Rust-native Answer Set Programming (ASP) solver and toolchain
+2026-12-22T18:52:54.657174Z,anser-base,0.0.1,0,0,https://github.com/flyover-ai/anser,Core primitives and shared types for the Anser ASP toolchain
+2026-12-22T18:52:56.743046Z,anser-syntax,0.0.1,0,0,https://github.com/flyover-ai/anser,Lossless parser and syntax tree for the Anser ASP toolchain
+2026-12-22T18:52:58.854143Z,anser-program,0.0.1,0,0,https://github.com/flyover-ai/anser,"KR structures, reduct, and dependency graph for the Anser ASP toolchain"
+2026-12-22T18:53:00.949887Z,anser-render,0.0.1,0,0,https://github.com/flyover-ai/anser,Diagnostics and rendering utilities for the Anser ASP toolchain
+2026-12-22T18:53:27.902421Z,renew-canvas,0.3.0,0,0,https://github.com/renew-engine/renew,"Two-dimensional vector drawing on the GPU: shapes, images, text and clipping, batched into draws"
+2026-12-22T18:54:54.885399Z,pravel-terminus,0.1.0,0,0,https://github.com/praveldev/terminus,"Health checks for pravel, the counterpart of @nestjs/terminus"
+2026-12-22T18:55:21.547379Z,jmap-blocking,0.9.0,0,0,https://github.com/muelli/evolution-jmap,"A JMAP client for mail, contacts, and calendars that needs no async runtime. It finds the server, batches method calls, moves blobs, follows changes and push, signs in with OAuth 2.0, and sends HTTP…"
+2026-12-22T18:56:24.143241Z,mvfstr_wire,0.1.0,0,0,https://github.com/meta/mvfst,"QUIC wire formats for mvfstr: packet headers, packet numbers, frames and transport parameters"
+2026-12-22T18:56:25.958955Z,mvfstr_crypto,0.1.0,0,0,https://github.com/meta/mvfst,"QUIC packet protection, header protection and key derivation for mvfstr, on aws-lc-rs or ring"
+2026-12-22T18:56:27.656513Z,mvfstr_tls,0.1.0,0,0,https://github.com/meta/mvfst,The QUIC TLS handshake for mvfstr over rustls
+2026-12-22T18:56:29.522472Z,mvfstr_proto,0.1.0,0,0,https://github.com/meta/mvfst,"The sans-IO QUIC protocol core of mvfstr: endpoint, connections, streams, loss recovery and congestion control"
+2026-12-22T18:56:44.330276Z,merklepdf,0.1.1,0,0,https://github.com/Rbfinch/merklepdf,"merklepdf: builds papers from data, and checks that every number and figure can be traced"
+2026-12-22T18:56:49.449771Z,tauri-plugin-onebillion,0.1.0,0,0,https://github.com/clowk-in/1billion-tauri,"Push notifications with 1billion in a Tauri app: permission, device token, pushes and taps"
+2026-12-22T18:58:44.147963Z,jsonxml,0.1.1,0,0,https://github.com/WordLinea/jsonxml,"Convert XML to ordered JSON and back, generate JSON Schema from XSD and validate XML with XSD 1.1 in safe Rust"
+2026-12-22T18:59:44.412459Z,ppoppo-text,0.1.0,0,0,https://github.com/hakchin/ppoppo,"The character profile of a stored one-line name on ppoppo — which names are admitted, how two names are compared, and the line invariant a client or sink relies on"
+2026-12-22T18:59:53.55374Z,bald-resolve-extract-shared-commons,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T19:01:44.748629Z,api_diff,0.2.0,0,0,https://github.com/dehghandehnaviamin/api_diff,"OpenAPI diff tool that detects breaking changes between two OpenAPI 3.0 or 3.1 specifications, with HTML, SARIF, and terminal reports"
+2026-12-22T19:03:18.43132Z,anser-analysis,0.0.1,0,0,https://github.com/flyover-ai/anser,Static analysis and SCC classification for the Anser ASP toolchain
+2026-12-22T19:03:29.458689Z,renew-post,0.3.0,0,0,https://github.com/renew-engine/renew,"Post-processing over an HDR frame: bloom, tone mapping, grading, anti-aliasing, outlines, ambient occlusion and fog"
+2026-12-22T19:05:40.040787Z,pravel-orm,0.1.0,0,0,https://github.com/praveldev/orm,"Databases for pravel through SeaORM, the counterpart of @nestjs/typeorm"
+2026-12-22T19:06:33.562222Z,mvfstr_io,0.1.0,0,0,https://github.com/meta/mvfst,"Linux UDP I/O for mvfstr on sendmmsg and recvmmsg, with GSO and GRO"
+2026-12-22T19:06:38.274357Z,alignwave-buildinfo,0.1.0,0,0,https://github.com/bibymaths/alignwave,Build-script helper of alignwave: embeds the web app page and the git hash
+2026-12-22T19:06:57.633725Z,patch-guard,0.1.0,0,0,https://github.com/jvastola/patch-guard,Read-only preflight for independently authored Git text patches and exact file ownership
+2026-12-22T19:07:00.826523Z,artifact-proof,0.1.0,0,0,https://github.com/jvastola/artifact-proof,Engine-independent structured run receipts and streaming artifact integrity verification
+2026-12-22T19:07:26.162908Z,planar-optics,0.1.0,0,0,https://github.com/jvastola/planar-optics,"Engine-independent planar reflection geometry, reverse-Z off-axis projection, and texture sizing for stereo displays"
+2026-12-22T19:07:29.022234Z,spatial-input-core,0.1.0,0,0,https://github.com/jvastola/spatial-input-core,"Engine-independent spatial pointer modality handoff, capture and analog scroll."
+2026-12-22T19:07:31.77105Z,xr-motion-core,0.1.0,0,0,https://github.com/jvastola/xr-motion-core,"Engine-independent swept-sphere XR hand locomotion, tracking guards and bounded motion"
+2026-12-22T19:07:32.081138Z,alignwave-core,0.1.0,0,0,https://github.com/bibymaths/alignwave,"Pairwise and multiple sequence alignment: SIMD kernels, tiled DP engine, IO and bundles"
+2026-12-22T19:08:09.921941Z,alignwave-cli,0.1.0,0,0,https://github.com/bibymaths/alignwave,alignwave command-line interface
+2026-12-22T19:10:25.303357Z,krapfli-cref,0.1.1,0,0,https://github.com/ymeadows/krapfli,"Isolated, optional safe wrapper around the unmodified Google Brotli C encoder, used only to produce baseline encodings for comparison"
+2026-12-22T19:10:26.53424Z,krapfli-lz,0.1.1,0,0,https://github.com/ymeadows/krapfli,Exhaustive LZ77 match finder for krapfli: the Pareto frontier of backward matches at every position
+2026-12-22T19:10:27.303457Z,krapfli-verified,0.1.1,0,0,https://github.com/ymeadows/krapfli,"Small, formally verified building blocks of the krapfli Brotli encoder (bit accumulators, distance cache, context ids, Kraft sums, length code tables)"
+2026-12-22T19:10:28.518447Z,krapfli,0.1.1,0,0,https://github.com/ymeadows/krapfli,Ultra-high-effort Brotli encoder that emits standard RFC 7932 streams
+2026-12-22T19:10:29.613866Z,krapfli-seed,0.1.1,0,0,https://github.com/ymeadows/krapfli,"Safe Rust Brotli encoder (qualities 10 and 11) adopted from mbrotli, used for krapfli's seed streams"
+2026-12-22T19:11:56.248175Z,mcpdef-conform,0.7.0,0,0,https://github.com/lucheeseng827/nick-rust-project,"MCPdef — probe an MCP server without calling a tool: the revisions it speaks, its handshake, its tool list's hygiene, its error discipline and a digest of each tool (OSS engine)."
+2026-12-22T19:12:03.181819Z,svgmark,0.0.1,0,0,https://github.com/8gears/svgmark,"Turns ASCII diagrams into SVG. This crate only prints how to install svgmark, which is not distributed on crates.io."
+2026-12-22T19:13:35.696506Z,anser-ground,0.0.1,0,0,https://github.com/flyover-ai/anser,Typed grounder for the Anser ASP toolchain
+2026-12-22T19:13:40.024109Z,renew-render,0.3.0,0,0,https://github.com/renew-engine/renew,"The scene renderer: meshes, materials, lights, shadows, sky and the frame they compose into"
+2026-12-22T19:14:30.830686Z,spl-programmatic-signer-verifier-interface,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's SPL Programmatic Signer verifier interface crate
+2026-12-22T19:14:33.527113Z,spl-programmatic-signer-ed25519-verifier,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's SPL Programmatic Signer Ed25519 verifier crate
+2026-12-22T19:14:35.405381Z,spl-programmatic-signer-mldsa44-verifier-interface,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's SPL Programmatic Signer ML-DSA-44 verifier interface crate
+2026-12-22T19:14:38.270518Z,spl-programmatic-signer-mldsa44-verifier,0.0.0,0,0,https://github.com/solana-program/programmatic-signer,Reserved package name for Anza's SPL Programmatic Signer ML-DSA-44 verifier crate
+2026-12-22T19:15:02.316054Z,meshsync-core,0.1.0,0,0,https://github.com/selimstone/meshsync,"Core identity, operations, vector clocks, operation logs, and replica state for MeshSync."
+2026-12-22T19:16:06.997472Z,pravel-websockets-macros,0.1.0,0,0,https://github.com/praveldev/websockets,The `#[gateway]` attribute of pravel-websockets: a syntax shell over its builders
+2026-12-22T19:16:37.661954Z,mvfstr_driver,0.1.0,0,0,https://github.com/meta/mvfst,"Runs mvfstr QUIC endpoints on Roxygen's runtime, with the traits QUIC applications implement"
+2026-12-22T19:16:44.236174Z,meshsync-sync,0.1.0,0,0,https://github.com/selimstone/meshsync,In-process anti-entropy and operation synchronization primitives for MeshSync.
