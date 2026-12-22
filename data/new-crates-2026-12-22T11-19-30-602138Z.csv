@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T10:22:14.521191Z,grana-cli,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T10:22:26.474694Z,libsixseven-data,0.1.0,0,0,,"Slint-independent data models, observable collections, queries, virtualization and async data integration"
+2026-12-22T10:22:45.089542Z,rt-autodiff,0.1.0,0,0,https://github.com/sanjeevi0078/rt-autodiff,"Provably zero-allocation, #![no_std] compiler-level reverse-mode autodiff (std::autodiff / Revolve) and real-time MPC for robotics and control"
+2026-12-22T10:23:39.100212Z,git-pare,0.6.1,0,0,https://github.com/aeskildsen/git-pare,"Find and delete git branches that are already merged, also by squash or rebase"
+2026-12-22T10:24:55.605762Z,libsixseven-graphics,0.1.0,0,0,,"CPU graphics, charts, scene/model utilities and optional offscreen wgpu rendering"
+2026-12-22T10:25:29.405833Z,libsixseven-typography,0.1.0,0,0,,Validated typography metadata and scaling helpers for Slint applications
+2026-12-22T10:26:15.879096Z,bucketdb-derive,0.2.0,0,0,https://pyrossh.dev/repos/bucketdb,#[derive(Table)] for bucketdb's typed tables; use it through `bucketdb::orm`
+2026-12-22T10:27:07.639312Z,linesplitter,1.0.0,0,0,,"A line length linter for prose (comments, documentation) in Rust, Python, shell, and Markdown files. Prefers splitting at punctuation."
+2026-12-22T10:28:34.226958Z,neuropawn,0.0.2,0,0,https://github.com/eugenehp/neuropawn-rs,Rust driver for the NeuroPawn Knight and Knight IMU EEG boards over USB serial
+2026-12-22T10:30:02.469883Z,libsixseven-widgets,0.1.0,0,0,,"Independent widget tree, state, events and accessibility integration"
+2026-12-22T10:30:45.811279Z,elyld-scripts,1.0.0,0,0,https://github.com/tyler274/ElyLD,"Linker-script, version-script, and export-list parsing for ElyLD"
+2026-12-22T10:31:31.883832Z,apostle-pgsql,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T10:31:39.928854Z,reforge-lintian-extra-license,0.1.0,0,0,,"Identify possible extra license files in Debian package inventories using Lintian path, link, executable and binary exclusions."
+2026-12-22T10:37:47.595883Z,cloud-sqlx,0.0.1,0,0,,"A Cloud SQL connector for Rust with automatic IAM login, for sqlx and any other driver"
+2026-12-22T10:37:59.008935Z,roest-whisper,0.1.0,0,0,https://github.com/folknor/rost,"Whisper speech-to-text on the CPU, in pure Rust with zero dependencies"
+2026-12-22T10:38:01.989233Z,roest,0.1.0,0,0,https://github.com/folknor/rost,"Voice dictation in pure Rust: Silero speech detection, openWakeWord wake words, and Whisper text while someone speaks"
+2026-12-22T10:38:04.673203Z,roest-dictation,0.1.0,0,0,https://github.com/folknor/rost,"Norwegian dictation for Linux: say a wake word, speak, and the text is typed into the focused window. Runs on the CPU, offline"
+2026-12-22T10:38:48.77982Z,ntl,0.0.2,0,0,https://github.com/eugenehp/ntl-rs,Rust driver for the NTL WiFi EEG board (OpenBCI WiFi Shield protocol)
+2026-12-22T10:40:16.066396Z,reforge-lintian-binary-location,0.1.0,0,0,,"Check installed Debian ELF and ar file locations against Lintian rules for Multi-Arch, shared data and development packages."
+2026-12-22T10:41:33.191671Z,apostle-policy,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T10:42:25.359045Z,moru-types,0.1.0,0,0,https://github.com/nanticj/moru-types,"Rust library for exact values: decimal numbers, rounding, timestamps and civil dates, with no I/O."
+2026-12-22T10:42:27.718581Z,elyld-platform,1.0.0,0,0,https://github.com/tyler274/ElyLD,Platform traits and IDs for ElyLD
+2026-12-22T10:43:37.123871Z,quick-install,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-22T10:44:45.174845Z,next-plaid-api,0.0.1,0,0,https://bloom.security,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-22T10:46:19.409349Z,pass-the-crumbs,0.1.0,0,0,https://github.com/hongkongkiwi-ai-lab/pass-the-crumbs,"Shared, source-checked Git repository notes and short-lived web references for coding agents"
+2026-12-22T10:48:17.186023Z,glacier-deps,0.1.0,0,0,https://github.com/antoniofernandodj/glacier-ui,Baixa e fixa as bibliotecas de UI (só markup) de um app glacier-ui. Usado pela CLI `glacier` e pelo glacier-build.
+2026-12-22T10:49:15.850816Z,pieeg,0.0.2,0,0,https://github.com/eugenehp/pieeg-rs,Rust driver for the PiEEG Raspberry Pi hat (ADS1299 over SPI)
+2026-12-22T10:50:21.615108Z,reforge-lintian-debug-symbols,0.1.0,0,0,,"Check Debian ELF stripping diagnostics using Lintian rules for binaries, debug libraries and profiling libraries."
+2026-12-22T10:51:32.409133Z,rustpdf,0.1.0,0,0,https://github.com/sivajik34/rustpdf,"High-level, pure-Rust PDF form filling, flattening, true redaction, merging/splitting and PAdES digital signatures."
+2026-12-22T10:51:52.183466Z,apostle-protorpc,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T10:53:57.706247Z,elyld-args,1.0.0,0,0,https://github.com/tyler274/ElyLD,Command-line argument parsing for ElyLD
+2026-12-22T10:55:41.344184Z,libsixseven-platform,0.1.0,0,0,,Conservative compile-time platform detection for libsixseven
+2026-12-22T10:57:04.773081Z,libsixseven-render,0.1.0,0,0,,Renderer abstraction and deterministic software rendering backend
+2026-12-22T10:59:43.239364Z,shimmer-rs,0.0.2,0,0,https://github.com/eugenehp/shimmer-rs,Rust driver for the Shimmer3 wearable sensor over Bluetooth serial
+2026-12-22T10:59:59.338344Z,pi_topic,0.1.0,0,0,https://github.com/GaiaWorld/pi_net/tree/crateio,Thread-safe MQTT topic filter index
+2026-12-22T11:00:52.52674Z,reforge-lintian-soname,0.1.0,0,0,,"Compare Debian package names with public library SONAMEs using Lintian transition suffixes, NSS exclusions and multiarch paths."
+2026-12-22T11:01:37.013283Z,apostle-psql,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T11:01:41.220281Z,pi_mqtt5,0.1.0,0,0,https://github.com/GaiaWorld/pi_net/tree/crateio,Single-node MQTT 5 and 3.1.1 QoS 0 broker over pi_net
+2026-12-22T11:01:50.146428Z,exepack-cli,0.7.0,0,0,https://github.com/xhebox/exepack,"Embed items into an executable's own container, one per item, with optional compression."
+2026-12-22T11:03:02.186403Z,architura,0.1.0,0,0,https://github.com/nazmul-hussain/architura-rs,"A live, animated map of any system's architecture, drawn from its logs. One program, no dependencies."
+2026-12-22T11:03:10.819406Z,sourceform-fx-sdk,0.1.0,0,0,,Single-request and streaming stereo FX protocol for Sourceform CLI
+2026-12-22T11:03:21.285699Z,ensyntax,0.1.0-dev.4,0,0,https://github.com/SergeyShk/enSyntax,Fast English dependency parser: heads and Universal Dependencies relations
+2026-12-22T11:05:36.37034Z,elyld-layout,1.0.0,0,0,https://github.com/tyler274/ElyLD,"Layout, resolution, and symbol-db engine for ElyLD"
+2026-12-22T11:06:18.703769Z,warp-tui,1.1.0,0,0,https://github.com/mertssmnoglu/warp-tui,Cloudflare Zero Trust WARP Terminal UI
+2026-12-22T11:10:01.691696Z,synchroni,0.0.2,0,0,https://github.com/eugenehp/synchroni-rs,"Pure-Rust driver for Synchroni (Trio, Octo, Neo, Uno) and OB5000 / OB3000 EEG devices over Bluetooth LE, with a fixed row layout"
+2026-12-22T11:10:29.985423Z,reforge-lintian-rpath,0.1.0,0,0,,"Report Debian Lintian RPATH and RUNPATH diagnostics for extracted ELF search paths, including multiarch and GHC exclusions."
+2026-12-22T11:10:54.360037Z,cellix-crossterm,0.39.0,0,0,https://github.com/quill-27f/cellix,"crossterm 0.29.0 with a fix to its kqueue input source, carried for Cellix"
+2026-12-22T11:10:58.231281Z,arf-fmt,0.1.0,0,0,https://github.com/nahco314/arf,"A fast, robust Rust formatter that never gives up"
+2026-12-22T11:11:12.314398Z,cellix-components,0.39.0,0,0,https://github.com/quill-27f/cellix,Shared presentation and interaction for Cellix clients
+2026-12-22T11:11:38.271278Z,apostle-serialize,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T11:12:37.096054Z,cmake-guru-config,0.1.0,0,0,https://github.com/cmake-guru/cmake-guru/tree/master/crates/cmake-guru-config,Config for CMake-Guru
+2026-12-22T11:12:50.387909Z,cmake-guru-syntax,0.1.0,0,0,https://github.com/cmake-guru/cmake-guru/tree/master/crates/cmake-guru-syntax,AST & Parser for CMake-Guru
+2026-12-22T11:14:29.236588Z,cmake-guru-sema,0.1.0,0,0,https://github.com/cmake-guru/cmake-guru/tree/master/crates/cmake-guru-sema,Semantic analysis for CMake-Guru
+2026-12-22T11:14:40.523975Z,cmake-guru-lint,0.1.0,0,0,https://github.com/cmake-guru/cmake-guru/tree/master/crates/cmake-guru-lint,Linter for CMake-Guru
+2026-12-22T11:15:03.289177Z,cmake-guru-lsp,0.1.0,0,0,https://github.com/cmake-guru/cmake-guru/tree/master/crates/cmake-guru-lsp,Language server protocol for CMake-Guru
+2026-12-22T11:17:05.698407Z,elyld-pe,1.0.0,0,0,https://github.com/tyler274/ElyLD,PE32+ / COFF and UEFI linking support for ElyLD
+2026-12-22T11:19:15.514711Z,lgate,0.1.0,0,0,https://github.com/yoshihirosuzuki/lgate,Claude Code Stop hook that keeps Claude's replies in the languages you choose
