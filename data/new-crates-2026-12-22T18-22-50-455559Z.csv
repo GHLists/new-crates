@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T17:21:28.180137Z,pravel,0.1.0,0,0,https://github.com/praveldev/pravel,"A NestJS-style framework core for Rust, running on Axum"
+2026-12-22T17:22:03.142978Z,scalix-sdk,0.1.0,0,0,https://github.com/scalixworld/scalix-world-sdk,"Official Rust SDK for Scalix Cloud — ScalixNova Postgres, Scalix Run containers, Scalix Build, AI inference, Functions, KV, Object Storage, and Domains."
+2026-12-22T17:23:21.03199Z,renew-image,0.3.0,0,0,https://github.com/renew-engine/renew,"Images in memory: decoding, encoding, conversion, resizing and mip chains"
+2026-12-22T17:25:48.777123Z,extend-office-charts-wasm,0.4.0,0,0,https://github.com/extend-hq/office-kit,WebAssembly bindings for the Office Open XML chart renderer
+2026-12-22T17:26:32.803443Z,glasscal,0.1.1,0,0,https://github.com/alexmylonas/glass-cal,Minimal native macOS menu-bar calendar with Liquid Glass
+2026-12-22T17:31:10.164654Z,zork-backend-solana,0.3.4,0,0,https://github.com/DHOTNetworks/zork,"Solana SBPF v3 LLVM IR, no_std Rust SBF crate, and IDL JSON generator for Zork"
+2026-12-22T17:31:45.95765Z,sklearn-infer,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,Pure-Rust scikit-learn inference: load models exported to the sklearn-infer/1 JSON schema and predict with identical results - no Python or scikit-learn runtime dependency.
+2026-12-22T17:31:47.589643Z,pravel-testing,0.1.0,0,0,https://github.com/praveldev/pravel,"Testing module, overrides and in-process requests for pravel"
+2026-12-22T17:33:21.567561Z,renew-font,0.3.0,0,0,https://github.com/renew-engine/renew,"Fonts: TrueType parsing, glyph rasterisation, distance fields, atlases and text layout"
+2026-12-22T17:35:50.705421Z,bs-sdk,0.2.0,0,0,https://github.com/priaansh-gupta/beast-search,"Pure safe Rust SDK for invoking Beast Search (bs) with lifecycle hooks, SSRF-safe webhooks, and self-healing error envelopes."
+2026-12-22T17:36:12.759363Z,extend-pages-wasm,0.6.7,0,0,https://github.com/extend-hq/office-kit,WebAssembly bindings for the extend-pages parser and serializer
+2026-12-22T17:36:55.588294Z,laravel-rust-govbr,0.1.0,0,0,,Cliente OIDC gov.br independente para aplicações Rust
+2026-12-22T17:38:53.913074Z,tapestry-sandbox,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,"Task-scoped, OS-isolated tools for Tapestry agents"
+2026-12-22T17:38:56.378718Z,tapestry-cli,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,Run a Tapestry agent from the command line
+2026-12-22T17:40:50.408499Z,napled,0.1.0,0,0,https://gitlab.com/zillowe/website,"Zillowe's UI components for desktop apps in Rust: about 50 of them in one calm design, light and dark, for GPUI"
+2026-12-22T17:41:49.260383Z,zorkc,0.3.4,0,0,https://github.com/DHOTNetworks/zork,The Zork smart contract compiler targeting EVM (native bytecode / Yul) and Solana (SBPF v3 LLVM IR / Rust SBF)
+2026-12-22T17:42:08.981475Z,pravel-cli,0.1.0,0,0,https://github.com/praveldev/pravel,"Command line tool of pravel: creates an application, generates modules, controllers and services, and starts, builds and tests a project"
+2026-12-22T17:42:12.738826Z,crater-mesh,0.9.0,0,0,https://github.com/UverseLabs/crater,"Fast, exact mesh Booleans and 40+ mesh operations (repair, simplify, remesh, slice, ray queries) on the CPU, GPU and WebGPU"
+2026-12-22T17:42:36.934579Z,ts_kv_store_kameo,0.0.0-alpha0,0,0,,placeholder
+2026-12-22T17:43:26.569301Z,renew-mesh,0.3.0,0,0,https://github.com/renew-engine/renew,"Readers for the mesh and model files other tools write (glTF 2.0 in full, OBJ, STL, PLY), an importer that turns them into one plain-data scene, and a cooked binary form of it: everything validated o…"
+2026-12-22T17:44:05.658344Z,laravel-rust-persian,0.1.1,0,0,https://github.com/hadikhanian/laravel-rust-persian,"Jalali calendar, Persian digits and text normalization, and localized money formatting for Laravel for Rust."
+2026-12-22T17:46:36.980413Z,extend-slides-wasm,0.6.4,0,0,https://github.com/extend-hq/office-kit,WebAssembly bindings for the Extend PowerPoint parser
+2026-12-22T17:46:37.299113Z,kessel-term,0.1.0,0,0,https://github.com/AlakazamLabs/kessel-term,"A headless terminal session: one PTY, one authoritative screen, any number of viewers, and a controller that can restart without losing either."
+2026-12-22T17:47:14.107294Z,laravel-cloud-domains,0.1.0,0,0,https://github.com/xavizera/laravel-cloud-domains,Let your customers connect their own domains to your multi-tenant Laravel Rust application on Laravel Cloud.
+2026-12-22T17:49:38.238467Z,spoolframe-protocol-types,0.22.0,0,0,https://github.com/Spoolframe/spoolframe-server,"The data spoolframe/client/1 messages carry, without the envelope."
+2026-12-22T17:52:23.191835Z,zork-lsp,0.3.4,0,0,https://github.com/DHOTNetworks/zork,Zero-dependency Language Server Protocol (LSP) server for Zork smart contracts
+2026-12-22T17:52:30.494995Z,pravel-validation-macros,0.1.0,0,0,https://github.com/praveldev/validation,The `Validate` derive of pravel-validation: a syntax shell over its rules
+2026-12-22T17:52:59.238272Z,easy_ui_eg,0.1.0,0,0,https://github.com/huiyang233/easy_ui,"embedded-graphics-core DrawTarget renderer adapter for easy_ui (no_std, 0 unsafe)"
+2026-12-22T17:53:22.934656Z,renew-nav,0.3.0,0,0,https://github.com/renew-engine/renew,"Deterministic navigation: grids, graphs, navigation meshes, path search and local avoidance"
+2026-12-22T17:53:27.848653Z,easy_ui_wgpu,0.1.0,0,0,https://github.com/huiyang233/easy_ui,wgpu GPU-accelerated renderer backend for easy_ui (0 unsafe)
+2026-12-22T17:55:02.617781Z,rpi-mess-client,0.1.0,0,0,https://github.com/pi-rust/rpi-extension,"Mess v1 client, wire types and local memberships for rpi"
+2026-12-22T17:55:12.326645Z,ergodis-rules,0.3.0,0,0,https://github.com/tavisrudd/ergodis,Finite weighted and Boolean rule evaluation with certificates
+2026-12-22T17:55:14.637621Z,ergodis,0.3.0,0,0,https://github.com/tavisrudd/ergodis,"Exact solver for schedules, SMT-LIB scripts, recursive rules and algebraic structure, with checked certificates"
+2026-12-22T17:55:36.615207Z,roast-fingerprints,20261222.0.0,0,0,https://github.com/ducks/roest-rs,Roast curve fingerprints
+2026-12-22T17:55:37.260633Z,roast-quality,20261222.0.0,0,0,https://github.com/ducks/roest-rs,Telemetry quality checks
+2026-12-22T17:55:37.793863Z,roast-resample,20261222.0.0,0,0,https://github.com/ducks/roest-rs,Regular sampling and smoothing
+2026-12-22T17:55:40.710936Z,roast-repeatability,20261222.0.0,0,0,https://github.com/ducks/roest-rs,Within-profile repeatability
+2026-12-22T17:55:41.240717Z,roast-report,20261222.0.0,0,0,https://github.com/ducks/roest-rs,Printable roast laboratory reports
+2026-12-22T17:56:00.362651Z,easy_ui_stm32_dma2d,0.1.0,0,0,https://github.com/huiyang233/easy_ui,"STM32 DMA2D hardware 2D acceleration adapter for easy_ui (no_std, 0 unsafe)"
+2026-12-22T17:56:06.363725Z,easy_ui_fontgen,0.1.0,0,0,https://github.com/huiyang233/easy_ui,Offline 4-bit anti-aliased .euf font subset baker for easy_ui
+2026-12-22T17:59:06.393866Z,extend-sheets,0.0.1,0,0,,Parse and format spreadsheet cell references and ranges in A1 notation
+2026-12-22T18:03:02.848778Z,pravel-validation,0.1.0,0,0,https://github.com/praveldev/validation,"Validation rules for pravel, the counterpart of class-validator"
+2026-12-22T18:03:24.442499Z,renew-save,0.3.0,0,0,https://github.com/renew-engine/renew,"Save files: versioned binary sections, compression, checksums and atomic writes"
+2026-12-22T18:04:04.11978Z,so-cli,0.4.12,0,0,https://github.com/physics404/so,A terminal interface for StackOverflow
+2026-12-22T18:05:47.542924Z,pageon-transport,0.9.0,0,0,https://github.com/hupe1980/pageon,"pageon's network transport: vetted dialing, TLS, HTTP/1.1 and HTTP/2, pooling and socket counters, as pageon's agent or with Chrome's TLS and HTTP/2 fingerprint"
+2026-12-22T18:07:32.054525Z,npulab,0.1.0,0,0,https://github.com/buamod/npulab,"Local AI hardware lab: detect hardware, fit open models, and pick the best model per use case"
+2026-12-22T18:13:22.945154Z,pravel-config-macros,0.1.0,0,0,https://github.com/praveldev/config,The `FromEnv` derive of pravel-config: a syntax shell over its reader
+2026-12-22T18:13:24.204769Z,renew-assets,0.3.0,0,0,https://github.com/renew-engine/renew,"Loading and tracking assets at runtime: sources, typed handles, background loads and hot reload"
+2026-12-22T18:21:28.90264Z,mecha10-base,5.0.0,0,0,https://github.com/mecha-industries/mecha10,"Lightweight shared foundation for mecha10: config, errors, messages, topics and schemas"

@@ -8,81 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 17:20 UTC
+## Latest list — 2026-12-22 18:22 UTC
 
-New crates published between 2026-12-22 16:23 UTC and 2026-12-22 17:20 UTC.
+New crates published between 2026-12-22 17:20 UTC and 2026-12-22 18:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T17-20-43-509968Z.csv)
+[Full CSV](data/new-crates-2026-12-22T18-22-50-455559Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 16:25:43 | [creso-extension-api](https://crates.io/crates/creso-extension-api) | 1.0.0 | 0 | SDK for native CresoEdit extensions: commands, views, custom editors, language… |
-| 2026-12-22 16:28:08 | [sieveplate-jail](https://crates.io/crates/sieveplate-jail) | 0.1.1 | 0 | Process-isolated cells: seccomp (default-deny syscall allowlist) + Landlock fil… |
-| 2026-12-22 16:30:10 | [ymlio-core](https://crates.io/crates/ymlio-core) | 1.0.0 | 0 | Splits, combines and edits YAML without changing anything else in the text |
-| 2026-12-22 16:30:13 | [ymlio](https://crates.io/crates/ymlio) | 1.0.0 | 0 | Takes big YAML files apart and puts them together again without changing anythi… |
-| 2026-12-22 16:30:39 | [nom-query](https://crates.io/crates/nom-query) | 0.1.0 | 0 | A nom parser for SQL |
-| 2026-12-22 16:33:15 | [unuit-flow](https://crates.io/crates/unuit-flow) | 1.0.0 | 0 | U.N. User Interface Toolkit — reusable node-graph canvas, layout, and interacti… |
-| 2026-12-22 16:38:16 | [sieveplate-senses](https://crates.io/crates/sieveplate-senses) | 0.1.1 | 0 | L1: sensory layer — zero-poll event sources (timer, TCP, inotify file, eBPF bri… |
-| 2026-12-22 16:40:49 | [anvilpress-plugin-api](https://crates.io/crates/anvilpress-plugin-api) | 0.1.0 | 0 | The data AnvilPress exchanges with its plugins: hooks, their values and context… |
-| 2026-12-22 16:40:52 | [anvilpress-plugin](https://crates.io/crates/anvilpress-plugin) | 0.1.0 | 0 | Write AnvilPress plugins in Rust: hook handlers, settings, content, storage and… |
-| 2026-12-22 16:42:47 | [ytmusic](https://crates.io/crates/ytmusic) | 0.1.0 | 0 | An async client for YouTube Music: search, browse, library, playlists, radio, l… |
-| 2026-12-22 16:43:03 | [blindapi](https://crates.io/crates/blindapi) | 0.0.0 | 0 | BlindAPI client library. This release reserves the name. See https://blindapi.a… |
-| 2026-12-22 16:43:12 | [blindapi-crypto](https://crates.io/crates/blindapi-crypto) | 0.0.0 | 0 | Part of the BlindAPI client library. This release reserves the name. See https:… |
-| 2026-12-22 16:43:14 | [blindapi-text](https://crates.io/crates/blindapi-text) | 0.0.0 | 0 | Part of the BlindAPI client library. This release reserves the name. See https:… |
-| 2026-12-22 16:43:16 | [blindapi-expand](https://crates.io/crates/blindapi-expand) | 0.0.0 | 0 | Part of the BlindAPI client library. This release reserves the name. See https:… |
-| 2026-12-22 16:43:18 | [blindapi-page](https://crates.io/crates/blindapi-page) | 0.0.0 | 0 | Part of the BlindAPI client library. This release reserves the name. See https:… |
-| 2026-12-22 16:48:06 | [shortcutkit-core](https://crates.io/crates/shortcutkit-core) | 0.1.0 | 0 | Shortcut model, parser, chord matcher, conflict analysis and persistence behind… |
-| 2026-12-22 16:48:08 | [gpui-shortcutkit](https://crates.io/crates/gpui-shortcutkit) | 0.1.0 | 0 | User-rebindable keyboard, mouse and scroll shortcuts for GPUI applications |
-| 2026-12-22 16:48:52 | [sieveplate-engine](https://crates.io/crates/sieveplate-engine) | 0.1.1 | 0 | L4: cell instantiation engine — create/destroy/snapshot/restore/scale-to-zero w… |
-| 2026-12-22 16:49:30 | [blindapi-wasm](https://crates.io/crates/blindapi-wasm) | 0.0.0 | 0 | Part of the BlindAPI client library. This release reserves the name. See https:… |
-| 2026-12-22 16:54:54 | [authkestra-cli](https://crates.io/crates/authkestra-cli) | 0.16.2 | 0 | CLI project scaffolder and feature configurator for Authkestra |
-| 2026-12-22 16:57:05 | [sieveplate-sysdef](https://crates.io/crates/sieveplate-sysdef) | 0.1.1 | 0 | L7: declarative system definition — spec → plan → closure hash → diff/rollback… |
-| 2026-12-22 16:57:33 | [kgames](https://crates.io/crates/kgames) | 0.1.1 | 0 | reserved name |
-| 2026-12-22 16:58:45 | [tensor_math](https://crates.io/crates/tensor_math) | 0.1.0 | 0 | N-dimensional tensors and dense matrices: linear algebra, matrix decompositions… |
-| 2026-12-22 16:59:32 | [zork-diagnostics](https://crates.io/crates/zork-diagnostics) | 0.3.4 | 0 | Source spans, error codes, and diagnostic reporting for the Zork smart contract… |
-| 2026-12-22 16:59:45 | [zork-ir](https://crates.io/crates/zork-ir) | 0.3.4 | 0 | ZIR and control-flow MIR intermediate representations for the Zork smart contra… |
-| 2026-12-22 16:59:59 | [zork-fmt](https://crates.io/crates/zork-fmt) | 0.3.4 | 0 | Source code formatter for the Zork smart contract language |
-| 2026-12-22 17:00:15 | [zork-syntax](https://crates.io/crates/zork-syntax) | 0.3.4 | 0 | Indentation-aware lexer, AST, and clause parser for the Zork smart contract lan… |
-| 2026-12-22 17:00:32 | [zork-checker](https://crates.io/crates/zork-checker) | 0.3.4 | 0 | Type checker, Web3 safety rules (E0201-E0209), and MIR lowering for the Zork co… |
-| 2026-12-22 17:01:51 | [peermatrix](https://crates.io/crates/peermatrix) | 0.1.0 | 0 | A terminal UI for libp2p unified-testing: pick implementations, get their image… |
-| 2026-12-22 17:04:10 | [twinpencils-core](https://crates.io/crates/twinpencils-core) | 0.1.0 | 0 | Deterministic Rust financial calculation engine for TwinPencils by SameMath (na… |
-| 2026-12-22 17:04:22 | [twinpencils-wasm](https://crates.io/crates/twinpencils-wasm) | 0.1.0 | 0 | WebAssembly bindings for the TwinPencils Core Rust financial calculation engine |
-| 2026-12-22 17:04:28 | [twinpencils-cli](https://crates.io/crates/twinpencils-cli) | 0.1.0 | 0 | Native high-throughput CLI & batch verifier powered by twinpencils-core |
-| 2026-12-22 17:04:49 | [extend-odf](https://crates.io/crates/extend-odf) | 0.4.0 | 0 | Shared OpenDocument package, style, text and drawing readers for the Office Kit… |
-| 2026-12-22 17:04:52 | [extend-office-art](https://crates.io/crates/extend-office-art) | 0.3.0 | 0 | Shared Office picture, shape, connector and saved SmartArt rendering for Rust a… |
-| 2026-12-22 17:04:53 | [extend-office-charts](https://crates.io/crates/extend-office-charts) | 0.4.0 | 0 | Render Office Open XML charts to SVG from native Rust or WebAssembly |
-| 2026-12-22 17:04:55 | [extend-pages](https://crates.io/crates/extend-pages) | 0.6.7 | 0 | Native DOCX, DOC and ODT parsing with a shared document model and DOCX serializ… |
-| 2026-12-22 17:04:55 | [extend-slides](https://crates.io/crates/extend-slides) | 0.6.4 | 0 | Parse PowerPoint PPTX and legacy PPT presentations into a structured model |
-| 2026-12-22 17:05:42 | [renew-csv](https://crates.io/crates/renew-csv) | 0.3.0 | 0 | Reading and writing delimiter-separated tables |
-| 2026-12-22 17:05:46 | [renew-jpeg](https://crates.io/crates/renew-jpeg) | 0.3.0 | 0 | A JPEG decoder that answers for every byte string |
-| 2026-12-22 17:05:49 | [renew-mp3](https://crates.io/crates/renew-mp3) | 0.3.0 | 0 | MP3 decoding for MPEG-1, MPEG-2 and MPEG-2.5 Layer III streams, with seeking an… |
-| 2026-12-22 17:05:51 | [renew-vorbis](https://crates.io/crates/renew-vorbis) | 0.3.0 | 0 | Ogg container and Vorbis audio decoding |
-| 2026-12-22 17:05:58 | [renew-anim](https://crates.io/crates/renew-anim) | 0.3.0 | 0 | Deterministic skeletal animation: skeletons, clips, blending, state machines an… |
-| 2026-12-22 17:06:41 | [nanoua-nodeset](https://crates.io/crates/nanoua-nodeset) | 0.1.0 | 0 | Compiles OPC UA NodeSet2 XML into a static nanoua address space |
-| 2026-12-22 17:06:44 | [nanoua](https://crates.io/crates/nanoua) | 0.1.0 | 0 | An OPC UA server for microcontrollers: no_std, no heap, runtime independent |
-| 2026-12-22 17:06:47 | [nanoua-ota](https://crates.io/crates/nanoua-ota) | 0.1.0 | 0 | Firmware update with the A/B strategy over an OPC UA FileType object, for nanoua |
-| 2026-12-22 17:07:00 | [zan-reservoir](https://crates.io/crates/zan-reservoir) | 0.0.6 | 0 | Look up Lean packages in the Reservoir index, as Lake does, with a cache in zan… |
-| 2026-12-22 17:07:25 | [zan-git](https://crates.io/crates/zan-git) | 0.0.6 | 0 | Git sources for zan: one partial clone per remote in the store, and package che… |
-| 2026-12-22 17:07:27 | [zan-probe](https://crates.io/crates/zan-probe) | 0.0.6 | 0 | Read a lakefile.lean with the Lake of its toolchain, through a small Lean progr… |
-| 2026-12-22 17:07:29 | [zan-resolver](https://crates.io/crates/zan-resolver) | 0.0.6 | 0 | Choose the dependencies of a Lean workspace as `lake update` does. |
-| 2026-12-22 17:07:41 | [sieveplate-ctl](https://crates.io/crates/sieveplate-ctl) | 0.1.1 | 0 | The `sieve` CLI: apply/run/rollback declarative systems, run the vertical-slice… |
-| 2026-12-22 17:08:32 | [mandelbrot_julia](https://crates.io/crates/mandelbrot_julia) | 0.2.0 | 0 | Interactive variable-precision (rug) Mandelbrot and Julia fractal explorer with… |
-| 2026-12-22 17:10:24 | [pravel-common](https://crates.io/crates/pravel-common) | 0.1.0 | 0 | Traits, context, replies and exceptions shared by every pravel crate |
-| 2026-12-22 17:10:30 | [zork-verify](https://crates.io/crates/zork-verify) | 0.3.4 | 0 | SMT-LIB2 encoder and Z3 formal verifier for Zork smart contract invariants |
-| 2026-12-22 17:10:31 | [pravel-macros](https://crates.io/crates/pravel-macros) | 0.1.0 | 0 | Attribute macros of pravel: a syntax shell over its builders |
-| 2026-12-22 17:10:34 | [tapestry-protocol](https://crates.io/crates/tapestry-protocol) | 0.1.0 | 0 | Tapestry agent protocol: Submission Queue / Event Queue types |
-| 2026-12-22 17:10:36 | [tapestry-core](https://crates.io/crates/tapestry-core) | 0.1.0 | 0 | Tapestry agent core: session lifecycle, agent loop, model interaction |
-| 2026-12-22 17:10:39 | [tapestry-adapter-agui](https://crates.io/crates/tapestry-adapter-agui) | 0.1.0 | 0 | AG-UI 1.0 event adapter for Tapestry |
-| 2026-12-22 17:10:41 | [tapestry-adapter-a2a](https://crates.io/crates/tapestry-adapter-a2a) | 0.1.0 | 0 | A2A 1.0 event adapter for Tapestry |
-| 2026-12-22 17:10:43 | [tapestry-adapter-cli](https://crates.io/crates/tapestry-adapter-cli) | 0.1.0 | 0 | Command-line output adapter for Tapestry event streams |
-| 2026-12-22 17:10:45 | [pravel-core](https://crates.io/crates/pravel-core) | 0.1.0 | 0 | Modules, execution pipeline, lifecycle and application factory of pravel |
-| 2026-12-22 17:10:45 | [tapestry-agent-codex](https://crates.io/crates/tapestry-agent-codex) | 0.1.0 | 0 | Optional Codex App Server external agent loop |
-| 2026-12-22 17:10:57 | [pravel-platform-axum](https://crates.io/crates/pravel-platform-axum) | 0.1.0 | 0 | Axum platform for pravel |
-| 2026-12-22 17:11:06 | [pravel-microservices](https://crates.io/crates/pravel-microservices) | 0.1.0 | 0 | Message and event patterns, transports and a TCP transport for pravel |
-| 2026-12-22 17:13:43 | [renew-json](https://crates.io/crates/renew-json) | 0.3.0 | 0 | JSON with no dependencies: a reader (bytes in, a borrowed document out, a named… |
-| 2026-12-22 17:15:25 | [extend-office-art-wasm](https://crates.io/crates/extend-office-art-wasm) | 0.3.0 | 0 | WebAssembly bindings for the Office picture, shape and ink renderer |
-| 2026-12-22 17:19:25 | [colab-cli-rs](https://crates.io/crates/colab-cli-rs) | 0.6.3 | 0 | Native Windows Google Colab CLI in Rust |
-| 2026-12-22 17:20:32 | [zork-backend-evm](https://crates.io/crates/zork-backend-evm) | 0.3.4 | 0 | Direct EVM bytecode assembler (Shanghai/Cancun/Osaka), Yul emitter, and Keccak-… |
+| 2026-12-22 17:21:28 | [pravel](https://crates.io/crates/pravel) | 0.1.0 | 0 | A NestJS-style framework core for Rust, running on Axum |
+| 2026-12-22 17:22:03 | [scalix-sdk](https://crates.io/crates/scalix-sdk) | 0.1.0 | 0 | Official Rust SDK for Scalix Cloud — ScalixNova Postgres, Scalix Run containers… |
+| 2026-12-22 17:23:21 | [renew-image](https://crates.io/crates/renew-image) | 0.3.0 | 0 | Images in memory: decoding, encoding, conversion, resizing and mip chains |
+| 2026-12-22 17:25:48 | [extend-office-charts-wasm](https://crates.io/crates/extend-office-charts-wasm) | 0.4.0 | 0 | WebAssembly bindings for the Office Open XML chart renderer |
+| 2026-12-22 17:26:32 | [glasscal](https://crates.io/crates/glasscal) | 0.1.1 | 0 | Minimal native macOS menu-bar calendar with Liquid Glass |
+| 2026-12-22 17:31:10 | [zork-backend-solana](https://crates.io/crates/zork-backend-solana) | 0.3.4 | 0 | Solana SBPF v3 LLVM IR, no_std Rust SBF crate, and IDL JSON generator for Zork |
+| 2026-12-22 17:31:45 | [sklearn-infer](https://crates.io/crates/sklearn-infer) | 0.1.0 | 0 | Pure-Rust scikit-learn inference: load models exported to the sklearn-infer/1 J… |
+| 2026-12-22 17:31:47 | [pravel-testing](https://crates.io/crates/pravel-testing) | 0.1.0 | 0 | Testing module, overrides and in-process requests for pravel |
+| 2026-12-22 17:33:21 | [renew-font](https://crates.io/crates/renew-font) | 0.3.0 | 0 | Fonts: TrueType parsing, glyph rasterisation, distance fields, atlases and text… |
+| 2026-12-22 17:35:50 | [bs-sdk](https://crates.io/crates/bs-sdk) | 0.2.0 | 0 | Pure safe Rust SDK for invoking Beast Search (bs) with lifecycle hooks, SSRF-sa… |
+| 2026-12-22 17:36:12 | [extend-pages-wasm](https://crates.io/crates/extend-pages-wasm) | 0.6.7 | 0 | WebAssembly bindings for the extend-pages parser and serializer |
+| 2026-12-22 17:36:55 | [laravel-rust-govbr](https://crates.io/crates/laravel-rust-govbr) | 0.1.0 | 0 | Cliente OIDC gov.br independente para aplicações Rust |
+| 2026-12-22 17:38:53 | [tapestry-sandbox](https://crates.io/crates/tapestry-sandbox) | 0.1.0 | 0 | Task-scoped, OS-isolated tools for Tapestry agents |
+| 2026-12-22 17:38:56 | [tapestry-cli](https://crates.io/crates/tapestry-cli) | 0.1.0 | 0 | Run a Tapestry agent from the command line |
+| 2026-12-22 17:40:50 | [napled](https://crates.io/crates/napled) | 0.1.0 | 0 | Zillowe's UI components for desktop apps in Rust: about 50 of them in one calm… |
+| 2026-12-22 17:41:49 | [zorkc](https://crates.io/crates/zorkc) | 0.3.4 | 0 | The Zork smart contract compiler targeting EVM (native bytecode / Yul) and Sola… |
+| 2026-12-22 17:42:08 | [pravel-cli](https://crates.io/crates/pravel-cli) | 0.1.0 | 0 | Command line tool of pravel: creates an application, generates modules, control… |
+| 2026-12-22 17:42:12 | [crater-mesh](https://crates.io/crates/crater-mesh) | 0.9.0 | 0 | Fast, exact mesh Booleans and 40+ mesh operations (repair, simplify, remesh, sl… |
+| 2026-12-22 17:42:36 | [ts_kv_store_kameo](https://crates.io/crates/ts_kv_store_kameo) | 0.0.0-alpha0 | 0 | placeholder |
+| 2026-12-22 17:43:26 | [renew-mesh](https://crates.io/crates/renew-mesh) | 0.3.0 | 0 | Readers for the mesh and model files other tools write (glTF 2.0 in full, OBJ,… |
+| 2026-12-22 17:44:05 | [laravel-rust-persian](https://crates.io/crates/laravel-rust-persian) | 0.1.1 | 0 | Jalali calendar, Persian digits and text normalization, and localized money for… |
+| 2026-12-22 17:46:36 | [extend-slides-wasm](https://crates.io/crates/extend-slides-wasm) | 0.6.4 | 0 | WebAssembly bindings for the Extend PowerPoint parser |
+| 2026-12-22 17:46:37 | [kessel-term](https://crates.io/crates/kessel-term) | 0.1.0 | 0 | A headless terminal session: one PTY, one authoritative screen, any number of v… |
+| 2026-12-22 17:47:14 | [laravel-cloud-domains](https://crates.io/crates/laravel-cloud-domains) | 0.1.0 | 0 | Let your customers connect their own domains to your multi-tenant Laravel Rust… |
+| 2026-12-22 17:49:38 | [spoolframe-protocol-types](https://crates.io/crates/spoolframe-protocol-types) | 0.22.0 | 0 | The data spoolframe/client/1 messages carry, without the envelope. |
+| 2026-12-22 17:52:23 | [zork-lsp](https://crates.io/crates/zork-lsp) | 0.3.4 | 0 | Zero-dependency Language Server Protocol (LSP) server for Zork smart contracts |
+| 2026-12-22 17:52:30 | [pravel-validation-macros](https://crates.io/crates/pravel-validation-macros) | 0.1.0 | 0 | The `Validate` derive of pravel-validation: a syntax shell over its rules |
+| 2026-12-22 17:52:59 | [easy_ui_eg](https://crates.io/crates/easy_ui_eg) | 0.1.0 | 0 | embedded-graphics-core DrawTarget renderer adapter for easy_ui (no_std, 0 unsaf… |
+| 2026-12-22 17:53:22 | [renew-nav](https://crates.io/crates/renew-nav) | 0.3.0 | 0 | Deterministic navigation: grids, graphs, navigation meshes, path search and loc… |
+| 2026-12-22 17:53:27 | [easy_ui_wgpu](https://crates.io/crates/easy_ui_wgpu) | 0.1.0 | 0 | wgpu GPU-accelerated renderer backend for easy_ui (0 unsafe) |
+| 2026-12-22 17:55:02 | [rpi-mess-client](https://crates.io/crates/rpi-mess-client) | 0.1.0 | 0 | Mess v1 client, wire types and local memberships for rpi |
+| 2026-12-22 17:55:12 | [ergodis-rules](https://crates.io/crates/ergodis-rules) | 0.3.0 | 0 | Finite weighted and Boolean rule evaluation with certificates |
+| 2026-12-22 17:55:14 | [ergodis](https://crates.io/crates/ergodis) | 0.3.0 | 0 | Exact solver for schedules, SMT-LIB scripts, recursive rules and algebraic stru… |
+| 2026-12-22 17:55:36 | [roast-fingerprints](https://crates.io/crates/roast-fingerprints) | 20261222.0.0 | 0 | Roast curve fingerprints |
+| 2026-12-22 17:55:37 | [roast-quality](https://crates.io/crates/roast-quality) | 20261222.0.0 | 0 | Telemetry quality checks |
+| 2026-12-22 17:55:37 | [roast-resample](https://crates.io/crates/roast-resample) | 20261222.0.0 | 0 | Regular sampling and smoothing |
+| 2026-12-22 17:55:40 | [roast-repeatability](https://crates.io/crates/roast-repeatability) | 20261222.0.0 | 0 | Within-profile repeatability |
+| 2026-12-22 17:55:41 | [roast-report](https://crates.io/crates/roast-report) | 20261222.0.0 | 0 | Printable roast laboratory reports |
+| 2026-12-22 17:56:00 | [easy_ui_stm32_dma2d](https://crates.io/crates/easy_ui_stm32_dma2d) | 0.1.0 | 0 | STM32 DMA2D hardware 2D acceleration adapter for easy_ui (no_std, 0 unsafe) |
+| 2026-12-22 17:56:06 | [easy_ui_fontgen](https://crates.io/crates/easy_ui_fontgen) | 0.1.0 | 0 | Offline 4-bit anti-aliased .euf font subset baker for easy_ui |
+| 2026-12-22 17:59:06 | [extend-sheets](https://crates.io/crates/extend-sheets) | 0.0.1 | 0 | Parse and format spreadsheet cell references and ranges in A1 notation |
+| 2026-12-22 18:03:02 | [pravel-validation](https://crates.io/crates/pravel-validation) | 0.1.0 | 0 | Validation rules for pravel, the counterpart of class-validator |
+| 2026-12-22 18:03:24 | [renew-save](https://crates.io/crates/renew-save) | 0.3.0 | 0 | Save files: versioned binary sections, compression, checksums and atomic writes |
+| 2026-12-22 18:04:04 | [so-cli](https://crates.io/crates/so-cli) | 0.4.12 | 0 | A terminal interface for StackOverflow |
+| 2026-12-22 18:05:47 | [pageon-transport](https://crates.io/crates/pageon-transport) | 0.9.0 | 0 | pageon's network transport: vetted dialing, TLS, HTTP/1.1 and HTTP/2, pooling a… |
+| 2026-12-22 18:07:32 | [npulab](https://crates.io/crates/npulab) | 0.1.0 | 0 | Local AI hardware lab: detect hardware, fit open models, and pick the best mode… |
+| 2026-12-22 18:13:22 | [pravel-config-macros](https://crates.io/crates/pravel-config-macros) | 0.1.0 | 0 | The `FromEnv` derive of pravel-config: a syntax shell over its reader |
+| 2026-12-22 18:13:24 | [renew-assets](https://crates.io/crates/renew-assets) | 0.3.0 | 0 | Loading and tracking assets at runtime: sources, typed handles, background load… |
+| 2026-12-22 18:21:28 | [mecha10-base](https://crates.io/crates/mecha10-base) | 5.0.0 | 0 | Lightweight shared foundation for mecha10: config, errors, messages, topics and… |
 
 ## Data source
 
