@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T08:21:51.841159Z,apostle-githost,0.0.1,0,0,,"The githost component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T08:23:26.487767Z,artifact-cli,0.1.1,0,0,https://github.com/taiga-tech/artifact-cli,A standalone CLI for Claude Code Artifacts using existing local credentials
+2026-12-22T08:24:11.593417Z,schematron-fake,0.22.0,0,0,https://github.com/schematron-rust/schematron-rust/tree/main/schematron-fake,Fake data generation for Schematron: writes XML documents that satisfy a schema.
+2026-12-22T08:24:21.928395Z,blitz-security,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,"OAuth 2.1 resource-server policy, SHA-256 lockfile pinning and static MCP metadata auditing"
+2026-12-22T08:25:27.237622Z,grana-plugin-host,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T08:26:30.116547Z,strudel-atlas,0.1.0,0,0,https://github.com/PedroZappa/strudel-atlas,"Structured, version-aware reference knowledge for the Strudel ecosystem"
+2026-12-22T08:27:23.786229Z,pearl-ui,0.13.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The PEARL product surface: queue list, report, keys, telemetry and the live host."
+2026-12-22T08:30:05.363763Z,elyld-linker-layout,1.0.0,0,0,https://github.com/tyler274/ElyLD,Data structures for storing linker layout information
+2026-12-22T08:30:06.253134Z,reforge-lintian-broken-links,0.1.0,0,0,,Report unresolved symlinks and missing literal wildcard targets across Debian package and dependency inventories using Lintian rules.
+2026-12-22T08:31:21.753989Z,vecanim-ir,0.1.0,0,0,https://github.com/honsunrise/vecanim,Zero-allocation no_std compact binary vector & animation IR (VA01) with streaming reader and optional alloc/std scene evaluator
+2026-12-22T08:31:30.750598Z,vecanim,0.1.0,0,0,https://github.com/honsunrise/vecanim,"Pure-Rust no_std analytical scanline vector & animation engine supporting zero-alloc bare-metal MCUs, Rgb565/Rgba8888 surfaces, desktop, and WebAssembly"
+2026-12-22T08:31:40.225746Z,vecanim-eg,0.1.0,0,0,https://github.com/honsunrise/vecanim,no_std embedded-graphics DrawTarget adapter for the vecanim scanline vector & animation engine
+2026-12-22T08:31:42.803583Z,apostle-http,0.0.1,0,0,,"The http component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T08:31:59.112605Z,vecanim-compiler,0.1.0,0,0,https://github.com/honsunrise/vecanim,Ahead-of-time compiler turning SVG/SMIL/CSS and Lottie JSON animations into compact VA01 binary IR for vecanim
+2026-12-22T08:32:06.324563Z,grana-canvas,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T08:34:49.60365Z,er7-cli,0.1.0,0,0,https://github.com/er7-rust/er7-rust,"The er7 command: read, query, normalize, and fake HL7® v2 messages in the ER7 encoding. HL7®, and FHIR® are the registered trademarks of Health Level Seven International and their use of these tradem…"
+2026-12-22T08:36:07.011277Z,blitz-skills,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,SEP-2640 Skills providers and content integrity
+2026-12-22T08:39:38.328173Z,reforge-lintian-font-metadata,0.1.0,0,0,,Check Debian OpenType and TrueType font filenames and OS/2 embedding flags and return Lintian tags and messages.
+2026-12-22T08:41:34.328939Z,apostle-iam,0.0.1,0,0,,"The iam component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T08:41:40.637084Z,elyld-linker-trace,1.0.0,0,0,https://github.com/tyler274/ElyLD,Data structures for storing trace outputs from ElyLD
+2026-12-22T08:42:01.902354Z,grana-lod,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T08:42:42.759596Z,everglass-cli,0.1.0,0,0,https://github.com/NeuralGTR/everglass,"Starts, runs, checks and packages Everglass apps"
+2026-12-22T08:43:18.609682Z,bald-lone-link,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T08:45:06.871578Z,nhs-core,0.0.1,0,0,https://github.com/nhs-rust/nhs-rust,"Core types and rules shared by the nhs-rust crates: ODS codes, NHS numbers, and dates."
+2026-12-22T08:45:23.37177Z,script-didge,0.0.1,0,0,https://github.com/merely-made/inker,"Lua on didgeridoo for knot notes, rules and commands: an inker BlockEvaluator and a ValueEngine over didgeridoo, the piccolo fork (pure Rust, sandboxed, budgeted by the VM's own fuel)."
+2026-12-22T08:47:47.247349Z,blitz-ui,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,Dual-track MCP Apps resources and model summaries
+2026-12-22T08:49:40.642623Z,reforge-lintian-games-section,0.1.0,0,0,,Check Debian games section metadata against command directories and flag misplaced shared package data using Lintian rules.
+2026-12-22T08:49:48.838224Z,yomitan-api,0.3.0,0,0,https://github.com/Oreoezi/yomitan-api-rs,Typed async client for the Yomitan Browser API
+2026-12-22T08:52:07.910391Z,grana-localization,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T08:52:09.184101Z,apostle-jose,0.0.1,0,0,,"The jose component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T08:53:21.610035Z,elyld-fs,1.0.0,0,0,https://github.com/tyler274/ElyLD,Filesystem and archive I/O for ElyLD
+2026-12-22T08:54:46.335474Z,schematron-cli,0.22.0,0,0,https://github.com/schematron-rust/schematron-rust/tree/main/schematron-cli,"The schematron command line tool: validate, lint and explain Schematron schemas, and generate fake XML documents that satisfy them."
+2026-12-22T08:58:48.354526Z,agent-bridge-cli,0.4.0,0,0,https://github.com/Erimons-chan/agent-bridge,"Pairing-code based secure output transfer between AI tools, locally and over LAN"
+2026-12-22T08:59:40.603661Z,reforge-lintian-csh,0.1.0,0,0,,Identify csh and tcsh interpreters in Debian control and installed scripts using Lintian path exceptions.
+2026-12-22T09:01:46.194765Z,apostle-kms,0.0.1,0,0,,"The kms component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T09:02:14.364894Z,grana-format,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T09:02:20.585492Z,mzd-boot-layout,0.4.0,0,0,https://github.com/aeharding/mzd-kit,"Pure safe Rust dynamic eMMC RelFS shrink, ext4 A/B slot planner, and factory revert verifier for Mazda Connect Gen-1"
+2026-12-22T09:03:16.879774Z,mzd-boot-kexec,0.4.0,0,0,https://github.com/aeharding/mzd-kit,"Zero-dependency ARMv7 kexec handoff, FDT patcher, cmu-boot.toml verifier, and read-only preflight for mzd-boot"
+2026-12-22T09:04:12.009779Z,mzd-display,0.4.0,0,0,https://github.com/aeharding/mzd-kit,"Zero-opinion, zero-X11 display surface for mzd-kit Guests: pure 2D CPU framebuffer (Display) and direct 60 fps DRM/GBM/GLES2 + mzd-vm offscreen GL (GlDisplay)"
+2026-12-22T09:04:40.038755Z,mzd-boot-menu,0.4.0,0,0,https://github.com/aeharding/mzd-kit,Minimalist Commander-only 800x480 DRM dumb-buffer UI and state machine for mzd-boot (zero external deps)
+2026-12-22T09:04:56.390731Z,elyld-linker-utils,1.0.0,0,0,https://github.com/tyler274/ElyLD,Code shared by libelyld and linker-diff
+2026-12-22T09:05:09.381307Z,mzd-option-a2-ffx00,0.4.0,0,0,https://github.com/aeharding/mzd-kit,"Zero-dependency fail-closed /dev/ffx00 Two-Stage installer, verifier, 1-command bit-exact reverter, and PID-1 VIP keepalive flash-helper"
+2026-12-22T09:09:34.544763Z,eqn-clifford,0.2.0,0,0,https://github.com/jannabiforever/eqn,Experimental: Clifford algebras of quadratic forms and exterior algebras for eqn.
+2026-12-22T09:10:02.657595Z,reforge-lintian-autobuild,0.1.0,0,0,,Flag missing or negative XS-Autobuild declarations on Debian non-free source-only uploads using Lintian rules.
+2026-12-22T09:10:35.634107Z,mzd-pack,0.4.0,0,0,https://github.com/aeharding/mzd-kit,Zero-kernel-compile ~2-second guest overlay packer for mzd-kit FAT32 Live-USB & Two-Stage eMMC images
+2026-12-22T09:11:39.381774Z,apostle-middleware,0.0.1,0,0,,"The middleware component of the Apostle family, under development in a private estate. Proprietary; all rights reserved."
+2026-12-22T09:11:41.149011Z,hio_smtp,0.1.0,0,0,https://atomgit.com/net3/hio.git,"Per-core !Send SMTP server (25/465/587) and outbound client with STARTTLS, DKIM, DANE hooks, and IPv6 freebind source selection for hio"
+2026-12-22T09:12:04.960726Z,grana-bench,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T09:14:03.199382Z,mzkp,0.1.0,0,0,https://github.com/herumi/mzkp-rust,"Rust binding of mzkp, a zero-knowledge proof library on mcl (Groth16 and Nova IVC)"
+2026-12-22T09:14:50.807403Z,crenspire-whatsapp,0.1.0,0,0,https://github.com/crenspire/laravel-rust-whatsapp,"Send and receive WhatsApp messages in Laravel Rust through the WhatsApp Business Cloud API: templates, media, interactive messages, webhooks, a message log, notifications, and a fake for tests."
+2026-12-22T09:16:10.596658Z,s7commplus-rs,0.3.0,0,0,https://github.com/huishuo-infotech/s7commplus-rs,"Pure-Rust async Siemens S7CommPlus (S7-1200/1500/PLCSIM) protocol stack: TLS 1.3/1.2 (rustls), Non-TLS V3 CSI SessionKey, Plain V1, Legitimation, and online symbolic browsing"
+2026-12-22T09:16:32.952794Z,elymalloc-c,3.7.2,0,0,https://github.com/tyler274/ElyMalloc,C ABI libc malloc override (libmimalloc.so.3 / libmimalloc-secure.so.3)
+2026-12-22T09:18:03.827525Z,oxishark-input,0.0.2,0,0,https://github.com/vchernoy/oxishark,"Capture input for oxishark tools: files, standard input, FIFOs, compressed captures, stop on signal"
+2026-12-22T09:18:04.938725Z,oxiwatch,0.0.2,0,0,https://github.com/vchernoy/oxishark,"Zeek-compatible network logs (conn, dns, http, ssl) from pcap/pcapng captures, in safe Rust on the oxishark core"
