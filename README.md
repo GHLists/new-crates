@@ -8,54 +8,62 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 01:20 UTC
+## Latest list — 2026-12-22 02:21 UTC
 
-New crates published between 2026-12-22 00:18 UTC and 2026-12-22 01:20 UTC.
+New crates published between 2026-12-22 01:20 UTC and 2026-12-22 02:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T01-20-26-124294Z.csv)
+[Full CSV](data/new-crates-2026-12-22T02-21-15-462505Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 00:24:40 | [grapharch-render-engine](https://crates.io/crates/grapharch-render-engine) | 0.3.12 | 0 | What the GraphArch renderer suites share: plan model, markup, publication ident… |
-| 2026-12-22 00:25:46 | [ordkey](https://crates.io/crates/ordkey) | 0.1.0 | 0 | Mathematically bijective, prefix-free, order-preserving tuple key codec with fe… |
-| 2026-12-22 00:25:52 | [dsync-core](https://crates.io/crates/dsync-core) | 0.1.0 | 0 | Fast, verified, delta-capable file synchronization over QUIC (the library behin… |
-| 2026-12-22 00:25:57 | [dsync-cli](https://crates.io/crates/dsync-cli) | 0.1.0 | 0 | rsync-like command for fast, verified, delta-capable file synchronization over… |
-| 2026-12-22 00:26:14 | [tsci-interpolate](https://crates.io/crates/tsci-interpolate) | 0.17.0 | 0 | Rational approximation, piecewise polynomials, and regular-grid interpolation i… |
-| 2026-12-22 00:26:24 | [sc-runtime-desktop](https://crates.io/crates/sc-runtime-desktop) | 0.7.0 | 0 | Tauri operation bridge with attach-or-host daemon ownership. |
-| 2026-12-22 00:27:26 | [reforge-lintian-ocaml-archives](https://crates.io/crates/reforge-lintian-ocaml-archives) | 0.1.0 | 0 | Check Debian OCaml libraries and plugins for missing companion archives and str… |
-| 2026-12-22 00:29:38 | [harfile](https://crates.io/crates/harfile) | 0.8.0 | 0 | Streaming writer for HTTP Archive (HAR) files |
-| 2026-12-22 00:32:22 | [plecc](https://crates.io/crates/plecc) | 0.1.0 | 0 | A library for working with pleccative numbers |
-| 2026-12-22 00:34:38 | [grapharch-collectors-diagram](https://crates.io/crates/grapharch-collectors-diagram) | 0.3.12 | 0 | GraphArch Diagram Collector Suite: PlantUML and Fletcher collectors |
-| 2026-12-22 00:35:48 | [wsieve](https://crates.io/crates/wsieve) | 0.1.0 | 0 | Compact no_std dual-limit (entry count + weight) SIEVE eviction cache |
-| 2026-12-22 00:36:42 | [helium-columnar](https://crates.io/crates/helium-columnar) | 0.1.0 | 0 | Columnar compression framework with a typed coder pipeline, JSON-driven schemas… |
-| 2026-12-22 00:37:31 | [reforge-lintian-installer-fields](https://crates.io/crates/reforge-lintian-installer-fields) | 0.1.0 | 0 | Check Package-Type and Installer-Menu-Item bytes in Debian binary and installer… |
-| 2026-12-22 00:38:08 | [hrdr-transcript](https://crates.io/crates/hrdr-transcript) | 0.33.0 | 0 | hrdr's transcript model: entries, the event reducer and their serialized form.… |
-| 2026-12-22 00:40:10 | [spv-hoard](https://crates.io/crates/spv-hoard) | 0.1.0 | 0 | Content-addressed cache around glslc, so a shader build script only recompiles… |
-| 2026-12-22 00:40:10 | [glass_bench_core](https://crates.io/crates/glass_bench_core) | 0.1.0 | 0 | Geometry, motion, focus grid, input routing and text field for glass_bench UIs |
-| 2026-12-22 00:40:12 | [glass_bench_fonts](https://crates.io/crates/glass_bench_fonts) | 0.1.0 | 0 | Inter and Noto Sans subsets as bytes for glass_bench |
-| 2026-12-22 00:40:14 | [glass_bench_paint](https://crates.io/crates/glass_bench_paint) | 0.1.0 | 0 | The glass_bench command list: Painter, TextStyle, quality tiers and text measur… |
-| 2026-12-22 00:40:16 | [glass_bench_render](https://crates.io/crates/glass_bench_render) | 0.1.0 | 0 | Instanced wgpu renderer for glass UIs: rounded rects, rings, glow, shadows, ima… |
-| 2026-12-22 00:40:17 | [glass_bench_soft](https://crates.io/crates/glass_bench_soft) | 0.1.0 | 0 | no_std CPU renderer for glass_bench: runs a Painter command list into a caller… |
-| 2026-12-22 00:44:00 | [acorn-acre](https://crates.io/crates/acorn-acre) | 0.9.0 | 0 | Portable Application Configuration for Research Enablement (ACRE) data model, p… |
-| 2026-12-22 00:44:37 | [grapharch-collectors-markdown](https://crates.io/crates/grapharch-collectors-markdown) | 0.3.12 | 0 | GraphArch Markdown Collector Suite: authored Markdown and SPARQL pages, MkDocs… |
-| 2026-12-22 00:46:01 | [glass_bench_svg](https://crates.io/crates/glass_bench_svg) | 0.1.0 | 0 | SVG icons for glass_bench: parse once, rasterise with resvg at the drawn pixel… |
-| 2026-12-22 00:46:24 | [yuzuriha](https://crates.io/crates/yuzuriha) | 0.1.0 | 0 | Bounded, tenant-aware concurrency for outbound calls on Tokio |
-| 2026-12-22 00:47:19 | [reforge-lintian-ocaml-executable](https://crates.io/crates/reforge-lintian-ocaml-executable) | 0.1.0 | 0 | Detect the Debian Lintian ocaml-custom-executable warning from saved file descr… |
-| 2026-12-22 00:49:41 | [prusalink-cli](https://crates.io/crates/prusalink-cli) | 0.2.0 | 0 | Command-line tool for Prusa 3D printers: status, live progress, uploads and job… |
-| 2026-12-22 00:54:06 | [logifos](https://crates.io/crates/logifos) | 0.1.1 | 0 | Deterministic math formula rendering to SVG: the versioned JSON request boundar… |
-| 2026-12-22 00:54:38 | [grapharch-documentors-metadata](https://crates.io/crates/grapharch-documentors-metadata) | 0.3.12 | 0 | GraphArch Metadata Documentor Suite: native header metadata and scope inclusion… |
-| 2026-12-22 00:56:02 | [glass_bench_ui](https://crates.io/crates/glass_bench_ui) | 0.1.0 | 0 | Themeable glass components for glass_bench: panel, pill focus, tabs, button, me… |
-| 2026-12-22 00:57:32 | [reforge-lintian-gfortran](https://crates.io/crates/reforge-lintian-gfortran) | 0.1.0 | 0 | Check GFortran module version headers against Debian package dependencies using… |
-| 2026-12-22 01:04:38 | [grapharch-documentors-vocabulary](https://crates.io/crates/grapharch-documentors-vocabulary) | 0.3.12 | 0 | GraphArch Vocabulary Documentor Suite: annotated terms, term tables, SKOS, SHAC… |
-| 2026-12-22 01:06:01 | [glass_bench_check](https://crates.io/crates/glass_bench_check) | 0.1.0 | 0 | Test helpers for glass_bench screens: overlap, clipping, contrast over the real… |
-| 2026-12-22 01:08:20 | [reforge-lintian-config-scripts](https://crates.io/crates/reforge-lintian-config-scripts) | 0.1.0 | 0 | Detect old-style Debian library configuration scripts and embedded multiarch pa… |
-| 2026-12-22 01:11:05 | [template-auy-macros-core](https://crates.io/crates/template-auy-macros-core) | 0.2.0 | 0 | Núcleo puro do template-auy: AST, validadores e codegen sem proc_macro. |
-| 2026-12-22 01:11:20 | [template-auy-macros](https://crates.io/crates/template-auy-macros) | 0.2.0 | 0 | Ponte proc-macro do template-auy: converte tokens em AST sem conter regra de li… |
-| 2026-12-22 01:11:35 | [template-auy](https://crates.io/crates/template-auy) | 0.2.0 | 0 | Composição SSR compilada com AST validada e saída HTML canônica. |
-| 2026-12-22 01:14:37 | [grapharch-planner](https://crates.io/crates/grapharch-planner) | 0.3.12 | 0 | The GraphArch Assemble and Resolve publication stages: revision validation and… |
-| 2026-12-22 01:17:48 | [reforge-lintian-build-artifacts](https://crates.io/crates/reforge-lintian-build-artifacts) | 0.1.0 | 0 | Detect CMake caches, private CMake paths and embedded Waf archives in Debian pa… |
-| 2026-12-22 01:18:01 | [fhir-fake](https://crates.io/crates/fhir-fake) | 0.1.0 | 0 | Fake data for FHIR®: seeded, reproducible random FHIR resources and message Bun… |
-| 2026-12-22 01:19:16 | [round-table-protocol](https://crates.io/crates/round-table-protocol) | 0.1.0 | 0 | RTP, the Round Table Protocol: the message model, socket frames, and the lead a… |
+| 2026-12-22 01:21:44 | [eikogram-svg](https://crates.io/crates/eikogram-svg) | 0.2.0 | 0 | The claricle SVG model: byte-faithful decode and serialize + the vector-manipul… |
+| 2026-12-22 01:22:04 | [facial-geometry-math](https://crates.io/crates/facial-geometry-math) | 1.0.0 | 0 | Zero-dependency MediaPipe 478-landmark 3D facial anthropometry formulas: head-r… |
+| 2026-12-22 01:22:13 | [sorane-gov-xml](https://crates.io/crates/sorane-gov-xml) | 0.1.0 | 0 | Clean-room Japanese official XML reader, pure-Rust XSLT 1.0 form renderer, and… |
+| 2026-12-22 01:23:19 | [eikogram-emf-core](https://crates.io/crates/eikogram-emf-core) | 0.1.0 | 0 | EMF/EMF+/WMF metafile record parser (typed record model) |
+| 2026-12-22 01:24:38 | [grapharch-renderers-html](https://crates.io/crates/grapharch-renderers-html) | 0.3.12 | 0 | GraphArch HTML Renderer Suite: one static HTML document of a publication |
+| 2026-12-22 01:27:16 | [reforge-lintian-chown](https://crates.io/crates/reforge-lintian-chown) | 0.1.0 | 0 | Report deprecated dotted chown arguments and line numbers in Debian scripts usi… |
+| 2026-12-22 01:27:42 | [pactox-core](https://crates.io/crates/pactox-core) | 0.2.0 | 0 | Pure, offline-first contract diff, multi-LLM schema compatibility, token budget… |
+| 2026-12-22 01:27:54 | [pactox-transport](https://crates.io/crates/pactox-transport) | 0.2.0 | 0 | Live stdio and Streamable HTTP/SSE MCP capture, credential redaction, and safe… |
+| 2026-12-22 01:28:07 | [pactox](https://crates.io/crates/pactox) | 0.2.0 | 0 | All-in-one Rust auditor for MCP contracts, multi-LLM schema compatibility, toke… |
+| 2026-12-22 01:30:43 | [scah-html](https://crates.io/crates/scah-html) | 0.2.0 | 0 | Streaming HTML tag lexer and open-element tree used by scah. |
+| 2026-12-22 01:30:45 | [scah-store](https://crates.io/crates/scah-store) | 0.2.0 | 0 | Columnar result store for the elements scah saves. |
+| 2026-12-22 01:31:04 | [lunite-analysis](https://crates.io/crates/lunite-analysis) | 0.1.0 | 0 | The semantic model of Lunite's tools: scopes, symbols, control flow, data flow,… |
+| 2026-12-22 01:31:04 | [lunite-bytecode](https://crates.io/crates/lunite-bytecode) | 0.1.0 | 0 | The instruction set, function prototypes, chunk format, and verifier of Lunite'… |
+| 2026-12-22 01:31:05 | [lunite-dap](https://crates.io/crates/lunite-dap) | 0.1.0 | 0 | The debug adapter of Lunite, a scripting language derived from Lua 5.5. |
+| 2026-12-22 01:31:05 | [lunite-fmt](https://crates.io/crates/lunite-fmt) | 0.1.0 | 0 | The formatter of Lunite, a scripting language derived from Lua 5.5. |
+| 2026-12-22 01:31:05 | [lunite-jit](https://crates.io/crates/lunite-jit) | 0.1.0 | 0 | The just-in-time compiler of Lunite, for x86-64 and AArch64. |
+| 2026-12-22 01:34:37 | [grapharch-renderers-pdf](https://crates.io/crates/grapharch-renderers-pdf) | 0.3.12 | 0 | GraphArch PDF Renderer Suite: the Typst document, cover and metadata of a PDF p… |
+| 2026-12-22 01:37:35 | [reforge-lintian-team-vcs](https://crates.io/crates/reforge-lintian-team-vcs) | 0.1.0 | 0 | Check Debian JavaScript and Perl team VCS fields for non-Git declarations and r… |
+| 2026-12-22 01:40:12 | [proofbuf_derive](https://crates.io/crates/proofbuf_derive) | 0.2.0 | 0 | Derive the Message trait for Proofbuf structs and enums |
+| 2026-12-22 01:40:20 | [proofbuf](https://crates.io/crates/proofbuf) | 0.0.1 | 0 | Like Protocol Buffers, but for signed data |
+| 2026-12-22 01:41:30 | [lunite-json](https://crates.io/crates/lunite-json) | 0.1.0 | 0 | JSON values, parser, and writer for Lunite, with the message framing of the Lan… |
+| 2026-12-22 01:44:39 | [grapharch-renderers-rdf](https://crates.io/crates/grapharch-renderers-rdf) | 0.3.12 | 0 | GraphArch RDF Renderer Suite: one file per declared RDF format of an RDF target |
+| 2026-12-22 01:45:44 | [durable-core](https://crates.io/crates/durable-core) | 0.1.0 | 0 | Core journal/replay durable execution primitives for Rust |
+| 2026-12-22 01:45:47 | [durable-postgres](https://crates.io/crates/durable-postgres) | 0.1.0 | 0 | PostgreSQL ACID persistence backend for durable-engine |
+| 2026-12-22 01:45:51 | [durable-engine](https://crates.io/crates/durable-engine) | 0.1.0 | 0 | Embedded durable execution framework for Rust with replay, timers, signals, tas… |
+| 2026-12-22 01:47:33 | [reforge-lintian-debhelper](https://crates.io/crates/reforge-lintian-debhelper) | 0.1.0 | 0 | Find temporary debhelper files and unexpanded maintainer script tokens in Debia… |
+| 2026-12-22 01:48:07 | [litrue-battery](https://crates.io/crates/litrue-battery) | 1.0.0 | 0 | Industrial lithium battery pack sizing (-43C to 55C, up to 495 Wh/kg) and 23-mo… |
+| 2026-12-22 01:51:50 | [lunite-lint](https://crates.io/crates/lunite-lint) | 0.1.0 | 0 | The lint rules of Lunite, a scripting language derived from Lua 5.5. |
+| 2026-12-22 01:54:38 | [grapharch-renderers-specification](https://crates.io/crates/grapharch-renderers-specification) | 0.3.12 | 0 | GraphArch Specification Renderer Suite: standards-style HTML as one document or… |
+| 2026-12-22 01:57:24 | [reforge-lintian-profiling](https://crates.io/crates/reforge-lintian-profiling) | 0.1.0 | 0 | Detect profiling instrumentation in Debian package ELF symbol metadata using th… |
+| 2026-12-22 02:02:11 | [lunite-lsp](https://crates.io/crates/lunite-lsp) | 0.1.0 | 0 | The language server of Lunite, a scripting language derived from Lua 5.5. |
+| 2026-12-22 02:04:39 | [grapharch-renderers-website](https://crates.io/crates/grapharch-renderers-website) | 0.3.12 | 0 | GraphArch Website Renderer Suite: multipage documentation websites |
+| 2026-12-22 02:06:00 | [presmod](https://crates.io/crates/presmod) | 0.2.0 | 0 | Checks the presentable modules convention and renders module posters |
+| 2026-12-22 02:08:04 | [reforge-lintian-shlib-exit](https://crates.io/crates/reforge-lintian-shlib-exit) | 0.1.0 | 0 | Check Debian shared library ELF metadata for the experimental Lintian exit-in-s… |
+| 2026-12-22 02:09:14 | [namumark-sys](https://crates.io/crates/namumark-sys) | 0.1.1 | 0 | Safe Rust bindings for the NamuMark C parser |
+| 2026-12-22 02:10:49 | [vec_dist](https://crates.io/crates/vec_dist) | 0.1.0 | 0 | SIMD vector distance kernels, matrix-free FWHT rotation, and 1-bit RaBitQ-style… |
+| 2026-12-22 02:12:02 | [submorph](https://crates.io/crates/submorph) | 0.1.0 | 0 | Local, lossless subscription converter: Clash/Mihomo, sing-box, share links and… |
+| 2026-12-22 02:12:02 | [freq_sketch](https://crates.io/crates/freq_sketch) | 0.1.0 | 0 | Mergeable Count-Min sketch with disjoint bit slices from one hash |
+| 2026-12-22 02:12:29 | [elysia-zfs](https://crates.io/crates/elysia-zfs) | 0.1.0 | 0 | Pure-Rust no_std OpenZFS on-disk structures, checksums, XDR nvlist, and uberblo… |
+| 2026-12-22 02:12:32 | [lunite-math](https://crates.io/crates/lunite-math) | 0.1.0 | 0 | Floating-point math functions for Lunite, with the same bits on every target. |
+| 2026-12-22 02:14:15 | [bbxlang](https://crates.io/crates/bbxlang) | 0.2.0 | 0 | bbxlang: BBCode on steroids. Parser, checker, linter, formatter and safe HTML r… |
+| 2026-12-22 02:14:38 | [grapharch-collector-scanner](https://crates.io/crates/grapharch-collector-scanner) | 0.3.12 | 0 | GraphArch repository scanner: Git discovery and provenance, configured Git depe… |
+| 2026-12-22 02:17:38 | [reforge-lintian-apt](https://crates.io/crates/reforge-lintian-apt) | 0.1.0 | 0 | Check Debian package manifests for APT preferences, source list and keyring pat… |
+| 2026-12-22 02:17:50 | [canopy-proto](https://crates.io/crates/canopy-proto) | 0.1.0 | 0 | Zero-allocation #![no_std] OBD-II, UDS, ISO-TP, CAN/CAN-FD, and multi-protocol… |
+| 2026-12-22 02:19:10 | [canopy-db](https://crates.io/crates/canopy-db) | 0.1.0 | 0 | Zero-allocation, zero-copy #![no_std] vehicle/ECU/PID/DTC binary knowledge data… |
+| 2026-12-22 02:19:15 | [iq-vt100](https://crates.io/crates/iq-vt100) | 0.18.0 | 0 | iqlusion's fork of vt100 with a fix for wide emoji wrapping during scroll |
+| 2026-12-22 02:20:11 | [canopy-capture](https://crates.io/crates/canopy-capture) | 0.1.0 | 0 | Clean-room #![no_std] read-only vehicle scanner, session snapshot store, and di… |
+| 2026-12-22 02:20:19 | [canopy-emu](https://crates.io/crates/canopy-emu) | 0.1.0 | 0 | Deterministic #![no_std] multi-brand OBD-II / UDS / CAN vehicle and ECU emulato… |
 
 ## Data source
 

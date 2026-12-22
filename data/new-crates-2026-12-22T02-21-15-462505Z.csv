@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T01:21:44.63939Z,eikogram-svg,0.2.0,0,0,https://github.com/eikogram/eikogram-svg-ruby,The claricle SVG model: byte-faithful decode and serialize + the vector-manipulation engine
+2026-12-22T01:22:04.788502Z,facial-geometry-math,1.0.0,0,0,https://github.com/ShuanggeAI/facescanlab-478-landmark-formulas,"Zero-dependency MediaPipe 478-landmark 3D facial anthropometry formulas: head-roll normalization, canthal tilt, 1.618 golden ratio harmony, facial thirds, FWHR, and face shape classification."
+2026-12-22T01:22:13.24737Z,sorane-gov-xml,0.1.0,0,0,https://github.com/sorane-dev/mark,"Clean-room Japanese official XML reader, pure-Rust XSLT 1.0 form renderer, and sorane-mark FenceRenderer adapter"
+2026-12-22T01:23:19.317918Z,eikogram-emf-core,0.1.0,0,0,https://github.com/eikogram/eikogram-emf-rs,EMF/EMF+/WMF metafile record parser (typed record model)
+2026-12-22T01:24:38.964006Z,grapharch-renderers-html,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch HTML Renderer Suite: one static HTML document of a publication
+2026-12-22T01:27:16.155761Z,reforge-lintian-chown,0.1.0,0,0,,Report deprecated dotted chown arguments and line numbers in Debian scripts using the Lintian chown-with-dot rule.
+2026-12-22T01:27:42.495592Z,pactox-core,0.2.0,0,0,https://github.com/jrsimog/pactox,"Pure, offline-first contract diff, multi-LLM schema compatibility, token budget, and security core for MCP servers."
+2026-12-22T01:27:54.831092Z,pactox-transport,0.2.0,0,0,https://github.com/jrsimog/pactox,"Live stdio and Streamable HTTP/SSE MCP capture, credential redaction, and safe read-only smoke helpers for pactox."
+2026-12-22T01:28:07.911591Z,pactox,0.2.0,0,0,https://github.com/jrsimog/pactox,"All-in-one Rust auditor for MCP contracts, multi-LLM schema compatibility, token budgets, and surface security."
+2026-12-22T01:30:43.774286Z,scah-html,0.2.0,0,0,https://github.com/zacharyvmm/scah,Streaming HTML tag lexer and open-element tree used by scah.
+2026-12-22T01:30:45.728679Z,scah-store,0.2.0,0,0,https://github.com/zacharyvmm/scah,Columnar result store for the elements scah saves.
+2026-12-22T01:31:04.034281Z,lunite-analysis,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The semantic model of Lunite's tools: scopes, symbols, control flow, data flow, and modules."
+2026-12-22T01:31:04.488335Z,lunite-bytecode,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The instruction set, function prototypes, chunk format, and verifier of Lunite's register bytecode."
+2026-12-22T01:31:05.238506Z,lunite-dap,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The debug adapter of Lunite, a scripting language derived from Lua 5.5."
+2026-12-22T01:31:05.634365Z,lunite-fmt,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The formatter of Lunite, a scripting language derived from Lua 5.5."
+2026-12-22T01:31:05.84612Z,lunite-jit,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The just-in-time compiler of Lunite, for x86-64 and AArch64."
+2026-12-22T01:34:37.88875Z,grapharch-renderers-pdf,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch PDF Renderer Suite: the Typst document, cover and metadata of a PDF publication"
+2026-12-22T01:37:35.570882Z,reforge-lintian-team-vcs,0.1.0,0,0,,Check Debian JavaScript and Perl team VCS fields for non-Git declarations and repository prefixes using Lintian rules.
+2026-12-22T01:40:12.183929Z,proofbuf_derive,0.2.0,0,0,https://github.com/iqlusioninc/proofbuf,Derive the Message trait for Proofbuf structs and enums
+2026-12-22T01:40:20.944153Z,proofbuf,0.0.1,0,0,https://github.com/iqlusioninc/proofbuf,"Like Protocol Buffers, but for signed data"
+2026-12-22T01:41:30.447836Z,lunite-json,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"JSON values, parser, and writer for Lunite, with the message framing of the Language Server and Debug Adapter Protocols."
+2026-12-22T01:44:39.864588Z,grapharch-renderers-rdf,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch RDF Renderer Suite: one file per declared RDF format of an RDF target
+2026-12-22T01:45:44.636354Z,durable-core,0.1.0,0,0,https://github.com/shellrean/durable-engine-rs,Core journal/replay durable execution primitives for Rust
+2026-12-22T01:45:47.929484Z,durable-postgres,0.1.0,0,0,https://github.com/shellrean/durable-engine-rs,PostgreSQL ACID persistence backend for durable-engine
+2026-12-22T01:45:51.041478Z,durable-engine,0.1.0,0,0,https://github.com/shellrean/durable-engine-rs,"Embedded durable execution framework for Rust with replay, timers, signals, task queues, and crash recovery"
+2026-12-22T01:47:33.148465Z,reforge-lintian-debhelper,0.1.0,0,0,,Find temporary debhelper files and unexpanded maintainer script tokens in Debian packages using Lintian rules.
+2026-12-22T01:48:07.025358Z,litrue-battery,1.0.0,0,0,https://github.com/chris-ops-sys/litrue-battery,"Industrial lithium battery pack sizing (-43C to 55C, up to 495 Wh/kg) and 23-model cell catalog by LiTrue Power Technologies Co., Ltd."
+2026-12-22T01:51:50.859556Z,lunite-lint,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The lint rules of Lunite, a scripting language derived from Lua 5.5."
+2026-12-22T01:54:38.009457Z,grapharch-renderers-specification,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Specification Renderer Suite: standards-style HTML as one document or component-sized pages
+2026-12-22T01:57:24.809227Z,reforge-lintian-profiling,0.1.0,0,0,,Detect profiling instrumentation in Debian package ELF symbol metadata using the Lintian binaries/profiling rule.
+2026-12-22T02:02:11.935026Z,lunite-lsp,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"The language server of Lunite, a scripting language derived from Lua 5.5."
+2026-12-22T02:04:39.396756Z,grapharch-renderers-website,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Website Renderer Suite: multipage documentation websites
+2026-12-22T02:06:00.760473Z,presmod,0.2.0,0,0,https://github.com/nardi/presmod,Checks the presentable modules convention and renders module posters
+2026-12-22T02:08:04.209298Z,reforge-lintian-shlib-exit,0.1.0,0,0,,Check Debian shared library ELF metadata for the experimental Lintian exit-in-shared-library diagnostic.
+2026-12-22T02:09:14.421116Z,namumark-sys,0.1.1,0,0,https://github.com/ShapeLayer/namumark-bindings,Safe Rust bindings for the NamuMark C parser
+2026-12-22T02:10:49.037678Z,vec_dist,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"SIMD vector distance kernels, matrix-free FWHT rotation, and 1-bit RaBitQ-style binary quantization"
+2026-12-22T02:12:02.184407Z,submorph,0.1.0,0,0,https://github.com/Juwan-Hwang/submorph,"Local, lossless subscription converter: Clash/Mihomo, sing-box, share links and Base64 subscriptions in; mihomo and sing-box configs out, with per-item diagnostics."
+2026-12-22T02:12:02.951824Z,freq_sketch,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Mergeable Count-Min sketch with disjoint bit slices from one hash
+2026-12-22T02:12:29.422484Z,elysia-zfs,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-Rust no_std OpenZFS on-disk structures, checksums, XDR nvlist, and uberblock election for Elysia"
+2026-12-22T02:12:32.673951Z,lunite-math,0.1.0,0,0,https://github.com/jabbott-iii/Lunite,"Floating-point math functions for Lunite, with the same bits on every target."
+2026-12-22T02:14:15.158527Z,bbxlang,0.2.0,0,0,https://github.com/Lehenna/bbxlang,"bbxlang: BBCode on steroids. Parser, checker, linter, formatter and safe HTML renderer in one crate."
+2026-12-22T02:14:38.350722Z,grapharch-collector-scanner,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch repository scanner: Git discovery and provenance, configured Git dependencies, umbrella sources and source checkouts"
+2026-12-22T02:17:38.581Z,reforge-lintian-apt,0.1.0,0,0,,"Check Debian package manifests for APT preferences, source list and keyring paths using Lintian rules."
+2026-12-22T02:17:50.845339Z,canopy-proto,0.1.0,0,0,https://github.com/no-std-rs/canopy,"Zero-allocation #![no_std] OBD-II, UDS, ISO-TP, CAN/CAN-FD, and multi-protocol automotive wire definitions."
+2026-12-22T02:19:10.559689Z,canopy-db,0.1.0,0,0,https://github.com/no-std-rs/canopy,"Zero-allocation, zero-copy #![no_std] vehicle/ECU/PID/DTC binary knowledge database."
+2026-12-22T02:19:15.387167Z,iq-vt100,0.18.0,0,0,https://github.com/iqlusioninc/vt100-rust,iqlusion's fork of vt100 with a fix for wide emoji wrapping during scroll
+2026-12-22T02:20:11.00414Z,canopy-capture,0.1.0,0,0,https://github.com/no-std-rs/canopy,"Clean-room #![no_std] read-only vehicle scanner, session snapshot store, and diff processor."
+2026-12-22T02:20:19.14846Z,canopy-emu,0.1.0,0,0,https://github.com/no-std-rs/canopy,Deterministic #![no_std] multi-brand OBD-II / UDS / CAN vehicle and ECU emulator with discrepancy tracing.
