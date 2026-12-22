@@ -1,0 +1,90 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T09:19:57.451527Z,owlagent-core,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Canonical identifiers and shared primitives for OwlAgent
+2026-12-22T09:19:58.440821Z,reforge-lintian-udev,0.1.0,0,0,,"Review Debian udev rule locations and report Lintian diagnostics for unreadable files, missing uaccess tags and subsystem checks."
+2026-12-22T09:20:04.183145Z,owlagent-model,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Model and provider interfaces for OwlAgent
+2026-12-22T09:20:10.313311Z,smithy-antt,0.1.1,0,0,https://github.com/zeroae/smithy-antt,Compiler from AWS Smithy models (JSON AST v2 and .smithy IDL + mathematical overlays) to checked AnTT formal libraries
+2026-12-22T09:20:10.823978Z,owlagent-storage,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Host-owned storage boundaries for OwlAgent
+2026-12-22T09:20:17.232322Z,owlagent-envd-client,0.0.0,0,0,https://github.com/owlfoundry/owlagent,EIP v1 client boundary for OwlAgent environments
+2026-12-22T09:20:25.198984Z,owlagent-harness,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Embeddable agent execution harness for OwlAgent
+2026-12-22T09:20:27.781854Z,mzd-check,0.4.0,0,0,https://github.com/aeharding/mzd-kit,"1:1 ABI, GLSL ES 1.00 & live PROTOCOL_V1 conformance checker for mzd-kit (identical on mzd-vm and real CMU)"
+2026-12-22T09:20:33.715647Z,owlagent-stream-protocol,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Process-local AG-UI observer boundary for OwlAgent
+2026-12-22T09:20:40.334158Z,buildshed,0.1.0,0,0,https://github.com/ferranSanchezLlado/buildshed,Identify and delete rebuildable outputs from source trees
+2026-12-22T09:20:44.306991Z,elephc-mbstring,0.0.0,0,0,https://github.com/illegalstudio/elephc,Shared PHP mbstring engine for elephc (placeholder for the first workspace release)
+2026-12-22T09:21:40.671192Z,apostle-msgbus,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T09:22:07.253794Z,grana-quality,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T09:24:44.95079Z,tps_ts_highlight_tool,0.10.2,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,Terminal syntax-highlighting preview for the tree-sitter-cddl/tree-sitter-edn grammars
+2026-12-22T09:26:28.642763Z,tps_client_common,0.10.0,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,Reference implementation of the GlobalPlatform Trusted Platform Services API
+2026-12-22T09:26:51.731473Z,tps_error,0.10.0,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,Error definitions for TPS Client API
+2026-12-22T09:28:41.273633Z,tps_connector,0.10.0,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,Reference implementation of the GlobalPlatform Trusted Platform Services API
+2026-12-22T09:28:57.062384Z,qnoul-lib,0.1.0,0,0,https://github.com/exlee/qnoul,Client for TypeSafe AI noul and choice questions
+2026-12-22T09:28:59.631393Z,qnoul-cli,0.1.0,0,0,https://github.com/exlee/qnoul,Ask TypeSafe AI noul and choice questions from the terminal
+2026-12-22T09:29:06.426613Z,tps_client_api,0.10.2,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,Reference implementation of the GlobalPlatform Trusted Platform Services API
+2026-12-22T09:29:40.396674Z,reforge-lintian-ancient-libtool,0.1.0,0,0,,Detect ancient bundled Libtool scripts in patched Debian source trees and return the version captured by Lintian.
+2026-12-22T09:30:15.375979Z,ticketed,0.0.1,0,0,,"Refuse late, repeated and misdirected answers: a small state holder whose events must carry the ticket of the operation and attempt they belong to"
+2026-12-22T09:30:17.602515Z,casework,0.0.1,0,0,,"A match as a typed value: independently written, individually replaceable branches that share explicit state, with completeness checked at compile time"
+2026-12-22T09:30:35.163906Z,owlagent,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Embeddable Rust agent SDK and harness
+2026-12-22T09:30:37.156835Z,mzd-vm,0.4.0,0,0,https://github.com/aeharding/mzd-kit,"1-command virtual Mazda Connect Gen-1 CMU runner with built-in PROTOCOL_V1 simulator, Cortex-A9 Docker cgroups & live event injection"
+2026-12-22T09:31:36.59738Z,apostle-mysql,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T09:32:03.455752Z,grana-board,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T09:36:41.499538Z,tps_cbor_core,0.10.2,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,"Frontend-agnostic document model and operations for CBOR, EDN, CDDL and COSE workbenches"
+2026-12-22T09:39:52.328289Z,reforge-lintian-unknown-fields,0.1.0,0,0,,"Report unknown Debian source, binary and udeb control field names with Lintian catalogs and source exceptions."
+2026-12-22T09:41:03.556275Z,desireeia,0.4.9,0,0,https://github.com/francescopaolopassaro/DesireeIA,"Rust wrapper for DesireeIA, a local LLM inference engine (GGUF models, CPU/CUDA). Loads the native engine at run time."
+2026-12-22T09:41:18.343148Z,blitz-client,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,Composable stateless MCP client helpers
+2026-12-22T09:41:41.879275Z,apostle-objcred,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T09:42:04.75365Z,grana-synth,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T09:42:16.936774Z,blitz-tasks,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,SEP-2663 task lifecycle and pluggable task stores
+2026-12-22T09:42:31.339761Z,tps_cbor_ide,0.10.0,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,"Native GPUI workbench for CBOR, EDN, CDDL and COSE artifacts"
+2026-12-22T09:43:24.595941Z,plenka-filmscan,0.3.0,0,0,https://github.com/mathgl67/plenka,"Film scan processing: frame detection, negative conversion, infrared dust removal, crop, deskew (hardware-independent)"
+2026-12-22T09:43:44.208102Z,blitz-mcp,2.1.0,0,0,https://github.com/dravengarden/blitz-mcp,Composable stateless MCP 2026-07-28 libraries
+2026-12-22T09:45:01.757285Z,philia,0.1.0-alpha.2,0,0,https://github.com/tyler274/PhiLia093,"Alias facade crate for PhiLia093 UEFI bootloader (secure boot, Boot-on-ZFS, core isolation)"
+2026-12-22T09:45:09.638126Z,demiurge,0.1.0-alpha.2,0,0,https://github.com/tyler274/PhiLia093,"Demiurge alias facade crate for PhiLia093 UEFI bootloader (secure boot, Boot-on-ZFS, core isolation)"
+2026-12-22T09:46:00.675705Z,plotune-sdk,2.0.6,0,0,https://github.com/plotune/plotune-sdk,Plotune SDK for developing contract version 2 extensions
+2026-12-22T09:47:21.133407Z,aavaa,0.0.2,0,0,https://github.com/eugenehp/aavaa-rs,Rust driver for the AAVAA v3 EEG headset over Bluetooth LE
+2026-12-22T09:47:24.631219Z,biolistener,0.0.2,0,0,https://github.com/eugenehp/biolistener-rs,Rust driver for the BioListener biosignal board over TCP
+2026-12-22T09:47:28.677925Z,brainalive,0.0.2,0,0,https://github.com/eugenehp/brainalive-rs,Rust driver for the BrainAlive EEG headset over Bluetooth LE
+2026-12-22T09:47:32.54669Z,callibri,0.0.2,0,0,https://github.com/eugenehp/callibri-rs,Rust driver for Callibri EEG / EMG / ECG sensors through Neurotech's NeuroSDK
+2026-12-22T09:47:37.446916Z,enophone,0.0.2,0,0,https://github.com/eugenehp/enophone-rs,Rust driver for the Enophone EEG headphones over Bluetooth Classic
+2026-12-22T09:47:55.183341Z,bun-bridge,0.1.0,0,0,https://github.com/jonathan197608/bun-bridge,Zero-copy duplex RPC bridge between a Rust host process and a Bun child process
+2026-12-22T09:48:27.467732Z,bun-bridge-build,0.1.0,0,0,https://github.com/jonathan197608/bun-bridge,"Build-time codegen for bun-bridge: scan exported TS functions, emit the child entry, compile it with bun"
+2026-12-22T09:48:55.871309Z,maiyulao-acadrust,0.6.901,0,0,https://github.com/hakanaktt/acadrust,Pinned MPL-2.0 snapshot of hakanaktt/acadrust (commit 6657f2f0) published on crates.io for maiyulao-cad
+2026-12-22T09:49:49.423318Z,reforge-lintian-python-stdlib,0.1.0,0,0,,Find deprecated Python standard library imports in Debian source packages and report Lintian line numbers and version details.
+2026-12-22T09:51:18.831298Z,forti-api,0.1.0,0,0,https://github.com/darvoiteau/forti-api,A Rust library to interact with the FortiGate firewall objects REST API
+2026-12-22T09:52:08.37322Z,grana-query,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T09:52:15.231942Z,monas-adsb,0.8.5,0,0,https://github.com/musithang/sdrtop,The Monas 1090 MHz ADS-B decoder. Internal with no stability promise.
+2026-12-22T09:53:46.412769Z,tps_cbor_mcp,0.10.2,0,0,https://github.com/GlobalPlatform/TPS-API-Reference-Implementations,"Model Context Protocol server exposing CBOR, EDN, CDDL and COSE inspection over tps_cbor_core"
+2026-12-22T09:53:59.749885Z,apostle-passkey,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T09:55:47.319961Z,osc-5377,0.1.0,0,0,https://github.com/AlakazamLabs/osc-5377,"Reference parser and encoder for OSC 5377, the Terminal Lifecycle and Presence Protocol: a bounded, streaming, no_std scanner and typed messages."
+2026-12-22T09:56:05.574112Z,vma-c,3.4.0,0,0,https://github.com/tyler274/ElyMalloc,C ABI drop-in for AMD Vulkan Memory Allocator 3.4 (vma* / Vma*)
+2026-12-22T09:57:48.55024Z,freeeeg,0.0.2,0,0,https://github.com/eugenehp/freeeeg-rs,"Rust driver for FreeEEG32, FreeEEG128 and IronBCI32 EEG boards over USB serial"
+2026-12-22T09:58:21.631822Z,osc508,0.1.0,0,0,https://github.com/osc508/rust,OSC 508 for Rust. Make terminal programs accessible.
+2026-12-22T09:58:57.871236Z,nisshi-coordinator,0.0.0,0,0,https://github.com/nisshi-io/solace-nisshi,Placeholder for the nisshi coordinator crate; real releases come from the nisshi repository
+2026-12-22T09:59:13.083452Z,hydra3,0.1.0,0,0,https://github.com/ItzCyzmiX/hydra,a component based game library backed by SDL3
+2026-12-22T10:00:14.523859Z,glass_fmt,0.3.0,0,0,,Glass formatter: builder formatting with Observation<GLASS> results born at the sink's position. Derived from ufmt.
+2026-12-22T10:01:40.619211Z,apostle-rbac,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T10:02:09.37736Z,grana-workspace,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T10:02:16.827432Z,reforge-lintian-source-debris,0.1.0,0,0,,"Find VCS directories, conflict copies, failed patches and editor backups in Debian source inventories using Lintian rules."
+2026-12-22T10:04:34.192895Z,crenspire-msg91,0.1.0,0,0,https://github.com/crenspire/laravel-rust-msg91,"Send OTPs, DLT-approved SMS, WhatsApp messages, and emails through MSG91 in Laravel Rust, with notification channels and a fake for tests."
+2026-12-22T10:07:31.569587Z,patronus-ark-extension-abi,0.2.0,0,0,https://github.com/patronus-protect/patronus-security,The C interface between Patronus Ark and the extensions it loads.
+2026-12-22T10:07:38.818457Z,elyld-hardening,1.0.0,0,0,https://github.com/tyler274/ElyLD,Pure-safe deterministic FG-KASLR/KARL permutation planner and pinsyscalls/XOM ELF metadata builder for ElyLD
+2026-12-22T10:07:57.696771Z,gforce,0.0.2,0,0,https://github.com/eugenehp/gforce-rs,"Pure-Rust driver for the gForce Pro and gForce Dual EMG armbands over Bluetooth LE, with a fixed row layout"
+2026-12-22T10:10:16.57173Z,iso_review,1.0.0,0,0,,"Produces self-contained review inputs for functions and modules in a Rust crate, and performs an isolated LLM review of each input."
+2026-12-22T10:11:35.865387Z,apostle-dispatch,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
+2026-12-22T10:11:59.347874Z,reforge-lintian-long-lines,0.1.0,0,0,,"Locate the first longest line flagged by Debian Lintian in a patched source file, including SQL and file type exclusions."
+2026-12-22T10:12:01.82742Z,sealedit,0.0.1,0,0,https://github.com/power-system/sealedit,"Transparent file encryption with external editor integration: hierarchical key tree, memfd-backed plaintext, editor process never sees keys"
+2026-12-22T10:12:03.756235Z,desireeia-native-win-x64,0.4.9,0,0,https://github.com/francescopaolopassaro/DesireeIA,"Native DesireeIA engine for Windows x64, CPU and CUDA. Used by the desireeia crate."
+2026-12-22T10:12:10.235294Z,grana-recipe,0.3.0,0,0,https://github.com/formetaohy/Grana,Microscopy visualization and analysis CLI for AI agents
+2026-12-22T10:12:17.831997Z,desireeia-native-linux-x64,0.4.9,0,0,https://github.com/francescopaolopassaro/DesireeIA,"Native DesireeIA engine for Linux x64 (glibc 2.35 or newer), CPU and CUDA. Used by the desireeia crate."
+2026-12-22T10:12:23.395815Z,desireeia-native-linux-arm64,0.4.9,0,0,https://github.com/francescopaolopassaro/DesireeIA,"Native DesireeIA engine for Linux ARM64, CPU. Used by the desireeia crate."
+2026-12-22T10:17:59.086135Z,treen-assets,0.0.1,0,0,https://github.com/wekor/treen,Built-in icons and optional application asset directories for Treen and GPUI
+2026-12-22T10:18:00.430945Z,treen-base,0.0.1,0,0,https://github.com/wekor/treen,"Unstyled, accessible interaction primitives for GPUI"
+2026-12-22T10:18:01.478045Z,treen-theme,0.0.1,0,0,https://github.com/wekor/treen,"Colors, typography, control sizes and motion preferences for Treen and GPUI"
+2026-12-22T10:18:04.067289Z,treen-ui,0.0.1,0,0,https://github.com/wekor/treen,"Treen desktop components, window integration and keyboard bindings for GPUI"
+2026-12-22T10:18:06.133666Z,treen,0.0.1,0,0,https://github.com/wekor/treen,Desktop applications with GPUI and Treen components
+2026-12-22T10:18:24.051021Z,mentalab,0.0.2,0,0,https://github.com/eugenehp/mentalab-rs,"Rust driver for Mentalab Explore and Explore+ over Bluetooth Classic, and Explore Pro over Bluetooth LE and USB with recording, BIN conversion and LSL (ported from explorepy 4.6)"
+2026-12-22T10:19:11.619623Z,elyld-util,1.0.0,0,0,https://github.com/tyler274/ElyLD,Shared utilities for ElyLD
+2026-12-22T10:20:30.433953Z,reforge-lintian-gzip,0.1.0,0,0,,"Report Debian Lintian gzip diagnostics from file metadata, gzip test results, Multi-Arch fields and changelog time."
+2026-12-22T10:20:50.350477Z,libsixseven-navigation,0.1.0,0,0,,"Routing, navigation stacks, guards, page lifecycle and deep links for libsixseven"
+2026-12-22T10:20:53.131794Z,onebudgetspec-ui,0.1.0,0,0,https://github.com/nickderobertis/onebudgetspec-ui,Budget history and trends for onebudgetspec: the server and CLI behind the onebudgetspec-ui dashboard.
+2026-12-22T10:21:27.615116Z,libsixseven-a11y,0.1.0,0,0,,"Accessibility metadata, focus management and reduced-motion helpers"
+2026-12-22T10:21:38.984989Z,pltx,0.2.0,0,0,https://github.com/plotune/pltx,"Reader and command-line tool for PLTX, an open, seekable recording format for signals and CAN"
+2026-12-22T10:21:44.267527Z,apostle-openapi,0.0.2,0,0,,"Name held for a private source repository that will go public in part, alongside the other apostle-* crates. To request this crate, email apostle@rtxsecured.com. Proprietary; all rights reserved."
