@@ -8,44 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 04:22 UTC
+## Latest list — 2026-12-22 05:20 UTC
 
-New crates published between 2026-12-22 03:19 UTC and 2026-12-22 04:22 UTC.
+New crates published between 2026-12-22 04:22 UTC and 2026-12-22 05:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T04-22-10-338702Z.csv)
+[Full CSV](data/new-crates-2026-12-22T05-20-28-831418Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 03:19:55 | [cyri-ipc](https://crates.io/crates/cyri-ipc) | 26.4.0 | 0 | Types and helpers for interfacing with the cyri Wayland compositor. |
-| 2026-12-22 03:25:03 | [lunite-vm](https://crates.io/crates/lunite-vm) | 0.1.0 | 0 | The virtual machine of Lunite: its heap, loop collector, values, tables, interp… |
-| 2026-12-22 03:26:49 | [threers-cull](https://crates.io/crates/threers-cull) | 0.1.4 | 0 | Visibility for threers: a scene BVH, frustum and software occlusion culling, le… |
-| 2026-12-22 03:26:50 | [threers-meshlet](https://crates.io/crates/threers-meshlet) | 0.1.4 | 0 | Meshlets and a cluster LOD hierarchy for threers: virtual geometry built on the… |
-| 2026-12-22 03:26:51 | [threers-nav](https://crates.io/crates/threers-nav) | 0.1.4 | 0 | Navigation meshes for threers: built from level geometry, with path queries, st… |
-| 2026-12-22 03:28:58 | [reforge-lintian-override-paths](https://crates.io/crates/reforge-lintian-override-paths) | 0.1.0 | 0 | Detect misplaced Debian Lintian override files and report the expected package… |
-| 2026-12-22 03:31:11 | [cortexkit-trust](https://crates.io/crates/cortexkit-trust) | 0.1.0 | 0 | Verification and rollback protection for CortexKit signing key lists |
-| 2026-12-22 03:33:51 | [typst-more](https://crates.io/crates/typst-more) | 0.1.1 | 0 | Convert Word DOCX files to Typst projects and export editable DOCX from compile… |
-| 2026-12-22 03:35:24 | [lunite-stdlib](https://crates.io/crates/lunite-stdlib) | 0.1.0 | 0 | The standard libraries of Lunite: Lua 5.5's, with positions that start at 0. |
-| 2026-12-22 03:37:43 | [japan-concert-venues](https://crates.io/crates/japan-concert-venues) | 0.1.0 | 0 | Open reference metadata for Japan's 5 major stadium domes, music arenas, gate-t… |
-| 2026-12-22 03:37:57 | [reforge-lintian-foreign-files](https://crates.io/crates/reforge-lintian-foreign-files) | 0.1.0 | 0 | Detect Windows project files, thumbnail databases and macOS metadata in Debian… |
-| 2026-12-22 03:45:43 | [lunite](https://crates.io/crates/lunite) | 0.1.0 | 0 | The embedding API of Lunite, a VM with a JIT compiler for a scripting language… |
-| 2026-12-22 03:46:52 | [libid-limits](https://crates.io/crates/libid-limits) | 0.10.0 | 0 | Per-client limits for libID services: fixed-window limits parsed from `<count>/… |
-| 2026-12-22 03:48:13 | [atlasuri](https://crates.io/crates/atlasuri) | 0.0.1 | 0 | ai first integration, chaos, and load testing platform (reserved) |
-| 2026-12-22 03:49:38 | [reforge-lintian-uploaders](https://crates.io/crates/reforge-lintian-uploaders) | 0.1.0 | 0 | Check Debian Uploaders fields for double commas and repeated Maintainer values… |
-| 2026-12-22 03:56:00 | [lunite-cli](https://crates.io/crates/lunite-cli) | 0.1.0 | 0 | The lunite command, for Lunite, a scripting language derived from Lua 5.5. |
-| 2026-12-22 03:56:23 | [apature-sysgraf](https://crates.io/crates/apature-sysgraf) | 0.0.1 | 0 | Apature SysGraf — Deterministic code memory controller and MCP server. |
-| 2026-12-22 03:57:43 | [iva](https://crates.io/crates/iva) | 0.1.0 | 0 | A multimedia library for image, video, and audio processing. |
-| 2026-12-22 03:58:39 | [reforge-lintian-autotools](https://crates.io/crates/reforge-lintian-autotools) | 0.1.0 | 0 | Find cross-build pkg-config macro mistakes and generated configure files in Deb… |
-| 2026-12-22 04:07:23 | [orbel](https://crates.io/crates/orbel) | 0.1.0-alpha.1 | 0 | A micro-framework for JSON APIs |
-| 2026-12-22 04:07:24 | [orbel-check](https://crates.io/crates/orbel-check) | 0.1.0-alpha.1 | 0 | The strict rules and the verification tasks of the Orbel repositories |
-| 2026-12-22 04:07:27 | [orbel-console](https://crates.io/crates/orbel-console) | 0.1.0-alpha.1 | 0 | The orbel command of an API: its routes, its database and its cache |
-| 2026-12-22 04:09:07 | [reforge-lintian-source-field](https://crates.io/crates/reforge-lintian-source-field) | 0.1.0 | 0 | Check Debian Source fields against descriptor filenames and binary package vers… |
-| 2026-12-22 04:16:49 | [zmd-core](https://crates.io/crates/zmd-core) | 0.1.0 | 0 | ZMD (ZIP Multi Disc) reference library: manifest, reader, writer, validation |
-| 2026-12-22 04:17:10 | [zmd-cli](https://crates.io/crates/zmd-cli) | 0.1.0 | 0 | zmdtool: command line interface for ZMD archives |
-| 2026-12-22 04:17:24 | [zmd-ffi](https://crates.io/crates/zmd-ffi) | 0.1.0 | 0 | C ABI for the ZMD reference implementation (experimental) |
-| 2026-12-22 04:19:36 | [reforge-lintian-maintainer](https://crates.io/crates/reforge-lintian-maintainer) | 0.1.0 | 0 | Check Debian team Maintainer fields, trailing commas and changes-file consisten… |
-| 2026-12-22 04:19:40 | [f-office-doc](https://crates.io/crates/f-office-doc) | 0.13.0 | 0 | Pure-Rust legacy Word 97-2003 (.doc) reader and converter to OOXML (.docx). |
-| 2026-12-22 04:19:52 | [ctrlstep-graph](https://crates.io/crates/ctrlstep-graph) | 0.0.1 | 0 | Validate dependency graphs and track completion barriers in memory |
-| 2026-12-22 04:20:11 | [faststrings](https://crates.io/crates/faststrings) | 0.1.0 | 0 | Ultra-fast no_std straight-assembly memory and C-string primitives tuned for pr… |
+| 2026-12-22 04:24:58 | [sqrl](https://crates.io/crates/sqrl) | 0.1.0 | 0 | A complete, end-to-end type-safe schema and query builder for PostgreSQL. |
+| 2026-12-22 04:25:03 | [pear-admin-laravel](https://crates.io/crates/pear-admin-laravel) | 2.0.5 | 0 | Create and manage Pear Admin projects with Laravel for Rust and selectable sour… |
+| 2026-12-22 04:27:55 | [ctrlstep](https://crates.io/crates/ctrlstep) | 0.0.2 | 0 | A durable native workflow engine for dependency graphs |
+| 2026-12-22 04:28:51 | [reforge-lintian-control-values](https://crates.io/crates/reforge-lintian-control-values) | 0.1.0 | 0 | Check parsed Debian control fields for empty values and repeated labels, preser… |
+| 2026-12-22 04:37:24 | [hourly](https://crates.io/crates/hourly) | 0.1.0 | 0 | A time tracking tool for git repos |
+| 2026-12-22 04:38:04 | [hangshu](https://crates.io/crates/hangshu) | 0.0.0 | 0 | Count lines of code, comments and blanks, line by line, in any language. |
+| 2026-12-22 04:38:06 | [hangshu-cli](https://crates.io/crates/hangshu-cli) | 0.0.0 | 0 | Count lines of code from the command line: the hangshu binary. |
+| 2026-12-22 04:39:11 | [reforge-lintian-watch-standard](https://crates.io/crates/reforge-lintian-watch-standard) | 0.1.0 | 0 | Report missing, repeated, unknown and older debian/watch version declarations i… |
+| 2026-12-22 04:49:52 | [qctidy-codegen](https://crates.io/crates/qctidy-codegen) | 0.1.0 | 0 | Code generator for QCTidy |
+| 2026-12-22 04:49:55 | [qctidy-facade](https://crates.io/crates/qctidy-facade) | 0.1.0 | 0 | Facade for QCTidy client implementations |
+| 2026-12-22 04:49:56 | [reforge-lintian-libtool-archive](https://crates.io/crates/reforge-lintian-libtool-archive) | 0.1.0 | 0 | Check installed Libtool .la files for incorrect libdir and nonempty dependency_… |
+| 2026-12-22 04:50:24 | [qctidy-cli](https://crates.io/crates/qctidy-cli) | 0.1.0 | 0 | Command-line interface for QCTidy |
+| 2026-12-22 04:51:51 | [shikaku](https://crates.io/crates/shikaku) | 0.1.0 | 0 | A bounded, allocation-free interpreter for Shikaku authorization predicates |
+| 2026-12-22 04:54:03 | [roast-core](https://crates.io/crates/roast-core) | 20261220.0.0 | 0 | Neutral coffee roast metadata, measurements and metrics |
+| 2026-12-22 04:54:04 | [roast-analysis](https://crates.io/crates/roast-analysis) | 20261220.0.0 | 0 | Roast curve alignment, phase analysis and statistics |
+| 2026-12-22 04:54:05 | [roast-plot](https://crates.io/crates/roast-plot) | 20261220.0.0 | 0 | Offline SVG comparison plots for roast telemetry |
+| 2026-12-22 04:54:06 | [roast-store](https://crates.io/crates/roast-store) | 20261220.0.0 | 0 | SQLite journal for normalized roasts and original source documents |
+| 2026-12-22 04:54:07 | [roast-formats](https://crates.io/crates/roast-formats) | 20261220.0.0 | 0 | Artisan profiles and analytical exports for coffee roasting records |
+| 2026-12-22 04:59:31 | [reforge-lintian-archive-length](https://crates.io/crates/reforge-lintian-archive-length) | 0.1.0 | 0 | Check Debian archive and source component filename lengths using Lintian archit… |
+| 2026-12-22 05:02:10 | [roest-client](https://crates.io/crates/roest-client) | 20261220.0.0 | 0 | Read-only ROEST API client, capture replay and SQLite storage |
+| 2026-12-22 05:02:23 | [rcpl-runtime](https://crates.io/crates/rcpl-runtime) | 1.0.0 | 0 | Plugin discovery, lifecycle, policy, and dependency management for RCPL |
+| 2026-12-22 05:10:42 | [reforge-lintian-duplicate-descriptions](https://crates.io/crates/reforge-lintian-duplicate-descriptions) | 0.1.0 | 0 | Group duplicate short and long descriptions across Debian control stanzas using… |
+| 2026-12-22 05:12:06 | [roest-cli](https://crates.io/crates/roest-cli) | 20261220.0.0 | 0 | Command implementation for the roest-rs executable |
+| 2026-12-22 05:18:49 | [reforge-lintian-doxygen](https://crates.io/crates/reforge-lintian-doxygen) | 0.1.0 | 0 | Detect prebuilt Doxygen artifacts in Debian source packages using Lintian rules… |
+| 2026-12-22 05:20:13 | [yaro](https://crates.io/crates/yaro) | 0.0.0 | 0 | Full-stack Rust web framework: YAML routes, HTML templates, static files, i18n,… |
 
 ## Data source
 

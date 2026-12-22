@@ -1,0 +1,26 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T04:24:58.358301Z,sqrl,0.1.0,0,0,https://github.com/nmzein/sqrl,"A complete, end-to-end type-safe schema and query builder for PostgreSQL."
+2026-12-22T04:25:03.038353Z,pear-admin-laravel,2.0.5,0,0,https://github.com/DavidHSiang/pear-admin-laravel,Create and manage Pear Admin projects with Laravel for Rust and selectable source plugins
+2026-12-22T04:27:55.195942Z,ctrlstep,0.0.2,0,0,https://github.com/anvai-labs/ctrlstep,A durable native workflow engine for dependency graphs
+2026-12-22T04:28:51.181288Z,reforge-lintian-control-values,0.1.0,0,0,,"Check parsed Debian control fields for empty values and repeated labels, preserving Lintian line and paragraph details."
+2026-12-22T04:37:24.141483Z,hourly,0.1.0,0,0,https://github.com/asherp/hourly,A time tracking tool for git repos
+2026-12-22T04:38:04.1113Z,hangshu,0.0.0,0,0,https://github.com/getkono/hangshu,"Count lines of code, comments and blanks, line by line, in any language."
+2026-12-22T04:38:06.997079Z,hangshu-cli,0.0.0,0,0,https://github.com/getkono/hangshu,Count lines of code from the command line: the hangshu binary.
+2026-12-22T04:39:11.803705Z,reforge-lintian-watch-standard,0.1.0,0,0,,"Report missing, repeated, unknown and older debian/watch version declarations in Debian Lintian order."
+2026-12-22T04:49:52.59581Z,qctidy-codegen,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Code generator for QCTidy
+2026-12-22T04:49:55.152115Z,qctidy-facade,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Facade for QCTidy client implementations
+2026-12-22T04:49:56.634042Z,reforge-lintian-libtool-archive,0.1.0,0,0,,Check installed Libtool .la files for incorrect libdir and nonempty dependency_libs using Debian Lintian rules.
+2026-12-22T04:50:24.091475Z,qctidy-cli,0.1.0,0,0,https://github.com/AnotherGoat/qctidy,Command-line interface for QCTidy
+2026-12-22T04:51:51.142972Z,shikaku,0.1.0,0,0,https://github.com/shikaku-lang/shikaku,"A bounded, allocation-free interpreter for Shikaku authorization predicates"
+2026-12-22T04:54:03.099843Z,roast-core,20261220.0.0,0,0,https://github.com/ducks/roest-rs,"Neutral coffee roast metadata, measurements and metrics"
+2026-12-22T04:54:04.855109Z,roast-analysis,20261220.0.0,0,0,https://github.com/ducks/roest-rs,"Roast curve alignment, phase analysis and statistics"
+2026-12-22T04:54:05.573127Z,roast-plot,20261220.0.0,0,0,https://github.com/ducks/roest-rs,Offline SVG comparison plots for roast telemetry
+2026-12-22T04:54:06.090846Z,roast-store,20261220.0.0,0,0,https://github.com/ducks/roest-rs,SQLite journal for normalized roasts and original source documents
+2026-12-22T04:54:07.000191Z,roast-formats,20261220.0.0,0,0,https://github.com/ducks/roest-rs,Artisan profiles and analytical exports for coffee roasting records
+2026-12-22T04:59:31.790835Z,reforge-lintian-archive-length,0.1.0,0,0,,Check Debian archive and source component filename lengths using Lintian architecture and Salsa CI adjustments.
+2026-12-22T05:02:10.512331Z,roest-client,20261220.0.0,0,0,https://github.com/ducks/roest-rs,"Read-only ROEST API client, capture replay and SQLite storage"
+2026-12-22T05:02:23.576822Z,rcpl-runtime,1.0.0,0,0,https://github.com/scorpionlegend/RustCraft-PL,"Plugin discovery, lifecycle, policy, and dependency management for RCPL"
+2026-12-22T05:10:42.649636Z,reforge-lintian-duplicate-descriptions,0.1.0,0,0,,Group duplicate short and long descriptions across Debian control stanzas using Lintian rules.
+2026-12-22T05:12:06.760836Z,roest-cli,20261220.0.0,0,0,https://github.com/ducks/roest-rs,Command implementation for the roest-rs executable
+2026-12-22T05:18:49.85461Z,reforge-lintian-doxygen,0.1.0,0,0,,Detect prebuilt Doxygen artifacts in Debian source packages using Lintian rules for ASCII inputs.
+2026-12-22T05:20:13.382794Z,yaro,0.0.0,0,0,https://github.com/uoxone/yaro,"Full-stack Rust web framework: YAML routes, HTML templates, static files, i18n, and a create/run/build CLI."
