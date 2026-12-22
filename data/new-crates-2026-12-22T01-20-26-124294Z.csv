@@ -1,0 +1,41 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T00:24:40.036925Z,grapharch-render-engine,0.3.12,0,0,https://github.com/ekgf/grapharch,"What the GraphArch renderer suites share: plan model, markup, publication identity, Typst compilation, fonts, files and page components"
+2026-12-22T00:25:46.788831Z,ordkey,0.1.0,0,0,https://atomgit.com/i18n-site/rs,"Mathematically bijective, prefix-free, order-preserving tuple key codec with fearless_simd"
+2026-12-22T00:25:52.607853Z,dsync-core,0.1.0,0,0,https://github.com/StegailoDev/dsync,"Fast, verified, delta-capable file synchronization over QUIC (the library behind dsync)"
+2026-12-22T00:25:57.679289Z,dsync-cli,0.1.0,0,0,https://github.com/StegailoDev/dsync,"rsync-like command for fast, verified, delta-capable file synchronization over QUIC"
+2026-12-22T00:26:14.831556Z,tsci-interpolate,0.17.0,0,0,https://github.com/tensor4all/tenferro-sci-rs,"Rational approximation, piecewise polynomials, and regular-grid interpolation in pure Rust"
+2026-12-22T00:26:24.61649Z,sc-runtime-desktop,0.7.0,0,0,https://github.com/randlee/sc-runtime,Tauri operation bridge with attach-or-host daemon ownership.
+2026-12-22T00:27:26.019173Z,reforge-lintian-ocaml-archives,0.1.0,0,0,,Check Debian OCaml libraries and plugins for missing companion archives and stray bytecode objects using Lintian rules.
+2026-12-22T00:29:38.177387Z,harfile,0.8.0,0,0,https://github.com/schemathesis/harfile,Streaming writer for HTTP Archive (HAR) files
+2026-12-22T00:32:22.508951Z,plecc,0.1.0,0,0,https://codeberg.org/nagaa/plecc-rs,A library for working with pleccative numbers
+2026-12-22T00:34:38.262908Z,grapharch-collectors-diagram,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Diagram Collector Suite: PlantUML and Fletcher collectors
+2026-12-22T00:35:48.318522Z,wsieve,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Compact no_std dual-limit (entry count + weight) SIEVE eviction cache
+2026-12-22T00:36:42.608873Z,helium-columnar,0.1.0,0,0,https://github.com/vectorsss/helium-columnar,"Columnar compression framework with a typed coder pipeline, JSON-driven schemas, a versioned .he file format, and a DataFusion TableProvider for SQL queries on .he files."
+2026-12-22T00:37:31.838784Z,reforge-lintian-installer-fields,0.1.0,0,0,,Check Package-Type and Installer-Menu-Item bytes in Debian binary and installer packages using Lintian rules.
+2026-12-22T00:38:08.433049Z,hrdr-transcript,0.33.0,0,0,https://github.com/kryptic-sh/hrdr,"hrdr's transcript model: entries, the event reducer and their serialized form. Pure data, no I/O; builds natively and for wasm32."
+2026-12-22T00:40:10.107561Z,spv-hoard,0.1.0,0,0,https://github.com/KessokuNet/spv-hoard,"Content-addressed cache around glslc, so a shader build script only recompiles what changed"
+2026-12-22T00:40:10.122745Z,glass_bench_core,0.1.0,0,0,https://github.com/v0l/glass_bench,"Geometry, motion, focus grid, input routing and text field for glass_bench UIs"
+2026-12-22T00:40:12.004602Z,glass_bench_fonts,0.1.0,0,0,https://github.com/v0l/glass_bench,Inter and Noto Sans subsets as bytes for glass_bench
+2026-12-22T00:40:14.194148Z,glass_bench_paint,0.1.0,0,0,https://github.com/v0l/glass_bench,"The glass_bench command list: Painter, TextStyle, quality tiers and text measuring, with no GPU and no std"
+2026-12-22T00:40:16.79275Z,glass_bench_render,0.1.0,0,0,https://github.com/v0l/glass_bench,"Instanced wgpu renderer for glass UIs: rounded rects, rings, glow, shadows, images, text and frosted blur"
+2026-12-22T00:40:17.688253Z,glass_bench_soft,0.1.0,0,0,https://github.com/v0l/glass_bench,no_std CPU renderer for glass_bench: runs a Painter command list into a caller supplied pixel buffer
+2026-12-22T00:44:00.208631Z,acorn-acre,0.9.0,0,0,https://code.ornl.gov/research-enablement/acorn,"Portable Application Configuration for Research Enablement (ACRE) data model, parsing, and validation"
+2026-12-22T00:44:37.59633Z,grapharch-collectors-markdown,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Markdown Collector Suite: authored Markdown and SPARQL pages, MkDocs and mdBook imports, ADRs, abbreviations and use cases"
+2026-12-22T00:46:01.604333Z,glass_bench_svg,0.1.0,0,0,https://github.com/v0l/glass_bench,"SVG icons for glass_bench: parse once, rasterise with resvg at the drawn pixel size, cache the texture, draw through Painter::image"
+2026-12-22T00:46:24.004798Z,yuzuriha,0.1.0,0,0,https://github.com/chrysaor/yuzuriha,"Bounded, tenant-aware concurrency for outbound calls on Tokio"
+2026-12-22T00:47:19.567956Z,reforge-lintian-ocaml-executable,0.1.0,0,0,,Detect the Debian Lintian ocaml-custom-executable warning from saved file descriptions and extracted strings.
+2026-12-22T00:49:41.609812Z,prusalink-cli,0.2.0,0,0,https://github.com/jchultarsky/prusalink-rs,"Command-line tool for Prusa 3D printers: status, live progress, uploads and job control over PrusaLink"
+2026-12-22T00:54:06.305479Z,logifos,0.1.1,0,0,https://github.com/logifos/logifos-rs,Deterministic math formula rendering to SVG: the versioned JSON request boundary over the Logifos engine
+2026-12-22T00:54:38.369837Z,grapharch-documentors-metadata,0.3.12,0,0,https://github.com/ekgf/grapharch,GraphArch Metadata Documentor Suite: native header metadata and scope inclusion of collector uses
+2026-12-22T00:56:02.613591Z,glass_bench_ui,0.1.0,0,0,https://github.com/v0l/glass_bench,"Themeable glass components for glass_bench: panel, pill focus, tabs, button, message, skeleton, toast"
+2026-12-22T00:57:32.872566Z,reforge-lintian-gfortran,0.1.0,0,0,,Check GFortran module version headers against Debian package dependencies using Lintian rules.
+2026-12-22T01:04:38.585356Z,grapharch-documentors-vocabulary,0.3.12,0,0,https://github.com/ekgf/grapharch,"GraphArch Vocabulary Documentor Suite: annotated terms, term tables, SKOS, SHACL queries, OWL and SHACL resources"
+2026-12-22T01:06:01.032474Z,glass_bench_check,0.1.0,0,0,https://github.com/v0l/glass_bench,"Test helpers for glass_bench screens: overlap, clipping, contrast over the real background, truncation, mid word wrapping and tap targets"
+2026-12-22T01:08:20.008339Z,reforge-lintian-config-scripts,0.1.0,0,0,,Detect old-style Debian library configuration scripts and embedded multiarch paths using Lintian rules.
+2026-12-22T01:11:05.45203Z,template-auy-macros-core,0.2.0,0,0,https://github.com/st-all-one/template-auy,"Núcleo puro do template-auy: AST, validadores e codegen sem proc_macro."
+2026-12-22T01:11:20.804239Z,template-auy-macros,0.2.0,0,0,https://github.com/st-all-one/template-auy,Ponte proc-macro do template-auy: converte tokens em AST sem conter regra de linguagem.
+2026-12-22T01:11:35.394699Z,template-auy,0.2.0,0,0,https://github.com/st-all-one/template-auy,Composição SSR compilada com AST validada e saída HTML canônica.
+2026-12-22T01:14:37.303513Z,grapharch-planner,0.3.12,0,0,https://github.com/ekgf/grapharch,"The GraphArch Assemble and Resolve publication stages: revision validation and each target's scope, placement and plan"
+2026-12-22T01:17:48.814103Z,reforge-lintian-build-artifacts,0.1.0,0,0,,"Detect CMake caches, private CMake paths and embedded Waf archives in Debian packages using Lintian rules."
+2026-12-22T01:18:01.144476Z,fhir-fake,0.1.0,0,0,https://github.com/fhir-rust/fhir-rust/,"Fake data for FHIR®: seeded, reproducible random FHIR resources and message Bundles that pass the fhir crate's own validation — structurally valid synthetic test data, not clinically plausible record…"
+2026-12-22T01:19:16.639693Z,round-table-protocol,0.1.0,0,0,https://github.com/cortadis-com/rtp,"RTP, the Round Table Protocol: the message model, socket frames, and the lead and trust rules for rooms shared by many agents and people."

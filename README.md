@@ -8,79 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 00:18 UTC
+## Latest list — 2026-12-22 01:20 UTC
 
-New crates published between 2026-12-21 23:21 UTC and 2026-12-22 00:18 UTC.
+New crates published between 2026-12-22 00:18 UTC and 2026-12-22 01:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-22T00-18-56-617724Z.csv)
+[Full CSV](data/new-crates-2026-12-22T01-20-26-124294Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-21 23:22:18 | [axum-webauthn](https://crates.io/crates/axum-webauthn) | 1.0.0 | 0 | Blackcube passkeys for axum: the code of the passkey routes on webauthn-rs-core… |
-| 2026-12-21 23:24:21 | [cargo-rackkit](https://crates.io/crates/cargo-rackkit) | 0.1.0 | 0 | Builds rackkit processors as CLAP, VST3 and LV2 plugins, sends them to devices… |
-| 2026-12-21 23:24:39 | [grapharch-collectors-owl](https://crates.io/crates/grapharch-collectors-owl) | 0.3.12 | 0 | GraphArch OWL Collector Suite: OWL Functional, Manchester, OWL/XML and OWL/JSON… |
-| 2026-12-21 23:25:57 | [myers_dist](https://crates.io/crates/myers_dist) | 0.1.0 | 0 | no_std Myers 1999 bit-parallel edit distance and Ukkonen banded weighted Levens… |
-| 2026-12-21 23:27:19 | [sundancer-cli](https://crates.io/crates/sundancer-cli) | 1.3.0 | 0 | A distributed agent harness for machines you own, with MCP, CLI and terminal in… |
-| 2026-12-21 23:28:15 | [reforge-lintian-perl-source](https://crates.io/crates/reforge-lintian-perl-source) | 0.1.0 | 0 | Detect deprecated Perl installation paths and generated Parse::Yapp modules in… |
-| 2026-12-21 23:34:17 | [openkeri-cli](https://crates.io/crates/openkeri-cli) | 0.1.0 | 0 | A controller's command line for openkeri: KERI identifiers, witnesses, introduc… |
-| 2026-12-21 23:34:36 | [grapharch-collectors-rdf](https://crates.io/crates/grapharch-collectors-rdf) | 0.3.12 | 0 | GraphArch RDF Collector Suite: RDF file, RDF URL and SPARQL endpoint collectors |
-| 2026-12-21 23:35:28 | [respan-gateway-eventstream](https://crates.io/crates/respan-gateway-eventstream) | 0.1.0 | 0 | The AWS event stream as bytes: an incremental splitter of its binary messages t… |
-| 2026-12-21 23:35:47 | [equi_depth](https://crates.io/crates/equi_depth) | 0.1.0 | 0 | Numeric equi-depth histograms with linear-time merging and selectivity estimates |
-| 2026-12-21 23:37:16 | [reforge-lintian-python-files](https://crates.io/crates/reforge-lintian-python-files) | 0.1.0 | 0 | Detect unversioned Python scripts and embedded Feedparser copies in installed D… |
-| 2026-12-21 23:38:46 | [aureole-arena](https://crates.io/crates/aureole-arena) | 0.0.1-beta.8 | 0 | Aureole 带代际校验的节点存储和分页附表 |
-| 2026-12-21 23:38:47 | [aureole-cli](https://crates.io/crates/aureole-cli) | 0.0.1-beta.8 | 0 | Aureole 项目创建、开发运行、双后端检查和离屏预览 |
-| 2026-12-21 23:38:48 | [aureole-inline](https://crates.io/crates/aureole-inline) | 0.0.1-beta.8 | 0 | Aureole 小数组与按键文本的内联存储 |
-| 2026-12-21 23:38:53 | [aureole-raster](https://crates.io/crates/aureole-raster) | 0.0.1-beta.8 | 0 | Aureole 矢量路径填充与抗锯齿覆盖率计算 |
-| 2026-12-21 23:39:01 | [aureole-cpu](https://crates.io/crates/aureole-cpu) | 0.0.1-beta.8 | 0 | Aureole 显示列表的 CPU 软件渲染器，不需要窗口或 GPU |
-| 2026-12-21 23:40:59 | [aureole-web](https://crates.io/crates/aureole-web) | 0.0.1-beta.8 | 0 | Aureole 浏览器窗口宿主，WebAssembly 与 Canvas 2D |
-| 2026-12-21 23:41:53 | [un-packagemanager](https://crates.io/crates/un-packagemanager) | 1.0.1 | 0 | Application integration with a bundled UN Package Manager |
-| 2026-12-21 23:41:54 | [uv-format](https://crates.io/crates/uv-format) | 0.1.1 | 0 | Rust UV FileSystem |
-| 2026-12-21 23:41:56 | [unpm-build](https://crates.io/crates/unpm-build) | 1.0.1 | 0 | UN series version planning and deterministic portable package creation |
-| 2026-12-21 23:44:33 | [multifactor](https://crates.io/crates/multifactor) | 0.0.1 | 0 | Multifactor SDK |
-| 2026-12-21 23:44:37 | [grapharch-collectors-use-cases](https://crates.io/crates/grapharch-collectors-use-cases) | 0.3.12 | 0 | GraphArch Use Case Collector Suite: use cases, stories and their queries and no… |
-| 2026-12-21 23:45:37 | [snapclient-raop](https://crates.io/crates/snapclient-raop) | 0.1.0 | 0 | A Snapcast client for AirPlay 2 receivers: plays Snapcast streams on them, in s… |
-| 2026-12-21 23:45:47 | [flat_ht](https://crates.io/crates/flat_ht) | 0.1.0 | 0 | SIMD SwissTable flat hash multi-map and group table for SQL hash join, aggregat… |
-| 2026-12-21 23:46:06 | [aegis256](https://crates.io/crates/aegis256) | 0.0.0-rc.0 | 0 | AEGIS-256 authenticated encryption in Rust (pre-release, no implementation yet) |
-| 2026-12-21 23:46:14 | [tinopla](https://crates.io/crates/tinopla) | 0.0.0-rc.0 | 0 | Fast, hardware-assisted constant-time regression checks for everyday testing (p… |
-| 2026-12-21 23:48:33 | [reforge-lintian-library-links](https://crates.io/crates/reforge-lintian-library-links) | 0.1.0 | 0 | Check Debian shared library symlinks for ldconfig and multiarch directory escap… |
-| 2026-12-21 23:48:57 | [eikogram-emf](https://crates.io/crates/eikogram-emf) | 0.1.0 | 0 | Eikogram EMF (Enhanced Metafile) model: lossless record parsing and a byte-fait… |
-| 2026-12-21 23:49:05 | [eikopixel-dib](https://crates.io/crates/eikopixel-dib) | 0.1.0 | 0 | Eikogram Windows DIB model: header zoo, pixel decode mirroring the Ruby ground… |
-| 2026-12-21 23:49:38 | [tapelint-core](https://crates.io/crates/tapelint-core) | 0.2.0 | 0 | Core static schema linter rules, causal autofixer, SARIF/JSON/text formatters,… |
-| 2026-12-21 23:50:00 | [ptmlink](https://crates.io/crates/ptmlink) | 0.1.0 | 0 | Link PTM sites to enzymes: Kinase Library motif scores, percentiles and ranks f… |
-| 2026-12-21 23:50:03 | [tapelint-parsers](https://crates.io/crates/tapelint-parsers) | 0.2.0 | 0 | Zero-code-execution Rust AST parsers for JSON Schema, Python (Pydantic/dataclas… |
-| 2026-12-21 23:50:18 | [tapelint-eval](https://crates.io/crates/tapelint-eval) | 0.2.0 | 0 | Offline checks and comparisons for structured model replies. |
-| 2026-12-21 23:50:23 | [alizarin-linked-text-core](https://crates.io/crates/alizarin-linked-text-core) | 2.0.0-alpha.160 | 0 | Shared linked-text type logic for Alizarin: text with links to resources and em… |
-| 2026-12-21 23:50:38 | [tapelint-probe](https://crates.io/crates/tapelint-probe) | 0.2.0 | 0 | Live wire-order, placeholder-fabrication, reasoning-starvation, and concurrent… |
-| 2026-12-21 23:51:07 | [tapelint-cli](https://crates.io/crates/tapelint-cli) | 0.2.0 | 0 | CLI, language server and MCP server for tapelint. |
-| 2026-12-21 23:51:47 | [alluvium-derive](https://crates.io/crates/alluvium-derive) | 0.1.0 | 0 | Derive macros for alluvium: parsed CLI override structs and scoped subcommands… |
-| 2026-12-21 23:51:49 | [alluvium](https://crates.io/crates/alluvium) | 0.1.0 | 0 | Layered application configuration for Rust: files, environment, and CLI argumen… |
-| 2026-12-21 23:53:08 | [rusty-vessel](https://crates.io/crates/rusty-vessel) | 0.0.1 | 0 | Placeholder; under active development. |
-| 2026-12-21 23:53:16 | [logifos-json](https://crates.io/crates/logifos-json) | 0.1.1 | 0 | Bounded JSON decoding for the Logifos engine: depth and size ceilings in one pl… |
-| 2026-12-21 23:53:39 | [logifos-model](https://crates.io/crates/logifos-model) | 0.1.1 | 0 | The Logifos Formula model: the typed Plurimath Formula tree and its wire encode… |
-| 2026-12-21 23:54:36 | [rigorous](https://crates.io/crates/rigorous) | 0.1.0 | 0 | placeholder |
-| 2026-12-21 23:54:39 | [grapharch-collectors-w3c](https://crates.io/crates/grapharch-collectors-w3c) | 0.3.12 | 0 | GraphArch W3C Specification Collector Suite: published W3C specifications |
-| 2026-12-21 23:55:35 | [tpu-xfer](https://crates.io/crates/tpu-xfer) | 0.0.2 | 0 | A data-movement library for TPU hosts: moves buffers between host memory, local… |
-| 2026-12-21 23:55:49 | [ultra_loglog](https://crates.io/crates/ultra_loglog) | 0.1.0 | 0 | Space-efficient no_std UltraLogLog cardinality sketch with FGRA estimator and f… |
-| 2026-12-21 23:56:55 | [fuhenrandom-core](https://crates.io/crates/fuhenrandom-core) | 0.1.1 | 0 | Universal no_std entropy boundary: fallible Rng trait + CryptoRng marker + mini… |
-| 2026-12-21 23:57:10 | [fuhenrandom-getrandom](https://crates.io/crates/fuhenrandom-getrandom) | 0.1.0 | 0 | System entropy backend over the `getrandom` crate: SystemRng implements the cor… |
-| 2026-12-21 23:57:17 | [fuhenrandom-baremetal](https://crates.io/crates/fuhenrandom-baremetal) | 0.1.0 | 0 | Bare-metal backend of the universal entropy boundary: the random-number instruc… |
-| 2026-12-21 23:57:24 | [fuhenrandom](https://crates.io/crates/fuhenrandom) | 0.1.1 | 0 | The public entry point of the universal entropy boundary: the core contract alw… |
-| 2026-12-21 23:57:46 | [logifos-layout](https://crates.io/crates/logifos-layout) | 0.1.1 | 0 | Logifos layout: lowers the Formula tree to a box tree with Fontisan metrics and… |
-| 2026-12-21 23:58:48 | [reforge-lintian-command-paths](https://crates.io/crates/reforge-lintian-command-paths) | 0.1.0 | 0 | Check Debian package entries for script extensions in command names and executa… |
-| 2026-12-21 23:59:12 | [logifos-svg](https://crates.io/crates/logifos-svg) | 0.1.1 | 0 | Logifos SVG emission: byte-stable SVG from the laid-out box tree |
-| 2026-12-22 00:01:05 | [tapelint](https://crates.io/crates/tapelint) | 0.2.0 | 0 | Evaluate saved LLM replies, compare regressions, trace JSON field order and lin… |
-| 2026-12-22 00:04:36 | [grapharch-documentors-maturity](https://crates.io/crates/grapharch-documentors-maturity) | 0.3.12 | 0 | GraphArch Maturity Documentor Suite: maturity models and their overview |
-| 2026-12-22 00:05:46 | [loser_tree](https://crates.io/crates/loser_tree) | 0.1.0 | 0 | Cache-friendly flat-array loser tree for stable k-way merging in LSM compaction… |
-| 2026-12-22 00:06:02 | [fast-ml-dsa](https://crates.io/crates/fast-ml-dsa) | 0.1.0 | 0 | High-performance pure Rust implementation of FIPS 204 ML-DSA with runtime-dispa… |
-| 2026-12-22 00:07:44 | [reforge-lintian-headers](https://crates.io/crates/reforge-lintian-headers) | 0.1.0 | 0 | Detect generic public header names and PACKAGE_NAME leaks in Debian development… |
-| 2026-12-22 00:13:56 | [eikomatrix](https://crates.io/crates/eikomatrix) | 0.1.0 | 0 | The Eikomatrix Matrix Symbol Model: the format-free 2-D matrix-symbol super-mod… |
-| 2026-12-22 00:14:38 | [grapharch-documentors-use-cases](https://crates.io/crates/grapharch-documentors-use-cases) | 0.3.12 | 0 | GraphArch Use Case Documentor Suite |
-| 2026-12-22 00:15:40 | [adrm-core](https://crates.io/crates/adrm-core) | 0.1.0 | 0 | Rules and file formats for adrm, the architecture decision record manager. |
-| 2026-12-22 00:15:49 | [ord_histogram](https://crates.io/crates/ord_histogram) | 0.1.0 | 0 | Tie-aware rank correlation and bounded histograms for ordered keys |
-| 2026-12-22 00:16:07 | [tenferro-ext-tropical](https://crates.io/crates/tenferro-ext-tropical) | 0.17.0 | 0 | Tropical semiring extension (max-plus and min-plus einsum, traced helpers, and… |
-| 2026-12-22 00:17:30 | [adrm-web](https://crates.io/crates/adrm-web) | 0.1.0 | 0 | The read-only local web view of adrm, served by `adrm web`. |
-| 2026-12-22 00:17:31 | [reforge-lintian-symbols](https://crates.io/crates/reforge-lintian-symbols) | 0.1.0 | 0 | Find misplaced #PACKAGE# placeholders in Debian symbols metadata and report lin… |
-| 2026-12-22 00:17:32 | [adr-manager](https://crates.io/crates/adr-manager) | 0.1.0 | 0 | The adrm command-line tool for architecture decision records. |
+| 2026-12-22 00:24:40 | [grapharch-render-engine](https://crates.io/crates/grapharch-render-engine) | 0.3.12 | 0 | What the GraphArch renderer suites share: plan model, markup, publication ident… |
+| 2026-12-22 00:25:46 | [ordkey](https://crates.io/crates/ordkey) | 0.1.0 | 0 | Mathematically bijective, prefix-free, order-preserving tuple key codec with fe… |
+| 2026-12-22 00:25:52 | [dsync-core](https://crates.io/crates/dsync-core) | 0.1.0 | 0 | Fast, verified, delta-capable file synchronization over QUIC (the library behin… |
+| 2026-12-22 00:25:57 | [dsync-cli](https://crates.io/crates/dsync-cli) | 0.1.0 | 0 | rsync-like command for fast, verified, delta-capable file synchronization over… |
+| 2026-12-22 00:26:14 | [tsci-interpolate](https://crates.io/crates/tsci-interpolate) | 0.17.0 | 0 | Rational approximation, piecewise polynomials, and regular-grid interpolation i… |
+| 2026-12-22 00:26:24 | [sc-runtime-desktop](https://crates.io/crates/sc-runtime-desktop) | 0.7.0 | 0 | Tauri operation bridge with attach-or-host daemon ownership. |
+| 2026-12-22 00:27:26 | [reforge-lintian-ocaml-archives](https://crates.io/crates/reforge-lintian-ocaml-archives) | 0.1.0 | 0 | Check Debian OCaml libraries and plugins for missing companion archives and str… |
+| 2026-12-22 00:29:38 | [harfile](https://crates.io/crates/harfile) | 0.8.0 | 0 | Streaming writer for HTTP Archive (HAR) files |
+| 2026-12-22 00:32:22 | [plecc](https://crates.io/crates/plecc) | 0.1.0 | 0 | A library for working with pleccative numbers |
+| 2026-12-22 00:34:38 | [grapharch-collectors-diagram](https://crates.io/crates/grapharch-collectors-diagram) | 0.3.12 | 0 | GraphArch Diagram Collector Suite: PlantUML and Fletcher collectors |
+| 2026-12-22 00:35:48 | [wsieve](https://crates.io/crates/wsieve) | 0.1.0 | 0 | Compact no_std dual-limit (entry count + weight) SIEVE eviction cache |
+| 2026-12-22 00:36:42 | [helium-columnar](https://crates.io/crates/helium-columnar) | 0.1.0 | 0 | Columnar compression framework with a typed coder pipeline, JSON-driven schemas… |
+| 2026-12-22 00:37:31 | [reforge-lintian-installer-fields](https://crates.io/crates/reforge-lintian-installer-fields) | 0.1.0 | 0 | Check Package-Type and Installer-Menu-Item bytes in Debian binary and installer… |
+| 2026-12-22 00:38:08 | [hrdr-transcript](https://crates.io/crates/hrdr-transcript) | 0.33.0 | 0 | hrdr's transcript model: entries, the event reducer and their serialized form.… |
+| 2026-12-22 00:40:10 | [spv-hoard](https://crates.io/crates/spv-hoard) | 0.1.0 | 0 | Content-addressed cache around glslc, so a shader build script only recompiles… |
+| 2026-12-22 00:40:10 | [glass_bench_core](https://crates.io/crates/glass_bench_core) | 0.1.0 | 0 | Geometry, motion, focus grid, input routing and text field for glass_bench UIs |
+| 2026-12-22 00:40:12 | [glass_bench_fonts](https://crates.io/crates/glass_bench_fonts) | 0.1.0 | 0 | Inter and Noto Sans subsets as bytes for glass_bench |
+| 2026-12-22 00:40:14 | [glass_bench_paint](https://crates.io/crates/glass_bench_paint) | 0.1.0 | 0 | The glass_bench command list: Painter, TextStyle, quality tiers and text measur… |
+| 2026-12-22 00:40:16 | [glass_bench_render](https://crates.io/crates/glass_bench_render) | 0.1.0 | 0 | Instanced wgpu renderer for glass UIs: rounded rects, rings, glow, shadows, ima… |
+| 2026-12-22 00:40:17 | [glass_bench_soft](https://crates.io/crates/glass_bench_soft) | 0.1.0 | 0 | no_std CPU renderer for glass_bench: runs a Painter command list into a caller… |
+| 2026-12-22 00:44:00 | [acorn-acre](https://crates.io/crates/acorn-acre) | 0.9.0 | 0 | Portable Application Configuration for Research Enablement (ACRE) data model, p… |
+| 2026-12-22 00:44:37 | [grapharch-collectors-markdown](https://crates.io/crates/grapharch-collectors-markdown) | 0.3.12 | 0 | GraphArch Markdown Collector Suite: authored Markdown and SPARQL pages, MkDocs… |
+| 2026-12-22 00:46:01 | [glass_bench_svg](https://crates.io/crates/glass_bench_svg) | 0.1.0 | 0 | SVG icons for glass_bench: parse once, rasterise with resvg at the drawn pixel… |
+| 2026-12-22 00:46:24 | [yuzuriha](https://crates.io/crates/yuzuriha) | 0.1.0 | 0 | Bounded, tenant-aware concurrency for outbound calls on Tokio |
+| 2026-12-22 00:47:19 | [reforge-lintian-ocaml-executable](https://crates.io/crates/reforge-lintian-ocaml-executable) | 0.1.0 | 0 | Detect the Debian Lintian ocaml-custom-executable warning from saved file descr… |
+| 2026-12-22 00:49:41 | [prusalink-cli](https://crates.io/crates/prusalink-cli) | 0.2.0 | 0 | Command-line tool for Prusa 3D printers: status, live progress, uploads and job… |
+| 2026-12-22 00:54:06 | [logifos](https://crates.io/crates/logifos) | 0.1.1 | 0 | Deterministic math formula rendering to SVG: the versioned JSON request boundar… |
+| 2026-12-22 00:54:38 | [grapharch-documentors-metadata](https://crates.io/crates/grapharch-documentors-metadata) | 0.3.12 | 0 | GraphArch Metadata Documentor Suite: native header metadata and scope inclusion… |
+| 2026-12-22 00:56:02 | [glass_bench_ui](https://crates.io/crates/glass_bench_ui) | 0.1.0 | 0 | Themeable glass components for glass_bench: panel, pill focus, tabs, button, me… |
+| 2026-12-22 00:57:32 | [reforge-lintian-gfortran](https://crates.io/crates/reforge-lintian-gfortran) | 0.1.0 | 0 | Check GFortran module version headers against Debian package dependencies using… |
+| 2026-12-22 01:04:38 | [grapharch-documentors-vocabulary](https://crates.io/crates/grapharch-documentors-vocabulary) | 0.3.12 | 0 | GraphArch Vocabulary Documentor Suite: annotated terms, term tables, SKOS, SHAC… |
+| 2026-12-22 01:06:01 | [glass_bench_check](https://crates.io/crates/glass_bench_check) | 0.1.0 | 0 | Test helpers for glass_bench screens: overlap, clipping, contrast over the real… |
+| 2026-12-22 01:08:20 | [reforge-lintian-config-scripts](https://crates.io/crates/reforge-lintian-config-scripts) | 0.1.0 | 0 | Detect old-style Debian library configuration scripts and embedded multiarch pa… |
+| 2026-12-22 01:11:05 | [template-auy-macros-core](https://crates.io/crates/template-auy-macros-core) | 0.2.0 | 0 | Núcleo puro do template-auy: AST, validadores e codegen sem proc_macro. |
+| 2026-12-22 01:11:20 | [template-auy-macros](https://crates.io/crates/template-auy-macros) | 0.2.0 | 0 | Ponte proc-macro do template-auy: converte tokens em AST sem conter regra de li… |
+| 2026-12-22 01:11:35 | [template-auy](https://crates.io/crates/template-auy) | 0.2.0 | 0 | Composição SSR compilada com AST validada e saída HTML canônica. |
+| 2026-12-22 01:14:37 | [grapharch-planner](https://crates.io/crates/grapharch-planner) | 0.3.12 | 0 | The GraphArch Assemble and Resolve publication stages: revision validation and… |
+| 2026-12-22 01:17:48 | [reforge-lintian-build-artifacts](https://crates.io/crates/reforge-lintian-build-artifacts) | 0.1.0 | 0 | Detect CMake caches, private CMake paths and embedded Waf archives in Debian pa… |
+| 2026-12-22 01:18:01 | [fhir-fake](https://crates.io/crates/fhir-fake) | 0.1.0 | 0 | Fake data for FHIR®: seeded, reproducible random FHIR resources and message Bun… |
+| 2026-12-22 01:19:16 | [round-table-protocol](https://crates.io/crates/round-table-protocol) | 0.1.0 | 0 | RTP, the Round Table Protocol: the message model, socket frames, and the lead a… |
 
 ## Data source
 
