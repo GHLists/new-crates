@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T06:23:23.332462Z,rust-convert,1.1.0,0,0,https://github.com/TranHoaiPhu/rust-convert,"Zero-dependency polyglot Rust migration triage, FFI-boundary analyzer, anti-test-weakening guard, differential oracle, and MCP server."
+2026-12-22T06:23:35.1423Z,pytauri-next-core,0.9.0,0,0,https://github.com/tsiresymila1/pytauri/,Core library for PyTauri
+2026-12-22T06:24:04.325459Z,pollbear,0.1.0,0,0,https://github.com/getpollbear/pollbear,A tiny native survey card for desktop apps
+2026-12-22T06:24:22.541344Z,archmonitor-plugin-api,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Language-neutral frontend contract and architecture facts for archMonitor
+2026-12-22T06:24:24.350928Z,archmonitor-core,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,"Discovery, config, graph, policy, rules, and reports for archMonitor"
+2026-12-22T06:24:24.850717Z,tauri-plugin-pytauri-next,0.9.0,0,0,https://github.com/tsiresymila1/pytauri/,PyTauri plugin for Tauri
+2026-12-22T06:24:26.247902Z,archmonitor-extract-common,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,Shared tree-sitter helpers and frontend pipeline for archMonitor language plugins
+2026-12-22T06:24:28.132655Z,archmonitor-lang-c,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,C frontend for archMonitor
+2026-12-22T06:24:29.83672Z,archmonitor-lang-cpp,0.3.0,0,0,https://github.com/MiestroOnGit/archMonitor,C++ frontend for archMonitor
+2026-12-22T06:24:58.177221Z,pytauri-next,0.9.0,0,0,https://github.com/tsiresymila1/pytauri/,Tauri binding for Python through Pyo3
+2026-12-22T06:26:10.761824Z,wizir,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language compiled program format, not yet released"
+2026-12-22T06:26:13.007064Z,wizexec,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language execution runtime, not yet released"
+2026-12-22T06:26:15.259009Z,wizcomp,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language component runtime, not yet released"
+2026-12-22T06:26:17.15502Z,wizgen,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language native code generator, not yet released"
+2026-12-22T06:26:18.659372Z,rust-bybitfx-connector,0.1.0,0,0,https://github.com/maksim-zakharov/rust-bybitfx-connector,Rust client for Bybit TradFi CFD (copy-MT5 REST + public WSS); host is provided by the caller
+2026-12-22T06:26:19.443317Z,wizvm,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language bytecode virtual machine, not yet released"
+2026-12-22T06:29:59.083405Z,reforge-lintian-bidi,0.1.0,0,0,,Report bidirectional Unicode controls in Debian package file names and script lines using Lintian rules.
+2026-12-22T06:32:23.974392Z,wizwasm,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language WebAssembly code generator, not yet released"
+2026-12-22T06:34:03.503554Z,hyprland-socket,0.1.0,0,0,https://github.com/endoze/hyprland-socket,Client for Hyprland's command and event sockets
+2026-12-22T06:35:34.930979Z,rightkit-email-alias,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Create and remove email aliases at SimpleLogin, Addy.io and Fastmail (masked email) through typed calls: one fixed host per provider, an owner approval for every change, checked inputs, strict replie…"
+2026-12-22T06:36:31.841796Z,debus,0.1.0,0,0,,"A compact D-Bus protocol library with blocking, runtime-agnostic async and service APIs"
+2026-12-22T06:36:47.120601Z,rightkit-vault-cli,0.1.1,0,0,https://github.com/bogusyogi/rightkit,"Library for a vault command-line program: secret references, .env profiles, template rendering, owner-approved reads, runs and injection, and shell completions. Every secret use waits for the vault o…"
+2026-12-22T06:37:01.8481Z,drs_kdf,0.1.0,0,0,https://atomgit.com/i18n-site/rs,Hybrid DRS+BRG memory-hard password hash with fearless_simd BlaMka and fixed 49-byte salted output
+2026-12-22T06:37:37.769067Z,rightkit-vault-provider,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The shared core of a vault's platform providers: open the vault file with a root key, list and reveal logins for a verified target, save a login, and create and sign passkeys through rightkit-passkey…"
+2026-12-22T06:38:26.465152Z,rightkit-vault-workload,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Vault access for unattended machines: a signed, expiring workload credential, secrets sealed to one machine's key, signed revocation lists, OIDC sign-in for jobs, the owner's enrolment commands and t…"
+2026-12-22T06:38:40.414012Z,rightkit-vault-engine,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"What an app's engine process adds around the vault command set: import and export, vault health, a passkey provider service, a browser lock signal and one SSH agent endpoint per paired agent."
+2026-12-22T06:40:21.581711Z,reforge-lintian-control-files,0.1.0,0,0,,"Check Debian deb and udeb control archive metadata against Lintian file name, mode, owner and script rules."
+2026-12-22T06:42:46.387283Z,wizhost,0.0.0,0,0,https://github.com/wizards-ecosystem/wizards-ink,"Name reserved for the Wizzy language host launcher library, not yet released"
+2026-12-22T06:47:28.49778Z,everglass-core,0.1.0,0,0,https://github.com/NeuralGTR/everglass,"The windowless heart of Everglass: elements, layout, text, input, motion, accessibility and audits"
+2026-12-22T06:47:31.701762Z,everglass-paint,0.1.0,0,0,https://github.com/NeuralGTR/everglass,"Paints Everglass apps on the processor or the graphics card, with one set of drawing code"
+2026-12-22T06:47:34.810243Z,everglass-agent,0.1.0,0,0,https://github.com/NeuralGTR/everglass,Lets AI agents and tests use an Everglass app without a screen
+2026-12-22T06:47:36.24958Z,everglass-window,0.1.0,0,0,https://github.com/NeuralGTR/everglass,"Windows, graphics and system services for Everglass apps"
+2026-12-22T06:47:39.89495Z,everglass,0.1.0,0,0,https://github.com/NeuralGTR/everglass,A Rust UI framework for apps that people and AI agents can both use
+2026-12-22T06:50:01.261793Z,reforge-lintian-large-files,0.1.0,0,0,,Check 32-bit Debian ELF metadata for signs of missing large file support using the Lintian symbol list.
+2026-12-22T06:50:58.551138Z,lumen-gpui-fonts,0.0.0,0,0,https://github.com/santi020k/lumen,Name placeholder for the Lumen UI crate. Depend on lumen-gpui-fonts 7.0 or later.
+2026-12-22T06:52:18.195081Z,pdbkit,0.0.1,0,0,https://github.com/b1tninja-labs/symkit,Caching symbol-server proxy with an MCP interface (name reserved; the full crate is coming from b1tninja-labs)
+2026-12-22T06:53:37.412982Z,takebook,0.1.0,0,0,https://github.com/balx/takebook,"Local-first take tracker for AI films: record every generation, pick the best, export selects"
+2026-12-22T06:55:08.400716Z,rightkit-mail-engine,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Desktop mail engine without its UI toolkit: the database-owning process, its method table and private IPC, sync, outbox, background jobs and the agent service, over a host-supplied identity."
+2026-12-22T06:55:17.157705Z,qcowkit,0.0.1,0,0,https://github.com/b1tninja-labs/qcowkit,"qcow2 disk image reader and writer, sans-I/O (name reserved; the full crate is coming from b1tninja-labs)"
+2026-12-22T06:55:23.446358Z,rightkit-mail-agent-cli,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Command-line client of a running mail app's agent service: mail verbs, input limits, gate error codes, the pairing-key read and doctor rows. One request, one JSON document."
+2026-12-22T07:00:24.304747Z,reforge-lintian-elf-diagnostics,0.1.0,0,0,,Organize Debian readelf diagnostics by file and archive member with Lintian deduplication and debug path exceptions.
+2026-12-22T07:00:53.361806Z,chatterbox-turbo-mlx,0.1.0,0,0,https://github.com/twok020101/chatterbox-turbo-mlx,"Resemble AI's Chatterbox Turbo text-to-speech in plain Rust, on the Apple silicon GPU through MLX (mlx-rs). Streams audio as it is made; no Python, no ONNX export."
+2026-12-22T07:03:13.470453Z,llm-snoop,0.11.1,0,0,https://github.com/JangMan-J/snoop,A command-line recorder and packet inspector for LLM traffic
+2026-12-22T07:03:58.192654Z,bald-pe-arm64ec-aliases,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T07:06:09.167215Z,rightkit-mail-tauri,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Tauri side of a desktop mail app over rightkit-mail-engine: its commands, event bridge, image protocol, app lock, quit hand-off and the desktop shell that starts it."
+2026-12-22T07:08:40.416543Z,pgstream-protocol,0.1.0,0,0,https://github.com/shellrean/pgstream-rs,Binary wire protocol and shared types for pgstream
+2026-12-22T07:08:45.156015Z,pgstream-macros,0.1.0,0,0,https://github.com/shellrean/pgstream-rs,Procedural macros (#[listen]) for pgstream-client
+2026-12-22T07:08:57.087416Z,pgstream-server,0.1.0,0,0,https://github.com/shellrean/pgstream-rs,Kafka-inspired TCP message broker backed by PostgreSQL
+2026-12-22T07:09:10.046945Z,pgstream-client,0.1.0,0,0,https://github.com/shellrean/pgstream-rs,"Async Rust client library (PgStreamApp, #[listen], Producer, Consumer) for pgstream"
+2026-12-22T07:09:43.941241Z,reforge-lintian-static-binary,0.1.0,0,0,,"Check Debian ELF metadata for statically linked executables with Lintian package, Go, klibc and path exceptions."
+2026-12-22T07:09:45.837776Z,pagevm,0.8.0,0,0,https://github.com/yichen11818/pagevm,"Virtual Memory for LLMs — Zero-chunk, zero-vector knowledge engine powered by compressed FM-Index, native structural page tables, MemR³ evidence-gap GC, RLM recursion, and sleep-time consolidation."
+2026-12-22T07:15:08.513161Z,weil-macros,0.1.0,0,0,https://github.com/weilliptic-public/wadk,Procedural macros for weil-rs (WeilChain applets). Use them through the `weil-rs` crate.
+2026-12-22T07:17:28.145874Z,weil-rs,0.1.0,0,0,https://github.com/weilliptic-public/wadk,SDK for writing WeilChain applets (WASM smart contracts) in Rust
+2026-12-22T07:17:43.507286Z,weil-contracts,0.1.0,0,0,https://github.com/weilliptic-public/wadk,"Reference WeilChain contracts (fungible / non-fungible tokens, WRC-734 key management) built on weil-rs"
+2026-12-22T07:17:58.948707Z,weil-wallet,0.1.0,0,0,https://github.com/weilliptic-public/wadk,Wallet and client SDK for signing and submitting transactions to WeilChain applets
+2026-12-22T07:20:12.10773Z,reforge-lintian-detached-symbols,0.1.0,0,0,,"Check Debian detached debug file paths, ELF dependencies and debug section names against Lintian rules."
