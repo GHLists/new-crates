@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T13:21:29.185702Z,waterline-core,0.1.13,0,0,https://github.com/freddy-jay/waterline,"The impact engine of waterline: declaration graph walks, shared by the CLI and the HTML map (WASM)."
+2026-12-22T13:21:32.176449Z,waterline,0.1.13,0,0,https://github.com/freddy-jay/waterline,"Shows which React and React Native screens a code change reaches, and what to test."
+2026-12-22T13:22:43.24861Z,fleet-plugin-utils,0.1.0,0,0,https://github.com/crabnebula-dev/fleet,"Shared primitives for the Fleet plugin system — errors, identifier rules, plugin output classification"
+2026-12-22T13:22:58.759265Z,fleet-plugin-core,0.1.0,0,0,https://github.com/crabnebula-dev/fleet,"The Fleet plugin protocol — wire envelopes, manifest, capability traits and routes"
+2026-12-22T13:23:09.664708Z,fleet-plugin-macros,0.1.0,0,0,https://github.com/crabnebula-dev/fleet,Compile-time codegen for Fleet plugins — turns a plugin.json into its PluginManifest
+2026-12-22T13:24:34.723573Z,fleet-retry,0.1.0,0,0,https://github.com/crabnebula-dev/fleet,Bounded retry driver for outbound Fleet HTTP calls
+2026-12-22T13:24:38.818098Z,aesthetic_plusplus_agent,0.0.1,0,0,https://github.com/westernbear/aesthetic-plusplus,"The directing loop of aesthetic++: an LLM writes a shot, checkers and views answer, and it repairs"
+2026-12-22T13:24:41.143804Z,fleet-plugin,0.1.0,0,0,https://github.com/crabnebula-dev/fleet,"SDK for writing Fleet plugins — the protocol, the traits, and the runtime that connects them"
+2026-12-22T13:27:25.186956Z,zan-self,0.0.5,0,0,https://github.com/tamnd/zan,"zan self update and zan self uninstall: install receipts, verified updates and clean removal."
+2026-12-22T13:29:09.305695Z,convoylens-core,0.1.0,0,0,https://github.com/juvenile454/convoylens,"Internal core of ConvoyLens: session model, session trees, filters, token and cost analytics"
+2026-12-22T13:29:12.120087Z,convoylens-adapters,0.1.0,0,0,https://github.com/juvenile454/convoylens,Internal adapters of ConvoyLens: read-only collectors for the local session stores of AI coding agents
+2026-12-22T13:29:14.179442Z,convoylens,0.1.0,0,0,https://github.com/juvenile454/convoylens,"Read-only CLI for the local sessions of your AI coding agents: diagnostics, JSON snapshot, scan timing"
+2026-12-22T13:34:44.328334Z,octogram,0.2.1,0,0,https://github.com/octoleo/octogram,Scoped REST access to a Telegram user account via TDLib
+2026-12-22T13:35:08.682863Z,bald-symbol-list,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T13:35:12.309562Z,bald-fill-regions,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T13:35:14.199327Z,aesthetic_plusplus,0.0.2,0,0,https://github.com/westernbear/aesthetic-plusplus,"The aes command: compile, check, render and export 3D product shots written in aesthetic++, a typed subset of Python for LLMs"
+2026-12-22T13:35:15.457271Z,bald-pe-arm64ec,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T13:35:18.132987Z,bald-veneer-islands,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T13:35:21.318691Z,bald-pe-image-section-layout,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T13:35:37.645373Z,catboost-infer,0.1.0,0,0,https://github.com/Gravity-3d/xgboost-infer,Pure-Rust CatBoost inference: load CatBoost JSON model dumps (oblivious trees) and predict with identical results - no libcatboost C++ dependency.
+2026-12-22T13:37:32.069526Z,zan-toolchain,0.0.5,0,0,https://github.com/tamnd/zan,"Lean toolchains for zan: names, resolution, install, list and uninstall."
+2026-12-22T13:38:54.656514Z,format198x-commodore-amiga-dos,0.1.0,0,0,https://github.com/format198x/format198x,Shared block-level AmigaDOS OFS and FFS volume writer.
+2026-12-22T13:39:08.106441Z,format198x-commodore-amiga-hdf,0.1.0,0,0,https://github.com/format198x/format198x,Deterministic Amiga RDB hard disk images with one classic FFS partition.
+2026-12-22T13:39:57.564397Z,bald-macho-names-ahead,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-22T13:41:42.9056Z,epichord,0.2.0,0,0,https://github.com/Epistates/epichord,Local speech engine on MLX or ONNX Runtime: Cohere Transcribe speech-to-text and Kokoro text-to-speech
+2026-12-22T13:41:45.622224Z,epichord-c,0.2.0,0,0,https://github.com/Epistates/epichord,"C ABI for epichord (usable from Swift, C, C++ and anything with a C FFI)"
+2026-12-22T13:41:46.181371Z,epichord-cli,0.2.0,0,0,https://github.com/Epistates/epichord,Command-line speech recognition and synthesis with epichord
+2026-12-22T13:44:38.717504Z,j8ir,0.7.1,0,0,https://github.com/0x00-Community/j8,"The graph j8 compiles hot code from: operations, frame states for deoptimization, simplification, and the memory machine code shares with the runtime"
+2026-12-22T13:44:40.98352Z,j8codegen,0.7.1,0,0,https://github.com/0x00-Community/j8,"The graph of j8ir to machine code (x86-64, AArch64) through mliruno, and the executable memory it lies in"
+2026-12-22T13:44:43.36178Z,j8graph,0.7.1,0,0,https://github.com/0x00-Community/j8,"Bytecode and its feedback to the graph of j8ir: control flow, liveness, inlining, speculation"
+2026-12-22T13:47:39.795969Z,zan,0.0.5,0,0,https://github.com/tamnd/zan,"An extremely fast Lean toolchain and package manager, written in Rust."
+2026-12-22T13:49:58.091882Z,bald-relr-collect,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T13:51:59.693551Z,nemo-rs,0.1.0,0,0,,Pure Rust inference for exported NeMo text normalization grammars
+2026-12-22T13:54:45.949226Z,lazygcal,0.1.0,0,0,https://github.com/itkyk0926/lazygcal,A Vim-friendly terminal UI for Google Calendar built with Rust and Ratatui
+2026-12-22T13:56:59.742516Z,moqqy-cli,0.3.0,0,0,https://github.com/dineshadhi/moqqy,"The moqqy command: publish and subscribe to FFmpeg byte streams over MoQ, and run a MoQ relay"
+2026-12-22T13:58:11.11309Z,rustango-schedules,0.1.0,0,0,https://github.com/ujeenet/rustango,"Interval and cron schedules for rustango jobs, kept in the database."
+2026-12-22T13:59:59.336009Z,bald-macho-arm-interwork,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T14:00:18.311909Z,laravel-device-pairing,0.1.0,0,0,https://github.com/riseno/laravel-device-pairing,"Pair a device to an account in Laravel Rust: a short single-use code or QR from a signed-in phone, a device token for the new device, owned by any model whatever its key, with a guard, abilities and…"
+2026-12-22T14:00:33.809703Z,omerta,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:00:40.372535Z,omerta-relay,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:00:45.8596Z,omerta-resolver,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:00:52.894716Z,omerta-authority,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:00:58.974301Z,omerta-dns-wire,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:05:51.807307Z,sorark-lsp,0.5.0,0,0,https://github.com/sorark-labs/sorark,"Language Server for SORARK: publishes real-time Soroban storage-tier, TTL archival, and authorization diagnostics in VS Code, Neovim, Zed, and Helix"
+2026-12-22T14:10:03.363687Z,bald-pe-arm64ec-thunks,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-22T14:11:18.509523Z,omerta-crypto,0.0.0,0,0,,Placeholder for the omerta DNS data plane; the first release is in preparation.
+2026-12-22T14:12:54.87927Z,scopic-cli,0.0.0,0,0,https://github.com/144saeed/scopic,"ScOpic: zoomable, drift-checked maps of a codebase (pre-release placeholder; first release coming soon)"
+2026-12-22T14:14:13.246815Z,sungakopay,0.2.0,0,0,https://github.com/Sungako/sungakopay-sdk,"Official SungakoPay Rust SDK, generated from the Partner API OpenAPI contract."
+2026-12-22T14:19:59.579212Z,bald-pe-arm64ec-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
