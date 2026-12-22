@@ -1,0 +1,79 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T20:21:21.704338Z,zan-workspace,0.0.7,0,0,https://github.com/tamnd/zan,Find the root of a Lean workspace and load its packages.
+2026-12-22T20:21:28.239237Z,qazan-icons,0.1.0,0,0,https://github.com/jedragons/qazan,Multi-platform launcher icon generator from SVG artwork for Qazan
+2026-12-22T20:23:18.880494Z,kolta-sdk,0.1.0,0,0,https://github.com/koltahq/kolta-sdk,"Build a bot service for Kolta: verified events, signed Bot API calls, streaming answers (protocol kolta.bot/v1)."
+2026-12-22T20:23:35.344069Z,renew-vehicle,0.3.0,0,0,https://github.com/renew-engine/renew,"Wheeled vehicles over the rigid-body world: suspension, tyre forces, drivetrain, steering and brakes"
+2026-12-22T20:25:49.685412Z,qazan,0.1.0,0,0,https://github.com/jedragons/qazan,"Game asset processing pipeline for sprites, models, audio, shaders, and icons"
+2026-12-22T20:29:07.398468Z,pravel-cqrs,0.1.0,0,0,https://github.com/praveldev/cqrs,"Commands, queries, events and sagas for pravel, the counterpart of @nestjs/cqrs"
+2026-12-22T20:29:20.16622Z,mote_common,0.1.0,0,0,https://github.com/dsavelyev-man/pixel_style,Shared window and input types for Mote
+2026-12-22T20:29:31.789947Z,mote_macros,0.1.0,0,0,https://github.com/dsavelyev-man/pixel_style,Derive macros for the Mote framework
+2026-12-22T20:29:34.806125Z,mote_assets,0.1.0,0,0,https://github.com/dsavelyev-man/pixel_style,Asset loading and management for Mote
+2026-12-22T20:29:39.020374Z,mote_noise,0.1.0,0,0,https://github.com/dsavelyev-man/pixel_style,Procedural noise generators for Mote
+2026-12-22T20:29:44.842269Z,wavesched,0.2.0,0,0,https://github.com/leidarljos/wavesched,"Deterministic zero-dependency wave, shard, CPM, and resource-conflict scheduler"
+2026-12-22T20:29:46.303545Z,mote_window,0.1.0,0,0,https://github.com/dsavelyev-man/pixel_style,Window creation and event handling for Mote
+2026-12-22T20:31:24.471736Z,pzzaworks-agent-sessions,0.1.0,0,0,https://github.com/pzzaworks/trodden,"Reads the session logs of coding agents into one model. Used by trodden, byheart and unsaid"
+2026-12-22T20:31:29.357023Z,trodden,0.1.1,0,0,https://github.com/pzzaworks/trodden,"Finds the files coding agents wrongly expect in a codebase, and puts up signs to the real ones"
+2026-12-22T20:31:32.810266Z,byheart,0.1.1,0,0,https://github.com/pzzaworks/byheart,"Tells code an agent looked up from code it wrote from memory, and checks the memory against installed packages"
+2026-12-22T20:31:35.871271Z,unsaid,0.1.1,0,0,https://github.com/pzzaworks/unsaid,Gives one prompt to several coding agents and finds the decisions it left open
+2026-12-22T20:33:35.721566Z,renew-rigid2d,0.3.0,0,0,https://github.com/renew-engine/renew,"Deterministic 2D rigid-body dynamics in fixed point: shapes, contacts, joints, continuous collision and queries"
+2026-12-22T20:34:49.225361Z,hibachi-xyz,0.0.1,0,0,https://github.com/hibachi-xyz/hibachi_sdk,"Rust SDK for Hibachi, currently in development"
+2026-12-22T20:34:51.550337Z,gallica,0.3.1,0,0,https://github.com/mdeville/gallica,"Client SDK for the Gallica (BnF) APIs: SRU search, Document services and IIIF images"
+2026-12-22T20:35:23.021896Z,cargo-likec4,0.1.0,0,0,https://forge.cyloncore.com/cyloncore/likec4,"Check a Cargo workspace against its LikeC4 architecture model, and generate the cargo-strata and cargo-deny rules from it"
+2026-12-22T20:35:30.754703Z,qazan-cli,0.1.0,0,0,https://github.com/jedragons/qazan,Command-line interface for the Qazan game asset pipeline
+2026-12-22T20:36:25.554599Z,rat-build,0.0.2,0,0,https://github.com/fwmu/rat-sdk,Builds Rattle programs for Solana. Part of rat-sdk.
+2026-12-22T20:36:31.700423Z,rat-sdk,0.0.2,0,0,https://github.com/fwmu/rat-sdk,A small library for writing Solana programs in Rattle. Experimental and unaudited.
+2026-12-22T20:37:24.05674Z,netsrs,0.1.0,0,0,https://github.com/rscluster/netsrs,"Local network monitoring, inspection and review logic for xfetch layers"
+2026-12-22T20:37:45.675242Z,ferroxygen_core_types,0.2.0,0,0,https://github.com/facebookincubator/roxygen,"HTTP messages, headers, methods, URLs, priorities and errors shared by the Roxygen crates, with no runtime dependency"
+2026-12-22T20:37:45.997393Z,ferroxygen_h3_codec,0.2.0,0,0,https://github.com/facebookincubator/roxygen,"HTTP/3 framing for any QUIC transport: frames, SETTINGS, unidirectional stream headers, error codes and variable-length integers"
+2026-12-22T20:37:46.188033Z,ferroxygen_huffman,0.2.0,0,0,https://github.com/facebookincubator/roxygen,"The Huffman code of HPACK and QPACK, shared by Roxygen's HTTP/2 and HTTP/3 codecs"
+2026-12-22T20:37:48.164687Z,ferroxygen_qpack,0.2.0,0,0,https://github.com/facebookincubator/roxygen,"QPACK field compression for Roxygen's HTTP/3, with the static table, Huffman coding and a decoder dynamic table"
+2026-12-22T20:37:55.129692Z,ferroxygen_h3,0.2.0,0,0,https://github.com/facebookincubator/roxygen,"Roxygen's HTTP/3: framing, a server session over mvfstr that hosts Roxygen applications, and an experimental owned client"
+2026-12-22T20:39:14.668352Z,huhlang-model,1.0.0,0,0,https://github.com/devuto/huhlang,"Inference for fastText-style supervised models (.bin and .ftz) in safe Rust, from bytes"
+2026-12-22T20:39:18.55831Z,huhlang,1.0.0,0,0,https://github.com/devuto/huhlang,"Language detection for human messages that contain code and logs: 212 languages, says when it can't tell, with its model compiled in"
+2026-12-22T20:39:22.04024Z,huhlang-json,1.0.0,0,0,https://github.com/devuto/huhlang,"huh?'s answers as the JSON the huh command prints, shared by the command and the JavaScript and Python packages"
+2026-12-22T20:39:23.610663Z,huhlang-cli,1.0.0,0,0,https://github.com/devuto/huhlang,"The huh command: language detection for texts, lines and JSON records, with code and logs in a message left out"
+2026-12-22T20:39:37.596284Z,pravel-http-client,0.1.0,0,0,https://github.com/praveldev/http-client,"An HTTP client with safe defaults for pravel, the counterpart of @nestjs/axios"
+2026-12-22T20:40:02.372293Z,burn-kornia,0.1.0,0,0,https://github.com/PaoXi/burn-kornia,"Differentiable computer vision for Burn: warps, filters, SSIM losses and augmentations"
+2026-12-22T20:40:16.672807Z,modrinthctl,0.1.0,0,0,https://github.com/Aspenini/modrinthctl,Unofficial command-line interface and Rust client for managing Modrinth projects
+2026-12-22T20:40:27.390797Z,graphlite-mcp,1.0.0,0,0,https://github.com/Aeron/graphlite-mcp,Local code graph MCP server and CLI for AI agents.
+2026-12-22T20:41:37.829021Z,lightocr,0.1.0,0,0,https://github.com/Rixmerz/lightocr,"Ultra-light document reader: PDF text with positions, and OCR for scans, in pure Rust"
+2026-12-22T20:43:36.101939Z,renew-tilemap,0.3.0,0,0,https://github.com/renew-engine/renew,"Tile maps: layers, chunks, tile sets, auto-tiling, queries and collision geometry in integer and fixed-point space"
+2026-12-22T20:44:34.668293Z,kith-core,0.8.0,0,0,,"Kith protocol core: identities, key event logs, session chains, tokens and authorization"
+2026-12-22T20:45:29.116334Z,qazan-lua,0.1.0,0,0,https://github.com/jedragons/qazan,Native Lua 5.5 module for the Qazan game asset pipeline
+2026-12-22T20:47:31.626055Z,song_parts,0.1.0,0,0,https://github.com/marcomq/guitar_pal,"Finds the parts of a song (verse, chorus, ...) and marks them as locators in Ableton Live Sets"
+2026-12-22T20:47:46.207149Z,proofmark-ptx,0.1.0,0,0,https://github.com/david-engelmann/proofmark,Zero-copy PTX ISA 8.x parser and SSA/loop-summary lifter for Triton and nvcc dumps
+2026-12-22T20:47:48.674236Z,proofmark-cert,0.1.0,0,0,https://github.com/david-engelmann/proofmark,"RFC 8785 JCS, SHA-256, and Ed25519 proof certificate emitter and fail-closed verifier"
+2026-12-22T20:47:51.957727Z,proofmark-arrow,0.1.0,0,0,https://github.com/david-engelmann/proofmark,Apache Arrow proofmark.roofline_cert.v1 table builder and IPC serializer
+2026-12-22T20:48:35.953592Z,proofmark-lean,0.1.0,0,0,https://github.com/david-engelmann/proofmark,Fail-closed bridge invoking Lean v4.36.0 proofmark-verify and auditing axioms
+2026-12-22T20:48:58.913299Z,proofmark-egraph,0.1.0,0,0,https://github.com/david-engelmann/proofmark,Closed-loop proof-gated non-associative IEEE-754 e-graph superoptimizer built on egglog 3.0.0
+2026-12-22T20:50:04.197607Z,pravel-transport-redis,0.1.0,0,0,https://github.com/praveldev/transport-redis,"Messages over Redis Pub/Sub for pravel, compatible with Transport.REDIS of NestJS"
+2026-12-22T20:53:40.531767Z,renew-tilemap-import,0.3.0,0,0,https://github.com/renew-engine/renew,Reads tile maps authored in common map editors into the engine's tile map
+2026-12-22T20:58:00.020963Z,reforge-dpkg-buildapi,0.1.0,0,0,,Resolve Debian dpkg build API levels from an environment override and parsed build dependencies.
+2026-12-22T20:59:43.019637Z,cron-due,0.1.0,0,0,https://github.com/tissue-systems/cron-due,Check when a cron job was due and whether it is overdue
+2026-12-22T21:00:35.701377Z,pravel-transport-nats,0.1.0,0,0,https://github.com/praveldev/transport-nats,"Messages over NATS for pravel, compatible with Transport.NATS of NestJS"
+2026-12-22T21:02:41.17976Z,proofmark,0.1.0,0,0,https://github.com/david-engelmann/proofmark,CLI for proof-gated non-associative e-graph GPU kernel superoptimization and certification
+2026-12-22T21:03:14.760708Z,anyway-clock-discipline,0.1.0-beta.9,0,0,https://github.com/Anyway-Audio/anyway-base,"The system clock kept in step with a reference (a PHC, a PTP follower, NTP, a PPS) through an anyway-ptp-servo servo, with no I/O at its core; the leap-second table; Linux's clock_adjtime."
+2026-12-22T21:03:15.326298Z,anyway-conformance,0.1.0-beta.9,0,0,https://github.com/Anyway-Audio/anyway-base,"Anyway's conformance switch: the registry of departures from the standards (clause numbers only), the setting's parser and printer, the resolver, the PTP parameter constraints, and clockIdentity from…"
+2026-12-22T21:03:15.922807Z,anyway-link-core,0.1.0-beta.9,0,0,https://github.com/Anyway-Audio/anyway-base,"Audio links between sites: repair of lost packets, the held delay, the handshake and its messages. No I/O."
+2026-12-22T21:03:40.400359Z,renew-volume,0.3.0,0,0,https://github.com/renew-engine/renew,"A chunked voxel volume: opaque cell identifiers, a grid-traversal pick, a swept box, and per-chunk hashes maintained on write"
+2026-12-22T21:06:34.280772Z,fuhenspec-derive,0.1.1,0,0,https://github.com/fuhenlabs/fuhenspec,"Proc-macro that derives the additive-evolution versioning contract on wire types: `VERSION`, `RANGE` and `API`, plus a `From<Previous>` that maps fields by name. The generated code stays `no_std`-cle…"
+2026-12-22T21:06:43.99994Z,fuhenspec,0.2.1,0,0,https://github.com/fuhenlabs/fuhenspec,"Serde-only IPC and network contracts: `Command`/`CommandOutput` and the companion-API version contract, the additive-evolution `Versioned<T>` envelope, and network configuration, routing, transport,…"
+2026-12-22T21:06:50.131488Z,fuhenspec-compat,0.1.1,0,0,https://github.com/fuhenlabs/fuhenspec,"Wire-compatibility enforcement for serialized contracts: CI fails whenever a golden-pinned struct changes field order or type, or gains or loses a field. The library is a `no_std` facade that re-expo…"
+2026-12-22T21:07:26.777238Z,chronicle-mbo-ingest,0.1.1,0,0,https://github.com/david-engelmann/chronicle-impact,"Synchronous DBN/MBO ingestion, strict trailing causal normalizers, and chronicle.twin_path.v1 Arrow/Parquet schemas"
+2026-12-22T21:08:32.918833Z,reforge-dh-config-expansion,0.1.0,0,0,,Preview debhelper compat 13 config word splitting and variable expansion from explicit byte values.
+2026-12-22T21:09:40.134313Z,kerykeion-core,7.0.0-beta.1,0,0,https://github.com/g-battaglia/kerykeion,"Astrology library for Rust to calculate natal charts, synastry, planetary transits and aspects, with SVG rendering"
+2026-12-22T21:10:28.566776Z,lawgiver-core,0.6.0,0,0,https://github.com/supermem613/lawgiver,"Core fact schema, symbol interning, extractor traits, CSR graph helpers, and flat BLAKE3 binary cache for lawgiver."
+2026-12-22T21:10:34.33398Z,lawgiver-datalog,0.6.0,0,0,https://github.com/supermem613/lawgiver,"Pure Datalog parser, alpha-renamed AST canonicalizer, and stratified semi-naive evaluator for lawgiver."
+2026-12-22T21:10:41.199184Z,lawgiver-extract,0.6.0,0,0,https://github.com/supermem613/lawgiver,"Extensible language and artifact extractors (Rust, TypeScript/JS, Text/Markdown, JSON, Copilot CLI hooks, and external command adapters) for lawgiver."
+2026-12-22T21:10:45.64623Z,lawgiver-laws,0.6.0,0,0,https://github.com/supermem613/lawgiver,"TOML configuration, multi-layer law loading, locked user laws, and three-level deduplication for lawgiver."
+2026-12-22T21:10:53.991881Z,lawgiver,0.6.0,0,0,https://github.com/supermem613/lawgiver,Run repository Datalog laws in Rust integration tests.
+2026-12-22T21:10:59.929385Z,trixdb-redb,0.2.0,0,0,https://github.com/Levyks/trixdb,"Unofficial fork of redb 5.0.1 for TrixDB, with smaller files and range estimates"
+2026-12-22T21:11:13.482083Z,trixdb-syntax,0.2.0,0,0,https://github.com/Levyks/trixdb,"Lexer, syntax tree and parser of the Oracle and MySQL SQL that TrixDB reads"
+2026-12-22T21:13:42.537699Z,renew-geom,0.3.0,0,0,https://github.com/renew-engine/renew,"Geometry construction: primitives, curves and paths, sweeps, mesh operations and spatial queries"
+2026-12-22T21:15:42.999186Z,heptgon,0.0.0,0,0,https://github.com/GONSTERS/gonsters-heptgon,"Placeholder for Heptgon, an industrial edge connectivity project. No functionality yet."
+2026-12-22T21:15:46.014746Z,heptgond,0.0.0,0,0,https://github.com/GONSTERS/gonsters-heptgon,"Placeholder for Heptgon, an industrial edge connectivity project. No functionality yet."
+2026-12-22T21:15:48.682824Z,heptgonctl,0.0.0,0,0,https://github.com/GONSTERS/gonsters-heptgon,"Placeholder for Heptgon, an industrial edge connectivity project. No functionality yet."
+2026-12-22T21:15:50.249698Z,heptgon-core,0.0.0,0,0,https://github.com/GONSTERS/gonsters-heptgon,"Placeholder for Heptgon, an industrial edge connectivity project. No functionality yet."
+2026-12-22T21:16:25.962071Z,scitt,0.1.0-alpha.1,0,0,https://github.com/NormB/scitt-server,"Experimental. SCITT without a network or a runtime: signed statements, receipts, checkpoints with witnesses, the RFC 9162 Merkle tree, and a client that leaves HTTP to its caller."
+2026-12-22T21:17:38.836402Z,chronicle-twin-sim,0.1.1,0,0,https://github.com/david-engelmann/chronicle-impact,Zero-allocation 3-arm CRN twin order-book stepper with wire-latency ring and bilateral QR-Hawkes-SSM reference engine
+2026-12-22T21:19:14.806883Z,reforge-dh-installman,0.1.0,0,0,,"Predict Debian dh_installman destinations from manual page headers, filenames and language hints."
