@@ -1,0 +1,68 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T16:25:43.253626Z,creso-extension-api,1.0.0,0,0,https://github.com/cresohq/cresoedit,"SDK for native CresoEdit extensions: commands, views, custom editors, language tools, and the session protocol"
+2026-12-22T16:28:08.496431Z,sieveplate-jail,0.1.1,0,0,https://github.com/ssmurfgg04-gif/sieveplate,Process-isolated cells: seccomp (default-deny syscall allowlist) + Landlock filesystem confinement + a mediated stdio envelope protocol
+2026-12-22T16:30:10.362588Z,ymlio-core,1.0.0,0,0,https://github.com/mekkyz/ymlio,"Splits, combines and edits YAML without changing anything else in the text"
+2026-12-22T16:30:13.188736Z,ymlio,1.0.0,0,0,https://github.com/mekkyz/ymlio,Takes big YAML files apart and puts them together again without changing anything you did not touch
+2026-12-22T16:30:39.656001Z,nom-query,0.1.0,0,0,https://github.com/quasi-coherent/nom-query,A nom parser for SQL
+2026-12-22T16:33:15.248219Z,unuit-flow,1.0.0,0,0,https://github.com/usagi/un-uit,"U.N. User Interface Toolkit — reusable node-graph canvas, layout, and interaction controller"
+2026-12-22T16:38:16.055809Z,sieveplate-senses,0.1.1,0,0,https://github.com/ssmurfgg04-gif/sieveplate,"L1: sensory layer — zero-poll event sources (timer, TCP, inotify file, eBPF bridge) that wake sleeping cells"
+2026-12-22T16:40:49.678473Z,anvilpress-plugin-api,0.1.0,0,0,https://github.com/Korveld/anvilpress,"The data AnvilPress exchanges with its plugins: hooks, their values and contexts, and the host functions' requests and answers"
+2026-12-22T16:40:52.394349Z,anvilpress-plugin,0.1.0,0,0,https://github.com/Korveld/anvilpress,"Write AnvilPress plugins in Rust: hook handlers, settings, content, storage and HTTP"
+2026-12-22T16:42:47.557454Z,ytmusic,0.1.0,0,0,https://github.com/LargeModGames/ytmusic,"An async client for YouTube Music: search, browse, library, playlists, radio, lyrics and audio streams"
+2026-12-22T16:43:03.87676Z,blindapi,0.0.0,0,0,,BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:43:12.496728Z,blindapi-crypto,0.0.0,0,0,,Part of the BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:43:14.508404Z,blindapi-text,0.0.0,0,0,,Part of the BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:43:16.525763Z,blindapi-expand,0.0.0,0,0,,Part of the BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:43:18.100044Z,blindapi-page,0.0.0,0,0,,Part of the BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:48:06.207444Z,shortcutkit-core,0.1.0,0,0,https://github.com/nielsmadan/gpui-shortcutkit,"Shortcut model, parser, chord matcher, conflict analysis and persistence behind gpui-shortcutkit"
+2026-12-22T16:48:08.074573Z,gpui-shortcutkit,0.1.0,0,0,https://github.com/nielsmadan/gpui-shortcutkit,"User-rebindable keyboard, mouse and scroll shortcuts for GPUI applications"
+2026-12-22T16:48:52.505935Z,sieveplate-engine,0.1.1,0,0,https://github.com/ssmurfgg04-gif/sieveplate,L4: cell instantiation engine — create/destroy/snapshot/restore/scale-to-zero with latency targets
+2026-12-22T16:49:30.025967Z,blindapi-wasm,0.0.0,0,0,,Part of the BlindAPI client library. This release reserves the name. See https://blindapi.ai.
+2026-12-22T16:54:54.637744Z,authkestra-cli,0.16.2,0,0,https://github.com/Authkestra/authkestra,CLI project scaffolder and feature configurator for Authkestra
+2026-12-22T16:57:05.087882Z,sieveplate-sysdef,0.1.1,0,0,https://github.com/ssmurfgg04-gif/sieveplate,L7: declarative system definition — spec → plan → closure hash → diff/rollback (the DNA)
+2026-12-22T16:57:33.899458Z,kgames,0.1.1,0,0,https://github.com/dualys/kgames,reserved name
+2026-12-22T16:58:45.545531Z,tensor_math,0.1.0,0,0,https://github.com/PP6464/tensor_math,"N-dimensional tensors and dense matrices: linear algebra, matrix decompositions (LU, QR, SVD, eigen), FFT and convolution, with optional multi-threading via rayon"
+2026-12-22T16:59:32.399623Z,zork-diagnostics,0.3.4,0,0,https://github.com/DHOTNetworks/zork,"Source spans, error codes, and diagnostic reporting for the Zork smart contract compiler"
+2026-12-22T16:59:45.465214Z,zork-ir,0.3.4,0,0,https://github.com/DHOTNetworks/zork,ZIR and control-flow MIR intermediate representations for the Zork smart contract compiler
+2026-12-22T16:59:59.54532Z,zork-fmt,0.3.4,0,0,https://github.com/DHOTNetworks/zork,Source code formatter for the Zork smart contract language
+2026-12-22T17:00:15.475376Z,zork-syntax,0.3.4,0,0,https://github.com/DHOTNetworks/zork,"Indentation-aware lexer, AST, and clause parser for the Zork smart contract language"
+2026-12-22T17:00:32.123076Z,zork-checker,0.3.4,0,0,https://github.com/DHOTNetworks/zork,"Type checker, Web3 safety rules (E0201-E0209), and MIR lowering for the Zork compiler"
+2026-12-22T17:01:51.32082Z,peermatrix,0.1.0,0,0,https://github.com/yashksaini-coder/interop-harness,"A terminal UI for libp2p unified-testing: pick implementations, get their images, run the interop matrix and read the results"
+2026-12-22T17:04:10.259284Z,twinpencils-core,0.1.0,0,0,https://github.com/SameMathCo/twinpencils-core,Deterministic Rust financial calculation engine for TwinPencils by SameMath (native + WebAssembly)
+2026-12-22T17:04:22.045787Z,twinpencils-wasm,0.1.0,0,0,https://github.com/SameMathCo/twinpencils-core,WebAssembly bindings for the TwinPencils Core Rust financial calculation engine
+2026-12-22T17:04:28.037478Z,twinpencils-cli,0.1.0,0,0,https://github.com/SameMathCo/twinpencils-core,Native high-throughput CLI & batch verifier powered by twinpencils-core
+2026-12-22T17:04:49.881577Z,extend-odf,0.4.0,0,0,https://github.com/extend-hq/office-kit,"Shared OpenDocument package, style, text and drawing readers for the Office Kit parsers"
+2026-12-22T17:04:52.377394Z,extend-office-art,0.3.0,0,0,https://github.com/extend-hq/office-kit,"Shared Office picture, shape, connector and saved SmartArt rendering for Rust and WebAssembly"
+2026-12-22T17:04:53.806536Z,extend-office-charts,0.4.0,0,0,https://github.com/extend-hq/office-kit,Render Office Open XML charts to SVG from native Rust or WebAssembly
+2026-12-22T17:04:55.241408Z,extend-pages,0.6.7,0,0,https://github.com/extend-hq/office-kit,"Native DOCX, DOC and ODT parsing with a shared document model and DOCX serialization"
+2026-12-22T17:04:55.81571Z,extend-slides,0.6.4,0,0,https://github.com/extend-hq/office-kit,Parse PowerPoint PPTX and legacy PPT presentations into a structured model
+2026-12-22T17:05:42.829599Z,renew-csv,0.3.0,0,0,https://github.com/renew-engine/renew,Reading and writing delimiter-separated tables
+2026-12-22T17:05:46.158209Z,renew-jpeg,0.3.0,0,0,https://github.com/renew-engine/renew,A JPEG decoder that answers for every byte string
+2026-12-22T17:05:49.124893Z,renew-mp3,0.3.0,0,0,https://github.com/renew-engine/renew,"MP3 decoding for MPEG-1, MPEG-2 and MPEG-2.5 Layer III streams, with seeking and gapless playback"
+2026-12-22T17:05:51.119886Z,renew-vorbis,0.3.0,0,0,https://github.com/renew-engine/renew,Ogg container and Vorbis audio decoding
+2026-12-22T17:05:58.117987Z,renew-anim,0.3.0,0,0,https://github.com/renew-engine/renew,"Deterministic skeletal animation: skeletons, clips, blending, state machines and inverse kinematics"
+2026-12-22T17:06:41.651933Z,nanoua-nodeset,0.1.0,0,0,https://github.com/xR3b0rn/nanoua,Compiles OPC UA NodeSet2 XML into a static nanoua address space
+2026-12-22T17:06:44.52818Z,nanoua,0.1.0,0,0,https://github.com/xR3b0rn/nanoua,"An OPC UA server for microcontrollers: no_std, no heap, runtime independent"
+2026-12-22T17:06:47.271628Z,nanoua-ota,0.1.0,0,0,https://github.com/xR3b0rn/nanoua,"Firmware update with the A/B strategy over an OPC UA FileType object, for nanoua"
+2026-12-22T17:07:00.472189Z,zan-reservoir,0.0.6,0,0,https://github.com/tamnd/zan,"Look up Lean packages in the Reservoir index, as Lake does, with a cache in zan's store."
+2026-12-22T17:07:25.327414Z,zan-git,0.0.6,0,0,https://github.com/tamnd/zan,"Git sources for zan: one partial clone per remote in the store, and package checkouts that use it."
+2026-12-22T17:07:27.401577Z,zan-probe,0.0.6,0,0,https://github.com/tamnd/zan,"Read a lakefile.lean with the Lake of its toolchain, through a small Lean program, and cache the result."
+2026-12-22T17:07:29.539345Z,zan-resolver,0.0.6,0,0,https://github.com/tamnd/zan,Choose the dependencies of a Lean workspace as `lake update` does.
+2026-12-22T17:07:41.173438Z,sieveplate-ctl,0.1.1,0,0,https://github.com/ssmurfgg04-gif/sieveplate,"The `sieve` CLI: apply/run/rollback declarative systems, run the vertical-slice demo, benchmark the cell grid"
+2026-12-22T17:08:32.720351Z,mandelbrot_julia,0.2.0,0,0,https://github.com/AlfredWeirich/mandelbrot_julia,Interactive variable-precision (rug) Mandelbrot and Julia fractal explorer with 3D textured surfaces and headless high-res rendering
+2026-12-22T17:10:24.511684Z,pravel-common,0.1.0,0,0,https://github.com/praveldev/pravel,"Traits, context, replies and exceptions shared by every pravel crate"
+2026-12-22T17:10:30.895557Z,zork-verify,0.3.4,0,0,https://github.com/DHOTNetworks/zork,SMT-LIB2 encoder and Z3 formal verifier for Zork smart contract invariants
+2026-12-22T17:10:31.380253Z,pravel-macros,0.1.0,0,0,https://github.com/praveldev/pravel,Attribute macros of pravel: a syntax shell over its builders
+2026-12-22T17:10:34.488646Z,tapestry-protocol,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,Tapestry agent protocol: Submission Queue / Event Queue types
+2026-12-22T17:10:36.64109Z,tapestry-core,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,"Tapestry agent core: session lifecycle, agent loop, model interaction"
+2026-12-22T17:10:39.045376Z,tapestry-adapter-agui,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,AG-UI 1.0 event adapter for Tapestry
+2026-12-22T17:10:41.284812Z,tapestry-adapter-a2a,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,A2A 1.0 event adapter for Tapestry
+2026-12-22T17:10:43.07553Z,tapestry-adapter-cli,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,Command-line output adapter for Tapestry event streams
+2026-12-22T17:10:45.140673Z,pravel-core,0.1.0,0,0,https://github.com/praveldev/pravel,"Modules, execution pipeline, lifecycle and application factory of pravel"
+2026-12-22T17:10:45.25075Z,tapestry-agent-codex,0.1.0,0,0,https://github.com/TapestryWorks/tapestry,Optional Codex App Server external agent loop
+2026-12-22T17:10:57.095578Z,pravel-platform-axum,0.1.0,0,0,https://github.com/praveldev/pravel,Axum platform for pravel
+2026-12-22T17:11:06.588189Z,pravel-microservices,0.1.0,0,0,https://github.com/praveldev/pravel,"Message and event patterns, transports and a TCP transport for pravel"
+2026-12-22T17:13:43.531091Z,renew-json,0.3.0,0,0,https://github.com/renew-engine/renew,"JSON with no dependencies: a reader (bytes in, a borrowed document out, a named refusal for every way the bytes can be wrong), plus a writer, an owned tree, JSON Pointer and typed configuration reads"
+2026-12-22T17:15:25.44918Z,extend-office-art-wasm,0.3.0,0,0,https://github.com/extend-hq/office-kit,"WebAssembly bindings for the Office picture, shape and ink renderer"
+2026-12-22T17:19:25.630755Z,colab-cli-rs,0.6.3,0,0,https://github.com/dedsecorg/colab-cli-rs,Native Windows Google Colab CLI in Rust
+2026-12-22T17:20:32.135077Z,zork-backend-evm,0.3.4,0,0,https://github.com/DHOTNetworks/zork,"Direct EVM bytecode assembler (Shanghai/Cancun/Osaka), Yul emitter, and Keccak-256 ABI generator for Zork"
