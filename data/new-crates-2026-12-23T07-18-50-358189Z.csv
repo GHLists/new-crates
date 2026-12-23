@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T06:21:39.098873Z,dredge-ng,0.9.0,0,0,https://github.com/NozdormuCDN/dredge,"Pure-Rust multi-pattern regex, multi-literal, SOM, and fuzzy matching engine with multi-ISA runtime SIMD dispatch"
+2026-12-23T06:21:42.866154Z,dekopon-concurrency,0.128.0,0,0,https://github.com/dekopon-agents/dekopon,Blocking work and concurrency tracing for Dekopon
+2026-12-23T06:22:06.010893Z,godray-query,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T06:22:09.907393Z,dredge-chimera,0.9.0,0,0,https://github.com/NozdormuCDN/dredge,"Pure-Rust capture-group, backreference, and lookaround engine accelerated by dredge-ng prefiltering"
+2026-12-23T06:22:50.189576Z,amd-ai-bench,0.3.0,0,0,https://github.com/Keith-CY/amd-ai-bench,Local AI benchmark for AMD Radeon and Ryzen AI systems on Linux
+2026-12-23T06:24:05.012348Z,clyote-extract,0.3.0,0,0,https://github.com/clyote/clyote,The extract and load commands of Clyote.
+2026-12-23T06:24:36.452422Z,reforge-lintian-source-leftovers,0.1.0,0,0,,Detect generated debian/files and substvars entries in Debian source inventories using Lintian rules.
+2026-12-23T06:27:35.760497Z,graphlink-vault,0.3.0,0,0,https://github.com/chedim/graphlink,graphlink-vault: secrets for GraphLink peers: a write-only Secret entity over the safest store the machine has (docs/vault.md)
+2026-12-23T06:27:39.841188Z,graphlink-cron,0.3.0,0,0,https://github.com/chedim/graphlink,graphlink-cron: timers as a graph over shared memory; the seat edits the graph and the peer arms and fires them
+2026-12-23T06:27:40.162457Z,graphlink-fs,0.3.0,0,0,https://github.com/chedim/graphlink,graphlink-fs: the files of a directory as a graph over shared memory; the seat edits the graph and the peer makes the disk match
+2026-12-23T06:27:40.490722Z,graphlink-http,0.3.0,0,0,https://github.com/chedim/graphlink,graphlink-http: outbound HTTP requests as a graph over shared memory; creating a Fetch entity makes the request and the response is read from its props
+2026-12-23T06:27:42.267265Z,graphlink-sql,0.3.0,0,0,https://github.com/chedim/graphlink,graphlink-sql: the queries of one SQLite file as a graph over shared memory; the seat creates a query entity and the peer runs it and shows the result on the entity
+2026-12-23T06:29:27.977822Z,xxun-gridcraft-chart,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft charts: data resolution, layout into toolkit-free primitives, sparklines and a small rasteriser (xxun's build of `gridcraft-chart` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T06:30:20.659392Z,git-zk,0.1.0,0,0,https://codeberg.org/nikolasovilj28/git-zk,"Privacy-preserving, Sybil-resistant human attribution for Git commits using government eIDs and zero-knowledge proofs"
+2026-12-23T06:32:00.960693Z,godray-minimize,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T06:34:03.904504Z,clyote-mcp,0.3.0,0,0,https://github.com/clyote/clyote,Model Context Protocol server over stdio: the read and validation commands of clyote as tools for an AI agent.
+2026-12-23T06:35:00.458067Z,reforge-lintian-debug-packages,0.1.0,0,0,,Check explicit Debian debug package names in control stanzas against Lintian rules and legacy exceptions.
+2026-12-23T06:35:22.734572Z,material_ui,1.0.0,0,0,https://github.com/maui-rs/material_ui,Material 3 Expressive components for MAUI
+2026-12-23T06:36:59.610058Z,review-ready-gate,1.4.2,0,0,https://github.com/ryanduguid/accounting-review-pipeline,Offline workpaper completeness and tie-out controls
+2026-12-23T06:37:06.743796Z,elizabeth-anne-alexander,1.0.0,0,0,https://github.com/ryanduguid/accounting-review-pipeline,"A fixed-policy, synthetic-data review boundary for AI-assisted Xero trial-balance analysis"
+2026-12-23T06:38:36.681774Z,rscapy-core,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Core types and resource limits for RScapy
+2026-12-23T06:38:38.137659Z,rscapy-fields,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Typed packet fields and field schemas
+2026-12-23T06:38:39.387874Z,rscapy-io,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Packet input and output backends
+2026-12-23T06:38:40.465013Z,rscapy-session,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Bounded network session infrastructure
+2026-12-23T06:38:44.826419Z,rscapy-pcap,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Bounded packet capture collections and PCAP support
+2026-12-23T06:39:52.19495Z,xxun-craft-math-010702e,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Equations as one tree (the Office Math object model) with its syntaxes: OMML, MathML, LaTeX math and the UnicodeMath linear format, read and written. (xxun's build of `craft-math` 0.1.0, storytold/cr…"
+2026-12-23T06:42:02.223524Z,godray-update,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T06:43:10.723895Z,corvax-iroh,0.1.0,0,0,https://github.com/sloev/CORVAX,"QUIC connections and topic messages between CORVAX peers, through iroh: connect by CORVAX address, with NAT traversal and relays."
+2026-12-23T06:44:02.007468Z,clyote-ops,0.3.0,0,0,https://github.com/clyote/clyote,The operator commands of Clyote.
+2026-12-23T06:44:21.776196Z,rscapy-registry,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Protocol registration and binding infrastructure
+2026-12-23T06:45:23.671081Z,reforge-lintian-ocaml-placement,0.1.0,0,0,,Summarize misplaced OCaml development files in Debian package inventories using Lintian rules.
+2026-12-23T06:49:29.105967Z,nakara-core,0.1.0,0,0,https://github.com/adityadarma/nakara,"Core of the Nakara framework: application lifecycle, modules, container, configuration, and console commands."
+2026-12-23T06:49:29.514459Z,nakara-validation-macros,0.1.0,0,0,https://github.com/adityadarma/nakara,Derive macros for Nakara multipart validation.
+2026-12-23T06:49:30.326591Z,nakara-cache,0.1.0,0,0,https://github.com/adityadarma/nakara,"Cache stores (memory, file, database, Redis, or any Cache) for the Nakara framework."
+2026-12-23T06:49:30.625835Z,nakara-crypt,0.1.0,0,0,https://github.com/adityadarma/nakara,Authenticated field and string encryption with AES-256-GCM for the Nakara framework.
+2026-12-23T06:50:16.102546Z,xxun-craft-zip-010702e,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"ZIP archives from untrusted files: a preflight of the end records and central directory before anything is indexed, entry reads that don't trust declared sizes, duplicate-name detection, and a determ…"
+2026-12-23T06:52:06.337081Z,godray-cli,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T06:52:44.937521Z,ageris-openfeature,0.1.0,0,0,https://github.com/lichtsinn/ageris-rs,"OpenFeature provider for Ageris: feature flags and configs evaluated locally, with the same answers as the Ageris provider for Java"
+2026-12-23T06:53:10.969827Z,skygit,0.1.0,0,0,,"A Git CLI for interactive commits, local branch cleanup, and repository setup"
+2026-12-23T06:53:59.543925Z,clyote-transform,0.3.0,0,0,https://github.com/clyote/clyote,Turns named Arrow batches and one SQL query per output table into Arrow batches. The library reads no file and opens no connection.
+2026-12-23T06:54:45.193949Z,rscapy-engine,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Packet protocol engine infrastructure
+2026-12-23T06:55:47.242938Z,reforge-lintian-arch-all,0.1.0,0,0,,Flag ELF objects and ar archives in Debian Architecture all packages using Lintian file description rules.
+2026-12-23T06:57:04.931509Z,nakara-hash,0.1.0,0,0,https://github.com/adityadarma/nakara,"Password hashing (Argon2, bcrypt, scrypt) for the Nakara framework."
+2026-12-23T07:00:42.729648Z,xxun-craft-odf-010702e,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"OpenDocument packages: the ZIP container with its mimetype and manifest, password protection (AES-256-CBC, PBKDF2) and flat single-file documents, read and written. (xxun's build of `craft-odf` 0.1.0…"
+2026-12-23T07:02:00.112349Z,godray-android,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T07:04:02.133072Z,clyote-transform-cli,0.3.0,0,0,https://github.com/clyote/clyote,"The clyote-transform binary: `clyote-transform run` applies a pipeline's transform stage to Parquet under a GCS prefix or to what Clyote committed to GCS or a local directory, and `clyote-transform d…"
+2026-12-23T07:04:11.385456Z,shuntvm,0.1.1,0,0,https://github.com/yashksaini-coder/shuntvm,A zero-panic Shunting-Yard expression compiler and RPN stack virtual machine.
+2026-12-23T07:04:12.411017Z,rscapy-packet,1.0.0,0,0,https://github.com/DraumVisker/RScapy,"Packet construction, manipulation and serialization"
+2026-12-23T07:05:34.558994Z,activeadmin,0.1.0,0,0,https://github.com/TOMOSIA-VIETNAM/activeadmin,"An administration framework for Loco: describe your tables in Rust and get a full admin panel, without writing any frontend. Works with plain axum too"
+2026-12-23T07:05:43.131614Z,vidalia,0.1.1,0,0,https://github.com/lovelock/vidalia,Onion-middleware-first HTTP client with a blocking default facade and an async core
+2026-12-23T07:05:48.266109Z,activeadmin-cli,0.1.0,0,0,https://github.com/TOMOSIA-VIETNAM/activeadmin,Generators and a record client for the Station admin panel
+2026-12-23T07:06:09.529108Z,reforge-lintian-control-architecture,0.1.0,0,0,,Detect multiline Architecture fields and Built-Using declarations on Architecture all in Debian binary control stanzas.
+2026-12-23T07:07:06.403158Z,nakara-http,0.1.0,0,0,https://github.com/adityadarma/nakara,"HTTP contract, kernel, routing, and modules for the Nakara framework; Axum is the default server adapter and Actix Web is optional."
+2026-12-23T07:08:13.306602Z,fauzan-yusuf-say-hello,0.1.0,0,0,,Say Hello Library
+2026-12-23T07:08:26.864969Z,candypack-derive,1.0.0,0,0,https://github.com/JeffioZ/CandyPack,Zero-dependency derive macros for CandyPack
+2026-12-23T07:09:09.436104Z,candypack,1.0.0,0,0,https://github.com/JeffioZ/CandyPack,"Ultra-compact, zero-monomorphization-bloat TOML + JSON reflection serialization library"
+2026-12-23T07:09:11.332045Z,fora,0.1.0,0,0,https://github.com/LupumLabs/lupum,"Deterministic causal messaging: mailboxes, threads, labels, and retrieval"
+2026-12-23T07:11:07.91109Z,xxun-craft-ods,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"OpenDocument spreadsheets (.ods): the tables of content.xml with typed cell values, displayed text, formulas, repeats and merged cells, on craft-odf. (xxun's build of `craft-ods` 0.1.0, storytold/cra…"
+2026-12-23T07:11:31.185881Z,whychanged,0.1.1,0,0,https://github.com/TigerWorksOSS/whychanged,A local-first CLI that explains what changed since your last successful development command.
+2026-12-23T07:14:03.595319Z,clyote,0.3.0,0,0,https://github.com/clyote/clyote,"The clyote executable: every command of Clyote in one binary, chosen by its first word or by the name it is run under."
+2026-12-23T07:14:16.702067Z,rscapy-script,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Rhai scripting interface for RScapy
+2026-12-23T07:15:01.49336Z,katasa,0.0.0,0,0,https://github.com/dualys/katasa,a futur ai
+2026-12-23T07:16:14.115965Z,slashbuilder-apps-catalog,0.1.0,0,0,,"A strict parser and a checked file reader for the catalog of Wasm apps a BenixOS host serves: unknown fields refused, plain file names only, a SHA-256 pin per app, and an owner and mode check on ever…"
+2026-12-23T07:16:33.54947Z,reforge-lintian-multiarch-fields,0.1.0,0,0,,"Check Debian binary Multi-Arch fields for unknown values, Architecture all conflicts and font package hints."
+2026-12-23T07:16:46.560914Z,slashbuilder-appserver-proto,0.1.0,0,0,,"The wire and client side of the BenixOS headless app server: the control messages, a transport trait with in-memory and Unix-socket implementations (two queues per connection, control ahead of view),…"
+2026-12-23T07:17:05.444371Z,nakara-mail,0.1.0,0,0,https://github.com/adityadarma/nakara,"Named mail transports for Nakara with SMTP, sendmail, log, array and fail drivers."
