@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T01:18:57.053885Z,prowlarr-core,0.1.0,0,0,https://github.com/seferino-fernandez/prowlarr-rs,Async Rust client library for the Prowlarr indexer manager API
+2026-12-23T01:20:27.615242Z,lasio-rs,0.1.0,0,0,https://github.com/FijianFloorKarate/lasio-rs,Rust port of lasio: read and write Log ASCII Standard (LAS 1.2/2.0/3.0) well-log files
+2026-12-23T01:20:30.769175Z,meneau-theme,0.3.0,0,0,https://github.com/moltapy/Meneau,"Semantic palettes, component overrides and contrast checks for Meneau"
+2026-12-23T01:21:04.218583Z,longhand,0.1.1,0,0,https://github.com/tirthpatell/longhand,"Fast speech recognition on the CPU with Cohere Transcribe 2.0, in Rust"
+2026-12-23T01:23:58.595934Z,meneau-ui,0.3.0,0,0,https://github.com/moltapy/Meneau,"Reactive views, scoped tasks, controlled editors and widgets for Meneau"
+2026-12-23T01:24:33.465341Z,redhaven-conveyance,0.3.0,0,0,https://github.com/redhaven-oss/conveyance,"Declared, checkpointed syncs into the models of Laravel for Rust."
+2026-12-23T01:25:00.79901Z,bl-wgpu-sprite,0.1.0,0,0,https://github.com/blindley/bl-wgpu-sprite,Instanced 2D sprite rendering for wgpu
+2026-12-23T01:25:07.426543Z,amari-z3-sys,0.11.0,0,0,https://github.com/prove-rs/z3.rs.git,Low-level bindings for the Z3 SMT solver from Microsoft Research
+2026-12-23T01:27:25.014966Z,xxun-craft-sheet-010702e,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Spreadsheet vocabulary shared by the spreadsheet format crates: cell positions and A1 text, cell values and error values, sheet-name quoting, Excel's built-in number formats and indexed colour palett…"
+2026-12-23T01:27:27.319663Z,xxun-craft-cfb-3b8e426,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Clean-room Compound File Binary ([MS-CFB], OLE structured storage) reader and writer: the container of legacy Office files, Outlook messages and AAF. (xxun's build of `craft-cfb` 0.1.0, storytold/cra…"
+2026-12-23T01:27:29.75078Z,xxun-craft-xls,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Clean-room Excel 97-2003 workbook (.xls, BIFF8) reader: sheets, cell values, formulas as text, cell formats, layout and defined names. (xxun's build of `craft-xls` 0.1.0, storytold/craft-libs at 3b8e…"
+2026-12-23T01:27:32.281924Z,xxun-krilla,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"A high-level crate for creating PDF files. (xxun's build of `krilla` 0.8.2, storytold/craft-libs at 63196e6, source unchanged)"
+2026-12-23T01:27:34.790483Z,xxun-craft-xml-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Bounded XML for hostile input: an owned element tree, streaming of repeated elements, a pull reader, escaping and a writer. No DTDs, no entity expansion. (xxun's build of `craft-xml` 0.1.0, storytold…"
+2026-12-23T01:29:24.659141Z,prowlarr-catalog,0.1.0,0,0,https://github.com/seferino-fernandez/prowlarr-rs,Internal operation catalog crate shared by prowlarr-cli and prowlarr-mcp
+2026-12-23T01:31:55.3311Z,meneau-render,0.3.0,0,0,https://github.com/moltapy/Meneau,CPU and wgpu rendering with incremental damage tracking for Meneau scenes
+2026-12-23T01:33:54.909538Z,clyote-core,0.3.0,0,0,https://github.com/clyote/clyote,"Core of Clyote: offline configuration validation, the native interpreter and the commit protocol."
+2026-12-23T01:34:00.922364Z,clyote-http,0.3.0,0,0,https://github.com/clyote/clyote,The HTTPS transport of Clyote.
+2026-12-23T01:34:04.018826Z,clyote-object-store,0.3.0,0,0,https://github.com/clyote/clyote,"The object storage client port and the object store over it, shared by every object destination. Holds no provider SDK."
+2026-12-23T01:34:07.772356Z,clyote-azure-blob-client,0.3.0,0,0,https://github.com/clyote/clyote,"The Azure Blob Storage client: the object store's client port over the Blob service REST API, with Shared Key signing, shared access signatures and Microsoft Entra ID tokens, through the product's HT…"
+2026-12-23T01:34:10.870881Z,clyote-azure-blob,0.3.0,0,0,https://github.com/clyote/clyote,"The Azure Blob Storage destination: its contract and document settings, and the client they build over the commit protocol's object store."
+2026-12-23T01:35:45.18763Z,terminal-host,0.3.3,0,0,https://github.com/osdlc/osdlc,"PTY session host for an application's integrated terminal: portable-pty sessions, coalesced binary frames, ack flow control, multi-attach with atomic screen snapshots, an OSC scan and shell profile d…"
+2026-12-23T01:36:03.51368Z,idle-guard,0.1.0,0,0,https://github.com/osdlc/osdlc,"Idle-exit guard for a long-running server: a registry of busy reasons (RAII tokens and polled sources), an idle timer on an injectable clock, a tower layer that holds a token for every request and st…"
+2026-12-23T01:36:04.024072Z,schedule-spec,0.1.0,0,0,https://github.com/osdlc/osdlc,"Schedule math: a cron in a time zone or a fixed interval, its next occurrence, and what to do about occurrences missed while nothing was running."
+2026-12-23T01:37:58.458733Z,xxun-craft-math-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Equations as one tree (the Office Math object model) with its syntaxes: OMML, MathML, LaTeX math and the UnicodeMath linear format, read and written. (xxun's build of `craft-math` 0.1.0, storytold/cr…"
+2026-12-23T01:39:14.10367Z,agent-install,0.1.0,0,0,https://github.com/osdlc/osdlc,"Install a pinned coding-agent CLI (claude, codex or cursor) on Linux or macOS, with the cursor download checked against its SHA-256: a library and an agent-install command for CI. The Rust twin of @o…"
+2026-12-23T01:39:14.715662Z,agent-observe,0.6.0,0,0,https://github.com/osdlc/osdlc,"Observability for tools that run coding agents: a JSONL log envelope with correlation ids passed to child processes, a stable machine id, a crash-safe JSONL writer, agent session records with their s…"
+2026-12-23T01:39:15.247595Z,detect-harness,0.9.0,0,0,https://github.com/osdlc/osdlc,"Find the coding-agent harnesses (Claude Code, Codex, Cursor, opencode, pi, Antigravity) on a machine and in a project, and read what each has configured: plugins, skills, hooks, MCP servers with secr…"
+2026-12-23T01:39:58.160321Z,prowlarr-cli,0.1.0,0,0,https://github.com/seferino-fernandez/prowlarr-rs,Terminal CLI for the Prowlarr indexer manager API
+2026-12-23T01:42:30.288143Z,amari-z3,0.20.2,0,0,https://github.com/prove-rs/z3.rs.git,High-level rust bindings for the Z3 SMT solver from Microsoft Research
+2026-12-23T01:42:59.453552Z,amari-rewrite-macros,0.25.0,0,0,https://github.com/Industrial-Algebra/Amari,"Checked procedural macros for amari-rewrite: derive(Rewritable), term!/rule!/relation! constructors"
+2026-12-23T01:43:59.381155Z,clyote-gcp-auth,0.3.0,0,0,https://github.com/clyote/clyote,"What every Google Cloud adapter shares: the ADC token provider and its port, the lazily built blocking runtime, and the loopback endpoint check."
+2026-12-23T01:44:05.096482Z,meneau-window,0.3.0,0,0,https://github.com/moltapy/Meneau,"Native window hosting, IME, clipboard and desktop integration for Meneau"
+2026-12-23T01:46:45.609393Z,upscayl-tui,0.1.0,0,0,https://github.com/crynoq/upscayl-tui,"Terminal UI for Upscayl, the AI image upscaler"
+2026-12-23T01:48:13.178085Z,hexga_curve,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-23T01:48:15.718908Z,hexga_path,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-23T01:48:18.216054Z,hexga_reflection,0.0.0,0,0,,Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.mewily@gmail.com
+2026-12-23T01:48:22.945084Z,xxun-craft-wordmodel,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"A word-processing document model: stories, paragraphs, runs, tables, sections, styles, numbering, fields, notes, comments, revisions, drawings and math. What the DOCX, RTF, ODT and other text format…"
+2026-12-23T01:50:48.250317Z,prowlarr-mcp,0.1.0,0,0,https://github.com/seferino-fernandez/prowlarr-rs,Model Context Protocol server for the Prowlarr indexer manager API
+2026-12-23T01:51:01.751114Z,meneau,0.3.0,0,0,https://github.com/moltapy/Meneau,"A Rust desktop UI framework with incremental rendering, controlled text editing and headless testing"
+2026-12-23T01:54:02.81444Z,clyote-gcs-client,0.3.0,0,0,https://github.com/clyote/clyote,"The Cloud Storage client port and its Google SDK implementation, shared by the GCS destination and the secret rotation guard."
+2026-12-23T01:55:28.09323Z,numeric-rs,0.1.0,0,0,https://github.com/nehemming/numeric.rs,"Fixed-point decimals and checked wide integers with no dependencies, wire compatible with the Go module github.com/nehemming/numeric"
+2026-12-23T01:58:47.758589Z,xxun-craft-flow,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"The flow model every text format maps to: paragraphs with a kind, list membership and formatted spans, tables of cells, pictures, notes and fields; converted to and from a craft-wordmodel Document. (…"
+2026-12-23T02:00:05.488794Z,bevy-planet-engine,0.1.1,0,0,https://github.com/dmoore-dwmmholdings/bevy-planet-engine,"Procedural planets, moons, stars and terrain with dynamic weather and oceans for Bevy"
+2026-12-23T02:00:10.308483Z,redhaven-tenant-spatie-webhook-client,0.1.3,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-webhook-client: each tenant has its own webhook calls, through redhaven-tenant-contract."
+2026-12-23T02:01:12.350639Z,profilarr-core,0.1.0,0,0,https://github.com/seferino-fernandez/profilarr-rs,Async Rust client library for the Profilarr configuration management API
+2026-12-23T02:01:19.079856Z,logscan-core,0.1.0,0,0,https://github.com/zeeshanalico/logscan,Log template mining (Drain) and token-budgeted summaries
+2026-12-23T02:01:20.81553Z,logscan-cli,0.1.0,0,0,https://github.com/zeeshanalico/logscan,Compress huge logs into a few patterns that humans and AI agents can read
+2026-12-23T02:01:21.566092Z,logscan-mcp,0.1.0,0,0,https://github.com/zeeshanalico/logscan,MCP server that lets AI agents summarize huge logs with logscan
+2026-12-23T02:02:51.186628Z,rustport,0.1.2,0,0,https://github.com/AnandaAp/rustport,"Scan React/Next/Vue/Nuxt/Svelte/Angular/Astro/Electron/Node/Python/Go/C/C++/C# apps, convert HTML/JSX/SFC UI, scaffold ports to 8 Rust frameworks. Agent-safe std-only CLI + MCP."
+2026-12-23T02:04:01.122286Z,clyote-gcs,0.3.0,0,0,https://github.com/clyote/clyote,The Cloud Storage destination and control store of Clyote.
+2026-12-23T02:07:49.283541Z,assetc-id,0.11.1,0,0,https://github.com/qbart/assetc,"The asset IDs of assetc: the FNV-1a-64 hash behind every asset ID and name hash, and the rules that turn an input path into the ID of its built output"
+2026-12-23T02:07:58.521415Z,assetc-schema,0.11.1,0,0,https://github.com/qbart/assetc,"The typed data of assetc: .aschema schemas, .adata data files and attached structs, read, checked, written back and compiled into .aschema.bin and .adata.bin"
+2026-12-23T02:09:11.548737Z,xxun-craft-metafile-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Windows Metafile (WMF), Enhanced Metafile (EMF) and EMF+ reader into a neutral vector model, and EMF and WMF writers. (xxun's build of `craft-metafile` 0.1.0, storytold/craft-libs at b436ae9, source…"
+2026-12-23T02:09:13.703287Z,rux-core,0.1.0,0,0,,Runtime shared by the Rux shell and every per-page WASM chunk
+2026-12-23T02:09:27.875683Z,rux-ssr,0.1.0,0,0,,Server-side runtime for Rux (Leptos SSR)
+2026-12-23T02:10:35.384414Z,rux-cli,0.1.0,0,0,,"Codegen, chunk builder and dev server for Rux"
+2026-12-23T02:11:38.386616Z,profilarr-catalog,0.1.0,0,0,https://github.com/seferino-fernandez/profilarr-rs,Internal operation catalog crate shared by profilarr-cli and profilarr-mcp
+2026-12-23T02:14:01.688292Z,clyote-bigquery,0.3.0,0,0,https://github.com/clyote/clyote,"The BigQuery destination: REST client, planner, publication and control records."
+2026-12-23T02:15:46.452457Z,rad-top,0.1.0,0,0,https://github.com/NFJones/rad-top,"Monitor Radiance inference servers in the terminal: GPU memory, model activity, request queues, and token throughput"
+2026-12-23T02:16:44.654006Z,reforge-dpkg-library-search,0.1.0,0,0,,Preview dpkg-shlibdeps library matches and unknown-format warnings within a Debian package tree.
+2026-12-23T02:17:29.465912Z,hue-hunter-sampler,0.2.0,0,0,https://github.com/RobbieTheWagner/hue-hunter,Cross-platform screen pixel sampling for hue-hunter's color picker
+2026-12-23T02:17:40.460084Z,rufdb,2.0.0,0,0,https://github.com/satvikmaker/rufdb,"A small JSON database in a file you can read. Atomic writes, transactions across processes, sync and async."
+2026-12-23T02:17:48.279024Z,tallow-rt-core,0.1.0,0,0,https://github.com/aamirmanisa/tallowsphere,Minimal pure-std/libc runtime staticlib for compiled Tallow programs
+2026-12-23T02:19:18.641496Z,tauri-plugin-hue-hunter,0.1.0,0,0,https://github.com/RobbieTheWagner/hue-hunter,A magnifying screen color picker for Tauri apps
+2026-12-23T02:19:35.266784Z,xxun-craft-zip-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"ZIP archives from untrusted files: a preflight of the end records and central directory before anything is indexed, entry reads that don't trust declared sizes, duplicate-name detection, and a determ…"
