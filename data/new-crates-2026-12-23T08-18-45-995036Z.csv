@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T07:21:32.042942Z,xxun-craft-drawingml-a20dfd1,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DrawingML (ECMA-376 part 1, chapter 20) pieces shared by PPTX, DOCX and XLSX: EMU units and shape transforms, colours and colour transforms, preset shape geometry, custom geometry and text warps (xxu…"
+2026-12-23T07:23:40.279656Z,oxc_coverage_transform,0.23.0,0,0,https://github.com/fallow-rs/oxc-coverage,"Istanbul-compatible coverage counters as an Oxc AST pass, for bundlers and test runners that own the parser and the printer"
+2026-12-23T07:24:27.241656Z,meikyo,0.1.0,0,0,https://github.com/dualys/meikyo,reserved name
+2026-12-23T07:26:58.060922Z,reforge-lintian-r-data,0.1.0,0,0,,Check Debian R dataset metadata and decompressed headers for the Lintian missing README.source hint.
+2026-12-23T07:27:08.759673Z,nakara-queue,0.1.0,0,0,https://github.com/adityadarma/nakara,"Job queues (memory, Redis, or any Queue backend) with retries for the Nakara framework."
+2026-12-23T07:31:55.336531Z,xxun-craft-sheet-a20dfd1,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Spreadsheet vocabulary shared by the spreadsheet format crates: cell positions and A1 text, cell values and error values, sheet-name quoting, Excel's built-in number formats and indexed colour palett…"
+2026-12-23T07:31:58.560577Z,xxun-craft-xlsx,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Excel workbooks (.xlsx, .xlsm, SpreadsheetML in an OPC package) and binary workbooks (.xlsb): the workbook part, shared strings, the styles tables and a worksheet's rows and cells as a stream, with e…"
+2026-12-23T07:35:32.642556Z,apollinaire-ratatui,0.1.0,0,0,https://github.com/yungSNAT/ApollinaireASCII,ApollinaireASCII lettering and art as a ratatui widget
+2026-12-23T07:37:05.575216Z,nakara-redis,0.1.0,0,0,https://github.com/adityadarma/nakara,"Named Redis connections for the Nakara framework, shared by sessions, cache, and the application."
+2026-12-23T07:37:19.647961Z,reforge-lintian-package-role,0.1.0,0,0,,Check Debian package names and archive sections against installed command paths using Lintian rules.
+2026-12-23T07:41:56.131432Z,oxmodel,0.1.0,0,0,https://github.com/phil65/oxmodel,"Generate Pydantic v2 models from OpenAPI documents, fast"
+2026-12-23T07:42:03.662192Z,oxmodel-cli,0.1.0,0,0,https://github.com/phil65/oxmodel,Command line for oxmodel: Pydantic v2 models from OpenAPI documents
+2026-12-23T07:42:22.050424Z,xxun-craft-xml-e982995,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Bounded XML for hostile input: an owned element tree, streaming of repeated elements, a pull reader, escaping and a writer. No DTDs, no entity expansion. (xxun's build of `craft-xml` 0.1.0, storytold…"
+2026-12-23T07:47:06.358625Z,nakara-schedule,0.1.0,0,0,https://github.com/adityadarma/nakara,"Modular cron scheduler, overlap leases, and one-server occurrence claims for Nakara."
+2026-12-23T07:47:41.924551Z,reforge-lintian-perl-paths,0.1.0,0,0,,"Check Debian Perl package inventories for installer artifacts, core directory conflicts and misplaced pure modules."
+2026-12-23T07:50:06.405356Z,servo-agent-plugin-hooks,0.11.0,0,0,https://github.com/brandonburrus/servo,User-configured command and HTTP hooks at session lifecycle points
+2026-12-23T07:52:46.464315Z,xxun-craft-offcrypto-e982995,0.7.0,0,0,https://github.com/yfyang86/rsxxun,Clean-room Office document cryptography ([MS-OFFCRYPTO]): password-encrypted OOXML packages (agile and standard encryption) and the password hashes of document and sheet protection. (xxun's build of…
+2026-12-23T07:53:13.483302Z,mdrs-language-server,0.1.0-alpha.8,0,0,https://github.com/farhnkrnapratma/mdrs,"Language server for MDRS (Markdown Rich Syntax): diagnostics, completions, hovers and navigation"
+2026-12-23T07:54:48.555169Z,pneumatic-testing,0.1.1,0,0,https://github.com/SameAccord/pneumatic-testing,"Lean Chrome and Edge driver over CDP: Playwright-style auto-wait, passive security checks, axe-core accessibility scans, optional SQL Server checks and an MCP server for Claude Code."
+2026-12-23T07:57:07.43737Z,nakara-session,0.1.0,0,0,https://github.com/adityadarma/nakara,"HTTP sessions (database, file, encrypted cookie, memory, or any SessionStore) and CSRF protection for the Nakara framework."
+2026-12-23T07:58:07.719386Z,reforge-lintian-archive-area,0.1.0,0,0,,Compare Debian source and binary Section fields for archive area mismatches using Lintian rules.
+2026-12-23T07:58:25.462943Z,tpt-window-core,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Platform-agnostic traits, types and zero-allocation event queue for tpt-window"
+2026-12-23T07:58:41.282975Z,tpt-window-archon,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Capability bridge between tpt-window and tpt-archon: signed input events, a gated router and session logs"
+2026-12-23T07:58:51.310706Z,tpt-window-gamepad,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-gamepad: optional gamepad input for the tpt-window windowing layer
+2026-12-23T07:58:59.012398Z,tpt-window-shm,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-shm: shared-memory transport for the tpt-window display protocol (Windows)
+2026-12-23T07:59:04.405715Z,tpt-window-memfd,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-memfd: shared-memory transport for the display protocol on Linux (memfd)
+2026-12-23T08:01:51.622027Z,tpt-window-test-utils,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Headless backend and test helpers for tpt-window: scripted events, replays and scenarios, no display"
+2026-12-23T08:02:51.941091Z,mudball4rust-core,0.0.1,0,0,https://github.com/umbgtt10/mudball4rust,"The judgement behind cargo-mudball4rust: the cycles in a Rust crate's module graph and how entangled the graph is, from the dependency graph alone. In development: this release reserves the name."
+2026-12-23T08:02:55.372893Z,cargo-mudball4rust,0.0.1,0,0,https://github.com/umbgtt10/mudball4rust,A cargo subcommand that keeps a Rust workspace from becoming a big ball of mud: it refuses cycles between a crate's modules and measures how entangled each crate's module graph is. In development: th…
+2026-12-23T08:03:12.487835Z,xxun-gridcraft-xlsx,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft file formats: XLSX (SpreadsheetML) and CSV import/export (xxun's build of `gridcraft-xlsx` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T08:03:31.532782Z,fm1-bluetooth,0.3.0,0,0,https://github.com/fm1-rust/fm1-rust,"Bluetooth Low Energy stack with MIDI support in safe, no_std Rust for the M-VAVE FM-1"
+2026-12-23T08:07:01.605932Z,pneumatic-runner,0.1.1,0,0,https://github.com/SameAccord/pneumatic-testing,"A Playwright Test-style runner for pneumatic: parallel workers, retries, timeouts, tags, traces and screenshots on failure, security scans with a severity gate, HTML and JUnit reports."
+2026-12-23T08:07:05.555117Z,nakara-authentication,0.1.0,0,0,https://github.com/adityadarma/nakara,"Guard-based authentication (token, session, basic) for the Nakara framework."
+2026-12-23T08:08:28.612537Z,laravel-chat,0.1.0,0,0,https://github.com/riseno/laravel-chat,"Conversations for Laravel Rust: threads with their own members, idempotent messages, replies, reactions, editing and deleting your own, read cursors with a quiet seen, catch-up by sequence, and live…"
+2026-12-23T08:08:32.794245Z,reforge-lintian-ldconfig-trigger,0.1.0,0,0,,Detect missing or unnecessary Debian ldconfig triggers from package library and symlink inventories.
+2026-12-23T08:09:30.991898Z,cdj-export,0.1.0,0,0,https://github.com/faboweb/cdj-export,Write Pioneer CDJ / rekordbox USB exports (export.pdb and ANLZ analysis files) without rekordbox
+2026-12-23T08:09:39.251178Z,beatgrid,0.1.0,0,0,https://github.com/faboweb/beatgrid,"BPM, beatgrid (first downbeat), key (Camelot) and loudness (LUFS) detection for DJ music, in pure Rust"
+2026-12-23T08:11:17.903929Z,ofg,0.1.0,0,0,,"Fast, self-contained Office and document grep CLI"
+2026-12-23T08:11:37.051416Z,tpt-window-sys-win32,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Windows (Win32) backend for tpt-window: message pump, DPI, raw input, touch, IME, OLE file drop"
+2026-12-23T08:13:36.338984Z,xxun-hayro-jbig2,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"A memory-safe, pure-Rust JBIG2 decoder. (xxun's build of `hayro-jbig2` 0.3.0, storytold/craft-libs at f7e0d7f, source unchanged)"
+2026-12-23T08:13:58.523047Z,neug,0.4.1,0,0,https://github.com/neug-ai/neug-rust,Safe Rust bindings for the NeuG embedded graph database
+2026-12-23T08:15:26.35138Z,bump-scope-dropper,0.1.0,0,0,https://github.com/pflanze/bump-scope-dropper,Store types with Drop implementations in bump-scope
+2026-12-23T08:17:06.082573Z,nakara-authorization,0.1.0,0,0,https://github.com/adityadarma/nakara,Role and permission checks for the Nakara framework.
