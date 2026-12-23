@@ -1,0 +1,78 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T17:23:03.116554Z,tpt-nova-splat,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Gaussian Splat (3DGS) loading and collision proxy generation for TPT Nova
+2026-12-23T17:24:48.017444Z,rnaa,0.6.0,0,0,https://github.com/deminden/RNAA,"RNA-seq analysis of public or local cohorts in one Rust binary: download, trim, quantify, test for differential expression and build co-expression modules"
+2026-12-23T17:24:50.44779Z,diesel-aip-132-derive,0.1.0,0,0,https://github.com/comradesharf/diesel-aip-132,Derive macros for AIP-132 ordering with Diesel
+2026-12-23T17:24:57.927775Z,diesel-aip-132,0.1.0,0,0,https://github.com/comradesharf/diesel-aip-132,Parse AIP-132 order_by strings and compile typed Diesel ORDER BY clauses
+2026-12-23T17:28:38.295978Z,keez-invoicing,0.2.1,0,0,https://github.com/TPN-Labs/keez-rust,Async Rust client for the Keez invoicing API
+2026-12-23T17:33:08.819074Z,reforge-lintian-ancient-version,0.1.0,0,0,,Match Debian maintainer script version comparisons against historical changelog entries using Lintian rules.
+2026-12-23T17:33:09.036375Z,guimauve,0.1.0,0,0,https://github.com/BenFradet/guimauve,Inference server built on top of Burn and Axum
+2026-12-23T17:33:36.970576Z,tpt-nova-videocap,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Video-to-ECS ingestion for TPT Nova: depth map + segmentation mask -> collision proxies
+2026-12-23T17:34:05.54306Z,indimq-codec,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Zero-copy, no_std MQTT 3.1.1 and 5 packet codec"
+2026-12-23T17:34:11.79547Z,kinetio-http-quic,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,A sans-I/O QUIC server (RFC 9000). Cryptography by rustls.
+2026-12-23T17:34:14.509244Z,kinetio-http-codec,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,Sans-I/O HTTP protocol state machines for kinetio-http.
+2026-12-23T17:34:14.861149Z,kinetio-http-protobuf,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,"Protocol Buffers wire format for kinetio-http, from scratch."
+2026-12-23T17:34:15.128953Z,kinetio-http-service,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,"The Service and Layer traits for kinetio-http, without Send bounds."
+2026-12-23T17:34:16.181542Z,kinetio-http-h3,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,"Sans-I/O HTTP/3 (RFC 9114) and QPACK for kinetio-http, over kinetio-http-quic."
+2026-12-23T17:34:18.228308Z,indimq-client,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Async MQTT 3.1.1/5 client for Rust: auto-reconnect, offline queue, request/response, Sparkplug B edge nodes and MQTT-SN"
+2026-12-23T17:34:58.528435Z,saddler-coding-tools,0.4.0,0,0,https://github.com/celestiaorg/saddler,"Read, Edit, Write, Glob, Grep and Bash as a saddler ToolHost, held to one directory and gated by the app's permission checks."
+2026-12-23T17:39:25.310285Z,bails-template,0.1.0,0,0,https://github.com/reiern70/bails,"The reader of Bails' HTML templates, shared by its macros and, in development, by the runtime"
+2026-12-23T17:39:28.677808Z,bails-macros,0.1.0,0,0,https://github.com/reiern70/bails,The compile-time macros of Bails: templates and lenses
+2026-12-23T17:39:35.443017Z,bails,0.1.0,0,0,https://github.com/reiern70/bails,"A server-side component framework for Rust, after the ideas of Apache Wicket"
+2026-12-23T17:39:39.754226Z,bails-test,0.1.0,0,0,https://github.com/reiern70/bails,A headless tester for Bails applications
+2026-12-23T17:39:43.268407Z,zru-validate,0.1.0,0,0,https://codeberg.org/eatenpancreas/zru,Validation helpers for zru
+2026-12-23T17:39:44.535283Z,bails-axum,0.1.0,0,0,https://github.com/reiern70/bails,Mounts a Bails application in Axum
+2026-12-23T17:39:45.366843Z,zru-schema,0.1.0,0,0,https://codeberg.org/eatenpancreas/zru,Schema types for zru
+2026-12-23T17:39:47.770015Z,zru-codegen,0.1.0,0,0,https://codeberg.org/eatenpancreas/zru,Client codegen for zru
+2026-12-23T17:39:48.353612Z,zru-server,0.1.0,0,0,https://codeberg.org/eatenpancreas/zru,Server handling for zru
+2026-12-23T17:39:50.969944Z,zru,0.1.0,0,0,https://codeberg.org/eatenpancreas/zru,Zru library Re-Exports
+2026-12-23T17:43:20.772331Z,haus-fmt-net,1.0.0,0,0,https://github.com/betalyra/haus-fmt,"@haus-fmt/net: URLs, email addresses and IP addresses (a haus schema package)"
+2026-12-23T17:44:08.864039Z,reforge-lintian-helper-calls,0.1.0,0,0,,Find missing dpkg-maintscript-helper calls across Debian maintainer scripts using Lintian rules.
+2026-12-23T17:44:15.748769Z,tpt-nova-agent-api,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Stable external-AI-agent control API for the TPT Nova engine (telemetry read + command apply loop)
+2026-12-23T17:44:30.811591Z,infernix-gpu-admission,0.1.0,0,0,https://github.com/caniko/infernix,GPU admission probe and worker gate for shared desktop hosts
+2026-12-23T17:44:35.980405Z,ergonomics,0.0.0,0,0,,Focused Rust derives and attributes (placeholder release)
+2026-12-23T17:44:37.795333Z,ergonomics-macros,0.0.0,0,0,,Procedural macros for the ergonomics library (placeholder release)
+2026-12-23T17:47:23.689217Z,smashat,0.1.0,0,0,https://github.com/mad4j/smashat,Case-insensitive compression for individual email addresses: a dependency-free library and an optional CLI
+2026-12-23T17:49:59.42698Z,bails-actix,0.1.0,0,0,https://github.com/reiern70/bails,Mounts a Bails application in actix-web
+2026-12-23T17:54:57.645705Z,tpt-nova-sample-game,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,End-to-end sample game demonstrating the full TPT Nova pipeline (ECS + physics + scene + agent API + splats + export)
+2026-12-23T17:55:08.806651Z,reforge-lintian-direct-init,0.1.0,0,0,,Locate direct SysV init calls in Debian maintainer scripts using Lintian invoke-rc.d suppression rules.
+2026-12-23T17:55:45.076281Z,figaro,0.0.1,0,0,,"Figaro: an open-source computer-use agent for macOS and Windows. The full source is coming to this crate; until then, get the app at https://figaro.md"
+2026-12-23T17:59:33.179202Z,indimq,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Embeddable, lightweight, high-throughput MQTT 3.1.1/5 broker"
+2026-12-23T17:59:50.730326Z,indimq-cli,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Command-line MQTT client: publish, subscribe and request/response (like mosquitto_pub and mosquitto_sub)"
+2026-12-23T17:59:58.381994Z,indimq-auth,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,Authentication and dynamic ACL plugin for IndiMQ
+2026-12-23T18:00:02.994996Z,indimq-http,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Small HTTP/1.1 server and client with TLS for IndiMQ plugins (MCP, dashboard, webhooks)"
+2026-12-23T18:00:08.383909Z,indimq-connectors,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Egress connectors for indimq: MQTT bridge, HTTP webhook, file sink"
+2026-12-23T18:00:13.694913Z,bails-poem,0.1.0,0,0,https://github.com/reiern70/bails,Mounts a Bails application in Poem
+2026-12-23T18:00:39.722617Z,rustylab,0.1.0,0,0,https://github.com/lineto/rustylab,"Reading and editing FontLab files, with everything else in them left as it is"
+2026-12-23T18:00:41.94751Z,kinetio-http-io,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,kinetio connection drivers and the server for kinetio-http. The only kinetio-http crate that touches I/O.
+2026-12-23T18:00:43.479137Z,kinetio-http-grpc,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,"gRPC over kinetio-http's HTTP/2, from scratch."
+2026-12-23T18:00:45.315443Z,kinetio-http,0.2.0,0,0,https://github.com/gsoultan/kinetio-http,A thread-per-core HTTP framework on the kinetio runtime.
+2026-12-23T18:04:50.79258Z,tenzan,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:04:53.488655Z,tenzan-sys,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:04:56.93986Z,tenzan-core,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:05:00.750305Z,tenzan-runtime,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:05:03.634832Z,tenzan-cpu,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:05:43.170868Z,reforge-lintian-field-views,0.1.0,0,0,,"Read a Debian Deb822 field as trimmed bytes, unfolded content, multiline text and lists using Lintian rules."
+2026-12-23T18:06:31.241773Z,heapdex,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/heapdex,"Indexed priority queues for Rust: change priority and remove by item. A drop-in replacement for the priority-queue crate 2.7, built on a flat 4-ary heap with a dense position index."
+2026-12-23T18:09:28.258689Z,bald-llvm-irsymtab-check,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T18:10:27.517054Z,indimq-sparkplug,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Sparkplug B plugin for IndiMQ: decoding, state tracking, sequence checks, UNS mirror"
+2026-12-23T18:10:29.181667Z,bails-rocket,0.1.0,0,0,https://github.com/reiern70/bails,Mounts a Bails application in Rocket
+2026-12-23T18:12:41.214835Z,bald-elf-replace-winners,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:12:46.766077Z,bald-input-parse-tables,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:12:50.160842Z,bald-layout-bin-constructors,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:12:53.438717Z,bald-output-apply-x86-64-section,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:12:56.749537Z,bald-output-program-headers,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:15:24.868796Z,dubu-cubecl-common,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-common,Common crate for CubeCL
+2026-12-23T18:15:30.749391Z,nanoflash-web-usb,0.3.2,0,0,https://github.com/AlixANNERAUD/nanoflash,"The USB transport of the browser for nanoflash, over WebUSB."
+2026-12-23T18:15:34.241008Z,nanoflash-session,0.3.2,0,0,https://github.com/AlixANNERAUD/nanoflash,"Scripted serial sessions for nanoflash: send text, wait for a regular expression with a time limit, and answer a prompt only when the device is quiet."
+2026-12-23T18:15:36.259174Z,nanoflash-picoboot,0.3.2,0,0,https://github.com/AlixANNERAUD/nanoflash,"The PICOBOOT backend for nanoflash: the USB interface of the boot ROM of the RP2350, over the USB bulk-transfer traits."
+2026-12-23T18:15:37.793808Z,tenzan-cuda,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:16:12.607572Z,reforge-lintian-human-bytes,0.1.0,0,0,,"Format byte counts like Debian Lintian memory diagnostics, including unit thresholds and nearest-even rounding."
+2026-12-23T18:19:18.350789Z,dubu-cubecl-macros,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-macros,Procedural macros for CubeCL
+2026-12-23T18:19:44.05835Z,dubu-cubecl-zspace,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-zspace,CubeCL ZSpace Library.
+2026-12-23T18:19:58.636342Z,bald-output-section-headers,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:20:03.745625Z,rtemis-r8-parser,0.7.0,0,0,https://github.com/rtemis-org/r8,"The parser of R8's rule text, with its operators, its bounds, and the rules of its names"
+2026-12-23T18:20:07.035164Z,dubu-cubecl-macros-internal,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-macros-internal,Internal procedural macros for CubeCL
+2026-12-23T18:20:19.721019Z,openfood-types,0.1.0,0,0,https://github.com/mehmetbahadirgungor/openfood-sdk,Common data model types for the OpenFood SDK.
+2026-12-23T18:20:44.215344Z,bails-salvo,0.1.0,0,0,https://github.com/reiern70/bails,Mounts a Bails application in Salvo
+2026-12-23T18:20:45.619936Z,indimq-rules,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,SQL-like rule engine plugin for indimq
+2026-12-23T18:21:00.810558Z,dubu-cubecl-environment,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-environment,"Environment configuration, persistence, named environments, bundles and build records for CubeCL, re-exporting core portability primitives from cubecl-common"
