@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T12:21:52.890831Z,bald-layout-bin-serial,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T12:21:56.079693Z,bald-macho-unwind-scan,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T12:21:59.248824Z,bald-output-rel-symbols,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T12:22:02.583542Z,bald-pe-delay-import,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T12:22:05.707195Z,bald-pe-fast-reloc,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T12:23:44.519631Z,auth-auy-router,0.1.0,0,0,https://github.com/auy-project/auth-auy,Adaptador de autorização e cookies de sessão entre auth-auy e router-auy.
+2026-12-23T12:25:05.14104Z,xxun-craft-pdf-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at b436ae9, source unchanged)"
+2026-12-23T12:26:24.661067Z,reforge-dh-package-selection,0.1.0,0,0,,"Resolve Debian debhelper binary package selection across inherited options, profiles, command-line selectors and prior logs."
+2026-12-23T12:28:10.012886Z,lns-fleet-link-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"What the fleet's side of the Hub's fleet link and the fleets that keep it agree on: the dial and its refusals, the link's session and exchange, the LNS-Caller the Hub signs and how it reached the fle…"
+2026-12-23T12:29:02.491675Z,gold-hallmark,0.1.0,0,0,,"Parse the purity stamps found on gold jewelry, such as 585, 18K, 14KP and 1/20 14K GF."
+2026-12-23T12:29:58.086786Z,bald-wasm-replace-facts,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T12:33:32.854312Z,bolt-bridge,0.3.0,0,0,https://github.com/servil-software-factory/bolt-bridge,Linearizable bidirectional SHA-1 <-> SHA-256 Git bridge and migration tool verified by canonical 256-bit BLAKE3 (git-bolt)
+2026-12-23T12:33:47.981015Z,auth-auy-adapters,0.1.0,0,0,https://github.com/auy-project/auth-auy,Fachada opcional que reexporta auth-auy e os adaptadores habilitados por feature.
+2026-12-23T12:35:19.937082Z,artel,0.0.1,0,0,https://github.com/supostat/artel,"Harness, memory and orchestration for coding agents"
+2026-12-23T12:35:32.105819Z,xxun-wordcraft-pdf,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft PDF export (craft-pdf / Krilla): embedded font subsets with selectable text, links, outline, tagging (xxun's build of `wordcraft-pdf` 0.18.1, storytold/wordcraft at bf2be3c, source unchange…"
+2026-12-23T12:35:32.464482Z,blamegraph-core,0.1.0,0,0,https://github.com/Cr4tus/blamegraph,"Statistics, data model and report rendering for blamegraph, a CI performance-regression gate"
+2026-12-23T12:35:34.692064Z,blamegraph-alloc,0.1.0,0,0,https://github.com/Cr4tus/blamegraph,"Global allocator wrapper that records allocation counts, bytes and stacks for blamegraph, for static and musl builds"
+2026-12-23T12:36:43.073465Z,nhs-fake,0.1.0,0,0,https://github.com/nhs-rust/nhs-rust,"Deterministic fake NHS data for tests and demos: ODS CSV exports, English Prescribing Dataset rows, and NHS numbers."
+2026-12-23T12:36:44.215641Z,nhs-cli,0.1.0,0,0,https://github.com/nhs-rust/nhs-rust,Command line interface for NHS data in Rust: the nhs command.
+2026-12-23T12:36:44.535395Z,reforge-dh-install-patterns,0.1.0,0,0,,"Preview Debian dh_install source patterns and explicit destinations before globbing, including CLI splitting, exclusions and autodest."
+2026-12-23T12:37:30.283431Z,florn-guest-market,0.5.0,0,0,https://github.com/nabbisen/florn,"The guest library for a trading agent (florn:market/agent@0.1.0, RFC 015): the messages of a market session, the Agent trait and the agent! macro"
+2026-12-23T12:37:43.26523Z,florn-domain-market,0.5.0,0,0,https://github.com/nabbisen/florn,"The market domain of RFC 015 and RFC 016: sessions, one instrument with integer prices and money, the venue and the flow built-ins, and their validation"
+2026-12-23T12:38:06.71256Z,lns-audit-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the audit state of LNS: the events a chain records, the chains, the timeline, and the integrity check. Types and traits only."
+2026-12-23T12:40:24.435915Z,egui-clicket,0.1.0,0,0,https://github.com/muthmann/egui-clicket,"Click any element of a running egui app, write a comment, and get a ticket that names the widget and its source line"
+2026-12-23T12:42:26.856245Z,vaca,0.1.0,0,0,https://github.com/Devoev/vaca,Terminal vacation planner: reads vacation days from an .ics calendar and shows how many you have left
+2026-12-23T12:45:58.805066Z,xxun-craft-pdf-63196e6,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at 63196e6, source unchanged)"
+2026-12-23T12:46:15.343226Z,lazebuild,0.1.0-rc.1,0,0,https://github.com/lazebuild/laze,"Bounded, typed values, read and written in place"
+2026-12-23T12:46:18.146361Z,lazebuild-cli,0.1.0-rc.1,0,0,https://github.com/lazebuild/laze,"The laze tool: generates code from laze schemas, and checks and compiles template sets"
+2026-12-23T12:47:09.683797Z,reforge-dh-command-inventory,0.1.0,0,0,,Reconcile active and disabled Debian debhelper commands and add-on load failures from flattened sequence snapshots.
+2026-12-23T12:48:03.054298Z,lns-fleet-secrets-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The fleet secret types of the LNS Fleet API: the secrets a fleet keeps, their sealed sets, their status in a sandbox, and the refusals of a secret"
+2026-12-23T12:52:04.931379Z,meridian-config-client-derive,0.1.8,0,0,https://github.com/ooiai/meridian,Derive Meridian configuration field definitions from Rust structs
+2026-12-23T12:54:51.783892Z,shipmap-updater,0.1.2,0,0,https://github.com/ivanzaida/shipmap,"Signed manifests, verified downloads and installer adapters behind shipmap-sdk"
+2026-12-23T12:54:54.644214Z,shipmap-sdk,0.1.2,0,0,https://github.com/ivanzaida/shipmap,"Client SDK of Shipmap, a self-hosted update service for desktop apps: signed update checks, verified downloads and installers"
+2026-12-23T12:55:14.208134Z,design-spec,0.7.0,0,0,https://github.com/signaes/design-spec,"The neutral document a design is carried in: system, overrides, text transforms."
+2026-12-23T12:56:25.325659Z,xxun-deck-pdf,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft PDF export (craft-pdf/Krilla): slides, notes pages and handouts with a selectable text layer, links and bookmarks"
+2026-12-23T12:56:26.536253Z,sieve-rules,0.1.0,0,0,https://github.com/muelli/evolution-jmap,"Mail filter rules for a rule editor, written as Sieve scripts (RFC 5228) and read back. Checks each rule, asks for the Sieve extensions that it needs, and tells you when somebody changed the script b…"
+2026-12-23T12:57:30.226237Z,reforge-lintian-standards-version,0.1.0,0,0,,Predict Debian Lintian Standards-Version tags from a policy release timeline and changelog metadata.
+2026-12-23T12:57:57.835596Z,lns-fleet-session-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"What a fleet and the sessions of its sandboxes agree on: the messages of the credentials, document and user sessions, the paths and close codes of a session, the held addresses and kept execs a sandb…"
+2026-12-23T12:58:24.15097Z,type-metrics,0.1.0,0,0,https://github.com/signaes/type-metrics,"Font table metrics, line-box arithmetic, string advance and weight/family face resolution"
+2026-12-23T12:58:26.907403Z,layout-grid,0.1.0,0,0,https://github.com/signaes/layout-grid,"Grid arithmetic over plain rectangles: inference, forward solving, and layout claims"
+2026-12-23T12:58:31.9459Z,sketch-bridge,0.1.0,0,0,https://github.com/signaes/sketch-bridge,Drive Sketch through its MCP server from Rust.
+2026-12-23T13:01:00.833037Z,tempforge,0.1.0,0,0,https://github.com/bo2013/TempForge,"TempForge is a Rust-powered code template generator that lets you define exactly what you need, without adding anything you don't use."
+2026-12-23T13:03:56.890828Z,runkon-stats,0.24.0-alpha,0,0,https://github.com/runkon/runkon,"Figures from runkon's run history: how long a run or step usually takes, time left, slow steps, rank, and the working time of a set of runs"
+2026-12-23T13:06:39.642326Z,blamegraph,0.1.0,0,0,https://github.com/Cr4tus/blamegraph,"Performance-regression gate for CI: profiles two versions, diffs flamegraphs and names the function that regressed"
+2026-12-23T13:06:50.938876Z,xxun-docbin,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Reader for the Word 97-2003 binary file format (.doc, [MS-DOC]) into the craft-wordmodel document model, with XOR, RC4 and RC4 CryptoAPI password protection."
+2026-12-23T13:07:58.28611Z,lns-fleet-network-rules-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The network rule types of the LNS Fleet API: the rules of a sandbox's network, the requests it denied, and a page of denials"
+2026-12-23T13:08:15.45072Z,reforge-lintian-distribution,0.1.0,0,0,,"Predict Debian Lintian distribution, backport version and changelog mismatch diagnostics from parsed upload metadata."
+2026-12-23T13:10:10.943888Z,rustiphy-server,0.1.1,0,0,https://github.com/truekiwwy/rustiphy,Authenticated multi-tenant MCP server over HTTP for rustiphy workspaces
+2026-12-23T13:17:14.717441Z,xxun-fonts,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Font names, stand-ins and Office font metrics, as xxun uses them"
+2026-12-23T13:17:54.621407Z,lns-key-questions-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the key questions a run asks before it boots for the key of a credential it declared: the question, its answer, why a key is refused, and the traits that ask and answer them. Types an…"
+2026-12-23T13:18:42.291483Z,reforge-lintian-prerequisites,0.1.0,0,0,,Find direct self-dependencies and redundant Debian binary prerequisites using parsed fields and a relation predicate.

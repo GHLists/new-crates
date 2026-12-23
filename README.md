@@ -8,73 +8,65 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 12:21 UTC
+## Latest list — 2026-12-23 13:18 UTC
 
-New crates published between 2026-12-23 11:18 UTC and 2026-12-23 12:21 UTC.
+New crates published between 2026-12-23 12:21 UTC and 2026-12-23 13:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T12-21-51-118159Z.csv)
+[Full CSV](data/new-crates-2026-12-23T13-18-47-045561Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 11:21:00 | [bald-layout-section-overlap](https://crates.io/crates/bald-layout-section-overlap) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 11:21:20 | [monthly-close-control-plane](https://crates.io/crates/monthly-close-control-plane) | 1.9.0 | 0 | Offline monthly close controls and verified review evidence |
-| 2026-12-23 11:22:30 | [xxun-craft-opc-b436ae9](https://crates.io/crates/xxun-craft-opc-b436ae9) | 0.7.0 | 0 | Open Packaging Conventions (ECMA-376 Part 2): the ZIP container of DOCX, XLSX a… |
-| 2026-12-23 11:24:08 | [libjs-sys-libgc](https://crates.io/crates/libjs-sys-libgc) | 0.0.0 | 0 | Ladybird LibGC Rust crate vendored for libjs-sys |
-| 2026-12-23 11:26:30 | [reforge-dh-cross-tools](https://crates.io/crates/reforge-dh-cross-tools) | 0.1.0 | 0 | Predict Debian debhelper binary architecture and tool prefixes for native, host… |
-| 2026-12-23 11:28:26 | [lns-fleet-credentials-contract](https://crates.io/crates/lns-fleet-credentials-contract) | 0.142.0 | 0 | What a fleet and its credentials agree on: the clock of the renewals, the rando… |
-| 2026-12-23 11:30:48 | [gau-client](https://crates.io/crates/gau-client) | 0.1.0 | 0 | Native Rust client for Gau authentication servers |
-| 2026-12-23 11:31:31 | [tauri-plugin-gau-chatgpt](https://crates.io/crates/tauri-plugin-gau-chatgpt) | 0.1.0 | 0 | Native ChatGPT account connections for Gau and Tauri |
-| 2026-12-23 11:32:07 | [format198x-jupiter-ace-tap](https://crates.io/crates/format198x-jupiter-ace-tap) | 0.1.0 | 0 | Jupiter Ace TAP tape images — dependency-free decoding and encoding of blocks,… |
-| 2026-12-23 11:32:40 | [cargo-wtcache](https://crates.io/crates/cargo-wtcache) | 0.1.1 | 0 | Share one Cargo build cache safely across all git worktrees of a repo |
-| 2026-12-23 11:32:56 | [xxun-craft-docx](https://crates.io/crates/xxun-craft-docx) | 0.7.0 | 0 | DOCX (OOXML WordprocessingML) reader and writer on the craft-wordmodel document… |
-| 2026-12-23 11:34:04 | [rhizome-tui](https://crates.io/crates/rhizome-tui) | 0.4.1 | 0 | A local-first CRM that lives in your terminal |
-| 2026-12-23 11:34:55 | [langrify-rattle-tools](https://crates.io/crates/langrify-rattle-tools) | 0.1.0 | 0 | Explore Rattle-style postconditions with exhaustive byte checks and minimal cou… |
-| 2026-12-23 11:36:43 | [mxr-transport](https://crates.io/crates/mxr-transport) | 0.6.366 | 0 | Byte-stream transports for the mxr daemon and mxr-client. No stable API: depend… |
-| 2026-12-23 11:36:45 | [mxr-client](https://crates.io/crates/mxr-client) | 0.6.366 | 0 | Rust SDK for the mxr mail daemon: read, search, send and organise mail from you… |
-| 2026-12-23 11:37:25 | [reforge-dh-ninja](https://crates.io/crates/reforge-dh-ninja) | 0.1.0 | 0 | Preview Debian debhelper Ninja backend detection, command arguments, environmen… |
-| 2026-12-23 11:38:17 | [lns-connections-contract](https://crates.io/crates/lns-connections-contract) | 0.142.0 | 0 | The contract of the connection store: a connection as it is kept and shown, the… |
-| 2026-12-23 11:39:44 | [ohos-preferences-sys](https://crates.io/crates/ohos-preferences-sys) | 0.1.0 | 0 | OpenHarmony's preferences sys binding for rust |
-| 2026-12-23 11:39:48 | [ohos-preferences-binding](https://crates.io/crates/ohos-preferences-binding) | 0.1.0 | 0 | Safe Rust bindings for OpenHarmony Preferences |
-| 2026-12-23 11:42:35 | [robusta-commonmark-java](https://crates.io/crates/robusta-commonmark-java) | 0.22.0 | 0 | A Rust port of the commonmark-java Markdown parser |
-| 2026-12-23 11:43:22 | [xxun-wordcraft-docx](https://crates.io/crates/xxun-wordcraft-docx) | 0.7.0 | 0 | WordCraft DOCX (OOXML WordprocessingML) reader and writer (xxun's build of `wor… |
-| 2026-12-23 11:44:59 | [picker-window](https://crates.io/crates/picker-window) | 0.1.0 | 0 | Cross-platform window picker and frame capture library (native ScreenCaptureKit… |
-| 2026-12-23 11:45:48 | [panchang](https://crates.io/crates/panchang) | 5.6.0 | 0 | Hindu calendar (panchang) and Jyotish engine with its own ephemeris. No runtime… |
-| 2026-12-23 11:47:27 | [community-databricks-sdk-workspacefilesv2](https://crates.io/crates/community-databricks-sdk-workspacefilesv2) | 0.1.0 | 0 | Databricks `workspacefilesv2` API models and services (community-maintained, ge… |
-| 2026-12-23 11:47:32 | [community-databricks-sdk-zeroops](https://crates.io/crates/community-databricks-sdk-zeroops) | 0.1.0 | 0 | Databricks `zeroops` API models and services (community-maintained, generated;… |
-| 2026-12-23 11:47:47 | [reforge-dh-parallel](https://crates.io/crates/reforge-dh-parallel) | 0.1.0 | 0 | Resolve Debian debhelper parallel job settings from DEB_BUILD_OPTIONS, compatib… |
-| 2026-12-23 11:48:02 | [lns-fleet-grants-contract](https://crates.io/crates/lns-fleet-grants-contract) | 0.142.0 | 0 | The access grant types of the LNS Fleet API: what a caller may do on a fleet or… |
-| 2026-12-23 11:48:49 | [poopgen](https://crates.io/crates/poopgen) | 0.0.1 | 0 | Deterministic procedural poop emoji SVGs |
-| 2026-12-23 11:53:35 | [cime-rs](https://crates.io/crates/cime-rs) | 0.1.1 | 0 | Unofficial CIME chat, donation and subscription client |
-| 2026-12-23 11:53:47 | [xxun-wordcraft-fonts](https://crates.io/crates/xxun-wordcraft-fonts) | 0.7.0 | 0 | WordCraft fonts: font database (bundled OFL + system), metrics, glyph outlines,… |
-| 2026-12-23 11:54:33 | [gpui-markdown-core](https://crates.io/crates/gpui-markdown-core) | 0.1.2 | 0 | Pure-Rust Live Preview Markdown document engine, rope buffer, and source-to-vis… |
-| 2026-12-23 11:54:50 | [gpui-markdown-editor](https://crates.io/crates/gpui-markdown-editor) | 0.1.2 | 0 | Inline WYSIWYG (Typora / Obsidian Live Preview style) Markdown editor component… |
-| 2026-12-23 11:54:55 | [termdino](https://crates.io/crates/termdino) | 0.1.0 | 0 | Chrome's offline dinosaur game, faithfully ported to the terminal |
-| 2026-12-23 11:58:08 | [lns-area-fleet-api-contract](https://crates.io/crates/lns-area-fleet-api-contract) | 0.142.0 | 0 | The types of an operation of the LNS Fleet API: its operation id, its route wit… |
-| 2026-12-23 11:58:28 | [auth-auy](https://crates.io/crates/auth-auy) | 0.1.0 | 0 | Contrato puro de autenticação, identidade verificada, autorização e recibos de… |
-| 2026-12-23 11:58:48 | [auth-auy-receipts](https://crates.io/crates/auth-auy-receipts) | 0.1.0 | 0 | Adaptador opcional de recibos de ação: CBOR determinístico, SHA-256, BLAKE3 e E… |
-| 2026-12-23 11:58:48 | [reforge-dh-addons](https://crates.io/crates/reforge-dh-addons) | 0.1.0 | 0 | Predict Debian dh add-on order, conditional scopes and single-binary fallback a… |
-| 2026-12-23 11:59:00 | [auth-auy-totp](https://crates.io/crates/auth-auy-totp) | 0.1.0 | 0 | Adaptador TOTP (RFC 6238) para o contrato auth-auy, com replay e hardening. |
-| 2026-12-23 11:59:29 | [auth-auy-webauthn](https://crates.io/crates/auth-auy-webauthn) | 0.1.0 | 0 | Adaptador WebAuthn/passkey para o contrato auth-auy, com RP/origem fixados no s… |
-| 2026-12-23 11:59:34 | [auth-auy-recovery](https://crates.io/crates/auth-auy-recovery) | 0.1.0 | 0 | Adaptador de códigos de recuperação de uso único com Argon2id e entropia de 256… |
-| 2026-12-23 12:02:55 | [beepy](https://crates.io/crates/beepy) | 0.1.0 | 0 | Get a ping on your phone when your Rust service needs you: the Beepy SDK for Ru… |
-| 2026-12-23 12:02:55 | [sekirei-stats](https://crates.io/crates/sekirei-stats) | 0.5.7 | 0 | Strength statistics (Elo, paired SPRT) for Sekirei shogi engine matches |
-| 2026-12-23 12:03:01 | [sekirei-data](https://crates.io/crates/sekirei-data) | 0.5.7 | 0 | Position record schema for Sekirei shogi training data |
-| 2026-12-23 12:03:03 | [sekirei-book](https://crates.io/crates/sekirei-book) | 0.5.7 | 0 | Statistical opening book for the Sekirei shogi engine |
-| 2026-12-23 12:04:12 | [xxun-craft-proof](https://crates.io/crates/xxun-craft-proof) | 0.7.0 | 0 | Proofing per language for the Craft Apps: spelling, suggestions, grammar checks… |
-| 2026-12-23 12:04:25 | [auth-auy-password](https://crates.io/crates/auth-auy-password) | 0.1.0 | 0 | Adaptador de senha local com Argon2id, rehash explícito e tokens de reset de us… |
-| 2026-12-23 12:06:48 | [webtransport-transport](https://crates.io/crates/webtransport-transport) | 0.0.1 | 0 | A multiplexed WebTransport transport |
-| 2026-12-23 12:06:53 | [communiktor](https://crates.io/crates/communiktor) | 1.0.0 | 0 | Send and receive WhatsApp messages, verification codes and payment links with t… |
-| 2026-12-23 12:08:04 | [lns-area-fleet-api-contract-testing](https://crates.io/crates/lns-area-fleet-api-contract-testing) | 0.142.0 | 0 | The fake of lns-area-fleet-api-contract, for tests: an area of the LNS Fleet AP… |
-| 2026-12-23 12:09:14 | [reforge-dh-unpack](https://crates.io/crates/reforge-dh-unpack) | 0.1.0 | 0 | Expand nested Debian dh sequences into ordered explicit rules calls and helper… |
-| 2026-12-23 12:13:57 | [auth-auy-rbac](https://crates.io/crates/auth-auy-rbac) | 0.1.0 | 0 | RBAC explícito para auth-auy: permissões validadas, papéis, grants por escopo e… |
-| 2026-12-23 12:14:39 | [xxun-wordcraft-layout](https://crates.io/crates/xxun-wordcraft-layout) | 0.7.0 | 0 | WordCraft layout: shaping, line breaking, tabs, lists, tables, pagination, head… |
-| 2026-12-23 12:14:53 | [oads-core](https://crates.io/crates/oads-core) | 0.1.0 | 0 | Zero-storage vendor-neutral core traits, parsers, canonical codecs, and error S… |
-| 2026-12-23 12:15:02 | [oads-tck](https://crates.io/crates/oads-tck) | 0.1.0 | 0 | Black-box conformance test runner (TCK) for Open Agent-Data Standards (OADS-001… |
-| 2026-12-23 12:16:03 | [bald-wasm-reloc-field](https://crates.io/crates/bald-wasm-reloc-field) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 12:18:02 | [lns-automations-contract](https://crates.io/crates/lns-automations-contract) | 0.142.0 | 0 | The automation types of the LNS Fleet API: automations, their keys, trusts and… |
-| 2026-12-23 12:20:44 | [sortline](https://crates.io/crates/sortline) | 0.0.0 | 0 | A new Rust crate. |
-| 2026-12-23 12:21:31 | [hl7-core](https://crates.io/crates/hl7-core) | 0.1.0 | 0 | The logic behind the `hl7` crate: HL7® v2 (releases 2.1-2.9) parsing, navigatio… |
-| 2026-12-23 12:21:36 | [hl7-fake](https://crates.io/crates/hl7-fake) | 0.1.0 | 0 | HL7® v2 random messages: synthetic, seeded, deterministic Health Level Seven (H… |
+| 2026-12-23 12:21:52 | [bald-layout-bin-serial](https://crates.io/crates/bald-layout-bin-serial) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 12:21:56 | [bald-macho-unwind-scan](https://crates.io/crates/bald-macho-unwind-scan) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 12:21:59 | [bald-output-rel-symbols](https://crates.io/crates/bald-output-rel-symbols) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 12:22:02 | [bald-pe-delay-import](https://crates.io/crates/bald-pe-delay-import) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 12:22:05 | [bald-pe-fast-reloc](https://crates.io/crates/bald-pe-fast-reloc) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 12:23:44 | [auth-auy-router](https://crates.io/crates/auth-auy-router) | 0.1.0 | 0 | Adaptador de autorização e cookies de sessão entre auth-auy e router-auy. |
+| 2026-12-23 12:25:05 | [xxun-craft-pdf-b436ae9](https://crates.io/crates/xxun-craft-pdf-b436ae9) | 0.7.0 | 0 | Shared PDF reading, rendering and optional writing for Craft apps (xxun's build… |
+| 2026-12-23 12:26:24 | [reforge-dh-package-selection](https://crates.io/crates/reforge-dh-package-selection) | 0.1.0 | 0 | Resolve Debian debhelper binary package selection across inherited options, pro… |
+| 2026-12-23 12:28:10 | [lns-fleet-link-contract](https://crates.io/crates/lns-fleet-link-contract) | 0.142.0 | 0 | What the fleet's side of the Hub's fleet link and the fleets that keep it agree… |
+| 2026-12-23 12:29:02 | [gold-hallmark](https://crates.io/crates/gold-hallmark) | 0.1.0 | 0 | Parse the purity stamps found on gold jewelry, such as 585, 18K, 14KP and 1/20… |
+| 2026-12-23 12:29:58 | [bald-wasm-replace-facts](https://crates.io/crates/bald-wasm-replace-facts) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 12:33:32 | [bolt-bridge](https://crates.io/crates/bolt-bridge) | 0.3.0 | 0 | Linearizable bidirectional SHA-1 <-> SHA-256 Git bridge and migration tool veri… |
+| 2026-12-23 12:33:47 | [auth-auy-adapters](https://crates.io/crates/auth-auy-adapters) | 0.1.0 | 0 | Fachada opcional que reexporta auth-auy e os adaptadores habilitados por featur… |
+| 2026-12-23 12:35:19 | [artel](https://crates.io/crates/artel) | 0.0.1 | 0 | Harness, memory and orchestration for coding agents |
+| 2026-12-23 12:35:32 | [xxun-wordcraft-pdf](https://crates.io/crates/xxun-wordcraft-pdf) | 0.7.0 | 0 | WordCraft PDF export (craft-pdf / Krilla): embedded font subsets with selectabl… |
+| 2026-12-23 12:35:32 | [blamegraph-core](https://crates.io/crates/blamegraph-core) | 0.1.0 | 0 | Statistics, data model and report rendering for blamegraph, a CI performance-re… |
+| 2026-12-23 12:35:34 | [blamegraph-alloc](https://crates.io/crates/blamegraph-alloc) | 0.1.0 | 0 | Global allocator wrapper that records allocation counts, bytes and stacks for b… |
+| 2026-12-23 12:36:43 | [nhs-fake](https://crates.io/crates/nhs-fake) | 0.1.0 | 0 | Deterministic fake NHS data for tests and demos: ODS CSV exports, English Presc… |
+| 2026-12-23 12:36:44 | [nhs-cli](https://crates.io/crates/nhs-cli) | 0.1.0 | 0 | Command line interface for NHS data in Rust: the nhs command. |
+| 2026-12-23 12:36:44 | [reforge-dh-install-patterns](https://crates.io/crates/reforge-dh-install-patterns) | 0.1.0 | 0 | Preview Debian dh_install source patterns and explicit destinations before glob… |
+| 2026-12-23 12:37:30 | [florn-guest-market](https://crates.io/crates/florn-guest-market) | 0.5.0 | 0 | The guest library for a trading agent (florn:market/agent@0.1.0, RFC 015): the… |
+| 2026-12-23 12:37:43 | [florn-domain-market](https://crates.io/crates/florn-domain-market) | 0.5.0 | 0 | The market domain of RFC 015 and RFC 016: sessions, one instrument with integer… |
+| 2026-12-23 12:38:06 | [lns-audit-contract](https://crates.io/crates/lns-audit-contract) | 0.142.0 | 0 | The contract of the audit state of LNS: the events a chain records, the chains,… |
+| 2026-12-23 12:40:24 | [egui-clicket](https://crates.io/crates/egui-clicket) | 0.1.0 | 0 | Click any element of a running egui app, write a comment, and get a ticket that… |
+| 2026-12-23 12:42:26 | [vaca](https://crates.io/crates/vaca) | 0.1.0 | 0 | Terminal vacation planner: reads vacation days from an .ics calendar and shows… |
+| 2026-12-23 12:45:58 | [xxun-craft-pdf-63196e6](https://crates.io/crates/xxun-craft-pdf-63196e6) | 0.7.0 | 0 | Shared PDF reading, rendering and optional writing for Craft apps (xxun's build… |
+| 2026-12-23 12:46:15 | [lazebuild](https://crates.io/crates/lazebuild) | 0.1.0-rc.1 | 0 | Bounded, typed values, read and written in place |
+| 2026-12-23 12:46:18 | [lazebuild-cli](https://crates.io/crates/lazebuild-cli) | 0.1.0-rc.1 | 0 | The laze tool: generates code from laze schemas, and checks and compiles templa… |
+| 2026-12-23 12:47:09 | [reforge-dh-command-inventory](https://crates.io/crates/reforge-dh-command-inventory) | 0.1.0 | 0 | Reconcile active and disabled Debian debhelper commands and add-on load failure… |
+| 2026-12-23 12:48:03 | [lns-fleet-secrets-contract](https://crates.io/crates/lns-fleet-secrets-contract) | 0.142.0 | 0 | The fleet secret types of the LNS Fleet API: the secrets a fleet keeps, their s… |
+| 2026-12-23 12:52:04 | [meridian-config-client-derive](https://crates.io/crates/meridian-config-client-derive) | 0.1.8 | 0 | Derive Meridian configuration field definitions from Rust structs |
+| 2026-12-23 12:54:51 | [shipmap-updater](https://crates.io/crates/shipmap-updater) | 0.1.2 | 0 | Signed manifests, verified downloads and installer adapters behind shipmap-sdk |
+| 2026-12-23 12:54:54 | [shipmap-sdk](https://crates.io/crates/shipmap-sdk) | 0.1.2 | 0 | Client SDK of Shipmap, a self-hosted update service for desktop apps: signed up… |
+| 2026-12-23 12:55:14 | [design-spec](https://crates.io/crates/design-spec) | 0.7.0 | 0 | The neutral document a design is carried in: system, overrides, text transforms. |
+| 2026-12-23 12:56:25 | [xxun-deck-pdf](https://crates.io/crates/xxun-deck-pdf) | 0.7.0 | 0 | DeckCraft PDF export (craft-pdf/Krilla): slides, notes pages and handouts with… |
+| 2026-12-23 12:56:26 | [sieve-rules](https://crates.io/crates/sieve-rules) | 0.1.0 | 0 | Mail filter rules for a rule editor, written as Sieve scripts (RFC 5228) and re… |
+| 2026-12-23 12:57:30 | [reforge-lintian-standards-version](https://crates.io/crates/reforge-lintian-standards-version) | 0.1.0 | 0 | Predict Debian Lintian Standards-Version tags from a policy release timeline an… |
+| 2026-12-23 12:57:57 | [lns-fleet-session-contract](https://crates.io/crates/lns-fleet-session-contract) | 0.142.0 | 0 | What a fleet and the sessions of its sandboxes agree on: the messages of the cr… |
+| 2026-12-23 12:58:24 | [type-metrics](https://crates.io/crates/type-metrics) | 0.1.0 | 0 | Font table metrics, line-box arithmetic, string advance and weight/family face… |
+| 2026-12-23 12:58:26 | [layout-grid](https://crates.io/crates/layout-grid) | 0.1.0 | 0 | Grid arithmetic over plain rectangles: inference, forward solving, and layout c… |
+| 2026-12-23 12:58:31 | [sketch-bridge](https://crates.io/crates/sketch-bridge) | 0.1.0 | 0 | Drive Sketch through its MCP server from Rust. |
+| 2026-12-23 13:01:00 | [tempforge](https://crates.io/crates/tempforge) | 0.1.0 | 0 | TempForge is a Rust-powered code template generator that lets you define exactl… |
+| 2026-12-23 13:03:56 | [runkon-stats](https://crates.io/crates/runkon-stats) | 0.24.0-alpha | 0 | Figures from runkon's run history: how long a run or step usually takes, time l… |
+| 2026-12-23 13:06:39 | [blamegraph](https://crates.io/crates/blamegraph) | 0.1.0 | 0 | Performance-regression gate for CI: profiles two versions, diffs flamegraphs an… |
+| 2026-12-23 13:06:50 | [xxun-docbin](https://crates.io/crates/xxun-docbin) | 0.7.0 | 0 | Reader for the Word 97-2003 binary file format (.doc, [MS-DOC]) into the craft-… |
+| 2026-12-23 13:07:58 | [lns-fleet-network-rules-contract](https://crates.io/crates/lns-fleet-network-rules-contract) | 0.142.0 | 0 | The network rule types of the LNS Fleet API: the rules of a sandbox's network,… |
+| 2026-12-23 13:08:15 | [reforge-lintian-distribution](https://crates.io/crates/reforge-lintian-distribution) | 0.1.0 | 0 | Predict Debian Lintian distribution, backport version and changelog mismatch di… |
+| 2026-12-23 13:10:10 | [rustiphy-server](https://crates.io/crates/rustiphy-server) | 0.1.1 | 0 | Authenticated multi-tenant MCP server over HTTP for rustiphy workspaces |
+| 2026-12-23 13:17:14 | [xxun-fonts](https://crates.io/crates/xxun-fonts) | 0.7.0 | 0 | Font names, stand-ins and Office font metrics, as xxun uses them |
+| 2026-12-23 13:17:54 | [lns-key-questions-contract](https://crates.io/crates/lns-key-questions-contract) | 0.142.0 | 0 | The contract of the key questions a run asks before it boots for the key of a c… |
+| 2026-12-23 13:18:42 | [reforge-lintian-prerequisites](https://crates.io/crates/reforge-lintian-prerequisites) | 0.1.0 | 0 | Find direct self-dependencies and redundant Debian binary prerequisites using p… |
 
 ## Data source
 
