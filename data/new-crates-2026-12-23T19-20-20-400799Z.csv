@@ -1,0 +1,88 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T18:21:16.105082Z,openfood-provider,0.1.0,0,0,https://github.com/mehmetbahadirgungor/openfood-sdk,Provider contracts for the OpenFood SDK
+2026-12-23T18:21:21.322039Z,ind-io,0.1.0,0,0,https://github.com/ashishthorat-rs/ind-io,"Capability-based device control for IoT and building automation, with no_std traits and in-memory mock backends."
+2026-12-23T18:22:25.757024Z,openfood-core,0.1.0,0,0,https://github.com/mehmetbahadirgungor/openfood-sdk,Provider-independent orchestration for the OpenFood SDK
+2026-12-23T18:23:04.697941Z,dubu-cubecl-ir,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-ir,Intermediate representation for CubeCL
+2026-12-23T18:23:14.372042Z,openfood,0.1.0,0,0,https://github.com/mehmetbahadirgungor/openfood-sdk,Provider-independent Rust SDK for food and nutrition data
+2026-12-23T18:24:02.169481Z,openfood-off,0.1.0,0,0,https://github.com/mehmetbahadirgungor/openfood-sdk,Open Food Facts provider for OpenFood SDK
+2026-12-23T18:26:11.80109Z,tenzan-sim,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:26:33.636208Z,reforge-lintian-git-version,0.1.0,0,0,,Reproduce Debian Lintian checkout version labels from saved git describe output and a changelog fallback.
+2026-12-23T18:26:49.220888Z,trello-wrapper,0.3.0,0,0,https://github.com/kaimingguo/trello-cli,Command-line client for the Trello REST API
+2026-12-23T18:27:31.020976Z,ft891-cat,0.1.1,0,0,https://github.com/rwjblue/ft891-rs,Clean-room no_std Tier-2 FT-891 CAT command encoder and streaming response parser
+2026-12-23T18:27:31.460521Z,ft891-head,0.1.1,0,0,https://github.com/rwjblue/ft891-rs,Clean-room no_std Rust SDK for the Yaesu FT-891 MAIN <-> PANEL serial protocol
+2026-12-23T18:27:35.436359Z,ft891-radiosim,0.1.1,0,0,https://github.com/rwjblue/ft891-rs,Self-contained Rust test harness wrapping the MIT RadioSim H8SX simulator for testing FT-891 heads and CAT clients against real stock MAIN 01-10
+2026-12-23T18:27:36.005838Z,ft891-tft-ui,0.1.1,0,0,https://github.com/rwjblue/ft891-rs,Clean-room no_std embedded-graphics 320x240 color TFT renderer for custom FT-891 control heads
+2026-12-23T18:29:44.846941Z,dw3110,0.1.0,0,0,https://github.com/noahdgrant/dwm3001c-rs,Async driver for the Qorvo DW3110 UWB transceiver
+2026-12-23T18:29:46.55731Z,dwm3001c,0.1.0,0,0,https://github.com/noahdgrant/dwm3001c-rs,Board support crate for the Qorvo DWM3001C UWB module
+2026-12-23T18:29:48.171139Z,dwm3001cdk,0.1.0,0,0,https://github.com/noahdgrant/dwm3001c-rs,Board support crate for the Qorvo DWM3001CDK development kit
+2026-12-23T18:29:57.689521Z,bald-pe-incr-symtab-owners,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T18:31:00.446389Z,bails-sqlx,0.1.0,0,0,https://github.com/reiern70/bails,"Keeps Bails' page states and sessions in a SQL database: SQLite, PostgreSQL, or MySQL and MariaDB"
+2026-12-23T18:31:01.81259Z,indimq-config,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"Listener and cluster definitions for IndiMQ, editable at runtime and saved to runtime.json"
+2026-12-23T18:31:25.875371Z,octobit-lint,0.5.0,0,0,https://github.com/octobit-dev/octo-lib,"Pixel art lint rules of octo-lib, a deterministic pixel art engine: simple rules for pixels and palettes, with fixes"
+2026-12-23T18:31:26.636961Z,octobit-pixel,0.5.0,0,0,https://github.com/octobit-dev/octo-lib,"Pixel art algorithms of octo-lib, a deterministic pixel art engine: downscaling, palette generation, palette mapping and dithering"
+2026-12-23T18:31:40.915949Z,dubu-cubecl-monitoring,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-monitoring,"How busy a CubeCL device is, by the counter its card's driver or its platform keeps."
+2026-12-23T18:34:19.669192Z,kelva-bms,0.0.1,0,0,https://github.com/jscott3201/kelva-bms,"Read-only client for the API of a Kelva BMS site node (open building automation, early development)"
+2026-12-23T18:36:11.607708Z,bwip-net,0.1.1,0,0,https://github.com/Haiko333/bwip,"Sondes ICMP sans privilèges (écho, TTL, ne pas fragmenter) pour Linux, macOS et Windows"
+2026-12-23T18:36:13.707124Z,bwip-core,0.1.1,0,0,https://github.com/Haiko333/bwip,"Mesures de bwip : débit, latence au repos et sous charge, DNS, perte, traceroute, MTU"
+2026-12-23T18:36:15.82956Z,bwip,0.1.1,0,0,https://github.com/Haiko333/bwip,"Test de débit et diagnostic réseau, dans le terminal et le navigateur"
+2026-12-23T18:36:46.089892Z,tenzan-cli,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:37:02.138054Z,reforge-lintian-tag-metadata,0.1.0,0,0,,"Interpret Debian Lintian tag headers, including severity codes, namespaced tags, legacy references and aliases."
+2026-12-23T18:38:50.162322Z,openfood-usda,0.1.0,0,0,https://github.com/mehmetbahadirgungor/openfood-sdk,USDA FoodData Central provider for the OpenFood SDK
+2026-12-23T18:39:08.005279Z,ferabido-bundle,0.1.4,0,0,https://github.com/ferabido/ferabido,ferabido: bundle files (git bundle) and bundle lists (bundle URIs)
+2026-12-23T18:39:12.554127Z,ferabido-index,0.1.4,0,0,https://github.com/ferabido/ferabido,Index (staging area) file format for ferabido
+2026-12-23T18:39:15.81904Z,ferabido-messages,0.1.4,0,0,https://github.com/ferabido/ferabido,"ferabido: conventions of user-visible messages (fatal/error/warning/hint) and the advice.* framework (clean-room, not affiliated with the Git project)"
+2026-12-23T18:39:19.181699Z,ferabido-progress,0.1.4,0,0,https://github.com/ferabido/ferabido,"Progress meters (drawn through a message sink), and the progress, message and cancel callbacks of long operations, for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T18:39:23.141319Z,ferabido-remote,0.1.4,0,0,https://github.com/ferabido/ferabido,"ferabido: URLs, refspecs and remote configuration"
+2026-12-23T18:40:00.673207Z,bald-pe-output-field,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T18:40:13.350431Z,spanshot,0.1.0,0,0,https://github.com/tee8z/spanshot,Compact folded span trees and before/after trace diffs for tracing-subscriber
+2026-12-23T18:41:17.255671Z,bails-redis,0.1.0,0,0,https://github.com/reiern70/bails,"Keeps Bails' page states and sessions in Redis, on one node or a cluster, and carries pushes between servers"
+2026-12-23T18:41:25.171793Z,indimq-dashboard,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,Web dashboard (REST API + embedded UI) for the IndiMQ broker
+2026-12-23T18:42:24.238144Z,dubu-cubecl-opt,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-opt,Compiler optimizations for CubeCL
+2026-12-23T18:47:20.482854Z,tenzan-capi,0.0.0,0,0,https://github.com/leadoff-dev/leadoff,"Reserved for tenzan, a computer algebra library. This version is an empty placeholder."
+2026-12-23T18:47:35.573991Z,reforge-lintian-display-level,0.1.0,0,0,,Apply Debian Lintian display constraints in order and inspect the resulting tag visibility levels.
+2026-12-23T18:48:56.150561Z,crmath,1.0.0,0,0,https://github.com/stephenberry/crmath,"Correctly rounded f32 and f64 math in pure Rust: the same bits on every target, forever."
+2026-12-23T18:49:31.565753Z,ferabido-repo,0.1.4,0,0,https://github.com/ferabido/ferabido,"ferabido: repository discovery, layout, format version and extensions"
+2026-12-23T18:50:00.999902Z,bald-pe-reloc-field,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T18:51:26.942326Z,bails-crudifier,0.1.0,0,0,https://github.com/reiern70/bails,Generates an admin application on Bails from a PostgreSQL database
+2026-12-23T18:51:43.141833Z,indimq-mcp,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,Model Context Protocol (MCP) server plugin for IndiMQ
+2026-12-23T18:53:15.356353Z,dubu-cubecl-runtime,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-runtime,"The runtime API of CubeCL: clients, devices, handles and everything a kernel launch needs."
+2026-12-23T18:54:46.64218Z,laravel-rust-sms,0.1.0,0,0,https://github.com/hadikhanian/laravel-rust-sms,"SMS, voice OTP and messenger delivery for Laravel for Rust applications: gateway drivers for Iranian providers, message length checks, and one-time password verification"
+2026-12-23T18:56:22.341687Z,octomap-core,0.1.0,0,0,https://github.com/erichol/octomap-rs,Pure Rust #![no_std] + alloc cache-linear Morton-coded 3D probabilistic occupancy engine
+2026-12-23T18:56:24.149294Z,octomap-cli,0.1.0,0,0,https://github.com/erichol/octomap-rs,"Drop-in CLI tool for octomap-rs (graph2tree, benchmark, inspect, convert)"
+2026-12-23T18:56:30.372708Z,isotrip-convert,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-convert trusted publishing
+2026-12-23T18:56:44.295614Z,isotrip-ledger,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-ledger trusted publishing
+2026-12-23T18:57:05.485214Z,dates-query,0.1.0,0,0,https://github.com/suadik/date-query-rs,"Query dates in plain words, such as the last Friday in December 2026"
+2026-12-23T18:58:05.434337Z,reforge-lintian-vendor-list,0.1.0,0,0,,"Resolve ordered Debian Lintian keyword lists with vendor conditions, parent imports and deletion directives."
+2026-12-23T18:59:38.253192Z,ferabido-rerere,0.1.4,0,0,https://github.com/ferabido/ferabido,"Reuse recorded conflict resolutions (git rerere) for ferabido: conflict normalisation, conflict ids, the rr-cache and MERGE_RR"
+2026-12-23T18:59:58.397833Z,bald-ppc64-toc-plan,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T19:01:04.826863Z,isotrip-derive,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-derive trusted publishing
+2026-12-23T19:01:08.044149Z,isotrip-value,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-value trusted publishing
+2026-12-23T19:01:11.16387Z,isotrip-json,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-json trusted publishing
+2026-12-23T19:01:58.774963Z,indimq-mqttsn,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,MQTT-SN v1.2 gateway (UDP) for the IndiMQ broker
+2026-12-23T19:02:58.487266Z,antilia-widgets,0.1.0,0,0,https://github.com/reiern70/bails,"Antilia Widgets for Rust: the components of Advanced Widgets on Bails pages, rendered on the server or drawn in the browser by @antilia/core"
+2026-12-23T19:03:33.931009Z,bragd-analysis,0.1.0,0,0,https://github.com/mwo-dk/bragd,"Board-game analysis without a board: the protocols engines speak (UCI, USI, UCCI, GTP, Hub, GNU Backgammon) as state machines over lines, engine options, scores, and a move's mark from the evaluation…"
+2026-12-23T19:04:12.899542Z,dubu-cubecl-core,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-core,CubeCL core create
+2026-12-23T19:06:05.147491Z,tickme,1.15.0,0,0,https://github.com/RodrigoAroeira/tick,A simple Todo App written in Rust inspired by tsoding/todo-rs
+2026-12-23T19:06:08.082591Z,isotrip-markdown,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-markdown trusted publishing
+2026-12-23T19:06:12.96265Z,hollow-native-derive,0.1.0,0,0,https://github.com/shadow-technologies/hollow-native,#[derive(Hollow)] for hollow-native: Rust types mapped to Netflix Hollow types
+2026-12-23T19:06:15.996529Z,hollow-native,0.1.0,0,0,https://github.com/shadow-technologies/hollow-native,A native Rust implementation of Netflix Hollow: reads and writes the blobs Java Hollow reads and writes
+2026-12-23T19:08:35.192408Z,reforge-lintian-usr-share,0.1.0,0,0,,Preview Debian Lintian’s architecture-dependent package size hint from regular file totals in usr/share and elsewhere.
+2026-12-23T19:08:43.257702Z,agent-harness-adk,0.3.0,0,0,https://github.com/MuhammadHusnainAli/agent-harness-adk,"A fast, lightweight harness for building production AI agents: agents, tools, skills, prompts, providers and the runtime rails underneath them."
+2026-12-23T19:09:46.97815Z,ferabido-submodule,0.1.4,0,0,https://github.com/ferabido/ferabido,"Submodules for ferabido: .gitmodules parsing, submodule.<name>.* settings, name and URL checks, relative URLs, active submodules and their git directories"
+2026-12-23T19:09:59.580165Z,bald-ppc64-tocs,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T19:10:07.514861Z,pdfty,0.1.0,0,0,https://github.com/taquangtrung/pdfty,"Nifty PDFs in pure Rust: read, render, extract text, edit and write"
+2026-12-23T19:10:11.489642Z,pdfty-cli,0.1.0,0,0,https://github.com/taquangtrung/pdfty,"Inspect, check, rewrite, merge and split PDFs from the command line"
+2026-12-23T19:12:51.911416Z,indimqd,0.1.0,0,0,https://github.com/kovaiedge/IndiMQ,"IndiMQ MQTT broker daemon: clustering, persistence, rule engine, Sparkplug B, dashboard"
+2026-12-23T19:13:12.117009Z,degenview-mql,0.1.0,0,0,https://github.com/degenview/mql,"A clean-room MQL5 indicator engine for DegenView: preprocessor, parser, type checker and bounded interpreter"
+2026-12-23T19:14:12.407553Z,huayapi,0.1.0,0,0,https://github.com/huayapi/huayapi-rust,Rust client and callback server toolkit for the Huay Partner API
+2026-12-23T19:15:02.273986Z,dubu-cubecl-server,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-server,"Toolkit for implementing a CubeCL runtime: memory pools, streams, drivers and the compilation pipeline."
+2026-12-23T19:15:07.898881Z,slashbuilder-presenter-consent,0.1.0,0,0,,"Structured consent for the BenixOS presenter: the fields a signer sends, their strict decoding and validation, and a fixed layout a trusted compositor draws. No cryptography, no I/O."
+2026-12-23T19:15:15.213551Z,slashbuilder-presenter-trust,0.1.0,0,0,,"The BenixOS household trust objects and the checks over them: owner-signed rosters and rotations, enrollment, delegations, grant requests and grants, and node-side enforcement. Deterministic CBOR, Ed…"
+2026-12-23T19:15:32.555984Z,slashbuilder-presenter-lan,0.1.0,0,0,,"The BenixOS peer link over the LAN: mutual TLS 1.3 where a device's identity is its Ed25519 key checked against an owner-signed roster, household links, view sessions, enrollment and mDNS discovery."
+2026-12-23T19:16:09.084869Z,isotrip-mime,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-mime trusted publishing
+2026-12-23T19:16:32.518965Z,audioland-core,0.1.0,0,0,https://gitlab.com/wavves/audioland/core,Audioland core library
+2026-12-23T19:17:50.922064Z,slash-hash,0.1.0,0,0,https://github.com/lance0/slash,"Checked, canonical IPv6 and IPv4 keys for hash maps"
+2026-12-23T19:18:41.392003Z,state-window,0.1.0,0,0,https://github.com/geibos/state-window,"Rolling time spent in mutually exclusive states, with bounded history and explicit pauses"
+2026-12-23T19:18:58.491803Z,reforge-lintian-go-control,0.1.0,0,0,,Check Debian Go package control templates for missing XS-Go-Import-Path and Static-Built-Using substitutions using Lintian rules.
+2026-12-23T19:19:53.351141Z,ferabido-trailer,0.1.4,0,0,https://github.com/ferabido/ferabido,"Trailers for ferabido: finding the trailer block of a message, trailer configuration and interpret-trailers processing"
+2026-12-23T19:19:59.477913Z,bald-resolve-extract-replay,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.

@@ -8,91 +8,101 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 18:21 UTC
+## Latest list — 2026-12-23 19:20 UTC
 
-New crates published between 2026-12-23 17:22 UTC and 2026-12-23 18:21 UTC.
+New crates published between 2026-12-23 18:21 UTC and 2026-12-23 19:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T18-21-02-78204Z.csv)
+[Full CSV](data/new-crates-2026-12-23T19-20-20-400799Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 17:23:03 | [tpt-nova-splat](https://crates.io/crates/tpt-nova-splat) | 0.1.0 | 0 | Gaussian Splat (3DGS) loading and collision proxy generation for TPT Nova |
-| 2026-12-23 17:24:48 | [rnaa](https://crates.io/crates/rnaa) | 0.6.0 | 0 | RNA-seq analysis of public or local cohorts in one Rust binary: download, trim,… |
-| 2026-12-23 17:24:50 | [diesel-aip-132-derive](https://crates.io/crates/diesel-aip-132-derive) | 0.1.0 | 0 | Derive macros for AIP-132 ordering with Diesel |
-| 2026-12-23 17:24:57 | [diesel-aip-132](https://crates.io/crates/diesel-aip-132) | 0.1.0 | 0 | Parse AIP-132 order_by strings and compile typed Diesel ORDER BY clauses |
-| 2026-12-23 17:28:38 | [keez-invoicing](https://crates.io/crates/keez-invoicing) | 0.2.1 | 0 | Async Rust client for the Keez invoicing API |
-| 2026-12-23 17:33:08 | [reforge-lintian-ancient-version](https://crates.io/crates/reforge-lintian-ancient-version) | 0.1.0 | 0 | Match Debian maintainer script version comparisons against historical changelog… |
-| 2026-12-23 17:33:09 | [guimauve](https://crates.io/crates/guimauve) | 0.1.0 | 0 | Inference server built on top of Burn and Axum |
-| 2026-12-23 17:33:36 | [tpt-nova-videocap](https://crates.io/crates/tpt-nova-videocap) | 0.1.0 | 0 | Video-to-ECS ingestion for TPT Nova: depth map + segmentation mask -> collision… |
-| 2026-12-23 17:34:05 | [indimq-codec](https://crates.io/crates/indimq-codec) | 0.1.0 | 0 | Zero-copy, no_std MQTT 3.1.1 and 5 packet codec |
-| 2026-12-23 17:34:11 | [kinetio-http-quic](https://crates.io/crates/kinetio-http-quic) | 0.2.0 | 0 | A sans-I/O QUIC server (RFC 9000). Cryptography by rustls. |
-| 2026-12-23 17:34:14 | [kinetio-http-codec](https://crates.io/crates/kinetio-http-codec) | 0.2.0 | 0 | Sans-I/O HTTP protocol state machines for kinetio-http. |
-| 2026-12-23 17:34:14 | [kinetio-http-protobuf](https://crates.io/crates/kinetio-http-protobuf) | 0.2.0 | 0 | Protocol Buffers wire format for kinetio-http, from scratch. |
-| 2026-12-23 17:34:15 | [kinetio-http-service](https://crates.io/crates/kinetio-http-service) | 0.2.0 | 0 | The Service and Layer traits for kinetio-http, without Send bounds. |
-| 2026-12-23 17:34:16 | [kinetio-http-h3](https://crates.io/crates/kinetio-http-h3) | 0.2.0 | 0 | Sans-I/O HTTP/3 (RFC 9114) and QPACK for kinetio-http, over kinetio-http-quic. |
-| 2026-12-23 17:34:18 | [indimq-client](https://crates.io/crates/indimq-client) | 0.1.0 | 0 | Async MQTT 3.1.1/5 client for Rust: auto-reconnect, offline queue, request/resp… |
-| 2026-12-23 17:34:58 | [saddler-coding-tools](https://crates.io/crates/saddler-coding-tools) | 0.4.0 | 0 | Read, Edit, Write, Glob, Grep and Bash as a saddler ToolHost, held to one direc… |
-| 2026-12-23 17:39:25 | [bails-template](https://crates.io/crates/bails-template) | 0.1.0 | 0 | The reader of Bails' HTML templates, shared by its macros and, in development,… |
-| 2026-12-23 17:39:28 | [bails-macros](https://crates.io/crates/bails-macros) | 0.1.0 | 0 | The compile-time macros of Bails: templates and lenses |
-| 2026-12-23 17:39:35 | [bails](https://crates.io/crates/bails) | 0.1.0 | 0 | A server-side component framework for Rust, after the ideas of Apache Wicket |
-| 2026-12-23 17:39:39 | [bails-test](https://crates.io/crates/bails-test) | 0.1.0 | 0 | A headless tester for Bails applications |
-| 2026-12-23 17:39:43 | [zru-validate](https://crates.io/crates/zru-validate) | 0.1.0 | 0 | Validation helpers for zru |
-| 2026-12-23 17:39:44 | [bails-axum](https://crates.io/crates/bails-axum) | 0.1.0 | 0 | Mounts a Bails application in Axum |
-| 2026-12-23 17:39:45 | [zru-schema](https://crates.io/crates/zru-schema) | 0.1.0 | 0 | Schema types for zru |
-| 2026-12-23 17:39:47 | [zru-codegen](https://crates.io/crates/zru-codegen) | 0.1.0 | 0 | Client codegen for zru |
-| 2026-12-23 17:39:48 | [zru-server](https://crates.io/crates/zru-server) | 0.1.0 | 0 | Server handling for zru |
-| 2026-12-23 17:39:50 | [zru](https://crates.io/crates/zru) | 0.1.0 | 0 | Zru library Re-Exports |
-| 2026-12-23 17:43:20 | [haus-fmt-net](https://crates.io/crates/haus-fmt-net) | 1.0.0 | 0 | @haus-fmt/net: URLs, email addresses and IP addresses (a haus schema package) |
-| 2026-12-23 17:44:08 | [reforge-lintian-helper-calls](https://crates.io/crates/reforge-lintian-helper-calls) | 0.1.0 | 0 | Find missing dpkg-maintscript-helper calls across Debian maintainer scripts usi… |
-| 2026-12-23 17:44:15 | [tpt-nova-agent-api](https://crates.io/crates/tpt-nova-agent-api) | 0.1.0 | 0 | Stable external-AI-agent control API for the TPT Nova engine (telemetry read +… |
-| 2026-12-23 17:44:30 | [infernix-gpu-admission](https://crates.io/crates/infernix-gpu-admission) | 0.1.0 | 0 | GPU admission probe and worker gate for shared desktop hosts |
-| 2026-12-23 17:44:35 | [ergonomics](https://crates.io/crates/ergonomics) | 0.0.0 | 0 | Focused Rust derives and attributes (placeholder release) |
-| 2026-12-23 17:44:37 | [ergonomics-macros](https://crates.io/crates/ergonomics-macros) | 0.0.0 | 0 | Procedural macros for the ergonomics library (placeholder release) |
-| 2026-12-23 17:47:23 | [smashat](https://crates.io/crates/smashat) | 0.1.0 | 0 | Case-insensitive compression for individual email addresses: a dependency-free… |
-| 2026-12-23 17:49:59 | [bails-actix](https://crates.io/crates/bails-actix) | 0.1.0 | 0 | Mounts a Bails application in actix-web |
-| 2026-12-23 17:54:57 | [tpt-nova-sample-game](https://crates.io/crates/tpt-nova-sample-game) | 0.1.0 | 0 | End-to-end sample game demonstrating the full TPT Nova pipeline (ECS + physics… |
-| 2026-12-23 17:55:08 | [reforge-lintian-direct-init](https://crates.io/crates/reforge-lintian-direct-init) | 0.1.0 | 0 | Locate direct SysV init calls in Debian maintainer scripts using Lintian invoke… |
-| 2026-12-23 17:55:45 | [figaro](https://crates.io/crates/figaro) | 0.0.1 | 0 | Figaro: an open-source computer-use agent for macOS and Windows. The full sourc… |
-| 2026-12-23 17:59:33 | [indimq](https://crates.io/crates/indimq) | 0.1.0 | 0 | Embeddable, lightweight, high-throughput MQTT 3.1.1/5 broker |
-| 2026-12-23 17:59:50 | [indimq-cli](https://crates.io/crates/indimq-cli) | 0.1.0 | 0 | Command-line MQTT client: publish, subscribe and request/response (like mosquit… |
-| 2026-12-23 17:59:58 | [indimq-auth](https://crates.io/crates/indimq-auth) | 0.1.0 | 0 | Authentication and dynamic ACL plugin for IndiMQ |
-| 2026-12-23 18:00:02 | [indimq-http](https://crates.io/crates/indimq-http) | 0.1.0 | 0 | Small HTTP/1.1 server and client with TLS for IndiMQ plugins (MCP, dashboard, w… |
-| 2026-12-23 18:00:08 | [indimq-connectors](https://crates.io/crates/indimq-connectors) | 0.1.0 | 0 | Egress connectors for indimq: MQTT bridge, HTTP webhook, file sink |
-| 2026-12-23 18:00:13 | [bails-poem](https://crates.io/crates/bails-poem) | 0.1.0 | 0 | Mounts a Bails application in Poem |
-| 2026-12-23 18:00:39 | [rustylab](https://crates.io/crates/rustylab) | 0.1.0 | 0 | Reading and editing FontLab files, with everything else in them left as it is |
-| 2026-12-23 18:00:41 | [kinetio-http-io](https://crates.io/crates/kinetio-http-io) | 0.2.0 | 0 | kinetio connection drivers and the server for kinetio-http. The only kinetio-ht… |
-| 2026-12-23 18:00:43 | [kinetio-http-grpc](https://crates.io/crates/kinetio-http-grpc) | 0.2.0 | 0 | gRPC over kinetio-http's HTTP/2, from scratch. |
-| 2026-12-23 18:00:45 | [kinetio-http](https://crates.io/crates/kinetio-http) | 0.2.0 | 0 | A thread-per-core HTTP framework on the kinetio runtime. |
-| 2026-12-23 18:04:50 | [tenzan](https://crates.io/crates/tenzan) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
-| 2026-12-23 18:04:53 | [tenzan-sys](https://crates.io/crates/tenzan-sys) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
-| 2026-12-23 18:04:56 | [tenzan-core](https://crates.io/crates/tenzan-core) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
-| 2026-12-23 18:05:00 | [tenzan-runtime](https://crates.io/crates/tenzan-runtime) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
-| 2026-12-23 18:05:03 | [tenzan-cpu](https://crates.io/crates/tenzan-cpu) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
-| 2026-12-23 18:05:43 | [reforge-lintian-field-views](https://crates.io/crates/reforge-lintian-field-views) | 0.1.0 | 0 | Read a Debian Deb822 field as trimmed bytes, unfolded content, multiline text a… |
-| 2026-12-23 18:06:31 | [heapdex](https://crates.io/crates/heapdex) | 0.1.0 | 0 | Indexed priority queues for Rust: change priority and remove by item. A drop-in… |
-| 2026-12-23 18:09:28 | [bald-llvm-irsymtab-check](https://crates.io/crates/bald-llvm-irsymtab-check) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 18:10:27 | [indimq-sparkplug](https://crates.io/crates/indimq-sparkplug) | 0.1.0 | 0 | Sparkplug B plugin for IndiMQ: decoding, state tracking, sequence checks, UNS m… |
-| 2026-12-23 18:10:29 | [bails-rocket](https://crates.io/crates/bails-rocket) | 0.1.0 | 0 | Mounts a Bails application in Rocket |
-| 2026-12-23 18:12:41 | [bald-elf-replace-winners](https://crates.io/crates/bald-elf-replace-winners) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 18:12:46 | [bald-input-parse-tables](https://crates.io/crates/bald-input-parse-tables) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 18:12:50 | [bald-layout-bin-constructors](https://crates.io/crates/bald-layout-bin-constructors) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 18:12:53 | [bald-output-apply-x86-64-section](https://crates.io/crates/bald-output-apply-x86-64-section) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 18:12:56 | [bald-output-program-headers](https://crates.io/crates/bald-output-program-headers) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 18:15:24 | [dubu-cubecl-common](https://crates.io/crates/dubu-cubecl-common) | 0.12.0-pre.4.dubu.1 | 0 | Common crate for CubeCL |
-| 2026-12-23 18:15:30 | [nanoflash-web-usb](https://crates.io/crates/nanoflash-web-usb) | 0.3.2 | 0 | The USB transport of the browser for nanoflash, over WebUSB. |
-| 2026-12-23 18:15:34 | [nanoflash-session](https://crates.io/crates/nanoflash-session) | 0.3.2 | 0 | Scripted serial sessions for nanoflash: send text, wait for a regular expressio… |
-| 2026-12-23 18:15:36 | [nanoflash-picoboot](https://crates.io/crates/nanoflash-picoboot) | 0.3.2 | 0 | The PICOBOOT backend for nanoflash: the USB interface of the boot ROM of the RP… |
-| 2026-12-23 18:15:37 | [tenzan-cuda](https://crates.io/crates/tenzan-cuda) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
-| 2026-12-23 18:16:12 | [reforge-lintian-human-bytes](https://crates.io/crates/reforge-lintian-human-bytes) | 0.1.0 | 0 | Format byte counts like Debian Lintian memory diagnostics, including unit thres… |
-| 2026-12-23 18:19:18 | [dubu-cubecl-macros](https://crates.io/crates/dubu-cubecl-macros) | 0.12.0-pre.4.dubu.1 | 0 | Procedural macros for CubeCL |
-| 2026-12-23 18:19:44 | [dubu-cubecl-zspace](https://crates.io/crates/dubu-cubecl-zspace) | 0.12.0-pre.4.dubu.1 | 0 | CubeCL ZSpace Library. |
-| 2026-12-23 18:19:58 | [bald-output-section-headers](https://crates.io/crates/bald-output-section-headers) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 18:20:03 | [rtemis-r8-parser](https://crates.io/crates/rtemis-r8-parser) | 0.7.0 | 0 | The parser of R8's rule text, with its operators, its bounds, and the rules of… |
-| 2026-12-23 18:20:07 | [dubu-cubecl-macros-internal](https://crates.io/crates/dubu-cubecl-macros-internal) | 0.12.0-pre.4.dubu.1 | 0 | Internal procedural macros for CubeCL |
-| 2026-12-23 18:20:19 | [openfood-types](https://crates.io/crates/openfood-types) | 0.1.0 | 0 | Common data model types for the OpenFood SDK. |
-| 2026-12-23 18:20:44 | [bails-salvo](https://crates.io/crates/bails-salvo) | 0.1.0 | 0 | Mounts a Bails application in Salvo |
-| 2026-12-23 18:20:45 | [indimq-rules](https://crates.io/crates/indimq-rules) | 0.1.0 | 0 | SQL-like rule engine plugin for indimq |
-| 2026-12-23 18:21:00 | [dubu-cubecl-environment](https://crates.io/crates/dubu-cubecl-environment) | 0.12.0-pre.4.dubu.1 | 0 | Environment configuration, persistence, named environments, bundles and build r… |
+| 2026-12-23 18:21:16 | [openfood-provider](https://crates.io/crates/openfood-provider) | 0.1.0 | 0 | Provider contracts for the OpenFood SDK |
+| 2026-12-23 18:21:21 | [ind-io](https://crates.io/crates/ind-io) | 0.1.0 | 0 | Capability-based device control for IoT and building automation, with no_std tr… |
+| 2026-12-23 18:22:25 | [openfood-core](https://crates.io/crates/openfood-core) | 0.1.0 | 0 | Provider-independent orchestration for the OpenFood SDK |
+| 2026-12-23 18:23:04 | [dubu-cubecl-ir](https://crates.io/crates/dubu-cubecl-ir) | 0.12.0-pre.4.dubu.1 | 0 | Intermediate representation for CubeCL |
+| 2026-12-23 18:23:14 | [openfood](https://crates.io/crates/openfood) | 0.1.0 | 0 | Provider-independent Rust SDK for food and nutrition data |
+| 2026-12-23 18:24:02 | [openfood-off](https://crates.io/crates/openfood-off) | 0.1.0 | 0 | Open Food Facts provider for OpenFood SDK |
+| 2026-12-23 18:26:11 | [tenzan-sim](https://crates.io/crates/tenzan-sim) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
+| 2026-12-23 18:26:33 | [reforge-lintian-git-version](https://crates.io/crates/reforge-lintian-git-version) | 0.1.0 | 0 | Reproduce Debian Lintian checkout version labels from saved git describe output… |
+| 2026-12-23 18:26:49 | [trello-wrapper](https://crates.io/crates/trello-wrapper) | 0.3.0 | 0 | Command-line client for the Trello REST API |
+| 2026-12-23 18:27:31 | [ft891-cat](https://crates.io/crates/ft891-cat) | 0.1.1 | 0 | Clean-room no_std Tier-2 FT-891 CAT command encoder and streaming response pars… |
+| 2026-12-23 18:27:31 | [ft891-head](https://crates.io/crates/ft891-head) | 0.1.1 | 0 | Clean-room no_std Rust SDK for the Yaesu FT-891 MAIN <-> PANEL serial protocol |
+| 2026-12-23 18:27:35 | [ft891-radiosim](https://crates.io/crates/ft891-radiosim) | 0.1.1 | 0 | Self-contained Rust test harness wrapping the MIT RadioSim H8SX simulator for t… |
+| 2026-12-23 18:27:36 | [ft891-tft-ui](https://crates.io/crates/ft891-tft-ui) | 0.1.1 | 0 | Clean-room no_std embedded-graphics 320x240 color TFT renderer for custom FT-89… |
+| 2026-12-23 18:29:44 | [dw3110](https://crates.io/crates/dw3110) | 0.1.0 | 0 | Async driver for the Qorvo DW3110 UWB transceiver |
+| 2026-12-23 18:29:46 | [dwm3001c](https://crates.io/crates/dwm3001c) | 0.1.0 | 0 | Board support crate for the Qorvo DWM3001C UWB module |
+| 2026-12-23 18:29:48 | [dwm3001cdk](https://crates.io/crates/dwm3001cdk) | 0.1.0 | 0 | Board support crate for the Qorvo DWM3001CDK development kit |
+| 2026-12-23 18:29:57 | [bald-pe-incr-symtab-owners](https://crates.io/crates/bald-pe-incr-symtab-owners) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 18:31:00 | [bails-sqlx](https://crates.io/crates/bails-sqlx) | 0.1.0 | 0 | Keeps Bails' page states and sessions in a SQL database: SQLite, PostgreSQL, or… |
+| 2026-12-23 18:31:01 | [indimq-config](https://crates.io/crates/indimq-config) | 0.1.0 | 0 | Listener and cluster definitions for IndiMQ, editable at runtime and saved to r… |
+| 2026-12-23 18:31:25 | [octobit-lint](https://crates.io/crates/octobit-lint) | 0.5.0 | 0 | Pixel art lint rules of octo-lib, a deterministic pixel art engine: simple rule… |
+| 2026-12-23 18:31:26 | [octobit-pixel](https://crates.io/crates/octobit-pixel) | 0.5.0 | 0 | Pixel art algorithms of octo-lib, a deterministic pixel art engine: downscaling… |
+| 2026-12-23 18:31:40 | [dubu-cubecl-monitoring](https://crates.io/crates/dubu-cubecl-monitoring) | 0.12.0-pre.4.dubu.1 | 0 | How busy a CubeCL device is, by the counter its card's driver or its platform k… |
+| 2026-12-23 18:34:19 | [kelva-bms](https://crates.io/crates/kelva-bms) | 0.0.1 | 0 | Read-only client for the API of a Kelva BMS site node (open building automation… |
+| 2026-12-23 18:36:11 | [bwip-net](https://crates.io/crates/bwip-net) | 0.1.1 | 0 | Sondes ICMP sans privilèges (écho, TTL, ne pas fragmenter) pour Linux, macOS et… |
+| 2026-12-23 18:36:13 | [bwip-core](https://crates.io/crates/bwip-core) | 0.1.1 | 0 | Mesures de bwip : débit, latence au repos et sous charge, DNS, perte, tracerout… |
+| 2026-12-23 18:36:15 | [bwip](https://crates.io/crates/bwip) | 0.1.1 | 0 | Test de débit et diagnostic réseau, dans le terminal et le navigateur |
+| 2026-12-23 18:36:46 | [tenzan-cli](https://crates.io/crates/tenzan-cli) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
+| 2026-12-23 18:37:02 | [reforge-lintian-tag-metadata](https://crates.io/crates/reforge-lintian-tag-metadata) | 0.1.0 | 0 | Interpret Debian Lintian tag headers, including severity codes, namespaced tags… |
+| 2026-12-23 18:38:50 | [openfood-usda](https://crates.io/crates/openfood-usda) | 0.1.0 | 0 | USDA FoodData Central provider for the OpenFood SDK |
+| 2026-12-23 18:39:08 | [ferabido-bundle](https://crates.io/crates/ferabido-bundle) | 0.1.4 | 0 | ferabido: bundle files (git bundle) and bundle lists (bundle URIs) |
+| 2026-12-23 18:39:12 | [ferabido-index](https://crates.io/crates/ferabido-index) | 0.1.4 | 0 | Index (staging area) file format for ferabido |
+| 2026-12-23 18:39:15 | [ferabido-messages](https://crates.io/crates/ferabido-messages) | 0.1.4 | 0 | ferabido: conventions of user-visible messages (fatal/error/warning/hint) and t… |
+| 2026-12-23 18:39:19 | [ferabido-progress](https://crates.io/crates/ferabido-progress) | 0.1.4 | 0 | Progress meters (drawn through a message sink), and the progress, message and c… |
+| 2026-12-23 18:39:23 | [ferabido-remote](https://crates.io/crates/ferabido-remote) | 0.1.4 | 0 | ferabido: URLs, refspecs and remote configuration |
+| 2026-12-23 18:40:00 | [bald-pe-output-field](https://crates.io/crates/bald-pe-output-field) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-23 18:40:13 | [spanshot](https://crates.io/crates/spanshot) | 0.1.0 | 0 | Compact folded span trees and before/after trace diffs for tracing-subscriber |
+| 2026-12-23 18:41:17 | [bails-redis](https://crates.io/crates/bails-redis) | 0.1.0 | 0 | Keeps Bails' page states and sessions in Redis, on one node or a cluster, and c… |
+| 2026-12-23 18:41:25 | [indimq-dashboard](https://crates.io/crates/indimq-dashboard) | 0.1.0 | 0 | Web dashboard (REST API + embedded UI) for the IndiMQ broker |
+| 2026-12-23 18:42:24 | [dubu-cubecl-opt](https://crates.io/crates/dubu-cubecl-opt) | 0.12.0-pre.4.dubu.1 | 0 | Compiler optimizations for CubeCL |
+| 2026-12-23 18:47:20 | [tenzan-capi](https://crates.io/crates/tenzan-capi) | 0.0.0 | 0 | Reserved for tenzan, a computer algebra library. This version is an empty place… |
+| 2026-12-23 18:47:35 | [reforge-lintian-display-level](https://crates.io/crates/reforge-lintian-display-level) | 0.1.0 | 0 | Apply Debian Lintian display constraints in order and inspect the resulting tag… |
+| 2026-12-23 18:48:56 | [crmath](https://crates.io/crates/crmath) | 1.0.0 | 0 | Correctly rounded f32 and f64 math in pure Rust: the same bits on every target,… |
+| 2026-12-23 18:49:31 | [ferabido-repo](https://crates.io/crates/ferabido-repo) | 0.1.4 | 0 | ferabido: repository discovery, layout, format version and extensions |
+| 2026-12-23 18:50:00 | [bald-pe-reloc-field](https://crates.io/crates/bald-pe-reloc-field) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-23 18:51:26 | [bails-crudifier](https://crates.io/crates/bails-crudifier) | 0.1.0 | 0 | Generates an admin application on Bails from a PostgreSQL database |
+| 2026-12-23 18:51:43 | [indimq-mcp](https://crates.io/crates/indimq-mcp) | 0.1.0 | 0 | Model Context Protocol (MCP) server plugin for IndiMQ |
+| 2026-12-23 18:53:15 | [dubu-cubecl-runtime](https://crates.io/crates/dubu-cubecl-runtime) | 0.12.0-pre.4.dubu.1 | 0 | The runtime API of CubeCL: clients, devices, handles and everything a kernel la… |
+| 2026-12-23 18:54:46 | [laravel-rust-sms](https://crates.io/crates/laravel-rust-sms) | 0.1.0 | 0 | SMS, voice OTP and messenger delivery for Laravel for Rust applications: gatewa… |
+| 2026-12-23 18:56:22 | [octomap-core](https://crates.io/crates/octomap-core) | 0.1.0 | 0 | Pure Rust #![no_std] + alloc cache-linear Morton-coded 3D probabilistic occupan… |
+| 2026-12-23 18:56:24 | [octomap-cli](https://crates.io/crates/octomap-cli) | 0.1.0 | 0 | Drop-in CLI tool for octomap-rs (graph2tree, benchmark, inspect, convert) |
+| 2026-12-23 18:56:30 | [isotrip-convert](https://crates.io/crates/isotrip-convert) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-convert trusted publishing |
+| 2026-12-23 18:56:44 | [isotrip-ledger](https://crates.io/crates/isotrip-ledger) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-ledger trusted publishing |
+| 2026-12-23 18:57:05 | [dates-query](https://crates.io/crates/dates-query) | 0.1.0 | 0 | Query dates in plain words, such as the last Friday in December 2026 |
+| 2026-12-23 18:58:05 | [reforge-lintian-vendor-list](https://crates.io/crates/reforge-lintian-vendor-list) | 0.1.0 | 0 | Resolve ordered Debian Lintian keyword lists with vendor conditions, parent imp… |
+| 2026-12-23 18:59:38 | [ferabido-rerere](https://crates.io/crates/ferabido-rerere) | 0.1.4 | 0 | Reuse recorded conflict resolutions (git rerere) for ferabido: conflict normali… |
+| 2026-12-23 18:59:58 | [bald-ppc64-toc-plan](https://crates.io/crates/bald-ppc64-toc-plan) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 19:01:04 | [isotrip-derive](https://crates.io/crates/isotrip-derive) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-derive trusted publishing |
+| 2026-12-23 19:01:08 | [isotrip-value](https://crates.io/crates/isotrip-value) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-value trusted publishing |
+| 2026-12-23 19:01:11 | [isotrip-json](https://crates.io/crates/isotrip-json) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-json trusted publishing |
+| 2026-12-23 19:01:58 | [indimq-mqttsn](https://crates.io/crates/indimq-mqttsn) | 0.1.0 | 0 | MQTT-SN v1.2 gateway (UDP) for the IndiMQ broker |
+| 2026-12-23 19:02:58 | [antilia-widgets](https://crates.io/crates/antilia-widgets) | 0.1.0 | 0 | Antilia Widgets for Rust: the components of Advanced Widgets on Bails pages, re… |
+| 2026-12-23 19:03:33 | [bragd-analysis](https://crates.io/crates/bragd-analysis) | 0.1.0 | 0 | Board-game analysis without a board: the protocols engines speak (UCI, USI, UCC… |
+| 2026-12-23 19:04:12 | [dubu-cubecl-core](https://crates.io/crates/dubu-cubecl-core) | 0.12.0-pre.4.dubu.1 | 0 | CubeCL core create |
+| 2026-12-23 19:06:05 | [tickme](https://crates.io/crates/tickme) | 1.15.0 | 0 | A simple Todo App written in Rust inspired by tsoding/todo-rs |
+| 2026-12-23 19:06:08 | [isotrip-markdown](https://crates.io/crates/isotrip-markdown) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-markdown trusted publishing |
+| 2026-12-23 19:06:12 | [hollow-native-derive](https://crates.io/crates/hollow-native-derive) | 0.1.0 | 0 | #[derive(Hollow)] for hollow-native: Rust types mapped to Netflix Hollow types |
+| 2026-12-23 19:06:15 | [hollow-native](https://crates.io/crates/hollow-native) | 0.1.0 | 0 | A native Rust implementation of Netflix Hollow: reads and writes the blobs Java… |
+| 2026-12-23 19:08:35 | [reforge-lintian-usr-share](https://crates.io/crates/reforge-lintian-usr-share) | 0.1.0 | 0 | Preview Debian Lintian’s architecture-dependent package size hint from regular… |
+| 2026-12-23 19:08:43 | [agent-harness-adk](https://crates.io/crates/agent-harness-adk) | 0.3.0 | 0 | A fast, lightweight harness for building production AI agents: agents, tools, s… |
+| 2026-12-23 19:09:46 | [ferabido-submodule](https://crates.io/crates/ferabido-submodule) | 0.1.4 | 0 | Submodules for ferabido: .gitmodules parsing, submodule.<name>.* settings, name… |
+| 2026-12-23 19:09:59 | [bald-ppc64-tocs](https://crates.io/crates/bald-ppc64-tocs) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-23 19:10:07 | [pdfty](https://crates.io/crates/pdfty) | 0.1.0 | 0 | Nifty PDFs in pure Rust: read, render, extract text, edit and write |
+| 2026-12-23 19:10:11 | [pdfty-cli](https://crates.io/crates/pdfty-cli) | 0.1.0 | 0 | Inspect, check, rewrite, merge and split PDFs from the command line |
+| 2026-12-23 19:12:51 | [indimqd](https://crates.io/crates/indimqd) | 0.1.0 | 0 | IndiMQ MQTT broker daemon: clustering, persistence, rule engine, Sparkplug B, d… |
+| 2026-12-23 19:13:12 | [degenview-mql](https://crates.io/crates/degenview-mql) | 0.1.0 | 0 | A clean-room MQL5 indicator engine for DegenView: preprocessor, parser, type ch… |
+| 2026-12-23 19:14:12 | [huayapi](https://crates.io/crates/huayapi) | 0.1.0 | 0 | Rust client and callback server toolkit for the Huay Partner API |
+| 2026-12-23 19:15:02 | [dubu-cubecl-server](https://crates.io/crates/dubu-cubecl-server) | 0.12.0-pre.4.dubu.1 | 0 | Toolkit for implementing a CubeCL runtime: memory pools, streams, drivers and t… |
+| 2026-12-23 19:15:07 | [slashbuilder-presenter-consent](https://crates.io/crates/slashbuilder-presenter-consent) | 0.1.0 | 0 | Structured consent for the BenixOS presenter: the fields a signer sends, their… |
+| 2026-12-23 19:15:15 | [slashbuilder-presenter-trust](https://crates.io/crates/slashbuilder-presenter-trust) | 0.1.0 | 0 | The BenixOS household trust objects and the checks over them: owner-signed rost… |
+| 2026-12-23 19:15:32 | [slashbuilder-presenter-lan](https://crates.io/crates/slashbuilder-presenter-lan) | 0.1.0 | 0 | The BenixOS peer link over the LAN: mutual TLS 1.3 where a device's identity is… |
+| 2026-12-23 19:16:09 | [isotrip-mime](https://crates.io/crates/isotrip-mime) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-mime trusted publishing |
+| 2026-12-23 19:16:32 | [audioland-core](https://crates.io/crates/audioland-core) | 0.1.0 | 0 | Audioland core library |
+| 2026-12-23 19:17:50 | [slash-hash](https://crates.io/crates/slash-hash) | 0.1.0 | 0 | Checked, canonical IPv6 and IPv4 keys for hash maps |
+| 2026-12-23 19:18:41 | [state-window](https://crates.io/crates/state-window) | 0.1.0 | 0 | Rolling time spent in mutually exclusive states, with bounded history and expli… |
+| 2026-12-23 19:18:58 | [reforge-lintian-go-control](https://crates.io/crates/reforge-lintian-go-control) | 0.1.0 | 0 | Check Debian Go package control templates for missing XS-Go-Import-Path and Sta… |
+| 2026-12-23 19:19:53 | [ferabido-trailer](https://crates.io/crates/ferabido-trailer) | 0.1.4 | 0 | Trailers for ferabido: finding the trailer block of a message, trailer configur… |
+| 2026-12-23 19:19:59 | [bald-resolve-extract-replay](https://crates.io/crates/bald-resolve-extract-replay) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
 
 ## Data source
 
