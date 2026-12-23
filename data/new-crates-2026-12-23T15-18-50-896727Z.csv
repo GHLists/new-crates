@@ -1,0 +1,84 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T14:19:41.216932Z,format198x-amstrad-cpc-bas,0.1.0,0,0,https://github.com/format198x/format198x,"Amstrad CPC Locomotive BASIC 1.0 and 1.1 — tokenise numbered text listings into stored program bytes, and list them as the CPC does."
+2026-12-23T14:21:29.614736Z,microsim-board,0.1.0,0,0,https://github.com/microsim-project/microsim,"Boards for Microsim, built from their netlists with parts from a catalogue"
+2026-12-23T14:21:43.148494Z,reforge-lintian-binary-architecture,0.1.0,0,0,,"Check parsed Architecture values in built Debian packages for wildcard, multiplicity, dictionary and documentation diagnostics."
+2026-12-23T14:21:54.804918Z,specquake,0.5.0,0,0,https://github.com/dehghandehnaviamin/specquake,"OpenAPI diff tool that detects breaking changes between two OpenAPI 3.0 or 3.1 specifications, with HTML, SARIF, and terminal reports"
+2026-12-23T14:25:18.355926Z,swarmed-serve,0.4.39,0,0,https://github.com/ryckakas/swarmed,Swarmed's server for a browser elsewhere on the tailnet: HTTP over swarmed-core
+2026-12-23T14:30:43.449825Z,stabia-core,0.1.2,0,0,https://github.com/francescopaolopassaro/Stabia,"Engine of the Stabia coding agent: agent loop, permissions, tools, providers, memory, privacy"
+2026-12-23T14:30:46.923535Z,stabia-ui,0.1.2,0,0,https://github.com/francescopaolopassaro/Stabia,"Stabia, a coding agent for the terminal, with Microsoft Agent 365 support"
+2026-12-23T14:30:52.936939Z,mxr-sdk,0.6.369,0,0,https://github.com/planetaryescape/mxr,"Rust SDK for the mxr mail daemon: read, search, send and organise mail from your own app"
+2026-12-23T14:31:50.000133Z,microsim-rp,0.1.0,0,0,https://github.com/microsim-project/microsim,Raspberry Pi microcontrollers for Microsim: the RP2040
+2026-12-23T14:32:04.321584Z,lns-sandbox-state-contract,0.143.0,0,0,https://github.com/lensapp/lens-sandbox,"The state of a sandbox in the LNS Fleet API that other owners name: a reference to a sandbox, its state and isolation, why it stopped, the signals, fields and events of a sandbox, and its move resour…"
+2026-12-23T14:33:08.494278Z,reforge-lintian-obsolete-sites,0.1.0,0,0,,Find obsolete host references in Debian packaging text using Lintian matching rules and a supplied site list.
+2026-12-23T14:36:09.798797Z,sqll-core-macros,1.0.0,0,0,https://github.com/udoprog/sqll,Derives for the traits of sqll-core
+2026-12-23T14:36:20.900145Z,sqll-core,1.0.0,0,0,https://github.com/udoprog/sqll,"Stable traits for converting types to and from SQLite values, used by sqll"
+2026-12-23T14:36:49.636729Z,localrig,0.0.0,0,0,https://github.com/ti-colinthomas/localrig,Local agentic AI harness for local models (placeholder — see GitHub for status)
+2026-12-23T14:36:54.300904Z,localrig-core,0.0.0,0,0,https://github.com/ti-colinthomas/localrig,UI-agnostic core for localrig (placeholder — see GitHub for status)
+2026-12-23T14:36:58.893277Z,localrig-server,0.0.0,0,0,https://github.com/ti-colinthomas/localrig,Axum server for localrig (placeholder — see GitHub for status)
+2026-12-23T14:41:07.463129Z,lns-fleet-caller-contract,0.143.0,0,0,https://github.com/lensapp/lens-sandbox,"Who calls a fleet, as the transport of the request proved it, and what the Hub signs of an automation that calls"
+2026-12-23T14:41:08.146061Z,lns-fleet-update-contract,0.143.0,0,0,https://github.com/lensapp/lens-sandbox,"The update of a fleet's LNS in the LNS Fleet API: the plan of an update, its state, and what it did to the sandboxes that ran"
+2026-12-23T14:41:30.250012Z,microsim-stm32,0.1.0,0,0,https://github.com/microsim-project/microsim,"STM32 microcontrollers for Microsim: the STM32C031, STM32G071 and STM32F303"
+2026-12-23T14:42:56.190511Z,ext4kit,0.1.0,0,0,https://github.com/redhat-developer/ext4kit,"Build and edit ext4 filesystem images without Linux, and track their contents in git"
+2026-12-23T14:42:58.069907Z,ext4kit-cli,0.1.0,0,0,https://github.com/redhat-developer/ext4kit,Command-line interface for ext4kit
+2026-12-23T14:43:39.496108Z,reforge-lintian-po-debconf,0.1.0,0,0,,Check Debian debconf template text for missing translation markers and translator notes with Lintian line diagnostics.
+2026-12-23T14:44:48.077371Z,ctl-macros,0.9.0-rc.10,0,0,https://github.com/victor-software-house/ctl-core,"Error-recovering compile-time DSL proc-macros (skill!, topic!, doc!, text!) for ctl-core"
+2026-12-23T14:47:00.438941Z,dockspace_host,0.11.0,0,0,https://github.com/Latias94/dockspace,"Toolkit-independent session, close, drop and input coordination for dockspace hosts"
+2026-12-23T14:49:31.575195Z,rs-loxone-mqtt,0.1.0,0,0,https://github.com/JoDehli/rs-loxone,MQTT bridge for rs-loxone: publishes Loxone states and forwards commands from MQTT.
+2026-12-23T14:52:11.172578Z,graphlink-jira,0.3.0,0,0,https://github.com/chedim/graphlink,"graphlink-jira: the issues of a Jira site as entities of a GraphLink seat: watch, read, edit, comment, move (docs/jira.md)"
+2026-12-23T14:52:11.705697Z,graphlink-lsp,0.3.0,0,0,https://github.com/chedim/graphlink,graphlink-lsp: language servers (LSP over stdio) as a GraphLink peer: a watched file's diagnostics and outline as entities of the seat (docs/lsp.md)
+2026-12-23T14:52:36.426116Z,agentvetted-core,1.0.0,0,0,https://github.com/abdulhaseeb-dharwa/agentvetted,"Evidence, error and policy decision types shared by the agentvetted crates"
+2026-12-23T14:53:29.375699Z,cargo-ferroboot,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,"Project generator for ferroboot: `cargo ferroboot new my-app --with web,actuator,postgres`."
+2026-12-23T14:53:30.159035Z,ferroboot-core,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,"Core of ferroboot: layered configuration, dependency injection, plugins and application lifecycle."
+2026-12-23T14:53:30.826517Z,ferroboot-macros,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,Derive macros for ferroboot: Component and ConfigSection.
+2026-12-23T14:53:33.503468Z,agentvetted-card,1.0.0,0,0,https://github.com/abdulhaseeb-dharwa/agentvetted,"A2A Agent Card validation, normalization and canonical hashing for agentvetted"
+2026-12-23T14:53:33.680346Z,ferroboot-sqlx,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,"Database starter for ferroboot: sqlx connection pool, migrations and health indicator."
+2026-12-23T14:53:34.051827Z,ferroboot-web,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,"Web starter for ferroboot: axum server, injection extractor, problem+json errors and configurable middleware."
+2026-12-23T14:53:45.497153Z,agentvetted-claim,1.0.0,0,0,https://github.com/abdulhaseeb-dharwa/agentvetted,Check the agent named in a User-Agent header against its vendor's published IP ranges or reverse DNS
+2026-12-23T14:54:05.298968Z,reforge-lintian-section-field,0.1.0,0,0,,"Check Debian Section fields for archive, installer, debug and transitional package diagnostics using Lintian rules."
+2026-12-23T14:54:12.476221Z,agentvetted-fetch,1.0.0,0,0,https://github.com/abdulhaseeb-dharwa/agentvetted,Safe HTTPS fetcher with SSRF defences for agentvetted
+2026-12-23T14:54:24.738012Z,agentvetted-origin,1.0.0,0,0,https://github.com/abdulhaseeb-dharwa/agentvetted,Per-agent card and endpoint origin checks for agentvetted
+2026-12-23T14:56:12.97364Z,sled-harness,0.0.2,0,0,,sled-harness command-line
+2026-12-23T15:01:25.699476Z,microsim-msp430,0.1.0,0,0,https://github.com/microsim-project/microsim,MSP430 CPU core and chips for Microsim: the MSP430G2553 and MSP430FR2433
+2026-12-23T15:01:46.91741Z,microsim-py32,0.1.0,0,0,https://github.com/microsim-project/microsim,"Puya PY32 microcontrollers for Microsim: the PY32F030, PY32F003, PY32F002A, PY32F002B and PY32F002B-C"
+2026-12-23T15:02:43.274484Z,zvado_cert,0.1.0,0,0,https://github.com/viktor111/zvado_cert,"zcert: scan TLS endpoints and report certificate expiry, trust, hostname match and key possession"
+2026-12-23T15:04:17.940893Z,navmd,0.1.0,0,0,https://github.com/rodorgas/navmd,Browse and read a folder of markdown files in the web browser
+2026-12-23T15:04:20.592898Z,lns-volume-refusal-contract,0.143.0,0,0,https://github.com/lensapp/lens-sandbox,"Why a fleet of the LNS Fleet API refuses a volume, as facts a client words, and the problem that carries them"
+2026-12-23T15:04:21.851408Z,lns-fleet-operation-refusal,0.143.0,0,0,https://github.com/lensapp/lens-sandbox,"Why a cluster fleet answers an operation with a problem instead of its result: the code, the words, and the facts a client words it from, as the area of the Fleet API answers them."
+2026-12-23T15:04:22.374618Z,candler-schemas,0.18.1,0,0,https://github.com/CrackingShells/Candler,Rust types and JSON Schema files of the records Candler writes and reads
+2026-12-23T15:04:25.181038Z,candler-harness,0.26.0,0,0,https://github.com/CrackingShells/Candler,Interface between Candler and an agent harness: the driver and trace reader traits
+2026-12-23T15:04:27.252014Z,candler-harness-claude-code,0.26.0,0,0,https://github.com/CrackingShells/Candler,Claude Code driver and trace reader for Candler
+2026-12-23T15:04:29.481525Z,candler-harness-opencode,0.26.0,0,0,https://github.com/CrackingShells/Candler,OpenCode driver and trace readers for Candler
+2026-12-23T15:04:32.991366Z,candler-core,0.26.0,0,0,https://github.com/CrackingShells/Candler,"Core library of Candler: resolve, run, store, grade and compare experiments on LLM agents"
+2026-12-23T15:04:42.89012Z,reforge-lintian-mail-contact,0.1.0,0,0,,Review a parsed Debian package contact for Lintian diagnostics including QA group spelling and obsolete mailing lists.
+2026-12-23T15:05:05.84952Z,ferroboot-actuator,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,"Production endpoints for ferroboot: health, liveness/readiness, info, Prometheus metrics and more."
+2026-12-23T15:07:01.427211Z,actimate,0.2.0,0,0,https://github.com/actimatehq/actimate-cli,"Command-line tools for Actimate tasks, habits, notes, goals, reminders and focus."
+2026-12-23T15:07:56.431377Z,oviyan-core,0.0.0,0,0,https://github.com/Naveen2070/oviyan,Placeholder. The first release is 0.1.0.
+2026-12-23T15:07:59.766941Z,oviyan-export,0.0.0,0,0,https://github.com/Naveen2070/oviyan,Placeholder. The first release is 0.1.0.
+2026-12-23T15:08:03.04907Z,oviyan-ffi,0.0.0,0,0,https://github.com/Naveen2070/oviyan,Placeholder. The first release is 0.1.0.
+2026-12-23T15:08:55.538854Z,frieze-macros,0.1.0,0,0,https://github.com/x7c1/frieze,Proc-macro derives for frieze.
+2026-12-23T15:08:56.327503Z,frieze-model,0.1.0,0,0,https://github.com/x7c1/frieze,Domain types with invariants for frieze.
+2026-12-23T15:08:56.996673Z,frieze-openapi,0.1.0,0,0,https://github.com/x7c1/frieze,Plain Rust representation of the OpenAPI Specification.
+2026-12-23T15:08:59.145463Z,frieze,0.1.0,0,0,https://github.com/x7c1/frieze,Generate OpenAPI Schema Objects from Rust types via proc-macros.
+2026-12-23T15:08:59.762996Z,frieze-usecase,0.1.0,0,0,https://github.com/x7c1/frieze,Use cases for frieze: OAS boundary conversion and document composition.
+2026-12-23T15:10:35.73179Z,frieze-fs,0.1.0,0,0,https://github.com/x7c1/frieze,"Filesystem gateway for frieze: package metadata, partial documents, and output files."
+2026-12-23T15:11:06.552128Z,capsid-nix,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Nix store paths, binary cache metadata, signatures, and archives, read without Nix."
+2026-12-23T15:11:07.475114Z,capsid-oidc,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Sign-in for people through an OpenID Connect provider: discovery, the provider's keys, the device and authorization code grants, client metadata documents, and ID token verification."
+2026-12-23T15:11:17.467921Z,capsid-kms,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Keys that never leave Capsid's leader: encryption, signatures, and data keys for a project's KMS keys."
+2026-12-23T15:11:27.437238Z,capsid-acme,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Certificates from an ACME CA for the hosts that Capsid edges serve: the account, orders answered through TLS-ALPN-01, and renewal information."
+2026-12-23T15:12:28.190751Z,logika-otel,1.0.0,0,0,,"OpenTelemetry for Rust apps that Logika judges: standard traces, logs and metrics, plus hang markers, loss counts and PII encryption"
+2026-12-23T15:12:29.935412Z,tpt-nova-ecs,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Custom Entity-Component-System core for TPT Nova
+2026-12-23T15:12:34.520482Z,tpt-nova-input,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"Keyboard/mouse input and action mapping for TPT Nova, wired into the ECS"
+2026-12-23T15:12:38.89587Z,tpt-nova-ui,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"Immediate-mode 2D UI for TPT Nova: panels, buttons, and text emitted as a renderer-agnostic draw list"
+2026-12-23T15:12:45.014268Z,tpt-nova-export,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Standalone packaging + asset bundling for TPT Nova games
+2026-12-23T15:12:49.925917Z,tpt-nova-rag,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Local vector-DB + RAG retrieval for TPT Nova: index project assets/docs and answer context queries
+2026-12-23T15:13:52.335822Z,bald-reproduce-archive,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T15:15:42.576893Z,iceoryx2-bb-flatbuffers-dev-support,0.11.0,0,0,https://github.com/eclipse-iceoryx/iceoryx2,iceoryx2: [internal] code and schemas generated for tests and examples with flatc for the flatbuffers version in use
+2026-12-23T15:15:43.209813Z,iceoryx2-bb-flatbuffers-reflection,0.11.0,0,0,https://github.com/eclipse-iceoryx/iceoryx2,iceoryx2: [internal] code generated for reflection with flatc for the flatbuffers version in use
+2026-12-23T15:16:03.451139Z,iceoryx2-bb-si-units,0.11.0,0,0,https://github.com/eclipse-iceoryx/iceoryx2,iceoryx2: [internal] si units that are shared memory compatible
+2026-12-23T15:16:17.569113Z,ferroboot,0.1.0,0,0,https://github.com/datteroandrea/ferroboot,"Batteries-included application framework for Rust, inspired by Spring Boot: starters, layered configuration, dependency injection, actuator endpoints and test support, on top of axum and tower."
+2026-12-23T15:16:35.731807Z,nsh-storekit,0.1.0,0,0,https://github.com/gilbertwong96/nsh-storekit,"StoreKit 2 for Native Shell apps: products, purchases, subscriptions, entitlements and transaction updates"
+2026-12-23T15:17:50.54599Z,ferabido-bstr,0.1.3,0,0,https://github.com/ferabido/ferabido,"ferabido: byte strings that are not UTF-8 (ref names, arguments), carried losslessly in String"
+2026-12-23T15:17:56.183234Z,ferabido-date,0.1.3,0,0,https://github.com/ferabido/ferabido,Date parsing and formatting compatible with git's --date modes and date parser
+2026-12-23T15:18:00.482245Z,ferabido-fs,0.1.3,0,0,https://github.com/ferabido/ferabido,"ferabido: lock files, temp files and atomic file replacement compatible with git's <path>.lock protocol"
+2026-12-23T15:18:04.621686Z,ferabido-hash,0.1.3,0,0,https://github.com/ferabido/ferabido,"Object ids, collision-detecting SHA-1 and SHA-256 for ferabido"
+2026-12-23T15:18:08.534949Z,ferabido-mail,0.1.3,0,0,https://github.com/ferabido/ferabido,"E-mail helpers for ferabido: RFC 2047 encoded words, RFC 5322 quoting and header folding"
