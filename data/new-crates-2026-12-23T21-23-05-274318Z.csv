@@ -1,0 +1,86 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T20:20:23.341825Z,straumr-ws,0.0.1,0,0,https://github.com/folknor/straumr,Pure-Rust WebSocket client and server: a sans-IO engine with blocking and tokio drivers.
+2026-12-23T20:20:36.322641Z,assetc-build,0.12.0,0,0,https://github.com/qbart/assetc,"The compiler of assetc as a library: builds a game's textures, materials, models, fonts, atlases, shaders and data into runtime-ready files, incrementally, and packs them into one"
+2026-12-23T20:20:48.24561Z,ferabido-hook,0.1.4,0,0,https://github.com/ferabido/ferabido,"Finding and running git hooks (hook directory and configured hooks) for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T20:21:52.496462Z,dubu-cubecl-cuda,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-cuda,CUDA runtime for CubeCL
+2026-12-23T20:22:58.285184Z,documentall,0.1.0,0,0,https://github.com/uselessscat/documentall,"Local, structured, verifiable documentation for systems and agents"
+2026-12-23T20:23:09.233245Z,swath-core,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/swath,"Pure operations of swath: image buffers, resampling, convolution, colour and geometry, no_std + alloc, no unsafe."
+2026-12-23T20:23:12.901655Z,swath-jpeg,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/swath,"Pure-Rust JPEG decoder and encoder for swath: baseline and progressive, DCT-domain downscaling, parallel entropy decoding. no_std + alloc, no unsafe."
+2026-12-23T20:23:18.4654Z,swath-codecs,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/swath,"PNG and WebP load/save and format sniffing for swath, on pure-Rust permissive codecs. No unsafe, no I/O."
+2026-12-23T20:23:23.45428Z,swath,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/swath,"Pure-Rust drop-in for the libvips crate 2.3: thumbnail, resize, crop, blur, sharpen, JPEG/PNG/WebP, behaving like libvips 8.19. No C library, no unsafe, builds for wasm32."
+2026-12-23T20:23:24.381863Z,curseforgectl,0.1.0,0,0,https://github.com/Aspenini/curseforgectl,Unofficial command-line interface and Rust client for publishing to CurseForge
+2026-12-23T20:24:51.523626Z,purrfec-cheetah-sys,3.0.0,0,0,https://github.com/catid/cheetah,"Low-level C11 FFI bindings for Cheetah-RS (27-symbol CHEETAH_2.0 ABI), compiled from bundled C++20 sources without CMake"
+2026-12-23T20:24:58.212438Z,purrfec-cheetah,3.0.0,0,0,https://github.com/catid/cheetah,"Safe, zero-copy Rust bindings for Cheetah-RS MDS Reed-Solomon erasure coding, Shard-EC, and O(R*S) parity updates (CHEETAH_2.0)"
+2026-12-23T20:25:06.788128Z,purrfec-wirehair-sys,3.0.0,0,0,https://github.com/catid/wirehair,"Low-level C99 FFI bindings for Wirehair V3 (WIREHAIR_3.0), compiled from bundled C++20 sources without CMake"
+2026-12-23T20:25:14.539085Z,purrfec-wirehair,3.0.0,0,0,https://github.com/catid/wirehair,"Safe, idiomatic Rust bindings for Wirehair V3 (WIREHAIR_3.0) rateless fountain erasure coding"
+2026-12-23T20:25:21.522671Z,purrfec-lynx-sys,2.0.0,0,0,https://github.com/catid/lynx,"Low-level C11 FFI bindings for Lynx (LYNX_2.0), compiled from bundled C++20 sources with cc (zero CMake)"
+2026-12-23T20:25:27.891189Z,bown,0.0.1,0,0,https://github.com/Celestial-0/Bown,Prepare and verify unsigned Windows x64 release candidates from prebuilt application files.
+2026-12-23T20:27:08.827073Z,reforge-lintian-source-format,0.1.0,0,0,,"Predict Debian Lintian native source package classification from the Format field, version and listed diff files."
+2026-12-23T20:27:18.55568Z,embassy-net-boot,0.1.0,0,0,https://github.com/Tathar/embassy-net-boot,no_std network bootloader with OTA firmware update and defmt logging over UDP for Embassy-based embedded systems
+2026-12-23T20:29:44.295124Z,embassy-net-boot-tools,0.1.0,0,0,https://github.com/Tathar/embassy-net-boot,"PC-side tools for embassy-net-boot: OTA firmware flashing, defmt log decoding, and Ed25519 signing over UDP"
+2026-12-23T20:30:04.057747Z,straumr-server,0.0.1,0,0,https://github.com/folknor/straumr,Pure-Rust HTTP/1.1 server with a sans-IO core.
+2026-12-23T20:30:17.718429Z,chess-rs-uci,0.1.0,0,0,https://github.com/harrowm/chess-rs,"A highly efficient, clean-room UCI chess engine in pure Rust (~3080 Elo 4-CPU, embedded NNUE)"
+2026-12-23T20:31:01.108815Z,ferabido-odb,0.1.4,0,0,https://github.com/ferabido/ferabido,"Object database for ferabido: loose objects, packs and alternates behind one interface"
+2026-12-23T20:31:47.795846Z,urnetwork-sdk,0.0.0-reserved.0,0,0,https://github.com/urnetwork/sdk,Name reserved for the URnetwork SDK. No working release yet; the SDK is developed at github.com/urnetwork/sdk.
+2026-12-23T20:32:31.530013Z,goshen,0.1.0,0,0,https://github.com/zhamann/goshen,"Deploy web apps to your own server with one command. Goshen sets up Docker, HTTPS and the database."
+2026-12-23T20:32:37.153412Z,dubu-cubecl-hip,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-hip,AMD ROCm HIP runtime for CubeCL
+2026-12-23T20:32:40.171907Z,hasard-gd32vw553-pac,0.1.1,0,0,https://github.com/jorgeandrecastro/Hasard,"Peripheral Access Crate (PAC) for the GigaDevice GD32VW553 (RISC-V Nuclei N307, Wi-Fi 6 + BLE 5.2), part of the Hasard ecosystem"
+2026-12-23T20:33:09.200501Z,hasard-gd32vw553-hal,0.3.1,0,0,https://github.com/jorgeandrecastro/Hasard,"HAL for the GigaDevice GD32VW553 (RISC-V Nuclei N307, Wi-Fi 6 + BLE): GPIO, blocking UART and I2C, part of the Hasard ecosystem"
+2026-12-23T20:34:26.340162Z,eloui_theme,0.1.0,0,0,https://github.com/werickdasilva/eloui,"Theme foundation for eloui: semantic color tokens, typography, metrics, and reactive theme storage."
+2026-12-23T20:34:43.076095Z,eloui_icon,0.1.0,0,0,https://github.com/werickdasilva/eloui,Icon source contract for eloui: render tinted SVG icons in Xilem views.
+2026-12-23T20:34:50.030605Z,eloui_icons,0.1.0,0,0,https://github.com/werickdasilva/eloui,"Bundled stroke icon set for eloui, implementing the eloui_icon::IconSource contract."
+2026-12-23T20:35:09.988822Z,eloui,0.1.0,0,0,https://github.com/werickdasilva/eloui,"A themed, accessible UI component library for Xilem applications."
+2026-12-23T20:35:17.751271Z,respanai,0.1.0-alpha.1,0,0,https://github.com/respanai/respan,Respan Gateway and Span-03 streaming client
+2026-12-23T20:35:42.040708Z,purrfec-lynx,2.0.0,0,0,https://github.com/catid/lynx,"Safe, idiomatic Rust bindings for Lynx storage-native erasure coding (LYNX_2.0)"
+2026-12-23T20:36:07.494593Z,cursive-text,0.1.0,0,0,,"Convert plain text to Unicode cursive, italic, blackletter and double-struck letters, and back to plain text."
+2026-12-23T20:36:23.528622Z,blackcube-fileprovider,1.0.1,0,0,https://github.com/blackcubeio/rust-fileprovider,"Blackcube FileProvider: several filesystems under aliases, one API to read, write, move and copy from one to another. Port of blackcube/fileprovider."
+2026-12-23T20:36:25.894878Z,tape-area,0.1.0,0,0,,"Parse tape-measure lengths such as 12' 6 1/2"" and work out square footage."
+2026-12-23T20:37:20.251686Z,gatt-values,0.1.0,0,0,https://github.com/tobymurray/wrist-rs,"The values of standard Bluetooth GATT characteristics, typed and validated: Battery Level, Current Time and Local Time Information. no_std, no allocation, no dependencies"
+2026-12-23T20:37:34.108413Z,reforge-lintian-file-inventory,0.1.0,0,0,,Merge Debian Files and Checksums fields into a Lintian-compatible upload inventory with per-field sizes and missing-name warnings.
+2026-12-23T20:41:14.739651Z,ferabido-revwalk,0.1.4,0,0,https://github.com/ferabido/ferabido,ferabido: revision syntax (gitrevisions) and history walking
+2026-12-23T20:41:31.983031Z,spotify-player-rspotify-model,0.16.2,0,0,https://github.com/aome510/rspotify,Model for RSpotify (fork maintained for spotify-player)
+2026-12-23T20:41:53.472433Z,spotify-player-rspotify,0.16.2,0,0,https://github.com/aome510/rspotify,Spotify API wrapper (fork maintained for spotify-player)
+2026-12-23T20:43:27.701744Z,dubu-cubecl-metal,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-metal,Metal runtime for CubeCL
+2026-12-23T20:45:11.59888Z,librse,0.1.0,0,0,https://github.com/lutianyu2001/remote-sync-explorer,"Library of remote sync engine: copies, moves and deletes on servers and cloud storage, by rsync through the system ssh and a built-in rclone"
+2026-12-23T20:45:30.680329Z,purrfec-ocelot-sys,2.0.0,0,0,https://github.com/catid/ocelot,"Low-level C99 FFI bindings to libocelot (OCELOT_2.0, 78 exports), compiled from bundled C++20 sources without CMake"
+2026-12-23T20:45:44.091161Z,rust-btlog,0.0.1,0,0,,Placeholder
+2026-12-23T20:45:51.816362Z,rust-btlog-server,0.0.1,0,0,,Placeholder
+2026-12-23T20:45:58.995762Z,rust-btlog-witness,0.0.1,0,0,,Placeholder
+2026-12-23T20:47:58.622577Z,reforge-lintian-docs-only,0.1.0,0,0,,Find the first installed file outside Debian Lintian’s documentation and metadata exemptions for Rust library packages.
+2026-12-23T20:51:34.36442Z,ferabido-transport,0.1.4,0,0,https://github.com/ferabido/ferabido,"Transports (file, SSH) and credentials for ferabido, plus the transport trait smart HTTP builds on (clean-room, not affiliated with the Git project)"
+2026-12-23T20:54:55.803797Z,dubu-cubecl-tile,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-tile,"CubeCL Tile: a space cut into tiles, and the operations on them."
+2026-12-23T20:55:48.350725Z,purrfec-ocelot,2.0.0,0,0,https://github.com/catid/ocelot,"Safe, zero-allocation SIMD hybrid rateless set reconciliation, KV sync, and SQLite page sync bindings (OCELOT_2.0)"
+2026-12-23T20:56:32.540186Z,protoarc-rule,0.5.1,0,0,https://github.com/quneiform/protoarc,"no_std structural tree-hash rules, proof/witness verification, and spec vectors for protoarc"
+2026-12-23T20:57:30.746195Z,protoarc-tree,0.5.1,0,0,https://github.com/quneiform/protoarc,"Immutable copy-on-write protobuf trees, BlockStore, MerkleCollection, MerkleMap, and mmap slabs"
+2026-12-23T20:57:40.69745Z,protoarc-wire,0.5.1,0,0,https://github.com/quneiform/protoarc,"Descriptor-guided protobuf wire decoding, encoding schemes, and one-pass ProtoArc v2 rooting"
+2026-12-23T20:57:47.305775Z,protoarc-store-redb,0.5.1,0,0,https://github.com/quneiform/protoarc,Single-file ACID B-tree StorageProvider for ProtoArc backed by redb
+2026-12-23T20:57:52.587247Z,protoarc-store-sqlite,0.5.1,0,0,https://github.com/quneiform/protoarc,Single-file WAL B-tree StorageProvider for ProtoArc backed by SQLite (rusqlite)
+2026-12-23T21:00:43.538319Z,urnetwork,0.0.0-reserved.0,0,0,https://github.com/urnetwork/sdk,Name reserved for the URnetwork SDK. No working release yet; the SDK is developed at github.com/urnetwork/sdk.
+2026-12-23T21:00:56.148343Z,spotify-player-librespot-core,0.8.1,0,0,https://github.com/aome510/librespot,The core functionality provided by librespot (fork maintained for spotify-player)
+2026-12-23T21:01:14.882084Z,spotify-player-librespot-audio,0.8.1,0,0,https://github.com/aome510/librespot,The audio fetching logic for librespot (fork maintained for spotify-player)
+2026-12-23T21:01:19.794755Z,spotify-player-librespot-metadata,0.8.1,0,0,https://github.com/aome510/librespot,The metadata logic for librespot (fork maintained for spotify-player)
+2026-12-23T21:01:30.084232Z,spotify-player-librespot-playback,0.8.1,0,0,https://github.com/aome510/librespot,The audio playback logic for librespot (fork maintained for spotify-player)
+2026-12-23T21:01:38.329555Z,spotify-player-librespot-connect,0.8.1,0,0,https://github.com/aome510/librespot,The Spotify Connect logic for librespot (fork maintained for spotify-player)
+2026-12-23T21:01:47.376042Z,ferabido-attr,0.1.4,0,0,https://github.com/ferabido/ferabido,"Git attributes for ferabido: .gitattributes parsing, macros, sources and precedence"
+2026-12-23T21:03:51.274764Z,bannerify,0.1.0,0,0,https://github.com/bannerify/bannerify-rust,"Official Rust SDK for Bannerify: images, PDFs and videos from templates."
+2026-12-23T21:04:26.526746Z,ledge-rs-core,0.1.0,0,0,https://github.com/guarapiche-labs/ledge-rs,"Core of ledge-rs: Git-style branch, commit, diff and merge over object storage"
+2026-12-23T21:04:28.995567Z,ledge-rs-client,0.1.0,0,0,https://github.com/guarapiche-labs/ledge-rs,"HTTP client for ledge-server, implementing the same Repo interface as the embedded core"
+2026-12-23T21:04:29.548671Z,ledge-rs-tables,0.1.0,0,0,https://github.com/guarapiche-labs/ledge-rs,"Tabular files (CSV, TSV, Parquet, JSON lines) in ledge-rs: Arrow reading and row-level diffs"
+2026-12-23T21:04:31.138218Z,ledge-rs-ui,0.1.0,0,0,https://github.com/guarapiche-labs/ledge-rs,"Web UI for ledge-rs: browse repositories, git-style diffs, SQL over tabular files"
+2026-12-23T21:04:33.646902Z,ledge-rs-cli,0.1.0,0,0,https://github.com/guarapiche-labs/ledge-rs,Command-line interface for ledge-rs
+2026-12-23T21:05:46.773231Z,dubu-cubecl-wgpu,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-wgpu,WGPU runtime for the CubeCL
+2026-12-23T21:05:51.27432Z,purrfec-bobcat-sys,2.0.0,0,0,https://github.com/catid/bobcat,"Low-level C99 FFI bindings to libbobcat (BOBCAT_2.0), compiled from bundled C++20 sources without CMake"
+2026-12-23T21:07:36.978863Z,protoarc-store-fjall,0.5.1,0,0,https://github.com/quneiform/protoarc,Pure-Rust LSM-tree StorageProvider for ProtoArc backed by fjall
+2026-12-23T21:08:33.920278Z,bald-eh-frame-hdr,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T21:08:37.518701Z,bald-elf-code-ranges,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T21:08:41.37036Z,bald-input-parse-groups,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T21:08:44.608592Z,bald-layout-bin-merge-shard,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T21:08:48.674623Z,bald-llvm-assembly-symbols,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T21:09:57.487702Z,bald-output-claim,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T21:11:39.825602Z,radicle-payload,0.1.0,0,0,https://radicle.network/seeds/seed.radicle.dev/rad:z3gqcJUoA1n9HaHKufZs5FCSGazv5,Versioned JSON payloads for Radicle
+2026-12-23T21:11:53.54506Z,radicle-did,0.1.0,0,0,https://radicle.network/seeds/seed.radicle.dev/rad:z3gqcJUoA1n9HaHKufZs5FCSGazv5,Radicle Decentralized Identifier (DID) representation
+2026-12-23T21:15:43.910468Z,purrfec-bobcat,2.0.0,0,0,https://github.com/catid/bobcat,"Safe, zero-allocation Rust bindings for Bobcat (BOBCAT_2.0) short-frame soft-decision FEC, TPC, and QR Model 2"
+2026-12-23T21:16:31.002416Z,dubu-cubecl,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl,Multi-platform high-performance compute language extension for Rust.
+2026-12-23T21:16:48.949411Z,ferabido-commit,0.1.4,0,0,https://github.com/ferabido/ferabido,"Creating commits for ferabido: trees from the index, commit objects, message cleanup"
+2026-12-23T21:17:19.326258Z,protoarc,0.5.1,0,0,https://github.com/quneiform/protoarc,"Verifiable, structurally shared, copy-on-write Protocol Buffer trees"
+2026-12-23T21:20:19.427665Z,ledge-rs-server,0.1.0,0,0,https://github.com/guarapiche-labs/ledge-rs,HTTP service for ledge-rs: git-style versioning of data lakes over object storage
