@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T13:19:33.010861Z,quickexpr,0.1.0,0,0,https://github.com/AirPipeIO/quickexpr,"Fast, safe expression evaluator for Rust: compile once, evaluate many times."
+2026-12-23T13:21:58.654689Z,velta-cann,0.1.0,0,0,https://gitcode.com/u011089432/velta,"Safe Rust runtime, dual-arena allocator, verified ACLNN operator bindings, and AclGraph wrapper for Huawei Ascend CANN 9.x via runtime dlopen"
+2026-12-23T13:22:25.958434Z,zune-tga,0.5.0,0,0,https://github.com/etemesi254/zune-image/tree/dev/crates/zune-tga,Truevision TGA decoder and encoder part of the zune-image family
+2026-12-23T13:22:46.255169Z,microsim-loader,0.1.0,0,0,https://github.com/microsim-project/microsim,"Firmware image loading (ELF, Intel HEX) for Microsim"
+2026-12-23T13:22:47.176921Z,microsim-netlist,0.1.0,0,0,https://github.com/microsim-project/microsim,"Netlists that Microsim boards are built from, read from KiCad"
+2026-12-23T13:22:49.600446Z,microsim-core,0.1.0,0,0,https://github.com/microsim-project/microsim,"Simulation time, nets, devices and the peripheral framework of Microsim"
+2026-12-23T13:22:51.069388Z,microsim-arm,0.1.0,0,0,https://github.com/microsim-project/microsim,ARM Cortex-M0+ (ARMv6-M) and Cortex-M4 (ARMv7-M) CPU cores for Microsim
+2026-12-23T13:22:52.014622Z,microsim-desc,0.1.0,0,0,https://github.com/microsim-project/microsim,The file format that describes chips for Microsim
+2026-12-23T13:23:32.672421Z,burn-cann,0.1.0,0,0,https://gitcode.com/u011089432/velta,Burn backend crate for Huawei Ascend CANN 9.x powered by velta-cann via runtime dlopen
+2026-12-23T13:26:42.285189Z,louis-tables,0.4.4,0,0,https://github.com/liblouis/louis-rs,"The liblouis braille tables, for the `tables` feature of louis-rs"
+2026-12-23T13:27:40.173737Z,xxun-odp,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"OpenDocument presentation (.odp) import, content level, into deckcraft's model"
+2026-12-23T13:27:48.433289Z,lns-ports-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the one owner that decides which holder of LNS holds each port of this computer: a port, its holder and its user, the refusal of a port in use with its fix and its code, and the small…"
+2026-12-23T13:28:33.892998Z,zune-tiff,0.5.0,0,0,https://github.com/etemesi254/zune-image/tree/dev/crates/zune-tiff,A fast TIFF and BigTIFF decoder and encoder
+2026-12-23T13:29:09.698949Z,reforge-lintian-description-layout,0.1.0,0,0,,"Check Debian extended package descriptions for Lintian layout hints, paragraph controls, indentation, tabs and width."
+2026-12-23T13:32:18.874004Z,microsim-proto,0.1.0,0,0,https://github.com/microsim-project/microsim,"Bus protocols for Microsim: I²C, SPI, 1-Wire and USB at the pins"
+2026-12-23T13:33:04.266383Z,tpt-prism-contracts,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,Formal specification layer for tpt-prism: type-state markers and contract macros
+2026-12-23T13:33:12.446723Z,tpt-prism-image,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,"Textures, image views, samplers and the interim GPU memory allocator for tpt-prism"
+2026-12-23T13:33:17.383838Z,tpt-prism-pipeline,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,"Render passes, framebuffers and graphics pipelines for tpt-prism"
+2026-12-23T13:33:25.76291Z,tpt-prism-command,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,Type-state command recording for tpt-prism
+2026-12-23T13:33:30.018066Z,tpt-prism-surface,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,"Window surfaces, swapchains and the frame type-state lifecycle for tpt-prism"
+2026-12-23T13:37:47.24215Z,lns-move-receive-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"What the target of a move and its callers agree on about the copy it receives: the ports of the disk it writes chunks to and of the files it keeps whole, the tar framing, the id and digest rules, the…"
+2026-12-23T13:38:04.665909Z,xxun-ppt,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft legacy PowerPoint 97-2003 (.ppt/.pot/.pps) import, written from the public [MS-PPT], [MS-ODRAW] and [MS-CFB] Open Specifications"
+2026-12-23T13:38:59.280747Z,mpt,0.1.0,0,0,https://github.com/kassoulet/mpt,"no_std tracker module decoder for MOD, S3M, XM, IT and MPTM, with tick-accurate playback"
+2026-12-23T13:39:51.291299Z,reforge-lintian-hierarchy,0.1.0,0,0,,"Check Debian archive entry names against Lintian filesystem hierarchy rules, including legacy locations and udeb exceptions."
+2026-12-23T13:40:11.198475Z,format198x-acorn-dfs,0.1.0,0,0,https://github.com/format198x/format198x,"Acorn DFS disc images (.ssd, .dsd) for the BBC Micro: read and write the catalogue and files, with no dependencies."
+2026-12-23T13:41:32.171022Z,microsim-riscv,0.1.0,0,0,https://github.com/microsim-project/microsim,RISC-V CPU core for Microsim: the Hazard3 of the RP2350
+2026-12-23T13:41:45.399311Z,tpt-prism-gpu,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,"Native GPU backends for tpt-prism: Vulkan, DX12 and Metal device bootstrap, swapchains and command execution"
+2026-12-23T13:45:20.67387Z,dioxus-viewport-core,0.0.0,0,0,https://github.com/sagikazarmark/dioxus-viewport,"Indexed 3D meshes, rigid scenes, cameras and accelerated picking"
+2026-12-23T13:45:36.820482Z,cargo-license-notices,0.1.0,0,0,https://github.com/naviapps/cargo-license-notices,Collect original license notices for Rust dependencies and compiler runtimes
+2026-12-23T13:46:01.789253Z,dioxus-viewport-wgpu,0.0.0,0,0,https://github.com/sagikazarmark/dioxus-viewport,Cached wgpu rendering of rigid 3D scenes with optional browser surfaces
+2026-12-23T13:46:16.225856Z,dioxus-viewport-three-d,0.0.0,0,0,https://github.com/sagikazarmark/dioxus-viewport,Experimental three-d WebGL2 renderer for Dioxus Viewport scenes
+2026-12-23T13:46:23.608631Z,exchange-collection-hyperliquid,0.1.0,0,0,https://github.com/kanekoshoyu/guilder,Generated Hyperliquid API REST + WebSocket client (exchange-collection OpenAPI + AsyncAPI converter; do not edit)
+2026-12-23T13:46:34.914496Z,dioxus-viewport,0.0.0,0,0,https://github.com/sagikazarmark/dioxus-viewport,Interactive 3D mesh viewport for Dioxus Web with linked selection and transform handles
+2026-12-23T13:47:42.756725Z,lns-service-forward-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of a forward of lns-service, types only: what `lns sandbox forward` asks the service to keep, the state of each port, why a forward waits, and why the service set up no forward, each wit…"
+2026-12-23T13:48:29.749053Z,xxun-rtf,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Rich Text Format: a tokenizer, text decoding in the file's code pages, and a reader and writer for a small neutral model (paragraphs, character formatting, outline levels, tables)."
+2026-12-23T13:49:52.582237Z,fastscan-cli,0.2.0,0,0,https://github.com/crimeacs/fastscan,"Sub-second near-duplicate code clone detector, million-doc JSONL fuzzy deduplicator, and billion-pair binary/Tanimoto similarity search"
+2026-12-23T13:50:13.337911Z,reforge-lintian-installed-names,0.1.0,0,0,,"Check installed Debian filenames for wildcard characters, development artifacts, encoding problems and empty executables in PATH."
+2026-12-23T13:51:32.765583Z,tpt-prism,0.1.0,0,0,https://github.com/tpt-solutions/tpt-prism,"tpt-prism: a zero-build-script, formally-contracted GPU rasterization substrate (umbrella crate)"
+2026-12-23T13:57:18.594359Z,ogee,2.0.0,0,0,https://github.com/ashidar/ogee,"Terminal workspace for git: browse and edit files, review and stage changes, and commit"
+2026-12-23T13:57:24.134434Z,lns-area-fleet-api,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The area of the LNS Fleet API: it proves the caller of each /v1 request, routes it to the verb registered for its method and path, fences it, parses the parts the verb asks for, and words each refusa…"
+2026-12-23T13:58:55.764328Z,xxun-typst-pdf,0.7.0,0,0,https://github.com/yfyang86/rsxxun,PDF exporter for Typst.
+2026-12-23T14:00:53.42216Z,reforge-lintian-symlinks,0.1.0,0,0,,"Preview Debian Lintian symbolic link diagnostics for source trees and installed package entries, including traversal and compression suffixes."
+2026-12-23T14:06:12.768238Z,microsim-parts,0.1.0,0,0,https://github.com/microsim-project/microsim,"Models of real parts for Microsim, written from their datasheets"
+2026-12-23T14:06:21.43344Z,microsim-devices,0.1.0,0,0,https://github.com/microsim-project/microsim,Test bench devices for Microsim: a serial port and a USB host that connect to a chip's pins
+2026-12-23T14:11:17.993254Z,reforge-lintian-mimeinfo,0.1.0,0,0,,Detect generated MIME caches and misplaced shared MIME entries in Debian binary packages using Lintian path rules.
+2026-12-23T14:11:27.673416Z,microsim-avr,0.1.0,0,0,https://github.com/microsim-project/microsim,"AVR CPU core and megaAVR chips for Microsim: the ATmega328P, ATmega168P, ATmega32U4, ATmega2560 and ATmega16U2"
+2026-12-23T14:14:16.378549Z,snagsniffer,0.1.0,0,0,https://github.com/signaes/snagsniffer,Fails when personal data heads toward a public repository
+2026-12-23T14:15:38.471632Z,shelfmole,1.0.0,0,0,https://gitlab.com/nyxi/shelfmole,"Search book and paper catalogs offline, match local copies, and retrieve individual files"
+2026-12-23T14:17:38.447014Z,bald-fast-relink-absent,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T14:18:36.693442Z,tlrs,0.0.0,0,0,,Placeholder for an upcoming project; contains no code yet

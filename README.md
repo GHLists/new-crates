@@ -8,65 +8,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 13:18 UTC
+## Latest list — 2026-12-23 14:18 UTC
 
-New crates published between 2026-12-23 12:21 UTC and 2026-12-23 13:18 UTC.
+New crates published between 2026-12-23 13:18 UTC and 2026-12-23 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T13-18-47-045561Z.csv)
+[Full CSV](data/new-crates-2026-12-23T14-18-50-642355Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 12:21:52 | [bald-layout-bin-serial](https://crates.io/crates/bald-layout-bin-serial) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 12:21:56 | [bald-macho-unwind-scan](https://crates.io/crates/bald-macho-unwind-scan) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 12:21:59 | [bald-output-rel-symbols](https://crates.io/crates/bald-output-rel-symbols) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 12:22:02 | [bald-pe-delay-import](https://crates.io/crates/bald-pe-delay-import) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 12:22:05 | [bald-pe-fast-reloc](https://crates.io/crates/bald-pe-fast-reloc) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 12:23:44 | [auth-auy-router](https://crates.io/crates/auth-auy-router) | 0.1.0 | 0 | Adaptador de autorização e cookies de sessão entre auth-auy e router-auy. |
-| 2026-12-23 12:25:05 | [xxun-craft-pdf-b436ae9](https://crates.io/crates/xxun-craft-pdf-b436ae9) | 0.7.0 | 0 | Shared PDF reading, rendering and optional writing for Craft apps (xxun's build… |
-| 2026-12-23 12:26:24 | [reforge-dh-package-selection](https://crates.io/crates/reforge-dh-package-selection) | 0.1.0 | 0 | Resolve Debian debhelper binary package selection across inherited options, pro… |
-| 2026-12-23 12:28:10 | [lns-fleet-link-contract](https://crates.io/crates/lns-fleet-link-contract) | 0.142.0 | 0 | What the fleet's side of the Hub's fleet link and the fleets that keep it agree… |
-| 2026-12-23 12:29:02 | [gold-hallmark](https://crates.io/crates/gold-hallmark) | 0.1.0 | 0 | Parse the purity stamps found on gold jewelry, such as 585, 18K, 14KP and 1/20… |
-| 2026-12-23 12:29:58 | [bald-wasm-replace-facts](https://crates.io/crates/bald-wasm-replace-facts) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-23 12:33:32 | [bolt-bridge](https://crates.io/crates/bolt-bridge) | 0.3.0 | 0 | Linearizable bidirectional SHA-1 <-> SHA-256 Git bridge and migration tool veri… |
-| 2026-12-23 12:33:47 | [auth-auy-adapters](https://crates.io/crates/auth-auy-adapters) | 0.1.0 | 0 | Fachada opcional que reexporta auth-auy e os adaptadores habilitados por featur… |
-| 2026-12-23 12:35:19 | [artel](https://crates.io/crates/artel) | 0.0.1 | 0 | Harness, memory and orchestration for coding agents |
-| 2026-12-23 12:35:32 | [xxun-wordcraft-pdf](https://crates.io/crates/xxun-wordcraft-pdf) | 0.7.0 | 0 | WordCraft PDF export (craft-pdf / Krilla): embedded font subsets with selectabl… |
-| 2026-12-23 12:35:32 | [blamegraph-core](https://crates.io/crates/blamegraph-core) | 0.1.0 | 0 | Statistics, data model and report rendering for blamegraph, a CI performance-re… |
-| 2026-12-23 12:35:34 | [blamegraph-alloc](https://crates.io/crates/blamegraph-alloc) | 0.1.0 | 0 | Global allocator wrapper that records allocation counts, bytes and stacks for b… |
-| 2026-12-23 12:36:43 | [nhs-fake](https://crates.io/crates/nhs-fake) | 0.1.0 | 0 | Deterministic fake NHS data for tests and demos: ODS CSV exports, English Presc… |
-| 2026-12-23 12:36:44 | [nhs-cli](https://crates.io/crates/nhs-cli) | 0.1.0 | 0 | Command line interface for NHS data in Rust: the nhs command. |
-| 2026-12-23 12:36:44 | [reforge-dh-install-patterns](https://crates.io/crates/reforge-dh-install-patterns) | 0.1.0 | 0 | Preview Debian dh_install source patterns and explicit destinations before glob… |
-| 2026-12-23 12:37:30 | [florn-guest-market](https://crates.io/crates/florn-guest-market) | 0.5.0 | 0 | The guest library for a trading agent (florn:market/agent@0.1.0, RFC 015): the… |
-| 2026-12-23 12:37:43 | [florn-domain-market](https://crates.io/crates/florn-domain-market) | 0.5.0 | 0 | The market domain of RFC 015 and RFC 016: sessions, one instrument with integer… |
-| 2026-12-23 12:38:06 | [lns-audit-contract](https://crates.io/crates/lns-audit-contract) | 0.142.0 | 0 | The contract of the audit state of LNS: the events a chain records, the chains,… |
-| 2026-12-23 12:40:24 | [egui-clicket](https://crates.io/crates/egui-clicket) | 0.1.0 | 0 | Click any element of a running egui app, write a comment, and get a ticket that… |
-| 2026-12-23 12:42:26 | [vaca](https://crates.io/crates/vaca) | 0.1.0 | 0 | Terminal vacation planner: reads vacation days from an .ics calendar and shows… |
-| 2026-12-23 12:45:58 | [xxun-craft-pdf-63196e6](https://crates.io/crates/xxun-craft-pdf-63196e6) | 0.7.0 | 0 | Shared PDF reading, rendering and optional writing for Craft apps (xxun's build… |
-| 2026-12-23 12:46:15 | [lazebuild](https://crates.io/crates/lazebuild) | 0.1.0-rc.1 | 0 | Bounded, typed values, read and written in place |
-| 2026-12-23 12:46:18 | [lazebuild-cli](https://crates.io/crates/lazebuild-cli) | 0.1.0-rc.1 | 0 | The laze tool: generates code from laze schemas, and checks and compiles templa… |
-| 2026-12-23 12:47:09 | [reforge-dh-command-inventory](https://crates.io/crates/reforge-dh-command-inventory) | 0.1.0 | 0 | Reconcile active and disabled Debian debhelper commands and add-on load failure… |
-| 2026-12-23 12:48:03 | [lns-fleet-secrets-contract](https://crates.io/crates/lns-fleet-secrets-contract) | 0.142.0 | 0 | The fleet secret types of the LNS Fleet API: the secrets a fleet keeps, their s… |
-| 2026-12-23 12:52:04 | [meridian-config-client-derive](https://crates.io/crates/meridian-config-client-derive) | 0.1.8 | 0 | Derive Meridian configuration field definitions from Rust structs |
-| 2026-12-23 12:54:51 | [shipmap-updater](https://crates.io/crates/shipmap-updater) | 0.1.2 | 0 | Signed manifests, verified downloads and installer adapters behind shipmap-sdk |
-| 2026-12-23 12:54:54 | [shipmap-sdk](https://crates.io/crates/shipmap-sdk) | 0.1.2 | 0 | Client SDK of Shipmap, a self-hosted update service for desktop apps: signed up… |
-| 2026-12-23 12:55:14 | [design-spec](https://crates.io/crates/design-spec) | 0.7.0 | 0 | The neutral document a design is carried in: system, overrides, text transforms. |
-| 2026-12-23 12:56:25 | [xxun-deck-pdf](https://crates.io/crates/xxun-deck-pdf) | 0.7.0 | 0 | DeckCraft PDF export (craft-pdf/Krilla): slides, notes pages and handouts with… |
-| 2026-12-23 12:56:26 | [sieve-rules](https://crates.io/crates/sieve-rules) | 0.1.0 | 0 | Mail filter rules for a rule editor, written as Sieve scripts (RFC 5228) and re… |
-| 2026-12-23 12:57:30 | [reforge-lintian-standards-version](https://crates.io/crates/reforge-lintian-standards-version) | 0.1.0 | 0 | Predict Debian Lintian Standards-Version tags from a policy release timeline an… |
-| 2026-12-23 12:57:57 | [lns-fleet-session-contract](https://crates.io/crates/lns-fleet-session-contract) | 0.142.0 | 0 | What a fleet and the sessions of its sandboxes agree on: the messages of the cr… |
-| 2026-12-23 12:58:24 | [type-metrics](https://crates.io/crates/type-metrics) | 0.1.0 | 0 | Font table metrics, line-box arithmetic, string advance and weight/family face… |
-| 2026-12-23 12:58:26 | [layout-grid](https://crates.io/crates/layout-grid) | 0.1.0 | 0 | Grid arithmetic over plain rectangles: inference, forward solving, and layout c… |
-| 2026-12-23 12:58:31 | [sketch-bridge](https://crates.io/crates/sketch-bridge) | 0.1.0 | 0 | Drive Sketch through its MCP server from Rust. |
-| 2026-12-23 13:01:00 | [tempforge](https://crates.io/crates/tempforge) | 0.1.0 | 0 | TempForge is a Rust-powered code template generator that lets you define exactl… |
-| 2026-12-23 13:03:56 | [runkon-stats](https://crates.io/crates/runkon-stats) | 0.24.0-alpha | 0 | Figures from runkon's run history: how long a run or step usually takes, time l… |
-| 2026-12-23 13:06:39 | [blamegraph](https://crates.io/crates/blamegraph) | 0.1.0 | 0 | Performance-regression gate for CI: profiles two versions, diffs flamegraphs an… |
-| 2026-12-23 13:06:50 | [xxun-docbin](https://crates.io/crates/xxun-docbin) | 0.7.0 | 0 | Reader for the Word 97-2003 binary file format (.doc, [MS-DOC]) into the craft-… |
-| 2026-12-23 13:07:58 | [lns-fleet-network-rules-contract](https://crates.io/crates/lns-fleet-network-rules-contract) | 0.142.0 | 0 | The network rule types of the LNS Fleet API: the rules of a sandbox's network,… |
-| 2026-12-23 13:08:15 | [reforge-lintian-distribution](https://crates.io/crates/reforge-lintian-distribution) | 0.1.0 | 0 | Predict Debian Lintian distribution, backport version and changelog mismatch di… |
-| 2026-12-23 13:10:10 | [rustiphy-server](https://crates.io/crates/rustiphy-server) | 0.1.1 | 0 | Authenticated multi-tenant MCP server over HTTP for rustiphy workspaces |
-| 2026-12-23 13:17:14 | [xxun-fonts](https://crates.io/crates/xxun-fonts) | 0.7.0 | 0 | Font names, stand-ins and Office font metrics, as xxun uses them |
-| 2026-12-23 13:17:54 | [lns-key-questions-contract](https://crates.io/crates/lns-key-questions-contract) | 0.142.0 | 0 | The contract of the key questions a run asks before it boots for the key of a c… |
-| 2026-12-23 13:18:42 | [reforge-lintian-prerequisites](https://crates.io/crates/reforge-lintian-prerequisites) | 0.1.0 | 0 | Find direct self-dependencies and redundant Debian binary prerequisites using p… |
+| 2026-12-23 13:19:33 | [quickexpr](https://crates.io/crates/quickexpr) | 0.1.0 | 0 | Fast, safe expression evaluator for Rust: compile once, evaluate many times. |
+| 2026-12-23 13:21:58 | [velta-cann](https://crates.io/crates/velta-cann) | 0.1.0 | 0 | Safe Rust runtime, dual-arena allocator, verified ACLNN operator bindings, and… |
+| 2026-12-23 13:22:25 | [zune-tga](https://crates.io/crates/zune-tga) | 0.5.0 | 0 | Truevision TGA decoder and encoder part of the zune-image family |
+| 2026-12-23 13:22:46 | [microsim-loader](https://crates.io/crates/microsim-loader) | 0.1.0 | 0 | Firmware image loading (ELF, Intel HEX) for Microsim |
+| 2026-12-23 13:22:47 | [microsim-netlist](https://crates.io/crates/microsim-netlist) | 0.1.0 | 0 | Netlists that Microsim boards are built from, read from KiCad |
+| 2026-12-23 13:22:49 | [microsim-core](https://crates.io/crates/microsim-core) | 0.1.0 | 0 | Simulation time, nets, devices and the peripheral framework of Microsim |
+| 2026-12-23 13:22:51 | [microsim-arm](https://crates.io/crates/microsim-arm) | 0.1.0 | 0 | ARM Cortex-M0+ (ARMv6-M) and Cortex-M4 (ARMv7-M) CPU cores for Microsim |
+| 2026-12-23 13:22:52 | [microsim-desc](https://crates.io/crates/microsim-desc) | 0.1.0 | 0 | The file format that describes chips for Microsim |
+| 2026-12-23 13:23:32 | [burn-cann](https://crates.io/crates/burn-cann) | 0.1.0 | 0 | Burn backend crate for Huawei Ascend CANN 9.x powered by velta-cann via runtime… |
+| 2026-12-23 13:26:42 | [louis-tables](https://crates.io/crates/louis-tables) | 0.4.4 | 0 | The liblouis braille tables, for the `tables` feature of louis-rs |
+| 2026-12-23 13:27:40 | [xxun-odp](https://crates.io/crates/xxun-odp) | 0.7.0 | 0 | OpenDocument presentation (.odp) import, content level, into deckcraft's model |
+| 2026-12-23 13:27:48 | [lns-ports-contract](https://crates.io/crates/lns-ports-contract) | 0.142.0 | 0 | The contract of the one owner that decides which holder of LNS holds each port… |
+| 2026-12-23 13:28:33 | [zune-tiff](https://crates.io/crates/zune-tiff) | 0.5.0 | 0 | A fast TIFF and BigTIFF decoder and encoder |
+| 2026-12-23 13:29:09 | [reforge-lintian-description-layout](https://crates.io/crates/reforge-lintian-description-layout) | 0.1.0 | 0 | Check Debian extended package descriptions for Lintian layout hints, paragraph… |
+| 2026-12-23 13:32:18 | [microsim-proto](https://crates.io/crates/microsim-proto) | 0.1.0 | 0 | Bus protocols for Microsim: I²C, SPI, 1-Wire and USB at the pins |
+| 2026-12-23 13:33:04 | [tpt-prism-contracts](https://crates.io/crates/tpt-prism-contracts) | 0.1.0 | 0 | Formal specification layer for tpt-prism: type-state markers and contract macros |
+| 2026-12-23 13:33:12 | [tpt-prism-image](https://crates.io/crates/tpt-prism-image) | 0.1.0 | 0 | Textures, image views, samplers and the interim GPU memory allocator for tpt-pr… |
+| 2026-12-23 13:33:17 | [tpt-prism-pipeline](https://crates.io/crates/tpt-prism-pipeline) | 0.1.0 | 0 | Render passes, framebuffers and graphics pipelines for tpt-prism |
+| 2026-12-23 13:33:25 | [tpt-prism-command](https://crates.io/crates/tpt-prism-command) | 0.1.0 | 0 | Type-state command recording for tpt-prism |
+| 2026-12-23 13:33:30 | [tpt-prism-surface](https://crates.io/crates/tpt-prism-surface) | 0.1.0 | 0 | Window surfaces, swapchains and the frame type-state lifecycle for tpt-prism |
+| 2026-12-23 13:37:47 | [lns-move-receive-contract](https://crates.io/crates/lns-move-receive-contract) | 0.142.0 | 0 | What the target of a move and its callers agree on about the copy it receives:… |
+| 2026-12-23 13:38:04 | [xxun-ppt](https://crates.io/crates/xxun-ppt) | 0.7.0 | 0 | DeckCraft legacy PowerPoint 97-2003 (.ppt/.pot/.pps) import, written from the p… |
+| 2026-12-23 13:38:59 | [mpt](https://crates.io/crates/mpt) | 0.1.0 | 0 | no_std tracker module decoder for MOD, S3M, XM, IT and MPTM, with tick-accurate… |
+| 2026-12-23 13:39:51 | [reforge-lintian-hierarchy](https://crates.io/crates/reforge-lintian-hierarchy) | 0.1.0 | 0 | Check Debian archive entry names against Lintian filesystem hierarchy rules, in… |
+| 2026-12-23 13:40:11 | [format198x-acorn-dfs](https://crates.io/crates/format198x-acorn-dfs) | 0.1.0 | 0 | Acorn DFS disc images (.ssd, .dsd) for the BBC Micro: read and write the catalo… |
+| 2026-12-23 13:41:32 | [microsim-riscv](https://crates.io/crates/microsim-riscv) | 0.1.0 | 0 | RISC-V CPU core for Microsim: the Hazard3 of the RP2350 |
+| 2026-12-23 13:41:45 | [tpt-prism-gpu](https://crates.io/crates/tpt-prism-gpu) | 0.1.0 | 0 | Native GPU backends for tpt-prism: Vulkan, DX12 and Metal device bootstrap, swa… |
+| 2026-12-23 13:45:20 | [dioxus-viewport-core](https://crates.io/crates/dioxus-viewport-core) | 0.0.0 | 0 | Indexed 3D meshes, rigid scenes, cameras and accelerated picking |
+| 2026-12-23 13:45:36 | [cargo-license-notices](https://crates.io/crates/cargo-license-notices) | 0.1.0 | 0 | Collect original license notices for Rust dependencies and compiler runtimes |
+| 2026-12-23 13:46:01 | [dioxus-viewport-wgpu](https://crates.io/crates/dioxus-viewport-wgpu) | 0.0.0 | 0 | Cached wgpu rendering of rigid 3D scenes with optional browser surfaces |
+| 2026-12-23 13:46:16 | [dioxus-viewport-three-d](https://crates.io/crates/dioxus-viewport-three-d) | 0.0.0 | 0 | Experimental three-d WebGL2 renderer for Dioxus Viewport scenes |
+| 2026-12-23 13:46:23 | [exchange-collection-hyperliquid](https://crates.io/crates/exchange-collection-hyperliquid) | 0.1.0 | 0 | Generated Hyperliquid API REST + WebSocket client (exchange-collection OpenAPI… |
+| 2026-12-23 13:46:34 | [dioxus-viewport](https://crates.io/crates/dioxus-viewport) | 0.0.0 | 0 | Interactive 3D mesh viewport for Dioxus Web with linked selection and transform… |
+| 2026-12-23 13:47:42 | [lns-service-forward-contract](https://crates.io/crates/lns-service-forward-contract) | 0.142.0 | 0 | The contract of a forward of lns-service, types only: what `lns sandbox forward… |
+| 2026-12-23 13:48:29 | [xxun-rtf](https://crates.io/crates/xxun-rtf) | 0.7.0 | 0 | Rich Text Format: a tokenizer, text decoding in the file's code pages, and a re… |
+| 2026-12-23 13:49:52 | [fastscan-cli](https://crates.io/crates/fastscan-cli) | 0.2.0 | 0 | Sub-second near-duplicate code clone detector, million-doc JSONL fuzzy deduplic… |
+| 2026-12-23 13:50:13 | [reforge-lintian-installed-names](https://crates.io/crates/reforge-lintian-installed-names) | 0.1.0 | 0 | Check installed Debian filenames for wildcard characters, development artifacts… |
+| 2026-12-23 13:51:32 | [tpt-prism](https://crates.io/crates/tpt-prism) | 0.1.0 | 0 | tpt-prism: a zero-build-script, formally-contracted GPU rasterization substrate… |
+| 2026-12-23 13:57:18 | [ogee](https://crates.io/crates/ogee) | 2.0.0 | 0 | Terminal workspace for git: browse and edit files, review and stage changes, an… |
+| 2026-12-23 13:57:24 | [lns-area-fleet-api](https://crates.io/crates/lns-area-fleet-api) | 0.142.0 | 0 | The area of the LNS Fleet API: it proves the caller of each /v1 request, routes… |
+| 2026-12-23 13:58:55 | [xxun-typst-pdf](https://crates.io/crates/xxun-typst-pdf) | 0.7.0 | 0 | PDF exporter for Typst. |
+| 2026-12-23 14:00:53 | [reforge-lintian-symlinks](https://crates.io/crates/reforge-lintian-symlinks) | 0.1.0 | 0 | Preview Debian Lintian symbolic link diagnostics for source trees and installed… |
+| 2026-12-23 14:06:12 | [microsim-parts](https://crates.io/crates/microsim-parts) | 0.1.0 | 0 | Models of real parts for Microsim, written from their datasheets |
+| 2026-12-23 14:06:21 | [microsim-devices](https://crates.io/crates/microsim-devices) | 0.1.0 | 0 | Test bench devices for Microsim: a serial port and a USB host that connect to a… |
+| 2026-12-23 14:11:17 | [reforge-lintian-mimeinfo](https://crates.io/crates/reforge-lintian-mimeinfo) | 0.1.0 | 0 | Detect generated MIME caches and misplaced shared MIME entries in Debian binary… |
+| 2026-12-23 14:11:27 | [microsim-avr](https://crates.io/crates/microsim-avr) | 0.1.0 | 0 | AVR CPU core and megaAVR chips for Microsim: the ATmega328P, ATmega168P, ATmega… |
+| 2026-12-23 14:14:16 | [snagsniffer](https://crates.io/crates/snagsniffer) | 0.1.0 | 0 | Fails when personal data heads toward a public repository |
+| 2026-12-23 14:15:38 | [shelfmole](https://crates.io/crates/shelfmole) | 1.0.0 | 0 | Search book and paper catalogs offline, match local copies, and retrieve indivi… |
+| 2026-12-23 14:17:38 | [bald-fast-relink-absent](https://crates.io/crates/bald-fast-relink-absent) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-23 14:18:36 | [tlrs](https://crates.io/crates/tlrs) | 0.0.0 | 0 | Placeholder for an upcoming project; contains no code yet |
 
 ## Data source
 
