@@ -1,0 +1,76 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T16:19:12.740674Z,ferabido-mailnet,0.1.3,0,0,https://github.com/ferabido/ferabido,"Mail transport for ferabido: minimal SMTP and IMAP clients over rustls, base64 and quoted-printable"
+2026-12-23T16:19:18.176281Z,coho-codegen,2026.3.1,0,0,https://github.com/coho-cms/coho-delivery-sdk-rust,Generate Rust types and a typed client from a Coho CMS project's content types.
+2026-12-23T16:19:26.225277Z,curia-soul,0.1.0,0,0,https://github.com/4brewebs/curIA,"Zero-dependency reference soul implementing the curIA core ports (in-memory EAV graph, priority bus, supervisor, and snapshot store)."
+2026-12-23T16:19:33.130055Z,curia-soul-agents,0.2.1,0,0,https://github.com/4brewebs/curIA,Agent harness soul for curIA. Implements the core ports with agent-oriented semantics.
+2026-12-23T16:20:06.643558Z,curia-workspace,0.2.1,0,0,https://github.com/4brewebs/curIA,"Workspace capabilities (filesystem, search, edit, shell) with sandbox policy for curIA agent harnesses."
+2026-12-23T16:22:38.544057Z,veille-protocol,0.2.0,0,0,https://github.com/fouteox/veille,"What a monitored application sends to Veille: its events, their limits and their encoding"
+2026-12-23T16:22:41.150445Z,veille,0.2.0,0,0,https://github.com/fouteox/veille,"Sends what a Laravel for Rust application does to Veille, a lightweight and self-hosted monitoring"
+2026-12-23T16:23:23.164762Z,tpt-nova-scripting,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Hot-reloadable Rust gameplay modules for TPT Nova: stable C-ABI boundary + dylib reload watcher
+2026-12-23T16:26:05.128562Z,nyao,0.0.0,0,0,,work in progress
+2026-12-23T16:26:36.657523Z,openflowers-rs,0.1.1,0,0,https://github.com/SequeI/openflowers-rs,Experimental Rust implementation of the OpenFlowers hybrid TLS 1.3 binding
+2026-12-23T16:28:05.821398Z,hfat-core,0.1.0,0,0,https://github.com/HFAT-run/hfat-core-rs,"Building blocks for Rust clients of crypto exchange REST APIs: a transport trait that signs every attempt again, errors that say whether a request may have executed, a clock synced to the exchange, a…"
+2026-12-23T16:29:08.05142Z,microsim-stm8,0.1.0,0,0,https://github.com/microsim-project/microsim,"STM8 CPU core and STM8S chips for Microsim: the STM8S003, STM8S103, STM8S105 and STM8S207"
+2026-12-23T16:29:11.721826Z,open-curia,0.2.1,0,0,https://github.com/4brewebs/curIA,openCuria — Deterministic coding agent harness built on curia-soul-agents and curia-workspace.
+2026-12-23T16:29:18.604193Z,reeve-plugin,1.14.0-rc.1,0,0,https://github.com/reeve-iot/reeve-sdk,Write Reeve plugins in Rust
+2026-12-23T16:29:27.881358Z,ferabido-object,0.1.3,0,0,https://github.com/ferabido/ferabido,"Lossless parsing and serialisation of git objects (blob, tree, commit, tag) for ferabido"
+2026-12-23T16:29:29.542207Z,microsim-wdc,0.1.0,0,0,https://github.com/microsim-project/microsim,"Western Design Center's W65C02S CPU core for Microsim, and a board built around it"
+2026-12-23T16:29:36.139409Z,microsim,0.1.0,0,0,https://github.com/microsim-project/microsim,"Simulate microcontrollers and the circuits around them, to test unmodified firmware like ordinary software"
+2026-12-23T16:29:47.779006Z,microsim-cli,0.1.0,0,0,https://github.com/microsim-project/microsim,The microsim command: run firmware on a simulated microcontroller
+2026-12-23T16:30:50.102009Z,iceoryx2-ffi-service-types,0.11.0,0,0,https://github.com/eclipse-iceoryx/iceoryx2,iceoryx2: [internal] defines the services types for the language bindings
+2026-12-23T16:30:52.820047Z,lib-q-pwhash,0.1.0-rc.1,0,0,https://github.com/Enkom-Tech/libQ,"TSMH-1: memory-hard password KDF with Argon2id's memory layout over TurboSHAKE256, for lib-Q"
+2026-12-23T16:30:56.837025Z,lib-q-aegis,0.1.0-rc.1,0,0,https://github.com/Enkom-Tech/libQ,"AEGIS-256 AEAD (RFC 10032) for lib-Q, for AES-hardware-negotiated use; constant-time portable fallback"
+2026-12-23T16:31:06.810957Z,iceoryx2-ffi-python,0.11.0,0,0,https://github.com/eclipse-iceoryx/iceoryx2,iceoryx2 ffi python bindings
+2026-12-23T16:34:00.217966Z,tpt-nova-scripting-embedded,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"Sandboxed, embedded (Rhai) scripting for TPT Nova, with capability boundaries for AI-generated scripts"
+2026-12-23T16:35:12.877236Z,kodecs-mpegts,0.1.0,0,0,https://github.com/moq-dev/kodecs,"Sans-io MPEG transport stream demultiplexing, packetization, T-STD scheduling and clock recovery"
+2026-12-23T16:36:44.840195Z,bitaligned,0.1.0,0,0,https://github.com/rochusray/bitaligned,A rust no-std libary to work with data on bit level
+2026-12-23T16:37:02.324773Z,reforge-lintian-elf-header,0.1.0,0,0,,Recover Debian Lintian ELF header fields and diagnostics from saved readelf text without opening binaries.
+2026-12-23T16:37:22.894589Z,quicst-jni,0.5.0,0,0,https://github.com/mondain/quicst,JNI bridge exposing the quicst QUIC server to the red5 MoQ relay (native MoQ over QUIC)
+2026-12-23T16:38:21.225153Z,pxscrape-torchvpn,0.0.1,0,0,https://codeberg.org/VPNAPIWrappers2/proxy-scraper.git,TorchVPN API scraper
+2026-12-23T16:39:35.078248Z,ferabido-options,0.1.3,0,0,https://github.com/ferabido/ferabido,"Command-line option parser with the semantics of git's parse-options (ferabido, unofficial)"
+2026-12-23T16:39:58.522904Z,public-rs,0.1.0,0,0,https://github.com/Johnson-f/public-rs,Unofficial SDK for the Public.com brokerage API
+2026-12-23T16:45:39.381804Z,tpt-nova-render,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,GPU rendering for TPT Nova: wgpu (default) or tpt-prism backend
+2026-12-23T16:47:20.918317Z,cloacina-fleet-protocol,0.15.0,0,0,https://github.com/colliery-io/cloacina,The wire types of the protocol between cloacina-server and its agents.
+2026-12-23T16:48:11.255175Z,reforge-lintian-maintainer-commands,0.1.0,0,0,,Locate Lintian killall and mknod warnings in Debian maintainer scripts without executing shell commands.
+2026-12-23T16:49:40.595449Z,ferabido-pathspec,0.1.3,0,0,https://github.com/ferabido/ferabido,"Pathspec parsing and matching, and git's wildmatch glob engine, for ferabido"
+2026-12-23T16:49:58.23384Z,cqa-grader,0.1.0,0,0,https://github.com/padamson/cqa-grader,Grades a system's retrieval trace or answer against a cqa competency-question-answer benchmark
+2026-12-23T16:52:42.885408Z,hithink-finance-rs,0.1.1,0,0,https://github.com/fireinrain/hithink-finance-rs,Async and blocking Rust SDK for the public Hithink Financial API
+2026-12-23T16:53:09.232068Z,ixtick-core,0.0.1,0,0,https://github.com/kevin3080/ixtick,"Fast, regulator-agnostic Inline XBRL processor and validator with exact decimal values"
+2026-12-23T16:53:11.625127Z,ixtick,0.0.1,0,0,https://github.com/kevin3080/ixtick,"Command-line tool of ixtick, a fast, regulator-agnostic Inline XBRL processor and validator"
+2026-12-23T16:55:16.772444Z,yuba,0.0.0,0,0,https://github.com/fulgur-rs/yuba,"Name reservation for Yuba, a streaming PDF generation library for Rust"
+2026-12-23T16:56:16.865022Z,tpt-nova-ingest,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"Smart mesh ingestion for TPT Nova: .glb/.obj loading, convex decomposition, procedural auto-rig, and 3D collider generation"
+2026-12-23T16:57:31.715555Z,blackcube-php-compat,1.0.0,0,0,https://github.com/blackcubeio/rust-php-compat,"What makes Rust give the values PHP gives: the arithmetic of PHP on its integers and its floats, its casts to an integer and to a float, each measured against PHP 8.5. Port of @blackcube/php-compat."
+2026-12-23T16:59:22.845322Z,reforge-lintian-maintainer-tempfiles,0.1.0,0,0,,"Find Debian Lintian temporary file warnings in maintainer scripts, including line numbers and matched path indicators."
+2026-12-23T16:59:49.698966Z,ferabido-refs,0.1.3,0,0,https://github.com/ferabido/ferabido,"ferabido: references (loose refs, packed-refs, symbolic refs, transactions)"
+2026-12-23T17:00:06.579457Z,prometheus-scrape-manager,0.3.0,0,0,https://github.com/prometheus/scrape.rs,"Prometheus service discovery, HTTP client configuration, and scrape pool management"
+2026-12-23T17:01:11.285905Z,osm-renderer,0.1.0,0,0,https://github.com/chapmanjacobd/osm-renderer,Render OpenStreetMap extracts into high-detail Web Mercator GeoTIFF COGs
+2026-12-23T17:01:44.648733Z,tpt-nova-editor,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"TPT Nova scene/level editor v1: hierarchy, component inspector, 2D gizmos, and the Vibe GUI curve editor"
+2026-12-23T17:02:56.379071Z,infraloom,0.3.1,0,0,https://github.com/anuragstpl/infraloom,"Desktop editor for cloud, network and software architecture diagrams, with AI chat and live AWS/Azure validation"
+2026-12-23T17:03:59.481694Z,iati-cli,0.3.0,0,0,https://github.com/codywallace/iati-crates,Query IATI publications and export them to Parquet from the command line.
+2026-12-23T17:04:19.675339Z,blackcube-hazeltree,1.0.0,0,0,https://github.com/blackcubeio/rust-hazeltree,"Blackcube Hazeltree: nested sets keyed by rational numbers (Dan Hazel), the path of a node and its matrix, computed as PHP computes them. Port of the Hazeltree of blackcube/active-record."
+2026-12-23T17:05:53.194218Z,milluni-dateutil,0.2.1,0,0,https://github.com/milsidie/dateutil,Date and age utilities for Rust
+2026-12-23T17:09:18.922008Z,rnaa-runtime,0.6.0,0,0,https://github.com/deminden/RNAA,Execution counters and cooperative cancellation shared by the RNAA crates. This is an internal component of RNAA (https://crates.io/crates/rnaa) and has no stable API.
+2026-12-23T17:09:57.135507Z,ferabido-trace,0.1.3,0,0,https://github.com/ferabido/ferabido,"GIT_TRACE* tracing for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T17:10:09.514439Z,rnaa-analysis,0.6.0,0,0,https://github.com/deminden/RNAA,"RNAA numerical routines: designs, contrasts, residualization, correlation, modules and cohort QC. This is an internal component of RNAA (https://crates.io/crates/rnaa) and has no stable API."
+2026-12-23T17:10:27.798033Z,rnaa-formats,0.6.0,0,0,https://github.com/deminden/RNAA,"RNAA file formats: pure-Rust HDF5 matrices, AnnData, quantification and tables. This is an internal component of RNAA (https://crates.io/crates/rnaa) and has no stable API."
+2026-12-23T17:10:30.180457Z,reforge-lintian-empty-maintscript,0.1.0,0,0,,"Check Debian maintainer scripts for the Lintian maintainer-script-empty warning, including dh-make boilerplate."
+2026-12-23T17:10:56.423063Z,rnaa-storage,0.6.0,0,0,https://github.com/deminden/RNAA,"RNAA project catalog, artifact generations, shared storage and resource coordination. This is an internal component of RNAA (https://crates.io/crates/rnaa) and has no stable API."
+2026-12-23T17:11:46.448992Z,system76-scheduler-mango,0.1.0,0,0,https://github.com/iceyio/system76-scheduler-mango,Set the system76-scheduler foreground process from the focused window in mango
+2026-12-23T17:12:05.835931Z,rnaa-ingest,0.6.0,0,0,https://github.com/deminden/RNAA,"RNAA read ingestion, preprocessing, quantification and reference preparation. This is an internal component of RNAA (https://crates.io/crates/rnaa) and has no stable API."
+2026-12-23T17:12:21.141553Z,tpt-nova-scene,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Scene (de)serialization for TPT Nova: dump/restore the full ECS world to RON/JSON with versioned migrations
+2026-12-23T17:12:38.259026Z,rnaa-stages,0.6.0,0,0,https://github.com/deminden/RNAA,"RNAA analysis stages: transcript import, DESeq2, correlation and modules. This is an internal component of RNAA (https://crates.io/crates/rnaa) and has no stable API."
+2026-12-23T17:13:44.785426Z,lipan-media,0.59.0,0,0,https://github.com/tui-lipan/tui-lipan,Video frames and optional native FFmpeg playback for tui-lipan
+2026-12-23T17:14:00.535914Z,lipan-game,0.59.0,0,0,https://github.com/tui-lipan/tui-lipan,"Cell sprites, tile maps, cameras and fixed-step simulation for tui-lipan"
+2026-12-23T17:14:16.953992Z,lipan-cli,0.59.0,0,0,https://github.com/tui-lipan/tui-lipan,"Project starter, diagnostics and interactive widget playground for tui-lipan"
+2026-12-23T17:15:16.959546Z,ferrixd-plugin,1.1.0,0,0,https://github.com/ferrixd/ferrixd-plugin-sdk,SDK for ferrixd WASM plugins (ABI 4)
+2026-12-23T17:15:19.939069Z,ferrix-mockhost,1.1.0,0,0,https://github.com/ferrixd/ferrixd-plugin-sdk,"Test host for ferrixd WASM plugins: loads a module exactly like ferrixd, calls hooks, records actions"
+2026-12-23T17:15:25.521981Z,muxash,0.1.0,0,0,https://github.com/TheInfernitex/muxash,"A tmux popup dashboard: sessions, windows, panes and the listening ports each one owns"
+2026-12-23T17:16:04.863387Z,fm1-fat32,0.3.0,0,0,https://github.com/fm1-rust/fm1-rust,Async FAT32 volumes on the M-VAVE FM-1
+2026-12-23T17:18:27.352186Z,nixie-time,0.4.7,0,0,https://github.com/0kenx/nixie,Wasm-safe std::time drop-ins (Instant / SystemTime) for the Nixie SMT solver
+2026-12-23T17:18:28.629429Z,nixie-base,0.4.7,0,0,https://github.com/0kenx/nixie,"The pieces of the Nixie foundation every library crate needs: the environment snapshot, the no_std shims, the profiling counters, the error type"
+2026-12-23T17:18:31.512487Z,nixie-tla-syntax,0.4.7,0,0,https://github.com/0kenx/nixie,Pure-Rust TLA+ lexer and parser (SANY replacement) for the Nixie verification pipeline
+2026-12-23T17:18:34.153999Z,nixie-tla,0.4.7,0,0,https://github.com/0kenx/nixie,TLA+ intermediate representation: the KerA kernel language and lowering from surface syntax
+2026-12-23T17:18:36.83594Z,nixie-tla-explicit,0.4.7,0,0,https://github.com/0kenx/nixie,"Explicit-state model checking of TLA+ specifications, and their state graphs"
+2026-12-23T17:20:07.070874Z,ferabido-apply,0.1.3,0,0,https://github.com/ferabido/ferabido,Patch parsing and application for ferabido (git apply)
+2026-12-23T17:21:29.012096Z,rils_host_macros,0.5.0,0,0,https://github.com/rils-lang/rils,Optional derive macros for strongly-typed Rust host structs in Rils
+2026-12-23T17:21:38.001644Z,reforge-lintian-statoverride,0.1.0,0,0,,Locate unconditional dpkg-statoverride additions in Debian maintainer scripts using Lintian command and list rules.
