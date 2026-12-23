@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T15:19:04.67402Z,tagwise-core,0.1.1,0,0,https://github.com/aligheisar/tagwise,Core types for TagWise audio metadata and operations
+2026-12-23T15:19:12.998909Z,tagwise-plugin-protocol,0.1.1,0,0,https://github.com/aligheisar/tagwise,Wire protocol for TagWise producer plugins
+2026-12-23T15:19:18.181504Z,tagwise-sdk,0.1.1,0,0,https://github.com/aligheisar/tagwise,Rust SDK for writing TagWise producer plugins
+2026-12-23T15:20:35.589878Z,frieze-cargo,0.1.0,0,0,https://github.com/x7c1/frieze,Cargo gateway for frieze: collects registered schemas by building and running a scratch crate.
+2026-12-23T15:21:09.473347Z,reforge-lintian-changelog-version,0.1.0,0,0,,"Split Debian changelog versions into the fourteen fields used by Lintian, including NMU and Debian update suffixes."
+2026-12-23T15:21:43.141537Z,unmux,0.13.1,0,0,https://github.com/clintval/unmux,Flexible read parsing and demultiplexing to FASTX/SAM/BAM/CRAM.
+2026-12-23T15:23:36.995347Z,rc2k_program,0.1.0,0,0,https://github.com/Diatosta/rc2k_decomp,The API of the programs (WebAssembly modules) that mods bring to the game Rally Championship (rc2k)
+2026-12-23T15:23:54.637769Z,aiprediction-targets,0.1.0,0,0,,Calculate minimum sales and conversion rates for a revenue target with full refunds
+2026-12-23T15:25:21.924903Z,tpt-nova-telemetry,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Structured JSON/MessagePack telemetry for TPT Nova's AI-observable engine state
+2026-12-23T15:25:34.17599Z,terrarium-core,1.0.0,0,0,https://github.com/udoprog/terrarium,"The filesystem handle of terrarium, for libraries that work with any filesystem."
+2026-12-23T15:26:38.687376Z,lsmr-rs,0.1.0,0,0,https://github.com/FijianFloorKarate/lsmr-rs,Rust port of scipy.sparse.linalg.lsmr: iterative solver for sparse least-squares problems (Fong & Saunders 2010) with optional Python bindings
+2026-12-23T15:27:28.991676Z,ferroboot-test,0.2.0,0,0,https://github.com/datteroandrea/ferroboot,"Test support for ferroboot: boot the app in-process, send requests without a socket, swap components for mocks, start databases in containers."
+2026-12-23T15:27:46.58131Z,candler,0.26.0,0,0,https://github.com/CrackingShells/Candler,"Run, grade and compare experiments on LLM agents in isolated containers"
+2026-12-23T15:28:13.116865Z,ferabido-mailinfo,0.1.3,0,0,https://github.com/ferabido/ferabido,"Mail handling for ferabido: splitting mailboxes (mailsplit) and extracting authorship, message and patch from an e-mail (mailinfo)"
+2026-12-23T15:29:59.527326Z,dtaidistance-rs,0.1.0,0,0,https://github.com/FijianFloorKarate/dtaidistance-rs,"Rust port of dtaidistance: fast Dynamic Time Warping (1-D, N-D, warping paths, parallel distance matrices) with optional Python bindings"
+2026-12-23T15:30:19.1782Z,cingulate-statements,0.1.0,0,0,https://github.com/cortexkit/cingulate,"Closed readers for the Credential Vault's approval statements, and the envelope that approves them"
+2026-12-23T15:30:21.926359Z,netcup,0.0.0,0,0,,A command line utility for keeping a netcup DNS A record up to date
+2026-12-23T15:30:36.834962Z,frieze-wire,0.1.0,0,0,https://github.com/x7c1/frieze,Composition root for frieze: injects the concrete gateways and assembles the interactors.
+2026-12-23T15:31:47.2577Z,reforge-lintian-relation-predicate,0.1.0,0,0,,Parse and render one Debian dependency alternative with Lintian-compatible substitution variables and restriction handling.
+2026-12-23T15:34:03.690091Z,anchor-term,0.2.1,0,0,https://github.com/4DRIAN0RTIZ/anchor,"Terminal workflow for zsh: fixed input at the bottom, output above"
+2026-12-23T15:34:44.343063Z,bald-args-z-switches,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T15:35:52.249767Z,tpt-nova-anim,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"Skeletal animation: skinning, keyframe sampling, pose blending, and a simple animation state machine for TPT Nova"
+2026-12-23T15:36:42.593021Z,bamby,0.3.1,0,0,https://github.com/clintval/bamby,Group BAM records into read groups by the value of a tag.
+2026-12-23T15:37:21.449556Z,revtag,1.0.1,0,0,https://github.com/clintval/revtag,Reverse (and complement) array-like SAM tags for negative facing alignments.
+2026-12-23T15:37:58.418961Z,magicjar,0.3.1,0,0,https://github.com/clintval/magicjar,Make a Java JAR self-executing by prepending a shell preamble.
+2026-12-23T15:38:26.221294Z,ferabido-pcre2,0.1.3,0,0,https://github.com/ferabido/ferabido,"ferabido: a small safe wrapper around the PCRE2 library (BSD-3-Clause), for `git grep -P`"
+2026-12-23T15:39:04.811558Z,bald-args-plain,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T15:40:35.532344Z,frieze-cli,0.1.0,0,0,https://github.com/x7c1/frieze,Command-line front-end for frieze.
+2026-12-23T15:41:20.821783Z,tpt-nova-drivers,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"Hot-swappable behavior drivers for TPT Nova: driver trait, capability set, and an ArcSwap-based versioned registry"
+2026-12-23T15:42:40.651574Z,reforge-lintian-dep5-components,0.1.0,0,0,,Find Debian source archive components missing explicit DEP5 Files coverage using Lintian rules.
+2026-12-23T15:43:10.19412Z,biggietext,0.1.0,0,0,https://codeberg.org/maero/biggietext,Small utility to show typed text at a big size.
+2026-12-23T15:47:47.090515Z,yog-di,0.1.0,0,0,https://github.com/F000NKKK/Yog-Mod-Loader,"Typed, scope-owned dependency injection for Rust composition roots."
+2026-12-23T15:48:32.136023Z,ferabido-version,0.1.3,0,0,https://github.com/ferabido/ferabido,"Version string and protocol agent of ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T15:48:38.891613Z,yog-script-analyzer,0.1.0,0,0,https://github.com/F000NKKK/Yog-Mod-Loader,Standalone Yog Script language server and project-aware editor analysis
+2026-12-23T15:50:43.553908Z,vartovcf,9.2.1,0,0,https://github.com/clintval/vartovcf,Convert variants from VarDict/VarDictJava into VCF v4.2/v4.3 format.
+2026-12-23T15:51:53.178385Z,tpt-nova-neural-materials,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Live video-LLM neural material feeds: API contract + streamed frame-to-texture mapping for TPT Nova
+2026-12-23T15:52:33.472291Z,anon-telemetry,0.5.1,0,0,,Anonymous telemetry client for Rust with a tracing-subscriber layer
+2026-12-23T15:53:17.555745Z,reforge-lintian-dep5-uri,0.1.0,0,0,,Identify current and historical Debian copyright Format URIs and Lintian revision strings from raw bytes.
+2026-12-23T15:58:50.836318Z,ferabido-config,0.1.3,0,0,https://github.com/ferabido/ferabido,"ferabido: git configuration files, typed values, scopes and includes"
+2026-12-23T16:01:18.792583Z,clampd-contracts,0.1.0,0,0,https://github.com/clampd/clampd,"Clampd wire contracts: shared types, call binding hashes and test vectors"
+2026-12-23T16:01:19.608926Z,clampd-packs,0.1.0,0,0,https://github.com/clampd/clampd,"Clampd's built-in rule packs, embedded at build time"
+2026-12-23T16:01:21.675687Z,clampd-engine,0.1.0,0,0,https://github.com/clampd/clampd,"Clampd decision engine: pure, deterministic, no IO, no clock, no environment"
+2026-12-23T16:01:24.29632Z,clampd-local,0.1.0,0,0,https://github.com/clampd/clampd,"Clampd local state (SQLite) and hash-chained evidence for the hook and CLI (design doc 10 §6, §8)"
+2026-12-23T16:01:24.903728Z,clampd-policy,0.1.0,0,0,https://github.com/clampd/clampd,"Clampd policy tooling: load packs, lint, run fixtures, simulate call logs (doc 09)"
+2026-12-23T16:02:22.755444Z,tpt-nova-overlay,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,Highlight & Fix viewport overlay tooling for TPT Nova: select a screen region and generate an AI fix prompt
+2026-12-23T16:03:52.24683Z,reforge-lintian-elf-dynamic,0.1.0,0,0,,"Parse saved readelf dynamic section text into Debian Lintian library, search path, flag and diagnostic metadata."
+2026-12-23T16:05:18.819106Z,clampd-hook,0.1.0,0,0,https://github.com/clampd/clampd,"Clampd coding-agent hook: client protocols, workspace and policy sources, one hook call end to end (design doc 10)"
+2026-12-23T16:09:00.457475Z,ferabido-diff,0.1.3,0,0,https://github.com/ferabido/ferabido,"Line diff (Myers), unified patch output and three-way text merge for ferabido"
+2026-12-23T16:10:24.715966Z,brain-cli,0.6.0,0,0,https://github.com/thehumanworks/brain,"Local task handovers between Claude Code, Codex and Pi"
+2026-12-23T16:11:40.42444Z,capsid-quorum,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"What Capsid's replicated storage shares: the generations that fence replicas, majorities, claims, requests to every replica, and each worker's table of stores."
+2026-12-23T16:11:53.005459Z,capsid-segment-log,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Replicated logs on Capsid workers: a sequencer per generation, replicas that fsync every entry, claims that fence older generations, and catch-up by index range."
+2026-12-23T16:11:58.81669Z,capsid-announce,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Addresses that several Capsid edges share: announcing them by BGP, holding them by VRRP, and passing packets on to the edge that knows a connection."
+2026-12-23T16:12:02.684195Z,capsid-ledger-storage,0.1.0-alpha.4,0,0,https://github.com/tinrab/capsid,"Ledgers on Capsid workers: the sequencer of each ledger, its claims, epochs, retries, and snapshots, over the segment log's replicas."
+2026-12-23T16:12:51.948401Z,tpt-nova-physics,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,2D rigid-body physics for TPT Nova's ECS (components + deterministic sync step)
+2026-12-23T16:14:20.614563Z,reforge-lintian-dynsym,0.1.0,0,0,,Join readelf dynamic symbol rows with section and version metadata using Debian Lintian naming rules.
+2026-12-23T16:14:22.797754Z,sonos-mgr,0.1.0,0,0,https://github.com/vanackere/sonos-mgr,"Group Sonos rooms, set their volumes and follow the music between them, over the local network"
+2026-12-23T16:14:29.59445Z,curia-core,0.1.0,0,0,https://github.com/4brewebs/curIA,"Zero-dependency deterministic microkernel contracts (EAV graph, tick bus, DetRng, and system ports) for curIA."
+2026-12-23T16:14:59.206734Z,curia-engine-proto,0.1.0,0,0,https://github.com/4brewebs/curIA,Versioned NDJSON/JSON wire protocol (curia.engine.v1) for the headless openCuria worker engine.
+2026-12-23T16:15:27.173174Z,curia-scent,0.2.1,0,0,https://github.com/4brewebs/curIA,"Deterministic AST indexer, thermal impact distiller, and TOON serializer for curIA harnesses."
+2026-12-23T16:16:08.007788Z,rusty-ratchet,0.1.0,0,0,https://github.com/paulfariello/rusty-ratchet,"Signal protocol cryptography in pure Rust, without libsignal: X3DH and PQXDH, Double Ratchet and SPQR, sealed sender, sender keys and zkgroup. Not reviewed by a cryptographer: probably not for produc…"
+2026-12-23T16:16:42.584061Z,coho-delivery,2026.3.1,0,0,https://github.com/coho-cms/coho-delivery-sdk-rust,"Read content from Coho CMS: the delivery client, typed entries, images, and webhooks."
+2026-12-23T16:18:13.387208Z,nisshi-rdkafka,0.0.0,0,0,https://github.com/nisshi-io/solace-nisshi,Placeholder for the nisshi rdkafka crate; real releases come from the nisshi repository
