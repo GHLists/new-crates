@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-22T23:21:58.342706Z,lingxia-view-harmony,0.40.0,0,0,,"HarmonyOS adapter for the LingXia GPU View host: XComponent presentation, accessibility, input method and platform mechanics"
+2026-12-22T23:23:13.854354Z,block-keyboard,0.1.0,0,0,https://github.com/chipnertkj/block-keyboard,Windows app that blocks keyboard input
+2026-12-22T23:25:24.793526Z,veil-pds-core,1.0.1,0,0,https://github.com/aubrika/veil,Veil record formats and cryptography (suite 1).
+2026-12-22T23:25:26.54786Z,veil-pds-client,1.0.1,0,0,https://github.com/aubrika/veil,Veil client: owner and reader flows over any atproto host.
+2026-12-22T23:26:19.151631Z,warpgate-tui,0.1.0,0,0,https://github.com/Comprehensive-Computing/warp,"A terminal interface for Warpgate with browser sign-in, SSH, SFTP, and port forwarding"
+2026-12-22T23:27:53.147714Z,fsoptimize,0.1.1,0,0,https://github.com/gamepad64/fsoptimize,"Whole-tree optimizer: composes sparse, compress, and dedup phases in one ordered pass"
+2026-12-22T23:29:35.675724Z,lingxia-view-windows,0.40.0,0,0,,"Windows adapter for the LingXia GPU View host: a page's child window, presentation and input"
+2026-12-22T23:31:12.337474Z,primateria-format-eml,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,E-mail message (EML) decoder for the Primateria file converter
+2026-12-22T23:38:59.772307Z,remand-core,0.1.0,0,0,https://github.com/judexlabs/remand,"Core configuration, rule catalog, diff hashing, evidence receipts, and entropy ratchets for Remand."
+2026-12-22T23:39:09.476001Z,remand-guards,0.1.0,0,0,https://github.com/judexlabs/remand,"Tree-sitter AST integrity, waiver, test-tampering, and contract-comment guards for Remand."
+2026-12-22T23:39:17.392018Z,remand-adapters,0.1.0,0,0,https://github.com/judexlabs/remand,"Native linter, formatter, and test-runner adapters (TS/JS, Rust, Python, Go) for Remand."
+2026-12-22T23:39:25.438781Z,payday-super-checker,1.0.1,0,0,https://github.com/ryanduguid/australian-accounting,Experimental review aid for Australian payday-super deadlines and SG charge estimates
+2026-12-22T23:39:27.649098Z,remand-cli,0.1.0,0,0,https://github.com/judexlabs/remand,"Agent-first verification gate CLI and read-only MCP server wrapping native linters, formatters, and test runners."
+2026-12-22T23:39:32.040455Z,div7a-loan-review,1.0.1,0,0,https://github.com/ryanduguid/australian-accounting,Experimental review aid for ITAA 1936 Division 7A complying loan terms and minimum yearly repayments
+2026-12-22T23:39:38.939335Z,lodgment-calendar,1.0.2,0,0,https://github.com/ryanduguid/australian-accounting,Cited Australian lodgment program dates with explicit unknown facts
+2026-12-22T23:39:47.000006Z,solomons-sword,1.1.1,0,0,https://github.com/ryanduguid/australian-accounting,"Division 6 trust allocation, s 100A risk zoning and s 99B review aids"
+2026-12-22T23:39:53.645594Z,the-exchequer-tally,1.0.2,0,0,https://github.com/ryanduguid/australian-accounting,"Corporate tax, franking ledger and Division 203 benchmark review aids"
+2026-12-22T23:40:01.833965Z,the-wip-tally,1.0.1,0,0,https://github.com/ryanduguid/australian-accounting,Deterministic AASB 15 construction WIP schedule and practitioner review pack
+2026-12-22T23:41:40.289963Z,primateria-format-vobject,0.2.0,0,0,https://github.com/renan-aalmeida/primateria,vCard and iCalendar decoders and encoders for the Primateria file converter
+2026-12-22T23:41:57.445654Z,terrace,0.1.0,0,0,https://gitlab.com/tsluis/terrace,"A layered virtual filesystem for games and engines: stack host folders, archives, in-memory and remote content as shadowing backends"
+2026-12-22T23:43:49.918439Z,meshsync-storage,0.2.0,0,0,https://github.com/selimstone/meshsync,SQLite-backed persistence and operation-log storage for MeshSync.
+2026-12-22T23:45:30.897627Z,grapharch-preview,0.3.19,0,0,https://github.com/ekgf/grapharch,"GraphArch preview server: serves a website locally, rebuilds it when its sources change and reloads open pages"
+2026-12-22T23:48:12.813398Z,nethertun,0.1.0,0,0,https://github.com/veiledproject/nethertun,"Virtual network interfaces (TUN and TAP) with the same API on Linux, macOS, Windows, Android and iOS"
+2026-12-22T23:49:11.148249Z,deskline,0.1.0,0,0,,"Rust SDK for the Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed."
+2026-12-22T23:51:49.63053Z,base-http-hpack,0.5.0,0,0,https://github.com/base-rs/base-http,"HPACK field compression for HTTP/2, with independent encoder and decoder state and bounded, streaming decoding"
+2026-12-22T23:52:32.663845Z,pe-rs,0.1.0,0,0,https://github.com/archivesteak/rsis,"Pure-Rust Windows PE32/PE32+ parser, resource editor, dialog template editor, and icon/bitmap/version-info/manifest patching library"
+2026-12-22T23:52:33.736472Z,rsis-core,0.1.0,0,0,https://github.com/archivesteak/rsis,"Core RSIS container format (RSISPAK v1), compression framing, typed VM ISA/manifest, and shared constants"
+2026-12-22T23:52:36.708784Z,nsi-rs,0.1.0,0,0,https://github.com/archivesteak/rsis,"Standalone pure-Rust NSIS (.nsi/.nsh) lexer, preprocessor, parser, .nlf localization engine, and structured InstallerIr frontend"
+2026-12-22T23:52:38.483108Z,rsis-updater,0.1.0,0,0,https://github.com/archivesteak/rsis,"Lightweight embeddable RSIS authenticated updater (Rust + C ABI) with TUF signed metadata, Authenticode SPKI pinning, and rollback protection"
+2026-12-22T23:52:41.780874Z,rsis,0.1.0,0,0,https://github.com/archivesteak/rsis,"Pure-Rust Windows installer builder with classic Win32/MUI2 styling and Rust, TypeScript, TOML, CPack, and NSIS frontends"
+2026-12-22T23:52:51.108098Z,soulshale-keys,0.0.0,0,0,https://github.com/hthoene/soulshale,"Vanilla's registry entry and tag names as typed constants, for plugins. Part of the Soulshale Minecraft server; this version is a placeholder until the first release."
+2026-12-22T23:52:53.542424Z,soulshale-handover,0.0.0,0,0,https://github.com/hthoene/soulshale,Hands a world from the thread that owns it to a thread that waits for it. Part of the Soulshale Minecraft server; this version is a placeholder until the first release.
+2026-12-22T23:52:55.736191Z,soulshale-platform,0.0.0,0,0,https://github.com/hthoene/soulshale,The platform layer of Soulshale: the one place that talks to the operating system. Part of the Soulshale Minecraft server; this version is a placeholder until the first release.
+2026-12-22T23:57:01.286723Z,ato-benchmark-compare,1.0.2,0,0,https://github.com/ryanduguid/australian-accounting,Compare profit and loss figures against the ATO small business benchmarks
+2026-12-23T00:01:38.090647Z,gst-review,1.2.0,0,0,https://github.com/ryanduguid/australian-accounting,Review aids for Australian GST coding and BAS-to-ledger reconciliation
+2026-12-23T00:03:43.087507Z,ptp-management-client,1.0.0,0,0,https://github.com/babymotte/ptp-management-client,Client for the PTP management interface of linuxptp's ptp4l
+2026-12-23T00:06:12.851631Z,canonic-agent-kit-core,0.14.0,0,0,https://github.com/canonic2/canonic,Shared agent identities and configuration scope for Canonic Agent Kit
+2026-12-23T00:07:09.768625Z,canonic-agent-kit-lint,0.14.0,0,0,https://github.com/canonic2/canonic,Static diagnostics for coding agent configuration and instructions
+2026-12-23T00:07:10.203252Z,canonic-agent-kit-sessions,0.14.0,0,0,https://github.com/canonic2/canonic,Model connections and conversation lifecycle for Canonic Agent Kit
+2026-12-23T00:07:10.687172Z,canonic-agent-kit-skills,0.14.0,0,0,https://github.com/canonic2/canonic,"Native skill rendering, validation and installation paths for Canonic Agent Kit"
+2026-12-23T00:08:40.344574Z,bald-merge-starts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T00:16:33.896651Z,cargo-squint,0.1.0,0,0,https://github.com/AndyGauge/cargo-squint,"Ecosystem-aware modernization: crate upgrade plans, std replacements, and edition migrations for your Rust code"
+2026-12-23T00:17:39.813207Z,pxscrape-uvpn,0.0.1,0,0,https://codeberg.org/VPNAPIWrappers2/proxy-scraper.git,UVPN API scraper
