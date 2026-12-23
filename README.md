@@ -8,94 +8,71 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 04:20 UTC
+## Latest list — 2026-12-23 05:18 UTC
 
-New crates published between 2026-12-23 03:20 UTC and 2026-12-23 04:20 UTC.
+New crates published between 2026-12-23 04:20 UTC and 2026-12-23 05:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T04-20-37-116487Z.csv)
+[Full CSV](data/new-crates-2026-12-23T05-18-50-077679Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 03:22:07 | [xxun-deckcraft-model](https://crates.io/crates/xxun-deckcraft-model) | 0.7.0 | 0 | DeckCraft document model: presentations, masters, layouts, slides, shapes, text… |
-| 2026-12-23 03:22:34 | [deskwing](https://crates.io/crates/deskwing) | 0.1.0 | 0 | A cross-platform Rust toolkit for native desktop events, screen capture, and sy… |
-| 2026-12-23 03:22:41 | [slashbuilder-presenter-cbor](https://crates.io/crates/slashbuilder-presenter-cbor) | 0.1.0 | 0 | Deterministic CBOR (an RFC 8949 section 4.2.1 subset) with integer map keys and… |
-| 2026-12-23 03:22:50 | [slashbuilder-presenter-names](https://crates.io/crates/slashbuilder-presenter-names) | 0.1.0 | 0 | The name profile for untrusted app and device names shown in a consent prompt:… |
-| 2026-12-23 03:22:53 | [ctl-agents](https://crates.io/crates/ctl-agents) | 0.9.0-rc.9 | 0 | Zero-dependency coding-agent shell environment detection |
-| 2026-12-23 03:22:54 | [slashbuilder-presenter-spec](https://crates.io/crates/slashbuilder-presenter-spec) | 0.1.0 | 0 | The wire types of the BenixOS presenter spec, v0: the semantic UI tree, its fra… |
-| 2026-12-23 03:22:55 | [blitz-codeact](https://crates.io/crates/blitz-codeact) | 2.2.0 | 0 | CodeAct for MCP servers: programs that call a typed read-only SDK |
-| 2026-12-23 03:23:00 | [slashbuilder-presenter-core](https://crates.io/crates/slashbuilder-presenter-core) | 0.1.0 | 0 | The headless presenter core of the BenixOS presenter spec: revision chain, cred… |
-| 2026-12-23 03:24:04 | [clyote-iceberg](https://crates.io/crates/clyote-iceberg) | 0.3.0 | 0 | Apache Iceberg tables for Clyote: the table contract, the catalog port and snap… |
-| 2026-12-23 03:25:01 | [sabnzbd-core](https://crates.io/crates/sabnzbd-core) | 0.1.0 | 0 | Async Rust client library for the SABnzbd API |
-| 2026-12-23 03:25:54 | [rospeek-core](https://crates.io/crates/rospeek-core) | 0.1.0 | 0 | Message decoder and bag reader interface for rospeek |
-| 2026-12-23 03:25:57 | [rospeek-db3](https://crates.io/crates/rospeek-db3) | 0.1.0 | 0 | Reader of ROS 2 bags in SQLite3 (.db3) for rospeek |
-| 2026-12-23 03:25:57 | [rospeek-mcap](https://crates.io/crates/rospeek-mcap) | 0.1.0 | 0 | Reader of ROS 2 bags in MCAP (.mcap) for rospeek |
-| 2026-12-23 03:25:58 | [rospeek-app](https://crates.io/crates/rospeek-app) | 0.1.0 | 0 | Shared state and logic of the rospeek applications |
-| 2026-12-23 03:26:01 | [rospeek-gui](https://crates.io/crates/rospeek-gui) | 0.1.0 | 0 | GUI application of rospeek to browse ROS 2 bags |
-| 2026-12-23 03:28:01 | [reforge-debconf-apt-progress](https://crates.io/crates/reforge-debconf-apt-progress) | 0.1.0 | 0 | Preview Debian debconf-apt-progress scaling, cancellation requests and media pr… |
-| 2026-12-23 03:31:05 | [godray](https://crates.io/crates/godray) | 0.0.1 | 0 | Name placeholder: volumetric light / god rays experiments to come. |
-| 2026-12-23 03:32:31 | [xxun-craft-zip-8048f8e](https://crates.io/crates/xxun-craft-zip-8048f8e) | 0.7.0 | 0 | ZIP archives from untrusted files: a preflight of the end records and central d… |
-| 2026-12-23 03:33:43 | [backsplice-core](https://crates.io/crates/backsplice-core) | 0.1.0 | 0 | Core IR, causal provenance DAG, Arrow schema, and memory abstractions for backs… |
-| 2026-12-23 03:33:46 | [trammel-env](https://crates.io/crates/trammel-env) | 0.1.0 | 0 | Zero-allocation undo-trail environments for suffix-automaton patches, SQL scope… |
-| 2026-12-23 03:33:59 | [clyote-kafka](https://crates.io/crates/clyote-kafka) | 0.3.0 | 0 | The Kafka-compatible topic destination: one message per record, produced to Apa… |
-| 2026-12-23 03:35:00 | [trammel-vm](https://crates.io/crates/trammel-vm) | 0.1.0 | 0 | Safe Rust attribute-automaton logit VM with undo-trail fork/rollback, jump-forw… |
-| 2026-12-23 03:35:30 | [backsplice-rsp](https://crates.io/crates/backsplice-rsp) | 0.1.0 | 0 | GDB/rr Remote Serial Protocol codec, DR0-DR3 watchpoint multiplexer, and Replay… |
-| 2026-12-23 03:35:33 | [sabnzbd-cli](https://crates.io/crates/sabnzbd-cli) | 0.1.0 | 0 | Terminal CLI for the SABnzbd API |
-| 2026-12-23 03:35:36 | [backsplice-dwarf](https://crates.io/crates/backsplice-dwarf) | 0.1.0 | 0 | DWARF v5 unwinding, DW_OP_* evaluation, and cross-language operand lineage via… |
-| 2026-12-23 03:38:24 | [reforge-deb-systemd-links](https://crates.io/crates/reforge-deb-systemd-links) | 0.1.0 | 0 | Predict the ordered links Debian deb-systemd-helper expects from a snapshot of… |
-| 2026-12-23 03:39:43 | [gesta-macros](https://crates.io/crates/gesta-macros) | 0.1.1 | 0 | Derives and attributes for gesta's domain traits (re-exported by gesta-core). |
-| 2026-12-23 03:39:49 | [backsplice-cpython](https://crates.io/crates/backsplice-cpython) | 0.1.0 | 0 | Out-of-process CPython 3.12..3.14 and free-threaded 3.14t frame and _PyStackRef… |
-| 2026-12-23 03:40:01 | [rospeek-tui](https://crates.io/crates/rospeek-tui) | 0.1.0 | 0 | TUI application of rospeek to browse ROS 2 bags in the terminal |
-| 2026-12-23 03:40:07 | [gesta-iac](https://crates.io/crates/gesta-iac) | 0.1.1 | 0 | Gesta's infrastructure-as-code engine: resources, providers, plan, write-ahead… |
-| 2026-12-23 03:40:18 | [gesta-state](https://crates.io/crates/gesta-state) | 0.1.1 | 0 | The protocol of Gesta's remote state store: leases with fencing tokens, rows an… |
-| 2026-12-23 03:40:38 | [gesta-core](https://crates.io/crates/gesta-core) | 0.1.1 | 0 | Pure domain kernel for Gesta: events, commands, aggregates, views, policies and… |
-| 2026-12-23 03:41:49 | [gesta-infisical](https://crates.io/crates/gesta-infisical) | 0.1.1 | 0 | An Infisical secret source for gesta-iac: one environment's secrets, downloaded… |
-| 2026-12-23 03:42:56 | [xxun-craft-opc-8048f8e](https://crates.io/crates/xxun-craft-opc-8048f8e) | 0.7.0 | 0 | Open Packaging Conventions (ECMA-376 Part 2): the ZIP container of DOCX, XLSX a… |
-| 2026-12-23 03:44:00 | [clyote-local](https://crates.io/crates/clyote-local) | 0.3.0 | 0 | A local directory as the object store of Clyote. |
-| 2026-12-23 03:46:08 | [sabnzbd-mcp](https://crates.io/crates/sabnzbd-mcp) | 0.1.0 | 0 | Model Context Protocol server exposing the SABnzbd API to LLM clients |
-| 2026-12-23 03:47:33 | [rospeek](https://crates.io/crates/rospeek) | 0.1.0 | 0 | Inspect ROS 2 bags in the CLI, TUI and GUI without a ROS environment |
-| 2026-12-23 03:48:47 | [reforge-adduser-conf](https://crates.io/crates/reforge-adduser-conf) | 0.1.1 | 0 | Trace Debian adduser.conf assignments, warnings and invalid ID range settings i… |
-| 2026-12-23 03:49:03 | [macho-ac](https://crates.io/crates/macho-ac) | 0.2.0 | 0 | Parse, edit and write Mach-O files (apple-crates) |
-| 2026-12-23 03:50:18 | [backsplice-slice](https://crates.io/crates/backsplice-slice) | 0.1.0 | 0 | Stateless cross-runtime backward dataflow slicer and twin-trace divergence bise… |
-| 2026-12-23 03:52:30 | [gesta-state-worker](https://crates.io/crates/gesta-state-worker) | 0.1.1 | 0 | Gesta's remote state store as a Worker: the gesta-state protocol on Durable Obj… |
-| 2026-12-23 03:52:46 | [ergo-aeron-src](https://crates.io/crates/ergo-aeron-src) | 0.1.0+aeron.1.54.4 | 0 | Aeron's C sources for ergo-aeron-sys, including the optional test loss generato… |
-| 2026-12-23 03:52:50 | [ergo-aeron-sys-aarch64-apple-darwin](https://crates.io/crates/ergo-aeron-sys-aarch64-apple-darwin) | 0.1.0+aeron.1.54.4 | 0 | Static Aeron libraries and headers for aarch64-apple-darwin, used by ergo-aeron… |
-| 2026-12-23 03:52:54 | [ergo-aeron-sys-aarch64-unknown-linux-gnu](https://crates.io/crates/ergo-aeron-sys-aarch64-unknown-linux-gnu) | 0.1.0+aeron.1.54.4 | 0 | Static Aeron libraries and headers for aarch64-unknown-linux-gnu, used by ergo-… |
-| 2026-12-23 03:52:58 | [ergo-aeron-sys-x86_64-unknown-linux-gnu](https://crates.io/crates/ergo-aeron-sys-x86_64-unknown-linux-gnu) | 0.1.0+aeron.1.54.4 | 0 | Static Aeron libraries and headers for x86_64-unknown-linux-gnu, used by ergo-a… |
-| 2026-12-23 03:53:02 | [ergo-aeron-sys-x86_64-unknown-linux-musl](https://crates.io/crates/ergo-aeron-sys-x86_64-unknown-linux-musl) | 0.1.0+aeron.1.54.4 | 0 | Static Aeron libraries and headers for x86_64-unknown-linux-musl, used by ergo-… |
-| 2026-12-23 03:53:20 | [xxun-craft-pptx](https://crates.io/crates/xxun-craft-pptx) | 0.7.0 | 0 | PresentationML (ECMA-376 part 1, chapter 19): the model of a .pptx presentation… |
-| 2026-12-23 03:54:01 | [clyote-mssql](https://crates.io/crates/clyote-mssql) | 0.3.0 | 0 | The SQL Server destination of Clyote. |
-| 2026-12-23 03:56:32 | [truenas-core](https://crates.io/crates/truenas-core) | 0.1.0 | 0 | Unofficial async Rust client library for the TrueNAS API |
-| 2026-12-23 03:59:12 | [reforge-initramfs-hooks](https://crates.io/crates/reforge-initramfs-hooks) | 0.1.0 | 0 | Preview Debian mkinitramfs hook selection, skipped files and prerequisite pairs… |
-| 2026-12-23 04:01:07 | [gesta-host](https://crates.io/crates/gesta-host) | 0.1.1 | 0 | Gesta's object protocol: commit, receipts, outbox, delivery and drain over a sy… |
-| 2026-12-23 04:03:46 | [xxun-deckcraft-pptx](https://crates.io/crates/xxun-deckcraft-pptx) | 0.7.0 | 0 | DeckCraft PPTX: Office Open XML (PresentationML/DrawingML) import and export, w… |
-| 2026-12-23 04:04:01 | [clyote-mysql](https://crates.io/crates/clyote-mysql) | 0.3.0 | 0 | The MySQL destination of Clyote. |
-| 2026-12-23 04:04:24 | [ergo-aeron-sys](https://crates.io/crates/ergo-aeron-sys) | 0.1.0+aeron.1.54.4 | 0 | Raw bindings to the Aeron C client, media driver and archive client, and links… |
-| 2026-12-23 04:04:52 | [codel-connectors](https://crates.io/crates/codel-connectors) | 0.1.2 | 0 | Bound SQL, Redis, Neo4j, file and HTTP connectors for Codel |
-| 2026-12-23 04:04:59 | [codel-inference](https://crates.io/crates/codel-inference) | 0.1.2 | 0 | Local and HTTP model execution for Codel |
-| 2026-12-23 04:05:08 | [codel-runtime](https://crates.io/crates/codel-runtime) | 0.1.2 | 0 | Configurable resource bindings for the Codel SDK |
-| 2026-12-23 04:07:01 | [truenas-frontend](https://crates.io/crates/truenas-frontend) | 0.1.0 | 0 | Internal shared settings, arguments, and typed changes for truenas-cli and true… |
-| 2026-12-23 04:09:06 | [bald-wasm-index-sections](https://crates.io/crates/bald-wasm-index-sections) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 04:09:35 | [reforge-linux-version](https://crates.io/crates/reforge-linux-version) | 0.1.0 | 0 | Compare Debian Linux image versions and stably sort annotated inventories like… |
-| 2026-12-23 04:09:53 | [bald-macho-unwind-table](https://crates.io/crates/bald-macho-unwind-table) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 04:11:12 | [gesta-iac-cloudflare](https://crates.io/crates/gesta-iac-cloudflare) | 0.1.1 | 0 | Cloudflare resources for gesta-iac: Worker scripts (with Durable Objects and wo… |
-| 2026-12-23 04:11:52 | [memoria-core](https://crates.io/crates/memoria-core) | 0.1.1 | 0 | Standalone offline Git-native knowledge engine for embedded and CLI Memoria con… |
-| 2026-12-23 04:13:36 | [aleapix-format](https://crates.io/crates/aleapix-format) | 0.1.0-alpha.1 | 0 | Experimental ALP archive metadata, integrity and resource limits |
-| 2026-12-23 04:14:01 | [clyote-postgres](https://crates.io/crates/clyote-postgres) | 0.3.0 | 0 | The PostgreSQL source and destination of Clyote. |
-| 2026-12-23 04:14:10 | [xxun-craft-metafile-f428c3d](https://crates.io/crates/xxun-craft-metafile-f428c3d) | 0.7.0 | 0 | Windows Metafile (WMF), Enhanced Metafile (EMF) and EMF+ reader into a neutral… |
-| 2026-12-23 04:14:32 | [aleapix-core](https://crates.io/crates/aleapix-core) | 0.1.0-alpha.1 | 0 | Adaptive lossless image-set archives and weighted random retrieval |
-| 2026-12-23 04:14:52 | [aleapix](https://crates.io/crates/aleapix) | 0.1.0-alpha.1 | 0 | Experimental Aleapix Rust library facade |
-| 2026-12-23 04:15:13 | [aleapix-cli](https://crates.io/crates/aleapix-cli) | 0.1.0-alpha.1 | 0 | Command-line tool for experimental Aleapix image archives |
-| 2026-12-23 04:15:40 | [ergo-aeron](https://crates.io/crates/ergo-aeron) | 0.1.0+aeron.1.54.4 | 0 | Fast, idiomatic Rust API over Aeron's C client, Archive client and media driver |
-| 2026-12-23 04:17:31 | [truenas-cli](https://crates.io/crates/truenas-cli) | 0.1.0 | 0 | Unofficial terminal CLI for the TrueNAS API |
-| 2026-12-23 04:17:39 | [tinyssl-linux-x64](https://crates.io/crates/tinyssl-linux-x64) | 0.0.3 | 0 | The native library of TinySSL for linux-x64. Use the crate tinyssl. |
-| 2026-12-23 04:17:42 | [tinyssl-linux-arm64](https://crates.io/crates/tinyssl-linux-arm64) | 0.0.3 | 0 | The native library of TinySSL for linux-arm64. Use the crate tinyssl. |
-| 2026-12-23 04:17:45 | [tinyssl-windows-x64](https://crates.io/crates/tinyssl-windows-x64) | 0.0.3 | 0 | The native library of TinySSL for windows-x64. Use the crate tinyssl. |
-| 2026-12-23 04:17:47 | [truenas-mcp](https://crates.io/crates/truenas-mcp) | 0.1.0 | 0 | Unofficial Model Context Protocol server exposing the TrueNAS API to LLM clients |
-| 2026-12-23 04:17:48 | [tinyssl-windows-arm64](https://crates.io/crates/tinyssl-windows-arm64) | 0.0.3 | 0 | The native library of TinySSL for windows-arm64. Use the crate tinyssl. |
-| 2026-12-23 04:17:51 | [tinyssl-macos-arm64](https://crates.io/crates/tinyssl-macos-arm64) | 0.0.3 | 0 | The native library of TinySSL for macos-arm64. Use the crate tinyssl. |
-| 2026-12-23 04:18:48 | [virtio-accel-shared-queue](https://crates.io/crates/virtio-accel-shared-queue) | 0.6.0 | 0 | Split virtqueue over memory a driver and a device share, for any memory accessor |
-| 2026-12-23 04:19:26 | [tiara-guard](https://crates.io/crates/tiara-guard) | 0.4.0 | 0 | Hardcoded <100 LOC HITL, bind-host, CDP loopback, and untrusted output guard fo… |
-| 2026-12-23 04:19:55 | [reforge-lintian-phpapi](https://crates.io/crates/reforge-lintian-phpapi) | 0.1.0 | 0 | Reproduce Debian Lintian missing-dependency-on-phpapi diagnostics from legacy P… |
+| 2026-12-23 04:21:08 | [gesta-memory](https://crates.io/crates/gesta-memory) | 0.1.1 | 0 | In-memory Gesta platform for tests: rusqlite objects, a deterministic scheduler… |
+| 2026-12-23 04:23:20 | [godray-control](https://crates.io/crates/godray-control) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:23:25 | [godray-core](https://crates.io/crates/godray-core) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:23:33 | [godray-environment](https://crates.io/crates/godray-environment) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:23:44 | [godray-format](https://crates.io/crates/godray-format) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:23:58 | [godray-image](https://crates.io/crates/godray-image) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:24:01 | [clyote-pubsub](https://crates.io/crates/clyote-pubsub) | 0.3.0 | 0 | The Pub/Sub publisher for domain events: the topics:publish REST call behind th… |
+| 2026-12-23 04:24:35 | [xxun-deckcraft-anim](https://crates.io/crates/xxun-deckcraft-anim) | 0.7.0 | 0 | DeckCraft slide show timing: animation sequences, per-shape animation state ove… |
+| 2026-12-23 04:26:57 | [ergo-aeron-driver](https://crates.io/crates/ergo-aeron-driver) | 0.1.0+aeron.1.54.4 | 0 | Run the Aeron media driver with aeronmd or media_driver and inspect it with aer… |
+| 2026-12-23 04:27:49 | [mac-stat](https://crates.io/crates/mac-stat) | 0.0.1 | 0 | Fast, safe access to file, directory, and volume attributes on macOS |
+| 2026-12-23 04:28:05 | [tinyssl](https://crates.io/crates/tinyssl) | 0.0.3 | 0 | TinySSL (Tiny Super Secure Layer): small post-quantum TLS 1.3 and crypto librar… |
+| 2026-12-23 04:30:16 | [reforge-lintian-locales](https://crates.io/crates/reforge-lintian-locales) | 0.1.0 | 0 | Check Debian translation directory names and suggest Lintian locale corrections… |
+| 2026-12-23 04:31:11 | [gesta-client](https://crates.io/crates/gesta-client) | 0.1.1 | 0 | A native client for a model a Worker serves: the Domain calls and the admin rou… |
+| 2026-12-23 04:32:01 | [godray-model](https://crates.io/crates/godray-model) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:34:01 | [clyote-redshift](https://crates.io/crates/clyote-redshift) | 0.3.0 | 0 | The Amazon Redshift destination: Data API client with SigV4, planner, control r… |
+| 2026-12-23 04:35:00 | [xxun-deckcraft-text](https://crates.io/crates/xxun-deckcraft-text) | 0.7.0 | 0 | DeckCraft text layout: runs to shaped glyph lines with bullets, indents, spacin… |
+| 2026-12-23 04:38:20 | [commonssl-linux-x64](https://crates.io/crates/commonssl-linux-x64) | 0.0.3 | 0 | The native library of CommonSSL for linux-x64. Use the crate commonssl. |
+| 2026-12-23 04:39:31 | [laravel-cash](https://crates.io/crates/laravel-cash) | 0.1.0 | 0 | The fields a cash pickup payout needs, and checks for them, for Laravel Rust, w… |
+| 2026-12-23 04:40:28 | [dpdk-kit](https://crates.io/crates/dpdk-kit) | 0.1.1 | 0 | Safe Rust wrappers for DPDK 23.11: ports, packet buffers, offloads, route looku… |
+| 2026-12-23 04:40:37 | [reforge-lintian-pkgconfig](https://crates.io/crates/reforge-lintian-pkgconfig) | 0.1.0 | 0 | Diagnose Debian pkg-config file placement and cross-architecture path reference… |
+| 2026-12-23 04:42:01 | [godray-multisample](https://crates.io/crates/godray-multisample) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:42:19 | [gesta-cloudflare](https://crates.io/crates/gesta-cloudflare) | 0.1.1 | 0 | Runs a Gesta model on Cloudflare: one Durable Object class hosting every object… |
+| 2026-12-23 04:44:02 | [clyote-aws-secrets](https://crates.io/crates/clyote-aws-secrets) | 0.3.0 | 0 | AWS Secrets Manager access with version pins and the secret reference syntax, o… |
+| 2026-12-23 04:45:26 | [xxun-deckcraft-render](https://crates.io/crates/xxun-deckcraft-render) | 0.7.0 | 0 | DeckCraft renderer: slides, layouts and masters to pixels (vello_cpu): fills, o… |
+| 2026-12-23 04:48:36 | [commonssl-linux-arm64](https://crates.io/crates/commonssl-linux-arm64) | 0.0.3 | 0 | The native library of CommonSSL for linux-arm64. Use the crate commonssl. |
+| 2026-12-23 04:51:00 | [reforge-lintian-dep3](https://crates.io/crates/reforge-lintian-dep3) | 0.1.0 | 0 | Check Debian DEP-3 patch descriptions, attribution and upstream forwarding agai… |
+| 2026-12-23 04:51:01 | [gesta-conformance](https://crates.io/crates/gesta-conformance) | 0.1.1 | 0 | Platform conformance suite for Gesta: a fixture model and scenarios any platfor… |
+| 2026-12-23 04:52:00 | [godray-provision](https://crates.io/crates/godray-provision) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 04:54:00 | [clyote-secret-manager](https://crates.io/crates/clyote-secret-manager) | 0.3.0 | 0 | Google Secret Manager access with version pins, the secret reference syntax and… |
+| 2026-12-23 04:55:49 | [xxun-gridcraft-core](https://crates.io/crates/xxun-gridcraft-core) | 0.7.0 | 0 | GridCraft core types: cell addresses, values, errors, date serials (xxun's buil… |
+| 2026-12-23 04:56:58 | [tenure](https://crates.io/crates/tenure) | 0.0.1 | 0 | Keyed async task supervision for Tokio with typed results, retries and atomic r… |
+| 2026-12-23 04:58:51 | [commonssl-windows-x64](https://crates.io/crates/commonssl-windows-x64) | 0.0.3 | 0 | The native library of CommonSSL for windows-x64. Use the crate commonssl. |
+| 2026-12-23 04:59:20 | [c-export](https://crates.io/crates/c-export) | 0.1.0 | 0 | Attribute macro to generate C ABI wrappers from idiomatic Rust impl blocks |
+| 2026-12-23 05:01:23 | [reforge-lintian-dpatch](https://crates.io/crates/reforge-lintian-dpatch) | 0.1.0 | 0 | Audit ordinary Debian dpatch lists, missing patch files and patch descriptions… |
+| 2026-12-23 05:02:04 | [godray-android-pack](https://crates.io/crates/godray-android-pack) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 05:04:02 | [clyote-runtime](https://crates.io/crates/clyote-runtime) | 0.3.0 | 0 | Shared runtime plumbing and post-commit publication for the clyote and clyote-t… |
+| 2026-12-23 05:06:13 | [xxun-craft-gridcraft-format](https://crates.io/crates/xxun-craft-gridcraft-format) | 0.7.0 | 0 | GridCraft's native JSON workbook file: its extensions, reader and pretty writer… |
+| 2026-12-23 05:09:07 | [commonssl-windows-arm64](https://crates.io/crates/commonssl-windows-arm64) | 0.0.3 | 0 | The native library of CommonSSL for windows-arm64. Use the crate commonssl. |
+| 2026-12-23 05:09:09 | [loupecam-protocol](https://crates.io/crates/loupecam-protocol) | 0.0.0 | 0 | Placeholder: the first real release of loupecam-protocol is on its way |
+| 2026-12-23 05:09:12 | [loupecam](https://crates.io/crates/loupecam) | 0.0.0 | 0 | Placeholder: the first real release of loupecam is on its way |
+| 2026-12-23 05:09:14 | [planchet-crypto](https://crates.io/crates/planchet-crypto) | 0.0.0-alpha.0 | 0 | Portable Rust hashing and prehashed ECDSA with application-installed crypto pro… |
+| 2026-12-23 05:09:14 | [loupecam-isp](https://crates.io/crates/loupecam-isp) | 0.0.0 | 0 | Placeholder: the first real release of loupecam-isp is on its way |
+| 2026-12-23 05:09:15 | [planchet-transport](https://crates.io/crates/planchet-transport) | 0.0.0-alpha.0 | 0 | Bounded, credential-redacting Dogecoin RPC transport |
+| 2026-12-23 05:09:16 | [planchet-primitives](https://crates.io/crates/planchet-primitives) | 0.0.0-alpha.0 | 0 | Allocation-free Dogecoin hashes, networks, addresses, and exact amounts |
+| 2026-12-23 05:09:17 | [planchet-consensus](https://crates.io/crates/planchet-consensus) | 0.0.0-alpha.0 | 0 | Bounded zero-copy Dogecoin transaction, AuxPoW header and block decoding |
+| 2026-12-23 05:09:18 | [planchet-psbt](https://crates.io/crates/planchet-psbt) | 0.0.0-alpha.0 | 0 | Byte-preserving BIP174 v0 maps and checked offline legacy P2PKH payments |
+| 2026-12-23 05:10:57 | [cloakpipe-gate](https://crates.io/crates/cloakpipe-gate) | 0.16.0 | 0 | The CloakPipe tool gate's decision logic: contracts, Cedar policy, approvals, s… |
+| 2026-12-23 05:11:09 | [bald-pdb-incremental-frames](https://crates.io/crates/bald-pdb-incremental-frames) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-23 05:11:13 | [brolgac](https://crates.io/crates/brolgac) | 0.0.0 | 0 | Compiles Java bytecode to native code. Not installed through cargo: see the rep… |
+| 2026-12-23 05:11:42 | [reforge-lintian-binnmu](https://crates.io/crates/reforge-lintian-binnmu) | 0.1.0 | 0 | Check Debian intra-source version dependencies for four Lintian binary-only reb… |
+| 2026-12-23 05:12:01 | [godray-shader](https://crates.io/crates/godray-shader) | 0.3.0 | 0 | Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal |
+| 2026-12-23 05:13:21 | [zan-trace](https://crates.io/crates/zan-trace) | 0.0.9 | 0 | Read and write Lake's .trace and .hash files, and compute module traces. |
+| 2026-12-23 05:14:02 | [clyote-s3](https://crates.io/crates/clyote-s3) | 0.3.0 | 0 | The Amazon S3 destination: its contract and document settings, and the client t… |
+| 2026-12-23 05:15:11 | [planchet-rpc-types](https://crates.io/crates/planchet-rpc-types) | 0.0.0-alpha.0 | 0 | Typed Dogecoin Core RPC values with exact decimal amounts |
+| 2026-12-23 05:16:33 | [vortex-pivco](https://crates.io/crates/vortex-pivco) | 0.99.0 | 0 | Vortex PIVCO-Huffman wavelet-tree byte encoding for u8 columns |
+| 2026-12-23 05:16:36 | [xxun-craft-csv](https://crates.io/crates/xxun-craft-csv) | 0.7.0 | 0 | Delimited text (CSV, TSV) and SYLK: encoding detection, delimiter sniffing, a b… |
+| 2026-12-23 05:16:38 | [vortex-binned](https://crates.io/crates/vortex-binned) | 0.99.0 | 0 | Numeric arrays with learned and power-of-two bins for Vortex |
 
 ## Data source
 

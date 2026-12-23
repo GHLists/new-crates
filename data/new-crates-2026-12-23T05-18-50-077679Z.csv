@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T04:21:08.43072Z,gesta-memory,0.1.1,0,0,https://github.com/gesta-rs/gesta,"In-memory Gesta platform for tests: rusqlite objects, a deterministic scheduler and the Story DSL."
+2026-12-23T04:23:20.514726Z,godray-control,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:23:25.923486Z,godray-core,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:23:33.021289Z,godray-environment,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:23:44.571673Z,godray-format,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:23:58.536748Z,godray-image,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:24:01.554634Z,clyote-pubsub,0.3.0,0,0,https://github.com/clyote/clyote,"The Pub/Sub publisher for domain events: the topics:publish REST call behind the core's publish port, with ADC and the shared hardened HTTP builder."
+2026-12-23T04:24:35.393616Z,xxun-deckcraft-anim,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft slide show timing: animation sequences, per-shape animation state over time, and transition frame layouts (xxun's build of `deckcraft-anim` 0.19.0, storytold/deckcraft at 7fbdc08, source un…"
+2026-12-23T04:26:57.886321Z,ergo-aeron-driver,0.1.0+aeron.1.54.4,0,0,https://github.com/mimran1980/ergo-aeron,Run the Aeron media driver with aeronmd or media_driver and inspect it with aeron-stat
+2026-12-23T04:27:49.204127Z,mac-stat,0.0.1,0,0,https://github.com/Dr-Emann/mac-stat,"Fast, safe access to file, directory, and volume attributes on macOS"
+2026-12-23T04:28:05.199946Z,tinyssl,0.0.3,0,0,https://github.com/QudsLab/NextSSL,TinySSL (Tiny Super Secure Layer): small post-quantum TLS 1.3 and crypto library. The native library comes with the crate.
+2026-12-23T04:30:16.240701Z,reforge-lintian-locales,0.1.0,0,0,,Check Debian translation directory names and suggest Lintian locale corrections using a caller-provided language registry.
+2026-12-23T04:31:11.063563Z,gesta-client,0.1.1,0,0,https://github.com/gesta-rs/gesta,A native client for a model a Worker serves: the Domain calls and the admin routes over HTTP.
+2026-12-23T04:32:01.325082Z,godray-model,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:34:01.58573Z,clyote-redshift,0.3.0,0,0,https://github.com/clyote/clyote,"The Amazon Redshift destination: Data API client with SigV4, planner, control records and recovery."
+2026-12-23T04:35:00.699784Z,xxun-deckcraft-text,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft text layout: runs to shaped glyph lines with bullets, indents, spacing, alignment, anchoring, autofit and caret hit testing (xxun's build of `deckcraft-text` 0.19.0, storytold/deckcraft at…"
+2026-12-23T04:38:20.288806Z,commonssl-linux-x64,0.0.3,0,0,https://github.com/QudsLab/NextSSL,The native library of CommonSSL for linux-x64. Use the crate commonssl.
+2026-12-23T04:39:31.041977Z,laravel-cash,0.1.0,0,0,https://github.com/outafrica/laravel-cash,"The fields a cash pickup payout needs, and checks for them, for Laravel Rust, with the same answers as Laravel PHP and Go"
+2026-12-23T04:40:28.896653Z,dpdk-kit,0.1.1,0,0,https://github.com/ParrotXray/DPDK-rs,"Safe Rust wrappers for DPDK 23.11: ports, packet buffers, offloads, route lookup, crypto, events and more"
+2026-12-23T04:40:37.049306Z,reforge-lintian-pkgconfig,0.1.0,0,0,,Diagnose Debian pkg-config file placement and cross-architecture path references from staged package bytes.
+2026-12-23T04:42:01.961417Z,godray-multisample,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:42:19.404287Z,gesta-cloudflare,0.1.1,0,0,https://github.com/gesta-rs/gesta,"Runs a Gesta model on Cloudflare: one Durable Object class hosting every object, and a Worker front."
+2026-12-23T04:44:02.584952Z,clyote-aws-secrets,0.3.0,0,0,https://github.com/clyote/clyote,"AWS Secrets Manager access with version pins and the secret reference syntax, over the shared HTTP stack and AWS Signature Version 4."
+2026-12-23T04:45:26.186929Z,xxun-deckcraft-render,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft renderer: slides, layouts and masters to pixels (vello_cpu): fills, outlines, effects, pictures, text, tables, charts (xxun's build of `deckcraft-render` 0.19.0, storytold/deckcraft at 7fbd…"
+2026-12-23T04:48:36.102732Z,commonssl-linux-arm64,0.0.3,0,0,https://github.com/QudsLab/NextSSL,The native library of CommonSSL for linux-arm64. Use the crate commonssl.
+2026-12-23T04:51:00.646242Z,reforge-lintian-dep3,0.1.0,0,0,,"Check Debian DEP-3 patch descriptions, attribution and upstream forwarding against five Lintian diagnostics."
+2026-12-23T04:51:01.607642Z,gesta-conformance,0.1.1,0,0,https://github.com/gesta-rs/gesta,Platform conformance suite for Gesta: a fixture model and scenarios any platform must pass.
+2026-12-23T04:52:00.218066Z,godray-provision,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T04:54:00.836469Z,clyote-secret-manager,0.3.0,0,0,https://github.com/clyote/clyote,"Google Secret Manager access with version pins, the secret reference syntax and the credential rotation guard."
+2026-12-23T04:55:49.647123Z,xxun-gridcraft-core,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft core types: cell addresses, values, errors, date serials (xxun's build of `gridcraft-core` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T04:56:58.266664Z,tenure,0.0.1,0,0,https://github.com/soltiHQ/tenure,"Keyed async task supervision for Tokio with typed results, retries and atomic replacement"
+2026-12-23T04:58:51.806781Z,commonssl-windows-x64,0.0.3,0,0,https://github.com/QudsLab/NextSSL,The native library of CommonSSL for windows-x64. Use the crate commonssl.
+2026-12-23T04:59:20.924884Z,c-export,0.1.0,0,0,https://github.com/RodrigoAroeira/c-export,Attribute macro to generate C ABI wrappers from idiomatic Rust impl blocks
+2026-12-23T05:01:23.631817Z,reforge-lintian-dpatch,0.1.0,0,0,,"Audit ordinary Debian dpatch lists, missing patch files and patch descriptions from offline source inventories."
+2026-12-23T05:02:04.596786Z,godray-android-pack,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T05:04:02.147208Z,clyote-runtime,0.3.0,0,0,https://github.com/clyote/clyote,Shared runtime plumbing and post-commit publication for the clyote and clyote-transform binaries.
+2026-12-23T05:06:13.026235Z,xxun-craft-gridcraft-format,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft's native JSON workbook file: its extensions, reader and pretty writer (xxun's build of `craft-gridcraft-format` 0.1.0, storytold/craft-libs at 9a6d894, source unchanged)"
+2026-12-23T05:09:07.407614Z,commonssl-windows-arm64,0.0.3,0,0,https://github.com/QudsLab/NextSSL,The native library of CommonSSL for windows-arm64. Use the crate commonssl.
+2026-12-23T05:09:09.994279Z,loupecam-protocol,0.0.0,0,0,https://github.com/cinderblock/loupecam,Placeholder: the first real release of loupecam-protocol is on its way
+2026-12-23T05:09:12.211963Z,loupecam,0.0.0,0,0,https://github.com/cinderblock/loupecam,Placeholder: the first real release of loupecam is on its way
+2026-12-23T05:09:14.535001Z,planchet-crypto,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,Portable Rust hashing and prehashed ECDSA with application-installed crypto providers
+2026-12-23T05:09:14.653292Z,loupecam-isp,0.0.0,0,0,https://github.com/cinderblock/loupecam,Placeholder: the first real release of loupecam-isp is on its way
+2026-12-23T05:09:15.12836Z,planchet-transport,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,"Bounded, credential-redacting Dogecoin RPC transport"
+2026-12-23T05:09:16.383379Z,planchet-primitives,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,"Allocation-free Dogecoin hashes, networks, addresses, and exact amounts"
+2026-12-23T05:09:17.93443Z,planchet-consensus,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,"Bounded zero-copy Dogecoin transaction, AuxPoW header and block decoding"
+2026-12-23T05:09:18.853445Z,planchet-psbt,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,Byte-preserving BIP174 v0 maps and checked offline legacy P2PKH payments
+2026-12-23T05:10:57.836088Z,cloakpipe-gate,0.16.0,0,0,https://github.com/rohansx/cloakpipe,"The CloakPipe tool gate's decision logic: contracts, Cedar policy, approvals, side-effect operations and gate events, independent of any transport"
+2026-12-23T05:11:09.898148Z,bald-pdb-incremental-frames,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T05:11:13.104297Z,brolgac,0.0.0,0,0,https://github.com/brolgac/brolga,Compiles Java bytecode to native code. Not installed through cargo: see the repository.
+2026-12-23T05:11:42.642696Z,reforge-lintian-binnmu,0.1.0,0,0,,Check Debian intra-source version dependencies for four Lintian binary-only rebuild diagnostics.
+2026-12-23T05:12:01.982023Z,godray-shader,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T05:13:21.229466Z,zan-trace,0.0.9,0,0,https://github.com/tamnd/zan,"Read and write Lake's .trace and .hash files, and compute module traces."
+2026-12-23T05:14:02.021919Z,clyote-s3,0.3.0,0,0,https://github.com/clyote/clyote,"The Amazon S3 destination: its contract and document settings, and the client they build over the commit protocol's object store."
+2026-12-23T05:15:11.168921Z,planchet-rpc-types,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,Typed Dogecoin Core RPC values with exact decimal amounts
+2026-12-23T05:16:33.993772Z,vortex-pivco,0.99.0,0,0,https://github.com/vortex-data/vortex,Vortex PIVCO-Huffman wavelet-tree byte encoding for u8 columns
+2026-12-23T05:16:36.30577Z,xxun-craft-csv,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Delimited text (CSV, TSV) and SYLK: encoding detection, delimiter sniffing, a bounded record parser, field quoting, and a SYLK (.slk) reader. (xxun's build of `craft-csv` 0.1.0, storytold/craft-libs…"
+2026-12-23T05:16:38.717939Z,vortex-binned,0.99.0,0,0,https://github.com/vortex-data/vortex,Numeric arrays with learned and power-of-two bins for Vortex
