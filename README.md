@@ -8,57 +8,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 00:19 UTC
+## Latest list — 2026-12-23 01:18 UTC
 
-New crates published between 2026-12-22 23:21 UTC and 2026-12-23 00:19 UTC.
+New crates published between 2026-12-23 00:19 UTC and 2026-12-23 01:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T00-19-19-928125Z.csv)
+[Full CSV](data/new-crates-2026-12-23T01-18-50-143933Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-22 23:21:58 | [lingxia-view-harmony](https://crates.io/crates/lingxia-view-harmony) | 0.40.0 | 0 | HarmonyOS adapter for the LingXia GPU View host: XComponent presentation, acces… |
-| 2026-12-22 23:23:13 | [block-keyboard](https://crates.io/crates/block-keyboard) | 0.1.0 | 0 | Windows app that blocks keyboard input |
-| 2026-12-22 23:25:24 | [veil-pds-core](https://crates.io/crates/veil-pds-core) | 1.0.1 | 0 | Veil record formats and cryptography (suite 1). |
-| 2026-12-22 23:25:26 | [veil-pds-client](https://crates.io/crates/veil-pds-client) | 1.0.1 | 0 | Veil client: owner and reader flows over any atproto host. |
-| 2026-12-22 23:26:19 | [warpgate-tui](https://crates.io/crates/warpgate-tui) | 0.1.0 | 0 | A terminal interface for Warpgate with browser sign-in, SSH, SFTP, and port for… |
-| 2026-12-22 23:27:53 | [fsoptimize](https://crates.io/crates/fsoptimize) | 0.1.1 | 0 | Whole-tree optimizer: composes sparse, compress, and dedup phases in one ordere… |
-| 2026-12-22 23:29:35 | [lingxia-view-windows](https://crates.io/crates/lingxia-view-windows) | 0.40.0 | 0 | Windows adapter for the LingXia GPU View host: a page's child window, presentat… |
-| 2026-12-22 23:31:12 | [primateria-format-eml](https://crates.io/crates/primateria-format-eml) | 0.2.0 | 0 | E-mail message (EML) decoder for the Primateria file converter |
-| 2026-12-22 23:38:59 | [remand-core](https://crates.io/crates/remand-core) | 0.1.0 | 0 | Core configuration, rule catalog, diff hashing, evidence receipts, and entropy… |
-| 2026-12-22 23:39:09 | [remand-guards](https://crates.io/crates/remand-guards) | 0.1.0 | 0 | Tree-sitter AST integrity, waiver, test-tampering, and contract-comment guards… |
-| 2026-12-22 23:39:17 | [remand-adapters](https://crates.io/crates/remand-adapters) | 0.1.0 | 0 | Native linter, formatter, and test-runner adapters (TS/JS, Rust, Python, Go) fo… |
-| 2026-12-22 23:39:25 | [payday-super-checker](https://crates.io/crates/payday-super-checker) | 1.0.1 | 0 | Experimental review aid for Australian payday-super deadlines and SG charge est… |
-| 2026-12-22 23:39:27 | [remand-cli](https://crates.io/crates/remand-cli) | 0.1.0 | 0 | Agent-first verification gate CLI and read-only MCP server wrapping native lint… |
-| 2026-12-22 23:39:32 | [div7a-loan-review](https://crates.io/crates/div7a-loan-review) | 1.0.1 | 0 | Experimental review aid for ITAA 1936 Division 7A complying loan terms and mini… |
-| 2026-12-22 23:39:38 | [lodgment-calendar](https://crates.io/crates/lodgment-calendar) | 1.0.2 | 0 | Cited Australian lodgment program dates with explicit unknown facts |
-| 2026-12-22 23:39:47 | [solomons-sword](https://crates.io/crates/solomons-sword) | 1.1.1 | 0 | Division 6 trust allocation, s 100A risk zoning and s 99B review aids |
-| 2026-12-22 23:39:53 | [the-exchequer-tally](https://crates.io/crates/the-exchequer-tally) | 1.0.2 | 0 | Corporate tax, franking ledger and Division 203 benchmark review aids |
-| 2026-12-22 23:40:01 | [the-wip-tally](https://crates.io/crates/the-wip-tally) | 1.0.1 | 0 | Deterministic AASB 15 construction WIP schedule and practitioner review pack |
-| 2026-12-22 23:41:40 | [primateria-format-vobject](https://crates.io/crates/primateria-format-vobject) | 0.2.0 | 0 | vCard and iCalendar decoders and encoders for the Primateria file converter |
-| 2026-12-22 23:41:57 | [terrace](https://crates.io/crates/terrace) | 0.1.0 | 0 | A layered virtual filesystem for games and engines: stack host folders, archive… |
-| 2026-12-22 23:43:49 | [meshsync-storage](https://crates.io/crates/meshsync-storage) | 0.2.0 | 0 | SQLite-backed persistence and operation-log storage for MeshSync. |
-| 2026-12-22 23:45:30 | [grapharch-preview](https://crates.io/crates/grapharch-preview) | 0.3.19 | 0 | GraphArch preview server: serves a website locally, rebuilds it when its source… |
-| 2026-12-22 23:48:12 | [nethertun](https://crates.io/crates/nethertun) | 0.1.0 | 0 | Virtual network interfaces (TUN and TAP) with the same API on Linux, macOS, Win… |
-| 2026-12-22 23:49:11 | [deskline](https://crates.io/crates/deskline) | 0.1.0 | 0 | Rust SDK for the Deskline unified API: connectors, Vault, REST dispatch, MCP, c… |
-| 2026-12-22 23:51:49 | [base-http-hpack](https://crates.io/crates/base-http-hpack) | 0.5.0 | 0 | HPACK field compression for HTTP/2, with independent encoder and decoder state… |
-| 2026-12-22 23:52:32 | [pe-rs](https://crates.io/crates/pe-rs) | 0.1.0 | 0 | Pure-Rust Windows PE32/PE32+ parser, resource editor, dialog template editor, a… |
-| 2026-12-22 23:52:33 | [rsis-core](https://crates.io/crates/rsis-core) | 0.1.0 | 0 | Core RSIS container format (RSISPAK v1), compression framing, typed VM ISA/mani… |
-| 2026-12-22 23:52:36 | [nsi-rs](https://crates.io/crates/nsi-rs) | 0.1.0 | 0 | Standalone pure-Rust NSIS (.nsi/.nsh) lexer, preprocessor, parser, .nlf localiz… |
-| 2026-12-22 23:52:38 | [rsis-updater](https://crates.io/crates/rsis-updater) | 0.1.0 | 0 | Lightweight embeddable RSIS authenticated updater (Rust + C ABI) with TUF signe… |
-| 2026-12-22 23:52:41 | [rsis](https://crates.io/crates/rsis) | 0.1.0 | 0 | Pure-Rust Windows installer builder with classic Win32/MUI2 styling and Rust, T… |
-| 2026-12-22 23:52:51 | [soulshale-keys](https://crates.io/crates/soulshale-keys) | 0.0.0 | 0 | Vanilla's registry entry and tag names as typed constants, for plugins. Part of… |
-| 2026-12-22 23:52:53 | [soulshale-handover](https://crates.io/crates/soulshale-handover) | 0.0.0 | 0 | Hands a world from the thread that owns it to a thread that waits for it. Part… |
-| 2026-12-22 23:52:55 | [soulshale-platform](https://crates.io/crates/soulshale-platform) | 0.0.0 | 0 | The platform layer of Soulshale: the one place that talks to the operating syst… |
-| 2026-12-22 23:57:01 | [ato-benchmark-compare](https://crates.io/crates/ato-benchmark-compare) | 1.0.2 | 0 | Compare profit and loss figures against the ATO small business benchmarks |
-| 2026-12-23 00:01:38 | [gst-review](https://crates.io/crates/gst-review) | 1.2.0 | 0 | Review aids for Australian GST coding and BAS-to-ledger reconciliation |
-| 2026-12-23 00:03:43 | [ptp-management-client](https://crates.io/crates/ptp-management-client) | 1.0.0 | 0 | Client for the PTP management interface of linuxptp's ptp4l |
-| 2026-12-23 00:06:12 | [canonic-agent-kit-core](https://crates.io/crates/canonic-agent-kit-core) | 0.14.0 | 0 | Shared agent identities and configuration scope for Canonic Agent Kit |
-| 2026-12-23 00:07:09 | [canonic-agent-kit-lint](https://crates.io/crates/canonic-agent-kit-lint) | 0.14.0 | 0 | Static diagnostics for coding agent configuration and instructions |
-| 2026-12-23 00:07:10 | [canonic-agent-kit-sessions](https://crates.io/crates/canonic-agent-kit-sessions) | 0.14.0 | 0 | Model connections and conversation lifecycle for Canonic Agent Kit |
-| 2026-12-23 00:07:10 | [canonic-agent-kit-skills](https://crates.io/crates/canonic-agent-kit-skills) | 0.14.0 | 0 | Native skill rendering, validation and installation paths for Canonic Agent Kit |
-| 2026-12-23 00:08:40 | [bald-merge-starts](https://crates.io/crates/bald-merge-starts) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 00:16:33 | [cargo-squint](https://crates.io/crates/cargo-squint) | 0.1.0 | 0 | Ecosystem-aware modernization: crate upgrade plans, std replacements, and editi… |
-| 2026-12-23 00:17:39 | [pxscrape-uvpn](https://crates.io/crates/pxscrape-uvpn) | 0.0.1 | 0 | UVPN API scraper |
+| 2026-12-23 00:30:23 | [rocko](https://crates.io/crates/rocko) | 0.0.0 | 0 | Placeholder: reserved for the rocko coding-agent CLI. Not usable yet. |
+| 2026-12-23 00:30:25 | [heyrocko](https://crates.io/crates/heyrocko) | 0.0.0 | 0 | Placeholder: reserved for the heyrocko project (the rocko CLI). Not usable yet. |
+| 2026-12-23 00:30:27 | [heyrocko-protocols](https://crates.io/crates/heyrocko-protocols) | 0.0.0 | 0 | Placeholder: reserved for the heyrocko project's shared protocol types. Not usa… |
+| 2026-12-23 00:33:10 | [bb_king](https://crates.io/crates/bb_king) | 1.0.0 | 0 | BBCode to defanged HTML and plain text, through one parse to a tree |
+| 2026-12-23 00:34:28 | [nakkash-vello-cpu](https://crates.io/crates/nakkash-vello-cpu) | 0.4.0 | 0 | Temporary patched fork of Linebender vello_cpu 0.4.0 for nakkash (SIMD highp pa… |
+| 2026-12-23 00:40:48 | [acausal](https://crates.io/crates/acausal) | 4.0.0-alpha.3 | 0 | Seeded RNG, weighted choices, Markov models, finite conditioning, stateless cou… |
+| 2026-12-23 00:43:04 | [opinionate](https://crates.io/crates/opinionate) | 0.1.0 | 0 | Framework behind cargo-opinionate, an opinionated linter for rust: rules, diagn… |
+| 2026-12-23 00:43:14 | [opinionate-cli](https://crates.io/crates/opinionate-cli) | 0.1.0 | 0 | The command line of cargo-opinionate, an opinionated linter for rust, for binar… |
+| 2026-12-23 00:43:19 | [opinionate-house](https://crates.io/crates/opinionate-house) | 0.1.0 | 0 | The house ruleset for cargo-opinionate, an opinionated linter for rust. |
+| 2026-12-23 00:43:23 | [cargo-opinionate](https://crates.io/crates/cargo-opinionate) | 0.1.0 | 0 | An opinionated linter for rust. |
+| 2026-12-23 00:43:59 | [nakkash-profile](https://crates.io/crates/nakkash-profile) | 1.0.0 | 0 | Reads what the toolchain's coverage tools write: the text form of a merged prof… |
+| 2026-12-23 00:44:12 | [nakkash-trace](https://crates.io/crates/nakkash-trace) | 1.0.0 | 0 | Traces a flat-colour raster picture into a layered nakkash scene: colour region… |
+| 2026-12-23 00:44:25 | [nakkash-fuzz](https://crates.io/crates/nakkash-fuzz) | 1.0.0 | 0 | Finds and shrinks nakkash's bugs with nakkash alone: delta debugging over a sce… |
+| 2026-12-23 00:44:52 | [capsule-engine](https://crates.io/crates/capsule-engine) | 0.1.0 | 0 | capsule-engine in Rust: the guard for the asg/inference pack, and the admission… |
+| 2026-12-23 00:44:57 | [actionstate-deal](https://crates.io/crates/actionstate-deal) | 0.0.1 | 0 | The x-deal-v0 and x-deal-v1 deal record profiles over capsule-evidence's store… |
+| 2026-12-23 00:46:40 | [oxstyle_report](https://crates.io/crates/oxstyle_report) | 0.2.0 | 0 | Stylelint-compatible result model and formatters for oxstyle |
+| 2026-12-23 00:47:58 | [oxstyle_language_server](https://crates.io/crates/oxstyle_language_server) | 0.2.0 | 0 | Stylelint-compatible language server for oxstyle |
+| 2026-12-23 00:48:27 | [cw-sandbox](https://crates.io/crates/cw-sandbox) | 0.1.0 | 0 | Confine a child process: path rules, inherited descriptors, Linux Landlock, mac… |
+| 2026-12-23 00:48:33 | [oxstyle_cli](https://crates.io/crates/oxstyle_cli) | 0.2.0 | 0 | Command line interface and language server entry point for oxstyle |
+| 2026-12-23 00:49:17 | [krapfli-encoder](https://crates.io/crates/krapfli-encoder) | 0.2.0 | 0 | The krapfli compression pipeline: seeds, optimization, and verification of ultr… |
+| 2026-12-23 00:49:45 | [devup-editor-collab](https://crates.io/crates/devup-editor-collab) | 1.3.0 | 0 | WebSocket server for editing devup-editor documents together, for axum and vesp… |
+| 2026-12-23 00:51:28 | [acausal-tessera](https://crates.io/crates/acausal-tessera) | 0.1.0-alpha.1 | 0 | Lays out tiles on a lattice of cells from a seed, under authored rules and lear… |
+| 2026-12-23 00:51:32 | [noscat-fips-core](https://crates.io/crates/noscat-fips-core) | 0.1.0 | 0 | Noscat's copy of nvpn-fips-core 0.4.124, with fixes its authors have not releas… |
+| 2026-12-23 00:51:59 | [noscat-relay](https://crates.io/crates/noscat-relay) | 0.5.0 | 0 | A members-only Nostr relay for one Noscat mesh. |
+| 2026-12-23 00:55:51 | [cf-gears-toolkit-macro-model](https://crates.io/crates/cf-gears-toolkit-macro-model) | 0.1.0 | 0 | Typed models of the ToolKit gear and contract attributes, shared by the ToolKit… |
+| 2026-12-23 00:57:08 | [laravel-rust-organization-macros](https://crates.io/crates/laravel-rust-organization-macros) | 0.5.1 | 0 | Procedural macros for laravel-rust-organization. |
+| 2026-12-23 00:59:19 | [slackjaw](https://crates.io/crates/slackjaw) | 0.1.0 | 0 | Slack from the command line, as yourself, across several workspaces |
+| 2026-12-23 00:59:28 | [redhaven-tenantry](https://crates.io/crates/redhaven-tenantry) | 0.14.0 | 0 | Multi-tenancy for Laravel for Rust. |
+| 2026-12-23 01:02:30 | [redhaven-tenant-spatie-activitylog](https://crates.io/crates/redhaven-tenant-spatie-activitylog) | 0.1.2 | 0 | Tenants for spatie-laravel-activitylog: each tenant has its own activity log, t… |
+| 2026-12-23 01:02:35 | [redhaven-tenant-spatie-medialibrary](https://crates.io/crates/redhaven-tenant-spatie-medialibrary) | 0.1.2 | 0 | Tenants for spatie-laravel-medialibrary: each tenant has its own media, rows an… |
+| 2026-12-23 01:02:41 | [redhaven-tenant-spatie-permission](https://crates.io/crates/redhaven-tenant-spatie-permission) | 0.1.2 | 0 | Tenants for spatie-laravel-permission: each tenant has its own roles and permis… |
+| 2026-12-23 01:02:45 | [redhaven-tenant-spatie-tags](https://crates.io/crates/redhaven-tenant-spatie-tags) | 0.1.2 | 0 | Tenants for spatie-laravel-tags: each tenant has its own tags, through redhaven… |
+| 2026-12-23 01:08:10 | [bald-output-debug-split-contents](https://crates.io/crates/bald-output-debug-split-contents) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-23 01:09:15 | [bald-layout-script-absorb](https://crates.io/crates/bald-layout-script-absorb) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-23 01:09:36 | [meneau-config](https://crates.io/crates/meneau-config) | 0.3.0 | 0 | Typed configuration and application defaults for Meneau desktop UIs |
+| 2026-12-23 01:12:28 | [meneau-core](https://crates.io/crates/meneau-core) | 0.3.0 | 0 | Geometry, layout, accessible semantics and retained scene primitives for Meneau |
+| 2026-12-23 01:15:03 | [meneau-i18n](https://crates.io/crates/meneau-i18n) | 0.3.0 | 0 | Locale negotiation and localized message catalogs for Meneau applications |
+| 2026-12-23 01:18:00 | [radarr-core](https://crates.io/crates/radarr-core) | 0.1.0 | 0 | Async Rust client library for the Radarr API |
+| 2026-12-23 01:18:08 | [meneau-text](https://crates.io/crates/meneau-text) | 0.3.0 | 0 | Text shaping, glyph layout and line geometry for Meneau editors |
+| 2026-12-23 01:18:09 | [radarr-catalog](https://crates.io/crates/radarr-catalog) | 0.1.0 | 0 | Internal operation catalog crate shared by radarr-cli and radarr-mcp |
+| 2026-12-23 01:18:26 | [tny-ui](https://crates.io/crates/tny-ui) | 1.1.1 | 0 | Portable Markdown forms, terminal rendering, a JSON lines bridge and a stdio MC… |
+| 2026-12-23 01:18:28 | [radarr-cli](https://crates.io/crates/radarr-cli) | 0.1.0 | 0 | Terminal CLI for the Radarr API |
+| 2026-12-23 01:18:49 | [radarr-mcp](https://crates.io/crates/radarr-mcp) | 0.1.0 | 0 | Model Context Protocol server exposing the Radarr API to LLM clients |
 
 ## Data source
 

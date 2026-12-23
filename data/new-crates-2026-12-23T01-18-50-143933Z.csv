@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T00:30:23.790651Z,rocko,0.0.0,0,0,,Placeholder: reserved for the rocko coding-agent CLI. Not usable yet.
+2026-12-23T00:30:25.897398Z,heyrocko,0.0.0,0,0,,Placeholder: reserved for the heyrocko project (the rocko CLI). Not usable yet.
+2026-12-23T00:30:27.873311Z,heyrocko-protocols,0.0.0,0,0,,Placeholder: reserved for the heyrocko project's shared protocol types. Not usable yet.
+2026-12-23T00:33:10.288142Z,bb_king,1.0.0,0,0,https://github.com/Proven-Correct/bb_king,"BBCode to defanged HTML and plain text, through one parse to a tree"
+2026-12-23T00:34:28.847499Z,nakkash-vello-cpu,0.4.0,0,0,https://github.com/lefinehq/nakkash,Temporary patched fork of Linebender vello_cpu 0.4.0 for nakkash (SIMD highp pack and 8-bit nearest rounding).
+2026-12-23T00:40:48.540269Z,acausal,4.0.0-alpha.3,0,0,https://github.com/abrisene/acausal,"Seeded RNG, weighted choices, Markov models, finite conditioning, stateless counter hashing, and pairwise graph networks"
+2026-12-23T00:43:04.096597Z,opinionate,0.1.0,0,0,https://github.com/smohekey/cargo-opinionate,"Framework behind cargo-opinionate, an opinionated linter for rust: rules, diagnostics, fixes and config."
+2026-12-23T00:43:14.23061Z,opinionate-cli,0.1.0,0,0,https://github.com/smohekey/cargo-opinionate,"The command line of cargo-opinionate, an opinionated linter for rust, for binaries that bundle their own rulesets."
+2026-12-23T00:43:19.211032Z,opinionate-house,0.1.0,0,0,https://github.com/smohekey/cargo-opinionate,"The house ruleset for cargo-opinionate, an opinionated linter for rust."
+2026-12-23T00:43:23.950831Z,cargo-opinionate,0.1.0,0,0,https://github.com/smohekey/cargo-opinionate,An opinionated linter for rust.
+2026-12-23T00:43:59.597867Z,nakkash-profile,1.0.0,0,0,https://github.com/lefinehq/nakkash,"Reads what the toolchain's coverage tools write: the text form of a merged profile, the JSON export of a binary's coverage map, and the crate a symbol's mangling names. The evaluator and the fuzzer b…"
+2026-12-23T00:44:12.887956Z,nakkash-trace,1.0.0,0,0,https://github.com/lefinehq/nakkash,"Traces a flat-colour raster picture into a layered nakkash scene: colour regions as fills sharing their boundaries, and ink above them as tapered strokes."
+2026-12-23T00:44:25.416806Z,nakkash-fuzz,1.0.0,0,0,https://github.com/lefinehq/nakkash,"Finds and shrinks nakkash's bugs with nakkash alone: delta debugging over a scene's own tree to the smallest scene that keeps a predicate, probes that observe a candidate in a bounded child process,…"
+2026-12-23T00:44:52.542108Z,capsule-engine,0.1.0,0,0,https://github.com/action-state-group/actionstate,"capsule-engine in Rust: the guard for the asg/inference pack, and the admission evaluator"
+2026-12-23T00:44:57.838665Z,actionstate-deal,0.0.1,0,0,https://github.com/action-state-group/actionstate,"The x-deal-v0 and x-deal-v1 deal record profiles over capsule-evidence's store crate, byte for byte with the Go packages dealprofile and dealprofile/xdealv1."
+2026-12-23T00:46:40.244586Z,oxstyle_report,0.2.0,0,0,https://github.com/outslept/oxstyle,Stylelint-compatible result model and formatters for oxstyle
+2026-12-23T00:47:58.822281Z,oxstyle_language_server,0.2.0,0,0,https://github.com/outslept/oxstyle,Stylelint-compatible language server for oxstyle
+2026-12-23T00:48:27.981363Z,cw-sandbox,0.1.0,0,0,https://github.com/constellation-works/satellites,"Confine a child process: path rules, inherited descriptors, Linux Landlock, macOS Seatbelt and a call broker."
+2026-12-23T00:48:33.884194Z,oxstyle_cli,0.2.0,0,0,https://github.com/outslept/oxstyle,Command line interface and language server entry point for oxstyle
+2026-12-23T00:49:17.299437Z,krapfli-encoder,0.2.0,0,0,https://github.com/ymeadows/krapfli,"The krapfli compression pipeline: seeds, optimization, and verification of ultra-high-effort Brotli streams"
+2026-12-23T00:49:45.547207Z,devup-editor-collab,1.3.0,0,0,https://github.com/dev-five-git/devup-editor,"WebSocket server for editing devup-editor documents together, for axum and vespera"
+2026-12-23T00:51:28.545558Z,acausal-tessera,0.1.0-alpha.1,0,0,,"Lays out tiles on a lattice of cells from a seed, under authored rules and learned neighbour statistics"
+2026-12-23T00:51:32.663013Z,noscat-fips-core,0.1.0,0,0,https://github.com/Letdown2491/noscat,"Noscat's copy of nvpn-fips-core 0.4.124, with fixes its authors have not released yet"
+2026-12-23T00:51:59.164904Z,noscat-relay,0.5.0,0,0,https://github.com/Letdown2491/noscat-relay,A members-only Nostr relay for one Noscat mesh.
+2026-12-23T00:55:51.201767Z,cf-gears-toolkit-macro-model,0.1.0,0,0,https://github.com/constructorfabric/gears-rust,"Typed models of the ToolKit gear and contract attributes, shared by the ToolKit macros and source tools"
+2026-12-23T00:57:08.006104Z,laravel-rust-organization-macros,0.5.1,0,0,https://github.com/nalejandroveron/laravel-rust-organization,Procedural macros for laravel-rust-organization.
+2026-12-23T00:59:19.759907Z,slackjaw,0.1.0,0,0,https://github.com/paddo/slackjaw,"Slack from the command line, as yourself, across several workspaces"
+2026-12-23T00:59:28.723987Z,redhaven-tenantry,0.14.0,0,0,https://github.com/redhaven-oss/tenantry,Multi-tenancy for Laravel for Rust.
+2026-12-23T01:02:30.269676Z,redhaven-tenant-spatie-activitylog,0.1.2,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-activitylog: each tenant has its own activity log, through redhaven-tenant-contract."
+2026-12-23T01:02:35.368739Z,redhaven-tenant-spatie-medialibrary,0.1.2,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-medialibrary: each tenant has its own media, rows and files, through redhaven-tenant-contract."
+2026-12-23T01:02:41.271603Z,redhaven-tenant-spatie-permission,0.1.2,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-permission: each tenant has its own roles and permissions, through redhaven-tenant-contract."
+2026-12-23T01:02:45.322271Z,redhaven-tenant-spatie-tags,0.1.2,0,0,https://github.com/redhaven-oss/tenant-adapters,"Tenants for spatie-laravel-tags: each tenant has its own tags, through redhaven-tenant-contract."
+2026-12-23T01:08:10.4904Z,bald-output-debug-split-contents,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T01:09:15.103626Z,bald-layout-script-absorb,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T01:09:36.650198Z,meneau-config,0.3.0,0,0,https://github.com/moltapy/Meneau,Typed configuration and application defaults for Meneau desktop UIs
+2026-12-23T01:12:28.948865Z,meneau-core,0.3.0,0,0,https://github.com/moltapy/Meneau,"Geometry, layout, accessible semantics and retained scene primitives for Meneau"
+2026-12-23T01:15:03.595018Z,meneau-i18n,0.3.0,0,0,https://github.com/moltapy/Meneau,Locale negotiation and localized message catalogs for Meneau applications
+2026-12-23T01:18:00.844629Z,radarr-core,0.1.0,0,0,https://github.com/seferino-fernandez/radarr-rs,Async Rust client library for the Radarr API
+2026-12-23T01:18:08.080313Z,meneau-text,0.3.0,0,0,https://github.com/moltapy/Meneau,"Text shaping, glyph layout and line geometry for Meneau editors"
+2026-12-23T01:18:09.74873Z,radarr-catalog,0.1.0,0,0,https://github.com/seferino-fernandez/radarr-rs,Internal operation catalog crate shared by radarr-cli and radarr-mcp
+2026-12-23T01:18:26.624919Z,tny-ui,1.1.1,0,0,https://github.com/thehumanworks/tny,"Portable Markdown forms, terminal rendering, a JSON lines bridge and a stdio MCP tool"
+2026-12-23T01:18:28.709554Z,radarr-cli,0.1.0,0,0,https://github.com/seferino-fernandez/radarr-rs,Terminal CLI for the Radarr API
+2026-12-23T01:18:49.033652Z,radarr-mcp,0.1.0,0,0,https://github.com/seferino-fernandez/radarr-rs,Model Context Protocol server exposing the Radarr API to LLM clients
