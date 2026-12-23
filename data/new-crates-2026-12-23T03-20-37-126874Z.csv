@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T02:22:07.501241Z,profilarr-cli,0.1.0,0,0,https://github.com/seferino-fernandez/profilarr-rs,Terminal CLI for Profilarr configuration management
+2026-12-23T02:24:01.444875Z,clyote-clickhouse,0.3.0,0,0,https://github.com/clyote/clyote,The ClickHouse destination of Clyote.
+2026-12-23T02:24:40.800013Z,sifony-core,0.1.2,0,0,https://github.com/oldtecky/sifony,"Local-first, zero-token memory engine for AI coding agents"
+2026-12-23T02:25:03.975801Z,sifony-cli,0.1.2,0,0,https://github.com/oldtecky/sifony,One memory for all your AI agents — local CLI and MCP server
+2026-12-23T02:27:43.066575Z,openconsole-rs-protocol,0.1.0,0,0,https://github.com/rede97/openconsole-rs,"Windows named-pipe SDK for persistent openconsole-rs sessions, snapshots and VT streams"
+2026-12-23T02:29:50.765046Z,cff-font,0.1.0,0,0,https://github.com/sheaf-pdf/cff-font,"Compact Font Format (CFF) and Type 2 charstrings, bounded for untrusted input, no_std"
+2026-12-23T02:30:01.072069Z,xxun-craft-odf-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"OpenDocument packages: the ZIP container with its mimetype and manifest, password protection (AES-256-CBC, PBKDF2) and flat single-file documents, read and written. (xxun's build of `craft-odf` 0.1.0…"
+2026-12-23T02:32:39.521308Z,profilarr-mcp,0.1.0,0,0,https://github.com/seferino-fernandez/profilarr-rs,Model Context Protocol server for Profilarr configuration management
+2026-12-23T02:33:37.04452Z,traffic-guard,0.1.0,0,0,https://github.com/dertin/trafficguard,"HTTP rate limits for Rust clients, Axum and Actix Web with local and peer quotas"
+2026-12-23T02:34:02.987468Z,clyote-formats,0.3.0,0,0,https://github.com/clyote/clyote,The output file formats of Clyote.
+2026-12-23T02:34:38.451184Z,reforge-dpkg-flag-export,0.1.0,0,0,,Reproduce Debian dpkg-buildflags dump and export output from saved compiler flags for CI comparisons.
+2026-12-23T02:40:27.471036Z,xxun-deckcraft-fonts,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft fonts: font database (craft-fonts + system), substitutes for Office fonts, metrics, outlines, shaping (xxun's build of `deckcraft-fonts` 0.19.0, storytold/deckcraft at 7fbdc08, source uncha…"
+2026-12-23T02:41:52.626519Z,linqr-parquet,0.2.0,0,0,https://github.com/sylin-org/LinqR,Query Apache Parquet files and Arrow RecordBatches with LinqR using column projection and row-group statistics pruning.
+2026-12-23T02:41:55.024668Z,linqr-redb,0.2.0,0,0,https://github.com/sylin-org/LinqR,Query embedded single-file and in-memory redb key-value stores with LinqR using order-preserving key pushdown.
+2026-12-23T02:41:57.139426Z,linqr-qdrant,0.2.0,0,0,https://github.com/sylin-org/LinqR,Query Qdrant vector databases with LinqR using pre-filtered exact and approximate vector search.
+2026-12-23T02:42:10.097775Z,linqr-codec,0.2.0,0,0,https://github.com/sylin-org/LinqR,"Load-once hot query-language codec, declarative host-clause dialect bootloader, and prepared decode cache for LinqR."
+2026-12-23T02:43:04.062532Z,bazarr-core,0.1.0,0,0,https://github.com/seferino-fernandez/bazarr-rs,Async Rust client library for the Bazarr API
+2026-12-23T02:44:02.80736Z,clyote-databricks,0.3.0,0,0,https://github.com/clyote/clyote,Unity Catalog Delta destination through the Databricks SQL Statement Execution API.
+2026-12-23T02:44:04.797672Z,ai-engram,0.1.0,0,0,https://github.com/aidea-labs/engram,"Local, versioned Markdown memory for agents"
+2026-12-23T02:46:17.482851Z,cachey-common,0.1.0,0,0,https://github.com/s2-streamstore/cachey,"Wire protocol types, headers, and constants for Cachey"
+2026-12-23T02:46:30.12763Z,reforge-dpkg-installed-builddeps,0.1.0,0,0,,Preview Debian Installed-Build-Depends from a single-architecture package graph and selected build roots.
+2026-12-23T02:50:51.56149Z,xxun-craft-xml-010702e,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Bounded XML for hostile input: an owned element tree, streaming of repeated elements, a pull reader, escaping and a writer. No DTDs, no entity expansion. (xxun's build of `craft-xml` 0.1.0, storytold…"
+2026-12-23T02:53:31.540272Z,bazarr-catalog,0.1.0,0,0,https://github.com/seferino-fernandez/bazarr-rs,Internal operation catalog shared by bazarr-cli and bazarr-mcp
+2026-12-23T02:54:02.209506Z,clyote-duckdb,0.3.0,0,0,https://github.com/clyote/clyote,The local DuckDB destination of Clyote.
+2026-12-23T02:56:55.478074Z,reforge-dpkg-scanpackages-index,0.1.0,0,0,,"Preview Debian dpkg-scanpackages index ordering, duplicate choices and Filename diagnostics from ranked records."
+2026-12-23T02:58:16.944309Z,cachey-client,0.1.0,0,0,https://github.com/s2-streamstore/cachey,HTTP/2 client with connection pooling and load-aware routing for Cachey
+2026-12-23T02:59:34.934871Z,rallywithai,1.0.0,0,0,https://github.com/juno-ai-labs/avalon,"The Rust client for Rally, an open source inference and agent API for conversations with two or more people and one agent."
+2026-12-23T03:01:16.245704Z,xxun-craft-drawingml-8048f8e,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DrawingML (ECMA-376 part 1, chapter 20) pieces shared by PPTX, DOCX and XLSX: EMU units and shape transforms, colours and colour transforms, preset shape geometry, custom geometry and text warps (xxu…"
+2026-12-23T03:04:01.057779Z,clyote-files,0.3.0,0,0,https://github.com/clyote/clyote,"The `files` source family: reads Parquet, CSV, JSON/JSONL, Avro, ORC and Excel (.xlsx) objects under local or object-storage prefixes."
+2026-12-23T03:04:02.559329Z,bazarr-cli,0.1.0,0,0,https://github.com/seferino-fernandez/bazarr-rs,Terminal CLI for the Bazarr API
+2026-12-23T03:04:21.314448Z,redhaven-secret-loader,0.1.0,0,0,https://github.com/redhaven-oss/secret-loader,"Load secrets from any vault into Laravel for Rust, with SecretSpec."
+2026-12-23T03:07:18.489669Z,reforge-debconf-menu,0.1.0,0,0,,Preview numbered Debian debconf Teletype menus and narrow-screen warnings from byte labels.
+2026-12-23T03:07:18.764078Z,nalix-native,0.3.0,0,0,https://github.com/ppn-systems/nalix-native,"Nalix client core: a Rust SDK and a native library with a C ABI, built from one code base for every platform"
+2026-12-23T03:11:25.525124Z,sashiko-mcp,0.1.0,0,0,https://gitlab.com/jarkkojs/sashiko-mcp,Browse Sashiko reviews of Linux kernel patches
+2026-12-23T03:11:41.221786Z,xxun-deckcraft-color,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft colour: RGB/HSL, theme colour slots, DrawingML-style colour transforms (xxun's build of `deckcraft-color` 0.19.0, storytold/deckcraft at 7fbdc08, source unchanged)"
+2026-12-23T03:11:43.693254Z,xxun-deckcraft-geom,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DeckCraft geometry: units (EMU/pt), transforms, preset shape generators, adjust handles, hit testing (xxun's build of `deckcraft-geom` 0.19.0, storytold/deckcraft at 7fbdc08, source unchanged)"
+2026-12-23T03:13:13.187156Z,eayui-emoji-font,0.22.0,0,0,https://github.com/Eay-Core/eayui,Noto Color Emoji for the web builds of eayui. Used through the `color-emoji` feature of eayui.
+2026-12-23T03:14:01.541484Z,clyote-s3-client,0.3.0,0,0,https://github.com/clyote/clyote,"Amazon S3 and S3-compatible object storage client: the object store's client port over the S3 REST API, with AWS Signature Version 4 signing, through the product's HTTP stack."
+2026-12-23T03:14:36.5759Z,bazarr-mcp,0.1.0,0,0,https://github.com/seferino-fernandez/bazarr-rs,Model Context Protocol server exposing the Bazarr API to LLM clients
+2026-12-23T03:16:52.62597Z,pegma,0.1.0,0,0,https://github.com/cctien/pegma,"Manage research papers and their reference code in Git, with local collections for each project"
+2026-12-23T03:17:37.902325Z,reforge-debconf-editor,0.1.0,0,0,,Preview which answers Debian debconf reads back from an edited Editor frontend form.

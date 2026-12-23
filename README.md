@@ -8,79 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 02:21 UTC
+## Latest list — 2026-12-23 03:20 UTC
 
-New crates published between 2026-12-23 01:18 UTC and 2026-12-23 02:21 UTC.
+New crates published between 2026-12-23 02:21 UTC and 2026-12-23 03:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T02-21-28-103286Z.csv)
+[Full CSV](data/new-crates-2026-12-23T03-20-37-126874Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 01:18:57 | [prowlarr-core](https://crates.io/crates/prowlarr-core) | 0.1.0 | 0 | Async Rust client library for the Prowlarr indexer manager API |
-| 2026-12-23 01:20:27 | [lasio-rs](https://crates.io/crates/lasio-rs) | 0.1.0 | 0 | Rust port of lasio: read and write Log ASCII Standard (LAS 1.2/2.0/3.0) well-lo… |
-| 2026-12-23 01:20:30 | [meneau-theme](https://crates.io/crates/meneau-theme) | 0.3.0 | 0 | Semantic palettes, component overrides and contrast checks for Meneau |
-| 2026-12-23 01:21:04 | [longhand](https://crates.io/crates/longhand) | 0.1.1 | 0 | Fast speech recognition on the CPU with Cohere Transcribe 2.0, in Rust |
-| 2026-12-23 01:23:58 | [meneau-ui](https://crates.io/crates/meneau-ui) | 0.3.0 | 0 | Reactive views, scoped tasks, controlled editors and widgets for Meneau |
-| 2026-12-23 01:24:33 | [redhaven-conveyance](https://crates.io/crates/redhaven-conveyance) | 0.3.0 | 0 | Declared, checkpointed syncs into the models of Laravel for Rust. |
-| 2026-12-23 01:25:00 | [bl-wgpu-sprite](https://crates.io/crates/bl-wgpu-sprite) | 0.1.0 | 0 | Instanced 2D sprite rendering for wgpu |
-| 2026-12-23 01:25:07 | [amari-z3-sys](https://crates.io/crates/amari-z3-sys) | 0.11.0 | 0 | Low-level bindings for the Z3 SMT solver from Microsoft Research |
-| 2026-12-23 01:27:25 | [xxun-craft-sheet-010702e](https://crates.io/crates/xxun-craft-sheet-010702e) | 0.7.0 | 0 | Spreadsheet vocabulary shared by the spreadsheet format crates: cell positions… |
-| 2026-12-23 01:27:27 | [xxun-craft-cfb-3b8e426](https://crates.io/crates/xxun-craft-cfb-3b8e426) | 0.7.0 | 0 | Clean-room Compound File Binary ([MS-CFB], OLE structured storage) reader and w… |
-| 2026-12-23 01:27:29 | [xxun-craft-xls](https://crates.io/crates/xxun-craft-xls) | 0.7.0 | 0 | Clean-room Excel 97-2003 workbook (.xls, BIFF8) reader: sheets, cell values, fo… |
-| 2026-12-23 01:27:32 | [xxun-krilla](https://crates.io/crates/xxun-krilla) | 0.7.0 | 0 | A high-level crate for creating PDF files. (xxun's build of `krilla` 0.8.2, sto… |
-| 2026-12-23 01:27:34 | [xxun-craft-xml-b436ae9](https://crates.io/crates/xxun-craft-xml-b436ae9) | 0.7.0 | 0 | Bounded XML for hostile input: an owned element tree, streaming of repeated ele… |
-| 2026-12-23 01:29:24 | [prowlarr-catalog](https://crates.io/crates/prowlarr-catalog) | 0.1.0 | 0 | Internal operation catalog crate shared by prowlarr-cli and prowlarr-mcp |
-| 2026-12-23 01:31:55 | [meneau-render](https://crates.io/crates/meneau-render) | 0.3.0 | 0 | CPU and wgpu rendering with incremental damage tracking for Meneau scenes |
-| 2026-12-23 01:33:54 | [clyote-core](https://crates.io/crates/clyote-core) | 0.3.0 | 0 | Core of Clyote: offline configuration validation, the native interpreter and th… |
-| 2026-12-23 01:34:00 | [clyote-http](https://crates.io/crates/clyote-http) | 0.3.0 | 0 | The HTTPS transport of Clyote. |
-| 2026-12-23 01:34:04 | [clyote-object-store](https://crates.io/crates/clyote-object-store) | 0.3.0 | 0 | The object storage client port and the object store over it, shared by every ob… |
-| 2026-12-23 01:34:07 | [clyote-azure-blob-client](https://crates.io/crates/clyote-azure-blob-client) | 0.3.0 | 0 | The Azure Blob Storage client: the object store's client port over the Blob ser… |
-| 2026-12-23 01:34:10 | [clyote-azure-blob](https://crates.io/crates/clyote-azure-blob) | 0.3.0 | 0 | The Azure Blob Storage destination: its contract and document settings, and the… |
-| 2026-12-23 01:35:45 | [terminal-host](https://crates.io/crates/terminal-host) | 0.3.3 | 0 | PTY session host for an application's integrated terminal: portable-pty session… |
-| 2026-12-23 01:36:03 | [idle-guard](https://crates.io/crates/idle-guard) | 0.1.0 | 0 | Idle-exit guard for a long-running server: a registry of busy reasons (RAII tok… |
-| 2026-12-23 01:36:04 | [schedule-spec](https://crates.io/crates/schedule-spec) | 0.1.0 | 0 | Schedule math: a cron in a time zone or a fixed interval, its next occurrence,… |
-| 2026-12-23 01:37:58 | [xxun-craft-math-b436ae9](https://crates.io/crates/xxun-craft-math-b436ae9) | 0.7.0 | 0 | Equations as one tree (the Office Math object model) with its syntaxes: OMML, M… |
-| 2026-12-23 01:39:14 | [agent-install](https://crates.io/crates/agent-install) | 0.1.0 | 0 | Install a pinned coding-agent CLI (claude, codex or cursor) on Linux or macOS,… |
-| 2026-12-23 01:39:14 | [agent-observe](https://crates.io/crates/agent-observe) | 0.6.0 | 0 | Observability for tools that run coding agents: a JSONL log envelope with corre… |
-| 2026-12-23 01:39:15 | [detect-harness](https://crates.io/crates/detect-harness) | 0.9.0 | 0 | Find the coding-agent harnesses (Claude Code, Codex, Cursor, opencode, pi, Anti… |
-| 2026-12-23 01:39:58 | [prowlarr-cli](https://crates.io/crates/prowlarr-cli) | 0.1.0 | 0 | Terminal CLI for the Prowlarr indexer manager API |
-| 2026-12-23 01:42:30 | [amari-z3](https://crates.io/crates/amari-z3) | 0.20.2 | 0 | High-level rust bindings for the Z3 SMT solver from Microsoft Research |
-| 2026-12-23 01:42:59 | [amari-rewrite-macros](https://crates.io/crates/amari-rewrite-macros) | 0.25.0 | 0 | Checked procedural macros for amari-rewrite: derive(Rewritable), term!/rule!/re… |
-| 2026-12-23 01:43:59 | [clyote-gcp-auth](https://crates.io/crates/clyote-gcp-auth) | 0.3.0 | 0 | What every Google Cloud adapter shares: the ADC token provider and its port, th… |
-| 2026-12-23 01:44:05 | [meneau-window](https://crates.io/crates/meneau-window) | 0.3.0 | 0 | Native window hosting, IME, clipboard and desktop integration for Meneau |
-| 2026-12-23 01:46:45 | [upscayl-tui](https://crates.io/crates/upscayl-tui) | 0.1.0 | 0 | Terminal UI for Upscayl, the AI image upscaler |
-| 2026-12-23 01:48:13 | [hexga_curve](https://crates.io/crates/hexga_curve) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-23 01:48:15 | [hexga_path](https://crates.io/crates/hexga_path) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-23 01:48:18 | [hexga_reflection](https://crates.io/crates/hexga_reflection) | 0.0.0 | 0 | Reserved name in the `hexga_` namespace. No functionality yet. Contact: thomas.… |
-| 2026-12-23 01:48:22 | [xxun-craft-wordmodel](https://crates.io/crates/xxun-craft-wordmodel) | 0.7.0 | 0 | A word-processing document model: stories, paragraphs, runs, tables, sections,… |
-| 2026-12-23 01:50:48 | [prowlarr-mcp](https://crates.io/crates/prowlarr-mcp) | 0.1.0 | 0 | Model Context Protocol server for the Prowlarr indexer manager API |
-| 2026-12-23 01:51:01 | [meneau](https://crates.io/crates/meneau) | 0.3.0 | 0 | A Rust desktop UI framework with incremental rendering, controlled text editing… |
-| 2026-12-23 01:54:02 | [clyote-gcs-client](https://crates.io/crates/clyote-gcs-client) | 0.3.0 | 0 | The Cloud Storage client port and its Google SDK implementation, shared by the… |
-| 2026-12-23 01:55:28 | [numeric-rs](https://crates.io/crates/numeric-rs) | 0.1.0 | 0 | Fixed-point decimals and checked wide integers with no dependencies, wire compa… |
-| 2026-12-23 01:58:47 | [xxun-craft-flow](https://crates.io/crates/xxun-craft-flow) | 0.7.0 | 0 | The flow model every text format maps to: paragraphs with a kind, list membersh… |
-| 2026-12-23 02:00:05 | [bevy-planet-engine](https://crates.io/crates/bevy-planet-engine) | 0.1.1 | 0 | Procedural planets, moons, stars and terrain with dynamic weather and oceans fo… |
-| 2026-12-23 02:00:10 | [redhaven-tenant-spatie-webhook-client](https://crates.io/crates/redhaven-tenant-spatie-webhook-client) | 0.1.3 | 0 | Tenants for spatie-laravel-webhook-client: each tenant has its own webhook call… |
-| 2026-12-23 02:01:12 | [profilarr-core](https://crates.io/crates/profilarr-core) | 0.1.0 | 0 | Async Rust client library for the Profilarr configuration management API |
-| 2026-12-23 02:01:19 | [logscan-core](https://crates.io/crates/logscan-core) | 0.1.0 | 0 | Log template mining (Drain) and token-budgeted summaries |
-| 2026-12-23 02:01:20 | [logscan-cli](https://crates.io/crates/logscan-cli) | 0.1.0 | 0 | Compress huge logs into a few patterns that humans and AI agents can read |
-| 2026-12-23 02:01:21 | [logscan-mcp](https://crates.io/crates/logscan-mcp) | 0.1.0 | 0 | MCP server that lets AI agents summarize huge logs with logscan |
-| 2026-12-23 02:02:51 | [rustport](https://crates.io/crates/rustport) | 0.1.2 | 0 | Scan React/Next/Vue/Nuxt/Svelte/Angular/Astro/Electron/Node/Python/Go/C/C++/C#… |
-| 2026-12-23 02:04:01 | [clyote-gcs](https://crates.io/crates/clyote-gcs) | 0.3.0 | 0 | The Cloud Storage destination and control store of Clyote. |
-| 2026-12-23 02:07:49 | [assetc-id](https://crates.io/crates/assetc-id) | 0.11.1 | 0 | The asset IDs of assetc: the FNV-1a-64 hash behind every asset ID and name hash… |
-| 2026-12-23 02:07:58 | [assetc-schema](https://crates.io/crates/assetc-schema) | 0.11.1 | 0 | The typed data of assetc: .aschema schemas, .adata data files and attached stru… |
-| 2026-12-23 02:09:11 | [xxun-craft-metafile-b436ae9](https://crates.io/crates/xxun-craft-metafile-b436ae9) | 0.7.0 | 0 | Windows Metafile (WMF), Enhanced Metafile (EMF) and EMF+ reader into a neutral… |
-| 2026-12-23 02:09:13 | [rux-core](https://crates.io/crates/rux-core) | 0.1.0 | 0 | Runtime shared by the Rux shell and every per-page WASM chunk |
-| 2026-12-23 02:09:27 | [rux-ssr](https://crates.io/crates/rux-ssr) | 0.1.0 | 0 | Server-side runtime for Rux (Leptos SSR) |
-| 2026-12-23 02:10:35 | [rux-cli](https://crates.io/crates/rux-cli) | 0.1.0 | 0 | Codegen, chunk builder and dev server for Rux |
-| 2026-12-23 02:11:38 | [profilarr-catalog](https://crates.io/crates/profilarr-catalog) | 0.1.0 | 0 | Internal operation catalog crate shared by profilarr-cli and profilarr-mcp |
-| 2026-12-23 02:14:01 | [clyote-bigquery](https://crates.io/crates/clyote-bigquery) | 0.3.0 | 0 | The BigQuery destination: REST client, planner, publication and control records. |
-| 2026-12-23 02:15:46 | [rad-top](https://crates.io/crates/rad-top) | 0.1.0 | 0 | Monitor Radiance inference servers in the terminal: GPU memory, model activity,… |
-| 2026-12-23 02:16:44 | [reforge-dpkg-library-search](https://crates.io/crates/reforge-dpkg-library-search) | 0.1.0 | 0 | Preview dpkg-shlibdeps library matches and unknown-format warnings within a Deb… |
-| 2026-12-23 02:17:29 | [hue-hunter-sampler](https://crates.io/crates/hue-hunter-sampler) | 0.2.0 | 0 | Cross-platform screen pixel sampling for hue-hunter's color picker |
-| 2026-12-23 02:17:40 | [rufdb](https://crates.io/crates/rufdb) | 2.0.0 | 0 | A small JSON database in a file you can read. Atomic writes, transactions acros… |
-| 2026-12-23 02:17:48 | [tallow-rt-core](https://crates.io/crates/tallow-rt-core) | 0.1.0 | 0 | Minimal pure-std/libc runtime staticlib for compiled Tallow programs |
-| 2026-12-23 02:19:18 | [tauri-plugin-hue-hunter](https://crates.io/crates/tauri-plugin-hue-hunter) | 0.1.0 | 0 | A magnifying screen color picker for Tauri apps |
-| 2026-12-23 02:19:35 | [xxun-craft-zip-b436ae9](https://crates.io/crates/xxun-craft-zip-b436ae9) | 0.7.0 | 0 | ZIP archives from untrusted files: a preflight of the end records and central d… |
+| 2026-12-23 02:22:07 | [profilarr-cli](https://crates.io/crates/profilarr-cli) | 0.1.0 | 0 | Terminal CLI for Profilarr configuration management |
+| 2026-12-23 02:24:01 | [clyote-clickhouse](https://crates.io/crates/clyote-clickhouse) | 0.3.0 | 0 | The ClickHouse destination of Clyote. |
+| 2026-12-23 02:24:40 | [sifony-core](https://crates.io/crates/sifony-core) | 0.1.2 | 0 | Local-first, zero-token memory engine for AI coding agents |
+| 2026-12-23 02:25:03 | [sifony-cli](https://crates.io/crates/sifony-cli) | 0.1.2 | 0 | One memory for all your AI agents — local CLI and MCP server |
+| 2026-12-23 02:27:43 | [openconsole-rs-protocol](https://crates.io/crates/openconsole-rs-protocol) | 0.1.0 | 0 | Windows named-pipe SDK for persistent openconsole-rs sessions, snapshots and VT… |
+| 2026-12-23 02:29:50 | [cff-font](https://crates.io/crates/cff-font) | 0.1.0 | 0 | Compact Font Format (CFF) and Type 2 charstrings, bounded for untrusted input,… |
+| 2026-12-23 02:30:01 | [xxun-craft-odf-b436ae9](https://crates.io/crates/xxun-craft-odf-b436ae9) | 0.7.0 | 0 | OpenDocument packages: the ZIP container with its mimetype and manifest, passwo… |
+| 2026-12-23 02:32:39 | [profilarr-mcp](https://crates.io/crates/profilarr-mcp) | 0.1.0 | 0 | Model Context Protocol server for Profilarr configuration management |
+| 2026-12-23 02:33:37 | [traffic-guard](https://crates.io/crates/traffic-guard) | 0.1.0 | 0 | HTTP rate limits for Rust clients, Axum and Actix Web with local and peer quotas |
+| 2026-12-23 02:34:02 | [clyote-formats](https://crates.io/crates/clyote-formats) | 0.3.0 | 0 | The output file formats of Clyote. |
+| 2026-12-23 02:34:38 | [reforge-dpkg-flag-export](https://crates.io/crates/reforge-dpkg-flag-export) | 0.1.0 | 0 | Reproduce Debian dpkg-buildflags dump and export output from saved compiler fla… |
+| 2026-12-23 02:40:27 | [xxun-deckcraft-fonts](https://crates.io/crates/xxun-deckcraft-fonts) | 0.7.0 | 0 | DeckCraft fonts: font database (craft-fonts + system), substitutes for Office f… |
+| 2026-12-23 02:41:52 | [linqr-parquet](https://crates.io/crates/linqr-parquet) | 0.2.0 | 0 | Query Apache Parquet files and Arrow RecordBatches with LinqR using column proj… |
+| 2026-12-23 02:41:55 | [linqr-redb](https://crates.io/crates/linqr-redb) | 0.2.0 | 0 | Query embedded single-file and in-memory redb key-value stores with LinqR using… |
+| 2026-12-23 02:41:57 | [linqr-qdrant](https://crates.io/crates/linqr-qdrant) | 0.2.0 | 0 | Query Qdrant vector databases with LinqR using pre-filtered exact and approxima… |
+| 2026-12-23 02:42:10 | [linqr-codec](https://crates.io/crates/linqr-codec) | 0.2.0 | 0 | Load-once hot query-language codec, declarative host-clause dialect bootloader,… |
+| 2026-12-23 02:43:04 | [bazarr-core](https://crates.io/crates/bazarr-core) | 0.1.0 | 0 | Async Rust client library for the Bazarr API |
+| 2026-12-23 02:44:02 | [clyote-databricks](https://crates.io/crates/clyote-databricks) | 0.3.0 | 0 | Unity Catalog Delta destination through the Databricks SQL Statement Execution… |
+| 2026-12-23 02:44:04 | [ai-engram](https://crates.io/crates/ai-engram) | 0.1.0 | 0 | Local, versioned Markdown memory for agents |
+| 2026-12-23 02:46:17 | [cachey-common](https://crates.io/crates/cachey-common) | 0.1.0 | 0 | Wire protocol types, headers, and constants for Cachey |
+| 2026-12-23 02:46:30 | [reforge-dpkg-installed-builddeps](https://crates.io/crates/reforge-dpkg-installed-builddeps) | 0.1.0 | 0 | Preview Debian Installed-Build-Depends from a single-architecture package graph… |
+| 2026-12-23 02:50:51 | [xxun-craft-xml-010702e](https://crates.io/crates/xxun-craft-xml-010702e) | 0.7.0 | 0 | Bounded XML for hostile input: an owned element tree, streaming of repeated ele… |
+| 2026-12-23 02:53:31 | [bazarr-catalog](https://crates.io/crates/bazarr-catalog) | 0.1.0 | 0 | Internal operation catalog shared by bazarr-cli and bazarr-mcp |
+| 2026-12-23 02:54:02 | [clyote-duckdb](https://crates.io/crates/clyote-duckdb) | 0.3.0 | 0 | The local DuckDB destination of Clyote. |
+| 2026-12-23 02:56:55 | [reforge-dpkg-scanpackages-index](https://crates.io/crates/reforge-dpkg-scanpackages-index) | 0.1.0 | 0 | Preview Debian dpkg-scanpackages index ordering, duplicate choices and Filename… |
+| 2026-12-23 02:58:16 | [cachey-client](https://crates.io/crates/cachey-client) | 0.1.0 | 0 | HTTP/2 client with connection pooling and load-aware routing for Cachey |
+| 2026-12-23 02:59:34 | [rallywithai](https://crates.io/crates/rallywithai) | 1.0.0 | 0 | The Rust client for Rally, an open source inference and agent API for conversat… |
+| 2026-12-23 03:01:16 | [xxun-craft-drawingml-8048f8e](https://crates.io/crates/xxun-craft-drawingml-8048f8e) | 0.7.0 | 0 | DrawingML (ECMA-376 part 1, chapter 20) pieces shared by PPTX, DOCX and XLSX: E… |
+| 2026-12-23 03:04:01 | [clyote-files](https://crates.io/crates/clyote-files) | 0.3.0 | 0 | The `files` source family: reads Parquet, CSV, JSON/JSONL, Avro, ORC and Excel… |
+| 2026-12-23 03:04:02 | [bazarr-cli](https://crates.io/crates/bazarr-cli) | 0.1.0 | 0 | Terminal CLI for the Bazarr API |
+| 2026-12-23 03:04:21 | [redhaven-secret-loader](https://crates.io/crates/redhaven-secret-loader) | 0.1.0 | 0 | Load secrets from any vault into Laravel for Rust, with SecretSpec. |
+| 2026-12-23 03:07:18 | [reforge-debconf-menu](https://crates.io/crates/reforge-debconf-menu) | 0.1.0 | 0 | Preview numbered Debian debconf Teletype menus and narrow-screen warnings from… |
+| 2026-12-23 03:07:18 | [nalix-native](https://crates.io/crates/nalix-native) | 0.3.0 | 0 | Nalix client core: a Rust SDK and a native library with a C ABI, built from one… |
+| 2026-12-23 03:11:25 | [sashiko-mcp](https://crates.io/crates/sashiko-mcp) | 0.1.0 | 0 | Browse Sashiko reviews of Linux kernel patches |
+| 2026-12-23 03:11:41 | [xxun-deckcraft-color](https://crates.io/crates/xxun-deckcraft-color) | 0.7.0 | 0 | DeckCraft colour: RGB/HSL, theme colour slots, DrawingML-style colour transform… |
+| 2026-12-23 03:11:43 | [xxun-deckcraft-geom](https://crates.io/crates/xxun-deckcraft-geom) | 0.7.0 | 0 | DeckCraft geometry: units (EMU/pt), transforms, preset shape generators, adjust… |
+| 2026-12-23 03:13:13 | [eayui-emoji-font](https://crates.io/crates/eayui-emoji-font) | 0.22.0 | 0 | Noto Color Emoji for the web builds of eayui. Used through the `color-emoji` fe… |
+| 2026-12-23 03:14:01 | [clyote-s3-client](https://crates.io/crates/clyote-s3-client) | 0.3.0 | 0 | Amazon S3 and S3-compatible object storage client: the object store's client po… |
+| 2026-12-23 03:14:36 | [bazarr-mcp](https://crates.io/crates/bazarr-mcp) | 0.1.0 | 0 | Model Context Protocol server exposing the Bazarr API to LLM clients |
+| 2026-12-23 03:16:52 | [pegma](https://crates.io/crates/pegma) | 0.1.0 | 0 | Manage research papers and their reference code in Git, with local collections… |
+| 2026-12-23 03:17:37 | [reforge-debconf-editor](https://crates.io/crates/reforge-debconf-editor) | 0.1.0 | 0 | Preview which answers Debian debconf reads back from an edited Editor frontend… |
 
 ## Data source
 
