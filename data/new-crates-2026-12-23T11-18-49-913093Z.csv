@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T10:23:40.548621Z,hardenship,1.2.0,0,0,https://github.com/TranHoaiPhu/hardenship,"Zero-dependency defensive SAST, UTF-8/UTF-16-LE secret scanner, dist/ release-artifact gate, STRIDE threat modeler, and stdio MCP server."
+2026-12-23T10:23:53.855858Z,small-core,0.2.4,0,0,https://github.com/pathscale/small-cli,"Lean, low-token headless coding subagent engine built on ekostd, nagoya, nago-http, and nago-rustls"
+2026-12-23T10:23:54.819285Z,tracing-otlp-env,0.1.0,0,0,https://github.com/taladar/tracing-otlp-env,"OpenTelemetry trace export for tracing, configured by the standard OTEL_* environment, with TRACEPARENT context propagation for CLI tools, subprocesses and HTTP"
+2026-12-23T10:24:09.756818Z,small-cli,0.2.4,0,0,https://github.com/pathscale/small-cli,"Ultra-lean, low-token headless coding subagent CLI"
+2026-12-23T10:26:18.513792Z,projicio-survey,0.10.0,0,0,https://github.com/GeoLang/projicio,"Survey computation: bearings, curves, traverses, closure, area, grid factors and legal descriptions"
+2026-12-23T10:27:08.340301Z,reforge-lintian-synopsis,0.1.0,0,0,,"Check an extracted ASCII Debian package synopsis for Lintian style, punctuation, template and package-name diagnostics."
+2026-12-23T10:27:14.516701Z,wingfold_rs,0.1.0,0,0,https://github.com/me-you/wingfold,Rust backend: a .wf component as a Rust function that writes its server-rendered HTML (the same HTML as wingfold_js's SSR).
+2026-12-23T10:27:38.133432Z,bald-wasm-replace-selection,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T10:27:52.154275Z,airport-parking-index,0.1.0,0,0,https://github.com/tresor4k/airport-parking-index-rs,"Park & Keep airport parking index: 521 car parks at 46 European airports, with public prices for 3, 7 and 14-day stays at 13 of them (October 2026). Embedded data, no network access."
+2026-12-23T10:27:53.900671Z,dinar,0.1.0,0,0,https://github.com/bakissation/dinar-rs,"Exact Algerian Dinar (DZD) money type: whole centimes, checked arithmetic, explicit rounding, lossless allocation, French and Arabic formatting"
+2026-12-23T10:28:26.534046Z,lns-policy-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of LNS policy that other crates agree on: the egress tables a rule belongs to, how a rule got there and the marker of a rule approved while the sandbox ran, and a value sealed at rest an…"
+2026-12-23T10:29:01.558943Z,ruzora-transcode,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 转码引擎
+2026-12-23T10:29:20.463082Z,kiln-lang,0.2.1,0,0,https://github.com/F-FDevs/Kiln,Config Language
+2026-12-23T10:30:25.198025Z,xxun-wordcraft-doc,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft document model: stories, paragraphs, runs, tables, sections, styles, numbering, fields, notes, comments, revisions; edit primitives (xxun's build of `wordcraft-doc` 0.18.1, storytold/wordcr…"
+2026-12-23T10:32:42.266616Z,zan-plan,0.0.10,0,0,https://github.com/tamnd/zan,"Tell what `lake build` will do from the files on the disk: build, restore, or nothing."
+2026-12-23T10:36:25.844959Z,solid-jobs,0.1.0,0,0,https://github.com/nicolasva/solid-jobs-rust,SolidJobs for Rust: typed background tasks with at-least-once delivery on the SolidEngine job engine
+2026-12-23T10:37:14.879007Z,wingfold_build,0.1.0,0,0,https://github.com/me-you/wingfold,Wingfold Kit for a Rust server: called from the app's build.rs; builds the client and writes the Rust code of the routes and components.
+2026-12-23T10:37:20.893369Z,streaming-core-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,"Shared reconnecting connection, events and errors for the streaming-rs crates"
+2026-12-23T10:37:25.777545Z,chzzk-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,"Unofficial CHZZK (치지직) client: REST, OAuth, chat and session events"
+2026-12-23T10:37:28.381572Z,soop-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,Unofficial SOOP (숲) chat and donation client
+2026-12-23T10:37:33.068951Z,toonation-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,Unofficial Toonation (투네이션) donation alert client
+2026-12-23T10:37:35.473895Z,weflab-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,Unofficial Weflab (위플랩) donation alert client
+2026-12-23T10:37:37.046191Z,reforge-dh-triggers,0.1.0,0,0,,Preview debhelper autotrigger deduplication and dh_installdeb assembly of DEBIAN/triggers from in-memory package files.
+2026-12-23T10:37:49.516218Z,xfmt_layout,0.2.0,0,0,https://github.com/Harville-Labs/xfmt,The layout engine inside xfmt. Use the xfmt crate instead: this one can change in any release.
+2026-12-23T10:37:49.804187Z,xfmt_syntax,0.2.0,0,0,https://github.com/Harville-Labs/xfmt,The parsers inside xfmt. Use the xfmt crate instead: this one can change in any release.
+2026-12-23T10:37:50.932217Z,xfmt_format,0.2.0,0,0,https://github.com/Harville-Labs/xfmt,The formatters inside xfmt. Use the xfmt crate instead: this one can change in any release.
+2026-12-23T10:37:53.161322Z,xfmt_lint,0.2.0,0,0,https://github.com/Harville-Labs/xfmt,The lint rules inside xfmt. Use the xfmt crate instead: this one can change in any release.
+2026-12-23T10:37:55.033461Z,xfmt_repo,0.2.0,0,0,https://github.com/Harville-Labs/xfmt,The rules inside xfmt that compare the files of a repository. Use the xfmt crate instead: this one can change in any release.
+2026-12-23T10:38:22.708298Z,open-enum-wire,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"Serde wire shapes of a JSON API that grows: an enum that keeps a name it does not know, pages of items, and helpers for bytes and keys that must be present"
+2026-12-23T10:38:58.726297Z,ruzora-toolkit,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 工具集：缩略图、采样、拼接、元数据与 HLS 等 FFmpeg 常用能力
+2026-12-23T10:40:48.576579Z,xxun-craft-cfb-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Clean-room Compound File Binary ([MS-CFB], OLE structured storage) reader and writer: the container of legacy Office files, Outlook messages and AAF. (xxun's build of `craft-cfb` 0.1.0, storytold/cra…"
+2026-12-23T10:40:58.293128Z,ringpine-client,0.1.0,0,0,https://github.com/Milvasoft/ringpine,tracing layer that sends to the Ringpine log server
+2026-12-23T10:41:50.486009Z,xfmt,0.2.0,0,0,https://github.com/Harville-Labs/xfmt,"One command that formats and lints a whole repository, built for code written by agents."
+2026-12-23T10:43:01.18895Z,warren-sling,0.0.1,0,0,https://github.com/soulstompp/warren-sling,"The sling language: sets that know their key, their types and why a value is missing, slung from PostgreSQL and worked on in statements that commit whole or are refused by name"
+2026-12-23T10:43:20.835792Z,warren-sling-client,0.0.1,0,0,https://github.com/soulstompp/warren-sling,"The warren-sling protocol, its Rust client and the sling command line"
+2026-12-23T10:43:27.947903Z,warren-sling-snail,0.0.1,0,0,https://github.com/soulstompp/warren-sling,"A warren-sling burrow's file, kept by warren-snail"
+2026-12-23T10:43:34.035281Z,warren-sling-pg,0.0.1,0,0,https://github.com/soulstompp/warren-sling,"PostgreSQL as the source a warren-sling sling reads, over TLS"
+2026-12-23T10:43:47.622412Z,warren-sling-server,0.0.1,0,0,https://github.com/soulstompp/warren-sling,"The warren-sling server: burrows, sessions, saved sessions and replay, shared over TLS"
+2026-12-23T10:43:52.877602Z,rnkit-av,0.4.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Raw sound in and out, and films made from pixels and samples, for Rust Native Kit apps"
+2026-12-23T10:44:23.263357Z,gogo-edit,0.7.0,0,0,https://github.com/nokola/storvald,"The text a person edits, with no window: carets, undo, the commands of a code editor and their rules per language."
+2026-12-23T10:45:45.21966Z,libjs-sys-abi,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird LibJS ABI crate vendored for libjs-sys
+2026-12-23T10:45:47.153676Z,libjs-sys-allocator,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird Rust allocator hooks vendored for libjs-sys
+2026-12-23T10:45:54.104409Z,rnkit-editor,0.4.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"The keyboard for text that a Rust Native Kit app draws itself, with words that are still being put together"
+2026-12-23T10:45:56.844181Z,rnkit-gl,0.4.0,0,0,https://github.com/rust-native-kit/rust-native-kit,A view for Rust Native Kit apps that an engine of the app draws into with OpenGL ES 3
+2026-12-23T10:46:02.064398Z,libjs-sys-build-support,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird Cargo build helpers vendored for libjs-sys
+2026-12-23T10:46:15.102877Z,libjs-sys-ak,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird AK utilities vendored for libjs-sys
+2026-12-23T10:46:26.791118Z,libjs-sys-flapc,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird Flap interpreter compiler vendored for libjs-sys
+2026-12-23T10:46:50.989317Z,rnkit-output,0.4.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"The print window, pictures on the clipboard and pictures of the screen for Rust Native Kit apps"
+2026-12-23T10:47:14.411388Z,wingfold_convert,0.1.0,0,0,https://github.com/me-you/wingfold,"wingfold convert: Vue single-file components and React function components → .wf components (oxc for scripts and JSX, its own Vue template parser)."
+2026-12-23T10:47:49.822235Z,youtube-live-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,"YouTube Live chat, Super Chat and Super Sticker client"
+2026-12-23T10:47:51.028532Z,rnkit-raster,0.4.0,0,0,https://github.com/rust-native-kit/rust-native-kit,"Letters and pictures as pixels for Rust Native Kit apps that draw on their own, with the fonts and codecs of the system"
+2026-12-23T10:47:58.0915Z,pettingzoo-rs,1.0.0,0,0,https://github.com/MarcinWolnyEU/PettingZoo-RS,"A Rust library implementing the PettingZoo API contract (AEC + Parallel APIs, Gymnasium-compatible spaces, wrappers, conversions, utilities and action masks). Not affiliated with the Farama Foundatio…"
+2026-12-23T10:48:05.193157Z,reforge-dh-auto-substvars,0.1.0,0,0,,Preview automatic dependency references inserted by Debian dh_gencontrol in compat 14 and later before substvar expansion.
+2026-12-23T10:48:31.436452Z,lns-fleet-direct-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the direct path between a client and a fleet: the client key a token binds, the thumbprint that names it, and the Fleet API types of a direct offer and admission."
+2026-12-23T10:49:05.398413Z,ruzora-cli,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 命令行工具
+2026-12-23T10:50:09.192597Z,diverge-civilization,1.1.0,0,0,https://github.com/divergenetwork/Diverge,"The Diverge civilization — the server of the civilization protocol: its records in the Postgres it serves, its accounts and roles, and the judgment of every request"
+2026-12-23T10:51:13.705403Z,xxun-craft-doc-binary,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Reader for the Word 97-2003 binary file format (.doc, [MS-DOC]) into the craft-wordmodel document model, with XOR, RC4 and RC4 CryptoAPI password protection. (xxun's build of `craft-doc-binary` 0.1.0…"
+2026-12-23T10:54:10.915974Z,libjs-sys-jit,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird LibJS JIT vendored for libjs-sys
+2026-12-23T10:56:41.627295Z,laravel-bullmq,1.0.0,0,0,https://gitlab.kilic.dev/libraries/laravel-bullmq,Laravel-style jobs on BullMQ for Laravel Rust applications.
+2026-12-23T10:57:14.913575Z,wingfold_types,0.1.0,0,0,https://github.com/me-you/wingfold,"Type checking: a .wf component as TypeScript (with a map back to the .wf), checked by the project's own tsc."
+2026-12-23T10:58:03.5409Z,twitch-live-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,"Twitch chat (IRC), EventSub and Helix client"
+2026-12-23T10:58:18.923227Z,lns-fleet-identity-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The identity keys of the LNS Fleet API: the keys a fleet signs workload identity tokens with, their rotation, and the refusals of an identity"
+2026-12-23T11:01:39.233747Z,xxun-wordcraft-docbin,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft reader for the Word 97-2003 binary file format (.doc, [MS-DOC]) (xxun's build of `wordcraft-docbin` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)"
+2026-12-23T11:01:42.005982Z,xxun-craft-drawingml-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DrawingML (ECMA-376 part 1, chapter 20) pieces shared by PPTX, DOCX and XLSX: EMU units and shape transforms, colours and colour transforms, preset shape geometry, custom geometry and text warps (xxu…"
+2026-12-23T11:04:05.899827Z,libjs-sys-libcompress,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird LibCompress Rust crate vendored for libjs-sys
+2026-12-23T11:05:03.996282Z,webtransport,0.0.1,0,0,,An async-native WebTransport stack
+2026-12-23T11:05:06.326034Z,webtransport-protocol,0.0.1,0,0,,A Sans-I/O WebTransport core
+2026-12-23T11:05:07.862926Z,webtransport-runtime,0.0.1,0,0,,An autonomous WebTransport runtime
+2026-12-23T11:05:44.820098Z,reforge-dh-xargs,0.1.0,0,0,,"Preview Debian debhelper xargs batches, argument insertion and partial results on size errors without executing commands."
+2026-12-23T11:07:15.579155Z,wingfold_cli,0.1.0,0,0,https://github.com/me-you/wingfold,"The wingfold command (also `wf`): wingfold create, check, fmt, convert, kit build / dev, build, and the language tools."
+2026-12-23T11:08:17.153242Z,streaming-rs,0.1.0,0,0,https://github.com/mrjimin/streaming-rs,"One crate for CHZZK, SOOP, Toonation, Weflab, YouTube Live and Twitch, selected by features"
+2026-12-23T11:08:18.262086Z,lns-fleet-audit-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The audit keys of the LNS Fleet API: the keys a fleet signs the heads of its audit chains with, and a signed head"
+2026-12-23T11:09:02.405081Z,image-twins,0.1.0,0,0,https://github.com/sonalidudhia/image-twins,"Find duplicate and near-duplicate images, even resized, recompressed, watermarked, mirrored or rotated. Optional Laravel Rust integration."
+2026-12-23T11:12:05.994087Z,xxun-craft-offcrypto-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,Clean-room Office document cryptography ([MS-OFFCRYPTO]): password-encrypted OOXML packages (agile and standard encryption) and the password hashes of document and sheet protection. (xxun's build of…
+2026-12-23T11:14:04.968044Z,libjs-sys-libcore,0.1.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird LibCore Rust crate vendored for libjs-sys
+2026-12-23T11:14:05.276345Z,nekosh,0.1.0,0,0,https://github.com/FeuGuillaume186/nekosh,"Browse, watch and download anime in VF and VOSTFR from the terminal (based on ani-dl)"
+2026-12-23T11:16:06.298916Z,bald-output-split-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T11:16:07.487769Z,reforge-dh-command-display,0.1.0,0,0,,"Reproduce Debian debhelper verbose command displays for build log comparisons, including environment changes and redirection."
+2026-12-23T11:16:20.715186Z,bald-layout-shared-pages,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T11:16:35.91501Z,bald-elf-symbol-trace,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T11:17:14.32766Z,wingfold_server,0.1.0,0,0,https://github.com/me-you/wingfold,"Rust runtime of Wingfold Kit: server rendering helpers (what wingfold_rs's output calls), routes, and an axum server."
+2026-12-23T11:18:21.702345Z,lns-fleet-problem,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The general shape of a problem of the LNS Fleet API: its codes, its members and its typed details"
