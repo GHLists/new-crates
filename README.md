@@ -8,96 +8,78 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 09:19 UTC
+## Latest list — 2026-12-23 10:23 UTC
 
-New crates published between 2026-12-23 08:18 UTC and 2026-12-23 09:19 UTC.
+New crates published between 2026-12-23 09:19 UTC and 2026-12-23 10:23 UTC.
 
-[Full CSV](data/new-crates-2026-12-23T09-19-04-985197Z.csv)
+[Full CSV](data/new-crates-2026-12-23T10-23-08-733889Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 08:18:55 | [reforge-lintian-archive-sections](https://crates.io/crates/reforge-lintian-archive-sections) | 0.1.0 | 0 | Find unstripped members and unnecessary sections in Debian static library inven… |
-| 2026-12-23 08:19:45 | [aspire-service-defaults](https://crates.io/crates/aspire-service-defaults) | 0.1.0 | 0 | Unofficial Rust analogue of the .NET Aspire ServiceDefaults project: OpenTeleme… |
-| 2026-12-23 08:21:36 | [tpt-window-sys-cocoa](https://crates.io/crates/tpt-window-sys-cocoa) | 0.1.0 | 0 | macOS (AppKit) backend for tpt-window: windows, input, cursor, theme and CPU fr… |
-| 2026-12-23 08:24:00 | [xxun-craft-stream-codecs](https://crates.io/crates/xxun-craft-stream-codecs) | 0.7.0 | 0 | Byte-stream and bi-level image codecs that PDF, PostScript and TIFF share: LZW,… |
-| 2026-12-23 08:24:05 | [mcptun-protocol](https://crates.io/crates/mcptun-protocol) | 0.1.0 | 0 | Wire protocol types, capabilities, and frame encoding for the mcptun MCP gateway |
-| 2026-12-23 08:24:21 | [mcptun-runtime](https://crates.io/crates/mcptun-runtime) | 0.1.0 | 0 | Job admission, quotas, cancellation, and bounded output for the mcptun MCP gate… |
-| 2026-12-23 08:27:04 | [nakara-storage](https://crates.io/crates/nakara-storage) | 0.1.0 | 0 | Named local and S3-compatible storage disks for Nakara. |
-| 2026-12-23 08:29:15 | [reforge-lintian-image-filenames](https://crates.io/crates/reforge-lintian-image-filenames) | 0.1.0 | 0 | Check Debian package image filenames against saved file descriptions and return… |
-| 2026-12-23 08:31:36 | [tpt-window-sys-x11](https://crates.io/crates/tpt-window-sys-x11) | 0.1.0 | 0 | X11 (Xlib) backend for tpt-window, loaded at run time: windows, key repeat, win… |
-| 2026-12-23 08:32:43 | [rusty-modbus-registers](https://crates.io/crates/rusty-modbus-registers) | 0.3.0 | 0 | Typed values from Modbus registers and bits, and back (no_std) |
-| 2026-12-23 08:33:15 | [rusty-modbus-core](https://crates.io/crates/rusty-modbus-core) | 0.3.0 | 0 | Modbus framing, RTU timing, client and server cores without I/O (no_std) |
-| 2026-12-23 08:35:01 | [mcptun-sandbox](https://crates.io/crates/mcptun-sandbox) | 0.1.0 | 0 | Bubblewrap isolation, HOME bindings, and registry proxy enforcement for the mcp… |
-| 2026-12-23 08:35:13 | [mcptun-workspace](https://crates.io/crates/mcptun-workspace) | 0.1.0 | 0 | Project discovery, path policy, reads, and transactional edits for the mcptun M… |
-| 2026-12-23 08:35:29 | [mcptun-engine](https://crates.io/crates/mcptun-engine) | 0.1.0 | 0 | Mount authorization, resource leases, and tool dispatch for the mcptun MCP gate… |
-| 2026-12-23 08:35:40 | [mcptun-mcp](https://crates.io/crates/mcptun-mcp) | 0.1.0 | 0 | MCP version negotiation and JSON-RPC surface for the mcptun MCP gateway |
-| 2026-12-23 08:35:51 | [xxun-krilla-svg](https://crates.io/crates/xxun-krilla-svg) | 0.7.0 | 0 | Converting SVG files to PDF. (xxun's build of `krilla-svg` 0.8.1, crates.io, so… |
-| 2026-12-23 08:37:04 | [lns-brand](https://crates.io/crates/lns-brand) | 0.142.0 | 0 | What LNS and its Hub are called: their full and short names, the command, and t… |
-| 2026-12-23 08:37:04 | [nakara-validation](https://crates.io/crates/nakara-validation) | 0.1.0 | 0 | Request validation (validator) for the Nakara framework. |
-| 2026-12-23 08:37:05 | [lns-fleet-room-contract](https://crates.io/crates/lns-fleet-room-contract) | 0.142.0 | 0 | How much room a fleet has for sandboxes, as the LNS Fleet API answers it: its p… |
-| 2026-12-23 08:37:07 | [lns-http-server-contract](https://crates.io/crates/lns-http-server-contract) | 0.142.0 | 0 | The contract of the HTTP server, types and traits only: a request and its answe… |
-| 2026-12-23 08:37:08 | [lns-sandboxes-contract](https://crates.io/crates/lns-sandboxes-contract) | 0.142.0 | 0 | The sandbox types of the LNS Fleet API that other owners name: a reference to a… |
-| 2026-12-23 08:37:08 | [lns-service-connector-contract](https://crates.io/crates/lns-service-connector-contract) | 0.142.0 | 0 | The contract of the connectors of lns-service that other crates agree on: who a… |
-| 2026-12-23 08:39:28 | [mcptun-agent](https://crates.io/crates/mcptun-agent) | 0.1.0 | 0 | Outbound WSS agent and local profiles for the mcptun MCP gateway |
-| 2026-12-23 08:39:40 | [reforge-lintian-info-manuals](https://crates.io/crates/reforge-lintian-info-manuals) | 0.1.0 | 0 | Check Info manual names and compression metadata in Debian packages with four L… |
-| 2026-12-23 08:41:43 | [tpt-window-sys-wayland](https://crates.io/crates/tpt-window-sys-wayland) | 0.1.0 | 0 | Wayland backend for tpt-window, built on smithay-client-toolkit: xdg toplevels,… |
-| 2026-12-23 08:42:21 | [isotrip-core](https://crates.io/crates/isotrip-core) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-core trusted publishing |
-| 2026-12-23 08:42:24 | [isotrip-gpd](https://crates.io/crates/isotrip-gpd) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-gpd trusted publishing |
-| 2026-12-23 08:42:27 | [isotrip-model](https://crates.io/crates/isotrip-model) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-model trusted publishing |
-| 2026-12-23 08:42:30 | [isotrip-profile](https://crates.io/crates/isotrip-profile) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-profile trusted publishing |
-| 2026-12-23 08:42:34 | [isotrip-columnar](https://crates.io/crates/isotrip-columnar) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-columnar trusted publishing |
-| 2026-12-23 08:46:13 | [agentshield-defense](https://crates.io/crates/agentshield-defense) | 0.2.2 | 0 | Secret Redaction, Surrogate Token Rehydration & Shell Command Sandbox Client fo… |
-| 2026-12-23 08:46:17 | [xxun-craft-pdf-ff142b3](https://crates.io/crates/xxun-craft-pdf-ff142b3) | 0.7.0 | 0 | Shared PDF reading, rendering and optional writing for Craft apps (xxun's build… |
-| 2026-12-23 08:46:22 | [dbshield-core](https://crates.io/crates/dbshield-core) | 0.2.1 | 0 | High-performance zero-GC wire protocol proxy engine, connection pooling, and vi… |
-| 2026-12-23 08:47:03 | [nakara-database](https://crates.io/crates/nakara-database) | 0.1.0 | 0 | SQLx and SeaQuery database configuration, query building, and migrations for th… |
-| 2026-12-23 08:47:15 | [ctxguard-core](https://crates.io/crates/ctxguard-core) | 0.1.7 | 0 | High-performance Rust context optimization engine for AI coding agents: multi-l… |
-| 2026-12-23 08:47:15 | [isotrip-rdf](https://crates.io/crates/isotrip-rdf) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-rdf trusted publishing |
-| 2026-12-23 08:48:49 | [ext4-writer](https://crates.io/crates/ext4-writer) | 0.142.0 | 0 | Writes, grows, shrinks and reads an ext4 image through a file port its caller g… |
-| 2026-12-23 08:49:38 | [aura-matrix-core](https://crates.io/crates/aura-matrix-core) | 0.1.0 | 0 | Shared types for the Aura daemon and its clients: state, IPC, configuration. |
-| 2026-12-23 08:49:46 | [aura-matrix-theme](https://crates.io/crates/aura-matrix-theme) | 0.1.0 | 0 | Reads the active Omarchy theme and exposes a resolved, watchable palette. |
-| 2026-12-23 08:49:57 | [mcptun-relay](https://crates.io/crates/mcptun-relay) | 0.1.0 | 0 | Public relay server and admin dashboard for the mcptun MCP gateway |
-| 2026-12-23 08:51:37 | [tpt-window-sys-wasm](https://crates.io/crates/tpt-window-sys-wasm) | 0.1.0 | 0 | Web (wasm32, canvas) backend for tpt-window: a canvas per window, DOM input and… |
-| 2026-12-23 08:56:14 | [isotrip-exchange](https://crates.io/crates/isotrip-exchange) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-exchange trusted publishing |
-| 2026-12-23 08:56:21 | [devpulse-sdk](https://crates.io/crates/devpulse-sdk) | 0.2.0 | 0 | Official DevPulse SDK for Rust — panic capture, breadcrumbs, PII scrubbing, rel… |
-| 2026-12-23 08:56:42 | [xxun-sheet-pdf](https://crates.io/crates/xxun-sheet-pdf) | 0.7.0 | 0 | GridCraft PDF 1.7 writer with shaped Arabic text, vector drawing and RGBA images |
-| 2026-12-23 08:57:04 | [nakara-view](https://crates.io/crates/nakara-view) | 0.1.0 | 0 | Template views for Nakara, rendered with MiniJinja. |
-| 2026-12-23 08:57:19 | [aura-matrix-daemon](https://crates.io/crates/aura-matrix-daemon) | 0.1.0 | 0 | Matrix session owner for Aura: sync, E2EE, notifications, IPC. |
-| 2026-12-23 08:57:31 | [bxatlas-rs](https://crates.io/crates/bxatlas-rs) | 0.0.1 | 0 | Atlas-scale, cloud-first storage for single cell counts, built on the bixverse… |
-| 2026-12-23 08:58:28 | [djongrs](https://crates.io/crates/djongrs) | 0.1.0 | 0 | Zero-dependency, memory-safe full-stack Rust web framework using only the Rust… |
-| 2026-12-23 08:59:32 | [aura-matrix-tui](https://crates.io/crates/aura-matrix-tui) | 0.1.0 | 0 | Terminal UI for Aura: vim-like modal Matrix client. |
-| 2026-12-23 08:59:48 | [bitrix24](https://crates.io/crates/bitrix24) | 0.1.0 | 0 | Async Bitrix24 REST client with typed methods, OAuth, batch and pagination |
-| 2026-12-23 08:59:58 | [mcptun](https://crates.io/crates/mcptun) | 0.1.0 | 0 | Self-hosted MCP gateway exposing workspaces to MCP clients locally or through a… |
-| 2026-12-23 09:00:04 | [guilder-hal](https://crates.io/crates/guilder-hal) | 0.1.0 | 0 | shared HAL middleware, venue hooks and GuilderClient facade |
-| 2026-12-23 09:00:38 | [aura-matrix](https://crates.io/crates/aura-matrix) | 0.1.0 | 0 | Command line entry point for Aura: login, logout, doctor, daemon. |
-| 2026-12-23 09:01:17 | [stophwright](https://crates.io/crates/stophwright) | 0.1.0 | 0 | Loads web pages in Chromium from Rust with few signs of automation: a browser p… |
-| 2026-12-23 09:01:36 | [tpt-window-server](https://crates.io/crates/tpt-window-server) | 0.1.0 | 0 | tpt-window-server: display server side of the tpt-window display protocol |
-| 2026-12-23 09:03:04 | [qp-plonky2-unroll](https://crates.io/crates/qp-plonky2-unroll) | 2.0.0 | 0 | Attribute macro that unrolls for loops with integer literal bounds (vendored fo… |
-| 2026-12-23 09:03:10 | [nsh-icons-keyline-icons-part1](https://crates.io/crates/nsh-icons-keyline-icons-part1) | 0.2.1 | 0 | Keyline Icons for NSH: publisher SVG documents and static poses (part 1/2) |
-| 2026-12-23 09:03:13 | [nsh-icons-keyline-icons-part2](https://crates.io/crates/nsh-icons-keyline-icons-part2) | 0.2.1 | 0 | Keyline Icons for NSH: publisher SVG documents and static poses (part 2/2) |
-| 2026-12-23 09:03:32 | [lns-content-store](https://crates.io/crates/lns-content-store) | 0.142.0 | 0 | The content store of an image cache: blobs named by their sha256 digest, verifi… |
-| 2026-12-23 09:05:13 | [who-fic-core](https://crates.io/crates/who-fic-core) | 0.6.1 | 0 | Shared logic for the WHO Family of International Classifications (FIC) |
-| 2026-12-23 09:05:14 | [who-fic-fake](https://crates.io/crates/who-fic-fake) | 0.1.0 | 0 | Fake data for WHO-FIC: syntactically valid codes with invented titles |
-| 2026-12-23 09:05:16 | [who-fic-cli](https://crates.io/crates/who-fic-cli) | 0.1.0 | 0 | Command-line interface for the WHO Family of International Classifications (FIC) |
-| 2026-12-23 09:05:30 | [ultrafine-migrate](https://crates.io/crates/ultrafine-migrate) | 0.4.0 | 0 | Converts ultrafine-vec 0.2.x and 0.3.x stores to the 0.4.0 on-disk format |
-| 2026-12-23 09:06:15 | [isotrip-wire](https://crates.io/crates/isotrip-wire) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-wire trusted publishing |
-| 2026-12-23 09:07:03 | [nakara](https://crates.io/crates/nakara) | 0.1.0 | 0 | A modular Rust web framework with independently configurable components. |
-| 2026-12-23 09:07:09 | [xxun-gridcraft-engine](https://crates.io/crates/xxun-gridcraft-engine) | 0.7.0 | 0 | GridCraft engine: sessions, commands, history, clipboard, fill, sort, filter (x… |
-| 2026-12-23 09:08:25 | [lns-fleet-room](https://crates.io/crates/lns-fleet-room) | 0.142.0 | 0 | Whether a sandbox fits on a fleet: the one fit rule of every fleet, over the ro… |
-| 2026-12-23 09:09:01 | [nanoaudio-ogg](https://crates.io/crates/nanoaudio-ogg) | 0.1.0 | 0 | Allocation-free Ogg page and packet reader for embedded Rust. |
-| 2026-12-23 09:09:06 | [nanoaudio-opus](https://crates.io/crates/nanoaudio-opus) | 0.1.0 | 0 | Allocation-free Ogg Opus decoder for embedded Rust, built on opus-rs. |
-| 2026-12-23 09:11:42 | [tpt-window](https://crates.io/crates/tpt-window) | 0.1.0 | 0 | Engine-first windowing, input and surface management for Rust: you own the loop… |
-| 2026-12-23 09:12:45 | [lamelle-core](https://crates.io/crates/lamelle-core) | 0.0.0 | 0 | Implementation of the Lamelle whole-slide image reader and its bindings (placeh… |
-| 2026-12-23 09:14:01 | [josh-compose-graph](https://crates.io/crates/josh-compose-graph) | 26.12.4 | 0 | Build-graph data structures and loading for josh-compose |
-| 2026-12-23 09:14:03 | [josh-view](https://crates.io/crates/josh-view) | 26.12.4 | 0 | Josh views and links |
-| 2026-12-23 09:14:08 | [josh-compose-docker](https://crates.io/crates/josh-compose-docker) | 26.12.4 | 0 | Docker execution backend for josh-compose |
-| 2026-12-23 09:14:09 | [josh-gerrit-changes](https://crates.io/crates/josh-gerrit-changes) | 26.12.4 | 0 | Gerrit change tracking for Josh |
-| 2026-12-23 09:14:11 | [josh-test-changes](https://crates.io/crates/josh-test-changes) | 26.12.4 | 0 | Test-forge change tracking for Josh |
-| 2026-12-23 09:15:28 | [axum-oidc-auth-redis](https://crates.io/crates/axum-oidc-auth-redis) | 1.0.0 | 0 | A Redis and Valkey session store for axum-oidc-auth |
-| 2026-12-23 09:16:19 | [isotrip-radio](https://crates.io/crates/isotrip-radio) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-radio trusted publishing |
-| 2026-12-23 09:16:30 | [bald-layout-segment-numbers](https://crates.io/crates/bald-layout-segment-numbers) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-23 09:17:00 | [textchart](https://crates.io/crates/textchart) | 0.1.0 | 0 | Render a data spec as characters — the text backend of the textchart project |
-| 2026-12-23 09:17:33 | [xxun-craft-codepage](https://crates.io/crates/xxun-craft-codepage) | 0.7.0 | 0 | Legacy 8-bit code pages, one table each: the single-byte Windows pages, Mac OS… |
-| 2026-12-23 09:18:44 | [lns-home](https://crates.io/crates/lns-home) | 0.142.0 | 0 | Where LNS keeps everything it keeps for you: LNS_HOME, else .lns in your home,… |
+| 2026-12-23 09:21:36 | [tpt-window-winit-compat](https://crates.io/crates/tpt-window-winit-compat) | 0.1.0 | 0 | tpt-window-winit-compat: a winit 0.30 style ApplicationHandler over tpt-window'… |
+| 2026-12-23 09:22:08 | [sc-error](https://crates.io/crates/sc-error) | 0.1.0 | 0 | One shared error value driven by declared code rows, with a macro that writes e… |
+| 2026-12-23 09:26:27 | [purrdf-regex](https://crates.io/crates/purrdf-regex) | 0.0.0 | 0 | Empty registry bootstrap for purrdf-regex; use the functional release |
+| 2026-12-23 09:27:56 | [xxun-craft-dds](https://crates.io/crates/xxun-craft-dds) | 0.7.0 | 0 | DirectDraw Surface (DDS) textures: uncompressed and BC1-BC5 block compression,… |
+| 2026-12-23 09:28:24 | [lns-http-server-contract-testing](https://crates.io/crates/lns-http-server-contract-testing) | 0.142.0 | 0 | The fakes of lns-http-server-contract, for tests: a server in memory and the cl… |
+| 2026-12-23 09:30:57 | [agentlint-docs](https://crates.io/crates/agentlint-docs) | 0.6.0 | 0 | agentlint validator for docs/**/*.md frontmatter |
+| 2026-12-23 09:31:39 | [tpt-window-bevy](https://crates.io/crates/tpt-window-bevy) | 0.1.0 | 0 | tpt-window-bevy: Bevy ECS resources and a pump system for the tpt-window event… |
+| 2026-12-23 09:36:07 | [agentlint-plugins](https://crates.io/crates/agentlint-plugins) | 0.6.0 | 0 | Embedded declarative plugin definitions for agentlint |
+| 2026-12-23 09:36:23 | [purrdf-model-derive](https://crates.io/crates/purrdf-model-derive) | 0.0.0 | 0 | Empty registry bootstrap for purrdf-model-derive; use the functional release |
+| 2026-12-23 09:38:20 | [xxun-craft-jpeg](https://crates.io/crates/xxun-craft-jpeg) | 0.7.0 | 0 | Clean-room JPEG decoder and 8-bit optimized baseline encoder (ITU-T T.81). (xxu… |
+| 2026-12-23 09:38:26 | [lns-http-routes](https://crates.io/crates/lns-http-routes) | 0.142.0 | 0 | Routes an HTTP request by its method and its path, as axum's router does: path… |
+| 2026-12-23 09:39:11 | [fxdsp](https://crates.io/crates/fxdsp) | 0.1.0 | 0 | Digital signal processing algorithms for effects processors |
+| 2026-12-23 09:41:39 | [tpt-window-dx12](https://crates.io/crates/tpt-window-dx12) | 0.1.0 | 0 | tpt-window-dx12: Direct3D 12 swapchain and frame presentation for tpt-window wi… |
+| 2026-12-23 09:43:20 | [ruzora-core](https://crates.io/crates/ruzora-core) | 0.1.1 | 0 | Ruzora 核心类型定义 |
+| 2026-12-23 09:44:29 | [weeger](https://crates.io/crates/weeger) | 0.1.0 | 0 | Feedback layer for AI agents: human corrections become evidence, proposed lesso… |
+| 2026-12-23 09:44:43 | [ruzora-container](https://crates.io/crates/ruzora-container) | 0.1.1 | 0 | Ruzora 容器格式支持 |
+| 2026-12-23 09:45:05 | [auragram](https://crates.io/crates/auragram) | 1.0.0 | 0 | Async Telegram MTProto client library for Rust |
+| 2026-12-23 09:46:01 | [fae-image](https://crates.io/crates/fae-image) | 0.1.1 | 0 | Composable image editing, analysis, and text previews |
+| 2026-12-23 09:46:10 | [ruzora-codec](https://crates.io/crates/ruzora-codec) | 0.1.1 | 0 | Ruzora 编解码器抽象层 |
+| 2026-12-23 09:46:25 | [purrdf-model](https://crates.io/crates/purrdf-model) | 0.0.0 | 0 | Empty registry bootstrap for purrdf-model; use the functional release |
+| 2026-12-23 09:46:28 | [ruzora-pipeline](https://crates.io/crates/ruzora-pipeline) | 0.1.1 | 0 | Ruzora 处理管线 |
+| 2026-12-23 09:46:45 | [ruzora-audio](https://crates.io/crates/ruzora-audio) | 0.1.1 | 0 | Ruzora 音频处理模块 |
+| 2026-12-23 09:47:34 | [rscapy-sdk](https://crates.io/crates/rscapy-sdk) | 1.0.0 | 0 | Native Rust packet manipulation and protocol framework |
+| 2026-12-23 09:48:08 | [rscapy-shell](https://crates.io/crates/rscapy-shell) | 1.0.0 | 0 | Interactive RScapy shell infrastructure |
+| 2026-12-23 09:48:44 | [xxun-craft-tiff](https://crates.io/crates/xxun-craft-tiff) | 0.7.0 | 0 | TIFF and BigTIFF IFD reader and writer: every field type, the Exif/GPS/Interop… |
+| 2026-12-23 09:48:52 | [lns-http-server](https://crates.io/crates/lns-http-server) | 0.142.0 | 0 | The HTTP server, the only crate that serves with axum and hyper: it turns each… |
+| 2026-12-23 09:48:54 | [rscapy-tui](https://crates.io/crates/rscapy-tui) | 1.0.0 | 0 | Dracula terminal packet manipulation workspace |
+| 2026-12-23 09:48:54 | [ruzora-gpu](https://crates.io/crates/ruzora-gpu) | 0.1.1 | 0 | GPU 加速模块 - 基于 wgpu 的跨平台 GPU 计算支持 |
+| 2026-12-23 09:49:20 | [rscapy](https://crates.io/crates/rscapy) | 1.0.0 | 0 | Packet analysis CLI and interactive Dracula terminal workspace |
+| 2026-12-23 09:51:38 | [tpt-window-vulkan](https://crates.io/crates/tpt-window-vulkan) | 0.1.0 | 0 | tpt-window-vulkan: Vulkan swapchain and frame presentation for tpt-window windo… |
+| 2026-12-23 09:55:09 | [reforge-lintian-nodejs-paths](https://crates.io/crates/reforge-lintian-nodejs-paths) | 0.1.0 | 0 | Check Debian Node.js package inventories for obsolete install paths, misplaced… |
+| 2026-12-23 09:55:49 | [laravel-rust-au](https://crates.io/crates/laravel-rust-au) | 0.1.0 | 0 | Australian business checks for Laravel for Rust: ABN, ACN, BSB, GST, states and… |
+| 2026-12-23 09:55:59 | [zephrys-injection](https://crates.io/crates/zephrys-injection) | 0.3.0 | 0 | Pure-Rust SQLi and XSS injection tokenizer and analyzer for Zephrys WAF |
+| 2026-12-23 09:56:00 | [zephrys-semantic](https://crates.io/crates/zephrys-semantic) | 0.3.0 | 0 | Recursive-decoded semantic WAF detectors (SQLi, XSS, CMDi, SSTI, LFI, XXE) for… |
+| 2026-12-23 09:56:02 | [zephrys](https://crates.io/crates/zephrys) | 0.3.0 | 0 | High-performance pure-Rust WAF engine powered by dredge-ng with OWASP CRS v4 co… |
+| 2026-12-23 09:56:03 | [zephrys-ffi](https://crates.io/crates/zephrys-ffi) | 0.3.0 | 0 | C ABI / FFI bindings for embedding the Zephrys WAF engine in Nginx, OpenResty,… |
+| 2026-12-23 09:56:04 | [zephrys-http](https://crates.io/crates/zephrys-http) | 0.3.0 | 0 | HTTP middleware adapters (Tower, Hyper, Rama, Pingora) for the Zephrys WAF engi… |
+| 2026-12-23 09:56:22 | [purrdf-capnp](https://crates.io/crates/purrdf-capnp) | 0.0.0 | 0 | Empty registry bootstrap for purrdf-capnp; use the functional release |
+| 2026-12-23 09:58:33 | [lns-image-platform](https://crates.io/crates/lns-image-platform) | 0.142.0 | 0 | An image index with no build for a platform: the error that names it, how it is… |
+| 2026-12-23 09:59:08 | [xxun-craft-metadata](https://crates.io/crates/xxun-craft-metadata) | 0.7.0 | 0 | Photo metadata: EXIF, IPTC-IIM, XMP packets (read, write, merge) and GPX track… |
+| 2026-12-23 09:59:09 | [ruzora-video](https://crates.io/crates/ruzora-video) | 0.1.1 | 0 | Ruzora 视频处理模块 |
+| 2026-12-23 10:00:40 | [modc](https://crates.io/crates/modc) | 0.1.0 | 0 | Compiler from a text music language to Impulse Tracker modules. |
+| 2026-12-23 10:01:35 | [tpt-window-metal](https://crates.io/crates/tpt-window-metal) | 0.1.0 | 0 | tpt-window-metal: Metal layer and frame presentation for tpt-window windows (ma… |
+| 2026-12-23 10:06:22 | [reforge-lintian-apache2-paths](https://crates.io/crates/reforge-lintian-apache2-paths) | 0.1.0 | 0 | Check Debian package Apache2 configuration and module paths for Lintian placeme… |
+| 2026-12-23 10:06:24 | [purrdf-org](https://crates.io/crates/purrdf-org) | 0.0.0 | 0 | Empty registry bootstrap for purrdf-org; use the functional release |
+| 2026-12-23 10:06:54 | [lns-registry-contract](https://crates.io/crates/lns-registry-contract) | 0.142.0 | 0 | The ports of an OCI registry and an image store: the registry a pull reads, the… |
+| 2026-12-23 10:09:08 | [ruzora-subtitle](https://crates.io/crates/ruzora-subtitle) | 0.1.1 | 0 | Ruzora 字幕处理模块 |
+| 2026-12-23 10:09:09 | [type_process_builder](https://crates.io/crates/type_process_builder) | 0.1.0 | 0 | Type-safe process modelling library with compile-time flow and parameter invari… |
+| 2026-12-23 10:09:17 | [regardless](https://crates.io/crates/regardless) | 0.0.1 | 0 | Placeholder for the regardless crate. No functionality yet. |
+| 2026-12-23 10:09:34 | [xxun-craft-image-codecs](https://crates.io/crates/xxun-craft-image-codecs) | 0.7.0 | 0 | Bounded, depth- and metadata-preserving codecs for flat raster image formats (x… |
+| 2026-12-23 10:12:03 | [format198x-amstrad-cpc-cassette](https://crates.io/crates/format198x-amstrad-cpc-cassette) | 0.1.0 | 0 | Amstrad CPC cassette files, as the CPC firmware records them: read and write, w… |
+| 2026-12-23 10:14:16 | [rrstdown-cli](https://crates.io/crates/rrstdown-cli) | 0.1.0 | 0 | A POSIX command-line tool that converts CommonMark (Markdown) to HTML |
+| 2026-12-23 10:15:55 | [oxiview-platform-windows](https://crates.io/crates/oxiview-platform-windows) | 0.0.1-alpha.4 | 0 | Win32 desktop backend for oxiview with per-monitor DPI, IMM32, file dialogs and… |
+| 2026-12-23 10:16:46 | [reforge-lintian-version-field](https://crates.io/crates/reforge-lintian-version-field) | 0.1.0 | 0 | Check Debian Version fields for Lintian revision and binary NMU diagnostics, in… |
+| 2026-12-23 10:17:02 | [wingfold_syntax](https://crates.io/crates/wingfold_syntax) | 0.1.0 | 0 | Parser for .wf component files: splits script / script host / style / markup an… |
+| 2026-12-23 10:17:04 | [wingfold_ir](https://crates.io/crates/wingfold_ir) | 0.1.0 | 0 | Intermediate representation shared by the WASM, JS and SSR backends, and the an… |
+| 2026-12-23 10:17:06 | [wingfold_css](https://crates.io/crates/wingfold_css) | 0.1.0 | 0 | CSS for Wingfold Kit: which page uses which rule, split into inline / shared /… |
+| 2026-12-23 10:17:08 | [wingfold_wasm](https://crates.io/crates/wingfold_wasm) | 0.1.0 | 0 | WASM backend: compiles the numeric reactive graph, handlers and bindings of a c… |
+| 2026-12-23 10:17:10 | [wingfold_js](https://crates.io/crates/wingfold_js) | 0.1.0 | 0 | JS backend: compiles a .wf component (or a .wf.ts module) to an ES module that… |
+| 2026-12-23 10:17:12 | [wingfold_kit](https://crates.io/crates/wingfold_kit) | 0.1.0 | 0 | wingfold kit build: routes from app/routes, server and client builds of every c… |
+| 2026-12-23 10:18:20 | [lns-state-contract](https://crates.io/crates/lns-state-contract) | 0.142.0 | 0 | The storage contract of the state LNS keeps: the keys its owners declare, the S… |
+| 2026-12-23 10:19:01 | [ruzora-playback](https://crates.io/crates/ruzora-playback) | 0.1.1 | 0 | Ruzora 播放框架：时钟、队列、音画同步与播放控制 |
+| 2026-12-23 10:20:00 | [xxun-wordcraft-geom](https://crates.io/crates/xxun-wordcraft-geom) | 0.7.0 | 0 | WordCraft geometry and units: points, twips, EMU, inches, centimetres; rectangl… |
+| 2026-12-23 10:21:06 | [axum-trusted-client-ip](https://crates.io/crates/axum-trusted-client-ip) | 0.1.0 | 0 | Client IP extraction for axum behind trusted reverse proxies (RFC 7239 Forwarde… |
 
 ## Data source
 

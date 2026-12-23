@@ -1,0 +1,65 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T09:21:36.908711Z,tpt-window-winit-compat,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-winit-compat: a winit 0.30 style ApplicationHandler over tpt-window's step loop
+2026-12-23T09:22:08.597805Z,sc-error,0.1.0,0,0,https://github.com/randlee/sc-compose,"One shared error value driven by declared code rows, with a macro that writes each error once."
+2026-12-23T09:26:27.13805Z,purrdf-regex,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-regex; use the functional release
+2026-12-23T09:27:56.593659Z,xxun-craft-dds,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DirectDraw Surface (DDS) textures: uncompressed and BC1-BC5 block compression, read and write, without dependencies (xxun's build of `craft-dds` 0.1.0, storytold/craft-libs at b436ae9, source unchang…"
+2026-12-23T09:28:24.911233Z,lns-http-server-contract-testing,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The fakes of lns-http-server-contract, for tests: a server in memory and the client that speaks to it, the two ends of an in-memory WebSocket, a request built in memory, and the conformance suites th…"
+2026-12-23T09:30:57.80447Z,agentlint-docs,0.6.0,0,0,https://github.com/89jobrien/agentlint,agentlint validator for docs/**/*.md frontmatter
+2026-12-23T09:31:39.032461Z,tpt-window-bevy,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-bevy: Bevy ECS resources and a pump system for the tpt-window event loop
+2026-12-23T09:36:07.171437Z,agentlint-plugins,0.6.0,0,0,https://github.com/89jobrien/agentlint,Embedded declarative plugin definitions for agentlint
+2026-12-23T09:36:23.328336Z,purrdf-model-derive,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-model-derive; use the functional release
+2026-12-23T09:38:20.526865Z,xxun-craft-jpeg,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Clean-room JPEG decoder and 8-bit optimized baseline encoder (ITU-T T.81). (xxun's build of `craft-jpeg` 0.1.0, storytold/craft-libs at b436ae9, source unchanged)"
+2026-12-23T09:38:26.991663Z,lns-http-routes,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"Routes an HTTP request by its method and its path, as axum's router does: path templates with parameters and a catch-all, a static segment before a parameter, HEAD served by GET, the methods a path a…"
+2026-12-23T09:39:11.175537Z,fxdsp,0.1.0,0,0,https://github.com/68pedals/fxdsp,Digital signal processing algorithms for effects processors
+2026-12-23T09:41:39.150939Z,tpt-window-dx12,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-dx12: Direct3D 12 swapchain and frame presentation for tpt-window windows (Windows only)
+2026-12-23T09:43:20.811203Z,ruzora-core,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 核心类型定义
+2026-12-23T09:44:29.865456Z,weeger,0.1.0,0,0,https://github.com/tectic-ai/weeger,"Feedback layer for AI agents: human corrections become evidence, proposed lessons and golden-set checks. Part of the tectic suite with takeln and Reede."
+2026-12-23T09:44:43.839567Z,ruzora-container,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 容器格式支持
+2026-12-23T09:45:05.651255Z,auragram,1.0.0,0,0,https://github.com/irisXDR/Auragram,Async Telegram MTProto client library for Rust
+2026-12-23T09:46:01.730961Z,fae-image,0.1.1,0,0,https://github.com/woshihaoren4/free-agent-engine,"Composable image editing, analysis, and text previews"
+2026-12-23T09:46:10.139714Z,ruzora-codec,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 编解码器抽象层
+2026-12-23T09:46:25.67741Z,purrdf-model,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-model; use the functional release
+2026-12-23T09:46:28.031441Z,ruzora-pipeline,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 处理管线
+2026-12-23T09:46:45.414948Z,ruzora-audio,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 音频处理模块
+2026-12-23T09:47:34.947738Z,rscapy-sdk,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Native Rust packet manipulation and protocol framework
+2026-12-23T09:48:08.616196Z,rscapy-shell,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Interactive RScapy shell infrastructure
+2026-12-23T09:48:44.140809Z,xxun-craft-tiff,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"TIFF and BigTIFF IFD reader and writer: every field type, the Exif/GPS/Interop pointer IFDs, maker-note IFDs, strip and tile layout. (xxun's build of `craft-tiff` 0.1.0, storytold/craft-libs at b436a…"
+2026-12-23T09:48:52.2395Z,lns-http-server,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The HTTP server, the only crate that serves with axum and hyper: it turns each request into the request of lns-http-server-contract, and each answer into a reply, a WebSocket or a tunnel, on a TCP or…"
+2026-12-23T09:48:54.055101Z,rscapy-tui,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Dracula terminal packet manipulation workspace
+2026-12-23T09:48:54.581186Z,ruzora-gpu,0.1.1,0,0,https://github.com/launcher-rs/ruzora,GPU 加速模块 - 基于 wgpu 的跨平台 GPU 计算支持
+2026-12-23T09:49:20.8796Z,rscapy,1.0.0,0,0,https://github.com/DraumVisker/RScapy,Packet analysis CLI and interactive Dracula terminal workspace
+2026-12-23T09:51:38.552894Z,tpt-window-vulkan,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-vulkan: Vulkan swapchain and frame presentation for tpt-window windows (Windows and Linux)
+2026-12-23T09:55:09.98714Z,reforge-lintian-nodejs-paths,0.1.0,0,0,,"Check Debian Node.js package inventories for obsolete install paths, misplaced root files and shipped lockfiles using Lintian rules."
+2026-12-23T09:55:49.056228Z,laravel-rust-au,0.1.0,0,0,https://github.com/amirbrooks/laravel-rust-au,"Australian business checks for Laravel for Rust: ABN, ACN, BSB, GST, states and postcodes."
+2026-12-23T09:55:59.04064Z,zephrys-injection,0.3.0,0,0,https://github.com/NozdormuCDN/zephrys,Pure-Rust SQLi and XSS injection tokenizer and analyzer for Zephrys WAF
+2026-12-23T09:56:00.009999Z,zephrys-semantic,0.3.0,0,0,https://github.com/NozdormuCDN/zephrys,"Recursive-decoded semantic WAF detectors (SQLi, XSS, CMDi, SSTI, LFI, XXE) for Zephrys"
+2026-12-23T09:56:02.249374Z,zephrys,0.3.0,0,0,https://github.com/NozdormuCDN/zephrys,High-performance pure-Rust WAF engine powered by dredge-ng with OWASP CRS v4 compatibility and adaptive semantic inspection
+2026-12-23T09:56:03.515592Z,zephrys-ffi,0.3.0,0,0,https://github.com/NozdormuCDN/zephrys,"C ABI / FFI bindings for embedding the Zephrys WAF engine in Nginx, OpenResty, and native hosts"
+2026-12-23T09:56:04.366916Z,zephrys-http,0.3.0,0,0,https://github.com/NozdormuCDN/zephrys,"HTTP middleware adapters (Tower, Hyper, Rama, Pingora) for the Zephrys WAF engine"
+2026-12-23T09:56:22.940215Z,purrdf-capnp,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-capnp; use the functional release
+2026-12-23T09:58:33.91803Z,lns-image-platform,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"An image index with no build for a platform: the error that names it, how it is read back from a longer message, and what a user is told about it."
+2026-12-23T09:59:08.080208Z,xxun-craft-metadata,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Photo metadata: EXIF, IPTC-IIM, XMP packets (read, write, merge) and GPX track logs, the blocks that carry them in JPEG, PNG, WebP, TIFF and CR3 files, and one model they all read into. (xxun's build…"
+2026-12-23T09:59:09.377449Z,ruzora-video,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 视频处理模块
+2026-12-23T10:00:40.701847Z,modc,0.1.0,0,0,https://github.com/chrj/modc,Compiler from a text music language to Impulse Tracker modules.
+2026-12-23T10:01:35.668056Z,tpt-window-metal,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-metal: Metal layer and frame presentation for tpt-window windows (macOS only)
+2026-12-23T10:06:22.824476Z,reforge-lintian-apache2-paths,0.1.0,0,0,,Check Debian package Apache2 configuration and module paths for Lintian placement errors and identify follow-up checks.
+2026-12-23T10:06:24.946116Z,purrdf-org,0.0.0,0,0,https://github.com/Blackcat-Informatics/purrdf,Empty registry bootstrap for purrdf-org; use the functional release
+2026-12-23T10:06:54.282744Z,lns-registry-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The ports of an OCI registry and an image store: the registry a pull reads, the reference it names, and the store that a node image cache pulls, builds descriptors and links objects through. Unstable…"
+2026-12-23T10:09:08.670504Z,ruzora-subtitle,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 字幕处理模块
+2026-12-23T10:09:09.311301Z,type_process_builder,0.1.0,0,0,https://github.com/Only1Loatheb/brrricks,Type-safe process modelling library with compile-time flow and parameter invariants
+2026-12-23T10:09:17.572846Z,regardless,0.0.1,0,0,,Placeholder for the regardless crate. No functionality yet.
+2026-12-23T10:09:34.770461Z,xxun-craft-image-codecs,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Bounded, depth- and metadata-preserving codecs for flat raster image formats (xxun's build of `craft-image-codecs` 0.1.0, storytold/craft-libs at b436ae9, source unchanged)"
+2026-12-23T10:12:03.95167Z,format198x-amstrad-cpc-cassette,0.1.0,0,0,https://github.com/format198x/format198x,"Amstrad CPC cassette files, as the CPC firmware records them: read and write, with no dependencies."
+2026-12-23T10:14:16.093884Z,rrstdown-cli,0.1.0,0,0,https://github.com/umbertocicciaa/rrstdown-cli,A POSIX command-line tool that converts CommonMark (Markdown) to HTML
+2026-12-23T10:15:55.51635Z,oxiview-platform-windows,0.0.1-alpha.4,0,0,https://github.com/oxiview/oxiview,"Win32 desktop backend for oxiview with per-monitor DPI, IMM32, file dialogs and CPU presentation"
+2026-12-23T10:16:46.306273Z,reforge-lintian-version-field,0.1.0,0,0,,"Check Debian Version fields for Lintian revision and binary NMU diagnostics, including explicit zero and Ubuntu revisions."
+2026-12-23T10:17:02.269944Z,wingfold_syntax,0.1.0,0,0,https://github.com/me-you/wingfold,Parser for .wf component files: splits script / script host / style / markup and builds the template syntax tree.
+2026-12-23T10:17:04.444292Z,wingfold_ir,0.1.0,0,0,https://github.com/me-you/wingfold,"Intermediate representation shared by the WASM, JS and SSR backends, and the analysis that builds it from a .wf syntax tree."
+2026-12-23T10:17:06.56312Z,wingfold_css,0.1.0,0,0,https://github.com/me-you/wingfold,"CSS for Wingfold Kit: which page uses which rule, split into inline / shared / per-page CSS, unused rules removed, class names shortened."
+2026-12-23T10:17:08.779667Z,wingfold_wasm,0.1.0,0,0,https://github.com/me-you/wingfold,"WASM backend: compiles the numeric reactive graph, handlers and bindings of a component to a WebAssembly module."
+2026-12-23T10:17:10.910655Z,wingfold_js,0.1.0,0,0,https://github.com/me-you/wingfold,JS backend: compiles a .wf component (or a .wf.ts module) to an ES module that runs on @wingfold/runtime.
+2026-12-23T10:17:12.995817Z,wingfold_kit,0.1.0,0,0,https://github.com/me-you/wingfold,"wingfold kit build: routes from app/routes, server and client builds of every component, a generated route matcher, and entry files for Node.js, Bun, Deno and Cloudflare Workers."
+2026-12-23T10:18:20.248048Z,lns-state-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The storage contract of the state LNS keeps: the keys its owners declare, the Store trait a backend implements, and an in-memory fake. Types and traits only."
+2026-12-23T10:19:01.75622Z,ruzora-playback,0.1.1,0,0,https://github.com/launcher-rs/ruzora,Ruzora 播放框架：时钟、队列、音画同步与播放控制
+2026-12-23T10:20:00.404171Z,xxun-wordcraft-geom,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft geometry and units: points, twips, EMU, inches, centimetres; rectangles; measurement parsing (xxun's build of `wordcraft-geom` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)"
+2026-12-23T10:21:06.356652Z,axum-trusted-client-ip,0.1.0,0,0,https://github.com/taladar/axum-trusted-client-ip,"Client IP extraction for axum behind trusted reverse proxies (RFC 7239 Forwarded, single headers)"
