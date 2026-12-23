@@ -1,0 +1,92 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T19:20:52.636706Z,submilli-tsc-core,0.1.0,0,0,https://github.com/submilli/submilli-tsc,"Core of submilli-tsc, Submilli's TypeScript compiler front end: the AST data, diagnostics, text, paths and the ported parts of Go's standard library it uses."
+2026-12-23T19:21:02.456044Z,submilli-tsc-syntax,0.1.0,0,0,https://github.com/submilli/submilli-tsc,"Scanner and parser of submilli-tsc, Submilli's TypeScript compiler front end (a Rust port of TypeScript 7)."
+2026-12-23T19:21:11.102643Z,submilli-tsc-binder,0.1.0,0,0,https://github.com/submilli/submilli-tsc,"Binder of submilli-tsc, Submilli's TypeScript compiler front end (a Rust port of TypeScript 7)."
+2026-12-23T19:21:17.469411Z,submilli-tsc-program,0.1.0,0,0,https://github.com/submilli/submilli-tsc,"Program construction and module resolution of submilli-tsc, Submilli's TypeScript compiler front end (a Rust port of TypeScript 7)."
+2026-12-23T19:21:31.040415Z,submilli-tsc-checker,0.1.0,0,0,https://github.com/submilli/submilli-tsc,"Type checker of submilli-tsc, Submilli's TypeScript compiler front end (a Rust port of TypeScript 7)."
+2026-12-23T19:22:15.425332Z,wis,0.1.1,0,0,https://github.com/weneed1t/wisless_beta,"Secure, protocol-agnostic toolkit for building P2P mesh networks over unreliable and reliable transports."
+2026-12-23T19:22:26.764955Z,mujson-core,0.1.0,0,0,https://github.com/mujson/mujson-rs,"Read, check, derive and canonically write MuJSON music score files"
+2026-12-23T19:22:29.426323Z,mujson-check,0.1.0,0,0,https://github.com/mujson/mujson-rs,Command-line checker and canonical formatter for MuJSON music score files
+2026-12-23T19:22:30.720601Z,mujson-import,0.1.0,0,0,https://github.com/mujson/mujson-rs,Import MusicXML and MXL files into checked MuJSON music scores
+2026-12-23T19:23:35.021062Z,canonic-workflow-kit-core,0.1.0,0,0,https://github.com/canonic2/canonic,"Typed workflow actions, capabilities and JSON data limits"
+2026-12-23T19:24:25.183889Z,canonic-driver-kit-core,0.1.0,0,0,https://github.com/canonic2/canonic,"Structured driver commands, selectors, page references and errors"
+2026-12-23T19:25:33.656502Z,canonic-connection-kit-oauth,0.1.0,0,0,https://github.com/canonic2/canonic,"OAuth discovery, registration, authorization and token exchange"
+2026-12-23T19:25:44.897888Z,dubu-cubecl-cpp,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-cpp,CPP transpiler for CubeCL
+2026-12-23T19:25:54.182964Z,canonic-connection-kit-store,0.1.0,0,0,https://github.com/canonic2/canonic,In-memory and native credential stores for named connections
+2026-12-23T19:26:08.163622Z,isotrip-org,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-org trusted publishing
+2026-12-23T19:26:13.518412Z,submilli-tsc,0.1.0,0,0,https://github.com/submilli/submilli-tsc,"Submilli's TypeScript compiler front end: TypeScript 7's type checker in safe Rust, producing the Submilli runtime's TypedAst, PackageDeclarations and diagnostics."
+2026-12-23T19:27:42.158141Z,symcrys,0.18.0,0,0,https://github.com/manganite/symcrys,"Crystallographic symmetry following the International Tables: point groups (crystallographic and magnetic), line, frieze and plane groups, Wyckoff positions, crystal forms and property tensors."
+2026-12-23T19:27:47.288502Z,metal-perf,0.2.0,0,0,https://github.com/computer-graphics-tools/metal-perf,"Performance instruments for Apple silicon: Metal GPU traces, counters and shader analysis, telemetry, A/B runs"
+2026-12-23T19:30:00.874989Z,ferabido-commitgraph,0.1.4,0,0,https://github.com/ferabido/ferabido,"ferabido: commit-graph files (reading, writing, verifying, split chains, changed-path Bloom filters)"
+2026-12-23T19:30:59.068821Z,tauri-plugin-superb,0.4.0,0,0,https://github.com/fantasycorp/superb,"A Superb session in a Tauri app: the @fantasycorp/superb React components in the webview, connected to the session by themselves."
+2026-12-23T19:31:14.544926Z,canonic-connection-kit,0.1.0,0,0,https://github.com/canonic2/canonic,"Named connections, OAuth clients and native credential stores"
+2026-12-23T19:31:21.792785Z,canonic-workflow-kit-scripts,0.1.0,0,0,https://github.com/canonic2/canonic,"Node.js, Python and shell script preparation and result decoding"
+2026-12-23T19:32:55.189478Z,cotenant,0.1.0,0,0,https://github.com/ralyqui/cotenant,Memory limits for groups of async tasks
+2026-12-23T19:35:03.202658Z,reforge-lintian-systemd-native,0.1.0,0,0,,Locate Debian maintainer script lines where invoke-rc.d --skip-systemd-native needs an init-system-helpers pre-dependency.
+2026-12-23T19:35:18.70993Z,rustx-softbuffer,0.4.8,0,0,https://github.com/rust-windowing/softbuffer,"softbuffer 0.4.8 with an opt-in alpha channel on macOS and Wayland, for rustx"
+2026-12-23T19:36:08.174087Z,isotrip-toml,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-toml trusted publishing
+2026-12-23T19:36:26.436933Z,rustx-ui,0.7.0,0,0,https://github.com/AZTRA2022/rustx,"rustx's native components: a rich text editor's document and commands, with no JavaScript and no dependency."
+2026-12-23T19:36:36.187213Z,rustx-runtime,0.7.0,0,0,https://github.com/AZTRA2022/rustx,"The rustx runtime: the tree, the router, the tasks, and the seam an engine draws through."
+2026-12-23T19:36:50.921245Z,rustx-view,0.7.0,0,0,https://github.com/AZTRA2022/rustx,"rustx's own native engine: its element tree, Taffy for layout, Parley for text, Vello on the CPU. No Blitz, no Stylo, no JavaScript."
+2026-12-23T19:38:30.766098Z,dubu-cubecl-llvm,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-llvm,LLVM compiler for CubeCL
+2026-12-23T19:39:45.577222Z,general-ledger,1.0.0,0,0,https://github.com/jd1378/general-ledger,"Double-entry accounting core on PostgreSQL and SQLite: idempotent posting, period closes, several currencies, wallets that never go negative"
+2026-12-23T19:40:11.152428Z,ferabido-ident,0.1.4,0,0,https://github.com/ferabido/ferabido,"Author/committer identity, editor and pager selection for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T19:41:23.440093Z,canonic-workflow-kit,0.1.0,0,0,https://github.com/canonic2/canonic,Typed YAML workflows and host-driven execution
+2026-12-23T19:41:47.670344Z,ntfyer,0.1.0,0,0,https://github.com/Barnett-Studios/ntfyer,"Get a human's attention when an agent (or any script) needs them: popup, chime and terminal bell on macOS and Linux."
+2026-12-23T19:42:49.352969Z,teevm-core,0.1.0,0,0,https://github.com/teevm/teevm,"Transport-agnostic teeVM client: Candid types, input sealing, and offline verification"
+2026-12-23T19:42:57.431233Z,teevm-hedge,0.1.0,0,0,https://github.com/teevm/teevm,"Shared hedge secret, vetKD fetch, and BLAKE3-KDF for the teeVM canisters"
+2026-12-23T19:43:26.50961Z,kstrs,0.1.0,0,0,https://invent.kde.org/graphics/kst-plot,Script the kst plotting program from Rust
+2026-12-23T19:44:04.400347Z,teevm-client,0.1.0,0,0,https://github.com/teevm/teevm,Native teeVM client backed by ic-agent
+2026-12-23T19:44:09.898066Z,teevm-wasi-p3,0.1.0,0,0,https://github.com/teevm/teevm,WASI 0.3 teeVM client component with jco bindings for browser and Node
+2026-12-23T19:44:17.497324Z,teevm-cli,0.1.0,0,0,https://github.com/teevm/teevm,WASI 0.3 teeVM CLI component for Wasmtime
+2026-12-23T19:45:33.958258Z,reforge-lintian-tar-name,0.1.0,0,0,,"Read quoted filenames and link targets in Debian Lintian tar listings, retaining raw bytes and the unused suffix."
+2026-12-23T19:46:08.631011Z,isotrip-yaml,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-yaml trusted publishing
+2026-12-23T19:49:20.435808Z,dubu-cubecl-spirv,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-spirv,SPIR-V compiler for CubeCL
+2026-12-23T19:50:21.721031Z,ferabido-pack,0.1.4,0,0,https://github.com/ferabido/ferabido,Pack and pack index reading for ferabido
+2026-12-23T19:50:42.183033Z,mortis-kernel,0.1.0,0,0,https://github.com/locez/mortis,"Keyed effects, revertible journal, and capability wiring primitives for mortis"
+2026-12-23T19:50:43.228271Z,mortis-plan,0.1.0,0,0,https://github.com/locez/mortis,"Versioned wire contracts and seam traits for mortis resolve, fetch, and weave"
+2026-12-23T19:50:44.169792Z,mortis-pms,0.1.0,0,0,https://github.com/locez/mortis,"Gentoo PMS EAPI 0-8 grammar, AST types, version ordering, and atom matching"
+2026-12-23T19:50:47.374086Z,mortis-store,0.1.0,0,0,https://github.com/locez/mortis,"Portage-compatible config, md5-cache, VDB, Manifest, and GPKG store readers"
+2026-12-23T19:50:49.262545Z,mortis-fetch,0.1.0,0,0,https://github.com/locez/mortis,Async concurrent distfile and GPKG binary package prefetcher for mortis
+2026-12-23T19:51:48.602988Z,canonic-driver-kit-browser,0.1.0,0,0,https://github.com/canonic2/canonic,Browser session ownership and page operations for host transports
+2026-12-23T19:54:41.76904Z,fzk-cli,0.1.0,0,0,https://github.com/xvzc/fzk-cli,Fast index and checks for a Markdown Zettelkasten vault
+2026-12-23T19:55:05.509051Z,vanadium-rs,0.0.0,0,0,https://github.com/KarpelesLab/vanadium-rs,"A tiny RISC-V (RV32IMC) virtual machine for secure elements, hardened against fault injection, with guest memory streamed in authenticated pages from an untrusted host. Rust port of ZKNox's ph-vanadi…"
+2026-12-23T19:55:56.342403Z,reforge-lintian-identifiers,0.1.0,0,0,,Format Debian Lintian package identifiers and source group names to correlate debug messages across a build.
+2026-12-23T19:57:24.937136Z,muster-tracker,0.23.0,0,0,https://github.com/sagoez/muster,Internal crate of muster-workspace: sends a project's ledger to an issue tracker. No stable API.
+2026-12-23T19:57:31.740951Z,straumr-diagnostics,0.0.1,0,0,https://github.com/folknor/straumr,Structured diagnostics for the straumr networking stack
+2026-12-23T19:57:32.385581Z,straumr-time,0.0.1,0,0,https://github.com/folknor/straumr,The timeout and deadline rules shared by the straumr networking stack
+2026-12-23T19:57:34.740159Z,straumr-http-core,0.0.1,0,0,https://github.com/folknor/straumr,"HTTP/1.1 and HTTP/2 grammar, message types and sans-IO connection engines shared by straumr's server and client"
+2026-12-23T19:57:35.971391Z,straumr-sftp,0.0.1,0,0,https://github.com/folknor/straumr,"SFTP client over the system ssh binary, with a sans-IO core and blocking and Tokio drivers"
+2026-12-23T19:57:37.629865Z,straumr-tls,0.0.1,0,0,https://github.com/folknor/straumr,Pure-Rust TLS 1.2 and 1.3 with X.509 path validation and a sans-IO core.
+2026-12-23T19:58:15.062906Z,persist-crypt,0.1.1,0,0,https://github.com/RasmusBruhn/persist-crypt,This package implements a persistent encrypt/decrypt object which is given a password once and can be used as long as the object lives
+2026-12-23T19:59:27.636828Z,sk-crash,0.15.0,0,0,https://github.com/argon-chat/skathi,Skathi's crash report: a small text file with the panic or fault and an unsymbolicated native stack
+2026-12-23T20:00:04.729188Z,dubu-cubecl-std,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-std,CubeCL Standard Library.
+2026-12-23T20:00:29.444868Z,ferabido-protocol,0.1.4,0,0,https://github.com/ferabido/ferabido,"pkt-line framing, sideband and capabilities of the git wire protocol for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T20:00:33.438273Z,straumr-http,0.0.1,0,0,https://github.com/folknor/straumr,HTTP/1.1 and HTTP/2 client with blocking and Tokio drivers
+2026-12-23T20:01:03.04554Z,mortis-solver,0.1.0,0,0,https://github.com/locez/mortis,Pure-Rust SAT dependency solver for Gentoo Portage
+2026-12-23T20:01:35.269046Z,canonic-driver-kit-device,0.1.0,0,0,https://github.com/canonic2/canonic,Mobile device sessions and accessibility observations for host transports
+2026-12-23T20:05:16.361745Z,bald-args-z-loader,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T20:06:20.618356Z,reforge-lintian-field-mentions,0.1.0,0,0,,"Resolve first and last field values across Debian Deb822 paragraphs using Lintian rules for missing, empty and zero values."
+2026-12-23T20:06:38.862802Z,mortis-exec,0.1.0,0,0,https://github.com/locez/mortis,"Hybrid pipelined fetch, parallel ebuild build, and serialized merge scheduler for mortis"
+2026-12-23T20:08:06.777721Z,pds2-build,0.1.0,0,0,,Helpers for compiling PDS schemas in build scripts
+2026-12-23T20:08:44.314464Z,bald-args-macho-switches,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T20:08:46.306187Z,bald-dso-first-definition,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T20:08:48.748592Z,bald-elf-replace-stage,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T20:09:57.602029Z,bald-resolve-walk,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T20:10:39.379203Z,ferabido-worktree,0.1.4,0,0,https://github.com/ferabido/ferabido,Work tree support for ferabido: ignore rules and stat/racy-git comparison of index entries
+2026-12-23T20:11:01.166541Z,dubu-cubecl-cpu,0.12.0-pre.4.dubu.1,0,0,https://github.com/han-minhee/cubecl/tree/dubu/crates/cubecl-cpu,CPU runtime for CubeCL
+2026-12-23T20:11:42.301803Z,canonic-driver-kit,0.1.0,0,0,https://github.com/canonic2/canonic,"Browser and device sessions, actions and observations"
+2026-12-23T20:12:41.672638Z,pushrod-icons,0.1.0,0,0,https://github.com/KenSuenobu/rust-pushrod,"A bundled icon set for the Pushrod UI library: common actions and arrows, drawn flat, at 16 and 24 logical pixels"
+2026-12-23T20:12:44.511081Z,pushrod-extra-widgets,0.6.11,0,0,https://github.com/KenSuenobu/rust-pushrod,"Extra widgets for the Pushrod UI library: larger and compound widgets, built on the public APIs"
+2026-12-23T20:12:46.528427Z,chassis-code-editor,0.1.9,0,0,https://github.com/KenSuenobu/rust-pushrod,"The code editor of Chassis, the visual form designer for Pushrod: editing core and view"
+2026-12-23T20:12:48.23993Z,pushrod-chassis,0.1.104,0,0,https://github.com/KenSuenobu/rust-pushrod,"Chassis, the visual form designer for Pushrod"
+2026-12-23T20:12:56.846878Z,aegis-gitops-sops,0.5.0-rc.1,0,0,https://github.com/jaoppb/aegis,"Aegis SOPS: the age-only subset of the SOPS file format (dotenv, INI, YAML, JSON); not a supported API"
+2026-12-23T20:13:05.801292Z,straumr-proxy,0.0.1,0,0,https://github.com/folknor/straumr,"Proxy discovery, NO_PROXY rules and tunnels: CONNECT, SOCKS, TLS to the proxy, with a sans-IO handshake"
+2026-12-23T20:13:45.045879Z,hfat-gate,0.1.0,0,0,https://github.com/HFAT-run/hfat-gate-rs,"Rust client for the Gate (Gate.io) REST API v4: typed spot and futures endpoints, Decimal amounts, HMAC-SHA512 signing, and errors that say whether an order may have executed."
+2026-12-23T20:14:45.514784Z,webtext,0.1.0,0,0,https://github.com/donnyquixotic/rustwebtext,"Web pages as Markdown: conversion that keeps code, tables and links, and fetching within strict limits"
+2026-12-23T20:14:50.208744Z,webtext-cli,0.1.0,0,0,https://github.com/donnyquixotic/rustwebtext,The webtext command: web pages as Markdown
+2026-12-23T20:15:50.412165Z,toolcue,0.1.0,0,0,https://github.com/AbderrhmanAbdellatif/toolcue,"Tool search for AI agents: finds the right MCP tools among hundreds, in microseconds, without a model"
+2026-12-23T20:16:40.692283Z,reforge-lintian-package-class,0.1.0,0,0,,"Identify debug, automatically generated, transitional and meta packages using Debian Lintian metadata rules."
+2026-12-23T20:17:09.601722Z,oel-ocr-core,0.1.0,0,0,https://github.com/HZLMaminirinaRH/oel-ocr1,"Pure-Rust offline PDF page extraction (JBIG2, JPX, lopdf), line segmentation, multi-script alphabet, and CTC decoding core."
+2026-12-23T20:17:19.676954Z,mortis,0.1.0,0,0,https://github.com/locez/mortis,"A fast, modern Gentoo Portage frontend in Rust — 100% compatible with native emerge"
+2026-12-23T20:18:37.990778Z,nookup,0.1.0,0,0,,"Create bots for Nookup: messages, polls, files, calls, sound, screen sharing and rooms."
