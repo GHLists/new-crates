@@ -1,0 +1,66 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T05:19:23.408733Z,commonssl-macos-arm64,0.0.3,0,0,https://github.com/QudsLab/NextSSL,The native library of CommonSSL for macos-arm64. Use the crate commonssl.
+2026-12-23T05:19:56.748344Z,rouge-compositor,0.1.0,0,0,https://github.com/jcarver989/rouge,Dedicated browser compositor for Rouge
+2026-12-23T05:22:04.08931Z,godray-capture,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T05:22:07.154571Z,reforge-lintian-dev-dependency,0.1.0,0,0,,Find weak Debian development package dependencies on sibling shared libraries using Lintian version rules.
+2026-12-23T05:24:02.721976Z,clyote-sheets,0.3.0,0,0,https://github.com/clyote/clyote,"The Google Sheets source adapter: each declared tab is one full-refresh stream, read with Application Default Credentials."
+2026-12-23T05:25:11.2212Z,backsplice-mcp,0.1.0,0,0,https://github.com/david-engelmann/backsplice,Stateless stdio MCP server exposing backsplice cross-runtime slicing and twin-trace bisection
+2026-12-23T05:25:16.488621Z,planchet-provider,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,Typed Dogecoin Core JSON-RPC 1.0 client and anchored reader
+2026-12-23T05:26:47.844098Z,arioso,0.0.1,0,0,,"An audio middleware for games, written from scratch: events, parameters and sound banks, buses and effects, spatialization, WAV and Ogg Vorbis decoding, profiling and live tuning."
+2026-12-23T05:27:00.334354Z,xxun-gridcraft-formula,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft formula language: lexer, parser, printer and reference adjustment (xxun's build of `gridcraft-formula` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T05:27:07.117868Z,bm25s-rs,0.1.0,0,0,https://github.com/VictorNguyenLPN/bm25s-rs,A Rust implementation of BM25S eager sparse retrieval
+2026-12-23T05:28:17.536069Z,ucum-fake,0.4.0,0,0,https://github.com/ucum-rust/ucum-rust,"Random, valid fake data for UCUM (Unified Code for Units of Measure): unit atoms, prefixed units, expressions, quantities, commensurable pairs, conversions, and invalid expressions. Seedable and repr…"
+2026-12-23T05:29:37.251986Z,commonssl,0.0.3,0,0,https://github.com/QudsLab/NextSSL,CommonSSL (Common Standard Security Library): standard post-quantum TLS 1.3 and crypto library. The native library comes with the crate.
+2026-12-23T05:32:00.412923Z,godray-compile,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T05:32:33.105725Z,reforge-lintian-source-dir,0.1.0,0,0,,"Inspect Debian source format, gitpkg patch export, unexpected filenames and compression options from offline package metadata."
+2026-12-23T05:34:02.816124Z,clyote-snowflake,0.3.0,0,0,https://github.com/clyote/clyote,"The Snowflake destination: SQL API v2 client, planner, control records and publication."
+2026-12-23T05:35:08.926272Z,planchet-signer,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,Prehashed pure Rust secp256k1 signing and explicit legacy signature verification
+2026-12-23T05:37:01.949667Z,svgdraw-core,2.0.0-alpha.8,0,0,https://github.com/lihongjie0209/svg-draw,Portable scene nodes and attributes for SVG Draw
+2026-12-23T05:37:24.249481Z,bald-macho-trie-node,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T05:37:24.771673Z,xxun-gridcraft-functions,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft worksheet function library: math, statistics, text, dates, lookup, financial, engineering (xxun's build of `gridcraft-functions` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T05:38:06.137477Z,everglass-macos,0.2.0,0,0,https://github.com/NeuralGTR/everglass,The few calls to macOS that Everglass apps need and that can't be made in safe Rust
+2026-12-23T05:38:39.403905Z,svgdraw-cli,2.0.0-alpha.8,0,0,https://github.com/lihongjie0209/svg-draw,"SVG Draw library and CLI for TSX drawings, layout inspection, SVG, PNG and editable PowerPoint export"
+2026-12-23T05:40:02.320124Z,permeant-ember,0.3.0,0,0,https://github.com/kabudu/permeant-os,Offline CPU inference for PermeantOS Agent Seed recovery
+2026-12-23T05:41:34.510745Z,xpt,0.4.0,0,0,https://github.com/Harville-Labs/xpt,"Expect tests whose values are recorded, reviewed, and accepted with the xpt command."
+2026-12-23T05:42:11.5531Z,godray-direct3d,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T05:42:59.139597Z,reforge-lintian-deb-members,0.1.0,0,0,,Reproduce Debian Lintian member order and compression diagnostics for deb and udeb files from ar listings.
+2026-12-23T05:44:02.059703Z,clyote-view,0.3.0,0,0,https://github.com/clyote/clyote,The clyote-view source of Clyote: reads the committed views another pipeline wrote.
+2026-12-23T05:45:14.274699Z,planchet,0.0.0-alpha.0,0,0,https://github.com/DogeOS69/planchet,"Pure Rust Dogecoin primitives, consensus, RPC, PSBT and signing facade"
+2026-12-23T05:47:00.513998Z,scb,0.1.0,0,0,,"A fixed-size, no_std, serial circular buffer"
+2026-12-23T05:47:48.524955Z,xxun-gridcraft-math,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft equations: LaTeX laid out as plain glyph, rule and path data, and OMML for xlsx (xxun's build of `gridcraft-math` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T05:47:50.247547Z,bettermon,0.1.1,0,0,https://github.com/mohamad-javad/bettermon,"Three-level Linux network packet, ethtool PHY/MAC, error, and checksum monitor (TUI + eBPF)"
+2026-12-23T05:51:11.198995Z,bald-macho-opcodes,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T05:52:00.87433Z,godray-frame,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T05:53:26.036698Z,reforge-lintian-changes,0.1.0,0,0,,"Review Debian .changes metadata, observed file sizes, checksum coverage and conflicting debug packages with Lintian rules."
+2026-12-23T05:54:02.379467Z,clyote-destinations,0.3.0,0,0,https://github.com/clyote/clyote,"The destination runtimes that run through the commit protocol's object path (GCS, local directory, Amazon S3, Azure Blob Storage) and the one registration every binary calls."
+2026-12-23T05:54:39.209804Z,excel-draw-core,0.1.0,0,0,https://github.com/lihongjie0209/excel-draw,"Compile JSX and TSX spreadsheets to native XLSX with formula calculation, live previews and reverse conversion"
+2026-12-23T05:56:07.310487Z,excel-draw,0.1.0,0,0,https://github.com/lihongjie0209/excel-draw,"Generate editable Excel workbooks from TSX, preview calculated spreadsheets, and reverse XLSX into JSX"
+2026-12-23T05:56:18.662746Z,parle-sdk,0.0.1,0,0,,Official Rust SDK for Parle. In early development: no API yet.
+2026-12-23T05:57:41.611626Z,miniflux-cli,0.1.0,0,0,https://github.com/chutian0610/miniflux-cli.git,JSON-first Miniflux CLI for AI readers
+2026-12-23T05:57:47.080566Z,sp-bridge,0.1.0,0,0,https://github.com/Sssssaltyfish/super-productivity-mcp,An MCP server for encrypted Super Productivity WebDAV sync folders
+2026-12-23T05:58:13.205401Z,xxun-gridcraft-model,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft document model: workbooks, sheets, cells, styles, tables, charts (xxun's build of `gridcraft-model` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T05:58:49.656843Z,zxcvbn-const,0.9.0,0,0,https://github.com/Speedy37/zxcvbn-rs-const,"Password strength estimator based on Dropbox's zxcvbn, with dictionaries compiled into static tables."
+2026-12-23T05:59:20.796364Z,dldtool-core,1.0.1,0,0,https://github.com/W-Mai/dldtool-rs,"BES dldtool protocol layer: packet codec, checksum, CRC32, state machine, boot_struct, programmer parser"
+2026-12-23T05:59:31.085949Z,dldtool-transport,1.0.1,0,0,https://github.com/W-Mai/dldtool-rs,"BES dldtool transport backends: Native serial, channel loopback, and Web Serial"
+2026-12-23T05:59:39.537254Z,dldtool-cli,1.0.1,0,0,https://github.com/W-Mai/dldtool-rs,BES dldtool command-line interface and TOML task runner
+2026-12-23T06:02:02.554315Z,godray-metal,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T06:03:47.411234Z,reforge-lintian-shlib-metadata,0.1.0,0,0,,Reproduce Debian Lintian stack and text relocation hints from saved shared library metadata.
+2026-12-23T06:03:59.634228Z,clyote-enrich-engine,0.3.0,0,0,https://github.com/clyote/clyote,"The Clyote Enrich enrichment contract: parses the Pipeline document's enrich stage and the taxonomy document, names the output columns, checks the declared table schemas and computes the digests. The…"
+2026-12-23T06:06:44.022802Z,nakara-authentication-macros,0.1.0,0,0,https://github.com/adityadarma/nakara,Derive macros for Nakara authentication.
+2026-12-23T06:06:44.347921Z,nakara-cli,0.1.6,0,0,https://github.com/adityadarma/nakara,"Project manager for Nakara applications: new, add, remove, package:add, and make:module."
+2026-12-23T06:06:44.655181Z,nakara-database-macros,0.1.0,0,0,https://github.com/adityadarma/nakara,Derive macros for Nakara database models.
+2026-12-23T06:06:44.815125Z,nakara-http-macros,0.1.0,0,0,https://github.com/adityadarma/nakara,Attribute macros for Nakara HTTP controllers.
+2026-12-23T06:06:44.988449Z,nakara-logging,0.1.0,0,0,https://github.com/adityadarma/nakara,Logging setup (tracing) for the Nakara framework.
+2026-12-23T06:07:33.958667Z,camera-manager,0.1.0,0,0,https://github.com/luffyzhao/camera-manager,"Cross-platform webcam management with an async Tokio API, Media Foundation, and V4L2"
+2026-12-23T06:08:37.375454Z,xxun-gridcraft-numfmt,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft number formats: Excel format codes, General display, TEXT() (xxun's build of `gridcraft-numfmt` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T06:09:34.75953Z,shellport,0.0.1,0,0,,"Report terminal activity, progress, and prompts to Shellport using OSC 7501"
+2026-12-23T06:11:58.210866Z,rattle-guard,0.2.0,0,0,https://github.com/Krshs90/rattle-guard,"Formal verification, specification loophole, and Trusted Computing Base (TCB) auditor for Anthropic's Rattle programming language"
+2026-12-23T06:12:02.350514Z,godray-replay,0.3.0,0,0,https://github.com/formetaohy/Godray,"Next-generation graphics debugger for Vulkan, Direct3D 12, Direct3D 11 and Metal"
+2026-12-23T06:13:07.128938Z,tinny-testing,0.0.0,0,0,https://github.com/the-goatfish/tinny-testing,"Tinny, published only to test its release process. Use the tinny crate instead."
+2026-12-23T06:14:01.050176Z,gtfszip,0.26.0,0,0,https://github.com/ttezer/gtfs-analyzer,"Dependency-free ZIP reader and DEFLATE decoder for GTFS feeds, used by GTFS Analyzer. Pre-1.0 API."
+2026-12-23T06:14:03.365085Z,clyote-enrich-cli,0.3.0,0,0,https://github.com/clyote/clyote,"The clyote-enrich binary: `clyote-enrich validate` checks a pipeline's enrich stage, its taxonomy and prompt files and its output table schemas offline."
+2026-12-23T06:14:15.19468Z,reforge-lintian-team-tests,0.1.0,0,0,,Preview Debian Lintian Testsuite hints for Perl and JavaScript team source packages from saved control fields.
+2026-12-23T06:18:17.347324Z,dredge-simd,0.9.0,0,0,https://github.com/NozdormuCDN/dredge,Runtime-dispatched multi-ISA SIMD byte accelerators and entropy kernels for dredge-ng
+2026-12-23T06:18:38.124924Z,dredge-syntax,0.9.0,0,0,https://github.com/NozdormuCDN/dredge,"Pure-Rust PCRE lexical normalizer, HIR lowering, and boolean logical expression parser for dredge-ng"
+2026-12-23T06:19:02.884538Z,xxun-gridcraft-calc,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft calculation engine: dependency graph, recalculation, evaluator, dynamic arrays (xxun's build of `gridcraft-calc` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T06:20:36.363146Z,backsplice,0.1.0,0,0,https://github.com/david-engelmann/backsplice,Stateless cross-runtime dynamic backward dataflow slicer and twin-trace divergence debugger
