@@ -1,0 +1,69 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T21:24:31.3872Z,rust-btlog-monitor,0.0.1,0,0,,Placeholder
+2026-12-23T21:25:59.831991Z,yp,1.0.0,0,0,https://github.com/Avaray/yp,"Retrieve your real public IPv4 or IPv6 address, confirmed by dozens of independent services"
+2026-12-23T21:26:18.212258Z,purrfec-caracal-sys,1.0.0,0,0,https://github.com/catid/caracal,"Low-level C99 FFI bindings for Caracal 3D fiducial marker detection (CARACAL_1.0), compiled from bundled C++20 sources without CMake"
+2026-12-23T21:26:30.637363Z,fz-hub-rust-sdk,1.0.0,0,0,https://github.com/Ferrazio/fz-hub-rust-sdk,SDK oficial da API Ferrazio para Rust
+2026-12-23T21:26:57.277196Z,ferabido-http,0.1.4,0,0,https://github.com/ferabido/ferabido,"Smart HTTP transport client (HTTP/1.1 and HTTP/2 over rustls) for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T21:27:16.650408Z,protoarc-codegen,0.5.1,0,0,https://github.com/quneiform/protoarc,"Descriptor-driven ProtoArc v0.5 compiler emitting specialized Flat, Persistent, and Committed Protobuf implementations over Buffa types"
+2026-12-23T21:28:20.810007Z,aide-doc,0.1.0,0,0,https://github.com/1zun4/aide-doc,Handler-derived OpenAPI 3.1 and checked Markdown documentation for Axum and aide.
+2026-12-23T21:33:48.633713Z,repo-brief,0.1.0,0,0,https://github.com/rodrigoAdones/repo-brief,"Scan a repository and write the AGENTS.md that coding agents need, offline and without AI"
+2026-12-23T21:35:14.171643Z,gh-pr-merge-hook,0.3.0,0,0,https://github.com/fideslayer/gh-pr-merge-hook,Call a Rust function when an AI coding agent is about to merge a GitHub pull request
+2026-12-23T21:35:51.554937Z,purrfec-caracal,1.0.0,0,0,https://github.com/catid/caracal,"Safe, zero-allocation soft-decision 3D fiducial marker detector and camera pose estimator (CARACAL_1.0)"
+2026-12-23T21:35:52.110893Z,wirespec-serde,0.26.0,0,0,https://github.com/flock-community/wirespec,"The shared types of Wirespec's generated Rust code, with JSON and content type based serialization on serde"
+2026-12-23T21:36:01.627316Z,manifold-blood,0.2.47,0,0,https://github.com/ShamanicArts/manifold,Pure-MIT opt-in adapter bridging Blood-compiled DSP packs (staticlib or cdylib) into Manifold CustomNode / manifold-node-v1.
+2026-12-23T21:36:20.168891Z,patchwork-mcp,0.1.1,0,0,https://gitlab.com/jarkkojs/patchwork-mcp,Browse and update Linux kernel patches on Patchwork
+2026-12-23T21:37:04.314294Z,ferabido-ingest,0.1.4,0,0,https://github.com/ferabido/ferabido,"Receiving a pack into a repository for ferabido: index-pack and unpack-objects as library calls, fsck and connectivity checks, quarantine directories (clean-room, not affiliated with the Git project)"
+2026-12-23T21:37:09.695382Z,fugue-lang-derive,0.1.0,0,0,https://github.com/cuestra/fugue,Derive macro for typed Rust/Fugue value conversions.
+2026-12-23T21:38:48.26448Z,tenferro-mpi,0.17.0,0,0,https://github.com/tensor4all/tenferro-rs,Blocking point-to-point MPI transport for tenferro host tensors.
+2026-12-23T21:38:55.214055Z,tenferro-hdf5,0.17.0,0,0,https://github.com/tensor4all/tenferro-rs,Thin HDF5 payload adapter for tenferro tensors.
+2026-12-23T21:40:48.134113Z,ctl-forge,0.9.0-rc.12,0,0,https://github.com/victor-software-house/ctl-core,"Generated forge API clients, credential resolution, and host allowlists for ctl CLIs"
+2026-12-23T21:41:00.129996Z,ctl-git,0.9.0-rc.12,0,0,https://github.com/victor-software-house/ctl-core,"Pure-Rust Git repository helpers, remote URL parsing, and Smart HTTP push for ctl CLIs"
+2026-12-23T21:41:20.195321Z,isis-report-core,2.1.0,0,0,https://github.com/thepaneb/rust-isis-report-lib,Shared value model and logging helpers for isis-report
+2026-12-23T21:41:43.405485Z,sqlite-rs-types,0.9.0,0,0,https://github.com/VesperAkshay/sqlite-rs,"SQLite Format 3 headers, B-tree/WITHOUT ROWID pages, ptrmap, records, varints, and collations"
+2026-12-23T21:41:52.138334Z,sqlite-rs-storage,0.9.0,0,0,https://github.com/VesperAkshay/sqlite-rs,"Random-access SQLite page stores, 5-state/sidecar OS locking, and durable file sync for sqlite-rs"
+2026-12-23T21:41:53.715811Z,atemlink-protocol,0.1.0,0,0,https://github.com/grmrgecko/atemlink,Codec for the network protocol of Blackmagic ATEM switchers. No I/O.
+2026-12-23T21:41:54.208402Z,atemlink-simulator,0.1.0,0,0,https://github.com/grmrgecko/atemlink,A virtual Blackmagic ATEM switcher for development and tests without hardware.
+2026-12-23T21:41:55.284963Z,atemlink,0.1.0,0,0,https://github.com/grmrgecko/atemlink,"Async client for Blackmagic ATEM switchers: state, events, control and media."
+2026-12-23T21:41:59.759118Z,sqlite-rs-journal,0.9.0,0,0,https://github.com/VesperAkshay/sqlite-rs,"SQLite Format 3 rollback journal, WAL (-wal), subjournal spill, and crash recovery for sqlite-rs"
+2026-12-23T21:42:08.035579Z,sqlite-rs-pager,0.9.0,0,0,https://github.com/VesperAkshay/sqlite-rs,"O(1) LRU page cache, WAL MVCC snapshots, dirty-page spill, and atomic B-tree mutations for sqlite-rs"
+2026-12-23T21:42:25.776259Z,sqlite-rs-core,0.9.0,0,0,https://github.com/VesperAkshay/sqlite-rs,"SQL parser, catalog, cost-based planner, streaming/spilling executor, and ACID transactions for sqlite-rs"
+2026-12-23T21:42:47.660108Z,faultline-proxy,0.4.0,0,0,https://github.com/DTA563/faultline,A deterministic fault-injection reverse proxy in Rust for testing API failures locally and in CI.
+2026-12-23T21:46:12.147777Z,otttter,0.1.3,0,0,https://github.com/iplustsolution/otttter-framework,"Installs otttter, the Rust web framework: `cargo install otttter`, then `otttter new my_app`."
+2026-12-23T21:46:42.182089Z,hannya,0.0.1,0,0,,"A Hannya mask for your terminal. She says things, angrily."
+2026-12-23T21:47:11.878715Z,ferabido-merge,0.1.4,0,0,https://github.com/ferabido/ferabido,"Three-way tree merge for ferabido, with the results of git's ort strategy"
+2026-12-23T21:50:49.372553Z,sqlite-rs-cli,0.9.0,0,0,https://github.com/VesperAkshay/sqlite-rs,Interactive SQLite Format 3 compatible command-line shell (sqlite-rs)
+2026-12-23T21:54:02.809668Z,isis-report-pdf,2.1.0,0,0,https://github.com/thepaneb/rust-isis-report-lib,"Chromium/CDP, fulgur and WeasyPrint PDF backends for isis-report-lib"
+2026-12-23T21:54:58.184054Z,eventferry,0.1.0,0,0,https://github.com/Eventferry/rustferry,"Transactional outbox for Postgres and Kafka, wire-compatible with the eventferry npm packages."
+2026-12-23T21:55:47.75092Z,sciers,0.1.0,0,0,https://github.com/partum55/sciers,"SciPy-style scientific computing in pure Rust, built on numers::Array"
+2026-12-23T21:56:03.820298Z,cvkg-blocks,0.4.8,0,0,https://github.com/sydonayrex/cvkg,Block graph primitives for CVKG
+2026-12-23T21:56:05.991076Z,cvkg-charts,0.4.8,0,0,https://github.com/sydonayrex/cvkg,Chart data primitives for CVKG
+2026-12-23T21:56:09.380761Z,cvkg-hooks,0.4.8,0,0,https://github.com/sydonayrex/cvkg,Lifecycle hooks for CVKG components
+2026-12-23T21:56:15.866409Z,plekton-kernels,0.2.0,0,0,https://github.com/ilias-laoukili/plekton,"Formally verified (Verus / Z3, ∀ N) zero-dependency discrete graph kernels: upper-triangle bijection, Erdős–Gallai graphicability, union-find disjoint sets, CSR offsets, edge canonicalisation, and ov…"
+2026-12-23T21:57:20.353096Z,ferabido-notes,0.1.4,0,0,https://github.com/ferabido/ferabido,"Notes for ferabido: notes trees with fan-out, combining notes, notes refs and their display"
+2026-12-23T21:59:01.819471Z,cvkg-platform-core,0.4.8,0,0,https://github.com/sydonayrex/cvkg,Shared platform contracts for CVKG render targets
+2026-12-23T21:59:03.813502Z,cvkg-platform-native,0.4.8,0,0,https://github.com/sydonayrex/cvkg,Native desktop platform implementation for CVKG
+2026-12-23T21:59:05.839761Z,cvkg-platform-web,0.4.8,0,0,https://github.com/sydonayrex/cvkg,Browser platform implementation for CVKG
+2026-12-23T22:01:01.616466Z,iplore,0.1.0,0,0,https://github.com/tn3w/iplore,"IP lookup offline from one file or online by API: geolocation, ASN, VPN, proxy, Tor"
+2026-12-23T22:01:17.260501Z,stablecoin-hot-submit,0.1.0,0,0,https://github.com/payzum-hq/stablecoin-hot-sdks,Submit stablecoin businesses and products to the stablecoin.hot directory using an API token.
+2026-12-23T22:07:01.765878Z,fuhenfatal-core,0.1.1,0,0,https://github.com/fuhenlabs/fuhenfatal,"The allocation-free contract every abort backend implements: the abort-code map plus the trait a platform fills in. `no_std`, no allocator, no OS and no `unsafe` — the same code compiles for a hosted…"
+2026-12-23T22:07:11.669762Z,fuhenfatal-std,0.1.1,0,0,https://github.com/fuhenlabs/fuhenfatal,"The hosted backend of the abort contract: stops the process with `std::process::abort()`. It implements the same `Abort` trait as the trap backend, so generic code over the contract switches backends…"
+2026-12-23T22:07:15.400695Z,fuhenfatal-abort,0.1.1,0,0,https://github.com/fuhenlabs/fuhenfatal,"The trap backend of the abort contract: stops a target with the instruction its architecture provides, selected by `cfg`, with no OS, no allocator and no fallible call. One implementation of the trai…"
+2026-12-23T22:07:21.925097Z,fuhenfatal,0.1.1,0,0,https://github.com/fuhenlabs/fuhenfatal,"The shared abort API with explicitly selected backends: a hosted process stop or a per-architecture trap, never a fallback chain. Both backends implement the same allocation-free contract, so the cho…"
+2026-12-23T22:07:30.356418Z,ferabido-unpack,0.1.4,0,0,https://github.com/ferabido/ferabido,Tree unpacking for ferabido: one- and two-way read-tree merges and work tree checkout
+2026-12-23T22:07:47.566588Z,cvkg-genui,0.4.8,0,0,https://github.com/sydonayrex/cvkg,"Dependency-light generative-UI program layer for CVKG: parser, evaluator, runtime, merge/serialization, envelope codec and A2UI v1.0 projection"
+2026-12-23T22:08:56.495267Z,bald-eh-frame-runs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T22:09:04.820464Z,bald-elf-replace-pointers,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T22:09:04.957778Z,bald-library-script,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T22:09:07.969822Z,bald-elf-replace-records,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T22:09:09.77845Z,bald-layout-bin-merge-equal,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T22:09:58.121961Z,bald-macho-reloc-field,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T22:12:38.26043Z,korsai,0.18.1,0,0,https://github.com/PfauLabs/korsai,Deterministic Rust linter against AI slop — whole-workspace semantic analysis via rustc_driver
+2026-12-23T22:14:23.997044Z,ironforge-bnet,0.3.1,0,0,https://github.com/Nullpoint-Inc/ironforge,"Async Rust client for Blizzard’s Battle.net APIs, including World of Warcraft game data and profiles"
+2026-12-23T22:14:47.56981Z,cu-mid360,1.0.0,0,0,https://github.com/karmicthreat/cu_mid360,"Driver for the Livox Mid-360, Mid-360S and Mid-360L lidars (point cloud, IMU, health), for Copper (cu29) or on its own."
+2026-12-23T22:15:45.529586Z,citeprocx,0.1.0,0,0,https://github.com/eseifert/citeprocx,Processor for the Citation Style Language (CSL)
+2026-12-23T22:16:43.09063Z,ldlt-rng,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,Deterministic no_std SplitMix64 generator with unbiased bounded sampling
+2026-12-23T22:16:47.972064Z,ldlt-cards,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,"Deterministic no_std playing-card primitives, 52-bit sets, and decks with seeded shuffling"
+2026-12-23T22:16:50.303075Z,ldlt-dice,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,"Deterministic no_std dice pools, fixed-capacity roll results, and scripted replay"
+2026-12-23T22:16:55.865063Z,ldlt-solitaire,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,Deterministic no_std Klondike solitaire state machine
+2026-12-23T22:16:58.544539Z,ldlt-blackjack,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,Deterministic no_std single-player Blackjack rules engine with seeded multi-deck shoes
+2026-12-23T22:17:38.660602Z,ferabido-archive,0.1.4,0,0,https://github.com/ferabido/ferabido,"Archives for ferabido: tar and zip writers, gzip, the upload-archive protocol and get-tar-commit-id"
