@@ -1,0 +1,60 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T11:21:00.097448Z,bald-layout-section-overlap,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T11:21:20.280285Z,monthly-close-control-plane,1.9.0,0,0,https://github.com/ryanduguid/accounting-review-pipeline,Offline monthly close controls and verified review evidence
+2026-12-23T11:22:30.210718Z,xxun-craft-opc-b436ae9,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Open Packaging Conventions (ECMA-376 Part 2): the ZIP container of DOCX, XLSX and PPTX files, with bounded reads, part names, relationships and content types, and a package writer. (xxun's build of `…"
+2026-12-23T11:24:08.74817Z,libjs-sys-libgc,0.0.0,0,0,https://github.com/tukijs/libjs-sys,Ladybird LibGC Rust crate vendored for libjs-sys
+2026-12-23T11:26:30.097199Z,reforge-dh-cross-tools,0.1.0,0,0,,"Predict Debian debhelper binary architecture and tool prefixes for native, host and target package builds."
+2026-12-23T11:28:26.914019Z,lns-fleet-credentials-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"What a fleet and its credentials agree on: the clock of the renewals, the random source of a seal, the addresses a token endpoint is pinned to, and the states of a set it holds no value for, and the…"
+2026-12-23T11:30:48.060034Z,gau-client,0.1.0,0,0,https://github.com/Rettend/gau,Native Rust client for Gau authentication servers
+2026-12-23T11:31:31.119886Z,tauri-plugin-gau-chatgpt,0.1.0,0,0,https://github.com/Rettend/gau,Native ChatGPT account connections for Gau and Tauri
+2026-12-23T11:32:07.64637Z,format198x-jupiter-ace-tap,0.1.0,0,0,https://github.com/format198x/format198x,"Jupiter Ace TAP tape images — dependency-free decoding and encoding of blocks, headers and parity."
+2026-12-23T11:32:40.005775Z,cargo-wtcache,0.1.1,0,0,https://github.com/nazar-gavrylyk/cargo-wtcache,Share one Cargo build cache safely across all git worktrees of a repo
+2026-12-23T11:32:56.026918Z,xxun-craft-docx,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"DOCX (OOXML WordprocessingML) reader and writer on the craft-wordmodel document model, with Word XML (Flat OPC) and Word 2003 XML, password-protected packages and Restrict Editing hashes. (xxun's bui…"
+2026-12-23T11:34:04.329537Z,rhizome-tui,0.4.1,0,0,https://github.com/Parrott-Labs/Rhizome,A local-first CRM that lives in your terminal
+2026-12-23T11:34:55.870703Z,langrify-rattle-tools,0.1.0,0,0,,Explore Rattle-style postconditions with exhaustive byte checks and minimal counterexamples
+2026-12-23T11:36:43.144386Z,mxr-transport,0.6.366,0,0,https://github.com/planetaryescape/mxr,Byte-stream transports for the mxr daemon and mxr-client. No stable API: depend on mxr-client instead.
+2026-12-23T11:36:45.783457Z,mxr-client,0.6.366,0,0,https://github.com/planetaryescape/mxr,"Rust SDK for the mxr mail daemon: read, search, send and organise mail from your own app"
+2026-12-23T11:37:25.165046Z,reforge-dh-ninja,0.1.0,0,0,,"Preview Debian debhelper Ninja backend detection, command arguments, environment and clean or install follow-up actions."
+2026-12-23T11:38:17.077137Z,lns-connections-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the connection store: a connection as it is kept and shown, the ports its owner persists and renews through, and the boundary's port that asks for a connection's value for a sandbox.…"
+2026-12-23T11:39:44.657248Z,ohos-preferences-sys,0.1.0,0,0,,OpenHarmony's preferences sys binding for rust
+2026-12-23T11:39:48.847429Z,ohos-preferences-binding,0.1.0,0,0,,Safe Rust bindings for OpenHarmony Preferences
+2026-12-23T11:42:35.72857Z,robusta-commonmark-java,0.22.0,0,0,https://github.com/robusta-rs/robusta-commonmark-java,A Rust port of the commonmark-java Markdown parser
+2026-12-23T11:43:22.301458Z,xxun-wordcraft-docx,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft DOCX (OOXML WordprocessingML) reader and writer (xxun's build of `wordcraft-docx` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)"
+2026-12-23T11:44:59.319017Z,picker-window,0.1.0,0,0,https://github.com,"Cross-platform window picker and frame capture library (native ScreenCaptureKit on macOS, xcap fallback on Windows)"
+2026-12-23T11:45:48.587083Z,panchang,5.6.0,0,0,https://github.com/ishankgupta95/panchang,Hindu calendar (panchang) and Jyotish engine with its own ephemeris. No runtime dependencies.
+2026-12-23T11:47:27.791688Z,community-databricks-sdk-workspacefilesv2,0.1.0,0,0,https://github.com/OffeneDatenmodellierung/databricks-rs,"Databricks `workspacefilesv2` API models and services (community-maintained, generated; use via community-databricks-sdk)"
+2026-12-23T11:47:32.447124Z,community-databricks-sdk-zeroops,0.1.0,0,0,https://github.com/OffeneDatenmodellierung/databricks-rs,"Databricks `zeroops` API models and services (community-maintained, generated; use via community-databricks-sdk)"
+2026-12-23T11:47:47.8376Z,reforge-dh-parallel,0.1.0,0,0,,"Resolve Debian debhelper parallel job settings from DEB_BUILD_OPTIONS, compatibility level and dh_auto overrides."
+2026-12-23T11:48:02.321861Z,lns-fleet-grants-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The access grant types of the LNS Fleet API: what a caller may do on a fleet or a sandbox, the grants it gives and revokes, and who holds them"
+2026-12-23T11:48:49.955254Z,poopgen,0.0.1,0,0,https://github.com/gringioca/poop-rest,Deterministic procedural poop emoji SVGs
+2026-12-23T11:53:35.319166Z,cime-rs,0.1.1,0,0,https://github.com/mrjimin/streaming-rs,"Unofficial CIME chat, donation and subscription client"
+2026-12-23T11:53:47.844218Z,xxun-wordcraft-fonts,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft fonts: font database (bundled OFL + system), metrics, glyph outlines, shaping (xxun's build of `wordcraft-fonts` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)"
+2026-12-23T11:54:33.484599Z,gpui-markdown-core,0.1.2,0,0,https://github.com/cjahv/gpui-markdown-editor,"Pure-Rust Live Preview Markdown document engine, rope buffer, and source-to-visual projection for GPUI"
+2026-12-23T11:54:50.844673Z,gpui-markdown-editor,0.1.2,0,0,https://github.com/cjahv/gpui-markdown-editor,Inline WYSIWYG (Typora / Obsidian Live Preview style) Markdown editor component for GPUI
+2026-12-23T11:54:55.968418Z,termdino,0.1.0,0,0,,"Chrome's offline dinosaur game, faithfully ported to the terminal"
+2026-12-23T11:58:08.745322Z,lns-area-fleet-api-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The types of an operation of the LNS Fleet API: its operation id, its route with the method, path and guard, the largest request body a fleet reads for it, and the verb that serves it with the parts…"
+2026-12-23T11:58:28.425285Z,auth-auy,0.1.0,0,0,https://github.com/auy-project/auth-auy,"Contrato puro de autenticação, identidade verificada, autorização e recibos de ação."
+2026-12-23T11:58:48.165312Z,auth-auy-receipts,0.1.0,0,0,https://github.com/auy-project/auth-auy,"Adaptador opcional de recibos de ação: CBOR determinístico, SHA-256, BLAKE3 e Ed25519."
+2026-12-23T11:58:48.853951Z,reforge-dh-addons,0.1.0,0,0,,"Predict Debian dh add-on order, conditional scopes and single-binary fallback across debhelper compatibility levels."
+2026-12-23T11:59:00.089963Z,auth-auy-totp,0.1.0,0,0,https://github.com/auy-project/auth-auy,"Adaptador TOTP (RFC 6238) para o contrato auth-auy, com replay e hardening."
+2026-12-23T11:59:29.274675Z,auth-auy-webauthn,0.1.0,0,0,https://github.com/auy-project/auth-auy,"Adaptador WebAuthn/passkey para o contrato auth-auy, com RP/origem fixados no servidor."
+2026-12-23T11:59:34.684365Z,auth-auy-recovery,0.1.0,0,0,https://github.com/auy-project/auth-auy,Adaptador de códigos de recuperação de uso único com Argon2id e entropia de 256 bits.
+2026-12-23T12:02:55.058682Z,beepy,0.1.0,0,0,https://github.com/beepyio/beepy-rust,Get a ping on your phone when your Rust service needs you: the Beepy SDK for Rust.
+2026-12-23T12:02:55.381562Z,sekirei-stats,0.5.7,0,0,https://github.com/kent-tokyo/sekirei,"Strength statistics (Elo, paired SPRT) for Sekirei shogi engine matches"
+2026-12-23T12:03:01.497403Z,sekirei-data,0.5.7,0,0,https://github.com/kent-tokyo/sekirei,Position record schema for Sekirei shogi training data
+2026-12-23T12:03:03.856672Z,sekirei-book,0.5.7,0,0,https://github.com/kent-tokyo/sekirei,Statistical opening book for the Sekirei shogi engine
+2026-12-23T12:04:12.06343Z,xxun-craft-proof,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Proofing per language for the Craft Apps: spelling, suggestions, grammar checks and hyphenation, a Hunspell .aff/.dic reader, and user and ignored words. Language data is embedded from craft-i18n at…"
+2026-12-23T12:04:25.878208Z,auth-auy-password,0.1.0,0,0,https://github.com/auy-project/auth-auy,"Adaptador de senha local com Argon2id, rehash explícito e tokens de reset de uso único."
+2026-12-23T12:06:48.995939Z,webtransport-transport,0.0.1,0,0,,A multiplexed WebTransport transport
+2026-12-23T12:06:53.694243Z,communiktor,1.0.0,0,0,https://github.com/Communiktor/communiktor-rust,"Send and receive WhatsApp messages, verification codes and payment links with the Communiktor API."
+2026-12-23T12:08:04.732696Z,lns-area-fleet-api-contract-testing,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The fake of lns-area-fleet-api-contract, for tests: an area of the LNS Fleet API that serves verbs in memory, and the conformance suite that every area passes. Unstable: the API can change in each re…"
+2026-12-23T12:09:14.929949Z,reforge-dh-unpack,0.1.0,0,0,,Expand nested Debian dh sequences into ordered explicit rules calls and helper commands with split target completion.
+2026-12-23T12:13:57.728488Z,auth-auy-rbac,0.1.0,0,0,https://github.com/auy-project/auth-auy,"RBAC explícito para auth-auy: permissões validadas, papéis, grants por escopo e política fechada."
+2026-12-23T12:14:39.36855Z,xxun-wordcraft-layout,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"WordCraft layout: shaping, line breaking, tabs, lists, tables, pagination, headers/footers, hit testing (xxun's build of `wordcraft-layout` 0.18.1, storytold/wordcraft at bf2be3c, source unchanged)"
+2026-12-23T12:14:53.994753Z,oads-core,0.1.0,0,0,https://github.com/HeliosDatabase/open-agent-data-standards,"Zero-storage vendor-neutral core traits, parsers, canonical codecs, and error SQLSTATEs for Open Agent-Data Standards (OADS-001..020)."
+2026-12-23T12:15:02.457529Z,oads-tck,0.1.0,0,0,https://github.com/HeliosDatabase/open-agent-data-standards,Black-box conformance test runner (TCK) for Open Agent-Data Standards (OADS-001..020).
+2026-12-23T12:16:03.010776Z,bald-wasm-reloc-field,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T12:18:02.933235Z,lns-automations-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The automation types of the LNS Fleet API: automations, their keys, trusts and sign-ins, and their refusals"
+2026-12-23T12:20:44.294138Z,sortline,0.0.0,0,0,,A new Rust crate.
+2026-12-23T12:21:31.16121Z,hl7-core,0.1.0,0,0,https://github.com/hl7-rust/hl7-rust,"The logic behind the `hl7` crate: HL7® v2 (releases 2.1-2.9) parsing, navigation, validation, modification, and rendering, and an HL7 v3 foundation. Most users want `hl7` instead. HL7®, and FHIR® are…"
+2026-12-23T12:21:36.815728Z,hl7-fake,0.1.0,0,0,https://github.com/hl7-rust/hl7-rust,"HL7® v2 random messages: synthetic, seeded, deterministic Health Level Seven (HL7) version 2 test messages — ADT, ORM, and ORU — marked as test traffic, with made-up names and identifiers, for testin…"
