@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T22:19:58.132905Z,bald-resolve-assign,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T22:23:23.76976Z,fugue-lang-core,0.1.1,0,0,https://github.com/cuestra/fugue,"Fugue language IR, pure evaluator, compiler, runtime, distribution, I/O, media and bundle engine."
+2026-12-23T22:23:26.013544Z,fugue-lang-library,0.1.1,0,0,https://github.com/cuestra/fugue,Bundled Fugue source packages and domain libraries.
+2026-12-23T22:23:27.872965Z,ldlt-euchre,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,"Deterministic no_std Euchre rules, seeded dealing, masked views, and state hashing"
+2026-12-23T22:23:27.894877Z,fugue-lang-viz,0.1.1,0,0,https://github.com/cuestra/fugue,Read-only scene snapshots and a lightweight Fugue viewport.
+2026-12-23T22:23:30.305937Z,fugue-lang,0.1.1,0,0,https://github.com/cuestra/fugue,"Command-line frontend, reusable host and built-in libraries for the Fugue language."
+2026-12-23T22:25:49.920916Z,pilgrim-pulse-core,0.1.0,0,0,https://github.com/walktalkmeditate/pulse,"The I/O-free core of pulse: Polar H10 decoding, the session format, the sit engine, the analysis and the seal."
+2026-12-23T22:25:58.495952Z,aurcache-common,0.7.0,0,0,https://github.com/Lukas-Heiligenbrunner/AURCache,"Types shared by AURCache's own crates (server, workers, CLI, web UI); internal, not a stable public API"
+2026-12-23T22:26:00.514486Z,aurcache-client,0.7.0,0,0,https://github.com/Lukas-Heiligenbrunner/AURCache,Typed async client for the AURCache HTTP API
+2026-12-23T22:26:02.391001Z,aurcache-cli,0.7.0,0,0,https://github.com/Lukas-Heiligenbrunner/AURCache,"aurcli: command-line client for AURCache, the Arch Linux AUR build server and package repository"
+2026-12-23T22:26:12.272441Z,pilgrim-pulse,0.1.0,0,0,https://github.com/walktalkmeditate/pulse,A meditation recorder for the Polar H10: each sit leaves a seal drawn from your heart and breath.
+2026-12-23T22:27:48.106162Z,ferabido-convert,0.1.4,0,0,https://github.com/ferabido/ferabido,"Content conversion for ferabido: line endings (text, eol, core.autocrlf), ident, working-tree-encoding and filter drivers"
+2026-12-23T22:27:53.559028Z,ferabido-fetch,0.1.4,0,0,https://github.com/ferabido/ferabido,Fetching objects and refs from another repository (git fetch) for ferabido
+2026-12-23T22:28:04.778422Z,iets-sys,0.4.1,0,0,https://github.com/numtide/iets,"What differs between operating systems, for iets"
+2026-12-23T22:28:06.386201Z,iets-store,0.4.1,0,0,https://github.com/numtide/iets,"Hashes, NARs, store paths and derivations of iets"
+2026-12-23T22:28:07.156814Z,iets-syntax,0.4.1,0,0,https://github.com/numtide/iets,"Lexer, parser and lint registry of iets"
+2026-12-23T22:28:10.316809Z,iets-core,0.4.1,0,0,https://github.com/numtide/iets,"The evaluator, fetchers and build front end of iets"
+2026-12-23T22:33:09.796466Z,worldweft,0.1.0,0,0,https://github.com/Julex2706/worldweft,A lightweight entity-component system for building interactive worlds in Rust.
+2026-12-23T22:33:27.324802Z,ldlt-poker,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,Deterministic no_std heads-up fixed-limit Texas Hold'em engine with a 7-card hand evaluator
+2026-12-23T22:38:02.655212Z,ferabido-server,0.1.4,0,0,https://github.com/ferabido/ferabido,"Server side of the git transfer protocols (receive-pack, upload-pack, http-backend, daemon rules) for ferabido (clean-room, not affiliated with the Git project)"
+2026-12-23T22:39:56.956838Z,fault-derive,0.1.0,0,0,https://tangled.org/celestial.moe/fault,Derive macros for the fault crate
+2026-12-23T22:39:57.763999Z,fault,0.1.0,0,0,https://tangled.org/celestial.moe/fault,"Error handling library, split off from Xuehua's xh-reports"
+2026-12-23T22:43:13.826575Z,ldlt-hearts,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,"Deterministic no_std four-player Hearts rules, seeded dealing, masked views, and state hashing"
+2026-12-23T22:43:22.689187Z,terraphim_librarian,3.1.2,0,0,https://git.terraphim.cloud/terraphim/terraphim-core,"The librarian core: layer revisions, proposals, gate and decisions"
+2026-12-23T22:45:20.598858Z,doc-restoration,0.1.0,0,0,https://github.com/armaniacs/doc-restoration-rs,Pure-Rust text-first 1x/2x document restoration and super-resolution library
+2026-12-23T22:47:11.365Z,lumina-macos-shell,0.1.0,0,0,https://github.com/lumina-rs/lumina,Safe macOS AppKit/QuartzCore window hooks for Lumina (CAMetalLayer transactional presentation and live-resize detection)
+2026-12-23T22:48:28.75763Z,ferabido-porcelain,0.1.4,0,0,https://github.com/ferabido/ferabido,"The git operations of ferabido as a library (repository handle first; ADR 0005, tier between the plumbing crates and the facade `ferabido-lib`)"
+2026-12-23T22:49:27.750465Z,obs-lite,1.1.0,0,0,https://github.com/25Dark25/ObsLite,"Lightweight screen recorder for Windows and Linux, with experimental macOS support"
+2026-12-23T22:51:51.060491Z,codegraphen,0.1.1,0,0,https://github.com/CAPHTECH/codegraphen,"Incremental multi-language code graph indexer, CLI, and MCP server built on HigherGraphen."
+2026-12-23T22:51:51.127304Z,blockchain_address_auth,0.11.0,0,0,https://github.com/richdrich/blockchain_ops_rust,"Check that a signature was made for an Algorand address by a key the address authorises, with any supported signature scheme: its own key, its rekeyed signer, a multisig member, or an application's r…"
+2026-12-23T22:53:23.364946Z,ldlt-spades,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,"Deterministic no_std four-player partnership Spades rules, seeded dealing, masked views, and state hashing"
+2026-12-23T22:55:17.414929Z,merge-hook,0.4.0,0,0,https://github.com/fideslayer/merge-hook,Local FidesLayer merge check: blocks an AI agent's pull request merge until FidesLayer approves the commit
+2026-12-23T22:56:12.327304Z,x0x-api,0.67.1,0,0,https://github.com/saorsa-labs/x0x,"Shared REST API registry, constants, and pure validators for x0x"
+2026-12-23T22:56:16.535866Z,x0x-gui,0.67.1,0,0,https://github.com/saorsa-labs/x0x,Embedded web GUI asset and API coverage checker for x0x
+2026-12-23T22:57:18.546846Z,spectre-macros,0.0.1-alpha.2,0,0,https://github.com/GhostAILabs/spectre,Procedural macros for Spectre state machines.
+2026-12-23T22:57:22.010006Z,spectre-fsm,0.0.1-alpha.2,0,0,https://github.com/GhostAILabs/spectre,State machine library with formal verification guarantees.
+2026-12-23T22:57:52.524328Z,s3db-crypto,0.7.0,0,0,https://github.com/yerasuu/s3db,"Pure AEAD encryption primitive (XChaCha20Poly1305 + Argon2id + optional zstd) behind s3db's encryption-at-rest, usable standalone"
+2026-12-23T22:57:53.068693Z,s3db-macros,0.7.0,0,0,https://github.com/yerasuu/s3db,Derive macro for s3db: annotate a struct with #[entity(...)] to generate its Collection/SecondaryIndex boilerplate
+2026-12-23T22:57:54.174045Z,s3db,0.7.0,0,0,https://github.com/yerasuu/s3db,"Typed, encrypted, CAS-consistent database over S3-compatible object storage"
+2026-12-23T22:58:02.546743Z,x0x-identity,0.67.1,0,0,https://github.com/saorsa-labs/x0x,"Cryptographic identity, key storage, rider delegation signing, and MLS member preparation for x0x"
+2026-12-23T22:58:39.467289Z,ferabido-lib,0.1.4,0,0,https://github.com/ferabido/ferabido,"ferabido as a library: a small, documented API over the ferabido crates (open, status, log, rev-parse; see docs/adr/0005-library-api.md)"
+2026-12-23T22:58:42.400624Z,x0x-client,0.67.1,0,0,https://github.com/saorsa-labs/x0x,"HTTP, SSE, and rider client library for the x0xd daemon"
+2026-12-23T22:59:02.127547Z,x0x-release,0.67.1,0,0,https://github.com/saorsa-labs/x0x,"Release manifests, ML-DSA-65 release signature verification and the GitHub release check for x0x"
+2026-12-23T23:02:57.403091Z,enojs-runtime,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher that fetches a pinned Eno.js binary on first use for Linux and macOS
+2026-12-23T23:03:21.077109Z,ldlt-cribbage,0.1.0,0,0,https://github.com/jpeckenpaugh/ldlt-games,"Deterministic no_std two-player cribbage rules, scoring, masked views, and state hashing"
+2026-12-23T23:03:49.900886Z,zvado_stack_scanner,0.1.0,0,0,https://github.com/viktor111/zvado_stack_scanner,"zss: scan a website and report the technology stack it appears to run on, with a confidence score for each finding"
+2026-12-23T23:04:24.729475Z,kanichan,0.0.1,0,0,https://github.com/azam/chanboard,Library to fetch data and persist to SQLite for 5ch variant boards
+2026-12-23T23:08:50.274333Z,ferabido,0.1.4,0,0,https://github.com/ferabido/ferabido,"Ferabido: a Git-compatible version control system written in Rust (clean-room, not affiliated with the Git project)"
+2026-12-23T23:10:19.305031Z,rustgeek-error,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Unified error type and HTTP error mapping for the RustGeek framework
+2026-12-23T23:10:26.478075Z,rustgeek-macros,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Procedural macros for the RustGeek framework
+2026-12-23T23:10:34.80819Z,rustgeek-config,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Layered configuration management for the RustGeek framework
+2026-12-23T23:10:42.118486Z,rustgeek-core,1.0.0,0,0,https://github.com/brothergiez/rustgeek,"Core primitives of the RustGeek framework: bodies, responses, state, services and lifecycle"
+2026-12-23T23:10:50.710192Z,rustgeek-database,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Driver-agnostic SQL database layer for the RustGeek framework
+2026-12-23T23:12:47.458435Z,agentplan,0.1.0,0,0,https://github.com/bgokden/agentplan,"A persistent, visual planning workspace for any AI agent"
+2026-12-23T23:15:46.401534Z,bald-input-cache-lookup,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-23T23:15:52.728366Z,ksim,0.1.0,0,0,https://github.com/SuperInstance/ksim,"1D Kuramoto-Sivashinsky spectral simulator with dealiased ETDRK4, quench protocol, and branch-restore snapshotting. Production port of the relam research simulator."
+2026-12-23T23:16:31.264655Z,ba-capacity,0.1.0,0,0,https://github.com/SuperInstance/ba-capacity,"Blahut-Arimoto capacity estimation for state-conditioned discrete channels, with honest-disclosure diagnostics: support accounting, smoothing-prior fraction, state-permutation nulls, and seed-reprodu…"
