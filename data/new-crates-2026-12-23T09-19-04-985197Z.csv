@@ -1,0 +1,83 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-23T08:18:55.873417Z,reforge-lintian-archive-sections,0.1.0,0,0,,Find unstripped members and unnecessary sections in Debian static library inventories using Lintian rules.
+2026-12-23T08:19:45.966574Z,aspire-service-defaults,0.1.0,0,0,https://github.com/Rheopyrin/aspire-service-defaults,"Unofficial Rust analogue of the .NET Aspire ServiceDefaults project: OpenTelemetry, service discovery, health endpoints and a resilient HTTP client"
+2026-12-23T08:21:36.528177Z,tpt-window-sys-cocoa,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"macOS (AppKit) backend for tpt-window: windows, input, cursor, theme and CPU frames"
+2026-12-23T08:24:00.470656Z,xxun-craft-stream-codecs,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Byte-stream and bi-level image codecs that PDF, PostScript and TIFF share: LZW, ASCII85, ASCIIHex, RunLength, TIFF and PNG predictors, CCITT Group 3 and 4 decoding and Group 4 encoding, JBIG2 decodin…"
+2026-12-23T08:24:05.341592Z,mcptun-protocol,0.1.0,0,0,https://github.com/gate-guardian/mcptun,"Wire protocol types, capabilities, and frame encoding for the mcptun MCP gateway"
+2026-12-23T08:24:21.267484Z,mcptun-runtime,0.1.0,0,0,https://github.com/gate-guardian/mcptun,"Job admission, quotas, cancellation, and bounded output for the mcptun MCP gateway"
+2026-12-23T08:27:04.70606Z,nakara-storage,0.1.0,0,0,https://github.com/adityadarma/nakara,Named local and S3-compatible storage disks for Nakara.
+2026-12-23T08:29:15.752952Z,reforge-lintian-image-filenames,0.1.0,0,0,,Check Debian package image filenames against saved file descriptions and return Lintian conflict or unexpected-name diagnostics.
+2026-12-23T08:31:36.247214Z,tpt-window-sys-x11,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"X11 (Xlib) backend for tpt-window, loaded at run time: windows, key repeat, window state"
+2026-12-23T08:32:43.133849Z,rusty-modbus-registers,0.3.0,0,0,https://github.com/jscott3201/rusty-modbus,"Typed values from Modbus registers and bits, and back (no_std)"
+2026-12-23T08:33:15.332049Z,rusty-modbus-core,0.3.0,0,0,https://github.com/jscott3201/rusty-modbus,"Modbus framing, RTU timing, client and server cores without I/O (no_std)"
+2026-12-23T08:35:01.183656Z,mcptun-sandbox,0.1.0,0,0,https://github.com/gate-guardian/mcptun,"Bubblewrap isolation, HOME bindings, and registry proxy enforcement for the mcptun MCP gateway"
+2026-12-23T08:35:13.104648Z,mcptun-workspace,0.1.0,0,0,https://github.com/gate-guardian/mcptun,"Project discovery, path policy, reads, and transactional edits for the mcptun MCP gateway"
+2026-12-23T08:35:29.395587Z,mcptun-engine,0.1.0,0,0,https://github.com/gate-guardian/mcptun,"Mount authorization, resource leases, and tool dispatch for the mcptun MCP gateway"
+2026-12-23T08:35:40.835268Z,mcptun-mcp,0.1.0,0,0,https://github.com/gate-guardian/mcptun,MCP version negotiation and JSON-RPC surface for the mcptun MCP gateway
+2026-12-23T08:35:51.401326Z,xxun-krilla-svg,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Converting SVG files to PDF. (xxun's build of `krilla-svg` 0.8.1, crates.io, source unchanged)"
+2026-12-23T08:37:04.16103Z,lns-brand,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"What LNS and its Hub are called: their full and short names, the command, and the address people download LNS from. One concern, so the crate stays small."
+2026-12-23T08:37:04.352169Z,nakara-validation,0.1.0,0,0,https://github.com/adityadarma/nakara,Request validation (validator) for the Nakara framework.
+2026-12-23T08:37:05.661449Z,lns-fleet-room-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"How much room a fleet has for sandboxes, as the LNS Fleet API answers it: its places, their growth, its quota, its volumes and its sizes. Types only."
+2026-12-23T08:37:07.040188Z,lns-http-server-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The contract of the HTTP server, types and traits only: a request and its answer in our own types, a reply, a WebSocket or a tunnel, the handler that answers each request, and the server that serves…"
+2026-12-23T08:37:08.129147Z,lns-sandboxes-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The sandbox types of the LNS Fleet API that other owners name: a reference to a sandbox, its state, why it stopped, the signals, fields and events of a sandbox, and its move resources"
+2026-12-23T08:37:08.364431Z,lns-service-connector-contract,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,The contract of the connectors of lns-service that other crates agree on: who answered a connector question. Types only.
+2026-12-23T08:39:28.661018Z,mcptun-agent,0.1.0,0,0,https://github.com/gate-guardian/mcptun,Outbound WSS agent and local profiles for the mcptun MCP gateway
+2026-12-23T08:39:40.209419Z,reforge-lintian-info-manuals,0.1.0,0,0,,Check Info manual names and compression metadata in Debian packages with four Lintian inventory diagnostics.
+2026-12-23T08:41:43.63483Z,tpt-window-sys-wayland,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Wayland backend for tpt-window, built on smithay-client-toolkit: xdg toplevels, input, key repeat"
+2026-12-23T08:42:21.169462Z,isotrip-core,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-core trusted publishing
+2026-12-23T08:42:24.579598Z,isotrip-gpd,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-gpd trusted publishing
+2026-12-23T08:42:27.605509Z,isotrip-model,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-model trusted publishing
+2026-12-23T08:42:30.977667Z,isotrip-profile,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-profile trusted publishing
+2026-12-23T08:42:34.253887Z,isotrip-columnar,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-columnar trusted publishing
+2026-12-23T08:46:13.773186Z,agentshield-defense,0.2.2,0,0,https://github.com/RitualDev-Lab/AgentShield,"Secret Redaction, Surrogate Token Rehydration & Shell Command Sandbox Client for AI Agents in Rust"
+2026-12-23T08:46:17.242957Z,xxun-craft-pdf-ff142b3,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Shared PDF reading, rendering and optional writing for Craft apps (xxun's build of `craft-pdf` 0.1.0, storytold/craft-libs at ff142b3, source unchanged)"
+2026-12-23T08:46:22.992733Z,dbshield-core,0.2.1,0,0,https://github.com/RitualDev-Lab/DBShield,"High-performance zero-GC wire protocol proxy engine, connection pooling, and virtual shadow database for DBShield."
+2026-12-23T08:47:03.559966Z,nakara-database,0.1.0,0,0,https://github.com/adityadarma/nakara,"SQLx and SeaQuery database configuration, query building, and migrations for the Nakara framework."
+2026-12-23T08:47:15.565436Z,ctxguard-core,0.1.7,0,0,https://github.com/RitualDev-Lab/ctxguard,"High-performance Rust context optimization engine for AI coding agents: multi-language Tree-sitter skeletons, log deduplication, JSON folding, tiktoken budgeting, and SHA-256 session diff caching."
+2026-12-23T08:47:15.929304Z,isotrip-rdf,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-rdf trusted publishing
+2026-12-23T08:48:49.276573Z,ext4-writer,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"Writes, grows, shrinks and reads an ext4 image through a file port its caller gives: formats a new image, copies a folder into one, and resizes one with its files kept. Unstable: the API can change i…"
+2026-12-23T08:49:38.116184Z,aura-matrix-core,0.1.0,0,0,https://github.com/Nawal-alao/aura,"Shared types for the Aura daemon and its clients: state, IPC, configuration."
+2026-12-23T08:49:46.751333Z,aura-matrix-theme,0.1.0,0,0,https://github.com/Nawal-alao/aura,"Reads the active Omarchy theme and exposes a resolved, watchable palette."
+2026-12-23T08:49:57.952857Z,mcptun-relay,0.1.0,0,0,https://github.com/gate-guardian/mcptun,Public relay server and admin dashboard for the mcptun MCP gateway
+2026-12-23T08:51:37.628023Z,tpt-window-sys-wasm,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Web (wasm32, canvas) backend for tpt-window: a canvas per window, DOM input and resize"
+2026-12-23T08:56:14.115468Z,isotrip-exchange,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-exchange trusted publishing
+2026-12-23T08:56:21.122451Z,devpulse-sdk,0.2.0,0,0,https://github.com/RitualDev-Lab/devpulse,"Official DevPulse SDK for Rust — panic capture, breadcrumbs, PII scrubbing, release tagging, and bounded offline retry queue."
+2026-12-23T08:56:42.061125Z,xxun-sheet-pdf,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft PDF 1.7 writer with shaped Arabic text, vector drawing and RGBA images"
+2026-12-23T08:57:04.276414Z,nakara-view,0.1.0,0,0,https://github.com/adityadarma/nakara,"Template views for Nakara, rendered with MiniJinja."
+2026-12-23T08:57:19.578552Z,aura-matrix-daemon,0.1.0,0,0,https://github.com/Nawal-alao/aura,"Matrix session owner for Aura: sync, E2EE, notifications, IPC."
+2026-12-23T08:57:31.060833Z,bxatlas-rs,0.0.1,0,0,https://github.com/bixverse/bxatlas-rs,"Atlas-scale, cloud-first storage for single cell counts, built on the bixverse v5 format"
+2026-12-23T08:58:28.163237Z,djongrs,0.1.0,0,0,https://github.com/sahabatservice/DjongRS,"Zero-dependency, memory-safe full-stack Rust web framework using only the Rust standard library."
+2026-12-23T08:59:32.787241Z,aura-matrix-tui,0.1.0,0,0,https://github.com/Nawal-alao/aura,Terminal UI for Aura: vim-like modal Matrix client.
+2026-12-23T08:59:48.985622Z,bitrix24,0.1.0,0,0,https://github.com/bitrix24/b24rustsdk,"Async Bitrix24 REST client with typed methods, OAuth, batch and pagination"
+2026-12-23T08:59:58.153106Z,mcptun,0.1.0,0,0,https://github.com/gate-guardian/mcptun,Self-hosted MCP gateway exposing workspaces to MCP clients locally or through a relay
+2026-12-23T09:00:04.484511Z,guilder-hal,0.1.0,0,0,https://github.com/kanekoshoyu/guilder,"shared HAL middleware, venue hooks and GuilderClient facade"
+2026-12-23T09:00:38.799726Z,aura-matrix,0.1.0,0,0,https://github.com/Nawal-alao/aura,"Command line entry point for Aura: login, logout, doctor, daemon."
+2026-12-23T09:01:17.086158Z,stophwright,0.1.0,0,0,https://github.com/stophydotdev/stophwright,"Loads web pages in Chromium from Rust with few signs of automation: a browser pool, proxies, sessions and ad blocking."
+2026-12-23T09:01:36.002243Z,tpt-window-server,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,tpt-window-server: display server side of the tpt-window display protocol
+2026-12-23T09:03:04.212899Z,qp-plonky2-unroll,2.0.0,0,0,https://github.com/Quantus-Network/qp-plonky2,Attribute macro that unrolls for loops with integer literal bounds (vendored fork of `unroll`)
+2026-12-23T09:03:10.729437Z,nsh-icons-keyline-icons-part1,0.2.1,0,0,https://github.com/honsunrise/nsh-icons,Keyline Icons for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-23T09:03:13.82911Z,nsh-icons-keyline-icons-part2,0.2.1,0,0,https://github.com/honsunrise/nsh-icons,Keyline Icons for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-23T09:03:32.700161Z,lns-content-store,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"The content store of an image cache: blobs named by their sha256 digest, verified as they land, the views that link them, and the object lists of a descriptor. Unstable: the API can change in each re…"
+2026-12-23T09:05:13.547727Z,who-fic-core,0.6.1,0,0,https://github.com/who-fic-rust/who-fic-rust,Shared logic for the WHO Family of International Classifications (FIC)
+2026-12-23T09:05:14.338249Z,who-fic-fake,0.1.0,0,0,https://github.com/who-fic-rust/who-fic-rust,Fake data for WHO-FIC: syntactically valid codes with invented titles
+2026-12-23T09:05:16.136072Z,who-fic-cli,0.1.0,0,0,https://github.com/who-fic-rust/who-fic-rust,Command-line interface for the WHO Family of International Classifications (FIC)
+2026-12-23T09:05:30.982489Z,ultrafine-migrate,0.4.0,0,0,https://github.com/mhcurylo/ultrafine,Converts ultrafine-vec 0.2.x and 0.3.x stores to the 0.4.0 on-disk format
+2026-12-23T09:06:15.578052Z,isotrip-wire,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-wire trusted publishing
+2026-12-23T09:07:03.1012Z,nakara,0.1.0,0,0,https://github.com/adityadarma/nakara,A modular Rust web framework with independently configurable components.
+2026-12-23T09:07:09.93459Z,xxun-gridcraft-engine,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"GridCraft engine: sessions, commands, history, clipboard, fill, sort, filter (xxun's build of `gridcraft-engine` 0.19.1, storytold/gridcraft at 1b92ec0, source unchanged)"
+2026-12-23T09:08:25.723785Z,lns-fleet-room,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"Whether a sandbox fits on a fleet: the one fit rule of every fleet, over the room that the fleet reports."
+2026-12-23T09:09:01.053462Z,nanoaudio-ogg,0.1.0,0,0,https://github.com/AlixANNERAUD/nanoaudio,Allocation-free Ogg page and packet reader for embedded Rust.
+2026-12-23T09:09:06.503396Z,nanoaudio-opus,0.1.0,0,0,https://github.com/AlixANNERAUD/nanoaudio,"Allocation-free Ogg Opus decoder for embedded Rust, built on opus-rs."
+2026-12-23T09:11:42.454937Z,tpt-window,0.1.0,0,0,https://github.com/tpt-solutions/tpt-window,"Engine-first windowing, input and surface management for Rust: you own the loop, events go through your queue"
+2026-12-23T09:12:45.247819Z,lamelle-core,0.0.0,0,0,https://github.com/AzAvalon/lamelle,"Implementation of the Lamelle whole-slide image reader and its bindings (placeholder, use the lamelle crate)"
+2026-12-23T09:14:01.827417Z,josh-compose-graph,26.12.4,0,0,https://github.com/josh-project/josh,Build-graph data structures and loading for josh-compose
+2026-12-23T09:14:03.657217Z,josh-view,26.12.4,0,0,https://github.com/josh-project/josh,Josh views and links
+2026-12-23T09:14:08.174218Z,josh-compose-docker,26.12.4,0,0,https://github.com/josh-project/josh,Docker execution backend for josh-compose
+2026-12-23T09:14:09.755612Z,josh-gerrit-changes,26.12.4,0,0,https://github.com/josh-project/josh,Gerrit change tracking for Josh
+2026-12-23T09:14:11.674978Z,josh-test-changes,26.12.4,0,0,https://github.com/josh-project/josh,Test-forge change tracking for Josh
+2026-12-23T09:15:28.21709Z,axum-oidc-auth-redis,1.0.0,0,0,https://github.com/aellwein/axum-oidc-auth,A Redis and Valkey session store for axum-oidc-auth
+2026-12-23T09:16:19.034128Z,isotrip-radio,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-radio trusted publishing
+2026-12-23T09:16:30.080324Z,bald-layout-segment-numbers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-23T09:17:00.494615Z,textchart,0.1.0,0,0,https://github.com/textchart/textchart.github.io,Render a data spec as characters — the text backend of the textchart project
+2026-12-23T09:17:33.472164Z,xxun-craft-codepage,0.7.0,0,0,https://github.com/yfyang86/rsxxun,"Legacy 8-bit code pages, one table each: the single-byte Windows pages, Mac OS Roman and the DOS (OEM) pages, keyed by Windows code page number, with the RTF/Word font charsets. (xxun's build of `cra…"
+2026-12-23T09:18:44.353227Z,lns-home,0.142.0,0,0,https://github.com/lensapp/lens-sandbox,"Where LNS keeps everything it keeps for you: LNS_HOME, else .lns in your home, the default place of the service socket, and the service log next to it. One concern, so the crate stays small."
