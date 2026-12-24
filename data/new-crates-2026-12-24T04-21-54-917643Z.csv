@@ -1,0 +1,85 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T03:19:21.730567Z,kafes-akita,0.1.0,0,0,https://github.com/etairi/kafes,"Akita (Dao et al., ePrint 2026/1983) over the 32-bit prime 2^32 - 99: commitments to multilinear polynomials, compressed to 128 bytes, folds by direct coefficient packing and by the evaluation trace,…"
+2026-12-24T03:19:57.552825Z,bald-fast-relink-sweep,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T03:20:51.082227Z,lab-sync-labware,0.1.0,0,0,https://github.com/lab-sync/labware-schema,"Definitions of plates, tubes, racks and pipette tips, with every field precisely described."
+2026-12-24T03:21:03.684199Z,chaski-schema,0.9.0,0,0,https://github.com/roanbrasil/chaski,"Pluggable schema registry (JSON Schema, Avro, Protobuf) with compatibility checking"
+2026-12-24T03:21:21.61666Z,chaski-gateway-ai,0.9.0,0,0,https://github.com/roanbrasil/chaski,"Built-in OpenAI-compatible AI Gateway with multi-provider routing, budgets, and guardrails"
+2026-12-24T03:21:34.702189Z,chaski-db,0.9.0,0,0,https://github.com/roanbrasil/chaski,ChaskiDB: Embedded Hybrid Vector + BM25 + Temporal Property Knowledge Graph database for GraphRAG & Agentic RAG
+2026-12-24T03:21:45.334508Z,chaski-gateway-a2a,0.9.0,0,0,https://github.com/roanbrasil/chaski,Native Agent2Agent (A2A v1.0) server and client federation gateway
+2026-12-24T03:21:56.119657Z,chaski-gateway-mcp,0.9.0,0,0,https://github.com/roanbrasil/chaski,Native Model Context Protocol (MCP 2026-07-28) server and proxy gateway
+2026-12-24T03:21:57.719079Z,agent-dosimeter,0.1.0,0,0,,"Context-health control plane for long-running agents: injection budgets, session dose, composition score, gates, RSI and weekly audits"
+2026-12-24T03:22:12.109687Z,fetchtree,0.1.0,0,0,,"Data-acquisition decision tree, declarative platform recipe library, recipe carry gate and offline health dashboard"
+2026-12-24T03:22:32.003259Z,dispatch-guard,0.1.0,0,0,,"Dispatch discipline gates for multi-agent orchestration: task-book gates, pool manifest, spawn checks, closure and acceptance audits, with CLI, PreToolUse hook and MCP stdio server."
+2026-12-24T03:24:30.238149Z,linuxfit,1.0.0,0,0,https://github.com/Brutus1066/linuxfit,"Will Linux work on this PC? Compares its parts with the driver tables of Mint, Ubuntu, Debian and Fedora."
+2026-12-24T03:27:27.449448Z,anycms-i18n-gpui,0.3.0,0,0,https://github.com/anycms/anycms-i18n,GPUI integration for anycms-i18n: typed text snapshots and an app-wide locale
+2026-12-24T03:27:59.500201Z,bios,0.1.0,0,0,https://github.com/un3th1c4l-qu3lls/bios-rs,"A low-level Rust BIOS library for bare-metal development (bootloader, kernel, etc.)."
+2026-12-24T03:28:07.635605Z,chaski,0.9.0,0,0,https://github.com/roanbrasil/chaski,"Umbrella crate for CHASKI — single-binary Rust Agentic Event Broker, Hybrid Vector/GraphRAG DB (ChaskiDB), MCP/A2A/AI Gateways, and Zero-Trust Governance"
+2026-12-24T03:28:14.899389Z,ai-memory-ml,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L2 embeddings, reranker, HNSW/ANN vector index, LLM, CLI-wrap, and inference backends for ai-memory"
+2026-12-24T03:28:46.089899Z,ai-memory-sal,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L3a backend-agnostic Storage Abstraction Layer (SAL) traits, types, errors, and reports for ai-memory"
+2026-12-24T03:29:21.421404Z,ai-memory-store-sqlite,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L3b SQLite storage, migrations, actions, checkpoints, confidence, corroboration, erasure, migrate, observations, offload, routines, and signals for ai-memory"
+2026-12-24T03:29:27.334068Z,ai-memory-store-postgres,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,L3b PostgreSQL + Apache AGE + pgvector Storage Abstraction Layer adapter for ai-memory
+2026-12-24T03:29:40.737504Z,ai-memory-federation,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L4a federation protocol, quorum fan-out, push DLQ, receive/sync, signing, identity, and outbound scope for ai-memory"
+2026-12-24T03:32:30.930763Z,traitport-macros,0.1.0,0,0,https://github.com/yaozh16/traitport,Interface bindings for TraitPort
+2026-12-24T03:32:40.259179Z,traitport-pages,0.1.0,0,0,https://github.com/yaozh16/traitport,Opt-in Linux transparent huge page allocator for large Rust buffers
+2026-12-24T03:32:50.55271Z,traitport,0.1.0,0,0,https://github.com/yaozh16/traitport,Verified Rust plugin interfaces with native dispatch
+2026-12-24T03:35:52.125208Z,reconsole-protocol,0.1.0,0,0,https://github.com/rede97/ReConsole,"ReConsole service framing, terminal input frames and paired-device authentication"
+2026-12-24T03:35:52.820463Z,reconsole-tty,0.1.0,0,0,https://github.com/rede97/ReConsole,Terminal backend interfaces and the ReConsole v1 local host protocol
+2026-12-24T03:35:55.371599Z,reconsole-platform-windows,0.1.0,0,0,https://github.com/rede97/ReConsole,"Windows identity, protected storage and local IPC for ReConsole"
+2026-12-24T03:35:58.091Z,reconsole,0.1.0,0,0,https://github.com/rede97/ReConsole,Persistent native terminal sessions for embedded Rust applications
+2026-12-24T03:37:33.221952Z,tensor-engine-core,0.1.0,0,0,https://github.com/knoguchi/tensor-engine,Database-independent tensor types and contracts
+2026-12-24T03:37:34.691375Z,tensor-engine-cpu,0.1.0,0,0,https://github.com/knoguchi/tensor-engine,CPU backend for batched tensor operations
+2026-12-24T03:37:34.981082Z,tensor-engine-ir,0.1.0,0,0,https://github.com/knoguchi/tensor-engine,Typed tensor computation graph with shape resolution
+2026-12-24T03:37:35.784666Z,tensor-engine-runtime,0.1.0,0,0,https://github.com/knoguchi/tensor-engine,Executes tensor computation graphs
+2026-12-24T03:37:37.545168Z,tensor-engine,0.1.0,0,0,https://github.com/knoguchi/tensor-engine,"Tensor library for databases, with a C ABI"
+2026-12-24T03:40:17.255864Z,ai-memory-engine,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L4 engine modules (atomisation, autonomy, background, boot_cluster, curator, decision, forensic, hooks, inbox_wake, mine, multistep_ingest, notification, persona, portability, recover, reload, subscr…"
+2026-12-24T03:44:09.589015Z,rdf-canonical-form,0.0.1,0,0,https://github.com/legra-ai/rdf-canonical-form,"Canonical statement order for writing RDF documents: bounded memory, stable output, small diffs"
+2026-12-24T03:49:33.994685Z,purrfec-serval-sys,2.0.0,0,0,https://github.com/catid/serval,"Low-level C99 FFI bindings for Serval (SERVAL_1.0, 21 exports), compiled from bundled C++20 sources without CMake"
+2026-12-24T03:49:46.747195Z,purrfec-serval,2.0.0,0,0,https://github.com/catid/serval,"Safe, zero-allocation Rust bindings for Serval (SERVAL_1.0) unified streaming forward error correction"
+2026-12-24T03:50:57.200108Z,ai-memory-mcp,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L5 MCP stdio JSON-RPC server, tool registry, dispatch, and schemas for ai-memory"
+2026-12-24T03:51:52.072829Z,keyroom,0.0.0,0,0,,"KeyRoom, a self-hosted key management service (placeholder)"
+2026-12-24T03:51:54.859511Z,keyroom-cli,0.0.0,0,0,,Command-line interface for KeyRoom (placeholder)
+2026-12-24T03:51:57.475029Z,keyroom-client,0.0.0,0,0,,Rust client for KeyRoom (placeholder)
+2026-12-24T03:51:59.46002Z,keyroom-envelope,0.0.0,0,0,,Ciphertext envelope format for KeyRoom (placeholder)
+2026-12-24T03:52:02.085596Z,keyroom-api-types,0.0.0,0,0,,Shared request and response types for the KeyRoom REST API (placeholder)
+2026-12-24T03:54:44.938492Z,dayzero,0.0.1,0,0,https://github.com/0xvasanth/dayzero,"A shared foundation for Rust backend services: settings, logging, errors, clients, health checks and graceful shutdown. Early development."
+2026-12-24T03:56:54.757481Z,tape-digest,0.7.0,0,0,https://github.com/spool-labs/tape,The hash pass over a payload: its SHA-256 and a short check for each block
+2026-12-24T03:57:13.147759Z,tape-tx-v2,0.7.0,0,0,https://github.com/spool-labs/tape,Solana SIMD-0759 V2 transaction wire codec and VersionedTransaction shim
+2026-12-24T03:57:25.909665Z,tape-replay,0.7.0,0,0,https://github.com/spool-labs/tape,Replay event and instruction parsing for Tapedrive Solana blocks
+2026-12-24T03:57:26.828157Z,etw-dpc,0.2.1,0,0,https://github.com/latence-labs/etw-dpc,Real-time Windows ETW kernel tracer for DPC and ISR latency with driver symbol resolution.
+2026-12-24T03:57:30.591285Z,pawnio-rs,0.1.0,0,0,https://github.com/latence-labs/pawnio-rs,Pure-Rust Windows DeviceIoControl bindings for the PawnIO driver (CPU MSR/SMN telemetry and Super I/O fan control)
+2026-12-24T03:57:33.676793Z,uefi-ifr,0.1.0,0,0,https://github.com/latence-labs/uefi-ifr,"Pure-Rust UEFI IFR bytecode parser, HII string package decoder, and EFI/Tiano firmware decompressor"
+2026-12-24T03:57:37.383738Z,win-hw-sensors,0.1.0,0,0,https://github.com/latence-labs/win-hw-sensors,"Pure-Rust user-mode hardware telemetry for Windows (zero kernel drivers, zero external binaries)."
+2026-12-24T03:58:14.837496Z,latence-pilote,0.1.0,0,0,https://github.com/latence-labs/latence-pilote,Open-source Windows kernel DPC/ISR latency profiler and diagnostic tool in pure Rust.
+2026-12-24T03:59:03.690417Z,quilt-state,0.1.0,0,0,https://github.com/SuperInstance/quilt-state-rust,"Atomic file I/O, JSONL persistence, and schema-versioned state management."
+2026-12-24T03:59:41.7956Z,tape-privacy,0.7.0,0,0,https://github.com/spool-labs/tape,"Client-side encryption for tapedrive: an encrypted object format, key derivation, name encryption, and share keyrings"
+2026-12-24T03:59:56.711072Z,vs-wtf,0.0.1,0,0,https://github.com/victoryforphil/AutonomyAge,Exact time types and a ROS tf2 style coordinate transform buffer
+2026-12-24T04:01:15.678283Z,oxiview-installer-core,0.0.1-alpha.5,0,0,https://github.com/oxiview/oxiview,"Portable manifest, signature, path and archive verification for oxiview Windows installers"
+2026-12-24T04:01:22.694303Z,oxiview-windows-installer,0.0.1-alpha.5,0,0,https://github.com/oxiview/oxiview,"Windows x64 installation, verified updates, rollback, repair and removal for oxiview packages"
+2026-12-24T04:01:29.825846Z,oxiview-bundler,0.0.1-alpha.5,0,0,https://github.com/oxiview/oxiview,"Cargo subcommand for Windows x64 setup, portable ZIP, MSI and MSIX packaging and release inspection"
+2026-12-24T04:01:38.787614Z,ai-memory-http,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L5 HTTP Axum handlers, auth middleware, federation receive, postgres gate, and route SSOT for ai-memory"
+2026-12-24T04:01:49.575574Z,keyroom-api-client,0.0.0,0,0,,Rust client for the KeyRoom REST API (placeholder)
+2026-12-24T04:03:35.443365Z,kalmar-ml,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Classical machine learning algorithms (linear/logistic regression, K-Means, k-NN) for Kalmar"
+2026-12-24T04:03:40.842013Z,kalmar-tensor,0.1.0,0,0,https://github.com/roanbrasil/kalmar,Lightweight N-dimensional tensor primitives for Kalmar
+2026-12-24T04:03:43.695201Z,kalmar-opt,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Hyperparameter optimization (GridSearch, RandomSearch) for Kalmar"
+2026-12-24T04:04:04.995983Z,lindera-duckdb,7.4.3,0,0,https://github.com/lindera/lindera-duckdb,DuckDB extension that tokenizes text with Lindera
+2026-12-24T04:04:11.435546Z,yamaa-core,1.0.0,0,0,https://github.com/elong0527/yamaa,Internal crate of yamaa: the language semantics of the engine. No stable interface; depend on the yamaa crate
+2026-12-24T04:04:12.031553Z,yamaa-saphyr-parser,1.0.0,0,0,https://github.com/saphyr-rs/saphyr,"yamaa's patched copy of saphyr-parser 0.2.1, a YAML 1.2 parser. Use saphyr-parser unless you build yamaa"
+2026-12-24T04:04:13.07815Z,yamaa-adapters,1.0.0,0,0,https://github.com/elong0527/yamaa,"Internal crate of yamaa: the readers, writers and resolvers of the engine. No stable interface; depend on the yamaa crate"
+2026-12-24T04:04:15.057673Z,yamaa-application,1.0.0,0,0,https://github.com/elong0527/yamaa,"Internal crate of yamaa: the use cases that prepare, bind, execute and publish. No stable interface; depend on the yamaa crate"
+2026-12-24T04:04:16.69875Z,yamaa,1.0.0,0,0,https://github.com/elong0527/yamaa,Run yamaa clinical data specifications from Rust: SDTM and ADaM datasets and Define-XML
+2026-12-24T04:05:08.615861Z,quilt-types,0.1.0,0,0,https://github.com/SuperInstance/quilt-types-rust,"The DECLARATION layer of Quilt: the 5 opcodes as typed, serializable, queryable cell-graphs."
+2026-12-24T04:07:10.750457Z,reforma-tributaria,2.0.1,0,0,https://github.com/PedroBertoluchi/reforma-tributaria,"Motor de cálculo de CBS, IBS e Imposto Seletivo da Reforma Tributária, sem dependências"
+2026-12-24T04:08:29.233728Z,kalmar-track,0.1.0,0,0,https://github.com/roanbrasil/kalmar,Local-first experiment tracking and model registry for Kalmar
+2026-12-24T04:11:41.638279Z,relhash,0.1.0,0,0,https://github.com/musivum/relblocks,"A hash table for the joins and the groupings of relational databases, in memory its caller gives"
+2026-12-24T04:11:46.264858Z,lumiying,0.1.0,0,0,https://github.com/lumiying/lumiying-rs,Official Rust SDK and CLI for LumiYing — The Agentic Creative Studio. Generate and edit AI videos and images via LumiYing REST API v1.
+2026-12-24T04:11:55.391758Z,relspill,0.1.0,0,0,https://github.com/musivum/relblocks,"The spill of the joins, groupings and sorts of relational databases to temporary files, which its caller reads and writes"
+2026-12-24T04:12:04.8346Z,relkernels,0.1.0,0,0,https://github.com/musivum/relblocks,"The inner loops of a relational engine over batches of rows kept by columns: integers, sets, decimals and strings"
+2026-12-24T04:13:51.107018Z,toolpin-canonical,0.5.0,0,0,https://github.com/AktI-Tech/toolpin,"Canonical JSON serialization, SHA-256 digests, and MCP tool fingerprinting compatible with toolpin."
+2026-12-24T04:14:00.143321Z,toolpin-findings,0.5.0,0,0,https://github.com/AktI-Tech/toolpin,"Security finding types, severity ordering, and OpenCRE/OWASP ASVS 4.0.3/CWE reference lookup for toolpin."
+2026-12-24T04:14:17.059044Z,toolpin-lock,0.5.0,0,0,https://github.com/AktI-Tech/toolpin,"MCP lockfile v1 parsing, canonical Sigstore digests, OIDC identity policy matching, and provenance diffing."
+2026-12-24T04:14:25.674514Z,toolpin-audit,0.5.0,0,0,https://github.com/AktI-Tech/toolpin,"Hash-chained JSONL audit log record types, canonical serialization, and chain verifier for toolpin."
+2026-12-24T04:14:41.617646Z,toolpin-http,0.5.0,0,0,https://github.com/AktI-Tech/toolpin,"Pure HTTP security guards for Streamable HTTP MCP proxies: Host/Origin, duplicate headers, MCP headers, and SSRF."
+2026-12-24T04:14:48.221949Z,systole,0.0.1,0,0,https://github.com/imranbarbhuiya/systole,"Checks webhooks from Systole, a background job server. The client and worker follow"
+2026-12-24T04:15:15.062742Z,yamaa-cli,1.0.0,0,0,https://github.com/elong0527/yamaa,The yamaa command line: check and run clinical data specifications and build submissions
+2026-12-24T04:19:02.063121Z,beachstone-core,0.1.0,0,0,https://github.com/DonnovinWiebe/beachstone,The core elements for Beachstone.
+2026-12-24T04:19:03.986133Z,beachstone-iced,0.1.0,0,0,https://github.com/DonnovinWiebe/beachstone,The Iced elements for Beachstone.
