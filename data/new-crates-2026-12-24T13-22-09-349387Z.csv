@@ -1,0 +1,91 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T12:23:44.810193Z,flight-host-videotoolbox-codecs,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Opt-in H.264 and H.265 stream decoders backed by Apple's VideoToolbox, loaded at run time"
+2026-12-24T12:24:14.956451Z,akio-grpc,1.0.0,0,0,https://github.com/lesismal/akio,akio gRPC: unary and streaming calls over the HTTP/2 of akio-http
+2026-12-24T12:25:32.980083Z,vaccination-safety,0.1.0,0,0,https://github.com/electronic-health-records/electronic-health-records,"Vaccination safety rules in pure Rust: the next dose, questions before a dose, whether a vial may be used, tracing a batch; holds a UK childhood schedule that no clinician has reviewed. Not for clini…"
+2026-12-24T12:25:37.305963Z,nutrition-safety,0.1.0,0,0,https://github.com/electronic-health-records/electronic-health-records,"Nutrition safety rules in pure Rust: malnutrition criteria, screening scores, weight change, diet orders, intake, feeding tube checks; holds the GLIM criteria, which no clinician has reviewed here. N…"
+2026-12-24T12:28:29.628981Z,gemmstone,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Dense, sparse and matrix-free linear algebra"
+2026-12-24T12:31:36.402214Z,eolas-workflow-sdk,1.0.0,0,0,https://github.com/eolascloud/workflow-sdk-rust,"Run Eolas workflows from Rust: streamed text, human input, voice messages, live voice calls, access for visitors and webhooks."
+2026-12-24T12:31:37.657777Z,smudge-ads,0.0.0,0,0,https://github.com/QaidVoid/smudge,Ads from AdMob for Android apps built with the Smudge GUI library
+2026-12-24T12:34:18.069408Z,akio-h3,1.0.0,0,0,https://github.com/lesismal/akio,akio HTTP/3 (RFC 9114) with QPACK over akio-quic
+2026-12-24T12:36:27.237433Z,moq-watch,0.0.0,0,0,https://github.com/moq-dev/moq,Native synced playback of Media over QUIC broadcasts
+2026-12-24T12:38:54.891699Z,verlet-can,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,"CAN frames, a bounded capture ring, a virtual bus and frame decoding for Verlet"
+2026-12-24T12:38:56.496409Z,verlet-chip,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,"Offline chip descriptions for Verlet: peripherals, pin routes and register layouts"
+2026-12-24T12:38:57.837858Z,verlet-embassy-macros,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,The task attribute of verlet-embassy. Use it through that crate
+2026-12-24T12:38:58.705587Z,verlet-firmware-macros,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,Derive enum signal labels for verlet-firmware
+2026-12-24T12:38:59.486488Z,verlet-trace,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,Execution events for embedded task profiling and timeline analysis
+2026-12-24T12:39:43.473029Z,rustlearning,0.0.2,0,0,,learning rust!
+2026-12-24T12:43:31.248485Z,nornir-mimir-bincheck,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"The binary check's sweep (step 3, part 1): decodes every code byte of a program's ELF once, function by function, and writes plain rows (the Check tables of mimir-gar) into a side set beside the prog…"
+2026-12-24T12:43:34.161623Z,verlet-wire,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,"Protobuf messages of Verlet recordings and sessions, with their conversions"
+2026-12-24T12:44:12.990685Z,jsonata2rust,0.1.0,0,0,https://github.com/vlad-public-code/org.json-kula.jsonata2rust,"JSONata compiled to native Rust closures: fast repeated evaluation, full official test-suite conformance"
+2026-12-24T12:44:16.517916Z,akio-socks,1.0.0,0,0,https://github.com/lesismal/akio,akio: SOCKS5/4/4a and HTTP CONNECT proxies
+2026-12-24T12:45:07.179107Z,arpfloat-mx,0.1.0,0,0,https://github.com/akkaze/arpfloat,Arbitrary-precision floating point library with OCP Microscaling (MX) support
+2026-12-24T12:46:20.651672Z,moru-net,0.1.0,0,0,https://github.com/nanticj/moru-net,"Rust library for network clients and the daemons that run them: REST / WebSocket, TCP / UDP, protocol encodings, signing and process support."
+2026-12-24T12:47:04.859296Z,mxfloat,0.1.0,0,0,https://github.com/akkaze/arpfloat,Arbitrary-precision floating point library with OCP Microscaling (MX) support
+2026-12-24T12:49:41.378553Z,egui-rflow,0.1.0,0,0,https://github.com/onyks-os/egui-rflow,"A pan-and-zoom canvas for node graphs in egui, with gliding views and nodes"
+2026-12-24T12:50:58.725575Z,aawake,0.1.0,0,0,https://gitlab.ramon.moe/4G0NYY/aawake,"Tray applet that keeps an Arch/KDE session awake, in the spirit of PowerToys Awake"
+2026-12-24T12:51:44.95171Z,flight-host-audiotoolbox-codecs,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Opt-in AAC audio decoding backed by Apple's AudioToolbox, loaded at run time"
+2026-12-24T12:51:47.880811Z,fva,0.1.0-alpha.1,0,0,https://github.com/veriformatics/fva,Formally Verify Anything (FVA): checks formal proofs about the software that you actually ship
+2026-12-24T12:51:49.43578Z,flight-host-media-foundation-codecs,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Opt-in H.264, H.265 and AAC decoders backed by Windows Media Foundation, loaded at run time"
+2026-12-24T12:51:53.668534Z,flight-host-mediacodec-codecs,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Opt-in H.264, H.265 and AAC decoders backed by Android's NDK MediaCodec, loaded at run time"
+2026-12-24T12:51:58.060341Z,bypixel-kvstore,1.3.0,0,0,https://github.com/byPixelTV/kvstore,Async gRPC client for ByPixel KVStore
+2026-12-24T12:52:16.916217Z,tmado,0.1.1,0,0,https://github.com/okinjp/tmado,"Terminal file manager for local, SSH, OneDrive, and rclone storage"
+2026-12-24T12:53:28.446178Z,verlet-ui,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,"RXUI plots, histories and replay views shared by Verlet's desktop and browser clients"
+2026-12-24T12:54:01.775875Z,rustgroovy-diagnostics,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,"Source locations, diagnostics and run reports (internal part of rustgroovy)"
+2026-12-24T12:54:05.479213Z,rustgroovy-regex,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Regular expressions with the syntax and behavior of Java (internal part of rustgroovy)
+2026-12-24T12:54:08.138459Z,rustgroovy-ast,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Syntax tree (internal part of rustgroovy)
+2026-12-24T12:54:11.490347Z,rustgroovy-lexer,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Splits Groovy source into tokens (internal part of rustgroovy)
+2026-12-24T12:54:15.44598Z,rustgroovy-runtime,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,"Values, heap, numbers, strings and conversions (internal part of rustgroovy)"
+2026-12-24T12:54:15.456256Z,akio-webdav,1.0.0,0,0,https://github.com/lesismal/akio,"akio WebDAV: an RFC 4918 server (classes 1 and 2) on akio-http, over a pluggable file system"
+2026-12-24T12:54:59.939423Z,vc_build,0.3.6,0,0,https://github.com/vhrdtech/vhrd_cli,"The --version line of a CLI: version, git SHA and commit time, set from build.rs; std only"
+2026-12-24T12:55:02.678868Z,vc_complete,0.3.6,0,0,https://github.com/vhrdtech/vhrd_cli,"Shell completion for clap CLIs: bash, zsh and fish with live values and help texts, a quoting bash adapter, and the shell rc block"
+2026-12-24T12:55:05.105745Z,vc_ui,0.3.6,0,0,https://github.com/vhrdtech/vhrd_cli,"Colour that turns off without a terminal, the error line, exit codes and safe printing of outside strings for Rust CLIs"
+2026-12-24T12:55:14.943193Z,swiftlet-macros,0.8.0,0,0,https://github.com/jmishra01/swiftlet,Checks Swiftlet grammars at compile time
+2026-12-24T12:55:39.91185Z,tanzanite-mysql,0.4.0,0,0,https://github.com/Kayuse88/tanzanite,MySQL resources and logical databases for Tanzanite
+2026-12-24T12:55:40.483245Z,tanzanite-postgres,0.4.0,0,0,https://github.com/Kayuse88/tanzanite,PostgreSQL resources and logical databases for Tanzanite
+2026-12-24T12:55:41.649985Z,tanzanite-redis,0.4.0,0,0,https://github.com/Kayuse88/tanzanite,Redis resources and connection strings for Tanzanite
+2026-12-24T12:55:42.823485Z,tanzanite-testing,0.4.0,0,0,https://github.com/Kayuse88/tanzanite,Integration test fixtures and HTTP clients for Tanzanite applications
+2026-12-24T13:01:01.943612Z,usbpeek_types,0.1.0,0,0,https://github.com/romixlab/usbpeek,"The JSON that usbpeek writes, as serde types: the USB tree, its ports and devices, and decoded descriptors"
+2026-12-24T13:01:04.864018Z,usbpeek_decode,0.1.0,0,0,https://github.com/romixlab/usbpeek,"USB descriptors from bytes to named fields with their meaning; bad input becomes a warning, never an error"
+2026-12-24T13:01:42.485088Z,hazel-cms-core,0.1.0,0,0,https://github.com/tiavision/hazel-cms,"Models, schema compilation, validation and entry logic for hazel-cms. No HTTP, no database. Used by the hazel-cms crate; not meant to be used on its own."
+2026-12-24T13:01:43.196923Z,hazel-cms-images,0.1.0,0,0,https://github.com/tiavision/hazel-cms,"Image analysis and resizing for hazel-cms: sinter's image settings, in pure Rust. Used by the hazel-cms crate; not meant to be used on its own."
+2026-12-24T13:01:44.961488Z,hazel-cms-store,0.1.0,0,0,https://github.com/tiavision/hazel-cms,"Storage trait and SQLite implementation for hazel-cms, with the CMS's own migrations. Used by the hazel-cms crate; not meant to be used on its own."
+2026-12-24T13:01:47.683112Z,hazel-cms-http,0.1.0,0,0,https://github.com/tiavision/hazel-cms,"axum routers, public and admin APIs and OpenAPI assembly for hazel-cms. Used by the hazel-cms crate; not meant to be used on its own."
+2026-12-24T13:01:50.626247Z,hazel-cms,0.1.0,0,0,https://github.com/tiavision/hazel-cms,"hazel-cms: a small, embeddable headless CMS on axum and SQLite."
+2026-12-24T13:02:22.470092Z,philia-util,0.0.1,0,0,https://github.com/TRSSo/philia-rs,"Core utilities, YAML configuration store, and structured logging for Philia"
+2026-12-24T13:02:24.244092Z,philia-connect,0.0.1,0,0,https://github.com/TRSSo/philia-rs,"Asynchronous bidirectional RPC transport over Socket, WebSocket, and HTTP for Philia"
+2026-12-24T13:02:26.58957Z,philia-protocol,0.0.1,0,0,https://github.com/TRSSo/philia-rs,"Philia universal chat interface protocol types, event router, and TTY runtime"
+2026-12-24T13:02:28.766438Z,philia-milky,0.0.1,0,0,https://github.com/TRSSo/philia-rs,Milky 1.3 protocol implementation and converter for Philia
+2026-12-24T13:02:29.940819Z,philia-oicq,0.0.1,0,0,https://github.com/TRSSo/philia-rs,OICQ/ICQQ compatibility client layer for Philia
+2026-12-24T13:02:52.040024Z,usbpeek_root,0.1.0,0,0,https://github.com/romixlab/usbpeek,What only root may read about USB: the transfers from usbmon and the state of xHCI host controllers
+2026-12-24T13:03:07.700746Z,verlet-embassy,0.1.0-alpha.2,0,0,https://github.com/hxyulin/verlet,Embassy task that serves the Verlet firmware runtime over a USART byte stream
+2026-12-24T13:03:09.085487Z,nolishido-pack,0.5.0,0,0,https://github.com/nelomr/nolishido,"VerticalPack format: install and load checks, checked catalog, requests and answers."
+2026-12-24T13:03:19.348152Z,nolishido-engine,0.5.0,0,0,https://github.com/nelomr/nolishido,"Guard of the text a person writes, searched for secrets before anything reads it, and the plan of a question, shown before anything is sent."
+2026-12-24T13:03:23.259258Z,nolishido-https-client,0.5.0,0,0,https://github.com/nelomr/nolishido,"HTTPS client with rules that cannot be turned off, for a host named by the build and for one named by data."
+2026-12-24T13:03:27.573764Z,nolishido-plan-executor,0.5.0,0,0,https://github.com/nelomr/nolishido,"Sends the request of a plan to the host of its pack, and ends its run."
+2026-12-24T13:03:29.976314Z,nolishido-vault,0.5.0,0,0,https://github.com/nelomr/nolishido,"Master keys in the OS keychain, and the file keys derived from them."
+2026-12-24T13:04:15.43737Z,akio-media,1.0.0,0,0,https://github.com/lesismal/akio,"akio streaming media: RTMP, RTSP, SRT, FLV, HTTP-FLV, WS-FLV, HLS (MPEG-TS, fMP4, multivariant, AES-128, SAMPLE-AES), WHIP/WHEP, RTMP/RTSP clients, MP4 files to HLS, recording and a stream hub; H.264…"
+2026-12-24T13:04:44.02339Z,rustgroovy-parser,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Builds the syntax tree (internal part of rustgroovy)
+2026-12-24T13:06:37.500644Z,nodx-log,0.1.0,0,0,https://github.com/nodxteam/ui.nodx.org.git,Rust SDK and tracing layer for NODX Log
+2026-12-24T13:07:58.461354Z,unicode-slices,0.1.0,0,0,https://github.com/the-type-founders/unicode-slices-rs,The package provides slices of Unicode codepoints for languages with large character sets.
+2026-12-24T13:11:42.962148Z,gitlsd,1.0.0,0,0,,"A minimal Git browser for logs, status, and diffs"
+2026-12-24T13:12:04.608333Z,tencas,0.5.0,0,0,https://github.com/NullDev81/tencas,"Content-addressable snapshot, delta, streaming merge, and direct-from-CAS CPU inference tool for safetensors checkpoints"
+2026-12-24T13:12:44.84793Z,usbpeek,0.1.0,0,0,https://github.com/romixlab/usbpeek,"The live USB tree of a Linux PC from sysfs, without root and without libusb"
+2026-12-24T13:14:06.336368Z,veynu-event,0.1.0,0,0,https://github.com/veynu/veynu-event,Synchronous typed events with context-scoped subscriptions for Veynu.
+2026-12-24T13:14:11.555216Z,nolishido-store,0.5.0,0,0,https://github.com/nelomr/nolishido,"Encrypted SQLite (SQLCipher) file per module, with its schema migrations."
+2026-12-24T13:14:15.234651Z,akio-export,1.0.0,0,0,https://github.com/lesismal/akio,"akio push export: metrics, spans and logs to an OpenTelemetry collector (OTLP over HTTP or gRPC, plain or TLS) and metrics to StatsD/DogStatsD, from a background thread, without third-party dependenc…"
+2026-12-24T13:14:23.707816Z,flamedb,0.2.0,0,0,https://github.com/byPixelTV/flamedb,Async Rust client for the FlameDB time-series and event database
+2026-12-24T13:14:45.988068Z,bald-coff-index,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T13:14:50.567707Z,bald-dso-interface-reads,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T13:14:54.575201Z,bald-dso-interface-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T13:14:58.865276Z,bald-dso-interface-relink,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T13:15:02.126572Z,bald-dso-interface,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T13:15:14.84349Z,rustgroovy-jvm,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Reaches Java classes through a JVM in its own process (internal part of rustgroovy)
+2026-12-24T13:15:18.818187Z,tarae-ring,0.1.0,0,0,https://github.com/midagedev/tarae,The per-session shared ring between a tarae keeper (writer) and the daemon (reader).
+2026-12-24T13:15:20.141571Z,tarae-vt,0.1.0,0,0,https://github.com/midagedev/tarae,"Terminal bytes in; screen, modes, program status, owed replies and a repaint snapshot out. No I/O."
+2026-12-24T13:15:22.878514Z,tarae,0.1.0,0,0,https://github.com/midagedev/tarae,Keeps terminal programs alive and lets other programs talk to them
+2026-12-24T13:15:57.603482Z,regentic,0.1.0,0,0,,"An open-source compliance engineering platform that turns regulations, industry standards and company policies into verifiable software compliance checks."
+2026-12-24T13:19:48.414522Z,kestrel-code-core,0.8.0,0,0,https://github.com/adeyemiadekunle/kestrel,"WASM-portable core for Kestrel: provider capabilities, request normalization, XML streaming filter, BM25 tool search, and CodeModeVm"
+2026-12-24T13:20:52.716149Z,curust-core,0.8.1,0,0,https://github.com/hasheramin5-cyber/CuRust,"Core traits, ABI-aligned configuration, validation, and error types for CuRust."
+2026-12-24T13:21:05.773313Z,curust-cpu-backend,0.8.1,0,0,https://github.com/hasheramin5-cyber/CuRust,Pure-Rust CPU execution backend for CuRust.
+2026-12-24T13:21:21.058Z,curust-cuda-backend,0.8.1,0,0,https://github.com/hasheramin5-cyber/CuRust,Safe Rust wrapper and FFI bindings for the CuRust C++/CUDA bridge.
+2026-12-24T13:21:37.489768Z,curust-sdk,0.8.1,0,0,https://github.com/hasheramin5-cyber/CuRust,CuRust public SDK for hybrid Rust/CUDA high-performance execution.
