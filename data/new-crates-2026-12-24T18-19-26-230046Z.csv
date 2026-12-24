@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T17:23:09.203996Z,air-core,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,"Core ArchSpec primitives, model loaders, tokenizers, SIMD forward engine, and Hub client for Air.rs"
+2026-12-24T17:23:27.726786Z,air-uqe,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,"Unified Quantization Engine (67 formats across F1-F6 incl. PTQ1_0, Q1_0_g128, IQ*, FP8, NVFP4, MXFP4/6/8) for Air.rs"
+2026-12-24T17:23:39.858535Z,air-ice,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,"Infinite Context Engine (hybrid PagedKvCache, DuoAttention, KIVI/TurboQuant, RadixCacheTree, NVMe spill) for Air.rs"
+2026-12-24T17:24:20.511329Z,air-mie,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,Multimodal Ingestion Engine (pure-Rust image/audio/video codecs and VisionTower/AudioEncoder loaders) for Air.rs
+2026-12-24T17:24:29.016093Z,seamkit,0.1.0,0,0,,Rust helpers for serving HTTP responses from WebAssembly components
+2026-12-24T17:24:38.581132Z,ever-teams-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Teams command line
+2026-12-24T17:25:12.231072Z,chugun-test,0.2.0,0,0,https://github.com/PfauLabs/chugun,Test result cache and runner for chugun
+2026-12-24T17:26:06.742065Z,pawnrs,0.1.0,0,0,https://github.com/nvizzari/pawnrs,"Bitboard chess primitives, lazy legal moves and alpha-beta search"
+2026-12-24T17:26:28.422928Z,pathlamp,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,A read-only terminal viewer and navigator for markdown and source code: less for agentic coding.
+2026-12-24T17:27:32.091421Z,blackcube-lockbot,1.0.0,0,0,https://github.com/blackcubeio/rust-lockbot,"Blackcube Lockbot: a proof of work captcha — the application issues a challenge, the browser computes its way to the number behind it, the application verifies it. No image, no third party. Port of b…"
+2026-12-24T17:27:46.241813Z,blackcube-totp,1.0.0,0,0,https://github.com/blackcubeio/rust-totp,"Blackcube TOTP: time-based one-time passwords of RFC 6238, with named keys and key derivation. The same key, the same settings and the same timestamp give the same code as blackcube/totp."
+2026-12-24T17:27:59.603688Z,blackcube-dcore,1.0.0,0,0,https://github.com/blackcubeio/rust-dcore,"Blackcube dcore: the data layer of the Blackcube CMS on sea-orm — the models, what a visitor may see of them, their cache, the links and routes of the elements, the SEO. Port of blackcube/dcore."
+2026-12-24T17:28:13.507409Z,ricemath-rounding,0.1.0,0,0,https://github.com/ricemath/ricemath-rounding,"Decimal rounding of f32 and f64 with a stated rule: decimal places, significant figures, multiples and integer division, with seven modes that include banker's rounding, on the exact binary value or…"
+2026-12-24T17:28:17.29396Z,rulite-columns,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,"rul-sqlite SoA column storage: dataset generation, clustered layout, binary column-file IO."
+2026-12-24T17:28:19.983122Z,rulite-frames,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,rul-sqlite frame types: query shapes and the 16-byte query-frame codec. Depends on nothing.
+2026-12-24T17:28:22.492584Z,rulite-kernels,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,rul-sqlite glue compute kernels over raw slices: single-pass and threaded group-by.
+2026-12-24T17:28:27.807347Z,rulite-index,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,"rul-sqlite v2 PK sorted-array index: build, binary-search point lookup, range bounds."
+2026-12-24T17:28:40.500004Z,rulite-sql,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,rul-sqlite L3: SQL frontend (sqlparser-rs) compiling the roadmap subset down to existing frames/kernels; UNSUPPORTED errors outside the subset.
+2026-12-24T17:29:46.095371Z,blackcube-ssr,1.0.0,0,0,https://github.com/blackcubeio/rust-ssr,"Blackcube ssr: what answers a request on a site of the Blackcube CMS — the page of a path, the redirections, robots.txt, sitemap.xml, llms.txt, the markdown of a page — and the tags of its head. Port…"
+2026-12-24T17:30:02.850862Z,dyrust,0.1.0,0,0,https://github.com/NoxelLab/DyRust,"Inspect Cargo disk usage, deduplicate and compress idle build artifacts, and restore them automatically"
+2026-12-24T17:31:08.739689Z,gob-review,0.533.12,0,0,https://github.com/lognd/frob,"The shared git side of independent approval: the base-ref policy and reviewer list, and the authors a reviewer must not be."
+2026-12-24T17:32:27.499563Z,axum-cms,1.0.0,0,0,https://github.com/blackcubeio/axum-cms,"Blackcube CMS for axum: one mount that routes a request to the handler of its page, answers the special routes and the redirects, keeps the language of the visitor, answers an error with the error pa…"
+2026-12-24T17:34:24.799012Z,header-budget,0.1.0,0,0,https://github.com/ivan-podgurskiy/header-budget,"Check HTTP header sizes against proxy and load balancer limits in tests, without exposing header values."
+2026-12-24T17:35:15.915753Z,ever-pay-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Pay command line
+2026-12-24T17:36:06.967732Z,chugun-compact,0.2.0,0,0,https://github.com/PfauLabs/chugun,Compresses the store and the target directories with the file system
+2026-12-24T17:36:20.197476Z,primat-gpu,0.1.0,0,0,https://github.com/primat-studio/primat-engine,GPU abstraction and resource management with native Metal and Vulkan backends.
+2026-12-24T17:36:21.898925Z,primat-render2d,0.1.0,0,0,https://github.com/primat-studio/primat-engine,"GPU-accelerated 2D renderer for vector graphics, text and viewport composition."
+2026-12-24T17:36:22.300742Z,primat-view3d,0.1.0,0,0,https://github.com/primat-studio/primat-engine,"Backend-independent 3D scene, geometry, material, camera and viewport contracts."
+2026-12-24T17:36:23.186652Z,primat-render3d,0.1.0,0,0,https://github.com/primat-studio/primat-engine,Real-time physically based 3D renderer with compositional materials and specialized shaders.
+2026-12-24T17:36:23.703213Z,primat-ui,0.1.0,0,0,https://github.com/primat-studio/primat-engine,"GPU-accelerated UI toolkit with typed components, layout, input and accessibility."
+2026-12-24T17:39:04.630642Z,ricemath-sht,0.1.0,0,0,https://github.com/ricemath/ricemath-sht,"Spherical harmonic transforms for f32 and f64 on Gauss-Legendre and equiangular grids, rotation of the coefficients, angular power spectra, spin-weighted transforms and equal-area grids, with uncerta…"
+2026-12-24T17:39:05.860083Z,rulite-store,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,"rul-sqlite L4: on-disk column store with manifest, crash-safe epoch commits, single-writer-per-table write path, pinned-epoch readers."
+2026-12-24T17:42:40.064398Z,audiophile-player-core,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Core audio domain types for Audiophile Player: pure f64 buffers, 352.8/384 kHz (8fS) rate families, headroom policy and TOML configuration"
+2026-12-24T17:42:42.624056Z,audiophile-player-stream-protocol,0.5.0,0,0,https://github.com/androxylo/audiophile_player,Shared no_std kernel/user-mode ABI and ring/timing math for Audiophile Player's exclusive-mode virtual ACX render driver
+2026-12-24T17:42:47.372614Z,audiophile-player-source,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Audio sources for Audiophile Player: local FLAC library (recursive shuffle, RAM decode, ReplayGain) and HTTP/UPnP lossless streams"
+2026-12-24T17:42:50.929698Z,audiophile-player-dsp,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Pure f64 DSP engine locked to 352.8/384 kHz: multi-million-tap upsampling, partitioned room-correction convolution, integer channel delay and 8fS noise shaping"
+2026-12-24T17:42:53.091615Z,audiophile-player-output-win,0.5.0,0,0,https://github.com/androxylo/audiophile_player,Windows bit-perfect zero-mixer audio output: event-driven WASAPI Exclusive and direct WDM-KS (kernel streaming) WaveRT backends
+2026-12-24T17:45:34.692671Z,bald-pe-data-crcs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T17:45:42.766578Z,bald-pe-local-rvas,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T17:45:50.140868Z,bald-pdb-type-facts,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T17:45:50.487909Z,ever-now-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Now command line
+2026-12-24T17:47:05.108927Z,chugun-rustc,0.2.0,0,0,https://github.com/PfauLabs/chugun,rustc and Cargo adapter for chugun
+2026-12-24T17:49:03.386831Z,rulite-test-xray,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,"rul-test X-Ray (issue #100, Slice 1): test-execution trace schema, JSONL -> rulite snapshot loader, and exact first-divergence / flake-statistics frame analyses."
+2026-12-24T17:49:55.14687Z,ricemath-spectral-core,0.1.0,0,0,https://github.com/ricemath/ricemath-spectral-core,"Discrete Fourier, cosine and sine transforms for f32 and f64 with numpy conventions: any length, any choice of axes, a different transform on each axis, batches of unequal length and exact output unc…"
+2026-12-24T17:50:04.144813Z,tx-core,0.1.2,0,0,https://github.com/PizenLabs/agent-tx,"Core manifest, receipt, and transaction state for agent-tx"
+2026-12-24T17:50:10.539702Z,tx-policy,0.1.2,0,0,https://github.com/PizenLabs/agent-tx,"Policy parsing, risk classification, and env scrubbing for agent-tx"
+2026-12-24T17:50:13.271932Z,tx-backend,0.1.2,0,0,https://github.com/PizenLabs/agent-tx,Shadow workspace backends for agent-tx
+2026-12-24T17:50:21.658678Z,tx-cli,0.1.2,0,0,https://github.com/PizenLabs/agent-tx,Command-line interface and process supervisor for agent-tx
+2026-12-24T17:53:59.176507Z,audiophile-player-capture,0.5.0,0,0,https://github.com/androxylo/audiophile_player,Windows WASAPI microphone capture (e.g. UMIK-1 measurement mics) built on audiophile-player-output-win
+2026-12-24T17:56:49.947697Z,ever-ops-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Ops command line
+2026-12-24T17:57:54.231097Z,legacy-tls,0.1.0,0,0,https://github.com/fakeshadow/legacy-tls,"Pure-Rust, rustls-style sans-I/O legacy SSL 3.0 and TLS 1.0/1.1/1.2 server transport with optional sync, Tokio async, self-signed X.509 generation, and test client"
+2026-12-24T17:57:58.100377Z,primat-engine,0.1.0,0,0,https://github.com/primat-studio/primat-engine,Native cross-platform engine for GPU-accelerated applications with integrated 2D and 3D rendering and UI.
+2026-12-24T17:58:17.288915Z,chugun-gc,0.2.0,0,0,https://github.com/PfauLabs/chugun,Garbage collector for the chugun store
+2026-12-24T17:59:10.970463Z,rulite-interchange,0.4.0,0,0,https://github.com/AIKitLLC/rul-sqlite,"rul-sqlite F7: data interchange — CSV/TSV/JSONL ingest, Arrow IPC (file format) import/export, Parquet import/export. All ingest lands via the rulite-store writer path (create_table + append, normal…"
+2026-12-24T18:00:46.86744Z,ricemath-spectral-est,0.1.0,0,0,https://github.com/ricemath/ricemath-spectral-est,"Spectrum estimation for f32 and f64 with stated statistics: windows, Welch, short-time Fourier transform, multitaper with F-test, Lomb-Scargle for uneven samples and precise frequency finding, each w…"
+2026-12-24T18:01:57.928966Z,uzor-simulation,1.5.60,0,0,https://github.com/UZOR-dev/uzor,"Fixed-step game worlds, stroke geometry, procedural textures and ground lighting"
+2026-12-24T18:02:51.103032Z,rls-encoder,0.1.0,0,0,https://github.com/tes-maker/rls-encoder,"Drivers of the RLS absolute magnetic encoders (AksIM-2, AksIM-4, Orbis, LA11), no_std, based on embedded-hal"
+2026-12-24T18:03:08.250804Z,progpu-core,0.1.0,0,0,https://github.com/wieslawsoltes/ProGPU,"ProGPU foundational analytic geometry, 56-byte GPU vertex ABI, and core error types"
+2026-12-24T18:03:12.273967Z,progpu-raytracing,0.1.0,0,0,https://github.com/wieslawsoltes/ProGPU,"ProGPU multi-tier WebGPU 31 ray tracing engine (RT pipelines, inline ray queries, compute SAH-BVH, and CPU reference)"
+2026-12-24T18:03:14.359409Z,xiaomi-cybergear,0.1.0,0,0,https://github.com/tes-maker/xiaomi-cybergear,"Driver of the Xiaomi CyberGear motor, no_std, based on embedded-can"
+2026-12-24T18:03:15.461441Z,progpu-freetype,0.1.0,0,0,https://github.com/wieslawsoltes/ProGPU,ProGPU's exclusive safe binding to its verified original FreeType dependency
+2026-12-24T18:03:17.872053Z,progpu-windows-path,0.1.0,0,0,https://github.com/wieslawsoltes/ProGPU,ProGPU's safe Windows desktop filesystem code-page adapter
+2026-12-24T18:04:45.184798Z,progpu,0.1.0,0,0,https://github.com/wieslawsoltes/ProGPU,ProGPU's native Rust rendering engine using canonical WebGPU shaders
+2026-12-24T18:05:06.111105Z,audiophile-player-control,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Minimal localhost HTTP control server for Audiophile Player (pick file/folder, play/stop)"
+2026-12-24T18:07:40.471207Z,ever-async-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Async command line
+2026-12-24T18:09:00.931065Z,pgp-json,0.1.0,0,0,https://github.com/rpgp/cli,"Converts OpenPGP packets to JSON and back, without losing an octet"
+2026-12-24T18:09:50.701747Z,chugun,0.2.0,0,0,https://github.com/PfauLabs/chugun,Build cache wrapper and CLI for Cargo workspaces
+2026-12-24T18:11:42.585833Z,ricemath-xprec-fft,0.1.0,0,0,https://github.com/ricemath/ricemath-xprec-fft,"Fourier transform, convolution, chirp z-transform and deconvolution with about 32 decimal digits, in pairs of f64 numbers, for work where f64 loses all digits. With uncertainties. no_std, no allocati…"
+2026-12-24T18:13:18.66127Z,format198x-specnext-zx-spectrum-next-nex,0.1.0,0,0,https://github.com/format198x/format198x,"ZX Spectrum Next .nex programs — dependency-free, lossless reading and writing of versions 1.0 to 1.3."
+2026-12-24T18:16:13.397939Z,audiophile-player-upnp,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Pure-Rust UPnP AV MediaRenderer (SSDP, AVTransport, ConnectionManager, RenderingControl, GENA eventing) used by Audiophile Player"
+2026-12-24T18:17:11.354414Z,cortexkit-session-description,0.1.0,0,0,https://github.com/cortexkit/commons,"Wire contract and vectors for the CortexKit session-description/v1 capability: what a live session is, for display and for choosing a rule."
+2026-12-24T18:18:00.840517Z,snapfire_registry,0.1.0,0,0,https://github.com/excsn/snapfire,"The package registry a snapfire tool fetches from, with the login its user keeps for it."
+2026-12-24T18:18:24.93069Z,ever-si-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever SI command line
+2026-12-24T18:19:24.619406Z,cortexkit-fleet-guard,0.1.0,0,0,https://github.com/cortexkit/commons,The store-free core of a guard that keeps signed fleet permission records and works out what they allow.
