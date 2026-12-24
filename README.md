@@ -8,104 +8,75 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 13:22 UTC
+## Latest list — 2026-12-24 14:18 UTC
 
-New crates published between 2026-12-24 12:22 UTC and 2026-12-24 13:22 UTC.
+New crates published between 2026-12-24 13:22 UTC and 2026-12-24 14:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-24T13-22-09-349387Z.csv)
+[Full CSV](data/new-crates-2026-12-24T14-18-59-657272Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-24 12:23:44 | [flight-host-videotoolbox-codecs](https://crates.io/crates/flight-host-videotoolbox-codecs) | 0.8.0-next.13701.d3… | 0 | Opt-in H.264 and H.265 stream decoders backed by Apple's VideoToolbox, loaded a… |
-| 2026-12-24 12:24:14 | [akio-grpc](https://crates.io/crates/akio-grpc) | 1.0.0 | 0 | akio gRPC: unary and streaming calls over the HTTP/2 of akio-http |
-| 2026-12-24 12:25:32 | [vaccination-safety](https://crates.io/crates/vaccination-safety) | 0.1.0 | 0 | Vaccination safety rules in pure Rust: the next dose, questions before a dose,… |
-| 2026-12-24 12:25:37 | [nutrition-safety](https://crates.io/crates/nutrition-safety) | 0.1.0 | 0 | Nutrition safety rules in pure Rust: malnutrition criteria, screening scores, w… |
-| 2026-12-24 12:28:29 | [gemmstone](https://crates.io/crates/gemmstone) | 0.1.0 | 0 | Dense, sparse and matrix-free linear algebra |
-| 2026-12-24 12:31:36 | [eolas-workflow-sdk](https://crates.io/crates/eolas-workflow-sdk) | 1.0.0 | 0 | Run Eolas workflows from Rust: streamed text, human input, voice messages, live… |
-| 2026-12-24 12:31:37 | [smudge-ads](https://crates.io/crates/smudge-ads) | 0.0.0 | 0 | Ads from AdMob for Android apps built with the Smudge GUI library |
-| 2026-12-24 12:34:18 | [akio-h3](https://crates.io/crates/akio-h3) | 1.0.0 | 0 | akio HTTP/3 (RFC 9114) with QPACK over akio-quic |
-| 2026-12-24 12:36:27 | [moq-watch](https://crates.io/crates/moq-watch) | 0.0.0 | 0 | Native synced playback of Media over QUIC broadcasts |
-| 2026-12-24 12:38:54 | [verlet-can](https://crates.io/crates/verlet-can) | 0.1.0-alpha.2 | 0 | CAN frames, a bounded capture ring, a virtual bus and frame decoding for Verlet |
-| 2026-12-24 12:38:56 | [verlet-chip](https://crates.io/crates/verlet-chip) | 0.1.0-alpha.2 | 0 | Offline chip descriptions for Verlet: peripherals, pin routes and register layo… |
-| 2026-12-24 12:38:57 | [verlet-embassy-macros](https://crates.io/crates/verlet-embassy-macros) | 0.1.0-alpha.2 | 0 | The task attribute of verlet-embassy. Use it through that crate |
-| 2026-12-24 12:38:58 | [verlet-firmware-macros](https://crates.io/crates/verlet-firmware-macros) | 0.1.0-alpha.2 | 0 | Derive enum signal labels for verlet-firmware |
-| 2026-12-24 12:38:59 | [verlet-trace](https://crates.io/crates/verlet-trace) | 0.1.0-alpha.2 | 0 | Execution events for embedded task profiling and timeline analysis |
-| 2026-12-24 12:39:43 | [rustlearning](https://crates.io/crates/rustlearning) | 0.0.2 | 0 | learning rust! |
-| 2026-12-24 12:43:31 | [nornir-mimir-bincheck](https://crates.io/crates/nornir-mimir-bincheck) | 0.1.0 | 0 | The binary check's sweep (step 3, part 1): decodes every code byte of a program… |
-| 2026-12-24 12:43:34 | [verlet-wire](https://crates.io/crates/verlet-wire) | 0.1.0-alpha.2 | 0 | Protobuf messages of Verlet recordings and sessions, with their conversions |
-| 2026-12-24 12:44:12 | [jsonata2rust](https://crates.io/crates/jsonata2rust) | 0.1.0 | 0 | JSONata compiled to native Rust closures: fast repeated evaluation, full offici… |
-| 2026-12-24 12:44:16 | [akio-socks](https://crates.io/crates/akio-socks) | 1.0.0 | 0 | akio: SOCKS5/4/4a and HTTP CONNECT proxies |
-| 2026-12-24 12:45:07 | [arpfloat-mx](https://crates.io/crates/arpfloat-mx) | 0.1.0 | 0 | Arbitrary-precision floating point library with OCP Microscaling (MX) support |
-| 2026-12-24 12:46:20 | [moru-net](https://crates.io/crates/moru-net) | 0.1.0 | 0 | Rust library for network clients and the daemons that run them: REST / WebSocke… |
-| 2026-12-24 12:47:04 | [mxfloat](https://crates.io/crates/mxfloat) | 0.1.0 | 0 | Arbitrary-precision floating point library with OCP Microscaling (MX) support |
-| 2026-12-24 12:49:41 | [egui-rflow](https://crates.io/crates/egui-rflow) | 0.1.0 | 0 | A pan-and-zoom canvas for node graphs in egui, with gliding views and nodes |
-| 2026-12-24 12:50:58 | [aawake](https://crates.io/crates/aawake) | 0.1.0 | 0 | Tray applet that keeps an Arch/KDE session awake, in the spirit of PowerToys Aw… |
-| 2026-12-24 12:51:44 | [flight-host-audiotoolbox-codecs](https://crates.io/crates/flight-host-audiotoolbox-codecs) | 0.8.0-next.13701.d3… | 0 | Opt-in AAC audio decoding backed by Apple's AudioToolbox, loaded at run time |
-| 2026-12-24 12:51:47 | [fva](https://crates.io/crates/fva) | 0.1.0-alpha.1 | 0 | Formally Verify Anything (FVA): checks formal proofs about the software that yo… |
-| 2026-12-24 12:51:49 | [flight-host-media-foundation-codecs](https://crates.io/crates/flight-host-media-foundation-codecs) | 0.8.0-next.13701.d3… | 0 | Opt-in H.264, H.265 and AAC decoders backed by Windows Media Foundation, loaded… |
-| 2026-12-24 12:51:53 | [flight-host-mediacodec-codecs](https://crates.io/crates/flight-host-mediacodec-codecs) | 0.8.0-next.13701.d3… | 0 | Opt-in H.264, H.265 and AAC decoders backed by Android's NDK MediaCodec, loaded… |
-| 2026-12-24 12:51:58 | [bypixel-kvstore](https://crates.io/crates/bypixel-kvstore) | 1.3.0 | 0 | Async gRPC client for ByPixel KVStore |
-| 2026-12-24 12:52:16 | [tmado](https://crates.io/crates/tmado) | 0.1.1 | 0 | Terminal file manager for local, SSH, OneDrive, and rclone storage |
-| 2026-12-24 12:53:28 | [verlet-ui](https://crates.io/crates/verlet-ui) | 0.1.0-alpha.2 | 0 | RXUI plots, histories and replay views shared by Verlet's desktop and browser c… |
-| 2026-12-24 12:54:01 | [rustgroovy-diagnostics](https://crates.io/crates/rustgroovy-diagnostics) | 0.1.4 | 0 | Source locations, diagnostics and run reports (internal part of rustgroovy) |
-| 2026-12-24 12:54:05 | [rustgroovy-regex](https://crates.io/crates/rustgroovy-regex) | 0.1.4 | 0 | Regular expressions with the syntax and behavior of Java (internal part of rust… |
-| 2026-12-24 12:54:08 | [rustgroovy-ast](https://crates.io/crates/rustgroovy-ast) | 0.1.4 | 0 | Syntax tree (internal part of rustgroovy) |
-| 2026-12-24 12:54:11 | [rustgroovy-lexer](https://crates.io/crates/rustgroovy-lexer) | 0.1.4 | 0 | Splits Groovy source into tokens (internal part of rustgroovy) |
-| 2026-12-24 12:54:15 | [rustgroovy-runtime](https://crates.io/crates/rustgroovy-runtime) | 0.1.4 | 0 | Values, heap, numbers, strings and conversions (internal part of rustgroovy) |
-| 2026-12-24 12:54:15 | [akio-webdav](https://crates.io/crates/akio-webdav) | 1.0.0 | 0 | akio WebDAV: an RFC 4918 server (classes 1 and 2) on akio-http, over a pluggabl… |
-| 2026-12-24 12:54:59 | [vc_build](https://crates.io/crates/vc_build) | 0.3.6 | 0 | The --version line of a CLI: version, git SHA and commit time, set from build.r… |
-| 2026-12-24 12:55:02 | [vc_complete](https://crates.io/crates/vc_complete) | 0.3.6 | 0 | Shell completion for clap CLIs: bash, zsh and fish with live values and help te… |
-| 2026-12-24 12:55:05 | [vc_ui](https://crates.io/crates/vc_ui) | 0.3.6 | 0 | Colour that turns off without a terminal, the error line, exit codes and safe p… |
-| 2026-12-24 12:55:14 | [swiftlet-macros](https://crates.io/crates/swiftlet-macros) | 0.8.0 | 0 | Checks Swiftlet grammars at compile time |
-| 2026-12-24 12:55:39 | [tanzanite-mysql](https://crates.io/crates/tanzanite-mysql) | 0.4.0 | 0 | MySQL resources and logical databases for Tanzanite |
-| 2026-12-24 12:55:40 | [tanzanite-postgres](https://crates.io/crates/tanzanite-postgres) | 0.4.0 | 0 | PostgreSQL resources and logical databases for Tanzanite |
-| 2026-12-24 12:55:41 | [tanzanite-redis](https://crates.io/crates/tanzanite-redis) | 0.4.0 | 0 | Redis resources and connection strings for Tanzanite |
-| 2026-12-24 12:55:42 | [tanzanite-testing](https://crates.io/crates/tanzanite-testing) | 0.4.0 | 0 | Integration test fixtures and HTTP clients for Tanzanite applications |
-| 2026-12-24 13:01:01 | [usbpeek_types](https://crates.io/crates/usbpeek_types) | 0.1.0 | 0 | The JSON that usbpeek writes, as serde types: the USB tree, its ports and devic… |
-| 2026-12-24 13:01:04 | [usbpeek_decode](https://crates.io/crates/usbpeek_decode) | 0.1.0 | 0 | USB descriptors from bytes to named fields with their meaning; bad input become… |
-| 2026-12-24 13:01:42 | [hazel-cms-core](https://crates.io/crates/hazel-cms-core) | 0.1.0 | 0 | Models, schema compilation, validation and entry logic for hazel-cms. No HTTP,… |
-| 2026-12-24 13:01:43 | [hazel-cms-images](https://crates.io/crates/hazel-cms-images) | 0.1.0 | 0 | Image analysis and resizing for hazel-cms: sinter's image settings, in pure Rus… |
-| 2026-12-24 13:01:44 | [hazel-cms-store](https://crates.io/crates/hazel-cms-store) | 0.1.0 | 0 | Storage trait and SQLite implementation for hazel-cms, with the CMS's own migra… |
-| 2026-12-24 13:01:47 | [hazel-cms-http](https://crates.io/crates/hazel-cms-http) | 0.1.0 | 0 | axum routers, public and admin APIs and OpenAPI assembly for hazel-cms. Used by… |
-| 2026-12-24 13:01:50 | [hazel-cms](https://crates.io/crates/hazel-cms) | 0.1.0 | 0 | hazel-cms: a small, embeddable headless CMS on axum and SQLite. |
-| 2026-12-24 13:02:22 | [philia-util](https://crates.io/crates/philia-util) | 0.0.1 | 0 | Core utilities, YAML configuration store, and structured logging for Philia |
-| 2026-12-24 13:02:24 | [philia-connect](https://crates.io/crates/philia-connect) | 0.0.1 | 0 | Asynchronous bidirectional RPC transport over Socket, WebSocket, and HTTP for P… |
-| 2026-12-24 13:02:26 | [philia-protocol](https://crates.io/crates/philia-protocol) | 0.0.1 | 0 | Philia universal chat interface protocol types, event router, and TTY runtime |
-| 2026-12-24 13:02:28 | [philia-milky](https://crates.io/crates/philia-milky) | 0.0.1 | 0 | Milky 1.3 protocol implementation and converter for Philia |
-| 2026-12-24 13:02:29 | [philia-oicq](https://crates.io/crates/philia-oicq) | 0.0.1 | 0 | OICQ/ICQQ compatibility client layer for Philia |
-| 2026-12-24 13:02:52 | [usbpeek_root](https://crates.io/crates/usbpeek_root) | 0.1.0 | 0 | What only root may read about USB: the transfers from usbmon and the state of x… |
-| 2026-12-24 13:03:07 | [verlet-embassy](https://crates.io/crates/verlet-embassy) | 0.1.0-alpha.2 | 0 | Embassy task that serves the Verlet firmware runtime over a USART byte stream |
-| 2026-12-24 13:03:09 | [nolishido-pack](https://crates.io/crates/nolishido-pack) | 0.5.0 | 0 | VerticalPack format: install and load checks, checked catalog, requests and ans… |
-| 2026-12-24 13:03:19 | [nolishido-engine](https://crates.io/crates/nolishido-engine) | 0.5.0 | 0 | Guard of the text a person writes, searched for secrets before anything reads i… |
-| 2026-12-24 13:03:23 | [nolishido-https-client](https://crates.io/crates/nolishido-https-client) | 0.5.0 | 0 | HTTPS client with rules that cannot be turned off, for a host named by the buil… |
-| 2026-12-24 13:03:27 | [nolishido-plan-executor](https://crates.io/crates/nolishido-plan-executor) | 0.5.0 | 0 | Sends the request of a plan to the host of its pack, and ends its run. |
-| 2026-12-24 13:03:29 | [nolishido-vault](https://crates.io/crates/nolishido-vault) | 0.5.0 | 0 | Master keys in the OS keychain, and the file keys derived from them. |
-| 2026-12-24 13:04:15 | [akio-media](https://crates.io/crates/akio-media) | 1.0.0 | 0 | akio streaming media: RTMP, RTSP, SRT, FLV, HTTP-FLV, WS-FLV, HLS (MPEG-TS, fMP… |
-| 2026-12-24 13:04:44 | [rustgroovy-parser](https://crates.io/crates/rustgroovy-parser) | 0.1.4 | 0 | Builds the syntax tree (internal part of rustgroovy) |
-| 2026-12-24 13:06:37 | [nodx-log](https://crates.io/crates/nodx-log) | 0.1.0 | 0 | Rust SDK and tracing layer for NODX Log |
-| 2026-12-24 13:07:58 | [unicode-slices](https://crates.io/crates/unicode-slices) | 0.1.0 | 0 | The package provides slices of Unicode codepoints for languages with large char… |
-| 2026-12-24 13:11:42 | [gitlsd](https://crates.io/crates/gitlsd) | 1.0.0 | 0 | A minimal Git browser for logs, status, and diffs |
-| 2026-12-24 13:12:04 | [tencas](https://crates.io/crates/tencas) | 0.5.0 | 0 | Content-addressable snapshot, delta, streaming merge, and direct-from-CAS CPU i… |
-| 2026-12-24 13:12:44 | [usbpeek](https://crates.io/crates/usbpeek) | 0.1.0 | 0 | The live USB tree of a Linux PC from sysfs, without root and without libusb |
-| 2026-12-24 13:14:06 | [veynu-event](https://crates.io/crates/veynu-event) | 0.1.0 | 0 | Synchronous typed events with context-scoped subscriptions for Veynu. |
-| 2026-12-24 13:14:11 | [nolishido-store](https://crates.io/crates/nolishido-store) | 0.5.0 | 0 | Encrypted SQLite (SQLCipher) file per module, with its schema migrations. |
-| 2026-12-24 13:14:15 | [akio-export](https://crates.io/crates/akio-export) | 1.0.0 | 0 | akio push export: metrics, spans and logs to an OpenTelemetry collector (OTLP o… |
-| 2026-12-24 13:14:23 | [flamedb](https://crates.io/crates/flamedb) | 0.2.0 | 0 | Async Rust client for the FlameDB time-series and event database |
-| 2026-12-24 13:14:45 | [bald-coff-index](https://crates.io/crates/bald-coff-index) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 13:14:50 | [bald-dso-interface-reads](https://crates.io/crates/bald-dso-interface-reads) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 13:14:54 | [bald-dso-interface-record](https://crates.io/crates/bald-dso-interface-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 13:14:58 | [bald-dso-interface-relink](https://crates.io/crates/bald-dso-interface-relink) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 13:15:02 | [bald-dso-interface](https://crates.io/crates/bald-dso-interface) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 13:15:14 | [rustgroovy-jvm](https://crates.io/crates/rustgroovy-jvm) | 0.1.4 | 0 | Reaches Java classes through a JVM in its own process (internal part of rustgro… |
-| 2026-12-24 13:15:18 | [tarae-ring](https://crates.io/crates/tarae-ring) | 0.1.0 | 0 | The per-session shared ring between a tarae keeper (writer) and the daemon (rea… |
-| 2026-12-24 13:15:20 | [tarae-vt](https://crates.io/crates/tarae-vt) | 0.1.0 | 0 | Terminal bytes in; screen, modes, program status, owed replies and a repaint sn… |
-| 2026-12-24 13:15:22 | [tarae](https://crates.io/crates/tarae) | 0.1.0 | 0 | Keeps terminal programs alive and lets other programs talk to them |
-| 2026-12-24 13:15:57 | [regentic](https://crates.io/crates/regentic) | 0.1.0 | 0 | An open-source compliance engineering platform that turns regulations, industry… |
-| 2026-12-24 13:19:48 | [kestrel-code-core](https://crates.io/crates/kestrel-code-core) | 0.8.0 | 0 | WASM-portable core for Kestrel: provider capabilities, request normalization, X… |
-| 2026-12-24 13:20:52 | [curust-core](https://crates.io/crates/curust-core) | 0.8.1 | 0 | Core traits, ABI-aligned configuration, validation, and error types for CuRust. |
-| 2026-12-24 13:21:05 | [curust-cpu-backend](https://crates.io/crates/curust-cpu-backend) | 0.8.1 | 0 | Pure-Rust CPU execution backend for CuRust. |
-| 2026-12-24 13:21:21 | [curust-cuda-backend](https://crates.io/crates/curust-cuda-backend) | 0.8.1 | 0 | Safe Rust wrapper and FFI bindings for the CuRust C++/CUDA bridge. |
-| 2026-12-24 13:21:37 | [curust-sdk](https://crates.io/crates/curust-sdk) | 0.8.1 | 0 | CuRust public SDK for hybrid Rust/CUDA high-performance execution. |
+| 2026-12-24 13:22:34 | [kestrel-code](https://crates.io/crates/kestrel-code) | 0.8.0 | 0 | Kestrel — blazing-fast universal Rust coding agent with Code Mode, TUI, WebAsse… |
+| 2026-12-24 13:22:36 | [kestrel-sdk](https://crates.io/crates/kestrel-sdk) | 0.8.0 | 0 | Headless Rust SDK for embedding Kestrel into services, CI pipelines, and custom… |
+| 2026-12-24 13:22:38 | [kestrel-wasm](https://crates.io/crates/kestrel-wasm) | 0.8.0 | 0 | WebAssembly (JS/TS) bindings for Kestrel browser and Edge integration |
+| 2026-12-24 13:22:50 | [usbpeek_cli](https://crates.io/crates/usbpeek_cli) | 0.1.0 | 0 | The usbpeek command: the USB tree and every descriptor of a device, for people… |
+| 2026-12-24 13:25:46 | [rustgroovy-sema](https://crates.io/crates/rustgroovy-sema) | 0.1.4 | 0 | Resolves names and builds the tree that the interpreter runs (internal part of… |
+| 2026-12-24 13:27:05 | [moldette-expr](https://crates.io/crates/moldette-expr) | 0.22.0 | 0 | The expression language of moldette: typed expressions over the fields of a rec… |
+| 2026-12-24 13:29:09 | [rustflow_detect](https://crates.io/crates/rustflow_detect) | 0.26.0 | 0 | Threshold alerts on flow traffic matched by rules |
+| 2026-12-24 13:30:10 | [hark-har](https://crates.io/crates/hark-har) | 0.1.0 | 0 | HAR file loading and the normalized model HARK rules read |
+| 2026-12-24 13:30:11 | [hark-syntax](https://crates.io/crates/hark-syntax) | 0.1.0 | 0 | Lexer, parser and formatter for the HARK rule language |
+| 2026-12-24 13:30:12 | [hark-compiler](https://crates.io/crates/hark-compiler) | 0.1.0 | 0 | Name resolution and type checking for HARK rules |
+| 2026-12-24 13:30:14 | [hark-engine](https://crates.io/crates/hark-engine) | 0.1.0 | 0 | Evaluates compiled HARK rules against HAR files |
+| 2026-12-24 13:30:16 | [hark-rules](https://crates.io/crates/hark-rules) | 0.1.0 | 0 | A rule language for matching HAR files |
+| 2026-12-24 13:36:14 | [rustgroovy-stdlib](https://crates.io/crates/rustgroovy-stdlib) | 0.1.4 | 0 | The methods and properties of built-in classes (internal part of rustgroovy) |
+| 2026-12-24 13:36:53 | [smalloc-solana](https://crates.io/crates/smalloc-solana) | 0.2.1 | 0 | A small memory allocator for Solana programs |
+| 2026-12-24 13:37:52 | [hark-cli](https://crates.io/crates/hark-cli) | 0.1.0 | 0 | Match HARK rules against HAR files |
+| 2026-12-24 13:38:56 | [nsp-patch](https://crates.io/crates/nsp-patch) | 0.1.0 | 0 | Create and apply patches for official updates of Switch games, from the player'… |
+| 2026-12-24 13:40:45 | [philia-onebot](https://crates.io/crates/philia-onebot) | 0.0.1 | 0 | OneBot v11 implementation and application protocol adapter for Philia |
+| 2026-12-24 13:40:47 | [philia-plugin](https://crates.io/crates/philia-plugin) | 0.0.1 | 0 | Plugin framework, command router, middleware, and event hooks for Philia |
+| 2026-12-24 13:40:49 | [philia-project](https://crates.io/crates/philia-project) | 0.0.1 | 0 | Project configuration, discovery, and runtime manager for Philia |
+| 2026-12-24 13:41:39 | [holger-store](https://crates.io/crates/holger-store) | 0.1.0 | 0 | Holger: the account's ONE znippy. The account's process writes it (AccountStore… |
+| 2026-12-24 13:42:59 | [booking-core](https://crates.io/crates/booking-core) | 0.4.1 | 0 | Headless, storage-agnostic booking kernel: availability, holds and reservations |
+| 2026-12-24 13:43:11 | [booking-store-memory](https://crates.io/crates/booking-store-memory) | 0.4.1 | 0 | In-memory reference store for booking-core (tests, docs, examples) |
+| 2026-12-24 13:43:31 | [booking-store-sqlite](https://crates.io/crates/booking-store-sqlite) | 0.4.1 | 0 | SQLite store for booking-core (single-node deployments, WAL, serialized writers) |
+| 2026-12-24 13:43:48 | [booking-store-postgres](https://crates.io/crates/booking-store-postgres) | 0.4.1 | 0 | PostgreSQL store for booking-core with DB-enforced anti-overbooking |
+| 2026-12-24 13:44:07 | [reforge-lintian-program-headers](https://crates.io/crates/reforge-lintian-program-headers) | 0.1.0 | 0 | Parse saved readelf program headers into Debian Lintian segment flags, interpre… |
+| 2026-12-24 13:44:10 | [booking-http](https://crates.io/crates/booking-http) | 0.4.1 | 0 | Reference HTTP server (bookingd) and axum router for booking-core |
+| 2026-12-24 13:44:38 | [jiff-humanize](https://crates.io/crates/jiff-humanize) | 0.1.0 | 0 | Human-readable relative times and durations for jiff: "3 hours ago", "in 2 days… |
+| 2026-12-24 13:44:44 | [rustcrawl-native](https://crates.io/crates/rustcrawl-native) | 2026.12.24 | 0 | Zero-DOM C11 + x86_64 AVX2/FMA/POPCNT/BMI1 HTML-to-Markdown, metadata, and hash… |
+| 2026-12-24 13:45:13 | [rustcrawl-engine](https://crates.io/crates/rustcrawl-engine) | 2026.12.24 | 0 | Zero-DOM crawling, SSRF-safe fetching, discovery, diffing, PDF extraction, and… |
+| 2026-12-24 13:45:43 | [rustcrawl](https://crates.io/crates/rustcrawl) | 2026.12.24 | 0 | Zero-DOM streaming web crawler, Markdown extractor, HTTP/SSE/NDJSON API, Firecr… |
+| 2026-12-24 13:45:45 | [holbench](https://crates.io/crates/holbench) | 0.0.0 | 0 | Holger 4's serving bench: the Rust type in process, cold, and served by the hol… |
+| 2026-12-24 13:45:45 | [flight-media-mixer](https://crates.io/crates/flight-media-mixer) | 0.8.0-next.13701.d3… | 0 | Software audio mixer shared by Flight's native audio device hosts |
+| 2026-12-24 13:45:49 | [flight-media-openal](https://crates.io/crates/flight-media-openal) | 0.8.0-next.13701.d3… | 0 | Opt-in OpenAL Soft audio engine for flight-media, loaded at run time |
+| 2026-12-24 13:45:54 | [flight-host-gstreamer-codecs](https://crates.io/crates/flight-host-gstreamer-codecs) | 0.8.0-next.13701.d3… | 0 | Opt-in H.264, H.265 and AAC stream decoders backed by an installed GStreamer, l… |
+| 2026-12-24 13:46:48 | [rustgroovy-interp](https://crates.io/crates/rustgroovy-interp) | 0.1.4 | 0 | Runs resolved scripts (internal part of rustgroovy) |
+| 2026-12-24 13:47:12 | [ripencli](https://crates.io/crates/ripencli) | 2.1.0 | 0 | Interactive dependency updater for npm, pnpm, yarn, and bun |
+| 2026-12-24 13:50:01 | [reforge-lintian-hashbang](https://crates.io/crates/reforge-lintian-hashbang) | 0.1.0 | 0 | Inspect Debian package script bytes for Lintian hashbang, env wrapper, interpre… |
+| 2026-12-24 13:50:42 | [bald-zeroed](https://crates.io/crates/bald-zeroed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-24 13:50:43 | [bald-wasm-reloc-sections](https://crates.io/crates/bald-wasm-reloc-sections) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-24 13:50:53 | [holger-plain-entries](https://crates.io/crates/holger-plain-entries) | 4.5.0 | 0 | The c-scape entries our forks call (landlock, socket2, signal-hook-registry), f… |
+| 2026-12-24 13:51:44 | [holger-router](https://crates.io/crates/holger-router) | 0.1.0 | 0 | Old Holger's FastRoutes for Holger 4: one key to one object in a table that is… |
+| 2026-12-24 13:52:19 | [holger-security](https://crates.io/crates/holger-security) | 4.5.0 | 0 | Holger's security, one global functional module: the judging of every security… |
+| 2026-12-24 13:53:25 | [half-and-half-prompts](https://crates.io/crates/half-and-half-prompts) | 0.1.0 | 0 | Prompt deck and picker for the Half & Half blind split-canvas drawing game. |
+| 2026-12-24 13:53:55 | [holger-flow](https://crates.io/crates/holger-flow) | 0.1.0 | 0 | An account's RON, instantiated: its repositories, the arrows between them, the… |
+| 2026-12-24 13:55:39 | [laravel-soft-deletes](https://crates.io/crates/laravel-soft-deletes) | 0.1.0 | 0 | Soft deletes for Laravel Rust models: deleted_at, trashed(), restore, force_del… |
+| 2026-12-24 13:56:01 | [philia-rs](https://crates.io/crates/philia-rs) | 0.0.1 | 0 | Philia universal chat application interface standard and Rust implementation |
+| 2026-12-24 13:57:23 | [rustgroovy](https://crates.io/crates/rustgroovy) | 0.1.4 | 0 | Runs Groovy scripts without a JVM |
+| 2026-12-24 13:57:28 | [holger-types](https://crates.io/crates/holger-types) | 4.5.0 | 0 | Holger's package types (v4.1 step 1c): the one table of the build's package typ… |
+| 2026-12-24 13:58:59 | [mg15](https://crates.io/crates/mg15) | 0.3.0 | 0 | Dependency-free Rust + Metal inference engine for Muse Glimmer 1.5 30B on Apple… |
+| 2026-12-24 14:05:17 | [format198x-lha](https://crates.io/crates/format198x-lha) | 0.1.0 | 0 | LHA and LZH archives — dependency-free, no_std, panic-free listing and unpackin… |
+| 2026-12-24 14:06:31 | [tpm2cd](https://crates.io/crates/tpm2cd) | 1.9.6 | 0 | TPM-backed virtual OpenPGP card |
+| 2026-12-24 14:07:12 | [hereticus-kernel](https://crates.io/crates/hereticus-kernel) | 0.13.0 | 0 | Read the symbol tables that a Linux kernel image holds |
+| 2026-12-24 14:08:44 | [flight-host-wgpu-window](https://crates.io/crates/flight-host-wgpu-window) | 0.8.0-next.13701.d3… | 0 | Flight wgpu presentation on a caller-owned native window |
+| 2026-12-24 14:11:24 | [roder-durable](https://crates.io/crates/roder-durable) | 0.1.3 | 0 | Native checkpointed Roder turns and metered execution |
+| 2026-12-24 14:12:39 | [rodio-http-player](https://crates.io/crates/rodio-http-player) | 0.1.0 | 0 | Play audio from an HTTP URL with rodio: streaming decode, seek, position and en… |
+| 2026-12-24 14:13:46 | [holger-security-keys](https://crates.io/crates/holger-security-keys) | 4.5.0 | 0 | Security's question to a compartment, keys <name>, and the compartment's answer… |
+| 2026-12-24 14:14:11 | [tinto](https://crates.io/crates/tinto) | 0.1.0 | 0 | Terminal colours and styles for Rust strings: a drop-in replacement for the col… |
+| 2026-12-24 14:15:45 | [flight-glsl-to-wgsl](https://crates.io/crates/flight-glsl-to-wgsl) | 0.8.0-next.13701.d3… | 0 | Translate modern Vulkan-style GLSL shader source to WGSL |
+| 2026-12-24 14:16:31 | [nordisk-heimdall-pair-core](https://crates.io/crates/nordisk-heimdall-pair-core) | 0.1.0 | 0 | P3's pair core of Heimdall's graph filter: one reach pass for every thread star… |
+| 2026-12-24 14:18:45 | [flight-host-native-loop](https://crates.io/crates/flight-host-native-loop) | 0.8.0-next.13701.d3… | 0 | Caller-driven native event loops shared by SDL and winit windows |
+| 2026-12-24 14:18:45 | [laravel-storage-opendal](https://crates.io/crates/laravel-storage-opendal) | 0.1.0 | 0 | Custom storage disks for Laravel Rust: a filesystem driver trait and an Apache… |
 
 ## Data source
 

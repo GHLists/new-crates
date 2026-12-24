@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T13:22:34.246594Z,kestrel-code,0.8.0,0,0,https://github.com/adeyemiadekunle/kestrel,"Kestrel — blazing-fast universal Rust coding agent with Code Mode, TUI, WebAssembly core & Headless SDK"
+2026-12-24T13:22:36.625529Z,kestrel-sdk,0.8.0,0,0,https://github.com/adeyemiadekunle/kestrel,"Headless Rust SDK for embedding Kestrel into services, CI pipelines, and custom developer tools"
+2026-12-24T13:22:38.535667Z,kestrel-wasm,0.8.0,0,0,https://github.com/adeyemiadekunle/kestrel,WebAssembly (JS/TS) bindings for Kestrel browser and Edge integration
+2026-12-24T13:22:50.670265Z,usbpeek_cli,0.1.0,0,0,https://github.com/romixlab/usbpeek,"The usbpeek command: the USB tree and every descriptor of a device, for people and as JSON"
+2026-12-24T13:25:46.012649Z,rustgroovy-sema,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Resolves names and builds the tree that the interpreter runs (internal part of rustgroovy)
+2026-12-24T13:27:05.774063Z,moldette-expr,0.22.0,0,0,https://github.com/CharmingGroot/moldette,The expression language of moldette: typed expressions over the fields of a record
+2026-12-24T13:29:09.357594Z,rustflow_detect,0.26.0,0,0,https://github.com/meirdev/rustflow,Threshold alerts on flow traffic matched by rules
+2026-12-24T13:30:10.409476Z,hark-har,0.1.0,0,0,https://github.com/hypertext-instruments/hark,HAR file loading and the normalized model HARK rules read
+2026-12-24T13:30:11.05854Z,hark-syntax,0.1.0,0,0,https://github.com/hypertext-instruments/hark,"Lexer, parser and formatter for the HARK rule language"
+2026-12-24T13:30:12.79169Z,hark-compiler,0.1.0,0,0,https://github.com/hypertext-instruments/hark,Name resolution and type checking for HARK rules
+2026-12-24T13:30:14.0979Z,hark-engine,0.1.0,0,0,https://github.com/hypertext-instruments/hark,Evaluates compiled HARK rules against HAR files
+2026-12-24T13:30:16.33221Z,hark-rules,0.1.0,0,0,https://github.com/hypertext-instruments/hark,A rule language for matching HAR files
+2026-12-24T13:36:14.8109Z,rustgroovy-stdlib,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,The methods and properties of built-in classes (internal part of rustgroovy)
+2026-12-24T13:36:53.985833Z,smalloc-solana,0.2.1,0,0,https://github.com/sharmis-tp/smalloc,A small memory allocator for Solana programs
+2026-12-24T13:37:52.058488Z,hark-cli,0.1.0,0,0,https://github.com/hypertext-instruments/hark,Match HARK rules against HAR files
+2026-12-24T13:38:56.841329Z,nsp-patch,0.1.0,0,0,https://github.com/Vidpic/nsp-patch,"Create and apply patches for official updates of Switch games, from the player's own NSP"
+2026-12-24T13:40:45.971005Z,philia-onebot,0.0.1,0,0,https://github.com/TRSSo/philia-rs,OneBot v11 implementation and application protocol adapter for Philia
+2026-12-24T13:40:47.107086Z,philia-plugin,0.0.1,0,0,https://github.com/TRSSo/philia-rs,"Plugin framework, command router, middleware, and event hooks for Philia"
+2026-12-24T13:40:49.349004Z,philia-project,0.0.1,0,0,https://github.com/TRSSo/philia-rs,"Project configuration, discovery, and runtime manager for Philia"
+2026-12-24T13:41:39.378134Z,holger-store,0.1.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger: the account's ONE znippy. The account's process writes it (AccountStore), the server reads it (StoreView)."
+2026-12-24T13:42:59.58831Z,booking-core,0.4.1,0,0,https://github.com/manustik/booking-kit,"Headless, storage-agnostic booking kernel: availability, holds and reservations"
+2026-12-24T13:43:11.164212Z,booking-store-memory,0.4.1,0,0,https://github.com/manustik/booking-kit,"In-memory reference store for booking-core (tests, docs, examples)"
+2026-12-24T13:43:31.370668Z,booking-store-sqlite,0.4.1,0,0,https://github.com/manustik/booking-kit,"SQLite store for booking-core (single-node deployments, WAL, serialized writers)"
+2026-12-24T13:43:48.576723Z,booking-store-postgres,0.4.1,0,0,https://github.com/manustik/booking-kit,PostgreSQL store for booking-core with DB-enforced anti-overbooking
+2026-12-24T13:44:07.876559Z,reforge-lintian-program-headers,0.1.0,0,0,,"Parse saved readelf program headers into Debian Lintian segment flags, interpreter metadata and tool diagnostics."
+2026-12-24T13:44:10.370252Z,booking-http,0.4.1,0,0,https://github.com/manustik/booking-kit,Reference HTTP server (bookingd) and axum router for booking-core
+2026-12-24T13:44:38.155853Z,jiff-humanize,0.1.0,0,0,https://github.com/amjadiqbal/jiff-humanize,"Human-readable relative times and durations for jiff: ""3 hours ago"", ""in 2 days"", ""1 year and 2 months"". Parts, short forms, rounding, pluggable locales, no_std + alloc."
+2026-12-24T13:44:44.743998Z,rustcrawl-native,2026.12.24,0,0,https://github.com/RustXNG/RustCrawl,"Zero-DOM C11 + x86_64 AVX2/FMA/POPCNT/BMI1 HTML-to-Markdown, metadata, and hashing engine"
+2026-12-24T13:45:13.156218Z,rustcrawl-engine,2026.12.24,0,0,https://github.com/RustXNG/RustCrawl,"Zero-DOM crawling, SSRF-safe fetching, discovery, diffing, PDF extraction, and streaming run engine for RustCrawl"
+2026-12-24T13:45:43.889429Z,rustcrawl,2026.12.24,0,0,https://github.com/RustXNG/RustCrawl,"Zero-DOM streaming web crawler, Markdown extractor, HTTP/SSE/NDJSON API, Firecrawl /v1 adapter, and MCP server"
+2026-12-24T13:45:45.021945Z,holbench,0.0.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger 4's serving bench: the Rust type in process, cold, and served by the holger program, over synthetic and real crates."
+2026-12-24T13:45:45.163006Z,flight-media-mixer,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,Software audio mixer shared by Flight's native audio device hosts
+2026-12-24T13:45:49.545528Z,flight-media-openal,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Opt-in OpenAL Soft audio engine for flight-media, loaded at run time"
+2026-12-24T13:45:54.720434Z,flight-host-gstreamer-codecs,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Opt-in H.264, H.265 and AAC stream decoders backed by an installed GStreamer, loaded at run time"
+2026-12-24T13:46:48.861513Z,rustgroovy-interp,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Runs resolved scripts (internal part of rustgroovy)
+2026-12-24T13:47:12.823004Z,ripencli,2.1.0,0,0,https://github.com/yusifaliyevpro/ripen,"Interactive dependency updater for npm, pnpm, yarn, and bun"
+2026-12-24T13:50:01.006186Z,reforge-lintian-hashbang,0.1.0,0,0,,"Inspect Debian package script bytes for Lintian hashbang, env wrapper, interpreter and shell metadata without file access."
+2026-12-24T13:50:42.938726Z,bald-zeroed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T13:50:43.819501Z,bald-wasm-reloc-sections,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T13:50:53.990058Z,holger-plain-entries,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"The c-scape entries our forks call (landlock, socket2, signal-hook-registry), for Holger built with the default rustc on the host's C library. Off on reyra, where reyra's c-scape gives them."
+2026-12-24T13:51:44.661249Z,holger-router,0.1.0,0,0,https://git.gunnar.rs/nordisk/holger,"Old Holger's FastRoutes for Holger 4: one key to one object in a table that is never changed, swapped whole; and the account's quarantine set of content ids, swapped the same way."
+2026-12-24T13:52:19.471643Z,holger-security,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's security, one global functional module: the judging of every security check (Cve, Malware, License, an application's reach) as pure functions over a package's facts, the data at one generati…"
+2026-12-24T13:53:25.997524Z,half-and-half-prompts,0.1.0,0,0,,Prompt deck and picker for the Half & Half blind split-canvas drawing game.
+2026-12-24T13:53:55.18671Z,holger-flow,0.1.0,0,0,https://git.gunnar.rs/nordisk/holger,"An account's RON, instantiated: its repositories, the arrows between them, the roots with their execution order, and the account's quarantine list."
+2026-12-24T13:55:39.568548Z,laravel-soft-deletes,0.1.0,0,0,https://github.com/amjadiqbal/laravel-soft-deletes,"Soft deletes for Laravel Rust models: deleted_at, trashed(), restore, force_delete, with_trashed / without_trashed / only_trashed, events, veto hooks, mass writes and pruning."
+2026-12-24T13:56:01.288927Z,philia-rs,0.0.1,0,0,https://github.com/TRSSo/philia-rs,Philia universal chat application interface standard and Rust implementation
+2026-12-24T13:57:23.539168Z,rustgroovy,0.1.4,0,0,https://github.com/emirfaruktopal/rustgroovy,Runs Groovy scripts without a JVM
+2026-12-24T13:57:28.248245Z,holger-types,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's package types (v4.1 step 1c): the one table of the build's package types (Types), out of holger-account so that the server names it without the account's crate. A crate of its own, never hol…"
+2026-12-24T13:58:59.936302Z,mg15,0.3.0,0,0,https://github.com/filippofinke/mg15,Dependency-free Rust + Metal inference engine for Muse Glimmer 1.5 30B on Apple silicon
+2026-12-24T14:05:17.793111Z,format198x-lha,0.1.0,0,0,https://github.com/format198x/format198x,"LHA and LZH archives — dependency-free, no_std, panic-free listing and unpacking, with every checksum verified."
+2026-12-24T14:06:31.857618Z,tpm2cd,1.9.6,0,0,https://github.com/puavo-org/tpm2-library,TPM-backed virtual OpenPGP card
+2026-12-24T14:07:12.864923Z,hereticus-kernel,0.13.0,0,0,https://github.com/wc0x2b/hereticus,Read the symbol tables that a Linux kernel image holds
+2026-12-24T14:08:44.483309Z,flight-host-wgpu-window,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,Flight wgpu presentation on a caller-owned native window
+2026-12-24T14:11:24.345661Z,roder-durable,0.1.3,0,0,https://github.com/RoderAI/roder,Native checkpointed Roder turns and metered execution
+2026-12-24T14:12:39.714407Z,rodio-http-player,0.1.0,0,0,https://github.com/verylovestars/rodio-http-player,"Play audio from an HTTP URL with rodio: streaming decode, seek, position and end events"
+2026-12-24T14:13:46.914646Z,holger-security-keys,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Security's question to a compartment, keys <name>, and the compartment's answer: the keys of a package and of every file in it. What the compartment's program takes of security, and nothing more."
+2026-12-24T14:14:11.104751Z,tinto,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/tinto,"Terminal colours and styles for Rust strings: a drop-in replacement for the colored crate 3.1.1 with the same API and output bytes, formatting without allocation."
+2026-12-24T14:15:45.242828Z,flight-glsl-to-wgsl,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,Translate modern Vulkan-style GLSL shader source to WGSL
+2026-12-24T14:16:31.566293Z,nordisk-heimdall-pair-core,0.1.0,0,0,https://gunnar.rs/nordisk/heimdall,"P3's pair core of Heimdall's graph filter: one reach pass for every thread start with entry-set masks, usable pairs, predecessors, fan-out, refusal rows grouped by cause and the census, over integer…"
+2026-12-24T14:18:45.075786Z,flight-host-native-loop,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,Caller-driven native event loops shared by SDL and winit windows
+2026-12-24T14:18:45.602066Z,laravel-storage-opendal,0.1.0,0,0,https://github.com/amjadiqbal/laravel-storage-opendal,"Custom storage disks for Laravel Rust: a filesystem driver trait and an Apache OpenDAL adapter that exposes Azure Blob, GCS, R2, B2, SFTP, FTP, WebDAV, Dropbox, Google Drive and 40+ more services as…"
