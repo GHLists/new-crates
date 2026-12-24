@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T04:24:11.54138Z,knotwork,0.0.0,0,0,,Knotwork tools for designing Celtic knotwork (placeholder)
+2026-12-24T04:24:14.469003Z,knotwork-core,0.0.0,0,0,,Core data model and topology for Celtic knotwork (placeholder)
+2026-12-24T04:24:19.712496Z,cctag-core,0.1.0,0,0,https://github.com/Norman-Francois/cctag-rs,Unofficial pure-Rust port of the CCTag concentric fiducial marker detector
+2026-12-24T04:24:33.075024Z,cctag-cli,0.1.0,0,0,https://github.com/Norman-Francois/cctag-rs,Command-line interface for the CCTag Rust detector
+2026-12-24T04:25:26.234327Z,anna,0.1.0,0,0,https://github.com/LupumLabs/lupum,Bounded line reading and crash-safe log recovery without I/O
+2026-12-24T04:25:51.088689Z,hitari-core,0.3.0,0,0,https://github.com/hardbyte/hitari,"What Hītari's libraries share: which overrides are in force, and what they cover"
+2026-12-24T04:25:54.666051Z,hitari-control,0.3.0,0,0,https://github.com/hardbyte/hitari,"Checks overrides, tells services about them, and shows what they did"
+2026-12-24T04:25:56.081711Z,hitari-tracing,0.3.0,0,0,https://github.com/hardbyte/hitari,"Changes the levels of a running service's logs and traces for a while, without a restart"
+2026-12-24T04:30:11.718824Z,json-splat,0.2.0,0,0,https://github.com/pkoppstein/json-splat,"Splat (stream the top-level items of) JSON arrays and objects, losslessly and economically"
+2026-12-24T04:31:04.721672Z,rust-convex,0.1.1,0,0,https://github.com/markmals/rust-convex,"Typed Convex function calls for Rust, generated from a backend contract"
+2026-12-24T04:31:51.018164Z,knotwork-geom,0.0.0,0,0,,Strand and ribbon geometry for Knotwork (placeholder)
+2026-12-24T04:33:40.443582Z,tool-judge,0.1.0,0,0,https://github.com/SuperInstance/tool-judge-rust,"Deterministic command-permission rails for agents: patterns in, verdicts out, no model involved."
+2026-12-24T04:38:17.711507Z,entailkit,0.1.0,0,0,https://github.com/Blackcat-Informatics/entailkit,Logic engine for fourth-order entailment that subsumes Datalog and Prolog
+2026-12-24T04:38:25.561639Z,flazsh-highlight,0.2.3,0,0,https://github.com/ningsuhen/flazsh,zsh-aware syntax highlighting spans for the flazsh daemon
+2026-12-24T04:38:26.537728Z,flazsh-metrics,0.2.3,0,0,https://github.com/ningsuhen/flazsh,"Daemon metric snapshots over time, and the privacy-safe dashboard model built from them"
+2026-12-24T04:38:27.925544Z,flazsh-hints,0.2.3,0,0,https://github.com/ningsuhen/flazsh,"Failure hints for flazsh: what went wrong, and the fix, after a command fails"
+2026-12-24T04:41:50.319272Z,knotwork-geometry,0.0.0,0,0,,Geometry for Celtic knotwork designs (placeholder)
+2026-12-24T04:42:31.501633Z,ikarita-reader-python,0.1.0-alpha.23,0,0,https://github.com/ikarita-dev/ikarita,"The Python reader: the Django, FastAPI and Flask apps, the packages and the scripts of a repository, their folders and files, and the imports between them."
+2026-12-24T04:42:31.535633Z,kalmar-io,0.2.0,0,0,https://github.com/roanbrasil/kalmar,Pure-Rust CSV/JSONL data loading and saving for Kalmar
+2026-12-24T04:42:33.606666Z,kalmar-text,0.2.0,0,0,https://github.com/roanbrasil/kalmar,"Lightweight text processing, TF-IDF, BM25, and RAG chunking for Kalmar"
+2026-12-24T04:42:35.600125Z,kalmar-ts,0.2.0,0,0,https://github.com/roanbrasil/kalmar,"Time series smoothing, forecasting, and anomaly detection for Kalmar"
+2026-12-24T04:45:22.015669Z,kernel-mcp,0.4.0,0,0,https://gitlab.com/jarkkojs/kernel-mcp,"Shared CLI, MCP transports and HTTP client for Linux kernel review tools"
+2026-12-24T04:47:49.606351Z,kalmar-notebook,0.2.0,0,0,https://github.com/roanbrasil/kalmar,Git-friendly Markdown executable notebook parser for Kalmar and AIDE Studio
+2026-12-24T04:48:39.52149Z,qprobe,0.1.0,0,0,https://github.com/SuperInstance/qprobe-rust,"Question-grid calibration for software artifacts: content-addressed questions, FNV-1a-64 hash-chained receipts, and exact Beta-Bernoulli judge passports with fail-closed gates."
+2026-12-24T04:51:52.832692Z,knotwork-render,0.0.0,0,0,,SVG and raster rendering for Knotwork (placeholder)
+2026-12-24T04:52:37.536279Z,BREP_engineering,0.1.0,0,0,https://github.com/mmiscool/next.BREP.io_RUST_BREP_KERNEL,Engineering reference dimensions and formulas for next.BREP.io.
+2026-12-24T04:52:47.157603Z,hd_lsp,0.0.13,0,0,https://github.com/HerringtonDarkholme/hd-lang,"The language server's core: LSP requests to responses over a source overlay and the driver's analysis, with no I/O (hd compiler internals, no stable API; install `hd-lang`)"
+2026-12-24T04:54:55.15271Z,weaft-hosts,0.2.0-rc.1,0,0,https://github.com/doctormozg/weaft,Host capability registry shared by weaft and weaft-lint.
+2026-12-24T04:55:06.292392Z,weaft-lint,0.2.0-rc.1,0,0,https://github.com/doctormozg/weaft,Lint host-native coding-agent files.
+2026-12-24T04:55:21.340275Z,weaft-core,0.2.0-rc.1,0,0,https://github.com/doctormozg/weaft,"Core library for weaft: parse, compile, and lint agent skills/subagents."
+2026-12-24T04:55:30.598954Z,weaft-targets,0.2.0-rc.1,0,0,https://github.com/doctormozg/weaft,Target backends for weaft: emit host-specific skill and subagent files.
+2026-12-24T04:55:50.987032Z,weaft-cli,0.2.0-rc.1,0,0,https://github.com/doctormozg/weaft,"weaft command-line interface: init, build, lint, tokens, targets, preview."
+2026-12-24T05:00:42.73083Z,nmea-journal,0.1.0,0,0,https://github.com/SuperInstance/nmea-journal,"Single-writer append-only JSONL journal with crash recovery (seq is truth), plus a hand-rolled, checksum-verified NMEA 0183 parser for GGA, DBT, DPT, MWV and XDR."
+2026-12-24T05:01:50.515496Z,knotwork-format,0.0.0,0,0,,Document formats for Knotwork (placeholder)
+2026-12-24T05:03:48.840111Z,protocol-ssh,0.1.0,0,0,https://github.com/cryptoxide-org/protocol-ssh,sans-io implementation of the SSH 2.0 protocol (client and server)
+2026-12-24T05:09:12.804294Z,ag-codes,0.1.0,0,0,https://github.com/nanithefkuc/ag-codes,"Algebraic geometry codes C_L(D, G) and C_Omega(D, G) over finite fields: genus-0 GRS adaptation, multipoint curves, recursive towers, encoding, erasure recovery, ECP, Feng-Rao, GS, and KV decoding"
+2026-12-24T05:09:15.279507Z,bald-shared-prefix,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T05:09:18.701582Z,bald-elf-replace-pointers-debug,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T05:09:22.191845Z,bald-input-cache-image,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T05:09:25.895088Z,bald-layout-script-orphan-inserts,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T05:09:28.609315Z,bald-macho-atom-lookup,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T05:11:50.995165Z,knotwork-fab,0.0.0,0,0,,Fabrication and print exports for Knotwork (placeholder)
+2026-12-24T05:12:01.53875Z,sinew-crew,0.2.1,0,0,https://github.com/roanbrasil/sinew,Runtime-independent team coordination and human review for Rust agents
+2026-12-24T05:12:07.254681Z,sinew-macros,0.2.1,0,0,https://github.com/roanbrasil/sinew,"Procedural macros for Sinew: #[sinew::tool], #[derive(State)] and compile-time checked prompt! templates"
+2026-12-24T05:15:24.211111Z,mold-coff-x86_64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its PE/COFF linker for x86_64"
+2026-12-24T05:15:34.702094Z,mold-elf-arm32,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for arm32"
+2026-12-24T05:15:42.159274Z,mold-elf-arm32be,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for arm32be"
+2026-12-24T05:15:49.210247Z,mold-elf-arm64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for arm64"
+2026-12-24T05:15:56.126569Z,mold-elf-arm64be,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for arm64be"
+2026-12-24T05:16:07.961281Z,omega-cognitive-core,6.0.0,0,0,https://github.com/4jb5nkddkb-dot/omega-cognitive-kernel,"Portable no_std + alloc safety, contract, crypto, and anti-drift core for Omega Cognitive Kernel"
+2026-12-24T05:16:09.554686Z,omega-cognitive-agent,6.0.0,0,0,https://github.com/4jb5nkddkb-dot/omega-cognitive-kernel,"v6.0 Bounded Autonomous Agent engine (AutonomyPolicy, signed AutonomyLease, PlanGraph) for Omega Cognitive Kernel"
+2026-12-24T05:16:11.285715Z,omega-cognitive-cli,6.0.0,0,0,https://github.com/4jb5nkddkb-dot/omega-cognitive-kernel,"v6.0 Bounded Autonomous Agent CLI (contract inspection, autonomy gate checks, PlanGraph validation)"
+2026-12-24T05:17:34.505247Z,sinew-tools,0.2.1,0,0,https://github.com/roanbrasil/sinew,"Built-in tools for Sinew agents: web search, web fetch, Wikipedia, calculator, date/time, HTTP requests and e-mail, one cargo feature per family"
+2026-12-24T05:18:26.631133Z,helixexpr,0.1.2,0,0,https://github.com/wang-q/helixexpr,An embeddable expression language for structured data and the hxe command for TSV files
