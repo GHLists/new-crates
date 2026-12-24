@@ -1,0 +1,85 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T14:18:59.778998Z,rostfrei-discord-vault,1.2.0,0,0,https://github.com/ynb-apt/rostfrei,Encrypted login storage for the Rostfrei Discord client; the key stays in the system's key store
+2026-12-24T14:19:31.458702Z,rostfrei-discord-core,1.2.0,0,0,https://github.com/ynb-apt/rostfrei,"Discord protocol (REST and gateway) of the unofficial Rostfrei client, without telemetry"
+2026-12-24T14:20:02.041766Z,rostfrei-discord-voice,1.2.0,0,0,https://github.com/ynb-apt/rostfrei,"Voice and video calls of the Rostfrei Discord client: gateway, RTP, end-to-end encryption (DAVE) and audio"
+2026-12-24T14:21:09.997317Z,bald-pe-archive-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T14:21:13.334091Z,bald-pe-placements,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T14:22:26.412573Z,rostfrei-discord-client,1.2.0,0,0,https://github.com/ynb-apt/rostfrei,"Rostfrei – a fast, privacy-friendly and unofficial Discord client for the desktop"
+2026-12-24T14:23:06.297948Z,rusty-baileys,0.1.0,0,0,,"A full-featured Rust WhatsApp Web bot library modeled after @whiskeysockets/baileys, powered by whatsapp-rust."
+2026-12-24T14:23:32.610206Z,pathlamp-command,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"Command registry, dispatcher and event bus of the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:23:38.081924Z,pathlamp-fs,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"Link target resolution on disk for the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:23:42.689845Z,pathlamp-keymap,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"Key binding profiles and lookup for the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:23:46.726909Z,pathlamp-platform,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"Platform abstraction of the pathlamp viewer: signals, terminal control, clipboard, local IPC and runtime directories. Internal crate of the pathlamp viewer: no stable API, may change in any release;…"
+2026-12-24T14:23:51.570553Z,pathlamp-text,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"Text handling for the pathlamp viewer: lines, columns, graphemes and widths. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:26:39.373275Z,holger-compartment-loop,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's compartment loop: one question read, answered by the package type's own object as its bytes come, the answer written back. What the program holger-compartment runs, and nothing of the server…"
+2026-12-24T14:29:42.567143Z,tuidom-macros,0.1.0,0,0,https://github.com/norpie/tuidom,Macros for the tuidom terminal UI engine
+2026-12-24T14:29:43.350323Z,tuidom-ui-macros,0.1.0,0,0,https://github.com/norpie/tuidom,Framework-level macros for tuidom-ui (view!)
+2026-12-24T14:29:46.742255Z,tuidom,0.1.0,0,0,https://github.com/norpie/tuidom,A DOM-based terminal UI library for Rust
+2026-12-24T14:29:49.41534Z,tuidom-ui,0.1.0,0,0,https://github.com/norpie/tuidom,Reactive signal runtime and view layer for tuidom
+2026-12-24T14:29:51.698809Z,tuidom-components,0.1.0,0,0,https://github.com/norpie/tuidom,"Opinionated, themed components for tuidom"
+2026-12-24T14:33:48.789881Z,kurogane-wgpu,0.0.6-beta.2,0,0,https://github.com/0x48piraj/kurogane,Offscreen Kurogane browsers as wgpu textures
+2026-12-24T14:33:49.602299Z,kurogane-winit,0.0.6-beta.2,0,0,https://github.com/0x48piraj/kurogane,Offscreen Kurogane browsers in winit windows
+2026-12-24T14:33:57.125963Z,pathlamp-ext,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"User commands as external programs for the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:36:28.747095Z,pask-cli,0.1.0,0,0,https://github.com/sundy-li/pskills,"Ask several web AI search engines (元宝, 秘塔, 智谱, Kimi, Kagi, ChatGPT, Gemini) at once, side by side in the terminal"
+2026-12-24T14:36:35.696907Z,holger-modgunn,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's Modgunn data: one shared read-only directory of sealed, versioned znippy files (OSV's advisories as modgunn's feed, root-signed), a version named by its generation and BLAKE3. The directory…"
+2026-12-24T14:38:03.845244Z,indexall,0.0.0,0,0,https://github.com/antikkorps/sourcier,"Keeps passages and ranks them for a query of words, by a formula written down, with no dependency. Early stage: nothing to use yet."
+2026-12-24T14:38:25.886312Z,photo-merge-layout,0.1.0,0,0,https://github.com/framekit-lab/photo-merge-layout-rs,"Zero-dependency Rust math utilities for photo merge layout: 300 DPI print size checks, safe aspect-ratio cropping, head-scale alignment, side-by-side placement coordinates, and background luminance c…"
+2026-12-24T14:38:34.294152Z,zepa-sdk,0.2.0,0,0,https://github.com/ZepaLang-Dev/zepa-sdk-rust,Rust SDK + AI-agent tool SDK for the Zepa programming language CLI
+2026-12-24T14:41:11.500446Z,tuidom-router,0.1.0,0,0,https://github.com/norpie/tuidom,Layout chains for tuidom-ui: shells that stay mounted across navigation
+2026-12-24T14:42:51.136521Z,roder-a2ui,0.1.1,0,0,https://github.com/RoderAI/roder,Native GPUI surfaces for CopilotKit v2 A2UI operations
+2026-12-24T14:44:02.46966Z,pathlamp-config,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"The typed options registry of the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:44:35.066721Z,reforge-lintian-substvars,0.1.0,0,0,,Preview Lintian diagnostics for hardcoded libc relationships and misplaced misc:Pre-Depends in Debian control templates.
+2026-12-24T14:44:54.874612Z,cokuyo,0.2.0,0,0,https://github.com/Cokuyo/cokuyo-rust,"Client of the Cokuyo SCADA platform: follow, read and write the variables of a plant, and administer it."
+2026-12-24T14:45:36.187948Z,reforge-dh-hook-dispatch,0.1.0,0,0,,"Trace Debian dh override and before or after hook dispatch, forwarded options and pending binary packages."
+2026-12-24T14:45:57.835227Z,ruin-css,0.216.0,0,0,https://github.com/Azazel-Labs/Ruin,"Part of Ruin, a fast UI system styled with HTML and CSS conventions: its markup and CSS readers and the cascade. Depend on ruin, which brings it in."
+2026-12-24T14:46:06.505656Z,tpt-telos-prove,0.3.0,0,0,https://github.com/tpt-solutions/tpt-telos,Standalone contradiction-checker binary: prove named constraint groups consistent/contradictory without a .telos source file
+2026-12-24T14:46:24.93103Z,ruin-layout,0.216.0,0,0,https://github.com/Azazel-Labs/Ruin,"Part of Ruin, a fast UI system styled with HTML and CSS conventions: its layout, its text and the shapes its effects draw. Depend on ruin, which brings it in."
+2026-12-24T14:46:33.667746Z,tpt-telos-uir-bridge,0.3.0,0,0,https://github.com/tpt-solutions/tpt-telos,TPT-UIR prover bridge: proves memory-allocation bounds of TPT-UIR regions with tpt-telos' SMT core (Phase 4 of tpt-uir)
+2026-12-24T14:46:42.435514Z,ruin-paint,0.216.0,0,0,https://github.com/Azazel-Labs/Ruin,"Part of Ruin, a fast UI system styled with HTML and CSS conventions: its display lists, its CPU renderer, 3D views, Lottie and images. Depend on ruin, which brings it in."
+2026-12-24T14:46:45.330411Z,holger-feature-security,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's security as a feature of the engine (D108): the words Cve, Malware, License and Provenance, its rows, its group in the server's store and its verbs, claimed through the engine's Feature trai…"
+2026-12-24T14:47:14.802231Z,reforge-reprotest-env,0.1.1,0,0,,Reproduce the removed and changed environment entries in Debian reprotest build diagnostics.
+2026-12-24T14:50:26.444732Z,skillguard,0.1.6,0,0,https://github.com/duc99nd/skillguard,"Fast static security scanner for AI Agent Skills (SKILL.md, AGENTS.md, CLAUDE.md) and MCP server configurations."
+2026-12-24T14:52:06.367987Z,tuidom-charts,0.1.0,0,0,https://github.com/norpie/tuidom,"Charts for tuidom, drawn into canvas buffers"
+2026-12-24T14:52:12.349538Z,unsetsox-core,0.1.0,0,0,https://github.com/rc0900989-rgb/unsetsox,"Pure-Rust, zero-C-dependency, #![forbid(unsafe_code)] audio DSP and codec engine for unsetsox"
+2026-12-24T14:52:28.248298Z,unsetsox,0.1.0,0,0,https://github.com/rc0900989-rgb/unsetsox,"Pure-Rust, zero-C-dependency CLI rewrite of SoX (unsetsox & unsetsoxi)"
+2026-12-24T14:52:29.789959Z,domain-expiry,0.1.0,0,0,https://github.com/velunor-dev/domain-expiry,"Asks the registry when a domain expires, over RDAP or WHOIS, and never guesses a date"
+2026-12-24T14:53:53.081291Z,gh-starry,0.5.0,0,0,https://github.com/subhatav/gh-starry,A fast and lean TUI in Rust for organizing GitHub Star lists.
+2026-12-24T14:54:08.190698Z,pathlamp-model,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"The document model of the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T14:56:36.505949Z,holger-words,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's shared words and the account book (v4.1 steps 1b, 1c): what the server, an account and the modules all say and read (Holger's rights, who asks, the account's no, an account's id, a kept grap…"
+2026-12-24T14:59:31.958623Z,nebula-leptos,0.0.0-wip,0,0,https://github.com/nebula-rs/leptos,Component library for Leptos with token-based themes — what Quasar is to Vue (work in progress — placeholder release)
+2026-12-24T14:59:35.058919Z,nebula-press,0.0.0-wip,0,0,https://github.com/nebula-rs/press,VitePress-style documentation sites built with Leptos and nebula-leptos (work in progress — placeholder release)
+2026-12-24T14:59:38.412997Z,nebula-press-build,0.0.0-wip,0,0,https://github.com/nebula-rs/press,"Build-time side of nebula-press: Markdown (comrak) to Leptos code, run from `build.rs` (work in progress — placeholder release)"
+2026-12-24T14:59:41.270388Z,nebula-press-llms,0.0.0-wip,0,0,https://github.com/nebula-rs/press,"nebula-press build plugin: llms.txt, llms-full.txt and a Markdown copy of each page (work in progress — placeholder release)"
+2026-12-24T14:59:44.629725Z,nebula-press-okf,0.0.0-wip,0,0,https://github.com/nebula-rs/press,nebula-press build plugin: the site as an Open Knowledge Format (OKF) bundle (work in progress — placeholder release)
+2026-12-24T15:00:19.687052Z,roder-ext-bedrock,0.1.3,0,0,https://github.com/RoderAI/roder,Agentic software development tools and SDKs for Roder.
+2026-12-24T15:02:55.121889Z,chainette,0.0.1,0,0,https://github.com/CharmingGroot/chainette,Correlate classified events into incidents and rank their likely root causes
+2026-12-24T15:04:00.219282Z,nebula-native,0.0.0-wip,0,0,https://github.com/nebula-rs/native,"Native runtime for Leptos apps built on wry/tao, with a Rust-to-Rust bridge via server functions (work in progress — placeholder release)"
+2026-12-24T15:04:18.738493Z,pathlamp-search,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"In-document matching for the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T15:04:47.890777Z,tent-gen,0.5.1,0,0,https://github.com/dope-rs/tent,Macros for templates and styles
+2026-12-24T15:05:21.525059Z,roder-app-client,0.2.2,0,0,https://github.com/RoderAI/roder,Agentic software development tools and SDKs for Roder.
+2026-12-24T15:06:38.889281Z,holger-account,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's accounts (4.0): the account book and the account. An account is one customer of a server; its people and their rights are edda's (edda-accounts, the model Gunnar uses), its repositories are…"
+2026-12-24T15:08:21.358049Z,kitchen-ergo-calc,0.1.0,0,0,https://github.com/metricgrid-lab/kitchen-ergo-calc-rs,"Zero-dependency Rust library for residential kitchen ergonomics and preliminary layout checks using imperial units (inches and feet): work triangle, island aisle clearance, countertop overhang limits…"
+2026-12-24T15:10:36.040571Z,bald-eh-frame-collect,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T15:10:37.811611Z,bald-reloc-scan-x86-64-imports,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T15:10:48.995505Z,lambdaorm-schemas,0.2.0,0,0,https://github.com/lambda-orm/lambdaorm-rust,"The λORM schemas of known products (Keycloak, Grafana, Odoo, …): their entities, mappings and example queries, inside the binary"
+2026-12-24T15:12:19.091049Z,roder-durable-worker,0.1.2,0,0,https://github.com/RoderAI/roder,Host-controlled durable inference and remote tool dispatch
+2026-12-24T15:12:36.899895Z,verim,0.1.0,0,0,https://github.com/Latias94/baryx,"Zero-dependency, no_std, cross-platform bit-exact deterministic math, wide SIMD, FP control guard, and netcode quantization."
+2026-12-24T15:12:53.863627Z,baryx-foundation,0.1.0,0,0,https://github.com/Latias94/baryx,"Deterministic math and SIMD re-exports, Bvh4, PagedCowVec, IdPool, and hashing primitives for Baryx."
+2026-12-24T15:13:09.231082Z,baryx-core,0.1.0,0,0,https://github.com/Latias94/baryx,"Dimension-agnostic orchestration, SolverSets, 32-color ConstraintGraph, scheduler, and CoW rollback core for Baryx."
+2026-12-24T15:13:14.009671Z,cowboy-agent,0.0.0,0,0,https://github.com/cowboyinc,Reserved for Cowboy's Rust agent library.
+2026-12-24T15:13:21.113401Z,mv_impl_macro,0.1.0,0,0,,a macro to implement multiversioning on self functions
+2026-12-24T15:13:28.215915Z,baryx-geom2d,0.1.0,0,0,https://github.com/Latias94/baryx,"Stateless 2D collision geometry, SAT/GJK, ChainSegment ghost cones, and StaticScene2d for Baryx."
+2026-12-24T15:13:50.194798Z,baryx-2d,0.1.0,0,0,https://github.com/Latias94/baryx,"2D rigid-body physics engine built on Baryx core, TGS Soft wide SIMD, and Two-Tier CoW rollback."
+2026-12-24T15:14:06.401688Z,baryx-geom3d,0.1.0,0,0,https://github.com/Latias94/baryx,"Stateless 3D collision geometry, Zero-EPA SIMD SAT, Shrunken-Core GJK/EPA, ActiveEdges TriMesh, and StaticScene3d."
+2026-12-24T15:14:29.675694Z,pathlamp-highlight,0.1.0,0,0,https://github.com/andreaskalin/pathlamp,"Syntax highlighting for the pathlamp viewer. Internal crate of the pathlamp viewer: no stable API, may change in any release; install `pathlamp` instead."
+2026-12-24T15:16:43.074381Z,holger-account-security,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Security's part in an account's process (v4.1 step 1b): its word at its door in a compartment, the take of Modgunn data. The server's and the starter's part is holger-server-security; the feature `se…"
+2026-12-24T15:16:48.28981Z,ferrikit-compose,0.7.0,0,0,https://github.com/whispem/ferrikit,Meta-estimators of ferrikit: sklearn.pipeline so far.
+2026-12-24T15:17:27.773571Z,ps-brush-parser,0.1.0,0,0,https://github.com/pathscale/ps-brush-parser,POSIX/bash shell tokenizer and parser (PathScale fork of brush-parser)
+2026-12-24T15:20:09.91966Z,roder-gpui,0.1.89,0,0,https://github.com/RoderAI/roder,"Roder Flash, the native GPUI workspace for Roder threads"
+2026-12-24T15:21:06.83481Z,cargo-pluck,0.4.0,0,0,https://github.com/kyroco/pluck-rust,"Shows which tests check which function, and fails a test that never runs the function it names."
+2026-12-24T15:21:07.48575Z,pluck-rust,0.4.0,0,0,https://github.com/kyroco/pluck-rust,"A test names the function it checks, and cargo pluck fails it if that function never runs."
+2026-12-24T15:21:37.72988Z,blessh,0.0.0,0,0,https://github.com/lomalkin/blessh,SSH over Bluetooth Low Energy: placeholder for the blessh program
+2026-12-24T15:21:40.055249Z,blessh-core,0.0.0,0,0,https://github.com/lomalkin/blessh,SSH over Bluetooth Low Energy: placeholder for the protocol core of blessh
+2026-12-24T15:21:42.216168Z,blessh-ble,0.0.0,0,0,https://github.com/lomalkin/blessh,SSH over Bluetooth Low Energy: placeholder for the Bluetooth layer of blessh
+2026-12-24T15:21:44.491691Z,blessh-server,0.0.0,0,0,https://github.com/lomalkin/blessh,SSH over Bluetooth Low Energy: placeholder for the server of blessh
+2026-12-24T15:21:46.648576Z,blessh-client,0.0.0,0,0,https://github.com/lomalkin/blessh,SSH over Bluetooth Low Energy: placeholder for the client of blessh
