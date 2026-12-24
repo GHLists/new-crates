@@ -1,0 +1,55 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T09:24:15.003157Z,akio-dtls,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: sans-io DTLS 1.2 (RFC 6347) and DTLS 1.3 (RFC 9147) client and server with DTLS-SRTP (RFC 5764), connection IDs, PSKs, session resumption and fingerprint verification, on akio-crypto…"
+2026-12-24T09:26:01.077026Z,cro2,0.1.0,0,0,,Modern PASC/MP1 encoder designed for the Digital Compact Cassette
+2026-12-24T09:26:52.127507Z,nornir-mimir-print,0.1.0,0,0,https://git.gunnar.rs/nordisk/nornir,"Writes every Rust file of a set back from X.gar alone (plain mode): a function per syntax kind writes the fixed tokens around the node's children; names, literals, comments and macro tokens come from…"
+2026-12-24T09:27:04.256747Z,rustgeek-kafka,1.1.0,0,0,https://github.com/brothergiez/rustgeek,Kafka producer and consumer for the RustGeek framework
+2026-12-24T09:27:25.349332Z,yog-worker-channel,0.1.0,0,0,https://github.com/F000NKKK/Yog-Mod-Loader,Private local asynchronous IPC channels for Yog toolchain services.
+2026-12-24T09:31:08.250632Z,useshoal,0.3.3,0,0,https://github.com/shoalHQ/sdk,Give each of your AI agents its own computer.
+2026-12-24T09:32:41.723798Z,vecanim-rig,0.2.0,0,0,https://github.com/honsunrise/vecanim,"Pure-Rust no_std 2D rigging, parameter keyform blending, warp deformers, and spring physics for vecanim"
+2026-12-24T09:32:48.078438Z,vecanim-mesh,0.2.0,0,0,https://github.com/honsunrise/vecanim,Pure-Rust no_std 2D textured triangle mesh rasterizer and unified rigged puppet renderer for vecanim
+2026-12-24T09:33:23.209716Z,vecanim-c,0.2.0,0,0,https://github.com/honsunrise/vecanim,"C99/C++11 FFI static library for vecanim supporting zero-alloc bare-metal MCU Flash streaming, full vector/Lottie compositing, and interactive 2D rigged characters"
+2026-12-24T09:34:16.1629Z,akio-ebpf,1.0.0,0,0,https://github.com/lesismal/akio,akio acceleration: SO_REUSEPORT steering (classic BPF / eBPF) and a sockmap relay
+2026-12-24T09:39:00.229472Z,felo-protocol,0.1.0,0,0,https://github.com/wangtao94/felo,"Data contracts for felo commands, events, and session snapshots"
+2026-12-24T09:39:24.711685Z,pk-payments,0.1.0,0,0,https://github.com/amjadiqbal/pk-payments,"Unofficial JazzCash and Easypaisa (Easypay) payments for Rust: hosted checkout, signed callbacks, wallet debit, status inquiry, refunds. Integer paisa, no floats. Optional Laravel Rust integration."
+2026-12-24T09:39:47.301848Z,mengjingji,0.1.0,0,0,,Software developed by Mengjingji
+2026-12-24T09:39:58.734324Z,felo-core,0.1.0,0,0,https://github.com/wangtao94/felo,"Agent harness runtime for model streaming, approvals, and tool execution"
+2026-12-24T09:40:43.250624Z,felo-tools,0.1.0,0,0,https://github.com/wangtao94/felo,"Built-in file, search, and shell tools for the felo agent harness"
+2026-12-24T09:41:02.04738Z,felo,0.1.0,0,0,https://github.com/wangtao94/felo,Embeddable agent harness with a data protocol and optional built-in tools
+2026-12-24T09:41:31.700092Z,felo-cli,0.1.0,0,0,https://github.com/wangtao94/felo,Terminal client for the felo agent harness
+2026-12-24T09:41:39.652518Z,gargot,0.1.0,0,0,https://github.com/jordiboehme/gargot,"Turns a line of text into handwriting: pen strokes for plotters, written by a small neural network on your own computer"
+2026-12-24T09:42:57.061087Z,parrot-scheme-derive,0.1.2,0,0,https://github.com/parrot-forest/parrot,Procedural derive macro #[derive(SchemeValue)] for parrot-scheme Datum codecs
+2026-12-24T09:43:55.324899Z,parrot-scheme,0.1.2,0,0,https://github.com/parrot-forest/parrot,"Capability-scoped R6RS Scheme actor runtime, Wire 1.0 +datum bridge, and component host for Parrot"
+2026-12-24T09:44:14.295809Z,akio-epoll,1.0.0,0,0,https://github.com/lesismal/akio,akio internals: the epoll (Linux) / kqueue (macOS) backend (use `akio`)
+2026-12-24T09:46:25.143326Z,waba,0.1.0,0,0,https://github.com/amjadiqbal/waba,"All-in-one WhatsApp Business Cloud API crate: typed messages, media, templates, signed webhooks with a dedupe guard, a rate-limited outbox, an inbox, multi-number, a fake client and a Laravel Rust ch…"
+2026-12-24T09:47:26.140778Z,broomstick-core,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,"Scalar traits, identities and extended-range floating-point arithmetic"
+2026-12-24T09:47:26.925088Z,broomstick-interpolation,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,Shape-preserving interpolation and rectilinear grids
+2026-12-24T09:47:27.740316Z,broomstick-views,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,"Checked, allocation-free matrix and vector views with signed strides"
+2026-12-24T09:47:30.54299Z,broomstick-differentiation,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,"Checked finite differences, sampled derivatives and Jacobians"
+2026-12-24T09:47:31.279507Z,broomstick-interval,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,Outward-rounded scalar intervals and exact endpoints
+2026-12-24T09:48:41.146981Z,format198x-amstrad-cpc-sna,0.1.0,0,0,https://github.com/format198x/format198x,"Amstrad CPC .sna snapshots — dependency-free, lossless reading and writing of versions 1 and 2."
+2026-12-24T09:54:16.695276Z,akio-mux,1.0.0,0,0,https://github.com/lesismal/akio,"akio: several protocols on one port, told apart by their first bytes"
+2026-12-24T09:55:29.862374Z,at-vsnr-check,0.1.0,0,0,https://github.com/danielundeutsch/at-vsnr-check,Dependency-free validation for Austrian social insurance numbers (VSNR)
+2026-12-24T09:57:29.220956Z,broomstick-roots,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,Bracketed scalar root finding with fallible callbacks
+2026-12-24T09:59:03.335034Z,max30105,1.0.7,0,0,,Driver for the MAX30105 pulse oximeter and heart-rate sensor
+2026-12-24T10:01:54.826814Z,kista-crypto,3.3.0,0,0,https://github.com/qira-dev/kista,"Zero-I/O cryptographic envelope, Argon2id KDF, and BLAKE3 subkey derivation for kista"
+2026-12-24T10:02:03.869643Z,kista-chunker,3.3.0,0,0,https://github.com/qira-dev/kista,"Pure CPU FastCDC chunking, BLAKE3-256 hashing, and bounded Zstd compression for kista"
+2026-12-24T10:02:22.225177Z,kista-meta,3.3.0,0,0,https://github.com/qira-dev/kista,"Linux/POSIX metadata, path validation, and process hardening helpers for kista"
+2026-12-24T10:02:39.803792Z,kista-backend,3.3.0,0,0,https://github.com/qira-dev/kista,"StorageBackend trait, atomic local backend, and in-memory test backend for kista"
+2026-12-24T10:03:04.953181Z,kista-repo,3.3.0,0,0,https://github.com/qira-dev/kista,"OS-agnostic repository engine, packfiles, canonical CBOR manifests, and verification for kista"
+2026-12-24T10:04:16.904636Z,akio-tls,1.0.0,0,0,https://github.com/lesismal/akio,"akio TLS: TLS 1.3 and 1.2 implemented in Rust without third-party dependencies, as a transport layer under akio connections"
+2026-12-24T10:06:13.037563Z,level5-block-compression,0.11.0,0,0,https://github.com/Vidpic/block_compression,Fork of block_compression with a signed BC6H encoder and support for any image size on the CPU
+2026-12-24T10:07:33.39544Z,broomstick-sum,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,"Streaming, compensated and extended-range sums and products"
+2026-12-24T10:08:29.483108Z,zingy,0.1.0,0,0,https://github.com/Astralroth/zingy,"Server-rendered web components with Axum, Maud and htmx, without WebAssembly"
+2026-12-24T10:14:01.026683Z,level5-views-derive,0.4.5,0,0,https://github.com/Vidpic/level5-tools,The derive macro of level5-views
+2026-12-24T10:14:03.646224Z,level5-views,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Nodes, fields and edits of an open LEVEL5 document"
+2026-12-24T10:14:08.655369Z,level5-g4ma,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read and write G4MA, LEVEL5's material animations"
+2026-12-24T10:14:09.941278Z,level5-g4mt,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read and write G4MT, LEVEL5's skeletal animations"
+2026-12-24T10:14:16.319982Z,akio-tun,1.0.0,0,0,https://github.com/lesismal/akio,"akio TUN devices: layer-3 virtual interfaces (Linux /dev/net/tun with multi-queue, macOS utun) served on akio I/O threads, one IP packet per callback"
+2026-12-24T10:15:14.832748Z,kista-serve,3.3.0,0,0,https://github.com/qira-dev/kista,Optional append-only HTTP server for kista (--features serve-append)
+2026-12-24T10:17:37.771101Z,ternary-types,0.3.0,0,0,https://github.com/SuperInstance/ternary-types,"Balanced ternary for the SuperInstance fleet: the Ternary trit, TritVector, TernaryMatrix, 2-bit packing and Z₃ arithmetic."
+2026-12-24T10:18:05.786115Z,silo-core,0.1.0,0,0,https://github.com/SuperInstance/silo-core,"Pure Z₃ math for the SuperInstance ternary fleet: algebra, geometry and analysis on balanced trits."
+2026-12-24T10:18:32.827365Z,helm-core,0.1.0,0,0,https://github.com/vimlinuz/helm,Core domain types and interfaces for Helm
+2026-12-24T10:18:35.048639Z,helm-db,0.1.0,0,0,https://github.com/vimlinuz/helm,SQLite persistence for Helm workspaces and conversations
+2026-12-24T10:18:36.383759Z,helm-provider,0.1.0,0,0,https://github.com/vimlinuz/helm,Codex and OpenCode provider adapters for Helm
+2026-12-24T10:18:38.044714Z,helm-ui,0.1.0,0,0,https://github.com/vimlinuz/helm,Native GPUI interface for Helm
+2026-12-24T10:18:42.97371Z,helm-desktop,0.1.0,0,0,https://github.com/vimlinuz/helm,Native Linux desktop workspace for Codex and OpenCode
