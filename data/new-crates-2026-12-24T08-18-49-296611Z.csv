@@ -1,0 +1,54 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T07:24:14.529972Z,akio-zstd,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: Zstandard (RFC 8878) compression and decompression in Rust, without dependencies"
+2026-12-24T07:25:21.531371Z,mold-elf-sh4,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for sh4"
+2026-12-24T07:29:53.407778Z,laravel-astrolab-core,0.1.0,0,0,https://github.com/MohamedAbdel-wahed/laravel-astrolab,Analytics engine for product events and server logs: the core of Astrolab.
+2026-12-24T07:29:58.08479Z,laravel-astrolab-macros,0.1.0,0,0,https://github.com/MohamedAbdel-wahed/laravel-astrolab,The #[report] attribute of laravel-astrolab.
+2026-12-24T07:33:35.570835Z,mold-elf-sh4be,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for sh4be"
+2026-12-24T07:33:48.507054Z,laravel-astrolab,0.1.0,0,0,https://github.com/MohamedAbdel-wahed/laravel-astrolab,Laravel for Rust adapter for the Astrolab analytics core.
+2026-12-24T07:34:15.102005Z,akio-sys,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: thin unsafe wrappers over epoll/kqueue, eventfd, sockets, sendfile and UDP batching (use `akio`)"
+2026-12-24T07:35:01.966866Z,gdk-api,0.1.0,0,0,https://github.com/gdkre/api,Rust bindings for the licensed GDK backend
+2026-12-24T07:35:04.184425Z,gdk-plugin-api,0.1.0,0,0,https://github.com/gdkre/api,"Plugin UI SDK for GDK: manifests, menubar items, sidebar tabs, declarative widgets, and engine re-exports"
+2026-12-24T07:36:30.251435Z,maxel,1.5.0,0,0,https://github.com/Meexss/maxel,"Universal AI-native web language compiling simple sites, Bootstrap/Tailwind/Chart.js apps, and optional 3D scenes to clean static HTML, CSS, and JS."
+2026-12-24T07:40:43.443037Z,liblivephoto-format,0.2.0,0,0,https://github.com/21Z121Z1/LibLivePhoto,"Portable JPEG, EXIF, TIFF, HEIF and ISO BMFF format primitives"
+2026-12-24T07:41:01.222071Z,cordon-core,0.1.0,0,0,https://github.com/wkoa/trestle,"Zero-trust action bus, L0-L3 risk gate, Ed25519 HITL consent tickets, and hash-chained audit log"
+2026-12-24T07:41:12.929997Z,liblivephoto,0.2.0,0,0,https://github.com/21Z121Z1/LibLivePhoto,Portable resource-based Live Photo and Motion Photo format library
+2026-12-24T07:41:33.398736Z,waybook-spec,0.1.0,0,0,https://github.com/wkoa/trestle,Markdown + YAML frontmatter parser and static validator for Waybook executable SOPs
+2026-12-24T07:41:40.35074Z,liblivephoto-bridge,0.2.0,0,0,https://github.com/21Z121Z1/LibLivePhoto,Owned inspection and exact timing contract for native and local web clients
+2026-12-24T07:42:05.349009Z,weir-hpke,0.1.0,0,0,https://github.com/wkoa/trestle,Clean-room single-shot X25519 + HKDF-SHA256 + AES-256-GCM device challenge-response sealing (not wire-format RFC 9180 HPKE)
+2026-12-24T07:42:08.332314Z,liblivephoto-interface,0.2.0,0,0,https://github.com/21Z121Z1/LibLivePhoto,"Shared operation protocol for CLI, JNI and native adapters"
+2026-12-24T07:42:37.353485Z,weir-policy,0.1.0,0,0,https://github.com/wkoa/trestle,"Pure, IO-free zero-trust split-tunnel routing policy and decision state machine"
+2026-12-24T07:42:38.982813Z,liblivephoto-cli,0.2.0,0,0,https://github.com/21Z121Z1/LibLivePhoto,"Inspect, extract, build and check Live Photos and Motion Photos"
+2026-12-24T07:43:09.406219Z,weir-helper-proto,0.1.0,0,0,https://github.com/wkoa/trestle,"Fixed-surface, bounded JSON-over-pipe/UDS IPC contract for Weir's least-privilege network helper"
+2026-12-24T07:43:50.34624Z,mold-elf-sparc64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for sparc64"
+2026-12-24T07:44:13.801575Z,akio-protobuf-build,1.0.0,0,0,https://github.com/lesismal/akio,"akio protobuf code generator: parses .proto files and writes Rust messages and akio-grpc stubs from build.rs, without protoc"
+2026-12-24T07:46:02.777029Z,gpui-glass,0.2.0,0,0,https://github.com/gregzanch/gpui-glass,"Dark glass panels, a floating panel layout and property rows for gpui apps (built on gpui-kit)."
+2026-12-24T07:53:17.855907Z,liblivephoto-native,0.2.0,0,0,https://github.com/21Z121Z1/LibLivePhoto,Isolated C and JNI boundary for LibLivePhoto operation protocol
+2026-12-24T07:54:06.16305Z,mold-elf-x86_64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for x86_64"
+2026-12-24T07:54:12.957756Z,akio-log,1.0.0,0,0,https://github.com/lesismal/akio,"akio's logging facade: levels, targets, structured key-values, a global logger and built-in stderr loggers, without third-party dependencies"
+2026-12-24T07:54:44.992152Z,droidemu-cpu,0.1.0,0,0,https://github.com/wyourname/droidemu-cpu,Pure-Rust high-performance ARM32/Thumb and AArch64 CPU execution and x86-64 JIT engine
+2026-12-24T08:04:01.675851Z,proot-rs,0.1.0,0,0,https://github.com/localdesktop/proot-rs,"PRoot in Rust for arm64: run a Linux root filesystem without root, on Android and Linux"
+2026-12-24T08:04:21.581119Z,akio-crypto,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: dependency-free hashes, HMAC/HKDF/PBKDF2/Argon2id, BLAKE2b, CRC32, constant-time AES (CTR, GCM), SEED (CTR, CCM, GCM), ChaCha20-Poly1305 and XChaCha20-Poly1305, base64, OS randomness,…"
+2026-12-24T08:04:33.066579Z,mold-macho-arm64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its Mach-O linker for arm64"
+2026-12-24T08:04:50.011677Z,solana-cluster-info,0.1.0,0,0,https://github.com/yerimajibrin25/solana-cluster-info,"Solana cluster metadata: CLI-style monikers, public RPC/WebSocket endpoints, genesis hashes, and explorer links"
+2026-12-24T08:05:10.522823Z,xray-core-mio,1.2.5,0,0,https://github.com/MakhlukTunnel/Xray-core,"Fork of mio with Xray-core patches, published for xray-core-rs. Lightweight non-blocking I/O."
+2026-12-24T08:05:20.981743Z,xray-core-socket2,0.5.10,0,0,https://github.com/MakhlukTunnel/Xray-core,Utilities for handling networking sockets with a maximal amount of configuration possible intended.
+2026-12-24T08:05:56.17056Z,xray-core-rustls,0.23.46,0,0,https://github.com/MakhlukTunnel/Xray-core,"Fork of rustls with Xray-core patches, published for xray-core-rs. Rustls is a modern TLS library written in Rust."
+2026-12-24T08:05:57.980493Z,telepane-proto,0.1.0,0,0,https://github.com/wkoa/trestle,Protocol message types and length-prefixed framing codec for Telepane remote assistance
+2026-12-24T08:06:02.61527Z,reyra-rustix,1.1.6,0,0,https://git.gunnar.rs/nordisk/rustix,"A fork of rustix 1.1.6 of the Bytecode Alliance, made for reyra: more typed Linux calls, and calls into the vDSO that a filter can name. Everybody else should use rustix."
+2026-12-24T08:06:08.424913Z,xray-core-h2,0.4.20,0,0,https://github.com/MakhlukTunnel/Xray-core,"Fork of h2 with Xray-core patches, published for xray-core-rs. An HTTP/2 client and server"
+2026-12-24T08:06:18.283071Z,xray-core-kcp-core,0.3.0,0,0,https://github.com/MakhlukTunnel/Xray-core,"Fork of kcp-core with Xray-core patches, published for xray-core-rs. Pure synchronous KCP protocol engine"
+2026-12-24T08:06:31.8721Z,workgraph-schema,0.1.0,0,0,https://github.com/wkoa/trestle,"Clean-room Agent-Native workspace entity URI, dual-representation block document, and interactive card schemas"
+2026-12-24T08:07:32.03099Z,fwdi-client,0.2.2,0,0,https://github.com/fwdi-ai/fwdi-rs,Official Rust SDK for Forward Intelligence (api.fwdi.ai & bff.fwdi.ai)
+2026-12-24T08:07:34.663321Z,fwdi,0.2.2,0,0,https://github.com/fwdi-ai/fwdi-rs,Typed model discovery for Forward Intelligence applications
+2026-12-24T08:07:35.454177Z,fwdi-cli,0.2.2,0,0,https://github.com/fwdi-ai/fwdi-rs,Official native Rust CLI (fwdi) for Forward Intelligence
+2026-12-24T08:07:35.513336Z,barnacle_report,0.1.18,0,0,https://github.com/rusty-crab-labs/barnacle,Markdown layout of Barnacle CI summaries and pull request comments
+2026-12-24T08:11:12.761043Z,ferry-proto,0.1.0,0,0,https://github.com/wkoa/trestle,"Clean-room LocalSend v2 compatible LAN drop protocol types, safe filename validation, PIN/TOFU guards, and consent-first receive state machine"
+2026-12-24T08:13:22.615913Z,reyra-rustix-dlmalloc,0.2.2,0,0,https://git.gunnar.rs/nordisk/reyra,"A Rust port of the dlmalloc allocator, ported to rustix; a part of reyra, which needs its own std (see the README)"
+2026-12-24T08:13:33.498712Z,reyra-origin,0.26.2,0,0,https://git.gunnar.rs/nordisk/reyra,"Program startup and thread support written in Rust; a part of reyra, which needs its own std (see the README)"
+2026-12-24T08:13:53.305951Z,reyra-c-scape,0.22.3,0,0,https://git.gunnar.rs/nordisk/reyra,"A libc bottom-half implementation in Rust; a part of reyra, which needs its own std (see the README)"
+2026-12-24T08:14:01.136079Z,reyra-c-gull,0.22.3,0,0,https://git.gunnar.rs/nordisk/reyra,"A libc implementation in Rust; a part of reyra, which needs its own std (see the README)"
+2026-12-24T08:14:07.669379Z,reyra,0.23.0,0,0,https://git.gunnar.rs/nordisk/reyra,Rust programs written entirely in Rust; needs reyra's own std (see the README)
+2026-12-24T08:14:14.428766Z,akio-pool,1.0.0,0,0,https://github.com/lesismal/akio,akio internals: adaptive bounded thread pool behind Conn::spawn_blocking (use `akio`)
+2026-12-24T08:14:51.86879Z,mold-macho-x86_64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its Mach-O linker for x86_64"
+2026-12-24T08:15:05.147194Z,aimdb-embedded-tls,0.19.1,0,0,https://github.com/drogue-iot/embedded-tls,"embedded-tls 0.19.0 with security fixes backported, for AimDB. Use embedded-tls instead once it releases them."
+2026-12-24T08:15:52.785624Z,ai-dots,0.1.0,0,0,https://codeberg.org/lwidm/ai-dots,Dotfiles for AI: sync AI tool state such as Claude Code sessions between machines over ssh and rsync
