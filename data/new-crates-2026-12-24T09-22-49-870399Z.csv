@@ -1,0 +1,34 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T08:20:56.183842Z,tunnr-link,0.1.0,0,0,https://git.gunnar.rs/mikronova/tunnr-link,"Thin zero-copy link between isolated processes: sealed memfd halves, SPSC rings of repr(C) entries, futex wake."
+2026-12-24T08:21:14.22348Z,workdeck-storage,0.5.0,0,0,https://github.com/wkoa/workdeck,"Pure-Rust crash-safe atomic snapshot & WAL storage, password/session crypto, content-addressed blob store, and full-text search for Workdeck"
+2026-12-24T08:22:08.592168Z,openprotocol-rs,0.1.0,0,0,https://github.com/huishuo-infotech/openprotocol-rs,"Pure-Rust async Atlas Copco Open Protocol (TCP/IP 4545) tightening controller protocol stack & embedded multi-vendor simulator (Power Focus 6000/4000, Ingersoll Rand, Desoutter): MID 0061 Rev 1-6, MI…"
+2026-12-24T08:23:09.514779Z,b-flint-core,0.1.0,0,0,,Pure-Rust content-addressed Prolly-tree VCS core (Flint)
+2026-12-24T08:24:17.246648Z,akio-deflate,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: DEFLATE, zlib and gzip compression and decompression in pure safe Rust"
+2026-12-24T08:26:35.075717Z,playplus-project,0.1.0,0,0,https://github.com/apparentlymart/rust-playplus-project,Parser for the project files of Polyend Play and Polyend Play+ 'grooveboxes'
+2026-12-24T08:33:11.279401Z,cachex,0.1.0,0,0,https://github.com/lee-ext/cachex-rs,"A lightweight, zero-dependency, generic in-memory TTL cache and keyed delayed-task wheel for Rust."
+2026-12-24T08:34:15.973716Z,akio-sctp,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: sans-io SCTP over DTLS (RFC 4960/9260, 3758, 6525, 8260, 8261) with WebRTC data channels (RFC 8831/8832)"
+2026-12-24T08:37:04.805349Z,gdk-install,0.1.0,0,0,https://github.com/gdkre/cli,"Shared canonical storage layout, archive verification, and manifest primitives for GDK"
+2026-12-24T08:37:06.905005Z,gdk-cli,0.1.0,0,0,https://github.com/gdkre/cli,"Standalone, agent-forward CLI and toolchain manager for GDK"
+2026-12-24T08:39:38.922698Z,aroask,0.0.0,0,0,https://github.com/arocomputer/ask,Reserved for the Rust runtime of Ask. No code yet.
+2026-12-24T08:42:40.426604Z,nordisk-heimdall-filter-runtime,0.1.0,0,0,https://gunnar.rs/nordisk/heimdall,"Heimdall is a defensive sandbox: P4 of the graph filter. Checks the filter's runtime tables (X.filter.gar, group R) at load and decides every system call of every thread: ip -> kernel site (a page ta…"
+2026-12-24T08:43:42.226926Z,nordisk-heimdall-filter-mapped,0.1.0,0,0,https://gunnar.rs/nordisk/heimdall,"Heimdall is a defensive sandbox: P4's reader of X.filter.gar. Maps group R from the directory P3 wrote (graph-ar's mapped layout), refuses a set others can write or a set file that is not a regular o…"
+2026-12-24T08:44:14.514833Z,akio-srtp,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: SRTP and SRTCP (RFC 3711, RFC 7714 AEAD-AES-GCM, RFC 5669 SEED) for the WebRTC stack"
+2026-12-24T08:44:31.868411Z,clasp-presence,5.0.0,0,0,https://github.com/lumencanvas/clasp,"Session presence abstraction for CLASP: which pod owns a session, no-op by default"
+2026-12-24T08:44:34.309937Z,clasp-bus,5.0.0,0,0,https://github.com/lumencanvas/clasp,"Signal bus abstraction for CLASP: in-process by default, NATS for cross-pod fanout"
+2026-12-24T08:47:13.550352Z,clasp-relay,5.0.0,0,0,https://github.com/lumencanvas/clasp,CLASP multi-protocol relay server
+2026-12-24T08:47:30.043215Z,hierarchy-util,0.1.0,0,0,https://github.com/yerimajibrin25/hierarchy-util,"An arena-backed hierarchy (tree/forest) data structure with stable, generation-checked node ids."
+2026-12-24T08:47:41.815735Z,legoxide,0.1.0,0,0,https://github.com/xoudini/legoxide,"Async ACME (RFC 8555) client with DNS-01, HTTP-01 and TLS-ALPN-01 solvers"
+2026-12-24T08:48:38.251017Z,blindrelay,0.1.0,0,0,https://github.com/bobuk/blindrelay,An end-to-end encrypted relay between a program on a computer and its pages on a phone or in a browser
+2026-12-24T08:52:54.150001Z,oldowan,0.1.0,0,0,,"Your personal toolkit, powered by GitHub Gists"
+2026-12-24T08:54:17.361908Z,akio-wasm,1.0.0,0,0,https://github.com/lesismal/akio,"akio: a WebAssembly runtime for plugins, in safe Rust without third-party dependencies"
+2026-12-24T08:55:35.186217Z,jagri,0.1.0,0,0,,"Native Rust UI layout primitives for pixel-exact rows, columns and hit testing"
+2026-12-24T08:57:03.569926Z,foliofind,1.1.1,0,0,,"Offline ranked and typo-tolerant search for local documents, notes and PDFs"
+2026-12-24T09:02:57.860104Z,reyra-landlock,0.4.7,0,0,https://git.gunnar.rs/nordisk/landlock,"A fork of landlock 0.4.7 (rust-landlock), made for reyra: its system calls are rustix's typed calls in place of libc's syscall. Everybody else should use landlock."
+2026-12-24T09:04:18.468469Z,akio-x509,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: X.509 certificate parsing, chain verification (RFC 5280 subset, RFC 6125 names) and generation, on akio-crypto"
+2026-12-24T09:06:35.371124Z,nordisk-heimdall-filter-launch,0.1.0,0,0,https://gunnar.rs/nordisk/heimdall,"Heimdall is a defensive sandbox: P4's supervisor and launcher. Starts the one ELF a filter set (X.filter.gar) names under the set's floor program and answers every checked call from the graph tables,…"
+2026-12-24T09:08:55.329506Z,blackcube-resumablejs,1.0.0,0,0,https://github.com/blackcubeio/rust-resumable,"Blackcube Resumable: the server side of Resumable.js uploads on the temporary store of blackcube-fileprovider — chunks, assembly, deletion — and its axum handlers. Port of blackcube/resumable."
+2026-12-24T09:12:01.26214Z,bald-reloc-scan-eh,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T09:13:26.332552Z,rupa-schema-syntax,0.1.0-pre.5,0,0,https://github.com/upwell-rs/rupa,"The syntax of RUPA's schema_change! macro, for the macro and the build script"
+2026-12-24T09:14:15.278646Z,akio-core,1.0.0,0,0,https://github.com/lesismal/akio,"akio core: Conn, Handler, Acceptor, Config, telemetry and the backend-facing traits"
+2026-12-24T09:16:21.132153Z,at-uid-check,0.1.0,0,0,https://github.com/danielundeutsch/at-uid-check,"Dependency-free, no_std-compatible validation of Austrian VAT identification numbers (UID / ATU)"
+2026-12-24T09:20:20.246717Z,practical,0.1.0,0,0,https://github.com/Aisuko/practical,"Prompt-based research methods (ACPS, Ca2KG, FairToT), one feature per paper."

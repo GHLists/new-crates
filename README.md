@@ -8,67 +8,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 08:18 UTC
+## Latest list — 2026-12-24 09:22 UTC
 
-New crates published between 2026-12-24 07:18 UTC and 2026-12-24 08:18 UTC.
+New crates published between 2026-12-24 08:18 UTC and 2026-12-24 09:22 UTC.
 
-[Full CSV](data/new-crates-2026-12-24T08-18-49-296611Z.csv)
+[Full CSV](data/new-crates-2026-12-24T09-22-49-870399Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-24 07:24:14 | [akio-zstd](https://crates.io/crates/akio-zstd) | 1.0.0 | 0 | akio internals: Zstandard (RFC 8878) compression and decompression in Rust, wit… |
-| 2026-12-24 07:25:21 | [mold-elf-sh4](https://crates.io/crates/mold-elf-sh4) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for sh4 |
-| 2026-12-24 07:29:53 | [laravel-astrolab-core](https://crates.io/crates/laravel-astrolab-core) | 0.1.0 | 0 | Analytics engine for product events and server logs: the core of Astrolab. |
-| 2026-12-24 07:29:58 | [laravel-astrolab-macros](https://crates.io/crates/laravel-astrolab-macros) | 0.1.0 | 0 | The #[report] attribute of laravel-astrolab. |
-| 2026-12-24 07:33:35 | [mold-elf-sh4be](https://crates.io/crates/mold-elf-sh4be) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for sh4… |
-| 2026-12-24 07:33:48 | [laravel-astrolab](https://crates.io/crates/laravel-astrolab) | 0.1.0 | 0 | Laravel for Rust adapter for the Astrolab analytics core. |
-| 2026-12-24 07:34:15 | [akio-sys](https://crates.io/crates/akio-sys) | 1.0.0 | 0 | akio internals: thin unsafe wrappers over epoll/kqueue, eventfd, sockets, sendf… |
-| 2026-12-24 07:35:01 | [gdk-api](https://crates.io/crates/gdk-api) | 0.1.0 | 0 | Rust bindings for the licensed GDK backend |
-| 2026-12-24 07:35:04 | [gdk-plugin-api](https://crates.io/crates/gdk-plugin-api) | 0.1.0 | 0 | Plugin UI SDK for GDK: manifests, menubar items, sidebar tabs, declarative widg… |
-| 2026-12-24 07:36:30 | [maxel](https://crates.io/crates/maxel) | 1.5.0 | 0 | Universal AI-native web language compiling simple sites, Bootstrap/Tailwind/Cha… |
-| 2026-12-24 07:40:43 | [liblivephoto-format](https://crates.io/crates/liblivephoto-format) | 0.2.0 | 0 | Portable JPEG, EXIF, TIFF, HEIF and ISO BMFF format primitives |
-| 2026-12-24 07:41:01 | [cordon-core](https://crates.io/crates/cordon-core) | 0.1.0 | 0 | Zero-trust action bus, L0-L3 risk gate, Ed25519 HITL consent tickets, and hash-… |
-| 2026-12-24 07:41:12 | [liblivephoto](https://crates.io/crates/liblivephoto) | 0.2.0 | 0 | Portable resource-based Live Photo and Motion Photo format library |
-| 2026-12-24 07:41:33 | [waybook-spec](https://crates.io/crates/waybook-spec) | 0.1.0 | 0 | Markdown + YAML frontmatter parser and static validator for Waybook executable… |
-| 2026-12-24 07:41:40 | [liblivephoto-bridge](https://crates.io/crates/liblivephoto-bridge) | 0.2.0 | 0 | Owned inspection and exact timing contract for native and local web clients |
-| 2026-12-24 07:42:05 | [weir-hpke](https://crates.io/crates/weir-hpke) | 0.1.0 | 0 | Clean-room single-shot X25519 + HKDF-SHA256 + AES-256-GCM device challenge-resp… |
-| 2026-12-24 07:42:08 | [liblivephoto-interface](https://crates.io/crates/liblivephoto-interface) | 0.2.0 | 0 | Shared operation protocol for CLI, JNI and native adapters |
-| 2026-12-24 07:42:37 | [weir-policy](https://crates.io/crates/weir-policy) | 0.1.0 | 0 | Pure, IO-free zero-trust split-tunnel routing policy and decision state machine |
-| 2026-12-24 07:42:38 | [liblivephoto-cli](https://crates.io/crates/liblivephoto-cli) | 0.2.0 | 0 | Inspect, extract, build and check Live Photos and Motion Photos |
-| 2026-12-24 07:43:09 | [weir-helper-proto](https://crates.io/crates/weir-helper-proto) | 0.1.0 | 0 | Fixed-surface, bounded JSON-over-pipe/UDS IPC contract for Weir's least-privile… |
-| 2026-12-24 07:43:50 | [mold-elf-sparc64](https://crates.io/crates/mold-elf-sparc64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for spa… |
-| 2026-12-24 07:44:13 | [akio-protobuf-build](https://crates.io/crates/akio-protobuf-build) | 1.0.0 | 0 | akio protobuf code generator: parses .proto files and writes Rust messages and… |
-| 2026-12-24 07:46:02 | [gpui-glass](https://crates.io/crates/gpui-glass) | 0.2.0 | 0 | Dark glass panels, a floating panel layout and property rows for gpui apps (bui… |
-| 2026-12-24 07:53:17 | [liblivephoto-native](https://crates.io/crates/liblivephoto-native) | 0.2.0 | 0 | Isolated C and JNI boundary for LibLivePhoto operation protocol |
-| 2026-12-24 07:54:06 | [mold-elf-x86_64](https://crates.io/crates/mold-elf-x86_64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for x86… |
-| 2026-12-24 07:54:12 | [akio-log](https://crates.io/crates/akio-log) | 1.0.0 | 0 | akio's logging facade: levels, targets, structured key-values, a global logger… |
-| 2026-12-24 07:54:44 | [droidemu-cpu](https://crates.io/crates/droidemu-cpu) | 0.1.0 | 0 | Pure-Rust high-performance ARM32/Thumb and AArch64 CPU execution and x86-64 JIT… |
-| 2026-12-24 08:04:01 | [proot-rs](https://crates.io/crates/proot-rs) | 0.1.0 | 0 | PRoot in Rust for arm64: run a Linux root filesystem without root, on Android a… |
-| 2026-12-24 08:04:21 | [akio-crypto](https://crates.io/crates/akio-crypto) | 1.0.0 | 0 | akio internals: dependency-free hashes, HMAC/HKDF/PBKDF2/Argon2id, BLAKE2b, CRC… |
-| 2026-12-24 08:04:33 | [mold-macho-arm64](https://crates.io/crates/mold-macho-arm64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its Mach-O linker for… |
-| 2026-12-24 08:04:50 | [solana-cluster-info](https://crates.io/crates/solana-cluster-info) | 0.1.0 | 0 | Solana cluster metadata: CLI-style monikers, public RPC/WebSocket endpoints, ge… |
-| 2026-12-24 08:05:10 | [xray-core-mio](https://crates.io/crates/xray-core-mio) | 1.2.5 | 0 | Fork of mio with Xray-core patches, published for xray-core-rs. Lightweight non… |
-| 2026-12-24 08:05:20 | [xray-core-socket2](https://crates.io/crates/xray-core-socket2) | 0.5.10 | 0 | Utilities for handling networking sockets with a maximal amount of configuratio… |
-| 2026-12-24 08:05:56 | [xray-core-rustls](https://crates.io/crates/xray-core-rustls) | 0.23.46 | 0 | Fork of rustls with Xray-core patches, published for xray-core-rs. Rustls is a… |
-| 2026-12-24 08:05:57 | [telepane-proto](https://crates.io/crates/telepane-proto) | 0.1.0 | 0 | Protocol message types and length-prefixed framing codec for Telepane remote as… |
-| 2026-12-24 08:06:02 | [reyra-rustix](https://crates.io/crates/reyra-rustix) | 1.1.6 | 0 | A fork of rustix 1.1.6 of the Bytecode Alliance, made for reyra: more typed Lin… |
-| 2026-12-24 08:06:08 | [xray-core-h2](https://crates.io/crates/xray-core-h2) | 0.4.20 | 0 | Fork of h2 with Xray-core patches, published for xray-core-rs. An HTTP/2 client… |
-| 2026-12-24 08:06:18 | [xray-core-kcp-core](https://crates.io/crates/xray-core-kcp-core) | 0.3.0 | 0 | Fork of kcp-core with Xray-core patches, published for xray-core-rs. Pure synch… |
-| 2026-12-24 08:06:31 | [workgraph-schema](https://crates.io/crates/workgraph-schema) | 0.1.0 | 0 | Clean-room Agent-Native workspace entity URI, dual-representation block documen… |
-| 2026-12-24 08:07:32 | [fwdi-client](https://crates.io/crates/fwdi-client) | 0.2.2 | 0 | Official Rust SDK for Forward Intelligence (api.fwdi.ai & bff.fwdi.ai) |
-| 2026-12-24 08:07:34 | [fwdi](https://crates.io/crates/fwdi) | 0.2.2 | 0 | Typed model discovery for Forward Intelligence applications |
-| 2026-12-24 08:07:35 | [fwdi-cli](https://crates.io/crates/fwdi-cli) | 0.2.2 | 0 | Official native Rust CLI (fwdi) for Forward Intelligence |
-| 2026-12-24 08:07:35 | [barnacle_report](https://crates.io/crates/barnacle_report) | 0.1.18 | 0 | Markdown layout of Barnacle CI summaries and pull request comments |
-| 2026-12-24 08:11:12 | [ferry-proto](https://crates.io/crates/ferry-proto) | 0.1.0 | 0 | Clean-room LocalSend v2 compatible LAN drop protocol types, safe filename valid… |
-| 2026-12-24 08:13:22 | [reyra-rustix-dlmalloc](https://crates.io/crates/reyra-rustix-dlmalloc) | 0.2.2 | 0 | A Rust port of the dlmalloc allocator, ported to rustix; a part of reyra, which… |
-| 2026-12-24 08:13:33 | [reyra-origin](https://crates.io/crates/reyra-origin) | 0.26.2 | 0 | Program startup and thread support written in Rust; a part of reyra, which need… |
-| 2026-12-24 08:13:53 | [reyra-c-scape](https://crates.io/crates/reyra-c-scape) | 0.22.3 | 0 | A libc bottom-half implementation in Rust; a part of reyra, which needs its own… |
-| 2026-12-24 08:14:01 | [reyra-c-gull](https://crates.io/crates/reyra-c-gull) | 0.22.3 | 0 | A libc implementation in Rust; a part of reyra, which needs its own std (see th… |
-| 2026-12-24 08:14:07 | [reyra](https://crates.io/crates/reyra) | 0.23.0 | 0 | Rust programs written entirely in Rust; needs reyra's own std (see the README) |
-| 2026-12-24 08:14:14 | [akio-pool](https://crates.io/crates/akio-pool) | 1.0.0 | 0 | akio internals: adaptive bounded thread pool behind Conn::spawn_blocking (use `… |
-| 2026-12-24 08:14:51 | [mold-macho-x86_64](https://crates.io/crates/mold-macho-x86_64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its Mach-O linker for… |
-| 2026-12-24 08:15:05 | [aimdb-embedded-tls](https://crates.io/crates/aimdb-embedded-tls) | 0.19.1 | 0 | embedded-tls 0.19.0 with security fixes backported, for AimDB. Use embedded-tls… |
-| 2026-12-24 08:15:52 | [ai-dots](https://crates.io/crates/ai-dots) | 0.1.0 | 0 | Dotfiles for AI: sync AI tool state such as Claude Code sessions between machin… |
+| 2026-12-24 08:20:56 | [tunnr-link](https://crates.io/crates/tunnr-link) | 0.1.0 | 0 | Thin zero-copy link between isolated processes: sealed memfd halves, SPSC rings… |
+| 2026-12-24 08:21:14 | [workdeck-storage](https://crates.io/crates/workdeck-storage) | 0.5.0 | 0 | Pure-Rust crash-safe atomic snapshot & WAL storage, password/session crypto, co… |
+| 2026-12-24 08:22:08 | [openprotocol-rs](https://crates.io/crates/openprotocol-rs) | 0.1.0 | 0 | Pure-Rust async Atlas Copco Open Protocol (TCP/IP 4545) tightening controller p… |
+| 2026-12-24 08:23:09 | [b-flint-core](https://crates.io/crates/b-flint-core) | 0.1.0 | 0 | Pure-Rust content-addressed Prolly-tree VCS core (Flint) |
+| 2026-12-24 08:24:17 | [akio-deflate](https://crates.io/crates/akio-deflate) | 1.0.0 | 0 | akio internals: DEFLATE, zlib and gzip compression and decompression in pure sa… |
+| 2026-12-24 08:26:35 | [playplus-project](https://crates.io/crates/playplus-project) | 0.1.0 | 0 | Parser for the project files of Polyend Play and Polyend Play+ 'grooveboxes' |
+| 2026-12-24 08:33:11 | [cachex](https://crates.io/crates/cachex) | 0.1.0 | 0 | A lightweight, zero-dependency, generic in-memory TTL cache and keyed delayed-t… |
+| 2026-12-24 08:34:15 | [akio-sctp](https://crates.io/crates/akio-sctp) | 1.0.0 | 0 | akio internals: sans-io SCTP over DTLS (RFC 4960/9260, 3758, 6525, 8260, 8261)… |
+| 2026-12-24 08:37:04 | [gdk-install](https://crates.io/crates/gdk-install) | 0.1.0 | 0 | Shared canonical storage layout, archive verification, and manifest primitives… |
+| 2026-12-24 08:37:06 | [gdk-cli](https://crates.io/crates/gdk-cli) | 0.1.0 | 0 | Standalone, agent-forward CLI and toolchain manager for GDK |
+| 2026-12-24 08:39:38 | [aroask](https://crates.io/crates/aroask) | 0.0.0 | 0 | Reserved for the Rust runtime of Ask. No code yet. |
+| 2026-12-24 08:42:40 | [nordisk-heimdall-filter-runtime](https://crates.io/crates/nordisk-heimdall-filter-runtime) | 0.1.0 | 0 | Heimdall is a defensive sandbox: P4 of the graph filter. Checks the filter's ru… |
+| 2026-12-24 08:43:42 | [nordisk-heimdall-filter-mapped](https://crates.io/crates/nordisk-heimdall-filter-mapped) | 0.1.0 | 0 | Heimdall is a defensive sandbox: P4's reader of X.filter.gar. Maps group R from… |
+| 2026-12-24 08:44:14 | [akio-srtp](https://crates.io/crates/akio-srtp) | 1.0.0 | 0 | akio internals: SRTP and SRTCP (RFC 3711, RFC 7714 AEAD-AES-GCM, RFC 5669 SEED)… |
+| 2026-12-24 08:44:31 | [clasp-presence](https://crates.io/crates/clasp-presence) | 5.0.0 | 0 | Session presence abstraction for CLASP: which pod owns a session, no-op by defa… |
+| 2026-12-24 08:44:34 | [clasp-bus](https://crates.io/crates/clasp-bus) | 5.0.0 | 0 | Signal bus abstraction for CLASP: in-process by default, NATS for cross-pod fan… |
+| 2026-12-24 08:47:13 | [clasp-relay](https://crates.io/crates/clasp-relay) | 5.0.0 | 0 | CLASP multi-protocol relay server |
+| 2026-12-24 08:47:30 | [hierarchy-util](https://crates.io/crates/hierarchy-util) | 0.1.0 | 0 | An arena-backed hierarchy (tree/forest) data structure with stable, generation-… |
+| 2026-12-24 08:47:41 | [legoxide](https://crates.io/crates/legoxide) | 0.1.0 | 0 | Async ACME (RFC 8555) client with DNS-01, HTTP-01 and TLS-ALPN-01 solvers |
+| 2026-12-24 08:48:38 | [blindrelay](https://crates.io/crates/blindrelay) | 0.1.0 | 0 | An end-to-end encrypted relay between a program on a computer and its pages on… |
+| 2026-12-24 08:52:54 | [oldowan](https://crates.io/crates/oldowan) | 0.1.0 | 0 | Your personal toolkit, powered by GitHub Gists |
+| 2026-12-24 08:54:17 | [akio-wasm](https://crates.io/crates/akio-wasm) | 1.0.0 | 0 | akio: a WebAssembly runtime for plugins, in safe Rust without third-party depen… |
+| 2026-12-24 08:55:35 | [jagri](https://crates.io/crates/jagri) | 0.1.0 | 0 | Native Rust UI layout primitives for pixel-exact rows, columns and hit testing |
+| 2026-12-24 08:57:03 | [foliofind](https://crates.io/crates/foliofind) | 1.1.1 | 0 | Offline ranked and typo-tolerant search for local documents, notes and PDFs |
+| 2026-12-24 09:02:57 | [reyra-landlock](https://crates.io/crates/reyra-landlock) | 0.4.7 | 0 | A fork of landlock 0.4.7 (rust-landlock), made for reyra: its system calls are… |
+| 2026-12-24 09:04:18 | [akio-x509](https://crates.io/crates/akio-x509) | 1.0.0 | 0 | akio internals: X.509 certificate parsing, chain verification (RFC 5280 subset,… |
+| 2026-12-24 09:06:35 | [nordisk-heimdall-filter-launch](https://crates.io/crates/nordisk-heimdall-filter-launch) | 0.1.0 | 0 | Heimdall is a defensive sandbox: P4's supervisor and launcher. Starts the one E… |
+| 2026-12-24 09:08:55 | [blackcube-resumablejs](https://crates.io/crates/blackcube-resumablejs) | 1.0.0 | 0 | Blackcube Resumable: the server side of Resumable.js uploads on the temporary s… |
+| 2026-12-24 09:12:01 | [bald-reloc-scan-eh](https://crates.io/crates/bald-reloc-scan-eh) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 09:13:26 | [rupa-schema-syntax](https://crates.io/crates/rupa-schema-syntax) | 0.1.0-pre.5 | 0 | The syntax of RUPA's schema_change! macro, for the macro and the build script |
+| 2026-12-24 09:14:15 | [akio-core](https://crates.io/crates/akio-core) | 1.0.0 | 0 | akio core: Conn, Handler, Acceptor, Config, telemetry and the backend-facing tr… |
+| 2026-12-24 09:16:21 | [at-uid-check](https://crates.io/crates/at-uid-check) | 0.1.0 | 0 | Dependency-free, no_std-compatible validation of Austrian VAT identification nu… |
+| 2026-12-24 09:20:20 | [practical](https://crates.io/crates/practical) | 0.1.0 | 0 | Prompt-based research methods (ACPS, Ca2KG, FairToT), one feature per paper. |
 
 ## Data source
 
