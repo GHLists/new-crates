@@ -8,64 +8,70 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 00:20 UTC
+## Latest list — 2026-12-24 01:19 UTC
 
-New crates published between 2026-12-23 23:18 UTC and 2026-12-24 00:20 UTC.
+New crates published between 2026-12-24 00:20 UTC and 2026-12-24 01:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-24T00-20-58-775696Z.csv)
+[Full CSV](data/new-crates-2026-12-24T01-19-02-993032Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-23 23:18:58 | [branch-rct](https://crates.io/crates/branch-rct) | 0.1.0 | 0 | Stratified randomized branch experiments for driven dynamical systems: snapshot… |
-| 2026-12-23 23:20:36 | [rustgeek-di](https://crates.io/crates/rustgeek-di) | 1.0.0 | 0 | Typed dependency injection container for the RustGeek framework |
-| 2026-12-23 23:21:58 | [transition-channel](https://crates.io/crates/transition-channel) | 0.1.0 | 0 | End-to-end verification harness: ksim + ba-capacity + branch-rct composed to re… |
-| 2026-12-23 23:26:50 | [mwinda](https://crates.io/crates/mwinda) | 0.1.0 | 0 | Flags, tests A/B, événements, avis, logs, onboarding, scans et alertes Mwinda. |
-| 2026-12-23 23:27:00 | [apple-aar](https://crates.io/crates/apple-aar) | 0.1.0 | 0 | Streaming reader for Apple Archive (.aar, AA01/YAA1) entry streams, raw or in a… |
-| 2026-12-23 23:30:36 | [rustgeek-validation](https://crates.io/crates/rustgeek-validation) | 1.0.0 | 0 | Request validation for the RustGeek framework |
-| 2026-12-23 23:31:47 | [international-patient-summary-service-with-axum](https://crates.io/crates/international-patient-summary-service-with-axum) | 0.2.1 | 0 | Backend service that stores and serves HL7 FHIR International Patient Summary d… |
-| 2026-12-23 23:39:36 | [rustyglyphs](https://crates.io/crates/rustyglyphs) | 0.1.0 | 0 | Reading and editing Glyphs files, with everything else in them left as it is |
-| 2026-12-23 23:40:37 | [rustgeek-context](https://crates.io/crates/rustgeek-context) | 1.0.0 | 0 | Request-scoped context for the RustGeek framework |
-| 2026-12-23 23:43:52 | [isis-sdk](https://crates.io/crates/isis-sdk) | 0.5.0 | 0 | Rust client library for isis, the identity provider and access gate: gate, reso… |
-| 2026-12-23 23:45:33 | [ikarita-reader-php](https://crates.io/crates/ikarita-reader-php) | 0.1.0-alpha.20 | 0 | The PHP reader: the Laravel, Symfony and CakePHP apps, the Composer packages an… |
-| 2026-12-23 23:46:56 | [fideslayer](https://crates.io/crates/fideslayer) | 0.2.0 | 0 | The FidesLayer command line |
-| 2026-12-23 23:50:38 | [rustgeek-http](https://crates.io/crates/rustgeek-http) | 1.0.0 | 0 | Hyper-based HTTP transport for the RustGeek framework |
-| 2026-12-23 23:50:48 | [tower-token-quota](https://crates.io/crates/tower-token-quota) | 0.1.0 | 0 | Cancellation-safe, two-phase streaming LLM token and micro-dollar quota middlew… |
-| 2026-12-23 23:52:48 | [ironwire-core](https://crates.io/crates/ironwire-core) | 0.14.0 | 0 | Safe Rust calls to Ironwire's proven HTTP core, through its shared library |
-| 2026-12-23 23:52:51 | [ironwire-web](https://crates.io/crates/ironwire-web) | 0.14.0 | 0 | A web framework in Rust on Ironwire's proven HTTP core |
-| 2026-12-23 23:52:53 | [ironwire-test](https://crates.io/crates/ironwire-test) | 0.14.0 | 0 | Tests an ironwire-web application without a socket |
-| 2026-12-23 23:54:49 | [quilt-subleq](https://crates.io/crates/quilt-subleq) | 0.1.0 | 0 | Quilt on Subleq, and Subleq on Quilt: one-instruction-set computer meets cellul… |
-| 2026-12-23 23:55:48 | [kelpcli](https://crates.io/crates/kelpcli) | 0.1.0 | 0 | Terminal workspace: file browser, diff viewer, git client, text editor |
-| 2026-12-23 23:56:31 | [quilt-vm](https://crates.io/crates/quilt-vm) | 0.1.0 | 0 | The 5-opcode Quilt VM: BIND, LINK, EFFECT, VIEW, TICK. Foundation for cells, pl… |
-| 2026-12-23 23:57:04 | [higher-graphen-store-sqlite](https://crates.io/crates/higher-graphen-store-sqlite) | 0.9.1 | 0 | Domain-neutral SQLite storage adapter for HigherGraphen spaces, patches, and qu… |
-| 2026-12-23 23:57:32 | [rust-boot-cache](https://crates.io/crates/rust-boot-cache) | 0.4.0 | 0 | Cache abstraction (Cache/CacheManager) with simple, Moka, Redis and Valkey prov… |
-| 2026-12-24 00:00:39 | [rustgeek-mongodb](https://crates.io/crates/rustgeek-mongodb) | 1.0.0 | 0 | MongoDB adapter for the RustGeek framework |
-| 2026-12-24 00:01:31 | [cyclonedds-proto](https://crates.io/crates/cyclonedds-proto) | 0.1.0 | 0 | Portable bridge-protocol contracts (proto v0) shared by native, gateway, WASI a… |
-| 2026-12-24 00:02:54 | [unuit-canvas](https://crates.io/crates/unuit-canvas) | 2.0.0 | 0 | Pure-Rust CPU 2D canvas, font management, expressive primitives, and cross-plat… |
-| 2026-12-24 00:02:55 | [unuit-text](https://crates.io/crates/unuit-text) | 2.0.0 | 0 | Shaped text, grapheme elision, and Japanese kinsoku line breaking for UNUIT |
-| 2026-12-24 00:02:59 | [unuit-workbench](https://crates.io/crates/unuit-workbench) | 2.0.0 | 0 | Visual layout documents, geometry capture, vector pictures, and Rust code gener… |
-| 2026-12-24 00:03:01 | [unuit-ui](https://crates.io/crates/unuit-ui) | 2.0.0 | 0 | Reusable text fields, declarative forms, tables, routing, and workspace widgets… |
-| 2026-12-24 00:03:04 | [unuit-shell](https://crates.io/crates/unuit-shell) | 2.0.0 | 0 | Native CPU windowing host, multi-pane desktop shell, and declarative settings a… |
-| 2026-12-24 00:04:12 | [consent](https://crates.io/crates/consent) | 0.0.1 | 0 | The model and the decision of consent-server: who agreed, to what, until when,… |
-| 2026-12-24 00:04:21 | [consent-client](https://crates.io/crates/consent-client) | 0.0.1 | 0 | For programs that ask consent-server: how long a yes may be used. The part that… |
-| 2026-12-24 00:04:43 | [consent-server](https://crates.io/crates/consent-server) | 0.0.1 | 0 | Will answer "may I?" before a conversation is recorded, used, shared or kept. T… |
-| 2026-12-24 00:05:35 | [club-nostos-graph](https://crates.io/crates/club-nostos-graph) | 0.3.0 | 0 | Node graph substrate for nostos — Bracket を node、 Voyage を edge とする有向グラフ。 |
-| 2026-12-24 00:07:27 | [format198x-commodore-cassette](https://crates.io/crates/format198x-commodore-cassette) | 0.1.0 | 0 | Program files on Commodore 64 cassettes, as the KERNAL records them: read and w… |
-| 2026-12-24 00:07:54 | [springkit](https://crates.io/crates/springkit) | 0.1.5 | 0 | Keyboard-driven terminal project generator for Spring Initializr |
-| 2026-12-24 00:08:16 | [quilt-rust-vibe](https://crates.io/crates/quilt-rust-vibe) | 0.1.0 | 0 | Quilt cell-fabric runtime: 16 Q1.15 dials per cell, FNV-1a state hashing, BIND/… |
-| 2026-12-24 00:08:17 | [bald-elf-eflags](https://crates.io/crates/bald-elf-eflags) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 00:08:26 | [bald-elf64-uncopied](https://crates.io/crates/bald-elf64-uncopied) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 00:08:29 | [bald-macho-lto-settings](https://crates.io/crates/bald-macho-lto-settings) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 00:08:34 | [bald-macho-symbol-errors](https://crates.io/crates/bald-macho-symbol-errors) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 00:08:36 | [bald-source-lines](https://crates.io/crates/bald-source-lines) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 00:09:58 | [bald-macho-tls-check](https://crates.io/crates/bald-macho-tls-check) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 00:10:38 | [rustgeek-mysql](https://crates.io/crates/rustgeek-mysql) | 1.0.0 | 0 | MySQL driver for the RustGeek database layer |
-| 2026-12-24 00:11:44 | [assistlexflow](https://crates.io/crates/assistlexflow) | 1.1.0-beta | 0 | Idiomatic Rust SDK and raw C99 FFI bindings for AssistLexFlow (local llama-serv… |
-| 2026-12-24 00:13:54 | [certwright](https://crates.io/crates/certwright) | 0.1.0 | 0 | Async ACME client for DNS-01 issuance, renewal information and certificate revo… |
-| 2026-12-24 00:14:17 | [certwright-mock](https://crates.io/crates/certwright-mock) | 0.1.0 | 0 | Scriptable loopback HTTPS peer for ACME client tests. |
-| 2026-12-24 00:16:10 | [gcon](https://crates.io/crates/gcon) | 0.1.0 | 0 | RCON client library for retro game servers |
-| 2026-12-24 00:19:58 | [bald-pdb-incremental-jumps](https://crates.io/crates/bald-pdb-incremental-jumps) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 00:20:11 | [kalmar-core](https://crates.io/crates/kalmar-core) | 0.1.0 | 0 | Core traits and types for the Kalmar Rust AI/ML toolkit |
-| 2026-12-24 00:20:37 | [rustgeek-postgres](https://crates.io/crates/rustgeek-postgres) | 1.0.0 | 0 | PostgreSQL driver for the RustGeek database layer |
+| 2026-12-24 00:22:17 | [deltajson](https://crates.io/crates/deltajson) | 0.1.0 | 0 | The streaming JSON parser for LLM tool calls - never fails |
+| 2026-12-24 00:23:08 | [kalmar-metrics](https://crates.io/crates/kalmar-metrics) | 0.1.0 | 0 | Classification, regression, ranking, and RAG evaluation metrics for Kalmar |
+| 2026-12-24 00:23:10 | [kalmar-stats](https://crates.io/crates/kalmar-stats) | 0.1.0 | 0 | Statistical tests, correlations, and drift detection for Kalmar |
+| 2026-12-24 00:23:12 | [kalmar-pipeline](https://crates.io/crates/kalmar-pipeline) | 0.1.0 | 0 | Pipelines, scalers, encoders, and cross-validation splitters for Kalmar |
+| 2026-12-24 00:23:14 | [kalmar-viz](https://crates.io/crates/kalmar-viz) | 0.1.0 | 0 | Declarative Vega-Lite JSON chart specs for Kalmar, HTML, and AIDE Studio |
+| 2026-12-24 00:23:38 | [knowledge-vault](https://crates.io/crates/knowledge-vault) | 0.1.0 | 0 | Standalone knowledge vault with vector database, embeddings, and RAG |
+| 2026-12-24 00:27:32 | [quilt-timesfm-rust](https://crates.io/crates/quilt-timesfm-rust) | 0.1.0 | 0 | The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices |
+| 2026-12-24 00:27:52 | [kalmar](https://crates.io/crates/kalmar) | 0.1.0 | 0 | Swiss Army knife for AI and ML in Rust |
+| 2026-12-24 00:29:58 | [bald-pe-locations](https://crates.io/crates/bald-pe-locations) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 00:30:35 | [rustgeek-router](https://crates.io/crates/rustgeek-router) | 1.0.0 | 0 | Trie-based HTTP routing engine for the RustGeek framework |
+| 2026-12-24 00:33:58 | [vs-dir](https://crates.io/crates/vs-dir) | 0.0.1 | 0 | Resolve and create project and user directories for applications |
+| 2026-12-24 00:34:11 | [vs-logging](https://crates.io/crates/vs-logging) | 0.0.1 | 0 | Process-wide tracing setup with console output and buffered file logs |
+| 2026-12-24 00:35:20 | [quilt-edge-arch](https://crates.io/crates/quilt-edge-arch) | 0.1.0 | 0 | The Quilt cellular runtime on the edge — PSRAM ring buffers, pre-dispatch inter… |
+| 2026-12-24 00:38:38 | [project-portfolio-management-datetime](https://crates.io/crates/project-portfolio-management-datetime) | 0.2.0 | 0 | The dates, instants, durations and time zones of the project portfolio manageme… |
+| 2026-12-24 00:38:46 | [project-portfolio-management-domain](https://crates.io/crates/project-portfolio-management-domain) | 0.2.0 | 0 | The pure domain logic of the project portfolio management service: scheduling,… |
+| 2026-12-24 00:40:35 | [promptseam](https://crates.io/crates/promptseam) | 1.0.0 | 0 | A calm terminal companion for coding agents: commits, timestamped prompts, betw… |
+| 2026-12-24 00:40:38 | [rustgeek-serializer](https://crates.io/crates/rustgeek-serializer) | 1.0.0 | 0 | JSON serialization and deserialization for the RustGeek framework |
+| 2026-12-24 00:41:38 | [quilt-core](https://crates.io/crates/quilt-core) | 0.1.0 | 0 | The Quilt polyformalism core traits — BIND/LINK/EFFECT/VIEW/TICK/FORGET on any… |
+| 2026-12-24 00:42:24 | [kalmar-xai](https://crates.io/crates/kalmar-xai) | 0.1.0 | 0 | Model-agnostic explainability (Permutation Importance, PDP/ICE) for Kalmar |
+| 2026-12-24 00:42:53 | [laravel-rota](https://crates.io/crates/laravel-rota) | 0.1.0 | 0 | Rotas for Laravel Rust: who has it when, from a repeating cycle of days with ha… |
+| 2026-12-24 00:44:58 | [anyherd-core](https://crates.io/crates/anyherd-core) | 0.2.0 | 0 | Pure domain types, filter parser and move planner for anyherd. No I/O. |
+| 2026-12-24 00:45:21 | [anyherd-backend](https://crates.io/crates/anyherd-backend) | 0.2.0 | 0 | Anytype API client for anyherd, with API key redaction. |
+| 2026-12-24 00:45:26 | [anyherd-move](https://crates.io/crates/anyherd-move) | 0.2.0 | 0 | Move and copy executor for anyherd, with dependency planning and verification. |
+| 2026-12-24 00:45:34 | [anyherd-cli](https://crates.io/crates/anyherd-cli) | 0.2.0 | 0 | Command-line interface of anyherd: list, filter and move objects in Anytype. |
+| 2026-12-24 00:45:50 | [anyherd-tui](https://crates.io/crates/anyherd-tui) | 0.2.0 | 0 | Terminal user interface of anyherd for browsing and bulk-editing Anytype object… |
+| 2026-12-24 00:46:05 | [quilt-adapters](https://crates.io/crates/quilt-adapters) | 0.1.0 | 0 | Substrate adapters proving the Quilt polyformalism — real crates implementing q… |
+| 2026-12-24 00:47:21 | [estate-data-derive](https://crates.io/crates/estate-data-derive) | 0.1.0 | 0 | #[derive(EstateData)] — estate.data envelope save/load as a one-line derive (ru… |
+| 2026-12-24 00:47:24 | [estate-data-kit](https://crates.io/crates/estate-data-kit) | 0.1.0 | 0 | The estate data envelope (estate.data v1): self-describing, validated, atomic p… |
+| 2026-12-24 00:48:38 | [anyherd](https://crates.io/crates/anyherd) | 0.2.0 | 0 | Terminal UI and command-line tool for Anytype: browse, filter, select, and move… |
+| 2026-12-24 00:50:06 | [snitchy](https://crates.io/crates/snitchy) | 0.1.0 | 0 | A read-only macOS CLI and TUI that explains what is using your network, and why |
+| 2026-12-24 00:50:38 | [rustgeek-storage](https://crates.io/crates/rustgeek-storage) | 1.0.0 | 0 | File storage for the RustGeek framework |
+| 2026-12-24 00:53:31 | [lua-chunk](https://crates.io/crates/lua-chunk) | 0.1.0 | 0 | Read, write and list Lua 5.2 bytecode files |
+| 2026-12-24 00:53:33 | [assistvoxflow](https://crates.io/crates/assistvoxflow) | 1.5.0 | 0 | Idiomatic Rust SDK and raw C99 FFI bindings for AssistVoxFlow (standalone audio… |
+| 2026-12-24 00:53:34 | [lua-compiler](https://crates.io/crates/lua-compiler) | 0.1.0 | 0 | Lua 5.2 compiler with the output of luac 5.2.4, byte for byte |
+| 2026-12-24 00:53:34 | [lua-decompiler](https://crates.io/crates/lua-decompiler) | 0.1.0 | 0 | Lua 5.2 bytecode decompiler |
+| 2026-12-24 00:53:36 | [lua-tools](https://crates.io/crates/lua-tools) | 0.1.0 | 0 | Lua 5.2 bytecode reader, writer, compiler and decompiler, with a check of the r… |
+| 2026-12-24 00:53:50 | [eon-tz](https://crates.io/crates/eon-tz) | 3.0.0 | 0 | IANA time zone database for Eon: tzdata in rearguard form, built with chrono-tz… |
+| 2026-12-24 00:54:35 | [eon-iching](https://crates.io/crates/eon-iching) | 3.0.0 | 0 | I Ching casting, hexagram texts and Liu Yao engine for Eon |
+| 2026-12-24 00:55:07 | [eon-liuren](https://crates.io/crates/eon-liuren) | 3.0.0 | 0 | Da Liu Ren (大六壬) engine for Eon |
+| 2026-12-24 00:56:15 | [known-types-reddit](https://crates.io/crates/known-types-reddit) | 0.2.2 | 0 | Well-known types for Reddit APIs. |
+| 2026-12-24 00:56:31 | [chaski-agents](https://crates.io/crates/chaski-agents) | 0.9.0 | 0 | Agent registry, capability routing, task lifecycle state machine, HITL, and sha… |
+| 2026-12-24 00:57:28 | [chaski-auth](https://crates.io/crates/chaski-auth) | 0.9.0 | 0 | Authentication (mTLS, JWT/OIDC, API keys), RBAC/ACL, namespaces, tamper-evident… |
+| 2026-12-24 00:58:17 | [bifrostlink-pds2](https://crates.io/crates/bifrostlink-pds2) | 0.1.0 | 0 | PDS2 compiler with the bifrostlink service definitions |
+| 2026-12-24 01:00:36 | [rustgeek-testing](https://crates.io/crates/rustgeek-testing) | 1.0.0 | 0 | In-process testing utilities for the RustGeek framework |
+| 2026-12-24 01:03:42 | [cortexkit-occipital-blocks](https://crates.io/crates/cortexkit-occipital-blocks) | 0.1.0 | 0 | Turns the Markdown of agent replies and documents into blocks of styled text fo… |
+| 2026-12-24 01:03:50 | [neurodiversity-adjustment-request-axum-crate](https://crates.io/crates/neurodiversity-adjustment-request-axum-crate) | 0.1.0 | 0 | Example back-end JSON API for a UK workplace neurodiversity reasonable-adjustme… |
+| 2026-12-24 01:03:54 | [neurodiversity-adjustment-response-axum-crate](https://crates.io/crates/neurodiversity-adjustment-response-axum-crate) | 0.1.0 | 0 | Example back-end JSON API for an employer's response to a UK workplace neurodiv… |
+| 2026-12-24 01:03:59 | [neurodiversity-adjustment-review-axum-crate](https://crates.io/crates/neurodiversity-adjustment-review-axum-crate) | 0.1.0 | 0 | Example back-end JSON API for reviewing UK workplace neurodiversity adjustments |
+| 2026-12-24 01:07:26 | [gihon](https://crates.io/crates/gihon) | 0.1.0 | 0 | Plan, package and recover mixed-language products from declared inputs |
+| 2026-12-24 01:07:30 | [assistlexflow-cuda](https://crates.io/crates/assistlexflow-cuda) | 1.1.0-beta | 0 | Optional CUDA GGML backend plugin locator and installer for AssistLexFlow (matc… |
+| 2026-12-24 01:07:33 | [assistvoxflow-cuda](https://crates.io/crates/assistvoxflow-cuda) | 1.5.0 | 0 | Optional CUDA GGML backend plugin locator and installer for AssistVoxFlow (matc… |
+| 2026-12-24 01:08:56 | [bald-elf-replace-names](https://crates.io/crates/bald-elf-replace-names) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 01:08:59 | [bald-layout-note-groups](https://crates.io/crates/bald-layout-note-groups) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 01:10:37 | [rustgeek-middleware](https://crates.io/crates/rustgeek-middleware) | 1.0.0 | 0 | Middleware engine and built-in middleware for the RustGeek framework |
+| 2026-12-24 01:14:34 | [maolan-vespa](https://crates.io/crates/maolan-vespa) | 0.0.1 | 0 | Pure-Rust VESPA vocal ensemble separation for Maolan |
+| 2026-12-24 01:17:30 | [quilt-link](https://crates.io/crates/quilt-link) | 0.1.0 | 0 | .qm module linker for the Quilt polyformalism — catches dangling links and depe… |
 
 ## Data source
 

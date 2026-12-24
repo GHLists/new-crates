@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T00:22:17.018133Z,deltajson,0.1.0,0,0,https://github.com/dz3ai/deltajson,The streaming JSON parser for LLM tool calls - never fails
+2026-12-24T00:23:08.164006Z,kalmar-metrics,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Classification, regression, ranking, and RAG evaluation metrics for Kalmar"
+2026-12-24T00:23:10.525603Z,kalmar-stats,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Statistical tests, correlations, and drift detection for Kalmar"
+2026-12-24T00:23:12.520378Z,kalmar-pipeline,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Pipelines, scalers, encoders, and cross-validation splitters for Kalmar"
+2026-12-24T00:23:14.876892Z,kalmar-viz,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Declarative Vega-Lite JSON chart specs for Kalmar, HTML, and AIDE Studio"
+2026-12-24T00:23:38.427212Z,knowledge-vault,0.1.0,0,0,https://github.com/SuperInstance/knowledge-vault-rs,"Standalone knowledge vault with vector database, embeddings, and RAG"
+2026-12-24T00:27:32.687228Z,quilt-timesfm-rust,0.1.0,0,0,https://github.com/SuperInstance/quilt-timesfm,"The Quilt time.cell cell kind, in no_std Rust, for embedded and edge devices"
+2026-12-24T00:27:52.755181Z,kalmar,0.1.0,0,0,https://github.com/roanbrasil/kalmar,Swiss Army knife for AI and ML in Rust
+2026-12-24T00:29:58.113851Z,bald-pe-locations,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T00:30:35.544984Z,rustgeek-router,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Trie-based HTTP routing engine for the RustGeek framework
+2026-12-24T00:33:58.179267Z,vs-dir,0.0.1,0,0,https://github.com/victoryforphil/AutonomyAge,Resolve and create project and user directories for applications
+2026-12-24T00:34:11.299029Z,vs-logging,0.0.1,0,0,https://github.com/victoryforphil/AutonomyAge,Process-wide tracing setup with console output and buffered file logs
+2026-12-24T00:35:20.136051Z,quilt-edge-arch,0.1.0,0,0,https://github.com/SuperInstance/quilt-edge-arch,"The Quilt cellular runtime on the edge — PSRAM ring buffers, pre-dispatch interception, zero-copy DMA"
+2026-12-24T00:38:38.792187Z,project-portfolio-management-datetime,0.2.0,0,0,https://github.com/project-portfolio-management/project-portfolio-management,"The dates, instants, durations and time zones of the project portfolio management service, over jiff, written and read exactly as the service always has"
+2026-12-24T00:38:46.832484Z,project-portfolio-management-domain,0.2.0,0,0,https://github.com/project-portfolio-management/project-portfolio-management,"The pure domain logic of the project portfolio management service: scheduling, earned value, risk, buffers, tolerances, prioritization, ledgers, imports and validation, with no HTTP, database or appl…"
+2026-12-24T00:40:35.765159Z,promptseam,1.0.0,0,0,https://github.com/YoungMoolahBaby/promptseam,"A calm terminal companion for coding agents: commits, timestamped prompts, between-prompt Git seams, and check freshness"
+2026-12-24T00:40:38.475363Z,rustgeek-serializer,1.0.0,0,0,https://github.com/brothergiez/rustgeek,JSON serialization and deserialization for the RustGeek framework
+2026-12-24T00:41:38.396009Z,quilt-core,0.1.0,0,0,https://github.com/SuperInstance/quilt-core,The Quilt polyformalism core traits — BIND/LINK/EFFECT/VIEW/TICK/FORGET on any substrate
+2026-12-24T00:42:24.479394Z,kalmar-xai,0.1.0,0,0,https://github.com/roanbrasil/kalmar,"Model-agnostic explainability (Permutation Importance, PDP/ICE) for Kalmar"
+2026-12-24T00:42:53.878321Z,laravel-rota,0.1.0,0,0,https://github.com/riseno/laravel-rota,"Rotas for Laravel Rust: who has it when, from a repeating cycle of days with handovers at a time of day, swaps and rota changes one side proposes and the other confirms, a plain history and events, f…"
+2026-12-24T00:44:58.854451Z,anyherd-core,0.2.0,0,0,https://github.com/Mikeprod/anyherd,"Pure domain types, filter parser and move planner for anyherd. No I/O."
+2026-12-24T00:45:21.421472Z,anyherd-backend,0.2.0,0,0,https://github.com/Mikeprod/anyherd,"Anytype API client for anyherd, with API key redaction."
+2026-12-24T00:45:26.827613Z,anyherd-move,0.2.0,0,0,https://github.com/Mikeprod/anyherd,"Move and copy executor for anyherd, with dependency planning and verification."
+2026-12-24T00:45:34.126588Z,anyherd-cli,0.2.0,0,0,https://github.com/Mikeprod/anyherd,"Command-line interface of anyherd: list, filter and move objects in Anytype."
+2026-12-24T00:45:50.498012Z,anyherd-tui,0.2.0,0,0,https://github.com/Mikeprod/anyherd,Terminal user interface of anyherd for browsing and bulk-editing Anytype objects.
+2026-12-24T00:46:05.159172Z,quilt-adapters,0.1.0,0,0,https://github.com/SuperInstance/quilt-adapters,Substrate adapters proving the Quilt polyformalism — real crates implementing quilt-core traits
+2026-12-24T00:47:21.171635Z,estate-data-derive,0.1.0,0,0,https://github.com/WyattAu/estate-data-kit,#[derive(EstateData)] — estate.data envelope save/load as a one-line derive (runtime: estate-data-kit)
+2026-12-24T00:47:24.861805Z,estate-data-kit,0.1.0,0,0,https://github.com/WyattAu/estate-data-kit,"The estate data envelope (estate.data v1): self-describing, validated, atomic persisted state — runtime crate for the #[derive(EstateData)] macro"
+2026-12-24T00:48:38.209728Z,anyherd,0.2.0,0,0,https://github.com/Mikeprod/anyherd,"Terminal UI and command-line tool for Anytype: browse, filter, select, and move objects between spaces."
+2026-12-24T00:50:06.631637Z,snitchy,0.1.0,0,0,https://github.com/asamgx/snitchy,"A read-only macOS CLI and TUI that explains what is using your network, and why"
+2026-12-24T00:50:38.035032Z,rustgeek-storage,1.0.0,0,0,https://github.com/brothergiez/rustgeek,File storage for the RustGeek framework
+2026-12-24T00:53:31.748391Z,lua-chunk,0.1.0,0,0,https://github.com/Vidpic/lua-tools,"Read, write and list Lua 5.2 bytecode files"
+2026-12-24T00:53:33.611729Z,assistvoxflow,1.5.0,0,0,https://github.com/TahsinCr/assistvoxflow,"Idiomatic Rust SDK and raw C99 FFI bindings for AssistVoxFlow (standalone audio pipeline, AEC3/AGC2/GTCRN/VAD, streaming STT, Supertonic 3 TTS, model manager)"
+2026-12-24T00:53:34.251664Z,lua-compiler,0.1.0,0,0,https://github.com/Vidpic/lua-tools,"Lua 5.2 compiler with the output of luac 5.2.4, byte for byte"
+2026-12-24T00:53:34.951331Z,lua-decompiler,0.1.0,0,0,https://github.com/Vidpic/lua-tools,Lua 5.2 bytecode decompiler
+2026-12-24T00:53:36.892673Z,lua-tools,0.1.0,0,0,https://github.com/Vidpic/lua-tools,"Lua 5.2 bytecode reader, writer, compiler and decompiler, with a check of the round trip"
+2026-12-24T00:53:50.911102Z,eon-tz,3.0.0,0,0,https://github.com/sjkim1127/Eon,"IANA time zone database for Eon: tzdata in rearguard form, built with chrono-tz's code generator"
+2026-12-24T00:54:35.954437Z,eon-iching,3.0.0,0,0,https://github.com/sjkim1127/Eon,"I Ching casting, hexagram texts and Liu Yao engine for Eon"
+2026-12-24T00:55:07.841581Z,eon-liuren,3.0.0,0,0,https://github.com/sjkim1127/Eon,Da Liu Ren (大六壬) engine for Eon
+2026-12-24T00:56:15.411824Z,known-types-reddit,0.2.2,0,0,https://github.com/it-is-known/known-types,Well-known types for Reddit APIs.
+2026-12-24T00:56:31.459231Z,chaski-agents,0.9.0,0,0,https://github.com/roanbrasil/chaski,"Agent registry, capability routing, task lifecycle state machine, HITL, and shared state"
+2026-12-24T00:57:28.118909Z,chaski-auth,0.9.0,0,0,https://github.com/roanbrasil/chaski,"Authentication (mTLS, JWT/OIDC, API keys), RBAC/ACL, namespaces, tamper-evident audit, and live Policy-as-Events"
+2026-12-24T00:58:17.886931Z,bifrostlink-pds2,0.1.0,0,0,https://github.com/CertainLach/BifrostLink,PDS2 compiler with the bifrostlink service definitions
+2026-12-24T01:00:36.575342Z,rustgeek-testing,1.0.0,0,0,https://github.com/brothergiez/rustgeek,In-process testing utilities for the RustGeek framework
+2026-12-24T01:03:42.028571Z,cortexkit-occipital-blocks,0.1.0,0,0,https://github.com/cortexkit/occipital,"Turns the Markdown of agent replies and documents into blocks of styled text for the CortexKit apps, also while a reply is being written"
+2026-12-24T01:03:50.547887Z,neurodiversity-adjustment-request-axum-crate,0.1.0,0,0,https://github.com/FormExamples/form-examples,Example back-end JSON API for a UK workplace neurodiversity reasonable-adjustments request form
+2026-12-24T01:03:54.792144Z,neurodiversity-adjustment-response-axum-crate,0.1.0,0,0,https://github.com/FormExamples/form-examples,Example back-end JSON API for an employer's response to a UK workplace neurodiversity adjustments request
+2026-12-24T01:03:59.058102Z,neurodiversity-adjustment-review-axum-crate,0.1.0,0,0,https://github.com/FormExamples/form-examples,Example back-end JSON API for reviewing UK workplace neurodiversity adjustments
+2026-12-24T01:07:26.754185Z,gihon,0.1.0,0,0,https://github.com/reyamira/gihon-rs,"Plan, package and recover mixed-language products from declared inputs"
+2026-12-24T01:07:30.138086Z,assistlexflow-cuda,1.1.0-beta,0,0,https://github.com/TahsinCr/assistlexflow,Optional CUDA GGML backend plugin locator and installer for AssistLexFlow (matching the PyPI assistlexflow-cuda and npm @tahsincr/assistlexflow-cuda-* strategy)
+2026-12-24T01:07:33.221254Z,assistvoxflow-cuda,1.5.0,0,0,https://github.com/TahsinCr/assistvoxflow,Optional CUDA GGML backend plugin locator and installer for AssistVoxFlow (matching the PyPI assistvoxflow-cuda and npm @tahsincr/assistvoxflow-cuda-* strategy)
+2026-12-24T01:08:56.572865Z,bald-elf-replace-names,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T01:08:59.752806Z,bald-layout-note-groups,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T01:10:37.406873Z,rustgeek-middleware,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Middleware engine and built-in middleware for the RustGeek framework
+2026-12-24T01:14:34.325506Z,maolan-vespa,0.0.1,0,0,https://github.com/maolan/vespa,Pure-Rust VESPA vocal ensemble separation for Maolan
+2026-12-24T01:17:30.899211Z,quilt-link,0.1.0,0,0,https://github.com/SuperInstance/quilt-link,.qm module linker for the Quilt polyformalism — catches dangling links and dependency cycles at compile time
