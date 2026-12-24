@@ -1,0 +1,61 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T01:20:33.963935Z,quilt-opt,0.1.0,0,0,https://github.com/SuperInstance/quilt-opt-rust,Algebraic optimizer for the Quilt polyformalism — 5 algebraic laws over the 5 opcodes
+2026-12-24T01:20:36.65967Z,rustgeek-cache,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Caching for the RustGeek framework
+2026-12-24T01:21:13.488088Z,enfusion-logistics,0.1.0,0,0,https://github.com/ShelbyJenkins/milslop,"Arma Reforger installation, PAK, game data, Workshop, launch planning, and runtime control"
+2026-12-24T01:21:25.524001Z,enfusion-connector,0.1.0,0,0,https://github.com/ShelbyJenkins/milslop,Loopback HTTP exchange between an Arma Reforger game or server and a local Rust sidecar
+2026-12-24T01:22:53.739649Z,quilt-cycle,0.1.0,0,0,https://github.com/SuperInstance/quilt-cycle,"Garbage collector where the 5 Quilt opcodes ARE the GC boundary — BIND allocates, LINK defines reachability, EFFECT inverse on collect, VIEW is the read barrier, TICK triggers collection"
+2026-12-24T01:28:12.583917Z,dashden,0.0.1,0,0,https://github.com/Russell0308/dashden,A local server that runs coding-agent chats for you. First release in preparation.
+2026-12-24T01:28:47.945292Z,phi-address,0.2.0,0,0,https://github.com/SuperInstance/phi-address,Penrose content addressing — every cell gets a unique address in an aperiodic pattern using the golden ratio conjugate
+2026-12-24T01:32:08.82157Z,polyglot-client,0.18.0,0,0,https://github.com/coldsmirk/polyglot,"Any database from Rust: a client of the polyglot sidecar, which it starts and supervises."
+2026-12-24T01:32:15.277163Z,rustgeek-controller,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Handler abstraction and typed request extractors for the RustGeek framework
+2026-12-24T01:32:35.495261Z,windsock-alidade,0.1.0,0,0,https://github.com/psefias/windsock,"Call LLM providers behind one interface: OpenAI Chat Completions and Responses, Anthropic Messages, Amazon Bedrock Converse, Google Gemini and Vertex AI, Azure OpenAI, Cohere, and any OpenAI-compatib…"
+2026-12-24T01:32:36.311542Z,windsock-core,0.1.0,0,0,https://github.com/psefias/windsock,The error type shared by every Windsock crate.
+2026-12-24T01:32:39.213911Z,windsock-identity,0.1.0,0,0,https://github.com/psefias/windsock,"Windsock's identity domain: organizations, users, roles, sessions, credentials, MFA, service clients, access/refresh tokens and signing keys, as pure types, rules and storage traits. No I/O."
+2026-12-24T01:32:42.075997Z,windsock-internal,0.1.0,0,0,https://github.com/psefias/windsock,"The internal contract between Windsock's run modes: the credential vault and usage APIs as Rust traits, their wire types, an HTTP transport authenticated with the service's own client credentials, an…"
+2026-12-24T01:32:43.148091Z,windsock-postgres,0.1.0,0,0,https://github.com/psefias/windsock,"Postgres storage for Windsock: every windsock-identity storage trait, the schema and its migrations, settings and the sealed root key."
+2026-12-24T01:36:02.761719Z,geoff,0.1.0,0,0,https://codeberg.org/WonderlandSys/geoff,Generic references
+2026-12-24T01:36:34.137785Z,dirc,0.1.0,0,0,https://github.com/vmarteev/dirc,A two-panel terminal file manager with Dired-style marks and Vim keybindings
+2026-12-24T01:36:38.852997Z,windsock-resource,0.1.0,0,0,https://github.com/psefias/windsock,"What an API or MCP server links to accept Windsock access tokens: RFC 9068 JWT and RFC 7662 introspection verification, DPoP (RFC 9449) proofs, RFC 6750/9449/9470 challenges and RFC 9728 protected re…"
+2026-12-24T01:38:01.739222Z,citeprocx-ffi,0.2.0,0,0,https://github.com/eseifert/citeprocx,"C and C++ interface of citeprocx, a processor for the Citation Style Language (CSL)"
+2026-12-24T01:39:54.275642Z,adsb-recorder-core,0.1.0,0,0,https://github.com/AlexJVig/adsb-recorder,"The shared part of the ADS-B recorder family: the recording file, the clock, the writer, the reader and the live status. It has no link code."
+2026-12-24T01:40:03.218256Z,spotify-player-rspotify-http,0.16.2,0,0,https://github.com/aome510/rspotify,HTTP compatibility layer for RSpotify
+2026-12-24T01:40:29.355136Z,adsb-wifi-recorder,0.1.0,0,0,https://github.com/AlexJVig/adsb-recorder,"Records what an ADS-B receiver sends to an EFB app over Wi-Fi: UDP, WebSocket and HTTP."
+2026-12-24T01:40:36.890487Z,rustgeek-auth,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Authentication and authorization for the RustGeek framework
+2026-12-24T01:40:42.603496Z,adsb-serial-recorder,0.1.0,0,0,https://github.com/AlexJVig/adsb-recorder,Records what an ADS-B receiver sends over a serial port or a USB serial cable.
+2026-12-24T01:40:56.73565Z,adsb-bluetooth-recorder,0.1.0,0,0,https://github.com/AlexJVig/adsb-recorder,Records what an ADS-B receiver sends as Bluetooth LE notifications.
+2026-12-24T01:41:23.110707Z,ruvi-build,0.2.0,0,0,https://github.com/prolaxu/ruvi,"The compiler of ruvi: turns .rui files into Rust from build.rs, with a kit of ready-made components"
+2026-12-24T01:41:24.593934Z,ruvi-macros,0.2.0,0,0,https://github.com/prolaxu/ruvi,"The derives of ruvi, for the state a .rui file shows; use them through the ruvi crate"
+2026-12-24T01:41:27.888568Z,ruvi,0.2.0,0,0,https://github.com/prolaxu/ruvi,"Native apps in Rust, written like Vue: .rui templates compiled to Rust and drawn on the GPU, with no webview"
+2026-12-24T01:41:31.258673Z,ruvi-cli,0.2.0,0,0,https://github.com/prolaxu/ruvi,"The ruvi command: make a native app, run it with hot reload and an inspector, check it, and pack it for Android"
+2026-12-24T01:41:32.599634Z,ruvi-net,0.2.0,0,0,https://github.com/prolaxu/ruvi,"HTTP requests for ruvi apps, shown and controlled in ruvi dev and faked in tests"
+2026-12-24T01:41:35.48417Z,training-throttle,0.1.0,0,0,https://github.com/SuperInstance/training-throttle-rust,ML training backpressure controller — signal-weighted multi-signal throttling with EMA smoothing and rate limiting
+2026-12-24T01:46:12.505523Z,windsock-server,0.1.0,0,0,https://github.com/psefias/windsock,"Windsock's HTTP API as a library: sign-in, organizations, API keys, MFA, OAuth 2.0 tokens, admin and settings routes, and request authentication."
+2026-12-24T01:47:23.759008Z,cortenql_errors,0.1.0,0,0,https://github.com/corten-ql/cortenql,The error types that the CortenQL crates share
+2026-12-24T01:47:41.214078Z,cortenql_graphql,0.1.0,0,0,https://github.com/corten-ql/cortenql,"GraphQL documents, schemas and schema validation for CortenQL"
+2026-12-24T01:47:57.142938Z,cortenql_engine,0.1.0,0,0,https://github.com/corten-ql/cortenql,The engine of CortenQL: plans and executes GraphQL operations
+2026-12-24T01:48:02.013833Z,cortenql_codegen,0.1.0,0,0,https://github.com/corten-ql/cortenql,"Generates Rust types from a GraphQL schema for CortenQL services, for use in build scripts"
+2026-12-24T01:48:16.233807Z,cortenql_macros,0.1.0,0,0,https://github.com/corten-ql/cortenql,"The schema!, #[resolver], #[provide] and #[fragment] macros of CortenQL"
+2026-12-24T01:50:39.533474Z,rustgeek-jobs,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Background jobs for the RustGeek framework
+2026-12-24T01:55:45.855031Z,windsock-gate,0.1.0,0,0,https://github.com/psefias/windsock,"Windsock's agent gateway: validates Windsock access tokens with the issuer's public keys only and reaches the credential vault by reference through the internal API, never opening it."
+2026-12-24T01:58:38.205241Z,cortenql_service,0.1.0,0,0,https://github.com/corten-ql/cortenql,Sets up a CortenQL service and executes operations on it
+2026-12-24T02:00:35.252671Z,rustgeek-multipart,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Multipart form uploads for the RustGeek framework
+2026-12-24T02:01:33.411452Z,kafes-jindo,0.1.0,0,0,https://github.com/etairi/kafes,"Jindo (Hwang, Lee, Seo and Song, ePrint 2026/044): commitments to multilinear polynomials over prime fields of 128 to 1024 bits, encoded into a lattice ring, with hiding evaluation proofs of batches…"
+2026-12-24T02:01:39.496017Z,opendoors-sys,6.4.0,0,0,https://github.com/RealDeuce/OpenDoors,Raw native bindings for the OpenDoors BBS toolkit
+2026-12-24T02:02:02.569052Z,opendoors,6.4.0,0,0,https://github.com/RealDeuce/OpenDoors,A safe Rust interface for writing OpenDoors BBS doors
+2026-12-24T02:03:52.241385Z,opencleaner,0.1.0,0,0,https://github.com/scorpionlegend/OpenCleaner,"Cross-platform, headless junk-cleaning engine written entirely in Rust"
+2026-12-24T02:05:26.349274Z,windsock-vault,0.1.0,0,0,https://github.com/psefias/windsock,"Windsock's credential vault: secrets agents and services use on behalf of people and organizations, sealed by the identity server's root key, stored by reference, read only with a token scoped to the…"
+2026-12-24T02:08:52.933992Z,cortenql_tenant_api,0.1.0,0,0,https://github.com/corten-ql/cortenql,The API that CortenQL resolvers are written with
+2026-12-24T02:09:02.015571Z,sc-compose-config,1.10.1,0,0,https://github.com/randlee/sc-compose,Layered configuration for the sc-compose toolchain.
+2026-12-24T02:09:35.356079Z,sc-compose-packs,1.10.1,0,0,https://github.com/randlee/sc-compose,Template and example pack discovery and import.
+2026-12-24T02:10:08.924002Z,sc-compose-reports,1.10.1,0,0,https://github.com/randlee/sc-compose,"Report discovery, rendering, and publication for sc-compose."
+2026-12-24T02:10:36.796004Z,rustgeek-openapi,1.0.0,0,0,https://github.com/brothergiez/rustgeek,OpenAPI 3.1 generation for the RustGeek framework
+2026-12-24T02:14:17.054209Z,bald-elf-replace-state-words,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T02:16:22.366139Z,windsock-auth,0.1.0,0,0,https://github.com/psefias/windsock,"Windsock open-source identity server, credential vault, and AI agent gateway binary (`windsock init`, `windsock serve --mode identity|gate|all`, `windsock openapi`)."
+2026-12-24T02:17:18.71278Z,bald-elf-replace-arrays,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:17:26.278789Z,bald-elf-replace-template,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:17:28.196866Z,bald-elf-replace-unbind,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:17:30.755661Z,bald-layout-linker-names,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:17:52.863245Z,ergo-aeron-sys-x86_64-pc-windows-msvc,0.1.1+aeron.1.54.4,0,0,https://github.com/mimran1980/ergo-aeron,"Static Aeron libraries and headers for x86_64-pc-windows-msvc, used by ergo-aeron-sys"
+2026-12-24T02:19:20.898875Z,cortenql_tenant_runtime,0.1.0,0,0,https://github.com/corten-ql/cortenql,Runs the resolvers of CortenQL tenant modules on the engine
+2026-12-24T02:20:14.877427Z,bald-macho-dylib-interface,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:20:35.461201Z,rustgeek-realtime,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Server-sent events and WebSockets for the RustGeek framework
