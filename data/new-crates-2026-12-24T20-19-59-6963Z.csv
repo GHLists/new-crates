@@ -1,0 +1,49 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T19:22:01.855794Z,duct-ops-enfusion,0.1.0,0,0,https://github.com/ShelbyJenkins/milslop,"Start and stop Arma Reforger games, inspect host status and logs, manage add-ons and prepare game sources"
+2026-12-24T19:22:02.590682Z,enfusion-workbench-client,0.1.0,0,0,https://github.com/ShelbyJenkins/milslop,Automate Arma Reforger Workbench on Windows through its NET API and the bundled helper add-on
+2026-12-24T19:22:11.668687Z,tinycorder,1.3.0,0,0,https://github.com/25Dark25/ObsLite,"Lightweight screen recorder for Windows and Linux, with experimental macOS support"
+2026-12-24T19:22:31.287067Z,ever-recu-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Recu command line
+2026-12-24T19:23:41.415117Z,manifold-io,0.2.48,0,0,https://github.com/ShamanicArts/manifold,"MIT-clean opt-in host audio and MIDI I/O ports, lock-free MIDI alignment, and duplex latency calibration for Manifold."
+2026-12-24T19:23:41.977093Z,manifold-stream,0.2.48,0,0,https://github.com/ShamanicArts/manifold,"MIT-clean opt-in streaming audio I/O: WAV/PCM backends, lock-free SPSC rings, and an off-audio I/O worker."
+2026-12-24T19:23:42.604633Z,manifold-host-clap,0.2.48,0,0,https://github.com/ShamanicArts/manifold,MIT-clean opt-in hosted plug-in backend seam and CLAP host adapter for Manifold.
+2026-12-24T19:24:26.256601Z,mqa-detector-db,0.1.0,0,0,https://github.com/androxylo/mqa_detector,"SQLite storage for mqa-detector: track checksums, analysis timestamps and stale-record purging"
+2026-12-24T19:25:23.626362Z,tapekeep-export,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:31:26.579913Z,rustgeek-mail,1.2.0,0,0,https://github.com/brothergiez/rustgeek,Email delivery for the RustGeek framework
+2026-12-24T19:32:33.619965Z,rustgeek-mssql,1.2.0,0,0,https://github.com/brothergiez/rustgeek,SQL Server driver for the RustGeek database layer
+2026-12-24T19:33:03.291896Z,rustgeek-oauth,1.2.0,0,0,https://github.com/brothergiez/rustgeek,Google and GitHub login for the RustGeek framework
+2026-12-24T19:33:11.950728Z,ever-sh-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever SH command line
+2026-12-24T19:33:14.681082Z,rustgeek-pay,1.2.0,0,0,https://github.com/brothergiez/rustgeek,Stripe and Xendit payment clients for the RustGeek framework
+2026-12-24T19:33:26.469448Z,ever-gauzy-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Gauzy command line
+2026-12-24T19:33:38.034264Z,rustgeek-push,1.2.0,0,0,https://github.com/brothergiez/rustgeek,Firebase Cloud Messaging push notifications for the RustGeek framework
+2026-12-24T19:35:33.978313Z,mqa-detector-match,0.1.0,0,0,https://github.com/androxylo/mqa_detector,"Audio fingerprinting, tag normalization, master grouping and replacement recommendations for mqa-detector"
+2026-12-24T19:36:13.75649Z,tapekeep-mcp,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:40:26.697203Z,rust-re-core,0.1.0,0,0,https://github.com/eddiethedean/re-rs,Interpreter-independent core for rust-re (0.1 compatibility profile preview)
+2026-12-24T19:40:37.604569Z,rustgeek-rabbitmq,1.2.0,0,0,https://github.com/brothergiez/rustgeek,RabbitMQ publisher and consumer for the RustGeek framework
+2026-12-24T19:41:44.894782Z,duckdbx,0.1.0,0,0,https://github.com/sumimi-dev/duckdbx,Link the DuckDB that duckdbx compiled and published — for anybody who builds on top of DuckDB.
+2026-12-24T19:43:33.529334Z,hippopay,0.2.0,0,0,https://github.com/x2pay/hippopay-rust,Unofficial Rust client for the HippoPay Slip API: verify Thai bank transfer slips via QR code or slip picture
+2026-12-24T19:44:04.840623Z,ever-rec-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Rec command line
+2026-12-24T19:46:24.06339Z,tauri-plugin-graft,0.2.0,0,0,https://github.com/graftweb/graft,Graft for Tauri: serves Graft app packages on graft://<key>/ and keeps their file contents on disk
+2026-12-24T19:46:40.07916Z,mqa-detector-mcp,0.1.0,0,0,https://github.com/androxylo/mqa_detector,Read-only Model Context Protocol (MCP) stdio server for querying mqa-detector scan results
+2026-12-24T19:47:24.775988Z,tapekeep-cli,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:50:21.796825Z,detachd,0.1.0,0,0,,"A lightweight, self-hosted remote companion for AI coding agents, connecting terminal-based agents to messaging platforms."
+2026-12-24T19:50:24.282077Z,fuhenwaker,0.1.0,0,0,https://github.com/fuhenlabs/fuhenwaker,"Builds a `Waker` from a plain closure without `alloc::task::Wake`, so the same waker construction works on a host, on wasm and on a core without pointer-width atomics. No allocator of its own and no…"
+2026-12-24T19:50:38.311995Z,rustgeek-search,1.2.0,0,0,https://github.com/brothergiez/rustgeek,Meilisearch and Elasticsearch clients for the RustGeek framework
+2026-12-24T19:54:32.546272Z,ever-hust-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Hust command line
+2026-12-24T19:55:59.487716Z,bifrostlink-noise,0.1.0,0,0,https://github.com/CertainLach/BifrostLink,Noise handshake and encryption for bifrostlink
+2026-12-24T19:57:57.007051Z,mqa-detector,0.1.0,0,0,https://github.com/androxylo/mqa_detector,"Read-only FLAC library scanner: detects MQA encoding and surround bitstreams, measures dynamic range and defects, ranks quality, exposes results over MCP"
+2026-12-24T19:59:13.454413Z,tapekeep-server,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T20:00:37.387978Z,rustgeek-sqlite,1.2.0,0,0,https://github.com/brothergiez/rustgeek,SQLite driver for the RustGeek database layer
+2026-12-24T20:04:37.685468Z,npulab,0.1.3,0,0,https://github.com/buamod/npulab,"The local NPU & AI hardware lab, written in pure Rust — detect ANE/Intel/AMD/Qualcomm NPU, fit and run models, benchmark Core ML compute units"
+2026-12-24T20:04:59.572338Z,ever-jobs-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Jobs command line
+2026-12-24T20:05:11.144695Z,recurs-core,0.1.0,0,0,https://github.com/eddiethedean/recurs,Interpreter-independent core for recurs (0.1 compatibility profile preview)
+2026-12-24T20:08:34.466801Z,admissible,0.0.1,0,0,,"Name reserved for the admissible suite: one source for which input a program accepts, as validated types. This version has no public API."
+2026-12-24T20:08:36.813713Z,admissible_core,0.0.1,0,0,,"Name reserved for the core of the admissible suite: kinds of input, their rules and their refusals. This version has no public API."
+2026-12-24T20:08:38.98447Z,admissible_derive,0.0.1,0,0,,Name reserved for the declaration macros of the admissible suite. This version has no public API.
+2026-12-24T20:10:27.18656Z,nmoose,0.0.1,0,0,https://github.com/mcsquared/nmoose,An NMOS (Networked Media Open Specifications) library in Rust
+2026-12-24T20:10:28.433995Z,nmoose-axum,0.0.1,0,0,https://github.com/mcsquared/nmoose,axum adapter for the nmoose IS-04 Node API.
+2026-12-24T20:10:29.129733Z,nmoose-reqwest,0.0.1,0,0,https://github.com/mcsquared/nmoose,reqwest adapter for an nmoose node's registration with an IS-04 registry.
+2026-12-24T20:10:40.565654Z,rustgeek-telemetry,1.2.0,0,0,https://github.com/brothergiez/rustgeek,"OTLP metric export for Datadog, New Relic and other collectors"
+2026-12-24T20:13:17.725701Z,tree-sitter-likec4,0.1.0,0,0,https://github.com/martynovs/tree-sitter-likec4,"LikeC4 grammar for tree-sitter, generated from likec4/likec4's Langium grammar"
+2026-12-24T20:13:59.929747Z,playact2-lint,0.0.9,0,0,https://github.com/hushink/playact2,"XML linter for playact2 behavior trees: semantic, structural, and style diagnostics"
+2026-12-24T20:15:25.547309Z,ever-demand-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Demand command line
+2026-12-24T20:16:50.419564Z,stratum-usage,0.2.0,0,0,https://github.com/DreamLab-AI/stratum,Offline token accounting and shell pattern reports for selected Claude Code and Codex logs
