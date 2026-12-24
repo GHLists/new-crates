@@ -1,0 +1,29 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T02:25:04.440085Z,phi-lattice,0.1.0,0,0,https://github.com/SuperInstance/phi-lattice,"Sparse tensor algebra on the A4 lattice — Penrose cut-and-project fields, graph Laplacians, window-space spectral methods, and exact diffraction"
+2026-12-24T02:29:35.910763Z,cortenql,0.1.0,0,0,https://github.com/corten-ql/cortenql,"A GraphQL framework for services that many teams contribute to, ported from Airbnb Viaduct"
+2026-12-24T02:29:58.477971Z,bald-macho-incr-import-release,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:30:13.748481Z,qsv-diff,0.2.0,0,0,https://github.com/dathere/qsv-diff,"Compare two CSVs - with ludicrous speed 🚀. A fork of csv-diff, maintained for qsv."
+2026-12-24T02:30:35.860988Z,rustgeek-redis,1.0.0,0,0,https://github.com/brothergiez/rustgeek,Redis cache and job queue for the RustGeek framework
+2026-12-24T02:31:08.943387Z,ai-memory-a2a,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,Pure Google Agent2Agent (A2A 1.0) protocol layer and wire DTOs for ai-memory
+2026-12-24T02:31:09.571129Z,ai-memory-ffi,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,C-ABI FFI surface for ai-memory
+2026-12-24T02:31:10.12408Z,ai-memory-mcp-core,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L0 pure domain models, DTOs, errors, validation, visibility, profiles, receipts, and leaf utilities for ai-memory"
+2026-12-24T02:31:11.017755Z,ai-memory-test-support,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,Internal test-support primitives for the ai-memory workspace
+2026-12-24T02:31:12.403008Z,ai-memory-security,1.0.3,0,0,https://github.com/alphaonedev/ai-memory-mcp,"L1 identity, crypto, encryption, governance, config, posture, secret screening, signed events, audit, logging, metrics, and cost for ai-memory"
+2026-12-24T02:35:34.120149Z,axcp,0.1.0,0,0,https://github.com/HuntedByTheIRS/arsenic,"Rust bindings for AXCP, a compressed append-only container for labeled chess positions"
+2026-12-24T02:39:51.092112Z,cortenql-cli,0.1.0,0,0,https://github.com/corten-ql/cortenql,"The command cortenql, which creates CortenQL services and adds modules to them"
+2026-12-24T02:40:02.895042Z,bald-undefined-collect,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T02:40:40.303866Z,rustgeek,1.0.0,0,0,https://github.com/brothergiez/rustgeek,"A native, modular, async-first REST API framework for Rust"
+2026-12-24T02:46:41.749164Z,bevy_arioso,0.0.1,0,0,https://github.com/Mel-meel/bevy_arioso,"A Bevy plugin for the arioso audio middleware: sound banks as assets, a listener, emitters, events and parameters."
+2026-12-24T02:50:41.227586Z,rustgeek-cli,1.0.0,0,0,https://github.com/brothergiez/rustgeek,The `geek` command line tool of the RustGeek framework
+2026-12-24T03:00:38.477339Z,pearl-instructions,0.14.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The instructions a tree carries for the work in it, read from AGENTS.md files."
+2026-12-24T03:00:57.895209Z,pearl-skills,0.14.0,0,0,https://github.com/OverbearingPearl/pearl-agent,"The skills a tree and pearl's home offer, read from SKILL.md files."
+2026-12-24T03:02:06.721001Z,uxc-mcp,0.24.0,0,0,https://github.com/holon-run/uxc,Dependency-light in-process MCP client for stdio and Streamable HTTP
+2026-12-24T03:02:08.730251Z,uxc-client,0.24.0,0,0,https://github.com/holon-run/uxc,"Embedder-friendly, feature-gated OpenAPI, GraphQL, and JSON-RPC client library without CLI/store coupling"
+2026-12-24T03:09:14.446939Z,pi-runtime,0.1.0,0,0,https://github.com/aimpact-inc/pi-runtime,Host-controlled JSONL LLM agent runtime without a TUI or native plugins
+2026-12-24T03:09:46.011948Z,bald-args-exports,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T03:09:49.408992Z,bald-args-tables,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T03:09:57.959301Z,bald-fast-relink-rehash,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T03:13:42.372742Z,bok,0.0.0,0,0,https://github.com/victor-software-house/bok,Rust struct and enum ergonomics between bon and Lombok
+2026-12-24T03:13:50.848488Z,bok-macros,0.0.0,0,0,https://github.com/victor-software-house/bok,Procedural macros for the bok Rust struct and enum ergonomics crate
+2026-12-24T03:16:58.096969Z,musonza-chat,0.1.0,0,0,https://github.com/musonza/chat-rust,"Chat for Laravel for Rust apps: conversations, messages, live updates, notifications, search and bots."
+2026-12-24T03:18:34.21145Z,aarecords,0.1.0,0,0,https://github.com/Meaha2000/Anime-Akashic-Records,Official lightweight Rust SDK for the Anime Akashic Records (AAR) API.
