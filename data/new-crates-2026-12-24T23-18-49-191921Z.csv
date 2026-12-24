@@ -1,0 +1,62 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T22:20:11.133618Z,exifx,0.1.1,0,0,https://github.com/kirklin/exifx,"Read, write and edit meta information in files: a Rust reimplementation of ExifTool"
+2026-12-24T22:20:30.932154Z,remowt-guestfs,0.2.0,0,0,,"Guest side of remowt file sharing: share mapping, bind links, VM-owned directories"
+2026-12-24T22:20:32.902038Z,remowt-ui,0.2.0,0,0,,"Surfaces, drawing and input on the user's desktop"
+2026-12-24T22:20:33.385176Z,remowt-video,0.2.0,0,0,,Video encoding and decoding for remote windows
+2026-12-24T22:20:37.404804Z,kozogami-color,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Color structs and color conversion utilities for Kōzogami
+2026-12-24T22:20:37.516509Z,remowt-compositor,0.2.0,0,0,,Headless Wayland compositor serving remote windows over the window protocol or VNC
+2026-12-24T22:20:44.068511Z,remowt-viewer,0.2.0,0,0,,Shows the windows of remote applications on the user's desktop
+2026-12-24T22:20:49.811535Z,kozogami-paint,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Minimal 2D graphics library used in Kōzogami
+2026-12-24T22:21:45.103232Z,ever-iq-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever IQ command line
+2026-12-24T22:23:13.26838Z,five-card,0.1.1,0,0,https://github.com/lnvitesace/five-card,"Five-card poker hand evaluator with no lookup tables, no unsafe code and no dependencies"
+2026-12-24T22:24:24.887043Z,ui-schema-rust-kit-codemirror,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust-codemirror,"Unofficial: UI Schema's @ui-schema/kit-codemirror (bemit), translated to Rust by a pipeline and drawn with egui"
+2026-12-24T22:27:02.035578Z,bald-output-deleted,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T22:30:43.914386Z,quantlinks-net-air-iface,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Deterministic air-interface drivers and framing/escaping for RNode, KISS, AX.25, serial, BLE, and Pipe"
+2026-12-24T22:30:50.110246Z,kozogami,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,An easy-to-use immediate mode GUI that runs on both web and native
+2026-12-24T22:31:01.205607Z,quantlinks-net-crypto,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"CNSA 2.0 suite registry, cryptographic primitives, identity, and framing for quantlinks"
+2026-12-24T22:31:06.999987Z,quantlinks-net-local-ipc,1.2.2,0,0,https://github.com/quantlinks/quantlinks,Cross-platform user-scoped local IPC endpoint/listener/peer-credential primitives for quantlinks daemons
+2026-12-24T22:31:07.403503Z,tramavelo,0.1.0,0,0,https://github.com/kathennn/tramavelo,CPU renderer for self-contained glTF scenes
+2026-12-24T22:31:09.568779Z,quantlinks-net-supervisor,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Workload lifecycle state machine, restart backoff/crash-loop cap, health checks, resource governors, and idempotent emergency stop"
+2026-12-24T22:31:12.665133Z,quantlinks-net-auth,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"pq-ucan capability chains, leases, revocation epochs, and did:key principals for quantlinks"
+2026-12-24T22:31:37.602917Z,cloacina-provider-postgres,0.1.0,0,0,https://github.com/colliery-io/cloacina,"Postgres provider for cloacina: query, execute and query_to_file task members (native)."
+2026-12-24T22:31:49.510291Z,cloacina-provider-mysql,0.1.0,0,0,https://github.com/colliery-io/cloacina,"MySQL provider for cloacina: query, execute, query_to_file, rows_present and new_rows members (native)."
+2026-12-24T22:32:11.743811Z,ever-saas-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever SaaS command line
+2026-12-24T22:34:01.714454Z,ui-schema-rust-material-code,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust-codemirror,"Unofficial: UI Schema's @ui-schema/material-code (bemit), translated to Rust by a pipeline and drawn with egui"
+2026-12-24T22:34:03.482563Z,atlas-erofs,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-erofs,"Read EROFS images (Android and container read-only filesystem): uncompressed, chunked, LZ4, LZMA, DEFLATE and Zstandard compressed files, xattrs."
+2026-12-24T22:34:45.894435Z,emu198x-commodore-datasette,0.1.0,0,0,https://github.com/emu198x/commodore-c64,"The Datasette tape deck for Commodore machines: motor, PLAY sense, read pulses and recorded writes"
+2026-12-24T22:35:53.542709Z,vigeo-faa-charts,0.1.0,0,0,https://github.com/AlexJVig/viGeo,"viGeo: FAA chart list, crop boundaries and chart quirks."
+2026-12-24T22:35:56.57116Z,vigeo-format-pmtiles,0.1.0,0,0,https://github.com/AlexJVig/viGeo,viGeo: writes tiles into a PMTiles file.
+2026-12-24T22:38:49.099308Z,atlas-hop,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-hop,"Hop: encrypted, resumable peer-to-peer file transfer over QUIC. Pinned mutual TLS, chunk hashes, a resume journal, hardened manifest and name parsing."
+2026-12-24T22:39:29.326482Z,behavioral,0.0.0,0,0,https://github.com/behavioral-sh/behavioral,Behavioral agent harness and runtime.
+2026-12-24T22:39:34.177884Z,atlas-lvm,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-lvm,"Read LVM2 physical volumes and volume groups: labels, metadata areas, the text metadata, linear, striped and mirrored logical volumes; write through linear and striped ones."
+2026-12-24T22:40:07.045822Z,quantlinks-net-envelope,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Operating envelopes, hard cutoffs, wire-cost budgets, transcript pinning, and intent presets for quantlinks"
+2026-12-24T22:40:55.847314Z,atlas-raid,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-raid,"Read and write Linux MD RAID (mdadm) arrays: superblocks 0.90 and 1.x, RAID 0, 1, 4, 5, 6 and 10 read, degraded too, RAID 0, 1 and 10 written through."
+2026-12-24T22:41:04.132105Z,atlas-simg,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-simg,"Read Android sparse images (simg) as a plain BlockSource: raw, fill and don't-care chunks."
+2026-12-24T22:42:38.164165Z,atlas-wim,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-wim,"Read Windows Imaging (WIM) files: images, file trees and the XPRESS and LZX decompressors, in safe Rust."
+2026-12-24T22:42:38.206045Z,ever-docs-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Docs command line
+2026-12-24T22:43:20.50815Z,hwfetch,0.0.1,0,0,https://github.com/nikolchaa/hwfetch,"A fast, fully configurable system fetch tool built on hwinfo-core"
+2026-12-24T22:44:08.200888Z,kozogami-winit,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Bindings for using Kōzogami with winit
+2026-12-24T22:44:22.23433Z,ui-schema-rust-kit-dnd,0.1.3,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/kit-dnd (bemit), translated to Rust by a pipeline"
+2026-12-24T22:44:28.239712Z,cloacina-provider-duckdb,0.1.0,0,0,https://github.com/colliery-io/cloacina,"DuckDB provider for cloacina: query, execute, query_to_file, rows_present and new_rows members (native)."
+2026-12-24T22:46:42.534734Z,sroiq-cli,0.1.1,0,0,https://github.com/penserai/sroiq,"Command-line interface for the SROIQ OWL 2 DL reasoner (classify, realize, SPARQL 1.1, minimal justifications, Lean 4 proof export, and Protégé bridge)."
+2026-12-24T22:49:00.912753Z,quantlinks-net-keystore,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Key custody: node and user identity keys, OS keystore bindings, Argon2id fallback, DEK-wrapped software ML-DSA-87 keys, rotation, recovery shares, and memory protection helpers"
+2026-12-24T22:52:35.148751Z,bevy_human_hair,1.0.0,0,0,https://github.com/jCzachor6/bevy-human,"Scalp hair for bevy_human: generated by embedded Infinite Props programs, fitted to the head, drawn and moved in Bevy."
+2026-12-24T22:54:18.513393Z,kozogami-glow,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Bindings for using Kōzogami natively using the glow library
+2026-12-24T22:54:22.502465Z,atlas-zfs,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-zfs,"Find ZFS pools: the vdev labels, the uberblock ring and the vdev tree, with each pool's layout and the devices that are missing. Datasets are not read."
+2026-12-24T22:54:34.035977Z,ui-schema-rust-material-dnd,0.1.3,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/material-dnd (bemit), translated to Rust by a pipeline, drawn with egui and Material 3"
+2026-12-24T22:55:32.628431Z,lamellar-solvers,0.1.0,0,0,https://github.com/pnnl/lamellar,"Experimental: Generic distributed numerical solvers on Lamellar: Krylov (Lanczos) propagation, linear, nonlinear and block eigen solvers, time integrators, tall-skinny QR, Riemannian L-BFGS and exact…"
+2026-12-24T22:55:45.967463Z,lamellar-lseda,0.1.0,0,0,https://github.com/pnnl/lamellar,"Experimental: large-scale exploratory data analysis on Lamellar: distributed UMAP (fuzzy simplicial set, symmetrization, layout) and HDBSCAN on a kNN graph"
+2026-12-24T22:59:21.932599Z,roder-ext-decisions,0.1.1,0,0,https://github.com/RoderAI/roder,Agentic software development tools and SDKs for Roder.
+2026-12-24T23:00:51.190647Z,plotato-mcp,0.6.0,0,0,https://github.com/cvanelteren/plotato,Standalone zero-Python native Rust MCP (Model Context Protocol) JSON-RPC 2.0 stdio server for Plotato
+2026-12-24T23:04:31.478182Z,kozogami-wgpu,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Bindings for using Kōzogami natively using the wgpu library
+2026-12-24T23:04:39.929135Z,phrasebook-core,0.0.0,0,0,https://github.com/udoprog/phrasebook,"The stable core of phrasebook: message catalogs, the phrasebook built from them and the handle components read, for libraries to share with the apps that use them."
+2026-12-24T23:04:53.596307Z,ui-schema-rust-material-pickers,0.1.3,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/material-pickers (bemit), translated to Rust by a pipeline, drawn with egui and Material 3"
+2026-12-24T23:07:03.873005Z,atlas-ldm,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-ldm,"Windows Dynamic Disks (LDM): read the database, build simple, spanned, striped, mirrored and RAID-5 volumes, write through to the first three."
+2026-12-24T23:07:42.642849Z,csv-sql-inference,0.2.0,0,0,https://github.com/claytomode/csv-sql-inference,Infer strict SQL column types from CSV files and generate CREATE TABLE DDL or SQLModel classes
+2026-12-24T23:07:54.859591Z,quantlinks-net-mesh,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Sans-io identity-addressed mesh packets, path table, and forwarding decisions"
+2026-12-24T23:09:59.343661Z,quantlinks-net-obs,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Redacted observability: structured logs, metrics, qlog sampling/rotation, opt-in OTLP export, and support bundles"
+2026-12-24T23:10:44.084627Z,iqson,0.1.0,0,0,https://github.com/iqsonai/iqson-rust,"Client for the IQ Son API: ask AI models, stream answers, list models and read your wallet balance."
+2026-12-24T23:13:14.615067Z,cargo-knife,0.1.0,0,0,https://github.com/leonsilicon/cargo-knife,"Compiles one large generated crate in slices, so that it takes less memory: cargo knife build"
+2026-12-24T23:14:12.710533Z,ui-schema-rust-material-color,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust-color,"Unofficial: UI Schema's @ui-schema/material-color (bemit), translated to Rust by a pipeline and drawn with egui"
+2026-12-24T23:16:54.410546Z,kozogami-frame,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Kōzogami framework - write GUI apps that compiles to web and/or natively
+2026-12-24T23:18:16.476639Z,atlas-spaces,26.2.0-a,0,0,https://github.com/05Narwhal/atlas-spaces,"Windows Storage Spaces: read the pool database and the simple, mirrored, single and dual parity, tiered and thin spaces on its member disks."
