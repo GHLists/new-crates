@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T11:21:28.410611Z,bald-pe-coff-symtab-table,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T11:21:31.134226Z,bald-pe-traditional-import,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T11:21:34.947889Z,bald-string-tail,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T11:21:38.718808Z,bald-undefined-diagnose,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T11:21:41.86158Z,bald-wasm-customs,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T11:23:28.470595Z,towerview,0.1.0,0,0,https://github.com/Athreyas/towerview,Terminal dashboard that finds what runs on a Linux host and shows it on any screen.
+2026-12-24T11:24:18.144162Z,akio-turn,1.0.0,0,0,https://github.com/lesismal/akio,"akio STUN and TURN (RFC 8489, RFC 8656): servers over akio UDP, TCP, TLS and DTLS, and a sans-io client"
+2026-12-24T11:25:50.828568Z,gemmstone-scheduler,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Hardware topology discovery, QoS WorkScheduler, ThreadPool, SME2 permit governor, HardwareArbiter, and AccelPolicy"
+2026-12-24T11:26:31.387442Z,fbr-invoicing,0.1.0,0,0,https://github.com/amjadiqbal/fbr-invoicing,"Unofficial FBR (Pakistan) Digital Invoicing and POS (IMS) client for Rust: post and validate sales invoices, debit notes, all reference APIs, local validation, integer-paisa tax maths, receipt QR cod…"
+2026-12-24T11:27:52.957726Z,rusmlai,1.0.0,0,0,https://github.com/KartikAg13/rusmlai,"Tabular machine learning with pandas, scikit-learn and seaborn names, on Polars"
+2026-12-24T11:28:00.631471Z,gemmstone-kernels,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,Allocation-free scalar and complex GEMM engine with Apple SME2/NEON microkernels for strided matrices
+2026-12-24T11:28:46.02773Z,oxirea-for-games,0.1.0,0,0,https://github.com/bnomei/oxirea,"A small 2D window, input and rendering host for games on iOS, macOS and Linux"
+2026-12-24T11:29:30.084729Z,laravel-dump-server,0.1.0,0,0,https://github.com/amjadiqbal/laravel-dump-server,"dump!/dd! for Laravel Rust, streamed to a dump server: coloured terminal, HTML file, JSON lines or a live browser viewer, with request context, filters, search, query feed and test helpers. Community…"
+2026-12-24T11:30:22.745898Z,bald-wasm-symbol-ranks,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T11:30:42.778691Z,vinylla,0.0.1,0,0,https://github.com/Holzhaus/vinylla.git,Rust library for working with timecode vinyl/CD audio for DVS systems.
+2026-12-24T11:34:28.709749Z,akio-ws,1.0.0,0,0,https://github.com/lesismal/akio,"akio WebSocket (RFC 6455) server sessions and client, with permessage-deflate"
+2026-12-24T11:36:15.349644Z,pk-sms,0.1.0,0,0,https://github.com/amjadiqbal/pk-sms,"Pakistan SMS and OTP gateways for Rust: SendPK, Lifetime SMS, Veevo Tech plus Twilio, Vonage and Infobip behind one core, with failover, Urdu-aware part counting, +92 number normalising, OTP with rat…"
+2026-12-24T11:37:39.480995Z,laravel-azure-storage,0.1.0,0,0,https://github.com/amjadiqbal/laravel-azure-storage,"Azure Blob Storage disk for Laravel Rust: streaming block uploads, SAS and user-delegation temporary URLs (download and upload), CDN URLs, Entra ID / managed identity, connection strings, metadata, t…"
+2026-12-24T11:38:12.00862Z,rustcv-camera,0.2.0,0,0,https://github.com/RustCV/RustCV,Cross-platform camera capture library with zero-copy and OpenCV-compatible API
+2026-12-24T11:40:25.863706Z,gemmstone-matrix,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Owned matrices, columns and structured views with optional accelerated kernels"
+2026-12-24T11:44:19.342857Z,yoga-layout-rs,0.1.0,0,0,https://github.com/yusifaliyevpro/yoga-layout-rs,"Pure Rust port of the Yoga flexbox layout engine, with exactly the same results"
+2026-12-24T11:44:19.561121Z,akio-ice,1.0.0,0,0,https://github.com/lesismal/akio,"akio internals: sans-io ICE agent (RFC 8445 full and lite, RFC 7675 consent freshness, RFC 8838 trickle) for the WebRTC stack"
+2026-12-24T11:47:22.547773Z,ink-tui-rs-macros,0.1.1,0,0,https://github.com/yusifaliyevpro/ink-tui-rs,The jsx! and #[component] macros for ink-tui-rs
+2026-12-24T11:47:33.407437Z,ink-tui-rs,0.1.1,0,0,https://github.com/yusifaliyevpro/ink-tui-rs,"Ink for Rust: build terminal UIs with components, hooks and flexbox"
+2026-12-24T11:47:45.848447Z,flight-audio-effects,0.8.0-next.13701.d3f6ae6,0,0,https://github.com/flighthq/flight,"Open audio effect descriptors: filter, delay, reverb and compressor as plain data"
+2026-12-24T11:50:10.779732Z,mpeg2,0.1.0,0,0,https://github.com/Streetblock/mpeg2-rs,"Demultiplex MPEG-2 transport streams, parse video and decode intra pictures in no_std Rust"
+2026-12-24T11:51:37.05306Z,gemmstone-krylov,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,Matrix-free Krylov methods over gemmstone-core operators
+2026-12-24T11:51:47.83641Z,dqstream_sdk,0.1.0-rc.2,0,0,https://github.com/cetingokhan/dqstream,The interfaces that DQStream providers implement
+2026-12-24T11:54:17.911076Z,akio-http,1.0.0,0,0,https://github.com/lesismal/akio,"akio HTTP: HTTP/1.1 and HTTP/2 server, router, middleware, static files and clients"
+2026-12-24T11:54:22.370924Z,rust2go-gen,0.1.0,0,0,https://github.com/ihciah/rust2go,Rust2go code generation library.
+2026-12-24T11:56:32.97799Z,cortexkit-tls,0.1.0,0,0,https://github.com/cortexkit/commons,A rustls certificate check that falls back to the computer's own certificate list when the built-in one doesn't know the issuer.
+2026-12-24T11:57:25.428768Z,postilon,1.0.0,0,0,https://github.com/postilon/postilon-rust,Official Rust SDK for the Postilon transactional email API
+2026-12-24T11:59:27.410529Z,gemmstone-dense,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,Standalone unit-blind dense matrices and blocked LU/Cholesky/QR/SVD/QZ/HermitianEigen solvers
+2026-12-24T12:01:24.051135Z,laravel-collection-macros,0.1.0,0,0,https://github.com/amjadiqbal/laravel-collection-macros,"Laravel-style collection macros for Rust and Laravel Rust: group_by, key_by, count_by, pluck, section_by, prioritize, paginate and 70 more on Vec, slices, iterators, maps and query streams, with type…"
+2026-12-24T12:03:10.262816Z,laravel-rust-copilot,0.1.0,0,0,https://github.com/invokable/laravel-rust-copilot,"GitHub Copilot AI text provider for Laravel for Rust, built on the official Copilot SDK."
+2026-12-24T12:03:24.493537Z,manifatura-actions,0.13.0,0,0,https://github.com/onatm/manifatura,"What a manifatura agent does, who may allow it, and what it did: the Authorize event, approvals, a call journal contract, and Actions, the tool runner that composes them in one fixed order."
+2026-12-24T12:03:32.088497Z,manifatura-durable,0.13.0,0,0,https://github.com/onatm/manifatura,"Durable execution for manifatura: crash-resumable turns, write-ahead tool journaling, idempotency policies, and process-surviving approvals."
+2026-12-24T12:04:14.839798Z,akio-webrtc,1.0.0,0,0,https://github.com/lesismal/akio,"akio WebRTC: ICE, DTLS-SRTP, SCTP data channels and RTP media (in-house sans-io stack) over akio UDP"
+2026-12-24T12:04:49.835347Z,ztorrent-rust,0.1.0,0,0,https://github.com/skrylnikov/z-torrent,Asynchronous BitTorrent client for Tokio with optional WebRTC and a C ABI
+2026-12-24T12:12:21.492711Z,bald-output-mapped,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T12:14:09.305095Z,gemmstone-sparse,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Standalone sparse matrices, pattern-locked stamping, reusable KLU-style sparse LU, and Krylov solvers"
+2026-12-24T12:14:12.608095Z,chessnut-rust,0.1.0,0,0,https://github.com/vivanotica/chessnut-rust,Bluetooth LE client for Chessnut electronic chessboards
+2026-12-24T12:14:15.53536Z,akio-bittorrent,1.0.0,0,0,https://github.com/lesismal/akio,"akio BitTorrent: bencode, v1/v2/hybrid metainfo and magnets, HTTP/UDP trackers, peer wire with MSE, uTP, mainline DHT (IPv4 and IPv6), LSD, web seeds and a client"
+2026-12-24T12:15:16.597335Z,citeprocx-locales,0.0.0,0,0,https://github.com/eseifert/citeprocx,The locales of the Citation Style Language (CSL) for citeprocx
+2026-12-24T12:17:50.22185Z,rusticdoc-client,0.10.2,0,0,https://github.com/crafted-systems/rusticdoc,"Client for rusticdoc: fill Word, Excel, PowerPoint, HTML and PDF form templates from JSON, convert them and finish the PDFs."
+2026-12-24T12:18:46.490231Z,gemmstone-metal,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Zero-copy Apple Silicon Unified-Memory Metal compute runtime, shared page-aligned buffer arena, and core FP32 / double-single MSL kernels"
