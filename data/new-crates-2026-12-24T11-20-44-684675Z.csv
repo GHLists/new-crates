@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T10:19:12.680354Z,broomstick-complex,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,"Cartesian complex numbers, elementary functions and typed coordinates"
+2026-12-24T10:19:24.917501Z,level5-arc0,0.4.5,0,0,https://github.com/Vidpic/level5-tools,List the files of LEVEL5's ARC0 archives (Yo-kai Watch 1)
+2026-12-24T10:20:48.816413Z,pincher-core,0.1.0,0,0,https://github.com/SuperInstance/pincher,"PincherOS core: the reflex engine library - intent matching, the reflex store, routing, embedding similarity, migrations and the sandbox behind pincher."
+2026-12-24T10:20:58.577791Z,pincher-cli,0.1.0,0,0,https://github.com/SuperInstance/pincher,"The pincher command-line interface: status, teach, match and do over the pincher-core reflex engine."
+2026-12-24T10:24:16.287762Z,akio-uring,1.0.0,0,0,https://github.com/lesismal/akio,akio internals: the io_uring backend (use `akio`)
+2026-12-24T10:24:35.435564Z,level5-xi,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read, write and render XI, the images of LEVEL5's Yo-kai Watch 1"
+2026-12-24T10:25:47.318629Z,laravel-cascade-soft-deletes,0.1.0,0,0,https://github.com/amjadiqbal/laravel-cascade-soft-deletes,"Soft deletes with cascading delete, restore and force delete for Laravel Rust: deep relations, pivots, morphs, restrict, one transaction, chunked, dry-run plans, audit events, cycle guard. Community…"
+2026-12-24T10:26:05.114363Z,lee-core,0.132.0,0,0,https://github.com/ccc2027/lee,"The kernel of Lee, a dependently typed functional language: type checker for its core calculus"
+2026-12-24T10:26:06.289823Z,lee-syntax,0.132.0,0,0,https://github.com/ccc2027/lee,"Parser for Lee, a dependently typed functional language"
+2026-12-24T10:26:08.976892Z,lee-check,0.132.0,0,0,https://github.com/ccc2027/lee,"Independent checker for Lee's .core files, depending on the Lee kernel alone"
+2026-12-24T10:26:10.255868Z,lee-lean,0.132.0,0,0,https://github.com/ccc2027/lee,Reads Lean 4 .olean files so their declarations can be rechecked by the Lee kernel
+2026-12-24T10:26:11.052233Z,lee-vm,0.132.0,0,0,https://github.com/ccc2027/lee,"The bytecode VM and IR of Lee, a dependently typed functional language"
+2026-12-24T10:30:02.497639Z,nsh-icon-kubai,0.2.6,0,0,https://github.com/native-shell/nsh-icon,"Kubai Icons for Native Shell (NSH) apps, drawn by nsh-icon: only the icons an app uses go into its binary and bundle"
+2026-12-24T10:31:26.977951Z,laravel-query-detector,0.2.0,0,0,https://github.com/amjadiqbal/laravel-query-detector,"Find N+1, duplicate and slow queries in Laravel Rust apps, with query budgets, fix hints, strict mode for CI and production sampling. Community port of beyondcode/laravel-query-detector."
+2026-12-24T10:32:05.176237Z,reins-contracts,0.1.0,0,0,https://github.com/tangent999/rust-rattle-reins,"Zero-dependency, #![no_std], cross-platform contract macros (`requires!`, `ensures!`, `invariant!`) and invariant newtypes for AI-governed Rust."
+2026-12-24T10:32:24.216386Z,cargo-reins,0.1.0,0,0,https://github.com/tangent999/rust-rattle-reins,Cross-platform compile-time AI governance supervisor (`cargo reins init` / `verify` / `audit`) inspired by anthropics/rattle.
+2026-12-24T10:33:40.053255Z,nsh-icons-selfhst-part1,0.2.0,0,0,https://github.com/honsunrise/nsh-icons,selfh.st/icons for NSH: publisher SVG documents and static poses (part 1/2)
+2026-12-24T10:33:43.055278Z,nsh-icons-selfhst-part2,0.2.0,0,0,https://github.com/honsunrise/nsh-icons,selfh.st/icons for NSH: publisher SVG documents and static poses (part 2/2)
+2026-12-24T10:34:16.256173Z,nsh-icons-thesvg-color-part5,0.2.0,0,0,https://github.com/honsunrise/nsh-icons,theSVG Color for NSH: publisher SVG documents and static poses (part 5/5)
+2026-12-24T10:34:20.143687Z,akio-dpdk,1.0.0,0,0,https://github.com/lesismal/akio,"akio kernel-bypass backend (experimental): its own userspace TCP/IP stack over DPDK ports, AF_XDP, TAP, AF_PACKET or in-memory devices"
+2026-12-24T10:34:47.520913Z,lee-elab,0.132.0,0,0,https://github.com/ccc2027/lee,"The elaborator of Lee, a dependently typed functional language: surface syntax to kernel terms, tactics"
+2026-12-24T10:35:00.502808Z,level5-xpck,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read and write XPCK and XFSP, LEVEL5's containers in Yo-kai Watch 1"
+2026-12-24T10:37:05.51141Z,guilder-client-hyperliquid,0.9.1,0,0,https://github.com/kanekoshoyu/guilder,Hyperliquid client for the guilder multi-exchange crypto trading library
+2026-12-24T10:40:21.665522Z,broomstick-quadrature,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,Compensated quadrature of sampled and interpolated functions
+2026-12-24T10:40:22.166596Z,broomstick-simd,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,"Bulk floating-point transforms, scans and compensated reductions"
+2026-12-24T10:40:36.455978Z,penrose-ks,0.1.0,0,0,https://github.com/SuperInstance/penrose-ks,Kuramoto-Sivashinsky and pattern-forming PDEs on Penrose tiling graphs — aperiodic substrate dynamics
+2026-12-24T10:42:24.052461Z,hinoki,0.1.2,0,0,https://github.com/Kissshot-2003/hinoki,Hinoki: Rust-native wgpu GUI core with Python declarative API and AI semantic tree
+2026-12-24T10:44:06.890565Z,sefir-commerce,0.1.0,0,0,https://github.com/sefir-rs/sefir,"E-commerce building blocks for Sefir: catalog, stock, carts, pricing and tax, orders, and payments"
+2026-12-24T10:44:18.387446Z,akio-rs,1.0.0,0,0,https://github.com/lesismal/akio,"akio: an event-driven, thread-per-core network library (epoll, kqueue, io_uring) with TLS, UDP and eBPF steering"
+2026-12-24T10:44:37.343254Z,lee,0.132.0,0,0,https://github.com/ccc2027/lee,"Compiler and proof checker for Lee, a dependently typed functional language"
+2026-12-24T10:44:46.64277Z,sift-media,0.1.0,0,0,https://github.com/plgbrlism/sift,"Local zero-token photo and video sorter: dedup, embed, cluster, classify, organize"
+2026-12-24T10:45:26.663942Z,level5-fntn,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read FNTN, the glyph tables of LEVEL5's Yo-kai Watch 1 fonts"
+2026-12-24T10:47:36.581472Z,broomstick,0.1.0,0,0,https://github.com/witchcraft-eda/broomstick,Numerical computing primitives
+2026-12-24T10:47:43.120578Z,laravel-sweetalert,0.1.0,0,0,https://github.com/amjadiqbal/laravel-sweetalert,"SweetAlert2 (and the original SweetAlert) for Laravel Rust and any Rust web app: typed alerts, toasts, inputs, queues and presets, confirm-before-delete, auto alerts for validation errors and flash k…"
+2026-12-24T10:50:25.143015Z,geocodingapi,0.1.0,0,0,https://github.com/geocodingapidev/geocodingapi-rust,"Official async Rust client for GeocodingAPI.dev — global forward geocoding, reverse geocoding, address autocomplete, and OpenStreetMap POI search with calibrated confidence."
+2026-12-24T10:52:26.717609Z,cargo-zingy,0.1.0,0,0,https://github.com/Astralroth/zingy,Creates web applications made with Zingy: cargo zingy new
+2026-12-24T10:52:53.481771Z,bthome,0.2.0,0,0,https://github.com/Ellops/bthome,"BTHome v2 for no_std: encode and decode Bluetooth LE sensor frames for Home Assistant, with encryption"
+2026-12-24T10:53:04.280029Z,loadline,0.0.1,0,0,https://github.com/LucasHolik/loadline,"Keeps the documents that AI coding agents rely on small, linked and current"
+2026-12-24T10:53:07.583164Z,bthome-cli,0.2.0,0,0,https://github.com/Ellops/bthome,Command line program to encode and decode BTHome v2 frames
+2026-12-24T10:54:14.764967Z,akio-arpc,1.0.0,0,0,https://github.com/lesismal/akio,akio arpc: RPC wire-compatible with lesismal/arpc and fib/arpc
+2026-12-24T10:56:10.389117Z,level5-xq,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read and write XQ, the scripts of LEVEL5's Yo-kai Watch 1, and convert them to Lua and back"
+2026-12-24T11:00:26.895398Z,kleene-counting,0.12.0,0,0,https://git.gunnar.rs/nordisk/kleene,"The one counting allocator of kleene's tests: what the threads of a test program ask the allocator for, the process's main thread left out"
+2026-12-24T11:02:05.061511Z,mavai-mock-lm,0.1.0,0,0,https://github.com/mavai-org/mavai-mock-lm,"A mock language-model server: a small, declaratively configured stand-in for a language model in tests and dry runs"
+2026-12-24T11:02:14.622445Z,dsd-dsp,0.3.0,0,0,https://github.com/dsd-toolbox/dsd-upsample-rs,"DSP core of dsd-upsample: filter tables, polyphase FIR, sigma-delta modulators (no I/O)"
+2026-12-24T11:04:17.058517Z,akio-kcp,1.0.0,0,0,https://github.com/lesismal/akio,"akio KCP: reliable UDP wire-compatible with skywind3000/kcp and kcp-go (crypt, FEC)"
+2026-12-24T11:05:46.845193Z,rxui-cli,0.2.0,0,0,https://github.com/hxyulin/rxui,"Command that applies edits to a running RXUI application, and inspects, drives and measures it"
+2026-12-24T11:06:10.222761Z,yeoul,0.1.0,0,0,https://github.com/midagedev/yeoul,"A terminal emulator engine without I/O, dependencies or unsafe: bytes in, screen out. An alternative to libghostty-vt and alacritty_terminal."
+2026-12-24T11:06:28.342082Z,crabui,0.0.1,0,0,https://github.com/SXongin/crabui,"Headless Rust engine for OpenUI Lang: parser, evaluator, state, prompts, and effects."
+2026-12-24T11:06:32.940621Z,crabui-channel-feishu,0.0.1,0,0,https://github.com/SXongin/crabui,Feishu (Lark) Card JSON 2.0 channel compiler for CrabUI / OpenUI Lang.
+2026-12-24T11:06:37.71319Z,level5-xscr,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read and write XSCR, the resource scripts of LEVEL5's Yo-kai Watch 1"
+2026-12-24T11:06:41.289472Z,crabui-a2ui,0.0.1,0,0,https://github.com/SXongin/crabui,A2UI v1.0 wire adapter for CrabUI / OpenUI Lang.
+2026-12-24T11:06:44.147511Z,crabui-cli,0.0.1,0,0,https://github.com/SXongin/crabui,Command-line tools for CrabUI: validate and render OpenUI Lang.
+2026-12-24T11:06:52.922958Z,iio-mango,0.1.0,0,0,https://github.com/iceyio/iio-mango,Rotate the screen in mango from the accelerometer orientation
+2026-12-24T11:07:20.153051Z,krak_net_ml,0.0.1,0,0,https://github.com/had2020/KrakNetML,"Zero-dependency bitwise and ternary neural network framework featuring Binary STE, Spiking, Leaky Integrate-and-Fire (LIF), Attention, and Scratchpad layers built on discrete integer arithmetic and P…"
+2026-12-24T11:07:59.269871Z,static_layout,0.1.0,0,0,,Generic domain-tree hit-test dispatch for TS + WebAssembly UI layouts
+2026-12-24T11:09:36.874226Z,pk-courier,0.1.0,0,0,https://github.com/amjadiqbal/pk-courier,"Unofficial Pakistani courier client for Rust: TCS, Leopards, PostEx and Trax booking, tracking, labels, cities, rates, COD reports and cancellation behind one trait, with one status model, typed erro…"
+2026-12-24T11:12:43.856647Z,octobit-tools,0.6.0,0,0,https://github.com/octobit-dev/octo-lib,"Drawing tools of octo-lib, a deterministic pixel art engine: pencil, eraser, shapes, flood fill and selections as state machines over a document"
+2026-12-24T11:12:55.909438Z,gemmstone-core,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,"Matrix views, kernel scalar contracts, operators, solve errors, refinement and execution policies"
+2026-12-24T11:12:56.775479Z,gemmstone-fixed,0.1.0,0,0,https://github.com/witchcraft-eda/gemmstone,Allocation-free pivoted LU solves with fixed array storage
+2026-12-24T11:13:03.974375Z,octobit-cli,0.6.0,0,0,https://github.com/octobit-dev/octo-lib,"The octo command line tool of octo-lib, a deterministic pixel art engine: lint pixel art with text, JSON or SARIF output, convert PNG and palette files, export upscaled images, sprite sheets and GIFs"
+2026-12-24T11:14:14.957793Z,akio-quic,1.0.0,0,0,https://github.com/lesismal/akio,"akio QUIC: QUIC v1 (RFC 9000/9001/9002) and datagrams (RFC 9221) in Rust over akio UDP sockets, without third-party dependencies"
+2026-12-24T11:17:03.801835Z,sony-gnf,0.4.5,0,0,https://github.com/Vidpic/level5-tools,"Read GNF, the PS4 texture format, and render it to pictures"
+2026-12-24T11:18:01.753265Z,dashamail,0.1.0,0,0,https://github.com/DashaMail/dashamail-rust,Asynchronous Rust SDK for the DashaMail REST API v2
+2026-12-24T11:18:21.622406Z,haskimail,0.1.0,0,0,https://github.com/DashaMail/haskimail-rust,Async Rust SDK for the Haskimail HTTP API
+2026-12-24T11:18:33.927413Z,label-renderer,0.1.0,0,0,https://github.com/ruimo/label-renderer,Lay out text and render it as 1-bit raster data for tape labels.
+2026-12-24T11:20:05.410459Z,tensorcore-sim,0.1.0,0,0,https://github.com/akkaze/tensorcore-sim,"Matrix-multiplication accelerator simulator: systolic, broadcast outer-product and microscaling (MX) cores with cycle-accurate Ramulator DRAM"
