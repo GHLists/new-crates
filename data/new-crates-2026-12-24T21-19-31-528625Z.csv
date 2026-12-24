@@ -1,0 +1,75 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T20:20:38.053109Z,rustgeek-objects,1.2.0,0,0,https://github.com/brothergiez/rustgeek,"S3, Azure Blob and Google Cloud Storage for the RustGeek framework"
+2026-12-24T20:23:00.467416Z,fuhensync-core,0.1.1,0,0,https://github.com/fuhenlabs/fuhensync,"Portable synchronization primitives (no_std, no OS, no allocator): a SpinLock that owns its data and a OnceLock. portable-atomic based with the critical-section fallback for no-CAS targets (Cortex-M0…"
+2026-12-24T20:23:09.800266Z,fuhensync-seqlock,0.2.1,0,0,https://github.com/fuhenlabs/fuhensync,"Single-writer/multi-reader seqlock over an immutable snapshot: writers replace a copy-on-write snapshot, readers acquire it as a `Snapshot<T>` handle under a reader-count grace period. portable-atomi…"
+2026-12-24T20:23:16.924624Z,fuhensync-async,0.1.1,0,0,https://github.com/fuhenlabs/fuhensync,"The async primitives, executor-agnostic and `no_std` + `alloc`: oneshot, a FIFO semaphore, a fair mutex, watch, `select!`/`join!`, a cancellation token and a caller-clocked token bucket. No reactor,…"
+2026-12-24T20:23:21.418768Z,servo-agent-plugin-agents,0.12.0,0,0,https://github.com/brandonburrus/servo,Servo agent harness subagents built-in plugin
+2026-12-24T20:23:22.796358Z,fuhensync-std,0.1.1,0,0,https://github.com/fuhenlabs/fuhensync,"The blocking, OS-backed half: a documented `std::sync` entry point plus a `Semaphore` capacity gate that generalizes a bounded pool's producer-side latch. Host-only by design — a `no_std` consumer ta…"
+2026-12-24T20:23:28.921693Z,fuhensync,0.1.1,0,0,https://github.com/fuhenlabs/fuhensync,"The single entry point for synchronization: a `no_std` lock contract at the root, with the snapshot seqlock, the blocking (host) half and the executor-agnostic futures half opt-in, one feature per ca…"
+2026-12-24T20:25:53.238293Z,ever-traduora-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Traduora command line
+2026-12-24T20:26:25.200745Z,aeacus,0.10.1,0,0,https://github.com/Tsafaras/aeacus,"A sign-in library for Rust servers: strong ways to sign in, sessions and an HTTP API, on your own database"
+2026-12-24T20:30:37.602702Z,rustgeek-session,1.2.0,0,0,https://github.com/brothergiez/rustgeek,"Cookie sessions with file, database, Redis, Memcached and DynamoDB stores"
+2026-12-24T20:31:08.937234Z,sorane-xml,0.9.0,0,0,https://github.com/sorane-dev/mark,"Clean-room general-purpose XML security auditor, format reader, pure-Rust XSLT 1.0 renderer, and XMLDSig verifier"
+2026-12-24T20:31:54.914755Z,cloacina-provider-sql-common,0.1.0,0,0,https://github.com/colliery-io/cloacina,Code that the cloacina SQL providers share: the new_rows poll and the connection settings.
+2026-12-24T20:32:20.74003Z,fy-syntax,0.1.0,0,0,https://github.com/terror/fy,Parser and formatter for the fy language
+2026-12-24T20:32:22.596839Z,fy-compiler,0.1.0,0,0,https://github.com/terror/fy,Bytecode compiler for the fy language
+2026-12-24T20:32:24.280622Z,fy-lsp,0.1.0,0,0,https://github.com/terror/fy,Language server for the fy language
+2026-12-24T20:32:24.556052Z,fy-runtime,0.1.0,0,0,https://github.com/terror/fy,Embeddable runtime for the fy language
+2026-12-24T20:32:25.625992Z,fy,0.1.0,0,0,https://github.com/terror/fy,A lisp that lives inside your Rust programs
+2026-12-24T20:33:49.040966Z,llm-upgrade-gate,0.3.0,0,0,https://github.com/NeuralSynth/llm-upgrade-gate,Checks whether a change to your LLM serving setup made responses worse
+2026-12-24T20:34:17.664711Z,fy-cli,0.1.0,0,0,https://github.com/terror/fy,A lisp that lives inside your Rust programs
+2026-12-24T20:35:53.026319Z,hans-tunnel,2.0.1,0,0,https://github.com/friedrich/hans,IP over ICMP
+2026-12-24T20:36:22.85813Z,ever-shop-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Shop command line
+2026-12-24T20:38:15.582308Z,nev-cli,0.2.0,0,0,,Command-line Nix expression evaluator for the CppNix and Lix dialects
+2026-12-24T20:38:34.58695Z,cargo-ripple,0.0.0,0,0,https://github.com/convesoft/ripple,Placeholder for a tool that runs only the tests a change affects.
+2026-12-24T20:40:49.533943Z,rustgeek-cloud,1.2.0,0,0,https://github.com/brothergiez/rustgeek,"SQS, Pub/Sub and Service Bus queues for the RustGeek framework"
+2026-12-24T20:42:53.26085Z,isotrip-rdfs,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-rdfs trusted publishing
+2026-12-24T20:42:56.230387Z,isotrip-bundle,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-bundle trusted publishing
+2026-12-24T20:43:00.274536Z,isotrip-logic,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-logic trusted publishing
+2026-12-24T20:43:03.529136Z,isotrip-language,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-language trusted publishing
+2026-12-24T20:43:06.328911Z,isotrip-schema,0.0.0,0,0,https://github.com/Blackcat-Informatics/isotrip,Empty registry bootstrap for isotrip-schema trusted publishing
+2026-12-24T20:43:15.210016Z,ft891-sim-core,0.1.0,0,0,https://github.com/rwjblue/ft891-sim,Clean-room no_std Rust simulator core for the Yaesu FT-891 (H8SX/1653 MAIN + PANEL and TMS320C6746 DSP)
+2026-12-24T20:45:54.859369Z,bald-codeview-type-stream,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T20:45:55.174495Z,bald-par-in-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T20:45:58.529099Z,bald-dso-tables,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T20:46:03.977994Z,bald-pdb-msf-copy,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T20:46:07.148541Z,bald-pdb-msf-file,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T20:47:06.385847Z,hiddengems-core,0.1.0,0,0,https://github.com/elixirfuse/hiddengems,"hiddengems domain types, shared contracts, config and store"
+2026-12-24T20:47:08.423902Z,hiddengems-audio,0.1.0,0,0,https://github.com/elixirfuse/hiddengems,"hiddengems audio capture, transcription and insights (track 22)"
+2026-12-24T20:47:09.229309Z,hiddengems-providers,0.1.0,0,0,https://github.com/elixirfuse/hiddengems,hiddengems embedding and generation providers behind the hg-core traits
+2026-12-24T20:47:10.246838Z,hiddengems-engine,0.1.0,0,0,https://github.com/elixirfuse/hiddengems,"Local-first search and answers over your files, as a library"
+2026-12-24T20:47:11.961216Z,hiddengems,0.1.0,0,0,https://github.com/elixirfuse/hiddengems,"Search your own files by meaning and ask questions about them, on your computer"
+2026-12-24T20:47:41.043074Z,works,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Works command line
+2026-12-24T20:48:59.70214Z,trops,1.0.0-alpha.0,0,0,https://github.com/kojiwell/trops,Record the commands you run and the files you change
+2026-12-24T20:49:58.007732Z,bald-pdb-name-table,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T20:50:10.128394Z,figtrim,0.1.0,0,0,https://github.com/Avarok-Cybersecurity/figtrim,"Short decimal text for f32 and f64 (6 / 15 significant digits). A drop-in replacement for the dtoa-short crate 0.4 with byte-identical output, checked on all 2^32 f32 values. no_std, no unsafe, no al…"
+2026-12-24T20:50:39.745757Z,rustgeek-graphql,1.2.0,0,0,https://github.com/brothergiez/rustgeek,Apollo-compatible GraphQL server for the RustGeek framework
+2026-12-24T20:55:18.789827Z,doordie,0.1.0,0,0,https://github.com/npx-DoOrDie/DoOrDie,Do or die: an autonomous agent that works until an independent evaluator accepts the result
+2026-12-24T20:58:08.452773Z,gauzy,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Gauzy command line
+2026-12-24T20:59:59.437598Z,bald-pdb-source-names,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T21:07:11.681551Z,zword-receipts-mcp,0.1.0,0,0,https://github.com/SuperInstance/zword-receipts,"The receipt chain over MCP: read, verify and append, over stdio JSON-RPC 2.0, with no SDK."
+2026-12-24T21:08:35.674706Z,pinler,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Pinler command line
+2026-12-24T21:09:12.467269Z,arbeto,0.1.0,0,0,https://github.com/forest-rs/interloko,Composable grammars and a no_std packrat parser with named alternatives and parse trees.
+2026-12-24T21:09:30.128839Z,cloacina-provider-slack,0.1.0,0,0,https://github.com/colliery-io/cloacina,"Slack provider for cloacina: a post_message task member (WASM, wasm32-wasip3)."
+2026-12-24T21:09:45.386833Z,cloacina-provider-http,0.1.0,0,0,https://github.com/colliery-io/cloacina,"HTTP provider for cloacina: a request task member and a url_matches trigger member (WASM, wasm32-wasip3)."
+2026-12-24T21:09:54.297905Z,cloacina-provider-pagerduty,0.1.0,0,0,https://github.com/colliery-io/cloacina,"PagerDuty provider for cloacina: trigger_incident and resolve_incident task members (WASM, wasm32-wasip3)."
+2026-12-24T21:09:57.98039Z,bald-pe-image-pdb,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T21:10:25.735351Z,cloacina-provider-athena,0.1.0,0,0,https://github.com/colliery-io/cloacina,Athena provider for cloacina: the run_query task and the query_returns_rows trigger (native).
+2026-12-24T21:10:54.463073Z,cloacina-provider-s3,0.1.0,0,0,https://github.com/colliery-io/cloacina,"S3 provider for cloacina: object members, presigned URLs and the new_objects trigger (native)."
+2026-12-24T21:12:51.008441Z,sroiq-syntax,0.1.0,0,0,https://github.com/penserai/sroiq,"Foundational types for the SROIQ hypertableau reasoner: deterministic collections, name newtypes, slotmap keys, dependency sets, string interner."
+2026-12-24T21:13:04.202524Z,untypo,0.3.2,0,0,https://github.com/seberatolmez/untypo,"See the typo fix before you press Enter. For Bash, on Linux and macOS."
+2026-12-24T21:13:08.911234Z,sroiq-rbox,0.1.0,0,0,https://github.com/penserai/sroiq,"RBox compilation for the SROIQ reasoner: regularity check, role-dependency graph, simple-role analysis, NFA construction. Per PLAN §3 Phase 2 and ADR 0001."
+2026-12-24T21:13:19.36731Z,sroiq-io,0.1.0,0,0,https://github.com/penserai/sroiq,"Bounded-memory streaming I/O for SROIQ ontologies: OWL/XML, wave-parallel & serial OWL 2 Functional Syntax (OFN), RDF/XML, and Turtle parsers and emitters."
+2026-12-24T21:13:38.687739Z,sroiq-normalize,0.1.0,0,0,https://github.com/penserai/sroiq,"Normalization passes for the SROIQ reasoner: NNF, Plaisted/Greenbaum-style structural transformation, clausification."
+2026-12-24T21:13:59.093547Z,ui-schema-rust-runtime,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: the runtime of ui-schema-rust, the translated UI Schema crates"
+2026-12-24T21:14:13.984226Z,ui-schema-rust-json-pointer,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/json-pointer (bemit), translated to Rust by a pipeline"
+2026-12-24T21:14:17.417567Z,ui-schema-rust,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/ui-schema (bemit), translated to Rust by a pipeline"
+2026-12-24T21:14:21.345332Z,ui-schema-rust-json-schema,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/json-schema (bemit), translated to Rust by a pipeline"
+2026-12-24T21:14:24.163688Z,sroiq-tableau,0.1.0,0,0,https://github.com/penserai/sroiq,"Hypertableau core for the SROIQ reasoner: WorkingAbox, GroundIndex, matching engine, expansion rules, blocking, backjump, proof DAG, EL/RL/QL/Horn-SHIF fast paths, FBF incremental engine, WCOJ SPARQL…"
+2026-12-24T21:14:27.65022Z,ui-schema-rust-dictionary,0.1.0,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/dictionary (bemit), translated to Rust by a pipeline"
+2026-12-24T21:19:00.304118Z,ferrolex-core,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Core dictionary interfaces for ferrolex
+2026-12-24T21:19:03.058538Z,ferrolex-dictionaries,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Verified dictionary acquisition primitives for ferrolex
+2026-12-24T21:19:03.132998Z,gauzy-ai,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Gauzy AI command line
+2026-12-24T21:19:05.59432Z,ferrolex-code,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Source-code analysis for ferrolex
+2026-12-24T21:19:08.633517Z,ferrolex-suggest,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Deterministic spelling suggestions for ferrolex
+2026-12-24T21:19:11.178971Z,ferrolex-text,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Plain-text analysis for ferrolex
