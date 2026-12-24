@@ -8,68 +8,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 05:19 UTC
+## Latest list — 2026-12-24 06:19 UTC
 
-New crates published between 2026-12-24 04:21 UTC and 2026-12-24 05:19 UTC.
+New crates published between 2026-12-24 05:19 UTC and 2026-12-24 06:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-24T05-19-27-896154Z.csv)
+[Full CSV](data/new-crates-2026-12-24T06-19-45-076183Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-24 04:24:11 | [knotwork](https://crates.io/crates/knotwork) | 0.0.0 | 0 | Knotwork tools for designing Celtic knotwork (placeholder) |
-| 2026-12-24 04:24:14 | [knotwork-core](https://crates.io/crates/knotwork-core) | 0.0.0 | 0 | Core data model and topology for Celtic knotwork (placeholder) |
-| 2026-12-24 04:24:19 | [cctag-core](https://crates.io/crates/cctag-core) | 0.1.0 | 0 | Unofficial pure-Rust port of the CCTag concentric fiducial marker detector |
-| 2026-12-24 04:24:33 | [cctag-cli](https://crates.io/crates/cctag-cli) | 0.1.0 | 0 | Command-line interface for the CCTag Rust detector |
-| 2026-12-24 04:25:26 | [anna](https://crates.io/crates/anna) | 0.1.0 | 0 | Bounded line reading and crash-safe log recovery without I/O |
-| 2026-12-24 04:25:51 | [hitari-core](https://crates.io/crates/hitari-core) | 0.3.0 | 0 | What Hītari's libraries share: which overrides are in force, and what they cover |
-| 2026-12-24 04:25:54 | [hitari-control](https://crates.io/crates/hitari-control) | 0.3.0 | 0 | Checks overrides, tells services about them, and shows what they did |
-| 2026-12-24 04:25:56 | [hitari-tracing](https://crates.io/crates/hitari-tracing) | 0.3.0 | 0 | Changes the levels of a running service's logs and traces for a while, without… |
-| 2026-12-24 04:30:11 | [json-splat](https://crates.io/crates/json-splat) | 0.2.0 | 0 | Splat (stream the top-level items of) JSON arrays and objects, losslessly and e… |
-| 2026-12-24 04:31:04 | [rust-convex](https://crates.io/crates/rust-convex) | 0.1.1 | 0 | Typed Convex function calls for Rust, generated from a backend contract |
-| 2026-12-24 04:31:51 | [knotwork-geom](https://crates.io/crates/knotwork-geom) | 0.0.0 | 0 | Strand and ribbon geometry for Knotwork (placeholder) |
-| 2026-12-24 04:33:40 | [tool-judge](https://crates.io/crates/tool-judge) | 0.1.0 | 0 | Deterministic command-permission rails for agents: patterns in, verdicts out, n… |
-| 2026-12-24 04:38:17 | [entailkit](https://crates.io/crates/entailkit) | 0.1.0 | 0 | Logic engine for fourth-order entailment that subsumes Datalog and Prolog |
-| 2026-12-24 04:38:25 | [flazsh-highlight](https://crates.io/crates/flazsh-highlight) | 0.2.3 | 0 | zsh-aware syntax highlighting spans for the flazsh daemon |
-| 2026-12-24 04:38:26 | [flazsh-metrics](https://crates.io/crates/flazsh-metrics) | 0.2.3 | 0 | Daemon metric snapshots over time, and the privacy-safe dashboard model built f… |
-| 2026-12-24 04:38:27 | [flazsh-hints](https://crates.io/crates/flazsh-hints) | 0.2.3 | 0 | Failure hints for flazsh: what went wrong, and the fix, after a command fails |
-| 2026-12-24 04:41:50 | [knotwork-geometry](https://crates.io/crates/knotwork-geometry) | 0.0.0 | 0 | Geometry for Celtic knotwork designs (placeholder) |
-| 2026-12-24 04:42:31 | [ikarita-reader-python](https://crates.io/crates/ikarita-reader-python) | 0.1.0-alpha.23 | 0 | The Python reader: the Django, FastAPI and Flask apps, the packages and the scr… |
-| 2026-12-24 04:42:31 | [kalmar-io](https://crates.io/crates/kalmar-io) | 0.2.0 | 0 | Pure-Rust CSV/JSONL data loading and saving for Kalmar |
-| 2026-12-24 04:42:33 | [kalmar-text](https://crates.io/crates/kalmar-text) | 0.2.0 | 0 | Lightweight text processing, TF-IDF, BM25, and RAG chunking for Kalmar |
-| 2026-12-24 04:42:35 | [kalmar-ts](https://crates.io/crates/kalmar-ts) | 0.2.0 | 0 | Time series smoothing, forecasting, and anomaly detection for Kalmar |
-| 2026-12-24 04:45:22 | [kernel-mcp](https://crates.io/crates/kernel-mcp) | 0.4.0 | 0 | Shared CLI, MCP transports and HTTP client for Linux kernel review tools |
-| 2026-12-24 04:47:49 | [kalmar-notebook](https://crates.io/crates/kalmar-notebook) | 0.2.0 | 0 | Git-friendly Markdown executable notebook parser for Kalmar and AIDE Studio |
-| 2026-12-24 04:48:39 | [qprobe](https://crates.io/crates/qprobe) | 0.1.0 | 0 | Question-grid calibration for software artifacts: content-addressed questions,… |
-| 2026-12-24 04:51:52 | [knotwork-render](https://crates.io/crates/knotwork-render) | 0.0.0 | 0 | SVG and raster rendering for Knotwork (placeholder) |
-| 2026-12-24 04:52:37 | [BREP_engineering](https://crates.io/crates/BREP_engineering) | 0.1.0 | 0 | Engineering reference dimensions and formulas for next.BREP.io. |
-| 2026-12-24 04:52:47 | [hd_lsp](https://crates.io/crates/hd_lsp) | 0.0.13 | 0 | The language server's core: LSP requests to responses over a source overlay and… |
-| 2026-12-24 04:54:55 | [weaft-hosts](https://crates.io/crates/weaft-hosts) | 0.2.0-rc.1 | 0 | Host capability registry shared by weaft and weaft-lint. |
-| 2026-12-24 04:55:06 | [weaft-lint](https://crates.io/crates/weaft-lint) | 0.2.0-rc.1 | 0 | Lint host-native coding-agent files. |
-| 2026-12-24 04:55:21 | [weaft-core](https://crates.io/crates/weaft-core) | 0.2.0-rc.1 | 0 | Core library for weaft: parse, compile, and lint agent skills/subagents. |
-| 2026-12-24 04:55:30 | [weaft-targets](https://crates.io/crates/weaft-targets) | 0.2.0-rc.1 | 0 | Target backends for weaft: emit host-specific skill and subagent files. |
-| 2026-12-24 04:55:50 | [weaft-cli](https://crates.io/crates/weaft-cli) | 0.2.0-rc.1 | 0 | weaft command-line interface: init, build, lint, tokens, targets, preview. |
-| 2026-12-24 05:00:42 | [nmea-journal](https://crates.io/crates/nmea-journal) | 0.1.0 | 0 | Single-writer append-only JSONL journal with crash recovery (seq is truth), plu… |
-| 2026-12-24 05:01:50 | [knotwork-format](https://crates.io/crates/knotwork-format) | 0.0.0 | 0 | Document formats for Knotwork (placeholder) |
-| 2026-12-24 05:03:48 | [protocol-ssh](https://crates.io/crates/protocol-ssh) | 0.1.0 | 0 | sans-io implementation of the SSH 2.0 protocol (client and server) |
-| 2026-12-24 05:09:12 | [ag-codes](https://crates.io/crates/ag-codes) | 0.1.0 | 0 | Algebraic geometry codes C_L(D, G) and C_Omega(D, G) over finite fields: genus-… |
-| 2026-12-24 05:09:15 | [bald-shared-prefix](https://crates.io/crates/bald-shared-prefix) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 05:09:18 | [bald-elf-replace-pointers-debug](https://crates.io/crates/bald-elf-replace-pointers-debug) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 05:09:22 | [bald-input-cache-image](https://crates.io/crates/bald-input-cache-image) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 05:09:25 | [bald-layout-script-orphan-inserts](https://crates.io/crates/bald-layout-script-orphan-inserts) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 05:09:28 | [bald-macho-atom-lookup](https://crates.io/crates/bald-macho-atom-lookup) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 05:11:50 | [knotwork-fab](https://crates.io/crates/knotwork-fab) | 0.0.0 | 0 | Fabrication and print exports for Knotwork (placeholder) |
-| 2026-12-24 05:12:01 | [sinew-crew](https://crates.io/crates/sinew-crew) | 0.2.1 | 0 | Runtime-independent team coordination and human review for Rust agents |
-| 2026-12-24 05:12:07 | [sinew-macros](https://crates.io/crates/sinew-macros) | 0.2.1 | 0 | Procedural macros for Sinew: #[sinew::tool], #[derive(State)] and compile-time… |
-| 2026-12-24 05:15:24 | [mold-coff-x86_64](https://crates.io/crates/mold-coff-x86_64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its PE/COFF linker for… |
-| 2026-12-24 05:15:34 | [mold-elf-arm32](https://crates.io/crates/mold-elf-arm32) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for arm… |
-| 2026-12-24 05:15:42 | [mold-elf-arm32be](https://crates.io/crates/mold-elf-arm32be) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for arm… |
-| 2026-12-24 05:15:49 | [mold-elf-arm64](https://crates.io/crates/mold-elf-arm64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for arm… |
-| 2026-12-24 05:15:56 | [mold-elf-arm64be](https://crates.io/crates/mold-elf-arm64be) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for arm… |
-| 2026-12-24 05:16:07 | [omega-cognitive-core](https://crates.io/crates/omega-cognitive-core) | 6.0.0 | 0 | Portable no_std + alloc safety, contract, crypto, and anti-drift core for Omega… |
-| 2026-12-24 05:16:09 | [omega-cognitive-agent](https://crates.io/crates/omega-cognitive-agent) | 6.0.0 | 0 | v6.0 Bounded Autonomous Agent engine (AutonomyPolicy, signed AutonomyLease, Pla… |
-| 2026-12-24 05:16:11 | [omega-cognitive-cli](https://crates.io/crates/omega-cognitive-cli) | 6.0.0 | 0 | v6.0 Bounded Autonomous Agent CLI (contract inspection, autonomy gate checks, P… |
-| 2026-12-24 05:17:34 | [sinew-tools](https://crates.io/crates/sinew-tools) | 0.2.1 | 0 | Built-in tools for Sinew agents: web search, web fetch, Wikipedia, calculator,… |
-| 2026-12-24 05:18:26 | [helixexpr](https://crates.io/crates/helixexpr) | 0.1.2 | 0 | An embeddable expression language for structured data and the hxe command for T… |
+| 2026-12-24 05:21:45 | [moultium-ldf](https://crates.io/crates/moultium-ldf) | 0.0.0 | 0 | Reserved for Moultium LDF, a toolkit for defining modelling languages |
+| 2026-12-24 05:21:47 | [moultium-ldf-runtime](https://crates.io/crates/moultium-ldf-runtime) | 0.0.0 | 0 | Reserved for Moultium LDF, a toolkit for defining modelling languages |
+| 2026-12-24 05:21:50 | [knotwork-cli](https://crates.io/crates/knotwork-cli) | 0.0.0 | 0 | Command-line tools for Knotwork (placeholder) |
+| 2026-12-24 05:21:50 | [moultium-ldf-runtime-sys](https://crates.io/crates/moultium-ldf-runtime-sys) | 0.0.0 | 0 | Reserved for Moultium LDF, a toolkit for defining modelling languages |
+| 2026-12-24 05:24:09 | [mold-elf-i386](https://crates.io/crates/mold-elf-i386) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for i386 |
+| 2026-12-24 05:27:35 | [sinew-govern](https://crates.io/crates/sinew-govern) | 0.2.1 | 0 | Agent control plane for Sinew: policies for tool and model calls, agent registr… |
+| 2026-12-24 05:31:52 | [knotwork-presets](https://crates.io/crates/knotwork-presets) | 0.0.0 | 0 | Design presets for Knotwork (placeholder) |
+| 2026-12-24 05:33:38 | [mortis-merge](https://crates.io/crates/mortis-merge) | 0.2.0 | 0 | Pure-Rust Gentoo Portage package merge, VDB writer, CONFIG_PROTECT, and preserv… |
+| 2026-12-24 05:34:24 | [mold-elf-loongarch32](https://crates.io/crates/mold-elf-loongarch32) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for loo… |
+| 2026-12-24 05:37:43 | [sinew-memory](https://crates.io/crates/sinew-memory) | 0.2.1 | 0 | Long-term memory for Sinew agents: extract, deduplicate and recall facts across… |
+| 2026-12-24 05:41:51 | [knotwork-fonts](https://crates.io/crates/knotwork-fonts) | 0.0.0 | 0 | Font support for Knotwork (placeholder) |
+| 2026-12-24 05:44:40 | [mold-elf-loongarch64](https://crates.io/crates/mold-elf-loongarch64) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for loo… |
+| 2026-12-24 05:46:05 | [vcon-client](https://crates.io/crates/vcon-client) | 0.6.6 | 0 | A command and a library that store, read, list, check and compare vCons on a No… |
+| 2026-12-24 05:47:34 | [sinew-domain](https://crates.io/crates/sinew-domain) | 0.2.1 | 0 | Bounded contexts and explicit agent tool contracts for Sinew |
+| 2026-12-24 05:51:53 | [knotwork-studio](https://crates.io/crates/knotwork-studio) | 0.0.0 | 0 | Graphical editor for Celtic knotwork designs (placeholder) |
+| 2026-12-24 05:53:14 | [pageon-pdf](https://crates.io/crates/pageon-pdf) | 0.11.0 | 0 | PDF reader for pageon: text, fonts, tagged reading order and page layout from u… |
+| 2026-12-24 05:53:46 | [vtpmkit](https://crates.io/crates/vtpmkit) | 0.1.0 | 0 | A software TPM 2.0 device that answers tpmkit's command stream, for virtual-TPM… |
+| 2026-12-24 05:54:56 | [mold-elf-m68k](https://crates.io/crates/mold-elf-m68k) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for m68k |
+| 2026-12-24 05:59:27 | [enojs-go](https://crates.io/crates/enojs-go) | 0.1.0 | 0 | Launcher for the Eno.js v0.1.0 go edition |
+| 2026-12-24 05:59:29 | [enojs-wasm](https://crates.io/crates/enojs-wasm) | 0.1.0 | 0 | Launcher for the Eno.js v0.1.0 wasm edition |
+| 2026-12-24 05:59:31 | [enojs-ai](https://crates.io/crates/enojs-ai) | 0.1.0 | 0 | Launcher for the Eno.js v0.1.0 core-ai edition |
+| 2026-12-24 05:59:32 | [enojs-container](https://crates.io/crates/enojs-container) | 0.1.0 | 0 | Launcher for the Eno.js v0.1.0 core-container edition |
+| 2026-12-24 05:59:33 | [enojs-epic](https://crates.io/crates/enojs-epic) | 0.1.0 | 0 | Launcher for the Eno.js v0.1.0 epic edition |
+| 2026-12-24 05:59:56 | [kalmar-onnx](https://crates.io/crates/kalmar-onnx) | 0.2.0 | 0 | ONNX model contract and runtime bridge for Kalmar |
+| 2026-12-24 06:01:51 | [knotwork-server](https://crates.io/crates/knotwork-server) | 0.0.0 | 0 | Server for Knotwork rendering and document storage (placeholder) |
+| 2026-12-24 06:03:55 | [enojs-core](https://crates.io/crates/enojs-core) | 0.1.0 | 0 | Launcher for the Eno.js v0.1.0 core edition |
+| 2026-12-24 06:05:13 | [mold-elf-ppc32](https://crates.io/crates/mold-elf-ppc32) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for ppc… |
+| 2026-12-24 06:05:58 | [nylonpay](https://crates.io/crates/nylonpay) | 0.1.0 | 0 | Official Rust SDK for the Nylon Pay payment platform |
+| 2026-12-24 06:06:47 | [svashasan-sdk](https://crates.io/crates/svashasan-sdk) | 0.2.0 | 0 | Svashasan SDK for vehicle makers: the production lock (signed, VIN-bound, rollb… |
+| 2026-12-24 06:12:29 | [octoloop](https://crates.io/crates/octoloop) | 0.1.0 | 0 | Single-binary Rust orchestrator for multi-machine AI coding agents — dual-loop… |
+| 2026-12-24 06:12:33 | [bald-elf-replace-exports](https://crates.io/crates/bald-elf-replace-exports) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 06:12:41 | [crustty](https://crates.io/crates/crustty) | 1.1.0 | 0 | A time-travel C interpreter with memory visualization |
+| 2026-12-24 06:13:27 | [mold-elf-ppc64v1](https://crates.io/crates/mold-elf-ppc64v1) | 3.1.0 | 0 | An internal crate of the mold linker, which instantiates its ELF linker for ppc… |
+| 2026-12-24 06:14:23 | [triple-snap](https://crates.io/crates/triple-snap) | 0.1.0 | 0 | Snap noisy continuous measurements to exact Pythagorean coordinates for surveyi… |
 
 ## Data source
 

@@ -1,0 +1,35 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T05:21:45.080688Z,moultium-ldf,0.0.0,0,0,https://github.com/moultium/moultium,"Reserved for Moultium LDF, a toolkit for defining modelling languages"
+2026-12-24T05:21:47.967829Z,moultium-ldf-runtime,0.0.0,0,0,https://github.com/moultium/moultium,"Reserved for Moultium LDF, a toolkit for defining modelling languages"
+2026-12-24T05:21:50.456407Z,knotwork-cli,0.0.0,0,0,,Command-line tools for Knotwork (placeholder)
+2026-12-24T05:21:50.959296Z,moultium-ldf-runtime-sys,0.0.0,0,0,https://github.com/moultium/moultium,"Reserved for Moultium LDF, a toolkit for defining modelling languages"
+2026-12-24T05:24:09.374445Z,mold-elf-i386,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for i386"
+2026-12-24T05:27:35.322504Z,sinew-govern,0.2.1,0,0,https://github.com/roanbrasil/sinew,"Agent control plane for Sinew: policies for tool and model calls, agent registry, kill switch and decision audit events"
+2026-12-24T05:31:52.124823Z,knotwork-presets,0.0.0,0,0,,Design presets for Knotwork (placeholder)
+2026-12-24T05:33:38.774095Z,mortis-merge,0.2.0,0,0,https://github.com/locez/mortis,"Pure-Rust Gentoo Portage package merge, VDB writer, CONFIG_PROTECT, and preserved-libs engine"
+2026-12-24T05:34:24.11446Z,mold-elf-loongarch32,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for loongarch32"
+2026-12-24T05:37:43.438653Z,sinew-memory,0.2.1,0,0,https://github.com/roanbrasil/sinew,"Long-term memory for Sinew agents: extract, deduplicate and recall facts across threads on top of a Store"
+2026-12-24T05:41:51.349797Z,knotwork-fonts,0.0.0,0,0,,Font support for Knotwork (placeholder)
+2026-12-24T05:44:40.37466Z,mold-elf-loongarch64,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for loongarch64"
+2026-12-24T05:46:05.61683Z,vcon-client,0.6.6,0,0,https://github.com/NormB/vcon-server,"A command and a library that store, read, list, check and compare vCons on a NormB/vcon-server from another machine. Not for the Conserver of vcon-dev, whose API differs."
+2026-12-24T05:47:34.115998Z,sinew-domain,0.2.1,0,0,https://github.com/roanbrasil/sinew,Bounded contexts and explicit agent tool contracts for Sinew
+2026-12-24T05:51:53.305189Z,knotwork-studio,0.0.0,0,0,,Graphical editor for Celtic knotwork designs (placeholder)
+2026-12-24T05:53:14.428108Z,pageon-pdf,0.11.0,0,0,https://github.com/hupe1980/pageon,"PDF reader for pageon: text, fonts, tagged reading order and page layout from untrusted PDFs"
+2026-12-24T05:53:46.878782Z,vtpmkit,0.1.0,0,0,https://github.com/b1tninja-labs/vtpmkit,"A software TPM 2.0 device that answers tpmkit's command stream, for virtual-TPM work with Hyper-V guests and passkey and key-attestation tests"
+2026-12-24T05:54:56.393857Z,mold-elf-m68k,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for m68k"
+2026-12-24T05:59:27.381015Z,enojs-go,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 go edition
+2026-12-24T05:59:29.698198Z,enojs-wasm,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 wasm edition
+2026-12-24T05:59:31.230669Z,enojs-ai,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 core-ai edition
+2026-12-24T05:59:32.066054Z,enojs-container,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 core-container edition
+2026-12-24T05:59:33.056047Z,enojs-epic,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 epic edition
+2026-12-24T05:59:56.115886Z,kalmar-onnx,0.2.0,0,0,https://github.com/roanbrasil/kalmar,ONNX model contract and runtime bridge for Kalmar
+2026-12-24T06:01:51.996684Z,knotwork-server,0.0.0,0,0,,Server for Knotwork rendering and document storage (placeholder)
+2026-12-24T06:03:55.233122Z,enojs-core,0.1.0,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 core edition
+2026-12-24T06:05:13.075589Z,mold-elf-ppc32,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for ppc32"
+2026-12-24T06:05:58.722468Z,nylonpay,0.1.0,0,0,https://github.com/nile-squad/nylonpay-rs,Official Rust SDK for the Nylon Pay payment platform
+2026-12-24T06:06:47.068152Z,svashasan-sdk,0.2.0,0,0,,"Svashasan SDK for vehicle makers: the production lock (signed, VIN-bound, rollback-protected configurations) and the vehicle adapter protocol."
+2026-12-24T06:12:29.744512Z,octoloop,0.1.0,0,0,https://github.com/octos-org/octoloop,"Single-binary Rust orchestrator for multi-machine AI coding agents — dual-loop adversarial review, append-only event logs, federated clusters, and a live web dashboard"
+2026-12-24T06:12:33.961531Z,bald-elf-replace-exports,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T06:12:41.297626Z,crustty,1.1.0,0,0,https://github.com/aicheye/crustty,A time-travel C interpreter with memory visualization
+2026-12-24T06:13:27.898804Z,mold-elf-ppc64v1,3.1.0,0,0,https://github.com/rui314/mold,"An internal crate of the mold linker, which instantiates its ELF linker for ppc64v1"
+2026-12-24T06:14:23.120876Z,triple-snap,0.1.0,0,0,https://github.com/SuperInstance/triple-snap,"Snap noisy continuous measurements to exact Pythagorean coordinates for surveying, CAD, metrology, and robotics"
