@@ -8,88 +8,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 21:19 UTC
+## Latest list — 2026-12-24 22:19 UTC
 
-New crates published between 2026-12-24 20:19 UTC and 2026-12-24 21:19 UTC.
+New crates published between 2026-12-24 21:19 UTC and 2026-12-24 22:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-24T21-19-31-528625Z.csv)
+[Full CSV](data/new-crates-2026-12-24T22-19-19-645872Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-24 20:20:38 | [rustgeek-objects](https://crates.io/crates/rustgeek-objects) | 1.2.0 | 0 | S3, Azure Blob and Google Cloud Storage for the RustGeek framework |
-| 2026-12-24 20:23:00 | [fuhensync-core](https://crates.io/crates/fuhensync-core) | 0.1.1 | 0 | Portable synchronization primitives (no_std, no OS, no allocator): a SpinLock t… |
-| 2026-12-24 20:23:09 | [fuhensync-seqlock](https://crates.io/crates/fuhensync-seqlock) | 0.2.1 | 0 | Single-writer/multi-reader seqlock over an immutable snapshot: writers replace… |
-| 2026-12-24 20:23:16 | [fuhensync-async](https://crates.io/crates/fuhensync-async) | 0.1.1 | 0 | The async primitives, executor-agnostic and `no_std` + `alloc`: oneshot, a FIFO… |
-| 2026-12-24 20:23:21 | [servo-agent-plugin-agents](https://crates.io/crates/servo-agent-plugin-agents) | 0.12.0 | 0 | Servo agent harness subagents built-in plugin |
-| 2026-12-24 20:23:22 | [fuhensync-std](https://crates.io/crates/fuhensync-std) | 0.1.1 | 0 | The blocking, OS-backed half: a documented `std::sync` entry point plus a `Sema… |
-| 2026-12-24 20:23:28 | [fuhensync](https://crates.io/crates/fuhensync) | 0.1.1 | 0 | The single entry point for synchronization: a `no_std` lock contract at the roo… |
-| 2026-12-24 20:25:53 | [ever-traduora-cli](https://crates.io/crates/ever-traduora-cli) | 0.0.1 | 0 | Launcher for the Ever Traduora command line |
-| 2026-12-24 20:26:25 | [aeacus](https://crates.io/crates/aeacus) | 0.10.1 | 0 | A sign-in library for Rust servers: strong ways to sign in, sessions and an HTT… |
-| 2026-12-24 20:30:37 | [rustgeek-session](https://crates.io/crates/rustgeek-session) | 1.2.0 | 0 | Cookie sessions with file, database, Redis, Memcached and DynamoDB stores |
-| 2026-12-24 20:31:08 | [sorane-xml](https://crates.io/crates/sorane-xml) | 0.9.0 | 0 | Clean-room general-purpose XML security auditor, format reader, pure-Rust XSLT… |
-| 2026-12-24 20:31:54 | [cloacina-provider-sql-common](https://crates.io/crates/cloacina-provider-sql-common) | 0.1.0 | 0 | Code that the cloacina SQL providers share: the new_rows poll and the connectio… |
-| 2026-12-24 20:32:20 | [fy-syntax](https://crates.io/crates/fy-syntax) | 0.1.0 | 0 | Parser and formatter for the fy language |
-| 2026-12-24 20:32:22 | [fy-compiler](https://crates.io/crates/fy-compiler) | 0.1.0 | 0 | Bytecode compiler for the fy language |
-| 2026-12-24 20:32:24 | [fy-lsp](https://crates.io/crates/fy-lsp) | 0.1.0 | 0 | Language server for the fy language |
-| 2026-12-24 20:32:24 | [fy-runtime](https://crates.io/crates/fy-runtime) | 0.1.0 | 0 | Embeddable runtime for the fy language |
-| 2026-12-24 20:32:25 | [fy](https://crates.io/crates/fy) | 0.1.0 | 0 | A lisp that lives inside your Rust programs |
-| 2026-12-24 20:33:49 | [llm-upgrade-gate](https://crates.io/crates/llm-upgrade-gate) | 0.3.0 | 0 | Checks whether a change to your LLM serving setup made responses worse |
-| 2026-12-24 20:34:17 | [fy-cli](https://crates.io/crates/fy-cli) | 0.1.0 | 0 | A lisp that lives inside your Rust programs |
-| 2026-12-24 20:35:53 | [hans-tunnel](https://crates.io/crates/hans-tunnel) | 2.0.1 | 0 | IP over ICMP |
-| 2026-12-24 20:36:22 | [ever-shop-cli](https://crates.io/crates/ever-shop-cli) | 0.0.1 | 0 | Launcher for the Ever Shop command line |
-| 2026-12-24 20:38:15 | [nev-cli](https://crates.io/crates/nev-cli) | 0.2.0 | 0 | Command-line Nix expression evaluator for the CppNix and Lix dialects |
-| 2026-12-24 20:38:34 | [cargo-ripple](https://crates.io/crates/cargo-ripple) | 0.0.0 | 0 | Placeholder for a tool that runs only the tests a change affects. |
-| 2026-12-24 20:40:49 | [rustgeek-cloud](https://crates.io/crates/rustgeek-cloud) | 1.2.0 | 0 | SQS, Pub/Sub and Service Bus queues for the RustGeek framework |
-| 2026-12-24 20:42:53 | [isotrip-rdfs](https://crates.io/crates/isotrip-rdfs) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-rdfs trusted publishing |
-| 2026-12-24 20:42:56 | [isotrip-bundle](https://crates.io/crates/isotrip-bundle) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-bundle trusted publishing |
-| 2026-12-24 20:43:00 | [isotrip-logic](https://crates.io/crates/isotrip-logic) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-logic trusted publishing |
-| 2026-12-24 20:43:03 | [isotrip-language](https://crates.io/crates/isotrip-language) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-language trusted publishing |
-| 2026-12-24 20:43:06 | [isotrip-schema](https://crates.io/crates/isotrip-schema) | 0.0.0 | 0 | Empty registry bootstrap for isotrip-schema trusted publishing |
-| 2026-12-24 20:43:15 | [ft891-sim-core](https://crates.io/crates/ft891-sim-core) | 0.1.0 | 0 | Clean-room no_std Rust simulator core for the Yaesu FT-891 (H8SX/1653 MAIN + PA… |
-| 2026-12-24 20:45:54 | [bald-codeview-type-stream](https://crates.io/crates/bald-codeview-type-stream) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 20:45:55 | [bald-par-in-order](https://crates.io/crates/bald-par-in-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 20:45:58 | [bald-dso-tables](https://crates.io/crates/bald-dso-tables) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 20:46:03 | [bald-pdb-msf-copy](https://crates.io/crates/bald-pdb-msf-copy) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 20:46:07 | [bald-pdb-msf-file](https://crates.io/crates/bald-pdb-msf-file) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 20:47:06 | [hiddengems-core](https://crates.io/crates/hiddengems-core) | 0.1.0 | 0 | hiddengems domain types, shared contracts, config and store |
-| 2026-12-24 20:47:08 | [hiddengems-audio](https://crates.io/crates/hiddengems-audio) | 0.1.0 | 0 | hiddengems audio capture, transcription and insights (track 22) |
-| 2026-12-24 20:47:09 | [hiddengems-providers](https://crates.io/crates/hiddengems-providers) | 0.1.0 | 0 | hiddengems embedding and generation providers behind the hg-core traits |
-| 2026-12-24 20:47:10 | [hiddengems-engine](https://crates.io/crates/hiddengems-engine) | 0.1.0 | 0 | Local-first search and answers over your files, as a library |
-| 2026-12-24 20:47:11 | [hiddengems](https://crates.io/crates/hiddengems) | 0.1.0 | 0 | Search your own files by meaning and ask questions about them, on your computer |
-| 2026-12-24 20:47:41 | [works](https://crates.io/crates/works) | 0.0.1 | 0 | Launcher for the Ever Works command line |
-| 2026-12-24 20:48:59 | [trops](https://crates.io/crates/trops) | 1.0.0-alpha.0 | 0 | Record the commands you run and the files you change |
-| 2026-12-24 20:49:58 | [bald-pdb-name-table](https://crates.io/crates/bald-pdb-name-table) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 20:50:10 | [figtrim](https://crates.io/crates/figtrim) | 0.1.0 | 0 | Short decimal text for f32 and f64 (6 / 15 significant digits). A drop-in repla… |
-| 2026-12-24 20:50:39 | [rustgeek-graphql](https://crates.io/crates/rustgeek-graphql) | 1.2.0 | 0 | Apollo-compatible GraphQL server for the RustGeek framework |
-| 2026-12-24 20:55:18 | [doordie](https://crates.io/crates/doordie) | 0.1.0 | 0 | Do or die: an autonomous agent that works until an independent evaluator accept… |
-| 2026-12-24 20:58:08 | [gauzy](https://crates.io/crates/gauzy) | 0.0.1 | 0 | Launcher for the Ever Gauzy command line |
-| 2026-12-24 20:59:59 | [bald-pdb-source-names](https://crates.io/crates/bald-pdb-source-names) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-24 21:07:11 | [zword-receipts-mcp](https://crates.io/crates/zword-receipts-mcp) | 0.1.0 | 0 | The receipt chain over MCP: read, verify and append, over stdio JSON-RPC 2.0, w… |
-| 2026-12-24 21:08:35 | [pinler](https://crates.io/crates/pinler) | 0.0.1 | 0 | Launcher for the Ever Pinler command line |
-| 2026-12-24 21:09:12 | [arbeto](https://crates.io/crates/arbeto) | 0.1.0 | 0 | Composable grammars and a no_std packrat parser with named alternatives and par… |
-| 2026-12-24 21:09:30 | [cloacina-provider-slack](https://crates.io/crates/cloacina-provider-slack) | 0.1.0 | 0 | Slack provider for cloacina: a post_message task member (WASM, wasm32-wasip3). |
-| 2026-12-24 21:09:45 | [cloacina-provider-http](https://crates.io/crates/cloacina-provider-http) | 0.1.0 | 0 | HTTP provider for cloacina: a request task member and a url_matches trigger mem… |
-| 2026-12-24 21:09:54 | [cloacina-provider-pagerduty](https://crates.io/crates/cloacina-provider-pagerduty) | 0.1.0 | 0 | PagerDuty provider for cloacina: trigger_incident and resolve_incident task mem… |
-| 2026-12-24 21:09:57 | [bald-pe-image-pdb](https://crates.io/crates/bald-pe-image-pdb) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 21:10:25 | [cloacina-provider-athena](https://crates.io/crates/cloacina-provider-athena) | 0.1.0 | 0 | Athena provider for cloacina: the run_query task and the query_returns_rows tri… |
-| 2026-12-24 21:10:54 | [cloacina-provider-s3](https://crates.io/crates/cloacina-provider-s3) | 0.1.0 | 0 | S3 provider for cloacina: object members, presigned URLs and the new_objects tr… |
-| 2026-12-24 21:12:51 | [sroiq-syntax](https://crates.io/crates/sroiq-syntax) | 0.1.0 | 0 | Foundational types for the SROIQ hypertableau reasoner: deterministic collectio… |
-| 2026-12-24 21:13:04 | [untypo](https://crates.io/crates/untypo) | 0.3.2 | 0 | See the typo fix before you press Enter. For Bash, on Linux and macOS. |
-| 2026-12-24 21:13:08 | [sroiq-rbox](https://crates.io/crates/sroiq-rbox) | 0.1.0 | 0 | RBox compilation for the SROIQ reasoner: regularity check, role-dependency grap… |
-| 2026-12-24 21:13:19 | [sroiq-io](https://crates.io/crates/sroiq-io) | 0.1.0 | 0 | Bounded-memory streaming I/O for SROIQ ontologies: OWL/XML, wave-parallel & ser… |
-| 2026-12-24 21:13:38 | [sroiq-normalize](https://crates.io/crates/sroiq-normalize) | 0.1.0 | 0 | Normalization passes for the SROIQ reasoner: NNF, Plaisted/Greenbaum-style stru… |
-| 2026-12-24 21:13:59 | [ui-schema-rust-runtime](https://crates.io/crates/ui-schema-rust-runtime) | 0.1.0 | 0 | Unofficial: the runtime of ui-schema-rust, the translated UI Schema crates |
-| 2026-12-24 21:14:13 | [ui-schema-rust-json-pointer](https://crates.io/crates/ui-schema-rust-json-pointer) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/json-pointer (bemit), translated to Rust by… |
-| 2026-12-24 21:14:17 | [ui-schema-rust](https://crates.io/crates/ui-schema-rust) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/ui-schema (bemit), translated to Rust by a p… |
-| 2026-12-24 21:14:21 | [ui-schema-rust-json-schema](https://crates.io/crates/ui-schema-rust-json-schema) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/json-schema (bemit), translated to Rust by a… |
-| 2026-12-24 21:14:24 | [sroiq-tableau](https://crates.io/crates/sroiq-tableau) | 0.1.0 | 0 | Hypertableau core for the SROIQ reasoner: WorkingAbox, GroundIndex, matching en… |
-| 2026-12-24 21:14:27 | [ui-schema-rust-dictionary](https://crates.io/crates/ui-schema-rust-dictionary) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/dictionary (bemit), translated to Rust by a… |
-| 2026-12-24 21:19:00 | [ferrolex-core](https://crates.io/crates/ferrolex-core) | 0.4.0 | 0 | Core dictionary interfaces for ferrolex |
-| 2026-12-24 21:19:03 | [ferrolex-dictionaries](https://crates.io/crates/ferrolex-dictionaries) | 0.4.0 | 0 | Verified dictionary acquisition primitives for ferrolex |
-| 2026-12-24 21:19:03 | [gauzy-ai](https://crates.io/crates/gauzy-ai) | 0.0.1 | 0 | Launcher for the Ever Gauzy AI command line |
-| 2026-12-24 21:19:05 | [ferrolex-code](https://crates.io/crates/ferrolex-code) | 0.4.0 | 0 | Source-code analysis for ferrolex |
-| 2026-12-24 21:19:08 | [ferrolex-suggest](https://crates.io/crates/ferrolex-suggest) | 0.4.0 | 0 | Deterministic spelling suggestions for ferrolex |
-| 2026-12-24 21:19:11 | [ferrolex-text](https://crates.io/crates/ferrolex-text) | 0.4.0 | 0 | Plain-text analysis for ferrolex |
+| 2026-12-24 21:19:57 | [bald-pe-pdb-prepared](https://crates.io/crates/bald-pe-pdb-prepared) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 21:20:49 | [tantivy-arabic-analyzer](https://crates.io/crates/tantivy-arabic-analyzer) | 0.1.0 | 0 | Arabic tokenizer, normalization, stop words, light stemming, and optional Snowb… |
+| 2026-12-24 21:21:04 | [tree-sitter-quint](https://crates.io/crates/tree-sitter-quint) | 0.1.1 | 0 | Quint grammar for tree-sitter (packaged from LegacyCodeHQ/tree-sitter-quint) |
+| 2026-12-24 21:21:14 | [tree-sitter-typespec](https://crates.io/crates/tree-sitter-typespec) | 0.1.0 | 0 | TypeSpec grammar for tree-sitter (packaged from perplexityai/treesitter-typespe… |
+| 2026-12-24 21:21:15 | [ferrolex-compiler](https://crates.io/crates/ferrolex-compiler) | 0.4.0 | 0 | Deterministic compiled dictionary format for ferrolex |
+| 2026-12-24 21:22:47 | [rust-boot-secrets](https://crates.io/crates/rust-boot-secrets) | 0.4.0 | 0 | Secret management boundary backed by secret-vault (ADR-0030). |
+| 2026-12-24 21:23:57 | [sroiq-planning](https://crates.io/crates/sroiq-planning) | 0.1.0 | 0 | PDDL <-> SROIQ atom mapping for planner integration. Phase 16a chunks 1 (mappin… |
+| 2026-12-24 21:24:20 | [ui-schema-rust-engine](https://crates.io/crates/ui-schema-rust-engine) | 0.1.2 | 0 | Unofficial: UI Schema's @ui-schema/react (bemit), translated to Rust by a pipel… |
+| 2026-12-24 21:24:54 | [cloacina-provider-glue](https://crates.io/crates/cloacina-provider-glue) | 0.1.0 | 0 | Glue Data Catalog provider for cloacina: databases, tables, schemas, partitions… |
+| 2026-12-24 21:26:07 | [moru-quant](https://crates.io/crates/moru-quant) | 0.1.0 | 0 | Rust library for quantitative finance: derivatives valuation, statistics for ba… |
+| 2026-12-24 21:26:28 | [cloacina-provider-iceberg](https://crates.io/crates/cloacina-provider-iceberg) | 0.2.0 | 0 | Iceberg provider for cloacina on the Glue catalog: list_snapshots, append_rows… |
+| 2026-12-24 21:29:31 | [opensaas](https://crates.io/crates/opensaas) | 0.0.1 | 0 | Launcher for the Ever OpenSaaS command line |
+| 2026-12-24 21:29:57 | [bald-pe-pdb-rows](https://crates.io/crates/bald-pe-pdb-rows) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-24 21:31:26 | [ferrolex-hunspell](https://crates.io/crates/ferrolex-hunspell) | 0.4.0 | 0 | Hunspell-compatible dictionary importer for ferrolex |
+| 2026-12-24 21:33:14 | [semantic-zoom](https://crates.io/crates/semantic-zoom) | 0.1.0 | 0 | Texts at several lengths, and the word alignment between adjacent lengths that… |
+| 2026-12-24 21:38:14 | [fogline-llm](https://crates.io/crates/fogline-llm) | 0.2.0 | 0 | Provider-agnostic LLM layer: briefings, self-check questions, grading, budget g… |
+| 2026-12-24 21:38:15 | [fogline-platforms](https://crates.io/crates/fogline-platforms) | 0.2.0 | 0 | Code platform adapters (GitHub, GitLab, Bitbucket, Azure DevOps) behind one tra… |
+| 2026-12-24 21:38:16 | [fogline-mcp](https://crates.io/crates/fogline-mcp) | 0.2.0 | 0 | Model Context Protocol server: lets AI agents ask who understands what, before… |
+| 2026-12-24 21:38:44 | [ui-schema-rust-ds-material](https://crates.io/crates/ui-schema-rust-ds-material) | 0.1.2 | 0 | Unofficial: UI Schema's @ui-schema/ds-material (bemit), translated to Rust by a… |
+| 2026-12-24 21:39:18 | [massive-ml](https://crates.io/crates/massive-ml) | 0.0.5 | 0 | Linear algebra, 3D geometry, text analysis and machine learning as DataFusion S… |
+| 2026-12-24 21:39:21 | [massive-polars](https://crates.io/crates/massive-polars) | 0.0.5 | 0 | Use the massive lake with Polars: query results as DataFrames, and Polars SQL |
+| 2026-12-24 21:39:58 | [bald-dwarf-retire](https://crates.io/crates/bald-dwarf-retire) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-24 21:39:58 | [ever-os-cli](https://crates.io/crates/ever-os-cli) | 0.0.1 | 0 | Launcher for the Ever OS command line |
+| 2026-12-24 21:41:35 | [ferrolex](https://crates.io/crates/ferrolex) | 0.4.0 | 0 | Modern Rust spell-checking engine with Hunspell-compatible dictionaries |
+| 2026-12-24 21:44:01 | [ui-schema-rust-form](https://crates.io/crates/ui-schema-rust-form) | 0.1.2 | 0 | Unofficial: UI Schema forms (bemit) drawn with egui and Material 3, translated… |
+| 2026-12-24 21:47:13 | [koine-data](https://crates.io/crates/koine-data) | 1.0.0+20261224 | 0 | The generated ISO 639, ISO 3166-1, ISO 15924 and Unicode CLDR tables of the koi… |
+| 2026-12-24 21:47:45 | [seirawan-system](https://crates.io/crates/seirawan-system) | 0.5.0 | 0 | A transparent UCI chess engine based on Yasser Seirawan’s positional principles |
+| 2026-12-24 21:49:36 | [openclank](https://crates.io/crates/openclank) | 0.0.0 | 0 | OpenClank, a terminal coding harness. This version holds the name; install from… |
+| 2026-12-24 21:50:01 | [bald-pe-incr-dwarf](https://crates.io/crates/bald-pe-incr-dwarf) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 21:50:26 | [ever-dev-cli](https://crates.io/crates/ever-dev-cli) | 0.0.1 | 0 | Launcher for the Ever Dev command line |
+| 2026-12-24 21:50:43 | [laravel-rust-dom-crawler-core](https://crates.io/crates/laravel-rust-dom-crawler-core) | 0.1.0 | 0 | Rust port of symfony/dom-crawler: framework-free CSS3 selector compiler and HTM… |
+| 2026-12-24 21:50:46 | [laravel-rust-dom-crawler](https://crates.io/crates/laravel-rust-dom-crawler) | 0.1.0 | 0 | Rust port of symfony/dom-crawler: CSS3 selector to XPath compilation and HTML/X… |
+| 2026-12-24 21:51:46 | [ferrolex-cli](https://crates.io/crates/ferrolex-cli) | 0.4.0 | 0 | Command-line interface for ferrolex |
+| 2026-12-24 21:54:16 | [ui-schema-rust-pro](https://crates.io/crates/ui-schema-rust-pro) | 0.1.2 | 0 | Unofficial: UI Schema's @ui-schema/pro (bemit), translated to Rust by a pipeline |
+| 2026-12-24 22:00:39 | [packed-arena](https://crates.io/crates/packed-arena) | 0.1.0 | 0 | Bounded packed expression arenas and structural rewrites |
+| 2026-12-24 22:00:53 | [ever-tech-cli](https://crates.io/crates/ever-tech-cli) | 0.0.1 | 0 | Launcher for the Ever Tech command line |
+| 2026-12-24 22:02:12 | [onprem-kit](https://crates.io/crates/onprem-kit) | 0.1.0 | 0 | Ship your program as a self-installing, self-updating Linux server product: sys… |
+| 2026-12-24 22:04:30 | [ui-schema-rust-ds-bootstrap](https://crates.io/crates/ui-schema-rust-ds-bootstrap) | 0.1.2 | 0 | Unofficial: UI Schema's @ui-schema/ds-bootstrap (bemit), translated to Rust by… |
+| 2026-12-24 22:07:27 | [libferry](https://crates.io/crates/libferry) | 0.4.0 | 0 | Bundles native programs and libraries with the shared libraries they need, for… |
+| 2026-12-24 22:07:49 | [snakeoil-python](https://crates.io/crates/snakeoil-python) | 0.2.0 | 0 | Paths of the Python installation used by snakeoil |
+| 2026-12-24 22:07:55 | [libferry-cli](https://crates.io/crates/libferry-cli) | 0.4.0 | 0 | Command-line tool that bundles native programs and libraries with the shared li… |
+| 2026-12-24 22:11:19 | [ever-digital-cli](https://crates.io/crates/ever-digital-cli) | 0.0.1 | 0 | Launcher for the Ever Digital command line |
+| 2026-12-24 22:12:09 | [sipnab-common](https://crates.io/crates/sipnab-common) | 0.1.0 | 0 | Code shared by the sipnab programs: sealed files, delivery positions and the se… |
+| 2026-12-24 22:12:10 | [bald-input-decompress-shards](https://crates.io/crates/bald-input-decompress-shards) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-24 22:12:13 | [bald-output-eh-record](https://crates.io/crates/bald-output-eh-record) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 22:15:32 | [ui-schema-rust-code-editor](https://crates.io/crates/ui-schema-rust-code-editor) | 0.1.2 | 0 | Unofficial: the CodeMirror 6 surface UI Schema's code editor widgets call, answ… |
+| 2026-12-24 22:15:43 | [kamiai](https://crates.io/crates/kamiai) | 0.1.0 | 0 | Provider-agnostic LLM inference router with live discovery, free-vs-paid policy… |
+| 2026-12-24 22:18:43 | [kozogami-fonts](https://crates.io/crates/kozogami-fonts) | 0.34.3 | 0 | Default fonts for use in Kōzogami |
+| 2026-12-24 22:18:44 | [kozogami-math](https://crates.io/crates/kozogami-math) | 0.34.3 | 0 | Minimal 2D math library used in Kōzogami |
 
 ## Data source
 

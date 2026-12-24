@@ -1,0 +1,50 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T21:19:57.404542Z,bald-pe-pdb-prepared,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T21:20:49.415728Z,tantivy-arabic-analyzer,0.1.0,0,0,https://github.com/Ahmedalduais/tantivy-arabic-analyzer,"Arabic tokenizer, normalization, stop words, light stemming, and optional Snowball stemming for Tantivy."
+2026-12-24T21:21:04.53314Z,tree-sitter-quint,0.1.1,0,0,https://github.com/martynovs/tree-sitter-quint,Quint grammar for tree-sitter (packaged from LegacyCodeHQ/tree-sitter-quint)
+2026-12-24T21:21:14.590458Z,tree-sitter-typespec,0.1.0,0,0,https://github.com/martynovs/tree-sitter-typespec,TypeSpec grammar for tree-sitter (packaged from perplexityai/treesitter-typespec)
+2026-12-24T21:21:15.257459Z,ferrolex-compiler,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Deterministic compiled dictionary format for ferrolex
+2026-12-24T21:22:47.944998Z,rust-boot-secrets,0.4.0,0,0,https://github.com/rust-boot/rust-boot-framework,Secret management boundary backed by secret-vault (ADR-0030).
+2026-12-24T21:23:57.313553Z,sroiq-planning,0.1.0,0,0,https://github.com/penserai/sroiq,"PDDL <-> SROIQ atom mapping for planner integration. Phase 16a chunks 1 (mapping kernel), 2 (ABox materialisation), and 3 (PDDL :init splicer)."
+2026-12-24T21:24:20.253939Z,ui-schema-rust-engine,0.1.2,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/react (bemit), translated to Rust by a pipeline"
+2026-12-24T21:24:54.310968Z,cloacina-provider-glue,0.1.0,0,0,https://github.com/colliery-io/cloacina,"Glue Data Catalog provider for cloacina: databases, tables, schemas, partitions, and the schema_changed trigger (native)."
+2026-12-24T21:26:07.518225Z,moru-quant,0.1.0,0,0,https://github.com/nanticj/moru-quant,"Rust library for quantitative finance: derivatives valuation, statistics for backtest validation, performance and risk, and streaming indicators, with no I/O."
+2026-12-24T21:26:28.677299Z,cloacina-provider-iceberg,0.2.0,0,0,https://github.com/colliery-io/cloacina,"Iceberg provider for cloacina on the Glue catalog: list_snapshots, append_rows and the new_snapshot trigger (native)."
+2026-12-24T21:29:31.273872Z,opensaas,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever OpenSaaS command line
+2026-12-24T21:29:57.795274Z,bald-pe-pdb-rows,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T21:31:26.900292Z,ferrolex-hunspell,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Hunspell-compatible dictionary importer for ferrolex
+2026-12-24T21:33:14.07869Z,semantic-zoom,0.1.0,0,0,https://github.com/schnelling-point/contribution-impact-ranking,"Texts at several lengths, and the word alignment between adjacent lengths that lets a renderer morph one into the next."
+2026-12-24T21:38:14.702693Z,fogline-llm,0.2.0,0,0,https://github.com/MafdyADaoud/fogline,"Provider-agnostic LLM layer: briefings, self-check questions, grading, budget guard and cache."
+2026-12-24T21:38:15.17235Z,fogline-platforms,0.2.0,0,0,https://github.com/MafdyADaoud/fogline,"Code platform adapters (GitHub, GitLab, Bitbucket, Azure DevOps) behind one trait."
+2026-12-24T21:38:16.790147Z,fogline-mcp,0.2.0,0,0,https://github.com/MafdyADaoud/fogline,"Model Context Protocol server: lets AI agents ask who understands what, before they change it."
+2026-12-24T21:38:44.660512Z,ui-schema-rust-ds-material,0.1.2,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/ds-material (bemit), translated to Rust by a pipeline, drawn with egui and Material 3"
+2026-12-24T21:39:18.48392Z,massive-ml,0.0.5,0,0,https://github.com/rangertaha/massive-mcp,"Linear algebra, 3D geometry, text analysis and machine learning as DataFusion SQL functions"
+2026-12-24T21:39:21.332101Z,massive-polars,0.0.5,0,0,https://github.com/rangertaha/massive-mcp,"Use the massive lake with Polars: query results as DataFrames, and Polars SQL"
+2026-12-24T21:39:58.053837Z,bald-dwarf-retire,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T21:39:58.697678Z,ever-os-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever OS command line
+2026-12-24T21:41:35.080015Z,ferrolex,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Modern Rust spell-checking engine with Hunspell-compatible dictionaries
+2026-12-24T21:44:01.961483Z,ui-schema-rust-form,0.1.2,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema forms (bemit) drawn with egui and Material 3, translated to Rust by a pipeline"
+2026-12-24T21:47:13.016501Z,koine-data,1.0.0+20261224,0,0,https://github.com/udoprog/koine,"The generated ISO 639, ISO 3166-1, ISO 15924 and Unicode CLDR tables of the koine crate."
+2026-12-24T21:47:45.084102Z,seirawan-system,0.5.0,0,0,https://github.com/djha-skin/seirawan-system-bot,A transparent UCI chess engine based on Yasser Seirawan’s positional principles
+2026-12-24T21:49:36.212933Z,openclank,0.0.0,0,0,https://github.com/donnyquixotic/openclank,"OpenClank, a terminal coding harness. This version holds the name; install from openclank.ai until the crate is published."
+2026-12-24T21:50:01.082014Z,bald-pe-incr-dwarf,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T21:50:26.057585Z,ever-dev-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Dev command line
+2026-12-24T21:50:43.930161Z,laravel-rust-dom-crawler-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-dom-crawler,"Rust port of symfony/dom-crawler: framework-free CSS3 selector compiler and HTML/XML DOM crawler. Community package, not affiliated with Laravel."
+2026-12-24T21:50:46.835661Z,laravel-rust-dom-crawler,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-dom-crawler,"Rust port of symfony/dom-crawler: CSS3 selector to XPath compilation and HTML/XML DOM traversal, links, images, and forms. Community package, not affiliated with Laravel."
+2026-12-24T21:51:46.294887Z,ferrolex-cli,0.4.0,0,0,https://github.com/sebastian-software/ferrolex,Command-line interface for ferrolex
+2026-12-24T21:54:16.507006Z,ui-schema-rust-pro,0.1.2,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/pro (bemit), translated to Rust by a pipeline"
+2026-12-24T22:00:39.457031Z,packed-arena,0.1.0,0,0,https://github.com/lucash-org/packed-arena,Bounded packed expression arenas and structural rewrites
+2026-12-24T22:00:53.696419Z,ever-tech-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Tech command line
+2026-12-24T22:02:12.09168Z,onprem-kit,0.1.0,0,0,https://github.com/nafrucom/onprem-kit,"Ship your program as a self-installing, self-updating Linux server product: systemd install, signed updates, automatic rollback"
+2026-12-24T22:04:30.237677Z,ui-schema-rust-ds-bootstrap,0.1.2,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: UI Schema's @ui-schema/ds-bootstrap (bemit), translated to Rust by a pipeline; drawn with Bootstrap 5.3.7's look (its own token values; the font differs)"
+2026-12-24T22:07:27.151796Z,libferry,0.4.0,0,0,https://github.com/MaxRev-Dev/libferry,"Bundles native programs and libraries with the shared libraries they need, for Linux, macOS and Windows"
+2026-12-24T22:07:49.50574Z,snakeoil-python,0.2.0,0,0,https://github.com/xtuc/snakeoil,Paths of the Python installation used by snakeoil
+2026-12-24T22:07:55.383495Z,libferry-cli,0.4.0,0,0,https://github.com/MaxRev-Dev/libferry,Command-line tool that bundles native programs and libraries with the shared libraries they need
+2026-12-24T22:11:19.797615Z,ever-digital-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Digital command line
+2026-12-24T22:12:09.781453Z,sipnab-common,0.1.0,0,0,https://github.com/NormB/sipnab,"Code shared by the sipnab programs: sealed files, delivery positions and the secret-file rule"
+2026-12-24T22:12:10.85971Z,bald-input-decompress-shards,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-24T22:12:13.390113Z,bald-output-eh-record,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T22:15:32.260147Z,ui-schema-rust-code-editor,0.1.2,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Unofficial: the CodeMirror 6 surface UI Schema's code editor widgets call, answered in Rust and drawn with egui (part of ui-schema-rust)"
+2026-12-24T22:15:43.032754Z,kamiai,0.1.0,0,0,https://github.com/tgmerritt/kamiai,"Provider-agnostic LLM inference router with live discovery, free-vs-paid policy enforcement, health breakers, and model-family quirk normalization"
+2026-12-24T22:18:43.028392Z,kozogami-fonts,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Default fonts for use in Kōzogami
+2026-12-24T22:18:44.363243Z,kozogami-math,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Minimal 2D math library used in Kōzogami
