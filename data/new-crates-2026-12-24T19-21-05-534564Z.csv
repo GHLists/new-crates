@@ -1,0 +1,87 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T18:22:19.461654Z,zerotts,0.1.0,0,0,https://github.com/zeroweight-ai/ZeroTTS,"Vietnamese zero-shot text-to-speech with streaming and voice cloning, on CPU via ONNX Runtime."
+2026-12-24T18:22:45.601551Z,fuhenmemreg-core,0.2.1,0,0,https://github.com/fuhenlabs/fuhenmemreg,"Base types, traits and errors of the memory-region contract: the `Allocator` and `RegionProvider` seams a backend implements, the region and DMA handle types, and the shared error type. `no_std` and…"
+2026-12-24T18:23:21.052844Z,dtf-ebyte,0.1.0,0,0,https://github.com/Tathar/dtf_ebyte,Async no_std Modbus driver for Ebyte ME31 industrial I/O modules (TCP/RTU/RTU-over-TCP)
+2026-12-24T18:25:07.886999Z,farlook-sdk,0.2.0,0,0,https://github.com/farlookhq/farlook-rust,"Rust client for Farlook web search, extraction, crawling and monitoring"
+2026-12-24T18:26:51.703724Z,frdg,0.1.0,0,0,https://github.com/theppel/frdg,The Fast Random Distribution Generator
+2026-12-24T18:27:26.649435Z,audiophile-player-engine,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Audiophile Player engine library: playback pipeline, Ultimate Mode, offline scanner, prefetch, filter database, MCP server and CLI implementation"
+2026-12-24T18:29:06.525809Z,ever-pinler-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Pinler command line
+2026-12-24T18:30:17.71544Z,rude_calendar,0.1.0,0,0,https://github.com/rude-gui/RetGui,Localized dates and calendar formatting for the Rude GUI framework.
+2026-12-24T18:30:17.963984Z,rude_logging,0.1.0,0,0,https://github.com/rude-gui/RetGui,"A logging library for the Rude project, providing structured logging and tracing capabilities."
+2026-12-24T18:30:18.3552Z,rude_primitives,0.1.1,0,0,https://github.com/rude-gui/RetGui,"Geometry, colors, brushes, and gradients for the Rude GUI framework."
+2026-12-24T18:30:18.602251Z,rude_runtime,0.1.1,0,0,https://github.com/rude-gui/RetGui,Async runtime and task scheduling for the Rude GUI framework.
+2026-12-24T18:30:18.819438Z,rude_undo,0.1.1,0,0,https://github.com/rude-gui/RetGui,Command-based undo and redo for the Rude GUI framework.
+2026-12-24T18:30:38.948914Z,simon-says,0.1.0,0,0,https://github.com/christopher-caldwell/simon_says,"Run local workflows with isolated participants, operator conversations and Git checkpoints"
+2026-12-24T18:31:17.445085Z,scia,0.0.1,0,0,https://github.com/alfatm/scia,Semantic Code Intelligence for Agents: symbol-level code navigation and editing on top of LSP servers
+2026-12-24T18:31:55.767867Z,bald-elf-replace-filter,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T18:32:39.129581Z,rude_resource_manager,0.1.1,0,0,https://github.com/rude-gui/RetGui,"Resource loading, decoding, and caching for the Rude GUI framework."
+2026-12-24T18:33:33.016364Z,typst-editor,0.0.0,0,0,,A visual editor for Typst documents (in development).
+2026-12-24T18:33:33.390322Z,typst-editor-dioxus,0.0.0,0,0,,Typst editor components for Dioxus applications (in development).
+2026-12-24T18:33:33.968353Z,typst-editor-engine,0.0.0,0,0,,Live preview and source navigation for Typst editors (in development).
+2026-12-24T18:33:34.236168Z,typst-editor-model,0.0.0,0,0,,Source-preserving editing model for Typst documents (in development).
+2026-12-24T18:33:48.641923Z,openanalysis,1.2.0,0,0,https://github.com/shcallaway/openanalysis,"Types and validator for openanalysis, an open format for DJ track analysis"
+2026-12-24T18:34:09.89928Z,openanalysis-convert,1.2.0,0,0,https://github.com/shcallaway/openanalysis,"Converts DJ libraries between apps and openanalysis documents, one adapter per app format"
+2026-12-24T18:37:58.063953Z,numers-pyo3,2.0.0,0,0,https://github.com/partum55/numers,Pass numers arrays between Rust extension modules and Python without copying
+2026-12-24T18:38:37.759164Z,audiophile-player,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Headless Windows audiophile music player: pure 64-bit float 8fS (352.8/384 kHz) upsampling, REW room correction, WASAPI Exclusive / WDM-KS output, UPnP renderer and MCP control"
+2026-12-24T18:38:38.578285Z,filesystem-core,0.0.2,0,0,https://github.com/ocfl-archive/filesystem-rust,"Core virtual filesystem traits, LocalFileSystem, and VirtualFileSystem router (zero external dependencies)"
+2026-12-24T18:38:55.818434Z,filesystem-memory,0.0.2,0,0,https://github.com/ocfl-archive/filesystem-rust,Thread-safe in-memory backend for filesystem-core (zero external dependencies)
+2026-12-24T18:39:13.059372Z,filesystem-zipasfolder,0.0.2,0,0,https://github.com/ocfl-archive/filesystem-rust,Read-only ZIP-as-folder decorator wrapping any ReadOnlyFileSystem
+2026-12-24T18:39:15.045121Z,filesystem-web,0.0.2,0,0,https://github.com/ocfl-archive/filesystem-rust,Read-only HTTP/HTTPS backend for filesystem-core using ureq
+2026-12-24T18:39:17.067729Z,filesystem-s3,0.0.2,0,0,https://github.com/ocfl-archive/filesystem-rust,S3 / MinIO / S3-compatible backend abstraction for filesystem-core
+2026-12-24T18:39:49.254099Z,ever-platform-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Platform command line
+2026-12-24T18:40:58.209736Z,zumo,0.0.0,0,0,,Placeholder for the zumo command. Not usable yet.
+2026-12-24T18:41:14.58117Z,static_elf,0.1.0,0,0,https://github.com/partsfoundry/static_elf,"A validating parser for static ELF64 executables: the segments a loader maps, checked before it maps one, with Kani proofs of the bounds checks"
+2026-12-24T18:41:41.084279Z,rsswind,0.0.1,0,0,https://github.com/AriajSarkar/rsswind,Direct GPU-rendered CSS and Tailwind CSS v4 UI engine for Rust
+2026-12-24T18:42:13.517239Z,rado-mcp,0.4.0,0,0,https://github.com/TahaHachana/rado,"Lets AI agents build, run and debug rado web scraping bots, over MCP"
+2026-12-24T18:42:51.256489Z,rude_renderer,0.1.1,0,0,https://github.com/rude-gui/RetGui,Rendering commands and CPU and GPU backends for the Rude GUI framework.
+2026-12-24T18:44:06.761585Z,pg_select,0.3.0,0,0,,"Small, strict PostgreSQL SELECT parser with an arena allocated, editable syntax tree and a canonical printer."
+2026-12-24T18:47:12.100541Z,rncdu,0.1.0,0,0,https://github.com/iam-rizz/rncdu,"Fast disk usage analyzer for the terminal, compatible with ncdu"
+2026-12-24T18:49:52.220522Z,audiophile-player-verify,0.5.0,0,0,https://github.com/androxylo/audiophile_player,"Independent f64 loopback null-test suite, harshness/noise-transfer metrics and the audiophile-player-null CLI for verifying Audiophile Player output"
+2026-12-24T18:50:28.763569Z,ever-lens-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Lens command line
+2026-12-24T18:50:35.477115Z,crewdiary,0.2.0,0,0,,"The crew's diary: local-first planner, decision inbox and auto-journal for a human who works with AI agents."
+2026-12-24T18:51:16.563957Z,paperpulp-core,0.1.0,0,0,https://github.com/cancellogic/paperpulp,"Headless core primitives, paper-folding layout, OKLCH color, and lyon vector text for paperpulp"
+2026-12-24T18:51:17.876432Z,paperpulp-wgpu,0.1.0,0,0,https://github.com/cancellogic/paperpulp,Thin single-pipeline wgpu renderer and OverlayHost for paperpulp
+2026-12-24T18:51:19.913833Z,paperpulp-desktop,0.1.0,0,0,https://github.com/cancellogic/paperpulp,Batteries-included winit + wgpu desktop host for paperpulp
+2026-12-24T18:51:22.054292Z,paperpulp,0.1.0,0,0,https://github.com/cancellogic/paperpulp,"A GUI of paper and triangles: folding layouts, faithful instruments, books, bubbles and stages (core + desktop host in one)"
+2026-12-24T18:52:39.109387Z,opentide-ocsf,1.5.0,0,0,https://github.com/opentidehq/opentide,"opentide engine component: Open Cybersecurity Schema Framework catalog (categories, classes, objects, attributes, enums) shared by the query engines (I/O-free). Internal: depend on the opentide crate."
+2026-12-24T18:52:47.181887Z,opentide-s1ql,1.5.0,0,0,https://github.com/opentidehq/opentide,opentide engine component: I/O-free S1QL 2.0 engine (SentinelOne STAR rule bodies). Internal: depend on the opentide crate.
+2026-12-24T18:52:49.848902Z,opentide-sigma,1.5.0,0,0,https://github.com/opentidehq/opentide,"opentide engine component: I/O-free Sigma engine (detection, correlation and filter documents; the standard and HarfangLab dialects). Internal: depend on the opentide crate."
+2026-12-24T18:52:52.081184Z,plenka-drivers,0.4.0,0,0,https://github.com/mathgl67/plenka,"Open-source drivers for film scanners: Epson (ESC/I, ESC/I-2, V600) and Plustek OpticFilm"
+2026-12-24T18:52:55.953891Z,plenka-roll,0.4.0,0,0,https://github.com/mathgl67/plenka,"Film rolls for plenka: scanning, conversion and outputs, shared by the command line and the GUI"
+2026-12-24T18:52:59.437066Z,plenka-cli,0.4.0,0,0,https://github.com/mathgl67/plenka,"Film scanning for Epson scanners without SANE: frame detection, infrared cleaning, negative conversion (the plenka command)"
+2026-12-24T18:52:59.946491Z,rude,0.1.1,0,0,https://github.com/rude-gui/RetGui,Core library for the Rude GUI framework.
+2026-12-24T18:53:19.791728Z,plenka-gui,0.4.0,0,0,https://github.com/mathgl67/plenka,The plenka film scanning and conversion interface (egui)
+2026-12-24T18:55:09.249957Z,fuhenring-core,0.1.1,0,0,https://github.com/fuhenlabs/fuhenring,"The engine behind the rings: single-producer/single-consumer queues over shared memory with batching and zero-copy descriptor mode, plus the concurrent MPSC/MPMC rings behind CAS. `no_std` in every l…"
+2026-12-24T18:55:16.301278Z,fuhenring-ram,0.2.0,0,0,https://github.com/fuhenlabs/fuhenring,"The RAM-backed implementation of the durable-store seam: borrowed bytes, four operations and two declarations to implement, and the reference every later medium plugs into. Its `sync` buys survival a…"
+2026-12-24T18:55:21.481171Z,fuhenring,0.2.1,0,0,https://github.com/fuhenlabs/fuhenring,"The shared-memory backbone for inter-process communication: SPSC rings, duplex channels, the region layout, the control lane and the durable-store seam. Re-exports the `fuhenring-core` engine wholesa…"
+2026-12-24T18:55:28.0078Z,fuhenring-faults,0.1.1,0,0,https://github.com/fuhenlabs/fuhenring,"A fault-injection test double for the durable-log engine: a store that tears, corrupts and fails on purpose, with every knob explicit, so recovery is measured against the faults the engine claims to…"
+2026-12-24T18:57:57.372297Z,zword-receipts,0.1.0,0,0,https://github.com/SuperInstance/zword-receipts,"Receipt chains as a layer: one sweep slice in, a verifiable receipt chain out, in stone-v1, qmr1, cellledger or cleanroom-v1 - selected by configuration, not by code."
+2026-12-24T18:58:24.338758Z,roomfir-core,0.3.0,0,0,https://github.com/androxylo/roomfir,Room-correction FIR filter generation (352.8/384 kHz) and passive loudspeaker crossover design engine behind the roomfir CLI
+2026-12-24T19:01:12.01511Z,ever-open-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Open command line
+2026-12-24T19:01:45.923557Z,crumbkit-codes,0.8.1,0,0,https://github.com/crumbkit/crumbkit,"crumbkit's failure codes, failures, recoveries and calls, for a library that builds no clap"
+2026-12-24T19:02:19.766838Z,tapekeep-schema,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:02:29.727142Z,tapekeep-redact,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:02:36.860704Z,tapekeep-auth,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:02:43.488539Z,rude_builder,0.1.1,0,0,https://github.com/rude-gui/RetGui,Builder traits and components for the Rude GUI framework.
+2026-12-24T19:02:52.984842Z,tapekeep-spool,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:03:18.30167Z,holger-account-class,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's account: its start function, account_function, the root of the account's filter set, and its list of modules (the account's part of each). Apart from the container runtime and the server: th…"
+2026-12-24T19:03:19.812174Z,tapekeep-harnesses,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:03:28.454626Z,holger-account-service,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's account program: what the server starts, through Heimdall and youki, for each account and each module's run. The starter alone: it hands Heimdall the account's start function, holger_account…"
+2026-12-24T19:04:01.278977Z,holger-courier,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"holger-cli's courier: export every repository of one package type of a Nexus or an Artifactory into ONE .znippy, import such a file into Holger 4 (the repositories made by the account's act, the pack…"
+2026-12-24T19:05:17.970237Z,holger-compartment,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's compartment program: what the server starts, through Heimdall and youki, to open a package's bytes from outside. One start function, compartment_function, rooted, under its own filter set; n…"
+2026-12-24T19:06:04.949791Z,holger-writable,4.5.0,0,0,https://git.gunnar.rs/nordisk/holger,"Holger's writable store: one znippy archive held open across requests, written by group commit. A server part every package type can use; it names none."
+2026-12-24T19:09:49.829755Z,fuhenmemreg-pool,0.2.1,0,0,https://github.com/fuhenlabs/fuhenmemreg,"A region-backed packet pool over the allocator contract: fixed-capacity buffers handed out as views with write exclusivity enforced by refcount, returned to the owning pool explicitly through `recycl…"
+2026-12-24T19:09:58.791481Z,roomfir,0.3.0,0,0,https://github.com/androxylo/roomfir,Measurement-driven room-correction FIR generator (352.8/384 kHz) and passive loudspeaker crossover designer: CLI and MCP stdio server
+2026-12-24T19:09:59.291392Z,fuhenmemreg-smp,0.2.1,0,0,https://github.com/fuhenlabs/fuhenmemreg,"Per-CPU packet pools with cross-CPU handoff: each core owns a single-threaded pool with no locks on the hot path, and buffers travel between cores as opaque records over transport rings that return t…"
+2026-12-24T19:10:06.490606Z,fuhenmemreg,0.1.1,0,0,https://github.com/fuhenlabs/fuhenmemreg,"The single entry point of the suite: shared allocator, region, DMA and wire-type contract at the root, with the region-backed packet pool and the per-CPU pools as explicit opt-in capabilities. One fe…"
+2026-12-24T19:11:24.193498Z,pq-mobile-core,1.0.0,0,0,https://github.com/armaxlab/pq-mobile,"ML-DSA (FIPS 204) and ML-KEM (FIPS 203) for mobile: one byte-oriented no_std API over the RustCrypto crates, each parameter set behind its own feature."
+2026-12-24T19:11:53.85554Z,ever-connect-cli,0.0.1,0,0,https://github.com/ever-co/cli,Launcher for the Ever Connect command line
+2026-12-24T19:11:54.133738Z,pq-mobile-ffi,1.0.0,0,0,https://github.com/armaxlab/pq-mobile,"UniFFI surface for pq-mobile: one byte-oriented API, auto-generated Kotlin/Swift/Python bindings."
+2026-12-24T19:13:00.032933Z,coyote-vault-integrations,0.2.4,0,0,https://github.com/mashariqk/coyote,"Open-core breach intelligence, offline HIBP raw-dump engine, and email alias providers for Coyote Vault"
+2026-12-24T19:13:14.011305Z,mqa-detector-core,0.1.0,0,0,https://github.com/androxylo/mqa_detector,"FLAC streaming decoder, checksums, audio-quality detectors (MQA, surround, clipping, upsampling, dynamic range) and scoring engine for mqa-detector"
+2026-12-24T19:14:27.875249Z,tapekeep-store,1.0.2,0,0,https://github.com/AgentOSS-org/tapekeep,"Automatic passive AI coding-harness trace collector with fail-closed client redaction, offline disk spooling, and SQLite/PostgreSQL archive."
+2026-12-24T19:16:23.052257Z,sefir-fieldservice,0.1.0,0,0,https://github.com/sefir-rs/sefir,"Field service building blocks for Sefir: work orders, quotes, scheduling, technicians, privacy-aware location, invoices, reviews, and warranty"
+2026-12-24T19:18:44.621182Z,nev-heap,0.1.0,0,0,,Garbage-collected heap for the nev Nix evaluator
+2026-12-24T19:18:46.004381Z,nev-syntax,0.1.0,0,0,,Nix expression lexer and parser for the CppNix and Lix dialects
+2026-12-24T19:19:33.742136Z,nev-ir,0.1.0,0,0,,Intermediate representation and static name resolution for the nev Nix evaluator
+2026-12-24T19:19:36.990671Z,nev,0.1.0,0,0,,Nix expression evaluation library for the CppNix and Lix dialects
