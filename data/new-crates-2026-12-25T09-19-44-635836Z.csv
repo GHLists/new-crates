@@ -1,0 +1,71 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T08:19:01.175436Z,rspay,0.1.0,0,0,https://github.com/rspay-rs/rspay,"A Rust payment SDK comparable to go-pay/gopay — Alipay, WeChat Pay v3/v2, Douyin, QQ, Apple, PayPal, Lakala, Allinpay, Saobei, CMB, JD Pay, Meituan Pay and unified notification dispatch"
+2026-12-25T08:21:37.308436Z,reforge-dpkg-source-prereqs,0.1.0,0,0,,Predict the first dpkg-source build prerequisite failure from observed Debian source package facts across seven formats.
+2026-12-25T08:21:38.03166Z,sawabona-proof,0.1.0,0,0,https://github.com/kionowo/sawabona,"Sawabona geometric-proof kernel: crypto primitives, geometry, target sets and the challenge-response proof protocol. No database, no server — compiles to native, PyO3 and wasm32 so every SDK shares o…"
+2026-12-25T08:22:42.971067Z,nuvion-unofficial,0.1.0,0,0,https://github.com/umohpyro/nuvion-rust,Unofficial client for the Nuvion API
+2026-12-25T08:25:29.205799Z,blockballs,0.1.1,0,0,,Endless block-breaking arcade game for the terminal. Start it with: blockballs
+2026-12-25T08:26:01.281171Z,lipos-macros,0.5.0,0,0,https://github.com/dxsl-org/lipos,The lipos! macro: Lipos .lipos components inline in Rust
+2026-12-25T08:27:54.771531Z,sawabona-sdk,0.1.0,0,0,https://github.com/kionowo/sawabona-sdk-rust,"Client SDK for the Sawabona licensing engine: licence validation, signed entitlements, usage and offline tokens"
+2026-12-25T08:28:27.265466Z,ironkeys-apple,0.2.0,0,0,https://github.com/nervosys/IronKeys,Minimal hand-declared Security.framework boundary to the Keychain and Secure Enclave for IronKeys
+2026-12-25T08:28:40.706857Z,ironkeys-android,0.2.0,0,0,https://github.com/nervosys/IronKeys,Minimal hand-declared JNI boundary to the Android Keystore for IronKeys
+2026-12-25T08:29:11.351427Z,orbweave-engine,0.1.0,0,0,https://github.com/pulkitxm/orbweave,In-page agent runtime for orbweave and the Rust types for its operations
+2026-12-25T08:29:11.934864Z,orbweave-registry,0.1.0,0,0,https://github.com/pulkitxm/orbweave,"Command registry for orbweave: descriptors, schemas, validation, CLI, MCP tools and generated docs"
+2026-12-25T08:29:12.620197Z,orbweave-sys,0.1.0,0,0,https://github.com/pulkitxm/orbweave,"OS primitives for orbweave: randomness, hashing, encoding, paths, sealing, keychain, compression, https, signatures"
+2026-12-25T08:29:13.190515Z,orbweave-ui,0.1.0,0,0,https://github.com/pulkitxm/orbweave,"Browser chrome for orbweave: sidebar, command bar and settings pages rendered in the system web view"
+2026-12-25T08:29:13.879441Z,orbweave-core,0.1.0,0,0,https://github.com/pulkitxm/orbweave,"Browser state model for orbweave: spaces, tabs, folders, settings, lifecycle policies"
+2026-12-25T08:32:06.637318Z,reforge-dpkg-v1-orig,0.1.0,0,0,,"Preview Debian dpkg-source 1.0 orig handling, argument conflicts and revision warnings from observed file types."
+2026-12-25T08:32:14.15344Z,yog-script-runtime,0.1.0,0,0,https://github.com/F000NKKK/Yog-Mod-Loader,Native execution primitives for compiled Yog Script state machines.
+2026-12-25T08:32:51.041125Z,nrchart-core,0.7.0,0,0,https://github.com/West1572/nrchart,NRChart core: parses the NRChart language and renders astrological charts to SVG
+2026-12-25T08:33:31.430798Z,nrchart-cli,0.7.0,0,0,https://github.com/West1572/nrchart,Command-line renderer for the NRChart language
+2026-12-25T08:36:03.34017Z,lipos,0.5.0,0,0,https://github.com/dxsl-org/lipos,no_std retained UI toolkit with direct pixel rendering
+2026-12-25T08:36:58.155971Z,tpt-av-audio-utils,0.1.0,0,0,https://github.com/tpt-solutions/tpt-audio,"Shared types, sample conversions, buffers, time math, and errors for the tpt-av-audio engine workspace"
+2026-12-25T08:37:18.319001Z,tpt-av-audio-timeline,0.1.0,0,0,https://github.com/tpt-solutions/tpt-audio,"Pure non-destructive edit data model: sessions, tracks, clips, envelopes, edits, and undo history"
+2026-12-25T08:37:22.520913Z,tpt-av-audio-io,0.1.0,0,0,https://github.com/tpt-solutions/tpt-audio,"OS audio I/O: device enumeration, stream management, and platform backends (WASAPI, PipeWire, CoreAudio)"
+2026-12-25T08:37:32.319078Z,tpt-av-audio-plugin,0.1.0,0,0,https://github.com/tpt-solutions/tpt-audio,"Plugin hosting foundation: parameters, automation envelopes, buses, and side-chaining"
+2026-12-25T08:37:49.279606Z,tpt-av-audio-core,0.1.0,0,0,https://github.com/tpt-solutions/tpt-audio,"Real-time mixer graph, DSP, timeline rendering, and lock-free state sync"
+2026-12-25T08:40:28.364849Z,docdefs,0.1.0,0,0,https://github.com/kengos/docdefs,Reads and checks a data dictionary (definitions.yml) and the data that fills it (params.json)
+2026-12-25T08:41:26.879968Z,depfloy-queue,0.2.0,0,0,https://github.com/depfloy/queue-rust,"Queue sizes and job outcomes from a Laravel Rust app, for the Depfloy queue manager."
+2026-12-25T08:42:02.126225Z,lemmakit,0.1.0,0,0,https://github.com/r0whammer/lemmakit,"Check Rust-to-Lean model freshness, audit compiled theorems, and track changes to proof guarantees"
+2026-12-25T08:42:12.075594Z,tpt-av-audio,0.1.0,0,0,https://github.com/tpt-solutions/tpt-audio,"The tpt-audio engine: one-crate facade over the tpt-av-audio-* workspace (timeline, mixer, I/O, decoding)"
+2026-12-25T08:42:40.885468Z,reforge-dpkg-dsc-archives,0.1.0,0,0,,"Check Debian .dsc archive names for duplicates, missing tarballs and unmatched .asc filenames before extraction."
+2026-12-25T08:43:12.007807Z,songnest-core,0.5.1,0,0,https://github.com/Smasduq/songnest,Songnest is a music library and player with a pluggable source system.
+2026-12-25T08:44:16.631709Z,fontsource-api,0.0.0,0,0,,Temporary name reservation for the fontsource-api Rust crate. No functionality yet.
+2026-12-25T08:44:50.956801Z,aigrep-mcp,1.1.0,0,0,https://github.com/tinesoft/aigrep,MCP server for aigrep: lets AI coding tools search and read past AI coding sessions
+2026-12-25T08:45:59.888036Z,lipos-designs,0.5.0,0,0,https://github.com/dxsl-org/lipos,"Design systems for Lipos: Fluent, Material 3, Cupertino, Lipos and Classic looks"
+2026-12-25T08:47:05.240108Z,dcmkit,0.5.0,0,0,https://github.com/RobertHabrich/dcmkit,"DICOM library: read, write, edit, validate and de-identify files, and exchange them over the network (C-ECHO, C-STORE, C-FIND, C-MOVE, C-GET)."
+2026-12-25T08:47:44.483591Z,dcmkit-cli,0.5.0,0,0,https://github.com/RobertHabrich/dcmkit,"The dcmkit command: dump, convert and validate DICOM files, and test, query and exchange files with DICOM nodes (C-ECHO, C-STORE, C-FIND, C-MOVE, C-GET)."
+2026-12-25T08:48:05.335645Z,landstrip-sandbox,0.27.10,0,0,https://github.com/landstrip/landstrip,Sandbox access policies for Landstrip
+2026-12-25T08:50:22.222351Z,rightkit-sys,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Safe functions over small platform calls: tagged heap accounting, process and thread calls, console and stop signals, Windows windows, events and tokens, and macOS notifications, polling and permissi…"
+2026-12-25T08:52:24.737082Z,tickerall,0.19.0,0,0,,"Official Rust SDK for the TickerAll API: hosted MetaTrader (MT4/MT5) accounts, orders, history and real-time market data over REST and WebSocket."
+2026-12-25T08:53:15.49592Z,reforge-dpkg-source-ignore,0.1.0,0,0,,Preview how Debian dpkg-source combines ordered diff-ignore and tar-ignore options before source format initialization.
+2026-12-25T08:56:04.202444Z,lipos-winit,0.5.0,0,0,https://github.com/dxsl-org/lipos,Desktop platform adapter for Lipos (winit window + softbuffer/wgpu presentation)
+2026-12-25T08:56:30.756362Z,sarathi-protocol,0.1.0,0,0,https://github.com/KrishivAI/sarathi,"Ops, events, log entry schema and content blocks"
+2026-12-25T08:57:05.050807Z,sprig-mcp,0.6.0,0,0,https://github.com/nyszyedel/sprig-mcp,MCP server that lets AI agents inspect a running Spring Boot application
+2026-12-25T08:57:44.442321Z,sarathi-provider,0.1.0,0,0,https://github.com/KrishivAI/sarathi,"Provider wire clients, translation, failover and the Anthropic-native call"
+2026-12-25T08:57:49.040921Z,y3p,0.0.0,0,0,,"Placeholder for y3p, an open-source project in early development."
+2026-12-25T08:57:51.289369Z,y3p-core,0.0.0,0,0,,"Placeholder for the core library of y3p, an open-source project in early development."
+2026-12-25T08:57:52.686099Z,y3p-import,0.0.0,0,0,,"Placeholder for the import library of y3p, an open-source project in early development."
+2026-12-25T08:57:56.221145Z,y3p-server,0.0.0,0,0,,"Placeholder for the self-hosted server of y3p, an open-source project in early development."
+2026-12-25T08:58:33.843001Z,laravel-rust-camt-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-camt,"Rust port of genkgo/camt: framework-free ISO 20022 CAMT (camt.052, camt.053, camt.054) XML bank statement parser. Community package, not affiliated with Laravel."
+2026-12-25T08:58:36.768931Z,laravel-rust-camt,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-camt,"Rust port of genkgo/camt: parse ISO 20022 CAMT bank-to-customer XML messages into statements, reports, notifications, entries, and transaction details. Community package, not affiliated with Laravel."
+2026-12-25T08:59:56.722499Z,specdraw-core,0.4.0,0,0,https://github.com/specdraw/specdraw,"Pure-Rust AI-native declarative engineering diagram IR, layout, orthogonal routing, linting, and SVG/PNG/PDF rendering engine"
+2026-12-25T09:00:37.701625Z,y4p,0.0.0,0,0,,"Placeholder kept alongside y3p, an open-source project in early development."
+2026-12-25T09:00:46.413849Z,specdraw-cli,0.4.0,0,0,https://github.com/specdraw/specdraw,Single-binary headless CLI and stdio MCP server for SpecDraw
+2026-12-25T09:01:31.628898Z,harness-agent,0.5.1,0,0,https://github.com/wujunzhuo/rust-harness-agent,A minimal server-side agent speaking AG-UI over HTTP + SSE
+2026-12-25T09:01:47.678035Z,custos-core,0.2.2,0,0,https://github.com/wujunzhuo/custos-core,"Open-source Custos core: MCP tools, sandboxes, session files and execution"
+2026-12-25T09:02:40.737797Z,laravel-database-notifications,0.1.0,0,0,https://github.com/riseno/laravel-database-notifications,"Database notifications for Laravel Rust: the `database` notification channel, a notifications table with read and unread, mark as read, pruning and an Inertia prop for the bell, in a shared database…"
+2026-12-25T09:03:44.512257Z,reforge-dpkg-package-list,0.1.0,0,0,,"Preview a Debian .dsc Package-List row from binary fields, source defaults and build profiles as in dpkg-source."
+2026-12-25T09:06:03.476659Z,lipos-mobile,0.5.0,0,0,https://github.com/dxsl-org/lipos,"Shared mobile runtime, suspendable presenters, and OS service helpers for Lipos (Android & iOS)"
+2026-12-25T09:13:10.782264Z,tsunagi-macros,0.1.0,0,0,https://github.com/JustKatze/tsunagi,Procedural macros for tsunagi-web
+2026-12-25T09:13:12.927485Z,tsunagi-web,0.1.0,0,0,https://github.com/JustKatze/tsunagi,"An ergonomic web framework for Rust, modelled after ElysiaJS"
+2026-12-25T09:13:35.444715Z,hodion-core,1.0.0-rc.1,0,0,https://github.com/Mohi1038/hodion,"Pure sans-I/O domain types, Ed25519 identity primitives, and explicit state machines for HODION."
+2026-12-25T09:14:13.437554Z,hodion-net,1.0.0-rc.1,0,0,https://github.com/Mohi1038/hodion,"OS network interface discovery, dynamic watcher, and per-interface UDP socket binding for HODION."
+2026-12-25T09:14:14.938844Z,reforge-dpkg-source-arch,0.1.0,0,0,,Predict Debian dpkg-source .dsc Architecture from binary stanzas with ordered wildcard reduction and caller-supplied tuples.
+2026-12-25T09:14:37.888559Z,bald-macho-lto-live,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T09:14:40.034755Z,bald-pe-section-offsets,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T09:14:41.96081Z,hodion-transport,1.0.0-rc.1,0,0,https://github.com/Mohi1038/hodion,Transport capability contracts and QUIC/Multipath QUIC adapters for HODION.
+2026-12-25T09:15:16.530687Z,hodion,1.0.0-rc.1,0,0,https://github.com/Mohi1038/hodion,Public facade crate for the HODION multi-path device-to-device communication layer.
+2026-12-25T09:16:02.813093Z,lipos-webview,0.5.0,0,0,https://github.com/dxsl-org/lipos,Webview windows (wry) beside Lipos windows on a lipos-winit Host
+2026-12-25T09:19:16.497599Z,hyperlane-plugin-dedup,24.2.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,A 64-way cache-line-sharded singleflight HTTP request coalescing plugin for the Hyperlane framework that collapses concurrent identical in-flight GET and HEAD requests into one leader execution with…
+2026-12-25T09:19:35.821701Z,opensuse-spec-model,0.5.0,0,0,https://github.com/geckonia/geectl,"The RPM spec text model for openSUSE packaging: spec parsing, EVR ordering, and mixed-encoding text decoding"
+2026-12-25T09:19:43.815646Z,opensuse-source-validator,0.5.0,0,0,https://github.com/geckonia/geectl,Typed source-package validation for openSUSE packaging: changelog rules and the validator registry over the opensuse-spec-model spec model
