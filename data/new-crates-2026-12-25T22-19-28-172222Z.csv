@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T21:21:19.021136Z,hrust-std-humantime,1.0.0,0,0,https://github.com/deknowny/hrust,The humantime battery of hrust (batteries/humantime.hrs) as a Rust crate
+2026-12-25T21:29:16.519841Z,wandb-core-macos-aarch64,0.32.1-dev.2,0,0,https://github.com/wandb/wandb,Embedded wandb-core for the experimental W&B Rust SDK (macos aarch64)
+2026-12-25T21:29:22.614213Z,wandb-core-linux-x86_64,0.32.1-dev.2,0,0,https://github.com/wandb/wandb,Embedded wandb-core for the experimental W&B Rust SDK (linux x86_64)
+2026-12-25T21:29:28.889803Z,wandb-core-macos-x86_64,0.32.1-dev.2,0,0,https://github.com/wandb/wandb,Embedded wandb-core for the experimental W&B Rust SDK (macos x86_64)
+2026-12-25T21:29:34.758711Z,wandb-core-linux-aarch64,0.32.1-dev.2,0,0,https://github.com/wandb/wandb,Embedded wandb-core for the experimental W&B Rust SDK (linux aarch64)
+2026-12-25T21:29:40.876068Z,wandb-core-windows-x86_64,0.32.1-dev.2,0,0,https://github.com/wandb/wandb,Embedded wandb-core for the experimental W&B Rust SDK (windows x86_64)
+2026-12-25T21:31:08.13439Z,citeprocx-styles,2026.12.25,0,0,https://github.com/eseifert/citeprocx,The styles of the Citation Style Language (CSL)
+2026-12-25T21:32:21.371645Z,hrust-std-ureq,1.0.0,0,0,https://github.com/deknowny/hrust,The ureq battery of hrust (batteries/ureq.hrs) as a Rust crate
+2026-12-25T21:37:26.632724Z,nanobuffer,0.0.1,0,0,https://github.com/blueshift-gg/nanobuffer,"Read, write and close nanobuffer and sigmabuffer buffers from a Solana program"
+2026-12-25T21:37:30.353109Z,sigmabuffer,0.0.1,0,0,https://github.com/blueshift-gg/nanobuffer,"Read, write and close the buffers of your own sigmabuffer deployment from a Solana program"
+2026-12-25T21:37:44.341641Z,rinko-rust-analyzer-mbe,0.373.1,0,0,https://github.com/nokola/rust-analyzer,"Handling of `macro_rules` macros for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T21:37:47.163185Z,rinko-rust-analyzer-hir-expand,0.373.1,0,0,https://github.com/nokola/rust-analyzer,"Macro expansion for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T21:37:49.873549Z,rinko-rust-analyzer-test-fixture,0.373.1,0,0,https://github.com/nokola/rust-analyzer,"Test fixtures for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T21:37:52.775025Z,rinko-rust-analyzer-hir-def,0.373.1,0,0,https://github.com/nokola/rust-analyzer,"Early name and import resolution for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T21:39:25.363201Z,wandb-core-windows-aarch64,0.32.1-dev.2,0,0,https://github.com/wandb/wandb,Embedded wandb-core for the experimental W&B Rust SDK (windows aarch64)
+2026-12-25T21:40:15.786971Z,hyperlane-plugin-validation,24.8.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Ultra-fast compiled zero-DOM HTTP request and streaming JSON schema validation middleware for Hyperlane with O(1) exact and segment-bounded prefix routing, branchless ReDoS-proof format validators, R…"
+2026-12-25T21:41:51.146976Z,protoc-rs,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,"A drop-in replacement for protoc, the Protocol Buffers compiler, in pure Rust"
+2026-12-25T21:42:27.102234Z,symbolica-typst-plugin,0.1.0,0,0,https://github.com/symbolica-dev/symbolica-typst-plugin,"Symbolica for Typst, with reusable annotated expression interchange"
+2026-12-25T21:42:31.547737Z,hrust-os,1.0.0,0,0,https://github.com/deknowny/hrust,"The hrust_os battery of hrust (batteries/hrust_os.hrs) as a Rust crate: process groups, signals, timeouts, file locks"
+2026-12-25T21:44:33.098967Z,guru,0.1.0,0,0,,A terminal text editor with Vim key bindings and grammar
+2026-12-25T21:45:47.198541Z,dronerefly-model,0.1.0,0,0,https://github.com/dronerefly/dronerefly,One model for the flights of every drone: the open Refly format in Rust
+2026-12-25T21:46:04.636609Z,dronerefly-format,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"Read and write .refly, the open file format for the flights of every drone, in Parquet"
+2026-12-25T21:46:30.877123Z,vela-web,0.1.0,0,0,https://github.com/HardframeStudios/VelaEngine,"Browser host for Vela: a canvas with WebGPU, the frame loop, files over the network"
+2026-12-25T21:46:33.311978Z,dronerefly-import,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"Importers of the flight logs of every drone into one model: DJI, ArduPilot, PX4, Betaflight, Parrot, Autel and more"
+2026-12-25T21:46:37.439277Z,dronerefly-session,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"A drone flight being replayed, without its display: the flight, its clock and the commands on them"
+2026-12-25T21:46:46.70133Z,dronerefly-export,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"The files a drone flight is written to: .refly, GPX, KML, GeoJSON and CSV"
+2026-12-25T21:47:53.746419Z,starter-monorepo,0.1.1,0,0,https://github.com/NamesMT/starter-monorepo,The sample Rust crate of the starter-monorepo repository
+2026-12-25T21:49:35.562047Z,graphql-turbo-value,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,GraphQL value for graphql-turbo
+2026-12-25T21:49:38.518176Z,graphql-turbo-parser,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,GraphQL query parser for graphql-turbo
+2026-12-25T21:49:41.560538Z,graphql-turbo-codegen,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,The code generator behind the macros of graphql-turbo
+2026-12-25T21:49:44.405455Z,graphql-turbo-derive,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,Macros for graphql-turbo
+2026-12-25T21:49:47.251331Z,graphql-turbo,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,A GraphQL server library implemented in Rust
+2026-12-25T21:51:13.732383Z,sc-anthropic,0.5.2,0,0,https://github.com/randlee/sc-agent,Anthropic-compatible Messages wire format: translation only.
+2026-12-25T21:51:16.186672Z,sc-openai,0.5.2,0,0,https://github.com/randlee/sc-agent,OpenAI-compatible chat/completions wire format: translation only.
+2026-12-25T21:51:36.860324Z,sc-agent-root,0.5.2,0,0,https://github.com/randlee/sc-agent,Provider API selection and runtime assembly for sc-agent.
+2026-12-25T21:51:39.582487Z,sc-llm,0.5.2,0,0,https://github.com/randlee/sc-agent,"LLM runtime: JSON in, JSON out, non-streaming, one run entry per successful call."
+2026-12-25T21:54:30.221498Z,laravel-rust-system-status,0.1.0,0,0,https://github.com/TechnoBase-krd/laravel-rust-system-status,"A System Status page for Laravel for Rust: probes, real traffic, incidents, maintenance, alerts, reports and suspicious activity."
+2026-12-25T21:57:35.571816Z,trus-schema,0.1.1,0,0,https://github.com/randlee/trus,Schema types and storage contracts for Trus.
+2026-12-25T21:57:49.299598Z,dronerefly-flight-log,0.1.0,0,0,https://github.com/dronerefly/dronerefly,"Read the flight log of any drone: its values at any rate, and .refly, GPX, KML, GeoJSON and CSV files"
+2026-12-25T21:58:15.405644Z,trus-api-types,0.1.1,0,0,https://github.com/randlee/trus,API types for Trus versioned type contracts.
+2026-12-25T21:58:27.609749Z,rustier_js,0.2.0,0,0,https://github.com/helporme/rustier,"Portable JavaScript values, calls, buffers and handles for Rustier."
+2026-12-25T22:05:01.940669Z,tensa-data,0.9.1,0,0,https://github.com/tyrchen/tensa,"High-throughput multi-threaded async prefetch DataLoader, deterministic resumable samplers, JSONL/Image/WAV datasets, and vision/audio augmentations"
+2026-12-25T22:05:14.332543Z,graphql-turbo-axum,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,graphql-turbo for axum
+2026-12-25T22:05:17.603387Z,graphql-turbo-actix-web,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,graphql-turbo for actix-web
+2026-12-25T22:05:53.468928Z,tensa-cpu,0.9.1,0,0,https://github.com/tyrchen/tensa,"High-performance multi-core SIMD/AMX CPU compute runtime for tensa (faer, rayon, pulp, and macOS Accelerate AMX adaptive routing)"
+2026-12-25T22:06:42.186048Z,tensa-runtime,0.9.1,0,0,https://github.com/tyrchen/tensa,"Unified on-demand model lifecycle manager, GPU memory budget scheduler, async job runner, and artifact store for tensa"
+2026-12-25T22:07:00.52659Z,eetc-utils,2.1.2,0,0,https://github.com/east-empire-trading-company/eetc-utils,"EETC Utils Library: quantitative finance, options and EETC platform clients"
+2026-12-25T22:09:01.722962Z,trus-store-sqlite,0.1.1,0,0,https://github.com/randlee/trus,SQLite storage for Trus versioned type contracts.
+2026-12-25T22:12:36.87887Z,gwz-git-url,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-git-url, which is in development; it holds no code yet."
+2026-12-25T22:12:38.671763Z,gwz-connect,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-connect, which is in development; it holds no code yet."
+2026-12-25T22:12:40.480472Z,gwz-connect-testkit,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-connect-testkit, which is in development; it holds no code yet."
+2026-12-25T22:12:42.127316Z,gwz-process,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-process, which is in development; it holds no code yet."
+2026-12-25T22:12:43.907302Z,gwz-credentials,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-credentials, which is in development; it holds no code yet."
+2026-12-25T22:13:43.196959Z,qurany,0.0.1,0,0,https://github.com/bayramkotan/qurany-core,"The Qur'an as a library and a command line: text, translations, search, tajweed, structure, statistics, memorising and khatm plans"
+2026-12-25T22:16:08.494608Z,ti-emu-m68k,0.1.0,0,0,https://github.com/2bndy5/ti-emu-rs,"An emulator of TI graphing calculators with a Motorola 68000, for any frontend"
+2026-12-25T22:17:30.256241Z,bald-macho-references,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T22:17:33.569929Z,bald-args-z-words,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T22:17:35.918025Z,bald-elf-replace-imports-naming,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T22:17:38.501383Z,bald-elf-replace-liveness,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T22:17:41.108655Z,bald-elf-replace-rela,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T22:17:43.385369Z,graphql-turbo-extras,1.0.0,0,0,https://github.com/scryer-media/graphql-turbo,Extra extensions for graphql-turbo
+2026-12-25T22:18:27.452716Z,trus-service,0.1.1,0,0,https://github.com/randlee/trus,Service layer for Trus versioned type contracts.
+2026-12-25T22:19:18.281439Z,koob,0.1.1,0,0,https://github.com/alaarab/koob,"A small typed language for games, web pages and tools, written like TypeScript, with tests that rerun within milliseconds"
