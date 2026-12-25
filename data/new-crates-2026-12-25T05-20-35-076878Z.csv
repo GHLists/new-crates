@@ -1,0 +1,53 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T04:19:08.325904Z,calculette,0.2.0,0,0,https://github.com/umzyy77/calculette,"An exact calculator with units and the symbols of science, in no language, that refuses what is ambiguous instead of guessing"
+2026-12-25T04:20:12.494987Z,reforge-apt-cache-backup,0.1.0,0,0,,Preview Debian APT archive backups from captured file listings and plan the rotation of numbered generations.
+2026-12-25T04:20:53.530773Z,margay,0.0.2,0,0,https://github.com/BTreeMap/Margay,"Packet-level network simulator with a formally verified core (design stage, documentation only)"
+2026-12-25T04:21:03.782261Z,akaa-interop,0.0.1,0,0,https://github.com/Procaseycash/akaa,PM2 import and interop for akaa. Name reserved; under active design.
+2026-12-25T04:21:42.853204Z,pipelane-tools-core,0.1.0,0,0,https://github.com/kanutocd/pipelane-tools,Shared code for the pipelane-tools binaries
+2026-12-25T04:21:59.123253Z,rsum,0.1.0,0,0,https://github.com/Ehan1213/rsum,Fast parallel SHA-256 hashing for files and directories
+2026-12-25T04:22:19.609397Z,pipelane-cat,0.1.0,0,0,https://github.com/kanutocd/pipelane-tools,pl-cat: parallel zcat -f for plain and gzip files
+2026-12-25T04:22:27.465403Z,pipelane-grep,0.1.0,0,0,https://github.com/kanutocd/pipelane-tools,"pl-grep: parallel grep for plain and gzip logs, in file order"
+2026-12-25T04:22:37.512602Z,pipelane-stat,0.1.0,0,0,https://github.com/kanutocd/pipelane-tools,"pl-stat: counts, averages and percentiles from JSON Lines logs"
+2026-12-25T04:23:00.649731Z,dbio-weaviate,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Weaviate client written from the REST and GraphQL API up: its own HTTP/1.1 and JSON, objects, batches, vector, keyword and hybrid search with filters read in place, zero allocations per request onc…"
+2026-12-25T04:24:10.487586Z,wencai-rs,0.1.1,0,0,https://github.com/fireinrain/wencai-rs,"Sync and async Rust client for the iwencai web query flow, ported from go-wencai"
+2026-12-25T04:26:34.819041Z,mocksmith-core,0.5.2,0,0,https://github.com/jasonli0226/mocksmith,"Schema-driven synthetic data generator, privacy-hygienic dataset inspector, validator, and referentially-consistent anonymizer."
+2026-12-25T04:27:32.62996Z,mocksmith-cli,0.5.2,0,0,https://github.com/jasonli0226/mocksmith,"CLI for mocksmith: schema-driven mock data generation, inspection, validation, and dataset anonymization."
+2026-12-25T04:27:53.207837Z,mocksmith-mcp,0.5.2,0,0,https://github.com/jasonli0226/mocksmith,Stdio JSON-RPC 2.0 Model Context Protocol (MCP) server for mocksmith.
+2026-12-25T04:29:53.547693Z,cranpose-first-screen-code,0.33.0,0,0,https://github.com/samoylenkodmitry/cranpose,Moves the branches that a page's first screen does not run out of the wasm functions that it runs
+2026-12-25T04:30:47.012771Z,reforge-invoke-rc-policy,0.1.0,0,0,,"Explain the quiet Debian invoke-rc.d policy stage from a recorded helper response, including fallback action changes."
+2026-12-25T04:31:23.597241Z,rawshift-image-arw,0.0.0,0,0,https://github.com/visualcommons/rawshift,Sony ARW decoding for rawshift
+2026-12-25T04:31:25.727229Z,rawshift-image-avif,0.0.0,0,0,https://github.com/visualcommons/rawshift,AVIF decoding for rawshift
+2026-12-25T04:31:27.565031Z,rawshift-image-core,0.0.0,0,0,https://github.com/visualcommons/rawshift,Shared contracts and image types for rawshift format crates
+2026-12-25T04:31:29.38113Z,rawshift-image-cr2,0.0.0,0,0,https://github.com/visualcommons/rawshift,Canon CR2 decoding for rawshift
+2026-12-25T04:31:31.329483Z,rawshift-image-cr3,0.0.0,0,0,https://github.com/visualcommons/rawshift,Canon CR3 decoding for rawshift
+2026-12-25T04:37:00.744021Z,cranpose-script,0.33.0,0,0,https://github.com/samoylenkodmitry/cranpose,Sandboxed declarative live-UI scripting runtime layered on Cranpose
+2026-12-25T04:37:25.848216Z,liquid_ui,1.0.0,0,0,https://github.com/maui-rs/liquid_ui,"Liquid Glass controls, optical effects and fluid transitions for MAUI"
+2026-12-25T04:41:44.294932Z,rawshift-image-crw,0.0.0,0,0,https://github.com/visualcommons/rawshift,Canon CRW decoding for rawshift
+2026-12-25T04:46:16.01271Z,langlens,0.1.1,0,0,,"ReasoningLayer Rust SDK for LangLens observability, evaluation and model routing"
+2026-12-25T04:47:53.513897Z,reforge-conffile-recovery,0.1.1,0,0,,Trace which Debian configuration file copies survive a dpkg-maintscript-helper rename or removal during configure or rollback.
+2026-12-25T04:48:27.219387Z,fire-types,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Core metadata types (DType, Device, Shape, Strides, Error, RNG) for Fire"
+2026-12-25T04:48:29.612242Z,fire-alloc,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Layer 0 aligned memory buffers, power-of-2 CPU slab pool, and atomic memory telemetry for Fire"
+2026-12-25T04:48:46.051012Z,fire-backend,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Pluggable CPU, Intel/portable OpenCL 3.0 iGPU, and 0-byte Meta backends for Fire"
+2026-12-25T04:49:10.017753Z,fire-tensor,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Zero-copy strided Tensor views, storage versioning, reverse-mode autograd, and activation checkpointing"
+2026-12-25T04:49:13.852126Z,vfsi-cache,0.1.1,0,0,https://github.com/vmingchen/vnfs,Opt-in sparse read caching for vectorized filesystem clients
+2026-12-25T04:49:21.176596Z,fire-compile,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Fast SSA graph compiler, pointwise operator fusion, and linear-scan static liveness memory planner"
+2026-12-25T04:51:55.830054Z,rawshift-image-dng,0.0.0,0,0,https://github.com/visualcommons/rawshift,Adobe DNG decoding and encoding for rawshift
+2026-12-25T04:58:36.065424Z,reforge-dpkg-path-transition,0.1.0,0,0,,Predict which Debian maintainer script action a directory or symlink transition will request from a recorded path snapshot.
+2026-12-25T04:59:34.130073Z,fire-data,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Native Rust streaming Dataset, Sampler, multi-threaded prefetch DataLoader, and causal LLM token batcher"
+2026-12-25T05:02:06.499939Z,bald-elf-replace-places,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T05:02:08.641812Z,rawshift-image-gif,0.0.0,0,0,https://github.com/visualcommons/rawshift,GIF decoding for rawshift
+2026-12-25T05:02:09.781492Z,bald-elf-replace-same-copies,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T05:05:40.113134Z,lockset,0.1.0,0,0,https://github.com/scraps-gg/lockset,Identity primitives for applications that own their data
+2026-12-25T05:06:48.624392Z,runkon-sql-check,0.26.0-alpha,0,0,https://github.com/runkon/runkon,"Check the SQLite query plan of every SQL statement a test suite runs: record the statements, explain each one on an empty database, and fail on a full read of a big table"
+2026-12-25T05:09:27.379504Z,reforge-dpkg-hook-schedule,0.1.0,0,0,,List the hook points a Debian dpkg-buildpackage job reaches in order and predict each hook percent-a substitution.
+2026-12-25T05:09:48.619004Z,fire-distributions,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"PyTorch-compatible probability distributions, reparameterized sampling, and analytical KL divergences for Fire"
+2026-12-25T05:12:21.150382Z,rawshift-image-heic,0.0.0,0,0,https://github.com/visualcommons/rawshift,HEIC and HEIF decoding for rawshift
+2026-12-25T05:13:52.421854Z,bald-layout-dyn-registers,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T05:13:56.357633Z,redox-assist,0.1.0,0,0,https://github.com/JackDerksen/redox,Local-model inline code suggestions for Redox
+2026-12-25T05:20:01.572319Z,runicode,0.1.0,0,0,https://github.com/riya-amemiya/runicode,"Unicode character data and code point sets: general categories, scripts, binary properties, grapheme breaks, case folding, Normalization Form C, and the IDNA mapping table"
+2026-12-25T05:20:02.68562Z,reforge-dpkg-arch-tuple,0.1.0,0,0,,Resolve Debian architecture names and ABI tuples in both directions and compare aliases using the builder's dpkg tables.
+2026-12-25T05:20:06.436002Z,uriel,0.1.0,0,0,https://github.com/riya-amemiya/uriel,"URL parser of the WHATWG URL Standard with relative resolution, IDNA hosts, Punycode, and percent-encoding"
+2026-12-25T05:20:08.185718Z,fire-nn,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Modular neural network layers, weight-only Int8 quantization, and Safetensors I/O"
+2026-12-25T05:20:10.357838Z,digitan,0.1.0,0,0,https://github.com/riya-amemiya/digitan,"Arbitrary precision unsigned and signed integers with Montgomery modular exponentiation, roots, and radix conversion in safe Rust with no dependencies"
+2026-12-25T05:20:14.256964Z,ninjson,0.1.0,0,0,https://github.com/riya-amemiya/ninjson,"JSON writer with compact and indented output and JSON reader into a value tree, without dependencies"
+2026-12-25T05:20:17.910419Z,radixty,0.1.0,0,0,https://github.com/riya-amemiya/radixty,Base64 and base64url encoder and decoder without dependencies
