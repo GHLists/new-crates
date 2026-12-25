@@ -1,0 +1,39 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T00:20:09.870814Z,synaps-agent-sdk,0.0.1,0,0,https://github.com/HaseebKhalid1507/SynapsCLI,Build AI agents into your own Rust programs with Synaps. Early development: no agent API yet.
+2026-12-25T00:20:45.01395Z,parrot-agent,0.1.0,0,0,,Parrot Agent facade
+2026-12-25T00:20:54.339914Z,lurq_browser,0.87.0,0,0,https://github.com/ivanzaida/lurq,"Web pages in an app built on lurq, on the browser engine the system has, driven by a person and an agent."
+2026-12-25T00:21:04.498339Z,synaps-agent,0.0.1,0,0,https://github.com/HaseebKhalid1507/SynapsCLI,"Another name for synaps-agent-sdk, the SDK for building AI agents with Synaps. Early development: no agent API yet."
+2026-12-25T00:26:46.90428Z,shruti-bench,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"Measures recognisers on recorded test clips: word error rate, decisive-word error rate and deletions, latency per second of sound, refusals and timeouts, per recogniser and language, so a host can ch…"
+2026-12-25T00:27:21.006087Z,hiveworld,0.0.1,0,0,,Build the world.
+2026-12-25T00:28:10.321165Z,quantlinks-net-constrained,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Sans-io E0 constrained plane: parcel frames, off-air ceremony, symmetric ratchet, DODAG/Trickle, custody, fountain symbols, and virtual-time simulation"
+2026-12-25T00:29:00.750699Z,quantlinks-net-policy,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Signed deployment PolicyBundles, restrict-only merge, provenance, and reference constraint classes"
+2026-12-25T00:30:45.655177Z,parrot-agent-cli,0.1.0,0,0,,Operational CLI for durable Parrot Agent runs
+2026-12-25T00:34:06.207389Z,purga-core,0.0.1-beta.1,0,0,https://github.com/purga-dev/purga,"The library behind purga: cleanup definitions, the safety validator, scan and apply"
+2026-12-25T00:34:08.751975Z,purga,0.0.1-beta.1,0,0,https://github.com/purga-dev/purga,"Safe, declarative disk cleanup from the command line"
+2026-12-25T00:34:09.911709Z,purga-app,0.0.1-beta.1,0,0,https://github.com/purga-dev/purga,The desktop app of purga: a GPUI window whose interface is a script
+2026-12-25T00:34:19.143005Z,flors,0.1.0,0,0,https://github.com/jagadeesh-sb/flors,"MODFLOW 6 model building, writing, running and reading in Rust, driven by the MODFLOW 6 definition files"
+2026-12-25T00:34:24.886624Z,aquacrop-rs,0.1.0,0,0,https://github.com/jagadeesh-sb/aquacrop-rs,"AquaCrop crop-water productivity model in Rust: a faithful port of AquaCrop-OSPy, for native code and WebAssembly"
+2026-12-25T00:38:17.232553Z,shruti-serve,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"The transports of a Symlab Shruti hub: gRPC, WebSocket, server-sent events with HTTP, over HTTP/1.1 and HTTP/2 (plain or TLS) from one listener, and the shruti-server binary with its config file."
+2026-12-25T00:40:45.309824Z,parrot-orchestration-core,0.1.0,0,0,,Engine-independent contracts for Parrot orchestration applications
+2026-12-25T00:41:38.733291Z,kaardistama,0.11.1,0,0,https://github.com/mikaeldui/kaardistama,Rust client for the Estonian Land and Spatial Development Board's address services
+2026-12-25T00:46:46.933672Z,openkeri-vlei,0.1.0,0,0,https://github.com/bizarc/openkeri,"Whether a credential is a valid vLEI, of which type, for which legal entity, and why or why not: the rules of GLEIF's vLEI Ecosystem Governance Framework over openkeri's verification."
+2026-12-25T00:47:53.930596Z,rightkit-env,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"One owner of process environment reads: text, OS-string, non-empty and presence reads, and the full variable list."
+2026-12-25T00:47:55.006211Z,quantlinks-net-resolver,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Split-DNS resolver with per-peer zones, per-tunnel scoped resolvers, DoQ upstream planning, local cache, and resolv.conf restore/repair hooks"
+2026-12-25T00:49:45.196703Z,quantlinks-net-resource,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Sans-io constrained resource offers, chunk framing, retransmission, and resume"
+2026-12-25T00:50:19.917428Z,rightkit-media-services,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Service hub core: registry validation, embedded-service lifecycle, hard caps, deadline eviction and the one owner of who may play."
+2026-12-25T00:50:28.116078Z,rightkit-wait,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Named timer waits: poll a check until a deadline, or settle for a fixed interval, on a thread or on tokio."
+2026-12-25T00:50:45.075741Z,parrot-orchestration-runtime,0.1.0,0,0,,Lightweight inline runtime for Parrot orchestration graphs
+2026-12-25T00:51:01.795844Z,app-update,0.1.0,0,0,https://github.com/Le-Syl21/app-update,"Offer, install and restart into the latest GitHub release of a desktop app: background check, progress, SHA-256 check, whole .app bundles and companion files. No GUI toolkit required."
+2026-12-25T00:51:07.674177Z,sshake,0.1.0,0,0,https://tangled.org/rune.tngl.sh/sshake,SSH-derived authentication and renewable authorization for TLS and QUIC connections
+2026-12-25T00:55:21.408665Z,pyxidize,0.7.0,0,0,https://github.com/compiler-foundry/pyxidize,A library-first compiler from a restricted Python 1.0.1 subset to readable Rust and native binaries
+2026-12-25T01:00:44.464689Z,parrot-orchestration-durable,0.1.0,0,0,,File-backed durable stores for Parrot orchestration
+2026-12-25T01:05:46.519734Z,lacodda-ocr,0.1.0,0,0,https://github.com/lacodda/nooma,"Text in pictures and in scanned PDF pages, read on the machine by the OCR that ships with Windows"
+2026-12-25T01:06:16.756114Z,baryx-softbody,0.2.0,0,0,https://github.com/Latias94/baryx,Deterministic pure-Rust XPBD cloth and volumetric soft-body extension with two-way rigid coupling for Baryx.
+2026-12-25T01:06:44.826479Z,baryx-vhacd,0.2.0,0,0,https://github.com/Latias94/baryx,Deterministic pure-Rust offline convex decomposition (VHACD) for Baryx 3D geometry.
+2026-12-25T01:08:41.519836Z,quantlinks-net-telemetry-collector,1.2.2,0,0,https://github.com/quantlinks/quantlinks,Authenticated telemetry ingestion and k-anonymous public dataset aggregation
+2026-12-25T01:09:06.119939Z,quantlinks-net-transport-proto,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Sans-io transport session engine, ALPN planes, auth binding, 0-RTT guards, qlog, and noq-proto tuning"
+2026-12-25T01:10:11.111463Z,suzi-http,2.4.0,0,0,https://github.com/lapayrus/suzi-http,"Single-binary HTTP client for .http files with secret redaction, agent skill, and MCP server"
+2026-12-25T01:10:44.672634Z,parrot-workflow-core,0.1.0,0,0,,Workflow application contracts for Parrot orchestration
+2026-12-25T01:10:53.654766Z,fontsource,0.0.0-reserved,0,0,,Temporary name reservation for the fontsource Rust library. No functionality yet.
+2026-12-25T01:10:53.827877Z,fontsource-cli,0.0.0-reserved,0,0,,Temporary name reservation for the fontsource command-line tool. No functionality yet.
+2026-12-25T01:13:52.948667Z,cr24,0.0.0,0,0,,Placeholder for the cr24 desktop GUI framework. The first usable version is not published yet.
