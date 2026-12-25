@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T02:24:06.008748Z,chutoro-core,0.1.0-alpha1,0,0,https://github.com/leynos/chutoro,"FISHDBC density-based clustering over pluggable distance sources, with a parallel CPU backend."
+2026-12-25T02:25:04.186732Z,chutoro-providers-dense,0.1.0-alpha1,0,0,https://github.com/leynos/chutoro,Parquet and Arrow dense-vector data source for chutoro clustering.
+2026-12-25T02:25:33.534252Z,chutoro-providers-text,0.1.0-alpha1,0,0,https://github.com/leynos/chutoro,UTF-8 text data source with Levenshtein distance for chutoro clustering.
+2026-12-25T02:26:05.791011Z,rinko-player,0.1.1,0,0,https://github.com/nokola/storvald,The half of Rinko that sits inside the running program: takes new machine code and puts it in the old one's place
+2026-12-25T02:26:52.423311Z,chutoro-cli,0.1.0-alpha1,0,0,https://github.com/leynos/chutoro,Command-line FISHDBC clustering of Parquet feature vectors and text corpora with chutoro.
+2026-12-25T02:27:18.022041Z,gpui-kit-modern,0.4.1,0,0,,Modern desktop components and a compact light/dark theme for GPUI Kit
+2026-12-25T02:27:48.37435Z,nsh-ui,0.1.0,0,0,https://github.com/native-shell/nsh-ui,"A component library for NSH apps: a neutral, token-customizable look on nsh/base's behavior, for TSX and Rust apps."
+2026-12-25T02:28:31.790645Z,quantlinks-net-sync,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"CRDT backend adapters, signed sync event logs, relational projections, delta sync, checkpoints, and attachments"
+2026-12-25T02:29:27.691609Z,quantlinks-net-transport-io,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Cross-platform UDP datapath, GSO/GRO and IOCP offload, connection sharding, buffer pools, and tokio/compio runtime split"
+2026-12-25T02:30:13.480555Z,dbio-elastic,0.1.0,0,0,https://github.com/gsoultan/dbio,"An Elasticsearch and OpenSearch client written from the REST API up: its own HTTP/1.1 and JSON, responses read in place, zero allocations per request once warm, node failover, and a pool."
+2026-12-25T02:35:01.322056Z,bald-args-words,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T02:35:03.190125Z,bald-input-library-script,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T02:35:05.438523Z,bald-layout-dump,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T02:39:40.62608Z,veyra,0.1.0,0,0,https://github.com/veynu/veyra,"Context-scoped services, resource lifetimes, and synchronous typed events for Veynu."
+2026-12-25T02:40:28.246058Z,dbio-gremlin,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Gremlin driver (TinkerPop Gremlin Server, JanusGraph, Neptune) written from the WebSocket and GraphSON 3 wire format up: results read in place, zero allocations per request once warm, and a pool."
+2026-12-25T02:41:08.155226Z,sgl-wgsl,0.23.0,0,0,https://github.com/stevepryde/sgl,Counted-loop validation for SGL game shaders on Naga IR
+2026-12-25T02:41:20.245048Z,sgl-velox,0.23.0,0,0,https://github.com/stevepryde/sgl,"SGL's forward renderer for instanced worlds, live indirect lighting and water on native and browser GPUs"
+2026-12-25T02:45:01.041133Z,orbinum-arch,0.1.0,0,0,https://github.com/orbinum/rust-arch,"Orbinum's architecture rules, checked over a repository's Rust sources."
+2026-12-25T02:45:43.333162Z,gentle-crawl,0.1.0,0,0,,"Polite HTTP fetching: per-host pacing, robots.txt, conditional GETs, 429/503 retries, pluggable cache storage, and home-line connection protection"
+2026-12-25T02:46:28.476739Z,ru-re2,0.0.1,0,0,https://github.com/curioswitch/ru-re2,Regular expression matching with RE2 syntax
+2026-12-25T02:48:22.255919Z,quantlinks-net-resilience,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Link adaptation, FEC/erasure preferences, NACK-only ARQ, make-before-break queueing, and resilience mode policies"
+2026-12-25T02:49:12.161069Z,quantlinks-net-vpn,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Cross-platform Layer 3 VPN: TUN abstraction, RFC 9221 QUIC datagram transport, prefix UCANs, kill switch, route isolation, and leak probe"
+2026-12-25T02:50:08.271491Z,ctype,0.1.0,0,0,https://github.com/bobbothe2nd/stclc,Translation of C types to Rust via macros
+2026-12-25T02:50:10.172154Z,stclc,0.1.0,0,0,https://github.com/bobbothe2nd/stclc,StaTiC Linking for C bindings
+2026-12-25T02:50:42.804197Z,dbio-hive,0.1.0,0,0,https://github.com/gsoultan/dbio,"An Apache Hive and Spark Thrift Server driver written from the HiveServer2 wire protocol up: pipelined calls, columnar results read in place, zero allocations per statement once warm, and a pool."
+2026-12-25T02:51:45.252127Z,sussurrante-whisper-sys,1.0.0,0,0,https://github.com/sussurrante/whisper,"whisper.cpp at the pinned source commit, and the C shim that alone touches its by-value structs"
+2026-12-25T02:51:59.651467Z,sussurrante-whisper-core,1.0.0,0,0,https://github.com/sussurrante/whisper,The Native core library: whisper.cpp behind a JSON C ABI
+2026-12-25T02:52:09.450945Z,sussurrante-whisper,0.1.0,0,0,https://github.com/sussurrante/whisper,"Local Whisper speech-to-text for Rust: a synchronous API over a compiled-in native core, with a model cache shared with the PHP SDK."
+2026-12-25T02:55:15.383494Z,hexcomb-text,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,"Text, editing and syntax colours for Hexcomb"
+2026-12-25T02:55:20.957166Z,hexcomb-diff,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,Line and word differences for Hexcomb
+2026-12-25T02:55:35.135176Z,hexcomb-git,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,Reads repositories and runs the user's own Git
+2026-12-25T02:55:41.241979Z,hexcomb-search,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,File name and content search for Hexcomb
+2026-12-25T02:55:46.649426Z,hexcomb-review,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,Reviewed marks and comments for Hexcomb
+2026-12-25T02:59:23.20381Z,czlconnect-sdk,0.1.0,0,0,https://github.com/woodchen-ink/czlconnect-sdk,"Client SDK for CZL Connect: data sync (/api/sync/v1) with offline outbox, conflict callbacks, SSE subscription, blob dedup and end-to-end encryption"
+2026-12-25T02:59:44.478715Z,bald-hash-groups,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T02:59:48.137987Z,bald-output-dyn-entry,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T02:59:51.315436Z,bald-pdb-symbol-indexes,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T02:59:54.630134Z,bald-pe-extract-export-roots,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T02:59:57.836282Z,bald-pe-extract-requests,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T03:00:58.121431Z,dbio-milvus,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Milvus client written from the gRPC API up: its own HTTP/2, HPACK and protobuf, columns written from borrowed slices, results and search hits read in place, zero allocations per call once warm, and…"
+2026-12-25T03:01:37.815602Z,rc-sh2,0.1.0,0,0,https://github.com/elpapimango/retroclawd-core,"Hitachi SH-2 CPU core (SH7604: cache, DMAC, divider, timers, interrupt controller), the Sega 32X processor, with a disassembler"
+2026-12-25T03:02:05.57062Z,cortexkit-windows-program-info,0.1.0,0,0,https://github.com/cortexkit/commons,"Gives CortexKit's Windows programs their name, version and icon at build time, without a resource compiler."
+2026-12-25T03:04:03.621761Z,json-server-rs,0.3.0,0,0,https://github.com/kr1shhna/json-server-rs,"A fake REST API from a JSON file, in one small fast binary. A Rust take on json-server."
+2026-12-25T03:06:11.161401Z,hexcomb-app,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,"What Hexcomb knows and does, without any screen"
+2026-12-25T03:06:19.079494Z,reforge-lintian-shlibs-coverage,0.1.0,0,0,,Find versioned shared libraries listed in Debian symbols metadata but missing from shlibs declarations.
+2026-12-25T03:08:30.059765Z,quantlinks-net-web,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Sans-io local p2p web gateway: p2p:// identifiers, signed CBOR site manifests, verified asset ranges, signed bundles, E0 site plans, aliases, and UCAN-gated CRDT tables"
+2026-12-25T03:09:57.982665Z,bald-pe-guard-counts,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T03:10:17.297883Z,rustango-dynmodels,0.1.0,0,0,https://github.com/ujeenet/rustango,"Runtime models for rustango: query, write and serve tables your code does not know in advance."
+2026-12-25T03:11:14.776566Z,dbio-mongo,0.1.0,0,0,https://github.com/gsoultan/dbio,"A MongoDB driver written from the wire protocol up: OP_MSG, BSON read in place and written straight into the request, SCRAM logins, cursors, bulk inserts, zero allocations per command once warm, and…"
+2026-12-25T03:12:16.279599Z,rustango-telemetry,0.1.0,0,0,https://github.com/ujeenet/rustango,"Traces, metrics and logs of a rustango app, sent to an OpenTelemetry collector."
+2026-12-25T03:14:34.179615Z,flick-time,0.1.0,0,0,https://github.com/misrule-org/flick-time,"Fixed-point time type for media, simulation and games"
+2026-12-25T03:16:40.729029Z,hexcomb-tui,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,Hexcomb's terminal interface
+2026-12-25T03:16:48.561717Z,reforge-lintian-shlib-links,0.1.0,0,0,,"Check Debian runtime and development package inventories for missing, misplaced or incorrect shared library links."
+2026-12-25T03:19:58.182634Z,bald-pe-import-selection,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T03:20:47.094394Z,lambdaorm-schemas-mock,0.3.0,0,0,https://github.com/lambda-orm/lambdaorm-rust,The sample data of the λORM schemas of known products: use it through the feature `mock` of lambdaorm-schemas
+2026-12-25T03:21:29.216604Z,dbio-nebula,0.1.0,0,0,https://github.com/gsoultan/dbio,"A NebulaGraph driver written from the Thrift wire protocol up: results read in place, values decoded on demand, zero allocations per statement once warm, and a pool."

@@ -8,57 +8,70 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 02:23 UTC
+## Latest list — 2026-12-25 03:21 UTC
 
-New crates published between 2026-12-25 01:18 UTC and 2026-12-25 02:23 UTC.
+New crates published between 2026-12-25 02:23 UTC and 2026-12-25 03:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T02-23-19-532744Z.csv)
+[Full CSV](data/new-crates-2026-12-25T03-21-38-950652Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 01:20:45 | [parrot-workflow-runtime](https://crates.io/crates/parrot-workflow-runtime) | 0.1.0 | 0 | Workflow application runtime for Parrot orchestration |
-| 2026-12-25 01:22:37 | [prepose](https://crates.io/crates/prepose) | 0.1.0 | 0 | Pure-Rust, no_std, deterministic skeletal animation decompression, wide-SIMD Ao… |
-| 2026-12-25 01:22:48 | [prepose-cook](https://crates.io/crates/prepose-cook) | 0.1.0 | 0 | Offline skeletal animation compressor and normalized V2 bit-rate optimizer targ… |
-| 2026-12-25 01:27:46 | [vihmahoog](https://crates.io/crates/vihmahoog) | 0.3.2 | 0 | Typed client for the Estonian Environment Agency weather XML feeds |
-| 2026-12-25 01:27:59 | [dbio-core](https://crates.io/crates/dbio-core) | 0.1.0 | 0 | Shared building blocks for the dbio database drivers: buffers, hashing, pooling. |
-| 2026-12-25 01:28:01 | [quantlinks-net-air](https://crates.io/crates/quantlinks-net-air) | 1.2.2 | 0 | Sans-io airtime ledger, regulatory profiles, CSMA/LBT, fragmentation, energy me… |
-| 2026-12-25 01:28:26 | [dbio-mssql](https://crates.io/crates/dbio-mssql) | 0.1.0 | 0 | A SQL Server and Azure SQL driver written from the protocol up (TDS 7.4): zero… |
-| 2026-12-25 01:28:36 | [dbio-mysql](https://crates.io/crates/dbio-mysql) | 0.1.0 | 0 | A MySQL and MariaDB driver written from the protocol up: zero allocations per s… |
-| 2026-12-25 01:28:40 | [dbio-postgres](https://crates.io/crates/dbio-postgres) | 0.1.0 | 0 | A PostgreSQL driver written from the protocol up: zero allocations per statemen… |
-| 2026-12-25 01:28:44 | [dbio](https://crates.io/crates/dbio) | 0.1.0 | 0 | Fast, allocation-free database drivers for Rust, written from the wire protocol… |
-| 2026-12-25 01:29:21 | [sabra](https://crates.io/crates/sabra) | 0.1.0 | 0 | Sabra — local-first retrieval engine (lexical + dense + knowledge graph) |
-| 2026-12-25 01:29:40 | [feedparser-rs-cli](https://crates.io/crates/feedparser-rs-cli) | 0.9.1 | 0 | Command line feed reader built on feedparser-rs |
-| 2026-12-25 01:29:42 | [launchctl-tui](https://crates.io/crates/launchctl-tui) | 0.1.1 | 0 | A terminal UI for macOS launchd services |
-| 2026-12-25 01:29:53 | [quantlinks-net-dtn](https://crates.io/crates/quantlinks-net-dtn) | 1.2.2 | 0 | Sans-io delay-tolerant networking: signed contact plans, bundle custody, earlie… |
-| 2026-12-25 01:30:44 | [rust-secure-bus](https://crates.io/crates/rust-secure-bus) | 0.1.0 | 0 | Signed message passing with a Blake3 audit chain — Ed25519 signatures, verified… |
-| 2026-12-25 01:30:44 | [parrot-decision-core](https://crates.io/crates/parrot-decision-core) | 0.1.0 | 0 | Deterministic rules and decision tables for Parrot orchestration |
-| 2026-12-25 01:31:06 | [chappai](https://crates.io/crates/chappai) | 0.5.0 | 0 | Stable local ports and Caddy routes for services in Git worktrees |
-| 2026-12-25 01:35:31 | [tunnipilet](https://crates.io/crates/tunnipilet) | 0.4.1 | 0 | Strongly typed client for Tallinn's public transport data |
-| 2026-12-25 01:36:34 | [glut-app](https://crates.io/crates/glut-app) | 0.3.0 | 0 | What every surface of Glut shares: a session's turns and questions, its store a… |
-| 2026-12-25 01:38:59 | [dbio-arangodb](https://crates.io/crates/dbio-arangodb) | 0.1.0 | 0 | An ArangoDB client written from the HTTP API up: its own HTTP/1.1 and JSON, AQL… |
-| 2026-12-25 01:40:45 | [parrot-decision-runtime](https://crates.io/crates/parrot-decision-runtime) | 0.1.0 | 0 | Decision application adapter for Parrot orchestration |
-| 2026-12-25 01:41:40 | [rsconnect_gpui](https://crates.io/crates/rsconnect_gpui) | 0.4.5 | 0 | GPUI bindings for rsconnect: signals-based reactive state in GPUI apps |
-| 2026-12-25 01:48:48 | [quantlinks-net-media](https://crates.io/crates/quantlinks-net-media) | 1.2.2 | 0 | Sans-io media: PTT half-duplex state, one-way live video policy, async media no… |
-| 2026-12-25 01:49:08 | [quantlinks-net-overlay](https://crates.io/crates/quantlinks-net-overlay) | 1.2.2 | 0 | Kademlia DHT records, unannounce, routing profile plumbing, Profile A orchestra… |
-| 2026-12-25 01:49:16 | [dbio-cassandra](https://crates.io/crates/dbio-cassandra) | 0.1.0 | 0 | An Apache Cassandra and ScyllaDB driver written from the native protocol up: pr… |
-| 2026-12-25 01:49:44 | [logspec](https://crates.io/crates/logspec) | 0.1.0 | 0 | Structured JSON Lines logger with typed errors, cause chains and stack traces.… |
-| 2026-12-25 01:50:45 | [parrot-orchestration-scheme-api](https://crates.io/crates/parrot-orchestration-scheme-api) | 0.1.0 | 0 | VM-neutral Scheme and Rust interoperability boundary for orchestration |
-| 2026-12-25 01:51:46 | [pauli_effect](https://crates.io/crates/pauli_effect) | 0.1.0 | 0 | GPU-accelerated Hartree–Fock and Kohn–Sham DFT using NVIDIA cuEST |
-| 2026-12-25 01:55:02 | [gamut-heif](https://crates.io/crates/gamut-heif) | 0.0.0 | 0 | Placeholder reserving the name for the shared HEIF/MIAF still-image layer under… |
-| 2026-12-25 01:59:31 | [dbio-clickhouse](https://crates.io/crates/dbio-clickhouse) | 0.1.0 | 0 | A ClickHouse driver written from the native TCP protocol up: blocks read in pla… |
-| 2026-12-25 02:00:44 | [parrot-orchestration-parrot-adapter](https://crates.io/crates/parrot-orchestration-parrot-adapter) | 0.1.0 | 0 | Parrot Actor Runtime adapter for orchestration nodes |
-| 2026-12-25 02:08:05 | [quantlinks-net-parcel](https://crates.io/crates/quantlinks-net-parcel) | 1.2.2 | 0 | Durable E0 custody queue storage, sequence vector persistence, sneakernet bundl… |
-| 2026-12-25 02:09:05 | [quantlinks-net-plugins](https://crates.io/crates/quantlinks-net-plugins) | 1.2.2 | 0 | Sandboxed Wasmtime Component Model plugin host with WIT capabilities, attenuate… |
-| 2026-12-25 02:09:44 | [dbio-cockroach](https://crates.io/crates/dbio-cockroach) | 0.1.0 | 0 | CockroachDB on dbio-postgres: transactions retried the way CockroachDB asks (th… |
-| 2026-12-25 02:10:44 | [parrot-orchestration-agent-adapter](https://crates.io/crates/parrot-orchestration-agent-adapter) | 0.1.0 | 0 | Agent application adapter for Parrot orchestration |
-| 2026-12-25 02:12:47 | [bald-wildcards](https://crates.io/crates/bald-wildcards) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 02:19:25 | [lanterm](https://crates.io/crates/lanterm) | 0.2.0 | 0 | Terminal dashboard that finds what runs on a Linux host and shows it on any scr… |
-| 2026-12-25 02:19:54 | [langdu](https://crates.io/crates/langdu) | 0.1.0 | 0 | Chinese reading app with a pop-up dictionary, read-aloud voices and translation… |
-| 2026-12-25 02:19:58 | [dbio-druid](https://crates.io/crates/dbio-druid) | 0.1.0 | 0 | An Apache Druid SQL client written from the HTTP API up: its own HTTP/1.1 and J… |
-| 2026-12-25 02:20:46 | [confq-core](https://crates.io/crates/confq-core) | 0.0.1 | 0 | The new name of ymlio, the command line tool that changes YAML and JSON files a… |
-| 2026-12-25 02:20:58 | [confq](https://crates.io/crates/confq) | 0.0.1 | 0 | The new name of ymlio, the command line tool that changes YAML and JSON files a… |
-| 2026-12-25 02:21:24 | [bbxlang-html](https://crates.io/crates/bbxlang-html) | 0.4.0 | 0 | Renders bbxlang (BBCode on steroids) as safe HTML. |
-| 2026-12-25 02:21:53 | [kexcheck](https://crates.io/crates/kexcheck) | 0.1.0 | 0 | Checks SSH and TLS servers against the NSA post-quantum advisory PP-26-4956 |
+| 2026-12-25 02:24:06 | [chutoro-core](https://crates.io/crates/chutoro-core) | 0.1.0-alpha1 | 0 | FISHDBC density-based clustering over pluggable distance sources, with a parall… |
+| 2026-12-25 02:25:04 | [chutoro-providers-dense](https://crates.io/crates/chutoro-providers-dense) | 0.1.0-alpha1 | 0 | Parquet and Arrow dense-vector data source for chutoro clustering. |
+| 2026-12-25 02:25:33 | [chutoro-providers-text](https://crates.io/crates/chutoro-providers-text) | 0.1.0-alpha1 | 0 | UTF-8 text data source with Levenshtein distance for chutoro clustering. |
+| 2026-12-25 02:26:05 | [rinko-player](https://crates.io/crates/rinko-player) | 0.1.1 | 0 | The half of Rinko that sits inside the running program: takes new machine code… |
+| 2026-12-25 02:26:52 | [chutoro-cli](https://crates.io/crates/chutoro-cli) | 0.1.0-alpha1 | 0 | Command-line FISHDBC clustering of Parquet feature vectors and text corpora wit… |
+| 2026-12-25 02:27:18 | [gpui-kit-modern](https://crates.io/crates/gpui-kit-modern) | 0.4.1 | 0 | Modern desktop components and a compact light/dark theme for GPUI Kit |
+| 2026-12-25 02:27:48 | [nsh-ui](https://crates.io/crates/nsh-ui) | 0.1.0 | 0 | A component library for NSH apps: a neutral, token-customizable look on nsh/bas… |
+| 2026-12-25 02:28:31 | [quantlinks-net-sync](https://crates.io/crates/quantlinks-net-sync) | 1.2.2 | 0 | CRDT backend adapters, signed sync event logs, relational projections, delta sy… |
+| 2026-12-25 02:29:27 | [quantlinks-net-transport-io](https://crates.io/crates/quantlinks-net-transport-io) | 1.2.2 | 0 | Cross-platform UDP datapath, GSO/GRO and IOCP offload, connection sharding, buf… |
+| 2026-12-25 02:30:13 | [dbio-elastic](https://crates.io/crates/dbio-elastic) | 0.1.0 | 0 | An Elasticsearch and OpenSearch client written from the REST API up: its own HT… |
+| 2026-12-25 02:35:01 | [bald-args-words](https://crates.io/crates/bald-args-words) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 02:35:03 | [bald-input-library-script](https://crates.io/crates/bald-input-library-script) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 02:35:05 | [bald-layout-dump](https://crates.io/crates/bald-layout-dump) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 02:39:40 | [veyra](https://crates.io/crates/veyra) | 0.1.0 | 0 | Context-scoped services, resource lifetimes, and synchronous typed events for V… |
+| 2026-12-25 02:40:28 | [dbio-gremlin](https://crates.io/crates/dbio-gremlin) | 0.1.0 | 0 | A Gremlin driver (TinkerPop Gremlin Server, JanusGraph, Neptune) written from t… |
+| 2026-12-25 02:41:08 | [sgl-wgsl](https://crates.io/crates/sgl-wgsl) | 0.23.0 | 0 | Counted-loop validation for SGL game shaders on Naga IR |
+| 2026-12-25 02:41:20 | [sgl-velox](https://crates.io/crates/sgl-velox) | 0.23.0 | 0 | SGL's forward renderer for instanced worlds, live indirect lighting and water o… |
+| 2026-12-25 02:45:01 | [orbinum-arch](https://crates.io/crates/orbinum-arch) | 0.1.0 | 0 | Orbinum's architecture rules, checked over a repository's Rust sources. |
+| 2026-12-25 02:45:43 | [gentle-crawl](https://crates.io/crates/gentle-crawl) | 0.1.0 | 0 | Polite HTTP fetching: per-host pacing, robots.txt, conditional GETs, 429/503 re… |
+| 2026-12-25 02:46:28 | [ru-re2](https://crates.io/crates/ru-re2) | 0.0.1 | 0 | Regular expression matching with RE2 syntax |
+| 2026-12-25 02:48:22 | [quantlinks-net-resilience](https://crates.io/crates/quantlinks-net-resilience) | 1.2.2 | 0 | Link adaptation, FEC/erasure preferences, NACK-only ARQ, make-before-break queu… |
+| 2026-12-25 02:49:12 | [quantlinks-net-vpn](https://crates.io/crates/quantlinks-net-vpn) | 1.2.2 | 0 | Cross-platform Layer 3 VPN: TUN abstraction, RFC 9221 QUIC datagram transport,… |
+| 2026-12-25 02:50:08 | [ctype](https://crates.io/crates/ctype) | 0.1.0 | 0 | Translation of C types to Rust via macros |
+| 2026-12-25 02:50:10 | [stclc](https://crates.io/crates/stclc) | 0.1.0 | 0 | StaTiC Linking for C bindings |
+| 2026-12-25 02:50:42 | [dbio-hive](https://crates.io/crates/dbio-hive) | 0.1.0 | 0 | An Apache Hive and Spark Thrift Server driver written from the HiveServer2 wire… |
+| 2026-12-25 02:51:45 | [sussurrante-whisper-sys](https://crates.io/crates/sussurrante-whisper-sys) | 1.0.0 | 0 | whisper.cpp at the pinned source commit, and the C shim that alone touches its… |
+| 2026-12-25 02:51:59 | [sussurrante-whisper-core](https://crates.io/crates/sussurrante-whisper-core) | 1.0.0 | 0 | The Native core library: whisper.cpp behind a JSON C ABI |
+| 2026-12-25 02:52:09 | [sussurrante-whisper](https://crates.io/crates/sussurrante-whisper) | 0.1.0 | 0 | Local Whisper speech-to-text for Rust: a synchronous API over a compiled-in nat… |
+| 2026-12-25 02:55:15 | [hexcomb-text](https://crates.io/crates/hexcomb-text) | 0.3.0 | 0 | Text, editing and syntax colours for Hexcomb |
+| 2026-12-25 02:55:20 | [hexcomb-diff](https://crates.io/crates/hexcomb-diff) | 0.3.0 | 0 | Line and word differences for Hexcomb |
+| 2026-12-25 02:55:35 | [hexcomb-git](https://crates.io/crates/hexcomb-git) | 0.3.0 | 0 | Reads repositories and runs the user's own Git |
+| 2026-12-25 02:55:41 | [hexcomb-search](https://crates.io/crates/hexcomb-search) | 0.3.0 | 0 | File name and content search for Hexcomb |
+| 2026-12-25 02:55:46 | [hexcomb-review](https://crates.io/crates/hexcomb-review) | 0.3.0 | 0 | Reviewed marks and comments for Hexcomb |
+| 2026-12-25 02:59:23 | [czlconnect-sdk](https://crates.io/crates/czlconnect-sdk) | 0.1.0 | 0 | Client SDK for CZL Connect: data sync (/api/sync/v1) with offline outbox, confl… |
+| 2026-12-25 02:59:44 | [bald-hash-groups](https://crates.io/crates/bald-hash-groups) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 02:59:48 | [bald-output-dyn-entry](https://crates.io/crates/bald-output-dyn-entry) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 02:59:51 | [bald-pdb-symbol-indexes](https://crates.io/crates/bald-pdb-symbol-indexes) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 02:59:54 | [bald-pe-extract-export-roots](https://crates.io/crates/bald-pe-extract-export-roots) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 02:59:57 | [bald-pe-extract-requests](https://crates.io/crates/bald-pe-extract-requests) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 03:00:58 | [dbio-milvus](https://crates.io/crates/dbio-milvus) | 0.1.0 | 0 | A Milvus client written from the gRPC API up: its own HTTP/2, HPACK and protobu… |
+| 2026-12-25 03:01:37 | [rc-sh2](https://crates.io/crates/rc-sh2) | 0.1.0 | 0 | Hitachi SH-2 CPU core (SH7604: cache, DMAC, divider, timers, interrupt controll… |
+| 2026-12-25 03:02:05 | [cortexkit-windows-program-info](https://crates.io/crates/cortexkit-windows-program-info) | 0.1.0 | 0 | Gives CortexKit's Windows programs their name, version and icon at build time,… |
+| 2026-12-25 03:04:03 | [json-server-rs](https://crates.io/crates/json-server-rs) | 0.3.0 | 0 | A fake REST API from a JSON file, in one small fast binary. A Rust take on json… |
+| 2026-12-25 03:06:11 | [hexcomb-app](https://crates.io/crates/hexcomb-app) | 0.3.0 | 0 | What Hexcomb knows and does, without any screen |
+| 2026-12-25 03:06:19 | [reforge-lintian-shlibs-coverage](https://crates.io/crates/reforge-lintian-shlibs-coverage) | 0.1.0 | 0 | Find versioned shared libraries listed in Debian symbols metadata but missing f… |
+| 2026-12-25 03:08:30 | [quantlinks-net-web](https://crates.io/crates/quantlinks-net-web) | 1.2.2 | 0 | Sans-io local p2p web gateway: p2p:// identifiers, signed CBOR site manifests,… |
+| 2026-12-25 03:09:57 | [bald-pe-guard-counts](https://crates.io/crates/bald-pe-guard-counts) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 03:10:17 | [rustango-dynmodels](https://crates.io/crates/rustango-dynmodels) | 0.1.0 | 0 | Runtime models for rustango: query, write and serve tables your code does not k… |
+| 2026-12-25 03:11:14 | [dbio-mongo](https://crates.io/crates/dbio-mongo) | 0.1.0 | 0 | A MongoDB driver written from the wire protocol up: OP_MSG, BSON read in place… |
+| 2026-12-25 03:12:16 | [rustango-telemetry](https://crates.io/crates/rustango-telemetry) | 0.1.0 | 0 | Traces, metrics and logs of a rustango app, sent to an OpenTelemetry collector. |
+| 2026-12-25 03:14:34 | [flick-time](https://crates.io/crates/flick-time) | 0.1.0 | 0 | Fixed-point time type for media, simulation and games |
+| 2026-12-25 03:16:40 | [hexcomb-tui](https://crates.io/crates/hexcomb-tui) | 0.3.0 | 0 | Hexcomb's terminal interface |
+| 2026-12-25 03:16:48 | [reforge-lintian-shlib-links](https://crates.io/crates/reforge-lintian-shlib-links) | 0.1.0 | 0 | Check Debian runtime and development package inventories for missing, misplaced… |
+| 2026-12-25 03:19:58 | [bald-pe-import-selection](https://crates.io/crates/bald-pe-import-selection) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 03:20:47 | [lambdaorm-schemas-mock](https://crates.io/crates/lambdaorm-schemas-mock) | 0.3.0 | 0 | The sample data of the λORM schemas of known products: use it through the featu… |
+| 2026-12-25 03:21:29 | [dbio-nebula](https://crates.io/crates/dbio-nebula) | 0.1.0 | 0 | A NebulaGraph driver written from the Thrift wire protocol up: results read in… |
 
 ## Data source
 
