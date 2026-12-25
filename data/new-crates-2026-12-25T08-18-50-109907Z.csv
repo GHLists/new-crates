@@ -1,0 +1,52 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T07:18:55.499763Z,rspay-allinpay,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Allinpay (通联支付) channel for rspay — RSA signing, unified pay/scan/native orders, query, refund and close"
+2026-12-25T07:22:40.360478Z,octopus4rust-core,0.0.1,0,0,https://github.com/umbgtt10/octopus4rust,"The judgement behind cargo-octopus4rust: which structs coordinate too many collaborators, how each method reaches them, and the moves that would unwind them. In development: this release reserves the…"
+2026-12-25T07:22:43.929851Z,cargo-octopus4rust,0.0.1,0,0,https://github.com/umbgtt10/octopus4rust,"A cargo subcommand that finds the octopus structs of a Rust workspace -- one body with an arm in every part -- breaks the build when one reaches a configured threshold, and proposes how to cut its ar…"
+2026-12-25T07:23:18.282228Z,haymdall,0.1.0,0,0,https://github.com/riya-amemiya/haymdall,"Byte and substring search with AVX2 chosen at run time: the first or last place of one, two, or three bytes, the count of a byte, and a substring finder, with no dependencies"
+2026-12-25T07:23:23.425656Z,matchador,0.1.0,0,0,https://github.com/riya-amemiya/matchador,"Regular expression engine for byte slices with the syntax and the leftmost-first matches of the regex crate, and sets of patterns searched in one scan"
+2026-12-25T07:28:57.621079Z,rspay-saobei,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Saobei (扫呗) payment channel for rspay — MD5 signing, mini program / barcode pay, query, refund"
+2026-12-25T07:37:57.018619Z,transit-macros,0.3.1,0,0,https://codeberg.org/tendulkar/transit,Proc macros for transit
+2026-12-25T07:37:57.612489Z,transit-reflect,0.3.1,0,0,https://codeberg.org/tendulkar/transit,Compile-type type hashing and reflection for transit
+2026-12-25T07:37:57.703095Z,cmdop,0.1.0,0,0,https://github.com/commandoperator/cmdop-sdk,"Your computers' tools from a program: the same tools AI agents use through MCP, typed."
+2026-12-25T07:37:58.0076Z,transit-rt,0.3.1,0,0,https://codeberg.org/tendulkar/transit,transit's async runtime abstraction
+2026-12-25T07:37:59.378462Z,transit-async-io,0.3.1,0,0,https://codeberg.org/tendulkar/transit,async-io runtime support for transit
+2026-12-25T07:37:59.645833Z,transit-core,0.3.1,0,0,https://codeberg.org/tendulkar/transit,"Core types and traits for transit, a typed RPC framework"
+2026-12-25T07:38:57.91164Z,rspay-cmbpay,0.1.0,0,0,https://github.com/rspay-rs/rspay,"CMB (招商银行) aggregated payment channel for rspay — SM2/SM3/SM4 signing, encrypted biz_content, order/refund/query, notification"
+2026-12-25T07:42:26.74396Z,hialloc,0.1.0,0,0,https://gitcode.com/xuanwu/hiasync,"No-panic, fallible allocation primitives and collections for no_std"
+2026-12-25T07:43:17.429933Z,transit-transport,0.3.1,0,0,https://codeberg.org/tendulkar/transit,Transport abstraction for transit
+2026-12-25T07:46:18.181282Z,tensorworks-nova,0.1.0,0,0,https://github.com/tensorworks-net/nova,"The Nova library lets applications publish and search signed, versioned file catalogs and replicate collections across peers."
+2026-12-25T07:46:21.847785Z,tensorworks-nova-cli,0.1.0,0,0,https://github.com/tensorworks-net/nova,"Use nova-cli to publish and search signed catalogs, download individual files, or preserve entire collections in a peer-to-peer archive."
+2026-12-25T07:47:12.258711Z,runga,0.1.0,0,0,https://github.com/pigeonhands/runga,"Engine-agnostic game overlay via OpenGL, Vulkan and Direct3D 9/11/12 present hooks, on Linux and Windows (including under Wine/Proton)"
+2026-12-25T07:48:06.03698Z,ndelta-deflate,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"Inflate with its tokens, a deflate that writes zlib's exact bytes, and corrections that rebuild any deflate stream (ndelta's container layer)"
+2026-12-25T07:48:06.692926Z,ndelta-memmem,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"Substring search (two-way with SSE2, AVX2 and NEON SIMD), no_std (ndelta's own)"
+2026-12-25T07:48:07.060568Z,ndelta-sais,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"Suffix array construction by induced sorting (SA-IS), ndelta's own"
+2026-12-25T07:48:07.824523Z,ndelta-sha256,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"SHA-256 with optional x86 SHA-NI and AArch64 SHA2 intrinsics, no_std (ndelta's own)"
+2026-12-25T07:48:08.57376Z,ndelta-zstd,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,Zstandard decoding and libzstd-exact frame encoding without third-party code (ndelta's own)
+2026-12-25T07:48:56.869317Z,rspay-jdpay,0.1.0,0,0,https://github.com/rspay-rs/rspay,"JD Pay (京东支付) channel for rspay — XML envelope, 3DES field encryption, raw RSA PKCS#1 v1.5 signing, payments, refunds, query and notify"
+2026-12-25T07:49:00.097552Z,bald-elf-replace-first-copy,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T07:49:03.588985Z,bald-elf-replace-revived,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T07:49:06.883138Z,bald-elf-replace-scans,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T07:49:09.632986Z,bald-resolve-symver-order,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T07:49:30.716553Z,transit-peer,0.3.1,0,0,https://codeberg.org/tendulkar/transit,The connection engine shared by transit's client and server
+2026-12-25T07:49:50.389105Z,hrc-lighting,0.1.0,0,0,https://github.com/elexisvenator/bevy-hrc-lighting,"2D global illumination on the GPU with holographic radiance cascades: soft shadows, bounce light, glass and fog, on plain wgpu"
+2026-12-25T07:50:01.137839Z,bevy-hrc-lighting,0.1.0,0,0,https://github.com/elexisvenator/bevy-hrc-lighting,"Bevy plugin for 2D global illumination with holographic radiance cascades: soft shadows, bounce light, fog, normal maps and ambient occlusion"
+2026-12-25T07:50:55.48563Z,ndelta-xz,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"xz streams: decoding, and encoding that matches liblzma byte for byte (ndelta's own)"
+2026-12-25T07:56:35.195597Z,zlimb,0.1.0,0,0,https://github.com/nanithefkuc/zlimb,Fixed-width unsigned and two's-complement signed multi-limb integers with checked exact arithmetic
+2026-12-25T07:58:45.270478Z,transit-client,0.3.1,0,0,https://codeberg.org/tendulkar/transit,"Rust client for transit, a typed RPC framework"
+2026-12-25T07:59:39.729796Z,rspay-meituan,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Meituan Pay (美团支付) channel for rspay — SHA-256 JSON API signing, precreate/micropay/query/refund/cancel/close and notify verification"
+2026-12-25T08:00:31.025667Z,ndelta,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"Delta compression built for text, usable for anything: source, documents, binaries, archives"
+2026-12-25T08:01:35.116465Z,streaming-rs-codec,0.1.0,0,0,https://github.com/nanithefkuc/srs,Systematic Reed-Solomon erasure coding for streaming transports over GF(256) and GF(65536).
+2026-12-25T08:03:25.479332Z,rightkit-build-script,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Build-script helpers for Right Suite apps: the build identity variables, the Cargo profile name and the Windows and macOS link arguments, as pure line builders; build environment reads and the cross-…"
+2026-12-25T08:05:48.465867Z,stata-bridge,0.0.0,0,0,,A native Rust bridge for Stata.
+2026-12-25T08:07:56.658504Z,reforge-dpkg-quilt-metadata,0.1.0,0,0,,"Preview Debian dpkg-source quilt metadata initialization, vendor series selection and database version checks."
+2026-12-25T08:07:59.76662Z,ruralz-pdk,1.0.0,0,0,https://github.com/ravindu-rev/ruralz,Plugin development kit of Ruralz Plugin ABI v1 (ruralz.plugin.v1)
+2026-12-25T08:08:58.170576Z,rspay-notify,0.1.0,0,0,https://github.com/rspay-rs/rspay,Unified asynchronous payment notification HTTP dispatch for rspay — channel-agnostic router and desirable integration
+2026-12-25T08:09:02.769247Z,transit-server,0.3.1,0,0,https://codeberg.org/tendulkar/transit,"Rust server for transit, a typed RPC framework"
+2026-12-25T08:10:40.45074Z,aegis-rs,0.6.0,0,0,https://github.com/granddave/aegis-rs/,Aegis compatible OTP generator for the CLI
+2026-12-25T08:15:50.218435Z,lipos-fonts,0.5.0,0,0,https://github.com/dxsl-org/lipos,Fonts bundled with Lipos: Inter 4.1 and JetBrains Mono 2.304
+2026-12-25T08:15:59.718613Z,lipos-raster,0.5.0,0,0,https://github.com/dxsl-org/lipos,"Pixel-grid raster primitives for Lipos: round rects, 1px line icons, shadows, an 8x8 bitmap font"
+2026-12-25T08:16:13.332396Z,lipos-compiler,0.5.0,0,0,https://github.com/dxsl-org/lipos,Compiler for the Lipos .lipos UI language: .lipos source to Rust builder code
+2026-12-25T08:16:27.782021Z,lipos-text,0.5.0,0,0,https://github.com/dxsl-org/lipos,"Outline text for Lipos: OpenType shaping, line breaking, bounded glyph atlas, Unicode-normalized measuring and drawing"
+2026-12-25T08:16:34.69153Z,ndelta-cli,0.1.0,0,0,https://github.com/ImGajeed76/ndelta,"Command-line front end of ndelta: encode, decode and inspect deltas between files"
+2026-12-25T08:16:39.24657Z,lipos-build,0.5.0,0,0,https://github.com/dxsl-org/lipos,Cargo build helper: compiles Lipos .lipos files to Rust at build time
+2026-12-25T08:17:48.37671Z,midawait,0.1.0,0,0,https://github.com/Leon24k/midawait,Drops your async operation at every pause point and checks that nothing broke.
