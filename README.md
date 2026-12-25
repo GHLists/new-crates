@@ -8,57 +8,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 06:21 UTC
+## Latest list — 2026-12-25 07:18 UTC
 
-New crates published between 2026-12-25 05:20 UTC and 2026-12-25 06:21 UTC.
+New crates published between 2026-12-25 06:21 UTC and 2026-12-25 07:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T06-21-35-420647Z.csv)
+[Full CSV](data/new-crates-2026-12-25T07-18-45-228912Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 05:22:15 | [xmedia-cli](https://crates.io/crates/xmedia-cli) | 0.1.0 | 0 | Download video or music from YouTube in the terminal, with quality menus. Needs… |
-| 2026-12-25 05:22:33 | [rawshift-image-ifd](https://crates.io/crates/rawshift-image-ifd) | 0.0.0 | 0 | Shared IFD helpers for rawshift RAW format crates |
-| 2026-12-25 05:24:23 | [data-identity-protocol](https://crates.io/crates/data-identity-protocol) | 0.1.0 | 0 | Data Identity Protocol library and command-line tool for versioning research da… |
-| 2026-12-25 05:29:02 | [cryptarch](https://crates.io/crates/cryptarch) | 0.1.0-alpha | 0 | Experimental, unaudited end-to-end encryption (PQXDH + ratchets) with hybrid po… |
-| 2026-12-25 05:30:24 | [fire-export](https://crates.io/crates/fire-export) | 0.2.0-beta.6 | 0 | Hierarchical profiler with Chrome trace export, ExportedProgram dynamic-shape r… |
-| 2026-12-25 05:30:32 | [reforge-dpkg-rules-root](https://crates.io/crates/reforge-dpkg-rules-root) | 0.1.0 | 0 | Diagnose Debian Rules-Requires-Root keywords, warnings and build driver setting… |
-| 2026-12-25 05:32:46 | [rawshift-image-jpeg](https://crates.io/crates/rawshift-image-jpeg) | 0.0.0 | 0 | JPEG decoding and encoding for rawshift |
-| 2026-12-25 05:38:02 | [longhorizen-core](https://crates.io/crates/longhorizen-core) | 0.1.0 | 0 | Verified zero-I/O functional core for LongHoriZen routing, metering, and analyt… |
-| 2026-12-25 05:38:04 | [longhorizen-store](https://crates.io/crates/longhorizen-store) | 0.1.0 | 0 | SQLite WAL storage, outcome ingestion, catalog IO, peer exchange, governance st… |
-| 2026-12-25 05:38:07 | [longhorizen-embed](https://crates.io/crates/longhorizen-embed) | 0.1.0 | 0 | In-process embedding facade for LongHoriZen with 4-provider log readers, native… |
-| 2026-12-25 05:38:10 | [entomatica](https://crates.io/crates/entomatica) | 0.28.3 | 0 | All your AI accounts in one workspace: Claude, Codex, Grok and Antigravity task… |
-| 2026-12-25 05:40:38 | [fire-func](https://crates.io/crates/fire-func) | 0.2.0-beta.6 | 0 | Composable functional transformations (jvp, vjp, grad, vmap, jacrev, jacfwd, he… |
-| 2026-12-25 05:41:07 | [reforge-dpkg-quilt-options](https://crates.io/crates/reforge-dpkg-quilt-options) | 0.1.0 | 0 | Preview effective Debian dpkg-source 3.0 (quilt) options, including patch handl… |
-| 2026-12-25 05:41:51 | [hyuskui-deploy](https://crates.io/crates/hyuskui-deploy) | 0.1.0 | 0 | Ship a hyuskui app to the App Store and Google Play from your own computer: car… |
-| 2026-12-25 05:42:59 | [rawshift-image-jxl](https://crates.io/crates/rawshift-image-jxl) | 0.0.0 | 0 | JPEG XL decoding and encoding for rawshift |
-| 2026-12-25 05:45:35 | [sakiori-gitlab](https://crates.io/crates/sakiori-gitlab) | 0.18.0 | 0 | The GitLab client of the Sakiori tools: one HTTP transport and typed answers ov… |
-| 2026-12-25 05:46:48 | [sakiori-release](https://crates.io/crates/sakiori-release) | 0.18.0 | 0 | Releases the packages of a repository through one bot-maintained merge request,… |
-| 2026-12-25 05:46:51 | [framelynx](https://crates.io/crates/framelynx) | 0.1.0 | 0 | Pure-Rust, zero-C++ millisecond-class screen & UI template matching, edge verif… |
-| 2026-12-25 05:49:15 | [shortcodes-for-laravel-rust](https://crates.io/crates/shortcodes-for-laravel-rust) | 0.1.0 | 0 | Shortcodes for Laravel for Rust: let editors place galleries, forms and other b… |
-| 2026-12-25 05:50:52 | [fire-optim](https://crates.io/crates/fire-optim) | 0.2.0-beta.6 | 0 | Memory-efficient fused optimizers (AdamW, blockwise AdamW8bit, SGD) and LR sche… |
-| 2026-12-25 05:51:37 | [reforge-dpkg-diff-plan](https://crates.io/crates/reforge-dpkg-diff-plan) | 0.1.0 | 0 | Predict whether a Debian source diff captures a path change and which deletion… |
-| 2026-12-25 05:53:12 | [rawshift-image-ljpeg](https://crates.io/crates/rawshift-image-ljpeg) | 0.0.0 | 0 | Lossless JPEG decode support for rawshift RAW format crates |
-| 2026-12-25 05:54:47 | [reins-contracts-macros](https://crates.io/crates/reins-contracts-macros) | 0.2.1 | 0 | Procedural contract attribute macros (`#[requires]`, `#[ensures]`, `#[modifies]… |
-| 2026-12-25 05:56:02 | [frostwave](https://crates.io/crates/frostwave) | 0.0.0 | 0 | Frostwave: a column-store data warehouse in Rust. Placeholder; the project is i… |
-| 2026-12-25 05:56:38 | [inwa](https://crates.io/crates/inwa) | 0.1.0 | 0 | A configurable static-site generator |
-| 2026-12-25 06:01:09 | [fire-distributed](https://crates.io/crates/fire-distributed) | 0.2.0-beta.6 | 0 | Pure-Rust distributed collectives, DDP, and ZeRO-2 sharded optimizers for Fire |
-| 2026-12-25 06:01:57 | [rswfn-api](https://crates.io/crates/rswfn-api) | 0.3.0 | 0 | A wavefunction analysis library for quantum chemistry |
-| 2026-12-25 06:02:14 | [reforge-dpkg-patch-bugs](https://crates.io/crates/reforge-dpkg-patch-bugs) | 0.1.0 | 0 | Preview the Bug-Debian and Bug-Ubuntu fields dpkg-source adds to a generated pa… |
-| 2026-12-25 06:03:24 | [rawshift-image-metadata](https://crates.io/crates/rawshift-image-metadata) | 0.0.0 | 0 | Metadata adapters shared by rawshift image format crates |
-| 2026-12-25 06:07:28 | [bald-elf-replace-input-order](https://crates.io/crates/bald-elf-replace-input-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 06:07:31 | [bald-elf-replace-merged](https://crates.io/crates/bald-elf-replace-merged) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 06:07:35 | [bald-elf-replace-thin-index](https://crates.io/crates/bald-elf-replace-thin-index) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 06:07:38 | [bald-resolve-lazy-shard](https://crates.io/crates/bald-resolve-lazy-shard) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 06:11:04 | [graphfmt](https://crates.io/crates/graphfmt) | 0.0.0 | 0 | Canonical formatter for graph files (RDF data, vocabularies, ontologies): small… |
-| 2026-12-25 06:11:26 | [fire-sparse](https://crates.io/crates/fire-sparse) | 0.2.0-beta.6 | 0 | COO/CSR sparse tensors, differentiable SpMM, and jagged NestedTensor with paddi… |
-| 2026-12-25 06:12:43 | [reforge-dpkg-dep-prune](https://crates.io/crates/reforge-dpkg-dep-prune) | 0.1.0 | 0 | Preview how Debian dpkg-gencontrol removes redundant unversioned dependencies a… |
-| 2026-12-25 06:13:37 | [rawshift-image-nef](https://crates.io/crates/rawshift-image-nef) | 0.0.0 | 0 | Nikon NEF decoding for rawshift |
-| 2026-12-25 06:14:17 | [bald-coff-distinct-directives](https://crates.io/crates/bald-coff-distinct-directives) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 06:14:24 | [bald-pe-externals](https://crates.io/crates/bald-pe-externals) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 06:14:40 | [kdx-table](https://crates.io/crates/kdx-table) | 0.0.0 | 0 | Placeholder for the kdx project, a Rust implementation of the Haxial KDX protoc… |
-| 2026-12-25 06:17:56 | [playact2-runtime-xml](https://crates.io/crates/playact2-runtime-xml) | 0.0.10 | 0 | Live XML observer for playact2 runtime trees: maps structure and state to XML n… |
-| 2026-12-25 06:19:07 | [flops_agent_rust](https://crates.io/crates/flops_agent_rust) | 0.4.0 | 0 | Service-style Rust agent kernel for runs, sessions, tools, suspension, realtime… |
-| 2026-12-25 06:20:01 | [bald-pe-extract-fresh](https://crates.io/crates/bald-pe-extract-fresh) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 06:21:42 | [fire-ai](https://crates.io/crates/fire-ai) | 0.2.0-beta.6 | 0 | Fire - fast-compiling, memory-efficient deep learning framework in Rust |
+| 2026-12-25 06:23:09 | [reforge-dpkg-multiarch-match](https://crates.io/crates/reforge-dpkg-multiarch-match) | 0.1.0 | 1 | Check how Debian dpkg evaluates unversioned Multi-Arch build dependencies again… |
+| 2026-12-25 06:23:50 | [rawshift-image-png](https://crates.io/crates/rawshift-image-png) | 0.0.0 | 0 | PNG decoding and encoding for rawshift |
+| 2026-12-25 06:26:25 | [openkeri-c](https://crates.io/crates/openkeri-c) | 0.1.0 | 0 | openkeri for C, and for each language that calls C: the JSON interface as one f… |
+| 2026-12-25 06:29:17 | [hyperlane-plugin-waf](https://crates.io/crates/hyperlane-plugin-waf) | 24.1.0 | 0 | A zero-allocation compiled Aho-Corasick flat-table DFA Web Application Firewall… |
+| 2026-12-25 06:30:02 | [bald-pe-gnu-import-order](https://crates.io/crates/bald-pe-gnu-import-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 06:32:01 | [fire-ffi](https://crates.io/crates/fire-ffi) | 0.2.0-beta.6 | 0 | C-ABI shared library binding exposing Fire Rust core to Python and C/C++ |
+| 2026-12-25 06:33:41 | [reforge-dpkg-files-update](https://crates.io/crates/reforge-dpkg-files-update) | 0.1.0 | 0 | Preview Debian dpkg-gencontrol updates to debian/files, including stale binary… |
+| 2026-12-25 06:34:02 | [rawshift-image-ppm](https://crates.io/crates/rawshift-image-ppm) | 0.0.0 | 0 | PPM and Netpbm decoding for rawshift |
+| 2026-12-25 06:34:19 | [genderrecognition](https://crates.io/crates/genderrecognition) | 1.0.0 | 0 | Official Rust client for the GenderRecognition.com API: gender, age, ethnicity… |
+| 2026-12-25 06:36:38 | [dspr](https://crates.io/crates/dspr) | 0.0.1 | 0 | Audio filters for 64-bit Arm that do 1, 4 or 8 voices in one call, always with… |
+| 2026-12-25 06:39:59 | [bald-elf-replace-still-loaded](https://crates.io/crates/bald-elf-replace-still-loaded) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 06:42:41 | [pulsr](https://crates.io/crates/pulsr) | 0.1.0 | 0 | ∿ Synchronous high-frequency time-series transport and zero-alloc spectral cond… |
+| 2026-12-25 06:44:15 | [rawshift-image-raf](https://crates.io/crates/rawshift-image-raf) | 0.0.0 | 0 | Fujifilm RAF decoding for rawshift |
+| 2026-12-25 06:44:19 | [reforge-dpkg-artifact-fields](https://crates.io/crates/reforge-dpkg-artifact-fields) | 0.1.1 | 0 | Compare Debian .changes and .buildinfo Binary and Architecture fields from sele… |
+| 2026-12-25 06:44:59 | [binkr-audio](https://crates.io/crates/binkr-audio) | 0.3.1 | 0 | Bink Audio packet decoder for Apple Silicon, written from a format description… |
+| 2026-12-25 06:45:00 | [binkr-core](https://crates.io/crates/binkr-core) | 0.3.1 | 0 | Bink 2 video decoder core for Apple Silicon, written from a format description… |
+| 2026-12-25 06:45:01 | [binkr-gpu-plan](https://crates.io/crates/binkr-gpu-plan) | 0.3.1 | 0 | What a decoder tells a GPU bridge to do: kernels, buffers and steps, as plain d… |
+| 2026-12-25 06:45:04 | [binkr-gpu](https://crates.io/crates/binkr-gpu) | 0.3.1 | 0 | Bink 2 video on the GPU of Apple Silicon: reads a packet on the CPU and gives a… |
+| 2026-12-25 06:45:07 | [binkr](https://crates.io/crates/binkr) | 0.3.1 | 0 | Bink 2 video and Bink Audio decoder for Apple Silicon, with a Rust and a C API |
+| 2026-12-25 06:45:08 | [kiban-pocket](https://crates.io/crates/kiban-pocket) | 0.1.0 | 0 | Hot L0 engine: one-cacheline quotiented pockets with epoch-journalled group com… |
+| 2026-12-25 06:45:34 | [kiban-omega](https://crates.io/crates/kiban-omega) | 0.1.0 | 0 | Embedded key-value store that syncs to disk every 5 ms, with long-term memory f… |
+| 2026-12-25 06:47:08 | [rspay-core](https://crates.io/crates/rspay-core) | 0.1.0 | 0 | Core traits, types, cryptography and HTTP plumbing shared by rspay payment chan… |
+| 2026-12-25 06:47:33 | [rspay-alipay](https://crates.io/crates/rspay-alipay) | 0.1.0 | 0 | Alipay (支付宝) channel for rspay — openapi v2 RSA2 signing, payments, refunds and… |
+| 2026-12-25 06:47:43 | [rspay-wechat](https://crates.io/crates/rspay-wechat) | 0.1.0 | 0 | WeChat Pay (微信支付) channel for rspay — API v3 and v2 (XML) signing, payments, re… |
+| 2026-12-25 06:47:49 | [rspay-douyin](https://crates.io/crates/rspay-douyin) | 0.1.0 | 0 | Douyin Pay (抖音支付) channel for rspay — request signing, payments, refunds, notif… |
+| 2026-12-25 06:47:54 | [rspay-qq](https://crates.io/crates/rspay-qq) | 0.1.0 | 0 | QQ Pay (QQ支付) channel for rspay — XML protocol, MD5/HMAC-SHA256 signing, paymen… |
+| 2026-12-25 06:49:00 | [rspay-apple](https://crates.io/crates/rspay-apple) | 0.1.0 | 0 | Apple App Store Server API & notification verification channel for rspay — ES25… |
+| 2026-12-25 06:49:59 | [bald-elf-replace-unloaded](https://crates.io/crates/bald-elf-replace-unloaded) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 06:50:07 | [ratom](https://crates.io/crates/ratom) | 0.1.0 | 0 | 最小化、可嵌入的 Agent Harness 库 |
+| 2026-12-25 06:50:54 | [pantry-sdk](https://crates.io/crates/pantry-sdk) | 0.2.0 | 0 | Official Rust client for Pantry projects (database, auth, storage, realtime). |
+| 2026-12-25 06:54:28 | [rawshift-image-svg](https://crates.io/crates/rawshift-image-svg) | 0.0.0 | 0 | SVG rasterization for rawshift |
+| 2026-12-25 06:54:47 | [reforge-dpkg-upload-check](https://crates.io/crates/reforge-dpkg-upload-check) | 0.1.0 | 0 | Preview Debian dpkg-genchanges warnings and Section or Priority mismatches for… |
+| 2026-12-25 06:57:41 | [smolcade-core](https://crates.io/crates/smolcade-core) | 0.0.1 | 0 | Deterministic simulation core for the Smolcade game engine |
+| 2026-12-25 06:57:42 | [smolcade](https://crates.io/crates/smolcade) | 0.0.1 | 0 | A small, deterministic 2D game engine built for AI agents to write games with |
+| 2026-12-25 06:58:55 | [rspay-paypal](https://crates.io/crates/rspay-paypal) | 0.1.0 | 0 | PayPal REST API channel for rspay — OAuth2 token, orders v2, payments v2, payou… |
+| 2026-12-25 07:02:40 | [hullo](https://crates.io/crates/hullo) | 0.1.0 | 0 | 基于 GPUI 的插件化桌面 UI 框架：固定三栏母版，功能以插件装配 |
+| 2026-12-25 07:03:11 | [fix-arabic-text](https://crates.io/crates/fix-arabic-text) | 1.0.0 | 0 | Repairs Arabic text that shows as symbols (Ø§Ù„, ط§ظ„, ÇáÓáÇã) or backwards, an… |
+| 2026-12-25 07:03:28 | [franco-arabic](https://crates.io/crates/franco-arabic) | 1.0.0 | 0 | Turns Franco Arabic (Arabizi, Arabish, the Arabic chat alphabet) into Arabic sc… |
+| 2026-12-25 07:04:41 | [rawshift-image-tiff](https://crates.io/crates/rawshift-image-tiff) | 0.0.0 | 0 | TIFF decoding for rawshift |
+| 2026-12-25 07:08:55 | [rspay-lakala](https://crates.io/crates/rspay-lakala) | 0.1.0 | 0 | Lakala (拉卡拉) payment channel for rspay — SHA256 signing, QR/JSAPI/H5/MiniProgra… |
+| 2026-12-25 07:14:35 | [rmgr-analysis](https://crates.io/crates/rmgr-analysis) | 0.2.0 | 0 | Turns an .rmgr Smash 64 replay into a play-by-play, stats and recovery verdicts |
+| 2026-12-25 07:14:54 | [rawshift-image-webp](https://crates.io/crates/rawshift-image-webp) | 0.0.0 | 0 | WebP decoding and encoding for rawshift |
+| 2026-12-25 07:15:45 | [artifactory-sdk](https://crates.io/crates/artifactory-sdk) | 0.1.0 | 0 | Unofficial asynchronous Rust SDK for JFrog Artifactory and Access |
+| 2026-12-25 07:16:13 | [pagerduty-sdk](https://crates.io/crates/pagerduty-sdk) | 0.1.0 | 0 | Unofficial asynchronous Rust SDK for PagerDuty REST, Events v2 and SCIM APIs |
+| 2026-12-25 07:16:44 | [pq402-wire](https://crates.io/crates/pq402-wire) | 0.5.0 | 0 | Parses and verifies PQ402 payments: Solana TransactionV2 with two ML-DSA-44 sig… |
 
 ## Data source
 

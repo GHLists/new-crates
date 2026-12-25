@@ -1,0 +1,47 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T06:21:42.548243Z,fire-ai,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Fire - fast-compiling, memory-efficient deep learning framework in Rust"
+2026-12-25T06:23:09.350173Z,reforge-dpkg-multiarch-match,0.1.0,1,1,,Check how Debian dpkg evaluates unversioned Multi-Arch build dependencies against installed packages during cross-builds.
+2026-12-25T06:23:50.288688Z,rawshift-image-png,0.0.0,0,0,https://github.com/visualcommons/rawshift,PNG decoding and encoding for rawshift
+2026-12-25T06:26:25.953875Z,openkeri-c,0.1.0,0,0,https://github.com/bizarc/openkeri,"openkeri for C, and for each language that calls C: the JSON interface as one function, with a header."
+2026-12-25T06:29:17.12942Z,hyperlane-plugin-waf,24.1.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-allocation compiled Aho-Corasick flat-table DFA Web Application Firewall plugin for the Hyperlane framework with alphabet-compressed L1-resident state tables, streaming URL-decoded inspection,…"
+2026-12-25T06:30:02.078217Z,bald-pe-gnu-import-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:32:01.995423Z,fire-ffi,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,C-ABI shared library binding exposing Fire Rust core to Python and C/C++
+2026-12-25T06:33:41.110499Z,reforge-dpkg-files-update,0.1.0,0,0,,"Preview Debian dpkg-gencontrol updates to debian/files, including stale binary replacement and forced filename collisions."
+2026-12-25T06:34:02.920958Z,rawshift-image-ppm,0.0.0,0,0,https://github.com/visualcommons/rawshift,PPM and Netpbm decoding for rawshift
+2026-12-25T06:34:19.84804Z,genderrecognition,1.0.0,0,0,https://github.com/hamzaig/genderrecognition-sdk,"Official Rust client for the GenderRecognition.com API: gender, age, ethnicity and language estimates from names, voice recordings and photos."
+2026-12-25T06:36:38.664681Z,dspr,0.0.1,0,0,https://github.com/fxd0h/dspr,"Audio filters for 64-bit Arm that do 1, 4 or 8 voices in one call, always with the same bits"
+2026-12-25T06:39:59.194281Z,bald-elf-replace-still-loaded,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:42:41.158945Z,pulsr,0.1.0,0,0,https://github.com/adiktiv-technologies/pulsr,"∿ Synchronous high-frequency time-series transport and zero-alloc spectral conditioning in no_std Rust (Desktop, Mobile, IoT)."
+2026-12-25T06:44:15.874354Z,rawshift-image-raf,0.0.0,0,0,https://github.com/visualcommons/rawshift,Fujifilm RAF decoding for rawshift
+2026-12-25T06:44:19.64926Z,reforge-dpkg-artifact-fields,0.1.1,0,0,,Compare Debian .changes and .buildinfo Binary and Architecture fields from selected binary upload filenames.
+2026-12-25T06:44:59.072333Z,binkr-audio,0.3.1,0,0,https://github.com/fxd0h/binkr,"Bink Audio packet decoder for Apple Silicon, written from a format description (part of binkr)"
+2026-12-25T06:45:00.200262Z,binkr-core,0.3.1,0,0,https://github.com/fxd0h/binkr,"Bink 2 video decoder core for Apple Silicon, written from a format description (part of binkr)"
+2026-12-25T06:45:01.066456Z,binkr-gpu-plan,0.3.1,0,0,https://github.com/fxd0h/binkr,"What a decoder tells a GPU bridge to do: kernels, buffers and steps, as plain data (part of binkr)"
+2026-12-25T06:45:04.441781Z,binkr-gpu,0.3.1,0,0,https://github.com/fxd0h/binkr,Bink 2 video on the GPU of Apple Silicon: reads a packet on the CPU and gives a plan of Metal 4 compute steps (part of binkr)
+2026-12-25T06:45:07.611512Z,binkr,0.3.1,0,0,https://github.com/fxd0h/binkr,"Bink 2 video and Bink Audio decoder for Apple Silicon, with a Rust and a C API"
+2026-12-25T06:45:08.238385Z,kiban-pocket,0.1.0,0,0,https://github.com/aetosdios27/kiban-omega,Hot L0 engine: one-cacheline quotiented pockets with epoch-journalled group commit
+2026-12-25T06:45:34.447332Z,kiban-omega,0.1.0,0,0,https://github.com/aetosdios27/kiban-omega,"Embedded key-value store that syncs to disk every 5 ms, with long-term memory for AI agents built in"
+2026-12-25T06:47:08.577047Z,rspay-core,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Core traits, types, cryptography and HTTP plumbing shared by rspay payment channels"
+2026-12-25T06:47:33.400275Z,rspay-alipay,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Alipay (支付宝) channel for rspay — openapi v2 RSA2 signing, payments, refunds and notify verification"
+2026-12-25T06:47:43.357399Z,rspay-wechat,0.1.0,0,0,https://github.com/rspay-rs/rspay,"WeChat Pay (微信支付) channel for rspay — API v3 and v2 (XML) signing, payments, refunds, profit sharing, transfers, bills and notify decryption"
+2026-12-25T06:47:49.822032Z,rspay-douyin,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Douyin Pay (抖音支付) channel for rspay — request signing, payments, refunds, notify decryption, bills, profit sharing and transfers"
+2026-12-25T06:47:54.789191Z,rspay-qq,0.1.0,0,0,https://github.com/rspay-rs/rspay,"QQ Pay (QQ支付) channel for rspay — XML protocol, MD5/HMAC-SHA256 signing, payments, refunds, bills and red packets"
+2026-12-25T06:49:00.401667Z,rspay-apple,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Apple App Store Server API & notification verification channel for rspay — ES256 JWT, JWS transaction/notification decoding"
+2026-12-25T06:49:59.161448Z,bald-elf-replace-unloaded,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:50:07.727517Z,ratom,0.1.0,0,0,https://github.com/DotNetAge/ratom,最小化、可嵌入的 Agent Harness 库
+2026-12-25T06:50:54.586256Z,pantry-sdk,0.2.0,0,0,https://github.com/pantry-dev/pantry-sdk-rust,"Official Rust client for Pantry projects (database, auth, storage, realtime)."
+2026-12-25T06:54:28.840439Z,rawshift-image-svg,0.0.0,0,0,https://github.com/visualcommons/rawshift,SVG rasterization for rawshift
+2026-12-25T06:54:47.988248Z,reforge-dpkg-upload-check,0.1.0,0,0,,Preview Debian dpkg-genchanges warnings and Section or Priority mismatches for one binary package before upload.
+2026-12-25T06:57:41.109201Z,smolcade-core,0.0.1,0,0,https://github.com/sauravpanda/smolcade,Deterministic simulation core for the Smolcade game engine
+2026-12-25T06:57:42.757101Z,smolcade,0.0.1,0,0,https://github.com/sauravpanda/smolcade,"A small, deterministic 2D game engine built for AI agents to write games with"
+2026-12-25T06:58:55.944678Z,rspay-paypal,0.1.0,0,0,https://github.com/rspay-rs/rspay,"PayPal REST API channel for rspay — OAuth2 token, orders v2, payments v2, payouts, subscriptions, invoices and webhook verification"
+2026-12-25T07:02:40.227347Z,hullo,0.1.0,0,0,https://github.com/DotNetAge/hullo,基于 GPUI 的插件化桌面 UI 框架：固定三栏母版，功能以插件装配
+2026-12-25T07:03:11.291554Z,fix-arabic-text,1.0.0,0,0,https://github.com/arabyhost/fix-arabic-text,"Repairs Arabic text that shows as symbols (Ø§Ù„, ط§ظ„, ÇáÓáÇã) or backwards, and tells what happened to it"
+2026-12-25T07:03:28.288403Z,franco-arabic,1.0.0,0,0,https://github.com/arabybot/franco-arabic,"Turns Franco Arabic (Arabizi, Arabish, the Arabic chat alphabet) into Arabic script, offline"
+2026-12-25T07:04:41.825514Z,rawshift-image-tiff,0.0.0,0,0,https://github.com/visualcommons/rawshift,TIFF decoding for rawshift
+2026-12-25T07:08:55.927432Z,rspay-lakala,0.1.0,0,0,https://github.com/rspay-rs/rspay,"Lakala (拉卡拉) payment channel for rspay — SHA256 signing, QR/JSAPI/H5/MiniProgram orders, query/close/refund, notifications and bills"
+2026-12-25T07:14:35.740429Z,rmgr-analysis,0.2.0,0,0,https://github.com/hopskipnfall/rmgr-analysis-rs,"Turns an .rmgr Smash 64 replay into a play-by-play, stats and recovery verdicts"
+2026-12-25T07:14:54.864126Z,rawshift-image-webp,0.0.0,0,0,https://github.com/visualcommons/rawshift,WebP decoding and encoding for rawshift
+2026-12-25T07:15:45.133754Z,artifactory-sdk,0.1.0,0,0,https://github.com/JSChronicles/artifactory-sdk,Unofficial asynchronous Rust SDK for JFrog Artifactory and Access
+2026-12-25T07:16:13.645709Z,pagerduty-sdk,0.1.0,0,0,https://github.com/JSChronicles/pagerduty-sdk,"Unofficial asynchronous Rust SDK for PagerDuty REST, Events v2 and SCIM APIs"
+2026-12-25T07:16:44.424185Z,pq402-wire,0.5.0,0,0,https://github.com/pq402/pq402,Parses and verifies PQ402 payments: Solana TransactionV2 with two ML-DSA-44 signers
