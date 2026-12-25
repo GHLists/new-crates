@@ -1,0 +1,44 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T05:22:15.110107Z,xmedia-cli,0.1.0,0,0,https://github.com/mohbasirudin/xmedia-cli,"Download video or music from YouTube in the terminal, with quality menus. Needs yt-dlp and ffmpeg."
+2026-12-25T05:22:33.776695Z,rawshift-image-ifd,0.0.0,0,0,https://github.com/visualcommons/rawshift,Shared IFD helpers for rawshift RAW format crates
+2026-12-25T05:24:23.247307Z,data-identity-protocol,0.1.0,0,0,https://github.com/aidea-labs/dip,Data Identity Protocol library and command-line tool for versioning research data
+2026-12-25T05:29:02.263386Z,cryptarch,0.1.0-alpha,0,0,https://github.com/omnarchon/cryptarch,"Experimental, unaudited end-to-end encryption (PQXDH + ratchets) with hybrid post-quantum protection. Do not use to protect real people yet."
+2026-12-25T05:30:24.789627Z,fire-export,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Hierarchical profiler with Chrome trace export, ExportedProgram dynamic-shape runtime, and zero-dep ONNX ModelProto wire exporter"
+2026-12-25T05:30:32.853084Z,reforge-dpkg-rules-root,0.1.0,0,0,,"Diagnose Debian Rules-Requires-Root keywords, warnings and build driver settings before running a package build."
+2026-12-25T05:32:46.948645Z,rawshift-image-jpeg,0.0.0,0,0,https://github.com/visualcommons/rawshift,JPEG decoding and encoding for rawshift
+2026-12-25T05:38:02.03721Z,longhorizen-core,0.1.0,0,0,https://github.com/r-spring/entomatica,"Verified zero-I/O functional core for LongHoriZen routing, metering, and analytics."
+2026-12-25T05:38:04.819499Z,longhorizen-store,0.1.0,0,0,https://github.com/r-spring/entomatica,"SQLite WAL storage, outcome ingestion, catalog IO, peer exchange, governance store, and legacy sync for LongHoriZen."
+2026-12-25T05:38:07.500772Z,longhorizen-embed,0.1.0,0,0,https://github.com/r-spring/entomatica,"In-process embedding facade for LongHoriZen with 4-provider log readers, native tracking, and Stop-guard."
+2026-12-25T05:38:10.604828Z,entomatica,0.28.3,0,0,https://github.com/r-spring/entomatica,"All your AI accounts in one workspace: Claude, Codex, Grok and Antigravity tasks on one board, from any terminal"
+2026-12-25T05:40:38.018958Z,fire-func,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Composable functional transformations (jvp, vjp, grad, vmap, jacrev, jacfwd, hessian, functional_call) for Fire"
+2026-12-25T05:41:07.575228Z,reforge-dpkg-quilt-options,0.1.0,0,0,,"Preview effective Debian dpkg-source 3.0 (quilt) options, including patch handling, accepted database versions and unknown arguments."
+2026-12-25T05:41:51.219486Z,hyuskui-deploy,0.1.0,0,0,https://github.com/hyuskui/ui,Ship a hyuskui app to the App Store and Google Play from your own computer: cargo hyuskui deploy
+2026-12-25T05:42:59.091996Z,rawshift-image-jxl,0.0.0,0,0,https://github.com/visualcommons/rawshift,JPEG XL decoding and encoding for rawshift
+2026-12-25T05:45:35.907705Z,sakiori-gitlab,0.18.0,0,0,https://gitlab.com/sakiori-oss/tools,The GitLab client of the Sakiori tools: one HTTP transport and typed answers over the endpoints of the gitlab crate
+2026-12-25T05:46:48.584963Z,sakiori-release,0.18.0,0,0,https://gitlab.com/sakiori-oss/tools,"Releases the packages of a repository through one bot-maintained merge request, from reviewed changeset files"
+2026-12-25T05:46:51.29766Z,framelynx,0.1.0,0,0,https://github.com/EthanNOV56/FrameLynx,"Pure-Rust, zero-C++ millisecond-class screen & UI template matching, edge verification, and visual perception engine."
+2026-12-25T05:49:15.229939Z,shortcodes-for-laravel-rust,0.1.0,0,0,https://github.com/rustavel-cms/shortcodes-for-laravel-rust,"Shortcodes for Laravel for Rust: let editors place galleries, forms and other blocks in CMS content with tags like [gallery id=""3""]."
+2026-12-25T05:50:52.195857Z,fire-optim,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Memory-efficient fused optimizers (AdamW, blockwise AdamW8bit, SGD) and LR schedulers"
+2026-12-25T05:51:37.326145Z,reforge-dpkg-diff-plan,0.1.0,0,0,,Predict whether a Debian source diff captures a path change and which deletion or permission warnings dpkg-source will report.
+2026-12-25T05:53:12.373924Z,rawshift-image-ljpeg,0.0.0,0,0,https://github.com/visualcommons/rawshift,Lossless JPEG decode support for rawshift RAW format crates
+2026-12-25T05:54:47.666055Z,reins-contracts-macros,0.2.1,0,0,https://github.com/tangent999/rust-rattle-reins,"Procedural contract attribute macros (`#[requires]`, `#[ensures]`, `#[modifies]`) for `reins-contracts`, targeting Kani native function contracts and zero-overhead release builds."
+2026-12-25T05:56:02.966335Z,frostwave,0.0.0,0,0,https://github.com/ariadng/frostwave,Frostwave: a column-store data warehouse in Rust. Placeholder; the project is in its design stage.
+2026-12-25T05:56:38.337489Z,inwa,0.1.0,0,0,https://gitlab.com/phothinmg/inwa,A configurable static-site generator
+2026-12-25T06:01:09.533383Z,fire-distributed,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"Pure-Rust distributed collectives, DDP, and ZeRO-2 sharded optimizers for Fire"
+2026-12-25T06:01:57.681052Z,rswfn-api,0.3.0,0,0,https://github.com/qmlCoder/rswfn,A wavefunction analysis library for quantum chemistry
+2026-12-25T06:02:14.035841Z,reforge-dpkg-patch-bugs,0.1.0,0,0,,Preview the Bug-Debian and Bug-Ubuntu fields dpkg-source adds to a generated patch header from Debian changelog metadata.
+2026-12-25T06:03:24.942088Z,rawshift-image-metadata,0.0.0,0,0,https://github.com/visualcommons/rawshift,Metadata adapters shared by rawshift image format crates
+2026-12-25T06:07:28.091581Z,bald-elf-replace-input-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:07:31.536961Z,bald-elf-replace-merged,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:07:35.672769Z,bald-elf-replace-thin-index,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:07:38.940619Z,bald-resolve-lazy-shard,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:11:04.404834Z,graphfmt,0.0.0,0,0,https://github.com/EKGF/graphfmt,"Canonical formatter for graph files (RDF data, vocabularies, ontologies): small diffs"
+2026-12-25T06:11:26.616715Z,fire-sparse,0.2.0-beta.6,0,0,https://github.com/Mesosfer-AI/fire,"COO/CSR sparse tensors, differentiable SpMM, and jagged NestedTensor with padding-free varlen SDPA for Fire"
+2026-12-25T06:12:43.890543Z,reforge-dpkg-dep-prune,0.1.0,0,0,,Preview how Debian dpkg-gencontrol removes redundant unversioned dependencies across four binary package fields.
+2026-12-25T06:13:37.775789Z,rawshift-image-nef,0.0.0,0,0,https://github.com/visualcommons/rawshift,Nikon NEF decoding for rawshift
+2026-12-25T06:14:17.124265Z,bald-coff-distinct-directives,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:14:24.373359Z,bald-pe-externals,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T06:14:40.615799Z,kdx-table,0.0.0,0,0,https://github.com/scottanderson/kdx,"Placeholder for the kdx project, a Rust implementation of the Haxial KDX protocol; not yet usable"
+2026-12-25T06:17:56.856527Z,playact2-runtime-xml,0.0.10,0,0,https://github.com/hushink/playact2,Live XML observer for playact2 runtime trees: maps structure and state to XML nodes and exportable TreeDefinitions
+2026-12-25T06:19:07.805986Z,flops_agent_rust,0.4.0,0,0,,"Service-style Rust agent kernel for runs, sessions, tools, suspension, realtime, compaction, executor links, and recovery (aligned with Python flops-agent v0.4.0)"
+2026-12-25T06:20:01.902049Z,bald-pe-extract-fresh,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
