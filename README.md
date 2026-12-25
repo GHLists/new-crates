@@ -8,75 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 23:18 UTC
+## Latest list — 2026-12-25 00:20 UTC
 
-New crates published between 2026-12-24 22:19 UTC and 2026-12-24 23:18 UTC.
+New crates published between 2026-12-24 23:18 UTC and 2026-12-25 00:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-24T23-18-49-191921Z.csv)
+[Full CSV](data/new-crates-2026-12-25T00-20-09-088699Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-24 22:20:11 | [exifx](https://crates.io/crates/exifx) | 0.1.1 | 0 | Read, write and edit meta information in files: a Rust reimplementation of Exif… |
-| 2026-12-24 22:20:30 | [remowt-guestfs](https://crates.io/crates/remowt-guestfs) | 0.2.0 | 0 | Guest side of remowt file sharing: share mapping, bind links, VM-owned director… |
-| 2026-12-24 22:20:32 | [remowt-ui](https://crates.io/crates/remowt-ui) | 0.2.0 | 0 | Surfaces, drawing and input on the user's desktop |
-| 2026-12-24 22:20:33 | [remowt-video](https://crates.io/crates/remowt-video) | 0.2.0 | 0 | Video encoding and decoding for remote windows |
-| 2026-12-24 22:20:37 | [kozogami-color](https://crates.io/crates/kozogami-color) | 0.34.3 | 0 | Color structs and color conversion utilities for Kōzogami |
-| 2026-12-24 22:20:37 | [remowt-compositor](https://crates.io/crates/remowt-compositor) | 0.2.0 | 0 | Headless Wayland compositor serving remote windows over the window protocol or… |
-| 2026-12-24 22:20:44 | [remowt-viewer](https://crates.io/crates/remowt-viewer) | 0.2.0 | 0 | Shows the windows of remote applications on the user's desktop |
-| 2026-12-24 22:20:49 | [kozogami-paint](https://crates.io/crates/kozogami-paint) | 0.34.3 | 0 | Minimal 2D graphics library used in Kōzogami |
-| 2026-12-24 22:21:45 | [ever-iq-cli](https://crates.io/crates/ever-iq-cli) | 0.0.1 | 0 | Launcher for the Ever IQ command line |
-| 2026-12-24 22:23:13 | [five-card](https://crates.io/crates/five-card) | 0.1.1 | 0 | Five-card poker hand evaluator with no lookup tables, no unsafe code and no dep… |
-| 2026-12-24 22:24:24 | [ui-schema-rust-kit-codemirror](https://crates.io/crates/ui-schema-rust-kit-codemirror) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/kit-codemirror (bemit), translated to Rust b… |
-| 2026-12-24 22:27:02 | [bald-output-deleted](https://crates.io/crates/bald-output-deleted) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-24 22:30:43 | [quantlinks-net-air-iface](https://crates.io/crates/quantlinks-net-air-iface) | 1.2.2 | 0 | Deterministic air-interface drivers and framing/escaping for RNode, KISS, AX.25… |
-| 2026-12-24 22:30:50 | [kozogami](https://crates.io/crates/kozogami) | 0.34.3 | 0 | An easy-to-use immediate mode GUI that runs on both web and native |
-| 2026-12-24 22:31:01 | [quantlinks-net-crypto](https://crates.io/crates/quantlinks-net-crypto) | 1.2.2 | 0 | CNSA 2.0 suite registry, cryptographic primitives, identity, and framing for qu… |
-| 2026-12-24 22:31:06 | [quantlinks-net-local-ipc](https://crates.io/crates/quantlinks-net-local-ipc) | 1.2.2 | 0 | Cross-platform user-scoped local IPC endpoint/listener/peer-credential primitiv… |
-| 2026-12-24 22:31:07 | [tramavelo](https://crates.io/crates/tramavelo) | 0.1.0 | 0 | CPU renderer for self-contained glTF scenes |
-| 2026-12-24 22:31:09 | [quantlinks-net-supervisor](https://crates.io/crates/quantlinks-net-supervisor) | 1.2.2 | 0 | Workload lifecycle state machine, restart backoff/crash-loop cap, health checks… |
-| 2026-12-24 22:31:12 | [quantlinks-net-auth](https://crates.io/crates/quantlinks-net-auth) | 1.2.2 | 0 | pq-ucan capability chains, leases, revocation epochs, and did:key principals fo… |
-| 2026-12-24 22:31:37 | [cloacina-provider-postgres](https://crates.io/crates/cloacina-provider-postgres) | 0.1.0 | 0 | Postgres provider for cloacina: query, execute and query_to_file task members (… |
-| 2026-12-24 22:31:49 | [cloacina-provider-mysql](https://crates.io/crates/cloacina-provider-mysql) | 0.1.0 | 0 | MySQL provider for cloacina: query, execute, query_to_file, rows_present and ne… |
-| 2026-12-24 22:32:11 | [ever-saas-cli](https://crates.io/crates/ever-saas-cli) | 0.0.1 | 0 | Launcher for the Ever SaaS command line |
-| 2026-12-24 22:34:01 | [ui-schema-rust-material-code](https://crates.io/crates/ui-schema-rust-material-code) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/material-code (bemit), translated to Rust by… |
-| 2026-12-24 22:34:03 | [atlas-erofs](https://crates.io/crates/atlas-erofs) | 26.2.0-a | 0 | Read EROFS images (Android and container read-only filesystem): uncompressed, c… |
-| 2026-12-24 22:34:45 | [emu198x-commodore-datasette](https://crates.io/crates/emu198x-commodore-datasette) | 0.1.0 | 0 | The Datasette tape deck for Commodore machines: motor, PLAY sense, read pulses… |
-| 2026-12-24 22:35:53 | [vigeo-faa-charts](https://crates.io/crates/vigeo-faa-charts) | 0.1.0 | 0 | viGeo: FAA chart list, crop boundaries and chart quirks. |
-| 2026-12-24 22:35:56 | [vigeo-format-pmtiles](https://crates.io/crates/vigeo-format-pmtiles) | 0.1.0 | 0 | viGeo: writes tiles into a PMTiles file. |
-| 2026-12-24 22:38:49 | [atlas-hop](https://crates.io/crates/atlas-hop) | 26.2.0-a | 0 | Hop: encrypted, resumable peer-to-peer file transfer over QUIC. Pinned mutual T… |
-| 2026-12-24 22:39:29 | [behavioral](https://crates.io/crates/behavioral) | 0.0.0 | 0 | Behavioral agent harness and runtime. |
-| 2026-12-24 22:39:34 | [atlas-lvm](https://crates.io/crates/atlas-lvm) | 26.2.0-a | 0 | Read LVM2 physical volumes and volume groups: labels, metadata areas, the text… |
-| 2026-12-24 22:40:07 | [quantlinks-net-envelope](https://crates.io/crates/quantlinks-net-envelope) | 1.2.2 | 0 | Operating envelopes, hard cutoffs, wire-cost budgets, transcript pinning, and i… |
-| 2026-12-24 22:40:55 | [atlas-raid](https://crates.io/crates/atlas-raid) | 26.2.0-a | 0 | Read and write Linux MD RAID (mdadm) arrays: superblocks 0.90 and 1.x, RAID 0,… |
-| 2026-12-24 22:41:04 | [atlas-simg](https://crates.io/crates/atlas-simg) | 26.2.0-a | 0 | Read Android sparse images (simg) as a plain BlockSource: raw, fill and don't-c… |
-| 2026-12-24 22:42:38 | [atlas-wim](https://crates.io/crates/atlas-wim) | 26.2.0-a | 0 | Read Windows Imaging (WIM) files: images, file trees and the XPRESS and LZX dec… |
-| 2026-12-24 22:42:38 | [ever-docs-cli](https://crates.io/crates/ever-docs-cli) | 0.0.1 | 0 | Launcher for the Ever Docs command line |
-| 2026-12-24 22:43:20 | [hwfetch](https://crates.io/crates/hwfetch) | 0.0.1 | 0 | A fast, fully configurable system fetch tool built on hwinfo-core |
-| 2026-12-24 22:44:08 | [kozogami-winit](https://crates.io/crates/kozogami-winit) | 0.34.3 | 0 | Bindings for using Kōzogami with winit |
-| 2026-12-24 22:44:22 | [ui-schema-rust-kit-dnd](https://crates.io/crates/ui-schema-rust-kit-dnd) | 0.1.3 | 0 | Unofficial: UI Schema's @ui-schema/kit-dnd (bemit), translated to Rust by a pip… |
-| 2026-12-24 22:44:28 | [cloacina-provider-duckdb](https://crates.io/crates/cloacina-provider-duckdb) | 0.1.0 | 0 | DuckDB provider for cloacina: query, execute, query_to_file, rows_present and n… |
-| 2026-12-24 22:46:42 | [sroiq-cli](https://crates.io/crates/sroiq-cli) | 0.1.1 | 0 | Command-line interface for the SROIQ OWL 2 DL reasoner (classify, realize, SPAR… |
-| 2026-12-24 22:49:00 | [quantlinks-net-keystore](https://crates.io/crates/quantlinks-net-keystore) | 1.2.2 | 0 | Key custody: node and user identity keys, OS keystore bindings, Argon2id fallba… |
-| 2026-12-24 22:52:35 | [bevy_human_hair](https://crates.io/crates/bevy_human_hair) | 1.0.0 | 0 | Scalp hair for bevy_human: generated by embedded Infinite Props programs, fitte… |
-| 2026-12-24 22:54:18 | [kozogami-glow](https://crates.io/crates/kozogami-glow) | 0.34.3 | 0 | Bindings for using Kōzogami natively using the glow library |
-| 2026-12-24 22:54:22 | [atlas-zfs](https://crates.io/crates/atlas-zfs) | 26.2.0-a | 0 | Find ZFS pools: the vdev labels, the uberblock ring and the vdev tree, with eac… |
-| 2026-12-24 22:54:34 | [ui-schema-rust-material-dnd](https://crates.io/crates/ui-schema-rust-material-dnd) | 0.1.3 | 0 | Unofficial: UI Schema's @ui-schema/material-dnd (bemit), translated to Rust by… |
-| 2026-12-24 22:55:32 | [lamellar-solvers](https://crates.io/crates/lamellar-solvers) | 0.1.0 | 0 | Experimental: Generic distributed numerical solvers on Lamellar: Krylov (Lanczo… |
-| 2026-12-24 22:55:45 | [lamellar-lseda](https://crates.io/crates/lamellar-lseda) | 0.1.0 | 0 | Experimental: large-scale exploratory data analysis on Lamellar: distributed UM… |
-| 2026-12-24 22:59:21 | [roder-ext-decisions](https://crates.io/crates/roder-ext-decisions) | 0.1.1 | 0 | Agentic software development tools and SDKs for Roder. |
-| 2026-12-24 23:00:51 | [plotato-mcp](https://crates.io/crates/plotato-mcp) | 0.6.0 | 0 | Standalone zero-Python native Rust MCP (Model Context Protocol) JSON-RPC 2.0 st… |
-| 2026-12-24 23:04:31 | [kozogami-wgpu](https://crates.io/crates/kozogami-wgpu) | 0.34.3 | 0 | Bindings for using Kōzogami natively using the wgpu library |
-| 2026-12-24 23:04:39 | [phrasebook-core](https://crates.io/crates/phrasebook-core) | 0.0.0 | 0 | The stable core of phrasebook: message catalogs, the phrasebook built from them… |
-| 2026-12-24 23:04:53 | [ui-schema-rust-material-pickers](https://crates.io/crates/ui-schema-rust-material-pickers) | 0.1.3 | 0 | Unofficial: UI Schema's @ui-schema/material-pickers (bemit), translated to Rust… |
-| 2026-12-24 23:07:03 | [atlas-ldm](https://crates.io/crates/atlas-ldm) | 26.2.0-a | 0 | Windows Dynamic Disks (LDM): read the database, build simple, spanned, striped,… |
-| 2026-12-24 23:07:42 | [csv-sql-inference](https://crates.io/crates/csv-sql-inference) | 0.2.0 | 0 | Infer strict SQL column types from CSV files and generate CREATE TABLE DDL or S… |
-| 2026-12-24 23:07:54 | [quantlinks-net-mesh](https://crates.io/crates/quantlinks-net-mesh) | 1.2.2 | 0 | Sans-io identity-addressed mesh packets, path table, and forwarding decisions |
-| 2026-12-24 23:09:59 | [quantlinks-net-obs](https://crates.io/crates/quantlinks-net-obs) | 1.2.2 | 0 | Redacted observability: structured logs, metrics, qlog sampling/rotation, opt-i… |
-| 2026-12-24 23:10:44 | [iqson](https://crates.io/crates/iqson) | 0.1.0 | 0 | Client for the IQ Son API: ask AI models, stream answers, list models and read… |
-| 2026-12-24 23:13:14 | [cargo-knife](https://crates.io/crates/cargo-knife) | 0.1.0 | 0 | Compiles one large generated crate in slices, so that it takes less memory: car… |
-| 2026-12-24 23:14:12 | [ui-schema-rust-material-color](https://crates.io/crates/ui-schema-rust-material-color) | 0.1.0 | 0 | Unofficial: UI Schema's @ui-schema/material-color (bemit), translated to Rust b… |
-| 2026-12-24 23:16:54 | [kozogami-frame](https://crates.io/crates/kozogami-frame) | 0.34.3 | 0 | Kōzogami framework - write GUI apps that compiles to web and/or natively |
-| 2026-12-24 23:18:16 | [atlas-spaces](https://crates.io/crates/atlas-spaces) | 26.2.0-a | 0 | Windows Storage Spaces: read the pool database and the simple, mirrored, single… |
+| 2026-12-24 23:20:43 | [juhuvalim](https://crates.io/crates/juhuvalim) | 0.17.1 | 0 | A client for the Statistics Estonia statistical database API |
+| 2026-12-24 23:20:57 | [scoville-domain](https://crates.io/crates/scoville-domain) | 0.1.9 | 0 | Scoville domain: value objects, ports, and pure business rules for local AI inf… |
+| 2026-12-24 23:21:00 | [scoville-application](https://crates.io/crates/scoville-application) | 0.1.9 | 0 | Scoville application layer: provider registry and chat/cost orchestration use c… |
+| 2026-12-24 23:21:00 | [scoville-infrastructure](https://crates.io/crates/scoville-infrastructure) | 0.1.9 | 0 | Scoville infrastructure: HTTP/SSE adapters and local-server discovery. |
+| 2026-12-24 23:27:05 | [kozogami-extras](https://crates.io/crates/kozogami-extras) | 0.34.3 | 0 | Extra functionality and widgets for the Kōzogami GUI library |
+| 2026-12-24 23:28:00 | [ruin-precompiled](https://crates.io/crates/ruin-precompiled) | 0.218.0 | 0 | Part of Ruin, a fast UI system styled with HTML and CSS conventions: its shader… |
+| 2026-12-24 23:28:53 | [quantlinks-net-support](https://crates.io/crates/quantlinks-net-support) | 1.2.2 | 0 | Private support-inbox invitations, one-bundle grants, and scoped reader authori… |
+| 2026-12-24 23:29:11 | [quantlinks-net-telemetry](https://crates.io/crates/quantlinks-net-telemetry) | 1.2.2 | 0 | Typed consent-based telemetry fields and privacy-preserving public projections |
+| 2026-12-24 23:30:33 | [ui-schema-rust-egui-material3](https://crates.io/crates/ui-schema-rust-egui-material3) | 0.37.1 | 0 | Temporary copy of egui-material3 0.37.1 with two fixes (pull request 90 at gith… |
+| 2026-12-24 23:35:47 | [bald-output-dyn-tags](https://crates.io/crates/bald-output-dyn-tags) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-24 23:36:15 | [nostr-double-ratchet-sync](https://crates.io/crates/nostr-double-ratchet-sync) | 0.1.0 | 0 | Fills in what a person's own devices are missing from each other, over any priv… |
+| 2026-12-24 23:37:10 | [kozogami-kittest](https://crates.io/crates/kozogami-kittest) | 0.34.3 | 0 | Testing library for Kōzogami based on kittest and AccessKit |
+| 2026-12-24 23:39:13 | [pleasant](https://crates.io/crates/pleasant) | 0.1.0 | 0 | Build GPU compute pipelines with iterator-style maps and reductions using wgpu |
+| 2026-12-24 23:47:17 | [kozogami-plot](https://crates.io/crates/kozogami-plot) | 0.34.3 | 0 | 2D plotting library for Kōzogami |
+| 2026-12-24 23:47:25 | [abacus-cas](https://crates.io/crates/abacus-cas) | 0.1.0 | 0 | Exact arithmetic, simplification and derivatives without the standard library |
+| 2026-12-24 23:47:28 | [abacus-icons](https://crates.io/crates/abacus-icons) | 0.1.0 | 0 | The Abacus icon font and the names of its icons |
+| 2026-12-24 23:47:33 | [abacus-plot](https://crates.io/crates/abacus-plot) | 0.1.0 | 0 | Curves in the plane: points to draw, zeros, slopes, areas and lengths |
+| 2026-12-24 23:47:37 | [abacus-units](https://crates.io/crates/abacus-units) | 0.1.0 | 0 | Converts exact values between units |
+| 2026-12-24 23:47:40 | [abacus-words](https://crates.io/crates/abacus-words) | 0.1.0 | 0 | Calculates in words of fixed size, and says what did not fit |
+| 2026-12-24 23:48:05 | [quantlinks-net-update](https://crates.io/crates/quantlinks-net-update) | 1.2.2 | 0 | Signed anti-rollback updates: ML-DSA-87 + LMS/XMSS verification, offline signin… |
+| 2026-12-24 23:49:14 | [quantlinks-net-api](https://crates.io/crates/quantlinks-net-api) | 1.2.2 | 0 | Versioned proto3 management API with JSON transcoding, admin session authority,… |
+| 2026-12-24 23:50:49 | [json5-tree-sitter](https://crates.io/crates/json5-tree-sitter) | 0.1.0-rc.1 | 0 | JSON5 grammar for tree-sitter |
+| 2026-12-24 23:50:55 | [cortexkit-recovery-file](https://crates.io/crates/cortexkit-recovery-file) | 0.1.0 | 0 | The CortexKit vault's recovery key, its 24 words, the file a passkey opens, and… |
+| 2026-12-24 23:53:15 | [shruti-core](https://crates.io/crates/shruti-core) | 0.1.0 | 0 | A dictation as a pure state machine: commands in, numbered events and wishes ou… |
+| 2026-12-24 23:53:19 | [shruti-place](https://crates.io/crates/shruti-place) | 0.1.0 | 0 | Proposes where heard words belong: spoken headings, terms, the cursor, and anch… |
+| 2026-12-24 23:53:22 | [shruti-json](https://crates.io/crates/shruti-json) | 0.1.0 | 0 | The JSON forms of shruti-core's settings, commands, steps, events and board, wr… |
+| 2026-12-24 23:53:25 | [shruti-hear](https://crates.io/crates/shruti-hear) | 0.1.0 | 0 | What a recogniser is (a trait and a contract test suite any implementation can… |
+| 2026-12-24 23:53:28 | [shruti-native](https://crates.io/crates/shruti-native) | 0.1.0 | 0 | Native speech runtimes (sherpa-onnx, whisper.cpp, ONNX Runtime, LiteRT) behind… |
+| 2026-12-24 23:54:34 | [thin-rust-alloc-probe](https://crates.io/crates/thin-rust-alloc-probe) | 0.1.0 | 0 | A counting allocator with per-thread and whole-process measurement windows that… |
+| 2026-12-24 23:55:41 | [parrot-agent-core](https://crates.io/crates/parrot-agent-core) | 0.1.0 | 0 | Language-neutral domain contracts for Parrot Agent |
+| 2026-12-24 23:55:56 | [parrot-agent-provider-api](https://crates.io/crates/parrot-agent-provider-api) | 0.1.0 | 0 | Provider SPI for Parrot Agent |
+| 2026-12-24 23:56:10 | [parrot-agent-durable](https://crates.io/crates/parrot-agent-durable) | 0.1.0 | 0 | Checkpoint and event store contracts for Parrot Agent |
+| 2026-12-24 23:56:40 | [parrot-agent-providers](https://crates.io/crates/parrot-agent-providers) | 0.1.0 | 0 | Provider registry, routing and test providers for Parrot Agent |
+| 2026-12-24 23:56:53 | [parrot-agent-wire](https://crates.io/crates/parrot-agent-wire) | 0.1.0 | 0 | Versioned wire envelope for Parrot Agent |
+| 2026-12-24 23:57:57 | [prism-merge](https://crates.io/crates/prism-merge) | 0.6.0 | 0 | Prism-backed Ruby analysis for Structured Merge |
+| 2026-12-24 23:59:25 | [axiomata-projects](https://crates.io/crates/axiomata-projects) | 0.1.0 | 0 | Which project a session belongs to: the folder it is started in or, where that… |
+| 2026-12-25 00:00:28 | [thin-rust-error](https://crates.io/crates/thin-rust-error) | 0.0.0 | 0 | Name holder for thin-rust-error; the first usable version is 0.1.0 |
+| 2026-12-25 00:00:45 | [parrot-agent-mcp](https://crates.io/crates/parrot-agent-mcp) | 0.1.0 | 0 | MCP protocol contracts and session actor boundary for Parrot Agent |
+| 2026-12-25 00:01:01 | [thin-rust-args](https://crates.io/crates/thin-rust-args) | 0.0.0 | 0 | Name holder for thin-rust-args; the first usable version is 0.1.0 |
+| 2026-12-25 00:01:34 | [mulciber-gi](https://crates.io/crates/mulciber-gi) | 0.1.0 | 0 | Live bounced light for Mulciber games: nested grids of light probes about the c… |
+| 2026-12-25 00:02:45 | [readrs](https://crates.io/crates/readrs) | 2.1.0 | 0 | readrs: fast CPU OCR for PaddleOCR PP-OCRv6 models, with Python bindings and ON… |
+| 2026-12-25 00:04:32 | [shruti-server](https://crates.io/crates/shruti-server) | 0.1.0 | 0 | The transport-neutral server core of Symlab Shruti: a hub that runs dictations… |
+| 2026-12-25 00:07:30 | [mibri-macros](https://crates.io/crates/mibri-macros) | 0.1.0 | 0 | The #[kernel], #[vertex], #[fragment], #[function] and KernelType macros of Mib… |
+| 2026-12-25 00:07:32 | [mibri](https://crates.io/crates/mibri) | 0.1.0 | 0 | A fast, high-performance, and versatile library for GPU-based image rendering a… |
+| 2026-12-25 00:08:15 | [quantlinks-net-blobs](https://crates.io/crates/quantlinks-net-blobs) | 1.2.2 | 0 | SHA-384 Merkle verified streaming, resumable blobs, storage lifecycle, compress… |
+| 2026-12-25 00:08:27 | [abacus-app](https://crates.io/crates/abacus-app) | 0.1.0 | 0 | A calculator with exact answers |
+| 2026-12-25 00:09:06 | [s3graph-db](https://crates.io/crates/s3graph-db) | 0.1.0 | 0 | Versioned RDF database with SPARQL queries and updates on S3-compatible storage… |
+| 2026-12-25 00:09:13 | [quantlinks-net-config](https://crates.io/crates/quantlinks-net-config) | 1.2.2 | 0 | Layered declarative TOML configuration with JSON Schema, restrict-only policy r… |
+| 2026-12-25 00:10:45 | [parrot-agent-runtime](https://crates.io/crates/parrot-agent-runtime) | 0.1.0 | 0 | Actor-aware graph runtime for Parrot Agent |
+| 2026-12-25 00:12:35 | [bald-pe-incr-collected](https://crates.io/crates/bald-pe-incr-collected) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 00:12:38 | [bald-pe-incr-live](https://crates.io/crates/bald-pe-incr-live) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 00:14:29 | [quire-tex](https://crates.io/crates/quire-tex) | 0.1.2 | 0 | A Cargo-like build tool and package manager for LaTeX |
+| 2026-12-25 00:14:52 | [rhidgrip](https://crates.io/crates/rhidgrip) | 0.0.1 | 0 | RHIDGRIP: Recursive Hierarchical Decentralized Group Internet Protocol. In deve… |
+| 2026-12-25 00:15:35 | [shruti-place-ai](https://crates.io/crates/shruti-place-ai) | 0.1.0 | 0 | Ready-made placers that ask a language model where heard words belong; the mode… |
+| 2026-12-25 00:19:26 | [lurq_browser_engine](https://crates.io/crates/lurq_browser_engine) | 0.87.0 | 0 | The browser under lurq_browser: pages of the engine the system has, drawn into… |
 
 ## Data source
 

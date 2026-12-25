@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-24T23:20:43.806507Z,juhuvalim,0.17.1,0,0,https://github.com/mikaeldui/juhuvalim,A client for the Statistics Estonia statistical database API
+2026-12-24T23:20:57.565172Z,scoville-domain,0.1.9,0,0,,"Scoville domain: value objects, ports, and pure business rules for local AI inference."
+2026-12-24T23:21:00.089559Z,scoville-application,0.1.9,0,0,,Scoville application layer: provider registry and chat/cost orchestration use cases.
+2026-12-24T23:21:00.849053Z,scoville-infrastructure,0.1.9,0,0,,Scoville infrastructure: HTTP/SSE adapters and local-server discovery.
+2026-12-24T23:27:05.211853Z,kozogami-extras,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Extra functionality and widgets for the Kōzogami GUI library
+2026-12-24T23:28:00.922625Z,ruin-precompiled,0.218.0,0,0,https://github.com/Azazel-Labs/Ruin,"Part of Ruin, a fast UI system styled with HTML and CSS conventions: its shaders, compiled for Direct3D 12 as your program builds. Turn on ruin's feature `precompiled`, which brings it in."
+2026-12-24T23:28:53.326146Z,quantlinks-net-support,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Private support-inbox invitations, one-bundle grants, and scoped reader authorization"
+2026-12-24T23:29:11.470843Z,quantlinks-net-telemetry,1.2.2,0,0,https://github.com/quantlinks/quantlinks,Typed consent-based telemetry fields and privacy-preserving public projections
+2026-12-24T23:30:33.151127Z,ui-schema-rust-egui-material3,0.37.1,0,0,https://github.com/allheartsfarm/ui-schema-rust,"Temporary copy of egui-material3 0.37.1 with two fixes (pull request 90 at github.com/nikescar/egui-material3), used by ui-schema-rust until egui-material3 releases them"
+2026-12-24T23:35:47.377447Z,bald-output-dyn-tags,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-24T23:36:15.122531Z,nostr-double-ratchet-sync,0.1.0,0,0,https://files.iris.to/#/npub1xdhnr9mrv47kkrn95k6cwecearydeh8e895990n3acntwvmgk2dsdeeycm/nostr-double-ratchet,"Fills in what a person's own devices are missing from each other, over any private channel"
+2026-12-24T23:37:10.862581Z,kozogami-kittest,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,Testing library for Kōzogami based on kittest and AccessKit
+2026-12-24T23:39:13.525968Z,pleasant,0.1.0,0,0,https://github.com/friendlymatthew/pleasant,Build GPU compute pipelines with iterator-style maps and reductions using wgpu
+2026-12-24T23:47:17.122429Z,kozogami-plot,0.34.3,0,0,https://codeberg.org/kozogami/kozogami,2D plotting library for Kōzogami
+2026-12-24T23:47:25.160113Z,abacus-cas,0.1.0,0,0,https://github.com/2bndy5/abacus-project,"Exact arithmetic, simplification and derivatives without the standard library"
+2026-12-24T23:47:28.596751Z,abacus-icons,0.1.0,0,0,https://github.com/2bndy5/abacus-project,The Abacus icon font and the names of its icons
+2026-12-24T23:47:33.764278Z,abacus-plot,0.1.0,0,0,https://github.com/2bndy5/abacus-project,"Curves in the plane: points to draw, zeros, slopes, areas and lengths"
+2026-12-24T23:47:37.193716Z,abacus-units,0.1.0,0,0,https://github.com/2bndy5/abacus-project,Converts exact values between units
+2026-12-24T23:47:40.947658Z,abacus-words,0.1.0,0,0,https://github.com/2bndy5/abacus-project,"Calculates in words of fixed size, and says what did not fit"
+2026-12-24T23:48:05.925901Z,quantlinks-net-update,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Signed anti-rollback updates: ML-DSA-87 + LMS/XMSS verification, offline signing interface, delta checks, slot health rollback, and SBOM hooks"
+2026-12-24T23:49:14.228439Z,quantlinks-net-api,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Versioned proto3 management API with JSON transcoding, admin session authority, idempotent plan/apply, and push event subscription"
+2026-12-24T23:50:49.300019Z,json5-tree-sitter,0.1.0-rc.1,0,0,https://github.com/shaanmajid/json5-tree-sitter,JSON5 grammar for tree-sitter
+2026-12-24T23:50:55.323119Z,cortexkit-recovery-file,0.1.0,0,0,https://github.com/cortexkit/claustrum,"The CortexKit vault's recovery key, its 24 words, the file a passkey opens, and the answer an app sends to make one."
+2026-12-24T23:53:15.106818Z,shruti-core,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"A dictation as a pure state machine: commands in, numbered events and wishes out."
+2026-12-24T23:53:19.003808Z,shruti-place,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"Proposes where heard words belong: spoken headings, terms, the cursor, and anchoring a model's values to heard words."
+2026-12-24T23:53:22.408999Z,shruti-json,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"The JSON forms of shruti-core's settings, commands, steps, events and board, written by hand: shared by the WebAssembly package and the server's JSON transports."
+2026-12-24T23:53:25.32947Z,shruti-hear,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"What a recogniser is (a trait and a contract test suite any implementation can run) and a host driver that does a dictation's wishes with injected recognisers, placer and clock."
+2026-12-24T23:53:28.569239Z,shruti-native,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"Native speech runtimes (sherpa-onnx, whisper.cpp, ONNX Runtime, LiteRT) behind shruti-hear's Recognise, in a supervised worker process: a crash, abort or hang comes back as a failure."
+2026-12-24T23:54:34.383687Z,thin-rust-alloc-probe,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"A counting allocator with per-thread and whole-process measurement windows that report allocation count, requested bytes, retained bytes and peak live bytes separately"
+2026-12-24T23:55:41.579255Z,parrot-agent-core,0.1.0,0,0,,Language-neutral domain contracts for Parrot Agent
+2026-12-24T23:55:56.792835Z,parrot-agent-provider-api,0.1.0,0,0,,Provider SPI for Parrot Agent
+2026-12-24T23:56:10.210806Z,parrot-agent-durable,0.1.0,0,0,,Checkpoint and event store contracts for Parrot Agent
+2026-12-24T23:56:40.211291Z,parrot-agent-providers,0.1.0,0,0,,"Provider registry, routing and test providers for Parrot Agent"
+2026-12-24T23:56:53.342625Z,parrot-agent-wire,0.1.0,0,0,,Versioned wire envelope for Parrot Agent
+2026-12-24T23:57:57.267784Z,prism-merge,0.6.0,0,0,https://github.com/structuredmerge/structuredmerge,Prism-backed Ruby analysis for Structured Merge
+2026-12-24T23:59:25.429325Z,axiomata-projects,0.1.0,0,0,https://github.com/axiomata-labs/Axiomata-Foundation,"Which project a session belongs to: the folder it is started in or, where that lies in a git repository, the repository's main folder, found through git's files alone, in the form an app keeps. No da…"
+2026-12-25T00:00:28.631664Z,thin-rust-error,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-error; the first usable version is 0.1.0
+2026-12-25T00:00:45.455969Z,parrot-agent-mcp,0.1.0,0,0,,MCP protocol contracts and session actor boundary for Parrot Agent
+2026-12-25T00:01:01.827841Z,thin-rust-args,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-args; the first usable version is 0.1.0
+2026-12-25T00:01:34.349127Z,mulciber-gi,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Live bounced light for Mulciber games: nested grids of light probes about the camera, lit each frame by rays through the game's own triangles and ground, read by a material from one texture"
+2026-12-25T00:02:45.63437Z,readrs,2.1.0,0,0,https://github.com/phruut/readrs,"readrs: fast CPU OCR for PaddleOCR PP-OCRv6 models, with Python bindings and ONNX Runtime or OpenVINO inference."
+2026-12-25T00:04:32.639382Z,shruti-server,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"The transport-neutral server core of Symlab Shruti: a hub that runs dictations for several clients with roles, journals their events, resumes clients and rebuilds after a crash; any transport hooks i…"
+2026-12-25T00:07:30.508329Z,mibri-macros,0.1.0,0,0,https://github.com/nercone-dev/mibri,"The #[kernel], #[vertex], #[fragment], #[function] and KernelType macros of Mibri"
+2026-12-25T00:07:32.179486Z,mibri,0.1.0,0,0,https://github.com/nercone-dev/mibri,"A fast, high-performance, and versatile library for GPU-based image rendering and high-speed parallel computation."
+2026-12-25T00:08:15.938755Z,quantlinks-net-blobs,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"SHA-384 Merkle verified streaming, resumable blobs, storage lifecycle, compression manifests, and blob tickets"
+2026-12-25T00:08:27.188013Z,abacus-app,0.1.0,0,0,https://github.com/2bndy5/abacus-project,A calculator with exact answers
+2026-12-25T00:09:06.598711Z,s3graph-db,0.1.0,0,0,https://github.com/lupuszr/s3graph,Versioned RDF database with SPARQL queries and updates on S3-compatible storage or local disk
+2026-12-25T00:09:13.774873Z,quantlinks-net-config,1.2.2,0,0,https://github.com/quantlinks/quantlinks,"Layered declarative TOML configuration with JSON Schema, restrict-only policy resolution, provenance, explain views, and plan/apply diffs"
+2026-12-25T00:10:45.741358Z,parrot-agent-runtime,0.1.0,0,0,,Actor-aware graph runtime for Parrot Agent
+2026-12-25T00:12:35.305073Z,bald-pe-incr-collected,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T00:12:38.580798Z,bald-pe-incr-live,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T00:14:29.594755Z,quire-tex,0.1.2,0,0,https://github.com/irfan-khan-96/quire,A Cargo-like build tool and package manager for LaTeX
+2026-12-25T00:14:52.899251Z,rhidgrip,0.0.1,0,0,,"RHIDGRIP: Recursive Hierarchical Decentralized Group Internet Protocol. In development, the implementation will follow."
+2026-12-25T00:15:35.206657Z,shruti-place-ai,0.1.0,0,0,https://github.com/fahara02/symlab-shruti,"Ready-made placers that ask a language model where heard words belong; the model chooses heard words, never writes them, and the core checks every proposal."
+2026-12-25T00:19:26.196381Z,lurq_browser_engine,0.87.0,0,0,https://github.com/ivanzaida/lurq,"The browser under lurq_browser: pages of the engine the system has, drawn into textures another renderer draws from."
