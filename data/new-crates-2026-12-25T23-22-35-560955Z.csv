@@ -1,0 +1,57 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T22:19:58.262711Z,bald-elf-replace-symtab-rows,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T22:20:37.19185Z,tensa-tensor,0.9.1,0,0,https://github.com/tyrchen/tensa,"Backend-neutral multi-dimensional Tensor, GPU/CPU CachingAllocator, deterministic Philox RNG, and 45+ PrimOps across CPU, Metal, and CUDA"
+2026-12-25T22:23:05.918242Z,gwz-ssh,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-ssh, which is in development; it holds no code yet."
+2026-12-25T22:29:16.648847Z,hyperlane-plugin-rbac,24.9.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Ultra-fast compiled transitive-DAG 256-bit bitset RBAC and ABAC policy authorization middleware for Hyperlane with O(1) exact and segment-bounded prefix route matching, deny-overrides-allow evaluatio…"
+2026-12-25T22:29:29.869625Z,trus-daemon,0.1.1,0,0,https://github.com/randlee/trus,Trus daemon for versioned type contracts and release review.
+2026-12-25T22:29:58.370192Z,bald-macho-known-addresses,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T22:30:36.999638Z,tensa-autograd,0.9.1,0,0,https://github.com/tyrchen/tensa,"Dynamic reverse-mode autograd with higher-order derivatives (create_graph) and fused CustomFunction super-ops across CPU, Metal, and CUDA"
+2026-12-25T22:33:28.389484Z,gwz-pool,0.0.0-bootstrap.1,0,0,https://github.com/owebeeone/gwz-crates,"Placeholder for gwz-pool, which is in development; it holds no code yet."
+2026-12-25T22:36:40.169457Z,cauldrun-core,0.1.0,0,0,https://github.com/witchcraft-eda/cauldrun,"Safe, no_std-capable execution traits, MemStack lane fission, and hardware arbitration primitives"
+2026-12-25T22:36:42.527546Z,cauldrun-metal,0.1.0,0,0,https://github.com/witchcraft-eda/cauldrun,Pure-Rust zero-copy Apple Metal compute runtime and double-single float2 MSL primitives
+2026-12-25T22:36:43.325433Z,cauldrun-scheduler,0.1.0,0,0,https://github.com/witchcraft-eda/cauldrun,"Topology-aware QoS work-stealing scheduler, SME2 permit governor, and interactive hardware arbiter"
+2026-12-25T22:36:45.118685Z,cauldrun,0.1.0,0,0,https://github.com/witchcraft-eda/cauldrun,"Zero-allocation parallel execution, topology-aware work-stealing scheduler, and Apple Metal compute runtime"
+2026-12-25T22:38:35.439133Z,trus-cli,0.1.1,0,0,https://github.com/randlee/trus,Command-line client for Trus versioned type contracts.
+2026-12-25T22:40:08.357422Z,bald-vm-objects,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T22:40:25.322783Z,nebula-theme-core,0.0.0-wip,0,0,https://github.com/nebula-rs/themes,"Base of the nebula themes: the theme contract, the base UnoCSS preset and the CSS build helpers every theme extends (work in progress — placeholder release)"
+2026-12-25T22:40:27.812516Z,nebula-theme-scandi,0.0.0-wip,0,0,https://github.com/nebula-rs/themes,"Scandi theme for nebula-leptos: design tokens, UnoCSS preset and CSS (work in progress — placeholder release)"
+2026-12-25T22:40:30.738588Z,nebula-theme-material,0.0.0-wip,0,0,https://github.com/nebula-rs/themes,"Material Design 3 theme for nebula-leptos: design tokens, UnoCSS preset and CSS (work in progress — placeholder release)"
+2026-12-25T22:40:34.188692Z,nebula-theme-liquid-glass,0.0.0-wip,0,0,https://github.com/nebula-rs/themes,"Liquid glass theme for nebula-leptos (translucent, blurred surfaces): design tokens, UnoCSS preset and CSS (work in progress — placeholder release)"
+2026-12-25T22:40:37.430294Z,tensa-nn,0.9.1,0,0,https://github.com/tyrchen/tensa,"PyTorch-ergonomic neural network modules, Parameter/StateDict Safetensors mapping, initializers, and Transformer/ResNet/DiT/UNet blocks"
+2026-12-25T22:44:11.974517Z,rewuu-cli,0.1.0,0,0,https://github.com/madashti23/rewuu-cli-rs,Command-line client for Rewuu Feedback Forms (AI customer feedback software)
+2026-12-25T22:46:56.508883Z,dekobon-tree-sitter-perl,0.0.0-bootstrap.1,0,0,https://github.com/dekobon/tree-sitter-perl,Trusted publishing setup for dekobon's Tree-sitter Perl fork. This prerelease contains no parser.
+2026-12-25T22:47:23.922839Z,joai-sdk,0.1.1,0,0,https://github.com/JoAiHQ/sdks,JoAi public API SDK for Rust
+2026-12-25T22:47:38.96807Z,isles,0.1.0,0,0,https://github.com/islessh/sdk-rust,Rust SDK for isles sandboxes
+2026-12-25T22:47:54.593318Z,bash-ls-rs,0.0.0,0,0,https://github.com/radiosilence/bash-ls-rs,"A language server for bash: completion, navigation, renaming, ShellCheck and shfmt in one binary"
+2026-12-25T22:50:37.292462Z,tensa-graph,0.9.1,0,0,https://github.com/tyrchen/tensa,"Lazy IR DAG, elementwise + reduction operator fusion, and parameterized Metal MSL / CUDA NVRTC / CPU JIT compiler for single-device training"
+2026-12-25T22:56:32.644427Z,bald-repeats,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T22:58:28.033168Z,image-resize-turbo,0.1.0,0,0,https://github.com/scryer-media/image-resize-turbo,"Lanczos image resizing in Rust, whole or a few rows at a time"
+2026-12-25T22:58:48.62348Z,aktujo-server,0.7.0,0,0,https://github.com/aktujo/aktujo,"The server mode of aktujo: organisations, accounts and sign-in, and a server that acts for people"
+2026-12-25T23:00:02.467082Z,bald-pe-extract-level,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T23:00:36.503712Z,tensa-optim,0.9.1,0,0,https://github.com/tyrchen/tensa,"PyTorch-compatible Optimizers (AdamW FP32/Q8, SGD, Muon, Adafactor, Lion, RMSProp, L-BFGS, EMA), LR Schedulers, and 16+ Cross-Modal Loss Functions"
+2026-12-25T23:05:24.821631Z,redeem-core,0.2.0,0,0,https://github.com/singjc/redeem,"Peptidoform types, chemistry, masses, notation parsing, and the shared prediction API for ReDeeM"
+2026-12-25T23:05:28.073284Z,redeem-progress,0.2.0,0,0,https://github.com/singjc/redeem,Shared progress bars for ReDeeM crates
+2026-12-25T23:05:48.288371Z,redeem-nn,0.2.0,0,0,https://github.com/singjc/redeem,Model-agnostic Candle building blocks and training utilities for ReDeeM
+2026-12-25T23:05:51.796085Z,redeem-io,0.2.0,0,0,https://github.com/singjc/redeem,"Shared header lookup, spectral-library and transition-table IO for ReDeeM"
+2026-12-25T23:05:58.207335Z,redeem-foundation-featurizer,0.2.0,0,0,https://github.com/singjc/redeem,Slim canonical Foundation peptide chemistry and tensor featurizer
+2026-12-25T23:06:38.135611Z,remotesync-iroh,1.7.0,0,0,https://github.com/sunipkm/remotesync,"iroh 1.7.0 with RemoteSync's changes to path handling: custom transports' paths opened after the handshake and given short timers, and one IP path kept as a fallback"
+2026-12-25T23:06:52.638557Z,remotesync-user-notify,0.4.2,0,0,https://github.com/sunipkm/remotesync,"user-notify 0.4.2 with RemoteSync's changes: desktop notifications on Linux, macOS and Windows, with or without sound."
+2026-12-25T23:08:01.6922Z,mdbook_preprocessor_fork4ls,0.5.4,0,0,https://github.com/SichangHe/rust-lang--mdBook,"Unofficial fork of mdbook-preprocessor for mdbook_ls, with thread-safe plugin traits"
+2026-12-25T23:08:02.046101Z,mdbook_renderer_fork4ls,0.5.4,0,0,https://github.com/SichangHe/rust-lang--mdBook,"Unofficial fork of mdbook-renderer for mdbook_ls, with thread-safe plugin traits"
+2026-12-25T23:08:02.977802Z,mdbook_html_fork4ls,0.5.4,0,0,https://github.com/SichangHe/rust-lang--mdBook,"Unofficial fork of mdbook-html for mdbook_ls, with thread-safe plugin traits"
+2026-12-25T23:08:04.776534Z,mdbook_driver_fork4ls,0.5.4,0,0,https://github.com/SichangHe/rust-lang--mdBook,"Unofficial fork of mdbook-driver for mdbook_ls, with thread-safe plugin traits"
+2026-12-25T23:08:23.569971Z,wandb-symon-macos-aarch64,0.32.1-dev.3,0,0,https://github.com/wandb/wandb,Embedded wandb-symon-macos-aarch64 for the experimental W&B Rust SDK
+2026-12-25T23:08:27.51182Z,wandb-symon-linux-x86_64,0.32.1-dev.3,0,0,https://github.com/wandb/wandb,Embedded wandb-symon-linux-x86_64 for the experimental W&B Rust SDK
+2026-12-25T23:08:31.972519Z,wandb-symon-macos-x86_64,0.32.1-dev.3,0,0,https://github.com/wandb/wandb,Embedded wandb-symon-macos-x86_64 for the experimental W&B Rust SDK
+2026-12-25T23:08:36.921415Z,wandb-symon-linux-aarch64,0.32.1-dev.3,0,0,https://github.com/wandb/wandb,Embedded wandb-symon-linux-aarch64 for the experimental W&B Rust SDK
+2026-12-25T23:08:41.630549Z,wandb-symon-windows-x86_64,0.32.1-dev.3,0,0,https://github.com/wandb/wandb,Embedded wandb-symon-windows-x86_64 for the experimental W&B Rust SDK
+2026-12-25T23:09:25.428761Z,wandb-symon-windows-aarch64,0.32.1-dev.3,0,0,https://github.com/wandb/wandb,Embedded wandb-symon-windows-aarch64 for the experimental W&B Rust SDK
+2026-12-25T23:09:58.183752Z,bald-pe-extract-steps,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T23:10:36.926499Z,tensa-import,0.9.1,0,0,https://github.com/tyrchen/tensa,"Zero-Python PyTorch torch.export (ATen Core IR) importer & trainable native Module<B> runtime for CPU, Apple Metal, and NVIDIA CUDA"
+2026-12-25T23:14:51.295694Z,bevy_rune,0.0.1,0,0,https://github.com/runeengine/rune,Bevy plugin for the Rune engine
+2026-12-25T23:14:53.543968Z,runeengine,0.0.1,0,0,https://github.com/runeengine/rune,"A moddable engine for games and interactive apps, built on Bevy with WebAssembly mods"
+2026-12-25T23:16:18.194593Z,redeem-foundation,0.2.0,0,0,https://github.com/singjc/redeem,"ReDeeM peptide foundation model: joint RT/CCS/MS2 forward model, inverse decoding, training, and identification"
+2026-12-25T23:19:45.472608Z,k4a,0.1.0,0,0,https://github.com/ndepalma/kinect_dk,"Pure-Rust Azure Kinect DK SDK: USB device access, IMU, factory calibration, and a depth engine that needs no Microsoft libdepthengine"
+2026-12-25T23:19:58.273525Z,bald-pe-extract-walk,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T23:20:37.473103Z,tensa-vision-train,0.9.1,0,0,https://github.com/tyrchen/tensa,"Cross-modal single-device training recipes for 2D Diffusion (DiT/UNet Flow Matching & DDPM), VAE-GAN, CLIP/ResNet, VLM joint SFT, Audio CTC ASR & STFT Vocoder GAN, WGAN-GP, 2nd-order PINN, and MAML"
+2026-12-25T23:22:34.451503Z,heimr,0.3.2,0,0,https://github.com/SveWro/heimr,Sync the setup of your Macs with a Git repository in both directions
