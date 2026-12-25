@@ -8,83 +8,95 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 10:19 UTC
+## Latest list — 2026-12-25 11:20 UTC
 
-New crates published between 2026-12-25 09:19 UTC and 2026-12-25 10:19 UTC.
+New crates published between 2026-12-25 10:19 UTC and 2026-12-25 11:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T10-19-41-580276Z.csv)
+[Full CSV](data/new-crates-2026-12-25T11-20-15-140239Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 09:19:53 | [sei-transcript-ir](https://crates.io/crates/sei-transcript-ir) | 0.1.0 | 0 | What a coding agent said and did, in one form for all of them. Ported from sess… |
-| 2026-12-25 09:19:56 | [sei-plugin](https://crates.io/crates/sei-plugin) | 0.1.0 | 0 | What a plugin for Sei says about itself, and how it talks to Sei |
-| 2026-12-25 09:19:58 | [sei-crypto](https://crates.io/crates/sei-crypto) | 0.1.0 | 0 | Pairing and encryption between a Sei Space and its devices |
-| 2026-12-25 09:20:00 | [sei-types](https://crates.io/crates/sei-types) | 0.1.0 | 0 | The words of the Sei protocol: requests, answers, events and their rules |
-| 2026-12-25 09:20:02 | [sei-client-core](https://crates.io/crates/sei-client-core) | 0.1.0 | 0 | What every client of a Sei Space shares, also in a web page |
-| 2026-12-25 09:20:36 | [runeengine_rmod_manifest](https://crates.io/crates/runeengine_rmod_manifest) | 0.1.0 | 0 | Parsing and data model for rmod.toml mod manifests |
-| 2026-12-25 09:20:38 | [runeengine_rmod](https://crates.io/crates/runeengine_rmod) | 0.1.0 | 0 | The rmod package format for Rune mods |
-| 2026-12-25 09:20:40 | [runeengine_manifest](https://crates.io/crates/runeengine_manifest) | 0.1.0 | 0 | Parsing and data model for rune.toml project manifests |
-| 2026-12-25 09:20:40 | [runeengine_rmod_api](https://crates.io/crates/runeengine_rmod_api) | 0.1.0 | 0 | Request and response types of the rmod registry HTTP API |
-| 2026-12-25 09:20:42 | [runeengine_rmod_client](https://crates.io/crates/runeengine_rmod_client) | 0.1.0 | 0 | Client for the rmod registry API |
-| 2026-12-25 09:22:48 | [injection-site-rotator](https://crates.io/crates/injection-site-rotator) | 0.1.0 | 0 | Rank your own list of injection sites by rest time: never used first, then long… |
-| 2026-12-25 09:22:50 | [couple-quiz-questions](https://crates.io/crates/couple-quiz-questions) | 0.1.0 | 0 | A deck of 162 original quiz questions for couples (would-you-rather, newlywed g… |
-| 2026-12-25 09:22:51 | [daily-couple-question](https://crates.io/crates/daily-couple-question) | 0.1.0 | 0 | A reflective question for couples chosen from the calendar date, so both partne… |
-| 2026-12-25 09:22:53 | [attachment-style-quiz](https://crates.io/crates/attachment-style-quiz) | 0.1.0 | 0 | Items and scorer for a 24-statement attachment style quiz with original wording… |
-| 2026-12-25 09:23:36 | [axioval-cbor](https://crates.io/crates/axioval-cbor) | 0.11.0 | 0 | Deterministic CBOR (RFC 8949) of the JSON data model for serde: one encoding pe… |
-| 2026-12-25 09:23:55 | [sc-agent-schema](https://crates.io/crates/sc-agent-schema) | 0.5.1 | 0 | Shared schema support for sc-agent. |
-| 2026-12-25 09:24:37 | [sc-agent-sqlite](https://crates.io/crates/sc-agent-sqlite) | 0.5.1 | 0 | Shared sqlite support for sc-agent. |
-| 2026-12-25 09:24:46 | [reforge-dpkg-dsc-fields](https://crates.io/crates/reforge-dpkg-dsc-fields) | 0.1.0 | 0 | Preview Debian dpkg-source .dsc field overrides, missing-field diagnostics and… |
-| 2026-12-25 09:26:02 | [lipos-android](https://crates.io/crates/lipos-android) | 0.5.0 | 0 | Native Android platform adapter for Lipos (android-activity GameActivity + thin… |
-| 2026-12-25 09:26:12 | [sei-link](https://crates.io/crates/sei-link) | 0.1.0 | 0 | The connection to a Sei Space: locally, directly or through a relay |
-| 2026-12-25 09:28:02 | [lairport-transfer](https://crates.io/crates/lairport-transfer) | 0.1.0-alpha.1 | 0 | Downloads to a file and uploads from one for Lairport apps, only in the app's o… |
-| 2026-12-25 09:28:29 | [rightkit-vault-provider-ffi](https://crates.io/crates/rightkit-vault-provider-ffi) | 0.1.0 | 0 | The C ABI over rightkit-vault-provider for a native host's static library: open… |
-| 2026-12-25 09:28:51 | [synthetic-performer-manifest](https://crates.io/crates/synthetic-performer-manifest) | 0.1.0 | 0 | Screen ad assets for synthetic-performer disclosure gaps and emit a verifiable… |
-| 2026-12-25 09:31:48 | [axioval-city](https://crates.io/crates/axioval-city) | 0.11.0 | 0 | City models as evidence sources: what the CityJSON and CityGML adapters of Axio… |
-| 2026-12-25 09:31:54 | [axioval-pointcloud](https://crates.io/crates/axioval-pointcloud) | 0.11.0 | 0 | Point clouds (LAS, LAZ, E57) as geometry evidence for Axioval |
-| 2026-12-25 09:32:01 | [axioval-binary](https://crates.io/crates/axioval-binary) | 0.11.0 | 0 | Open binary interchange of Axioval rule packages, reports and meshes: determini… |
-| 2026-12-25 09:32:08 | [axioval-citygml](https://crates.io/crates/axioval-citygml) | 0.11.0 | 0 | CityGML semantic source adapter for Axioval |
-| 2026-12-25 09:32:13 | [axioval-cityjson](https://crates.io/crates/axioval-cityjson) | 0.11.0 | 0 | CityJSON semantic source adapter for Axioval |
-| 2026-12-25 09:33:01 | [laravel-audit-chain](https://crates.io/crates/laravel-audit-chain) | 0.1.0 | 0 | A tamper-evident audit log for Laravel Rust: append-only events in one hash cha… |
-| 2026-12-25 09:33:39 | [mcp-jack](https://crates.io/crates/mcp-jack) | 0.0.0 | 0 | Placeholder release that reserves the crates.io crate name; the real releases c… |
-| 2026-12-25 09:35:13 | [reforge-dpkg-source-version](https://crates.io/crates/reforge-dpkg-source-version) | 0.1.0 | 0 | Inspect Debian source versions and preview dpkg-source extraction diagnostics u… |
-| 2026-12-25 09:36:00 | [lipos-ios](https://crates.io/crates/lipos-ios) | 0.5.0 | 0 | Native iOS platform adapter for Lipos (C-ABI + CAMetalLayer/softbuffer + Access… |
-| 2026-12-25 09:36:28 | [sei-client](https://crates.io/crates/sei-client) | 0.1.0 | 0 | Use a Sei Space from your own application |
-| 2026-12-25 09:40:32 | [ludishtein](https://crates.io/crates/ludishtein) | 1.0.1 | 0 | Did you mean? Finds the closest word in a list, near-duplicates and the similar… |
-| 2026-12-25 09:45:22 | [adoreka-charts-core](https://crates.io/crates/adoreka-charts-core) | 0.1.0 | 0 | Pure-Rust charting engine for Dioxus & WASM — Scene IR, 16 chart types, LTTB do… |
-| 2026-12-25 09:45:36 | [uxide-cli](https://crates.io/crates/uxide-cli) | 0.1.0 | 0 | The `uxide` command: create, run and build Uxide apps for iOS, Android and the… |
-| 2026-12-25 09:45:37 | [uxide-macros](https://crates.io/crates/uxide-macros) | 0.1.0 | 0 | The `ux!`, `#[component]` and `#[uxide::main]` macros of the Uxide framework. |
-| 2026-12-25 09:45:39 | [uxide](https://crates.io/crates/uxide) | 0.1.0 | 0 | Build iOS, Android and web apps from one Rust codebase, with native views and n… |
-| 2026-12-25 09:45:46 | [reforge-dpkg-buildinfo-status](https://crates.io/crates/reforge-dpkg-buildinfo-status) | 0.1.0 | 0 | Inspect a Debian dpkg status paragraph for dpkg-genbuildinfo installed package,… |
-| 2026-12-25 09:46:16 | [adoreka-charts](https://crates.io/crates/adoreka-charts) | 0.1.0 | 0 | Dioxus 0.8 headless charting library — 16 accessible SVG & HTML5 Canvas2D chart… |
-| 2026-12-25 09:51:47 | [opensandbox-client](https://crates.io/crates/opensandbox-client) | 1.2.1 | 0 | OpenSandbox Labs transport client and opensandboxctl CLI |
-| 2026-12-25 09:52:09 | [opensandbox-sdk](https://crates.io/crates/opensandbox-sdk) | 1.2.1 | 0 | Async Rust SDK for OpenSandbox Labs |
-| 2026-12-25 09:55:32 | [tre-core](https://crates.io/crates/tre-core) | 0.3.0 | 0 | Core primitives, QRL identity, TRES binary snapshot codec, and RFC 9457 coded e… |
-| 2026-12-25 09:56:18 | [reforge-dpkg-buildinfo-host](https://crates.io/crates/reforge-dpkg-buildinfo-host) | 0.1.0 | 0 | Preview Debian dpkg-genbuildinfo Build-Path and Build-Kernel-Version fields fro… |
-| 2026-12-25 09:56:56 | [tre-compiler](https://crates.io/crates/tre-compiler) | 0.3.0 | 0 | Oxc-based TSX/TS analyzer, $() QRL splitter, static capture verifier, AOT SSR c… |
-| 2026-12-25 09:57:13 | [tre-ssr](https://crates.io/crates/tre-ssr) | 0.3.0 | 0 | Streaming out-of-order SSR and resumable container renderer on Giong |
-| 2026-12-25 09:57:51 | [tre-live](https://crates.io/crates/tre-live) | 0.3.0 | 0 | Live Signal binary delta broker over SSE and cross-worker Giong channels |
-| 2026-12-25 09:58:21 | [tre-bundler](https://crates.io/crates/tre-bundler) | 0.3.0 | 0 | QRL chunk clustering, minification/gzip sizing, and TreManifest builder |
-| 2026-12-25 09:59:53 | [rightkit-app-cli](https://crates.io/crates/rightkit-app-cli) | 0.1.0 | 0 | Terminal output shared by application command-line programs: escaped text and b… |
-| 2026-12-25 10:04:46 | [detfence](https://crates.io/crates/detfence) | 0.1.0 | 0 | Static & link-time determinism boundary auditor for Distributed Simulation Test… |
-| 2026-12-25 10:06:02 | [tre-router](https://crates.io/crates/tre-router) | 0.3.0 | 0 | Per-worker lock-free Tre router, parallel loaders, progressive Form actions, an… |
-| 2026-12-25 10:06:50 | [reforge-dpkg-buildinfo-output](https://crates.io/crates/reforge-dpkg-buildinfo-output) | 0.1.0 | 0 | Preview Debian dpkg-genbuildinfo output naming and the filenames remaining in d… |
-| 2026-12-25 10:08:12 | [runeengine_scribe](https://crates.io/crates/runeengine_scribe) | 0.1.0 | 0 | Package manager that resolves mods declared in rune.toml |
-| 2026-12-25 10:08:13 | [runeengine_toolchain](https://crates.io/crates/runeengine_toolchain) | 0.1.0 | 0 | Versions of the Rune runtime installed side by side, and picking one for a proj… |
-| 2026-12-25 10:08:15 | [runeengine_cli](https://crates.io/crates/runeengine_cli) | 0.1.0 | 0 | The rune command: runs Rune projects with an installed runtime and manages thei… |
-| 2026-12-25 10:08:45 | [shed-record-derive](https://crates.io/crates/shed-record-derive) | 0.4.0 | 0 | Derives a plain record's table for shed-record from its serde attributes. |
-| 2026-12-25 10:09:08 | [shed-record](https://crates.io/crates/shed-record) | 0.4.0 | 0 | The one codec behind shed's plain wire records: each record is a table of its f… |
-| 2026-12-25 10:09:19 | [shed-proto-acp](https://crates.io/crates/shed-proto-acp) | 0.4.0 | 0 | An ACP terminal's session, usage, settings, sandbox and the prompt framing. |
-| 2026-12-25 10:09:28 | [shed-proto-flow](https://crates.io/crates/shed-proto-flow) | 0.4.0 | 0 | shed's error codes, and its flow tables with their engine. |
-| 2026-12-25 10:09:45 | [shed-proto-accounts](https://crates.io/crates/shed-proto-accounts) | 0.4.0 | 0 | shed's account types: the accounts' keys of a provider record, usage, money and… |
-| 2026-12-25 10:11:49 | [ada-tlv](https://crates.io/crates/ada-tlv) | 1.5.0 | 0 | Reads ASN.1 (DER, BER) and CBOR as a flat tree of items with their places in th… |
-| 2026-12-25 10:11:52 | [ada-hex](https://crates.io/crates/ada-hex) | 1.5.0 | 0 | Shows binary files as a tree and hex: ASN.1 (DER, PEM), CBOR and COSE. ada's he… |
-| 2026-12-25 10:14:50 | [bald-layout-default-addresses](https://crates.io/crates/bald-layout-default-addresses) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 10:14:53 | [bald-layout-default-order](https://crates.io/crates/bald-layout-default-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 10:14:56 | [bald-layout-reserved-headers](https://crates.io/crates/bald-layout-reserved-headers) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 10:16:11 | [tre-mcp](https://crates.io/crates/tre-mcp) | 0.3.0 | 0 | Unified AI Agent MCP server combining Giong runtime observability and Tre web/r… |
-| 2026-12-25 10:17:22 | [reforge-dpkg-scansources-fields](https://crates.io/crates/reforge-dpkg-scansources-fields) | 0.1.0 | 0 | Preview Debian dpkg-scansources priority, section and maintainer selection from… |
-| 2026-12-25 10:17:40 | [shed-proto-machine](https://crates.io/crates/shed-proto-machine) | 0.4.0 | 0 | shed's machine types: exec, files, code search, slots, installs, screens, scrip… |
-| 2026-12-25 10:19:14 | [owlagent-prices](https://crates.io/crates/owlagent-prices) | 0.0.0 | 0 | Exact model pricing catalogs for OwlAgent |
+| 2026-12-25 10:19:48 | [arcforge-asar](https://crates.io/crates/arcforge-asar) | 0.1.0 | 0 | Read, change and create the ASAR archives of Electron apps |
+| 2026-12-25 10:21:28 | [mathwright-contract](https://crates.io/crates/mathwright-contract) | 0.6.0 | 0 | Single source of version and schema identifiers for the Mathwright contract |
+| 2026-12-25 10:22:15 | [duckdbx-cli](https://crates.io/crates/duckdbx-cli) | 0.1.0 | 0 | Fetch the DuckDB that duckdbx published — the engine, checked, for anybody who… |
+| 2026-12-25 10:22:31 | [mailo-codec](https://crates.io/crates/mailo-codec) | 0.1.0 | 0 | Base64, quoted-printable, hex and RFC 2047 encoded words for mailo, no_std. |
+| 2026-12-25 10:22:32 | [mailo-time](https://crates.io/crates/mailo-time) | 0.1.0 | 0 | RFC 5322 and HTTP dates, parsed and formatted without a calendar crate, no_std. |
+| 2026-12-25 10:22:32 | [mailo-addr](https://crates.io/crates/mailo-addr) | 0.1.0 | 0 | RFC 5322 address parsing, lists, groups and header folding for mailo, no_std. |
+| 2026-12-25 10:22:33 | [mailo-dkim](https://crates.io/crates/mailo-dkim) | 0.1.0 | 0 | DKIM signing and verification (RFC 6376, RFC 8463). |
+| 2026-12-25 10:22:33 | [mailo-smtp](https://crates.io/crates/mailo-smtp) | 0.1.0 | 0 | SMTP client and server for mailo: sans-I/O protocol core, kinetio driver with S… |
+| 2026-12-25 10:24:55 | [tpt-nova-audio](https://crates.io/crates/tpt-nova-audio) | 0.1.0 | 0 | 2D and 3D audio for TPT Nova: SFX one-shots, looping music, bus-based volume mi… |
+| 2026-12-25 10:26:25 | [tpt-nova-scene-graph](https://crates.io/crates/tpt-nova-scene-graph) | 0.1.0 | 0 | High-level declarative 3D scene graph for TPT Nova |
+| 2026-12-25 10:27:07 | [tre-cli](https://crates.io/crates/tre-cli) | 0.3.0 | 0 | Tre Framework CLI (dev, build, check, explain, docs, llms-txt) |
+| 2026-12-25 10:27:54 | [reforge-dpkg-extra-override](https://crates.io/crates/reforge-dpkg-extra-override) | 0.1.0 | 0 | Audit Debian dpkg-scanpackages and dpkg-scansources extra overrides, including… |
+| 2026-12-25 10:28:22 | [shed-proto-agents](https://crates.io/crates/shed-proto-agents) | 0.4.0 | 0 | shed's agent records: what shed knows about each agent program, and the agents… |
+| 2026-12-25 10:28:51 | [nibble-gguf](https://crates.io/crates/nibble-gguf) | 0.1.0 | 0 | Zero-copy, zero-dependency GGUF reader and writer |
+| 2026-12-25 10:28:54 | [nibble-json](https://crates.io/crates/nibble-json) | 0.1.0 | 0 | Strict, dependency-free JSON parser and writer for nibble |
+| 2026-12-25 10:29:36 | [nakkash-nihav-core](https://crates.io/crates/nakkash-nihav-core) | 0.1.0 | 0 | The VP6 decoder of the NihAV project (MIT), packaged for nakkash: the frames, p… |
+| 2026-12-25 10:29:41 | [nakkash-nihav-codec-support](https://crates.io/crates/nakkash-nihav-codec-support) | 0.1.0 | 0 | The VP6 decoder of the NihAV project (MIT), packaged for nakkash: the bit readi… |
+| 2026-12-25 10:29:46 | [nakkash-nihav-duck](https://crates.io/crates/nakkash-nihav-duck) | 0.1.0 | 0 | The VP6 decoder of the NihAV project (MIT), packaged for nakkash: the VP5 and V… |
+| 2026-12-25 10:31:20 | [slopio-hot-reload](https://crates.io/crates/slopio-hot-reload) | 0.2.0 | 0 | Reload a slopio worker's configuration on a signal, all or nothing |
+| 2026-12-25 10:33:49 | [orbweave-backup](https://crates.io/crates/orbweave-backup) | 0.1.1 | 0 | Backups for orbweave: bundles, targets, schedules and browser import |
+| 2026-12-25 10:33:50 | [orbweave-net](https://crates.io/crates/orbweave-net) | 0.1.1 | 0 | Networking for orbweave: HTTP/1.1, SSE, WebSocket, JSON-RPC, MCP, local IPC and… |
+| 2026-12-25 10:33:51 | [orbweave-platform](https://crates.io/crates/orbweave-platform) | 0.1.1 | 0 | Windows, menus and system web views for orbweave |
+| 2026-12-25 10:33:52 | [orbweave-update](https://crates.io/crates/orbweave-update) | 0.1.1 | 0 | Automatic updates for orbweave: signed manifests, rollout policy, scheduling, d… |
+| 2026-12-25 10:33:57 | [orbweave](https://crates.io/crates/orbweave) | 0.1.1 | 0 | A tiny, agent-first browser with Spaces |
+| 2026-12-25 10:38:03 | [reins-proved-ops](https://crates.io/crates/reins-proved-ops) | 0.2.2 | 0 | Human-audited, Verus-specified TCB primitives that lower L3 unbounded deductive… |
+| 2026-12-25 10:38:49 | [shed-proto-terminal](https://crates.io/crates/shed-proto-terminal) | 0.4.0 | 0 | The terminal methods' params and results, and a terminal as it is listed. |
+| 2026-12-25 10:41:40 | [rulama-sys](https://crates.io/crates/rulama-sys) | 0.1.0 | 0 | llama.cpp（ggml 大语言模型推理引擎）的底层绑定 |
+| 2026-12-25 10:43:15 | [torch2rust-c10](https://crates.io/crates/torch2rust-c10) | 0.1.0 | 0 | Tensor storage, dtypes, devices, dispatch keys and errors |
+| 2026-12-25 10:43:37 | [torch2rust-codegen](https://crates.io/crates/torch2rust-codegen) | 0.1.0 | 0 | Generates operator methods, registrations and bindings from the PyTorch operato… |
+| 2026-12-25 10:44:03 | [rulama](https://crates.io/crates/rulama) | 0.1.0 | 0 | llama.cpp（ggml 大语言模型推理引擎）的高层安全 Rust 封装 |
+| 2026-12-25 10:44:18 | [torch2rust-macros](https://crates.io/crates/torch2rust-macros) | 0.1.0 | 0 | Derive macros for torch2rust modules |
+| 2026-12-25 10:44:48 | [torch2rust-aten](https://crates.io/crates/torch2rust-aten) | 0.1.0 | 0 | Operators, dispatcher and backend interface |
+| 2026-12-25 10:45:13 | [torch2rust-autograd](https://crates.io/crates/torch2rust-autograd) | 0.1.0 | 0 | Reverse-mode automatic differentiation |
+| 2026-12-25 10:48:11 | [wasmkernel-guest](https://crates.io/crates/wasmkernel-guest) | 0.1.1 | 0 | The wasmkernel:sandbox WIT as an async Rust API for agents built as wasm32-wasi… |
+| 2026-12-25 10:48:12 | [shed-proto-events](https://crates.io/crates/shed-proto-events) | 0.4.0 | 0 | shed's event streams: the events, the server-wide changes and an ACP transcript. |
+| 2026-12-25 10:48:13 | [wasmkernel-lane](https://crates.io/crates/wasmkernel-lane) | 0.1.1 | 0 | The native lane: run guest user code on the real CPU, with the wasm kernel keep… |
+| 2026-12-25 10:48:18 | [wasmkernel](https://crates.io/crates/wasmkernel) | 0.1.1 | 0 | Run unkernel's Linux kernel, compiled to wasm, on wasmtime |
+| 2026-12-25 10:48:22 | [wasmkernel-sandbox](https://crates.io/crates/wasmkernel-sandbox) | 0.1.1 | 0 | Named Linux sandboxes on wasmkernel: fork, save and restore, no async runtime |
+| 2026-12-25 10:48:25 | [wasmkernel-server](https://crates.io/crates/wasmkernel-server) | 0.1.1 | 0 | A local HTTP service that runs wasmkernel sandboxes for several accounts |
+| 2026-12-25 10:50:56 | [alligator-is](https://crates.io/crates/alligator-is) | 2.0.0-alpha.1 | 0 | Alligator v2: encrypted peer-to-peer RPC with Noise, ML-KEM and Biscuit rights… |
+| 2026-12-25 10:53:13 | [ratspace-component](https://crates.io/crates/ratspace-component) | 0.3.0 | 0 | Build native Ratatui panes for Ratspace |
+| 2026-12-25 10:53:59 | [alligator-is-cli](https://crates.io/crates/alligator-is-cli) | 2.0.0-alpha.1 | 0 | The command alligator: nodes, roots, tokens and tickets for Alligator v2 |
+| 2026-12-25 10:55:44 | [torch2rust-cpu](https://crates.io/crates/torch2rust-cpu) | 0.1.0 | 0 | CPU backend: hand-written kernels, matrix multiplication and thread pool |
+| 2026-12-25 10:55:59 | [laravel-sso](https://crates.io/crates/laravel-sso) | 0.1.0 | 0 | Single sign-on for Laravel Rust, set up by each tenant at runtime: OpenID Conne… |
+| 2026-12-25 10:58:19 | [shed-cloud](https://crates.io/crates/shed-cloud) | 0.4.0 | 0 | Throwaway cloud VMs for shed lanes: budget ledger, orphan sweep, git/scratch sy… |
+| 2026-12-25 10:59:12 | [wasmkernel-wit](https://crates.io/crates/wasmkernel-wit) | 0.1.1 | 0 | The wasmkernel:sandbox WIT and its host binding for wasmtime components |
+| 2026-12-25 11:00:56 | [bowline](https://crates.io/crates/bowline) | 0.0.0 | 0 | Placeholder for Bowline, a terminal emulator in early development |
+| 2026-12-25 11:01:58 | [nibble-engine](https://crates.io/crates/nibble-engine) | 0.1.0 | 0 | Tiny, dependency-free GGUF inference engine |
+| 2026-12-25 11:02:05 | [nibble-server](https://crates.io/crates/nibble-server) | 0.1.0 | 0 | OpenAI-compatible HTTP server for the nibble inference engine |
+| 2026-12-25 11:02:09 | [nibble-cli](https://crates.io/crates/nibble-cli) | 0.1.0 | 0 | Command-line interface for the nibble inference engine |
+| 2026-12-25 11:03:55 | [pubid](https://crates.io/crates/pubid) | 0.1.0 | 0 | PubID: parse, detect, resolve and render standards identifiers (ISO, IEC, IEEE,… |
+| 2026-12-25 11:06:01 | [torch2rust-data](https://crates.io/crates/torch2rust-data) | 0.1.0 | 0 | Dataset, samplers and DataLoader |
+| 2026-12-25 11:07:42 | [mailo-http](https://crates.io/crates/mailo-http) | 0.1.0 | 0 | A small zero-allocation HTTP/1.1 keep-alive client on kinetio, over TCP or TLS,… |
+| 2026-12-25 11:07:43 | [mailo-imap](https://crates.io/crates/mailo-imap) | 0.1.0 | 0 | IMAP client on kinetio: sans-I/O protocol core (parser, encoder, modified UTF-7… |
+| 2026-12-25 11:07:43 | [mailo-mime](https://crates.io/crates/mailo-mime) | 0.1.0 | 0 | Zero-allocation MIME message rendering and borrowed parsing. |
+| 2026-12-25 11:07:43 | [mailo-pop3](https://crates.io/crates/mailo-pop3) | 0.1.0 | 0 | POP3 client on kinetio: sans-I/O protocol core (status lines, CAPA, dot-unstuff… |
+| 2026-12-25 11:07:44 | [mailo-aws](https://crates.io/crates/mailo-aws) | 0.1.0 | 0 | AWS Signature Version 4 and the AWS default credential chain (environment, shar… |
+| 2026-12-25 11:08:29 | [session-end-guard](https://crates.io/crates/session-end-guard) | 0.1.0 | 0 | Calls back when Windows signs the user out or shuts down |
+| 2026-12-25 11:08:58 | [shed-host](https://crates.io/crates/shed-host) | 0.4.0 | 0 | What shed's server and its agent bridge share: config, records, files and limit… |
+| 2026-12-25 11:10:22 | [itch-protocol](https://crates.io/crates/itch-protocol) | 1.1.0 | 0 | NASDAQ TotalView-ITCH 5.0 message types and binary codec (sync, no I/O) |
+| 2026-12-25 11:10:25 | [event-memory](https://crates.io/crates/event-memory) | 0.1.0 | 0 | Layered agent memory: an append-only event log, citable derived views and deter… |
+| 2026-12-25 11:10:52 | [watertight](https://crates.io/crates/watertight) | 0.1.0 | 0 | Deterministic watertight tessellation of boundary representations (B-rep) into… |
+| 2026-12-25 11:11:14 | [tpt-axiom-core](https://crates.io/crates/tpt-axiom-core) | 0.1.0 | 0 | Probabilistic and uncertainty types (Fuzzy<T>, Distribution<T>) for tpt-axiom |
+| 2026-12-25 11:11:39 | [itch-source](https://crates.io/crates/itch-source) | 0.2.0 | 0 | Provider abstraction for ITCH message sources (ADR-0012) |
+| 2026-12-25 11:11:43 | [itch-replay](https://crates.io/crates/itch-replay) | 0.2.0 | 0 | Streaming .itch capture-file reader and writer (Glimpse & Raw, with transparent… |
+| 2026-12-25 11:11:46 | [itch-book](https://crates.io/crates/itch-book) | 0.2.0 | 0 | Order-book reconstruction (L2 price levels) from a stream of ITCH 5.0 messages |
+| 2026-12-25 11:11:48 | [tpt-axiom-ir](https://crates.io/crates/tpt-axiom-ir) | 0.1.0 | 0 | Shared arithmetic intermediate representation (variance-propagation + ZK circui… |
+| 2026-12-25 11:11:53 | [itch-tcp](https://crates.io/crates/itch-tcp) | 1.1.0 | 0 | Length-prefix TCP framing for itch-protocol — demos and local integration |
+| 2026-12-25 11:12:01 | [tpt-axiom-poseidon](https://crates.io/crates/tpt-axiom-poseidon) | 0.1.0 | 0 | Poseidon hash and Merkle membership for tpt-axiom, with an optional halo2 membe… |
+| 2026-12-25 11:12:48 | [tpt-axiom-macros](https://crates.io/crates/tpt-axiom-macros) | 0.1.0 | 0 | Procedural macros for tpt-axiom, including the #[zk_provable] circuit-lowering… |
+| 2026-12-25 11:12:57 | [tpt-axiom-verify](https://crates.io/crates/tpt-axiom-verify) | 0.1.0 | 0 | Polynomial-identity verification of #[zk_provable] circuits and Fuzzy<T> varian… |
+| 2026-12-25 11:13:02 | [cordinary](https://crates.io/crates/cordinary) | 0.2.0 | 0 | Independent safe-Rust implementation of the current Cordinary stable-core Candi… |
+| 2026-12-25 11:14:35 | [bald-elf-replace-references](https://crates.io/crates/bald-elf-replace-references) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 11:16:58 | [oel-ocr](https://crates.io/crates/oel-ocr) | 0.1.0 | 0 | 100% pure-Rust offline PDF OCR CLI and BiGRU-CTC line recognition pipeline (zer… |
+| 2026-12-25 11:16:59 | [torch2rust-gpu](https://crates.io/crates/torch2rust-gpu) | 0.1.0 | 0 | GPU backend: kernels written in Rust with CubeCL for Metal, and for CUDA as an… |
+| 2026-12-25 11:17:43 | [turbofuck](https://crates.io/crates/turbofuck) | 1.2.0 | 0 | The fastest Brainfuck interpreter, written in Rust |
+| 2026-12-25 11:18:24 | [pgnvault-core](https://crates.io/crates/pgnvault-core) | 0.1.0 | 0 | ForcePly-native PGN processing core (profiles P0–P8 over gigachess =0.6.0) with… |
+| 2026-12-25 11:18:31 | [pgnvault-driver](https://crates.io/crates/pgnvault-driver) | 0.1.0 | 0 | ForcePly-native direct PGN ChessDB driver (Q0–Q4) with lossless snapshot export… |
+| 2026-12-25 11:18:34 | [pgnvault](https://crates.io/crates/pgnvault) | 0.1.0 | 0 | ForcePly-native PGN processing facade over pgnvault-core with optional direct C… |
+| 2026-12-25 11:19:01 | [shed-lane](https://crates.io/crates/shed-lane) | 0.4.0 | 0 | shed's agent bridge: one ACP or stream lane per terminal. |
+| 2026-12-25 11:19:07 | [itch-soup](https://crates.io/crates/itch-soup) | 1.1.0 | 0 | SoupBinTCP 3.00 packet envelope codec for itch-protocol |
 
 ## Data source
 

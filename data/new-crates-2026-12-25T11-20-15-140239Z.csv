@@ -1,0 +1,82 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T10:19:48.875618Z,arcforge-asar,0.1.0,0,0,https://github.com/stokaro/arcforge,"Read, change and create the ASAR archives of Electron apps"
+2026-12-25T10:21:28.8286Z,mathwright-contract,0.6.0,0,0,https://github.com/Lipen/mathwright,Single source of version and schema identifiers for the Mathwright contract
+2026-12-25T10:22:15.188549Z,duckdbx-cli,0.1.0,0,0,https://github.com/sumimi-dev/duckdbx,"Fetch the DuckDB that duckdbx published — the engine, checked, for anybody who builds on top of DuckDB."
+2026-12-25T10:22:31.751589Z,mailo-codec,0.1.0,0,0,https://github.com/gsoultan/mailo,"Base64, quoted-printable, hex and RFC 2047 encoded words for mailo, no_std."
+2026-12-25T10:22:32.117934Z,mailo-time,0.1.0,0,0,https://github.com/gsoultan/mailo,"RFC 5322 and HTTP dates, parsed and formatted without a calendar crate, no_std."
+2026-12-25T10:22:32.997067Z,mailo-addr,0.1.0,0,0,https://github.com/gsoultan/mailo,"RFC 5322 address parsing, lists, groups and header folding for mailo, no_std."
+2026-12-25T10:22:33.166854Z,mailo-dkim,0.1.0,0,0,https://github.com/gsoultan/mailo,"DKIM signing and verification (RFC 6376, RFC 8463)."
+2026-12-25T10:22:33.39537Z,mailo-smtp,0.1.0,0,0,https://github.com/gsoultan/mailo,"SMTP client and server for mailo: sans-I/O protocol core, kinetio driver with STARTTLS and AUTH, and a per-core connection pool."
+2026-12-25T10:24:55.463654Z,tpt-nova-audio,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,"2D and 3D audio for TPT Nova: SFX one-shots, looping music, bus-based volume mixing, and positional (spatial) sources"
+2026-12-25T10:26:25.229237Z,tpt-nova-scene-graph,0.1.0,0,0,https://github.com/tpt-nova/tpt-nova,High-level declarative 3D scene graph for TPT Nova
+2026-12-25T10:27:07.411034Z,tre-cli,0.3.0,0,0,https://github.com/concacotdua/tre-framework,"Tre Framework CLI (dev, build, check, explain, docs, llms-txt)"
+2026-12-25T10:27:54.767361Z,reforge-dpkg-extra-override,0.1.0,0,0,,"Audit Debian dpkg-scanpackages and dpkg-scansources extra overrides, including field case collisions and missing values."
+2026-12-25T10:28:22.20982Z,shed-proto-agents,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"shed's agent records: what shed knows about each agent program, and the agents it has."
+2026-12-25T10:28:51.137043Z,nibble-gguf,0.1.0,0,0,https://github.com/alan13367/nibble-rs,"Zero-copy, zero-dependency GGUF reader and writer"
+2026-12-25T10:28:54.587903Z,nibble-json,0.1.0,0,0,https://github.com/alan13367/nibble-rs,"Strict, dependency-free JSON parser and writer for nibble"
+2026-12-25T10:29:36.468029Z,nakkash-nihav-core,0.1.0,0,0,https://github.com/lefinehq/nakkash,"The VP6 decoder of the NihAV project (MIT), packaged for nakkash: the frames, packets and codec traits."
+2026-12-25T10:29:41.958794Z,nakkash-nihav-codec-support,0.1.0,0,0,https://github.com/lefinehq/nakkash,"The VP6 decoder of the NihAV project (MIT), packaged for nakkash: the bit reading, transforms and block helpers."
+2026-12-25T10:29:46.603525Z,nakkash-nihav-duck,0.1.0,0,0,https://github.com/lefinehq/nakkash,"The VP6 decoder of the NihAV project (MIT), packaged for nakkash: the VP5 and VP6 decoder."
+2026-12-25T10:31:20.994219Z,slopio-hot-reload,0.2.0,0,0,https://github.com/slopio/slopio,"Reload a slopio worker's configuration on a signal, all or nothing"
+2026-12-25T10:33:49.131983Z,orbweave-backup,0.1.1,0,0,https://github.com/pulkitxm/orbweave,"Backups for orbweave: bundles, targets, schedules and browser import"
+2026-12-25T10:33:50.577671Z,orbweave-net,0.1.1,0,0,https://github.com/pulkitxm/orbweave,"Networking for orbweave: HTTP/1.1, SSE, WebSocket, JSON-RPC, MCP, local IPC and endpoint discovery"
+2026-12-25T10:33:51.636569Z,orbweave-platform,0.1.1,0,0,https://github.com/pulkitxm/orbweave,"Windows, menus and system web views for orbweave"
+2026-12-25T10:33:52.535476Z,orbweave-update,0.1.1,0,0,https://github.com/pulkitxm/orbweave,"Automatic updates for orbweave: signed manifests, rollout policy, scheduling, download, staging, apply and rollback"
+2026-12-25T10:33:57.769602Z,orbweave,0.1.1,0,0,https://github.com/pulkitxm/orbweave,"A tiny, agent-first browser with Spaces"
+2026-12-25T10:38:03.789711Z,reins-proved-ops,0.2.2,0,0,https://github.com/tangent999/rust-rattle-reins,"Human-audited, Verus-specified TCB primitives that lower L3 unbounded deductive proofs directly to zero-bounds-check, zero-zero-fill, LLVM-assume-guided execution."
+2026-12-25T10:38:49.640004Z,shed-proto-terminal,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"The terminal methods' params and results, and a terminal as it is listed."
+2026-12-25T10:41:40.048014Z,rulama-sys,0.1.0,0,0,https://github.com/launcher-rs/rulama,llama.cpp（ggml 大语言模型推理引擎）的底层绑定
+2026-12-25T10:43:15.156117Z,torch2rust-c10,0.1.0,0,0,https://github.com/contiloop/torch2rust,"Tensor storage, dtypes, devices, dispatch keys and errors"
+2026-12-25T10:43:37.757528Z,torch2rust-codegen,0.1.0,0,0,https://github.com/contiloop/torch2rust,"Generates operator methods, registrations and bindings from the PyTorch operator definitions"
+2026-12-25T10:44:03.696182Z,rulama,0.1.0,0,0,https://github.com/launcher-rs/rulama,llama.cpp（ggml 大语言模型推理引擎）的高层安全 Rust 封装
+2026-12-25T10:44:18.39471Z,torch2rust-macros,0.1.0,0,0,https://github.com/contiloop/torch2rust,Derive macros for torch2rust modules
+2026-12-25T10:44:48.205674Z,torch2rust-aten,0.1.0,0,0,https://github.com/contiloop/torch2rust,"Operators, dispatcher and backend interface"
+2026-12-25T10:45:13.958395Z,torch2rust-autograd,0.1.0,0,0,https://github.com/contiloop/torch2rust,Reverse-mode automatic differentiation
+2026-12-25T10:48:11.853679Z,wasmkernel-guest,0.1.1,0,0,https://github.com/Aditya1404Sal/wasmkernel,The wasmkernel:sandbox WIT as an async Rust API for agents built as wasm32-wasip2 components
+2026-12-25T10:48:12.751261Z,shed-proto-events,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"shed's event streams: the events, the server-wide changes and an ACP transcript."
+2026-12-25T10:48:13.49354Z,wasmkernel-lane,0.1.1,0,0,https://github.com/Aditya1404Sal/wasmkernel,"The native lane: run guest user code on the real CPU, with the wasm kernel keeping authority"
+2026-12-25T10:48:18.21839Z,wasmkernel,0.1.1,0,0,https://github.com/Aditya1404Sal/wasmkernel,"Run unkernel's Linux kernel, compiled to wasm, on wasmtime"
+2026-12-25T10:48:22.190534Z,wasmkernel-sandbox,0.1.1,0,0,https://github.com/Aditya1404Sal/wasmkernel,"Named Linux sandboxes on wasmkernel: fork, save and restore, no async runtime"
+2026-12-25T10:48:25.644572Z,wasmkernel-server,0.1.1,0,0,https://github.com/Aditya1404Sal/wasmkernel,A local HTTP service that runs wasmkernel sandboxes for several accounts
+2026-12-25T10:50:56.643501Z,alligator-is,2.0.0-alpha.1,0,0,https://github.com/alligator-is/alligator,"Alligator v2: encrypted peer-to-peer RPC with Noise, ML-KEM and Biscuit rights (library)"
+2026-12-25T10:53:13.392248Z,ratspace-component,0.3.0,0,0,https://github.com/orhun/ratspace,Build native Ratatui panes for Ratspace
+2026-12-25T10:53:59.574944Z,alligator-is-cli,2.0.0-alpha.1,0,0,https://github.com/alligator-is/alligator,"The command alligator: nodes, roots, tokens and tickets for Alligator v2"
+2026-12-25T10:55:44.144808Z,torch2rust-cpu,0.1.0,0,0,https://github.com/contiloop/torch2rust,"CPU backend: hand-written kernels, matrix multiplication and thread pool"
+2026-12-25T10:55:59.601732Z,laravel-sso,0.1.0,0,0,https://github.com/riseno/laravel-sso,"Single sign-on for Laravel Rust, set up by each tenant at runtime: OpenID Connect with discovery, JWKS-verified ID tokens, nonce, PKCE and state, and a SAML 2.0 service provider, for laravel-organiza…"
+2026-12-25T10:58:19.456741Z,shed-cloud,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"Throwaway cloud VMs for shed lanes: budget ledger, orphan sweep, git/scratch sync, and the commands of its agent and reverse tunnel."
+2026-12-25T10:59:12.636888Z,wasmkernel-wit,0.1.1,0,0,https://github.com/Aditya1404Sal/wasmkernel,The wasmkernel:sandbox WIT and its host binding for wasmtime components
+2026-12-25T11:00:56.20952Z,bowline,0.0.0,0,0,,"Placeholder for Bowline, a terminal emulator in early development"
+2026-12-25T11:01:58.934233Z,nibble-engine,0.1.0,0,0,https://github.com/alan13367/nibble-rs,"Tiny, dependency-free GGUF inference engine"
+2026-12-25T11:02:05.182293Z,nibble-server,0.1.0,0,0,https://github.com/alan13367/nibble-rs,OpenAI-compatible HTTP server for the nibble inference engine
+2026-12-25T11:02:09.714547Z,nibble-cli,0.1.0,0,0,https://github.com/alan13367/nibble-rs,Command-line interface for the nibble inference engine
+2026-12-25T11:03:55.648396Z,pubid,0.1.0,0,0,https://github.com/pubid/pubid-rs,"PubID: parse, detect, resolve and render standards identifiers (ISO, IEC, IEEE, NIST, BSI, ...) over checksummed PARG artifacts — the library, the `pubid` CLI and the `pubid-mcp` server"
+2026-12-25T11:06:01.363848Z,torch2rust-data,0.1.0,0,0,https://github.com/contiloop/torch2rust,"Dataset, samplers and DataLoader"
+2026-12-25T11:07:42.898908Z,mailo-http,0.1.0,0,0,https://github.com/gsoultan/mailo,"A small zero-allocation HTTP/1.1 keep-alive client on kinetio, over TCP or TLS, for mail provider and AWS APIs"
+2026-12-25T11:07:43.241492Z,mailo-imap,0.1.0,0,0,https://github.com/gsoultan/mailo,"IMAP client on kinetio: sans-I/O protocol core (parser, encoder, modified UTF-7, SEARCH), and a client with STARTTLS, LOGIN/AUTHENTICATE, SELECT, UID SEARCH/FETCH/STORE/MOVE/EXPUNGE, APPEND, LIST and…"
+2026-12-25T11:07:43.551064Z,mailo-mime,0.1.0,0,0,https://github.com/gsoultan/mailo,Zero-allocation MIME message rendering and borrowed parsing.
+2026-12-25T11:07:43.907893Z,mailo-pop3,0.1.0,0,0,https://github.com/gsoultan/mailo,"POP3 client on kinetio: sans-I/O protocol core (status lines, CAPA, dot-unstuffing) and a client with STLS, USER/PASS, AUTH PLAIN/XOAUTH2/OAUTHBEARER, STAT/LIST/UIDL/RETR/TOP/DELE and pipelining."
+2026-12-25T11:07:44.481965Z,mailo-aws,0.1.0,0,0,https://github.com/gsoultan/mailo,"AWS Signature Version 4 and the AWS default credential chain (environment, shared profiles, credential_process, assume-role, web identity, ECS/EKS container credentials, EC2 IMDSv2) on kinetio"
+2026-12-25T11:08:29.658735Z,session-end-guard,0.1.0,0,0,https://github.com/greluc/session-end-guard,Calls back when Windows signs the user out or shuts down
+2026-12-25T11:08:58.211259Z,shed-host,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"What shed's server and its agent bridge share: config, records, files and limits."
+2026-12-25T11:10:22.138653Z,itch-protocol,1.1.0,0,0,https://github.com/joaquinbejar/itch-rs,"NASDAQ TotalView-ITCH 5.0 message types and binary codec (sync, no I/O)"
+2026-12-25T11:10:25.529124Z,event-memory,0.1.0,0,0,https://github.com/ruivieira/event-memory,"Layered agent memory: an append-only event log, citable derived views and deterministic hot rendering"
+2026-12-25T11:10:52.054194Z,watertight,0.1.0,0,0,https://github.com/usagi/watertight,Deterministic watertight tessellation of boundary representations (B-rep) into closed triangle meshes
+2026-12-25T11:11:14.254438Z,tpt-axiom-core,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,"Probabilistic and uncertainty types (Fuzzy<T>, Distribution<T>) for tpt-axiom"
+2026-12-25T11:11:39.290046Z,itch-source,0.2.0,0,0,https://github.com/joaquinbejar/itch-rs,Provider abstraction for ITCH message sources (ADR-0012)
+2026-12-25T11:11:43.369047Z,itch-replay,0.2.0,0,0,https://github.com/joaquinbejar/itch-rs,"Streaming .itch capture-file reader and writer (Glimpse & Raw, with transparent .gz/.zst decompression)"
+2026-12-25T11:11:46.944935Z,itch-book,0.2.0,0,0,https://github.com/joaquinbejar/itch-rs,Order-book reconstruction (L2 price levels) from a stream of ITCH 5.0 messages
+2026-12-25T11:11:48.519203Z,tpt-axiom-ir,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,Shared arithmetic intermediate representation (variance-propagation + ZK circuit constraints) for tpt-axiom
+2026-12-25T11:11:53.300915Z,itch-tcp,1.1.0,0,0,https://github.com/joaquinbejar/itch-rs,Length-prefix TCP framing for itch-protocol — demos and local integration
+2026-12-25T11:12:01.496694Z,tpt-axiom-poseidon,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,"Poseidon hash and Merkle membership for tpt-axiom, with an optional halo2 membership circuit"
+2026-12-25T11:12:48.141318Z,tpt-axiom-macros,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,"Procedural macros for tpt-axiom, including the #[zk_provable] circuit-lowering macro."
+2026-12-25T11:12:57.931644Z,tpt-axiom-verify,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,Polynomial-identity verification of #[zk_provable] circuits and Fuzzy<T> variance formulas for tpt-axiom
+2026-12-25T11:13:02.518965Z,cordinary,0.2.0,0,0,https://github.com/LicoLand/Cordinary-Rust,Independent safe-Rust implementation of the current Cordinary stable-core Candidate.
+2026-12-25T11:14:35.608535Z,bald-elf-replace-references,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T11:16:58.29686Z,oel-ocr,0.1.0,0,0,https://github.com/HZLMaminirinaRH/oel-ocr1,100% pure-Rust offline PDF OCR CLI and BiGRU-CTC line recognition pipeline (zero C/C++/Python runtime dependencies).
+2026-12-25T11:16:59.72253Z,torch2rust-gpu,0.1.0,0,0,https://github.com/contiloop/torch2rust,"GPU backend: kernels written in Rust with CubeCL for Metal, and for CUDA as an experiment that has never run on NVIDIA hardware"
+2026-12-25T11:17:43.607963Z,turbofuck,1.2.0,0,0,https://github.com/dsretenovic/turbofuck,"The fastest Brainfuck interpreter, written in Rust"
+2026-12-25T11:18:24.605119Z,pgnvault-core,0.1.0,0,0,https://github.com/forceply/pgnvault,ForcePly-native PGN processing core (profiles P0–P8 over gigachess =0.6.0) with bounded streaming and gzip/zstd codecs
+2026-12-25T11:18:31.696193Z,pgnvault-driver,0.1.0,0,0,https://github.com/forceply/pgnvault,ForcePly-native direct PGN ChessDB driver (Q0–Q4) with lossless snapshot export and file-backed atomic durable writes
+2026-12-25T11:18:34.427208Z,pgnvault,0.1.0,0,0,https://github.com/forceply/pgnvault,ForcePly-native PGN processing facade over pgnvault-core with optional direct ChessDB driver
+2026-12-25T11:19:01.178877Z,shed-lane,0.4.0,0,0,https://gitlab.com/guyjrt/shed,shed's agent bridge: one ACP or stream lane per terminal.
+2026-12-25T11:19:07.18058Z,itch-soup,1.1.0,0,0,https://github.com/joaquinbejar/itch-rs,SoupBinTCP 3.00 packet envelope codec for itch-protocol
