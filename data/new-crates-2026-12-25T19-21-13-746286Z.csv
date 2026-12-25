@@ -1,0 +1,104 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T18:20:03.341486Z,structured-streams-macros,0.0.1,0,0,https://github.com/FalkZ/structured-streams,Procedural macros for structured-streams
+2026-12-25T18:20:05.826646Z,structured-streams,0.0.1,0,0,https://github.com/FalkZ/structured-streams,Define typed snapshots and apply streamed updates in Rust
+2026-12-25T18:22:10.519137Z,navix-schema,1.0.0,0,0,https://github.com/yaa110/navix,Configuration schema traits and metadata types for Navix
+2026-12-25T18:22:12.953211Z,navix-bsp-tree,1.0.0,0,0,https://github.com/yaa110/navix,Binary Space Partitioning (BSP) tree for Navix terminal pane layouts
+2026-12-25T18:22:15.197591Z,navix-vte,1.0.0,0,0,https://github.com/yaa110/navix,SIMD-accelerated VT/ANSI escape sequence parser and input encoder for Navix
+2026-12-25T18:22:19.664929Z,navix-pty,1.0.0,0,0,https://github.com/yaa110/navix,High-performance PTY and event loop library for Navix
+2026-12-25T18:22:43.803919Z,navix-macros,1.0.0,0,0,https://github.com/yaa110/navix,Procedural macros for Navix (std140 layout checks and config metadata)
+2026-12-25T18:22:51.49755Z,hosted-mcp-bridge,0.1.0,0,0,https://github.com/chengcli/fridica-scholar,Allowlisted stdio bridge for hosted Streamable HTTP MCP tools
+2026-12-25T18:22:53.328583Z,fridica-scholar,0.8.0,0,0,https://github.com/chengcli/fridica-scholar,Literature discovery and a shared scholarly library for Zotero and research agents
+2026-12-25T18:24:30.857962Z,teamclaude-rs,0.1.0,1,1,https://github.com/tapyard/teamclaude-rs,Unofficial Rust port of TeamClaude: a local proxy for Claude Code and Codex that pools your own Claude and ChatGPT accounts and moves on to the next one when a quota runs out
+2026-12-25T18:24:33.634235Z,parquetrotaryengine,0.1.0,0,0,https://git.gunnar.rs/nordisk/znippy-zoomies,"Reads and writes Parquet tables on all cores: whole columns out of many files, large files cut at their row groups and columns, small files side by side, on one standing set of threads"
+2026-12-25T18:24:40.287129Z,rcqr,0.1.0,0,0,https://github.com/nercone-dev/rcqr,"QR Code, but more reliable with colors"
+2026-12-25T18:24:42.747127Z,hasard-rf433,0.1.0,0,0,https://github.com/jorgeandrecastro/hasard-rf433,"Async no_std driver for 433/315 MHz ASK/OOK transmitter and receiver modules (FS1000A, XY-MK-5V), for RISC-V (Hasard) or Embassy on ARM."
+2026-12-25T18:25:32.293341Z,taiz-observability,0.1.4,1,1,https://github.com/tarek780/taiz,"Error taxonomy, correlation context, tracing, bounded metrics, and OTel boundary contracts for taiz"
+2026-12-25T18:25:34.169875Z,oficrab-odf,0.1.0,0,0,,Reads OpenDocument files for Oficrab
+2026-12-25T18:25:35.790511Z,taiz-lb,0.1.4,0,0,https://github.com/tarek780/taiz,"Engine-neutral load balancing engine with isolated algorithms, reservation leases, and feedback contracts"
+2026-12-25T18:25:39.707698Z,taiz-resilience,0.1.4,0,0,https://github.com/tarek780/taiz,"Engine-neutral health, circuit-breaking, bulkhead, load-shedding, outlier-detection, retry, fallback, and resilience policy engine"
+2026-12-25T18:25:42.973183Z,tiara-firewall,1.0.2,2,2,https://github.com/OpenAgenticFlow/tiara,"Pure-Rust O(n) linear-time AI agent exfiltration firewall, Output DLP, Privacy Receipt, Session Threat Intel, 9-agent hook, scanner & scorecard."
+2026-12-25T18:26:05.734219Z,tiara-mcp-proxy,1.0.2,1,1,https://github.com/OpenAgenticFlow/tiara,"Pure-Rust MCP stdio JSON-RPC 2.0 Action Proxy with TOFU Rug-Pull Lockfile (RP-001/RP-002), batch-frame fail-close, and Output DLP."
+2026-12-25T18:26:18.277538Z,tiara-sandbox,1.0.2,2,2,https://github.com/OpenAgenticFlow/tiara,Pure-Rust OS-kernel Safe YOLO sandbox (macOS Seatbelt / Linux Bubblewrap) and zeroize-backed RAM-only LLM Cloak Vault.
+2026-12-25T18:26:34.990516Z,tiara-rs,1.0.2,1,1,https://github.com/OpenAgenticFlow/tiara,"Pure-Rust OpenTiara Human Sidecar daemon with zeroize vault, <100 LOC guard, HTTP control plane, and HHP v1.0 MCP server."
+2026-12-25T18:27:14.971924Z,navix-settings,1.0.0,0,0,https://github.com/yaa110/navix,Fullscreen TUI settings editor for Navix
+2026-12-25T18:27:50.821924Z,jpeg-turbo,0.1.0,0,0,https://github.com/scryer-media/jpeg-turbo,"JPEG decoding and encoding in Rust, whole or a few rows at a time"
+2026-12-25T18:29:36.611049Z,nativeview-ai-genai,0.2.0,0,0,https://github.com/nativeview/nativeview,"Cloud and local HTTP LLM provider (OpenAI, Anthropic, Gemini, Ollama, OpenAI-compatible) for nativeview-ai, backed by the genai crate."
+2026-12-25T18:29:53.347413Z,rust-node-exporter,0.5.0,0,0,https://github.com/ehlerst/rust-node-exporter,Minimal OTLP/gRPC-only Linux node exporter
+2026-12-25T18:29:59.717381Z,waywi-core,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Core pure-Rust primitives, geometry, errors, arenas, and sync utilities for waywi"
+2026-12-25T18:30:03.292728Z,waywi-audio,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Audio mixer, passive capture, sound playback, and PipeWire privacy observer for waywi"
+2026-12-25T18:30:04.331714Z,waywi-compositor,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Hyprland and Sway IPC clients, event streams, and unified compositor adapter for waywi"
+2026-12-25T18:30:04.883196Z,waywi-control,0.4.2,0,0,https://github.com/sinavarasina/waywi,Local Unix control socket IPC and POSIX signal subscriptions for waywi
+2026-12-25T18:30:05.984394Z,waywi-dbus,0.4.2,0,0,https://github.com/sinavarasina/waywi,"D-Bus client, workers, desktop services, interactive agents, and XDG Portals for waywi"
+2026-12-25T18:34:27.600323Z,cadmpeg-codec-shapr3d,0.7.17,0,0,https://github.com/cadmpeg/cadmpeg,Read Shapr3D workspace archives.
+2026-12-25T18:35:46.884441Z,oficrab-ooxml,0.1.0,0,0,,"Bounded OPC package reader and importer of DOCX, XLSX and PPTX for Oficrab"
+2026-12-25T18:36:06.987705Z,waywi-desktop,0.4.2,0,0,https://github.com/sinavarasina/waywi,"XDG directories, desktop entries, icon themes, MIME, Trash, thumbnails, and spawning for waywi"
+2026-12-25T18:38:29.028919Z,bald-macho-live-definitions,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T18:42:07.178244Z,rail-wire,0.1.0,0,0,https://github.com/rail-fabric/rail,Strict wire-format codec for Rail durable receipt WAL frames (SPEC-003)
+2026-12-25T18:42:37.908122Z,rail-verify,0.1.0,0,0,https://github.com/rail-fabric/rail,Zero-dependency deterministic envelope construction and offline receipt verification for Rail (SPEC-005)
+2026-12-25T18:43:07.770363Z,rail-sdk,0.1.0,0,0,https://github.com/rail-fabric/rail,"Zero-dependency Rail verification, custodian IPC, and ergonomic egress SDK (SPEC-005, SPEC-006)"
+2026-12-25T18:45:10.446881Z,waywi-system,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Linux /proc, /sys, DRM, hwmon, DDC/CI, UEFI, inotify, and privacy telemetry for waywi"
+2026-12-25T18:45:54.573922Z,oficrab-doc,0.1.0,0,0,,Reads the binary documents of Word 97 to 2003 for Oficrab
+2026-12-25T18:47:35.01593Z,nativeview-ai-web,0.2.0,0,0,https://github.com/nativeview/nativeview,Browser AI provider backed by Chrome's built-in Prompt API (LanguageModel) via generated Direct-FFI web host bindings
+2026-12-25T18:48:32.413214Z,rupamotion-image-core,0.1.0,0,0,https://github.com/rupamotion/image,"Core types for Rupamotion Image: image model, formats, limits and errors."
+2026-12-25T18:48:34.9177Z,rupamotion-image-basic,0.1.0,0,0,https://github.com/rupamotion/image,"BMP, QOI, TGA and Netpbm codecs for Rupamotion Image."
+2026-12-25T18:48:36.12442Z,rupamotion-image-metrics,0.1.0,0,0,https://github.com/rupamotion/image,Perceptual image quality metrics for Rupamotion Image.
+2026-12-25T18:48:37.572233Z,rupamotion-image-png,0.1.0,0,0,https://github.com/rupamotion/image,"PNG encoder and lossless optimizer for Rupamotion Image, with its own DEFLATE encoder."
+2026-12-25T18:48:41.095801Z,rupamotion-image-jpeg,0.1.0,0,0,https://github.com/rupamotion/image,"JPEG encoder (baseline and progressive) for Rupamotion Image, with decoding through zune-jpeg."
+2026-12-25T18:50:59.599209Z,quansium-verify,0.1.0,0,0,https://github.com/Quansium/core,"Formats and signature verification of Quansium, without secret interfaces"
+2026-12-25T18:51:02.665285Z,quansium-core,0.1.0,0,0,https://github.com/Quansium/core,"Key derivation, phrases, vault, sessions and signing of Quansium"
+2026-12-25T18:51:30.107667Z,nativeview-app-scene,0.2.0,0,0,https://github.com/nativeview/nativeview,"Multi-window and multi-surface lifecycle, process presence, anchored flyouts, modal sheets, Picture-in-Picture, app badges, and display metrics for Native View Engine"
+2026-12-25T18:52:48.150745Z,uremot-sdk,0.1.0,0,0,https://github.com/uremot/uremot-sdk,"Hire AI agents from your own program, send them work and get answers your code can use."
+2026-12-25T18:53:25.490347Z,metaphid,0.4.0,0,0,https://github.com/tncardoso/aphid,"A meta-harness: one chat that never ends, over the coding agent that you already use"
+2026-12-25T18:55:35.173114Z,path_provider,1.0.0,0,0,https://github.com/maui-rs/path_provider,"Application directories, storage volumes and shared containers for MAUI"
+2026-12-25T18:55:48.414752Z,preference,1.0.0,0,0,https://github.com/maui-rs/preference,"Typed, persistent application preferences and cached stores for MAUI"
+2026-12-25T18:56:03.642311Z,url_launcher,1.0.0,0,0,https://github.com/maui-rs/url_launcher,Open links with applications and in-app browsers for MAUI
+2026-12-25T18:56:07.572239Z,oficrab-pdf,0.1.0,0,0,,PDF export for Oficrab
+2026-12-25T18:56:16.95441Z,file_manager,1.0.0,0,0,https://github.com/maui-rs/file_manager,"File and directory pickers, workspaces and selective ZIP transfers for MAUI"
+2026-12-25T18:56:27.0777Z,permission_handler,1.0.0,0,0,https://github.com/maui-rs/permission_handler,Check and request system permissions and open app settings for MAUI
+2026-12-25T18:56:45.432538Z,waywi-ui,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Headless UI elements, layouts, animations, input controllers, and reconciler for waywi"
+2026-12-25T18:58:08.131788Z,hyperlane-plugin-bulkhead,24.6.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"High-throughput partitioned adaptive semaphore and bounded-queue bulkhead isolation middleware for Hyperlane with wait-free CAS permit acquisition, zero-thundering-herd FIFO wait queues, deadline evi…"
+2026-12-25T18:59:18.593401Z,ruzora-fuzz,0.2.0,0,0,https://github.com/launcher-rs/ruzora,Ruzora 覆盖率引导模糊测试框架（零新外部依赖）
+2026-12-25T19:00:06.946455Z,rupamotion-image-webp,0.1.0,0,0,https://github.com/rupamotion/image,"WebP encoder, lossless (VP8L) and lossy (VP8), for Rupamotion Image, with decoding through image-webp."
+2026-12-25T19:01:15.716453Z,nativeview-desktop-menu,0.2.0,0,0,https://github.com/nativeview/nativeview,"Standalone opt-in NV native desktop menu bar, context menu, and system tray capability module (zero GTK3 / muda / tray-icon)"
+2026-12-25T19:02:03.959612Z,servo-agent-plugin-acp,0.13.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness Agent Client Protocol plugin. No functionality yet.
+2026-12-25T19:02:06.223746Z,servo-agent-plugin-auto-merge,0.13.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness auto-merge plugin. No functionality yet.
+2026-12-25T19:02:08.490716Z,servo-agent-plugin-automations,0.13.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness automations plugin. No functionality yet.
+2026-12-25T19:02:10.6044Z,servo-agent-plugin-workflows,0.13.0,0,0,https://github.com/brandonburrus/servo,Placeholder for the Servo agent harness workflows plugin. No functionality yet.
+2026-12-25T19:02:43.199298Z,navix,1.0.1,0,0,https://github.com/yaa110/navix,"A high-performance, GPU-accelerated terminal emulator"
+2026-12-25T19:03:01.919678Z,nativeview-document-extract,0.2.0,0,0,https://github.com/nativeview/nativeview,"Cross-platform document text extraction (PDF, DOCX, HTML, RTF, plain text) and OS-native OCR capability module"
+2026-12-25T19:04:03.583864Z,waywi-accessibility,0.4.2,0,0,https://github.com/sinavarasina/waywi,Neutral accessibility tree snapshot and AT-SPI2 adapter for waywi
+2026-12-25T19:04:16.22851Z,nativeview-filesystem,0.2.0,0,0,https://github.com/nativeview/nativeview,Standalone opt-in NV file picker & standard OS paths capability module
+2026-12-25T19:04:56.956237Z,furrier-core,0.1.0,0,0,https://github.com/witchcraft-eda/furrier,"Core 1D/2D/3D complex, real, and DCT/DST FFT plans with mixed-radix Stockham, 4-step, Bluestein, dyn-stack scratch, and NEON/AVX2 SIMD kernels"
+2026-12-25T19:04:58.825209Z,furrier-metal,0.1.0,0,0,https://github.com/witchcraft-eda/furrier,"Apple Silicon Metal GPU FP32 and double-single (f64) 1D, batched, real, and 2D FFT plans"
+2026-12-25T19:04:59.291204Z,furrier-spectral,0.1.0,0,0,https://github.com/witchcraft-eda/furrier,"Window functions, Welch PSD, STFT, tone metrics, coherence, Hilbert envelope, Goertzel, and multi-tone harmonic balance"
+2026-12-25T19:05:01.411424Z,furrier-parallel,0.1.0,0,0,https://github.com/witchcraft-eda/furrier,"Parallel 1D, batched, 2D, 3D, and Welch FFT transforms with FftExecutor on gemmstone-scheduler"
+2026-12-25T19:05:03.745756Z,furrier,0.1.0,0,0,https://github.com/witchcraft-eda/furrier,"Fast Fourier transforms, spectral analysis, and Apple Metal GPU DFTs"
+2026-12-25T19:05:27.11756Z,nativeview-gestures,0.2.0,0,0,https://github.com/nativeview/nativeview,"Composable multi-touch and trackpad gesture recognizers with RNGH-style composition, cross-node relations and custom recognizers."
+2026-12-25T19:05:32.891172Z,maui_webview,1.0.0,0,0,https://github.com/maui-rs/maui_webview,Embedded browser views and offscreen web sessions for MAUI
+2026-12-25T19:05:36.823357Z,proofvouch,0.1.0,0,0,https://github.com/apebrahimi/proofvouch,"Local offline Z3 SMT mathematical verification gate for TypeScript/Python contracts, PostgreSQL RLS, AWS IAM, and Kubernetes RBAC."
+2026-12-25T19:06:13.652738Z,oficrab-ppt,0.1.0,0,0,,Reads the binary presentations of PowerPoint 97 to 2003 for Oficrab
+2026-12-25T19:06:26.570753Z,nolishido-x402,0.6.0,0,0,https://github.com/nelomr/nolishido,"Reads what a 402 asks and what a settlement says, by x402 version 2, and writes the message of a payment signed elsewhere."
+2026-12-25T19:06:30.952075Z,geb,0.1.0,0,0,https://github.com/dualys/geb,Area for execute plans
+2026-12-25T19:06:32.728343Z,nativeview-glass,0.2.0,0,0,https://github.com/nativeview/nativeview,"Liquid Glass material table (nv.glass), glass container merge groups, optical defaults, and declarative view modifiers."
+2026-12-25T19:07:07.431332Z,krabilorean,0.1.0,0,0,https://github.com/kaidokert/krabilorean-rs,Embedded friendly time-series statistics and feature extraction
+2026-12-25T19:09:40.472781Z,rupamotion-image,0.1.0,0,0,https://github.com/rupamotion/image,"Tiny, fast, private image compression and conversion. Runs natively and in WebAssembly."
+2026-12-25T19:11:44.945481Z,protoc-rs-schema,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Types of descriptor.proto and plugin.proto with their wire format, for protoc-rs"
+2026-12-25T19:11:47.862488Z,protoc-rs-parser,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Parser for .proto files that behaves like the one of protoc, for protoc-rs"
+2026-12-25T19:11:51.945813Z,protoc-rs-analyzer,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Imports, types, options, features and validation of .proto files, for protoc-rs"
+2026-12-25T19:11:55.546219Z,protoc-rs-generator,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,What the code generators of protoc-rs share
+2026-12-25T19:11:57.574129Z,protoc-rs-codegen,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,"The prost, TypeScript and Python dataclass generators of protoc-rs"
+2026-12-25T19:13:12.103283Z,khepri,0.1.0,0,0,https://github.com/dualys/khepri,manager of plans
+2026-12-25T19:15:33.17808Z,ohos,1.0.0,0,0,https://github.com/maui-rs/ohos,"HarmonyOS system kits, ArkUI components and native bindings for MAUI"
+2026-12-25T19:16:06.614398Z,waywi-render,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Software and GPU rendering backends, text shaping, and image decoders for waywi"
+2026-12-25T19:16:20.663826Z,oficrab-scan,0.1.0,0,0,,Reads pages that are pictures or PDF files for Oficrab
+2026-12-25T19:17:04.278684Z,protoc-rs-cpp-generator,0.1.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Generates the same C++ code as protoc, for protoc-rs"
+2026-12-25T19:18:23.024203Z,anum,0.1.0,0,0,https://github.com/dualys/anum,store of plans
+2026-12-25T19:18:56.127055Z,laravel-rust-ubl-invoice-core,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ubl-invoice,"Rust port of num-num/ubl-invoice: framework-free OASIS UBL 2.1, EN 16931 and Peppol BIS Billing 3.0 invoice, credit note and debit note builder and reader. Community package, not affiliated with Lara…"
+2026-12-25T19:18:59.379326Z,laravel-rust-ubl-invoice,0.1.0,0,0,https://github.com/bowerbird-si/laravel-rust-ubl-invoice,"Rust port of num-num/ubl-invoice: build and read OASIS UBL 2.1, EN 16931 and Peppol BIS Billing 3.0 invoices, credit notes and debit notes. Community package, not affiliated with Laravel."
+2026-12-25T19:19:01.437377Z,rupamotion-image-cli,0.1.0,0,0,https://github.com/rupamotion/image,"Command-line image compressor and converter. Tiny, fast, private."
+2026-12-25T19:19:09.678407Z,transit-tcp,0.3.1,0,0,https://codeberg.org/tendulkar/transit,TCP transport for transit
+2026-12-25T19:19:19.696899Z,transit-tls,0.3.1,0,0,https://codeberg.org/tendulkar/transit,TLS (rustls) transport for transit
+2026-12-25T19:19:24.941613Z,transit-ws,0.3.1,0,0,https://codeberg.org/tendulkar/transit,WebSocket server transport for transit
+2026-12-25T19:19:28.080789Z,transit-tokio,0.3.1,0,0,https://codeberg.org/tendulkar/transit,Tokio runtime support for transit
+2026-12-25T19:19:51.356146Z,transit-ffi,0.3.1,0,0,https://codeberg.org/tendulkar/transit,uniffi bindings for transit clients
+2026-12-25T19:19:53.158748Z,agentstepcheck,0.1.0,0,0,https://github.com/SudathTennakoon/agentstepcheck,"Deterministic local tests for AI agent tool calls, arguments, execution order and budgets"
