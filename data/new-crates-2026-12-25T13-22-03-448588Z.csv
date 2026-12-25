@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T12:23:13.282332Z,gitignore-cli,0.1.0,0,0,https://github.com/d-daemon/gitignore-cli,Build .gitignore files from github/gitignore templates
+2026-12-25T12:23:17.358865Z,fast-text-vcs,0.9.7,0,0,https://github.com/Fast-Text-editor/Fast-text-editor,Version-control abstraction for Fast Text: Git and Jujutsu providers.
+2026-12-25T12:26:09.441966Z,reforge-dpkg-shlibdeps-roots,0.1.0,0,0,,"Trace Debian dpkg-shlibdeps staging root selection, RPATH origin expansion and host fallback across packages."
+2026-12-25T12:26:36.831652Z,events-io,0.7.1,0,0,https://github.com/jamesgober/events-io,"Event and task pipeline engine: durable ledger, ordered and DAG pipelines, task monitor with heartbeats, checkpoints and worker replacement, sagas, exactly-once effects, single process or remote work…"
+2026-12-25T12:29:40.108402Z,polypact,0.1.0,0,0,https://github.com/aita/polypact,"yacc-style parser generator: algebraic data types and typed actions -> parsers for Python, Go, Rust, C, C++, OCaml, TypeScript and Java"
+2026-12-25T12:30:04.122539Z,ant-trace,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"Shared substrate of the Ant field projects: the reason trace (Reason, Verdict and ByteRange)"
+2026-12-25T12:30:04.717167Z,ontologicant-core,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"OntologicAnt core: stable identifiers, relation types and provenance shared by the ontology tool crates"
+2026-12-25T12:30:05.919408Z,ontologicant-graph,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,OntologicAnt relation graph: a labelled directed multigraph with stable ids and a documented text serialisation
+2026-12-25T12:30:06.571215Z,ontologicant-identity,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"OntologicAnt identity: aliases, canonical ids, equivalence classes with merge, split and undo over an append-only operation log, and pluggable matchers"
+2026-12-25T12:30:07.702754Z,ontologicant-alignment,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"OntologicAnt alignment: correspondences (equivalent, narrower, broader, disjoint) between entities in two named graphs, proposed by name or stated by a person, accepted as a logged, undoable overlay…"
+2026-12-25T12:30:31.308509Z,chartmelogne-core,1.2.1,0,0,https://github.com/WTRMLNv1/ChartMelogne,"Core data structures, viewport, axes, and layout engine for the ChartMelogne financial charting library"
+2026-12-25T12:30:34.619229Z,chartmelogne-render,1.2.1,0,0,https://github.com/WTRMLNv1/ChartMelogne,"GPU-accelerated wgpu/WGSL renderer for ChartMelogne candlestick, line, volume, indicator, and marker charts"
+2026-12-25T12:30:38.133577Z,chartmelogne-slint,1.2.1,0,0,https://github.com/WTRMLNv1/ChartMelogne,Native desktop UI and standalone CLI for ChartMelogne built with Slint and wgpu
+2026-12-25T12:36:38.711499Z,reforge-dpkg-binnmu-versions,0.1.0,0,0,,Preview dpkg-gencontrol version substvars and the Source field for Debian binary-only rebuilds and version overrides.
+2026-12-25T12:37:50.011214Z,ontologicant-kinds,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"OntologicAnt kinds and relations: taxonomy closure, mereology with selectable axioms, declared relation properties and their closures"
+2026-12-25T12:41:15.526754Z,hexcomb-code,0.5.0,0,0,https://github.com/engrmnaveed/hexcomb,"Outlines, definitions, usages and syntax errors for Hexcomb"
+2026-12-25T12:42:24.24721Z,correlateops-laravel-rust,0.1.0,0,0,https://github.com/correlateops/laravel-rust,Self-hosted monitoring and incident management for Laravel Rust
+2026-12-25T12:43:05.364788Z,prepose-baozi,0.3.0,0,0,https://github.com/Latias94/prepose,Thin baozi-to-prepose-cook bridge for conditioning and converting baozi::Scene rigs and animations into RawSkeleton and RawClip.
+2026-12-25T12:43:28.781308Z,afterpose-baozi,0.3.0,0,0,https://github.com/Latias94/afterpose,"Thin baozi-to-afterpose bridge for conditioning and converting baozi::Scene rigs and VRM 0.x/1.0 avatars into afterpose skeletons, humanoids, spring bones, node constraints, and look-at configs."
+2026-12-25T12:47:07.79213Z,reforge-dpkg-abi-flags,0.1.0,0,0,,Preview Debian dpkg-buildflags time64 and large-file feature decisions and ABI-specific CPPFLAGS across 19 architectures.
+2026-12-25T12:47:45.992086Z,ontologicant-constraints,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"OntologicAnt constraints: disjointness, cardinality, domain and range, functional and inverse-functional checks over a graph and its taxonomy, each violation with reasons"
+2026-12-25T12:51:50.374916Z,pakt-spec,0.0.0-preview.2,0,0,https://github.com/ashes68/pakt,"PAKT-1 archive format primitives, constants, and validation"
+2026-12-25T12:52:14.524744Z,pakt-crypto,0.0.0-preview.2,0,0,https://github.com/ashes68/pakt,"PAKT-1 cryptographic primitives: key slots, AEAD, signatures, and FEC MACs"
+2026-12-25T12:52:28.228933Z,pakt-filters,0.0.0-preview.2,0,0,https://github.com/ashes68/pakt,PAKT-1 mandatory pre-compression filters
+2026-12-25T12:52:28.593237Z,networky-rs,0.1.0,0,0,https://github.com/cvanelteren/networky,"Compact, deterministic graph analysis: CSR networks, centralities, Leiden communities, flows and matchings"
+2026-12-25T12:52:29.534807Z,p2l-runtime,1.8.0,0,0,https://github.com/tsunehimatoi/p2l-runtime,"Plays .p2lrt rigs compiled by PSD2Live (with an optional cubism-host layer for .moc3 / .model3.json via user-supplied Live2DCubismCore): deformation, physics and clips, with a unified C ABI."
+2026-12-25T12:52:41.368701Z,hyperlane-plugin-csrf,24.3.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-allocation, constant-time CSRF protection middleware plugin for the Hyperlane framework featuring Fetch Metadata (Sec-Fetch-Site/Origin/Referer) O(1) guards, HKDF-HMAC-SHA256 signed double-sub…"
+2026-12-25T12:52:52.825355Z,pakt-engine,0.0.0-preview.2,0,0,https://github.com/ashes68/pakt,"PAKT-1 archive engine: read, verify, pack, extract, sign, repair, and rekey Pakt archives"
+2026-12-25T12:52:54.220748Z,networky-hyper,0.1.0,0,0,https://github.com/cvanelteren/networky,"Compact, deterministic hypergraphs and higher-order network algorithms for networky"
+2026-12-25T12:53:13.544071Z,networky-io,0.1.0,0,0,https://github.com/cvanelteren/networky,"Graph reading and writing for networky across 11 formats, without external parser crates"
+2026-12-25T12:53:31.981771Z,networky-layout,0.1.0,0,0,https://github.com/cvanelteren/networky,Deterministic 2D and 3D graph layout algorithms and layout quality metrics for networky
+2026-12-25T12:57:38.893159Z,reforge-dpkg-repro-flags,0.1.0,0,0,,"Explain missing Debian dpkg-buildflags prefix maps, identify rejected build path bytes and preview reproducibility flags."
+2026-12-25T12:57:47.892941Z,ontologicant-pack,0.1.1,0,0,https://github.com/ThinkersJournal/ontologicant,"OntologicAnt data-pack loading: constraint sets, graphs and identity logs read from a verified SemanticAnt data pack, each with its pack as the assertion source"
+2026-12-25T12:57:58.173005Z,hexcomb-tools,0.5.0,0,0,https://github.com/engrmnaveed/hexcomb,Talks to the languages' own tools for Hexcomb
+2026-12-25T13:05:42.928156Z,laravel-job-middleware,0.1.0,0,0,https://github.com/amjadiqbal/laravel-job-middleware,"Laravel's queue job middleware for Laravel Rust: WithoutOverlapping, RateLimited, ThrottlesExceptions, Skip and FailOnException, plus a Funnel that caps how many jobs of one kind run at once."
+2026-12-25T13:07:27.999277Z,laravel-prunable,0.1.0,0,0,https://github.com/amjadiqbal/laravel-prunable,"Laravel's Prunable and MassPrunable models for Laravel Rust: say which rows are stale on the model, and `model:prune` deletes them in chunks (--model, --except, --chunk, --pretend)."
+2026-12-25T13:08:13.361631Z,reforge-dpkg-list-table,0.1.0,0,0,,Render the dpkg-query --list ruler and aligned package rows from a small offline Debian amd64 inventory.
+2026-12-25T13:09:33.008253Z,inkfish,0.1.0-alpha.1,0,0,https://github.com/yexrob/inkfish,A framework for terminal apps whose content streams in and grows long
+2026-12-25T13:10:17.615733Z,idh-smc,0.1.0,0,0,https://github.com/YASSINE-azmi/IDH-SMC,"Deterministic high-density matrix codes: store bytes or lossless images in a printed code and read them back from photos, offline."
+2026-12-25T13:11:28.978027Z,bald-macho-icf-taken,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T13:12:01.34133Z,gravpath,1.1.0,0,0,https://github.com/autkuc/gravpath,Stable headless Rust library and CLI wrapper for agy (Google Antigravity CLI)
+2026-12-25T13:14:14.235877Z,pidstack,0.1.0,0,0,https://github.com/teruyamato0731/pidstack-rs,"Composable, allocation-free PID control for Rust"
+2026-12-25T13:16:12.547446Z,ip-x,0.3.0,0,0,https://github.com/pplmx/ip-x,"Network observability and diagnostics: DNS, TCP, TLS, HTTP/1.1, HTTP/2, HTTP/3/QUIC, route and repeated-probe probes with evidence-based diagnosis"
+2026-12-25T13:16:20.471422Z,lwm2m-core,0.1.0,0,0,https://github.com/noahdgrant/lwm2m-rs,"What an LwM2M client and server share: CoAP exchanges, paths and data formats. no_std, no I/O."
+2026-12-25T13:16:22.423038Z,lwm2m-client,0.1.0,0,0,https://github.com/noahdgrant/lwm2m-rs,"LwM2M client as a state machine: registration, bootstrap and the objects of a device. no_std, no I/O."
+2026-12-25T13:16:23.966527Z,lwm2m-server,0.1.0,0,0,https://github.com/noahdgrant/lwm2m-rs,"LwM2M server as a state machine: device registry, requests, observations and bootstrap. no_std, no I/O."
+2026-12-25T13:16:25.61074Z,lwm2m-embassy,0.1.0,0,0,https://github.com/noahdgrant/lwm2m-rs,LwM2M client for microcontrollers on Embassy: UDP sockets and timers. no_std.
+2026-12-25T13:16:26.244613Z,lwm2m-tokio,0.1.0,0,0,https://github.com/noahdgrant/lwm2m-rs,"LwM2M client and server on Tokio: sockets, timers and DTLS with pre-shared keys"
+2026-12-25T13:17:27.18374Z,crakit-core,0.1.0,0,0,https://github.com/Ellops/crakit,"SBOMs, release checks for the EU Cyber Resilience Act, and signed bundles for Rust projects"
+2026-12-25T13:17:29.919324Z,crakit-cli,0.1.0,0,0,https://github.com/Ellops/crakit,"Checks a Rust project before a release, makes its SBOM, and signs the result"
+2026-12-25T13:17:33.101956Z,kotomaki,0.0.1,0,0,https://github.com/ekicyou/kotomaki,言巻：テキストに注釈とスタイルを合成して組む日本語組版システム（開発中）
+2026-12-25T13:17:33.929039Z,kotomaki-core,0.0.1,0,0,https://github.com/ekicyou/kotomaki,日本語組版システム「言巻」の共通モデルと本文のパース（開発中）
+2026-12-25T13:17:34.735626Z,kotomaki-lsp,0.0.1,0,0,https://github.com/ekicyou/kotomaki,日本語組版システム「言巻」の LSP サーバー（開発中）
+2026-12-25T13:17:35.561452Z,kotomaki-rules,0.0.1,0,0,https://github.com/ekicyou/kotomaki,日本語組版システム「言巻」の注釈ルールの評価エンジン（開発中）
+2026-12-25T13:18:47.739296Z,reforge-dpkg-owner-pattern,0.1.0,0,0,,Match Debian dpkg-query -S file ownership patterns against offline installed path inventories.
+2026-12-25T13:18:56.377942Z,shipnotes,2.0.0-rc1,0,0,https://github.com/alexander-danilenko/shipnotes,"Release notes from git history, as Markdown or JSON, with optional Jira ticket status"
+2026-12-25T13:19:31.959601Z,amba-office-view,0.1.0,0,0,https://github.com/ltdangkhoa/amba-office,"Where a caret stands and where a key takes it, on the laid-out pages of a text document: hit test, steps by character, word, line and page, words, paragraphs and selections. No dependencies."
+2026-12-25T13:19:52.519832Z,amba-office-session,0.1.0,0,0,https://github.com/ltdangkhoa/amba-office,"Views of and safe writes to Office files for apps built on amba-office: open spreadsheets, one lock per file, atomic writes, and the ports an app implements (revisions, busy files, events)."
