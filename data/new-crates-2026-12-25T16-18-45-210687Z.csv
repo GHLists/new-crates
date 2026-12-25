@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T15:22:19.133192Z,backroom,0.5.0,0,0,https://github.com/tevkert/backroom,"Agent-native admin panel for Laravel Rust: one resource definition, six interfaces (web SPA, portals, AI assistant, JSON API, MCP, CLI)."
+2026-12-25T15:22:31.09345Z,backroom-cli,0.5.0,0,0,https://github.com/tevkert/backroom,Universal remote CLI for backroom admin panels (zero laravel-rust dependency).
+2026-12-25T15:23:41.614052Z,rado-editor,0.5.0,0,0,https://github.com/TahaHachana/rado,The editor of rado: build and debug web scraping bots beside the site in Chrome
+2026-12-25T15:23:54.406703Z,rustier_sys,0.2.0,0,0,https://github.com/helporme/rustier,Platform implementations and ABI support for Rustier.
+2026-12-25T15:24:04.661209Z,mulciber-shadow,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Shadows for Mulciber games: cascaded maps of a sun over an open world, and the shadows of what moves over baked light"
+2026-12-25T15:24:09.715122Z,mulciber-sky,0.1.1,0,0,https://github.com/fairhill1/mulciber,"Skies for Mulciber games: a live atmosphere with a moving sun, moon and stars, and HDR photo skies that light a bake"
+2026-12-25T15:26:18.26469Z,comfort,1.1.1,0,0,https://github.com/YanIanZ/Comfort,"Comfort Framework — lightweight, secure multiplayer game server engine and SDK"
+2026-12-25T15:30:51.81397Z,maptile-core,0.7.0,0,0,https://github.com/mapseekai/maptile-core,"Composable tile sources, dynamic GeoParquet tiling, caching, and map rendering"
+2026-12-25T15:31:21.946767Z,autosynth-audio,0.1.0,0,0,https://github.com/sit3kk/autosynth,"Offline modular synthesizer: JSON patches in, WAV files out. Rust library, command line and MCP server."
+2026-12-25T15:31:36.315143Z,teatro-conformance,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,The test suite every binding of teatro runs to show it hosts grains by the rules.
+2026-12-25T15:31:55.509761Z,teatro-etcd,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"Cluster directory for teatro silos, kept in etcd."
+2026-12-25T15:33:14.390896Z,hyperlane-plugin-feature-flags,24.4.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"A zero-allocation, lock-free snapshot Feature Flags & Progressive Rollout middleware plugin for the Hyperlane framework featuring deterministic XxHash3_64 basis-point sticky rollouts, independent mul…"
+2026-12-25T15:34:21.254606Z,nativeview-cargo,0.2.0,0,0,https://github.com/nativeview/nativeview,"Cargo workspace-root discovery and `--message-format=json` compiler-artifact extraction shared by the `nv` CLI, repo tooling, and integration tests."
+2026-12-25T15:36:53.726865Z,hiroshi,0.1.3,0,0,,A fun game where you guess what number the computer has chosen.
+2026-12-25T15:40:28.761986Z,egcpkg_dnd,0.6.1,0,0,https://github.com/March-mitsuki/egui_component,"Drag, drop and sort for egui_component, from Rust and from ECML templates."
+2026-12-25T15:40:36.298212Z,egcpkg_message_scroll,0.6.1,0,0,https://github.com/March-mitsuki/egui_component,"A chat for egui_component: a message list that follows the bottom, messages, bubbles and a composer, from Rust and from ECML templates."
+2026-12-25T15:40:42.532829Z,egcpkg_grid_layout,0.6.1,0,0,https://github.com/March-mitsuki/egui_component,"A grid of panels for egui_component that the user moves and resizes, from Rust and from ECML templates."
+2026-12-25T15:42:10.0947Z,teatro-tonic,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"gRPC links between teatro silos, on tonic."
+2026-12-25T15:44:38.649812Z,nativeview-macos-dmg-installer,0.2.0,0,0,https://github.com/nativeview/nativeview,"Single-sourced macOS double-click DMG self-installer: detects read-only DMG or App Translocation launches, copies the .app to /Applications (or ~/Applications), strips quarantine, relaunches, and det…"
+2026-12-25T15:44:59.338213Z,webp-turbo,0.1.0,0,0,https://github.com/scryer-media/webp-turbo,WebP encoding and decoding in Rust; a fork of image-webp that ports libwebp's encoder and focuses on speed and compression
+2026-12-25T15:45:01.629016Z,nativeview-widgets-macros,0.2.0,0,0,https://github.com/nativeview/nativeview,"Procedural macros (#[widget_action], #[widget_rpc]) for NV cross-platform widgets"
+2026-12-25T15:45:29.971126Z,nativeview-hybrid-web,0.2.0,0,0,https://github.com/nativeview/nativeview,"wasm32 runtime of generated `export_<module>_web_host!` bindings: JS host errors, one async token table, and JS value marshaling"
+2026-12-25T15:46:08.029537Z,nativeview-web-element,0.2.0,0,0,https://github.com/nativeview/nativeview,"Custom HTML and Web Component tag and attribute table (WebElement, WebElementAttrs) for Native View Engine."
+2026-12-25T15:46:31.662788Z,nativeview-web-delivery,0.2.0,0,0,https://github.com/nativeview/nativeview,"Shared web asset metadata, preload headers, and browser boot markup."
+2026-12-25T15:47:47.759375Z,nativeview-style-lower,0.2.0,0,0,https://github.com/nativeview/nativeview,"Turns utility classes into calls of nativeview-style builders, for the tw! and recipe! macros and for tools."
+2026-12-25T15:49:24.551452Z,tomocurator,0.1.0,0,0,https://github.com/elemeng/TomoCurator,CryoET Tilt Series Curator — Axum backend and embedded web UI for inspecting and curating cryo-ET tilt series
+2026-12-25T15:50:03.007894Z,seiva-core,0.6.0,0,0,https://github.com/ngolacloud/seiva,"The core of the Delonix Seiva framework: ports, wire contract, facade and event descriptors, and the in-memory test doubles. No I/O."
+2026-12-25T15:53:07.346742Z,teatro-turso,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"SQLite-backed store grains for teatro, built on turso"
+2026-12-25T15:55:15.348889Z,nativeview-web-pack,0.2.0,0,0,https://github.com/nativeview/nativeview,"Pure-Rust web asset packer: oxc ESM glue bundler and minifier, wasm-sort/wasm-opt post-processing, xxh64 content hashing, brotli/gzip precompression, and AssetManifest."
+2026-12-25T15:56:45.081627Z,xserver-core,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Folders and versions. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T15:56:45.678892Z,xserver-project,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Names and folders of linked projects. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T15:56:46.264598Z,xserver-service,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Background programs, ports and autostart. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T15:56:49.297998Z,nameplease,0.1.0,0,0,https://github.com/Scrawlee/nameplease,"Check and clean the names people show: real letters of every living script in, styled fonts, zalgo, emoji and invisible characters out."
+2026-12-25T15:56:49.340621Z,xserver-config,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Settings. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T15:56:50.047398Z,xserver-package,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Finds or downloads Apache and MariaDB. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T15:58:30.025932Z,transom-core,0.0.0,0,0,https://github.com/QaidVoid/transom,"The window management model of Transom, a Wayland compositor. This version reserves the name while the project is being built."
+2026-12-25T15:58:33.808343Z,transom-config,0.0.0,0,0,https://github.com/QaidVoid/transom,"Typed configuration, hooks and user layouts for Transom, a Wayland compositor. This version reserves the name while the project is being built."
+2026-12-25T15:58:37.406076Z,transom-ipc,0.0.0,0,0,https://github.com/QaidVoid/transom,"Message types and a client for controlling Transom, a Wayland compositor. This version reserves the name while the project is being built."
+2026-12-25T16:02:28.76766Z,xserver-database,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Runs MySQL, by way of MariaDB. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T16:03:30.705977Z,teatro-nats,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"Grain state, a message log, topics, a directory and silo links for teatro, on NATS."
+2026-12-25T16:05:12.829771Z,nativeview-inspector,0.2.0,0,0,https://github.com/nativeview/nativeview,Pure-spec visual layout inspector capability for Native View Engine
+2026-12-25T16:05:35.353853Z,quantaegis-rustls,0.1.0-alpha.0,0,0,https://github.com/PyRin-c/quantaegis-rustls,"Pure-Rust, QuantAegis-centered post-quantum CryptoProvider for rustls (TLS 1.3 & QUIC, pre-1.0)."
+2026-12-25T16:06:17.979087Z,laravel-rust-seo,0.1.0,0,0,https://github.com/hadikhanian/laravel-rust-seo,"Two-layer SEO metadata for Laravel for Rust: Meta tags, Open Graph, Twitter/X Cards, JSON-LD @graph, robots.txt AI crawler policy, XML sitemaps, and AI discovery (ARD, Agent Skills, WebMCP, llms.txt,…"
+2026-12-25T16:07:01.471901Z,deltajson-tui,0.1.0,0,0,https://github.com/dz3ai/deltajson,djdb - interactive debugger for deltajson streaming JSON parses
+2026-12-25T16:07:30.843493Z,entail-core,0.1.0,0,0,https://github.com/perara/entail,"Zero-dependency #![no_std] runtime types, const 320-bit MathInt, refinement types, and branded zero-cost slices for Entail"
+2026-12-25T16:07:31.052276Z,omprs-macros,1.0.0,0,0,https://github.com/uphokaew/omprs,Codegen for omprs
+2026-12-25T16:07:31.807907Z,entail-kernel,0.1.0,0,0,https://github.com/perara/entail,"Zero-dependency #![forbid(unsafe_code)] De Bruijn verification kernel (BvCircuit reference bit-blaster, text/binary LRAT checker, unbounded KernelInt)"
+2026-12-25T16:07:32.866682Z,entail-macros,0.1.0,0,0,https://github.com/perara/entail,"Ultra-lean procedural macros for Entail contracts, refinement types, invariants, and .entail_meta section emission"
+2026-12-25T16:07:55.9213Z,omprs-core,3.0.0,0,0,https://github.com/uphokaew/omprs,Core FFI bindings and Bevy runtime for omprs
+2026-12-25T16:08:27.828384Z,wesley-cli-canon,0.0.0,0,0,https://github.com/flyingrobots/wesley,Reserved namespace for Wesley CLI canonical wire format (real release coming in v0.4.0-alpha.3).
+2026-12-25T16:08:30.050776Z,wesley-bin,0.0.0,0,0,https://github.com/flyingrobots/wesley,Reserved namespace for the Wesley compiler CLI (real release coming in v0.4.0-alpha.3).
+2026-12-25T16:08:43.948702Z,omprs,3.0.0,0,0,https://github.com/uphokaew/omprs,Rust SDK for developing open.mp gamemodes
+2026-12-25T16:08:43.998498Z,entail,0.1.0,0,0,https://github.com/perara/entail,Sound formal & multi-architecture machine-code verification library for stable Rust
+2026-12-25T16:11:34.909656Z,bomalloc-core,0.4.0,0,0,https://github.com/project-trames/bomalloc,"Ownership-aware allocation from caller-supplied memory, without std or a bootstrap heap"
+2026-12-25T16:11:39.901745Z,bomalloc-ffi,0.4.0,0,0,https://github.com/project-trames/bomalloc,Prefixed C allocation API for bomalloc
+2026-12-25T16:12:29.714547Z,xserver-webserver,0.1.0,0,0,https://github.com/mohbasirudin/xserver-cli,"Runs Apache. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T16:12:51.713521Z,entail-circuit-check,0.1.0,0,0,https://github.com/perara/entail,Independent checks of Entail circuit transformations and counterexamples
+2026-12-25T16:13:40.770567Z,teatro-router,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"The border router of a teatro domain: sessions for untrusted peers, default deny, and pluggable authentication and authorisation."
+2026-12-25T16:15:15.226738Z,nativeview-accessibility-windows,0.2.0,0,0,https://github.com/nativeview/nativeview,Windows UI Automation (AccessKit) C-ABI bridge and NvSceneView mirror for hosts/windows-shell
+2026-12-25T16:16:39.982153Z,bald-layout-insert-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T16:16:40.006246Z,bald-output-growing-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T16:16:44.296499Z,bald-macho-output-early,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
