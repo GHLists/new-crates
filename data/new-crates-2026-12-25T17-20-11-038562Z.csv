@@ -1,0 +1,74 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T16:21:53.455417Z,rostfrei-discord,1.2.0,0,0,https://github.com/ynb-apt/rostfrei,"Rostfrei – a fast, privacy-friendly and unofficial Discord client for the desktop"
+2026-12-25T16:22:32.328334Z,xserver-gui,0.1.1,0,0,https://github.com/mohbasirudin/xserver-cli,"The icon by the clock. Part of xserver-cli, and not meant for use elsewhere."
+2026-12-25T16:23:05.918867Z,entail-spec,0.1.0,0,0,https://github.com/perara/entail,"Specification IR, .entail_meta object/rlib extractor, alpha-canonical BLAKE3 hashing, and Entail.lock manifest"
+2026-12-25T16:23:53.352311Z,teatro-router-certificate,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,The authentication plug of teatro-router for client certificates.
+2026-12-25T16:25:06.864743Z,transform-patch-maintainer,0.1.0,0,0,https://github.com/TejasPersonal/transform-patch-maintainer,Restorable file patch maintainer that reconciles transforms against snapshots and external edits with atomic writes
+2026-12-25T16:25:08.351756Z,thin-rust-hex,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"Strict hexadecimal (base16) reading and rendering: caller-buffer paths that allocate nothing, typed refusals with offsets, a digit reader and a 32-byte digest value"
+2026-12-25T16:25:13.771037Z,nativeview-paint-effects,0.2.0,0,0,https://github.com/nativeview/nativeview,Typed repeating background patterns and fade masks for NativeView.
+2026-12-25T16:25:17.257568Z,thin-rust-sha2,0.1.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,"SHA-224, SHA-256, SHA-384 and SHA-512 (FIPS 180-4), one-shot, streaming and in batches: no allocation, no dependency, hardware paths beside a portable one"
+2026-12-25T16:29:38.341189Z,niceasm,0.0.0,0,0,https://github.com/zetaloop/NiceASM,"Decode, edit, assemble and relocate x86 and Arm machine code"
+2026-12-25T16:31:10.78615Z,lazydeck,0.1.0,0,0,https://github.com/tacocat820/lazydeck,An iterator that returns random unique values in the range of 0..=n until there are none left
+2026-12-25T16:32:32.751781Z,xserver-cli,0.1.1,0,0,https://github.com/mohbasirudin/xserver-cli,"Run Apache and MySQL on your computer with one command, on Windows, macOS and Linux."
+2026-12-25T16:33:33.953178Z,entail-solver,0.1.0,0,0,https://github.com/perara/entail,Bit-vector COI/BitSim64/KnownBits/CDCL solver cascade and kernel-checked BLRAT proof cache for Entail
+2026-12-25T16:33:46.036095Z,fcg-primitives,0.14.0,0,0,https://github.com/TechDev009/fast-code-graph,"Zero-parser storage, mmap, atomic filesystem, byte-codec, and token-budgeting primitives."
+2026-12-25T16:33:48.311396Z,fcg-tree-sitter-blood,0.1.0,0,0,,Tree-sitter grammar for the Blood programming language (from anomalyco/tree-sitter-blood).
+2026-12-25T16:34:08.431414Z,teatro-router-jsonwebtoken,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,The authentication plug of teatro-router for JSON Web Tokens.
+2026-12-25T16:34:49.175639Z,visualblood,0.1.0,0,0,https://github.com/f-hq/visualblood,"Safe Rust interface to the Visual Blood VBA, VB6, and VBScript engine"
+2026-12-25T16:35:12.882438Z,nativeview-style-live,0.2.0,0,0,https://github.com/nativeview/nativeview,"Edited utility classes and style builder calls in a running nativeview app, without a compiler."
+2026-12-25T16:37:43.254227Z,mulciber-console,0.1.0,0,0,https://github.com/fairhill1/mulciber,"A dev console for Mulciber games: a table of commands with help and completion, history, scrollback, selecting, copying and pasting"
+2026-12-25T16:41:23.265272Z,muundo-tree-sitter-arkts,0.3.0-muundo.1,0,0,https://github.com/kionowo/muundo,"ArkTS grammar for tree-sitter, vendored by muundo with one grammar fix"
+2026-12-25T16:41:28.099404Z,muundo-tree-sitter-kotlin-ng,1.1.0-muundo.2,0,0,https://github.com/kionowo/muundo,"Kotlin grammar for tree-sitter, vendored by muundo with two scanner fixes"
+2026-12-25T16:41:32.042529Z,muundo-tree-sitter-typescript,0.23.2-muundo.1,0,0,https://github.com/kionowo/muundo,"TypeScript and TSX grammars for tree-sitter, vendored by muundo with one grammar fix"
+2026-12-25T16:41:36.624705Z,dwell-contract,0.1.0-alpha.1,0,0,https://github.com/aiyu-ayaan/Dwell,"The request that apps send to a Dwell server, and its answers. Used by the library dwell."
+2026-12-25T16:42:01.931505Z,dwell,0.1.0-alpha.1,0,0,https://github.com/aiyu-ayaan/Dwell,"Usage events, remote controls and feedback for a Dwell server that a company hosts itself. For desktop apps in Rust, Tauri among them."
+2026-12-25T16:42:16.436513Z,muundo-core,0.1.0,0,0,https://github.com/kionowo/muundo,"High-performance code analysis engine with tree-sitter parsing, call/dependency graphs, and architectural metrics"
+2026-12-25T16:42:50.674784Z,muundo-cli,0.1.0,0,0,https://github.com/kionowo/muundo,"Command-line interface to the muundo code-analysis engine: analyze, metrics, fragility, hotspots, and offline verification of a report against the sources it describes"
+2026-12-25T16:43:25.564727Z,makani,1.0.1,0,0,https://github.com/taza-ae/makani-rs,"Dubai Makani numbers to WGS 84 coordinates and back, offline, with MGRS zone 40R strings."
+2026-12-25T16:43:43.6639Z,nsh-opendal,0.0.1,0,0,https://github.com/Xuanwo/nsh-opendal,"Unified cloud and object storage for Native Shell (NSH) apps, powered by Apache OpenDAL (an nshm)."
+2026-12-25T16:44:04.966747Z,entail-vcgen,0.1.0,0,0,https://github.com/perara/entail,"Source-level Rust verification condition generator, source diagnostics, and neutral lowering traces for Entail"
+2026-12-25T16:44:22.008264Z,teatro-router-tonic,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"The gRPC border binding of teatro-router, for silos outside the domain."
+2026-12-25T16:50:35.604318Z,muundo-client,0.1.0,0,0,https://github.com/kionowo/muundo,Thin HTTP client for the muundo analysis server (muundo-server)
+2026-12-25T16:50:37.089946Z,prlane,0.1.0,0,0,https://github.com/Hiro-Chiba/prlane,Watch your GitHub pull requests on a terminal kanban board
+2026-12-25T16:51:43.861504Z,avif-turbo,0.1.0,0,0,https://github.com/scryer-media/avif-turbo,"AVIF still pictures in Rust, encode and decode; a fork of rav1e and rav1d cut down to what a still picture needs"
+2026-12-25T16:53:32.22867Z,tmeasy,0.1.0,0,0,https://github.com/YoungMoolahBaby/tmeasy,Rill's TMeasy handling tyre model with first-order tread relaxation dynamics
+2026-12-25T16:53:40.462066Z,cinders,0.1.0,0,0,https://github.com/cinders-rs/cinders,"Locked, guarded, then gone: runs code that handles secrets on memory of its own, and wipes the stack, registers and crash handlers after it."
+2026-12-25T16:54:36.682415Z,teatro-router-axum,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"The HTTP front-end of teatro-router, on axum, which terminates bearer tokens."
+2026-12-25T16:54:38.792Z,entail-analyses,0.1.0,0,0,https://github.com/perara/entail,"Specialized verification analyses (SC concurrency, bounded heap, checked Lean lemma import) for Entail"
+2026-12-25T16:55:49.567292Z,kachhimproto,0.1.0,0,0,,Core message definitions for kachhimproto.
+2026-12-25T17:00:38.982365Z,dth_class_macros,0.1.0,0,0,https://github.com/alexanderthegreat96/dth_class,Procedural macros behind the dth_class crate.
+2026-12-25T17:00:53.10579Z,dth_class,0.1.0,0,0,https://github.com/alexanderthegreat96/dth_class,"Class syntax for Rust: fields, visibility, defaults and a generated constructor."
+2026-12-25T17:03:04.45631Z,zhiyu-ui,0.1.1,0,0,https://github.com/Lemonjuicegit/Zhiyu,JetBrains-style UI component library for gpui-kit desktop applications
+2026-12-25T17:04:30.706783Z,ferrosql-base,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"errors, helpers, trie and time of the sqlglot port"
+2026-12-25T17:04:33.406541Z,ferrosql-tokenizer,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"the sqlglot tokenizer, ported"
+2026-12-25T17:04:36.689716Z,ferrosql-sql,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"sqlglot tree, dialects, parser and generator, ported"
+2026-12-25T17:04:39.528678Z,ferrosql-analysis,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"sqlglot lineage, diff, anonymize and serde, ported"
+2026-12-25T17:04:40.143162Z,ferrosql-optimizer,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"sqlglot optimizer rules, ported"
+2026-12-25T17:04:47.719741Z,teatro-embassy,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,Embassy binding and no_std system grains for teatro silos.
+2026-12-25T17:05:05.873968Z,entail-binary,0.1.0,0,0,https://github.com/perara/entail,"Six-architecture BinIR machine equivalence, ISA decoders, reference checks, and SMT/SAT bridges for Entail"
+2026-12-25T17:07:08.80625Z,dbmcp-backend,0.0.0,0,0,https://github.com/haymon-ai/dbmcp,Code every dbmcp SQL backend shares
+2026-12-25T17:07:11.958943Z,receiptedit,1.0.0,0,0,https://github.com/receiptedit/receiptedit-rust,"Receipt maker and invoice generator API client for ReceiptEdit: make receipts and invoices as PDF or PNG, work out totals, and look up US sales tax by ZIP code or state plus VAT and GST rates."
+2026-12-25T17:07:51.809478Z,ferrosql-executor,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"sqlglot planner and executor, ported"
+2026-12-25T17:11:45.879156Z,gpui-luma-l10n,3.0.0,0,0,https://github.com/gpui-luma-dev/gpui-luma,Fluent localization and locale handling for GPUI-Luma
+2026-12-25T17:14:13.063813Z,oficrab-core,0.1.0,0,0,,"Document models, units, limits and diagnostics shared by the Oficrab crates"
+2026-12-25T17:14:16.072386Z,oficrab-net,0.1.0,0,0,,Runs the neural networks that read text for Oficrab
+2026-12-25T17:14:23.469341Z,oficrab-calc,0.1.0,0,0,,Evaluates formulas and number formats of workbooks for Oficrab
+2026-12-25T17:14:26.454903Z,oficrab-csv,0.1.0,0,0,,Reads tables in text files for Oficrab
+2026-12-25T17:14:31.858233Z,oficrab-embed,0.1.0,0,0,,"Tells for Oficrab what texts are about, as vectors that can be compared"
+2026-12-25T17:14:58.291739Z,teatro-serde,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,A codec for teatro over any serde format
+2026-12-25T17:15:01.606983Z,gaussamer-types,0.1.0,0,0,https://github.com/SConsul/gaussamer,Core gaussian splat data types for gaussamer
+2026-12-25T17:15:10.993832Z,spz4,0.1.0,0,0,https://github.com/SConsul/spz,Encoder and streaming decoder for the SPZ v4 gaussian splat format
+2026-12-25T17:15:21.351502Z,pspz,0.1.0,0,0,https://github.com/SConsul/pspz,"Progressive, tiered gaussian splat codec built on SPZ v4"
+2026-12-25T17:15:44.579723Z,opencde,0.1.0,0,0,https://github.com/Apibim-com/opencde-rs,"Types, validation and query parsing for the buildingSMART openCDE APIs: Foundation, Documents and BCF"
+2026-12-25T17:16:07.870336Z,entail-translation,0.1.0,0,0,https://github.com/perara/entail,Independent typed MIR-to-obligation translation validation for Entail
+2026-12-25T17:16:25.890117Z,bald-elf-replace-settled-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T17:16:27.472983Z,gaussamer-gpu-sort,0.1.0,0,0,https://github.com/SConsul/gaussamer,GPU radix sort for wgpu without subgroup operations
+2026-12-25T17:16:27.757576Z,gaussamer-io,0.1.0,0,0,https://github.com/SConsul/gaussamer,"Gaussian splat loaders for PLY, .splat, SPZ v4 and PSPZ"
+2026-12-25T17:16:29.348092Z,bald-elf-replace-unprovided,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T17:16:32.458495Z,bald-gnu-property-fold,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T17:16:36.840679Z,bald-input-cache-patch-plan,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T17:16:39.996269Z,bald-layout-dyn-overrides,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T17:17:24.771109Z,buddy-cli,0.1.0,0,0,https://github.com/JinyangWang27/buddy,A terminal pet that shows which of your Claude Code and Codex sessions is waiting for you
+2026-12-25T17:18:16.250515Z,fair-shake,0.1.0,0,0,https://github.com/SuperInstance/fair-shake,"Fair, auditable selection: unbiased shuffling and integer-weighted picks, verifiable with commit-reveal"
+2026-12-25T17:18:18.694405Z,tack-and-tell,0.1.0,0,0,https://github.com/SuperInstance/tack-and-tell,"An append-only, hash-linked ledger of observations (tacks) and the tells they add up to"
+2026-12-25T17:20:03.295327Z,ferrosql-core,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,sqlglot ported to Rust: the ferrosql-* crates under one name
