@@ -1,0 +1,59 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T14:22:26.476813Z,buildclue,0.1.0,0,0,https://github.com/Scrawlee/buildclue,"Finds how to build a web project: framework, install and build commands, output folder, Node version"
+2026-12-25T14:24:23.097264Z,lns-build-contexts-contract,0.146.0,0,0,https://github.com/lensapp/lens-sandbox,"The build contexts that a client sends a fleet of the LNS Fleet API before a create builds its image from one: the types, the operations, and the port of who keeps them"
+2026-12-25T14:24:23.381336Z,lns-documents-contract,0.146.0,0,0,https://github.com/lensapp/lens-sandbox,"The document of a sandbox in the LNS Fleet API: what a fleet keeps of it, its change, its upgrade and where each entry came from, the operations, and the ports of who keeps, changes and upgrades it"
+2026-12-25T14:24:53.209638Z,binforge-format,1.1.0,0,0,https://github.com/Enotkiller/binforge,"Binary format specification (BFRG v2), headers, table view, and Encode/Decode traits for BinForge"
+2026-12-25T14:25:26.624332Z,orlog,0.1.0,0,0,https://github.com/DuanTranHuy/orlog,"A segmented write-ahead log of framed byte records, with strict recovery."
+2026-12-25T14:26:11.275316Z,binforge-cli,1.1.0,0,0,https://github.com/Enotkiller/binforge,"Command-line interface for creating, inspecting, extracting, and verifying BinForge (.bfrg) archives"
+2026-12-25T14:26:28.791834Z,comfort-storage,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Lock-free-across-await storage interfaces, idempotent economy ledger, authorization audit, and SHA-256 WAL crash recovery for Comfort Framework"
+2026-12-25T14:28:18.723701Z,quotanap,0.4.1,0,0,https://github.com/oranmcclintock/quotanap,Quota-aware checkpoint-and-sleep supervisor for Antigravity CLI (agy)
+2026-12-25T14:30:07.098532Z,lns-moves-contract,0.146.0,0,0,https://github.com/lensapp/lens-sandbox,"A move of a sandbox into a fleet of the LNS Fleet API: what the fleet holds of it, the answers to its secrets, what it hands over and back, the operations, and the ports of who receives, separates an…"
+2026-12-25T14:34:27.110209Z,fastlsp,0.7.0,0,0,https://github.com/capysys/fastlsp,"Persistent, sub-50ms polyglot LSP daemon and MCP server for coding agents."
+2026-12-25T14:35:16.346494Z,vaidcord-transport,1.0.0-rc.1,0,0,,VaidCord local REST transport for Shadowsocks and scoped DNS
+2026-12-25T14:36:16.387525Z,comfort-adapter-sqlite,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,Bundled WAL-mode SQLite persistence and atomic economy adapter for Comfort Framework
+2026-12-25T14:37:27.803338Z,hworks-macros,0.1.0,0,0,https://github.com/cjs0h/HWorks,The attributes of the hworks web framework; use them through the hworks crate
+2026-12-25T14:37:30.517149Z,hworks,0.1.0,0,0,https://github.com/cjs0h/HWorks,A web framework on axum and tokio where every endpoint is one type with its own request and response
+2026-12-25T14:37:34.461938Z,cargo-hworks,0.1.0,0,0,https://github.com/cjs0h/HWorks,The cargo hworks command: creates projects for the hworks web framework and writes their code
+2026-12-25T14:37:57.800347Z,vaidcord-dave,0.2.1-vc.1,0,0,https://github.com/VAIPROG/vaidcord,A Rust implementation of Discord Audio & Video End-to-End Encryption (DAVE) Protocol
+2026-12-25T14:46:16.885931Z,comfort-adapter-postgres,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,Async PostgreSQL persistence and deadlock-free double-entry economy adapter for Comfort Framework
+2026-12-25T14:47:20.774266Z,kizzasi-embedded,0.2.4,0,0,https://cooljapan.tech/license/kizzasi/,"Mamba and S4D state space layers for microcontrollers: no_std, with or without an allocator"
+2026-12-25T14:49:55.656286Z,teatro-core,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"The traits of teatro's grains and messages, on which its other crates build."
+2026-12-25T14:50:01.439945Z,teatro-macros,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,The procedural macros of teatro.
+2026-12-25T14:50:08.237906Z,teatro-system,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"The messages and interfaces of teatro's system grains, such as reminders and stores."
+2026-12-25T14:50:12.78975Z,teatro,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"Virtual grains, one actor model from a cloud cluster to a microcontroller."
+2026-12-25T14:50:21.489393Z,teatro-test,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,Run one grain's turns against a scripted context
+2026-12-25T14:56:16.633243Z,comfort-engine,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Authoritative tick runtime, chunked world state, spatial interest grid, AABB collision, inventory, typed commands, dialog DSL, events, and quests for Comfort Framework"
+2026-12-25T14:57:55.265983Z,hopdesk-core,0.3.0,0,0,https://github.com/bahdotsh/hopdesk,"hopdesk's decisions: who has control, where the screens stand and what a key means, with no input or output"
+2026-12-25T14:57:56.909273Z,hopdesk-net,0.3.0,0,0,https://github.com/bahdotsh/hopdesk,"hopdesk's networking: finds, links and reaches your other devices on the Offline Protocol SDK"
+2026-12-25T14:57:57.238933Z,hopdesk-platform,0.3.0,0,0,https://github.com/bahdotsh/hopdesk,"hopdesk's view of one computer: its keyboard, mouse, screens and clipboard on macOS, Windows and Linux"
+2026-12-25T14:57:58.80551Z,hopdesk,0.3.0,0,0,https://github.com/bahdotsh/hopdesk,"A software KVM: one keyboard and mouse for all your computers, over your own network"
+2026-12-25T14:59:11.596401Z,cantrips-synth,0.1.0,0,0,https://github.com/signalsandsorcery/cantrips-audio-dsp,"A kit for building a synthesizer: you write one voice, the kit makes it an instrument. Oscillator, noise, filter, envelope, LFO, glide, and a frame that plays chords without clicks"
+2026-12-25T14:59:17.423242Z,scriptorium-flac,0.3.1,0,0,https://github.com/signalsandsorcery/scriptorium-audio-media,"Reads FLAC with 1 to 8 channels of 4 to 24 bits, from any frame, and writes 16 and 24-bit stereo, with no dependencies and no unsafe code"
+2026-12-25T14:59:28.527122Z,scriptorium-midi,0.3.0,0,0,https://github.com/signalsandsorcery/scriptorium-audio-media,"Reads and writes standard MIDI files: notes, tempo, meter, names and controllers, in whole ticks (no dependencies, no unsafe code)"
+2026-12-25T15:00:31.50873Z,teatro-postcard,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,The postcard codec for teatro
+2026-12-25T15:01:10.800343Z,auth-otp,0.1.0,0,0,https://github.com/hoseinrza/auth-otp,"Username/password authentication with TOTP, one-time codes, Argon2 hashing, and built-in rate limiting."
+2026-12-25T15:01:36.98809Z,faultline-queue,0.1.0,0,0,https://github.com/EffortlessMetrics/faultline-rs,"Merge-queue diagnosis, recovery planning, and verification controller for faultline"
+2026-12-25T15:02:09.617494Z,runepact-reader,0.1.0,0,0,https://github.com/signalsandsorcery/runepact-contract,"Reads a whole .sasplay song: checks the archive, every hash and every join, and decodes the audio."
+2026-12-25T15:02:14.096656Z,leyline-notes,0.6.0,0,0,https://github.com/signalsandsorcery/leyline-audio-graph,"A standard note event for leyline graphs, so nodes from different authors interoperate."
+2026-12-25T15:03:03.026488Z,tells,0.1.0,0,0,https://github.com/Kodylow/tells,"Points at the phrases professional editors change most in AI drafts, and checks that an edit kept the facts."
+2026-12-25T15:05:13.116789Z,waif,0.4.1,0,0,https://github.com/Cosmius/waif,A file-backed workflow for AI-assisted development tasks.
+2026-12-25T15:06:16.736853Z,comfort-adapter-lua,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Capability-sandboxed gameplay scripting adapter with instruction fuel, memory ceilings, and optional Roblox Luau VM for Comfort Framework"
+2026-12-25T15:08:31.307864Z,tensa-metal-build,0.8.0,0,0,https://github.com/tyrchen/tensa,Zero-dependency build-script helper for AOT-compiling multi-tier Apple Metal (.metal -> .metallib) compute shaders
+2026-12-25T15:08:43.248455Z,tensa-ops,0.8.0,0,0,https://github.com/tyrchen/tensa,"Shared cross-model Metal 2/3/4 and CUDA compute kernels (BF16/FP32 GEMV/GEMM/NAX, affine Q4/Q8, norms, embeddings, activations) for Tensa"
+2026-12-25T15:09:10.341039Z,tinyship,0.1.0,0,0,https://github.com/riya-amemiya/tinyship,"Small shell prompt for fish and zsh that reads starship.toml, without dependencies"
+2026-12-25T15:10:47.370938Z,teatro-silo,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,"Executor-agnostic silo engine for teatro: activations, turns and routing."
+2026-12-25T15:11:00.262559Z,wijk,0.1.0,0,0,https://github.com/hpb-htw/ijkw,Quaternions in Rust with WebAssembly bindings
+2026-12-25T15:14:44.737275Z,playact2-metrics,0.0.11,0,0,https://github.com/hushink/playact2,Prometheus/OpenMetrics-style metrics observer for playact2 behavior trees
+2026-12-25T15:15:25.717615Z,tinker-payments,0.1.0,0,0,https://github.com/Tinker-Digital-Ltd/tinker-payments-rust-sdk,"Tinker Payments SDK: payments, refunds, payouts, subscriptions and signed webhooks"
+2026-12-25T15:15:36.728343Z,playact2-testkit,0.0.11,0,0,https://github.com/hushink/playact2,Deterministic test harness and scripted nodes for playact2 behavior trees
+2026-12-25T15:15:54.131264Z,playact2-visualizer-multi,0.0.11,0,0,https://github.com/hushink/playact2,Multi-tree browser visualizer observer for playact2
+2026-12-25T15:15:57.94056Z,playact2-watch,0.0.11,0,0,https://github.com/hushink/playact2,Polling file watcher and hot-reload helper for playact2 XML/config tree definitions
+2026-12-25T15:16:18.784352Z,comfort-adapter-wasm,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Capability-sandboxed WebAssembly (wasmi) plugin runtime with instruction fuel, linear memory ceilings, and deny-by-default imports for Comfort Framework"
+2026-12-25T15:17:25.906836Z,gnaw-lib-macros,0.1.0,0,0,,The macros the gnaw task crates use.
+2026-12-25T15:17:28.180531Z,gnaw-lib,0.1.0,0,0,,The library the gnaw CLI and gnaw task crates uses.
+2026-12-25T15:17:30.741877Z,gnaw-cli,0.1.0,0,0,,The CLI for the gnaw build system.
+2026-12-25T15:17:31.400496Z,gnaw-example,0.1.0,0,0,,A example build system setup for gnaw.
+2026-12-25T15:18:59.780324Z,keygu,0.1.0,0,0,https://github.com/specta-rs/keygu,Hardware-held P-256 keys for DPoP: Secure Enclave and TPM 2.0
+2026-12-25T15:21:00.679017Z,teatro-tokio,0.1.0,0,0,https://github.com/Altair-Bueno/teatro,Tokio binding and reminder grains for teatro silos.
+2026-12-25T15:21:06.684895Z,backroom-macros,0.5.0,0,0,https://github.com/tevkert/backroom,"Procedural macros for backroom: #[derive(Admin)], #[backroom::resource], #[backroom::action], #[backroom::widget]."
+2026-12-25T15:21:38.848152Z,soroban-client-macros,0.8.0,0,0,https://github.com/rahul-soshte/rs-soroban-client,Offline SEP-48 RPC binding macros for soroban-client
