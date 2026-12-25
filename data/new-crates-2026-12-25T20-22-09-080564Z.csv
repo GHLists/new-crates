@@ -1,0 +1,67 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T19:22:00.785342Z,retex-flow,2.12.1,0,0,https://gitlab.com/severin-lemaignan/retex,"The model of a text document that retex's ODT, DOCX, HTML, EPUB and Markdown outputs share"
+2026-12-25T19:22:05.140423Z,retex-pdf-reader,2.12.1,0,0,https://gitlab.com/severin-lemaignan/retex,"Reads PDF files for retex: cross-reference data, objects, stream filters, pages and their boxes"
+2026-12-25T19:23:11.097785Z,bald-macho-name-map,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T19:23:49.25618Z,axonr,0.2.0,0,0,https://github.com/kreivetech/axonr,"Memory-efficient neural model training library in Rust for training capable models on CPUs, iGPUs, and consumer GPUs without datacenter hardware."
+2026-12-25T19:26:07.024365Z,nonzero-duration,0.1.0,0,0,https://github.com/MOZGIII/nonzero-duration,A duration that is never zero.
+2026-12-25T19:26:28.039424Z,oficrab-xls,0.1.0,0,0,,Reads the binary workbooks of Excel 97 to 2003 for Oficrab
+2026-12-25T19:26:42.296226Z,nativeview-layout-yoga,0.2.0,0,0,https://github.com/nativeview/nativeview,Real React Native Yoga C++20 LayoutEngine implementation for native-view-engine
+2026-12-25T19:26:55.371455Z,hexcomb-tables,0.8.0,0,0,https://github.com/engrmnaveed/hexcomb,What Hexcomb and its reader for databases and spreadsheets say to each other
+2026-12-25T19:27:08.844417Z,protoc-rs-csharp-generator,0.0.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Generates the same C# code as protoc, for protoc-rs"
+2026-12-25T19:27:25.308235Z,ailee-verify,1.0.0,0,0,https://github.com/dfeen87/AILEE-Runtime-Protocol,Standalone independent Rust verifier and conformance runner for AILEE Runtime Protocol Wire Spec v1
+2026-12-25T19:27:30.514625Z,amun,0.1.0,0,0,https://github.com/dualys/amun,name
+2026-12-25T19:29:31.67723Z,transit-wasm,0.3.1,0,0,https://codeberg.org/tendulkar/transit,Browser (wasm-bindgen) bindings for transit clients
+2026-12-25T19:32:56.193193Z,mascaron,0.1.0,0,0,https://github.com/nullkelvin/mascaron,"A living face made of dots for egui, iced, Slint or any pixel buffer"
+2026-12-25T19:33:24.94118Z,mascaron-egui,0.1.0,0,0,https://github.com/nullkelvin/mascaron,An egui widget that shows a living face made of dots
+2026-12-25T19:33:40.442369Z,openkeri-tsp,0.1.0,0,0,https://github.com/bizarc/openkeri,"Messages of the Trust Spanning Protocol (Trust over IP, Release 1.0) between identifiers: direct messages, made and opened, for KERI identifiers with several keys and for did:peer:4."
+2026-12-25T19:33:48.493309Z,mascaron-iced,0.1.0,0,0,https://github.com/nullkelvin/mascaron,An iced widget that shows a living face made of dots
+2026-12-25T19:34:10.95779Z,mascaron-maker,0.1.0,0,0,https://github.com/nullkelvin/mascaron,Turn a portrait photo into an animated 3D face made of dots
+2026-12-25T19:34:15.779617Z,oficrab,0.1.0,0,0,,"Native document conversion to PDF and plain text: DOCX, DOC, XLSX, XLS, PPTX, PPT, ODS, CSV, scanned PDF files and pictures"
+2026-12-25T19:34:23.236535Z,waywi-wayland,0.4.2,0,0,https://github.com/sinavarasina/waywi,"Wayland client, seat and surface management, SHM pools, and protocol extensions for waywi"
+2026-12-25T19:34:36.361333Z,rightkit-content-views,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Remote pages as child web views of a Tauri window: bounds, per-slot profiles, origin rule, popups, no app capability."
+2026-12-25T19:35:10.005545Z,waywi-runtime,0.4.2,0,0,https://github.com/sinavarasina/waywi,"MVU runtime, calloop event loop, headless harness, subscriptions, and effects for waywi"
+2026-12-25T19:37:01.01491Z,piqueld-build,0.2.0,0,0,https://github.com/sourceorigin-dev/piqueld,Nested Cargo builds and migration checks for the build scripts of piqueld's crates
+2026-12-25T19:37:07.690987Z,piqueld-config,0.2.0,0,0,https://github.com/sourceorigin-dev/piqueld,"Configuration, DNS provider accounts, state directories and local API clients of the piqueld daemon"
+2026-12-25T19:37:08.427873Z,piqueld-docker,0.2.0,0,0,https://github.com/sourceorigin-dev/piqueld,Docker Engine and Swarm boundary of the piqueld daemon
+2026-12-25T19:37:09.205123Z,piqueld-store,0.2.0,0,0,https://github.com/sourceorigin-dev/piqueld,"Control-plane state of the piqueld daemon: SQLite persistence, command acceptance and secret encryption"
+2026-12-25T19:37:16.433784Z,protoc-rs-java-generator,0.0.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Generates the same Java code as protoc, for protoc-rs"
+2026-12-25T19:37:42.715486Z,rightkit-media-library,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Media library on SQLite: opened-history, watchlist, playback progress and unified search with optional TMDB watch providers."
+2026-12-25T19:39:12.521372Z,tertium-macros,0.1.0,0,0,https://github.com/Pettibyte/tertium,Procedural macros generating compiler contracts and typed session registrations for Tertium.
+2026-12-25T19:39:33.531551Z,rightkit-mpv,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"mpv as a supervised helper process over a private JSON IPC channel with a typed command set, and the Windows child window it renders into."
+2026-12-25T19:39:33.874449Z,tertium-session,0.1.0,0,0,https://github.com/Pettibyte/tertium,One owner-thread session per app instance: shared event decoder and ordered A2UI batches for native and Web bridges.
+2026-12-25T19:39:47.271913Z,tertium-control-macros,0.1.0,0,0,https://github.com/Pettibyte/tertium,Derive macro translating named Rust fields into typed A2UI catalog entries.
+2026-12-25T19:39:58.83166Z,tertium,0.1.0,0,0,https://github.com/Pettibyte/tertium,Typed page controllers for Tertium apps.
+2026-12-25T19:40:06.43489Z,tertium-controls,0.1.0,0,0,https://github.com/Pettibyte/tertium,Declare portable controls and export one A2UI catalog per package.
+2026-12-25T19:41:51.61325Z,rightkit-stremio,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"Neutral parts of a Stremio add-on client: bounded public-web requests, add-on URL rules, typed stream candidates and the account key in the OS credential store"
+2026-12-25T19:42:36.947816Z,unworm,0.0.1,0,0,,Local-only incident kit for developer machines hit by credential-stealing supply-chain worms. First command: a read-only credential inventory.
+2026-12-25T19:44:46.697876Z,oficrab-cli,0.1.0,0,0,,Command-line document converter
+2026-12-25T19:45:52.013816Z,graphlink-speech,0.3.5,0,0,https://github.com/chedim/graphlink,"graphlink-speech: the room's speaker as a peer: the seat creates a Say entity with the words and a voice, the peer speaks it and shows how it went on the entity"
+2026-12-25T19:45:52.793643Z,graphlink-voice,0.3.5,0,0,https://github.com/chedim/graphlink,"graphlink-voice: the room's microphone as a peer: voice activity and speech to text on the machine, the words as entities"
+2026-12-25T19:47:11.439572Z,nativeview-lottie,0.2.0,0,0,https://github.com/nativeview/nativeview,"Declarative Lottie vector animation table (nv.lottie), Lottie JSON parser, flat FlatResource asset, zero-alloc frame evaluator, and view modifiers."
+2026-12-25T19:47:21.975698Z,protoc-rs-kotlin-generator,0.0.0,0,0,https://github.com/Shuozeli/protobuf-rs,"Generates the same Kotlin code as protoc, for protoc-rs"
+2026-12-25T19:49:30.075393Z,thaum-macros,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,"Procedural macros for typed quantity spaces, rates and linear maps in thaum"
+2026-12-25T19:49:30.805757Z,thaum-model,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,"Coordinate spaces, state increments, rates and checked linear maps"
+2026-12-25T19:49:33.498288Z,thaum-core,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,Typed physical quantities with readable arithmetic and unit-aware input
+2026-12-25T19:49:35.5245Z,thaum-autodiff,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,Typed forward-mode differentiation and finite differences for physical models
+2026-12-25T19:49:36.190756Z,thaum-signals,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,"Logarithmic levels, noise densities and temperature coefficients for thaum"
+2026-12-25T19:50:56.59982Z,tertium-compiler,0.1.0,0,0,https://github.com/Pettibyte/tertium,"Tertium compiler, ttm: scaffold, check, and build Tertium apps for Web and native targets."
+2026-12-25T19:53:45.085214Z,rightkit-stream-server,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Supervisor and lease client for an on-demand loopback stream-server sidecar that the application supplies.
+2026-12-25T19:58:00.478379Z,nativeview-math,0.2.0,0,0,https://github.com/nativeview/nativeview,"Standalone pure-Rust LaTeX math parser, spoken-text accessibility label generator, TeX box/SVG renderer, and declarative NativeView MathView component."
+2026-12-25T20:00:00.403061Z,format198x-commodore-amiga-amos,0.1.0,0,0,https://github.com/format198x/format198x,"Saved AMOS programs — dependency-free splitting into header, tokenised body and banks."
+2026-12-25T20:00:24.009863Z,tinifly,1.0.0,0,0,https://github.com/samuelcolvin/tinifly,"Make PNG and JPEG files smaller, in place, without a web service"
+2026-12-25T20:01:27.448594Z,thin-rust-crc32,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-crc32; the first usable version is 0.1.0
+2026-12-25T20:01:33.012339Z,thin-rust-xxh64,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-xxh64; the first usable version is 0.1.0
+2026-12-25T20:01:38.993665Z,thin-rust-fnv,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-fnv; the first usable version is 0.1.0
+2026-12-25T20:01:45.273534Z,thin-rust-mix,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-mix; the first usable version is 0.1.0
+2026-12-25T20:01:51.376031Z,thin-rust-deflate,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-deflate; the first usable version is 0.1.0
+2026-12-25T20:02:17.343523Z,subnetz,0.0.1,0,0,https://github.com/bayramkotan/subnetz,"IPv4 addressing and subnetting engine that explains itself: inspect, split, VLSM, summarise, route lookup, lessons and practice"
+2026-12-25T20:03:43.661814Z,xconn-cluster,0.11.0,0,0,https://github.com/xconnio/xconn,Wire protocol for links between routers in an xconn cluster
+2026-12-25T20:08:41.684363Z,hyperlane-plugin-load-shed,24.7.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Ultra-fast CoDel (Controlled Delay) and priority-aware deterministic RED adaptive load shedding middleware for Hyperlane with lock-free sojourn-time control, priority-class progressive shedding, RAII…"
+2026-12-25T20:08:42.278553Z,wt-worktree,0.1.0,0,0,https://github.com/tdi/wt,A fast git worktree manager CLI
+2026-12-25T20:12:51.601998Z,eloui_lucide_icons,0.1.0,0,0,https://github.com/werickdasilva/eloui_lucide_icons,"Lucide icon source adapter for eloui, built on lucide-static-svg."
+2026-12-25T20:14:00.664416Z,fincalc,0.1.0,0,0,https://github.com/redfox-ac/fincalc,"Evaluates text expressions for financial calculations, avoiding floating-point errors"
+2026-12-25T20:14:22.402246Z,thaum-arrays,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,"Runtime vectors, matrices and strided views for typed physical quantities"
+2026-12-25T20:14:23.072335Z,thaum-tables,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,Unit-aware curves and rectilinear maps with derivatives
+2026-12-25T20:16:07.72052Z,preset-image,0.1.0,0,0,https://github.com/preset-nz/packages,"Pictures for the preset.nz desktop apps: one EXR with a picture, its masks and its depth, and reading PNG and JPEG files."
+2026-12-25T20:20:02.063558Z,agentgate-connect,1.0.0,0,0,https://github.com/bdbrown4/agentgate,"Native Rust gateway for MCP, WebMCP and A2A with Axum, private tool servers and AgentGate Doctor"
+2026-12-25T20:20:03.513391Z,thaum-interval,0.1.0,0,0,https://github.com/witchcraft-eda/thaum,Outward-rounded intervals and certified bounds for physical quantities
