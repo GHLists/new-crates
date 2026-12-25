@@ -1,0 +1,51 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T17:21:06.619323Z,katokbridge,0.2.0,0,0,https://github.com/elfenomenokim/katokbridge,"Let Claude and other AI agents read your KakaoTalk: MCP server and CLI for the app on your own Windows PC, Mac or Android phone (unofficial)"
+2026-12-25T17:23:47.939807Z,superinstance-hdc-core,0.3.1,0,0,https://github.com/SuperInstance/superinstance-hdc-core,Hyperdimensional Computing Core for bit-level agent cognition
+2026-12-25T17:23:53.008041Z,pythagorean48,0.2.1,0,0,https://github.com/SuperInstance/pythagorean48,"Sixty exact directions in six bits, eight of them in 48. Whole numbers only, nearest direction without trigonometry, and a loop check that needs four counters"
+2026-12-25T17:23:57.617634Z,qthe,1.0.1,0,0,https://github.com/SuperInstance/qthe,"Votes that know when they are settled. One byte a weight, whole numbers only, and a fourth state that says: not known yet"
+2026-12-25T17:24:11.491565Z,proxychain-rs,0.1.0,0,0,,A Rust proxy chain toolkit (name reserved)
+2026-12-25T17:24:40.778532Z,oficrab-image,0.1.0,0,0,,"Reads metafiles, BMP and TIFF images for Oficrab"
+2026-12-25T17:25:07.969182Z,gaussamer-render,0.1.0,0,0,https://github.com/SConsul/gaussamer,Gaussian splat renderer built on wgpu
+2026-12-25T17:26:37.30658Z,safexslt-xpath,0.1.0,0,0,https://github.com/pate2464/safexslt,XPath 1.0 engine for safexslt
+2026-12-25T17:26:39.643931Z,safexslt,0.1.0,0,0,https://github.com/pate2464/safexslt,"Memory-safe XSLT 1.0 processor, behaviour-compatible with libxslt"
+2026-12-25T17:26:41.72984Z,sxsltproc,0.1.0,0,0,https://github.com/pate2464/safexslt,xsltproc-compatible command line tool built on safexslt
+2026-12-25T17:27:03.216768Z,entail-engine,0.1.0,0,0,https://github.com/perara/entail,"Bit-vector COI, BitSim64, KnownBits, and BLRAT-certified CDCL verification engine, VCGen, six-architecture BinIR machine equivalence, and prover bridges"
+2026-12-25T17:28:29.268322Z,kirino-pki,0.14.0,0,0,https://github.com/celestia-island/kirino,"X.509 issuance, parsing and verification for the kirino family (P-256 today; Ed25519 and ML-DSA-65 on the roadmap)."
+2026-12-25T17:29:10.682016Z,ferrosql,0.1.0,0,0,https://github.com/bmsuisse/ferrosql,"SQL parser and transpiler, a port of sqlglot"
+2026-12-25T17:32:31.174566Z,herdr-jiyuu,0.4.0,0,0,https://github.com/Unique-Divine/dotfiles,"Vim-style tab and pane editing, quick pickers, and layouts for Herdr, by Unique Divine"
+2026-12-25T17:32:50.011863Z,rubash-token-str,1.5.7,0,0,https://github.com/unixwin/rubash,Small-string-optimized owned text for rubash lexer tokens
+2026-12-25T17:33:30.076118Z,tls-tools,0.1.0,0,0,https://github.com/ThomasHabets/tls-tools,Some TLS investigation tools
+2026-12-25T17:34:45.591547Z,oficrab-package,0.1.0,0,0,,Bounded reader of ZIP containers and XML for Oficrab
+2026-12-25T17:35:06.372283Z,bak-core,2.0.0-alpha.3,0,0,https://github.com/danielxxomg/bak-cli,"Pure domain types, type-state guards, and port traits for bak."
+2026-12-25T17:35:23.033622Z,bak-cas,2.0.0-alpha.3,0,0,https://github.com/danielxxomg/bak-cli,"Flat content-addressed store, manifests, diffs, secret scanner, and age bundles for bak."
+2026-12-25T17:35:27.630853Z,bak-os,2.0.0-alpha.3,0,0,https://github.com/danielxxomg/bak-cli,"Cross-OS hardened filesystem, locking, native schedulers, and test isolation for bak."
+2026-12-25T17:35:35.897675Z,gaussamer,0.1.0,0,0,https://github.com/SConsul/gaussamer,Gaussian splat viewer built on wgpu
+2026-12-25T17:35:40.955279Z,tickster,0.1.0,0,0,https://github.com/alexanderdth/tickster,"A dynamically-dispatched, fixed-timestep ticker (accumulator pattern) with per-task pause/resume."
+2026-12-25T17:35:41.663691Z,bak-mcp,2.0.0-alpha.3,0,0,https://github.com/danielxxomg/bak-cli,Optional async stdio MCP server edge for bak.
+2026-12-25T17:35:51.159353Z,foli-lint-driver,0.1.0,0,0,https://github.com/foli-ag/foli-lint,"Compiler driver for cargo-foli-lint, the Axum application linter"
+2026-12-25T17:35:51.644973Z,bak-cli,2.0.0-alpha.3,0,0,https://github.com/danielxxomg/bak-cli,CLI composition root for bak.
+2026-12-25T17:35:59.726746Z,cargo-foli-lint,0.1.0,0,0,https://github.com/foli-ag/foli-lint,"Check the structure, database access, and HTTP contracts of an Axum application"
+2026-12-25T17:36:50.492341Z,mcp-dock-lib-rs,0.4.3,0,0,https://github.com/MustCodeAl/mcp-dock-lib-rs,"Install, verify, sync, audit, and repair MCP server configs across 46 AI clients, Agent Skills, Docker, web platforms, and external bridges."
+2026-12-25T17:37:29.822667Z,photo-collect,0.1.0,0,0,https://github.com/joshvoigts/photo-collect,"Convert, deduplicate, and triage a photo library with optional decision-model assistance"
+2026-12-25T17:37:52.455054Z,cargo-entail,0.1.0,0,0,https://github.com/perara/entail,Cargo subcommand and resident watch daemon for Entail formal & machine-code verification
+2026-12-25T17:38:11.09939Z,photo-frame,0.1.0,0,0,https://github.com/joshvoigts/photo-frame,Slideshow viewer for a wall-mounted display: a Rust server scans a photo library and serves a browser-based viewer.
+2026-12-25T17:41:53.503819Z,bald-macho-archive-numbers,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T17:41:56.778331Z,bald-macho-section-merge,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T17:44:17.272722Z,hyperlane-plugin-proxy-protocol,24.5.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation HAProxy PROXY Protocol v1/v2 binary and ASCII parser, CRC32C TLV validator, trusted-proxy CIDR prefix-mask engine, and RFC 7239 Forwarded/X-Forwarded-For client IP attribution plugin…"
+2026-12-25T17:44:36.764236Z,lorius-gfx,0.1.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,2D drawing on the GPU
+2026-12-25T17:44:39.890534Z,lorius-ui,0.1.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,"Elements, layout, text, input and windows for desktop UIs"
+2026-12-25T17:44:43.582458Z,lorius-kit,0.1.0,0,0,https://github.com/Hiroki-Kawakami/Lorius,"Themed buttons, fields and sliders for lorius-ui"
+2026-12-25T17:44:51.198099Z,oficrab-search,0.1.0,0,0,,"Finds words in documents and scanned pages for Oficrab, in spite of typing and reading errors"
+2026-12-25T17:46:37.392714Z,chor,0.2.4,0,0,https://github.com/choreographr/choreographr,"Agentic coding assistant — daemon, TUI, and bridges"
+2026-12-25T17:48:40.361688Z,protium,0.1.0,0,0,https://github.com/vectorsss/protium,"Columnar compression framework with a typed coder pipeline, JSON-driven schemas, a versioned .protium file format, and a DataFusion TableProvider for SQL queries on .protium files."
+2026-12-25T17:49:04.262288Z,marblenet-vad,0.1.0,0,0,,Pure-Rust ndarray inference for NVIDIA/speech-uk Frame VAD MarbleNet v2.0 (.npz NumPy weights)
+2026-12-25T17:54:18.012181Z,hotline-gpui,0.0.0,0,0,https://github.com/hotline-rs/hotline-rs,A Hotline client with a GPUI interface
+2026-12-25T17:54:58.674735Z,oficrab-art,0.1.0,0,0,,Reads what the binary documents of Microsoft Office have in common for Oficrab
+2026-12-25T17:57:47.628622Z,ringwood,0.1.0,0,0,https://github.com/domlupo/ringwood,ringwood
+2026-12-25T18:00:31.729525Z,nativeview-ai,0.2.0,0,0,https://github.com/nativeview/nativeview,"Universal pluggable AI capability module with on-device OS bridges, offline model runtime, provider routing, and smart replies"
+2026-12-25T18:02:46.658246Z,bash-lsp,0.0.0,0,0,https://github.com/radiosilence/bash-lsp,"A language server for bash: completion, navigation, renaming, ShellCheck and shfmt in one binary"
+2026-12-25T18:03:59.891184Z,nativeview-edit,0.2.0,0,0,https://github.com/nativeview/nativeview,"Edits of Rust source that keep every other byte, find a place again after the text changed, and can be undone"
+2026-12-25T18:05:19.187027Z,oficrab-layout,0.1.0,0,0,,"Fonts, text shaping, pagination and page display lists for Oficrab"
+2026-12-25T18:06:35.421363Z,octobit-editor,0.7.0,0,0,https://github.com/octobit-dev/octo-lib,"Editor facade of octo-lib, a deterministic pixel art engine: one type a UI shell drives with pointer events and commands, with undo for pixels and selections"
+2026-12-25T18:15:24.682989Z,oficrab-ocr,0.1.0,0,0,,Reads text in pictures for Oficrab
+2026-12-25T18:16:38.113826Z,bald-fast-relink-noted,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.

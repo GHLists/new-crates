@@ -8,87 +8,64 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 17:20 UTC
+## Latest list — 2026-12-25 18:19 UTC
 
-New crates published between 2026-12-25 16:18 UTC and 2026-12-25 17:20 UTC.
+New crates published between 2026-12-25 17:20 UTC and 2026-12-25 18:19 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T17-20-11-038562Z.csv)
+[Full CSV](data/new-crates-2026-12-25T18-19-56-046944Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 16:21:53 | [rostfrei-discord](https://crates.io/crates/rostfrei-discord) | 1.2.0 | 0 | Rostfrei – a fast, privacy-friendly and unofficial Discord client for the deskt… |
-| 2026-12-25 16:22:32 | [xserver-gui](https://crates.io/crates/xserver-gui) | 0.1.1 | 0 | The icon by the clock. Part of xserver-cli, and not meant for use elsewhere. |
-| 2026-12-25 16:23:05 | [entail-spec](https://crates.io/crates/entail-spec) | 0.1.0 | 0 | Specification IR, .entail_meta object/rlib extractor, alpha-canonical BLAKE3 ha… |
-| 2026-12-25 16:23:53 | [teatro-router-certificate](https://crates.io/crates/teatro-router-certificate) | 0.1.0 | 0 | The authentication plug of teatro-router for client certificates. |
-| 2026-12-25 16:25:06 | [transform-patch-maintainer](https://crates.io/crates/transform-patch-maintainer) | 0.1.0 | 0 | Restorable file patch maintainer that reconciles transforms against snapshots a… |
-| 2026-12-25 16:25:08 | [thin-rust-hex](https://crates.io/crates/thin-rust-hex) | 0.1.0 | 0 | Strict hexadecimal (base16) reading and rendering: caller-buffer paths that all… |
-| 2026-12-25 16:25:13 | [nativeview-paint-effects](https://crates.io/crates/nativeview-paint-effects) | 0.2.0 | 0 | Typed repeating background patterns and fade masks for NativeView. |
-| 2026-12-25 16:25:17 | [thin-rust-sha2](https://crates.io/crates/thin-rust-sha2) | 0.1.0 | 0 | SHA-224, SHA-256, SHA-384 and SHA-512 (FIPS 180-4), one-shot, streaming and in… |
-| 2026-12-25 16:29:38 | [niceasm](https://crates.io/crates/niceasm) | 0.0.0 | 0 | Decode, edit, assemble and relocate x86 and Arm machine code |
-| 2026-12-25 16:31:10 | [lazydeck](https://crates.io/crates/lazydeck) | 0.1.0 | 0 | An iterator that returns random unique values in the range of 0..=n until there… |
-| 2026-12-25 16:32:32 | [xserver-cli](https://crates.io/crates/xserver-cli) | 0.1.1 | 0 | Run Apache and MySQL on your computer with one command, on Windows, macOS and L… |
-| 2026-12-25 16:33:33 | [entail-solver](https://crates.io/crates/entail-solver) | 0.1.0 | 0 | Bit-vector COI/BitSim64/KnownBits/CDCL solver cascade and kernel-checked BLRAT… |
-| 2026-12-25 16:33:46 | [fcg-primitives](https://crates.io/crates/fcg-primitives) | 0.14.0 | 0 | Zero-parser storage, mmap, atomic filesystem, byte-codec, and token-budgeting p… |
-| 2026-12-25 16:33:48 | [fcg-tree-sitter-blood](https://crates.io/crates/fcg-tree-sitter-blood) | 0.1.0 | 0 | Tree-sitter grammar for the Blood programming language (from anomalyco/tree-sit… |
-| 2026-12-25 16:34:08 | [teatro-router-jsonwebtoken](https://crates.io/crates/teatro-router-jsonwebtoken) | 0.1.0 | 0 | The authentication plug of teatro-router for JSON Web Tokens. |
-| 2026-12-25 16:34:49 | [visualblood](https://crates.io/crates/visualblood) | 0.1.0 | 0 | Safe Rust interface to the Visual Blood VBA, VB6, and VBScript engine |
-| 2026-12-25 16:35:12 | [nativeview-style-live](https://crates.io/crates/nativeview-style-live) | 0.2.0 | 0 | Edited utility classes and style builder calls in a running nativeview app, wit… |
-| 2026-12-25 16:37:43 | [mulciber-console](https://crates.io/crates/mulciber-console) | 0.1.0 | 0 | A dev console for Mulciber games: a table of commands with help and completion,… |
-| 2026-12-25 16:41:23 | [muundo-tree-sitter-arkts](https://crates.io/crates/muundo-tree-sitter-arkts) | 0.3.0-muundo.1 | 0 | ArkTS grammar for tree-sitter, vendored by muundo with one grammar fix |
-| 2026-12-25 16:41:28 | [muundo-tree-sitter-kotlin-ng](https://crates.io/crates/muundo-tree-sitter-kotlin-ng) | 1.1.0-muundo.2 | 0 | Kotlin grammar for tree-sitter, vendored by muundo with two scanner fixes |
-| 2026-12-25 16:41:32 | [muundo-tree-sitter-typescript](https://crates.io/crates/muundo-tree-sitter-typescript) | 0.23.2-muundo.1 | 0 | TypeScript and TSX grammars for tree-sitter, vendored by muundo with one gramma… |
-| 2026-12-25 16:41:36 | [dwell-contract](https://crates.io/crates/dwell-contract) | 0.1.0-alpha.1 | 0 | The request that apps send to a Dwell server, and its answers. Used by the libr… |
-| 2026-12-25 16:42:01 | [dwell](https://crates.io/crates/dwell) | 0.1.0-alpha.1 | 0 | Usage events, remote controls and feedback for a Dwell server that a company ho… |
-| 2026-12-25 16:42:16 | [muundo-core](https://crates.io/crates/muundo-core) | 0.1.0 | 0 | High-performance code analysis engine with tree-sitter parsing, call/dependency… |
-| 2026-12-25 16:42:50 | [muundo-cli](https://crates.io/crates/muundo-cli) | 0.1.0 | 0 | Command-line interface to the muundo code-analysis engine: analyze, metrics, fr… |
-| 2026-12-25 16:43:25 | [makani](https://crates.io/crates/makani) | 1.0.1 | 0 | Dubai Makani numbers to WGS 84 coordinates and back, offline, with MGRS zone 40… |
-| 2026-12-25 16:43:43 | [nsh-opendal](https://crates.io/crates/nsh-opendal) | 0.0.1 | 0 | Unified cloud and object storage for Native Shell (NSH) apps, powered by Apache… |
-| 2026-12-25 16:44:04 | [entail-vcgen](https://crates.io/crates/entail-vcgen) | 0.1.0 | 0 | Source-level Rust verification condition generator, source diagnostics, and neu… |
-| 2026-12-25 16:44:22 | [teatro-router-tonic](https://crates.io/crates/teatro-router-tonic) | 0.1.0 | 0 | The gRPC border binding of teatro-router, for silos outside the domain. |
-| 2026-12-25 16:50:35 | [muundo-client](https://crates.io/crates/muundo-client) | 0.1.0 | 0 | Thin HTTP client for the muundo analysis server (muundo-server) |
-| 2026-12-25 16:50:37 | [prlane](https://crates.io/crates/prlane) | 0.1.0 | 0 | Watch your GitHub pull requests on a terminal kanban board |
-| 2026-12-25 16:51:43 | [avif-turbo](https://crates.io/crates/avif-turbo) | 0.1.0 | 0 | AVIF still pictures in Rust, encode and decode; a fork of rav1e and rav1d cut d… |
-| 2026-12-25 16:53:32 | [tmeasy](https://crates.io/crates/tmeasy) | 0.1.0 | 0 | Rill's TMeasy handling tyre model with first-order tread relaxation dynamics |
-| 2026-12-25 16:53:40 | [cinders](https://crates.io/crates/cinders) | 0.1.0 | 0 | Locked, guarded, then gone: runs code that handles secrets on memory of its own… |
-| 2026-12-25 16:54:36 | [teatro-router-axum](https://crates.io/crates/teatro-router-axum) | 0.1.0 | 0 | The HTTP front-end of teatro-router, on axum, which terminates bearer tokens. |
-| 2026-12-25 16:54:38 | [entail-analyses](https://crates.io/crates/entail-analyses) | 0.1.0 | 0 | Specialized verification analyses (SC concurrency, bounded heap, checked Lean l… |
-| 2026-12-25 16:55:49 | [kachhimproto](https://crates.io/crates/kachhimproto) | 0.1.0 | 0 | Core message definitions for kachhimproto. |
-| 2026-12-25 17:00:38 | [dth_class_macros](https://crates.io/crates/dth_class_macros) | 0.1.0 | 0 | Procedural macros behind the dth_class crate. |
-| 2026-12-25 17:00:53 | [dth_class](https://crates.io/crates/dth_class) | 0.1.0 | 0 | Class syntax for Rust: fields, visibility, defaults and a generated constructor. |
-| 2026-12-25 17:03:04 | [zhiyu-ui](https://crates.io/crates/zhiyu-ui) | 0.1.1 | 0 | JetBrains-style UI component library for gpui-kit desktop applications |
-| 2026-12-25 17:04:30 | [ferrosql-base](https://crates.io/crates/ferrosql-base) | 0.1.0 | 0 | errors, helpers, trie and time of the sqlglot port |
-| 2026-12-25 17:04:33 | [ferrosql-tokenizer](https://crates.io/crates/ferrosql-tokenizer) | 0.1.0 | 0 | the sqlglot tokenizer, ported |
-| 2026-12-25 17:04:36 | [ferrosql-sql](https://crates.io/crates/ferrosql-sql) | 0.1.0 | 0 | sqlglot tree, dialects, parser and generator, ported |
-| 2026-12-25 17:04:39 | [ferrosql-analysis](https://crates.io/crates/ferrosql-analysis) | 0.1.0 | 0 | sqlglot lineage, diff, anonymize and serde, ported |
-| 2026-12-25 17:04:40 | [ferrosql-optimizer](https://crates.io/crates/ferrosql-optimizer) | 0.1.0 | 0 | sqlglot optimizer rules, ported |
-| 2026-12-25 17:04:47 | [teatro-embassy](https://crates.io/crates/teatro-embassy) | 0.1.0 | 0 | Embassy binding and no_std system grains for teatro silos. |
-| 2026-12-25 17:05:05 | [entail-binary](https://crates.io/crates/entail-binary) | 0.1.0 | 0 | Six-architecture BinIR machine equivalence, ISA decoders, reference checks, and… |
-| 2026-12-25 17:07:08 | [dbmcp-backend](https://crates.io/crates/dbmcp-backend) | 0.0.0 | 0 | Code every dbmcp SQL backend shares |
-| 2026-12-25 17:07:11 | [receiptedit](https://crates.io/crates/receiptedit) | 1.0.0 | 0 | Receipt maker and invoice generator API client for ReceiptEdit: make receipts a… |
-| 2026-12-25 17:07:51 | [ferrosql-executor](https://crates.io/crates/ferrosql-executor) | 0.1.0 | 0 | sqlglot planner and executor, ported |
-| 2026-12-25 17:11:45 | [gpui-luma-l10n](https://crates.io/crates/gpui-luma-l10n) | 3.0.0 | 0 | Fluent localization and locale handling for GPUI-Luma |
-| 2026-12-25 17:14:13 | [oficrab-core](https://crates.io/crates/oficrab-core) | 0.1.0 | 0 | Document models, units, limits and diagnostics shared by the Oficrab crates |
-| 2026-12-25 17:14:16 | [oficrab-net](https://crates.io/crates/oficrab-net) | 0.1.0 | 0 | Runs the neural networks that read text for Oficrab |
-| 2026-12-25 17:14:23 | [oficrab-calc](https://crates.io/crates/oficrab-calc) | 0.1.0 | 0 | Evaluates formulas and number formats of workbooks for Oficrab |
-| 2026-12-25 17:14:26 | [oficrab-csv](https://crates.io/crates/oficrab-csv) | 0.1.0 | 0 | Reads tables in text files for Oficrab |
-| 2026-12-25 17:14:31 | [oficrab-embed](https://crates.io/crates/oficrab-embed) | 0.1.0 | 0 | Tells for Oficrab what texts are about, as vectors that can be compared |
-| 2026-12-25 17:14:58 | [teatro-serde](https://crates.io/crates/teatro-serde) | 0.1.0 | 0 | A codec for teatro over any serde format |
-| 2026-12-25 17:15:01 | [gaussamer-types](https://crates.io/crates/gaussamer-types) | 0.1.0 | 0 | Core gaussian splat data types for gaussamer |
-| 2026-12-25 17:15:10 | [spz4](https://crates.io/crates/spz4) | 0.1.0 | 0 | Encoder and streaming decoder for the SPZ v4 gaussian splat format |
-| 2026-12-25 17:15:21 | [pspz](https://crates.io/crates/pspz) | 0.1.0 | 0 | Progressive, tiered gaussian splat codec built on SPZ v4 |
-| 2026-12-25 17:15:44 | [opencde](https://crates.io/crates/opencde) | 0.1.0 | 0 | Types, validation and query parsing for the buildingSMART openCDE APIs: Foundat… |
-| 2026-12-25 17:16:07 | [entail-translation](https://crates.io/crates/entail-translation) | 0.1.0 | 0 | Independent typed MIR-to-obligation translation validation for Entail |
-| 2026-12-25 17:16:25 | [bald-elf-replace-settled-order](https://crates.io/crates/bald-elf-replace-settled-order) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 17:16:27 | [gaussamer-gpu-sort](https://crates.io/crates/gaussamer-gpu-sort) | 0.1.0 | 0 | GPU radix sort for wgpu without subgroup operations |
-| 2026-12-25 17:16:27 | [gaussamer-io](https://crates.io/crates/gaussamer-io) | 0.1.0 | 0 | Gaussian splat loaders for PLY, .splat, SPZ v4 and PSPZ |
-| 2026-12-25 17:16:29 | [bald-elf-replace-unprovided](https://crates.io/crates/bald-elf-replace-unprovided) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 17:16:32 | [bald-gnu-property-fold](https://crates.io/crates/bald-gnu-property-fold) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 17:16:36 | [bald-input-cache-patch-plan](https://crates.io/crates/bald-input-cache-patch-plan) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 17:16:39 | [bald-layout-dyn-overrides](https://crates.io/crates/bald-layout-dyn-overrides) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 17:17:24 | [buddy-cli](https://crates.io/crates/buddy-cli) | 0.1.0 | 0 | A terminal pet that shows which of your Claude Code and Codex sessions is waiti… |
-| 2026-12-25 17:18:16 | [fair-shake](https://crates.io/crates/fair-shake) | 0.1.0 | 0 | Fair, auditable selection: unbiased shuffling and integer-weighted picks, verif… |
-| 2026-12-25 17:18:18 | [tack-and-tell](https://crates.io/crates/tack-and-tell) | 0.1.0 | 0 | An append-only, hash-linked ledger of observations (tacks) and the tells they a… |
-| 2026-12-25 17:20:03 | [ferrosql-core](https://crates.io/crates/ferrosql-core) | 0.1.0 | 0 | sqlglot ported to Rust: the ferrosql-* crates under one name |
+| 2026-12-25 17:21:06 | [katokbridge](https://crates.io/crates/katokbridge) | 0.2.0 | 0 | Let Claude and other AI agents read your KakaoTalk: MCP server and CLI for the… |
+| 2026-12-25 17:23:47 | [superinstance-hdc-core](https://crates.io/crates/superinstance-hdc-core) | 0.3.1 | 0 | Hyperdimensional Computing Core for bit-level agent cognition |
+| 2026-12-25 17:23:53 | [pythagorean48](https://crates.io/crates/pythagorean48) | 0.2.1 | 0 | Sixty exact directions in six bits, eight of them in 48. Whole numbers only, ne… |
+| 2026-12-25 17:23:57 | [qthe](https://crates.io/crates/qthe) | 1.0.1 | 0 | Votes that know when they are settled. One byte a weight, whole numbers only, a… |
+| 2026-12-25 17:24:11 | [proxychain-rs](https://crates.io/crates/proxychain-rs) | 0.1.0 | 0 | A Rust proxy chain toolkit (name reserved) |
+| 2026-12-25 17:24:40 | [oficrab-image](https://crates.io/crates/oficrab-image) | 0.1.0 | 0 | Reads metafiles, BMP and TIFF images for Oficrab |
+| 2026-12-25 17:25:07 | [gaussamer-render](https://crates.io/crates/gaussamer-render) | 0.1.0 | 0 | Gaussian splat renderer built on wgpu |
+| 2026-12-25 17:26:37 | [safexslt-xpath](https://crates.io/crates/safexslt-xpath) | 0.1.0 | 0 | XPath 1.0 engine for safexslt |
+| 2026-12-25 17:26:39 | [safexslt](https://crates.io/crates/safexslt) | 0.1.0 | 0 | Memory-safe XSLT 1.0 processor, behaviour-compatible with libxslt |
+| 2026-12-25 17:26:41 | [sxsltproc](https://crates.io/crates/sxsltproc) | 0.1.0 | 0 | xsltproc-compatible command line tool built on safexslt |
+| 2026-12-25 17:27:03 | [entail-engine](https://crates.io/crates/entail-engine) | 0.1.0 | 0 | Bit-vector COI, BitSim64, KnownBits, and BLRAT-certified CDCL verification engi… |
+| 2026-12-25 17:28:29 | [kirino-pki](https://crates.io/crates/kirino-pki) | 0.14.0 | 0 | X.509 issuance, parsing and verification for the kirino family (P-256 today; Ed… |
+| 2026-12-25 17:29:10 | [ferrosql](https://crates.io/crates/ferrosql) | 0.1.0 | 0 | SQL parser and transpiler, a port of sqlglot |
+| 2026-12-25 17:32:31 | [herdr-jiyuu](https://crates.io/crates/herdr-jiyuu) | 0.4.0 | 0 | Vim-style tab and pane editing, quick pickers, and layouts for Herdr, by Unique… |
+| 2026-12-25 17:32:50 | [rubash-token-str](https://crates.io/crates/rubash-token-str) | 1.5.7 | 0 | Small-string-optimized owned text for rubash lexer tokens |
+| 2026-12-25 17:33:30 | [tls-tools](https://crates.io/crates/tls-tools) | 0.1.0 | 0 | Some TLS investigation tools |
+| 2026-12-25 17:34:45 | [oficrab-package](https://crates.io/crates/oficrab-package) | 0.1.0 | 0 | Bounded reader of ZIP containers and XML for Oficrab |
+| 2026-12-25 17:35:06 | [bak-core](https://crates.io/crates/bak-core) | 2.0.0-alpha.3 | 0 | Pure domain types, type-state guards, and port traits for bak. |
+| 2026-12-25 17:35:23 | [bak-cas](https://crates.io/crates/bak-cas) | 2.0.0-alpha.3 | 0 | Flat content-addressed store, manifests, diffs, secret scanner, and age bundles… |
+| 2026-12-25 17:35:27 | [bak-os](https://crates.io/crates/bak-os) | 2.0.0-alpha.3 | 0 | Cross-OS hardened filesystem, locking, native schedulers, and test isolation fo… |
+| 2026-12-25 17:35:35 | [gaussamer](https://crates.io/crates/gaussamer) | 0.1.0 | 0 | Gaussian splat viewer built on wgpu |
+| 2026-12-25 17:35:40 | [tickster](https://crates.io/crates/tickster) | 0.1.0 | 0 | A dynamically-dispatched, fixed-timestep ticker (accumulator pattern) with per-… |
+| 2026-12-25 17:35:41 | [bak-mcp](https://crates.io/crates/bak-mcp) | 2.0.0-alpha.3 | 0 | Optional async stdio MCP server edge for bak. |
+| 2026-12-25 17:35:51 | [foli-lint-driver](https://crates.io/crates/foli-lint-driver) | 0.1.0 | 0 | Compiler driver for cargo-foli-lint, the Axum application linter |
+| 2026-12-25 17:35:51 | [bak-cli](https://crates.io/crates/bak-cli) | 2.0.0-alpha.3 | 0 | CLI composition root for bak. |
+| 2026-12-25 17:35:59 | [cargo-foli-lint](https://crates.io/crates/cargo-foli-lint) | 0.1.0 | 0 | Check the structure, database access, and HTTP contracts of an Axum application |
+| 2026-12-25 17:36:50 | [mcp-dock-lib-rs](https://crates.io/crates/mcp-dock-lib-rs) | 0.4.3 | 0 | Install, verify, sync, audit, and repair MCP server configs across 46 AI client… |
+| 2026-12-25 17:37:29 | [photo-collect](https://crates.io/crates/photo-collect) | 0.1.0 | 0 | Convert, deduplicate, and triage a photo library with optional decision-model a… |
+| 2026-12-25 17:37:52 | [cargo-entail](https://crates.io/crates/cargo-entail) | 0.1.0 | 0 | Cargo subcommand and resident watch daemon for Entail formal & machine-code ver… |
+| 2026-12-25 17:38:11 | [photo-frame](https://crates.io/crates/photo-frame) | 0.1.0 | 0 | Slideshow viewer for a wall-mounted display: a Rust server scans a photo librar… |
+| 2026-12-25 17:41:53 | [bald-macho-archive-numbers](https://crates.io/crates/bald-macho-archive-numbers) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 17:41:56 | [bald-macho-section-merge](https://crates.io/crates/bald-macho-section-merge) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 17:44:17 | [hyperlane-plugin-proxy-protocol](https://crates.io/crates/hyperlane-plugin-proxy-protocol) | 24.5.0 | 0 | Zero-allocation HAProxy PROXY Protocol v1/v2 binary and ASCII parser, CRC32C TL… |
+| 2026-12-25 17:44:36 | [lorius-gfx](https://crates.io/crates/lorius-gfx) | 0.1.0 | 0 | 2D drawing on the GPU |
+| 2026-12-25 17:44:39 | [lorius-ui](https://crates.io/crates/lorius-ui) | 0.1.0 | 0 | Elements, layout, text, input and windows for desktop UIs |
+| 2026-12-25 17:44:43 | [lorius-kit](https://crates.io/crates/lorius-kit) | 0.1.0 | 0 | Themed buttons, fields and sliders for lorius-ui |
+| 2026-12-25 17:44:51 | [oficrab-search](https://crates.io/crates/oficrab-search) | 0.1.0 | 0 | Finds words in documents and scanned pages for Oficrab, in spite of typing and… |
+| 2026-12-25 17:46:37 | [chor](https://crates.io/crates/chor) | 0.2.4 | 0 | Agentic coding assistant — daemon, TUI, and bridges |
+| 2026-12-25 17:48:40 | [protium](https://crates.io/crates/protium) | 0.1.0 | 0 | Columnar compression framework with a typed coder pipeline, JSON-driven schemas… |
+| 2026-12-25 17:49:04 | [marblenet-vad](https://crates.io/crates/marblenet-vad) | 0.1.0 | 0 | Pure-Rust ndarray inference for NVIDIA/speech-uk Frame VAD MarbleNet v2.0 (.npz… |
+| 2026-12-25 17:54:18 | [hotline-gpui](https://crates.io/crates/hotline-gpui) | 0.0.0 | 0 | A Hotline client with a GPUI interface |
+| 2026-12-25 17:54:58 | [oficrab-art](https://crates.io/crates/oficrab-art) | 0.1.0 | 0 | Reads what the binary documents of Microsoft Office have in common for Oficrab |
+| 2026-12-25 17:57:47 | [ringwood](https://crates.io/crates/ringwood) | 0.1.0 | 0 | ringwood |
+| 2026-12-25 18:00:31 | [nativeview-ai](https://crates.io/crates/nativeview-ai) | 0.2.0 | 0 | Universal pluggable AI capability module with on-device OS bridges, offline mod… |
+| 2026-12-25 18:02:46 | [bash-lsp](https://crates.io/crates/bash-lsp) | 0.0.0 | 0 | A language server for bash: completion, navigation, renaming, ShellCheck and sh… |
+| 2026-12-25 18:03:59 | [nativeview-edit](https://crates.io/crates/nativeview-edit) | 0.2.0 | 0 | Edits of Rust source that keep every other byte, find a place again after the t… |
+| 2026-12-25 18:05:19 | [oficrab-layout](https://crates.io/crates/oficrab-layout) | 0.1.0 | 0 | Fonts, text shaping, pagination and page display lists for Oficrab |
+| 2026-12-25 18:06:35 | [octobit-editor](https://crates.io/crates/octobit-editor) | 0.7.0 | 0 | Editor facade of octo-lib, a deterministic pixel art engine: one type a UI shel… |
+| 2026-12-25 18:15:24 | [oficrab-ocr](https://crates.io/crates/oficrab-ocr) | 0.1.0 | 0 | Reads text in pictures for Oficrab |
+| 2026-12-25 18:16:38 | [bald-fast-relink-noted](https://crates.io/crates/bald-fast-relink-noted) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
 
 ## Data source
 
