@@ -1,0 +1,58 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T11:21:40.368611Z,tpt-axiom-zk,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,"Backend-agnostic zero-knowledge abstractions (CircuitDefinition, ZkBackend) for tpt-axiom"
+2026-12-25T11:25:31.508841Z,hedjr-plugin-sdk,0.3.0,0,0,https://github.com/hedjr/hedjr-plugin-sdk,Rust SDK for writing hedjr plugins
+2026-12-25T11:26:03.51829Z,mailo-providers,0.1.0,0,0,https://github.com/gsoultan/mailo,"SendGrid, Mailgun and Postmark senders on a zero-allocation HTTP/1.1 keep-alive client for kinetio, with retry classification and Retry-After"
+2026-12-25T11:27:18.4602Z,torch2rust-serialize,0.1.0,0,0,https://github.com/contiloop/torch2rust,Reading and writing safetensors and .pt files
+2026-12-25T11:29:18.605835Z,itch-mold,1.1.0,0,0,https://github.com/joaquinbejar/itch-rs,MoldUDP64 V1.00 multicast transport for itch-protocol
+2026-12-25T11:30:16.915499Z,rgpui-render,1.9.1,0,0,https://github.com/launcher-rs/rgpui,rgpui 的高级渲染扩展库：矢量图形、SVG 动画、视觉效果与实时渲染
+2026-12-25T11:31:31.898395Z,qwertty-term-vt-compat,0.0.0,0,0,https://github.com/joshka/qwertty-term,Placeholder. The first real version is 0.5.0: the API of libghostty-rs on the qwertty-term engine
+2026-12-25T11:31:42.46677Z,tpt-axiom-interop,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,"Conversion interfaces between tpt-axiom and the TPT AI ecosystem (Augur, inference runtimes)"
+2026-12-25T11:34:01.600957Z,cordinary-client,0.2.0,0,0,https://github.com/LicoLand/Cordinary-Client,"Standalone Cordinary endpoint client: runtime, BadTower carrier, ports, and CLI."
+2026-12-25T11:34:40.462332Z,landstrip-protocol,0.27.12,0,0,https://github.com/landstrip/landstrip,Varlink messages between Landstrip and its clients
+2026-12-25T11:34:47.836809Z,landstrip-linux,0.27.12,0,0,https://github.com/landstrip/landstrip,Shared Linux kernel interfaces for Landstrip sandboxes
+2026-12-25T11:34:58.207223Z,landstrip-container,0.27.12,0,0,https://github.com/landstrip/landstrip,Landlock and seccomp sandbox backend for Landstrip
+2026-12-25T11:35:07.375466Z,landstrip-machine,0.27.12,0,0,https://github.com/landstrip/landstrip,KVM sandbox backend for Landstrip
+2026-12-25T11:35:16.037483Z,landstrip-macos,0.27.12,0,0,https://github.com/landstrip/landstrip,Seatbelt sandbox backend for Landstrip
+2026-12-25T11:37:45.784803Z,torch2rust-nn,0.1.0,0,0,https://github.com/contiloop/torch2rust,"Neural network modules, functional API and initialization"
+2026-12-25T11:39:14.420327Z,itch-rs,1.1.0,0,0,https://github.com/joaquinbejar/itch-rs,"Convenience meta-crate re-exporting NASDAQ TotalView-ITCH 5.0 layers (itch-protocol, itch-tcp, itch-soup, itch-mold, itch-replay)"
+2026-12-25T11:40:15.734955Z,mailo,0.1.0,0,0,https://github.com/gsoultan/mailo,"Email for Rust on kinetio: render, parse and DKIM-sign messages with zero allocations, and send and read them over SMTP and IMAP."
+2026-12-25T11:41:36.427092Z,sporm-macros,0.2.0,0,0,https://github.com/kamyar1979/sporm-rust,Macros of the sporm crate
+2026-12-25T11:41:52.496947Z,sporm,0.2.0,0,0,https://github.com/kamyar1979/sporm-rust,"Stored procedure ORM: call PostgreSQL, MySQL and MariaDB routines as Rust trait methods"
+2026-12-25T11:41:57.994355Z,tpt-axiom-backend-arkworks,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,Arkworks Groth16 (BLS12-381) backend adapter for tpt-axiom.
+2026-12-25T11:42:29.994656Z,laravel-rust-multipay,0.1.1,0,0,https://github.com/hadikhanian/laravel-rust-multipay,"Multi-gateway payments for Laravel for Rust: 62 Iranian (Zarinpal, Zibal, SEP, Mellat, SnappPay, TorobPay, DigiPay) and international (Stripe, PayPal, Mollie, Paddle, Adyen) drivers with atomic idemp…"
+2026-12-25T11:42:30.396358Z,nsh-camera-kit,0.1.0,0,0,https://github.com/DOHEX/nsh-camera-kit,"The in-app camera for Native Shell (NSH) apps, as an nshm: its preview in the layout, its frames lent to Rust, and its controls."
+2026-12-25T11:43:03.091126Z,passphrase-cli,0.5.1,0,0,https://github.com/dmcbane/passphrase-cli,Cross-platform passphrase generator with optional encrypted wordlists
+2026-12-25T11:43:38.736142Z,xrtp,0.1.1,0,0,https://github.com/harlanc/xiu,"Stateless zero-copy RTP/RTCP packetizers, depacketizers, and statistics for xiu."
+2026-12-25T11:44:00.797766Z,reforge-dpkg-vendor-lineage,0.1.0,0,0,,"Trace Debian dpkg-vendor identity and ancestry queries on staged origins, reporting missing parents and cache cycles."
+2026-12-25T11:44:15.254453Z,landstrip-windows,0.27.12,0,0,https://github.com/landstrip/landstrip,Windows AppContainer and restricted-user backends for Landstrip
+2026-12-25T11:48:06.141038Z,torch2rust-optim,0.1.0,0,0,https://github.com/contiloop/torch2rust,Optimizers
+2026-12-25T11:48:20.540745Z,axiom-agent-core,1.0.0,0,0,,"AxIom agent runtime core domain types, contracts, and JSON Schema source"
+2026-12-25T11:48:35.83994Z,axiom-agent-providers,1.0.0,0,0,,AxIom built-in OpenAI-compatible and Anthropic streaming providers
+2026-12-25T11:48:48.137522Z,axiom-agent-runtime,1.0.0,0,0,,"AxIom embedded agent runtime: sessions, turns, tools, subagents, bridges, and extensions"
+2026-12-25T11:48:59.812607Z,axiom-agent-capi,1.0.0,0,0,,AxIom stable C ABI boundary
+2026-12-25T11:49:02.619252Z,opentui-sys-fork,0.9.13-fork.8,0,0,https://github.com/anomalyco/opentui,Raw FFI declarations for OpenTUI's checked C ABI
+2026-12-25T11:49:05.71826Z,itch-sim,0.2.0,0,0,https://github.com/joaquinbejar/itch-rs,Stochastic multi-symbol NASDAQ TotalView-ITCH 5.0 market simulator
+2026-12-25T11:49:08.235751Z,axiom-agent-tauri,1.0.0,0,0,,Tauri v2 adapter for the AxIom embedded agent runtime
+2026-12-25T11:51:48.109901Z,tpt-axiom-backend-halo2,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,halo2 (IPA/Vesta) ZkBackend adapter for tpt-axiom
+2026-12-25T11:52:02.50844Z,opentui-fork,0.9.13-fork.8,0,0,https://github.com/anomalyco/opentui,"OpenTUI's terminal UI framework for Rust, built on its native renderer"
+2026-12-25T11:54:16.003175Z,bald-size-readers,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T11:54:24.576223Z,reforge-dpkg-upload-kind,0.1.0,0,0,,Explain the Debian dpkg-buildpackage upload summary from .changes Files bytes and report the first matching lines.
+2026-12-25T11:58:41.911164Z,bs-news,0.4.0,0,0,https://github.com/priaansh-gupta/beast-search,"Zero-key world news intelligence, chokepoint risk, source registry, trend radar, and GDELT feeds for Beast Search."
+2026-12-25T11:58:42.250539Z,itch-arrow,0.2.0,0,0,https://github.com/joaquinbejar/itch-rs,Apache Arrow RecordBatch and Parquet exporter for NASDAQ TotalView-ITCH 5.0 streams
+2026-12-25T11:58:52.422494Z,torch2rust,0.1.0,0,0,https://github.com/contiloop/torch2rust,PyTorch ported to pure Rust
+2026-12-25T12:00:08.763428Z,bellhop-protocol,0.1.0,0,0,https://github.com/mpereira/bellhop,"The wire types, encryption format and write rules of Bellhop"
+2026-12-25T12:00:13.788113Z,bellhop-sync,0.1.0,0,0,https://github.com/mpereira/bellhop,End-to-end encrypted sync for apps: the client library of Bellhop
+2026-12-25T12:00:19.300701Z,bellhop-files,0.1.0,0,0,https://github.com/mpereira/bellhop,Encrypted files for apps that sync with Bellhop
+2026-12-25T12:01:48.307409Z,tpt-axiom-cli,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,"Build-time driver for tpt-axiom (key generation, verification invocation)"
+2026-12-25T12:05:10.867056Z,reforge-dpkg-generator-args,0.1.0,0,0,,Preview Debian dpkg-buildpackage argument suffixes for dpkg-genbuildinfo and dpkg-genchanges together.
+2026-12-25T12:08:47.449774Z,itch-cli,0.2.0,0,0,https://github.com/joaquinbejar/itch-rs,All-in-one CLI and live ratatui TUI for NASDAQ TotalView-ITCH 5.0 captures and streams
+2026-12-25T12:09:45.196632Z,blue-crab,0.1.0,0,0,https://github.com/danny-oneal/blue-crab,"Bluetooth Low Energy diagnostics CLI: scan, enumerate GATT, read, write, and watch characteristics"
+2026-12-25T12:11:51.836508Z,tpt-axiom,0.1.0,0,0,https://github.com/tpt-solutions/tpt-axiom,Probabilistic logic and native zero-knowledge state for Rust
+2026-12-25T12:13:16.555245Z,mulciber-post,0.1.0,0,0,https://github.com/fairhill1/mulciber,"Ready-made bloom, ambient occlusion and tone mapping for Mulciber games: compiled shaders for the engine's HDR postprocess, with defaults to change"
+2026-12-25T12:13:44.760516Z,filesystem-sftp,0.0.3,0,0,https://github.com/ocfl-archive/filesystem-rust,SFTP backend abstraction for filesystem-core
+2026-12-25T12:14:02.509359Z,filesystem-config,0.0.3,0,0,https://github.com/ocfl-archive/filesystem-rust,Go-compatible TOML configuration loader for VirtualFileSystem
+2026-12-25T12:15:39.666775Z,reforge-dpkg-sign-preview,0.1.0,0,0,,Explain dpkg-buildpackage signing targets and UNRELEASED warnings in Debian build logs without accessing keys.
+2026-12-25T12:16:09.832551Z,ortools-cpsat-sys,0.1.0,0,0,https://github.com/nick-kang/ortools-rs,Unofficial low-level bindings to the or-tools CP-SAT solver
+2026-12-25T12:16:23.541797Z,sussurrante-whisper-laravel-rust,0.1.0,0,0,https://github.com/sussurrante/whisper,Local Whisper for laravel-rust's AI SDK: a per-call transcription helper over the Rust language package.
+2026-12-25T12:16:37.635123Z,ortools,0.1.0,0,0,https://github.com/nick-kang/ortools-rs,Unofficial safe Rust API for the or-tools CP-SAT solver
+2026-12-25T12:17:25.361576Z,wun,0.0.1,0,0,,Placeholder for wun — a WebAssembly runtime and package manager
