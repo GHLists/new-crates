@@ -8,52 +8,57 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 01:18 UTC
+## Latest list — 2026-12-25 02:23 UTC
 
-New crates published between 2026-12-25 00:20 UTC and 2026-12-25 01:18 UTC.
+New crates published between 2026-12-25 01:18 UTC and 2026-12-25 02:23 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T01-18-48-548088Z.csv)
+[Full CSV](data/new-crates-2026-12-25T02-23-19-532744Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 00:20:09 | [synaps-agent-sdk](https://crates.io/crates/synaps-agent-sdk) | 0.0.1 | 0 | Build AI agents into your own Rust programs with Synaps. Early development: no… |
-| 2026-12-25 00:20:45 | [parrot-agent](https://crates.io/crates/parrot-agent) | 0.1.0 | 0 | Parrot Agent facade |
-| 2026-12-25 00:20:54 | [lurq_browser](https://crates.io/crates/lurq_browser) | 0.87.0 | 0 | Web pages in an app built on lurq, on the browser engine the system has, driven… |
-| 2026-12-25 00:21:04 | [synaps-agent](https://crates.io/crates/synaps-agent) | 0.0.1 | 0 | Another name for synaps-agent-sdk, the SDK for building AI agents with Synaps.… |
-| 2026-12-25 00:26:46 | [shruti-bench](https://crates.io/crates/shruti-bench) | 0.1.0 | 0 | Measures recognisers on recorded test clips: word error rate, decisive-word err… |
-| 2026-12-25 00:27:21 | [hiveworld](https://crates.io/crates/hiveworld) | 0.0.1 | 0 | Build the world. |
-| 2026-12-25 00:28:10 | [quantlinks-net-constrained](https://crates.io/crates/quantlinks-net-constrained) | 1.2.2 | 0 | Sans-io E0 constrained plane: parcel frames, off-air ceremony, symmetric ratche… |
-| 2026-12-25 00:29:00 | [quantlinks-net-policy](https://crates.io/crates/quantlinks-net-policy) | 1.2.2 | 0 | Signed deployment PolicyBundles, restrict-only merge, provenance, and reference… |
-| 2026-12-25 00:30:45 | [parrot-agent-cli](https://crates.io/crates/parrot-agent-cli) | 0.1.0 | 0 | Operational CLI for durable Parrot Agent runs |
-| 2026-12-25 00:34:06 | [purga-core](https://crates.io/crates/purga-core) | 0.0.1-beta.1 | 0 | The library behind purga: cleanup definitions, the safety validator, scan and a… |
-| 2026-12-25 00:34:08 | [purga](https://crates.io/crates/purga) | 0.0.1-beta.1 | 0 | Safe, declarative disk cleanup from the command line |
-| 2026-12-25 00:34:09 | [purga-app](https://crates.io/crates/purga-app) | 0.0.1-beta.1 | 0 | The desktop app of purga: a GPUI window whose interface is a script |
-| 2026-12-25 00:34:19 | [flors](https://crates.io/crates/flors) | 0.1.0 | 0 | MODFLOW 6 model building, writing, running and reading in Rust, driven by the M… |
-| 2026-12-25 00:34:24 | [aquacrop-rs](https://crates.io/crates/aquacrop-rs) | 0.1.0 | 0 | AquaCrop crop-water productivity model in Rust: a faithful port of AquaCrop-OSP… |
-| 2026-12-25 00:38:17 | [shruti-serve](https://crates.io/crates/shruti-serve) | 0.1.0 | 0 | The transports of a Symlab Shruti hub: gRPC, WebSocket, server-sent events with… |
-| 2026-12-25 00:40:45 | [parrot-orchestration-core](https://crates.io/crates/parrot-orchestration-core) | 0.1.0 | 0 | Engine-independent contracts for Parrot orchestration applications |
-| 2026-12-25 00:41:38 | [kaardistama](https://crates.io/crates/kaardistama) | 0.11.1 | 0 | Rust client for the Estonian Land and Spatial Development Board's address servi… |
-| 2026-12-25 00:46:46 | [openkeri-vlei](https://crates.io/crates/openkeri-vlei) | 0.1.0 | 0 | Whether a credential is a valid vLEI, of which type, for which legal entity, an… |
-| 2026-12-25 00:47:53 | [rightkit-env](https://crates.io/crates/rightkit-env) | 0.1.0 | 0 | One owner of process environment reads: text, OS-string, non-empty and presence… |
-| 2026-12-25 00:47:55 | [quantlinks-net-resolver](https://crates.io/crates/quantlinks-net-resolver) | 1.2.2 | 0 | Split-DNS resolver with per-peer zones, per-tunnel scoped resolvers, DoQ upstre… |
-| 2026-12-25 00:49:45 | [quantlinks-net-resource](https://crates.io/crates/quantlinks-net-resource) | 1.2.2 | 0 | Sans-io constrained resource offers, chunk framing, retransmission, and resume |
-| 2026-12-25 00:50:19 | [rightkit-media-services](https://crates.io/crates/rightkit-media-services) | 0.1.0 | 0 | Service hub core: registry validation, embedded-service lifecycle, hard caps, d… |
-| 2026-12-25 00:50:28 | [rightkit-wait](https://crates.io/crates/rightkit-wait) | 0.1.0 | 0 | Named timer waits: poll a check until a deadline, or settle for a fixed interva… |
-| 2026-12-25 00:50:45 | [parrot-orchestration-runtime](https://crates.io/crates/parrot-orchestration-runtime) | 0.1.0 | 0 | Lightweight inline runtime for Parrot orchestration graphs |
-| 2026-12-25 00:51:01 | [app-update](https://crates.io/crates/app-update) | 0.1.0 | 0 | Offer, install and restart into the latest GitHub release of a desktop app: bac… |
-| 2026-12-25 00:51:07 | [sshake](https://crates.io/crates/sshake) | 0.1.0 | 0 | SSH-derived authentication and renewable authorization for TLS and QUIC connect… |
-| 2026-12-25 00:55:21 | [pyxidize](https://crates.io/crates/pyxidize) | 0.7.0 | 0 | A library-first compiler from a restricted Python 1.0.1 subset to readable Rust… |
-| 2026-12-25 01:00:44 | [parrot-orchestration-durable](https://crates.io/crates/parrot-orchestration-durable) | 0.1.0 | 0 | File-backed durable stores for Parrot orchestration |
-| 2026-12-25 01:05:46 | [lacodda-ocr](https://crates.io/crates/lacodda-ocr) | 0.1.0 | 0 | Text in pictures and in scanned PDF pages, read on the machine by the OCR that… |
-| 2026-12-25 01:06:16 | [baryx-softbody](https://crates.io/crates/baryx-softbody) | 0.2.0 | 0 | Deterministic pure-Rust XPBD cloth and volumetric soft-body extension with two-… |
-| 2026-12-25 01:06:44 | [baryx-vhacd](https://crates.io/crates/baryx-vhacd) | 0.2.0 | 0 | Deterministic pure-Rust offline convex decomposition (VHACD) for Baryx 3D geome… |
-| 2026-12-25 01:08:41 | [quantlinks-net-telemetry-collector](https://crates.io/crates/quantlinks-net-telemetry-collector) | 1.2.2 | 0 | Authenticated telemetry ingestion and k-anonymous public dataset aggregation |
-| 2026-12-25 01:09:06 | [quantlinks-net-transport-proto](https://crates.io/crates/quantlinks-net-transport-proto) | 1.2.2 | 0 | Sans-io transport session engine, ALPN planes, auth binding, 0-RTT guards, qlog… |
-| 2026-12-25 01:10:11 | [suzi-http](https://crates.io/crates/suzi-http) | 2.4.0 | 0 | Single-binary HTTP client for .http files with secret redaction, agent skill, a… |
-| 2026-12-25 01:10:44 | [parrot-workflow-core](https://crates.io/crates/parrot-workflow-core) | 0.1.0 | 0 | Workflow application contracts for Parrot orchestration |
-| 2026-12-25 01:10:53 | [fontsource](https://crates.io/crates/fontsource) | 0.0.0-reserved | 0 | Temporary name reservation for the fontsource Rust library. No functionality ye… |
-| 2026-12-25 01:10:53 | [fontsource-cli](https://crates.io/crates/fontsource-cli) | 0.0.0-reserved | 0 | Temporary name reservation for the fontsource command-line tool. No functionali… |
-| 2026-12-25 01:13:52 | [cr24](https://crates.io/crates/cr24) | 0.0.0 | 0 | Placeholder for the cr24 desktop GUI framework. The first usable version is not… |
+| 2026-12-25 01:20:45 | [parrot-workflow-runtime](https://crates.io/crates/parrot-workflow-runtime) | 0.1.0 | 0 | Workflow application runtime for Parrot orchestration |
+| 2026-12-25 01:22:37 | [prepose](https://crates.io/crates/prepose) | 0.1.0 | 0 | Pure-Rust, no_std, deterministic skeletal animation decompression, wide-SIMD Ao… |
+| 2026-12-25 01:22:48 | [prepose-cook](https://crates.io/crates/prepose-cook) | 0.1.0 | 0 | Offline skeletal animation compressor and normalized V2 bit-rate optimizer targ… |
+| 2026-12-25 01:27:46 | [vihmahoog](https://crates.io/crates/vihmahoog) | 0.3.2 | 0 | Typed client for the Estonian Environment Agency weather XML feeds |
+| 2026-12-25 01:27:59 | [dbio-core](https://crates.io/crates/dbio-core) | 0.1.0 | 0 | Shared building blocks for the dbio database drivers: buffers, hashing, pooling. |
+| 2026-12-25 01:28:01 | [quantlinks-net-air](https://crates.io/crates/quantlinks-net-air) | 1.2.2 | 0 | Sans-io airtime ledger, regulatory profiles, CSMA/LBT, fragmentation, energy me… |
+| 2026-12-25 01:28:26 | [dbio-mssql](https://crates.io/crates/dbio-mssql) | 0.1.0 | 0 | A SQL Server and Azure SQL driver written from the protocol up (TDS 7.4): zero… |
+| 2026-12-25 01:28:36 | [dbio-mysql](https://crates.io/crates/dbio-mysql) | 0.1.0 | 0 | A MySQL and MariaDB driver written from the protocol up: zero allocations per s… |
+| 2026-12-25 01:28:40 | [dbio-postgres](https://crates.io/crates/dbio-postgres) | 0.1.0 | 0 | A PostgreSQL driver written from the protocol up: zero allocations per statemen… |
+| 2026-12-25 01:28:44 | [dbio](https://crates.io/crates/dbio) | 0.1.0 | 0 | Fast, allocation-free database drivers for Rust, written from the wire protocol… |
+| 2026-12-25 01:29:21 | [sabra](https://crates.io/crates/sabra) | 0.1.0 | 0 | Sabra — local-first retrieval engine (lexical + dense + knowledge graph) |
+| 2026-12-25 01:29:40 | [feedparser-rs-cli](https://crates.io/crates/feedparser-rs-cli) | 0.9.1 | 0 | Command line feed reader built on feedparser-rs |
+| 2026-12-25 01:29:42 | [launchctl-tui](https://crates.io/crates/launchctl-tui) | 0.1.1 | 0 | A terminal UI for macOS launchd services |
+| 2026-12-25 01:29:53 | [quantlinks-net-dtn](https://crates.io/crates/quantlinks-net-dtn) | 1.2.2 | 0 | Sans-io delay-tolerant networking: signed contact plans, bundle custody, earlie… |
+| 2026-12-25 01:30:44 | [rust-secure-bus](https://crates.io/crates/rust-secure-bus) | 0.1.0 | 0 | Signed message passing with a Blake3 audit chain — Ed25519 signatures, verified… |
+| 2026-12-25 01:30:44 | [parrot-decision-core](https://crates.io/crates/parrot-decision-core) | 0.1.0 | 0 | Deterministic rules and decision tables for Parrot orchestration |
+| 2026-12-25 01:31:06 | [chappai](https://crates.io/crates/chappai) | 0.5.0 | 0 | Stable local ports and Caddy routes for services in Git worktrees |
+| 2026-12-25 01:35:31 | [tunnipilet](https://crates.io/crates/tunnipilet) | 0.4.1 | 0 | Strongly typed client for Tallinn's public transport data |
+| 2026-12-25 01:36:34 | [glut-app](https://crates.io/crates/glut-app) | 0.3.0 | 0 | What every surface of Glut shares: a session's turns and questions, its store a… |
+| 2026-12-25 01:38:59 | [dbio-arangodb](https://crates.io/crates/dbio-arangodb) | 0.1.0 | 0 | An ArangoDB client written from the HTTP API up: its own HTTP/1.1 and JSON, AQL… |
+| 2026-12-25 01:40:45 | [parrot-decision-runtime](https://crates.io/crates/parrot-decision-runtime) | 0.1.0 | 0 | Decision application adapter for Parrot orchestration |
+| 2026-12-25 01:41:40 | [rsconnect_gpui](https://crates.io/crates/rsconnect_gpui) | 0.4.5 | 0 | GPUI bindings for rsconnect: signals-based reactive state in GPUI apps |
+| 2026-12-25 01:48:48 | [quantlinks-net-media](https://crates.io/crates/quantlinks-net-media) | 1.2.2 | 0 | Sans-io media: PTT half-duplex state, one-way live video policy, async media no… |
+| 2026-12-25 01:49:08 | [quantlinks-net-overlay](https://crates.io/crates/quantlinks-net-overlay) | 1.2.2 | 0 | Kademlia DHT records, unannounce, routing profile plumbing, Profile A orchestra… |
+| 2026-12-25 01:49:16 | [dbio-cassandra](https://crates.io/crates/dbio-cassandra) | 0.1.0 | 0 | An Apache Cassandra and ScyllaDB driver written from the native protocol up: pr… |
+| 2026-12-25 01:49:44 | [logspec](https://crates.io/crates/logspec) | 0.1.0 | 0 | Structured JSON Lines logger with typed errors, cause chains and stack traces.… |
+| 2026-12-25 01:50:45 | [parrot-orchestration-scheme-api](https://crates.io/crates/parrot-orchestration-scheme-api) | 0.1.0 | 0 | VM-neutral Scheme and Rust interoperability boundary for orchestration |
+| 2026-12-25 01:51:46 | [pauli_effect](https://crates.io/crates/pauli_effect) | 0.1.0 | 0 | GPU-accelerated Hartree–Fock and Kohn–Sham DFT using NVIDIA cuEST |
+| 2026-12-25 01:55:02 | [gamut-heif](https://crates.io/crates/gamut-heif) | 0.0.0 | 0 | Placeholder reserving the name for the shared HEIF/MIAF still-image layer under… |
+| 2026-12-25 01:59:31 | [dbio-clickhouse](https://crates.io/crates/dbio-clickhouse) | 0.1.0 | 0 | A ClickHouse driver written from the native TCP protocol up: blocks read in pla… |
+| 2026-12-25 02:00:44 | [parrot-orchestration-parrot-adapter](https://crates.io/crates/parrot-orchestration-parrot-adapter) | 0.1.0 | 0 | Parrot Actor Runtime adapter for orchestration nodes |
+| 2026-12-25 02:08:05 | [quantlinks-net-parcel](https://crates.io/crates/quantlinks-net-parcel) | 1.2.2 | 0 | Durable E0 custody queue storage, sequence vector persistence, sneakernet bundl… |
+| 2026-12-25 02:09:05 | [quantlinks-net-plugins](https://crates.io/crates/quantlinks-net-plugins) | 1.2.2 | 0 | Sandboxed Wasmtime Component Model plugin host with WIT capabilities, attenuate… |
+| 2026-12-25 02:09:44 | [dbio-cockroach](https://crates.io/crates/dbio-cockroach) | 0.1.0 | 0 | CockroachDB on dbio-postgres: transactions retried the way CockroachDB asks (th… |
+| 2026-12-25 02:10:44 | [parrot-orchestration-agent-adapter](https://crates.io/crates/parrot-orchestration-agent-adapter) | 0.1.0 | 0 | Agent application adapter for Parrot orchestration |
+| 2026-12-25 02:12:47 | [bald-wildcards](https://crates.io/crates/bald-wildcards) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 02:19:25 | [lanterm](https://crates.io/crates/lanterm) | 0.2.0 | 0 | Terminal dashboard that finds what runs on a Linux host and shows it on any scr… |
+| 2026-12-25 02:19:54 | [langdu](https://crates.io/crates/langdu) | 0.1.0 | 0 | Chinese reading app with a pop-up dictionary, read-aloud voices and translation… |
+| 2026-12-25 02:19:58 | [dbio-druid](https://crates.io/crates/dbio-druid) | 0.1.0 | 0 | An Apache Druid SQL client written from the HTTP API up: its own HTTP/1.1 and J… |
+| 2026-12-25 02:20:46 | [confq-core](https://crates.io/crates/confq-core) | 0.0.1 | 0 | The new name of ymlio, the command line tool that changes YAML and JSON files a… |
+| 2026-12-25 02:20:58 | [confq](https://crates.io/crates/confq) | 0.0.1 | 0 | The new name of ymlio, the command line tool that changes YAML and JSON files a… |
+| 2026-12-25 02:21:24 | [bbxlang-html](https://crates.io/crates/bbxlang-html) | 0.4.0 | 0 | Renders bbxlang (BBCode on steroids) as safe HTML. |
+| 2026-12-25 02:21:53 | [kexcheck](https://crates.io/crates/kexcheck) | 0.1.0 | 0 | Checks SSH and TLS servers against the NSA post-quantum advisory PP-26-4956 |
 
 ## Data source
 
