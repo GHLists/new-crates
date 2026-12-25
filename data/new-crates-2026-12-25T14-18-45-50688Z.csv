@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T13:26:00.852234Z,fcs-raw,0.1.0,0,0,https://github.com/gregorycarnegie/fcs-raw,"Camera RAW decoding in safe, machine-checked Rust: DNG and the camera makers' own formats."
+2026-12-25T13:27:28.993512Z,lwm2m,0.1.0,0,0,https://github.com/noahdgrant/lwm2m-rs,"Lightweight M2M (LwM2M) client and server, over UDP and DTLS. No C dependencies."
+2026-12-25T13:28:10.734055Z,divecomputer,0.2.0,0,0,https://github.com/michidk/divecomputer-rs,"Download, parse and export dive computer logs with optional native and browser transports"
+2026-12-25T13:28:50.429106Z,limitless-ui,0.2.0,0,0,https://github.com/LimitlessSoft/limitless-ui,A GUI toolkit that draws every pixel itself.
+2026-12-25T13:28:53.097863Z,limitless-theme-light,0.2.0,0,0,https://github.com/LimitlessSoft/limitless-ui,A light theme for limitless-ui.
+2026-12-25T13:28:53.819166Z,limitless-themes,0.2.0,0,0,https://github.com/LimitlessSoft/limitless-ui,A collection of extra themes for limitless-ui.
+2026-12-25T13:28:56.641016Z,limitless-device-preview,0.2.0,0,0,https://github.com/LimitlessSoft/limitless-ui,"Shows a limitless-ui app on simulated phones and tablets, on your desktop."
+2026-12-25T13:29:25.960133Z,reforge-dpkg-control-inventory,0.1.0,0,0,,Preview dpkg-query control-list and control-show results from a Debian info directory snapshot across multiarch layouts.
+2026-12-25T13:34:59.902182Z,just-damn,0.1.0,0,0,https://github.com/smresponsibilities/Damn,"Zero-dependency joke crate and CLI with classic, stretched, and native popup DAMNs."
+2026-12-25T13:35:00.597193Z,xen-lend,0.1.0-dev.7,0,0,https://github.com/axxa-dev/Xen,"Shows a view of one application of the XEN UI engine in another, once the person agreed in both"
+2026-12-25T13:40:04.485261Z,reforge-dpkg-trigger-queue,0.1.0,0,0,,Preview how Debian dpkg-trigger rewrites deferred Unincorp queue bytes for an await or no-await activation.
+2026-12-25T13:41:26.819747Z,lynx-leptos,0.4.0,0,0,https://github.com/sany-creator/lynx-rust,Fine-grained Leptos reactive_graph renderer backend for LynxEngine
+2026-12-25T13:42:14.090819Z,praeco-grpc-json,0.2.0,0,0,https://github.com/AlfredWeirich/praeco-rs,"Dynamic REST/JSON-to-gRPC transcoding engine for Rust: zero-codegen JSON <-> Protobuf framing via prost-reflect, gRPC-to-HTTP status mapping, and dual v1/v1alpha Server Reflection with TTL + stale-wh…"
+2026-12-25T13:42:21.459352Z,praeco-cache,0.2.0,0,0,https://github.com/AlfredWeirich/praeco-rs,Protocol-agnostic async caching primitives: cancellation-safe Singleflight request coalescing (thundering-herd prevention) and O(1) lock-free GenerationFences for bounded-memory namespace invalidation
+2026-12-25T13:42:39.03795Z,praeco-cli-runtime,0.2.0,0,0,https://github.com/AlfredWeirich/praeco-rs,"Shared CLI observability and lifecycle bootstrap for Praeco binaries: collision-free dual stdout/file tracing, OpenTelemetry OTLP export, zero-overhead silent NoSubscriber mode, and graceful OS shutd…"
+2026-12-25T13:42:51.38971Z,praeco-limits,0.2.0,0,0,https://github.com/AlfredWeirich/praeco-rs,"Fail-closed DoS protection, float-free u64 GCRA & fixed-window rate limiters, RAII per-IP connection tracker, lock-free 3-state circuit breaker, and body-aware Tower concurrency limiting for Rust"
+2026-12-25T13:43:08.465143Z,praeco-shield,0.2.0,0,0,https://github.com/AlfredWeirich/praeco-rs,"Zero-Trust HTTP edge security primitives and Tower middleware: RFC 3986 path canonicalization, dual-stack CIDR allow/deny filtering, streaming HTTP/gRPC payload caps, zip-bomb decompression guards, s…"
+2026-12-25T13:45:26.251404Z,kugi,0.1.1,0,0,https://github.com/saltnpepper97/kugi,"A small, strict config language for system software"
+2026-12-25T13:45:35.021559Z,kugi-cli,0.1.1,0,0,https://github.com/saltnpepper97/kugi,"The kugi command: check, format and query Kugi config files"
+2026-12-25T13:51:15.821545Z,bald-elf-relink-map,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-25T13:51:42.463311Z,reforge-dpkg-file-interests,0.1.0,0,0,,Predict pending file triggers and awaited packages from a Debian dpkg file interest snapshot.
+2026-12-25T13:52:48.767103Z,rusty_nvdec,0.1.0,0,0,https://github.com/Remade-With-Rust/remade_ffmpeg_rs,"Pure-Rust front end to NVIDIA's NVDEC hardware video decoder. H.264, HEVC (4:4:4 included), AV1, VP9, VP8, MPEG-1/2/4 and VC-1 to NV12, P010 or planar YUV on Linux and Windows x86-64, in host memory…"
+2026-12-25T13:55:18.426929Z,nrecall-rules,0.1.0,0,0,https://github.com/FourmiCrobe/nrecall,"Rules of nrecall, a memory server shared by people and agents: rights, sharing, reading and forgetting."
+2026-12-25T13:55:19.520065Z,lns-image-index,0.146.0,0,0,https://github.com/lensapp/lens-sandbox,"The index of an OCI image: how the bytes that a registry serves are read as one, which entry a platform selects, and how an index is assembled from its entries."
+2026-12-25T13:55:20.974956Z,nrecall,0.1.0,0,0,https://github.com/FourmiCrobe/nrecall,"Memory server for people and agents: private and shared memories, with provenance, access rights and forgetting."
+2026-12-25T13:55:48.919941Z,praeco-web,0.2.0,0,0,https://github.com/AlfredWeirich/praeco-rs,"Lightweight, zero-proxy-runtime HTTP handler SDK for Rust & Praeco: matchit radix WebRouter, Axum-style typed extractors (State, FromRef, Path, Query, Json, UserRoles, mTLS/JWT identity), and automat…"
+2026-12-25T13:56:15.018924Z,nglaravel,0.1.0,0,0,https://git.rocker.services/rocker/rust-nglaravel,Serves an Angular app from Laravel for Rust
+2026-12-25T14:01:40.786384Z,openanalysis-analyze,3.1.0,0,0,https://github.com/shcallaway/openanalysis,"Listens to audio files and writes openanalysis documents: tempo, beat grid, key and a preview waveform"
+2026-12-25T14:05:54.879623Z,comfort-core,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Foundational typed IDs, configuration, errors, bounded logging, and module lifecycle for Comfort Framework"
+2026-12-25T14:06:09.194992Z,comfort-testkit,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Deterministic clocks, seeded PRNG, simulated packet networks, and fault-injection harnesses for Comfort Framework"
+2026-12-25T14:06:15.054799Z,comfort-net,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Bounded buffer pools, zero-prealloc frame codecs, fair session scheduling, and generic TCP/UDP transports for Comfort Framework"
+2026-12-25T14:06:20.682585Z,comfort-adapter-enet,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,Memory-safe reliable/sequenced UDP protocol adapter with stateless anti-amplification cookies for Comfort Framework
+2026-12-25T14:06:27.976685Z,comfort-security,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"TLS hot-reload, ACME challenges, trusted proxy CIDR sanitization, bounded anti-DDoS Shield, nftables dry-run planner, Argon2id RBAC Vault, and Sentinel metrics"
+2026-12-25T14:09:21.425338Z,spdx3-rs,0.0.1,0,0,https://github.com/KazuyoshiAkiyama/spdx3-rs,"SPDX 3 core library in Rust: data model, JSON-LD read/write, indexing and search. Usable as a crate and as WebAssembly."
+2026-12-25T14:11:36.8913Z,packhorse-core,0.1.1,0,0,https://github.com/tathankochi/packhorse,"Core of packhorse: message envelopes, the outbox relay and the consuming endpoint, without a database or a broker"
+2026-12-25T14:11:38.657419Z,packhorse-postgres,0.1.1,0,0,https://github.com/tathankochi/packhorse,PostgreSQL outbox and inbox for packhorse
+2026-12-25T14:11:39.415291Z,packhorse-rabbitmq,0.1.1,0,0,https://github.com/tathankochi/packhorse,RabbitMQ transport for packhorse
+2026-12-25T14:11:41.827403Z,packhorse,0.1.1,0,0,https://github.com/tathankochi/packhorse,"Reliable messages between services: transactional outbox, inbox, retries and dead letters, compatible with MassTransit"
+2026-12-25T14:16:28.935994Z,comfort-adapter-http,1.1.0-rc.1,0,0,https://github.com/YanIanZ/Comfort,"Hardened Hyper + rustls HTTPS/HTTP gateway, bounded body/header/WebSocket framing, ACME HTTP-01 endpoint, and loopback admin plane"
