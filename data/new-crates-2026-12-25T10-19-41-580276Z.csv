@@ -1,0 +1,70 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T09:19:53.929571Z,sei-transcript-ir,0.1.0,0,0,https://github.com/seidotdev/sei,"What a coding agent said and did, in one form for all of them. Ported from session-migrate"
+2026-12-25T09:19:56.00741Z,sei-plugin,0.1.0,0,0,https://github.com/seidotdev/sei,"What a plugin for Sei says about itself, and how it talks to Sei"
+2026-12-25T09:19:58.164333Z,sei-crypto,0.1.0,0,0,https://github.com/seidotdev/sei,Pairing and encryption between a Sei Space and its devices
+2026-12-25T09:20:00.483653Z,sei-types,0.1.0,0,0,https://github.com/seidotdev/sei,"The words of the Sei protocol: requests, answers, events and their rules"
+2026-12-25T09:20:02.969577Z,sei-client-core,0.1.0,0,0,https://github.com/seidotdev/sei,"What every client of a Sei Space shares, also in a web page"
+2026-12-25T09:20:36.360482Z,runeengine_rmod_manifest,0.1.0,0,0,https://github.com/runeengine/rune,Parsing and data model for rmod.toml mod manifests
+2026-12-25T09:20:38.182724Z,runeengine_rmod,0.1.0,0,0,https://github.com/runeengine/rune,The rmod package format for Rune mods
+2026-12-25T09:20:40.215399Z,runeengine_manifest,0.1.0,0,0,https://github.com/runeengine/rune,Parsing and data model for rune.toml project manifests
+2026-12-25T09:20:40.603532Z,runeengine_rmod_api,0.1.0,0,0,https://github.com/runeengine/rune,Request and response types of the rmod registry HTTP API
+2026-12-25T09:20:42.350278Z,runeengine_rmod_client,0.1.0,0,0,https://github.com/runeengine/rune,Client for the rmod registry API
+2026-12-25T09:22:48.528869Z,injection-site-rotator,0.1.0,0,0,https://github.com/kincurve/injection-site-rotator,"Rank your own list of injection sites by rest time: never used first, then longest rested. Site rotation only, no dependencies."
+2026-12-25T09:22:50.169417Z,couple-quiz-questions,0.1.0,0,0,https://github.com/syncedai/couple-quiz-questions,"A deck of 162 original quiz questions for couples (would-you-rather, newlywed game, guess my answer) with a seeded picker."
+2026-12-25T09:22:51.96979Z,daily-couple-question,0.1.0,0,0,https://github.com/duskfortwo/daily-couple-question,"A reflective question for couples chosen from the calendar date, so both partners get the same one, plus a days-together counter."
+2026-12-25T09:22:53.561116Z,attachment-style-quiz,0.1.0,0,0,https://github.com/securelyai/attachment-style-quiz,"Items and scorer for a 24-statement attachment style quiz with original wording, for self-reflection. Not a diagnosis."
+2026-12-25T09:23:36.959873Z,axioval-cbor,0.11.0,0,0,https://github.com/axioval/engine,"Deterministic CBOR (RFC 8949) of the JSON data model for serde: one encoding per value, strict and bounded reading"
+2026-12-25T09:23:55.249557Z,sc-agent-schema,0.5.1,0,0,https://github.com/randlee/sc-agent,Shared schema support for sc-agent.
+2026-12-25T09:24:37.317026Z,sc-agent-sqlite,0.5.1,0,0,https://github.com/randlee/sc-agent,Shared sqlite support for sc-agent.
+2026-12-25T09:24:46.4468Z,reforge-dpkg-dsc-fields,0.1.0,0,0,,"Preview Debian dpkg-source .dsc field overrides, missing-field diagnostics and removals before substitution."
+2026-12-25T09:26:02.333668Z,lipos-android,0.5.0,0,0,https://github.com/dxsl-org/lipos,Native Android platform adapter for Lipos (android-activity GameActivity + thin Kotlin bridge)
+2026-12-25T09:26:12.969855Z,sei-link,0.1.0,0,0,https://github.com/seidotdev/sei,"The connection to a Sei Space: locally, directly or through a relay"
+2026-12-25T09:28:02.019979Z,lairport-transfer,0.1.0-alpha.1,0,0,https://github.com/lairport/lairport,"Downloads to a file and uploads from one for Lairport apps, only in the app's own folders."
+2026-12-25T09:28:29.325948Z,rightkit-vault-provider-ffi,0.1.0,0,0,https://github.com/bogusyogi/rightkit,"The C ABI over rightkit-vault-provider for a native host's static library: open a vault file with a root key, list identities, fill, save and sign, with buffers Rust allocates and zeroes. The vault f…"
+2026-12-25T09:28:51.215694Z,synthetic-performer-manifest,0.1.0,0,0,,Screen ad assets for synthetic-performer disclosure gaps and emit a verifiable manifest receipt. Not legal advice.
+2026-12-25T09:31:48.066591Z,axioval-city,0.11.0,0,0,https://github.com/axioval/engine,City models as evidence sources: what the CityJSON and CityGML adapters of Axioval share
+2026-12-25T09:31:54.39764Z,axioval-pointcloud,0.11.0,0,0,https://github.com/axioval/engine,"Point clouds (LAS, LAZ, E57) as geometry evidence for Axioval"
+2026-12-25T09:32:01.481047Z,axioval-binary,0.11.0,0,0,https://github.com/axioval/engine,"Open binary interchange of Axioval rule packages, reports and meshes: deterministic CBOR and aligned arrays in one checked container"
+2026-12-25T09:32:08.033753Z,axioval-citygml,0.11.0,0,0,https://github.com/axioval/engine,CityGML semantic source adapter for Axioval
+2026-12-25T09:32:13.775413Z,axioval-cityjson,0.11.0,0,0,https://github.com/axioval/engine,CityJSON semantic source adapter for Axioval
+2026-12-25T09:33:01.010088Z,laravel-audit-chain,0.1.0,0,0,https://github.com/riseno/laravel-audit-chain,"A tamper-evident audit log for Laravel Rust: append-only events in one hash chain per organization and one for the application, hashed as RFC 8785 canonical JSON, with chain heads, verify, backfill,…"
+2026-12-25T09:33:39.927957Z,mcp-jack,0.0.0,0,0,https://github.com/PHPCraftdream/mcp-jack,Placeholder release that reserves the crates.io crate name; the real releases come from the GitHub repository.
+2026-12-25T09:35:13.650715Z,reforge-dpkg-source-version,0.1.0,0,0,,Inspect Debian source versions and preview dpkg-source extraction diagnostics using Perl Dpkg::Version semantics.
+2026-12-25T09:36:00.587489Z,lipos-ios,0.5.0,0,0,https://github.com/dxsl-org/lipos,Native iOS platform adapter for Lipos (C-ABI + CAMetalLayer/softbuffer + AccessKit + thin Swift shell)
+2026-12-25T09:36:28.070191Z,sei-client,0.1.0,0,0,https://github.com/seidotdev/sei,Use a Sei Space from your own application
+2026-12-25T09:40:32.786517Z,ludishtein,1.0.1,0,0,https://github.com/johnmorrisdotca/ludishtein,"Did you mean? Finds the closest word in a list, near-duplicates and the similarity of two strings: Levenshtein, Jaro-Winkler, fuzzy ratios and more. Fast, no dependencies, no unsafe code."
+2026-12-25T09:45:22.965319Z,adoreka-charts-core,0.1.0,0,0,https://github.com/iamAhsanMalik/adoreka-charts,"Pure-Rust charting engine for Dioxus & WASM — Scene IR, 16 chart types, LTTB downsampling, financial indicators, and 177-country 3D WorldMap."
+2026-12-25T09:45:36.841469Z,uxide-cli,0.1.0,0,0,https://github.com/k18k/uxide,"The `uxide` command: create, run and build Uxide apps for iOS, Android and the web."
+2026-12-25T09:45:37.764546Z,uxide-macros,0.1.0,0,0,https://github.com/k18k/uxide,"The `ux!`, `#[component]` and `#[uxide::main]` macros of the Uxide framework."
+2026-12-25T09:45:39.867264Z,uxide,0.1.0,0,0,https://github.com/k18k/uxide,"Build iOS, Android and web apps from one Rust codebase, with native views and no virtual DOM."
+2026-12-25T09:45:46.74152Z,reforge-dpkg-buildinfo-status,0.1.0,0,0,,"Inspect a Debian dpkg status paragraph for dpkg-genbuildinfo installed package, virtual provider and dependency facts."
+2026-12-25T09:46:16.173509Z,adoreka-charts,0.1.0,0,0,https://github.com/iamAhsanMalik/adoreka-charts,"Dioxus 0.8 headless charting library — 16 accessible SVG & HTML5 Canvas2D chart types, financial indicators, and 177-country 3D WorldMap."
+2026-12-25T09:51:47.835878Z,opensandbox-client,1.2.1,0,0,https://github.com/OpenSandbox-Labs/OpenSandbox,OpenSandbox Labs transport client and opensandboxctl CLI
+2026-12-25T09:52:09.240396Z,opensandbox-sdk,1.2.1,0,0,https://github.com/OpenSandbox-Labs/OpenSandbox,Async Rust SDK for OpenSandbox Labs
+2026-12-25T09:55:32.684758Z,tre-core,0.3.0,0,0,,"Core primitives, QRL identity, TRES binary snapshot codec, and RFC 9457 coded errors for Tre Framework"
+2026-12-25T09:56:18.73014Z,reforge-dpkg-buildinfo-host,0.1.0,0,0,,"Preview Debian dpkg-genbuildinfo Build-Path and Build-Kernel-Version fields from feature flags, vendor roots and host observations."
+2026-12-25T09:56:56.593173Z,tre-compiler,0.3.0,0,0,,"Oxc-based TSX/TS analyzer, $() QRL splitter, static capture verifier, AOT SSR compiler, and ESM transpiler"
+2026-12-25T09:57:13.320626Z,tre-ssr,0.3.0,0,0,,Streaming out-of-order SSR and resumable container renderer on Giong
+2026-12-25T09:57:51.470236Z,tre-live,0.3.0,0,0,,Live Signal binary delta broker over SSE and cross-worker Giong channels
+2026-12-25T09:58:21.763251Z,tre-bundler,0.3.0,0,0,,"QRL chunk clustering, minification/gzip sizing, and TreManifest builder"
+2026-12-25T09:59:53.169669Z,rightkit-app-cli,0.1.0,0,0,https://github.com/bogusyogi/rightkit,Terminal output shared by application command-line programs: escaped text and byte counts.
+2026-12-25T10:04:46.01527Z,detfence,0.1.0,0,0,https://github.com/a209m/detfence,Static & link-time determinism boundary auditor for Distributed Simulation Testing (DST)
+2026-12-25T10:06:02.441967Z,tre-router,0.3.0,0,0,,"Per-worker lock-free Tre router, parallel loaders, progressive Form actions, and Markov preload hints on giong-web"
+2026-12-25T10:06:50.975958Z,reforge-dpkg-buildinfo-output,0.1.0,0,0,,Preview Debian dpkg-genbuildinfo output naming and the filenames remaining in debian/files after registration.
+2026-12-25T10:08:12.676241Z,runeengine_scribe,0.1.0,0,0,https://github.com/runeengine/rune,Package manager that resolves mods declared in rune.toml
+2026-12-25T10:08:13.842907Z,runeengine_toolchain,0.1.0,0,0,https://github.com/runeengine/rune,"Versions of the Rune runtime installed side by side, and picking one for a project"
+2026-12-25T10:08:15.281775Z,runeengine_cli,0.1.0,0,0,https://github.com/runeengine/rune,The rune command: runs Rune projects with an installed runtime and manages their mods and runtimes
+2026-12-25T10:08:45.82001Z,shed-record-derive,0.4.0,0,0,https://gitlab.com/guyjrt/shed,Derives a plain record's table for shed-record from its serde attributes.
+2026-12-25T10:09:08.628126Z,shed-record,0.4.0,0,0,https://gitlab.com/guyjrt/shed,The one codec behind shed's plain wire records: each record is a table of its fields.
+2026-12-25T10:09:19.888114Z,shed-proto-acp,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"An ACP terminal's session, usage, settings, sandbox and the prompt framing."
+2026-12-25T10:09:28.84971Z,shed-proto-flow,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"shed's error codes, and its flow tables with their engine."
+2026-12-25T10:09:45.453651Z,shed-proto-accounts,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"shed's account types: the accounts' keys of a provider record, usage, money and proxy keys."
+2026-12-25T10:11:49.637277Z,ada-tlv,1.5.0,0,0,https://github.com/junkdog/ada-md,"Reads ASN.1 (DER, BER) and CBOR as a flat tree of items with their places in the bytes, for viewers"
+2026-12-25T10:11:52.786612Z,ada-hex,1.5.0,0,0,https://github.com/junkdog/ada-md,"Shows binary files as a tree and hex: ASN.1 (DER, PEM), CBOR and COSE. ada's hex view, and a hex dumper alone"
+2026-12-25T10:14:50.75899Z,bald-layout-default-addresses,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T10:14:53.458408Z,bald-layout-default-order,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T10:14:56.661689Z,bald-layout-reserved-headers,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T10:16:11.553971Z,tre-mcp,0.3.0,0,0,,Unified AI Agent MCP server combining Giong runtime observability and Tre web/resumability introspection
+2026-12-25T10:17:22.351716Z,reforge-dpkg-scansources-fields,0.1.0,0,0,,"Preview Debian dpkg-scansources priority, section and maintainer selection from binary and source overrides."
+2026-12-25T10:17:40.913662Z,shed-proto-machine,0.4.0,0,0,https://gitlab.com/guyjrt/shed,"shed's machine types: exec, files, code search, slots, installs, screens, scripts and secrets."
+2026-12-25T10:19:14.343901Z,owlagent-prices,0.0.0,0,0,https://github.com/owlfoundry/owlagent,Exact model pricing catalogs for OwlAgent
