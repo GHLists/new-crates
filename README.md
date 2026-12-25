@@ -8,80 +8,54 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 20:22 UTC
+## Latest list — 2026-12-25 21:18 UTC
 
-New crates published between 2026-12-25 19:21 UTC and 2026-12-25 20:22 UTC.
+New crates published between 2026-12-25 20:22 UTC and 2026-12-25 21:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T20-22-09-080564Z.csv)
+[Full CSV](data/new-crates-2026-12-25T21-18-46-063129Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 19:22:00 | [retex-flow](https://crates.io/crates/retex-flow) | 2.12.1 | 0 | The model of a text document that retex's ODT, DOCX, HTML, EPUB and Markdown ou… |
-| 2026-12-25 19:22:05 | [retex-pdf-reader](https://crates.io/crates/retex-pdf-reader) | 2.12.1 | 0 | Reads PDF files for retex: cross-reference data, objects, stream filters, pages… |
-| 2026-12-25 19:23:11 | [bald-macho-name-map](https://crates.io/crates/bald-macho-name-map) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 19:23:49 | [axonr](https://crates.io/crates/axonr) | 0.2.0 | 0 | Memory-efficient neural model training library in Rust for training capable mod… |
-| 2026-12-25 19:26:07 | [nonzero-duration](https://crates.io/crates/nonzero-duration) | 0.1.0 | 0 | A duration that is never zero. |
-| 2026-12-25 19:26:28 | [oficrab-xls](https://crates.io/crates/oficrab-xls) | 0.1.0 | 0 | Reads the binary workbooks of Excel 97 to 2003 for Oficrab |
-| 2026-12-25 19:26:42 | [nativeview-layout-yoga](https://crates.io/crates/nativeview-layout-yoga) | 0.2.0 | 0 | Real React Native Yoga C++20 LayoutEngine implementation for native-view-engine |
-| 2026-12-25 19:26:55 | [hexcomb-tables](https://crates.io/crates/hexcomb-tables) | 0.8.0 | 0 | What Hexcomb and its reader for databases and spreadsheets say to each other |
-| 2026-12-25 19:27:08 | [protoc-rs-csharp-generator](https://crates.io/crates/protoc-rs-csharp-generator) | 0.0.0 | 0 | Generates the same C# code as protoc, for protoc-rs |
-| 2026-12-25 19:27:25 | [ailee-verify](https://crates.io/crates/ailee-verify) | 1.0.0 | 0 | Standalone independent Rust verifier and conformance runner for AILEE Runtime P… |
-| 2026-12-25 19:27:30 | [amun](https://crates.io/crates/amun) | 0.1.0 | 0 | name |
-| 2026-12-25 19:29:31 | [transit-wasm](https://crates.io/crates/transit-wasm) | 0.3.1 | 0 | Browser (wasm-bindgen) bindings for transit clients |
-| 2026-12-25 19:32:56 | [mascaron](https://crates.io/crates/mascaron) | 0.1.0 | 0 | A living face made of dots for egui, iced, Slint or any pixel buffer |
-| 2026-12-25 19:33:24 | [mascaron-egui](https://crates.io/crates/mascaron-egui) | 0.1.0 | 0 | An egui widget that shows a living face made of dots |
-| 2026-12-25 19:33:40 | [openkeri-tsp](https://crates.io/crates/openkeri-tsp) | 0.1.0 | 0 | Messages of the Trust Spanning Protocol (Trust over IP, Release 1.0) between id… |
-| 2026-12-25 19:33:48 | [mascaron-iced](https://crates.io/crates/mascaron-iced) | 0.1.0 | 0 | An iced widget that shows a living face made of dots |
-| 2026-12-25 19:34:10 | [mascaron-maker](https://crates.io/crates/mascaron-maker) | 0.1.0 | 0 | Turn a portrait photo into an animated 3D face made of dots |
-| 2026-12-25 19:34:15 | [oficrab](https://crates.io/crates/oficrab) | 0.1.0 | 0 | Native document conversion to PDF and plain text: DOCX, DOC, XLSX, XLS, PPTX, P… |
-| 2026-12-25 19:34:23 | [waywi-wayland](https://crates.io/crates/waywi-wayland) | 0.4.2 | 0 | Wayland client, seat and surface management, SHM pools, and protocol extensions… |
-| 2026-12-25 19:34:36 | [rightkit-content-views](https://crates.io/crates/rightkit-content-views) | 0.1.0 | 0 | Remote pages as child web views of a Tauri window: bounds, per-slot profiles, o… |
-| 2026-12-25 19:35:10 | [waywi-runtime](https://crates.io/crates/waywi-runtime) | 0.4.2 | 0 | MVU runtime, calloop event loop, headless harness, subscriptions, and effects f… |
-| 2026-12-25 19:37:01 | [piqueld-build](https://crates.io/crates/piqueld-build) | 0.2.0 | 0 | Nested Cargo builds and migration checks for the build scripts of piqueld's cra… |
-| 2026-12-25 19:37:07 | [piqueld-config](https://crates.io/crates/piqueld-config) | 0.2.0 | 0 | Configuration, DNS provider accounts, state directories and local API clients o… |
-| 2026-12-25 19:37:08 | [piqueld-docker](https://crates.io/crates/piqueld-docker) | 0.2.0 | 0 | Docker Engine and Swarm boundary of the piqueld daemon |
-| 2026-12-25 19:37:09 | [piqueld-store](https://crates.io/crates/piqueld-store) | 0.2.0 | 0 | Control-plane state of the piqueld daemon: SQLite persistence, command acceptan… |
-| 2026-12-25 19:37:16 | [protoc-rs-java-generator](https://crates.io/crates/protoc-rs-java-generator) | 0.0.0 | 0 | Generates the same Java code as protoc, for protoc-rs |
-| 2026-12-25 19:37:42 | [rightkit-media-library](https://crates.io/crates/rightkit-media-library) | 0.1.0 | 0 | Media library on SQLite: opened-history, watchlist, playback progress and unifi… |
-| 2026-12-25 19:39:12 | [tertium-macros](https://crates.io/crates/tertium-macros) | 0.1.0 | 0 | Procedural macros generating compiler contracts and typed session registrations… |
-| 2026-12-25 19:39:33 | [rightkit-mpv](https://crates.io/crates/rightkit-mpv) | 0.1.0 | 0 | mpv as a supervised helper process over a private JSON IPC channel with a typed… |
-| 2026-12-25 19:39:33 | [tertium-session](https://crates.io/crates/tertium-session) | 0.1.0 | 0 | One owner-thread session per app instance: shared event decoder and ordered A2U… |
-| 2026-12-25 19:39:47 | [tertium-control-macros](https://crates.io/crates/tertium-control-macros) | 0.1.0 | 0 | Derive macro translating named Rust fields into typed A2UI catalog entries. |
-| 2026-12-25 19:39:58 | [tertium](https://crates.io/crates/tertium) | 0.1.0 | 0 | Typed page controllers for Tertium apps. |
-| 2026-12-25 19:40:06 | [tertium-controls](https://crates.io/crates/tertium-controls) | 0.1.0 | 0 | Declare portable controls and export one A2UI catalog per package. |
-| 2026-12-25 19:41:51 | [rightkit-stremio](https://crates.io/crates/rightkit-stremio) | 0.1.0 | 0 | Neutral parts of a Stremio add-on client: bounded public-web requests, add-on U… |
-| 2026-12-25 19:42:36 | [unworm](https://crates.io/crates/unworm) | 0.0.1 | 0 | Local-only incident kit for developer machines hit by credential-stealing suppl… |
-| 2026-12-25 19:44:46 | [oficrab-cli](https://crates.io/crates/oficrab-cli) | 0.1.0 | 0 | Command-line document converter |
-| 2026-12-25 19:45:52 | [graphlink-speech](https://crates.io/crates/graphlink-speech) | 0.3.5 | 0 | graphlink-speech: the room's speaker as a peer: the seat creates a Say entity w… |
-| 2026-12-25 19:45:52 | [graphlink-voice](https://crates.io/crates/graphlink-voice) | 0.3.5 | 0 | graphlink-voice: the room's microphone as a peer: voice activity and speech to… |
-| 2026-12-25 19:47:11 | [nativeview-lottie](https://crates.io/crates/nativeview-lottie) | 0.2.0 | 0 | Declarative Lottie vector animation table (nv.lottie), Lottie JSON parser, flat… |
-| 2026-12-25 19:47:21 | [protoc-rs-kotlin-generator](https://crates.io/crates/protoc-rs-kotlin-generator) | 0.0.0 | 0 | Generates the same Kotlin code as protoc, for protoc-rs |
-| 2026-12-25 19:49:30 | [thaum-macros](https://crates.io/crates/thaum-macros) | 0.1.0 | 0 | Procedural macros for typed quantity spaces, rates and linear maps in thaum |
-| 2026-12-25 19:49:30 | [thaum-model](https://crates.io/crates/thaum-model) | 0.1.0 | 0 | Coordinate spaces, state increments, rates and checked linear maps |
-| 2026-12-25 19:49:33 | [thaum-core](https://crates.io/crates/thaum-core) | 0.1.0 | 0 | Typed physical quantities with readable arithmetic and unit-aware input |
-| 2026-12-25 19:49:35 | [thaum-autodiff](https://crates.io/crates/thaum-autodiff) | 0.1.0 | 0 | Typed forward-mode differentiation and finite differences for physical models |
-| 2026-12-25 19:49:36 | [thaum-signals](https://crates.io/crates/thaum-signals) | 0.1.0 | 0 | Logarithmic levels, noise densities and temperature coefficients for thaum |
-| 2026-12-25 19:50:56 | [tertium-compiler](https://crates.io/crates/tertium-compiler) | 0.1.0 | 0 | Tertium compiler, ttm: scaffold, check, and build Tertium apps for Web and nati… |
-| 2026-12-25 19:53:45 | [rightkit-stream-server](https://crates.io/crates/rightkit-stream-server) | 0.1.0 | 0 | Supervisor and lease client for an on-demand loopback stream-server sidecar tha… |
-| 2026-12-25 19:58:00 | [nativeview-math](https://crates.io/crates/nativeview-math) | 0.2.0 | 0 | Standalone pure-Rust LaTeX math parser, spoken-text accessibility label generat… |
-| 2026-12-25 20:00:00 | [format198x-commodore-amiga-amos](https://crates.io/crates/format198x-commodore-amiga-amos) | 0.1.0 | 0 | Saved AMOS programs — dependency-free splitting into header, tokenised body and… |
-| 2026-12-25 20:00:24 | [tinifly](https://crates.io/crates/tinifly) | 1.0.0 | 0 | Make PNG and JPEG files smaller, in place, without a web service |
-| 2026-12-25 20:01:27 | [thin-rust-crc32](https://crates.io/crates/thin-rust-crc32) | 0.0.0 | 0 | Name holder for thin-rust-crc32; the first usable version is 0.1.0 |
-| 2026-12-25 20:01:33 | [thin-rust-xxh64](https://crates.io/crates/thin-rust-xxh64) | 0.0.0 | 0 | Name holder for thin-rust-xxh64; the first usable version is 0.1.0 |
-| 2026-12-25 20:01:38 | [thin-rust-fnv](https://crates.io/crates/thin-rust-fnv) | 0.0.0 | 0 | Name holder for thin-rust-fnv; the first usable version is 0.1.0 |
-| 2026-12-25 20:01:45 | [thin-rust-mix](https://crates.io/crates/thin-rust-mix) | 0.0.0 | 0 | Name holder for thin-rust-mix; the first usable version is 0.1.0 |
-| 2026-12-25 20:01:51 | [thin-rust-deflate](https://crates.io/crates/thin-rust-deflate) | 0.0.0 | 0 | Name holder for thin-rust-deflate; the first usable version is 0.1.0 |
-| 2026-12-25 20:02:17 | [subnetz](https://crates.io/crates/subnetz) | 0.0.1 | 0 | IPv4 addressing and subnetting engine that explains itself: inspect, split, VLS… |
-| 2026-12-25 20:03:43 | [xconn-cluster](https://crates.io/crates/xconn-cluster) | 0.11.0 | 0 | Wire protocol for links between routers in an xconn cluster |
-| 2026-12-25 20:08:41 | [hyperlane-plugin-load-shed](https://crates.io/crates/hyperlane-plugin-load-shed) | 24.7.0 | 0 | Ultra-fast CoDel (Controlled Delay) and priority-aware deterministic RED adapti… |
-| 2026-12-25 20:08:42 | [wt-worktree](https://crates.io/crates/wt-worktree) | 0.1.0 | 0 | A fast git worktree manager CLI |
-| 2026-12-25 20:12:51 | [eloui_lucide_icons](https://crates.io/crates/eloui_lucide_icons) | 0.1.0 | 0 | Lucide icon source adapter for eloui, built on lucide-static-svg. |
-| 2026-12-25 20:14:00 | [fincalc](https://crates.io/crates/fincalc) | 0.1.0 | 0 | Evaluates text expressions for financial calculations, avoiding floating-point… |
-| 2026-12-25 20:14:22 | [thaum-arrays](https://crates.io/crates/thaum-arrays) | 0.1.0 | 0 | Runtime vectors, matrices and strided views for typed physical quantities |
-| 2026-12-25 20:14:23 | [thaum-tables](https://crates.io/crates/thaum-tables) | 0.1.0 | 0 | Unit-aware curves and rectilinear maps with derivatives |
-| 2026-12-25 20:16:07 | [preset-image](https://crates.io/crates/preset-image) | 0.1.0 | 0 | Pictures for the preset.nz desktop apps: one EXR with a picture, its masks and… |
-| 2026-12-25 20:20:02 | [agentgate-connect](https://crates.io/crates/agentgate-connect) | 1.0.0 | 0 | Native Rust gateway for MCP, WebMCP and A2A with Axum, private tool servers and… |
-| 2026-12-25 20:20:03 | [thaum-interval](https://crates.io/crates/thaum-interval) | 0.1.0 | 0 | Outward-rounded intervals and certified bounds for physical quantities |
+| 2026-12-25 20:22:45 | [hexdisasm](https://crates.io/crates/hexdisasm) | 0.1.1 | 0 | GUI-independent x86/x64 disassembler for the HexForge hex editor |
+| 2026-12-25 20:22:53 | [rsgraph-lite](https://crates.io/crates/rsgraph-lite) | 1.0.0 | 0 | Small, fast embedded property-graph database with a Cypher query language |
+| 2026-12-25 20:24:35 | [nxrs-sys-build](https://crates.io/crates/nxrs-sys-build) | 1.0.1 | 0 | Shared build script helpers for nxrs-sys and deko3d-sys |
+| 2026-12-25 20:25:03 | [nxrs-sys](https://crates.io/crates/nxrs-sys) | 1.0.1 | 0 | Raw libnx 4.12.0 bindings for Nintendo Switch homebrew |
+| 2026-12-25 20:25:13 | [deko3d-sys](https://crates.io/crates/deko3d-sys) | 1.0.1 | 0 | Raw deko3d 0.5.0 bindings for Nintendo Switch homebrew |
+| 2026-12-25 20:25:48 | [nxrs](https://crates.io/crates/nxrs) | 1.0.1 | 0 | Safe Rust wrappers over libnx for Nintendo Switch homebrew |
+| 2026-12-25 20:26:03 | [nxrs-deko3d](https://crates.io/crates/nxrs-deko3d) | 1.0.1 | 0 | Safe Rust wrappers over deko3d for Nintendo Switch homebrew |
+| 2026-12-25 20:26:18 | [rustycutter](https://crates.io/crates/rustycutter) | 0.1.0 | 0 | Open-source video editor for macOS: record your screen and camera, cut, add cap… |
+| 2026-12-25 20:29:36 | [xieqi-core](https://crates.io/crates/xieqi-core) | 0.1.3 | 0 | Core rules and data structures for the Xieqi board game |
+| 2026-12-25 20:29:38 | [xieqi-engine](https://crates.io/crates/xieqi-engine) | 0.1.3 | 0 | Search and evaluation engine for the Xieqi board game |
+| 2026-12-25 20:29:39 | [xieqi-render](https://crates.io/crates/xieqi-render) | 0.1.3 | 0 | ASCII and SVG rendering helpers for the Xieqi board game |
+| 2026-12-25 20:30:15 | [thaum-linalg](https://crates.io/crates/thaum-linalg) | 0.1.0 | 0 | Typed dense and sparse linear solvers, operators and residual reports |
+| 2026-12-25 20:31:35 | [semestra](https://crates.io/crates/semestra) | 0.1.0 | 0 | Credit-weighted GPA and CGPA with custom grade scales, plus a small command lin… |
+| 2026-12-25 20:33:17 | [purrpush](https://crates.io/crates/purrpush) | 26.12.0 | 0 | Purrpush is a little CLI helper tool designed to deploy sites to Purrblish. |
+| 2026-12-25 20:34:41 | [oceldb](https://crates.io/crates/oceldb) | 0.12.0 | 0 | An immutable object-centric event log, stored as memory-mapped columns |
+| 2026-12-25 20:37:45 | [purrblish](https://crates.io/crates/purrblish) | 26.12.0 | 0 | Purrblish is a somewhat flexible, somewhat opinionated, somewhat minimal webser… |
+| 2026-12-25 20:39:14 | [nxrs-gui](https://crates.io/crates/nxrs-gui) | 1.0.1 | 0 | Rust port of borealis, the Horizon-style UI library |
+| 2026-12-25 20:39:52 | [thaum-simd](https://crates.io/crates/thaum-simd) | 0.1.0 | 0 | Bulk conversions, scans and compensated reductions for typed quantities |
+| 2026-12-25 20:40:58 | [blood-deflate](https://crates.io/crates/blood-deflate) | 0.1.0 | 0 | Fast DEFLATE and zlib compression and decompression in safe Rust. |
+| 2026-12-25 20:46:17 | [crossbin-check](https://crates.io/crates/crossbin-check) | 0.1.0 | 0 | Finds load-time problems in Windows and macOS binaries without running them |
+| 2026-12-25 20:46:18 | [crossbin-run](https://crates.io/crates/crossbin-run) | 0.1.0 | 0 | Runs Windows and macOS binaries on Linux through Wine and Darling |
+| 2026-12-25 20:46:20 | [crossbin](https://crates.io/crates/crossbin) | 0.1.0 | 0 | Check and run Windows and macOS binaries on Linux |
+| 2026-12-25 20:48:52 | [rotel-collector](https://crates.io/crates/rotel-collector) | 0.4.0 | 0 | Minimal Rust OTLP metrics collector → Prometheus /metrics exporter |
+| 2026-12-25 20:49:02 | [thaum-series](https://crates.io/crates/thaum-series) | 0.1.0 | 0 | Typed and runtime measurement series with shared unit headers |
+| 2026-12-25 20:51:44 | [cargo-nxrs](https://crates.io/crates/cargo-nxrs) | 1.0.1 | 0 | Cargo subcommand to build Nintendo Switch homebrew with nxrs |
+| 2026-12-25 20:52:22 | [graphlink-face](https://crates.io/crates/graphlink-face) | 0.3.6 | 0 | graphlink-face: the face kernel; a character's head drawn as a grid of cells, t… |
+| 2026-12-25 20:58:48 | [anywifi](https://crates.io/crates/anywifi) | 0.1.0 | 0 | Wi-Fi discovery, connection and profile management across operating systems |
+| 2026-12-25 20:58:49 | [thaum-uncertainty](https://crates.io/crates/thaum-uncertainty) | 0.1.0 | 0 | Correlated measurement uncertainty and variance budgets for physical quantities |
+| 2026-12-25 21:00:08 | [hrust](https://crates.io/crates/hrust) | 1.0.0 | 0 | Run Rust scripts instantly in a sandboxed bytecode VM: embed it with permission… |
+| 2026-12-25 21:00:22 | [hrust-cli](https://crates.io/crates/hrust-cli) | 1.0.0 | 0 | hrust: Rust scripts that start in milliseconds, in a sandbox (`hrust run script… |
+| 2026-12-25 21:00:25 | [hrust-std-rt](https://crates.io/crates/hrust-std-rt) | 1.0.0 | 0 | Leaf primitives of hrust-std (permissions, virtual clock, process, sockets) |
+| 2026-12-25 21:00:27 | [hrust-std](https://crates.io/crates/hrust-std) | 1.0.0 | 0 | The std facade of hrust programs compiled by rustc |
+| 2026-12-25 21:00:30 | [hrust-std-serde-json](https://crates.io/crates/hrust-std-serde-json) | 1.0.0 | 0 | The serde_json battery of hrust (batteries/serde_json.hrs) as a Rust crate |
+| 2026-12-25 21:00:52 | [m68k-emu](https://crates.io/crates/m68k-emu) | 0.1.0 | 0 | A Motorola 68000 emulator for no_std, accurate to the clock and bus access |
+| 2026-12-25 21:05:30 | [knotrail](https://crates.io/crates/knotrail) | 0.2.0 | 0 | A persistent computational graph engine with ordered traversal |
+| 2026-12-25 21:05:33 | [knotrail-cli](https://crates.io/crates/knotrail-cli) | 0.2.0 | 0 | Inspect and query Knotrail snapshots |
+| 2026-12-25 21:07:31 | [agent-brain](https://crates.io/crates/agent-brain) | 0.1.0 | 0 | Agent memory service: an immutable transcript log over SQLite FTS5 and a bitemp… |
+| 2026-12-25 21:10:40 | [hrust-std-regex](https://crates.io/crates/hrust-std-regex) | 1.0.0 | 0 | The regex battery of hrust (batteries/regex.hrs) as a Rust crate |
+| 2026-12-25 21:10:43 | [duty](https://crates.io/crates/duty) | 0.1.0 | 0 | A terminal text editor with Vim key bindings and grammar |
+| 2026-12-25 21:15:51 | [thaum](https://crates.io/crates/thaum) | 0.1.0 | 0 | Typed physical quantities with readable arithmetic and unit-aware input |
 
 ## Data source
 
