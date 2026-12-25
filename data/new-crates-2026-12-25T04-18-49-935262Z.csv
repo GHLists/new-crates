@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-25T03:23:56.785351Z,fleetop-core,1.0.0,0,0,https://github.com/WodenJay/Fleetop,Shared Fleetop monitoring library
+2026-12-25T03:23:59.410121Z,fleetop-gui,1.0.0,0,0,https://github.com/WodenJay/Fleetop,Desktop dashboard for monitoring remote Linux hosts and GPUs over SSH
+2026-12-25T03:24:02.286711Z,fleetop-cli,1.0.0,0,0,https://github.com/WodenJay/Fleetop,Fleetop terminal client
+2026-12-25T03:26:56.334639Z,hexcomb,0.3.0,0,0,https://github.com/engrmnaveed/hexcomb,"Review what your coding agents did, and land it, without leaving the terminal"
+2026-12-25T03:27:18.922734Z,reforge-lintian-dh-order,0.1.0,0,0,,"Find out-of-order debhelper commands in a Debian rules recipe, tracking each binary package separately."
+2026-12-25T03:29:57.955225Z,bald-pe-thin-inputs,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T03:31:43.809722Z,dbio-neo4j,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Neo4j and Memgraph driver written from the Bolt protocol up: PackStream read in place, records streamed batch by batch, BEGIN sent with the first query, transactions retried on transient errors, ze…"
+2026-12-25T03:34:06.423582Z,mailpgp,0.1.0,0,0,https://github.com/Scrawlee/mailpgp,Encrypts outgoing mail end to end when its recipient is on Proton Mail
+2026-12-25T03:35:21.124072Z,ludishtein-match,1.0.0,0,0,https://github.com/johnmorrisdotca/ludishtein-match,"Did you mean? Finds the closest word in a list, near-duplicates and the similarity of two strings: Levenshtein, Jaro-Winkler, fuzzy ratios and more. Fast, no dependencies, no unsafe code."
+2026-12-25T03:35:27.180736Z,armature-servo,0.1.0,0,0,,"Armature Bus Protocol (ABP) host library for Armature open servos (OA-S30, OA-D10)"
+2026-12-25T03:35:57.980874Z,outlet-origins,0.1.0,0,0,https://github.com/alexandre-k/outlet-origins,"Which country about 1,500 news outlets are from, and how tense pairs of countries are by topic, as two TSV files with a small lookup API"
+2026-12-25T03:36:44.520741Z,mcp-open-access,0.2.0,0,0,https://github.com/alexandre-k/mcp-open-access,"Keep an MCP server open to every agent, safely: recognise agents that sign their requests (Web Bot Auth), ask for a Lightning payment past a free limit, and keep hidden text and secrets out"
+2026-12-25T03:37:49.400103Z,reforge-lintian-dh-overrides,0.1.0,0,0,,Check Debian debhelper overrides for missing cleanup or permission commands and unguarded custom tests.
+2026-12-25T03:39:57.913591Z,bald-layout-string-gc,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T03:40:11.22424Z,rinko-rust-analyzer-hir-ty,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"The type system for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:40:15.674861Z,rinko-rust-analyzer-hir-analysis,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"Various small type-based analyses: layout, drop, etc. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:40:19.393004Z,rinko-rust-analyzer-hir-ide,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"The final bits of analysis; Display, extra diagnostics, and tests. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:40:24.602693Z,rinko-rust-analyzer-hir,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"A high-level object-oriented access to Rust code for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:40:32.858404Z,rinko-rust-analyzer-ide-db,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"Core data structure representing IDE state for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:40:38.775769Z,rinko-rust-analyzer-ide-diagnostics,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"Diagnostics rendering and fixits for rust-analyzer. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:42:01.049634Z,dbio-oracle,0.1.0,0,0,https://github.com/gsoultan/dbio,"An Oracle Database driver written from the protocol up (TNS and TTC): zero allocations per statement once warm, cursors cached and re-executed with their rows in the same round trip, transactions, an…"
+2026-12-25T03:44:22.628296Z,heapless-wildcard,0.1.0,0,0,https://github.com/NormalFall/heapless-wildmatch,"A tiny, allocation-free wildcard pattern matcher for no_std Rust."
+2026-12-25T03:44:47.157267Z,air-hal,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,"Hardware Abstraction Layer (CUDA zero-toolkit PTX, ROCm, Metal, wgpu, CPU AVX-512F/AVX2/NEON) for Air.rs"
+2026-12-25T03:45:54.120804Z,air-engine,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,"Inference execution engine with speculative decoding, LoRA, MoE offload, and tiered hardware placement for Air.rs"
+2026-12-25T03:48:18.604216Z,reforge-lintian-relation-separators,0.1.0,0,0,,Find the first pair of Debian control relationship items that Lintian flags for a missing comma or pipe.
+2026-12-25T03:50:24.252881Z,openanalysis-waveform,0.0.0,0,0,https://github.com/shcallaway/openanalysis,"Decodes audio files and computes Pioneer waveform data (PWAV, PWV2-PWV5) for the openanalysis converters"
+2026-12-25T03:50:42.971744Z,rinko-rust-analyzer-load-cargo,0.373.0,0,0,https://github.com/nokola/rust-analyzer,"Loads a Cargo project into a static instance of rust-analyzer for analysis. Of a fork for Rinko, not from rust-analyzer's team."
+2026-12-25T03:51:59.990961Z,acton-ai-testkit,0.1.0,0,0,https://github.com/Govcraft/acton-ai,Scripted model server for testing AI agents without a live model
+2026-12-25T03:52:15.674046Z,dbio-qdrant,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Qdrant client written from the gRPC API up: its own HTTP/2, HPACK and protobuf, points, payloads and filters read in place, nearest-neighbour search, zero allocations per call once warm, and a pool."
+2026-12-25T03:53:28.955783Z,air-rs-server,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,OpenAI- and Anthropic-compatible HTTP/HTTPS (rustls) inference and embeddings server for Air.rs
+2026-12-25T03:54:55.573318Z,three-d-mix,1.0.0,0,0,https://github.com/loud-thunder/3d-mix,3D Mix desktop GUI application.
+2026-12-25T03:55:46.112245Z,cranpose-naga,31.0.1,0,0,https://github.com/samoylenkodmitry/Cranpose,Cranpose's patched fork of naga 31.0.1 (forks/README.md in the Cranpose repository). Shader translator and validator. Part of the wgpu project
+2026-12-25T03:56:07.734741Z,cranpose-wgpu-naga-bridge,31.0.1,0,0,https://github.com/samoylenkodmitry/Cranpose,Cranpose's patched fork of wgpu-naga-bridge 31.0.1 (forks/README.md in the Cranpose repository). Conversions between naga and wgpu-types. Part of the wgpu project
+2026-12-25T03:56:29.431225Z,air-cli,2.1.0,0,0,https://github.com/SunayHegde2006/Air.rs,Zero-config hardware-native LLM inference engine and branded TUI
+2026-12-25T03:56:48.400151Z,cranpose-wgpu-core-deps-windows,31.0.2,0,0,https://github.com/samoylenkodmitry/Cranpose,Cranpose's patched fork of wgpu-core-deps-windows 31.0.1 (forks/README.md in the Cranpose repository). Feature unification helper crate for the Windows/Linux/Android platforms
+2026-12-25T03:56:58.288867Z,cranpose-wgpu-core-deps-linux-android-bsd,31.0.2,0,0,https://github.com/samoylenkodmitry/Cranpose,Cranpose's patched fork of wgpu-core-deps-linux-android-bsd 31.0.1 (forks/README.md in the Cranpose repository). Feature unification helper crate for the Linux/Android/BSD platforms
+2026-12-25T03:58:17.407541Z,detty,0.1.0,0,0,https://github.com/codersauce/detty,"Where a program runs, what shows it, whether the screen is local or remote, and what the terminal can do, with evidence."
+2026-12-25T03:58:44.488206Z,gesta-iac-aws,0.1.0,0,0,https://github.com/gesta-rs/gesta-iac-aws,"AWS for gesta-iac: KMS keys that seal state, and Secrets Manager as a secret source."
+2026-12-25T03:58:49.866916Z,reforge-apt-periodic,0.1.0,0,0,,Preview when Debian APT periodic maintenance is due and whether its timestamp would be discarded.
+2026-12-25T03:59:06.738746Z,gesta-iac-gcp,0.1.0,0,0,https://github.com/gesta-rs/gesta-iac-gcp,Google Cloud for gesta-iac: Cloud KMS keys that seal state.
+2026-12-25T03:59:58.669979Z,akaa-sys,0.0.1,0,0,https://github.com/Procaseycash/akaa,"Platform layer for akaa on Linux, macOS and Windows. Name reserved; under active design."
+2026-12-25T04:00:03.607249Z,akaa-store,0.0.1,0,0,https://github.com/Procaseycash/akaa,SQLite state storage for akaa. Name reserved; under active design.
+2026-12-25T04:00:08.664263Z,akaa-api,0.0.1,0,0,https://github.com/Procaseycash/akaa,HTTP API types and handlers for akaa. Name reserved; under active design.
+2026-12-25T04:00:12.58413Z,akaa-supervisor,0.0.1,0,0,https://github.com/Procaseycash/akaa,Group daemon core for akaa. Name reserved; under active design.
+2026-12-25T04:00:16.628857Z,akaa-build,0.0.1,0,0,https://github.com/Procaseycash/akaa,Build and deploy engine for akaa. Name reserved; under active design.
+2026-12-25T04:01:33.44519Z,upcheck_macros_impl,0.1.0,0,0,https://github.com/geeknoid/upcheck,Implementation of procedural macros for the upcheck design-by-contract crate
+2026-12-25T04:01:33.821634Z,upcheck_prost,0.1.0,0,0,https://github.com/geeknoid/upcheck,Generate upcheck::Invariant implementations and hoisted validated accessors from buf.validate protobuf descriptors
+2026-12-25T04:01:34.522204Z,upcheck_macros,0.1.0,0,0,https://github.com/geeknoid/upcheck,Procedural macros for the upcheck design-by-contract crate
+2026-12-25T04:01:36.125569Z,upcheck,0.1.0,0,0,https://github.com/geeknoid/upcheck,Design-by-contract macros that enhance correctness and performance
+2026-12-25T04:02:30.950033Z,dbio-redis,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Redis and Valkey client written from the protocol up: RESP3 (RESP2 for old servers), replies read in place with no allocation, pipelines, MULTI/EXEC, pub/sub and a pool."
+2026-12-25T04:04:16.675253Z,gesta-iac-hashicorp-vault,0.1.0,0,0,https://github.com/gesta-rs/gesta-iac-hashicorp-vault,"HashiCorp Vault for gesta-iac: Transit keys that seal state, and KV as a secret source."
+2026-12-25T04:04:30.662503Z,devvit,0.1.0,0,0,,Devvit
+2026-12-25T04:04:42.557848Z,gesta-iac-infisical,0.1.0,0,0,https://github.com/gesta-rs/gesta-iac-infisical,"An Infisical secret source for gesta-iac: one environment's secrets, downloaded when a run starts."
+2026-12-25T04:09:20.021864Z,dst-factory-impl,0.9.0,0,0,https://github.com/geeknoid/dst-factory,Implementation of the procedural macro for the dst-factory crate
+2026-12-25T04:09:29.377235Z,reforge-apt-cache-pressure,0.1.0,0,0,,Preview Debian APT archive cache size cleanup from ordered disk usage and file age observations.
+2026-12-25T04:10:40.50477Z,akaa-host,0.0.1,0,0,https://github.com/Procaseycash/akaa,Host broker for akaa. Name reserved; under active design.
+2026-12-25T04:12:45.278141Z,dbio-trino,0.1.0,0,0,https://github.com/gsoultan/dbio,"A Trino and PrestoDB client written from the HTTP client protocol up: its own HTTP/1.1 and JSON, pages read in place, zero allocations per query once warm, and a pool."
+2026-12-25T04:13:28.909438Z,bald-previous-output,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T04:13:32.148478Z,bald-wasm-cache-policy,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-25T04:14:30.963164Z,sverust,0.1.0,0,0,https://github.com/Karniverse/sverust,Server-rendered Svelte 5 applications on a native Rust + Axum server with a pure-Rust Boa worker pool.
+2026-12-25T04:14:36.763775Z,cargo-sverust,0.1.0,0,0,https://github.com/Karniverse/sverust,"Create, develop, validate, and build Sverust (Rust + Axum + Svelte 5 SSR) applications."
+2026-12-25T04:16:32.308869Z,acton-web,12.0.1,0,0,https://github.com/Govcraft/acton-reactive,Drives Acton actors and futures from the JavaScript event loop in a browser or Node.
+2026-12-25T04:17:10.676749Z,avnm,0.1.0,0,0,https://github.com/Aryan-202/rstnm,A fast CLI tool written in Rust for managing your network
