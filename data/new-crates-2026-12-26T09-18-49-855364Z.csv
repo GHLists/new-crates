@@ -1,0 +1,63 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T08:19:32.539316Z,mago-server,1.70.0,0,0,https://github.com/carthage-software/mago,"A transport-agnostic backend for Mago's editor features (completion, hover, diagnostics, navigation), driving one workspace with no I/O of its own."
+2026-12-26T08:24:38.722259Z,ferro-auth-plugins-auth,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Authentication plugins for FerroAuth: 2FA/TOTP, JWT/JWKS, bearer, multi-session, OTP, magic link, username, and phone"
+2026-12-26T08:26:05.113289Z,atoll-attributes,0.1.0,0,0,https://github.com/Amit-1of1/dioxus-components,Proc macro for creating dynamic attribute lists for Dioxus elements
+2026-12-26T08:26:38.904726Z,laravel-jalali,0.1.0,0,0,https://github.com/m-negahi/laravel-jalali,"Jalali (Shamsi, Persian) dates for Laravel Rust: model fields, JSON, forms, validation rules, views, and formatting."
+2026-12-26T08:26:51.062727Z,atoll-primitives,0.1.0,0,0,https://github.com/Amit-1of1/dioxus-components,"Accessible, unstyled Dioxus primitives: DioxusLabs/components primitives with the Atoll fixes"
+2026-12-26T08:27:00.485426Z,atoll-form-derive,0.1.0,0,0,https://github.com/Amit-1of1/Rust-UI-,"`#[derive(Form)]` for the Atoll kit: fields, validation and accessible errors from a struct"
+2026-12-26T08:27:22.631455Z,ginger-rf,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"Periodic steady state, harmonic balance and noise analysis for Ginger Spice"
+2026-12-26T08:27:36.408905Z,atoll-motion,0.1.0,0,0,https://github.com/Amit-1of1/Rust-UI-,"Motion helpers for the Atoll kit: spring presets, reduced-motion handling and presence animations"
+2026-12-26T08:27:54.428109Z,dex-inspector,0.1.0,0,0,https://github.com/dex0o0/dexInspector,Read-only Linux network inspection library and CLI
+2026-12-26T08:28:23.889414Z,ukku-runtime,0.2.0,0,0,,ukku Runtime SDK for server applications
+2026-12-26T08:28:25.768958Z,ukku-control,0.2.0,0,0,,ukku Control SDK for server applications
+2026-12-26T08:28:35.152313Z,atoll-ui,0.1.0,0,0,https://github.com/Amit-1of1/Rust-UI-,"Atoll: accessible, animated shadcn-style components for Dioxus apps on the web, desktop and native"
+2026-12-26T08:34:59.821488Z,ferro-auth-plugins-org,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Multi-tenant organization, team, invitation, dynamic RBAC, admin, and custom-session plugins for FerroAuth"
+2026-12-26T08:36:32.754706Z,komagif,0.1.0,0,0,https://github.com/OS-Software-JP/KomaGIF,A zero-dependency GIF encoder and decoder for Rust and WebAssembly.
+2026-12-26T08:36:51.223148Z,ginger-program,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"SPICE control scripts, parameter sweeps and Monte Carlo analysis for Ginger Spice"
+2026-12-26T08:37:37.698351Z,ginger-verify,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,Compare Ginger Spice simulations with an external ngspice installation
+2026-12-26T08:38:19.981183Z,ginger-spice,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,"Pure-Rust SPICE, RF (PSS/HB), and mixed-signal Verilog-A circuit simulator library"
+2026-12-26T08:38:56.706401Z,atoll-cli,0.1.0,0,0,https://github.com/Amit-1of1/Rust-UI-,"The atoll command: create an Atoll app, copy components into it, update them, and serve docs to coding agents"
+2026-12-26T08:40:32.465664Z,kawim,0.3.0,0,0,https://github.com/taqiyeddin-dev/kawim,Behavioral contract diffing for closed-source binaries
+2026-12-26T08:44:53.304069Z,underkill,0.1.0,0,0,https://github.com/lanesket/underkill-agent,A minimal agent harness in Rust with a 129-line core you can modify and benchmark.
+2026-12-26T08:46:06.674982Z,ferro-auth-plugins-web,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"Web, OAuth, Web3, and security plugins for FerroAuth: anonymous, captcha, device auth, generic OAuth, HIBP, SIWE, OpenAPI"
+2026-12-26T08:49:13.226562Z,ginger-spice-cli,0.1.0,0,0,https://github.com/witchcraft-eda/ginger-spice,Command-line interface for the Ginger Spice circuit simulator
+2026-12-26T08:49:32.716549Z,pi_file_block_device,0.1.1,0,0,http://ser.yinengyun.com:10082/tech/pi_block_device.git,Async file-backed block-device backend
+2026-12-26T08:50:19.567293Z,keres-memlock,0.9.1,0,0,https://github.com/Keres-rs/keres,Minimal page locking and core-dump exclusion for Keres master keys.
+2026-12-26T08:51:15.440533Z,pi_superblock,0.1.2,0,0,http://ser.yinengyun.com:10082/tech/pi_block_device.git,Durable superblock metadata and transaction state
+2026-12-26T08:52:42.795977Z,agentmailer-cli,0.1.0,0,0,https://github.com/aadi-labs/agentmailer-plugins,Official command-line interface for AgentMailer
+2026-12-26T08:54:14.528259Z,ferro-auth-api-key,0.1.0,0,0,https://github.com/signsecure/ferro-auth,"API key authentication plugin for FerroAuth with SHA-256 hashing, rate limits, quotas, org permissions, and session emulation"
+2026-12-26T08:58:19.105408Z,lakegate,0.0.1,0,0,,Early development. Tells whether an Apache Iceberg REST catalog can commit several tables atomically.
+2026-12-26T08:59:42.141975Z,rightkit-a11y-win,0.1.0,0,0,https://github.com/bogusyogi/rightkit,UI Automation provider for self-painted Win32 windows: publish an element tree and answer WM_GETOBJECT.
+2026-12-26T09:00:14.937805Z,hyperlane-plugin-bot-guard,24.14.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path enterprise bot and scraper mitigation middleware for Hyperlane with a pre-compiled case-insensitive Aho-Corasick User-Agent DFA, O(1) bitmask header-anomaly and browser-finge…"
+2026-12-26T09:01:10.974911Z,bench-harness,0.2.1,0,0,https://github.com/hyperi-io/bench-harness-rs,"Instruction-count bench harness for Rust, on Gungraun. A run fails when it measured the wrong work or the wrong CPU."
+2026-12-26T09:01:12.796387Z,cargo-bench-harness,0.2.1,0,0,https://github.com/hyperi-io/bench-harness-rs,Benchmarks your change against any commit on the same CPUs and gives a verdict on each comparison.
+2026-12-26T09:01:55.631074Z,mystia,0.0.0,0,0,,Name reserved for a planned Open Gensokyo Network project.
+2026-12-26T09:02:20.279644Z,daun-macros,0.5.0,0,0,https://github.com/nananina0415/DaUN,Derive macros for daun: Rust types and functions to DaUN schema assertions
+2026-12-26T09:03:55.308328Z,solid-mpsc,1.3.0,0,0,https://github.com/nicolasva/solid-engine,"Bounded multi-producer single-consumer mailbox: single-use opening, closing linearized with insertion, descriptor wake-up (SolidEngine)"
+2026-12-26T09:03:55.837992Z,solid-spsc,1.3.0,0,0,https://github.com/nicolasva/solid-engine,"Bounded SPSC lane with a linearized seal and a wake-up gateway (G3-b1); experimental in SolidEngine, enabled only by SOLID_ENGINE_SPSC"
+2026-12-26T09:03:56.3997Z,solid-wal,1.3.0,0,0,https://github.com/nicolasva/solid-engine,"Segmented write-ahead log with CRC32-framed records, crash-safe segment creation, rotation, group commit and directory-sync proofs (SolidEngine)"
+2026-12-26T09:03:59.823927Z,solid-snapshot,1.3.0,0,0,https://github.com/nicolasva/solid-engine,"Atomic CRC32-checked shard snapshots: publication (temporary file, sync, rename, stamped directory sync), strict reading and generation retention (SolidEngine)"
+2026-12-26T09:04:12.19572Z,ferro-auth-passkey,0.1.0,0,0,https://github.com/signsecure/ferro-auth,Pure-Rust WebAuthn Passkey plugin for FerroAuth supporting CBOR/COSE registration and authentication across 10 algorithms
+2026-12-26T09:04:31.607039Z,everygenai_studio,0.1.0,0,0,https://github.com/lyknjharod-oss/everygenai-studio,"Capability registry, aspect-ratio normalizer, and backoff helpers for multi-model AI video and image workflows."
+2026-12-26T09:04:37.681182Z,forgegfx_safezone,0.1.0,0,0,https://github.com/lyknjharod-oss/forgegfx-safezone,Safe-zone bounding validation and WCAG contrast helpers for 16:9 Roblox thumbnails and 1:1 game icons.
+2026-12-26T09:04:43.645801Z,forgegui_presets,0.1.0,0,0,https://github.com/lyknjharod-oss/forgegui-presets,Genre visual style tokens and multi-resolution typography scaling for 1920x1080 thumbnails and 512x512 game icons.
+2026-12-26T09:06:01.268638Z,trames-tcpip-wire,0.1.0,0,0,https://github.com/project-trames/trames-tcpip,"Borrowed packet views, emitters and checksums for Ethernet, IP and transport protocols"
+2026-12-26T09:06:02.965891Z,trames-tcpip-core,0.1.0,0,0,https://github.com/project-trames/trames-tcpip,"Caller-driven TCP, UDP, ICMP and raw IP sockets for no_std networking"
+2026-12-26T09:08:48.596755Z,rings-identity,1.0.1,0,0,https://github.com/RingsNetwork/rings,"DID ring arithmetic, post-quantum hybrid delegation, domain-separated signing, and injectable clock/entropy capabilities for Rings"
+2026-12-26T09:09:17.354635Z,daun-lsp,0.1.0,0,0,https://github.com/nananina0415/DaUN,Language server for DaUN (.daun) files
+2026-12-26T09:09:22.816003Z,rings-storage,1.0.1,0,0,https://github.com/RingsNetwork/rings,"Authoritative and disposable key-value storage backends (file, memory, IndexedDB) for Rings"
+2026-12-26T09:09:33.715762Z,rings-sphinx,1.0.1,0,0,https://github.com/RingsNetwork/rings,"Hybrid post-quantum KEM-Sphinx onion cells, loop shapes, signatures, and AEZ carry layers for Rings."
+2026-12-26T09:11:00.664654Z,rings-chunk,1.0.1,0,0,https://github.com/RingsNetwork/rings,Whole-message chunk framing and bounded out-of-order reassembly for Rings
+2026-12-26T09:13:04.811641Z,certal,0.0.1,0,0,https://github.com/kookyleo/certal,"Online enterprise CA platform for service, device, and user intermediate CAs"
+2026-12-26T09:13:10.861128Z,vaulton,0.0.1,0,0,https://github.com/kookyleo/vaulton,"Isolated HSM-backed signing and key custody center for code, artifacts, and documents"
+2026-12-26T09:13:17.037435Z,keylet,0.0.1,0,0,https://github.com/kookyleo/keylet,Endpoint certificate enrollment and silent renewal agent
+2026-12-26T09:14:16.757924Z,atome-kernel,0.1.0,0,0,https://github.com/atome-project/atome-core,Creusot-verified pure discrete and algebraic kernels for Atome (C1-C47)
+2026-12-26T09:14:19.582481Z,atome-viz,0.1.0,0,0,https://github.com/atome-project/atome-core,"Hybrid 2D Plotters, VTU/PVD 3D ParaView export, and CSV telemetry for Atome"
+2026-12-26T09:14:25.753564Z,atome-uq,0.1.0,0,0,https://github.com/atome-project/atome-core,"Ensemble engine for Atome: seeded sampling (C19), correlated covariance factors, Wilks 95/95 statistics (C20), batched critical searches"
+2026-12-26T09:14:30.067869Z,atome-mesh,0.1.0,0,0,https://github.com/atome-project/atome-core,"Unified RZ, Hex2D, and HexZ mesh topology and thermal expansion for Atome"
+2026-12-26T09:14:37.637021Z,warpin-harness-core,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Core traits, tool registry, resource envelopes, read window budgets, and scope contracts for the Warpin Harness SDK"
+2026-12-26T09:14:48.299555Z,atome-nuclear-kernel,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,Creusot-verified pure nuclear physics and solver control kernels for Atome
+2026-12-26T09:15:03.952354Z,ferro-auth-stripe,0.1.0,0,0,https://github.com/signsecure/ferro-auth,Stripe billing and subscription plugin for FerroAuth with seat-based org billing and atomic HMAC-SHA256 webhooks
+2026-12-26T09:15:17.829952Z,warpin-harness-policy,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Deterministic permission evaluation, URL exfiltration guard, and physical budget fuses for the Warpin Harness SDK"
+2026-12-26T09:15:31.183002Z,warpin-content-extract,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Pure-Rust media sniffing and windowed content extractors (text, image, spreadsheet, DOCX, PDF) for the Warpin Harness SDK"
+2026-12-26T09:15:51.111736Z,warpin-web-fetch,0.1.0,0,0,https://github.com/time-origin/warpin-rs-common,"Pluggable web search providers, connection-layer SSRF guard, HTML-to-Markdown extraction, and tenant-scoped LRU caching for the Warpin Harness SDK"
