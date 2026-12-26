@@ -1,0 +1,56 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T05:21:11.444556Z,keydo_live_grep,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Interactive project text search for Keydo
+2026-12-26T05:26:26.900875Z,wold,0.0.1,0,0,https://github.com/Leawind/wold,Placeholder reserving the wold crate name; the project is developed at https://github.com/Leawind/wold
+2026-12-26T05:31:36.315816Z,keydo_snippet,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Snippet expansion and tab stops for Keydo
+2026-12-26T05:31:45.450959Z,bgustui,0.1.0,0,0,https://github.com/B-GUST/bgustui,Local-first Web/Desktop management console and MLOps dashboard for B-GUST Ecosystem built in pure Rust with Dioxus
+2026-12-26T05:34:15.364952Z,adaptif-gatotkaca-snap-contracts,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,Structs and traits shared by the crates of Gatotkaca Snap. Standard library only.
+2026-12-26T05:34:15.925238Z,adaptif-gatotkaca-snap-io,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,"The reactor of Gatotkaca Snap: sockets, timers and signals on one thread. Adapted from async-io, on `polling`."
+2026-12-26T05:34:18.135147Z,adaptif-gatotkaca-snap-task,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,"The task of Gatotkaca Snap: a future, its state and its output in one allocation. Adapted from async-task."
+2026-12-26T05:34:20.881514Z,adaptif-gatotkaca-snap,0.1.0,0,0,https://github.com/csatrio/adaptif-gatotkaca-snap,"A desktop-oriented mock runtime for Gatotkaca products, built for short compile times"
+2026-12-26T05:37:07.67938Z,vlk-validate,0.4.0,0,0,https://github.com/mrea-st/vlk,Checks of the rewrites the vlk decompiler applies
+2026-12-26T05:42:01.13086Z,keydo_lsp,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Language Server Protocol support for Keydo
+2026-12-26T05:43:01.81776Z,gxht30c,0.1.0,0,0,https://github.com/melastmohican/gxht30c-rs,"Rust driver for the GXHT30C temperature and humidity sensor (SHT3x protocol) on the Arduino Modulino Thermo, blocking or async"
+2026-12-26T05:46:43.835631Z,redliner-import,0.8.1,0,0,https://github.com/danny-oneal/redliner,Scaffold a Redliner load-test config from a GraphQL schema or an OpenAPI/Swagger document
+2026-12-26T05:46:44.376862Z,redliner-volley,0.8.1,0,0,https://github.com/danny-oneal/redliner,Async paced HTTP load-generation engine (the attack core behind Redliner)
+2026-12-26T05:46:45.677109Z,rhai-db-interop,0.1.0,0,0,https://github.com/rhaiscript/rhai-db-interop,Database query syntax and backend integration for Rhai
+2026-12-26T05:46:46.185414Z,redliner,0.8.1,0,0,https://github.com/danny-oneal/redliner,"SLO-driven HTTP/GraphQL load testing with pacing profiles, data pools, and CI-gating reports"
+2026-12-26T05:47:39.865704Z,volhint,0.2.0,0,0,https://github.com/theinfosecguy/volhint,Read-only Docker Compose storage audit against image declarations and deployed mounts
+2026-12-26T05:50:09.015392Z,axutils-core,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Core error contracts, global cell, secret redaction, telemetry helpers, and std primitives for axutils"
+2026-12-26T05:50:11.884381Z,axutils-codec,4.0.0,0,0,https://github.com/crx-96/axutils-rust,Deterministic data representation and encoding utilities for axutils
+2026-12-26T05:50:12.96953Z,axutils-email,4.0.0,0,0,https://github.com/crx-96/axutils-rust,Orthogonal sync and async SMTP email clients for axutils
+2026-12-26T05:50:13.79267Z,axutils-fs,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Bounded filesystem operations, dual-buffer streaming transfer, and managed temporary files for axutils"
+2026-12-26T05:50:15.055736Z,axutils-http,4.0.0,0,0,https://github.com/crx-96/axutils-rust,Orthogonal sync and async HTTP clients with request coalescing and retry policy for axutils
+2026-12-26T05:52:21.605228Z,fy-starchart,0.1.0,0,0,https://github.com/Fengyang-Conglomerate/fy-starchart-code,"100% self-hosted, zero-external-service GitHub repository and organization star history SVG chart generator"
+2026-12-26T05:52:26.537623Z,keydo_helix_movement,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Helix-style modes and keybindings for Keydo
+2026-12-26T05:52:35.638643Z,axutils-config,4.0.0,0,0,https://github.com/crx-96/axutils-rust,Multi-format configuration loading and depth-bounded deserialization for axutils
+2026-12-26T05:53:31.484867Z,arbor-derive,0.2.0,0,0,https://github.com/yasuomaidana/arbor,Derive macros for arbor-tree: declare a struct once and use it as a tree.
+2026-12-26T05:53:35.262086Z,arbor-diesel,0.2.0,0,0,https://github.com/yasuomaidana/arbor,"Typed recursive-CTE descendant and ancestor traversals for Diesel (SQLite, PostgreSQL, libSQL) built on arbor-tree and diesel-cte-ext."
+2026-12-26T05:53:36.40076Z,broomstick-stats,0.3.0,0,0,https://github.com/witchcraft-eda/broomstick,Continuous probability distributions and quasi-Monte Carlo low-discrepancy sequences
+2026-12-26T05:54:27.297623Z,reforge-strmode,0.1.0,0,0,,Write Linux file modes as BSD strmode permission fields in an 11-byte buffer without allocation or dependencies.
+2026-12-26T05:57:45.556186Z,cortexkit-cache-core,0.1.1,0,0,https://github.com/cortexkit/commons,"Harness-neutral prompt-cache-stability core: the frozen-set per-pass state machine (boundary-presence anchor, render-on-bust / replay-verbatim-on-defer) shared by Magic Context and the llm-runner aut…"
+2026-12-26T06:00:09.233489Z,agent-action-gate,0.1.0,0,0,https://github.com/dillibabuar/agent-action-gate,"Policy gate for AI agent tool calls: allow, deny or escalate, with session budgets and a tamper-evident audit log"
+2026-12-26T06:02:12.19607Z,axutils-text,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Human text processing, formatting, validation, templating, and random helpers for axutils"
+2026-12-26T06:02:54.551102Z,keydo_lean,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Lean goals and progress indicators for Keydo
+2026-12-26T06:03:47.515851Z,ctp-core,0.1.0,0,0,https://github.com/uniqueopensource/CTP,"Reversible local context packing, masking and signed receipts"
+2026-12-26T06:03:53.918466Z,ctp-bench,0.1.0,0,0,https://github.com/uniqueopensource/CTP,Reproducible CTP transform and detector benchmarks
+2026-12-26T06:04:27.527663Z,ctp-cli,0.1.0,0,0,https://github.com/uniqueopensource/CTP,"CTP command line, local model proxy and MCP server"
+2026-12-26T06:04:34.622518Z,cortexkit-store-postgres,0.2.1,0,0,https://github.com/cortexkit/commons,"Postgres backend mechanics (open, native single-writer lease, versioned migrations) for CortexKit module storage."
+2026-12-26T06:07:30.226293Z,cargo-rigproof,0.1.0,0,0,https://github.com/meowbutlerdev/rigproof,Tamper-evident sealed Cargo test runner to prevent AI coding agent reward hacking
+2026-12-26T06:10:34.356316Z,etui-core,0.1.0,0,0,https://github.com/scorpionlegend/etui,Platform- and renderer-independent primitives for ETUI
+2026-12-26T06:10:39.795127Z,etui-render,0.1.0,0,0,https://github.com/scorpionlegend/etui,Rendering contracts and paint-command recording for ETUI
+2026-12-26T06:10:46.959183Z,etui-text,0.1.0,0,0,https://github.com/scorpionlegend/etui,"Production text system for ETUI: font discovery, shaping, fallback, line breaking and metrics"
+2026-12-26T06:10:50.895222Z,etui-platform,0.1.0,0,0,https://github.com/scorpionlegend/etui,"Platform abstraction contracts for ETUI windows, input and accessibility"
+2026-12-26T06:10:55.623926Z,etui-image,0.1.0,0,0,https://github.com/scorpionlegend/etui,"Image decoding, ImageId registration and media placeholders for ETUI"
+2026-12-26T06:11:45.606353Z,pagedom-dom,0.4.0,0,0,https://github.com/pagedom/pagedom,Flat-arena HTML5 DOM with explicit node and nesting budgets for the Pagedom PDF engine
+2026-12-26T06:12:18.174371Z,pagedom-css,0.4.0,0,0,https://github.com/pagedom/pagedom,"Indexed, Rayon-parallel CSS Paged Media cascade, custom properties, and calc() engine for Pagedom"
+2026-12-26T06:12:46.08778Z,axutils-time,4.0.0,0,0,https://github.com/crx-96/axutils-rust,"Unix timestamps, timezone offsets, and precompiled datetime formatting for axutils"
+2026-12-26T06:13:04.734807Z,pagedom-layout,0.4.0,0,0,https://github.com/pagedom/pagedom,"Fragmentation-first HTML+CSS Paged Media layout, tables, Flex/Grid, fonts, and PDF/UA structure tree for Pagedom"
+2026-12-26T06:13:18.51206Z,keydo_simple_movement,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"Movement without modes for Keydo, with conventional editing keys"
+2026-12-26T06:13:45.219395Z,pagedom-paint,0.4.0,0,0,https://github.com/pagedom/pagedom,Per-page display list builder with PDF/UA semantic tagging for the Pagedom PDF engine
+2026-12-26T06:13:51.160188Z,memi,0.3.0,0,0,https://github.com/zatevakhin/memi,"Local-first memory server for AI agents: SQLite + sqlite-vec, CLI and MCP"
+2026-12-26T06:14:39.424493Z,pagedom-pdf-backend,0.4.0,0,0,https://github.com/pagedom/pagedom,"Pure-Rust deterministic PDF, XMP, and PDF/UA-1 accessibility backend for the Pagedom engine"
+2026-12-26T06:15:21.300497Z,pagedom,0.4.0,0,0,https://github.com/pagedom/pagedom,"Pure-Rust, fragmentation-first HTML+CSS Paged Media to PDF engine with PDF/UA-1 accessibility"
+2026-12-26T06:16:25.237637Z,ezsync-core,0.5.0,0,0,https://github.com/Ez-Kits/sync,"EzSync's sync engine: outbox, push, pull, revisions and conflicts, with no I/O of its own"
+2026-12-26T06:16:29.652374Z,ezsync-protocol,0.5.0,0,0,https://github.com/Ez-Kits/sync,Wire types shared with the TypeScript Durable Object server
+2026-12-26T06:16:32.351462Z,ezsync-macros,0.5.0,0,0,https://github.com/Ez-Kits/sync,#[derive(Collection)] for the ezsync crate
+2026-12-26T06:16:37.359357Z,ezsync,0.5.0,0,0,https://github.com/Ez-Kits/sync,"Local-first sync for native Rust apps, on the EzSync core"

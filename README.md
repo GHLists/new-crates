@@ -8,58 +8,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 05:20 UTC
+## Latest list — 2026-12-26 06:18 UTC
 
-New crates published between 2026-12-26 04:21 UTC and 2026-12-26 05:20 UTC.
+New crates published between 2026-12-26 05:20 UTC and 2026-12-26 06:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T05-20-12-846779Z.csv)
+[Full CSV](data/new-crates-2026-12-26T06-18-58-994223Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 04:24:19 | [rust-webx-ef-migrations](https://crates.io/crates/rust-webx-ef-migrations) | 2.16.0 | 0 | Migration set registry and rust-ef migration directory writer shared by rust-we… |
-| 2026-12-26 04:24:47 | [rust-webx-ef-migrate](https://crates.io/crates/rust-webx-ef-migrate) | 2.16.0 | 0 | Migration check/apply CLI and library for rust-webx rust-ef adapters (--check f… |
-| 2026-12-26 04:25:29 | [rust-webx-readiness-ef](https://crates.io/crates/rust-webx-readiness-ef) | 2.16.0 | 0 | rust-ef MigrationGate readiness contributor adapter for rust-webx |
-| 2026-12-26 04:25:32 | [mlx-rt-server](https://crates.io/crates/mlx-rt-server) | 0.3.3 | 0 | An OpenAI-compatible server on mlx-rt's batcher, as a library: a chat-completio… |
-| 2026-12-26 04:25:54 | [rust-webx-idempotency-ef](https://crates.io/crates/rust-webx-idempotency-ef) | 2.16.0 | 0 | Durable Idempotency-Key store for rust-webx, backed by rust-ef |
-| 2026-12-26 04:27:02 | [rust-webx-ai-quota-ef](https://crates.io/crates/rust-webx-ai-quota-ef) | 2.16.0 | 0 | Durable, cross-process AI quota lease and counter store for rust-webx-ai, backe… |
-| 2026-12-26 04:27:25 | [rust-webx-storage-s3](https://crates.io/crates/rust-webx-storage-s3) | 2.16.0 | 0 | S3-compatible object storage adapter for rust-webx (IObjectStore over the S3 RE… |
-| 2026-12-26 04:29:03 | [keydo_buffer_search](https://crates.io/crates/keydo_buffer_search) | 0.1.0 | 0 | In-buffer search for Keydo |
-| 2026-12-26 04:31:04 | [evalforge](https://crates.io/crates/evalforge) | 0.1.0 | 0 | Unit tests for AI agents: plain-English rules, a judge model checks each one wi… |
-| 2026-12-26 04:31:34 | [spelsafe-redact](https://crates.io/crates/spelsafe-redact) | 0.1.0 | 0 | The single secret scrubber for the spelsafe family. |
-| 2026-12-26 04:32:11 | [freenet-berth](https://crates.io/crates/freenet-berth) | 20261226.0.0 | 0 | A declarative local development environment for Freenet applications |
-| 2026-12-26 04:39:28 | [keydo_core_actions](https://crates.io/crates/keydo_core_actions) | 0.1.0 | 0 | File, window and settings actions for Keydo |
-| 2026-12-26 04:41:43 | [intact-gb](https://crates.io/crates/intact-gb) | 0.1.0 | 0 | A Game Boy, Game Boy Color and Super Game Boy emulator core |
-| 2026-12-26 04:41:58 | [spelsafe-secret](https://crates.io/crates/spelsafe-secret) | 0.1.0 | 0 | Type-based secret hygiene for the spelsafe family: zeroize-on-drop, redacted, n… |
-| 2026-12-26 04:42:55 | [reforge-pg-wal-name](https://crates.io/crates/reforge-pg-wal-name) | 0.1.0 | 0 | Convert PostgreSQL WAL byte positions and segment numbers to canonical archive… |
-| 2026-12-26 04:46:38 | [alint-plugin-api](https://crates.io/crates/alint-plugin-api) | 0.0.0 | 0 | Frozen plugin contract types (alint:plugin@0.1.0) and zero-copy native Rust tra… |
-| 2026-12-26 04:49:52 | [keydo_buffer_list](https://crates.io/crates/keydo_buffer_list) | 0.1.0 | 0 | Open buffer picker for Keydo |
-| 2026-12-26 04:50:30 | [agent-trace-core](https://crates.io/crates/agent-trace-core) | 0.1.0 | 0 | ATIF-v1.8 data model and multi-harness coding-agent trace normalizer |
-| 2026-12-26 04:50:33 | [agent-trace-tail](https://crates.io/crates/agent-trace-tail) | 0.1.0 | 0 | Multi-harness coding-agent trace discovery and incremental watermark delta read… |
-| 2026-12-26 04:52:18 | [spelsafe-archive](https://crates.io/crates/spelsafe-archive) | 0.1.0 | 0 | Durable pre-write archive for the spelsafe family: retain what a file held BEFO… |
-| 2026-12-26 04:57:27 | [procprog](https://crates.io/crates/procprog) | 0.0.1 | 0 | Monitor files from /proc and show their file descriptor offset as progressbar |
-| 2026-12-26 05:00:16 | [mmrc](https://crates.io/crates/mmrc) | 1.3.6 | 0 | The multi-machine Rust compiler: a RUSTC_WRAPPER that caches every compile, bui… |
-| 2026-12-26 05:00:23 | [keydo_cli](https://crates.io/crates/keydo_cli) | 0.1.0 | 0 | The kdc terminal client and setup tool for Keydo |
-| 2026-12-26 05:00:23 | [keydo_file_search](https://crates.io/crates/keydo_file_search) | 0.1.0 | 0 | Fuzzy file search for Keydo |
-| 2026-12-26 05:01:22 | [agentstepcheck-cli](https://crates.io/crates/agentstepcheck-cli) | 0.1.0 | 0 | Check recorded AI agent traces against local YAML rules |
-| 2026-12-26 05:02:07 | [crypshift-core](https://crates.io/crates/crypshift-core) | 0.2.0 | 0 | Hexagonal cryptographic core for CrypShift with strict zeroization and hybrid P… |
-| 2026-12-26 05:02:08 | [by_key](https://crates.io/crates/by_key) | 0.1.0 | 0 | A wrapper for comparing, ordering, and hashing values by a custom key. |
-| 2026-12-26 05:02:37 | [crypshift-policy](https://crates.io/crates/crypshift-policy) | 0.2.0 | 0 | Declarative Shift-Left crypto-agility policy parser and execution engine for Cr… |
-| 2026-12-26 05:02:41 | [spelsafe](https://crates.io/crates/spelsafe) | 0.1.0 | 0 | Strings, Paths, Errors, Logging: centralized in one import, with optional parts… |
-| 2026-12-26 05:03:02 | [crypshift-cli](https://crates.io/crates/crypshift-cli) | 0.2.0 | 0 | Shift-Left policy gate, Cryptography Bill of Materials (CBOM) generator, and se… |
-| 2026-12-26 05:03:06 | [cast-as](https://crates.io/crates/cast-as) | 0.1.0 | 0 | Infallible conversions between usize/isize and other integers that are lossless… |
-| 2026-12-26 05:03:09 | [woff2-rs](https://crates.io/crates/woff2-rs) | 0.1.0 | 0 | Pure Rust single-font WOFF2 encoder and decoder |
-| 2026-12-26 05:03:11 | [reforge-deb-pool-path](https://crates.io/crates/reforge-deb-pool-path) | 0.1.0 | 0 | Compute a Debian archive pool directory from a source name and the first Files… |
-| 2026-12-26 05:03:38 | [crypshift-wasm](https://crates.io/crates/crypshift-wasm) | 0.2.0 | 0 | WebAssembly (wasm-bindgen) bindings for CrypShift powered by the pure-Rust PQC… |
-| 2026-12-26 05:03:50 | [wgridrs-gpu](https://crates.io/crates/wgridrs-gpu) | 0.1.0-rc.1 | 0 | The part of wgridrs that runs on GPUs |
-| 2026-12-26 05:03:53 | [wgridrs](https://crates.io/crates/wgridrs) | 0.1.0-rc.1 | 0 | Gridding and degridding of radio interferometric visibilities |
-| 2026-12-26 05:04:21 | [crypshift-kms](https://crates.io/crates/crypshift-kms) | 0.2.0 | 0 | Cloud KMS (TLS 1.2/1.3) and native OASIS PKCS#11 v2.40 C-ABI HSM connectors for… |
-| 2026-12-26 05:05:39 | [rat-vim](https://crates.io/crates/rat-vim) | 0.2.0 | 0 | ratatui text input widgets |
-| 2026-12-26 05:10:47 | [keydo_flash](https://crates.io/crates/keydo_flash) | 0.1.0 | 0 | Jump to labeled targets in Keydo |
-| 2026-12-26 05:12:19 | [crypshift-control-plane](https://crates.io/crates/crypshift-control-plane) | 0.2.0 | 0 | Signed PQC policy distribution Control Plane, CycloneDX 1.6 CBOM Fleet Dashboar… |
-| 2026-12-26 05:13:34 | [reforge-dpkg-binary-only-changes](https://crates.io/crates/reforge-dpkg-binary-only-changes) | 0.1.0 | 0 | Preview Debian buildinfo Source and Binary-Only-Changes field values from parse… |
-| 2026-12-26 05:16:42 | [ezvizapi](https://crates.io/crates/ezvizapi) | 0.1.0 | 0 | Unofficial EZVIZ cloud API client, live stream server and video decryption |
-| 2026-12-26 05:18:16 | [wasmflow-core](https://crates.io/crates/wasmflow-core) | 0.1.0 | 0 | Pure-Rust core graph, geometry, edge, store, and interaction engine for WasmFlow |
-| 2026-12-26 05:18:19 | [wasmflow-wasm](https://crates.io/crates/wasmflow-wasm) | 0.1.0 | 0 | wasm-bindgen bindings exposing wasmflow-core to JavaScript and TypeScript |
+| 2026-12-26 05:21:11 | [keydo_live_grep](https://crates.io/crates/keydo_live_grep) | 0.1.0 | 0 | Interactive project text search for Keydo |
+| 2026-12-26 05:26:26 | [wold](https://crates.io/crates/wold) | 0.0.1 | 0 | Placeholder reserving the wold crate name; the project is developed at https://… |
+| 2026-12-26 05:31:36 | [keydo_snippet](https://crates.io/crates/keydo_snippet) | 0.1.0 | 0 | Snippet expansion and tab stops for Keydo |
+| 2026-12-26 05:31:45 | [bgustui](https://crates.io/crates/bgustui) | 0.1.0 | 0 | Local-first Web/Desktop management console and MLOps dashboard for B-GUST Ecosy… |
+| 2026-12-26 05:34:15 | [adaptif-gatotkaca-snap-contracts](https://crates.io/crates/adaptif-gatotkaca-snap-contracts) | 0.1.0 | 0 | Structs and traits shared by the crates of Gatotkaca Snap. Standard library onl… |
+| 2026-12-26 05:34:15 | [adaptif-gatotkaca-snap-io](https://crates.io/crates/adaptif-gatotkaca-snap-io) | 0.1.0 | 0 | The reactor of Gatotkaca Snap: sockets, timers and signals on one thread. Adapt… |
+| 2026-12-26 05:34:18 | [adaptif-gatotkaca-snap-task](https://crates.io/crates/adaptif-gatotkaca-snap-task) | 0.1.0 | 0 | The task of Gatotkaca Snap: a future, its state and its output in one allocatio… |
+| 2026-12-26 05:34:20 | [adaptif-gatotkaca-snap](https://crates.io/crates/adaptif-gatotkaca-snap) | 0.1.0 | 0 | A desktop-oriented mock runtime for Gatotkaca products, built for short compile… |
+| 2026-12-26 05:37:07 | [vlk-validate](https://crates.io/crates/vlk-validate) | 0.4.0 | 0 | Checks of the rewrites the vlk decompiler applies |
+| 2026-12-26 05:42:01 | [keydo_lsp](https://crates.io/crates/keydo_lsp) | 0.1.0 | 0 | Language Server Protocol support for Keydo |
+| 2026-12-26 05:43:01 | [gxht30c](https://crates.io/crates/gxht30c) | 0.1.0 | 0 | Rust driver for the GXHT30C temperature and humidity sensor (SHT3x protocol) on… |
+| 2026-12-26 05:46:43 | [redliner-import](https://crates.io/crates/redliner-import) | 0.8.1 | 0 | Scaffold a Redliner load-test config from a GraphQL schema or an OpenAPI/Swagge… |
+| 2026-12-26 05:46:44 | [redliner-volley](https://crates.io/crates/redliner-volley) | 0.8.1 | 0 | Async paced HTTP load-generation engine (the attack core behind Redliner) |
+| 2026-12-26 05:46:45 | [rhai-db-interop](https://crates.io/crates/rhai-db-interop) | 0.1.0 | 0 | Database query syntax and backend integration for Rhai |
+| 2026-12-26 05:46:46 | [redliner](https://crates.io/crates/redliner) | 0.8.1 | 0 | SLO-driven HTTP/GraphQL load testing with pacing profiles, data pools, and CI-g… |
+| 2026-12-26 05:47:39 | [volhint](https://crates.io/crates/volhint) | 0.2.0 | 0 | Read-only Docker Compose storage audit against image declarations and deployed… |
+| 2026-12-26 05:50:09 | [axutils-core](https://crates.io/crates/axutils-core) | 4.0.0 | 0 | Core error contracts, global cell, secret redaction, telemetry helpers, and std… |
+| 2026-12-26 05:50:11 | [axutils-codec](https://crates.io/crates/axutils-codec) | 4.0.0 | 0 | Deterministic data representation and encoding utilities for axutils |
+| 2026-12-26 05:50:12 | [axutils-email](https://crates.io/crates/axutils-email) | 4.0.0 | 0 | Orthogonal sync and async SMTP email clients for axutils |
+| 2026-12-26 05:50:13 | [axutils-fs](https://crates.io/crates/axutils-fs) | 4.0.0 | 0 | Bounded filesystem operations, dual-buffer streaming transfer, and managed temp… |
+| 2026-12-26 05:50:15 | [axutils-http](https://crates.io/crates/axutils-http) | 4.0.0 | 0 | Orthogonal sync and async HTTP clients with request coalescing and retry policy… |
+| 2026-12-26 05:52:21 | [fy-starchart](https://crates.io/crates/fy-starchart) | 0.1.0 | 0 | 100% self-hosted, zero-external-service GitHub repository and organization star… |
+| 2026-12-26 05:52:26 | [keydo_helix_movement](https://crates.io/crates/keydo_helix_movement) | 0.1.0 | 0 | Helix-style modes and keybindings for Keydo |
+| 2026-12-26 05:52:35 | [axutils-config](https://crates.io/crates/axutils-config) | 4.0.0 | 0 | Multi-format configuration loading and depth-bounded deserialization for axutils |
+| 2026-12-26 05:53:31 | [arbor-derive](https://crates.io/crates/arbor-derive) | 0.2.0 | 0 | Derive macros for arbor-tree: declare a struct once and use it as a tree. |
+| 2026-12-26 05:53:35 | [arbor-diesel](https://crates.io/crates/arbor-diesel) | 0.2.0 | 0 | Typed recursive-CTE descendant and ancestor traversals for Diesel (SQLite, Post… |
+| 2026-12-26 05:53:36 | [broomstick-stats](https://crates.io/crates/broomstick-stats) | 0.3.0 | 0 | Continuous probability distributions and quasi-Monte Carlo low-discrepancy sequ… |
+| 2026-12-26 05:54:27 | [reforge-strmode](https://crates.io/crates/reforge-strmode) | 0.1.0 | 0 | Write Linux file modes as BSD strmode permission fields in an 11-byte buffer wi… |
+| 2026-12-26 05:57:45 | [cortexkit-cache-core](https://crates.io/crates/cortexkit-cache-core) | 0.1.1 | 0 | Harness-neutral prompt-cache-stability core: the frozen-set per-pass state mach… |
+| 2026-12-26 06:00:09 | [agent-action-gate](https://crates.io/crates/agent-action-gate) | 0.1.0 | 0 | Policy gate for AI agent tool calls: allow, deny or escalate, with session budg… |
+| 2026-12-26 06:02:12 | [axutils-text](https://crates.io/crates/axutils-text) | 4.0.0 | 0 | Human text processing, formatting, validation, templating, and random helpers f… |
+| 2026-12-26 06:02:54 | [keydo_lean](https://crates.io/crates/keydo_lean) | 0.1.0 | 0 | Lean goals and progress indicators for Keydo |
+| 2026-12-26 06:03:47 | [ctp-core](https://crates.io/crates/ctp-core) | 0.1.0 | 0 | Reversible local context packing, masking and signed receipts |
+| 2026-12-26 06:03:53 | [ctp-bench](https://crates.io/crates/ctp-bench) | 0.1.0 | 0 | Reproducible CTP transform and detector benchmarks |
+| 2026-12-26 06:04:27 | [ctp-cli](https://crates.io/crates/ctp-cli) | 0.1.0 | 0 | CTP command line, local model proxy and MCP server |
+| 2026-12-26 06:04:34 | [cortexkit-store-postgres](https://crates.io/crates/cortexkit-store-postgres) | 0.2.1 | 0 | Postgres backend mechanics (open, native single-writer lease, versioned migrati… |
+| 2026-12-26 06:07:30 | [cargo-rigproof](https://crates.io/crates/cargo-rigproof) | 0.1.0 | 0 | Tamper-evident sealed Cargo test runner to prevent AI coding agent reward hacki… |
+| 2026-12-26 06:10:34 | [etui-core](https://crates.io/crates/etui-core) | 0.1.0 | 0 | Platform- and renderer-independent primitives for ETUI |
+| 2026-12-26 06:10:39 | [etui-render](https://crates.io/crates/etui-render) | 0.1.0 | 0 | Rendering contracts and paint-command recording for ETUI |
+| 2026-12-26 06:10:46 | [etui-text](https://crates.io/crates/etui-text) | 0.1.0 | 0 | Production text system for ETUI: font discovery, shaping, fallback, line breaki… |
+| 2026-12-26 06:10:50 | [etui-platform](https://crates.io/crates/etui-platform) | 0.1.0 | 0 | Platform abstraction contracts for ETUI windows, input and accessibility |
+| 2026-12-26 06:10:55 | [etui-image](https://crates.io/crates/etui-image) | 0.1.0 | 0 | Image decoding, ImageId registration and media placeholders for ETUI |
+| 2026-12-26 06:11:45 | [pagedom-dom](https://crates.io/crates/pagedom-dom) | 0.4.0 | 0 | Flat-arena HTML5 DOM with explicit node and nesting budgets for the Pagedom PDF… |
+| 2026-12-26 06:12:18 | [pagedom-css](https://crates.io/crates/pagedom-css) | 0.4.0 | 0 | Indexed, Rayon-parallel CSS Paged Media cascade, custom properties, and calc()… |
+| 2026-12-26 06:12:46 | [axutils-time](https://crates.io/crates/axutils-time) | 4.0.0 | 0 | Unix timestamps, timezone offsets, and precompiled datetime formatting for axut… |
+| 2026-12-26 06:13:04 | [pagedom-layout](https://crates.io/crates/pagedom-layout) | 0.4.0 | 0 | Fragmentation-first HTML+CSS Paged Media layout, tables, Flex/Grid, fonts, and… |
+| 2026-12-26 06:13:18 | [keydo_simple_movement](https://crates.io/crates/keydo_simple_movement) | 0.1.0 | 0 | Movement without modes for Keydo, with conventional editing keys |
+| 2026-12-26 06:13:45 | [pagedom-paint](https://crates.io/crates/pagedom-paint) | 0.4.0 | 0 | Per-page display list builder with PDF/UA semantic tagging for the Pagedom PDF… |
+| 2026-12-26 06:13:51 | [memi](https://crates.io/crates/memi) | 0.3.0 | 0 | Local-first memory server for AI agents: SQLite + sqlite-vec, CLI and MCP |
+| 2026-12-26 06:14:39 | [pagedom-pdf-backend](https://crates.io/crates/pagedom-pdf-backend) | 0.4.0 | 0 | Pure-Rust deterministic PDF, XMP, and PDF/UA-1 accessibility backend for the Pa… |
+| 2026-12-26 06:15:21 | [pagedom](https://crates.io/crates/pagedom) | 0.4.0 | 0 | Pure-Rust, fragmentation-first HTML+CSS Paged Media to PDF engine with PDF/UA-1… |
+| 2026-12-26 06:16:25 | [ezsync-core](https://crates.io/crates/ezsync-core) | 0.5.0 | 0 | EzSync's sync engine: outbox, push, pull, revisions and conflicts, with no I/O… |
+| 2026-12-26 06:16:29 | [ezsync-protocol](https://crates.io/crates/ezsync-protocol) | 0.5.0 | 0 | Wire types shared with the TypeScript Durable Object server |
+| 2026-12-26 06:16:32 | [ezsync-macros](https://crates.io/crates/ezsync-macros) | 0.5.0 | 0 | #[derive(Collection)] for the ezsync crate |
+| 2026-12-26 06:16:37 | [ezsync](https://crates.io/crates/ezsync) | 0.5.0 | 0 | Local-first sync for native Rust apps, on the EzSync core |
 
 ## Data source
 
