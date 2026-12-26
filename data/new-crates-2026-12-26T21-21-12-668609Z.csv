@@ -1,0 +1,64 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T20:18:43.3799Z,aperture-analysis-dependencies,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Which files and directories depend on which, through what"
+2026-12-26T20:20:37.143484Z,tensa-fish-realtime,0.13.0,0,0,https://github.com/tyrchen/tensa,"Fish Audio Realtime1-Mini full-duplex voice agent engine (streaming audio encoder, ATD turn detection, 35B-A3B Thinker, and Realtime GA duplex orchestrator)"
+2026-12-26T20:22:03.408981Z,flux-autoscale,0.1.0,0,0,https://github.com/SuperInstance/flux-autoscale,"Auto-scaling Flux bytecode execution based on workload demand. More agents = more GPU streams. Scales up on backpressure, down on idle."
+2026-12-26T20:24:03.479083Z,clyote-gcs,0.1.1,0,0,https://github.com/clyote/clyote,The Cloud Storage destination and control store of Clyote.
+2026-12-26T20:25:03.041642Z,fastspice-va,1.0.4,0,0,https://github.com/xuio/fastspice,"Own Verilog-A compiler: preprocessor, parser, semantic layer, SSA IR with forward-mode AD, T0 interpreter"
+2026-12-26T20:25:33.392117Z,dsplib-decomposition,0.6.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Principal, independent and canonical components, matrix factorization and directional mixtures"
+2026-12-26T20:27:00.847253Z,rssa,0.1.1,0,0,https://github.com/rangertaha/rssa,A global news service: crawls news sites and builds a typed entity graph
+2026-12-26T20:29:00.681997Z,aperture-analysis-history,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Where change happens, together with what, and by whom"
+2026-12-26T20:30:33.678832Z,prime-tempo,1.2.0,0,0,https://github.com/bwyard/prime,"Musical time — beats, seconds, samples, ticks and bars"
+2026-12-26T20:30:36.744334Z,tensa-cohere-asr,0.13.0,0,0,https://github.com/tyrchen/tensa,"Cohere Transcribe 2.0 native Metal/CUDA speech-to-text, verbatim/clean filler diffing, and word-level forced alignment engine"
+2026-12-26T20:33:35.752374Z,nsh-platform-macos-canopy,0.10.1,0,0,https://github.com/canopy-oss/nsh,Canopy fork of nsh-platform-macos: macOS backend (AppKit) with custom Assets reader support on AppOptions.
+2026-12-26T20:34:01.19217Z,clyote-bigquery,0.1.1,0,0,https://github.com/clyote/clyote,"The BigQuery destination: REST client, planner, publication and control records."
+2026-12-26T20:34:23.326271Z,nsh-platform-ios-canopy,0.10.1,0,0,https://github.com/canopy-oss/nsh,Canopy fork of nsh-platform-ios: UIKit backend with custom Assets reader support on AppOptions and SurfaceOptions.
+2026-12-26T20:34:28.049053Z,nsh-platform-linux-canopy,0.10.1,0,0,https://github.com/canopy-oss/nsh,Canopy fork of nsh-platform-linux: Linux backend (GTK 4) with custom Assets reader support on AppOptions.
+2026-12-26T20:34:32.463249Z,nsh-platform-windows-canopy,0.10.1,0,0,https://github.com/canopy-oss/nsh,"Canopy fork of nsh-platform-windows: Windows backend (Win32, Direct2D, DirectWrite) with custom Assets reader support on AppOptions."
+2026-12-26T20:34:33.094821Z,bloodlust-macros,0.1.0,0,0,https://github.com/praveenperera/bloodlust,Attribute macro for the bloodlust crate
+2026-12-26T20:34:35.006205Z,bloodlust,0.1.0,0,0,https://github.com/praveenperera/bloodlust,"Checked service declarations, allocation budgets and scoped resource consumption for Rust"
+2026-12-26T20:34:37.087062Z,bloodlust-checker,0.1.0,0,0,https://github.com/praveenperera/bloodlust,Transitive service and allocation checks for bloodlust contracts
+2026-12-26T20:35:02.544586Z,fastspice-front,1.0.4,0,0,https://github.com/xuio/fastspice,"LTspice/PSpice netlist front end: lexer, dialects, includes, params, elaboration, IR emission"
+2026-12-26T20:35:51.712495Z,dsplib-filter,0.8.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Filter design, filtering, smoothing and detrending"
+2026-12-26T20:39:16.38201Z,aperture-analysis-inventory,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). What is here, what is marked, and what nothing uses"
+2026-12-26T20:40:23.979688Z,scribra-syntax,0.1.0,0,0,https://github.com/hakistack/scribra.git,"Lexer, parser, AST and diagnostics for the Scribra template and scripting language"
+2026-12-26T20:40:25.850769Z,scribra-html,0.1.0,0,0,https://github.com/hakistack/scribra.git,HTML frontend for Scribra: valid-HTML templates with attribute directives and context-aware escaping
+2026-12-26T20:40:26.370271Z,scribra-runtime,0.1.0,0,0,https://github.com/hakistack/scribra.git,"Value model, interpreter, limits and sandbox for the Scribra template engine"
+2026-12-26T20:40:28.180677Z,scribra-stdlib,0.1.0,0,0,https://github.com/hakistack/scribra.git,"Standard library (array, date, html, math, object, regex, string, timespan) for Scribra"
+2026-12-26T20:40:29.803998Z,scribra,0.1.0,0,0,https://github.com/hakistack/scribra.git,"A safe, sandboxed, Scriban-compatible template and scripting engine written in Rust"
+2026-12-26T20:40:36.910293Z,tensa-voxcpm,0.13.0,0,0,https://github.com/tyrchen/tensa,VoxCPM2 native Metal/CUDA text-to-speech and voice cloning engine
+2026-12-26T20:42:58.956267Z,engine-library,0.1.0,0,0,https://github.com/benedikt-weyer/engine-library,"Reading and writing Engine DJ libraries (Denon DJ players, Engine DJ Desktop): tracks, playlists, smart playlists, beatgrids, cues and loops, edited in a working copy and saved back safely"
+2026-12-26T20:44:01.605266Z,clyote-clickhouse,0.1.1,0,0,https://github.com/clyote/clyote,The ClickHouse destination of Clyote.
+2026-12-26T20:44:37.463667Z,scribra-cli,0.1.0,0,0,https://github.com/hakistack/scribra.git,"Command-line tools for Scribra: check templates, generate editor data"
+2026-12-26T20:44:48.8156Z,rfgui-platform,0.1.0-beta.1,0,0,https://github.com/jakehuang2232/rfgui,"Windows, macOS, Linux and browser hosts for RFGUI"
+2026-12-26T20:45:04.08616Z,fastspice-exprjit,1.0.4,0,0,https://github.com/xuio/fastspice,"T2 tier for expression programs: Cranelift straight-line code per shape, bitwise equal to the fs-expr VM"
+2026-12-26T20:45:09.412781Z,rfgui-components,0.1.0-beta.1,0,0,https://github.com/jakehuang2232/rfgui,"Buttons, text fields, dialogs, tables and other components for RFGUI"
+2026-12-26T20:45:58.817178Z,dsplib-graph-cluster,0.2.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,Community detection on weighted undirected graphs
+2026-12-26T20:47:31.10923Z,aperture-analysis-layering,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Checks imports against the layers declared in aperture.toml
+2026-12-26T20:50:37.364348Z,tensa-index-tts,0.13.0,0,0,https://github.com/tyrchen/tensa,"IndexTTS-2.5 native Metal/CUDA speech synthesis, voice cloning, and speech director engine"
+2026-12-26T20:54:04.066787Z,clyote-formats,0.1.1,0,0,https://github.com/clyote/clyote,The output file formats of Clyote.
+2026-12-26T20:55:03.246645Z,elysia-statfs-abi,0.1.0,0,0,https://github.com/tyler274/Elysia,Linux statfs/statvfs ABI definitions for Elysia
+2026-12-26T20:55:05.468661Z,fastspice-dev,1.0.4,0,0,https://github.com/xuio/fastspice,"Device kinds: parameter resolution, scalar spec functions, SoA kernels, A-devices, Laplace"
+2026-12-26T20:55:08.481073Z,elysia-timerfd,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe Linux timerfd state machine, deadline arithmetic, and cancel-on-set tracking"
+2026-12-26T20:55:13.651889Z,elysia-ttd-core,0.2.2,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std elysia-wire COBS/CRC32 framing, GDB RSP reverse-debug codec, and .elysiatrace WriteIndex for Elysia"
+2026-12-26T20:55:18.567875Z,elysia-tty,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std TTY termios flags, ioctl constants, output post-processing, and canonical line cooker"
+2026-12-26T20:55:23.581675Z,elysia-usb,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std xHCI ring state machines, Cyrene controller quirk tables, and USB HID boot-protocol decoder for Elysia"
+2026-12-26T20:56:13.498126Z,dsplib-multirate,0.7.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Sampling rate conversion: resampling, decimation and polyphase filtering"
+2026-12-26T20:57:46.343168Z,aperture-analysis-measures,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Is this project better than before? Absolute numbers of two versions side by side
+2026-12-26T21:00:37.630288Z,tensa-ace-music,0.13.0,0,0,https://github.com/tyrchen/tensa,"ACE-Music-V1-Flash native Metal/CUDA music generation engine (domain core, Metal/CUDA runtime, Looped Qwen3.5 LM, Flow-Matching DiT, EAR-VAE2 decoder, and streaming pipeline)"
+2026-12-26T21:04:02.374862Z,clyote-databricks,0.1.1,0,0,https://github.com/clyote/clyote,Unity Catalog Delta destination through the Databricks SQL Statement Execution API.
+2026-12-26T21:05:18.709875Z,fastspice-lu,1.0.4,0,0,https://github.com/xuio/fastspice,"Sparse LU: deterministic ordering, spec-order factorization, partial refactor, T0/T1 tiers"
+2026-12-26T21:06:30.438449Z,dsplib-time-frequency,0.5.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,Short-time Fourier and wavelet transforms and the analytic signal
+2026-12-26T21:08:03.644997Z,aperture-analysis-parameters,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Parameters that could be taken away, since every call gives them the same"
+2026-12-26T21:08:47.433538Z,cortenql_module,0.2.0,0,0,https://github.com/corten-ql/cortenql,"What the modules of a CortenQL service are written with, and what runs their resolvers on the engine"
+2026-12-26T21:10:36.387581Z,tensa-ltx,0.13.0,0,0,https://github.com/tyrchen/tensa,"LTX-2.5 native Metal/CUDA audio-video generation engine (latent core, Metal/CUDA runtime, Gemma text encoder, 22B DiT, Video/Audio VAE + BigVGAN vocoder, and pipeline)"
+2026-12-26T21:10:37.405093Z,arrowc-rs-compiler,0.1.0,0,0,https://github.com/Shuozeli/arrowc,"Apache Arrow schema compiler as a library: a YAML schema language, Rust code generation and Arrow IPC schemas"
+2026-12-26T21:10:38.848232Z,arrowc-rs,0.1.0,0,0,https://github.com/Shuozeli/arrowc,Apache Arrow schema compiler: turns YAML schemas into Rust code and Arrow IPC schemas
+2026-12-26T21:12:07.957629Z,portpipe,0.2.0,0,0,https://github.com/AbdulSobur1/portpipe,Expose a local port through your own server
+2026-12-26T21:13:11.568648Z,exojac,0.0.1,0,0,https://github.com/exojac/exojac,"Where to get exojac, a compiler and toolchain for the Jac language"
+2026-12-26T21:14:03.245903Z,clyote-duckdb,0.1.1,0,0,https://github.com/clyote/clyote,The local DuckDB destination of Clyote.
+2026-12-26T21:15:03.120192Z,fastspice-jit,1.0.4,0,0,https://github.com/xuio/fastspice,T2 tier: Cranelift straight-line code for the frozen LU program
+2026-12-26T21:16:42.623651Z,dsplib-spectrum,0.6.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Power and cross spectra, peak detection and spectral models"
+2026-12-26T21:18:22.32885Z,aperture-analysis-pattern,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Code found by example, for one question or as a project's own rules"
+2026-12-26T21:19:40.061901Z,pdnsmith,0.1.1,0,0,https://github.com/cumulus13/pdnsmith,"Robust command line client for the PowerDNS Authoritative HTTP API: zones, records, DNSSEC, TSIG, views and declarative apply"
+2026-12-26T21:20:17.214738Z,hyperlane-plugin-csp,24.34.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path Content-Security-Policy (CSP Level 3) middleware plugin for Hyperlane with precompiled directive templates, per-request 128-bit ChaCha20 CSPRNG stack-allocated 24-byte Base64…"
+2026-12-26T21:20:37.040962Z,tensa-wan,0.13.0,0,0,https://github.com/tyrchen/tensa,"Wan 2.2 FP8 / TI2V-5B native Metal/CUDA video generation engine (scheduler & kernels, UMT5-XXL text encoder, 3D MoE DiT, Causal 3D VAE, and T2V/I2V pipeline)"
