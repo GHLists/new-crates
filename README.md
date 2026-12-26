@@ -8,58 +8,55 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 10:19 UTC
+## Latest list — 2026-12-26 11:18 UTC
 
-New crates published between 2026-12-26 09:18 UTC and 2026-12-26 10:19 UTC.
+New crates published between 2026-12-26 10:19 UTC and 2026-12-26 11:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T10-19-10-818092Z.csv)
+[Full CSV](data/new-crates-2026-12-26T11-18-38-409415Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 09:19:48 | [laravel-rust-tenancy-pro](https://crates.io/crates/laravel-rust-tenancy-pro) | 0.1.0-beta.1 | 0 | Isolated database-per-tenant multitenancy for the Laravel Rust framework |
-| 2026-12-26 09:25:14 | [atome-data](https://crates.io/crates/atome-data) | 0.1.0 | 0 | Pure GPU-ready flat FP64 SoA/CSR domain and NuclearDataBundle structs (zero IO) |
-| 2026-12-26 09:25:56 | [ferro-auth-sso](https://crates.io/crates/ferro-auth-sso) | 0.1.0 | 0 | Enterprise SSO plugin for FerroAuth: SAML 2.0 XML-DSig (Exc-C14N, XSW defenses)… |
-| 2026-12-26 09:26:46 | [syntax-highlight](https://crates.io/crates/syntax-highlight) | 0.1.0 | 0 | Zero-dependency no_std + alloc syntax highlighter and ANSI SGR parser |
-| 2026-12-26 09:26:50 | [iconcore-types](https://crates.io/crates/iconcore-types) | 0.2.0 | 0 | Framework-neutral #![no_std] SVG icon vector IR and zero-parse path command pri… |
-| 2026-12-26 09:26:53 | [storycore-derive](https://crates.io/crates/storycore-derive) | 0.1.0 | 0 | Procedural #[derive(StoryControls)], #[derive(StoryChoice)], and #[derive(Subst… |
-| 2026-12-26 09:27:16 | [storycore](https://crates.io/crates/storycore) | 0.1.0 | 0 | Host-neutral, #![no_std] story metadata, opt-in controls, presets, library-defa… |
-| 2026-12-26 09:27:23 | [storybooxus-macros](https://crates.io/crates/storybooxus-macros) | 0.1.0 | 0 | Single-source-of-truth `story_rsx!` procedural macro for storybooxus live rende… |
-| 2026-12-26 09:30:35 | [axum-cloud-extra-macros](https://crates.io/crates/axum-cloud-extra-macros) | 0.1.0 | 0 | Proc macros for Axum Cloud Extra. |
-| 2026-12-26 09:31:00 | [axum-cloud-extra](https://crates.io/crates/axum-cloud-extra) | 0.1.0 | 0 | Extra tools for Axum Cloud. |
-| 2026-12-26 09:34:31 | [ferro-auth-oauth-provider](https://crates.io/crates/ferro-auth-oauth-provider) | 0.1.0 | 0 | Full OAuth 2.1 and OIDC Provider plugin for FerroAuth with PKCE, DCR, DPoP, pri… |
-| 2026-12-26 09:35:51 | [atome-io](https://crates.io/crates/atome-io) | 0.1.0 | 0 | Sole IO boundary for Atome: filesystem, HDF5, JSON manifest, and SHA-256 verifi… |
-| 2026-12-26 09:36:42 | [storybooxus](https://crates.io/crates/storybooxus) | 0.1.0 | 0 | Dual-host embedded story spec, GPU-safe interactive workbench, library-default… |
-| 2026-12-26 09:44:41 | [reforge-adduser-syslog](https://crates.io/crates/reforge-adduser-syslog) | 0.1.0 | 0 | Diagnose missing text in Debian adduser syslog messages by previewing three ASC… |
-| 2026-12-26 09:44:50 | [ferro-auth-scim](https://crates.io/crates/ferro-auth-scim) | 0.1.0 | 0 | SCIM 2.0 directory provisioning plugin for FerroAuth with RFC 7644 filters, PAT… |
-| 2026-12-26 09:46:34 | [atome-neutronics](https://crates.io/crates/atome-neutronics) | 0.1.0 | 0 | SP3/P1 FVM, Trigonal-Z NEM, eigenvalue, adjoint, and PCQM solvers for Atome |
-| 2026-12-26 09:52:19 | [format198x-fat12](https://crates.io/crates/format198x-fat12) | 0.1.0 | 0 | FAT12 floppy disk images, as used by MS-DOS, MSX and Atari ST: make one from fi… |
-| 2026-12-26 09:52:36 | [rust_mysql](https://crates.io/crates/rust_mysql) | 0.1.0 | 0 | MySQL replication (binlog) client and CDC engine in pure Rust |
-| 2026-12-26 09:54:03 | [ferro-auth-mcp](https://crates.io/crates/ferro-auth-mcp) | 0.1.0 | 0 | Model Context Protocol (MCP) OAuth 2.1 protected resource metadata and bearer a… |
-| 2026-12-26 09:56:56 | [artefact](https://crates.io/crates/artefact) | 0.0.1 | 0 | Props as streamed models: furniture, containers, tools and vehicles, on the Mot… |
-| 2026-12-26 09:57:15 | [atome-depletion](https://crates.io/crates/atome-depletion) | 0.1.0 | 0 | Substepped CRAM-14/16 depletion engine and burnup coupling for Atome |
-| 2026-12-26 10:01:06 | [elysia-asym-sched](https://crates.io/crates/elysia-asym-sched) | 0.1.0 | 0 | Pure-safe no_std firmware-assisted asymmetric scheduler arbitration, misfit, as… |
-| 2026-12-26 10:01:13 | [elysia-bpf](https://crates.io/crates/elysia-bpf) | 0.1.0 | 0 | Pure-safe no_std eBPF RFC 9669 ISA, BTF index, tnum/interval verifier, and boun… |
-| 2026-12-26 10:01:19 | [elysia-caps](https://crates.io/crates/elysia-caps) | 0.1.0 | 0 | POSIX capability bitmask and enforcement primitives for Elysia |
-| 2026-12-26 10:01:26 | [elysia-clone](https://crates.io/crates/elysia-clone) | 0.1.0 | 0 | Pure-safe no_std Linux clone(2) and unshare(2) flag definitions and validation… |
-| 2026-12-26 10:01:32 | [elysia-copy-range](https://crates.io/crates/elysia-copy-range) | 0.1.0 | 0 | Pure-safe no_std copy_file_range(2) validation, chunking, and partial-progress… |
-| 2026-12-26 10:04:25 | [ferro-auth-cli](https://crates.io/crates/ferro-auth-cli) | 0.1.0 | 0 | CLI for FerroAuth: Prisma/Drizzle/Kysely/SeaORM schema generation, SQL migratio… |
-| 2026-12-26 10:04:51 | [hostic](https://crates.io/crates/hostic) | 0.1.0 | 0 | Manage Backrest instances on Linux hosts over SSH |
-| 2026-12-26 10:05:08 | [codegraph-tree-sitter-zig](https://crates.io/crates/codegraph-tree-sitter-zig) | 1.2.0 | 0 | Zig grammar for tree-sitter (ABI 15, Zig 0.15-0.17 support) maintained for code… |
-| 2026-12-26 10:06:27 | [rustchem-core](https://crates.io/crates/rustchem-core) | 0.4.0 | 0 | Molecule graph, elements and basic properties for rustchem |
-| 2026-12-26 10:06:34 | [rustchem-model](https://crates.io/crates/rustchem-model) | 0.4.0 | 0 | Supervised models, validation and applicability domain for chemical data |
-| 2026-12-26 10:06:54 | [rustchem-io](https://crates.io/crates/rustchem-io) | 0.4.0 | 0 | Molecule file formats for rustchem (SMILES first) |
-| 2026-12-26 10:07:02 | [rustchem-opt](https://crates.io/crates/rustchem-opt) | 0.4.0 | 0 | Hyperparameter search and multi-objective optimization for chemical models |
-| 2026-12-26 10:07:10 | [rustchem-coord](https://crates.io/crates/rustchem-coord) | 0.4.0 | 0 | Coordination chemistry: oxidation states, electron counts, ligand fields, geome… |
-| 2026-12-26 10:07:46 | [atome-th](https://crates.io/crates/atome-th) | 0.1.0 | 0 | Radial MOX pin TDMA, liquid-sodium channel TH, and Picard AA coupling for Atome |
-| 2026-12-26 10:09:07 | [sabra-semantic](https://crates.io/crates/sabra-semantic) | 0.2.0 | 0 | Local Quick, Balanced and Accuracy search profiles for Sabra |
-| 2026-12-26 10:10:41 | [spdx2-model](https://crates.io/crates/spdx2-model) | 0.6.0 | 0 | Parsing and data model for SPDX 2.3 documents |
-| 2026-12-26 10:12:23 | [mulciber-particles](https://crates.io/crates/mulciber-particles) | 0.1.0 | 0 | Particles for Mulciber games: bursts and streams of smoke, fire, sparks and dro… |
-| 2026-12-26 10:14:07 | [reforge-adduser-routing](https://crates.io/crates/reforge-adduser-routing) | 0.1.0 | 0 | Predict which console stream and syslog priority Debian adduser selects from it… |
-| 2026-12-26 10:14:27 | [ferro-auth-server](https://crates.io/crates/ferro-auth-server) | 0.1.0 | 0 | Unified Axum HTTP server binary and library wiring FerroAuth core and all 24 pl… |
-| 2026-12-26 10:17:33 | [scia-lspctl](https://crates.io/crates/scia-lspctl) | 0.2.0 | 0 | The fork of lspctl that scia embeds: a client for Language Server Protocol serv… |
-| 2026-12-26 10:18:04 | [chitta](https://crates.io/crates/chitta) | 0.0.1 | 0 | Character-specific game AI: one unique character's mind, abilities, powers, kno… |
-| 2026-12-26 10:18:13 | [libpixlstash](https://crates.io/crates/libpixlstash) | 0.1.0 | 0 | PixlStash's image and ML preprocessing, byte for byte as Pillow and OpenCV do it |
-| 2026-12-26 10:18:28 | [atome-cuda](https://crates.io/crates/atome-cuda) | 0.1.0 | 0 | Isolated CUDA / cudarc Blackwell RTX backend scaffold and NVRTC PTX cache for A… |
+| 2026-12-26 10:20:43 | [bald-output-restored](https://crates.io/crates/bald-output-restored) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-26 10:22:45 | [elysia-cpu](https://crates.io/crates/elysia-cpu) | 0.2.2 | 0 | CPU feature masks, FPU/XSAVE state invariants, and fault recovery tables |
+| 2026-12-26 10:22:49 | [elysia-cpu-hotplug](https://crates.io/crates/elysia-cpu-hotplug) | 0.1.0 | 0 | Pure-safe no_std dynamic CPU hot-add and hot-remove state machine, topology cla… |
+| 2026-12-26 10:23:48 | [godot-toml](https://crates.io/crates/godot-toml) | 0.1.0 | 0 | TOML encoding/decoding for Godot |
+| 2026-12-26 10:23:49 | [yoru-core](https://crates.io/crates/yoru-core) | 0.1.0 | 0 | The core of the yoru GUI framework: elements, layout, input and the GPU renderer |
+| 2026-12-26 10:23:51 | [yoru](https://crates.io/crates/yoru) | 0.1.0 | 0 | A GPU-accelerated, retained-mode GUI framework |
+| 2026-12-26 10:25:26 | [rustchem-engines](https://crates.io/crates/rustchem-engines) | 0.4.0 | 0 | Inputs for and results from xtb, CREST and MOPAC (native or WebAssembly), and r… |
+| 2026-12-26 10:26:34 | [rustchem-gnn](https://crates.io/crates/rustchem-gnn) | 0.4.0 | 0 | Property prediction with a directed message-passing graph neural network, train… |
+| 2026-12-26 10:29:12 | [atome-sfr](https://crates.io/crates/atome-sfr) | 0.1.0 | 0 | Sodium-cooled Fast Reactor (SFR) family models, closures, and pipelines for Ato… |
+| 2026-12-26 10:33:07 | [whisper-api](https://crates.io/crates/whisper-api) | 0.1.0 | 0 | Client for transcribing audio with a whisper.cpp server. |
+| 2026-12-26 10:36:57 | [browze](https://crates.io/crates/browze) | 0.2.3 | 0 | One async API for hosted browser sessions (Steel, Browserbase, Kernel) and loca… |
+| 2026-12-26 10:37:00 | [browze-cli](https://crates.io/crates/browze-cli) | 0.2.3 | 0 | CLI and MCP server for browze: start, list and close hosted or local browser se… |
+| 2026-12-26 10:37:42 | [ferrlabs-archtest](https://crates.io/crates/ferrlabs-archtest) | 0.1.0 | 0 | Ready-made architecture tests for FerrLabs APIs, with a ratcheting baseline |
+| 2026-12-26 10:39:45 | [atome-sdk](https://crates.io/crates/atome-sdk) | 0.1.0 | 0 | Reactor-family-agnostic public facade SDK for Atome multiphysics models |
+| 2026-12-26 10:40:03 | [conmamba](https://crates.io/crates/conmamba) | 0.1.0 | 0 | Ukrainian, Russian and English speech recognition (ConMamba-uk CTC model) in pu… |
+| 2026-12-26 10:40:04 | [conmamba-convert](https://crates.io/crates/conmamba-convert) | 0.1.0 | 0 | Convert the ConMamba-uk ONNX speech recognition model to Burn code and weights… |
+| 2026-12-26 10:40:07 | [conmamba-cli](https://crates.io/crates/conmamba-cli) | 0.1.0 | 0 | Command-line speech recognition for Ukrainian, Russian and English with the con… |
+| 2026-12-26 10:44:46 | [rustchem-hash](https://crates.io/crates/rustchem-hash) | 0.4.0 | 0 | Molecule hashes: RDKit's MolHash functions |
+| 2026-12-26 10:48:03 | [rustchem-inchi](https://crates.io/crates/rustchem-inchi) | 0.4.0 | 0 | InChI and InChIKey through IUPAC's own library |
+| 2026-12-26 10:50:38 | [atome-cli](https://crates.io/crates/atome-cli) | 0.1.0 | 0 | Reactor-agnostic inspection CLI for the Atome multiphysics solver stack |
+| 2026-12-26 10:53:31 | [zvado_recon](https://crates.io/crates/zvado_recon) | 0.5.1 | 0 | zrecon: look up what public sources know of an IP address, a domain, the softwa… |
+| 2026-12-26 10:54:34 | [himalaya-maildir](https://crates.io/crates/himalaya-maildir) | 0.1.8 | 0 | Fetch messages through Himalaya CLI v3 and store them in Maildir format for not… |
+| 2026-12-26 10:56:15 | [pywui](https://crates.io/crates/pywui) | 0.0.1 | 0 | Native apps for computers and phones, in Python with a web page |
+| 2026-12-26 10:56:18 | [pywui-core](https://crates.io/crates/pywui-core) | 0.0.1 | 0 | The core of Pywui: native apps in Python with a web page |
+| 2026-12-26 10:56:22 | [pywui-ipc](https://crates.io/crates/pywui-ipc) | 0.0.1 | 0 | Calls between the page and Python, for Pywui |
+| 2026-12-26 11:01:45 | [carcurse-ng](https://crates.io/crates/carcurse-ng) | 0.1.8 | 0 | Calcurse with suitable calendar view and CalDAV synchronization in one binary |
+| 2026-12-26 11:02:31 | [nanoflash-flip](https://crates.io/crates/nanoflash-flip) | 0.3.3 | 0 | The FLIP v1 backend for nanoflash: the DFU bootloader protocol of Atmel AVR USB… |
+| 2026-12-26 11:03:21 | [cosplay-protocols-linux-dmabuf](https://crates.io/crates/cosplay-protocols-linux-dmabuf) | 0.0.2 | 0 | cosplay-scanner generated crate for the Linux DMA-BUF Wayland protocol. |
+| 2026-12-26 11:03:25 | [cosplay-client-linux-dmabuf](https://crates.io/crates/cosplay-client-linux-dmabuf) | 0.0.2 | 0 | Cosplay client handles for the Linux DMA-BUF Wayland protocol. |
+| 2026-12-26 11:06:03 | [blendshape-router-core](https://crates.io/crates/blendshape-router-core) | 0.1.1 | 0 | Core of BlendshapeRouter: filters, the search for the closest face and the rout… |
+| 2026-12-26 11:06:05 | [blendshape-router-build](https://crates.io/crates/blendshape-router-build) | 0.1.1 | 0 | Build-time compiler of protocol formulas for blendshape-router-core |
+| 2026-12-26 11:06:08 | [blendshape-router-general](https://crates.io/crates/blendshape-router-general) | 0.1.1 | 0 | Sends a tracked face to Unreal Engine (Live Link Face), Warudo (iFacialMocap) a… |
+| 2026-12-26 11:06:09 | [blendshape-router-vrcft](https://crates.io/crates/blendshape-router-vrcft) | 0.1.1 | 0 | Moves the face of an avatar in VRChat and ChilloutVR. A part of BlendshapeRouter |
+| 2026-12-26 11:06:25 | [rustchem-iupac](https://crates.io/crates/rustchem-iupac) | 0.4.0 | 0 | IUPAC names from structures, after the 2013 recommendations: chains, rings and… |
+| 2026-12-26 11:06:32 | [rustchem-learn](https://crates.io/crates/rustchem-learn) | 0.4.0 | 0 | Teaching mode: IUPAC names for the school subset (English and Slovenian), check… |
+| 2026-12-26 11:10:27 | [elysia-cpufreq-amd](https://crates.io/crates/elysia-cpufreq-amd) | 0.1.0 | 0 | Pure-safe no_std AMD CPPC/amd-pstate, prefcore, CAS, AMDI0101 3D V-Cache, AMDI0… |
+| 2026-12-26 11:10:32 | [elysia-cpufreq-intel](https://crates.io/crates/elysia-cpufreq-intel) | 0.1.0 | 0 | Pure-safe no_std Intel HWP, ITMT, Thread Director HFI parser, thermal APIC IRQ,… |
+| 2026-12-26 11:10:36 | [elysia-cve-proofs](https://crates.io/crates/elysia-cve-proofs) | 0.1.0 | 0 | Pure-safe no_std Elysia CVE and advisory regression proof models covering OpenZ… |
+| 2026-12-26 11:10:42 | [elysia-dm-crypt](https://crates.io/crates/elysia-dm-crypt) | 0.1.0 | 0 | Pure-safe no_std aes-xts-plain64 sector cipher, LUKS2 header/keyslot validator,… |
+| 2026-12-26 11:10:46 | [elysia-dmabuf-nvme](https://crates.io/crates/elysia-dmabuf-nvme) | 0.1.0 | 0 | Pure-safe Linux v7.4 io_uring dma-buf <-> nvme-pci P2P DMA state machine, PCIe… |
+| 2026-12-26 11:13:30 | [mandelbrot_wgpu](https://crates.io/crates/mandelbrot_wgpu) | 0.0.5 | 0 | Interactive GPU-accelerated Mandelbrot fractal explorer using wgpu compute shad… |
 
 ## Data source
 

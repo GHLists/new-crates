@@ -1,0 +1,42 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T10:20:43.818637Z,bald-output-restored,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-26T10:22:45.256835Z,elysia-cpu,0.2.2,0,0,https://github.com/tyler274/Elysia,"CPU feature masks, FPU/XSAVE state invariants, and fault recovery tables"
+2026-12-26T10:22:49.848842Z,elysia-cpu-hotplug,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std dynamic CPU hot-add and hot-remove state machine, topology classification, and quiesce planner for Elysia"
+2026-12-26T10:23:48.296159Z,godot-toml,0.1.0,0,0,https://github.com/StarlightSora/godot-toml,TOML encoding/decoding for Godot
+2026-12-26T10:23:49.16892Z,yoru-core,0.1.0,0,0,https://github.com/metehan120/yoru,"The core of the yoru GUI framework: elements, layout, input and the GPU renderer"
+2026-12-26T10:23:51.551273Z,yoru,0.1.0,0,0,https://github.com/metehan120/yoru,"A GPU-accelerated, retained-mode GUI framework"
+2026-12-26T10:25:26.564944Z,rustchem-engines,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Inputs for and results from xtb, CREST and MOPAC (native or WebAssembly), and rigid-rotor harmonic-oscillator thermochemistry"
+2026-12-26T10:26:34.052222Z,rustchem-gnn,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Property prediction with a directed message-passing graph neural network, trained and run without a framework"
+2026-12-26T10:29:12.410157Z,atome-sfr,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,"Sodium-cooled Fast Reactor (SFR) family models, closures, and pipelines for Atome"
+2026-12-26T10:33:07.402187Z,whisper-api,0.1.0,0,0,https://github.com/haath/whisper-api,Client for transcribing audio with a whisper.cpp server.
+2026-12-26T10:36:57.602667Z,browze,0.2.3,0,0,https://github.com/phil65/browze-rs,"One async API for hosted browser sessions (Steel, Browserbase, Kernel) and local Chromium: create, CDP URL, live view, close, profiles"
+2026-12-26T10:37:00.137451Z,browze-cli,0.2.3,0,0,https://github.com/phil65/browze-rs,"CLI and MCP server for browze: start, list and close hosted or local browser sessions"
+2026-12-26T10:37:42.418388Z,ferrlabs-archtest,0.1.0,0,0,https://github.com/FerrLabs/Kit,"Ready-made architecture tests for FerrLabs APIs, with a ratcheting baseline"
+2026-12-26T10:39:45.698176Z,atome-sdk,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,Reactor-family-agnostic public facade SDK for Atome multiphysics models
+2026-12-26T10:40:03.505176Z,conmamba,0.1.0,0,0,https://github.com/RustedBytes/conmamba,"Ukrainian, Russian and English speech recognition (ConMamba-uk CTC model) in pure Rust with Burn"
+2026-12-26T10:40:04.912078Z,conmamba-convert,0.1.0,0,0,https://github.com/RustedBytes/conmamba,Convert the ConMamba-uk ONNX speech recognition model to Burn code and weights with burn-onnx
+2026-12-26T10:40:07.469433Z,conmamba-cli,0.1.0,0,0,https://github.com/RustedBytes/conmamba,"Command-line speech recognition for Ukrainian, Russian and English with the conmamba crate"
+2026-12-26T10:44:46.527047Z,rustchem-hash,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,Molecule hashes: RDKit's MolHash functions
+2026-12-26T10:48:03.12451Z,rustchem-inchi,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,InChI and InChIKey through IUPAC's own library
+2026-12-26T10:50:38.357815Z,atome-cli,0.1.0,0,0,https://github.com/atome-project/atome-nuclear,Reactor-agnostic inspection CLI for the Atome multiphysics solver stack
+2026-12-26T10:53:31.071647Z,zvado_recon,0.5.1,0,0,https://github.com/viktor111/zvado_recon,"zrecon: look up what public sources know of an IP address, a domain, the software of a site or a project, or a CVE, and rank the vulnerabilities by what to fix first"
+2026-12-26T10:54:34.228487Z,himalaya-maildir,0.1.8,0,0,https://github.com/dabevlohn/himalaya2maildir,Fetch messages through Himalaya CLI v3 and store them in Maildir format for notmuch
+2026-12-26T10:56:15.174772Z,pywui,0.0.1,0,0,,"Native apps for computers and phones, in Python with a web page"
+2026-12-26T10:56:18.672152Z,pywui-core,0.0.1,0,0,,The core of Pywui: native apps in Python with a web page
+2026-12-26T10:56:22.094267Z,pywui-ipc,0.0.1,0,0,,"Calls between the page and Python, for Pywui"
+2026-12-26T11:01:45.996208Z,carcurse-ng,0.1.8,0,0,https://github.com/dabevlohn/calcurse-ng,Calcurse with suitable calendar view and CalDAV synchronization in one binary
+2026-12-26T11:02:31.508453Z,nanoflash-flip,0.3.3,0,0,https://github.com/AlixANNERAUD/nanoflash,"The FLIP v1 backend for nanoflash: the DFU bootloader protocol of Atmel AVR USB bridges such as the ATmega16U2, over the USB control-transfer traits."
+2026-12-26T11:03:21.2587Z,cosplay-protocols-linux-dmabuf,0.0.2,0,0,https://github.com/gibbz00/cosplay,cosplay-scanner generated crate for the Linux DMA-BUF Wayland protocol.
+2026-12-26T11:03:25.887545Z,cosplay-client-linux-dmabuf,0.0.2,0,0,https://github.com/gibbz00/cosplay,Cosplay client handles for the Linux DMA-BUF Wayland protocol.
+2026-12-26T11:06:03.384411Z,blendshape-router-core,0.1.1,0,0,https://github.com/Jeka8833/BlendshapeRouter,"Core of BlendshapeRouter: filters, the search for the closest face and the router. Knows no protocol"
+2026-12-26T11:06:05.788448Z,blendshape-router-build,0.1.1,0,0,https://github.com/Jeka8833/BlendshapeRouter,Build-time compiler of protocol formulas for blendshape-router-core
+2026-12-26T11:06:08.270927Z,blendshape-router-general,0.1.1,0,0,https://github.com/Jeka8833/BlendshapeRouter,"Sends a tracked face to Unreal Engine (Live Link Face), Warudo (iFacialMocap) and VRCFaceTracking. A part of BlendshapeRouter"
+2026-12-26T11:06:09.055644Z,blendshape-router-vrcft,0.1.1,0,0,https://github.com/Jeka8833/BlendshapeRouter,Moves the face of an avatar in VRChat and ChilloutVR. A part of BlendshapeRouter
+2026-12-26T11:06:25.199452Z,rustchem-iupac,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"IUPAC names from structures, after the 2013 recommendations: chains, rings and ring systems, characteristic groups, substituents, CIP descriptors"
+2026-12-26T11:06:32.110511Z,rustchem-learn,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Teaching mode: IUPAC names for the school subset (English and Slovenian), checking students' names and drawings, curly-arrow mechanisms"
+2026-12-26T11:10:27.906837Z,elysia-cpufreq-amd,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std AMD CPPC/amd-pstate, prefcore, CAS, AMDI0101 3D V-Cache, AMDI0112 PMF, Zen 6 EPP, and AMDI0104 HFI cores"
+2026-12-26T11:10:32.419169Z,elysia-cpufreq-intel,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Intel HWP, ITMT, Thread Director HFI parser, thermal APIC IRQ, and lock-free double-buffered snapshot primitives for Elysia"
+2026-12-26T11:10:36.886968Z,elysia-cve-proofs,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Elysia CVE and advisory regression proof models covering OpenZFS, bhyve/KVM nested VMM, eBPF/Netfilter/io_uring, VM/mmap/SHM, and Jails/Capsicum/RESOLVE_BENEATH"
+2026-12-26T11:10:42.021665Z,elysia-dm-crypt,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std aes-xts-plain64 sector cipher, LUKS2 header/keyslot validator, and read-only XFS superblock/AG header validator"
+2026-12-26T11:10:46.735606Z,elysia-dmabuf-nvme,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe Linux v7.4 io_uring dma-buf <-> nvme-pci P2P DMA state machine, PCIe ACS/AMD-Vi quarantine, and container CDI/VRAM/SCM_RIGHTS scoping for Elysia"
+2026-12-26T11:13:30.047551Z,mandelbrot_wgpu,0.0.5,0,0,https://github.com/AlfredWeirich/mandelbrot_wgpu,Interactive GPU-accelerated Mandelbrot fractal explorer using wgpu compute shaders (f32 and emulated f64)
