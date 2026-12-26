@@ -8,73 +8,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 03:20 UTC
+## Latest list — 2026-12-26 04:21 UTC
 
-New crates published between 2026-12-26 02:20 UTC and 2026-12-26 03:20 UTC.
+New crates published between 2026-12-26 03:20 UTC and 2026-12-26 04:21 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T03-20-41-676803Z.csv)
+[Full CSV](data/new-crates-2026-12-26T04-21-55-195704Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 02:21:00 | [reforge-cobol-date](https://crates.io/crates/reforge-cobol-date) | 0.1.0 | 0 | Convert COBOL YYYYMMDD and YYYYDDD fields to and from integer dates counted fro… |
-| 2026-12-26 02:22:40 | [craft_renderer](https://crates.io/crates/craft_renderer) | 0.2.0 | 0 | Rendering commands and CPU and GPU backends for the Craft GUI framework. |
-| 2026-12-26 02:27:41 | [bgustalgorithms](https://crates.io/crates/bgustalgorithms) | 0.1.0 | 0 | Reusable statistical, optimization, and parallel Rust algorithm forge microserv… |
-| 2026-12-26 02:31:41 | [reforge-cobol-inspect](https://crates.io/crates/reforge-cobol-inspect) | 0.1.0 | 0 | Count, replace and convert byte patterns in fixed-width records using COBOL INS… |
-| 2026-12-26 02:32:37 | [core_anafis](https://crates.io/crates/core_anafis) | 0.1.0 | 0 | Native limb types and the parallel execution engine shared by the AnaFis arithm… |
-| 2026-12-26 02:32:50 | [trix-lang](https://crates.io/crates/trix-lang) | 1.7.0 | 0 | Statically typed, readable programming language (.txr) that transpiles to zero-… |
-| 2026-12-26 02:33:04 | [trix-lsp](https://crates.io/crates/trix-lsp) | 1.7.0 | 0 | Language Server Protocol (LSP) server for the Trix programming language (.txr). |
-| 2026-12-26 02:33:13 | [trix-desktop](https://crates.io/crates/trix-desktop) | 1.7.0 | 0 | Lightweight native WebView desktop shell for the Trix programming language (.tx… |
-| 2026-12-26 02:33:46 | [craft_builder](https://crates.io/crates/craft_builder) | 0.2.0 | 0 | Builder traits and components for the Craft GUI framework. |
-| 2026-12-26 02:34:47 | [dronerefly-map](https://crates.io/crates/dronerefly-map) | 0.1.0 | 0 | The map in 3D: the terrain with aerial imagery or a painted map on it, and line… |
-| 2026-12-26 02:35:02 | [dronerefly-flight-map](https://crates.io/crates/dronerefly-flight-map) | 0.1.0 | 0 | A flight on the map: its track on the land, the aircraft, the home point and th… |
-| 2026-12-26 02:35:29 | [dronerefly-map-text](https://crates.io/crates/dronerefly-map-text) | 0.1.0 | 0 | The names of the map, laid out and cut in triangles by epaint in the fonts of i… |
-| 2026-12-26 02:35:51 | [dronerefly-map-wgpu](https://crates.io/crates/dronerefly-map-wgpu) | 0.1.0 | 0 | The map in 3D drawn with wgpu, into an image its host shows |
-| 2026-12-26 02:36:46 | [dronerefly-flight-views](https://crates.io/crates/dronerefly-flight-views) | 0.1.0 | 0 | The views of a flight log viewer as egui widgets: the map in 3D, the charts and… |
-| 2026-12-26 02:38:58 | [cargo-du-t3](https://crates.io/crates/cargo-du-t3) | 0.1.0 | 0 | Unified rustc_driver verifier, Cargo wrapper, typed-hole query CLI, LSP, and 13… |
-| 2026-12-26 02:38:59 | [du-t3-builtins](https://crates.io/crates/du-t3-builtins) | 0.1.0 | 0 | Builtin Peano, fixed-width uint, byte-string, and radix literal proc-macros for… |
-| 2026-12-26 02:38:59 | [du-t3-core](https://crates.io/crates/du-t3-core) | 0.1.0 | 0 | Minimal hand-written kernel for du-t3 (Dependent Uniform Type Theory in Traits) |
-| 2026-12-26 02:39:00 | [du-t3-macros](https://crates.io/crates/du-t3-macros) | 0.1.0 | 0 | Proc-macro compiler (`program!`) for du-t3 (Dependent Uniform Type Theory in Tr… |
-| 2026-12-26 02:39:01 | [du-t3](https://crates.io/crates/du-t3) | 0.1.0 | 0 | Dependent Uniform Type Theory in Traits — type-level computation, indexed GADTs… |
-| 2026-12-26 02:39:33 | [bgustengineer](https://crates.io/crates/bgustengineer) | 0.1.0 | 0 | High-throughput native Rust ETL, Polars zero-copy normalization, and tokenizati… |
-| 2026-12-26 02:41:50 | [thin-rust-block](https://crates.io/crates/thin-rust-block) | 0.0.0 | 0 | Name holder for thin-rust-block; the first usable version is 0.1.0 |
-| 2026-12-26 02:41:57 | [thin-rust-testkit](https://crates.io/crates/thin-rust-testkit) | 0.0.0 | 0 | Name holder for thin-rust-testkit; the first usable version is 0.1.0 |
-| 2026-12-26 02:42:06 | [thin-rust-sha1](https://crates.io/crates/thin-rust-sha1) | 0.0.0 | 0 | Name holder for thin-rust-sha1; the first usable version is 0.1.0 |
-| 2026-12-26 02:46:59 | [grapharch-collectors-git](https://crates.io/crates/grapharch-collectors-git) | 0.3.31 | 0 | GraphArch Git Collector Suite: Git discovery and provenance, configured Git dep… |
-| 2026-12-26 02:47:00 | [agentmailer](https://crates.io/crates/agentmailer) | 0.1.0 | 0 | Official Rust SDK for the AgentMailer API. |
-| 2026-12-26 02:48:40 | [reforge-cobol-substitute](https://crates.io/crates/reforge-cobol-substitute) | 0.1.0 | 0 | Replace ordered byte patterns in legacy text with bounded output using COBOL SU… |
-| 2026-12-26 02:50:24 | [openkeri-tsp-net](https://crates.io/crates/openkeri-tsp-net) | 0.1.0 | 0 | Transports for the Trust Spanning Protocol: a message over TCP, TLS, HTTP and H… |
-| 2026-12-26 02:51:06 | [bgustserver](https://crates.io/crates/bgustserver) | 0.2.0 | 0 | Central task-graph orchestrator, event pipeline coordinator, and web backend fo… |
-| 2026-12-26 02:54:47 | [halley-cli](https://crates.io/crates/halley-cli) | 0.10.2 | 0 | Command-line interface for interacting with and controlling the Halley Wayland… |
-| 2026-12-26 02:54:50 | [keydo_stdx](https://crates.io/crates/keydo_stdx) | 0.1.0 | 0 | Shared text and system utilities for Keydo |
-| 2026-12-26 02:54:50 | [keydo_types](https://crates.io/crates/keydo_types) | 0.1.0 | 0 | The data types Keydo's engine, server and client share |
-| 2026-12-26 02:54:51 | [keydo_loader](https://crates.io/crates/keydo_loader) | 0.1.0 | 0 | Keydo's directories and workspace lookup |
-| 2026-12-26 02:54:51 | [keydo_server_common](https://crates.io/crates/keydo_server_common) | 0.1.0 | 0 | Shared RPC protocol for the Keydo client and server |
-| 2026-12-26 02:54:52 | [keydo_core](https://crates.io/crates/keydo_core) | 0.1.0 | 0 | Editing primitives, widgets and plugin API for Keydo |
-| 2026-12-26 03:01:29 | [resmil-usvg](https://crates.io/crates/resmil-usvg) | 0.23.1 | 0 | Patched fork of usvg 0.23.0 used by resmil for SVG animation rendering. |
-| 2026-12-26 03:01:51 | [resmil-core](https://crates.io/crates/resmil-core) | 3.0.4 | 0 | SMIL and CSS timeline evaluator (parse once, state_at(t) per frame). WASM-safe:… |
-| 2026-12-26 03:02:08 | [pockettsql-engine](https://crates.io/crates/pockettsql-engine) | 0.1.0 | 0 | Execute T-SQL batches in process with a SQLite-backed Rust database engine |
-| 2026-12-26 03:02:10 | [pockettsql](https://crates.io/crates/pockettsql) | 0.1.0 | 0 | An embedded T-SQL database for Rust, backed by SQLite |
-| 2026-12-26 03:02:10 | [pockettsql-tds](https://crates.io/crates/pockettsql-tds) | 0.1.0 | 0 | TDS wire protocol support for PocketTSQL and SQL Server clients |
-| 2026-12-26 03:02:11 | [pockettsql-server](https://crates.io/crates/pockettsql-server) | 0.1.0 | 0 | Run a local T-SQL database for SQL Server clients and integration tests without… |
-| 2026-12-26 03:02:13 | [pockettsql-migrate](https://crates.io/crates/pockettsql-migrate) | 0.1.0 | 0 | Assess T-SQL schemas and import SQL Server data into PocketTSQL |
-| 2026-12-26 03:02:22 | [resmil](https://crates.io/crates/resmil) | 3.0.4 | 0 | High-performance SMIL & CSS animation rendering in Rust for server-side SVG-to-… |
-| 2026-12-26 03:05:04 | [neuroimg](https://crates.io/crates/neuroimg) | 0.1.0 | 0 | Reads and writes NIfTI volumes, GIFTI surfaces and dense CIFTI matrices. Reads… |
-| 2026-12-26 03:05:20 | [keydo](https://crates.io/crates/keydo) | 0.1.0 | 0 | Build a modal terminal editor from Rust plugins |
-| 2026-12-26 03:06:33 | [bgustsimulator](https://crates.io/crates/bgustsimulator) | 0.1.0 | 0 | Monte Carlo simulation and token-cost risk evaluation microservice built in Rus… |
-| 2026-12-26 03:08:08 | [gesso](https://crates.io/crates/gesso) | 0.1.3 | 0 | Gesso — a tiny, dependency-free, retained-mode Rust UI toolkit that renders pix… |
-| 2026-12-26 03:09:43 | [santaql](https://crates.io/crates/santaql) | 0.0.1 | 0 | A typed, read-only query language for tables and nested data |
-| 2026-12-26 03:10:39 | [netrai](https://crates.io/crates/netrai) | 0.2.0 | 0 | A headless browser for AI agents that can prove what it read |
-| 2026-12-26 03:11:47 | [oscal-bindings](https://crates.io/crates/oscal-bindings) | 0.0.0 | 0 | Placeholder for the OSCAL bindings for Rust. Not yet usable. |
-| 2026-12-26 03:16:00 | [keydo_clipboard](https://crates.io/crates/keydo_clipboard) | 0.1.0 | 0 | Registers and system clipboard support for Keydo |
-| 2026-12-26 03:17:29 | [pwart_core](https://crates.io/crates/pwart_core) | 0.1.0-alpha.1 | 0 | Shapes, paints and the recorder of drawing commands. Internal part of pwart |
-| 2026-12-26 03:17:30 | [pwart_hal](https://crates.io/crates/pwart_hal) | 0.1.0-alpha.1 | 0 | What pwart needs from a graphics API. Internal part of pwart |
-| 2026-12-26 03:17:32 | [pwart_metal](https://crates.io/crates/pwart_metal) | 0.1.0-alpha.1 | 0 | Backend of pwart that draws with Metal. Internal part of pwart |
-| 2026-12-26 03:17:33 | [pwart_raster](https://crates.io/crates/pwart_raster) | 0.1.0-alpha.1 | 0 | CPU renderer, and the rasterizer for paths. Internal part of pwart |
-| 2026-12-26 03:17:34 | [pwart_text](https://crates.io/crates/pwart_text) | 0.1.0-alpha.1 | 0 | Reads fonts and turns text into glyphs. Internal part of pwart |
-| 2026-12-26 03:19:16 | [xidl-rust](https://crates.io/crates/xidl-rust) | 0.117.0 | 0 | Core runtime types for Rust code generated by xidlc. |
-| 2026-12-26 03:19:34 | [diskghost-core](https://crates.io/crates/diskghost-core) | 0.14.0 | 0 | Fast parallel disk scanning and duplicate detection — the engine behind Diskgho… |
-| 2026-12-26 03:19:36 | [diskghost](https://crates.io/crates/diskghost) | 0.14.0 | 0 | Fast disk usage and duplicate finder for the command line, with JSON output. |
-| 2026-12-26 03:19:39 | [diskghost-gui](https://crates.io/crates/diskghost-gui) | 0.14.0 | 0 | Diskghost, the desktop app: see what fills a disk, find duplicates, compare sca… |
+| 2026-12-26 03:23:02 | [ntt_anafis](https://crates.io/crates/ntt_anafis) | 0.1.0 | 0 | Exact multi-prime number-theoretic transforms and native-limb multiplication |
+| 2026-12-26 03:26:24 | [keydo_command_palette](https://crates.io/crates/keydo_command_palette) | 0.1.0 | 0 | Search and run Keydo actions |
+| 2026-12-26 03:27:37 | [pwart_wgpu](https://crates.io/crates/pwart_wgpu) | 0.1.0-alpha.1 | 0 | Backend of pwart that draws with wgpu. Internal part of pwart |
+| 2026-12-26 03:28:16 | [cygnus-core](https://crates.io/crates/cygnus-core) | 0.1.0 | 0 | Peer-to-peer connections between Ed25519 keys on iroh: chains of keys, allow-on… |
+| 2026-12-26 03:30:33 | [barcodes-gg](https://crates.io/crates/barcodes-gg) | 0.1.0 | 0 | Barcode lookup (UPC, EAN, GTIN), sneaker resale prices per size and eBay sold p… |
+| 2026-12-26 03:32:49 | [isidecli](https://crates.io/crates/isidecli) | 0.1.0 | 0 | Sideload iOS apps and interact with developer APIs |
+| 2026-12-26 03:36:17 | [testwash](https://crates.io/crates/testwash) | 0.4.0 | 0 | Fast, zero-LLM, cross-language test-weakening CI gate using tree-sitter |
+| 2026-12-26 03:36:49 | [keydo_line_numbers](https://crates.io/crates/keydo_line_numbers) | 0.1.0 | 0 | Absolute and relative line numbers for Keydo |
+| 2026-12-26 03:37:39 | [pwart_gpu](https://crates.io/crates/pwart_gpu) | 0.1.0-alpha.1 | 0 | GPU renderer that works with any graphics API. Internal part of pwart |
+| 2026-12-26 03:38:22 | [tersely](https://crates.io/crates/tersely) | 0.1.0 | 0 | Deterministic per-content-type compression with reversible elision. |
+| 2026-12-26 03:38:34 | [tersely-cli](https://crates.io/crates/tersely-cli) | 0.1.0 | 0 | The tersely command-line tool: shapes stdin and keeps the full bytes in a conte… |
+| 2026-12-26 03:38:43 | [spelsafe-error](https://crates.io/crates/spelsafe-error) | 0.1.0 | 0 | Typed base error, Result alias, and an FFI/JNI/IPC-safe wire envelope with stab… |
+| 2026-12-26 03:38:52 | [spelsafe-secret-sys](https://crates.io/crates/spelsafe-secret-sys) | 0.1.0 | 0 | Unsafe mlock/munlock page-locking primitives for spelsafe-secret (isolated here… |
+| 2026-12-26 03:39:01 | [spelsafe-env](https://crates.io/crates/spelsafe-env) | 0.1.0 | 0 | Injected host environment snapshot for the spelsafe family: the sole process-en… |
+| 2026-12-26 03:40:36 | [reforge-sqlite-complete](https://crates.io/crates/reforge-sqlite-complete) | 0.1.0 | 0 | Check whether a SQLite input buffer ends in a complete statement without openin… |
+| 2026-12-26 03:43:53 | [dopbase-sdk](https://crates.io/crates/dopbase-sdk) | 0.1.0 | 0 | Load secrets and environment variables at runtime from Dopbase, the open-source… |
+| 2026-12-26 03:47:13 | [keydo_multiplexer](https://crates.io/crates/keydo_multiplexer) | 0.1.0 | 0 | tmux, Zellij and Rex pane launchers for Keydo |
+| 2026-12-26 03:47:39 | [pwart](https://crates.io/crates/pwart) | 0.1.0-alpha.1 | 0 | 2D graphics on the GPU, in the style of Skia: shapes, paths, text, images, laye… |
+| 2026-12-26 03:49:15 | [nlink-core](https://crates.io/crates/nlink-core) | 0.2.0 | 0 | Shared low-level Linux Netlink framing, parsing, ExtAck, and socket primitives |
+| 2026-12-26 03:49:21 | [spelsafe-random](https://crates.io/crates/spelsafe-random) | 0.1.0 | 0 | The single blessed CSPRNG entry point for the spelsafe family — a thin, portabl… |
+| 2026-12-26 03:57:45 | [keydo_notification_toast](https://crates.io/crates/keydo_notification_toast) | 0.1.0 | 0 | Transient notifications for Keydo |
+| 2026-12-26 03:59:15 | [reforge-sqlite-uint](https://crates.io/crates/reforge-sqlite-uint) | 0.1.0 | 0 | Compare byte strings in SQLite UINT collation order, ignoring leading zeros in… |
+| 2026-12-26 03:59:51 | [spelsafe-write](https://crates.io/crates/spelsafe-write) | 0.1.0 | 0 | Atomic, mode-correct, durable file writes for the spelsafe family: write-temp +… |
+| 2026-12-26 04:00:32 | [hyperlane-plugin-content-negotiation](https://crates.io/crates/hyperlane-plugin-content-negotiation) | 24.12.0 | 0 | Zero-allocation hot-path RFC 9110 proactive content negotiation middleware for… |
+| 2026-12-26 04:01:20 | [django-auth-interop](https://crates.io/crates/django-auth-interop) | 0.1.0 | 0 | Django's signed values, sessions, session users, messages and CSRF tokens, read… |
+| 2026-12-26 04:05:06 | [cargo-lipos](https://crates.io/crates/cargo-lipos) | 0.5.1 | 0 | Cargo subcommand for Lipos mobile toolchains, Android/iOS project scaffolding,… |
+| 2026-12-26 04:08:10 | [keydo_picker](https://crates.io/crates/keydo_picker) | 0.1.0 | 0 | Reusable pickers and previews for Keydo plugins |
+| 2026-12-26 04:10:33 | [spelsafe-stream](https://crates.io/crates/spelsafe-stream) | 0.1.0 | 0 | EPIPE-safe, panic-free buffered stream writes for the spelsafe family: byte-acc… |
+| 2026-12-26 04:16:52 | [flower-backup](https://crates.io/crates/flower-backup) | 0.0.20261227 | 0 | Flower continuous backup: encrypted snapshots, retention and restore over objec… |
+| 2026-12-26 04:16:52 | [flower-worker](https://crates.io/crates/flower-worker) | 0.0.20261227 | 0 | Flower native queue workers: claim, renew and report durable work over HTTP |
+| 2026-12-26 04:16:53 | [flower-server](https://crates.io/crates/flower-server) | 0.0.20261227 | 0 | Flower HTTP API: calls, sync, status and admin over a cluster node |
+| 2026-12-26 04:16:55 | [cargo-flower](https://crates.io/crates/cargo-flower) | 0.0.20261227 | 0 | Flower operator tooling: contracts, deployment, status, backup and serving |
+| 2026-12-26 04:18:36 | [keydo_jump_list](https://crates.io/crates/keydo_jump_list) | 0.1.0 | 0 | Jump history and location picker for Keydo |
+| 2026-12-26 04:19:05 | [bald-args-finish](https://crates.io/crates/bald-args-finish) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-26 04:19:08 | [bald-elf-replace-placed](https://crates.io/crates/bald-elf-replace-placed) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-26 04:19:12 | [bald-input-cache-writer](https://crates.io/crates/bald-input-cache-writer) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-26 04:20:59 | [spelsafe-exit](https://crates.io/crates/spelsafe-exit) | 0.1.0 | 0 | Exit status as a returned value, not a called action: teardown-preserving proce… |
 
 ## Data source
 

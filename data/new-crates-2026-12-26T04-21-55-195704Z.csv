@@ -1,0 +1,38 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T03:23:02.467184Z,ntt_anafis,0.1.0,0,0,https://github.com/CokieMiner/NTTAnaFis,Exact multi-prime number-theoretic transforms and native-limb multiplication
+2026-12-26T03:26:24.125836Z,keydo_command_palette,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Search and run Keydo actions
+2026-12-26T03:27:37.724858Z,pwart_wgpu,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,Backend of pwart that draws with wgpu. Internal part of pwart
+2026-12-26T03:28:16.462785Z,cygnus-core,0.1.0,0,0,https://github.com/vonmusl/cygnus,"Peer-to-peer connections between Ed25519 keys on iroh: chains of keys, allow-only access rules, revocation lists, signed member records, relays and a post-quantum transport"
+2026-12-26T03:30:33.856034Z,barcodes-gg,0.1.0,0,0,https://github.com/disable-0001/barcodes-gg-rust,"Barcode lookup (UPC, EAN, GTIN), sneaker resale prices per size and eBay sold prices. Client for the Barcodes.gg API with offline GTIN functions."
+2026-12-26T03:32:49.112245Z,isidecli,0.1.0,0,0,https://github.com/nab138/isideload,Sideload iOS apps and interact with developer APIs
+2026-12-26T03:36:17.980253Z,testwash,0.4.0,0,0,https://github.com/Echolonius/testwash,"Fast, zero-LLM, cross-language test-weakening CI gate using tree-sitter"
+2026-12-26T03:36:49.799109Z,keydo_line_numbers,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Absolute and relative line numbers for Keydo
+2026-12-26T03:37:39.782163Z,pwart_gpu,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,GPU renderer that works with any graphics API. Internal part of pwart
+2026-12-26T03:38:22.812557Z,tersely,0.1.0,0,0,https://github.com/texxeract/tersely,Deterministic per-content-type compression with reversible elision.
+2026-12-26T03:38:34.47563Z,tersely-cli,0.1.0,0,0,https://github.com/texxeract/tersely,The tersely command-line tool: shapes stdin and keeps the full bytes in a content-addressed spool.
+2026-12-26T03:38:43.538989Z,spelsafe-error,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Typed base error, Result alias, and an FFI/JNI/IPC-safe wire envelope with stable machine codes — the shared error vocabulary of the spelsafe crate family."
+2026-12-26T03:38:52.13769Z,spelsafe-secret-sys,0.1.0,0,0,https://github.com/texxeract/spelsafe,Unsafe mlock/munlock page-locking primitives for spelsafe-secret (isolated here so spelsafe-secret can forbid unsafe).
+2026-12-26T03:39:01.346933Z,spelsafe-env,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Injected host environment snapshot for the spelsafe family: the sole process-environment read, XDG directory resolution, and hermetic child spawn."
+2026-12-26T03:40:36.849838Z,reforge-sqlite-complete,0.1.0,0,0,,Check whether a SQLite input buffer ends in a complete statement without opening a database or executing SQL.
+2026-12-26T03:43:53.524849Z,dopbase-sdk,0.1.0,0,0,https://github.com/dophq/rust-sdk,"Load secrets and environment variables at runtime from Dopbase, the open-source, self-hosted secrets manager. A dotenv alternative for Rust."
+2026-12-26T03:47:13.416687Z,keydo_multiplexer,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"tmux, Zellij and Rex pane launchers for Keydo"
+2026-12-26T03:47:39.585844Z,pwart,0.1.0-alpha.1,0,0,https://github.com/pilotworks/pwart,"2D graphics on the GPU, in the style of Skia: shapes, paths, text, images, layers and filters"
+2026-12-26T03:49:15.004014Z,nlink-core,0.2.0,0,0,https://github.com/oldienki/maxwell,"Shared low-level Linux Netlink framing, parsing, ExtAck, and socket primitives"
+2026-12-26T03:49:21.773519Z,spelsafe-random,0.1.0,0,0,https://github.com/texxeract/spelsafe,"The single blessed CSPRNG entry point for the spelsafe family — a thin, portable (native / wasm / wasi) wrapper over getrandom with a sealed, test-only injection seam. Never a userspace DRBG; a deter…"
+2026-12-26T03:57:45.185027Z,keydo_notification_toast,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Transient notifications for Keydo
+2026-12-26T03:59:15.289763Z,reforge-sqlite-uint,0.1.0,0,0,,"Compare byte strings in SQLite UINT collation order, ignoring leading zeros in unsigned digit runs without integer conversion."
+2026-12-26T03:59:51.931547Z,spelsafe-write,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Atomic, mode-correct, durable file writes for the spelsafe family: write-temp + fsync + rename, umask-immune permission modes named by intent, and fail-loud cross-device (EXDEV) handling. Never hand-…"
+2026-12-26T04:00:32.220249Z,hyperlane-plugin-content-negotiation,24.12.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9110 proactive content negotiation middleware for Hyperlane supporting Accept media types, BCP-47 Accept-Language, Accept-Encoding, and Accept-Charset with fixed-point u1…"
+2026-12-26T04:01:20.082041Z,django-auth-interop,0.1.0,0,0,https://github.com/CNBorn/django-auth-interop,"Django's signed values, sessions, session users, messages and CSRF tokens, read and written in Rust as Django does"
+2026-12-26T04:05:06.655294Z,cargo-lipos,0.5.1,0,0,https://github.com/dxsl-org/lipos,"Cargo subcommand for Lipos mobile toolchains, Android/iOS project scaffolding, and builds"
+2026-12-26T04:08:10.85802Z,keydo_picker,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Reusable pickers and previews for Keydo plugins
+2026-12-26T04:10:33.449803Z,spelsafe-stream,0.1.0,0,0,https://github.com/texxeract/spelsafe,"EPIPE-safe, panic-free buffered stream writes for the spelsafe family: byte-accurate broken-pipe handling, a mandatory fallible teardown, and an fd-1 sanity check before any raw stdio write."
+2026-12-26T04:16:52.18686Z,flower-backup,0.0.20261227,0,0,https://github.com/ipsomachina/flower,"Flower continuous backup: encrypted snapshots, retention and restore over object storage"
+2026-12-26T04:16:52.728441Z,flower-worker,0.0.20261227,0,0,https://github.com/ipsomachina/flower,"Flower native queue workers: claim, renew and report durable work over HTTP"
+2026-12-26T04:16:53.785249Z,flower-server,0.0.20261227,0,0,https://github.com/ipsomachina/flower,"Flower HTTP API: calls, sync, status and admin over a cluster node"
+2026-12-26T04:16:55.643786Z,cargo-flower,0.0.20261227,0,0,https://github.com/ipsomachina/flower,"Flower operator tooling: contracts, deployment, status, backup and serving"
+2026-12-26T04:18:36.444203Z,keydo_jump_list,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Jump history and location picker for Keydo
+2026-12-26T04:19:05.840751Z,bald-args-finish,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-26T04:19:08.951656Z,bald-elf-replace-placed,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-26T04:19:12.092762Z,bald-input-cache-writer,0.0.1,0,0,https://github.com/kevinheavey/bald,Placeholder for a crate of the Bald linker.
+2026-12-26T04:20:59.922782Z,spelsafe-exit,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Exit status as a returned value, not a called action: teardown-preserving process termination for the spelsafe family, with named conventional codes and one shared error-to-code mapping."
