@@ -1,0 +1,77 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T19:21:00.378042Z,improviso,0.1.0,0,0,https://github.com/SpeeceTech/improviso,What an extension needs to plug into Improviso
+2026-12-26T19:21:38.315391Z,conservation-rhythm-rs,0.1.0,0,0,,Conservation laws for rhythmic energy in ensembles — γ + H = C
+2026-12-26T19:26:58.609557Z,rssa-core,0.1.1,0,0,https://github.com/rangertaha/rssa,"Core types, plugin traits, registry and message bus for the rssa global news service"
+2026-12-26T19:27:45.147924Z,sitelen-rs,0.1.0,0,0,https://github.com/caedees/sitelen-rs,"A tiny iced-style TUI framework: declarative widgets, flex layout, and full-screen framed terminal rendering."
+2026-12-26T19:27:51.873502Z,sae,0.3.0,0,0,https://github.com/cmccomb/sae,A test optimization problem for SAE Formula Cars
+2026-12-26T19:29:13.260337Z,aperture-watch,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Which files changed, from the operating system instead of a directory walk"
+2026-12-26T19:29:16.704392Z,dioxus-typed-forms-build,0.10.1,0,0,,Build-time form-helper codegen for dioxus-typed-forms: walks bevy_reflect metadata from a consumer's build.rs and emits per-type FormHelper modules. Build-dependency only; never a runtime dependency.
+2026-12-26T19:29:18.557824Z,dioxus-typed-forms-derive,0.10.1,0,0,,"The #[derive(FormHelper)] macro of dioxus-typed-forms, which re-exports it. Depend on dioxus-typed-forms instead of this crate."
+2026-12-26T19:29:23.272601Z,dioxus-typed-forms,0.10.1,0,0,,"Interactive forms for Dioxus apps, built from typed Rust data: each field of a struct becomes a typed, reactive form field with change tracking against the original value, revert, and validation erro…"
+2026-12-26T19:31:56.895846Z,conservation-spectral-v2,0.2.0,0,0,https://github.com/SuperInstance/conservation-spectral-v2,Hyper-optimized spectral graph analysis — 10× faster conservation SDK with retro-language insights
+2026-12-26T19:32:17.711806Z,openkeri-json,0.1.0,0,0,https://github.com/bizarc/openkeri,"One JSON-in, JSON-out function over openkeri and its sibling crates: the operations of openkeri, did:webs and the Trust Spanning Protocol. What the C library and the WebAssembly build of the language…"
+2026-12-26T19:35:01.267123Z,foxvim,0.1.0,0,0,https://github.com/davidykmisha2015-prog/FoxVim,"A minimal, fast modal text editor inspired by Vim, written in Rust"
+2026-12-26T19:37:00.100301Z,rssa-client,0.1.1,0,0,https://github.com/rangertaha/rssa,"Typed HTTP + SSE client for the rssa API, used by the CLI and TUI"
+2026-12-26T19:39:30.754892Z,aperture-analysis-allocation,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Allocation sites found in syntax, weighted by the loops around them"
+2026-12-26T19:41:56.036409Z,md2dioxus,0.5.0,0,0,,"Renders Markdown as Dioxus elements, with separate theming for document structure and code tokens"
+2026-12-26T19:42:10.516855Z,cudaclaw-bridge,0.1.0,0,0,https://github.com/SuperInstance/cudaclaw-bridge,Rust bridge between the Flux→PTX oxide pipeline and cudaclaw GPU execution runtime. Deploys compiled PTX to persistent CUDA kernels with warp-level consensus.
+2026-12-26T19:45:54.985851Z,falu,0.2.0,0,0,https://github.com/lacamar/falu,"One look for a family of GPUI desktop apps: theme, icons, widgets, settings"
+2026-12-26T19:46:58.764441Z,rssa-data,0.1.1,0,0,https://github.com/rangertaha/rssa,"The news sites rssa ships knowing about, and the recorded pages its rules are tested against"
+2026-12-26T19:47:46.753022Z,aperture-analysis-behaviour,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). What a rewritten function no longer does
+2026-12-26T19:49:16.514651Z,hyperlane-plugin-robots,24.25.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 9309 Robots Exclusion Protocol, AI crawler governance, and X-Robots-Tag middleware for Hyperlane with frozen pre-serialized HTTP/1.1 /robots.txt wire buffers, ETag/304 co…"
+2026-12-26T19:51:26.624079Z,flowscripter_io_plugin_mediainfo_native,0.0.0,0,0,https://github.com/flowscripter/io-plugin-mediainfo-native,"MediaInfo command for dynamic-cli-framework CLIs, backed by a built-in libmediainfo over Bun FFI"
+2026-12-26T19:51:43.242898Z,titanium-press,0.1.0,0,0,https://github.com/OxiBelt/titanium-press,"Compression and decompression in pure Rust: DEFLATE, zlib, gzip, Zstandard, Brotli, xz, bzip2 and LZ4"
+2026-12-26T19:51:45.658899Z,memlet,0.0.1,0,0,https://github.com/greyblake/memlet,An embedded in-memory database.
+2026-12-26T19:52:38.262671Z,clyote,0.0.1,0,0,https://github.com/clyote/clyote,"Holds the name for a few hours, until Clyote is published here. Nothing to install in this version."
+2026-12-26T19:55:25.144932Z,clyote-core,0.1.1,0,0,https://github.com/clyote/clyote,"Core of Clyote: offline configuration validation, the native interpreter and the commit protocol."
+2026-12-26T19:55:29.282208Z,clyote-http,0.1.1,0,0,https://github.com/clyote/clyote,The HTTPS transport of Clyote.
+2026-12-26T19:55:32.342412Z,clyote-object-store,0.1.1,0,0,https://github.com/clyote/clyote,"The object storage client port and the object store over it, shared by every object destination. Holds no provider SDK."
+2026-12-26T19:55:38.903997Z,clyote-azure-blob-client,0.1.1,0,0,https://github.com/clyote/clyote,"The Azure Blob Storage client: the object store's client port over the Blob service REST API, with Shared Key signing, shared access signatures and Microsoft Entra ID tokens, through the product's HT…"
+2026-12-26T19:55:41.997689Z,clyote-azure-blob,0.1.1,0,0,https://github.com/clyote/clyote,"The Azure Blob Storage destination: its contract and document settings, and the client they build over the commit protocol's object store."
+2026-12-26T19:56:59.318271Z,rssa-store,0.1.1,0,0,https://github.com/rangertaha/rssa,SurrealDB persistence for rssa
+2026-12-26T19:58:03.497219Z,aperture-analysis-centrality,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). What the rest of the code rests on
+2026-12-26T19:58:35.379866Z,tensa-qwen4-backend,0.13.0,0,0,https://github.com/tyrchen/tensa,"Qwen4-35B-A3B GPU kernel library, launch heuristics, and weight transforms built on tensa-core / tensa-metal / tensa-cuda"
+2026-12-26T19:58:38.954845Z,tensa-gemma4-backbone,0.13.0,0,0,https://github.com/tyrchen/tensa,"Shared native Metal 4 / CUDA Gemma 4 Dense text + vision backbone with zero-copy ring KV cache (`clade:DES-479`, `clade:RFC-137`)"
+2026-12-26T19:58:40.732157Z,tensa-voxcpm-au-timepitch,0.13.0,0,0,https://github.com/tyrchen/tensa,Safe Rust wrapper around macOS AudioToolbox AUNewTimePitch & AUVarispeed (iMovie-grade Preserve Pitch)
+2026-12-26T19:58:44.232998Z,tensa-qwen4,0.13.0,0,0,https://github.com/tyrchen/tensa,"Qwen4-35B-A3B native Metal/CUDA inference engine, domain configuration, and tokenizer/grammar pipeline"
+2026-12-26T19:58:47.33834Z,tensa-gemma4,0.13.0,0,0,https://github.com/tyrchen/tensa,Native Rust + Metal 4 / CUDA Gemma 4 chat and multimodal generation engine (`clade:DES-479`)
+2026-12-26T19:59:47.642626Z,dsplib-core,0.4.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Channel layouts, windowed reads and limits on parallel work for the dsplib crates"
+2026-12-26T19:59:48.425282Z,vita-link,1.0.0,0,0,https://github.com/MattFor/vita-driver,"Files, commands and input on a PlayStation Vita that runs VitaCompanion, over USB or Wi-Fi"
+2026-12-26T19:59:49.537666Z,dsplib-interpolate,0.2.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,One-dimensional interpolation between samples
+2026-12-26T19:59:49.837842Z,dsplib-utils,0.2.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Linear algebra, integration and random numbers for signal processing"
+2026-12-26T19:59:50.225932Z,dsplib-wavelets,0.2.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,Wavelets for the discrete and the continuous wavelet transform
+2026-12-26T19:59:51.415842Z,dsplib-state-space,0.3.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Linear and extended Kalman filtering, smoothing and regression"
+2026-12-26T19:59:54.682987Z,vita-formats,1.0.0,0,0,https://github.com/MattFor/vita-driver,"PlayStation Vita file formats: PARAM.SFO, VPK packages, crash dumps, the taiHEN configuration and error codes"
+2026-12-26T20:00:06.46806Z,vita-fs,1.0.0,0,0,https://github.com/MattFor/vita-driver,A PlayStation Vita as a mounted drive
+2026-12-26T20:00:15.362344Z,vitad,1.0.0,0,0,https://github.com/MattFor/vita-driver,Daemon that owns the connection to a PlayStation Vita and shares it with every program
+2026-12-26T20:00:25.31269Z,vita-driver-cli,1.0.0,0,0,https://github.com/MattFor/vita-driver,"The vita command: files, applications, input and screenshots on a PlayStation Vita"
+2026-12-26T20:00:36.822693Z,tensa-strands-decider,0.13.0,0,0,https://github.com/tyrchen/tensa,Native Metal 4 / CUDA Gemma 4 Strands Decider v2 System-1 structured decision engine (E2B/E4B/12B) for tensa
+2026-12-26T20:00:43.384934Z,elysia-security,0.2.2,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std exploit mitigations: canonical uaccess validation, ptrace/partition confinement, and kptr/CPU policy for Elysia"
+2026-12-26T20:00:44.990089Z,dioxus-diff-viewer,0.5.0,0,0,,Show the differences between two texts in Dioxus apps
+2026-12-26T20:00:50.472764Z,elysia-seek,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std regular-file seek arithmetic (i64::MIN-safe) and transfer chunk sizing
+2026-12-26T20:00:57.636415Z,elysia-socket-desc,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std socket(2) and socketpair(2) creation flag and tuple decoding
+2026-12-26T20:01:05.088283Z,elysia-stat,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std statx(2) and statfs(2) masks, attributes, fsid encoding, and field helpers"
+2026-12-26T20:01:08.45678Z,eisenstein-vs-z2,0.1.0,0,0,https://github.com/SuperInstance/eisenstein-vs-z2-rs,Eisenstein integer lattice vs Z2 lattice benchmarking — Rust port of eisenstein-vs-z2
+2026-12-26T20:01:12.049843Z,elysia-stat-abi,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std POSIX stat mode composition and timestamp field helpers
+2026-12-26T20:03:59.111338Z,clyote-gcp-auth,0.1.1,0,0,https://github.com/clyote/clyote,"What every Google Cloud adapter shares: the ADC token provider and its port, the lazily built blocking runtime, and the loopback endpoint check."
+2026-12-26T20:04:16.587483Z,expression-maksimma,0.1.0,0,0,,A library to male lazy-evaluated expressions
+2026-12-26T20:04:47.205338Z,anarchitects-governance-runtime,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-governance,Shared process integration and assessment for Governance hosts
+2026-12-26T20:04:56.858778Z,fastspice-ir,1.0.4,0,0,https://github.com/xuio/fastspice,"Circuit IR: flat, resolved circuit per analysis set and .step point"
+2026-12-26T20:04:57.514822Z,fastspice-libm,1.0.4,0,0,https://github.com/xuio/fastspice,"Deterministic libm: same bits for scalar, NEON and array entry points, arm64 and x86-64-v3"
+2026-12-26T20:04:59.365843Z,fastspice-dsp,1.0.4,0,0,https://github.com/xuio/fastspice,"Shared spectral primitives for post-processing transient waveforms: cached radix-2 FFT plans (bit-identical to the reference loop), real-input FFT, windows, uniform resampling, one-sided amplitude sp…"
+2026-12-26T20:04:59.981174Z,fastspice-spec,1.0.4,0,0,https://github.com/xuio/fastspice,"Spec version, spec constants, LTspice defaults table, shared spec functions"
+2026-12-26T20:05:01.989545Z,fastspice-analysis,1.0.4,0,0,https://github.com/xuio/fastspice,"Post-processing analyses of finished runs (fastspice analyze): settled state, whole-cycle windows, later distortion / noise / power / loop / statistics (shared by the CLI, fs-py and the wasm build)"
+2026-12-26T20:05:15.250469Z,dsplib-stats,0.6.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,"Descriptive statistics, distributions, covariance, correlation and regression"
+2026-12-26T20:05:28.095233Z,apkhaul-core,0.1.0,0,0,https://github.com/RankoR/apkhaul,Library for downloading free Android packages from multiple stores
+2026-12-26T20:05:31.125426Z,apkhaul,0.1.0,0,0,https://github.com/RankoR/apkhaul,Command-line downloader for free Android packages from multiple stores
+2026-12-26T20:05:45.709353Z,anarchitects-governance-dbt,0.0.1,0,0,https://github.com/anarchitects/anarchitecture-governance,Native dbt integration for Governance Foundation
+2026-12-26T20:07:00.277155Z,rssa-plugins,0.1.1,0,0,https://github.com/rangertaha/rssa,"Built-in downloader, pipeline and exporter plugins for rssa"
+2026-12-26T20:07:44.960132Z,vita-mcp,1.0.0,0,0,https://github.com/MattFor/vita-mcp,"MCP server that lets AI agents use a PlayStation Vita: deploy homebrew, screenshots, input, logs, crash dumps and files."
+2026-12-26T20:08:24.334161Z,aperture-analysis-checks,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). Rules under one name
+2026-12-26T20:10:36.815568Z,tensa-embedding-gemma2,0.13.0,0,0,https://github.com/tyrchen/tensa,Native Metal 4 / CUDA EmbeddingGemma 2 multimodal (text + vision) bidirectional embedding engine for tensa
+2026-12-26T20:11:49.993121Z,eisenstein-wasm,0.1.0,0,0,,Eisenstein integer arithmetic for WebAssembly — exact hex grid operations
+2026-12-26T20:13:17.055275Z,hyperlane-plugin-tus,24.25.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation bypass TUS 1.0.0 resumable upload protocol engine for Hyperlane supporting creation, creation-with-upload, termination, SHA-256/CRC32 checksum verification, expiration with IMF-fixdat…"
+2026-12-26T20:14:02.688063Z,clyote-gcs-client,0.1.1,0,0,https://github.com/clyote/clyote,"The Cloud Storage client port and its Google SDK implementation, shared by the GCS destination and the secret rotation guard."
+2026-12-26T20:15:03.714673Z,fastspice-expr,1.0.4,0,0,https://github.com/xuio/fastspice,"Expression programs: T0 tree interpreter, T1 register VM, forward-mode derivatives, decision bits"
+2026-12-26T20:15:20.636952Z,dsplib-tapers,0.4.0,0,0,https://github.com/Tariq-Hattab/dsplib-rs,Window functions and discrete prolate spheroidal sequences
+2026-12-26T20:17:00.67745Z,rssa-server,0.1.1,0,0,https://github.com/rangertaha/rssa,"The rssa engine (scheduler, pipeline, exporters) and its HTTP API"
