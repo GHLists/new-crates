@@ -1,0 +1,40 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T00:19:40.565973Z,tensa-audio-train,0.10.0,0,0,https://github.com/tyrchen/tensa,"Zero-PyTorch native GPU audio training building blocks (Mel/MultiRes-STFT losses, HiFi-GAN MPD+MRD discriminators, UTMOS22 neural MOS, and spectral/prosody verification) for Metal & CUDA"
+2026-12-26T00:21:57.529039Z,jali-core,0.5.0,0,0,https://github.com/etairi/jali,"The shared base of the Jali proof systems: ring arithmetic, samplers, the Fiat-Shamir transcript of draft-irtf-cfrg-fiat-shamir-04 and the vector kernels"
+2026-12-26T00:22:23.381519Z,jali-lnp,0.5.0,0,0,https://github.com/etairi/jali,"LNP22 (ePrint 2022/284): lattice-based zero-knowledge proofs with ABDLOP commitments, quadratic, evaluation and range proofs, a statement compiler and a straight-line extractable mode, part of Jali"
+2026-12-26T00:22:30.338311Z,jali-labrador,0.5.0,0,0,https://github.com/etairi/jali,"LaBRADOR (Beullens and Seiler, CRYPTO 2023, ePrint 2022/1341): a lattice-based succinct proof system for dot-product constraints over short witnesses, part of Jali"
+2026-12-26T00:22:38.40223Z,jali-rokoko,0.5.0,0,0,https://github.com/etairi/jali,"RoKoko (ePrint 2026/575): lattice-based succinct proofs of customizable constraint systems (R1CS, AIR, Plonkish), part of Jali"
+2026-12-26T00:23:23.819734Z,ashley-calc,0.2.3,0,0,https://github.com/balthild/ashley,Whitespace-aware expression evaluator and dimensional analysis engine
+2026-12-26T00:23:24.685532Z,ashley-match,0.2.3,0,0,https://github.com/balthild/ashley,Bilingual and polyphone-aware pinyin fuzzy matching and scoring
+2026-12-26T00:23:26.20721Z,ashley,0.2.3,0,0,https://github.com/balthild/ashley,Cross-platform CLI for Ashley's bilingual fuzzy matcher and dimensional calculator
+2026-12-26T00:24:08.898326Z,remote-studio-technology,0.2.1,0,0,https://github.com/ruimo/remote-studio-technology,Remote instrument hosting with sample-accurate event scheduling
+2026-12-26T00:25:26.210206Z,rust-shield,0.1.0,0,0,https://github.com/Yassinos-coder/rust-shield,"HTTP rate limiting, bans and request protection core"
+2026-12-26T00:25:28.847595Z,rust-shield-redis,0.1.0,0,0,https://github.com/Yassinos-coder/rust-shield,Redis backend and outage fallback for Rust Shield
+2026-12-26T00:25:29.538375Z,rust-shield-tower,0.1.0,0,0,https://github.com/Yassinos-coder/rust-shield,Tower and Axum middleware for Rust Shield request protection
+2026-12-26T00:31:03.694344Z,arrow-bit-utils,60.3.0,1,1,https://github.com/apache/arrow-rs,Bit and byte manipulation primitives shared by Apache Arrow and Apache Parquet
+2026-12-26T00:32:46.522013Z,burnlist,1.0.0,0,0,https://github.com/Brutus1066/burnlist,"A bad package ran on your computer. Which keys did it get, and which do you cancel first? Finds the keys a thief could read, checks for wipe-on-revoke traps, and tracks each key until it is gone. No…"
+2026-12-26T00:34:16.368863Z,format198x-microsoft-msx-bas,0.1.0,0,0,https://github.com/format198x/format198x,"MSX BASIC — tokenise numbered text listings into stored program bytes, and list them as the MSX does."
+2026-12-26T00:34:31.011762Z,clasp-console-assets,5.1.0,0,0,https://github.com/lumencanvas/clasp,"The built web UI of the CLASP Console, embedded in the binary"
+2026-12-26T00:34:52.429285Z,clasp-console,5.1.0,0,0,https://github.com/lumencanvas/clasp,"A web console for a CLASP router: clients, address space, live signals, accounts"
+2026-12-26T00:38:51.011461Z,utul,0.0.1,0,0,https://github.com/sile/utul,A JSON-based language and file format for describing pixel art
+2026-12-26T00:39:00.88756Z,oficrab-rtf,0.1.1,0,0,,Reads documents in the Rich Text Format for Oficrab
+2026-12-26T00:45:03.280167Z,laravel-jit,0.1.0,0,0,https://github.com/riseno/laravel-jit,"Git hosting access management and just-in-time access for Laravel Rust: GitHub, GitLab and Bitbucket providers, time-limited grants, approvals and an audit trail."
+2026-12-26T00:46:45.215314Z,hyperz,0.1.0,0,0,https://github.com/ryopc/hz,Fast custom binary archive CLI tool
+2026-12-26T00:51:55.611811Z,pi32v2,0.3.0,0,0,https://github.com/fm1-rust/fm1-rust,"CPU instructions, register reads, signed dot products, packed DSP, and COPEX math for JieLi pi32v2"
+2026-12-26T00:52:13.100146Z,skill-engine,0.1.0,0,0,https://github.com/ruivieira/skill-engine,"Skill catalogue routing policies: deterministic rendering, lexical retrieval and an opt-in experiment harness"
+2026-12-26T01:00:04.639716Z,first-bits,0.1.0,0,0,https://github.com/SuperInstance/first-bits,"The exact nearest vectors, by reading the first four bits of every number and the rest of almost none"
+2026-12-26T01:01:07.823649Z,testimony,0.1.0,0,0,https://github.com/BleonaHalimi/testimony,Turns recorded API traffic into stable docs. The core of Testimony.
+2026-12-26T01:01:09.615734Z,cargo-testimony,0.1.0,0,0,https://github.com/BleonaHalimi/testimony,The `cargo testimony build` and `cargo testimony check` commands for Testimony API docs.
+2026-12-26T01:01:09.843154Z,laravel-testimony,0.1.0,0,0,https://github.com/BleonaHalimi/testimony,Records a Laravel Rust app's real API traffic while its tests run.
+2026-12-26T01:01:13.064412Z,undisguise,0.1.0,0,0,https://github.com/SuperInstance/undisguise,"Are these two neural networks the same one in disguise? Finds the common form behind rescaled, shuffled, padded and split neurons"
+2026-12-26T01:03:04.668855Z,rengui,0.1.0,0,0,https://github.com/gyazbek/rengui,Preview and batch rename files by selecting text or matching wildcards
+2026-12-26T01:04:44.922389Z,wolf-zip,0.0.1,0,0,https://github.com/wolfiesch/blood-deflate,"Compress and decompress .gz files on every core, with gzip's options. In development: this version has no program yet."
+2026-12-26T01:09:28.045524Z,emls-didwebvh-verify,0.3.0,0,0,https://github.com/MarkAtwood/crate-emls,"A did:webvh v1.0 log verifier for emls-didwebvh's LogVerifier: JSON Lines, I-JSON, JCS, eddsa-jcs-2022, pre-rotation and witnesses"
+2026-12-26T01:11:17.788116Z,hyperlane-plugin-quota,24.10.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Ultra-fast multi-tier cost-weighted sliding-quota and usage-metering middleware for Hyperlane with 64-way cache-line-isolated lock-free atomic window accounting, O(1) exact and segment-bounded prefix…"
+2026-12-26T01:15:36.533603Z,repotrim,0.2.0,0,0,https://github.com/kylenguyen-cs30/repotrim,Trim repository context for LLMs and AI coding harnesses
+2026-12-26T01:17:52.600606Z,bald-macho-folds,1.0.0,0,0,https://github.com/kevinheavey/bald,External use not supported. This will break.
+2026-12-26T01:18:37.40652Z,reforge-expand-number,0.1.0,0,0,,Parse BSD size expressions into byte counts with explicit saturation and scale overflow reporting.
+2026-12-26T01:18:58.420313Z,gpui-registry,0.1.0,0,0,https://github.com/Flaviogonzalez/gpui-registry,"Copies GPUI components from catalogs into your project, in the style of shadcn/ui."
+2026-12-26T01:19:16.58464Z,hyperlane-plugin-signing,24.10.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Ultra-fast HMAC-SHA256 HTTP request signature verification and anti-replay middleware for Hyperlane with zero-dependency pure-Rust FIPS 180-4 SHA-256, precomputed per-key ipad/opad midstates, O(1) mu…"
+2026-12-26T01:20:24.385799Z,gesta-state-client,0.1.0,0,0,https://github.com/gesta-rs/gesta,Native HTTP state store and URL selection for gesta-iac.
+2026-12-26T01:20:33.85871Z,gesta-state-cloudflare,0.1.0,0,0,https://github.com/gesta-rs/gesta,Cloudflare state Worker naming and stage inventory checks for Gesta.
