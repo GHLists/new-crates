@@ -1,0 +1,89 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T17:19:09.034935Z,android-app,0.1.0,0,0,,Android application development utilities written in Rust
+2026-12-26T17:19:26.458657Z,thaum-mesh,0.2.0,0,0,https://github.com/witchcraft-eda/thaum,Unit- and frame-checked 1D/2D/3D meshes and discrete differential operators
+2026-12-26T17:19:32.929926Z,zerors,0.1.3,0,0,,"Zero-copy, zero-alloc TLS 1.3 client (AES-128-GCM / ChaCha20-Poly1305)"
+2026-12-26T17:19:55.751131Z,tokio-zerors,0.1.2,0,0,,Tokio AsyncRead/AsyncWrite adapter for zerors
+2026-12-26T17:20:05.561749Z,zerows,0.1.2,0,0,,"Zero-copy, zero-alloc WebSocket frame codec"
+2026-12-26T17:20:18.205145Z,tokio-zerows,0.1.2,0,0,,Tokio WebSocketStream over zerors TLS
+2026-12-26T17:21:07.104541Z,logrotate-rs,0.1.0,0,0,https://github.com/rangertaha/logrotate-rs,"Rotates, compresses and removes logs; reads logrotate's config and state files."
+2026-12-26T17:22:56.108303Z,android-winit,0.1.0,0,0,,Android integration utilities for applications using winit
+2026-12-26T17:23:13.75416Z,sentinel-monitor,0.4.1,0,0,https://github.com/neshala/sentinel-monitor,"Lightweight, non-root Linux server monitoring and security triage daemon with read-only MCP support"
+2026-12-26T17:23:17.83793Z,omaflake-service,0.0.0,0,0,https://github.com/omaflake/omaflake,"omaflake's service: every method of its JSON-RPC API, the jobs, the page models and the socket (omaf serve) – internal to omaflake"
+2026-12-26T17:24:08.541389Z,sagui-webview,0.5.0,0,0,https://github.com/Levyks/sagui,"A web page in a sagui layout, drawn by the system's own web engine"
+2026-12-26T17:24:09.89587Z,stepwell-core,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,Pure state machines for durable task graphs and shared concurrency pools.
+2026-12-26T17:24:10.243616Z,stepwell-protocol,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,Message types of the public stepwell protocol.
+2026-12-26T17:24:10.865824Z,stepwell-shared,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,Storage for stepwell servers that share a PostgreSQL or MySQL database.
+2026-12-26T17:24:11.351988Z,stepwell-sqlite,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,"SQLite schema, queries and migrations for stepwell hosts."
+2026-12-26T17:24:12.162283Z,stepwell-host,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,"What all stepwell hosts share: routing, access, and conversion between the protocol and the core."
+2026-12-26T17:26:25.99504Z,deps-mcp,9.0.0,0,0,https://github.com/bug-ops/deps-lsp,Model Context Protocol server exposing deps-lsp's dependency-health checks to AI agents
+2026-12-26T17:26:31.452479Z,rustchem-curate,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Molecule quality control and curation: the QC battery, acceptance summaries and a provenance record"
+2026-12-26T17:27:26.745629Z,tymaat,0.2.0,0,0,https://github.com/x71c9/tymaat,"Command-line tool that drives an AI agent from a hand-written, sectioned specification"
+2026-12-26T17:28:13.616906Z,tauri-plugin-firebase-messaging,0.2.3,0,0,https://github.com/org-408/firebase-tauri,Firebase Cloud Messaging (push notifications) for Tauri 2 on iOS and Android: a port of @capacitor-firebase/messaging with the same API
+2026-12-26T17:29:18.060731Z,aperture-analysis-complexity,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Cyclomatic and cognitive complexity, nesting, parameters and length"
+2026-12-26T17:31:43.342102Z,lsof-rs,0.1.0,0,0,https://github.com/rangertaha/lsof-rs,"List open files, sockets and pipes per process on Linux, reading /proc like lsof."
+2026-12-26T17:33:23.796604Z,omaflake-vm,0.0.0,0,0,https://github.com/omaflake/omaflake,"omaflake's engine: VMs and images – QEMU, Virtualization.framework, builds with Nix, recipes and their sources, networks, volumes – internal to omaflake"
+2026-12-26T17:33:31.681535Z,ffai-minerva,0.2.0,0,0,https://github.com/Remade-With-Rust/FFai,"Minerva — FFai's CPU/WASM inference engine for ternary (BitNet b1.58) language models, pure Rust"
+2026-12-26T17:34:20.659988Z,starter-monorepo-depends,0.1.1,0,0,https://github.com/NamesMT/starter-monorepo,A sample command that uses another crate of the starter-monorepo repository
+2026-12-26T17:34:27.470649Z,sagui-charts,0.5.0,0,0,https://github.com/Levyks/sagui,Line charts and sparklines for sagui
+2026-12-26T17:34:28.727385Z,gesta-deploy,0.1.0,0,0,https://github.com/gesta-rs/gesta,HTTP administration for Gesta applications.
+2026-12-26T17:34:29.889286Z,gesta-deploy-cloudflare,0.1.0,0,0,https://github.com/gesta-rs/gesta,Typed binding names for Gesta models on Cloudflare.
+2026-12-26T17:34:30.680531Z,gesta-sqlite-migrations,0.1.0,0,0,https://github.com/gesta-rs/gesta,Embedded SQLite migrations shared by Gesta's D1 provider and local databases.
+2026-12-26T17:35:28.457116Z,stepwell,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,"Rust SDK for stepwell, a durable task-graph engine: submit graphs, process events, and run executors."
+2026-12-26T17:36:53.633663Z,fi-token,0.1.0,0,0,https://github.com/fieldsintelligence/fi-token,Fields Intelligence OIDC login and short-lived access-token printing for Goose and the grok CLI.
+2026-12-26T17:37:11.446136Z,hping-rs,0.1.0,0,0,https://github.com/rangertaha/hping-rs,"Send TCP, UDP, ICMP and raw IP packets to test your own firewalls and network paths, like hping3"
+2026-12-26T17:37:30.698056Z,aperture-analysis-compose,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Reports that a project defines itself, in [compose.<name>]"
+2026-12-26T17:37:37.64185Z,videogrid_ai,0.1.0,0,0,https://github.com/lyknjharod-oss/videogrid-ai,"Video target-bitrate calculator, container preset validator, and upfront multi-model AI video credit estimator."
+2026-12-26T17:39:14.763297Z,vidogrid_studio,0.1.0,0,0,https://github.com/lyknjharod-oss/vidogrid-studio,"Shot-duration clamping, 6-ratio viewport geometry, and upfront credit reservation with failed-run refund math for AI video pipelines."
+2026-12-26T17:43:29.235823Z,birdokulo-api,0.0.0,0,0,https://github.com/birdokulo/birdokulo,"The open API of birdokulo: HTTP and JSON, described in OpenAPI, and the embedded web app"
+2026-12-26T17:44:47.28055Z,rustchem-expr,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,The expression language over molecular properties for rustchem
+2026-12-26T17:44:48.789235Z,sagui-extras,0.5.0,0,0,https://github.com/Levyks/sagui,"Extra widgets for sagui, such as a hex view"
+2026-12-26T17:45:31.411598Z,keelspar,0.1.0-beta.1,0,0,https://github.com/keelspar/vault,Self-healing encrypted container: XChaCha20-Poly1305 + Reed-Solomon erasure coding (KSV1)
+2026-12-26T17:46:37.754254Z,stepwell-server,0.1.0,0,0,https://github.com/kjmin-dev/stepwell,Standalone stepwell engine for virtual machines and containers.
+2026-12-26T17:47:52.680253Z,aperture-core,0.1.0,0,0,https://github.com/corbits-experimental/aperture,Part of Aperture (aperture-code). The abilities that tools are built from
+2026-12-26T17:47:55.695508Z,rustchem-filters,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Substructure alert catalogs (PAINS, Brenk, NIH, ZINC, ChEMBL) and drug-likeness rules"
+2026-12-26T17:48:39.008993Z,rkhunter-rs,0.1.0,0,0,https://github.com/rangertaha/rkhunter-rs,"Linux host integrity and hardening auditor: file baselines, hidden processes and ports, rootkit artifacts and ssh, sudo, kernel and account settings."
+2026-12-26T17:48:58.485524Z,secantus-admin,0.5.3-beta.200,0,0,https://github.com/jdrumgoole/SecantusDB,"secantus-mdb-admin: the admin console for a SecantusDB MongoDB server, a program of its own that connects to the server as a driver does."
+2026-12-26T17:50:19.529172Z,hyperlane-plugin-api-version,24.25.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path RFC 8594 Deprecation/Sunset and multi-strategy API versioning middleware for Hyperlane supporting configurable path-prefix, header, RFC 9110 Accept media-type (16-byte NEON/S…"
+2026-12-26T17:51:09.308588Z,zmash,0.0.1,0,0,https://github.com/ptweezy/zmash,"DEFLATE, zlib and gzip: small, memory-safe and fast. Work in progress, not ready for use yet."
+2026-12-26T17:51:21.746728Z,cosys-parquet,0.1.0,0,0,https://github.com/cosys-work/cosys,"Cosys Parquet reader (ADR-0010 amendment of 2026-12-15, issue #852 step 1): schema and projected, filtered scans over local files, as a Node addon behind the @cosys/parquet ParquetBridge."
+2026-12-26T17:52:36.767914Z,diavolo-cli,0.0.1,0,0,https://github.com/diavolo-org/diavolo,The `diavolo` command: play dialogue files in a terminal and print their JSON Schema
+2026-12-26T17:53:34.483197Z,verkodo-service,0.0.0,0,0,https://github.com/verkodo/verkodo,"The service layer of verkodo: every command and query on verkodo knowledge – what the command line, the language server, the API and IDEs build on"
+2026-12-26T17:54:15.525945Z,sagui-inspector,0.5.0,0,0,https://github.com/Levyks/sagui,"Browser-style developer tools for sagui applications, for people and AI agents"
+2026-12-26T17:56:31.397884Z,thin-rust-frame,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-frame; the first usable version is 0.1.0
+2026-12-26T17:56:53.992834Z,cewl-rs,0.1.0,0,0,https://github.com/rangertaha/cewl-rs,Crawl a website and build a wordlist from its text
+2026-12-26T17:57:52.154323Z,thin-rust-md5,0.0.0,0,0,https://github.com/Blackcat-Informatics/thin-rust,Name holder for thin-rust-md5; the first usable version is 0.1.0
+2026-12-26T17:58:11.760829Z,aperture-engine,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Indexing, resolution and queries"
+2026-12-26T17:59:22.830781Z,stork-core,2.0.0-beta.3,0,0,https://github.com/jameslittle230/stork,"Index format and tokenizer of Stork, a full-text search for static websites. Internal: the API can change in any release."
+2026-12-26T17:59:24.535062Z,stork-indexer,2.0.0-beta.3,0,0,https://github.com/jameslittle230/stork,"Reads documents and builds the indexes of Stork, a full-text search for static websites. Internal: the API can change in any release."
+2026-12-26T18:00:15.878694Z,enojs-ai,0.1.0-alpha,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 core-ai edition
+2026-12-26T18:00:21.142312Z,enojs-container,0.1.0-alpha,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 core-container edition
+2026-12-26T18:00:25.612203Z,enojs-core,0.1.0-alpha,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 core edition
+2026-12-26T18:00:30.792172Z,enojs-epic,0.1.0-alpha,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 epic edition
+2026-12-26T18:00:36.239924Z,enojs-go,0.1.0-alpha,0,0,https://github.com/eno-sh/enojs,Launcher for the Eno.js v0.1.0 go edition
+2026-12-26T18:02:19.414302Z,pdf-to-csv-table-extractor,0.1.0,0,0,https://github.com/vitali84/pdf-to-csv-table-extractor-rust,"Fast, lightweight, standalone Rust library and CLI for extracting tables from PDFs and images into schema-matched CSVs (PDFium, ONNX layout, RapidOCR)"
+2026-12-26T18:02:33.596017Z,cosys-datafusion-core,0.1.0,0,0,https://github.com/cosys-work/cosys,"Cosys DataFusion core (ADR-0010 §2, plan 7.1; Substrait 2026-12-15): caller-supplied tables in, SQL or Substrait plans over them, JSON rows out. Plain library so its tests link without Node symbols;…"
+2026-12-26T18:05:37.976615Z,std-patch,0.1.0,0,0,https://github.com/RashingPro/std_patch,A headless library for patching Rust standard library.
+2026-12-26T18:05:52.146981Z,cosys-flight-core,0.1.0,0,0,https://github.com/cosys-work/cosys,"Cosys Flight SQL sidecar core (ADR-0010 amendment of 2026-12-15, issue #852 step 4): DataFusion over local Parquet snapshots behind signed, expiring tickets. Plain library so its round-trip test link…"
+2026-12-26T18:06:12.485143Z,rustchem-solvation,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Implicit water: Generalized Born (OBC) solvation, a nonpolar surface term, and MMFF94 in water"
+2026-12-26T18:07:19.544244Z,rustchem-surface,0.4.0,0,0,https://gitlab.com/CrtomirP/rustchem,"Molecular surfaces as meshes: van der Waals, solvent-accessible, solvent-excluded and Gaussian"
+2026-12-26T18:07:24.969659Z,whois-rs-cli,0.1.0,0,0,https://github.com/rangertaha/whois-rs,"whois client for domains, IP addresses and AS numbers, with RDAP lookups and referral following."
+2026-12-26T18:08:28.233361Z,aperture-flow,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). What can run after what, and where values can go, inside each function of a file"
+2026-12-26T18:09:02.410684Z,cosys-datafusion,0.1.0,0,0,https://github.com/cosys-work/cosys,"Cosys DataFusion napi door (ADR-0010 §2, plan 7.1; Substrait 2026-12-15): the thin Node addon over cosys-datafusion-core that @cosys/datafusion loads."
+2026-12-26T18:10:03.105388Z,diffvet-langs,0.1.0,0,0,https://github.com/jcucci/diffvet,Modular Tree-sitter LanguageSupport registry and query packs for diffvet.
+2026-12-26T18:10:14.033801Z,diffvet-core,0.1.0,0,0,https://github.com/jcucci/diffvet,"Core diff model, deterministic agent-smell engine, config loader, checkpoints, and AIDLC prompt compiler for diffvet."
+2026-12-26T18:10:25.400363Z,diffvet-tui,0.1.0,0,0,https://github.com/jcucci/diffvet,Interactive Ratatui terminal review interface for diffvet.
+2026-12-26T18:10:35.11044Z,elysia-pipe,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std POSIX pipe read/write/EOF/SIGPIPE decision state machine
+2026-12-26T18:10:39.50932Z,diffvet,0.1.0,0,0,https://github.com/jcucci/diffvet,"Fast, flow-first terminal code reviewer and deterministic agent-smell linter."
+2026-12-26T18:10:40.628837Z,elysia-platform,0.1.0,0,0,https://github.com/tyler274/Elysia,"Pure-safe no_std Cyrene platform cores: fTPM 2.0 CRB, AMD PSP/CCP mailbox, FCH SMBus/sp5100_tco, k10temp, and spd5118 hwmon"
+2026-12-26T18:10:47.164904Z,elysia-prctl,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std Linux prctl and PR_ELYSIA_* option constants and argument validators
+2026-12-26T18:10:52.78143Z,elysia-proc-dir,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std /proc root entry classification and static entry table
+2026-12-26T18:10:58.071198Z,elysia-proc-fmt,0.1.0,0,0,https://github.com/tyler274/Elysia,Pure-safe no_std /proc/<pid> text formatters and user-namespace id_map/setgroups parsers
+2026-12-26T18:12:21.251965Z,cosys-flight,0.1.0,0,0,https://github.com/cosys-work/cosys,"Cosys Flight SQL sidecar napi door (ADR-0010 amendment of 2026-12-15, issue #852 step 4): the vt CLI loads this addon through @cosys/arrow-flight; the server lives in cosys-flight-core."
+2026-12-26T18:15:14.456537Z,mandra,0.1.0-rc.0,0,0,https://github.com/cubetiqlabs/mandra-sdks,"Sign people in with Mandra, check its tokens, and call it from a Rust server."
+2026-12-26T18:17:47.418663Z,lrs-control,0.1.0,0,0,https://github.com/LilConsul/lil-rusty-screen,Settings and files shared by the monitor and the editor of lil-rusty-screen
+2026-12-26T18:17:48.051094Z,lrs-lcd,0.1.0,0,0,https://github.com/LilConsul/lil-rusty-screen,"Serial protocol for Turing Smart Screen 3.5"" (revision A) displays"
+2026-12-26T18:17:48.580083Z,lrs-program,0.1.0,0,0,https://github.com/LilConsul/lil-rusty-screen,"Puts the icon, name and version of lil-rusty-screen into its programs, for their build scripts"
+2026-12-26T18:17:49.089471Z,lrs-sensors,0.1.0,0,0,https://github.com/LilConsul/lil-rusty-screen,Hardware sensors for lil-rusty-screen: extensible hardware sensor catalog
+2026-12-26T18:17:50.873339Z,lrs-theme,0.1.0,0,0,https://github.com/LilConsul/lil-rusty-screen,Themes for lil-rusty-screen: theme files and readable sensor values
+2026-12-26T18:18:47.255943Z,tensa-server,0.13.0,0,0,https://github.com/tyrchen/tensa,"Embeddable pure-host HTTP/SSE/UDS platform server, plugin contracts, and runtime control plane for tensa (zero model crate dependencies)"
+2026-12-26T18:18:59.455388Z,aperture-lang-typescript-compiler,0.1.0,0,0,https://github.com/corbits-experimental/aperture,"Part of Aperture (aperture-code). Types, as the project's own TypeScript compiler sees them"
