@@ -8,53 +8,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 01:21 UTC
+## Latest list — 2026-12-26 02:20 UTC
 
-New crates published between 2026-12-26 00:18 UTC and 2026-12-26 01:21 UTC.
+New crates published between 2026-12-26 01:21 UTC and 2026-12-26 02:20 UTC.
 
-[Full CSV](data/new-crates-2026-12-26T01-21-49-451378Z.csv)
+[Full CSV](data/new-crates-2026-12-26T02-20-54-313335Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-26 00:19:40 | [tensa-audio-train](https://crates.io/crates/tensa-audio-train) | 0.10.0 | 0 | Zero-PyTorch native GPU audio training building blocks (Mel/MultiRes-STFT losse… |
-| 2026-12-26 00:21:57 | [jali-core](https://crates.io/crates/jali-core) | 0.5.0 | 0 | The shared base of the Jali proof systems: ring arithmetic, samplers, the Fiat-… |
-| 2026-12-26 00:22:23 | [jali-lnp](https://crates.io/crates/jali-lnp) | 0.5.0 | 0 | LNP22 (ePrint 2022/284): lattice-based zero-knowledge proofs with ABDLOP commit… |
-| 2026-12-26 00:22:30 | [jali-labrador](https://crates.io/crates/jali-labrador) | 0.5.0 | 0 | LaBRADOR (Beullens and Seiler, CRYPTO 2023, ePrint 2022/1341): a lattice-based… |
-| 2026-12-26 00:22:38 | [jali-rokoko](https://crates.io/crates/jali-rokoko) | 0.5.0 | 0 | RoKoko (ePrint 2026/575): lattice-based succinct proofs of customizable constra… |
-| 2026-12-26 00:23:23 | [ashley-calc](https://crates.io/crates/ashley-calc) | 0.2.3 | 0 | Whitespace-aware expression evaluator and dimensional analysis engine |
-| 2026-12-26 00:23:24 | [ashley-match](https://crates.io/crates/ashley-match) | 0.2.3 | 0 | Bilingual and polyphone-aware pinyin fuzzy matching and scoring |
-| 2026-12-26 00:23:26 | [ashley](https://crates.io/crates/ashley) | 0.2.3 | 0 | Cross-platform CLI for Ashley's bilingual fuzzy matcher and dimensional calcula… |
-| 2026-12-26 00:24:08 | [remote-studio-technology](https://crates.io/crates/remote-studio-technology) | 0.2.1 | 0 | Remote instrument hosting with sample-accurate event scheduling |
-| 2026-12-26 00:25:26 | [rust-shield](https://crates.io/crates/rust-shield) | 0.1.0 | 0 | HTTP rate limiting, bans and request protection core |
-| 2026-12-26 00:25:28 | [rust-shield-redis](https://crates.io/crates/rust-shield-redis) | 0.1.0 | 0 | Redis backend and outage fallback for Rust Shield |
-| 2026-12-26 00:25:29 | [rust-shield-tower](https://crates.io/crates/rust-shield-tower) | 0.1.0 | 0 | Tower and Axum middleware for Rust Shield request protection |
-| 2026-12-26 00:31:03 | [arrow-bit-utils](https://crates.io/crates/arrow-bit-utils) | 60.3.0 | 1 | Bit and byte manipulation primitives shared by Apache Arrow and Apache Parquet |
-| 2026-12-26 00:32:46 | [burnlist](https://crates.io/crates/burnlist) | 1.0.0 | 0 | A bad package ran on your computer. Which keys did it get, and which do you can… |
-| 2026-12-26 00:34:16 | [format198x-microsoft-msx-bas](https://crates.io/crates/format198x-microsoft-msx-bas) | 0.1.0 | 0 | MSX BASIC — tokenise numbered text listings into stored program bytes, and list… |
-| 2026-12-26 00:34:31 | [clasp-console-assets](https://crates.io/crates/clasp-console-assets) | 5.1.0 | 0 | The built web UI of the CLASP Console, embedded in the binary |
-| 2026-12-26 00:34:52 | [clasp-console](https://crates.io/crates/clasp-console) | 5.1.0 | 0 | A web console for a CLASP router: clients, address space, live signals, accounts |
-| 2026-12-26 00:38:51 | [utul](https://crates.io/crates/utul) | 0.0.1 | 0 | A JSON-based language and file format for describing pixel art |
-| 2026-12-26 00:39:00 | [oficrab-rtf](https://crates.io/crates/oficrab-rtf) | 0.1.1 | 0 | Reads documents in the Rich Text Format for Oficrab |
-| 2026-12-26 00:45:03 | [laravel-jit](https://crates.io/crates/laravel-jit) | 0.1.0 | 0 | Git hosting access management and just-in-time access for Laravel Rust: GitHub,… |
-| 2026-12-26 00:46:45 | [hyperz](https://crates.io/crates/hyperz) | 0.1.0 | 0 | Fast custom binary archive CLI tool |
-| 2026-12-26 00:51:55 | [pi32v2](https://crates.io/crates/pi32v2) | 0.3.0 | 0 | CPU instructions, register reads, signed dot products, packed DSP, and COPEX ma… |
-| 2026-12-26 00:52:13 | [skill-engine](https://crates.io/crates/skill-engine) | 0.1.0 | 0 | Skill catalogue routing policies: deterministic rendering, lexical retrieval an… |
-| 2026-12-26 01:00:04 | [first-bits](https://crates.io/crates/first-bits) | 0.1.0 | 0 | The exact nearest vectors, by reading the first four bits of every number and t… |
-| 2026-12-26 01:01:07 | [testimony](https://crates.io/crates/testimony) | 0.1.0 | 0 | Turns recorded API traffic into stable docs. The core of Testimony. |
-| 2026-12-26 01:01:09 | [cargo-testimony](https://crates.io/crates/cargo-testimony) | 0.1.0 | 0 | The `cargo testimony build` and `cargo testimony check` commands for Testimony… |
-| 2026-12-26 01:01:09 | [laravel-testimony](https://crates.io/crates/laravel-testimony) | 0.1.0 | 0 | Records a Laravel Rust app's real API traffic while its tests run. |
-| 2026-12-26 01:01:13 | [undisguise](https://crates.io/crates/undisguise) | 0.1.0 | 0 | Are these two neural networks the same one in disguise? Finds the common form b… |
-| 2026-12-26 01:03:04 | [rengui](https://crates.io/crates/rengui) | 0.1.0 | 0 | Preview and batch rename files by selecting text or matching wildcards |
-| 2026-12-26 01:04:44 | [wolf-zip](https://crates.io/crates/wolf-zip) | 0.0.1 | 0 | Compress and decompress .gz files on every core, with gzip's options. In develo… |
-| 2026-12-26 01:09:28 | [emls-didwebvh-verify](https://crates.io/crates/emls-didwebvh-verify) | 0.3.0 | 0 | A did:webvh v1.0 log verifier for emls-didwebvh's LogVerifier: JSON Lines, I-JS… |
-| 2026-12-26 01:11:17 | [hyperlane-plugin-quota](https://crates.io/crates/hyperlane-plugin-quota) | 24.10.0 | 0 | Ultra-fast multi-tier cost-weighted sliding-quota and usage-metering middleware… |
-| 2026-12-26 01:15:36 | [repotrim](https://crates.io/crates/repotrim) | 0.2.0 | 0 | Trim repository context for LLMs and AI coding harnesses |
-| 2026-12-26 01:17:52 | [bald-macho-folds](https://crates.io/crates/bald-macho-folds) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-26 01:18:37 | [reforge-expand-number](https://crates.io/crates/reforge-expand-number) | 0.1.0 | 0 | Parse BSD size expressions into byte counts with explicit saturation and scale… |
-| 2026-12-26 01:18:58 | [gpui-registry](https://crates.io/crates/gpui-registry) | 0.1.0 | 0 | Copies GPUI components from catalogs into your project, in the style of shadcn/… |
-| 2026-12-26 01:19:16 | [hyperlane-plugin-signing](https://crates.io/crates/hyperlane-plugin-signing) | 24.10.0 | 0 | Ultra-fast HMAC-SHA256 HTTP request signature verification and anti-replay midd… |
-| 2026-12-26 01:20:24 | [gesta-state-client](https://crates.io/crates/gesta-state-client) | 0.1.0 | 0 | Native HTTP state store and URL selection for gesta-iac. |
-| 2026-12-26 01:20:33 | [gesta-state-cloudflare](https://crates.io/crates/gesta-state-cloudflare) | 0.1.0 | 0 | Cloudflare state Worker naming and stage inventory checks for Gesta. |
+| 2026-12-26 01:32:23 | [git-strata](https://crates.io/crates/git-strata) | 0.1.0 | 0 | Draw a git repo's history as a geologic cross-section, in the terminal or as a… |
+| 2026-12-26 01:36:05 | [intact-state](https://crates.io/crates/intact-state) | 0.1.0 | 0 | Save states for emulators that still load after the saved structs gain, lose or… |
+| 2026-12-26 01:36:32 | [pockettsql-types](https://crates.io/crates/pockettsql-types) | 0.1.0 | 0 | Shared SQL types, values and errors for PocketTSQL |
+| 2026-12-26 01:36:33 | [pockettsql-parser](https://crates.io/crates/pockettsql-parser) | 0.1.0 | 0 | T-SQL parser and syntax tree for PocketTSQL |
+| 2026-12-26 01:36:35 | [pockettsql-catalog](https://crates.io/crates/pockettsql-catalog) | 0.1.0 | 0 | SQLite-backed database catalog and schema management for PocketTSQL |
+| 2026-12-26 01:36:37 | [pockettsql-binder](https://crates.io/crates/pockettsql-binder) | 0.1.0 | 0 | T-SQL name resolution and statement binding for PocketTSQL |
+| 2026-12-26 01:36:39 | [pockettsql-planner](https://crates.io/crates/pockettsql-planner) | 0.1.0 | 0 | Query planning and optimization for PocketTSQL |
+| 2026-12-26 01:55:06 | [epistemologicant-revision](https://crates.io/crates/epistemologicant-revision) | 0.0.22 | 0 | Belief revision over finite ranked belief bases: expansion, kernel contraction… |
+| 2026-12-26 02:01:38 | [bgustssm](https://crates.io/crates/bgustssm) | 0.1.0 | 0 | Minimalist Rust + C11 AVX-512 + CUDA inference engine for Hybrid Mamba-2, GQA-S… |
+| 2026-12-26 02:02:36 | [bgustinfer](https://crates.io/crates/bgustinfer) | 0.1.0 | 0 | OpenAI/Ollama-compatible Rust inference server for bgustssm (.bssm) with zero-d… |
+| 2026-12-26 02:03:22 | [bgusttrainer](https://crates.io/crates/bgusttrainer) | 0.1.0 | 0 | Zero-Python native Rust MOHAWK distillation, IQ4_XS quantization, GRPO reinforc… |
+| 2026-12-26 02:03:26 | [bgustcli](https://crates.io/crates/bgustcli) | 0.1.0 | 0 | Unified Rust CLI orchestrator and MLOps runner for B-GUST Ecosystem services, d… |
+| 2026-12-26 02:03:41 | [clankerdiff-engine](https://crates.io/crates/clankerdiff-engine) | 0.10.19 | 0 | Native repository engine for clankerdiff |
+| 2026-12-26 02:04:53 | [bgustforge](https://crates.io/crates/bgustforge) | 0.2.0 | 0 | Local-first API Gateway, Docker container orchestrator, and MLOps quality-gate… |
+| 2026-12-26 02:04:58 | [bgustflow](https://crates.io/crates/bgustflow) | 0.2.0 | 0 | Declarative YAML DAG workflow engine and asynchronous AI automation orchestrato… |
+| 2026-12-26 02:15:07 | [craft_calendar](https://crates.io/crates/craft_calendar) | 0.2.0 | 0 | Localized dates and calendar formatting for the Craft GUI framework. |
+| 2026-12-26 02:15:07 | [craft_primitives](https://crates.io/crates/craft_primitives) | 0.2.0 | 0 | Geometry, colors, brushes, and gradients for the Craft GUI framework. |
+| 2026-12-26 02:15:08 | [craft_runtime](https://crates.io/crates/craft_runtime) | 0.2.0 | 0 | Async runtime and task scheduling for the Craft GUI framework. |
+| 2026-12-26 02:15:08 | [craft_undo](https://crates.io/crates/craft_undo) | 0.2.0 | 0 | Command-based undo and redo for the Craft GUI framework. |
+| 2026-12-26 02:15:10 | [craft_resource_manager](https://crates.io/crates/craft_resource_manager) | 0.2.0 | 0 | Resource loading, decoding, and caching for the Craft GUI framework. |
+| 2026-12-26 02:15:35 | [sekirei-types](https://crates.io/crates/sekirei-types) | 0.5.8 | 0 | Colors, pieces, squares and moves for the Sekirei shogi engine |
+| 2026-12-26 02:15:37 | [sekirei-nnue](https://crates.io/crates/sekirei-nnue) | 0.5.8 | 0 | NNUE evaluation for the Sekirei shogi engine |
+| 2026-12-26 02:16:46 | [bgustswarm](https://crates.io/crates/bgustswarm) | 0.1.0 | 0 | Metacognitive multi-agent swarm microservice and Model Context Protocol (MCP) s… |
+| 2026-12-26 02:18:00 | [live-handoff](https://crates.io/crates/live-handoff) | 0.4.4 | 0 | A/B deployments and in-place upgrades for Linux TCP services with optional reta… |
+| 2026-12-26 02:19:43 | [hyperlane-plugin-early-hints](https://crates.io/crates/hyperlane-plugin-early-hints) | 24.11.0 | 0 | Zero-allocation hot-path HTTP 103 Early Hints (RFC 8297) and RFC 8288 Link prel… |
 
 ## Data source
 

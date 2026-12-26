@@ -1,0 +1,26 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T01:32:23.532736Z,git-strata,0.1.0,0,0,https://github.com/jaemk/strata,"Draw a git repo's history as a geologic cross-section, in the terminal or as a page"
+2026-12-26T01:36:05.106484Z,intact-state,0.1.0,0,0,https://github.com/famio/intact-state,"Save states for emulators that still load after the saved structs gain, lose or reorder fields"
+2026-12-26T01:36:32.022656Z,pockettsql-types,0.1.0,0,0,https://github.com/Pouchware/pockettsql,"Shared SQL types, values and errors for PocketTSQL"
+2026-12-26T01:36:33.839289Z,pockettsql-parser,0.1.0,0,0,https://github.com/Pouchware/pockettsql,T-SQL parser and syntax tree for PocketTSQL
+2026-12-26T01:36:35.812533Z,pockettsql-catalog,0.1.0,0,0,https://github.com/Pouchware/pockettsql,SQLite-backed database catalog and schema management for PocketTSQL
+2026-12-26T01:36:37.785945Z,pockettsql-binder,0.1.0,0,0,https://github.com/Pouchware/pockettsql,T-SQL name resolution and statement binding for PocketTSQL
+2026-12-26T01:36:39.748274Z,pockettsql-planner,0.1.0,0,0,https://github.com/Pouchware/pockettsql,Query planning and optimization for PocketTSQL
+2026-12-26T01:55:06.93337Z,epistemologicant-revision,0.0.22,0,0,https://github.com/ThinkersJournal/epistemologicant,"Belief revision over finite ranked belief bases: expansion, kernel contraction and revision by the Levi identity, over a caller-supplied logic, with reasons for what is kept and dropped"
+2026-12-26T02:01:38.494003Z,bgustssm,0.1.0,0,0,https://github.com/B-GUST/bgustssm,"Minimalist Rust + C11 AVX-512 + CUDA inference engine for Hybrid Mamba-2, GQA-SWA, and Reversible SSMs with O(1) state memory"
+2026-12-26T02:02:36.64501Z,bgustinfer,0.1.0,0,0,https://github.com/B-GUST/bgustinfer,"OpenAI/Ollama-compatible Rust inference server for bgustssm (.bssm) with zero-downtime hot-swap, neural state snapshots, and dynamic context profiling"
+2026-12-26T02:03:22.442559Z,bgusttrainer,0.1.0,0,0,https://github.com/B-GUST/bgusttrainer,"Zero-Python native Rust MOHAWK distillation, IQ4_XS quantization, GRPO reinforcement learning, and Burn Wgpu training engine"
+2026-12-26T02:03:26.939724Z,bgustcli,0.1.0,0,0,https://github.com/B-GUST/bgustcli,"Unified Rust CLI orchestrator and MLOps runner for B-GUST Ecosystem services, distillation, inference, and encrypted vaults"
+2026-12-26T02:03:41.96786Z,clankerdiff-engine,0.10.19,0,0,https://github.com/jcarver989/diff,Native repository engine for clankerdiff
+2026-12-26T02:04:53.153967Z,bgustforge,0.2.0,0,0,https://github.com/B-GUST/bgustforge,"Local-first API Gateway, Docker container orchestrator, and MLOps quality-gate control plane built with Axum and Bollard"
+2026-12-26T02:04:58.895834Z,bgustflow,0.2.0,0,0,https://github.com/B-GUST/bgustflow,Declarative YAML DAG workflow engine and asynchronous AI automation orchestrator built in Rust
+2026-12-26T02:15:07.348417Z,craft_calendar,0.2.0,0,0,https://github.com/craft-gui/craft,Localized dates and calendar formatting for the Craft GUI framework.
+2026-12-26T02:15:07.902256Z,craft_primitives,0.2.0,0,0,https://github.com/craft-gui/craft,"Geometry, colors, brushes, and gradients for the Craft GUI framework."
+2026-12-26T02:15:08.170363Z,craft_runtime,0.2.0,0,0,https://github.com/craft-gui/craft,Async runtime and task scheduling for the Craft GUI framework.
+2026-12-26T02:15:08.570505Z,craft_undo,0.2.0,0,0,https://github.com/craft-gui/craft,Command-based undo and redo for the Craft GUI framework.
+2026-12-26T02:15:10.443787Z,craft_resource_manager,0.2.0,0,0,https://github.com/craft-gui/craft,"Resource loading, decoding, and caching for the Craft GUI framework."
+2026-12-26T02:15:35.387696Z,sekirei-types,0.5.8,0,0,https://github.com/kent-tokyo/sekirei,"Colors, pieces, squares and moves for the Sekirei shogi engine"
+2026-12-26T02:15:37.639157Z,sekirei-nnue,0.5.8,0,0,https://github.com/kent-tokyo/sekirei,NNUE evaluation for the Sekirei shogi engine
+2026-12-26T02:16:46.754988Z,bgustswarm,0.1.0,0,0,https://github.com/B-GUST/bgustswarm,Metacognitive multi-agent swarm microservice and Model Context Protocol (MCP) server built in Rust
+2026-12-26T02:18:00.621771Z,live-handoff,0.4.4,0,0,https://github.com/eden-dev-inc/live-handoff,A/B deployments and in-place upgrades for Linux TCP services with optional retained caches
+2026-12-26T02:19:43.644944Z,hyperlane-plugin-early-hints,24.11.0,0,0,https://github.com/hyperlane-dev/hyperlane.git,"Zero-allocation hot-path HTTP 103 Early Hints (RFC 8297) and RFC 8288 Link preload middleware for Hyperlane with O(1) exact and segment-bounded prefix trie route matching, pre-serialized frozen HTTP/…"
