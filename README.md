@@ -8,70 +8,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:22 UTC
+## Latest list — 2026-12-26 00:18 UTC
 
-New crates published between 2026-12-25 22:19 UTC and 2026-12-25 23:22 UTC.
+New crates published between 2026-12-25 23:22 UTC and 2026-12-26 00:18 UTC.
 
-[Full CSV](data/new-crates-2026-12-25T23-22-35-560955Z.csv)
+[Full CSV](data/new-crates-2026-12-26T00-18-58-643359Z.csv)
 
 | Created (UTC) | Crate | Version | Downloads | Description |
 | :------------ | :---- | :------ | --------: | :---------- |
-| 2026-12-25 22:19:58 | [bald-elf-replace-symtab-rows](https://crates.io/crates/bald-elf-replace-symtab-rows) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 22:20:37 | [tensa-tensor](https://crates.io/crates/tensa-tensor) | 0.9.1 | 0 | Backend-neutral multi-dimensional Tensor, GPU/CPU CachingAllocator, determinist… |
-| 2026-12-25 22:23:05 | [gwz-ssh](https://crates.io/crates/gwz-ssh) | 0.0.0-bootstrap.1 | 0 | Placeholder for gwz-ssh, which is in development; it holds no code yet. |
-| 2026-12-25 22:29:16 | [hyperlane-plugin-rbac](https://crates.io/crates/hyperlane-plugin-rbac) | 24.9.0 | 0 | Ultra-fast compiled transitive-DAG 256-bit bitset RBAC and ABAC policy authoriz… |
-| 2026-12-25 22:29:29 | [trus-daemon](https://crates.io/crates/trus-daemon) | 0.1.1 | 0 | Trus daemon for versioned type contracts and release review. |
-| 2026-12-25 22:29:58 | [bald-macho-known-addresses](https://crates.io/crates/bald-macho-known-addresses) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 22:30:36 | [tensa-autograd](https://crates.io/crates/tensa-autograd) | 0.9.1 | 0 | Dynamic reverse-mode autograd with higher-order derivatives (create_graph) and… |
-| 2026-12-25 22:33:28 | [gwz-pool](https://crates.io/crates/gwz-pool) | 0.0.0-bootstrap.1 | 0 | Placeholder for gwz-pool, which is in development; it holds no code yet. |
-| 2026-12-25 22:36:40 | [cauldrun-core](https://crates.io/crates/cauldrun-core) | 0.1.0 | 0 | Safe, no_std-capable execution traits, MemStack lane fission, and hardware arbi… |
-| 2026-12-25 22:36:42 | [cauldrun-metal](https://crates.io/crates/cauldrun-metal) | 0.1.0 | 0 | Pure-Rust zero-copy Apple Metal compute runtime and double-single float2 MSL pr… |
-| 2026-12-25 22:36:43 | [cauldrun-scheduler](https://crates.io/crates/cauldrun-scheduler) | 0.1.0 | 0 | Topology-aware QoS work-stealing scheduler, SME2 permit governor, and interacti… |
-| 2026-12-25 22:36:45 | [cauldrun](https://crates.io/crates/cauldrun) | 0.1.0 | 0 | Zero-allocation parallel execution, topology-aware work-stealing scheduler, and… |
-| 2026-12-25 22:38:35 | [trus-cli](https://crates.io/crates/trus-cli) | 0.1.1 | 0 | Command-line client for Trus versioned type contracts. |
-| 2026-12-25 22:40:08 | [bald-vm-objects](https://crates.io/crates/bald-vm-objects) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 22:40:25 | [nebula-theme-core](https://crates.io/crates/nebula-theme-core) | 0.0.0-wip | 0 | Base of the nebula themes: the theme contract, the base UnoCSS preset and the C… |
-| 2026-12-25 22:40:27 | [nebula-theme-scandi](https://crates.io/crates/nebula-theme-scandi) | 0.0.0-wip | 0 | Scandi theme for nebula-leptos: design tokens, UnoCSS preset and CSS (work in p… |
-| 2026-12-25 22:40:30 | [nebula-theme-material](https://crates.io/crates/nebula-theme-material) | 0.0.0-wip | 0 | Material Design 3 theme for nebula-leptos: design tokens, UnoCSS preset and CSS… |
-| 2026-12-25 22:40:34 | [nebula-theme-liquid-glass](https://crates.io/crates/nebula-theme-liquid-glass) | 0.0.0-wip | 0 | Liquid glass theme for nebula-leptos (translucent, blurred surfaces): design to… |
-| 2026-12-25 22:40:37 | [tensa-nn](https://crates.io/crates/tensa-nn) | 0.9.1 | 0 | PyTorch-ergonomic neural network modules, Parameter/StateDict Safetensors mappi… |
-| 2026-12-25 22:44:11 | [rewuu-cli](https://crates.io/crates/rewuu-cli) | 0.1.0 | 0 | Command-line client for Rewuu Feedback Forms (AI customer feedback software) |
-| 2026-12-25 22:46:56 | [dekobon-tree-sitter-perl](https://crates.io/crates/dekobon-tree-sitter-perl) | 0.0.0-bootstrap.1 | 0 | Trusted publishing setup for dekobon's Tree-sitter Perl fork. This prerelease c… |
-| 2026-12-25 22:47:23 | [joai-sdk](https://crates.io/crates/joai-sdk) | 0.1.1 | 0 | JoAi public API SDK for Rust |
-| 2026-12-25 22:47:38 | [isles](https://crates.io/crates/isles) | 0.1.0 | 0 | Rust SDK for isles sandboxes |
-| 2026-12-25 22:47:54 | [bash-ls-rs](https://crates.io/crates/bash-ls-rs) | 0.0.0 | 0 | A language server for bash: completion, navigation, renaming, ShellCheck and sh… |
-| 2026-12-25 22:50:37 | [tensa-graph](https://crates.io/crates/tensa-graph) | 0.9.1 | 0 | Lazy IR DAG, elementwise + reduction operator fusion, and parameterized Metal M… |
-| 2026-12-25 22:56:32 | [bald-repeats](https://crates.io/crates/bald-repeats) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 22:58:28 | [image-resize-turbo](https://crates.io/crates/image-resize-turbo) | 0.1.0 | 0 | Lanczos image resizing in Rust, whole or a few rows at a time |
-| 2026-12-25 22:58:48 | [aktujo-server](https://crates.io/crates/aktujo-server) | 0.7.0 | 0 | The server mode of aktujo: organisations, accounts and sign-in, and a server th… |
-| 2026-12-25 23:00:02 | [bald-pe-extract-level](https://crates.io/crates/bald-pe-extract-level) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 23:00:36 | [tensa-optim](https://crates.io/crates/tensa-optim) | 0.9.1 | 0 | PyTorch-compatible Optimizers (AdamW FP32/Q8, SGD, Muon, Adafactor, Lion, RMSPr… |
-| 2026-12-25 23:05:24 | [redeem-core](https://crates.io/crates/redeem-core) | 0.2.0 | 0 | Peptidoform types, chemistry, masses, notation parsing, and the shared predicti… |
-| 2026-12-25 23:05:28 | [redeem-progress](https://crates.io/crates/redeem-progress) | 0.2.0 | 0 | Shared progress bars for ReDeeM crates |
-| 2026-12-25 23:05:48 | [redeem-nn](https://crates.io/crates/redeem-nn) | 0.2.0 | 0 | Model-agnostic Candle building blocks and training utilities for ReDeeM |
-| 2026-12-25 23:05:51 | [redeem-io](https://crates.io/crates/redeem-io) | 0.2.0 | 0 | Shared header lookup, spectral-library and transition-table IO for ReDeeM |
-| 2026-12-25 23:05:58 | [redeem-foundation-featurizer](https://crates.io/crates/redeem-foundation-featurizer) | 0.2.0 | 0 | Slim canonical Foundation peptide chemistry and tensor featurizer |
-| 2026-12-25 23:06:38 | [remotesync-iroh](https://crates.io/crates/remotesync-iroh) | 1.7.0 | 0 | iroh 1.7.0 with RemoteSync's changes to path handling: custom transports' paths… |
-| 2026-12-25 23:06:52 | [remotesync-user-notify](https://crates.io/crates/remotesync-user-notify) | 0.4.2 | 0 | user-notify 0.4.2 with RemoteSync's changes: desktop notifications on Linux, ma… |
-| 2026-12-25 23:08:01 | [mdbook_preprocessor_fork4ls](https://crates.io/crates/mdbook_preprocessor_fork4ls) | 0.5.4 | 0 | Unofficial fork of mdbook-preprocessor for mdbook_ls, with thread-safe plugin t… |
-| 2026-12-25 23:08:02 | [mdbook_renderer_fork4ls](https://crates.io/crates/mdbook_renderer_fork4ls) | 0.5.4 | 0 | Unofficial fork of mdbook-renderer for mdbook_ls, with thread-safe plugin traits |
-| 2026-12-25 23:08:02 | [mdbook_html_fork4ls](https://crates.io/crates/mdbook_html_fork4ls) | 0.5.4 | 0 | Unofficial fork of mdbook-html for mdbook_ls, with thread-safe plugin traits |
-| 2026-12-25 23:08:04 | [mdbook_driver_fork4ls](https://crates.io/crates/mdbook_driver_fork4ls) | 0.5.4 | 0 | Unofficial fork of mdbook-driver for mdbook_ls, with thread-safe plugin traits |
-| 2026-12-25 23:08:23 | [wandb-symon-macos-aarch64](https://crates.io/crates/wandb-symon-macos-aarch64) | 0.32.1-dev.3 | 0 | Embedded wandb-symon-macos-aarch64 for the experimental W&B Rust SDK |
-| 2026-12-25 23:08:27 | [wandb-symon-linux-x86_64](https://crates.io/crates/wandb-symon-linux-x86_64) | 0.32.1-dev.3 | 0 | Embedded wandb-symon-linux-x86_64 for the experimental W&B Rust SDK |
-| 2026-12-25 23:08:31 | [wandb-symon-macos-x86_64](https://crates.io/crates/wandb-symon-macos-x86_64) | 0.32.1-dev.3 | 0 | Embedded wandb-symon-macos-x86_64 for the experimental W&B Rust SDK |
-| 2026-12-25 23:08:36 | [wandb-symon-linux-aarch64](https://crates.io/crates/wandb-symon-linux-aarch64) | 0.32.1-dev.3 | 0 | Embedded wandb-symon-linux-aarch64 for the experimental W&B Rust SDK |
-| 2026-12-25 23:08:41 | [wandb-symon-windows-x86_64](https://crates.io/crates/wandb-symon-windows-x86_64) | 0.32.1-dev.3 | 0 | Embedded wandb-symon-windows-x86_64 for the experimental W&B Rust SDK |
-| 2026-12-25 23:09:25 | [wandb-symon-windows-aarch64](https://crates.io/crates/wandb-symon-windows-aarch64) | 0.32.1-dev.3 | 0 | Embedded wandb-symon-windows-aarch64 for the experimental W&B Rust SDK |
-| 2026-12-25 23:09:58 | [bald-pe-extract-steps](https://crates.io/crates/bald-pe-extract-steps) | 1.0.0 | 0 | External use not supported. This will break. |
-| 2026-12-25 23:10:36 | [tensa-import](https://crates.io/crates/tensa-import) | 0.9.1 | 0 | Zero-Python PyTorch torch.export (ATen Core IR) importer & trainable native Mod… |
-| 2026-12-25 23:14:51 | [bevy_rune](https://crates.io/crates/bevy_rune) | 0.0.1 | 0 | Bevy plugin for the Rune engine |
-| 2026-12-25 23:14:53 | [runeengine](https://crates.io/crates/runeengine) | 0.0.1 | 0 | A moddable engine for games and interactive apps, built on Bevy with WebAssembl… |
-| 2026-12-25 23:16:18 | [redeem-foundation](https://crates.io/crates/redeem-foundation) | 0.2.0 | 0 | ReDeeM peptide foundation model: joint RT/CCS/MS2 forward model, inverse decodi… |
-| 2026-12-25 23:19:45 | [k4a](https://crates.io/crates/k4a) | 0.1.0 | 0 | Pure-Rust Azure Kinect DK SDK: USB device access, IMU, factory calibration, and… |
-| 2026-12-25 23:19:58 | [bald-pe-extract-walk](https://crates.io/crates/bald-pe-extract-walk) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
-| 2026-12-25 23:20:37 | [tensa-vision-train](https://crates.io/crates/tensa-vision-train) | 0.9.1 | 0 | Cross-modal single-device training recipes for 2D Diffusion (DiT/UNet Flow Matc… |
-| 2026-12-25 23:22:34 | [heimr](https://crates.io/crates/heimr) | 0.3.2 | 0 | Sync the setup of your Macs with a Git repository in both directions |
+| 2026-12-25 23:26:36 | [iris_calendar](https://crates.io/crates/iris_calendar) | 0.1.0 | 0 | Localized dates and calendar formatting for the Iris GUI framework. |
+| 2026-12-25 23:26:37 | [iris_logging](https://crates.io/crates/iris_logging) | 0.1.0 | 0 | A logging library for the Iris project, providing structured logging and tracin… |
+| 2026-12-25 23:26:37 | [iris_primitives](https://crates.io/crates/iris_primitives) | 0.1.1 | 0 | Geometry, colors, brushes, and gradients for the Iris GUI framework. |
+| 2026-12-25 23:27:04 | [redeem-peptdeep](https://crates.io/crates/redeem-peptdeep) | 0.2.0 | 0 | AlphaPeptDeep-compatible RT/CCS/MS2 models (CNN-LSTM, CNN-Transformer, BERT) fo… |
+| 2026-12-25 23:27:48 | [iris_gui_runtime](https://crates.io/crates/iris_gui_runtime) | 0.1.1 | 0 | Async runtime and task scheduling for the Iris GUI framework. |
+| 2026-12-25 23:27:48 | [iris_undo](https://crates.io/crates/iris_undo) | 0.1.1 | 0 | Command-based undo and redo for the Iris GUI framework. |
+| 2026-12-25 23:29:58 | [bald-pe-thin-ahead](https://crates.io/crates/bald-pe-thin-ahead) | 1.0.0 | 0 | External use not supported. This will break. |
+| 2026-12-25 23:30:36 | [tensa-lm-train](https://crates.io/crates/tensa-lm-train) | 0.9.1 | 0 | Zero-PyTorch native GPU Causal LM training engine (Qwen2/Qwen3/Llama/Mistral SF… |
+| 2026-12-25 23:36:51 | [iris_resource_manager](https://crates.io/crates/iris_resource_manager) | 0.1.1 | 0 | Resource loading, decoding, and caching for the Iris GUI framework. |
+| 2026-12-25 23:37:23 | [redeem-scoring](https://crates.io/crates/redeem-scoring) | 0.2.0 | 0 | Semi-supervised PSM rescoring: in-process Percolator and pluggable learners (LD… |
+| 2026-12-25 23:37:45 | [format198x-microsoft-msx-cassette](https://crates.io/crates/format198x-microsoft-msx-cassette) | 0.1.0 | 0 | Files on MSX cassettes, as the MSX BIOS records them, and .cas images: read and… |
+| 2026-12-25 23:39:29 | [koma](https://crates.io/crates/koma) | 0.1.0 | 0 | Lightweight bytecode virtual machine, designed for the Fuji programming languag… |
+| 2026-12-25 23:39:59 | [bald-pe-script-values](https://crates.io/crates/bald-pe-script-values) | 0.0.1 | 0 | Placeholder for a crate of the Bald linker. |
+| 2026-12-25 23:41:32 | [servo-agent-plugin-commands](https://crates.io/crates/servo-agent-plugin-commands) | 0.14.0 | 0 | Servo agent harness session slash commands built-in plugin |
+| 2026-12-25 23:41:51 | [compost-ditto-components](https://crates.io/crates/compost-ditto-components) | 0.2.0 | 0 | The components of the ditto design standard, for the Compost UI framework. |
+| 2026-12-25 23:42:41 | [servo-agent-plugin-voice](https://crates.io/crates/servo-agent-plugin-voice) | 0.14.0 | 0 | Servo agent harness voice input built-in plugin |
+| 2026-12-25 23:45:03 | [bgust-common](https://crates.io/crates/bgust-common) | 0.2.0 | 0 | Shared domain types, JWT auth middleware, config helpers, and OpenTelemetry tra… |
+| 2026-12-25 23:46:53 | [iris_renderer](https://crates.io/crates/iris_renderer) | 0.1.1 | 0 | Rendering commands and CPU and GPU backends for the Iris GUI framework. |
+| 2026-12-25 23:47:36 | [redeem-learners](https://crates.io/crates/redeem-learners) | 0.2.0 | 0 | Pluggable PSM rescoring models (gradient-boosted trees, an MLP) for redeem-scor… |
+| 2026-12-25 23:49:57 | [drl-plugin](https://crates.io/crates/drl-plugin) | 0.1.0-pre.1 | 0 | Backends in Rust for DeckyReloaded plugins, which also run on Decky Loader |
+| 2026-12-25 23:51:21 | [rspay-stripe](https://crates.io/crates/rspay-stripe) | 0.2.0 | 0 | Stripe payment channel for rspay — form-encoded REST API, PaymentIntents, Check… |
+| 2026-12-25 23:57:47 | [redeem-dquartic](https://crates.io/crates/redeem-dquartic) | 0.2.0 | 0 | ReDeeM spectrum-conditioned de novo peptide diffusion |
+| 2026-12-25 23:58:07 | [redeem-cli](https://crates.io/crates/redeem-cli) | 0.2.0 | 0 | The `redeem` command line: peptide property prediction, model training, and PSM… |
+| 2026-12-25 23:59:39 | [flowline](https://crates.io/crates/flowline) | 0.2.0 | 0 | An unbounded queue that shares work out among threads: many senders, many reade… |
+| 2026-12-25 23:59:41 | [pipefitter-macros](https://crates.io/crates/pipefitter-macros) | 0.1.0 | 0 | The code behind the `describe!` macro of the pipefitter crate; not for use on i… |
+| 2026-12-25 23:59:45 | [pipefitter](https://crates.io/crates/pipefitter) | 0.1.0 | 0 | Run a graph of processing stages on threads, scaling each stage from its measur… |
+| 2026-12-26 00:01:11 | [kinematics](https://crates.io/crates/kinematics) | 0.1.0 | 0 | Constant-acceleration 1D, 2D, and 3D kinematics, reference frames, models, and… |
+| 2026-12-26 00:04:45 | [github-yearly-summary](https://crates.io/crates/github-yearly-summary) | 20261225.0.3 | 0 | Your year on GitHub as a self-contained, shareable HTML story |
 
 ## Data source
 
