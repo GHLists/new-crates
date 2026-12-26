@@ -1,0 +1,45 @@
+created_at,crate,version,downloads,recent_downloads,repository,description
+2026-12-26T04:24:19.366763Z,rust-webx-ef-migrations,2.16.0,0,0,https://github.com/Rust-Framework/rust-webx,Migration set registry and rust-ef migration directory writer shared by rust-webx rust-ef adapters
+2026-12-26T04:24:47.872009Z,rust-webx-ef-migrate,2.16.0,0,0,https://github.com/Rust-Framework/rust-webx,"Migration check/apply CLI and library for rust-webx rust-ef adapters (--check first, --apply gated by the check)"
+2026-12-26T04:25:29.564121Z,rust-webx-readiness-ef,2.16.0,0,0,https://github.com/Rust-Framework/rust-webx,rust-ef MigrationGate readiness contributor adapter for rust-webx
+2026-12-26T04:25:32.793335Z,mlx-rt-server,0.3.3,0,0,https://github.com/Keith-CY/mlx-rt,"An OpenAI-compatible server on mlx-rt's batcher, as a library: a chat-completions request to a batcher request, generated tokens to response chunks, and a small HTTP layer with server-sent events"
+2026-12-26T04:25:54.110859Z,rust-webx-idempotency-ef,2.16.0,0,0,https://github.com/Rust-Framework/rust-webx,"Durable Idempotency-Key store for rust-webx, backed by rust-ef"
+2026-12-26T04:27:02.874617Z,rust-webx-ai-quota-ef,2.16.0,0,0,https://github.com/Rust-Framework/rust-webx,"Durable, cross-process AI quota lease and counter store for rust-webx-ai, backed by rust-ef"
+2026-12-26T04:27:25.470921Z,rust-webx-storage-s3,2.16.0,0,0,https://github.com/Rust-Framework/rust-webx,S3-compatible object storage adapter for rust-webx (IObjectStore over the S3 REST API with SigV4 signing)
+2026-12-26T04:29:03.72441Z,keydo_buffer_search,0.1.0,0,0,https://github.com/SilasMarvin/keydo,In-buffer search for Keydo
+2026-12-26T04:31:04.590702Z,evalforge,0.1.0,0,0,https://github.com/sriram613/evalforge,"Unit tests for AI agents: plain-English rules, a judge model checks each one with evidence."
+2026-12-26T04:31:34.460239Z,spelsafe-redact,0.1.0,0,0,https://github.com/texxeract/spelsafe,The single secret scrubber for the spelsafe family.
+2026-12-26T04:32:11.709752Z,freenet-berth,20261226.0.0,0,0,https://github.com/ducks/berth,A declarative local development environment for Freenet applications
+2026-12-26T04:39:28.33438Z,keydo_core_actions,0.1.0,0,0,https://github.com/SilasMarvin/keydo,"File, window and settings actions for Keydo"
+2026-12-26T04:41:43.34482Z,intact-gb,0.1.0,0,0,https://github.com/famio/intact-gb,"A Game Boy, Game Boy Color and Super Game Boy emulator core"
+2026-12-26T04:41:58.364289Z,spelsafe-secret,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Type-based secret hygiene for the spelsafe family: zeroize-on-drop, redacted, non-serializable secret wrappers; constant-time comparison; secure randomness (via spelsafe-random) and canonical OWASP A…"
+2026-12-26T04:42:55.73781Z,reforge-pg-wal-name,0.1.0,0,0,,Convert PostgreSQL WAL byte positions and segment numbers to canonical archive names and parse them without allocation.
+2026-12-26T04:46:38.39117Z,alint-plugin-api,0.0.0,0,0,https://git.zeropier.com/zeropier/alint,Frozen plugin contract types (alint:plugin@0.1.0) and zero-copy native Rust traits for alint plugins.
+2026-12-26T04:49:52.507944Z,keydo_buffer_list,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Open buffer picker for Keydo
+2026-12-26T04:50:30.455582Z,agent-trace-core,0.1.0,0,0,https://github.com/dentiny/agent-trace-rs,ATIF-v1.8 data model and multi-harness coding-agent trace normalizer
+2026-12-26T04:50:33.843583Z,agent-trace-tail,0.1.0,0,0,https://github.com/dentiny/agent-trace-rs,Multi-harness coding-agent trace discovery and incremental watermark delta reader
+2026-12-26T04:52:18.775797Z,spelsafe-archive,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Durable pre-write archive for the spelsafe family: retain what a file held BEFORE a generator, formatter, or codemod replaces it, content-addressed and restorable. Layered over spelsafe-write, so the…"
+2026-12-26T04:57:27.700771Z,procprog,0.0.1,0,0,https://github.com/utoni/procprog,Monitor files from /proc and show their file descriptor offset as progressbar
+2026-12-26T05:00:16.06578Z,mmrc,1.3.6,0,0,https://github.com/andrewfitz/mmrc,"The multi-machine Rust compiler: a RUSTC_WRAPPER that caches every compile, builds each unit once across checkouts, worktrees and parallel agents, and spreads cargo builds over your own machines on a…"
+2026-12-26T05:00:23.011427Z,keydo_cli,0.1.0,0,0,https://github.com/SilasMarvin/keydo,The kdc terminal client and setup tool for Keydo
+2026-12-26T05:00:23.451731Z,keydo_file_search,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Fuzzy file search for Keydo
+2026-12-26T05:01:22.329312Z,agentstepcheck-cli,0.1.0,0,0,https://github.com/SudathTennakoon/agentstepcheck,Check recorded AI agent traces against local YAML rules
+2026-12-26T05:02:07.710415Z,crypshift-core,0.2.0,0,0,https://github.com/QuantumNode-Labs/CrypShift,Hexagonal cryptographic core for CrypShift with strict zeroization and hybrid PQC combiners
+2026-12-26T05:02:08.11866Z,by_key,0.1.0,0,0,https://github.com/qdot3/by_key,"A wrapper for comparing, ordering, and hashing values by a custom key."
+2026-12-26T05:02:37.891472Z,crypshift-policy,0.2.0,0,0,https://github.com/QuantumNode-Labs/CrypShift,Declarative Shift-Left crypto-agility policy parser and execution engine for CrypShift
+2026-12-26T05:02:41.345681Z,spelsafe,0.1.0,0,0,https://github.com/texxeract/spelsafe,"Strings, Paths, Errors, Logging: centralized in one import, with optional parts that make each one safe (secret redaction, atomic writes, exit codes, broken pipes)."
+2026-12-26T05:03:02.603877Z,crypshift-cli,0.2.0,0,0,https://github.com/QuantumNode-Labs/CrypShift,"Shift-Left policy gate, Cryptography Bill of Materials (CBOM) generator, and self-test CLI for CrypShift"
+2026-12-26T05:03:06.596418Z,cast-as,0.1.0,0,0,https://github.com/nazar-pc/cast-as,Infallible conversions between usize/isize and other integers that are lossless on the target platform
+2026-12-26T05:03:09.70622Z,woff2-rs,0.1.0,0,0,https://github.com/MDfox-ChaosZone/woff2-rs,Pure Rust single-font WOFF2 encoder and decoder
+2026-12-26T05:03:11.646958Z,reforge-deb-pool-path,0.1.0,0,0,,Compute a Debian archive pool directory from a source name and the first Files section in .changes metadata.
+2026-12-26T05:03:38.931918Z,crypshift-wasm,0.2.0,0,0,https://github.com/QuantumNode-Labs/CrypShift,WebAssembly (wasm-bindgen) bindings for CrypShift powered by the pure-Rust PQC backend
+2026-12-26T05:03:50.002744Z,wgridrs-gpu,0.1.0-rc.1,0,0,https://github.com/AlecThomson/wgrid-rs,The part of wgridrs that runs on GPUs
+2026-12-26T05:03:53.640527Z,wgridrs,0.1.0-rc.1,0,0,https://github.com/AlecThomson/wgrid-rs,Gridding and degridding of radio interferometric visibilities
+2026-12-26T05:04:21.534057Z,crypshift-kms,0.2.0,0,0,https://github.com/QuantumNode-Labs/CrypShift,Cloud KMS (TLS 1.2/1.3) and native OASIS PKCS#11 v2.40 C-ABI HSM connectors for CrypShift
+2026-12-26T05:05:39.541155Z,rat-vim,0.2.0,0,0,https://github.com/thscharler/rat-salsa,ratatui text input widgets
+2026-12-26T05:10:47.508622Z,keydo_flash,0.1.0,0,0,https://github.com/SilasMarvin/keydo,Jump to labeled targets in Keydo
+2026-12-26T05:12:19.658119Z,crypshift-control-plane,0.2.0,0,0,https://github.com/QuantumNode-Labs/CrypShift,"Signed PQC policy distribution Control Plane, CycloneDX 1.6 CBOM Fleet Dashboard, and Prometheus metrics server for CrypShift"
+2026-12-26T05:13:34.50769Z,reforge-dpkg-binary-only-changes,0.1.0,0,0,,Preview Debian buildinfo Source and Binary-Only-Changes field values from parsed changelog metadata without running a build.
+2026-12-26T05:16:42.410443Z,ezvizapi,0.1.0,0,0,https://github.com/Keda87/ezvizapi-rs,"Unofficial EZVIZ cloud API client, live stream server and video decryption"
+2026-12-26T05:18:16.665466Z,wasmflow-core,0.1.0,0,0,https://github.com/wasmflow/wasmflow,"Pure-Rust core graph, geometry, edge, store, and interaction engine for WasmFlow"
+2026-12-26T05:18:19.744464Z,wasmflow-wasm,0.1.0,0,0,https://github.com/wasmflow/wasmflow,wasm-bindgen bindings exposing wasmflow-core to JavaScript and TypeScript
